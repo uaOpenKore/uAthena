@@ -65471,3 +65471,603 @@ I sense something...	Я щось відчуваю...
 No. It might just	Ні. Може, це просто
 be my imagination.	моя уява.
 ^333333Heh heh heh heh...^000000	^333333Хе-хе-хе-хе...^000000
+I could have sworn	Я міг би заприсягтися,
+that these pockets full	що ці кишені, повні
+of zeny were heavier	zeny, були важчими
+just a second ago...	ще секунду тому...
+What the?!	Що за?!
+That guy, did he just...?	Цей тип, він щойно...?
+He did! Hey! That guy	Так і є! Гей! Цей тип
+stole some of my money!	украв мої гроші!
+Oh crap!	От лихо!
+Gotta scram!	Треба тікати!
+Eat my dust, good guy!	Ковтай мій пил, добряче!
+Eat my dust, good gu--!	Ковтай мій пил, добря--!
+Oh no, you don't!	Е ні, не вийде!
+I'm turning you in,	Я здам тебе,
+you pickpocket!	кишеньковий злодію!
+No...! I'm sorry!	Ні...! Вибач!
+I'll give you back	Я поверну тобі
+your money, just 	гроші, тільки
+let me go! Crap!	відпусти мене! Трясця!
+Alright, fine,	Гаразд, добре,
+but you better quit	але краще кинь
+this life of crime!	це злочинне життя!
+You're right, that was	Твоя правда, це було
+wrong of me. Thanks	неправильно. Дякую,
+for letting me go. Since	що відпустив. Оскільки
+you did me a favor, I'll	ти зробив мені послугу, я
+sell you some tonic that	продам тобі тонік,
+I use to run really fast.	з яким я дуже швидко бігаю.
+I can only sell up to	Я можу продати тобі не більше
+three of my secret tonic	трьох моїх таємних тоніків,
+to you since that's all	бо це все, що в мене
+I have. Each one will	є. Кожен коштуватиме
+cost 15,000 zeny. So	15,000 zeny. Тож
+Give me 1.	Дай 1.
+Give me 2.	Дай 2.
+Give me 3.	Дай 3.
+No, I'm fine.	Ні, не треба.
+You're just gonna	То ти просто
+let me go, then?	відпустиш мене?
+That's awful generous.	Дуже щедро.
+Thanks, I appreciate it.	Дякую, я це ціную.
+Anyway, I'm gonna	Хай там як, я
+get back to work.	повернуся до роботи.
+Er, since I'm quitting	Е-е, оскільки я кидаю
+pickpocketing, I need	кишенькові крадіжки, мені треба
+to make cash legitimately	заробляти чесно,
+as a business person. I'm	як підприємцеві. Мені
+real sorry pal, but I can't just	дуже шкода, друже, але я не можу просто
+give these tonics away!	віддати ці тоніки задарма!
+Eh, I'm sorry, but you	Е, вибач, але в тебе
+don't have enough room	не вистачає місця
+in your inventory to even	в інвентарі навіть для
+hold these tonics. Sorry	цих тоніків. Вибач,
+pal, but this deal's off.	друже, але угоду скасовано.
+Only one? Alright, you	Лише один? Гаразд, ти,
+might be a cheapskate,	може, й скнара,
+but I do owe you. Just	але я тобі винен. Просто
+take this and I hope we never	візьми це, і сподіваюся, ми ніколи
+bump into each other again!	більше не зустрінемося!
+Two, huh? I can dig it.	Два, еге ж? Мене влаштовує.
+Now take these and I hope	Ось, бери, і сподіваюся,
+we never see each other	ми ніколи більше
+ever again! Ciao, baby~	не побачимося! Чао, крихітко~
+You want all three?	Хочеш усі три?
+Heh, you're much smarter	Хе, ти набагато розумніший,
+than I thought! Alright, take	ніж я думав! Гаразд, бери
+these with my compliments,	їх із моїми компліментами,
+but I hope we never bump	але сподіваюся, ми ніколи
+into each other ever again!	більше не зустрінемося!
+[Digotz]	[Дігоц]
+Oh, an adventurer?	О, шукач пригод?
+Welcome to Uptown	Ласкаво просимо до Верхнього
+Lighthalzen. However,	міста Lighthalzen. Однак,
+I'm afraid this area won't	боюся, цей район навряд чи
+have much to offer you	запропонує вам
+in the way of excitement.	щось захопливе.
+Not to be rude or	Не хочу бути грубим
+anything, but this town	чи щось таке, але це місто
+should be safe enough for	має бути досить безпечним, щоб
+you to explore. I mean, you	ви його дослідили. Тобто ви
+just seem to be kind of new	просто здаєтеся новачком
+at this adventurer thing...	у цій справі шукача пригод...
+^3355FFDigotz has passed	^3355FFДігоц помер,
+away, but the look on	але вираз його
+his face seems very	обличчя здається дуже
+peaceful and content.^000000	спокійним і вдоволеним.^000000
+^3355FFDigotz is seriously	^3355FFДігоц тяжко
+injured from a wound	поранений ножем,
+by a knife that is still	який досі
+embedded in his belly.^000000	стирчить у нього в животі.^000000
+Digotz...?	Дігоце...?
+Oh no, let me	Ох, ні, дай я
+get you some help!	покличу допомогу!
+H-hey... It's the	Г-гей... Це ж той
+adventurer... Man,	шукач пригод... Ех,
+that Maku. He always	той Маку. Він завжди
+did bring me bad luck...	приносив мені невдачу...
+It's too late for me and	Для мене вже запізно, і
+I don't have much time...	в мене мало часу...
+Those guards I told you	Ті вартові, про яких я тобі
+about... The ones who don't	казав... Ті, що не
+want the poor and the rich to	хочуть, щоб бідні й багаті
+mingle? I... Guess they found	змішувалися? Я... Мабуть, вони дізналися,
+I was gonna meet my old pal.	що я збирався зустрітися зі старим другом.
+I just wanted to see him...	Я просто хотів його побачити...
+This guy... In a black	Цей тип... У чорному
+suit... He just... He just	костюмі... Він просто... Він просто
+stabbed me! I... God. It's	вдарив мене ножем! Я... Боже. Так
+been so long since I've talked	давно я з ним не говорив.
+to him. We'll hang out and have	Ми будемо тусуватися й
+fun, just like the good old days.	веселитися, як за старих добрих часів.
+I missed my buddies, but now...	Я сумував за друзями, а тепер...
+Now I can hear them calling me.	Тепер я чую, як вони мене кличуть.
+Now we can all be together just	Тепер ми всі будемо разом,
+like we all promised. Yeah...	як і обіцяли. Так...
+I was wrong. Life's too short	Я помилявся. Життя надто коротке,
+to be angry with your frie--	щоб сердитися на дру--
+^3355FFDigotz stopped breathing.	^3355FFДігоц перестав дихати.
+You remove the Knife from	Ти виймаєш Knife з
+his lifeless body as a final	його бездиханного тіла на знак останньої
+courtesy to a man who	шани людині, що
+dearly loved his friends.^000000	щиро любив своїх друзів.^000000
+Wh-whoa, I need to	О-ого, мені треба
+get ready! That Maku's	підготуватися! Той Маку
+gonna make fun of me if	сміятиметься з мене, якщо
+I look too rich and pampered.	я виглядатиму надто багатим і розпещеним.
+Damn! Where did I put all of	Чорт! Куди я поклав
+my fashionable street clothes?	свій модний вуличний одяг?
+Even if Benkaistein	Навіть якби Бенкайштайн
+did come back, I don't	таки повернувся, я не
+think I could forgive Maku.	думаю, що зміг би пробачити Маку.
+In fact, you know what?	Власне, знаєш що?
+I think I'd even be madder!	Думаю, я б іще більше розлютився!
+Show Benkaistein's Journal.	Показати щоденник Бенкайштайна.
+Don't show Benkaistein's Journal.	Не показувати щоденник Бенкайштайна.
+Why am I so ticked off?	Чого я такий злий?
+^3355FF*Sigh*^000000 You have something	^3355FF*Зітх*^000000 Ти хочеш мені щось
+to show me? Huh? Benkaistein	показати? Га? Бенкайштайн
+wanted me to read this diary	хотів, щоб я прочитав цей його
+of his? Sure, why not? I do	щоденник? Чому б і ні? Я ж
+owe him a lot over the years...	стільки йому завдячую за ці роки...
+[Benkaistein's Journal]	[Щоденник Бенкайштайна]
+^856363Today, me, Digotz and	^856363Сьогодні ми з Дігоцом і
+Maku played this crazy flying	Маку гралися в шалену гру
+game. Basically, we make	в політ. Загалом, ми робимо
+these wings out of wood and	крила з дерева й
+paper, jump off these hills	паперу, стрибаємо з пагорбів
+and try to fly. Dumb, I know.^000000	і намагаємося летіти. Дурня, знаю.^000000
+^856363Today it was my turn to	^856363Сьогодні була моя черга
+jump and flap my arms with	стрибати й махати руками з
+these fake, badly made wings.	цими фальшивими, кепсько зробленими крилами.
+It's not really a fun game when	Якщо подумати, це не дуже весела
+I think about it. Boy, I hope	гра. Ох, сподіваюся,
+we don't do that again.^000000	ми більше в це не гратимемо.^000000
+Oh yeah, I remember that!	О так, я це пам'ятаю!
+Maku wore the wings most	Маку здебільшого носив
+of the time, but I still hold	крила, але рекорд за
+the record for staying in the	найдовшим перебуванням у
+air the longest! Yeah, I was	повітрі досі мій! Так, я був
+a regular Kid Pegasus~	справжнім Малим Пегасом~
+^856363Maku, Digotz and me went	^856363Ми з Маку й Дігоцом пішли
+outside of town. Of course,	за місто. Звісно,
+we didn't tell anyone or else	ми нікому не сказали, бо
+we'd get in trouble. It was	нам би влетіло. Це був
+a really exciting day. But	дуже захопливий день. Але
+then, we ran into a monster!^000000	потім ми натрапили на монстра!^000000
+^856363I wanted to run away but Maku	^856363Я хотів утекти, але Маку
+and Digotz wanted to beat it so	й Дігоц хотіли його побити,
+that we could become heroes.	щоб стати героями.
+Of course, we got hurt pretty	Звісно, нас добряче
+bad and the monster got away.	побило, а монстр утік.
+Boy, mom was not happy...^000000	Ох, мама була не в захваті...^000000
+Huh. I don't remember	Ха. Я цього не дуже
+that so well. But I know that	пам'ятаю. Але знаю, що
+Benkaistein, me and Maku	Бенкайштайн, я й Маку
+weren't afraid of anything back	тоді нічого не
+then. We must have been totally	боялися. Хоча ми, мабуть, були геть
+nuts to fight a monster, though.	божевільні, щоб битися з монстром.
+^856363Digotz's been sick for three	^856363Дігоц хворіє вже третій
+days now. It's just a normal	день. Це звичайна
+cold and Maku keeps saying	застуда, а Маку все каже,
+it's Digotz's fault he got sick.^FFFFFF ^856363 But he's always asking me to	що Дігоц сам винен, що захворів.^FFFFFF ^856363 Але він постійно просить мене
+go visit him and see if he's okay.^000000	провідати його й дізнатися, як він.^000000
+I think I remember being	Здається, я пам'ятаю, що
+pretty sick. Maku was worried?	тяжко хворів. Маку хвилювався?
+I... I must have had a horrible	У мене... У мене, мабуть, була жахлива
+life threatening disease like,	смертельно небезпечна хвороба, як-от,
+um, Gonorrhitis. You know.	е-е, гонорит. Ну, знаєш.
+That might have been it.	Мабуть, саме вона.
+^856363Mom and dad keep telling	^856363Мама й тато постійно кажуть
+me not to hang out with Maku	мені більше не водитися з Маку.
+anymore. Their reason is really	Їхня причина дуже
+dumb, and I don't care if he is	дурна, і мені байдуже, що він
+poor. He's one of the best guys	бідний. Він один із найкращих хлопців,
+that I'll ever know.^000000	яких я колись знатиму.^000000
+^856363Digotz's family is really	^856363Родина Дігоца дуже
+rich and they don't want him	багата, і вони теж не хочуть, щоб він
+to see Maku anymore either.	бачився з Маку.
+But Digotz doesn't care.	Але Дігоцу байдуже.
+I know he likes Maku a lot.^000000	Я знаю, що він дуже любить Маку.^000000
+Well, we were a lot	Ну, ми тоді були набагато
+younger and closer back	молодші й ближчі,
+then, so... ^333333*Ahem!*^000000 Why did	тож... ^333333*Кхм!*^000000 Навіщо
+Benkaistein even write that?!	Бенкайштайн узагалі це написав?!
+^856363Today, the three of us	^856363Сьогодні ми втрьох
+made an oath of brotherhood,	дали клятву братерства,
+just like we read in the comic	як ми прочитали в
+book. We swore we'd always	коміксі. Ми поклялися, що завжди
+be friends no matter what.	будемо друзями, хай що станеться.
+For always and for always.^000000	Назавжди й навіки.^000000
+I... I was forced to make	Мене... Мене змусили дати
+that oath! And people do	ту клятву! І люди ж
+change, you know! I mean,	змінюються, знаєш! Тобто
+we were basically just kids,	ми були просто дітьми,
+it's not like that oath really	не те щоб ця клятва справді
+means anything now, does it?	щось означала зараз, правда?
+That does it. I'm gonna	Усе. Я піду
+go see that Maku. I don't	до того Маку. Я не
+miss him or anything, but	сумую за ним чи щось таке, але
+I gotta get him to cancel	мушу змусити його скасувати
+that oath. And maybe I'll	ту клятву. А може, ще й
+beat up him a little bit.	трохи його відлупцюю.
+why I'm so angry!	чому я такий злий!
+I'm starting to act	Я починаю поводитися
+more like Maku, though,	більше як Маку, хоча,
+don't get me wrong, it's	не зрозумій неправильно, це
+not like I care about the guy.	не означає, що мені є до нього діло.
+Even if Benkaistein came	Навіть якби Бенкайштайн повернувся
+back from wherever he was	звідти, де він
+studying, I don't think he'd be	навчається, не думаю, що він
+able to get Maku to apologize	зміг би змусити Маку вибачитися
+to me. That guy is just way	переді мною. Той тип просто надто
+too stubborn for his own good!	впертий собі на шкоду!
+Oh, it's been a while.	О, давно не бачилися.
+What are you doing back	Що ви тут знову
+over here? And, um, did	робите? І, е-е, ви
+you deliver that message	передали те повідомлення
+to Maku? Now when I think	Маку? Тепер, коли я подумав
+about it, I was kind of--	про це, я був трохи--
+I delivered your message	Я передав твоє повідомлення
+word for word, and Maku	слово в слово, а Маку
+got angry, called you names	розлютився, обізвав тебе
+and has been threatening to	й погрожує
+beat you up pretty badly.	добряче тебе відлупцювати.
+That no-good, dirty	Той нікчемний, брудний,
+lying rotten scoundrel!	брехливий, гнилий негідник!
+If it weren't for those	Якби не ті
+guards, I'd head over to	вартові, я б пішов до
+the ghetto and beat Maku	нетрів і сам відлупцював
+up myself! That stupid guy!	Маку! Дурень!
+During times like this,	У такі часи
+I really miss ^FF0000Benkaistein^000000.	мені справді бракує ^FF0000Бенкайштайна^000000.
+That guy would always have	Той завжди мав
+an answer for this kind of	відповідь на таку
+situation. Yeah, I think he's	ситуацію. Так, думаю, він
+in some far off town, studying.	у якомусь далекому місті, навчається.
+Supposedly he's in that	Начебто він у тому
+place, whatever it's called,	місці, як там його,
+since there's a ton of books	бо там купа книжок,
+there that he can use. But	якими він може користуватися. Але
+yeah, Benkaistein would	так, Бенкайштайн завжди
+always be the mediator...	був миротворцем...
+Even back then, when	Навіть тоді, коли
+me, him and Maku used to	ми з ним і Маку
+hang out, Benkaistein would	тусувалися разом, Бенкайштайн
+mediate if we got into some	мирив нас, якщо ми
+argument. Still, he couldn't	сварилися. Але він нічого
+do anything about Maku now...	не вдіяв би з Маку зараз...
+I don't know why,	Не знаю чому,
+but I'm so angry!	але я такий злий!
+Why am I stressing	Чому я так
+out so much over this?!	переймаюся через це?!
+Still checking out	Досі оглядаєте
+Uptown Lighthalzen?	Верхнє місто Lighthalzen?
+Not like I'd care, but if you	Не те щоб мені було не байдуже, але якщо ви
+do happen to see Maku,	раптом побачите Маку,
+deliver this little message	передайте йому це маленьке повідомлення
+for me, sentence by sentence.	від мене, речення за реченням.
+^FF0000Hopeless bastard!	^FF0000Безнадійний покидьку!
+^FF0000You're still a stubborn jerk!	^FF0000Ти досі впертий бовдур!
+^FF0000You owe me at least 3 lunches!	^FF0000Ти винен мені щонайменше 3 обіди!
+^FF0000Not to mention an apology!	^FF0000Не кажучи вже про вибачення!
+^FF0000But who cares what you think?!	^FF0000Але кому яке діло, що ти думаєш?!
+I'm so goddamn happy without you!^000000	Мені так до біса добре без тебе!^000000
+I know that the	Я знаю, що
+opulence of Uptown	розкіш Верхнього міста
+seems rather attractive,	здається досить привабливою,
+but trust me. This place	але повірте мені. Це місце
+is colorless. Now, have	безбарвне. А ви
+you visited the poor district?	відвідали бідний квартал?
+Yes, I did already...	Так, уже відвідав...
+And I met someone	І зустрів там
+named Maku there.	когось на ім'я Маку.
+Maku?! Oh, he must have	Маку?! О, він, мабуть,
+me. But I don't care what he	мене. Але мені байдуже, що він
+says, unless it's an apology	каже, якщо тільки це не вибачення
+for being a fully blown jerk.	за те, що він повний бовдур.
+Ever since we were kids...	Ще з дитинства...
+Anyway, we used to be close,	Хай там як, ми колись були близькі,
+but that guy was never a true	але той тип ніколи не був справжнім
+friend of mine! Like that one	другом! Як того разу,
+time he cheated to beat me at	коли він змахлював, щоб перемогти мене
+arm wrestling! Or when he never	в армреслінгу! Чи коли він так і не
+thanked me for buying us lunch!	подякував мені за обід, яким я нас пригостив!
+Sure, he might have helped	Звісно, він, може, трохи допоміг
+me a little in meeting my first	мені познайомитися з першою
+girlfriend, but I'll never ever	дівчиною, але я ніколи-ніколи не
+forgive him for fixing me up	пробачу йому, що він влаштовував мені
+on the worst blind dates a	найгірші побачення наосліп, які тільки
+man can possibly experience!	може пережити чоловік!
+Maku doesn't know a damn	Маку ні біса не тямить
+about friendship! Even if I did	у дружбі! Навіть якби я й
+want to see him, there are these	хотів його побачити, тут є
+people who don't want the rich	люди, які не хочуть, щоб багаті
+to ever meet with the poor.	коли-небудь зустрічалися з бідними.
+If Maku's fine, that's	Якщо з Маку все гаразд, то
+good enough to hear for	мені досить це почути!
+me! There's no need for me	Мені нема чого
+to go all the way over there	йти аж туди
+and check up on him! I only	й перевіряти, як він! Я шкодую
+have one regret though...	лише про одне...
+I only wish I had one	Хотів би я мати ще один,
+last chance to see Maku...	останній шанс побачити Маку...
+So that I could kick his sorry	Щоб самому надавати йому
+ass myself! Yeah, that's right!	по жалюгідній дупі! Так, саме так!
+Arrogant bastard! But still,	Зарозумілий покидьок! Але все одно
+I'm not able to do that...	я не можу цього зробити...
+The security guards here	Тутешні охоронці
+will never allow the rich and	ніколи не дозволять багатим і
+poor to meet, fearing that	бідним зустрічатися, бо бояться, що
+the poor will disturb the peace	бідні порушать спокій
+and order of the city. It's a dumb rule made for dumb people.	і порядок у місті. Дурне правило для дурних людей.
+Still, it's pretty scary that	Хоча, чесно кажучи, досить страшно, що
+someone can get punished	когось можуть покарати
+for violating such a stupid	за порушення такого дурного
+taboo, actually. Anyway, if	табу. Хай там як, якщо
+you see Maku again, tell	знову побачите Маку, передайте
+him this for me, got it?	йому це від мене, ясно?
+doing hanging around	робите тут?
+here? There's nothing	У Верхньому місті немає нічого
+interesting in Uptown	цікавого для вас,
+for you to see, adventurer.	шукачу пригод.
+Gosh...!	Ох...!
+Just hearing about	Лише почую про
+Maku makes me so feel	Маку — і мене чомусь
+so upset for some reason!	це так засмучує!
+My name is Digotz,	Мене звуть Дігоц,
+just another citizen	я звичайний мешканець
+of Upper Lighthalzen.	Верхнього Lighthalzen.
+I hope that you enjoy	Сподіваюся, вам сподобається
+your stay in my hometown.	перебування в моєму рідному місті.
+Do you know someone named Maku?	Ви знаєте когось на ім'я Маку?
+Maku? Maku. Yes, he's my	Маку? Маку. Так, це мій
+childhood friend. Or he was,	друг дитинства. Принаймні
+anyway. Now he's just a jerk.	був. Тепер він просто бовдур.
+In any case, we can't hang	Хай там як, ми не можемо
+out, even if we wanted to,	тусуватися разом, навіть якби хотіли,
+for several reasons.	з кількох причин.
+Hey, why am I even	Гей, а чого я взагалі
+talking about this? It's	про це розповідаю? Не
+not like I'm bothered by	те щоб мене турбувало,
+the fact me and Maku aren't	що ми з Маку вже не
+pals anymore. You know what?	друзі. Знаєте що?
+Just forget everything I said.	Просто забудьте все, що я сказав.
+Feel free to take	Можете вільно
+a look around if you	оглянутися, якщо
+so wish. I'm actually	бажаєте. Я, власне,
+glad to see somebody	радий бачити когось,
+aside from the stuck up	крім зарозумілих
+rich people who live here.	багатіїв, що тут живуть.
+[Maku]	[Маку]
+Why is this guy so	Чому цей тип так
+late? Once he shows	запізнюється? Щойно він
+up, I swear, I'm gonna...!	з'явиться, клянуся, я...!
+Eh, he might have	Е, може, в нього
+some kinda reason for	є якась причина
+being late, but if he don't,	запізнюватися, а якщо ні,
+I've been saving a whole	то я приберіг цілий
+six pack of kickass to open,	ящик стусанів,
+just for him. Heh heh heh~	спеціально для нього. Хе-хе-хе~
+Why is Digotz	Чому Дігоц
+so late? This isn't	так запізнюється? Це зовсім
+like him at all. Maybe	на нього не схоже. Може,
+something's wrong?	щось сталося?
+Hey, what is that? You want	Гей, що це? Ти хочеш,
+I should read this journal?	щоб я прочитав цей щоденник?
+Er, okay, but I'm none too	Е-е, гаразд, але мені не дуже
+comfortable going through	зручно копирсатися
+somebody's diary. It's just	в чужому щоденнику. Це якось
+kinda... creepy, you know?	моторошно, знаєш?
+Hey, this thing is	Гей, ця штука
+Benkaistein's. I haven't	Бенкайштайна. Я давно
+seen that guy in a long while.	не бачив цього хлопця.
+Ah, so he gave it to you for me	А, то він дав його тобі, щоб я
+to read? Alright, I owe him a	прочитав? Гаразд, я винен йому
+favor or two, so I oughta...	послугу-дві, тож мушу...
+What is he talking about?!	Про що він говорить?!
+That game was real fun!	Та гра була дуже весела!
+Yeah, I usually wore the	Так, крила зазвичай носив я,
+wings and Digotz always	а Дігоц завжди
+wanted to wear them too.	теж хотів їх носити.
+That's right! Back then,	Точно! Тоді
+the three of us weren't	ми втрьох нічого
+afraid of anything! Of course,	не боялися! Звісно,
+Digotz got beat up the most.	Дігоцу діставалося найбільше.
+But I gotta say, he was also	Але мушу визнати, він був
+the most fearless of us.	і найбезстрашнішим із нас.
+^856363Digot's been sick for three	^856363Дігоц хворіє вже третій
+Wh-what?! No, I wasn't	Щ-що?! Ні, я зовсім не
+worried at all! That must	хвилювався! Мабуть, це
+have been the time Digot	було тоді, коли Дігоц
+caught Clymonia. You know,	підхопив климонію. Ну, знаєш,
+that, uh, horrible disease. No	ту, е-е, жахливу хворобу. Ніхто
+one should have that one!	не заслуговує на таке!
+Well, that's true,	Ну, це правда,
+I guess, but people	мабуть, але люди
+change! Besides, we got	змінюються! До того ж ми
+that idea from a comic book!	взяли ту ідею з коміксу!
+Well, if he apologizes first,	Що ж, якщо він першим вибачиться,
+I guess I better forgive him.	мабуть, мені краще його пробачити.
+Because Digotz said	Бо Дігоц сказав,
+that he'll be coming	що зайде
+by in a few days.	за кілька днів.
+What?! He's really coming	Що?! Він справді прийде
+here? What for? It's too late	сюди? Навіщо? Уже запізно
+to patch things up! Still, I'd be	все залагоджувати! Але я був би
+a real prick if I didn't see him. Alright, fine! I'll teach that guy	справжнім покидьком, якби не зустрівся з ним. Гаразд, добре! Я провчу того хлопця,
+a lesson once he's here!	щойно він тут з'явиться!
+And, um, gimme that	І, е-е, дай-но мені той
+journal! I'm gonna read	щоденник! Я прочитаю
+more of it so I can make	ще, щоб посміятися
+fun of Digotz. Bwahahaha!	з Дігоца. Буа-ха-ха-ха!
+But yeah, um, thanks. Not	Але так, е-е, дякую. Не
+that I'm grateful or anything.	те щоб я був вдячний чи щось таке.
+So, uh, I guess	Тож, е-е, мабуть,
+I'll see you later.	до зустрічі.
+Um, now I gotta get	Е-е, тепер мені треба
+ready for something.	до дечого підготуватися.
+^333333(But not to see Digotz!)^000000	^333333(Але не до зустрічі з Дігоцом!)^000000
+Arrrrgh! Whenever I hear	А-а-аргх! Щоразу, як я чую
+about that Digotz, I get so	про того Дігоца, я так
+peeved! Is that guy giving	бішуся! Він що, мене
+me the brushoff just because	ігнорує лише тому, що
+I'm not a rich guy like he is?!	я не такий багатій, як він?!
+I can't...	Я не можу...
+I can't even beat him up	Я навіть не можу як слід
+all properly because of	його відлупцювати через
+all those freakin' guards!	усіх цих клятих вартових!
+Arrrrrrrgh! Man, where's	А-а-а-а-аргх! Чорт, де
+Benkaistein when I need him?	Бенкайштайн, коли він мені потрібен?
+RrrrRrrrr....	Р-р-р-р-р-р....
+RrrrrRRRrrRR....	Р-р-р-Р-Р-Р-р-р-Р-Р....
+GGGGGRRRRR...	ГГГГГРРРРР...
+^3355FFUh oh...	^3355FFОй-ой...
+It looks like Maku	Схоже, Маку
+is starting to rage	починає шаленіти
+just a bit too much.^000000	трохи занадто.^000000
+Gggrrrr...	Гггрррр...
+GRAAAAAAAAH~!	ГРА-А-А-А-А-А-А-АХ~!
+Who the hell does he	За кого він себе в біса
+think he is, telling me	має, кажучи мені
+all sorts of crap!? Digotz,	всіляку дурню!? Дігоце,
+you're not getting away	тобі це так не минеться!
+with this! Gonna wreck you!!	Я тебе розмажу!!
+^3355FFMaku's seething quickly	^3355FFКипіння Маку швидко
+explodes into pure, violent	вибухає чистою, несамовитою
+rage. You manage to calm	люттю. Тобі зрештою вдається
+him down after a while, but	його заспокоїти, але ти
+barely keep yourself from	ледве вберігся, щоб не
+getting killed in this outburst.^000000	загинути в цьому спалаху.^000000
+^333333*Pant pant* *Whew~*^000000	^333333*Пих пих* *Фух~*^000000
+D-don't worry, I've got	Н-не хвилюйся, я вже
+a grip on myself now.	взяв себе в руки.
+Thanks for not letting me	Дякую, що не дав мені
+get too crazy. Times like	надто збожеволіти. У такі
+this, I really miss ^FF0000Benkaistein^000000.	часи мені справді бракує ^FF0000Бенкайштайна^000000.
+Benkaistein would always	Бенкайштайн завжди
+make sure that I'd stay out	стежив, щоб я не встрявав
+of fights. I really miss that	у бійки. Я дуже сумую за
+guy. Still, he ain't around...	тим хлопцем. Але його немає поруч...
+Damn those guards!	Кляті вартові!
+If they weren't there,	Якби не вони,
+I could just go over and	я міг би просто піти
+kick Digotz's ass! I swear,	й надавати Дігоцу по дупі! Клянуся,
+if it weren't for them...!	якби не вони...!
+What the hell are you	Якого біса ти
+still doing around here?	досі тут робиш?
+You must have better things	У тебе, мабуть, є кращі справи,
+to do than talk to a ruffian	ніж балакати з таким шибеником,
+like me or that snobby and	як я, чи з тим пихатим і
+totally prickish Digotz.	геть мерзенним Дігоцом.
+I spoke to Digotz again.	Я знову говорив із Дігоцом.
+He told me to give you a	Він попросив передати тобі
+message, but I'm not sure th--	повідомлення, але я не певен, що--
+That no-good bastard	У того нікчемного покидька
+has a message for me?!	є для мене повідомлення?!
+Oh, I'm soooo honored~	О, яка ве-е-елика честь~
+Tell me what that fink	Кажи, що цей щур
+has to say, line by line!	передав, рядок за рядком!
+''Hopeless bastard?!''	«Безнадійний покидьок?!»
+Well, at least he had	Що ж, принаймні йому
+the stomach to say that.	вистачило духу це сказати.
+Through somebody else	Хоч і через когось
+anyway! What else'd he say?!	іншого! Що ще він сказав?!
+''Stubborn jerk?!''	«Впертий бовдур?!»
+Takes one to know one,	Хто б казав,
+bastard! Why I oughta--	покидьку! Та я тобі--
+Grrr! What'd he say next?!	Гррр! Що він сказав далі?!
+Three lunches?!	Три обіди?!
+I treated that guy to	Я пригощав того типа
+lunch, like, fifteen times!	обідом разів п'ятнадцять!
+I tell you, the guy does not	Кажу тобі, цей тип не
+know the meaning of friendship!	знає, що таке дружба!
+What else did that moron say?!	Що ще сказав той дурень?!
+Me, apologize?!	Мені вибачатися?!
+He should be on his hands	Це він має на колінах
+and knees begging for my	благати мене
+frickin' forgiveness! That...	про кляте прощення! Той...
+That selfish no-good stupid...	Той егоїстичний нікчемний дурний...
+W-what else did he tell you?!	Щ-що ще він тобі сказав?!
+''Who cares what I think?!''	«Кому яке діло, що я думаю?!»
+GRRRAAAH~!! Who cares	ГРРРААААХ~!! Кому яке діло,
+what he thinks!! ^333333*Pant Pant*^000000	що думає він!! ^333333*Пих Пих*^000000
+I'm gonna murderlize that	Я замочу цього
+dumb creep! He can't possibly	дурного покидька! Він не зможе
+make me angrier than I am now!	розлютити мене більше, ніж зараз!
+That's it.	Усе.
+It's decided. The	Вирішено. Коли
+next time I see Digotz,	наступного разу побачу Дігоца,
+I'm gonna plaster his	розмажу його
+face all over the floor.	пику по всій підлозі.
+Wha...? I dunno if Digotz	Що...? Не знаю, чи Дігоц
+would say something like	сказав би щось
+that. You sure you heard	таке. Ти певен, що добре
+him carefully enough? It's	його розчув? Минуло
+been a while, but I know	багато часу, але я знаю,
+how Digotz talks, man.	як говорить Дігоц, чуваче.
+Man, I need to blow off some	Чорт, мені треба випустити
+steam! Sure, me and Digotz	пару! Так, ми з Дігоцом
+were buds before and maybe	колись були друзями, і, може,
+we might seem like friends now,	ми й зараз здаємося друзями,
+but not anymore, though we used	але вже ні, хоча колись ми були
+to be closer than this. Argh!	ближчими, ніж зараз. Аргх!
+Don't get me wrong, I don't	Не зрозумій неправильно, я не
+miss the guy or anything like	сумую за ним чи щось таке,
+that and I don't feel sorry about	і мені не шкода через
+what happened. But if he ever	те, що сталося. Але якби він колись
+came to apologize to me, I'd	прийшов вибачитися, я б,
+probably accept, you know.	мабуть, прийняв, знаєш.
+Well, after thinking	Ну, подумавши,
+about it, of course.	звісно.
+I mean, I'm not the one	Тобто це не я
+holding a grudge. It's all	тримаю образу. Це все
+that guy's fault! Sheeeesh!	той тип винен! Ох-х-х!
+doing back over here?	робиш тут знову?
+I thought I recommended	Я ж радив тобі
+going over to check out	сходити оглянути
+Uptown Lighthalzen. This	Верхнє місто Lighthalzen. Це
+place is pretty run-down...	місце досить занедбане...
+I actually met Digotz and...	Насправді я зустрів Дігоца і...
+You what...?!	Ти що...?!
+You saw my old pal,	Ти бачив мого старого друга,
+Digotz?! Er, I mean,	Дігоца?! Е-е, тобто
+Mister Alexander Digotz,	пана Александра Дігоца,
+who usedta be my buddy,	який колись був моїм другом,
+but obviously not anymore.	але, очевидно, більше ні.
+Sure, we were real close	Так, колись ми були дуже
+at one time, but that was	близькі, але це було
+too long ago. It's been a	надто давно. Ми вже давно
+long time since we hung	не тусувалися разом, і він,
+out and he probably hates	мабуть, ненавидить мене за
+my penniless guts and...	мою бідність і...
+Crud, just listen to	Тьху, ти тільки послухай
+me, I sound like a wuss.	мене, я звучу як слабак.
+I don't miss Digotz! In fact,	Я не сумую за Дігоцом! Власне,
+I hate the guy, one hundred	я ненавиджу цього типа на сто
+percent! The next time I see	відсотків! Наступного разу, коли побачу
+him, I'll beat him to a pulp!	його, я його відлупцюю до півсмерті!
+Hey, you're one of	Гей, ти ж один із
+those adventurers, eh?	тих шукачів пригод, га?
+Welcome to the ghetto.	Ласкаво просимо в нетрі.
+Nothing too adventurous	Пригод тут не надто багато,
+here, but hey, you can	але, гей, можеш
+explore all you want.	досліджувати скільки хочеш.
+I don't know if you know,	Не знаю, чи ти знаєш,
+but actually, the people who	але насправді людям, які
+live here ain't allowed to	тут живуть, не дозволено
+explore this whole city. It's	ходити по всьому місту. Про це
+kind of taboo to talk about,	якось не прийнято говорити,
+but what do I care, right?	але що мені з того, так?
+Yeah, basically the rich	Так, загалом багаті
+people here are too afraid	тут надто бояться,
+of the poor people comin' to	що бідні прийдуть до
+see them, so the security in	них, тож охорона в
+this city is pretty tight! Those	цьому місті досить сувора! Ці
+upper class guys are trash...	типи з вищого класу — покидьки...
+I didn't used to think	Я не завжди так
+this way. I actually used	думав. У мене навіть був
+to have a pretty rich friend	досить багатий друг,
+till I found out he's not all	поки я не з'ясував, що він не такий
