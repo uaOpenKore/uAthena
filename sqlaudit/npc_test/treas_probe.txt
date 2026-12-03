@@ -1,0 +1,21 @@
+// treasure_e2e.py probe: 20 s after start it reports the chests of prtg_cas01 / arug_cas01; if the file
+// e2e flag $@treas_fire is set by the test via mapreg $treas_fire, it first fires the daily spawn events.
+-	script	TreasProbe	-1,{
+OnInit:
+	initnpctimer;
+	end;
+OnTimer20000:
+	stopnpctimer;
+	debugmes "TREASPROBE start pt01=" + mobcount("prtg_cas01.gat","Treasure_Pt01::OnDied") + " ar01=" + mobcount("arug_cas01","Manager#aru01_02::OnTreasureDied") + " box=" + $boxNumPt01 + " tr=" + $treasure_arug_cas01;
+	if ($treas_fire == 0) end;
+	set $treas_fire, 0;
+	set $@treas_fired, 1;
+	donpcevent "TreasSpawn::OnClock0016";
+	donpcevent "Manager#aru01_02::OnClock0001";
+	initnpctimer;
+	end;
+OnTimer3000:
+	if ($@treas_fired == 0) end;
+	debugmes "TREASPROBE fired pt01=" + mobcount("prtg_cas01.gat","Treasure_Pt01::OnDied") + " ar01=" + mobcount("arug_cas01","Manager#aru01_02::OnTreasureDied") + " box=" + $boxNumPt01 + " tr=" + $treasure_arug_cas01;
+	end;
+}
