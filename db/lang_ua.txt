@@ -45371,3 +45371,603 @@ He's at the east of the camp.	Він на схід від табору.
 ...Welcome back.	...З поверненням.
 Oh, you don't have to tell me what my brother said,	О, можеш не казати, що сказав мій брат,
 because someone from his side already came by. His report really impressed management, huh?	бо хтось із його боку вже заходив. Його звіт справді вразив керівництво, еге ж?
+Yes, that's my brother......	Так, це мій брат......
+...Anyways, one of the soldiers that captured Nepentheses for me has given me some interesting information.	...Хай там як, один із солдатів, що ловили для мене Nepenthes, розповів цікаве.
+Over the eastern bridge, he found a new type of monster.	За східним мостом він знайшов новий вид монстра.
+According to his description, the monster is suspected to be a member of the long-haired Cat family. I'd like to see it with my own eyes, but...	Судячи з опису, цей монстр, імовірно, з родини довгошерстих котів. Хотів би я побачити його на власні очі, але...
+As you know, I'm not yet ready to face any types of monsters in this world...	Як ти знаєш, я ще не готовий зустрічатися з будь-якими монстрами цього світу...
+Can you escort me while I'm studying that species?	Можеш супроводжувати мене, поки я вивчаю цей вид?
+Please, I'm begging you!	Будь ласка, благаю!
+Then I'd better pack my stuff right away...	Тоді мені краще одразу зібрати речі...
+It won't take long. Can you please go wait for me over the eastern bridge?	Це недовго. Можеш, будь ласка, почекати мене за східним мостом?
+Don't... Don't go too far from the bridge!	Не... Не відходь далеко від мосту!
+Oh.........	Ох.........
+I'll pack my stuff and follow you. Can you please go wait for me over the rightward bridge?	Я зберу речі й піду за тобою. Можеш, будь ласка, почекати мене за правим мостом?
+- Rumis is hurriedly packing his stuff. -	- Руміс квапливо збирає речі. -
+Apparently, an extremely intelligent creature inhabits Ash Vaccum.	Схоже, в Ash Vacuum живе надзвичайно розумна істота.
+An explorer went over the rightward bridge to find some wood. In the darkness, something really big rushed at him from far away.	Один дослідник пішов за правий міст по дрова. У темряві щось дуже велике кинулося на нього здалеку.
+When he came back to his senses, there was nothing but a tricorn hat left on the ground.	Коли він отямився, на землі лишився тільки трикутний капелюх.
+The tricorn is woven in a way that was never introduced to Midgard, and its materials are also unidentifiable.	Капелюх сплетений так, як у Мідгарді ніколи не плели, і з невідомих матеріалів.
+Does it mean another race of human resides here? Would they be fairies or something else?	Невже тут живе інша раса людей? Може, феї чи хтось інший?
+What if they've detected us and tried to drive us away... Wah!	А що як вони нас помітили й хочуть прогнати... Ва!
+Even thinking of them send chills down on my spine! Can you please go check what kind of races reside at the end of the land over the rightward bridge?	Від самої думки про них мороз по шкірі! Можеш, будь ласка, глянути, які раси живуть на краю землі за правим мостом?
+I want to know if they're friendly or hostile to us.	Хочу знати, дружні вони до нас чи ворожі.
+Welcome back. Did you find out about them?	З поверненням. Ти дізнався про них?
+Well, let's see...	Ну, подивімося...
+The owner of the tricorn hat	Власник трикутного капелюха
+is a monster called...	— це монстр на ім'я...
+^FF0000Tatacho^000000	^FF0000Tatacho^000000
+The size of Tatacho is about...	Розмір Tatacho приблизно...
+Tatachos are usually sitting on the ground, but they roll around if their body temperature goes down too low because of the cold weather.	Tatacho зазвичай сидять на землі, але котяться, якщо через холод температура їхнього тіла падає надто низько.
+About that tricorn hat, I've concluded, based on my opinion about their appearance and their movement patterns, that it is not active or productive at all:	Щодо того капелюха: судячи з їхнього вигляду й поведінки, я дійшов висновку, що вони зовсім не активні й нічого не виробляють:
+They are not intelligent enough to produce a sophisticated hat like that.	Вони недостатньо розумні, щоб зробити такий витончений капелюх.
+You now sound like me... I guess I've stained you with my academic manner of speech. Oh, I'm not saying it is bad, but...	Тепер ти говориш як я... Мабуть, я заразив тебе своєю науковою манерою мови. Ой, я не кажу, що це погано, але...
+Anyways, according to your conclusion, the hat must have been given to them by someone else, or they could have picked it up after another creature dropped it.	Хай там як, за твоїм висновком, капелюх їм хтось дав, або вони підібрали його, коли його впустила інша істота.
+Thank you for such valuable information.	Дякую за таку цінну інформацію.
+It's enough to write a report.	Цього досить, щоб написати звіт.
+I should make a brief report and then submit it to management. Hopefully, a new monster scholar after me will do a better job in actually studying them.	Напишу короткий звіт і подам керівництву. Сподіваюся, новий учений-монстролог після мене краще їх вивчить.
+There are many cold places in my country, the Schwaltzvalt Republic, but none are as cold as this place. This weather is freezing my senses, dulling my passion toward my studies.	У моїй країні, Республіці Schwaltzvalt, багато холодних місць, але жодне не таке холодне, як це. Ця погода морозить мої чуття, остуджує мою пристрасть до досліджень.
+I shall go back home faster than anyone else in this camp. I'm tired of this world...	Я повернуся додому швидше за всіх у цьому таборі. Я втомився від цього світу...
+I really appreciate it	Я дуже вдячний
+I'll repay your favor as soon as I go back home.	Я віддячу тобі, щойно повернуся додому.
+I hope you'll make yourself known in Ash Vacuum with your great accomplishments.	Сподіваюся, ти прославишся в Ash Vacuum своїми великими звершеннями.
+Can you please go check what kind of races reside at the end of the land over the rightward bridge? I want to know if they're friendly or hostile to us.	Можеш, будь ласка, глянути, які раси живуть на краю землі за правим мостом? Хочу знати, дружні вони до нас чи ворожі.
+Rumis! Come see this!	Румісе! Глянь сюди!
+... What's all the fuss?	... Що за шум?
+I feel so down because I cannot go back to my own country...	Мені так сумно, бо я не можу повернутися на батьківщину...
+I found this on a monster at the Splendide Area.	Я знайшов це на монстрі в районі Splendide.
+It's a mysterious monster with grass grown over it's body!	Це загадковий монстр, на тілі якого росте трава!
+Oeh... body with grass grown over it?	Ое... тіло, на якому росте трава?
+No, no. I'm not interested with it.	Ні, ні. Мене це не цікавить.
+Let me see the horn you brought back.	Покажи ріг, який ти приніс.
+Okay.....	Гаразд.....
+Hah....?	Га....?
+... This is amazing.	... Це дивовижно.
+... It's actually almost identical to the Manuk Field area Hillsrion horn.	... Він майже такий самий, як ріг Hillsrion із поля Manuk.
+Could they be related?	Може, вони родичі?
+Or has it evolved?	Чи він еволюціонував?
+What about evolution due to the enviromental changes?	А як щодо еволюції через зміни середовища?
+... What do you mean by that?	... Що ти маєш на увазі?
+Do you mean that the changes made their physical appearance evolved?	Хочеш сказати, що через зміни змінився їхній зовнішній вигляд?
+Yes... That is right. Maybe like that! Hehe.	Так... Саме так. Може, саме так! Хе-хе.
+- You told Rumis about the mutated plant that you heard about from Botanist Terris -	- Ти розповів Румісу про мутовану рослину, про яку почув від ботаніка Терріса -
+Hoho... this is interesting.	Хо-хо... цікаво.
+If there are those special... miracle energy filling devices, I guess.. it can cause those monsters to mutate.	Якщо є ті особливі... пристрої, що наповнюють чудодійною енергією, гадаю... вони можуть змушувати монстрів мутувати.
+But, who setup that device?	Але хто встановив той пристрій?
+That I do not know. Hehe.	Цього я не знаю. Хе-хе.
+Human devices cause these mutations... other than Tendrilrion, there may be other things alike aswell..	Людські пристрої викликають ці мутації... крім Tendrilrion, можуть бути й інші подібні..
+... I would like to know.	... Хотів би я знати.
+But, I have to go back to my country now. The management should be giving me my order to go back, my researches are worthless now.	Але тепер мені треба повертатися на батьківщину. Керівництво має дати мені наказ повертатися, мої дослідження тепер нічого не варті.
+My brother seems to like this place.	Моєму братові, схоже, тут подобається.
+He spents a lot of time here...	Він проводить тут багато часу...
+But, I guess everyone has their own life.	Але, мабуть, кожен має своє життя.
+Perhaps if my brother can... understands this younger brother a little, I won't ask for any other things anymore...	Може, якби брат хоч трохи... зрозумів свого молодшого брата, я б більше нічого не просив...
+What will others think of me when I go back to Midgard?	Що подумають про мене інші, коли я повернуся до Мідгарду?
+But still, thank you, at least I can still talk to another human. ...Thank you.	Але все ж дякую, принаймні я ще можу поговорити з іншою людиною. ...Дякую.
+If after this can stay here, please take care of my brother.	Якщо після цього лишишся тут, будь ласка, подбай про мого брата.
+If this area can be developed, by that time I will...	Якщо цю місцевість освоять, на той час я...
+- Rumis Block laid his hand out shyly, but then backed off -	- Руміс Блок сором'язливо простягнув руку, але потім відсмикнув -
+- You pat his shoulder gently, it's worrying that Rumis is not able to return to his country. -	- Ти лагідно поплескуєш його по плечу; тривожно, що Руміс не може повернутися на батьківщину. -
+...I submitted the report to the management, but they have not yet ordered me to go back home...	...Я подав звіт керівництву, але мені досі не наказали повертатися додому...
+*Sigh* I guess nothing's as easy as I'd hoped....	*Зітхає* Мабуть, ніщо не буває таким простим, як хотілося б....
+Rumis seems anxious.	Руміс, схоже, неспокійний.
+If only I can go back to Rune Midgard....	Якби ж я міг повернутися до Rune Midgard....
+[Botanist]	[Ботанік]
+This new land!	Ця нова земля!
+Undiscovered life!	Невідкрите життя!
+Everything about this world excites me.	Усе в цьому світі мене захоплює.
+Oh, okay... Ah-hah!	О, гаразд... А-га!
+This is how it goes...	Ось як воно...
+Express your displeasure.	Висловити невдоволення.
+Agree with him.	Погодитися з ним.
+Your excitement agitates me.	Твій захват мене дратує.
+Err? Ahahahaha!	Е? А-ха-ха-ха-ха!
+Oh, come on! I'm just being happy.	Ой, та годі! Я просто радію.
+By the way, is there anything I can help you with?	До речі, чим можу допомогти?
+I agree. There's so much to see around here!	Згоден. Тут стільки всього можна побачити!
+Ahahaha!	А-ха-ха-ха!
+Nice to meet you, my friend.	Радий знайомству, друже.
+So, is there anything I can help you with?	То чим можу допомогти?
+Your brother wanted me to send this to you. Maybe it'll help with your study.	Твій брат хотів, щоб я передав тобі це. Може, допоможе з дослідженням.
+- You have given the Nepenthes Specimen to the botanist. -	- Ти віддав ботанікові Nepenthes Specimen. -
+Oh...? Isn't this?!	О...? Хіба це не?!
+...Well, I've got a ton of samples of this specimen. Sorry.	...Що ж, у мене тонна таких зразків. Вибач.
+- He points at a pile of specimens in the tent. -	- Він показує на купу зразків у наметі. -
+Still, I'm impressed. I always thought my brother could never do anything on his own. But look, he was able to collect a Nepenthes specimen.	Та все ж я вражений. Я завжди думав, що мій брат нічого не може зробити сам. Але дивись, він зміг зібрати зразок Nepenthes.
+Then again, I had this strong feeling that someone has helped him.	Хоча я сильно відчував, що йому хтось допоміг.
+That someone was probably you, right?~	Цим кимось, певно, був ти, так?~
+Either way, I don't care.	Хай там як, мені байдуже.
+I'm just happy that he cares about me...	Я просто радий, що він про мене дбає...
+Why do you think that?	Чому ти так думаєш?
+Can't you just thank him for trying to help you?	Хіба не можна просто подякувати йому за бажання допомогти?
+Well, you must forget that he and I are twins.	Ну, ти, мабуть, забув, що ми з ним близнюки.
+We are spiritually connected to each other.	Ми духовно пов'язані.
+Usually twins share the same feelings and ideas, I can see what he does or thinks if I try hard.	Зазвичай близнюки мають ті самі почуття й думки, і якщо постараюся, я бачу, що він робить чи думає.
+Let me see what Rumis is doing right now... Oh, he's picking his nose with his left hand and eating a slice of bread with his right.	Гляньмо, що зараз робить Руміс... О, він колупається в носі лівою рукою, а правою їсть шматок хліба.
+God, how disgusting!	Боже, яка гидота!
+Go check Rumis if it's true.	Перевірити, чи це правда, у Руміса.
+Do not trust his word.	Не вірити його словам.
+Muhahaha!	Му-ха-ха-ха!
+Let me guess, you want to go check Rumis to see if I'm telling the truth. Am I wrong?	Дай вгадаю: ти хочеш піти до Руміса й перевірити, чи я кажу правду. Я помиляюся?
+Hahahaha! Sorry, but I lied. I mean, remote vision? Because we're twins?	Ха-ха-ха-ха! Вибач, я збрехав. Тобто бачення на відстані? Бо ми близнюки?
+God, you're so funny. Hahaha~	Боже, ти такий кумедний. Ха-ха-ха~
+You please me, just like the new creatures blooming on the World Tree.~	Ти тішиш мене, як нові створіння, що розквітають на Світовому дереві.~
+Oh,	О,
+won't you cut me some slack? I was just joking to melt the ice.	не будь до мене такий суворий? Я просто жартував, щоб розтопити лід.
+This world is too barren and tough to live without good humor and jokes, you know?	Цей світ надто суворий і непривітний, щоб жити без доброго гумору й жартів, розумієш?
+Anyways, as I said, I've got a lot of Nepenthes specimens.	Хай там як, як я казав, у мене багато зразків Nepenthes.
+But I'll gratefully take this pretentious gift of his.	Але я з вдячністю прийму цей його пихатий дарунок.
+This may be an unexpected question, but... Are you interested in meeting dangerous girls playing on a field?	Може, це несподіване запитання, але... Хочеш познайомитися з небезпечними дівчатами, що граються в полі?
+Dangerous girls?	Небезпечними дівчатами?
+Yes, femme fatales!	Так, фатальними жінками!
+I've seen girls that are so beautiful.	Я бачив таких гарних дівчат.
+They're too dangerous to get close, but that's what make them so irresistibly attractive. Do you understand what I'm saying?	До них небезпечно підходити, але саме це робить їх такими непереборно привабливими. Розумієш, про що я?
+It's... Hard to say.	Це... Важко сказати.
+Have you explored the area over the bridge at the right side of the united expedition camp?	Ти розвідував місцевість за мостом праворуч від табору об'єднаної експедиції?
+Then you know the area is so cold that it'll instantly freeze your heart.	Тоді ти знаєш, що там так холодно, що серце миттю замерзає.
+You should go across the leftward bridge, you'll be surprised to see what's ahead of you.	Перейди лівий міст — здивуєшся тому, що побачиш.
+It's yet to be known how such a thing can happen.	Досі невідомо, як таке може бути.
+I suppose I don't have the words to really describe such an amazing scene.	Мабуть, у мене немає слів, щоб справді описати таку дивовижну картину.
+I'll send a message to the garrison for you. Why don't you go see it with your own eyes? You won't be disappointed!	Я пошлю повідомлення гарнізону для тебе. Чому б тобі не побачити все на власні очі? Не розчаруєшся!
+Of course, I'm offering such an extraordinary service because there's something I want in return. Ahahaha!	Звісно, таку незвичайну послугу я пропоную, бо хочу дещо натомість. А-ха-ха-ха!
+...Truth be told, I'm having some trouble. And I need someone to help me.	...Правду кажучи, у мене проблеми. І мені потрібен хтось на допомогу.
+For now, you should go across the leftward bridge. Speak to a guard over there, and then just go ahead.	Поки що перейди лівий міст. Поговори там із вартовим, а далі просто йди.
+A group of beautiful girls will welcome you. I hope you'll enjoy having a conversation with them. Maybe you'll get to understand the mystery of nature.	Тебе зустріне гурт гарних дівчат. Сподіваюся, тобі сподобається з ними поговорити. Може, ти зрозумієш таємницю природи.
+Yes, I only need... ^3131FF30^000000 of them.	Так, мені потрібно лише... ^3131FF30^000000 штук.
+Welcome back! How was it?	З поверненням! Ну як?
+It was amazing, wasn't it?	Дивовижно, правда?
+On the right side of this united expedition camp,	Праворуч від цього табору об'єднаної експедиції
+we have a land surrounded by roaring blizzards.	земля, оточена ревучими хуртовинами.
+And on the other side,	А з іншого боку —
+we have a peaceful green land	мирна зелена земля,
+where we can enjoy Mother Nature's warm embrace.	де можна насолоджуватися теплими обіймами Матері-Природи.
+Two completely different worlds coexist	Два зовсім різні світи існують
+within a short distance of each other.	за кілька кроків один від одного.
+Where else can you see such amazing contrasts at a glance?	Де ще з одного погляду побачиш такі дивовижні контрасти?
+I'm curious to know all secrets about this world.	Мені цікаво знати всі таємниці цього світу.
+I'm so excited that I can't hide it!	Я такий схвильований, що не можу цього приховати!
+What a mysterious world this is!	Який загадковий світ!
+Yes, it is...	Так, справді...
+Actually I'm here to study this strange phenomenon.	Власне, я тут, щоб вивчати це дивне явище.
+To understand the environmental conditions,	Щоб зрозуміти умови середовища,
+including temperature and humidity,	зокрема температуру й вологість,
+5.....and check the families and growth of plants,	5.....і перевірити родини та ріст рослин,
+I've installed several special environmental meters	я встановив кілька особливих вимірювачів середовища
+in this area.	у цій місцевості.
+Unfortunately, some evil monsters	На жаль, якісь злі монстри
+keep destroying the precious meters	постійно трощать цінні вимірювачі
+with their ^3131FFHeinous Hoops^000000!	своїми ^3131FFмерзенними копитами^000000!
+The culprits are called Cornus.	Винуватців звуть Cornus.
+I'd like to ask you to teach them not to destroy my devices again.	Прошу тебе провчити їх, щоб більше не трощили мої пристрої.
+How'd you like to hunt ^3131FF10 of them^000000 to set an example? Good luck!	Як щодо того, щоб убити ^3131FF10 із них^000000 для науки? Удачі!
+Hopefully the Cornuses have learned their lesson, and won't touch my special environmental meters anymore.	Сподіваюся, Cornus засвоїли урок і більше не чіпатимуть мої особливі вимірювачі середовища.
+Oh Karyl, while you were away, I received an interesting report from one of my research machines that remained intact.	О, Karyl, поки тебе не було, я отримав цікавий звіт від однієї з дослідницьких машин, що вціліла.
+According to the report, The original weather condition of Ash Vacuum is cold and dry, just like the land on the right side.	Згідно зі звітом, природна погода Ash Vacuum — холодна й суха, як на землі праворуч.
+That means, somebody has artificially cultivated the leftward land.	Отже, хтось штучно обробив землю ліворуч.
+Do you remember seeing strange mushroom shaped buildings everywhere in the fields?	Пам'ятаєш, на полях скрізь дивні будівлі у формі грибів?
+I suspect it to be an environmental purifier that converts barren land into lush, green fields.	Підозрюю, що це очищувач середовища, який перетворює пустку на буйні зелені поля.
+Let me show you.	Зараз покажу.
+Please take this rotting plant stem,	Будь ласка, візьми цей гнилий стебель рослини,
+I'll meet you at the environmental purifier standing right next to the leftward bridge on the other side.	зустрінемося біля очищувача середовища, що стоїть просто біля лівого мосту на тому боці.
+Cornuses are breaking my special environmental meters!	Cornus трощать мої особливі вимірювачі середовища!
+Please show them the power of Midgardians!	Будь ласка, покажи їм силу мідгардців!
+I submitted a report to upper management.	Я подав звіт вищому керівництву.
+I haven't received any response, but I'm sure they'll be as excited as I am once they read the report. Woohoo!	Відповіді ще не отримав, але певен, що вони схвилюються не менше за мене, щойно прочитають звіт. Ух-ху!
+[Camp Guard]	[Вартовий табору]
+Stop!	Стій!
+You're about to enter an area that has not been fully explored.	Ти збираєшся увійти в зону, яку ще не повністю досліджено.
+Only personnel--researchers and explorers--authorized by United Midgard and the garrison are allowed to enter the danger zone.	У небезпечну зону дозволено входити лише персоналу — дослідникам і розвідникам, — уповноваженому United Midgard і гарнізоном.
+Your cooperation is appreciated.	Дякуємо за співпрацю.
+Oh, I was informed of your arrival by Mr. Diego.	О, пан Дієго повідомив мене про твій прихід.
+You may pass.	Можеш проходити.
+Please be careful out there.	Будь ласка, будь обережний.
+If you encounter any threats or strange phenomenon, then please don't hesitate to report to us at the garrison.	Якщо натрапиш на загрози чи дивні явища, не вагаючись повідомляй нам у гарнізон.
+Oh, I was informed of your arrival by Mr. Lugen.	О, пан Люґен повідомив мене про твій прихід.
+I've come to help with some research.	Я прийшов допомогти з дослідженням.
+I want to stay.	Хочу лишитися.
+That 'fraidy-- Wah! I'm sorry!	Той боягу... Ва! Вибач!
+I didn't mean to say that... And I completely understand that he hasn't been able to adapt himself to new surroundings.	Я не те хотів сказати... І я цілком розумію, що він досі не звик до нового оточення.
+So, you're here to assist Mr. Rumis Block, huh?	Отже, ти тут, щоб допомагати панові Румісу Блоку, так?
+You may pass. If you encounter any threats or strange phenomenon, then please don't hesitate to report to us at the garrison.	Можеш проходити. Якщо натрапиш на загрози чи дивні явища, не вагаючись повідомляй нам у гарнізон.
+No, you can't. Please return to the expedition camp.	Ні, не можна. Будь ласка, повертайся до табору експедиції.
+Let me move to the next zone.	Пропусти мене в наступну зону.
+I want to stay here.	Хочу лишитися тут.
+Oh, I was informed of your arrival by Mr. Terris.	О, пан Терріс повідомив мене про твій прихід.
+This is it.	Ось воно.
+Look.	Дивись.
+You can tell the pileus is creating drops of light which drip to the ground.	Бачиш, шапинка створює краплі світла, що стікають на землю.
+Please try to plant the rotting stem in the ground.	Будь ласка, спробуй посадити гнилий стебель у землю.
+It's sprouted! That shoot looks healthy!	Проріс! Паросток виглядає здоровим!
+This giant mushroom, otherwise known as an Environmental Purifier, not only brings dying plants back to life, but also stimulates their growth.	Цей гігантський гриб, він же Очищувач середовища, не тільки повертає до життя рослини, що гинуть, а й прискорює їхній ріст.
+Isn't it amazing?!	Хіба не дивовижно?!
+This finding will surely stir up the academic world.	Це відкриття неодмінно сколихне науковий світ.
+Now, I should get back to work. I need to write a report based on my study results.	Тепер мені треба повертатися до роботи. Треба написати звіт за результатами дослідження.
+I can't wait to see how the expedition management will react to my report. Hahaha~	Не можу дочекатися, як керівництво експедиції відреагує на мій звіт. Ха-ха-ха~
+Oh, right... Rumis!	О, точно... Руміс!
+Can you please tell him that I've received his Nepenthes specimen safely?	Можеш, будь ласка, сказати йому, що я цілим отримав його зразок Nepenthes?
+And don't forget to tell him that I've produced great research results. That'll make him cry like a baby. Hahahaha!	І не забудь сказати, що я отримав чудові результати досліджень. Він розреветься, як немовля. Ха-ха-ха-ха!
+- You dug a hole into the ground, planted the rotting stem, and then watered it. -	- Ти викопав ямку, посадив гнилий стебель і полив його. -
+- Ssshuhhhh -	- Ш-ш-ш-у-у -
+- Something is growing out of the dirt. -	- Щось проростає із землі. -
+This is it! Come to the small tree in the southeast direction!	Ось воно! Іди до маленького дерева на південному сході!
+Knock, knock. Are you here?	Тук-тук. Ти тут?
+- Something is making loud noise near the top of the tree. -	- Щось голосно шумить біля верхівки дерева. -
+...Oh, yes. Yes!	...О, так. Так!
+Monsters were looking at me, so I climbed up this tree without even thinking!	Монстри дивилися на мене, тож я, не думаючи, виліз на це дерево!
+How can I get down now?	Як мені тепер злізти?
+Oh wait, I can see everything so clearly from here.	О, стривай, звідси все так добре видно.
+I guess staying here will be much safer and easier for studying monsters.	Мабуть, сидіти тут буде набагато безпечніше й зручніше для вивчення монстрів.
+...I'm looking at Hillsrion, the creature that people are talking about.	...Я дивлюся на Hillsrion, істоту, про яку всі говорять.
+It's covered with soft fur that reminds me of soft ice flakes floating in the air.	Він укритий м'яким хутром, що нагадує м'які пластівці льоду, які плавають у повітрі.
+...Oh, sorry.. I was just talking to myself.	...Ой, вибач.. Я просто говорив сам із собою.
+Their horns might possess a special power. And I want to have them for further research.	Їхні роги можуть мати особливу силу. І я хочу їх для подальших досліджень.
+...20 horns will be enough.	...20 рогів вистачить.
+I'd like to study Hillsrion's Horns. Please bring 20 of them for me, okay.	Я хотів би вивчити Hillsrion's Horn. Будь ласка, принеси мені 20, добре.
+...*Shiver*...	...*Тремтить*...
+Ah! You're back!	А! Ти повернувся!
+Are you okay? Their fangs look so sharp and shiny...	Ти в порядку? Їхні ікла такі гострі й блискучі...
+Oh right, you're an expert when it comes to this kind of job. Hahaha, I don't have to worry about you anymore.	Ой, точно, ти ж фахівець у таких справах. Ха-ха-ха, мені більше нема чого за тебе хвилюватися.
+Have you brought Hillsrion's Horns?	Ти приніс Hillsrion's Horn?
+Those are the horns in your hands?	Це роги в тебе в руках?
+Ho...	Хо...
+Well, they appear to be ordinary horns with a spiral pattern.	Що ж, на вигляд звичайні роги зі спіральним візерунком.
+Monsters with such horns are a dime a dozen in Midgard.	Монстрів із такими рогами в Мідгарді хоч греблю гати.
+I, however, still have no idea how Hillsrions use their horns.	Але я досі не уявляю, як Hillsrion використовують свої роги.
+If they have bad vision, they could use the horns as feelers, or... I know you don't want to hear me ramble on with my conjecture. Sorry.	Якщо в них поганий зір, вони можуть використовувати роги як щупи, або... Знаю, ти не хочеш слухати мої здогади. Вибач.
+We can call it a day for today. Thanks to you, I now feel confident enough to at least come to this tree by myself next time.	На сьогодні досить. Завдяки тобі я тепер досить упевнений, щоб наступного разу принаймні самому прийти до цього дерева.
+Let's go back to the camp. Shall we? I have something to discuss with you.	Ходімо назад до табору. Гаразд? Хочу з тобою дещо обговорити.
+You find a little creature flying in the bushes.	Ти помічаєш маленьку істоту, що літає в кущах.
+It has tiny wings on the back...	У неї на спині крихітні крильця...
+It's a fairy!	Це фея!
+[Small Fairy]	[Маленька фея]
+RLGHLRXLA TKANTLFDMS	RLGHLRXLA TKANTLFDMS
+WJACK TNAHRDNJSDMFH	WJACK TNAHRDNJSDMFH
+WLSGHKWND !!	WLSGHKWND !!
+The fairy notices you, and looks very surprised.	Фея помічає тебе й дуже дивується.
+It is saying something, but you don't understand.	Вона щось каже, але ти не розумієш.
+You should report this to the united expedition quickly.	Треба швидше повідомити про це об'єднану експедицію.
+Perhaps the guard captain of the expedition is the right person to report to.	Мабуть, краще доповісти капітанові варти експедиції.
+The surprised fairy is saying something to you, but you cannot understand fairy language.	Здивована фея щось тобі каже, але ти не розумієш мови фей.
+You have found something moving between dry branches.	Ти помічаєш, як щось рухається між сухих гілок.
+It appears to be a tree at first glance, but it turns out to be a giant that is half tree and half man.	Спершу це здається деревом, але виявляється, що це велетень — наполовину дерево, наполовину людина.
+[Tree Giant]	[Деревний велетень]
+TJDTMFJDNS CJFDI	TJDTMFJDNS CJFDI
+TKADLFDMF QKATOS	TKADLFDMF QKATOS
+EKDTLSDML DLFMADMS..	EKDTLSDML DLFMADMS..
+The giant notices you, and looks very surprised.	Велетень помічає тебе й дуже дивується.
+The surprised giant is saying something to you, but you cannot understand.	Здивований велетень щось тобі каже, але ти не розумієш.
+[Captain]	[Капітан]
+Good day. I'm here to protect the	Добрий день. Я тут, щоб охороняти
+peace and safety of explorers	мир і безпеку дослідників,
+working for United Midgard.	що працюють на United Midgard.
+Oh, nothing.	О, нічого.
+Sorry to bother you.	Вибачте, що потурбував.
+- You report your encounter with a small fairy in the Splandid area to the guard captain. -	- Ти доповідаєш капітанові варти про зустріч із маленькою феєю в районі Splendide. -
+That sounds very important.	Це звучить дуже важливо.
+It's too early to say this, but we might have to dispatch an investigation group to the area.	Казати це ще зарано, але, можливо, доведеться відправити туди дослідницьку групу.
+I'll discuss this more with the expedition management.	Я ще обговорю це з керівництвом експедиції.
+Thank you for your valuable information.	Дякую за цінну інформацію.
+- You report your encounter with a tree giant in the Manuk area to the guard captain. -	- Ти доповідаєш капітанові варти про зустріч із деревним велетнем у районі Manuk. -
+[United Research Official]	[Службовець об'єднаних досліджень]
+Hmm? What did you just say?	Гм? Що ти щойно сказав?
+I can't really hear you. Could you speak louder?	Я погано чую. Можеш говорити голосніше?
+Why are you carrying so much stuff?	Чому ти несеш стільки речей?
+Are you working out?	Тренуєшся?
+Hmmmm...mmm...	Гмммм...ммм...
+Oh! Hello there!	О! Привіт!
+You must be the adventurer from Rune Midgard.	Ти, мабуть, шукач пригод із Rune Midgard.
+We've come all the way here to keep track of Satan Morroc, but... Now it seems that's not our priority anymore... Tsk,tsk...	Ми прийшли сюди аж здалеку, щоб стежити за Satan Morroc, але... Тепер, схоже, це вже не головне... Тц-тц...
+Well, since our research group has been gathered in such haste, many of our members collide too often.	Що ж, оскільки нашу дослідницьку групу зібрали поспіхом, багато хто з членів надто часто сперечається.
+I think it's just the process of trial and error, but this really slows things down.	Гадаю, це просто метод спроб і помилок, але це дуже все гальмує.
+Alas, the head office keeps pushing me to submit a report... As if I could perform miracles!	Ох, головний офіс постійно вимагає від мене звіту... Наче я можу творити дива!
+I can't go around and meet those people myself, mediate among troubled people... This is impossible!! Unless...Unless someone helps me with that ! I need... someone...	Я не можу ходити й зустрічатися з усіма цими людьми сам, мирити тих, хто сперечається... Це неможливо!! Хіба що... Хіба що хтось мені з цим допоможе! Мені потрібен... хтось...
+- He stared at you -	- Він дивиться на тебе -
+- with sparkling -	- сяйливими -
+- eyes as if he were -	- очима, ніби -
+- demanding for help! -	- вимагаючи допомоги! -
+Eh?! Oh, my... You really shouldn't. You must be extremely busy tracking down Satan Morroc!	Га?! О, Боже... Не варто. Ти, певно, страшенно зайнятий пошуками Satan Morroc!
+But... if you say so, could I really use your help? Hahaha.	Але... якщо ти так кажеш, можна мені справді скористатися твоєю допомогою? Ха-ха-ха.
+Those researchers complain a lot these days. They're terribly stressed out and I think somebody should really listen to their problems.	Ці дослідники останнім часом багато скаржаться. У них страшний стрес, і, гадаю, хтось справді має вислухати їхні проблеми.
+Especially those dealing with document files that argue with each other so many times! You might wanna start by talking to them.	Особливо ті, що працюють із документами й без кінця сперечаються! Можеш почати з розмови з ними.
+Sounds good, huh? Please, you should go now.	Звучить добре, правда? Будь ласка, іди вже.
+And, don't worry! I'm even willing to share my snacks with you if things go well. I'm not asking this for free, you got that~?	І не хвилюйся! Якщо все піде добре, я навіть поділюся з тобою своїми смаколиками. Я ж не задарма прошу, зрозумів~?
+Aha!	Ага!
+Isn't that an invitation to the meeting?	Хіба це не запрошення на нараду?
+And...and I really get to sign this thing and approve it...? Hahaha!	І... і я справді можу це підписати й затвердити...? Ха-ха-ха!
+This, this means I need to get prepared for the meeting! Finally!	Це, це означає, що мені треба готуватися до наради! Нарешті!
+Oh, by the way, did you get a rough idea of the atmosphere of this expedition?	О, до речі, ти вже приблизно відчув атмосферу цієї експедиції?
+Normally, researchers just take their own instruments and find their own tracks of Satan Morroc.	Зазвичай дослідники просто беруть свої інструменти й самі шукають сліди Satan Morroc.
+They don't really need to cooperate with other members.	Їм не дуже треба співпрацювати з іншими.
+Howerver, things get different when it comes to document files.	Але з документами все інакше.
+Those researchers in charge of document files must contact eachother for information, and this just makes for endless work.	Дослідники, що відповідають за документи, мусять обмінюватися інформацією, і це перетворюється на нескінченну роботу.
+People can't always be perfect, so they stress out and get to arguing...	Люди не можуть завжди бути ідеальними, тож вони нервують і сперечаються...
+So... Could you do me a favor?	Тож... Зробиш мені послугу?
+As you've heard, about the 3 researchers, they don't agree with eachother too often. It's just too obvious that their meeting will turn out a disaster, and the whole research group could break down!	Як ти чув, ці 3 дослідники надто часто не згодні одне з одним. Цілком очевидно, що їхня нарада закінчиться катастрофою, і вся дослідницька група може розвалитися!
+Oh, just thinking about it scares the crap out of me.	Ох, від самої думки мені аж моторошно.
+What I'm asking is that you participate in the meeting with them and help them negotiate.	Я прошу тебе взяти участь у нараді з ними й допомогти їм домовитися.
+So, first! Can you go meet those 3 researchers and check on them to prepare for the meeting?	Тож спершу! Можеш зустрітися з цими 3 дослідниками й перевірити, як вони готуються до наради?
+How did it go?	Як усе пройшло?
+Did you talk to those researchers in charge of document files?	Ти поговорив із дослідниками, що відповідають за документи?
+Please, you should participate in the meeting and mediate them if anything goes wrong!	Будь ласка, візьми участь у нараді й помири їх, якщо щось піде не так!
+First, you should go meet those 3 researchers and check on them to prepare for the meeting. Hope they're not preparing any weapons though...	Спершу зустрінься з цими 3 дослідниками й перевір, як вони готуються до наради. Сподіваюся, вони не готують зброю...
+Ohhh, you came! How generous of you!	О-о, ти прийшов! Як великодушно з твого боку!
+The meeting's about to begin.	Нарада ось-ось почнеться.
+Whew... I think I'm too tense... My chest hurts... Aaaah.	Фух... Здається, я надто напружений... Аж у грудях болить... А-а-а.
+- Somebody's knocking -	- Хтось стукає -
+- on the door... -	- у двері... -
+Finally, the meeting's starting.	Нарешті нарада починається.
+You should come in.	Заходь.
+So, everyone's here.	Отже, усі тут.
+Let us begin our meeting.	Почнімо нараду.
+First, I need to hear the report on the process of tracking Satan Morroc.	Спершу я хочу почути звіт про те, як іде пошук Satan Morroc.
+[Ryosen]	[Рьосен]
+Alright. I'm Ryosen from Rune-Midgarts. We're certain that Satan Morroc came to this place through the crack of dimension, however, we failed to find any traces within the area we inspected.	Гаразд. Я Рьосен із Rune-Midgarts. Ми певні, що Satan Morroc потрапив сюди крізь вимірну тріщину, але в оглянутій зоні слідів не знайшли.
+The Tripartite Union is doing whatever it takes to track down Satan Morroc's whereabouts, but the research in Ash-Vacuum is very limited.	Тристоронній союз робить усе, щоб вистежити, де Satan Morroc, але дослідження в Ash Vacuum дуже обмежені.
+Supplies, reinforcements as wel as demanded goods are all insufficient, so we can't really go on.	Припасів, підкріплення й потрібних товарів не вистачає, тож ми не можемо рухатися далі.
+I've heard the assassins took action in order to find the traces of Satan Morroc, but nothing's been reported so far.	Я чув, що вбивці взялися шукати сліди Satan Morroc, але досі нічого не повідомили.
+[Hue]	[Г'ю]
+I'm Hue from the Schwartzvalt Republic.	Я Г'ю з Республіки Schwartzvald.
+We're still researching on the crack of dimension that Satan Morroc has come through, and the false data research on the noise created when moving through the crack is currently being corrected.	Ми досі досліджуємо вимірну тріщину, крізь яку пройшов Satan Morroc, а хибні дані про шум, що виникає при переході крізь тріщину, зараз виправляють.
+The real cause of this problem has yet to be found, which makes it hard for us to provide any reinforcements or other supplies.	Справжню причину проблеми ще не знайдено, тому нам важко надати підкріплення чи інші припаси.
+Ok. I see. How's it going with the research on Ash-Vacuum?	Гаразд. Зрозумів. А як іде дослідження Ash Vacuum?
+[Hansenne]	[Гансен]
+Hi, I'm Hansenne from Arunafeltz. We have conclused that his world of Ash-Vacuum is nothing related to the continent of Rune Midgard, as it is placed in a totally indipendent world dimension.	Привіт, я Гансен з Arunafeltz. Ми дійшли висновку, що світ Ash Vacuum ніяк не пов'язаний із континентом Rune Midgard, бо розташований у цілком окремому вимірі.
+The enviroment of the fields on the East and West where we can work on the research has nothing in common with the enviroment within the boundrary of the Tripartite Union's army post.	Середовище полів на сході й заході, де можна вести дослідження, не має нічого спільного із середовищем у межах табору армії Тристороннього союзу.
+I also have been reported that the ecosystem in the researched are is different.	Мені також доповіли, що екосистема в досліджених зонах інша.
+We could not go further with the research on the ecosystem due to some violent living creatures which have never been found on the Rune Midgard continent.	Ми не змогли продовжити дослідження екосистеми через агресивних живих істот, яких ніколи не бачили на континенті Rune Midgard.
+So... All in all, nothing has been clearly found. Any problems among the members of the United Research Group?	Отже... Загалом нічого певного не з'ясовано. Чи є проблеми між членами Об'єднаної дослідницької групи?
+- The room is in awkward silence for a short while... -	- У кімнаті на мить запала ніякова тиша... -
+Ha..... Hahahaha...	Ха..... Ха-ха-ха-ха...
+... Then, anything you need to request, or suggest, perhaps? Anything you want to complain about?	... Тоді, може, є якісь прохання чи пропозиції? Хтось хоче на щось поскаржитися?
+- Ryosen, who was fidgeting with -	- Рьосен, що крутив у руках -
+- his files, suddenly stops and -	- свої папки, раптом завмирає й -
+- studies the others. Then, he takes -	- придивляється до інших. Тоді він дістає -
+- out something from the bottom of -	- щось з-під -
+- the chair and puts it on the table. -	- стільця й кладе на стіл. -
+I'm.... I... The document file...	Я.... Я... Ця папка...
+Aaaaaahahhhhhhhhhhcckk!!!!!	А-а-а-а-а-ах-х-х-х-кк!!!!!
+- Hue, shocked by the sudden	- Г'ю, приголомшений раптовим
+scream, stands up frantically and	криком, різко схоплюється й
+accidentally hits and drops the	ненароком збиває та впускає
+object which Ryosen had taken out. -	річ, яку дістав Рьосен. -
+Kkkkhaaaaaaahhhhhhhh!!!	Ккккха-а-а-а-а-ах-х-х!!!
+It's the Thief Bug!!!	Це Thief Bug!!!
+- As the Official screamed, all the	- Щойно Службовець закричав, усі
+researchers of the union started to	дослідники союзу теж почали
+scream as well, and rushed out of	кричати й вибігли
+the room. -	з кімнати. -
+Hhmm, hmmmm...	Гмм, гммм...
+I really don't know what to say.	Справді не знаю, що сказати.
+I mean... I'm totally OK with other monsters, mutants or whatever, but that black evil thing... Oh, I can't stand that one...	Тобто... Мені цілком нормально з іншими монстрами, мутантами чи будь-чим, але та чорна мерзота... Ох, не можу її терпіти...
+- Knock, knock-	- Тук, тук-
+- The researchers come back into the room. -	- Дослідники повертаються в кімнату. -
+Uh-hmm! Sorry about the mess.	Кхм! Вибачте за безлад.
+I... Something urgent came up...	Я... Виникла термінова справа...
+............Aaaaaaaaahhhhhhhhh!	............А-а-а-а-а-а-ах-х-х-х-х!
+Whhhhhhaaattt!!!! What is it!!?	Щ-щ-що!!!! Що таке!!?
+The Thief Bug, Again!!!???	Знову Thief Bug!!!???
+- Except for Ryosen, the rest spring out of their seats and run hurriedly for the door. -	- Усі, крім Рьосена, зриваються з місць і кидаються до дверей. -
+My... my strawberry cake!!!	Мій... мій полуничний торт!!!
+- Ryosen picks up his strawberry cake, all squashed with some fingerprints. -	- Рьосен піднімає свій полуничний торт, геть розчавлений, із відбитками пальців. -
+Stop! Freeze, everyone!	Стійте! Ніхто не рухається!
+Move one more time and you'll be considered guilty!!	Ще хоч раз поворухнетеся — і вважатиметеся винними!!
+This cake was just fine before that evil thing appeared, and there were only 4 of us here!	Торт був цілим, доки не з'явилася та мерзота, а тут були тільки ми вчотирьох!
+One of you must be guilty of ruining my Rune-Midgart Strawberry Cake!!!	Хтось із вас винен, що зіпсував мій Rune-Midgart Strawberry Cake!!!
+I can't help checking your hands! This must be a fingerprint! It's loud and clear!! Hmm, I bet this is the mark of an index finger!	Я мушу перевірити ваші руки! Це, напевно, відбиток пальця! Чіткий і ясний!! Гм, закладаюся, це слід вказівного пальця!
+Wait a minute! Wait! Stop treating us like criminals! What is wrong with you, it's only a cake!? Don't you think you're going a little too far?	Стривай! Стривай! Годі поводитися з нами як зі злочинцями! Що з тобою, це ж лише торт!? Тобі не здається, що ти трохи перегинаєш?
+Whatttttt!? Only a cake????	Щоооо!? Лише торт????
+Aha, yeah, I just remembered. You people from Schwartzvalt don't ever appreciate food at all, right?	Ага, так, я ж згадав. Ви, люди зі Schwartzvald, ніколи не цінуєте їжу, так?
+Especially when the food is NOT yours, huh? That's why you people sneak a taste of other people's food like my strawberry cake!!!	Особливо коли їжа НЕ ваша, еге ж? Тому ви й потай куштуєте чужу їжу, як мій полуничний торт!!!
+Hmm, are you talking about Dusty?	Гм, ти про Дасті?
+He was expelled right after the incident and his job was taken away! I told you several times already!	Його вигнали одразу після того випадку й позбавили роботи! Я вже казав тобі кілька разів!
+Ugh... You guys, I think you should calm down... This is ridiculous.	Ох... Хлопці, гадаю, вам треба заспокоїтися... Це сміховинно.
+Ughhhhh! It was I who did that!!!	У-у-ух! Це я зробив!!!
+Sorry, I was just too shocked by that thief bug and accidentally touched your cake with my finger!	Вибач, я так злякався того thief bug, що ненароком торкнувся пальцем твого торта!
+...Huh? No. Wait...	...Га? Ні. Стривай...
+I can't belive how careless you are all the time, like with the requested data and all!!	Не можу повірити, який ти завжди неуважний, як із тими запитаними даними й усім іншим!!
+Ah, I forgot to say thank you.	А, я забув подякувати.
+Hue, thank you so much for restoring my documents!!!	Г'ю, щиро дякую, що відновив мої документи!!!
+Thanks!!!	Дякую!!!
+Ahahahahaha. Hahahahaha.	А-ха-ха-ха-ха-ха. Ха-ха-ха-ха-ха.
+No, I...	Ні, я...
+Hey, stay on topic!!	Гей, не відхиляйтеся від теми!!
+Ahhhhhh! I guess we should call it a day now! Thanks for comingm all of you. Ok, let's go. Dismissed!	А-а-а-а-ах! Гадаю, на сьогодні досить! Дякую всім, що прийшли. Гаразд, ходімо. Розходимося!
+-The three researchers say nothing. They just stare at each other, standing still... Then they finally leave the room. -	-Троє дослідників мовчать. Вони лише дивляться одне на одного, стоячи нерухомо... Потім нарешті виходять із кімнати. -
+Ugh, I've got nothing to say.	Ох, мені нема чого сказати.
+All I wanted was to let those people be closter to each other, become more friendly. But, problems come up every single time.	Я лише хотів, щоб ці люди зблизилися, стали дружнішими. Але щоразу виникають проблеми.
+Can you think of any idea how to get those people to get along??	Маєш якусь ідею, як змусити їх ладнати??
+... Actually... Hansenne is not the one who ruined that cake.	... Насправді... торт зіпсував не Гансен.
+Eh? What did you say?	Га? Що ти сказав?
+But... I don't understand why Hansenne would take the blame...	Але... не розумію, чому Гансен узяв провину на себе...
+... Well, I should go now.	... Що ж, мені час іти.
+What? Ah, adventurer?!	Що? А, шукачу пригод?!
+How are they?	Як вони?
+- You tell the Official about the conversation that the 3 researchers had, in detail. -	- Ти докладно розповідаєш Службовцю про розмову 3 дослідників. -
+Whew, I see.	Фух, зрозуміло.
+Maybe I've been a little too worried.	Може, я надто хвилювався.
+How often they collide, it must be a natural thing for people from different countries with different personalities and customs.	Як часто вони не стикалися б, це, мабуть, природно для людей із різних країн із різними характерами й звичаями.
+Thank you for helping me.	Дякую, що допоміг мені.
+Here, I'll offer you a cup of tea.	Ось, пригощу тебе чаєм.
+This is a really special drink I preserved. Please, drink it while it's nice and hot.	Це справді особливий напій, який я зберіг. Пий, поки гарячий.
+- You feel so refreshed and light, as you drink the tea that the Official offered. -	- Ти почуваєшся бадьоро й легко, випивши чай, яким пригостив Службовець. -
+Now, I should get to work on the report I need to submit to the head office. Ah, and this is nothing big, but still... This might come in handy when you travel.	Тепер мені треба братися за звіт для головного офісу. А, і це дрібниця, але все ж... Може знадобитися в мандрах.
+Please, stop by and say hellp to us from time to time.	Будь ласка, заходь часом привітатися.
+Oh, I'm not asking you to keep your eye on those 3 researchers. Don't get me wrong, hahaha.~	О, я не прошу тебе наглядати за тими 3 дослідниками. Не зрозумій неправильно, ха-ха-ха.~
+...Mmmm? What brings you here?	...Ммм? Що тебе сюди привело?
+I wouldn't be roaming around this place like that, if I were you.	Я б на твоєму місці тут так не тинявся.
+It's very dangerous here, and people dwelling is this place are not that nice.	Тут дуже небезпечно, а люди, що тут живуть, не надто привітні.
+Please, keep your hands off my stuff!	Будь ласка, не чіпай моїх речей!
+Ugh! My, my... What am I gonna do with this!? Files, files, files!!!	Ох! Ой-ой... Що мені з цим робити!? Папки, папки, папки!!!
+Ahhhhhkk!	А-а-а-ах-к!
+What time is it now? Ugh... This is such a mess!!	Котра година? Ох... Який безлад!!
+What are they thinking!!? I don't get it. How come I have to work, while those guys from other countries are just praying for a breakthrough, every single day!	Про що вони думають!!? Не розумію. Чому я маю працювати, поки ті хлопці з інших країн щодня тільки моляться про прорив!
+This is so unfair!! My stress is growing geometrically every hour!	Це так несправедливо!! Мій стрес росте в геометричній прогресії щогодини!
+What a waste of time! Why do they have to pray! Why?! Why?! Why don't they work instead of pray!!	Яка марна трата часу! Навіщо їм молитися! Навіщо?! Навіщо?! Чому б їм не працювати замість молитов!!
+Nothing's appreciated! Nothing!	Ніхто нічого не цінує! Ніхто!
+They're just so useless!	Вони такі нікчемні!
+- He took a deep breath -	- Він глибоко вдихнув, -
+- trying to calm down. -	- намагаючись заспокоїтися. -
+Anyway, who are you? This place is restricted.	Хай там як, хто ти? Це закрита зона.
+Ah! You must be the one who came to help us track down that Satan Morroc, the bastard who made the giant hole and then was gone like the wind.	А! Ти, мабуть, той, хто прийшов допомогти вистежити того Satan Morroc, мерзотника, що пробив величезну діру й зник, як вітер.
+Ugh. I should watch my mouth.	Ох. Треба стежити за язиком.
+Sorry. You're on our side. I should just be polite, but it's just... I'm so stressed out.	Вибач. Ти ж на нашому боці. Я мав би бути ввічливим, але... у мене такий стрес.
+How about having some tea here?	Як щодо чаю?
+It's Rafflesia tea from Schwartzvalt. Don't even expect taste, it's awful... But what can I do? It's the only thing I've got...	Це чай із Rafflesia зі Schwartzvald. Смаку навіть не чекай, він жахливий... Але що поробиш? Більше в мене нічого немає...
+You must have heard about this, but this is the place where Satan Morroc landed through the crack of dimension.	Ти, мабуть, чув, але це місце, куди Satan Morroc потрапив крізь вимірну тріщину.
+As you see, this seems like a totally different world. It's nothing like the continent of Rune Midgard, though we haven't found any concrete evidence. We decided to call this place Ash-Vacuum.	Як бачиш, це наче зовсім інший світ. Він зовсім не схожий на континент Rune Midgard, хоча конкретних доказів ми не знайшли. Ми вирішили назвати це місце Ash Vacuum.
+We're doing everything we can, to track down Satan Morroc, but all those researchers from different countries couldn't help but wonder what this place really is.	Ми робимо все, щоб вистежити Satan Morroc, але всі ці дослідники з різних країн не можуть не цікавитися, що це за місце насправді.
+Well, so we're all interested in one thing. However, the real problem lies on our structure of the group.	Тож усі ми зацікавлені в одному. Але справжня проблема — у будові нашої групи.
+Three different countries united to take down the comon enemy, Satan Morroc, byt they eventually started to gather and keep the information to themselves.	Три різні країни об'єдналися, щоб здолати спільного ворога, Satan Morroc, але врешті почали збирати інформацію й тримати її при собі.
+So... frankly speaking...	Тож... відверто кажучи...
+Tracking Satan Morroc is not or major concern anymore. Our expedition was formed in such hase that so may things can cause problems in this group.	Пошук Satan Morroc — уже не головна наша турбота. Нашу експедицію зібрали так поспіхом, що в групі багато що може спричинити проблеми.
+People don't believe other members of the group except for the ones from their own countries. They're all so sensitive that every little thing hits a nerve.	Люди не вірять членам групи, крім своїх співвітчизників. Усі такі вразливі, що кожна дрібниця зачіпає за живе.
+But what can we do? After all, we were gathered to achieve the same goal, and we researchers don't want to cause any trouble among countries. It's really hard for us to live with our complaints.	Але що вдієш? Зрештою, нас зібрали заради однієї мети, а ми, дослідники, не хочемо сварок між країнами. Нам дуже важко жити з нашими скаргами.
+I mean... the situation here is... just like the taste of this tea.	Тобто... становище тут... як смак цього чаю.
+Just awful!	Просто жахливе!
+Oh, I spent too much time talking.	Ой, я забагато балакаю.
+I should be working now!	Мені треба працювати!
+Look at this pile of document files... We're supposed to share all the information within these documents...	Глянь на цю купу папок... Ми маємо ділитися всією інформацією з цих документів...
+Oh, well... Maybe the same thing's happening at other offices. People from other countries might have hidden some important information behind my back.	Ох, ну... Може, в інших офісах те саме. Люди з інших країн, може, ховають важливу інформацію в мене за спиною.
+Whatever... Could you deliver this document to the Schwartzvalt and Arunafeltz researchers?	Байдуже... Можеш доправити цей документ дослідникам зі Schwartzvald і Arunafeltz?
+Why me?	Чому я?
+... Eh? Didn't you come to help us?	... Га? Хіба ти не прийшов нам допомогти?
+Whew~ Very good.	Фух~ Дуже добре.
+No one in our research group wants to visit the offices of the other countries!	Ніхто в нашій дослідницькій групі не хоче ходити в офіси інших країн!
+Ok, now, please deliver the file to Hue and Hansenne. Hue's in charge of Schwartzvalt's documents and Hansenne's in chare of Arunafeltz's.	Гаразд, тепер, будь ласка, доправ папку Г'ю й Гансену. Г'ю відповідає за документи Schwartzvald, а Гансен — за документи Arunafeltz.
+The file contains the brief introduction and the schedule of the meesting.	У папці короткий вступ і розклад наради.
+For your information, you should go see Hue at the Schwartzvalt's office first. Otherwise, he'll be whining about it.	До відома: спершу йди до Г'ю в офіс Schwartzvald. Інакше він ниятиме.
+You must check if they read and understand correctly after delivering it. Don't forget to get them to sign at the bottom of the page, just in case.	Після доправлення перевір, чи вони прочитали й правильно зрозуміли. І не забудь, про всяк випадок, узяти їхні підписи внизу сторінки.
+Go on now.	Іди вже.
+Just so you know, today's Desert Day. Rune Midgard is sending some desserts through the crack of dimension, regularly.	До речі, сьогодні День десерту. Rune Midgard регулярно надсилає десерти крізь вимірну тріщину.
+Rune Midgard's desserts are definitely the world's best.	Десерти Rune Midgard, безперечно, найкращі у світі.
+The only thing we enjoy here is that dessert we receive, once a week.	Єдине, що нас тут тішить, — це десерт, який ми отримуємо раз на тиждень.
+Schwartzvalt's Pineapple Jubilee is just awful. It tastes something like rusty steel.	Ананасовий ювілей зі Schwartzvald просто жахливий. На смак як іржава сталь.
+Arunafeltz's Desert Sandwich is nothing better than that. I think that sandwich's made of some old meat, otherwise, we wouldn't have been food poisoned so often!	Пустельний сендвіч з Arunafeltz не кращий. Гадаю, той сендвіч зроблений зі старого м'яса, інакше ми б не труїлися так часто!
+But, Rune-Midgart's Strawberry Cake! It's the best.	Але Rune-Midgart Strawberry Cake! Він найкращий.
+Nice and soft spongecake covered with sweet-tasting whipped cream, lots of fresh strawberries on top!	Ніжний м'який бісквіт під солодкими вершками, а зверху багато свіжої полуниці!
+Rune-Midgart's top chef, Charles Orleans makes it himself!!!	Найкращий кухар Rune-Midgart, Шарль Орлеан, робить його сам!!!
+Hurry, you must hurry up, or you won't be able to taste this wonderful cake!	Поспіши, конче поспіши, а то не скуштуєш цього чудового торта!
+- You got the Meeting -	- Ти отримав від Рьосена -
+- Invitation from Ryosen, -	- Запрошення на нараду, -
+- which briefly explains -	- де коротко описано -
+- the agenda and schedule -	- порядок денний і розклад -
+- of the whole meeting! -	- усієї наради! -
+Hurry up and deliver the document to Hue and Hansenne!	Швидше доправ документ Г'ю й Гансену!
+Don't forget! Schwartzvalt's Hue must get it first, otherwise, he'll nag us like crazy.	Не забудь! Г'ю зі Schwartzvald має отримати його першим, інакше він нас загризе.
+And you must get the document signed at the bottom before you bring it back.	І неодмінно отримай підписи внизу документа, перш ніж принесеш його назад.
+Hurry, you must hurry up or you won't be able to taste this wonderfull cake!	Поспіши, конче поспіши, а то не скуштуєш цього чудового торта!
+Ah, welcome back!	А, з поверненням!
+Must've been hard to get them all signed. Well done!	Мабуть, було важко зібрати всі підписи. Молодець!
+Hue's so egotistic and stubborn. He thinks he's some kind of royale... and Hansenne... Whew~nobody ever gets what he's just talking about.	Г'ю такий самозакоханий і впертий. Думає, що він якась королівська особа... а Гансен... Фух~ ніхто ніколи не розуміє, про що він говорить.
+He's just ridiculous.	Він просто сміховинний.
+Thank you for dealing with those guys. I've got to go through the file now. Please give me the Invitation.	Дякую, що впорався з цими хлопцями. Тепер мені треба переглянути папку. Будь ласка, дай мені Запрошення.
+Please get Hue and Hansenne to sign the Inviation, then come back.	Будь ласка, візьми підписи Г'ю й Гансена на Запрошенні й повертайся.
+Huhuhuhu, what a sight...!	Ху-ху-ху, оце видовище...!
+This autograph here looks like Hue's. See, the letters are all so strongly pressed down with his anger. This one here should be Hansenne's, scrawled without thinking.	Цей автограф схожий на підпис Г'ю. Бач, літери так сильно натиснуті від злості. А цей має бути Гансена, нашкрябаний не думаючи.
+How was it? Did you have a chance t find out what the problem is among us researchers?	Ну як? Ти встиг з'ясувати, в чому проблема між нами, дослідниками?
+This isn't all because of the different personalities. Lots of other members have similar problems. Howerver, the problem among us three: Hue, Hansenne and I... is just more visible than others.	Справа не лише в різних характерах. Багато інших членів мають схожі проблеми. Але проблема між нами трьома — Г'ю, Гансеном і мною... просто помітніша за інші.
+So, here we are. We are finally ordered to have a meeting and supposed to find the way to solve our problem.	Тож ось ми тут. Нам нарешті наказали провести нараду й знайти спосіб розв'язати нашу проблему.
+But, do you know what really would be the best solution for us? It's to avoid meeting face to face.	Але знаєш, що було б для нас найкращим рішенням? Уникати зустрічей віч-на-віч.
+It wasn't our will to have this meeting, and I never imagined they'd sign this thing... Well, I just feel like I've been punched in the head or something.	Ми не хотіли цієї наради, і я й гадки не мав, що вони це підпишуть... Ну, почуваюся так, ніби мене вдарили по голові чи щось таке.
+Well, it's already spilled milk. I need to go to that meeting whether I like it or not. Could you please send this to the Official of the United Research?	Що ж, що зроблено, те зроблено. Мені треба йти на ту нараду, хочу я того чи ні. Можеш, будь ласка, передати це Службовцю об'єднаних досліджень?
+In the meantime, I should prepare myself for the meeting.	Тим часом я маю підготуватися до наради.
+Hi! Did you give that Invitation to the Official?	Привіт! Ти віддав те Запрошення Службовцю?
+Oh, goo to hear that it's delivered safely.	О, добре, що воно дійшло цілим.
+Anyway, what brings you here again?	Хай там як, що тебе знову сюди привело?
+Would you like some tea? We haven't got any dessert yet. I only have some tea to offer.	Хочеш чаю? Десерту ще не привезли. Можу запропонувати тільки чай.
+Help?	Допомогти?
+Well, there are tons of things waiting for help!	Ну, тут купа справ, що потребують допомоги!
+Nice Timing.	Саме вчасно.
+I've requested something from the Arunafeltz office but haven't gotten anything yet. Could you get it from Hansenne?	Я дещо запитав в офісу Arunafeltz, але досі нічого не отримав. Можеш забрати це в Гансена?
+I need that for the meeting, but he never sends it to me. He must've forgotten about it, again! You'll help me with this, right!?	Мені це потрібно для наради, а він ніяк не надсилає. Мабуть, знову забув! Ти ж допоможеш, правда!?
+Huh? Are you serious???? Dropped it on a bridge while playing treasure hunting???	Га? Ти серйозно???? Упустив його на мосту, граючись у пошук скарбів???
+Hansenne! What and itiot! I knew it! His brain must've been melted with hot air!	Гансен! Який ідіот! Я так і знав! У нього мізки, мабуть, розплавилися від гарячого повітря!
+Aarrrrr!!!!! Can't believe this!!	А-р-р-р-р!!!!! Не можу в це повірити!!
+What the heck should I do??? The meesting's soon!!!	Що ж мені робити??? Нарада скоро!!!
+Oh my! I really, prefer to work alone. Oh, I hate those guys!	Ох! Я справді волію працювати сам. Ох, ненавиджу цих хлопців!
+I hate foreigners.	Ненавиджу іноземців.
+.....Whew... completely soaked, so loosely binded...torn here and there... I can't even read this thing!	.....Фух... геть промоклий, так абияк зшитий... подертий тут і там... Я навіть прочитати це не можу!
+What is he expecting from me with this!!!!	Чого він від мене чекає з цим!!!!
+Aarrrrr!!!!! This is a nightmare!	А-р-р-р-р!!!!! Це жахіття!
+Hansenne! What and idiot! I knew it! His brain must've been melted with hot air!	Гансен! Який ідіот! Я так і знав! У нього мізки, мабуть, розплавилися від гарячого повітря!
+...Oh, this is...	...О, це...
+This is the document I requested.	Це документ, який я запитував.
+I thought the document was lost at some bridge and ruined completely, but then...	Я думав, документ загубився на якомусь мосту й геть зіпсувався, але...
+Wow... this document is amazingly neat. Looks like Hue's the one who made this... He's really picky, if you know what I mean... Anyway, it's pretty impressive...	Ого... цей документ напрочуд охайний. Схоже, це робота Г'ю... Він справді прискіпливий, розумієш... Хай там як, досить вражає...
+I'm so relieved I got this before the meeting. I've got to go now.	Як я радий, що отримав це до наради. Мені вже час іти.
+I'm running late.	Я запізнююся.
+But first, I have to find another document for the meeting. Could you please ask the Official to wait for me a bit?	Але спершу мені треба знайти ще один документ для наради. Можеш, будь ласка, попросити Службовця трохи на мене почекати?
+Please, the meeting's gonna begin soon.	Будь ласка, нарада от-от почнеться.
+How could I go to the meeting without the research report??!	Як я піду на нараду без звіту про дослідження??!
+Could you please ask the Official to wait for me a bit?	Можеш, будь ласка, попросити Службовця трохи на мене почекати?
+I have to find another document for the meeting. Please, hurry.	Мені треба знайти ще один документ для наради. Будь ласка, швидше.
+Ah..... That... in that meeting room... Is.. everything alright now?	А..... Там... у залі нарад... Тепер... усе гаразд?
+Oh, I need to be left alone for a while.	Ох, мені треба побути на самоті.
+Krrrrrrrr! Ugh...!	Ккрррррр! Ох...!
+Uhhhh...	У-у-ух...
+I know, I know! I went too far!	Знаю, знаю! Я перегнув палицю!
+I was just so shocked and disappointed at the same time.	Я був водночас приголомшений і розчарований.
+After all, it was just a cake...	Зрештою, це був лише торт...
+I wasn't very mature.	Я повівся не дуже по-дорослому.
+Oh, what have I done?	Ох, що ж я накоїв?
+I should go an apologize.	Треба піти й вибачитися.
+Wait! Hue wanted me to bring this to you.	Стривай! Г'ю хотів, щоб я передав тобі це.
+A report... ?	Звіт... ?
+Ahhh... the one I left in the meeting room...	А-а-а... той, що я залишив у залі нарад...
+- Ryosen takes the report -	- Рьосен бере звіт -
+- and gives a glance -	- і кидає погляд -
+- at the memo stuck on it. -	- на прикріплену записку. -
+Oh. What are you talking about?	О. Про що ти?
+Ah. I'm so embarrassed.	Ах. Мені так ніяково.
+Oh, I didn't expect to get an apology. This is such a shame.	О, я не чекав вибачень. Як соромно.
+Now that I think of it. I didn't even say 'thank you' to him for restoring my documents...	Тепер, як подумаю, я ж навіть не подякував йому за відновлення моїх документів...
+Ok. I should setup another meeting ASAP. That way, we'd have a chance to get to know each other.	Гаразд. Треба якнайшвидше влаштувати ще одну нараду. Так у нас буде нагода краще пізнати одне одного.
+So... Could you do me another favor?	Тож... Зробиш мені ще одну послугу?
+Could you go see the Official in my stead and set up a meeting?	Можеш піти до Службовця замість мене й домовитися про нараду?
+Oh! And... Here's Rune-Midgart's fresh strawberry cake. This is for you. I'm so sorry I haven't even offered you a piece. I was so distracted with stress, I think.	О! І... Ось свіжий Rune-Midgart Strawberry Cake. Це тобі. Вибач, що навіть шматочка тобі не запропонував. Мабуть, я був надто розсіяний через стрес.
+Thank you so much for everything you've done. And... pleade don't forget to do me this last favor, going to the Official and setting up a meeting.	Щиро дякую за все, що ти зробив. І... будь ласка, не забудь про цю останню послугу: піти до Службовця й домовитися про нараду.
+I... think I should prepare for the meeting again.	Я... мабуть, знову маю готуватися до наради.
+Again, thank you so much.	Ще раз щиро дякую.
+Ah, hello adventurer!	А, привіт, шукачу пригод!
+You can't imagine how greatful I feel!	Ти не уявляєш, як я вдячний!
+Oh, but then... Have you ever seen a ^0000ffMystic Horn^000000? I'd love to get one.	О, але... Ти коли-небудь бачив ^0000ffMystic Horn^000000? Дуже хотів би такий.
+I heard you can get this thing from a monster named, 'Cornus' found in the fields.	Я чув, його можна здобути з монстра на ім'я «Cornus», що трапляється в полях.
+Or... do you have any ^0000ffMystic Horns^000000 with you? Of course, I'm not saying that I want it for free. If you'd give me 5 ^0000ff5 Mystic Horns^000000, I'd give you my Rune-Midgart's Strawberry Cake.	Чи... у тебе є ^0000ffMystic Horn^000000? Звісно, я не кажу, що хочу задарма. Якщо даси мені ^0000ff5 Mystic Horn^000000, я віддам тобі свій Rune-Midgart Strawberry Cake.
+I haven't seen such a thing.	Я такого не бачив.
+Oh, ok, I'll give you!	О, гаразд, я дам тобі!
+Mmmmmmm~	Ммммммм~
+If by any chance you find one, please come back to me.	Якщо раптом знайдеш, будь ласка, повертайся до мене.
+You have Rune-Midgart's Strawberry Cake?	У тебе є Rune-Midgart Strawberry Cake?
+How come you haven't had it yet?	Як же ти досі його не з'їв?
+You should quickly finish that cake or else, somebody would steal it from you.	Краще швидше з'їж той торт, а то хтось його в тебе вкраде.
+I don't need it!	Мені він не потрібен!
+... Haha, I'm joking...	... Ха-ха, жартую...
+Are you really, honestly, positively sure you want to exchange them for my cake?	Ти справді, чесно, точно певен, що хочеш обміняти їх на мій торт?
+Yeah... I'll exchange.	Так... Обміняю.
+Come back any time if you change your mind.	Приходь будь-коли, якщо передумаєш.
+I heard you could extract some magical energy form Mystic Horns and use it. Anyway, thank you!	Я чув, із Mystic Horn можна видобути магічну енергію й використати її. Хай там як, дякую!
+You lie! You don't even have any!!	Брешеш! У тебе ж їх навіть немає!!
+Please, if you find any Mystic Horns, come back to me!	Будь ласка, якщо знайдеш Mystic Horn, повертайся до мене!
+Please, don't touch anything!	Будь ласка, нічого не чіпай!
+You know somethig... Something comes out from this thing...	Знаєш що... Щось виходить із цієї штуки...
+If anyone tried to talk to you in the middle of the night, you should just walk away... Don't ever look back!!	Якщо хтось заговорить до тебе серед ночі, просто йди геть... І ніколи не озирайся!!
+And don't stare at the crack of dimension... or you'd be dragged to somewhere mysterious and never be able to come back...huhuhuhu...	І не дивися на вимірну тріщину... а то тебе затягне кудись у таємниче місце, і ти ніколи не повернешся...ху-ху-ху...
+What is it you want?	Чого тобі треба?
+Don't walk around this place without thinking.	Не тиняйся тут бездумно.
+After all, it'll be you who'd be in trouble.	Зрештою, у халепі опинишся саме ти.
+You can't just come and go around as you please here. This is a restricted area.	Тут не можна ходити туди-сюди як заманеться. Це закрита зона.
+I came to show you this.	Я прийшов показати тобі це.
+You're just helpless, aren't you?	Ти просто безпорадний, так?
+...An invitation to the meeting... ?	...Запрошення на нараду... ?
+Haha. You expect me to accept this?	Ха-ха. Ти чекаєш, що я це прийму?
+As always, scheduling things as they want, report to us to accept it...	Як завжди, призначають, як їм заманеться, і повідомляють нам, щоб ми погодилися...
+I can't think of any other words to describe them, except for this word: RUDE!	Не можу дібрати для них іншого слова, крім одного: НЕЧЕМНІ!
+Never ever asking for our opinion and always delivering things through some strangers... By the way, no offense...	Ніколи не питають нашої думки й завжди передають усе через якихось чужинців... До речі, без образ...
+THey don't ever take the official route! Rune-Midgartish way of reporting! Very unprofessional!	Вони ніколи не йдуть офіційним шляхом! Звітування по-рунемідгардськи! Дуже непрофесійно!
+Anyway, what is this meeting about?	Хай там як, про що ця нарада?
+Give it to me. I should read it at least.	Дай сюди. Хоч прочитаю.
+You should have some Sand chips while I'm reading this. Don't expect any taste, it's from Arunafeltz.	Поки я читаю, поласуй піщаними чипсами. Смаку не чекай, вони з Arunafeltz.
+You can't go around this place as you want. This is a restricted area.	Тут не можна ходити як заманеться. Це закрита зона.
+...Meeting Schedule, on the Xth day, from hh:mm to hh:mm...	...Розклад наради, X-го дня, з гг:хх до гг:хх...
+Location... Rune-Midgart's camp...	Місце... табір Rune-Midgart...
+Ha! I knew it. Rune-Midgart's camp again!	Ха! Я так і знав. Знову табір Rune-Midgart!
