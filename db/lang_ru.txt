@@ -51971,3 +51971,603 @@ From now on, I will no longer ask you favors and give you fish slices in return.
 Practice your skill with that knife and teach mainlanders the pleasure of fine cuisine...	Оттачивай мастерство этим ножом и научи материковых жителей наслаждению изысканной кухней...
 Wow...these are real hearts of	Ого...это настоящие сердца
 mermaid. The legends saying	русалки. Легенды говорят
+that these could be found in another continent were true...	что их можно найти на другом континенте, правдивы...
+Gathering all these must have been hard...Well, then.	Собрать всё это, наверное, было трудно...Что ж.
+Today, I will use all of my	Сегодня я использую все свои
+ingredients to make a special cuisine for you!	продукты, чтобы приготовить для тебя особое блюдо!
+Give me a moment...	Минутку...
+I shall show you my ^0000FFtrue culinary skill^000000.	Я покажу тебе ^0000FFнастоящее кулинарное мастерство^000000.
+Try these first.	Сначала попробуй вот это.
+Made from the freshest ingredients.	Сделано из самых свежих продуктов.
+Try these too.	И это попробуй.
+My shop's fish slices are the best of the best!	Fish slice моей лавки — лучшие из лучших!
+Have some more. Don't say no...!	Ешь ещё. Не отказывайся...!
+Isn't it good? Huh? Isn't it good?	Разве не вкусно? А? Разве не вкусно?
+Haha~! Not done yet!	Ха-ха~! Это ещё не всё!
+It's okay, have some more!	Ничего, ешь ещё!
+Take the leftovers.	Забери остатки.
+You look stuffed...	Ты, кажется, наелся...
+Share the rest with your friends and family.	Поделись остальным с друзьями и близкими.
+Thanks a lot for today! Haha!	Огромное спасибо за сегодня! Ха-ха!
+Come back again when you feel like helping. Take care...!!!	Возвращайся, когда захочешь помочь. Береги себя...!!!
+100 ^0000FFHearts of Mermaid^000000, okay?	100 ^0000FFHeart of Mermaid^000000, ладно?
+Bring me the supplies, please.	Пожалуйста, принеси мне продукты.
+Holy cow~	Ничего себе~
+This is a problem.....	Вот это проблема.....
+There are so many customers, but I can't get all the ingredients that I need...	Столько клиентов, а я не могу достать всех нужных продуктов...
+Some of my customers will not get	Некоторые мои клиенты не получат
+the chance to eat fine Amatsu cuisine...	возможности попробовать изысканную кухню Amatsu...
+Well, well. Are you a customer?	Ну-ну. Ты клиент?
+Welcome. As always, my shop	Добро пожаловать. Как всегда, моя лавка
+highly values the freshness of	очень ценит свежесть
+fish slices. What brings you down here...?	fish slice. Что тебя сюда привело...?
+I would like to buy Sushi	Я хочу купить Суши
+I would like to buy fish slice	Я хочу купить fish slice
+Do you need assistance?	Вам нужна помощь?
+Keep up the good work	Так держать
+Alright...! How many?	Ладно...! Сколько?
+A set of Sushi is 700z. If you	Набор Суши стоит 700z. Если
+want just 1 Sushi. It is 74z.	хочешь только 1 Суши — 74z.
+If you want more, tell me.	Если хочешь больше, скажи.
+700z A set!	700z Набор!
+74z A piece!	74z Штука!
+I will try it later	Попробую позже
+Oh man, you don't have enough money.	Ох, у тебя не хватает денег.
+If you want to eat delicious fish slices, you better bring more money.	Если хочешь поесть вкусных fish slice, приноси больше денег.
+There you go. If you like the taste, please order some more.	Вот. Если понравится вкус, заказывай ещё.
+If you want to eat delicious Sushi,	Если хочешь поесть вкусных Суши,
+you better bring more money.	приноси больше денег.
+Up to you. My Sushi is	Как хочешь. Мои Суши —
+the best of the best! The taste	лучшие из лучших! Вкус
+and freshness are the best in the	и свежесть лучшие в
+world. If you have time, try my Sushi.	мире. Если будет время, попробуй мои Суши.
+A set of fish slices is 350z.	Набор fish slice стоит 350z.
+1 fish slice is 37z.	1 fish slice — 37z.
+350z A set!	350z Набор!
+37z A piece!	37z Штука!
+If you want to eat delicious fish slice, you better bring more money.	Если хочешь поесть вкусных fish slice, приноси больше денег.
+Up to you. My fish slice is	Как хочешь. Мои fish slice —
+world. If you have time, try my fish slices.	мире. Если будет время, попробуй мои fish slice.
+Haha~ YOU are the one who needs	Ха-ха~ Это ТЕБЕ нужна
+assistance! Help others	помощь! Помогай другим,
+when you can take care of yourself.	когда сможешь позаботиться о себе.
+Some help would be great~!!	Немного помощи было бы чудесно~!!
+I was worried because we always	Я волновался, потому что у нас всегда
+run out of ingredients...	заканчиваются продукты...
+Will you do me a favor?	Сделаешь мне одолжение?
+I will reward you.	Я тебя вознагражу.
+I need some candies to make	Мне нужны конфеты, чтобы сделать
+a dessert for the customers.	десерт для клиентов.
+Bring me ^0000FF10 Candy^000000.	Принеси мне ^0000FF10 Candy^000000.
+It's not hard, right?	Это ведь не трудно, правда?
+I need some crab shells to make	Мне нужны крабовые панцири, чтобы сделать
+a sauce for my cuisine...	соус для моего блюда...
+If you bring me ^0000FF10 Crab Shells^000000,	Если принесёшь мне ^0000FF10 Crab Shell^000000,
+Okay?	Ладно?
+I have used all of my conches.	Я использовал все свои раковины.
+I need it to make an appetizer...	Они нужны мне для закуски...
+Please bring me ^0000FF10 Conches^000000.	Пожалуйста, принеси мне ^0000FF10 Conch^000000.
+It is hard to find conches around here...	Здесь трудно найти раковины...
+Please do me this favor.	Пожалуйста, сделай мне это одолжение.
+Decorative fish tails are out of	Декоративные рыбьи хвосты
+stock. This is urgent...	закончились. Это срочно...
+Please bring me ^0000FF10 fish tails^000000.	Пожалуйста, принеси мне ^0000FF10 Fish Tail^000000.
+They are always missing when I need them badly...	Их всегда нет, когда они очень нужны...
+We are missing a platter to serve	Нам не хватает подноса, чтобы подавать
+fish slices to customers.	клиентам fish slice.
+Will you buy me some fine porcelain ^0000FFChina^000000?	Купишь мне изысканного фарфора ^0000FFChina^000000?
+I can't just put food anywhere...	Не могу же я класть еду куда попало...
+Don't ask me why...	Не спрашивай меня почему...
+But, I need something special...	Но мне нужно что-то особенное...
+^0000FF100 Hearts of Mermaid^000000.....	^0000FF100 Heart of Mermaid^000000.....
+I know that it sounds impossible, but it is really important to me...	Знаю, звучит невозможно, но для меня это правда важно...
+Don't ask any questions	Не задавай никаких вопросов
+about my request...	о моей просьбе...
+Just keep what I want in mind.	Просто помни, что мне нужно.
+Will you buy me some fine porcelain ^0000FFChina^000000? I can't just put food anywhere...	Купишь мне изысканного фарфора ^0000FFChina^000000? Не могу же я класть еду куда попало...
+Well, good luck to you...	Что ж, удачи тебе...
+I will be waiting for you.	Я буду ждать тебя.
+Don't forget what I asked...	Не забудь, что я просил...
+Haha, you won't forget the flavor of my fish slice once you've	Ха-ха, ты не забудешь вкуса моих fish slice, как только
+tasted it. If you have time, try my fish slices.	попробуешь. Если будет время, попробуй мои fish slice.
+[Gate Soldier]	[Стражник у ворот]
+You can't enter here.	Сюда нельзя.
+The mother of our lord is resting in here. She needs her rest.	Здесь отдыхает мать нашего владыки. Ей нужен покой.
+She has been sick for months.	Она болеет уже несколько месяцев.
+That is why she is staying in here.	Поэтому она и находится здесь.
+It's a pretty fearsome sickness...	Довольно страшная болезнь...
+She should regain her health...	Она должна поправиться...
+But still, my lord is worrying so much.	Но всё же мой владыка очень волнуется.
+Augh! I was suprised by that loud sound.	Ох! Меня напугал тот громкий звук.
+What happened? Huh?	Что случилось? А?
+The mother of our lord hasn't	Мать нашего владыки ещё не
+fully recovered her health.	совсем поправилась.
+Still, she is better than before.	Но всё же ей лучше, чем раньше.
+If you are sent by my lord,	Если тебя прислал мой владыка,
+it is okay to enter...	можно войти...
+But you wouldn't be able to cure	Но ты не сможешь её вылечить.
+her. Many others tried and failed.	Многие пробовали и не смогли.
+The mother of our lord is resting in here.	Здесь отдыхает мать нашего владыки.
+Please, be quiet.	Пожалуйста, тише.
+The mother of the lord is staying in here. She needs to relax.	Здесь находится мать владыки. Ей нужно отдыхать.
+Why is this happening	Почему это случается
+to my kind lord...	с моим добрым владыкой...
+How can it be? *Sob*...	Как такое возможно? *Всхлип*...
+Eh? Something was flying	Э? Что-то пролетело
+in the sky... You didn't see? Ugh.	в небе... Ты не видел? Ох.
+That sound suprised me.	Тот звук меня напугал.
+Now our lord is relieved.	Теперь наш владыка успокоился.
+We were so worrying about it so much.	Мы так из-за этого волновались.
+Now, it is okay... *sob*.	Теперь всё хорошо... *всхлип*.
+Oh...man. People from the other	Ох...ну. Люди с других
+continents are all doctors!	континентов — все врачи!
+How many doctors have come to visit?! I can't even count anymore!	Сколько врачей уже приходило?! Я уже и считать перестал!
+[Jiro]	[Дзиро]
+I'm Jiro, the administrator	Я Дзиро, управляющий
+of this Palace. What can I do for you?	этого Дворца. Чем могу помочь?
+Issue me a Transit Permit	Выдайте мне Пропуск
+I want to live in Amatsu	Я хочу жить в Amatsu
+You already have one...	У вас уже есть один...
+You don't need to have two of them.	Вам не нужно два.
+Did you lose your Transit Permit?	Вы потеряли Пропуск?
+You need to pay 10,000 zeny as a tax	Чтобы выдать новый Пропуск,
+to issue another Transit Permit.	нужно заплатить пошлину 10,000 zeny.
+Issue one	Выдать
+Talk to you later	Поговорим позже
+Don't lose it this time.	В этот раз не потеряйте.
+Okay, then...	Что ж...
+Talk to me when you need help.	Обращайтесь, когда понадобится помощь.
+The lord announced that	Владыка объявил, что
+he grants guests from Rune-Midgard the right to go anywhere.	даёт гостям из Rune-Midgard право ходить куда угодно.
+You don't need me to issue you a Transit Permit.	Вам не нужно, чтобы я выдавал Пропуск.
+That is impossible. You're free to	Это невозможно. Вы вольны ходить
+go anywhere in Amatsu, but my lord doesn't want to concern himself with immigration.	где угодно в Amatsu, но мой владыка не хочет заниматься иммиграцией.
+Instead of that, you can stay here as long as you want.	Зато можете оставаться здесь сколько угодно.
+[Jyuro]	[Дзюро]
+What are you doing in here?	Что вы здесь делаете?
+There is nothing interesting here.	Здесь нет ничего интересного.
+That is true	Это правда
+Open the gate	Откройте ворота
+There are much better things to enjoy in town. Have a good time...	В городе есть намного лучшие развлечения. Хорошо проведите время...
+You have the ticket...	У вас есть билет...
+Do you want me to send you now, or do you need a little instruction?	Отправить вас сейчас, или вам нужны наставления?
+I will go in	Я войду
+Instruction, please	Наставления, пожалуйста
+I will open the gate.	Я открою ворота.
+Take care of yourself...	Берегите себя...
+The area beyond this gate is	Местность за этими воротами
+protected by some kind of magic.	защищена какой-то магией.
+You may get killed by someone	Вас могут убить
+or get lost.	или вы заблудитесь.
+I can't tell you much.	Многого я вам не скажу.
+I didn't go far inside and	Я не заходил далеко внутрь
+and just took a quick look.	и лишь быстро осмотрелся.
+First.....	Первое.....
+'Do not trust what you are	«Не верь тому, что
+seeing.' I don't know what	видишь». Не знаю, что
+it means, but I guess you shouldn't believe everything before your eyes.	это значит, но, наверное, не стоит верить всему, что видишь своими глазами.
+Second.....	Второе.....
+'There are certain rules in	«В магии есть определённые
+magic.' Everything has a	правила». Всё имеет
+reason to exist. Magic is not an exception. You can probably find the answer...	причину существования. Магия не исключение. Наверное, вы найдёте ответ...
+Well, I will open this gate.	Что ж, я открою эти ворота.
+You need a Transit Permit to go in.	Чтобы войти, нужен Пропуск.
+Please, go back.	Пожалуйста, вернитесь.
+What gate are you talking about?	О каких воротах вы говорите?
+A gate? On the top floor of the building??? Surely, you must been be mistaken.	Ворота? На верхнем этаже здания??? Вы, наверное, ошибаетесь.
+Show him the ticket	Показать ему билет
+What? That pass is...?	Что? Этот пропуск...?
+That Transit Permit is from	Этот Пропуск выдал
+the lord but I guess it has	владыка, но, наверное, его
+been issued to the wrong person.	выдали не тому человеку.
+I will keep this ticket because	Я оставлю этот билет себе, потому что
+it was issued without permission.	его выдали без разрешения.
+This is a warning.	Это предупреждение.
+Be careful.	Будьте осторожны.
+There are more things to enjoy in town. Have a good time...	В городе есть развлечения получше. Хорошо проведите время...
+There are more things to enjoy in town. Have yourself a good time...	В городе есть развлечения получше. Хорошо проведите время...
+Do you want to go back?	Хотите вернуться?
+Yes, I do	Да, хочу
+I will stay here	Я останусь здесь
+Take care of yourself.	Берегите себя.
+Take care...	Берегите себя...
+[Ishida Yoshinaga]	[Исида Ёсинага]
+What! A foreigner...? *Phew*	Что! Чужеземец...? *Фух*
+I'm sorry, but I'm not in	Простите, но я не в
+the mood to meet new people!	настроении знакомиться!
+Get out! I'm not interested	Вон! Мне неинтересно,
+in who you are.	кто вы.
+I'm not feeling well!	Мне нехорошо!
+What! A foreigner? What brings	Что! Чужеземец? Что вас
+you here? If it is not urgent,	сюда привело? Если не срочно,
+come to me another time...!	приходите в другой раз...!
+I heard about your mother...	Я слышал о вашей матери...
+Your last name is nice	У вас красивая фамилия
+Oh...So you know about her disease?	О...Так вы знаете о её болезни?
+I've heard that, in foreign lands,	Я слышал, что в чужих краях
+the body of medical knowledge can	медицинские знания могут
+be quite amazing.	быть весьма удивительными.
+Welcome. As you know, I'm the	Добро пожаловать. Как вы знаете, я
+lord of Toukoujyo,	владыка Toukoujyo,
+Ishida Yoshinaga. Nice to	Исида Ёсинага. Рад
+Let's get to the point.	Перейдём к делу.
+My mother is not doing well recently. I know you are here because of that.	В последнее время моей матери плохо. Я знаю, что вы здесь из-за этого.
+Can you cure her disease?	Можете ли вы вылечить её болезнь?
+Until now, many famous doctors	До сих пор многие известные врачи
+have visited her, but they	навещали её, но
+all failed to cure her disease	всем им не удалось вылечить её болезнь,
+and made it worse...	и они лишь ухудшили состояние...
+They disappointed me.	Они меня разочаровали.
+You, who hail from Rune-Midgard,	Вы, прибывший из Rune-Midgard,
+may be able to cure my mother's disease. I will reward you well if you succeed...	возможно, сможете вылечить болезнь моей матери. Если удастся, я щедро вознагражу...
+I beg you...Please.	Умоляю вас...Пожалуйста.
+My mother is living in a house outside of the palace.	Моя мать живёт в доме за пределами дворца.
+Come to me when you finish your treatment.	Приходите ко мне, когда закончите лечение.
+Nice!? So What?!	Красивая!? И что?!
+Read my name until you get	Читайте моё имя, пока не
+tired of it! Darn it!	надоест! Чёрт побери!
+Joking, even in this critical situation... *Phew*...	Шутить даже в такой критической ситуации... *Фух*...
+Please have a good time in Amatsu.	Пожалуйста, хорошо проведите время в Amatsu.
+...Whatever!	...Неважно!
+...me? Don't you know? Huh?	...я? Вы не знаете? А?
+I'm the lord of this palace.	Я владыка этого дворца.
+If you don't know, talk to	Если не знаете, поговорите
+the soldiers outside!	со стражниками снаружи!
+I've hear the great news!	Я слышал чудесную новость!
+My mother seems to have gotten better. What was her disease?	Моей матери, кажется, полегчало. Что это была за болезнь?
+A fox? Is that so? Oh...	Лиса? Вот как? О...
+It wasn't a disease...!!	Это была не болезнь...!!
+Why didn't I notice?!	Как я не заметил?!
+Darn fox. To run away and	Проклятая лиса. Сбежать и так
+take revenge on me in such a	отомстить мне таким
+way...Well, then. There's no chance of revenge now... Hahaha!	способом...Что ж. Теперь мести не будет... Ха-ха-ха!
+Hmm, Mmm. Hmm...	Хм, М-м. Хм...
+Anyway, thank you for helping me.	Как бы то ни было, спасибо за помощь.
+Mother will be okay now...	Теперь с матерью всё будет хорошо...
+I want to reward you...	Я хочу вас вознаградить...
+But what would be nice...?	Но что было бы хорошо...?
+Alright, I will give you	Ладно, я дам вам
+a Transit Permit.	Пропуск.
+You can go anywhere	С этим билетом вы сможете
+with this ticket.	ходить куда угодно.
+This isn't a big reward but	Это не большая награда, но
+someday it will be useful for you.	когда-нибудь она вам пригодится.
+Ask my soldier, 'Jyuro' about the details.	Подробности спросите у моего стражника, «Дзюро».
+Hmm, I heard that my mother	Хм, я слышал, что моей матери
+got better...but	полегчало...но
+How can I know if you cured	Как мне знать, вы её вылечили
+her or not?	или нет?
+Is there any evidence to prove	Есть ли доказательство, что
+that you cured her?	вы её вылечили?
+Show me the evidence to prove	Покажите мне доказательство
+your treatment. I've been	вашего лечения. Я
+meeting so many foreigners.	встречал столько чужеземцев.
+But not all of them are trustworthy.	Но не всем из них можно доверять.
+Well... Have a good time.	Что ж... Хорошо проведите время.
+*Chuckle* Have a good time	*Смешок* Хорошо проведите время
+in Amatsu.....	в Amatsu.....
+Foreigners are always welcome.	Чужеземцам здесь всегда рады.
+How is my mom's status?	Как состояние моей мамы?
+If you find the name of the disease, please tell me.	Если узнаете название болезни, пожалуйста, скажите мне.
+I was worrying about	Я волновался за неё
+her all night.	всю ночь.
+Because you carry with you	Поскольку вы несёте с собой
+knowledge from Rune-Midgard,	знания из Rune-Midgard,
+I have faith in your ability.	я верю в ваши способности.
+^FF6060Yelp, Yelp, a foolish human	^FF6060Тяв, тяв, снова глупый
+again! What are you going to do	человек! Что ты будешь делать,
+to get rid of me!?^000000	чтобы от меня избавиться!?^000000
+^FF6060You look like you learned	^FF6060Похоже, ты где-то чему-то
+something from somewhere, but	научился, но
+it won't harm me!! Yelp!^000000	мне это не повредит!! Тяв!^000000
+Taaaah!!	Та-а-ах!!
+^FF6060Yelp! Yelp! Yelp! Human!	^FF6060Тяв! Тяв! Тяв! Человек!
+To expel me from this body like	Изгнать меня из этого тела вот так!
+this! Curse you! Darn you!!^000000	Будь ты проклят! Чёрт тебя побери!!^000000
+^FF6060I will curse the Ishida family	^FF6060Я буду проклинать род Исида,
+who made me like this! Forever!	который сделал меня такой! Вовеки!
+You better watch out, human!^000000	Берегись, человек!^000000
+^FF6060Everything that	^FF6060Всё, что
+Yoshinaga does will cause you	делает Ёсинага, будет приносить тебе
+unhappiness...^000000	несчастье...^000000
+^FF0000Yaaaaaaaaaaaaap!!^000000	^FF0000Я-а-а-а-а-а-а-а-а-ап!!^000000
+^FF6060Yelp! Haha! Yelp! Hahaha!	^FF6060Тяв! Ха-ха! Тяв! Ха-ха-ха!
+Are you trying to expel me from this body!?	Ты пытаешься изгнать меня из этого тела!?
+Shoo!! Yelp!^000000	Кыш!! Тяв!^000000
+[Ishida Saoko]	[Исида Саоко]
+...Huh? Why are you here...?	...А? Почему вы здесь...?
+*Urrmmm* My head hurts...	*У-у-ух* Голова болит...
+But I'm starting to remember everything...	Но я начинаю всё вспоминать...
+Thank you, traveler from a far off	Спасибо, путник из далёкой
+land. I owe you a great debt... Thank you very much...	страны. Я вам очень обязана... Огромное спасибо...
+I will tell my son that	Я скажу сыну, что
+you exorcised the fox...	вы изгнали лису...
+I should get some rest.	Мне нужно отдохнуть.
+My head aches, Young one.....	Голова болит, юноша.....
+Go to my son...	Идите к моему сыну...
+Oh, Are you...? You are the one	О, это вы...? Вы тот,
+who exorcised the fox... Welcome.	кто изгнал лису... Добро пожаловать.
+Please, have a seat...	Пожалуйста, садитесь...
+When I think over, being possessed	Как подумаю, то в том, что мной
+by the fox was my fault. I raised	завладела лиса, виновата я. Я плохо
+my son badly... Oh~	воспитала сына... Ох~
+He was a good boy when he was	Он был хорошим мальчиком, когда был
+young. I wasn't strict to him...	маленьким. Я не была с ним строгой...
+Long ago, this town wasn't as big	Давно этот город не был таким
+as it is today. There was no big	большим, как сегодня. Не было большого
+palace like Toukoujyo. Then, one	дворца, как Toukoujyo. А потом однажды
+day, my son brought great riches	мой сын принёс огромные богатства
+to the village. He never told me what he did to earn that fortune...	в деревню. Он так и не сказал мне, как добыл это состояние...
+He built the palace and helped	Он построил дворец, помогал
+the towners and make the town bigger.	горожанам и отстраивал город.
+He was perfect until...	Он был безупречен, пока...
+he started doing strange things.	не начал делать странные вещи.
+Things...which angered God.	Вещи...которые разгневали Бога.
+He learned forbidden magic,	Он изучал запретную магию,
+performed experiments	проводил опыты
+in the palace, caged monsters,	во дворце, держал монстров в клетках,
+did all sorts of horrible things...	делал всякие ужасные вещи...
+That is the reason why there are	Вот почему в Toukoujyo есть
+monsters in Toukoujyo... Finally,	монстры... В итоге
+God's wrath was unleashed. Even the Priest in the shrine couldn't help...	Божий гнев вырвался наружу. Даже Жрец в святилище не смог помочь...
+At last, the anger came toward	В итоге гнев обрушился на
+me...It seems God tried to warn my son with the fox.	меня...Похоже, Бог пытался предупредить моего сына через лису.
+However, my son won't stop.	Однако мой сын не остановится.
+If it is okay, please stop my son.	Если можно, пожалуйста, остановите моего сына.
+I don't have much time.	У меня немного времени.
+I don't know what to do...	Я не знаю, что делать...
+Please save this peaceful village.	Пожалуйста, спасите эту мирную деревню.
+I beg you please...	Умоляю вас...
+What is he truly thinking...?	Что у него на самом деле на уме...?
+^FF6060Yelp, Yelp, Another foolish human!	^FF6060Тяв, тяв, ещё один глупый человек!
+Yelp, Yelp, Who! Human!?	Тяв, тяв, Кто! Человек!?
+What are you doing!	Что ты делаешь!
+Shoo... Yelp! Yelp!^000000	Кыш... Тяв! Тяв!^000000
+^FF6060I will be in here until	^FF6060Я буду здесь, пока
+the Ishida family line dies out!	род Исида не угаснет!
+Don't disturb me! Yelp!^000000	Не мешай мне! Тяв!^000000
+[Kouji]	[Кодзи]
+Ralralrah Ralralrah Ralralrahralralrah~	Лала-ла Лала-ла Лала-лала-ла~
+When you're sick, rice cakes are no good~	Когда болеешь, рисовые лепёшки не по вкусу~
+Family is the best help, as it should~	Семья лучше всех поможет, ку-ку~
+When medicine doesn't help, that's when you'll see~	Когда лекарства не помогают, тогда и увидишь~
+That Mommy's love is best for me~	Что мамина любовь лучше всего, так и знай~
+Priest, Priest~	Жрец, Жрец~
+A fox is following me!	За мной ходит лиса!
+It's funny and a little absurd,	Забавно и немного нелепо,
+But I'll need noodles with fried bean curd!	Но мне понадобится лапша с жареным тофу!
+Priest, priest~	Жрец, жрец~
+If he doesn't leave when I scream and shout!	Если она не уйдёт, когда я кричу и зову!
+The North Shrine Priest should help me out~	Жрец Северного Святилища пусть поможет~
+A fox is following me.	За мной ходит лиса.
+If shouts alone don't make Fox scared,	Если одни крики Лису не напугают,
+I might need help from Tiger and Bear~!	Может, понадобится помощь Тигра и Медведя~!
+Anything else I need in this fight???	Что ещё мне понадобится в этом бою???
+Maybe some water from an Acolyte~!	Может, немного воды от Послушника~!
+Scary scary harbor ship~	Страшный-престрашный корабль в гавани~
+Empty of people, full of treasure~	Людей нет, полно сокровищ~
+But I don't remember~!	Но я не помню~!
+the rest of this...song???	остальное в этой...песне???
+Blue roof under the blue sky	Синяя крыша под синим небом
+Blue wall on the blue lake	Синяя стена на синем озере
+Blue wishes in the blue minds	Синие желания в синих мыслях
+Blue Blue Everything is Blue	Синее Синее Всё Синее
+[Takehue]	[Такехуе]
+Eh, you are a foreigner.	Э, вы чужеземец.
+I'm sure you visited me because	Уверен, вы пришли ко мне, потому что
+you are having fox troubles.	у вас проблемы с лисой.
+I can see that in your face.	Я вижу это по вашему лицу.
+Originally, the head priest should	Вообще-то вам должен был бы помочь
+help you, but this shrine has been	главный жрец, но это святилище
+abandoned long ago.	давно заброшено.
+It is hard to expel a fox from	Изгнать лису из человеческого тела
+a human body. If you have liquor	трудно. Если бы у вас был алкоголь
+and noodles with fried bean curd,	и лапша с жареным тофу,
+it would be easy, but they are hard to find.	было бы легко, но их трудно найти.
+I know a little about foxes, so let me tell you something...	Я кое-что знаю о лисах, так что позвольте кое-что рассказать...
+Foxes like to tease people but	Лисы любят дразнить людей, но
+it is rare for them to crave	они редко жаждут
+vengeance.	мести.
+If a fox is vengeful, it means that a human caused it harm.	Если лиса мстительна, значит, ей причинил вред человек.
+The fox will take its revenge	Лиса отомстит
+against, you, your family,	вам, вашей семье,
+even your close friends!	даже близким друзьям!
+Anyway, a stronger spirit	Как бы то ни было, более сильный дух
+will expel the fox from a human.	изгонит лису из человека.
+Come on, yell out and show me your spirit!	Ну же, крикните и покажите мне свой дух!
+Taaaaah!!	Та-а-а-а-ах!!
+Good. Show that spiritual	Хорошо. Покажите эту духовную
+energy to the fox several times.	энергию лисе несколько раз.
+Sooner or later, you'll be successful.	Рано или поздно у вас получится.
+Don't forget. You also need the	Не забывайте. Вам также нужно
+the embodiment of animals stronger	воплощение животных, более сильных,
+than the fox. Without these, your	чем лиса. Без них ваша
+concentration will be of no use.	сосредоточенность не будет иметь смысла.
+Eh? A foreigner. This shrine	Э? Чужеземец. В этом святилище
+has been without priests for a	давно нет жрецов.
+long time. My friend, Tokako and I come here to play around.	Мы с моим другом Токако приходим сюда поиграть.
+If you have been chased by	Если за вами гнались
+monsters, please relax.	монстры, пожалуйста, отдохните.
+Monsters cannot come here, so	Монстры сюда не заходят, так что
+take a rest in here.	отдохните здесь.
+[Shuda]	[Шуда]
+found Annon?	нашёл Аннона?
+found him yet?	уже нашёл его?
+Then where the	Так где же
+is he, then?!	он, а?!
+Oh well...	Ну что ж...
+I'm not sure if I can believe everything you said, but since you found the ring for me, that's good enough. Thank you for your help.	Не уверена, можно ли верить всему, что ты сказал, но раз ты нашёл мне кольцо, этого достаточно. Спасибо за помощь.
+If you happen to meet Annon during your travels, tell him to come back right away. You can go ahead and continue your adventures now~	Если случайно встретишь Аннона в странствиях, скажи ему немедленно возвращаться. Можешь продолжать свои приключения~
+If I ever	Если я когда-нибудь
+see him again...	его снова увижу...
+He will be ^660000punished^000000...	Он будет ^660000наказан^000000...
+^666666*grinds teeth*^000000	^666666*скрежещет зубами*^000000
+found Annon yet?	уже нашёл Аннона?
+I see. Oh well, it's alright.	Понятно. Ну что ж, ничего.
+Time isn't an issue for us.	Время для нас не проблема.
+And by 'us,' I mean '^660000you^000000.' I don't care about your plans or whatever else you may have scheduled, because you're going to make	А под «нами» я имею в виду «^660000тебя^000000». Мне всё равно на твои планы или что-то ещё, что ты запланировал, потому что ты найдёшь
+time for me! Oho ho ho ho ho!	для меня время! О-хо-хо-хо-хо!
+Ah... Is it...?!!	А... Неужели...?!!
+Yes, that's it!	Да, это оно!
+My engagement ring that was	Моё обручальное кольцо, которое
+thrown into the water by that stupid Annon!	этот глупый Аннон бросил в воду!
+Thank you so much! In your honor, our first seven kids will be named after you! Oho ho ho ho ho ho ho~	Огромное спасибо! В твою честь мы назовём твоим именем первых семерых детей! О-хо-хо-хо-хо-хо-хо~
+All I gotta do	Мне осталось
+is find Annon.	найти Аннона.
+Where the hell	Куда, чёрт возьми,
+did that moron go?!	делся этот дурак?!
+^666666*Ahem*^000000	^666666*Кхм*^000000
+I-I didn't mean	Я-я не хотела
+to scare him, all I wanted was	его пугать, я лишь хотела
+my engagement ring back.	вернуть своё обручальное кольцо.
+I guess the days	Наверное, дни
+of being a happy bride	счастливой невесты
+are still far away from me...	от меня ещё далеко...
+^3355FFShuda gazes directly	^3355FFШуда смотрит прямо
+at you with a puppy eyed look.^000000	на тебя щенячьими глазами.^000000
+D-Don't look at me that way!	Н-не смотри на меня так!
+Oh come on, you know everything that happened, and I know you're gonna continue adventuring	Ну хватит, ты же знаешь всё, что случилось, и я знаю, что ты и дальше будешь путешествовать
+around this area.	по этим краям.
+I was just asking you to find Annon while you do that. Now, isn't that such a small favor? Thank you for doing this for me~	Я лишь просила тебя найти Аннона, пока ты этим занимаешься. Разве это не маленькая услуга? Спасибо, что делаешь это для меня~
+In the meantime, I'll think of how I'm gonna pay back Annon for leaving me in misery! So hurry and find Annon! Hoo ho ho ho ho!	А тем временем я обдумаю, как отплатить Аннону за то, что бросил меня в несчастье! Так что скорее найди Аннона! Ху-хо-хо-хо-хо!
+(She's so scary!	(Какая она страшная!
+Making me do stuff	Снова заставляет меня
+for her again...)	что-то для неё делать...)
+(Why am I always	(Почему я всегда
+doing things for other	делаю что-то для других
+people anyway?!)	людей?!)
+Yes, I knew I could count on you! So find Annon! It's my destiny to make him ^660000mine^000000. Hoo ho ho ho ho!	Да, я знала, что могу на тебя рассчитывать! Так что найди Аннона! Моя судьба — сделать его ^660000своим^000000. Ху-хо-хо-хо-хо!
+I haven't seen him around the village for a while. And I don't think he jumped into the water to find my ring, since he's too sissy for that. He probably doesn't have the guts to see me without it.	Я давно не видела его в деревне. И не думаю, что он прыгнул в воду искать моё кольцо, потому что он для этого слишком слабак. Наверное, ему не хватает духу показаться мне без него.
+Will you please tell Annon that	Пожалуйста, скажи Аннону, что
+I got my ring back so he can come back to me now? I hope you'll remember that for me, adventurer.	я вернула своё кольцо, так что теперь он может ко мне вернуться? Надеюсь, ты это запомнишь, искатель приключений.
+Did you find my ring?	Ты нашёл моё кольцо?
+Show me, show it to me!	Покажи, покажи мне!
+What the...	Что за...
+You got nothing!	У тебя ничего нет!
+Don't lie to me,	Не ври мне,
+bring me my ring!	принеси моё кольцо!
+Hurry up and find	Скорее найди
+my ring. I'll be waiting	моё кольцо. Я буду ждать
+here for the good news.	здесь хороших новостей.
+Oho ho ho ho ho~!	О-хо-хо-хо-хо~!
+I feel a little bad asking you this, especially since you're	Мне немного неловко тебя об этом просить, тем более что ты
+an outsider.	чужак.
+But that ring is really important to me. If you could find it for me, I'd be the happiest woman in the whole world.	Но это кольцо для меня очень важно. Если бы ты нашёл его для меня, я была бы самой счастливой женщиной на всём свете.
+So please, I beg you.	Так что, пожалуйста, умоляю.
+Please bring my ring back to me.	Пожалуйста, верни мне моё кольцо.
+I want to live with Annon as a happy couple forever. Can't you understand that?!	Я хочу жить с Анноном счастливой парой вечно. Разве ты не понимаешь?!
+[Powerful-Looking Woman]	[Властная на вид женщина]
+Umm...?	Э-э...?
+Ah, you must be one of the tourists. I'd guide you around and listen to your stories about the outside world, but...	А, ты, наверное, один из туристов. Я бы провела тебе экскурсию и послушала твои истории о внешнем мире, но...
+I'm reeeally	Я сейчас о-о-очень
+busy right now.	занята.
+So very busy.	Очень-очень занята.
+You don't think I look busy just because I'm standing on one spot and not moving at all?! Oh. My. God. You're so rude!	Думаешь, я не занята, только потому что стою на одном месте и не двигаюсь?! Ох. Боже. Мой. Какой ты невежливый!
+Now, I've got to find my	Мне нужно найти своё
+engagement ring. If only	обручальное кольцо. Если бы
+my fiancee hadn't	мой жених его
+thrown it...	не выбросил...
+Lies~!	Враньё~!
+What 'what?'	Что «что»?
+You still think I'm	Ты всё ещё думаешь, что я
+standing around for my	стою здесь для собственного
+own amusement or something?!	развлечения или что?!
+No no no no...	Нет-нет-нет-нет...
+I meant, I can't	Я имел в виду, что не
+believe that you're	могу поверить, что ты
+engaged to someone!	с кем-то обручена!
+Wwwwaaaaaahhhhh!	У-у-у-а-а-а-а-а!
+Wh-who are you to say	К-кто ты такой, чтобы говорить
+something so rude to such a nice lady like myself. Go away, I don't wanna talk to you!	такую грубость такой милой леди, как я. Уходи, не хочу с тобой говорить!
+What lies?	Какое враньё?
+I'm not gonna put up with crap	Я не буду терпеть глупостей,
+if you're gonna say something like 'I can't believe you're engaged to someone!'	если ты скажешь что-то вроде «Не могу поверить, что ты с кем-то обручена!»
+Whoa whoa whoa~	Ой-ой-ой~
+Calm down, lady.	Успокойтесь, дамочка.
+Hear me out first.	Сначала выслушайте.
+What I'm wondering is...	Мне интересно...
+I know, I know.	Знаю, знаю.
+You're wondering why I'm	Тебе интересно, почему я
+standing near the water, right? Well, it's because my ring was thrown there and I've gotta	стою у воды, да? Ну, потому что моё кольцо бросили туда, и я должна
+get it back.	его вернуть.
+What am I doing, talking to a tourist like this? ^666666*Sigh...*^000000 Well, you learned what you wanted to know. I hope you're satisfied now.	Что я делаю, разговаривая так с туристом? ^666666*Вздыхает...*^000000 Что ж, ты узнал, что хотел. Надеюсь, теперь ты доволен.
+........Hey.	........Эй.
+Why are you staring at me?	Чего ты на меня уставился?
+Don't you have anything to do?	Тебе нечем заняться?
+No~ and you are an interesting girl.	Нет~ а ты интересная девушка.
+I see. Hmmm...	Понятно. Хм...
+You're kind of my type.	Ты немного в моём вкусе.
+No no, that doesn't mean I'm interested in you. Plus I'm	Нет-нет, это не значит, что ты мне нравишься. К тому же я
+already engaged.	уже обручена.
+Before you think of anything weird, I meant that I think you and me are a lot alike.	Прежде чем подумаешь что-то странное, я имела в виду, что мы с тобой очень похожи.
+My name is Shuda, I've lived in Ayotaya all my life. Since you don't have anything to do, I have	Меня зовут Шуда, я всю жизнь живу в Ayothaya. Раз тебе нечем заняться, у меня есть
+My fiance Annon is always interested in things other than me. I don't understand why, and I don't think I deserve to be ignored!	Моего жениха Аннона всегда интересует всё, кроме меня. Не понимаю почему, и не думаю, что заслуживаю, чтобы меня игнорировали!
+Anyways, we're engaged	Как бы то ни было, мы обручились
+and we got rings for each other...	и обменялись кольцами...
+I thought being engaged would improve our relationship. But he just took my ring and threw it into the water.	Я думала, помолвка улучшит наши отношения. Но он просто взял моё кольцо и бросил в воду.
+I got upset and yelled at him to get my ring back for me, and then	Я расстроилась и накричала, чтобы он вернул мне кольцо, а потом
+I never saw him after that.	больше его не видела.
+So what I want to ask is...	Так что я хочу попросить...
+You want me	Ты хочешь, чтобы я
+to find your	нашёл твоё
+ring, don't you?	кольцо, да?
+So you know	Так ты знаешь,
+what I want.	чего я хочу.
+That makes it	Так намного
+much simpler.	проще.
+And once I retrieve	А как только я верну
+the ring, I'll make	кольцо, я заставлю его
+him treat me to a much	угостить меня вполне
+deserved vacation in Jawaii...	заслуженным отпуском на Jawaii...
+...Where I will	...Где я его
+^660000enslave^000000 him.	^660000порабощу^000000.
+^666666*Grinds teeth*^000000	^666666*Скрежещет зубами*^000000
+(...H-Horrifying!)	(...У-ужасно!)
+So anyway, I want you to go out and find my engagement ring. Since the water is calm and still around here, the ring is probably still under the water, and hasn't been swept away yet.	Итак, я хочу, чтобы ты пошёл и нашёл моё обручальное кольцо. Вода здесь спокойная и неподвижная, так что кольцо, наверное, всё ещё под водой, и его ещё не унесло.
+And so, that is my quest for you. It should keep you entertained for a while. So get into the water, and I'll supervise from here.	Итак, вот моё задание для тебя. Оно тебя какое-то время развлечёт. Так что лезь в воду, а я буду присматривать отсюда.
+Oho ho ho ho ho!	О-хо-хо-хо-хо!
+Are you gonna just stare and	Ты так и будешь смотреть
+not help at all? I thought the word adventurer was synonymous	и совсем не поможешь? Я думала, слово «искатель приключений» означает
+with 'hero,' not 'lazy.'	«герой», а не «лентяй».
+Oh I see...	О, понятно...
+Don't help strangers, do you?	Не помогаешь незнакомцам, да?
+Well, my name is Shuda, a beautiful damsel waiting for her engagement ring to rise up from the water.	Что ж, меня зовут Шуда, я прекрасная дева, ждущая, когда её обручальное кольцо всплывёт из воды.
+There...!	Вот...!
+We're not	Теперь мы уже не
+strangers anymore!	незнакомцы!
+Don't you pity me, and my tragic situation? If someone were to help this precious maiden find her ring, she'd be the happiest bride in the whole world.	Разве тебе не жаль меня и моего трагического положения? Если бы кто-то помог этой драгоценной деве найти кольцо, она стала бы самой счастливой невестой на всём свете.
+And her savior	А её спасителя
+would be known as	знали бы как
+the hero of Ayotaya.	героя Ayothaya.
+ ...Say what?!	 ...Что-что?!
+Basically, you're gonna find my engagement ring, and I'll be the happiest bride in the whole world and I'll live happily ever after. What's so hard to understand	По сути, ты найдёшь моё обручальное кольцо, а я стану самой счастливой невестой на всём свете и буду жить долго и счастливо. Что здесь
+about that?	непонятного?
+Sure, Annon, he's my fiancee, is spineless and disappears whenever	Да, Аннон, мой жених, бесхребетный и исчезает каждый раз,
+I say something a little too harsh. What a little girl! Can't he see I'm trying to make him a better man?!	когда я скажу что-то резковато. Какая девчонка! Разве он не видит, что я пытаюсь сделать из него лучшего мужчину?!
+He ran away	Он от тебя
+from you, didn't he?	сбежал, да?
+What was that?	Что-что?
+You're way	Ты слишком
+too good for him.	хороша для него.
+(I'd have run away myself!)	(Я бы и сам сбежал!)
+Yes, yes, I know.	Да, да, знаю.
+But what's important	Но главное то,
+is that once I get my ring back, Annon will be permanently mine. Till ^660000death do we part^000000.	что как только я верну кольцо, Аннон будет моим навсегда. Пока ^660000смерть не разлучит нас^000000.
+So, are you	Так ты
+gonna help me or what?!	поможешь мне или нет?!
+If you do, me and Annon are gonna name our first seven children after you.	Если да, мы с Анноном назовём твоим именем первых семерых детей.
+So go and look under the water! There's no water current, so I'm sure it's still there! What are you waiting for, it's should be an easy swim for you! Oho ho ho ho ho!	Так что иди и поищи под водой! Течения нет, так что я уверена, что оно всё ещё там! Чего ты ждёшь, тебе это должно быть легко! О-хо-хо-хо-хо!
+Why isn't it coming up from the water? Maybe if I stirred around with a wooden stick...?	Почему оно не всплывает? Может, если поворошить деревянной палкой...?
+I'm busy, so if you	Я занята, так что если
+want something	тебе что-то нужно,
+I can't help you!	я не могу помочь!
+^666666Stupid tourists, running	^666666Глупые туристы, бегают
+around all over Ayotalla,	по всей Ayothaya,
+pestering and bothering	пристают и докучают
+beautiful girls like me...^000000	таким красивым девушкам, как я...^000000
+Where the	Где же оно,
+hell is it!?	чёрт возьми!?
+you looking at?	ты смотришь?
+Haven't you ever seen a delicate damsel sigh before? Leave me the hell alone!	Никогда не видел, как вздыхает нежная дева? Оставь меня, чёрт возьми, в покое!
+A blood stain?	Пятно крови?
+I should take a look...	Нужно взглянуть...

@@ -51971,3 +51971,603 @@ From now on, I will no longer ask you favors and give you fish slices in return.
 Practice your skill with that knife and teach mainlanders the pleasure of fine cuisine...	Відточуй майстерність цим ножем і навчи материковців насолоді вишуканої кухні...
 Wow...these are real hearts of	Ого...це справжні серця
 mermaid. The legends saying	русалки. Легенди кажуть
+that these could be found in another continent were true...	що їх можна знайти на іншому континенті, правдиві...
+Gathering all these must have been hard...Well, then.	Зібрати все це, мабуть, було важко...Що ж.
+Today, I will use all of my	Сьогодні я використаю всі свої
+ingredients to make a special cuisine for you!	продукти, щоб приготувати для тебе особливу страву!
+Give me a moment...	Хвилинку...
+I shall show you my ^0000FFtrue culinary skill^000000.	Я покажу тобі ^0000FFсправжню кулінарну майстерність^000000.
+Try these first.	Спершу скуштуй ось це.
+Made from the freshest ingredients.	Зроблено з найсвіжіших продуктів.
+Try these too.	І це скуштуй.
+My shop's fish slices are the best of the best!	Fish slice моєї крамниці — найкращі з найкращих!
+Have some more. Don't say no...!	Їж ще. Не відмовляйся...!
+Isn't it good? Huh? Isn't it good?	Хіба не смачно? Га? Хіба не смачно?
+Haha~! Not done yet!	Ха-ха~! Це ще не все!
+It's okay, have some more!	Нічого, їж ще!
+Take the leftovers.	Забери рештки.
+You look stuffed...	Ти, здається, наївся...
+Share the rest with your friends and family.	Поділися рештою з друзями й рідними.
+Thanks a lot for today! Haha!	Щиро дякую за сьогодні! Ха-ха!
+Come back again when you feel like helping. Take care...!!!	Повертайся, коли захочеш допомогти. Бережи себе...!!!
+100 ^0000FFHearts of Mermaid^000000, okay?	100 ^0000FFHeart of Mermaid^000000, гаразд?
+Bring me the supplies, please.	Будь ласка, принеси мені продукти.
+Holy cow~	Отакої~
+This is a problem.....	Оце проблема.....
+There are so many customers, but I can't get all the ingredients that I need...	Стільки клієнтів, а я не можу дістати всіх потрібних продуктів...
+Some of my customers will not get	Дехто з моїх клієнтів не матиме
+the chance to eat fine Amatsu cuisine...	нагоди скуштувати вишукану кухню Amatsu...
+Well, well. Are you a customer?	Ну-ну. Ти клієнт?
+Welcome. As always, my shop	Ласкаво просимо. Як завжди, моя крамниця
+highly values the freshness of	дуже цінує свіжість
+fish slices. What brings you down here...?	fish slice. Що тебе сюди привело...?
+I would like to buy Sushi	Я хочу купити Суші
+I would like to buy fish slice	Я хочу купити fish slice
+Do you need assistance?	Вам потрібна допомога?
+Keep up the good work	Так тримати
+Alright...! How many?	Гаразд...! Скільки?
+A set of Sushi is 700z. If you	Набір Суші коштує 700z. Якщо
+want just 1 Sushi. It is 74z.	хочеш лише 1 Суші — 74z.
+If you want more, tell me.	Якщо хочеш більше, скажи.
+700z A set!	700z Набір!
+74z A piece!	74z Штука!
+I will try it later	Скуштую пізніше
+Oh man, you don't have enough money.	Ох, у тебе бракує грошей.
+If you want to eat delicious fish slices, you better bring more money.	Якщо хочеш поїсти смачних fish slice, принось більше грошей.
+There you go. If you like the taste, please order some more.	Ось. Якщо сподобається смак, замовляй ще.
+If you want to eat delicious Sushi,	Якщо хочеш поїсти смачних Суші,
+you better bring more money.	принось більше грошей.
+Up to you. My Sushi is	Як хочеш. Мої Суші —
+the best of the best! The taste	найкращі з найкращих! Смак
+and freshness are the best in the	і свіжість найкращі в
+world. If you have time, try my Sushi.	світі. Якщо матимеш час, скуштуй мої Суші.
+A set of fish slices is 350z.	Набір fish slice коштує 350z.
+1 fish slice is 37z.	1 fish slice — 37z.
+350z A set!	350z Набір!
+37z A piece!	37z Штука!
+If you want to eat delicious fish slice, you better bring more money.	Якщо хочеш поїсти смачних fish slice, принось більше грошей.
+Up to you. My fish slice is	Як хочеш. Мої fish slice —
+world. If you have time, try my fish slices.	світі. Якщо матимеш час, скуштуй мої fish slice.
+Haha~ YOU are the one who needs	Ха-ха~ Це ТОБІ потрібна
+assistance! Help others	допомога! Допомагай іншим,
+when you can take care of yourself.	коли зможеш подбати про себе.
+Some help would be great~!!	Трохи допомоги було б чудово~!!
+I was worried because we always	Я хвилювався, бо в нас завжди
+run out of ingredients...	закінчуються продукти...
+Will you do me a favor?	Зробиш мені послугу?
+I will reward you.	Я тебе винагороджу.
+I need some candies to make	Мені потрібні цукерки, щоб зробити
+a dessert for the customers.	десерт для клієнтів.
+Bring me ^0000FF10 Candy^000000.	Принеси мені ^0000FF10 Candy^000000.
+It's not hard, right?	Це ж не важко, правда?
+I need some crab shells to make	Мені потрібні крабові панцирі, щоб зробити
+a sauce for my cuisine...	соус для моєї страви...
+If you bring me ^0000FF10 Crab Shells^000000,	Якщо принесеш мені ^0000FF10 Crab Shell^000000,
+Okay?	Гаразд?
+I have used all of my conches.	Я використав усі свої черепашки.
+I need it to make an appetizer...	Вони потрібні мені для закуски...
+Please bring me ^0000FF10 Conches^000000.	Будь ласка, принеси мені ^0000FF10 Conch^000000.
+It is hard to find conches around here...	Тут важко знайти черепашки...
+Please do me this favor.	Будь ласка, зроби мені цю послугу.
+Decorative fish tails are out of	Декоративні риб'ячі хвости
+stock. This is urgent...	закінчилися. Це терміново...
+Please bring me ^0000FF10 fish tails^000000.	Будь ласка, принеси мені ^0000FF10 Fish Tail^000000.
+They are always missing when I need them badly...	Їх завжди немає, коли вони дуже потрібні...
+We are missing a platter to serve	Нам бракує таці, щоб подавати
+fish slices to customers.	клієнтам fish slice.
+Will you buy me some fine porcelain ^0000FFChina^000000?	Купиш мені вишуканої порцеляни ^0000FFChina^000000?
+I can't just put food anywhere...	Не можу ж я класти їжу будь-куди...
+Don't ask me why...	Не питай мене чому...
+But, I need something special...	Але мені потрібно щось особливе...
+^0000FF100 Hearts of Mermaid^000000.....	^0000FF100 Heart of Mermaid^000000.....
+I know that it sounds impossible, but it is really important to me...	Знаю, звучить неможливо, але для мене це справді важливо...
+Don't ask any questions	Не став жодних запитань
+about my request...	про моє прохання...
+Just keep what I want in mind.	Просто пам'ятай, що мені потрібно.
+Will you buy me some fine porcelain ^0000FFChina^000000? I can't just put food anywhere...	Купиш мені вишуканої порцеляни ^0000FFChina^000000? Не можу ж я класти їжу будь-куди...
+Well, good luck to you...	Що ж, щасти тобі...
+I will be waiting for you.	Я чекатиму на тебе.
+Don't forget what I asked...	Не забудь, що я просив...
+Haha, you won't forget the flavor of my fish slice once you've	Ха-ха, ти не забудеш смаку моїх fish slice, щойно
+tasted it. If you have time, try my fish slices.	скуштуєш. Якщо матимеш час, скуштуй мої fish slice.
+[Gate Soldier]	[Вартовий біля воріт]
+You can't enter here.	Сюди не можна.
+The mother of our lord is resting in here. She needs her rest.	Тут відпочиває мати нашого володаря. Їй потрібен спокій.
+She has been sick for months.	Вона хворіє вже кілька місяців.
+That is why she is staying in here.	Тому вона й перебуває тут.
+It's a pretty fearsome sickness...	Досить страшна хвороба...
+She should regain her health...	Вона має одужати...
+But still, my lord is worrying so much.	Але все ж мій володар дуже хвилюється.
+Augh! I was suprised by that loud sound.	Ох! Мене налякав той гучний звук.
+What happened? Huh?	Що сталося? Га?
+The mother of our lord hasn't	Мати нашого володаря ще не
+fully recovered her health.	зовсім одужала.
+Still, she is better than before.	Та все ж їй краще, ніж раніше.
+If you are sent by my lord,	Якщо тебе прислав мій володар,
+it is okay to enter...	можна ввійти...
+But you wouldn't be able to cure	Але ти не зможеш її вилікувати.
+her. Many others tried and failed.	Багато хто пробував і не зміг.
+The mother of our lord is resting in here.	Тут відпочиває мати нашого володаря.
+Please, be quiet.	Будь ласка, тихо.
+The mother of the lord is staying in here. She needs to relax.	Тут перебуває мати володаря. Їй треба відпочивати.
+Why is this happening	Чому це трапляється
+to my kind lord...	з моїм добрим володарем...
+How can it be? *Sob*...	Як таке можливо? *Схлип*...
+Eh? Something was flying	Е? Щось пролетіло
+in the sky... You didn't see? Ugh.	в небі... Ти не бачив? Ох.
+That sound suprised me.	Той звук мене налякав.
+Now our lord is relieved.	Тепер наш володар заспокоївся.
+We were so worrying about it so much.	Ми так за це хвилювалися.
+Now, it is okay... *sob*.	Тепер усе гаразд... *схлип*.
+Oh...man. People from the other	Ох...ну. Люди з інших
+continents are all doctors!	континентів — усі лікарі!
+How many doctors have come to visit?! I can't even count anymore!	Скільки лікарів уже приходило?! Я вже й рахувати перестав!
+[Jiro]	[Дзіро]
+I'm Jiro, the administrator	Я Дзіро, управитель
+of this Palace. What can I do for you?	цього Палацу. Чим можу допомогти?
+Issue me a Transit Permit	Видайте мені Перепустку
+I want to live in Amatsu	Я хочу жити в Amatsu
+You already have one...	У вас уже є одна...
+You don't need to have two of them.	Вам не потрібно дві.
+Did you lose your Transit Permit?	Ви загубили Перепустку?
+You need to pay 10,000 zeny as a tax	Щоб видати нову Перепустку,
+to issue another Transit Permit.	потрібно сплатити мито 10,000 zeny.
+Issue one	Видати
+Talk to you later	Поговоримо пізніше
+Don't lose it this time.	Цього разу не загубіть.
+Okay, then...	Що ж...
+Talk to me when you need help.	Звертайтеся, коли знадобиться допомога.
+The lord announced that	Володар оголосив, що
+he grants guests from Rune-Midgard the right to go anywhere.	надає гостям із Rune-Midgard право ходити будь-куди.
+You don't need me to issue you a Transit Permit.	Вам не потрібно, щоб я видавав Перепустку.
+That is impossible. You're free to	Це неможливо. Ви вільні ходити
+go anywhere in Amatsu, but my lord doesn't want to concern himself with immigration.	будь-де в Amatsu, але мій володар не хоче займатися імміграцією.
+Instead of that, you can stay here as long as you want.	Натомість можете залишатися тут скільки завгодно.
+[Jyuro]	[Дзюро]
+What are you doing in here?	Що ви тут робите?
+There is nothing interesting here.	Тут немає нічого цікавого.
+That is true	Це правда
+Open the gate	Відчиніть ворота
+There are much better things to enjoy in town. Have a good time...	У місті є набагато кращі розваги. Гарно проведіть час...
+You have the ticket...	У вас є квиток...
+Do you want me to send you now, or do you need a little instruction?	Відправити вас зараз, чи вам потрібні настанови?
+I will go in	Я ввійду
+Instruction, please	Настанови, будь ласка
+I will open the gate.	Я відчиню ворота.
+Take care of yourself...	Бережіть себе...
+The area beyond this gate is	Місцевість за цими воротами
+protected by some kind of magic.	захищена якоюсь магією.
+You may get killed by someone	Вас можуть убити
+or get lost.	або ви заблукаєте.
+I can't tell you much.	Багато я вам не скажу.
+I didn't go far inside and	Я не заходив далеко всередину
+and just took a quick look.	й лише швидко роззирнувся.
+First.....	Перше.....
+'Do not trust what you are	«Не вір тому, що
+seeing.' I don't know what	бачиш». Не знаю, що
+it means, but I guess you shouldn't believe everything before your eyes.	це означає, але, мабуть, не варто вірити всьому, що бачиш на власні очі.
+Second.....	Друге.....
+'There are certain rules in	«У магії є певні
+magic.' Everything has a	правила». Усе має
+reason to exist. Magic is not an exception. You can probably find the answer...	причину існування. Магія не виняток. Мабуть, ви знайдете відповідь...
+Well, I will open this gate.	Що ж, я відчиню ці ворота.
+You need a Transit Permit to go in.	Щоб увійти, потрібна Перепустка.
+Please, go back.	Будь ласка, поверніться.
+What gate are you talking about?	Про які ворота ви кажете?
+A gate? On the top floor of the building??? Surely, you must been be mistaken.	Ворота? На верхньому поверсі будівлі??? Ви, певно, помиляєтеся.
+Show him the ticket	Показати йому квиток
+What? That pass is...?	Що? Ця перепустка...?
+That Transit Permit is from	Цю Перепустку видав
+the lord but I guess it has	володар, але, мабуть, її
+been issued to the wrong person.	видали не тій людині.
+I will keep this ticket because	Я залишу цей квиток собі, бо
+it was issued without permission.	його видали без дозволу.
+This is a warning.	Це попередження.
+Be careful.	Будьте обережні.
+There are more things to enjoy in town. Have a good time...	У місті є кращі розваги. Гарно проведіть час...
+There are more things to enjoy in town. Have yourself a good time...	У місті є кращі розваги. Гарно проведіть час...
+Do you want to go back?	Хочете повернутися?
+Yes, I do	Так, хочу
+I will stay here	Я залишуся тут
+Take care of yourself.	Бережіть себе.
+Take care...	Бережіть себе...
+[Ishida Yoshinaga]	[Ісіда Йосінаґа]
+What! A foreigner...? *Phew*	Що! Чужоземець...? *Фух*
+I'm sorry, but I'm not in	Вибачте, але я не в
+the mood to meet new people!	настрої знайомитися!
+Get out! I'm not interested	Геть! Мені нецікаво,
+in who you are.	хто ви.
+I'm not feeling well!	Мені недобре!
+What! A foreigner? What brings	Що! Чужоземець? Що вас
+you here? If it is not urgent,	сюди привело? Якщо не терміново,
+come to me another time...!	приходьте іншим разом...!
+I heard about your mother...	Я чув про вашу матір...
+Your last name is nice	У вас гарне прізвище
+Oh...So you know about her disease?	О...То ви знаєте про її хворобу?
+I've heard that, in foreign lands,	Я чув, що в чужих краях
+the body of medical knowledge can	медичні знання можуть
+be quite amazing.	бути вельми дивовижними.
+Welcome. As you know, I'm the	Ласкаво просимо. Як ви знаєте, я
+lord of Toukoujyo,	володар Toukoujyo,
+Ishida Yoshinaga. Nice to	Ісіда Йосінаґа. Радий
+Let's get to the point.	Перейдімо до справи.
+My mother is not doing well recently. I know you are here because of that.	Останнім часом моїй матері погано. Я знаю, що ви тут через це.
+Can you cure her disease?	Чи можете ви вилікувати її хворобу?
+Until now, many famous doctors	Досі багато відомих лікарів
+have visited her, but they	відвідували її, але
+all failed to cure her disease	всім їм не вдалося вилікувати її хворобу,
+and made it worse...	і вони лише погіршили стан...
+They disappointed me.	Вони мене розчарували.
+You, who hail from Rune-Midgard,	Ви, що прибули з Rune-Midgard,
+may be able to cure my mother's disease. I will reward you well if you succeed...	можливо, зможете вилікувати хворобу моєї матері. Якщо вдасться, я щедро винагороджу...
+I beg you...Please.	Благаю вас...Будь ласка.
+My mother is living in a house outside of the palace.	Моя мати живе в будинку за межами палацу.
+Come to me when you finish your treatment.	Приходьте до мене, коли закінчите лікування.
+Nice!? So What?!	Гарне!? І що?!
+Read my name until you get	Читайте моє ім'я, поки не
+tired of it! Darn it!	набридне! Чорт забирай!
+Joking, even in this critical situation... *Phew*...	Жартувати навіть у такій скрутній ситуації... *Фух*...
+Please have a good time in Amatsu.	Будь ласка, гарно проведіть час в Amatsu.
+...Whatever!	...Байдуже!
+...me? Don't you know? Huh?	...я? Ви не знаєте? Га?
+I'm the lord of this palace.	Я володар цього палацу.
+If you don't know, talk to	Якщо не знаєте, поговоріть
+the soldiers outside!	з вартовими надворі!
+I've hear the great news!	Я чув чудову новину!
+My mother seems to have gotten better. What was her disease?	Моїй матері, здається, покращало. Що це була за хвороба?
+A fox? Is that so? Oh...	Лисиця? Он як? О...
+It wasn't a disease...!!	Це була не хвороба...!!
+Why didn't I notice?!	Як я не помітив?!
+Darn fox. To run away and	Клята лисиця. Втекти й так
+take revenge on me in such a	помститися мені в такий
+way...Well, then. There's no chance of revenge now... Hahaha!	спосіб...Що ж. Тепер помсти не буде... Ха-ха-ха!
+Hmm, Mmm. Hmm...	Гм, М-м. Гм...
+Anyway, thank you for helping me.	Хай там як, дякую за допомогу.
+Mother will be okay now...	Тепер із матір'ю все буде гаразд...
+I want to reward you...	Я хочу вас винагородити...
+But what would be nice...?	Але що було б добре...?
+Alright, I will give you	Гаразд, я дам вам
+a Transit Permit.	Перепустку.
+You can go anywhere	З цим квитком ви зможете
+with this ticket.	ходити будь-куди.
+This isn't a big reward but	Це не велика нагорода, але
+someday it will be useful for you.	колись вона вам знадобиться.
+Ask my soldier, 'Jyuro' about the details.	Подробиці спитайте в мого вартового, «Дзюро».
+Hmm, I heard that my mother	Гм, я чув, що моїй матері
+got better...but	покращало...але
+How can I know if you cured	Як мені знати, ви її вилікували
+her or not?	чи ні?
+Is there any evidence to prove	Чи є доказ, що
+that you cured her?	ви її вилікували?
+Show me the evidence to prove	Покажіть мені доказ
+your treatment. I've been	вашого лікування. Я
+meeting so many foreigners.	зустрічав стільки чужоземців.
+But not all of them are trustworthy.	Але не всім із них можна довіряти.
+Well... Have a good time.	Що ж... Гарно проведіть час.
+*Chuckle* Have a good time	*Смішок* Гарно проведіть час
+in Amatsu.....	в Amatsu.....
+Foreigners are always welcome.	Чужоземцям тут завжди раді.
+How is my mom's status?	Як стан моєї мами?
+If you find the name of the disease, please tell me.	Якщо дізнаєтеся назву хвороби, будь ласка, скажіть мені.
+I was worrying about	Я хвилювався за неї
+her all night.	всю ніч.
+Because you carry with you	Оскільки ви несете з собою
+knowledge from Rune-Midgard,	знання з Rune-Midgard,
+I have faith in your ability.	я вірю у ваші здібності.
+^FF6060Yelp, Yelp, a foolish human	^FF6060Тяв, тяв, знову нерозумна
+again! What are you going to do	людина! Що ти робитимеш,
+to get rid of me!?^000000	щоб мене позбутися!?^000000
+^FF6060You look like you learned	^FF6060Схоже, ти десь чогось
+something from somewhere, but	навчився, але
+it won't harm me!! Yelp!^000000	мені це не зашкодить!! Тяв!^000000
+Taaaah!!	Та-а-ах!!
+^FF6060Yelp! Yelp! Yelp! Human!	^FF6060Тяв! Тяв! Тяв! Людино!
+To expel me from this body like	Вигнати мене з цього тіла отак!
+this! Curse you! Darn you!!^000000	Будь ти проклятий! Чорт тебе забирай!!^000000
+^FF6060I will curse the Ishida family	^FF6060Я проклинатиму рід Ісіда,
+who made me like this! Forever!	що зробив мене такою! Повіки!
+You better watch out, human!^000000	Стережися, людино!^000000
+^FF6060Everything that	^FF6060Усе, що
+Yoshinaga does will cause you	робить Йосінаґа, приноситиме тобі
+unhappiness...^000000	нещастя...^000000
+^FF0000Yaaaaaaaaaaaaap!!^000000	^FF0000Я-а-а-а-а-а-а-а-а-ап!!^000000
+^FF6060Yelp! Haha! Yelp! Hahaha!	^FF6060Тяв! Ха-ха! Тяв! Ха-ха-ха!
+Are you trying to expel me from this body!?	Ти намагаєшся вигнати мене з цього тіла!?
+Shoo!! Yelp!^000000	Киш!! Тяв!^000000
+[Ishida Saoko]	[Ісіда Саоко]
+...Huh? Why are you here...?	...Га? Чому ви тут...?
+*Urrmmm* My head hurts...	*У-у-ух* Голова болить...
+But I'm starting to remember everything...	Але я починаю все пригадувати...
+Thank you, traveler from a far off	Дякую, мандрівнику з далекого
+land. I owe you a great debt... Thank you very much...	краю. Я вам дуже завдячую... Щиро дякую...
+I will tell my son that	Я скажу синові, що
+you exorcised the fox...	ви вигнали лисицю...
+I should get some rest.	Мені треба відпочити.
+My head aches, Young one.....	Голова болить, юначе.....
+Go to my son...	Ідіть до мого сина...
+Oh, Are you...? You are the one	О, це ви...? Ви той,
+who exorcised the fox... Welcome.	хто вигнав лисицю... Ласкаво просимо.
+Please, have a seat...	Будь ласка, сідайте...
+When I think over, being possessed	Як подумаю, то в тому, що мною
+by the fox was my fault. I raised	заволоділа лисиця, винна я. Я погано
+my son badly... Oh~	виховала сина... Ох~
+He was a good boy when he was	Він був добрим хлопчиком, коли був
+young. I wasn't strict to him...	малим. Я не була з ним суворою...
+Long ago, this town wasn't as big	Давно це місто не було таким
+as it is today. There was no big	великим, як сьогодні. Не було великого
+palace like Toukoujyo. Then, one	палацу, як Toukoujyo. А потім одного
+day, my son brought great riches	дня мій син приніс величезні багатства
+to the village. He never told me what he did to earn that fortune...	в село. Він так і не сказав мені, як здобув ці статки...
+He built the palace and helped	Він збудував палац, допомагав
+the towners and make the town bigger.	містянам і розбудовував місто.
+He was perfect until...	Він був бездоганним, аж поки...
+he started doing strange things.	не почав робити дивні речі.
+Things...which angered God.	Речі...що розгнівали Бога.
+He learned forbidden magic,	Він вивчав заборонену магію,
+performed experiments	проводив досліди
+in the palace, caged monsters,	в палаці, тримав монстрів у клітках,
+did all sorts of horrible things...	робив усілякі жахливі речі...
+That is the reason why there are	Ось чому в Toukoujyo є
+monsters in Toukoujyo... Finally,	монстри... Зрештою,
+God's wrath was unleashed. Even the Priest in the shrine couldn't help...	Божий гнів вирвався назовні. Навіть Жрець у святилищі не зміг допомогти...
+At last, the anger came toward	Зрештою гнів обрушився на
+me...It seems God tried to warn my son with the fox.	мене...Схоже, Бог намагався попередити мого сина через лисицю.
+However, my son won't stop.	Проте мій син не зупиниться.
+If it is okay, please stop my son.	Якщо можна, будь ласка, зупиніть мого сина.
+I don't have much time.	У мене небагато часу.
+I don't know what to do...	Я не знаю, що робити...
+Please save this peaceful village.	Будь ласка, врятуйте це мирне село.
+I beg you please...	Благаю вас...
+What is he truly thinking...?	Що в нього насправді на думці...?
+^FF6060Yelp, Yelp, Another foolish human!	^FF6060Тяв, тяв, ще одна нерозумна людина!
+Yelp, Yelp, Who! Human!?	Тяв, тяв, Хто! Людина!?
+What are you doing!	Що ти робиш!
+Shoo... Yelp! Yelp!^000000	Киш... Тяв! Тяв!^000000
+^FF6060I will be in here until	^FF6060Я буду тут, поки
+the Ishida family line dies out!	рід Ісіда не згасне!
+Don't disturb me! Yelp!^000000	Не заважай мені! Тяв!^000000
+[Kouji]	[Кодзі]
+Ralralrah Ralralrah Ralralrahralralrah~	Лала-ла Лала-ла Лала-лала-ла~
+When you're sick, rice cakes are no good~	Як хворієш, рисові коржики не до смаку~
+Family is the best help, as it should~	Сім'я найкраще допоможе, ку-ку~
+When medicine doesn't help, that's when you'll see~	Як ліки не допомагають, тоді й побачиш~
+That Mommy's love is best for me~	Що мамина любов найкраща, не пробачиш~
+Priest, Priest~	Жрець, Жрець~
+A fox is following me!	За мною ходить лисиця!
+It's funny and a little absurd,	Кумедно й трохи безглуздо,
+But I'll need noodles with fried bean curd!	Але мені знадобиться локшина з смаженим тофу!
+Priest, priest~	Жрець, жрець~
+If he doesn't leave when I scream and shout!	Якщо вона не піде, коли я кричу й гукаю!
+The North Shrine Priest should help me out~	Жрець Північного Святилища хай допоможе~
+A fox is following me.	За мною ходить лисиця.
+If shouts alone don't make Fox scared,	Якщо самі крики Лисицю не налякають,
+I might need help from Tiger and Bear~!	Може, знадобиться допомога Тигра й Ведмедя~!
+Anything else I need in this fight???	Що ще мені знадобиться в цьому бою???
+Maybe some water from an Acolyte~!	Може, трохи води від Послушника~!
+Scary scary harbor ship~	Страшний-престрашний корабель у гавані~
+Empty of people, full of treasure~	Людей немає, повно скарбів~
+But I don't remember~!	Але я не пам'ятаю~!
+the rest of this...song???	решти цієї...пісні???
+Blue roof under the blue sky	Синій дах під синім небом
+Blue wall on the blue lake	Синя стіна на синьому озері
+Blue wishes in the blue minds	Сині бажання в синіх думках
+Blue Blue Everything is Blue	Синє Синє Усе Синє
+[Takehue]	[Такехуе]
+Eh, you are a foreigner.	Е, ви чужоземець.
+I'm sure you visited me because	Певен, ви прийшли до мене, бо
+you are having fox troubles.	у вас проблеми з лисицею.
+I can see that in your face.	Я бачу це по вашому обличчю.
+Originally, the head priest should	Взагалі-то вам мав би допомогти
+help you, but this shrine has been	головний жрець, але це святилище
+abandoned long ago.	давно покинуте.
+It is hard to expel a fox from	Вигнати лисицю з людського тіла
+a human body. If you have liquor	важко. Якби у вас був алкоголь
+and noodles with fried bean curd,	і локшина зі смаженим тофу,
+it would be easy, but they are hard to find.	було б легко, але їх важко знайти.
+I know a little about foxes, so let me tell you something...	Я дещо знаю про лисиць, тож дозвольте дещо розповісти...
+Foxes like to tease people but	Лисиці люблять дражнити людей, але
+it is rare for them to crave	вони рідко прагнуть
+vengeance.	помсти.
+If a fox is vengeful, it means that a human caused it harm.	Якщо лисиця мстива, значить, їй заподіяла шкоду людина.
+The fox will take its revenge	Лисиця помститься
+against, you, your family,	вам, вашій сім'ї,
+even your close friends!	навіть близьким друзям!
+Anyway, a stronger spirit	Хай там як, сильніший дух
+will expel the fox from a human.	вижене лисицю з людини.
+Come on, yell out and show me your spirit!	Ну ж бо, крикніть і покажіть мені свій дух!
+Taaaaah!!	Та-а-а-а-ах!!
+Good. Show that spiritual	Добре. Покажіть цю духовну
+energy to the fox several times.	енергію лисиці кілька разів.
+Sooner or later, you'll be successful.	Рано чи пізно вам вдасться.
+Don't forget. You also need the	Не забувайте. Вам також потрібне
+the embodiment of animals stronger	втілення тварин, сильніших
+than the fox. Without these, your	за лисицю. Без них ваша
+concentration will be of no use.	зосередженість не матиме сенсу.
+Eh? A foreigner. This shrine	Е? Чужоземець. У цьому святилищі
+has been without priests for a	давно немає жерців.
+long time. My friend, Tokako and I come here to play around.	Ми з моїм другом Токако приходимо сюди погратися.
+If you have been chased by	Якщо за вами гналися
+monsters, please relax.	монстри, будь ласка, відпочиньте.
+Monsters cannot come here, so	Монстри сюди не заходять, тож
+take a rest in here.	відпочиньте тут.
+[Shuda]	[Шуда]
+found Annon?	знайшов Аннона?
+found him yet?	вже знайшов його?
+Then where the	То де ж
+is he, then?!	він, га?!
+Oh well...	Ну що ж...
+I'm not sure if I can believe everything you said, but since you found the ring for me, that's good enough. Thank you for your help.	Не певна, чи можу вірити всьому, що ти сказав, але раз ти знайшов мені перстень, цього досить. Дякую за допомогу.
+If you happen to meet Annon during your travels, tell him to come back right away. You can go ahead and continue your adventures now~	Якщо випадково зустрінеш Аннона в мандрах, скажи йому негайно повертатися. Можеш продовжувати свої пригоди~
+If I ever	Якщо я колись
+see him again...	його знову побачу...
+He will be ^660000punished^000000...	Його буде ^660000покарано^000000...
+^666666*grinds teeth*^000000	^666666*скрегоче зубами*^000000
+found Annon yet?	вже знайшов Аннона?
+I see. Oh well, it's alright.	Зрозуміло. Ну що ж, нічого.
+Time isn't an issue for us.	Час для нас не проблема.
+And by 'us,' I mean '^660000you^000000.' I don't care about your plans or whatever else you may have scheduled, because you're going to make	А під «нами» я маю на увазі «^660000тебе^000000». Мені байдуже до твоїх планів чи будь-чого іншого, що ти запланував, бо ти знайдеш
+time for me! Oho ho ho ho ho!	для мене час! О-хо-хо-хо-хо!
+Ah... Is it...?!!	А... Невже...?!!
+Yes, that's it!	Так, це він!
+My engagement ring that was	Мій заручальний перстень, який
+thrown into the water by that stupid Annon!	той дурний Аннон кинув у воду!
+Thank you so much! In your honor, our first seven kids will be named after you! Oho ho ho ho ho ho ho~	Щиро дякую! На твою честь ми назвемо твоїм ім'ям перших сімох дітей! О-хо-хо-хо-хо-хо-хо~
+All I gotta do	Мені лишається
+is find Annon.	знайти Аннона.
+Where the hell	Куди, в біса,
+did that moron go?!	подівся той дурень?!
+^666666*Ahem*^000000	^666666*Кхм*^000000
+I-I didn't mean	Я-я не хотіла
+to scare him, all I wanted was	його лякати, я лише хотіла
+my engagement ring back.	повернути свій заручальний перстень.
+I guess the days	Мабуть, дні
+of being a happy bride	щасливої нареченої
+are still far away from me...	від мене ще далеко...
+^3355FFShuda gazes directly	^3355FFШуда дивиться прямо
+at you with a puppy eyed look.^000000	на тебе щенячими очима.^000000
+D-Don't look at me that way!	Н-не дивися на мене так!
+Oh come on, you know everything that happened, and I know you're gonna continue adventuring	Ну годі, ти ж знаєш усе, що сталося, і я знаю, що ти й далі мандруватимеш
+around this area.	цими краями.
+I was just asking you to find Annon while you do that. Now, isn't that such a small favor? Thank you for doing this for me~	Я лише просила тебе знайти Аннона, поки ти цим займаєшся. Хіба це не дрібна послуга? Дякую, що робиш це для мене~
+In the meantime, I'll think of how I'm gonna pay back Annon for leaving me in misery! So hurry and find Annon! Hoo ho ho ho ho!	А тим часом я обміркую, як відплатити Аннону за те, що покинув мене в нещасті! Тож швидше знайди Аннона! Ху-хо-хо-хо-хо!
+(She's so scary!	(Яка вона страшна!
+Making me do stuff	Знову змушує мене
+for her again...)	щось для неї робити...)
+(Why am I always	(Чому я завжди
+doing things for other	роблю щось для інших
+people anyway?!)	людей?!)
+Yes, I knew I could count on you! So find Annon! It's my destiny to make him ^660000mine^000000. Hoo ho ho ho ho!	Так, я знала, що можу на тебе розраховувати! Тож знайди Аннона! Моя доля — зробити його ^660000своїм^000000. Ху-хо-хо-хо-хо!
+I haven't seen him around the village for a while. And I don't think he jumped into the water to find my ring, since he's too sissy for that. He probably doesn't have the guts to see me without it.	Я давно не бачила його в селі. І не думаю, що він стрибнув у воду шукати мій перстень, бо він для цього надто слабак. Мабуть, йому бракує духу показатися мені без нього.
+Will you please tell Annon that	Будь ласка, скажи Аннону, що
+I got my ring back so he can come back to me now? I hope you'll remember that for me, adventurer.	я повернула свій перстень, тож тепер він може до мене повернутися? Сподіваюся, ти це запам'ятаєш, шукачу пригод.
+Did you find my ring?	Ти знайшов мій перстень?
+Show me, show it to me!	Покажи, покажи мені!
+What the...	Що за...
+You got nothing!	У тебе нічого немає!
+Don't lie to me,	Не бреши мені,
+bring me my ring!	принеси мій перстень!
+Hurry up and find	Швидше знайди
+my ring. I'll be waiting	мій перстень. Я чекатиму
+here for the good news.	тут на добрі новини.
+Oho ho ho ho ho~!	О-хо-хо-хо-хо~!
+I feel a little bad asking you this, especially since you're	Мені трохи ніяково тебе про це просити, тим більше що ти
+an outsider.	чужинець.
+But that ring is really important to me. If you could find it for me, I'd be the happiest woman in the whole world.	Але той перстень для мене дуже важливий. Якби ти знайшов його для мене, я була б найщасливішою жінкою в усьому світі.
+So please, I beg you.	Тож, будь ласка, благаю.
+Please bring my ring back to me.	Будь ласка, поверни мені мій перстень.
+I want to live with Annon as a happy couple forever. Can't you understand that?!	Я хочу жити з Анноном щасливою парою вічно. Хіба ти не розумієш?!
+[Powerful-Looking Woman]	[Владна на вигляд жінка]
+Umm...?	Е-е...?
+Ah, you must be one of the tourists. I'd guide you around and listen to your stories about the outside world, but...	А, ти, мабуть, один із туристів. Я б провела тобі екскурсію й послухала твої історії про зовнішній світ, але...
+I'm reeeally	Я зараз ду-у-уже
+busy right now.	зайнята.
+So very busy.	Дуже-дуже зайнята.
+You don't think I look busy just because I'm standing on one spot and not moving at all?! Oh. My. God. You're so rude!	Думаєш, я не зайнята, тільки тому, що стою на одному місці й не рухаюся?! Ох. Боже. Мій. Який ти нечемний!
+Now, I've got to find my	Мені треба знайти свій
+engagement ring. If only	заручальний перстень. Якби ж
+my fiancee hadn't	мій наречений його
+thrown it...	не викинув...
+Lies~!	Брехня~!
+What 'what?'	Що «що»?
+You still think I'm	Ти досі думаєш, що я
+standing around for my	стою тут для власної
+own amusement or something?!	розваги чи що?!
+No no no no...	Ні-ні-ні-ні...
+I meant, I can't	Я мав на увазі, що не
+believe that you're	можу повірити, що ти
+engaged to someone!	з кимось заручена!
+Wwwwaaaaaahhhhh!	У-у-у-а-а-а-а-а!
+Wh-who are you to say	Х-хто ти такий, щоб казати
+something so rude to such a nice lady like myself. Go away, I don't wanna talk to you!	таку грубість такій милій леді, як я. Іди геть, не хочу з тобою говорити!
+What lies?	Яка брехня?
+I'm not gonna put up with crap	Я не терпітиму дурниць,
+if you're gonna say something like 'I can't believe you're engaged to someone!'	якщо ти скажеш щось на кшталт «Не можу повірити, що ти з кимось заручена!»
+Whoa whoa whoa~	Ой-ой-ой~
+Calm down, lady.	Заспокойтеся, пані.
+Hear me out first.	Спершу вислухайте.
+What I'm wondering is...	Мені цікаво...
+I know, I know.	Знаю, знаю.
+You're wondering why I'm	Тобі цікаво, чому я
+standing near the water, right? Well, it's because my ring was thrown there and I've gotta	стою біля води, так? Ну, тому що мій перстень кинули туди, і я мушу
+get it back.	його повернути.
+What am I doing, talking to a tourist like this? ^666666*Sigh...*^000000 Well, you learned what you wanted to know. I hope you're satisfied now.	Що я роблю, розмовляючи так із туристом? ^666666*Зітхає...*^000000 Що ж, ти дізнався, що хотів. Сподіваюся, тепер ти задоволений.
+........Hey.	........Гей.
+Why are you staring at me?	Чого ти на мене витріщаєшся?
+Don't you have anything to do?	Тобі нема чим зайнятися?
+No~ and you are an interesting girl.	Ні~ а ти цікава дівчина.
+I see. Hmmm...	Зрозуміло. Гм...
+You're kind of my type.	Ти трохи в моєму смаку.
+No no, that doesn't mean I'm interested in you. Plus I'm	Ні-ні, це не означає, що ти мені подобаєшся. До того ж я
+already engaged.	вже заручена.
+Before you think of anything weird, I meant that I think you and me are a lot alike.	Перш ніж подумаєш щось дивне, я мала на увазі, що ми з тобою дуже схожі.
+My name is Shuda, I've lived in Ayotaya all my life. Since you don't have anything to do, I have	Мене звуть Шуда, я все життя живу в Ayothaya. Раз тобі нема чим зайнятися, у мене є
+My fiance Annon is always interested in things other than me. I don't understand why, and I don't think I deserve to be ignored!	Мого нареченого Аннона завжди цікавить усе, крім мене. Не розумію чому, і не думаю, що заслуговую, щоб мене ігнорували!
+Anyways, we're engaged	Хай там як, ми заручилися
+and we got rings for each other...	й обмінялися перснями...
+I thought being engaged would improve our relationship. But he just took my ring and threw it into the water.	Я думала, заручини покращать наші стосунки. Але він просто взяв мій перстень і кинув у воду.
+I got upset and yelled at him to get my ring back for me, and then	Я засмутилася й накричала, щоб він повернув мені перстень, а потім
+I never saw him after that.	більше його не бачила.
+So what I want to ask is...	Тож я хочу попросити...
+You want me	Ти хочеш, щоб я
+to find your	знайшов твій
+ring, don't you?	перстень, так?
+So you know	То ти знаєш,
+what I want.	чого я хочу.
+That makes it	Так набагато
+much simpler.	простіше.
+And once I retrieve	А щойно я поверну
+the ring, I'll make	перстень, я змушу його
+him treat me to a much	пригостити мене цілком
+deserved vacation in Jawaii...	заслуженою відпусткою на Jawaii...
+...Where I will	...Де я його
+^660000enslave^000000 him.	^660000поневолю^000000.
+^666666*Grinds teeth*^000000	^666666*Скрегоче зубами*^000000
+(...H-Horrifying!)	(...Ж-жахливо!)
+So anyway, I want you to go out and find my engagement ring. Since the water is calm and still around here, the ring is probably still under the water, and hasn't been swept away yet.	Отже, я хочу, щоб ти пішов і знайшов мій заручальний перстень. Вода тут спокійна й нерухома, тож перстень, мабуть, досі під водою, і його ще не віднесло.
+And so, that is my quest for you. It should keep you entertained for a while. So get into the water, and I'll supervise from here.	Отже, ось моє завдання для тебе. Воно тебе якийсь час розважить. Тож лізь у воду, а я наглядатиму звідси.
+Oho ho ho ho ho!	О-хо-хо-хо-хо!
+Are you gonna just stare and	Ти так і дивитимешся
+not help at all? I thought the word adventurer was synonymous	й зовсім не допоможеш? Я думала, слово «шукач пригод» означає
+with 'hero,' not 'lazy.'	«герой», а не «ледар».
+Oh I see...	О, зрозуміло...
+Don't help strangers, do you?	Не допомагаєш незнайомцям, так?
+Well, my name is Shuda, a beautiful damsel waiting for her engagement ring to rise up from the water.	Що ж, мене звуть Шуда, я прекрасна панна, що чекає, коли її заручальний перстень випливе з води.
+There...!	Ось...!
+We're not	Тепер ми вже не
+strangers anymore!	незнайомці!
+Don't you pity me, and my tragic situation? If someone were to help this precious maiden find her ring, she'd be the happiest bride in the whole world.	Хіба тобі не шкода мене й мого трагічного становища? Якби хтось допоміг цій дорогоцінній панні знайти перстень, вона стала б найщасливішою нареченою в усьому світі.
+And her savior	А її рятівника
+would be known as	знали б як
+the hero of Ayotaya.	героя Ayothaya.
+ ...Say what?!	 ...Що-що?!
+Basically, you're gonna find my engagement ring, and I'll be the happiest bride in the whole world and I'll live happily ever after. What's so hard to understand	По суті, ти знайдеш мій заручальний перстень, а я стану найщасливішою нареченою в усьому світі й житиму довго й щасливо. Що тут
+about that?	незрозумілого?
+Sure, Annon, he's my fiancee, is spineless and disappears whenever	Так, Аннон, мій наречений, безхребетний і зникає щоразу,
+I say something a little too harsh. What a little girl! Can't he see I'm trying to make him a better man?!	коли я скажу щось трохи різкувато. Яке дівчисько! Хіба він не бачить, що я намагаюся зробити з нього кращого чоловіка?!
+He ran away	Він від тебе
+from you, didn't he?	втік, так?
+What was that?	Що-що?
+You're way	Ти надто
+too good for him.	хороша для нього.
+(I'd have run away myself!)	(Я б і сам утік!)
+Yes, yes, I know.	Так, так, знаю.
+But what's important	Але головне те,
+is that once I get my ring back, Annon will be permanently mine. Till ^660000death do we part^000000.	що щойно я поверну перстень, Аннон буде моїм назавжди. Поки ^660000смерть не розлучить нас^000000.
+So, are you	То ти
+gonna help me or what?!	допоможеш мені чи ні?!
+If you do, me and Annon are gonna name our first seven children after you.	Якщо так, ми з Анноном назвемо твоїм ім'ям перших сімох дітей.
+So go and look under the water! There's no water current, so I'm sure it's still there! What are you waiting for, it's should be an easy swim for you! Oho ho ho ho ho!	Тож іди й пошукай під водою! Течії немає, тож я певна, що він досі там! Чого ти чекаєш, тобі це має бути легко! О-хо-хо-хо-хо!
+Why isn't it coming up from the water? Maybe if I stirred around with a wooden stick...?	Чому він не випливає? Може, якщо поворушити дерев'яною палицею...?
+I'm busy, so if you	Я зайнята, тож якщо
+want something	тобі щось потрібно,
+I can't help you!	я не можу допомогти!
+^666666Stupid tourists, running	^666666Дурні туристи, бігають
+around all over Ayotalla,	по всій Ayothaya,
+pestering and bothering	пристають і докучають
+beautiful girls like me...^000000	таким гарним дівчатам, як я...^000000
+Where the	Де ж він,
+hell is it!?	в біса!?
+you looking at?	ти дивишся?
+Haven't you ever seen a delicate damsel sigh before? Leave me the hell alone!	Ніколи не бачив, як зітхає ніжна панна? Дай мені, в біса, спокій!
+A blood stain?	Пляма крові?
+I should take a look...	Треба поглянути...
