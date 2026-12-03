@@ -120057,3 +120057,303 @@ you like to buy? If you	бажаєте купити? Якщо
 want to cancel, please	хочете скасувати, будь ласка,
 enter the number 0.	введіть число 0.
 You've changed your	Ви передумали
+mind? Well, if you need	? Що ж, якщо згодом знадобляться
+Kits later, just come back	набори, просто приходьте
+to me at anytime, alright?	до мене будь-коли, гаразд?
+I don't sell more than	Я не продаю більше ніж
+at a time, just to be safe.	за раз, про всяк випадок.
+can't afford this many	не можете дозволити собі стільки
+Please check your zeny	Будь ласка, перевірте свої zeny
+before purchasing my kits~	перед купівлею наборів~
+have enough room in your	маєте досить місця в
+Inventory for this many	інвентарі для стількох
+Here you are~	Ось, будь ласка~
+Best of luck with	Успіхів у
+your culinary training!	кулінарному навчанні!
+(...Meow?)	(...Няв?)
+Nyahahahaha,	Ня-ха-ха-ха-ха,
+nyahahahaha~	ня-ха-ха-ха-ха~
+(Meow~, meow~)	(Няв~, няв~)
+Why don't you put some of	Чому б вам не покласти частину
+your stuff in Kafra Storage	речей у Kafra Storage,
+before coming back to me?	перш ніж повертатися до мене?
+When you get the chance,	Коли випаде нагода,
+please give Madeline my	будь ласка, подякуйте від мене
+thanks. I'll visit Prontera	Madeline. Я скоро завітаю до Prontera,
+soon to see her, as well as	щоб побачитися з нею, а також
+make amends with Sir Charles.	помиритися із сером Charles.
+Actually, Madeleine sent me...	Власне, мене прислала Madeleine...
+Madeleine? You mean	Madeleine? Ви про
+Madeleine Chu? Oh, I haven't	Madeleine Chu? О, я так
+heard from her in such a long	давно нічого від неї не
+time! Great, let me see the	чув! Чудово, покажіть
+bundle that she sent me. Ah, everything here looks appetizing!	клунок, що вона надіслала. А, усе тут виглядає апетитно!
+Oh, wait. She even	О, стривайте. Вона навіть
+included a message	вклала записку
+inside this bundle.	в цей клунок.
+Let's see, here...	Подивімося...
+^333333Dear Chulsoo,	^333333Любий Chulsoo,
+ It's been a long time.	 Давно не бачились.
+I know you left Prontera on	Я знаю, що ти пішов із Prontera,
+bad terms with Sir Charles,	посварившись із сером Charles,
+but please understand that	але, будь ласка, зрозумій, що
+he was only trying his best to	він лише щосили намагався
+help improve your cooking.^000000	допомогти тобі краще готувати.^000000
+^333333 Sir Charles always wished	^333333 Сер Charles завжди хотів,
+that you'd expand your repetoire, and that you'd make these kinds	щоб ти розширив свій репертуар і колись готував такі
+of foods someday. The person	страви. Людина,
+that delivered this food also	що доставила цю їжу, сама її
+cooked it. Please try it...^000000	й приготувала. Будь ласка, скуштуй...^000000
+^333333 Hopefully, you'll be	^333333 Сподіваюся, ти
+able to understand Sir 	зможеш трохи краще зрозуміти
+Charles a little better 	сера Charles
+after tasting this food.	скуштувавши цю їжу.
+ Your friend, Madeleine^000000	 Твоя подруга, Madeleine^000000
+Now I get it...	Тепер я розумію...
+These are the recipes	Це ті рецепти,
+that Sir Charles tried	яких сер Charles намагався
+to teach me. But I refused	мене навчити. Але я відмовився
+to learn them because I had	їх вивчати, бо
+thought they were too gross...	вважав їх надто огидними...
+It's so delicious... Are	Це так смачно... Ви
+you sure you're just a	певні, що ви лише
+beginner? No... This must	новачок? Ні... Мабуть,
+be what I've been missing...	саме цього мені й бракувало...
+It's what my master	Саме цього мій учитель
+always tried to teach me,	завжди намагався мене навчити,
+but I was too impatient to	але мені бракувало терпіння, щоб
+properly learn it. The greatest	як слід це засвоїти. Найголовніший
+ingredient of them all... ^D02090heart^000000. After all this time, I understand.	інгредієнт із усіх... ^D02090серце^000000. Після стількох років я зрозумів.
+this food to me. I will enjoy	цю їжу мені. Я сповна нею насолоджуся
+it thoroughly, and reflect upon	й поміркую над тим,
+what my old teacher was trying	що мій давній учитель намагався
+to tell me. In return, please have one of my humble Rice Cakes.	мені сказати. Натомість, будь ласка, візьміть один із моїх скромних Rice Cake.
+I better visit Prontera	Треба мені скоро
+again soon. It's been a long	знову навідатися до Prontera. Я давно
+time since I've seen Madeleine.	не бачив Madeleine.
+More importantly, I think that	А головне, гадаю,
+I should apologize to Sir Charles. 	мені слід вибачитися перед сером Charles.
+I don't have it!	У мене його немає!
+that Bundle of Food?	той Bundle of Food?
+Lately, it seems that	Останнім часом, схоже,
+no one wants to buy my	ніхто не хоче купувати мої
+Rice Cakes. It's been like	Rice Cake. Так уже
+that ever since I left Prontera... 	відтоді, як я пішов із Prontera...
+You see, I used to study	Розумієте, я колись навчався
+in that city as one of Sir	в тому місті як один з учнів
+Charles's apprentices. It	сера Charles. Це
+was only a few months, but	тривало лише кілька місяців, але
+I was very excited to get the	я дуже радів нагоді
+chance to learn under him.	вчитися в нього.
+At least, I was excited	Принаймні радів
+at first. Sir Charles really	спочатку. Сер Charles страшенно
+frustrated me: he would	мене дратував: він
+only teach me to make these	учив мене готувати лише
+really gross sounding recipes! Like Grasshopper Legs and-- ugh!	страви з огидними назвами! Як-от Grasshopper Legs і — тьху!
+He kept insisting that	Він усе наполягав, що
+I was forgetting the most	я забуваю найважливіший
+important ingredient, and that	інгредієнт і що
+it was possible to make things	можна зробити смачними навіть
+like Fried Monkey Tails delicious. But I can't believe that nonsense!	Fried Monkey Tails. Але я не вірю в цю нісенітницю!
+In the end, I ran away.	Зрештою я втік.
+For some reason, I feel	Чомусь мені
+a little ashamed and regret	трохи соромно й шкода
+what I did. Still, I don't see	того, що я зробив. Та я досі не розумію,
+what Sir Charles meant...	що мав на увазі сер Charles...
+More about solutions	Більше про розчини
+I was in Geffen for a while trying to find magic tools when I heard some rumors about a Mad Scientist.	Я якийсь час був у Geffen, шукав магічні інструменти, коли почув чутки про Божевільного вченого.
+I became very interested in the man and tried to meet with him on several occasions.	Ця людина мене дуже зацікавила, і я кілька разів намагався з ним зустрітися.
+After many attempts, I finally got to meet him.  Unfortunately he was too immersed in his work and didn't even take notice of me.	Після багатьох спроб я нарешті його зустрів. На жаль, він так поринув у роботу, що навіть мене не помітив.
+He kept on mumbling to himself ^0000FF'Karvodainirol... Detrimindexta... Alcohol^000000...'	Він усе бурмотів собі під ніс ^0000FF'Karvodainirol... Detrimindexta... Alcohol^000000...'
+I had know idea what he was talking about at first, but I later learned that those were names for some unique and rare solutions.	Спершу я гадки не мав, про що він, але згодом дізнався, що це назви кількох унікальних і рідкісних розчинів.
+I wish ^0000FFI could see them^000000 with my own eyes...	Хотів би я ^0000FFпобачити їх^000000 на власні очі...
+Apparently that scientist uses those solutions to make other agents and mixtures.	Схоже, той учений використовує ці розчини, щоб робити інші засоби й суміші.
+You should speak with ^0000ddAure Dupon^000000 in Geffen to find out more about it. 	Щоб дізнатися більше, поговоріть з ^0000ddAure Dupon^000000 у Geffen.
+You can find him near the ^0000ddEast end^000000 of town.  Ask him about ^0000ddMorgenstein^000000.  That's the mad scientists' name.	Його можна знайти біля ^0000ddсхідного краю^000000 міста. Спитайте його про ^0000ddMorgenstein^000000. Так звати божевільного вченого.
+Um... Now I've seen everything.	Е-е... Тепер я бачив усе.
+TIME never WAITS for you!! Even MAGIC cannot SLOW it down!  I can feel it passing me by even as we speak!!....	ЧАС ніколи на вас не ЧЕКАЄ!! Навіть МАГІЯ не може його СПОВІЛЬНИТИ! Я відчуваю, як він спливає повз мене, навіть поки ми говоримо!!....
+So... why did you stop me??	Тож... навіщо ви мене зупинили??
+More about Morgenstein	Більше про Morgenstein
+It's true that I'm a little eccentric because of my quest to gain the power of magic, but I assure that there are others out there that are even stranger than myself.	Правда, я трохи дивакуватий через свої пошуки магічної сили, але запевняю, є й ті, хто ще дивніший за мене.
+Like that mad scientist ^0000ddMorgenstein^000000.  Anyway, if it were up to you, would you be able to devote your ENTIRE life to one single purpose?	Як-от той божевільний учений ^0000ddMorgenstein^000000. Хай там як, якби залежало від вас, чи змогли б ви присвятити ВСЕ життя одній меті?
+Would you be able to give up everything else in your life to achieve that goal? Even if it meant risking insanity??	Чи змогли б ви відмовитися від усього іншого в житті заради неї? Навіть ризикуючи збожеволіти??
+Morgenstein? Now that man definatley has a few screws loose.  He's always in the ^0000ddBlasksmith Guild Building^000000 making crazy potions.	Morgenstein? Цьому чоловікові явно бракує кількох клепок. Він завжди в ^0000ddбудівлі Гільдії ковалів^000000, варить божевільні зілля.
+He calls them ^ff0000Mixtures^000000 and ^ff0000Counteragents^000000.  I'm not sure what there used for though.	Він називає їх ^ff0000Mixture^000000 і ^ff0000Counteragent^000000. Не знаю, для чого вони.
+You should go speak with him if your that curious about his work.	Якщо вам так цікава його робота, поговоріть із ним.
+Human beings are just a small part of Nature.... therefore the human will is that of Natures will.....	Люди — лише мала частка Природи.... тож людська воля — це воля Природи.....
+Heheheheheh... Sniff Sniff... I can smell something appetizing here.	Хе-хе-хе-хе-хе... Нюх-нюх... Я чую тут щось апетитне.
+It is a Human Being... living one... umm yummy... Heheheheheh	Це людина... жива... м-м, смакота... Хе-хе-хе-хе-хе
+So you've been asking about me huh? What is it that you want to know?	Отже, ви про мене розпитували, га? Що ви хочете знати?
+Heheheheheh... You probably already heard about what I do ...	Хе-хе-хе-хе-хе... Ви, мабуть, уже чули, чим я займаюся ...
+Okay.. I will tell you everything... there is nothing left for me to hide.... Heheheheheh...	Гаразд.. Я розповім усе... мені більше нічого приховувати.... Хе-хе-хе-хе-хе...
+As far as I'm concerned my research has already been completed.....	Як на мене, моє дослідження вже завершене.....
+I am a genius you know, and I can make anything!! Heheheheh... it's only a matter how long it will take...	Я ж геній, знаєте, і можу зробити що завгодно!! Хе-хе-хе-хе... питання лише в тому, скільки часу це займе...
+You know what I mean..... time?.... Hehehehehehehya....	Розумієте, про що я..... час?.... Хе-хе-хе-хе-хе-хе-хя....
+Um.... did you say you want to know about my Research?... Oh it's all very simple.... I'm just trying to find ways to combine different materials...	Е-е.... ви сказали, що хочете знати про моє дослідження?... О, усе дуже просто.... Я лише шукаю способи поєднувати різні матеріали...
+Isn't it interesting? I'm perfecting a method that melts materials, such as iron and stone, and then mixes them into a new substance!!!	Хіба не цікаво? Я вдосконалюю метод, що розплавляє матеріали, як-от залізо й камінь, а потім змішує їх у нову речовину!!!
+Once it is perfected, I will be able to turn anything in the word into a new substance.....	Коли його буде вдосконалено, я зможу перетворити будь-що у світі на нову речовину.....
+~~~~ !! Hehe!!!...Heheheheheh!!!...squash squash!!!..Kekekekekelll!!!!	~~~~ !! Хе-хе!!!...Хе-хе-хе-хе-хе!!!...хлюп-хлюп!!!..Ке-ке-ке-ке-ке-ке!!!!
+Ack!~cough~cough~ Ahem.... Though it is not yet possible, I did figure out something else incredible.	Кха!~кхе~кхе~ Кхм.... Хоч це поки неможливо, я дізнався дещо інше неймовірне.
+Through my research I found out how to make different types of liquids.  I call them ^5533FF'counteragents and mixtures'^000000.	Під час досліджень я з'ясував, як робити різні види рідин. Я зву їх ^5533FF'counteragent і mixture'^000000.
+I can make one for you right now,if you want?? Ahhh... Talking about my experiments and research makes me.... 'excited'.......	Можу зробити одну для вас просто зараз, якщо хочете?? А-ах... Розмови про мої експерименти й дослідження мене так.... 'збуджують'.......
+You too can feel my 'excitement' if you wish..... Ahhhhh.... I can make you feel...	Ви теж можете відчути моє 'збудження', якщо бажаєте..... А-а-ах.... Я можу змусити вас відчути...
+Make a new one	Зробити нову
+Heheheheheheh.... So I see you are interested in my creations?..... Who woudn't.... Kekekekekekeke!!!	Хе-хе-хе-хе-хе-хе.... Отже, вас цікавлять мої творіння?..... А кого б не цікавили.... Ке-ке-ке-ке-ке-ке!!!
+So what do you want me to make for you?? Huh? Heheheheheh.............	То що вам зробити?? Га? Хе-хе-хе-хе-хе.............
+-Counteragent	-Counteragent
+-Mixture	-Mixture
+-Forget it	-Забудьте
+Oh... You said Counteragent... Kekekekekekeke... Let's see.... I'll need some items.......	О... Ви сказали Counteragent... Ке-ке-ке-ке-ке-ке... Подивімося.... Мені знадобляться деякі предмети.......
+1 Detrimindexta^000000......	1 Detrimindexta^000000......
+and ^5533FF1 Empty Bottle^000000....	і ^5533FF1 Empty Bottle^000000....
+With these 3 things I'll be able to make you a counter agent.  It won't be a big deal to make..... Kekekekekekeke....	З цими 3 речами я зможу зробити вам counteragent. Зробити його неважко..... Ке-ке-ке-ке-ке-ке....
+Oh, and there will be a fee of ^5533FF3000 zeny^000000 okay? Heheheheheh..... Oh, surely you don't think it's rip-off?...	О, і буде плата ^5533FF3000 zeny^000000, гаразд? Хе-хе-хе-хе-хе..... О, ви ж не вважаєте, що це обдирання?...
+Alright?....	Гаразд?....
+I'm sorry but you need 1 Empty Bottle, 1 Alcohol, 1 Detrimindexta, and 3000 Zeny for me to make a Counteragent.	Вибачте, але, щоб я зробив Counteragent, потрібні 1 Empty Bottle, 1 Alcohol, 1 Detrimindexta й 3000 Zeny.
+Oh... You said Mixture?... Kekekekekekeke... Let's see... I'll need some items.......	О... Ви сказали Mixture?... Ке-ке-ке-ке-ке-ке... Подивімося... Мені знадобляться деякі предмети.......
+1 Karvodailnirol^000000.....	1 Karvodailnirol^000000.....
+and ^5533FF1 Empty Bottle^000000...........	і ^5533FF1 Empty Bottle^000000...........
+With these 3 things I'll be able to make you a mixture.  It won't be a big deal to make..... Kekekekekekeke....	З цими 3 речами я зможу зробити вам mixture. Зробити її неважко..... Ке-ке-ке-ке-ке-ке....
+Oh, and there will be a fee of ^5533FF4000 zeny^000000 okay? Heheheheheh..... Oh, surely you don't think it's rip-off?...	О, і буде плата ^5533FF4000 zeny^000000, гаразд? Хе-хе-хе-хе-хе..... О, ви ж не вважаєте, що це обдирання?...
+Alright??...	Гаразд??...
+I'm sorry but you need 1 Empty Bottle, 1 Alcohol, 1 Karvodainirol, and 4000 Zeny for me to make a Mixture.	Вибачте, але, щоб я зробив Mixture, потрібні 1 Empty Bottle, 1 Alcohol, 1 Karvodainirol і 4000 Zeny.
+... Kekekekekekeke....	... Ке-ке-ке-ке-ке-ке....
+I've heard of a strange	Я чув про дивного
+blacksmith who lives in	коваля, що живе
+seclusion deep in the	відлюдником глибоко в
+Payon Forest. The man	Payon Forest. Колись цей чоловік
+was once famous for his	славився своєю
+legendary smithing skill...	легендарною ковальською майстерністю...
+Rumor has it that he's	Кажуть, він
+hiding in the mountains	ховається в горах,
+since too many people want^FFFFFF ^000000 to use his talents for the wrong	бо забагато людей хочуть^FFFFFF ^000000 використати його талант для лихих
+purposes. Apparently, there is^FFFFFF ^000000 a godly quality to his weapons...	цілей. Схоже, його зброя^FFFFFF ^000000 має якусь божественну якість...
+That mysterious blacksmith...	Той таємничий коваль...
+I wonder how he made those	Цікаво, як він робив
+enchanted weapons of his.	свою зачаровану зброю.
+I've heard that he might have	Я чув, що він, можливо,
+been dabbling in the dark arts,	займався темними мистецтвами,
+but that doesn't seem right...	але це не схоже на правду...
+You know, talking	Знаєте, розмови
+about Mysteltainn and	про Mysteltainn і
+the death of Baldur just...	смерть Baldur просто...
+It didn't occur to me until	Лише тепер до мене дійшло,
+now just how morbid it all	як похмуро все це
+sounds. Yeah, yeah, I know.	звучить. Так, так, знаю.
+Have you heard the	Ви чули
+legend of Mysteltainn?	легенду про Mysteltainn?
+It's a tree, known for being	Це дерево, відоме тим, що
+the only thing able to harm	лише воно могло поранити
+Baldur, god of light. In fact,	Baldur, бога світла. Власне,
+just a twig from it killed him.	його вбила лише гілочка з нього.
+Now, I'm not sure if this	Не знаю, чи це
+is true, but I've heard that	правда, але я чув, що
+someone actually forged	хтось справді викував
+a sword so powerful, it's	меч, такий могутній, що
+worthy of the name,	він гідний імені
+''Mysteltainn.''	''Mysteltainn''.
+There's only one person	Є лише одна людина
+in the world who can forge	у світі, що може викувати
+that Mysteltainn sword. I...	той меч Mysteltainn. Я...
+I think he used to live in	Здається, він жив у
+Prontera, but then he moved	Prontera, але потім поїхав
+away for some weird reason.	з якоїсь дивної причини.
+I keep thinking about	Я все думаю про
+Grimtooth, and it occurred	Grimtooth, і мені спало
+to me that the spell used to	на думку, що чари, якими
+to endow that dagger with its	наділили той кинджал
+strength probably isn't magic	силою, мабуть, не та магія,
+that we're familiar with.	яку ми знаємо.
+There's all sorts of	Ходить усіляких
+creepy stories going	моторошних історій.
+around. I even hear	Я навіть чув,
+that the Grimtooth	що на Grimtooth
+might have some	може лежати якесь
+sort of weird curse?	дивне прокляття?
+You know, there are	Знаєте, є
+stories of an incredibly	історії про неймовірно
+powerful dagger that's	могутній кинджал,
+stronger than steel.	міцніший за сталь.
+I think it was made	Здається, його зробили
+out of ogre teeth?	з іклів огра?
+Anyway, it wasn't just	Хай там як, силу кинджалу
+the ogre teeth that gave	давали не лише ікла
+the dagger its power. I think	огра. Гадаю,
+it had to be enchanted with	його треба було зачарувати
+a special spell or something.	особливим закляттям чи щось таке.
+This dagger, the Grimtooth,	Цей кинджал, Grimtooth,
+can only be made by one person	може зробити лише одна людина
+in the entire world. This guy used to live in Prontera, but then he	в усьому світі. Він жив у Prontera, але потім
+moved away for some reason.	з якоїсь причини поїхав.
+Did he go into	Може, він
+hiding? His weapons	переховується? Його зброя
+did seem to be pretty	тоді, здається, мала
+high in demand back then...	великий попит...
+It doesn't matter how	Байдуже, наскільки
+powerful the Executioner	могутній Executioner:
+is: if it were to end up in	якби він потрапив
+my hands, I would get rid	мені до рук, я б
+of it right away. I'd never risk losing my mind to that curse...	одразу його позбувся. Я б ніколи не ризикнув утратити розум через те прокляття...
+Long ago, one sword	Колись одним мечем
+was used to behead all	стинали голови всім
+the criminals that had been	злочинцям, засудженим
+sentenced to death. That	до страти. Цей
+accursed blade is known	проклятий клинок відомий
+as the Executioner.	як Executioner.
+As the Executioner slayed	Що більше злочинців убивав Executioner,
+more criminals, the rage and	то більше люті й
+bloodlust of its victims began	жаги крові жертв
+to accumulate upon the blade.	накопичувалося на клинку.
+Although the sword gained great^FFFFFF ^000000 strength, it was tainted by evil.	Хоч меч набув великої^FFFFFF ^000000 сили, його осквернило зло.
+The last person to wield	Останній, хто володів
+the Executioner almost lost	Executioner, ледь не втратив
+his mind to the sword. He saved^FFFFFF ^000000 himself by giving it to a talented	розум через меч. Він урятувався,^FFFFFF ^000000 віддавши його талановитому
+blacksmith who would destroy^FFFFFF ^000000 it for him, thus saving his soul.	ковалеві, який мав^FFFFFF ^000000 його знищити, рятуючи його душу.
+This mysterious blacksmith	Цього таємничого коваля
+was never seen again in the	більше ніколи не бачили в
+city of Prontera, but rumor has	місті Prontera, але ходять
+it that if you can find him, he	чутки, що якщо його знайти, він
+can forge that accursed	може знову викувати той проклятий
+Executioner anew...	Executioner...
+Have you heard of the Doomed Swords?	Ви чули про Doomed Swords?
+How the hell would	А звідки, в біса,
+I know about that?	мені про це знати?
+Get lost.	Згинь.
+Um, er...	Е-е, ну...
+Nothing, sir.	Нічого, пане.
+^3355FFThis guy is	^3355FFЦей тип
+really intimidating!^000000	справді лякає!^000000
+Well, right now, I'm	Ну, зараз я
+looking at a bothersome	дивлюся на набридливого
+adventurer! Get outta here	шукача пригод! Забирайся звідси
+and leave me the hell alone!	й дай мені, в біса, спокій!
+Do you happen to be a blacksmith?	Ви, часом, не коваль?
+No-Nothing!	Н-нічого!
+Hmpf. So you're not	Хмф. То ти все-таки не
+a total fool after all. Yes,	повний дурень. Так,
+I used to do smithing, but	колись я кував, але
+I don't do the simple work	не займаюся простою роботою,
+that most Blacksmiths	яку нині вміють
+can do nowadays...	більшість Blacksmith...
+Get outta my sight.	Геть з очей.
+I want you to make me a Doomed Sword.	Я хочу, щоб ви зробили мені Doomed Sword.
+Er, nothing!	Е-е, нічого!
+Hm. I don't know where	Хм. Не знаю, де, в біса,
+the hell you may have heard	ти про мене чув, але, гадаю,
+of me, but I guess one of you	хтось із вас, шукачів
+adventurers would find me soon	пригод, рано чи пізно мене б знайшов.
+enough. Now, which doomed	Тож яким проклятим
+sword did you wish to possess?	мечем ти хотів володіти?
+Just by looking at you,	Лише глянувши на тебе,
+I can tell that you don't know	я бачу, що ти знаєш
+enough about the Mysteltainn	про Mysteltainn недостатньо,
+to fully understand all of the	щоб повністю зрозуміти всі
+risks that come with wielding^FFFFFF ^000000 that sword. Yes, you're too green.	ризики, що несе володіння^FFFFFF ^000000 цим мечем. Так, ти надто зелений.
+I can't take the risk	Я не можу ризикнути
+of creating that accursed	й викувати для тебе той проклятий
+sword for you if you haven't	меч, якщо ти не знаєш про нього
+learned enough about it to	досить, щоб бути цілком готовим до
+be fully prepared for any of	будь-яких
+the consequences...	наслідків...
+Hmpf. You don't really	Хмф. Ти насправді не
+know what you're asking	розумієш, про що просиш
