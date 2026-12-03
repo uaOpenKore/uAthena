@@ -77,6 +77,8 @@ S_Info:
 
 // ---- getarg(0): 0 = enchant (needs a free cell), 1 = re-roll (needs an enchantment) ----
 S_Enchant:
+	// a full inventory x the ban list is far over check_gotocount (2048 loop turns): 'infinity loop' on prod 03.12
+	freeloop 1;
 	set .@mode, getarg(0);
 	getinventorylist;
 	set .@menu$, "";
