@@ -65471,3 +65471,603 @@ I sense something...	Я что-то чувствую...
 No. It might just	Нет. Может, это просто
 be my imagination.	моё воображение.
 ^333333Heh heh heh heh...^000000	^333333Хе-хе-хе-хе...^000000
+I could have sworn	Я мог бы поклясться,
+that these pockets full	что эти карманы, полные
+of zeny were heavier	zeny, были тяжелее
+just a second ago...	ещё секунду назад...
+What the?!	Что за?!
+That guy, did he just...?	Этот тип, он только что...?
+He did! Hey! That guy	Так и есть! Эй! Этот тип
+stole some of my money!	украл мои деньги!
+Oh crap!	Вот блин!
+Gotta scram!	Надо сматываться!
+Eat my dust, good guy!	Глотай мою пыль, добряк!
+Eat my dust, good gu--!	Глотай мою пыль, добр--!
+Oh no, you don't!	Э нет, не выйдет!
+I'm turning you in,	Я сдам тебя,
+you pickpocket!	карманник!
+No...! I'm sorry!	Нет...! Прости!
+I'll give you back	Я верну тебе
+your money, just 	деньги, только
+let me go! Crap!	отпусти меня! Блин!
+Alright, fine,	Ладно, хорошо,
+but you better quit	но лучше брось
+this life of crime!	эту преступную жизнь!
+You're right, that was	Ты прав, это было
+wrong of me. Thanks	неправильно. Спасибо,
+for letting me go. Since	что отпустил. Раз
+you did me a favor, I'll	ты оказал мне услугу, я
+sell you some tonic that	продам тебе тоник,
+I use to run really fast.	с которым я очень быстро бегаю.
+I can only sell up to	Я могу продать тебе не больше
+three of my secret tonic	трёх моих тайных тоников,
+to you since that's all	потому что это всё, что у меня
+I have. Each one will	есть. Каждый будет стоить
+cost 15,000 zeny. So	15,000 zeny. Так что
+Give me 1.	Дай 1.
+Give me 2.	Дай 2.
+Give me 3.	Дай 3.
+No, I'm fine.	Нет, не надо.
+You're just gonna	Так ты просто
+let me go, then?	отпустишь меня?
+That's awful generous.	Очень щедро.
+Thanks, I appreciate it.	Спасибо, я это ценю.
+Anyway, I'm gonna	Как бы то ни было, я
+get back to work.	вернусь к работе.
+Er, since I'm quitting	Э-э, раз я бросаю
+pickpocketing, I need	карманные кражи, мне нужно
+to make cash legitimately	зарабатывать честно,
+as a business person. I'm	как предпринимателю. Мне
+real sorry pal, but I can't just	очень жаль, дружище, но я не могу просто
+give these tonics away!	отдать эти тоники задаром!
+Eh, I'm sorry, but you	Э, прости, но у тебя
+don't have enough room	не хватает места
+in your inventory to even	в инвентаре даже для
+hold these tonics. Sorry	этих тоников. Прости,
+pal, but this deal's off.	дружище, но сделка отменяется.
+Only one? Alright, you	Только один? Ладно, ты,
+might be a cheapskate,	может, и скряга,
+but I do owe you. Just	но я тебе должен. Просто
+take this and I hope we never	возьми это, и надеюсь, мы никогда
+bump into each other again!	больше не встретимся!
+Two, huh? I can dig it.	Два, а? Меня устраивает.
+Now take these and I hope	Вот, бери, и надеюсь,
+we never see each other	мы никогда больше
+ever again! Ciao, baby~	не увидимся! Чао, детка~
+You want all three?	Хочешь все три?
+Heh, you're much smarter	Хе, ты гораздо умнее,
+than I thought! Alright, take	чем я думал! Ладно, бери
+these with my compliments,	их с моими комплиментами,
+but I hope we never bump	но надеюсь, мы никогда
+into each other ever again!	больше не встретимся!
+[Digotz]	[Дигоц]
+Oh, an adventurer?	О, искатель приключений?
+Welcome to Uptown	Добро пожаловать в Верхний
+Lighthalzen. However,	город Lighthalzen. Однако,
+I'm afraid this area won't	боюсь, этот район вряд ли
+have much to offer you	предложит вам
+in the way of excitement.	что-то увлекательное.
+Not to be rude or	Не хочу быть грубым
+anything, but this town	или что-то такое, но этот город
+should be safe enough for	должен быть достаточно безопасен, чтобы
+you to explore. I mean, you	вы его исследовали. То есть вы
+just seem to be kind of new	просто кажетесь новичком
+at this adventurer thing...	в этом деле искателя приключений...
+^3355FFDigotz has passed	^3355FFДигоц умер,
+away, but the look on	но выражение его
+his face seems very	лица кажется очень
+peaceful and content.^000000	спокойным и умиротворённым.^000000
+^3355FFDigotz is seriously	^3355FFДигоц тяжело
+injured from a wound	ранен ножом,
+by a knife that is still	который всё ещё
+embedded in his belly.^000000	торчит у него в животе.^000000
+Digotz...?	Дигоц...?
+Oh no, let me	Ох, нет, дай я
+get you some help!	позову помощь!
+H-hey... It's the	Э-эй... Это же тот
+adventurer... Man,	искатель приключений... Эх,
+that Maku. He always	этот Маку. Он всегда
+did bring me bad luck...	приносил мне неудачу...
+It's too late for me and	Для меня уже поздно, и
+I don't have much time...	у меня мало времени...
+Those guards I told you	Те стражники, о которых я тебе
+about... The ones who don't	говорил... Те, что не
+want the poor and the rich to	хотят, чтобы бедные и богатые
+mingle? I... Guess they found	смешивались? Я... Наверное, они узнали,
+I was gonna meet my old pal.	что я собирался встретиться со старым другом.
+I just wanted to see him...	Я просто хотел его увидеть...
+This guy... In a black	Этот тип... В чёрном
+suit... He just... He just	костюме... Он просто... Он просто
+stabbed me! I... God. It's	ударил меня ножом! Я... Боже. Так
+been so long since I've talked	давно я с ним не говорил.
+to him. We'll hang out and have	Мы будем тусоваться и
+fun, just like the good old days.	веселиться, как в старые добрые времена.
+I missed my buddies, but now...	Я скучал по друзьям, а теперь...
+Now I can hear them calling me.	Теперь я слышу, как они меня зовут.
+Now we can all be together just	Теперь мы все будем вместе,
+like we all promised. Yeah...	как и обещали. Да...
+I was wrong. Life's too short	Я ошибался. Жизнь слишком коротка,
+to be angry with your frie--	чтобы сердиться на дру--
+^3355FFDigotz stopped breathing.	^3355FFДигоц перестал дышать.
+You remove the Knife from	Ты вынимаешь Knife из
+his lifeless body as a final	его бездыханного тела в знак последнего
+courtesy to a man who	уважения к человеку, который
+dearly loved his friends.^000000	искренне любил своих друзей.^000000
+Wh-whoa, I need to	О-ого, мне нужно
+get ready! That Maku's	подготовиться! Этот Маку
+gonna make fun of me if	будет смеяться надо мной, если
+I look too rich and pampered.	я буду выглядеть слишком богатым и избалованным.
+Damn! Where did I put all of	Чёрт! Куда я положил
+my fashionable street clothes?	свою модную уличную одежду?
+Even if Benkaistein	Даже если бы Бенкайштайн
+did come back, I don't	всё-таки вернулся, я не
+think I could forgive Maku.	думаю, что смог бы простить Маку.
+In fact, you know what?	Собственно, знаешь что?
+I think I'd even be madder!	Думаю, я бы ещё больше разозлился!
+Show Benkaistein's Journal.	Показать дневник Бенкайштайна.
+Don't show Benkaistein's Journal.	Не показывать дневник Бенкайштайна.
+Why am I so ticked off?	Чего я такой злой?
+^3355FF*Sigh*^000000 You have something	^3355FF*Вздох*^000000 Ты хочешь мне что-то
+to show me? Huh? Benkaistein	показать? А? Бенкайштайн
+wanted me to read this diary	хотел, чтобы я прочитал этот его
+of his? Sure, why not? I do	дневник? Почему бы и нет? Я ведь
+owe him a lot over the years...	стольким ему обязан за эти годы...
+[Benkaistein's Journal]	[Дневник Бенкайштайна]
+^856363Today, me, Digotz and	^856363Сегодня мы с Дигоцом и
+Maku played this crazy flying	Маку играли в безумную игру
+game. Basically, we make	в полёт. В общем, мы делаем
+these wings out of wood and	крылья из дерева и
+paper, jump off these hills	бумаги, прыгаем с холмов
+and try to fly. Dumb, I know.^000000	и пытаемся лететь. Глупость, знаю.^000000
+^856363Today it was my turn to	^856363Сегодня была моя очередь
+jump and flap my arms with	прыгать и махать руками с
+these fake, badly made wings.	этими фальшивыми, плохо сделанными крыльями.
+It's not really a fun game when	Если подумать, это не очень весёлая
+I think about it. Boy, I hope	игра. Ох, надеюсь,
+we don't do that again.^000000	мы больше в это не будем играть.^000000
+Oh yeah, I remember that!	О да, я это помню!
+Maku wore the wings most	Маку чаще всего носил
+of the time, but I still hold	крылья, но рекорд по
+the record for staying in the	самому долгому пребыванию в
+air the longest! Yeah, I was	воздухе до сих пор мой! Да, я был
+a regular Kid Pegasus~	настоящим Малышом Пегасом~
+^856363Maku, Digotz and me went	^856363Мы с Маку и Дигоцом пошли
+outside of town. Of course,	за город. Конечно,
+we didn't tell anyone or else	мы никому не сказали, а то
+we'd get in trouble. It was	нам бы влетело. Это был
+a really exciting day. But	очень увлекательный день. Но
+then, we ran into a monster!^000000	потом мы наткнулись на монстра!^000000
+^856363I wanted to run away but Maku	^856363Я хотел убежать, но Маку
+and Digotz wanted to beat it so	и Дигоц хотели его побить,
+that we could become heroes.	чтобы стать героями.
+Of course, we got hurt pretty	Конечно, нас здорово
+bad and the monster got away.	потрепало, а монстр сбежал.
+Boy, mom was not happy...^000000	Ох, мама была не в восторге...^000000
+Huh. I don't remember	Ха. Я этого не очень
+that so well. But I know that	помню. Но знаю, что
+Benkaistein, me and Maku	Бенкайштайн, я и Маку
+weren't afraid of anything back	тогда ничего не
+then. We must have been totally	боялись. Хотя мы, наверное, были совсем
+nuts to fight a monster, though.	сумасшедшие, чтобы драться с монстром.
+^856363Digotz's been sick for three	^856363Дигоц болеет уже третий
+days now. It's just a normal	день. Это обычная
+cold and Maku keeps saying	простуда, а Маку всё говорит,
+it's Digotz's fault he got sick.^FFFFFF ^856363 But he's always asking me to	что Дигоц сам виноват, что заболел.^FFFFFF ^856363 Но он постоянно просит меня
+go visit him and see if he's okay.^000000	навестить его и узнать, как он.^000000
+I think I remember being	Кажется, я помню, что
+pretty sick. Maku was worried?	тяжело болел. Маку волновался?
+I... I must have had a horrible	У меня... У меня, наверное, была ужасная
+life threatening disease like,	смертельно опасная болезнь, вроде,
+um, Gonorrhitis. You know.	э-э, гонорит. Ну, знаешь.
+That might have been it.	Наверное, именно она.
+^856363Mom and dad keep telling	^856363Мама и папа постоянно говорят
+me not to hang out with Maku	мне больше не водиться с Маку.
+anymore. Their reason is really	Их причина очень
+dumb, and I don't care if he is	глупая, и мне всё равно, что он
+poor. He's one of the best guys	бедный. Он один из лучших ребят,
+that I'll ever know.^000000	которых я когда-либо буду знать.^000000
+^856363Digotz's family is really	^856363Семья Дигоца очень
+rich and they don't want him	богатая, и они тоже не хотят, чтобы он
+to see Maku anymore either.	виделся с Маку.
+But Digotz doesn't care.	Но Дигоцу всё равно.
+I know he likes Maku a lot.^000000	Я знаю, что он очень любит Маку.^000000
+Well, we were a lot	Ну, мы тогда были гораздо
+younger and closer back	моложе и ближе,
+then, so... ^333333*Ahem!*^000000 Why did	так что... ^333333*Кхм!*^000000 Зачем
+Benkaistein even write that?!	Бенкайштайн вообще это написал?!
+^856363Today, the three of us	^856363Сегодня мы втроём
+made an oath of brotherhood,	дали клятву братства,
+just like we read in the comic	как мы прочитали в
+book. We swore we'd always	комиксе. Мы поклялись, что всегда
+be friends no matter what.	будем друзьями, что бы ни случилось.
+For always and for always.^000000	Навсегда и навеки.^000000
+I... I was forced to make	Меня... Меня заставили дать
+that oath! And people do	ту клятву! И люди ведь
+change, you know! I mean,	меняются, знаешь! То есть
+we were basically just kids,	мы были просто детьми,
+it's not like that oath really	не то чтобы эта клятва правда
+means anything now, does it?	что-то значила сейчас, правда?
+That does it. I'm gonna	Всё. Я пойду
+go see that Maku. I don't	к этому Маку. Я не
+miss him or anything, but	скучаю по нему или что-то такое, но
+I gotta get him to cancel	должен заставить его отменить
+that oath. And maybe I'll	ту клятву. А может, ещё и
+beat up him a little bit.	немного его отлуплю.
+why I'm so angry!	почему я такой злой!
+I'm starting to act	Я начинаю вести себя
+more like Maku, though,	больше как Маку, хотя,
+don't get me wrong, it's	не пойми неправильно, это
+not like I care about the guy.	не значит, что мне есть до него дело.
+Even if Benkaistein came	Даже если бы Бенкайштайн вернулся
+back from wherever he was	оттуда, где он
+studying, I don't think he'd be	учится, не думаю, что он
+able to get Maku to apologize	смог бы заставить Маку извиниться
+to me. That guy is just way	передо мной. Этот тип просто слишком
+too stubborn for his own good!	упрям себе во вред!
+Oh, it's been a while.	О, давно не виделись.
+What are you doing back	Что вы здесь снова
+over here? And, um, did	делаете? И, э-э, вы
+you deliver that message	передали то сообщение
+to Maku? Now when I think	Маку? Теперь, когда я подумал
+about it, I was kind of--	об этом, я был немного--
+I delivered your message	Я передал твоё сообщение
+word for word, and Maku	слово в слово, а Маку
+got angry, called you names	разозлился, обозвал тебя
+and has been threatening to	и грозится
+beat you up pretty badly.	как следует тебя отлупить.
+That no-good, dirty	Этот никчёмный, грязный,
+lying rotten scoundrel!	лживый, гнилой негодяй!
+If it weren't for those	Если бы не те
+guards, I'd head over to	стражники, я бы пошёл в
+the ghetto and beat Maku	трущобы и сам отлупил
+up myself! That stupid guy!	Маку! Дурак!
+During times like this,	В такие времена
+I really miss ^FF0000Benkaistein^000000.	мне правда не хватает ^FF0000Бенкайштайна^000000.
+That guy would always have	У него всегда был
+an answer for this kind of	ответ на такую
+situation. Yeah, I think he's	ситуацию. Да, думаю, он
+in some far off town, studying.	в каком-то далёком городе, учится.
+Supposedly he's in that	Вроде он в том
+place, whatever it's called,	месте, как там его,
+since there's a ton of books	потому что там куча книг,
+there that he can use. But	которыми он может пользоваться. Но
+yeah, Benkaistein would	да, Бенкайштайн всегда
+always be the mediator...	был миротворцем...
+Even back then, when	Даже тогда, когда
+me, him and Maku used to	мы с ним и Маку
+hang out, Benkaistein would	тусовались вместе, Бенкайштайн
+mediate if we got into some	мирил нас, если мы
+argument. Still, he couldn't	ссорились. Но он ничего
+do anything about Maku now...	не смог бы поделать с Маку сейчас...
+I don't know why,	Не знаю почему,
+but I'm so angry!	но я так зол!
+Why am I stressing	Почему я так
+out so much over this?!	переживаю из-за этого?!
+Still checking out	Всё ещё осматриваете
+Uptown Lighthalzen?	Верхний город Lighthalzen?
+Not like I'd care, but if you	Не то чтобы мне было не всё равно, но если вы
+do happen to see Maku,	вдруг увидите Маку,
+deliver this little message	передайте ему это маленькое сообщение
+for me, sentence by sentence.	от меня, предложение за предложением.
+^FF0000Hopeless bastard!	^FF0000Безнадёжный подонок!
+^FF0000You're still a stubborn jerk!	^FF0000Ты всё ещё упрямый болван!
+^FF0000You owe me at least 3 lunches!	^FF0000Ты должен мне как минимум 3 обеда!
+^FF0000Not to mention an apology!	^FF0000Не говоря уже об извинениях!
+^FF0000But who cares what you think?!	^FF0000Но кому какое дело, что ты думаешь?!
+I'm so goddamn happy without you!^000000	Мне так чертовски хорошо без тебя!^000000
+I know that the	Я знаю, что
+opulence of Uptown	роскошь Верхнего города
+seems rather attractive,	кажется довольно привлекательной,
+but trust me. This place	но поверьте мне. Это место
+is colorless. Now, have	бесцветное. А вы
+you visited the poor district?	посетили бедный квартал?
+Yes, I did already...	Да, уже посетил...
+And I met someone	И встретил там
+named Maku there.	кого-то по имени Маку.
+Maku?! Oh, he must have	Маку?! О, он, наверное,
+me. But I don't care what he	меня. Но мне всё равно, что он
+says, unless it's an apology	говорит, если только это не извинение
+for being a fully blown jerk.	за то, что он полный болван.
+Ever since we were kids...	Ещё с детства...
+Anyway, we used to be close,	Как бы то ни было, мы когда-то были близки,
+but that guy was never a true	но этот тип никогда не был настоящим
+friend of mine! Like that one	другом! Как в тот раз,
+time he cheated to beat me at	когда он смухлевал, чтобы победить меня
+arm wrestling! Or when he never	в армрестлинге! Или когда он так и не
+thanked me for buying us lunch!	поблагодарил меня за обед, которым я нас угостил!
+Sure, he might have helped	Конечно, он, может, немного помог
+me a little in meeting my first	мне познакомиться с первой
+girlfriend, but I'll never ever	девушкой, но я никогда-никогда не
+forgive him for fixing me up	прощу ему, что он устраивал мне
+on the worst blind dates a	худшие свидания вслепую, какие только
+man can possibly experience!	может пережить мужчина!
+Maku doesn't know a damn	Маку ни черта не смыслит
+about friendship! Even if I did	в дружбе! Даже если бы я и
+want to see him, there are these	хотел его увидеть, здесь есть
+people who don't want the rich	люди, которые не хотят, чтобы богатые
+to ever meet with the poor.	когда-нибудь встречались с бедными.
+If Maku's fine, that's	Если с Маку всё в порядке, то
+good enough to hear for	мне достаточно это услышать!
+me! There's no need for me	Мне незачем
+to go all the way over there	идти аж туда
+and check up on him! I only	и проверять, как он! Я жалею
+have one regret though...	лишь об одном...
+I only wish I had one	Хотел бы я иметь ещё один,
+last chance to see Maku...	последний шанс увидеть Маку...
+So that I could kick his sorry	Чтобы самому надавать ему
+ass myself! Yeah, that's right!	по жалкой заднице! Да, именно так!
+Arrogant bastard! But still,	Заносчивый подонок! Но всё равно
+I'm not able to do that...	я не могу этого сделать...
+The security guards here	Здешние охранники
+will never allow the rich and	никогда не позволят богатым и
+poor to meet, fearing that	бедным встречаться, потому что боятся, что
+the poor will disturb the peace	бедные нарушат покой
+and order of the city. It's a dumb rule made for dumb people.	и порядок в городе. Глупое правило для глупых людей.
+Still, it's pretty scary that	Хотя, честно говоря, довольно страшно, что
+someone can get punished	кого-то могут наказать
+for violating such a stupid	за нарушение такого глупого
+taboo, actually. Anyway, if	табу. Как бы то ни было, если
+you see Maku again, tell	снова увидите Маку, передайте
+him this for me, got it?	ему это от меня, ясно?
+doing hanging around	делаете здесь?
+here? There's nothing	В Верхнем городе нет ничего
+interesting in Uptown	интересного для вас,
+for you to see, adventurer.	искатель приключений.
+Gosh...!	Ох...!
+Just hearing about	Только услышу о
+Maku makes me so feel	Маку — и меня почему-то
+so upset for some reason!	это так расстраивает!
+My name is Digotz,	Меня зовут Дигоц,
+just another citizen	я обычный житель
+of Upper Lighthalzen.	Верхнего Lighthalzen.
+I hope that you enjoy	Надеюсь, вам понравится
+your stay in my hometown.	пребывание в моём родном городе.
+Do you know someone named Maku?	Вы знаете кого-то по имени Маку?
+Maku? Maku. Yes, he's my	Маку? Маку. Да, это мой
+childhood friend. Or he was,	друг детства. По крайней мере,
+anyway. Now he's just a jerk.	был. Теперь он просто болван.
+In any case, we can't hang	Как бы то ни было, мы не можем
+out, even if we wanted to,	тусоваться вместе, даже если бы хотели,
+for several reasons.	по нескольким причинам.
+Hey, why am I even	Эй, а чего я вообще
+talking about this? It's	об этом рассказываю? Не
+not like I'm bothered by	то чтобы меня беспокоило,
+the fact me and Maku aren't	что мы с Маку уже не
+pals anymore. You know what?	друзья. Знаете что?
+Just forget everything I said.	Просто забудьте всё, что я сказал.
+Feel free to take	Можете свободно
+a look around if you	осмотреться, если
+so wish. I'm actually	желаете. Я, собственно,
+glad to see somebody	рад видеть кого-то,
+aside from the stuck up	кроме заносчивых
+rich people who live here.	богачей, которые здесь живут.
+[Maku]	[Маку]
+Why is this guy so	Почему этот тип так
+late? Once he shows	опаздывает? Как только он
+up, I swear, I'm gonna...!	появится, клянусь, я...!
+Eh, he might have	Э, может, у него
+some kinda reason for	есть какая-то причина
+being late, but if he don't,	опаздывать, а если нет,
+I've been saving a whole	то я приберёг целую
+six pack of kickass to open,	упаковку пинков,
+just for him. Heh heh heh~	специально для него. Хе-хе-хе~
+Why is Digotz	Почему Дигоц
+so late? This isn't	так опаздывает? Это совсем
+like him at all. Maybe	на него не похоже. Может,
+something's wrong?	что-то случилось?
+Hey, what is that? You want	Эй, что это? Ты хочешь,
+I should read this journal?	чтобы я прочитал этот дневник?
+Er, okay, but I'm none too	Э-э, ладно, но мне не очень
+comfortable going through	удобно копаться
+somebody's diary. It's just	в чужом дневнике. Это как-то
+kinda... creepy, you know?	жутковато, знаешь?
+Hey, this thing is	Эй, эта штука
+Benkaistein's. I haven't	Бенкайштайна. Я давно
+seen that guy in a long while.	не видел этого парня.
+Ah, so he gave it to you for me	А, так он дал его тебе, чтобы я
+to read? Alright, I owe him a	прочитал? Ладно, я должен ему
+favor or two, so I oughta...	услугу-другую, так что должен...
+What is he talking about?!	О чём он говорит?!
+That game was real fun!	Та игра была очень весёлой!
+Yeah, I usually wore the	Да, крылья обычно носил я,
+wings and Digotz always	а Дигоц всегда
+wanted to wear them too.	тоже хотел их носить.
+That's right! Back then,	Точно! Тогда
+the three of us weren't	мы втроём ничего
+afraid of anything! Of course,	не боялись! Конечно,
+Digotz got beat up the most.	Дигоцу доставалось больше всех.
+But I gotta say, he was also	Но должен признать, он был
+the most fearless of us.	и самым бесстрашным из нас.
+^856363Digot's been sick for three	^856363Дигоц болеет уже третий
+Wh-what?! No, I wasn't	Ч-что?! Нет, я совсем не
+worried at all! That must	волновался! Наверное, это
+have been the time Digot	было тогда, когда Дигоц
+caught Clymonia. You know,	подхватил климонию. Ну, знаешь,
+that, uh, horrible disease. No	ту, э-э, ужасную болезнь. Никто
+one should have that one!	не заслуживает такого!
+Well, that's true,	Ну, это правда,
+I guess, but people	наверное, но люди
+change! Besides, we got	меняются! К тому же мы
+that idea from a comic book!	взяли ту идею из комикса!
+Well, if he apologizes first,	Что ж, если он первым извинится,
+I guess I better forgive him.	наверное, мне лучше его простить.
+Because Digotz said	Потому что Дигоц сказал,
+that he'll be coming	что зайдёт
+by in a few days.	через несколько дней.
+What?! He's really coming	Что?! Он правда придёт
+here? What for? It's too late	сюда? Зачем? Уже поздно
+to patch things up! Still, I'd be	всё улаживать! Но я был бы
+a real prick if I didn't see him. Alright, fine! I'll teach that guy	настоящим подонком, если бы не встретился с ним. Ладно, хорошо! Я проучу этого парня,
+a lesson once he's here!	как только он здесь появится!
+And, um, gimme that	И, э-э, дай-ка мне тот
+journal! I'm gonna read	дневник! Я прочитаю
+more of it so I can make	ещё, чтобы посмеяться
+fun of Digotz. Bwahahaha!	над Дигоцом. Буа-ха-ха-ха!
+But yeah, um, thanks. Not	Но да, э-э, спасибо. Не
+that I'm grateful or anything.	то чтобы я был благодарен или что-то такое.
+So, uh, I guess	Так что, э-э, наверное,
+I'll see you later.	до встречи.
+Um, now I gotta get	Э-э, теперь мне нужно
+ready for something.	к кое-чему подготовиться.
+^333333(But not to see Digotz!)^000000	^333333(Но не к встрече с Дигоцом!)^000000
+Arrrrgh! Whenever I hear	А-а-аргх! Каждый раз, как я слышу
+about that Digotz, I get so	про этого Дигоца, я так
+peeved! Is that guy giving	бешусь! Он что, меня
+me the brushoff just because	игнорирует лишь потому, что
+I'm not a rich guy like he is?!	я не такой богач, как он?!
+I can't...	Я не могу...
+I can't even beat him up	Я даже не могу как следует
+all properly because of	его отлупить из-за
+all those freakin' guards!	всех этих чёртовых стражников!
+Arrrrrrrgh! Man, where's	А-а-а-а-аргх! Чёрт, где
+Benkaistein when I need him?	Бенкайштайн, когда он мне нужен?
+RrrrRrrrr....	Р-р-р-р-р-р....
+RrrrrRRRrrRR....	Р-р-р-Р-Р-Р-р-р-Р-Р....
+GGGGGRRRRR...	ГГГГГРРРРР...
+^3355FFUh oh...	^3355FFОй-ой...
+It looks like Maku	Похоже, Маку
+is starting to rage	начинает беситься
+just a bit too much.^000000	немного слишком.^000000
+Gggrrrr...	Гггрррр...
+GRAAAAAAAAH~!	ГРА-А-А-А-А-А-А-АХ~!
+Who the hell does he	За кого он себя, чёрт возьми,
+think he is, telling me	держит, говоря мне
+all sorts of crap!? Digotz,	всякую чушь!? Дигоц,
+you're not getting away	тебе это так не сойдёт!
+with this! Gonna wreck you!!	Я тебя размажу!!
+^3355FFMaku's seething quickly	^3355FFКипение Маку быстро
+explodes into pure, violent	взрывается чистой, неистовой
+rage. You manage to calm	яростью. Тебе в итоге удаётся
+him down after a while, but	его успокоить, но ты
+barely keep yourself from	еле уберёгся, чтобы не
+getting killed in this outburst.^000000	погибнуть в этой вспышке.^000000
+^333333*Pant pant* *Whew~*^000000	^333333*Пых пых* *Фух~*^000000
+D-don't worry, I've got	Н-не волнуйся, я уже
+a grip on myself now.	взял себя в руки.
+Thanks for not letting me	Спасибо, что не дал мне
+get too crazy. Times like	слишком сойти с ума. В такие
+this, I really miss ^FF0000Benkaistein^000000.	времена мне правда не хватает ^FF0000Бенкайштайна^000000.
+Benkaistein would always	Бенкайштайн всегда
+make sure that I'd stay out	следил, чтобы я не ввязывался
+of fights. I really miss that	в драки. Я очень скучаю по
+guy. Still, he ain't around...	этому парню. Но его нет рядом...
+Damn those guards!	Чёртовы стражники!
+If they weren't there,	Если бы не они,
+I could just go over and	я мог бы просто пойти
+kick Digotz's ass! I swear,	и надавать Дигоцу по заднице! Клянусь,
+if it weren't for them...!	если бы не они...!
+What the hell are you	Какого чёрта ты
+still doing around here?	всё ещё здесь делаешь?
+You must have better things	У тебя, наверное, есть дела получше,
+to do than talk to a ruffian	чем болтать с таким хулиганом,
+like me or that snobby and	как я, или с тем заносчивым и
+totally prickish Digotz.	совершенно мерзким Дигоцом.
+I spoke to Digotz again.	Я снова говорил с Дигоцом.
+He told me to give you a	Он попросил передать тебе
+message, but I'm not sure th--	сообщение, но я не уверен, что--
+That no-good bastard	У этого никчёмного подонка
+has a message for me?!	есть для меня сообщение?!
+Oh, I'm soooo honored~	О, какая бо-о-ольшая честь~
+Tell me what that fink	Говори, что эта крыса
+has to say, line by line!	передала, строчку за строчкой!
+''Hopeless bastard?!''	«Безнадёжный подонок?!»
+Well, at least he had	Что ж, по крайней мере у него
+the stomach to say that.	хватило духу это сказать.
+Through somebody else	Хоть и через кого-то
+anyway! What else'd he say?!	другого! Что ещё он сказал?!
+''Stubborn jerk?!''	«Упрямый болван?!»
+Takes one to know one,	Кто бы говорил,
+bastard! Why I oughta--	подонок! Да я тебе--
+Grrr! What'd he say next?!	Гррр! Что он сказал дальше?!
+Three lunches?!	Три обеда?!
+I treated that guy to	Я угощал этого типа
+lunch, like, fifteen times!	обедом раз пятнадцать!
+I tell you, the guy does not	Говорю тебе, этот тип не
+know the meaning of friendship!	знает, что такое дружба!
+What else did that moron say?!	Что ещё сказал этот дурак?!
+Me, apologize?!	Мне извиняться?!
+He should be on his hands	Это он должен на коленях
+and knees begging for my	умолять меня
+frickin' forgiveness! That...	о чёртовом прощении! Этот...
+That selfish no-good stupid...	Этот эгоистичный никчёмный глупый...
+W-what else did he tell you?!	Ч-что ещё он тебе сказал?!
+''Who cares what I think?!''	«Кому какое дело, что я думаю?!»
+GRRRAAAH~!! Who cares	ГРРРААААХ~!! Кому какое дело,
+what he thinks!! ^333333*Pant Pant*^000000	что думает он!! ^333333*Пых Пых*^000000
+I'm gonna murderlize that	Я замочу этого
+dumb creep! He can't possibly	глупого подонка! Он не сможет
+make me angrier than I am now!	разозлить меня больше, чем сейчас!
+That's it.	Всё.
+It's decided. The	Решено. Когда
+next time I see Digotz,	в следующий раз увижу Дигоца,
+I'm gonna plaster his	размажу его
+face all over the floor.	физиономию по всему полу.
+Wha...? I dunno if Digotz	Что...? Не знаю, сказал бы Дигоц
+would say something like	что-то
+that. You sure you heard	такое. Ты уверен, что хорошо
+him carefully enough? It's	его расслышал? Прошло
+been a while, but I know	много времени, но я знаю,
+how Digotz talks, man.	как говорит Дигоц, чувак.
+Man, I need to blow off some	Чёрт, мне нужно выпустить
+steam! Sure, me and Digotz	пар! Да, мы с Дигоцом
+were buds before and maybe	когда-то были друзьями, и, может,
+we might seem like friends now,	мы и сейчас кажемся друзьями,
+but not anymore, though we used	но уже нет, хотя когда-то мы были
+to be closer than this. Argh!	ближе, чем сейчас. Аргх!
+Don't get me wrong, I don't	Не пойми неправильно, я не
+miss the guy or anything like	скучаю по нему или что-то такое,
+that and I don't feel sorry about	и мне не жаль из-за
+what happened. But if he ever	того, что случилось. Но если бы он когда-нибудь
+came to apologize to me, I'd	пришёл извиниться, я бы,
+probably accept, you know.	наверное, принял, знаешь.
+Well, after thinking	Ну, подумав,
+about it, of course.	конечно.
+I mean, I'm not the one	То есть это не я
+holding a grudge. It's all	держу обиду. Это всё
+that guy's fault! Sheeeesh!	этот тип виноват! Ох-х-х!
+doing back over here?	делаешь здесь снова?
+I thought I recommended	Я ведь советовал тебе
+going over to check out	сходить осмотреть
+Uptown Lighthalzen. This	Верхний город Lighthalzen. Это
+place is pretty run-down...	место довольно запущенное...
+I actually met Digotz and...	Вообще-то я встретил Дигоца и...
+You what...?!	Ты что...?!
+You saw my old pal,	Ты видел моего старого друга,
+Digotz?! Er, I mean,	Дигоца?! Э-э, то есть
+Mister Alexander Digotz,	господина Александра Дигоца,
+who usedta be my buddy,	который когда-то был моим другом,
+but obviously not anymore.	но, очевидно, больше нет.
+Sure, we were real close	Да, когда-то мы были очень
+at one time, but that was	близки, но это было
+too long ago. It's been a	слишком давно. Мы уже давно
+long time since we hung	не тусовались вместе, и он,
+out and he probably hates	наверное, ненавидит меня за
+my penniless guts and...	мою бедность и...
+Crud, just listen to	Тьфу, ты только послушай
+me, I sound like a wuss.	меня, я звучу как слабак.
+I don't miss Digotz! In fact,	Я не скучаю по Дигоцу! Собственно,
+I hate the guy, one hundred	я ненавижу этого типа на сто
+percent! The next time I see	процентов! В следующий раз, когда увижу
+him, I'll beat him to a pulp!	его, я отлуплю его до полусмерти!
+Hey, you're one of	Эй, ты ведь один из
+those adventurers, eh?	тех искателей приключений, а?
+Welcome to the ghetto.	Добро пожаловать в трущобы.
+Nothing too adventurous	Приключений здесь не слишком много,
+here, but hey, you can	но, эй, можешь
+explore all you want.	исследовать сколько хочешь.
+I don't know if you know,	Не знаю, знаешь ли ты,
+but actually, the people who	но на самом деле людям, которые
+live here ain't allowed to	здесь живут, не разрешено
+explore this whole city. It's	ходить по всему городу. Об этом
+kind of taboo to talk about,	как-то не принято говорить,
+but what do I care, right?	но мне-то что, да?
+Yeah, basically the rich	Да, в общем, богатые
+people here are too afraid	здесь слишком боятся,
+of the poor people comin' to	что бедные придут к
+see them, so the security in	ним, так что охрана в
+this city is pretty tight! Those	этом городе довольно строгая! Эти
+upper class guys are trash...	типы из высшего класса — отбросы...
+I didn't used to think	Я не всегда так
+this way. I actually used	думал. У меня даже был
+to have a pretty rich friend	довольно богатый друг,
+till I found out he's not all	пока я не выяснил, что он не такой
