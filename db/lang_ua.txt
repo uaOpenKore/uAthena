@@ -103857,3 +103857,301 @@ Oh, you have delivered it already?	О, ти вже доставив?
 I'll give you 2 more servings of ^006400Satay^000000 for this delivery.	За цю доставку я дам тобі ще 2 порції ^006400Satay^000000.
 Oh, You have delivered it	О, ти доставив
 Last person to deliver ^006400Satay^000000 to is the ^0000FFBorobudur Temple Manager^000000 who is on ^8B4513Dewata Island^000000.	Остання людина, якій треба доставити ^006400Satay^000000, — ^0000FFУправитель храму Borobudur^000000 на ^8B4513Dewata Island^000000.
+I will give you 2 more ^006400Satay^000000	Я дам тобі ще 2 ^006400Satay^000000
+The last person to be delivered ^006400Satay^000000 is	Остання людина, якій треба доставити ^006400Satay^000000, —
+^0000FFBorobudur Temple Manager^000000 who is in	^0000FFУправитель храму Borobudur^000000, що на
+^8B4513Dewata Island^000000.	^8B4513Dewata Island^000000.
+Oh, you have delivered it.	О, ти доставив.
+It has been a good time for all of us to share and enjoy this happy occasion together. Thank you.	Це був гарний час для всіх нас — разом поділитися цією щасливою подією й насолодитися нею. Дякую.
+While you were on the way back from delivering the ^006400Satay^000000,	Поки ти повертався з доставки ^006400Satay^000000,
+the Jaty Crown has been made. Its ambience and radiance make it a truly flawless crown.	Jaty Crown було виготовлено. Її велич і сяйво роблять її справді бездоганною короною.
+Also, you brought more than enough materials so after making the ^006400Jaty Crown^000000, we were able to craft a similar one for you to keep.	А ще ти приніс більш ніж досить матеріалів, тож, зробивши ^006400Jaty Crown^000000, ми змогли виготовити схожу й для тебе.
+It's not the same as the original, but it has its own specialty. It is my reward to thank you for what you have done.	Вона не така, як оригінал, але має свою особливість. Це моя нагорода на подяку за те, що ти зробив.
+You are carrying too much weight to receive your reward.	Ти несеш забагато, щоб отримати нагороду.
+Please reduce your carried weight and come back again.	Будь ласка, зменш вагу ноші й повертайся знову.
+Made with our tribe's secret marinade try the ^006400Satay^000000.	Скуштуй ^006400Satay^000000, приготований за таємним маринадом нашого племені.
+It was made with all our heart, especially for you, but don't forget to share it with friends.	Його зроблено від щирого серця спеціально для тебе, але не забудь поділитися з друзями.
+Whatever you do in the future, I wish for you to have a life which is full of fortune and joy.	Хай би що ти робив у майбутньому, бажаю тобі життя, сповненого удачі й радості.
+As Chief of the ^8B4513Jaty Tribe^000000, I wish you the best of luck!!	Як вождь ^8B4513Jaty Tribe^000000, бажаю тобі найкращої удачі!!
+It seems that you have yet to deliver the ^006400Satay^000000.	Схоже, ти ще не доставив ^006400Satay^000000.
+Did you run into any problems?	Виникли якісь проблеми?
+Haven't you delivered the ^006400Satay^000000 yet?	Ти ще не доставив ^006400Satay^000000?
+Anything go wrong?	Щось пішло не так?
+I ate them all.	Я все з'їв.
+Deliver to whom.	Кому доставити?
+Huh... so you couldn't resist yourself, eh?	Га... то ти не втримався, га?
+Don't blame yourself too much. It is difficult to resist the ^006400Satay^000000's addicting aroma.	Не картай себе надто. Важко встояти перед звабливим ароматом ^006400Satay^000000.
+Our tribe is short on food supplies so we can't give out more of our ^006400Satay^000000, but there's a rumor that the restaurant owner in Dewata Island is making and selling their own ^006400Satay^000000.	Нашому племені бракує їжі, тож ми не можемо дати більше ^006400Satay^000000, але ходять чутки, що власник ресторану на Dewata Island готує й продає власний ^006400Satay^000000.
+It is not as tasty as our tribe's recipe, but this is an urgent task so just find it and deliver it.	Він не такий смачний, як за рецептом нашого племені, але справа нагальна, тож просто знайди його й доставай.
+Alright! Deliver it right now!	Гаразд! Доставляй негайно!
+We revere strength and bravery.	Ми шануємо силу й відвагу.
+We are ^FF0000Jaty^000000 Tribe.	Ми — плем'я ^FF0000Jaty^000000.
+My trained eyes see that	Мої натреновані очі бачать,
+you seem about to say something.	що ти хочеш щось сказати.
+Speak, and state your business.	Говори й кажи, з чим прийшов.
+I've heard about your	Я чув про твої
+helpful deeds...	добрі справи...
+As a representative of my tribe	Як представник свого племені
+I express my thanks to you.	висловлюю тобі подяку.
+Also, thank you for the ^006400Satay^000000	А ще дякую за ^006400Satay^000000
+My mouth is already watering thank you.	У мене вже слинка тече, дякую.
+There is something I would like to share with you regarding our tribe.	Я хотів би дещо розповісти тобі про наше плем'я.
+Unlike the ancient times when our tribe's warriors fought and shed their blood the world has become more peaceful nowadays but our tribe's territory has shrunk drastically.	На відміну від давніх часів, коли воїни нашого племені билися й проливали кров, світ нині став мирнішим, але територія нашого племені різко скоротилася.
+Nevertheless we will continue keeping the warrior tradition of our tribe alive and we will preserve the pride we have earned through the sacrifice of those past warriors.	Попри це ми й далі берегтимемо воїнську традицію нашого племені й гордість, здобуту жертвою колишніх воїнів.
+I hope that your perseverance and pride remain with you in your travels.	Сподіваюся, твоя наполегливість і гордість залишаться з тобою в мандрах.
+Keeping our culture and tradition is very important.	Берегти нашу культуру й традиції дуже важливо.
+Although it is a little boring...	Хоча це трохи нудно...
+It seems to me that you have something	Здається, тобі є що
+to say, don't you?	сказати, правда ж?
+I didn't know that there was	Я й не знав, що докладалося
+such an effort being put forth	стільки зусиль
+and that you took a key role in the effort...	і що ти відіграв у них ключову роль...
+You are the hero of the^8B4513Jaty Tribe^000000.	Ти герой ^8B4513Jaty Tribe^000000.
+Wow~ the savory scent of	Ого~ пікантний аромат
+delicious homemade ^006400Satay^000000!!	смачного домашнього ^006400Satay^000000!!
+Thank you for the meal.	Дякую за частування.
+Please give my regards	Будь ласка, передай мої вітання
+to our Tribe Leader.	вождю нашого племені.
+We used to have a stronger bond	Колись між нами
+in older times.	був міцніший зв'язок.
+But with new culture and foreigners flowing in	Але з приходом нової культури й чужинців
+^8B4513Dewata Island^000000 has became a tourist attraction and we have lost touch with them.	^8B4513Dewata Island^000000 став туристичним місцем, і ми втратили з ними зв'язок.
+The tourist attraction has expanded continuously but the reason it hasn't influenced us here is due to this small temple which I am managing.	Туристична зона постійно розросталася, а нас вона не зачепила завдяки цьому маленькому храму, яким я опікуюся.
+I couldn't let our tradition fade away like that easily.	Я не міг дозволити нашим традиціям так легко згаснути.
+I hope keeping our tradition and culture alive lets people know how important these things are to us.	Сподіваюся, збереження наших традицій і культури покаже людям, наскільки вони для нас важливі.
+From now on, I hope people from ^8B4513Dewata Island^000000 and ^8B4513Jaty Tribe^000000 can get along and interact more often.	Сподіваюся, відтепер люди з ^8B4513Dewata Island^000000 і ^8B4513Jaty Tribe^000000 житимуть у злагоді й частіше спілкуватимуться.
+I cannot allow anyone to go in there.	Я не можу нікого туди пускати.
+so I can't allow you in	тож не можу пустити й тебе,
+unless you qualify for entry.	якщо ти не маєш права на вхід.
+You are the traveler who was acknowledged by tribe leader as a friend of the tribe and received a ^006400Shining Cendrawasih Feather^000000.	Ти той мандрівник, якого вождь визнав другом племені й який отримав ^006400Shining Cendrawasih Feather^000000.
+Well, I will let you pass but ^8B4513Krakatau Volcano^000000 is dangerous so please take care.	Що ж, я тебе пропущу, але ^8B4513Krakatau Volcano^000000 небезпечний, тож бережи себе.
+You have chosen wisely.	Ти зробив мудрий вибір.
+an extremely dangerous area.	надзвичайно небезпечна місцевість.
+Oh! I didn't know about that!	О! Я про це не знав!
+This is some of the best news	Це одна з найкращих новин,
+I have heard recently.	що я чув останнім часом.
+Um, what is this wonderful smell?	Е-е, що це за чудовий запах?
+Of course, it's our ^006400Satay^000000!	Звісно, це наш ^006400Satay^000000!
+I was slightly hungry	Я трохи зголоднів,
+so this should fill me up.	тож це мене наситить.
+Since you came all the way here	Раз ти прийшов аж сюди,
+I will share you an interesting story.	розповім тобі цікаву історію.
+It has become a lost tradition in recent years but until 10 or more years ago in order to become a ^8B4513Jaty Tribe^000000 warrior you had to climb Krakatau Volcano to prove your endurance.	Останніми роками це стало забутою традицією, але ще 10 з лишком років тому, щоб стати воїном ^8B4513Jaty Tribe^000000, треба було піднятися на Krakatau Volcano, довівши свою витривалість.
+The eyes of those warriors were anxious yet determined before going up ^8B4513Krakatau Volcano^000000.	Очі тих воїнів перед підйомом на ^8B4513Krakatau Volcano^000000 були тривожні, але рішучі.
+I still cannot forget that look in their eyes I feel a little bit the same emotion from you Adventurer.	Я досі не можу забути того погляду, і від тебе, шукачу пригод, я відчуваю трохи схожі емоції.
+I want you to live long and prosper.	Бажаю тобі довгого й щасливого життя.
+Be healthy and safe, traveler so you can live to tell the tale of your adventures.	Будь здоровий і обережний, мандрівнику, щоб дожити й розповісти про свої пригоди.
+Want to go back	Хочеш повернутися
+to Dewata?	в Dewata?
+a dangerous place.	небезпечне місце.
+You should go back now.	Тобі краще повернутися зараз.
+The weather today is so beautiful.	Сьогодні така чудова погода.
+By the way, do you have	До речі, ти маєш
+something to tell me...?	мені щось сказати...?
+I never knew such a thing had happened.	Я й не знав, що таке сталося.
+If you had told me in advance, I could have helped at least a little bit.	Якби ти сказав заздалегідь, я міг би хоч трохи допомогти.
+Still things have gone well with your help.	Та все одно завдяки тобі все склалося добре.
+Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	А, це ^006400Satay^00000, який я куштував, коли плем'я мене якось запросило.
+Good~~ This is the same taste I remember.	Добре~~ Той самий смак, що я пам'ятаю.
+To give my thanks I will pass along a story that may interest you	На знак подяки перекажу історію, яка може тебе зацікавити
+Legend tells of a strange bird called ^FF0000Garuda^000000.	Легенда розповідає про дивного птаха на ім'я ^FF0000Garuda^000000.
+It has the torso, arms and legs of a human but has the head and beak of an eagle.	У нього тулуб, руки й ноги людини, але голова й дзьоб орла.
+The Story of this bird describes it helping the gods exterminate wicked demons and snakes.	Історія про цього птаха розповідає, як він допомагав богам винищувати злих демонів і змій.
+The tale has been passed down from generation to generation.	Ця легенда передається з покоління в покоління.
+Quite interesting, isn't it?	Досить цікаво, правда?
+I am sure in the village of the ^8B4513Jaty Tribe^000000 there are many legendary stories.	Певен, у селищі ^8B4513Jaty Tribe^000000 багато легенд.
+When I get to meet the Chief, I will hear many such stories for sure.	Коли зустрінуся з вождем, неодмінно почую багато таких історій.
+I am not certain of when we will cross paths again but I hope we will meet again someday.	Не знаю, коли наші шляхи знову перетнуться, але сподіваюся, колись ми ще зустрінемося.
+I wish you a pleasant journey, young traveler.	Бажаю тобі приємної подорожі, юний мандрівнику.
+Why are you carrying so much? Doesn't that hurt your back?	Чому ти несеш стільки? Хіба спина не болить?
+Is it a trend for youngsters to carry heavy things?	Це в молоді мода — носити важке?
+Will you help me again tomorrow?	Допоможеш мені знову завтра?
+Poby still has a back pain.	У Poby досі болить спина.
+Backaches don't just go away after one day.	Біль у спині не минає за один день.
+Dewata is always crowded but today is quiet.	У Dewata завжди людно, а сьогодні тихо.
+Oh god! We don't have a message from the Jaty tribe yet.	О боже! Від племені Jaty досі немає звісток.
+They have never broken a promise for 10 years, I do not know the reason. What's happening?	Вони 10 років жодного разу не порушили обіцянки, не знаю чому. Що відбувається?
+I might spoil all the liquid if it is going on like this.	Якщо так піде й далі, я можу зіпсувати весь напій.
+What should I do? I still don't have any news from the Jaty tribe.	Що робити? Від племені Jaty досі немає новин.
+Oh no~ All the liquid is going to spoil...	Ой ні~ Увесь напій зіпсується...
+As you can see from the jars around me, I am making ^0000FFtraditional wine^000000 for a living.	Як бачиш із глеків довкола, я заробляю на життя виготовленням ^0000FFтрадиційного вина^000000.
+Everyone knows about this, so ^0000FFDewata island^000000 attracts many tourists.	Про це всі знають, тож ^0000FFDewata island^000000 приваблює багато туристів.
+Especially this traditional wine, which has been made for four generations! But ^FF0000Ark^000000 is short of supply.	Особливо це традиційне вино, яке роблять уже чотири покоління! Але ^FF0000Ark^000000 бракує.
+Ark needs ^0000FFPalm Oils^000000, made from Oil Palm Fruit.	Для Ark потрібна ^0000FFPalm Oil^000000 з Oil Palm Fruit.
+Unfortunately, we haven't been getting ^0000FFPalm Oil^000000 from the Jaty tribe village lately.	На жаль, останнім часом ми не отримуємо ^0000FFPalm Oil^000000 із селища племені Jaty.
+The ingredients might be useless if it is delivered too late.	Якщо доставку затримають, інгредієнти можуть стати непридатними.
+Sounds like a big problem.	Схоже на велику проблему.
+It is more of a problem than you think. Sales are credit, but if we do not make due today, we'll lose the credit, the ingredients, and the tourists who do not get the Ark. So it's quite damaging.	Це більша проблема, ніж ти думаєш. Продаж у кредит, але якщо сьогодні не встигнемо, втратимо й довіру, й інгредієнти, й туристів, які не отримають Ark. Тож збитки чималі.
+Ah, right! Are you busy now?	А, точно! Ти зараз зайнятий?
+Sorry, I am busy.	Вибач, я зайнятий.
+No, I am not busy.	Ні, я не зайнятий.
+Hmm, I have no choice.	Хм, нічого не вдієш.
+You don't care that others are in trouble. What has this world come to?	Тобі байдуже, що інші в біді. До чого дійшов цей світ?
+So since you are wandering here...	Тож раз ти тут блукаєш...
+Do you mind if I ask you a favor~? Actually I have to visit the Jaty Tribe, but this unmatured ^FF0000Ark^000000 won't let me leave.	Не заперечуєш, якщо попрошу про послугу~? Насправді мені треба навідатися до племені Jaty, але цей недозрілий ^FF0000Ark^000000 не дає мені піти.
+Will you go to Jaty village and ask ^0000FFLero^000000 what happened?	Сходиш у селище Jaty й спитаєш ^0000FFLero^000000, що сталося?
+This guy has never broken a promise for 10 years, so he must have a really good reason not to come.	Він 10 років жодного разу не порушив обіцянки, тож у нього має бути вагома причина не прийти.
+Find the best oil master.	Знайди найкращого майстра олії.
+His name again is ^0000FFLero^000000.	Його звати, ще раз, ^0000FFLero^000000.
+You didn't find out what happened?	Ти не з'ясував, що сталося?
+Find the best oil master. His name is ^0000FFLero^000000.	Знайди найкращого майстра олії. Його звати ^0000FFLero^000000.
+Palm tree... became.	Пальма... стала.
+- You explain the situation to Mr. Memo -	- Ти пояснюєш ситуацію панові Memo -
+Lero said sorry?	Lero перепросив?
+Hmm, it's okay.	Хм, нічого.
+That must be ^0000FFPoby^000000. If he has been hurt, that's why there wasn't any message. Lero actually cares about him a lot...	Це, мабуть, ^0000FFPoby^000000. Якщо він поранився, то зрозуміло, чому не було звісток. Lero насправді дуже за нього дбає...
+Oh, didn't I tell you to bring 30 bottles of oil? Did you forget?	О, хіба я не казав принести 30 пляшок олії? Ти забув?
+Go back to Lero and get more, he will give you more if it was your mistake.	Повертайся до Lero й візьми ще, він дасть тобі більше, якщо помилка твоя.
+You brought the oil. Good job, and thank you.	Ти приніс олію. Молодець, дякую.
+Excuse me, but I have an urgent matter to attend to. Can you wait for a while and talk to me when I'm done?	Вибач, але в мене термінова справа. Можеш трохи зачекати й поговорити зі мною, коли я закінчу?
+- Memo is making an ark. -	- Memo готує ark. -
+- There is error in the quest. -	- У завданні помилка. -
+Did I make you wait too long?	Я змусив тебе надто довго чекати?
+My family has been making Arks for four generations.	Моя родина робить Ark уже чотири покоління.
+Grandfather had a hard living since he didn't get many good sales.	Дідові жилося важко, бо продажі були погані.
+Dewata island people do not drink much in the hot weather.	Жителі Dewata island у спеку п'ють небагато.
+When I was young, Dewata developed as a tourist attraction and that's when the ^FF00FFtour package^000000 Ark started selling well.	Коли я був малий, Dewata стала туристичним місцем, і тоді Ark із ^FF00FFтурпакету^000000 почав добре продаватися.
+Good liquid needs fresh oil. I was able to make liquid for ten years and deliver it all on time.	Для доброго напою потрібна свіжа олія. Десять років я міг робити напій і вчасно все доставляти.
+Because today's oil has not arrived on time, I think I might have a hard time.	Через те, що сьогодні олія не прибула вчасно, гадаю, мені буде важко.
+You helped me to make the liquid correctly.	Ти допоміг мені правильно зробити напій.
+This proverb ^0000FF'Mengatakan mudah, mengerjakan susah.'^000000 means it is easy to say something but hard to do anything.	Це прислів'я ^0000FF'Mengatakan mudah, mengerjakan susah.'^000000 означає, що сказати щось легко, а зробити важко.
+In other words, it's easy to say that we'll help others but it's hard to actually do the action.	Інакше кажучи, легко сказати, що допоможемо іншим, але важко це справді зробити.
+You really did a great job. I like you because you are different from today's youngins.	Ти справді чудово впорався. Ти мені подобаєшся, бо не такий, як нинішня молодь.
+Will you help me with my work from time to time?	Допомагатимеш мені з роботою час від часу?
+I will pay you for what you do for me.	Я платитиму тобі за те, що ти для мене робиш.
+Just came by to say hello.	Просто зайшов привітатися.
+I guess you are busy.	Мабуть, ти зайнятий.
+If possible, will you get the oil from Lero? I will appreciate it...	Якщо можна, принесеш олію від Lero? Буду вдячний...
+Thank you. I know that you're busy and helping me can be a chore.	Дякую. Знаю, що ти зайнятий і допомагати мені може бути морокою.
+You haven't brought enough oil.	Ти приніс замало олії.
+Poby owes me a few things, he'll give you some.	Poby мені дещо винен, він тобі дасть трохи.
+Oh you brought the oil, good job.	О, ти приніс олію, молодець.
+You must've had a hard time bringing the oil so here take this drink.	Тобі, мабуть, було важко нести олію, тож ось, візьми напій.
+Ark is famous for tourists, a guy bought many bottles by himself.	Ark славиться серед туристів, один хлопець сам купив багато пляшок.
+Worrying that he'll drink alone? Too much drink always becomes poisonous.	Хвилюєшся, що він питиме сам? Забагато випивки завжди стає отрутою.
+The sun always rises in the East. The well known laziness wakes up early in the morning.	Сонце завжди сходить на сході. Відомий лінивець прокидається рано-вранці.
+Does he come to reality? He is good but lazy.	Він повертається до реальності? Він добрий, але лінивий.
+The first blow is half the battle.	Добрий початок — половина справи.
+I think that you're destined to do great things.	Гадаю, тобі судилося зробити великі справи.
+There's a man saying blow hot and cold, it seems that a word is easy but it is not.	Є приказка про того, хто то дме гаряче, то холодне: слово легке, а справа — ні.
+I believe that you will hold true to your promise.	Вірю, що ти дотримаєш обіцянки.
+I want you to help me this time.	Я хочу, щоб ти допоміг мені цього разу.
+Poby still has back pains and it will take some days for him to recover.	У Poby досі болить спина, і він одужуватиме кілька днів.
+Dewata island is always crowded but today is quiet.	На Dewata island завжди людно, а сьогодні тихо.
+You're carrying too many things...	Ти несеш забагато речей...
+Oh no! I have so many orders and I'm running out of ingredients.	Ой ні! У мене стільки замовлень, а інгредієнти закінчуються.
+Not yet? What's going on, Poby? Where did he go?	Ще ні? Що відбувається, Poby? Куди він подівся?
+Excuse me, but are you Lero?	Перепрошую, ти Lero?
+When Poby gets back here, I'm gonna give him a beating he'll never forget!	Коли Poby повернеться, я влаштую йому таку прочуханку, що він не забуде!
+- Lero seems pretty mad at someone and ignores you -	- Lero, схоже, дуже на когось злий і не звертає на тебе уваги -
+Oops. Who are you?	Ой. Ти хто?
+Memo sent me here.	Мене прислав Memo.
+Ah, right! I forgot about Memo because the workers who gather nuts have not come yet. Sorry.	А, точно! Я забув про Memo, бо робітники, що збирають горіхи, ще не прийшли. Вибач.
+To make fresh palm oils, I need fresh Palm Oil Fruit. Then I'll be able to get more fresh oil from its fresh fruit.	Щоб зробити свіжу пальмову олію, мені потрібні свіжі Palm Oil Fruit. Тоді зі свіжих плодів я зможу отримати більше свіжої олії.
+Between you and me, Mr. Memo is so fussy that he will not use any unfresh oil.	Між нами, пан Memo такий прискіпливий, що несвіжу олію не використає.
+To make fresh oil, he always sends the workers to palm tree forest, but... the guys sent at dawn have not come back yet.	Щоб зробити свіжу олію, він завжди посилає робітників у пальмовий ліс, але... ті, кого послали на світанку, досі не повернулися.
+First, I thought that he was lazy and it made me very uneasy.	Спершу я подумав, що він лінується, і мені стало дуже неспокійно.
+Can you find the workers in the palm forest?	Можеш знайти робітників у пальмовому лісі?
+Yes, I will find them.	Так, знайду.
+Find Poby.	Знайди Poby.
+Poby might in ^0000FFPalm Forest^000000. The crop is best at the southern part of the forest.	Poby, мабуть, у ^0000FFPalm Forest^000000. Найкращий урожай — у південній частині лісу.
+Did you find Poby?	Ти знайшов Poby?
+Oh, you haven't visited the east of ^0000FFPalm Forest^000000 yet. I'm pretty worried.	О, ти ще не був на сході ^0000FFPalm Forest^000000. Я досить хвилююся.
+You're back... and... Poby...	Ти повернувся... і... Poby...
+How is Poby?	Як Poby?
+Poby.....	Poby.....
+Ah! I didn't know that. I always tell Poby ^0000FF'Kemarau setahun rusak sehari.'^000000	А! Я цього не знав. Я завжди кажу Poby ^0000FF'Kemarau setahun rusak sehari.'^000000
+He climbed the tree without any safety equipment, so he might've fallen down and gotten injured.	Він ліз на дерево без страховки, тож міг упасти й поранитися.
+Hmm... Sorry I couldn't get the Palm Oil right now.	Хм... Вибач, зараз я не можу дістати Palm Oil.
+Will you deliver the message to Mr. Memo that it is impossible to get the oil due do to a lack of ingredients?	Передаси панові Memo, що олії не буде через брак інгредієнтів?
+No artisans can create anything without ingredients.	Без інгредієнтів жоден майстер нічого не створить.
+Why don't I get the ingredients?	А якщо я дістану інгредієнти?
+Ah, that can be a good way, but it will be hard to gather nuts as a starter.	А, це може бути добрий спосіб, але новачкові буде важко збирати горіхи.
+Hmm!!!	Хм!!!
+I have a good idea.	У мене добра ідея.
+Did you gather the nuts already?	Ти вже зібрав горіхи?
+This isn't the number I ordered from Poby.	Це не та кількість, яку я замовляв у Poby.
+It's going to be difficult if it is delayed more, so hurry up and bring me 60.	Якщо ще затягнути, буде важко, тож поспіши й принеси мені 60.
+60 pieces of nuts, exactly. I will press the oil right now.	Рівно 60 горіхів. Я одразу ж вичавлю олію.
+You've come at the right time. I just finished making the palm tree oil.	Ти прийшов саме вчасно. Я щойно закінчив робити пальмову олію.
+I clearly remembered giving you 30 bottles of palm tree oil, did you lose it all?	Я точно пам'ятаю, що дав тобі 30 пляшок пальмової олії, ти все загубив?
+Sorry, it's my fault...	Вибач, це моя провина...
+This is the palm tree oil which was in short supply. Be careful please. It was really hard to get this...	Це пальмова олія, якої так бракувало. Будь ласка, обережно. Її було дуже важко дістати...
+What did Mr. Memo say?	Що сказав пан Memo?
+Ah... I understand...	А... зрозуміло...
+What happened? I didn't get a memo from Mr. Memo that he was going to send someone here.	Що сталося? Я не отримував записки від пана Memo, що він когось сюди пришле.
+Hey, I've been waiting for you. I didn't know that Poby's injury would make my life so difficult.	Агов, я на тебе чекав. Не думав, що через травму Poby моє життя стане таким важким.
+Once you bring the oil palm nuts, Mr. Memo will exchange them with oil.	Щойно принесеш горіхи олійної пальми, пан Memo обміняє їх на олію.
+You're carrying too much right now to continue.	Зараз ти несеш забагато, щоб продовжити.
+What's going on with Poby...? Why hasn't he come back...?	Що з Poby...? Чому він не повернувся...?
+- Seems that he is waiting for someone-	- Схоже, він на когось чекає-
+Why are you carrying so much?	Чому ти несеш стільки?
+You're going to regret it if you are carrying so much.	Пошкодуєш, якщо носитимеш стільки.
+Are you Poby?	Ти Poby?
+I do not know you, but	Я тебе не знаю, але
+are you a fan of mine?	ти мій шанувальник?
+I'm Poby, the best fruit hunter in the Jaty tribe.	Я Poby, найкращий збирач плодів у племені Jaty.
+You here for my autograph?	Ти по автограф?
+Lero made me come here.	Мене прислав Lero.
+Ah! Mr. Lero made you come here. I can't move because I hurt my back while climbing a tree.	А! Тебе прислав пан Lero. Я не можу рухатися, бо пошкодив спину, лізучи на дерево.
+And I've still never had a girlfriend...	А ще в мене досі ніколи не було дівчини...
+You got all the fruits. Bring them to Mr. Lero.	Ти зібрав усі плоди. Віднеси їх панові Lero.
+It's easiest for beginners like you to shake or kick the tree.	Новачкам, як ти, найлегше трусити дерево чи бити його ногою.
+Gather ^FF000060 ^0000FFPalm Oil Fruit^000000 and bring them to Mr. Lero.	Збери ^FF000060 ^0000FFPalm Oil Fruit^000000 і віднеси їх панові Lero.
+Oh!! You're-- Let me guess...	О!! Ти-- Дай-но вгадаю...
+...you're back! You plan to catch ^0000FFPalm Oil Fruit^000000 instead of me, right?	...ти повернувся! Ти збираєшся ловити ^0000FFPalm Oil Fruit^000000 замість мене, так?
+It is hard for beginners to catch the fruit like me. No it's impossible.	Новачкам важко ловити плоди, як я. Ні, це неможливо.
+Masters usually climb the tree to catch the fruit, but you're a beginner...	Майстри зазвичай лізуть на дерево, щоб ловити плоди, але ти новачок...
+It's easiest for beginners to shake or kick the tree. It might be dangerous, so remember to wear a ^0000FFSafety Helmet^000000.	Новачкам найлегше трусити дерево чи бити його ногою. Це може бути небезпечно, тож не забудь надягти ^0000FFSafety Helmet^000000.
+Ok! Gather ^FF000060^0000FF ^0000FFPalm Oil Fruit^000000 and bring that amount to Mr. Lero.	Гаразд! Збери ^FF000060^0000FF ^0000FFPalm Oil Fruit^000000 і віднеси стільки панові Lero.
+Good work! Be careful while delivering them~	Добра робота! Обережно, коли нестимеш~
+- You explain the situation. -	- Ти пояснюєш ситуацію. -
+Right... I owed Memo's grandfather. Wait, I hid some oil around here.	Точно... Я був винен дідові Memo. Зачекай, я тут сховав трохи олії.
+I have some, but you seem to have too much stuff with you.	У мене є трохи, але, схоже, у тебе забагато речей.
+- rummaging... rummaging... -	- нишпорить... нишпорить... -
+Ah! Here is another one. Take care not to lose it again. And keep it a secret from Mr. Lero.	А! Ось ще одна. Обережно, не загуби знову. І тримай це в таємниці від пана Lero.
+Why'd you come here?	Чого ти сюди прийшов?
+I want to know how to get fruit.	Хочу знати, як добувати плоди.
+I'm taking a walk because I think it will make my back ache less.	Я гуляю, бо думаю, що від цього спина болітиме менше.
+It's easiest for beginners to shake or kick the tree.	Новачкам найлегше трусити дерево чи бити його ногою.
+Ah~ my freakin' back is killing me.	Ох~ клята спина мене вбиває.
+You are carrying too much.	Ти несеш забагато.
+There's a palm tree	Ось пальма,
+facing the cool wind.	що стоїть під прохолодним вітром.
+The palm tree denies	Пальма не дається
+your greedy hands.	твоїм жадібним рукам.
+There's a palm tree with fruits and flowers hanging from its branches.	Ось пальма з плодами й квітами на гілках.
+Be sure to wear a Safety Helmet while trying to pick the fruit.	Коли рватимеш плоди, обов'язково надягни Safety Helmet.
+There's a palm tree.	Ось пальма.
+You can kick or shake it.	Її можна вдарити ногою чи потрусити.
+Shake the tree	Потрусити дерево
+Kick the tree	Вдарити дерево ногою
+You shake the palm tree.	Ти трусиш пальму.
+You kick the palm tree swiftly with all you might.	Ти щосили швидко б'єш пальму ногою.
+a ^FF0000stone^000000 falls out.	падає ^FF0000камінь^000000.
+a ^FF0000Great Leaf^000000 falls out.	падає ^FF0000Great Leaf^000000.
+a ^FF0000Worm Peeling^000000 falls out.	падає ^FF0000Worm Peeling^000000.
+something falls on your head, but since you're wearing a Safety Helmet you're safe and sound.	щось падає тобі на голову, але ти в Safety Helmet, тож цілий і неушкоджений.
+something smashes down on your head, right where that soft spot is, $#*@! that's a one in a million shot.	щось гепає тобі просто по тім'ю, в те саме м'яке місце, $#*@! таке трапляється раз на мільйон.
+tons of ^0000FFOil Palm Fruit^000000 crashes down from the tree.	з дерева сиплеться купа ^0000FFOil Palm Fruit^000000.
+but nothing happens.	але нічого не стається.
+- Hold it right there!! -	- Стій!! -
+- You're carrying too many items and don't have enough inventory space to receive any rewards. -	- Ти несеш забагато предметів, і в інвентарі немає місця для нагород. -
+- Please make more inventory space available and come back to take this challenge. -	- Будь ласка, звільни місце в інвентарі й повертайся до випробування. -
+Where in the hell am I? Everybody here is avoiding me.	Де я в біса? Усі тут мене уникають.
+No, I'm not.	Ні, не уникаю.
+I'd like to ask	Я хотів би
+you a question.	поставити тобі питання.
+Where is this place?	Що це за місце?
+- He seems to be asking for the Island name. -	- Схоже, він питає назву острова. -
+This is Dewata Island? You're sure this is Dewata Island?	Це Dewata Island? Ти певен, що це Dewata Island?
+Hahahahahahahahaha...!!!	Ха-ха-ха-ха-ха-ха-ха-ха-ха...!!!
+- The old man started to laugh like a crazy person after hearing the name of the Island. You decide to ask a little bit later. -	- Почувши назву острова, старий засміявся як божевільний. Ти вирішуєш спитати трохи згодом. -
+- The old man gave a deep sigh of resignation and continued speaking. -	- Старий тяжко й покірно зітхнув і продовжив. -
+Damn... My plan is ruined. I invested all my fortunes to get there, but I failed. I can't do anything now, my boat has been wrecked.	Чорт... Мій план зірвано. Я вклав усі статки, щоб дістатися туди, але зазнав невдачі. Тепер я нічого не можу вдіяти, мій човен розбито.
+- The old man starts to cry. -	- Старий починає плакати. -
+- Feeling awkward, you quickly leave. -	- Почуваючись ніяково, ти швидко йдеш. -
+Well... Sir...	Що ж... Пане...
+Cough... cough...	Кхе... кхе...
+Oh... Sorry~ Sorry. I was so happy that I finally arrived at Dewata Island.	О... Вибач~ Вибач. Я так зрадів, що нарешті дістався Dewata Island.
+This is not a short story. Oh! I have to introduce myself first. I am Mastersmith Gatti, also an Adventurer.	Історія не коротка. О! Спершу треба відрекомендуватися. Я Mastersmith Gatti, а ще шукач пригод.

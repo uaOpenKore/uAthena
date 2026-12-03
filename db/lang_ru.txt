@@ -103857,3 +103857,301 @@ Oh, you have delivered it already?	О, ты уже доставил?
 I'll give you 2 more servings of ^006400Satay^000000 for this delivery.	За эту доставку я дам тебе ещё 2 порции ^006400Satay^000000.
 Oh, You have delivered it	О, ты доставил
 Last person to deliver ^006400Satay^000000 to is the ^0000FFBorobudur Temple Manager^000000 who is on ^8B4513Dewata Island^000000.	Последний, кому нужно доставить ^006400Satay^000000, — ^0000FFУправитель храма Borobudur^000000 на ^8B4513Dewata Island^000000.
+I will give you 2 more ^006400Satay^000000	Я дам тебе ещё 2 ^006400Satay^000000
+The last person to be delivered ^006400Satay^000000 is	Последний, кому нужно доставить ^006400Satay^000000, —
+^0000FFBorobudur Temple Manager^000000 who is in	^0000FFУправитель храма Borobudur^000000, который на
+^8B4513Dewata Island^000000.	^8B4513Dewata Island^000000.
+Oh, you have delivered it.	О, ты доставил.
+It has been a good time for all of us to share and enjoy this happy occasion together. Thank you.	Это было хорошее время для всех нас — вместе поделиться этим счастливым событием и насладиться им. Спасибо.
+While you were on the way back from delivering the ^006400Satay^000000,	Пока ты возвращался с доставки ^006400Satay^000000,
+the Jaty Crown has been made. Its ambience and radiance make it a truly flawless crown.	Jaty Crown была изготовлена. Её величие и сияние делают её поистине безупречной короной.
+Also, you brought more than enough materials so after making the ^006400Jaty Crown^000000, we were able to craft a similar one for you to keep.	А ещё ты принёс более чем достаточно материалов, так что, сделав ^006400Jaty Crown^000000, мы смогли изготовить похожую и для тебя.
+It's not the same as the original, but it has its own specialty. It is my reward to thank you for what you have done.	Она не такая, как оригинал, но у неё своя особенность. Это моя награда в благодарность за то, что ты сделал.
+You are carrying too much weight to receive your reward.	Ты несёшь слишком много, чтобы получить награду.
+Please reduce your carried weight and come back again.	Пожалуйста, уменьши вес ноши и возвращайся снова.
+Made with our tribe's secret marinade try the ^006400Satay^000000.	Попробуй ^006400Satay^000000, приготовленный по тайному маринаду нашего племени.
+It was made with all our heart, especially for you, but don't forget to share it with friends.	Его сделали от всего сердца специально для тебя, но не забудь поделиться с друзьями.
+Whatever you do in the future, I wish for you to have a life which is full of fortune and joy.	Что бы ты ни делал в будущем, желаю тебе жизни, полной удачи и радости.
+As Chief of the ^8B4513Jaty Tribe^000000, I wish you the best of luck!!	Как вождь ^8B4513Jaty Tribe^000000, желаю тебе наилучшей удачи!!
+It seems that you have yet to deliver the ^006400Satay^000000.	Похоже, ты ещё не доставил ^006400Satay^000000.
+Did you run into any problems?	Возникли какие-то проблемы?
+Haven't you delivered the ^006400Satay^000000 yet?	Ты ещё не доставил ^006400Satay^000000?
+Anything go wrong?	Что-то пошло не так?
+I ate them all.	Я всё съел.
+Deliver to whom.	Кому доставить?
+Huh... so you couldn't resist yourself, eh?	А... так ты не удержался, а?
+Don't blame yourself too much. It is difficult to resist the ^006400Satay^000000's addicting aroma.	Не кори себя слишком. Трудно устоять перед соблазнительным ароматом ^006400Satay^000000.
+Our tribe is short on food supplies so we can't give out more of our ^006400Satay^000000, but there's a rumor that the restaurant owner in Dewata Island is making and selling their own ^006400Satay^000000.	Нашему племени не хватает еды, так что мы не можем дать больше ^006400Satay^000000, но ходят слухи, что владелец ресторана на Dewata Island готовит и продаёт собственный ^006400Satay^000000.
+It is not as tasty as our tribe's recipe, but this is an urgent task so just find it and deliver it.	Он не такой вкусный, как по рецепту нашего племени, но дело срочное, так что просто найди его и доставь.
+Alright! Deliver it right now!	Ладно! Доставляй немедленно!
+We revere strength and bravery.	Мы чтим силу и отвагу.
+We are ^FF0000Jaty^000000 Tribe.	Мы — племя ^FF0000Jaty^000000.
+My trained eyes see that	Мои натренированные глаза видят,
+you seem about to say something.	что ты хочешь что-то сказать.
+Speak, and state your business.	Говори и скажи, с чем пришёл.
+I've heard about your	Я слышал о твоих
+helpful deeds...	добрых делах...
+As a representative of my tribe	Как представитель своего племени
+I express my thanks to you.	выражаю тебе благодарность.
+Also, thank you for the ^006400Satay^000000	А ещё спасибо за ^006400Satay^000000
+My mouth is already watering thank you.	У меня уже слюнки текут, спасибо.
+There is something I would like to share with you regarding our tribe.	Я хотел бы кое-что рассказать тебе о нашем племени.
+Unlike the ancient times when our tribe's warriors fought and shed their blood the world has become more peaceful nowadays but our tribe's territory has shrunk drastically.	В отличие от древних времён, когда воины нашего племени сражались и проливали кровь, мир нынче стал мирнее, но территория нашего племени резко сократилась.
+Nevertheless we will continue keeping the warrior tradition of our tribe alive and we will preserve the pride we have earned through the sacrifice of those past warriors.	Несмотря на это, мы и дальше будем беречь воинскую традицию нашего племени и гордость, заслуженную жертвой прежних воинов.
+I hope that your perseverance and pride remain with you in your travels.	Надеюсь, твоё упорство и гордость останутся с тобой в странствиях.
+Keeping our culture and tradition is very important.	Беречь нашу культуру и традиции очень важно.
+Although it is a little boring...	Хотя это немного скучно...
+It seems to me that you have something	Кажется, тебе есть что
+to say, don't you?	сказать, правда же?
+I didn't know that there was	Я и не знал, что прилагалось
+such an effort being put forth	столько усилий
+and that you took a key role in the effort...	и что ты сыграл в них ключевую роль...
+You are the hero of the^8B4513Jaty Tribe^000000.	Ты герой ^8B4513Jaty Tribe^000000.
+Wow~ the savory scent of	Ого~ пикантный аромат
+delicious homemade ^006400Satay^000000!!	вкусного домашнего ^006400Satay^000000!!
+Thank you for the meal.	Спасибо за угощение.
+Please give my regards	Пожалуйста, передай мой привет
+to our Tribe Leader.	вождю нашего племени.
+We used to have a stronger bond	Когда-то между нами
+in older times.	была более крепкая связь.
+But with new culture and foreigners flowing in	Но с приходом новой культуры и чужаков
+^8B4513Dewata Island^000000 has became a tourist attraction and we have lost touch with them.	^8B4513Dewata Island^000000 стал туристическим местом, и мы потеряли с ними связь.
+The tourist attraction has expanded continuously but the reason it hasn't influenced us here is due to this small temple which I am managing.	Туристическая зона постоянно разрасталась, а нас она не затронула благодаря этому маленькому храму, которым я заведую.
+I couldn't let our tradition fade away like that easily.	Я не мог позволить нашим традициям так легко угаснуть.
+I hope keeping our tradition and culture alive lets people know how important these things are to us.	Надеюсь, сохранение наших традиций и культуры покажет людям, насколько они для нас важны.
+From now on, I hope people from ^8B4513Dewata Island^000000 and ^8B4513Jaty Tribe^000000 can get along and interact more often.	Надеюсь, отныне люди с ^8B4513Dewata Island^000000 и ^8B4513Jaty Tribe^000000 будут жить в ладу и чаще общаться.
+I cannot allow anyone to go in there.	Я не могу никого туда пускать.
+so I can't allow you in	так что не могу пустить и тебя,
+unless you qualify for entry.	если у тебя нет права на вход.
+You are the traveler who was acknowledged by tribe leader as a friend of the tribe and received a ^006400Shining Cendrawasih Feather^000000.	Ты тот путешественник, которого вождь признал другом племени и который получил ^006400Shining Cendrawasih Feather^000000.
+Well, I will let you pass but ^8B4513Krakatau Volcano^000000 is dangerous so please take care.	Что ж, я тебя пропущу, но ^8B4513Krakatau Volcano^000000 опасен, так что береги себя.
+You have chosen wisely.	Ты сделал мудрый выбор.
+an extremely dangerous area.	чрезвычайно опасная местность.
+Oh! I didn't know about that!	О! Я об этом не знал!
+This is some of the best news	Это одна из лучших новостей,
+I have heard recently.	что я слышал в последнее время.
+Um, what is this wonderful smell?	Э-э, что это за чудесный запах?
+Of course, it's our ^006400Satay^000000!	Конечно, это наш ^006400Satay^000000!
+I was slightly hungry	Я немного проголодался,
+so this should fill me up.	так что это меня насытит.
+Since you came all the way here	Раз ты пришёл аж сюда,
+I will share you an interesting story.	расскажу тебе интересную историю.
+It has become a lost tradition in recent years but until 10 or more years ago in order to become a ^8B4513Jaty Tribe^000000 warrior you had to climb Krakatau Volcano to prove your endurance.	В последние годы это стало забытой традицией, но ещё 10 с лишним лет назад, чтобы стать воином ^8B4513Jaty Tribe^000000, нужно было подняться на Krakatau Volcano, доказав свою выносливость.
+The eyes of those warriors were anxious yet determined before going up ^8B4513Krakatau Volcano^000000.	Глаза тех воинов перед подъёмом на ^8B4513Krakatau Volcano^000000 были тревожные, но решительные.
+I still cannot forget that look in their eyes I feel a little bit the same emotion from you Adventurer.	Я до сих пор не могу забыть того взгляда, и от тебя, искатель приключений, я чувствую немного похожие эмоции.
+I want you to live long and prosper.	Желаю тебе долгой и счастливой жизни.
+Be healthy and safe, traveler so you can live to tell the tale of your adventures.	Будь здоров и осторожен, путешественник, чтобы дожить и рассказать о своих приключениях.
+Want to go back	Хочешь вернуться
+to Dewata?	в Dewata?
+a dangerous place.	опасное место.
+You should go back now.	Тебе лучше вернуться сейчас.
+The weather today is so beautiful.	Сегодня такая чудесная погода.
+By the way, do you have	Кстати, ты хочешь
+something to tell me...?	мне что-то сказать...?
+I never knew such a thing had happened.	Я и не знал, что такое случилось.
+If you had told me in advance, I could have helped at least a little bit.	Если бы ты сказал заранее, я мог бы хоть немного помочь.
+Still things have gone well with your help.	Но всё равно благодаря тебе всё сложилось хорошо.
+Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	А, это ^006400Satay^00000, который я пробовал, когда племя меня как-то пригласило.
+Good~~ This is the same taste I remember.	Хорошо~~ Тот самый вкус, который я помню.
+To give my thanks I will pass along a story that may interest you	В знак благодарности перескажу историю, которая может тебя заинтересовать
+Legend tells of a strange bird called ^FF0000Garuda^000000.	Легенда рассказывает о странной птице по имени ^FF0000Garuda^000000.
+It has the torso, arms and legs of a human but has the head and beak of an eagle.	У него туловище, руки и ноги человека, но голова и клюв орла.
+The Story of this bird describes it helping the gods exterminate wicked demons and snakes.	История об этой птице рассказывает, как он помогал богам истреблять злых демонов и змей.
+The tale has been passed down from generation to generation.	Эта легенда передаётся из поколения в поколение.
+Quite interesting, isn't it?	Довольно интересно, правда?
+I am sure in the village of the ^8B4513Jaty Tribe^000000 there are many legendary stories.	Уверен, в деревне ^8B4513Jaty Tribe^000000 много легенд.
+When I get to meet the Chief, I will hear many such stories for sure.	Когда встречусь с вождём, непременно услышу много таких историй.
+I am not certain of when we will cross paths again but I hope we will meet again someday.	Не знаю, когда наши пути снова пересекутся, но надеюсь, когда-нибудь мы ещё встретимся.
+I wish you a pleasant journey, young traveler.	Желаю тебе приятного путешествия, юный путешественник.
+Why are you carrying so much? Doesn't that hurt your back?	Почему ты несёшь столько? Разве спина не болит?
+Is it a trend for youngsters to carry heavy things?	Это у молодёжи мода — носить тяжёлое?
+Will you help me again tomorrow?	Поможешь мне снова завтра?
+Poby still has a back pain.	У Poby до сих пор болит спина.
+Backaches don't just go away after one day.	Боль в спине не проходит за один день.
+Dewata is always crowded but today is quiet.	В Dewata всегда людно, а сегодня тихо.
+Oh god! We don't have a message from the Jaty tribe yet.	О боже! От племени Jaty до сих пор нет вестей.
+They have never broken a promise for 10 years, I do not know the reason. What's happening?	Они 10 лет ни разу не нарушили обещания, не знаю почему. Что происходит?
+I might spoil all the liquid if it is going on like this.	Если так пойдёт и дальше, я могу испортить весь напиток.
+What should I do? I still don't have any news from the Jaty tribe.	Что делать? От племени Jaty до сих пор нет новостей.
+Oh no~ All the liquid is going to spoil...	Ой нет~ Весь напиток испортится...
+As you can see from the jars around me, I am making ^0000FFtraditional wine^000000 for a living.	Как видишь по кувшинам вокруг, я зарабатываю на жизнь изготовлением ^0000FFтрадиционного вина^000000.
+Everyone knows about this, so ^0000FFDewata island^000000 attracts many tourists.	Об этом все знают, так что ^0000FFDewata island^000000 привлекает много туристов.
+Especially this traditional wine, which has been made for four generations! But ^FF0000Ark^000000 is short of supply.	Особенно это традиционное вино, которое делают уже четыре поколения! Но ^FF0000Ark^000000 не хватает.
+Ark needs ^0000FFPalm Oils^000000, made from Oil Palm Fruit.	Для Ark нужна ^0000FFPalm Oil^000000 из Oil Palm Fruit.
+Unfortunately, we haven't been getting ^0000FFPalm Oil^000000 from the Jaty tribe village lately.	К сожалению, в последнее время мы не получаем ^0000FFPalm Oil^000000 из деревни племени Jaty.
+The ingredients might be useless if it is delivered too late.	Если доставку задержат, ингредиенты могут стать непригодными.
+Sounds like a big problem.	Похоже на большую проблему.
+It is more of a problem than you think. Sales are credit, but if we do not make due today, we'll lose the credit, the ingredients, and the tourists who do not get the Ark. So it's quite damaging.	Это большая проблема, чем ты думаешь. Продажа в кредит, но если сегодня не успеем, потеряем и доверие, и ингредиенты, и туристов, которые не получат Ark. Так что ущерб немалый.
+Ah, right! Are you busy now?	А, точно! Ты сейчас занят?
+Sorry, I am busy.	Извини, я занят.
+No, I am not busy.	Нет, я не занят.
+Hmm, I have no choice.	Хм, ничего не поделаешь.
+You don't care that others are in trouble. What has this world come to?	Тебе всё равно, что другие в беде. До чего дошёл этот мир?
+So since you are wandering here...	Так что раз ты здесь бродишь...
+Do you mind if I ask you a favor~? Actually I have to visit the Jaty Tribe, but this unmatured ^FF0000Ark^000000 won't let me leave.	Не возражаешь, если попрошу об услуге~? На самом деле мне нужно наведаться к племени Jaty, но этот недозревший ^FF0000Ark^000000 не даёт мне уйти.
+Will you go to Jaty village and ask ^0000FFLero^000000 what happened?	Сходишь в деревню Jaty и спросишь ^0000FFLero^000000, что случилось?
+This guy has never broken a promise for 10 years, so he must have a really good reason not to come.	Он 10 лет ни разу не нарушил обещания, так что у него должна быть веская причина не прийти.
+Find the best oil master.	Найди лучшего мастера масла.
+His name again is ^0000FFLero^000000.	Его зовут, ещё раз, ^0000FFLero^000000.
+You didn't find out what happened?	Ты не выяснил, что случилось?
+Find the best oil master. His name is ^0000FFLero^000000.	Найди лучшего мастера масла. Его зовут ^0000FFLero^000000.
+Palm tree... became.	Пальма... стала.
+- You explain the situation to Mr. Memo -	- Ты объясняешь ситуацию господину Memo -
+Lero said sorry?	Lero извинился?
+Hmm, it's okay.	Хм, ничего.
+That must be ^0000FFPoby^000000. If he has been hurt, that's why there wasn't any message. Lero actually cares about him a lot...	Это, наверное, ^0000FFPoby^000000. Если он поранился, то понятно, почему не было вестей. Lero на самом деле очень о нём заботится...
+Oh, didn't I tell you to bring 30 bottles of oil? Did you forget?	О, разве я не говорил принести 30 бутылок масла? Ты забыл?
+Go back to Lero and get more, he will give you more if it was your mistake.	Возвращайся к Lero и возьми ещё, он даст тебе больше, если ошибка твоя.
+You brought the oil. Good job, and thank you.	Ты принёс масло. Молодец, спасибо.
+Excuse me, but I have an urgent matter to attend to. Can you wait for a while and talk to me when I'm done?	Извини, но у меня срочное дело. Можешь немного подождать и поговорить со мной, когда я закончу?
+- Memo is making an ark. -	- Memo готовит ark. -
+- There is error in the quest. -	- В задании ошибка. -
+Did I make you wait too long?	Я заставил тебя слишком долго ждать?
+My family has been making Arks for four generations.	Моя семья делает Ark уже четыре поколения.
+Grandfather had a hard living since he didn't get many good sales.	Деду жилось тяжело, потому что продажи были плохие.
+Dewata island people do not drink much in the hot weather.	Жители Dewata island в жару пьют немного.
+When I was young, Dewata developed as a tourist attraction and that's when the ^FF00FFtour package^000000 Ark started selling well.	Когда я был маленьким, Dewata стала туристическим местом, и тогда Ark из ^FF00FFтурпакета^000000 начал хорошо продаваться.
+Good liquid needs fresh oil. I was able to make liquid for ten years and deliver it all on time.	Для хорошего напитка нужно свежее масло. Десять лет я мог делать напиток и вовремя всё доставлять.
+Because today's oil has not arrived on time, I think I might have a hard time.	Из-за того, что сегодня масло не прибыло вовремя, думаю, мне будет тяжело.
+You helped me to make the liquid correctly.	Ты помог мне правильно сделать напиток.
+This proverb ^0000FF'Mengatakan mudah, mengerjakan susah.'^000000 means it is easy to say something but hard to do anything.	Эта пословица ^0000FF'Mengatakan mudah, mengerjakan susah.'^000000 означает, что сказать что-то легко, а сделать трудно.
+In other words, it's easy to say that we'll help others but it's hard to actually do the action.	Иначе говоря, легко сказать, что поможем другим, но трудно это действительно сделать.
+You really did a great job. I like you because you are different from today's youngins.	Ты правда отлично справился. Ты мне нравишься, потому что не такой, как нынешняя молодёжь.
+Will you help me with my work from time to time?	Будешь помогать мне с работой время от времени?
+I will pay you for what you do for me.	Я буду платить тебе за то, что ты для меня делаешь.
+Just came by to say hello.	Просто зашёл поздороваться.
+I guess you are busy.	Наверное, ты занят.
+If possible, will you get the oil from Lero? I will appreciate it...	Если можно, принесёшь масло от Lero? Буду благодарен...
+Thank you. I know that you're busy and helping me can be a chore.	Спасибо. Знаю, что ты занят и помогать мне может быть морокой.
+You haven't brought enough oil.	Ты принёс слишком мало масла.
+Poby owes me a few things, he'll give you some.	Poby мне кое-что должен, он тебе даст немного.
+Oh you brought the oil, good job.	О, ты принёс масло, молодец.
+You must've had a hard time bringing the oil so here take this drink.	Тебе, наверное, было тяжело нести масло, так что вот, возьми напиток.
+Ark is famous for tourists, a guy bought many bottles by himself.	Ark славится среди туристов, один парень сам купил много бутылок.
+Worrying that he'll drink alone? Too much drink always becomes poisonous.	Волнуешься, что он будет пить один? Слишком много выпивки всегда становится ядом.
+The sun always rises in the East. The well known laziness wakes up early in the morning.	Солнце всегда встаёт на востоке. Известный лентяй просыпается рано утром.
+Does he come to reality? He is good but lazy.	Он возвращается к реальности? Он хороший, но ленивый.
+The first blow is half the battle.	Хорошее начало — половина дела.
+I think that you're destined to do great things.	Думаю, тебе суждено сделать великие дела.
+There's a man saying blow hot and cold, it seems that a word is easy but it is not.	Есть поговорка о том, кто дует то горячо, то холодно: слово лёгкое, а дело — нет.
+I believe that you will hold true to your promise.	Верю, что ты сдержишь обещание.
+I want you to help me this time.	Я хочу, чтобы ты помог мне в этот раз.
+Poby still has back pains and it will take some days for him to recover.	У Poby до сих пор болит спина, и он будет выздоравливать несколько дней.
+Dewata island is always crowded but today is quiet.	На Dewata island всегда людно, а сегодня тихо.
+You're carrying too many things...	Ты несёшь слишком много вещей...
+Oh no! I have so many orders and I'm running out of ingredients.	Ой нет! У меня столько заказов, а ингредиенты заканчиваются.
+Not yet? What's going on, Poby? Where did he go?	Ещё нет? Что происходит, Poby? Куда он подевался?
+Excuse me, but are you Lero?	Извините, ты Lero?
+When Poby gets back here, I'm gonna give him a beating he'll never forget!	Когда Poby вернётся, я устрою ему такую взбучку, что он не забудет!
+- Lero seems pretty mad at someone and ignores you -	- Lero, похоже, очень на кого-то зол и не обращает на тебя внимания -
+Oops. Who are you?	Ой. Ты кто?
+Memo sent me here.	Меня прислал Memo.
+Ah, right! I forgot about Memo because the workers who gather nuts have not come yet. Sorry.	А, точно! Я забыл про Memo, потому что рабочие, которые собирают орехи, ещё не пришли. Извини.
+To make fresh palm oils, I need fresh Palm Oil Fruit. Then I'll be able to get more fresh oil from its fresh fruit.	Чтобы сделать свежее пальмовое масло, мне нужны свежие Palm Oil Fruit. Тогда из свежих плодов я смогу получить больше свежего масла.
+Between you and me, Mr. Memo is so fussy that he will not use any unfresh oil.	Между нами, господин Memo такой придирчивый, что несвежее масло не использует.
+To make fresh oil, he always sends the workers to palm tree forest, but... the guys sent at dawn have not come back yet.	Чтобы сделать свежее масло, он всегда посылает рабочих в пальмовый лес, но... те, кого послали на рассвете, до сих пор не вернулись.
+First, I thought that he was lazy and it made me very uneasy.	Сначала я подумал, что он ленится, и мне стало очень неспокойно.
+Can you find the workers in the palm forest?	Можешь найти рабочих в пальмовом лесу?
+Yes, I will find them.	Да, найду.
+Find Poby.	Найди Poby.
+Poby might in ^0000FFPalm Forest^000000. The crop is best at the southern part of the forest.	Poby, наверное, в ^0000FFPalm Forest^000000. Лучший урожай — в южной части леса.
+Did you find Poby?	Ты нашёл Poby?
+Oh, you haven't visited the east of ^0000FFPalm Forest^000000 yet. I'm pretty worried.	О, ты ещё не был на востоке ^0000FFPalm Forest^000000. Я довольно волнуюсь.
+You're back... and... Poby...	Ты вернулся... и... Poby...
+How is Poby?	Как Poby?
+Poby.....	Poby.....
+Ah! I didn't know that. I always tell Poby ^0000FF'Kemarau setahun rusak sehari.'^000000	А! Я этого не знал. Я всегда говорю Poby ^0000FF'Kemarau setahun rusak sehari.'^000000
+He climbed the tree without any safety equipment, so he might've fallen down and gotten injured.	Он лез на дерево без страховки, так что мог упасть и пораниться.
+Hmm... Sorry I couldn't get the Palm Oil right now.	Хм... Извини, сейчас я не могу достать Palm Oil.
+Will you deliver the message to Mr. Memo that it is impossible to get the oil due do to a lack of ingredients?	Передашь господину Memo, что масла не будет из-за нехватки ингредиентов?
+No artisans can create anything without ingredients.	Без ингредиентов ни один мастер ничего не создаст.
+Why don't I get the ingredients?	А если я достану ингредиенты?
+Ah, that can be a good way, but it will be hard to gather nuts as a starter.	А, это может быть хороший способ, но новичку будет трудно собирать орехи.
+Hmm!!!	Хм!!!
+I have a good idea.	У меня хорошая идея.
+Did you gather the nuts already?	Ты уже собрал орехи?
+This isn't the number I ordered from Poby.	Это не то количество, которое я заказывал у Poby.
+It's going to be difficult if it is delayed more, so hurry up and bring me 60.	Если ещё затянуть, будет трудно, так что поторопись и принеси мне 60.
+60 pieces of nuts, exactly. I will press the oil right now.	Ровно 60 орехов. Я сразу же выжму масло.
+You've come at the right time. I just finished making the palm tree oil.	Ты пришёл как раз вовремя. Я только что закончил делать пальмовое масло.
+I clearly remembered giving you 30 bottles of palm tree oil, did you lose it all?	Я точно помню, что дал тебе 30 бутылок пальмового масла, ты всё потерял?
+Sorry, it's my fault...	Извини, это моя вина...
+This is the palm tree oil which was in short supply. Be careful please. It was really hard to get this...	Это пальмовое масло, которого так не хватало. Пожалуйста, осторожно. Его было очень трудно достать...
+What did Mr. Memo say?	Что сказал господин Memo?
+Ah... I understand...	А... понятно...
+What happened? I didn't get a memo from Mr. Memo that he was going to send someone here.	Что случилось? Я не получал записки от господина Memo, что он кого-то сюда пришлёт.
+Hey, I've been waiting for you. I didn't know that Poby's injury would make my life so difficult.	Эй, я тебя ждал. Не думал, что из-за травмы Poby моя жизнь станет такой тяжёлой.
+Once you bring the oil palm nuts, Mr. Memo will exchange them with oil.	Как только принесёшь орехи масличной пальмы, господин Memo обменяет их на масло.
+You're carrying too much right now to continue.	Сейчас ты несёшь слишком много, чтобы продолжить.
+What's going on with Poby...? Why hasn't he come back...?	Что с Poby...? Почему он не вернулся...?
+- Seems that he is waiting for someone-	- Похоже, он кого-то ждёт-
+Why are you carrying so much?	Почему ты несёшь столько?
+You're going to regret it if you are carrying so much.	Пожалеешь, если будешь носить столько.
+Are you Poby?	Ты Poby?
+I do not know you, but	Я тебя не знаю, но
+are you a fan of mine?	ты мой поклонник?
+I'm Poby, the best fruit hunter in the Jaty tribe.	Я Poby, лучший сборщик плодов в племени Jaty.
+You here for my autograph?	Ты за автографом?
+Lero made me come here.	Меня прислал Lero.
+Ah! Mr. Lero made you come here. I can't move because I hurt my back while climbing a tree.	А! Тебя прислал господин Lero. Я не могу двигаться, потому что повредил спину, залезая на дерево.
+And I've still never had a girlfriend...	А ещё у меня до сих пор никогда не было девушки...
+You got all the fruits. Bring them to Mr. Lero.	Ты собрал все плоды. Отнеси их господину Lero.
+It's easiest for beginners like you to shake or kick the tree.	Новичкам, как ты, легче всего трясти дерево или пинать его.
+Gather ^FF000060 ^0000FFPalm Oil Fruit^000000 and bring them to Mr. Lero.	Собери ^FF000060 ^0000FFPalm Oil Fruit^000000 и отнеси их господину Lero.
+Oh!! You're-- Let me guess...	О!! Ты-- Дай-ка угадаю...
+...you're back! You plan to catch ^0000FFPalm Oil Fruit^000000 instead of me, right?	...ты вернулся! Ты собираешься ловить ^0000FFPalm Oil Fruit^000000 вместо меня, да?
+It is hard for beginners to catch the fruit like me. No it's impossible.	Новичкам трудно ловить плоды, как я. Нет, это невозможно.
+Masters usually climb the tree to catch the fruit, but you're a beginner...	Мастера обычно лезут на дерево, чтобы ловить плоды, но ты новичок...
+It's easiest for beginners to shake or kick the tree. It might be dangerous, so remember to wear a ^0000FFSafety Helmet^000000.	Новичкам легче всего трясти дерево или пинать его. Это может быть опасно, так что не забудь надеть ^0000FFSafety Helmet^000000.
+Ok! Gather ^FF000060^0000FF ^0000FFPalm Oil Fruit^000000 and bring that amount to Mr. Lero.	Ладно! Собери ^FF000060^0000FF ^0000FFPalm Oil Fruit^000000 и отнеси столько господину Lero.
+Good work! Be careful while delivering them~	Хорошая работа! Осторожно, когда понесёшь~
+- You explain the situation. -	- Ты объясняешь ситуацию. -
+Right... I owed Memo's grandfather. Wait, I hid some oil around here.	Точно... Я был должен деду Memo. Подожди, я тут спрятал немного масла.
+I have some, but you seem to have too much stuff with you.	У меня есть немного, но, похоже, у тебя слишком много вещей.
+- rummaging... rummaging... -	- роется... роется... -
+Ah! Here is another one. Take care not to lose it again. And keep it a secret from Mr. Lero.	А! Вот ещё одна. Осторожно, не потеряй снова. И держи это в тайне от господина Lero.
+Why'd you come here?	Зачем ты сюда пришёл?
+I want to know how to get fruit.	Хочу знать, как добывать плоды.
+I'm taking a walk because I think it will make my back ache less.	Я гуляю, потому что думаю, что от этого спина будет меньше болеть.
+It's easiest for beginners to shake or kick the tree.	Новичкам легче всего трясти дерево или пинать его.
+Ah~ my freakin' back is killing me.	Ох~ проклятая спина меня убивает.
+You are carrying too much.	Ты несёшь слишком много.
+There's a palm tree	Вот пальма,
+facing the cool wind.	стоящая под прохладным ветром.
+The palm tree denies	Пальма не даётся
+your greedy hands.	твоим жадным рукам.
+There's a palm tree with fruits and flowers hanging from its branches.	Вот пальма с плодами и цветами на ветвях.
+Be sure to wear a Safety Helmet while trying to pick the fruit.	Когда будешь срывать плоды, обязательно надень Safety Helmet.
+There's a palm tree.	Вот пальма.
+You can kick or shake it.	Её можно пнуть или потрясти.
+Shake the tree	Потрясти дерево
+Kick the tree	Пнуть дерево
+You shake the palm tree.	Ты трясёшь пальму.
+You kick the palm tree swiftly with all you might.	Ты изо всех сил быстро пинаешь пальму.
+a ^FF0000stone^000000 falls out.	падает ^FF0000камень^000000.
+a ^FF0000Great Leaf^000000 falls out.	падает ^FF0000Great Leaf^000000.
+a ^FF0000Worm Peeling^000000 falls out.	падает ^FF0000Worm Peeling^000000.
+something falls on your head, but since you're wearing a Safety Helmet you're safe and sound.	что-то падает тебе на голову, но ты в Safety Helmet, так что цел и невредим.
+something smashes down on your head, right where that soft spot is, $#*@! that's a one in a million shot.	что-то бахает тебе прямо по темечку, в то самое мягкое место, $#*@! такое бывает раз на миллион.
+tons of ^0000FFOil Palm Fruit^000000 crashes down from the tree.	с дерева сыплется куча ^0000FFOil Palm Fruit^000000.
+but nothing happens.	но ничего не происходит.
+- Hold it right there!! -	- Стой!! -
+- You're carrying too many items and don't have enough inventory space to receive any rewards. -	- Ты несёшь слишком много предметов, и в инвентаре нет места для наград. -
+- Please make more inventory space available and come back to take this challenge. -	- Пожалуйста, освободи место в инвентаре и возвращайся к испытанию. -
+Where in the hell am I? Everybody here is avoiding me.	Где я, чёрт возьми? Все здесь меня избегают.
+No, I'm not.	Нет, не избегаю.
+I'd like to ask	Я хотел бы
+you a question.	задать тебе вопрос.
+Where is this place?	Что это за место?
+- He seems to be asking for the Island name. -	- Похоже, он спрашивает название острова. -
+This is Dewata Island? You're sure this is Dewata Island?	Это Dewata Island? Ты уверен, что это Dewata Island?
+Hahahahahahahahaha...!!!	Ха-ха-ха-ха-ха-ха-ха-ха-ха...!!!
+- The old man started to laugh like a crazy person after hearing the name of the Island. You decide to ask a little bit later. -	- Услышав название острова, старик засмеялся как безумный. Ты решаешь спросить чуть позже. -
+- The old man gave a deep sigh of resignation and continued speaking. -	- Старик тяжело и покорно вздохнул и продолжил. -
+Damn... My plan is ruined. I invested all my fortunes to get there, but I failed. I can't do anything now, my boat has been wrecked.	Чёрт... Мой план сорван. Я вложил всё состояние, чтобы добраться туда, но потерпел неудачу. Теперь я ничего не могу поделать, моя лодка разбита.
+- The old man starts to cry. -	- Старик начинает плакать. -
+- Feeling awkward, you quickly leave. -	- Чувствуя себя неловко, ты быстро уходишь. -
+Well... Sir...	Что ж... Господин...
+Cough... cough...	Кхе... кхе...
+Oh... Sorry~ Sorry. I was so happy that I finally arrived at Dewata Island.	О... Извини~ Извини. Я так обрадовался, что наконец добрался до Dewata Island.
+This is not a short story. Oh! I have to introduce myself first. I am Mastersmith Gatti, also an Adventurer.	История не короткая. О! Сначала нужно представиться. Я Mastersmith Gatti, а ещё искатель приключений.
