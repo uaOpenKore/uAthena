@@ -113157,3 +113157,303 @@ But the race is available only once a day.	Но гонка доступна лишь раз в день.
 Give me one more chance!	Дай мне ещё один шанс!
 Okay.I will try tomorrow.	Ладно. Попробую завтра.
 Um... Um... Well...	Э-э... Э-э... Ну...
+If you bring a Malangdo Can,	Если принесёшь Malangdo Can,
+Okay. Do you want to exchange 1 Malangdo Can for a Adventure Card?	Ладно. Хочешь обменять 1 Malangdo Can на Adventure Card?
+Exchange for Adventure Card A.	Обменять на Adventure Card A.
+You have reported the result for today already.	Ты уже докладывал сегодняшний результат.
+You are too hasty.	Ты слишком торопишься.
+You didn't even finish the race.	Ты даже не закончил гонку.
+It's still going.	Она ещё идёт.
+The result is little weird, but...	Результат немного странный, но...
+This is neither a complete race nor incomplete race.	Это ни завершённая, ни незавершённая гонка.
+Is this because of the machine?	Это из-за машины?
+Let's make void for this race.	Аннулируем эту гонку.
+You have failed?	Ты не справился?
+I will delete the report of the failed result.	Я удалю отчёт о неудачном результате.
+Duruduru race is only once for a day.	Гонка Duruduru только раз в день.
+If we do it more often, the machine will break.	Если проводить чаще, машина сломается.
+I know that you will try the Duruduru race.	Я знаю, что ты попробуешь гонку Duruduru.
+I deleted your last report.	Я удалил твой последний отчёт.
+You need a Adventure Card to challenge again.	Чтобы попробовать снова, нужна Adventure Card.
+Do you want to exchange 1 Malangdo Can for a Adventure Card?	Хочешь обменять 1 Malangdo Can на Adventure Card?
+Just stop it.	Брось.
+There is nothing for free.	Ничего не бывает даром.
+You need a Malangdo Can.	Тебе нужна Malangdo Can.
+You are the weird one.	Странный тут ты.
+The kids said this was the ride called Duruduru compass of the Meow Bravery Team.	Дети сказали, что это аттракцион Duruduru compass от Кошачьей команды смельчаков.
+An iron pot contains a map of Malangdo with a card inserter.	В железном котле — карта Malangdo с гнездом для карты.
+After inserting your card, a red button and the map inside the pot light up.	Когда вставляешь карту, красная кнопка и карта в котле загораются.
+It seems to start after pressing the button.	Кажется, после нажатия кнопки всё начнётся.
+Start it right now.	Начать прямо сейчас.
+Start it later.	Начать позже.
+The card has come out with lights on the map after pressing the button.	После нажатия кнопки карта вышла, а на карте загорелись огоньки.
+Challenge it a little later.	Попробовать немного позже.
+The destination displays with pressing the button after inserting the card.	После того как вставишь карту и нажмёшь кнопку, появляется пункт назначения.
+It's above the deck in the middle of the island!	Это на палубе посреди острова!
+Beginning Compass among the Duruduru compass.	Beginning Compass среди Duruduru compass.
+The Duruduru race starts from this compass.	Гонка Duruduru начинается с этого компаса.
+After inserting the card and pressing the red button, the path to the destination lit up.	Когда вставили карту и нажали красную кнопку, загорелся путь к пункту назначения.
+This is the Duruduru compass from the Meow Bravery Team.	Это Duruduru compass от Кошачьей команды смельчаков.
+^00FF00This is a card that didn't start the game yet. Please go back to the Beginning Compass.^000000	^00FF00Эта карта ещё не начала игру. Пожалуйста, вернись к Beginning Compass.^000000
+Welcome to the exciting number world!	Добро пожаловать в захватывающий мир чисел!
+Enter the exact answer after reading the question!	Прочитай вопрос и введи точный ответ!
+The card slides out with a sound after entering the number.	Когда число введено, карта со щелчком выдвигается.
+You've got wrong answer!	Неправильный ответ!
+You can not pass here without exact answer!	Без точного ответа здесь не пройти!
+Enter exact answer after read question!	Прочитай вопрос и введи точный ответ!
+The compass needle turns around in the middle of map.	Стрелка компаса крутится посреди карты.
+^FF0000You are going the wrong way! The paths in the card and compass don't line up!^000000	^FF0000Ты идёшь не туда! Пути на карте и компасе не совпадают!^000000
+There is a fancy bell which doesn't fit in with the ship.	Здесь изысканный колокольчик, который не вяжется с кораблём.
+This bell is used in a game by the Meow Bravery Team.	Этот колокольчик использует в игре Кошачья команда смельчаков.
+There is a one more little bell beside the huge notice bell in the deck.	Рядом с огромным колоколом оповещения на палубе есть ещё один маленький колокольчик.
+This is the Meowbell from the Meow Bravery Team.	Это Мяуколокольчик от Кошачьей команды смельчаков.
+This is last bell to ring if you have the card for the game.	Это последний колокольчик, в который нужно позвонить, если у тебя есть карта для игры.
+Nothing to say for now.	Пока что нечего сказать.
+This is the Meowbell.	Это Мяуколокольчик.
+You insert your card into the middle slot.	Ты вставляешь карту в среднее гнездо.
+Knock Meowbell!!	Стукни в Мяуколокольчик!!
+Oh, I'm suprised.	О, я удивлён.
+You rang the Meowbell in a short time.	Ты быстро позвонил в Мяуколокольчик.
+I think you have the talent to be an adventurer.	Думаю, у тебя талант искателя приключений.
+People say...	Говорят...
+The purpose of this Duruduru game	Цель этой игры Duruduru —
+is to find and go to a destination quickly and accurately.	быстро и точно найти пункт назначения и добраться до него.
+Go to Charo with that Adventure Card.	Иди к Charo с этой Adventure Card.
+I will give you a confirmation stamp for success.	Я поставлю тебе печать успеха.
+Oh, you've really gotten used to it.	О, ты правда приноровился.
+You succeeded again.	Тебе снова удалось.
+I've put my paw stamp here.	Я поставил здесь отпечаток лапы.
+Run to Rato now.	Теперь беги к Rato.
+-- Beep --	-- Бип --
+The card has out with a warning sound.	Карта вышла с предупреждающим сигналом.
+You didn't ring the Meowbell within time.	Ты не успел позвонить в Мяуколокольчик.
+Well, it's out of my hands now.	Ну, теперь от меня ничего не зависит.
+I will give you the fail stamp!!	Ставлю тебе печать неудачи!!
+Hey, human adventurer, what are you here for?	Эй, человек-искатель приключений, зачем ты здесь?
+Yeah~ this is a beautiful view.	Да~ красивый вид.
+Are you one of the people who came here to ring the Meowbell?	Ты один из тех, кто пришёл сюда звонить в Мяуколокольчик?
+I am not a member of the Meow Team, but I can give you the confirmation stamp.	Я не член Кошачьей команды, но могу поставить тебе печать подтверждения.
+Um, my work?	Э-э, моя работа?
+Oh, that is only for when I am not on a voyage.	О, это лишь когда я не в плавании.
+I am free these days.	Нынче я свободен.
+Um? What is the matter?	Э? Что случилось?
+Hey, here is a suspicious guy.	Эй, здесь подозрительный тип.
+I can surely tell he is drunk by the smell of liquid.	По запаху жидкости я наверняка скажу, что он пьян.
+I am so sad that I can not.	Мне так грустно, что не могу.
+Oh, I am so sorry to hear that you have such genius analytical skills!	О, мне так жаль слышать, что у тебя такие гениальные аналитические способности!
+He is not drunk...	Он не пьян...
+Drunks always smell of liquid.	Пьяницы всегда пахнут жидкостью.
+But he is not, therefore he is not drunk, friend.	А он не пахнет, значит, он не пьян, друг.
+Then what is your identity?	Тогда кто ты такой?
+Well... You are everything except drunk!!!	Ну... Ты кто угодно, только не пьяный!!!
+The voice of the cats sounded shaky.	Голоса котов звучали неуверенно.
+What did I say?	Что я говорил?
+Didn't I tell you that someone will come here soon?	Разве я не говорил, что кто-то скоро сюда придёт?
+I can only admire your deduction.	Я могу лишь восхищаться твоей дедукцией.
+[Detective Homnya]	[Детектив Homnya]
+Haha, Nyangson, this is nothing for me.	Ха-ха, Nyangson, для меня это пустяк.
+Before that, let's listen to the stories from the visitor first.	Но сначала выслушаем, что расскажет гость.
+Charo? Rosy?	Charo? Rosy?
+Are you guys detectives?	Вы детективы?
+No... Who are they?	Нет... Кто они?
+Nyangson, do you know them?	Nyangson, ты их знаешь?
+I... I don't know either?	Я... Я тоже не знаю?
+I don't know Charo and Rosy!	Я не знаю Charo и Rosy!
+We are the detective and friend!	Мы детектив и его друг!
+Yes, I am the detective, Homnya.	Да, я детектив Homnya.
+And this is my friend, Nyangson. He reports my cases.	А это мой друг Nyangson. Он описывает мои дела.
+Anyways, that's not important for now!	Как бы там ни было, сейчас это не важно!
+We should focus on current situation.	Нужно сосредоточиться на нынешней ситуации.
+Yes, that's right, friend.	Да, именно так, друг.
+We think........	Мы думаем........
+Yes! This is a bomb for sure!	Да! Это точно бомба!
+I am so sorry, I have only analytical and detective skills but don't have the skill to dispose of a bomb!	Мне так жаль, у меня лишь аналитические и детективные способности, а обезвреживать бомбы я не умею!
+What do you mean by that?	Что ты имеешь в виду?
+It doesn't make any sense!	Это бессмыслица!
+Yes, we shout when it changed from the peak of hope into the peak of sorrow.	Да, мы кричим, когда вершина надежды сменяется вершиной печали.
+Peak!	Вершина!
+I don't get the meaning of this, but they seem to be in hurry.	Я не понимаю, что это значит, но они, похоже, спешат.
+Continue to humor them.	Подыгрывать им дальше.
+Stop playing around.	Хватит дурачиться.
+Oh, if you give us a hand, I will take it. How do you think about it, friend?	О, если ты нам поможешь, я приму. Как ты на это смотришь, друг?
+I don't really care about it. What I want to do is only to report this case.	Мне, собственно, всё равно. Я хочу лишь описать это дело.
+One of the cases will be open to the public among the most strange and weird cases ever.	Одно из дел станет общеизвестным среди самых странных и чудных дел.
+I knew this visitor had the skill to dispose of a bomb.	Я знал, что этот гость умеет обезвреживать бомбы.
+He is totally prepared to escape from danger.	Он полностью готов убежать от опасности.
+Oh, I heard of it. I heard they use fly wings and butterfly wings as well.	О, я слышал об этом. Слышал, что они пользуются крыльями мухи и бабочки.
+I've never thought I could meet a person who used these thing for real.	Никогда не думал, что встречу того, кто правда ими пользуется.
+Yes, I believe this visitor will solve our mystery.	Да, я верю, что этот гость разгадает нашу загадку.
+Then please stop this damn machine!	Тогда, пожалуйста, останови эту проклятую машину!
+Yes, the damn machine!	Да, проклятую машину!
+It is loud and useless!	Она громкая и бесполезная!
+And it will be blown up.	И она взорвётся.
+Well, stop this machine!!!	Ну, останови эту машину!!!
+Please don't...	Пожалуйста, не надо...
+Please act according to the script.	Пожалуйста, действуй по сценарию.
+Charo. Where is the script?	Charo. Где сценарий?
+No, Homnya. My friend...	Нет, Homnya. Друг мой...
+Two young cats are sweating a lot.	Двое молодых котов сильно вспотели.
+This is the moment that your memory can be coming through!	Вот момент, когда твоя память может пригодиться!
+This is the sort of training where you dispose of and breach all the traps.	Это тренировка, где обезвреживаешь и преодолеваешь все ловушки.
+Yes, this is.	Да, именно так.
+It was a scary moment.	Это был страшный момент.
+This machine is still fine anyways!	Как бы там ни было, эта машина всё ещё в порядке!
+Stop it again.	Останови её снова.
+Yes, you need Adventure Card B to operate this machine.	Да, чтобы запустить эту машину, нужна Adventure Card B.
+Do you want to buy a new one?	Хочешь купить новую?
+It costs one Malangdo Can.	Она стоит одну Malangdo Can.
+Do not buy.	Не покупать.
+I said I can exchange Adventure Card with one Malango Can~	Я же говорил, что могу обменять Adventure Card на одну Malangdo Can~
+See, this is a scary machine.	Видишь, это страшная машина.
+Stop this machine this time.	В этот раз останови эту машину.
+But you came here to buy a Adventure Card.	Но ты же пришёл сюда купить Adventure Card.
+If you buy a Adventure Card there won't be any bloodshed...	Если купишь Adventure Card, кровопролития не будет...
+Please find the pieces of the treasure.	Пожалуйста, найди части сокровища.
+The treasure is hidden inside of the ship Navi according to our information.	По нашим сведениям, сокровище спрятано внутри корабля Navi.
+Come here right after you find treasure!	Как только найдёшь сокровище, сразу приходи сюда!
+You've found all the treasure.	Ты нашёл всё сокровище.
+Yes, exactly.	Да, именно так.
+You might thought this painting was just a normal painting.	Ты, наверное, думал, что это просто обычная картина.
+But...!	Но...!
+If we do this...!	Если сделать вот так...!
+Oh, this is....... the one from that moment...	О, это....... та самая, из того момента...
+This is the one when we left our hometown.	Это та, когда мы покинули родной город.
+It's time to give it back to the brave new team!	Пора вернуть её новой храброй команде!
+Let's give it back!	Вернём её!
+Charo and Rosy who make up as Homnya and Nyangson	Charo и Rosy, переодетые в Homnya и Nyangson,
+checked the pieces of painting and give it back again.	проверили куски картины и отдали их снова.
+They look excited.	Они, похоже, взволнованы.
+Please give it back to the Meow Bravery Team~	Пожалуйста, верни её Кошачьей команде смельчаков~
+For everyone~ Meow~	Для всех~ Мяу~
+These are real treasures!	Это настоящие сокровища!
+Well? It's strange. There should be 6 pieces of treasure.	Ну? Странно. Должно быть 6 частей сокровища.
+It's missing pieces...	Не хватает кусков...
+Is this fake? I will throw it out!	Это подделка? Я выброшу!
+Go get the treasure again!	Иди снова за сокровищем!
+Please give these treasures you've found to the Meow Bravery Team.	Пожалуйста, отдай найденные сокровища Кошачьей команде смельчаков.
+You will know how precious these treasures are when you give these to them~	Ты поймёшь, какие ценные эти сокровища, когда отдашь их~
+Yes, you will realize.	Да, поймёшь.
+It's good to take a break for little bit but now we don't have any spare time.	Хорошо немного передохнуть, но сейчас у нас нет свободного времени.
+Insert your Adventure Card, and take a look at the reaction of the machine carefully. Then do the proper action!	Вставь Adventure Card и внимательно следи за реакцией машины. Тогда действуй как следует!
+That's right~	Именно так~
+Hey Nyangson.	Эй, Nyangson.
+Here comes the hero.	Вот и герой.
+He seems to be here for fixing this naughty machine.	Похоже, он пришёл починить эту непослушную машину.
+I always admire your keen insight.	Я всегда восхищаюсь твоей острой проницательностью.
+He looks like that for sure.	Он точно так выглядит.
+Then he will buy Adventure Card with Malangdo Can?	Тогда он купит Adventure Card за Malangdo Can?
+You are getting better	Ты становишься лучше
+I always keep eyes on your keen insight.	Я всегда слежу за твоей острой проницательностью.
+You are my true friend.	Ты мой настоящий друг.
+How's the condition of Bang?	Как там Bang?
+it's so motivated but it's not the time yet.	Он такой рьяный, но ещё не время.
+Not yet even though naughty machine is noisy.	Ещё нет, хоть непослушная машина и грохочет.
+We also have break time.....	У нас тоже перерыв.....
+Can you hear how noisy this one is?	Слышишь, как она грохочет?
+It sounds like a runaway foal!	Словно жеребёнок, который понёс!
+He needs an Adventure Card to stop it.	Чтобы её остановить, ему нужна Adventure Card.
+Well, do you want to try?	Ну, хочешь попробовать?
+Buy Adventure Card B.	Купить Adventure Card B.
+How many Malangdo Cans for an Adventure Card?	Сколько Malangdo Can за Adventure Card?
+Only one can, dear.	Всего одна банка, дорогой.
+Yes, please try it without blowing it up.	Да, пожалуйста, попробуй, не взорвав её.
+Solve it fast!	Реши быстро!
+Please do it.	Пожалуйста, сделай это.
+I am a friend of Detective Homnya, Nyangson.	Я друг детектива Homnya, Nyangson.
+Please ask Homnya if you have questions.	Если есть вопросы, спрашивай Homnya.
+Yes, he only goes 'yes, my friend' beside me!	Да, он рядом со мной только и говорит «да, друг»!
+Ask me!	Спрашивай меня!
+It's so motivated, but it's not time yet.	Он такой рьяный, но ещё не время.
+Not yet, even though the machine is so noisy.	Ещё нет, хоть машина так грохочет.
+We also have break time...	У нас тоже перерыв...
+You can't try this without Adventure Card B.	Без Adventure Card B попробовать нельзя.
+Please bring it with you.	Пожалуйста, принеси её с собой.
+Stop this machine by inserting the card into it!	Останови эту машину, вставив в неё карту!
+Go ahead!	Вперёд!
+Insert card.	Вставить карту.
+Um? You aren't going to do this?	Э? Ты не будешь этого делать?
+Even though this machine can blow up the whole island?!	Даже несмотря на то, что эта машина может взорвать весь остров?!
+Does he know it's never going to blow up?	Он знает, что она никогда не взорвётся?
+After inserting the card, discs on top of the machine spin faster...	Когда вставили карту, диски на машине закрутились быстрее...
+The lights begin to flicker faster too.	Огоньки тоже начали мигать чаще.
+The banging has stopped!	Грохот стих!
+You have a good memory!	У тебя хорошая память!
+Please take this small gift.	Пожалуйста, прими этот небольшой подарок.
+You can get it after you have been through all the difficulties from the Meow Advanture Team.	Его можно получить, преодолев все испытания Кошачьей команды приключений.
+And we are not sure if this machine will try to blow up agian, so please come again tomorrow.	И мы не уверены, не попробует ли эта машина снова взорваться, так что, пожалуйста, приходи завтра снова.
+Then I am looking forward to tomorrow!	Тогда жду завтра!
+The order of buttons are:	Порядок кнопок такой:
+[Red] [Green] [Blue] [Yellow]	[Красная] [Зелёная] [Синяя] [Жёлтая]
+And below this, more buttons:	А под ними ещё кнопки:
+[Green] [Red] [Yellow] [Blue]	[Зелёная] [Красная] [Жёлтая] [Синяя]
+In that order.	В таком порядке.
+Shines according to this order.	Светится в этом порядке.
+The buttons below are shining now.	Сейчас светятся нижние кнопки.
+Stop the machine by pressing the right button within time.	Останови машину, вовремя нажав правильную кнопку.
+Yellow	Жёлтая
+Green	Зелёная
+The speed of spinning is getting faster after pressing the buttons.	После нажатия кнопок вращение ускоряется.
+Watch out!!!	Осторожно!!!
+It's blowing up!	Взрывается!
+Adventure Card B burned off	Adventure Card B сгорела
+with a huge explosion.	с мощным взрывом.
+The speed of the spinning discs gets slower after pressing the buttons.	После нажатия кнопок вращение дисков замедляется.
+The luminous shines once and stops also.	Свет вспыхивает раз и тоже гаснет.
+Don't reduce your tension!	Не расслабляйся!
+It's not over yet!	Это ещё не конец!
+The machine starts again.	Машина снова запускается.
+And the luminous shines also, as if it keeps asking you for the right answer.	И свет тоже вспыхивает, будто снова требует правильного ответа.
+You found a piece of the painting.	Ты нашёл кусок картины.
+It looks like you can put these pieces of paintings together.	Похоже, эти куски картины можно сложить вместе.
+If I found all the pieces, I should go back to Homnya.	Если я найду все куски, нужно вернуться к Homnya.
+I think this is the treasure Homnya and Nyangson mentioned.	Думаю, это то сокровище, о котором говорили Homnya и Nyangson.
+Let's find more pieces.	Поищем ещё куски.
+What are you doing here?!	Что ты здесь делаешь?!
+Don't touch that box any more!	Больше не трогай этот ящик!
+There will be more bugs if you keep hiding snacks in there!	Если и дальше будешь прятать там лакомства, будет ещё больше жуков!
+A box in the corner of the cabin.	Ящик в углу каюты.
+This is a box which used to contain a piece of the painting.	В этом ящике раньше лежал кусок картины.
+Ah, do not touch it!	А, не трогай!
+Why do you keep messing it up after I clean up the room?!	Почему ты постоянно устраиваешь беспорядок, едва я уберу комнату?!
+The books are organized according to order on the bookshelf.	Книги на полке расставлены по порядку.
+This is a book which used to contain a piece of the painting.	В этой книге раньше был кусок картины.
+Do not disturb me, and go away.	Не мешай мне и уходи.
+It's dirty and smells like fish.	Грязно и воняет рыбой.
+This is dirty bed where a piece of the painting was hidden.	Это грязная кровать, где был спрятан кусок картины.
+There is a seashell decoration on a clean display cupboard.	На чистой витрине — украшение из ракушки.
+This is the seashell where a piece of the painting was hidden.	Это ракушка, где был спрятан кусок картины.
+Is that you who scratched all the pillars in here?!	Это ты поцарапал здесь все столбы?!
+Meow~~~~!!	Мя-а-а-ау~~~~!!
+Get off from that pillar!	Слезай с того столба!
+I can see the trace of a scratch.	Виден след царапины.
+Pillars made from trees are originally good to hang, but scratched by nails.	На деревянных столбах хорошо висеть, но их поцарапали когтями.
+I can see the crack where a piece of the painting was hidden.	Видна щель, где был спрятан кусок картины.
+A cold wind comes from these windows.	Из этих окон дует холодный ветер.
+A piece of the painting was hung in there.	Там висел кусок картины.
+Please clean up your stuff by yourself.	Пожалуйста, убирайте свои вещи сами.
+Especially you guys getting dirty after we came to this island!	Особенно вы, что стали такими неряхами, с тех пор как мы прибыли на остров!
+Please throw the trash into the trash can.	Пожалуйста, выбрасывайте мусор в мусорку.
+And you plucked every crop.	И вы повыдёргивали весь урожай.
+Hmph. Please, let's leave it in its natural state.	Хмф. Пожалуйста, оставим всё в естественном состоянии.
+Will you mess up here too?	Ты и здесь наведёшь беспорядок?
+Meow?!	Мяу?!
+I try to be nice these days, and kids just take liberties with me.	Я в последнее время стараюсь быть добрым, а дети просто садятся мне на голову.
+Will you too?	И ты тоже?
+They just come in and out, even the other person's room...	Они просто ходят туда-сюда, даже в чужую комнату...
+It causes harm for sure.	От этого точно вред.
+Do not run in the hall!	Не бегайте по коридору!
+My fur falls out because of someone who	У меня выпадает шерсть из-за того, кто
+scratches everywhere!	царапает всё вокруг!
+Hello... Mr. Cat...	Привет... господин Кот...
+The cat takes a glance at you and goes back to his whispering as if he didn't even see you.	Кот бросает на тебя взгляд и возвращается к своему шёпоту, будто тебя и не видел.
+It seems you are not being considered worth talking to.	Похоже, тебя не считают достойным разговора.
+Man! 10 losses in a row...	Ох! 10 поражений подряд...
+We are the 'Cat Gamers' Association.	Мы — ассоциация «Коты-игроки».
+But, we still keep on losing and we have no idea why!	Но мы всё проигрываем и не понимаем почему!
+We've got to find out the reason for this losing streak.	Нужно выяснить причину этой полосы поражений.
+You are getting interested in the cat's story. Let's hear more.	Тебя заинтересовала кошачья история. Послушаем дальше.
+The reason, yes!	Причина, да!
+This can be one of them.	Вот может быть одна из них.
+^DD2234Giving up so many points!^000000	^DD2234Пропускаем слишком много очков!^000000
+That's right. No matter how much you score,	Именно так. Сколько бы мы ни забивали,
+we will still lose if we give up so many points.	мы всё равно проиграем, если пропускаем столько очков.
