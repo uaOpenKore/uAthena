@@ -79857,3 +79857,303 @@ The Cobolds killed them!	Їх убили Kobold!
 I was too weak to protect	Я був надто слабким, щоб захистити
 my comrades. Too weak...	своїх товаришів. Надто слабким...
 When I came back to my	Коли я повернувся до
+senses, they were all...	чуття, вони всі...
+happened. There was	сталося. Кров
+blood coming into my eyes...	заливала мені очі...
+I remember slashing, and	Пам'ятаю, як рубав, і
+stabbing, and... And slashing.	колов, і... І рубав.
+Even the comrades you	Навіть товаришів, яких ти
+were supposed to protect.	мав захищати.
+I... I did...?	Я... Я це зробив...?
+I... No! Shut up!	Я... Ні! Замовкни!
+Stop it! I couldn't...	Припини! Я не міг...
+Get out of here now!	Геть звідси негайно!
+You're trying to trick me!	Ти намагаєшся мене обдурити!
+Do me a favor, and	Зроби мені послугу і
+I want you to capture	Я хочу, щоб ти зловив
+some monsters, and get	кількох монстрів і дістав
+some proof that shows that	докази того, що
+the ghosts stay inside the	привиди сидять у
+tower, and they're not	вежі й не
+coming out. Yeah, bring...	виходять. Так, принеси...
+That oughta do it.	Цього вистачить.
+We just need to get	Нам просто треба дістати
+a little concrete proof	трохи конкретних доказів,
+so that the people can	щоб люди
+calm down, and not panick.	заспокоїлися й не панікували.
+Hurry it up before a riot	Поквапся, поки не спалахнув
+breaks out or somethin'.	бунт чи щось таке.
+Give Items	Віддати предмети
+I forgot what you need.	Я забув, що тобі потрібно.
+Thanks. This stuff	Дякую. Ці речі
+should help the people	мають допомогти людям
+in Geffen calm down a bit.	у Geffen трохи заспокоїтися.
+The Z Gang's been doin'	Банда Z робила
+all these things to make them	всі ці речі, щоб змусити їх
+believe the monsters are loose.	повірити, що монстри на волі.
+They've been leavin'	Вони лишали
+horseprints that look like	сліди копит, схожі
+they belong to Nightmares,	на сліди Nightmare,
+dressing up in Fabric and	вдягалися в Fabric і
+pretending they're Whispers...	вдавали з себе Whisper...
+They're freakin' hooligans.	Хулігани кляті.
+I think the Rogue agent	Думаю, агентові-розбійнику
+in Payon should know about	в Payon слід знати про
+all this. Take this report	все це. Віднеси цей звіт
+over to him, will you?	йому, гаразд?
+Thanks a bundle, pal.	Щиро дякую, друже.
+Hold on, you're	Стривай, тобі
+missing some stuff.	дечого бракує.
+You mind checking if	Перевір, чи не
+you left some of it	залишив ти частину
+behind somewhere?	десь деінде.
+Don't forget this time!	Цього разу не забудь!
+Alright, it's gonna take	Гаразд, знешкодити всю
+a while to neutralize all	цю отруту займе
+this poison, but I think	час, але, здається,
+we did it. Hey, gimmie	нам вдалося. Гей, дай мені
+some time to draw a report,	трохи часу скласти звіт,
+and then come back later, 'kay?	а потім приходь, гаразд?
+Yes, Sir!	Так точно!
+[Culvert Guardian]	[Вартовий водостоку]
+What am I gonna do?	Що ж мені робити?
+Okay, okay...	Гаразд, гаразд...
+^3355FF*BAM!*^000000	^3355FF*БАХ!*^000000
+Oh, yes!	О, так!
+the Rune-Midgarts Kingdom's	Королівства Rune-Midgarts
+for some reason.	чомусь.
+Ah, you've returned~	А, ти повернувся~
+Have you managed to learn	Тобі вдалося дізнатися
+anything about poison from	щось про отрути
+the Assassin Guild? I know	в Гільдії Асасинів? Я знаю,
+their members must be	що їхніх членів, мабуть,
+very difficult to find...	дуже важко знайти...
+information you learned	відомості, які ти дізнався
+about poison to Father Bamph,	про отрути, отцю Бамфу,
+including the method to test	зокрема спосіб перевірити
+for the use of poison in murder. 	використання отрути у вбивстві. 
+Ah, I see. Then, would	А, зрозуміло. Тоді чи
+to the secret ceremonial grounds as soon as you can? I will wait	до таємного обрядового місця якомога швидше? Я знову чекатиму
+over there for you once again.	на тебе там.
+^3355FFIt's the body of a male	^3355FFЦе тіло чоловіка
+dressed in luxurious robes.	в розкішних шатах.
+Although deceased, the color	Хоч він і мертвий, колір
+of life has not yet left the body. 	життя ще не зійшов з тіла. 
+I need to talk to	Мені треба поговорити з
+Thank you for cooperating.	Дякую за співпрацю.
+Actually... Uh...	Насправді... Е...
+Hey, you.	Гей, ти.
+Freya's Spring	Freya's Spring
+So while she was away	Тож поки її не було
+(^333333Nuts! I think that	(^333333Тьху! Здається, це
+backfired, so I'm going	обернулося проти мене, тож
+to have to try this again.)^000000	доведеться спробувати ще раз.)^000000
+You're an adventurer,	Ти шукач пригод,
+so I don't think you'd 	тож, гадаю, ти не 
+understand how difficult	зрозумієш, як важко
+it is to live a quiet, peaceful	жити тихим, мирним
+life. When you've lived through	життям. Коли пережив
+certain things, it's tough.	певні речі, це важко.
+Take my advice: never	Послухай мене: ніколи
+have a daughter! You worry	не май доньки! Ти надто
+too much about them, and they	за них хвилюєшся, а вони
+neglect their parents once	забувають батьків, щойно
+they grow up! I bet she's	виростуть! Б'юся об заклад, вона
+having a grand old time...	чудово проводить час...
+I just found out that	Я щойно дізнався, що
+[Man Stuck in Ice]	[Чоловік, що вмерз у лід]
+Stay	Лишитися
+I hope you'll go and talk	Сподіваюся, ти підеш і поговориш
+to the geologist. He should	з геологом. Він має бути
+be in Veins, the desert city	у Veins, пустельному місті
+south of Rachel. He's your	на південь від Rachel. Це твій
+best chance of entering the Thor	найкращий шанс потрапити до табору
+Volcano camp without suspicion.	біля вулкана Thor, не викликавши підозр.
+soon as you can.	якомога швидше.
+I will need natural	Мені знадобляться природні
+Umbabah~~~~~~~	Умбаба~~~~~~~
+Take it.	Візьми.
+Girls, girls, giiiirls...	Дівчата, дівчата, дівча-а-ата...
+Ah, you must be the	А, ти, мабуть,
+bodyguard. So are you	охоронець. То ти
+ready to go now?	готовий іти?
+We need to depart soon,	Нам скоро вирушати,
+so please hurry. I'll be	тож, будь ласка, поквапся. Я
+waiting for you here~	чекатиму тебе тут~
+Rune-Midgarts	Rune-Midgarts
+Mr. Saruman all the	панові Саруману все,
+things he needs to	що потрібно, щоб
+stimulate a camel's 	розбудити верблюдові
+appetite. I need to get...	апетит. Мені треба дістати...
+I have everything I need	У мене є все потрібне,
+to stimulate a camel's	щоб розбудити верблюдові
+appetite. Now I need to	апетит. Тепер треба
+feed the camel so that I can	нагодувати верблюда, щоб
+get the soap ingredients and	дістати інгредієнти для мила й
+Right now, my time	Зараз мені краще
+would be better spent	витратити час на
+looking for the Silk Sand	пошуки верблюда Шовкового
+Camel for the ingredients.	піску заради інгредієнтів.
+Shouldn't I be going	Хіба мені зараз не слід
+to see Ms. Ivory now?	піти до пані Айворі?
+^3355FFNow that you have the	^3355FFТепер, коли в тебе є
+you should bring it	тобі слід віднести це
+to Mr. Lockenlock.^000000	панові Локенлоку.^000000
+Excuse me...?	Перепрошую...?
+Wait!	Стривай!
+as soon as possible.	якомога швидше.
+Potatoes. They're probably	Картопля. Мабуть, її
+safe to eat... Hopefully.^000000	можна їсти... Сподіваюся.^000000
+safe to eat... Maybe.^000000	можна їсти... Мабуть.^000000
+[Native Young Man]	[Юнак із тубільців]
+High Priest Vildt isn't	Первосвященика Вільдта
+here right now. Please	зараз тут немає. Будь ласка,
+come back later if you	приходь пізніше, якщо
+wish to see him.	хочеш його побачити.
+[Guard Krodger]	[Вартовий Кроджер]
+^3355FFYou find a thick pile	^3355FFТи знаходиш товстий стос
+of reports submitted	звітів, поданих
+to the high priest	первосвященикові
+So... ^333333*Urp*^000000	Отже... ^333333*Гик*^000000
+So then I said...	І тоді я сказав...
+''^3131FFHey, buddy! A man	''^3131FFГей, приятелю! Чоловік
+uses his back to talk,	говорить спиною,
+not his fists! You wanna	а не кулаками! Хочеш
+piece of me? Bring it on!^000000''	зі мною побитися? Давай!^000000''
+Then he got all	А він тоді
+scared, and ran away!	злякався й утік!
+Hahahaha! Guess I look	Ха-ха-ха-ха! Видно, я
+pretty tough, don't I?	виглядаю досить грізно, так?
+Oh, my God!	О Боже!
+You're so cool~!	Ти такий крутий~!
+Well... Anyone would	Ну... Будь-хто
+have done it. I was just	так зробив би. Я просто
+being a gentleman.	поводився як джентльмен.
+Hahahah, that's right!	Ха-ха-ха, саме так!
+Maybe...	Може...
+Veins Geological Research	Геологічні дослідження Veins
+^3355FFYou use the pyrometer	^3355FFТи використовуєш пірометр,
+to check the surface	щоб виміряти температуру
+temperature of the ground	поверхні землі
+here in the volcano.^000000	тут, у вулкані.^000000
+^3131FFBeep-- Beep-- Bee-^000000	^3131FFБіп-- Біп-- Бі-^000000
+^3355FFYou record the	^3355FFТи записуєш
+temperature in	температуру у
+your report.^000000	свій звіт.^000000
+^3355FFYou need both the	^3355FFЩоб виміряти й записати
+pyrometer and the	температуру поверхні
+report form to measure	землі тут, потрібні і
+and record the temperature	пірометр, і
+of the ground's surface here.^000000	бланк звіту.^000000
+^3355FFThis patch of ground	^3355FFЦя ділянка землі
+emits an intense heat	пашить сильним жаром,
+that stings your face.^000000	що пече тобі обличчя.^000000
+[Thor Volcano Camp Soldier]	[Солдат табору вулкана Thor]
+[Female Customer]	[Клієнтка]
+Okay then.	Гаразд, тоді.
+[Member Zenhi]	[Член Зенхі]
+Just kill 100 monsters of any type here.	Просто убий тут 100 будь-яких монстрів.
+If you kill 100 monsters of any type, would you like to participate?	Якщо вб'єш 100 будь-яких монстрів, візьмеш участь?
+Then I'll be waiting for you.	Тоді я на тебе чекатиму.
+Where can I take you?	Куди тебе відвезти?
+You can proceed with the subjugation quest again.	Можеш знову взятися за квест на винищення.
+See you next time~	До наступного разу~
+Ah~!! Thank you so much~ I was very thirsty at the time~	А~!! Щиро дякую~ Мені тоді дуже хотілося пити~
+gulp~ gulp~~~	ковть~ ковть~~~
+Huh... this intense flavor...!	Ха... цей насичений смак...!
+Eh.. you're new to me, wait a minute. I'm going to drink some of this too, so can you talk to me after a minute?	Е.. я тебе не знаю, зачекай хвилинку. Я теж трохи цього вип'ю, тож поговориш зі мною за хвилину?
+Oh, would you like a commission?	О, хочеш доручення?
+You just need to kill 80 monsters on this field where I am.	Тобі просто треба вбити 80 монстрів на цьому полі, де я стою.
+Then I'll be waiting for you, I hope you come back safely.	Тоді я на тебе чекатиму, сподіваюся, повернешся цілим.
+The nearest city from here is Einbroch!	Найближче місто звідси — Einbroch!
+Yes, please tell me if you need teleportation!!	Так, кажи, якщо потрібна телепортація!!
+Yes! Then we will move you!!	Так! Тоді ми тебе перенесемо!!
+After subjugation, come to me and get your reward!!	Після винищення приходь до мене по нагороду!!
+I barely achieved today's goal like this...	Так я ледь досягнув сьогоднішньої мети...
+If you can afford it tomorrow, please come again!!	Якщо зможеш, приходь завтра знову!!
+If you kill 80 monsters in this Audumla meadow, this field that I can see, our society will recognize your achievements and give you experience points.	Якщо вб'єш 80 монстрів на цьому лузі Audumla, на цьому полі, яке я бачу, наше товариство визнає твої досягнення й дасть тобі очки досвіду.
+Adventurer, it's dangerous here.	Шукачу пригод, тут небезпечно.
+I don't know if my life is not worth it...	Не знаю, чи моє життя того варте...
+You're carrying too many items. Please make some room in your bag first.	У тебе забагато предметів. Спершу звільни місце в сумці.
+You're overweight with items. Please lose some item weight first.	У тебе перевага з предметами. Спершу зменш вагу предметів.
+Ha-am...	Ха-ам...
+I think I can sleep a little deeper today thanks to you...	Здається, сьогодні я спатиму трохи міцніше завдяки тобі...
+Hmm... no.	Гм... ні.
+It's still too early to leave it to you...	Ще зарано доручати це тобі...
+I'll wait until you reach level 99 (job 70).	Я зачекаю, поки ти досягнеш 99 рівня (70 професії).
+I have time.	У мене є час.
+Muyeon must have gone to the ^0000CDDetached Payon Palace.^000000	Муйон, мабуть, пішов до ^0000CDВідокремленого палацу Payon.^000000
+- You're carrying too many items to proceed with this quest. -	- У тебе забагато предметів, щоб продовжити цей квест. -
+Let me know when you're ready.	Скажи, коли будеш готовий.
+If you have to leave, let Sister Marina know. She'll send you back to where you came from.	Якщо треба піти, скажи сестрі Марині. Вона відправить тебе туди, звідки ти прийшов.
+- are on the board. -	- є на дошці. -
+Oh, you are from the Eden Group?	О, ти з Eden Group?
+What mission do you have?	Яка в тебе місія?
+Huh? Are you sure? Something is wrong...	Га? Ти впевнений? Щось не так...
+It is weird.	Дивно.
+Please check your Quest Window by pressing 'alt + u'.	Будь ласка, перевір вікно квестів, натиснувши 'alt + u'.
+...I am not interested.	...Мене це не цікавить.
+You are not Dieshin's delivery man?	Ти не кур'єр із Дієшина?
+I am waiting for a special delivery.	Я чекаю на особливу доставку.
+Oh ho! Yes! That one!	О-хо! Так! Оце воно!
+I have been waiting for this!	Я так цього чекав!
+Give it to me!	Дай мені!
+Well done. Good Job! Thank you so much! Here is a little gift for you.	Молодець. Добра робота! Щиро дякую! Ось тобі невеликий подарунок.
+I appreciate your kindness.	Я ціную твою доброту.
+But, what did you bring?	Але що ти приніс?
+Hmm, I thought that Dieshin was fast and accurate, but you brought me an empty box. How disappointing.	Гм, я думав, що Дієшин швидкий і точний, а ти приніс мені порожню коробку. Яке розчарування.
+Please bring my order. Dieshin will give you my product.	Будь ласка, принеси моє замовлення. Дієшин дасть тобі мій товар.
+[Mission Board]	[Дошка місій]
+Accept the mission.	Прийняти місію.
+- Only members of the -	- Лише члени -
+- this bulletin board. -	- ця дошка оголошень. -
+You just finished a request. Adventure is important but taking a rest is important too.	Ти щойно виконав завдання. Пригоди важливі, але й відпочинок теж важливий.
+You don't have enough kindness passes.	Тобі бракує перепусток доброти.
+The experience you learn by fighting with monsters will be a good record for the research!	Досвід, який ти здобудеш у боях із монстрами, стане добрим записом для дослідження!
+Begin the search.	Почати пошуки.
+[Disguised Adventurer]	[Перевдягнений шукач пригод]
+Wow. There are so many stories coming to me! Thanks to you!	Ого. До мене приходить стільки історій! Завдяки тобі!
+You don't have enough ^00CC00Eden Merit Badges^000000. Let's start over!	Тобі бракує ^00CC00Eden Merit Badge^000000. Почнімо спочатку!
+Do you want to?	Хочеш?
+I understand, let's see if you'd like something different!	Розумію, подивимося, чи захочеш ти чогось іншого!
+[Code the Redeemer]	[Код Відкупитель]
+[Mail Annex Station]	[Поштове відділення]
+Go go go!	Уперед, уперед, уперед!
+Cool! You passed the third step of training.	Круто! Ти пройшов третій етап навчання.
+The person in charge of equipment storage will supply you with some equipment.	Відповідальний за склад спорядження видасть тобі трохи спорядження.
+Ok, may Freya bless you~!	Гаразд, хай благословить тебе Freya~!
+Ok, may Freya bless you!	Гаразд, хай благословить тебе Freya!
+Oh, if you are tired I will help you.	О, якщо ти втомився, я допоможу.
+-When the dog barked, your HP and SP recovered.-	-Коли пес загавкав, твої HP і SP відновилися.-
+You look tired, I will recover your health.	Ти виглядаєш утомленим, я відновлю тобі здоров'я.
+You don't have a record of receiving any supplies	Немає записів, що ти отримував спорядження,
+so, you'll receive the Eden Group Hat and Manteau aswell.	тож отримаєш також капелюх і плащ Eden Group.
+Check your supplies again and look after it.	Ще раз перевір своє спорядження й бережи його.
+Please check it again.	Будь ласка, перевір ще раз.
+I hope they're useful to you.	Сподіваюся, вони тобі знадобляться.
+I'm just visiting.	Я просто в гостях.
+Really? At your level, I think you can easily complete the top class missions..	Справді? На твоєму рівні, думаю, ти легко виконаєш місії найвищого класу..
+I'll be here if you change your mind.	Я буду тут, якщо передумаєш.
+I'll see you then.	Тоді до зустрічі.
+Oh, if you haven't reinforced your weapon yet, go talk to BK.	О, якщо ти ще не посилив зброю, поговори з БК.
+1 Milk	1 Milk
+Isn't it magnificent?	Хіба не чудово?
+I know, I know, I'm pretty amazing!	Знаю, знаю, я неймовірний!
+There's only 3 questions and you didn't get them all right! At this rate, you'll fail all the Experts' tests.	Лише 3 питання, і ти не відповів на всі правильно! Так ти провалиш усі тести Знавців.
+GUILD	ГІЛЬДІЯ
+Tierra	Tierra
+Flavius	Flavius
+KVM	KVM
+Maroll	Maroll
+Honor Badge	Почесний знак
+Family	Родина
+^0000FFTribal Chief Paiko^000000	^0000FFВождь племені Пайко^000000
+You cannot go further.	Далі не можна.
+Go now.	Іди зараз.
+I will check the list of	Я перевірю список
+requests that came in today.	завдань, що надійшли сьогодні.
+I actually have something	Власне, у мене є дещо
+just right for you.	якраз для тебе.
+- Continues to talk about Ahat.	- Продовжує говорити про Ахата.
+Don't think I'll get any more information. -	Не думаю, що дізнаюся щось іще. -
+Ha. I'm the information collector of the Cat Merchants.	Ха. Я збирач інформації Котячих торговців.
