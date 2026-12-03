@@ -80457,3 +80457,303 @@ You were so close...	Ти був так близько...
 Hey. Where's the zeny?!	Гей. Де zeny?!
 That's the most important,	Це найважливіша,
 er, qualification of all!	е-е, вимога з усіх!
+and ^0000FF1,887 zeny^000000. Okay?	і ^0000FF1,887 zeny^000000. Гаразд?
+I guess.	Мабуть.
+Aren't you supposed	Хіба ти не маєш
+I can't believe	Не можу повірити
+Hmm... It looks like you didn't bring me enough materials.	Гм... Схоже, ти приніс мені замало матеріалів.
+All right!	Гаразд!
+This should only take a second	Це займе лише секунду
+Here, it's finally complete.	Ось, нарешті готово.
+I present to you a Slotted Arm Guard.	Представляю тобі Slotted Arm Guard.
+In order to make a Slotted Arm Guard,	Щоб зробити Slotted Arm Guard,
+I need 1 Slotted Guard	мені потрібні 1 Slotted Guard,
+1 Arm Guard, and	1 Arm Guard і
+10,000 Zeny.	10,000 Zeny.
+Hmm.. It looks like there aren't enough materials.	Гм.. Схоже, матеріалів недостатньо.
+1 Mirror Shield, 1 Arm Guard	1 Mirror Shield, 1 Arm Guard
+Before I begin,	Перш ніж почати,
+I'll ask one last time.	спитаю востаннє.
+In trade of the magical defence of the Arm Guard increasing, the shield's ability to block physical attacks may inevitably decrease.	В обмін на посилення магічного захисту Arm Guard здатність щита блокувати фізичні атаки неминуче може знизитися.
+Hmm~ Well then~	Гм~ Що ж~
+Here it is -- it's complete.	Ось — готово.
+If you ever want me to create more items, come and ask me anytime.	Якщо колись захочеш, щоб я створив ще предмети, приходь і проси будь-коли.
+In order to make an Improved Arm Guard, I require...	Щоб зробити Improved Arm Guard, мені потрібні...
+1 Mirror Shield, 1 Arm Guard,	1 Mirror Shield, 1 Arm Guard,
+What a shame.	Яка шкода.
+In order to create a Hakujin, I require...	Щоб створити Hakujin, мені потрібні...
+500 Skel-Bones, 5 Pearls	500 Skel-Bone, 5 Pearl
+10 Level 3 Heal Scrolls	10 Level 3 Heal Scroll
+and 120,000 Zeny.	і 120,000 Zeny.
+You wish to	Ти бажаєш
+I chased after fame.	Я гнався за славою.
+It eluded me.	Вона вислизнула від мене.
+I ran after happiness	Я біг за щастям,
+But never caught it.	Та так і не наздогнав.
+But tomorrow will still	Але завтра все одно
+Be there, I'm sure.	Настане, я певен.
+Like the Water Mill	Як водяний млин
+In Al De Baran	В Al De Baran,
+Which turns as	Що крутиться, поки
+Life goes on.	Триває життя.
+Cheer up! Life goes on.	Не сумуй! Життя триває.
+As surely as the Water	Так само певно, як
+Mill turns, tomorrow	Крутиться млин, завтра
+Will come.	Настане.
+Have we met before?	Ми вже зустрічалися?
+You seem to be	Здається, ти
+Please forgive me, but I cannot play a song for free. The world is harsh, and a frail Bard such as myself must have some means to survive~	Пробач, але я не можу грати пісню задарма. Світ жорстокий, і такий кволий Бард, як я, мусить якось виживати~
+[Studying Scholar]	[Учений за навчанням]
+Hmm... I see...	Гм... Зрозуміло...
+Please find	Будь ласка, знайди
+When was the last time you saw her?	Коли ти востаннє її бачив?
+One day...	Одного дня...
+^333333*Sob...*^000000	^333333*Схлип...*^000000
+Don't touch anything!	Нічого не чіпай!
+Get the hell	Забирайся к бісу
+out of here!	звідси!
+Get the hell out of here!	Забирайся к бісу звідси!
+I can't believe this.	Не можу в це повірити.
+Please take	Будь ласка, візьми
+Can you hear me?	Ти мене чуєш?
+Look around.	Роззирнися.
+Yes, that's right.	Так, правильно.
+Please back away.	Будь ласка, відійди.
+You are not permitted	Тобі не дозволено
+to enter!	входити!
+Where am I?	Де я?
+Ah, I see.	А, зрозуміло.
+Let's do it!	Зробімо це!
+I shall send you	Я відправлю тебе
+Wanes in comparison.	Блякне в порівнянні.
+We lost our hearts	Ми втратили серця
+To that golden hair	Через те золоте волосся
+we gave..	ми віддали..
+[Entrance Notice]	[Оголошення біля входу]
+Only the quickest human being will possess the power of God.	Лише найшвидша людина заволодіє силою Бога.
+2 Slick Paper,	2 Slick Paper,
+1 Oil Paper,	1 Oil Paper,
+3 Squid Ink,	3 Squid Ink,
+20 Blue Gemstones.	20 Blue Gemstone.
+Do you know the	Ти знаєш
+- As she released the grip of a sword, -	- Відпустивши руків'я меча, -
+- she hit you with might by the nape of your neck. -	- вона щосили вдарила тебе по потилиці. -
+- She whispered to your ears.-	- Вона прошепотіла тобі на вухо.-
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFАрагам ніколи не накопичував предметів для покращення.^000000
+Welcome to the inn.	Ласкаво просимо до готелю.
+Wha...what are you! How the hell did you come in here!	Щ...що ти таке! Як ти, в біса, сюди потрапив!
+Get away, get away from me!	Геть, геть від мене!
+I cannot remember anything other than that.	Крім цього, я нічого не пам'ятаю.
+^333333*Yawn...*^000000	^333333*Позіхає...*^000000
+[The Nineball]	[The Nineball]
+Welcome to Jawaii, the paradise resort!	Ласкаво просимо до Jawaii, райського курорту!
+I agree, sir!	Згоден, пане!
+Do you want something from me?	Тобі щось від мене потрібно?
+If you need anything, try to	Якщо тобі щось потрібно, спробуй
+get it on your own!	дістати це сам!
+Nobody is responsible on you	Ніхто за тебе не відповідає,
+but yourself!	крім тебе самого!
+La la la~ La la la~	Ля-ля-ля~ Ля-ля-ля~
+Curse	Прокляття
+^3355FFWait a second! Right now, you're carrying too many items with you. Please come back after putting some of your things into Kafra Storage.^000000	^3355FFСтривай! Зараз у тебе забагато предметів. Будь ласка, повертайся, поклавши частину речей на склад Kafra.^000000
+I can't believe how busy I am at work nowadays. I don't even have time to see any of my friends or go shopping.	Не можу повірити, як я зараз зайнята на роботі. Навіть немає часу побачитися з друзями чи сходити по крамницях.
+^3355FFYou've received	^3355FFТи отримав
+^3355FFThere is some writing engraved on this slab of stone. Since you can't read it and the stone looks weathered with time, it seems to be written in an ancient language.^000000	^3355FFНа цій кам'яній плиті щось вирізьблено. Ти не можеш це прочитати, а камінь вивітрений часом, тож, здається, написано давньою мовою.^000000
+5 Yellow Gemstones,	5 Yellow Gemstone,
+10 Heart of Mermaid,	10 Heart of Mermaid,
+[Alchemist]	[Алхімік]
+Hmpf. I knew you had	Хмпф. Я так і знав, що ти
+no knowledge on	нічого не тямиш у
+homunculus.	гомункулах.
+[Bringel]	[Брінгель]
+I'll teach you all I know, but	Я навчу тебе всього, що знаю, але
+[Sir Meroze]	[Сер Мерозе]
+If it doesn't work, make it work!	Якщо не працює — змусь працювати!
+Power without justice will kill you.	Сила без справедливості тебе вб'є.
+Justice without power is meaning less.	Справедливість без сили безглузда.
+Power is not justice.	Сила — не справедливість.
+Justice is power!	Справедливість — це сила!
+[*Sushi King* Leon]	[*Король суші* Леон]
+Well, alright.	Що ж, гаразд.
+Oh, I'm sorry, but you	О, вибач, але ти
+reading the text	читаючи текст,
+that was displayed	що з'явився
+on the screen.^000000	на екрані.^000000
+Thank you so much!!	Щиро дякую!!
+I promise I wil be quiet now. I will be the acting guardian for this house!	Обіцяю, тепер сидітиму тихо. Я буду виконувачем обов'язків охоронця цього дому!
+I will never forget your kindness of entertaining me.	Я ніколи не забуду твоєї доброти, що ти мене розважив.
+A broom from Payon is the best!	Мітла з Payon — найкраща!
+My son went to their place to get back the brooms, but he failed since the ghosts tricked him.	Мій син ходив до них забрати мітли, але не зміг, бо привиди його обдурили.
+Ah.. What should I do...	А.. Що ж мені робити...
+as soon as you can.	якомога швидше.
+so many times that I've	стільки разів, що я
+[Gloomy Male Voice]	[Похмурий чоловічий голос]
+Still investigating the	Досі досліджуєш
+monastery? Perhaps if	монастир? Може, якби
+you found any records	ти знайшов якісь записи,
+left behind by one of	залишені одним із
+the residents over there...	тамтешніх мешканців...
+I really don't want	Я справді не хочу
+to think about Zhed	думати про Зеда
+right now. He's just...	зараз. Він просто...
+how I feel about Zhed.	що я відчуваю до Зеда.
+We were wrong all along...	Ми весь час помилялися...
+This time, war is the answer.	Цього разу відповідь — війна.
+Oh, I'm fine,	О, я в порядку,
+Huh? What is it?	Га? Що таке?
+Zzzz...	Хрр...
+Yes, I'm ready.	Так, я готовий.
+Give me more time.	Дай мені ще часу.
+Hold on to something:	Тримайся за щось:
+this will probably be	це, мабуть, буде
+a pretty rocky ride...	досить бурхлива поїздка...
+Alright. Just let me know	Гаразд. Просто скажи,
+^3355FFThis is the boat that	^3355FFЦе човен, що
+can take you to the	може відвезти тебе до
+monastery.^000000	монастиря.^000000
+Go to Monastery	Плисти до монастиря
+^3355FFYou set sail for	^3355FFТи вирушаєш у плавання
+the monastery...^000000	до монастиря...^000000
+^3355FFYou decide to	^3355FFТи вирішуєш
+stay ashore.^000000	лишитися на березі.^000000
+Alright, but becareful.	Гаразд, але обережно.
+investigate the island?	дослідити острів?
+^3355FFYou find a man lying on	^3355FFТи бачиш чоловіка, що лежить
+the floor, wearing torn	на підлозі в порваному,
+yet luxurious clothing.	але розкішному вбранні.
+He doesn't seem to be	Здається, він зовсім
+breathing at all...^000000.	не дихає...^000000.
+Ignore Him	Не зважати на нього
+I never thought the desert	Ніколи б не подумав, що в пустелі
+would be this hot! They built	так спекотно! Тут збудували
+a town here?! How can they call	місто?! Як можна вважати
+this place inhabitable! What's	це місце придатним для життя! А
+more, the crowds make things	ще натовпи роблять усе
+around here so much hotter!	довкола ще спекотнішим!
+Oh, I'm sorry, but I'm	О, вибач, але я
+I-I don't know you, do I?	Я-я тебе не знаю, так?
+Sorry, but would you, um,	Вибач, але чи не міг би ти, е-е,
+High Priestess Niren...	Верховна жрице Нірен...
+Your Eminence...	Ваша Еміненціє...
+I hope you understand	Сподіваюся, ви розумієте
+Your Eminence.	Ваша Еміненціє.
+Well, I'm actually in	Що ж, насправді я в
+pretty big trouble.	досить великій біді.
+I borrowed some money	Я позичив гроші
+from this loan shark	в лихваря
+named ^0000FFBelder^000000 in Alberta.	на ім'я ^0000FFБелдер^000000 в Alberta.
+It was a bad move!	Це був поганий крок!
+My business hasn't been	Справи йшли
+good, but I felt like I didn't	кепсько, але я відчував, що
+have a choice. I made enough	не маю вибору. Тепер я заробив
+money to repay him now, but	досить, щоб повернути борг, але
+then I lost my bond of debt.	загубив боргову розписку.
+When I asked Belder if	Коли я спитав Белдера, чи
+I could pay him back without	можу повернути борг без
+that bond, he insisted that	розписки, він наполіг, що
+he didn't remember loaning	не пам'ятає, щоб позичав
+money to me. I bet he just	мені гроші. Б'юся об заклад, він просто
+wants to keep my collateral!	хоче залишити собі мою заставу!
+I knew that guy was shady!	Я знав, що цей тип темний!
+Would you help me find my	Допоможеш мені знайти
+lost bond of debt? You see,	загублену розписку? Розумієш,
+the collateral I gave him	застава, яку я йому дав,
+is really valuable to me.	дуже цінна для мене.
+Do you know where you lost it?	Ти знаєш, де її загубив?
+If I knew where I lost	Якби я знав, де її
+it, then it wouldn't be	загубив, вона б не була
+lost now, would it? Well,	загублена, правда? Ну,
+I remember going to a union	пам'ятаю, як ходив на збори
+meeting, and I had a drink	профспілки й випив
+or two. Okay, I had a lot.	чарку-другу. Гаразд, багато.
+H-hey! Where are you	Г-гей! Куди ти
+going?! You can't just	йдеш?! Не можна просто
+leave me here! I need help!	кинути мене тут! Мені потрібна допомога!
+I don't understand.	Не розумію.
+change your mind, please	передумаєш, будь ласка,
+I don't know exactly	Я точно не знаю
+Accept His Request	Прийняти його прохання
+Decline His Request	Відхилити його прохання
+Please talk to Inventor	Будь ласка, поговори з винахідником
+Dorian in Izlude, and ask	Доріаном в Izlude і попроси
+him to restore my bond of	його відновити мою боргову
+debt. I'll be waiting for	розписку. Я чекатиму
+you right here, okay?	тебе тут, гаразд?
+Really? I was hoping	Справді? Я сподівався,
+that you'd continue to	що ти й далі
+help me, but... Alright.	мені допомагатимеш, але... Гаразд.
+I'm sure you've got other	Певен, у тебе свої
+problems. If you change your	проблеми. Але якщо
+mind, though, just come back.	передумаєш, просто повертайся.
+What's with that dirty look?	Чого ти так косо дивишся?
+There must be something	Мабуть, щось
+Ugh, just like a member	Тьху, як і годиться представникові
+of the working class:	робітничого класу:
+hoarding all your items	накопичуєш усі свої речі,
+like a packrat? Have the	як хом'як? Май
+decency to relocate your	пристойність перенести свої
+goods to Kafra Storage, please.	речі на склад Kafra, будь ласка.
+Allow me to explain how	Дозволь пояснити, як
+the Mystic Dryer de Elegance	працює Містична Сушарка
+works. A glamourous ruby	Елегантна. Чарівний рубіновий
+engine whose design was born	двигун, дизайн якого народився
+of my genius, generates a	з мого генія, створює
+powerful magnetic field.	потужне магнітне поле.
+The ruby engine's	Магнітне поле рубінового
+magnetic field operates	двигуна працює
+according to the ^FF00003 Centrifuge	згідно з ^FF00003 Centrifuge
+Wavelength Theory^000000. Now,	Wavelength Theory^000000. Далі
+pearl inset sensors detect	перлинні датчики визначають
+the amount of calibration...	величину калібрування...
+Blah-blah--that's just	Бла-бла-бла — ось,
+about it in a nutshell.	коротко, і все.
+Zzz...	Хрр...
+Please procure	Будь ласка, дістань
+^FF000020 Rusty Screws^000000,	^FF000020 Rusty Screws^000000,
+^FF000010 Iron Ores^000000,	^FF000010 Iron Ores^000000,
+^FF00005 Steel^000000,	^FF00005 Steel^000000,
+^FF00002 Rubies^000000, and	^FF00002 Rubies^000000, and
+^FF000010 Red Gemstones^000000.	^FF000010 Red Gemstones^000000.
+Dryer de Elegance.	Сушарку Елегантну.
+Mystic Dryer de Elegance	Містична Сушарка Елегантна
+First, insert a new rough	Спершу встав новий сирий
+ruby into the ruby engine,	рубін у рубіновий двигун
+and tighten the screw on	і закручуй гвинт на
+the joint until you hear	з'єднанні, поки не почуєш
+a ^0000FFclick^000000. You'll break it	^0000FFклацання^000000. Ти його зламаєш,
+if you tighten it further.	якщо закрутиш сильніше.
+Next you'll need to	Далі треба
+operate the four switches	скористатися чотирма перемикачами,
+coded by the colors red,	позначеними кольорами: червоним,
+blue, yellow, and green.	синім, жовтим і зеленим.
+Press the ^0000FFRed^000000 switch	Натисни ^0000FFЧервоний^000000 перемикач,
+if the engine is in 1st	якщо двигун на 1-й
+Gear. Press the ^0000FFBlue^000000	передачі. ^0000FFСиній^000000 —
+switch in 2nd Gear,	на 2-й передачі,
+^0000FFYellow^000000 for 3rd, and	^0000FFЖовтий^000000 — на 3-й, а
+^0000FFGreen^000000 for 4th.	^0000FFЗелений^000000 — на 4-й.
+The engine's sound is the	Звук двигуна — єдиний
+only indicator of which	показник того, яка
+gear is running. You'll	передача працює. Тобі
+have to figure that out	доведеться розібратися
+on your own. I'm sorry	самому. Вибач, що
+I designed it that way...	я так його спроєктував...
+Ah, one last tip!	А, остання порада!
+If you enter the correct	Якщо ввімкнеш правильну
+engine gear, the machine	передачу двигуна, машина
+will start without a problem,	запуститься без проблем,
+even if you press the same	навіть якщо натиснеш той самий
+switch more than once.	перемикач кілька разів.
+if you get it started so	якщо запустиш її, щоб
+I can verify if the Mystic	я міг перевірити, чи Містична
+Dryer de Elegance is fully	Сушарка Елегантна повністю
+operational. Good luck now~	справна. Щасти~
+^3355FF*Buzz Buzz*^000000	^3355FF*Дзиж Дзиж*^000000
+^3355FF*Purr Purr*^000000	^3355FF*Мур Мур*^000000
+You're carrying too much	У тебе забагато
+Have you heard of the	Ти чув про
+Find ^0000FFJhonnita^000000 in Alberta,	Знайди ^0000FFДжоніту^000000 в Alberta,
+^0000FFKimeunbang^000000 in Payon, and	^0000FFКимин Бана^000000 в Payon і
+^0000FFLeblo^000000 in Geffen. They wanted 	^0000FFЛебло^000000 в Geffen. Вони теж 
+that diamond badly too, so	дуже хотіли той діамант, тож
+they'll remember if they	вони пам'ятатимуть, якщо
