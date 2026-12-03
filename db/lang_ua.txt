@@ -60071,3 +60071,603 @@ I am just...I am just having a vision problem.	У мене просто...у мене просто про
 So...what happened to him?	То...що з ним сталося?
 He's just not feeling	Йому просто не
 well, that's all. All he	дуже добре, от і все. Усе, що
+told me was that he ran	він мені сказав, — що в нього
+out of his medicine, and	скінчилися ліки і
+needs some more.	йому потрібно ще.
+Oh, thank God! Okay, well,	О, слава Богу! Гаразд, що ж,
+I just ran out of the medicine.	у мене щойно скінчилися ліки.
+Morriphen's friend, and get	другом Морріфена, і візьміть
+it from him. He's supposed to	їх у нього. Він має
+be in Lighthalzen, somewhere...	бути десь у Lighthalzen...
+Ugh, excuse me.	Ох, вибачте.
+Let me sit down for	Дайте мені присісти
+a moment. *Cough!*	на хвилинку. *Кхе!*
+^3355FFSiria's face grows	^3355FFОбличчя Сірії
+pale, and she starts	блідне, і вона рясно
+to sweat profusely.^000000	пітніє.^000000
+Are you feeling	Вам
+alright? You're not	недобре? Ви ж
+sick too, are you?	теж не хворі?
+Oh, no, no... I'm just	О, ні, ні... Я просто
+so worried about Morriphen.	так хвилююся за Морріфена.
+*Sob* I can't live without him,	*Схлип* Я не можу жити без нього,
+he's everything in the world	він для мене все
+to me. I owe him everything,	на світі. Я йому всім завдячую,
+I have to go see Dono, I hav--	мені треба до Доно, мені тре--
+You know what? You better	Знаєте що? Краще
+relax and rest here, and I'll	розслабтеся й відпочиньте тут, а я
+go visit this Dono person in	сам навідаю цього Доно в
+Lighthalzen. You don't sound	Lighthalzen. Ви не схожі на
+well enough to be traveling.	того, хто може подорожувати.
+I'm... I'm sorry to	Я... Вибачте, що
+trouble you. But if	турбую. Але якщо
+Morriphen can trust you	Морріфен довірив вам
+to come here, then I'll	прийти сюди, то й я
+trust you too. ^333333*Cough*^000000	вам довірюся. ^333333*Кхе*^000000
+^333333*Sniff*^000000 Please	^333333*Шмиг*^000000 Будь ласка,
+go to Lighthalzen and	ідіть у Lighthalzen і
+get ^333333*Cough*^000000 Morriphen's	візьміть ^333333*Кхе*^000000 ліки Морріфена
+medicine from his friend,	в його друга,
+Dono, as soon as you can.	Доно, якнайшвидше.
+Oh, have you met Dono?	О, ви зустрілися з Доно?
+I'm so grateful for all of	Я така вдячна за всю
+his help. He really is a	його допомогу. Він справді
+good friend to Morriphen,	добрий друг Морріфена,
+no matter what he says.	хоч би що він казав.
+*Cough* I-I'm fine,	*Кхе* Я-я в порядку,
+so please don't worry	тож, будь ласка, не хвилюйтеся
+about me. Just bring the	за мене. Просто віднесіть
+medicine to Morriphen as	ліки Морріфену
+fast as you can for me.	якнайшвидше заради мене.
+^3355FFYou gently administered	^3355FFТи обережно дав
+the medicine to Siria, who	ліки Сірії, і вона
+slow regained consciousness.^000000	повільно прийшла до тями.^000000
+Hey, are you alright?	Гей, ви в порядку?
+How are you feeling?	Як почуваєтеся?
+Morriphen asked me to	Морріфен попросив мене
+come here and give you	прийти сюди й одразу дати
+this medicine right away.	вам ці ліки.
+...Ah... I can't...	...А... Я не можу...
+I don't know... I...	Я не знаю... Я...
+Where is...? Oh, it's	Де...? О, це
+you. I think... I think	ви. Здається... здається,
+you just saved my life.	ви щойно врятували мені життя.
+I'm sorry for being a burden...	Вибачте, що я тягар...
+All I've been is a nuisance	Я лише заважала
+to both Morriphen and Dono.	і Морріфену, і Доно.
+You don't understand how I've	Ви не розумієте, як я
+destroyed their lives. I just--	зруйнувала їм життя. Я просто--
+I just... I just need to relax.	Я просто... Мені просто треба розслабитися.
+Thank you for everything...	Дякую за все...
+Oh, please go back	О, будь ласка, поверніться
+to Morriphen and let	до Морріфена й скажіть
+him know that I'm much	йому, що мені набагато
+better. I don't want him	краще. Не хочу, щоб він
+to worry about me!	за мене хвилювався!
+Oh, welcome~	О, ласкаво просимо~
+for helping me and	за те, що допомогли мені й
+Morriphen. You've been	Морріфену. Вас справді
+a real godsend, you know?	нам небо послало, знаєте?
+[Dono]	[Доно]
+Spit it out, I don't	Викладай, у мене
+have all day.	немає цілого дня.
+I'm looking for a	Я шукаю
+man named Dono.	чоловіка на ім'я Доно.
+Yeah, that's me,	Так, це я,
+but who the heck	але хто ти, в біса,
+are you, anyway?	такий?
+Oh, I'm just here	О, я просто прийшов
+to get some medicine	взяти ліки
+for Morriphen. Um, his	для Морріфена. Е-е, його
+wife Siria said that	дружина Сірія сказала, що
+you would have it?	вони у вас є?
+Wife? Hurmph! Not likely.	Дружина? Гм! Навряд.
+Alright, I see. He must've	Гаразд, зрозуміло. У нього, мабуть,
+run out of medicine. Jesus,	скінчилися ліки. Господи,
+they're both still alive? It's	вони обоє досі живі? Це
+a miracle that they've both	диво, що вони обоє
+lasted this long. Eh, oh well.	так довго протрималися. Е, ну що ж.
+It's his own fault his body	Він сам винен, що його тіло
+got messed up. Now let's	зіпсувалося. Тепер
+see how much medicine we	подивимося, скільки в нас
+got here... Hmm... Dang. This	ліків... Гм... Чорт. Це
+isn't good. Hey, you said you	недобре. Гей, ти казав, що
+work for Morriphen, that right?	працюєш на Морріфена, так?
+I have the medicine, but it's	Ліки в мене є, але їх
+not enough for one person, much	не вистачить і на одного, не кажучи
+less the two of them. I need you^FFFFFF ^000000 to help me make some more.	вже про двох. Мені треба, щоб ти^FFFFFF ^000000 допоміг мені зробити ще.
+Now, listen carefully, these	Отже, слухай уважно, ось
+are the ingredients I need...	інгредієнти, які мені потрібні...
+Wait, wait, I thought I was	Стривайте, стривайте, я думав, що
+only getting medicine for	беру ліки лише для
+Morriphen. Are you saying	Морріфена. Ви кажете,
+that his wife Siria needs	що його дружині Сірії
+the medicine too?	теж потрібні ліки?
+Why do you keep calling	Чому ти весь час називаєш
+Siria his wife? Yeah, she's	Сірію його дружиною? Так, вона
+sick too. If you met her, you'd	теж хвора. Якби ти її зустрів, то
+see for yourself, right? Well,	сам би побачив, так? Що ж,
+I'm getting pretty worried about them, so you better hurry this up.	я за них досить хвилююся, тож краще поспіши.
+Go get	Принеси
+^3355FF5 Coal^000000,	^3355FF5 Coal^000000,
+^3355FF5 Brigan^000000,	^3355FF5 Brigan^000000,
+^3355FF5 Cyfar^000000,	^3355FF5 Cyfar^000000,
+^3355FF1 Unripe Apple^000000,	^3355FF1 Unripe Apple^000000,
+^3355FF3 Detrimindexta^000000...	^3355FF3 Detrimindexta^000000...
+...^3355FF20 Shells^000000,	...^3355FF20 Shells^000000,
+^3355FF1 Red Herb^000000,	^3355FF1 Red Herb^000000,
+^3355FF1 Blue Herb^000000,	^3355FF1 Blue Herb^000000,
+^3355FF1 Green Herb^000000,	^3355FF1 Green Herb^000000,
+^3355FF1 White Herb^000000, and	^3355FF1 White Herb^000000, and
+^3355FF1 Yellow Herb^000000.	^3355FF1 Yellow Herb^000000.
+I know this is sudden,	Знаю, це раптово,
+I know I'm pushing you	знаю, я тебе квапу,
+hard, but I've got no choice.	але в мене немає вибору.
+If you don't hurry, then	Якщо не поспішиш, то
+those two will die, simple^FFFFFF ^000000 as that. I'll wait for you here.	ці двоє помруть, ось так^FFFFFF ^000000 просто. Я чекатиму тебе тут.
+Store's closed.	Крамниця зачинена.
+Get outta here, and	Іди звідси, і
+come back later to	приходь пізніше
+buy something, got it?	щось купити, ясно?
+Good, good, you've brought	Добре, добре, ти приніс
+everything I've asked. Give	усе, що я просив. Дай
+me a moment to process these	мені хвилинку обробити ці
+materials and make the medicine. ^333333*Sigh*^000000 I used to have assistants	матеріали й зробити ліки. ^333333*Зітхає*^000000 Колись у мене були помічники,
+do this kind of work for me...	що робили за мене таку роботу...
+Back when I used to work for	Коли я працював на
+the Rekenber Corporation, I was	Rekenber Corporation, я був
+a department head! Oh well, it	завідувачем відділу! Ну що ж,
+can't be helped now. Ah, it's	нічого не вдієш. А,
+done. Now, let me test this	готово. Тепер дай мені це
+out before I give it to you.	перевірити, перш ніж віддати тобі.
+^3355FFDono reveals that he has	^3355FFДоно показує, що
+grinded the materials into	перетер матеріали на
+a fine powder. He sprinkles	дрібний порошок. Він насипає
+a small amount into a glass	трохи в склянку
+of water, and the liquid turns	води, і рідина синіє,
+blue after he mixes it.^000000	коли він її розмішує.^000000
+Damn! I used the right	Чорт! Я взяв правильні
+proportions! Why isn't it	пропорції! Чому воно не
+working?! Morriphen, I hate	діє?! Морріфене, ненавиджу
+you! Grrr...! Hey, kid, I need	тебе! Гррр...! Гей, малий, мені треба,
+you to help me again!	щоб ти знову допоміг!
+Go to the Lighthalzen	Іди до Маккі в
+Makkie. Tell him I sent you	Lighthalzen. Скажи, що тебе прислав я
+to get some Red Plant Stem^FFFFFF ^000000 Powder for Morriphen's medicine.	по Red Plant Stem^FFFFFF ^000000 Powder для ліків Морріфена.
+Look, I know it's a pain,	Слухай, знаю, це морока,
+but hurry and get it for me	але швидше дістань її для мене,
+as fast as you can. I need	якнайшвидше. Мені потрібна
+that stuff to correct some	ця штука, щоб прибрати деякі
+chemical impurities in this	хімічні домішки в цих
+medicine. Go, go now!	ліках. Іди, іди вже!
+If you don't hurry and	Якщо не поспішиш і не
+gather the materials for	збереш матеріали для
+the medicine, Morriphen	ліків, у Морріфена
+and Siria are gonna be	й Сірії будуть
+in big trouble. Listen	великі проблеми. Слухай
+up, this is what I need...	уважно, ось що мені треба...
+Hey, you should be able	Гей, ти маєш
+to find Makkie inside the	знайти Маккі в
+pub across the street. Hurry	пабі через дорогу. Швидше
+up and bring me some Red	принеси мені від нього трохи Red
+Plant Stem Power from him.^FFFFFF ^000000 Come on, Morriphen's in trouble!	Plant Stem Powder.^FFFFFF ^000000 Ну ж бо, Морріфен у біді!
+Where is it?!	Де воно?!
+Okay, good, you brought	Гаразд, добре, ти приніс
+it. Huh. This isn't a lot of	його. Гм. Небагато
+Red Plant Stem Powder,	Red Plant Stem Powder,
+but this should do. Alright,	але має вистачити. Гаразд,
+let's see if it works now.	подивимося, чи тепер подіє.
+^3355FFDono sprinkles the	^3355FFДоно насипає
+red powder into the	червоний порошок у
+glass of blue water.	склянку синьої води.
+The liquid immediately	Рідина одразу
+becomes red.^000000	червоніє.^000000
+Great, the medicine is	Чудово, ліки
+finally ready! By the way,	нарешті готові! До речі,
+how is Makkie doing? I know	як там Маккі? Я знаю,
+he's got a big mouth, so did	він той ще балакун, тож
+he tell you anything stupid?	він не наговорив тобі дурниць?
+Er, he did mention that	Е-е, він згадав, що
+both you and Morriphen used	ви з Морріфеном колись
+to work together for Rekenber.	разом працювали в Rekenber.
+He did, huh? Yeah, that's	Так і є, га? Так, це
+true. Morriphen and I used	правда. Ми з Морріфеном колись
+to be researchers... those	були дослідниками... то
+were the best damn days	були найкращі, чорт забирай, дні
+of my life. Afterwards, it	мого життя. Потім
+pretty much went downhill.	усе покотилося донизу.
+Oh, hell yeah. That dumb	О, ще б пак. Той дурний
+romanticist Morriphen caused	романтик Морріфен наробив
+huge trouble for the company.	компанії величезних проблем.
+It's pretty much his fault that	Через нього, по суті,
+I got fired from Rekenber.	мене й вигнали з Rekenber.
+Grr! Let's not talk about it!	Гррр! Не будемо про це!
+Just thinking about what	Як тільки згадаю,
+happened makes me so angry!	що сталося, аж злість бере!
+I swear, I'd kill him if he wasn't my best friend! Ah, speaking	Клянуся, я б убив його, якби він не був моїм найкращим другом! А, до речі
+of which, you better get this	про нього, тобі краще віднести ці
+medicine to Morriphen now!	ліки Морріфену зараз!
+Right, and don't	Так, і не
+mention anything	кажи йому нічого
+I said to him, willya?	з того, що я сказав, гаразд?
+If he gets upset, and	Якщо він засмутиться й
+stresses himself to death,	доведе себе до смерті,
+my work will be for nothing.	моя робота буде марною.
+Whoa, what are you still	Ого, що ти досі
+doing here?! Hurry and	тут робиш?! Швидше
+get that medicine over to	неси ці ліки
+Morriphen, or he'll die soon!	Морріфену, бо він скоро помре!
+Oh, hey, do you know	О, гей, ти знаєш,
+how Morriphen's doing?	як там Морріфен?
+Tell that jerk to come	Скажи тому придуркові заходити
+by more often. He's the	частіше. Він
+only guy that can offer me	єдиний, хто може скласти мені
+a decent challenge at chess...	гідну конкуренцію в шахах...
+Hey, store's closed!	Гей, крамниця зачинена!
+I'll open when I feel	Відчиню, коли захочу,
+like it, so until then,	тож доти я
+I'm not selling you	нічого тобі не
+anything! Now, scram!	продаю! А тепер забирайся!
+[Makkie]	[Маккі]
+Hi, I'm here to get	Привіт, я прийшов по
+some Red Plant Stem	Red Plant Stem
+Powder for Dono. It's	Powder для Доно. Це
+pretty important, actually.	досить важливо, власне.
+Ah, I see. He must need	А, зрозуміло. Йому, мабуть, треба
+it to prepare medicine for	приготувати ліки для
+Morriphen and Siria, am	Морріфена й Сірії,
+I right? Okay, just give me	я правий? Гаразд, дай мені
+a moment. While you're waiting,^FFFFFF ^000000 go ahead and relax, look around...	хвилинку. Поки чекаєш,^FFFFFF ^000000 розслабся, роззирнися...
+^3355FFMakkie sifted the powder	^3355FFПоки Маккі пересипав порошок
+into a bag for you, you see	у мішечок для тебе, ти бачиш
+a picture of Makkie, Dono,	на столі фото Маккі, Доно
+and Morriphen wearing white	й Морріфена в білих
+lab coats on the table.^000000	лабораторних халатах.^000000
+Oh, that? Yeah, that was	О, це? Так, це
+taken when Dono, Morriphen	сфотографовано, коли ми з Доно, Морріфеном
+and I worked for the	працювали в
+Rekenber Corporation. I know	Rekenber Corporation. Знаю,
+they look eccentric, but they're really good guys, trust me.	вони здаються диваками, але вони справді хороші хлопці, повір.
+Yeah, I used to work under	Так, я, власне, працював під
+Dono, actually. He was head	керівництвом Доно. Він очолював
+of the Genetic Engineering	Відділ Генної
+Department, and Morriphen	Інженерії, а Морріфен
+was doing other research.	займався іншими дослідженнями.
+Those were some good times.	То були гарні часи.
+Suddenly, me, Dono, and	Аж раптом мене, Доно й
+everyone else working under	усіх, хто працював під
+him was just fired! I was new	його керівництвом, просто звільнили! Я був новеньким
+at the time, so I was only able	тоді, тож дізнався
+to learn why we were fired much	причину звільнення набагато
+later than everyone else.	пізніше за всіх.
+It turns out that there	Виявилося, що
+was a fire, possibly arson,	в генетичних лабораторіях Rekenber
+in the Rekenber genetic labs.	сталася пожежа, можливо, підпал.
+Dono assumed full responsibility, though everyone who worked for	Доно взяв на себе повну відповідальність, хоча всі, хто працював під
+him just knows he didn't do it.	його керівництвом, знають, що це не він.
+So that's how we ended	Ось так ми й
+up at our current jobs.	опинилися на нинішніх роботах.
+Strangely enough, Morriphen	Дивно, але Морріфен
+disappeared at the same time.	зник у той самий час.
+I don't know what happened to^FFFFFF ^000000 him since our days at Rekenber...	Я не знаю, що з ним сталося^FFFFFF ^000000 відтоді, як ми працювали в Rekenber...
+Anyway, when Morriphen	Хай там як, коли Морріфен
+showed up again, he ended up	знову з'явився, йому
+needing the medicine we're	знадобилися ліки, які ми
+making. I sure wish I had a	робимо. Хотів би я мати
+best friend like Dono or	такого найкращого друга, як Доно чи
+Morriphen. Those two are close.	Морріфен. Ці двоє дуже близькі.
+Yeah, Dono sure is a nice guy.	Так, Доно справді хороший хлопець.
+He even helped me get this job~	Він навіть допоміг мені влаштуватися на цю роботу~
+Anyway, if you see him, or if	Хай там як, якщо його побачиш або
+you visit Morriphen, please	навідаєш Морріфена, будь ласка,
+give them my regards. Here you	передай їм від мене вітання. Ось,
+are: Red Plant Stem Powder.	тримай: Red Plant Stem Powder.
+^3355FFYou receive a small bag	^3355FFТи отримуєш маленький мішечок
+of Red Plant Stem Powder.^000000	Red Plant Stem Powder.^000000
+Oh! Thanks so much	О! Щиро дякую
+for the powder. Now,	за порошок. Тепер
+I better hurry and give	мені треба швидше віддати
+this to Dono. Goodbye~	його Доно. Бувай~
+Gosh, I'm so bored~	Ох, як мені нудно~
+I wouldn't even mind	Я навіть не був би проти
+having some work to do.	мати якусь роботу.
+Hm? Shouldn't you hurry	Гм? Хіба тобі не варто поспішити
+and get that bag of Red	й віднести той мішечок Red
+Plant Stem Powder to	Plant Stem Powder
+Dono as soon as you can?	Доно якнайшвидше?
+Hey, have you seen	Гей, ти бачив
+Morriphen and Dono	Морріфена й Доно
+lately? I hope they're	останнім часом? Сподіваюся, у них
+doing alright. Maybe	усе гаразд. Може,
+I should go see them	мені варто скоро до них навідатися,
+soon, for old time's sake.	згадати старі часи.
+Hey, welcome to the	Гей, ласкаво просимо до
+Lighthalzen Pub. Relax,	Пабу Lighthalzen. Розслабся
+and make yourself at home~	й почувайся як удома~
+[Shede]	[Шеде]
+Yay~ are you talking to me? Yay!	Ура~ ти до мене? Ура!
+Hey, are you from a different city? Wow, nice to see you!	Гей, ти з іншого міста? Ого, рада тебе бачити!
+Ever since the airport was built, Hugel has been so busy to welcome tourists and adventurers.	Відколи збудували аеропорт, Hugel так зайнятий прийомом туристів і шукачів пригод.
+I am kind of surprised to see Hugel being so crowded like this,	Мене трохи дивує, що в Hugel так людно,
+but I think that this is a good change for this town.	але, думаю, для цього містечка це добра зміна.
+At the same time, I have so many customers to serve...	Водночас у мене стільки клієнтів...
+In fact, I don't even have a time to cht-chat, hohoho.	Власне, мені навіть ніколи погомоніти, хо-хо-хо.
+I will leave you alone	Не заважатиму тобі
+Oh~ how kind of you! Thank you so much~	О~ як мило з твого боку! Щиро дякую~
+Then can I ask you a favor?	Тоді можна попросити тебе про послугу?
+Uncle Hollun's birthday is coming,	Скоро день народження дядька Голлуна,
+so I want to make "^3131FFMushroom Flavor Cookies^000000" for him.	тож я хочу спекти для нього «^3131FFПечиво з грибним смаком^000000».
+Unfortunately, I am short of the most important ingredient, the Mushrooms.	На жаль, мені бракує найважливішого інгредієнта — Грибів.
+Ordinary mushrooms don't smell that good, but	Звичайні гриби пахнуть не дуже, але
+"^3131FFMoks Mushrooms^000000" which only grow in Hugel have such appetizing scent.	«^3131FFMoks Mushroom^000000», що ростуть лише в Hugel, мають такий апетитний аромат.
+So, when they are added to cookies, they enhance the taste of cookies so much better.	Тож коли їх додати в печиво, воно стає набагато смачнішим.
+Can you please go gather "^3131FF5 Moks Mushroom Solution^000000" from "^3131FFMoks Mushrooms^000000"?	Чи не збереш, будь ласка, «^3131FF5 Moks Mushroom Solution^000000» із «^3131FFMoks Mushroom^000000»?
+You will find the mushrooms in fields near Hugel.	Гриби знайдеш у полях біля Hugel.
+I hope that you will bring their solution as quickly as you can!	Сподіваюся, ти принесеш їхній розчин якнайшвидше!
+In fact, Agette and I am competing with each other for the Hugel's best cookie master position.	Власне, ми з Ажетт змагаємося за звання найкращого майстра печива в Hugel.
+Becoming the best cookie mater is not an easy thing to achieve.	Стати найкращим майстром печива нелегко.
+Everyone can have the best ingredients and the best cooking utensils,	Кожен може мати найкращі інгредієнти й найкраще кухонне начиння,
+but that doesn't mean that they can become the best cookie masters.	але це не означає, що кожен стане найкращим майстром печива.
+You need to know how to harmonize your skills and your senses	Треба вміти поєднувати свою майстерність і чуття,
+to make the most delicious cookies.	щоб пекти найсмачніше печиво.
+I dare to say that my cookies are the best.	Смію сказати, що моє печиво найкраще.
+However, Agette is also a professional cookie baker.	Проте Ажетт теж професійна пекарка.
+If I hear her name while baking,	Якщо я чую її ім'я, поки печу,
+it makes me shake my hands in anxiety	у мене від хвилювання трусяться руки,
+so that I make a mistake to measure the right amount of ingredients.	і я помиляюся, відмірюючи потрібну кількість інгредієнтів.
+That explains how good she is at baking cookies.	Ось наскільки вона вправно пече печиво.
+Still, I am a proud cookie baker, and	І все ж я горда пекарка, і
+I can hear a voice from deep inside of me saying	я чую голос із глибини душі, що каже,
+that I cannot be beat by her!	що вона мене не переможе!
+Can you hear that?	Чуєш?
+Can you hear my inner fighting spirit as a cookie baker?	Чуєш мій внутрішній бойовий дух пекарки?
+I am going to compete with her	Згодом я змагатимуся з нею
+for the Hugel's best cookie mater position after a while.	за звання найкращого майстра печива в Hugel.
+So, I have been doing my best in practicing my skills to win her!	Тож я щосили тренуюся, щоб її перемогти!
+There were many obstacles in my way to become the best cookie baker.	На моєму шляху до звання найкращої пекарки було багато перешкод.
+But, see? I am still here, alive and kicking! I will never give up! In that sense..	Але бачиш? Я досі тут, жива й бадьора! Я ніколи не здамся! У цьому сенсі..
+I am going to challenge on baking ^FF0000Clam Cookies^000000 today!	Сьогодні я спробую спекти ^FF0000Печиво з молюсками^000000!
+I am going to make them taste tangy and unique. I am sure that they will be a great sucess!	Я зроблю його пікантним і незвичайним. Певна, воно матиме великий успіх!
+When you go to the beach, 	Коли підеш на пляж,
+you will find clams near the ferry.	знайдеш молюсків біля пристані.
+Please gather ^3131FF5 Clam Flesh^000000 from the clams.	Будь ласка, збери ^3131FF5 Clam Flesh^000000 з молюсків.
+In fact, I gave my heart to a gentleman.	Власне, я віддала серце одному джентльменові.
+I think that the time has come to let him know	Думаю, настав час дати йому знати,
+how I feel about him.	що я до нього відчуваю.
+So, I decided to bake special cookies called...	Тож я вирішила спекти особливе печиво під назвою...
+...... ^3131FFDevil's Cookies^000000!	...... ^3131FFDevil's Cookies^000000!
+Devil's Cookies?	Devil's Cookies?
+Yes, Devil's Cookies.	Так, Devil's Cookies.
+When you go outside of Hugel, you will find "^3131FFMoks Bugs^000000"	Коли вийдеш за межі Hugel, знайдеш «^3131FFMoks Bug^000000»,
+hiding in the bushes. They breed in this season, so they are plump with eggs.	що ховаються в кущах. У цю пору вони розмножуються, тож повні ікри.
+When you stew their shells and use the broth to kneed flour,	Якщо зварити їхні панцирі й замісити борошно на цьому відварі,
+you can make fresh and crunch cookies.	вийде свіже й хрустке печиво.
+Devil's Cookies are so delicious, so they are rumored to dazzle the eaters with	Devil's Cookies такі смачні, що, кажуть, засліплюють тих, хто їх їсть,
+the mysteriously crunch texture and the sweetness, and to allure them to hell without them knowing.	загадковою хрусткістю й солодкістю й непомітно заманюють їх у пекло.
+Ah~ I hope that he will like them...	Ах~ Сподіваюся, вони йому сподобаються...
+Would you please help me to bake the cookies? I need 5 Moks Bug Shells~	Чи не допоможеш мені спекти печиво? Мені потрібно 5 Moks Bug Shell~
+'......I am confused...Does she love him or hate him?'	«......Я спантеличений...Вона його кохає чи ненавидить?»
+No, it is fine. Somehow I needed a break, hohoh!	Ні, нічого. Мені якраз треба було перепочити, хо-хо!
+Please pick up "^3131FF5 Clams^000000" from a fish trap in the ferry.	Будь ласка, візьми «^3131FF5 Clam^000000» з пастки для риби на пристані.
+Please bring "^3131FF5 Moks Bug Shells^000000" from outside of Hugel.	Будь ласка, принеси «^3131FF5 Moks Bug Shell^000000» з-за меж Hugel.
+Oh! You came back earlier than I thought.	О! Ти повернувся раніше, ніж я думала.
+Now, I can bake the Mushroom Flavor Cookies for uncle Hollun.	Тепер я можу спекти Печиво з грибним смаком для дядька Голлуна.
+Now, I can bake the best cookies of mine and compete with Agette!	Тепер я можу спекти своє найкраще печиво й позмагатися з Ажетт!
+Now, I can bake Devil's Cookies to confess my love to the gentleman.	Тепер я можу спекти Devil's Cookies, щоб освідчитися джентльменові.
+(If he knew what ingredients she used for the cookies,)	(Якби він знав, із чого вона спекла печиво,)
+(I am pretty sure that at least he will remember her face to avoid next time...)'	(я майже певен, що він принаймні запам'ятав би її обличчя, щоб наступного разу уникати...)»
+Have you seen Mr. Herico?	Ти бачив пана Геріко?
+He is a lonesome old man who is staying at Hugel Inn.	Це самотній старий, що живе в Готелі Hugel.
+If you have some time, why don't you go spend some time with him?	Якщо матимеш час, чому б тобі не провести з ним трохи часу?
+I know that he will appreciate it.	Я знаю, він це оцінить.
+So, how do you like Hugel?	То як тобі Hugel?
+It is a peaceful village, isn't it?	Мирне село, правда?
+Mr. Herico has an impediment in movement, so he usually stays in his room.	Пан Геріко погано ходить, тож зазвичай сидить у своїй кімнаті.
+Please go spend some time with him. I know that he will appreciate it.	Будь ласка, проведи з ним трохи часу. Я знаю, він це оцінить.
+[Herico]	[Геріко]
+Why don't you go take some load off your shoulder first, and come back?	Чому б тобі спершу не скинути частину ноші, а потім повернутися?
+The weather is beautiful today. *Sigh* But my body aches too badly to go out...	Сьогодні чудова погода. *Зітхає* Але тіло так болить, що не можу вийти...
+Shede?	Шеде?
+Ah, hello. I heard that recently an airport was built in this town. So, are you from a different city?	А, привіт. Я чув, що нещодавно в цьому місті збудували аеропорт. То ти з іншого міста?
+I like to see new things...although I don't like this chilly wind.	Я люблю бачити нове...хоча цей холодний вітер мені не до вподоби.
+How do you like Hugel?	Як тобі Hugel?
+It is a peaceful and beautiful village, although I can tell that it is experiencing a change.	Це мирне й гарне село, хоча я бачу, що воно змінюється.
+Everyone looks happy, and they feel very different than people in the other areas.	Усі здаються щасливими, і вони дуже відрізняються від людей в інших місцях.
+So I feel like that I am in a different land.	Тож мені здається, що я в іншій країні.
+Everyone has worries and happyness at the same time.	У кожного водночас є і турботи, і щастя.
+You must have travelled many cities of this country,	Ти, мабуть, мандрував багатьма містами цієї країни
+and have figured out many things on your own.	й багато чого збагнув сам.
+I am not so sure.	Не певен.
+I think that my senses are still working fine.	Думаю, моє чуття ще працює добре.
+People's eyes tell many things to me.	Очі людей багато чого мені кажуть.
+Your eyes are telling me your admiration and astonishment	Твої очі розповідають мені про твоє захоплення й подив
+toward what you have seen in Hugel,	тим, що ти побачив у Hugel,
+which is a totally different experience for you.	бо це зовсім новий для тебе досвід.
+People of Hugel don't question anyone.	Люди Hugel нікого не розпитують.
+It is an unwritten law of this village.	Це неписаний закон цього села.
+That is why I could have been resting in this village without worries.	Тому я й міг спокійно відпочивати в цьому селі.
+However, as I see you, I suddenly have an urge to ruminate on my past	Проте, дивлячись на тебе, я раптом відчуваю потяг поміркувати про своє минуле,
+that I have never spoken to anyone.	про яке я нікому не розповідав.
+May I have a moment of your time, if you don't mind?	Чи не приділиш мені хвилинку, якщо не проти?
+Perhaps we will learn something from each other's story.	Можливо, ми чогось навчимося з історій одне одного.
+Then I guess that you have not been deeply impressed by this country.	Тоді, мабуть, ця країна тебе не дуже вразила.
+Haha, alright, that's fine.	Ха-ха, гаразд, нічого.
+Oh, am I not?	О, хіба ні?
+Haha, I am sorry for hazarding a conjecture.	Ха-ха, вибач, що наважився на здогадку.
+Hmm...can you tell me your name once again?	Гм...скажеш своє ім'я ще раз?
+However, before I tell you my stories, I would like to ask you something. Do you mind?	Проте перш ніж розповісти свої історії, я хотів би дещо тебе спитати. Не проти?
+As you see, ever since an airport was built in this Hugel, many strangers are coming in and going out this village.	Як бачиш, відколи в Hugel збудували аеропорт, у це село приїжджає й виїжджає багато чужинців.
+It may be a good change for Hugel, so that more people will know about its existence.	Може, це добра зміна для Hugel, щоб більше людей дізналися про його існування.
+However, I have this bad feeling about the airport and airships.	Проте в мене погане передчуття щодо аеропорту й повітряних кораблів.
+I do not think that this country is not extending their airlines only for the transportation purposes.	Не думаю, що ця країна розширює свої авіалінії лише заради перевезень.
+Did you know that more and more people are using the ferry after the airport was built?	Ти знав, що відколи збудували аеропорт, дедалі більше людей користується поромом?
+Can't you see the reason of my doubt?	Хіба не бачиш причини моїх сумнівів?
+Please find out the secret about the airship and the island.	Будь ласка, з'ясуй таємницю повітряного корабля й острова.
+Then I will tell you my stories.	Тоді я розповім тобі свої історії.
+I hope that you will do your best to find out the secret.	Сподіваюся, ти щосили постараєшся розкрити таємницю.
+Welcome back. I have been waiting for you with eager anticipation to hear about the secret.	З поверненням. Я з нетерпінням чекав, щоб почути про таємницю.
+Now, please tell me what you have found out.	А тепер, будь ласка, розкажи, що ти з'ясував.
+- You told him what you have seen and heard from the Odin Shirine, -	- Ти розповів йому, що бачив і чув в Odin Shrine, -
+- such as Giantes, Ymir's Heart and Rekenber. -	- зокрема про Giantes, Ymir's Heart і Rekenber. -
+Rekenber...So, they have expanded	Rekenber...Отже, вони поширили
+their power even to this small village, Hugel.	свою владу навіть на це маленьке село, Hugel.
+Do you know about them?	Ви про них знаєте?
+Of course, I know them too well.	Звісно, я знаю їх надто добре.
+Thank you so much for your effort.	Щиро дякую за твої зусилля.
+I am afraid that your dangerous journey has not been ended.	Боюся, твоя небезпечна подорож ще не скінчилася.
+Well, this is time for me to tell you my story.	Що ж, тепер мені час розповісти свою історію.
+I hope that you will enjoy it.	Сподіваюся, вона тобі сподобається.
+Hmm...I don't know where to start.	Гм...не знаю, з чого почати.
+As you know, we have bionic machines called	Як ти знаєш, у нас є біонічні машини під назвою
+^FF0000Guardians^000000.	^FF0000Guardian^000000.
+We are using Guardians to protect important facilities	Ми використовуємо Guardian, щоб охороняти важливі об'єкти
+or to avoid meaningless murders.	чи уникати безглуздих убивств.
+Have you ever thought about how the people in old times	Ти колись замислювався, як люди в давні часи
+would protect their important facilities without guardians?	охороняли важливі об'єкти без guardian?
+Perhaps, they hired many men to do that?	Може, наймали багато людей?
+For the longest time, Schwaltzvalt Republic had had	Дуже довго в Республіці Schwartzvald були
+^3131FFMercenary Soldiers^000000 who exchanged their lives	^3131FFНаймані Солдати^000000, що міняли свої життя
+with the good money, and they used to take care of	на добрі гроші й колись виконували
+all the dirty jobs in the past.	всю брудну роботу.
+They lost their jobs when Rekenber successfully invented and publicized guardians.	Вони втратили роботу, коли Rekenber успішно винайшла й представила guardian.
+Guardians were made for humans, but sadly it was the worst thing that could happen to them.	Guardian створили для людей, але, на жаль, для них це було найгірше, що могло статися.
+As they lost their jobs to guardians, they rose in rebellion called ^FF0000Mercenary Rebellion^000000.	Утративши роботу через guardian, вони підняли повстання під назвою ^FF0000Повстання Найманців^000000.
+This Mercenary Rebellion was greatly responded to by the public.	Повстання Найманців знайшло великий відгук у суспільстві.
+However, they lost people's trust by choosing ^3131FFa violent method^000000	Проте вони втратили довіру людей, обравши ^3131FFнасильницький шлях^000000
+to fight, instead of appealing to the public in a convincible way.	боротьби, замість того щоб переконливо звернутися до суспільства.
+In other words, they lost their game by making a critical mistake.	Іншими словами, вони програли, припустившись критичної помилки.
+Ever since their rebellion was failed,	Відколи їхнє повстання зазнало поразки,
+survivors of the rebellion have disappeared beyond history.	ті, хто вижив, зникли з історії.
+Not only that, they held a fight with guardians in	Мало того, вони билися з guardian у
+^FF0000the Sage Varmunt's birthplace^000000	^FF0000рідному домі Мудреця Вармунта^000000,
+which was our proud national treasure!	що був нашим гордим національним скарбом!
+So the house was completely destroyed by the battle, and	Тож будинок повністю зруйнували в бою, і
+since then, no one knows where Sage Varmunt is.	відтоді ніхто не знає, де Мудрець Вармунт.
+Sage Varmunt.....!	Мудрець Вармунт.....!
+Oh...I must have been really upset about it.	О...мабуть, я справді через це засмутився.
+To be honest with you,	Чесно кажучи,
+Sage Varmunt is partially responsible on guardians.	Мудрець Вармунт частково відповідальний за guardian.
+You know that he was the one	Знаєш, це він
+who created their motive power.	створив їхню рушійну силу.
+It is riduculous that the mercenary soldiers were trying to	Смішно, що наймані солдати намагалися
+make their revenge on Sage Varmunt	помститися Мудрецеві Вармунту
+for inventing guardians, you know.	за винахід guardian, знаєш.
+But, it is understandable because they lost their jobs to guardians.	Але це зрозуміло, бо вони втратили роботу через guardian.
+I heard about the Mercenary Rebellion after everything was ended,	Я почув про Повстання Найманців, коли все вже скінчилося,
+so there was nothing that I could do about Sage Varmunt.	тож нічого не міг зробити для Мудреця Вармунта.
+He disappeared, and I couldn't figure out more	Він зник, і я не зміг дізнатися більше,
+than what I found from his birth place...so...	ніж те, що знайшов у його рідному домі...тож...
+I came to Hugel and settled down here.	Я приїхав у Hugel і оселився тут.
+I tried to find at least a little bit of his documents from his laboratory...	Я намагався знайти хоч трохи його документів у лабораторії...
+but everything was gone...huh?	але все зникло...га?
+Hold on, I just remember something very important!	Стривай, я щойно згадав щось дуже важливе!
+Where are all of his research documents?	Де всі його дослідницькі документи?
+No...did mercenary soldiers took them or...possibly dispose them?	Ні...невже наймані солдати їх забрали чи...можливо, знищили?
+Damn it! I am so stupid! Grrr...	Чорт забирай! Який я дурень! Гррр...
+How couldn't I think about this earlier?	Як я не подумав про це раніше?
+I have to take a long time to remember everything	Мені знадобиться багато часу, щоб пригадати все
+about the incident, but you must understand	про той випадок, але ти маєш розуміти,
+that this is an extremely important matter.	що це надзвичайно важлива справа.
+Mercenary Rebellion was a huge issue back then.	Повстання Найманців тоді було величезною подією.
+Hopefully, there will be at least one news reporter	Сподіваюся, знайдеться хоч один репортер,
+who remembers about the rebellion.	що пам'ятає про повстання.
+Please go to Lighthalzen and find a news reporter	Будь ласка, іди в Lighthalzen і знайди репортера,
+who still remembers about the rebellion.	що досі пам'ятає про повстання.
+If you find him, please ask him if he knows whereabouts of the rebellion survivors,	Якщо знайдеш його, спитай, чи знає він, де ті, хто вижив після повстання,
+so that you can find out what happened to Sage Varmunt and his research documents.	щоб ти зміг з'ясувати, що сталося з Мудрецем Вармунтом і його дослідницькими документами.
+Did you find Sage Varmunt's research documents?	Ти знайшов дослідницькі документи Мудреця Вармунта?
+Well, about the documents...	Що ж, щодо документів...
+I ate them.	Я їх з'їв.
+Rekenber has taken them into their possession.	Rekenber забрала їх собі.
+Hahaha! That's funny!	Ха-ха-ха! Смішно!
+No, it is not funny.	Ні, не смішно.
+Then...SPIT THEM OUT!	Тоді...ВИПЛЮНЬ ЇХ!
+SPIT THEM OUT!	ВИПЛЮНЬ ЇХ!
+I SAID, SPIT THEM OUUUUUT!	Я СКАЗАВ, ВИПЛЮНЬ ЇХ НАЗО-О-О-ВНІ!
+Err...I was just kidding...	Е-е...я просто жартував...
+Haha, the first part was funny,	Ха-ха, перша частина була смішна,
+but the second part was kind of scary, you know?	а друга трохи страшна, знаєш?
+So, tell me, where are all of his research documents?	То скажи, де всі його дослідницькі документи?
+It was expected.	Цього слід було очікувати.
+What do you have in mind?	Що ви задумали?
+First, I think that I should inform you about my true identity.	Спершу, думаю, мені слід розкрити тобі, хто я насправді.
+I may now be an old man whose days are numbered,	Може, тепер я старий, чиї дні полічені,
+but I used to work at ^3131FFthe Ymir's Heart imitation research department	але колись я працював у ^3131FFвідділі досліджень імітації Ymir's Heart
+ in Regenschirm laboratory^000000 under Sage Varmunt's supervision.	 у лабораторії Regenschirm^000000 під керівництвом Мудреця Вармунта.
+You look very surprised.	Ти здаєшся дуже здивованим.
+Does it mean that you are the one	Отже, це ви
+who created the Ymir's Heart imitation?	створили імітацію Ymir's Heart?
+Well, I was a mere assistant of Sage Varmunt,	Що ж, я був лише помічником Мудреця Вармунта,
+so I can't say that I created it.	тож не можу сказати, що створив її.
+Rekenber has been secretly gathering ^FF0000Ymir's Heart Pieces^000000.	Rekenber таємно збирає ^FF0000Ymir's Heart Piece^000000.
+They are very obsessed with Ymir's Heart Pieces,	Вони дуже одержимі Ymir's Heart Piece,
+and I guess that it is because of the enormous power that the heart pieces possess within..	і, мабуть, через величезну силу, яку ці уламки серця містять у собі..
+However, the power of the original heart pieces	Проте сила справжніх уламків серця
+are too strong for humans to control.	надто велика, щоб люди могли її контролювати.
+Thus, it is not fiseable to manipulate the power	Тож використовувати цю силу
+as energy sources.	як джерело енергії неможливо.
+That is why ^3131FFthe imitations of Ymir's Heart	Тому й створили ^3131FFімітації Ymir's Heart
+Pieces^000000 have been created.	Piece^000000.
+We, researchers including Sage Varmunt, endeavoured	Ми, дослідники разом із Мудрецем Вармунтом, доклали
+our effort in studying and analyzing the revolutionary energy source	всіх зусиль, вивчаючи й аналізуючи це революційне джерело енергії
+And our effort has gained a fruitful result; the Imitations of Ymir's Heart Piece.	І наші зусилля дали плідний результат — Імітації Ymir's Heart Piece.
+With the invention, we could create guardians.	Завдяки цьому винаходу ми змогли створити guardian.
+We were so happy for the fact that we	Ми були такі щасливі, що
+finally made our dream come true.	нарешті здійснили свою мрію.
+But, Sage Varmunt was against the idea of using guardians	Але Мудрець Вармунт був проти використання guardian
+for militant purposes, and I heard that he also participated	у військових цілях, і я чув, що він також брав участь
+in the Mercenary Rebellion.	у Повстанні Найманців.
+- You told him what you knew about the Mercenary Rebellion. -	- Ти розповів йому, що знаєш про Повстання Найманців. -
+Hmm...now I see.	Гм...тепер зрозуміло.
+After we succeeded in creating the imitations of Ymir's Heart Piece,	Після того як нам вдалося створити імітації Ymir's Heart Piece,
+Sage Varmunt looked pretty depressed for some reason.	Мудрець Вармунт чомусь здавався досить пригніченим.
+After all, he left the laboratory and said that ^3131FFby him	Зрештою він покинув лабораторію й сказав, що ^3131FFякщо він
+staying with Regenschirm laboratory	залишиться в лабораторії Regenschirm,
+will make everyone miserable^000000.	усі будуть нещасні^000000.
+I still don't figure out why he said that.	Я досі не розумію, чому він так сказав.
+He was a really great scholar.	Він був справді великим ученим.
+He always tried to use his knowledge in science for humankind.	Він завжди намагався використовувати свої наукові знання на благо людства.
+As expected, after Sage Varmunt left Regenschirm,	Як і слід було чекати, після того як Мудрець Вармунт покинув Regenschirm,
+almost every research process started stagnating.	майже всі дослідження почали буксувати.
+Even many projects were canceled or postponed.	Багато проєктів навіть скасували чи відклали.
+The upper management were threatened by the phenomenon,	Керівництво налякало це явище,
+so they yelled at people to ^FF0000continue	тож вони кричали на людей, щоб ^FF0000продовжували
+with their research by all means^000000.	дослідження будь-якою ціною^000000.
+They even allowed people to experiment	Вони навіть дозволили людям ставити досліди
+on anything that is alive.	на будь-чому живому.
+That gave me a reason to leave Regenschirm.	Це дало мені причину покинути Regenschirm.
+Rekenber will do anything to achieve their goals.	Rekenber піде на все, щоб досягти своїх цілей.
+They have become too powerful to just be considered a big corporation.	Вони стали надто могутніми, щоб вважатися просто великою корпорацією.
+That was why they founded the "Bio Lab"	Тому вони й заснували «Bio Lab»,
+in order to continue with their research without Sage Varmunt.	щоб продовжувати дослідження без Мудреця Вармунта.
+What? "Bio Lab"? I didn't image that they could	Що? «Bio Lab»? Я й уявити не міг, що вони
+even think of that! I can't express enough of my resentment toward them!	навіть таке задумають! Не можу висловити всього свого обурення!
+Science is to benefit humankinds,	Наука має приносити користь людству,
+not to harm them. I think that something must be done.	а не шкоду. Думаю, треба щось робити.
+Can you bring me a glass of water?	Можеш принести мені склянку води?
+Can you guess what I am thinking right now?	Здогадуєшся, про що я зараз думаю?
+I am thinking about ^3131FFdestroying Regenschirm^000000.	Я думаю про ^3131FFзнищення Regenschirm^000000.
+Rekenber has become as powerful as this Schwaltzvalt Republic.	Rekenber стала такою ж могутньою, як ця Республіка Schwartzvald.
+I don't think that I could destroy the entire corporation.	Не думаю, що я зміг би знищити всю корпорацію.
+But even if I could, it could also lead to the fall of my country,	А якби й зміг, це могло б призвести до падіння моєї країни,
+because that's who big Rekenber means to this country.	бо ось що велика Rekenber означає для цієї країни.
+So, instead, I am thinking to destroy "Regenschirm".	Тож натомість я думаю знищити «Regenschirm».
+Because the laboratory may not be as big as the corporation,	Бо лабораторія, може, й не така велика, як корпорація,
+but at the same time, it has a great meaning to them.	але водночас має для них велике значення.
+I want to stop their inhumane and dangerous practice in research.	Я хочу зупинити їхні нелюдські й небезпечні досліди.
+...*Sigh*...Unfortunately, I do not possess any power to	...*Зітхає*...На жаль, у мене немає сили,
+proceed with my plan. Thus, I need your help, desperately.	щоб здійснити мій план. Тож мені вкрай потрібна твоя допомога.
+Let me hear your opinion.	Дай почути твою думку.
+Will you join me in destroying Regenschirm?	Ти приєднаєшся до мене, щоб знищити Regenschirm?
+Sorry, I won't.	Вибачте, ні.
+Yes, I will.	Так, приєднаюся.
+I respect your decision since this is not something	Я поважаю твоє рішення, бо це не те,
+that is okay for you to make a quick judgement.	що можна вирішувати поспіхом.
+I appreciate everything that you have done for me so far.	Я ціную все, що ти досі для мене зробив.
+And if you change your mind, feel free to come back any time.	І якщо передумаєш, повертайся будь-коли.
+I knew that you are too righteous to	Я знав, що ти надто справедливий, щоб
+neglect lies and injustice.	миритися з брехнею й несправедливістю.
+I have seen that through your eyes.	Я бачив це у твоїх очах.
+I don't know how much we can achieve with this mission,	Не знаю, чого ми зможемо досягти цією місією,
+but it is very meaningful for us to at least try.	але дуже важливо бодай спробувати.
+Let's discuss further what we should do.	Обговорімо далі, що нам робити.
