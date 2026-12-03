@@ -105057,3 +105057,303 @@ I got you a request named ^880088Suspicious Food^000000. You can check details o
 Zargon is very popular among the residents here. It's a beautiful, round shaped ball and can be used as a adhesive when its powder is mixed with water.	Zargon дуже популярний серед тутешніх мешканців. Це гарна кругла кулька, а її порошок, змішаний із водою, можна використовувати як клей.
 Heard that it's very common material from the adventurers' land. Would you get some? It will be enough with 26 Zargons.	Чув, що в землі шукачів пригод це дуже поширений матеріал. Дістанеш трохи? Вистачить 26 Zargon.
 I got you a request named ^880088Useful Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Корисний матеріал^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+Please get 13 Solid shells which can be obtained from Centipede and Centipede Larva. It will be very useful for the repair work.	Будь ласка, дістань 13 Solid Shell, які можна отримати з Centipede та Centipede Larva. Вони дуже знадобляться для ремонту.
+I got you a request named ^880088Essential Material for Construction^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Необхідний будівельний матеріал^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+You need to get 16 Strong vines which can be got from nepenthes. It's a vital material for building repair work.	Тобі треба дістати 16 Strong Vine, які можна отримати з nepenthes. Це життєво важливий матеріал для ремонту будівель.
+I got you a request named ^880088Essential Material for Construction 2^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Необхідний будівельний матеріал 2^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The guard need many sharp leaves for a decoration reason. Some other adventurers started searching them.	Варті для прикрас потрібно багато гострого листя. Деякі інші шукачі пригод уже почали його шукати.
+They need pretty many quantity of the leaves so they want 26 sharp leaves from you. I know it's hard. Wish you good luck!	Листя потрібно досить багато, тож від тебе хочуть 26 гострих листків. Знаю, це важко. Удачі!
+I got you a request named ^880088Decoration arrangement^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Оформлення прикрас^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The pub owner is in trouble due to many adventurers from outside.	У власника пабу клопіт через багатьох шукачів пригод ззовні.
+He wishes to have an utensil which can be used simply and instantly, something like a wide leaf.	Він хоче посуд, яким можна користуватися просто й швидко, щось на кшталт широкого листка.
+I got you a request named ^880088Instant Receptacle^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Посуд на швидку руку^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+There have been couple of attacks in mine. It must be those Nepenthes that were trying to attack miners.	У шахті було кілька нападів. Мабуть, це Nepenthes намагалися напасти на шахтарів.
+In order to make the medicine, we need 16 brown roots. Find and bring them.	Щоб зробити ліки, нам потрібно 16 бурих коренів. Знайди й принеси їх.
+I got you a request named ^880088Not enough medicine^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Бракує ліків^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+The pub owner came by and blamed and blamed about the big appetite of you guys.	Заходив власник пабу й усе нарікав на великий апетит вашого брата.
+He said he has no more stock of honey and fruits. 2 jugs of honey will be enough to soothe him.	Каже, у нього скінчилися мед і фрукти. 2 глеки меду вистачить, щоб його заспокоїти.
+I got you a request named ^880088Honey robber^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дав тобі замовлення ^880088Медовий грабіжник^000000. Подробиці й те, кому доповідати, можна переглянути у ^990099Вікні завдань^000000.
+You don't look like you have any business with me.	Схоже, у тебе до мене справ немає.
+If you don't, please leave now.	Якщо немає, будь ласка, іди.
+Who is asking?	Хто питає?
+If you are in the wrong room, please leave now.	Якщо ти не в ту кімнату, будь ласка, іди.
+Came to meet the inspector.	Прийшов до інспектора.
+Are you the person the captain was speaking of?	Ти та людина, про яку казав капітан?
+What was the name...	Як там звали...
+Hmm.. I don't know why you were chosen but I guess they trusted you enough.	Хм.. Не знаю, чому обрали тебе, але, мабуть, тобі досить довіряють.
+I heard you were chosen to visit El Dicastes, the capital city of Sapha.	Я чув, тебе обрали для візиту в El Dicastes, столицю Sapha.
+I have a secret mission for you regarding this visit.	У мене для тебе таємна місія щодо цього візиту.
+More like an order.	Радше наказ.
+I'm the inspector dispatched from the home country because of the report case.	Я інспектор, відряджений із батьківщини через справу зі звітом.
+We are working on investigating the truth behind the reported case.	Ми розслідуємо правду про справу зі звітом.
+Report case?	Справа зі звітом?
+You haven't heard of it?	Ти не чув про неї?
+I thought you already knew..	Я думав, ти вже знаєш..
+So you're not the one that collected the report back then?	Отже, ти не той, хто тоді збирав звіт?
+When the expedition was dispatched before	Коли раніше відрядили експедицію,
+there was a general report on our research results on various categories	був загальний звіт про результати наших досліджень за різними напрямами,
+and the messenger that was carrying this report back to home country was attacked.	і на гінця, що ніс цей звіт на батьківщину, напали.
+Luckily the report wasn't stolen completely	На щастя, звіт украли не повністю,
+and we did get the report after painstakingly restoring it.	і ми отримали його, ретельно відновивши.
+The important thing is who did this.	Важливо — хто це зробив.
+As you already know the expedition here is an alliance of 3 countries.	Як ти вже знаєш, тутешня експедиція — союз 3 країн.
+And we aren't all in good terms.	І ми не всі в добрих стосунках.
+That is why Hibba Agip was put in charge by the captain and upper management because he isn't attached to any of the countries.	Тому капітан і вище керівництво доручили справу Hibba Agip, бо він не прив'язаний до жодної з країн.
+But the important thing is which country was behind this	Але важливо, яка країна за цим стояла
+and why would they do such a thing when we must promote peace and cooperation.	і навіщо їй таке робити, коли ми маємо сприяти миру й співпраці.
+That is why I was dispatched here to investigate on.	Тому мене й відрядили сюди розслідувати.
+I've come across an unexpected information during my investigation.	Під час розслідування я натрапив на несподівану інформацію.
+Do you know the Cat Merchant?	Ти знаєш Котячого торговця?
+They are also doing business nearby.	Вони теж торгують неподалік.
+One of the Cat Merchants	Один із Котячих торговців
+spilled this information to me.	вибовкав мені цю інформацію.
+I was investigating at the location assumed to be where the attack took place	Я розслідував у місці, де, ймовірно, стався напад,
+when I met a cat. Well.. I don't know what else I'm supposed to call them.	коли зустрів кота. Ну.. не знаю, як іще їх називати.
+But it turns out, I was lucky to meet this cat.	Але, виявляється, мені пощастило зустріти цього кота.
+Because he turned out to be a witness to the case.	Бо він виявився свідком справи.
+Witness!	Свідок!
+Who did it?	Хто це зробив?
+He did witness the case but the description I got was...	Він справді був свідком, але опис, який я отримав...
+suspicious at first.	спершу здався підозрілим.
+Well... the cat said in his own words.	Ну... кіт сказав своїми словами,
+he might be one of us because he was very agile and quick.	що той, можливо, один із них, бо був дуже спритним і швидким.
+Same race? Cat?	Та сама раса? Кіт?
+I heard the cat say that with my own ears.	Я на власні вуха чув, як кіт це сказав.
+He said he went back to the place to see if it was a lost friend of his.	Він сказав, що повернувся на те місце подивитися, чи це не його загублений друг.
+Hmm... my throat is soar from talking too much.	Хм... у мене горло болить від балачок.
+Let's continue later after I get some rest.	Продовжимо пізніше, коли відпочину.
+I think I need a cup of water.	Мені, мабуть, треба склянку води.
+I'm a little tired now.	Я трохи втомився.
+I hope to see you next time.	Сподіваюся побачитися наступного разу.
+Wow.... they say this is the water melted from the snow from the snowy fields.	Ого.... кажуть, це вода з розталого снігу зі сніжних полів.
+Very refreshing, don't you agree?	Дуже освіжає, погодься?
+Then back to the story.	Тоді повернімося до історії.
+So I asked why the cat thought it was his own kind.	Тож я спитав, чому кіт думав, що це хтось із його роду.
+He said the attacker had a wonderful tail and attractive ears.	Він сказав, що в нападника був чудовий хвіст і привабливі вуха.
+Hard to believe.	Важко повірити.
+It was a cat?	Це був кіт?
+No. I asked the same question.	Ні. Я спитав те саме.
+And he said the attacker looked more like me.	І він сказав, що нападник був більше схожий на мене.
+Meaning humanlike to be precise.	Тобто, точніше, на людину.
+Yes. A human male.	Так. Чоловік-людина.
+He said ^4d4dff the attacker had attractive ears and a sleek and glossary tail^000000!	Він сказав, що ^4d4dffу нападника були привабливі вуха й гладенький блискучий хвіст^000000!
+Could it be a hobby?	Може, це хобі?
+Are you talking about the Kitty Band that was popular in Prontera?	Ти про Kitty Band, що були популярні в Prontera?
+If a full grown male was wearing one of those... and also a tail?	Якщо дорослий чоловік носив таке... ще й хвіст?
+Was he in disguise?	Він маскувався?
+Taste should be respected.	Смаки треба поважати.
+I think one of the countries is behind this.	Гадаю, за цим стоїть одна з країн.
+I honestly think both the Sapha and Rapine won't get anything out of this.	Чесно кажучи, гадаю, ні Sapha, ні Rapine нічого з цього не матимуть.
+I guess it will only be a way of hiding you are from.	Мабуть, це лише спосіб приховати, звідки ти.
+Disguised as a cat, that is!	Замаскувавшись під кота!
+............Of course	............Звісно,
+different tastes should be respected.	різні смаки треба поважати.
+....Ahem.	....Кхм.
+My conclusion is	Мій висновок
+Someone disguised themselves ridiculously in order to hide where they came from!	Хтось безглуздо замаскувався, щоб приховати, звідки він!
+So what we need to do now is	Тож тепер нам треба
+Finding a guy with cat ears.	знайти хлопця з котячими вухами.
+But I'm not so sure he will have them on him now.	Але не певен, що вони в нього досі є.
+But as the Cat Merchant mentioned, we shouldn't rule out the possibility that he might be from a third party.	Але, як згадав Котячий торговець, не можна відкидати, що він із третьої сторони.
+Then what could his motives be.	Тоді які в нього могли бути мотиви.
+Let's start simple before it gets too complicated.	Почнімо з простого, поки все не заплуталося.
+I heard you are visiting El Dicastes, the capital city of Sapha.	Я чув, ти відвідуєш El Dicastes, столицю Sapha.
+Whether it is a cat or dog	Хай то кіт чи пес,
+Please try to collect information on a guy with animal ears.	будь ласка, спробуй зібрати відомості про хлопця зі звірячими вухами.
+I will continue on searching and investigating Manuk and Splendide from here.	Я й далі шукатиму й розслідуватиму в Manuk і Splendide звідси.
+I need you to investigate during your journey and also at El Dicastes.	Мені треба, щоб ти розслідував дорогою і в El Dicastes.
+This is a very important mission.	Це дуже важлива місія.
+There is a delicate conflict between the three countries	Між трьома країнами делікатний конфлікт,
+and there might be a possibility of an unknown third party.	і, можливо, є невідома третя сторона.
+And why did the attacker only interfered instead of stealing the whole report.	І чому нападник лише завадив, а не викрав увесь звіт.
+we need to the purpose.	нам треба з'ясувати мету.
+Please bring back some clues. Anything you come by during your journey	Будь ласка, принеси якісь підказки. Будь-що, на що натрапиш дорогою
+Please report back to me if you have anything leads.	Будь ласка, доповідай мені, якщо знайдеш якісь зачіпки.
+I will investigate Manuk and Splendide.	Я розслідуватиму в Manuk і Splendide.
+So you will have to look for clues in El Dicastes.	Тож тобі доведеться шукати підказки в El Dicastes.
+About the guy with animal ears.	Про хлопця зі звірячими вухами.
+It will be a tough mission but I know you will do well.	Місія буде важкою, але я знаю, що ти впораєшся.
+Please try your best.	Будь ласка, старайся
+not to break the parallel relationship between countries.	не порушити рівноваги у стосунках між країнами.
+Do you have any significant status?	Є щось вагоме?
+You share the details regarding Diel, Cheshire, Ahat and the crack of dimension.	Ти розповідаєш подробиці про Diel, Cheshire, Ahat і вимірну тріщину.
+You give him a clot of blood, shells and a magical stone as evidence.	Ти віддаєш йому як докази згусток крові, шкаралупу й магічний камінь.
+I actually gave the same mission to all other people heading for El Dicastes.	Насправді я дав ту саму місію всім, хто йшов в El Dicastes.
+They have all brought information based on assumptions.	Усі вони принесли інформацію, засновану на здогадах.
+Meaning your evidences are not much different from the others.	Тобто твої докази не надто відрізняються від інших.
+At least we found out one thing.	Принаймні одне ми з'ясували.
+At least we now know that the attacker is not from the three countries of Midgard.	Принаймні тепер ми знаємо, що нападник не з трьох країн Midgard.
+But this is only an assumption.	Але це лише припущення.
+Details of the report will be verified by a superior authority and a schedule for the next step will be given.	Подробиці звіту перевірить вища інстанція, і буде призначено графік наступного кроку.
+Please have this.	Будь ласка, візьми це.
+This is a reward for your services up to now.	Це нагорода за твою дотеперішню службу.
+You deserve this for the hardship you are going through in another world.	Ти заслуговуєш на це за труднощі, які зносиш в іншому світі.
+Sapha and Rapine, which ever.	Sapha чи Rapine — байдуже.
+I have something more urgent.	У мене є дещо нагальніше.
+Can you repeat that?	Можеш повторити?
+I didn't say a thing.	Я нічого не казав.
+I guess you heard wrong.	Мабуть, тобі почулося.
+Will you leave now? Because I have to organize a report.	Можеш уже йти? Бо мені треба впорядкувати звіт.
+You are missing evidence to submit with your report:	Тобі бракує доказів для звіту:
+Clotted Bloodstain, Piece of Frozen Skin, Strange Magic Stone.	Clotted Bloodstain, Piece of Frozen Skin, Strange Magic Stone.
+You will have to collect the items again.	Доведеться зібрати предмети знову.
+There won't be any changes to the current policy.	У нинішній політиці змін не буде.
+Home land will continue to review the contents of your reports.	Батьківщина й далі розглядатиме зміст твоїх звітів.
+All we can do for now is	Усе, що ми зараз можемо, —
+do our best, right?	це старатися, так?
+He says its kindly but his eyes have a get out and do your work kind of look.	Каже він це лагідно, але очі в нього кажуть «іди й працюй».
+.. Burman Flone.	.. Burman Flone.
+Boring. What is it?	Нудно. Що таке?
+Sigh... Ready to order?	Ох... Готовий замовити?
+Another failure?.	Знову невдача?.
+I'm talking to myself. Don't bother.	Я сама до себе. Не зважай.
+Order.	Замовити.
+I have Tropical Sograt and Vermilion on the Beach flown in from Morocc.	У мене є Tropical Sograt і Vermilion on the Beach, доставлені з Morocc.
+A bit on the expensive side though.	Трохи дорогувато, щоправда.
+Tropical Sorgrat - 2000z	Tropical Sorgrat - 2000z
+Vermilion on the Beach - 2000z	Vermilion on the Beach - 2000z
+Here.. 	Ось..
+......Hmmm...	......Хм-м...
+What is it so expensive?	Чому так дорого?
+Then you try to bring it all the way here.	То спробуй сам доправити це аж сюди.
+If you haven't registered at Diel yet, you better do it soon.	Якщо ти ще не зареєструвався в Diel, краще зроби це швидше.
+That is the only way to start receiving requests and guarantee your safety here.	Лише так почнеш отримувати замовлення й матимеш гарантію безпеки тут.
+To avoid conflicts apart from diplomatic trouble	Щоб уникнути конфліктів, окрім дипломатичних проблем,
+it is always better to respect each sides agreement.	завжди краще поважати домовленості сторін.
+Don't you agree?	Хіба ні?
+Not that busy but I don't want to do it.	Не така вже й зайнята, але не хочу цього робити.
+I don't want to talk about personal stuff.	Не хочу говорити про особисте.
+But do you have any questions?	Але в тебе є питання?
+About other races	Про інші раси
+.If you are asking about my name, it is written on my badge here.	.Якщо питаєш про моє ім'я, воно написане на моєму значку ось тут.
+It's Shay.	Shay.
+Not that	Не те
+Other races?	Інші раси?
+Talking about Sapha?	Ти про Sapha?
+With cat ears.	З котячими вухами.
+With butterfly wings.	З крилами метелика.
+Cat?	Кіт?
+Are you talking about the Cat Merchant?	Ти про Котячого торговця?
+They are camped outside of the capital gate.	Вони стали табором за брамою столиці.
+They even mined and fished near the expedition camp.	Вони навіть добували копалини й рибалили біля табору експедиції.
+They are currently trying to expand their business	Зараз вони намагаються розширити свою справу
+Well.. bigger then them?	Ну.. більші за них?
+Not sure. Haven't heard of it.	Не знаю. Не чула.
+Why don't you ^4d4dffask Sapha's around here?^000000	Чому б тобі не ^4d4dffспитати тутешніх Sapha?^000000
+Butterfly wings? Are you talking about Rapine?	Крила метелика? Ти про Rapine?
+Don't know them?	Не знаєш їх?
+You really no nothing.	Ти справді нічого не знаєш.
+If you want to know about Rapine, go to Splendide.	Якщо хочеш знати про Rapine, іди в Splendide.
+They are rough and tough.	Вони грубі й міцні.
+I'm trying to organize the information I've collected.	Я намагаюся впорядкувати зібрану інформацію.
+But what should I do with the collected information?	Але що мені робити із зібраною інформацією?
+You look lost like as if nothing makes sense anymore.	Ти виглядаєш розгубленим, ніби вже нічого не має сенсу.
+They solution is simply to ask around.	Рішення просте — розпитувати.
+There are many Saphas working at the factory, drill hall, square and anywhere else.	На фабриці, у навчальній залі, на площі й будь-де працює багато Sapha.
+There are the Cat Merchants outside of the castle, too.	А за замком є ще Котячі торговці.
+Everybody	Усі
+is talking about the minister these days!	нині говорять про міністра!
+What is with this Ahat anyway.	Що взагалі з цим Ahat?
+I haven't even seen the minister.	Я навіть не бачила міністра.
+I heard many say that he is beautiful.	Чула, багато хто каже, що він гарний.
+Anyway........	Хай там як........
+Try this.	Скуштуй.
+I've been working on this for some time and hope that this can go on the menu.	Я давно над цим працюю й сподіваюся, що це потрапить у меню.
+- Shay places a baked pie with the base made out of carrots.	- Shay ставить спечений пиріг з основою з моркви.
+Topped with something that looks like apples or bananas.	Зверху щось схоже на яблука чи банани.
+You immediate think it is too risky to try. ?	Ти одразу думаєш, що куштувати надто ризиковано. ?
+The minced ingredient is...	Подрібнений інгредієнт — це...
+An apple pie.	Яблучний пиріг.
+I garnished it with bananas.	Я прикрасила його бананами.
+Doesn't look like it but this is an apple pie.	На вигляд не скажеш, але це яблучний пиріг.
+But why is there a carrot in a pie.	Але чому в пирозі морква?
+And there is no hint of apples.	І яблуками навіть не пахне.
+Stop!!!!!!!!!!!!!	Стоп!!!!!!!!!!!!!
+-Shay got all upset and threw something sticky and smelly.	-Shay розлютилася й жбурнула щось липке й смердюче.
+The pie left Shay's palm and landed square in your face. -	Пиріг злетів із долоні Shay й приземлився просто тобі в обличчя. -
+Oops.. umph.. hmph...	Ой.. умф.. хмф...
+Phew... sigh...	Фух... ох...
+S..Sorry. Aello told me to help you but..	В..Вибач. Aello сказав допомогти тобі, але..
+I couldn't help myself.	я не втрималася.
+Ha.. there is a cat named BK among the Cat Merchants.	Ха.. серед Котячих торговців є кіт на ім'я BK.
+He might have the information you want.	У нього, можливо, є потрібна тобі інформація.
+... Go.. meet BK.	... Іди.. зустрінься з BK.
+And if he ignores you, tell him that ^4d4dffShay's special drink will be delivered^000000.	А якщо він тебе ігнорує, скажи йому: ^4d4dffShay's special drink will be delivered^000000.
+You can find the Cat Merchants outside of the gate.	Котячих торговців знайдеш за брамою.
+They seem like a small group of wanders.	Схоже, це невелика група мандрівців.
+You'll see their tent southeast from the gate.	Їхній намет побачиш на південному сході від брами.
+BK is the one that holds information around there.	BK — той, у кого там уся інформація.
+He will be able to help you.	Він зможе тобі допомогти.
+You say BK said that?	Кажеш, це сказав BK?
+So it is...	Отже, так і є...
+I did think Ahat was beautiful than normal.	Я теж думала, що Ahat незвичайно гарний.
+But according to the Saphas' stories I hear in this pub	Але, судячи з історій Sapha, які я чую в цьому пабі,
+they all have a different version of Ahat.	у кожного своя версія Ahat.
+But BK said Ahat isn't a Sapha?	Але BK сказав, що Ahat не Sapha?
+That only means that its not the looks that is different but may be completely a different race.	Це означає лише, що відрізняється не зовнішність, а, можливо, це зовсім інша раса.
+We can only investigate.	Ми можемо лише розслідувати.
+They say he came from the crack so let's investigate the crack.	Кажуть, він прийшов із тріщини, тож дослідімо тріщину.
+But there is a crack here too?	Але ж тріщина є й тут?
+..Too many ill-fates.	..Забагато лихих доль.
+Bit sorrowful.	Трохи сумно.
+It is always better to go to the site.	Завжди краще піти на місце.
+Because it is difficult to meet the minister.	Бо з міністром зустрітися важко.
+The crack here must have been created when the crack in Morocc appeared.	Тутешня тріщина, мабуть, утворилася тоді ж, коли з'явилася тріщина в Morocc.
+If he did it.	Якщо це зробив він.
+You'll find a crack northeast from El Dicastes.	Тріщину знайдеш на північному сході від El Dicastes.
+Try investigating there.	Спробуй розслідувати там.
+- You do not have the item needed for the quest. Case3	- У тебе немає предмета, потрібного для завдання. Case3
+If your quest item was destroyed, request help from GM.-	Якщо предмет завдання знищено, зверніться по допомогу до GM.-
+.. I didn't expect this.	.. Цього я не чекала.
+Then who is Ahat..?	Тоді хто такий Ahat..?
+...I smell something fishy.	...Щось тут нечисто.
+I don't know since I haven't seen Ahat in person but	Не знаю, бо Ahat особисто не бачила, але
+we must find out what all this means.	ми маємо з'ясувати, що все це означає.
+Do you trust BK?	Ти довіряєш BK?
+At least BK doesn't lie.	Принаймні BK не бреше.
+The BK I know never lies.	BK, якого я знаю, ніколи не бреше.
+Why are these found near the crack?	Чому це знайшли біля тріщини?
+Why was Ahat near the crack..	Чому Ahat був біля тріщини..
+Do you want to meet in person?	Хочеш зустрітися особисто?
+You can't just waltz in him.	До нього просто так не зайдеш.
+It's even harder for outsiders like us to meet him.	Таким стороннім, як ми, зустрітися з ним ще важче.
+We can try collected exploit certifications.	Можна спробувати зібрати сертифікати заслуг.
+Those who did great deeds get the opportunity to meet the minister.	Ті, хто зробив великі справи, отримують нагоду зустрітися з міністром.
+The Cat Merchants are also collected exploit certifications. They want to meet the minister in person so they can negotiate business.	Котячі торговці теж збирають сертифікати заслуг. Вони хочуть особисто зустрітися з міністром, щоб домовитися про торгівлю.
+You can receive exploit certifications from handling requests throughout the city.	Сертифікати заслуг можна отримати, виконуючи замовлення по всьому місту.
+If you want to meet the minister Ahat...	Якщо хочеш зустрітися з міністром Ahat...
+You'll need at least ^4d4dff3 exploit certifications^000000.	Знадобиться щонайменше ^4d4dff3 сертифікати заслуг^000000.
+Go ^4d4dffask around in Diel^000000 for more information.	Іди ^4d4dffрозпитай у Diel^000000, щоб дізнатися більше.
+Sapha that registers adventurers in Diel.	Sapha, що реєструє шукачів пригод у Diel.
+Was his name ^4d4dffRhawyne^000000. Ask him.	Здається, його звали ^4d4dffRhawyne^000000. Спитай його.
+Don't you have any exploit certification of Sapha?	У тебе немає жодного сертифіката заслуг Sapha?
+Do you think I'm that free?	Думаєш, я така вільна?
+I'm not the one receiving request, I'm the one that makes the requests!!	Я не беру замовлення, я їх даю!!
+Tsk.	Тц.
+First, think of what you have to do.	Спершу подумай, що тобі треба зробити.
+Meet Ahat by collecting exploit certifications.	Збери сертифікати заслуг і зустрінься з Ahat.
+And then find doubt what is the relationship between him and the crack.	А тоді з'ясуй, який у нього зв'язок із тріщиною.
+Start with collecting exploit certifications.	Почни зі збору сертифікатів заслуг.
+You'll need at least 3 certifications to meet the minister.	Щоб зустрітися з міністром, потрібно щонайменше 3 сертифікати.
+Once you have your certifications, go make a request to meet the minister at the Adventurer's reception desk in Diel.	Коли матимеш сертифікати, подай запит на зустріч із міністром на стійці прийому шукачів пригод у Diel.
+Rhawyne will help you.	Rhawyne тобі допоможе.
+So.. you got permitted?	То.. тобі дозволили?
+I'm also curious who this Ahat character is.	Мені теж цікаво, хто такий цей Ahat.
+Good. I'll prepare some food until you come back.	Добре. Я приготую щось поїсти, поки ти не повернешся.
+I just found this amazing chocolate recipe a few days ago.	Я щойно кілька днів тому знайшла чудовий рецепт шоколаду.
+Oh..no..	Ой..ні..
+When I was in Morocc.	Коли я була в Morocc.
+A colleague from the guild used to make chocolate stuff you see?	Колега з гільдії робив шоколадні штуки, розумієш?
+I thought it would be simple since he was making it.	Я думала, буде просто, раз уже він робив.
+So.....	Тож.....
+Wait till you taste it.	Чекай, поки скуштуєш.
+Now, get going.	А тепер іди.
+How was the minister?	Яким був міністр?
+..Beautiful...	..Гарний...
+So.. how strange.	Отже.. як дивно.
+..was it bad or good?	..було погано чи добре?
+No, that isn't important. Try to remember what you were there for.	Ні, це не важливо. Згадай, навіщо ти туди ходив.
+Huh? Really?	Га? Справді?
+You can tell the beauty even if the race is different.	Красу видно, навіть якщо раса інша.
+Do you job instead of dreaming about his appearance.	Займися справою, а не мрій про його зовнішність.
+Clearing the crack area?	Прибирання біля тріщини?

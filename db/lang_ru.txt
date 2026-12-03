@@ -105057,3 +105057,303 @@ I got you a request named ^880088Suspicious Food^000000. You can check details o
 Zargon is very popular among the residents here. It's a beautiful, round shaped ball and can be used as a adhesive when its powder is mixed with water.	Zargon очень популярен среди здешних жителей. Это красивый круглый шарик, а его порошок, смешанный с водой, можно использовать как клей.
 Heard that it's very common material from the adventurers' land. Would you get some? It will be enough with 26 Zargons.	Слышал, что в земле искателей приключений это очень распространённый материал. Достанешь немного? Хватит 26 Zargon.
 I got you a request named ^880088Useful Material^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Полезный материал^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+Please get 13 Solid shells which can be obtained from Centipede and Centipede Larva. It will be very useful for the repair work.	Пожалуйста, достань 13 Solid Shell, которые можно получить с Centipede и Centipede Larva. Они очень пригодятся для ремонта.
+I got you a request named ^880088Essential Material for Construction^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Необходимый строительный материал^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+You need to get 16 Strong vines which can be got from nepenthes. It's a vital material for building repair work.	Тебе нужно достать 16 Strong Vine, которые можно получить с nepenthes. Это жизненно важный материал для ремонта зданий.
+I got you a request named ^880088Essential Material for Construction 2^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Необходимый строительный материал 2^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The guard need many sharp leaves for a decoration reason. Some other adventurers started searching them.	Страже для украшений нужно много острых листьев. Некоторые другие искатели приключений уже начали их искать.
+They need pretty many quantity of the leaves so they want 26 sharp leaves from you. I know it's hard. Wish you good luck!	Листьев нужно довольно много, так что от тебя хотят 26 острых листьев. Знаю, это трудно. Удачи!
+I got you a request named ^880088Decoration arrangement^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Оформление украшений^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The pub owner is in trouble due to many adventurers from outside.	У владельца паба хлопоты из-за многих искателей приключений извне.
+He wishes to have an utensil which can be used simply and instantly, something like a wide leaf.	Он хочет посуду, которой можно пользоваться просто и быстро, что-то вроде широкого листа.
+I got you a request named ^880088Instant Receptacle^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Посуда на скорую руку^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+There have been couple of attacks in mine. It must be those Nepenthes that were trying to attack miners.	В шахте было несколько нападений. Наверное, это Nepenthes пытались напасть на шахтёров.
+In order to make the medicine, we need 16 brown roots. Find and bring them.	Чтобы сделать лекарство, нам нужно 16 бурых корней. Найди и принеси их.
+I got you a request named ^880088Not enough medicine^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Не хватает лекарств^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+The pub owner came by and blamed and blamed about the big appetite of you guys.	Заходил владелец паба и всё жаловался на большой аппетит вашего брата.
+He said he has no more stock of honey and fruits. 2 jugs of honey will be enough to soothe him.	Говорит, у него закончились мёд и фрукты. 2 кувшина мёда хватит, чтобы его успокоить.
+I got you a request named ^880088Honey robber^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Я дал тебе заказ ^880088Медовый грабитель^000000. Подробности и то, кому докладывать, можно посмотреть в ^990099Окне заданий^000000.
+You don't look like you have any business with me.	Похоже, у тебя ко мне дел нет.
+If you don't, please leave now.	Если нет, пожалуйста, уходи.
+Who is asking?	Кто спрашивает?
+If you are in the wrong room, please leave now.	Если ты не в ту комнату, пожалуйста, уходи.
+Came to meet the inspector.	Пришёл к инспектору.
+Are you the person the captain was speaking of?	Ты тот человек, о котором говорил капитан?
+What was the name...	Как там звали...
+Hmm.. I don't know why you were chosen but I guess they trusted you enough.	Хм.. Не знаю, почему выбрали тебя, но, наверное, тебе достаточно доверяют.
+I heard you were chosen to visit El Dicastes, the capital city of Sapha.	Я слышал, тебя выбрали для визита в El Dicastes, столицу Sapha.
+I have a secret mission for you regarding this visit.	У меня для тебя тайная миссия насчёт этого визита.
+More like an order.	Скорее приказ.
+I'm the inspector dispatched from the home country because of the report case.	Я инспектор, командированный с родины из-за дела с отчётом.
+We are working on investigating the truth behind the reported case.	Мы расследуем правду о деле с отчётом.
+Report case?	Дело с отчётом?
+You haven't heard of it?	Ты не слышал о нём?
+I thought you already knew..	Я думал, ты уже знаешь..
+So you're not the one that collected the report back then?	Значит, ты не тот, кто тогда собирал отчёт?
+When the expedition was dispatched before	Когда раньше командировали экспедицию,
+there was a general report on our research results on various categories	был общий отчёт о результатах наших исследований по разным направлениям,
+and the messenger that was carrying this report back to home country was attacked.	и на гонца, который нёс этот отчёт на родину, напали.
+Luckily the report wasn't stolen completely	К счастью, отчёт украли не полностью,
+and we did get the report after painstakingly restoring it.	и мы получили его, тщательно восстановив.
+The important thing is who did this.	Важно — кто это сделал.
+As you already know the expedition here is an alliance of 3 countries.	Как ты уже знаешь, здешняя экспедиция — союз 3 стран.
+And we aren't all in good terms.	И мы не все в хороших отношениях.
+That is why Hibba Agip was put in charge by the captain and upper management because he isn't attached to any of the countries.	Поэтому капитан и высшее руководство поручили дело Hibba Agip, ведь он не привязан ни к одной из стран.
+But the important thing is which country was behind this	Но важно, какая страна за этим стояла
+and why would they do such a thing when we must promote peace and cooperation.	и зачем ей такое делать, когда мы должны способствовать миру и сотрудничеству.
+That is why I was dispatched here to investigate on.	Поэтому меня и командировали сюда расследовать.
+I've come across an unexpected information during my investigation.	Во время расследования я наткнулся на неожиданную информацию.
+Do you know the Cat Merchant?	Ты знаешь Кошачьего торговца?
+They are also doing business nearby.	Они тоже торгуют неподалёку.
+One of the Cat Merchants	Один из Кошачьих торговцев
+spilled this information to me.	выболтал мне эту информацию.
+I was investigating at the location assumed to be where the attack took place	Я расследовал в месте, где, предположительно, произошло нападение,
+when I met a cat. Well.. I don't know what else I'm supposed to call them.	когда встретил кота. Ну.. не знаю, как ещё их называть.
+But it turns out, I was lucky to meet this cat.	Но, оказывается, мне повезло встретить этого кота.
+Because he turned out to be a witness to the case.	Потому что он оказался свидетелем дела.
+Witness!	Свидетель!
+Who did it?	Кто это сделал?
+He did witness the case but the description I got was...	Он правда был свидетелем, но описание, которое я получил...
+suspicious at first.	сначала показалось подозрительным.
+Well... the cat said in his own words.	Ну... кот сказал своими словами,
+he might be one of us because he was very agile and quick.	что тот, возможно, один из них, потому что был очень ловким и быстрым.
+Same race? Cat?	Та же раса? Кот?
+I heard the cat say that with my own ears.	Я своими ушами слышал, как кот это сказал.
+He said he went back to the place to see if it was a lost friend of his.	Он сказал, что вернулся на то место посмотреть, не его ли это потерянный друг.
+Hmm... my throat is soar from talking too much.	Хм... у меня горло болит от разговоров.
+Let's continue later after I get some rest.	Продолжим позже, когда отдохну.
+I think I need a cup of water.	Мне, наверное, нужен стакан воды.
+I'm a little tired now.	Я немного устал.
+I hope to see you next time.	Надеюсь увидеться в следующий раз.
+Wow.... they say this is the water melted from the snow from the snowy fields.	Ого.... говорят, это вода из растаявшего снега со снежных полей.
+Very refreshing, don't you agree?	Очень освежает, согласись?
+Then back to the story.	Тогда вернёмся к истории.
+So I asked why the cat thought it was his own kind.	Так что я спросил, почему кот думал, что это кто-то из его рода.
+He said the attacker had a wonderful tail and attractive ears.	Он сказал, что у нападавшего был чудесный хвост и привлекательные уши.
+Hard to believe.	Трудно поверить.
+It was a cat?	Это был кот?
+No. I asked the same question.	Нет. Я спросил то же самое.
+And he said the attacker looked more like me.	И он сказал, что нападавший был больше похож на меня.
+Meaning humanlike to be precise.	То есть, точнее, на человека.
+Yes. A human male.	Да. Мужчина-человек.
+He said ^4d4dff the attacker had attractive ears and a sleek and glossary tail^000000!	Он сказал, что ^4d4dffу нападавшего были привлекательные уши и гладкий блестящий хвост^000000!
+Could it be a hobby?	Может, это хобби?
+Are you talking about the Kitty Band that was popular in Prontera?	Ты о Kitty Band, которые были популярны в Prontera?
+If a full grown male was wearing one of those... and also a tail?	Если взрослый мужчина носил такое... ещё и хвост?
+Was he in disguise?	Он маскировался?
+Taste should be respected.	Вкусы нужно уважать.
+I think one of the countries is behind this.	Думаю, за этим стоит одна из стран.
+I honestly think both the Sapha and Rapine won't get anything out of this.	Честно говоря, думаю, ни Sapha, ни Rapine ничего с этого не получат.
+I guess it will only be a way of hiding you are from.	Наверное, это лишь способ скрыть, откуда ты.
+Disguised as a cat, that is!	Замаскировавшись под кота!
+............Of course	............Конечно,
+different tastes should be respected.	разные вкусы нужно уважать.
+....Ahem.	....Кхм.
+My conclusion is	Мой вывод
+Someone disguised themselves ridiculously in order to hide where they came from!	Кто-то нелепо замаскировался, чтобы скрыть, откуда он!
+So what we need to do now is	Так что теперь нам нужно
+Finding a guy with cat ears.	найти парня с кошачьими ушами.
+But I'm not so sure he will have them on him now.	Но не уверен, что они у него до сих пор есть.
+But as the Cat Merchant mentioned, we shouldn't rule out the possibility that he might be from a third party.	Но, как упомянул Кошачий торговец, нельзя исключать, что он из третьей стороны.
+Then what could his motives be.	Тогда какие у него могли быть мотивы.
+Let's start simple before it gets too complicated.	Начнём с простого, пока всё не запуталось.
+I heard you are visiting El Dicastes, the capital city of Sapha.	Я слышал, ты посещаешь El Dicastes, столицу Sapha.
+Whether it is a cat or dog	Будь то кот или пёс,
+Please try to collect information on a guy with animal ears.	пожалуйста, попробуй собрать сведения о парне со звериными ушами.
+I will continue on searching and investigating Manuk and Splendide from here.	Я и дальше буду искать и расследовать в Manuk и Splendide отсюда.
+I need you to investigate during your journey and also at El Dicastes.	Мне нужно, чтобы ты расследовал по пути и в El Dicastes.
+This is a very important mission.	Это очень важная миссия.
+There is a delicate conflict between the three countries	Между тремя странами деликатный конфликт,
+and there might be a possibility of an unknown third party.	и, возможно, есть неизвестная третья сторона.
+And why did the attacker only interfered instead of stealing the whole report.	И почему нападавший лишь помешал, а не украл весь отчёт.
+we need to the purpose.	нам нужно выяснить цель.
+Please bring back some clues. Anything you come by during your journey	Пожалуйста, принеси какие-нибудь подсказки. Что угодно, на что наткнёшься по пути
+Please report back to me if you have anything leads.	Пожалуйста, докладывай мне, если найдёшь какие-то зацепки.
+I will investigate Manuk and Splendide.	Я буду расследовать в Manuk и Splendide.
+So you will have to look for clues in El Dicastes.	Так что тебе придётся искать подсказки в El Dicastes.
+About the guy with animal ears.	О парне со звериными ушами.
+It will be a tough mission but I know you will do well.	Миссия будет тяжёлой, но я знаю, что ты справишься.
+Please try your best.	Пожалуйста, старайся
+not to break the parallel relationship between countries.	не нарушить равновесия в отношениях между странами.
+Do you have any significant status?	Есть что-то весомое?
+You share the details regarding Diel, Cheshire, Ahat and the crack of dimension.	Ты рассказываешь подробности о Diel, Cheshire, Ahat и пространственной трещине.
+You give him a clot of blood, shells and a magical stone as evidence.	Ты отдаёшь ему как доказательства сгусток крови, скорлупу и магический камень.
+I actually gave the same mission to all other people heading for El Dicastes.	На самом деле я дал ту же миссию всем, кто шёл в El Dicastes.
+They have all brought information based on assumptions.	Все они принесли информацию, основанную на догадках.
+Meaning your evidences are not much different from the others.	То есть твои доказательства не слишком отличаются от других.
+At least we found out one thing.	По крайней мере одно мы выяснили.
+At least we now know that the attacker is not from the three countries of Midgard.	По крайней мере теперь мы знаем, что нападавший не из трёх стран Midgard.
+But this is only an assumption.	Но это лишь предположение.
+Details of the report will be verified by a superior authority and a schedule for the next step will be given.	Подробности отчёта проверит высшая инстанция, и будет назначен график следующего шага.
+Please have this.	Пожалуйста, возьми это.
+This is a reward for your services up to now.	Это награда за твою службу до сих пор.
+You deserve this for the hardship you are going through in another world.	Ты заслуживаешь этого за трудности, которые переносишь в другом мире.
+Sapha and Rapine, which ever.	Sapha или Rapine — неважно.
+I have something more urgent.	У меня есть кое-что более срочное.
+Can you repeat that?	Можешь повторить?
+I didn't say a thing.	Я ничего не говорил.
+I guess you heard wrong.	Наверное, тебе послышалось.
+Will you leave now? Because I have to organize a report.	Можешь уже идти? Потому что мне нужно упорядочить отчёт.
+You are missing evidence to submit with your report:	Тебе не хватает доказательств для отчёта:
+Clotted Bloodstain, Piece of Frozen Skin, Strange Magic Stone.	Clotted Bloodstain, Piece of Frozen Skin, Strange Magic Stone.
+You will have to collect the items again.	Придётся собрать предметы снова.
+There won't be any changes to the current policy.	В нынешней политике изменений не будет.
+Home land will continue to review the contents of your reports.	Родина и дальше будет рассматривать содержание твоих отчётов.
+All we can do for now is	Всё, что мы сейчас можем, —
+do our best, right?	это стараться, да?
+He says its kindly but his eyes have a get out and do your work kind of look.	Говорит он это мягко, но глаза у него говорят «иди и работай».
+.. Burman Flone.	.. Burman Flone.
+Boring. What is it?	Скучно. Что такое?
+Sigh... Ready to order?	Ох... Готов заказать?
+Another failure?.	Опять неудача?.
+I'm talking to myself. Don't bother.	Я сама с собой. Не обращай внимания.
+Order.	Заказать.
+I have Tropical Sograt and Vermilion on the Beach flown in from Morocc.	У меня есть Tropical Sograt и Vermilion on the Beach, доставленные из Morocc.
+A bit on the expensive side though.	Немного дороговато, правда.
+Tropical Sorgrat - 2000z	Tropical Sorgrat - 2000z
+Vermilion on the Beach - 2000z	Vermilion on the Beach - 2000z
+Here.. 	Вот..
+......Hmmm...	......Хм-м...
+What is it so expensive?	Почему так дорого?
+Then you try to bring it all the way here.	Так попробуй сам доставить это аж сюда.
+If you haven't registered at Diel yet, you better do it soon.	Если ты ещё не зарегистрировался в Diel, лучше сделай это быстрее.
+That is the only way to start receiving requests and guarantee your safety here.	Только так начнёшь получать заказы и будешь в безопасности здесь.
+To avoid conflicts apart from diplomatic trouble	Чтобы избежать конфликтов, помимо дипломатических проблем,
+it is always better to respect each sides agreement.	всегда лучше уважать договорённости сторон.
+Don't you agree?	Разве нет?
+Not that busy but I don't want to do it.	Не так уж и занята, но не хочу этого делать.
+I don't want to talk about personal stuff.	Не хочу говорить о личном.
+But do you have any questions?	Но у тебя есть вопросы?
+About other races	О других расах
+.If you are asking about my name, it is written on my badge here.	.Если спрашиваешь о моём имени, оно написано на моём значке вот здесь.
+It's Shay.	Shay.
+Not that	Не то
+Other races?	Другие расы?
+Talking about Sapha?	Ты о Sapha?
+With cat ears.	С кошачьими ушами.
+With butterfly wings.	С крыльями бабочки.
+Cat?	Кот?
+Are you talking about the Cat Merchant?	Ты о Кошачьем торговце?
+They are camped outside of the capital gate.	Они разбили лагерь за воротами столицы.
+They even mined and fished near the expedition camp.	Они даже добывали ископаемые и рыбачили у лагеря экспедиции.
+They are currently trying to expand their business	Сейчас они пытаются расширить своё дело
+Well.. bigger then them?	Ну.. больше их?
+Not sure. Haven't heard of it.	Не знаю. Не слышала.
+Why don't you ^4d4dffask Sapha's around here?^000000	Почему бы тебе не ^4d4dffспросить здешних Sapha?^000000
+Butterfly wings? Are you talking about Rapine?	Крылья бабочки? Ты о Rapine?
+Don't know them?	Не знаешь их?
+You really no nothing.	Ты правда ничего не знаешь.
+If you want to know about Rapine, go to Splendide.	Если хочешь знать о Rapine, иди в Splendide.
+They are rough and tough.	Они грубые и крепкие.
+I'm trying to organize the information I've collected.	Я пытаюсь упорядочить собранную информацию.
+But what should I do with the collected information?	Но что мне делать с собранной информацией?
+You look lost like as if nothing makes sense anymore.	Ты выглядишь растерянным, будто уже ничего не имеет смысла.
+They solution is simply to ask around.	Решение простое — расспрашивать.
+There are many Saphas working at the factory, drill hall, square and anywhere else.	На фабрике, в учебном зале, на площади и где угодно работает много Sapha.
+There are the Cat Merchants outside of the castle, too.	А за замком есть ещё Кошачьи торговцы.
+Everybody	Все
+is talking about the minister these days!	нынче говорят о министре!
+What is with this Ahat anyway.	Что вообще с этим Ahat?
+I haven't even seen the minister.	Я даже не видела министра.
+I heard many say that he is beautiful.	Слышала, многие говорят, что он красивый.
+Anyway........	Как бы там ни было........
+Try this.	Попробуй.
+I've been working on this for some time and hope that this can go on the menu.	Я давно над этим работаю и надеюсь, что это попадёт в меню.
+- Shay places a baked pie with the base made out of carrots.	- Shay ставит испечённый пирог с основой из моркови.
+Topped with something that looks like apples or bananas.	Сверху что-то похожее на яблоки или бананы.
+You immediate think it is too risky to try. ?	Ты сразу думаешь, что пробовать слишком рискованно. ?
+The minced ingredient is...	Измельчённый ингредиент — это...
+An apple pie.	Яблочный пирог.
+I garnished it with bananas.	Я украсила его бананами.
+Doesn't look like it but this is an apple pie.	С виду не скажешь, но это яблочный пирог.
+But why is there a carrot in a pie.	Но почему в пироге морковь?
+And there is no hint of apples.	И яблоками даже не пахнет.
+Stop!!!!!!!!!!!!!	Стоп!!!!!!!!!!!!!
+-Shay got all upset and threw something sticky and smelly.	-Shay рассердилась и швырнула что-то липкое и вонючее.
+The pie left Shay's palm and landed square in your face. -	Пирог слетел с ладони Shay и приземлился прямо тебе в лицо. -
+Oops.. umph.. hmph...	Ой.. умф.. хмф...
+Phew... sigh...	Фух... ох...
+S..Sorry. Aello told me to help you but..	И..Извини. Aello сказал помочь тебе, но..
+I couldn't help myself.	я не удержалась.
+Ha.. there is a cat named BK among the Cat Merchants.	Ха.. среди Кошачьих торговцев есть кот по имени BK.
+He might have the information you want.	У него, возможно, есть нужная тебе информация.
+... Go.. meet BK.	... Иди.. встреться с BK.
+And if he ignores you, tell him that ^4d4dffShay's special drink will be delivered^000000.	А если он тебя игнорирует, скажи ему: ^4d4dffShay's special drink will be delivered^000000.
+You can find the Cat Merchants outside of the gate.	Кошачьих торговцев найдёшь за воротами.
+They seem like a small group of wanders.	Похоже, это небольшая группа странников.
+You'll see their tent southeast from the gate.	Их шатёр увидишь к юго-востоку от ворот.
+BK is the one that holds information around there.	BK — тот, у кого там вся информация.
+He will be able to help you.	Он сможет тебе помочь.
+You say BK said that?	Говоришь, это сказал BK?
+So it is...	Значит, так и есть...
+I did think Ahat was beautiful than normal.	Я тоже думала, что Ahat необычно красив.
+But according to the Saphas' stories I hear in this pub	Но, судя по историям Sapha, которые я слышу в этом пабе,
+they all have a different version of Ahat.	у каждого своя версия Ahat.
+But BK said Ahat isn't a Sapha?	Но BK сказал, что Ahat не Sapha?
+That only means that its not the looks that is different but may be completely a different race.	Это значит лишь, что отличается не внешность, а, возможно, это совсем другая раса.
+We can only investigate.	Мы можем лишь расследовать.
+They say he came from the crack so let's investigate the crack.	Говорят, он пришёл из трещины, так что исследуем трещину.
+But there is a crack here too?	Но ведь трещина есть и здесь?
+..Too many ill-fates.	..Слишком много злых судеб.
+Bit sorrowful.	Немного грустно.
+It is always better to go to the site.	Всегда лучше пойти на место.
+Because it is difficult to meet the minister.	Потому что с министром встретиться трудно.
+The crack here must have been created when the crack in Morocc appeared.	Здешняя трещина, наверное, образовалась тогда же, когда появилась трещина в Morocc.
+If he did it.	Если это сделал он.
+You'll find a crack northeast from El Dicastes.	Трещину найдёшь к северо-востоку от El Dicastes.
+Try investigating there.	Попробуй расследовать там.
+- You do not have the item needed for the quest. Case3	- У тебя нет предмета, нужного для задания. Case3
+If your quest item was destroyed, request help from GM.-	Если предмет задания уничтожен, обратитесь за помощью к GM.-
+.. I didn't expect this.	.. Этого я не ожидала.
+Then who is Ahat..?	Тогда кто такой Ahat..?
+...I smell something fishy.	...Что-то тут нечисто.
+I don't know since I haven't seen Ahat in person but	Не знаю, потому что Ahat лично не видела, но
+we must find out what all this means.	мы должны выяснить, что всё это значит.
+Do you trust BK?	Ты доверяешь BK?
+At least BK doesn't lie.	По крайней мере BK не врёт.
+The BK I know never lies.	BK, которого я знаю, никогда не врёт.
+Why are these found near the crack?	Почему это нашли у трещины?
+Why was Ahat near the crack..	Почему Ahat был у трещины..
+Do you want to meet in person?	Хочешь встретиться лично?
+You can't just waltz in him.	К нему просто так не зайдёшь.
+It's even harder for outsiders like us to meet him.	Таким посторонним, как мы, встретиться с ним ещё труднее.
+We can try collected exploit certifications.	Можно попробовать собрать сертификаты заслуг.
+Those who did great deeds get the opportunity to meet the minister.	Те, кто совершил великие дела, получают возможность встретиться с министром.
+The Cat Merchants are also collected exploit certifications. They want to meet the minister in person so they can negotiate business.	Кошачьи торговцы тоже собирают сертификаты заслуг. Они хотят лично встретиться с министром, чтобы договориться о торговле.
+You can receive exploit certifications from handling requests throughout the city.	Сертификаты заслуг можно получить, выполняя заказы по всему городу.
+If you want to meet the minister Ahat...	Если хочешь встретиться с министром Ahat...
+You'll need at least ^4d4dff3 exploit certifications^000000.	Понадобится как минимум ^4d4dff3 сертификата заслуг^000000.
+Go ^4d4dffask around in Diel^000000 for more information.	Иди ^4d4dffрасспроси в Diel^000000, чтобы узнать больше.
+Sapha that registers adventurers in Diel.	Sapha, который регистрирует искателей приключений в Diel.
+Was his name ^4d4dffRhawyne^000000. Ask him.	Кажется, его звали ^4d4dffRhawyne^000000. Спроси его.
+Don't you have any exploit certification of Sapha?	У тебя нет ни одного сертификата заслуг Sapha?
+Do you think I'm that free?	Думаешь, я такая свободная?
+I'm not the one receiving request, I'm the one that makes the requests!!	Я не беру заказы, я их даю!!
+Tsk.	Тц.
+First, think of what you have to do.	Сначала подумай, что тебе нужно сделать.
+Meet Ahat by collecting exploit certifications.	Собери сертификаты заслуг и встреться с Ahat.
+And then find doubt what is the relationship between him and the crack.	А потом выясни, какая у него связь с трещиной.
+Start with collecting exploit certifications.	Начни со сбора сертификатов заслуг.
+You'll need at least 3 certifications to meet the minister.	Чтобы встретиться с министром, нужно как минимум 3 сертификата.
+Once you have your certifications, go make a request to meet the minister at the Adventurer's reception desk in Diel.	Когда будут сертификаты, подай запрос на встречу с министром на стойке приёма искателей приключений в Diel.
+Rhawyne will help you.	Rhawyne тебе поможет.
+So.. you got permitted?	Так.. тебе разрешили?
+I'm also curious who this Ahat character is.	Мне тоже интересно, кто такой этот Ahat.
+Good. I'll prepare some food until you come back.	Хорошо. Я приготовлю что-нибудь поесть, пока ты не вернёшься.
+I just found this amazing chocolate recipe a few days ago.	Я только что несколько дней назад нашла чудесный рецепт шоколада.
+Oh..no..	Ой..нет..
+When I was in Morocc.	Когда я была в Morocc.
+A colleague from the guild used to make chocolate stuff you see?	Коллега из гильдии делал шоколадные штуки, понимаешь?
+I thought it would be simple since he was making it.	Я думала, будет просто, раз уж он делал.
+So.....	Так что.....
+Wait till you taste it.	Жди, пока попробуешь.
+Now, get going.	А теперь иди.
+How was the minister?	Каким был министр?
+..Beautiful...	..Красивый...
+So.. how strange.	Значит.. как странно.
+..was it bad or good?	..было плохо или хорошо?
+No, that isn't important. Try to remember what you were there for.	Нет, это не важно. Вспомни, зачем ты туда ходил.
+Huh? Really?	А? Правда?
+You can tell the beauty even if the race is different.	Красоту видно, даже если раса другая.
+Do you job instead of dreaming about his appearance.	Займись делом, а не мечтай о его внешности.
+Clearing the crack area?	Уборка у трещины?
