@@ -99232,7 +99232,7 @@ Well then, master, goodbye. Goodbye!	Що ж, хазяїне, прощавай. Прощавай!
 :: beyond the previous state.	:: перевершують колишні.
 :: In addition, its appearance	:: Крім того, його зовнішність
 :: will evolve as well.	:: теж еволюціонує.
-:: based on different species.	:: за різними видами.
+:: based on different species.	:: на різні групи.
 :: Creatures of the same species	:: Істоти одного виду
 :: generally have a similar	:: зазвичай мають схожу
 :: appearance.	:: зовнішність.
@@ -99355,3 +99355,305 @@ Would you like to investigate the monsters here with me? It will definitely be m
 Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the investigator in Prontera, and come!!	Будь ласка, подай заявку на членство в <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, дослідника в Prontera, і приходь!!
 Ugh... To come to a place like this...	Ох... Прийти в таке місце...
 I usually pretended to be brave, but I think I was conscious of Elysia, the member I have a crush on.	Зазвичай я вдавав із себе сміливця, але, мабуть, це через Elysia, учасницю загону, в яку я закоханий.
+:: ^0000FFHomunculus^000000 appearances of the	:: Зовнішність нових типів ^0000FFHomunculus^000000
+:: new types can be classified	:: можна поділити за видами
+Actually, I'm the one who's more timid than anyone else... heck	Насправді я сам боягузливіший за всіх... от халепа
+Anyway... I'm in charge of investigating this place.	Хай там як... я відповідаю за дослідження цього місця.
+Have you heard about the investigation from Captain Joel? Adventurer, you have to completely hunt 100 monsters by yourself.	Ти чув про дослідження від капітана Joel? Шукачу пригод, тобі треба власноруч повністю вполювати 100 монстрів.
+Would you like to participate in the investigation of this place?	Хочеш узяти участь у дослідженні цього місця?
+Then should I ask another adventurer...	Тоді, може, попросити іншого шукача пригод...
+Ah, that's enough for today's investigation.	А, на сьогодні досліджень досить.
+It will be restored tomorrow, so if you can afford it, I would appreciate it if you could come and help me with the investigation!!	Завтра все відновиться, тож якщо матимеш змогу, буду вдячний, якщо прийдеш і допоможеш мені з дослідженням!!
+The content is the same as last time.	Завдання таке саме, як минулого разу.
+It would be nice if you could help me today...	Добре було б, якби ти допоміг мені сьогодні...
+Okay... Then hmm... I'll have to wait and see how much monsters spawn for a while.	Гаразд... Тоді хм... Доведеться почекати й подивитися, скільки монстрів з'явиться за якийсь час.
+Leave the rest to me!! Thanks!!	Решту залиш мені!! Дякую!!
+Oh, must you have a hard time enduring the cold here?	Ой, тобі, мабуть, важко зносити тутешній холод?
+Come back when you're a little hotter.	Повертайся, коли трохи зігрієшся.
+I'd like to ask the adventurer for help...	Я хотіла б попросити шукача пригод про допомогу...
+If you don't mind, why don't you join the Illusionary Survey Corps? Then you can help me!!!	Якщо не заперечуєш, чому б тобі не вступити до Корпусу дослідження ілюзій? Тоді зможеш мені допомогти!!!
+Please apply for membership to <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the Commander in Prontera, and come!!	Будь ласка, подай заявку на членство в <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, командира в Prontera, і приходь!!
+I never thought I would be sent to such a dangerous place alone... I wanted to come with Jirocker...	Ніколи не думала, що мене відправлять у таке небезпечне місце саму... Я хотіла прийти з Jirocker...
+Well, even if there was a Jirocker, he's a coward, so I'd be in a position to protect him...	Хоча навіть якби тут був Jirocker, він боягуз, тож це мені довелося б його захищати...
+You pretended to be brave... but I already noticed	Ти вдавав сміливця... але я вже помітила
+Is Jirocker doing his investigation safely in the abandoned village? I'm worried.	Чи безпечно Jirocker веде дослідження в покинутому селищі? Я хвилююся.
+Hmm... Actually, now is not the time to worry about Jirocker, Adventurer. Can you help me?	Хм... Взагалі-то зараз не час хвилюватися про Jirocker, шукачу пригод. Допоможеш мені?
+Did you hear that this is an investigation into how the monster population is maintained? Many adventurers come here to hunt, but it's a bit lacking.	Ти чув, що це дослідження того, як підтримується популяція монстрів? Сюди приходить полювати багато шукачів пригод, але цього трохи замало.
+It's easy to figure out the number of monsters when you deal with them hotly. How about you? Would you like to participate in the investigation of this place?	Кількість монстрів легко з'ясувати, коли гаряче з ними розправляєшся. А ти як? Хочеш узяти участь у дослідженні цього місця?
+Yeah, that's right...	Так, точно...
+Then I'll be shivering a little longer...	Тоді я потремчу ще трохи...
+Oh yes!! Thanks!!	О так!! Дякую!!
+I look forward to your hot hunting skills~~!!	Чекаю на твої гарячі мисливські вміння~~!!
+Ah, I think this should be enough for today!!	А, гадаю, на сьогодні цього досить!!
+If you come after tomorrow, you'll have something else to do~	Якщо прийдеш після завтра, матимеш іншу роботу~
+Ah, nice to meet you!! Are you here today to help with the investigation??	А, рада зустрічі!! Ти сьогодні прийшов допомогти з дослідженням??
+Your help is the same as last time~	Допомога така сама, як минулого разу~
+Okay... I'll keep shivering in the cold...	Гаразд... Буду й далі тремтіти на холоді...
+Kill 100 monsters regardless of type.	Убий 100 монстрів будь-якого виду.
+Have you finished already? You've done it hotly as expected~	Уже закінчив? Як і очікувала, гаряче впорався~
+Then I'll do the rest of the research for you~	Тоді решту досліджень я зроблю за тебе~
+Thank you for your hard work. I hope we can meet again!!	Дякую за старання. Сподіваюся, ми ще зустрінемося!!
+I'd like you to conduct the investigation together, but... you haven't joined the investigation team yet.	Я хотіла б провести дослідження разом, але... ти ще не вступив до дослідницького загону.
+Would you like to do something meaningful with me?	Хочеш зробити зі мною щось важливе?
+If you are interested, please meet <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, the Commander in Prontera, and join the Investigation Team and come back.	Якщо цікаво, зустрінься з <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI>, командиром у Prontera, вступи до дослідницького загону й повертайся.
+But I've always been interested in the phenomenon of illusion, and when the investigation team was founded, I actively applied for membership.	Але мене завжди цікавило явище ілюзії, і коли заснували дослідницький загін, я охоче подав заявку на членство.
+Because nobody has figured it out yet	Бо ніхто ще цього не з'ясував
+It's just the beginning of the current investigation, but it's sure to be a great first step	Нинішнє дослідження лише почалося, але це точно буде чудовий перший крок
+Therefore, fear can be overcome by will.	Отже, страх можна подолати силою волі.
+Investigation preparations are complete, now I'm waiting for someone who can adjust the monsters' levels.	Підготовку до дослідження завершено, тепер я чекаю на когось, хто зможе врегулювати кількість монстрів.
+How about you, why don't you participate in the investigation? You joined the investigation team for that, right?	А ти як, чому б не взяти участь у дослідженні? Ти ж для цього вступив до загону, так?
+I'll stay here	Я залишуся тут
+The sooner the better.	Що раніше, то краще.
+That's it for today.	На сьогодні все.
+If the current trend, I think we can resume the investigation in a day or so. Please come then.	Якщо так піде й далі, гадаю, ми зможемо відновити дослідження за день чи близько того. Приходь тоді.
+Please execute the operation as it was then.	Будь ласка, виконай операцію, як і тоді.
+Would you like to participate in the task of killing 100 monsters of any type?	Хочеш узятися за завдання вбити 100 монстрів будь-якого виду?
+You acted meaninglessly, I'm disappointed.	Ти вчинив безглуздо, я розчарований.
+You came through quickly, thank you.	Ти швидко впорався, дякую.
+That makes it easier to work out the numbers.	Так легше вирахувати кількість.
+I will finish the rest of the work soon and report it to the investigation team. Thank you for your hard work.	Я скоро закінчу решту роботи й доповім дослідницькому загону. Дякую за старання.
+It's nice weather.	Гарна погода.
+The weather is nice, but your level is low.	Погода гарна, але твій рівень низький.
+Would you like to join me too, adventurer? Uh... but you're not yet a member of the Illusion Investigation Corps.	Хочеш теж приєднатися до мене, шукачу пригод? Е-е... але ти ще не член Корпусу дослідження ілюзій.
+If you don't mind, please apply for membership with the Commander <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI> in Prontera.	Якщо не заперечуєш, подай заявку на членство в командира <NAVI>[Joel]<INFO>prt_in,136,34,</INFO></NAVI> у Prontera.
+After the flowers wither in winter, they will bloom again in spring. They always bloom in the place where the flowers withered and fell off.	Квіти, що зів'яли взимку, знову розквітнуть навесні. Вони завжди розквітають там, де квіти зів'яли й опали.
+It's the same with animals, the appearance of each of which varies innumerable, but for hundreds of years it has been discovered that there has always been a completely identical appearance	Так само й із тваринами: зовнішність кожної безмежно різна, але за сотні років виявили, що завжди трапляється цілком однакова зовнішність
+This is the core of the theory of reincarnation, and it takes a very long time to observe and investigate it.	Це суть теорії переродження, і на її спостереження й дослідження йде дуже багато часу.
+But in places like Illusion, monsters are multiplying at an abnormal rate.	Але в таких місцях, як Ілюзія, монстри розмножуються з аномальною швидкістю.
+No, to be precise, when the number of monsters in Illusion decreases, the number of monsters recovers very quickly.	Ні, точніше, коли кількість монстрів в Ілюзії зменшується, вона дуже швидко відновлюється.
+Because the speed at which monster objects recover is very fast, it is a good opportunity for me to check the 'object persistence' required by the Illusion Investigation Team and whether or not they are reincarnated.	Оскільки монстри відновлюються дуже швидко, це гарна нагода перевірити 'сталість особин', потрібну Корпусу дослідження ілюзій, і чи вони перероджуються.
+Would you like to join us in this meaningful investigation?	Хочеш приєднатися до нас у цьому важливому дослідженні?
+We'll just have to wait for the other investigators to come...	Доведеться просто чекати, поки прийдуть інші дослідники...
+This is enough for today's investigation.	На сьогодні досліджень досить.
+The population will be fully recovered tomorrow, so if you can afford it, I'd appreciate it if you could come and help me with the investigation.	Завтра популяція повністю відновиться, тож якщо матимеш змогу, буду вдячний, якщо прийдеш і допоможеш мені з дослідженням.
+Hello, are you here today to help with your investigation?	Вітаю, ти сьогодні прийшов допомогти з дослідженням?
+The contents to be executed are the same as last time.	Завдання таке саме, як минулого разу.
+Sorry, maybe I should ask someone else for help...	Вибач, мабуть, варто попросити про допомогу когось іншого...
+Thank you for coming back so quickly.	Дякую, що так швидко повернувся.
+Thanks to your work, data collection has never been easier.	Завдяки твоїй роботі збирати дані ще ніколи не було так легко.
+I'll send the results to the investigation team soon, thank you!!	Я скоро надішлю результати дослідницькому загону, дякую!!
+It has an <b>excellent effect</b> on urgency, overeating and indigestion.	Має <b>чудовий ефект</b> при нагальних позивах, переїданні й нетравленні.
+<font size = 10, color = DF0101>Caution: There is a report that excessive consumption of the product in a state of accumulated fatigue due to its strong carbonation effect may cause temporary memory loss.</font>	<font size = 10, color = DF0101>Увага: є повідомлення, що надмірне вживання продукту в стані накопиченої втоми через сильну газованість може спричинити тимчасову втрату пам'яті.</font>
+I'm Mumuz, Assistant Superintendent of the Juno Monster Society.	Я Mumuz, помічник наглядача Товариства монстрів Juno.
+Hey, I'm Mumuz, the assistant of the Juno Monster Society.	Агов, я Mumuz, помічник Товариства монстрів Juno.
+The Society has recently determined that some regional monsters have become excessively ferocious or have increased their numbers.	Нещодавно Товариство з'ясувало, що деякі місцеві монстри стали надмірно лютими або їх стало більше.
+I promote the work of the Monster Society in the city to assist Map Examiners...	Я розповідаю в місті про роботу Товариства монстрів, щоб допомогти інспекторам карт...
+I'm in charge of managing the Carbonated Water Vending Machine or guiding you to the place where the inspector is.	Я відповідаю за автомат із газованою водою та проводжу тебе туди, де інспектор.
+Well, it's just a little difficult...	Що ж, це трохи складно...
+You're not going? Heck, I'm sorry..	Не підеш? Ех, шкода..
+Wooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo fresh!	Сві-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-і-іже!
+I'm Dunea, Assistant Superintendent of the Juno Monster Society.	Я Dunea, помічниця наглядача Товариства монстрів Juno.
+I, Dunea, assistant to the Juno Monster Society!	Я, Dunea, помічниця Товариства монстрів Juno!
+I will assist adventurers for the sake of the world.	Я допомагатиму шукачам пригод заради світу.
+Um, I'd like to pick you up right away, but I'm a little underwhelmed.	Е-е, я хотіла б одразу тебе відправити, але щось я трохи не в формі.
+Here is a vending machine for soda water! You can refill it here!	Ось автомат із газованою водою! Тут можна поповнити запаси!
+I'm Remain, Assistant Superintendent of the Juno Monster Society.	Я Remain, помічниця наглядача Товариства монстрів Juno.
+This is Remain, the assistant of the Juno Monster Society!	Це Remain, помічниця Товариства монстрів Juno!
+According to recent investigations, it has been found that some regional monsters have become excessively ferocious or have increased their numbers.	За останніми дослідженнями з'ясувалося, що деякі місцеві монстри стали надмірно лютими або їх стало більше.
+That's why we're sending Map Examiners to such an area to subdue monsters.	Тому ми відправляємо в такі місцевості інспекторів карт, щоб приборкати монстрів.
+I'm Lemaine, the assistant to the Map Examiners!	Я Lemaine, помічниця інспекторів карт!
+Promoting the work of the Juno Monster Society for righteous people like this from the city...	Розповідаю праведним людям у місті про роботу Товариства монстрів Juno...
+I will promote the Carbonated Water Vending Machineor guide you to the place where the inspector is!	Я рекламуватиму автомат із газованою водою або проведу тебе туди, де інспектор!
+It's a bit difficult to just send... I can't get any money.	Просто так відправити трохи складно... Я ж грошей не отримаю.
+Where shall we take you then?	То куди тебе відвезти?
+I'm Kihana, Assistant Superintendent of the Juno Monster Society.	Я Kihana, помічниця наглядача Товариства монстрів Juno.
+I, Kihana, an assistant to the Juno Monster Society!	Я, Kihana, помічниця Товариства монстрів Juno!
+Nice to meet you. How can I help you?	Рада знайомству. Чим можу допомогти?
+Gee, I just can't send it!	Ох, я просто не можу відправити!
+You mean you're not going? Hmm, then there's nothing you can do!	Тобто ти не йдеш? Хм, тоді нічого не вдієш!
+Please use the Carbonated Water Vending Machine next to me!	Будь ласка, скористайся автоматом із газованою водою поруч зі мною!
+Hmm, then you can't take this!	Хм, тоді ти не можеш це взяти!
+I'm Avery, Assistant Superintendent of the Juno Monster Society.	Я Avery, помічниця наглядача Товариства монстрів Juno.
+This is Avery, the assistant of the Juno Monster Society!	Це Avery, помічниця Товариства монстрів Juno!
+Hey, how can I help you?	Агов, чим можу допомогти?
+Oh, sorry. It's not free...	Ой, вибач. Це не безкоштовно...
+If you need more, please use the refreshing Carbonated Water Vending Machine here.	Якщо треба ще, скористайся освіжальним автоматом із газованою водою тут.
+You should drink it sparingly... Huh, where should I take you?	Пий помалу... Га, куди тебе відвезти?
+I'm Eureka, Assistant Superintendent of the Juno Monster Society.	Я Eureka, помічниця наглядача Товариства монстрів Juno.
+This is Eureka, an assistant to the Juno Monster Society.	Це Eureka, помічниця Товариства монстрів Juno.
+These days, some local monsters have become overly ferocious or have increased numbers.	Останнім часом деякі місцеві монстри стали надто лютими або їх стало більше.
+So we came to the Juno Monster Society to coordinate this.	Тож ми прийшли до Товариства монстрів Juno, щоб це врегулювати.
+Juno Monster Society is a monster research facility based in Juno.	Товариство монстрів Juno — дослідницька установа з вивчення монстрів, розташована в Juno.
+We are dispatching Map Examiners to various places to subdue monsters.	Ми відправляємо інспекторів карт у різні місця, щоб приборкати монстрів.
+How are you? Are you interested?	Ну як? Цікаво?
+It's hard for me to just send it, but I can't even get money...	Мені важко просто так відправити, я ж навіть грошей не отримаю...
+Aren't you going?	Ти не йдеш?
+WKi, you can purchase as many as you like by using the Carbonated Water Vending Machine next to me.	Ві-хі, можеш купити скільки завгодно в автоматі з газованою водою поруч зі мною.
+Ah, it's refreshing, cool, and really nice.	А, освіжає, холодна й дуже смачна.
+I'm Staff, Assistant Superintendent of the Juno Monster Society.	Я Staff, помічник наглядача Товариства монстрів Juno.
+Staff, the assistant of the Juno Monster Society!!!	Staff, помічник Товариства монстрів Juno!!!
+Do you need my help!!!	Тобі потрібна моя допомога!!!
+The Juno Monster Society is literally a conference that studies monsters!!!	Товариство монстрів Juno — це буквально збори, що вивчають монстрів!!!
+...and in Juno.	...і в Juno.
+Recently, some local monsters have become excessively ferocious or their numbers have increased!!!	Останнім часом деякі місцеві монстри стали надмірно лютими або їх стало більше!!!
+That's why Map Examiners dispatched to different places are giving adventurers a quest to subdue monsters!!!	Тому інспектори карт, відправлені в різні місця, дають шукачам пригод завдання приборкати монстрів!!!
+I'm your assistant, Staff!!	Я твій помічник, Staff!!
+Promoting the work of the Monster Society in the city, gathering adventurers...	Розповідаю в місті про роботу Товариства монстрів, збираю шукачів пригод...
+And, we warp the adventurers who came to the place where the Map Examiner is!!!	І переносимо шукачів пригод, що прийшли, туди, де інспектор карти!!!
+You didn't think I'd warp you for nothing!!!	Ти ж не думав, що я перенесу тебе задарма!!!
+Pay the price and win!!!	Заплати й перемагай!!!
+Now, where do you want to dive into monster subjugation!!!	Ну, де хочеш поринути в приборкання монстрів!!!
+I'm Alonzo, Assistant Superintendent of the Juno Monster Society.	Я Alonzo, помічник наглядача Товариства монстрів Juno.
+This is Alonzo, assistant to the Juno Monster Society!	Це Alonzo, помічник Товариства монстрів Juno!
+It's a bit difficult to just send it. I'm tired too.	Просто так відправити трохи складно. Я теж утомився.
+Please use the Carbonated Water Vending Machine here.	Будь ласка, скористайся автоматом із газованою водою тут.
+BNP is tired from overwork, so please come tomorrow. Subjugation quests can only be made once a day.	BNP утомився від перепрацювання, тож приходь завтра. Завдання на приборкання можна брати лише раз на день.
+Thank you. I was tired but it worked out.	Дякую. Я втомився, але все вийшло.
+Huh? I must have fallen asleep. Did I tell you about the subjugation quest, huh? Can you talk to me again after waking me up a bit?	Га? Мабуть, я задрімав. Я розповідав тобі про завдання на приборкання, га? Можеш заговорити зі мною знову, коли я трохи прокинуся?
+Hello~ Adventurer~ I'm an INPU from the Juno Monster Society.	Вітаю~ Шукачу пригод~ Я INPU з Товариства монстрів Juno.
+Wow! Really? The quest is simple. It's about catching 80 monsters here in Einbroch Field.	Ого! Справді? Завдання просте. Треба вполювати 80 монстрів тут, у полях Einbroch.
+If you are an adventurer, you can easily solve it and come back? I'm looking forward to it.	Ти ж шукач пригод, легко впораєшся й повернешся? Чекаю з нетерпінням.
+Recently, we have detected an expansion of the monster colony.	Нещодавно ми виявили розширення колонії монстрів.
+I think it's because the number of monsters has increased, but I think it's because I haven't been subjugating monsters as much as I used to.	Гадаю, це через те, що монстрів побільшало, але, мабуть, і через те, що я приборкую їх не так часто, як раніше.
+In order to prevent further expansion of the monster colony, the Juno Monster Society is planning a massive subjugation.	Щоб не дати колонії монстрів розширитися ще більше, Товариство монстрів Juno планує масштабне приборкання.
+If colonies with increased population collide, it can cause damage to nearby residents.	Якщо колонії зі зрослою популяцією зіткнуться, це може зашкодити мешканцям поблизу.
+Nice to meet you. Do you think it would be more pleasant if you Accept the subjugation quest?	Радий знайомству. Як думаєш, чи не буде приємніше взяти завдання на приборкання?
+All you have to do is catch 80 monsters here in Einbroch Field. After you catch them all, come back to me and get your reward.	Треба лише вполювати 80 монстрів тут, у полях Einbroch. Коли всіх вполюєш, повертайся до мене по нагороду.
+Thank you and you worked hard.	Дякую, ти добре попрацював.
+These days, they criticize me for not being able to perform well. It's exhausting and hard to come out of this desolate place.	Останнім часом мене критикують, що я погано працюю. Виснажливо й важко вибратися з цього похмурого місця.
+I'm sorry. Thank you so much, I tried to complain for a while. If you help me tomorrow, I'll be twice as grateful, please take care of me.	Вибач. Щиро дякую, я трохи поскаржився. Якщо допоможеш мені завтра, я буду вдвічі вдячний, подбай про мене.
+You can carry out the subjugation quest again tomorrow. You must be tired, so return to the city and rest.	Завдання на приборкання можна виконати знову завтра. Ти, мабуть, утомився, тож повертайся до міста й відпочинь.
+Huh?! Where are you? Ah! Did you fall asleep? You have a guest.	Га?! Де ти? А! Ти заснув? У тебе гість.
+The Juno Monster Society is looking for people to submit subjugation quests.	Товариство монстрів Juno шукає людей для завдань на приборкання.
+You seem to be able to afford it?	Схоже, тобі це під силу?
+Thank you. All you have to do is catch 80 monsters here in Geffen Field. If you catch them all, please come and report to me.	Дякую. Треба лише вполювати 80 монстрів тут, у полях Geffen. Коли всіх вполюєш, приходь і доповідай мені.
+Recently, the number of monsters is increasing.	Останнім часом монстрів стає дедалі більше.
+As the number of monsters increases, the colony expands, and if monsters collide for power, humans can avoid them.	Що більше монстрів, то більше розростається колонія, і якщо монстри зіткнуться в боротьбі за владу, люди можуть від них постраждати.
+It is a level of prevention in advance.	Це запобіжний захід.
+Ah! Do you see that? You're the type of person who is always tired. Maybe it's because you put everything down and Accepted your tiredness? What the hell am I talking about?	А! Бачиш? Ти з тих, хто завжди втомлений. Може, тому, що ти все покинув і змирився з утомою? Що я взагалі верзу?
+I'm tired, so I say everything.	Я втомився, тож кажу все підряд.
+Catch 80 monsters here in Geffen Field, then come and report to me.	Вполюй 80 монстрів тут, у полях Geffen, тоді приходь і доповідай мені.
+You worked hard. I'm relieved again for a while. I can rest now. Subjugation quests are available again tomorrow, so if you have time, please drop by again.	Ти добре попрацював. Я знову спокійний на якийсь час. Тепер можна відпочити. Завдання на приборкання знову будуть завтра, тож якщо матимеш час, заходь ще.
+You can do the Lighthalzen Field subjugation quest again tomorrow. You must be tired, go in and rest. I'm a little tired too.	Завдання на приборкання в полях Lighthalzen можна виконати знову завтра. Ти, мабуть, утомився, іди відпочинь. Я теж трохи втомився.
+Wow... I'm still tired, so don't make fun of me. I think I'll be less tired if I drink three.	Ого... Я досі втомлений, тож не смійся з мене. Думаю, я менше втомлюватимусь, якщо вип'ю три.
+Really?! I've only heard of it, I've never tried it, but I heard that it works so well.	Справді?! Я лише чув про неї, ніколи не пробував, але чув, що вона дуже добре діє.
+Huh?! Oh, that's right. Were you working part-time? Ah! It's the Juno Monster Society. Welcome!	Га?! А, точно. Ти підробляв? А! Це Товариство монстрів Juno. Ласкаво просимо!
+This is the Juno Monster Society.	Це Товариство монстрів Juno.
+Why are you so blunt?	Чого ти такий різкий?
+You just need to catch 80 monsters in the Lighthalzen Field here.	Треба лише вполювати 80 монстрів тут, у полях Lighthalzen.
+Thank you and thank you. It's working.	Дякую й ще раз дякую. Працює.
+I'm also on a part-time job. I don't know the details.	Я теж тут на підробітку. Подробиць не знаю.
+I heard it when I started explaining about the monster colonies and the number of individuals...	Я чув, як почали пояснювати про колонії монстрів і кількість особин...
+I get a little sleepy while listening to the explanation. It's too difficult to explain.	Слухаючи пояснення, мене трохи хилить у сон. Надто складно пояснювати.
+Isn't it important to catch monsters in Lighthalzen Field and get rewards?	Хіба не головне — вполювати монстрів у полях Lighthalzen і отримати нагороду?
+I'm sorry. I'm so sleepy. I got a part-time job because the pay was good	Вибач. Мені так хочеться спати. Я пішов на підробіток, бо добре платили
+Without a substitute.. I'm going to keep it up all day.. First, I'll work steadily and then I'll sue you after I quit.	Без підміни.. я так цілий день стоятиму.. Спершу сумлінно попрацюю, а як звільнюся — подам на тебе до суду.
+All you have to do is catch 80 monsters in Lighthalzen Field. If you catch them all, ask me to confirm and receive your reward.	Треба лише вполювати 80 монстрів у полях Lighthalzen. Коли всіх вполюєш, попроси мене перевірити й отримай нагороду.
+You worked hard. Uh.. Due to the problem of the number of individuals, you can only do the subjugation quest once a day, so you can do it again tomorrow.	Ти добре попрацював. Е-е.. Через проблему з кількістю особин завдання на приборкання можна виконувати лише раз на день, тож приходь завтра.
+Oh, I'm so tired. I wish I could get some substitutes...	Ох, я так утомився. Хотів би я, щоб мене хтось підмінив...
+Can you do the subjugation quest tomorrow? I'm tired, so please don't talk to me?	Можеш виконати завдання на приборкання завтра? Я втомився, тож, будь ласка, не говори зі мною?
+Really? Nothing else to say later?	Справді? Потім більше нічого не скажеш?
+Ah! She... She says it again. Aye, what are you talking about?	А! Вона... Вона знову за своє. Ех, що ти таке кажеш?
+Good! Goodbye~ See you next time~	Добре! Бувай~ До наступного разу~
+Ah! I can do the subjugation quest again. Is it time for me to work?	А! Можна знову виконувати завдання на приборкання. Мені вже час працювати?
+Because I'm busy right now. Only those who want to make a subjugation quest talk to me.	Бо я зараз зайнята. Говоріть зі мною лише ті, хто хоче взяти завдання на приборкання.
+Were you a guest? Then you should be kind.	Ти був гостем? Тоді треба бути ввічливою.
+All you have to do is catch 80 monsters in the Starlight Coral Zone, because even if you catch shellfish, crab, and ester, they don't count! You don't have to catch them. Then, hard work!!	Треба лише вполювати 80 монстрів у зоні Starlight Coral, бо навіть якщо вполюєш shellfish, crab і ester, вони не рахуються! Їх ловити не треба. Тоді, до праці!!
+Ah?! You're disturbing me like this again. You can still be a guest, so be kind.	А?! Ти знову мені отак заважаєш. Ти ж усе ще можеш бути гостем, тож треба бути ввічливою.
+This is a quest to catch monsters in the Starlight Coral to control the number of individuals.	Це завдання — ловити монстрів у Starlight Coral, щоб контролювати кількість особин.
+Clams, crabs, and esters do not need to be caught because there is no need to control the population.	Clam, crab і ester ловити не треба, бо їхню популяцію контролювати не потрібно.
+Don't ask why. I don't know because I work part-time. Customer!	Не питай чому. Я не знаю, бо я на підробітку. Клієнте!
+Okay! Goodbye~ See you next time~	Гаразд! Бувай~ До наступного разу~
+Ahhh?! Really!! They are so disturbing. Do you see Esther standing over there? You must be able to speak, but when I talk to you, you don't answer?	А-а-а?! Справді!! Вони так дратують. Бачиш Esther, що стоїть он там? Вона ж уміє говорити, але коли я до неї звертаюся, не відповідає?
+Obviously, when you see adventurers passing by, you seem to be having a conversation. Are you shy? Why don't you talk to me?	Звісно, коли бачить шукачів пригод, що проходять повз, наче розмовляє. Соромиться? Чому б не поговорити зі мною?
+If you catch 80 monsters in the Starlight Coral Zone, talk to me.	Коли вполюєш 80 монстрів у зоні Starlight Coral, звернися до мене.
+Clams, crabs, and esters are not counted even if you catch them, so don't come and ask them later.	Clam, crab і ester не рахуються, навіть якщо їх вполюєш, тож не приходь потім про них питати.
+Oh! You did a great job. Subjugation quests can be done tomorrow as well. Whether you come or not when you are free.	О! Чудова робота. Завдання на приборкання можна виконати й завтра. Приходь, коли будеш вільний, або ні.
+I've been standing here alone for a few days, and I hope someone will come to take over tomorrow.	Я стою тут сама вже кілька днів і сподіваюся, що завтра хтось прийде мене змінити.
+Is this your first drink? It's always fun to try new flavors. Thank you.	Це твій перший напій? Завжди цікаво спробувати нові смаки. Дякую.
+Huh?! A guest came in a moment's glance.	Га?! Гість з'явився, щойно я відвела погляд.
+You can do the subjugation quest again.	Можна знову виконати завдання на приборкання.
+The Juno Monster Society is conducting a subjugation quest.	Товариство монстрів Juno проводить завдання на приборкання.
+Are you from Port Malaya?	Ти з Port Malaya?
+You can catch 80 monsters in the field in front of Thanatos Tower in this place. After you catch them all, report to me.	Можеш вполювати 80 монстрів у полі перед Thanatos Tower тут. Коли всіх вполюєш, доповідай мені.
+This is a subjugation quest to reduce the number of monsters in front of Thanatos.	Це завдання на приборкання, щоб зменшити кількість монстрів перед Thanatos.
+The number of monsters may increase and damage may occur, so it seems to be intended to reduce the number of monsters in advance.	Монстрів може побільшати, і можуть бути збитки, тож, схоже, мета — заздалегідь зменшити їхню кількість.
+Before the part-time job, I thought that the Monster Society was just a game, but it seems to be working.	До підробітку я думав, що Товариство монстрів — це просто гра, але, схоже, воно працює.
+Hahaha.. Do you know Port Malaya? It's a great place.	Ха-ха-ха.. Ти знаєш Port Malaya? Чудове місце.
+In case you misunderstood, I am not the captain of the port of Malaya.	Щоб ти не зрозумів хибно: я не капітан порту Malaya.
+This captain's outfit is so cool, so I wanted to wear it, but if I wear it there, it becomes an impersonation. I'm just leaving my hometown and wearing it.	Цей капітанський одяг такий класний, що я захотів його вдягти, але якщо вдягнути його там, це буде видаванням себе за іншого. Я лише поїхав з рідних країв і ношу його.
+Ah .. I want to go home all of a sudden. When my mother left home, she said that she had a hard time, but it really was.	Ах.. Мені раптом захотілося додому. Коли мама пішла з дому, казала, що їй було важко, і це справді так.
+Catch 80 monsters in front of Thanatos Tower and report it to me.	Вполюй 80 монстрів перед Thanatos Tower і доповідай мені.
+You worked hard. Subjugation quests are available every day, so if you have time, please come again.	Ти добре попрацював. Завдання на приборкання є щодня, тож якщо матимеш час, приходь ще.
+You can do the Turtle Island subjugation quest again tomorrow. When will I be able to return to being a chef?	Завдання на приборкання на Turtle Island можна виконати знову завтра. Коли ж я зможу знову стати кухарем?
+Heh heh.. I thought it was a monster. Why are you standing there without a sign?	Хе-хе.. Я думав, це монстр. Чого ти стоїш там мовчки?
+You can do the Turtle Island subjugation quest again.	Можна знову виконати завдання на приборкання на Turtle Island.
+Hey heh.. I thought it was a monster. Did you come to receive a subjugation quest?	Хе-хе.. Я думав, це монстр. Ти прийшов по завдання на приборкання?
+Are you not a cook?	Ти не кухар?
+Except for Tara Frog, you can catch 80 monsters on Turtle Island. If you catch them all, come to me and receive a reward.	Крім Tara Frog, можна вполювати 80 монстрів на Turtle Island. Коли всіх вполюєш, приходь до мене по нагороду.
+This is a quest that requires you to catch 80 monsters on Turtle Island.	Це завдання, у якому треба вполювати 80 монстрів на Turtle Island.
+Ah! By the way, even if you catch Tara Frog, it doesn't count. If you don't touch anything, it's a gentle monster, so you can avoid it.	А! До речі, навіть якщо вполюєш Tara Frog, вона не рахується. Якщо її не чіпати, це лагідний монстр, тож її можна обійти.
+Yes, I am. I'm a cook. I'm tired from work I'm not used to right now, so I can't remember.	Так, я кухар. Я втомився від незвичної роботи, тож не пам'ятаю.
+I feel like I wrote in the document that I was definitely looking for a part-time job as a kitchen assistant. When I woke up, somehow, I was working here as an Map Examiner for subjugation.	Мені здається, я точно писав у документах, що шукаю підробіток помічника на кухні. А коли прокинувся, якось опинився тут, працюючи інспектором карти з приборкання.
+Really why? I can't do this roughly, I'd be thrilled.	Справді, чому? Я не можу робити це абияк, я був би в захваті.
+Other than Tara Frog, catch 80 monsters on Turtle Island and come to me to receive a reward.	Крім Tara Frog, вполюй 80 монстрів на Turtle Island і приходь до мене по нагороду.
+This is the promised reward. The subjugation quest can be resumed tomorrow, so if you have time, please come.	Ось обіцяна нагорода. Завдання на приборкання можна відновити завтра, тож якщо матимеш час, приходь.
+Hello!! You're here again! This is Map Examiner Tailing from the Juno Monster Society!	Вітаю!! Ти знову тут! Це інспектор карти Tailing з Товариства монстрів Juno!
+Ummm, thank you so much~ It's refreshing carbonated water~?	Ммм, щиро дякую~ Це освіжальна газована вода~?
+Cuckoo~ Clap~	Ку-ку~ Плесь~
+Ah, that's cool~!	А, як класно~!
+Oh, adventurer, wait a minute~ Give me time to wrap this around my neck, please talk to me again after a while~	Ой, шукачу пригод, зачекай хвилинку~ Дай мені час обмотати це довкола шиї, заговори зі мною знову трохи згодом~
+Hello!! You're here again! I'm Modaka, an Map Examiner dispatched from the Juno Monster Society!	Вітаю!! Ти знову тут! Я Modaka, інспектор карти, відправлений Товариством монстрів Juno!
+Oh, would you like to take a quest?	О, хочеш узяти завдання?
+You just need to kill 80 monsters in this field where I am located~	Треба лише вбити 80 монстрів у цьому полі, де я стою~
+Then I'll be waiting here, please be careful~!	Тоді я чекатиму тут, будь обережний~!
+The nearest city from here is Lighthalzen~	Найближче місто звідси — Lighthalzen~
+Yes, if you need teleportation, please let me know!	Так, якщо потрібна телепортація, скажи мені!
+Yes, then I will move you!!	Так, тоді я тебе перенесу!!
+You just need to subdue 80 monsters in my area regardless of type~	Треба лише приборкати 80 монстрів у моїй місцевості, будь-якого виду~
+After subjugating, please come back to me~	Після приборкання повертайся до мене~
+You're here~	Ти тут~
+I think today's goal has been achieved. Thank you~	Гадаю, сьогоднішньої мети досягнуто. Дякую~
+I hope you can come tomorrow too!!!	Сподіваюся, ти прийдеш і завтра!!!
+You can do the quest to subdue the Turtle Island dungeon again tomorrow. You must be tired, so go home and rest.	Завдання на приборкання в підземеллі Turtle Island можна виконати знову завтра. Ти, мабуть, утомився, тож іди додому й відпочинь.
+Oh! Thank you. You are so kind. I'll drink.	О! Дякую. Ти такий добрий. Вип'ю.
+Hmm! I think a guest has arrived.	Хм! Здається, прийшов гість.
+You can do the subjugation of the Turtle Island dungeon again.	Можна знову виконати приборкання в підземеллі Turtle Island.
+The Juno Monster Society prepared a quest to subdue the Turtle Island dungeon. Do you have any thoughts?	Товариство монстрів Juno підготувало завдання на приборкання в підземеллі Turtle Island. Що скажеш?
+third	третій
+After catching 80 monsters in the Turtle Island dungeon, come and report to me. Then I wish you good luck.	Вполюй 80 монстрів у підземеллі Turtle Island, тоді приходь і доповідай мені. Бажаю удачі.
+I was looking for a quiet place, and I found a suitable job, so I applied as an Map Examiner.	Я шукав тихе місце, знайшов підхожу роботу й подався в інспектори карт.
+The problem is that my stay is getting longer than I expected.	Біда в тому, що я тут затримуюся довше, ніж розраховував.
+I want to go home soon..	Хочу скоріше додому..
+I heard that a collision between colonies is predicted due to an increase in the number of monsters.	Я чув, що через зростання кількості монстрів прогнозують зіткнення колоній.
+If the monster colonies collide with each other, don't humans try to reduce the number of them in advance?	Якщо колонії монстрів зіткнуться, хіба люди не намагатимуться заздалегідь зменшити їхню кількість?
+After catching 80 monsters in the Turtle Island dungeon, come and report to me. I'll be waiting for you.	Вполюй 80 монстрів у підземеллі Turtle Island, тоді приходь і доповідай мені. Я чекатиму на тебе.
+You solved it quickly. It's great. I can do this subjugation quest again tomorrow, so I'll see you again if I have time.	Ти швидко впорався. Чудово. Це завдання на приборкання можна знову виконати завтра, тож побачимося, якщо матимеш час.
+You don't have anything to do? You're coming tomorrow, so why are you talking to me again?	Тобі нічим зайнятися? Ти ж прийдеш завтра, то чого знову зі мною говориш?
+Oh, you know something? I'll drink well. I wanted to try it, but I couldn't drink it because it was expensive.	О, ти дещо знаєш? Вип'ю із задоволенням. Хотів спробувати, але не міг, бо дорого.
+Huh?! Friends, have we seen each other? Isn't it? It's like we're seeing each other for the first time...	Га?! Друже, ми бачилися? Хіба ні? Наче бачимося вперше...
+Woah~ I can do the subjugation quest again. Do you have any thoughts?	Ого~ Можна знову виконати завдання на приборкання. Що скажеш?
+Come on! Do you have any intention of subjugating?	Ну ж бо! Маєш намір узятися за приборкання?
+Nobis?	Nobis?
+Yeah! Yeah! I tell you to go and catch 80 monsters in Yanggeochon here, and when you catch them all, they report and come to me.	Так! Так! Кажу тобі: іди й вполюй 80 монстрів тут, у Yanggeochon, а коли всіх вполюєш, доповідай і приходь до мене.
+What are you talking about? It's just a quest to catch monsters.	Що ти таке кажеш? Це просто завдання вполювати монстрів.
+But what! You received a request for 20 permuters and 20 freezers, and you got all the permuters, but there are still five freezers?	Але що! Ти отримав замовлення на 20 permuter і 20 freezer, permuter усіх дістав, а freezer бракує ще п'ятьох?
+How good is it to just kill all the monsters in this neighborhood so this doesn't happen? Isn't it?	Хіба не краще просто перебити всіх монстрів в околицях, щоб такого не траплялося? Хіба ні?
+Huh? Is this your first time seeing Novice?	Га? Ти вперше бачиш Novice?
+When I was a Novice, even though it was like a living dungeon, I just said that I went there. It's gum.	Коли я був Novice, хоч там було як у справжньому підземеллі, я просто казав, що ходив туди. Це дрібниця.
+What are you doing? Why don't you go and catch 80 monsters in Yanggeochon?	Що ти робиш? Чому б тобі не піти й не вполювати 80 монстрів у Yanggeochon?
+Well, I'm not as good as I am, but my skills aren't that bad. I'm going to stay here, even if I want to do a subjugation quest tomorrow as well.	Ну, я не такий вже й вправний, але й не такий поганий. Я залишуся тут, навіть якщо захочеш узяти завдання на приборкання й завтра.
+Today is fine now!!	На сьогодні вже досить!!
+If you want to do more subjugation, please come back tomorrow!!	Якщо хочеш ще приборкувати, приходь завтра!!
+Are you giving it to me~?? I'll drink it well!!	Це мені~?? Вип'ю із задоволенням!!
+Gulp~ Gulp~~~!!!!	Ковть~ Ковть~~~!!!!
+Ugh...?? What is this subtle taste...	Ух...?? Що це за тонкий присмак...
+Uh... I'm a bit hazy right now, but could you talk to me again after a while??	Е-е... У мене трохи паморочиться в голові, можеш заговорити зі мною трохи згодом??
+Hello! I'm Chakarina, an Map Examiner dispatched from the Juno Monster Society~!	Вітаю! Я Chakarina, інспектор карти, відправлена Товариством монстрів Juno~!
+Are you Accepting requests?!	Береш замовлення?!
+You just need to kill 80 monsters in this field where I am located!	Треба лише вбити 80 монстрів у цьому полі, де я стою!
+I'll trust you to finish it quickly!!	Довіряю тобі швидко з цим покінчити!!
+Rachel is the closest to here!!	Найближче звідси — Rachel!!
+Yes, if you need teleportation, please let me know!!	Так, якщо потрібна телепортація, скажи мені!!
+Yes! Then get ready~!!	Так! Тоді готуйся~!!
+Have you ever heard of a monster colony expansion?	Ти колись чув про розширення колоній монстрів?
+It should have been a continuous subjugation, but I think it was on the verge of a dangerous situation due to a brief hiatus.	Приборкання мало бути безперервним, але, схоже, через коротку перерву ситуація стала майже небезпечною.
+So the Juno Monster Society dispatched several Map Examiners, and that's why I came here.	Тож Товариство монстрів Juno відправило кількох інспекторів карт, тому я й прийшла сюди.
+See you again!!	До зустрічі!!
+If you come after subjugating, I will give you a good reward~!!	Якщо прийдеш після приборкання, дам тобі гарну нагороду~!!
+After all, you came to finish quickly!!	Зрештою, ти швидко впорався!!
+I don't think there will be any problems with subjugation if only you have an adventurer...	Гадаю, з приборканням не буде проблем, якщо є такий шукач пригод, як ти...
+I hope you can come and help me tomorrow too...!	Сподіваюся, ти прийдеш і допоможеш мені й завтра...!
+Hello!! You're here again! I'm Dove, an Map Examiner dispatched from the Juno Monster Society!	Вітаю!! Ти знову тут! Я Dove, інспектор карти, відправлена Товариством монстрів Juno!
+Today, you're done.	На сьогодні ти все.
+Please come back tomorrow.	Будь ласка, приходь завтра.
