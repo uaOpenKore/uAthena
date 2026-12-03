@@ -8486,6 +8486,74 @@ static int clif_initstatus_deferred_timeout(int tid, t_tick tick, intptr_t id, i
  * 007d NCAg}bv
  * mapNKvf[^S
  *------------------------------------------*/
+/// [iteminfo] Items the content (GRF) does not know -- the Enchanter's stones and any later custom item -- are
+/// described by the server for BornRok (S. 2026-12-02: the server gives signed clients the info instead of the GRF):
+/// db/client_iteminfo.txt, lines "<id><TAB><name><TAB><description>" (\n in the description = a new line).
+/// Sent once per session to BornRok 0.0.172+ as 0x7b00 <len>.W <count>.W { <id>.W <namelen>.B <name> <desclen>.W
+/// <desc> }*, chunked under 16 KB. The old client never gets it (it shows such items as unknown).
+#define BRK_ITEMINFO_BUILD 172
+static struct brk_iteminfo { unsigned short id; char* name; char* desc; } *brk_items = NULL;
+static int brk_item_count = -1;
+static void clif_brk_iteminfo_load(void)
+{
+	char path[1024], line[4096];
+	FILE* fp;
+	brk_item_count = 0;
+	sprintf(path, "%s/client_iteminfo.txt", db_path);
+	if ((fp = fopen(path, "r")) == NULL)
+		return;
+	while (fgets(line, sizeof(line), fp)) {
+		char *t1, *t2, *e, *d;
+		int id;
+		if (line[0] == '/' || line[0] == '\n' || line[0] == '\r') continue;
+		line[strcspn(line, "\r\n")] = 0;
+		if ((t1 = strchr(line, '\t')) == NULL || (t2 = strchr(t1 + 1, '\t')) == NULL) continue;
+		*t1 = *t2 = 0;
+		id = atoi(line);
+		if (id <= 0 || id > 0xffff) continue;
+		for (d = e = t2 + 1; *e; e++, d++) {	// "\n" -> a new line
+			if (e[0] == '\\' && e[1] == 'n') { *d = '\n'; e++; }
+			else *d = *e;
+		}
+		*d = 0;
+		RECREATE(brk_items, struct brk_iteminfo, brk_item_count + 1);
+		brk_items[brk_item_count].id = (unsigned short)id;
+		brk_items[brk_item_count].name = aStrdup(t1 + 1);
+		brk_items[brk_item_count].desc = aStrdup(t2 + 1);
+		brk_item_count++;
+	}
+	fclose(fp);
+	ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' entries in '"CL_WHITE"%s"CL_RESET"'.\n", brk_item_count, path);
+}
+
+static void clif_brk_iteminfo(struct map_session_data* sd)
+{
+	int fd = sd->fd, i = 0;
+	if (brk_item_count < 0)
+		clif_brk_iteminfo_load();
+	while (i < brk_item_count) {
+		int len = 6, n = 0;
+		WFIFOHEAD(fd, 16384);
+		WFIFOW(fd,0) = 0x7b00;
+		for (; i < brk_item_count; i++) {
+			int nl = (int)strlen(brk_items[i].name), dl = (int)strlen(brk_items[i].desc);
+			if (nl > 255) nl = 255;
+			if (len + 5 + nl + dl > 16000) break;
+			WFIFOW(fd,len) = brk_items[i].id;
+			WFIFOB(fd,len+2) = (unsigned char)nl;
+			memcpy(WFIFOP(fd,len+3), brk_items[i].name, nl);
+			WFIFOW(fd,len+3+nl) = (unsigned short)dl;
+			memcpy(WFIFOP(fd,len+5+nl), brk_items[i].desc, dl);
+			len += 5 + nl + dl;
+			n++;
+		}
+		if (n == 0) { i++; continue; }	// one entry bigger than a chunk: skip it
+		WFIFOW(fd,2) = len;
+		WFIFOW(fd,4) = n;
+		WFIFOSET(fd, len);
+	}
+}
+
 void clif_parse_LoadEndAck(int fd,struct map_session_data *sd)
 {
 	if(sd->bl.prev != NULL)
@@ -8517,6 +8585,10 @@ void clif_parse_LoadEndAck(int fd,struct map_session_data *sd)
 		clif_refreshlook(&sd->bl,sd->bl.id,LOOK_CLOTHES_COLOR,sd->vd.cloth_color,SELF);
 
 	// item
+	if (sd->state.bornrok && sd->bornrok_build >= BRK_ITEMINFO_BUILD && !sd->state.brk_iteminfo) {
+		sd->state.brk_iteminfo = 1;
+		clif_brk_iteminfo(sd);
+	}
 	pc_checkitem(sd);
 	clif_inventorylist(sd);
 

@@ -577,6 +577,7 @@ struct map_session_data {
 		unsigned at_restoring : 1; // [autotrade] a kept shop being brought back after a restart (no client)
 		unsigned renewal_npc : 1; // [npcsprite] the client draws the renewal NPC sprites (BornRok marks its map login)
 		unsigned bornrok : 1; // [client] the map login carries BornRok's BRK mark
+		unsigned brk_iteminfo : 1; // [iteminfo] db/client_iteminfo.txt was sent this session (0x7b00)
 		unsigned uok210 : 1; // [client] the map login carries uOK210's (OpenKore fork) UOK mark
 		unsigned utf8_text : 1; // [lang] BornRok shows UTF-8 NPC text (BRK capability bit 2): the non-cp1251 languages
 		unsigned autopay : 1; // [playlimit] @autopay on: every minute played is paid in zeny instead of counted
