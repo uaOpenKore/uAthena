@@ -67271,3 +67271,603 @@ his stacks of well organized	стопки его хорошо упорядоченных
 files remain here in the lab.^000000	папок остались здесь, в лаборатории.^000000
 Name: Engeod	Имя: Энгеод
 Age: XX	Возраст: XX
+Height: XXX	Рост: XXX
+Weight: XX	Вес: XX
+Name: Kashutii	Имя: Кашутии
+Name: Prufoz	Имя: Пруфоз
+[Ghalstein]	[Гальштейн]
+Isn't Lighthalzen such	Разве Lighthalzen не
+a wonder to behold with	чудо со всем его
+all of its splendor and	великолепием и
+magnificent beauty?	удивительной красотой?
+Well, I don't know.	Ну, не знаю.
+Oh, and the weather is	О, и погода сегодня
+so nice today, perfect	такая хорошая, как раз для
+for a stroll in the park	прогулки в парке
+or a lovely picnic. Ah~	или чудесного пикника. А-ах~
+Oh, I'm so glad you	О, я так рад, что вы
+agree. The people who	согласны. Люди, которые
+live here are so kind and	здесь живут, такие добрые и
+so happy, you can literally	такие счастливые, что буквально
+feel everyone's gentle warmth.	чувствуешь их мягкое тепло.
+Well, maybe if you	Что ж, если вы не видите
+don't see it right this	этого прямо
+moment, I'm sure you'll	сейчас, я уверен, вы скоро
+discover something to	найдёте в этом городе что-то,
+love about this city soon.	что полюбите.
+Anyway, I hope you	Как бы то ни было, желаю вам
+have a good day today~	хорошего дня~
+Yes, Lighthalzen	Да, Lighthalzen
+couldn't be perfecter.	не мог бы быть совершеннее.
+Ahahahaha... But still...	Ха-ха-ха-ха... Но всё же...
+Hm. Um. Oh, never mind.	Хм. Э-э. О, не обращайте внимания.
+Hm? It's a little	Хм? Сегодня немного
+cloudy today, isn't it?	облачно, правда?
+It would be nice to stay	Было бы хорошо посидеть
+inside, listening to some	дома, слушая какую-нибудь
+nice music while enjoying	хорошую музыку и наслаждаясь
+a hot cup of tea, wouldn't it?	горячей чашкой чая, правда?
+Ahhh!	А-а-ах!
+Such pleasant weather~	Какая приятная погода~
+I'm so glad I'm outside	Я так рад, что я на улице
+and enjoying the sunlight.	и наслаждаюсь солнцем.
+Feel it. It's so warm and	Почувствуйте его. Оно такое тёплое и
+nice on your face, isn't it?	приятное на лице, правда?
+The sun is gently	Солнце ласково
+shining, the breeze is	светит, ветерок
+gently blowing. Oh, this	ласково веет. О, эта
+weather could not be better!	погода не могла бы быть лучше!
+Yes, you're right.	Да, вы правы.
+Uh, what were you doing just now?	Э-э, что вы только что делали?
+Yes, right now is the	Да, именно сейчас
+best time to be outside	лучшее время быть на улице
+and to enjoy all of this	и наслаждаться всем этим
+fresh, wonderful air. Come,	свежим, чудесным воздухом. Давайте,
+take a deep breath with me.	вдохните глубоко вместе со мной.
+Ooooh. Ahhhhhh~ Excellent!	У-у-ух. А-а-ах~ Отлично!
+I don't quite follow what	Я не совсем понимаю, что
+you're saying. I was merely	вы говорите. Я просто
+enjoying the sunny perfection	наслаждался солнечным совершенством
+of Lighthalzen as usual...	Lighthalzen, как обычно...
+But I heard you talking about something...	Но я слышал, как вы о чём-то говорили...
+No! You must	Нет! Вы, наверное,
+have mistaken me	спутали меня
+for somebody else!	с кем-то другим!
+^3355FFEven if it wasn't	^3355FFДаже если это был не
+Ghalstein that you	Гальштейн, кого ты
+just heard, he reacted	только что слышал, он очень
+pretty strongly to what	бурно отреагировал на
+you said to to him. Almost	твои слова. Будто
+as if he had something to hide... ^000000	ему есть что скрывать... ^000000
+Hm? Judging from the	Хм? Судя по
+look on your face, you	выражению вашего лица, вы,
+apparently still believe	похоже, всё ещё верите,
+that I was involved in some	что я участвовал в какой-то
+kind of clandestine meeting.	тайной встрече.
+Yes, I'm sure of it!	Да, я уверен!
+That was definitely you!	Это точно были вы!
+Your voice, your way of	Ваш голос, вашу манеру
+speaking is unmistakable!	говорить ни с чем не спутаешь!
+Alright. Yes, it's	Ладно. Да, это
+true that I did meet	правда, я тайно
+someone in secret. But	с кем-то встречался. Но
+what gives you the right	какое вы имеете право
+to interrogate me in this	допрашивать меня в такой
+rather aggressive fashion?	довольно агрессивной манере?
+I'm not interrogating...	Я не допрашиваю...
+I'm not interrogating	Я не допрашиваю
+you. No, not at all.	вас. Нет, совсем нет.
+It's, um, it's just...	Просто, э-э, просто...
+Who are you dealing with?	С кем вы имеете дело?
+I was just curious.	Мне просто было интересно.
+Who are you dealing	С кем вы имеете
+with? I heard something	дело? Я слышал что-то
+about some organization	о какой-то организации,
+that's supposedly very	которая якобы очень
+powerful and I'm starting	могущественна, и я начинаю
+to get really concerned.	всерьёз волноваться.
+I don't think I can	Не думаю, что могу
+ignore hearing about	игнорировать слухи о
+any kind of dangerous	какой-то опасной
+corporation, even if	корпорации, даже если бы
+I wanted to. Turning my	хотел. Отвернуться от
+back to this seems wrong...	этого — неправильно...
+You really	Вы правда
+feel that way?	так считаете?
+a moment. I need	минутку. Мне нужно
+some time to think	время подумать,
+about how I can best	как лучше всего
+handle this situation.	справиться с этой ситуацией.
+Just curious...?	Просто интересно...?
+Well, I hope that	Что ж, надеюсь,
+you don't interfere	вы не вмешиваетесь
+too much with other	слишком сильно в чужую
+people's lives just	жизнь лишь
+out of curiosity.	из любопытства.
+You really shouldn't	Вам правда не стоит
+make something your	лезть в чужие дела, если
+business if you're not	вам это не интересно
+interested or willing	и вы не готовы
+to commit. Now, if you	взять на себя обязательства. А теперь,
+would excuse me...	простите...
+I didn't mean to	Я не хотел
+stick my nose into	совать нос
+your personal business.	в ваши личные дела.
+Well, that's quite	Что ж, ничего
+alright. I accept	страшного. Я принимаю
+your apology, but	ваши извинения, но
+I must warn you	должен предупредить вас,
+not to pry into my	чтобы вы не лезли в мои
+personal affairs.	личные дела.
+Now I don't know.	Теперь я не знаю.
+I suppose I could	Наверное, я мог
+be wrong, I guess.	ошибиться.
+Yes, I wouldn't	Да, я не
+recommend running	советовал бы бегать
+around, indiscriminately	и без разбора обвинять
+accusing random people	случайных людей
+of doing strange things.	в странных вещах.
+I've come into a	Я принял
+decision and found	решение и нашёл
+a way that I can let	способ, как я могу
+you into my confidence	довериться вам,
+without putting the efforts	не подвергая риску усилия
+of my organization at risk.	моей организации.
+As you may have already	Как вы, наверное, уже
+guessed, I'm a member of an	догадались, я член
+organization whose ultimate	организации, чья конечная
+goal is to put an end to the	цель — положить конец
+However, before I relate	Однако, прежде чем я расскажу
+more information regarding	больше о
+my organization and its work, I shall require your cooperation.	своей организации и её работе, мне понадобится ваше сотрудничество.
+How can I cooperate?	Как я могу сотрудничать?
+Um, what exactly is it	Э-э, что именно вы
+that you want me to do?	хотите, чтобы я сделал?
+You do seem interested	Вы, похоже, правда хотите
+in knowing more about us,	узнать больше о нас,
+and we can also use your	а нам тоже пригодится ваш
+expertise as an adventurer.	опыт искателя приключений.
+But first you must decide if	Но сначала вы должны решить,
+you will commit to cooperation.	соглашаетесь ли на сотрудничество.
+I still don't get it...	Я всё ещё не понимаю...
+Sure, I'll cooperate.	Конечно, я буду сотрудничать.
+Alright, let me make this 	Ладно, объясню
+clearer for you. You have	понятнее. У вас есть
+two choices.	два варианта.
+Two choices?	Два варианта?
+ If you choose	Если вы выберете
+to cooperate with us, you'll	сотрудничество с нами, вам
+need to periodically drink	придётся периодически пить
+this red magic tonic.	этот красный магический тоник.
+The red tonic will allow	Красный тоник позволит
+us to monitor your every	нам следить за каждым
+move so that we know you	вашим шагом, чтобы знать, что вы
+won't betray us. You'll have to	нас не предадите. Вам придётся
+continue cooperating or else	и дальше сотрудничать, иначе
+we won't give you the cure.	мы не дадим вам противоядие.
+Throughout our mission,	На протяжении всей миссии
+you'll need to take a red	вам придётся время от времени пить
+tonic every so often to avoid	красный тоник, чтобы избежать
+suffering fron unpleasant	неприятных
+consequences. When we	последствий. Когда мы
+finish, you get the antidote.	закончим, вы получите противоядие.
+If you choose not to	Если вы решите не
+cooperate, simply drink	сотрудничать, просто выпейте
+this blue tonic, which will	этот синий тоник, который
+erase every fragment of your	сотрёт каждый обрывок вашей
+memory regarding our meeting.	памяти о нашей встрече.
+So, what have	Так что вы
+you decided to do?	решили?
+Don't cooperate	Не сотрудничать
+Cooperate	Сотрудничать
+Ah, good choice.	А, хороший выбор.
+So will you take	Так вы выпьете
+this red tonic?	этот красный тоник?
+Do not take it.	Не пить.
+Very good.	Очень хорошо.
+Then please,	Тогда, пожалуйста,
+drink this right away.	выпейте это немедленно.
+^3355FFYou drink the red tonic.	^3355FFТы выпиваешь красный тоник.
+It doesn't feel any different	Ощущение ничем не отличается
+from a Red Potion, but it	от Red Potion, но
+would be wise to cooperate	мудро было бы сотрудничать
+with Ghalstein until this	с Гальштейном, пока эта
+mission is accomplished.^000000	миссия не будет выполнена.^000000
+You may feel a little	Вы можете немного
+disoriented after drinking	потерять ориентацию, выпив
+this tonic for the first time.	этот тоник впервые.
+I'll give you a moment to	Я дам вам минутку,
+steady yourself before we	чтобы прийти в себя, прежде чем мы
+talk about our mission.	поговорим о нашей миссии.
+You really feel	Вы правда так
+that way? Well, that's	считаете? Что ж, это
+a shame. Pity, really...	досадно. Очень жаль...
+^3355FFYou suddenly get the	^3355FFВдруг у тебя появляется
+weird feeling that someone	странное чувство, что кто-то
+has been behind you this	всё это время стоял у тебя
+entire time. As you slowly	за спиной. Когда ты медленно
+turn around to look, you	оборачиваешься, чтобы посмотреть, тебя
+were knocked unconscious...^000000	оглушают...^000000
+^666666Now...^000000	^666666А теперь...^000000
+^666666Make him^000000	^666666Заставьте его^000000
+^666666Make her^000000	^666666Заставьте её^000000
+^666666swallow this pill.^000000	^666666проглотить эту таблетку.^000000
+^3355FFYou're forced to swallow	^3355FFТебя заставляют проглотить
+some strange pill which	какую-то странную таблетку, от которой
+immediately makes all your	сразу все твои мысли
+thoughts hazier until it begins	затуманиваются, пока не начинает
+to feel like your entire mind	казаться, что весь твой разум
+is getting bleached somehow.^000000	как-то отбеливается.^000000
+So how are you feeling?	Так как вы себя чувствуете?
+Any nausea that you may	Тошнота, которую вы, возможно,
+be experiencing should	испытываете, должна
+be going away very soon.	очень скоро пройти.
+Anyway, let's get started.	Как бы то ни было, начнём.
+is closely affiliated with	тесно связана с
+Regenschirm, an underground	Regenschirm, подземной
+laboratory inhabited by strange	лабораторией, где живут странные
+and suspicious creatures.	и подозрительные создания.
+Your mission will be to	Ваша миссия —
+infiltrate this underground lab	проникнуть в эту подземную лабораторию
+and bring back evidence which	и принести доказательства, которые
+proves the existence of these	подтверждают существование этих
+creatures. You must gather	созданий. Вы должны собрать
+various kinds of proof.	различные доказательства.
+But more importantly,	Но что важнее,
+there is ^FF0000something there	там есть ^FF0000кое-что,
+that you have to bring	что вы должны принести
+back to me^000000. I can't tell	мне^000000. Я не могу сказать
+you exactly what it is,	вам, что именно,
+but trust me. You'll know.	но поверьте. Вы узнаете.
+If you search the	Если достаточно обыщете
+Laboratory enough,	Лабораторию,
+you'll find what I'm	вы найдёте то, о чём я
+talking about. In any	говорю. В любом
+case, you'll need to find	случае вам нужно найти
+a way to get inside the lab.	способ попасть в лабораторию.
+It might be helpful to	Возможно, вам пригодится
+know that we've received	знать, что мы получили
+reports about disappearances	сообщения об исчезновениях
+of people from the ^FF0000eastside	людей из ^FF0000восточных
+slums^000000. We believe they are	трущоб^000000. Мы считаем, что они,
+perhaps traveling illegally...	возможно, перемещаются нелегально...
+If someone there is	Если там кто-то
+transporting people	перевозит людей
+without authorization,	без разрешения,
+maybe you can find a	возможно, вы найдёте
+contact who can sneak	посредника, который проведёт
+you inside the Laboratory.	вас в Лабораторию.
+For now, it may be best	Пока что, наверное, лучше всего
+to start investigating the	начать расследование в
+eastside slums to see if you	восточных трущобах и поискать,
+can find somebody who can	нет ли там кого-то, кто
+get you inside the Laboratory.	проведёт вас в Лабораторию.
+An error occurred.	Произошла ошибка.
+Ah, this looks like a	А, похоже, этих
+sufficient amount of	доказательств достаточно,
+evidence for us to be	чтобы мы могли
+able to effectively attack	эффективно атаковать
+our enemy. I believe you're	врага. Думаю, вы
+ready for the next mission.	готовы к следующей миссии.
+But first, I believe it's	Но сначала, думаю,
+time for another red tonic	пора для ещё одной дозы
+dose so that we can keep	красного тоника, чтобы мы могли
+monitoring you. Oh, and	и дальше за вами следить. О, и
+don't worry, it's not addictive	не волнуйтесь, он не вызывает привыкания
+or anything strange like that.	или чего-то такого странного.
+Now, find ^FF0000Gusharr^000000, one of	А теперь найдите ^FF0000Гушарра^000000, одного из
+our members, ^FF0000near Juno^000000.	наших членов, ^FF0000возле Juno^000000.
+He will tell you about your	Он расскажет вам о
+next mission. Show this to	следующей миссии. Покажите это
+him to prove that you are	ему, чтобы доказать, что вы
+working with us. Don't forget.	работаете с нами. Не забудьте.
+When you get inside the	Когда попадёте в
+Laboratory, make sure that	Лабораторию, обязательно
+you search around for any	поищите любые
+records and get any sort of	записи и возьмите любые
+concrete evidence we can	конкретные доказательства, которые мы сможем
+use. I'll be counting on you.	использовать. Рассчитываю на вас.
+We'll need more evidence	Нам понадобится больше доказательств
+than this from the Laboratory	из Лаборатории, чем эти,
+to make any impact against our	чтобы нанести удар нашему
+enemy. I know what we need is	врагу. Я знаю, что нам нужно
+difficult to find, but I'm sure	трудно найти, но я уверен,
+that you can pull this off.	что вы справитесь.
+Please find Gushaar	Пожалуйста, найдите Гушарра
+in the vicinity of Juno.	поблизости от Juno.
+He will give you all the	Он даст вам все
+details for your next mission.	подробности следующей миссии.
+You've made the decision	Вы приняли решение
+to help us in order to learn	помочь нам, чтобы узнать
+more about our organzation.	больше о нашей организации.
+We appreciate all the help we	Мы ценим любую помощь,
+can get, but I hope you don't	но надеюсь, вы не
+regret getting in this deep.	пожалеете, что зашли так далеко.
+There's a certain price	За знание есть определённая
+for knowledge. I believe	цена. Я верю, что
+you're capable of paying it,	вы способны её заплатить,
+but whether or not this ordeal	но стоит ли для вас это
+will be worthwhile to you is	испытание —
+difficult to determine.	трудно определить.
+You're so close to	Вы так близко к
+mission. If all goes as	миссии. Если всё пойдёт по
+planned, we can do some	плану, мы сможем нанести
+real damage to our enemy.	врагу настоящий урон.
+And you'll finally be free.	И вы наконец будете свободны.
+I can't believe what	Не могу поверить, что
+happened. I just heard	случилось. Я только что услышал,
+that the president was	что президента
+betrayed! This is horrible!	предали! Это ужасно!
+We'll have to start all over.	Придётся начать всё сначала.
+Was it all for nothing?!	Неужели всё было напрасно?!
+No. No, Jargeah would be	Нет. Нет, Джарджеа был бы
+so disappointed in me if	так разочарован во мне, если бы
+I just gave up. I'll have to	я просто сдался. Я должен
+follow our dream, no matter	идти за нашей мечтой, какие бы
+what the obstacles are.	ни были препятствия.
+Jargeah, give me strength!	Джарджеа, дай мне сил!
+Also, you've done a great	А ещё вы оказали нам
+service for us. Although we	большую услугу. Хотя мы
+failed, you carried out your	потерпели поражение, вы выполнили свои
+missions perfectly. Here,	миссии безупречно. Вот,
+take this antidote so that	возьмите это противоядие, чтобы
+you'll finally be free of us.	наконец освободиться от нас.
+I'd like you to take	Я хотел бы, чтобы вы взяли
+this small gift, as way	этот небольшой подарок в знак
+of apology. We asked you	извинения. Мы просили вас
+to do so much, but ultimately,	сделать так много, но в итоге
+we weren't able to accomplish	мы не смогли достичь
+what we set out to do. Still...	того, что задумали. И всё же...
+I'd like to thank you	Я хотел бы поблагодарить вас
+for everything. Hopefully,	за всё. Надеюсь,
+you found the answers	вы нашли ответы,
+that you were looking for	которые искали,
+when you decided to help	когда решили помочь
+us. Farewell, faithful friend.	нам. Прощай, верный друг.
+I hate being patient,	Ненавижу быть терпеливым,
+but the old adage is	но старая пословица
+true. He who runs away,	говорит правду. Кто убегает,
+lives to fight another day.	тот доживёт до следующего боя.
+But that day seems so	Но тот день кажется таким
+far off into the future...	далёким...
+^666666Come on.	^666666Пошли.
+This way.^000000	Сюда.^000000
+^333333Hurry up, before	^333333Быстрее, пока
+the others see you...^000000	другие тебя не увидели...^000000
+(Wait a second...	(Погоди...
+That voice is	Этот голос
+awfully familiar.)	ужасно знакомый.)
+Keep listening.	Слушать дальше.
+(That voice is	(Этот голос
+awfully familiar...	ужасно знакомый...
+But what do I care?)	Но мне какое дело?)
+(This is too weird.	(Это слишком странно.
+I guess I better keep	Наверное, мне лучше слушать
+listening to see what	дальше и посмотреть, что
+I can learn about this...)	я могу об этом узнать...)
+^333333So why did you tell	^333333Так почему ты сказал
+me to come to such	мне прийти в такое
+a dangerous place...?^000000	опасное место...?^000000
+^3355FFThat's...^000000	^3355FFЭто...^000000
+That's ^660000Ghalstein's^3355FF voice!^000000	Это голос ^660000Гальштейна^3355FF!^000000
+^666666Something unexpected	^666666Случилось кое-что
+came up. Hence the sudden	неожиданное. Отсюда и внезапная
+change in plans. Now listen...^000000	смена планов. А теперь слушай...^000000
+^3355FFSuddenly, both of the	^3355FFВдруг оба
+voices grew much quieter	голоса стали гораздо тише:
+as the two men spoke to each	двое мужчин говорили друг
+other in low, hoarse whispers	с другом тихим, хриплым шёпотом,
+that are almost inaudible.^000000	который почти не слышно.^000000
+...Relate.....	...Связ.....
+...Business.....Kafr...^000000	...Дело.....Kafr...^000000
+^333333Oh. That does	^333333О. Это правда
+sound very urgent.	звучит очень срочно.
+But it's not safe to	Но здесь об этом говорить
+talk about this here.	опасно.
+Let's move somewhere	Пойдём куда-нибудь
+a little more secure.^000000	в более безопасное место.^000000
+^666666No problem.	^666666Без проблем.
+^3355FFThat other voice...	^3355FFТот другой голос...
+Whoever it belonged	Кому бы он
+to is gone! What's	ни принадлежал, его уже нет! Что
+going on here?^000000	здесь происходит?^000000
+[Gushaar]	[Гушарр]
+Decisions, decisions.	Решения, решения.
+Sometimes it's hard to	Иногда трудно
+make a choice when it	сделать выбор, когда
+isn't clear which one will	непонятно, что именно
+give you the most benefit.	принесёт тебе больше всего пользы.
+I think most of the good	Думаю, у большинства хороших
+things in life have some	вещей в жизни есть какая-то
+kind of cost, but they're	цена, но они
+usually worth it. I mean,	обычно того стоят. То есть
+nothing would have any	ничто не имело бы никакой
+worth without any cost, right?	ценности без цены, правда?
+Alright. Choose	Ладно. Выбирай
+your poison. I got	свой яд. У меня
+two different kinds of	два разных вида
+tonics for you, red and blue.	тоников для тебя: красный и синий.
+So which one will you drink?	Так какой ты выпьешь?
+Red Tonic	Красный тоник
+Blue Tonic	Синий тоник
+Well, when you don't	Что ж, когда ты не
+make a decision, you	принимаешь решение, ты
+don't take action. And	не действуешь. А
+when you don't take any	когда ты не действуешь,
+action, nothing happens.	ничего не происходит.
+Come on, don't be boring~	Ну же, не будь занудой~
+Red, huh? I like	Красный, а? Мне нравится
+your style. But, eh,	твой стиль. Но, э-э,
+isn't there something	разве ты не хочешь
+you want to show me first?	сначала мне что-то показать?
+Oh, right!	О, точно!
+Hey... Umm...	Эй... Э-э...
+to be carrying some	иметь при себе какую-то
+sort of secret something?	тайную штуку?
+I'd tell you want it was if we	Я бы сказал тебе, что это, если бы мы
+weren't so, well, secretive.	не были такими, ну, тайными.
+^3355FFYou suavely flash	^3355FFТы изящно
+your Membership Card	показываешь свою Membership Card
+to Gushaar, who gives	Гушарру, и он
+you an approving nod.^000000	одобрительно кивает.^000000
+Yeah, that's what	Да, это то, что
+I wanted to see. Good,	я хотел увидеть. Хорошо,
+you're the one I've been	ты тот, кого я здесь
+waiting here for. Alright,	ждал. Ладно,
+just give me a second...	дай мне секунду...
+Huh?! Oh geez, I almost	А?! Ох, я почти
+never make this mistake.	никогда так не ошибаюсь.
+I'm sorry, I thought you might	Прости, я думал, ты, может,
+have been someone else.	кто-то другой.
+Blue...? Huh.	Синий...? Ха.
+That shouldn't be	Не думаю, что это
+the one you want.	тот, который ты хочешь.
+Well, if you're who	Что ж, если ты тот,
+Alright, first of all,	Ладно, прежде всего,
+you should know why the	ты должен знать, почему
+our sworn enemy. Did you	наш заклятый враг. Ты
+know that it basically controls	знал, что она фактически контролирует
+the Schwaltzvalt Republic?	Республику Schwartzvald?
+They're so powerful, they	Они так могущественны, что
+manipulate everything in the	манипулируют всем в
+economy, media and even the	экономике, СМИ и даже
+politics of this nation. There are other corporations, sure, but	политике этой страны. Конечно, есть другие корпорации, но
+they're nothing in comparsion.	они ничто по сравнению.
+Rekenber Corporation...	Корпорация Rekenber...
+They've even got a hold on	Они даже держат в руках
+all the other companies, simply	все остальные компании, просто
+by bribing politicians to pass	подкупая политиков, чтобы те принимали
+the bills they want passed.	нужные им законы.
+This isn't a real republic...	Это не настоящая республика...
+The ultimate goal of our	Конечная цель нашей
+group, ''Secret Wing,'' is to	группы, «Secret Wing», —
+establish true independence	установить настоящую независимость
+in the Schwaltzvalt Republic	в Республике Schwartzvald,
+by destroying Rekenber Corporation.	уничтожив Корпорацию Rekenber.
+Fortunately, the new president	К счастью, новый президент
+of the Schwaltzvalt Republic,	Республики Schwartzvald,
+Mr. Weierstrass, is sympathetic	господин Вейерштрасс, сочувствует
+to our cause. He is working with us to bring about a revolution and	нашему делу. Он работает с нами, чтобы совершить революцию и
+overthrow Rekenber Corporation.	свергнуть Корпорацию Rekenber.
+visit with the president and	навестить президента и
+bring back any information	принести любую информацию,
+he may have for us. Remember,	которая может быть у него для нас. Помни,
+because of his position, you can only see him during certain hours.	из-за его должности ты можешь увидеться с ним только в определённые часы.
+''Secret Wing's'' ultimate	нынешняя конечная цель «Secret Wing».
+goal now. In any case, you've	Как бы то ни было, ты
+got to meet our president,	должен встретиться с нашим президентом,
+Karl Theodor Weierstrass.	Карлом Теодором Вейерштрассом.
+It won't be easy to see	Увидеться с таким важным
+such an important man,	человеком будет нелегко,
+so show your Secret Wing	так что покажи свою Secret Wing
+Membership Card to his	Membership Card его
+secretary and there should	секретарю, и хлопот
+be very little hassle.	должно быть совсем мало.
+Because of his schedule,	Из-за его расписания
+you'll only be allowed to see	тебе позволят увидеться с
+him from ^FF00008:00 PM to 11:00 PM^000000,	ним только с ^FF00008:00 PM до 11:00 PM^000000
+and from ^FF000011:00 AM to 2:00PM PST^000000.Good luck on this mission, friend.	и с ^FF000011:00 AM до 2:00PM PST^000000. Удачи в этой миссии, друг.
+Rekenber...	Rekenber...
+I shall see your	Я увижу твоё
+destruction if it's the	уничтожение, даже если это будет
+very last thing I do!	последнее, что я сделаю!
+[Hes O'Neil]	[Хес О'Нил]
+Good day, how	Добрый день, как
+Oh. I'm fine, thanks.	О. Хорошо, спасибо.
+I want to meet the president~	Я хочу встретиться с президентом~
+W-who are you...?	К-кто вы...?
+Since this is an	Поскольку это
+important government	важное правительственное
+building, please keep	здание, пожалуйста, помните,
+in mind that certain areas,	что определённые зоны, которые охраняют
+monitored by guards, are	стражники, закрыты для
+off limits to visitors.	посетителей.
+President Weierstrass?	Президент Вейерштрасс?
+Do you have an appointment	Вам назначена встреча
+to meet with him today?	с ним сегодня?
+Alright, let me see.	Ладно, посмотрим.
+May I please have your	Можно ваше
+name so that I can look	имя, чтобы я поискала
+it up in today's schedule?	его в сегодняшнем расписании?
+I'm sorry, but I can't find	Простите, но я не могу найти
+your name on the list. You	ваше имя в списке. Вы
+can only visit the president	можете посетить президента, только
+if you have an appointment.	если вам назначена встреча.
+Thank you for your cooperation.	Спасибо за сотрудничество.
+I'm so sorry, but because	Мне очень жаль, но поскольку
+the president is an incredibly	президент невероятно
+busy man, he can only make	занятой человек, он может
+time to see the people who	найти время только для тех, у кого
+have an appointment.	назначена встреча.
+I'm the personal	Я личный
+secretary to the	секретарь
+president of the	президента
+Schwartzvalt Republic,	Республики Schwartzvald,
+if that's what you mean.	если вы об этом.
+Show Secret Wing Card.	Показать карту Secret Wing.
+I'm here to see the president.	Я пришёл к президенту.
+^3355FFWait a second...	^3355FFПогодите...
+be carrying your	иметь при себе вашу
+''Secret Wing''	Membership Card
+Membership Card.^000000	«Secret Wing».^000000
+your ''Secret Wing''	вашу «Secret Wing»
+Oh... I see.	О... Понятно.
+The president has	Президент
+been expecting you.	ждал вас.
+Please, right this way.	Пожалуйста, сюда.
+I'm sorry, but you've	Простите, но вы
+come too early for your	пришли слишком рано на
+appointment. Would you	встречу. Не
+come back to see the	придёте ли к
+president later?	президенту позже?
+Hm? I thought the	Хм? Я думала, что
+president was supposed	президент должен был
+to give you some kind of	дать вам какую-то
+file, but perhaps I was	папку, но, может, я
+mistaken? Let me think...	ошиблась? Дайте подумать...
+Hello, may I be	Здравствуйте, чем могу
+of any assistance?	помочь?
+I brought this.	Я принёс это.
+Ah, the file folder	А, папка, которая
+I needed. I'm so sorry	мне была нужна. Простите, что
+to trouble you. Thank	побеспокоила вас. Огромное
+you so much for your help.	спасибо за помощь.
+president is currently	президент сейчас
+outside on business.	по делам вне здания.
+Please come back to	Пожалуйста, приходите
+visit him another time.	к нему в другой раз.
+Oh, the president	О, президент
+is expecting you.	вас ждёт.
+Please, go right	Пожалуйста, проходите,
+on ahead, sir.	сэр.
+on ahead, ma'am.	мэм.
+The President has given the order that 	Президент приказал, чтобы
+nobody is allowed to enter this place.	сюда никого не пускали.
+However, you will change your mind after listening to my explanation.	Однако вы передумаете, выслушав моё объяснение.
+Is it something very important?	Это что-то очень важное?
+It is the most important thing.	Это самое важное, что есть.
+Alright then, there you go.	Ладно, проходите.
+(Whisper) I hope you will become his source of strength.	(Шёпотом) Надеюсь, вы станете для него источником силы.
+The president said that you're welcome to visit him anytime.	Президент сказал, что вы можете навещать его в любое время.
+It seems that the	Похоже, что
+president would like	президент хотел бы
+to have some privacy now.	сейчас побыть наедине.
+You are in the	Вы в
+President's House.	Резиденции Президента.
+Arms are prohibited	Оружие запрещено
+without authorization in	без разрешения в
+this government building.	этом правительственном здании.
+Understood...	Понятно...
+Ah, Mr. Keshnaar.	А, господин Кешнаар.
+Are you leaving?	Вы уже уходите?
+[Keshnaar]	[Кешнаар]
+Yes, it's about time	Да, мне уже пора
+for me to depart. Ah,	отправляться. А,
+and may I ask who this	позвольте спросить, кто этот
+young gentleman here is?	молодой джентльмен?
+lovely young lady is?	эта очаровательная молодая леди?
+Mr. Keshnaar,	Господин Кешнаар,
+to introduce Eridan Keshnaar.	представить Эридана Кешнаара.
+A pleasure to meet you.	Рад знакомству.
+Now, if you would excuse	А теперь, простите,
+me, I have some business	у меня есть дела,

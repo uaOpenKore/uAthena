@@ -67271,3 +67271,603 @@ his stacks of well organized	стоси його добре впорядкованих
 files remain here in the lab.^000000	тек лишилися тут, у лабораторії.^000000
 Name: Engeod	Ім'я: Енгеод
 Age: XX	Вік: XX
+Height: XXX	Зріст: XXX
+Weight: XX	Вага: XX
+Name: Kashutii	Ім'я: Кашутії
+Name: Prufoz	Ім'я: Пруфоз
+[Ghalstein]	[Гальштайн]
+Isn't Lighthalzen such	Хіба Lighthalzen не
+a wonder to behold with	диво з усією його
+all of its splendor and	пишнотою й
+magnificent beauty?	дивовижною красою?
+Well, I don't know.	Ну, не знаю.
+Oh, and the weather is	О, і погода сьогодні
+so nice today, perfect	така гарна, саме для
+for a stroll in the park	прогулянки в парку
+or a lovely picnic. Ah~	чи чудового пікніка. А-ах~
+Oh, I'm so glad you	О, я так радий, що ви
+agree. The people who	згодні. Люди, які
+live here are so kind and	тут живуть, такі добрі й
+so happy, you can literally	такі щасливі, що буквально
+feel everyone's gentle warmth.	відчуваєш їхнє лагідне тепло.
+Well, maybe if you	Що ж, якщо ви не бачите
+don't see it right this	цього прямо
+moment, I'm sure you'll	зараз, я певен, ви скоро
+discover something to	знайдете в цьому місті щось,
+love about this city soon.	що полюбите.
+Anyway, I hope you	Хай там як, бажаю вам
+have a good day today~	гарного дня~
+Yes, Lighthalzen	Так, Lighthalzen
+couldn't be perfecter.	не міг би бути досконалішим.
+Ahahahaha... But still...	Ха-ха-ха-ха... Але все ж...
+Hm. Um. Oh, never mind.	Гм. Е-е. О, не зважайте.
+Hm? It's a little	Гм? Сьогодні трохи
+cloudy today, isn't it?	хмарно, правда?
+It would be nice to stay	Було б гарно посидіти
+inside, listening to some	вдома, слухаючи якусь
+nice music while enjoying	гарну музику й смакуючи
+a hot cup of tea, wouldn't it?	гарячою чашкою чаю, правда?
+Ahhh!	А-а-ах!
+Such pleasant weather~	Яка приємна погода~
+I'm so glad I'm outside	Я такий радий, що я надворі
+and enjoying the sunlight.	й насолоджуюся сонцем.
+Feel it. It's so warm and	Відчуйте його. Воно таке тепле й
+nice on your face, isn't it?	приємне на обличчі, правда?
+The sun is gently	Сонце лагідно
+shining, the breeze is	світить, вітерець
+gently blowing. Oh, this	лагідно віє. О, ця
+weather could not be better!	погода не могла б бути кращою!
+Yes, you're right.	Так, ваша правда.
+Uh, what were you doing just now?	Е-е, що ви щойно робили?
+Yes, right now is the	Так, саме зараз
+best time to be outside	найкращий час бути надворі
+and to enjoy all of this	й насолоджуватися всім цим
+fresh, wonderful air. Come,	свіжим, чудовим повітрям. Ходімо,
+take a deep breath with me.	вдихніть глибоко разом зі мною.
+Ooooh. Ahhhhhh~ Excellent!	У-у-ух. А-а-ах~ Чудово!
+I don't quite follow what	Я не зовсім розумію, що
+you're saying. I was merely	ви кажете. Я просто
+enjoying the sunny perfection	насолоджувався сонячною досконалістю
+of Lighthalzen as usual...	Lighthalzen, як завжди...
+But I heard you talking about something...	Але я чув, як ви про щось говорили...
+No! You must	Ні! Ви, мабуть,
+have mistaken me	переплутали мене
+for somebody else!	з кимось іншим!
+^3355FFEven if it wasn't	^3355FFНавіть якщо це був не
+Ghalstein that you	Гальштайн, кого ти
+just heard, he reacted	щойно чув, він дуже
+pretty strongly to what	бурхливо відреагував на
+you said to to him. Almost	твої слова. Наче
+as if he had something to hide... ^000000	йому є що приховувати... ^000000
+Hm? Judging from the	Гм? Судячи з
+look on your face, you	виразу вашого обличчя, ви,
+apparently still believe	схоже, досі вірите,
+that I was involved in some	що я брав участь у якійсь
+kind of clandestine meeting.	таємній зустрічі.
+Yes, I'm sure of it!	Так, я певен!
+That was definitely you!	Це точно були ви!
+Your voice, your way of	Ваш голос, вашу манеру
+speaking is unmistakable!	говорити ні з чим не сплутаєш!
+Alright. Yes, it's	Гаразд. Так, це
+true that I did meet	правда, я таємно
+someone in secret. But	з кимось зустрічався. Але
+what gives you the right	яке ви маєте право
+to interrogate me in this	допитувати мене в такий
+rather aggressive fashion?	досить агресивний спосіб?
+I'm not interrogating...	Я не допитую...
+I'm not interrogating	Я не допитую
+you. No, not at all.	вас. Ні, зовсім ні.
+It's, um, it's just...	Просто, е-е, просто...
+Who are you dealing with?	З ким ви маєте справу?
+I was just curious.	Мені просто було цікаво.
+Who are you dealing	З ким ви маєте
+with? I heard something	справу? Я чув щось
+about some organization	про якусь організацію,
+that's supposedly very	що нібито дуже
+powerful and I'm starting	могутня, і я починаю
+to get really concerned.	всерйоз хвилюватися.
+I don't think I can	Не думаю, що можу
+ignore hearing about	ігнорувати чутки про
+any kind of dangerous	якусь небезпечну
+corporation, even if	корпорацію, навіть якби
+I wanted to. Turning my	хотів. Відвернутися від
+back to this seems wrong...	цього — неправильно...
+You really	Ви справді
+feel that way?	так вважаєте?
+a moment. I need	хвилинку. Мені потрібен
+some time to think	час подумати,
+about how I can best	як найкраще
+handle this situation.	впоратися з цією ситуацією.
+Just curious...?	Просто цікаво...?
+Well, I hope that	Що ж, сподіваюся,
+you don't interfere	ви не втручаєтеся
+too much with other	надто сильно в чуже
+people's lives just	життя лише
+out of curiosity.	з цікавості.
+You really shouldn't	Вам справді не варто
+make something your	лізти в чужі справи, якщо
+business if you're not	вам це не цікаво
+interested or willing	й ви не готові
+to commit. Now, if you	взяти на себе зобов'язання. А тепер,
+would excuse me...	вибачте...
+I didn't mean to	Я не хотів
+stick my nose into	пхати носа
+your personal business.	у ваші особисті справи.
+Well, that's quite	Що ж, нічого
+alright. I accept	страшного. Я приймаю
+your apology, but	ваші вибачення, але
+I must warn you	мушу попередити вас,
+not to pry into my	щоб ви не пхалися в мої
+personal affairs.	особисті справи.
+Now I don't know.	Тепер я не знаю.
+I suppose I could	Мабуть, я міг
+be wrong, I guess.	помилитися.
+Yes, I wouldn't	Так, я не
+recommend running	радив би бігати
+around, indiscriminately	й без розбору звинувачувати
+accusing random people	випадкових людей
+of doing strange things.	у дивних речах.
+I've come into a	Я ухвалив
+decision and found	рішення й знайшов
+a way that I can let	спосіб, як я можу
+you into my confidence	довіритися вам,
+without putting the efforts	не наражаючи на ризик зусилля
+of my organization at risk.	моєї організації.
+As you may have already	Як ви, мабуть, уже
+guessed, I'm a member of an	здогадалися, я член
+organization whose ultimate	організації, чия кінцева
+goal is to put an end to the	мета — покласти край
+However, before I relate	Однак, перш ніж я розповім
+more information regarding	більше про
+my organization and its work, I shall require your cooperation.	свою організацію та її роботу, мені знадобиться ваша співпраця.
+How can I cooperate?	Як я можу співпрацювати?
+Um, what exactly is it	Е-е, що саме ви
+that you want me to do?	хочете, щоб я зробив?
+You do seem interested	Ви, схоже, справді хочете
+in knowing more about us,	дізнатися більше про нас,
+and we can also use your	а нам теж знадобиться ваш
+expertise as an adventurer.	досвід шукача пригод.
+But first you must decide if	Але спершу ви маєте вирішити,
+you will commit to cooperation.	чи погоджуєтеся на співпрацю.
+I still don't get it...	Я досі не розумію...
+Sure, I'll cooperate.	Звісно, я співпрацюватиму.
+Alright, let me make this 	Гаразд, поясню
+clearer for you. You have	зрозуміліше. У вас є
+two choices.	два варіанти.
+Two choices?	Два варіанти?
+ If you choose	 Якщо ви оберете
+to cooperate with us, you'll	співпрацю з нами, вам
+need to periodically drink	доведеться періодично пити
+this red magic tonic.	цей червоний магічний тонік.
+The red tonic will allow	Червоний тонік дозволить
+us to monitor your every	нам стежити за кожним
+move so that we know you	вашим кроком, щоб знати, що ви
+won't betray us. You'll have to	нас не зрадите. Вам доведеться
+continue cooperating or else	й далі співпрацювати, інакше
+we won't give you the cure.	ми не дамо вам протиотрути.
+Throughout our mission,	Протягом усієї місії
+you'll need to take a red	вам доведеться час від часу пити
+tonic every so often to avoid	червоний тонік, щоб уникнути
+suffering fron unpleasant	неприємних
+consequences. When we	наслідків. Коли ми
+finish, you get the antidote.	закінчимо, ви отримаєте протиотруту.
+If you choose not to	Якщо ви вирішите не
+cooperate, simply drink	співпрацювати, просто випийте
+this blue tonic, which will	цей синій тонік, який
+erase every fragment of your	зітре кожен уламок вашої
+memory regarding our meeting.	пам'яті про нашу зустріч.
+So, what have	То що ви
+you decided to do?	вирішили?
+Don't cooperate	Не співпрацювати
+Cooperate	Співпрацювати
+Ah, good choice.	А, добрий вибір.
+So will you take	То ви вип'єте
+this red tonic?	цей червоний тонік?
+Do not take it.	Не пити.
+Very good.	Дуже добре.
+Then please,	Тоді, будь ласка,
+drink this right away.	випийте це негайно.
+^3355FFYou drink the red tonic.	^3355FFТи випиваєш червоний тонік.
+It doesn't feel any different	Відчуття нічим не відрізняється
+from a Red Potion, but it	від Red Potion, але
+would be wise to cooperate	мудро було б співпрацювати
+with Ghalstein until this	з Гальштайном, доки ця
+mission is accomplished.^000000	місія не буде виконана.^000000
+You may feel a little	Ви можете трохи
+disoriented after drinking	втратити орієнтацію, випивши
+this tonic for the first time.	цей тонік уперше.
+I'll give you a moment to	Я дам вам хвилинку,
+steady yourself before we	щоб оговтатися, перш ніж ми
+talk about our mission.	поговоримо про нашу місію.
+You really feel	Ви справді так
+that way? Well, that's	вважаєте? Що ж, це
+a shame. Pity, really...	прикро. Дуже шкода...
+^3355FFYou suddenly get the	^3355FFРаптом у тебе з'являється
+weird feeling that someone	дивне відчуття, що хтось
+has been behind you this	весь цей час стояв у тебе
+entire time. As you slowly	за спиною. Коли ти повільно
+turn around to look, you	обертаєшся, щоб подивитися, тебе
+were knocked unconscious...^000000	оглушають...^000000
+^666666Now...^000000	^666666А тепер...^000000
+^666666Make him^000000	^666666Змусьте його^000000
+^666666Make her^000000	^666666Змусьте її^000000
+^666666swallow this pill.^000000	^666666проковтнути цю пігулку.^000000
+^3355FFYou're forced to swallow	^3355FFТебе змушують проковтнути
+some strange pill which	якусь дивну пігулку, від якої
+immediately makes all your	одразу всі твої думки
+thoughts hazier until it begins	туманіють, доки не починає
+to feel like your entire mind	здаватися, що весь твій розум
+is getting bleached somehow.^000000	якось вибілюється.^000000
+So how are you feeling?	То як ви почуваєтеся?
+Any nausea that you may	Нудота, яку ви, можливо,
+be experiencing should	відчуваєте, має
+be going away very soon.	дуже скоро минути.
+Anyway, let's get started.	Хай там як, почнімо.
+is closely affiliated with	тісно пов'язана з
+Regenschirm, an underground	Regenschirm, підземною
+laboratory inhabited by strange	лабораторією, де живуть дивні
+and suspicious creatures.	й підозрілі створіння.
+Your mission will be to	Ваша місія —
+infiltrate this underground lab	проникнути в цю підземну лабораторію
+and bring back evidence which	й принести докази, що
+proves the existence of these	підтверджують існування цих
+creatures. You must gather	створінь. Ви маєте зібрати
+various kinds of proof.	різні докази.
+But more importantly,	Але що важливіше,
+there is ^FF0000something there	там є ^FF0000дещо,
+that you have to bring	що ви маєте принести
+back to me^000000. I can't tell	мені^000000. Я не можу сказати
+you exactly what it is,	вам, що саме,
+but trust me. You'll know.	але повірте. Ви впізнаєте.
+If you search the	Якщо достатньо обшукаєте
+Laboratory enough,	Лабораторію,
+you'll find what I'm	ви знайдете те, про що я
+talking about. In any	кажу. У будь-якому
+case, you'll need to find	разі вам треба знайти
+a way to get inside the lab.	спосіб потрапити в лабораторію.
+It might be helpful to	Можливо, вам знадобиться
+know that we've received	знати, що ми отримали
+reports about disappearances	повідомлення про зникнення
+of people from the ^FF0000eastside	людей зі ^FF0000східних
+slums^000000. We believe they are	нетрів^000000. Ми вважаємо, що вони,
+perhaps traveling illegally...	можливо, пересуваються нелегально...
+If someone there is	Якщо там хтось
+transporting people	перевозить людей
+without authorization,	без дозволу,
+maybe you can find a	можливо, ви знайдете
+contact who can sneak	посередника, який проведе
+you inside the Laboratory.	вас у Лабораторію.
+For now, it may be best	Поки що, мабуть, найкраще
+to start investigating the	почати розслідування у
+eastside slums to see if you	східних нетрях і пошукати,
+can find somebody who can	чи немає там когось, хто
+get you inside the Laboratory.	проведе вас у Лабораторію.
+An error occurred.	Сталася помилка.
+Ah, this looks like a	А, схоже, цих
+sufficient amount of	доказів достатньо,
+evidence for us to be	щоб ми могли
+able to effectively attack	ефективно атакувати
+our enemy. I believe you're	ворога. Думаю, ви
+ready for the next mission.	готові до наступної місії.
+But first, I believe it's	Але спершу, думаю,
+time for another red tonic	час для ще однієї дози
+dose so that we can keep	червоного тоніка, щоб ми могли
+monitoring you. Oh, and	й далі за вами стежити. О, і
+don't worry, it's not addictive	не хвилюйтеся, він не викликає залежності
+or anything strange like that.	чи чогось такого дивного.
+Now, find ^FF0000Gusharr^000000, one of	А тепер знайдіть ^FF0000Гушарра^000000, одного з
+our members, ^FF0000near Juno^000000.	наших членів, ^FF0000біля Juno^000000.
+He will tell you about your	Він розповість вам про
+next mission. Show this to	наступну місію. Покажіть це
+him to prove that you are	йому, щоб довести, що ви
+working with us. Don't forget.	працюєте з нами. Не забудьте.
+When you get inside the	Коли потрапите в
+Laboratory, make sure that	Лабораторію, обов'язково
+you search around for any	пошукайте будь-які
+records and get any sort of	записи й візьміть будь-які
+concrete evidence we can	конкретні докази, які ми зможемо
+use. I'll be counting on you.	використати. Розраховую на вас.
+We'll need more evidence	Нам знадобиться більше доказів
+than this from the Laboratory	з Лабораторії, ніж ці,
+to make any impact against our	щоб завдати удару нашому
+enemy. I know what we need is	ворогові. Я знаю, що нам потрібне
+difficult to find, but I'm sure	важко знайти, але я певен,
+that you can pull this off.	що ви впораєтеся.
+Please find Gushaar	Будь ласка, знайдіть Гушарра
+in the vicinity of Juno.	поблизу Juno.
+He will give you all the	Він дасть вам усі
+details for your next mission.	подробиці наступної місії.
+You've made the decision	Ви ухвалили рішення
+to help us in order to learn	допомогти нам, щоб дізнатися
+more about our organzation.	більше про нашу організацію.
+We appreciate all the help we	Ми цінуємо будь-яку допомогу,
+can get, but I hope you don't	але сподіваюся, ви не
+regret getting in this deep.	пошкодуєте, що зайшли так далеко.
+There's a certain price	За знання є певна
+for knowledge. I believe	ціна. Я вірю, що
+you're capable of paying it,	ви здатні її заплатити,
+but whether or not this ordeal	але чи варте для вас це
+will be worthwhile to you is	випробування —
+difficult to determine.	важко визначити.
+You're so close to	Ви так близько до
+mission. If all goes as	місії. Якщо все піде за
+planned, we can do some	планом, ми зможемо завдати
+real damage to our enemy.	ворогові справжньої шкоди.
+And you'll finally be free.	І ви нарешті будете вільні.
+I can't believe what	Не можу повірити, що
+happened. I just heard	сталося. Я щойно почув,
+that the president was	що президента
+betrayed! This is horrible!	зрадили! Це жахливо!
+We'll have to start all over.	Доведеться почати все спочатку.
+Was it all for nothing?!	Невже все було марно?!
+No. No, Jargeah would be	Ні. Ні, Джарджеа був би
+so disappointed in me if	так розчарований у мені, якби
+I just gave up. I'll have to	я просто здався. Я мушу
+follow our dream, no matter	іти за нашою мрією, хай
+what the obstacles are.	які будуть перешкоди.
+Jargeah, give me strength!	Джарджеа, дай мені сили!
+Also, you've done a great	А ще ви зробили нам
+service for us. Although we	велику послугу. Хоча ми
+failed, you carried out your	зазнали поразки, ви виконали свої
+missions perfectly. Here,	місії бездоганно. Ось,
+take this antidote so that	візьміть цю протиотруту, щоб
+you'll finally be free of us.	нарешті звільнитися від нас.
+I'd like you to take	Я хотів би, щоб ви взяли
+this small gift, as way	цей невеликий подарунок на знак
+of apology. We asked you	вибачення. Ми просили вас
+to do so much, but ultimately,	зробити так багато, але зрештою
+we weren't able to accomplish	ми не змогли досягти
+what we set out to do. Still...	того, що задумали. І все ж...
+I'd like to thank you	Я хотів би подякувати вам
+for everything. Hopefully,	за все. Сподіваюся,
+you found the answers	ви знайшли відповіді,
+that you were looking for	які шукали,
+when you decided to help	коли вирішили допомогти
+us. Farewell, faithful friend.	нам. Прощавай, вірний друже.
+I hate being patient,	Ненавиджу бути терплячим,
+but the old adage is	але старе прислів'я
+true. He who runs away,	каже правду. Хто тікає,
+lives to fight another day.	той доживе до наступного бою.
+But that day seems so	Але той день здається таким
+far off into the future...	далеким...
+^666666Come on.	^666666Ходімо.
+This way.^000000	Сюди.^000000
+^333333Hurry up, before	^333333Швидше, поки
+the others see you...^000000	інші тебе не побачили...^000000
+(Wait a second...	(Стривай...
+That voice is	Цей голос
+awfully familiar.)	страшенно знайомий.)
+Keep listening.	Слухати далі.
+(That voice is	(Цей голос
+awfully familiar...	страшенно знайомий...
+But what do I care?)	Але мені яке діло?)
+(This is too weird.	(Це надто дивно.
+I guess I better keep	Мабуть, мені краще слухати
+listening to see what	далі й подивитися, що
+I can learn about this...)	я можу про це дізнатися...)
+^333333So why did you tell	^333333То чому ти сказав
+me to come to such	мені прийти в таке
+a dangerous place...?^000000	небезпечне місце...?^000000
+^3355FFThat's...^000000	^3355FFЦе...^000000
+That's ^660000Ghalstein's^3355FF voice!^000000	Це голос ^660000Гальштайна^3355FF!^000000
+^666666Something unexpected	^666666Сталося дещо
+came up. Hence the sudden	несподіване. Звідси й раптова
+change in plans. Now listen...^000000	зміна планів. А тепер слухай...^000000
+^3355FFSuddenly, both of the	^3355FFРаптом обидва
+voices grew much quieter	голоси стали набагато тихішими:
+as the two men spoke to each	двоє чоловіків говорили одне
+other in low, hoarse whispers	з одним тихим, хрипким шепотом,
+that are almost inaudible.^000000	який майже не чути.^000000
+...Relate.....	...Зв'яз.....
+...Business.....Kafr...^000000	...Справа.....Kafr...^000000
+^333333Oh. That does	^333333О. Це справді
+sound very urgent.	звучить дуже терміново.
+But it's not safe to	Але тут про це говорити
+talk about this here.	небезпечно.
+Let's move somewhere	Ходімо кудись
+a little more secure.^000000	у безпечніше місце.^000000
+^666666No problem.	^666666Без проблем.
+^3355FFThat other voice...	^3355FFТой інший голос...
+Whoever it belonged	Хоч би кому він
+to is gone! What's	належав, його вже немає! Що
+going on here?^000000	тут відбувається?^000000
+[Gushaar]	[Гушарр]
+Decisions, decisions.	Рішення, рішення.
+Sometimes it's hard to	Іноді важко
+make a choice when it	зробити вибір, коли
+isn't clear which one will	незрозуміло, що саме
+give you the most benefit.	принесе тобі найбільше користі.
+I think most of the good	Думаю, більшість гарних
+things in life have some	речей у житті має якусь
+kind of cost, but they're	ціну, але вони
+usually worth it. I mean,	зазвичай того варті. Тобто
+nothing would have any	ніщо не мало б жодної
+worth without any cost, right?	цінності без ціни, правда?
+Alright. Choose	Гаразд. Обирай
+your poison. I got	свою отруту. У мене
+two different kinds of	два різні види
+tonics for you, red and blue.	тоніків для тебе: червоний і синій.
+So which one will you drink?	То який ти вип'єш?
+Red Tonic	Червоний тонік
+Blue Tonic	Синій тонік
+Well, when you don't	Що ж, коли ти не
+make a decision, you	ухвалюєш рішення, ти
+don't take action. And	не дієш. А
+when you don't take any	коли ти не дієш,
+action, nothing happens.	нічого не відбувається.
+Come on, don't be boring~	Ну ж бо, не будь занудою~
+Red, huh? I like	Червоний, га? Мені подобається
+your style. But, eh,	твій стиль. Але, е-е,
+isn't there something	хіба ти не хочеш
+you want to show me first?	спершу мені щось показати?
+Oh, right!	О, точно!
+Hey... Umm...	Гей... Е-е...
+to be carrying some	мати при собі якусь
+sort of secret something?	таємну штуку?
+I'd tell you want it was if we	Я б сказав тобі, що це, якби ми
+weren't so, well, secretive.	не були такими, ну, таємними.
+^3355FFYou suavely flash	^3355FFТи вишукано
+your Membership Card	показуєш свою Membership Card
+to Gushaar, who gives	Гушарру, і він
+you an approving nod.^000000	схвально киває.^000000
+Yeah, that's what	Так, це те, що
+I wanted to see. Good,	я хотів побачити. Добре,
+you're the one I've been	ти той, на кого я тут
+waiting here for. Alright,	чекав. Гаразд,
+just give me a second...	дай мені секунду...
+Huh?! Oh geez, I almost	Га?! Ох, я майже
+never make this mistake.	ніколи так не помиляюся.
+I'm sorry, I thought you might	Вибач, я думав, ти, може,
+have been someone else.	хтось інший.
+Blue...? Huh.	Синій...? Ха.
+That shouldn't be	Не думаю, що це
+the one you want.	той, який ти хочеш.
+Well, if you're who	Що ж, якщо ти той,
+Alright, first of all,	Гаразд, насамперед,
+you should know why the	ти маєш знати, чому
+our sworn enemy. Did you	наш заклятий ворог. Ти
+know that it basically controls	знав, що вона фактично контролює
+the Schwaltzvalt Republic?	Республіку Schwartzvald?
+They're so powerful, they	Вони такі могутні, що
+manipulate everything in the	маніпулюють усім в
+economy, media and even the	економіці, медіа й навіть
+politics of this nation. There are other corporations, sure, but	політиці цієї країни. Звісно, є інші корпорації, але
+they're nothing in comparsion.	вони ніщо в порівнянні.
+Rekenber Corporation...	Корпорація Rekenber...
+They've even got a hold on	Вони навіть тримають у руках
+all the other companies, simply	усі інші компанії, просто
+by bribing politicians to pass	підкуповуючи політиків, щоб ті ухвалювали
+the bills they want passed.	потрібні їм закони.
+This isn't a real republic...	Це не справжня республіка...
+The ultimate goal of our	Кінцева мета нашої
+group, ''Secret Wing,'' is to	групи, «Secret Wing», —
+establish true independence	встановити справжню незалежність
+in the Schwaltzvalt Republic	в Республіці Schwartzvald,
+by destroying Rekenber Corporation.	знищивши Корпорацію Rekenber.
+Fortunately, the new president	На щастя, новий президент
+of the Schwaltzvalt Republic,	Республіки Schwartzvald,
+Mr. Weierstrass, is sympathetic	пан Ваєрштрас, співчуває
+to our cause. He is working with us to bring about a revolution and	нашій справі. Він працює з нами, щоб здійснити революцію й
+overthrow Rekenber Corporation.	повалити Корпорацію Rekenber.
+visit with the president and	відвідати президента й
+bring back any information	принести будь-яку інформацію,
+he may have for us. Remember,	що він може мати для нас. Пам'ятай,
+because of his position, you can only see him during certain hours.	через його посаду ти можеш побачитися з ним лише в певні години.
+''Secret Wing's'' ultimate	нинішня кінцева мета «Secret Wing».
+goal now. In any case, you've	Хай там як, ти
+got to meet our president,	маєш зустрітися з нашим президентом,
+Karl Theodor Weierstrass.	Карлом Теодором Ваєрштрасом.
+It won't be easy to see	Побачитися з такою важливою
+such an important man,	людиною буде нелегко,
+so show your Secret Wing	тож покажи свою Secret Wing
+Membership Card to his	Membership Card його
+secretary and there should	секретарці, і клопоту
+be very little hassle.	має бути зовсім мало.
+Because of his schedule,	Через його розклад
+you'll only be allowed to see	тобі дозволять побачитися з
+him from ^FF00008:00 PM to 11:00 PM^000000,	ним лише з ^FF00008:00 PM до 11:00 PM^000000
+and from ^FF000011:00 AM to 2:00PM PST^000000.Good luck on this mission, friend.	та з ^FF000011:00 AM до 2:00PM PST^000000. Успіху в цій місії, друже.
+Rekenber...	Rekenber...
+I shall see your	Я побачу твоє
+destruction if it's the	знищення, навіть якщо це буде
+very last thing I do!	останнє, що я зроблю!
+[Hes O'Neil]	[Гес О'Ніл]
+Good day, how	Доброго дня, як
+Oh. I'm fine, thanks.	О. Добре, дякую.
+I want to meet the president~	Я хочу зустрітися з президентом~
+W-who are you...?	Х-хто ви...?
+Since this is an	Оскільки це
+important government	важлива урядова
+building, please keep	будівля, будь ласка, пам'ятайте,
+in mind that certain areas,	що певні зони, які охороняють
+monitored by guards, are	вартові, закриті для
+off limits to visitors.	відвідувачів.
+President Weierstrass?	Президент Ваєрштрас?
+Do you have an appointment	Вам призначено зустріч
+to meet with him today?	з ним сьогодні?
+Alright, let me see.	Гаразд, подивимося.
+May I please have your	Чи можна ваше
+name so that I can look	ім'я, щоб я пошукала
+it up in today's schedule?	його в сьогоднішньому розкладі?
+I'm sorry, but I can't find	Вибачте, але я не можу знайти
+your name on the list. You	ваше ім'я у списку. Ви
+can only visit the president	можете відвідати президента, лише
+if you have an appointment.	якщо вам призначено зустріч.
+Thank you for your cooperation.	Дякую за співпрацю.
+I'm so sorry, but because	Мені дуже шкода, але оскільки
+the president is an incredibly	президент неймовірно
+busy man, he can only make	зайнята людина, він може
+time to see the people who	знайти час лише для тих, у кого
+have an appointment.	призначена зустріч.
+I'm the personal	Я особиста
+secretary to the	секретарка
+president of the	президента
+Schwartzvalt Republic,	Республіки Schwartzvald,
+if that's what you mean.	якщо ви про це.
+Show Secret Wing Card.	Показати карту Secret Wing.
+I'm here to see the president.	Я прийшов до президента.
+^3355FFWait a second...	^3355FFСтривайте...
+be carrying your	мати при собі вашу
+''Secret Wing''	Membership Card
+Membership Card.^000000	«Secret Wing».^000000
+your ''Secret Wing''	вашу «Secret Wing»
+Oh... I see.	О... Зрозуміло.
+The president has	Президент
+been expecting you.	чекав на вас.
+Please, right this way.	Будь ласка, сюди.
+I'm sorry, but you've	Вибачте, але ви
+come too early for your	прийшли надто рано на
+appointment. Would you	зустріч. Чи не
+come back to see the	прийдете до
+president later?	президента пізніше?
+Hm? I thought the	Гм? Я думала, що
+president was supposed	президент мав
+to give you some kind of	дати вам якусь
+file, but perhaps I was	теку, але, може, я
+mistaken? Let me think...	помилилася? Дайте подумати...
+Hello, may I be	Вітаю, чим можу
+of any assistance?	допомогти?
+I brought this.	Я приніс це.
+Ah, the file folder	А, тека, яка
+I needed. I'm so sorry	мені була потрібна. Вибачте, що
+to trouble you. Thank	потурбувала вас. Щиро
+you so much for your help.	дякую за допомогу.
+president is currently	президент зараз
+outside on business.	у справах поза будівлею.
+Please come back to	Будь ласка, приходьте
+visit him another time.	до нього іншим разом.
+Oh, the president	О, президент
+is expecting you.	на вас чекає.
+Please, go right	Будь ласка, проходьте,
+on ahead, sir.	пане.
+on ahead, ma'am.	пані.
+The President has given the order that 	Президент наказав, щоб
+nobody is allowed to enter this place.	сюди нікого не пускали.
+However, you will change your mind after listening to my explanation.	Однак ви передумаєте, вислухавши моє пояснення.
+Is it something very important?	Це щось дуже важливе?
+It is the most important thing.	Це найважливіше, що є.
+Alright then, there you go.	Гаразд, проходьте.
+(Whisper) I hope you will become his source of strength.	(Пошепки) Сподіваюся, ви станете для нього джерелом сили.
+The president said that you're welcome to visit him anytime.	Президент сказав, що ви можете навідувати його будь-коли.
+It seems that the	Схоже, що
+president would like	президент хотів би
+to have some privacy now.	тепер побути на самоті.
+You are in the	Ви в
+President's House.	Резиденції Президента.
+Arms are prohibited	Зброя заборонена
+without authorization in	без дозволу в
+this government building.	цій урядовій будівлі.
+Understood...	Зрозуміло...
+Ah, Mr. Keshnaar.	А, пане Кешнаар.
+Are you leaving?	Ви вже йдете?
+[Keshnaar]	[Кешнаар]
+Yes, it's about time	Так, мені вже час
+for me to depart. Ah,	вирушати. А,
+and may I ask who this	дозвольте спитати, хто цей
+young gentleman here is?	молодий джентльмен?
+lovely young lady is?	ця чарівна молода леді?
+Mr. Keshnaar,	Пане Кешнаар,
+to introduce Eridan Keshnaar.	представити Еридана Кешнаара.
+A pleasure to meet you.	Радий знайомству.
+Now, if you would excuse	А тепер, вибачте,
+me, I have some business	у мене є справи,
