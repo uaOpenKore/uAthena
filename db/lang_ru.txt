@@ -105957,3 +105957,303 @@ Ravail is the highest elder of glorious ^4d4dffEl Dicastes^000000.	Ravail — высш
 El Dicastes?	El Dicastes?
 Ravail?	Ravail?
 Ah, sorry for interrupting.	А, извини, что перебил.
+I have to go now.	Мне нужно идти.
+Hound, I approve.	Hound, я одобряю.
+I think he will do just fine.	Думаю, он отлично справится.
+Then it's settled with him.	Тогда с ним решено.
+And... ah yes, you.	И... а да, ты.
+Please go meet the inspector in the next room after this.	Пожалуйста, после этого встреться с инспектором в соседней комнате.
+I'm leaving now.	Я ухожу.
+Vyhannus? I'll come by to see you again.	Vyhannus? Я ещё зайду к тебе.
+And you should ^4d4dffmeet Inspector Doha after talking with Vyhannus^000000.	А тебе стоит ^4d4dffвстретиться с инспектором Doha после разговора с Vyhannus^000000.
+Then bye everyone.	Тогда до свидания всем.
+Commander Hibba Agip quickly left the room after saying what he wanted to say.	Сказав, что хотел, командир Hibba Agip быстро вышел из комнаты.
+First, let's listen to Vyhannus's story.	Сначала послушаем историю Vyhannus.
+-Looks like the Sapha messenger from Manuk.-	-Похоже на посланца Sapha из Manuk.-
+- This person look like the Sapha messenger from Manuk. -	- Похоже, это посланец Sapha из Manuk. -
+You just stand there without	Ты стоишь, не понимая,
+knowing what he says, so the	что он говорит, так что
+expedition guard next to you starts to talk. -	страж экспедиции рядом заговаривает. -
+Your commander is like the wind.	Ваш командир как ветер.
+We have someone like that in Manuk, too.	В Manuk тоже есть такой.
+He's name is Galten. He is so quick, you won't notice the weight of his armor.	Его зовут Galten. Он такой быстрый, что веса его доспехов и не заметишь.
+Avalanche will be at the Manuk Operations building.	Avalanche будет в здании Операционного центра Manuk.
+Once he approves, you can use the tunnel that leads to the capital city.	Как только он одобрит, сможешь воспользоваться туннелем, ведущим в столицу.
+The tunnel might be a little scary.	Туннель может быть немного страшным.
+But I'm sure you will reach the end of it since you are strong.	Но уверен, ты дойдёшь до конца, ведь ты сильный.
+You received the Light of El Dicastes.	Ты получил Light of El Dicastes.
+With this, you can return to Diel from anywhere, anytime.	С ним можно когда угодно и откуда угодно вернуться в Diel.
+Looks like an item made for your convenience.	Похоже, этот предмет сделан для твоего удобства.
+Ravail seems to like you very much.	Похоже, ты очень нравишься Ravail.
+The Light of El Dicastes is convenient to use instead of moving through long tunnels.	Light of El Dicastes удобно использовать вместо перехода по длинным туннелям.
+The tunnel that connects Manuk and the capital city.	Туннель, соединяющий Manuk и столицу.
+Where is your interpreter ring?	Где твоё кольцо-переводчик?
+I'm not going to be your personal translator.	Я не собираюсь быть твоим личным переводчиком.
+Where is the interpreter ring?	Где кольцо-переводчик?
+We should create it if we don't have one.	Если его нет, нужно его создать.
+I would like to speak in person.	Я хотел бы поговорить лично.
+First thing you need to do when you reach Manuk is to meet General Guard Avalanche.	Первое, что нужно сделать, добравшись до Manuk, — встретиться с Генералом стражи Avalanche.
+Tell Avalanche that you are the one invited by Vyhannus.	Скажи Avalanche, что тебя пригласил Vyhannus.
+Then you'll go through a simply process of confirmation and will be permitted to go through the tunnel to the capital city.	Тогда пройдёшь простую проверку, и тебе разрешат пройти по туннелю в столицу.
+Passing through the tunnel is easy as long as you are polite.	Пройти по туннелю легко, если быть вежливым.
+And don't forget what the captain said.	И не забывай, что сказал капитан.
+Inspector Doha is in the next room.	Инспектор Doha в соседней комнате.
+Hmm..?	Хм..?
+I should go now.	Мне пора идти.
+[Guard Captain Avalanche]	[Капитан стражи Avalanche]
+You are human.	Ты человек.
+What do you want here?	Что тебе здесь нужно?
+I've come with Vyhannus's invitation.	Я пришёл по приглашению Vyhannus.
+Ah. Jarute Vyhannus.	А. Jarute Vyhannus.
+I thought it would be better for him to take a guard with him but.	Я думал, лучше бы он взял с собой охрану, но.
+I guess Vyhannus had trust in you humans.	Наверное, Vyhannus доверял вам, людям.
+I'm fine as long as Vyhannus approved you.	Если Vyhannus тебя одобрил, я не против.
+I authorize you to pass through to El Dicastes, the capital city.	Разрешаю тебе пройти в El Dicastes, столицу.
+There is a tunnel that leads to the capital city right outside this building which goes down by the east mountain range of this village.	Прямо у этого здания есть туннель в столицу, который спускается у восточного горного хребта деревни.
+It is a tunnel that reaches the capital city. There is no other detour because Kamidal mountain is so huge.	Этот туннель ведёт в столицу. Другого обхода нет, потому что гора Kamidal огромная.
+The tunnel is well maintained but there was a time when part of the tunnel which connects	Туннель хорошо ухожен, но когда-то часть туннеля, соединяющаяся
+with the lowest cave of the mountain collapsed and reports of wild monsters was received.	с самой нижней пещерой горы, обрушилась, и поступали сообщения о диких монстрах.
+So I recommend that you move in a group.	Так что советую передвигаться группой.
+It is dangerous and can be a long journey.	Это опасно и может быть долгим путешествием.
+That is all I have to say for now.	Пока что это всё, что я хотел сказать.
+Please let me know any news about the capital city when you come back.	Пожалуйста, расскажи мне новости о столице, когда вернёшься.
+Go out of this building and straight below the mountain east from the village.	Выйди из этого здания и иди прямо под гору к востоку от деревни.
+You will know where it is if you see soldiers guarding the tunnel.	Поймёшь, где это, когда увидишь солдат, охраняющих туннель.
+I hope that the Light of El Dicastes will show you the way.	Надеюсь, Light of El Dicastes укажет тебе путь.
+Oh... You have the Light of El Dicastes.	О... У тебя есть Light of El Dicastes.
+it would be helpful for your travel.	это пригодится в путешествии.
+Haha.. but then you humans are very strong.	Ха-ха.. хотя вы, люди, очень сильные.
+Haha... but then you humans are very strong.	Ха-ха... хотя вы, люди, очень сильные.
+[Clerk Knit]	[Клерк Knit]
+Register as an adventurer.	Зарегистрироваться как искатель приключений.
+You are not on our list of visitors.	Тебя нет в нашем списке посетителей.
+Did you enter without permission?	Ты вошёл без разрешения?
+All other races without official permission are restricted.	Всем другим расам без официального разрешения вход ограничен.
+I will send for a Galten right away.	Я немедленно позову Galten.
+The Sapha clerk is ready to call on a Guard Galten any time.	Клерк-Sapha в любой момент готов позвать Стражу Galten.
+It's best to avoid this situation.	Такой ситуации лучше избегать.
+I will compare with the invitation list from Manuk.	Сверю со списком приглашённых из Manuk.
+I found it.	Нашёл.
+Welcome to El Dicastes, capital city of Sapha.	Добро пожаловать в El Dicastes, столицу Sapha.
+You will be treated the same as other Saphas here	Здесь к тебе будут относиться так же, как к другим Sapha,
+and is allowed to do as you wish	тебе разрешено делать, что хочешь,
+and can have contracts with official requests from Dicastes.	и можно заключать договоры на официальные заказы от Dicastes.
+This is a little souvenir for visiting El Dicastes.	Это небольшой сувенир на память о посещении El Dicastes.
+You can use it to return to El Dicastes whenever you wish.	С ним можно в любой момент вернуться в El Dicastes.
+There is a special place for humans located beneath the residential area of Pioms.	Под жилым кварталом Piom есть особое место для людей.
+It is called in your language...	На вашем языке оно называется...
+Pub. Hope you get to visit there.	Паб. Надеюсь, ты туда наведаешься.
+Aren't you already registered?	Разве ты ещё не зарегистрирован?
+I see your name in the records.	Вижу твоё имя в записях.
+I recognize you.	Я тебя узнаю.
+I want to meet the minister.	Я хочу встретиться с министром.
+Nothing particular.	Ничего особенного.
+You want to meet the minister?	Хочешь встретиться с министром?
+Which minister?	С каким министром?
+Ravail cannot be met in person even with exploit certifications.	С Ravail нельзя встретиться лично даже с сертификатами заслуг.
+Another minister	С другим министром
+You've really collected 3 exploit certification of Sapha already.	Ты правда уже собрал 3 сертификата заслуг Sapha.
+Alright. I will send a request.	Хорошо. Я отправлю запрос.
+Please take the elevator up to the Administrative Office.	Пожалуйста, поднимитесь на лифте в Административный офис.
+There is another elevator in the corridor next to the Administrative Office.	В коридоре у Административного офиса есть ещё один лифт.
+It is a separate elevator that leads to the high minister's office	Это отдельный лифт, ведущий в кабинет высшего министра
+You will be guided in front of the office.	Тебя проводят до кабинета.
+You need 3 exploit certification of Sapha to meet Ahat.	Чтобы встретиться с Ahat, нужно 3 сертификата заслуг Sapha.
+You know what exploit certification of Sapha is, right?	Ты же знаешь, что такое сертификат заслуг Sapha, да?
+Well, please try to help around El Dicastes to collect them.	Что ж, попробуй помогать по всему El Dicastes, чтобы их собрать.
+Another minister? Who?	Другой министр? Кто?
+Sorry, but I know no one else.	Извини, но больше я никого не знаю.
+You are difficult.	С тобой трудно.
+Unlike other Saphas, ministers are very busy.	В отличие от других Sapha, министры очень заняты.
+Ahat is on the same floor as high minister Ravail.	Ahat на том же этаже, что и высший министр Ravail.
+Take the elevator up to the Administrative Office and then you will be guided in front of the separate elevator.	Поднимись на лифте в Административный офис, и тебя проводят к отдельному лифту.
+About official requests	Об официальных заказах
+About the adventurer's pub	О пабе искателей приключений
+Ahat?	Ahat?
+Exploit certification of Sapha?	Сертификат заслуг Sapha?
+If Diel or ministers need help on operations in the capital	Если Diel или министрам нужна помощь с работами в столице,
+they post a notice on the public board.	они вывешивают объявление на общественной доске.
+Anyone who can take the job can take up the request.	Любой, кто может выполнить работу, может взять заказ.
+Adventurers who are officially registered can also take jobs.	Официально зарегистрированные искатели приключений тоже могут брать работу.
+After you handle a request	Выполнив заказ,
+you are given an exploit certification for helping El Dicastes.	ты получаешь сертификат заслуг за помощь El Dicastes.
+It is better spend spare time on these official requests.	Свободное время лучше тратить на эти официальные заказы.
+Because you are contributing to the community.	Потому что ты вносишь вклад в сообщество.
+Due to the increase of visitors from other worlds,	Из-за того, что посетителей из других миров стало больше,
+some requests are targeted for you.	некоторые заказы рассчитаны на вас.
+You can take your pick.	Можешь выбирать.
+The adventurer's pub is open for the convenience of visitors like you.	Паб искателей приключений открыт для удобства таких посетителей, как ты.
+It is located in the Piom residential area below the mine and factory zone.	Он в жилом квартале Piom под шахтой и фабричной зоной.
+We thought the living environment here would be unfamiliar and inconvenient for you.	Мы подумали, что здешние условия жизни будут для вас непривычными и неудобными.
+So we tried to make a place that is similar to what you have back home with a little help from adventurers.	Так что мы постарались сделать место, похожее на то, что у вас дома, немного с помощью искателей приключений.
+I hope you like it.	Надеюсь, тебе понравится.
+Ahat is the next minister in line after Ravail.	Ahat — следующий министр после Ravail.
+Because we respect her.	Потому что мы её уважаем.
+What should I say, we would like to protect her.	Как бы сказать, мы хотели бы её оберегать.
+But I'm not sure how respect is used in your language.	Но я не уверен, как в вашем языке употребляют слово «уважение».
+Ahat is popular.	Ahat популярен.
+Not many have seen him and he works in her room all the time.	Мало кто его видел, и он всё время работает в её комнате.
+If you want to meet Ahat..well.	Если хочешь встретиться с Ahat.. что ж.
+He is really good at his work but is very shy of strangers..	Он очень хорошо работает, но очень стесняется незнакомцев..
+He doesn't like to be in places where a lot of people are gathered.	Он не любит бывать там, где собирается много людей.
+That is why we barely see her.	Поэтому мы её почти не видим.
+Exploit certification?	Сертификат заслуг?
+Exploit certifications are made for outsiders like you.	Сертификаты заслуг сделаны для таких посторонних, как ты.
+They are given out as rewards when adventurers help with requests from Saphas throughout the city.	Их выдают как награду, когда искатели приключений помогают с заказами Sapha по всему городу.
+The exploit certification is used to meet ministers.	Сертификат заслуг используют, чтобы встретиться с министрами.
+I guess in order to meet busy ministers, you must at least contribute to our society.	Наверное, чтобы встретиться с занятыми министрами, нужно хотя бы внести вклад в наше общество.
+Do you want to upgrade the ^990099Light of El Dicastes^000000 again?	Хочешь снова улучшить ^990099Light of El Dicastes^000000?
+That will cost ^9900996 Sapha Certifications^000000 in order to retry.	Повторная попытка будет стоить ^9900996 Sapha Certification^000000.
+And note this, your current Light of El Dicastes will be destroyed along with all of its enchantments.	И учти: твой нынешний Light of El Dicastes будет уничтожен вместе со всеми зачарованиями.
+Are you sure you want to do this?	Ты уверен, что хочешь это сделать?
+No, let me think about it.	Нет, дай подумать.
+Take my Light of El Dicastes.	Возьми мой Light of El Dicastes.
+You need to bring the Light of El Dicastes and 6 Sapha Certifications!	Нужно принести Light of El Dicastes и 6 Sapha Certification!
+Don't try to cheat me!	Не пытайся меня обмануть!
+Ok, let's get this started.	Ладно, начнём.
+I'm going to remove all enchantments from your Light of El Dicastes.	Я сниму все зачарования с твоего Light of El Dicastes.
+Haaap--!	Ха-а-ап--!
+The Exploit Certifications of Sapha that you collect by helping throughout the city has other uses besides meeting the minister.	Сертификаты заслуг Sapha, которые ты собираешь, помогая по городу, имеют и другое применение, кроме встречи с министром.
+If you come across an exploit certification, please come back to me.	Если наткнёшься на сертификат заслуг, пожалуйста, возвращайся ко мне.
+I can cast an additional spell to your ^990099Light of El Dicastes^000000 accessory.	Я могу наложить дополнительное заклинание на твой аксессуар ^990099Light of El Dicastes^000000.
+You've come to awaken the ^990099Light of El Dicastes^000000 infinite strength. 	Ты пришёл пробудить безграничную силу ^990099Light of El Dicastes^000000.
+I heard some craftsmen outside of the city can also cast spells on equipment.	Я слышал, что некоторые мастера за городом тоже могут накладывать заклинания на снаряжение.
+I'm the same but at least I don't destroy equipment.	Я такой же, но по крайней мере не уничтожаю снаряжение.
+If you bring exploit certifications of Sapha, I will cast spells from 1 to 3 steps to your ^990099Light of El Dicastes^000000.	Если принесёшь сертификаты заслуг Sapha, я наложу на твой ^990099Light of El Dicastes^000000 заклинания от 1 до 3 ступеней.
+But of course, since this is adding spells on top of its original magic, I cannot guarantee that you will get what you want on one try.	Но, конечно, поскольку это добавление заклинаний поверх его изначальной магии, я не могу гарантировать, что с первой попытки получится желаемое.
+Either you are not wearing or don't have the equipment to upgrade on you.	Ты либо не надел, либо не имеешь при себе снаряжения для улучшения.
+It is difficult to find fish here. Can't find any so Jahbong would forget that he's busy or angry at the sight of a Fish Tail.	Здесь трудно найти рыбу. Не могу найти ни одной, чтобы Jahbong, увидев Fish Tail, забыл, что он занят или сердит.
+Grrr... I was punished with a ladle for peeing on my blanket yesterday.	Гррр... Вчера меня отлупили половником за то, что я напрудил на одеяло.
+I dream sometimes of a giant patting me on the head. But I feel more annoyed than afraid.	Мне иногда снится великан, который гладит меня по голове. Но меня это больше раздражает, чем пугает.
+Newbie Jarute, Ahat doesn't seem to look like a Sapha.	Jarute-новичок, Ahat, похоже, не похож на Sapha.
+Our people say Ahat looks like a beautiful cat.	Наши говорят, что Ahat похож на красивого кота.
+I heard there was a superior equipment upgrade craftsman in the capital city of Manuk.	Я слышал, что в столице Manuk есть отличный мастер улучшения снаряжения.
+Grrr... I don't think my voice sounds normal these days. I think it's the weather.	Гррр... Кажется, в последнее время голос у меня какой-то не такой. Наверное, из-за погоды.
+There are times when I shout out loud but it is only because I am in a good mood. No need to be startled.	Бывает, я громко кричу, но это лишь потому, что у меня хорошее настроение. Не нужно пугаться.
+I feel an urge to jump on a pile with my four paws when I see one.	Когда вижу кучу, мне хочется запрыгнуть на неё всеми четырьмя лапами.
+I must have been a cat in my previous life.	Наверное, в прошлой жизни я был котом.
+I dreamt about the giant again. I waved my paws annoyed and he kept on patting me.	Мне снова снился великан. Я раздражённо махал лапами, а он всё гладил меня.
+Yup!! Was the rumor true that Ahat looks like a human?! 	Ага!! Слухи, что Ahat похож на человека, правдивы?!
+I heard on my way that this Pinqucula Dark has a Withered Flower.	По дороге я слышал, что у этого Pinqucula Dark есть Withered Flower.
+There is a guy named Pinguicula nearby who has the Sharp Leaf nearby.	Неподалёку есть такой Pinguicula, у которого есть Sharp Leaf.
+There is a guy named Pinguicula nearby who has the Great Leaf nearby.	Неподалёку есть такой Pinguicula, у которого есть Great Leaf.
+I recommend getting it from the Dracos nearby. But then, they only drop it randomly so you may come back empty handed...	Советую достать это с Draco поблизости. Но они роняют его лишь случайно, так что можешь вернуться с пустыми руками...
+Hmm... This may not be important to you but.	Хм... Тебе, может, это и не важно, но.
+Oh... no luck on Sapha Certifications?	О... не повезло с Sapha Certification?
+So you haven't got any...	Значит, ты ни одного не получил...
+That's sad. They're very are useful, you know...	Жаль. Они очень полезные, знаешь...
+If you work hard in this city, you will get an Exploit Certification of Sapha.	Если усердно будешь работать в этом городе, получишь Exploit Certification of Sapha.
+If you do come across one of the certifications, can you bring it to me?	Если всё-таки наткнёшься на сертификат, принесёшь его мне?
+We can make an exchange and you won't regret it.	Можем обменяться, и ты не пожалеешь.
+I've been gathering exploit certifications of Sapha for a year now to meet Ahat.	Я уже год собираю сертификаты заслуг Sapha, чтобы встретиться с Ahat.
+But I'm far from it because it takes a high position and some bribery for a low creature like me to meet him.	Но мне ещё далеко, потому что такому ничтожеству, как я, чтобы с ним встретиться, нужны высокое положение и взятки.
+If you have any exploit certifications of Sapha to spare, please share them with me. I promise to pay you back in services. You'll never get anywhere else.	Если у тебя есть лишние сертификаты заслуг Sapha, пожалуйста, поделись со мной. Обещаю отплатить услугами. Нигде больше таких не получишь.
+Do you want to look luxurious with Golden Bells?	Хочешь роскошно выглядеть с Golden Bell?
+You must be interested in the ^800080Feral Tail^000000?	Тебя, наверное, интересует ^800080Feral Tail^000000?
+You've come for Feral Boots. I have just the item for you.	Ты пришёл за Feral Boots. У меня как раз есть то, что тебе нужно.
+I want to reset.	Я хочу сбросить.
+Hmm. The ^990099Golden Bell^000000 is an accessory awarded to only the best and bravest warriors among our people.	Хм. ^990099Golden Bell^000000 — аксессуар, которым награждают только лучших и храбрейших воинов нашего народа.
+A random skill is casted up to the first and second steps but	На первой и второй ступенях накладывается случайное умение, но
+There is a risk of the item breaking during the third upgrade.	во время третьего улучшения предмет может сломаться.
+Hmm. The ^990099Feral Tail^000000 is an unique item. It looks just like our tails.	Хм. ^990099Feral Tail^000000 — уникальный предмет. Он точь-в-точь как наши хвосты.
+It is not only strong and warm but is also powerful enough to be enchanted with magical spells.	Он не только прочный и тёплый, но и достаточно могущественный, чтобы его зачаровать магическими заклинаниями.
+[Mancho]	[Mancho]
+Well... it comes with the same risks as the ^990099Feral Boots^000000 of breaking at the third step of upgrade.	Что ж... здесь тот же риск сломаться на третьей ступени улучшения, что и у ^990099Feral Boots^000000.
+Hmm. The ^990099Feral Boots^000000 are very unique. A shoemaker took the design of our feet and designed this item long ago.	Хм. ^990099Feral Boots^000000 очень уникальны. Когда-то сапожник взял за образец наши лапы и создал этот предмет.
+I do not know the actual materials used but they are strong enough to enchant up to 3 kinds of upgrade magic spells.	Не знаю, из каких именно материалов их сделали, но они достаточно прочные, чтобы наложить до 3 видов заклинаний улучшения.
+Well... some do get broken at the third upgrade and I do have some customers complaining when that happens.......meow	Что ж... некоторые всё-таки ломаются на третьем улучшении, и кое-кто из клиентов тогда жалуется.......мяу
+... I almost died in one occasion. (murmuring)	... Однажды я чуть не погиб. (бормочет)
+Do you want to reset?	Хочешь сбросить?
+This involves ^990000destroying the Feral Tail^000000 you are upgrading and cancelling all records of it. Are you sure?	Для этого ^990000Feral Tail^000000, который ты улучшаешь, будет уничтожен, а все записи о нём отменены. Ты уверен?
+Reset? Are you sure?	Сбросить? Ты уверен?
+This involves ^990000destroying the Feral Boots^000000 you are upgrading and cancelling all records of it. Are you sure?	Для этого ^990000Feral Boots^000000, которые ты улучшаешь, будут уничтожены, а все записи о них отменены. Ты уверен?
+Reset!!	Сбросить!!
+This involves ^990000destroying the Golden Bell^000000 you are upgrading and cancelling all records of it. Are you sure?	Для этого ^990000Golden Bell^000000, который ты улучшаешь, будет уничтожен, а все записи о нём отменены. Ты уверен?
+Please reset it.	Пожалуйста, сбрось.
+Then, take the equipment off first.	Тогда сначала сними снаряжение.
+I've collected all equipment and erased all records as you requested. Now all your equipment and records are clean.	Как ты и просил, я забрал всё снаряжение и стёр все записи. Теперь всё твоё снаряжение и записи чисты.
+I only do what I'm asked to do. I've retrieved all equipment and cancelled all records.	Я делаю только то, что просят. Я забрал всё снаряжение и отменил все записи.
+you don't seem to be wearing or even carrying equipment to upgrade on you.	похоже, ты не надел и даже не имеешь при себе снаряжения для улучшения.
+first step of upgrade.	первая ступень улучшения.
+First upgrade step requires ^8000801 Sapha Certification^000000. Do you want to proceed?	Для первой ступени улучшения нужен ^8000801 Sapha Certification^000000. Продолжить?
+second step of upgrade.	вторая ступень улучшения.
+Second upgrade step requires ^9900992 Exploit Certifications of Sapha^000000. Do you want to proceed?	Для второй ступени улучшения нужно ^9900992 Exploit Certification of Sapha^000000. Продолжить?
+And this is the most important,	И самое главное:
+the risk of equipment to break	риск, что снаряжение сломается
+during the third upgrade step is high!	на третьей ступени улучшения, высок!
+And you need ^9900993 Exploit Certifications of Sapha^000000 for the procedure.	И для процедуры нужно ^9900993 Exploit Certification of Sapha^000000.
+Please keep in mind that	Пожалуйста, помни, что
+this is a delicate process of	это тонкий процесс
+casting immense power to the equipment.	вложения в снаряжение огромной силы.
+You are done with the	Ты завершил
+If you do not like	Если тебе не нравится
+your equipment upgrade	улучшение снаряжения,
+I can withdraw your equipment	я могу забрать снаряжение
+and destroy all records	и уничтожить все записи
+of it	о нём
+I'll just use it.	Я просто буду им пользоваться.
+Whenever you change your mind.	Когда передумаешь.
+I have erased all previous records	Я стёр все предыдущие записи
+of upgrades to start all over with	об улучшениях, чтобы начать всё сначала с
+any new equipment without upgrades	любым новым снаряжением без улучшений,
+you bring.	которое ты принесёшь.
+Do you want anything from me?	Тебе что-то от меня нужно?
+Please come back again.	Пожалуйста, приходи снова.
+Then let's start.	Тогда начнём.
+Ha ha ha. See, I told you. Oops, sorry. Forget that I just said that!!	Ха-ха-ха. Видишь, я же говорил. Ой, извини. Забудь, что я только что сказал!!
+Greed is the reason for failing investments. Tsk, tsk.	Жадность — причина неудачных вложений. Тц, тц.
+Oh no....!!!! What happened to the Golden Bell!	Ой нет....!!!! Что случилось с Golden Bell!
+I'm done. Hehe	Готово. Хе-хе
+You haven't received a Sapha Certification yet?	Ты ещё не получил Sapha Certification?
+Come back to me once you have one. I'll give you something good in exchange.	Возвращайся ко мне, когда будет. Я дам тебе взамен что-нибудь хорошее.
+Don't touch my back! I might bite you unconsciously.	Не трогай мою спину! Я могу ненароком укусить.
+Pub owner Shay carried something away to make something strange! Be careful!	Хозяйка паба Shay куда-то понесла что-то, чтобы сделать что-то странное! Осторожно!
+We cats can jump 5 times our size. Isn't it cool? But then, don't ask me to jump from here now.	Мы, коты, можем прыгнуть на высоту в 5 раз больше своего роста. Классно, правда? Но не проси меня прыгать отсюда сейчас.
+I have to be diligent with my grooming to maintain beautiful fur.	Должен старательно ухаживать за собой, чтобы мех был красивым.
+I have to groom myself everyday to maintain shiny fluffy fur. But I don't have very nice fur in the first place. Very sad.	Должен каждый день вылизываться, чтобы мех был блестящим и пушистым. Но у меня и так не слишком красивый мех. Очень грустно.
+You should receive a Sapha Certification with both paws as a sign of respect. No cat deserves a certification if they don't!	Sapha Certification нужно принимать обеими лапами в знак уважения. Ни один кот, который этого не делает, не заслуживает сертификата!
+I don't really talk that much! Ahat looks like... meow meow meooow... sorry.	Я не такая уж и болтливая! Ahat похож на... мяу мяу мя-а-ау... извини.
+Meow~~~~~~~~~~	Мя-а-а-а-а-а-а-ау~~~~~~~~~~
+Yarn is a great way to calm a cat.	Клубок пряжи отлично успокаивает кота.
+Jahbong will exchange ^8000801 Sapha Certification^000000 for ^8000801 item^000000!	Jahbong обменяет ^8000801 Sapha Certification^000000 на ^8000801 предмет^000000!
+Just came to see what you have.	Просто зашёл посмотреть, что у тебя есть.
+I want the Feral Boots!	Я хочу Feral Boots!
+Give me the Feral Tail!	Дай мне Feral Tail!
+Give me the Golden Bell!	Дай мне Golden Bell!
+How much to buy you?	Сколько стоит тебя купить?
+^8000801Feral Boots^000000 are shoes for your feet! Buy one and Jalapeno over there will refine it for you!	^8000801Feral Boots^000000 — обувь для ног! Купи, и Jalapeno вон там её заточит!
+^8000801Feral Tail^000000 is pretty rough! Mancho over there can help you fix it!!	^8000801Feral Tail^000000 довольно грубый! Mancho вон там поможет его подправить!!
+^8000801Golden Bell^000000 is an accessory. Brare spent 40 years making this! Or maybe 4 years! Oh well, come back when you need anything!	^8000801Golden Bell^000000 — аксессуар. Brare делал его 40 лет! А может, 4 года! Ну да ладно, приходи, когда что-нибудь нужно!
+There are some crazy adventurers asking if they can purchase me! Jahbong is not for sale! I'll just bite you if you ask!!	Некоторые сумасшедшие искатели приключений спрашивают, можно ли купить меня! Jahbong не продаётся! Если спросишь, я тебя просто укушу!!
+Meooooooooooow!!!!!!!!~~ Meooooooooow!!!!!	Мя-а-а-а-а-а-а-а-ау!!!!!!!!~~ Мя-а-а-а-а-а-ау!!!!!
+- ^800080Jahbong goes wild^000000. -	- ^800080Jahbong беснуется^000000. -
+I'm not an item!! I will not be merciful if you treat me like one!!	Я не предмет!! Не будет пощады, если будешь обращаться со мной как с предметом!!
+- He may react extremely, but Jahbong doesn't seem to be really angry. -	- Хоть он и реагирует бурно, Jahbong, похоже, не по-настоящему сердит. -
+Are you really buying something?!	Ты правда что-то покупаешь?!
+Give me!!!	Давай!!!
+Why don't you collect it yourself?	Почему бы тебе не собрать самому?
+Human!! You're a genius!!	Человек!! Ты гений!!
+How did you come up with that?	Как ты до этого додумался?
+I'm Agent Geck from the Cat Paw Merchant.	Я агент Geck от Cat Paw Merchant.
+Car Paw Merchant has been wandering for a long time in this Midgard world ever since we lost our homeland.	Cat Paw Merchant долго странствуют по миру Midgard, с тех пор как мы потеряли родину.
+But now we realize there is no place for our group here in Midgard.	Но теперь мы понимаем, что в Midgard для нашей группы места нет.
+Geck, Gyareuk and Gorureung did a lot of thinking about it.	Geck, Gyareuk и Gorureung много об этом думали.
+But we finally found a place to settle!	Но наконец мы нашли, где осесть!
+It may be a bit cold but there are no Kafra or Jonda there!	Там немного холодно, но нет ни Kafra, ни Jonda!
+We will gain ground in our new land!	Мы закрепимся на новой земле!
+But of course, we don't have any influence over there to start with.	Но, конечно, сначала у нас там не будет никакого влияния.
+However, we plan to spare no efforts on it.	Впрочем, мы не пожалеем усилий.
+Human!! Did you know there is a huge hole near the Morocc village and nearby area?	Человек!! Ты знал, что у деревни Morocc и вокруг есть огромная дыра?
+They say you can travel to a new area through the hole!	Говорят, через эту дыру можно попасть в новую местность!
+But you will have to go through tests and research to get to a place before trying it out.	Но, прежде чем пробовать, придётся пройти проверки и исследования.
+To me, I think its all nonsense to go through the trouble!	По-моему, вся эта морока — чепуха!
+We must send someone as soon as possible to start exploring the area.	Нужно как можно скорее кого-то послать, чтобы начать исследовать местность.
+While the humans are frittering away, our Cat Paw Merchant should settle first and continue with our research.	Пока люди тратят время, наш Cat Paw Merchant должен первым осесть и продолжать исследования.
+I also want to go and help the merchants.	Я тоже хочу пойти и помочь торговцам.
+You are better than other humans!	Ты лучше других людей!
+If you really mean it, then sign here.	Если правда хочешь, то распишись здесь.
+I'm collecting signs to get on Gyareuk's good side... never mind. I will let them know you are my sponsor!	Я собираю подписи, чтобы подлизаться к Gyareuk... не обращай внимания. Я скажу им, что ты мой спонсор!
+Now you are Geck's personal slav... sponsor.	Теперь ты личный раб... спонсор Geck.
+Don't ask why you aren't Merchant sponsor.	Не спрашивай, почему ты не спонсор торговцев.
+A good human does not poke around where they are not supposed to.	Хороший человек не суёт нос туда, куда не следует.
+Now since you've signed, all we need to do is leave for the other world.	Теперь, когда ты расписался, осталось лишь отправиться в иной мир.
