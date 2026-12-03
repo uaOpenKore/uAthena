@@ -81657,3 +81657,303 @@ I... I'm sorry.	Я... Извини.
 High Priest Zhed	Первосвященник Зед
 would like to see	хотел бы увидеть
 May ask why?	Можно спросить почему?
+Well, I actually have no	Что ж, я на самом деле понятия
+idea. I'm only supposed to	не имею. Мне лишь поручили
+inform you that he's looking	сообщить, что он тебя
+for you. Please visit High	ищет. Пожалуйста, навести
+Priest Zhed in the second	Первосвященника Зеда во второй
+right room of the temple.	комнате справа в храме.
+^3377FF1 Feather of Birds^000000.	^3377FF1 Feather of Birds^000000.
+from Rune-Midgard.	из Rune-Midgard.
+How's it going?	Как дела?
+My power allows me to create rough	Моя сила позволяет создавать сырые
+enchanted stones and to divide a	зачарованные камни и разделять
+[Putsuchiritan]	[Пуцухиритан]
+Which would you like to do?	Что ты хочешь сделать?
+I see. It's your call.	Понятно. Решать тебе.
+Come back when you need me.	Возвращайся, когда я понадоблюсь.
+I am putting these shells into a	Я кладу эти раковины в
+That's all I need...	Это всё, что мне нужно...
+I will be here.	Я буду здесь.
+Hm? You need to enter	Хм? Тебе нужно ввести
+Leave it as it is.	Оставить как есть.
+Insert a Blue Gemstone.	Вставить Blue Gemstone.
+Insert a Yellow Gemstone.	Вставить Yellow Gemstone.
+Insert a Red Gemstone.	Вставить Red Gemstone.
+^3355FFYou left the eye socket as it was.^000000	^3355FFТы оставил глазницу как есть.^000000
+into the eye socket.^000000	в глазницу.^000000
+^3355FFThe gemstone rolled back out of	^3355FFСамоцвет выкатился обратно из
+the mouth of the skull.^000000	пасти черепа.^000000
+with you. So you couldn't do what you	с собой. Так что ты не смог сделать того, что
+had intended.^000000	задумал.^000000
+^3355FF..............................	^3355FF..............................
+Umbaumbah umgagaga.	Umbaumbah umgagaga.
+Umbaumbawoogawoo gababah.	Umbaumbawoogawoo gababah.
+Umbahumbabah gawoo.	Umbahumbabah gawoo.
+Umbah...wooum.	Umbah...wooum.
+Wooga umbar wooga umbar	Wooga umbar wooga umbar
+wooga woogagah.	wooga woogagah.
+Thanks so much!	Огромное спасибо!
+If you can't find Absar	Если не найдёшь Абсара
+in the Tool Shop, then	в магазине инструментов, то
+you might want to stop	тебе, может, стоит заглянуть
+by the Tavern. A-auuugh!	в таверну. А-а-а-ах!
+^4D4DFF5 Maneater Roots^000000,	^4D4DFF5 Maneater Roots^000000,
+^4D4DFF2 Glacial Hearts^000000, and	^4D4DFF2 Glacial Hearts^000000, and
+Give me a second.	Дай мне секунду.
+What the hell?	Что за чёрт?
+We should get one...	Нам нужен один такой...
+Anyway, get out of here.	Как бы то ни было, уходи отсюда.
+Where the heck	Где, чёрт возьми,
+Why, what a glorious	Ах, какой чудесный
+day! I should sing a song	день! Нужно спеть песню
+in praise of its wonder!	во славу его чудес!
+Ooooh... La la la-la~	О-о-ох... Ля-ля-ля-ля~
+Only authorized	Только уполномоченные
+I can't let you meet	Я не могу позволить тебе увидеть
+Vitre until I'm absolutely	Витре, пока не буду полностью
+sure that you're not involved	уверен, что ты не причастен
+with any espionage activities.	к шпионажу.
+Megaphone and Violin?	Мегафон и скрипка?
+Arg...	Ар-р...
+Heh! I love it when	Хе! Обожаю, когда
+a plan comes together~	план срабатывает~
+Let's get out of here!	Бежим отсюда!
+This stinks. Why am	Это ужасно. Почему
+I locked up in here?	меня здесь заперли?
+I didn't do anything	Я ничего не сделал,
+to deserve this!	чтобы такое заслужить!
+It's getting to be so	Стало так плохо,
+bad that I even miss the	что я даже скучаю по
+sound of Hianna's voice.	голосу Хианны.
+It's freakishly loud.	Он ужасно громкий.
+You couldn't outyell her	Её не перекричишь
+even with a Megaphone.	даже мегафоном.
+Take care, and	Береги себя и
+travel safely~	счастливого пути~
+Oh, the dinner	О, ужин
+party isn't finished yet.	ещё не закончился.
+It'll be over before	Он закончится, ты
+you even know it~	и глазом не моргнёшь~
+What's going on...?	Что происходит...?
+Do you think you can help me?	Думаешь, ты можешь мне помочь?
+Now, tell me, what	А теперь скажи, что
+exactly did they si--	именно они спе--
+What? Wh-who the	Что? К-кто вы, чёрт возьми,
+hell are you guys?!	такие?!
+Secret Service!	Тайная служба!
+Vitre Bizlleta--	Витре Бизлетта--
+you're under arrest	вы арестованы
+for espionage!	за шпионаж!
+Again? Didn't you just	Опять? Разве вы только что не
+arrest me just for being	арестовывали меня лишь за
+suspected of espionage?	подозрение в шпионаже?
+I think it's a little unfair	Думаю, немного несправедливо
+to just capture me when	просто хватать меня, когда
+you don't have any proof.	у вас нет доказательств.
+We just seized concrete	Мы только что изъяли конкретные
+evidence of your illegal	доказательства вашей незаконной
+activities. It's probably	деятельности. Их, наверное,
+enough to imprison you	достаточно, чтобы заключить вас
+for life. Happy now?	пожизненно. Довольны?
+You shouldn't have sent	Не следовало посылать
+that unsuspecting adventurer	ничего не подозревающего искателя приключений
+to your news sources. We've	к вашим источникам. Мы
+taken them into custody	взяли их под стражу
+Chada, Ghez, Nosdan.	Чада, Гез, Носдан.
+That's them, right?	Это они, да?
+Nooooooooo!	Не-е-е-е-е-е-е-ет!
+Adventurer, thank you for	Искатель приключений, спасибо за
+your cooperation. I am	сотрудничество. Я
+Suden Griea, Secret Service	Суден Гриа, агент Тайной
+agent. I'm sure you have	службы. Уверен, у тебя
+a lot of questions, but ^FF0000Lasda	много вопросов, но ^FF0000Ласда
+Midar^000000 will answer them.	Мидар^000000 на них ответит.
+I'd explain here and now,	Я бы объяснил здесь и сейчас,
+but I better dispose of	но лучше избавлюсь
+this trash with the rest of	от этого отброса вместе со всеми
+his scum buddies... in jail!	его дружками... в тюрьме!
+La la la la la la la la~	Ля-ля-ля-ля-ля-ля-ля-ля~
+A curse plagues the	Проклятие преследует
+royal family, and it's	королевскую семью, и оно
+been passed down to their	передалось их
+second child... la la la...	второму ребёнку... ля-ля-ля...
+No one can cure it... Oooh~	Никто не может его исцелить... О-о-ох~
+Hahaha! Isn't that	Ха-ха-ха! Разве это не
+such a wonderful song?	чудесная песня?
+Let Vitre know each and	Передай Витре каждое
+every word to it, okay?	её слово, ладно?
+I have nothing to say to you.	Мне нечего тебе сказать.
+Sha la la la la la	Ша-ля-ля-ля-ля-ля
+Prontera Knights gotta	Рыцари Prontera должны
+protect the palace~	защищать дворец~
+Sha hoo hoo haaaaa	Ша-ху-ху-ха-а-а-а
+Geffen Knights gotta	Рыцари Geffen должны
+protect the magic tower~	защищать башню магов~
+Na na na nan nan naaa	На-на-на-нан-нан-на-а-а
+Prontera! Geffen! Knights	Prontera! Geffen! Рыцари
+together! Protect the palace!	вместе! Защитим дворец!
+Ooooooooooooh yeah!	О-о-о-о-о-о-ох да!
+And crush their foes to the west!	И раздавим врагов на западе!
+That's the secret plan! La la la~	Это тайный план! Ля-ля-ля~
+Wasn't that poetic?	Разве не поэтично?
+Now sing that song exactly	А теперь спой эту песню Витре
+as you heard it to Vitre.	точно так, как услышал.
+Who dares stop the fearless	Кто смеет остановить бесстрашного
+warrior? Baphomet? Drake?	воина? Baphomet? Drake?
+No, they're too weak! His	Нет, они слишком слабы! Его
+steps now head to the group	шаги теперь ведут к шайке
+of evil men trying to revive	злодеев, которые пытаются возродить
+Satan Morroc. I mean, come on!	Satan Morroc. Ну правда!
+Sad news from an old comrade,	Грустные вести от старого товарища:
+the evil group discovered...	злая шайка обнаружила...
+Time to stop Satan Morroc's	Пора остановить возрождение
+revival~ La la la la la la la	Satan Morroc~ Ля-ля-ля-ля-ля-ля-ля
+What'd you think?	Что скажешь?
+Um, don't ask me about	Э, не спрашивай меня о
+the lyrics. Just a weird	словах. Просто странная
+artistic quirk I guess.	художественная причуда, наверное.
+Oh, please sing that song	О, пожалуйста, спой эту песню
+to Vitre for me, okay?	Витре за меня, ладно?
+trouble finding	трудности с поиском
+locksmith in the market	слесаря на рынке
+Wait... I should be	Погоди... Мне нужно
+bringing Ms. Ivory all	принести госпоже Айвори все
+of the soap ingredients.	ингредиенты для мыла.
+What were they again...?	Какие же они были...?
+I better get those...	Лучше достану их...
+someone named Saraman	кого-то по имени Сараман,
+to get the soap ingredients...	чтобы достать ингредиенты для мыла...
+I'd better use the soap to	Лучше использую мыло, чтобы
+make a key mold that I can	сделать слепок ключа и
+bring over to Mr. Lockenlock.	отнести господину Локенлоку.
+so that he can make a key	чтобы он сделал ключ
+I'll see you later~	До встречи~
+^333333*Sob*^000000...	^333333*Всхлип*^000000...
+you really want to free	правда хочешь освободить
+Curdie from her shackles.^000000	Керди из кандалов.^000000
+Go to the market and	Иди на рынок и
+find a lady selling organic	найди даму, которая продаёт органическое
+need that exact type of soap:	нужно именно такое мыло:
+nothing else will do.	другое не подойдёт.
+Chamelpu Soap?	Мыло Chamelpu?
+What is th--	Что это за--
+No time to explain.	Нет времени объяснять.
+You'd better hurry and	Лучше поторопись и
+find her before she closes	найди её, пока она не закрыла
+shop for the day. The shop	магазин на сегодня. Хозяйка
+owner's a beauty, so it'll	магазина — красавица, так что
+be tough for you to miss her.	её трудно не заметить.
+^3355FFIt's a drunkard...	^3355FFЭто пьяница...
+All I need is ^4D4DFF1 Steel^000000.	Мне нужен только ^4D4DFF1 Steel^000000.
+It won't take me more	Сделать ключ займёт
+than five minutes to make	не больше пяти минут,
+the key, so I can get it done	так что я сделаю его,
+as soon as you can bring	как только ты принесёшь
+me the Steel. I'll be waiting.	мне Steel. Буду ждать.
+Here. Take it.	Вот. Бери.
+Take the master key.	Бери мастер-ключ.
+Bring it to Thor Volcano	Неси его к вулкану Thor
+and rescue that poor kid.	и спаси того бедного ребёнка.
+We could get in a lot of	За это нам может
+trouble for doing this, but...	здорово влететь, но...
+Hurry up and go!	Поторопись и иди!
+Make sure that you	Обязательно верни
+bring that child back	того ребёнка целым
+safe to her family!	его семье!
+Hey, that kid you saved...	Эй, тот ребёнок, которого ты спас...
+Curdie. She's safely back	Керди. Она уже в безопасности
+in town. I feel so responsible	в городе. Я чувствую себя таким виноватым
+about what happened. I mean,	из-за того, что случилось. То есть
+she was locked up in shackles	она была закована в кандалы,
+that I designed for the army.	которые я сконструировал для армии.
+Anyway, I'm packing my	Как бы то ни было, я собираю
+things. I'm thinking of	вещи. Думаю
+leaving this town for good.	покинуть этот город навсегда.
+The army's rotten to the core	Армия прогнила насквозь,
+for doing something like this.	если делает такое.
+You're a real good person,	Ты правда хороший человек,
+and I'm glad I got to know	и я рад, что познакомился
+you. I don't know if we'll	с тобой. Не знаю, встретимся ли мы
+ever meet again, but it's	ещё когда-нибудь, но
+good that there are people	хорошо, что есть такие люди,
+like you in this world.	как ты, в этом мире.
+Alright, first I want	Ладно, сначала я хочу,
+you to bring me the basic	чтобы ты принёс мне базовые
+stuff. Bring these items	вещи. Принеси эти предметы
+in the exact amounts I ask	точно в том количестве, которое я
+for, alright? Ratios are pretty	прошу, ладно? Пропорции очень
+important in making soap.	важны для мыла.
+Then we can move	Потом можно будет перейти
+on to the hard part.	к сложной части.
+[Beautiful Lady]	[Красивая дама]
+something? I'm still	что-то? Я ещё
+setting up shop now	открываю магазин,
+so I'm not really ready	так что ещё не готова
+to sell anything yet.	ничего продавать.
+Silk Sand Camel Soap.	Мыло из верблюда Шёлкового песка.
+[Saraman]	[Сараман]
+Zzzzz...	Хррр...
+Well, we can't forcefeed	Что ж, насильно мы её
+her, but we can get her to	не накормим, но можем заставить
+munch a bit on some appetite	немного пожевать стимулятор
+stimulant. I usually use that	аппетита. Я обычно даю его,
+if she's sick, but if you say	когда она болеет, но если ты говоришь,
+that this is an emergency...	что это чрезвычайная ситуация...
+Alright, I guess we	Ладно, наверное, мы
+can try it. But I want you	можем попробовать. Но я хочу,
+to bring me the ingredients.	чтобы ты принёс мне ингредиенты.
+Get me... Let's see now...	Принеси мне... Так, посмотрим...
+Once she nibbles this	Как только она погрызёт этот
+appetite stimulant, she'll	стимулятор аппетита, она
+eat her feed like crazy.	будет есть корм как бешеная.
+Then the dung will flow	А тогда помёт потечёт,
+like a faucet. Come on,	как из крана. Ну же,
+why don't you give it a try?	попробуй?
+Oh, right. You should	А, точно. Ты должен
+be able to get 5 lumps	получить 5 комочков
+of camel dung with those	верблюжьего помёта с этими
+ingredients. That's a good	ингредиентами. Это как раз
+amount to collect since that's	столько, сколько нужно, потому что именно
+what Ms. Ivory usually orders.	столько обычно заказывает госпожа Айвори.
+^3355FFThe camel sniffed the	^3355FFВерблюд обнюхал
+appetite stimulant, but	стимулятор аппетита, но
+brusquely turned its	резко отвернул
+*Chew Chew*	*Жуёт Жуёт*
+*Neigh Neigh*~	*Иго-го*~
+My name is Toby.	Меня зовут Тоби.
+I was born and raised here,	Я здесь родился и вырос,
+and no one knows more about	и никто не знает этого города
+this town than me. Feel free	лучше меня. Спрашивай,
+to ask if you need to find	если нужно найти
+your way around here.	дорогу.
+After all these years...	После стольких лет...
+I'm finally useful to someone!	Я наконец кому-то полезен!
+...Ha...?	...Ха...?
+^3355FFFind Mr. Lockenlock	^3355FFНайди господина Локенлока
+in the market street, and	на рыночной улице и
+bring him a Yellow Potion.^000000	принеси ему Yellow Potion.^000000
+Of course! I should	Конечно! Мне следует
+^3355FFYou find a giant	^3355FFТы видишь огромную
+vase full of beautiful	вазу, полную красивых
+flowers that look freshly	цветов, будто только что
+picked from a garden.^000000	сорванных в саду.^000000
+^3355FFThis house looks like	^3355FFПохоже, этот дом
+it's been abandoned for	давно заброшен:
+a while: the floor is thickly	пол покрыт толстым слоем
+covered with dust and many	пыли и множеством
+pieces of discarded paper.^000000	выброшенных бумажек.^000000
+[Drunken Lady]	[Пьяная дама]
+^3355FFThere's so much junk	^3355FFЗдесь столько хлама
+crammed in here!^000000	напихано!^000000
+I've taken enough	Я сделал достаточно
+measurements. I should	измерений. Пора
+submit this report to the	сдать отчёт в
+geological camp now~	геологический лагерь~
+I'm a research student working	Я студент-исследователь, работающий
+under Director Gio for the	под руководством директора Джо в
+Institute. Would you please	Институте. Не поставите ли
+stamp this temperature	печать на этом отчёте
+report for me?	о температуре?
+So, are we in any	Так нам что-то
+danger? Does it look	угрожает? Похоже ли
