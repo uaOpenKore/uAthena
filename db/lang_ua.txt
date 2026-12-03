@@ -101157,3 +101157,303 @@ If they were not filed properly, the request of looking for a paper will be incl
 He is very kind even though he doesn't look like it. Master used it to give something to adventurers for their devotion.	Він дуже добрий, хоч на вигляд і не скажеш. Майстер використовував це, щоб щось дарувати шукачам пригод за їхню відданість.
 Give the story about adventure or trophy by using 1,10,20 and 30 cards.	Розкажи історію про пригоду чи трофей, використавши 1, 10, 20 і 30 карток.
 It will be agood experience if you listen to the story of adventurer. There are so much adventure that we heard from a master.	Буде корисним досвідом вислухати історію шукача пригод. Ми чули від майстра стільки пригод.
+If you are matured enough not to need a request Make sure that you are not allowed to use a pass.	Якщо ти вже досить досвідчений, щоб не потребувати замовлень, — знай, що пропуском тобі користуватися не можна.
+How do you want to use this pass?	Як хочеш використати цей пропуск?
+Exchange for prizes	Обміняти на призи
+Listen to a story and get EXP	Послухати історію й отримати досвід
+You can pick a trophy in this bag. Please do not be disappointed even if you picked up something you do not want. How many do you want to exchange?	Можеш витягти трофей із цієї торби. Будь ласка, не засмучуйся, навіть якщо витягнеш не те, що хотів. Скільки хочеш обміняти?
+Exchange kindness ^FF00001^000000 pass	Обміняти ^FF00001^000000 пропуск доброти
+Exchange kindness ^FF000010^000000 pass	Обміняти ^FF000010^000000 пропусків доброти
+Please give me a pass and put your hand in a bag to pick.	Будь ласка, дай мені пропуск і засунь руку в торбу, щоб витягти.
+^FF0000Kindness pass^000000 is insufficient.	^FF0000Пропусків доброти^000000 не вистачає.
+browsing	переглядаю
+Make good use of it.	Використай із користю.
+Ok, I've got a story for you in exchange for the kindness pass.	Гаразд, у мене є для тебе історія в обмін на пропуск доброти.
+Give ^FF000010^000000 kindness pass	Дати ^FF000010^000000 пропусків доброти
+Give ^FF000020^000000 kindness pass	Дати ^FF000020^000000 пропусків доброти
+Give ^FF000030^000000 kindness pass	Дати ^FF000030^000000 пропусків доброти
+Have you seen the sunken ship near Alberta?	Ти бачив затонулий корабель біля Alberta?
+Master Rohter and I traveled deep into the ship and battled a monster known as ^FF0000Drake^000000. That day I was determined that I would be the best adventurer.	Ми з майстром Rohter пробралися глибоко в корабель і билися з монстром на ім'я ^FF0000Drake^000000. Того дня я вирішив, що стану найкращим шукачем пригод.
+One time, master and I went to the cave west of Comodo and when we saw the Medusa monster...	Якось ми з майстром пішли в печеру на захід від Comodo, і коли побачили монстра Medusa...
+Oh boy the look on his face was priceless!	Ох, вираз його обличчя був безцінний!
+I once got lost in a maze north of Prontera. I thought I was going in circles forever until I finally made it out.	Якось я заблукав у лабіринті на північ від Prontera. Думав, що вічно ходитиму колами, доки нарешті не вибрався.
+Rumor has it that if you get lost in that maze you'll turn into one of the monsters there.	Ходять чутки, що якщо заблукати в тому лабіринті, перетворишся на одного з тамтешніх монстрів.
+Once I found a secret route to get to Jawaii... It's only for couples but some of us know how to get there still.	Якось я знайшов таємний шлях до Jawaii... Він лише для пар, але дехто з нас досі знає, як туди потрапити.
+Kind of useless to be there without a partner but oh well.	Без пари там, щоправда, робити нічого, ну та гаразд.
+So one time, master was part of a guild called wing something... Chicken wing...?	Якось майстер був у гільдії з назвою якесь там крило... Куряче крильце...?
+It was a fun guild because no one took things seriously but master got tired of their laziness so he left.	Це була весела гільдія, бо ніхто нічого не сприймав серйозно, але майстра втомили їхні лінощі, і він пішов.
+Have you been up to ^FF0000endless tower^000000? Master and I went there but only got to the 20th floor because his knee gave out while climbing...	Ти бував на ^FF0000Endless Tower^000000? Ми з майстром ходили туди, але дісталися лише 20-го поверху, бо в нього відмовило коліно під час підйому...
+^FF0000Endless tower^000000 is somewhere in the sea. You have to find a guy named Jansor or Jans-something in Alberta and he'll sail you there.	^FF0000Endless Tower^000000 десь у морі. Треба знайти в Alberta хлопця на ім'я Jansor чи Jans-якось-там, і він тебе туди відвезе.
+Master's guild was dismissed at the Ash Vacuum because their guild master went missing after a battle with some Cornus monsters.	Гільдію майстра розпустили в Ash Vacuum, бо їхній майстер гільдії зник після бою з якимись монстрами Cornus.
+Ever since then he started being mean to weaker adventurers...	Відтоді він став злим до слабших шукачів пригод...
+I don't think he ever saw that guild master again after that day.	Здається, того майстра гільдії він після того дня більше не бачив.
+Master started out as a popular support Monk at the Prontera monastery.	Майстер починав як популярний Monk підтримки в монастирі Prontera.
+But he was also regarded as a troublemaker because of his competitive nature so he left.	Але його вважали ще й баламутом через його змагальний характер, тож він пішов.
+Please come back to me if you are received more kindness passes!	Повертайся до мене, коли отримаєш більше пропусків доброти!
+I do not think you are suitable to the request I can give. Please find other adventures.	Не думаю, що тобі підходять замовлення, які я можу дати. Пошукай інших пригод.
+Accept the request.	Прийняти замовлення.
+Please inform me when you've cleared the request.	Будь ласка, повідом мене, коли виконаєш замовлення.
+The journey to the lowest floor of Glastheim is a long trip but it can be fun if you go with a party.	Шлях до найнижчого поверху Glastheim довгий, але з групою може бути весело.
+You completed the request	Ти виконав замовлення
+I will mark you down as having completed this request.	Я відзначу, що ти виконав це замовлення.
+You are not even a member of Eden Group. What are you doing here?	Ти навіть не член Eden Group. Що ти тут робиш?
+I'm only dealing with base level ^FF0000100 - 110^000000 adventurers.	Я маю справу лише з шукачами пригод базового рівня ^FF0000100 - 110^000000.
+Such a novice... go and train yourself more. What? Don't like the way I talk? Then get stronger.	Такий новачок... іди ще потренуйся. Що? Не подобається, як я говорю? Тоді стань сильнішим.
+You are a little bit too mature of an adventurer. You have no business with me. Just leave. My business is with new third class adventurers up to level 99 (job 70).	Ти трохи задосвідчений шукач пригод. Тобі до мене справ немає. Просто йди. Я маю справу з новими шукачами пригод третьої професії до рівня 99 (професія 70).
+Yeah waddya want from me kid? You think I'm just gonna say ok I'll be your master and teach you everything I know?	Ну, чого тобі від мене треба, малий? Думаєш, я просто скажу «гаразд, буду твоїм майстром і навчу всього, що знаю»?
+I'm not a charity so get lost.	Я не благодійність, тож забирайся.
+You a new adventurer?	Ти новий шукач пригод?
+There are so much things to do and you're wasting your time with me. Talk to Gelkah she's more chatty than I'll ever be to you.	Стільки всього треба зробити, а ти марнуєш час на мене. Поговори з Gelkah, вона балакучіша, ніж я коли-небудь буду з тобою.
+You seem brave enough to be a good adventurer but you're nothing but a Novice in my eyes.	Ти, схоже, досить сміливий, щоб стати добрим шукачем пригод, але в моїх очах ти лише Novice.
+I used to an adventurer for the Eden Group just like you but of course I was the best.	Колись я був шукачем пригод Eden Group, як ти, але, звісно, найкращим.
+I guess I'm retired now because my adventuring skills are just too good to compete with all you kids.	Мабуть, тепер я на пенсії, бо мої навички надто добрі, щоб змагатися з усіма вами, дітлахами.
+Anyway, I'm doing this a favor to the Eden Group.	Хай там як, я роблю Eden Group послугу.
+I am looking for someone who regards friendship or loyalty like a Spoon Stub.	Я шукаю когось, хто цінує дружбу чи вірність, як Spoon Stub.
+A Spoon what?	Spoon що?
+You're a bad person.	Ти погана людина.
+You know? A Spoon Stub. Zombie Prisoners drop them and they seem like they're usefull but really they're kinda worthless.	Знаєш? Spoon Stub. Їх кидають Zombie Prisoner, і вони здаються корисними, але насправді нічого не варті.
+Anyway, I guess you seem like the loyal type... sort of...	Хай там як, ти, схоже, з вірних... ніби...
+That makes me feel weird. That is not bad but I guess I'm bad and I don't care.	Мені від цього якось дивно. Це не погано, але, мабуть, я поганий, і мені байдуже.
+Remember to stay brave you silly adventurer.	Пам'ятай: залишайся сміливим, дурненький шукачу пригод.
+Okay ! You are doing the best that you can do.	Гаразд! Ти робиш усе, що можеш.
+I am afraid if you are becoming like Gelkah. She's like a lost puppy. Don't be like her. Okay?	Боюся, щоб ти не став як Gelkah. Вона як загублене цуценя. Не будь як вона. Гаразд?
+You busy looking all around.	Ти зайнятий тим, що роззираєшся.
+I am done with my business.	Я закінчив свої справи.
+I am responsible for clearing documents. I hate doing this stuff.	Я відповідаю за оформлення документів. Ненавиджу цим займатися.
+I guess I should talk to him one more time... Come back tomorrow!	Мабуть, треба поговорити з ним ще раз... Приходь завтра!
+Oh, how long has it been?	О, скільки ж часу минуло?
+White is a paper and black is a letters. I hate public documents. But, I have to do this so I am busy for a while.	Білий — папір, чорне — літери. Ненавиджу офіційні документи. Але мушу цим займатися, тож якийсь час буду зайнятий.
+I know that hunting the Tens Drillion can't be too difficult for you.	Я знаю, що полювання на Tens Drillion не може бути для тебе надто складним.
+Good ! You are becoming a good adventurer! Do your best!	Добре! Ти стаєш добрим шукачем пригод! Старайся!
+Tens Drillion I think we should teach it more lessons to show it who's boss!	Tens Drillion — гадаю, треба провчити його ще, щоб показати, хто тут головний!
+Lets give a good lesson for sure.	Обов'язково дамо йому добрий урок.
+I think once is enough.	Гадаю, одного разу досить.
+It is fine there are still many adventurers that can do this.	Нічого, є ще багато шукачів пригод, які можуть це зробити.
+It is not because I am coward.	Це не тому, що я боягуз.
+Good luck. Make sure you finish it off this time. Hah hah!	Удачі. Цього разу добий його. Ха-ха!
+You still there novice? If you can't handle this by yourself then ask your friends because this is not the easiest thing to do.	Ти ще тут, новачку? Якщо не впораєшся сам, попроси друзів, бо це не найпростіша справа.
+Oh you're back safely!	О, ти повернувся живим-здоровим!
+I guess you're not a scrub like I thought you were.	Схоже, ти не такий слабак, як я думав.
+Do you mind doing a simple errand?	Не заперечуєш, якщо дам просте доручення?
+No I don't mind!	Ні, не заперечую!
+Simple errands are for simpletons.	Прості доручення — для простаків.
+You are a strange adventurer...	Ти дивний шукач пригод...
+One fine windy day, I was collecting flowers in west south of the Midgard Allied Forces Post to fulfill an Eden Group request.	Якось у погожий вітряний день я збирав квіти на південному заході від Midgard Allied Forces Post, виконуючи замовлення Eden Group.
+Then that one suddenly showed up.	І тут раптом з'явився він.
+One what?	Хто?
+It was a ^FF0000Tens Drillion.^000000	Це був ^FF0000Tens Drillion.^000000
+Oops! Its actually ^FF0000Tendrilion^000000!! Master!	Ой! Насправді це ^FF0000Tendrilion^000000!! Майстре!
+Yeah yeah potato po-tah-toh!	Та-та, хоч горшком назви!
+We realized when we faced the eyes of the beast that it looked like a lion but it isn't any normal animal.	Зустрівшись поглядом зі звіром, ми зрозуміли: він схожий на лева, але це не звичайна тварина.
+^8008F8I knew that it was kill or be killed.^000000	^8008F8Я знав: або я його, або він мене.^000000
+Of course I beat that beast easily! It was easier than taking candy from a Poring.	Звісно, я легко здолав цього звіра! Це було легше, ніж відібрати цукерку в Poring.
+But to my surprise, the beast got back up. I was forced to beat it down 12 more times before it stayed down. This was not a normal Tens Drillion.	Але, на мій подив, звір знову підвівся. Довелося повалити його ще 12 разів, доки він не залишився лежати. Це був незвичайний Tens Drillion.
+I heard it is still wandering place to palce but I am kind of busy now.	Я чув, він досі блукає з місця на місце, але я зараз трохи зайнятий.
+I want you to take care of it. For me it was fine to be there alone. But for you.. I recommend you to bring more adventurers.	Хочу, щоб ти з ним розібрався. Мені й самому там було нормально. Але тобі... раджу взяти більше шукачів пригод.
+You sure you did this yourself?	Ти певен, що зробив це сам?
+The fact that I am strong is more important than the number. Just go there and take the beast out.	Важливіше те, що я сильний, а не кількість. Просто йди туди й прибери звіра.
+You'll find it west of the Midgard Allied Forces Post at the Ash Vacuum.	Знайдеш його на захід від Midgard Allied Forces Post в Ash Vacuum.
+You still there novice? If you can not handle by yourself then ask to your friends because it is not easy one.	Ти ще тут, новачку? Якщо не впораєшся сам, попроси друзів, бо це нелегка справа.
+If you find it don't be scared. Master did not have to fight the Tendrilion 12 times.	Якщо знайдеш його, не бійся. Майстрові не довелося битися з Tendrilion 12 разів.
+In fact, master was so drunk he barely remembers the thing.	Насправді майстер був такий п'яний, що ледве пам'ятає цю тварюку.
+I just left it alone because it was a little bit cute that a master was fighting with one Tendrilion. Now its becoming a problem.	Я не втручалася, бо було трохи мило, як майстер б'ється з одним Tendrilion. А тепер це стає проблемою.
+Please come back after clearing one Tendrilion. Oh and please keep this a secret from master.	Будь ласка, повертайся, коли здолаєш одного Tendrilion. Ой, і, будь ласка, тримай це в таємниці від майстра.
+A stranger. This place is supposed to be for Eden Group Members only.	Чужинець. Це місце лише для членів Eden Group.
+I'm in need base level ^FF0000111 - 120^000000 adventurers to help my research.	Мені потрібні шукачі пригод базового рівня ^FF0000111 - 120^000000 для моїх досліджень.
+(Wow...)	(Ого...)
+The Geneticist is muttering to herself.	Geneticist щось бурмоче сама до себе.
+^0000ffA question: Art thou my servant?^000000	^0000ffЗапитання: чи ти мій слуга?^000000
+(What's this lady talking about?)	(Про що ця пані говорить?)
+Answer me!	Відповідай мені!
+Art thou my servant?	Чи ти мій слуга?
+I am not.	Ні.
+You be trippin'?	Ти що, з глузду з'їхала?
+Thou art not? Splendid...because I deigned that any servant of mine would have more dignity.	Не слуга? Чудово... бо я вважала, що будь-який мій слуга мав би більше гідності.
+Well, non-servant...What are you looking for here?	Що ж, не-слуго... Що ти тут шукаєш?
+Quests! Who are you?	Завдання! А ти хто?
+That is acceptable, I hope ye find what ye seek.	Це прийнятно, сподіваюся, ти знайдеш, що шукаєш.
+Oh me? I am ^E51BD8Busaner Mingmin^000000 and I'm researching monsters by request of the Eden Group.	О, я? Я ^E51BD8Busaner Mingmin^000000, досліджую монстрів на замовлення Eden Group.
+I used to collect fungus and mold alone at my mountain lab. Since then, I joined a group looking for new monsters...	Колись я сама збирала грибки й цвіль у своїй гірській лабораторії. Відтоді я приєдналася до групи, що шукає нових монстрів...
+With all my experience, they actually made me a professor here at the Eden Group.	З усім моїм досвідом мене навіть зробили тут професоркою в Eden Group.
+Anyways, there is a pressing task I must complete, please excuse me for a moment.	Хай там як, мені треба завершити нагальну справу, вибач мені на хвилинку.
+^0C0CF2Pop quiz hot shot: Art thou my servant?^000000	^0C0CF2Раптова перевірка, хвальку: чи ти мій слуга?^000000
+Oh I have met you before, living in a house full of fungus seems to cause memory loss.	О, ми вже зустрічалися, життя в домі, повному грибків, схоже, спричиняє втрату пам'яті.
+Who were you again?	Хто ти, ще раз?
+Eden Group requests and research	Замовлення й дослідження Eden Group
+Ah, that I do remember.	А, це я пам'ятаю.
+I am collecting information on the flora and fauna of Midgard for the Eden Group.	Я збираю для Eden Group відомості про флору й фауну Midgard.
+The intention is to scientifically catalog and itemize the dangers of the world. I do not like this idea personally.	Мета — науково каталогізувати й описати небезпеки світу. Особисто мені ця ідея не до вподоби.
+Theory will only take you so far in this world.	Теорія в цьому світі заведе тебе лише до певної межі.
+Morever, an adventurer who travelled outside of Rune-Midgarts should be experienced enough to know themselves.	До того ж шукач пригод, що мандрував за межами Rune-Midgarts, мав би бути досить досвідченим, щоб знати себе.
+This is ^ff0000my opinion^000000 only so do not concern thyself.	Це лише ^ff0000моя думка^000000, тож не переймайся.
+Well, after all this talking I need to take a rest. My feet are rather tired.	Що ж, після всіх цих балачок мені треба відпочити. Ноги геть утомилися.
+Where was I? I just finished talking about the Eden Group's duty to protect others from danger.	На чому я зупинилася? Я якраз договорила про обов'язок Eden Group захищати інших від небезпеки.
+To protect more people, I think they need adventurers who have experienced things first-hand.	Щоб захистити більше людей, гадаю, їм потрібні шукачі пригод, які пережили все на власному досвіді.
+So we need those brave or foolhardy enough to venture out to gather info in the field.	Тож нам потрібні ті, хто досить сміливий чи безрозсудний, щоб вирушити збирати відомості в полі.
+Sounds dangerous... when can I start?	Звучить небезпечно... коли починаємо?
+Talk to me in a second and we'll get going.	Заговори зі мною за секунду, і ми почнемо.
+Waddya mean new servant?	Що значить новий слуга?
+Oh...sorry, I meant squire...	О... вибач, я мала на увазі зброєносця...
+I mean adventurer...	Тобто шукача пригод...
+Sorry, the fungus in my home has been getting quite rampant.	Вибач, грибок у моєму домі геть розбуявся.
+I found Rohtert is working here when I arrived with a request from Eden Group.	Коли я прибула із замовленням від Eden Group, виявилося, що тут працює Rohtert.
+Thou has met him prior to now? I do have a history with him.	Ти вже зустрічав його? У мене з ним дещо було.
+The guy with white hair by the entrance. You should drop by if you are interested, he is managing level 100-110 adventurers.	Хлопець із білим волоссям біля входу. Зазирни до нього, якщо цікаво, він займається шукачами пригод рівня 100-110.
+Anyways, he had been working here so he knows better than me. I just came by to get advice.	Хай там як, він тут працює, тож знає краще за мене. Я лише зайшла по пораду.
+That was not that difficult so..	Це було не так уже й складно, тож..
+Silly adventurers are going to come and ask me, ^ff0000'My queen, treat me like a naughty servant!'^000000	Дурні шукачі пригод прийдуть і проситимуть мене: ^ff0000'Моя королево, поводьтеся зі мною як із неслухняним слугою!'^000000
+......Uh......	......Е-е......
+ For some reason there aren't many people lining up to assist me yet.	 Чомусь до мене поки не вишикувалося багато охочих допомогти.
+I think it requires ^ff0000bravery^000000 to take a new request.	Гадаю, щоб узяти нове замовлення, потрібна ^ff0000відвага^000000.
+Enough dilly-dallying, I want to make a contract with someone who really craves adventure.	Досить тягнути, я хочу укласти угоду з кимось, хто справді жадає пригод.
+Request to research monsters	Замовлення на дослідження монстрів
+Make small-talk	Побалакати
+I think I already told you that I am looking for an adventurer with more experience for my monster research. 	Здається, я вже казала, що шукаю досвідченішого шукача пригод для дослідження монстрів. 
+It is because this mission has very dangerous requests.	Бо в цій місії дуже небезпечні замовлення.
+Lets see. If you can handle all requests from rohtert standing there, then I will reconsider.	Подивімося. Якщо впораєшся з усіма замовленнями он того Rohtert, тоді я передумаю.
+I will reconsider if you turn to base level 111.	Я передумаю, коли досягнеш базового рівня 111.
+Oh, you want to help me with my research?	О, ти хочеш допомогти мені з дослідженнями?
+She seems to be waiting for a ^FF0000special signal.^000000 What do you want to do?	Схоже, вона чекає на ^FF0000особливий сигнал.^000000 Що зробиш?
+Make a heart with two hands.	Скласти серце двома руками.
+Dance around like a crazy person	Затанцювати як божевільний
+Wink at her	Підморгнути їй
+Whistle at her.	Свиснути їй.
+What's that for?	Це навіщо?
+Hmm, she didn't go for that.	Хм, на неї це не подіяло.
+This signal!?	Цей сигнал!?
+^FF0000..................now?^000000	^FF0000..................тепер?^000000
+Say nothing and nod...	Мовчки кивнути...
+Question...! Art thou my servant?	Запитання...! Чи ти мій слуга?
+Yes, my leige...	Так, моя володарко...
+Well, that's all settled then! Thou shalt signeth this form.	Ну от і домовилися! Підпиши цю форму.
+A - adventurer shall not talk back to Busaner Mingmin and will not complain under any circumstance.	A - шукач пригод не перечитиме Busaner Mingmin і не скаржитиметься за жодних обставин.
+B - adventurer shall proceed to complete the request for Busaner Mingmin as quick as humanly possible.	B - шукач пригод виконуватиме замовлення для Busaner Mingmin так швидко, як тільки можливо.
+C -This contract is terminated on the day that a request of the adventurer is completed.	C - Ця угода припиняє дію в день, коли замовлення шукача пригод виконано.
+D - this contract shall be confidential except between the adventurer and Mingmin under ^FF0000penalty of death.^000000	D - ця угода конфіденційна між шукачем пригод і Mingmin під ^FF0000страхом смерті.^000000
+Don't worry too much. The Unions require it you know. Just sign on the line that is dotted.	Не переймайся. Цього вимагають Спілки, знаєш. Просто підпишися на пунктирній лінії.
+Sign the contract.	Підписати угоду.
+Take time to think.	Подумати.
+You can take your time....	Можеш не поспішати....
+Did you sign it?	Ти підписав?
+Haha! I feel much better now.	Ха-ха! Мені значно полегшало.
+Thank you for accepting the strange contract. Looking forward to working with thee.	Дякую, що прийняв дивну угоду. Чекаю на співпрацю з тобою.
+I was careful for public requests because I have to be polite to adventurers.	Із загальними замовленнями я була обережна, бо мушу бути ввічливою з шукачами пригод.
+I tried to be poilte . But it just doesn't suit my personality.	Я намагалася бути ввічливою. Але це просто не пасує до мого характеру.
+Thou shouldst be more careful...Did you notice something about the pen you signed with? There were ^FF0000orange shiitake mushroom spores^000000 on it.	Тобі варто бути обережнішим... Ти помітив щось на ручці, якою підписувався? На ній були ^FF0000спори помаранчевого гриба шиітаке^000000.
+If the spores get in your bloodstream, you might grow mushrooms inside of your own body.	Якщо спори потраплять у кров, у твоєму тілі можуть вирости гриби.
+It takes quite a long time so do thine best. I might give you the antidote if you do well.	Це займає досить багато часу, тож старайся. Якщо добре впораєшся, можу дати протиотруту.
+All right we became quite familiar now. So. Shall we get start to work?	Гаразд, ми вже добре познайомилися. То що, візьмемося до роботи?
+We need some more information on the following monsters. Choose.	Нам потрібно більше відомостей про таких монстрів. Вибирай.
+Glastheim related requests	Замовлення щодо Glastheim
+Thanatos tower related requests	Замовлення щодо Thanatos tower
+Ash Vacuum related requests	Замовлення щодо Ash Vacuum
+Mingmin's personal request	Особисте замовлення Mingmin
+I heard something is going on in Glastheim. Monsters are afoot.	Я чула, що в Glastheim щось діється. Монстри неспокійні.
+Raydric Research	Дослідження Raydric
+Khalitzberg Research	Дослідження Khalitzberg
+Wanderer Research	Дослідження Wanderer
+Raydric's research is going well. It is better off having more samples to research.!	Дослідження Raydric іде добре. Що більше зразків, то краще для дослідження!
+You can find Raydric in the west entrance or on the 2nd floor of Glastheim.	Raydric можна знайти біля західного входу або на 2-му поверсі Glastheim.
+How do you feel dealing with tough monsters? Good documents and good experience to you as well.	Як тобі мати справу з сильними монстрами? Гарних документів і гарного досвіду й тобі.
+Something is happening in Glastheim. And that clue is in Raydrics that is information I have.	У Glastheim щось відбувається. І ключ — у Raydric, ось які в мене відомості.
+Please come back to me after dealing with the monsters. I need all your stories for documentation.	Будь ласка, повертайся до мене, коли розберешся з монстрами. Мені потрібні всі твої історії для документації.
+Khalitzburg's research is going well. It is better off having more samples to research!	Дослідження Khalitzburg іде добре. Що більше зразків, то краще для дослідження!
+Khalitzburg will be found in west entrance of Glastheim.	Khalitzburg можна знайти біля західного входу в Glastheim.
+Maybe Khalitzburg is linked to what is happening in glastheim so lets research it.	Може, Khalitzburg пов'язаний із тим, що відбувається в Glastheim, тож дослідімо його.
+Wanderer's research is going well. It is better off having more samples to research!	Дослідження Wanderer іде добре. Що більше зразків, то краще для дослідження!
+Wanderer will be found if you enter from the north entrance and go to big entrance in the middle of the road in Glastheim.	Wanderer знайдеш, якщо зайдеш через північний вхід і підеш до великого входу посеред дороги в Glastheim.
+I need information and documents no matter what happens. How about dealing with ^FF000030 Wanderers^000000.	Мені потрібні відомості й документи за будь-яку ціну. Як щодо того, щоб розібратися з ^FF000030 Wanderer^000000?
+Wanderer is the representative of Glastheim. It is dangerous but cool!	Wanderer — символ Glastheim. Небезпечний, але класний!
+It will be a good research. Come back after dealing with ^FF000030 Wanderers^000000.	Це буде гарне дослідження. Повертайся, коли розберешся з ^FF000030 Wanderer^000000.
+We need to research monsters in Thanatos tower.	Нам треба дослідити монстрів у Thanatos tower.
+Ancient Mimic research	Дослідження Ancient Mimic
+Deathword research	Дослідження Deathword
+Owl Baron research	Дослідження Owl Baron
+Bloody Page research	Дослідження Bloody Page
+Ancient mimic research is going well. It is better off having more samples for the research!	Дослідження Ancient Mimic іде добре. Що більше зразків, то краще для дослідження!
+It is not far if you move from Juno or Hugel to Thanatos or Abyss lake.	Від Juno чи Hugel до Thanatos чи Abyss lake недалеко.
+Do not complain! It will be a good experience for you!	Не скаржся! Це буде тобі корисним досвідом!
+The experience you learn by fighting with monsters will be a good record to research!	Досвід, набутий у боях із монстрами, стане гарним матеріалом для дослідження!
+You did good work today!	Сьогодні ти добре попрацював!
+You will see them often at thanatos tower or abyss lake. They are not generous with their drops but that is not important to finishing this request.	Ти часто бачитимеш їх у Thanatos tower чи Abyss lake. Здобиччю вони не щедрі, але для виконання цього замовлення це неважливо.
+I can not find any connection in two areas but they keep coming up so it is worth researching. Come back after taking care of ^FF000030 ancient mimic^000000.	Я не бачу зв'язку між двома місцевостями, але вони там постійно трапляються, тож варто дослідити. Повертайся, коли розберешся з ^FF000030 Ancient Mimic^000000.
+If you possibly get a good drop from them, you know right? Do not forget about me!	Якщо раптом отримаєш із них гарну здобич, ти ж знаєш, правда? Не забудь про мене!
+Deathword's research is going well. It is better off having more samples for the research!	Дослідження Deathword іде добре. Що більше зразків, то краще для дослідження!
+Thanatos tower will be more dangerous than you thought. You might want to organize a party before going there.	Thanatos tower буде небезпечнішою, ніж ти думаєш. Можливо, варто зібрати групу, перш ніж іти туди.
+I want to research this so take this request please!	Я хочу це дослідити, тож, будь ласка, візьми це замовлення!
+I will give you a reward...	Я дам тобі нагороду...
+Thank you so much. This will be great research.	Щиро дякую. Це буде чудове дослідження.
+That is the reason why I chose Thanatos tower to research. Do not be surprised. This one is an old book that became a monster!	Ось чому я обрала для дослідження Thanatos tower. Не дивуйся. Це стара книга, що стала монстром!
+I want to research the background of those creatures. Please check ^FF000030 Deathwords^000000.	Я хочу дослідити походження цих створінь. Будь ласка, перевір ^FF000030 Deathword^000000.
+Please take care of them one by one. Those books contain precious history of Midgard so I want to research them.	Будь ласка, розбирайся з ними по одному. Ці книги містять цінну історію Midgard, тож я хочу їх дослідити.
+Owl Baron's research is going well. It is better off having more samples for the research!	Дослідження Owl Baron іде добре. Що більше зразків, то краще для дослідження!
+You can meet it if you climb the tower according to the rumors. For me, well I've never been up there.	Якщо вірити чуткам, його можна зустріти, піднявшись на вежу. Що ж до мене, я там ніколи не бувала.
+The guy with blue hat went to the top but I didn't bother to follow.	Хлопець у синьому капелюсі піднімався на вершину, але я не стала йти за ним.
+Anyways, There will be enough reward for sure.	Хай там як, нагорода точно буде достатня.
+Safely back!? Eden Group will be happy.	Повернувся неушкодженим!? Eden Group буде задоволена.
+Personally I have no interest in this monster but it was requested from the Eden Group.	Особисто мене цей монстр не цікавить, але це замовлення від Eden Group.
+Please take care of ^FF000020 Owl Barons^000000. It will help other adventurers to explore Thanatos tower.	Будь ласка, розберися з ^FF000020 Owl Baron^000000. Це допоможе іншим шукачам пригод досліджувати Thanatos tower.
+It does not mean I am not going to research them. The more documents the better research.	Це не означає, що я не досліджуватиму їх. Що більше документів, то краще дослідження.
+I like old books! Okay I need to analyze this. Bloody Pages! Please bring more tomorrow or the day after tomorrow. Anytime!	Я люблю старі книги! Гаразд, мені треба це проаналізувати. Bloody Page! Будь ласка, принось ще завтра чи післязавтра. Будь-коли!
+Wow. It is so curious. It is exciting!	Ого. Як цікаво. Як захопливо!
+3rd floor of thanatos has Deathword monsers that drop these bloody pages.	На 3-му поверсі Thanatos є монстри Deathword, з яких падають ці Bloody Page.
+I think if thou shalt collect 20 of these it should be enough for my research. It's barbaric, but it is a job!	Гадаю, якщо збереш 20 таких, для мого дослідження вистачить. Це варварство, але це робота!
+There will be enough reward for sure.	Нагорода точно буде достатня.
+The fact that I decided to travel to Thanatos has the reason. Haha, I heard that I can get Bloody Pages from Deathword monsters.	Що я вирішила поїхати в Thanatos — недарма. Ха-ха, я чула, що з монстрів Deathword можна дістати Bloody Page.
+I know they're gross and bloody but just imagine the centuries of stories preserved in those pages...	Знаю, вони гидкі й закривавлені, але уяви лишень століття історій, збережених на цих сторінках...
+Can you please get me 20 ^FF0000Bloody Pages^000000? I will be happy if there is one useful bookshelf we can use when you bring them back.	Можеш дістати мені 20 ^FF0000Bloody Page^000000? Буду рада, якщо, коли принесеш, у нас знайдеться хоч одна корисна книжкова полиця.
+Please, I really want to research this.	Будь ласка, я дуже хочу це дослідити.
+The research for Ash Vacuum is just beginning. So there are still many thing to study!	Дослідження Ash Vacuum лише починається. Тож вивчати ще багато чого!
+Dark Pinguicula research	Дослідження Dark Pinguicula
+Nepenthes research	Дослідження Nepenthes
+Naga research	Дослідження Naga
+Centipede Larva research	Дослідження Centipede Larva
+Cornus research	Дослідження Cornus
+We know the magic power of the horn we saw that day.	Ми знаємо магічну силу рогу, який бачили того дня.
+Pinguicula dark's research is ongoing. Please come back to me next time.!	Дослідження Dark Pinguicula триває. Будь ласка, приходь до мене наступного разу!
+I think this research is easy. They are not too dangerous from the initial reports I've received.	Гадаю, це дослідження легке. За першими звітами, вони не надто небезпечні.
+It is north west from the Allied Forces Camp. It is not that far so hurry up.	Це на північному заході від Allied Forces Camp. Недалеко, тож поспіши.
+Good job! keep helping my research. I still have so much to do.	Молодець! Допомагай і далі моїм дослідженням. Мені ще стільки треба зробити.
+It is the monster living northwest of the Allied Forces Camp. I am not interested in going myself but the request was already paid for and I may as well research them.	Це монстр, що живе на північному заході від Allied Forces Camp. Самій мені туди йти не цікаво, але за замовлення вже заплачено, тож можна й дослідити.
+Hunt ^FF000030 Dark Pinguicula^000000. Battling it will provide some good research materials.	Вполюй ^FF000030 Dark Pinguicula^000000. Бій із ним дасть гарний матеріал для дослідження.
+Be careful and safe.	Будь обережний і бережи себе.
+Nepenthes's research is still ongoing. Please come back to me next time!	Дослідження Nepenthes ще триває. Будь ласка, приходь до мене наступного разу!
+It could be a simple request or tough request. Try to find friends if you are in trouble. That is adventure too!	Це може бути просте замовлення, а може й складне. Якщо в біді, пошукай друзів. Це теж пригода!
+It is east of the Allied Forces Camp. It is not that far so hurry up.	Це на схід від Allied Forces Camp. Недалеко, тож поспіши.
+Good job! Keep assisting with my research. I still have so much to do.	Молодець! Допомагай і далі моїм дослідженням. Мені ще стільки треба зробити.
+Do you know the monster name as mandragora? There is similar monster to the east of the expedition station. I am sure it will be related for researching monsters.	Ти знаєш монстра на ім'я мандрагора? Схожий монстр є на схід від експедиційної станції. Певна, це стосуватиметься дослідження монстрів.
+Why don't you hunt 30 ^FF0000Nepenthes^000000? Their vines crawl up everywhere so be careful.	Чому б тобі не вполювати 30 ^FF0000Nepenthes^000000? Їхні лози повзуть усюди, тож обережно.
+The request like this satisfies me and the Eden Group. Be careful though.	Такі замовлення задовольняють і мене, і Eden Group. Але будь обережний.
+Naga's research is still ongoing. Please come back to me next time.	Дослідження Naga ще триває. Будь ласка, приходь до мене наступного разу.
+You take care of those addicted to magic powers, I have no interest.	Ти розбирайся з тими, хто залежний від магічної сили, мені це не цікаво.
+Please take care of 30 Naga monsters northwest of the expedition station.	Будь ласка, розберися з 30 монстрами Naga на північному заході від експедиційної станції.
+Good. Keep helping my research. I have too many to check out.	Добре. Допомагай і далі моїм дослідженням. Мені треба стільки всього перевірити.
+Please take care of 30 ^FF0000Naga^000000 monsters northwest of the expedition station.	Будь ласка, розберися з 30 монстрами ^FF0000Naga^000000 на північному заході від експедиційної станції.
+I have no interest in it but it bothers my time to research the other monsters that I actually want to study. So I want the number of them to be reduced.	Мене це не цікавить, але це забирає час на дослідження інших монстрів, яких я справді хочу вивчати. Тож хочу, щоб їх поменшало.
+Please do your best. This request is also important to unlock additional research.	Будь ласка, постарайся. Це замовлення теж важливе, щоб відкрити додаткові дослідження.
+I'm still researching the Centipede Larva. Please come and help me next time.	Я ще досліджую Centipede Larva. Будь ласка, приходь допомогти наступного разу.
+Oh... No Lets take a deep breath. For me, I want to exterminate more than 20 for research.	О... Ні, зробімо глибокий вдих. Для дослідження я хочу знищити понад 20.
+Be careful. And they're east of the expedition station.	Будь обережний. Вони на схід від експедиційної станції.
+Oh. Okay. You do not need to explain.	О. Гаразд. Можеш не пояснювати.
+Yuck! It is very disgusting. Look at me. It is so creepy I wanted to survey it because I was interested in Nepenthes. But I hate bugs with lots of legs...	Фу! Це дуже гидко. Поглянь на мене. Так моторошно, я хотіла їх дослідити, бо цікавилася Nepenthes. Але ненавиджу комах із купою ніг...
+Come back after 20 ^FF0000Centipede Larva^000000 are exterminated. Can you imagine how big they became? Just the thought makes my skin crawl.	Повертайся, коли знищиш 20 ^FF0000Centipede Larva^000000. Уявляєш, якими великими вони стали? Від самої думки шкіра сиротами береться.
+I'm sorry that I didn't do it myself. I'm not ashamed to admit that it's too disgusting for me.	Вибач, що не зробила цього сама. Не соромлюся визнати, що для мене це надто гидко.
+Cornus's research is still ongoing. Please research for other adventurers.	Дослідження Cornus ще триває. Будь ласка, досліджуй для інших шукачів пригод.
+I need to research those flying horse creatures so please help me out.	Мені треба дослідити тих літаючих коней, тож, будь ласка, допоможи.
+Of course, It will help your adventurers too in some way I suppose.	Звісно, гадаю, це якось допоможе й твоїм пригодам.
+How was it ? Is that monster easy for adventurers to get?	Ну як? Чи легко шукачам пригод дістатися до цього монстра?
+I found the monster that satisfies my research needs and helps adventurers to gain experience from the Eden Group. It is not weak or fierce monster either.	Я знайшла монстра, що задовольняє мої дослідницькі потреби й допомагає шукачам пригод Eden Group набиратися досвіду. Він не слабкий і не лютий.
+I believe that Adventurers will handle Cornus in the future, so go out and deal with ^FF000030 Cornus^000000 so I can research that viability.	Гадаю, у майбутньому шукачі пригод займатимуться Cornus, тож іди й розберися з ^FF000030 Cornus^000000, щоб я могла дослідити, чи це можливо.
+This could be a revolution for Eden Group Adventurers. Be positive with this request please.	Це може стати революцією для шукачів пригод Eden Group. Будь ласка, постав до цього замовлення серйозно.
+I'm still researching the Mystic Horns you brought. Quite interesting. I can beat blue hat soon.	Я ще досліджую Mystic Horn, які ти приніс. Досить цікаво. Скоро я обійду того синього капелюха.
+Yes this one! It is worth doing. Thank you for taking this request.	Так, саме цей! Воно того варте. Дякую, що взяв це замовлення.
+I am still researching but I hope to extract magic power from magical touched things.	Я ще досліджую, але сподіваюся видобути магічну силу з речей, торкнутих магією.
+It will be useful for me and adventurers, right?	Це буде корисно і мені, і шукачам пригод, правда?
+This is why I accepted the request for this from Eden Group. Find 20 ^FF0000Mystic Horn^000000 from the Cornus monsters.	Ось чому я взяла від Eden Group це замовлення. Знайди 20 ^FF0000Mystic Horn^000000 із монстрів Cornus.
+I think I can use this horn for good things. It is easy to get. I will let you know later.	Гадаю, цей ріг можна використати на добро. Його легко дістати. Згодом скажу тобі.
+Ye gain experience and I get research material. Good deal right? Excellent!	Ти здобуваєш досвід, а я — матеріал для дослідження. Вигідна угода, правда? Чудово!
+This request is for my personal research. I research for Eden Group and they support me to hire people assisting my research.	Це замовлення для мого особистого дослідження. Я досліджую для Eden Group, і вони допомагають мені наймати людей на допомогу.
+Ancient Mummy research	Дослідження Ancient Mummy
+Geffenia survey	Огляд Geffenia
+Juperos survey	Огляд Juperos
+Fragment and Rusty Screw collecting.	Збір Fragment і Rusty Screw.
