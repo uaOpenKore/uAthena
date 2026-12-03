@@ -13559,11 +13559,11 @@ I can feel.. the blood rushing through my veins.	Я відчуваю.. як кров мчить жила
 .. and the weight of my armor.	.. і вагу своїх обладунків.
 I can see.. my enemies.^000000	Я бачу.. своїх ворогів.^000000
 ^000088Louder, louder louder..	^000088Гучніше, гучніше, гучніше..
-Give strength to the warriors!	Дайте силу воїнам!
+Give strength to the warriors!	Give strength to the warriors!
 Higher, higher, higher..	Вище, вище, вище..
-This day will never come again!^000000	Цей день більше не повториться!^000000
-^000088Shake the sky and roar through the land.	^000088Струсни небо й прогуркочи землею.
-Make my heart pound again!	Змусь моє серце знову калатати!
+This day will never come again!^000000	This day will never come again!^000000
+^000088Shake the sky and roar through the land.	^000088Shake the sky and roar through the land.
+Make my heart pound again!	Make my heart pound again!
 Let the trumpets sound, and castle walls ring.	Хай сурмлять сурми й дзвенять стіни замку.
 This moment will never come again!^000000	Ця мить більше не повториться!^000000
 Hmm... that's always a good song to sing.	Гм... цю пісню завжди приємно співати.
@@ -24735,7 +24735,7 @@ to this world.	до цього світу.
 These monsters cannot be classified with other monsters that have mutated from living creatures, so our wise and benevolent ruler, King Tristram III, has taken a great interest in Payon's Undead.	Цих монстрів не можна віднести до інших монстрів, що мутували з живих істот, тож наш мудрий і добрий правитель, король Tristram III, дуже зацікавився нежиттю Payon.
 After all, some of these	Зрештою, деякі з цих
 Undead used to belong to	нежитів колись належали до
-the Rune-Midgarts Kingdom.	королівства Rune-Midgarts.
+the Rune-Midgarts Kingdom.	the Rune-Midgarts Kingdom.
 As his subjects,	Як своїх підданих,
 King Tristram III	король Tristram III
 feels some responsbility	відчуває певну відповідальність
@@ -38172,7 +38172,7 @@ to show him your back.^000000	й показуєш йому спину.^000000
 Isn't that?!	Хіба це не...?!
 Is that the line of the song written on your back? Wait, don't move! The 8th love is...	Це в тебе на спині написано рядок пісні? Стривай, не рухайся! 8-ме кохання — це...
 Now I see!	Тепер зрозуміло!
-At One, I fall in love.	Раз — і я закоханий.
+At One, I fall in love.	At One, I fall in love.
 At Two, you give me your smile.	Два — ти даруєш усмішку.
 At Three, I adore your touch.	Три — я обожнюю твій дотик.
 At Four, a tender kiss.	Чотири — ніжний поцілунок.
@@ -38327,7 +38327,7 @@ Ah, this is called 'Drumming in the Battlefield,' which was written by Mr. Iolo.
 Heroic warrior,	Героїчний воїне,
 My fair lady,	Моя прекрасна пані,
 Please listen to my song. If you have a flower in hand and are in love, let's count the flower petals as we go along.	Будь ласка, послухайте мою пісню. Якщо у вас у руці квітка й ви закохані, лічімо пелюстки разом.
-^483D8BAt One, I fall in love.	^483D8BРаз — і я закоханий.
+^483D8BAt One, I fall in love.	^483D8BAt One, I fall in love.
 A petal scatters through the air.^000000	Пелюстка кружляє в повітрі.^000000
 ^483D8BAt Six, I fall in love~	^483D8BШість — я закохуюсь~
 At Eight~^000000	Вісім~^000000
@@ -38480,7 +38480,7 @@ Now, let's see...	Ну, подивімося...
 How is it supposed to go?	Як же там було?
 ...Lu lu lu...	...Лу-лу-лу...
 ...La la la...	...Ла-ла-ла...
-^D43D1AAt One, I fall in love.	^D43D1AРаз — і я закоханий.
+^D43D1AAt One, I fall in love.	^D43D1AAt One, I fall in love.
 ^D43D1AAt Six, I fall in love~	^D43D1AШість — я закохуюсь~
 At Eight, we're both in love.	Вісім — ми обоє закохані.
 At Nine, you know my heart.	Дев'ять — ти знаєш моє серце.
@@ -39510,7 +39510,7 @@ ghost decided to curse me?!	привид вирішить проклясти мене?!
 You know what...?	Знаєте що...?
 If I ever got cursed	Якщо мене колись прокляне
 by that ghost, just yell	той привид, просто крикніть
-''^FF0000Wake up, Elly!^000000''	«^FF0000Wake up, Elly!^000000» (саме так, англійською)
+''^FF0000Wake up, Elly!^000000''	''^FF0000Wake up, Elly!^000000''
 That'll wake me up for sure!	Це точно мене розбудить!
 Arg, I'm in a fix!	Ой, я в халепі!
 I have to finish my	Мені треба доробити
@@ -41519,7 +41519,7 @@ but there is a narrow	але біля ручки є
 slot next to the doorknob.^000000	вузька щілина.^000000
 Black Keycard into the	Black Keycard у
 slot, and successfully	щілину й успішно
-unlock and open the door.^000000	відмикаєш і відчиняєш двері.^000000
+unlock and open the door.^000000	unlock and open the door.^000000
 but there is a small	але біля ручки є
 keyhole next to the knob.^000000	маленька замкова шпарина.^000000
 ^3355FFYou insert the key into	^3355FFТи вставляєш ключ
@@ -42234,7 +42234,7 @@ Ah....there must an act of providence.	Ах... це, мабуть, промисел долі.
 Oh well, I told you already	Ну що ж, я вже казав,
 that there is nothing I can do for you...	що нічим не можу тобі допомогти...
 since my sons are all gone...why are	бо всіх моїх синів не стало... навіщо
-you wasting my breath? ^4D4DFFYou are helpless.^000000	ти змушуєш мене марнувати слова? ^4D4DFFYou are helpless.^000000
+you wasting my breath? ^4D4DFFYou are helpless.^000000	you wasting my breath? ^4D4DFFYou are helpless.^000000
 ...you just made me	...ти знову змусив мене
 miss my sons again...	сумувати за синами...
 All of my sons broke my heart by dying young...	Усі мої сини розбили мені серце, померши молодими...
@@ -42288,7 +42288,7 @@ Did you come here with a purpose?	Ти прийшов сюди з якоюсь метою?
 I am envious of you...	Я тобі заздрю...
 ...? What did you just say?	...? Що ти щойно сказав?
 I am sorry but I don't think I understood you.	Вибач, але, здається, я тебе не зрозумів.
-Yes, You are helpless...?! Eh?	Так, You are helpless...?! Е?
+Yes, You are helpless...?! Eh?	Yes, You are helpless...?! Eh?
 That was my father's favorite saying!	Це була улюблена приказка мого батька!
 Whoa?! Ah...	Ого?! А...
 Yes...I forgot that I am dead already.	Так... я й забув, що вже мертвий.
@@ -57645,7 +57645,7 @@ all of us. I'll be praying	усіх нас. Я молитимуся
 for your safety, adventurer.	за твою безпеку, шукачу пригод.
 I just heard from my mother	Я щойно почула від мами,
 that she's planning to have	що вона збирається випити
-tea with Clitzer! I'm sure that	чаю з Кліцером! Певна, що
+tea with Clitzer! I'm sure that	чаю з Clitzer! Певна, що
 I have you to thank for this~	маю дякувати за це тобі~
 I never dreamed that	Я й мріяти не могла, що
 something as wonderful	станеться щось таке
@@ -57656,7 +57656,7 @@ for what you've done.	за те, що ти зробив.
 I feel like such a fool,	Почуваюся такою дурною,
 thinking it was all hopeless.	що думала, ніби все безнадійно.
 I'll be doing my best to have	Я щосили намагатимуся, щоб
-my parents accept Clitzer and	батьки прийняли Кліцера, і
+my parents accept Clitzer and	батьки прийняли Clitzer, і
 someday we'll be married~	колись ми одружимося~
 There isn't much that I can	Я небагато можу
 give you, but I can show you	тобі дати, але можу показати
@@ -57689,7 +57689,7 @@ I'll always pray for	Я завжди молитимуся за
 your safety on your	твою безпеку в
 your adventures~	твоїх пригодах~
 You've spoken	Ти говорив
-with Clitzer? How	із Кліцером? Як
+with Clitzer? How	із Clitzer? Як
 is he? What did he say?	він? Що він сказав?
 He asked you to	Він попросив тебе
 deliver this flower	передати мені цю квітку?
@@ -57704,7 +57704,7 @@ me! Would you please	Скажи, будь ласка,
 tell me your name?	своє ім'я?
 Such a lovely name~	Яке гарне ім'я~
 I promise that I won't ever	Обіцяю, що ніколи його
-forget it. Oh, and if you pass by Einbech, would you thank Clitzer for the flower for me please?	не забуду. О, і якщо будеш проходити через Einbech, подякуй, будь ласка, Кліцеру за квітку від мене?
+forget it. Oh, and if you pass by Einbech, would you thank Clitzer for the flower for me please?	не забуду. О, і якщо будеш проходити через Einbech, подякуй, будь ласка, Clitzer за квітку від мене?
 A-and... And...	І-і... І...
 I really miss him a lot.	Я дуже за ним сумую.
 ^333333*Sob Sob...*^000000	^333333*Схлип Схлип...*^000000
@@ -57719,11 +57719,11 @@ who's not considered part	хто не належить
 of the upper class, even	до вищого класу, навіть
 adventurers like you!	таким шукачам пригод, як ти!
 take this Violin and	візьми цю Скрипку й
-try to make it to Clitzer	спробуй цього разу дістатися до Кліцера?
+try to make it to Clitzer	спробуй цього разу дістатися до Clitzer?
 this time? Thank you	Дякую за
 for your help~	допомогу~
 Oh, please send my	О, будь ласка, передай від мене
-regards to Clitzer for me.	вітання Кліцеру.
+regards to Clitzer for me.	вітання Clitzer.
 I wish I could comfort	Хотіла б я втішити
 him in person, but this	його особисто, але поки
 is the best I can do for now.	що це найкраще, що я можу.
@@ -57732,7 +57732,7 @@ Sadly, there isn't much	На жаль, тут мало
 to do around here. This	чим зайнятися. Це
 place is basically like	місце для мене як
 a prison to me...	в'язниця...
-Oh, you've met Clitzer?	О, ти зустрів Кліцера?
+Oh, you've met Clitzer?	О, ти зустрів Clitzer?
 Isn't he so kind, such	Хіба він не такий добрий,
 a perfect gentleman?	справжній джентльмен?
 I really wish I could	Я так хотіла б
@@ -57740,16 +57740,16 @@ see him, but it's almost	його побачити, але це майже
 impossible. My parents think	неможливо. Батьки вважають,
 he's not good enough for me,	що він мене не вартий,
 but they're wrong! What am	але вони помиляються! Що ж
-I going to do? Oh, Clitzer...	мені робити? Ох, Кліцере...
+I going to do? Oh, Clitzer...	мені робити? Ох, Clitzer...
 Well, maybe I can't see	Що ж, може, я не можу
 him, but would you give	його побачити, але чи не передаси
-my violin to Clitzer for me?	мою скрипку Кліцеру?
+my violin to Clitzer for me?	мою скрипку Clitzer?
 I used to play this for him	Я колись постійно грала
 all the time...	на ній для нього...
 I'm sorry to trouble you,	Вибач, що турбую,
 but please understand	але, будь ласка, зрозумій,
 that I want to comfort my	що я хочу втішити мого
-Clitzer in any way that	Кліцера будь-яким
+Clitzer in any way that	Clitzer будь-яким
 I possibly can. Thank	можливим способом. Щиро
 you so much, adventurer...	дякую, шукачу пригод...
 [Clitzer]	[Кліцер]
@@ -57802,7 +57802,7 @@ or revealing. Can't let her	чи відвертого. Не можна, щоб вона
 think I'm wild, immature or	подумала, що я шалений, незрілий
 unpredictable. Should I	чи непередбачуваний. Що мені
 wear suspenders or a belt?!	вдягти: підтяжки чи пасок?!
-Think, Clitzer, think!	Думай, Кліцере, думай!
+Think, Clitzer, think!	Думай, Clitzer, думай!
 Okay, no fun colors.	Гаразд, жодних веселих кольорів.
 I don't want her to	Не хочу, щоб вона
 think I'm not serious	подумала, що я несерйозно
@@ -57978,7 +57978,7 @@ home is extravagantly	дім розкішно
 splendid and to approach	пишний, і наблизитися
 any Kappelthaine is an	до будь-кого з Капельтайнів —
 honor to most commoners.	честь для більшості простолюдинів.
-However, Clitzer	Проте Кліцерові
+However, Clitzer	Проте Clitzer
 has no reason to feel so	нема чого так
 intimidated. Tell the poor	боятися. Скажи бідному
 boy that he's earned the	хлопцеві, що він заслужив
@@ -58004,14 +58004,14 @@ Someone else provided	Ці Coal зібрав хтось
 these Coals and you were	інший, а ти лише
 only delivering them? Then	доставляв? Тоді
 who actually gathered these?	хто ж їх насправді зібрав?
-Ah, Clitzer?	А, Кліцер?
+Ah, Clitzer?	А, Clitzer?
 I must say, that's	Мушу сказати, це
 a very humble name.	дуже скромне ім'я.
 Yet it's so familiar...	Та воно таке знайоме...
 Ah, I recall there	А, пригадую, був
 was a hooligan that	один хуліган, що
 has been pestering my	докучав моїй
-daughter named Clitzer.	доньці, на ім'я Кліцер.
+daughter named Clitzer.	доньці, на ім'я Clitzer.
 Perhaps they are one	Можливо, це один
 and the same. Hmm...	і той самий. Гм...
 I remember that he was	Пам'ятаю, що він був
@@ -58028,11 +58028,11 @@ well, he must be special.	що ж, він, мабуть, особливий.
 For a humble peasant,	Для скромного селюка
 this must be like a dream	це, мабуть, як здійснена
 come true! And to have tea	мрія! А пити чай
-with Clitzer. Oh, what would	із Кліцером. Ох, що б
+with Clitzer. Oh, what would	із Clitzer. Ох, що б
 the girls say? Ah, but I did	сказали дівчата? Ах, та я ж
 marry that oafish Megass~	вийшла за того неотесаного Мегаса~
 Anyway, when you next	Хай там як, коли наступного разу
-meet Clitzer, please tell	зустрінеш Кліцера, скажи
+meet Clitzer, please tell	зустрінеш Clitzer, скажи
 him to pay me a visit soon.	йому скоро до мене навідатися.
 Oh, and remind him to dress	О, і нагадай йому вдягтися
 appropriately for this special	належно для цієї особливої
@@ -58246,7 +58246,7 @@ your safety wherever	твою безпеку, хоч куди
 your journeys may	заведуть тебе
 take you.	мандри.
 Thank you for helping	Дякую, що допомагаєш
-my son Clitzer. Sadly, the	моєму синові Кліцеру. На жаль,
+my son Clitzer. Sadly, the	моєму синові Clitzer. На жаль,
 little fool doesn't have any	мій дурник не має ані
 clue when it comes to certain	найменшого уявлення про деякі
 things like choosing clothing.	речі, як-от вибір одягу.
@@ -65750,11 +65750,11 @@ do happen to see Maku,	раптом побачите Маку,
 deliver this little message	передайте йому це маленьке повідомлення
 for me, sentence by sentence.	від мене, речення за реченням.
 ^FF0000Hopeless bastard!	^FF0000Безнадійний покидьку!
-^FF0000You're still a stubborn jerk!	^FF0000Ти досі впертий бовдур!
-^FF0000You owe me at least 3 lunches!	^FF0000Ти винен мені щонайменше 3 обіди!
-^FF0000Not to mention an apology!	^FF0000Не кажучи вже про вибачення!
-^FF0000But who cares what you think?!	^FF0000Але кому яке діло, що ти думаєш?!
-I'm so goddamn happy without you!^000000	Мені так до біса добре без тебе!^000000
+^FF0000You're still a stubborn jerk!	^FF0000You're still a stubborn jerk!
+^FF0000You owe me at least 3 lunches!	^FF0000You owe me at least 3 lunches!
+^FF0000Not to mention an apology!	^FF0000Not to mention an apology!
+^FF0000But who cares what you think?!	^FF0000But who cares what you think?!
+I'm so goddamn happy without you!^000000	I'm so goddamn happy without you!^000000
 I know that the	Я знаю, що
 opulence of Uptown	розкіш Верхнього міста
 seems rather attractive,	здається досить привабливою,
@@ -65975,7 +65975,7 @@ Well, at least he had	Що ж, принаймні йому
 the stomach to say that.	вистачило духу це сказати.
 Through somebody else	Хоч і через когось
 anyway! What else'd he say?!	іншого! Що ще він сказав?!
-''Stubborn jerk?!''	«Впертий бовдур?!»
+''Stubborn jerk?!''	''Stubborn jerk?!''
 Takes one to know one,	Хто б казав,
 bastard! Why I oughta--	покидьку! Та я тобі--
 Grrr! What'd he say next?!	Гррр! Що він сказав далі?!
@@ -70343,8 +70343,8 @@ I guess you're	Мабуть, ви з тих,
 the forgetful type...	хто все забуває...
 When the guy asks what	Коли той хлопець спитає, що
 you need, you tell him:	вам потрібно, скажіть йому:
-'^ff0000Residence Transfer Application^000000.'	'^ff0000Residence Transfer Application^000000'.
-'^ff0000Summer SAT Class Application^000000.'	'^ff0000Summer SAT Class Application^000000'.
+'^ff0000Residence Transfer Application^000000.'	'^ff0000Residence Transfer Application^000000.'
+'^ff0000Summer SAT Class Application^000000.'	'^ff0000Summer SAT Class Application^000000.'
 '^ff0000Sandy Dust Phenomenon Report^000000'.	'^ff0000Sandy Dust Phenomenon Report^000000'.
 ^ff0000Communication Proposal^000000.'	^ff0000Communication Proposal^000000'.
 Just like that.	Саме так.
@@ -70360,7 +70360,7 @@ take care of these things	розібратися з цими справами
 as soon as I can...	якнайшвидше...
 Haven't you gone to City Hall yet? Whaaaaat a lazy ass.	Ви ще не ходили до Ратуші? Ну й ледацюга-а-а.
 If I were you, I'd hurry so I could get that medicine to the doc. A man's life is at stake here, that's gotta mean something to you!	Я б на вашому місці поспішав, щоб віднести ліки лікарю. На кону життя людини, це має щось для вас означати!
-'^ff0000Sandy Dust Phenomenon Report^000000.'	'^ff0000Sandy Dust Phenomenon Report^000000'.
+'^ff0000Sandy Dust Phenomenon Report^000000.'	'^ff0000Sandy Dust Phenomenon Report^000000.'
 '^ff0000Communication Proposal^000000.'	'^ff0000Communication Proposal^000000'.
 You finally brought it! Haha,	Нарешті ви це принесли! Ха-ха,
 I just got everything you need, too. Let me see...	я якраз приготував усе, що вам потрібно. Подивимося...
@@ -74616,7 +74616,7 @@ Look it over 	Оглянути це
 - You didn't find anything -	- Ти нічого не знайшов -
 - There are sheets and a pillow which seem so neat and soft that I'll probably fall asleep as soon as I lie down on them -	- Тут простирадла й подушка, такі охайні й м'які, що я, мабуть, засну, щойно на них ляжу -
 - It's a fire pot to heat the room or bake something -	- Це піч, щоб обігрівати кімнату чи щось пекти -
-- It's a fire pot that is used when Gallina bakes hotcakes.	- Це піч, у якій Галина пече оладки.
+- It's a fire pot that is used when Gallina bakes hotcakes.	- Це піч, у якій Gallina пече оладки.
 It seems that this has not been used for a long time.	Схоже, нею давно не користувалися.
 I think I should ask his family where he might have fun off to -	Думаю, мені варто спитати в його родини, куди він міг піти гратися -
 It seems that it was used a long time ago. -	Схоже, нею користувалися давно. -
@@ -74816,13 +74816,13 @@ Mikhail hasn't come back yet since he left to get the paste. He broke his mother
 Hmm.. Oh dear.....	Гм.. Ох, леле.....
 I doubt he went there.	Сумніваюся, що він туди пішов.
 There?	Туди?
-Yes. Baba Yaga 'The Terrible' and other scary animals live there.	Так. Там живуть Баба-Яга «Жахлива» та інші страшні звірі.
+Yes. Baba Yaga 'The Terrible' and other scary animals live there.	Так. Там живуть Baba Yaga «Жахлива» та інші страшні звірі.
 The little boy came here crying a few hours ago.	Хлопчик прийшов сюди в сльозах кілька годин тому.
 He's got something that needs to be stuck together, so he needed a high-strength adhesive.	У нього є щось, що треба склеїти, тож йому потрібен був дуже міцний клей.
 But I don't carry such a thing. So I told him to bring me some stuff for it.	Але в мене такого немає. Тож я сказав йому принести мені дещо для нього.
 To get the stuff for a high-strength adhesive, you need to go to an isolated swamp. You can reach it by boat and it takes a long time.	Щоб дістати складники для дуже міцного клею, треба піти до відлюдного болота. Туди можна дістатися човном, і це довго.
 But the way to the swamp is very dangerous. There are horrible monsters around it, all hunting with eager eyes.	Але шлях до болота дуже небезпечний. Довкола нього жахливі монстри, що полюють жадібними очима.
-Especially, the old lady Baba Yaga who attacks anyone she sees. She especially likes youngsters like you. haha!	Особливо стара Баба-Яга, яка нападає на кожного, кого бачить. Вона особливо любить таких молодиків, як ви. ха-ха!
+Especially, the old lady Baba Yaga who attacks anyone she sees. She especially likes youngsters like you. haha!	Особливо стара Baba Yaga, яка нападає на кожного, кого бачить. Вона особливо любить таких молодиків, як ви. ха-ха!
 heeheehee!!	хі-хі-хі!!
 ...You turned pale! hahaha!!	...Ви зблідли! ха-ха-ха!!
 I'm exaggerating a little, it's true that there are scary things.	Я трохи перебільшую, але правда, що там є страшні речі.
@@ -75417,7 +75417,7 @@ I never want to read it again.-	я більше ніколи не хочу її читати.-
 -It's an unusually large book laid down, open.-	-Тут лежить розгорнута надзвичайно велика книжка.-
 -It is a very dirty pot.	-Це дуже брудний казан.
 Something is boiling	Щось кипить.
-Baba Yaga might have done something	Баба-Яга, мабуть, щось
+Baba Yaga might have done something	Baba Yaga, мабуть, щось
 with it.	з ним робила.
 Well, let's get it started.-	Що ж, почнімо.-
 -Something is still being boiled in the pot.	-У казані досі щось кипить.
@@ -75512,9 +75512,9 @@ But how can I confirm this?	Але як мені це підтвердити?
 First I'm going to see the Csar.	Спершу піду до Царя.
 He would like to hear about this.	Йому буде цікаво про це почути.
 Ah, where did I place	А, куди ж я поклав
-the magic bottle that Baba Yaga gave to me...	чарівну пляшку, яку дала мені Баба-Яга...
+the magic bottle that Baba Yaga gave to me...	чарівну пляшку, яку дала мені Baba Yaga...
 [Yosefina]	[Йосифіна]
-Baba Yaga, the Horrible Cannibal	Баба-Яга, Жахлива Людожерка,
+Baba Yaga, the Horrible Cannibal	Baba Yaga, Жахлива Людожерка,
 is living outside the town.	живе за містом.
 My mom told me.	Мама мені сказала.
 that she is real.	що вона справжня.
@@ -75522,7 +75522,7 @@ Do you like the warm weather, little girl?	Тобі подобається тепла погода, дівчин
 Yes, I like it very much~	Так, дуже подобається~
 I never want it to leave. I don't want winter to come.	Я ніколи не хочу, щоб вона минала. Я не хочу, щоб настала зима.
 But, as soon as the sun sets I must go back home.	Але щойно сонце сідає, мені треба повертатися додому.
-Baba Yaga kidnaps	Я чула, що Баба-Яга
+Baba Yaga kidnaps	Я чула, що Baba Yaga
 bad kids wandering	викрадає неслухняних дітей,
 in the night, I heard.	що блукають уночі.
 [Fedor]	[Федір]
@@ -76608,7 +76608,7 @@ What? I cannot make you the 'Golden Key' without the materials.	Що? Я не можу зр
 Go and find ^0000ff2 Cursed Ruby, 3 Gold, 1 Red Ring, 2 Lusalka's Hair, 10 Golden Thread^000000!	Іди й знайди ^0000ff2 Cursed Ruby, 3 Gold, 1 Red Ring, 2 Lusalka's Hair, 10 Golden Thread^000000!
 Ok, let's begin. Ah, before that... Wait here!	Гаразд, почнімо. А, перед тим... Чекай тут!
 You come here!	Ти, іди сюди!
-- Baba Yaga looks -	- Баба-Яга уважно -
+- Baba Yaga looks -	- Baba Yaga уважно -
 - at you carefully -	- тебе роздивляється -
 Hmmm, you look energetic and strong. Ok, while I make the 'Golden Key', you must first do a favor for me!	Гм-м, ти енергійний і сильний. Гаразд, поки я роблю «Golden Key», ти спершу маєш зробити мені послугу!
 My cow has run away. Find her and cast a Return Spell on her. The spell is '^ff0000Good feed is orange-flavored^000000'. You sould remember it.	Моя корова втекла. Знайди її й наклади на неї Закляття повернення. Закляття: '^ff0000Good feed is orange-flavored^000000'. Запам'ятай його.
@@ -76619,7 +76619,7 @@ Buy me a magic book. It is published by Momotaro in Amatsu. Go there and buy it 
 Can you see a jar next to the cabin? There is a House ghost living in there. Drive him out of there. He irritates me a lot.	Бачиш глечик біля хатинки? Там живе Домовик. Вижени його звідти. Він мене дуже дратує.
 Go to the Broom Grandmother in Payon and buy me a broom. It is best for cleaning but I don't have time to go there.	Іди до Бабусі з мітлами в Payon і купи мені мітлу. Вона найкраща для прибирання, але я не маю часу туди ходити.
 Ho, did you buy the magic book? Give it to me. I will try it out.	О, ти купив чарівну книгу? Дай її мені. Я її випробую.
-- Baba Yaga takes the book, -	- Баба-Яга бере книгу, -
+- Baba Yaga takes the book, -	- Baba Yaga бере книгу, -
 reads one of the pages, -	читає одну зі сторінок, -
 and casts something -	і щось чаклує -
 Ok.. Let's do this.	Гаразд.. Зробимо це.
@@ -76667,14 +76667,14 @@ And 'Dead Water'.. I need ^0000ff1 Cursed Water^000000 and ^0000ff10 Hinalle Lea
 Bring them to me quickly! Time is running out!	Принеси їх мені швидко! Час спливає!
 Kehe, you are very quick.	Ке-хе, а ти дуже швидкий.
 Ok, let's make the 'Living Water' first...	Гаразд, спершу зробимо «Живу воду»...
-- Baba Yaga brings a big pot, -	- Баба-Яга приносить великий казан, -
+- Baba Yaga brings a big pot, -	- Baba Yaga приносить великий казан, -
 - pours the Holy Water in it, -	- наливає в нього Holy Water, -
 - puts the Yggdrasil Leaves -	- кладе в нього Yggdrasil Leaf -
 - in it and stirs them up -	- і помішує, -
 - as it casts strange spells -	- промовляючи дивні заклинання -
 Yg~ Yg~ Yggdrasil~ Yggdrasil has lots of iron~	Іг~ Іг~ Іггдрасиль~ В Іггдрасилі багато заліза~
 Here, I made the 'Living Water' so now let's make the 'Dead Water'...	Ось, «Живу воду» я зробила, тож тепер зробимо «Мертву воду»...
-- Baba Yaga pours the cursed -	- Баба-Яга наливає прокляту -
+- Baba Yaga pours the cursed -	- Baba Yaga наливає прокляту -
 - water in another pot, then -	- воду в інший казан, потім -
 - pounds the Hinalle leaflets, -	- товче листочки Hinalle, -
 - puts their juice in the pot -	- додає їхній сік у казан -
@@ -76705,7 +76705,7 @@ I don't understand you. What do you want? Kehehehehe.	Я тебе не розумію. Чого ти
 I said no more then 100 at a time. Kehehehehe.	Я ж сказала, не більше 100 за раз. Ке-хе-хе-хе.
 Where are the materials?	Де матеріали?
 They are not enough! Check them and come back again! Kehehehehe.	Їх недостатньо! Перевір і приходь знову! Ке-хе-хе-хе.
-- Baba Yaga grinds the Apples -	- Баба-Яга розтирає Apple -
+- Baba Yaga grinds the Apples -	- Baba Yaga розтирає Apple -
 - and pours the Red Potion -	- і наливає Red Potion -
 - into the Medicine Bowl, -	- у Medicine Bowl, -
 - boils and cools it down -	- кип'ятить, остуджує -
@@ -76714,7 +76714,7 @@ Here, done!	Ось, готово!
 Whenever you want more, come to me.	Коли захочеш ще, приходь до мене.
 To make Condensed Yellow Potions, I need ^0000ff1 Yellow Potion, 1 Test Tube, 1 Medicine_Bowl, 10 Bananas and 50 Zeny^000000.	Щоб зробити Condensed Yellow Potion, мені потрібні ^0000ff1 Yellow Potion, 1 Test Tube, 1 Medicine_Bowl, 10 Banana і 50 Zeny^000000.
 How many do you want me to make? Tell me the number less than 100. If you don't want, tell me zero. Kehehehehe.	Скільки тобі зробити? Назви число, менше за 100. Якщо не хочеш, скажи нуль. Ке-хе-хе-хе.
-- Baba Yaga grinds the Banannas -	- Баба-Яга розтирає Banana -
+- Baba Yaga grinds the Banannas -	- Baba Yaga розтирає Banana -
 - and pours the Yellow Potion -	- і наливає Yellow Potion -
 You don't want anything?	Нічого не хочеш?
 I don't understand you. What do you want? kehehehehe.	Я тебе не розумію. Чого ти хочеш? ке-хе-хе-хе.
@@ -79292,7 +79292,7 @@ I beg you.	Благаю тебе.
 Although it is very humiliating to present my valuable skills to a human being...	Хоч як принизливо показувати свої цінні вміння людині...
 I will do a favor for you this time.	Цього разу я зроблю тобі послугу.
 The godly item has been created already.	Божественний предмет уже створено.
-You have found ^0000FF- The 3rd company personnel in&out record crews -^000000!	Ти знайшов ^0000FF- Журнал входу й виходу персоналу 3-ї роти -^000000!
+You have found ^0000FF- The 3rd company personnel in&out record crews -^000000!	You have found ^0000FF- The 3rd company personnel in&out record crews -^000000!
 Zzzz Zzzz Zzzz...	Хрр Хрр Хрр...
 Let me think...	Дай подумаю...
 ....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfb	....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfb
