@@ -66671,3 +66671,603 @@ people in the slums. Beggars	людям из трущоб. Нищим
 can't be choosers, so I'm sure	не приходится выбирать, так что я уверена,
 these jobs aren't that great.	что эти работы не слишком хороши.
 To live in the slum is to	Жить в трущобах — это
+be familiar with poverty,	знать бедность,
+disease, condemnation	болезни, осуждение
+and contempt. But we're all	и презрение. Но мы все
+still people, you know, so let	всё ещё люди, знаешь, так что
+go of any of your misgivings.	оставь свои предубеждения.
+We're struggling just	Мы еле
+to survive here. At the	выживаем здесь. По крайней
+very least, please respect	мере уважай это. Об этом,
+that. It's a fact that the	похоже, постоянно забывают
+people in the rich district	люди из богатого
+seem to keep forgetting.	района.
+Well, if you need any	Что ж, если тебе нужна
+help around here or have	помощь здесь или есть
+any questions, come back	вопросы, возвращайся
+and ask me. I get the feeling	и спрашивай. Мне кажется,
+that we'll probably meet again.	мы ещё встретимся.
+Hey there, are	Эй, как ты,
+you feeling alright?	всё в порядке?
+[Crippled Girl]	[Девочка-калека]
+Oh, thanks,	О, спасибо,
+I'm fine. But...	я в порядке. Но...
+Yeah, we did.	Да, виделись.
+You should know who	Ты уже должен знать, кто
+I am by now. Hey, you	я. Эй, ты ведь
+didn't forget, did you?	не забыла, правда?
+Oh, how do I put this?	Ох, как бы это сказать?
+The fever she had for the	Жар, который был у неё
+last few days. She's gotten	последние несколько дней. Ей
+better, but she's forgotten	полегчало, но она забыла
+everything that's happened	всё, что случилось
+in the past few weeks...	за последние несколько недель...
+Oh... Oh. I'm so	О... О. Мне так
+sorry. But maybe this	жаль. Но, может, так
+is for the best? Here,	даже лучше? Вот,
+I think you should keep	думаю, тебе стоит оставить
+this pendant, though.	себе этот кулон.
+^3131ffYou place the	^3131ffТы кладёшь
+old pendant	старый кулон
+into her hands.^000000	ей в руки.^000000
+^3131FFSetsu, please remember	^3131FFСецу, пожалуйста, помни,
+that I'd never do anything	что я никогда не сделал бы ничего,
+to hurt you. Forgive me for	что тебя обидит. Прости, что
+leaving you behind. I hope	оставил тебя. Надеюсь,
+that one day we'll meet	что когда-нибудь мы снова встретимся,
+again, little princess.^000000	маленькая принцесса.^000000
+^3131FFUntil then, I want	^3131FFА до тех пор я хочу,
+you to be happy, okay?	чтобы ты была счастлива, ладно?
+Your brother's always	Твой брат всегда
+gonna be looking out for	будет присматривать за
+you, one way or another...^000000	тобой, так или иначе...^000000
+[Setsu]	[Сецу]
+My brother's...	Моего брата...
+That's my brother's	Это голос моего
+voice! Brother!	брата! Братик!
+Eh? What? Whoa...	А? Что? Ого...
+What came over me?	Что на меня нашло?
+The last thing I reme--	Последнее, что я помн--
+This is awkward.	Неловко вышло.
+^3131ffThis would be a good	^3131ffЭто удобный случай
+opportunity to give her the...^000000	отдать ей...^000000
+Excuse me, I can't still	Простите, я ещё не могу
+walk but I don't cry	ходить, но я больше не
+anymore. I'm doing my best!	плачу. Я стараюсь изо всех сил!
+Hello, how are you?	Привет, как дела?
+thanks for asking.	спасибо, что спрашиваете.
+I'm just waiting for	Я просто жду
+somebody, that's all.	одного человека, вот и всё.
+Show her the Pendant.	Показать ей кулон.
+Okay, have a good day.	Ладно, хорошего дня.
+Okay,	Ладно,
+bye-bye...	до свидания...
+Um, would you have	Э-э, ты случайно не
+any idea who might	знаешь, кому мог
+have owned this pendant?	принадлежать этот кулон?
+Oh, that's mine!	О, это мой!
+I gave it to my big brother	Я отдала его старшему брату,
+before he went away on some	прежде чем он уехал в какую-то
+sort of business trip. You must	командировку. Вы, наверное,
+be his friend, is that right?	его друг, правда?
+you know what...?	знаешь что...?
+Brutal Truth	Жестокая правда
+Break it to her gently	Осторожно сказать ей
+...So basically, your	...Итак, в общем, твой
+brother's @lhz_ghost, oh right,	брат @lhz_ghost, а, точно,
+did I mention he was dead?	я говорил, что он умер?
+Anyway, so he's not alive	Как бы то ни было, его больше
+anymore, but his spirit or	нет среди живых, но его дух
+whatever is still around and--	или что-то такое всё ещё здесь и--
+...Dead?	...Умер?
+No! I don't believe you!	Нет! Я вам не верю!
+He can't die! He was the	Он не может умереть! Он был
+bravest and the sweetest	самым храбрым, самым добрым
+and the-- Leave me alone!	и-- Оставьте меня в покое!
+Oh god, get the hell away!	Боже, убирайтесь прочь!
+Sheesh.	Ох.
+Don't kill the	Не убивайте
+messenger.	гонца.
+Did you meet my	Вы встречали моего
+big brother...?	старшего брата...?
+My brother is a strong	Мой брат — сильный
+person, and I should be	человек, и я должна
+happy of that, because	этому радоваться, потому что
+nothing could happen	с ним ничего не может
+to him.	случиться.
+Um... yes. So...	Э-э... да. Так что...
+Sure, your big brother must be happy.	Конечно, твой старший брат, наверное, счастлив.
+He'll come back sometime.	Он когда-нибудь вернётся.
+You should sleep to be healthy	Тебе нужно спать, чтобы быть здоровой,
+once your brother returns.	когда твой брат вернётся.
+Yes! I must be okay	Да! Я должна быть в порядке
+and be able to walk when my	и уметь ходить, когда мой
+brother come.	брат придёт.
+^FF0000Tears fall from the	^FF0000Слёзы катятся
+girl's face, then you...^000000	по лицу девочки, и ты...^000000
+Distract her	Отвлечь её
+Comfort her	Утешить её
+Oh, all of this was a play...	О, так это всё было представление...
+Y-yes a play, I was practising.	Д-да, представление, я репетировала.
+Ha ha~ Is it okay, isn't it?	Ха-ха~ Хорошо ведь вышло, правда?
+Oh, you surprised me!	О, вы меня удивили!
+Even though I didn't think	Хотя я и не думала,
+it was really my brother, you know?	что это правда мой брат, знаете?
+I'll do my best!	Я стараюсь изо всех сил!
+I must be okay when my brother return.	Я должна быть в порядке, когда мой брат вернётся.
+He'll be very proud of me.	Он будет очень мной гордиться.
+Yes, I'm sure of that.	Да, я уверена в этом.
+Crying have no use!	Плакать нет смысла!
+You're a very pretty	Ты такая хорошенькая
+girl to be ruining your	девочка, не порти
+face with useless tears.	личико напрасными слезами.
+You should do your best	Тебе нужно изо всех сил
+to be healthy for the time	стараться быть здоровой к
+your big brother return.	возвращению старшего брата.
+Listen, when your brother	Слушай, когда твой брат
+return you'll celebrate in	вернётся, вы будете праздновать в
+a beautiful place.	чудесном месте.
+It's a promise then! Heh heh~	Тогда договорились! Хе-хе~
+I hope it'll be soon!	Надеюсь, это будет скоро!
+When I return I want you to be	Когда я вернусь, хочу, чтобы ты
+able to walk. See you soon, then!	умела ходить. До скорой встречи!
+I'll try hard!	Я буду очень стараться!
+^3355FFThe door is locked.^000000	^3355FFДверь заперта.^000000
+I'm sorry, but another	Простите, но в трущобах
+epidemic is starting to	начинает распространяться
+spread around the slums.	новая эпидемия.
+We're not going outside and we're keeping our children safe!	Мы не выходим на улицу и бережём наших детей!
+Not to be unfriendly,	Не хочу быть неприветливым,
+but you should be careful	но вам тоже стоит быть
+too. The living conditions	осторожным. Условия жизни
+of this area aren't exactly	в этом районе не слишком
+sanitary, you know?	санитарные, знаете?
+*Shhhzzzzzzz!*	*Шшшзззззз!*
+^FF0000...I'm sorry...	^FF0000...Мне жаль...
+......I appreciate	......Я благодарен
+that you.............^000000	тебе.............^000000
+H-huh?!	А-а?!
+That can't be the	Это не может быть
+wind, I must be	ветер, наверное, я снова
+hearing things again...	слышу всякое...
+Wait. I thought I was	Погоди. Я думал, что
+rid of those thoughts	избавился от тех мыслей
+or spirits, whatever was	или духов, что бы там меня
+haunting me before. Maybe	раньше ни преследовало. Может,
+they still want me to do	они всё ещё хотят, чтобы я
+something for them. Hmmm...	что-то для них сделал. Хм-м...
+I get the feeling that	У меня такое чувство, что
+all of their suffering	все их страдания
+is tied to the ^FF0000Rekenber	связаны с ^FF0000Корпорацией
+Corporation^000000 and that	Rekenber^000000 и той
+^FF0000Regenschirm Laboratory^000000.	^FF0000Лабораторией Regenschirm^000000.
+Greetings, and welcome	Здравствуйте, добро пожаловать
+How may I be of service today?	Чем могу помочь сегодня?
+Building Information	Информация о здании
+Corporation History	История корпорации
+which floor you'd like	о каком этаже вы хотели бы
+to know more about.	узнать больше.
+B1	B1
+The ^3131FFRekenber Library^000000 can	^3131FFБиблиотеку Rekenber^000000 можно
+be found at the end of the	найти в конце
+left hallway. Our library is	левого коридора. Наша библиотека —
+a great resource of innovative	отличный источник новаторских
+ideas and information for our	идей и информации для наших
+system development employees.	сотрудников по разработке систем.
+The ^3131FFBall Room^000000, where	В ^3131FFБальный зал^000000, где
+various official events are	обычно проходят различные официальные
+usually held, can be accessed	мероприятия, можно попасть
+through the right hallway.	через правый коридор.
+located on both sides of	расположены по обе стороны
+the Help Desk to go to the	Справочного бюро, чтобы подняться на
+Second Floor. The Second	Второй этаж. Второй
+Floor is mostly used for	этаж в основном используют
+administrative purposes.	для административных нужд.
+There, you can find	Там вы найдёте
+the ^3131FFConference Room^000000,	^3131FFКонференц-зал^000000,
+^3131FFSecretary's Office^000000, the	^3131FFСекретариат^000000,
+^3131FFAuditorium^000000 and the	^3131FFАудиторию^000000 и
+^3131FFChairman's Office^000000.	^3131FFКабинет председателя^000000.
+The first underground floor	Первый подземный этаж
+is used by ^3131FFRegenschirm^000000,	использует ^3131FFRegenschirm^000000,
+our laboratory affiliate. For	наша дочерняя лаборатория. По
+security reasons, this floor	соображениям безопасности этот этаж
+is not accessible to visitors.	закрыт для посетителей.
+We are always doing our	Мы всегда делаем всё
+best to provide the best	возможное, чтобы предоставлять лучшие
+services to our customers.	услуги нашим клиентам.
+Remember that Rekenber	Помните, что Rekenber —
+is the name you can trust.	имя, которому можно доверять.
+learning the history of	узнать историю
+our corporation, please	нашей корпорации, пожалуйста,
+speak to the representative	обратитесь к представителю
+inside our Library. Thank you.	в нашей Библиотеке. Спасибо.
+Please head down	Пожалуйста, пройдите
+the hallway to the left in	по левому коридору,
+order to find our Library.	чтобы найти нашу Библиотеку.
+Building Information.	Информация о здании.
+Rekenber's Businesses	Деятельность Rekenber
+Rekenber was established	Rekenber основали
+400 years ago, around the	400 лет назад, примерно
+same time as the foundation	тогда же, когда и
+of the Schwaltzvalt Republic.	Республику Schwartzvald.
+We began as the ''Zent Zerter	Мы начинали как «Исследовательский центр
+Lighthal Research Center,''	Зента Зертера Лайтхала»,
+named after our first chairman.	названный в честь нашего первого председателя.
+In 560 A.W. (After War), our	В 560 г. п. В. (после Войны) нашу
+organization was renamed after	организацию переименовали в честь
+our new chairman, Mr. Rekenber.	нашего нового председателя, господина Rekenber.
+Mr. Rekenber expanded the	Господин Rekenber расширил
+Corporation's purposes, but	цели Корпорации, а также
+also founded the Regenschirm	основал Лабораторию
+Laboratory to continue this	Regenschirm, чтобы продолжить
+company's original goal of	изначальную цель компании —
+scientific research.	научные исследования.
+In the year 700 A.W.,	В 700 г. п. В.
+^FF0000Doctor Varmunt^000000 joined	^FF0000Доктор Вармунт^000000 присоединился к
+Regenschirm. It was his work	Regenschirm. Именно его научная
+in science that enabled the	работа позволила
+Rekenber Corporation to grow into the nation's biggest company.	Корпорации Rekenber вырасти в крупнейшую компанию страны.
+In addition to merchandising,	Помимо торговли товарами,
+freight transport and trading,	грузовых перевозок и коммерции,
+the Rekenber Corporation is	Корпорация Rekenber
+also heavily involved with	также активно занимается
+providing the Airship service,	услугой воздушных кораблей,
+one of our major projects.	одним из наших главных проектов.
+Rekenber is involved in	Rekenber занимается
+almost any business that	почти любым делом, какое
+you can imagine. Remember	только можно представить. Помните,
+that Rekenber is the name	что Rekenber — имя,
+that you can trust.	которому можно доверять.
+about our mission statement,	о нашей миссии,
+please refer to the Rekenber	пожалуйста, обратитесь к Путеводителю
+Guidebook located to my side.	Rekenber, который лежит рядом со мной.
+^3131FF#The Vision^000000	^3131FF#Видение^000000
+In the pursuit of knowledge,	В поисках знаний
+Rekenber will search the	Rekenber будет искать на
+Rune-Midgart continent for	континенте Rune-Midgart
+ancient relics. We hope to make	древние реликвии. Мы надеемся
+significant scientific progress by learning the secrets of the past.	достичь значительного научного прогресса, познавая тайны прошлого.
+By making scientific	Добиваясь научного
+headway, we hope we can	прогресса, мы надеемся
+improve current technologies	усовершенствовать нынешние технологии,
+to provide more convenient	чтобы предоставлять более удобные
+and affordable services in	и доступные услуги в
+the Schwaltzvalt Republic.	Республике Schwartzvald.
+^3131FF#The Commitment^000000	^3131FF#Обязательство^000000
+Although magic and the	Хотя магия и
+power of the gods has always	сила богов всегда
+maintained an aura of mystery	были окутаны таинственностью
+and superstition, Rekenber hopes^FFFFFF ^3131FF to understand these forces from	и суевериями, Rekenber надеется^FFFFFF ^3131FF понять эти силы с
+a more logical standpoint.	более логичной точки зрения.
+^FF0000Our goal is to make	^FF0000Наша цель — сделать
+the lives of our customers	жизнь наших клиентов
+easier and more enjoyable	легче и приятнее,
+by making the ancient power	сделав древнюю силу
+of the gods more accessible	богов более доступной
+by means of new technologies.	благодаря новым технологиям.
+[Wolfchev]	[Вольфчев]
+No one shall	Никто не смеет
+interrupt my	прерывать мои
+research! If you	исследования! Если ты
+dare, I'll simply...	посмеешь, я просто...
+Eat you. Eat you alive.	Съем тебя. Съем заживо.
+No... N-no!	Нет... Н-нет!
+Do you need any help?	Вам нужна помощь?
+Out of my sight,	Прочь с глаз,
+microcephalic fool!	микроцефальный дурак!
+Huh? You think I have	А? Думаешь, у меня есть
+the luxury of remembering	роскошь помнить
+the face of every part-timer	лицо каждого подработчика,
+I've fired? Get lost, or I'll	которого я уволил? Уходи, а то я
+treat you to the pain of	угощу тебя болью
+being eaten alive!	быть съеденным заживо!
+You again?!	Снова ты?!
+What the hell do	Какого чёрта тебе
+you want from me?!	от меня надо?!
+Let me speak with you.	Позвольте поговорить с вами.
+Sorry for bothering you.	Простите, что побеспокоил.
+I don't have time to	У меня нет времени
+waste with drivel! I'm	на пустую болтовню! Я
+too busy with my research!	слишком занят исследованиями!
+Ah, but wait! I am collecting	А, но погоди! Я собираю
+something. Yes, bring me the	кое-что. Да, принеси мне
+thing I must collect. Yes, yes.	то, что я должен собрать. Да, да.
+Here's a hint... It's round...	Вот подсказка... Оно круглое...
+Shiny... Kids love playing games with them! Oh, I said too much!	Блестящее... Дети любят с ним играть! Ой, я сказал слишком много!
+''Sorry?!'' Do you	«Простите?!» Ты
+think ''sorry'' will	думаешь, «простите»
+get back that precious	вернёт ту драгоценную
+minute I've lost yelling	минуту, которую я потратил, крича
+at you?! Get the hell out!	на тебя?! Убирайся вон!
+Yes...! Beads!	Да...! Бусины!
+You brought them!	Ты их принёс!
+You're not as dumb	Ты не такой глупый,
+as I thought you'd be!	как я думал!
+Why do you want Glass Beads?	Зачем вам Glass Bead?
+I take that back!	Беру свои слова назад!
+You should know by	Ты уже должен бы
+now that I would never	знать, что я никогда не
+tell you why I neeeeed	скажу тебе, зачем мне ну-у-ужны
+these Beads. Bweh-heh!	эти Бусины. Бве-хе!
+This favor you've done	Эта услуга, которую ты оказал,
+is worth a small chat and	стоит небольшого разговора, и
+I can spare a minute or two	я могу уделить минуту-другую
+for you inane questions. So	твоим бессмысленным вопросам. Так
+what is it you want to know?!	что ты хочешь знать?!
+Ask about hobbies	Спросить о хобби
+Ask about work	Спросить о работе
+Hyuu~ I think you're	Хю-у~ Думаю, ты
+just a little too innocent	немного слишком невинный,
+to know about my secret	чтобы знать о моём тайном
+hobby. Yes, yes, I couldn't	хобби. Да, да, я никак не
+tell you possibly, it'd be	могу тебе сказать, это было бы
+so weird, so strange...	так странно, так чудно...
+Oh. Oh no, oh no,	О. Ох нет, ох нет,
+I couldn't possibly...	я никак не могу...
+It's a-- I-It's a secret.	Это... Э-это тайна.
+You wouldn't want to know	Ты всё равно не захочешь знать.
+anyway. Bweh-heh-heh-heh!	Бве-хе-хе-хе!
+Oh, I don't know if you	О, не знаю, можно ли
+can call it work. After all,	назвать это работой. В конце концов,
+I do research whatever it is	я исследую всё, что
+I want. And they pay me to	хочу. И мне за это платят!
+do it! This is the best place	Это лучшее место
+for a scientist like me, yes.	для такого учёного, как я, да.
+Now, in a perfect world,	В идеальном мире
+my test subjects would be	мои подопытные были бы
+much more cooperative, but	гораздо сговорчивее, но
+I suppose I cannot blame	я, пожалуй, не могу
+them. Not that I cause them	их винить. Не то чтобы я причинял им
+undue suffering or anything...	лишние страдания или что-то такое...
+What kind of research?	Какие исследования?
+Well, I couldn't tell you	Ну, точно я тебе
+exactly. But don't you	сказать не могу. Но не
+worry, the discovery I'm	волнуйся, открытие, над которым я
+working on will benefit the	работаю, пойдёт на пользу
+entire world, you'll see.	всему миру, вот увидишь.
+Let's just say that once	Скажем так: как только
+I'm successful, I'll satisfy	я добьюсь успеха, я удовлетворю
+one of mankind's most primal	один из самых первобытных инстинктов
+instincts, the desire to become	человечества — желание стать
+powerful and gain dominance	могущественным и господствовать
+over those that are weaker.	над более слабыми.
+I haven't made as much	Я продвинулся не так
+progress as I'd like, but	далеко, как хотел бы, но
+no matter. It's only a matter	это ничего. Это лишь вопрос
+of experimentation! Yes, to	экспериментов! Да, чтобы
+make mankind stronger and	сделать человечество сильнее,
+better and more powerful and--	лучше, могущественнее и--
+Um, what are you testing on?	Э-э, а на чём вы ставите опыты?
+What do you know?	Что ты знаешь?
+I better get back to	Мне лучше вернуться
+work if I wish to keep	к работе, если хочу
+on schedule. I can't afford	уложиться в график. Я не могу
+the leisure of speaking with	позволить себе роскошь болтать
+you any longer. Bweh heh heh!	с тобой дальше. Бве-хе-хе!
+[Sueii Slierre]	[Сюи Слиерр]
+Excuse me, but you are	Прошу прощения, но вам
+not allowed to be in here.	нельзя здесь находиться.
+If you have questions regarding	Если у вас есть вопросы насчёт
+the Rekenber Corporation, I can	Корпорации Rekenber, я могу
+direct you to someone qualified	направить вас к тому, кто
+to give you an answer.	сможет вам ответить.
+About the Slums	О трущобах
+About Secretary Slierre	О секретаре Слиерр
+The slums? All I know	Трущобы? Я знаю лишь,
+is that this corporation	что эта корпорация
+specifically targeted that	специально выбрала тот
+area in order to provide ample	район, чтобы предоставить множество
+opportunity for employment.	возможностей для трудоустройства.
+I'm Sueii Slierre,	Я Сюи Слиерр,
+the personal secretary	личный секретарь
+for the chairman of the	председателя
+Did you have something	Вы хотели ещё что-то
+else to ask? I can only	спросить? Я могу разглашать
+divulge information that is	лишь общедоступную
+public knowledge, but I can	информацию, но могу
+tell you who to contact for	подсказать, к кому обратиться
+more specific inquiries.	с более конкретными запросами.
+About the Laboratory	О Лаборатории
+About the Corporation	О Корпорации
+Rekenber is perhaps the	Rekenber — пожалуй,
+biggest contributer of the	крупнейший спонсор
+Regenschirm Laboratory.	Лаборатории Regenschirm.
+Their work will benefit the	Их работа пойдёт на пользу
+entire Rune-Midgard continent, hence our highly involved support.	всему континенту Rune-Midgard, поэтому мы так активно их поддерживаем.
+A representative at the	Представитель в
+Help Desk will be happy	Справочном бюро охотно
+to assist you if you have	поможет вам, если у вас есть
+more inquiries regarding	ещё вопросы насчёт
+the Regenschirm Laboratory.	Лаборатории Regenschirm.
+any special information	какой-то особой информации
+regarding our corporation.	о нашей корпорации.
+Why don't you ask one of	Почему бы вам не спросить одного из
+our representatives at the	наших представителей в
+Help Desk to learn more?	Справочном бюро?
+You're back? I really	Вы снова здесь? Я очень
+doubt that I can be of	сомневаюсь, что могу быть вам
+any assistance to you.	хоть чем-то полезна.
+Wolfchev's Research	Исследования Вольфчева
+How do you know	Откуда вы знаете
+Wolfchev? Are you an	Вольфчева? Вы его
+acquaintance of his or...?	знакомый или...?
+I'm a friend of his.	Я его друг.
+Oh, we're family, you know...	О, мы родственники, знаете...
+I've heard about him before, so...	Я о нём уже слышал, так что...
+Well, Wolfchev is not	Что ж, Вольфчев не только
+only brilliant, he's also	блестящий, но и
+a respected professional.	уважаемый специалист.
+He should be doing just fine.	У него должно быть всё в порядке.
+Ah, you should be	А, вы должны очень
+very proud of Wolfchev.	гордиться Вольфчевом.
+In addition to being a	Помимо того, что он
+genius, Wolfchev is also	гений, Вольфчев ещё и
+quite the professional,	настоящий профессионал,
+truly a model scientist.	поистине образцовый учёный.
+Ah yes, Wolfchev has	А, да, у Вольфчева
+quite the reputation. In	немалая репутация.
+fact, he's in such high	Собственно, на него такой спрос,
+demand that Regenschirm	что Regenschirm
+wants him on their staff.	хочет взять его в штат.
+Now if you'll excuse me,	А теперь, простите,
+I have many task to perform,	у меня много дел,
+so please visit our Help Desk	так что, пожалуйста, обратитесь в Справочное бюро,
+if you have further inquiries.	если у вас есть ещё вопросы.
+Alright, I understand.	Ладно, я понимаю.
+Thank you for your	Спасибо за ваше
+cooperation. As you well	сотрудничество. Как вы хорошо
+know, the Help Desk is there	знаете, Справочное бюро
+to answer any of your questions regarding the Rekenber Corporation.	ответит на любые ваши вопросы насчёт Корпорации Rekenber.
+I'm sorry, but please	Простите, но, пожалуйста,
+understand that my office	поймите, что мой кабинет —
+isn't the place for visitors to	не место для посетителей, чтобы
+submit their general inquiries.	задавать общие вопросы.
+Please visit the Help Desk if	Пожалуйста, обратитесь в Справочное бюро, если
+you have any more questions.	у вас есть ещё вопросы.
+About Wolfchev's Research	Об исследованиях Вольфчева
+I couldn't tell you any	Я не могу рассказать вам
+more about Wolfchev.	больше о Вольфчеве.
+But is there anything you	Но, может, вам есть что
+need to tell me about him?	мне о нём сказать?
+Well, if you have something	Что ж, если есть что
+to ask, be quick about it.	спросить, побыстрее.
+Wolfchev's Past	Прошлое Вольфчева
+Wolfchev's Test Subjects	Подопытные Вольфчева
+I remember hearing that he	Помню, я слышала, что он
+received a high recommendation	получил отличную рекомендацию
+to work here, but specifics elude me since I don't work in Human	для работы здесь, но подробностей не помню, потому что не работаю в отделе
+Resources. There's a rumor that	кадров. Ходят слухи, что
+he had a troubled love life...	у него была непростая личная жизнь...
+But aside from a few	Но, кроме нескольких
+rumors, we really don't	слухов, мы правда не
+know much about Wolfchev's	знаем много о личной
+personal life. But then again,	жизни Вольфчева. Впрочем,
+it may be unethical to pry too	наверное, неэтично слишком
+much into our employee's lives.	лезть в жизнь наших сотрудников.
+Wolfchev's test subjects?	Подопытные Вольфчева?
+Well, I know we have a policy	Ну, я знаю, что у нас есть правило
+of using the most humane	использовать самые гуманные
+methods depending on the	методы в зависимости от
+experiment. And of course, he should only be testing on animals.	эксперимента. И, конечно, опыты он должен ставить только на животных.
+Wolfchev's research is great!	Исследования Вольфчева замечательные!
+His experiments are suspicious...	Его эксперименты подозрительны...
+Yes, yes, I'd agree if	Да, да, я бы согласилась, если бы
+I understood science a	немного лучше разбиралась
+little bit better. Now, you'll	в науке. А теперь
+have to excuse me. I've been distracted long enough as it is...	простите. Я и так слишком долго отвлекалась...
+What exactly do you mean?	Что именно вы имеете в виду?
+Are you sure that you haven't	Вы уверены, что ничего не
+misunderstood anything about	поняли неправильно насчёт
+Wolfchev's work? You'll need	работы Вольфчева? Вам нужно
+to illustrate your claim for us	подкрепить свои слова, чтобы мы
+to be on the same page...	говорили об одном и том же...
+Show Evidence	Показать доказательство
+^3355FFYou reveal the Handcuffs	^3355FFТы показываешь Handcuffs,
+you found in the laboratory,	найденные в лаборатории,
+and Secretary Slierre's face	и лицо секретаря Слиерр
+is instantly shadowed by a	мгновенно омрачается
+deeply troubled look.^000000	глубокой тревогой.^000000
+What's Regenschirm up to?	Что задумала Regenschirm?
+What's Wolfchev up to?	Что задумал Вольфчев?
+So... You're	Значит... Вы
+suspicious about	подозреваете
+Wolfchev's research in	исследования Вольфчева в
+the Regenschirm Laboratory?	Лаборатории Regenschirm?
+Wait, what exactly	Погодите, что именно
+do you feel suspicious	вам кажется
+about? Basically, which	подозрительным? В общем, какая
+party do you feel is most	сторона, по-вашему, больше всего
+at fault in this situation?	виновата в этой ситуации?
+Regenschirm	Regenschirm
+Mr. Wolfchev	Господин Вольфчев
+Let me assure you that	Уверяю вас, что
+Regenschirm has a strict set	у Regenschirm строгий набор
+of protocals and procedures	протоколов и процедур,
+to ensure safety and the	чтобы обеспечить безопасность и
+prevention of unnecessary	предотвратить излишнюю
+cruelty in experimentation.	жестокость в экспериментах.
+What about the creatures in Regenschirm?	А как насчёт созданий в Regenschirm?
+Creatures? I would	Созданий? Полагаю,
+guess that they're the	они —
+result of experimentation.	результат экспериментов.
+But I wouldn't know for sure.	Но наверняка я не знаю.
+I can't be sure right	Я не могу быть уверена
+now, but this looks like	сейчас, но это похоже на
+fairly concrete evidence.	довольно весомое доказательство.
+We'll send some people over	Мы немедленно пошлём людей
+to Regenschirm right away!	в Regenschirm!
+For now, your claim	Пока что ваше заявление
+merits an investigation.	заслуживает расследования.
+I'll let you know if we	Я сообщу вам, если мы
+find anything significant...	найдём что-то важное...
+Evidence...?	Доказательство...?
+seem to be carrying anything	имеете при себе ничего,
+that can be construed as proof.	что можно считать доказательством.
+I suggest you bring something that actually supports your claim.	Советую принести что-то, что действительно подтверждает ваши слова.
+If you're finished,	Если вы закончили,
+I'd like to get back on	я бы хотела вернуться к
+task. Please excuse me.	делам. Пожалуйста, простите.
+Hmm, have you come back	Хм, вы вернулись,
+to address your claim about	чтобы подтвердить своё заявление о
+Wolfchev's work? If you don't	работе Вольфчева? Если у вас нет
+have any evidence, then you	доказательств, то вам не следует
+shouldn't be making rumors...	распускать слухи...
+Hmm. I can't consider	Хм. Я не могу считать
+whatever you brought this	то, что вы принесли в этот
+time as evidence that would	раз, доказательством, которое
+allay my doubts about your	развеяло бы мои сомнения насчёт вашего
+claim. Now, if you'll excuse	заявления. А теперь, простите,
+me, I need to get back on task.	мне нужно вернуться к делам.
+Oh, I'd like to have	О, я хотела бы
+a word with you. Would	поговорить с вами. Не
+you please come back after	вернётесь ли вы,
+reducing the weight of the	уменьшив вес
+items you are carrying please?	вещей, которые несёте?
+Oh good, you're here.	О, хорошо, вы здесь.
+You were right all along.	Вы были правы с самого начала.
+In our investigation, we found	В ходе расследования мы выяснили,
+that Wolfchev was conducting	что Вольфчев проводил
+unauthorized and very dangerous	несанкционированные и очень опасные
+research. I owe you our thanks.	исследования. Я вам благодарна.
+What was he doing...?	Что он делал...?
+It turns out that Wolfchev	Оказалось, что Вольфчев
+was kidnapping weak and sick	похищал слабых и больных
+people from the slums and	людей из трущоб и
+using them as his guinea pigs.	использовал их как подопытных кроликов.
+Rest assured, he'll be punished	Будьте уверены, его накажут
+for his behavior, if not fired.	за такое поведение, если не уволят.
+I think you deserve an	Думаю, вы заслуживаете
+apology. Without your	извинений. Без вашего
+report, our corporation's	сообщения репутация нашей
+reputation could have been	корпорации могла бы
+potentially damaged. Thank you.	пострадать. Спасибо.
+Yes, there's nothing so	Да, нет ничего более
+taboo as trying to perform	запретного, чем попытки проводить
+Homunculus experiments	эксперименты Homunculus
+on people! Anyway, please	на людях! Как бы то ни было, пожалуйста,
+accept this as a token of	примите это в знак
+our gratitude, adventurer.	нашей благодарности, искатель приключений.
+Let me promise you	Позвольте пообещать вам,
+that Rekenber will ensure	что Rekenber позаботится,
+that this kind of incident	чтобы подобный случай
+will not be repeated and	не повторился, и
+we'll do everything in our	мы сделаем всё, что в наших
+power to compensate for this...	силах, чтобы это компенсировать...
+Oh, our investigation	О, расследование вашего
+of your claim is still in	заявления ещё
+progress. However, we	продолжается. Однако мы
+will let you know when any	сообщим вам, как только появится
+new developments arise.	что-то новое.
+I'm glad to know that	Я рада знать, что
+we have such proactive	у нас есть такие инициативные
+and concerned customers	и неравнодушные клиенты,
+such as yourself to support	как вы, которые поддерживают
+Please visit the Help Desk	Пожалуйста, обратитесь в Справочное бюро,
+if you have any questions about	если у вас есть вопросы о
+^3131FFThere's no trace of	^3131FFНет и следа
+that mad scientist. Only	того безумного учёного. Лишь
+his stacks of well organized	стопки его хорошо упорядоченных
+files remain here in the lab.^000000	папок остались здесь, в лаборатории.^000000
+Name: Engeod	Имя: Энгеод
+Age: XX	Возраст: XX

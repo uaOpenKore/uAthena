@@ -66671,3 +66671,603 @@ people in the slums. Beggars	людям із нетрів. Жебракам
 can't be choosers, so I'm sure	не доводиться вибирати, тож я певна,
 these jobs aren't that great.	що ці роботи не надто хороші.
 To live in the slum is to	Жити в нетрях — це
+be familiar with poverty,	знати бідність,
+disease, condemnation	хвороби, осуд
+and contempt. But we're all	і зневагу. Але ми всі
+still people, you know, so let	досі люди, знаєш, тож
+go of any of your misgivings.	облиш свої упередження.
+We're struggling just	Ми ледве
+to survive here. At the	виживаємо тут. Принаймні
+very least, please respect	поважай це. Про це,
+that. It's a fact that the	схоже, постійно забувають
+people in the rich district	люди з багатого
+seem to keep forgetting.	району.
+Well, if you need any	Що ж, якщо тобі потрібна
+help around here or have	допомога тут чи маєш
+any questions, come back	питання, повертайся
+and ask me. I get the feeling	й питай. Мені здається,
+that we'll probably meet again.	ми ще зустрінемося.
+Hey there, are	Гей, як ти,
+you feeling alright?	усе гаразд?
+[Crippled Girl]	[Дівчинка-каліка]
+Oh, thanks,	О, дякую,
+I'm fine. But...	я в порядку. Але...
+Yeah, we did.	Так, бачилися.
+You should know who	Ти вже маєш знати, хто
+I am by now. Hey, you	я. Гей, ти ж
+didn't forget, did you?	не забула, правда?
+Oh, how do I put this?	Ох, як би це сказати?
+The fever she had for the	Гарячка, що була в неї
+last few days. She's gotten	останні кілька днів. Їй
+better, but she's forgotten	покращало, але вона забула
+everything that's happened	все, що сталося
+in the past few weeks...	за останні кілька тижнів...
+Oh... Oh. I'm so	О... О. Мені так
+sorry. But maybe this	шкода. Але, може, так
+is for the best? Here,	навіть краще? Ось,
+I think you should keep	думаю, тобі варто залишити
+this pendant, though.	собі цей кулон.
+^3131ffYou place the	^3131ffТи кладеш
+old pendant	старий кулон
+into her hands.^000000	їй у руки.^000000
+^3131FFSetsu, please remember	^3131FFСецу, будь ласка, пам'ятай,
+that I'd never do anything	що я ніколи не зробив би нічого,
+to hurt you. Forgive me for	що тебе скривдить. Пробач, що
+leaving you behind. I hope	покинув тебе. Сподіваюся,
+that one day we'll meet	що колись ми знову зустрінемося,
+again, little princess.^000000	маленька принцесо.^000000
+^3131FFUntil then, I want	^3131FFА доти я хочу,
+you to be happy, okay?	щоб ти була щаслива, гаразд?
+Your brother's always	Твій брат завжди
+gonna be looking out for	наглядатиме за
+you, one way or another...^000000	тобою, так чи інакше...^000000
+[Setsu]	[Сецу]
+My brother's...	Мого брата...
+That's my brother's	Це голос мого
+voice! Brother!	брата! Брате!
+Eh? What? Whoa...	Га? Що? Ого...
+What came over me?	Що на мене найшло?
+The last thing I reme--	Останнє, що я пам'ята--
+This is awkward.	Ніяково вийшло.
+^3131ffThis would be a good	^3131ffЦе слушна нагода
+opportunity to give her the...^000000	віддати їй...^000000
+Excuse me, I can't still	Вибачте, я ще не можу
+walk but I don't cry	ходити, але я більше не
+anymore. I'm doing my best!	плачу. Я стараюся щосили!
+Hello, how are you?	Привіт, як справи?
+thanks for asking.	дякую, що питаєте.
+I'm just waiting for	Я просто чекаю на
+somebody, that's all.	одну людину, от і все.
+Show her the Pendant.	Показати їй кулон.
+Okay, have a good day.	Гаразд, гарного дня.
+Okay,	Гаразд,
+bye-bye...	бувайте...
+Um, would you have	Е-е, ти випадково не
+any idea who might	знаєш, кому міг
+have owned this pendant?	належати цей кулон?
+Oh, that's mine!	О, це мій!
+I gave it to my big brother	Я віддала його старшому брату,
+before he went away on some	перш ніж він поїхав у якесь
+sort of business trip. You must	відрядження. Ви, мабуть,
+be his friend, is that right?	його друг, правда?
+you know what...?	знаєш що...?
+Brutal Truth	Жорстока правда
+Break it to her gently	Обережно сказати їй
+...So basically, your	...Отже, загалом, твій
+brother's @lhz_ghost, oh right,	брат @lhz_ghost, а, точно,
+did I mention he was dead?	я казав, що він помер?
+Anyway, so he's not alive	Хай там як, його більше
+anymore, but his spirit or	немає серед живих, але його дух
+whatever is still around and--	чи щось таке досі тут і--
+...Dead?	...Помер?
+No! I don't believe you!	Ні! Я вам не вірю!
+He can't die! He was the	Він не може померти! Він був
+bravest and the sweetest	найхоробрішим, найлагіднішим
+and the-- Leave me alone!	і-- Дайте мені спокій!
+Oh god, get the hell away!	Боже, забирайтеся геть!
+Sheesh.	Ох.
+Don't kill the	Не вбивайте
+messenger.	гінця.
+Did you meet my	Ви зустрічали мого
+big brother...?	старшого брата...?
+My brother is a strong	Мій брат — сильна
+person, and I should be	людина, і я маю
+happy of that, because	цим тішитися, бо
+nothing could happen	з ним нічого не може
+to him.	статися.
+Um... yes. So...	Е-е... так. Тож...
+Sure, your big brother must be happy.	Звісно, твій старший брат, мабуть, щасливий.
+He'll come back sometime.	Він колись повернеться.
+You should sleep to be healthy	Тобі треба спати, щоб бути здоровою,
+once your brother returns.	коли твій брат повернеться.
+Yes! I must be okay	Так! Я маю бути в порядку
+and be able to walk when my	й уміти ходити, коли мій
+brother come.	брат прийде.
+^FF0000Tears fall from the	^FF0000Сльози котяться
+girl's face, then you...^000000	по обличчю дівчинки, і ти...^000000
+Distract her	Відволікти її
+Comfort her	Утішити її
+Oh, all of this was a play...	О, то це все була вистава...
+Y-yes a play, I was practising.	Т-так, вистава, я репетирувала.
+Ha ha~ Is it okay, isn't it?	Ха-ха~ Добре ж вийшло, правда?
+Oh, you surprised me!	О, ви мене здивували!
+Even though I didn't think	Хоча я й не думала,
+it was really my brother, you know?	що це справді мій брат, знаєте?
+I'll do my best!	Я стараюся щосили!
+I must be okay when my brother return.	Я маю бути в порядку, коли мій брат повернеться.
+He'll be very proud of me.	Він дуже мною пишатиметься.
+Yes, I'm sure of that.	Так, я певна цього.
+Crying have no use!	Плакати нема сенсу!
+You're a very pretty	Ти така гарненька
+girl to be ruining your	дівчинка, не псуй
+face with useless tears.	личко марними сльозами.
+You should do your best	Тобі треба щосили
+to be healthy for the time	старатися бути здоровою до
+your big brother return.	повернення старшого брата.
+Listen, when your brother	Слухай, коли твій брат
+return you'll celebrate in	повернеться, ви святкуватимете в
+a beautiful place.	чудовому місці.
+It's a promise then! Heh heh~	Тоді домовилися! Хе-хе~
+I hope it'll be soon!	Сподіваюся, це буде скоро!
+When I return I want you to be	Коли я повернуся, хочу, щоб ти
+able to walk. See you soon, then!	вміла ходити. До скорої зустрічі!
+I'll try hard!	Я дуже старатимуся!
+^3355FFThe door is locked.^000000	^3355FFДвері замкнені.^000000
+I'm sorry, but another	Вибачте, але в нетрях
+epidemic is starting to	починає ширитися
+spread around the slums.	нова епідемія.
+We're not going outside and we're keeping our children safe!	Ми не виходимо надвір і бережемо наших дітей!
+Not to be unfriendly,	Не хочу бути непривітним,
+but you should be careful	але вам теж варто бути
+too. The living conditions	обережним. Умови життя
+of this area aren't exactly	в цьому районі не надто
+sanitary, you know?	санітарні, знаєте?
+*Shhhzzzzzzz!*	*Шшшзззззз!*
+^FF0000...I'm sorry...	^FF0000...Мені шкода...
+......I appreciate	......Я вдячний
+that you.............^000000	тобі.............^000000
+H-huh?!	Г-га?!
+That can't be the	Це не може бути
+wind, I must be	вітер, мабуть, я знову
+hearing things again...	чую всяке...
+Wait. I thought I was	Стривай. Я думав, що
+rid of those thoughts	позбувся тих думок
+or spirits, whatever was	чи духів, що б там мене
+haunting me before. Maybe	раніше не переслідувало. Може,
+they still want me to do	вони досі хочуть, щоб я
+something for them. Hmmm...	щось для них зробив. Гм-м...
+I get the feeling that	У мене таке відчуття, що
+all of their suffering	всі їхні страждання
+is tied to the ^FF0000Rekenber	пов'язані з ^FF0000Корпорацією
+Corporation^000000 and that	Rekenber^000000 і тією
+^FF0000Regenschirm Laboratory^000000.	^FF0000Лабораторією Regenschirm^000000.
+Greetings, and welcome	Вітаємо, ласкаво просимо
+How may I be of service today?	Чим можу допомогти сьогодні?
+Building Information	Інформація про будівлю
+Corporation History	Історія корпорації
+which floor you'd like	про який поверх ви хотіли б
+to know more about.	дізнатися більше.
+B1	B1
+The ^3131FFRekenber Library^000000 can	^3131FFБібліотеку Rekenber^000000 можна
+be found at the end of the	знайти в кінці
+left hallway. Our library is	лівого коридору. Наша бібліотека —
+a great resource of innovative	чудове джерело новаторських
+ideas and information for our	ідей та інформації для наших
+system development employees.	працівників із розробки систем.
+The ^3131FFBall Room^000000, where	До ^3131FFБальної зали^000000, де
+various official events are	зазвичай проходять різні офіційні
+usually held, can be accessed	заходи, можна потрапити
+through the right hallway.	правим коридором.
+located on both sides of	розташовані обабіч
+the Help Desk to go to the	Довідкового бюро, щоб піднятися на
+Second Floor. The Second	Другий поверх. Другий
+Floor is mostly used for	поверх здебільшого використовують
+administrative purposes.	для адміністративних потреб.
+There, you can find	Там ви знайдете
+the ^3131FFConference Room^000000,	^3131FFКонференц-залу^000000,
+^3131FFSecretary's Office^000000, the	^3131FFСекретаріат^000000,
+^3131FFAuditorium^000000 and the	^3131FFАудиторію^000000 та
+^3131FFChairman's Office^000000.	^3131FFКабінет голови правління^000000.
+The first underground floor	Перший підземний поверх
+is used by ^3131FFRegenschirm^000000,	використовує ^3131FFRegenschirm^000000,
+our laboratory affiliate. For	наша дочірня лабораторія. З
+security reasons, this floor	міркувань безпеки цей поверх
+is not accessible to visitors.	закритий для відвідувачів.
+We are always doing our	Ми завжди робимо все
+best to provide the best	можливе, щоб надавати найкращі
+services to our customers.	послуги нашим клієнтам.
+Remember that Rekenber	Пам'ятайте, що Rekenber —
+is the name you can trust.	ім'я, якому можна довіряти.
+learning the history of	дізнатися історію
+our corporation, please	нашої корпорації, будь ласка,
+speak to the representative	зверніться до представника
+inside our Library. Thank you.	в нашій Бібліотеці. Дякуємо.
+Please head down	Будь ласка, пройдіть
+the hallway to the left in	лівим коридором,
+order to find our Library.	щоб знайти нашу Бібліотеку.
+Building Information.	Інформація про будівлю.
+Rekenber's Businesses	Діяльність Rekenber
+Rekenber was established	Rekenber заснували
+400 years ago, around the	400 років тому, приблизно
+same time as the foundation	тоді ж, коли й
+of the Schwaltzvalt Republic.	Республіку Schwartzvald.
+We began as the ''Zent Zerter	Ми починали як «Дослідницький центр
+Lighthal Research Center,''	Зента Зертера Лайтгала»,
+named after our first chairman.	названий на честь нашого першого голови.
+In 560 A.W. (After War), our	У 560 р. п. В. (після Війни) нашу
+organization was renamed after	організацію перейменували на честь
+our new chairman, Mr. Rekenber.	нашого нового голови, пана Rekenber.
+Mr. Rekenber expanded the	Пан Rekenber розширив
+Corporation's purposes, but	цілі Корпорації, а також
+also founded the Regenschirm	заснував Лабораторію
+Laboratory to continue this	Regenschirm, щоб продовжити
+company's original goal of	первісну мету компанії —
+scientific research.	наукові дослідження.
+In the year 700 A.W.,	У 700 р. п. В.
+^FF0000Doctor Varmunt^000000 joined	^FF0000Доктор Вармунт^000000 приєднався до
+Regenschirm. It was his work	Regenschirm. Саме його наукова
+in science that enabled the	праця дозволила
+Rekenber Corporation to grow into the nation's biggest company.	Корпорації Rekenber вирости в найбільшу компанію країни.
+In addition to merchandising,	Окрім торгівлі товарами,
+freight transport and trading,	вантажних перевезень і комерції,
+the Rekenber Corporation is	Корпорація Rekenber
+also heavily involved with	також активно займається
+providing the Airship service,	послугою повітряних кораблів,
+one of our major projects.	одним із наших головних проєктів.
+Rekenber is involved in	Rekenber займається
+almost any business that	майже будь-якою справою, яку
+you can imagine. Remember	тільки можна уявити. Пам'ятайте,
+that Rekenber is the name	що Rekenber — ім'я,
+that you can trust.	якому можна довіряти.
+about our mission statement,	про нашу місію,
+please refer to the Rekenber	будь ласка, зверніться до Путівника
+Guidebook located to my side.	Rekenber, що лежить біля мене.
+^3131FF#The Vision^000000	^3131FF#Бачення^000000
+In the pursuit of knowledge,	У пошуках знань
+Rekenber will search the	Rekenber шукатиме на
+Rune-Midgart continent for	континенті Rune-Midgart
+ancient relics. We hope to make	давні реліквії. Ми сподіваємося
+significant scientific progress by learning the secrets of the past.	досягти значного наукового поступу, пізнаючи таємниці минулого.
+By making scientific	Досягаючи наукового
+headway, we hope we can	поступу, ми сподіваємося
+improve current technologies	вдосконалити нинішні технології,
+to provide more convenient	щоб надавати зручніші
+and affordable services in	й доступніші послуги в
+the Schwaltzvalt Republic.	Республіці Schwartzvald.
+^3131FF#The Commitment^000000	^3131FF#Зобов'язання^000000
+Although magic and the	Хоча магія й
+power of the gods has always	сила богів завжди
+maintained an aura of mystery	були оповиті таємничістю
+and superstition, Rekenber hopes^FFFFFF ^3131FF to understand these forces from	й забобонами, Rekenber сподівається^FFFFFF ^3131FF зрозуміти ці сили з
+a more logical standpoint.	логічнішого погляду.
+^FF0000Our goal is to make	^FF0000Наша мета — зробити
+the lives of our customers	життя наших клієнтів
+easier and more enjoyable	легшим і приємнішим,
+by making the ancient power	зробивши давню силу
+of the gods more accessible	богів доступнішою
+by means of new technologies.	завдяки новим технологіям.
+[Wolfchev]	[Вольфчев]
+No one shall	Ніхто не сміє
+interrupt my	переривати мої
+research! If you	дослідження! Якщо ти
+dare, I'll simply...	насмілишся, я просто...
+Eat you. Eat you alive.	З'їм тебе. З'їм живцем.
+No... N-no!	Ні... Н-ні!
+Do you need any help?	Вам потрібна допомога?
+Out of my sight,	Геть з очей,
+microcephalic fool!	мікроцефальний дурню!
+Huh? You think I have	Га? Думаєш, у мене є
+the luxury of remembering	розкіш пам'ятати
+the face of every part-timer	обличчя кожного підробітника,
+I've fired? Get lost, or I'll	якого я звільнив? Іди геть, бо я
+treat you to the pain of	пригощу тебе болем
+being eaten alive!	бути з'їденим живцем!
+You again?!	Знову ти?!
+What the hell do	Якого біса тобі
+you want from me?!	від мене треба?!
+Let me speak with you.	Дозвольте поговорити з вами.
+Sorry for bothering you.	Вибачте, що потурбував.
+I don't have time to	У мене немає часу
+waste with drivel! I'm	на порожні балачки! Я
+too busy with my research!	надто зайнятий дослідженнями!
+Ah, but wait! I am collecting	А, але стривай! Я збираю
+something. Yes, bring me the	дещо. Так, принеси мені
+thing I must collect. Yes, yes.	те, що я мушу зібрати. Так, так.
+Here's a hint... It's round...	Ось підказка... Воно кругле...
+Shiny... Kids love playing games with them! Oh, I said too much!	Блискуче... Діти люблять із ним гратися! Ой, я сказав забагато!
+''Sorry?!'' Do you	«Вибачте?!» Ти
+think ''sorry'' will	думаєш, «вибачте»
+get back that precious	поверне ту дорогоцінну
+minute I've lost yelling	хвилину, яку я змарнував, кричачи
+at you?! Get the hell out!	на тебе?! Забирайся геть!
+Yes...! Beads!	Так...! Намистини!
+You brought them!	Ти їх приніс!
+You're not as dumb	Ти не такий дурний,
+as I thought you'd be!	як я думав!
+Why do you want Glass Beads?	Навіщо вам Glass Bead?
+I take that back!	Беру свої слова назад!
+You should know by	Ти вже мав би
+now that I would never	знати, що я ніколи не
+tell you why I neeeeed	скажу тобі, навіщо мені потрі-і-ібні
+these Beads. Bweh-heh!	ці Намистини. Бве-хе!
+This favor you've done	Ця послуга, яку ти зробив,
+is worth a small chat and	варта невеличкої розмови, і
+I can spare a minute or two	я можу приділити хвилину-дві
+for you inane questions. So	твоїм безглуздим питанням. Тож
+what is it you want to know?!	що ти хочеш знати?!
+Ask about hobbies	Спитати про хобі
+Ask about work	Спитати про роботу
+Hyuu~ I think you're	Хю-у~ Думаю, ти
+just a little too innocent	трохи надто невинний,
+to know about my secret	щоб знати про моє таємне
+hobby. Yes, yes, I couldn't	хобі. Так, так, я ніяк не
+tell you possibly, it'd be	можу тобі сказати, це було б
+so weird, so strange...	так дивно, так чудно...
+Oh. Oh no, oh no,	О. Ох ні, ох ні,
+I couldn't possibly...	я ніяк не можу...
+It's a-- I-It's a secret.	Це... Ц-це таємниця.
+You wouldn't want to know	Ти все одно не захочеш знати.
+anyway. Bweh-heh-heh-heh!	Бве-хе-хе-хе!
+Oh, I don't know if you	О, не знаю, чи можна
+can call it work. After all,	назвати це роботою. Зрештою,
+I do research whatever it is	я досліджую все, що
+I want. And they pay me to	хочу. І мені за це платять!
+do it! This is the best place	Це найкраще місце
+for a scientist like me, yes.	для такого вченого, як я, так.
+Now, in a perfect world,	В ідеальному світі
+my test subjects would be	мої піддослідні були б
+much more cooperative, but	набагато поступливішими, але
+I suppose I cannot blame	я, мабуть, не можу
+them. Not that I cause them	їх винуватити. Не те щоб я завдавав їм
+undue suffering or anything...	зайвих страждань чи щось таке...
+What kind of research?	Які дослідження?
+Well, I couldn't tell you	Ну, точно я тобі
+exactly. But don't you	сказати не можу. Але не
+worry, the discovery I'm	хвилюйся, відкриття, над яким я
+working on will benefit the	працюю, піде на користь
+entire world, you'll see.	усьому світу, от побачиш.
+Let's just say that once	Скажімо так: щойно
+I'm successful, I'll satisfy	я досягну успіху, я вдовольню
+one of mankind's most primal	один із найпервісніших інстинктів
+instincts, the desire to become	людства — бажання стати
+powerful and gain dominance	могутнім і панувати
+over those that are weaker.	над слабшими.
+I haven't made as much	Я просунувся не так
+progress as I'd like, but	далеко, як хотів би, але
+no matter. It's only a matter	це нічого. Це лише питання
+of experimentation! Yes, to	експериментів! Так, щоб
+make mankind stronger and	зробити людство сильнішим,
+better and more powerful and--	кращим, могутнішим і--
+Um, what are you testing on?	Е-е, а на чому ви проводите досліди?
+What do you know?	Що ти знаєш?
+I better get back to	Мені краще повернутися
+work if I wish to keep	до роботи, якщо хочу
+on schedule. I can't afford	встигнути за графіком. Я не можу
+the leisure of speaking with	дозволити собі розкіш балакати
+you any longer. Bweh heh heh!	з тобою далі. Бве-хе-хе!
+[Sueii Slierre]	[Сюї Слієрр]
+Excuse me, but you are	Перепрошую, але вам
+not allowed to be in here.	не можна тут перебувати.
+If you have questions regarding	Якщо у вас є питання щодо
+the Rekenber Corporation, I can	Корпорації Rekenber, я можу
+direct you to someone qualified	направити вас до когось, хто
+to give you an answer.	зможе вам відповісти.
+About the Slums	Про нетрі
+About Secretary Slierre	Про секретарку Слієрр
+The slums? All I know	Нетрі? Я знаю лише,
+is that this corporation	що ця корпорація
+specifically targeted that	спеціально обрала той
+area in order to provide ample	район, щоб надати чимало
+opportunity for employment.	можливостей для працевлаштування.
+I'm Sueii Slierre,	Я Сюї Слієрр,
+the personal secretary	особиста секретарка
+for the chairman of the	голови правління
+Did you have something	Ви хотіли ще щось
+else to ask? I can only	спитати? Я можу розголошувати
+divulge information that is	лише загальнодоступну
+public knowledge, but I can	інформацію, але можу
+tell you who to contact for	підказати, до кого звернутися
+more specific inquiries.	з конкретнішими запитами.
+About the Laboratory	Про Лабораторію
+About the Corporation	Про Корпорацію
+Rekenber is perhaps the	Rekenber — мабуть,
+biggest contributer of the	найбільший спонсор
+Regenschirm Laboratory.	Лабораторії Regenschirm.
+Their work will benefit the	Їхня робота піде на користь
+entire Rune-Midgard continent, hence our highly involved support.	усьому континенту Rune-Midgard, тому ми так активно їх підтримуємо.
+A representative at the	Представник у
+Help Desk will be happy	Довідковому бюро охоче
+to assist you if you have	допоможе вам, якщо у вас є
+more inquiries regarding	ще питання щодо
+the Regenschirm Laboratory.	Лабораторії Regenschirm.
+any special information	якоїсь особливої інформації
+regarding our corporation.	про нашу корпорацію.
+Why don't you ask one of	Чому б вам не спитати одного з
+our representatives at the	наших представників у
+Help Desk to learn more?	Довідковому бюро?
+You're back? I really	Ви знову тут? Я дуже
+doubt that I can be of	сумніваюся, що можу бути вам
+any assistance to you.	хоч чимось корисною.
+Wolfchev's Research	Дослідження Вольфчева
+How do you know	Звідки ви знаєте
+Wolfchev? Are you an	Вольфчева? Ви його
+acquaintance of his or...?	знайомий чи...?
+I'm a friend of his.	Я його друг.
+Oh, we're family, you know...	О, ми родичі, знаєте...
+I've heard about him before, so...	Я про нього вже чув, тож...
+Well, Wolfchev is not	Що ж, Вольфчев не лише
+only brilliant, he's also	блискучий, а й
+a respected professional.	шанований фахівець.
+He should be doing just fine.	У нього має бути все гаразд.
+Ah, you should be	А, ви маєте дуже
+very proud of Wolfchev.	пишатися Вольфчевом.
+In addition to being a	Окрім того, що він
+genius, Wolfchev is also	геній, Вольфчев ще й
+quite the professional,	справжній професіонал,
+truly a model scientist.	воістину зразковий учений.
+Ah yes, Wolfchev has	А, так, у Вольфчева
+quite the reputation. In	неабияка репутація.
+fact, he's in such high	Власне, на нього такий попит,
+demand that Regenschirm	що Regenschirm
+wants him on their staff.	хоче взяти його до штату.
+Now if you'll excuse me,	А тепер, вибачте,
+I have many task to perform,	у мене багато справ,
+so please visit our Help Desk	тож, будь ласка, зверніться до Довідкового бюро,
+if you have further inquiries.	якщо у вас є ще питання.
+Alright, I understand.	Гаразд, я розумію.
+Thank you for your	Дякую за вашу
+cooperation. As you well	співпрацю. Як ви добре
+know, the Help Desk is there	знаєте, Довідкове бюро
+to answer any of your questions regarding the Rekenber Corporation.	відповість на будь-які ваші питання щодо Корпорації Rekenber.
+I'm sorry, but please	Вибачте, але, будь ласка,
+understand that my office	зрозумійте, що мій кабінет —
+isn't the place for visitors to	не місце для відвідувачів, щоб
+submit their general inquiries.	ставити загальні питання.
+Please visit the Help Desk if	Будь ласка, зверніться до Довідкового бюро, якщо
+you have any more questions.	у вас є ще питання.
+About Wolfchev's Research	Про дослідження Вольфчева
+I couldn't tell you any	Я не можу розповісти вам
+more about Wolfchev.	більше про Вольфчева.
+But is there anything you	Але, може, вам є що
+need to tell me about him?	мені про нього сказати?
+Well, if you have something	Що ж, якщо маєте що
+to ask, be quick about it.	спитати, швидше.
+Wolfchev's Past	Минуле Вольфчева
+Wolfchev's Test Subjects	Піддослідні Вольфчева
+I remember hearing that he	Пам'ятаю, я чула, що він
+received a high recommendation	отримав чудову рекомендацію
+to work here, but specifics elude me since I don't work in Human	для роботи тут, але подробиць не пам'ятаю, бо не працюю у відділі
+Resources. There's a rumor that	кадрів. Ходять чутки, що
+he had a troubled love life...	в нього було непросте особисте життя...
+But aside from a few	Але, окрім кількох
+rumors, we really don't	чуток, ми справді не
+know much about Wolfchev's	знаємо багато про особисте
+personal life. But then again,	життя Вольфчева. Утім,
+it may be unethical to pry too	мабуть, неетично надто
+much into our employee's lives.	пхатися в життя наших працівників.
+Wolfchev's test subjects?	Піддослідні Вольфчева?
+Well, I know we have a policy	Ну, я знаю, що в нас є правило
+of using the most humane	використовувати найгуманніші
+methods depending on the	методи залежно від
+experiment. And of course, he should only be testing on animals.	експерименту. І, звісно, досліди він має ставити лише на тваринах.
+Wolfchev's research is great!	Дослідження Вольфчева чудові!
+His experiments are suspicious...	Його експерименти підозрілі...
+Yes, yes, I'd agree if	Так, так, я погодилася б, якби
+I understood science a	трохи краще розумілася
+little bit better. Now, you'll	на науці. А тепер
+have to excuse me. I've been distracted long enough as it is...	вибачте. Я й так надто довго відволікалася...
+What exactly do you mean?	Що саме ви маєте на увазі?
+Are you sure that you haven't	Ви певні, що нічого не
+misunderstood anything about	зрозуміли неправильно щодо
+Wolfchev's work? You'll need	роботи Вольфчева? Вам треба
+to illustrate your claim for us	підкріпити свої слова, щоб ми
+to be on the same page...	говорили про одне й те саме...
+Show Evidence	Показати доказ
+^3355FFYou reveal the Handcuffs	^3355FFТи показуєш Handcuffs,
+you found in the laboratory,	знайдені в лабораторії,
+and Secretary Slierre's face	і обличчя секретарки Слієрр
+is instantly shadowed by a	миттю затьмарюється
+deeply troubled look.^000000	глибокою тривогою.^000000
+What's Regenschirm up to?	Що задумала Regenschirm?
+What's Wolfchev up to?	Що задумав Вольфчев?
+So... You're	Отже... Ви
+suspicious about	підозрюєте
+Wolfchev's research in	дослідження Вольфчева в
+the Regenschirm Laboratory?	Лабораторії Regenschirm?
+Wait, what exactly	Стривайте, що саме
+do you feel suspicious	вам здається
+about? Basically, which	підозрілим? Загалом, яка
+party do you feel is most	сторона, на вашу думку, найбільше
+at fault in this situation?	винна в цій ситуації?
+Regenschirm	Regenschirm
+Mr. Wolfchev	Пан Вольфчев
+Let me assure you that	Запевняю вас, що
+Regenschirm has a strict set	Regenschirm має суворий набір
+of protocals and procedures	протоколів і процедур,
+to ensure safety and the	щоб забезпечити безпеку й
+prevention of unnecessary	запобігти зайвій
+cruelty in experimentation.	жорстокості в експериментах.
+What about the creatures in Regenschirm?	А як щодо створінь у Regenschirm?
+Creatures? I would	Створінь? Гадаю,
+guess that they're the	вони —
+result of experimentation.	результат експериментів.
+But I wouldn't know for sure.	Але напевно я не знаю.
+I can't be sure right	Я не можу бути певна
+now, but this looks like	зараз, але це схоже на
+fairly concrete evidence.	досить вагомий доказ.
+We'll send some people over	Ми негайно надішлемо людей
+to Regenschirm right away!	до Regenschirm!
+For now, your claim	Поки що ваша заява
+merits an investigation.	заслуговує на розслідування.
+I'll let you know if we	Я повідомлю вам, якщо ми
+find anything significant...	знайдемо щось важливе...
+Evidence...?	Доказ...?
+seem to be carrying anything	маєте при собі нічого,
+that can be construed as proof.	що можна вважати доказом.
+I suggest you bring something that actually supports your claim.	Раджу принести щось, що справді підтверджує ваші слова.
+If you're finished,	Якщо ви закінчили,
+I'd like to get back on	я хотіла б повернутися до
+task. Please excuse me.	справ. Будь ласка, вибачте.
+Hmm, have you come back	Гм, ви повернулися,
+to address your claim about	щоб підтвердити свою заяву про
+Wolfchev's work? If you don't	роботу Вольфчева? Якщо у вас немає
+have any evidence, then you	доказів, то вам не слід
+shouldn't be making rumors...	поширювати чутки...
+Hmm. I can't consider	Гм. Я не можу вважати
+whatever you brought this	те, що ви принесли цього
+time as evidence that would	разу, доказом, який
+allay my doubts about your	розвіяв би мої сумніви щодо вашої
+claim. Now, if you'll excuse	заяви. А тепер, вибачте,
+me, I need to get back on task.	мені треба повернутися до справ.
+Oh, I'd like to have	О, я хотіла б
+a word with you. Would	поговорити з вами. Чи
+you please come back after	не повернетеся ви,
+reducing the weight of the	зменшивши вагу
+items you are carrying please?	речей, які несете?
+Oh good, you're here.	О, добре, ви тут.
+You were right all along.	Ви мали рацію від самого початку.
+In our investigation, we found	Під час розслідування ми з'ясували,
+that Wolfchev was conducting	що Вольфчев проводив
+unauthorized and very dangerous	несанкціоновані й дуже небезпечні
+research. I owe you our thanks.	дослідження. Я вам вдячна.
+What was he doing...?	Що він робив...?
+It turns out that Wolfchev	Виявилося, що Вольфчев
+was kidnapping weak and sick	викрадав слабких і хворих
+people from the slums and	людей із нетрів і
+using them as his guinea pigs.	використовував їх як піддослідних кроликів.
+Rest assured, he'll be punished	Будьте певні, його покарають
+for his behavior, if not fired.	за таку поведінку, якщо не звільнять.
+I think you deserve an	Думаю, ви заслуговуєте
+apology. Without your	на вибачення. Без вашого
+report, our corporation's	повідомлення репутація нашої
+reputation could have been	корпорації могла б
+potentially damaged. Thank you.	постраждати. Дякую.
+Yes, there's nothing so	Так, немає нічого більш
+taboo as trying to perform	забороненого, ніж спроби проводити
+Homunculus experiments	експерименти Homunculus
+on people! Anyway, please	на людях! Хай там як, будь ласка,
+accept this as a token of	прийміть це на знак
+our gratitude, adventurer.	нашої вдячності, шукачу пригод.
+Let me promise you	Дозвольте пообіцяти вам,
+that Rekenber will ensure	що Rekenber подбає,
+that this kind of incident	щоб такий випадок
+will not be repeated and	не повторився, і
+we'll do everything in our	ми зробимо все, що в наших
+power to compensate for this...	силах, щоб це компенсувати...
+Oh, our investigation	О, розслідування вашої
+of your claim is still in	заяви ще
+progress. However, we	триває. Однак ми
+will let you know when any	повідомимо вам, щойно з'явиться
+new developments arise.	щось нове.
+I'm glad to know that	Я рада знати, що
+we have such proactive	в нас є такі ініціативні
+and concerned customers	й небайдужі клієнти,
+such as yourself to support	як ви, що підтримують
+Please visit the Help Desk	Будь ласка, зверніться до Довідкового бюро,
+if you have any questions about	якщо у вас є питання про
+^3131FFThere's no trace of	^3131FFНемає й сліду
+that mad scientist. Only	того божевільного вченого. Лише
+his stacks of well organized	стоси його добре впорядкованих
+files remain here in the lab.^000000	тек лишилися тут, у лабораторії.^000000
+Name: Engeod	Ім'я: Енгеод
+Age: XX	Вік: XX
