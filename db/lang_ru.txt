@@ -49271,3 +49271,902 @@ You lost the notes!!?	Ты потерял блокнот!!?
 Sigh...	Эх...
 What's done has been done.	Что сделано, то сделано.
 I'll give you a new one.	Я дам тебе новый.
+Take it easy...	Береги себя...
+Oh! You're done with the investigation?	О! Ты закончил разведку?
+You must be tired, go take a rest.	Ты, наверное, устал, иди отдохни.
+I'll go prepare new notes.	Я пойду подготовлю новый блокнот.
+You can just go investigate again for me.	Можешь просто снова пойти на разведку для меня.
+May I take a look at the notes first?	Можно сначала взглянуть на записи?
+ - Bazett is reading the detailed contents - 	 - Базетт читает подробное содержимое -
+ - He seems to be captivated. - 	 - Кажется, он увлёкся. -
+ - It's better if I leave him alone. - 	 - Лучше оставить его в покое, -
+ - So he can finish. - 	 - чтобы он дочитал. -
+Mm...there are actually such things?!	М-м...правда есть такие вещи?!
+Mm...I see, I see.	М-м...понятно, понятно.
+Even though the content is simple, it's well organized and interesting.	Хоть содержимое и простое, оно хорошо упорядочено и интересно.
+You've done well.	Ты хорошо поработал.
+You must be exhausted. Go take a rest. We'll continue tomorrow.	Ты, наверное, измотан. Иди отдохни. Продолжим завтра.
+Ah... this isn't much, but it's a coin that the giants use.	А... это немного, но это монета, которой пользуются великаны.
+Maybe you can buy something from them with this.	Может, купишь у них что-нибудь за неё.
+You must be exhausted. Go take a rest, we'll continue tomorrow.	Ты, наверное, измотан. Иди отдохни, продолжим завтра.
+Oops, it's dangerous, almost broken.	Ой, опасно, почти сломалось.
+I should hurry to change it...otherwise.	Нужно скорее заменить...иначе.
+Ah....here.....um...	А....вот.....э-э...
+Nothing!!	Ничего!!
+You are an outsider.	Ты чужак.
+I was suprised by your voice.	Твой голос меня напугал.
+Yes, sorry to startle you.	Да, прости, что напугал.
+Haha, it's ok.	Ха-ха, ничего.
+Recently I heard about people like you but it's the first time I've actually met one.	Недавно я слышал о таких, как ты, но вижу впервые.
+You speak our language pretty good.	Ты довольно хорошо говоришь на нашем языке.
+Ah...anyway..you look like you're having some trouble. What happened?	А...как бы то ни было..похоже, у тебя какая-то беда. Что случилось?
+Are you sure? Fate has to have brought us together for a reason.	Ты уверен? Судьба, наверное, свела нас не просто так.
+Tell me~	Расскажи~
+Frankly...	Честно говоря...
+The screw is too old to use to fix the tent, so I should change it before it breaks.	Винт, держащий палатку, слишком старый, нужно заменить, пока не сломался.
+I can't leave so I'm just waiting for my friend to pass by to help me.	Я не могу уйти, так что просто жду, пока мимо пройдёт друг и поможет.
+No~that's alright. We just met so I can't ask you for a favor.	Нет~не надо. Мы только что познакомились, я не могу просить тебя об услуге.
+That's ok! We can help each other!	Ничего! Мы можем помогать друг другу!
+- Suddenly there is a screeching sound as the screw breaks -	- Вдруг слышен скрежет: винт ломается -
+Ugh!!!	Ох!!!
+**Sigh**	**Вздыхает**
+Well that's that!	Ну вот и всё!
+Anyway my name is ^0000FFGill^000000.	Как бы то ни было, меня зовут ^0000FFГилл^000000.
+[Gill]	[Гилл]
+I need something to fix the tent with, if you can get^0000FF 30 Horn of Hillslion^000000, I can make them into sturdy enough screws.	Мне нужно чем-то починить палатку. Если достанешь^0000FF 30 Horn of Hillslion^000000, я сделаю из них достаточно крепкие винты.
+Sorry, again for making you do this but I will be waiting here for you.	Ещё раз прости, что заставляю тебя это делать, но я буду ждать тебя здесь.
+You helped me collect all of the Horns of Hillslion?	Ты помог собрать все Horn of Hillslion?
+It's all because of you, we are able to prevent anything disastrous.	Только благодаря тебе мы смогли предотвратить беду.
+Sorry, again for making you do this but I will be waiting here for you to bring back the^0000FF 30 Horn of Hillslions.^000000.	Ещё раз прости, что заставляю тебя это делать, но я буду ждать здесь, пока ты принесёшь^0000FF 30 Horn of Hillslion.^000000.
+This is too dangerous, it's become too loose...	Это слишком опасно, он слишком расшатался...
+It must be replaced soon...	Его нужно скоро заменить...
+Ah... see here...	А... вот...
+Nevermind. Nothing.	Неважно. Ничего.
+You don't have to be like this.	Не надо так.
+You are one of the strange race, aren't you?	Ты из той странной расы, да?
+To suddenly hear you speak our language gave me a bit of a shock.	Вдруг услышать, как ты говоришь на нашем языке, было для меня небольшим шоком.
+Since I'm travelling here, so I thought I'd need it...	Я здесь путешествую, так что подумал, что мне это понадобится...
+Haha, is that so?	Ха-ха, вот как?
+I've heard of the rumour that your race exists, but I've never seen one before.	Я слышал слухи, что ваша раса существует, но никогда не видел.
+And to think you can speak our language. Interesting.	И подумать только, ты говоришь на нашем языке. Интересно.
+Ah...but just a moment ago, you were having a hard time with something. Is something wrong?	А...но только что ты с чем-то мучился. Что-то не так?
+Ah~ It must be fate that we met~	А~ Это, наверное, судьба, что мы встретились~
+You can just tell me.	Можешь просто мне рассказать.
+The screw that is used to keep our tent in place is rusting away... we must get a new one.	Винт, держащий нашу палатку, ржавеет... нужен новый.
+But I can't leave this place, so I was waiting for someone to pass by.	Но я не могу уйти отсюда, так что ждал, пока кто-то пройдёт мимо.
+And you just happened to talk to me. I thought you were someone from our tribe.	А тут как раз ты со мной заговорил. Я думал, ты из нашего племени.
+No, it's alright. We just met, so I don't want to trouble you.	Нет, не надо. Мы только что познакомились, не хочу тебя беспокоить.
+Don't worry about it! Life is all about helping eachother, don't you think so?	Не беспокойся! Жизнь — это взаимопомощь, разве нет?
+ - While the disagreement is taking place, - 	 - Пока идёт спор, -
+ - The screw that has held its ground til now - 	 - Винт, который до сих пор держался, -
+ - Finally gives in and breaks in half. - 	 - Наконец поддаётся и ломается пополам. -
+Ah!!!	А!!!
+I can't just care about pride now.	Сейчас не до гордости.
+Let me introduce myself, I am ^0000FFGill^000000.	Позволь представиться, я ^0000FFГилл^000000.
+I need a screw to stablize our tent, and it can be found from the ^0000FFHillslion^000000 monster.	Мне нужен винт, чтобы закрепить нашу палатку, а его можно добыть с монстра ^0000FFHillslion^000000.
+Please help me collect ^0000FF30 Horns of Hillslion^000000, and that should be enough for now.	Пожалуйста, помоги собрать ^0000FF30 Horn of Hillslion^000000, пока что этого хватит.
+I'm really sorry, so please hurry.	Мне правда жаль, так что, пожалуйста, поторопись.
+Making you do something like this, I feel ashamed.	Мне стыдно, что заставляю тебя такое делать.
+You're here again?	Ты снова здесь?
+Talking with someone occasionally is quite relaxing.	Иногда поговорить с кем-то довольно приятно.
+Ehahdie O Ehai	Ehahdie O Ehai
+Ohek Hekdh I dkek	Ohek Hekdh I dkek
+Ohehp Qe Tehdhah	Ohehp Qe Tehdhah
+Ehaodke Thdieqak Khehdi	Ehaodke Thdieqak Khehdi
+PHhdkel	PHhdkel
+Thhdqdcczk U dheagelokd dok	Thhdqdcczk U dheagelokd dok
+- You can't understand what he's saying. - 	- Ты не понимаешь, что он говорит. -
+There's something strange here.	Здесь что-то странное.
+Maybe that device can be controlled from here.	Может, этим устройством можно управлять отсюда.
+Try to control.	Попробовать управлять.
+Don't try to control it.	Не пытаться управлять.
+You press the device buttons and it suddenly becomes dark.	Ты нажимаешь кнопки устройства, и вдруг становится темно.
+You decide to leave it alone.	Ты решаешь не трогать его.
+The device has already been activated.	Устройство уже активировано.
+You must wait for the controls to reset.	Нужно подождать, пока управление сбросится.
+There's a controllable device here.	Здесь есть устройство, которым можно управлять.
+You might be able to control that device from here.	Возможно, отсюда можно управлять тем устройством.
+Control.	Управлять.
+Seems to have been started.	Похоже, запустилось.
+The device is now on.	Устройство включено.
+Panels have appeared across the ledge.	Через выступ появились панели.
+You decide not to control the device.	Ты решаешь не управлять устройством.
+Enter password.	Введите пароль.
+Reset Puzzle?	Сбросить головоломку?
+Puzzle reset	Головоломка сброшена
+Invalid.	Недействительно.
+[Kain Himere]	[Каин Химере]
+Here it is!	Вот оно!
+A few days ago, a customer from Einbroch left this on the Airship. He contacted us later to let us know that he can't come back to the Airship to get it.	Несколько дней назад клиент из Einbroch оставил это на Воздушном корабле. Позже он связался с нами и сообщил, что не может вернуться на Воздушный корабль забрать это.
+His name is Defru Ark. Currently, he's staying at the Einbroch Hotel. Would you be willing to deliver this for me?	Его зовут Дефру Арк. Сейчас он живёт в Отеле Einbroch. Не доставишь ли ты это для меня?
+It's a strange favor to ask, but I'll pay you back as soon as you return.	Странная просьба, но я отблагодарю, как только ты вернёшься.
+^3355FFKain Himere has given you a small box.^000000	^3355FFКаин Химере дал тебе маленькую коробку.^000000
+Welcome to the Airship. If you have any questions or need any assistnace, please don't hesisitate to let me or one of the other crewman know.	Добро пожаловать на Воздушный корабль. Если у вас есть вопросы или нужна помощь, не стесняйтесь обратиться ко мне или к кому-то ещё из экипажа.
+About the Airship...	О Воздушном корабле...
+Leave a Comment	Оставить отзыв
+Is this your first time flying? Hahaha, I understand how nervous you might be since I used to feel the same way.	Вы впервые летите? Ха-ха-ха, понимаю, как вы волнуетесь, я и сам когда-то так себя чувствовал.
+Our country has made rapid progress in the field of science. Scientific advances have obviously affected our way of life, sort of like how magic improved life in Rune-Migarts.	Наша страна стремительно продвинулась в науке. Научные достижения, конечно, повлияли на наш образ жизни, примерно как магия улучшила жизнь в Rune-Midgarts.
+In the Schwaltzwald Republic, we have many scholars who've invented a ship that can fly between towns.	В Республике Schwartzwald много учёных, которые изобрели корабль, летающий между городами.
+It's powered through just a little piece from the Heart of Ymir. This flying ship is a source of pride and joy for our nation.	Он работает на крошечном кусочке Heart of Ymir. Этот летающий корабль — гордость и радость нашего народа.
+Is there any other transportation?	Есть ли другой транспорт?
+Weeeell, there's a train that runs between Einbech and Einbroch. But other than that, I guess you'd have to walk. Hahahaha~	Ну-у-у, между Einbech и Einbroch ходит поезд. А кроме него, наверное, придётся идти пешком. Ха-ха-ха~
+You wish to leave	Желаете оставить
+a comment about our	отзыв о нашем
+service? Tell me your	обслуживании? Скажите
+message and I'll report	сообщение, и я передам
+it to the higher ups.	его руководству.
+To cancel, press '0'.	Чтобы отменить, нажмите «0».
+Ah, well, if you	А, что ж, если у вас
+have any helpful criticism about our service, feel free to leave me with your comments at any time.	есть полезные замечания о нашем обслуживании, оставляйте мне свои отзывы когда угодно.
+I see. Well, I'll	Понятно. Что ж, я
+send your message	отправлю ваше сообщение
+to my superiors as	моему руководству
+soon as possible.	как можно скорее.
+Make a remark	Оставить замечание
+You want to hear more	Хотите услышать больше
+about the Airship? Hmm, I don't know too many stories that I could tell you.	о Воздушном корабле? Хм, я знаю не так много историй, которые мог бы рассказать.
+Well, it's rumored that this really huge corporation runs this Airship. Supposedly, they've got their hands in all sorts of enterprises.	Что ж, говорят, этим Воздушным кораблём управляет очень большая корпорация. Наверное, у неё руки во всевозможных делах.
+Since the Airships are our form of national transportation, I guess that corporation makes a lot of money. Good news for them, huh?	Поскольку Воздушные корабли — наш национальный транспорт, наверное, та корпорация зарабатывает кучу денег. Хорошо для неё, да?
+You must really want to know all about the Airship, don't you? I'm sorry, but I don't know much more than what I've already told you.	Вы, наверное, очень хотите знать всё о Воздушном корабле, да? Простите, но я знаю не больше, чем уже рассказал.
+I guess if you'd want to know more, you should study to become a Sage in Juno and do your own Airship research...	Наверное, если хотите знать больше, вам стоит выучиться на Мудреца в Juno и самому исследовать Воздушный корабль...
+E-excuse me...	П-простите...
+What the hell...?	Что за чертовщина...?
+Oh, no there's no	О, нет, не нужно
+need to apologize. I've kept you long enough as it is. I hope you travel safely, adventurer.	извиняться. Я и так вас задержал. Счастливого пути, искатель приключений.
+I'm sorry, it's	Простите, это
+a long story.	долгая история.
+But... if you understand me, thanks a lot to listen my story.	Но... если вы меня понимаете, большое спасибо, что выслушали мою историю.
+Oh alright.	О, ладно.
+I might as well	Могу уж и
+get this off my chest.	излить душу.
+I guess my story begins	Наверное, моя история началась,
+when I was a very young man...	когда я был совсем молодым...
+I used to be a miner in Einbech, a small mining town beside of Einbroch. I was hot-blooded and short-tempered.	Я был шахтёром в Einbech, маленьком шахтёрском городке возле Einbroch. Я был горяч и вспыльчив.
+But working with my friends and staking our lives on our mining picks brought me peace of mind. It was good, hard work.	Но работа с друзьями, когда мы ставили жизнь на свои кирки, дарила мне душевный покой. Это был хороший, тяжёлый труд.
+The lode of Einvech is so huge, it even connects to Mount Mjolnir in Rune-Midgard. It's full of ores and that lode used to be everything to our little town...	Рудная жила Einbech такая огромная, что тянется до Mount Mjolnir в Rune-Midgard. Она полна руды, и эта жила была всем для нашего городка...
+Then the factories started popping up. All the ores were mined were moved to those factories, and the smokestacks never stopped churning.	А потом начали появляться фабрики. Всю добытую руду везли на те фабрики, и трубы никогда не переставали дымить.
+More miners moved to the factories and the work got a little lonelier. But I kept at it-- I loved working on the land that much.	Всё больше шахтёров переходило на фабрики, и работа становилась одинокой. Но я держался — так сильно я любил работать на земле.
+But then, the accident happened and I couldn't use my right arm the way I used to. So I had to quit my job as a miner...	Но потом случилась авария, и я уже не мог пользоваться правой рукой, как раньше. Так что пришлось оставить шахтёрскую работу...
+I felt horrible when it happened. That was the worst time in my life...	Мне было ужасно, когда это случилось. Это было худшее время в моей жизни...
+Right after I quit mining, I was deeply depressed. I couldn't think of life without mining and suffered from depression.	Как только я оставил шахту, я глубоко упал духом. Я не представлял жизни без шахты и страдал от депрессии.
+I pretty much lost my enthusiasm for life. I started turning to drink and away from my family. It was such a stupid thing to do.	Я почти потерял вкус к жизни. Начал пить и отдаляться от семьи. Какая же это была глупость.
+My wife was so supportive. Even though I spent my days drinking, so took on a job and tried her best to sooth my sorrow.	Моя жена меня так поддерживала. Хоть я целыми днями пил, она устроилась на работу и изо всех сил старалась унять мою печаль.
+^666666*Sob*^000000	^666666*Всхлип*^000000
+I only realized how much I made her suffer after she died.	Я понял, как заставил её страдать, только когда она умерла.
+Then it was me and just my daughter. I had to leave her behind with a neighbor while I tried to find work and inner peace.	Тогда остались только я и дочь. Мне пришлось оставить её у соседей, пока я искал работу и душевный покой.
+I wandered from town to town and lived a pretty wild life before I could pick myself back up again.	Я скитался от города к городу и жил довольно беспутно, пока не смог снова встать на ноги.
+Finally, I became a crewman on this Airship. It's been twenty years... I can't even remember my daughter's name.	В итоге я стал членом экипажа этого Воздушного корабля. Прошло двадцать лет... Я даже не помню имени своей дочери.
+Where is she by now?	Где она теперь?
+I went to the house where my neighbor lived, but they're not there anymore. But it's not like I deserve to see her again...	Я ходил в дом, где жили соседи, но их там уже нет. Да и не заслуживаю я снова её увидеть...
+^666666*Sob*^000000 I've lived such a terrible life! But thank you for listening to me.	^666666*Всхлип*^000000 Я прожил такую ужасную жизнь! Но спасибо, что выслушали.
+I'm sorry that you had to hear all of that. Now tell me, where are you headed?	Простите, что вам пришлось всё это слушать. А теперь скажите, куда вы направляетесь?
+By the way, where are you heading to?	Кстати, куда вы направляетесь?
+Einbroch	Einbroch
+Juno	Juno
+I'm heading	Я направляюсь
+to Einbroch.	в Einbroch.
+Perfect...!	Отлично...!
+Now, let me find	Сейчас найду
+that thing. Hold on...	ту вещь. Минутку...
+to Juno.	в Juno.
+Ah, I see...	А, понятно...
+There was something	Была вещь, которую
+I needed sent to Einbroch. Anyway, I hope you have a good trip. Oh, and thanks for listening.	мне нужно было передать в Einbroch. Как бы то ни было, счастливого пути. О, и спасибо, что выслушали.
+Oh, how are you?	О, как дела?
+Right, there's a favor I have to ask of you. Where are you heading?	Точно, у меня к вам просьба. Куда вы направляетесь?
+I am heading to Juno.	Я направляюсь в Juno.
+I needed sent to Einbroch. If you're not going there, then don't worry about it.	мне нужно было передать в Einbroch. Если вы туда не летите, не обращайте внимания.
+Oh hello!	О, привет!
+Things are a little busy right now, but did you delive-- Oh! Wait, mister!	Сейчас немного суматоха, но вы достав... О! Подождите, господин!
+^3355FFKain seems too busy to speak to you right now...^000000	^3355FFКаин, похоже, сейчас слишком занят, чтобы с тобой говорить...^000000
+Welcome back to the Airship. So did you deliver that little box safely?	С возвращением на Воздушный корабль. Так вы благополучно доставили ту маленькую коробку?
+No, unfortunately. He was away when I got there. Let me give this box back to you.	Нет, к сожалению. Когда я пришёл, его не было. Возвращаю вам коробку.
+What should I do now? Oh well, sorry for putting you through so much trouble.	Что же мне теперь делать? Ну что ж, простите, что доставил вам столько хлопот.
+Do you know 'Miner's Song?'	Вы знаете «Песню шахтёра»?
+Do you remember 'Tarsha?'	Вы помните «Таршу»?
+'Miner's Song...'	«Песня шахтёра...»
+I miss that singing that at the mines. It was my very favorite when I was young.	Скучаю по тому пению в шахтах. Это была моя самая любимая песня в молодости.
+I think that when I used to sing it, my daughter would run to me and sing along. Yeah...	Кажется, когда я её пел, дочь подбегала ко мне и подпевала. Да...
+T-Tarsha?	Т-Тарша?
+Why is that name	Почему это имя
+so familiar...?	такое знакомое...?
+I met a little girl in Einbroch who was singing 'Miner's Song.' Apparently, her mother, Tarsha, taught it to her.	Я встретил в Einbroch девочку, которая пела «Песню шахтёра». Похоже, её научила мама, Тарша.
+But usually only	Но обычно эту песню
+miners know that	знают только
+song. What does this	шахтёры. При чём здесь
+have to do with me?	я?
+Well, Tarsha remembers her father singing her song, so it's possible that ^000066he^000000 was a miner. And since her father disappeared years ago...	Ну, Тарша помнит, как отец пел ей эту песню, так что, возможно, ^000066он^000000 был шахтёром. А поскольку её отец много лет назад пропал...
+Poor girl...!	Бедняжка...!
+Her father	Отец
+just left her?	просто её бросил?
+Why, she's just like...	Да она же совсем как...
+Sweet Christ...	Боже милостивый...
+The miner who taught Tarsha that song might have been ^0000FFme^000000.	Шахтёром, научившим Таршу этой песне, мог быть ^0000FFя^000000.
+I guess we can't be too sure for now. Do you have anything that might prove you're Tarsha's father?	Наверное, пока что нельзя быть уверенными. У вас есть что-то, что докажет, что вы отец Тарши?
+Ehhmmm...	Э-э-м...
+Before I left town, I buried some of my stuff ^3131FFunderneath a tree in Einbech^000000. I can't remember where, but I did bury my wife's journal with my things.	Прежде чем покинуть город, я закопал некоторые свои вещи ^3131FFпод деревом в Einbech^000000. Не помню где, но с вещами я закопал дневник жены.
+Since she kept track of everything, I think there'd be something about our daughter in there. I'm sorry, but I can't leave the Airship.	Она всё записывала, так что, думаю, там должно быть что-то о нашей дочери. Простите, но я не могу покинуть Воздушный корабль.
+Would be so kind as to help me by finding that journal and seeing if Tarsha is my daughter?	Не будете ли так добры помочь мне найти тот дневник и выяснить, моя ли дочь Тарша?
+My wife's journal is buried ^3131FFunderneath a tree in Einbech^000000. Please find it and see if Tarsha is my daughter.	Дневник жены закопан ^3131FFпод деревом в Einbech^000000. Пожалуйста, найдите его и выясните, моя ли дочь Тарша.
+^3355FFYou better fulfill Kain's request to find his wife's journal in Einbech before you speak to him again.^000000	^3355FFЛучше выполни просьбу Каина найти дневник его жены в Einbech, прежде чем снова с ним говорить.^000000
+^3355FFYou gave Kain his wife's journal and told him that Tarsha really is is daughter, and currently has a job in Einbech.^000000	^3355FFТы отдал Каину дневник его жены и сказал, что Тарша действительно его дочь и сейчас работает в Einbech.^000000
+^3355FFKain's eyes welled with tears as he trembled with joy.^000000	^3355FFГлаза Каина наполнились слезами, он дрожал от радости.^000000
+She must have	Ей, наверное,
+had a hard time...	было тяжело...
+But she doesn't	Но она меня
+hate me at all.	совсем не ненавидит.
+Rashelle?	Рашель?
+Can you see me?	Ты меня видишь?
+Can I be this happy?	Неужели я могу быть таким счастливым?
+I'm so sorry, my love...	Мне так жаль, любимая...
+Thank you for all of your help, youngster. And please take this as a token of my gratitude.	Спасибо за всю твою помощь, юноша. И, пожалуйста, прими это в знак моей благодарности.
+I know this isn't much, but please understand that it's all I can give you. God bless you for your all your help!	Знаю, это немного, но, пожалуйста, пойми, это всё, что я могу тебе дать. Да благословит тебя Бог за всю твою помощь!
+^3355FFHmmm...	^3355FFХм...
+It would be better if you approached Kain and bring the Doodled Letter that you received.^000000	Лучше подойти к Каину и принести Разрисованное Письмо, которое ты получил.^000000
+Oh, how are you	О, как ты
+lately, my friend?	в последнее время, друг?
+I've been doing great,	У меня всё отлично,
+especially since you've	особенно с тех пор как ты
+helped me find my daughter.	помог мне найти дочь.
+Enjoy your travels~	Наслаждайся странствиями~
+^3355FFNo one's here!^000000	^3355FFЗдесь никого нет!^000000
+This must be the room...	Наверное, это та комната...
+But where the hell is he?	Но где же он, чёрт возьми?
+I can't just leave this stuff here if he won't come back.	Не могу же я просто оставить здесь эти вещи, если он не вернётся.
+I guess I can	Наверное, я могу
+just give this	просто вернуть это
+back to Kain.	Каину.
+[Elle Cherno]	[Эль Черно]
+Let's get to work	За работу,
+fear-less comraaades~!	бесстрашные товари-и-ищи~!
+Do our best! Nothing	Сделаем всё возможное! Ничто
+can stop us, lads~!	нас не остановит, ребята~!
+What are you singing?	Что ты поёшь?
+I like this song lots!	Я очень люблю эту песню!
+Especially when I yell	Особенно когда кричу
+out 'comrades!'	«товарищи!»
+This...?	Эту...?
+It's the Miner's Song!	Это «Песня шахтёра»!
+Daddy doesn't like it too much, but mommy likes it a lot and she sings it too!	Папе она не очень нравится, а маме очень, и она тоже её поёт!
+I think my mommy remembers something about this song. I think it's something sad.	Кажется, мама что-то помнит об этой песне. Кажется, что-то грустное.
+Jus' today she heard it and she looked like she was going to cry. ^333333*Gasp!*^000000 Do you think she's sick?!	Только сегодня она её услышала и чуть не заплакала. ^333333*Ах!*^000000 Думаешь, она заболела?!
+Oh no! Hey, you're a grownup! Can see if my mommy is sick for me? Please?	Ой нет! Слушай, ты же взрослый! Можешь посмотреть, не больна ли моя мама? Пожалуйста?
+Our house is behind the Hotel. So can see my mommy and tell me if she's not feeling good?	Наш дом за Отелем. Можешь навестить маму и сказать мне, не плохо ли ей?
+Our house is	Наш дом
+right behind	прямо за
+the Hotel. Will	Отелем. Ты
+you go and see	сходишь навестить
+my mommy for me?	мою маму?
+You saw my grandpa?	Ты видел моего дедушку?
+You're his friend,	Ты ведь его друг,
+right? A-are you	да? Т-ты
+gonna see him later?	потом с ним увидишься?
+I made something for him. I don't know how to write, but I made this letter as best I can. Will you promise to give this to him for me? Please?	Я кое-что для него сделала. Я не умею писать, но сделала это письмо, как смогла. Обещаешь передать его от меня? Пожалуйста?
+^3355FFElle put a big	^3355FFЭль положила тебе в
+doodled message	руку большое
+in your hand.^000000	разрисованное письмо.^000000
+Hey! I have something to give you, but you have too much stuff already. Will you come back later?	Эй! Мне нужно тебе кое-что дать, но у тебя уже слишком много вещей. Придёшь позже?
+[Theo Cherno]	[Тео Черно]
+You are very kind.	Ты очень добр.
+that you can find	что ты можешь найти
+her father? Oh...!	её отца? О...!
+You're a godsend!	Тебя нам послали небеса!
+I'm so happy	Я так рад
+for my wife.	за свою жену.
+how to thank you.	как тебя благодарить.
+Shall we talk	Поговорим
+later? I'm pretty	позже? Я сейчас довольно
+busy trying to fix	занят: пытаюсь починить
+this thing at the moment.	эту штуку.
+[Tarsha Cherno]	[Тарша Черно]
+Although these contraptions aren't worth showing off, we've put a lot of work into inventing these machines.	Хотя этими устройствами нечем хвастаться, мы вложили много труда в эти машины.
+Ma'am, you have a scar on your shoulder. Is that from an accident?	Госпожа, у вас шрам на плече. Это от аварии?
+Oh this...?	О, это...?
+It's from years ago.	Это давняя история.
+I guess I was quite	Наверное, я была той ещё
+the trouble maker to	сорвиголовой для
+the people who raised me.	людей, которые меня вырастили.
+You see, I lose my parents when I was very young. It was only later that I realized that I was raised by foster parents.	Видите, я потеряла родителей совсем маленькой. Лишь потом я поняла, что меня вырастили приёмные родители.
+My foster-mother told me that my real mother died long ago, but no one's sure if my real father is still alive.	Приёмная мать говорила, что моя настоящая мать давно умерла, но никто не знает, жив ли мой настоящий отец.
+I tried my best to make my foster-mother happy, but sadly, I was too hot headed and rebellious.	Я изо всех сил старалась делать приёмную мать счастливой, но, к сожалению, была слишком вспыльчивой и непокорной.
+In the end, I left home and studied mechanics. That's how I met my husband. Meeting him is the greating thing that's ever happened to me!	В итоге я ушла из дома и изучала механику. Так я и встретила мужа. Встреча с ним — лучшее, что со мной случалось!
+By the way,	Кстати,
+I heard your	я слышал, как ваша
+daughter singing	дочь пела
+some sort of Miner's Song.	какую-то «Песню шахтёра».
+why that she likes	почему ей нравится
+such a robust song	такая грубая мужская
+for men! Haha, this	песня! Ха-ха, это
+is all your fault, Tarsha.	всё твоя вина, Тарша.
+Hoho.	Хо-хо.
+I was too young to remember it clearly, but I'm sure my real father loved that song.	Я была слишком мала, чтобы хорошо это помнить, но уверена, что мой настоящий отец любил ту песню.
+I barely recall that he used to sing it while cleaning our old house. Yes, I don't remember what he looked like, but he must have been a miner.	Едва припоминаю, что он пел её, убирая наш старый дом. Да, я не помню, как он выглядел, но, наверное, он был шахтёром.
+A miner...?	Шахтёром...?
+(Wait, that crewman, Kain Himere! He's a miner who lost his daughter!)	(Погоди, тот член экипажа, Каин Химере! Он шахтёр, потерявший дочь!)
+Tarsha...	Тарша...
+Your father	Ваш отец,
+may still be	возможно, ещё
+alive!	жив!
+I've got to go check something now, but hopefully I'll be back soon with good news!	Мне нужно кое-что проверить, но, надеюсь, я скоро вернусь с хорошими новостями!
+I know someone who might be your father! Just wait for me, hopefully I'll bering good news soon!	Я знаю кое-кого, кто может быть вашим отцом! Просто подождите, надеюсь, скоро принесу хорошие новости!
+good news...?	хорошие новости...?
+Yes, speaking of which, allow me to... Check something.	Да, кстати, позвольте мне... Кое-что проверить.
+Check her neck.	Осмотреть её шею.
+Check her hands.	Осмотреть её руки.
+Check her legs.	Осмотреть её ноги.
+Check her forehead.	Осмотреть её лоб.
+Nothing's there!^000000	Там ничего нет!^000000
+H-how rude!	К-как невежливо!
+Touching another	Трогать чужую
+man's wife...?!	жену...?!
+a burn mark on	след ожога на
+her hand.^000000	её руке.^000000
+That's it! Tarsha, your father's name is Kain. He's working for the Airship as a crewman.	Вот оно! Тарша, вашего отца зовут Каин. Он работает на Воздушном корабле членом экипажа.
+He misses you	Он очень по вам
+a lot and hopes	скучает и надеется,
+that you can forgive	что вы когда-нибудь
+him... Someday.	простите его...
+My father's alive!	Мой отец жив!
+Oh thank god! Thank	О, слава богу! Огромное
+you so much!	вам спасибо!
+That means, my	Значит, моё
+real name would be	настоящее имя —
+^3131FFTarsha Himere^000000.	^3131FFТарша Химере^000000.
+Oh, you're a godsend! I'll never forgot what you've done for me! I must repay you, but all I know is mechanical engineering!	О, вас послали небеса! Я никогда не забуду, что вы для меня сделали! Должна вас отблагодарить, но я разбираюсь только в механике!
+Oh, if you have ^3131FFany broken equipment^000000, I can fix it with this ^FF0000<Expert Repairman>^000000. It's one of our best inventions!	О, если у вас есть ^3131FFсломанное снаряжение^000000, я могу починить его этим ^FF0000<Мастером-ремонтником>^000000. Это одно из наших лучших изобретений!
+Oh, I must go see my real father soon! I've missed him for years! Thank you for all your help!	О, мне нужно скорее увидеть настоящего отца! Я скучала по нему столько лет! Спасибо вам за всю помощь!
+Elle wants to see you again. Would you be so kind as to see her before you go?	Эль хочет вас снова увидеть. Не будете ли добры зайти к ней, прежде чем уйти?
+I've been feeling	Я чувствую себя
+great after all you've	отлично после всего, что вы
+done for us. Once again,	для нас сделали. Ещё раз
+I'd like to thank you,	хочу вас поблагодарить,
+we're pretty busy.	мы довольно заняты.
+Please excuse us~	Пожалуйста, извините нас~
+^33355F*Bang*^000000	^33355F*Бах*^000000
+^33355F*Crash!*^000000	^33355F*Тррах!*^000000
+I think there's	Думаю, здесь
+a critical structural	серьёзная конструктивная
+problem with the joint.	проблема с соединением.
+I think they're	Думаю, они
+not connected right...	неправильно соединены...
+Well, let's call	Что ж, на сегодня
+it a day and finish	хватит, закончим
+this tomorrow.	это завтра.
+Elle is playing outside.	Эль играет на улице.
+Oh, I didn't know we had	О, я не знал, что у нас
+a guest? Hello, how are you?	гость? Привет, как дела?
+Your daughter asked me to visit you.	Ваша дочь попросила меня вас навестить.
+As you see, my wife and I are pretty	Как видите, мы с женой довольно
+busy to study a research.	заняты исследованиями.
+If you do not have any urgent business,	Если у вас нет срочных дел,
+will you please leave us alone?	пожалуйста, оставьте нас?
+What did she say?	Что она сказала?
+Well, uh...	Ну, э-э...
+She wanted to me	Она хотела, чтобы я
+to check if her mom	проверил, не больна ли
+was sick or sad	или не грустит её мама
+...Or something?	...Или что-то такое?
+Oh my god...!	Боже мой...!
+What is she	Что у неё
+thinking...?	на уме...?
+wait, darling.	погоди, дорогой.
+I agree that sometimes you look sad and lonely, gazing out that window with those wistful eyes.	Согласен, иногда ты кажешься грустной и одинокой, когда смотришь в окно этим тоскливым взглядом.
+Oh, I must be making my family very anxious. But don't you worry, love. I'm very happy with you and Elle.	Ох, наверное, я очень тревожу свою семью. Но не волнуйся, дорогой. Я очень счастлива с тобой и Эль.
+Kind adventurer,	Добрый искатель приключений,
+May I ask your name?	Можно узнать ваше имя?
+I am called,	Меня зовут
+I appreciate your concerns~ Would you please stay for a cup of tea?	Спасибо за вашу заботу~ Не останетесь ли на чашку чая?
+My husband and I have been studying mechanical engineering. You see, there are many Einbech miners risking their lives everyday.	Мы с мужем изучаем механику. Понимаете, многие шахтёры Einbech каждый день рискуют жизнью.
+If we could create a machine that could reduce the risk of mining ores, we could really help them. But we're pretty far from reaching that goal.	Если бы мы создали машину, уменьшающую риск при добыче руды, мы бы очень им помогли. Но до этой цели нам ещё далеко.
+So that's why	Вот почему
+there's so many	в вашем доме
+interesting things	столько интересных
+in your house...	вещей...
+^3355FFYou begin to	^3355FFТы начинаешь
+take a look around	осматривать
+the Cherno household.^000000	дом Черно.^000000
+^3355FFIt's...	^3355FFЭто...
+It's a really	Это действительно
+strange looking	странная на вид
+machine. Does it	машина. Она
+even do anything?^000000	вообще что-то делает?^000000
+^3355FFIt's a mirror.	^3355FFЭто зеркало.
+So, of course the	Так что, конечно, первым
+first thing you'll	ты видишь
+see is yourself.	себя.
+I didn't know	Не знал, что
+I was so good looking!	я такой красивый!
+^3355FFAfter enjoying that little epiphany, you see a reflection of Tarsha's neck as you set the mirror back down.^000000	^3355FFНасладившись этим маленьким прозрением, ты ставишь зеркало на место и видишь в нём отражение шеи Тарши.^000000
+^3355FFAs you take a closer look, you find that there's a strange mark around her neck...^000000	^3355FFПрисмотревшись, ты замечаешь на её шее странную отметину...^000000
+^3355FFYou crouch down	^3355FFТы приседаешь
+under the tree and	под деревом и
+begin digging into	начинаешь копать
+the ground.^000000	землю.^000000
+^3355ffUnfortunately,	^3355ffК сожалению,
+you weren't able	тебе не удалось
+to find anything.^000000	ничего найти.^000000
+^3355ffYou have found a ^3131FFJournal^3355ff among some other articles buried for safekeeping.^000000	^3355ffСреди других вещей, закопанных на хранение, ты нашёл ^3131FFДневник^3355ff.^000000
+^3355FFYou open	^3355FFТы открываешь
+the journal	дневник
+and begin to read...^000000	и начинаешь читать...^000000
+<Date : OX OX>	<Дата : OX OX>
+^333333I'm sooo happy	^333333Я та-а-ак счастлива
+to be with Kain.	быть с Каином.
+He's such an honest,	Он такой честный,
+sincere man, even if	искренний мужчина, хоть
+he is quiet sometimes.	иногда и молчаливый.
+^333333Although he's a good husband, I'm not so good at being a housewife. But I'll do my best.^000000	^333333Хоть он хороший муж, хозяйка из меня не очень. Но я буду стараться.^000000
+^333333I fell asleep while fixing dinner and burned all food. Awww, why am I so careless? But Kain ate every bite, even if he had to pretend that he liked it.^000000	^333333Я уснула, готовя ужин, и сожгла всю еду. Ох, почему я такая невнимательная? Но Каин съел всё до крошки, хоть и пришлось делать вид, что ему вкусно.^000000
+^333333Kain and I will be having a child soon! I'm so happy, but I'm also a little worried sometimes. Kain is all smiles though and he gives me relief.^000000	^333333У нас с Каином скоро будет ребёнок! Я так счастлива, но иногда немного волнуюсь. Но Каин весь сияет, и мне от этого легче.^000000
+^333333More people have been leaving the mines to work for the new factory. It seems Kain's pride has been really wounded lately. How can I help him...?^000000	^333333Всё больше людей уходит с шахт работать на новую фабрику. Похоже, гордость Каина в последнее время сильно задета. Как мне ему помочь...?^000000
+^333333Kain and I are now the proud parents of a beautiful baby girl. We named her ^3131FFTarsha^000000 and she has her father's eyes. I'm going to be the best mother I can for her.^000000	^333333Мы с Каином теперь счастливые родители чудесной дочки. Мы назвали её ^3131FFТарша^000000, и у неё отцовские глаза. Я буду для неё самой лучшей мамой, какой смогу.^000000
+^333333Tarsha called me 'mom' for the first time! It's a miracle! I want nothing else in the world but for her to be happy and healthy.^000000	^333333Тарша впервые назвала меня «мамой»! Это чудо! Я ничего на свете не хочу, кроме того, чтобы она была счастлива и здорова.^000000
+^333333Kain got into an accident. While the miners were digging ores, toxic gas was released. It wasn't lethal, but Kain's arm has been partly paralyzed and the doctor says it might affect his memories later.^000000	^333333Каин попал в аварию. Когда шахтёры добывали руду, высвободился ядовитый газ. Он не был смертельным, но руку Каина частично парализовало, и врач говорит, что позже это может повлиять на его память.^000000
+^333333He's so depressed. I tried to make him feel better by making his favorite soup. He smiled and thanked me, but I could tell he was feeling more desperate.^000000	^333333Он так подавлен. Я пыталась подбодрить его, сварив его любимый суп. Он улыбнулся и поблагодарил, но я видела, что он всё больше впадает в отчаяние.^000000
+^333333I hope he feels better soon. His despair is as great as his passion for his job.^000000	^333333Надеюсь, ему скоро полегчает. Его отчаяние так же велико, как и его страсть к работе.^000000
+^333333Lately, Kain has been drunk too often and he always screams and yells when he comes home. There's too much anger in him!^000000	^333333В последнее время Каин слишком часто пьян и всегда кричит и ругается, когда приходит домой. В нём столько гнева!^000000
+^333333He's not the same anymore. What ever happened to the kind man that I married?^000000	^333333Он уже не тот. Что случилось с тем добрым мужчиной, за которого я вышла замуж?^000000
+^333333Tarsha got her hand scalded from boiling water while playing in the kitchen. Although she was treated, there'll always be a ^3131FFburn mark^333333 on her hand.^000000	^333333Тарша, играя на кухне, ошпарила руку кипятком. Хотя её подлечили, на руке навсегда останется ^3131FFслед ожога^333333.^000000
+^333333After we got home, Tarsha laughed and played with her doll as if nothing happened. But I couldn't stop crying for some reason.^000000	^333333Когда мы вернулись домой, Тарша смеялась и играла с куклой, будто ничего не случилось. А я почему-то не могла перестать плакать.^000000
+^333333Kain comes home less nowadays. I've had to start working in the store after we spent all of Kain's savings.^000000	^333333Каин теперь реже приходит домой. Мне пришлось пойти работать в лавку, когда мы потратили все сбережения Каина.^000000
+^333333It's tough working and taking care of the family at the same time, but Tarsha's beautiful smile makes everything worth it. Still, I can't help but worry about Kain...^000000	^333333Трудно одновременно работать и заботиться о семье, но чудесная улыбка Тарши того стоит. И всё же я не могу не волноваться за Каина...^000000
+^333333Everyday, I get weaker and weaker. I wanted to finally tell Kain today, but he was definitely not in the mood to talk.^000000	^333333С каждым днём я слабею. Сегодня я хотела наконец сказать Каину, но он явно не был настроен говорить.^000000
+^333333Lately Tarsha cries a lot. My poor baby loves her father so much, but he's always so cold. Sometimes I see him smile at Tarsha.^000000	^333333В последнее время Тарша много плачет. Мой бедный ребёнок так любит отца, а он всегда такой холодный. Иногда я вижу, как он улыбается Тарше.^000000
+^333333But those moments grow fewer the more he drinks. When will he finally overcome his pain?^000000	^333333Но таких мгновений тем меньше, чем больше он пьёт. Когда же он наконец преодолеет свою боль?^000000
+^3355FFThat was the last page of the journal. You picked it up so that you can bring it over to ^3131FFTarsha.^000000	^3355FFЭто была последняя страница дневника. Ты забрал его, чтобы отнести ^3131FFТарше.^000000
+This is the	Это и есть
+^FF0000Expert Repairman^000000?!	^FF0000Мастер-ремонтник^000000?!
+It looks like it	Похоже, его самого
+needs repairs itself...	нужно ремонтировать...
+[Expert Repairman]	[Мастер-ремонтник]
+*Beep-*	*Пи-*
+Please check	Пожалуйста, проверьте
+your items again.	свои вещи ещё раз.
+Continue?	Продолжить?
+Task is	Задание
+complete.	выполнено.
+You decided to quit it.	Ты решил прекратить.
+^3355FFIt's some sort of strange machine. What ever could it do?^000000	^3355FFЭто какая-то странная машина. Что же она может делать?^000000
+[Tarlock]	[Тарлок]
+I am Tarlock,	Я Тарлок,
+captain of this	капитан этого
+Airship. Go and	Воздушного корабля. Иди
+fight with the	сражайся с
+Gremlins!	Gremlin!
+Airship. Did you	Воздушного корабля. У тебя
+have a question?	был вопрос?
+Hm? Oh, that	Хм? О, это
+We reindeer are a proud	Мы, северные олени, — гордая
+race who like to travel the	раса, любящая путешествовать
+world. But that should be	по миру. Но это должно быть
+obvious if you think of the	очевидно, если вспомнить
+reindeer working for Claus.	оленей, работающих на Клауса.
+Well, reindeer or	Что ж, олень или
+not, I've earned the	нет, я заслужил
+captaincy of this ship	должность капитана этого корабля
+and the loyalty of my crew.	и преданность своего экипажа.
+We'll do everything we can to	Мы сделаем всё возможное,
+make sure your flight is safe.	чтобы ваш полёт был безопасным.
+Didn't you ask me that	Разве ты меня об этом уже
+before? Well, in any case	не спрашивал? Что ж, как бы то ни было,
+I apologize, but I'm still not	прости, но мне всё ещё не
+allowed to tell you that secret.	разрешено раскрывать эту тайну.
+before? Are you just curious	раньше? Тебе просто любопытно,
+or did you really want to know?	или ты правда хочешь знать?
+No, not really...	Нет, не очень...
+Yes, I really want to know!	Да, я правда хочу знать!
+Maybe someday you'll	Может, когда-нибудь ты
+figure out how this Airship	сам выяснишь, как этот Воздушный
+is able to stay aloft and	корабль держится в воздухе
+fly through the skies.	и летит по небу.
+In all honestly, the	Честно говоря,
+secret to this Airship's	тайну полёта этого
+flight is something that	Воздушного корабля разрешено
+only captains are authorized	знать только капитанам. Так что
+to know. So I shouldn't really	мне не следует тебе ничего
+tell you anything about it.	об этом рассказывать.
+But I've never been able	Но я никогда не мог
+to trust upper management	доверять высшему руководству,
+so I don't have any loyalty to	так что не чувствую к нему
+them. I wouldn't mind telling	преданности. Я не против раскрыть
+you that classified info if you	тебе эти секретные сведения, если ты
+do a little favor for me first.	сначала окажешь мне небольшую услугу.
+Alright. But don't	Ладно. Но не
+worry, I'm not going	волнуйся, я не
+to ask you to do anything	буду просить ничего,
+that you can't handle. Come	что тебе не под силу. Возвращайся,
+back after you decide, alright?	когда решишь, ладно?
+Ha-hah! I like you	Ха-ха! Ты мне уже
+already! Alright, here's	нравишься! Ладно, вот
+the deal. I have a younger	дело. У меня есть младший
+brother who I rarely see since	брат, которого я редко вижу, потому что
+he's also an Airship Captain	он тоже капитан Воздушного корабля,
+that's always traveling.	который всё время в странствиях.
+Would you bring this	Не отнесёшь ли это
+letter to my brother,	письмо моему брату,
+Ferlock? Also, please	Ферлоку? И, пожалуйста,
+make sure that you come	обязательно вернись
+back with his reply, alright?	с его ответом, ладно?
+Thank you, adventurer.	Спасибо, искатель приключений.
+Oh, and once you meet	О, и когда встретишь
+my brother, please help	моего брата, пожалуйста, помоги
+him out. He'll explain it	ему. Он всё объяснит,
+once you see him.	когда ты его увидишь.
+^3131FFYou have received	^3131FFТы получил
+Captain Tarlock's letter	письмо капитана Тарлока
+to deliver to his younger	для его младшего
+brother, Captain Ferlock.	брата, капитана Ферлока.
+And he answer you? Really?!	И он тебе ответил? Правда?!
+In fact, I wasn't	Честно говоря, я на это
+expecting that too much...	не очень-то и рассчитывал...
+Please wait a little,	Подожди немного,
+I'll read his letter.	я прочитаю его письмо.
+Um... Ha ha ha~!	Хм... Ха-ха-ха~!
+This guy, he is a real lover!	Этот парень — настоящий романтик!
+But his true inner man	Но его настоящую натуру
+is limited by his duty.	ограничивает долг.
+Hoh hoh hoh.	Хо-хо-хо.
+^3131ffHe continue reading	^3131ffОн продолжает читать
+the letter.^000000	письмо.^000000
+Yes, I finished.	Да, я дочитал.
+Even if I understand him	Хоть я его и понимаю,
+I've a totally different	у меня совсем другая
+point of view. But both	точка зрения. Но мы оба
+of us are fearless.	бесстрашны.
+Oh, I almost forgot,	О, чуть не забыл,
+I'll teach you what you	я расскажу тебе то, что ты
+wanted to know.	хотел знать.
+The Airship's secret to float is...	Тайна того, как Воздушный корабль держится в воздухе...
+The large boiler is setted on fire,	В большом котле разжигают огонь,
+That moves the pistons, gears	и пар, образующийся,
+and turbines with the steam	когда вода проходит через котёл,
+that is generated when the water	двигает поршни, шестерни
+passes within the boiler.	и турбины.
+That turns the propeller.	Они вращают пропеллер.
+That's all. Did you understand?	Вот и всё. Понял?
+Um? Only that? There's no more?	Хм? Только это? Больше ничего?
+I explained it roughtly to	Я объяснил это упрощённо,
+make it easier to understand	чтобы тебе было легче
+by you. Still, you aren't	понять. И всё равно ты
+pleased? I said it in plain	не доволен? Я сказал это простым
+english that everyone could	языком, который любой
+understand.	поймёт.
+Obviously, only with a steam	Конечно, только с помощью пара
+is impossible to make this fly.	невозможно заставить его лететь.
+Therefore, it uses an amplifier	Поэтому используют усилитель
+called ^ff0000Rune Mechanism^000000.	под названием ^ff0000Рунный Механизм^000000.
+Uh? What's a Rune Mechanism?	Э? Что такое Рунный Механизм?
+It's a device that uses a	Это устройство, использующее
+magic stone as power source.	магический камень как источник энергии.
+However, I don't know how	Однако я не знаю, как
+this work...	он работает...
+I forgot the details probably	Подробности я забыл, наверное,
+because I didn't paid much attention.	потому что не очень внимательно слушал.
+The only I remember is	Помню лишь,
+that the energy is amplified	что энергия усиливается,
+while it passes through the	проходя через
+Rune that is attached to a	Руну, прикреплённую к
+steam engine.	паровой машине.
+In fact, all this airship	На самом деле весь этот воздушный корабль
+floats thanks to the power	держится в воздухе благодаря силе
+given by the stone, no	этого камня, без
+exaggeration.	преувеличения.
+It has really a strong power.	У него действительно большая сила.
+Did you understand?	Понял?
+I'll rest a little.	Я немного отдохну.
+I'm tired for reading	Я устал читать
+and writing those long	и писать эти длинные
+letters.	письма.
+Didn't I teach you before?	Разве я тебе уже не рассказывал?
+I won't explain such a long	Я не буду объяснять такую длинную
+tale again!	историю снова!
+Hahahah! Don't worry, I'll	Ха-ха-ха! Не волнуйся, я
+tell you know this Airship	расскажу тебе, как летает этот Воздушный
+flies once you deliver that	корабль, как только ты отнесёшь
+letter to my brother, Ferlock,	письмо моему брату, Ферлоку,
+and bring back his reply.	и принесёшь его ответ.
+Hahaha! How this	Ха-ха-ха! Как этот
+Airship flies? Yes, it's	Воздушный корабль летает? Да, это
+quite wonderful, isn't it?	довольно удивительно, правда?
+Although that's a secret,	Хотя это тайна,
+let me assure you that it's	уверяю тебя, что здесь
+nothing weird or dangerous.	нет ничего странного или опасного.
+Thanks for flying	Спасибо, что летите
+with us, and I hope	с нами, и надеюсь,
+you enjoy your travels.	вам понравится путешествие.
+[Ferlock]	[Ферлок]
+Welcome to the airship. I am Ferlock, captain of this airship. What do you want from me? 	Добро пожаловать на воздушный корабль. Я Ферлок, капитан этого воздушного корабля. Что вам от меня нужно?
+Ask him about Thierry	Спросить его о Тьерри
+Hmm, this is the first time I hear of this name. I'm sure he's not the employee of this place.	Хм, впервые слышу это имя. Уверен, он здесь не работает.
+Request for the passenger list. 	Попросить список пассажиров.
+The passenger list is not opened to public unfortunately. Sorry I couldn't help you. 	К сожалению, список пассажиров не разглашают. Простите, что не могу помочь.
+Follow Kaci's request and tell him the story.	Выполнить просьбу Кейси и рассказать ему историю.
+^3355FFWhen you tell him why you need to find Thierry, the captain listens to you quietly and nods his head.^000000	^3355FFКогда ты объясняешь, зачем тебе найти Тьерри, капитан молча слушает и кивает.^000000
+Hmm... I understand what you mean. However, the rules says that the passenger list cannot be showed to public.	Хм... Я понимаю, о чём вы. Однако по правилам список пассажиров нельзя показывать посторонним.
+......However, rules can be broken which brings greater value than its existence. Ok, I will help you. Please wait for a while.	......Однако правила можно нарушить, если это приносит больше пользы, чем их соблюдение. Ладно, я помогу. Пожалуйста, подождите немного.
+^3355FFThe captain takes out a book and writes the name of 'Thierry' on the first page where nothing is written. The entry slowly disappears and the pages of the book start to flip magically^000000	^3355FFКапитан достаёт книгу и пишет имя «Тьерри» на первой, пустой странице. Запись медленно исчезает, и страницы книги начинают волшебным образом листаться^000000
+^3355FFThe book continues to flip and finally stops at one page. You see the record of Thierry boarding the airship on that page^000000	^3355FFКнига листается дальше и наконец останавливается на одной странице. На ней ты видишь запись о том, как Тьерри сел на воздушный корабль^000000
+Haha, does it frighten you? This is a magically enchanted book. Once you've written the name in it, you will be able to find the answer you want in an instant.	Ха-ха, напугало? Это зачарованная книга. Как только напишете в ней имя, мгновенно найдёте нужный ответ.
+It must have surprised you to find that the people of Schwaltzvalt make use of magical items too.	Вас, наверное, удивило, что люди Schwartzvald тоже пользуются магическими вещами.
+This is something I acquired from an old friend.... Hmm, but that has nothing to do with this.	Я получил её от старого друга.... Хм, но это здесь ни при чём.
+Thierry... Let's see. He boarded the airship a month ago and headed for Hugel. Looks like he took the ship to Hugel the first day this flight was implemented.	Тьерри... Посмотрим. Он сел на воздушный корабль месяц назад и полетел в Hugel. Похоже, он полетел в Hugel в первый же день, когда открыли этот рейс.
+....Oh, didn't you say that this friend of yours is involved with a research job? I remember now. It's that young man.	....О, вы ведь говорили, что этот ваш друг занимается исследованиями? Теперь припоминаю. Это тот юноша.
+The flight to Hugel which had just been added to the schedule faced a great danger the first day since the airship had not prepared any counter-measures for sudden attacks by the dragons.	Рейс в Hugel, только что добавленный в расписание, в первый же день оказался в большой опасности, потому что воздушный корабль не подготовился к внезапным нападениям драконов.
+To think about it, I have to admit that I made a mistake by not taking the fact that the dragons make approaching Hugel dangerous into consideration.	Если подумать, должен признать, что ошибся, не учтя, что из-за драконов приближаться к Hugel опасно.
+Anyway, the ship was in critical condition due to an unexpected mechanical failure. Fortunately, a young skillful man managed to solve the problem. Now I remember his name; Thierry.	Как бы то ни было, из-за неожиданной механической поломки корабль оказался в критическом состоянии. К счастью, умелый юноша сумел решить проблему. Теперь припоминаю его имя: Тьерри.
+Now I can tell why he was so quiet and had such a sad face. You know where he was heading now. So, please bring the news to his fiance.	Теперь понятно, почему он был такой молчаливый и грустный. Вы знаете, куда он теперь направлялся. Так что, пожалуйста, передайте эту новость его невесте.
+And if you ever meet him, please send him my gratitude and regards.	А если когда-нибудь его встретите, пожалуйста, передайте ему мою благодарность и привет.
+You better get going and send the news to the fiance.	Лучше поспешите и передайте новость невесте.
+Ah, thank you for coming.	А, спасибо, что пришли.
+Now, I wanted to ask you	Итак, я хотел спросить,
+why you were investigating	почему вы исследовали
+Ymir's Heart Piece. Are you	Ymir's Heart Piece. Вам
+merely curious, or did you	просто любопытно, или у вас
+have some special reason?	есть особая причина?
+Just curious...	Просто любопытно...
+Well, there's someone I need to help...	Ну, мне нужно кое-кому помочь...
+I don't know if satisfying	Не знаю, стоит ли удовлетворение
+your curiosity is worth the	вашего любопытства тех
+risks that you have already	рисков, на которые вы уже
+taken. You should be more 	пошли. В дальнейшем будьте
+careful in the future...	осторожнее...
+Well, I shouldn't be	Что ж, мне не следует
+trusting you this much,	так вам доверять,
+but since you've helped	но поскольку вы помогли
+me and my brother, I feel	мне и брату, я чувствую,
+that you must be one of those altruistic adventurers. Very well.	что вы из тех бескорыстных искателей приключений. Очень хорошо.
+If you promise that you'll	Если пообещаете, что
+never tell what I reveal to	никому не расскажете то, что я вам
+you, then I suppose I can	открою, тогда, думаю, я могу
+tell you know about the Rune	рассказать вам о Рунном
+Stone and Ymir's Heart Piece.	Камне и Ymir's Heart Piece.
+I promise...	Обещаю...
+Alright, then. I expect you	Ладно. Надеюсь, вы
+to keep your word. Now, you	сдержите слово. Итак, вы
+already know that the Airships	уже знаете, что Воздушные корабли
+are powered by Rune Stones, imitations of Ymir's Heart pieces.	работают на Рунных Камнях — имитациях Ymir's Heart Piece.
+Although Rune Stones are	Хотя Рунные Камни
+inferior to true Ymir Heart	уступают настоящим
+pieces, we can make as many	Ymir's Heart Piece, мы можем делать
+as want. As for true Ymir Heart	их сколько угодно. А настоящие
+Pieces, they're difficult to find or effectively reproduce.	Ymir's Heart Piece трудно найти или успешно воспроизвести.
+You may have already	Вы, наверное, уже
+figured this out, but all	догадались, но все
+Rune Stones are produced	Рунные Камни изготавливают
+in the Einbroch Laboratory	в Лаборатории Einbroch
+for use in the Airships. So	для Воздушных кораблей. Так что
+you see what's going on?	видите, что происходит?
+Wait, what's the Varmunt Project?	Погодите, что такое Проект Вармунта?
+The Varmunt Project is	Проект Вармунта — это
+a continuation of one of	продолжение одного из
+the projects started by the	проектов, начатых
+great Sage, Varmunt. Even as	великим Мудрецом Вармунтом. Ещё
+a child, he was renown as an	ребёнком он славился как
+incredible genius, a prodigy.	невероятный гений, вундеркинд.
+However, no matter how	Однако каких бы
+much academic success he	академических успехов он
+enjoyed--he even became a	ни достигал — он даже стал
+tenured professor at Juno	штатным профессором Университета
+University--Varmunt was never able to finance his own research.	Juno, — Вармунт так и не смог финансировать собственные исследования.
+Eventually, he accepted an	В итоге он принял
+offer from Rekenber Co. to	предложение Rekenber Co.
+develop an energy source in	разработать источник энергии
+exchange for funding. The	в обмен на финансирование.
+result of his work for them is the invention of the Rune Stone.	Результатом его работы для них стало изобретение Рунного Камня.
+However, the public isn't	Однако общественность не
+supposed to know that Varmunt	должна знать, что Рунные Камни
+invented the Rune Stones. Now,	изобрёл Вармунт. А
+Varmunt disappeared before he	Вармунт исчез, прежде чем
+could perfect the Rune Stone	успел усовершенствовать процесс
+creation process.	создания Рунного Камня.
+Therefore, the Rune Stones	Поэтому Рунные Камни,
+we have now are unstable and	что есть у нас сейчас, нестабильны
+become useless after a while.	и со временем становятся непригодными.
+The Varmunt Project aims to	Цель Проекта Вармунта —
+correct these flaws and perfect	исправить эти недостатки и довести до
+the Ymir Heart replication...	совершенства воспроизведение Ymir's Heart...
+Er, anyway, that's why	Э, как бы то ни было, именно поэтому
+I was at the Einbroch	я сегодня был в Лаборатории
+Laboratory today. My Rune	Einbroch. Мой Рунный
+Stone was close to empty,	Камень почти опустел,
+so I went there to pick up	так что я поехал туда забрать
+a fully charged one.	полностью заряженный.
+a moment to catch	минутку перевести
+my breath before	дух, прежде чем
+I continue? Yes,	продолжу? Да,
+there's a little more...	есть ещё кое-что...
+you must be wondering	вам, наверное, интересно,
+why I'm telling you all	почему я всё это вам
+this. I believe that some	рассказываю. Я считаю, что кто-то
+party wishes to steal the	хочет украсть
+Rune Stones from the Airships.	Рунные Камни с Воздушных кораблей.
+Have you noticed the	Вы заметили
+Gremlins and Beholders	Gremlin и Beholder,
+that attack my brother's	которые нападают на корабль
+ship? Believe it or not,	моего брата? Хотите верьте, хотите нет,
+Gremlins are usually just	но обычно Gremlin — просто
+harmless and mischievous.	безобидные проказники.
+Gremlin wings also aren't	К тому же крылья Gremlin
+naturally powerful enough to	от природы недостаточно сильны,
+enable them to fly. However,	чтобы они могли летать. Однако
+if someone implants Wills of	если кто-то вживит в них Will
+the Darkness into them, their	of the Darkness, их
+powers increase exponentially.	сила возрастает в разы.
+Although Gremlins tend	Хотя Gremlin обычно
+not to attack humans unless	не нападают на людей без
+provoked, and that they tend	причины и даже
+to shy away from people, they	избегают их, ими
+are being controlled to steal	управляют, чтобы красть
+our Airships' Rune Stones.	Рунные Камни наших Воздушных кораблей.
+Whoever is controlling the	Тот, кто управляет
+Gremlins also sends those	Gremlin, также посылает
+Beholder monsters in order	монстров Beholder, чтобы
+to monitor their progress	следить за их успехами
+and observe our resistance.	и наблюдать за нашим сопротивлением.
+My brother and I have been	Мы с братом
+investigating this matter, but	расследуем это дело, но
+so far, we haven't learned very	пока что узнали не так
+much. Now, my Airship only	много. Мой Воздушный корабль
+provides domestic flights	выполняет только внутренние рейсы
+and hasn't been attacked.	и на него не нападали.
+Now, my brother's Airship	А Воздушный корабль брата
+specializes in international	специализируется на международных
+flights and suffers from the	рейсах и страдает от
+Gremlin invasions, so we are	нашествий Gremlin, так что мы
+guessing the attackers are from outside the Schwaltzvalt Republic.	предполагаем, что нападающие не из Республики Schwartzvald.
+In any case, that is all	Как бы то ни было, это всё,
+I really know. Please keep	что я действительно знаю. Пожалуйста,
+this information to yourself	держите эти сведения при себе
+and let me know if you learn anything new about this situation.	и сообщите мне, если узнаете что-то новое об этой ситуации.
+If I manage to uncover	Если мне удастся раскрыть
+anything about the ones	что-то о тех,
+that are using the Wills	кто с помощью Will
+of Darkness to control the	of Darkness управляет
+Gremlins and steal our Rune	Gremlin и крадёт наши Рунные
+Stones, I'll let you know.	Камни, я вам сообщу.
+Who is sending these	Кто посылает этих
+monsters to invade our	монстров нападать на наши
+Airships, and for what	Воздушные корабли, и зачем
+purpose do they want the	им Рунные
+Rune Stones? Hmm. Well, this	Камни? Хм. Что ж, на этом
+is goodbye for now, adventurer.	пока что прощайте, искатель приключений.
+I'll be quite busy with my	Я буду довольно занят
+captaining duties and my	капитанскими обязанностями и
+private investigation of the	собственным расследованием
+attempted Rune Stone robberies.	попыток похищения Рунных Камней.
+Hopefully, we'll be able to meet again later. For now, take care.	Надеюсь, мы ещё встретимся. А пока берегите себя.
+Hey there, welcome	Привет, добро
+aboard the Airship. I'm	пожаловать на Воздушный корабль. Я
+Ferlock, your captain	Ферлок, ваш капитан
+on this flight. How can	в этом рейсе. Чем я
+I be of service to you?	могу вам служить?
+give you that kind of	дать вам такие
+classified information.	секретные сведения.
+It's too important to the	Понимаете, они слишком важны для
+security and safety of	безопасности и защиты
+this Airship, you see.	этого Воздушного корабля.
+^3131FFYou give Captain Ferlock	^3131FFТы отдаёшь капитану Ферлоку
+the letter that his brother	письмо, которое написал ему
+Tarlock has written for him.^000000	его брат Тарлок.^000000
+Oh, this is from my	О, это от моего
+brother? Hey, thanks so	брата? Эй, огромное спасибо,
+much for bringing this to	что принёс его мне
+me for him. Ah, give me	от него. А, дай мне
+a minute to read all of	минутку всё это прочитать,
+this, would you now?	ладно?
+So that's what he's been	Так вот чем он
+up to. Huh. Hahaha! Oh, that's	занимается. Ха. Ха-ха-ха! О, это
+funny. Ah, it's always good to	смешно. Ах, всегда приятно
+hear from Tarlock. Anyway,	получить весточку от Тарлока. Как бы то ни было,
+I'm sorry to make you wait.	прости, что заставил ждать.
+Anyway, my brother wrote	Как бы то ни было, брат пишет
+about the usual stuff, but	об обычных вещах, но
+he mentioned that he was	упоминает, что надеялся
+hoping to finally return a few	наконец вернуть несколько
+things he borrowed from me.	вещей, которые у меня одолжил.
+However, he lost them...	Однако он их потерял...
+It turns that those nasty	Оказывается, те мерзкие
+gremlins that sometimes	Gremlin, которые иногда
+attack his ship stole my	нападают на его корабль, украли мои
+things, so was he actually	вещи, так что он на самом деле
+hoping that you would	надеялся, что ты
+help me get them back.	поможешь мне их вернуть.
+Yeah, yeah. He specifically	Да, да. Он отдельно
+mentioned that I shouldn't	подчеркнул, что мне не следует
+give you my reply until you	давать тебе ответ, пока ты не
+hunt those monsters and get	поохотишься на тех монстров и не вернёшь
+my stuff back. I'm sorry, but	мои вещи. Прости, но,
+I guess you owe big bro, huh?	наверное, ты должен старшему брату, а?
+Well, if you're willing to	Что ж, если ты готов
+help me, would you get my	мне помочь, не принесёшь ли
+^ff00002 Will of the Darkness^000000 and	мои ^ff00002 Will of the Darkness^000000 и
+^ff00002 Prickly Fruit^000000 back for me?	^ff00002 Prickly Fruit^000000?
+The monsters that attack	Монстры, нападающие на
+Tarlock's Airship should	Воздушный корабль Тарлока, должны
+have them. I'd appreciate	иметь их. Буду благодарен,
+it if you'd help me out on	если поможешь мне с
+this, adventurer. Thanks	этим, искатель приключений. Спасибо
+in advance and good luck~	заранее и удачи~
+You brought the items!	Ты принёс вещи!
+Here, take this letter	Вот, отнеси это письмо
+to my brother and give it	моему брату и отдай его
+^3131ffYou received a letter from the Captain.^000000	^3131ffТы получил письмо от Капитана.^000000
+Please give the best regards	Пожалуйста, передай наилучшие пожелания
+to my big brother.	моему старшему брату.
+Well then, good bye.	Что ж, пока.
+Oh, I'm sorry, but it looks	О, прости, но похоже,
+like you're missing something.	тебе чего-то не хватает.
+Would you please go and find	Пожалуйста, пойди и найди
+^ff00002 Prickly Fruit^000000? Thanks,	^ff00002 Prickly Fruit^000000? Спасибо,
+brave adventurer~	храбрый искатель приключений~
+you enjoy your time	вам понравится время
+here on the Airship	здесь, на Воздушном корабле,
+and that you have a	и ваше путешествие будет
+very pleasant journey.	очень приятным.
+[Hallen]	[Халлен]
+Sha Sha~ 	Ша-ша~
+Just let me handle this! Hehe. 	Просто дай я этим займусь! Хе-хе.
+Ask whether he knows Thierry	Спросить, знает ли он Тьерри
+Hmm?! Thierry?! I'm not sure. Why don't you ask the crew of the airship.	Хм?! Тьерри?! Не уверен. Почему бы не спросить экипаж воздушного корабля.
+Kaci might know this person.	Кейси может знать этого человека.
+If you need me to	Если тебе что-то
+do anything, just	нужно, просто
+give me a holler.	крикни меня.
+Bweh heh... hollah~	Бве-хе-хе... крикни~
+Howdy, howdy~	Здорово, здорово~
+Welcome to the Airship.	Добро пожаловать на Воздушный корабль.
+I'm not a passenger.	Я не пассажир.
+Hey kid, what are you doing?	Эй, малой, что ты делаешь?
+Does that mean you're	Так ты, выходит,
+one of the crewmen, then?	из экипажа?
+I don't think we've met before,	Кажется, мы раньше не встречались,
+and I should be familiar with	а я уже должен знать
+everyone working here by now...	всех, кто здесь работает...
+If you're on duty,	Если ты на дежурстве,
+shouldn't you be in	разве ты не должен быть
+uniform? I guess you	в форме? Наверное, ты
+don't work here after all!	всё-таки здесь не работаешь!
+Heh, figured it out myself~	Хе, сам догадался~
+Eh, I need to finish	Э, мне нужно домести
+sweeping this deck. Then,	эту палубу. А потом,
+on my break, I can play a	на перерыве, можно сыграть
+little game for Apples with	на Apple с
+Kaci. That's how I roll, yo.	Кейси. Вот такой я, йо.
+Ummm... Isn't it obvious?	Э-э... Разве не очевидно?
+I'm sweeping the deck. I'm	Я подметаю палубу. Я
+the youngest crewman, so	самый младший в экипаже, так что
+I get stuck with the lamest	мне достаётся самая скучная
+jobs. But once I'm done, it's	работа. Но как только закончу —
+Dice time with Kaci. Oh yeah~	время Костей с Кейси. О да~
+Kaci?	Кейси?
+Kaci... You know, the	Кейси... Ну, знаешь,
+You should try it out: just	Попробуй: просто
+roll some dice for a chance	брось кости и есть шанс
+to win some Apples. Hey,	выиграть Apple. Эй,
+you could get really lucky!	тебе может очень повезти!
+Heh, there's one guy that	Хе, один парень
+won so many Apples from Kaci	выиграл у Кейси столько Apple,
+that he was able to become	что смог стать
+an Apple Merchant. Can you	Торговцем Яблоками. Можешь
+believe that? Yeah... Kaci	поверить? Да... Кейси
+doesn't like him so much...	его не очень любит...
+Oh hey, it's you~	О, привет, это ты~
+We talked earlier,	Мы ведь раньше говорили,
+didn't we? Yeah...	да? Да...
+I'm still here sweeping	Я всё ещё здесь подметаю
+this floor. It's gonna	этот пол. Это
+take quite a while.	займёт немало времени.
+I'm gonna finish this	Я этого не закончу
+anytime soon. Hey, do	в ближайшее время. Слушай,
+you think you could do	может, сделаешь
+me a favor since I can't	мне одолжение, раз я не могу
+really leave this joint?	отсюда уйти?
+Sorry, but I'm busy...	Прости, но я занят...
+Eh, alright. I guess	Э, ладно. Наверное,
+I can understand. But	я понимаю. Но
+still, I coulda made it	и всё же я мог бы
+worth your while, if you	тебя отблагодарить, если
+know what I mean~	понимаешь, о чём я~
+Don't worry, it's not much	Не волнуйся, работы
+work. I'm supposed to deliver	немного. Я должен доставить
+letters from Juno Airport to	письма из Аэропорта Juno в
