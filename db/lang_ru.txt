@@ -108357,3 +108357,303 @@ I was going to get a perscription for my stomachache but, they don't have herbs 
 Just like an old saying,	Как в старой пословице:
 'Even green herbs are difficult to find when you need them.'	'Даже зелёную траву трудно найти, когда она нужна.'
 Could you go out and find herbs and things like that?	Можешь пойти найти травы и тому подобное?
+Fine, then don't bother me	Ладно, тогда не мешай мне
+and go away.	и уходи.
+^ff000010 Green Herbs^000000	^ff000010 Green Herbs^000000
+I hope you hurry before Eclage is filled with the sounds of my groaning.	Надеюсь, ты поторопишься, пока Eclage не наполнился моими стонами.
+Aren't Green Herbs so common?	Разве Green Herb не такая уж обычная?
+I can't believe they're not in stock!	Не могу поверить, что их нет на складе!
+Give Herbs	Отдать травы
+Go somewhere else.	Пойти куда-нибудь ещё.
+Didn't your kindergarten teacher tell you?	Разве воспитательница в садике тебе не говорила?
+'Lying is bad!'	'Врать плохо!'
+I wonder if she said something about helping those in need, too.	Интересно, говорила ли она что-нибудь и о помощи тем, кто в беде.
+Ah, thank you so much!	Ах, большое спасибо!
+I'll prepare my medicine then.	Тогда я приготовлю лекарство.
+I hope it helps...	Надеюсь, поможет...
+By the way, I was looking through the warehouse and I found some herbs. They're not for stomachaches so, I'll give you some to repay your kindness.	Кстати, я просматривала склад и нашла травы. Они не от боли в желудке, так что дам тебе немного в благодарность за доброту.
+You can usually find them around here but it's really effective, so a lot of the adventurers like them.	Обычно их можно найти здесь неподалёку, но они очень действенные, так что многие искатели приключений их любят.
+Hmm...I'm sure I took the right medicine...	Хм... Я ведь точно выпила правильное лекарство...
+but why isn't it getting better?	но почему не становится лучше?
+Maybe it's not just a stomachache?	Может, это не просто боль в желудке?
+Could it be that I have...	Неужели у меня...
+Something serious? Like, something untreatable??	Что-то серьёзное? Что-то неизлечимое??
+Am I going to be like the leading actress who plays a tragic role in a soap opera?	Неужели я стану как главная героиня, играющая трагическую роль в мыльной опере?
+If you remember any other stories, tell me again.	Если вспомнишь ещё какие-то истории, расскажи мне снова.
+and if you remember, ask Cecilia why she asked such a question.	а если вспомнишь, спроси Cecilia, почему она задала такой вопрос.
+Did I read any books recently?	Читала ли я в последнее время какие-нибудь книги?
+Umm...yea, I read a lot usually.	Э-э... да, обычно я много читаю.
+I don't have anything else to do at the clinic.	В клинике мне больше нечего делать.
+Ah, before I had this stomach ache,	А, прежде чем у меня заболел живот,
+I borrowed a book.	я одолжила книгу.
+It was about where you came from and it was really interesting. But why?	Она была о тех краях, откуда ты пришёл, и очень интересная. А что?
+Anyway, tell her I said so.	Как бы там ни было, передай ей мои слова.
+Is Cecilia investing something?	Cecilia что-то расследует?
+Right? Isn't she? Am I right? Right?	Да? Разве нет? Я права? Да?
+Should I start punishing Dominic for giving a stomachache to this beautiful lady!!	Может, начать наказывать Dominic за то, что у этой красавицы заболел живот!!
+Wing for wing, feeler for feeler, and trick for trick!	Крыло за крыло, усик за усик, проделка за проделку!
+This is our law.	Таков наш закон.
+Since Dominic takes good care of the bookshelves, should I make a mess around that area to annoy him?	Поскольку Dominic бережно ухаживает за книжными полками, может, устроить там беспорядок, чтобы его позлить?
+Okay, I've decided.	Ладно, я решила.
+Let me ask you another favor, please?	Можно попросить тебя ещё об одной услуге?
+Could you bring me a plant stem and Green Herb, one each?	Можешь принести мне стебель растения и Green Herb, по одному?
+I'm going to do some magic here.	Я тут немного поколдую.
+Umm...I guess I can't help it if you don't want to.	Э-э... Наверное, ничего не поделаешь, если ты не хочешь.
+It's very simple, so it shouldn't take that long, right?	Это очень просто, так что долго не займёт, правда?
+I'll be preparing here, so hurry and make a quick trip!	Я тут буду готовиться, так что быстрее сбегай!
+Are you done yet?	Ещё не закончил?
+I'm tired of waiting~	Я устала ждать~
+Let's hurry it up a little more.	Поторопимся ещё немного.
+Pranks are not fun if you think about it too much.	Проделки не смешные, если слишком много над ними думать.
+What I need is a stem of the plant and Green Herb, one each.	Мне нужны стебель растения и Green Herb, по одному.
+I'm all ready here.	У меня тут всё готово.
+Now, I mix what you brought like this, and...	Теперь я смешиваю то, что ты принёс, вот так, и...
+Ta-da~	Та-да~
+A simple summoning tool: sprout is finished!	Простой инструмент призыва: росток готов!
+It's available for everyone~	Доступен для всех~
+Scripts written by Eirinn!	Сценарий от Eirinn!
+The villain's role played by Dominic	Роль злодея играет Dominic
+We're all here and the props are ready!	Все на месте, реквизит готов!
+Now if we plant this secretly around the bookshelves that Dominic is taking care of, our mission is completed!	Теперь если тайком посадить это у книжных полок, за которыми ухаживает Dominic, наша миссия выполнена!
+Hmm? It's weird.	Хм? Странно.
+There's something weird about you.	С тобой что-то странное.
+Now, take this again and don't forget to plant it secretly around Dominic's bookshelves.	Вот, возьми это снова и не забудь тайком посадить у полок Dominic.
+Have we...have we succeeded at last?!	Неужели... неужели нам наконец удалось?!
+Now, go plant this secretly around Dominic's bookshelves.	Теперь иди тайком посади это у полок Dominic.
+Kekeke, I could hear Dominic screaming from here.	Ке-ке-ке, я отсюда слышала, как Dominic вопит.
+Is he really upset now?	Он правда расстроился?
+Too bad I couldn't see for myself how he was creating a scene there.	Жаль, что я не видела своими глазами, какую сцену он там устроил.
+I should try it again later.	Надо будет повторить позже.
+Poor little Dominic he won't dare mess with me again.	Бедный Dominic больше не посмеет со мной связываться.
+Right, I'm sure the little pranksters outside are doing this to me.	Да, уверен, это маленькие хулиганы снаружи так со мной поступают.
+They must have taken my stuff while I wasn't here.	Они, наверное, забрали мои вещи, пока меня не было.
+I would like to teach them a lesson but I have a work to do and I can't go anywhere.	Я бы их проучил, но у меня работа и я никуда не могу уйти.
+And if I leave for personal reasons like this I'll get in trouble.	А если уйду по личным причинам, вроде этой, мне влетит.
+So, you're here just in time!	Так что ты как раз вовремя!
+Could you teach the little gangsters outside, a lesson on my behalf?	Можешь проучить маленьких хулиганов снаружи вместо меня?
+How does that sound, will you?	Как тебе такое, возьмёшься?
+Hmm, I guess I can't force you.	Хм, наверное, я не могу тебя заставлять.
+Good, you promised.	Хорошо, ты пообещал.
+Go outside and give 20 fairies what they deserve.	Выйди наружу и дай 20 феям то, что они заслуживают.
+Then I'll feel much better.	Тогда мне станет гораздо лучше.
+Uh oh, you... didn't you promise	Ой-ой, ты... разве ты не обещал
+to give a good spanking to the little guys outside?	хорошенько отшлёпать малышей снаружи?
+I think something went wrong here.	Кажется, тут что-то пошло не так.
+Could you talk to me again?	Можешь заговорить со мной ещё раз?
+Give the 20 fairies outside what they deserve and come back, please~	Дай 20 феям снаружи то, что они заслуживают, и возвращайся, пожалуйста~
+Hmm? You're done already?	Хм? Ты уже закончил?
+Puhahahah!	Пу-ха-ха-ха!
+You need to brush off your clothes.	Тебе нужно отряхнуть одежду.
+You have feathers all over.	Ты весь в перьях.
+Would it have been that hard...?	Неужели было так трудно...?
+Hmm, it seems like you've suffered badly. Let me give you a reward.	Хм, похоже, тебе здорово досталось. Дам тебе награду.
+Anyway, thanks.	Как бы там ни было, спасибо.
+But I feel like somebody took my pen while you were gone...who could it be...?	Но кажется, пока тебя не было, кто-то забрал мою ручку... кто бы это мог быть...?
+I can't find my pen anywhere.	Нигде не могу найти ручку.
+I've been using it pretty often...	Я ведь ей довольно часто пользуюсь...
+Who would have done this to me...	Кто же мне такое сделал...
+All of a sudden, people from Midgard started to visit Eclage more and more.	Вдруг люди из Midgard стали всё чаще наведываться в Eclage.
+So, we're getting information about Midgard as well and I'm interested, too.	Так что мы тоже получаем сведения о Midgard, и мне интересно.
+I wonder if there's any new book that came out...	Интересно, вышли ли какие-нибудь новые книги...
+I should go check.	Надо пойти проверить.
+Books? Well, I like books a lot.	Книги? Что ж, я очень люблю книги.
+There are many books on Midgard that just came out recently so I read them myself.	Недавно вышло много книг о Midgard, так что я сам их читал.
+I was interested seeing how there's a sudden influx of visitors from your village into Eclage.	Мне было интересно, почему вдруг в Eclage так много гостей из ваших краёв.
+Hmm...I smell it...	Хм... Я это чую...
+I smell something fun going on here...	Чую, что тут затевается что-то забавное...
+A real gentleman should give what he has received!	Настоящий джентльмен должен отплатить тем же!
+I will not tolerate this.	Я этого не потерплю.
+Let's see what Dominic hates the most...	Посмотрим, что Dominic ненавидит больше всего...
+Ahah~I'm all fired up.	Ага~ Я весь горю.
+My name is Bourbon a real prankster from birth.	Меня зовут Bourbon, я прирождённый проказник.
+I'm sure he said he hates something small, swift, and with a long tail.	Уверен, он говорил, что ненавидит что-то маленькое, шустрое и с длинным хвостом.
+The more I think about doesn't it sound like a...rat?	Чем больше думаю, тем больше похоже на... крысу?
+Right, it's a rat. Nothing's going to stop me now.	Да, это крыса. Теперь меня ничто не остановит.
+I shall release some rats then!	Тогда я выпущу крыс!
+...but come to think of it there are no rats here, right?	...но если подумать, здесь ведь нет крыс, правда?
+Let me ask you another favor.	Позволь попросить тебя ещё об одной услуге.
+This is a matter of my pride. Will you help me?	Это вопрос моей гордости. Поможешь?
+I'd rather not...	Лучше не надо...
+What? How could you!	Что? Как ты можешь!
+Can't you hear my heart beating like a drum?	Разве ты не слышишь, как моё сердце бьётся, словно барабан?
+It's not reasonable if you pretend not to see and turn your back on me.	Нечестно делать вид, что не видишь, и поворачиваться ко мне спиной.
+Now that's the spirit!	Вот это я понимаю!
+You're just like me a cheeky little monkey!	Ты такой же, как я, — нахальная мартышка!
+I'll fill you in on the details once we're done preparing and what we need right now is 2 rat tails	Подробности расскажу, когда мы всё подготовим, а сейчас нам нужны 2 крысиных хвоста
+Obviously we don't have rats here so it might take you sometime to find one.	Ясное дело, крыс здесь нет, так что поиски могут занять какое-то время.
+Thanks, my friend.	Спасибо, друг.
+We're already in the same camp.	Мы уже в одном лагере.
+Wooo, I'm on fire!!	У-у-у, я горю!!
+My whole body is filled with the spirit of pranks!	Всё моё тело наполнено духом проделок!
+...umm?	...э-э?
+You couldn't find any rat tails yet?	Ты ещё не нашёл крысиных хвостов?
+I know it's pretty hard but I'm counting on you, my friend!	Знаю, это довольно трудно, но я на тебя рассчитываю, друг!
+I'm ready as well.	Я тоже готов.
+Let's see...it's been a while since the last time I used a material conversion spell.	Посмотрим... давненько я не пользовался заклинанием преобразования материала.
+You see, this is just a small tail right now but it'll be a great...	Видишь, сейчас это лишь маленький хвостик, но он станет великим...
+well, it's just a rat and not a 'great' rat after all but still, with a mysterious power	ну, в конце концов, это просто крыса, а не «великая» крыса, но всё же с таинственной силой
+Shazam! The spell is now done.	Шазам! Заклинание готово.
+Throw what you received next to Dominic!	Брось то, что получил, рядом с Dominic!
+This completes our 'mission'!	На этом наша «миссия» завершена!
+hehehe...	хе-хе-хе...
+No, something's weird here.	Нет, тут что-то странное.
+I feel like there's something wrong.	Кажется, что-то не так.
+Ah, whatever! Take this anyway.	А, неважно! Всё равно возьми это.
+I don't want to think about it.	Не хочу об этом думать.
+Throw this in front of Dominic.	Брось это перед Dominic.
+Throw what you received in front of Dominic.	Брось то, что получил, перед Dominic.
+hehehe....	хе-хе-хе....
+Ahah~by the way,	Ага~ кстати,
+What could Dominic have done about the rat?	Что Dominic мог сделать с крысой?
+It wouldn't come back at me like a boomerang, would it?	Это ведь не вернётся ко мне, как бумеранг, правда?
+I'm sure Dominic couldn't have movednot even a finger.	Уверен, Dominic даже пальцем не мог пошевелить.
+Mm...mm... what should I do...	М-м... м-м... что же делать...
+- She seems too busy to talk to you. -	- Кажется, она слишком занята, чтобы с тобой говорить. -
+Mm...mm...	М-м... м-м...
+No matter how many times I check some items are missing...	Сколько раз ни проверяю, некоторых вещей не хватает...
+Is it because of the wanderers randomly showing up in town nowadays?	Не из-за странников ли, что нынче как попало появляются в городе?
+Hey~ hey~ listen!	Эй~ эй~ послушай!
+Hey you, what are you doing over there?	Эй, ты, что ты там делаешь?
+You heard everything I said just now didn't you?	Ты же только что всё слышал, что я сказала, да?
+It can't be that we have thieves in Eclage.	Не может быть, чтобы в Eclage были воры.
+The more I think about it seems like an outsider is responsible for this.	Чем больше думаю, тем больше похоже, что виноват чужак.
+For that reason you, who knows that our supplies are missing and who happens to be an outsider as well.	Значит, ты, кто знает, что у нас не хватает припасов, и кто к тому же чужак...
+Must be a thief!	Наверняка вор!
+You have the right to have an attorney present and... no, never mind.	Ты имеешь право на присутствие адвоката и... нет, забудь.
+Let's hear what you have to say after putting you in prison first.	Сначала посадим тебя за решётку, а потом послушаем, что скажешь.
+Here, you're accused of stealing how do you feel now?	Вот, тебя обвиняют в краже, как себя чувствуешь?
+You see, we suffer an unforeseen misfortune in life sometimes.	Видишь, в жизни иногда случаются непредвиденные несчастья.
+We're all like that.	Мы все такие.
+Here's your last chance!	Вот твой последний шанс!
+It's something that could save both of us.	Это то, что могло бы спасти нас обоих.
+You want to hear about it?	Хочешь услышать?
+Oh, you want to exercise your right and just remain silent?	О, хочешь воспользоваться правом хранить молчание?
+Let's see how long you can hold your tongue!	Посмотрим, сколько ты продержишься!
+I have an idea. Do you want to hear about it?	У меня есть идея. Хочешь услышать?
+I don't want to!	Не хочу!
+Oh, well!	Ну что ж!
+Then I'll have to hand you over to prove my innocence.	Тогда придётся сдать тебя, чтобы доказать свою невиновность.
+(What kind of a fairy is this, so immoral?!)	(Что это за фея такая бессовестная?!)
+Now, should I start to plant evidence on you?	Ну что, начать подбрасывать на тебя улики?
+You just need three fairies to make up anything even if it's the Yggdrasil Tree.	Трём феям достаточно, чтобы выдумать что угодно, даже древо Yggdrasil.
+(Maybe I should just run away.)	(Может, просто сбежать.)
+There's a simple and ordinary solution for this.	Есть простое и обычное решение.
+That is you finding what's missing and refilling the shelves.	Ты находишь то, чего не хватает, и заполняешь полки.
+I can't go anywhere because I have to look after the warehouse.	Я не могу никуда уйти, потому что должна стеречь склад.
+It's better to take some trouble than being accused of stealing, isn't it?	Лучше немного потрудиться, чем быть обвинённым в краже, правда?
+Let me tell you what you need to find.	Скажу тебе, что нужно найти.
+First of all, ^66000010 Piles of Acorns^000000, ^66000010 Worn Out Pages^000000, and lastly, ^66000010 Mould Powders^000000.	Прежде всего ^66000010 Piles of Acorns^000000, ^66000010 Worn Out Pages^000000 и, наконец, ^66000010 Mould Powders^000000.
+It's strange how 10 of each item are missing exactly...	Странно, что не хватает ровно по 10 каждого предмета...
+We're in the same boatnow.	Теперь мы в одной лодке.
+Technically, we call it 'accomplices'.	Формально это называется «сообщники».
+Now, good luck!	Ну, удачи!
+You'll be able to find them easily around here.	Ты легко найдёшь их здесь неподалёку.
+You didn't get caught, right?	Тебя же не поймали, правда?
+Let's see what you have then...	Посмотрим, что у тебя есть...
+It's still not enough...	Ещё не хватает...
+You didn't forget what I asked for, did you?	Ты же не забыл, что я просила?
+You need to find Piles of Acorns, Worn Out Pages, and Mould Powders, 10 of each.	Нужно найти Piles of Acorns, Worn Out Pages и Mould Powders, по 10 каждого.
+Don't forget this time.	В этот раз не забудь.
+When you come back again you'd better be bringing everything we need.	Когда вернёшься, лучше принеси всё, что нужно.
+If they find out that some items are missing, then...	Если узнают, что некоторых вещей не хватает, то...
+No, I don't want to think about it.	Нет, не хочу об этом думать.
+You're more skilled than I thought.	Ты ловчее, чем я думала.
+Everything is as written in the books now.	Теперь всё так, как записано в книгах.
+So, we're both safe.	Значит, мы оба в безопасности.
+We're in this together so I don't have to thank you, right?	Мы в этом вместе, так что благодарить тебя не обязательно, правда?
+I'll go check if there's anything else missing as well.	Пойду проверю, не пропало ли ещё что-нибудь.
+It's so strange how these missing items were all very trivial.	Странно, что все пропавшие вещи были сущими пустяками.
+Besides, exactly 10 of each item were stolen.	К тому же украли ровно по 10 каждого предмета.
+I feel like this is more than just a theft.	Кажется, это что-то большее, чем просто кража.
+I'm sure I organized everything but why is it so messy here.	Я ведь точно всё упорядочил, но почему здесь такой беспорядок.
+Could it be that someone really hates me...?	Неужели кто-то меня правда ненавидит...?
+Oh, by the way,	О, кстати,
+I heard you met Eirinn and Bourbon.	я слышала, ты встретил Eirinn и Bourbon.
+I heard Eirinn has a stomachache and I also heard that you helped Bourbon find lost items.	Я слышала, у Eirinn болит живот, а ещё слышала, что ты помог Bourbon найти потерянные вещи.
+- Cecilia seems to be lost in deep thought -	- Cecilia, похоже, погрузилась в глубокие раздумья -
+If things that have never happened before happened, then there's something new going on.	Если случается то, чего никогда раньше не было, значит, происходит что-то новое.
+Now, shall we go find out what it is?	Ну что, пойдём выясним, что это?
+This time, it's not a theft, of course.	В этот раз это, конечно, не кража.
+I met both of them.	Я встретил их обоих.
+^000088You tellCecilia what Eirinn and Bourbon said.^000000	^000088Ты пересказываешь Cecilia, что сказали Eirinn и Bourbon.^000000
+Mmm, I see.	М-м, понятно.
+So, they have recently borrowed and read books, too?	Значит, они тоже недавно брали и читали книги?
+Good, this solves the mystery!	Хорошо, загадка разгадана!
+I borrowed some books as well to learn about people from Midgard since there are so many visitors coming from that area lately.	Я тоже брала книги, чтобы узнать о людях из Midgard, потому что в последнее время оттуда приходит столько гостей.
+Oh, did you visit Dominic by any chance?	О, ты, случайно, не наведывался к Dominic?
+Dominic takes care of the bookshelves and I feel like he might know something.	Dominic ухаживает за книжными полками, и мне кажется, что он может что-то знать.
+Tell Cecilia about Dominic.	Рассказать Cecilia о Dominic.
+So I was right.	Значит, я была права.
+It was somebody's prank.	Это была чья-то проделка.
+Dominic has always been like that so petty and strange.	Dominic всегда был таким — мелочным и странным.
+I hope you don't misunderstand us.	Надеюсь, ты не поймёшь нас неправильно.
+Most of the residents in Eclage;	Большинство жителей Eclage;
+No, an absolute majority of the residents here are never against outsiders.	Нет, абсолютное большинство здешних жителей вовсе не против чужаков.
+It's just Dominic who's acting very weirdly so I hope you don't have a prejudice against us.	Это только Dominic ведёт себя очень странно, так что надеюсь, у тебя не будет предубеждения против нас.
+Anyway, now that I found out about it,	Как бы там ни было, теперь, когда я об этом узнала,
+I shouldn't just sit silently!	нельзя просто сидеть молча!
+Let's start planning for revenge, shall we?	Начнём планировать месть, а?
+I'll give Eirinn and Bourbon notice in advance.	Я заранее предупрежу Eirinn и Bourbon.
+You should go talk to them.	Тебе стоит поговорить с ними.
+Oh, and as the manager of the warehouse let me give you something in return.	О, и как заведующая складом позволь дать тебе кое-что взамен.
+You found lost items and helped here and there...so, think of it as a reward.	Ты находил потерянные вещи и помогал то тут, то там... так что считай это наградой.
+I'll get permission from above so that you can read any books from the bookshelves that Dominic is in charge of.	Я получу разрешение сверху, чтобы ты мог читать любые книги с полок, за которые отвечает Dominic.
+It's about where you came from and I'm sure you'll like it.	Они о тех краях, откуда ты пришёл, и уверена, тебе понравится.
+If your perspective on something changes, the way you evaluate that object changes as well.	Если меняется взгляд на что-то, меняется и то, как ты это оцениваешь.
+Explore Midgard from our perspective~!	Исследуй Midgard с нашей точки зрения~!
+You'll be able to read as many books as you want from the bookshelves in the plaza.	Ты сможешь читать сколько угодно книг с полок на площади.
+Hope you have a good time in Eclage.	Хорошего тебе времени в Eclage.
+I have to take inventory now,	Мне сейчас нужно делать инвентаризацию,
+so I can't talk to you anymore, sorry~	так что я больше не могу с тобой говорить, извини~
+Mmm...what do you want?	М-м... чего тебе?
+I won't stop you from walking around in Eclage but I hope you don't bother me.	Я не буду мешать тебе ходить по Eclage, но надеюсь, ты не будешь мешать мне.
+Cecilia says...	Cecilia говорит...
+Cecilia told me that someone's fooling around with people who borrowed books recently.	Cecilia сказала мне, что кто-то издевается над теми, кто недавно брал книги.
+Huh? Kekeke.	А? Ке-ке-ке.
+In principle, people living here in the capital of Eclage are not supposed to discriminate against outsiders, but not everyone is like that.	В принципе, жители столицы Eclage не должны пренебрегать чужаками, но не все такие.
+I hate it so much when people in Eclage are talking about Midgard.	Я ужасно не люблю, когда в Eclage говорят о Midgard.
+Why are they so fascinated about foreign areas when this place is perfect and peaceful.	Почему их так увлекают чужие края, когда здесь всё совершенно и мирно.
+I don't like fairies here writing about Midgard nowadays and I hate how those books are distributed far and wide.	Мне не нравится, что здешние феи нынче пишут о Midgard, и я ненавижу, как эти книги расходятся повсюду.
+So, I decided to play a little trick on them.	Так что я решил немного над ними подшутить.
+I won't stop you from walking around in Eclage but, don't bother me you outsider!	Я не буду мешать тебе ходить по Eclage, но не трогай меня, чужак!
+I feel...something's not right.	Чувствую... что-то не так.
+I feel like something bad is going to happen any minute...	Чувствую, что в любую минуту случится что-то плохое...
+- Do you want to throw the rat tail? -	- Бросить крысиный хвост? -
+- The rat tail became a rat even before hitting the ground. -	- Крысиный хвост превратился в крысу, ещё не коснувшись земли. -
+What, where did it come from out of the blue!	Что, откуда она взялась ни с того ни с сего!
+I'm sure people from Midgard brought it here!	Уверен, это люди из Midgard её сюда принесли!
+You little filthy thing, ah!	Ах ты ж мерзость, ах!
+(His reaction is not that fun.)	(Его реакция не такая уж и забавная.)
+- You were told to plant weeds. -	- Тебе сказали посадить сорняк. -
+- Plant weeds secretly . -	- Тайком посадить сорняк. -
+Hey, what are you doing over there?	Эй, что ты там делаешь?
+You'd better not be doing anything weird.	Лучше не делай ничего странного.
+Mmm...what the...	М-м... что за...
+Why are weeds growing here?	Почему тут растёт сорняк?
+Well, I don't care.	Ну, мне всё равно.
+I guess there's no such thing as 'weeds.' Every plant is special in its own way.	Наверное, «сорняков» не бывает. Каждое растение по-своему особенное.
+(What's up with his reaction?)	(Что это с его реакцией?)
+- I saw a book and stretched my hand out to reach for it. I think it's about Midgard. -	- Я увидел книгу и протянул к ней руку. Кажется, она о Midgard. -
+Hey, outsider who said you can touch my books?	Эй, чужак, кто разрешил тебе трогать мои книги?
+Stay away from my bookshelves!	Держись подальше от моих полок!
+Prontera, the capital of Rune-Midgarts, is filled with beautiful buildings that were thoroughly designed.	Prontera, столица Rune-Midgarts, полна красивых, тщательно спроектированных зданий.
+Here, they have a leader called 'king,' who used to arrange marriages.	Здесь есть вождь, которого зовут «король», и он когда-то устраивал браки.
+There are many arenas, in which warriors race and wrestle to compete with each other.	Здесь много арен, где воины соревнуются в беге и борьбе.
+The group of winners are supposedly to get some kind of rewards, but seems like it lost its popularity nowadays.	Победители якобы получают какую-то награду, но, похоже, нынче это утратило популярность.
+You need to be careful because there are some people in Prontera with superhuman powers.	Нужно быть осторожным, потому что в Prontera есть люди со сверхчеловеческой силой.
+They're able to destroy any type of weapons or armors with a few punches, and what they use for that is just a small hammer.	Они могут несколькими ударами уничтожить любое оружие или доспех, и для этого им достаточно маленького молотка.
+I don't understand why adventurers keep laying tools at their feet. Could it be that they're priests and people are offering a tribute to them?	Не понимаю, почему искатели приключений то и дело кладут инструменты к их ногам. Может, они жрецы, а люди приносят им дань?
+There's a village called Payon in the forest. It has a place called 'Palace' as well, although its purpose is unclear.	В лесу есть деревня Payon. Там есть и место под названием «Дворец», хотя его назначение непонятно.
+Maybe it's a place used before Prontera became the capital of Rune-Midgarts...	Может, это место, которым пользовались, прежде чем Prontera стала столицей Rune-Midgarts...
+Humans, too, establish border towns close to the boundary of their residential area, and the city of Aldebaran is one of them.	Люди тоже основывают пограничные города у границ своего жилья, и город Aldebaran — один из них.
+In the middle of the village, there are clock-shaped monsters living in a clock tower. Further investigation is needed to find out why monsters appear in the middle of the village.	Посреди деревни в часовой башне живут монстры в форме часов. Нужно ещё выяснить, почему монстры появляются посреди деревни.
+Although it's called a clock tower, there are more monsters inside than clocks. I personally count them my self, I really did!	Хоть она и зовётся часовой башней, монстров там больше, чем часов. Я сам их лично считал, правда!
+Geffen, a city built by great wizards, is characterized by Tower of Wizards in the middle of the city.	Geffen, город, построенный великими волшебниками, отличается Башней Волшебников в центре.
+Come to think of it, there's a fountain in the center of Prontera, a clock tower in Aldebaran, and a tower in Geffen as well.	Если подумать, в центре Prontera фонтан, в Aldebaran — часовая башня, а в Geffen — тоже башня.
+Maybe human's urban planning is based on symmetry or circular placement. I think it's less sophisticated.	Может, городское планирование людей основано на симметрии или круговом расположении. По-моему, это не слишком изощрённо.
+Izlude is a port city and is the gateway to Prontera. Since humans can't fly, they travel in big boxes.	Izlude — портовый город и ворота в Prontera. Люди не умеют летать, так что путешествуют в больших коробках.
+I'm sure they think that big boxes made a great contribution to their civilization...but is it true?	Уверен, они думают, что большие коробки внесли огромный вклад в их цивилизацию... но так ли это?
+Alberta is a place that people of Rune-Midgarts visit when they need to travel to other countries.	Alberta — место, куда люди Rune-Midgarts приходят, когда им нужно отправиться в другие страны.
+There are many ships--a moving box that floats on water--ready and people travel on them.	Там наготове много кораблей — движущихся коробок, плавающих по воде, — и люди на них путешествуют.
+Seriously, human capability is...so disappointing. If they're wise enough, they'll use Warp-portal.	Серьёзно, способности людей... так разочаровывают. Будь они мудры, пользовались бы Warp-portal.
+Morocc Village is known to be a place where Morocc, the king of demons, rests.	Деревня Morocc известна как место, где покоится Morocc, король демонов.
