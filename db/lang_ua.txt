@@ -79437,7 +79437,7 @@ camel, so you need to collect	верблюда, тож треба зібрати
 the soap ingredients if you	інгредієнти для мила, якщо
 want to free Curdie.^000000	хочеш визволити Керді.^000000
 ingredients: 5 of those	інгредієнти: 5 тих
-[Lamir]	[Ламір]
+[Lamir]	[Lamir]
 ^3355FFThere's a lot of	^3355FFНа цій книжковій
 scattered books and	полиці багато
 notebooks lying on	розкиданих книжок і
@@ -97557,3 +97557,303 @@ not much I can do without them,	мало що вдієш,
 so maybe it'd be better if	тож, мабуть, краще
 I just close up shop today...	сьогодні просто закрити крамницю...
 Hm, did Soony give you	Гм, Суні дала тобі
+any trouble? I'm guessing	якісь проблеми? Гадаю,
+that's why it's been taking	саме тому тобі знадобилося
+you so long to get all that	стільки часу, щоб принести сюди
+camel dung over here.	весь той верблюжий гній.
+It was a pretty big	Це був чималий
+hassle... But hopefully,	клопіт... Але сподіваюся,
+this will all be worth it.	воно того варте.
+Anyway, take this camel	Хай там як, візьміть цей
+dung. I don't want to	гній. Я не хочу
+handle it for much longer.	довше з ним возитися.
+Yes, I can understand that.	Так, розумію.
+Even though it's in bottles,	Хоч він і в пляшках,
+it's pretty gross that these	досить гидко, що ці
+bottles are still warm...	пляшки ще теплі...
+Anyway, we're good to go.	Хай там як, можна починати.
+Let me make you some soap~	Дай-но зроблю тобі мило~
+You spent a lot of	Ти витратив багато
+time and energy to get	часу й сил, щоб дістати
+these, so I won't charge	це, тож я не візьму з тебе
+you for my service. Besides,	плати за роботу. До того ж
+you brought enough materials	ти приніс стільки матеріалів,
+that I'll have some left over.	що мені ще й залишиться.
+^3355FFMs. Ivory put on a pair	^3355FFПані Айворі наділа
+of long gloves, and mixed	довгі рукавички й змішала
+the ingredients. She then	інгредієнти. Потім вона
+placed them in a clean bottle.^000000	вилила їх у чисту пляшку.^000000
+Here's your soap! After	Ось твоє мило! Після того як
+you pour the soap into	заллєш мило в
+something, don't forget	щось, не забудь
+to put it into a larger bottle	перелити його в більшу пляшку
+after about twenty seconds.	приблизно за двадцять секунд.
+And um... Don't let	І, е-е... Нікому не
+anyone else know what	кажи, з чого
+I use to make this soap.	я роблю це мило.
+People won't buy it if they	Люди не купуватимуть його, якщо
+knew they were washing their	дізнаються, що миють
+faces with... You know...	обличчя... Ну, ти розумієш...
+Don't worry, I won't	Не хвилюйтеся, я нікому
+tell anyone. Thanks	не скажу. Дякую,
+for making the soap! 	що зробили мило! 
+^333333*Phew!*^000000 It's been	^333333*Фух!*^000000 Це був
+a long day. I think	довгий день. Мабуть,
+I'll close up shop now~	закрию крамницю~
+Zzz... Zzzzzz...	Хр-р... Хр-р-р-р...
+Excuse me. Hello~	Перепрошую. Привіт~
+Ms. Ivory sent me	Пані Айворі прислала мене
+here with these soap	сюди з цими інгредієнтами
+ingredients? She said	для мила. Вона сказала,
+I had to come to you if	що я маю прийти до вас, якщо
+I wanted her to make it.	хочу, щоб вона його зробила.
+Soap, eh? Oh, I see.	Мило, кажеш? О, ясно.
+You must be here to get	Ти, мабуть, прийшов по
+some fresh camel dung.	свіжий верблюжий гній.
+Wh-what?	Щ-що?
+My God!	Боже мій!
+A-are you sure?	В-ви певні?
+Tell me you're joking!	Скажіть, що жартуєте!
+Sure as sin, and	Певен, як смерть, і
+honest to God.	чесне слово.
+Yeah, those ingredients	Так, ті інгредієнти,
+you brought me? They're for	що ти приніс? Вони таки
+making soap alright. ^FF0000That's	для мила. ^FF0000Це те,
+what we feed the camels^000000 so	чим ми годуємо верблюдів^000000, щоб
+that they make a whole lotta	вони давали купу
+dung. Dung to make soap.	гною. Гною для мила.
+Oh, don't worry. Camel	О, не хвилюйся. Верблюжий
+dung is sterile, completely	гній стерильний, цілком
+safe. In fact, it smells nice,	безпечний. Насправді він гарно пахне,
+has medicinal properties, and	має лікувальні властивості, і
+it's considered a delicacy	в деяких країнах його вважають
+in certain countries.	делікатесом.
+Sadly, Silk Sand Camels	На жаль, шовкові піщані верблюди
+are almost extinct, so I only	майже вимерли, тож у мене
+have one on this farm. That's	на фермі лише один. Тому
+why we have a special contract^FFFFFF ^000000 with Ms. Ivory to make her soap.	в нас з пані Айворі особливий договір^FFFFFF ^000000 на виготовлення її мила.
+Say... I wasn't expecting	Слухай... Я не чекав,
+her to send a deliveryman	що вона пришле посильного
+until tomorrow. Why are	до завтра. Чому ж
+you here so early anyway?	ти прийшов так рано?
+Actually, this is kind	Насправді це щось
+of an emergency. You see,	на кшталт надзвичайної ситуації. Розумієте,
+I need the soap to make a	мені потрібне мило, щоб зробити
+key mold because I lost--	зліпок ключа, бо я загубив--
+Never mind, never mind.	Не зважай, не зважай.
+I'm sorry I asked! So this	Вибач, що спитав! Отже, це
+is a personal favor for you,	особиста послуга для тебе,
+huh? Well, there's a bit of	га? Що ж, є невелика
+a problem that we need to	проблема, яку треба
+solve first. Listen up...	спершу розв'язати. Слухай...
+We can only get camel	Ми можемо отримати верблюжий
+dung after a camel eats,	гній лише після того, як верблюд поїсть,
+right? Well, my camel isn't	так? Що ж, мій верблюд не
+used to eating so late in the	звик їсти так пізно
+day. Even if we put food in	вдень. Навіть якщо поставити їжу
+front of her, she won't eat it.	перед нею, вона не їстиме.
+What? Isn't there	Що? Хіба нічого
+something we can do?	не можна зробити?
+I mean, I'm talking about	Тобто йдеться про
+a life or death matter!	життя й смерть!
+*Sigh* ...This isn't good... Okay then, let's do this.	*Зітхання* ...Це недобре... Гаразд, зробимо так.
+Sometimes I make an appetite stimulant for the camel	Іноді я роблю для верблюдиці засіб для апетиту,
+when she's sick and wouldn't eat anything.	коли вона хворіє й нічого не їсть.
+We can try feeding her the stimulant, and make it poop.	Можемо спробувати дати їй цей засіб, щоб вона покакала.
+Did you bring everything?	Ти приніс усе?
+Here, I need to mix it all	Ось, мені треба спершу
+together first before you	все змішати, перш ніж ти
+can feed it to my camel.	зможеш нагодувати мою верблюдицю.
+Just a minute now...	Хвилинку...
+^3355FFSaraman mixed all	^3355FFСараман змішав усі
+of the ingredients,	інгредієнти
+and gingerly poured	й обережно вилив
+them into a bottle.^000000	їх у пляшку.^000000
+Alright, now bring	Гаразд, тепер віднеси
+this to the camels over	це верблюдам он
+there. Only my Silk Sand	туди. Лише мій шовковий піщаний
+Camel will know to eat it,	верблюд знає, що це можна їсти,
+so she'll come after you.	тож вона піде за тобою.
+Mr. Saraman, none	Пане Сараман, жоден
+of the camels will eat	із верблюдів не їсть
+this appetite stimulant...	цей засіб для апетиту...
+Am I doing something wrong?	Я щось роблю не так?
+Oh, yes, well...	О, так, що ж...
+One of my workers	Один із моїх працівників
+just came by, and told me	щойно прийшов і сказав,
+that my Silk Sand Camel	що мій шовковий піщаний верблюд
+disappeared somewhere...	кудись зник...
+This is terrible news!	Це жахлива новина!
+My precious Silk Sand	Мій дорогоцінний шовковий піщаний
+Camel... It's my biggest	верблюд... Це мій найбільший
+business investment! I'm	вклад у бізнес! Без нього
+ruined without it! Please...	я розорений! Будь ласка...
+I'll reward you if you can	Я винагороджу тебе, якщо
+find my camel for me!	знайдеш мого верблюда!
+Damn it! My stupid worker	Чорт! Мій дурний працівник
+forgot to tie her up, so	забув її прив'язати, тож
+she ended up running away!	вона втекла!
+Ugh! Please help me find her!	Ох! Будь ласка, допоможи її знайти!
+Without her, you won't be able	Без неї ти не зможеш
+to get your special camel dung.	отримати свій особливий верблюжий гній.
+Wait, don't panic...	Стривайте, не панікуйте...
+It'll all be alright.	Усе буде гаразд.
+This camel moves very slowly	Ця верблюдиця рухається дуже повільно,
+so she shouldn't be far from	тож вона не мала відійти
+here. Please find my camel	далеко. Будь ласка, знайди мою верблюдицю
+Soony as soon as you can!	Суні якнайшвидше!
+Soony! Soony...!	Суні! Суні...!
+Wh-where are you?!	Д-де ти?!
+Please, help me find	Будь ласка, допоможи мені знайти
+my Soony, my Silk Sand	мою Суні, мого шовкового піщаного
+Camel. You won't be able to	верблюда. Без неї ти не зможеш
+make your soap without her!	зробити своє мило!
+And my business is really	А мій бізнес справді
+dependent on my Soony!	залежить від моєї Суні!
+Oh, it's you!	О, це ти!
+Soony? Where is she?	Суні? Де вона?
+What happened to her?	Що з нею сталося?
+Oh God, I don't know what	Боже, не знаю, що
+I'll do without that camel!	я робитиму без тієї верблюдиці!
+Don't worry, Mr. Saraman,	Не хвилюйтеся, пане Сараман,
+I found Soony at the outskirts	я знайшов Суні на околиці
+of town. She hurt her leg so	міста. Вона поранила ногу, тож
+I think it'd be a good idea if	думаю, було б добре, якби
+you sent some people to	ви послали кількох людей
+help bring her back.	допомогти привести її назад.
+Thank god! Thank you, thank you so much!	Слава Богу! Дякую, щиро дякую!
+I'll send my workers over there immediately.	Я негайно пошлю туди своїх працівників.
+Thank goodness, you have	Слава Богу, ти навіть не уявляєш,
+no idea how valuable that	наскільки цінна
+camel is! I'll send some of	ця верблюдиця! Я пошлю
+my men to bring her home	своїх людей привести її додому
+immediately! Thank you,	негайно! Дякую,
+you just saved my business!	ти щойно врятував мій бізнес!
+Here, I want you to	Ось, я хочу, щоб ти
+have this. Consider it	взяв це. Вважай це
+a little thank you gift for	маленьким подарунком на знак подяки за
+Good luck with getting	Щасти тобі отримати
+that soap you want made.	те мило, яке ти хочеш.
+Thank you for finding my	Дякую, що знайшов мою
+precious Silk Sand Camel	дорогоцінну шовкову піщану верблюдицю
+Soony. Come again sometime,	Суні. Заходь якось,
+and maybe we can special my	і, може, скуштуємо разом мій
+special camel yogurt together.	особливий верблюжий йогурт.
+Zzz... Zzz~	Хр-р... Хр-р~
+^3355FFWatching this man	^3355FFДивлячись, як цей чоловік
+snore also makes you	хропе, тобі теж
+want to take a snooze.^000000	хочеться подрімати.^000000
+nose away from it.^000000	носа від нього.^000000
+nose away from it.	носа від нього.
+This probably isn't the	Мабуть, це не той
+camel you're looking for.^000000	верблюд, якого ти шукаєш.^000000
+*Neigh* ~	*Іга-га* ~
+^3355FFThis camel's leg is	^3355FFНога цього верблюда
+wounded. Although it	поранена. Хоча
+seems hurt, its nostrils	йому, схоже, боляче, його ніздрі
+flared as soon as it saw	роздулися, щойно він побачив
+the camel appetite stimulant,	засіб для апетиту,
+and it smacked its lips.^000000	і він плямкнув губами.^000000
+^3355FFThe camel started nibbling	^3355FFВерблюд почав скубти
+the stimulant, but its eating	засіб, але їв
+became quicker as it ate	дедалі швидше,
+more of the feed until it	поки не з'їв
+was completely consumed.^000000	усе дочиста.^000000
+This must be the	Це, мабуть,
+Silk Sand Camel...	шовковий піщаний верблюд...
+I guess all I need to	Мабуть, мені лишається
+do is collect some of	лише зібрати
+that precious camel dung.	той дорогоцінний верблюжий гній.
+^3355FFThe camel can smell	^3355FFВерблюд чує,
+that you have food for	що в тебе є для нього їжа,
+it, and started salivating.	і в нього потекла слина.
+You may as well just feed it.^000000	Можна просто його нагодувати.^000000
+^3355FFThe camel ate everything,	^3355FFВерблюд з'їв усе,
+but it doesn't seem like	але, схоже,
+it'll go through any bowel	випорожнень найближчим часом
+movements anytime soon.^000000	не буде.^000000
+And... Out pops 2 Sweet	І... Випадає 2 Sweet
+And... Out pops 3 Sweet	І... Випадає 3 Sweet
+And... Out pops 7 Sweet	І... Випадає 7 Sweet
+Huzzah! You got a lump	Ура! Ти отримав грудку
+of steaming camel dung!	парного верблюжого гною!
+This is cause for celebration!^000000	Це варто відсвяткувати!^000000
+Now all I need is	Тепер мені потрібно
+just 4 more lumps	лише ще 4 грудки
+of this nasty old dung.	цього гидкого старого гною.
+Awesome! I got	Чудово! У мене
+2 glorious camel dung	2 славетні грудки
+lumps! Only 3 more to go!	верблюжого гною! Лишилося 3!
+Yes! Now I have	Так! Тепер у мене
+3 camel dung lumps.	3 грудки верблюжого гною.
+Just 2 more... I'm more	Лише ще 2... Я вже
+than halfway done!	пройшов більше половини!
+4 lumps of camel dung...	4 грудки верблюжого гною...
+Heh heh! This is going	Хе-хе! Іде краще,
+better than I thought!	ніж я думав!
+Only 1 more to go!	Лишилася лише 1!
+In my hands...	У моїх руках...
+I am holding	Я тримаю
+This is my finest moment.	Це мій найкращий момент.
+Never, in all my years	Ніколи за всі роки
+of adventuring, saving the	пригод, порятунку
+oppressed, protecting the	пригноблених, захисту
+innocent, did I dare dream	невинних я не смів і мріяти,
+that I'd accomplish such	що здійсню такий
+a magnificent feat.	величний подвиг.
+I am so happy--nay--	Я такий щасливий — ні —
+^4D4DFFproud^000000 that my strength, my	^4D4DFFпишаюся^000000, що моя сила, моя
+valor, and my determination	відвага й рішучість
+was up to this task. May the	впоралися з цим завданням. Хай
+annals of history never forget	літописи історії ніколи не забудуть
+^3355FFIt's time for you to	^3355FFЧас тобі
+return to Mr. Saraman.^000000	повернутися до пана Сарамана.^000000
+I need to feed this camel if	Мені треба нагодувати цього верблюда, якщо
+I ever want to get any dung	я хочу отримати від нього
+from it. Let's see, Mr. Saraman	гній. Так, пан Сараман
+mentioned that the items I got	згадував, що предмети, які я дістав
+for Ms. Ivory were actually	для пані Айворі, насправді
+camel feed. I need to have...	корм для верблюда. Мені треба мати...
+^3355FFSilly camel.^000000	^3355FFДурний верблюд.^000000
+find a locksmith?	знайти слюсаря?
+Of course, I do!	Звісно, знаю!
+Mr. Lockenlock is a famous	Пан Локенлок — відомий
+locksmith, and he makes almost	слюсар, він робить майже
+all the keys and locks in Veins	всі ключі й замки у Veins
+and even in Rachel.	і навіть у Rachel.
+Mr. Lockenlock, eh?	Пан Локенлок, кажеш?
+So where can I find him?	То де мені його знайти?
+Oh, he's always sitting	О, він завжди сидить
+somewhere in the market	десь на ринковій
+street. He drinks a lot,	вулиці. Хоча він багато п'є,
+though, so he doesn't really	тож із похмілля
+work when he's hung over.	насправді не працює.
+Ah, but you know what'll	А, але знаєш, що миттю
+shock him back to sobriety?	поверне йому тверезість?
+A Yellow Potion! It never	Yellow Potion! З ним
+fails with that guy!	це ніколи не підводить!
+the advice.	пораду.
+You're so very	Будь ласка!
+welcome! It's just...	Просто...
+You don't...	Ти не...
+^333333*Sob*^000000 You don't	^333333*Схлип*^000000 Я тобі
+need me at all?	зовсім не потрібен?
+Think of a Distraction	Вигадати, як відволікти
+This guy's not going to	Цей тип мене не
+let me pass. Let's see...	пропустить. Подивимося...
+Is there some way I could	Чи можна якось
+get him to leave? What, or	змусити його піти? Що чи
+even ^FF0000who^000000, could distract him?	навіть ^FF0000хто^000000 міг би його відволікти? (введи ім'я англійською)
+talk to him about...	поговорити з ним про...
+Where did I think of that?	Звідки я це взяв?
+That doesn't make any sense...	Це не має жодного сенсу...
+That's right! I talked	Точно! Я нещодавно говорив
+to Lamir a while ago.	з Lamir.
+If she's right, then this	Якщо вона права, то цей
+guy must be Karlum, the guy	тип, мабуть, Карлум, той,
+who's totally in love with her.	хто безтямно в неї закоханий.
+Hmm... I know what I'll say...	Гм... Знаю, що скажу...
+^333333*Ahem*^000000 Excuse me,	^333333*Кхм*^000000 Перепрошую,
+but are you Karlum?	ви Карлум?
+I've got a message for you.	У мене для вас послання.
+A message for me?	Послання для мене?

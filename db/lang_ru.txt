@@ -79437,7 +79437,7 @@ camel, so you need to collect	верблюда, так что нужно собрать
 the soap ingredients if you	ингредиенты для мыла, если
 want to free Curdie.^000000	хочешь освободить Керди.^000000
 ingredients: 5 of those	ингредиенты: 5 тех
-[Lamir]	[Ламир]
+[Lamir]	[Lamir]
 ^3355FFThere's a lot of	^3355FFНа этой книжной
 scattered books and	полке много
 notebooks lying on	разбросанных книг и
@@ -97557,3 +97557,303 @@ not much I can do without them,	мало что сделаешь,
 so maybe it'd be better if	так что, пожалуй, лучше
 I just close up shop today...	сегодня просто закрыть лавку...
 Hm, did Soony give you	Хм, Суни дала тебе
+any trouble? I'm guessing	какие-то проблемы? Полагаю,
+that's why it's been taking	именно поэтому тебе понадобилось
+you so long to get all that	столько времени, чтобы принести сюда
+camel dung over here.	весь этот верблюжий навоз.
+It was a pretty big	Это была немалая
+hassle... But hopefully,	морока... Но надеюсь,
+this will all be worth it.	оно того стоит.
+Anyway, take this camel	Как бы то ни было, возьмите этот
+dung. I don't want to	навоз. Я не хочу
+handle it for much longer.	дольше с ним возиться.
+Yes, I can understand that.	Да, понимаю.
+Even though it's in bottles,	Хоть он и в бутылках,
+it's pretty gross that these	довольно мерзко, что эти
+bottles are still warm...	бутылки ещё тёплые...
+Anyway, we're good to go.	Как бы то ни было, можно начинать.
+Let me make you some soap~	Дай-ка сделаю тебе мыло~
+You spent a lot of	Ты потратил много
+time and energy to get	времени и сил, чтобы достать
+these, so I won't charge	это, так что я не возьму с тебя
+you for my service. Besides,	платы за работу. К тому же
+you brought enough materials	ты принёс столько материалов,
+that I'll have some left over.	что мне ещё и останется.
+^3355FFMs. Ivory put on a pair	^3355FFГоспожа Айвори надела
+of long gloves, and mixed	длинные перчатки и смешала
+the ingredients. She then	ингредиенты. Потом она
+placed them in a clean bottle.^000000	вылила их в чистую бутылку.^000000
+Here's your soap! After	Вот твоё мыло! После того как
+you pour the soap into	зальёшь мыло во
+something, don't forget	что-то, не забудь
+to put it into a larger bottle	перелить его в бутылку побольше
+after about twenty seconds.	примерно через двадцать секунд.
+And um... Don't let	И, э-э... Никому не
+anyone else know what	говори, из чего
+I use to make this soap.	я делаю это мыло.
+People won't buy it if they	Люди не будут его покупать, если
+knew they were washing their	узнают, что моют
+faces with... You know...	лицо... Ну, ты понимаешь...
+Don't worry, I won't	Не волнуйтесь, я никому
+tell anyone. Thanks	не скажу. Спасибо,
+for making the soap! 	что сделали мыло!
+^333333*Phew!*^000000 It's been	^333333*Фух!*^000000 Это был
+a long day. I think	длинный день. Пожалуй,
+I'll close up shop now~	закрою лавку~
+Zzz... Zzzzzz...	Хр-р... Хр-р-р-р...
+Excuse me. Hello~	Простите. Здравствуйте~
+Ms. Ivory sent me	Госпожа Айвори прислала меня
+here with these soap	сюда с этими ингредиентами
+ingredients? She said	для мыла. Она сказала,
+I had to come to you if	что я должен прийти к вам, если
+I wanted her to make it.	хочу, чтобы она его сделала.
+Soap, eh? Oh, I see.	Мыло, говоришь? О, ясно.
+You must be here to get	Ты, наверное, пришёл за
+some fresh camel dung.	свежим верблюжьим навозом.
+Wh-what?	Ч-что?
+My God!	Боже мой!
+A-are you sure?	В-вы уверены?
+Tell me you're joking!	Скажите, что шутите!
+Sure as sin, and	Уверен, как в смерти, и
+honest to God.	честное слово.
+Yeah, those ingredients	Да, те ингредиенты,
+you brought me? They're for	что ты принёс? Они и правда
+making soap alright. ^FF0000That's	для мыла. ^FF0000Это то,
+what we feed the camels^000000 so	чем мы кормим верблюдов^000000, чтобы
+that they make a whole lotta	они давали кучу
+dung. Dung to make soap.	навоза. Навоза для мыла.
+Oh, don't worry. Camel	О, не волнуйся. Верблюжий
+dung is sterile, completely	навоз стерильный, совершенно
+safe. In fact, it smells nice,	безопасный. На самом деле он приятно пахнет,
+has medicinal properties, and	обладает лечебными свойствами, и
+it's considered a delicacy	в некоторых странах его считают
+in certain countries.	деликатесом.
+Sadly, Silk Sand Camels	К сожалению, шёлковые песчаные верблюды
+are almost extinct, so I only	почти вымерли, так что у меня
+have one on this farm. That's	на ферме лишь один. Поэтому
+why we have a special contract^FFFFFF ^000000 with Ms. Ivory to make her soap.	у нас с госпожой Айвори особый договор^FFFFFF ^000000 на изготовление её мыла.
+Say... I wasn't expecting	Слушай... Я не ожидал,
+her to send a deliveryman	что она пришлёт посыльного
+until tomorrow. Why are	раньше завтрашнего дня. Почему же
+you here so early anyway?	ты пришёл так рано?
+Actually, this is kind	На самом деле это что-то
+of an emergency. You see,	вроде чрезвычайной ситуации. Понимаете,
+I need the soap to make a	мне нужно мыло, чтобы сделать
+key mold because I lost--	слепок ключа, потому что я потерял--
+Never mind, never mind.	Неважно, неважно.
+I'm sorry I asked! So this	Извини, что спросил! Значит, это
+is a personal favor for you,	личная услуга для тебя,
+huh? Well, there's a bit of	а? Что ж, есть небольшая
+a problem that we need to	проблема, которую нужно
+solve first. Listen up...	сначала решить. Слушай...
+We can only get camel	Мы можем получить верблюжий
+dung after a camel eats,	навоз лишь после того, как верблюд поест,
+right? Well, my camel isn't	так? Что ж, мой верблюд не
+used to eating so late in the	привык есть так поздно
+day. Even if we put food in	днём. Даже если поставить еду
+front of her, she won't eat it.	перед ней, она не станет есть.
+What? Isn't there	Что? Разве ничего
+something we can do?	нельзя сделать?
+I mean, I'm talking about	То есть речь идёт о
+a life or death matter!	жизни и смерти!
+*Sigh* ...This isn't good... Okay then, let's do this.	*Вздох* ...Это нехорошо... Ладно, сделаем так.
+Sometimes I make an appetite stimulant for the camel	Иногда я делаю для верблюдицы средство для аппетита,
+when she's sick and wouldn't eat anything.	когда она болеет и ничего не ест.
+We can try feeding her the stimulant, and make it poop.	Можем попробовать дать ей это средство, чтобы она покакала.
+Did you bring everything?	Ты принёс всё?
+Here, I need to mix it all	Вот, мне нужно сначала
+together first before you	всё смешать, прежде чем ты
+can feed it to my camel.	сможешь накормить мою верблюдицу.
+Just a minute now...	Минутку...
+^3355FFSaraman mixed all	^3355FFСараман смешал все
+of the ingredients,	ингредиенты
+and gingerly poured	и осторожно вылил
+them into a bottle.^000000	их в бутылку.^000000
+Alright, now bring	Ладно, теперь отнеси
+this to the camels over	это верблюдам вон
+there. Only my Silk Sand	туда. Только мой шёлковый песчаный
+Camel will know to eat it,	верблюд знает, что это можно есть,
+so she'll come after you.	так что она пойдёт за тобой.
+Mr. Saraman, none	Господин Сараман, ни один
+of the camels will eat	из верблюдов не ест
+this appetite stimulant...	это средство для аппетита...
+Am I doing something wrong?	Я что-то делаю не так?
+Oh, yes, well...	О, да, что ж...
+One of my workers	Один из моих работников
+just came by, and told me	только что пришёл и сказал,
+that my Silk Sand Camel	что мой шёлковый песчаный верблюд
+disappeared somewhere...	куда-то пропал...
+This is terrible news!	Это ужасная новость!
+My precious Silk Sand	Мой драгоценный шёлковый песчаный
+Camel... It's my biggest	верблюд... Это моё самое большое
+business investment! I'm	вложение в дело! Без него
+ruined without it! Please...	я разорён! Пожалуйста...
+I'll reward you if you can	Я вознагражу тебя, если
+find my camel for me!	найдёшь моего верблюда!
+Damn it! My stupid worker	Чёрт! Мой глупый работник
+forgot to tie her up, so	забыл её привязать, так что
+she ended up running away!	она убежала!
+Ugh! Please help me find her!	Эх! Пожалуйста, помоги её найти!
+Without her, you won't be able	Без неё ты не сможешь
+to get your special camel dung.	получить свой особый верблюжий навоз.
+Wait, don't panic...	Постойте, не паникуйте...
+It'll all be alright.	Всё будет хорошо.
+This camel moves very slowly	Эта верблюдица двигается очень медленно,
+so she shouldn't be far from	так что она не должна была уйти
+here. Please find my camel	далеко. Пожалуйста, найди мою верблюдицу
+Soony as soon as you can!	Суни как можно скорее!
+Soony! Soony...!	Суни! Суни...!
+Wh-where are you?!	Г-где ты?!
+Please, help me find	Пожалуйста, помоги мне найти
+my Soony, my Silk Sand	мою Суни, моего шёлкового песчаного
+Camel. You won't be able to	верблюда. Без неё ты не сможешь
+make your soap without her!	сделать своё мыло!
+And my business is really	А моё дело правда
+dependent on my Soony!	зависит от моей Суни!
+Oh, it's you!	О, это ты!
+Soony? Where is she?	Суни? Где она?
+What happened to her?	Что с ней случилось?
+Oh God, I don't know what	Боже, не знаю, что
+I'll do without that camel!	я буду делать без этой верблюдицы!
+Don't worry, Mr. Saraman,	Не волнуйтесь, господин Сараман,
+I found Soony at the outskirts	я нашёл Суни на окраине
+of town. She hurt her leg so	города. Она поранила ногу, так что
+I think it'd be a good idea if	думаю, было бы хорошо, если бы
+you sent some people to	вы послали нескольких людей
+help bring her back.	помочь привести её обратно.
+Thank god! Thank you, thank you so much!	Слава Богу! Спасибо, огромное спасибо!
+I'll send my workers over there immediately.	Я немедленно пошлю туда своих работников.
+Thank goodness, you have	Слава Богу, ты даже не представляешь,
+no idea how valuable that	насколько ценна
+camel is! I'll send some of	эта верблюдица! Я пошлю
+my men to bring her home	своих людей привести её домой
+immediately! Thank you,	немедленно! Спасибо,
+you just saved my business!	ты только что спас моё дело!
+Here, I want you to	Вот, я хочу, чтобы ты
+have this. Consider it	взял это. Считай это
+a little thank you gift for	маленьким подарком в знак благодарности за
+Good luck with getting	Удачи тебе получить
+that soap you want made.	то мыло, которое ты хочешь.
+Thank you for finding my	Спасибо, что нашёл мою
+precious Silk Sand Camel	драгоценную шёлковую песчаную верблюдицу
+Soony. Come again sometime,	Суни. Заходи как-нибудь,
+and maybe we can special my	и, может, попробуем вместе мой
+special camel yogurt together.	особый верблюжий йогурт.
+Zzz... Zzz~	Хр-р... Хр-р~
+^3355FFWatching this man	^3355FFГлядя, как этот мужчина
+snore also makes you	храпит, тебе тоже
+want to take a snooze.^000000	хочется вздремнуть.^000000
+nose away from it.^000000	нос от него.^000000
+nose away from it.	нос от него.
+This probably isn't the	Наверное, это не тот
+camel you're looking for.^000000	верблюд, которого ты ищешь.^000000
+*Neigh* ~	*Иго-го* ~
+^3355FFThis camel's leg is	^3355FFНога этого верблюда
+wounded. Although it	ранена. Хотя
+seems hurt, its nostrils	ему, похоже, больно, его ноздри
+flared as soon as it saw	раздулись, едва он увидел
+the camel appetite stimulant,	средство для аппетита,
+and it smacked its lips.^000000	и он причмокнул губами.^000000
+^3355FFThe camel started nibbling	^3355FFВерблюд начал щипать
+the stimulant, but its eating	средство, но ел
+became quicker as it ate	всё быстрее,
+more of the feed until it	пока не съел
+was completely consumed.^000000	всё подчистую.^000000
+This must be the	Это, наверное,
+Silk Sand Camel...	шёлковый песчаный верблюд...
+I guess all I need to	Наверное, мне остаётся
+do is collect some of	лишь собрать
+that precious camel dung.	тот драгоценный верблюжий навоз.
+^3355FFThe camel can smell	^3355FFВерблюд чует,
+that you have food for	что у тебя есть для него еда,
+it, and started salivating.	и у него потекли слюни.
+You may as well just feed it.^000000	Можно просто его накормить.^000000
+^3355FFThe camel ate everything,	^3355FFВерблюд съел всё,
+but it doesn't seem like	но, похоже,
+it'll go through any bowel	опорожнения в ближайшее время
+movements anytime soon.^000000	не будет.^000000
+And... Out pops 2 Sweet	И... Выпадает 2 Sweet
+And... Out pops 3 Sweet	И... Выпадает 3 Sweet
+And... Out pops 7 Sweet	И... Выпадает 7 Sweet
+Huzzah! You got a lump	Ура! Ты получил комок
+of steaming camel dung!	парного верблюжьего навоза!
+This is cause for celebration!^000000	Это стоит отпраздновать!^000000
+Now all I need is	Теперь мне нужно
+just 4 more lumps	всего ещё 4 комка
+of this nasty old dung.	этого мерзкого старого навоза.
+Awesome! I got	Отлично! У меня
+2 glorious camel dung	2 славных комка
+lumps! Only 3 more to go!	верблюжьего навоза! Осталось 3!
+Yes! Now I have	Да! Теперь у меня
+3 camel dung lumps.	3 комка верблюжьего навоза.
+Just 2 more... I'm more	Всего ещё 2... Я уже
+than halfway done!	прошёл больше половины!
+4 lumps of camel dung...	4 комка верблюжьего навоза...
+Heh heh! This is going	Хе-хе! Идёт лучше,
+better than I thought!	чем я думал!
+Only 1 more to go!	Остался всего 1!
+In my hands...	В моих руках...
+I am holding	Я держу
+This is my finest moment.	Это мой лучший момент.
+Never, in all my years	Никогда за все годы
+of adventuring, saving the	приключений, спасения
+oppressed, protecting the	угнетённых, защиты
+innocent, did I dare dream	невинных я не смел и мечтать,
+that I'd accomplish such	что совершу такой
+a magnificent feat.	величественный подвиг.
+I am so happy--nay--	Я так счастлив — нет —
+^4D4DFFproud^000000 that my strength, my	^4D4DFFгоржусь^000000, что моя сила, моя
+valor, and my determination	отвага и решимость
+was up to this task. May the	справились с этой задачей. Пусть
+annals of history never forget	летописи истории никогда не забудут
+^3355FFIt's time for you to	^3355FFПора тебе
+return to Mr. Saraman.^000000	вернуться к господину Сараману.^000000
+I need to feed this camel if	Мне нужно накормить этого верблюда, если
+I ever want to get any dung	я хочу получить от него
+from it. Let's see, Mr. Saraman	навоз. Так, господин Сараман
+mentioned that the items I got	упоминал, что предметы, которые я достал
+for Ms. Ivory were actually	для госпожи Айвори, на самом деле
+camel feed. I need to have...	корм для верблюда. Мне нужно иметь...
+^3355FFSilly camel.^000000	^3355FFГлупый верблюд.^000000
+find a locksmith?	найти слесаря?
+Of course, I do!	Конечно, знаю!
+Mr. Lockenlock is a famous	Господин Локенлок — известный
+locksmith, and he makes almost	слесарь, он делает почти
+all the keys and locks in Veins	все ключи и замки в Veins
+and even in Rachel.	и даже в Rachel.
+Mr. Lockenlock, eh?	Господин Локенлок, говоришь?
+So where can I find him?	Так где мне его найти?
+Oh, he's always sitting	О, он всегда сидит
+somewhere in the market	где-то на рыночной
+street. He drinks a lot,	улице. Хотя он много пьёт,
+though, so he doesn't really	так что с похмелья
+work when he's hung over.	на самом деле не работает.
+Ah, but you know what'll	А, но знаешь, что мигом
+shock him back to sobriety?	вернёт ему трезвость?
+A Yellow Potion! It never	Yellow Potion! С ним
+fails with that guy!	это никогда не подводит!
+the advice.	совет.
+You're so very	Пожалуйста!
+welcome! It's just...	Просто...
+You don't...	Ты не...
+^333333*Sob*^000000 You don't	^333333*Всхлип*^000000 Я тебе
+need me at all?	совсем не нужен?
+Think of a Distraction	Придумать, как отвлечь
+This guy's not going to	Этот тип меня не
+let me pass. Let's see...	пропустит. Посмотрим...
+Is there some way I could	Можно ли как-то
+get him to leave? What, or	заставить его уйти? Что или
+even ^FF0000who^000000, could distract him?	даже ^FF0000кто^000000 мог бы его отвлечь? (введи имя по-английски)
+talk to him about...	поговорить с ним о...
+Where did I think of that?	Откуда я это взял?
+That doesn't make any sense...	Это не имеет никакого смысла...
+That's right! I talked	Точно! Я недавно говорил
+to Lamir a while ago.	с Lamir.
+If she's right, then this	Если она права, то этот
+guy must be Karlum, the guy	тип, наверное, Карлум, тот,
+who's totally in love with her.	кто без памяти в неё влюблён.
+Hmm... I know what I'll say...	Хм... Знаю, что скажу...
+^333333*Ahem*^000000 Excuse me,	^333333*Кхм*^000000 Простите,
+but are you Karlum?	вы Карлум?
+I've got a message for you.	У меня для вас послание.
+A message for me?	Послание для меня?
