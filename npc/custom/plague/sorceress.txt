@@ -8,7 +8,8 @@ function	script	F_ClientLangName	{
 	setarray .@n$[1], "English", "Ukrainian", "Russian", "Arabic", "Czech", "Danish", "German", "Greek", "Spanish",
 		"Finnish", "French", "Hebrew", "Hindi", "Hungarian", "Indonesian", "Italian", "Japanese", "Korean",
 		"Norwegian", "Dutch", "Polish", "Portuguese", "Romanian", "Slovak", "Serbian", "Swedish", "Thai", "Turkish",
-		"Vietnamese", "Chinese (Simplified)", "Chinese (Traditional)", "Belarusian", "Bulgarian", "Macedonian";
+		"Vietnamese", "Chinese (Simplified)", "Chinese (Traditional)", "Belarusian", "Bulgarian", "Macedonian",
+		"Malay", "Filipino", "Swahili", "Uzbek";
 	return .@n$[getarg(0)];
 }
 
