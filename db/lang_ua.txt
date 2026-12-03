@@ -86157,3 +86157,303 @@ Please come see me	Будь ласка, прийди до мене,
 once you get the chance.	щойно матимеш нагоду.
  - Bekento^000000	 - Бекенто^000000
 So... This means...	Отже... Це означає...
+You're not really a	Ти ж не справжній
+merchant, are you?	торговець, правда?
+^3355FFThe merchant quietly	^3355FFТорговець мовчки
+looks at you with a	дивиться на тебе з
+mischievous grin.^000000	пустотливою усмішкою.^000000
+So you asked me to get	То ти попросив мене дістати
+you a drink as an excuse	тобі напій лише як привід,
+just to talk to you?!	щоб поговорити зі мною?!
+Oh well, thanks for	Ну що ж, дякую, що
+bringing me the note.	приніс записку.
+But I'm not buying you	Але більше я тобі напоїв
+any more drinks, got it?	не купуватиму, ясно?
+Heh, understood.	Хе, зрозумів.
+Now why don't you	А тепер чому б тобі не
+speak to him now?	поговорити з ним?
+Wha-- Do you just	Що-- Тобі просто
+enjoy watching me	подобається дивитися, як я
+slowly sweat to death?	повільно спливаю потом до смерті?
+Well, I'm already here.	Ну, я вже тут.
+I guess I may as well go	Мабуть, можна й
+sightseeing around Morroc.	оглянути визначні місця Morroc.
+*Pant Pant* But it's so hot!	*Хек-хек* Але ж як спекотно!
+Man, I think I'm going	Ох, здається, я зараз
+to die from all this heat!	помру від цієї спеки!
+Excuse me, but I heard	Перепрошую, я чув,
+that I could buy some	що тут можна купити
+good drinks around here.	добрі напої.
+Would you happen to be	Чи не ви, бува,
+the one selling them?	їх продаєте?
+Oh, you mean my fruit wine?	О, ти про моє фруктове вино?
+I'm afraid it's not as good	Боюся, воно не таке добре,
+as people chalk it up to be.	як про нього кажуть.
+It's just a little something	Це просто дрібничка,
+I brew at home, and share	яку я варю вдома й п'ю
+with my friends after dinner.	з друзями після вечері.
+Well, I ran into this	Ну, я зустрів одного
+merchant that really wants	торговця, який дуже хоче
+to have a taste of that wine.	скуштувати того вина.
+Do you think that you'd be	Як гадаєте, ви змогли б
+able to sell me some?	продати мені трохи?
+all sold out for today.	на сьогодні все розпродано.
+You know, I save a small	Знаєш, я лишаю собі
+bottle of wine for myself	маленьку пляшку вина,
+so I'll just give that to you.	тож просто віддам її тобі.
+I can always brew more, and	Я завжди можу наварити ще, і
+I'm flattered that your friend	мені приємно, що твій друг
+is so interested in my wine.	так цікавиться моїм вином.
+Really? Thank you!	Справді? Дякую!
+I'm sure that he's really	Певен, він дуже
+appreciate your generosity.	оцінить вашу щедрість.
+Oh, don't mention it.	О, нема за що.
+Well, I should head back	Ну, мені час
+home now. I'll be sure to	додому. Я неодмінно
+keep an extra bottle in case	відкладу зайву пляшку, якщо
+you want more next time. Take	наступного разу захочеш ще. Бережи
+care, and I'll see you later!	себе, ще побачимося!
+^3355FFYou received a bottle	^3355FFТи отримав пляшку
+of the famous fruit wine	славетного фруктового вина
+from the old man. That	від старого. Цей
+guy's pretty nice!^000000	дідусь досить милий!^000000
+I'm sorry, but I'm all	Вибач, але фруктове вино
+sold out of fruit wine.	все розпродане.
+I hope that's not too	Сподіваюся, це не надто
+much of an inconvenience.	тебе засмутило.
+Oh, you're right, that	О, твоя правда, це
+is a nice smell! So, is	приємний запах! То
+Priestess Niren away	жриці Нірен сьогодні
+from her office today?	немає в кабінеті?
+Oh, yes, she's out since	О так, її немає, бо
+there are many followers	багато послідовників
+that wish to meet her,	хочуть із нею зустрітися,
+even early in the morning.	навіть рано-вранці.
+Do you know where	Ти не знаєш, де
+I could find her?	я можу її знайти?
+Hm... Sippie mentioned	Гм... Сіппі щось
+something... Ah, right. Sippie	згадувала... А, точно. Сіппі
+said that High Priestess Niren	казала, що верховна жриця Нірен
+decided to go to Cheshrumnir	вирішила піти до Саду
+Garden. That garden is very	Cheshrumnir. Той сад дуже
+large, and quite beautiful.	великий і дуже гарний.
+The High Priestess	Верховна жриця,
+must be very busy.	мабуть, дуже зайнята.
+Oh, you can't even imagine!	О, ти навіть не уявляєш!
+She's been passing her wisdom	Вона ділиться мудрістю
+to the people ever since she	з людьми, відколи була
+was a baby, and crowds of	немовлям, і натовпи
+people still clamor for	людей досі прагнуть
+her sage teachings.	її мудрих повчань.
+If you really want	Якщо справді хочеш
+to talk to her, it'd	поговорити з нею,
+be best if you catch her	краще перехопи її,
+before she's surrounded	поки її не оточили
+by Freya's followers.	послідовники Фреї.
+High Priestess Niren must	Верховна жриця Нірен,
+be in Cheshrumnir Garden.	мабуть, у Саду Cheshrumnir.
+You should try to talk to her	Спробуй поговорити з нею,
+before the crowds show up.	поки не з'явилися натовпи.
+It's rumored that the	Кажуть, що
+Goddess Freya spoke to	богиня Фрея говорила з
+our pope, giving her an	нашою Папою, передавши їй
+important message. Now	важливе послання. Тепер
+everyone wants to hear	усі хочуть почути,
+what Freya told her...	що сказала їй Фрея...
+just step away? I... I don't	просто відійти? Я... Я не
+like being too close to	люблю бути надто близько до
+other people. Please!	інших людей. Будь ласка!
+just step away? Wait, you	просто відійти? Стривай, тобі ж
+don't have something you	нічого від мене не
+need from me, do you?	потрібно, так?
+Give Her Niren's File	Дати їй теку Нірен
+Leave Her Alone	Залишити її в спокої
+You know High Priestess	Ти ж знаєш верховну жрицю
+Niren, right? This is from her.	Нірен? Це від неї.
+Oh, really? Okay, just...	О, справді? Гаразд, просто...
+Just toss the file over	Просто кинь мені
+to me. I-I don't want	теку. Я-я не хочу,
+you coming any closer.	щоб ти підходив ближче.
+I'll be glad to help out	Я радо допоможу
+the priestess. Even though	жриці. Хоч ми
+we're natives, she's never	й корінні, вона ніколи
+discriminated against us.	нас не зневажала.
+Hmm... What does she want?	Гм... Чого ж вона хоче?
+Let's see... She wants	Подивимося... Вона хоче,
+me to forge a copy of this	щоб я підробила копію цієї
+file? Piece of cake, I'm an	теки? Простіше простого, я
+expert at forging writing!	майстриня підробляти почерк!
+Just give me a moment and--	Дай мені хвилинку й--
+Dang it! I completely forgot!	Тьху! Я зовсім забула!
+Someone stole my pen yesterday!	Учора в мене вкрали перо!
+Now how am I gonna do this...?	Як же мені тепер це зробити...?
+My pen was made of a very	Моє перо було з дуже
+rare gemstone called ^FF0000Sardonyx^000000.	рідкісного самоцвіту ^FF0000Sardonyx^000000.
+*Sob* I don't think anyone	*Схлип* Навряд чи хтось
+sells Sardonyx in Arunafeltz.	продає Sardonyx в Arunafeltz.
+You can only get that in the	Його можна дістати лише
+countries next to us...	в сусідніх країнах...
+I really want to help	Я дуже хочу допомогти
+I can't let her down after	Я не можу її підвести,
+she's been so good to us...	адже вона така добра до нас...
+^3355FFYou seem to have	^3355FFСхоже, ти
+misplaced Niren's file...^000000	загубив теку Нірен...^000000
+I... I don't see you	Я... Я не бачу, щоб ти
+backing away. Stay back,	відступав. Тримайся далі
+and don't you dare touch me!	й не смій мене чіпати!
+Would you be able to forge	Ти змогла б підробити
+a copy of High Priestess	копію теки верховної жриці
+Niren's file if you had	Нірен, якби мала
+this gemstone?	цей самоцвіт?
+Oh, you found	О, ти знайшов
+a Sardonyx for me?	для мене Sardonyx?
+It looks perfect!	Він ідеальний!
+Er, but, um...	Е, але, гм...
+not come any closer?	не підходити ближче?
+I still... Uh... I don't mean	Я досі... Е... Я не хочу
+to be rude... It's just...	бути нечемною... Просто...
+I'm just not good with...	Я просто не вмію з...
+If you just toss the	Якщо просто кинеш
+Sardonyx over here,	Sardonyx сюди,
+I'll be able to forge	я зможу підробити
+your copy right away.	твою копію одразу.
+Don't Give It to Her	Не давати їй
+Give It to Her	Дати їй
+Huh? I thought you	Га? Я думала, тобі
+needed my help? I can't	потрібна моя допомога? Я нічого
+do anything unless you	не можу зробити, поки ти
+give me that gemstone.	не даси мені той самоцвіт.
+Yay, thank you so much!	Ура, щиро дякую!
+Now I can get to work~	Тепер можна братися до роботи~
+There you go! I made the	Ось! Я зробила для тебе
+best quality copy I could for	найякіснішу копію, яку змогла,
+you since High Priestess	бо про неї попросила
+Niren requested for it.	верховна жриця Нірен.
+Would you please send	Передаси їй, будь ласка,
+her my regards? Heh heh~	мої вітання? Хе-хе~
+^3355FFYou received a file	^3355FFТи отримав від Ішмаель теку
+containing a forged	з підробленим
+written approval for	письмовим дозволом
+vacation from Ishmael.^000000	на відпустку.^000000
+If only I only had	Якби ж у мене було
+my precious pen made	моє дорогоцінне перо
+of Sardonyx! Waaaah~!	із Sardonyx! У-а-а-а~!
+High Priestess Niren is	Верховна жриця Нірен —
+such a nice lady. I have to	така мила пані. Я мушу
+help her out whenever I get	допомагати їй щоразу, коли маю
+the chance. Er, do you mind	нагоду. Е, ти не проти
+stepping back a bit? I just...	трохи відступити? Я просто...
+I don't like being near people!	Я не люблю бути біля людей!
+^3355FFHigh Priest Zhed and High	^3355FFВерховний жрець Зед і верховна
+Priestess Niren have already	жриця Нірен уже
+arrived, and are carefully	прибули й уважно
+watching the pope's face.	стежать за обличчям Папи.
+They seem worried about	Здається, вони хвилюються,
+what will happen...^000000	що буде далі...^000000
+How have you been, Your	Як ви поживаєте, ваше
+Eminence? I apologize for	Преосвященство? Перепрошую, що
+not visiting you sooner, but	не відвідав вас раніше, але
+I've been too ashamed about	мені було надто соромно за
+my competency as a high priest.	свою компетентність як верховного жерця.
+High Priest Zhed...	Верховний жрець Зед...
+You came... Thank you...	Ви прийшли... Дякую...
+^3355FFThe pope faintly smiled	^3355FFПапа ледь усміхнулася
+at High Priest Zhed, glad	верховному жерцю Зеду, рада
+to finally see him again.^000000	нарешті знову його побачити.^000000
+that I've tried my best	що я намагалася показувати вам
+to only show you what is	лише те, що є
+beautiful in this world...	прекрасного в цьому світі...
+However, today I must	Однак сьогодні я мушу
+reveal to you the world's	відкрити вам і
+ugliness as well. I'm sorry...	потворність світу. Вибачте...
+I gave the Sky Garden people	Я дала людям Небесного саду
+a vacation today so that we	відпустку на сьогодні, щоб ми
+tell you something in private.	могли сказати вам дещо наодинці.
+Niren... What is it?	Нірен... Що сталося?
+You may want to brace	Можливо, вам варто підготуватися,
+yourself, Your Eminence,	ваше Преосвященство,
+for what we are about to	до того, що ми збираємося
+tell you. You may very	вам сказати. Ви цілком
+well be shocked...	можете бути приголомшені...
+^3355FFHigh Priest Zhed explained	^3355FFВерховний жрець Зед докладно пояснив
+all of Arunafeltz's secrets	усі таємниці Arunafeltz.
+in detail. He revealed the	Він розповів про
+split between the moderates	розкол між поміркованими
+and hard liners among the	й радикалами серед
+priests, the corruption...^000000	жерців, про корупцію...^000000
+^3355FFHe also explained the role	^3355FFВін також пояснив роль
+of the priests in the inhumane	жерців у нелюдських
+testing conducted by the	дослідах, які проводила
+Rekenber Corporation, and	Корпорація Rekenber, і
+the hard liner priests grab	боротьбу радикалів
+for power at Thor Volcano.^000000	за владу на Вулкані Тора.^000000
+^3355FFThe pope stared at	^3355FFПапа приголомшено
+High Priest Zhed in	дивилася на верховного
+shock as he spoke.^000000	жерця Зеда, поки він говорив.^000000
+We all understand that	Ми всі розуміємо, що
+you're already burdened	ви й так досить обтяжені
+enough with your duties	своїми обов'язками
+as pope, but we feel that	Папи, але вважаємо, що
+you should take action soon.	вам слід діяти найближчим часом.
+We don't mean to force	Ми не хочемо вас примушувати,
+you, Your Eminence, but	ваше Преосвященство, але
+we don't have much time.	часу в нас небагато.
+We're facing the possibility	Нам загрожує
+of war, and we must stop it	війна, і ми мусимо її зупинити,
+in order to save Arunafeltz.	щоб урятувати Arunafeltz.
+.......................Finally.	.......................Нарешті.
+[Zhed, Niren]	[Зед, Нірен]
+Niren, Zhed...	Нірен, Зеде...
+I'm glad that you all	Я рада, що ви всі
+finally came to me for	нарешті прийшли до мене
+a solution to all this.	шукати розв'язку.
+I'm young, but I remember	Я молода, але пам'ятаю,
+what I saw in the holy ground.	що бачила на святій землі.
+Don't you remember, Niren?	Хіба ти не пам'ятаєш, Нірен?
+You found me in the holy	Ти знайшла мене на святій
+ground, and safely led me	землі й безпечно вивела
+out. But while I was there,	звідти. Але поки я була там,
+I saw ^3131FFYmir's Heart^000000.	я бачила ^3131FFСерце Іміра^000000.
+How... How did you know	Як... Як ви дізналися,
+that was Ymir's Heart?	що то було Серце Іміра?
+The priests in the Sky	Жерці в Небесному
+Garden don't mind talking	саду не соромляться говорити
+freely around me. I guess	вільно при мені. Мабуть,
+they looked at me more as	вони бачили в мені радше
+a child, rather than as pope.	дитину, ніж Папу.
+I'm already aware of the	Я вже знаю, що
+moderate priest group	помірковані жерці
+conducting their cruel tests,	проводять свої жорстокі досліди,
+and of the hard liners building	а радикали нарощують
+their military power. However,	військову силу. Однак
+I couldn't really do anything.	я нічого не могла вдіяти.
+Most people don't take my	Більшість людей не сприймає моє
+position seriously because	становище всерйоз через
+of my age. Nobody believes	мій вік. Ніхто не вірить,
+I can change the situation.	що я можу змінити становище.
+I've also heard everything	Я також чула все
+about what you did, Zhed.	про те, що ти зробив, Зеде.
+I'm sorry that you were	Мені шкода, що тебе
+punished by the other priests	покарали інші жерці
+for allowing an outsider to	за те, що ти пустив чужинця
+enter the holy ground, but	на святу землю, але
+I understand your reasons.	я розумію твої причини.
+Isn't this the adventurer?	Хіба це не той шукач пригод?
+I'm very glad to see you	Я дуже рада бачити тебе
+again. Not only did you	знову. Ти не лише
+share news of the outside	приносив мені новини
+world with me, but you've	із зовнішнього світу, а й
+been protecting our peace.	оберігав наш мир.
+I really didn't know...	Я справді не знала...
+How'd you feel about this,	Що ви про це думаєте
+or how much you actually	і скільки насправді
+knew. I'm truly sorry, Your	знаєте. Мені щиро шкода, ваше
+Eminence. I'm ashamed	Преосвященство. Мені соромно,
+for underestimating you.	що я вас недооцінювала.
+Please don't apologize,	Будь ласка, не вибачайся,
+Niren. If it weren't for you,	Нірен. Якби не ти,
+I'd be drawn into the utter	мене б утягнуло в цілковите
+foolishness of the selfish	безглуздя егоїстичних
+people in this temple. Niren,	людей цього храму. Нірен,
+you're like a mother to me.	ти мені як мати.
+Thank you. I feel	Дякую. Я почуваюся
