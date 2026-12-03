@@ -11,7 +11,9 @@ The character stands next to Enchanter#prt (prt_in 62,58); each step sets the in
  5 re-roll of the shirt's cell 1 (100,000, always): the 4th card cell gets another low stone, not the cell-2 bonus
  6 an Apprentice stone (VIT +2, 4741) in the 4th cell counts as cell 1: the next enchant goes into cell 2, and
    the new bonus is never VIT
- 7 not enough zeny: nothing taken, nothing changed"""
+ 7 not enough zeny: nothing taken, nothing changed
+ 8 a big inventory (120 more shirts): the menu still opens (prod 03.12 "run_script: infinity loop", the scan of every
+   item x the ban list went over check_gotocount 2048 -> freeloop)"""
 import os, struct, subprocess, sys, time
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
 sys.path.insert(0, SCR + "/c1/e2e")
@@ -163,6 +165,13 @@ try:
     lines, menus, nid = talk([1, "Cotton Shirt", 1])
     after, z = state(cid)
     check("7 not enough zeny: nothing taken or changed", z == 1000 and before == after and "You don't have enough zeny." in lines, (z, lines[-2:]))
+    # 8 a big inventory
+    srv("stop")
+    sql("INSERT INTO inventory (char_id,nameid,amount,identify) VALUES " + ",".join("(%d,2301,1,1)" % cid for _ in range(120)))
+    srv("start"); time.sleep(7)
+    lines, menus, nid = talk([1, 255])
+    m = menus[1] if len(menus) > 1 else []
+    check("8 120 more shirts: the enchant menu still opens with all of them", len(m) >= 122, (len(m), lines[-3:]))
 finally:
     srv("stop"); clean()
 print("ALL PASSED" if ok else "FAILED")
