@@ -95457,3 +95457,303 @@ your face, Utans will be	лица, Утан
 intimidated... Since we do	пугаются... Поскольку мы
 not show our faces to others,	не показываем лица другим,
 we are actually very	мы на самом деле очень
+vulnerable to facial expression.	уязвимы к выражениям лиц.
+Go explore the village a little	Иди ещё немного поисследуй
+longer. You can come back	деревню. Можешь вернуться
+anytime when you think you're ready.	в любое время, когда сочтёшь, что готов.
+In any case, what do you think	Как бы то ни было, что ты думаешь
+about my mask? It's the current	о моей маске? Это последний
+trend among us Utans...don't you	писк моды среди нас, Утан... разве ты не
+think it's awesome?	думаешь, что она отличная?
+Haha~ When you're just imitating	Ха-ха~ Когда ты лишь подражаешь
+the sound, you won't make any	звукам, в них нет никакого
+sense. Language is a mutual system	смысла. Язык — общая система
+for the communication of thoughts and feelings.	для передачи мыслей и чувств.
+I regret to say that it seems that	К сожалению, похоже, что
+nowadays, all peoples are no	ныне все народы уже не
+longer sensitive to other cultures	чувствительны к другим культурам
+in that respect.	в этом смысле.
+I see people that despise or	Я вижу людей, которые презирают или
+ridicule others that do not	высмеивают тех, кто
+understand them. It's really	их не понимает. Правда
+sad that such bigotry still exists...	грустно, что такая нетерпимость всё ещё существует...
+If you are interested in Utan	Если тебя интересует язык
+language, try to understand our	Утан, попробуй лучше понять нашу
+culture better and come back	культуру и возвращайся,
+when you're ready. I will	когда будешь готов. Я
+teach you the meanings of those sounds you are using.	научу тебя значениям тех звуков, которые ты произносишь.
+Sometimes it's good to wander	Иногда хорошо бродить
+without purpose. But it's	без цели. Но
+better to set a goal for	лучше иметь цель
+a journey if you want to	в путешествии, если хочешь
+learn something out of	чему-то научиться из
+the experience.	этого опыта.
+Okay, I guess we're good to go.	Ладно, полагаю, можно начинать.
+Let's get the lesson started.	Начнём урок.
+I hope you will communicate better	Надеюсь, после этого ты лучше
+with Utans when we are done.	будешь общаться с Утан.
+Alright, that's all. Just forget	Ладно, это всё. Просто забудь
+about how you've felt about Utans	о том, что ты чувствовал к Утан,
+before you learned the language.	до того, как выучил язык.
+Now go try to talk to Utans.	А теперь попробуй поговорить с Утан.
+Conversation is a very important method in understanding others.	Разговор — очень важный способ понять других.
+Okay, if you have any business	Ладно, если будут дела
+in our village later, feel free	в нашей деревне позже, не стесняйся
+to talk to me. I will try to help	обращаться ко мне. Я постараюсь
+you as much as I can.	помочь тебе, чем смогу.
+I guess you are not ready yet...	Полагаю, ты ещё не готов...
+Did you forget what items you	Ты забыл, какие предметы
+need? I will let you know	нужны? Я скажу
+again, so please bring them	ещё раз, так что, пожалуйста, принеси их,
+so that we can start the lesson.	чтобы мы могли начать урок.
+^3377FF10 Oil Paper^000000,	^3377FF10 Oil Paper^000000,
+^3377FF5 Slick Paper^000000,	^3377FF5 Slick Paper^000000,
+^3377FF1 Squid Ink^000000,	^3377FF1 Squid Ink^000000,
+When you bring all of these,	Когда принесёшь всё это,
+I will teach you our language.	я научу тебя нашему языку.
+Puchuchartan must have sent you to	Тебя, наверное, прислала Пучучартан
+me. I need to check whether or not	ко мне. Мне нужно проверить,
+you are qualified to request	достоин ли ты просить
+her help...We Utans do not want	её помощи... Мы, Утан, не хотим
+to help evil people.	помогать злым людям.
+Hmmmm....	Хм-м-м-м....
+It would be good to have a mask	Было бы хорошо иметь маску,
+that was made in Rune-Midgard...	сделанную в Rune-Midgard...
+I wish to have ^3377FF1 Mr. Smile^000000.	Я хотел бы иметь ^3377FF1 Mr. Smile^000000.
+To Utans, receiving a mask as a	Для Утан получить маску в
+present is considered an	подарок считается
+honor. Maybe Puchuchartan	честью. Возможно, Пучучартан
+wants you to show us your respect by doing so.	хочет, чтобы ты так проявил к нам уважение.
+Oh, you brought it! Yes, I've	О, ты её принёс! Да, я
+always wished that I could have	всегда мечтал иметь
+this mask! This is truly an	эту маску! Это настоящая
+honor! Thank you, adventurer	честь! Спасибо, искатель приключений
+I will tell Puchuchartan that I	Я скажу Пучучартан, что
+confirmed your qualification.	подтвердил твою достойность.
+Go and speak to her. Though I	Иди и поговори с ней. Хотя
+am not sure what help she can give	не знаю, какой помощью она может
+you, I hope we will be able to return this favor.	быть, надеюсь, мы сможем отплатить за эту услугу.
+Did I tell you that you need	Я говорил тебе, что нужна
+^3377FF1 Mr. Smile^000000?	^3377FF1 Mr. Smile^000000?
+Please bring that as proof	Пожалуйста, принеси её как доказательство
+of your goodwill, as well	твоих добрых намерений, а также
+as your sense of honor.	твоего чувства чести.
+I wish I could guide you around	Хотел бы я показать тебе
+the village, but I cannot neglect	деревню, но не могу пренебрегать
+my duty as tribal chief.	своим долгом вождя племени.
+Leading a tribe is not as easy	Управлять племенем не так легко,
+as it looks. You would understand	как кажется. Ты бы понял,
+if you were in the same position	если бы был на моём месте.
+as me. Anyway, I hope you will enjoy your time in our village.	Как бы то ни было, надеюсь, тебе понравится в нашей деревне.
+Umbah umbah umbabah Utan umbah	Umbah umbah umbabah Utan umbah
+Umbah mookala umbabah..	Umbah mookala umbabah..
+Umbabahumbah umbabah	Umbabahumbah umbabah
+Umbabah umbaba umbaumbah umbah	Umbabah umbaba umbaumbah umbah
+Hum umbah umbah.	Hum umbah umbah.
+I did not expect that even	Я не ожидала, что ещё
+more of you Rune-Midgardians	больше вас, жителей Rune-Midgard,
+would find my village. I am	найдут мою деревню. Боюсь,
+afraid that Mother Earth may	что Мать-Земля может
+be caused suffering because	страдать из-за
+of this...	этого...
+You Rune-Midgardians are a very	Вы, жители Rune-Midgard, — очень
+evil tribe...always accomplishing	злое племя... всегда добиваетесь
+your goals whether the means are	своих целей хоть честными, хоть
+foul or fair, never hesitating to	нечестными средствами, никогда не колеблясь
+ruin the property of others to get	разрушать чужое имущество, чтобы получить
+what you want.	то, что хотите.
+I am worried how continuing	Меня беспокоит, как постоянные
+contact with the outside world	контакты с внешним миром
+will affect our future...	повлияют на наше будущее...
+No one from Rune-Midgard has 	Ни один житель Rune-Midgard не
+visited me without some purpose	навещал меня без какой-то цели,
+and I do not think that you	и не думаю, что ты
+are an exception.	исключение.
+I only use my power for the	Я использую свою силу лишь
+service of my tribe, and do not	на службе своему племени и не
+give my aid to strangers. If you	помогаю чужакам. Если тебе
+really need my help, go ask for	правда нужна моя помощь, попроси
+the chief's permission.	разрешения вождя.
+Also, I do not approve of	Кроме того, я не одобряю, когда
+outsiders talking to the tribe	чужаки разговаривают с племенем
+more than they have to...	больше, чем нужно...
+We want to live a peaceful life, so do not disturb us.	Мы хотим жить мирно, так что не беспокой нас.
+I already told you to get the	Я уже говорила тебе получить
+chief's approval. There is also	одобрение вождя. Кроме того,
+the matter of my own business to take care of.	у меня есть и собственные дела.
+I know that you have gone through	Я знаю, что ты прошёл
+many difficulties to come here,	через много трудностей, чтобы прийти сюда,
+but you have to leave now.	но теперь тебе нужно уйти.
+I've heard from the chief that he	Я слышала от вождя, что он
+has given you his approval...	дал тебе своё одобрение...
+Although I do not like this, I	Хотя мне это не нравится, я
+will keep my promise. But it's	сдержу обещание. Но
+your call if you really need my help or not.	тебе решать, правда ли нужна моя помощь.
+pure enchanted stone into rough	чистый зачарованный камень на
+ones. So I may be able to help	необработанные. Так что я, возможно, смогу помочь
+you in this way.	тебе в этом.
+So come and speak to me when	Так что приходи и поговори со мной, когда
+you think my power may be	сочтёшь, что моя сила может
+of service to you.	тебе пригодиться.
+I don't know whether my talents	Не знаю, будут ли мои умения
+will be useful to you, but I'll	полезны тебе, но я
+help you anyway.	помогу всё равно.
+I can create elemental essence from natural objects,	Я могу создавать стихийную эссенцию из природных предметов,
+or, dismantle elemental stones into their component essences.	или разлагать стихийные камни на составные эссенции.
+Rune-Midgardian who has asked for	Житель Rune-Midgard, что попросил
+my help...Although I am not sure	моей помощи... Хотя я не уверена,
+if you really need my power, I	правда ли тебе нужна моя сила, я
+will try to provide my assistance.	постараюсь помочь.
+Wait--!	Постой--!
+something in your possession	что-то из твоих вещей
+is disturbing my peace of	тревожит мой душевный
+mind. This will not do...	покой. Так не годится...
+Go leave your belongings	Оставь свои вещи
+elsewhere, and only bring the	где-нибудь ещё и неси только те
+items that you need right now.	предметы, которые нужны тебе сейчас.
+If you refuse to do so,	Если откажешься,
+I cannot do anything for you.	я ничего не смогу для тебя сделать.
+Get yourself ready and then	Подготовься, а потом
+Now, what do you wish to do?	Итак, чего ты желаешь?
+Create rough enchanted stones	Создать необработанные зачарованные камни
+Divide a pure enchanted stone	Разложить чистый зачарованный камень
+Do you wish to create rough	Желаешь создать необработанные
+enchanted stones? Which	зачарованные камни? Какую
+property do you wish to create?	стихию ты хочешь создать?
+Earth, Water, Fire, Wind...	Земля, Вода, Огонь, Ветер...
+...choose one.	...выбери одну.
+I will try to amplify the hidden	Я попробую усилить скрытую
+power of natural objects in	силу природных предметов, чтобы
+order to create rough enchanted	создать необработанные зачарованные
+stones. Choose one number from	камни. Выбери одно число от
+'1' to '9.' If you wish to cancel	«1» до «9». Если хочешь отменить
+this request, enter '0.'	эту просьбу, введи «0».
+Remember to choose a number	Помни, нужно выбрать число
+from 1 to 9.	от 1 до 9.
+I am putting these tails into a	Я кладу эти хвосты в
+I am putting these horns into a	Я кладу эти рога в
+boiling pot, and casting a	кипящий котёл и произношу
+sacred incantation. Remember	священное заклинание. Запомни
+the number you entered.	число, которое ты ввёл.
+Amba Omba Zatumba! Umba! Ti!	Amba Omba Zatumba! Umba! Ti!
+Umputaun Eulukaba! Umba! Ha!	Umputaun Eulukaba! Umba! Ha!
+Julu Humba Rulala! Umba! La!	Julu Humba Rulala! Umba! La!
+Datuha Ombabalaka! Umba! Si!	Datuha Ombabalaka! Umba! Si!
+Sunutaba Abulumba! Umba! Si!	Sunutaba Abulumba! Umba! Si!
+I guess my power was not enough.	Видимо, моей силы не хватило.
+The natural power I gathered with	Природная сила, которую я собрала
+my spell lost focus and was scattered...	заклинанием, потеряла фокус и рассеялась...
+It seems the spirits of nature	Похоже, духи природы
+were not in harmony at the moment.	сейчас не были в гармонии.
+However, if you come back later,	Однако если придёшь позже,
+I will try to help you. Of course,	я попробую тебе помочь. Конечно,
+there will still be the same possibility that I may fail.	вероятность, что я ошибусь, останется та же.
+Here's the enchanted stone you	Вот зачарованный камень, который ты
+wished to have. I created this	хотел. Я создала его
+with a lot of effort, so make	с большим трудом, так что
+good use of it.	используй его с умом.
+Fire property...	Стихия огня...
+the spirit of fire.	дух огня.
+Scorpion which endures the	Scorpion, что выдерживает
+blazing heat of the desert	палящий зной пустыни,
+is brimming with fire energy.	полон энергии огня.
+I need ^3377FF20 Scorpion Tails^000000.	Мне нужно ^3377FF20 Scorpion Tail^000000.
+Water property...	Стихия воды...
+the spirit of water.	дух воды.
+Ambernite...the spirit of	Ambernite... дух
+water is contained within its	воды скрыт в его
+protective shell...	защитной раковине...
+I will need ^3377FF20 Snail's Shell.^000000	Мне понадобится ^3377FF20 Snail's Shell.^000000
+Wind property...	Стихия ветра...
+the spirit of wind.	дух ветра.
+Stainer...the beetle	Stainer... жук,
+that flies through the sky	что летает по небу,
+has the wind's spirit.	обладает духом ветра.
+I need ^3377FF25 Rainbow Shells^000000.	Мне нужно ^3377FF25 Rainbow Shell^000000.
+Earth property...I need natural	Стихия земли... Мне нужен природный
+the spirit of the Earth.	дух Земли.
+Horn...that dwells in the forest	Horn... что живёт в лесу,
+is filled with the spirits of	полон духов
+earth and wood...Horn...	земли и дерева... Horn...
+I need ^3377FF15 Horn^000000 from Horns.	Мне нужно ^3377FF15 Horn^000000 с Horn.
+Do you wish to divide a pure	Желаешь разложить чистый
+enchanted stone into rough ones?	зачарованный камень на необработанные?
+Which property do you want to	Какую стихию ты хочешь
+divide? Earth, Water, Fire, Wind... 	разложить? Земля, Вода, Огонь, Ветер...
+Choose one.	Выбери одну.
+Please enter the	Пожалуйста, введи
+number of enchanted	количество зачарованных
+stones that you wish	камней, которые хочешь
+to divide. I can only	разложить. Я могу
+divide up to 10 at a time.	разложить до 10 за раз.
+many items right now.	много вещей сейчас.
+Put some of your stuff	Положи часть вещей
+in Kafra Storage, and then	в Kafra Storage, а потом
+come back to me, okay?	возвращайся ко мне, хорошо?
+I'll try to revert these	Я попробую вернуть эти
+enchanted stones to their	зачарованные камни в их
+rough forms. Enter a number	необработанный вид. Введи число
+from 1 to 9, or enter 0 if	от 1 до 9 или введи 0, если
+you decide to cancel.	решишь отменить.
+You want to cancel?	Хочешь отменить?
+Well, if you change your	Что ж, если ты
+mind, feel free to come	передумаешь, не стесняйся
+ask me to help at any time.	просить моей помощи в любое время.
+a number from 1 to 9.	число от 1 до 9.
+I will now chant the	Теперь я произнесу
+sacred words. Remember	священные слова. Запомни
+the number you entered!	число, которое ты ввёл!
+Umba Umba Kalapum! Umba! Ta!	Umba Umba Kalapum! Umba! Ta!
+Lukura Ukulele Um! Umba! Ka!	Lukura Ukulele Um! Umba! Ka!
+Abulaka Tabulakan! Umba! La!	Abulaka Tabulakan! Umba! La!
+Ombaludu Zan Kunu! Umba! Ku!	Ombaludu Zan Kunu! Umba! Ku!
+Kum Tum Lakulakun! Umba! Ha!	Kum Tum Lakulakun! Umba! Ha!
+Here's the rough enchanted stones	Вот необработанные зачарованные камни,
+you wished to have. I created this	которые ты хотел. Я создала их
+with a lot of effort, so make good	с большим трудом, так что используй
+use of them.	их с умом.
+So, you wish to have rough	Итак, ты хочешь необработанные
+fire stones? Then I will need	камни огня? Тогда мне понадобится
+water stones? Then I'll need	камни воды? Тогда мне понадобится
+wind stones? Then I will need	камни ветра? Тогда мне понадобится
+earth stones? Then I'll need	камни земли? Тогда мне понадобится
+a number from 1 to 10.	число от 1 до 10.
+^3355FFA human skull disturbingly	^3355FFУ двери жутко
+hangs beside the door. The door is	висит человеческий череп. Дверь
+locked tight, so you can't get in.	крепко заперта, так что войти нельзя.
+As you peer through the keyhole,	Заглянув в замочную скважину,
+you can see somebody moving inside the room.^000000	ты видишь, что в комнате кто-то двигается.^000000
+Examine the skull.	Осмотреть череп.
+^3355FFYou see that the eye sockets	^3355FFТы видишь, что глазницы
+of the skull are empty.	черепа пусты.
+How peculiar...	Как странно...
+It seems that Gemstones	Похоже, Gemstone
+would fit perfectly inside of	идеально подойдут к
+them.^000000	ним.^000000
+^3355FFYou see the left eye socket of the	^3355FFТы видишь левую глазницу
+skull. What do you want to do?^000000	черепа. Что ты хочешь сделать?^000000
+^3355FFYou see the right eye socket of	^3355FFТы видишь правую глазницу
+the skull. What do you want to do?^000000	черепа. Что ты хочешь сделать?^000000
+^3355FF..............................^000000	^3355FF..............................^000000
+You have the feeling that the	Тебе кажется, что
+skull is grinning at you. But...	череп тебе скалится. Но...
+It's probably just a trick of the light.^000000	Наверное, это просто игра света.^000000
+^3355FFSuddenly, a clicking sound comes	^3355FFВдруг из глазниц черепа
+from the skull's eye sockets and	раздаётся щелчок, и
+the door opens. Before you know	дверь открывается. Не успеешь
+it, you walk inside as if guided	опомниться, как заходишь внутрь, будто тебя
+by an unseen force...^000000	ведёт невидимая сила...^000000
+^3355FFYou decided to pass by the door.	^3355FFТы решил пройти мимо двери.
+It looks like it might be too hard to open.^000000	Похоже, открыть её может быть слишком трудно.^000000
+I am so sick and tired of	Как же мне надоел
+my husband!! It's like he	мой муж!! Он будто
+flirts with every girl	флиртует с каждой девушкой
+in the village!	в деревне!
+If I see him flirting with	Если я снова увижу, как он
+women again...I swear...	флиртует с женщинами... клянусь...
+I will show him hell!!	я устрою ему ад!!
+Umba~ umbaumbah!	Umba~ umbaumbah!
+Umbah woomumum!	Umbah woomumum!
+Umbah woomum umbabah!	Umbah woomum umbabah!
+Umbaumbah wooga wooga	Umbaumbah wooga wooga
+Umbaumbabah babababah!	Umbaumbabah babababah!
