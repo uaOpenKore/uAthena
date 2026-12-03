@@ -117657,3 +117657,303 @@ like you did collecting	як під час збору
 the bath water samples.	зразків води з купальні.
 If you get all 4 puddle samples at once	Якщо збереш усі 4 зразки з калюж за раз,
 it may be more convenient. However,	може, буде зручніше. Однак
+there's the risk of samples being damaged or mixed up.	є ризик, що зразки пошкодяться чи переплутаються.
+Therefore, I'm going to send you one place at a time. Good luck.	Тому я посилатиму тебе в одне місце за раз. Щасти.
+Go to the puddle to the east of the village,	Іди до калюжі на сході від села,
+It's going to be at 2 o'clock from here.	вона буде на 2 годині звідси.
+You have the sample from the puddle to the east?	У тебе зразок зі східної калюжі?
+Get me a sample from the puddle from the west.	Принеси мені зразок із західної калюжі.
+It's not completely to the west...	Вона не зовсім на заході...
+The puddle should be at 7 o'clock	Калюжа має бути на 7 годині
+Take care not to damage the sample.	Обережно, не пошкодь зразок.
+Go to the puddle to the west of the village,	Іди до калюжі на заході від села,
+It's going to be at 7 o'clock from here.	вона буде на 7 годині звідси.
+You have the sample from the puddle to the west?	У тебе зразок із західної калюжі?
+The puddle to the south	Південна калюжа
+should be... at 6 o'clock from here.	має бути... на 6 годині звідси.
+I can't emphasize this enough, even if I did it 1000000000000000000000 times.	Не можу наголосити на цьому досить, навіть якби повторив 1000000000000000000000 разів.
+Please take care that	Будь ласка, стеж,
+the sample is not damaged.	щоб зразок не пошкодився.
+The puddle to the south is located	Південна калюжа розташована
+at 6 o'clock from here.	на 6 годині звідси.
+You have the sample from the puddle to the south?	У тебе зразок із південної калюжі?
+Now only the puddle to the north	Тепер лишилося взяти зразок
+remains to be sampled.	лише з північної калюжі.
+Please get me the sample from the puddle to the north.	Будь ласка, принеси мені зразок із північної калюжі.
+It's not completely to the north.	Вона не зовсім на півночі.
+it's at 11 o'clock from the village.	вона на 11 годині від села.
+Please get me a sample from the puddle to the north.	Будь ласка, принеси мені зразок із північної калюжі.
+It's not exactly north of the village.	Вона не точно на північ від села.
+The puddle should be located at 11 o'clock	Калюжа має бути на 11 годині
+You brought the last sample from the puddle from the north.	Ти приніс останній зразок — із північної калюжі.
+Great work. You've done really well.	Чудова робота. Ти справді добре впорався.
+Now, I'm going to do some research	Тепер я проведу дослідження
+with these samples,	з цими зразками,
+looking at the relationship between	вивчаючи зв'язок між
+these puddles and the bath.	цими калюжами й купальнею.
+If I finish this experiment...	Якщо закінчу цей експеримент...
+There's probably nothing else to do. While I run the experiment,	Більше, мабуть, робити нічого. Поки я проводжу експеримент,
+why don't you go and entertain yourself?	чому б тобі не розважитися?
+Comparison of the samples and the bath water	Порівняння зразків із водою купальні
+will take about 12 hours.	займе близько 12 годин.
+What? You're here? Well...	Що? Ти тут? Ну...
+But the sample studies have not been finished.	Але дослідження зразків ще не закінчено.
+This is an experiment for the final result,	Це експеримент для остаточного результату,
+so don't be too hasty.	тож не поспішай.
+I think the research will take about 12 hours.	Гадаю, дослідження займе близько 12 годин.
+Come back then.	Тоді й повертайся.
+You're here? Finally,	Ти тут? Нарешті
+the experiment results are all in.	всі результати експерименту готові.
+Do you want to look at the results?	Хочеш поглянути на результати?
+Actually, I don't want to.	Насправді не хочу.
+Look at the results.	Поглянути на результати.
+Good thinking. Actually, it may hurt	Слушна думка. Насправді звичайним людям
+regular people's brains to look at it.	від цього може заболіти голова.
+You're curious about the results? Really???	Тобі цікаві результати? Справді???
+OK, here it is.	Гаразд, ось.
+There are no volcanoes around the area	Довкола немає вулканів,
+and no record of volcanoes in the past,	і в минулому про них немає записів,
+but the water temperature is that high...	а температура води така висока...
+Isn't it surprising?	Хіба не дивно?
+The ingredients are... yes.	Склад... так.
+There are certainly substances that are beneficial for you humans.	Там точно є речовини, корисні для вас, людей.
+But, there are also substances	Але є й речовини,
+that are fatal to us Raffles,	смертельні для нас, Raffle,
+or other races.	чи інших рас.
+And if you look at the electric conductivity,	А якщо глянути на електропровідність,
+it is quite higher than that of the average water.	вона значно вища, ніж у звичайної води.
+My theory is that	Моя теорія така,
+this must be the cause of the mysterious power.	що саме це — причина таємничої сили.
+That's what I'm thinking about.	Ось над чим я думаю.
+Anyhow.	Хай там як.
+There is something at work that science cannot explain	У воді купальні діє щось,
+in the bath water...	чого наука пояснити не може...
+Take the unidentified creature, for instance.	Візьмімо, наприклад, невідому істоту.
+How strange is it that a fish can live	Як дивно, що риба може жити
+in such warm water?	в такій теплій воді?
+I'm not satisfied with the research results and conclusions.	Я не задоволений результатами й висновками дослідження.
+it will remain a mystery...	це лишиться загадкою...
+I was thinking about what you would want	Я думав, чого ти хотів би
+for your reward... and I felt	як винагороду... і мені стало
+a little... sad.	трохи... сумно.
+During our short time here together working on these projects,	За той короткий час, що ми разом працювали над цими проєктами,
+I sent you all over the place.	я ганяв тебе всюди.
+It must've been hard, but you didn't complain at all.	Тобі, мабуть, було важко, але ти зовсім не скаржився.
+And unlike some of the other guys I've had,	І на відміну від деяких інших, що були в мене,
+you never skipped work.	ти ніколи не прогулював роботу.
+I suppose I've grown fond of you,	Мабуть, я до тебе прив'язався,
+so that it saddens me to say goodbye...	тож мені сумно прощатися...
+But thank you anyhow. I've been researching for a while,	Але однаково дякую. Я давно займаюся дослідженнями,
+but I've never met such an excellent research assistant as you.	але такого чудового асистента, як ти, ще не зустрічав.
+Hmm? By the way...	Хм? До речі...
+Could it be because you are also sad	Невже тобі теж сумно
+about parting ways?	розлучатися?
+With this weight, I can't give you a reward!	З такою вагою я не можу дати тобі винагороду!
+The best research assistant in my life...	Найкращий асистент у моєму житті...
+If we happen to run into each other again,	Якщо ми знову випадково зустрінемося,
+let's work on a research project once more.	давай ще раз попрацюємо над дослідженням.
+Hmm? No?... What are you doing here?	Хм? Ні?... Що ти тут робиш?
+Could it be that you suddenly want to look at	Невже тобі раптом захотілося поглянути
+the research report???	на звіт про дослідження???
+Look at the report.	Поглянути на звіт.
+I came to say hello.	Я прийшов привітатися.
+Haven't I shown it to you before?	Хіба я тобі його раніше не показував?
+Maybe I haven't shown you.	Може, й не показував.
+Sorry about that. So you wanted to see it so badly	Вибач. Тож тобі так кортіло його побачити,
+that you came back to see me?	що ти повернувся до мене?
+Great! Here it is.	Чудово! Ось він.
+This concludes the report of	На цьому звіт про
+Mora Village's mysterious bath.	таємничу купальню села Mora завершено.
+You want to look again?	Хочеш поглянути ще раз?
+Look again.	Поглянути ще раз.
+Don't look again.	Не дивитися ще раз.
+Sure... As you wish!!	Звісно... Як забажаєш!!
+Goodbye. Come by any time,	Бувай. Заходь будь-коли,
+Oh, You came to say hi. I see.	О, ти прийшов привітатися. Зрозуміло.
+I've been telling you that I lucked out in picking you as my research assistant.	Я всім кажу, що мені пощастило вибрати тебе асистентом.
+Come by any time,	Заходь будь-коли,
+Hmm? I'm Researcher Inffle.	Хм? Я дослідник Inffle.
+[Experimental Results]	[Результати експерименту]
+*** Researcher - Inffle	*** Дослідник - Inffle
+<Research topic>	<Тема дослідження>
+*** Bath of Mora Village	*** Купальня села Mora
+<Aim>	<Мета>
+To investigate the mysterious power of the bath water	Дослідити таємничу силу води купальні
+and to find out ways to better utilize	й знайти способи краще використовувати
+the water.	цю воду.
+<Methods>	<Методи>
+1. Obtained an unidentified DNA sample.	1. Отримано зразок невідомої ДНК.
+Obtained a sample of an unidentified DNA,	Отримано зразок невідомої ДНК
+and collected more samples to look further into it.	і зібрано більше зразків для подальшого вивчення.
+2. A comparison analysis on the unidentified DNA	2. Порівняльний аналіз невідомої ДНК
+Concluded that the DNA belongs to	Встановлено, що ДНК належить
+an unidentified creature living in the bath water.	невідомій істоті, що живе у воді купальні.
+from the swordfish DNA.	від ДНК риби-меча.
+3. Research on the puddles around the village	3. Дослідження калюж довкола села
+From the four puddles around the village,	У чотирьох калюжах довкола села
+confirmed that the testing substances were	підтверджено, що досліджувані речовини
+distributed evenly across the puddles.	рівномірно розподілені по калюжах.
+It is thought that the four puddles	Вважається, що чотири калюжі
+the mysterious power.	таємнича сила.
+<Material analysis>	<Аналіз складу>
+*** PH ************ 9.8	*** PH ************ 9.8
+*** Solid residues *** 176	*** Сухий залишок *** 176
+*** K+ ************ 0,23	*** K+ ************ 0,23
+*** Ca++ ********** 1.83	*** Ca++ ********** 1.83
+*** Cl- *********** 26.2	*** Cl- *********** 26.2
+*** HCO3- ********* 31.0	*** HCO3- ********* 31.0
+*** H2S *********** 1.7	*** H2S *********** 1.7
+*** Na++ ********** 51.9	*** Na++ ********** 51.9
+*** Mg+ *********** 0.03	*** Mg+ *********** 0.03
+*** SO4- ********** 5.0	*** SO4- ********** 5.0
+*** F ************* 12.8	*** F ************* 12.8
+*** SiO2 ********** 23.9	*** SiO2 ********** 23.9
+*** Li ************ 0.06	*** Li ************ 0.06
+*** CO3+ ********** 22.8	*** CO3+ ********** 22.8
+*** Sr ************ 0.04	*** Sr ************ 0.04
+*** Ge ************ 0.004	*** Ge ************ 0.004
+*** T-solids ****** 165	*** Загальний залишок ****** 165
+*** Electric conductivity **** 500	*** Електропровідність **** 500
+*** Longitude ********** 4.6	*** Довгота ********** 4.6
+Something looks at you from head to toe, and disappears, mocking you.	Щось оглядає тебе з голови до ніг і зникає, насміхаючись.
+You see a dark hole. As you show interest, something disappears quickly into the dark hole.	Ти бачиш темну нору. Щойно ти цікавишся, щось швидко зникає в темній норі.
+Arrgghh!!!	А-а-ргх!!!
+Why you bother me.	Чого ти мене чіпати.
+You stop bullying me.	Ти перестати мене кривдити.
+Bully anyway.	Однаково кривдити.
+You... Good.	Ти... Добрий.
+Everybody calls me monster.	Усі звати мене монстр.
+Hit me. Bully. Me tired.	Бити мене. Кривдити. Я втомитися.
+My name Fishee.	Моє ім'я Fishee.
+Dad name me.	Тато назвати мене.
+He appears to be rambling.	Схоже, він белькоче.
+Bully. Fun. Every day.	Кривдити. Весело. Щодня.
+I talk. Still bully.	Я говорити. Однаково кривдити.
+You... Good. Help Fishee?	Ти... Добрий. Допомогти Fishee?
+You good. Good!	Ти добрий. Добрий!
+Me didn't live here.	Я не жити тут.
+Me lived puddle.	Я жити калюжа.
+Puddle. Live there.	Калюжа. Жити там.
+Me sleep weird.	Я спати дивно.
+Wake up one day.	Одного дня прокинутися.
+Here, bath.	Тут, купальня.
+Don't know how go home.	Не знати, як іти додому.
+Me just live here.	Я просто жити тут.
+Grow big. Hole small.	Вирости великий. Нора мала.
+Can't get in.	Не пролізти.
+Me miss family. Me want to see family.	Я сумувати за родина. Я хотіти бачити родина.
+You good. How my family do.	Ти добрий. Як моя родина.
+Bring me. Good.	Принести мені. Добре.
+How would I know who is your family?	Звідки мені знати, хто твоя родина?
+Us fish stupid.	Ми, риби, дурні.
+Stupid. But know family name.	Дурні. Але знати ім'я родини.
+Family know name Fishee. Family come.	Родина знати ім'я Fishee. Родина прийти.
+You forgot me name?	Ти забути моє ім'я?
+Please tell me your name again!	Будь ласка, скажи своє ім'я ще раз!
+I know your name.	Я знаю твоє ім'я.
+Your memory, like fish.	Твоя пам'ять, як риба.
+Stupid. I talk.	Дурний. Я говорити.
+My name Fishee, Fishee!!	Моє ім'я Fishee, Fishee!!
+You have lots.	У тебе багато.
+I give. To you.	Я давати. Тобі.
+Empty bag. Come back.	Порожня сумка. Повертатися.
+You told me my family ok. Thank you.	Ти сказати, моя родина гаразд. Дякувати.
+Re... Don't know word.	Ви... Не знати слово.
+Perhaps... Reward??	Може... Винагорода??
+Yes. That. You good.	Так. Це. Ти добрий.
+Smart. Give you reward.	Розумний. Дати тобі винагорода.
+This, I got from bath.	Це я знайти в купальні.
+No. Someone left it.	Ні. Хтось залишити.
+... ... Good guy. I give you.	... ... Добрий. Я давати тобі.
+You...  I saw. Feeling. I saw. Feeling.	Ти... Я бачити. Відчуття. Я бачити. Відчуття.
+You... Name?	Ти... Ім'я?
+No know. No remember..	Не знати. Не пам'ятати..
+Who.. you... are?	Хто.. ти... є?
+The unidentified creature is attacking. What will you do?	Невідома істота нападає. Що робитимеш?
+Attack with a weapon.	Атакувати зброєю.
+Attack using a skill.	Атакувати вмінням.
+Attack using teeth.	Атакувати зубами.
+Run away in fear.	Тікати зі страху.
+You use your steel-like teeth to bite the unidentified creature, but the frightened creature dodged. He stares at you with strange eyes.	Ти намагаєшся вкусити невідому істоту своїми сталевими зубами, але налякана істота ухилилася. Вона дивиться на тебе дивними очима.
+Fortunately, the unidentified creature did not come after you.	На щастя, невідома істота не погналася за тобою.
+When you attempt to run away, the unidentified creature sees you and attacks. You fail to escape.	Коли ти намагаєшся втекти, невідома істота бачить тебе й нападає. Утекти не вдається.
+You won. The unidentified creature is unconscious.	Ти переміг. Невідома істота знепритомніла.
+Look for the research tools.	Пошукати дослідницькі інструменти.
+You attempted to look for the research tools,	Ти спробував пошукати дослідницькі інструменти,
+You'd better lighten your load	Краще полегши ношу
+and come back.	й повертайся.
+Found Researcher Raffle's ^0000FF Research tool ^000000.	Знайдено ^0000FF дослідницький інструмент ^000000 дослідника Raffle.
+How will you bully the creature?	Як ти дошкулятимеш істоті?
+You bully the unidentified creature. This is kind of fun.	Ти дошкуляєш невідомій істоті. Це навіть весело.
+You bully the unidentified creature for the second time. It's definitely entertaining.	Ти вдруге дошкуляєш невідомій істоті. Це точно розважає.
+You bully the unidentified creature for the third time. It's fun, but now it is time to stop.	Ти втретє дошкуляєш невідомій істоті. Весело, але час зупинитися.
+Check the body of the unidentified creature.	Оглянути тіло невідомої істоти.
+While you were checking the body of the unidentified creature, your fingers touch something. You got lucky, but due to your heavy load you failed to obtain a ^0000FF Mora Coin^000000.	Оглядаючи тіло невідомої істоти, ти пальцями торкаєшся чогось. Пощастило, але через важку ношу отримати ^0000FF Mora Coin^000000 не вдалося.
+While you were checking the body of the unidentified creature, your fingers touch something. Lucky. Obtained a ^0000FF Mora Coin^000000.	Оглядаючи тіло невідомої істоти, ти пальцями торкаєшся чогось. Пощастило. Отримано ^0000FF Mora Coin^000000.
+As soon as you touch the creature's body, it wakes up and disappears into the dark hole.	Щойно ти торкаєшся тіла істоти, вона прокидається й зникає в темній норі.
+The unidentified creature shoots a stream of bath water.	Невідома істота пускає струмінь води з купальні.
+The unidentified creature dashes at you with great speed. It appears to be attempting a headbutt.	Невідома істота з величезною швидкістю мчить на тебе. Схоже, хоче вдарити головою.
+The unidentified creature runs at you with its teeth bared. It appears to be attempting to bite.	Невідома істота біжить на тебе, вишкіривши зуби. Схоже, хоче вкусити.
+Dodge.	Ухилитися.
+Block.	Заблокувати.
+It's too much. Run away.	Це занадто. Тікати.
+The unidentified creature shoots a stream of water at you, but you dodge it easily by tilting your body.	Невідома істота пускає в тебе струмінь води, але ти легко ухиляєшся, нахиливши тіло.
+The unidentified creature shoots a stream of water at you, but you dodge it while picking your nose.	Невідома істота пускає в тебе струмінь води, але ти ухиляєшся, колупаючись у носі.
+The unidentified creature dashes at you attempting a headbutt, but you are not the one to succumb to such an attack.	Невідома істота мчить на тебе, намагаючись ударити головою, але ти не з тих, хто піддається такій атаці.
+The unidentified creature dashes at you attempting a headbutt, but you move slightly to dodge the attack.	Невідома істота мчить на тебе, намагаючись ударити головою, але ти злегка зсуваєшся й ухиляєшся.
+The unidentified creature dashes at you attempting a headbutt, but you dodge the attack while picking your nose.	Невідома істота мчить на тебе, намагаючись ударити головою, але ти ухиляєшся, колупаючись у носі.
+The unidentified creature dashes at you attempting a headbutt, but you dodge the attack easily.	Невідома істота мчить на тебе, намагаючись ударити головою, але ти легко ухиляєшся.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack by moving slightly.	Невідома істота біжить на тебе, вишкіривши зуби, але ти злегка зсуваєшся й ухиляєшся.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack while stretching.	Невідома істота біжить на тебе, вишкіривши зуби, але ти ухиляєшся, потягуючись.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack while counting Zenies.	Невідома істота біжить на тебе, вишкіривши зуби, але ти ухиляєшся, рахуючи Zeny.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack lightly.	Невідома істота біжить на тебе, вишкіривши зуби, але ти легко ухиляєшся.
+Fortunately ^BF2C15Unidentified creature^000000	На щастя, ^BF2C15невідома істота^000000
+did not come after you.	не погналася за тобою.
+When you attempt to run away, the unidentified creature sees you and attacks.	Коли ти намагаєшся втекти, невідома істота бачить тебе й нападає.
+You fail to escape.	Утекти не вдається.
+You lost to the unidentified creature. Your mind goes blank and you faint.	Ти програв невідомій істоті. У голові порожньо, і ти непритомнієш.
+You leave the bath with somebody's help.	Ти виходиш із купальні за чиєюсь допомогою.
+You find an area emitting a distinct aura.	Ти знаходиш місце з виразною аурою.
+You may be able to collect bath water samples.	Тут можна зібрати зразки води з купальні.
+Collect samples.	Зібрати зразки.
+To obtain a sample, you need a sample tube.	Щоб узяти зразок, потрібна пробірка.
+Collecting samples.	Збираєш зразки.
+Bath water sample collection complete.	Збір зразків води з купальні завершено.
+Bath water sample collection failed.	Не вдалося зібрати зразки води з купальні.
+Something is shining in the water.	У воді щось блищить.
+Look further.	Придивитися.
+of the unidentified creature.	невідомої істоти.
+You thought you saw it on the ground, but it was an illusion.	Тобі здалося, що ти бачив це на землі, але це була ілюзія.
+^FF0000Something appeared.^000000	^FF0000Щось з'явилося.^000000
+^FFFF00You cannot use the mysterious power of the bath water.^000000	^FFFF00Ти не можеш скористатися таємничою силою води купальні.^000000
+that the researcher talked about.	про яку казав дослідник.
+Will you collect a sample?	Зібрати зразок?
+Collect a sample.	Зібрати зразок.
+Don't collect a sample.	Не збирати зразок.
+You have no empty sample tubes.	У тебе немає порожніх пробірок.
+You already have a sample.	У тебе вже є зразок.
+When you called out, an answer came	Коли ти покликав, із калюжі
+from the puddle.	пролунала відповідь.
+Who? Fisher? Go!	Хто? Рибалка? Геть!
+I'm looking for a particular fish's family.	Я шукаю родину однієї риби.
+Family? What be that fish name?	Родина? Яке ім'я тієї риби?
+What was the name of the unidentified creature?	Як звали невідому істоту?
+You go.	Ти йти.
+It appears that the unidentified creature's family is not here.	Схоже, родини невідомої істоти тут немає.
+Husband here come. Your son.	Чоловік сюди прийти. Твій син.
+News here.	Новини тут.
+Another creature from the puddle spoke to you.	До тебе заговорила інша істота з калюжі.
+What? Missing son news?	Що? Новини про зниклого сина?
+The two fish were very excited,	Дві риби дуже схвилювалися,
+and their conversation was hard to follow.	і їхню розмову було важко зрозуміти.
+You waited for them to calm down	Ти зачекав, поки вони заспокояться,
+and told them the full story.	і розповів їм усю історію.
+Yes... At night, son	Так... Уночі син
+gone... Night fishers.	зникнути... Нічні рибалки.
+Son stupid. Caught. Dead. OK.	Син дурний. Спійманий. Мертвий. Гаразд.
+[Fishee's Mom]	[Мама Fishee]
+Fishee alive. Great. Great.	Fishee живий. Чудово. Чудово.
+You yelled out loud for fish,	Ти голосно кликав рибу,
+but there is no response.	але відповіді немає.
+I don't think anybody lives	Здається, в цій калюжі
+in this puddle.	ніхто не живе.

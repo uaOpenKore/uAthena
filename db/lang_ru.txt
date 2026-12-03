@@ -117657,3 +117657,303 @@ like you did collecting	как во время сбора
 the bath water samples.	образцов воды из купальни.
 If you get all 4 puddle samples at once	Если соберёшь все 4 образца из луж за раз,
 it may be more convenient. However,	может, будет удобнее. Однако
+there's the risk of samples being damaged or mixed up.	есть риск, что образцы повредятся или перепутаются.
+Therefore, I'm going to send you one place at a time. Good luck.	Поэтому я буду посылать тебя в одно место за раз. Удачи.
+Go to the puddle to the east of the village,	Иди к луже к востоку от деревни,
+It's going to be at 2 o'clock from here.	она будет на 2 часа отсюда.
+You have the sample from the puddle to the east?	У тебя образец из восточной лужи?
+Get me a sample from the puddle from the west.	Принеси мне образец из западной лужи.
+It's not completely to the west...	Она не совсем на западе...
+The puddle should be at 7 o'clock	Лужа должна быть на 7 часов
+Take care not to damage the sample.	Осторожно, не повреди образец.
+Go to the puddle to the west of the village,	Иди к луже к западу от деревни,
+It's going to be at 7 o'clock from here.	она будет на 7 часов отсюда.
+You have the sample from the puddle to the west?	У тебя образец из западной лужи?
+The puddle to the south	Южная лужа
+should be... at 6 o'clock from here.	должна быть... на 6 часов отсюда.
+I can't emphasize this enough, even if I did it 1000000000000000000000 times.	Не могу подчеркнуть это достаточно, даже если бы повторил 1000000000000000000000 раз.
+Please take care that	Пожалуйста, следи,
+the sample is not damaged.	чтобы образец не повредился.
+The puddle to the south is located	Южная лужа расположена
+at 6 o'clock from here.	на 6 часов отсюда.
+You have the sample from the puddle to the south?	У тебя образец из южной лужи?
+Now only the puddle to the north	Теперь осталось взять образец
+remains to be sampled.	только из северной лужи.
+Please get me the sample from the puddle to the north.	Пожалуйста, принеси мне образец из северной лужи.
+It's not completely to the north.	Она не совсем на севере.
+it's at 11 o'clock from the village.	она на 11 часов от деревни.
+Please get me a sample from the puddle to the north.	Пожалуйста, принеси мне образец из северной лужи.
+It's not exactly north of the village.	Она не точно к северу от деревни.
+The puddle should be located at 11 o'clock	Лужа должна быть на 11 часов
+You brought the last sample from the puddle from the north.	Ты принёс последний образец — из северной лужи.
+Great work. You've done really well.	Отличная работа. Ты правда хорошо справился.
+Now, I'm going to do some research	Теперь я проведу исследование
+with these samples,	с этими образцами,
+looking at the relationship between	изучая связь между
+these puddles and the bath.	этими лужами и купальней.
+If I finish this experiment...	Если закончу этот эксперимент...
+There's probably nothing else to do. While I run the experiment,	Больше, наверное, делать нечего. Пока я провожу эксперимент,
+why don't you go and entertain yourself?	почему бы тебе не развлечься?
+Comparison of the samples and the bath water	Сравнение образцов с водой купальни
+will take about 12 hours.	займёт около 12 часов.
+What? You're here? Well...	Что? Ты здесь? Ну...
+But the sample studies have not been finished.	Но исследование образцов ещё не закончено.
+This is an experiment for the final result,	Это эксперимент для окончательного результата,
+so don't be too hasty.	так что не спеши.
+I think the research will take about 12 hours.	Думаю, исследование займёт около 12 часов.
+Come back then.	Тогда и возвращайся.
+You're here? Finally,	Ты здесь? Наконец
+the experiment results are all in.	все результаты эксперимента готовы.
+Do you want to look at the results?	Хочешь взглянуть на результаты?
+Actually, I don't want to.	На самом деле не хочу.
+Look at the results.	Взглянуть на результаты.
+Good thinking. Actually, it may hurt	Здравая мысль. На самом деле обычным людям
+regular people's brains to look at it.	от этого может заболеть голова.
+You're curious about the results? Really???	Тебе интересны результаты? Правда???
+OK, here it is.	Ладно, вот.
+There are no volcanoes around the area	Вокруг нет вулканов,
+and no record of volcanoes in the past,	и в прошлом о них нет записей,
+but the water temperature is that high...	а температура воды такая высокая...
+Isn't it surprising?	Разве не удивительно?
+The ingredients are... yes.	Состав... да.
+There are certainly substances that are beneficial for you humans.	Там точно есть вещества, полезные для вас, людей.
+But, there are also substances	Но есть и вещества,
+that are fatal to us Raffles,	смертельные для нас, Raffle,
+or other races.	или других рас.
+And if you look at the electric conductivity,	А если взглянуть на электропроводность,
+it is quite higher than that of the average water.	она значительно выше, чем у обычной воды.
+My theory is that	Моя теория такова,
+this must be the cause of the mysterious power.	что именно это — причина таинственной силы.
+That's what I'm thinking about.	Вот над чем я думаю.
+Anyhow.	Как бы там ни было.
+There is something at work that science cannot explain	В воде купальни действует что-то,
+in the bath water...	чего наука объяснить не может...
+Take the unidentified creature, for instance.	Возьмём, например, неизвестное существо.
+How strange is it that a fish can live	Как странно, что рыба может жить
+in such warm water?	в такой тёплой воде?
+I'm not satisfied with the research results and conclusions.	Я не доволен результатами и выводами исследования.
+it will remain a mystery...	это останется загадкой...
+I was thinking about what you would want	Я думал, чего ты хотел бы
+for your reward... and I felt	в награду... и мне стало
+a little... sad.	немного... грустно.
+During our short time here together working on these projects,	За то короткое время, что мы вместе работали над этими проектами,
+I sent you all over the place.	я гонял тебя повсюду.
+It must've been hard, but you didn't complain at all.	Тебе, наверное, было трудно, но ты совсем не жаловался.
+And unlike some of the other guys I've had,	И в отличие от некоторых других, что были у меня,
+you never skipped work.	ты никогда не прогуливал работу.
+I suppose I've grown fond of you,	Наверное, я к тебе привязался,
+so that it saddens me to say goodbye...	так что мне грустно прощаться...
+But thank you anyhow. I've been researching for a while,	Но всё равно спасибо. Я давно занимаюсь исследованиями,
+but I've never met such an excellent research assistant as you.	но такого отличного ассистента, как ты, ещё не встречал.
+Hmm? By the way...	Хм? Кстати...
+Could it be because you are also sad	Неужели тебе тоже грустно
+about parting ways?	расставаться?
+With this weight, I can't give you a reward!	С таким весом я не могу дать тебе награду!
+The best research assistant in my life...	Лучший ассистент в моей жизни...
+If we happen to run into each other again,	Если мы снова случайно встретимся,
+let's work on a research project once more.	давай ещё раз поработаем над исследованием.
+Hmm? No?... What are you doing here?	Хм? Нет?... Что ты здесь делаешь?
+Could it be that you suddenly want to look at	Неужели тебе вдруг захотелось взглянуть
+the research report???	на отчёт об исследовании???
+Look at the report.	Взглянуть на отчёт.
+I came to say hello.	Я пришёл поздороваться.
+Haven't I shown it to you before?	Разве я тебе его раньше не показывал?
+Maybe I haven't shown you.	Может, и не показывал.
+Sorry about that. So you wanted to see it so badly	Извини. Так тебе так хотелось его увидеть,
+that you came back to see me?	что ты вернулся ко мне?
+Great! Here it is.	Отлично! Вот он.
+This concludes the report of	На этом отчёт о
+Mora Village's mysterious bath.	таинственной купальне деревни Mora завершён.
+You want to look again?	Хочешь взглянуть ещё раз?
+Look again.	Взглянуть ещё раз.
+Don't look again.	Не смотреть ещё раз.
+Sure... As you wish!!	Конечно... Как пожелаешь!!
+Goodbye. Come by any time,	Пока. Заходи когда угодно,
+Oh, You came to say hi. I see.	О, ты пришёл поздороваться. Понятно.
+I've been telling you that I lucked out in picking you as my research assistant.	Я всем говорю, что мне повезло выбрать тебя ассистентом.
+Come by any time,	Заходи когда угодно,
+Hmm? I'm Researcher Inffle.	Хм? Я исследователь Inffle.
+[Experimental Results]	[Результаты эксперимента]
+*** Researcher - Inffle	*** Исследователь - Inffle
+<Research topic>	<Тема исследования>
+*** Bath of Mora Village	*** Купальня деревни Mora
+<Aim>	<Цель>
+To investigate the mysterious power of the bath water	Исследовать таинственную силу воды купальни
+and to find out ways to better utilize	и найти способы лучше использовать
+the water.	эту воду.
+<Methods>	<Методы>
+1. Obtained an unidentified DNA sample.	1. Получен образец неизвестной ДНК.
+Obtained a sample of an unidentified DNA,	Получен образец неизвестной ДНК
+and collected more samples to look further into it.	и собрано больше образцов для дальнейшего изучения.
+2. A comparison analysis on the unidentified DNA	2. Сравнительный анализ неизвестной ДНК
+Concluded that the DNA belongs to	Установлено, что ДНК принадлежит
+an unidentified creature living in the bath water.	неизвестному существу, живущему в воде купальни.
+from the swordfish DNA.	от ДНК рыбы-меча.
+3. Research on the puddles around the village	3. Исследование луж вокруг деревни
+From the four puddles around the village,	В четырёх лужах вокруг деревни
+confirmed that the testing substances were	подтверждено, что исследуемые вещества
+distributed evenly across the puddles.	равномерно распределены по лужам.
+It is thought that the four puddles	Считается, что четыре лужи
+the mysterious power.	таинственная сила.
+<Material analysis>	<Анализ состава>
+*** PH ************ 9.8	*** PH ************ 9.8
+*** Solid residues *** 176	*** Сухой остаток *** 176
+*** K+ ************ 0,23	*** K+ ************ 0,23
+*** Ca++ ********** 1.83	*** Ca++ ********** 1.83
+*** Cl- *********** 26.2	*** Cl- *********** 26.2
+*** HCO3- ********* 31.0	*** HCO3- ********* 31.0
+*** H2S *********** 1.7	*** H2S *********** 1.7
+*** Na++ ********** 51.9	*** Na++ ********** 51.9
+*** Mg+ *********** 0.03	*** Mg+ *********** 0.03
+*** SO4- ********** 5.0	*** SO4- ********** 5.0
+*** F ************* 12.8	*** F ************* 12.8
+*** SiO2 ********** 23.9	*** SiO2 ********** 23.9
+*** Li ************ 0.06	*** Li ************ 0.06
+*** CO3+ ********** 22.8	*** CO3+ ********** 22.8
+*** Sr ************ 0.04	*** Sr ************ 0.04
+*** Ge ************ 0.004	*** Ge ************ 0.004
+*** T-solids ****** 165	*** Общий остаток ****** 165
+*** Electric conductivity **** 500	*** Электропроводность **** 500
+*** Longitude ********** 4.6	*** Долгота ********** 4.6
+Something looks at you from head to toe, and disappears, mocking you.	Что-то оглядывает тебя с головы до ног и исчезает, насмехаясь.
+You see a dark hole. As you show interest, something disappears quickly into the dark hole.	Ты видишь тёмную нору. Едва ты проявляешь интерес, что-то быстро исчезает в тёмной норе.
+Arrgghh!!!	А-а-ргх!!!
+Why you bother me.	Чего ты меня трогать.
+You stop bullying me.	Ты перестать меня обижать.
+Bully anyway.	Всё равно обижать.
+You... Good.	Ты... Добрый.
+Everybody calls me monster.	Все звать меня монстр.
+Hit me. Bully. Me tired.	Бить меня. Обижать. Я устать.
+My name Fishee.	Моё имя Fishee.
+Dad name me.	Папа назвать меня.
+He appears to be rambling.	Похоже, он лопочет.
+Bully. Fun. Every day.	Обижать. Весело. Каждый день.
+I talk. Still bully.	Я говорить. Всё равно обижать.
+You... Good. Help Fishee?	Ты... Добрый. Помочь Fishee?
+You good. Good!	Ты добрый. Добрый!
+Me didn't live here.	Я не жить здесь.
+Me lived puddle.	Я жить лужа.
+Puddle. Live there.	Лужа. Жить там.
+Me sleep weird.	Я спать странно.
+Wake up one day.	Однажды проснуться.
+Here, bath.	Здесь, купальня.
+Don't know how go home.	Не знать, как идти домой.
+Me just live here.	Я просто жить здесь.
+Grow big. Hole small.	Вырасти большой. Нора маленькая.
+Can't get in.	Не пролезть.
+Me miss family. Me want to see family.	Я скучать по семья. Я хотеть видеть семья.
+You good. How my family do.	Ты добрый. Как моя семья.
+Bring me. Good.	Принести мне. Хорошо.
+How would I know who is your family?	Откуда мне знать, кто твоя семья?
+Us fish stupid.	Мы, рыбы, глупые.
+Stupid. But know family name.	Глупые. Но знать имя семьи.
+Family know name Fishee. Family come.	Семья знать имя Fishee. Семья прийти.
+You forgot me name?	Ты забыть моё имя?
+Please tell me your name again!	Пожалуйста, скажи своё имя ещё раз!
+I know your name.	Я знаю твоё имя.
+Your memory, like fish.	Твоя память, как рыба.
+Stupid. I talk.	Глупый. Я говорить.
+My name Fishee, Fishee!!	Моё имя Fishee, Fishee!!
+You have lots.	У тебя много.
+I give. To you.	Я давать. Тебе.
+Empty bag. Come back.	Пустая сумка. Возвращаться.
+You told me my family ok. Thank you.	Ты сказать, моя семья в порядке. Спасибо.
+Re... Don't know word.	На... Не знать слово.
+Perhaps... Reward??	Может... Награда??
+Yes. That. You good.	Да. Это. Ты добрый.
+Smart. Give you reward.	Умный. Дать тебе награда.
+This, I got from bath.	Это я найти в купальне.
+No. Someone left it.	Нет. Кто-то оставить.
+... ... Good guy. I give you.	... ... Добрый. Я давать тебе.
+You...  I saw. Feeling. I saw. Feeling.	Ты... Я видеть. Чувство. Я видеть. Чувство.
+You... Name?	Ты... Имя?
+No know. No remember..	Не знать. Не помнить..
+Who.. you... are?	Кто.. ты... есть?
+The unidentified creature is attacking. What will you do?	Неизвестное существо нападает. Что будешь делать?
+Attack with a weapon.	Атаковать оружием.
+Attack using a skill.	Атаковать умением.
+Attack using teeth.	Атаковать зубами.
+Run away in fear.	Бежать от страха.
+You use your steel-like teeth to bite the unidentified creature, but the frightened creature dodged. He stares at you with strange eyes.	Ты пытаешься укусить неизвестное существо своими стальными зубами, но испуганное существо увернулось. Оно смотрит на тебя странными глазами.
+Fortunately, the unidentified creature did not come after you.	К счастью, неизвестное существо не погналось за тобой.
+When you attempt to run away, the unidentified creature sees you and attacks. You fail to escape.	Когда ты пытаешься убежать, неизвестное существо видит тебя и нападает. Сбежать не удаётся.
+You won. The unidentified creature is unconscious.	Ты победил. Неизвестное существо потеряло сознание.
+Look for the research tools.	Поискать исследовательские инструменты.
+You attempted to look for the research tools,	Ты попробовал поискать исследовательские инструменты,
+You'd better lighten your load	Лучше облегчи ношу
+and come back.	и возвращайся.
+Found Researcher Raffle's ^0000FF Research tool ^000000.	Найден ^0000FF исследовательский инструмент ^000000 исследователя Raffle.
+How will you bully the creature?	Как ты будешь досаждать существу?
+You bully the unidentified creature. This is kind of fun.	Ты досаждаешь неизвестному существу. Это даже весело.
+You bully the unidentified creature for the second time. It's definitely entertaining.	Ты во второй раз досаждаешь неизвестному существу. Это точно развлекает.
+You bully the unidentified creature for the third time. It's fun, but now it is time to stop.	Ты в третий раз досаждаешь неизвестному существу. Весело, но пора остановиться.
+Check the body of the unidentified creature.	Осмотреть тело неизвестного существа.
+While you were checking the body of the unidentified creature, your fingers touch something. You got lucky, but due to your heavy load you failed to obtain a ^0000FF Mora Coin^000000.	Осматривая тело неизвестного существа, ты пальцами касаешься чего-то. Повезло, но из-за тяжёлой ноши получить ^0000FF Mora Coin^000000 не удалось.
+While you were checking the body of the unidentified creature, your fingers touch something. Lucky. Obtained a ^0000FF Mora Coin^000000.	Осматривая тело неизвестного существа, ты пальцами касаешься чего-то. Повезло. Получена ^0000FF Mora Coin^000000.
+As soon as you touch the creature's body, it wakes up and disappears into the dark hole.	Едва ты касаешься тела существа, оно просыпается и исчезает в тёмной норе.
+The unidentified creature shoots a stream of bath water.	Неизвестное существо пускает струю воды из купальни.
+The unidentified creature dashes at you with great speed. It appears to be attempting a headbutt.	Неизвестное существо с огромной скоростью мчится на тебя. Похоже, хочет ударить головой.
+The unidentified creature runs at you with its teeth bared. It appears to be attempting to bite.	Неизвестное существо бежит на тебя, оскалив зубы. Похоже, хочет укусить.
+Dodge.	Увернуться.
+Block.	Заблокировать.
+It's too much. Run away.	Это слишком. Бежать.
+The unidentified creature shoots a stream of water at you, but you dodge it easily by tilting your body.	Неизвестное существо пускает в тебя струю воды, но ты легко уворачиваешься, наклонив тело.
+The unidentified creature shoots a stream of water at you, but you dodge it while picking your nose.	Неизвестное существо пускает в тебя струю воды, но ты уворачиваешься, ковыряясь в носу.
+The unidentified creature dashes at you attempting a headbutt, but you are not the one to succumb to such an attack.	Неизвестное существо мчится на тебя, пытаясь ударить головой, но ты не из тех, кто поддаётся такой атаке.
+The unidentified creature dashes at you attempting a headbutt, but you move slightly to dodge the attack.	Неизвестное существо мчится на тебя, пытаясь ударить головой, но ты слегка сдвигаешься и уворачиваешься.
+The unidentified creature dashes at you attempting a headbutt, but you dodge the attack while picking your nose.	Неизвестное существо мчится на тебя, пытаясь ударить головой, но ты уворачиваешься, ковыряясь в носу.
+The unidentified creature dashes at you attempting a headbutt, but you dodge the attack easily.	Неизвестное существо мчится на тебя, пытаясь ударить головой, но ты легко уворачиваешься.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack by moving slightly.	Неизвестное существо бежит на тебя, оскалив зубы, но ты слегка сдвигаешься и уворачиваешься.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack while stretching.	Неизвестное существо бежит на тебя, оскалив зубы, но ты уворачиваешься, потягиваясь.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack while counting Zenies.	Неизвестное существо бежит на тебя, оскалив зубы, но ты уворачиваешься, считая Zeny.
+The unidentified creature runs at you with its teeth bared, but you dodge the attack lightly.	Неизвестное существо бежит на тебя, оскалив зубы, но ты легко уворачиваешься.
+Fortunately ^BF2C15Unidentified creature^000000	К счастью, ^BF2C15неизвестное существо^000000
+did not come after you.	не погналось за тобой.
+When you attempt to run away, the unidentified creature sees you and attacks.	Когда ты пытаешься убежать, неизвестное существо видит тебя и нападает.
+You fail to escape.	Сбежать не удаётся.
+You lost to the unidentified creature. Your mind goes blank and you faint.	Ты проиграл неизвестному существу. В голове пусто, и ты теряешь сознание.
+You leave the bath with somebody's help.	Ты выходишь из купальни с чьей-то помощью.
+You find an area emitting a distinct aura.	Ты находишь место с отчётливой аурой.
+You may be able to collect bath water samples.	Здесь можно собрать образцы воды из купальни.
+Collect samples.	Собрать образцы.
+To obtain a sample, you need a sample tube.	Чтобы взять образец, нужна пробирка.
+Collecting samples.	Собираешь образцы.
+Bath water sample collection complete.	Сбор образцов воды из купальни завершён.
+Bath water sample collection failed.	Не удалось собрать образцы воды из купальни.
+Something is shining in the water.	В воде что-то блестит.
+Look further.	Присмотреться.
+of the unidentified creature.	неизвестного существа.
+You thought you saw it on the ground, but it was an illusion.	Тебе показалось, что ты видел это на земле, но это была иллюзия.
+^FF0000Something appeared.^000000	^FF0000Что-то появилось.^000000
+^FFFF00You cannot use the mysterious power of the bath water.^000000	^FFFF00Ты не можешь воспользоваться таинственной силой воды купальни.^000000
+that the researcher talked about.	о которой говорил исследователь.
+Will you collect a sample?	Собрать образец?
+Collect a sample.	Собрать образец.
+Don't collect a sample.	Не собирать образец.
+You have no empty sample tubes.	У тебя нет пустых пробирок.
+You already have a sample.	У тебя уже есть образец.
+When you called out, an answer came	Когда ты позвал, из лужи
+from the puddle.	раздался ответ.
+Who? Fisher? Go!	Кто? Рыбак? Прочь!
+I'm looking for a particular fish's family.	Я ищу семью одной рыбы.
+Family? What be that fish name?	Семья? Какое имя той рыбы?
+What was the name of the unidentified creature?	Как звали неизвестное существо?
+You go.	Ты идти.
+It appears that the unidentified creature's family is not here.	Похоже, семьи неизвестного существа здесь нет.
+Husband here come. Your son.	Муж сюда прийти. Твой сын.
+News here.	Новости здесь.
+Another creature from the puddle spoke to you.	С тобой заговорило другое существо из лужи.
+What? Missing son news?	Что? Новости о пропавшем сыне?
+The two fish were very excited,	Две рыбы очень разволновались,
+and their conversation was hard to follow.	и их разговор было трудно понять.
+You waited for them to calm down	Ты подождал, пока они успокоятся,
+and told them the full story.	и рассказал им всю историю.
+Yes... At night, son	Да... Ночью сын
+gone... Night fishers.	пропасть... Ночные рыбаки.
+Son stupid. Caught. Dead. OK.	Сын глупый. Пойман. Мёртв. Ладно.
+[Fishee's Mom]	[Мама Fishee]
+Fishee alive. Great. Great.	Fishee жив. Отлично. Отлично.
+You yelled out loud for fish,	Ты громко звал рыбу,
+but there is no response.	но ответа нет.
+I don't think anybody lives	Кажется, в этой луже
+in this puddle.	никто не живёт.
