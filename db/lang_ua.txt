@@ -93957,3 +93957,303 @@ the gate, and a slot where	механізм і щілину, куди,
 it looks you you can insert	схоже, можна вставити
 a card or permit. The lights	картку чи перепустку. Вогники
 are on, so it must be working.^000000	світяться, тож він, мабуть, працює.^000000
+^3355FFYou angrily kick the gate...	^3355FFТи сердито б'єш браму ногою...
+But no matter how much rage	Але хоч скільки люті
+you put into your kick, the	ти вкладаєш у удар,
+gate refuses to open for you.	брама не відчиняється.
+Oh, and your foot hurts too.^000000.	О, і нога тепер болить.^000000.
+^3355FFWait! That's not	^3355FFСтривай! Це не
+a good idea. You can't	найкраща ідея. Не можна
+smash down the gate to	розбивати браму
+a holy place: heroes don't	святого місця: герої не
+specialize in desecration.^000000	займаються блюзнірством.^000000
+For some reason, you look	Чомусь ти здаєшся
+familiar to me. Are you supposed	мені знайомим. Ти маєш
+to be here? Otherwise, you should	тут бути? Інакше тобі слід
+leave this place if you don't have	покинути це місце, якщо в тебе немає
+the proper authorization.	належного дозволу.
+I'm here on Vincent's behalf	Я тут від імені Вінсента
+Vincent sent you? I see.	Тебе прислав Вінсент? Ясно.
+You must have been looking	Ти, мабуть, шукав
+for me. I am High Priest Zhed,	мене. Я верховний жрець Зед,
+and I understand that you	і, наскільки розумію, у тебе
+have a package for me.	є для мене пакунок.
+Usually, Vincent doesn't	Зазвичай Вінсент не
+trust strangers to deliver	довіряє чужим доставляти
+these packages, but perhaps	ці пакунки, але, можливо,
+this was necessitated by some	цього вимагали якісь
+strange circumstance. Anyway,	дивні обставини. Хай там як,
+let's see what he sent me...	подивимося, що він мені надіслав...
+Hm? What's this?	Гм? Що це?
+Vincent sent a note?	Вінсент надіслав записку?
+I suppose this must be	Мабуть, це щось
+important. Give me just a	важливе. Дай мені
+moment to read this, please...	хвилинку прочитати, будь ласка...
+...Hrrrmm. Vincent. Now	...Гм-м-м. Вінсент. Тепер
+I understand. So he was being	я розумію. Отже, він
+intentionally cold towards Jenny	навмисно був холодним до Дженні
+and Phoebe so other people	й Фоба, щоб інші люди
+wouldn't get suspicious...	нічого не запідозрили...
+Still, I don't think he	Однак не думаю, що йому
+had to do that--it might	треба було так робити — може,
+have been a little too	це було трохи
+much. Well, I really	занадто. Що ж, я дуже
+appreciate your help	ціную твою допомогу
+in this matter, adventurer.	в цій справі, шукачу пригод.
+But tell me, did you only	Але скажи, ти допоміг
+help Vincent and risk your	Вінсентові й ризикував
+life because you were being	життям лише тому, що тобі
+paid? Were you only being	платили? Тебе мотивували
+motivated by the money?	лише гроші?
+Actually... I was just curious.	Насправді... Мені просто було цікаво.
+You were doing this just to	Ти робив це лише щоб
+satisfy your curiosity? Heh	вдовольнити цікавість? Хе-
+heh, that's very interesting.	хе, це дуже цікаво.
+That's also the best attitude	Це також найкраще ставлення
+for a brave adventurer. I like	для хороброго шукача пригод. Мені
+that. May I have your name?	це подобається. Можна твоє ім'я?
+Tell him your name.	Назвати йому своє ім'я.
+Yes, that's a fine name.	Так, гарне ім'я.
+It suits you well. I'll be sure	Воно тобі пасує. Я неодмінно
+to remember that. Again, let	його запам'ятаю. Ще раз
+me thank you for risking your	дякую, що ризикував
+life to retrive my belongings.	життям, щоб повернути мої речі.
+I shall be praying for	Я молитимуся, щоб
+Freya to guide and protect	Фрея вела й захищала
+you in your travels. Peace	тебе в мандрах. Мир
+managed to retrieve my	зумів повернути мої
+belongings for me. You are	речі. Ти
+a truly talented adventurer.	справді талановитий шукач пригод.
+May Freya protect you...	Хай Фрея захищає тебе...
+Ah, good, I was hoping you'd	А, добре, я сподівався, що ти
+show up here sooner or later.	рано чи пізно сюди прийдеш.
+I have a favor to ask of you	У мене є до тебе прохання,
+since I'm too busy to do it	бо я надто зайнятий, щоб виконати його
+myself, and I trust you more	сам, а тобі я довіряю більше,
+than any other adventurer.	ніж будь-якому іншому шукачеві пригод.
+However, before I give you	Однак, перш ніж я розповім
+the details, you must know	подробиці, ти маєш знати,
+that this favor must be kept	що це прохання слід тримати
+secret. In other words, once	в таємниці. Інакше кажучи, щойно
+I explain the task, you must	я поясню завдання, ти мусиш
+accept my request.	прийняти моє прохання.
+I understand, but if you	Розумію, але якщо ти
+come back and let me know.	повернися й скажи мені.
+It's very hard for me to find	Мені дуже важко знайти
+someone that I can really	когось, на кого справді можна
+rely on to do this for me...	покластися в цьому...
+Ah, I'm relieved to see	А, мені полегшало, що
+that you accept. Don't worry,	ти погоджуєшся. Не хвилюйся,
+this task isn't complicated,	це завдання не складне
+nor will it require much	й не вимагатиме великих
+in the way of sacrifice.	жертв.
+our country of Arunafeltz	наша країна Arunafeltz
+There's almost no separation	Тут майже немає розділення
+between politics, society,	між політикою, суспільством
+and our religion, really.	і нашою релігією.
+Now, the leader of our	Отже, глава нашої
+national religion, our pope,	державної релігії, наша Папа, —
+is a direct servant of Freya	пряма служниця Фреї,
+and delivers her messages	яка передає нам її послання.
+to us. As such, she must live	Тому вона мусить жити
+by very strict guidelines.	за дуже суворими правилами.
+Our pope is curious about	Наша Папа цікавиться
+the outside world and wishes	зовнішнім світом і хоче
+to learn more about what lies	дізнатися більше про те, що
+beyond Arunafeltz, but she	лежить за межами Arunafeltz, але
+cannot come easily by this	вона не може легко
+sort of knowledge.	здобути такі знання.
+Firstly, she cannot leave	По-перше, вона не може покинути
+Rachel, the place where the	Rachel, місце, де
+spirit of goddess Freya dwells.	перебуває дух богині Фреї.
+Secondly, all citizens and priests are forbidden to leave the city in	По-друге, усім громадянам і жерцям заборонено покидати місто,
+order to preserve our sanctity.	щоб зберегти нашу святість.
+These are implicit rules that	Це неписані правила, які
+normally aren't discussed openly,	зазвичай не обговорюють відкрито,
+but everyone follows them to	але всі їх дотримуються, щоб
+prevent from being stigmatized.	уникнути осуду.
+Frankly, I think it's somewhat shameful, but we're working on it.	Відверто кажучи, я вважаю це трохи ганебним, але ми над цим працюємо.
+Furthermore, our pope must	До того ж наша Папа мусить
+maintain her image of aloof	зберігати образ відстороненої
+piety, so it'd be inappropriate of her to openly question outside	благочестя, тож їй не личить відкрито розпитувати про справи
+world affairs. Although, such	зовнішнього світу. Хоча такі
+knowledge would benefit her...	знання були б їй корисні...
+That is why the high priests	Тому верховні жерці
+decided to enlist a trustworthy	вирішили залучити надійного
+adventurer to inform our pope	шукача пригод, щоб розповідати нашій Папі
+about the outside world. Now	про зовнішній світ. Тепер
+you understand why I've asked	ти розумієш, чому я попросив
+you to keep all of this secret.	тебе зберегти все це в таємниці.
+You won't need to divulge	Тобі не доведеться розкривати
+outrageous secrets or anything	приголомшливі таємниці чи щось
+like that. I presume mundane	таке. Гадаю, буденних
+details would be enough to	подробиць вистачить, щоб
+please her. Just let her be	її потішити. Просто дай їй
+able to envision your homeland.	змогу уявити твою батьківщину.
+Personally, I think it would	Особисто я вважаю, що нашій Папі
+be refreshing for our pope to	буде приємно
+hear a few of your stories as	почути кілька твоїх історій, адже
+she is always worshipping	вона завжди поклоняється
+our goddess on the behalf of	нашій богині від імені
+everyone in our glorious city.	всіх у нашому славному місті.
+Unfortunately, I cannot escort	На жаль, я не можу провести
+you to the priestess, but I will	тебе до жриці, але я
+relate the means to which you	розповім, як
+can gain an audience with her.	отримати в неї аудієнцію.
+First, you will need a ^FF0000High	Спершу тобі знадобиться ^FF0000High
+Priest's Recommendation^000000.	Priest's Recommendation^000000.
+I will write that for you, so	Я напишу її для тебе, тож
+there's no need to concern	про це не
+yourself with that. Next, you	хвилюйся. Далі тобі
+will need to gather ^FF000040 Glacial	треба зібрати ^FF000040 Glacial
+Hearts^000000 as symbolic proof of	Heart^000000 як символічний доказ
+your strength and purity.	твоєї сили й чистоти.
+While I finish writing this	Поки я дописую цю
+recommendation, let me tell	рекомендацію, дозволь розповісти,
+you how to get to the pope's	як дістатися до кабінету
+office where you must go once	Папи, куди ти маєш піти, щойно
+you gather 40 Glacial Hearts.	збереш 40 Glacial Heart.
+Head west from the chapel	Іди на захід від каплиці
+in the center of the temple,	в центрі храму,
+and then enter a door guarded	а потім увійди у двері, які охороняють
+by two soldiers. Show them your	двоє солдатів. Покажи їм свою
+recommendation and Glacial Hearts, and they should grant you passage.	рекомендацію й Glacial Heart, і вони мають тебе пропустити.
+I've finished writing	Я закінчив писати
+your recommendation.	твою рекомендацію.
+Well then, I guess I'll	Що ж, гадаю, побачимося,
+see you after you've	коли ти
+completed this task.	виконаєш це завдання.
+^3355FFYou received a High	^3355FFТи отримав рекомендацію
+Priest's recommendation.^000000	верховного жерця.^000000
+Once you gather	Щойно збереш
+^FF000040 Glacial Hearts^000000,	^FF000040 Glacial Heart^000000,
+you can show them, along	можеш показати їх разом
+with the recommendation I've	з рекомендацією, яку я
+written for you, to the soldiers	написав, солдатам,
+guarding the pope's office.	що охороняють кабінет Папи.
+When you're ready to go	Коли будеш готовий іти
+to the pope's office, just	до кабінету Папи, просто
+head west from the chapel	йди на захід від каплиці
+to the center of the temple:	в центрі храму:
+this is where the entrance is.	там вхід.
+Ah, thank you so much	А, щиро дякую,
+for spending some time	що провів трохи часу
+with the pope for me.	з Папою замість мене.
+I can tell that she really	Я бачу, їй справді
+enjoyed speaking to you.	сподобалося з тобою говорити.
+I am curious, though...	Хоча мені цікаво...
+Our pope is unaccustomed	Наша Папа не звикла
+to speaking with outsiders,	говорити з чужинцями,
+so I assume that you have	тож, гадаю, у тебе
+your own questions after	є власні питання після
+your conversation with her...	вашої розмови...
+Well, she did mention some Holy Ground...	Ну, вона згадала якусь Святу землю...
+She mentioned	Вона згадала
+the Holy Ground...?!	Святу землю...?!
+The Holy Ground is a place	Свята земля — це місце,
+where all humans, including	куди всім людям, навіть
+the pope, have been forbidden.	Папі, заборонено ходити.
+We used to allow people to	Колись ми дозволяли людям
+visit in the past, but... 	туди приходити, але... 
+Only the gods can access	Тепер туди мають доступ лише
+that place now. Listen, if	боги. Слухай, якщо
+the other priests ask about	інші жерці питатимуть про
+your conversation with the	твою розмову з
+pope, please do not make any	Папою, будь ласка, нічого
+mention of the Holy Ground.	не кажи про Святу землю.
+Please don't ask me	Будь ласка, не питай мене
+why, but believe me that	чому, але повір, що
+it's very important that	дуже важливо, щоб ти
+you feign ignorance of the	вдавав, що нічого не знаєш про
+Holy Ground's existence!	існування Святої землі!
+Excuse me, Zhed?	Перепрошую, Зеде?
+May I speak with you	Можна поговорити з вами
+for a moment? I need	хвилинку? Мені треба
+to talk to you about	обговорити з вами
+a private matter...	особисту справу...
+Er, yes, of course!	Е, так, звісно!
+Excuse me for a moment...	Перепрошую, я на хвилинку...
+While you're waiting for me,	Поки чекаєш на мене,
+why don't you relax in the	чому б не відпочити в
+next room? Don't forget:	сусідній кімнаті? Не забувай:
+there is no Holy Ground.	ніякої Святої землі немає.
+I'm sorry, but we're not	Вибач, але ми ще не
+quite finished with our	зовсім закінчили
+discussion. Why don't you	розмову. Чому б тобі не
+wait and relax in the next room	почекати й відпочити в сусідній кімнаті
+over there in the meantime?	тим часом?
+I apologize for making	Перепрошую, що змусив
+you wait for so long: I had	тебе так довго чекати: мені треба було
+some crucial matters to	обговорити деякі
+discuss. Now, that look	важливі справи. Тепер, цей вираз
+on your face tells me that	на твоєму обличчі каже,
+you have a pressing question.	що в тебе є нагальне питання.
+Ask about Bekento	Спитати про Бекенто
+Bekento? Ah, you must	Бекенто? А, ти, мабуть,
+have been speaking to	говорив із
+High Priestess Niren.	верховною жрицею Нірен.
+She's the only one that	Лише вона мене так
+calls me that. You see, my	називає. Розумієш, моє
+full name is Zhed Bekento.	повне ім'я — Зед Бекенто.
+Did Niren ask you anything	Нірен тебе про щось питала
+or tell you something that	чи казала щось
+was out of the ordinary?	незвичне?
+^3355FFAfter a little hesitation,	^3355FFТрохи повагавшись,
+you tell High Priest Zhed	ти розповідаєш верховному жерцю Зеду
+about your conversation	про свою розмову
+with High Priestess Niren.^000000	з верховною жрицею Нірен.^000000
+Yes. That sounds	Так. Це схоже
+like something she'd do.	на неї.
+I'll explain it all later, but	Я все поясню пізніше, але
+right now, I need to rest.	зараз мені треба відпочити.
+I'm getting old, you know.	Я старію, знаєш.
+Ah, but before you go, let	А, але перш ніж підеш, дозволь
+me warn you not to ^FF0000go near	попередити тебе ^FF0000не підходити
+the Holy Ground^000000. I repeat,	до Святої землі^000000. Повторюю:
+stay away from the Holy Ground.	тримайся подалі від Святої землі.
+^3355FFThe Holy Ground...	^3355FFСвята земля...
+Why is High Priest Zhed	Чому верховний жрець Зед
+so adamant about protecting	так уперто оберігає
+the Holy Ground? Regardless...	Святу землю? Хай там як...
+If you want to go there, then	Якщо хочеш туди піти, то
+just go there. Who'll stop you?^000000	просто йди. Хто тебе зупинить?^000000
+Whatever you do, whatever	Хоч що ти робитимеш, хоч які
+journeys you take, please	мандри здійснюватимеш, будь ласка,
+make sure that you stay	тримайся
+away from the Holy Ground!	подалі від Святої землі!
+^3355FFNow, more than ever,	^3355FFТепер, як ніколи,
+you feel compelled to	тебе тягне
+enter the Holy Ground.^000000	увійти на Святу землю.^000000
+Oh, it's you.	О, це ти.
+After everything I said,	Після всього, що я сказав,
+you still went ahead and	ти все ж пішов і
+visited the Holy Ground,	відвідав Святу землю,
+didn't you? Oh, well...	так? Ну що ж...
+Well, honestly, I've been	Чесно кажучи, мене
+temporarily suspended from	тимчасово відсторонили від
+work, but no need to worry.	роботи, але не хвилюйся.
+It's not your fault. I've been	Це не твоя провина. Я вже
+in conflict with the other High	давно в конфлікті з іншими верховними
+Priests for a while, anyway.	жерцями.
+Please don't worry about it.	Будь ласка, не переймайся цим.
+If not this, they would have	Якби не це, вони б
+found some other way to attack	знайшли інший спосіб атакувати
+me. It would only be a matter	мене. Це було лише питання
+of time. They're exaggerating	часу. Вони роздмухують
+your intrusion for their benefit.	твоє вторгнення собі на користь.
+All I want is for	Я лише хочу, щоб
+Arunafeltz to be safe	Arunafeltz був у безпеці
+and at peace. I hope this	й мирі. Сподіваюся, цю
+land is not twisted by the	землю не спотворять
+greedy humans. I hope all will	жадібні люди. Сподіваюся, все
+work according to Freya's will.	буде згідно з волею Фреї.
+Ah, and please do not	А, і, будь ласка, не
+blame Niren. She must have	звинувачуй Нірен. У неї, мабуть,
+her own reasons for her own	є свої причини для
+actions. She has changed	таких вчинків. Вона дуже змінилася,
+much but in the end, I think	але зрештою, думаю,
+that we are still friends.	ми все ще друзі.
+One last thing:	Ще одне:
+try not to let the	постарайся, щоб
+other priests catch you	інші жерці не спіймали тебе
+doing anything forbidden.	на чомусь забороненому.
