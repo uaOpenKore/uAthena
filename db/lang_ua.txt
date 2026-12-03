@@ -114357,3 +114357,303 @@ Help for justice,	Допомагай справедливості,
 Elimination of evil.	Знищуй зло.
 But the important point is... the Archangel Wing is damaged!	Але найважливіше... Archangel Wing пошкоджено!
 I believe that you will become the dominator of the new world!	Вірю, що ти станеш володарем нового світу!
+Initialization requires ^0000ff3 units of Silvervine Fruit^000000. The wing will not be damaged except for the enchanted capability.	Для скидання потрібно ^0000ff3 Silvervine Fruit^000000. Крило не пошкодиться, зникне лише вкладена властивість.
+Ok, I want initialize it.	Гаразд, хочу скинути.
+Oh... you have unequipped the Archangel Wing!	Ой... ти зняв Archangel Wing!
+This equipment has not been enchanted, please check it again!	Це спорядження не зачароване, будь ласка, перевір ще раз!
+Cannot proceed with the quest. You are carrying too many items. -	Неможливо продовжити квест. У тебе забагато предметів. -
+Traveling at such confusing times?	Мандруєш у такі неспокійні часи?
+Villagers have been feeling more threatened by evil spirits recently.	Останнім часом мешканцям села дедалі більше загрожують злі духи.
+Villagers are scared and trembling with fear.	Мешканці налякані й тремтять від страху.
+So... the citizens of Port Malaya will feel uncomfortable around you even though there are no hard feelings toward you.	Тож... жителям Port Malaya буде ніяково поруч із тобою, хоч і без жодної неприязні до тебе.
+Inns and stops may be closed to outsiders.	Заїжджі двори й зупинки можуть бути зачинені для чужинців.
+There is no definite solution to this, but you might want to meet Phong in Mumbaki first.	Певного рішення немає, але, може, тобі спершу варто зустрітися з Phong in Mumbaki.
+If the village leader gives his confirmation, other people might be less worried.	Якщо староста села поручиться, інші, може, менше хвилюватимуться.
+I will mark on the map the location of Phong in Mumbaki.	Я позначу на мапі, де Phong in Mumbaki.
+I welcome your visit though the times are harsh.	Я радий твоєму візиту, хоч часи й суворі.
+Meet with Phong in Mumbaki first.	Спершу зустрінься з Phong in Mumbaki.
+If you are proven to have a pure soul, other villagers will not avoid you.	Якщо доведеш, що в тебе чиста душа, інші мешканці не цуратимуться тебе.
+If you are not sure of the location, I will mark it on your map.	Якщо не певен, де це, я позначу на твоїй мапі.
+How is the life here?	Як тут живеться?
+People aren't so bad are they?	Люди ж не такі вже й погані, правда?
+If you were a little more skillful, there might be a job for you. Right now, you are little bit below the standard.	Якби ти був трохи вправнішим, для тебе знайшлася б робота. Зараз ти трохи не дотягуєш.
+If you become stronger,	Коли станеш сильнішим,
+I was thinking of giving you the extermination mission that's being carried out in the city. What a shame. 	я думав дати тобі завдання з винищення, що ведеться в місті. Шкода. 
+Whew, thanks to you, I have one less thing to worry about.	Фух, завдяки тобі в мене на одну турботу менше.
+I will lose less of my things.	Я втрачатиму менше своїх речей.
+Job well done.	Добра робота.
+You can come back if you want.	Можеш повернутися, якщо захочеш.
+You understand what I mean right?	Ти ж розумієш, що я маю на увазі?
+Oh, about Jejeling that you hunted down before.	О, щодо Jejeling, яких ти раніше вполював.
+People traveling in and out of Baryo are happy about it.	Ті, хто ходить до Baryo й назад, цьому раді.
+If it's not much too much trouble, I'd like to ask for your help one more time.	Якщо це не надто клопітно, я хотів би ще раз попросити твоєї допомоги.
+You don't have to do it now, just whenever you are comfortable.	Не обов'язково зараз, коли тобі буде зручно.
+Come and find me when you decide.	Знайди мене, коли вирішиш.
+If you are bored, how about you stand guard for me? This is a heck of a job. You have to keep standing like a statue even till the sun rises up above your head.	Якщо тобі нудно, може, постоїш за мене на варті? Ото робота. Мусиш стояти, як статуя, навіть коли сонце підніметься над головою.
+Have you been alone with a woman inside a Jeepney? Wow that was awkward...  I'm never going to get married at this rate...	Тобі доводилося лишатися наодинці з жінкою в Jeepney? Ох, як ніяково було... Такими темпами я ніколи не одружуся...
+Oh yes, there is a job for you if you are not too busy. Are you interested?	О, так, для тебе є робота, якщо ти не надто зайнятий. Цікаво?
+We are going to organize an extensive Jejeling hunt this time.	Цього разу ми влаштовуємо масштабне полювання на Jejeling.
+Peddlers going in and out of Baryo are always complaining about Jejelings.	Рознощики, що ходять до Baryo й назад, постійно скаржаться на Jejeling.
+Join the Jejeling hunt.	Долучитися до полювання на Jejeling.
+Is that so? I'm sorry to hear that.	Он як? Шкода це чути.
+Things would be so much simpler if we had a person like you around.	З такою людиною, як ти, усе було б набагато простіше.
+You just have to hunt 20 jejelings each.	Треба лише кожному вполювати по 20 jejeling.
+It would be a simple task for you.	Для тебе це буде просте завдання.
+You have to get rid of 20 Jejelings.	Тобі треба позбутися 20 Jejeling.
+20 should be enough to give those Jejelings a good scare.	20 має вистачити, щоб добряче налякати тих Jejeling.
+Oh, the hunt is over, but you haven't killed all the Jejelings.	О, полювання скінчилося, але ти вбив не всіх Jejeling.
+Come again if you want another try.	Приходь знову, якщо хочеш ще спробувати.
+Oh, I have confirmed you got rid of 20 Jejelings.	О, я переконався, що ти позбувся 20 Jejeling.
+Here, this is a reward for people who participated in the Jejeling hunt.	Ось винагорода для учасників полювання на Jejeling.
+I think there will be more Jejeling hunts in the future. Please join us again next time.	Гадаю, згодом будуть ще полювання на Jejeling. Будь ласка, долучайся й наступного разу.
+Please understand even if people look at you warily.	Будь ласка, не ображайся, навіть якщо люди дивляться на тебе насторожено.
+The ghost have been haunting the people around here.	Тутешніх людей переслідують привиди.
+Looks like this soul came across a big body of water.	Схоже, ця душа перетнула велике водне плесо.
+Young friend.	Юний друже.
+The reason you found me... yes... I see.	Причина, з якої ти мене знайшов... так... зрозуміло.
+You don't have to say it in words.	Не треба казати це словами.
+The people are overly cautious of you.	Люди надмірно насторожені щодо тебе.
+Rodel was probably concerned about it, so he sent you here.	Rodel, мабуть, хвилювався через це, тож і прислав тебе сюди.
+No?	Ні?
+Well then maybe there was some kind of a Spiritual bond between us.	Що ж, тоді, може, між нами був якийсь духовний зв'язок.
+Nonetheless, good to meet you, young friend.	Хай там як, радий зустрічі, юний друже.
+Don't blame the villagers too much for their attitudes toward you.	Не звинувачуй надто мешканців за те, як вони до тебе ставляться.
+We are always surrounded by spirits.	Нас завжди оточують духи.
+We live with them, praying for peace.	Ми живемо з ними, молячись про мир.
+But recently, there has been a problem.	Але останнім часом виникла проблема.
+For some unknown reason,	З невідомої причини
+Spirits have been running amok, and evil sprits have been haunting the villagers.	духи шаленіють, а злі духи переслідують мешканців.
+This is the shadow that is cast on this beautiful town.	Ось тінь, що впала на це гарне місто.
+They are cautious because they don't know when the dark shadow will fall on them.	Вони насторожені, бо не знають, коли на них упаде темна тінь.
+They visit without warning.	Вони приходять без попередження.
+^4d4dffPhong in Mumbaki turns his head and dark shadows appear.	^4d4dffPhong in Mumbaki повертає голову, і з'являються темні тіні.
+People are in panic, everyone trembling with fear.^000000	Люди в паніці, усі тремтять від страху.^000000
+Step toward the shadow.	Ступити до тіні.
+Draw weapon.	Вихопити зброю.
+They have followed the trace of the outsider. 	Вони йшли слідом за чужинцем. 
+Don't get to close too them.	Не підходь до них надто близько.
+Your soul can get absorbed.	Твою душу може поглинути.
+Hmm? They are responding.	Хм? Вони відгукуються.
+I don't understand? They look scared as if facing a powerful soul.	Не розумію? Вони налякані, наче перед ними могутня душа.
+This feeling... it can't be...	Це відчуття... не може бути...
+^4d4dffLike words of Phong in Mumbaki, spirits are responding to something, hesitating.	^4d4dffЯк і казав Phong in Mumbaki, духи на щось реагують і вагаються.
+Observing their reaction, you get closer. The spirits are flustered.^000000	Спостерігаючи за їхньою реакцією, ти підходиш ближче. Духи збентежені.^000000
+Amazing. Holder of a soul so strong and pure...!	Дивовижно. Володар такої сильної й чистої душі...!
+The dark spirits have disappeared because of your presence.	Темні духи зникли через твою присутність.
+I think other villagers would treat you differently now...	Гадаю, тепер інші мешканці ставитимуться до тебе інакше...
+Haven't we all witnessed this miracle?	Хіба ми всі не стали свідками цього дива?
+Young friend. Your presence is welcomed anywhere.	Юний друже. Тобі раді будь-де.
+The light from your pure soul will protect you from the darkness.	Світло твоєї чистої душі захистить тебе від темряви.
+Everyone in the village witnessed how strong and pure your soul is.	Усе село бачило, яка сильна й чиста твоя душа.
+Do not be afraid of the dark.	Не бійся темряви.
+You look disturbed.	Ти маєш стривожений вигляд.
+Your clothes also look messed up. Was there some kind of trouble?	І одяг твій пом'ятий. Щось сталося?
+Explain what happened.	Пояснити, що сталося.
+There is nothing to talk about.	Нема про що говорити.
+Ha ha... that is a big problem. 	Ха-ха... це велика проблема. 
+You must've been concerned.	Ти, мабуть, хвилювався.
+You know, we were preparing a spiritual protection for 	Знаєш, ми готували духовний оберіг для
+villagers who are afraid of evil spirits...	мешканців, що бояться злих духів...
+but preparation is not going well.	але підготовка йде не надто добре.
+As a temporary solution, how about giving them what they want?	Як тимчасове рішення, чому б не дати їм те, чого вони хочуть?
+Just pick among the items you have that are unimportant and give them to them.	Просто вибери серед своїх речей неважливі й роздай їм.
+All they want is inner peace anyways.	Зрештою, вони хочуть лише внутрішнього спокою.
+They give meaning to little things and find peace within that behavior.	Вони надають значення дрібницям і знаходять у цьому спокій.
+What is really important is the belief that you will be safe as long as you carry that item.	Справді важлива віра в те, що з цією річчю ти будеш у безпеці.
+If people can stop being afraid by holding on to your old shirt button, then that button is a Spiritual Protection.	Якщо люди перестануть боятися, тримаючи гудзик із твоєї старої сорочки, то цей гудзик і є духовний оберіг.
+^4d4dffAs Mumbaki said, giving out some items to serve as a Spiritual Protection would be a good idea.	^4d4dffЯк сказав Mumbaki, роздати якісь речі як духовні обереги — гарна ідея.
+What would be adequate as a Spiritual Protection..^000000	Що підійде як духовний оберіг..^000000
+Holy Water!	Holy Water!
+Holy magical item Blue Gemstone?!	Святий магічний предмет Blue Gemstone?!
+Writing utensils or school supplies	Письмове приладдя чи шкільні речі
+Is there another? Something more persuading would be nice.	Є ще щось? Хотілося б чогось переконливішого.
+Talk about Blue Gemstone.	Розповісти про Blue Gemstone.
+But it does not sound so holy though.	Але звучить не надто свято.
+Talk about the Holy Water.	Розповісти про Holy Water.
+Hmm? It isn't too bad if you are always going to carry it around.	Хм? Непогано, якщо носити її завжди з собою.
+But I think something that looks more persuading would be better.	Але, гадаю, краще щось переконливіше на вигляд.
+It would be better is there is a holy feel to it...	Краще, якщо в цьому відчуватиметься святість...
+Do you have something that was blessed by your god?	У тебе є щось, благословенне твоїм богом?
+Holy Water or Blue Gemstone?	Holy Water чи Blue Gemstone?
+Stone that protects the bearer...	Камінь, що захищає власника...
+Sounds perfect.	Звучить ідеально.
+Can you find Holy Water and Blue Gemstone that you spoke of?	Можеш знайти Holy Water і Blue Gemstone, про які ти казав?
+While I'm working on the Spiritual Protection, you can give out the Holy Artifacts.	Поки я працюю над духовним оберегом, ти можеш роздавати святі артефакти.
+People's trust toward you will grow stronger if you do that.	Якщо так зробиш, довіра людей до тебе зміцніє.
+They will trust and listen to you.	Вони довірятимуть тобі й слухатимуть.
+Yes, because you will become their heart's savior.	Так, бо ти станеш рятівником їхніх сердець.
+^4d4dffListening to Phong in Mumbaki, you decided to give out Holy Water and Blue Gemstone to the villagers.	^4d4dffПослухавши Phong in Mumbaki, ти вирішив роздати мешканцям Holy Water і Blue Gemstone.
+Tell me if anything happens.	Скажи мені, якщо щось станеться.
+For you, it'll be my pleasure to lend you a hand	Тобі я охоче допоможу
+Holy Water and Blue Gemstone you spoke of will function well. 	Holy Water і Blue Gemstone, про які ти казав, добре спрацюють. 
+I hope they can set aside their fear and worries this way...	Сподіваюся, так вони відкладуть страх і тривоги...
+Did you give out your present to everyone?	Ти всім роздав свої подарунки?
+By doing this, you made friends with everyone in the town.	Так ти потоваришував з усіма в місті.
+I found ways to build Spiritual Protection.	Я знайшов спосіб зробити духовний оберіг.
+My grandchild Imelda will create it.	Його зробить моя онука Imelda.
+So don't worry. You don't have to give out any more of your things.	Тож не хвилюйся. Більше не треба роздавати свої речі.
+Welcome! Welcome! You are always welcome around here.	Ласкаво просимо! Ласкаво просимо! Тобі тут завжди раді.
+Ask for advice.	Попросити поради.
+Bless flowers...	Благословити квіти...
+Ferry at the Port?	Пором у порту?
+So that has happened...	Отже, ось що сталося...
+Important thing is to first find out why that child is so upset.	Важливо спершу з'ясувати, чому та дитина так засмучена.
+In this case, a bribe would work perfectly.	У такому разі ідеально спрацює хабар.
+Flowers are always the best choice for seducing woman, right?	Квіти — завжди найкращий вибір, щоб звабити жінку, правда?
+This is not a love consulting.	Це не любовна консультація.
+I'm just saying.	Я просто кажу.
+Dead or alive, that poor soul is just a little girl.	Жива чи мертва, та бідолашна душа — лише маленька дівчинка.
+Girls that age will smile even at the falling leaves.	Дівчата такого віку всміхаються навіть опалому листю.
+Open her heart with an armful of flowers. 	Відкрий її серце оберемком квітів. 
+^4d4dff3 Mystic Flowers, 3 Elegant Flowers, 3 Pretty Flowers^000000 would be enough to make a Bouquet.	^4d4dff3 Mystic Flower, 3 Elegant Flower, 3 Pretty Flower^000000 вистачить на букет.
+Gather these flowers, and I'll make a Bouquet out of it and bless it.	Збери ці квіти, і я зроблю з них букет і благословлю його.
+Flowers can be found out side the village.	Квіти можна знайти за межами села.
+There are ^4d4dff3 Mystic Flowers, 3 Elegant Flowers, 3 Pretty Flowers^000000.	Це ^4d4dff3 Mystic Flower, 3 Elegant Flower, 3 Pretty Flower^000000.
+Oh... I can smell the scent of flowers from here.	О... Я звідси чую аромат квітів.
+I'll gather these and bless them.	Я зберу їх і благословлю.
+-Phong in Mumbaki carries out a blessing ceremony after carefully tying flowers into a Bouquet.-	-Phong in Mumbaki дбайливо зв'язує квіти в букет і проводить обряд благословення.-
+-Just by watching it, holiness overwhelms you.-	-Від самого споглядання тебе огортає святість.-
+Isn't it a beauty?	Хіба не краса?
+Not bad for a old man huh?	Непогано як для старого, га?
+I made so many Offering Bouquets in the past that I can make one with my eyes closed now.	Я зробив стільки жертовних букетів, що тепер можу скласти букет із заплющеними очима.
+Now, deliver this to that child.	Тепер віднеси це тій дитині.
+I hope she opens her heart with this and becomes willing to talk to you.	Сподіваюся, так вона відкриє серце й захоче з тобою поговорити.
+Take this Bouquet and talk to the spirit that has nested in the boat.	Візьми цей букет і поговори з духом, що оселився в човні.
+It is a pity to see a misfortunate spirit... just as with that Ferry incident.	Шкода бачити нещасного духа... як і з тією історією з поромом.
+If you are going to offer a Bouquet for a spirit, I'm always willing to help.	Якщо збираєшся піднести букет духові, я завжди радо допоможу.
+There is nothing this old man can tell you.	Цей старий нічого не може тобі сказати.
+Nothing can beat staying healthy, right?	Немає нічого кращого за здоров'я, правда?
+Who is the floral tribute for?	Для кого квіткове підношення?
+Don't tell me you're making one in advance cause you're lazy?	Тільки не кажи, що робиш його заздалегідь через лінь?
+A tribute must be sincere. Don't forget that.	Підношення має бути щирим. Не забувай цього.
+Isn't it already made?	Хіба воно вже не готове?
+What is that in your hand?	Що це в тебе в руці?
+Why are you standing around here? Go and give out those flowers.	Чого ти тут стоїш? Іди віддай ті квіти.
+Going to Diwata?	Ідеш до Diwata?
+You need Mysterious Flowers, Elegant Flowers and Beautiful Flowers, 3 of each, okay?	Тобі потрібні Mysterious Flower, Elegant Flower і Beautiful Flower, по 3 кожного, гаразд?
+I'll make it when the flowers are ready.	Зроблю, коли квіти будуть готові.
+Diwata is some woman.	Diwata — та ще жінка.
+And you going to her every day is something too.	А те, що ти ходиш до неї щодня, — теж щось.
+Hey, here's the Bouquet.	Агов, ось букет.
+Make offerings with your soul and wish for a fruitful day.	Підноси дари від душі й бажай собі плідного дня.
+.... Hmm.	.... Хм.
+I have my eyes on you. Let's see how you do in this town.. *chuckle*	Я на тебе око поклала. Подивимося, як ти поведешся в цьому місті.. *хихоче*
+- She is a rather annoying little girl. -	- Досить набридлива дівчинка. -
+Aren't you the hero who recently got on the villagers good side with the cheap foreign Holy Artifact?	Хіба ти не той герой, що нещодавно задобрив мешканців дешевими чужоземними святими артефактами?
+You want to make a traditional Spiritual Protection?	Хочеш зробити традиційний духовний оберіг?
+Yes. My grandfather found a way.	Так. Мій дід знайшов спосіб.
+I'm going to make it.	Я його зроблю.
+This is my job and nobody else's.	Це моя робота й нічия інша.
+Protecting traditions is my job.	Берегти традиції — моя робота.
+Good luck on your own!	Щасти самому!
+And to get help from someone as... weak as you is not such a good idea.	І брати допомогу від такого... слабака, як ти, — не найкраща ідея.
+Getting the materials is not as easy as it sounds.	Дістати матеріали не так просто, як здається.
+Maybe when you become stronger, yes, but not now. Never.	Може, коли станеш сильнішим, так, але не зараз. Ніколи.
+What then?	І що тоді?
+You're going to get the materials?	Ти дістанеш матеріали?
+Fine I'll accept your proposal.	Гаразд, приймаю твою пропозицію.
+If you wanted to help me out so much, why didn't you say so from the beginning?	Якщо ти так хотів мені допомогти, чому не сказав одразу?
+Or ask my grandfather?	Чи не спитав мого діда?
+If you are so enthusiastic about making a Spiritual Protection.	Якщо ти так палко хочеш зробити духовний оберіг,
+I'd have to give up, won't I?	мені доведеться поступитися, хіба ні?
+Now, the needed materials are ^4d4dff6 Sharpened Bamboos, 6 Salt bags and 6 Silver Crosses^000000.	Отже, потрібні матеріали: ^4d4dff6 Sharpened Bamboo, 6 Salt Bag і 6 Silver Cross^000000.
+You'll have to manufacture the salt yourself at the north western beach.	Сіль доведеться виробити самому на північно-західному пляжі.
+You'll find the pits I've made there.	Там знайдеш ями, які я зробила.
+Go to Pandoi at the weapon shop for the Silver Crosses.	По Silver Cross іди до Pandoi у збройовій крамниці.
+He promised to make me some.	Він обіцяв мені кілька зробити.
+Sharpened Bamboos you can get at Baryo or from a nearby forest.	Sharpened Bamboo можна дістати в Baryo чи в лісі неподалік.
+You got all that?	Усе зрозумів?
+Now's the time to prove your prowess!	Тепер час довести свою вправність!
+I will protect the village!	Я захищу село!
+Now I haven't seen any Spiritual Protections made with those!	Я ще не бачила духовних оберегів, зроблених із такого!
+Interesting~	Цікаво~
+I'm sure you'll do just fine~	Певна, ти впораєшся~
+Ha ha ha ha~	Ха-ха-ха-ха~
+Stop annoying me and go away!	Годі мені набридати, іди геть!
+I'll approve you as worthy if you bring all the materials for the Spiritual Protection!	Я визнаю тебе гідним, якщо принесеш усі матеріали для духовного оберегу!
+Manufacture the salt at the north western beach and bamboos grow in Baryo Mahiwaga.	Виробляй сіль на північно-західному пляжі, а бамбук росте в Baryo Mahiwaga.
+Ask Pandoi to make the Silver Crosses.	Попроси Pandoi зробити Silver Cross.
+Don't forget to get 6 of each.	Не забудь по 6 кожного.
+... Oh... My, you really did get them?	... О... Ого, ти справді їх дістав?
+You're better than I thought.	Ти кращий, ніж я думала.
+That was not a compliment at all!	Це зовсім не комплімент!
+Now I'm going through the holy ritual to make a traditional Spiritual Protection.	Тепер я проведу святий обряд, щоб зробити традиційний духовний оберіг.
+Give them to me! And don't bother me during the process!	Давай їх сюди! І не заважай мені під час обряду!
+Imelda is in ritual with a devout aura, compared to when she streamed invectives.	Imelda проводить обряд із побожною аурою, не те що коли сипала лайкою.
+Better not disturb her.	Краще її не турбувати.
+Still here?	Ще тут?
+Of course, you want to see how much better my Spiritual Protection is compared to that cheap Holy Artifact.	Звісно, ти хочеш побачити, наскільки мій духовний оберіг кращий за той дешевий святий артефакт.
+Now go and give these Spiritual Protections to the people!	Тепер іди віддай ці духовні обереги людям!
+You have all the rights to do so!	Ти маєш на це повне право!
+*Giggles*	*Хихоче*
+Took the Spiritual Protection, despite her ridiculous logic and vigor.	Узяв духовні обереги, попри її безглузду логіку й запал.
+Let's give them to the villagers.	Віддаймо їх мешканцям.
+Don't disturb the ritual and go away.	Не заважай обряду й іди геть.
+Please wait while I make the Spiritual Protection.	Будь ласка, зачекай, поки я роблю духовний оберіг.
+The ones who gets the Spiritual Protections are on the list.	Ті, хто отримає духовні обереги, є в списку.
+Go and give them the new Spiritual Protections	Іди віддай їм нові духовні обереги
+Such a kind person like yourself  will surely do it, won't you? 	Така добра людина, як ти, неодмінно це зробить, правда? 
+*Smirk*	*Посміхається*
+... You really did what I asked you?	... Ти справді зробив, що я просила?
+You know what? I give up.	Знаєш що? Я здаюся.
+I thought you'd leave after getting something from this town with sweet talk...	Я думала, ти підеш, щось отримавши від цього міста солодкими словами...
+I apologize for my rude behavior.	Перепрошую за свою грубість.
+....This is something to go with the apology.	....Ось дещо на додачу до вибачення.
+I'd be happy if you could help me, because the Spiritual Protections needs to be made every day.	Я була б рада, якби ти допомагав, бо духовні обереги треба робити щодня.
+Did you enjoy the scenery of Malaya?	Тобі сподобалися краєвиди Malaya?
+It's nice to have a chat with friends on a Jeepney.	Приємно побалакати з друзями в Jeepney.
+I'll help you making Spiritual Protections.	Я допоможу тобі робити духовні обереги.
+Love and Spiritual Protection for all.	Любов і духовний оберіг для всіх.
+Materials for making a Spiritual Protection are	Матеріали для духовного оберегу —
+Salt Bags, Silver Crosses and Sharpened Bamboos, 6 of each.	Salt Bag, Silver Cross і Sharpened Bamboo, по 6 кожного.
+Salt form the north western beach, Silver Crosses from Pandoi, and Sharpened Bamboos from near Baryo.	Сіль — із північно-західного пляжу, Silver Cross — від Pandoi, а Sharpened Bamboo — біля Baryo.
+Yes, you got everything precisely.	Так, ти все дістав точно.
+Thanks for the help.	Дякую за допомогу.
+It'll be nice if you could help again tomorrow.	Буде добре, якщо ти й завтра допоможеш.
+Here's something for your trouble.	Ось дещо за твої клопоти.
+I appreciate your kindness, but we have enough for today.	Дякую за доброту, але на сьогодні нам досить.
+I'll ask for you when I need more materials.	Я попрошу тебе, коли знадобиться більше матеріалів.
+Very good timing.	Дуже вчасно.
+I ran out of materials for today's Spiritual Protections.	У мене скінчилися матеріали для сьогоднішніх духовних оберегів.
+Could you go for them now?	Можеш зараз по них піти?
+I need some preparations.	Мені треба дещо підготувати.
+As usual then.	Тоді як завжди.
+.......I see.	.......Зрозуміло.
+I'll be waiting then.	Тоді я чекатиму.
+That is great news indeed.	Це справді чудова новина.
+You know what you need for making Spiritual Protections?	Ти ж знаєш, що потрібно для духовних оберегів?
+Of course, it's not your first time...	Звісно, ти ж не вперше...
+I'll leave you to it then.	Тоді доручаю це тобі.
+Please deliver these new Spiritual Protections to the villagers.	Будь ласка, віднеси ці нові духовні обереги мешканцям.
+You know them, right?	Ти ж їх знаєш, так?
+They cannot rely on these Spiritual Protections forever...	Вони не можуть вічно покладатися на ці духовні обереги...
+It would be much better to have a strong mind such as yours.	Набагато краще мати такий сильний дух, як у тебе.
+Strong spirits are full of light.	Сильні духом сповнені світла.
+Those of the dark cannot approach due the blinding light	Темні не можуть наблизитися через сліпуче світло
+I guess that's it for today.	Мабуть, на сьогодні все.
+The Spiritual Protections given before will still be in effect	Видані раніше духовні обереги ще діятимуть
+It's okay for now.	Поки що все гаразд.
+I was wondering when you would drop by.	Я думала, коли ж ти зайдеш.
+Could you deliver Spiritual Protections to the folks today?	Можеш сьогодні рознести людям духовні обереги?
+Are you at peace? I could feel your serenity all the way from here.	Ти в спокої? Я відчувала твою безтурботність аж звідси.
+You want to spend that extra time for me?	Хочеш витратити вільний час на мене?
+Could you give out these Spiritual Protections to the villagers for me?	Можеш роздати ці духовні обереги мешканцям замість мене?
+Not from around here, I see. I have nothing to say.	Не тутешній, бачу. Мені нема що сказати.
+How about lending a hand for a poor old man?	Може, допоможеш бідному старому?
+I don't care if it's just a sleeve of your shirt, just give me something with your vigor.	Мені байдуже, хай навіть рукав твоєї сорочки, просто дай мені щось із твоєю силою.
+You know, I've not long to go now...	Знаєш, мені вже недовго лишилося...
+Help me be at peace along the way.	Допоможи мені знайти спокій на цьому шляху.
+Y... You!!	Т... Ти!!
+You're the young one with such strong spirit to fend off ghosts of darkness?!	Ти той молодий із таким сильним духом, що відганяє привидів темряви?!
+Would it be... Possible to share some of your spirit with me?	Чи можна... поділитися зі мною часткою твого духу?
+I have trouble sleeping because of the mischievous ghosts around town, and my back hurts when it rains.	Мені важко спати через бешкетних привидів у місті, а коли йде дощ, болить спина.
+Please share that miraculous spirit of yours with me.	Будь ласка, поділися зі мною своїм дивовижним духом.
+How about just a button of yours?	Може, хоча б одним гудзиком?
+-So many have already asked you for this. Perhaps it will be better to speak with Phong in Mumbaki.-	-Стільки людей уже тебе про це просили. Може, краще поговорити з Phong in Mumbaki.-
+He'll rake off all my buttons if I talk to him now.	Якщо зараз з ним заговорю, він обдере всі мої гудзики.
+Must counsel with Mumbaki first!	Спершу треба порадитися з Mumbaki!
+Nevertheless, I see you differently now	Утім, тепер я бачу тебе інакше
+To exclude just because someone's an outsider doesn't seem like a good idea anymore.	Відштовхувати когось лише тому, що він чужинець, уже не здається гарною ідеєю.
+So, changed your mind about sharing your spirit?	То що, передумав ділитися своїм духом?
+Hand over the prepared items.	Віддати підготовлені речі.
+Ahh... Thank you.	А-а... Дякую.
