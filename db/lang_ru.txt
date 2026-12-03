@@ -50171,3 +50171,603 @@ Don't worry, it's not much	Не волнуйся, работы
 work. I'm supposed to deliver	немного. Я должен доставить
 letters from Juno Airport to	письма из Аэропорта Juno в
 dealer of the Dice game?	крупье игры в Кости?
+the other crewmen, but I don't	других членов экипажа, но у меня
+got the time. Now, I have	нет времени. Вот у меня
+this letter for Kaci here...	письмо для Кейси...
+to her for me? It's	ей от меня? Оно
+from some guy named	от какого-то
+Mr. Mawong, her mentor	господина Мавонга, её наставника
+or something like that.	или что-то такое.
+^3355FFHallen gave you	^3355FFХаллен дал тебе
+Mawong's letter to	письмо Мавонга, чтобы
+be delivered to Kaci.^000000	передать Кейси.^000000
+Hey, thanks a lot, pal~	Эй, огромное спасибо, дружище~
+You can find Kaci hosting	Кейси ведёт игру в Кости
+the Dice game in the Airship.	на Воздушном корабле.
+I'm so sick and	Мне так надоело
+tired of sweeping.	подметать.
+It's like I'm some	Будто я какой-то
+kinda lame cabin boy.	никчёмный юнга.
+But... I guess I am!	Но... наверное, так и есть!
+Oh hey, were you	О, привет, ты уже
+able to give that	успел отдать то
+letter to Kaci yet?	письмо Кейси?
+I think it's pretty	Думаю, оно довольно
+important, so try not	важное, так что постарайся не
+to take too long, okay?	затягивать, ладно?
+Hey, thanks for delivering	Эй, спасибо, что доставил
+that letter to Kaci for me.	то письмо Кейси.
+She wasn't too happy that	Она была не очень рада, что
+I asked a passenger to do	я попросил об этом пассажира,
+it, but she understood that	но поняла, что
+I'm totally swamped with work.	я совсем завален работой.
+Wouldn't you agree	Разве ты не согласен,
+that people should	что люди должны
+help each other in	помогать друг другу
+times of crisis?	в трудные времена?
+Not at all. Every man for himself!	Ничуть. Каждый сам за себя!
+I can't think	Не могу поверить,
+that you really	что ты правда
+believe that...	так думаешь...
+Aww, really?	О, правда?
+I knew that you'd	Я знал, что ты
+feel the same way	думаешь так же,
+I do. You and me, we're	как я. Мы с тобой
+on the same wavelength~	на одной волне~
+Oh... Hey, I was	О... Слушай, я
+going to give you	хотел дать тебе
+a little something,	кое-что,
+but you're carrying	но у тебя сейчас
+too much stuff right now...	слишком много вещей...
+I know this isn't	Знаю, это
+much, but I'd like you	немного, но хочу, чтобы ты
+to have it. Besides, you	это взял. К тому же никогда
+never know what'll come in	не знаешь, что пригодится
+handy during an emergency.	в чрезвычайной ситуации.
+Alright then, see you later~	Ладно, до встречи~
+Hey, hey~ How's it going?	Эй, эй~ Как дела?
+I know, I know, I'm supposed	Знаю, знаю, я должен
+to be sweeping, and I'm not	подметать и ещё не
+finished yet, but sometimes,	закончил, но иногда,
+you know, you just have to	знаешь, нужно просто
+rest and take a break, yeah?	отдохнуть и передохнуть, да?
+Ahh, busy days like these	Ах, такие суетливые дни
+remind me of working back	напоминают мне работу
+home in Juno with my neighbor,	дома в Juno с моим соседом,
+Gyver. He's a genius inventor,	Гайвером. Он гениальный изобретатель,
+you know, and sort of like	знаешь, и для меня он что-то вроде
+a hero or role model to me.	героя или образца для подражания.
+Guyver is so brilliant,	Гайвер такой блестящий,
+he can pretty much make	что может сделать почти
+anything he wants. Someday,	всё, что захочет. Когда-нибудь
+I want to reach his level, and	я хочу достичь его уровня и
+create things that will help	создавать вещи, которые будут помогать
+people and make them happy.	людям и делать их счастливыми.
+That's pretty much my	Это, наверное, и есть цель
+life ambition-- you know,	моей жизни — знаешь,
+the kind of thing I want to	то, что я хочу
+contribute to the world. Of	дать миру.
+course, I doubt I can compare	Конечно, вряд ли я сравнюсь
+to the great Sage Varmunt.	с великим Мудрецом Вармунтом.
+Sage Varmunt?	Мудрецом Вармунтом?
+Yeah, Varmunt... He's like	Да, Вармунт... Он один
+one of the greatest Sages in	из величайших Мудрецов в
+history. Well, nobody know too	истории. Ну, о нём мало
+much about him, but 300 years	что знают, но 300 лет
+ago, he was responsible for most ground breaking accomplishments.	назад именно он совершил большинство прорывных открытий.
+Supposedly, he single handedly	Говорят, он в одиночку
+revolutionized science. Many of	совершил революцию в науке. Многие
+the machines that are convenient to life today are his inventions.	машины, делающие жизнь удобной сегодня, — его изобретения.
+Sadly, he disappeared from history and no one know how he vanished.	К сожалению, он исчез из истории, и никто не знает, как он исчез.
+The great Sage Varmunt...	Великий Мудрец Вармунт...
+It's a pretty well known	Это довольно известная
+legend in the Schwaltzvalt	легенда в Республике
+Republic. Anyway, for my	Schwartzvald. Как бы то ни было, для моего
+project, I wanted to learn	проекта я хотел узнать
+more about these Airships.	больше об этих Воздушных кораблях.
+These Airships are so huge	Эти Воздушные корабли такие огромные
+and heavy, and I can scarcely	и тяжёлые, что мне даже не
+believe that they can fly. How	верится, что они летают. Как
+is it even possible? Well, if	это вообще возможно? Что ж, если
+you could find out for me, 	ты выяснишь это для меня,
+it'd be a really big help.	это очень поможет.
+Hey, have you learned	Эй, ты узнал,
+what makes such a big,	что заставляет такой большой,
+heavy Airship like this fly	тяжёлый Воздушный корабль так
+for so long in the sky?	долго лететь в небе?
+Umm, yeah, kind of.	Э-э, да, что-то такое.
+So what's the secret?	Так в чём секрет?
+Tell me, I'm dying to know!	Расскажи, мне ужасно интересно!
+^3355FFYou tell Hallen everything	^3355FFТы рассказываешь Халлену всё,
+that you've learned from	что узнал от
+Captain Tarlock, but you're	Капитана Тарлока, но
+careful not to make any	осторожно не упоминаешь
+mention of Ymir's Heart Piece.^000000	Ymir's Heart Piece.^000000
+So... The propellers are	Значит... Пропеллеры
+powered through steam?	работают на пару?
+That doesn't make sense.	Это не имеет смысла.
+No way, it can't be that simple. Besides, steam has its limits.	Не может быть, это не может быть так просто. К тому же у пара есть пределы.
+Are you sure that's everything?	Ты уверен, что это всё?
+Actually, there's another power source.	На самом деле есть ещё один источник энергии.
+^3355FFYou reveal what you	^3355FFТы рассказываешь то, что
+learn about the Rune Stone,	узнал о Рунном Камне,
+an imitation of Ymir's Heart	имитации Ymir's Heart
+Piece: Hallen is a well meaning	Piece: Халлен — добрый
+kid who probably won't use this	парень, который вряд ли использует эти
+knowledge for evil purposes.	знания во зло.
+A-awesome! So there is	К-круто! Значит, есть
+some special magic power	какой-то особый магический источник
+source that helps this Airship	энергии, помогающий этому Воздушному кораблю
+fly! I knew it! Now, what was	летать! Я так и знал! А как
+it called again? Ah, the	он назывался? А,
+Rune Stone, right?	Рунный Камень, да?
+Heart Piece. Now where	Heart Piece. Где же
+have I heard about that	я об этом уже
+before? Mm, let me think...	слышал? М-м, дай подумать...
+You didn't learn anything	Ты ещё ничего не узнал
+about the Airship yet, huh?	о Воздушном корабле, а?
+Maybe Captain Ferlock might	Может, Капитан Ферлок что-то
+know something, or any one	знает, или кто-то
+of the other Airship captains.	из других капитанов Воздушных кораблей.
+Hopefully, one will tell you...	Надеюсь, кто-нибудь тебе расскажет...
+I know that the secrets of	Знаю, что секреты полёта
+Airship flight is considered	Воздушного корабля считаются
+classified information, but if	секретными, но если кто-то
+anyone can wrest those secrets,	и сможет их выведать,
+it'll be one of you adventurers. So please help me out here...	то кто-то из вас, искателей приключений. Так что, пожалуйста, помоги мне...
+So the Rune Stone	Значит, Рунный Камень —
+is an imitation of just	лишь имитация
+a piece of Ymir's Heart.	кусочка Ymir's Heart.
+But where have I heard	Но где же я об этом
+about that before...?	уже слышал...?
+Oh, that's right!	О, точно!
+Kaci told me about a	Кейси рассказывала мне о
+drunkard that always	пьянице, который всегда
+mentions Ymir's Heart	упоминает Ymir's Heart,
+when he plays the Dice	когда играет в Кости
+game for Apples!	на Apple!
+(^333333Wait, I met that guy when	(^333333Погоди, я встречал этого типа, когда
+I was helping Shinokas. He	помогал Шинокасу. Он
+was one of the directors of	был одним из директоров
+the Einbroch Laboratory that	Лаборатории Einbroch, у которого
+had a piece of Ymir's Heart.	был кусочек Ymir's Heart.
+It's worth investigating...^000000)	Стоит это расследовать...^000000)
+Anyway, it's not much,	Как бы то ни было, это немного,
+but let me give you a little	но позволь дать тебе
+something for going through	кое-что за то, что ты
+the trouble of learning that	не пожалел сил и узнал
+secret information for me...	для меня эти секретные сведения...
+Aw, nuts...	Ох, досада...
+enough room to	достаточно места, чтобы
+receive my little gift.	получить мой маленький подарок.
+Please free up more space	Пожалуйста, освободи немного места
+in your inventory for me, okay?	в инвентаре для меня, ладно?
+I know it's pretty paltry	Знаю, это довольно скудно
+compared to the rewards 	по сравнению с наградами,
+you adventurers usually get,	которые обычно получаете вы, искатели приключений,
+but hey... It's my thought that	но слушай... Главное —
+counts, right? See you later~	внимание, да? До встречи~
+ask Kaci about that	спроси Кейси о том
+drunkard that's always	пьянице, который вечно
+playing her Dice game?	играет в её Кости?
+You might learn more about	Можешь узнать больше о
+Ymir's Heart Piece, you know?	Ymir's Heart Piece, понимаешь?
+Thanks for helping me	Спасибо, что помог мне
+out that last time. I guess	в прошлый раз. Кажется,
+learning about the Rune Stone	знания о Рунном Камне
+kinda inspired me to build an	вдохновили меня когда-нибудь построить
+Airship of my own someday...	собственный Воздушный корабль...
+Hello there. My name is Kaci. If you feel bored boarding the airship, why don't you play a game of dice with me.	Привет. Меня зовут Кейси. Если вам скучно на воздушном корабле, почему бы не сыграть со мной в кости.
+Ask whether she knows Thierry	Спросить, знает ли она Тьерри
+Thierry ....That name sounds familiar...	Тьерри ....Знакомое имя...
+Ahhh! Thierry Thierry Thierry !!	А-а-а! Тьерри Тьерри Тьерри !!
+^3355FFShe seems to recall something and starts to call out the name loudly.^000000	^3355FFОна, кажется, что-то припоминает и начинает громко выкрикивать это имя.^000000
+Hahaha, I'm sorry about that. It has been a while since I last heard that name...	Ха-ха-ха, простите. Я давно не слышала этого имени...
+He was the youngster who lived beside my master when I was learning how games work. I still remember that he is very bright and that he did different kinds of researches.	Это был юноша, живший рядом с моим наставником, когда я училась играм. До сих пор помню, что он очень сообразительный и занимался разными исследованиями.
+I also recall that he likes the Euslan's sister who's being taught about the game by my master too. I wonder how the two of them are getting along nowadays.	А ещё помню, что ему нравилась сестра Юслан, которую мой наставник тоже учил играм. Интересно, как они теперь.
+^3355FFI tell the girl that Euslan has engaged with Thierry and in order to cure Euslan, Thierry boarded an airship but his whereabouts is a mystery now.^000000	^3355FFЯ рассказываю девушке, что Юслан обручилась с Тьерри и что, чтобы вылечить Юслан, Тьерри сел на воздушный корабль, но где он теперь — загадка.^000000
+Oh, how could Euslan fall sick? Oh...	Ой, как же Юслан могла заболеть? Ох...
+^3355FFKaci is so shocked to learn about Thierry that she loses herself in her thoughts for a while until regaining conciousness.^000000	^3355FFКейси так потрясена известием о Тьерри, что на какое-то время погружается в мысли, пока не приходит в себя.^000000
+Honestly, I would like to help but I haven't heard anything new from them since we haven't seen eachother for such a long time.	Честно говоря, я хотела бы помочь, но ничего нового от них не слышала, потому что мы давно не виделись.
+Isn't there any other way?	Неужели нет другого способа?
+Ah...! The captain might know something. He is the one who manages the list of the passengers.	А...! Капитан может что-то знать. Он ведёт список пассажиров.
+However, the passenger list cannot be shown to the public...	Однако список пассажиров нельзя показывать посторонним...
+However, I think the captain will be willing to help if you tell him the whole story. You should give it a try.	Однако, думаю, капитан охотно поможет, если расскажете ему всю историю. Стоит попробовать.
+As for Euslan, please tell her about me and let her know that I hope she gets well soon.	А Юслан, пожалуйста, расскажите обо мне и передайте, что я желаю ей скорее поправиться.
+^3355FFSince she's begging, I guess I should send her message.	^3355FFРаз она так просит, наверное, стоит передать её сообщение.
+You can ask the captain for the whereabouts of Thierry. I am sure that the captain will be willing to help if you tell him what happened.	Можете спросить капитана, где Тьерри. Уверена, капитан охотно поможет, если расскажете ему, что случилось.
+You must be sooo	Вам, наверное, та-а-ак
+bored, adventurer~	скучно, искатель приключений~
+to play a game of Dice?	сыграть в Кости?
+Give her the letter from Hallen.	Отдать ей письмо от Халлена.
+Oh, Hallen must have	О, это Халлен, наверное,
+asked you to deliver this.	попросил вас это доставить.
+He should be doing this sort	Ему следует самому таким
+of thing himself, instead of	заниматься, а не
+asking customers for favors!	просить клиентов об услугах!
+But still, he's really busy...	Но всё же он правда занят...
+this to me. If you ever	это мне. Если вам когда-нибудь
+need a little favor from	понадобится небольшая услуга от
+me, feel free to ask me,	меня, не стесняйтесь просить,
+alright? See you later~	ладно? До встречи~
+Oh, hello. Thanks for	О, привет. Спасибо, что
+delivering that letter from	доставили мне письмо от
+Mr. Mawong to me, especially	господина Мавонга, тем более
+since Hallen was too busy to	что Халлен был слишком занят, чтобы
+do it himself. Reading that	сделать это сам. Это
+letter really made my day~	письмо правда подняло мне настроение~
+Ask about Hallen	Спросить о Халлене
+Ask about Mawong	Спросить о Мавонге
+Ask about the Airship	Спросить о Воздушном корабле
+Hallen? Well, he and I are	Халлен? Ну, мы с ним
+pretty close. Did you know	довольно близки. Вы знали,
+that we're cousins? In fact,	что мы двоюродные? Собственно,
+his dad, my uncle, brought	его папа, мой дядя, забрал
+me as a child after my father	меня ребёнком, когда мой отец
+passed away 20 years ago.	умер 20 лет назад.
+There was some kind of	Случилась какая-то
+mine explosion accident in	авария со взрывом в шахте в
+Einbech. I don't remember.	Einbech. Я не помню.
+Anyway, me and Hallen are	Как бы то ни было, мы с Халленом
+like sister and brother, and	как сестра и брат, и
+we always stick together.	всегда держимся вместе.
+When Captain Ferlock saw me	Когда Капитан Ферлок случайно
+host a Dice game by coincidence	увидел, как я веду игру в Кости,
+and then hired me to work on his Airship, Hallen insisted on coming	и нанял меня на свой Воздушный корабль, Халлен настоял,
+along. He's stubborn like that,	чтобы пойти со мной. Он такой упрямый,
+but he's also very sweet.	но и очень милый.
+Mr. Mawong? Oh, don't get	Господин Мавонг? О, не подумайте
+the wrong idea! He's my	ничего такого! Он мой
+mentor, the one who taught	наставник, тот, кто научил
+me how to play all of these	меня играть во все эти
+wonderful games. He's pretty	чудесные игры. Он довольно
+famous around Juno, you know.	известен в Juno, знаете.
+I used to be so depressed,	Когда-то я была так подавлена,
+not caring about the world	что мне было всё равно до
+at all, after my father died.	мира, после смерти отца.
+Then, I ran into Mr. Mawong,	А потом я встретила господина Мавонга,
+and he taught me how to find	и он научил меня снова
+the joy in life once again.	находить радость в жизни.
+Because of him, I decided	Благодаря ему я решила
+to learn his games and to	изучить его игры и
+help people forget their	помогать людям забыть
+worries and just enjoy	о заботах и просто
+themselves, even if it's	развлечься, пусть даже
+just for a little while.	ненадолго.
+The Airship? It's so	Воздушный корабль? Он такой
+huge and beautiful, and	огромный и красивый, и
+I'm always amazed that it	меня всегда удивляет, что он
+can fly so gracefully through	может так грациозно лететь
+the air. I've always wanted to live someplace close to the sky...	в воздухе. Я всегда хотела жить где-нибудь близко к небу...
+A place where I can see	Где-нибудь, где я буду видеть
+the clouds and bask in the	облака и нежиться
+sun. So, when Captain Ferlock	на солнце. Так что когда Капитан Ферлок
+invited me to work here, it was	пригласил меня работать здесь, это было
+like a dream come true~	как сбывшаяся мечта~
+to ask me anything if	спрашивать меня о чём угодно, если
+you need a small favor,	вам нужна небольшая услуга,
+or if you're just curious	или если вам просто интересно
+about me in general~	узнать обо мне~
+By the way, if Hallen	Кстати, если Халлен
+bothers you with another	снова будет докучать вам
+request, please refuse to	просьбой, пожалуйста, откажите
+help him next time, okay?	ему в следующий раз, ладно?
+I won't allow him to get	Я не дам ему
+spoiled! Ho ho ho ho~	избаловаться! Хо-хо-хо-хо~
+Well, I better get	Что ж, мне лучше
+back to work now.	вернуться к работе.
+Have a nice day,	Хорошего дня,
+and I'll see you later~	до встречи~
+It's nice to see you again.	Рада снова вас видеть.
+So is there anything I can	Могу я вам сегодня
+help you with today?	чем-то помочь?
+Who's that drunk over there?	Кто тот пьяница вон там?
+Oh, him? He's one of my	А, он? Это один из моих
+regulars, some guy who's	постоянных игроков, якобы
+supposed to be an Einbroch	Директор Лаборатории
+Lab Director. He keeps losing	Einbroch. Он постоянно проигрывает
+Apples whenever he plays Dice:	Apple, играя в Кости:
+I think he's a gambling addict~	думаю, он зависим от азартных игр~
+In fact, his losses make up	Собственно, его проигрыши покрывают
+for all the Apples I lost when	все Apple, которые я проиграла, когда
+that Apple Merchant played here. Now, it's a legendary tale that	здесь играл тот Торговец Яблоками. Теперь это легендарная история, что
+we all think fondly of, but at	мы все вспоминаем с теплотой, но
+the time, it nearly broke me.	тогда она меня чуть не разорила.
+Anyway, aside from the fact	Как бы то ни было, кроме того, что
+that the Einbroch Lab Director	Директор Лаборатории Einbroch
+is kind of a whiny person when	довольно плаксивый, когда
+he's drunk, and a poor gambler,	пьян, и плохой игрок,
+I don't know much about him.	я мало что о нём знаю.
+(^333333Einbroch Laboratory...	(^333333Лаборатория Einbroch...
+It's so suspicious. That	Так подозрительно. Тот
+director knows about Ymir's	директор знает о Ymir's
+Heart Piece, so they must be	Heart Piece, значит, они, наверное,
+keeping something really	хранят там что-то очень
+important over there.^000000)	важное.^000000)
+(^333333I better investigate	(^333333Лучше разведать
+that laboratory in Einbroch	ту лабораторию в Einbroch
+as soon as I can, even if it's	как можно скорее, даже если
+a heavily restricted area.^000000)	это строго закрытая зона.^000000)
+(^333333I've... I've just	(^333333Я... Я просто должен
+got to investigate	разведать
+that laboratory and	ту лабораторию и
+see if anything funny	посмотреть, не творится ли
+is going on in there.^000000)	там что-то странное.^000000)
+It's some sort of	Это какое-то
+weird device. The label	странное устройство. На этикетке
+here says, ''Password	написано: «Проверщик
+Checker?'' Well, this	Паролей?» Что ж, это
+might come in handy later.	может пригодиться позже.
+^3355FFYou decide to bring	^3355FFТы решаешь взять
+the Password Checker	устройство Проверщик
+device with you into	Паролей с собой в
+the laboratory.^000000	лабораторию.^000000
+^FF0000Unauthorized person	^FF0000Обнаружено постороннее лицо.
+detected. Password	Проверщик Паролей
+Checker not detected.	не обнаружен.
+Access denied.^000000	Доступ запрещён.^000000
+^FF0000Enter the 3 digit password.	^FF0000Введите 3-значный пароль.
+You will be allowed 5 tries	У вас 5 попыток
+within 3 minutes to enter	в течение 3 минут, чтобы ввести
+the correct password, or	правильный пароль, иначе
+the password will reset.^000000	пароль будет сброшен.^000000
+[Password Checker]	[Проверщик Паролей]
+^333333Hint:	^333333Подсказка:
+Do not use the	Не используйте
+number 0, and do	цифру 0 и не вводите
+not enter any number	ни одну цифру
+more than once. Make	больше одного раза. Пароль
+sure the password is 3 digits.	должен быть 3-значным.
+^FF0000Error.	^FF0000Ошибка.
+The password entered	Введённый пароль
+exceeds the number digit	превышает допустимое
+limit. You must only enter	количество цифр. Можно вводить только
+3 digit passwords.^000000	3-значные пароли.^000000
+You cannot enter the	Нельзя вводить
+number 0, or use any	цифру 0 или использовать
+other number more than	любую другую цифру больше
+once. Please try again.^000000	одного раза. Попробуйте ещё раз.^000000
+has entered the following:	ввёл следующее:
+authorization to complete.	ожидание авторизации.
+Authorization complete.	Авторизация завершена.
+Archive access granted.	Доступ к архиву предоставлен.
+^3355FFThe archive door opens,	^3355FFДверь архива открывается,
+revealing a series of	открывая ряд
+filed documents. Out	подшитых документов. Среди
+of all of them, one of the	них твоё внимание привлекает
+files grabs your attention.^000000	одна папка.^000000
+Varmunt Project No. 3	Проект Вармунта № 3
+Security Level : Grade 1-C	Уровень секретности: Класс 1-C
+Caution: Only project members	Внимание: только участники
+of the Ymir Heart Synthesization project are authorized to view	проекта Синтеза Ymir Heart имеют право просматривать
+this classified document.	этот секретный документ.
+All others found reading	Всех остальных, кто будет замечен
+this document are subject	за чтением этого документа,
+to punishment or dismissal.	накажут или уволят.
+^3355FFYou perceive the sound of	^3355FFТы слышишь звук
+footsteps and quickly try to	шагов и быстро пытаешься
+return the document to its	вернуть документ на
+original place. However,	место. Однако
+the person that has come	тот, кто пришёл
+to the archive has already	в архив, уже
+seen you holding the file.^000000	видел папку в твоих руках.^000000
+you an employee here?	ты здесь работаешь?
+I've come to pick up a	Я пришёл забрать
+new Rune Stone for the	новый Рунный Камень для
+Airship. Wait, wait...	Воздушного корабля. Погоди, погоди...
+You look familiar...	Ты кажешься знакомым...
+That's right, aren't you the	Точно, разве не ты
+one who brought me my	принёс мне письмо
+brother's letter? Yeah, you	моего брата? Да, ты
+were asking me about the	спрашивал меня, как летает
+Airship's flight mechanics.	Воздушный корабль.
+So you're not an employee...	Значит, ты здесь не работаешь...
+Boy, you must be more than	Ого, ты, наверное, не просто
+curious to be looking up that	любопытен, раз ищешь эти
+information in a restricted	сведения в закрытой
+area. But don't worry, you	зоне. Но не волнуйся, у тебя,
+must have your reasons,	наверное, есть свои причины,
+so I won't call the guards.	так что я не буду звать стражу.
+Still, you better get out	И всё же лучше убирайся
+of here. The guards patrol	отсюда. Стража регулярно
+this place regularly, so you're	патрулирует это место, так что тебя
+almost sure to get caught. Hmm,	почти наверняка поймают. Хм,
+come and see me later at the	зайди ко мне потом на
+Airship, alright? Now hurry!	Воздушный корабль, ладно? А теперь быстрее!
+^333333Total of correct numbers	^333333Всего правильных цифр
+Please use these results	Пожалуйста, воспользуйтесь этими результатами,
+to make a more accurate guess.^000000	чтобы точнее угадать.^000000
+^FF0000The correct password	^FF0000Правильный пароль
+for this session was	этого сеанса был
+will now be reset.^000000	теперь будет сброшен.^000000
+Beeeeep!	Пи-и-и-ип!
+Initialing 2nd attempt...^000000	Инициализация 2-й попытки...^000000
+Initialing 3rd attempt...^000000	Инициализация 3-й попытки...^000000
+Initialing 4th attempt...^000000	Инициализация 4-й попытки...^000000
+Initialing final attempt...^000000	Инициализация последней попытки...^000000
+[Elin]	[Элин]
+Heh heh, you're a boy, so you probably don't like dolls, right? Well, I like dolls very very much!	Хе-хе, ты мальчик, так что, наверное, не любишь кукол, да? А я очень-очень люблю кукол!
+Hi hi~! Oh, oh, do you like dolls? I really really like dolls... Hee Hee~!	Привет-привет~! О, о, ты любишь кукол? Я очень-очень люблю кукол... Хи-хи~!
+You know, I really really want a new doll! I hope my daddy will give me one on my birthday...!	Знаешь, я очень-очень хочу новую куклу! Надеюсь, папа подарит мне её на день рождения...!
+Um, I hope your daddy gives you one too.	Э-э, надеюсь, папа тебе её подарит.
+How about I give you one now?	А если я подарю тебе куклу сейчас?
+Yeah, I'm hoping	Да, надеюсь,
+he gives me a Yoyo	он подарит мне куклу
+doll. They're so cute!	Yoyo. Они такие милые!
+Maybe you should put some of your stuff away first, you look like you're carrying too much, hee hee~	Может, сначала уберёшь часть своих вещей, кажется, ты несёшь слишком много, хи-хи~
+Do you always carry so much with you? Put some of your things away first, okay?	Ты всегда носишь с собой столько всего? Сначала убери часть вещей, ладно?
+Oh my goodness!	Ой мамочки!
+Really? You're	Правда? Ты
+such a sweetie~!	такой сладенький~!
+Will you really?	Правда?
+You're gonna give	Ты подаришь
+me a doll? Yaaaay~	мне куклу? Ура-а-а~
+What kind of doll are you going to give me? Are you really gonna give me one?	Какую куклу ты мне подаришь? Ты правда мне её подаришь?
+Rocker Doll	Rocker Doll
+I'm as adorable as a doll.	Я милый, как кукла.
+Aww...	Ой...
+I have a lot	У меня уже много
+of Poring dolls...	кукол Poring...
+But since a cute boy is giving it to me, I'll happily take it! Hee hee, soft and fluffy Poring doll~	Но раз её дарит милый мальчик, я с радостью возьму! Хи-хи, мягкая и пушистая кукла Poring~
+But since a nice girl is giving it to me, I'll take it! Hee he, soft and fluffy Poring doll~	Но раз её дарит милая девушка, я возьму! Хи-хи, мягкая и пушистая кукла Poring~
+Ooh, let me give you something as a little thank you. You see, I hid some candy so I can eat it without telling mommy.	О, дай я тебе кое-что подарю в знак благодарности. Видишь, я спрятала конфеты, чтобы есть их, не говоря маме.
+I don't know if you're too old to like candy, but I guess it's okay.	Не знаю, не слишком ли ты взрослый для конфет, но, наверное, ничего.
+So, try not to eat too much, okay? Otherwise, you might get in trouble!	Так что постарайся не съесть слишком много, ладно? А то могут быть неприятности!
+so much for	большое спасибо за
+the Poring doll!	куклу Poring!
+Aww...?	Ой...?
+Were you only teasing me?	Ты просто меня дразнил?
+You're not making fun of me are you?	Ты ведь не смеёшься надо мной, правда?
+I guess you forgot it somewhere...	Наверное, ты где-то её забыл...
+Agh--!	А-а--!
+A Ch-Ch, Chonchon doll?!	К-к-кукла Chonchon?!
+But since... You're... Such a nice guy... I better take it...!	Но раз... Ты... Такой хороший парень... Наверное, возьму...!
+But since... Since it's a gift... I guess I'll take it...	Но раз... Раз это подарок... Наверное, возьму...
+Mmm~	М-м-м~
+something in return...	что-то взамен...
+If you eat too much, your teeth will start to rot... at least, that's what Mommy says.	Если есть слишком много, зубы начнут гнить... по крайней мере, так говорит мама.
+And..	И..
+Uh...	Э-э...
+for the doll?	за куклу?
+Chonchon dolls are ugly anyways, but you still lied to me! How can you be so mean?!	Куклы Chonchon всё равно некрасивые, но ты всё равно меня обманул! Как ты можешь быть таким злым?!
+Waaaaaaaaah~~	А-а-а-а-а-а-а-а~~
+It looks like a bunny!	Похожа на зайчика!
+I really like this Puppet~ Heh hehe! Thank you so much~	Мне очень нравится эта Кукла~ Хе-хе-хе! Огромное спасибо~
+Ooh ooh!	О-о!
+I have something	У меня тоже кое-что
+for you too!	для тебя есть!
+Um, where	Э-э, где же
+did it... Ah!	оно... А!
+Here it is! It's some of the candy Santa gave me. Go ahead and try some! Oh, and thank you so much for the doll!	Вот! Это конфеты, которые мне подарил Санта. Попробуй! О, и огромное спасибо за куклу!
+Awww, you were only kidding? W-W-Why are you teasing me like that?	Ой, ты просто шутил? П-п-почему ты меня так дразнишь?
+^666666*Sniff...*^000000	^666666*Шмыг...*^000000
+Ooh! Rocker Doll!	О-о! Кукла Rocker!
+It's the Rocker that likes singing and dancing! I don't like grasshoppers, but I like this because it's cute~	Это Rocker, который любит петь и танцевать! Я не люблю кузнечиков, но эта мне нравится, потому что милая~
+Hmmm, I should give you something too, huh? Let's see, I have what my grandpa gave me...	Хм, мне тоже нужно тебе что-то дать, да? Посмотрим, у меня есть то, что дал дедушка...
+Here you go! We have a lot of this at home, so I'll give it to you, okay? Oh, and thank you so much for the doll~ I love cute dolls!	Вот! У нас дома этого много, так что я тебе дам, ладно? О, и огромное спасибо за куклу~ Я обожаю милых кукол!
+You don't	У тебя на самом деле
+really have a doll...?	нет куклы...?
+I was so excited about it, too...	А я так обрадовалась...
+It's a mushroom?	Это гриб?
+Ewwwwwwwww, yucky!	Фу-у-у-у-у, гадость!
+Mommy made me eat	Мама и сегодня заставила меня
+mushrooms today, too...	есть грибы...
+But this doll is cute, so I'll take it. But I'm still not gonna eat mushrooms! Heh heh~	Но эта кукла милая, так что возьму. Но грибы я всё равно есть не буду! Хе-хе~
+Hehe~ My mommy made this! It's really yummy. I love cookies, too. So try it, you'll like it! Hee hee!	Хе-хе~ Это испекла моя мама! Очень вкусно. Я тоже люблю печенье. Так что попробуй, тебе понравится! Хи-хи!
+Thanks for	Спасибо за
+the doll! I'll	куклу! Я буду
+take good care of it!	хорошо её беречь!
+have a doll?	есть кукла?
+It's not nice	Нехорошо так
+to tease people	дразнить людей.
+like that. ^666666*Sniff, sniff*^000000	^666666*Шмыг, шмыг*^000000
+Ahhhhh!	А-а-а-а!
+What is this	Что это за
+thing?! It's so scary!	штука?! Такая страшная!
+I've never seen a doll like this before. Where it's from? Hmm? Since I've never seen this kind of doll before, I'm gonna show it to my daddy, too. Hehe~! He'll be surprised!	Я никогда не видела такой куклы. Откуда она? Хм? Раз я никогда не видела такой куклы, покажу её и папе. Хе-хе~! Он удивится!
+Here, since you gave me such a nicely made doll, I better give you something good too.	Вот, раз ты подарил мне такую хорошую куклу, мне тоже нужно дать тебе что-то хорошее.
+I found it when I secretly went to the forest. I took it because it has pretty colors!	Я нашла это, когда тайком ходила в лес. Взяла, потому что оно красивого цвета!
+Since there's two, you can share it with your girlfriend. Hee hee~!	Их два, так что можешь поделиться со своей девушкой. Хи-хи~!
+Since there's two, you can share it with your boyfriend. Hee hee~!	Их два, так что можешь поделиться со своим парнем. Хи-хи~!
+Why do you have	Почему тебе нужно
+to make fun of me?	надо мной смеяться?
+It's a little goat...	Это маленькая козочка...
+It's so weird. It's cute but it's also scary at the same time. Well, since you gave me a pretty doll, I wanna give you something, too.	Она такая странная. Милая, но в то же время страшная. Что ж, раз ты подарил мне красивую куклу, я тоже хочу тебе что-то дать.
+My daddy gave me this when I was really sick. I'm not sick anymore so you can use it when you need to. Hehehe~	Папа дал мне это, когда я очень болела. Я уже не болею, так что можешь воспользоваться, когда понадобится. Хе-хе-хе~
+Hee hee~	Хи-хи~
+the doll. I won't lose it!	куклу. Я её не потеряю!
+You big liar! Why are you pretending to be nice?!	Ты большой врун! Чего ты притворяешься добрым?!
+Hehe, it's a	Хе-хе, это
+raccoon doll.	кукла-енот.
+It's very very cute~	Она очень-очень милая~
+I don't like	Я не люблю
+Smokies in real life,	настоящих Smokie,
+but this doll is nice!	но эта кукла хорошая!
+Here, let me give you some cake my grandma made. It's really yummy. I don't know if you like sweets or not, but it's really good! Please try some!	Вот, дам тебе торта, который испекла бабушка. Он очень вкусный. Не знаю, любишь ли ты сладкое, но он правда вкусный! Попробуй, пожалуйста!
+Thanks for the doll.	Спасибо за куклу.
+I'm gonna keep it	Я буду держать её
+in my room!	в своей комнате!
+Hey! How come you have to say things like that? Are you making fun of me?!	Эй! Почему ты такое говоришь? Ты надо мной смеёшься?!
+Woooooooow~!	Ва-а-а-а-у~!
+A Yoyo doll! It's so pretty! You're really gonna give it to me?! Yay! Thank you so much! I really like it! Hee hee!	Кукла Yoyo! Какая красивая! Ты правда мне её подаришь?! Ура! Огромное спасибо! Она мне очень нравится! Хи-хи!
+Since you gave	Раз ты подарил
+me such a pretty doll,	мне такую красивую куклу,
+I wanna give you	я тоже хочу тебе
+something, too!	что-то дать!
+My daddy picked it up on his way to another town. It looks like some kind of seed. I tried planting it in front of our house but it won't grow. Do you want to try?	Папа подобрал это по дороге в другой город. Похоже на какое-то семя. Я пробовала посадить его перед домом, но оно не растёт. Хочешь попробовать?
+the doll. I'll hug	куклу. Я буду обнимать
+it before I go	её перед
+to sleep!	сном!
+How come you're making fun of me?!	Почему ты надо мной смеёшься?!
+I'm as adorable as a doll...	Я милый, как кукла...
+Whaaaaaaaaaaat...?	Чтоо-о-о-о-о...?
+^3355FFWhat did^000000	^3355FFЧто ты^000000
+^3355FFyou just say?!^000000	^3355FFсейчас сказал?!^000000
+[Grampa]	[Дедушка]
+*Gasp*...	*Хрип*...
+....*Gasp!*	....*Хрип!*
+Some may say I've lived a full life on wine, women and song...	Кто-то скажет, что я прожил полную жизнь с вином, женщинами и песнями...
+But my soul still burns with youthful vigor! It's just... This old body can't keep up anymore... *Hack! Wheeeeze~*	Но моя душа всё ещё горит юношеским пылом! Просто... Это старое тело уже не поспевает... *Кхе! Хрррр~*
+Show him Tiger's Footskin.	Показать ему Tiger's Footskin.
+Exchange it with Boys Cap.	Обменять на Boys Cap.
+Ohhh~ !!	О-о-о~ !!
+Is that...?	Это...?
+It is! 	Так и есть!
+That's Tiger's Footskin!! Even from here I can feel its powers!	Это же Tiger's Footskin!! Даже отсюда чувствую его силу!
+Just one bite...	Лишь один кусочек...
+Will revive my virility!!!! The Tiger's Footskin~!! Ohhhh! Ohh My God !! Please!!! Please give me that... Please...	Вернёт мне мужскую силу!!!! Tiger's Footskin~!! О-о-о! Боже мой!! Пожалуйста!!! Пожалуйста, дай мне его... Пожалуйста...
+T... Thank you !!	С... Спасибо!!
+With this I can revive my youthful splendor!! I must eat this thing right away !	С этим я верну себе юношеское великолепие!! Должен немедленно это съесть!
+Nope. Still feel OLD.	Нет. Всё ещё чувствую себя СТАРЫМ.
+If anything, I feel even worse. Th-there's this buzzing in my head...	Наоборот, мне ещё хуже. В г-голове какое-то жужжание...
+He...Hey, kid !! W-Wait !	Э...Эй, малой!! П-погоди!
+Listen well...	Слушай внимательно...
+You've got to take care of yourself as well as your can. Without your health, one cannot enjoy the pleasures of this mortal realm.	Ты должен заботиться о себе как можно лучше. Без здоровья не насладишься радостями этого смертного мира.
+In order to restore my youth, I tried all sorts of things, mostly by hearsay, but nothing worked. In the end, I spent so much zeny on miracle cures, I ended up broke.	Чтобы вернуть молодость, я пробовал всё, в основном по слухам, но ничто не помогло. В итоге я потратил столько zeny на чудодейственные лекарства, что разорился.
+I've mostly given up on restoring my youth. But there is one hope left... Eating ^3355FFTiger's Footskin^000000, The King of Invigorators!!	Я почти потерял надежду вернуть молодость. Но есть одна последняя надежда... Съесть ^3355FFTiger's Footskin^000000, Короля Тонизирующих средств!!
+Haven't you heard?! One glance would restore the color in my white hair, one sniff, even just one touch, and an 80 year-old would have another chance at youth... It's The King of Invigorators !	Разве ты не слышал?! Один взгляд возвращает цвет моим седым волосам, один нюх, даже одно касание — и 80-летний получает ещё один шанс на молодость... Это Король Тонизирующих средств!
+Before I die...	Прежде чем умру...
+I wish I could eat 10 Tiger's Footskin. Then, I wouldn't have to die!	Хотел бы я съесть 10 Tiger's Footskin. Тогда мне не пришлось бы умирать!
+If someone helped me get them, I would give that person my precious item, ^3355FFBoys Cap^000000 without regret...	Если бы кто-то помог мне их достать, я без сожаления отдал бы тому свою ценную вещь, ^3355FFBoys Cap^000000...
+Cough Cough !!	Кхе-кхе!!
+Tiger ....Tiger's ..... Foot ..... skin .....Cough Cough !!	Tiger ....Tiger's ..... Foot ..... skin .....Кхе-кхе!!
+[Cherokee]	[Чероки]
+Hey there~!	Привет~!
+What do you think about animal horns? Oh man, I think they're great! Don't you? I love animal horns so much I became a ^3355FFHorn Collector^000000.	Что ты думаешь о рогах животных? Ох, по-моему, они чудесные! А тебе? Я так люблю рога животных, что стал ^3355FFКоллекционером Рогов^000000.
+I mean, there's so many things you can do with horns. You can wear them on your head, you can wear them on, um... your house? All sorts of things!	То есть с рогами можно столько всего делать. Можно носить их на голове, можно носить их на, э-э... на доме? Всё что угодно!
+I've collected almost every sort of horn except for one kind, and that's ^FF3355Evil Horn^000000. Some people say Evil Horn doesn't even come from an animal, but from a demon. But even so, I still want it.	Я собрал почти все виды рогов, кроме одного — ^FF3355Evil Horn^000000. Некоторые говорят, что Evil Horn даже не от животного, а от демона. Но даже так я всё равно его хочу.
+Do you...	Есть ли...
+Do you have ^FF3355Evil Horn^000000?	Есть ли у тебя ^FF3355Evil Horn^000000?
+If you offer me 20 Evil Horns, I will give you an ^3355FFAntler^000000 from my precious collection. So, deal?	Если предложишь мне 20 Evil Horn, я дам тебе ^3355FFAntler^000000 из своей ценной коллекции. Ну что, договорились?
+Okay, let's deal.	Ладно, договорились.
+Shut up, Dumbo.	Заткнись, Лопоухий.
+Whoah~! This is the first time I've ever seen a real ^FF3355Evil Horn^000000!!	Ого~! Впервые вижу настоящий ^FF3355Evil Horn^000000!!
+Thank you! Here, this is my Antler for you!	Спасибо! Вот тебе мой Antler!
+With your great help, I can make my wish come true this time. Finally, I'll be recognized as a serious horn collector. I appreciate this~!	Благодаря твоей помощи в этот раз моё желание сбудется. Наконец меня признают серьёзным коллекционером рогов. Я благодарен~!
+You don't seem to have enough. I need ^FF335520 Evil Horns^000000 for my collection.	Кажется, у тебя мало. Мне для коллекции нужно ^FF335520 Evil Horn^000000.
+Well that's fine. Although you're a rude prick, I will forgive you. We'll probably speak again...	Что ж, ничего. Хоть ты и грубиян, я тебя прощаю. Наверное, ещё поговорим...
+[Zic]	[Зик]
+I know I know, you just want to get a Bao Bao of your own. But I can't concentrate on my work if you keep rushing me like this.	Знаю, знаю, ты просто хочешь свой Bao Bao. Но я не могу сосредоточиться на работе, если ты меня так торопишь.
+^3355FF*Thud! Thud!*	^3355FF*Бум! Бум!*
+*Ah! Kek! Smash!*	*А! Кхек! Бах!*
+*Boom Boom!*^000000	*Бум-бум!*^000000
+Phew!	Фух!
+There you go~!	Вот!
+Now make good use of it!!	Теперь пользуйся на здоровье!!
+Alright alright! Gosh, your Crescent Hairpin will be ready in a bit, but I can't concentrate my work if you keep rushing me like this!	Ладно, ладно! Боже, твоя Crescent Hairpin скоро будет готова, но я не могу сосредоточиться на работе, если ты меня так торопишь!
+It's done~!	Готово~!
+Now wear it and	А теперь надевай её и
+look pretty or	будь красивой
+something, yeah?	или что-то такое, да?
+Yeah yeah, you came for your Fashionable Glasses. Just don't rush me, or I won't be able to concentrate on my work, alright?	Да-да, ты пришёл за своими Fashionable Glasses. Только не торопи меня, а то я не смогу сосредоточиться на работе, ладно?
+Phew, it's done!	Фух, готово!
+Now go wear these and look, well, as fashionable as these glasses, I guess.	А теперь иди надень их и выгляди, ну, так же модно, как эти очки, наверное.
+Okay okay, you want your Heart hairpin, I'm working on it. Yeesh, I can't concentrate at all if you try to rush me, you know?	Ладно, ладно, ты хочешь свою заколку-сердце, я над ней работаю. Ох, я совсем не могу сосредоточиться, если ты меня торопишь, понимаешь?
+Phew~!	Фух~!
+Make me happy and	Порадуй меня и
+wear it with pride~	носи её с гордостью~
+Yay, this cool	Ура, этот прохладный
+breeze is great!	ветерок чудесный!
+I love the sea!	Я люблю море!
+...Hm?	...Хм?
+Awww man. Can't you tell I'm on vacation? All I wanted was some peaceful rest.	Ох, ну вот. Разве не видно, что я в отпуске? Я лишь хотел спокойно отдохнуть.

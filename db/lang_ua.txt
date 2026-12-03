@@ -50171,3 +50171,603 @@ Don't worry, it's not much	Не хвилюйся, роботи
 work. I'm supposed to deliver	небагато. Я маю доставити
 letters from Juno Airport to	листи з Аеропорту Juno до
 dealer of the Dice game?	круп'є гри в Кості?
+the other crewmen, but I don't	інших членів екіпажу, але в мене
+got the time. Now, I have	немає часу. Ось у мене
+this letter for Kaci here...	лист для Кейсі...
+to her for me? It's	їй від мене? Він
+from some guy named	від якогось
+Mr. Mawong, her mentor	пана Мавонга, її наставника
+or something like that.	чи щось таке.
+^3355FFHallen gave you	^3355FFГаллен дав тобі
+Mawong's letter to	лист Мавонга, щоб
+be delivered to Kaci.^000000	передати Кейсі.^000000
+Hey, thanks a lot, pal~	Гей, щиро дякую, друже~
+You can find Kaci hosting	Кейсі веде гру в Кості
+the Dice game in the Airship.	на Повітряному кораблі.
+I'm so sick and	Мені так набридло
+tired of sweeping.	підмітати.
+It's like I'm some	Наче я якийсь
+kinda lame cabin boy.	нікчемний юнга.
+But... I guess I am!	Але... мабуть, так і є!
+Oh hey, were you	О, привіт, ти вже
+able to give that	встиг віддати той
+letter to Kaci yet?	лист Кейсі?
+I think it's pretty	Думаю, він досить
+important, so try not	важливий, тож намагайся не
+to take too long, okay?	затягувати, гаразд?
+Hey, thanks for delivering	Гей, дякую, що доставив
+that letter to Kaci for me.	той лист Кейсі.
+She wasn't too happy that	Вона була не надто рада, що
+I asked a passenger to do	я попросив про це пасажира,
+it, but she understood that	але зрозуміла, що
+I'm totally swamped with work.	я геть завалений роботою.
+Wouldn't you agree	Хіба ти не згоден,
+that people should	що люди мають
+help each other in	допомагати одне одному
+times of crisis?	в скрутні часи?
+Not at all. Every man for himself!	Аж ніяк. Кожен сам за себе!
+I can't think	Не можу повірити,
+that you really	що ти справді
+believe that...	так думаєш...
+Aww, really?	О, справді?
+I knew that you'd	Я знав, що ти
+feel the same way	думаєш так само,
+I do. You and me, we're	як я. Ми з тобою
+on the same wavelength~	на одній хвилі~
+Oh... Hey, I was	О... Слухай, я
+going to give you	хотів дати тобі
+a little something,	дещо,
+but you're carrying	але в тебе зараз
+too much stuff right now...	забагато речей...
+I know this isn't	Знаю, це
+much, but I'd like you	небагато, але хочу, щоб ти
+to have it. Besides, you	це взяв. До того ж ніколи
+never know what'll come in	не знаєш, що знадобиться
+handy during an emergency.	в надзвичайній ситуації.
+Alright then, see you later~	Гаразд, до зустрічі~
+Hey, hey~ How's it going?	Гей, гей~ Як справи?
+I know, I know, I'm supposed	Знаю, знаю, я маю
+to be sweeping, and I'm not	підмітати й ще не
+finished yet, but sometimes,	закінчив, але іноді,
+you know, you just have to	знаєш, треба просто
+rest and take a break, yeah?	відпочити й перепочити, так?
+Ahh, busy days like these	Ах, такі метушливі дні
+remind me of working back	нагадують мені роботу
+home in Juno with my neighbor,	вдома в Juno з моїм сусідом,
+Gyver. He's a genius inventor,	Ґайвером. Він геніальний винахідник,
+you know, and sort of like	знаєш, і для мене він щось на кшталт
+a hero or role model to me.	героя чи взірця.
+Guyver is so brilliant,	Ґайвер такий блискучий,
+he can pretty much make	що може зробити майже
+anything he wants. Someday,	все, що захоче. Колись
+I want to reach his level, and	я хочу досягти його рівня й
+create things that will help	створювати речі, що допомагатимуть
+people and make them happy.	людям і робитимуть їх щасливими.
+That's pretty much my	Це, мабуть, і є мета
+life ambition-- you know,	мого життя — знаєш,
+the kind of thing I want to	те, що я хочу
+contribute to the world. Of	дати світові.
+course, I doubt I can compare	Звісно, навряд чи я зрівняюся
+to the great Sage Varmunt.	з великим Мудрецем Вармунтом.
+Sage Varmunt?	Мудрецем Вармунтом?
+Yeah, Varmunt... He's like	Так, Вармунт... Він один
+one of the greatest Sages in	із найвеличніших Мудреців в
+history. Well, nobody know too	історії. Ну, про нього мало
+much about him, but 300 years	що знають, але 300 років
+ago, he was responsible for most ground breaking accomplishments.	тому саме він зробив більшість проривних відкриттів.
+Supposedly, he single handedly	Кажуть, він сам-один
+revolutionized science. Many of	зробив революцію в науці. Багато
+the machines that are convenient to life today are his inventions.	машин, що роблять життя зручним сьогодні, — його винаходи.
+Sadly, he disappeared from history and no one know how he vanished.	На жаль, він зник з історії, і ніхто не знає, як він зник.
+The great Sage Varmunt...	Великий Мудрець Вармунт...
+It's a pretty well known	Це досить відома
+legend in the Schwaltzvalt	легенда в Республіці
+Republic. Anyway, for my	Schwartzvald. Хай там як, для мого
+project, I wanted to learn	проєкту я хотів дізнатися
+more about these Airships.	більше про ці Повітряні кораблі.
+These Airships are so huge	Ці Повітряні кораблі такі величезні
+and heavy, and I can scarcely	й важкі, що мені аж не
+believe that they can fly. How	віриться, що вони літають. Як
+is it even possible? Well, if	це взагалі можливо? Що ж, якщо
+you could find out for me, 	ти з'ясуєш це для мене,
+it'd be a really big help.	це дуже допоможе.
+Hey, have you learned	Гей, ти дізнався,
+what makes such a big,	що змушує такий великий,
+heavy Airship like this fly	важкий Повітряний корабль так
+for so long in the sky?	довго летіти в небі?
+Umm, yeah, kind of.	Е-е, так, щось таке.
+So what's the secret?	То в чому секрет?
+Tell me, I'm dying to know!	Розкажи, мені страшенно цікаво!
+^3355FFYou tell Hallen everything	^3355FFТи розповідаєш Галлену все,
+that you've learned from	що дізнався від
+Captain Tarlock, but you're	Капітана Тарлока, але
+careful not to make any	обережно не згадуєш
+mention of Ymir's Heart Piece.^000000	Ymir's Heart Piece.^000000
+So... The propellers are	Отже... Пропелери
+powered through steam?	працюють на парі?
+That doesn't make sense.	Це не має сенсу.
+No way, it can't be that simple. Besides, steam has its limits.	Не може бути, це не може бути так просто. До того ж у пари є межі.
+Are you sure that's everything?	Ти певен, що це все?
+Actually, there's another power source.	Насправді є ще одне джерело енергії.
+^3355FFYou reveal what you	^3355FFТи розповідаєш те, що
+learn about the Rune Stone,	дізнався про Рунний Камінь,
+an imitation of Ymir's Heart	імітацію Ymir's Heart
+Piece: Hallen is a well meaning	Piece: Галлен — добрий
+kid who probably won't use this	хлопець, що навряд чи використає ці
+knowledge for evil purposes.	знання на зло.
+A-awesome! So there is	К-круто! Отже, є
+some special magic power	якесь особливе магічне джерело
+source that helps this Airship	енергії, що допомагає цьому Повітряному кораблю
+fly! I knew it! Now, what was	літати! Я так і знав! А як
+it called again? Ah, the	воно називалося? А,
+Rune Stone, right?	Рунний Камінь, так?
+Heart Piece. Now where	Heart Piece. Де ж
+have I heard about that	я про це вже
+before? Mm, let me think...	чув? М-м, дай подумати...
+You didn't learn anything	Ти ще нічого не дізнався
+about the Airship yet, huh?	про Повітряний корабель, га?
+Maybe Captain Ferlock might	Може, Капітан Ферлок щось
+know something, or any one	знає, або хтось
+of the other Airship captains.	з інших капітанів Повітряних кораблів.
+Hopefully, one will tell you...	Сподіваюся, хтось тобі розповість...
+I know that the secrets of	Знаю, що секрети польоту
+Airship flight is considered	Повітряного корабля вважаються
+classified information, but if	секретними, але якщо хтось
+anyone can wrest those secrets,	і зможе їх вивідати,
+it'll be one of you adventurers. So please help me out here...	то хтось із вас, шукачів пригод. Тож, будь ласка, допоможи мені...
+So the Rune Stone	Отже, Рунний Камінь —
+is an imitation of just	лише імітація
+a piece of Ymir's Heart.	шматочка Ymir's Heart.
+But where have I heard	Але де ж я про це
+about that before...?	вже чув...?
+Oh, that's right!	О, точно!
+Kaci told me about a	Кейсі розповідала мені про
+drunkard that always	п'яницю, що завжди
+mentions Ymir's Heart	згадує Ymir's Heart,
+when he plays the Dice	коли грає в Кості
+game for Apples!	на Apple!
+(^333333Wait, I met that guy when	(^333333Стривай, я зустрічав цього типа, коли
+I was helping Shinokas. He	допомагав Шинокасу. Він
+was one of the directors of	був одним із директорів
+the Einbroch Laboratory that	Лабораторії Einbroch, у якого
+had a piece of Ymir's Heart.	був шматочок Ymir's Heart.
+It's worth investigating...^000000)	Варто це розслідувати...^000000)
+Anyway, it's not much,	Хай там як, це небагато,
+but let me give you a little	але дозволь дати тобі
+something for going through	дещо за те, що ти
+the trouble of learning that	не пошкодував сил і дізнався
+secret information for me...	для мене ці секретні відомості...
+Aw, nuts...	Ох, халепа...
+enough room to	досить місця, щоб
+receive my little gift.	отримати мій маленький подарунок.
+Please free up more space	Будь ласка, звільни трохи місця
+in your inventory for me, okay?	в інвентарі для мене, гаразд?
+I know it's pretty paltry	Знаю, це досить мізерно
+compared to the rewards 	порівняно з нагородами,
+you adventurers usually get,	які зазвичай отримуєте ви, шукачі пригод,
+but hey... It's my thought that	але слухай... Головне —
+counts, right? See you later~	увага, так? До зустрічі~
+ask Kaci about that	спитай Кейсі про того
+drunkard that's always	п'яницю, що вічно
+playing her Dice game?	грає в її Кості?
+You might learn more about	Можеш дізнатися більше про
+Ymir's Heart Piece, you know?	Ymir's Heart Piece, розумієш?
+Thanks for helping me	Дякую, що допоміг мені
+out that last time. I guess	минулого разу. Здається,
+learning about the Rune Stone	знання про Рунний Камінь
+kinda inspired me to build an	надихнули мене колись збудувати
+Airship of my own someday...	власний Повітряний корабель...
+Hello there. My name is Kaci. If you feel bored boarding the airship, why don't you play a game of dice with me.	Привіт. Мене звуть Кейсі. Якщо вам нудно на повітряному кораблі, чому б не зіграти зі мною в кості.
+Ask whether she knows Thierry	Спитати, чи знає вона Тьєррі
+Thierry ....That name sounds familiar...	Тьєррі ....Знайоме ім'я...
+Ahhh! Thierry Thierry Thierry !!	А-а-а! Тьєррі Тьєррі Тьєррі !!
+^3355FFShe seems to recall something and starts to call out the name loudly.^000000	^3355FFВона, здається, щось пригадує й починає голосно вигукувати це ім'я.^000000
+Hahaha, I'm sorry about that. It has been a while since I last heard that name...	Ха-ха-ха, вибачте. Я давно не чула цього імені...
+He was the youngster who lived beside my master when I was learning how games work. I still remember that he is very bright and that he did different kinds of researches.	Це був юнак, що жив поруч із моїм наставником, коли я вчилася ігор. Досі пам'ятаю, що він дуже кмітливий і займався різними дослідженнями.
+I also recall that he likes the Euslan's sister who's being taught about the game by my master too. I wonder how the two of them are getting along nowadays.	А ще пам'ятаю, що йому подобалася сестра Юслан, яку мій наставник теж навчав ігор. Цікаво, як вони тепер.
+^3355FFI tell the girl that Euslan has engaged with Thierry and in order to cure Euslan, Thierry boarded an airship but his whereabouts is a mystery now.^000000	^3355FFЯ розповідаю дівчині, що Юслан заручилася з Тьєррі і що, щоб вилікувати Юслан, Тьєррі сів на повітряний корабель, але де він тепер — загадка.^000000
+Oh, how could Euslan fall sick? Oh...	Ой, як же Юслан могла захворіти? Ох...
+^3355FFKaci is so shocked to learn about Thierry that she loses herself in her thoughts for a while until regaining conciousness.^000000	^3355FFКейсі така приголомшена звісткою про Тьєррі, що на якийсь час поринає в думки, поки не отямлюється.^000000
+Honestly, I would like to help but I haven't heard anything new from them since we haven't seen eachother for such a long time.	Чесно кажучи, я хотіла б допомогти, але нічого нового від них не чула, бо ми давно не бачилися.
+Isn't there any other way?	Невже немає іншого способу?
+Ah...! The captain might know something. He is the one who manages the list of the passengers.	А...! Капітан може щось знати. Він веде список пасажирів.
+However, the passenger list cannot be shown to the public...	Проте список пасажирів не можна показувати стороннім...
+However, I think the captain will be willing to help if you tell him the whole story. You should give it a try.	Проте, думаю, капітан охоче допоможе, якщо розповісте йому всю історію. Варто спробувати.
+As for Euslan, please tell her about me and let her know that I hope she gets well soon.	А Юслан, будь ласка, розкажіть про мене й передайте, що я бажаю їй швидше одужати.
+^3355FFSince she's begging, I guess I should send her message.	^3355FFРаз вона так просить, мабуть, варто передати її повідомлення.
+You can ask the captain for the whereabouts of Thierry. I am sure that the captain will be willing to help if you tell him what happened.	Можете спитати капітана, де Тьєррі. Певна, капітан охоче допоможе, якщо розповісте йому, що сталося.
+You must be sooo	Вам, мабуть, та-а-ак
+bored, adventurer~	нудно, шукачу пригод~
+to play a game of Dice?	зіграти в Кості?
+Give her the letter from Hallen.	Віддати їй лист від Галлена.
+Oh, Hallen must have	О, це Галлен, мабуть,
+asked you to deliver this.	попросив вас це доставити.
+He should be doing this sort	Йому слід самому таким
+of thing himself, instead of	займатися, а не
+asking customers for favors!	просити клієнтів про послуги!
+But still, he's really busy...	Але все ж він справді зайнятий...
+this to me. If you ever	це мені. Якщо вам колись
+need a little favor from	знадобиться невелика послуга від
+me, feel free to ask me,	мене, не соромтеся просити,
+alright? See you later~	гаразд? До зустрічі~
+Oh, hello. Thanks for	О, привіт. Дякую, що
+delivering that letter from	доставили мені лист від
+Mr. Mawong to me, especially	пана Мавонга, тим більше
+since Hallen was too busy to	що Галлен був надто зайнятий, щоб
+do it himself. Reading that	зробити це сам. Цей
+letter really made my day~	лист справді підняв мені настрій~
+Ask about Hallen	Спитати про Галлена
+Ask about Mawong	Спитати про Мавонга
+Ask about the Airship	Спитати про Повітряний корабель
+Hallen? Well, he and I are	Галлен? Ну, ми з ним
+pretty close. Did you know	досить близькі. Ви знали,
+that we're cousins? In fact,	що ми двоюрідні? Власне,
+his dad, my uncle, brought	його тато, мій дядько, забрав
+me as a child after my father	мене дитиною, коли мій батько
+passed away 20 years ago.	помер 20 років тому.
+There was some kind of	Сталася якась
+mine explosion accident in	аварія з вибухом у шахті в
+Einbech. I don't remember.	Einbech. Я не пам'ятаю.
+Anyway, me and Hallen are	Хай там як, ми з Галленом
+like sister and brother, and	як сестра й брат, і
+we always stick together.	завжди тримаємося разом.
+When Captain Ferlock saw me	Коли Капітан Ферлок випадково
+host a Dice game by coincidence	побачив, як я веду гру в Кості,
+and then hired me to work on his Airship, Hallen insisted on coming	і найняв мене на свій Повітряний корабель, Галлен наполіг,
+along. He's stubborn like that,	щоб піти зі мною. Він такий упертий,
+but he's also very sweet.	але й дуже милий.
+Mr. Mawong? Oh, don't get	Пан Мавонг? О, не подумайте
+the wrong idea! He's my	нічого такого! Він мій
+mentor, the one who taught	наставник, той, хто навчив
+me how to play all of these	мене грати в усі ці
+wonderful games. He's pretty	чудові ігри. Він досить
+famous around Juno, you know.	відомий у Juno, знаєте.
+I used to be so depressed,	Колись я була така пригнічена,
+not caring about the world	що мені було байдуже до
+at all, after my father died.	світу, після смерті батька.
+Then, I ran into Mr. Mawong,	А потім я зустріла пана Мавонга,
+and he taught me how to find	і він навчив мене знову
+the joy in life once again.	знаходити радість у житті.
+Because of him, I decided	Завдяки йому я вирішила
+to learn his games and to	вивчити його ігри й
+help people forget their	допомагати людям забути
+worries and just enjoy	про турботи й просто
+themselves, even if it's	розважитися, хай навіть
+just for a little while.	ненадовго.
+The Airship? It's so	Повітряний корабель? Він такий
+huge and beautiful, and	величезний і гарний, і
+I'm always amazed that it	мене завжди дивує, що він
+can fly so gracefully through	може так граціозно летіти
+the air. I've always wanted to live someplace close to the sky...	в повітрі. Я завжди хотіла жити десь близько до неба...
+A place where I can see	Десь, де я бачитиму
+the clouds and bask in the	хмари й ніжитимуся
+sun. So, when Captain Ferlock	на сонці. Тож коли Капітан Ферлок
+invited me to work here, it was	запросив мене працювати тут, це було
+like a dream come true~	наче мрія збулася~
+to ask me anything if	питати мене про що завгодно, якщо
+you need a small favor,	вам потрібна невелика послуга,
+or if you're just curious	або якщо вам просто цікаво
+about me in general~	дізнатися про мене~
+By the way, if Hallen	До речі, якщо Галлен
+bothers you with another	знову докучатиме вам
+request, please refuse to	проханням, будь ласка, відмовте
+help him next time, okay?	йому наступного разу, гаразд?
+I won't allow him to get	Я не дам йому
+spoiled! Ho ho ho ho~	розбеститися! Хо-хо-хо-хо~
+Well, I better get	Що ж, мені краще
+back to work now.	повернутися до роботи.
+Have a nice day,	Гарного дня,
+and I'll see you later~	до зустрічі~
+It's nice to see you again.	Рада знову вас бачити.
+So is there anything I can	Можу вам сьогодні
+help you with today?	чимось допомогти?
+Who's that drunk over there?	Хто той п'яниця он там?
+Oh, him? He's one of my	А, він? Це один із моїх
+regulars, some guy who's	постійних гравців, нібито
+supposed to be an Einbroch	Директор Лабораторії
+Lab Director. He keeps losing	Einbroch. Він постійно програє
+Apples whenever he plays Dice:	Apple, граючи в Кості:
+I think he's a gambling addict~	думаю, він залежний від азартних ігор~
+In fact, his losses make up	Власне, його програші покривають
+for all the Apples I lost when	всі Apple, які я програла, коли
+that Apple Merchant played here. Now, it's a legendary tale that	тут грав той Торговець Яблуками. Тепер це легендарна історія, що
+we all think fondly of, but at	ми всі згадуємо з теплотою, але
+the time, it nearly broke me.	тоді вона мене мало не розорила.
+Anyway, aside from the fact	Хай там як, окрім того, що
+that the Einbroch Lab Director	Директор Лабораторії Einbroch
+is kind of a whiny person when	досить плаксивий, коли
+he's drunk, and a poor gambler,	п'яний, і кепський гравець,
+I don't know much about him.	я мало що про нього знаю.
+(^333333Einbroch Laboratory...	(^333333Лабораторія Einbroch...
+It's so suspicious. That	Так підозріло. Той
+director knows about Ymir's	директор знає про Ymir's
+Heart Piece, so they must be	Heart Piece, отже, вони, мабуть,
+keeping something really	зберігають там щось дуже
+important over there.^000000)	важливе.^000000)
+(^333333I better investigate	(^333333Краще розвідати
+that laboratory in Einbroch	ту лабораторію в Einbroch
+as soon as I can, even if it's	якнайшвидше, навіть якщо
+a heavily restricted area.^000000)	це суворо закрита зона.^000000)
+(^333333I've... I've just	(^333333Я... Я просто мушу
+got to investigate	розвідати
+that laboratory and	ту лабораторію й
+see if anything funny	подивитися, чи не коїться
+is going on in there.^000000)	там щось дивне.^000000)
+It's some sort of	Це якийсь
+weird device. The label	дивний пристрій. На етикетці
+here says, ''Password	написано: «Перевірник
+Checker?'' Well, this	Паролів?» Що ж, це
+might come in handy later.	може згодитися пізніше.
+^3355FFYou decide to bring	^3355FFТи вирішуєш узяти
+the Password Checker	пристрій Перевірник
+device with you into	Паролів із собою в
+the laboratory.^000000	лабораторію.^000000
+^FF0000Unauthorized person	^FF0000Виявлено сторонню особу.
+detected. Password	Перевірника Паролів
+Checker not detected.	не виявлено.
+Access denied.^000000	Доступ заборонено.^000000
+^FF0000Enter the 3 digit password.	^FF0000Введіть 3-значний пароль.
+You will be allowed 5 tries	У вас 5 спроб
+within 3 minutes to enter	протягом 3 хвилин, щоб ввести
+the correct password, or	правильний пароль, інакше
+the password will reset.^000000	пароль буде скинуто.^000000
+[Password Checker]	[Перевірник Паролів]
+^333333Hint:	^333333Підказка:
+Do not use the	Не використовуйте
+number 0, and do	цифру 0 і не вводьте
+not enter any number	жодну цифру
+more than once. Make	більше одного разу. Пароль
+sure the password is 3 digits.	має бути 3-значним.
+^FF0000Error.	^FF0000Помилка.
+The password entered	Введений пароль
+exceeds the number digit	перевищує допустиму
+limit. You must only enter	кількість цифр. Можна вводити лише
+3 digit passwords.^000000	3-значні паролі.^000000
+You cannot enter the	Не можна вводити
+number 0, or use any	цифру 0 або використовувати
+other number more than	будь-яку іншу цифру більше
+once. Please try again.^000000	одного разу. Спробуйте ще раз.^000000
+has entered the following:	ввів таке:
+authorization to complete.	очікування авторизації.
+Authorization complete.	Авторизацію завершено.
+Archive access granted.	Доступ до архіву надано.
+^3355FFThe archive door opens,	^3355FFДвері архіву відчиняються,
+revealing a series of	відкриваючи низку
+filed documents. Out	підшитих документів. Серед
+of all of them, one of the	них твою увагу привертає
+files grabs your attention.^000000	одна тека.^000000
+Varmunt Project No. 3	Проєкт Вармунта № 3
+Security Level : Grade 1-C	Рівень секретності: Клас 1-C
+Caution: Only project members	Увага: лише учасники
+of the Ymir Heart Synthesization project are authorized to view	проєкту Синтезу Ymir Heart мають право переглядати
+this classified document.	цей секретний документ.
+All others found reading	Усіх інших, кого буде помічено
+this document are subject	за читанням цього документа,
+to punishment or dismissal.	буде покарано або звільнено.
+^3355FFYou perceive the sound of	^3355FFТи чуєш звук
+footsteps and quickly try to	кроків і швидко намагаєшся
+return the document to its	повернути документ на
+original place. However,	місце. Проте
+the person that has come	той, хто прийшов
+to the archive has already	в архів, уже
+seen you holding the file.^000000	бачив теку в твоїх руках.^000000
+you an employee here?	ти тут працюєш?
+I've come to pick up a	Я прийшов забрати
+new Rune Stone for the	новий Рунний Камінь для
+Airship. Wait, wait...	Повітряного корабля. Стривай, стривай...
+You look familiar...	Ти здаєшся знайомим...
+That's right, aren't you the	Точно, хіба не ти
+one who brought me my	приніс мені лист
+brother's letter? Yeah, you	мого брата? Так, ти
+were asking me about the	питав мене, як літає
+Airship's flight mechanics.	Повітряний корабель.
+So you're not an employee...	Отже, ти тут не працюєш...
+Boy, you must be more than	Ого, ти, мабуть, не просто
+curious to be looking up that	цікавий, раз шукаєш ці
+information in a restricted	відомості в закритій
+area. But don't worry, you	зоні. Але не хвилюйся, у тебе,
+must have your reasons,	мабуть, є свої причини,
+so I won't call the guards.	тож я не кликатиму варту.
+Still, you better get out	І все ж краще забирайся
+of here. The guards patrol	звідси. Варта регулярно
+this place regularly, so you're	патрулює це місце, тож тебе
+almost sure to get caught. Hmm,	майже напевно впіймають. Гм,
+come and see me later at the	зайди до мене згодом на
+Airship, alright? Now hurry!	Повітряний корабель, гаразд? А тепер швидше!
+^333333Total of correct numbers	^333333Усього правильних цифр
+Please use these results	Будь ласка, скористайтеся цими результатами,
+to make a more accurate guess.^000000	щоб точніше вгадати.^000000
+^FF0000The correct password	^FF0000Правильний пароль
+for this session was	цього сеансу був
+will now be reset.^000000	тепер буде скинуто.^000000
+Beeeeep!	Пі-і-і-іп!
+Initialing 2nd attempt...^000000	Ініціалізація 2-ї спроби...^000000
+Initialing 3rd attempt...^000000	Ініціалізація 3-ї спроби...^000000
+Initialing 4th attempt...^000000	Ініціалізація 4-ї спроби...^000000
+Initialing final attempt...^000000	Ініціалізація останньої спроби...^000000
+[Elin]	[Елін]
+Heh heh, you're a boy, so you probably don't like dolls, right? Well, I like dolls very very much!	Хе-хе, ти хлопчик, тож, мабуть, не любиш ляльок, так? А я дуже-дуже люблю ляльок!
+Hi hi~! Oh, oh, do you like dolls? I really really like dolls... Hee Hee~!	Привіт-привіт~! О, о, ти любиш ляльок? Я дуже-дуже люблю ляльок... Хі-хі~!
+You know, I really really want a new doll! I hope my daddy will give me one on my birthday...!	Знаєш, я дуже-дуже хочу нову ляльку! Сподіваюся, тато подарує мені її на день народження...!
+Um, I hope your daddy gives you one too.	Е-е, сподіваюся, тато тобі її подарує.
+How about I give you one now?	А якщо я подарую тобі ляльку зараз?
+Yeah, I'm hoping	Так, сподіваюся,
+he gives me a Yoyo	він подарує мені ляльку
+doll. They're so cute!	Yoyo. Вони такі милі!
+Maybe you should put some of your stuff away first, you look like you're carrying too much, hee hee~	Може, спершу прибереш частину своїх речей, здається, ти несеш забагато, хі-хі~
+Do you always carry so much with you? Put some of your things away first, okay?	Ти завжди носиш із собою стільки всього? Спершу прибери частину речей, гаразд?
+Oh my goodness!	Ой лишенько!
+Really? You're	Справді? Ти
+such a sweetie~!	такий солоденький~!
+Will you really?	Справді?
+You're gonna give	Ти подаруєш
+me a doll? Yaaaay~	мені ляльку? Ура-а-а~
+What kind of doll are you going to give me? Are you really gonna give me one?	Яку ляльку ти мені подаруєш? Ти справді мені її подаруєш?
+Rocker Doll	Rocker Doll
+I'm as adorable as a doll.	Я милий, як лялька.
+Aww...	Ой...
+I have a lot	У мене вже багато
+of Poring dolls...	ляльок Poring...
+But since a cute boy is giving it to me, I'll happily take it! Hee hee, soft and fluffy Poring doll~	Але оскільки її дарує милий хлопчик, я з радістю візьму! Хі-хі, м'яка й пухнаста лялька Poring~
+But since a nice girl is giving it to me, I'll take it! Hee he, soft and fluffy Poring doll~	Але оскільки її дарує мила дівчина, я візьму! Хі-хі, м'яка й пухнаста лялька Poring~
+Ooh, let me give you something as a little thank you. You see, I hid some candy so I can eat it without telling mommy.	О, дай я тобі дещо подарую на знак подяки. Бачиш, я сховала цукерки, щоб їсти їх, не кажучи мамі.
+I don't know if you're too old to like candy, but I guess it's okay.	Не знаю, чи ти не надто дорослий для цукерок, але, мабуть, нічого.
+So, try not to eat too much, okay? Otherwise, you might get in trouble!	Тож намагайся не з'їсти забагато, гаразд? Бо можуть бути неприємності!
+so much for	дуже дякую за
+the Poring doll!	ляльку Poring!
+Aww...?	Ой...?
+Were you only teasing me?	Ти просто мене дражнив?
+You're not making fun of me are you?	Ти ж не смієшся з мене, правда?
+I guess you forgot it somewhere...	Мабуть, ти десь її забув...
+Agh--!	А-а--!
+A Ch-Ch, Chonchon doll?!	Л-л-лялька Chonchon?!
+But since... You're... Such a nice guy... I better take it...!	Але оскільки... Ти... Такий хороший хлопець... Мабуть, візьму...!
+But since... Since it's a gift... I guess I'll take it...	Але оскільки... Оскільки це подарунок... Мабуть, візьму...
+Mmm~	М-м-м~
+something in return...	щось навзамін...
+If you eat too much, your teeth will start to rot... at least, that's what Mommy says.	Якщо їсти забагато, зуби почнуть гнити... принаймні так каже мама.
+And..	І..
+Uh...	Е-е...
+for the doll?	за ляльку?
+Chonchon dolls are ugly anyways, but you still lied to me! How can you be so mean?!	Ляльки Chonchon однаково негарні, але ти все одно мене обдурив! Як ти можеш бути таким злим?!
+Waaaaaaaaah~~	А-а-а-а-а-а-а-а~~
+It looks like a bunny!	Схожа на зайчика!
+I really like this Puppet~ Heh hehe! Thank you so much~	Мені дуже подобається ця Лялька~ Хе-хе-хе! Щиро дякую~
+Ooh ooh!	О-о!
+I have something	У мене теж дещо
+for you too!	для тебе є!
+Um, where	Е-е, де ж
+did it... Ah!	воно... А!
+Here it is! It's some of the candy Santa gave me. Go ahead and try some! Oh, and thank you so much for the doll!	Ось! Це цукерки, які мені подарував Санта. Покуштуй! О, і щиро дякую за ляльку!
+Awww, you were only kidding? W-W-Why are you teasing me like that?	Ой, ти просто жартував? Ч-ч-чому ти мене так дражниш?
+^666666*Sniff...*^000000	^666666*Шмиг...*^000000
+Ooh! Rocker Doll!	О-о! Лялька Rocker!
+It's the Rocker that likes singing and dancing! I don't like grasshoppers, but I like this because it's cute~	Це Rocker, що любить співати й танцювати! Я не люблю коників, але ця мені подобається, бо мила~
+Hmmm, I should give you something too, huh? Let's see, I have what my grandpa gave me...	Гм, мені теж треба тобі щось дати, так? Подивимося, у мене є те, що дав дідусь...
+Here you go! We have a lot of this at home, so I'll give it to you, okay? Oh, and thank you so much for the doll~ I love cute dolls!	Ось! У нас удома цього багато, тож я тобі дам, гаразд? О, і щиро дякую за ляльку~ Я обожнюю милих ляльок!
+You don't	У тебе насправді
+really have a doll...?	немає ляльки...?
+I was so excited about it, too...	А я так зраділа...
+It's a mushroom?	Це гриб?
+Ewwwwwwwww, yucky!	Фу-у-у-у-у, гидота!
+Mommy made me eat	Мама й сьогодні змусила мене
+mushrooms today, too...	їсти гриби...
+But this doll is cute, so I'll take it. But I'm still not gonna eat mushrooms! Heh heh~	Але ця лялька мила, тож візьму. Але гриби я однаково не їстиму! Хе-хе~
+Hehe~ My mommy made this! It's really yummy. I love cookies, too. So try it, you'll like it! Hee hee!	Хе-хе~ Це спекла моя мама! Дуже смачно. Я теж люблю печиво. Тож покуштуй, тобі сподобається! Хі-хі!
+Thanks for	Дякую за
+the doll! I'll	ляльку! Я буду
+take good care of it!	добре її берегти!
+have a doll?	маєш ляльку?
+It's not nice	Негарно так
+to tease people	дражнити людей.
+like that. ^666666*Sniff, sniff*^000000	^666666*Шмиг, шмиг*^000000
+Ahhhhh!	А-а-а-а!
+What is this	Що це за
+thing?! It's so scary!	штука?! Така страшна!
+I've never seen a doll like this before. Where it's from? Hmm? Since I've never seen this kind of doll before, I'm gonna show it to my daddy, too. Hehe~! He'll be surprised!	Я ніколи не бачила такої ляльки. Звідки вона? Гм? Оскільки я ніколи не бачила такої ляльки, покажу її й татові. Хе-хе~! Він здивується!
+Here, since you gave me such a nicely made doll, I better give you something good too.	Ось, раз ти подарував мені таку гарну ляльку, мені теж треба дати тобі щось хороше.
+I found it when I secretly went to the forest. I took it because it has pretty colors!	Я знайшла це, коли потай ходила в ліс. Узяла, бо воно гарного кольору!
+Since there's two, you can share it with your girlfriend. Hee hee~!	Їх два, тож можеш поділитися зі своєю дівчиною. Хі-хі~!
+Since there's two, you can share it with your boyfriend. Hee hee~!	Їх два, тож можеш поділитися зі своїм хлопцем. Хі-хі~!
+Why do you have	Чому тобі треба
+to make fun of me?	з мене сміятися?
+It's a little goat...	Це маленька кізонька...
+It's so weird. It's cute but it's also scary at the same time. Well, since you gave me a pretty doll, I wanna give you something, too.	Вона така дивна. Мила, але водночас страшна. Що ж, раз ти подарував мені гарну ляльку, я теж хочу тобі щось дати.
+My daddy gave me this when I was really sick. I'm not sick anymore so you can use it when you need to. Hehehe~	Тато дав мені це, коли я дуже хворіла. Я вже не хворію, тож можеш скористатися, коли знадобиться. Хе-хе-хе~
+Hee hee~	Хі-хі~
+the doll. I won't lose it!	ляльку. Я її не загублю!
+You big liar! Why are you pretending to be nice?!	Ти великий брехун! Чого ти вдаєш із себе доброго?!
+Hehe, it's a	Хе-хе, це
+raccoon doll.	лялька-єнот.
+It's very very cute~	Вона дуже-дуже мила~
+I don't like	Я не люблю
+Smokies in real life,	справжніх Smokie,
+but this doll is nice!	але ця лялька гарна!
+Here, let me give you some cake my grandma made. It's really yummy. I don't know if you like sweets or not, but it's really good! Please try some!	Ось, дам тобі торта, якого спекла бабуся. Він дуже смачний. Не знаю, чи любиш ти солодке, але він справді смачний! Покуштуй, будь ласка!
+Thanks for the doll.	Дякую за ляльку.
+I'm gonna keep it	Я триматиму її
+in my room!	у своїй кімнаті!
+Hey! How come you have to say things like that? Are you making fun of me?!	Гей! Чому ти таке кажеш? Ти з мене смієшся?!
+Woooooooow~!	Ва-а-а-а-у~!
+A Yoyo doll! It's so pretty! You're really gonna give it to me?! Yay! Thank you so much! I really like it! Hee hee!	Лялька Yoyo! Яка гарна! Ти справді мені її подаруєш?! Ура! Щиро дякую! Вона мені дуже подобається! Хі-хі!
+Since you gave	Раз ти подарував
+me such a pretty doll,	мені таку гарну ляльку,
+I wanna give you	я теж хочу тобі
+something, too!	щось дати!
+My daddy picked it up on his way to another town. It looks like some kind of seed. I tried planting it in front of our house but it won't grow. Do you want to try?	Тато підібрав це дорогою до іншого міста. Схоже на якесь насіння. Я пробувала посадити його перед будинком, але воно не росте. Хочеш спробувати?
+the doll. I'll hug	ляльку. Я обійматиму
+it before I go	її перед
+to sleep!	сном!
+How come you're making fun of me?!	Чому ти з мене смієшся?!
+I'm as adorable as a doll...	Я милий, як лялька...
+Whaaaaaaaaaaat...?	Щоо-о-о-о-о...?
+^3355FFWhat did^000000	^3355FFЩо ти^000000
+^3355FFyou just say?!^000000	^3355FFщойно сказав?!^000000
+[Grampa]	[Дідусь]
+*Gasp*...	*Хрип*...
+....*Gasp!*	....*Хрип!*
+Some may say I've lived a full life on wine, women and song...	Хтось скаже, що я прожив повне життя з вином, жінками й піснями...
+But my soul still burns with youthful vigor! It's just... This old body can't keep up anymore... *Hack! Wheeeeze~*	Але моя душа досі палає молодечим запалом! Просто... Це старе тіло вже не встигає... *Кхе! Хрррр~*
+Show him Tiger's Footskin.	Показати йому Tiger's Footskin.
+Exchange it with Boys Cap.	Обміняти на Boys Cap.
+Ohhh~ !!	О-о-о~ !!
+Is that...?	Це...?
+It is! 	Так і є!
+That's Tiger's Footskin!! Even from here I can feel its powers!	Це ж Tiger's Footskin!! Навіть звідси відчуваю його силу!
+Just one bite...	Лише один шматочок...
+Will revive my virility!!!! The Tiger's Footskin~!! Ohhhh! Ohh My God !! Please!!! Please give me that... Please...	Поверне мені чоловічу силу!!!! Tiger's Footskin~!! О-о-о! Боже мій!! Будь ласка!!! Будь ласка, дай мені його... Будь ласка...
+T... Thank you !!	Д... Дякую!!
+With this I can revive my youthful splendor!! I must eat this thing right away !	З цим я поверну собі молодечу пишність!! Мушу негайно це з'їсти!
+Nope. Still feel OLD.	Ні. Досі почуваюся СТАРИМ.
+If anything, I feel even worse. Th-there's this buzzing in my head...	Навпаки, мені ще гірше. У г-голові якесь дзижчання...
+He...Hey, kid !! W-Wait !	Г...Гей, малий!! С-стривай!
+Listen well...	Слухай уважно...
+You've got to take care of yourself as well as your can. Without your health, one cannot enjoy the pleasures of this mortal realm.	Мусиш дбати про себе якнайкраще. Без здоров'я не насолодишся втіхами цього смертного світу.
+In order to restore my youth, I tried all sorts of things, mostly by hearsay, but nothing worked. In the end, I spent so much zeny on miracle cures, I ended up broke.	Щоб повернути молодість, я пробував усе, здебільшого з чуток, але ніщо не допомогло. Зрештою я витратив стільки zeny на чудодійні ліки, що збанкрутував.
+I've mostly given up on restoring my youth. But there is one hope left... Eating ^3355FFTiger's Footskin^000000, The King of Invigorators!!	Я майже втратив надію повернути молодість. Але є одна остання надія... З'їсти ^3355FFTiger's Footskin^000000, Короля Тонізувальних засобів!!
+Haven't you heard?! One glance would restore the color in my white hair, one sniff, even just one touch, and an 80 year-old would have another chance at youth... It's The King of Invigorators !	Хіба ти не чув?! Один погляд повертає колір моєму сивому волоссю, один нюх, навіть один дотик — і 80-річний отримує ще один шанс на молодість... Це Король Тонізувальних засобів!
+Before I die...	Перш ніж помру...
+I wish I could eat 10 Tiger's Footskin. Then, I wouldn't have to die!	Хотів би я з'їсти 10 Tiger's Footskin. Тоді мені не довелося б помирати!
+If someone helped me get them, I would give that person my precious item, ^3355FFBoys Cap^000000 without regret...	Якби хтось допоміг мені їх дістати, я без жалю віддав би тому свою цінну річ, ^3355FFBoys Cap^000000...
+Cough Cough !!	Кхе-кхе!!
+Tiger ....Tiger's ..... Foot ..... skin .....Cough Cough !!	Tiger ....Tiger's ..... Foot ..... skin .....Кхе-кхе!!
+[Cherokee]	[Черокі]
+Hey there~!	Привіт~!
+What do you think about animal horns? Oh man, I think they're great! Don't you? I love animal horns so much I became a ^3355FFHorn Collector^000000.	Що ти думаєш про роги тварин? Ох, як на мене, вони чудові! А тобі? Я так люблю роги тварин, що став ^3355FFКолекціонером Рогів^000000.
+I mean, there's so many things you can do with horns. You can wear them on your head, you can wear them on, um... your house? All sorts of things!	Тобто з рогами можна стільки всього робити. Можна носити їх на голові, можна носити їх на, е-е... на будинку? Усе що завгодно!
+I've collected almost every sort of horn except for one kind, and that's ^FF3355Evil Horn^000000. Some people say Evil Horn doesn't even come from an animal, but from a demon. But even so, I still want it.	Я зібрав майже всі види рогів, крім одного — ^FF3355Evil Horn^000000. Дехто каже, що Evil Horn навіть не від тварини, а від демона. Але навіть так я все одно його хочу.
+Do you...	Чи є...
+Do you have ^FF3355Evil Horn^000000?	Чи є в тебе ^FF3355Evil Horn^000000?
+If you offer me 20 Evil Horns, I will give you an ^3355FFAntler^000000 from my precious collection. So, deal?	Якщо запропонуєш мені 20 Evil Horn, я дам тобі ^3355FFAntler^000000 зі своєї цінної колекції. То що, згода?
+Okay, let's deal.	Гаразд, домовились.
+Shut up, Dumbo.	Замовкни, Вухань.
+Whoah~! This is the first time I've ever seen a real ^FF3355Evil Horn^000000!!	Ого~! Уперше бачу справжній ^FF3355Evil Horn^000000!!
+Thank you! Here, this is my Antler for you!	Дякую! Ось тобі мій Antler!
+With your great help, I can make my wish come true this time. Finally, I'll be recognized as a serious horn collector. I appreciate this~!	Завдяки твоїй допомозі цього разу моє бажання здійсниться. Нарешті мене визнають серйозним колекціонером рогів. Я вдячний~!
+You don't seem to have enough. I need ^FF335520 Evil Horns^000000 for my collection.	Здається, у тебе замало. Мені для колекції потрібно ^FF335520 Evil Horn^000000.
+Well that's fine. Although you're a rude prick, I will forgive you. We'll probably speak again...	Що ж, нічого. Хоч ти й грубіян, я тебе пробачаю. Мабуть, ще поговоримо...
+[Zic]	[Зік]
+I know I know, you just want to get a Bao Bao of your own. But I can't concentrate on my work if you keep rushing me like this.	Знаю, знаю, ти просто хочеш свій Bao Bao. Але я не можу зосередитися на роботі, якщо ти мене так квапиш.
+^3355FF*Thud! Thud!*	^3355FF*Гуп! Гуп!*
+*Ah! Kek! Smash!*	*А! Кхек! Бах!*
+*Boom Boom!*^000000	*Бум-бум!*^000000
+Phew!	Фух!
+There you go~!	Ось!
+Now make good use of it!!	Тепер користуйся на здоров'я!!
+Alright alright! Gosh, your Crescent Hairpin will be ready in a bit, but I can't concentrate my work if you keep rushing me like this!	Гаразд, гаразд! Боже, твоя Crescent Hairpin скоро буде готова, але я не можу зосередитися на роботі, якщо ти мене так квапиш!
+It's done~!	Готово~!
+Now wear it and	А тепер вдягай її й
+look pretty or	будь гарною
+something, yeah?	абощо, так?
+Yeah yeah, you came for your Fashionable Glasses. Just don't rush me, or I won't be able to concentrate on my work, alright?	Так-так, ти прийшов по свої Fashionable Glasses. Тільки не квап мене, бо я не зможу зосередитися на роботі, гаразд?
+Phew, it's done!	Фух, готово!
+Now go wear these and look, well, as fashionable as these glasses, I guess.	А тепер іди вдягни їх і виглядай, ну, так само модно, як ці окуляри, мабуть.
+Okay okay, you want your Heart hairpin, I'm working on it. Yeesh, I can't concentrate at all if you try to rush me, you know?	Гаразд, гаразд, ти хочеш свою шпильку-серце, я над нею працюю. Ох, я зовсім не можу зосередитися, якщо ти мене квапиш, розумієш?
+Phew~!	Фух~!
+Make me happy and	Потіш мене й
+wear it with pride~	носи її з гордістю~
+Yay, this cool	Ура, цей прохолодний
+breeze is great!	вітерець чудовий!
+I love the sea!	Я люблю море!
+...Hm?	...Гм?
+Awww man. Can't you tell I'm on vacation? All I wanted was some peaceful rest.	Ох, ну от. Хіба не видно, що я у відпустці? Я лише хотів спокійно відпочити.
