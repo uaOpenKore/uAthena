@@ -8618,7 +8618,7 @@ OnTouch:
 		close2;
 		set $@monster_zgang,0;
 		set $@door2,0;
-		warp "moc_fild17",209,235;
+		warp "moc_fild17",208,235;
 	}
 	end;
 }
@@ -8647,7 +8647,7 @@ OnTouch:
 		close2;
 		set $@monster_zgang,0;
 		set $@door2,0;
-		warp "moc_fild17",209,235;
+		warp "moc_fild17",208,235;
 	}
 	end;
 }
@@ -8908,7 +8908,7 @@ z_agit,97,101,3	script	Louis	931,{
 		set $@monster_zgang,0;
 		set $@door2,0;
 		close2;
-		warp "moc_fild17",209,235;
+		warp "moc_fild17",208,235;
 		end;
 	}
 
@@ -9032,7 +9032,7 @@ z_agit,99,101,3	script	Martha	101,{
 		set $@monster_zgang,0;
 		set $@door2,0;
 		close2;
-		warp "moc_fild17",209,235;
+		warp "moc_fild17",208,235;
 		end;
 	}
 
@@ -9152,7 +9152,7 @@ z_agit,95,101,3	script	Catfoii	876,{
 		set $@monster_zgang,0;
 		set $@door2,0;
 		close2;
-		warp "moc_fild17",209,235;
+		warp "moc_fild17",208,235;
 		end;
 	}
 

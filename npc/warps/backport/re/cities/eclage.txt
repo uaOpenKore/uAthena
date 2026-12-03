@@ -4,7 +4,7 @@
 //= Source: npc/re/warps/cities/eclage.txt
 //============================================================
 bif_fild02,292,351,0	warp	biffild_fild01-1	1,1,ecl_fild01,205,76
-ecl_fild01,207,72,0	warp	fild01-1_biffild	1,1,bif_fild02,294,350
+ecl_fild01,207,72,0	warp	fild01-1_biffild	1,1,bif_fild02,291,347
 ecl_hub01,105,36,0	warp	hub4-1_in01e	1,1,ecl_in01,82,68
 ecl_hub01,107,110,0	warp	hub2-1_in01e	1,1,ecl_in01,82,68
 ecl_hub01,127,95,0	warp	hub2-2_hub3-1	1,1,ecl_hub01,18,32
