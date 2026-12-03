@@ -72071,3 +72071,603 @@ Each book tells you a story of life, wisdom, happiness, and sensation.	Каждая кн
 Look around! They are the witnesses of mankind. And everyday, we have new ones joining them.	Оглянись! Они — свидетели человечества. И каждый день к ним присоединяются новые.
 ^3131FFThe Crow of the Fate^000000 was sold out even before we got a hold of one copy. You won't be able to find the book anywhere in the Rune-Midgart Kingdom.	^3131FFThe Crow of the Fate^000000 распродали ещё до того, как мы достали хоть один экземпляр. Вы не найдёте этой книги нигде в Королевстве Rune-Midgart.
 If you really want to read the book, you should try Juno Library.	Если правда хотите прочитать эту книгу, попробуйте Библиотеку Juno.
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom, categorized by dungeon to help the readers find them easily.	Энциклопедия монстров нашей библиотеки содержит всех монстров Королевства Rune-Midgart, упорядоченных по подземельям, чтобы читатели легко их находили.
+Bowwow!	Гав-гав!
+Grrr... Bowwow!	Гр-р-р... Гав-гав!
+^660000A dog is barking loudly at the front of the library.^000000	^660000Перед библиотекой громко лает собака.^000000
+[Library Master]	[Заведующий библиотекой]
+You damn bird! Fly away, leave!	Проклятая птица! Улетай, убирайся!
+^660000A man is also yelling at the front of the library.^000000	^660000Перед библиотекой кричит и какой-то мужчина.^000000
+What's happening here?	Что здесь происходит?
+It's nothing, but there's a gigantic crow sitting on the roof of this library, crowing for at least a few hours now.	Ничего особенного, но на крыше этой библиотеки сидит огромный ворон и каркает уже как минимум несколько часов.
+I was trying to drive it away because... It feels ominous somehow.	Я пытался его прогнать, потому что... Это как-то зловеще.
+Go! Fly away, you damn bird! Leave!!	Улетай! Улетай, проклятая птица! Убирайся!!
+^660000You looked up, and found a huge crow sitting on the roof of the library as if it owned the place.^000000	^660000Ты посмотрел вверх и увидел огромного ворона, который сидел на крыше библиотеки, будто хозяин.^000000
+Leave! Gosh, it won't go away!	Прочь! Боже, он не уходит!
+I'm afraid that creepy bird will scare away my patrons!	Боюсь, эта жуткая птица отпугнёт моих посетителей!
+Umm... Oh, well.	Э-э... Ну что ж.
+(Grabbing a pebble)	(Хватает камешек)
+I said go away, you stupid bird!	Я сказал, улетай, глупая птица!
+(WHIZZ-)	(ВЖУХ-)
+(THUD!)	(БУХ!)
+(Gush)	(Хлюп)
+^660000Hit by the pebble which the man threw, the crow quickly flew up into the air.^000000	^660000Подбитый камешком, который бросил мужчина, ворон быстро взлетел в воздух.^000000
+^660000But then it started flying above the roof in a circle, and looked even spookier.^000000	^660000Но потом начал кружить над крышей и выглядел ещё жутче.^000000
+Grrr... Can't you just go away?!	Гр-р-р... Ты можешь просто улететь?!
+^660000He started yelling at the crow, but it didn't seem to care. Instead, it flew up a little higher.	^660000Он начал кричать на ворона, но тому, похоже, было всё равно. Вместо этого он взлетел немного выше.
+Eventually he turned his head away from the crow, and gave up on driving it away. Then the dog stopped barking as well.^000000	В итоге мужчина отвернулся от ворона и бросил попытки его прогнать. Тогда и собака перестала лаять.^000000
+^660000You looked down on the ground, and then found a couple of feathers dropped from the crow when it was hit by the pebble.^000000	^660000Ты посмотрел на землю и нашёл несколько перьев, выпавших из ворона, когда в него попал камешек.^000000
+Wow, look at the size of these feathers. I guess such a huge crow needs big feathers to fly.	Ого, посмотрите, какие большие перья. Наверное, такому огромному ворону нужны большие перья, чтобы летать.
+When I was young, I heard that bird feathers bring Odin's servants to bless their owner, and so many poets used them as bookmarks.	Когда я был маленьким, я слышал, что птичьи перья приводят слуг Одина, которые благословляют их владельца, так что многие поэты использовали их как закладки.
+I used to have a small feather. I guess it's only natural that I've become a library master. Hahaha!	У меня когда-то было маленькое пёрышко. Наверное, недаром я стал заведующим библиотекой. Ха-ха-ха!
+You know the old saying, 'you can memorize Edda after 3 years of working at a library.'	Знаете старую поговорку: «Проработай в библиотеке 3 года — и выучишь Эдду наизусть».
+Why don't you keep one of the feathers? Who knows? It may bring you good luck.	Почему бы вам не взять себе одно перо? Кто знает? Может, оно принесёт вам удачу.
+I guess so.	Наверное, так.
+^660000You picked up one of the big dark feathers from the ground.	^660000Ты поднял с земли одно из больших тёмных перьев.
+Looking at the lustrous feather somehow made you feel so happy, as if you had obtained treasure.^000000	От взгляда на блестящее перо тебе почему-то стало так радостно, будто ты добыл сокровище.^000000
+...Ahchoo!	...Апчхи!
+God bless you. Oh, did you catch cold?	Будьте здоровы. О, вы простудились?
+You should take good care of yourself, especially if you're an adventurer.	Вам следует хорошо заботиться о себе, особенно если вы искатель приключений.
+^660000You started feeling cold and began to shiver.^000000	^660000Тебе стало холодно, и ты начал дрожать.^000000
+Try to drink hot Jellopy broth mixed with honey. My mother used to make that for me whenever I caught cold.	Попробуйте выпить горячий бульон из Jellopy с мёдом. Мама всегда делала мне такой, когда я простужался.
+I gurantee you that you'll get better quickly.	Гарантирую, вам быстро станет лучше.
+^660000He sounded sincere, but it doesn't sound like that kind of broth would even be effective...^000000	^660000Он говорил искренне, но вряд ли такой бульон вообще поможет...^000000
+Be careful to not catch cold!	Берегитесь, чтобы не простудиться!
+[Library Part-Timer]	[Подработчик библиотеки]
+People should learn to put away books after pulling them out.	Людям следует научиться ставить книги на место, когда их берут.
+All these books piled up in the cart make me feel so frustrated, you know? Sigh...	Все эти книги, наваленные на тележку, меня так раздражают, знаете? Вздох...
+...Now how may I help you?	...Итак, чем могу помочь?
+I'm looking for a book called <The Crow of the Fate> written by Oliver Hilpert... Ahchoo!	Я ищу книгу <The Crow of the Fate>, автор Oliver Hilpert... Апчхи!
+Ah, I remember that one... It's the one most frequently left in the cart.	А, помню такую... Её чаще всего оставляют на тележке.
+Please enter the room on the ^3131FFright side^000000. You can find it in the Bestseller corner.	Пожалуйста, зайдите в комнату ^3131FFсправа^000000. Найдёте её в уголке Бестселлеров.
+Thanks.	Спасибо.
+Yes, umm... ahchoo! Where can I find old news articles...? Ahchoo!	Да, э-э... апчхи! Где можно найти старые газетные статьи...? Апчхи!
+Oh, you can find them in a corner of the right room.	О, их можно найти в уголке комнаты справа.
+Please be careful when you handle them since most of them are pretty ancient.	Пожалуйста, осторожнее с ними, потому что большинство довольно древние.
+Thanks... Ahchoo!	Спасибо... Апчхи!
+...How may I help you?	...Чем могу помочь?
+Cough... I'm looking for a book called <The Crow of the Fate> written by Oliver Hilpert.	Кхе... Я ищу книгу <The Crow of the Fate>, автор Oliver Hilpert.
+Go ^3131FFupstairs^000000, and check the left shelf.	Поднимитесь ^3131FFнаверх^000000 и проверьте левую полку.
+Oliver Hilpert has attained huge fame despite his young age.	Oliver Hilpert добился огромной славы, несмотря на молодой возраст.
+I've read his <The Trace of the Fate> at least several times. I mean, that book is so captivating that I can never get tired of reading it.	Я читал его <The Trace of the Fate> как минимум несколько раз. То есть эта книга такая захватывающая, что мне никогда не надоедает её читать.
+Umm... The most impressive scene was... Err...	Э-э... Самая впечатляющая сцена была... Э-э...
+Right! When the hero was meeting his end in the burning mansion... ^FF0000-- BEEP --^000000	Точно! Когда герой встречал свой конец в горящем особняке... ^FF0000-- БИП --^000000
+Excuse me, are you okay? I mean, you just kind of drifted off all of a sudden.	Прошу прощения, с вами всё в порядке? То есть вы вдруг будто отключились.
+You look a little pale.	Вы немного бледны.
+Why don't you go inside and take a rest? Read <The Trace of the Fate> or something.	Почему бы вам не зайти и не отдохнуть? Почитайте <The Trace of the Fate> или что-нибудь такое.
+You can find the book at the left bookshelf upstairs.	Вы найдёте книгу на левой полке наверху.
+^660000The countless number of books filling this room tell you why this place is called the Greatest Library of Juno, the City of Scholars.^000000	^660000Бесчисленные книги, заполняющие эту комнату, объясняют, почему это место называют Величайшей библиотекой Juno, Города Учёных.^000000
+^660000Books tagged as 'Bestseller of The Month' are stored in the middle of the shelf that's at your eye level.^000000	^660000Книги с пометкой «Бестселлер месяца» стоят посередине полки на уровне глаз.^000000
+^660000It was not that difficult to find 'The Crow of the Fate'	^660000Найти «The Crow of the Fate» было не так уж трудно,
+because it was the only book leaning against the wall of an empty shelf.^000000	потому что это была единственная книга, прислонённая к стенке пустой полки.^000000
+Ah, luckily there's one... Ahchoo!	А, к счастью, одна есть... Апчхи!
+Sniff... So now all I have to do is just check this out and deliver it to that Mammi fanatic.	Шмыг... Так что теперь мне осталось только взять её и отнести тому фанатику Мамми.
+^FF0000-- BEEP --^000000	^FF0000-- БИП --^000000
+^660000You were about to pull out the book, complaining and grumbling, when suddenly it felt as if your brain exploded. You black out...^000000	^660000Ты уже собирался вытащить книгу, жалуясь и ворча, когда вдруг показалось, что твой мозг взорвался. Ты теряешь сознание...^000000
+^660000You are still inside the library,	^660000Ты всё ещё в библиотеке,
+but you do not know if this is a dream or reality.^000000	но не знаешь, сон это или реальность.^000000
+^660000You turned your head toward the bookshelf, and found the bookshelf with the empty shelf.^000000	^660000Ты повернул голову к книжному шкафу и увидел шкаф с пустой полкой.^000000
+Phew... I guess I had a dream or something... Ahchoo!	Фух... Наверное, мне что-то приснилось... Апчхи!
+^660000It was an indescribable dream: a burning laboratory in an unknown place in Schwaltzvalt.	^660000Это был неописуемый сон: горящая лаборатория в неизвестном месте в Schwartzvald.
+You tried to think hard, but could not figure out what the dream meant.^000000	Ты изо всех сил пытался понять, но так и не понял, что означал этот сон.^000000
+^660000You carefully opened the book again, but nothing happened.^000000	^660000Ты осторожно снова открыл книгу, но ничего не произошло.^000000
+<....at the end of the sooty fog and chaotic screams, there was a creature that looked too outrageous to be a human...>	<....в конце закопчённого тумана и хаотичных криков было существо, слишком чудовищное, чтобы быть человеком...>
+<- Eva, what are you doing? Come over here! Hurry!-	<- Eva, что ты делаешь? Иди сюда! Быстрее!-
+-I can't leave him here!-	-Я не могу его здесь бросить!-
+Ignoring the collapsing laboratory ceiling, Eva approached a test tube, carefully took out something, and then put it under her jacket. >	Не обращая внимания на обрушивающийся потолок лаборатории, Eva подошла к пробирке, осторожно что-то достала и спрятала под куртку. >
+^660000The books was telling the exact scene that you have seen in your dream.^000000	^660000Книга описывала именно ту сцену, которую ты видел во сне.^000000
+Deja Vu? Am I having Deja Vu?	Дежавю? У меня дежавю?
+^660000Of course, it was just a dream, but still was a very mysterious experience.^000000	^660000Конечно, это был лишь сон, но всё же очень загадочный опыт.^000000
+'^660000Now I wonder if the scene is describing an accident that really happened in the past. If there was such big fire, I'm sure I can verify it in a newspaper.	«^660000Теперь мне интересно, описывает ли эта сцена событие, которое правда случилось в прошлом. Если бы был такой большой пожар, уверен, я смог бы проверить это в газете.
+...I just want to know it out of curiosity...^000000'	...Я просто хочу узнать из любопытства...^000000»
+If I want to read news articles about fires, which section should I go to?	Если я хочу почитать газетные статьи о пожарах, в какой раздел мне идти?
+^660000It is a folder with an wooden frame holding a thick pile of old newspapers.^000000	^660000Это папка с деревянной рамкой, в которой лежит толстая стопка старых газет.^000000
+^660000You carefully looked through the newspapers to see if you could find any articles about fire accidents.^000000	^660000Ты осторожно просмотрел газеты, чтобы найти статьи о пожарах.^000000
+- Page 1 -	- Страница 1 -
+Renowned Assassin Sieglinde: 'I serve you only.'	Знаменитый Assassin Зиглинде: «Я служу только тебе».
+ Sieglinde has attained the title of Greatest Assassin	Зиглинде получил титул Величайшего Assassin
+for his professionalism	за свой профессионализм
+and fame among ladies,	и славу среди женщин,
+for his bad-boy image characterized by his sharpened Katar:	за свой образ плохого парня с острым Katar:
+a handsome man that lives a life of romantic loneliness.	красивый мужчина, живущий романтическим одиночеством.
+Recently this Assassin-Turned-Into-Celebrity has made	Недавно этот Assassin, ставший знаменитостью, сделал
+a true confession with a smile on his face:	искреннее признание с улыбкой на лице:
+he has been secretly going out with a lady,	он тайно встречается с дамой,
+and they are planning to wed next year.	и они планируют пожениться в следующем году.
+ The lady in question is known as Priestess M,	Эта дама известна как Жрица M,
+and she works in Prontera Church, but he refused to give us more information	она служит в Церкви Prontera, но он отказался давать нам больше информации
+about his fiancee for the sake of her safety.	о своей невесте ради её безопасности.
+As soon as the news spread,	Как только новость распространилась,
+his female fans showed a negative reaction	его поклонницы отреагировали негативно,
+saying, 'This is ridiculous.	говоря: «Это нелепо.
+Assassins must live alone under the shadows.'	Assassin должны жить в одиночестве в тени».
+Hopefully the fans' reaction won't cause too much worry	Надеемся, реакция поклонниц не доставит слишком много тревог
+to Siglinde and his soon-to-be wife.	Зиглинде и его будущей жене.
+- Page 4 -	- Страница 4 -
+Fight Scene in Juno	Драка в Juno
+Last night, two young men were witnessed	Прошлой ночью двое юношей были замечены,
+violently fighting each other in Juno Plaza.	когда жестоко дрались на Площади Juno.
+According to the Juno soldier that arrested them,	По словам солдата Juno, который их арестовал,
+Mr. B had not been so happy with Mr. A's	господин Б был не слишком доволен
+careless behavior, and it seems	неосторожным поведением господина А, и, похоже,
+that his patience finally ran out last night.	прошлой ночью его терпение наконец лопнуло.
+It seems the fight started when Mr. A put his bare sweaty feet on Mr. B's thigh,	Похоже, драка началась, когда господин А положил свои босые вспотевшие ноги на бедро господина Б,
+saying that his feet are too sweaty.'	говоря, что его ноги слишком вспотели.»
+Blame the hot weather, people!	Виновата жаркая погода, люди!
+God's Warning: A Secret Lab Reduced to Ashes	Божье предостережение: тайная лаборатория сожжена дотла
+ The smoke clouding the sky of Juno last night	Дым, затянувший небо Juno прошлой ночью,
+turned out to be from	оказался от
+a secret laboratory set on fire.	подожжённой тайной лаборатории.
+ More information about the laboratory	Больше информации о лаборатории
+has not yet been released, but according to the witnesses,	пока не обнародовано, но, по словам свидетелей,
+the laboratory was found empty	лабораторию нашли пустой,
+without anybody or anything inside	без кого-либо и чего-либо внутри,
+except broken pieces of test tubes	кроме осколков пробирок,
+which proved that the place was used as a laboratory.	что доказывало: это место использовали как лабораторию.
+ Scientist Sion, the accident scene investigator,	Учёный Сион, который расследует место происшествия,
+suspects from the remnants of machines inside	подозревает по остаткам машин внутри,
+that the laboratory must have been used	что лабораторию, наверное, использовали
+to test biotechnology projects,	для испытания биотехнологических проектов,
+and expressed his belief that the fire was the wrath of God,	и выразил убеждение, что пожар был гневом Божьим,
+righteous punishment for trifling with his creations.	праведной карой за игру с Его творениями.
+This is the place I've seen in my dream!	Это то место, которое я видел во сне!
+Wait, then what about the place where they escaped...?	Погоди, а как же то место, куда они сбежали...?
+You quickly checked the date of the news. It was too long ago	Ты быстро проверил дату новости. Это было слишком давно,
+for you to find any more information from searching news articles.	чтобы найти больше информации в газетных статьях.
+What if they have any descendents or successors?	А если у них есть потомки или преемники?
+You feel your heart beating faster with excitement.	Ты чувствуешь, как сердце бьётся быстрее от волнения.
+You are now convinced this was not just your dream or illusion. You had a vision of what really happened in the past.	Теперь ты убеждён, что это был не просто сон или иллюзия. Тебе было видение того, что правда случилось в прошлом.
+I can't believe this is happening!	Не могу поверить, что это происходит!
+Think hard... It was ^FF0000an area connected to a northern cave^000000.	Думай хорошо... Это была ^FF0000местность, связанная с северной пещерой^000000.
+- Culture Page -	- Страница культуры -
+- Please Save My Water -	- Пожалуйста, сохрани мою воду -
+Jean Cadoc's new series	Новая серия Жана Кадока
+'Please Save My Water' has been ranked at the top	«Пожалуйста, сохрани мою воду» заняла первое место
+for the most checked-out book in libraries.	среди книг, которые чаще всего берут в библиотеках.
+'Please Save My Water' is about a girl called Ujer	«Пожалуйста, сохрани мою воду» — о девушке по имени Уер,
+who was blessed by Mother Nature.	которую благословила Мать Природа.
+Her father left a will on his deathbed	Её отец на смертном одре завещал
+ to 'protect the water' against the evil,	«защищать воду» от зла,
+and she is fighting against a group of evil villains	и она сражается с бандой злых злодеев,
+that are contaminating nature so that she can purify the water.	которые загрязняют природу, чтобы очистить воду.
+This book will be soon selected as an essential academic book of	Эту книгу скоро выберут обязательной учебной книгой
+the Schwaltzvalt Republic for	Республики Schwartzvald за
+promoting morality and	утверждение нравственности и
+promoting environmental protection throughout the nation.	пропаганду защиты окружающей среды по всей стране.
+Einbech Mine Collapsed (2)	Обвал шахты в Einbech (2)
+According to an employee of Rekenber Corporation,	По словам сотрудника Корпорации Rekenber,
+which has been leading Einbech's mining business,	которая возглавляет горное дело в Einbech,
+three dead bodies have been discovered,	обнаружены три тела,
+but one survivor was admitted into a hospital.	а одного выжившего доставили в больницу.
+He is in a critical condition,	Он в критическом состоянии,
+and also informed us that they are	а также нам сообщили, что
+still searching for survivors,	всё ещё ищут выживших
+and have hired specialists to investigate	и наняли специалистов, чтобы расследовать
+the cause of the accident.	причину аварии.
+^660000It is a folder with a wooden frame holding a thick pile of old newspapers.^000000	^660000Это папка с деревянной рамкой, в которой лежит толстая стопка старых газет.^000000
+^660000The writer was writing in the notebook at an extremely fast pace.^000000	^660000Писатель писал в блокноте чрезвычайно быстро.^000000
+Let's not disturb him, especially when he is full of creative ideas. That doesn't happen very often.	Не будем его беспокоить, особенно когда он полон творческих идей. Такое бывает нечасто.
+[Oliver Hilpert]	[Oliver Hilpert]
+Lady Mammi...	Леди Мамми...
+Did you change your mind about selling Lady Mammi's picture book to me?	Вы передумали и продадите мне фотокнигу Леди Мамми?
+Wow, thanks!	Ого, спасибо!
+Umm... I haven't received my publishing advance yet, but do you mind taking this instead?	Э-э... Я ещё не получил аванс за публикацию, но вы не против взять вместо этого вот это?
+Okay... I see...	Ладно... Понятно...
+I haven't had a chance to open it, but my publisher said it has something very rare inside. I hope that it's enough to pay you for your book.	У меня ещё не было возможности его открыть, но мой издатель сказал, что там что-то очень редкое. Надеюсь, этого хватит, чтобы заплатить за вашу книгу.
+Haha, thanks.	Ха-ха, спасибо.
+You know, in Morroc... Ahchoo! ...There's someone who's as big a fan of Mammi's as you... Ahchoo! So why don't you go meet him?	Знаете, в Morroc... Апчхи! ...Есть кто-то, кто такой же поклонник Мамми, как вы... Апчхи! Так почему бы вам с ним не познакомиться?
+I got that book from him as a gift. He may have more rare books of her... Ahchoo!	Я получил ту книгу от него в подарок. У него может быть ещё больше редких книг о ней... Апчхи!
+Oh, thank you so much for such valuable information!	О, огромное спасибо за такую ценную информацию!
+Wah! I must write down the story that I saw in my dream last night before I forget!	Ва! Мне нужно записать историю, которую я видел во сне прошлой ночью, пока не забыл!
+I hope you'll also like my next book. Then I must go... Thank you for the picture book!	Надеюсь, вам понравится и моя следующая книга. Тогда я должен идти... Спасибо за фотокнигу!
+^660000He started running around like a chicken with its head cut off. He quickly opened his bag, took out his notebook, ran to a table, and then started writing down something at a fast speed.	^660000Он начал метаться, как курица с отрубленной головой. Быстро открыл сумку, достал блокнот, подбежал к столу и начал что-то быстро писать.
+At first, he looked pretty silly, but now he strikes you as a man that's very serious about his writing.^000000	Сначала он казался довольно нелепым, но теперь он кажется тебе человеком, который очень серьёзно относится к своему письму.^000000
+^660000You were about to leave when you found a piece of paper on the ground.^000000	^660000Ты уже собирался уйти, когда нашёл на земле клочок бумаги.^000000
+^660000The piece of paper is covered with scribbles, and is labeled <The Crow of the Fate> at the top. Oliver must have dropped this note containing information about his novel, <The Crow of the Fate>.^000000	^660000Клочок бумаги покрыт каракулями, а наверху подписано <The Crow of the Fate>. Наверное, Oliver обронил эту записку с информацией о своём романе <The Crow of the Fate>.^000000
+^3131FFAncient weapon = Some kind of power source^000000	^3131FFДревнее оружие = Какой-то источник энергии^000000
+^3131FFSeclusion - A female disciple's letter^000000	^3131FFУединение - Письмо ученицы^000000
+^3131FFThe stepmother = Lover from a past life?!^000000	^3131FFМачеха = Возлюбленная из прошлой жизни?!^000000
+This dream seems pretty meaningful somehow.	Этот сон почему-то кажется довольно значимым.
+I'd better give him this note back.	Лучше отдам ему эту записку.
+Excuse me, Mr. Hilpert.	Прошу прощения, господин Hilpert.
+...........Huh?	...........А?
+You felt sorry for interrupting him from writing.	Тебе стало неловко, что отвлёк его от письма.
+I think you've dropped this.	Кажется, вы это обронили.
+^660000You rummaged your pocket to find the memo, and then happened to drop the crow feather which you picked up outside the library. Then suddenly...^000000	^660000Ты порылся в кармане, чтобы найти записку, и случайно уронил перо ворона, которое подобрал у библиотеки. И вдруг...^000000
+(WHACK)	(ХРЯСЬ)
+^660000Oliver picked up the feather more quickly than you could, and then tore it into pieces before you could even say anything.^000000	^660000Oliver подхватил перо быстрее тебя и разорвал его на куски, прежде чем ты успел хоть что-то сказать.^000000
+^660000You looked angrily at him, and found out that he turned into a completely different person; he no longer looked stupid or serious but extremely coldhearted.^000000	^660000Ты сердито посмотрел на него и увидел, что он стал совсем другим человеком: он больше не выглядел ни нелепым, ни серьёзным, а чрезвычайно холодным.^000000
+Errr?!	Э-э?!
+What's happened to this feather?	Что случилось с этим пером?
+Wah! Did I do this?	Ва! Это я сделал?
+Oh my god, I'm sorry! I'm so sorry!	О Боже, простите! Мне так жаль!
+^660000He changed back to himself, and started apologizing to you for his sudden rage.^000000	^660000Он снова стал собой и начал извиняться за свою внезапную ярость.^000000
+I... I don't know how to apologize...	Я... Я не знаю, как извиниться...
+It's just that... I became so angry that I--! Argh, I'm sorry!	Просто... Я так разозлился, что--! Аргх, простите!
+Well, it's okay. I happened to pick it up from the street. You don't have to apologize.	Ну, ничего. Я случайно подобрал его на улице. Вам не нужно извиняться.
+If you say so, thank you for your understanding.	Если вы так говорите, спасибо за понимание.
+Phew, I felt so guilty...	Фух, мне было так стыдно...
+Here, take your memo back.	Вот, заберите свою записку.
+Oh, you can just throw it away. It's no longer useful.	О, можете просто её выбросить. Она уже не нужна.
+Phew...	Фух...
+I'm having great ideas right now. I'm sorry, but I should go.	У меня сейчас отличные идеи. Простите, но мне нужно идти.
+^660000As soon as he talked to you, he went back to his writing and became completely absorbed in his work.^000000	^660000Едва поговорив с тобой, он вернулся к письму и полностью погрузился в работу.^000000
+He has such amazing concentration.	У него такая удивительная сосредоточенность.
+I guess not everyone can make bestselling books, huh?	Наверное, не каждый может писать бестселлеры, а?
+...Wait, I'm not sneezing anymore...	...Погоди, я больше не чихаю...
+The headache and the heavy feeling in my chest is gone too!	И головная боль, и тяжесть в груди тоже прошли!
+What if it was all caused by that crow feather? What if...?	А если всё это вызвало то перо ворона? А если...?
+It was cursed by the pebble.	Его проклял камешек.
+The crow has something to do with Oliver.	Ворон как-то связан с Oliver.
+I think when the crow was hit by the pebble, its wisdom must have turned into disaster.	Думаю, когда в ворона попал камешек, его мудрость, наверное, обернулась бедой.
+Argh, that was all because of the library master!	Аргх, это всё из-за заведующего библиотекой!
+Luckily the feather is gone, so hopefuly I won't suffer any more disaster.	К счастью, пера уже нет, так что, надеюсь, бед больше не будет.
+I remember Mr. Zid saying Eva had left a black feather behind her.	Помню, господин Зид говорил, что Eva оставила после себя чёрное перо.
+Also, the female assistant turned into a crow flying away, and then the crow feather made me sneeze and cough.	А ещё помощница обернулась вороном и улетела, а потом перо ворона заставило меня чихать и кашлять.
+Yes, Mr. Hilpert's soul is cursed by the Crow!	Да, душа господина Hilpert проклята Вороном!
+I wonder if he threw rocks at crows like the library master...	Интересно, кидал ли он камнями в ворон, как заведующий библиотекой...
+I guess it's a stupid idea.	Наверное, это глупая мысль.
+Oh well, whatever.	Ну что ж, неважно.
+What matters is that I'm cured!	Главное, что я выздоровел!
+If I have another dream, I'll deal with it then~	Если мне приснится ещё один сон, разберусь с ним тогда~
+^660000As you left the library, you thought that thinking Mr. Oliver is your half would be a better idea.^000000	^660000Выходя из библиотеки, ты подумал, что считать господина Oliver своей половинкой было бы лучшей идеей.^000000
+That was pretty fun, but also pretty tiring. Where should I head for my next adventure?	Было довольно весело, но и довольно утомительно. Куда отправиться в следующее приключение?
+^660000A suspicious-looking young man is searching passing faces as if he is looking for someone.^000000	^660000Подозрительный на вид юноша всматривается в лица прохожих, будто кого-то ищет.^000000
+- You felt as if you have left something important behind. -	- Тебе показалось, что ты оставил позади что-то важное. -
+^660000The book's cover was seriously damaged, considering its recent publishing date. Many people must have turned its pages.^000000	^660000Обложка книги сильно повреждена для недавнего издания. Наверное, её листало много людей.^000000
+^660000You carefully turned the first page, worrying that you might have another crazy dream.^000000	^660000Ты осторожно перевернул первую страницу, опасаясь, что может присниться ещё один безумный сон.^000000
+< Since he was young - it was before he could even remember exactly how young he was - his dreams have filled his brain with immense knowledge that he had never seen or learned from anywhere else.	< С детства — ещё до того, как он мог точно помнить, сколько ему было, — его сны наполняли мозг огромными знаниями, которых он никогда нигде не видел и не изучал.
+He was a little boy outside, but wiser than any grown sage. He spoke many languages so fluently that they sounded like Edda chanted by Odin.	Внешне он был маленьким мальчиком, но мудрее любого взрослого мудреца. Он так свободно говорил на многих языках, что они звучали, как Эдда, которую поёт Один.
+To him, his small and dark underground village was a prison blocking him from satisfying his curiosity and desire for freedom.	Для него маленькая тёмная подземная деревня была тюрьмой, которая не давала утолить любопытство и жажду свободы.
+He expressed his desire to learn more knowledge of the outside world to stepmother Eva, but she always ignored his wish with a stern look.	Он выражал мачехе Eva желание узнать больше о внешнем мире, но она всегда игнорировала его желание с суровым взглядом.
+Eventually, her unreasonable dissuasion could no longer stop him from escaping his reality.	В конце концов её безосновательные уговоры уже не могли помешать ему сбежать от своей реальности.
+- Gasp! Gasp! -	- Ах! Ах! -
+He ran through the darkness which seemed to have no end. He was running away from everything that tried to confine him.>	Он бежал сквозь тьму, которой, казалось, не было конца. Он убегал от всего, что пыталось его заточить.>
+< - Umm...-	< - Э-э...-
+-...He's awake.-	-...Он проснулся.-
+- Hello, can you see me? How do you feel? -	- Привет, ты меня видишь? Как себя чувствуешь? -
+An old man slowly walked into the room. With a smile on the face, he sat down on a chair. The little boy felt afraid for a little while after seeing people outside his village for the first time,	Старик медленно вошёл в комнату. С улыбкой на лице он сел на стул. Маленький мальчик какое-то время боялся, впервые увидев людей за пределами своей деревни,
+but then he forced himself up from the bed, and looked around.	но потом заставил себя подняться с кровати и осмотрелся.
+- Where am I? Why am I here? - 	- Где я? Почему я здесь? -
+- I was riding a carriage last night, and found you lying in the street. My name is Haeji. You may call me Mr. Haeji, son.-	- Прошлой ночью я ехал в карете и нашёл тебя лежащим на улице. Меня зовут Хэджи. Можешь называть меня господином Хэджи, сынок.-
+- What's your name? -	- Как тебя зовут? -
+-......Al.-	-......Ал.-
+- Do you know why you're on the street? Where do you live? Your parents must be dying to see you.-	- Ты знаешь, почему оказался на улице? Где ты живёшь? Твои родители, наверное, места себе не находят.-
+Haeji's comment instantly brought the monsterous image of Eva to Al's mind. Inwardly, he screamed in fear.	Слова Хэджи мгновенно вызвали в воображении Ала чудовищный образ Eva. Мысленно он вскрикнул от страха.
+- I live nowhere, and I don't have parents. -	- Я нигде не живу, и у меня нет родителей. -
+Al had to lie no matter how long, he thought. The old man seemed to understand him: his eyes showed sympathy for the little boy. Haeji insisted that Al could stay in his mansion as long as he wanted.	Ал должен был лгать сколько угодно, думал он. Старик, казалось, его понимал: в его глазах было сочувствие к маленькому мальчику. Хэджи настоял, чтобы Ал жил в его особняке сколько захочет.
+Later, after learning that Haeji was a professor of Juno City University, Al was convinced that the fates were on his side.>	Позже, узнав, что Хэджи — профессор Университета города Juno, Ал убедился, что судьба на его стороне.>
+^660000You felt somebody staring at you reading the book. You turned your head, and found a dandy and yet suspicious-looking young man.^000000	^660000Ты почувствовал, что кто-то смотрит, как ты читаешь книгу. Ты повернул голову и увидел щеголеватого, но подозрительного на вид юношу.^000000
+^660000The young man approached and shook your hand with a grin on his face.^000000	^660000Юноша подошёл и пожал тебе руку с ухмылкой на лице.^000000
+[Suspicious-Looking Man]	[Подозрительный на вид мужчина]
+Hey, you're reading <The Trace of the Fate>!	Эй, ты читаешь <The Trace of the Fate>!
+Hahaha, nice to meet you. I'm the author of that book. I've come by to check how well my new book, <The Crow of the Fate>, is doing, and it's a great honor to meet a fan of mine! I feel embarrassed, but thanks! Hehe.	Ха-ха-ха, приятно познакомиться. Я автор этой книги. Я зашёл проверить, как идёт моя новая книга, <The Crow of the Fate>, и это большая честь встретить своего поклонника! Мне неловко, но спасибо! Хе-хе.
+Cough, no, I'm not a fa...	Кхе, нет, я не поклон...
+Oh, right! Do you want my autograph?	О, точно! Хочешь мой автограф?
+(Scribble)	(Шкряб)
+^660000He took out a big piece of paper from his bag, drew something really fast, and then handed it to you.^000000	^660000Он достал из сумки большой лист бумаги, что-то очень быстро нарисовал и протянул тебе.^000000
+Haha, look. I've signed it as big as I could so that you can brag about this to your friends!	Ха-ха, смотри. Я расписался как можно крупнее, чтобы ты мог похвастаться друзьям!
+You know, I just wrote what I saw in my dream; I didn't know people would love my stories so much! It's very surprising to me.	Знаешь, я просто записал то, что видел во сне; я не знал, что людям так понравятся мои истории! Меня это очень удивляет.
+Dream?	Во сне?
+Yes, I've been having dreams that are so vivid, they feel like reality.	Да, мне снятся сны, такие яркие, что кажутся реальностью.
+I was told great writers usually find their inspiration from their dreams. I guess I was born to be one of them. Hahaha!	Мне говорили, что великие писатели обычно черпают вдохновение во снах. Наверное, я родился одним из них. Ха-ха-ха!
+You felt something uncomfortable about this so-called dream. You wanted to understand the meaning of what you've seen while reading the book.	Тебе стало не по себе от этого так называемого сна. Ты хотел понять значение того, что видел, читая книгу.
+If Oliver was dreaming exactly the same things as you, that might mean he and you are sharing dreams. Then again, you've discovered the cave village in the book actually exists.	Если Oliver видел во сне то же самое, что и ты, это может значить, что вы с ним видите общие сны. А ты ведь выяснил, что пещерная деревня из книги правда существует.
+The hero Al was having dreams...	Герою Алу снились сны...
+Wah!	Ва!
+Isn't that over there?!	Разве это не оно, вон там?!
+^660000You quickly turned your head following his eyes. There was nothing but your bag.^000000	^660000Ты быстро повернул голову туда, куда он смотрел. Там не было ничего, кроме твоей сумки.^000000
+Ah... Ahchoo! Mr. Hilpert, are you interested in my bag? It's just a simple bag I got from the Novice Training Grounds...	А... Апчхи! Господин Hilpert, вас интересует моя сумка? Это просто обычная сумка, которую я получил на Novice Training Grounds...
+No, no!	Нет, нет!
+I was looking at the thing shining under the cover of the bag!	Я смотрел на то, что блестит под крышкой сумки!
+^660000You checked what the thing in your bag was, and it was...^000000	^660000Ты проверил, что это в сумке, и это была...^000000
+Lady Mammi!	Леди Мамми!
+^660000Yes, it was the picture book of Mammi, an idol whom Benjamin of Morroc insists to be one of the three greatest idols in the Rune-Midgart Kingdom. That must be why Oliver is squealing in delight.^000000	^660000Да, это была фотокнига Мамми, звезды, которую Бенджамин из Morroc считает одной из трёх величайших звёзд Королевства Rune-Midgart. Наверное, поэтому Oliver визжит от восторга.^000000
+Ahchoo! Are you also a Mammi fan?	Апчхи! Вы тоже поклонник Мамми?
+Are you kidding?! Of course!	Вы шутите?! Конечно!
+Tell me, where you can find another intelligent and beautiful woman like her?	Скажите, где ещё можно найти такую умную и красивую женщину, как она?
+I believe she's the reincarnation of the Wisdom Goddess who was expelled to the Midgard Continent by jealous goddesses.	Я верю, что она — перерождение Богини Мудрости, которую завистливые богини изгнали на Континент Midgard.
+^660000Mammi seems to have a strange level of popularity that you can never understand.^000000	^660000Похоже, у Мамми какая-то странная популярность, которую тебе никогда не понять.^000000
+May I see?	Можно посмотреть?
+^660000You have given him Mammi's picture book.^000000	^660000Ты отдал ему фотокнигу Мамми.^000000
+...Oh!	...О!
+...Ooooh!	...О-о-ох!
+Ah... This is why I'm in love with Lady Mammi.	А-ах... Вот почему я влюблён в Леди Мамми.
+Adventurer, you must be an enthusiastic fan of her as well. Where did you find this rare picture book?	Искатель приключений, вы, наверное, тоже её пылкий поклонник. Где вы нашли эту редкую фотокнигу?
+No, I got it as a gift from someone... Ahchoo!	Нет, мне её подарили... Апчхи!
+What? Now I'm shocked!	Что? Теперь я потрясён!
+It's shocking to see you unimpressed by the beauty of Lady Mammi,	Потрясающе видеть, что вас не впечатляет красота Леди Мамми,
+but it is more shocking that God has given such a rare picture book of her	но ещё потрясающее, что Бог дал такую редкую её фотокнигу
+to someone like you who does not appreciate its value!	кому-то вроде вас, кто не ценит её стоимости!
+I flew over to the Rune-Midgart Kingdom on the earliest airship	Я прилетел в Королевство Rune-Midgart самым первым воздушным кораблём,
+to get this book on the day it was released, but the books were sold out. The person right in front of me got the last one!	чтобы достать эту книгу в день выхода, но их распродали. Человек прямо передо мной взял последнюю!
+I... I see...	Я... Понятно...
+If you don't really like that book, why don't you sell it to me?	Если вам не очень нравится эта книга, почему бы вам не продать её мне?
+As I told you earlier, it's something I'm willing to cross continents to get. Please?	Как я уже говорил, ради неё я готов пересекать континенты. Пожалуйста?
+I really want to buy your book!	Я очень хочу купить вашу книгу!
+Sell	Продать
+Don't Sell	Не продавать
+Waaaaah!	А-а-а-а-а!
+^660000Startled by a terrifying scream, you regained consciousness. It seems that you were lost in time for quite a while.^000000	^660000Испуганный ужасным криком, ты пришёл в себя. Похоже, ты довольно долго был вне времени.^000000
+^660000You scrambled to stand on you feet, and then followed the sound of the scream to an old and abandoned building.^000000	^660000Ты с трудом поднялся на ноги и пошёл на звук крика к старому заброшенному зданию.^000000
+^660000The old, huge and somehow intimidating building was expelling dark red smoke out of broken and open windows.^000000	^660000Из разбитых и открытых окон старого, огромного и почему-то грозного здания валил тёмно-красный дым.^000000
+^660000While trying to remember what happened, you encounter a woman who passes by you. You instinctively reach for her shoulder to get her attention.^000000	^660000Пытаясь вспомнить, что случилось, ты встречаешь женщину, которая проходит мимо. Ты инстинктивно тянешься к её плечу, чтобы привлечь внимание.^000000
+Ahchoo! Ahchoo! Gosh...	Апчхи! Апчхи! Боже...
+Hey, where am I...?	Эй, где я...?
+- Pzzzz -	- Пзззз -
+^660000Surprisingly, your arm passed through her body.^000000	^660000Удивительно, но твоя рука прошла сквозь её тело.^000000
+...Where the hell am I?	...Где я, чёрт возьми?
+[Researcher]	[Исследователь]
+Fire!	Пожар!
+Everybody, move, move!	Все, двигайтесь, двигайтесь!
+Cough, cough!	Кхе, кхе!
+Argh... I can't breathe... I have to get out...	Аргх... Не могу дышать... Должен выбраться...
+^660000You walked through the flame engulfed hallway and ended at a room that was about to collapse, just like everywhere else in this place.^000000	^660000Ты прошёл охваченным пламенем коридором и оказался в комнате, которая вот-вот должна была обрушиться, как и всё в этом месте.^000000
+^660000You could not clearly see what was inside the room because of all the smoke, but you knew there was something there.^000000	^660000Ты не мог чётко видеть, что в комнате, из-за дыма, но знал, что там что-то есть.^000000
+^660000You squinted your eyes, and listened. You could hear human voices, but their silhouettes of whomever was talking were not human shaped.^000000	^660000Ты прищурился и прислушался. Ты слышал человеческие голоса, но силуэты тех, кто говорил, не имели человеческой формы.^000000
+[Female]	[Женщина]
+Cough! Fire... Cough!	Кхе! Пожар... Кхе!
+Goddamn humans... Cough, cough!	Проклятые люди... Кхе, кхе!
+^660000Her coughing grew worse as the roaring of the flames grew stronger.^000000	^660000Её кашель усиливался вместе с рёвом пламени.^000000
+[Male]	[Мужчина]
+They ran away, and left us behind to die!	Они сбежали и оставили нас умирать!
+...Are we going to die?	...Мы умрём?
+Die? ...Haha.	Умрём? ...Ха-ха.
+^3131FF'Eva'^000000, we won't die... We were never exactly alive to begin with.	^3131FF«Eva»^000000, мы не умрём... Мы никогда по-настоящему и не жили.
+- Crumbling -	- Обвал -
+Argh!	Аргх!
+^660000The only exit was blocked by steel bars; no one could get out of the room enveloped in flames. Then, a corner of a wall crumbled by the heat from the fire.^000000	^660000Единственный выход перекрывала стальная решётка; никто не мог выбраться из охваченной пламенем комнаты. Тогда от жара огня обвалился угол стены.^000000
+^660000The male silhouette quickly approached the wall, and started to dig at the crumbled corner.^000000	^660000Мужской силуэт быстро подошёл к стене и начал раскапывать обвалившийся угол.^000000
+...It's done!	...Готово!
+Let's go, Eva!	Идём, Eva!
+[Eva]	[Eva]
+Wait, we have to take the children with us.	Погоди, нам нужно взять детей с собой.
+^660000The female silhouette called Eva approached the test tubes standing in a row against a wall.^000000	^660000Женский силуэт по имени Eva подошёл к пробиркам, стоявшим рядком у стены.^000000
+Eva!! We don't have time to save all of them! Come here!	Eva!! У нас нет времени спасать их всех! Иди сюда!
+^660000Suddenly a flash of light stung your eyes. A few seconds later, you opened your eyes and found that you were somewhere in Schwaltzvalt.^000000	^660000Вдруг вспышка света ударила тебе в глаза. Через несколько секунд ты открыл глаза и увидел, что оказался где-то в Schwartzvald.^000000
+^660000And you aren't alone: you can now clearly see the man and woman that escaped the laboratory.^000000	^660000И ты не один: теперь ты чётко видишь мужчину и женщину, которые сбежали из лаборатории.^000000
+[Grotesque Man]	[Уродливый мужчина]
+Where should we go?	Куда нам идти?
+No one will welcome us... We look like monsters!	Нас никто не примет... Мы похожи на монстров!
+I know a cave that's hidden in the north.	Я знаю пещеру, спрятанную на севере.
+We can stay there for a while.	Можем какое-то время побыть там.
+^660000They seemed completely oblivious of your presence, and headed north.^000000	^660000Они, казалось, совсем тебя не замечали и двинулись на север.^000000
+^660000You were looking at their backs as they left, and then noticed that you were holding the book you were reading in your hands. Then....^000000	^660000Ты смотрел им вслед, а потом заметил, что держишь в руках книгу, которую читал. А потом....^000000
+^660000You wake up, and look around you. Somehow, you've now ended up in a huge mansion.^000000	^660000Ты просыпаешься и осматриваешься. Почему-то ты теперь оказался в огромном особняке.^000000
+^660000You suddenly feel a sharp pain in your chest, as if someone were squeezing your heart.^000000	^660000Вдруг ты чувствуешь острую боль в груди, будто кто-то сжимает тебе сердце.^000000
+^660000This mansion looks very elegant and expensive, but it is on fire, just like the laboratory in your first dream.^000000	^660000Этот особняк выглядит очень изысканно и дорого, но он горит, как и лаборатория в первом сне.^000000
+^660000You're having trouble thinking because of your chest pain and the fire, but you know that this mansion won't last long. You look around for an exit, and see a man standing downstairs in the center of flames.^000000	^660000Тебе трудно думать из-за боли в груди и огня, но ты знаешь, что этот особняк долго не простоит. Ты ищешь выход и видишь мужчину, стоящего внизу посреди пламени.^000000
+^660000He didn't seem to care that he'd perish along with the mansion, and was talking slowly in a low, sad voice.^000000	^660000Ему, казалось, было всё равно, что он погибнет вместе с особняком, и он медленно говорил тихим, печальным голосом.^000000
+After all, God has trifled with me...	В конце концов, Бог поиграл со мной...
+This was his plan all long...	Таков был его замысел с самого начала...
+Even my best friends were his puppets...	Даже мои лучшие друзья были его марионетками...
+I strongly resent my fate...	Я глубоко возмущён своей судьбой...
+But I'm ready to accept the end... Of everything...	Но я готов принять конец... Всего...
+^660000He could not finish his words before flames swallowed him up. At the same time, you were...^000000	^660000Он не успел договорить, как его поглотило пламя. В то же время ты...^000000
+E...Eva, no!	E...Eva, нет!
+Was it a dream?	Это был сон?
+...Gosh, that was strange.	...Боже, как странно.
+Mother was... She was a regular human.	Мать была... Она была обычным человеком.
+Was I standing next to her?	Неужели я стоял рядом с ней?
+^660000He mumbled to himself, and brushed back his sweaty hair with a trembling hand.^000000	^660000Он пробормотал себе под нос и дрожащей рукой убрал вспотевшие волосы.^000000
+A dream again.	Снова сон.
+I guess he won't be able to see or hear me, just like the others.	Наверное, он не сможет меня увидеть или услышать, как и другие.
+^660000You put your guard down, and stare at him.	^660000Ты теряешь бдительность и смотришь на него.
+Suddenly his face distorted in anger as he looked right back at you.^000000	Вдруг его лицо исказилось от гнева, и он посмотрел прямо на тебя.^000000
+How the hell did you find me?!	Как, чёрт возьми, ты меня нашла?!
+...Wah! He can see me! He can see me!	...Ва! Он меня видит! Он меня видит!
+[Mysterious Woman]	[Таинственная женщина]
+You don't have to be so angry at me, sir.	Вам не нужно так на меня гневаться, сударь.
+^660000As soon as you heard her voice,	^660000Едва услышав её голос,
+you turned around and found a woman standing there.^000000	ты обернулся и увидел женщину, которая стояла там.^000000
+It was almost done, but then you broke all of them -- even ^FF00FFBEEP^000000 and ^FF00FFBEEP^000000 -- and were hiding in here.	Всё почти было готово, но вы уничтожили их всех — даже ^FF00FFBEEP^000000 и ^FF00FFBEEP^000000 — и прятались здесь.
+They weren't supposed to exist in this world!	Их не должно было быть в этом мире!
+It's his decision. Your fate is on his...	Это его решение. Ваша судьба в его...
+Shut up!	Замолчи!
+^660000The raging man drew a sword, and pointed it at her. She then suddenly transformed into a crow and flew away. The echos of her laughter could be heard outside the window.^000000	^660000Разъярённый мужчина выхватил меч и направил на неё. Тогда она вдруг обернулась вороном и улетела. За окном раздавалось эхо её смеха.^000000
+You are bound to your fate, no matter how hard you try to escape...	Вы привязаны к своей судьбе, как ни пытаетесь сбежать...
+[Cave Settler]	[Житель пещеры]
+No outsiders are allowed beyond this point.	Дальше чужакам проход запрещён.
+Step back.	Отойди.
+No, listen to me!	Нет, выслушай меня!
+Hah, I knew you would be scared of me!	Ха, я знал, что ты меня испугаешься!
+Ah... Ahchoo!	А... Апчхи!
+'I'm not like other outsiders... Ahchoo!	«Я не такой, как другие чужаки... Апчхи!
+I have a goal to achieve in here... Ahchoo!	У меня здесь есть цель... Апчхи!
+^660000Although you a bit intimidated by this guard, and your sneezing definitely not helping, you continue.^000000	^660000Хотя тебя немного пугает этот страж, а чихание никак не помогает, ты продолжаешь.^000000
+I'm here to find somebody!	Я пришёл кого-то найти!
+Are you kidding me? If you're looking for a missing child, go to the Juno police station!	Ты что, шутишь? Если ищешь пропавшего ребёнка, иди в полицейский участок Juno!
+Did you just say Eva?	Ты только что сказал Eva?
+Wait here.	Подожди здесь.
+Hey, Jaeda!	Эй, Джаеда!
+Go upstairs, and tell Eva that she has a visitor.	Поднимись наверх и скажи Eva, что к ней гость.
+^660000Surprisingly, he seemed to know who Eva is. You still could not believe that she actually exists! It's all so very strange.^000000	^660000Удивительно, но он, похоже, знает, кто такая Eva. Ты всё ещё не можешь поверить, что она правда существует! Всё это так странно.^000000
+^660000You can feel the excitement and anticipation well within you. Maybe you're coming closer to learning what your dreams really mean.^000000	^660000Ты чувствуешь, как в тебе нарастают волнение и ожидание. Возможно, ты приближаешься к пониманию того, что на самом деле значат твои сны.^000000
+Hmm... Yeah? I see.	Хм... Да? Понятно.
+Hey, you can pass. Go upstairs, but you'd better think twice before trying anything funny. Do you understand me?	Эй, можешь пройти. Поднимайся наверх, но хорошо подумай, прежде чем что-то выкинуть. Понял меня?
+^660000The stern-looking man examined you, and then stepped to the side, allowing you to pass.	^660000Суровый на вид мужчина осмотрел тебя, а потом отступил в сторону, пропуская.
+You clenched your fists in nervousness, and then started up the dark stairwell.^000000	Ты нервно сжал кулаки и начал подниматься по тёмной лестнице.^000000
+^660000His voice is as stern and intimidating as his appearance.^000000	^660000Его голос такой же суровый и грозный, как и внешность.^000000
+Do you still have business with Zid?	У тебя ещё есть дела к Зиду?
+You'd better finish it quickly because we don't like outsiders running around our village.	Лучше скорее их заканчивай, потому что мы не любим, когда чужаки бегают по нашей деревне.
+^660000Although you're a bit intimidated by this guard, and your sneezing definitely not helping, you continue.^000000	^660000Хотя тебя немного пугает этот страж, а чихание никак не помогает, ты продолжаешь.^000000
+^660000You are looking at a man who appears as hideous as a monster.	^660000Ты смотришь на мужчину, уродливого, как монстр.
+He was the man with Eva that you saw in your dream. Of course, he's older now, and his age is showing in his face and skin.^000000	Это тот мужчина, который был с Eva во сне. Конечно, теперь он старше, и возраст виден на его лице и коже.^000000
+(WHIZZ)	(ВЖУХ)
+Argh...	Аргх...
+^660000The pain in your chest suddenly hits you...	^660000Боль в груди вдруг накрывает тебя...
+And your lungs seem much weaker from all of the coughing and sneezing you've suffered lately.^000000	А лёгкие кажутся гораздо слабее от всего того кашля и чихания, что мучили тебя в последнее время.^000000
+^660000Rubbing your chest to ease the pain, you keep staring at him in surprise.^000000	^660000Потирая грудь, чтобы облегчить боль, ты удивлённо смотришь на него.^000000
+^660000Thankfully, he speaks to you first.^000000	^660000К счастью, он заговаривает первым.^000000
+[Monsterous Man]	[Мужчина-чудовище]
+Does my appearance bother you?	Тебя смущает мой вид?
+So, you know Eva... Huh?	Значит, ты знаешь Eva... А?
+^660000He sounded weak, as if he did not have enough energy to talk.^000000	^660000Его голос звучал слабо, будто ему не хватало сил говорить.^000000
+Umm... Ahchoo!	Э-э... Апчхи!
+Do you know a man by the name of Oliver Hilpert?	Вы знаете мужчину по имени Oliver Hilpert?
+Oliver? Well, I don't think so.	Oliver? Ну, кажется, нет.
+What does he have to do with anything?	А при чём здесь он?
+^660000You have given him Oliver's novel, <The Crow of the Fate>, explaining strange events that have happened to you.^000000	^660000Ты отдал ему роман Oliver, <The Crow of the Fate>, объяснив странные события, которые с тобой случились.^000000
+^660000He squinted his eyes in curiosity and looked through a few pages of the book quietly. Then he opened his mouth as he handed the book back to you.^000000	^660000Он с любопытством прищурился и молча просмотрел несколько страниц книги. Потом, отдавая книгу тебе, заговорил.^000000
+I'm surprised that the story in this book is... It's similar to my life story. Very similar.	Меня удивляет, что история в этой книге... Она похожа на историю моей жизни. Очень похожа.
+[Zid]	[Зид]
+My name is Zid. Tell me what you want from me. I want to know more about this book.	Меня зовут Зид. Скажи, чего ты от меня хочешь. Я хочу узнать больше об этой книге.
+About the Cave Village	О пещерной деревне
+About Himself	О нём самом
+About Eva	Об Eva
+Did you notice that our villagers look different?	Ты заметил, что наши жители выглядят иначе?
+Human curiosity has led to great achievements and contributions, but there is a point where knowledge may be too much to handle.	Человеческое любопытство привело к великим достижениям и вкладам, но есть предел, за которым знание может быть слишком тяжёлой ношей.
+Everyone in this village is a runaway... We are victims of what happens when people play God, seek out forbidden knowledge, and toy with life.	Все в этой деревне — беглецы... Мы жертвы того, что бывает, когда люди играют в Бога, ищут запретных знаний и забавляются с жизнью.
+We have no choice but hide here because they are too powerful for us to speak out against... And we know that isn't right.	У нас нет выбора, кроме как прятаться здесь, потому что они слишком могущественны, чтобы мы могли выступить против них... И мы знаем, что это неправильно.
+I was a normal man once, but poverty made me lose my pride, self-esteem, and identity.	Когда-то я был обычным человеком, но бедность заставила меня потерять гордость, самоуважение и себя.
+I was sick and tired of worrying about food everyday, and I volunteered to be a test subject in some experiment.	Мне надоело каждый день беспокоиться о еде, и я вызвался быть подопытным в каком-то эксперименте.
+I no longer had to worry about starving, but my life as a 'human' ended that day.	Мне больше не пришлось бояться голода, но в тот день моя жизнь «человека» закончилась.
+At first, Eva and I were the only ones here, but others joined us, and we formed a small settlement.	Сначала здесь были только мы с Eva, но потом к нам присоединились другие, и мы образовали маленькое поселение.
+Now I'm the oldest villager, and feel the heavy responsibility of protecting others.	Теперь я самый старый житель и чувствую тяжёлую ответственность за защиту других.
+The laboratory in which Eva and I were being tested was not ordinary.	Лаборатория, где на нас с Eva ставили опыты, была необычной.
+It was built to test and duplicate God's power of creation.	Её построили, чтобы испытать и воспроизвести Божью силу творения.
+They failed to achieve their objective, and caused a series of unfortunate events	Они не достигли цели и вызвали череду несчастных событий,
+by trying to manipulate materials that were difficult to even examine.	пытаясь манипулировать материалами, которые даже исследовать было трудно.
+They believed their research would open a whole new world for mankind...	Они верили, что их исследования откроют для человечества целый новый мир...
+Eva was one of them... Although she wasn't kind, she at least sympathized for me because I sold myself out of poverty.	Eva была одной из них... Хоть она и не была доброй, она хотя бы сочувствовала мне, потому что я продал себя из-за бедности.
+She had a man who loved her so much...	У неё был мужчина, который очень её любил...
+His name was Sefakiest, and he always supported her research.	Его звали Сефакиест, и он всегда поддерживал её исследования.
+He... Killed himself in despair after Eva was turned into a mutant just like me... She wanted him to use her as his test subject.	Он... Покончил с собой от отчаяния после того, как Eva превратили в мутанта, как и меня... Она хотела, чтобы он использовал её как подопытную.
+No one expected him to end his life so easily when he was the most enthusiastic researcher of all.	Никто не ожидал, что он так легко оборвёт свою жизнь, когда он был самым увлечённым исследователем из всех.
+Then somebody set the laboratory on fire. I assume you've seen that in your dream. The fire completely burned down the building.	Потом кто-то поджёг лабораторию. Полагаю, ты видел это во сне. Огонь полностью уничтожил здание.
+Eva and I were able to escape before we could be found, and then settled down here. After all, we can't just mingle with ordinary humans.	Нам с Eva удалось сбежать, прежде чем нас нашли, а потом мы поселились здесь. В конце концов, мы не можем просто жить среди обычных людей.
+Eva managed to save one of the test subjects which actually grew up into a normal looking human, but he was actually perfect.	Eva удалось спасти одного из подопытных, который вырос обычным на вид парнем, но на самом деле он был совершенным.
+That boy ran away when he was about 10. I guess he hit puberty... You know boys and girls at that age.	Тот мальчик сбежал, когда ему было около 10. Наверное, переходный возраст... Знаешь, какие мальчики и девочки в таком возрасте.
+Eva couldn't forget him. She was waiting for his return inside this dark cave. For a while, he was sending letters without his address, but then they stopped coming. That's when Eva disappeared.	Eva не могла его забыть. Она ждала его возвращения в этой тёмной пещере. Какое-то время он присылал письма без обратного адреса, но потом они перестали приходить. Именно тогда Eva исчезла.
+I found ^3131FFa giant black feather^000000 in her room after she left.	После её исчезновения я нашёл в её комнате ^3131FFбольшое чёрное перо^000000.
+I don't know why, but... I believe Eva no longer exists...	Не знаю почему, но... Я верю, что Eva больше не существует...
+Maybe Oliver is Eva's boy...	Может, Oliver — тот мальчик Eva...
+No, he's too young to be him because it happened a long time ago...	Нет, он слишком молод, чтобы быть им, потому что это случилось очень давно...
+I guess it's just an old memory... Why should I care? Why should anyone?	Наверное, это лишь старое воспоминание... Почему меня это должно волновать? Почему это должно волновать кого-либо?
+^660000Zid stopped talking, and then lowered his head. After the pause, he opened his mouth again.^000000	^660000Зид замолчал и опустил голову. Помолчав, он снова заговорил.^000000
+Now I'm too old to remember even Eva or the boy.	Теперь я слишком стар, чтобы помнить даже Eva или того мальчика.
+My purpose in life is to protect the other villagers. They have lives ahead of them, living inside this dark cave.	Цель моей жизни — защищать других жителей. У них впереди жизнь в этой тёмной пещере.
+The book was interesting, but I'm sure that guy, Oliver, experienced the same thing that happened to you.	Книга была интересной, но я уверен, что тот парень, Oliver, пережил то же самое, что и ты.
+Even if he has something to do with Eva, it's too late to do anything for her.	Даже если он как-то связан с Eva, уже поздно что-то для неё делать.
+Think about it: who can save us from this dark cave, even if Eva or that boy is still alive? The answer is nobody.	Подумай: кто может спасти нас из этой тёмной пещеры, даже если Eva или тот мальчик ещё живы? Ответ — никто.
+I'm so sorry for not being much help.	Мне так жаль, что я мало помог.
+You'd better wake up from the dream, and move on with your life.	Лучше проснись ото сна и живи дальше.
+...Sadly everything is nothing but a dream...	...К сожалению, всё это лишь сон...
+If you really feel sorry for us, please do not let others know where we are.	Если тебе правда нас жаль, пожалуйста, не говори другим, где мы.
+^660000Zid turned his head away from you. You're still not sure if all of this is really happening. It's all so surreal...^000000	^660000Зид отвернулся от тебя. Ты всё ещё не уверен, правда ли всё это происходит. Всё такое нереальное...^000000
+^660000Frustrated by the conversation with Zid, you have decided to go back to Morroc and forget everything.^000000	^660000Разочарованный разговором с Зидом, ты решил вернуться в Morroc и всё забыть.^000000
+Zid seemed to have lost his interest in the book.	Зид, похоже, потерял интерес к книге.
+You have decided to deliver the book to Benjamin of Morroc.	Ты решил отнести книгу Бенджамину из Morroc.
+Don't look at my face...	Не смотри на моё лицо...
+(Startled)	(Вздрагивает)
+Mumble... Mumble...	Бормочет... Бормочет...
+You want... This?	Хочешь... Это?
+- She showed you Monster's Feed. -	- Она показала тебе Monster's Feed. -
+Accessory!	Украшение!
+My pretty accessory!	Моё красивое украшение!
+Waaah!	У-а-а-а!
+My accessory is gone!	Моё украшение пропало!
+No one in this village welcomes you. Go back.	В этой деревне тебе никто не рад. Возвращайся.
+Your eyes are so tempting... I wanna eat them! Heh heh!	Твои глаза такие соблазнительные... Хочу их съесть! Хе-хе!
+Hoho, did he really say that yesterday...?	Хо-хо, неужели он правда такое сказал вчера...?
+It's a human...	Это человек...
+(Whisper)	(Шёпотом)
+[Messenger]	[Посланник]
+I am a messenger from the Royal court, sent to find a reliable adventurer. This is all about the very important issues of our nation.	Я посланник Королевского двора, меня послали найти надёжного искателя приключений. Речь идёт об очень важных делах нашего государства.
+It might have brought national disorder, but people are all wary about the rebirth of the devil. We are in the perfect times to process this issue without making any additional fuss.	Это могло бы вызвать в стране беспорядок, но люди и так насторожены из-за возрождения дьявола. Сейчас самое время уладить этот вопрос без лишнего шума.
+Oh, I don't want you to panic too much... Hmm... what I want to say is, Tristan the third, the ruler of Rune Midgarts...	О, я не хочу, чтобы вы слишком паниковали... Хм... я хочу сказать, что Тристан Третий, правитель Rune-Midgarts...
+Passed away?	Умер?
+Came for a celebration again?	Снова приехал на праздник?
+You already know about that...	Вы уже об этом знаете...
+Then, I don't need to give	Тогда мне не нужно
+you any further explanation.	ничего больше объяснять.
+The King's position cannot	Место Короля не может
+be empty for too long.	надолго оставаться пустым.
+Now, the debate over selecting our next King is actively in progress. Please give us a hand with this, for the tomorrow of Rune Midgarts.	Сейчас активно идут споры об избрании нашего следующего Короля. Пожалуйста, помогите нам в этом ради завтрашнего дня Rune-Midgarts.
+What are you thinking?	О чём вы думаете?
+Do you really think a celebration is momentous for a nation right now?	Вы правда думаете, что праздник сейчас имеет для страны значение?
+It's quite natural for you to expect nothing. I still don't know how to express this to you. Don't be too perplexed.	Вполне естественно, что вы ничего не ожидаете. Я всё ещё не знаю, как вам это сказать. Не смущайтесь слишком.
+Tristan the 3rd, the ruler of Rune Midgarts...	Тристан III, правитель Rune-Midgarts...
+has passed away.	умер.
+To prevent the people's disorder, it won't yet be announced. The Court is focused on selecting the next king right now. They are very busy considering it.	Чтобы предотвратить беспорядки среди людей, это пока не будут объявлять. Двор сейчас сосредоточен на избрании следующего короля. Они очень заняты рассмотрением этого вопроса.
+You can learn more details in court. My mission is only to deliver this message to a reliable and brave adventurer.	Подробности вы узнаете при дворе. Моя миссия — лишь передать это сообщение надёжному и храброму искателю приключений.
+Please...Please...	Пожалуйста...Пожалуйста...
+Lend a hand for the future	Помогите будущему
+of the Rune Midgarts kingdom.	королевства Rune-Midgarts.
+The King hasn't appeared	Король уже некоторое время
+in public for some time.	не появлялся на людях.
+Many are curious about the situation.	Многим интересно, что происходит.
+I hate my duty to deliver	Ненавижу свой долг сообщать
+this sorrowful reality to others.	другим эту печальную реальность.
+I think you already have a clue from my words...	Думаю, вы уже догадываетесь по моим словам...
+King Tristan...	Король Тристан...
+...passed away...	...умер...
+...after a long time of suffering acutely from illness.	...после долгих тяжёлых страданий от болезни.
+The Royal Court is now in the process of selecting the next king. My mission is to find a devoted adventurer and send them to court.	Королевский двор сейчас выбирает следующего короля. Моя миссия — найти преданного искателя приключений и отправить его ко двору.
+They will let you know what	Там вам скажут, что
+you have to do in court.	нужно делать при дворе.
+I hope you will help bring	Надеюсь, вы поможете принести
+peace to Rune Midgarts.	мир в Rune-Midgarts.
+I am a messenger of Rune Midgarts.	Я посланник Rune-Midgarts.
+Is there something special	Есть ли что-то особенное
+in this country?	в этой стране?
+Haven't you seen something mysterious? Or heard some gossip?	Вы не видели ничего таинственного? Или не слышали каких-нибудь сплетен?
+I want you to go to the Prontera Royal Court to help in the next King's selection.	Я хочу, чтобы вы пошли в Королевский двор Prontera и помогли в избрании следующего Короля.
+I will stay here to find other adventurers. May your heart bring great glory to Rune Midgarts!	Я останусь здесь искать других искателей приключений. Пусть ваше сердце принесёт великую славу Rune-Midgarts!
+I am on a mission now. I think you may be looking for a different location. Ask others.	Я сейчас на миссии. Думаю, вы, возможно, ищете другое место. Спросите других.
+[Inspector]	[Инспектор]
+Judge!	Судья!
+How goes it? I don't think it is easy to meet seven candidates and appraise them.	Как дела? Не думаю, что легко встретиться с семью кандидатами и оценить их.
+Ha. Are you done?	Ха. Вы закончили?
+You are a fast worker, getting the job done!	Вы быстро работаете, работа сделана!
+Let me have the scoop on the candidates~	Расскажите мне всё о кандидатах~
+-I talked about my impression	-Я сразу рассказал Инспектору
+of the candidates for prince,	о своих впечатлениях
+to the Inspector, right away.	от кандидатов в принцы.
+I'm sure, I only give clear	Уверен, я подал ему лишь чёткие
+and concise facts to him.-	и сжатые факты.-
+Hmm... is that so? What you've said has helped me a lot. Thank you for your hard work.	Хм... правда? То, что вы сказали, очень мне помогло. Спасибо за ваш тяжёлый труд.
+By the way, I happened	Кстати, я случайно
+to hear a rumor about	услышал слух о
+Prince Eigen Ahrum of the Walter family. Could you appraise all the candidates, one more time? I need this done urgently.	Принце Айгене Аруме из семьи Вальтер. Не могли бы вы ещё раз оценить всех кандидатов? Мне это нужно срочно.
+Now the whole picture may change... Others must probably be the same. But I worry about Eigen Ahrum because I can't neglect any rumors about any candidate.	Теперь вся картина может измениться... Другие, наверное, тоже. Но меня беспокоит Айген Арум, потому что я не могу пренебрегать никакими слухами ни о каком кандидате.
+Okay, so... please go in there one more time.	Ладно, так что... пожалуйста, зайдите туда ещё раз.
+What's wrong with you?	Что с вами?
+This is not an open area!	Это не открытая зона!
+Alright, Alright.	Ладно, ладно.
+The Messenger directed me here.	Меня сюда направил Посланник.
+If you know it, why are you here? Get out of here!	Если вы это знаете, почему вы здесь? Убирайтесь отсюда!
+The Messenger checked only for your physical aptitude, and simply sent a warrior to Court. That's what his duty is all about.	Посланник проверил лишь вашу физическую пригодность и просто отправил воина ко Двору. В этом заключается его долг.
+Checking your qualification is a matter that concerns me.	Проверка вашей квалификации — дело, которое касается меня.
+You are an experienced traveler. You have enough strength, but... The Court doesn't choose a person based only on his or her great strength and battle experience.	Вы опытный путешественник. Вы достаточно сильны, но... Двор не выбирает человека лишь за большую силу и боевой опыт.
+To check someone's quality	Чтобы проверить чьи-то качества,
+you have to have enough	нужно иметь достаточно
+personality about you.	личных черт.
+In that sense, I want to do a simple experiment.	В этом смысле я хочу провести простой эксперимент.
+Let's test you.	Проверим вас.
+This won't be complicated. You are just needed to give a quick answer, frankly please, after each given situation.	Это не будет сложно. Вам нужно лишь быстро и, пожалуйста, честно отвечать на каждую заданную ситуацию.
+kay, let's start. Get ready. Listen carefully and answer.	Ладно, начнём. Приготовьтесь. Слушайте внимательно и отвечайте.
+most important thing to consider	самое важное, что следует учитывать
+as a leader of a hunt party?	как лидеру охотничьей группы?
+Strength and characteristics of the monster.	Сила и особенности монстра.
+Efficiency of the hunt.	Эффективность охоты.
+What we can get from the hunt.	Что мы можем получить с охоты.
+What if we lose a party member	Что, если мы потеряем члена группы
+during battle?	во время боя?
+Keep fighting until we can do it.	Сражаться дальше, пока можем.
+Find a new place and try differently.	Найти новое место и попробовать иначе.
+Stop hunting and replenish.	Прекратить охоту и восполнить силы.
+What you get as a result of the hunt...	То, что получаете в результате охоты...
+Share it as agreed prior.	Делить, как договаривались заранее.
+I don't want to care for sharing.	Не хочу заботиться о дележе.
+Give it to the member that needs it.	Отдать тому члену, которому это нужно.
+What type of job class member	Члена какого класса
+has to be cured while the enemy still lives?	нужно лечить, пока враг ещё жив?
+Priest, healer class.	Priest, целитель.
+Hunter, damage dealer.	Hunter, тот, кто наносит урон.
+Lord Knight, tanker.	Lord Knight, танк.
+Whom do you want to befriend the most?	С кем вы больше всего хотите подружиться?
+A strong person.	С сильным человеком.
+An experienced person.	С опытным человеком.
+A kind person.	С добрым человеком.
+What was your ability that helped	Какая ваша способность помогла

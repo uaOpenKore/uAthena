@@ -72071,3 +72071,603 @@ Each book tells you a story of life, wisdom, happiness, and sensation.	Кожна кни
 Look around! They are the witnesses of mankind. And everyday, we have new ones joining them.	Роззирнися! Вони — свідки людства. І щодня до них приєднуються нові.
 ^3131FFThe Crow of the Fate^000000 was sold out even before we got a hold of one copy. You won't be able to find the book anywhere in the Rune-Midgart Kingdom.	^3131FFThe Crow of the Fate^000000 розпродали ще до того, як ми дістали хоч один примірник. Ви не знайдете цієї книжки ніде в Королівстві Rune-Midgart.
 If you really want to read the book, you should try Juno Library.	Якщо справді хочете прочитати цю книжку, спробуйте Бібліотеку Juno.
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom, categorized by dungeon to help the readers find them easily.	Енциклопедія монстрів нашої бібліотеки містить усіх монстрів Королівства Rune-Midgart, упорядкованих за підземеллями, щоб читачі легко їх знаходили.
+Bowwow!	Гав-гав!
+Grrr... Bowwow!	Гр-р-р... Гав-гав!
+^660000A dog is barking loudly at the front of the library.^000000	^660000Перед бібліотекою голосно гавкає собака.^000000
+[Library Master]	[Завідувач бібліотеки]
+You damn bird! Fly away, leave!	Клятий птах! Лети геть, забирайся!
+^660000A man is also yelling at the front of the library.^000000	^660000Перед бібліотекою кричить і якийсь чоловік.^000000
+What's happening here?	Що тут відбувається?
+It's nothing, but there's a gigantic crow sitting on the roof of this library, crowing for at least a few hours now.	Нічого особливого, але на даху цієї бібліотеки сидить велетенський ворон і каркає вже щонайменше кілька годин.
+I was trying to drive it away because... It feels ominous somehow.	Я намагався його прогнати, бо... Це якось лиховісно.
+Go! Fly away, you damn bird! Leave!!	Лети! Лети геть, клятий птах! Забирайся!!
+^660000You looked up, and found a huge crow sitting on the roof of the library as if it owned the place.^000000	^660000Ти глянув угору й побачив величезного ворона, що сидів на даху бібліотеки, наче господар.^000000
+Leave! Gosh, it won't go away!	Геть! Боже, він не йде!
+I'm afraid that creepy bird will scare away my patrons!	Боюся, цей моторошний птах відлякає моїх відвідувачів!
+Umm... Oh, well.	Е-е... Ну що ж.
+(Grabbing a pebble)	(Хапає камінець)
+I said go away, you stupid bird!	Я сказав, лети геть, дурний птах!
+(WHIZZ-)	(ШУРХ-)
+(THUD!)	(ГУП!)
+(Gush)	(Хлюп)
+^660000Hit by the pebble which the man threw, the crow quickly flew up into the air.^000000	^660000Влучений камінцем, який кинув чоловік, ворон швидко злетів у повітря.^000000
+^660000But then it started flying above the roof in a circle, and looked even spookier.^000000	^660000Але потім почав кружляти над дахом і виглядав ще моторошніше.^000000
+Grrr... Can't you just go away?!	Гр-р-р... Ти можеш просто полетіти геть?!
+^660000He started yelling at the crow, but it didn't seem to care. Instead, it flew up a little higher.	^660000Він почав кричати на ворона, але тому, схоже, було байдуже. Натомість він злетів трохи вище.
+Eventually he turned his head away from the crow, and gave up on driving it away. Then the dog stopped barking as well.^000000	Зрештою чоловік відвернувся від ворона й облишив спроби його прогнати. Тоді й собака перестав гавкати.^000000
+^660000You looked down on the ground, and then found a couple of feathers dropped from the crow when it was hit by the pebble.^000000	^660000Ти глянув на землю й знайшов кілька пір'їн, що випали з ворона, коли в нього влучив камінець.^000000
+Wow, look at the size of these feathers. I guess such a huge crow needs big feathers to fly.	Ого, подивіться, які великі пір'їни. Мабуть, такому величезному воронові потрібне велике пір'я, щоб літати.
+When I was young, I heard that bird feathers bring Odin's servants to bless their owner, and so many poets used them as bookmarks.	Коли я був малим, я чув, що пташине пір'я приводить слуг Одіна, які благословляють його власника, тож багато поетів використовували його як закладки.
+I used to have a small feather. I guess it's only natural that I've become a library master. Hahaha!	У мене колись була маленька пір'їнка. Мабуть, недарма я став завідувачем бібліотеки. Ха-ха-ха!
+You know the old saying, 'you can memorize Edda after 3 years of working at a library.'	Знаєте старе прислів'я: «Пропрацюй у бібліотеці 3 роки — і вивчиш Едду напам'ять».
+Why don't you keep one of the feathers? Who knows? It may bring you good luck.	Чому б вам не взяти собі одну пір'їну? Хтозна? Може, вона принесе вам удачу.
+I guess so.	Мабуть, так.
+^660000You picked up one of the big dark feathers from the ground.	^660000Ти підняв із землі одну з великих темних пір'їн.
+Looking at the lustrous feather somehow made you feel so happy, as if you had obtained treasure.^000000	Від погляду на блискучу пір'їну тобі чомусь стало так радісно, наче ти здобув скарб.^000000
+...Ahchoo!	...Апчхи!
+God bless you. Oh, did you catch cold?	Будьте здорові. О, ви застудилися?
+You should take good care of yourself, especially if you're an adventurer.	Вам слід добре дбати про себе, особливо якщо ви шукач пригод.
+^660000You started feeling cold and began to shiver.^000000	^660000Тобі стало холодно, і ти почав тремтіти.^000000
+Try to drink hot Jellopy broth mixed with honey. My mother used to make that for me whenever I caught cold.	Спробуйте випити гарячий бульйон із Jellopy з медом. Мама завжди робила мені такий, коли я застуджувався.
+I gurantee you that you'll get better quickly.	Гарантую, вам швидко покращає.
+^660000He sounded sincere, but it doesn't sound like that kind of broth would even be effective...^000000	^660000Він говорив щиро, але навряд чи такий бульйон узагалі допоможе...^000000
+Be careful to not catch cold!	Бережіться, щоб не застудитися!
+[Library Part-Timer]	[Підробітник бібліотеки]
+People should learn to put away books after pulling them out.	Людям слід навчитися ставити книжки на місце, коли їх беруть.
+All these books piled up in the cart make me feel so frustrated, you know? Sigh...	Усі ці книжки, навалені на візок, мене так дратують, знаєте? Зітх...
+...Now how may I help you?	...Отже, чим можу допомогти?
+I'm looking for a book called <The Crow of the Fate> written by Oliver Hilpert... Ahchoo!	Я шукаю книжку <The Crow of the Fate>, автор Oliver Hilpert... Апчхи!
+Ah, I remember that one... It's the one most frequently left in the cart.	А, пам'ятаю таку... Її найчастіше лишають на візку.
+Please enter the room on the ^3131FFright side^000000. You can find it in the Bestseller corner.	Будь ласка, зайдіть у кімнату ^3131FFправоруч^000000. Знайдете її в куточку Бестселерів.
+Thanks.	Дякую.
+Yes, umm... ahchoo! Where can I find old news articles...? Ahchoo!	Так, е-е... апчхи! Де можна знайти старі газетні статті...? Апчхи!
+Oh, you can find them in a corner of the right room.	О, їх можна знайти в куточку кімнати праворуч.
+Please be careful when you handle them since most of them are pretty ancient.	Будь ласка, обережно з ними, бо більшість досить давні.
+Thanks... Ahchoo!	Дякую... Апчхи!
+...How may I help you?	...Чим можу допомогти?
+Cough... I'm looking for a book called <The Crow of the Fate> written by Oliver Hilpert.	Кхе... Я шукаю книжку <The Crow of the Fate>, автор Oliver Hilpert.
+Go ^3131FFupstairs^000000, and check the left shelf.	Підніміться ^3131FFнагору^000000 й перевірте ліву полицю.
+Oliver Hilpert has attained huge fame despite his young age.	Oliver Hilpert здобув величезну славу попри молодий вік.
+I've read his <The Trace of the Fate> at least several times. I mean, that book is so captivating that I can never get tired of reading it.	Я читав його <The Trace of the Fate> щонайменше кілька разів. Тобто ця книжка така захоплива, що мені ніколи не набридає її читати.
+Umm... The most impressive scene was... Err...	Е-е... Найвражаюча сцена була... Е-е...
+Right! When the hero was meeting his end in the burning mansion... ^FF0000-- BEEP --^000000	Точно! Коли герой зустрічав свій кінець у палаючому маєтку... ^FF0000-- БІП --^000000
+Excuse me, are you okay? I mean, you just kind of drifted off all of a sudden.	Перепрошую, з вами все гаразд? Тобто ви раптом наче відключилися.
+You look a little pale.	Ви трохи бліді.
+Why don't you go inside and take a rest? Read <The Trace of the Fate> or something.	Чому б вам не зайти й не відпочити? Почитайте <The Trace of the Fate> чи щось таке.
+You can find the book at the left bookshelf upstairs.	Ви знайдете книжку на лівій полиці нагорі.
+^660000The countless number of books filling this room tell you why this place is called the Greatest Library of Juno, the City of Scholars.^000000	^660000Незліченні книжки, що заповнюють цю кімнату, пояснюють, чому це місце називають Найбільшою бібліотекою Juno, Міста Учених.^000000
+^660000Books tagged as 'Bestseller of The Month' are stored in the middle of the shelf that's at your eye level.^000000	^660000Книжки з позначкою «Бестселер місяця» стоять посередині полиці на рівні очей.^000000
+^660000It was not that difficult to find 'The Crow of the Fate'	^660000Знайти «The Crow of the Fate» було не так уже й важко,
+because it was the only book leaning against the wall of an empty shelf.^000000	бо це була єдина книжка, що спиралася на стінку порожньої полиці.^000000
+Ah, luckily there's one... Ahchoo!	А, на щастя, одна є... Апчхи!
+Sniff... So now all I have to do is just check this out and deliver it to that Mammi fanatic.	Шмиг... Тож тепер мені лишається тільки взяти її й віднести тому фанатикові Маммі.
+^FF0000-- BEEP --^000000	^FF0000-- БІП --^000000
+^660000You were about to pull out the book, complaining and grumbling, when suddenly it felt as if your brain exploded. You black out...^000000	^660000Ти вже збирався витягти книжку, нарікаючи й бурчачи, коли раптом здалося, що твій мозок вибухнув. Ти непритомнієш...^000000
+^660000You are still inside the library,	^660000Ти досі в бібліотеці,
+but you do not know if this is a dream or reality.^000000	але не знаєш, сон це чи реальність.^000000
+^660000You turned your head toward the bookshelf, and found the bookshelf with the empty shelf.^000000	^660000Ти повернув голову до книжкової шафи й побачив шафу з порожньою полицею.^000000
+Phew... I guess I had a dream or something... Ahchoo!	Фух... Мабуть, мені щось наснилося... Апчхи!
+^660000It was an indescribable dream: a burning laboratory in an unknown place in Schwaltzvalt.	^660000Це був невимовний сон: палаюча лабораторія в невідомому місці в Schwartzvald.
+You tried to think hard, but could not figure out what the dream meant.^000000	Ти щосили намагався збагнути, але так і не зрозумів, що означав цей сон.^000000
+^660000You carefully opened the book again, but nothing happened.^000000	^660000Ти обережно знову відкрив книжку, але нічого не сталося.^000000
+<....at the end of the sooty fog and chaotic screams, there was a creature that looked too outrageous to be a human...>	<....у кінці кіптявого туману й хаотичних криків була істота, надто жахлива, щоб бути людиною...>
+<- Eva, what are you doing? Come over here! Hurry!-	<- Eva, що ти робиш? Іди сюди! Швидше!-
+-I can't leave him here!-	-Я не можу його тут покинути!-
+Ignoring the collapsing laboratory ceiling, Eva approached a test tube, carefully took out something, and then put it under her jacket. >	Не зважаючи на стелю лабораторії, що обвалювалася, Eva підійшла до пробірки, обережно щось дістала й сховала під куртку. >
+^660000The books was telling the exact scene that you have seen in your dream.^000000	^660000Книжка описувала саме ту сцену, яку ти бачив уві сні.^000000
+Deja Vu? Am I having Deja Vu?	Дежавю? У мене дежавю?
+^660000Of course, it was just a dream, but still was a very mysterious experience.^000000	^660000Звісно, це був лише сон, але все ж дуже таємничий досвід.^000000
+'^660000Now I wonder if the scene is describing an accident that really happened in the past. If there was such big fire, I'm sure I can verify it in a newspaper.	«^660000Тепер мені цікаво, чи ця сцена описує подію, що справді сталася в минулому. Якби була така велика пожежа, певен, я зміг би перевірити це в газеті.
+...I just want to know it out of curiosity...^000000'	...Я просто хочу дізнатися з цікавості...^000000»
+If I want to read news articles about fires, which section should I go to?	Якщо я хочу почитати газетні статті про пожежі, до якого розділу мені йти?
+^660000It is a folder with an wooden frame holding a thick pile of old newspapers.^000000	^660000Це тека з дерев'яною рамкою, в якій лежить товстий стос старих газет.^000000
+^660000You carefully looked through the newspapers to see if you could find any articles about fire accidents.^000000	^660000Ти обережно переглянув газети, щоб знайти статті про пожежі.^000000
+- Page 1 -	- Сторінка 1 -
+Renowned Assassin Sieglinde: 'I serve you only.'	Знаменитий Assassin Зіґлінде: «Я служу лише тобі».
+ Sieglinde has attained the title of Greatest Assassin	 Зіґлінде здобув титул Найвеличнішого Assassin
+for his professionalism	за свій професіоналізм
+and fame among ladies,	й славу серед жінок,
+for his bad-boy image characterized by his sharpened Katar:	за свій образ поганого хлопця з гострим Katar:
+a handsome man that lives a life of romantic loneliness.	вродливий чоловік, що живе романтичною самотністю.
+Recently this Assassin-Turned-Into-Celebrity has made	Нещодавно цей Assassin, що став знаменитістю, зробив
+a true confession with a smile on his face:	щире зізнання з усмішкою на обличчі:
+he has been secretly going out with a lady,	він таємно зустрічається з дамою,
+and they are planning to wed next year.	і вони планують одружитися наступного року.
+ The lady in question is known as Priestess M,	 Ця дама відома як Жриця M,
+and she works in Prontera Church, but he refused to give us more information	вона служить у Церкві Prontera, але він відмовився давати нам більше інформації
+about his fiancee for the sake of her safety.	про свою наречену заради її безпеки.
+As soon as the news spread,	Щойно новина поширилася,
+his female fans showed a negative reaction	його шанувальниці негативно відреагували,
+saying, 'This is ridiculous.	кажучи: «Це безглуздя.
+Assassins must live alone under the shadows.'	Assassin мають жити самотою в тіні».
+Hopefully the fans' reaction won't cause too much worry	Сподіваємося, реакція шанувальниць не завдасть надто багато тривог
+to Siglinde and his soon-to-be wife.	Зіґлінде та його майбутній дружині.
+- Page 4 -	- Сторінка 4 -
+Fight Scene in Juno	Бійка в Juno
+Last night, two young men were witnessed	Минулої ночі двоє юнаків були помічені
+violently fighting each other in Juno Plaza.	за жорстокою бійкою на Площі Juno.
+According to the Juno soldier that arrested them,	За словами солдата Juno, що їх заарештував,
+Mr. B had not been so happy with Mr. A's	пан Б був не надто задоволений
+careless behavior, and it seems	необачною поведінкою пана А, і, схоже,
+that his patience finally ran out last night.	минулої ночі його терпець нарешті урвався.
+It seems the fight started when Mr. A put his bare sweaty feet on Mr. B's thigh,	Схоже, бійка почалася, коли пан А поклав свої босі спітнілі ноги на стегно пана Б,
+saying that his feet are too sweaty.'	кажучи, що його ноги надто спітніли.»
+Blame the hot weather, people!	Винна спекотна погода, люди!
+God's Warning: A Secret Lab Reduced to Ashes	Божа пересторога: таємну лабораторію спалено дощенту
+ The smoke clouding the sky of Juno last night	 Дим, що затягнув небо Juno минулої ночі,
+turned out to be from	виявився від
+a secret laboratory set on fire.	підпаленої таємної лабораторії.
+ More information about the laboratory	 Більше інформації про лабораторію
+has not yet been released, but according to the witnesses,	поки не оприлюднено, але, за словами свідків,
+the laboratory was found empty	лабораторію знайшли порожньою,
+without anybody or anything inside	без нікого й нічого всередині,
+except broken pieces of test tubes	крім уламків пробірок,
+which proved that the place was used as a laboratory.	що доводило: це місце використовували як лабораторію.
+ Scientist Sion, the accident scene investigator,	 Учений Сіон, який розслідує місце події,
+suspects from the remnants of machines inside	підозрює за рештками машин усередині,
+that the laboratory must have been used	що лабораторію, мабуть, використовували
+to test biotechnology projects,	для випробування біотехнологічних проєктів,
+and expressed his belief that the fire was the wrath of God,	і висловив переконання, що пожежа була гнівом Божим,
+righteous punishment for trifling with his creations.	праведною карою за гру з Його творіннями.
+This is the place I've seen in my dream!	Це те місце, яке я бачив уві сні!
+Wait, then what about the place where they escaped...?	Стривай, а як же те місце, куди вони втекли...?
+You quickly checked the date of the news. It was too long ago	Ти швидко перевірив дату новини. Це було надто давно,
+for you to find any more information from searching news articles.	щоб знайти більше інформації в газетних статтях.
+What if they have any descendents or successors?	А якщо в них є нащадки чи наступники?
+You feel your heart beating faster with excitement.	Ти відчуваєш, як серце б'ється швидше від хвилювання.
+You are now convinced this was not just your dream or illusion. You had a vision of what really happened in the past.	Тепер ти переконаний, що це був не просто сон чи ілюзія. Тобі було видіння того, що справді сталося в минулому.
+I can't believe this is happening!	Не можу повірити, що це відбувається!
+Think hard... It was ^FF0000an area connected to a northern cave^000000.	Думай добре... Це була ^FF0000місцевість, пов'язана з північною печерою^000000.
+- Culture Page -	- Сторінка культури -
+- Please Save My Water -	- Будь ласка, збережи мою воду -
+Jean Cadoc's new series	Нова серія Жана Кадока
+'Please Save My Water' has been ranked at the top	«Будь ласка, збережи мою воду» посіла перше місце
+for the most checked-out book in libraries.	серед книжок, які найчастіше беруть у бібліотеках.
+'Please Save My Water' is about a girl called Ujer	«Будь ласка, збережи мою воду» — про дівчину на ім'я Уєр,
+who was blessed by Mother Nature.	яку благословила Матінка Природа.
+Her father left a will on his deathbed	Її батько на смертному ложі заповів
+ to 'protect the water' against the evil,	 «захищати воду» від зла,
+and she is fighting against a group of evil villains	і вона бореться з бандою злих лиходіїв,
+that are contaminating nature so that she can purify the water.	що забруднюють природу, щоб очистити воду.
+This book will be soon selected as an essential academic book of	Цю книжку незабаром оберуть обов'язковою навчальною книжкою
+the Schwaltzvalt Republic for	Республіки Schwartzvald за
+promoting morality and	утвердження моральності та
+promoting environmental protection throughout the nation.	пропаганду захисту довкілля по всій країні.
+Einbech Mine Collapsed (2)	Обвал шахти в Einbech (2)
+According to an employee of Rekenber Corporation,	За словами працівника Корпорації Rekenber,
+which has been leading Einbech's mining business,	яка очолює гірничу справу в Einbech,
+three dead bodies have been discovered,	виявлено три тіла,
+but one survivor was admitted into a hospital.	а одного вцілілого доправлено до лікарні.
+He is in a critical condition,	Він у критичному стані,
+and also informed us that they are	а також нам повідомили, що
+still searching for survivors,	досі шукають уцілілих
+and have hired specialists to investigate	і найняли фахівців, щоб розслідувати
+the cause of the accident.	причину аварії.
+^660000It is a folder with a wooden frame holding a thick pile of old newspapers.^000000	^660000Це тека з дерев'яною рамкою, в якій лежить товстий стос старих газет.^000000
+^660000The writer was writing in the notebook at an extremely fast pace.^000000	^660000Письменник писав у записнику надзвичайно швидко.^000000
+Let's not disturb him, especially when he is full of creative ideas. That doesn't happen very often.	Не будемо його турбувати, особливо коли він сповнений творчих ідей. Таке буває нечасто.
+[Oliver Hilpert]	[Oliver Hilpert]
+Lady Mammi...	Леді Маммі...
+Did you change your mind about selling Lady Mammi's picture book to me?	Ви передумали й продасте мені фотокнигу Леді Маммі?
+Wow, thanks!	Ого, дякую!
+Umm... I haven't received my publishing advance yet, but do you mind taking this instead?	Е-е... Я ще не отримав аванс за публікацію, але ви не проти взяти натомість оце?
+Okay... I see...	Гаразд... Зрозуміло...
+I haven't had a chance to open it, but my publisher said it has something very rare inside. I hope that it's enough to pay you for your book.	Я ще не мав нагоди його відкрити, але мій видавець сказав, що там щось дуже рідкісне. Сподіваюся, цього вистачить, щоб заплатити за вашу книжку.
+Haha, thanks.	Ха-ха, дякую.
+You know, in Morroc... Ahchoo! ...There's someone who's as big a fan of Mammi's as you... Ahchoo! So why don't you go meet him?	Знаєте, у Morroc... Апчхи! ...Є хтось, хто такий самий шанувальник Маммі, як ви... Апчхи! Тож чому б вам із ним не познайомитися?
+I got that book from him as a gift. He may have more rare books of her... Ahchoo!	Я отримав ту книжку від нього в подарунок. У нього може бути ще більше рідкісних книжок про неї... Апчхи!
+Oh, thank you so much for such valuable information!	О, щиро дякую за таку цінну інформацію!
+Wah! I must write down the story that I saw in my dream last night before I forget!	Ва! Мені треба записати історію, яку я бачив уві сні минулої ночі, поки не забув!
+I hope you'll also like my next book. Then I must go... Thank you for the picture book!	Сподіваюся, вам сподобається й моя наступна книжка. Тоді я мушу йти... Дякую за фотокнигу!
+^660000He started running around like a chicken with its head cut off. He quickly opened his bag, took out his notebook, ran to a table, and then started writing down something at a fast speed.	^660000Він почав метушитися, як курка з відрубаною головою. Швидко відкрив сумку, дістав записник, підбіг до столу й почав щось швидко писати.
+At first, he looked pretty silly, but now he strikes you as a man that's very serious about his writing.^000000	Спершу він здавався досить безглуздим, але тепер він видається тобі людиною, що дуже серйозно ставиться до свого письма.^000000
+^660000You were about to leave when you found a piece of paper on the ground.^000000	^660000Ти вже збирався піти, коли знайшов на землі клаптик паперу.^000000
+^660000The piece of paper is covered with scribbles, and is labeled <The Crow of the Fate> at the top. Oliver must have dropped this note containing information about his novel, <The Crow of the Fate>.^000000	^660000Клаптик паперу вкритий каракулями, а вгорі підписано <The Crow of the Fate>. Мабуть, Oliver упустив цю записку з інформацією про свій роман <The Crow of the Fate>.^000000
+^3131FFAncient weapon = Some kind of power source^000000	^3131FFДавня зброя = Якесь джерело енергії^000000
+^3131FFSeclusion - A female disciple's letter^000000	^3131FFУсамітнення - Лист учениці^000000
+^3131FFThe stepmother = Lover from a past life?!^000000	^3131FFМачуха = Кохана з минулого життя?!^000000
+This dream seems pretty meaningful somehow.	Цей сон чомусь здається досить значущим.
+I'd better give him this note back.	Краще віддам йому цю записку.
+Excuse me, Mr. Hilpert.	Перепрошую, пане Hilpert.
+...........Huh?	...........Га?
+You felt sorry for interrupting him from writing.	Тобі стало ніяково, що відволік його від письма.
+I think you've dropped this.	Здається, ви це впустили.
+^660000You rummaged your pocket to find the memo, and then happened to drop the crow feather which you picked up outside the library. Then suddenly...^000000	^660000Ти порився в кишені, щоб знайти записку, і випадково впустив пір'їну ворона, яку підняв біля бібліотеки. І раптом...^000000
+(WHACK)	(ХРЯСЬ)
+^660000Oliver picked up the feather more quickly than you could, and then tore it into pieces before you could even say anything.^000000	^660000Oliver підхопив пір'їну швидше за тебе й розірвав її на шматки, перш ніж ти встиг хоч щось сказати.^000000
+^660000You looked angrily at him, and found out that he turned into a completely different person; he no longer looked stupid or serious but extremely coldhearted.^000000	^660000Ти сердито глянув на нього й побачив, що він став зовсім іншою людиною: він більше не виглядав ні безглуздим, ні серйозним, а надзвичайно холодним.^000000
+Errr?!	Е-е?!
+What's happened to this feather?	Що сталося з цією пір'їною?
+Wah! Did I do this?	Ва! Це я зробив?
+Oh my god, I'm sorry! I'm so sorry!	О Боже, вибачте! Мені так шкода!
+^660000He changed back to himself, and started apologizing to you for his sudden rage.^000000	^660000Він знову став собою й почав вибачатися за свій раптовий гнів.^000000
+I... I don't know how to apologize...	Я... Я не знаю, як вибачитися...
+It's just that... I became so angry that I--! Argh, I'm sorry!	Просто... Я так розлютився, що--! Аргх, вибачте!
+Well, it's okay. I happened to pick it up from the street. You don't have to apologize.	Ну, нічого. Я випадково підняв її на вулиці. Вам не треба вибачатися.
+If you say so, thank you for your understanding.	Якщо ви так кажете, дякую за розуміння.
+Phew, I felt so guilty...	Фух, мені було так соромно...
+Here, take your memo back.	Ось, заберіть свою записку.
+Oh, you can just throw it away. It's no longer useful.	О, можете просто її викинути. Вона вже не потрібна.
+Phew...	Фух...
+I'm having great ideas right now. I'm sorry, but I should go.	У мене зараз чудові ідеї. Вибачте, але мені треба йти.
+^660000As soon as he talked to you, he went back to his writing and became completely absorbed in his work.^000000	^660000Щойно поговоривши з тобою, він повернувся до письма й цілком поринув у роботу.^000000
+He has such amazing concentration.	У нього така дивовижна зосередженість.
+I guess not everyone can make bestselling books, huh?	Мабуть, не кожен може писати бестселери, га?
+...Wait, I'm not sneezing anymore...	...Стривай, я більше не чхаю...
+The headache and the heavy feeling in my chest is gone too!	І головний біль, і тягар у грудях теж минули!
+What if it was all caused by that crow feather? What if...?	А якщо все це спричинила та пір'їна ворона? А якщо...?
+It was cursed by the pebble.	Її прокляв камінець.
+The crow has something to do with Oliver.	Ворон якось пов'язаний з Oliver.
+I think when the crow was hit by the pebble, its wisdom must have turned into disaster.	Думаю, коли в ворона влучив камінець, його мудрість, мабуть, обернулася лихом.
+Argh, that was all because of the library master!	Аргх, це все через завідувача бібліотеки!
+Luckily the feather is gone, so hopefuly I won't suffer any more disaster.	На щастя, пір'їни вже немає, тож, сподіваюся, лиха більше не буде.
+I remember Mr. Zid saying Eva had left a black feather behind her.	Пам'ятаю, пан Зід казав, що Eva залишила по собі чорну пір'їну.
+Also, the female assistant turned into a crow flying away, and then the crow feather made me sneeze and cough.	А ще помічниця обернулася на ворона й полетіла, а потім пір'їна ворона змусила мене чхати й кашляти.
+Yes, Mr. Hilpert's soul is cursed by the Crow!	Так, душа пана Hilpert проклята Вороном!
+I wonder if he threw rocks at crows like the library master...	Цікаво, чи кидав він камінням у ворон, як завідувач бібліотеки...
+I guess it's a stupid idea.	Мабуть, це дурна думка.
+Oh well, whatever.	Ну що ж, байдуже.
+What matters is that I'm cured!	Головне, що я одужав!
+If I have another dream, I'll deal with it then~	Якщо мені насниться ще один сон, розберуся з ним тоді~
+^660000As you left the library, you thought that thinking Mr. Oliver is your half would be a better idea.^000000	^660000Виходячи з бібліотеки, ти подумав, що вважати пана Oliver своєю половинкою було б кращою ідеєю.^000000
+That was pretty fun, but also pretty tiring. Where should I head for my next adventure?	Було досить весело, але й досить утомливо. Куди вирушити в наступну пригоду?
+^660000A suspicious-looking young man is searching passing faces as if he is looking for someone.^000000	^660000Підозрілий на вигляд юнак вдивляється в обличчя перехожих, наче когось шукає.^000000
+- You felt as if you have left something important behind. -	- Тобі здалося, що ти залишив позаду щось важливе. -
+^660000The book's cover was seriously damaged, considering its recent publishing date. Many people must have turned its pages.^000000	^660000Обкладинка книжки сильно пошкоджена, як на нещодавнє видання. Мабуть, її гортало багато людей.^000000
+^660000You carefully turned the first page, worrying that you might have another crazy dream.^000000	^660000Ти обережно перегорнув першу сторінку, побоюючись, що може наснитися ще один божевільний сон.^000000
+< Since he was young - it was before he could even remember exactly how young he was - his dreams have filled his brain with immense knowledge that he had never seen or learned from anywhere else.	< Змалку — ще до того, як він міг точно пам'ятати, скільки йому було, — його сни наповнювали мозок величезними знаннями, яких він ніколи ніде не бачив і не вивчав.
+He was a little boy outside, but wiser than any grown sage. He spoke many languages so fluently that they sounded like Edda chanted by Odin.	Зовні він був маленьким хлопчиком, але мудрішим за будь-якого дорослого мудреця. Він так вільно говорив багатьма мовами, що вони звучали, як Едда, яку співає Одін.
+To him, his small and dark underground village was a prison blocking him from satisfying his curiosity and desire for freedom.	Для нього маленьке темне підземне селище було в'язницею, що не давала вдовольнити цікавість і жагу свободи.
+He expressed his desire to learn more knowledge of the outside world to stepmother Eva, but she always ignored his wish with a stern look.	Він висловлював мачусі Eva бажання дізнатися більше про зовнішній світ, але вона завжди ігнорувала його бажання з суворим поглядом.
+Eventually, her unreasonable dissuasion could no longer stop him from escaping his reality.	Зрештою її безпідставні умовляння вже не могли завадити йому втекти від своєї реальності.
+- Gasp! Gasp! -	- Ох! Ох! -
+He ran through the darkness which seemed to have no end. He was running away from everything that tried to confine him.>	Він біг крізь темряву, якій, здавалося, не було кінця. Він тікав від усього, що намагалося його ув'язнити.>
+< - Umm...-	< - Е-е...-
+-...He's awake.-	-...Він прокинувся.-
+- Hello, can you see me? How do you feel? -	- Привіт, ти мене бачиш? Як почуваєшся? -
+An old man slowly walked into the room. With a smile on the face, he sat down on a chair. The little boy felt afraid for a little while after seeing people outside his village for the first time,	Старий повільно зайшов до кімнати. З усмішкою на обличчі він сів на стілець. Маленький хлопчик якийсь час боявся, уперше побачивши людей поза своїм селищем,
+but then he forced himself up from the bed, and looked around.	але потім змусив себе підвестися з ліжка й роззирнувся.
+- Where am I? Why am I here? - 	- Де я? Чому я тут? -
+- I was riding a carriage last night, and found you lying in the street. My name is Haeji. You may call me Mr. Haeji, son.-	- Минулої ночі я їхав каретою й знайшов тебе, що лежав на вулиці. Мене звуть Гаеджі. Можеш називати мене паном Гаеджі, синку.-
+- What's your name? -	- Як тебе звуть? -
+-......Al.-	-......Ал.-
+- Do you know why you're on the street? Where do you live? Your parents must be dying to see you.-	- Ти знаєш, чому опинився на вулиці? Де ти живеш? Твої батьки, мабуть, нетямляться від бажання тебе побачити.-
+Haeji's comment instantly brought the monsterous image of Eva to Al's mind. Inwardly, he screamed in fear.	Слова Гаеджі миттю викликали в уяві Ала жахливий образ Eva. Подумки він скрикнув від страху.
+- I live nowhere, and I don't have parents. -	- Я ніде не живу, і в мене немає батьків. -
+Al had to lie no matter how long, he thought. The old man seemed to understand him: his eyes showed sympathy for the little boy. Haeji insisted that Al could stay in his mansion as long as he wanted.	Ал мусив брехати хоч скільки, думав він. Старий, здавалося, його розумів: в його очах було співчуття до маленького хлопчика. Гаеджі наполіг, щоб Ал жив у його маєтку скільки захоче.
+Later, after learning that Haeji was a professor of Juno City University, Al was convinced that the fates were on his side.>	Пізніше, дізнавшись, що Гаеджі — професор Університету міста Juno, Ал переконався, що доля на його боці.>
+^660000You felt somebody staring at you reading the book. You turned your head, and found a dandy and yet suspicious-looking young man.^000000	^660000Ти відчув, що хтось дивиться, як ти читаєш книжку. Ти повернув голову й побачив франтуватого, але підозрілого на вигляд юнака.^000000
+^660000The young man approached and shook your hand with a grin on his face.^000000	^660000Юнак підійшов і потиснув тобі руку з усмішкою на обличчі.^000000
+[Suspicious-Looking Man]	[Підозрілий на вигляд чоловік]
+Hey, you're reading <The Trace of the Fate>!	Гей, ти читаєш <The Trace of the Fate>!
+Hahaha, nice to meet you. I'm the author of that book. I've come by to check how well my new book, <The Crow of the Fate>, is doing, and it's a great honor to meet a fan of mine! I feel embarrassed, but thanks! Hehe.	Ха-ха-ха, приємно познайомитися. Я автор цієї книжки. Я зайшов перевірити, як іде моя нова книжка, <The Crow of the Fate>, і це велика честь зустріти свого шанувальника! Мені ніяково, але дякую! Хе-хе.
+Cough, no, I'm not a fa...	Кхе, ні, я не шануваль...
+Oh, right! Do you want my autograph?	О, точно! Хочеш мій автограф?
+(Scribble)	(Шкряб)
+^660000He took out a big piece of paper from his bag, drew something really fast, and then handed it to you.^000000	^660000Він дістав із сумки великий аркуш паперу, щось дуже швидко намалював і простягнув тобі.^000000
+Haha, look. I've signed it as big as I could so that you can brag about this to your friends!	Ха-ха, дивись. Я розписався якомога більше, щоб ти міг похвалитися друзям!
+You know, I just wrote what I saw in my dream; I didn't know people would love my stories so much! It's very surprising to me.	Знаєш, я просто записав те, що бачив уві сні; я не знав, що людям так сподобаються мої історії! Мене це дуже дивує.
+Dream?	Уві сні?
+Yes, I've been having dreams that are so vivid, they feel like reality.	Так, мені сняться сни, такі яскраві, що здаються реальністю.
+I was told great writers usually find their inspiration from their dreams. I guess I was born to be one of them. Hahaha!	Мені казали, що великі письменники зазвичай черпають натхнення у снах. Мабуть, я народився одним із них. Ха-ха-ха!
+You felt something uncomfortable about this so-called dream. You wanted to understand the meaning of what you've seen while reading the book.	Тобі стало ніяково від цього так званого сну. Ти хотів зрозуміти значення того, що бачив, читаючи книжку.
+If Oliver was dreaming exactly the same things as you, that might mean he and you are sharing dreams. Then again, you've discovered the cave village in the book actually exists.	Якщо Oliver бачив уві сні те саме, що й ти, це може означати, що ви з ним бачите спільні сни. А ти ж з'ясував, що печерне селище з книжки справді існує.
+The hero Al was having dreams...	Героєві Алу снилися сни...
+Wah!	Ва!
+Isn't that over there?!	Хіба це не воно, он там?!
+^660000You quickly turned your head following his eyes. There was nothing but your bag.^000000	^660000Ти швидко повернув голову, куди він дивився. Там не було нічого, крім твоєї сумки.^000000
+Ah... Ahchoo! Mr. Hilpert, are you interested in my bag? It's just a simple bag I got from the Novice Training Grounds...	А... Апчхи! Пане Hilpert, вас цікавить моя сумка? Це просто звичайна сумка, яку я отримав на Novice Training Grounds...
+No, no!	Ні, ні!
+I was looking at the thing shining under the cover of the bag!	Я дивився на те, що блищить під кришкою сумки!
+^660000You checked what the thing in your bag was, and it was...^000000	^660000Ти перевірив, що це в сумці, і це була...^000000
+Lady Mammi!	Леді Маммі!
+^660000Yes, it was the picture book of Mammi, an idol whom Benjamin of Morroc insists to be one of the three greatest idols in the Rune-Midgart Kingdom. That must be why Oliver is squealing in delight.^000000	^660000Так, це була фотокнига Маммі, зірки, яку Бенджамін із Morroc вважає однією з трьох найбільших зірок Королівства Rune-Midgart. Мабуть, тому Oliver верещить від захвату.^000000
+Ahchoo! Are you also a Mammi fan?	Апчхи! Ви теж шанувальник Маммі?
+Are you kidding?! Of course!	Ви жартуєте?! Звісно!
+Tell me, where you can find another intelligent and beautiful woman like her?	Скажіть, де ще можна знайти таку розумну й вродливу жінку, як вона?
+I believe she's the reincarnation of the Wisdom Goddess who was expelled to the Midgard Continent by jealous goddesses.	Я вірю, що вона — перевтілення Богині Мудрості, яку заздрісні богині вигнали на Континент Midgard.
+^660000Mammi seems to have a strange level of popularity that you can never understand.^000000	^660000Схоже, у Маммі якась дивна популярність, якої тобі ніколи не зрозуміти.^000000
+May I see?	Можна подивитися?
+^660000You have given him Mammi's picture book.^000000	^660000Ти віддав йому фотокнигу Маммі.^000000
+...Oh!	...О!
+...Ooooh!	...О-о-ох!
+Ah... This is why I'm in love with Lady Mammi.	А-ах... Ось чому я закоханий у Леді Маммі.
+Adventurer, you must be an enthusiastic fan of her as well. Where did you find this rare picture book?	Шукачу пригод, ви, мабуть, теж її палкий шанувальник. Де ви знайшли цю рідкісну фотокнигу?
+No, I got it as a gift from someone... Ahchoo!	Ні, мені її подарували... Апчхи!
+What? Now I'm shocked!	Що? Тепер я приголомшений!
+It's shocking to see you unimpressed by the beauty of Lady Mammi,	Приголомшливо бачити, що вас не вражає краса Леді Маммі,
+but it is more shocking that God has given such a rare picture book of her	але ще приголомшливіше, що Бог дав таку рідкісну її фотокнигу
+to someone like you who does not appreciate its value!	комусь на кшталт вас, хто не цінує її вартості!
+I flew over to the Rune-Midgart Kingdom on the earliest airship	Я прилетів до Королівства Rune-Midgart найпершим повітряним кораблем,
+to get this book on the day it was released, but the books were sold out. The person right in front of me got the last one!	щоб дістати цю книжку в день виходу, але їх розпродали. Людина просто переді мною взяла останню!
+I... I see...	Я... Зрозуміло...
+If you don't really like that book, why don't you sell it to me?	Якщо вам не дуже подобається ця книжка, чому б вам не продати її мені?
+As I told you earlier, it's something I'm willing to cross continents to get. Please?	Як я вже казав, заради неї я готовий перетинати континенти. Будь ласка?
+I really want to buy your book!	Я дуже хочу купити вашу книжку!
+Sell	Продати
+Don't Sell	Не продавати
+Waaaaah!	А-а-а-а-а!
+^660000Startled by a terrifying scream, you regained consciousness. It seems that you were lost in time for quite a while.^000000	^660000Наляканий жахливим криком, ти прийшов до тями. Схоже, ти досить довго був поза часом.^000000
+^660000You scrambled to stand on you feet, and then followed the sound of the scream to an old and abandoned building.^000000	^660000Ти насилу звівся на ноги й пішов на звук крику до старої покинутої будівлі.^000000
+^660000The old, huge and somehow intimidating building was expelling dark red smoke out of broken and open windows.^000000	^660000З розбитих і відчинених вікон старої, величезної й чомусь грізної будівлі валив темно-червоний дим.^000000
+^660000While trying to remember what happened, you encounter a woman who passes by you. You instinctively reach for her shoulder to get her attention.^000000	^660000Намагаючись пригадати, що сталося, ти зустрічаєш жінку, що проходить повз. Ти інстинктивно тягнешся до її плеча, щоб привернути увагу.^000000
+Ahchoo! Ahchoo! Gosh...	Апчхи! Апчхи! Боже...
+Hey, where am I...?	Гей, де я...?
+- Pzzzz -	- Пзззз -
+^660000Surprisingly, your arm passed through her body.^000000	^660000Дивно, але твоя рука пройшла крізь її тіло.^000000
+...Where the hell am I?	...Де я, в біса?
+[Researcher]	[Дослідник]
+Fire!	Пожежа!
+Everybody, move, move!	Усі, рухайтеся, рухайтеся!
+Cough, cough!	Кхе, кхе!
+Argh... I can't breathe... I have to get out...	Аргх... Не можу дихати... Мушу вибратися...
+^660000You walked through the flame engulfed hallway and ended at a room that was about to collapse, just like everywhere else in this place.^000000	^660000Ти пройшов охопленим полум'ям коридором і опинився в кімнаті, що от-от мала обвалитися, як і все в цьому місці.^000000
+^660000You could not clearly see what was inside the room because of all the smoke, but you knew there was something there.^000000	^660000Ти не міг чітко бачити, що в кімнаті, через дим, але знав, що там щось є.^000000
+^660000You squinted your eyes, and listened. You could hear human voices, but their silhouettes of whomever was talking were not human shaped.^000000	^660000Ти примружився й прислухався. Ти чув людські голоси, але силуети тих, хто говорив, не мали людської форми.^000000
+[Female]	[Жінка]
+Cough! Fire... Cough!	Кхе! Пожежа... Кхе!
+Goddamn humans... Cough, cough!	Кляті люди... Кхе, кхе!
+^660000Her coughing grew worse as the roaring of the flames grew stronger.^000000	^660000Її кашель посилювався разом із ревом полум'я.^000000
+[Male]	[Чоловік]
+They ran away, and left us behind to die!	Вони втекли й залишили нас помирати!
+...Are we going to die?	...Ми помремо?
+Die? ...Haha.	Помремо? ...Ха-ха.
+^3131FF'Eva'^000000, we won't die... We were never exactly alive to begin with.	^3131FF«Eva»^000000, ми не помремо... Ми ніколи по-справжньому й не жили.
+- Crumbling -	- Обвал -
+Argh!	Аргх!
+^660000The only exit was blocked by steel bars; no one could get out of the room enveloped in flames. Then, a corner of a wall crumbled by the heat from the fire.^000000	^660000Єдиний вихід перекривали сталеві ґрати; ніхто не міг вибратися з охопленої полум'ям кімнати. Тоді від жару вогню обвалився кут стіни.^000000
+^660000The male silhouette quickly approached the wall, and started to dig at the crumbled corner.^000000	^660000Чоловічий силует швидко підійшов до стіни й почав розкопувати обвалений кут.^000000
+...It's done!	...Готово!
+Let's go, Eva!	Ходімо, Eva!
+[Eva]	[Eva]
+Wait, we have to take the children with us.	Стривай, нам треба взяти дітей із собою.
+^660000The female silhouette called Eva approached the test tubes standing in a row against a wall.^000000	^660000Жіночий силует на ім'я Eva підійшов до пробірок, що стояли рядком під стіною.^000000
+Eva!! We don't have time to save all of them! Come here!	Eva!! У нас немає часу рятувати їх усіх! Іди сюди!
+^660000Suddenly a flash of light stung your eyes. A few seconds later, you opened your eyes and found that you were somewhere in Schwaltzvalt.^000000	^660000Раптом спалах світла вдарив тобі в очі. За кілька секунд ти розплющив очі й побачив, що опинився десь у Schwartzvald.^000000
+^660000And you aren't alone: you can now clearly see the man and woman that escaped the laboratory.^000000	^660000І ти не сам: тепер ти чітко бачиш чоловіка й жінку, що втекли з лабораторії.^000000
+[Grotesque Man]	[Потворний чоловік]
+Where should we go?	Куди нам іти?
+No one will welcome us... We look like monsters!	Нас ніхто не прийме... Ми схожі на монстрів!
+I know a cave that's hidden in the north.	Я знаю печеру, сховану на півночі.
+We can stay there for a while.	Можемо якийсь час побути там.
+^660000They seemed completely oblivious of your presence, and headed north.^000000	^660000Вони, здавалося, зовсім тебе не помічали й рушили на північ.^000000
+^660000You were looking at their backs as they left, and then noticed that you were holding the book you were reading in your hands. Then....^000000	^660000Ти дивився їм услід, а потім помітив, що тримаєш у руках книжку, яку читав. А потім....^000000
+^660000You wake up, and look around you. Somehow, you've now ended up in a huge mansion.^000000	^660000Ти прокидаєшся й роззираєшся. Чомусь ти тепер опинився у величезному маєтку.^000000
+^660000You suddenly feel a sharp pain in your chest, as if someone were squeezing your heart.^000000	^660000Раптом ти відчуваєш гострий біль у грудях, наче хтось стискає тобі серце.^000000
+^660000This mansion looks very elegant and expensive, but it is on fire, just like the laboratory in your first dream.^000000	^660000Цей маєток виглядає дуже вишукано й дорого, але він палає, як і лабораторія в першому сні.^000000
+^660000You're having trouble thinking because of your chest pain and the fire, but you know that this mansion won't last long. You look around for an exit, and see a man standing downstairs in the center of flames.^000000	^660000Тобі важко думати через біль у грудях і вогонь, але ти знаєш, що цей маєток довго не простоїть. Ти шукаєш вихід і бачиш чоловіка, що стоїть унизу посеред полум'я.^000000
+^660000He didn't seem to care that he'd perish along with the mansion, and was talking slowly in a low, sad voice.^000000	^660000Йому, здавалося, було байдуже, що він загине разом із маєтком, і він повільно говорив тихим, сумним голосом.^000000
+After all, God has trifled with me...	Зрештою, Бог погрався зі мною...
+This was his plan all long...	Такий був його задум від самого початку...
+Even my best friends were his puppets...	Навіть мої найкращі друзі були його маріонетками...
+I strongly resent my fate...	Я глибоко обурений своєю долею...
+But I'm ready to accept the end... Of everything...	Але я готовий прийняти кінець... Усього...
+^660000He could not finish his words before flames swallowed him up. At the same time, you were...^000000	^660000Він не встиг договорити, як його поглинуло полум'я. Водночас ти...^000000
+E...Eva, no!	E...Eva, ні!
+Was it a dream?	Це був сон?
+...Gosh, that was strange.	...Боже, як дивно.
+Mother was... She was a regular human.	Мати була... Вона була звичайною людиною.
+Was I standing next to her?	Невже я стояв поруч із нею?
+^660000He mumbled to himself, and brushed back his sweaty hair with a trembling hand.^000000	^660000Він пробурмотів сам до себе й тремтячою рукою відгорнув спітніле волосся.^000000
+A dream again.	Знову сон.
+I guess he won't be able to see or hear me, just like the others.	Мабуть, він не зможе мене побачити чи почути, як і інші.
+^660000You put your guard down, and stare at him.	^660000Ти втрачаєш пильність і дивишся на нього.
+Suddenly his face distorted in anger as he looked right back at you.^000000	Раптом його обличчя спотворилося від гніву, і він подивився просто на тебе.^000000
+How the hell did you find me?!	Як, у біса, ти мене знайшла?!
+...Wah! He can see me! He can see me!	...Ва! Він мене бачить! Він мене бачить!
+[Mysterious Woman]	[Таємнича жінка]
+You don't have to be so angry at me, sir.	Вам не треба так на мене гніватися, пане.
+^660000As soon as you heard her voice,	^660000Щойно почувши її голос,
+you turned around and found a woman standing there.^000000	ти обернувся й побачив жінку, що стояла там.^000000
+It was almost done, but then you broke all of them -- even ^FF00FFBEEP^000000 and ^FF00FFBEEP^000000 -- and were hiding in here.	Усе майже було готово, але ви знищили їх усіх — навіть ^FF00FFBEEP^000000 і ^FF00FFBEEP^000000 — і ховалися тут.
+They weren't supposed to exist in this world!	Їх не мало бути в цьому світі!
+It's his decision. Your fate is on his...	Це його рішення. Ваша доля в його...
+Shut up!	Замовкни!
+^660000The raging man drew a sword, and pointed it at her. She then suddenly transformed into a crow and flew away. The echos of her laughter could be heard outside the window.^000000	^660000Розлючений чоловік вихопив меч і спрямував на неї. Тоді вона раптом обернулася на ворона й вилетіла. За вікном лунала луна її сміху.^000000
+You are bound to your fate, no matter how hard you try to escape...	Ви прив'язані до своєї долі, хоч як намагаєтеся втекти...
+[Cave Settler]	[Мешканець печери]
+No outsiders are allowed beyond this point.	Далі чужинцям прохід заборонено.
+Step back.	Відійди.
+No, listen to me!	Ні, вислухай мене!
+Hah, I knew you would be scared of me!	Ха, я знав, що ти мене злякаєшся!
+Ah... Ahchoo!	А... Апчхи!
+'I'm not like other outsiders... Ahchoo!	«Я не такий, як інші чужинці... Апчхи!
+I have a goal to achieve in here... Ahchoo!	У мене тут є мета... Апчхи!
+^660000Although you a bit intimidated by this guard, and your sneezing definitely not helping, you continue.^000000	^660000Хоча тебе трохи лякає цей вартовий, а чхання аж ніяк не допомагає, ти продовжуєш.^000000
+I'm here to find somebody!	Я прийшов когось знайти!
+Are you kidding me? If you're looking for a missing child, go to the Juno police station!	Ти що, жартуєш? Якщо шукаєш зниклу дитину, іди до поліцейської дільниці Juno!
+Did you just say Eva?	Ти щойно сказав Eva?
+Wait here.	Зачекай тут.
+Hey, Jaeda!	Гей, Джаедо!
+Go upstairs, and tell Eva that she has a visitor.	Піднімись нагору й скажи Eva, що до неї гість.
+^660000Surprisingly, he seemed to know who Eva is. You still could not believe that she actually exists! It's all so very strange.^000000	^660000Дивно, але він, схоже, знає, хто така Eva. Ти досі не можеш повірити, що вона справді існує! Усе це так дивно.^000000
+^660000You can feel the excitement and anticipation well within you. Maybe you're coming closer to learning what your dreams really mean.^000000	^660000Ти відчуваєш, як у тобі наростають хвилювання й очікування. Можливо, ти наближаєшся до розуміння того, що насправді означають твої сни.^000000
+Hmm... Yeah? I see.	Гм... Так? Зрозуміло.
+Hey, you can pass. Go upstairs, but you'd better think twice before trying anything funny. Do you understand me?	Гей, можеш пройти. Піднімайся нагору, але добре подумай, перш ніж щось утнути. Зрозумів мене?
+^660000The stern-looking man examined you, and then stepped to the side, allowing you to pass.	^660000Суворий на вигляд чоловік оглянув тебе, а потім відступив убік, пропускаючи.
+You clenched your fists in nervousness, and then started up the dark stairwell.^000000	Ти знервовано стиснув кулаки й почав підніматися темними сходами.^000000
+^660000His voice is as stern and intimidating as his appearance.^000000	^660000Його голос такий самий суворий і грізний, як і зовнішність.^000000
+Do you still have business with Zid?	У тебе ще є справи до Зіда?
+You'd better finish it quickly because we don't like outsiders running around our village.	Краще швидше їх закінчуй, бо ми не любимо, коли чужинці бігають нашим селищем.
+^660000Although you're a bit intimidated by this guard, and your sneezing definitely not helping, you continue.^000000	^660000Хоча тебе трохи лякає цей вартовий, а чхання аж ніяк не допомагає, ти продовжуєш.^000000
+^660000You are looking at a man who appears as hideous as a monster.	^660000Ти дивишся на чоловіка, потворного, як монстр.
+He was the man with Eva that you saw in your dream. Of course, he's older now, and his age is showing in his face and skin.^000000	Це той чоловік, що був з Eva уві сні. Звісно, тепер він старший, і вік видно на його обличчі й шкірі.^000000
+(WHIZZ)	(ШУРХ)
+Argh...	Аргх...
+^660000The pain in your chest suddenly hits you...	^660000Біль у грудях раптом накриває тебе...
+And your lungs seem much weaker from all of the coughing and sneezing you've suffered lately.^000000	А легені здаються набагато слабшими від усього того кашлю й чхання, що мучили тебе останнім часом.^000000
+^660000Rubbing your chest to ease the pain, you keep staring at him in surprise.^000000	^660000Потираючи груди, щоб полегшити біль, ти здивовано дивишся на нього.^000000
+^660000Thankfully, he speaks to you first.^000000	^660000На щастя, він заговорює першим.^000000
+[Monsterous Man]	[Чоловік-чудовисько]
+Does my appearance bother you?	Тебе бентежить мій вигляд?
+So, you know Eva... Huh?	Отже, ти знаєш Eva... Га?
+^660000He sounded weak, as if he did not have enough energy to talk.^000000	^660000Його голос звучав слабко, наче йому бракувало сил говорити.^000000
+Umm... Ahchoo!	Е-е... Апчхи!
+Do you know a man by the name of Oliver Hilpert?	Ви знаєте чоловіка на ім'я Oliver Hilpert?
+Oliver? Well, I don't think so.	Oliver? Ну, здається, ні.
+What does he have to do with anything?	А до чого тут він?
+^660000You have given him Oliver's novel, <The Crow of the Fate>, explaining strange events that have happened to you.^000000	^660000Ти віддав йому роман Oliver, <The Crow of the Fate>, пояснивши дивні події, що з тобою сталися.^000000
+^660000He squinted his eyes in curiosity and looked through a few pages of the book quietly. Then he opened his mouth as he handed the book back to you.^000000	^660000Він із цікавістю примружився й мовчки переглянув кілька сторінок книжки. Потім, віддаючи книжку тобі, заговорив.^000000
+I'm surprised that the story in this book is... It's similar to my life story. Very similar.	Мене дивує, що історія в цій книжці... Вона схожа на історію мого життя. Дуже схожа.
+[Zid]	[Зід]
+My name is Zid. Tell me what you want from me. I want to know more about this book.	Мене звуть Зід. Скажи, чого ти від мене хочеш. Я хочу дізнатися більше про цю книжку.
+About the Cave Village	Про печерне селище
+About Himself	Про нього самого
+About Eva	Про Eva
+Did you notice that our villagers look different?	Ти помітив, що наші мешканці виглядають інакше?
+Human curiosity has led to great achievements and contributions, but there is a point where knowledge may be too much to handle.	Людська цікавість привела до великих досягнень і внесків, але є межа, за якою знання може бути завеликим тягарем.
+Everyone in this village is a runaway... We are victims of what happens when people play God, seek out forbidden knowledge, and toy with life.	Усі в цьому селищі — утікачі... Ми жертви того, що буває, коли люди граються в Бога, шукають заборонених знань і бавляться з життям.
+We have no choice but hide here because they are too powerful for us to speak out against... And we know that isn't right.	У нас немає вибору, крім як ховатися тут, бо вони надто могутні, щоб ми могли виступити проти них... І ми знаємо, що це неправильно.
+I was a normal man once, but poverty made me lose my pride, self-esteem, and identity.	Колись я був звичайною людиною, але бідність змусила мене втратити гордість, самоповагу й себе.
+I was sick and tired of worrying about food everyday, and I volunteered to be a test subject in some experiment.	Мені набридло щодня перейматися їжею, і я зголосився бути піддослідним у якомусь експерименті.
+I no longer had to worry about starving, but my life as a 'human' ended that day.	Мені більше не довелося боятися голоду, але того дня моє життя «людини» скінчилося.
+At first, Eva and I were the only ones here, but others joined us, and we formed a small settlement.	Спершу тут були лише ми з Eva, але потім до нас приєдналися інші, і ми утворили маленьке поселення.
+Now I'm the oldest villager, and feel the heavy responsibility of protecting others.	Тепер я найстарший мешканець і відчуваю важку відповідальність за захист інших.
+The laboratory in which Eva and I were being tested was not ordinary.	Лабораторія, де на нас із Eva ставили досліди, була незвичайною.
+It was built to test and duplicate God's power of creation.	Її збудували, щоб випробувати й відтворити Божу силу творіння.
+They failed to achieve their objective, and caused a series of unfortunate events	Вони не досягли мети й спричинили низку нещасних подій,
+by trying to manipulate materials that were difficult to even examine.	намагаючись маніпулювати матеріалами, які навіть дослідити було важко.
+They believed their research would open a whole new world for mankind...	Вони вірили, що їхні дослідження відкриють для людства цілий новий світ...
+Eva was one of them... Although she wasn't kind, she at least sympathized for me because I sold myself out of poverty.	Eva була однією з них... Хоч вона й не була доброю, вона принаймні співчувала мені, бо я продав себе через бідність.
+She had a man who loved her so much...	У неї був чоловік, який дуже її кохав...
+His name was Sefakiest, and he always supported her research.	Його звали Сефакієст, і він завжди підтримував її дослідження.
+He... Killed himself in despair after Eva was turned into a mutant just like me... She wanted him to use her as his test subject.	Він... Покінчив із собою з відчаю після того, як Eva перетворили на мутанта, як і мене... Вона хотіла, щоб він використав її як піддослідну.
+No one expected him to end his life so easily when he was the most enthusiastic researcher of all.	Ніхто не чекав, що він так легко обірве своє життя, коли він був найзавзятішим дослідником з усіх.
+Then somebody set the laboratory on fire. I assume you've seen that in your dream. The fire completely burned down the building.	Потім хтось підпалив лабораторію. Гадаю, ти бачив це уві сні. Вогонь повністю знищив будівлю.
+Eva and I were able to escape before we could be found, and then settled down here. After all, we can't just mingle with ordinary humans.	Нам із Eva вдалося втекти, перш ніж нас знайшли, а потім ми оселилися тут. Зрештою, ми не можемо просто жити серед звичайних людей.
+Eva managed to save one of the test subjects which actually grew up into a normal looking human, but he was actually perfect.	Eva вдалося врятувати одного з піддослідних, який виріс звичайним на вигляд хлопцем, але насправді він був досконалим.
+That boy ran away when he was about 10. I guess he hit puberty... You know boys and girls at that age.	Той хлопчик утік, коли йому було близько 10. Мабуть, перехідний вік... Знаєш, які хлопці й дівчата в такому віці.
+Eva couldn't forget him. She was waiting for his return inside this dark cave. For a while, he was sending letters without his address, but then they stopped coming. That's when Eva disappeared.	Eva не могла його забути. Вона чекала на його повернення в цій темній печері. Якийсь час він надсилав листи без зворотної адреси, але потім вони перестали надходити. Саме тоді Eva зникла.
+I found ^3131FFa giant black feather^000000 in her room after she left.	Після її зникнення я знайшов у її кімнаті ^3131FFвелику чорну пір'їну^000000.
+I don't know why, but... I believe Eva no longer exists...	Не знаю чому, але... Я вірю, що Eva більше не існує...
+Maybe Oliver is Eva's boy...	Може, Oliver — той хлопчик Eva...
+No, he's too young to be him because it happened a long time ago...	Ні, він надто молодий, щоб бути ним, бо це сталося дуже давно...
+I guess it's just an old memory... Why should I care? Why should anyone?	Мабуть, це лише старий спогад... Чому мене це має хвилювати? Чому це має хвилювати будь-кого?
+^660000Zid stopped talking, and then lowered his head. After the pause, he opened his mouth again.^000000	^660000Зід замовк і опустив голову. Помовчавши, він знову заговорив.^000000
+Now I'm too old to remember even Eva or the boy.	Тепер я надто старий, щоб пам'ятати навіть Eva чи того хлопчика.
+My purpose in life is to protect the other villagers. They have lives ahead of them, living inside this dark cave.	Мета мого життя — захищати інших мешканців. У них попереду життя в цій темній печері.
+The book was interesting, but I'm sure that guy, Oliver, experienced the same thing that happened to you.	Книжка була цікава, але я певен, що той хлопець, Oliver, пережив те саме, що й ти.
+Even if he has something to do with Eva, it's too late to do anything for her.	Навіть якщо він якось пов'язаний з Eva, уже запізно щось для неї робити.
+Think about it: who can save us from this dark cave, even if Eva or that boy is still alive? The answer is nobody.	Подумай: хто може врятувати нас із цієї темної печери, навіть якщо Eva чи той хлопчик ще живі? Відповідь — ніхто.
+I'm so sorry for not being much help.	Мені так шкода, що я небагато допоміг.
+You'd better wake up from the dream, and move on with your life.	Краще прокинься від сну й живи далі.
+...Sadly everything is nothing but a dream...	...На жаль, усе це лише сон...
+If you really feel sorry for us, please do not let others know where we are.	Якщо тобі справді нас шкода, будь ласка, не кажи іншим, де ми.
+^660000Zid turned his head away from you. You're still not sure if all of this is really happening. It's all so surreal...^000000	^660000Зід відвернувся від тебе. Ти досі не певен, чи все це справді відбувається. Усе таке нереальне...^000000
+^660000Frustrated by the conversation with Zid, you have decided to go back to Morroc and forget everything.^000000	^660000Розчарований розмовою із Зідом, ти вирішив повернутися до Morroc і все забути.^000000
+Zid seemed to have lost his interest in the book.	Зід, схоже, втратив інтерес до книжки.
+You have decided to deliver the book to Benjamin of Morroc.	Ти вирішив віднести книжку Бенджаміну з Morroc.
+Don't look at my face...	Не дивись на моє обличчя...
+(Startled)	(Здригається)
+Mumble... Mumble...	Бурмоче... Бурмоче...
+You want... This?	Хочеш... Оце?
+- She showed you Monster's Feed. -	- Вона показала тобі Monster's Feed. -
+Accessory!	Прикраса!
+My pretty accessory!	Моя гарна прикраса!
+Waaah!	У-а-а-а!
+My accessory is gone!	Моя прикраса зникла!
+No one in this village welcomes you. Go back.	У цьому селищі тобі ніхто не радий. Повертайся.
+Your eyes are so tempting... I wanna eat them! Heh heh!	Твої очі такі спокусливі... Хочу їх з'їсти! Хе-хе!
+Hoho, did he really say that yesterday...?	Хо-хо, невже він справді таке сказав учора...?
+It's a human...	Це людина...
+(Whisper)	(Пошепки)
+[Messenger]	[Посланець]
+I am a messenger from the Royal court, sent to find a reliable adventurer. This is all about the very important issues of our nation.	Я посланець від Королівського двору, мене послали знайти надійного шукача пригод. Ідеться про дуже важливі справи нашої держави.
+It might have brought national disorder, but people are all wary about the rebirth of the devil. We are in the perfect times to process this issue without making any additional fuss.	Це могло б спричинити в країні безлад, але люди й так насторожені через відродження диявола. Зараз найкращий час владнати це питання без зайвого галасу.
+Oh, I don't want you to panic too much... Hmm... what I want to say is, Tristan the third, the ruler of Rune Midgarts...	О, я не хочу, щоб ви надто панікували... Гм... я хочу сказати, що Трістан Третій, правитель Rune-Midgarts...
+Passed away?	Помер?
+Came for a celebration again?	Знову приїхав на свято?
+You already know about that...	Ви вже про це знаєте...
+Then, I don't need to give	Тоді мені не треба
+you any further explanation.	нічого більше пояснювати.
+The King's position cannot	Місце Короля не може
+be empty for too long.	надовго лишатися порожнім.
+Now, the debate over selecting our next King is actively in progress. Please give us a hand with this, for the tomorrow of Rune Midgarts.	Нині активно тривають суперечки про обрання нашого наступного Короля. Будь ласка, допоможіть нам у цьому заради завтрашнього дня Rune-Midgarts.
+What are you thinking?	Про що ви думаєте?
+Do you really think a celebration is momentous for a nation right now?	Ви справді думаєте, що свято зараз має для країни значення?
+It's quite natural for you to expect nothing. I still don't know how to express this to you. Don't be too perplexed.	Цілком природно, що ви нічого не очікуєте. Я досі не знаю, як вам це сказати. Не бентежтеся надто.
+Tristan the 3rd, the ruler of Rune Midgarts...	Трістан III, правитель Rune-Midgarts...
+has passed away.	помер.
+To prevent the people's disorder, it won't yet be announced. The Court is focused on selecting the next king right now. They are very busy considering it.	Щоб запобігти безладу серед людей, це поки не оголошуватимуть. Двір зараз зосереджений на обранні наступного короля. Вони дуже зайняті розглядом цього питання.
+You can learn more details in court. My mission is only to deliver this message to a reliable and brave adventurer.	Подробиці ви дізнаєтеся при дворі. Моя місія — лише передати це повідомлення надійному й хороброму шукачеві пригод.
+Please...Please...	Будь ласка...Будь ласка...
+Lend a hand for the future	Допоможіть майбутньому
+of the Rune Midgarts kingdom.	королівства Rune-Midgarts.
+The King hasn't appeared	Король уже деякий час
+in public for some time.	не з'являвся на людях.
+Many are curious about the situation.	Багатьом цікаво, що відбувається.
+I hate my duty to deliver	Ненавиджу свій обов'язок повідомляти
+this sorrowful reality to others.	іншим цю сумну реальність.
+I think you already have a clue from my words...	Думаю, ви вже здогадуєтеся з моїх слів...
+King Tristan...	Король Трістан...
+...passed away...	...помер...
+...after a long time of suffering acutely from illness.	...після довгих тяжких страждань від хвороби.
+The Royal Court is now in the process of selecting the next king. My mission is to find a devoted adventurer and send them to court.	Королівський двір зараз обирає наступного короля. Моя місія — знайти відданого шукача пригод і відправити його до двору.
+They will let you know what	Там вам скажуть, що
+you have to do in court.	треба робити при дворі.
+I hope you will help bring	Сподіваюся, ви допоможете принести
+peace to Rune Midgarts.	мир до Rune-Midgarts.
+I am a messenger of Rune Midgarts.	Я посланець Rune-Midgarts.
+Is there something special	Чи є щось особливе
+in this country?	в цій країні?
+Haven't you seen something mysterious? Or heard some gossip?	Ви не бачили нічого таємничого? Чи не чули якихось пліток?
+I want you to go to the Prontera Royal Court to help in the next King's selection.	Я хочу, щоб ви пішли до Королівського двору Prontera й допомогли в обранні наступного Короля.
+I will stay here to find other adventurers. May your heart bring great glory to Rune Midgarts!	Я залишуся тут шукати інших шукачів пригод. Хай ваше серце принесе велику славу Rune-Midgarts!
+I am on a mission now. I think you may be looking for a different location. Ask others.	Я зараз на місії. Думаю, ви, можливо, шукаєте інше місце. Спитайте інших.
+[Inspector]	[Інспектор]
+Judge!	Судде!
+How goes it? I don't think it is easy to meet seven candidates and appraise them.	Як справи? Не думаю, що легко зустрітися із сімома кандидатами й оцінити їх.
+Ha. Are you done?	Ха. Ви закінчили?
+You are a fast worker, getting the job done!	Ви швидко працюєте, робота зроблена!
+Let me have the scoop on the candidates~	Розкажіть мені все про кандидатів~
+-I talked about my impression	-Я одразу розповів Інспекторові
+of the candidates for prince,	про свої враження
+to the Inspector, right away.	від кандидатів у принци.
+I'm sure, I only give clear	Певен, я подав йому лише чіткі
+and concise facts to him.-	й стислі факти.-
+Hmm... is that so? What you've said has helped me a lot. Thank you for your hard work.	Гм... справді? Те, що ви сказали, дуже мені допомогло. Дякую за вашу важку працю.
+By the way, I happened	До речі, я випадково
+to hear a rumor about	почув чутку про
+Prince Eigen Ahrum of the Walter family. Could you appraise all the candidates, one more time? I need this done urgently.	Принца Айгена Арума з родини Вальтер. Чи не могли б ви ще раз оцінити всіх кандидатів? Мені це потрібно терміново.
+Now the whole picture may change... Others must probably be the same. But I worry about Eigen Ahrum because I can't neglect any rumors about any candidate.	Тепер уся картина може змінитися... Інші, мабуть, теж. Але мене турбує Айген Арум, бо я не можу нехтувати жодними чутками про жодного кандидата.
+Okay, so... please go in there one more time.	Гаразд, тож... будь ласка, зайдіть туди ще раз.
+What's wrong with you?	Що з вами?
+This is not an open area!	Це не відкрита зона!
+Alright, Alright.	Гаразд, гаразд.
+The Messenger directed me here.	Мене сюди направив Посланець.
+If you know it, why are you here? Get out of here!	Якщо ви це знаєте, чому ви тут? Забирайтеся звідси!
+The Messenger checked only for your physical aptitude, and simply sent a warrior to Court. That's what his duty is all about.	Посланець перевірив лише вашу фізичну придатність і просто відправив воїна до Двору. У цьому полягає його обов'язок.
+Checking your qualification is a matter that concerns me.	Перевірка вашої кваліфікації — справа, що стосується мене.
+You are an experienced traveler. You have enough strength, but... The Court doesn't choose a person based only on his or her great strength and battle experience.	Ви досвідчений мандрівник. Ви досить сильні, але... Двір не обирає людину лише за велику силу й бойовий досвід.
+To check someone's quality	Щоб перевірити чиїсь якості,
+you have to have enough	треба мати досить
+personality about you.	особистих рис.
+In that sense, I want to do a simple experiment.	У цьому сенсі я хочу провести простий експеримент.
+Let's test you.	Перевіримо вас.
+This won't be complicated. You are just needed to give a quick answer, frankly please, after each given situation.	Це не буде складно. Вам треба лише швидко й, будь ласка, чесно відповідати на кожну задану ситуацію.
+kay, let's start. Get ready. Listen carefully and answer.	Гаразд, почнімо. Приготуйтеся. Слухайте уважно й відповідайте.
+most important thing to consider	найважливіше, що слід враховувати
+as a leader of a hunt party?	як лідерові мисливської групи?
+Strength and characteristics of the monster.	Сила й особливості монстра.
+Efficiency of the hunt.	Ефективність полювання.
+What we can get from the hunt.	Що ми можемо отримати з полювання.
+What if we lose a party member	Що, як ми втратимо члена групи
+during battle?	під час бою?
+Keep fighting until we can do it.	Битися далі, поки можемо.
+Find a new place and try differently.	Знайти нове місце й спробувати інакше.
+Stop hunting and replenish.	Припинити полювання й поповнити сили.
+What you get as a result of the hunt...	Те, що отримуєте в результаті полювання...
+Share it as agreed prior.	Ділити, як домовлялися заздалегідь.
+I don't want to care for sharing.	Не хочу перейматися поділом.
+Give it to the member that needs it.	Віддати тому членові, якому це потрібно.
+What type of job class member	Члена якого класу
+has to be cured while the enemy still lives?	треба лікувати, поки ворог ще живий?
+Priest, healer class.	Priest, цілитель.
+Hunter, damage dealer.	Hunter, той, хто завдає шкоди.
+Lord Knight, tanker.	Lord Knight, танк.
+Whom do you want to befriend the most?	З ким ви найбільше хочете подружитися?
+A strong person.	З сильною людиною.
+An experienced person.	З досвідченою людиною.
+A kind person.	З доброю людиною.
+What was your ability that helped	Яка ваша здібність допомогла
