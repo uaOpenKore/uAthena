@@ -63671,3 +63671,603 @@ about Ashe, and perhaps	про Эша, а может,
 myself as well. Now, have you	и про меня. Скажи, ты
 ever heard of ''Secret Wing?''	когда-нибудь слышал о «Secret Wing»?
 Secret Wing is a secret	Secret Wing — это тайная
+organization that's scattered	организация, которая сейчас рассеяна,
+now, but some of the members	но некоторые её члены
+are still active. Just consider us enemies of Rekenber Corporation	всё ещё действуют. Просто считай нас врагами Корпорации Rekenber
+in the Schwaltzvalt Republic.	в Республике Schwartzvald.
+Everything you saw and	Всё, что ты видел и
+heard is all true. The ghost	слышал, — правда. Призрак
+of Giantes still remains within	Giantes всё ещё пребывает
+the Odin Shrine. Rekenber wants	в Odin Shrine. Rekenber хочет
+it for their ends, as well as	его для своих целей, как и
+Arunafeltz. It's complicated...	Arunafeltz. Всё сложно...
+The people of Rune-Midgarts	Люди Rune-Midgarts
+and Schwaltzvalt Republic still	и Республики Schwartzvald до сих пор
+don't know what's going on.	не знают, что происходит.
+A lot of people are just being	Многих людей просто
+used... Like that one lady,	используют... Как ту даму,
+that archaeologist, Laura.	археолога Лауру.
+...Thanks for	...Спасибо за
+the file. Take care.	папку. Береги себя.
+Always watch your back.	Всегда оглядывайся.
+[Boatman]	[Лодочник]
+Would you like to sail	Желаете отплыть
+to the Odin Shrine? The	в Odin Shrine?
+fare for 1 passenger is	Плата за 1 пассажира —
+800 zeny. Shall we board?	800 zeny. Садимся?
+Ah, alright.	А, ладно.
+If you change your	Если передумаете,
+mind, I invite you	приглашаю вас
+to return and just	вернуться и просто
+let me know.	сказать мне.
+Hm? You don't have enough	Хм? У вас не хватает
+money to pay the fare. Well,	денег на проезд. Что ж,
+just come back when you do	просто возвращайтесь, когда
+have the zeny, and then I'll	будут zeny, и тогда я
+take you to the Odin Shrine.	отвезу вас в Odin Shrine.
+climb aboard!	садитесь на борт!
+We'll arrive near	Мы скоро прибудем
+the Odin Shrine soon~	к Odin Shrine~
+Ah, would you	А, желаете
+like to sail back to	отплыть обратно в
+Hugel now, or did you	Hugel сейчас или хотите
+want to explore a bit more?	ещё немного тут осмотреться?
+I still need to look around...	Мне ещё нужно осмотреться...
+Yes, take me back to Hugel.	Да, отвезите меня обратно в Hugel.
+Just let me know	Просто скажите мне,
+when you're ready to	когда будете готовы
+leave this dangerous place.	покинуть это опасное место.
+Hugel very soon~	скоро в Hugel~
+^3355FFThis place is empty.	^3355FFЗдесь пусто.
+Everyone must	Все, наверное,
+have already left.^000000	уже ушли.^000000
+^3355FFA weathered structure	^3355FFВыветренное сооружение
+of the Odin Shrine is	Odin Shrine
+half buried beneath the	наполовину ушло в
+ground, but it still looks	землю, но всё ещё выглядит
+fairly stable and durable.^000000	довольно устойчивым и прочным.^000000
+Explore	Осмотреть
+^3355FFYou decided to pass	^3355FFТы решил пройти
+by the shrine's remnants.^000000	мимо остатков святилища.^000000
+^3355FFYou catch a bright	^3355FFТы замечаешь яркий
+shimmer among the	отблеск среди
+remnants of the shrine.^000000	остатков святилища.^000000
+Pick it up	Поднять
+^3355FFYou decide to continue	^3355FFТы решаешь продолжить
+searching through the	поиски среди
+shrine's ruins.^000000	руин святилища.^000000
+^3355FFYou find a shining stone	^3355FFТы находишь в руинах
+within the ruins, and carefully	блестящий камень и осторожно
+put it into your bag.^000000	кладёшь его в сумку.^000000
+^FF0000Thud!^000000	^FF0000Бух!^000000
+that noise?!	что это за шум?!
+Wa...waaaahhhh!	А...а-а-а-а-ах!
+were unable to find	не смог ничего найти
+anything in the ruins.^000000	в руинах.^000000
+^3355FFWhen you come back	^3355FFКогда ты приходишь в себя,
+to your senses, you	то видишь, что
+find that nothing is	здесь ничего
+left in this place.^000000	не осталось.^000000
+Waaaaahhhh!	А-а-а-а-а-ах!
+Haven't you found it yet?	Ты ещё не нашёл?
+You said that it'd be here!	Ты же говорил, что оно будет здесь!
+You told me so many people	Ты говорил, что сюда тянется
+are drawn to his place since	столько людей, потому что
+Ymir's Heart might really	здесь правда может быть
+be buried in this area!	зарыто Ymir's Heart!
+I'm pretty sure it's	Я почти уверен, что оно
+around here somewhere,	где-то здесь,
+but I need more time to dig!	но мне нужно больше времени на раскопки!
+I understand why you wanted	Я понимаю, почему ты хотела
+to follow me here, but there's	пойти за мной сюда, но
+no way to confirm its existence	никак не подтвердить, что оно есть
+in this area without digging	в этом месте, не
+it up. Plus, I'm still worried	откопав его. К тому же меня всё ещё беспокоит
+about the ''Shinokas'' issue...	вопрос «Шинокаса»...
+...Shinokas?	...Шинокаса?
+We couldn't find	Мы не смогли найти
+Ymir's Heart inside	Ymir's Heart и
+the village, either...	в деревне...
+Why don't you just--	Почему бы тебе просто--
+Yeah, you think you can do	Да, ты думаешь, что можешь
+everything yourself since	всё сделать сама, потому что
+you're so much better than	ты гораздо лучше
+me, huh?! I'm the black sheep	меня, да?! Я паршивая овца
+of the family, and father loves	в семье, и отец любит
+you more than me, right?!	тебя больше, чем меня, да?!
+You already know that.	Ты и так это знаешь.
+Wha--?!	Что--?!
+Why... I...!	Почему... Я...!
+Geez, you're impatient.	Боже, какой ты нетерпеливый.
+Listen, your ambitions	Слушай, твои амбиции
+can ruin everything. You're	могут всё разрушить. Ты ведь
+not planning on defying me,	не собираешься мне перечить,
+are you? Because if you are...	правда? Потому что если собираешься...
+You can never understand	Ты никогда не поймёшь,
+why I want to find Ymir's	почему я хочу найти Ymir's
+Heart! I'm not going to give	Heart! Я не брошу
+up looking for it, so just	его поиски, так что просто
+leave me alone!	оставь меня в покое!
+I know you better than	Я знаю тебя лучше, чем
+yourself, and I can do	ты сам, и могу всё
+everything better than you	делать лучше тебя.
+can. Forget Ymir's Heart for	Забудь пока что о Ymir's Heart.
+now. Giantes is our highest,	Giantes — наш высший,
+most important priority!	важнейший приоритет!
+You always...!	Ты всегда...!
+Wait... You hear that?	Погоди... Слышишь?
+We'll continue this	Мы продолжим этот
+conversation later.	разговор позже.
+[Edgar]	[Эдгар]
+So are you heading to Alberta again? Let me give you the same discount and only charge 250 Zeny, just like the last time.	Так вы снова в Alberta? Дам вам ту же скидку и возьму только 250 Zeny, как и в прошлый раз.
+How's that sound?	Как вам такое?
+Alrighty~!	Ладно~!
+Why are you being so nice to me?!	Почему вы так добры ко мне?!
+This isn't	Этого не
+Why don't you go	Почему бы вам не пойти
+get some more cash?	и не раздобыть ещё денег?
+It's just the way I am. That, and your devilish smile reminds me of my beloved blond haired son who left home years ago to become a Sailor on his own ship. Bless his soul, wherever he is.	Просто я такой. А ещё ваша дьявольская улыбка напоминает мне моего любимого светловолосого сына, который много лет назад ушёл из дома, чтобы стать Моряком на собственном корабле. Да хранит его судьба, где бы он ни был.
+My town, Izlude,  is connected to Alberta by the harbor in the West. There is so much traffic between us, I almost become an Albertian.  Hehehe~	Мой город, Izlude, связан с Alberta гаванью на Западе. Между нами такое оживлённое движение, что я чуть не стал альбертцем. Хе-хе-хе~
+There's this guy I know pretty well, Phelix, who lives in Alberta. That guy is really stingy... He charges for everything!	Есть один парень, которого я хорошо знаю, Феликс, он живёт в Alberta. Он ужасно скупой... За всё берёт плату!
+But he's really a nice guy and likes helping other people. He has a good heart and will give you his support if you meet his price.	Но на самом деле он хороший парень и любит помогать другим. У него доброе сердце, и он поддержит вас, если заплатите его цену.
+Lately, people in Alberta say that he is really trying to help folks and that his demand for Jellopies is just a coverup.  Well, you should take a look at what he has to offer.	В последнее время в Alberta говорят, что он правда старается помогать людям, а его требования насчёт Jellopy — лишь прикрытие. Что ж, вам стоит взглянуть, что он может предложить.
+Can you tell me how to get to Alberta?	Можете подсказать, как добраться до Alberta?
+Huh? Well, you can use your feet and just walk.  But if you have money, I'd like to suggest that you take a ship.	А? Ну, можно пойти пешком. Но если у вас есть деньги, советую сесть на корабль.
+Okay, gotcha.	Ладно, понял.
+But I'm sick of walking and I'm broke!	Но мне надоело ходить, и я без денег!
+Alrighty, take care~	Ладно, берегите себя~
+You don't want to walk AND you've got no cash, but you still want to go there? Oh geez...	Вы не хотите идти пешком И у вас нет денег, но всё равно хотите туда? Ох, ну и ну...
+Fine fine. Me, being the captain of a ship, can afford to bring you there at a lower price. How does 250 Zeny sound?	Ладно, ладно. Я, как капитан корабля, могу отвезти вас туда дешевле. Как насчёт 250 Zeny?
+Bah, what a rip off!!	Тьфу, вот это обдираловка!!
+Go and get	Идите и раздобудьте
+some more.	ещё.
+Boy oh boy,	Ох-ох-ох,
+if you think	если вы считаете,
+that's a rip off...	что это обдираловка...
+Yeah, alright.	Да, ладно.
+See you later~	До встречи~
+...Mm? 	...Хм?
+...Yes?	...Да?
+Oh! N-Nothing!	О! Н-ничего!
+You must be lost.	Вы, наверное, заблудились.
+This is the scholarly	Это отдел научных
+research section, you know,	исследований, знаете,
+content you couldn't possibly	содержимое, которое вам вряд ли
+fathom. The popular novels and picture books are someplace else.	постичь. Популярные романы и книжки с картинками — в другом месте.
+Why don't you rummage	Почему бы вам не порыться
+through the bookshelves?	на книжных полках?
+I'm sure you can find some	Я уверена, вы найдёте там
+book there that can hold your	какую-нибудь книгу, которая вас
+interest. Well, depending on	заинтересует. Ну, в зависимости от
+your actual attention span...	того, насколько вас хватит...
+(What's her damage?!	(Что с ней не так?!
+Does she have an attitude problem or is she just stuck-up?)	У неё проблемы с характером или она просто зазнайка?)
+By any chance...	Случайно...
+Are you conducting	Вы не проводите
+research about Juperos?	исследование о Juperos?
+Why yes, that is	Ну да, именно
+correct. But how did	так. Но как вы
+you come to learn about	узнали о
+my current research project?	моём нынешнем исследовательском проекте?
+Oh, I managed to read	О, мне удалось прочитать
+a thesis paper entitled,	диссертацию под названием
+''The Fall of Juperos,'' and	«Падение Juperos», и
+I just thought that the writing	мне просто показалось, что стиль
+style and your personality	письма и ваш характер
+seem to match for some reason.	почему-то совпадают.
+Oh...! You read my	О...! Вы читали мою
+thesis? So what did	диссертацию? И что вы
+you think about it?	о ней думаете?
+So far, it's alright, but	Пока что неплохо, но,
+quite frankly it's incomplete.	честно говоря, она неполная.
+I mean, you don't have much in	То есть у вас немного
+in the way of conjecture, much	предположений, а тем
+less any evidence to back up	более доказательств, которые подкрепляли бы
+any of your statements.	хоть какое-то из ваших утверждений.
+Let me apologize for	Позвольте извиниться за
+being rude to you earlier.	мою грубость ранее.
+As you know, my name is	Как вы знаете, меня зовут
+Fayruz Khrhiyha. May I ask	Файруз Хрхийха. Можно спросить,
+what your name might be?	как зовут вас?
+a brave adventurer in the	отважный искатель приключений на
+service of his royal majesty,	службе его королевского величества,
+the wise and benevolent	мудрого и милосердного
+[Fayruz]	[Файруз]
+I understand that my thesis	Я понимаю, что моя диссертация
+still requires more evidence.	ещё нуждается в доказательствах.
+But I'd need some ancient	Но мне нужны древние
+documents from Juperos	документы из Juperos,
+to complete my research...	чтобы завершить исследование...
+If you happen to travel	Если вам случится быть
+through Juperos and find	в Juperos и найти
+any ancient documents, would	древние документы, не
+you bring them to me? Having	принесёте ли их мне? Они
+those would help my research	чрезвычайно помогли бы
+efforts immensely. Thank you...	моим исследованиям. Спасибо...
+Ah, it's you! Listen,	А, это вы! Слушайте,
+I just found a record of	я только что нашла запись
+an adventurer who explored	об искателе приключений, который исследовал
+Juperos. There's mention	Juperos. Здесь упоминается
+of a stone statue here that	каменная статуя, которая
+just might be noteworthy...	может быть достойна внимания...
+If you happen to find	Если вам доведётся
+yourself in Juperos,	побывать в Juperos,
+would you find the stone	не найдёте ли каменную
+statue at the entrance of	статую у входа в
+its dungeon and read the	его подземелье и не прочтёте ли
+engraved message for me?	выгравированную надпись для меня?
+According to my notes,	Согласно моим заметкам,
+there's a spell that will	там есть заклинание, которое заставляет
+make its reader memorize	читающего запомнить
+its message, even if they don't	надпись, даже если он не
+know the language. So come	знает языка. Так что приходите
+to me if you manage to read it.	ко мне, если сможете её прочитать.
+If you ever chance to	Если вам когда-нибудь выпадет
+travel through Juperos,	путешествовать через Juperos,
+would you let me know if you	не скажете ли мне, если
+find anything that might help	найдёте что-то, что поможет
+my research there? I'd be	моим исследованиям? Я была бы
+very grateful for your help.	очень благодарна за помощь.
+Well, you look	Что ж, вы выглядите
+quite pleased.	довольно довольным.
+May I asked what	Можно спросить, что
+happened to put that	случилось, что на вашем
+I found something in Juperos.	Я кое-что нашёл в Juperos.
+I went to Juperos like	Я пошёл в Juperos, как
+you asked and found that	вы просили, и нашёл ту
+stone statue you were talking	каменную статую, о которой вы
+about. Just like you said, there was an engraved message on it.	говорили. Как вы и говорили, на ней была выгравированная надпись.
+Fascinating!	Невероятно!
+So is it really enchanted	Так она правда зачарована,
+so anyone can memorize it?	чтобы любой мог её запомнить?
+Wh-what does the message say?	Ч-что там написано?
+^3355FFYou recite the message	^3355FFТы произносишь надпись,
+engraved on the stone	выгравированную на каменной
+statue, unable to interpret	статуе, не понимая
+the sounds you're uttering,	звуков, которые произносишь,
+but weirdly enough, you can	но, как ни странно, ты
+easily recall them from memory.^000000	легко вспоминаешь их по памяти.^000000
+Ah, I see! Wait,	А, понятно! Погодите,
+give me a moment to	дайте мне минутку, чтобы
+properly translate this...	как следует это перевести...
+It means, ''Do you wish to	Это означает: «Желаешь ли ты
+see the end of the madness?	увидеть конец безумия?
+He is waiting where the three	Он ждёт там, где три
+columns were destroyed, where	колонны разрушены, где
+two hundred illusions wander.''	бродят двести иллюзий.»
+''You will see him, the one	«Ты увидишь его, того,
+who was vain and extravagant,	кто был тщеславен и расточителен,
+with your own eyes at the place where the light passes through.	своими глазами там, где проходит свет.
+Ah, usually, descriptions	А, обычно описания
+of the ''vain and extravagant	«тщеславного и расточительного»
+one'' refer to the mad scientist rumored to have lived in that	относятся к безумному учёному, который, по слухам, жил в
+ancient era. But if this is true, I may have to rework my thesis...	ту древнюю эпоху. Но если это правда, мне, возможно, придётся переделать диссертацию...
+I have another favor to	У меня к вам ещё одна
+ask of you. If you find any	просьба. Если найдёте в Juperos
+object of historical significance in Juperos, would you bring it to	какой-нибудь исторически ценный предмет, не принесёте ли его
+me? I'll reward you, of course.	мне? Я, конечно, вознагражу вас.
+It would be most helpful	Больше всего помогло бы,
+if you could manage to find	если бы вам удалось найти
+documents that existed from that era. Fortunately, back then,	документы, существовавшие в ту эпоху. К счастью, тогда
+they made all their records on material more durable than paper.	все записи делали на материале прочнее бумаги.
+My life is also fairly	Моя жизнь тоже довольно
+uneventful, but somehow,	однообразна, но почему-то
+I'm don't think I'm content.	я не думаю, что довольна ею.
+So what brings you to	Так что привело вас
+the Juno Library today?	в Библиотеку Juno сегодня?
+Nice weather today, isn't it?	Хорошая сегодня погода, правда?
+Well, I wouldn't know.	Ну, я не знаю.
+It's late whenever I go	Когда я выхожу,
+out, so I always happen to	всегда уже поздно, так что я
+miss the sunlight. I guess	всегда пропускаю солнце. Наверное,
+I really miss nice weather	мне правда иногда не хватает
+sometimes, you know?	хорошей погоды, знаете?
+Oh, really?!	О, правда?!
+That's great news!	Это отличная новость!
+W-what did you find?	Ч-что вы нашли?
+^3355FFIn her excitement,	^3355FFВ своём восторге
+Fayruz begins to	Файруз начинает
+rummage through your	рыться в ваших
+things before you get	вещах, прежде чем вы
+the chance to answer her.^000000	успеваете ответить.^000000
+Oh, this must be it!	О, наверное, это оно!
+Would you mind if I keep	Вы не против, если я оставлю
+this Transparent Plate for	этот Transparent Plate для
+my research? In return, I'll	своих исследований? Взамен я
+tell you some tales about	расскажу вам несколько легенд о
+Juperos that I've learned.	Juperos, которые я узнала.
+Please, be my guest.	Пожалуйста, берите.
+No way, you can't have it.	Нет, вы его не получите.
+Mm? Are you serious?	Хм? Вы серьёзно?
+This object is very valuable	Этот предмет очень ценен
+to a researcher like me, but	для исследователя, как я, но
+I have no idea what use it	я не представляю, какой от него
+would be for an adventurer.	толк искателю приключений.
+Well, you have your reasons...	Что ж, у вас свои причины...
+Oh. There isn't anything	О. Здесь нет ничего,
+here that would help in my	что помогло бы моим
+research, but thank you anyway.	исследованиям, но всё равно спасибо.
+If you find anything else while	Если найдёте что-то ещё,
+you're in Juperos, please come back and show it to me, alright?	пока будете в Juperos, пожалуйста, вернитесь и покажите мне, ладно?
+Ah, I see. Well, while	А, понятно. Что ж, раз
+you're here, why don't you	вы здесь, почему бы вам не
+read something? There are	почитать что-нибудь? Здесь есть
+many books that cover some	много книг на
+interesting topics, like the	интересные темы, вроде
+Schwaltzvalt economy...	экономики Schwartzvald...
+Oh, in any case, please	О, в любом случае, пожалуйста,
+don't forget the favor I asked	не забудьте о просьбе, с которой я
+of you. If you find anything	к вам обратилась. Если найдёте что-то
+in Juperos that's historically	в Juperos, что имеет историческое
+significant, I'd appreciate it	значение, я буду благодарна,
+if you bring it right away.	если принесёте его сразу.
+Have you come back with	Вы вернулись с
+something from Juperos?	чем-то из Juperos?
+I've been hoping you'd come	Я надеялась, что вы
+back with something that'd	вернётесь с чем-то, что
+help me in my research!	поможет моим исследованиям!
+Take a look at this.	Взгляните на это.
+interesting topics, like...	интересные темы, вроде...
+like... Self-Honesty (?).	вроде... Честности с собой (?).
+The Transparent Plate	Transparent Plate,
+that you brought for me	который вы принесли мне
+last time is really helping me	в прошлый раз, правда помогает
+in my research. If you get the	моим исследованиям. Если будет
+chance, please bring me more!	возможность, пожалуйста, принесите ещё!
+This new data is adding	Эти новые данные добавляют
+a lot more credibility to my	гораздо больше убедительности моей
+thesis. Oh, I'll be with you	диссертации. О, я буду с вами
+in a moment, let me finish	через мгновение, дайте закончить
+translating this one last	переводить этот последний
+passage really quickly...	отрывок, очень быстро...
+Oh, were you able to look	О, удалось ли вам поискать
+in Juperos for anything that	в Juperos что-то, что
+might help me in my research?	могло бы помочь моим исследованиям?
+Yeah, take a look at this.	Да, взгляните на это.
+No, I'm sorry...	Нет, простите...
+Oh, that's fine.	О, ничего страшного.
+Besides, I don't really	К тому же у меня на самом деле
+have a deadline to complete	нет срока для завершения
+this research project. Still,	этого исследовательского проекта. И всё же
+I just want you to know that	я просто хочу, чтобы вы знали, что
+I really appreciate your help.	очень ценю вашу помощь.
+I'm having great difficulty in	Мне очень трудно
+translating that Transparent	переводить тот Transparent
+Plate you brought for me that	Plate, который вы принесли мне
+last time. I'm so frustrated...	в прошлый раз. Я так расстроена...
+This here means...	Вот это означает...
+Alright. Okay. Yes.	Ладно. Так. Да.
+Yes! Of course, how	Да! Конечно, как
+could I not see it before!	я не видела этого раньше!
+I'll be with you	Я буду с вами
+in just a second!	через секунду!
+I think I just made	Кажется, я только что совершила
+a real through...!	настоящий про...!
+So did you have been to Juperos again? I'm really hoping that you	Так вы снова были в Juperos? Я очень надеюсь, что вам
+were able to find something new that would help in my research...	удалось найти что-то новое, что поможет моим исследованиям...
+Actually, I did find this...	Вообще-то, я нашёл вот это...
+I'm sorry, I haven't...	Простите, я не нашёл...
+interesting topics, like	интересные темы, вроде
+modern adventure history.	современной истории приключений.
+So what exactly brings you	Так что именно привело вас
+to the Juno Library this time?	в Библиотеку Juno на этот раз?
+I found another Transparent Plate.	Я нашёл ещё один Transparent Plate.
+Just visiting, really.	Просто зашёл.
+Hmm, well, we've made as	Хм, что ж, мы продвинулись
+much headway as we can	настолько, насколько смогли,
+with the Transparent Plates	с теми Transparent Plate,
+you've already given me, but	которые вы уже мне дали, но
+it can't hurt to have too much	лишних доказательств в поддержку
+evidence to back my theories.	моих теорий не бывает.
+your continuing efforts	ваши постоянные усилия
+to help me. Please, would	помочь мне. Пожалуйста, не
+you take this as my way	примете ли это как моё
+saying ''Thanks?'' You've been	«Спасибо»? Вы были
+you brought another	вы принесли ещё один
+Transparent Plate.	Transparent Plate.
+didn't misplace it?	не потеряли его?
+thanks to your help,	благодаря вашей помощи
+I've made a great deal	я сильно продвинулась
+of progress on my thesis.	в диссертации.
+I really appreciate what you	Я правда ценю то, что вы
+have done for me, adventurer.	для меня сделали, искатель приключений.
+you don't know what	вы не знаете, что это
+this means to me! Okay,	для меня значит! Ладно,
+please relax and take a	пожалуйста, расслабьтесь и
+seat. Close your eyes while	садитесь. Закройте глаза, пока
+I tell you this ancient story.	я рассказываю вам эту древнюю историю.
+^3355FFFayruz begins to	^3355FFФайруз начинает
+relate an ancient tale	рассказывать древнюю легенду
+about Juperos that seems	о Juperos, которая кажется
+typical for a classic story, but her way of storytelling subtly	типичной классической историей, но её манера рассказа незаметно
+draws you into a vicarious, yet extremely vivid experience.	затягивает тебя в воображаемое, но чрезвычайно яркое переживание.
+^3355FFYou feel the protagonist's	^3355FFТы ощущаешь славу и
+glories and tragedies as if	трагедии героя, будто
+you were actually there with	правда был рядом с
+the hero on his journeys. The	ним в его странствиях.
+tale eventually comes to an end	В конце концов легенда заканчивается,
+and you awaken from the trance,	и ты выходишь из транса,
+gently brought back to reality.^000000	мягко возвращаясь к реальности.^000000
+Everyone can relate	Каждому близки
+to these old, classic	эти старые классические
+stories. I hope this tale had	истории. Надеюсь, эта легенда
+as meaning for you as it did	значила для вас столько же,
+for me when I first heard it.	сколько для меня, когда я впервые её услышала.
+If you can find me	Если найдёте мне
+another artifact from	ещё один артефакт из
+Juperos, I'll share another	Juperos, я расскажу вам ещё одну
+tale like that with you. Now	такую легенду. Ну,
+how does that sound? Okay	как вам такое? Ладно,
+then, I'll see you, adventurer~	тогда до встречи, искатель приключений~
+Oh, that's unexpected.	О, это неожиданно.
+This Transparent Plate	Этот Transparent Plate,
+seems to have been made	кажется, сделали
+in a different era than the	в другую эпоху, чем
+one you gave me earlier.	тот, что вы дали мне раньше.
+How intriguing...	Как интригует...
+*Sigh* I really wish	*Вздох* Я так хотела бы
+that I could explore	исследовать Juperos
+Juperos on my own, but	сама, но
+I'm just not strong enough.	я просто недостаточно сильна.
+In a way, I'm quite jealous of you. But it can't be helped...	В каком-то смысле я вам даже завидую. Но ничего не поделаешь...
+You know, that reminds	Знаете, это напоминает
+me of this great story of	мне замечательную историю о
+a tragic hero that I'd like to	трагическом герое, которой я хотела бы
+share with you. Let your	с вами поделиться. Дайте
+mind wander as I relate this ageless, yet bittersweet tale...	волю воображению, пока я рассказываю эту вечную, но горько-сладкую легенду...
+^3355FFFayruz tells you a story	^3355FFФайруз рассказывает тебе историю
+with a bright beginning, full	со светлым началом, полную
+of hope that fills you with the	надежды, которая наполняет тебя
+bliss of the heavens, but then	небесным блаженством, а потом
+suddenly plummets you into all the despair and torment of hell.^000000	вдруг бросает тебя во всё отчаяние и муки ада.^000000
+^3355FFThe story finally	^3355FFИстория наконец
+reaches its ending	подходит к концу,
+and you're surprised	и ты с удивлением
+to find yourself sitting	замечаешь, что сидишь
+in the Juno Library.^000000	в Библиотеке Juno.^000000
+I know it's a very	Знаю, это очень
+depressing story, but	грустная история, но
+I hope you enjoyed it.	надеюсь, вам понравилось.
+I think you'd agree that	Думаю, вы согласитесь, что
+it contains a truth about	в ней есть правда о
+mankind that can't be ignored.	человечестве, которую нельзя игнорировать.
+By now I'm sure you've	Уверена, вы уже
+figured that these classic	поняли, что эти классические
+tales are like condensed	легенды — словно концентрированный
+experiences, refined and	опыт, выверенные и
+immutable truths that we	неизменные истины, которые мы
+can see in our own reality.	видим в собственной реальности.
+If you find more of	Если найдёте ещё
+these Transparent	такие Transparent
+Plates in Juperos, I'd be	Plate в Juperos, я буду
+very happy to share another	очень рада поделиться ещё одной
+Oh, this one seems	О, этот, кажется,
+to have been created	создали
+in a similar era as the	в похожую эпоху, что и
+I'm not sure how much new	Не уверена, сколько новой
+information this may provide...	информации это даст...
+Still, I'm sure this will	И всё же я уверена, что он
+helpful in my research. I just	поможет в исследованиях. Просто
+won't be as making progress	я буду продвигаться не так
+as quickly as I had projected.	быстро, как планировала.
+Please, I'd like you to take this as a token of my gratitude.	Пожалуйста, примите это в знак моей благодарности.
+Now if you'll excuse	А теперь, простите,
+me, I need to go back	мне нужно вернуться
+to compiling my research...	к систематизации исследований...
+Is this another	Это ещё один
+Transparent Plate?	Transparent Plate?
+Yes, it's quite different	Да, он совсем другой,
+than the last one you	чем тот, что вы
+brought over to me...	принесли мне в прошлый раз...
+This is so exciting!	Как захватывающе!
+Oh. You must be thinking	О. Вы, наверное, думаете,
+that I'm a complete academia	что я совершенно одержима
+addict. Well, my life might be	наукой. Что ж, моя жизнь может быть
+a little uneventful, but there	немного однообразной, но есть
+are other things I think about!	и другие вещи, о которых я думаю!
+Like, well... It's weird but...	Например, ну... Это странно, но...
+You see, there's this	Понимаете, есть один
+guy that I like. I'm not sure	парень, который мне нравится. Не знаю,
+where he might be now, but	где он сейчас, но
+his name is Nadim Amal. He's	его зовут Надим Амаль. Он
+my friend's brother who I first	брат моей подруги, с которым я впервые
+met 10 years ago. ^333333*Sigh...*^000000	познакомилась 10 лет назад. ^333333*Вздох...*^000000
+Just recently, I saw	Недавно я видела
+him with his sister, my	его с сестрой, моей
+friend from Morroc. It's	подругой из Morroc. Странно
+weird to think that I'd have	думать, что у меня
+these feelings for him after	такие чувства к нему после
+all this time, isn't it? Oh...!	стольких лет, правда? Ой...!
+I really should repay	Мне правда стоит отблагодарить
+you for this Transparent	вас за этот Transparent
+Plate. Why don't I tell you	Plate. Почему бы мне не рассказать
+the scariest story that I know?	самую страшную историю, какую я знаю?
+^3355FFFayruz tells you a	^3355FFФайруз рассказывает тебе
+creepy horror story that	жуткую страшную историю, от которой
+makes you shiver with fear.	ты дрожишь от страха.
+You've heard other ghost	Ты слышал другие истории о призраках,
+stories, but you've never been	но ещё никогда так
+so deeply immersed in one before.^000000	глубоко не погружался ни в одну.^000000
+It is only when the	Лишь когда
+story ends and you return	история заканчивается и ты
+to your senses that you notice that you're soaked in cold sweat.^000000	приходишь в себя, то замечаешь, что весь в холодном поту.^000000
+It may be a natural	Возможно, это естественная
+response, but all people	реакция, но все люди
+fear the unknown in one way	так или иначе боятся
+or another. Scary stories are	неизвестного. Страшные истории
+appealing because we actually	привлекают, потому что нам на самом деле
+like the strange and grotesque.	нравится странное и уродливое.
+Well... That's just my	Что ж... Это лишь моё
+opinion. Anyway, if you	мнение. Как бы то ни было, если
+find anything else in Juperos	найдёте в Juperos ещё что-то,
+that may help in my research,	что может помочь моим исследованиям,
+please come back and show it	пожалуйста, вернитесь и покажите
+to me, alright? See you later~	мне, ладно? До встречи~
+Oooh...! This one is	О-о-о...! Этот
+much different than the	совсем не такой, как
+other ones you gave me	другие, что вы дали мне
+before. This should provide	раньше. Он должен дать
+a wealth of brand new insights	массу совершенно новых представлений
+into the Juperos civilization!	о цивилизации Juperos!
+All the Transparent	Все Transparent
+Plates you've given me	Plate, которые вы мне дали,
+should contain more than	должны содержать более чем
+enough data for me to fully	достаточно данных, чтобы полностью
+complete my research thesis.	завершить мою диссертацию.
+Once again, thank you so much~	Ещё раз огромное спасибо~
+Still, that doesn't mean that	Впрочем, это не значит, что
+I will stop collecting data for	я перестану собирать данные для
+my research. Anyway, I have one last story to tell you, about	исследований. Как бы то ни было, у меня есть последняя история для вас — о
+a man of pure heart chosen by the gods to serve and protect mankind.	человеке с чистым сердцем, избранном богами служить и защищать человечество.
+For this purpose he was given	Для этого ему дали
+gaudy armor which contained	пышную броню, которая обладала
+amazing powers, as well as a	удивительной силой, а также
+book detailing the instructions	книгу с инструкциями
+for its use. However, he promptly	по её использованию. Однако он тут же
+lost these instructions...	потерял эти инструкции...
+^3355FFThe story about the	^3355FFИстория о
+greatest Juperosian hero	величайшем герое Juperos,
+that Fayruz tells you is very	которую рассказывает Файруз, сначала очень
+humorous at first, but then it	смешная, но потом она
+covers the entire spectrum	охватывает весь спектр
+of emotion and humanity...	эмоций и человечности...
+^3355FFThe story ends and you	^3355FFИстория заканчивается, и в тебе
+are left with a swelling	остаётся щемящее
+feeling of indefatigable	чувство неиссякаемой
+hope and inspiration...	надежды и вдохновения...
+You can make it if you try!^000000	Ты сможешь, если попробуешь!^000000
+Well, that is the	Что ж, это
+last and the best story	последняя и лучшая история,
+that I have to share	которой я могу поделиться
+with you. Perhaps next	с вами. Возможно, в следующий
+time, I'll fill you in on my	раз я расскажу вам о
+research progress~	продвижении своих исследований~
+This one seems to be created in a similar time	Этот, кажется, создан в похожее время,
+as the previous one.	что и предыдущий.
+Don't you worry.	Не волнуйтесь.
+This will help my research of course,	Он, конечно, поможет моим исследованиям,
+although I do not think this will	хотя я не думаю, что он
+help me in advancing my research	поможет мне продвинуть исследования
+with a great speed unlike this other one.	так быстро, как тот другой.
+Now, excuse me. I need to go back to my research.	А теперь, простите. Мне нужно вернуться к исследованиям.
+^8B6914*Thesis: The Fall of Juperos*	^8B6914*Диссертация: Падение Juperos*
+By Fayruz Khrhiyha	Автор: Файруз Хрхийха
+Sage Castle Researcher^000000	Исследователь Sage Castle^000000
+Table of Contents.	Содержание.
+^8B6914 1. Preface	^8B6914 1. Предисловие
+ 2. Juperos Background	2. Предыстория Juperos
+ 3. Theory Behind Its Fall^000000	3. Теория его падения^000000
+Preface	Предисловие
+Juperos Background	Предыстория Juperos
+Theory Behind Its Fall	Теория его падения
+^8B6914Scholars are certain	^8B6914Учёные уверены, что
+that the Juperos civilization	цивилизация Juperos когда-то
+used to be located above the	располагалась на поверхности
+ground, but it is now buried	земли, но теперь она погребена
+beneath the El Mes Plateau.	под El Mes Plateau.
+The reasons for the city's	Причины упадка города
+ruin are still nebulous...^000000	всё ещё туманны...^000000
+^8B6914There is much speculation	^8B6914Существует много предположений
+about the reasons for Jupero's	о причинах падения
+downfall, but any documentation	Juperos, но все документы
+from that time period has been	того периода были
