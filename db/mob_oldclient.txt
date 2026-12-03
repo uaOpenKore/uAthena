@@ -1,0 +1,12 @@
+// [moblook] mob_id,look_id: the look a client without the renewal sprites (the original uaRO.exe) gets for a
+// monster it cannot draw. BornRok / uOK210 (renewal sprites) get the real one.
+// WoE SE treasure chests (npc/backport/guild2): the classic Treasure Chest look (S. 2026-12-03)
+1938,1324
+1939,1324
+1940,1324
+1941,1324
+1942,1324
+1943,1324
+1944,1324
+1945,1324
+1946,1324
