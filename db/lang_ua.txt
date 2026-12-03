@@ -114957,3 +114957,303 @@ I could make one Silver Cross for ^4d4dff2 Silver Bracelets^000000 the monsters 
 If you have Silver Bracelets, I could make Silver Crosses with them.	Якщо в тебе є Silver Bracelet, я можу зробити з них Silver Cross.
 Make 1 Silver Cross	Зробити 1 Silver Cross
 Make 6 Silver Crosses	Зробити 6 Silver Cross
+Input Number	Введи число
+How many Silver Crosses do you need?	Скільки Silver Cross тобі потрібно?
+I can make up to 50 at a time.	За раз можу зробити до 50.
+Don't need Silver Crosses?	Не потрібні Silver Cross?
+Well, I can take a rest then. Ha ha ha ha~	Що ж, тоді я можу відпочити. Ха-ха-ха-ха~
+A maximum of 50 at a time!	Щонайбільше 50 за раз!
+I'll be here if you need me!	Я буду тут, якщо знадоблюся!
+It'll take just a second.	Це займе лише секунду.
+Pandoi can do it in a jiffy!	Pandoi зробить це миттю!
+Look at this!	Поглянь!
+Very nice indeed.	Справді гарно.
+I should've been a craftsman, not a blacksmith!	Мені треба було бути ремісником, а не ковалем!
+Oh... This ship's not in service.	О... Цей корабель не ходить.
+Or rather, it can't set sail. *Snigger*	Точніше, він не може вийти в море. *Хихикає*
+I'm seeing ghosts. I think it's my time to die.	Я бачу привидів. Здається, мій час помирати.
+Oh, you're th... The one who fends off ghosts at the wave of a hand?!	О, ти т... Той, хто відганяє привидів помахом руки?!
+Could you stay for a bit and hear me out?!	Можеш затриматися й вислухати мене?!
+Oh, a solid denial.	О, тверда відмова.
+You just impaled my last glimpse of hope.	Ти щойно проткнув мій останній проблиск надії.
+Maybe I wasn't persuasive enough...	Може, я був недостатньо переконливим...
+Straight to the point, this town is a den of ghosts!	Кажу прямо: це місто — кубло привидів!
+Sigh... I've been a sailor for quite a while and went to a lot of places, but this I never experienced before.	Ех... Я вже давно моряк і бував у багатьох місцях, але такого ще не бачив.
+You see that ship there?	Бачиш он той корабель?
+It's a small ferry, but it also stopped service because of these darn ghosts!	Це невеликий пором, але й він перестав ходити через клятих привидів!
+It looks okay from the outside, but it's full of ghost, I tell ya.	Ззовні він виглядає нормально, але всередині повно привидів, кажу тобі.
+But the way I heard it, they're afraid of you, right?	Але я чув, що вони тебе бояться, так?
+Oh no, you too...	Ой ні, і ти теж...
+Not my buttons!	Тільки не мої гудзики!
+I see many have already asked you for some of your stuff for charms, huh.	Бачу, багато хто вже просив у тебе речі як талісмани, га.
+Can I budge in that line too?	Можна і мені втиснутися в ту чергу?
+I need to have some sincere conversations with that ghost over there.	Мені треба щиро поговорити з он тим привидом.
+But the spirit is too strong for me to approach.	Але дух надто сильний, щоб я міг підійти.
+...........That was a lame story.	...........Нікудишня була історія.
+And it's not easy to give away your stuff to someone else.	І непросто віддавати свої речі комусь іншому.
+This is so awkward.	Так ніяково.
+^4d4dffPrepare and give Blue Gemstone and Holy Water.^000000	^4d4dffПідготувати й віддати Blue Gemstone і Holy Water.^000000
+What? I can sense something refreshing in your hands. What is it?	Що? Я відчуваю щось освіжаюче в твоїх руках. Що це?
+You're giving it to me?	Ти даєш це мені?
+Ghosts will hate it?	Привиди цього не люблять?
+That's wonderful news!	Чудова новина!
+Pedro, at your service!	Pedro до твоїх послуг!
+After you're finished with the ghosts here, I'll take on my ship to the end of the world!	Коли ти покінчиш із тутешніми привидами, я поведу свій корабель на край світу!
+- Gave Pedro the Sailor the Holy Water and Blue Gemstone. -	- Віддано моряку Pedro Holy Water і Blue Gemstone. -
+-With Pedro the Sailor as last, I think I gave enough Holy Artifacts.-	-Моряк Pedro був останнім, здається, я роздав досить святих артефактів.-
+-Pedro the Sailor looks determined.-	-Моряк Pedro сповнений рішучості.-
+Whoa... Did you see that?	Ого... Ти бачив?
+Those black souls just came up and disappeared.	Ті чорні душі щойно наблизилися й зникли.
+Well, living the dream, eh?	Що ж, мрія здійснюється, га?
+About the Ferry Ride	Про поромну переправу
+The Spiritual Protection you gave me before works fine.	Духовний оберіг, що ти дав раніше, добре працює.
+I'm good for now.	Поки що мені досить.
+It's still up for the fight!	Він ще готовий до бою!
+^4d4dffThere is no Spiritual Protection to give to Pedro the Sailor.^000000	^4d4dffНемає духовного оберегу, щоб дати моряку Pedro.^000000
+A newly made Spiritual Protection.	Щойно зроблений духовний оберіг.
+Alright. I'll go at them with this one today.	Гаразд. Сьогодні піду на них із цим.
+-Delivered the Spiritual Protection to Pedro the Sailor.-	-Духовний оберіг доставлено моряку Pedro.-
+-With Pedro the Sailor as last, all Spiritual Protections have been delivered.-	-Моряк Pedro був останнім, усі духовні обереги доставлено.-
+Hmm... Don't you remember me talking about ghosts?	Хм... Хіба не пам'ятаєш, як я казав про привидів?
+The Ferry is full of ghosts.	Пором повний привидів.
+Wait, was it one or many?	Стривай, один чи багато?
+Whatever. For you and your current condition, it's out of the question.	Байдуже. Для тебе в теперішньому стані про це й мови не може бути.
+Yes. You can't do it. You'll be dragged out in a body bag.	Так. Ти не впораєшся. Тебе винесуть у мішку для тіл.
+Now I'm not going to stand here and wait for that to happen. No way.	І я не стоятиму тут, чекаючи, поки це станеться. Нізащо.
+I'm sorry, but didn't I say something about ghosts over there?	Вибач, але хіба я не казав щось про привидів он там?
+It can't set sail because of that.	Через це він не може вийти в море.
+So what's this whole ghost story about?	То що це за історія з привидами?
+It's a long story...	Це довга історія...
+I'm listening.	Я слухаю.
+I knew it.	Я так і знав.
+Though, it's not such a boring story.	Хоча історія не така вже й нудна.
+After all, it is a ghost story.	Зрештою, це історія про привидів.
+The story goes back to when I first made port here.	Усе почалося, коли я вперше зайшов у цей порт.
+It was a nerve racking first time as a liner manager.	Це був мій хвилюючий перший раз як керуючого лайнером.
+I was ready to disembark when I saw something I simply could not believe.	Я вже збирався зійти на берег, коли побачив щось просто неймовірне.
+Black haze was swarming to the port from all over town.	З усього міста до порту сунув чорний серпанок.
+At first, I thought it was just a very thick smog.	Спершу я подумав, що це просто дуже густий смог.
+As the days went by, it became clear as to what it was.	Минали дні, і стало ясно, що це.
+It was a swarm of souls.	Це був рій душ.
+A very unpleasant group of souls indeed.	Справді дуже неприємний гурт душ.
+Some were wailing some horrible cries around the Ferry about to set sail...	Деякі жахливо голосили довкола порому, що мав вийти в море...
+After that incident, that ship stayed on that spot until this day.	Після того випадку той корабель так і стоїть на тому місці досі.
+Why? Because they took over the ship! It's haunted!	Чому? Бо вони захопили корабель! Там водяться привиди!
+If you don't believe me, see for yourself.	Якщо не віриш, подивися сам.
+Then you'll believe me.	Тоді повіриш.
+If you want to know, go and see for yourself and get on it.	Якщо хочеш знати, піди й подивися сам, сядь на нього.
+Soul of a Little Girl?	Душа маленької дівчинки?
+What about all them bullying ones?	А як же ті, що знущаються?
+They came and went?	Вони прийшли й пішли?
+Maybe the Leader Mumbaki will know what to do.	Може, ватажок Mumbaki знатиме, що робити.
+Hmm... A floral tribute to soothe the soul....	Хм... Квіткове підношення, щоб заспокоїти душу....
+You want to hear its story after it calms down?	Хочеш почути її історію, коли вона заспокоїться?
+Well... Good luck.	Що ж... Щасти.
+It can't be helped for the Ferry to set sail again.	Нічого не вдієш, доки пором знову не вийде в море.
+I can't go near it because of those mean ones.	Я не можу підійти до нього через тих злих.
+Now I'm asking you to do this not because I can't be bothered,	Я прошу тебе зробити це не тому, що мені ліньки,
+but because I simply can't do it myself.	а тому, що я просто не можу сам.
+Did Mumbaki bless the flower?	Mumbaki благословив квіти?
+I wish you all the luck!!	Бажаю тобі всіляких успіхів!!
+I hope you can negotiate with success!	Сподіваюся, ти вдало домовишся!
+I'll take care of those rude ones outside the ship the best I can.	Я подбаю про тих грубіянів біля корабля, як зможу.
+Perhaps the Ferry can move again...	Може, пором знову зможе рушити...
+Thank you for all you've done for us.	Дякую за все, що ти для нас зробив.
+I'd better get ready to set sail then.	Тоді мені краще готуватися до відплиття.
+It's not much, but this is for you.	Це небагато, але це тобі.
+If we can get back in business, I'll take you to Izlude for just 1000z.	Якщо ми знову запрацюємо, я довезу тебе до Izlude лише за 1000z.
+If you want to go to Alberta, use the big ship over there.	Якщо хочеш до Alberta, сідай он на той великий корабель.
+This little one goes to Izlude.	Цей маленький іде до Izlude.
+That will be 1000z.	З тебе 1000z.
+That's a rip off!	Це грабіж!
+How much do you pay for the Alberta Liner to get here!?	А скільки ти платиш за лайнер з Alberta, щоб сюди дістатися!?
+Call this a rip off... You think I'm doing charity?	Називаєш це грабежем... Думаєш, я займаюся благодійністю?
+The price is 1000 zeny.	Ціна — 1000 zeny.
+I can't help you there~	Тут я нічим не можу допомогти~
+Let's go before the ghosts come back!	Рушаймо, поки привиди не повернулися!
+You know what to do.	Ти знаєш, що робити.
+Gather the flowers and take it to Mumbaki to get an Offering Bouquet made.	Збери квіти й віднеси їх Mumbaki, щоб він зробив жертовний букет.
+Give the Bouquet to Miss Diwata to cheer her up.	Віддай букет панночці Diwata, щоб її розрадити.
+....Thank you.	....Дякую.
+Diwata is calm!	Diwata спокійна!
+I can even feel the difference out here.	Я відчуваю різницю навіть тут.
+I am always in your debt.	Я завжди в боргу перед тобою.
+You know what? Why don't you do this on a more regular basis?	Знаєш що? Чому б тобі не робити це регулярно?
+I think you kind of like doing it.	Здається, тобі це трохи подобається.
+Ah, the thing is...	А, справа в тому...
+We can't go right now..	Зараз ми не можемо вирушити..
+You see, the ghosts are back...	Розумієш, привиди повернулися...
+I'm fed up with nuisance.	Мені набридли ці неприємності.
+I mean... Miss Diwata... Isn't feeling very well and, even with the Spiritual Protection	Тобто... Панночці Diwata... нездужається, і навіть із духовним оберегом
+a normal person can't stand it.	звичайна людина цього не витримає.
+I see. Take care then.	Зрозуміло. Тоді бережи себе.
+How about a Floral Tribute?	Як щодо квіткового підношення?
+I'm glad you understand.	Радий, що ти розумієш.
+Hmmm. That would be nice.	Хм-м. Це було б добре.
+If she can be soothed with flowers...!	Якщо її можна заспокоїти квітами...!
+-I was thrown out after the Little Girl's low creepy voice and flash from her eyes.-	-Мене викинуло після низького моторошного голосу Маленької дівчинки й спалаху з її очей.-
+Wait! I just want to talk!	Стривай! Я лише хочу поговорити!
+Then who are they behind you?	Тоді хто це за тобою?
+You're one of them!	Ти один із них!
+- Familiar souls are approaching Diwata. -	- Знайомі душі наближаються до Diwata. -
+You're from that..!	Ти з тих..!
+Just as I thought! You're afraid of me?!	Так я й думала! Ти мене боїшся?!
+Stand aside!	Відійди!
+I need to talk to her.	Мені треба з нею поговорити.
+I don't know why they're backing away...	Не знаю, чому вони відступають...
+You get out of my sight too!	Ти теж зникни з моїх очей!
+-I was thrown out after the Little Girl's annoyed cry and flash from her eyes.-	-Мене викинуло після роздратованого крику Маленької дівчинки й спалаху з її очей.-
+Enough!	Годі!
+-I was thrown out after the Little Girl's resolute cry and flash from her eyes.-	-Мене викинуло після рішучого крику Маленької дівчинки й спалаху з її очей.-
+You crawled back in?	Ти знову приповз?
+Get out-!!!!!	Геть звідси-!!!!
+-I was thrown out after the Little Girl's screeching cry and flash from her eyes.-	-Мене викинуло після пронизливого крику Маленької дівчинки й спалаху з її очей.-
+- The soul of Little Girl Diwata is looking at me fiercely.	- Душа маленької дівчинки Diwata люто дивиться на мене.
+No Offering Bouquet...!!!	Без жертовного букета...!!!
+-I was thrown out with a remote look from her.-	-Мене викинуло з відстороненим поглядом від неї.-
+- The soul of Little Girl Diwata is looking at me fiercely. -	- Душа маленької дівчинки Diwata люто дивиться на мене. -
+- The Offering Bouquet... -	- Жертовний букет... -
+Throw it to the Little Girl.	Кинути його Маленькій дівчинці.
+Slide it across on the floor.	Підсунути по підлозі.
+- I threw the bouquet before she could toss me out, and she catches in surprise...	- Я кинув букет, перш ніж вона встигла мене викинути, і вона здивовано його ловить...
+She won't toss me... far, now that she has the flower.-	Тепер, коли в неї квіти, вона мене... далеко не викине.-
+- I slid the flower across the floor to her. She looks puzzled. -	- Я підсунув квіти до неї по підлозі. Вона спантеличена. -
+What is the meaning of this?	Що це означає?
+You're not an enemy?	Ти не ворог?
+What? You're an outsider too?	Що? Ти теж чужинець?
+Ha, so live ones are allowed and I'm not?	Ха, отже, живим можна, а мені ні?
+Now there's the stereotype of countryside people over outsiders.	Ось і забобон сільських людей щодо чужинців.
+I am so annoyed. I feel like wiping them off the map.	Мене це так дратує. Так і хочеться стерти їх з лиця землі.
+What? I shouldn't?	Що? Не можна?
+Why should I not?	Чому ні?
+I'm stalling the ship?	Я затримую корабель?
+I was going to hear you out because of the flowers	Я збиралася тебе вислухати через квіти,
+but you're telling me lies?!	а ти мені брешеш?!
+So you're saying that I brought these hillbillies on this ship	Тобто ти кажеш, що це я привела цих селюків на корабель,
+and that fighting with them is causing the stall?	і що через сварку з ними він стоїть?
+... Hmm... Humph. It wasn't what I was intending to do.	... Хм... Хмф. Я не цього хотіла.
+But they're the ones who're getting on my nerves!	Але це вони мені діють на нерви!
+... I can't get off anyway.	... Я однаково не можу зійти.
+Which means that I could feel bad again. Got it?	А отже, мені знову може стати погано. Зрозуміло?
+... I'll try to keep it in today.	... Сьогодні я спробую стриматися.
+It's not because I like the flowers or because I like having company!	Не тому, що мені подобаються квіти чи компанія!
+It's because I was treated the same way as those cheap ghosts!	А тому, що зі мною поводилися так само, як із тими дешевими привидами!
+Now if you'll excuse me.	А тепер, з твого дозволу.
+And I'll be clear. I'm not going to hold my temper for so long.	І скажу прямо. Я не стримуватимуся надто довго.
+Now, g... go away!	А тепер і... іди геть!
+I promise I'll be a good little girl if those hillbillies leave me alone.	Обіцяю бути чемною дівчинкою, якщо ті селюки дадуть мені спокій.
+If they bother me again, however, I won't be.	Але якщо знову мене турбуватимуть, не буду.
+Surprisingly enough, I'm doing fine.	На диво, у мене все гаразд.
+Of course I'm tense for when they return,	Звісно, я напружена через те, що вони повернуться,
+but, as always, I'll win.	але, як завжди, я переможу.
+Then the poor crew will cry again	Тоді бідолашна команда знову плакатиме
+I just can't calm myself down after a fight.	Я просто не можу заспокоїтися після бійки.
+What? Oh, it's you.	Що? О, це ти.
+Those hillbillies came back again!	Ті селюки знову повернулися!
+I'm going to kill them!	Я їх повбиваю!
+It's good to look at flowers from abroad~	Добре милуватися чужоземними квітами~
+Do all flowers from the warm parts of the world smell so nice?	Невже всі квіти з теплих країв так гарно пахнуть?
+Darn it! Have you come for more?!	Трясця! Ти прийшов по ще?!
+Oh. It's you?	О. Це ти?
+I'm really depressed right now.	Мені зараз дуже сумно.
+- Diwata reached her hands out as if expecting something. -	- Diwata простягнула руки, ніби чогось чекаючи. -
+Give the Bouquet.	Віддати букет.
+Hold her hand.	Узяти її за руку.
+What do you think you're doing?!!??!?!!	Що це ти робиш?!!??!?!!
+Arghhhh - I have enough creeps around here, thank you!!	А-а-а-а — мені тут і так вистачає покидьків, дякую!!
+What? You want me to wave?	Що? Хочеш, щоб я помахала?
+You didn't bring it?	Ти не приніс?
+You didn't?!?	Не приніс?!?
+Arghhh you just can't trust anybody! Anybody!	А-а-а, нікому не можна довіряти! Нікому!
+... Oh... Just as I thought!	... О... Так я й думала!
+My only happiness, my only peace of mind..!	Моє єдине щастя, мій єдиний спокій..!
+Flowers from abroad~!	Квіти з-за моря~!
+-Diwata seems to feel better. The atmosphere shifts to a more refreshing ambience.-	-Diwata, схоже, полегшало. Атмосфера стає свіжішою.-
+Tell Pedro the Sailor!	Скажи моряку Pedro!
+Diwata will be a goddess of sea, so set sail in my generosity.	Diwata буде богинею моря, тож вирушайте в плавання з моєї ласки.
+Welcome to Baryo, stranger.	Ласкаво просимо до Baryo, чужинцю.
+I am the soul guidance, protector of people and souls here at Baryo.	Я провідник душ, захисник людей і душ тут, у Baryo.
+So, I'm a good leader Kiko in Mumbaki.	Тож я — добрий ватажок Kiko in Mumbaki.
+Give Cast-Iron Caldron.	Віддати Cast-Iron Caldron.
+Request Purification Ritual.	Попросити обряд очищення.
+Exchange Jellopy for gold.	Обміняти Jellopy на золото.
+What cauldron?	Який казан?
+As far as I know, you're not the one bringing it.	Наскільки я знаю, його приносиш не ти.
+Poor thing.	Бідолаха.
+do not live a life of lies.	не живи брехнею.
+Baryo is not a great place for smithy work.	Baryo — не найкраще місце для ковальства.
+So we always ask a favor to the forge of Malaya.	Тож ми завжди просимо про послугу кузню Malaya.
+Bakonawa does not like loud noises.	Bakonawa не любить гучних звуків.
+That's why we beat the sturdy Cast Iron Cauldrons.	Тому ми й б'ємо в міцні Cast Iron Cauldron.
+The Spiritual Protection is proof that I've got my cauldron,	Духовний оберіг — доказ того, що я отримав свій казан,
+so deliver it well. Okay? Good.	тож доправ його як слід. Гаразд? Добре.
+Oh, must be the cauldron I ordered.	О, мабуть, це казан, який я замовляв.
+But, where is it?	Але де він?
+Are you mocking me?!	Ти з мене знущаєшся?!
+Yes, excellent!	Так, чудово!
+Very Good.	Дуже добре.
+We can aggravate the Bakonawa more with this.	З цим ми ще більше розлютимо Bakonawa.
+I'll give you this for the cauldron.	Ось тобі за казан.
+I hear you're having some trouble with souls?	Я чув, у тебе клопіт із душами?
+Take this. It will help you.	Візьми. Це тобі допоможе.
+The only purification needed in this village is Vantai's food.	Єдине очищення, потрібне в цьому селі, — це їжа Vantai.
+There are no rituals where an outsider, like yourself, can take part in.	Немає обрядів, у яких може брати участь чужинець, як ти.
+Vantai must be hungry.	Vantai, мабуть, голодний.
+Go give it to him.	Іди віддай йому.
+Quickly now.	Мерщій.
+Purification of the bones the Guard Dog Vantai needs to gnaw on?	Очищення кісток, які має гризти Сторожовий пес Vantai?
+My work here just gets better and better.	Моя робота тут стає дедалі кращою.
+Go into the forest and fetch me ^4d4dff10 Evil Spirit Bones^000000 and ^4d4dff10 Holy Waters^000000 for the purification ritual.	Іди в ліс і принеси мені ^4d4dff10 Evil Spirit Bone^000000 і ^4d4dff10 Holy Water^000000 для обряду очищення.
+I'll do the ritual myself.	Обряд я проведу сам.
+Bones from the animals of this forest all have bad spirits within.	У кістках тварин цього лісу сидять злі духи.
+Of course it cannot be helped due to the malignant spirits flailing about...	Звісно, нічого не вдієш, коли довкола шаленіють лихі духи...
+You do this and do this here and there and...	Робиш ось так, і ось так, і тут, і там, і...
+There. The evil spirit has left and the bone is so pure that you can just chew on it.	Ось. Злий дух вийшов, і кістка така чиста, що її можна просто гризти.
+Now, take this back to Dong the Guard.	Тепер віднеси це вартовому Dong.
+Vantai will become stronger after eating this purified Evil Spirit Bone.	Vantai стане сильнішим, з'ївши цю очищену Evil Spirit Bone.
+Moreover, holding on to Evil Spirit Bones will only do you harm,	До того ж тримати при собі Evil Spirit Bone лише шкідливо,
+so I'll take them all to purify.	тож я заберу їх усі на очищення.
+Oh no you don't!	Ой ні, не смій!
+Don't you dare!	Не смій!
+Hi there!	Привіт!
+Welcome to Baryo.	Ласкаво просимо до Baryo.
+You're job seems so hard~	У тебе така важка робота~
+Guard Dog Vantai	Сторожовий пес Vantai
+Not at all. I just watch who comes and goes from here.	Аж ніяк. Я лише стежу, хто сюди приходить і йде.
+Travelers are the ones who go through more hardship.	Мандрівникам доводиться значно важче.
+Vantai is a nice dog.	Vantai — гарний пес.
+He's probably stronger than you.	Він, мабуть, сильніший за тебе.
+No offense, but	Без образ, але
+you look weaker than the original owners of the bones Vantai chews on.	ти здаєшся слабшим за колишніх власників кісток, які гризе Vantai.
+That means just about as strong as me!	Тобто приблизно такий самий сильний, як я!
+Ha ha ha ha ha ha ha!	Ха-ха-ха-ха-ха-ха-ха!
+The bones you brought Vantai gave him a feast.	Кістки, які ти приніс, улаштували Vantai бенкет.
+He'll be full and merry for a while now.	Тепер він якийсь час буде ситий і веселий.
+Nobody can beat Vantai in recon around here.	У розвідці тут ніхто не зрівняється з Vantai.
+Though it is not nice to say a person is lesser than a dog,	Хоч і негарно казати, що людина гірша за собаку,
+but there are some who are lesser.	але дехто таки гірший.
+Vantai?	Vantai?
+Always the same.	Завжди однаковий.
+Now that you mention it, it's almost time for him to get hungry.	До речі, йому якраз час зголодніти.
+Of course, he eats normal dog food, but he can't go without those.	Звісно, він їсть звичайний собачий корм, але без тих не може.
+You know what I mean, right?	Ти ж розумієш, про що я, так?
+Smirk...	*Посміхається*...
+Me and Vantai are always waiting	Ми з Vantai завжди чекаємо
+for the hero to get us some Evil Spirit Bones from the forest.	героя, що принесе нам Evil Spirit Bone з лісу.
+What I'm saying is that, to be a good guard dog, he must be able to stand ground against evil spirits.	Я кажу, що для доброго сторожового пса треба вміти встояти проти злих духів.
+For that he needs to eat Evil Spirit Bones, but it must be purified before he can eat them.	Для цього йому треба їсти Evil Spirit Bone, але перш ніж їсти, їх треба очистити.
+You can get Evil Spirit Bones from monsters or animals in the forest.	Evil Spirit Bone можна здобути з монстрів чи тварин у лісі.
+Kiko in Mumbaki will purify them for you.	Kiko in Mumbaki очистить їх для тебе.
+Kiko in Mumbaki asked for 10 Purified Spirit Bones.	Kiko in Mumbaki просив 10 Purified Spirit Bone.
+He needs to have at least 10 at a time. Which of course does not last a day...	Йому потрібно щонайменше 10 за раз. І цього, звісно, не вистачає й на день...
+Hey, Vantai will love these!	Агов, Vantai це сподобається!
+It's all in good condition...	Усе в доброму стані...
+An evil bone purified through holy ritual...	Лиха кістка, очищена святим обрядом...
+This is the perfect dog food!!	Це ідеальний собачий корм!!
+Now he can sense and detect evil spirits,	Тепер він може чути й виявляти злих духів,
+and since he ate purified ones, he'll get the ability to eradicate them.	а оскільки він з'їв очищені, то здобуде здатність їх викорінювати.
+I bet he's the strongest living thing in the village now.	Б'юся об заклад, тепер він найсильніша жива істота в селі.
+Of course not me. I mean Vantai.	Звісно, не я. Я про Vantai.
+This is your reward.	Ось твоя винагорода.
+It would be very nice if you could help us again tomorrow.	Було б дуже добре, якби ти допоміг нам і завтра.
+Vantai is not only a guard dog, but he's also a great detector and recon scout.	Vantai не лише сторожовий пес, а ще й чудовий шукач і розвідник.
