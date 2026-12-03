@@ -96057,3 +96057,303 @@ brought everthing.	приніс усе.
 I was just about to	Я вже збирався
 give up on you, so	махнути на тебе рукою, тож
 consider yourself lucky!	вважай, що тобі пощастило!
+You won't have to	Тобі не доведеться
+wait long to see	довго чекати, щоб побачити
+my great invention!	мій великий винахід!
+^4D4DFF5 Steel^000000! Do you think	^4D4DFF5 Steel^000000! Думаєш,
+I'm doing this for fun?!	я роблю це заради розваги?!
+Here you are...	Ось, тримай...
+Well, I don't know	Що ж, не знаю,
+if you appreciate	чи цінуєш ти
+inventions, but this	винаходи, але це
+is a Tactile Extendable	Тактильний розсувний
+Clamp-Release Mechanism!	механізм захвату-відпускання!
+Tack... What...?	Такт... Що...?
+You can use this to pick	Цим можна підбирати
+things up. From a distance.	речі. На відстані.
+Anyway, when you get back	Хай там як, коли повернешся
+to Zabaroo, let me him know	до Забару, скажи йому,
+that he doesn't owe me	що він мені більше нічого
+anything anymore. He'll...	не винен. Він...
+He'll know what I mean...	Він зрозуміє, про що я...
+It's a ''Tactile Extendable	Це «Тактильний розсувний
+Clamp-Release Mechanism.''	механізм захвату-відпускання».
+What's so hard to understand	Що тут незрозумілого?
+about that? Hmpf! I know!	Пф! Я знаю!
+It must be the educational	Це все система
+system! They're to blame!	освіти! Це вона винна!
+Hey, employees only beyond this point!	Гей, далі лише для персоналу!
+Geez, don't we have a sigh that says that?	Ох, хіба в нас немає таблички з цим написом?
+Hey, employees only	Гей, далі лише
+beyond this point!	для персоналу!
+Geez, don't we have	Ох, хіба в нас немає
+a sign that says that?	таблички з цим написом?
+I've brought these...	Я приніс оце...
+You're sorry,	Тобі шкода,
+I get it. Ummm...	я зрозумів. Е-е...
+Aren't you leaving?	Ти не йдеш?
+Huh? What's this name	Га? Що це за
+tag? Zabaroo? Wait a sec...	бейдж? Забару? Стривай...
+You're definitely not him!	Ти точно не він!
+I'm here on his behalf.	Я тут від його імені.
+Ah, I get it. Zabaroo's	А, ясно. Спина
+back has really been	Забару останнім часом
+bothering him lately.	його дуже турбує.
+Okay, we can bend the	Гаразд, у такій ситуації можна
+rules a bit in this situation.	трохи порушити правила.
+Bring those rocks over	Віднеси те каміння
+to Bahed over there.	Бахеду он туди.
+He'll take care of them.	Він ними займеться.
+Hetarium ...	Хетаріум ...
+What's so special about	Що в ньому такого
+it? I mean, it looks just like	особливого? Тобто він виглядає точнісінько як
+Iron Ore. Why the hell is	Iron Ore. Чому ж це, в біса,
+it like classified info?	наче секретна інформація?
+I wish I could return to	Хотів би я повернутися до
+Rekenber Headquarters...	штабу Rekenber...
+I hate being stuck here	Ненавиджу стирчати тут,
+gathering silly rocks in	збираючи дурнувате каміння
+the middle of nowhere.	посеред нізвідки.
+lately, I've been feeling so weak...	останнім часом я почуваюся таким слабким...
+I heard the guy before me had to quit because he also started feeling weak.	Я чув, що мій попередник мусив звільнитися, бо теж почав слабшати.
+It couldn't be...	Не може бути...
+It couldn't be because of this 'Hetarium'...	Невже це через цей «Хетаріум»...
+That's just plain crazy...	Це просто божевілля...
+Oh, you got the rocks?	О, ти приніс каміння?
+You brought them for Zabaroo?	Ти приніс його для Забару?
+Oh, how is he doing? I hear	О, як він? Я чув,
+he threw out his back.	він зірвав спину.
+He still hurts.	Йому досі боляче.
+Oh no... I'm so sorry	О ні... Мені так шкода
+to hear that. I hope he	це чути. Сподіваюся, йому
+feels better soon. Anyway,	скоро покращає. Хай там як,
+why don't you bring the	чому б тобі не принести
+rocks over here?	каміння сюди?
+Let me confirm Zabaroo's	Дай-но підтверджу норму
+quota for today. Ah, and	Забару на сьогодні. А, і
+don't worry, we pay him	не хвилюйся, ми регулярно платимо йому
+for his quotas regularly.	за виконані норми.
+I have a question...	У мене питання...
+Hm? What'd you want	Гм? Що ти хотів
+to know? I can't say that	знати? Не можу сказати, що
+I know everything, but	знаю все, але
+I'll try my best to tell you	постараюся розповісти,
+what I know. I mean,	що знаю. Тобто
+you helped Zabaroo, so...	ти ж допоміг Забару, тож...
+What's this Hetarium??	Що це за Хетаріум??
+Well, it hasn't been that	Ну, не так уже й
+long since these rocks	давно ці камені
+attracted attention outside	привернули увагу за межами
+of town. Before all this,	міста. До цього
+the townspeople just	городяни просто
+made carvings out of them.	вирізали з них фігурки.
+Then, all of a sudden,	А потім раптом
+these people from--I guess	ці люди з-- мабуть,
+it was Schwaltzvalt--came	це був Schwaltzvalt-- прийшли
+and bought a lot of these	й скупили багато цього
+stones. Later, they even built	каміння. Згодом вони навіть збудували
+this factory to process them!	цю фабрику для їх обробки!
+Oh, they tried using machines	О, вони пробували видобувати
+to harvest these stones, but	ці камені машинами, але
+they all broke down too soon.	всі вони надто швидко ламалися.
+That's why they hired people	Тому вони найняли людей
+in Veins to collect them.	у Veins збирати їх.
+I'm not sure many people	Не певен, що багато хто
+know who owns this factory.	знає, кому належить ця фабрика.
+Maybe it's Rekenber? Yes,	Може, Rekenber? Так,
+I saw one of their corporate	я бачив, як один із їхніх корпоративних
+airships come to town, so	дирижаблів прилетів до міста, тож
+I think it might be them.	думаю, це можуть бути вони.
+How do they use Hetarium??	Як вони використовують Хетаріум??
+I'm not really sure. I just	Не дуже певен. Я просто
+happened to overhear some	випадково підслухав, як дехто
+of the higher ups mention	з начальства згадував
+something about hearts?	щось про серця?
+Pieces of hearts? Doesn't	Шматки сердець? Для мене
+make any sense to me.	це не має жодного сенсу.
+All I gathered was that	Я зрозумів лише, що
+they were using the stones	вони використовують каміння,
+to build a machine related	щоб збудувати машину, пов'язану
+to those hearts. That's	з тими серцями. Це
+all I know. Anyway, please	все, що я знаю. Хай там як, будь ласка,
+leave the stones over there~	залиш каміння он там~
+Everyday I feel	Щодня я почуваюся
+weaker and weaker...	дедалі слабшим...
+Could this be chronic	Невже це синдром хронічної
+fatigue syndrome? Ugh...	втоми? Ох...
+What the heck are these rocks?	Що це в біса за каміння?
+They're ordinary stones, aren't they?	Це ж звичайні камені, так?
+They don't pay me enough here...	Мені тут недостатньо платять...
+is it? I don't... Where...?	так? Я не... Де...?
+He's got to be around here	Він має бути десь
+somewhere, I think...	тут, мабуть...
+Oh, it's just...	О, це просто...
+Some guy sent me on a	Один тип доручив мені
+delivery errand, but I can't	доставку, але я не можу
+find the recipient. He said	знайти одержувача. Він сказав,
+that I can't miss him, but	що я його не пропущу, але
+I still can't figure it out.	я досі не можу збагнути.
+I should have asked for	Треба було спитати
+the exact location. I mean,	точне місце. Тобто,
+if I don't find him, then I'll	якщо я його не знайду, то
+never get paid for doing	мені ніколи не заплатять за
+this delivery. ^333333*Sigh*^000000	цю доставку. ^333333*Зітхання*^000000
+Sounds tough. Good luck!	Звучить важко. Щасти!
+Thanks. I think	Дякую. Здається,
+I just might need it.	мені це знадобиться.
+Where could this guy	Де ж може бути цей
+be? If he's expecting	тип? Якщо він чекає на
+a delivery, he should	доставку, мав би
+make himself easy to find...	зробити так, щоб його було легко знайти...
+Yeah, sure, it'd be great	Так, звісно, було б чудово,
+if you could help me. Let's	якби ти мені допоміг.
+see, I need to deliver this	Отже, мені треба доставити цей
+letter to a bard named...	лист барду на ім'я...
+It was... Ah, ^FF0000Lasda Midar^000000!	Це був... А, ^FF0000Ласда Мідар^000000!
+I've looked everywhere	Я шукав по всьому
+in town for someone that	місту когось, хто
+looks like a Bard, but I'm	схожий на Bard, але
+not having any luck. If you	мені не щастить. Якщо
+find him, would you tell me?	знайдеш його, скажеш мені?
+I still haven't	Я досі не
+found Lasda Midar.	знайшов Ласду Мідара.
+Would you let me know	Повідомиш мені,
+if you find him so that	якщо знайдеш його, щоб
+I can deliver his letter?	я міг доставити йому листа?
+Lasda Midar...	Ласда Мідар...
+could that guy be?	хто ж це може бути?
+Wow, did you really	Ого, ти справді
+find Lasda Midar?	знайшов Ласду Мідара?
+Why couldn't I find him?	Чому я не зміг його знайти?
+Anyway, thank you so much	Хай там як, щиро дякую
+for your help. I thought I was	за допомогу. Я думав, що
+going to fail my delivery!	провалю доставку!
+He asked me to give you this.	Він попросив передати тобі це.
+Hey, alright! Thanks	Гей, чудово! Дякую
+for the cash! Heh heh~	за гроші! Хе-хе~
+Nice day out, isn't it?	Гарний день, правда?
+Hello there, isn't today	Привіт, хіба сьогодні
+such a wonderful day?	не чудовий день?
+Nice weather always	Гарна погода завжди
+inspires the poet in me,	надихає поета в мені,
+and I can't seem to stop	і я не можу перестати
+singing my heart out~	співати від щирого серця~
+Making my heart	Від тебе моє серце
+beat like... Like it's	б'ється... Наче
+going too fast. My heart's	надто швидко. Моє серце
+racing... And you're at the	мчить... А ти на
+finish line--Love Champion!	фініші — Чемпіон кохання!
+Oh? Don't stare at me	О? Не дивись на мене
+like that, you're making	так, я червонію.
+me blush. Did you need to	Ти хотів зі мною про щось
+talk to me or something?.	поговорити?.
+Are you ^ff0000Lasda Midar^000000?	Ви ^ff0000Ласда Мідар^000000?
+Oh, that's alright.	О, нічого.
+Girl, I'll laugh at all your	Дівчино, я сміятимуся з усіх твоїх
+jokes, and agree with yourv	жартів і погоджуся з твоєю
+politics~ You're hot! But	політикою~ Ти гаряча! Але
+baby, you're dumb as bricks~	крихітко, ти дурна як пробка~
+Oh? Oh, yes, that's me.	О? О, так, це я.
+I'm here to deliver this to you.	Я приніс вам оце.
+Ah! He must have finally	А! Він нарешті його
+sent it. Would you please	надіслав. Чи не
+give me a second? Let's see...	дасте мені секунду? Подивимося...
+^3355FFLasda opened the letter	^3355FFЛасда розгорнув листа
+and started reading it.^000000	й почав читати.^000000
+Ah, I'm sorry for	А, перепрошую, що
+making you wait.	змусив вас чекати.
+Here, please give	Ось, будь ласка, передайте
+this money to that	ці гроші тому
+kid that was supposed	хлопцеві, що мав
+to come find me here.	мене тут знайти.
+I'd like you to come	Я хотів би, щоб ви прийшли
+talk to me again later	поговорити зі мною ще раз пізніше,
+if you have the time	якщо матимете час
+See you around~	До зустрічі~
+^3355FFLasda seems to be	^3355FFЛасда, здається,
+lost in deep thought.^000000	глибоко замислився.^000000
+Oh good, you came back!	О, добре, ви повернулися!
+Thanks for delivering that	Дякую, що доставили того
+letter for me. Listen, you	листа для мене. Слухайте, ви
+mind listening to me for	не проти трохи мене
+a bit? I want to ask you	вислухати? Я хочу попросити вас
+for your help with something.	допомогти мені з одним ділом.
+You see, the letter you	Розумієте, лист, який ви
+brought me was from my old	принесли, був від мого давнього
+best friend. I haven't heard	найкращого друга. Я давно
+from him for a while, so	не мав від нього звісток, тож
+I was pretty worried...	дуже хвилювався...
+Vitre said in his letter	Вітре написав у своєму листі,
+that he's in jail under	що він у в'язниці за
+false charges so he wants	неправдивими звинуваченнями й хоче,
+me to help him out. However,	щоб я йому допоміг. Однак
+there isn't much I can do.	я мало що можу зробити.
+Do you think you can help him?	Як думаєте, ви змогли б йому допомогти?
+I guess the best thing	Гадаю, найкраще, що
+to do for now is to find	можна зараз зробити, — знайти
+my friend in a prison in	мого друга у в'язниці в
+^FF0000Morroc^000000, and see what	^FF0000Morroc^000000 і подивитися, що
+you can do to help him..	можна зробити, щоб йому допомогти..
+I... I guess...	Я... Гадаю...
+You must not be	Ви, мабуть, теж не
+able to help him too...	можете йому допомогти...
+must already be busy	мабуть, уже зайняті
+doing something else.	чимось іншим.
+Well, I understand...	Що ж, розумію...
+I still can't believe	Досі не можу повірити,
+Vitre is being held	що Вітре тримають
+in prison in Morroc. I mean,	у в'язниці в Morroc. Тобто
+what could have happened?	що могло статися?
+I hope you can help him...	Сподіваюся, ви зможете йому допомогти...
+He was arrested because	Його заарештували, бо
+he's suspected of espionage?	підозрюють у шпигунстві?
+That doesn't make any sense.	Це не має жодного сенсу.
+^ff0000Krieg^000000 told me that.	Мені це сказав ^ff0000Кріг^000000.
+Krieg? Do you mean Krieg	Кріг? Ви маєте на увазі Кріга
+Laje Mandi? I know him quite	Лахе Манді? Я його досить
+well, actually. Let me write	добре знаю. Дозвольте написати
+you a letter or recommendation.	вам рекомендаційного листа.
+Hopefully, it'll be enough to	Сподіваюся, цього вистачить, щоб
+let you enter the prison.	вас пустили до в'язниці.
+Hurry and go bring	Поспішіть і віднесіть
+my letter to Krieg.	мого листа Крігу.
+I wonder what happened...	Цікаво, що сталося...
+There must be some kind	Мабуть, сталося якесь
+of weird misunderstanding.	дивне непорозуміння.
+He really asked you	Він справді попросив вас
+to break him out of jail?	визволити його з в'язниці?
+Well, I know that's a morally	Що ж, знаю, це морально
+hazy area, but I hope that	сумнівно, але сподіваюся, що
+you do your best to help Vitre.	ви зробите все, щоб допомогти Вітре.
+Thanks for offering	Дякую, що зголосилися
+to help me out. I still	мені допомогти. Я досі
+can't believe Vitre had	не можу повірити, що Вітре
+the gall to just break	наважився просто втекти
+out of prison, though...	з в'язниці...
+I still can't do	Я досі нічим не можу
+anything to help him,	йому допомогти,
+so please do what you	тож, будь ласка, зробіть, що
+can to take care of him	можете, щоб подбати про нього
+for me. I really appreciate it.	замість мене. Я дуже вам вдячний.
+Ah, you're back. I'm sure	А, ви повернулися. Певен,
+you have a lot to ask me	у вас зараз багато питань
+right now. You deserve to	до мене. Ви заслуговуєте
+know that everything I asked	знати, що все, про що я просив
+you to do was part of a plan	вас, було частиною плану,
+to confirm Vitre's guilt.	щоб підтвердити провину Вітре.
+We arrested him once	Ми заарештували його, щойно
+we learned that he was	дізналися, що він
+an Arunafeltz spy, but we	шпигун Arunafeltz, але ми
+couldn't punish him since	не могли його покарати, бо
+we lacked concrete proof.	нам бракувало конкретних доказів.
+That's why we allowed	Тому ми дозволили
+him to escape: we planned	йому втекти: ми планували
+on following him to get the	стежити за ним, щоб отримати
+proof that we needed. Our	потрібні нам докази. Нашій
+sting was even able to round	операції навіть вдалося схопити
+up all of his compatriots!	всіх його спільників!
+I'm sorry for keeping	Перепрошую, що тримав
+you in the dark, but it was	вас у невіданні, але це було
+essential to the plan. We	необхідно для плану. Ми
+couldn't have done it without	не впоралися б без
+your help. Please take this	вашої допомоги. Будь ласка, візьміть це
