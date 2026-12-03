@@ -53171,3 +53171,603 @@ I still think my village	я до сих пор считаю свою деревню
 is magnificient and beautiful.	величественной и красивой.
 Wouldn't you agree with me?	Разве ты не согласен?
 [Mali the Spicy]	[Мали Острая]
+Hello, there!	Здравствуйте!
+I am called Mali the Spicy.	Меня зовут Мали Острая.
+All of my dishes always amaze	Все мои блюда всегда удивляют
+my customers with their tempting scents and deep flavors.	клиентов соблазнительным ароматом и глубоким вкусом.
+I am especially proud of my	Особенно я горжусь своим
+^3131FFTom Yum Goong^000000, which is the	^3131FFТом Ям Кунг^000000, лучшим
+best in the village. I suppose	в деревне. Наверное, моя
+it's my fate to cook the greatest Tom Yum Goong ever.	судьба — готовить лучший Том Ям Кунг на свете.
+You want me to cook	Хочешь, чтобы я приготовила
+Tom Yum Goong for you,	тебе Том Ям Кунг,
+Honestly, I've been really	Честно говоря, я очень
+busy ever since I opened this restaurant. If you really wish to taste my Tom Yum Goong, would	занята с тех пор, как открыла этот ресторан. Если правда хочешь попробовать мой Том Ям Кунг, не
+you do something for me?	сделаешь ли кое-что для меня?
+Eh... I dunno.	Э... Не знаю.
+First, would you get	Сначала, не принесёшь ли
+Tom Yum Goong for me? I'll need some ^CE0000Shrimps^000000, ^CE0000Chiles^000000 and ^CE0000Lemons^000000.	продуктов для Том Ям Кунг? Мне понадобятся ^CE0000Shrimp^000000, ^CE0000Chile^000000 и ^CE0000Lemon^000000.
+Remember, Shrimp is the main ingredient of this dish. So, the fresher the Shrimp, the tastier your food will be.	Помни, креветки — главный ингредиент этого блюда. Так что чем свежее креветки, тем вкуснее блюдо.
+Where can I find them?	Где их найти?
+I expected you	Я так и знала, что ты
+to ask me that.	это спросишь.
+For Shrimps, look around	Креветок поищи
+the beach. You should see	на пляже. Там их
+a lot of them there.	должно быть много.
+However, you might have a hard time finding them since you haven't done that before. So just buy some Shrimp from the guy who sells	Однако тебе может быть трудно их найти, потому что ты раньше этого не делал. Так что просто купи креветок у парня, который продаёт
+the freshest Shrimp around.	самые свежие креветки в округе.
+If you mention	Если упомянешь
+my name, that guy	моё имя, тот парень,
+might give you a discount.	может, даст скидку.
+His name is ^3131FFThongpool^000000.	Его зовут ^3131FFТхонгпул^000000.
+He will be somewhere around the village selling Shrimps. Go and ask him to give you 20 Shrimps to cook Tom Yum Goong.	Он где-то в деревне продаёт креветки. Иди и попроси у него 20 креветок для Том Ям Кунг.
+I understand this might be difficult to do, but it's worth	Понимаю, это может быть сложно, но стоит
+a try if you really want to taste the best Tom Yum Goong.	попробовать, если правда хочешь попробовать лучший Том Ям Кунг.
+What's wrong with these Shrimp?	Что с этими креветками?
+They all have these scratches and rips in them! I can't believe Thongpool sold such bad Shrimp	Все в царапинах и разрывах! Не верится, что Тхонгпул продал такие плохие креветки
+to his customers!	своим клиентам!
+I'm so sorry, but	Мне очень жаль, но
+I can't cook the best	я не могу приготовить лучший
+Tom Yum Goong with	Том Ям Кунг из
+these Shrimp.	этих креветок.
+I know it's an inconvenience, but would you go back to Thongpool	Знаю, это неудобно, но не вернёшься ли к Тхонгпулу
+and ask him to give you the freshest Shrimp to cook the best	и не попросишь самых свежих креветок, чтобы приготовить лучший
+Tom Yum Goong?	Том Ям Кунг?
+Ah, you came back!	А, ты вернулся!
+Now, let me see what	Теперь посмотрим, что
+you've brought. Hmm...	ты принёс. Хм...
+These are...	Это...
+The freshest Shrimp that	Самые свежие креветки, которые
+I've been looking for! Well done~	я искала! Молодец~
+With these big and fresh Shrimp,	С этими большими и свежими креветками
+I can cook the best Tom Yum Goong for you! Thank you so much!	я смогу приготовить тебе лучший Том Ям Кунг! Огромное спасибо!
+It will be a perfect food with the natural sweetness of the Shrimp, the sourness of Lemons and a little bit of fish sauce!	Это будет идеальное блюдо с естественной сладостью креветок, кислинкой лимонов и каплей рыбного соуса!
+Oh... Right.	О... Точно.
+But we only have Shrimp.	Но у нас только креветки.
+Now, I want you to bring	Теперь я хочу, чтобы ты принёс
+me some ^CE0000Lemons^000000.	мне ^CE0000Lemon^000000.
+Where can I find Lemons?	Где найти лимоны?
+I hate sour food. I'd better quit!	Ненавижу кислое. Лучше брошу это!
+A few days ago, I saw a good	Несколько дней назад, гуляя, я видела
+Lemon tree while taking a walk.	хорошее лимонное дерево.
+But this tree belongs to an ordinary man who's not a Fruit Merchant.	Но то дерево принадлежит обычному человеку, а не Торговцу Фруктами.
+I'm not sure whether	Не уверена,
+or not he'd sell Lemons	продаст ли он тебе
+to you, but you can try,	лимоны, но попробовать можно,
+What a stupid...!	Какой глупый...!
+If you quit just because you really hate sour flavors, you must not be that eager to have my Tom Yum Goong!	Если ты бросаешь лишь потому, что ненавидишь кислое, тебе, наверное, не так уж и хочется моего Том Ям Кунг!
+Once you taste my	Как только попробуешь мой
+Tom Yum Goong, you'll	Том Ям Кунг, ты
+regret what you just said!	пожалеешь о сказанном!
+What did you do	Что ты сделал
+with the Shrimps?	с креветками?
+You didn't eat them	Ты ведь не съел их
+on the way here, did you?	по дороге сюда, правда?
+Make sure you ask	Обязательно попроси
+Mr. Thongpool to give	господина Тхонгпула дать
+you 20 Shrimps.	тебе 20 креветок.
+Now hurry~	А теперь быстрее~
+You think these are	Думаешь, это
+the best quality Lemons?	лимоны лучшего качества?
+Take a closer look!	Присмотрись внимательнее!
+The skin of these	Кожуре этих
+Lemons lack luster	лимонов не хватает блеска,
+and they don't even smell	и они даже не пахнут
+fresh! They're just	свежестью! Это просто
+common Lemons!	обычные лимоны!
+Welcome back!	С возвращением!
+Wow, you came back	Ого, ты вернулся
+really fast! Okay, let me	очень быстро! Ладно, дай
+see the Lemons	посмотреть на лимоны,
+you brought?	которые ты принёс?
+Wow, great!	Ого, отлично!
+These are really fresh Lemons!	Это правда свежие лимоны!
+How could you bring all of these by yourself? Thanks for your trouble~	Как ты сам всё это принёс? Спасибо за хлопоты~
+Now, you should go buy	Теперь тебе нужно купить
+some ^CE0000Chiles^000000 and some	^CE0000Chile^000000 и некоторые
+other materials in the Market.	другие продукты на Рынке.
+When you talk	Когда заговоришь
+to the Merchants	с Торговцами
+in the Market, they	на Рынке, они
+will know what you want.	поймут, что тебе нужно.
+Okay, I'll be right back.	Ладно, я скоро вернусь.
+Ah, I'm tired now. Let me take a rest first...	Ох, я устал. Сначала отдохну...
+See you in a bit~	До встречи~
+It's your call.	Как знаешь.
+But remember...	Но помни...
+The Shrimps might go bad	Креветки могут испортиться,
+while you're taking a rest.	пока ты отдыхаешь.
+What did you	Что ты сделал
+do with Lemons?	с лимонами?
+all on the way here, did you?	все по дороге сюда, правда?
+I'm counting on you	Я рассчитываю, что ты
+to get the best Lemons	достанешь лучшие лимоны
+from the guy that owns that tree.	у хозяина того дерева.
+Somehow, you've got	Так или иначе, ты должен
+to get those high quality	достать те качественные
+Lemons so that I can make	лимоны, чтобы я могла приготовить
+some Tom Yum Goong!	Том Ям Кунг!
+I don't understand...	Не понимаю...
+Where did you get these	Где ты взял эти
+bad ingredients?! Didn't	плохие продукты?! Разве
+I tell you that my	я не говорила, что моему
+requires the best?!	нужно лучшее?!
+I know you've been working hard to do me this favor. I hope you'll put forth that last little bit of effort to finish this.	Знаю, ты старательно работал, чтобы оказать мне эту услугу. Надеюсь, ты приложишь ещё немного усилий, чтобы закончить.
+[Malli the Spicy]	[Мали Острая]
+Please go take a look in the Market. I don't doubt that it will be a good experience. After all, my fantastic Tom Yum Goong is waiting for you!	Пожалуйста, загляни на Рынок. Не сомневаюсь, это будет интересный опыт. В конце концов, тебя ждёт мой фантастический Том Ям Кунг!
+Everything is all set!	Всё готово!
+Before we start, let me	Прежде чем начать, дай
+check the materials.	проверю продукты.
+^CE0000Shrimp^000000, ^CE0000Chiles^000000, ^CE0000Lemons^000000...	^CE0000Shrimp^000000, ^CE0000Chile^000000, ^CE0000Lemon^000000...
+Fish sauce and other little things...	Рыбный соус и другие мелочи...
+Perfect!	Идеально!
+^FF0000*Tuk*^000000	^FF0000*Тук*^000000
+^9C009C*Tup*^000000	^9C009C*Туп*^000000
+^009C00*Puk*^000000	^009C00*Пук*^000000
+^FF0031*Chop chop*^000000	^FF0031*Чик-чик*^000000
+^FF9C00*Tup tup tup*^000000	^FF9C00*Туп-туп-туп*^000000
+^639CFF*Pu pu^000000 -	^639CFF*Пу-пу^000000 -
+- ^9C6300Tup tup^000000 ^006363chook^000000	- ^9C6300Туп-туп^000000 ^006363чук^000000
+^316363Chop chop^000000	^316363Чик-чик^000000
+^FF0000Tup tup tup^000000 ^009C00Pu pu^000000 -	^FF0000Туп-туп-туп^000000 ^009C00Пу-пу^000000 -
+Wah^00009Cah^0000FFahhhh^0063FFaaaahhh^000000!	Ва^00009Cа^0000FFа-а-ах^0063FFа-а-а-ах^000000!
+Here's your	Вот твой
+Tom Yum Goong!	Том Ям Кунг!
+Ah~ This taste,	Ах~ Этот вкус,
+this scent... Yeah.	этот аромат... Да.
+I know I did a good job.	Знаю, я хорошо справилась.
+Do you know what is the secret of Tom Yum Goong? It isn't simply just food. This has the power to heal you, and help you get into better shape.	Знаешь, в чём секрет Том Ям Кунг? Это не просто еда. Он обладает силой исцелять тебя и помогать быть в лучшей форме.
+Because...	Потому что...
+It contains the	Он содержит
+power of God.	силу Бога.
+I'm giving you	Даю тебе
+10 Tom Yum Goong	10 Том Ям Кунг
+free of charge~	бесплатно~
+Thank you for all the trouble that you have been though to get these ingredients. It would make me happy if you shared Tom Yum Goong with your friends.	Спасибо за все хлопоты, через которые ты прошёл, чтобы достать эти продукты. Я буду рада, если ты поделишься Том Ям Кунг с друзьями.
+Share the flavor of Ayotaya, and let them know how beautiful our land is. It was good to see you, take care now~	Поделись вкусом Ayothaya и расскажи им, как прекрасна наша земля. Рада была видеть, береги себя~
+Huh? What did you do with the Chiles? You didn't eat them all on the way here, did you?	А? Что ты сделал с перцем чили? Ты ведь не съел его весь по дороге сюда, правда?
+You seem to be carrying too many things. Why don't you free up some space in your inventory first, and then come back?	Похоже, ты несёшь слишком много вещей. Почему бы тебе сначала не освободить место в инвентаре, а потом вернуться?
+So busy, so busy!	Столько работы, столько работы!
+My customers never get tired of	Мои клиенты никогда не устают от
+the taste of my Tom Yum Goong!	вкуса моего Том Ям Кунг!
+Heh heh heh~!	Хе-хе-хе~!
+- Please enlighten your weight -	- Пожалуйста, уменьши вес -
+[Thongpool]	[Тхонгпул]
+Come adventurers,	Подходите, искатели приключений,
+take a look! I have	взгляните! У меня
+plenty of Shrimp!	полно креветок!
+You're looking for Shrimp,	Ты ищешь креветки,
+aren't you? How many Shrimp	да? Сколько креветок
+do you need? Twenty? Forty?	тебе нужно? Двадцать? Сорок?
+I need Shrimp for Tom Yum Goong.	Мне нужны креветки для Том Ям Кунг.
+Err, they look expensive.	Э-э, они кажутся дорогими.
+Ah! I guess Ms. Mali the Spicy recommended me to you. I guess	А! Наверное, тебя направила госпожа Мали Острая. Наверное,
+that also means you want to buy them in bulk?	это также значит, что ты хочешь купить оптом?
+After all,	В конце концов,
+you'll need a larger	чтобы приготовить Том Ям Кунг,
+amount of Shrimp to	тебе понадобится больше
+cook Tom Yum Goong.	креветок.
+Oh yes, you will need 20 Shrimps for Ms. Mali's Tom Yum Goong.	А, да, для Том Ям Кунг госпожи Мали тебе понадобится 20 креветок.
+I'll even give you a discount:	Я даже дам скидку:
+11,000 zeny for 20 shrimps.	11,000 zeny за 20 креветок.
+I will take them.	Беру.
+I could get 100 Jellopies for that much!	За столько я мог бы купить 100 Jellopy!
+Good, now you have the	Хорошо, теперь у тебя
+freshest Shrimp in this village! It's time for you to go back and ask Ms. Mali to cook them for you.	самые свежие креветки в этой деревне! Пора вернуться и попросить госпожу Мали их тебе приготовить.
+You're carrying too much stuff with you. I don't think you can carry more than what you have right now.	У тебя слишком много вещей. Не думаю, что ты сможешь нести больше, чем у тебя сейчас.
+Well well well...	Ну-ну-ну...
+You might fill your hungry stomach with that many Jellopies but they wouldn't taste as good as my Shrimp!	Может, ты и наполнишь голодный желудок столькими Jellopy, но они не будут такими вкусными, как мои креветки!
+Do you think	Думаешь,
+it's expensive?	это дорого?
+But the fantastic taste	Но фантастический вкус
+of Tom Yum Goong	Том Ям Кунг
+is priceless!	бесценен!
+Mmm...?	М-м-м...?
+Did you need	Тебе нужно
+more Shrimps?	ещё креветок?
+to buy more?	купить ещё?
+The freshest Shrimp you can ever get in this village, and maybe even the world!	Самые свежие креветки, которые только можно достать в этой деревне, а может, и в мире!
+Good, now you have gotten the freshest shrimps in this village!	Хорошо, теперь у тебя самые свежие креветки в этой деревне!
+It's time for you to go back and ask Ms. Mali to cook for you.	Пора вернуться и попросить госпожу Мали тебе приготовить.
+Welcome, welcome!	Добро пожаловать, добро пожаловать!
+I've got the best Shrimp caught in the cleanest waters in the world~!	У меня лучшие креветки, выловленные в самых чистых водах мира~!
+[Mr. Jun]	[Господин Джун]
+You don't need	Тебе ведь не нужно
+more Lemons	снова лимонов,
+again, do you?	правда?
+Give me Lemons, old man!	Дай лимонов, старик!
+Can I have some more Lemons, please?	Можно мне ещё лимонов, пожалуйста?
+Then why don't you taste	Тогда почему бы не попробовать
+the Lemons I gave you last time? They're really sour, but also very delicious!	лимоны, которые я дал тебе в прошлый раз? Они очень кислые, но и очень вкусные!
+What...!?	Что...!?
+What's wrong with you, kid?	Что с тобой, малый?
+What have you done with the	Что ты сделал с
+Lemons I gave you last time?	лимонами, которые я дал тебе в прошлый раз?
+Oh, I am sorry....recently my lemon storage	О, прости....недавно на мою лимонную кладовую
+was attacked by ^3131FF'Leaf Cats'^000000 that are roaming around the Shrine.	напали ^3131FF«Leaf Cat»^000000, которые бродят возле Святилища.
+I wish that I could help you,	Хотел бы я тебе помочь,
+but I don't even have enough lemons for my business.	но мне самому не хватает лимонов для дела.
+If you need lemons, why don't you go hunt them?	Если тебе нужны лимоны, почему бы не пойти на них охотиться?
+Hello, there?	Здравствуйте?
+some help...?	помощь...?
+I need some Lemons.	Мне нужны лимоны.
+Lemons?	Лимоны?
+As you see, I have plenty	Как видишь, на моём дереве
+of Lemons on my tree.	полно лимонов.
+Do you really need some?	Тебе правда нужно?
+Yes, I will pay you.	Да, я заплачу.
+I started growing this Lemon tree as a hobby, but I didn't expect to have such a good harvest of sweet,	Я начал выращивать это лимонное дерево для развлечения, но не ожидал такого хорошего урожая сладких,
+succulent Lemons.	сочных лимонов.
+Did you just say you were	Ты только что сказал, что
+going to pay me for the Lemons?	заплатишь мне за лимоны?
+Oh, you've got me wrong. I don't intend to sell these.	О, ты меня неправильно понял. Я не собираюсь их продавать.
+[Mr. Jun[	[Господин Джун]
+I'm more than willing	Я охотно поделюсь
+to share some of them with	ими с тобой,
+you, but only if you can...	но только если ты...
+Play a small game with me!	Сыграешь со мной в маленькую игру!
+How about that? I've been so bored to death. Even an old man like me needs to enjoy himself!	Как тебе? Мне так скучно до смерти. Даже такому старику, как я, нужно развлекаться!
+Hahahaha~!	Ха-ха-ха-ха~!
+Would you like to try?	Хочешь попробовать?
+Sure, why not!	Конечно, почему бы и нет!
+The game I want us	Игра, в которую я хочу
+to play is an easy	сыграть, — простая
+children's game.	детская игра.
+^660000Rock,	^660000Камень,
+Paper, Scissors!^000000	Бумага, Ножницы!^000000
+Perhaps you've heard	Может, ты слышал
+of it in your land.	о ней в своём краю.
+Nuh-uh, don't look at me like that. I'm an old man, and I want to play this game and re-live my youth	Нет-нет, не смотри на меня так. Я старик, и хочу сыграть в эту игру и немного пережить молодость
+a little bit. You'll understand when you're my age.	снова. Поймёшь, когда будешь моего возраста.
+Alright, if you win	Ладно, если выиграешь
+^3131FF3^000000 out of ^3131FF5^000000 matches,	^3131FF3^000000 из ^3131FF5^000000 партий,
+The Lemons are yours.	лимоны твои.
+As you kids say,	Как говорите вы, молодёжь,
+^990000Let's get eXtreme!^000000	^990000Зажжём по-экстремальному!^000000
+Rock!	Камень!
+Paper!	Бумага!
+Scissors!	Ножницы!
+Hmpf.	Хмпф.
+It's a draw.	Ничья.
+One more time!	Ещё раз!
+Rock! Paper!	Камень! Бумага!
+Yes...!	Да...!
+Oh my God, yes!	Боже мой, да!
+Bah.. !	Ба.. !
+No...!	Нет...!
+Sacrilege!	Святотатство!
+Bwahahaha!	Бва-ха-ха-ха!
+You lose, kid!	Ты проиграл, малый!
+Noooo...!	Не-е-ет...!
+This cannot be!	Не может быть!
+You... won.	Ты... выиграл.
+I'm so exhausted.	Я так устал.
+I guess I can't compete	Наверное, я уже не могу состязаться
+with you youngsters	с вами, молодёжью.
+anymore. Ha ha ha!	Ха-ха-ха!
+As promised,	Как и обещал,
+I shall share some	я поделюсь
+of my Lemons with you.	с тобой лимонами.
+Grab as many as you want!	Бери сколько хочешь!
+^3355FFYou have plucked	^3355FFТы сорвал
+10 Lemons from the tree.^000000	10 лимонов с дерева.^000000
+Looks like you need a lot of them. Oh well, that's fine with me. I had a good time with you.	Похоже, тебе их нужно много. Ну что ж, я не против. Я хорошо провёл с тобой время.
+Don't forget this though:	Но не забывай:
+Don't be selfish, and always share what you have with others. That's one of the most important values for human beings.	Не будь эгоистом и всегда делись тем, что у тебя есть, с другими. Это одна из важнейших ценностей человека.
+Victory is mine!	Победа моя!
+Looks like you won't be getting	Похоже, лимонов ты пока не
+any Lemons for now! But feel free to challenge me anytime!	получишь! Но бросай мне вызов когда угодно!
+Afraid are we?	Боишься, а?
+There's no fooling you:	Тебя не обманешь:
+I'm one of the best at games!	я один из лучших в играх!
+Now what can	Что же мне
+I possibly do	делать со всеми
+with all these	этими
+ask me for help	обращайся ко мне за помощью
+any time, okay?	когда угодно, ладно?
+[Merchant Thongdum]	[Торговец Тхонгдум]
+Hello, there~	Привет~
+ingredients to make	продукты, чтобы приготовить
+I'm selling chiles,	Я продаю перец чили,
+fish sauce, and some	рыбный соус и некоторые
+spices and flavorings	специи и приправы
+you'll need. I'll sell	тебе понадобится. Продам
+it all to you for 2,000 zeny.	всё за 2,000 zeny.
+Thanks, I'll take it.	Спасибо, беру.
+It's a rip-off, man!	Это грабёж, мужик!
+I hope you will enjoy	Надеюсь, тебе понравится
+your Tom Yum Goong~	твой Том Ям Кунг~
+you're carrying	у тебя сейчас
+too much stuff	слишком много
+right now.	вещей.
+I can't give you	Я не могу ничего
+anything if you don't	тебе дать, если у тебя
+have the room to hold it!	нет места!
+Right now, it looks	Сейчас, похоже,
+like you don't have the	у тебя не хватает
+money to buy what you	денег, чтобы купить у меня
+need from me.	нужное.
+Don't say that.	Не говори так.
+My prices are always	Мои цены всегда
+reasonable. I want you to know	разумные. Знай,
+that I'm a respectable Merchant.	что я уважаемый Торговец.
+I thought I provided you	Я думал, что дал тебе
+with enough ingredients, but	достаточно продуктов, но
+now that I think about it, I don't	теперь, как подумать, я не
+know how much Tom Yum Goong	знаю, сколько Том Ям Кунг
+you're making.	ты готовишь.
+buy some more Chilis?	купишь ещё перца чили?
+Fare well~	Пока~
+come again!	приходи ещё!
+Ever try a Chili before?	Пробовал когда-нибудь перец чили?
+[Merchant Thongdom]	[Торговец Тхонгдом]
+Despite its tiny appearance,	Несмотря на крошечный вид,
+it has a very strong flavor. It's also hot and spicy, so you should be careful when you eat one.	у него очень сильный вкус. А ещё он острый и жгучий, так что будь осторожен, когда ешь.
+The people of Ayotaya enjoy sensational food with distinct, spicy flavors. In Ayotayan cuisine, we use things like Chilis, garlic, ginger and cilantro.	Люди Ayothaya любят яркую еду с выраженным острым вкусом. В айотайской кухне мы используем перец чили, чеснок, имбирь и кинзу.
+I'm selling Chilis,	Я продаю перец чили,
+so if you need any,	так что если нужно,
+please come to me~	приходи ко мне~
+[Angelo]	[Анджело]
+Pets went out the village~!!	Питомцы сбежали из деревни~!!
+Gosh... what can I do... ?	Боже... что же мне делать... ?
+The day is not finished yet.	День ещё не закончился.
+You can only help once a day. Hehe.	Помогать можно только раз в день. Хе-хе.
+My pets are in the field outside of the village.	Мои питомцы в поле за деревней.
+Why did they leave? Please find them.	Почему они ушли? Пожалуйста, найди их.
+Oh, thank you. You found all of 3 puppies.	О, спасибо. Ты нашёл всех 3 щенков.
+Thanks a lot.	Огромное спасибо.
+I hope this is useful to you. hoho.	Надеюсь, тебе это пригодится. Хо-хо.
+Are you an adventurer? You came here right on time.	Ты искатель приключений? Ты пришёл как раз вовремя.
+Puppies have been disappearing.	Щенки пропадают.
+And someone said that they saw them out on the field just outside the village....	И кто-то говорил, что видел их в поле прямо за деревней....
+It's pretty difficult and dangerous to find 'em.	Найти их довольно трудно и опасно.
+You have to find ^0000FF3 puppies^000000.	Тебе нужно найти ^0000FF3 щенков^000000.
+[Puppy]	[Щенок]
+bow wow bow wow!!	гав-гав гав-гав!!
+Good. I found all 3 puppies.	Хорошо. Я нашёл всех 3 щенков.
+Now I need to go tell Angelo.	Теперь нужно сказать Анджело.
+Ah... who's a good puppy?	Ах... кто тут хороший пёсик?
+Ok, where are the others?	Ладно, а где остальные?
+bow! wow wow!	гав! гав-гав!
+[Lucia]	[Люсия]
+I'm worried about ^FF0000Strange Hydra^000000's on	Я волнуюсь из-за ^FF0000Strange Hydra^000000 на
+the south beach.	южном пляже.
+I hope some experienced adventurers	Надеюсь, придут помочь
+will come to help.	опытные искатели приключений.
+Have you come here to hunt ^FF0000Strange Hydra^000000s?	Ты пришёл охотиться на ^FF0000Strange Hydra^000000?
+^006400What is happening here?^000000	^006400Что здесь происходит?^000000
+Here, take this ^006400Hydra Ball^000000.	Вот, возьми этот ^006400Hydra Ball^000000.
+Use it to capture a ^FF0000Strange Hydra^8B4513.^000000	Воспользуйся им, чтобы поймать ^FF0000Strange Hydra^8B4513.^000000
+I hope you can do it~!	Надеюсь, у тебя получится~!
+Ah, I misunderstood.	А, я неправильно поняла.
+See you then.	Тогда до встречи.
+One day ^FF0000Strange Hydra^000000s	Однажды сюда пришли ^FF0000Strange Hydra^000000
+came here and surrounded the town.	и окружили город.
+We're not sure what attracted them but some say that it's because of you adventurers.	Мы не знаем, что их привлекло, но некоторые говорят, что это из-за вас, искателей приключений.
+In any case, to contain the ^FF0000Strange Hydra^000000s,	Как бы то ни было, чтобы сдержать ^FF0000Strange Hydra^000000,
+you have to use this specially designed tool a.k.a. a ^8B4513Hydra Ball^000000	нужно воспользоваться этим специальным устройством, то есть ^8B4513Hydra Ball^000000
+If you still have the ^006400Hydra Ball^000000,	Если у тебя ещё есть ^006400Hydra Ball^000000,
+please use it on the ^FF0000Strange Hydra^000000s that	пожалуйста, примени его к ^FF0000Strange Hydra^000000, которых
+you can find at the beach.	можно найти на пляже.
+If you are lucky, the tool will work perfectly.	Если повезёт, устройство сработает безупречно.
+I hope many adventurers	Надеюсь, за это дело возьмётся
+volunteer for this job.	много искателей приключений.
+I really hate Hydra!	Я правда ненавижу Hydra!
+Hello, you really did it!	Привет, у тебя правда получилось!
+I hope you will come	Надеюсь, ты ещё придёшь
+again to help me.	мне помочь.
+Have a nice day~!	Хорошего дня~!
+I'd like to reward you,	Я хотела бы тебя наградить,
+however your bags are full.	но твои сумки полны.
+Please make room and come back!	Пожалуйста, освободи место и возвращайся!
+Did you need another ^006400Hydra Ball^000000?	Тебе нужен ещё один ^006400Hydra Ball^000000?
+I will give you one more.	Я дам тебе ещё один.
+Any problems?	Какие-то проблемы?
+^006400Tell me again what happened^000000	^006400Расскажи ещё раз, что случилось^000000
+Ok, please do me a favor.	Ладно, пожалуйста, сделай мне одолжение.
+I'm so grateful for your help.	Я так благодарна за твою помощь.
+Each ^006400Hydra Ball^000000 is provided ^006400every 24 hours^000000	Каждый ^006400Hydra Ball^000000 выдаётся ^006400раз в 24 часа^000000
+Please come at the appropriate time.	Пожалуйста, приходи в подходящее время.
+Did you come here to hunt ^FF0000Strange Hydra^000000s?	Ты пришёл охотиться на ^FF0000Strange Hydra^000000?
+- You can't start the quest. Please reduce the weight in your inventory. -	- Нельзя начать квест. Пожалуйста, уменьши вес в инвентаре. -
+[Candy Maker]	[Кондитер]
+Yo, do you know a berry called ^FF0000Guarana^000000?	Йо, ты знаешь ягоду под названием ^FF0000Гуарана^000000?
+Guarana is a really special berry raised in a specific area, it relieves physical fatigue, and gives power to the body. It even detoxes waste from the body.	Гуарана — правда особая ягода, растущая в определённой местности, снимает физическую усталость и даёт телу силу. Она даже выводит шлаки из тела.
+I used to sell the candy made of it back in the day.	Когда-то я продавал конфеты из неё.
+I got a prize sometimes every year in the <annual best product contest>. Those were the good 'ol days.	Иногда каждый год получал приз на <ежегодном конкурсе лучшего продукта>. То были хорошие времена.
+Since then, the output of that fruit has reduced and the price has gone up so now candy ingredients were changed to coconuts or other tropical fruits instead. I miss the guarana candy.	С тех пор урожай этого плода уменьшился, а цена выросла, так что ингредиенты конфет заменили на кокосы или другие тропические фрукты. Скучаю по конфетам из гуараны.
+How can I taste this guarana candy?	Как мне попробовать конфету из гуараны?
+Hmm? I already sold out of all my old supply.	Хм? Я уже распродал все старые запасы.
+But if you can find some guarana, I can make it for you.	Но если найдёшь гуарану, я могу тебе сделать.
+How do I find guarana?	Как найти гуарану?
+Will you find the guarana?? Hoooooh~	Ты найдёшь гуарану?? Ху-у-у-ух~
+Can you find it?	Сможешь найти?
+It's probably very expensive.	Она, наверное, очень дорогая.
+Trading isn't my thing. Let me think.	Торговля — не моё. Дай подумать.
+Let me introduce you to someone with whom I used to do guarana business with.	Познакомлю тебя с тем, с кем я когда-то торговал гуараной.
+He might still be dealing it.	Может, он всё ещё ею торгует.
+His name is Cherto.	Его зовут Черто.
+If you can't find him in the city, go to museum.	Если не найдёшь его в городе, иди в музей.
+He's a vain person so he likes to act big.	Он тщеславный, так что любит важничать.
+He's probably wandering in the museum trying to show off to someone for sure.	Наверное, слоняется в музее и непременно перед кем-то красуется.
+Don't you want to try the guarana candy?	Разве не хочешь попробовать конфету из гуараны?
+Those were the good 'ole days...	То были хорошие времена...
+If you want to get the guarana, find Cherto.	Если хочешь достать гуарану, найди Черто.
+Maybe he will be in the museum.	Может, он в музее.
+- The guarana that I had has disappeared. -	- Гуарана, которая была у меня, исчезла. -
+Did you get the guarana?	Ты достал гуарану?
+- You give the guarana to him. -	- Ты отдаёшь ему гуарану. -
+Wow! You have special talent.	Ого! У тебя особый талант.
+It's the best thing I have ever seen so far. Cool~!	Это лучшее, что я до сих пор видел. Круто~!
+Good, let's make the candy~!	Хорошо, делаем конфеты~!
+Long time no see my wonderful guarana candy...	Давно не виделись, моя чудесная конфета из гуараны...
+- hash hash hash hash hash hash -	- шурх-шурх-шурх-шурх-шурх-шурх -
+Look! It's the popular guarana candy.	Смотри! Это популярная конфета из гуараны.
+Try to savor its amazing taste hey~ take it easy. hahaha!!	Попробуй распробовать её удивительный вкус, эй~ не торопись. Ха-ха-ха!!
+Guarana candy. That was the most unique masterpiece in my life for sure!	Конфета из гуараны. Это, безусловно, был самый уникальный шедевр моей жизни!
+Since you helped me, guarana supply has been steadily rising.	С тех пор как ты мне помог, поставки гуараны постоянно растут.
+So, naturally I'm back to making guarana candy.	Так что, конечно, я снова делаю конфеты из гуараны.
+What about it? Wanna buy some?	Ну как? Хочешь купить?
+It's 4000 zeny each.	4000 zeny за штуку.
+Buy a Guarana Candy.	Купить Guarana Candy.
+Here is a delicious guarana candy.	Вот вкусная конфета из гуараны.
+What? You should say before if you don't have money!	Что? Надо было сразу сказать, что у тебя нет денег!
+Even if you are poor, I can't give this away for free.	Даже если ты беден, я не могу отдать это бесплатно.
+Sometimes some people don't like it due to it's arousal effect.	Иногда кому-то она не нравится из-за возбуждающего действия.
+[Cherto]	[Черто]
+Hmm... hey man, you are from outside, aren't you?	Хм... эй, мужик, ты ведь нездешний, да?
+Cherto can figure it out even if it's the first time. You can't trick Cherto.	Черто распознает даже с первого раза. Черто не обманешь.
+Cherto has sharp eyes like an eagle! Hahaha!	У Черто острые глаза, как у орла! Ха-ха-ха!
+Ok, ok. Yes, yes. I see!	Ладно, ладно. Да, да. Понятно!
+Anyway, you arrived in Brasilis but don't know what to do?	Как бы то ни было, ты прибыл в Brasilis, но не знаешь, что делать?
+You don't know how fortunate you are to have found a really proper helper as myself.	Ты и не знаешь, как тебе повезло найти такого настоящего помощника, как я.
+Cherto takes it by your expression that you want to say, ''You are a master!'' Right?	Черто видит по выражению твоего лица, что ты хочешь сказать: «Ты мастер!» Так?
+Cherto, I can read and figure out all at once! That is written in your face!	Черто, я могу прочитать и понять всё сразу! Это у тебя на лице написано!
+Cherto would love to stay here and explain everything to you but he is a busy man.	Черто с радостью остался бы здесь и всё тебе объяснил, но он занятой человек.
+If you have a curious thing to ask to Cherto. Cherto will be kind enough to answer.	Если хочешь что-то спросить у Черто, Черто любезно ответит.
+Guarana?	Гуарана?
+What? Do you want to find a guarana?	Что? Ты хочешь найти гуарану?
+Guarana is only raised in this area, it has a soft inside and is coverd with a light fur.	Гуарана растёт только в этой местности, она мягкая внутри и покрыта лёгким пушком.
+It seems a little bit weird but the flower is really big and smells beautiful.	Она выглядит немного странно, но цветок очень большой и чудесно пахнет.
+A long time ago, guarana was used to relieve desease and thirst. But recently it's getting popular to revitalize body power and increase blood circulation.	Давно гуарану использовали, чтобы облегчить болезни и жажду. Но в последнее время она становится популярной, чтобы восстановить силы тела и улучшить кровообращение.
+Although it has such great effects, Cherto is sorry to inform you that we can't get it anymore.	Хоть у неё и такое чудесное действие, Черто с сожалением сообщает, что достать её уже невозможно.
+Whaaaat??	Чтоо-о-о??
+For a while now, guarana berries haven't been growing here.	Уже какое-то время ягоды гуараны здесь не растут.
+Even if Cherto managed to find one, it will rot quickly.	Даже если Черто удастся найти одну, она быстро сгниёт.
+If only it didn't happen!	Если бы этого не случилось!
+Quiet!!!!!!!!!!!!!!!!	Тихо!!!!!!!!!!!!!!!!
+This story has been forbidden! Someone might be listening to our conversation...	Эта история запрещена! Кто-то может подслушивать наш разговор...
+If Cherto tells you, you might get us into trouble. But you look like you really wanna know so let me give you a tip.	Если Черто тебе расскажет, ты можешь навлечь на нас беду. Но ты, похоже, очень хочешь знать, так что дам подсказку.
+Come closer. Cherto will whisper so nobody can listen in.	Подойди ближе. Черто прошепчет, чтобы никто не услышал.
+A Guarana boy was born.	Родился мальчик гуараны.
+Guarana kid?	Дитя гуараны?
+There was woman who was an expert botanist.	Была женщина, искусный ботаник.
+The woman was really popular to all living creatures.	Эту женщину очень любили все живые существа.
+At around the time her baby was born, she started a guarana farm. For some reason, her brothers were jealous so they destroyed the farm and disappeared.	Примерно тогда, когда родился её ребёнок, она основала ферму гуараны. Почему-то её братья завидовали, так что уничтожили ферму и исчезли.
+That kind of story...	Вот такая история...
+We can't be sure that baby was born in the world but since that time, all guarana in Brasilis disappeared.	Мы не можем быть уверены, что тот ребёнок родился на свет, но с тех пор вся гуарана в Brasilis исчезла.
+Who is the guarana kid?	Кто это дитя гуараны?
+Pedro who is famous as a greedy man?	Педро, известный как жадный человек?
+Meto who can't endure about all the fruits?	Мето, который не может устоять перед фруктами?
+Hovenue who is gloomy?	Ховенуе, который мрачный?
+They might know~!	Они могут знать~!
+What about you?	А ты?
+Will you figure out it? hohohhhhh~	Ты разгадаешь это? Хо-хо-хо-о-о~
+Can you find the guarana kid?	Сможешь найти дитя гуараны?
+Maybe yes? Maybe no?	Может, да? Может, нет?
+Did you find guarana kid?	Ты нашёл дитя гуараны?
+- I tell Cherto about the kid making animal-like sounds. -	- Я рассказываю Черто о ребёнке, который издаёт звуки, как животные. -
+Hoooh. That's unbelivable.	Ху-ух. Невероятно.
+That kid might be a guarana kid. Sure...	Этот ребёнок может быть дитя гуараны. Наверняка...
+According to the story the kid can have conversations with animals.	По преданию, дитя может разговаривать с животными.
+If he can make crying sounds of animals, they might be able to converse!	Если он издаёт звуки животных, они, возможно, могут разговаривать!
+Now, what can I do?	Что же мне теперь делать?
+If he is the kid from the legend, is there any way to raise the guarana again?	Если это дитя из легенды, есть ли способ снова вырастить гуарану?
+Haha!! What'd Cherto say?	Ха-ха!! Что Черто говорил?
+Cherto knows all~!!	Черто знает всё~!!
+Cherto's already thought	Черто уже обдумал
+of the next step.	следующий шаг.
+In Brasilis there is an expert Mage.	В Brasilis есть искусный Маг.
+His name is Paje.	Его зовут Паже.
+Take this note over to him.	Отнеси ему эту записку.
+He will show the solution for you and the kid.	Он покажет решение тебе и ребёнку.
+hoho tickle~tickle~~~~!!!	хо-хо, щекотка~щекотка~~~~!!!
+[Strange Kid]	[Странный ребёнок]
+Try to talk.	Попробовать заговорить.
+Pretend to pass by.	Сделать вид, что проходишь мимо.
+What can I say to him?	Что мне ему сказать?
+How old are you?	Сколько тебе лет?
+Kaaaaaaao~	Ка-а-а-а-о~
+Grrrrrrrrr - kaaan-	Гррррррр - ка-а-ан-
+Booooowoooooo-	Бу-у-у-у-ву-у-у-
+Booooowoooooo- -	Бу-у-у-у-ву-у-у- -
+chamber pot braeee chamber pot brae chamber pot brae -	chamber pot braeee chamber pot brae chamber pot brae -
+Bbeeeebbeee -	Бе-е-е-бе-е-е -
+He makes strange sound like an animals.	Он издаёт странные звуки, как животные.
+Should I ask advice from Cherto?	Может, спросить совета у Черто?
+He makes strange sounds like an animal.	Он издаёт странные звуки, как животное.
+Ah...? ah.....?	А...? а.....?
+ah... ahah.....	а... а-а.....
+I don't have a story but there are lots of friends waiting outside.	У меня нет истории, но снаружи тебя ждёт много друзей.
+- You give the feather, fresh meat and branch of grapes to the kid -	- Ты даёшь ребёнку перо, свежее мясо и ветку винограда -
+Ah.............	А.............
+Un, uhh....	Эм, э-э....
+mooo... mommy.....	ма-а... мама.....
+Ah..........	А..........
+bird....	птичка....
+mon, mon, mon...key......	обе, обе, обе...зьяна......
+boo, booow...........	гав, га-ав...........
+Dog?!	Собачка?!
+kkk yes. Lots of friends want to meet you.	Хи-хи, да. Много друзей хотят с тобой познакомиться.
+Don't be lonely anymore and be happy with your friends.	Больше не будь одиноким и будь счастлив с друзьями.
+ah....he...hehe....	а....хи...хи-хи....
+- He starts to smile lightly and laughs. -	- Он начинает слегка улыбаться и смеяться. -
+Ye......yes.......	Д......да.......
+tha... than......thank......yo.........you.	спа... спа......спа-си......бо.........тебе.
+Alright such a cute smile!	Ладно, какая милая улыбка!
+Be a happy kid as always.	Будь всегда счастливым ребёнком.
+Uh......	Э-э......
+what?	что?
+hey..........	эй..........
+Do you want to say anything?	Хочешь что-то сказать?
+- You get closer and pretend to take caution. -	- Ты подходишь ближе и осторожно прислушиваешься. -
+(kiss~)	(чмок~)
+- The kid laughs again lightly then puts something in your hand. -	- Ребёнок снова слегка смеётся и кладёт что-то тебе в руку. -
+- It's a fresh berry that's colored red and hard. -	- Это свежая ягода, красная и твёрдая. -
+ga...ra..........na...	гу...ара..........на...
+Oops, guarana berry?	Ой, ягода гуараны?
+Ah! Thank you very much!	А! Огромное спасибо!
+If I have this, I can make a guarana candy.	С ней я смогу сделать конфету из гуараны.
+I better find that Candy Maker!	Нужно найти того Кондитера!
+He.........	Хи.........
+- The kid is smiling. -	- Ребёнок улыбается. -
+[Mage Paje]	[Маг Паже]
+Abracadabra~	Абракадабра~
+Ohoooh~!	О-хо-о-ох~!
+I have a guest.	У меня гость.
+Good to see you.	Рад видеть.
+I am the Mage Paje.	Я Маг Паже.
+Hello. Mr. Cherto told me to find you.	Здравствуйте. Господин Черто сказал мне найти вас.
+Um.. Mr. Cherto? What's happened?	Эм.. Господин Черто? Что случилось?
+Have you come here to ask about lots of weird rumors?	Ты пришёл спросить о куче странных слухов?
+- You give the note to Paje-	- Ты отдаёшь записку Паже-
+Ohoooh~	О-хо-о-ох~
+Hmm gosh.. that's what happened.	Хм, ох.. вот что случилось.
+I can't help you directly.	Я не могу помочь тебе напрямую.
+But I will give you simple magic so you can figure it out by yourself.	Но дам тебе простую магию, чтобы ты сам всё выяснил.
+What kind of magic?	Какую магию?
+It's a magic that will make you appear as an animal to other animals. Pretty cool huh?	Это магия, благодаря которой другие животные будут видеть в тебе животное. Довольно круто, а?
+Ok~ I will give you the magic.	Ладно~ Я дам тебе магию.
+Most animals are really sensitive so they might be aware of it. Find a Toucan in the field that's oblivious to the spell. You'll know when you talk to it.	Большинство животных очень чувствительны, так что могут это заметить. Найди в поле Тукана, который не замечает чар. Ты поймёшь, когда с ним заговоришь.
+Good luck~!	Удачи~!
+Abrakatabra~	Абракатабра~
+[Toucan]	[Тукан]
+Baaeecc!	Ба-а-эк!
+I've never seen you before.	Я тебя никогда не видел.
+Baaeec!	Ба-а-эк!
+It's the middle of the new and old continent... I know I've never seen you before but you seem familiar, like a woman dancing a samba. 	Это посередине между новым и старым континентом... Знаю, что никогда тебя не видел, но ты кажешься знакомым, как женщина, танцующая самбу.
+I can feel some similar power like guarana kid. bbaaaeeeccc!	Я чувствую силу, похожую на силу дитя гуараны. ббаа-а-эк!
+That kid has had a really lonely time, baaecc! Perhaps you are a friend of him? Baaeec!!	Тому ребёнку было очень одиноко, ба-а-эк! Может, ты его друг? Ба-а-эк!!
+Not yet... but I want to be a friend.	Ещё нет... но я хочу стать другом.
+The kid who received care from guarana woman is also a friend of animals. Bbaaeecc!	Дитя, о котором заботилась женщина гуараны, — тоже друг животных. Ббаа-эк!
+I'd like to give the symbol of a toucan representative for the kid. Bbaaeecc!	Я хотел бы передать ребёнку символ от тукана. Ббаа-эк!
+If you want to relieve his loneliness, can you help me?	Если хочешь развеять его одиночество, поможешь мне?
+Absolutely!	Непременно!
+It's my feather.	Это моё перо.
+Send it to the kid.	Передай его ребёнку.
+We will keep our promise of friendship between guarana kid and Toucan forever. Bbaaeecc!	Мы вечно будем хранить обещание дружбы между дитя гуараны и Туканом. Ббаа-эк!
+- You take a feather from Toucan. - 	- Ты берёшь перо у Тукана. -
+There have to be others around here like me.	Здесь должны быть и другие, как я.
+Why don't you find a jaguar Bbaaeecc!	Почему бы тебе не найти ягуара, Ббаа-эк!
+I will give a blessing from Toucan to you.	Я дам тебе благословение Тукана.
+Fly fly far away. bbaaaeeeccckkk--!	Лети, лети далеко. ббаа-а-эк-к-к--!
+Bbbaaeec~! Baaeec~!	Ббба-а-эк~! Ба-а-эк~!
+[Jaguar]	[Ягуар]
+Hhooww..hhooww.....	Хху-у..хху-у.....
+Smelling! This smell is from a human!	Нюх! Этот запах — человеческий!
+Somewhere, a human!	Где-то человек!
+I got it. You are!!!	Я понял. Это ты!!!
+Don't be afraid human.	Не бойся, человек.
+I don't have enough power to hunt humans, just waiting time to end my lifetime in this jungle.	У меня не хватает сил охотиться на людей, я лишь жду конца своей жизни в этих джунглях.
+Anyway you can talk with me, are you a guarana kid?	Как бы то ни было, ты можешь со мной говорить, ты дитя гуараны?
+Yes? N...o......actually....	Да? Н...ет......на самом деле....
