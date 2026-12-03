@@ -61271,3 +61271,903 @@ Is it really you?	Це справді ти?
 ^3355FFManainne is sobbing	^3355FFМанайнне нестримно
 uncontrollably, and there's	ридає, і ти нічим не
 nothing you can do to comfort	можеш втішити
+her. Nothing at all. You must	її. Нічим. Тобі доведеться
+leave her alone to her despair	залишити її наодинці з її відчаєм
+and unfathomable sense of loss.^000000	і безмірним відчуттям утрати.^000000
+You know, even though	Знаєш, хоча це й
+it's not a wealthy area,	не багатий край,
+I really love this small	я дуже люблю це маленьке
+and quiet town. Even if	й тихе містечко. Навіть якби
+I could live anywhere in	я могла жити будь-де в
+the world, I'd live right here~	світі, я жила б саме тут~
+I miss them...	Я сумую за ними...
+Those names... Yes,	Ці імена... Так,
+I remember now. Manainee	тепер я пригадую. Манайнне
+was... my younger sister.	була... моєю молодшою сестрою.
+El Schatt was... my lover.	Ель Шатт був... моїм коханим.
+M-my name was... Kanainne!	М-мене звали... Канайнне!
+[Kanainne's Spirit]	[Дух Канайнне]
+Now I know why I'm here	Тепер я знаю, чому я тут,
+in this realm. El Schatt...	у цьому світі. Ель Шатт...
+I've been watching him.	Я спостерігала за ним.
+He isn't able to let me go...	Він не може мене відпустити...
+But I can't directly intervene	Але я не можу безпосередньо втручатися
+with the affairs of the living.	у справи живих.
+I... I can borrow my	Я... Я можу позичити
+sister's body? Yes, if she	тіло сестри? Так, якщо вона
+cooperates, maybe... Maybe	погодиться, може... Може,
+it will work. I must... must do	це спрацює. Я мушу... мушу щось
+something before he does	зробити, перш ніж він
+he hurts himself even more...	завдасть собі ще більшого болю...
+You... You can help	Ти... Ти можеш допомогти
+me... Just go back to 	мені... Просто повернися до
+the living... to Hugel...	живих... до Hugel...
+Let me send you there...	Дай я тебе туди відправлю...
+You...! You can help	Ти...! Ти можеш допомогти
+The living shouldn't	Живим не місце
+be here in Nifflheim...	тут, у Nifflheim...
+Go back! Go back to your	Повертайся! Повертайся у свій
+own world before it's too late!	світ, поки не пізно!
+[Perfitz]	[Перфіц]
+I'm pleased that my son has	Я радий, що мій син
+finally set his mind on the	нарешті взявся за
+family business. I didn't know	родинну справу. Я не знав,
+he had it in him to become	що він здатен стати
+such a proactive entrepreneur.	таким ініціативним підприємцем.
+It's funny... He used to	Смішно... Колись він
+deperately fight me when it	відчайдушно сперечався зі мною,
+came to building shops where	коли йшлося про будівництво крамниць там,
+that tree has planted. Yes, I'm	де росте те дерево. Так, я
+proud that he's grown as a	пишаюся, що він виріс як
+business person. Heh heh~	ділова людина. Хе-хе~
+Although I'm pleased,	Хоча я й радий,
+I get this gut feeling that	нутром відчуваю, що
+something's not right, like	щось не так, наче
+he's too excited about cutting	він надто захоплено хоче зрубати
+that tree down. Maybe this old	те дерево. Може, цей старий
+man is just too suspcious~	просто надто підозріливий~
+It's funny how things	Смішно, як усе
+change. You know, El Schatt	змінюється. Знаєш, Ель Шатт
+actually used to protest against^FFFFFF ^000000 my idea of building shops in the	колись протестував проти^FFFFFF ^000000 моєї ідеї будувати крамниці там,
+area when that tree grows. Hmm...^FFFFFF ^000000 I wonder, what happened to him?	де росте те дерево. Гм...^FFFFFF ^000000 Цікаво, що з ним сталося?
+Money is very dependable...	Гроші дуже надійні...
+But it's value is relative, and	Але їхня цінність відносна й
+can change at any moment.	може змінитися будь-якої миті.
+Still, at my age, you can't	І все ж у моєму віці без них
+live without it. Make sure you	не проживеш. Подбай, щоб
+financially prepare of old age.	фінансово підготуватися до старості.
+Now, most people assume that	Більшість людей думають, що
+I have very few friends because	в мене мало друзів, бо
+I trust money more than people.	я довіряю грошам більше, ніж людям.
+That's somewhat true: money	Це почасти правда: гроші
+will never betray you, and few	ніколи не зрадять, а мало хто з
+friends can be so dependable.	друзів такий надійний.
+However, friends that can	Проте друзі, яким можна
+be trusted for life are worth	довіряти все життя, вартують
+more than all the money in the	більше за всі гроші
+world. To a rich man like me,	світу. Для такого багатія, як я,
+those are the only friends	це єдині друзі,
+that are worth having.	яких варто мати.
+What? What's that look for?	Що? Чого ти так дивишся?
+Oh, you must have spoken to	О, ти, мабуть, говорив із
+Manainne. Look, memories are	Манайнне. Слухай, спогади —
+nice and all, but I don't dwell	це гарно, але я не живу
+on the past. I think about the	минулим. Я думаю про
+future. That's what's best.	майбутнє. Так найкраще.
+Hey, I've got some great	Гей, у мене теж є гарні
+memories of this place too,	спогади про це місце,
+but you know what? I've decided	але знаєш що? Я вирішив
+to let go of them before they	відпустити їх, поки вони
+get too painful. That's life.	не стали надто болючими. Таке життя.
+Besides, it's not all bad.	До того ж не все так погано.
+My father's been wanting to	Мій батько так давно хоче
+build a shop here for so long,	збудувати тут крамницю,
+and now, I think it's about time.^FFFFFF ^000000 And this business will help the	і тепер, думаю, саме час.^FFFFFF ^000000 І ця справа допоможе
+entire community. We should've	усій громаді. Нам слід було
+done this a long time ago...	зробити це давно...
+C'mon... Take a look	Ну ж бо... Роззирнися
+around. I won't deny that	довкола. Не заперечую, що
+this is a quaint and lovely	це миле й гарне
+town, but how much money do	містечко, але скільки грошей,
+you think these people enjoy?	по-твоєму, мають ці люди?
+I need to look to the future...	Мені треба думати про майбутнє...
+This is the perfect	Це ідеальне
+location for shops.	місце для крамниць.
+Yeah, I'll build a whole	Так, я збудую цілу
+plaza, and rent it out to the	площу й здаватиму її в оренду
+merchants. Build up some	торговцям. Розвину
+commerce, attract businesses...	торгівлю, приваблю бізнес...
+Everyone should just	Усім варто просто
+forget about that tree.	забути про те дерево.
+When you think about it,	Якщо подумати,
+it's just a waste of space...	воно лише марно займає місце...
+You've spoken with my father?	Ти говорив із моїм батьком?
+Hmpf! Don't tell me you're here	Хмпф! Тільки не кажи, що прийшов
+to change my mind. I'm building	мене переконувати. Я збудую
+those shops, and that's final.	ці крамниці, і крапка.
+It's useless to try to convince	Марно намагатися переконати
+me otherwise. Understand?	мене. Зрозумів?
+It's true that I used	Правда, колись я
+to think differently...	думав інакше...
+I'd protect that old tree	Я захищав би те старе дерево
+with my life, I won't deny	ціною життя, не заперечую.
+it. But that's an old story that^FFFFFF ^000000 should be buried in the past...	Але це стара історія, яку^FFFFFF ^000000 слід поховати в минулому...
+The past is behind me	Минуле позаду,
+as it should be. Now	як і має бути. Тепер
+I must focus on building	я мушу зосередитися на розбудові
+my family's businesses.	родинної справи.
+Father was right all along...	Батько весь час мав рацію...
+What did you say...?	Що ти сказав...?
+You met Kanainne?	Ти зустрів Канайнне?
+Listen, that's not funny.	Слухай, це не смішно.
+I won't tolerate that kind	Я не терпітиму таких
+of sick joke, so get out	хворих жартів, тож забирайся
+of here before I get angry.	звідси, поки я не розлютився.
+No way...!	Не може бути...!
+Kanainne is dead!	Канайнне мертва!
+I can believe this!	Не можу в це повірити!
+K-Kanainne! ^333333*Sob*^000000	К-Канайнне! ^333333*Схлип*^000000
+I've missed you so much!	Я так за тобою сумував!
+Why did you leave me?	Чому ти мене покинула?
+Oh, my dear,	О, мій любий,
+sweet El Schatt...	солодкий Ель Шатте...
+I'm so sorry. But	Мені так шкода. Але
+that was my fate...	така була моя доля...
+It was my time to go...	Настав мій час іти...
+You have to let me go...	Ти мусиш мене відпустити...
+I can't take it anymore!	Я більше не можу!
+It hurts too much without you!	Без тебе так боляче!
+I can't stop thinking about us,	Я не можу перестати думати про нас,
+and all the memories... all of	і всі спогади... усі
+the memories hurt so much...	спогади так болять...
+Is that why you want to	Тому ти й хочеш
+cut down that tree? Because	зрубати те дерево? Бо
+it reminds you too much of	воно надто нагадує тобі
+all of our days together?	про всі наші дні разом?
+Y-yes! Seeing it makes	Т-так! Від його вигляду
+me so angry and so sad!	мені так зло й так сумно!
+I wanted to get rid of it!	Я хотів його позбутися!
+If I don't forget you, then	Якщо я тебе не забуду, то
+what will I do? I c-can't	що мені робити? Я н-не можу
+forget about you, c-can I?	тебе забути, п-правда?
+Will destroying that tree	Невже знищення того дерева
+make you happy? Do you think	зробить тебе щасливим? Думаєш,
+you'll be happy if you forget	ти будеш щасливий, якщо забудеш
+all about me? I know you're	усе про мене? Я знаю, що ти
+not like that, El Schatt.	не такий, Ель Шатте.
+You're not that cold...	Ти не такий холодний...
+No... I don't want	Ні... Я не хочу
+to forget you. All of	тебе забувати. Усі
+our good times. But I miss	наші гарні часи. Але я так
+you so much... I think I'm	за тобою сумую... Здається, я
+going to go insane! I don't	збожеволію! Я не знаю,
+know if I can endure this pain!	чи витримаю цей біль!
+Please be strong for me,	Будь ласка, будь сильним заради мене,
+El Schatt. Someday, time	Ель Шатте. Колись час
+will heal your wounds, and	залікує твої рани, і
+your memories of me will only	спогади про мене приноситимуть
+bring you fondness, not pain.	тобі лише тепло, а не біль.
+I miss you El Schatt, and I...	Я сумую за тобою, Ель Шатте, і я...
+K-Kanaine?	К-Канайнне?
+El Schatt, I'm so sorry...	Ель Шатте, мені так шкода...
+But I have to go now. I can't	Але мені вже час іти. Я не можу
+stay in the world of the living	залишатися у світі живих
+for too long, and my time limit	надто довго, і мій час
+is almost up. I still... I...	майже скінчився. Я досі... Я...
+N-no! Please, stay with	Н-ні! Будь ласка, залишся
+me! I'm not ready to lose	зі мною! Я не готовий знову
+you again! D-don't leave	тебе втратити! Н-не покидай
+me again! Nooo! Kanainne!	мене знову! Ні-і-і! Канайнне!
+I need you here with me!	Ти потрібна мені тут!
+I can't do that...	Я не можу...
+But please, El Schatt...	Але, будь ласка, Ель Шатте...
+Promise that you'll be	Пообіцяй, що відтепер будеш
+yourself from now on...	самим собою...
+Be kind... And follow	Будь добрим... І йди
+your true dreams...	за своїми справжніми мріями...
+Don't cut down	Не рубай
+that tree... And make...	того дерева... І твори...
+make beautiful music.	твори прекрасну музику.
+Please finish the song	Будь ласка, закінчи пісню,
+that you made for me for...	яку ти написав для мене...
+for both of our sakes...	заради нас обох...
+Anything for you,	Усе для тебе,
+Kanainne. I vow it...	Канайнне. Клянуся...
+I still... I still...	Я досі... Я досі...
+Y-yes...	Т-так...
+^3355FF*Thud!*^000000	^3355FF*Гуп!*^000000
+Kanainne!	Канайнне!
+...I...	...Я...
+...El Schatt...	...Ель Шатте...
+She's gone again.	Вона знову пішла.
+It's... I'm Manainne...	Це... Я Манайнне...
+^333333*Sniff*^000000 She had to go back...	^333333*Шмиг*^000000 Їй довелося повернутися...
+Oh... Oh dear	О... Боже
+sweet God... My...	милий... Моя...
+My dear Kanainne...	Моя люба Канайнне...
+No.... No... Please...	Ні.... Ні... Будь ласка...
+...Would you please	...Чи не залишите
+leave me alone? I have...	мене самого? Мені...
+I have an awful lot to	Мені треба багато про що
+think about. And there's	подумати. І є
+music that I have to write...	музика, яку я мушу написати...
+Father was right...	Батько мав рацію...
+This area is the perfect	Це ідеальне місце,
+place to build some stores.	щоб збудувати кілька крамниць.
+All that's left is to chop down	Лишилося тільки зрубати
+that old tree. It's in the way	те старе дерево. Воно заважає
+of a whole lot of things...	багато чому...
+[Torpy]	[Торпі]
+D-Daddy...!	Т-тату...!
+Daddy where	Тату, де
+are you?! Wah~!	ти?! У-а-а~!
+My Daddy hasn't	Мого тата не було
+been home for a few	вдома вже кілька
+day now. I'm afraid that	днів. Я боюся, що
+something must have	з ним щось
+happened to him. *Sniff*	сталося. *Шмиг*
+Your Dad is missing?	Твій тато зник?
+Why don't you tell me	Чому б тобі не розповісти
+about the last time	мені, коли ти востаннє
+that you saw him?	його бачив?
+Well, we were playing	Ну, ми гралися
+Hide-and-Seek, and then	в хованки, а потім
+it was his turn to hide,	настала його черга ховатися,
+and then, a-and then...	а потім, а-а потім...
+I never found him!	Я так його й не знайшов!
+Really? Tell me more...	Справді? Розкажи ще...
+What, is that all...?	Що, і все...?
+Th-then my Mom got	П-потім мама розсердилася
+mad at Dad for hiding	на тата, що він так довго
+for so long. But when	ховається. Але коли
+she went to find him, she	вона пішла його шукати, вона
+disappeared too! I-I'm all	теж зникла! Я-я залишився
+alone now! Waaaaaah~!	сам! У-а-а-а-а-а!
+Don't worry, I'll look	Не хвилюйся, я пошукаю
+for your parents. I'm	твоїх батьків. Я
+sure that I can find at	певен, що зможу знайти
+least one of them just	хоча б одного з них, просто
+Don't worry, your	Не хвилюйся, твій
+Dad will probably	тато, мабуть,
+show up sooner	рано чи пізно
+or later. Well, lots	з'явиться. Що ж,
+of luck, kid.	щасти тобі, малий.
+Mommiiiiiiiiie!	Ма-а-а-амо!
+Where are yoooou?!	Де ти-и-и?!
+Wuh-Waaaaaaaaaah!	У-а-а-а-а-а-а-ах!
+Mommy was just	Мама була просто
+outside of town?	за містом?
+*Sob* Okay, I hope my	*Схлип* Гаразд, сподіваюся, мій
+Daddy comes back soon...	тато скоро повернеться...
+Y-you found my Daddy!	Т-ти знайшов мого тата!
+Hooray! I was so worried	Ура! Я так за нього
+about him! Th-thank you	хвилювався! Д-дуже дякую
+so much for your help!	за допомогу!
+Um, um, where is my	Е-е, е-е, а де мій
+Daddy hiding anyway?	тато ховається?
+Oh? A barrel? Where	О? У бочці? Де
+was it again? Heh heh!	це було? Хе-хе!
+Now I can find him!	Тепер я його знайду!
+Oh, would you go talk	О, чи не поговориш
+to my Mom, and tell her	з мамою й не скажеш їй
+to come here please? And	прийти сюди, будь ласка? І
+also tell her that Daddy	ще скажи їй, що тато
+is safe! See you later~	в безпеці! До зустрічі~
+Hee hee~ Once I find	Хі-хі~ Щойно я знайду
+my Daddy, he has to get me	тата, він має знайти мені
+a girlfriend! He promised~!^000000	дівчину! Він обіцяв~!^000000
+Would you please hurry	Чи не поспішиш, будь ласка,
+and talk to my Mom? She	поговорити з мамою? Вона
+should be just outside of?	має бути просто за?
+this town, where you last	містом, де ти її востаннє
+saw her. Bye bye for now~	бачив. Бувай поки що~
+Oh yeah! Should I have	О так! А може, попросити
+Mom help me pick out my	маму допомогти мені вибрати
+new girlfriend? Hmm, I dunno.	нову дівчину? Гм, не знаю.
+Wh-what if they become friends?	А-а якщо вони подружаться?
+Um, that might not be good...^000000	Е-е, це може бути не дуже добре...^000000
+Daddy promised to get	Тато обіцяв знайти
+me a girlfriend if I beat him	мені дівчину, якщо я його виграю
+at Hide-and-Seek! Hahaha!	в хованки! Ха-ха-ха!
+I won, so now he has to do it!	Я виграв, тож тепер він мусить це зробити!
+Wait, but should I let	Стривай, а чи варто мені
+my Dad pick my girlfriend?	татові вибирати мені дівчину?
+Maybe I should pick her...	Може, краще мені самому її вибрати...
+Yeah, I'll pick the perfectest	Так, я виберу найідеальнішу
+girl that I can find! Yaaay~	дівчину, яку знайду! Ура-а~
+Maybe I should wait until	Може, краще почекати, поки
+I'm older to have a girlfriend.	я подорослішаю, щоб мати дівчину.
+I mean, what if the girl I pick	Тобто а якщо дівчина, яку я виберу
+now gets uglier when she	зараз, стане негарною, коли
+grows up? Or what if she gets^FFFFFF ^000000 really fat? I better be careful...	виросте? Чи раптом вона^FFFFFF ^000000 сильно потовстішає? Треба бути обережним...
+^3355FFTorpy is still a young,	^3355FFТорпі ще мала,
+naive child that has much	наївна дитина, якій ще багато
+to learn about girlfriends,	треба дізнатися про дівчат
+or just people, in general.^000000	чи взагалі про людей.^000000
+^333333*Sniff*^000000 D-Daddy's gone!	^333333*Шмиг*^000000 Т-тато зник!
+Will you help me find my	Допоможеш мені знайти
+Daddy please? I h-have	тата, будь ласка? Мені т-треба
+to find him now! H-Hurry!	знайти його зараз! Ш-швидше!
+Waaah~!	У-а-а~!
+I have to find	Мені треба знайти
+my Daddy! Daddy...!	тата! Тату...!
+Where are yooooou?!	Де ти-и-и-и?!
+[Torpy's Mom]	[Мама Торпі]
+Where did he go this time?!	Куди він подівся цього разу?!
+If my husband doesn't have	Якщо в мого чоловіка немає
+a good excuse for not coming	поважної причини не приходити
+home, then he better come	додому, то краще йому її
+up with one or he'll be sorry!	вигадати, бо пошкодує!
+Hmm? Oh, you talked to	Гм? О, ти говорив із
+my little Torpy? He thinks his	моїм маленьким Торпі? Він думає, що його
+father and I just vanished?	тато й я просто зникли?
+Oh, I'm so sorry, I think there's been some misunderstanding!	Ой, мені так шкода, здається, сталося непорозуміння!
+Although Torpy's father has	Хоча тато Торпі справді
+been missing for a little	якийсь час не з'являвся,
+while, I just stepped out of	я лише вранці вийшла з
+the house this morning. So	дому. Тож мене не було
+I haven't even been gone for	навіть кілька годин, а не
+a few hours, much less a day.	те що день.
+You see, my husband is	Розумієш, мій чоловік —
+a hunter, so it's usual for him	мисливець, тож для нього звично
+not to come home for a few	кілька днів не приходити
+days. Still, he's never been	додому. І все ж так довго його
+gone for this long before,	ще ніколи не було,
+so I've been looking for him...	тож я його шукаю...
+I've been getting a little	Чесно кажучи, я й сама
+worried myself, honestly.	трохи хвилююся.
+He's not in any of his usual	Його немає на жодному з звичних
+hunting grounds. Hopefully,	мисливських угідь. Сподіваюся,
+if I wait here long enough,	якщо почекаю тут досить довго,
+he'll show up sooner or later.	він рано чи пізно з'явиться.
+If he doesn't show up	Якщо сьогодні він не з'явиться,
+today, I better search	мені краще пошукати
+for him inside town. Maybe	його в місті. Може,
+he's hiding somewhere,	він десь ховається,
+like at his friend's house.	наприклад, у друга.
+Why is like always like this?	Чому завжди так?
+Listen, would you please	Слухай, чи не скажеш
+tell my son Torpy that I'm	моєму синові Торпі, що зі мною
+fine and will be coming back	все гаразд і я скоро
+home soon? Also, if you see	повернуся додому? А якщо побачиш
+my husband inside town, tell	мого чоловіка в місті, скажи
+him that he better come home!	йому, що краще б він ішов додому!
+What?! He was hiding	Що?! Він увесь цей час
+inside a barrel this	ховався в
+entire time?! Oh, no.	бочці?! Ой, ні.
+I'm sorry, my husband has	Вибач, що мій чоловік
+caused you so much trouble.	завдав тобі стільки клопоту.
+everything you've done	за все, що ти зробив,
+to help us find him. I know	щоб допомогти нам його знайти. Знаю,
+it's not much, but I hope	це небагато, але сподіваюся,
+you accept this as our thanks.	ти приймеш це як нашу подяку.
+Goodbye for now, adventurer~	Бувай поки що, шукачу пригод~
+Sometimes I wonder if	Іноді я думаю, чи то
+Torpy is too mature for	Торпі надто дорослий для
+his age, or if my husband	свого віку, чи мій чоловік
+is too immature. In a strange	надто незрілий. Якось дивно,
+way, those two really take	але ці двоє справді вдалися
+after each other. Oh, well...	одне в одного. Ну що ж...
+When is that husband	Коли ж той мій
+of mine going to come	чоловік вилізе
+out of that barrel? He	з тієї бочки? Він же
+didn't make another weird	не уклав із Торпі ще якоїсь
+bet with Torpy, did he? Oh,	дивної угоди, правда? Ох,
+the trouble with those two...	морока з цими двома...
+[Strange Man]	[Дивний чоловік]
+So... hun...gry...	Такий... го...лодний...
+F-food... Give me...	Ї-їжі... Дайте...
+F-food... Must... replenish...	Ї-їжі... Треба... відновити...
+h-health... with... Steamed...	з-здоров'я... Steamed...
+Crab... Nippers... Please...	Crab... Nippers... Будь ласка...
+^3355FFIt sounds like	^3355FFСхоже, ця
+this barrel wants	бочка хоче
+Steamed Crab Nippers.^000000	Steamed Crab Nippers.^000000
+I'll bring you Steamed Crab Nippers	Я принесу тобі Steamed Crab Nippers
+Please... cook me...	Будь ласка... приготуй мені...
+Steamed... Crab Nippers...!	Steamed... Crab Nippers...!
+You... n-need.... 10 Green	Тобі... п-потрібно.... 10 Green
+Herbs... 1 Yellow Potions...	Herb... 1 Yellow Potion...
+and 10... N-Nippers... to	і 10... N-Nipper... щоб
+c-cook th-them. Ugh...	п-приготувати ї-їх. Ох...
+Hold on,	Стривай,
+I have to cook	я маю їх тобі
+them for you?!	готувати?!
+It's... It's the	Це... Це
+o-only... possible...	є-єдиний... можливий...
+Way... P-please help...	Спосіб... Б-будь ласка, допоможи...
+D-don't... leave...	Н-не... залишай...
+me... Here... Th-the...	мене... Тут... Ц-цей...
+hunger...! It... It can't...	голод...! Його... Його не можна...
+It c-can't be... d-denied!	Його н-не можна... з-заперечити!
+Weirdo! Why don't you	Дивак! Чому б тобі не
+get out of that barrel,	вилізти з тієї бочки
+and get your Steamed	й не взяти собі Steamed
+Crab Nippers yourself?!	Crab Nippers самому?!
+Th-that... tantalizing...	Ц-цей... спокусливий...
+scent... It's S-Steamed...	аромат... Це S-Steamed...
+Crab... Nippers... Oh God...	Crab... Nippers... О Боже...
+It's b-been so... l-long...	Так д-давно... я їх... н-не...
+G-Give me! G-Give me now!	Д-дай! Д-дай зараз же!
+^3355FFYou dumped the	^3355FFТи висипав
+into the barrel where	у бочку, де
+it was quickly devoured.^000000	їх швидко зжерли.^000000
+Back in the game, baby!	Я знову в грі, крихітко!
+Man, it's been, about what,	Чоловіче, це вже скільки,
+3 days since I last ate?	3 дні, як я востаннє їв?
+It's good to be alive!	Як добре бути живим!
+^3355FFFor now, you should	^3355FFПоки що тобі варто
+tell Torpy and his mom	розповісти Торпі та його мамі,
+where Torpy's father is	де ховається тато
+hiding so they won't	Торпі, щоб вони не
+worry about him so much.	так за нього хвилювалися.
+^800080Torpy's mom might want to know about^000000	^800080Мама Торпі, мабуть, захоче дізнатися про^000000
+^800080this extraordinary barrel.^000000	^800080цю незвичайну бочку.^000000
+^800080How long does Torpy's father plan to stay within the barrel?^000000	^800080Скільки ще тато Торпі збирається сидіти в бочці?^000000
+^800080That barrel will become a symbolic object^000000	^800080Ця бочка стане символом,^000000
+^800080that pays tribute to the firm will of Torpy's father^000000	^800080що вшановує тверду волю тата Торпі,^000000
+^800080who is trying hard to avoid keeping the promise with his son to find his wife.^000000	^800080який щосили намагається не виконувати обіцянку синові знайти йому дружину.^000000
+^800080You hear something bustling from the hole in the barrel.^000000	^800080Ти чуєш, як щось шарудить в отворі бочки.^000000
+^800080However, it doesn't seem to be a big deal.^000000	^800080Проте, схоже, нічого особливого.^000000
+Ahhhh... Thanks for	А-а-ах... Дякую за
+the free meal! It was	безкоштовну їжу! Вона
+so invigorating! Well,	так підбадьорила! Що ж,
+I better climb back	мені краще залізти назад
+inside that barrel. See	в ту бочку.
+ya round, adventurer~	Бувай, шукачу пригод~
+Hold it!	Стій!
+Why are you hiding	Чому ти ховаєшся
+inside that barrel?!	в тій бочці?!
+Huh? Oh, I'm just	Га? О, я просто
+playing Hide-and-Seek	граюся в хованки
+with my son, that's all.	із сином, от і все.
+But you haven't	Але ти не
+eaten in days! Wait,	їв кілька днів! Стривай,
+hold on, you wouldn't	стривай, ти, бува, не
+happen to be Torpy's	тато
+father now, would you?	Торпі?
+Oh, you ran into my boy?	О, ти зустрів мого хлопця?
+Has he given up on our	Він уже здався в нашому
+little wager yet? Because	маленькому парі? Бо
+I'd really hate to lose...	мені страшенно не хочеться програвати...
+Um, your wife and son	Е-е, твоя дружина й син
+are really worried about	дуже за тебе хвилюються.
+you. Shouldn't you be going	Хіба тобі не варто якнайшвидше
+home as soon as you can?	повернутися додому?
+No, I can't! Not until	Ні, не можу! Поки
+Torpy gives up! I made	Торпі не здасться! Я дав
+a really silly promise	синові дуже дурну
+with my son, and if I lose	обіцянку, і якщо я програю
+this game of Hide-and-Seek...	в цих хованках...
+Well, I just can't lose! Bye!	Що ж, я просто не можу програти! Бувай!
+^3355FFTorpy's father has	^3355FFТато Торпі
+hidden himself again,	знову сховався,
+but at least now you	але тепер ти принаймні
+can go back to Torpy's	можеш повернутися до мами Торпі
+Mom and Torpy, and let them	й до Торпі й розповісти
+both know where he is hiding.^000000	обом, де він ховається.^000000
+Steamed Crab Nippers!	Steamed Crab Nippers!
+That really hit the spot!	Оце було те, що треба!
+I ate so much, I won't	Я так наївся, що мені не
+have to eat again for days!	доведеться їсти ще кілька днів!
+[Cellette]	[Селлетт]
+Hi there, thanks for	Привіт, дякую, що
+visiting our lovely town!	відвідали наше чудове містечко!
+Why don't you come in and	Чому б вам не зайти й
+have a taste of authentic	не скуштувати справжньої
+Hugel cuisine? I guarantee	кухні Hugel? Гарантую,
+that you won't regret it~	що не пошкодуєте~
+My name is Cellette Lavit,	Мене звуть Селлетт Лавіт,
+and I proudly serve Fish Cake	і я з гордістю подаю Fish Cake
+Soup, Hugel's specialty dish.	Soup, фірмову страву Hugel.
+All the tourists that've tried	Усім туристам, що її куштували,
+it have loved it, and I have	вона дуже сподобалася, і в мене
+many regular customers~	багато постійних клієнтів~
+This dish has something	Ця страва має чимало
+of a cult following, and it's	відданих шанувальників, і хоч вона
+not widely popularized, but I'm	не надто поширена, я
+sure that it'll be considered	певна, що колись її вважатимуть
+representative of Schwaltzvalt	символом кухні Республіки
+Republic cuisine someday.	Schwartzvald.
+Listen, you look like an	Слухайте, ви схожі на
+able adventurer, so would	вправного шукача пригод, тож чи
+you consider working part time	не попрацюєте на мене
+for me? I have many orders for	підробітком? У мене багато замовлень на
+Fish Cake Soup, so there's	Fish Cake Soup, тож
+no way I can make deliveries...	я ніяк не встигаю доставляти...
+If you work for me, I'll	Якщо працюватимете на мене, я
+waive the price: I'll give you	не братиму плати: даватиму вам
+1 Fish Cake Soup for each	1 Fish Cake Soup за кожну
+delivery that you complete.	виконану доставку.
+But if you're not interested,	Але якщо вам це не цікаво,
+you can just buy some now~	можете просто купити~
+Sure, I'll work for you!	Звісно, я на вас попрацюю!
+I want to buy Fish Cake Soup.	Я хочу купити Fish Cake Soup.
+See ya.	Бувайте.
+You can't imagine how busy	Ви не уявляєте, як я
+I've been, and how much I need^FFFFFF ^000000 the help! Now, let's get started~	зайнята й як мені потрібна^FFFFFF ^000000 допомога! А тепер почнімо~
+Alright, please take this	Гаразд, будь ласка, віднесіть це
+order of Fish Cake Soup to	замовлення Fish Cake Soup
+my friend Neha. I'm grateful	моїй подрузі Несі. Я вдячна,
+that she's a regular customer--	що вона постійна клієнтка —
+she's a good friend, but I'm sure^FFFFFF ^000000 that she loves the soup as well.	вона добра подруга, але я певна,^FFFFFF ^000000 що й суп вона дуже любить.
+Right, take this next order	Так, віднесіть наступне замовлення
+of Fish Cake Soup to Maewan,	Fish Cake Soup Маевану,
+another one of my regulars.	ще одному з моїх постійних.
+He's been buying my soup ever	Він купує мій суп відтоді,
+since I helped him start his^FFFFFF ^000000 business. Nice of him, isn't it?	як я допомогла йому почати^FFFFFF ^000000 справу. Мило з його боку, правда?
+Okay, this order of Fish	Гаразд, це замовлення Fish
+Cake Soup is ready! Please	Cake Soup готове! Будь ласка,
+take it to my roommate Layoma.	віднесіть його моїй сусідці по кімнаті Лайомі.
+But... Be careful. She's got	Але... Обережно. Вона
+a thing about punctuality.	дуже переймається пунктуальністю.
+Just try not to be late...	Просто постарайтеся не запізнитися...
+Quick, take this Fish	Швидше, віднесіть цей Fish
+Paste Soup to Erjan. Um,	Paste Soup Ерджану. Е-е,
+but be careful, he's really	але обережно, він дуже
+nitpicky... And he likes to	прискіпливий... І любить,
+have everything in such	щоб усе було саме так
+and such and order...	і в такому-то порядку...
+Oh, you'd like to try my	О, ви хочете скуштувати мій
+Fish Cake Soup, eh? Good	Fish Cake Soup, еге ж? Добрий
+choice, I know you'll enjoy	вибір, знаю, вам сподобається
+its delicious, hearty flavor~	його чудовий, ситний смак~
+Each order costs 100 zeny.	Кожне замовлення коштує 100 zeny.
+Order a Fish Cake Soup	Замовити Fish Cake Soup
+Thanks! Enjoy your	Дякую! Смакуйте
+bowl of Fish Cake Soup.	своєю мискою Fish Cake Soup.
+I hope you come and 	Сподіваюся, ви ще
+visit me again, okay?	до мене завітаєте, гаразд?
+Oh, what's this?	О, що це?
+money? Well, come back	грошей? Що ж, повертайтеся,
+after you save 100 zeny.	коли назбираєте 100 zeny.
+That's a really good price	Це справді добра ціна
+for my gourmet soup, you know.	за мій вишуканий суп, знаєте.
+If you're ever hungry,	Якщо колись зголоднієте
+or just want to enjoy	чи просто захочете
+a delicious meal, come	смачно поїсти, приходьте
+and have some of my soup~	скуштувати мого супу~
+Oh? You're not interested	О? Вам зовсім не цікаво
+in trying my Fish Cake Soup	скуштувати мій Fish Cake Soup?
+at all? Well, if you change	Що ж, якщо передумаєте,
+your mind, please come	будь ласка, повертайтеся.
+back. I just know you'll love	Я просто знаю, що вам сподобається
+the taste if you give it a try.	смак, якщо спробуєте.
+Haven't you left already?	Ви ще не пішли?
+My friend Neha is waiting	Моя подруга Неха чекає,
+for you to deliver her order	поки ви доставите їй замовлення
+of Fish Cake Soup. Please	Fish Cake Soup. Будь ласка,
+try to get it to her before the	постарайтеся донести його, поки
+soup gets cold, okay?	суп не вистиг, гаразд?
+What's that? You lost	Що? Ви загубили
+the Fish Cake Soup you're	Fish Cake Soup, який мали
+supposed to deliver to Neha?	доставити Несі?
+Oh well, I suppose I'll have	Ну що ж, мабуть, доведеться
+to give you this fresh bowl	дати вам цю свіжу миску
+of soup that I just made...	супу, яку я щойно зварила...
+But you need to be	Але ви маєте бути
+responsible and pay	відповідальним і заплатити
+me for the food you lost.	мені за загублену їжу.
+There, I took 100 zeny	Ось, я взяла з вас 100 zeny.
+from you. That's fair, so	Це справедливо, тож,
+please don't lose it this time.	будь ласка, цього разу не загубіть.
+W-wait... You don't	С-стривайте... У вас немає
+have any money to pay	грошей, щоб заплатити
+me for the soup you lost?	мені за загублений суп?
+Well, I don't think I can	Що ж, не думаю, що можу
+trust somebody like you	довірити комусь такому, як ви,
+with any deliveries...	хоч якусь доставку...
+Whoa, whoa, whoa!	Ого-го-го!
+You should have left	Вам уже слід було
+already to deliver that	піти доставляти той
+soup to Maewan! Hurry,	суп Маевану! Швидше,
+before it gets too cold!	поки він не вистиг!
+supposed to give to Maewan?	мали віддати Маевану?
+I thought you left to	Я думала, ви пішли
+deliver that soup to	доставляти той суп
+Layoma. You should hurry	Лайомі. Вам слід поспішити
+and bring it to her, before	й віднести його їй, поки
+it doesn't taste good after	він не став несмачним,
+it gets cold, you know.	вистигнувши, знаєте.
+supposed to give to Layoma?	мали віддати Лайомі?
+Oh, dear, you better	Ой, леле, вам краще
+leave now and deliver	піти й доставити
+that Fish Cake Soup to	той Fish Cake Soup
+Erjan before he can think	Ерджану, поки він не вигадав,
+of something to complain about.^FFFFFF ^000000 Although it's probably too late...	на що б іще поскаржитися.^FFFFFF ^000000 Хоча, мабуть, уже запізно...
+supposed to deliver to Erjan?	мали доставити Ерджану?
+Ah, I'm sorry, but	Ой, вибачте, але
+I can't do any business	я не можу мати справ
+with somebody that's proven	з тим, хто виявився
+to be irresponsible. Nothing	безвідповідальним. Нічого
+personal, it's just my policy.	особистого, просто таке правило.
+Good work! I hear that	Чудова робота! Я чула, що
+you successfully delivered	ви успішно доставили
+the soup. I knew I could trust	суп. Я знала, що можу вам
+you! Ah, before I forget, here	довіряти! О, поки не забула, ось
+is your Fish Cake Soup. Thank	ваш Fish Cake Soup. Щиро
+you so much for your help~	дякую за допомогу~
+It was really nice working	Було дуже приємно з вами
+with you, and I hope you come	працювати, сподіваюся, ви ще
+by and help me again sometime.	колись зайдете й допоможете.
+Oh, and please tell all your	І, будь ласка, розкажіть усім
+friends about my delicious	друзям про мій смачний
+Fish Cake Soup. See you later~	Fish Cake Soup. До зустрічі~
+Come and taste some	Заходьте скуштувати
+authentic Hugel cuisine!	справжньої кухні Hugel!
+Enjoy a big steaming bowl	Насолодіться великою гарячою мискою
+of delicious Fish Cake Soup~	смачного Fish Cake Soup~
+[Neha]	[Неха]
+Oh, you have a delivery	О, у тебе доставка
+from Cellette, hm? Hmpf!	від Селлетт, га? Хмпф!
+You're late! Don't you know	Ти запізнився! Хіба ти не знаєш,
+this soup isn't good if it	що цей суп не смачний, якщо він
+isn't steaming hot?	не з пилу з жару?
+But... You're a handsome	Але... Ти гарненький
+fellow, so I'll forgive you...	хлопець, тож я тебе пробачу...
+On one condition. Bring me	За однієї умови. Принеси мені
+^FF00001 Whip^000000 with which to spank 	^FF00001 Whip^000000, щоб я тебе ним
+you. You better hurry, boy, or	відшмагала. Поспішай, хлопче, бо
+I won't let you off that easy.	я так легко тебе не відпущу.
+Yes, yes... You should	Так, так... Тебе слід
+be punished. You should be	покарати. Тебе слід
+spanked. If you want to finish	відшмагати. Якщо хочеш завершити
+your delivery, then bring me	доставку, то принеси мені
+^FF00001 Whip^000000 so that I can spank you	^FF00001 Whip^000000, щоб я відшмагала тебе
+for your impertinence, girl!	за зухвалість, дівчинко!
+Oh ho ho ho ho ho~	О-хо-хо-хо-хо-хо~
+I just love cute little boys...	Я просто обожнюю милих хлопчиків...
+But for some reason, it	Але чомусь мене
+thrills me to torture them	так тішить трохи їх
+a little bit as well. Hoho~	помучити. Хо-хо~
+Finally... My soup!	Нарешті... Мій суп!
+And you brought me my Whip!	І ти приніс мені Whip!
+Don't worry, I'll only give you	Не бійся, я дам тобі
+just one hard spanking. It'll	лише один сильний удар. Усе
+be over before you know it~	скінчиться, перш ніж ти помітиш~
+Ha!	Ха!
+^3355FF*Slap*^000000	^3355FF*Ляп*^000000
+Heeyah!!	Ге-є-є!!
+^3355FF*SLAP*^000000	^3355FF*ЛЯП*^000000
+Ooh, did I accidentally	Ой, я ненароком
+whip you twice? Heh heh...	шмагнула тебе двічі? Хе-хе...
+Well, I'm satisfied. I'll go	Що ж, я задоволена. Я
+ahead and tell Celette that	скажу Селлетт, що
+you did a good job... I hope	ти добре впорався... Сподіваюся,
+you come deliver my soup again~	ти ще принесеш мені суп~
+^FF00001 Fish Cake Soup^000000...	^FF00001 Fish Cake Soup^000000...
+^FF00001 Whip^000000... Is that too	^FF00001 Whip^000000... Хіба це забагато
+much for a girl to ask?	для дівчини?
+I'm hungry, and I want to	Я голодна й хочу
+hit somebody! What's wrong	когось відлупцювати! Що в цьому
+with that, huh? Now hurry up!	поганого, га? А тепер поспішай!
+[Maewan]	[Маеван]
+Oh, finally, I've been	О, нарешті, я так
+waiting for my order of	чекав на своє замовлення
+Fish Cake Soup from Cellette!	Fish Cake Soup від Селлетт!
+Aaaah, it smells oh so delicious~ ^FFFFFF ^000000	А-а-ах, як смачно пахне~ ^FFFFFF ^000000
+Argh, but you're late!	Ех, але ти запізнився!
+This is your fault, you	Це твоя провина,
+know that, right? Well,	ти ж розумієш? Що ж,
+it's not a big deal, but	це не страшно, але
+I can forgive you if you	я пробачу тобі, якщо ти
+help me with my collection.	допоможеш мені з колекцією.
+Just bring me	Просто принеси мені
+1 Bookclip in Memory,	1 Bookclip in Memory,
+alright? Oh, and don't	гаразд? О, і не
+eat my soup before	з'їж мій суп, перш ніж
+you deliver it to me!	доставиш його мені!
+I like to think of	Мені подобається вважати
+myself as a man of	себе людиною
+eclectic taste. I love	різнобічних смаків. Я люблю
+collecting strange and	збирати дивні й
+unique items, and learning	унікальні речі та дізнаватися
+all sorts of new things~	всіляке нове~
+Great, you really brought	Чудово, ти справді приніс
+me a Bookclip in Memory!	мені Bookclip in Memory!
+Yes, this'll make a fine	Так, це буде чудове
+addition to my collection~	поповнення моєї колекції~
+Oh, and give me my soup.	О, і дай мені мій суп.
+Thanks again for delivering~	Ще раз дякую за доставку~
+I know it sounds unfair	Знаю, це звучить несправедливо,
+of me to ask you to bring	що я прошу тебе принести
+^FF00001 Bookclip in Memory^000000 with	^FF00001 Bookclip in Memory^000000 разом із
+my ^FF0000Fish Cake Soup^000000, but well...	моїм ^FF0000Fish Cake Soup^000000, але ж...
+I'd feel left out if	Я почувався б обділеним, якби
+I didn't do it. I know	цього не зробив. Я знаю, що
+all of Cellette's other	всі інші клієнти Селлетт
+customers are asking the	просять тих, хто
+people delivering their soup	доставляє їм суп,
+for all sorts of crazy things.	про всякі шалені речі.
+[Layoma]	[Лайома]
+my Fish Cake Soup?	мій Fish Cake Soup?
+How could you be so late?!	Як можна так запізнюватися?!
+Don't you know that your	Хіба ти не знаєш, що твоя
+incompetence also reflects	некомпетентність кидає тінь
+on Cellette and her shop?!	і на Селлетт, і на її крамницю?!
+I can't let you continue	Я не можу дозволити тобі далі
+delivering for Cellette	доставляти для Селлетт,
+unless you prove that you're	поки не доведеш, що ти
+dependable to me. Erm, bring	надійний. Е-е, принеси
+me ^FF00001 Mushroom Spore^000000, and	мені ^FF00001 Mushroom Spore^000000, і
+I'll forget this whole thing.	я забуду про все це.
+I love singing songs,	Я люблю співати пісні
+and I love eating mushrooms.	й люблю їсти гриби.
+For a person living in Hugel,	Для мешканки Hugel
+that's a pretty exciting life!	це досить захопливе життя!
+Great! You brought me	Чудово! Ти приніс мені
+1 Mushroom Spore! This	1 Mushroom Spore! Він
+will taste perfect with my	ідеально пасуватиме до моєї
+bowl of Fish Cake Soup~	миски Fish Cake Soup~
+Alright, maybe I can	Гаразд, мабуть, я можу
+count on you to work	розраховувати, що ти ще
+for my roommate Cellette	трохи попрацюєш на мою сусідку
+a little while longer. Oh, and	Селлетт. О, і
+please tell her to not to come^FFFFFF ^000000 home so late all the time, okay?	будь ласка, скажи їй не повертатися^FFFFFF ^000000 додому так пізно щоразу, гаразд?
+Hey! I thought you	Гей! Я думала, ти
+wanted to prove that	хочеш довести, що
+you're a reliable and	ти надійна й
+trustworthy person! Go	гідна довіри людина! Іди
+and bring me 1 Mushroom	й принеси мені 1 Mushroom
+Spore with my Fish Cake Soup!	Spore разом із Fish Cake Soup!
+[Erjan]	[Ерджан]
+Well, I thought you'd	Що ж, я вже думав, ти
+never come to deliver	ніколи не доставиш
+my Fish Cake Soup. You're	мій Fish Cake Soup. Ти
+awfully late, you know that?	страшенно запізнився, знаєш?
+Still, the smell is just so^FFFFFF ^000000 appetizing, I can barely resist...	І все ж запах такий^FFFFFF ^000000 апетитний, що я ледве стримуюся...
+Hm, but as the first son	Гм, але як перший син
+of the Franchefeschu family,	родини Франшефешю,
+I cannot eat this soup unless	я не можу їсти цей суп, якщо
+it is suitably prepared. Go!	його не подано належно. Іди!
+I command you to bring me	Наказую тобі принести мені
+the commoner's ^FF0000China^000000!	простолюдинський ^FF0000China^000000!
+Realize that I'm compromising	Зваж, що я йду тобі на
+with you by asking you to bring	поступки, просячи принести
+me regular China... I always	звичайний China... Я завжди
+enjoy my meals on the finest	насолоджуюся трапезою на найкращому
+glass and tableware available.	склі й посуді, які є.
+That's how we noblemen live~	Так живемо ми, шляхтичі~
+I am Erjan, first son of	Я Ерджан, перший син
+the noble Franchefeschu	шляхетної родини
+family. Commoner, if you	Франшефешю. Простолюдине, якщо
+do not have any business	в тебе немає до мене справи,
+with me, then leave me be,	то дай мені спокій
+and do whatever it is you do.	й займайся тим, чим ти там займаєшся.
+Ah, so you've delivered	А, то ти доставив
+my Fish Cake Soup with some	мій Fish Cake Soup із
+proper China. Yes, this pleases	належним China. Так, це мене
+me. Now, I may enjoy this meal	тішить. Тепер я можу насолодитися трапезою
+in a manner befitting the	так, як личить
+Franchefeschu family.	родині Франшефешю.
+Although this China is	Хоча цей China й не
+below my standards, I also	відповідає моїм стандартам, я
+understand that this is the	розумію, що це
+best you can do. Yes, to accept	найкраще, що ти можеш. Так, прийняти
+this is my... noblesse oblige.	це — мій... обов'язок шляхетності.
+You are dismissed.	Можеш іти.
+Please take your leave,	Будь ласка, йди
+and return to Cellette	й повернися до Селлетт
+with my noble thanks.	із моєю шляхетною подякою.
+Must I repeat myself?	Мені що, повторювати?
+Bring me my ^FF0000Fish Cake Soup^000000	Принеси мені мій ^FF0000Fish Cake Soup^000000
+with ^FF00001 China^000000 so that I may	з ^FF00001 China^000000, щоб я міг
+properly enjoy my meal.	належно насолодитися трапезою.
+[Euslan]	[Еуслан]
+*Haaaaaaack*	*Кха-а-а-а-а*
+*C-cough* *Sob*^000000	*К-кхе* *Схлип*^000000
+Speak to Euslan	Заговорити з Еуслан
+^333333*Sniff*	^333333*Шмиг*
+*Huff Huff*	*Ух Ух*
+^3355FFEusan is seized	^3355FFЕуслан охоплена
+with emotion: it's	хвилюванням: уже
+been so long since	так давно ніхто
+someone has tried	не намагався
+to speak to her.^000000	з нею заговорити.^000000
+^333333*Sniff* *Cough	^333333*Шмиг* *Кхе
+*Cough Cough*	*Кхе Кхе*
+*Sob* *Sniff*^000000	*Схлип* *Шмиг*^000000
+Hello, wh-what	Привіт, щ-що
+^333333*Cough cough*^000000 did	^333333*Кхе кхе*^000000 ви
+you want? ^333333*Sniff*^000000	хотіли? ^333333*Шмиг*^000000
+Nothing!	Нічого!
+Oh, I'm s-sorry...	О, в-вибачте...
+^333333*Cough Cough*^000000 I must	^333333*Кхе Кхе*^000000 Мабуть, я
+have been mistaken...	помилилася...
+Th-thank you so much	Д-дуже дякую
+for your concern. My	за турботу. Мене
+^333333*Cough*^000000 name is Euslan,	^333333*Кхе*^000000 звуть Еуслан,
+and it's nice to meet you.	приємно познайомитися.
+I've just been waiting here	Я чекаю тут, поки
+for my fiancee to return, but	повернеться мій наречений, але
+I'm starting to worry since	вже починаю хвилюватися, бо
+I haven't heard from him in	не маю від нього звісток
+days. I really want to go out	кілька днів. Я так хочу піти
+and find him on my own. ^333333*Cough*^000000	й сама його знайти. ^333333*Кхе*^000000
+I really want to see my	Я так хочу побачити мого
+Thierry. If only I wasn't	Тьєррі. Якби я не була
+so sick, then I wouldn't have	така хвора, у мене не було б
+these problems. ^333333*Sob*^000000 Where	цих проблем. ^333333*Схлип*^000000 Де
+is he? ^333333*Sniff*^000000 Where's my	він? ^333333*Шмиг*^000000 Де мій
+Thierry? I want to see him...	Тьєррі? Я хочу його побачити...
+Leave her alone	Залишити її в спокої
+Offer to find Thierry	Запропонувати знайти Тьєррі
+Thierry... ^333333*Sob*^000000	Тьєррі... ^333333*Схлип*^000000
+When are you	Коли ти
+coming home?	повернешся додому?
+I'm so worried...	Я так хвилююся...
+...Are you really willing to	...Ви справді готові
+go out and look for Thierry	піти й пошукати Тьєррі
+for me? Oh, thank you so	заради мене? О, щиро
+much! You don't know how	дякую! Ви не знаєте, як
+much your kind offer means	багато для мене важить ваша
+to me. Now, let's see...	пропозиція. Так, подивимося...
+^333333*Cough*^000000 Right, Thierry	^333333*Кхе*^000000 Так, Тьєррі
+went on a trip, traveling	вирушив у подорож
+on one of the Airships, to	одним із повітряних кораблів, щоб
+find some medicine that the	знайти ліки, які, за словами
+doctors say I need for my	лікарів, потрібні мені від
+illness. ^333333*Cough Cough*^000000	хвороби. ^333333*Кхе Кхе*^000000
+I know it's like searching	Знаю, це як шукати
+for a needle in a haystack,	голку в копиці сіна,
+but the only way I can think	але єдиний спосіб, який я можу
+of finding Thierry is to ask	придумати, щоб знайти Тьєррі, — спитати
+the Airship Crewmen if they	членів екіпажу повітряного корабля, чи
+might know where my fiancee is.	не знають вони, де мій наречений.
+^333333*Cough*^000000 Oh, right...	^333333*Кхе*^000000 О, точно...
+My fiancee was planning on	Мій наречений збирався
+searching the Schwaltzvalt	шукати в Республіці
+Republic, so maybe the crewmen	Schwartzvald, тож, може, члени екіпажу
+on the Schwaltzvalt Republic^FFFFFF ^000000 domestic flights might know him.	внутрішніх рейсів^FFFFFF ^000000 Республіки Schwartzvald його знають.
+If you manage to find	Якщо вам вдасться дізнатися,
+where Thierry might have	куди міг податися
+gone, then please let me	Тьєррі, будь ласка, повідомте
+know as soon as you can,	мені якнайшвидше,
+okay? Thanks for cheering	гаразд? Дякую, що підбадьорили
+^333333Euslan is still patiently	^333333Еуслан досі терпляче
+waiting for Thierry's return.	чекає на повернення Тьєррі.
+You should keep your promise	Тобі слід дотримати обіцянки
+to her by asking the crewmen on	й розпитати членів екіпажу
+the Schwaltvalt Republic domestic flights about Euslan's fiancee.^000000	внутрішніх рейсів Республіки Schwartzvald про нареченого Еуслан.^000000
+Oh, you're back!	О, ви повернулися!
+^333333*Cough*^000000 Maybe it's too	^333333*Кхе*^000000 Може, це забагато
+much to hope for, but did	сподіватися, але чи
+you learn anything about	дізналися ви щось про те,
+where my fiancee might be?	де може бути мій наречений?
+Well, I met Kaci on the Airship.	Ну, я зустрів Кейсі на повітряному кораблі.
+Oh, Kaci works on the	О, Кейсі працює на
+Airship? It's been so long	повітряному кораблі? Я так давно
+since I've seen her. I guess	її не бачила. Мабуть,
+we've lost touch ever since	ми втратили зв'язок відтоді, як
+I've gotten sick... Still, I'm	я захворіла... І все ж я
+glad to have heard from her.	рада чути про неї.
+Oh, how fortunate! So Kaci	О, яке щастя! То Кейсі
+knows where Thierry might be?	знає, де може бути Тьєррі?
+^333333*Cough*^000000 Ah, he went to Hugel.	^333333*Кхе*^000000 А, він поїхав до Hugel.
+I have a brother that lives	У мене там живе
+there, though it's been a while	брат, хоча я давно
+since I've heard from him...	не мала від нього звісток...
+Um, if you don't mind, would	Е-е, якщо ви не проти, чи
+you please do another favor	зробите мені ще одну
+for me? If you travel to Hugel,	послугу? Якщо будете в Hugel,
+would you find Thierry and tell	знайдіть Тьєррі й скажіть,
+that I'm alright? He must be	що зі мною все гаразд. Він, мабуть,
+so worried about he by now...	уже так за мене хвилюється...
+^333333*Cough Cough*^000000 It might	^333333*Кхе Кхе*^000000 Мабуть,
+be a good idea to ask my	варто спитати мого
+brother Eukran, who's working	брата Еукрана, який працює
+as a Bingo game coordinator	ведучим гри в Bingo
+in Hugel, since he might know	в Hugel, бо він може знати,
+where Thierry is. ^333333*Cough*^000000	де Тьєррі. ^333333*Кхе*^000000
+I know that it's a lot	Знаю, що прошу
+to ask, so please don't	забагато, тож не
+trouble yourself if it's out	обтяжуйте себе, якщо вам
+of your way. Still, I'd really	не по дорозі. І все ж я була б
+appreciate your help if you	дуже вдячна за допомогу, якщо
+happen to pass through Hugel.	вам трапиться бути в Hugel.
+If you get the chance,	Якщо випаде нагода,
+please visit my brother	будь ласка, відвідайте мого брата
+Eukran in Hugel, and ask	Еукрана в Hugel і спитайте
+him where my Thierry might be.	його, де може бути мій Тьєррі.
+Thank you again for your kindness. ^FFFFFF ^000000	Ще раз дякую за вашу доброту. ^FFFFFF ^000000
+^3355FFEuslan is waiting for	^3355FFЕуслан чекає на
