@@ -62926,7 +62926,7 @@ you be headed to the	маєш уже йти до
 shrine already?	святилища?
 What was I supposed to gather?	Що я мав зібрати?
 I'm leaving, I'm leaving!	Іду, іду!
-already? I asked you	уже? Я просив тебе
+already? I asked you	уже? Я просила тебе
 to bring me ^3355FF5 Runes	принести мені ^3355FF5 Rune
 of the Darkness^000000. Okay,	of the Darkness^000000. Гаразд,
 now hurry up and get to it.	а тепер поквапся й берися до справи.
@@ -62946,7 +62946,7 @@ when you're done and	коли закінчиш, і
 don't waste my time!	не марнуй мій час!
 [Julian]	[Юліан]
 Hey, you know what,	Гей, знаєш що,
-Alex? You can't push	Алексе? Не можна так
+Alex? You can't push	Алекс? Не можна так
 people around like that.	помикати людьми.
 Besides, this adventurer	До того ж цей шукач пригод
 isn't a pushover, you know?	не з тих, ким можна помикати, знаєш?
@@ -62959,14 +62959,14 @@ worth. That's why so many of	вони варті. Тому стільки
 them are going in and out	з них і ходить туди-сюди
 of the other room, you know.	до сусідньої кімнати, знаєш.
 That... grey... haired...!	Та... сивоволоса...!
-N-no... Calm down, Alex...	Н-ні... Спокійно, Алексе...
+N-no... Calm down, Alex...	Н-ні... Спокійно, Алекс...
 Lose your head, you lose	Втратиш голову — втратиш
 everything... D-don't stoop	усе... Н-не опускайся
 down to her level.	до її рівня.
 Alright, I'm not in any	Гаразд, я не в
 position to make demands	становищі чогось від тебе
-of you... But I would really	вимагати... Але я був би дуже
-appreciate it if you would	вдячний, якби ти
+of you... But I would really	вимагати... Але я була б дуже
+appreciate it if you would	вдячна, якби ти
 bring me 5 Runes of the	приніс мені 5 Rune of the
 Darkness as soon as possible.	Darkness якнайшвидше.
 Oh! Thank you	О! Щиро
@@ -62984,8 +62984,8 @@ shut up for a bit?	трохи помовчиш?
 Why? I'm the one who	А що? Це ж я
 does all the grunt work	роблю всю чорну роботу
 and actual research.	й справжні дослідження.
-You think you're so	Ти вважаєш себе таким
-big just ''supervising...''	важливим, бо лише «наглядаєш...»
+You think you're so	Ти вважаєш себе такою
+big just ''supervising...''	важливою, бо лише «наглядаєш...»
 J-Julian!	Ю-Юліане!
 Right, right, we've	Так, так, у нас
 got a visitor. Yeah,	гість. Так,
@@ -62998,15 +62998,15 @@ project soon. Thanks once	проєкт. Ще раз дякую
 again for all of your help.	за всю твою допомогу.
 Hm? Oh, this isn't	Гм? О, цього
 enough Runes of the	не вистачає Rune of the
-Darkness. I asked you	Darkness. Я просив тебе
+Darkness. I asked you	Darkness. Я просила тебе
 to bring me 5 of them...	принести мені 5 штук...
 ...Darn it! I think I might	...Чорт! Здається, я
-have miscalculated. Maybe	прорахувався. Може, мені
+have miscalculated. Maybe	прорахувалася. Може, мені
 I really do need more of	справді потрібно більше
 these. What am I gonna do?	їх. Що ж мені робити?
 And what is that grey haired	І що задумала та сивоволоса
 crone thinking? Hmmmm...	карга? Гм-м-м...
-O-Oh! I had no idea that	О-О! Я й не знав, що
+O-Oh! I had no idea that	О-О! Я й не знала, що
 you were there! Y-you	ти тут! Т-ти
 didn't hear anything	не чув нічого
 s-strange, did you?	д-дивного, правда?
@@ -63019,7 +63019,7 @@ volunteers, but we should	добровольців, але ми мусимо
 at least give them something!	хоча б щось їм давати!
 How can she do this?! Oh, er,	Як вона може таке робити?! О, е-е,
 let me introduce myself first.	дозволь спершу представитися.
-As supervisor of this	Як керівникові цієї
+As supervisor of this	Як керівниці цієї
 operation, I'm ashamed to	операції, мені соромно
 say that the excavation is	казати, що розкопки
 proceeding behind schedule.	відстають від графіка.
@@ -63034,7 +63034,7 @@ reason why she's here...!	причина, чому вона тут...!
 something? I'm sorry,	щось? Вибач,
 but I can't help you	але я не можу тобі допомогти
 right now. I'm pretty	зараз. Я дуже
-busy, so I just want to	зайнятий, тож хочу, щоб
+busy, so I just want to	зайнята, тож хочу, щоб
 be left alone for a while.	мене на якийсь час залишили в спокої.
 [Laura]	[Лаура]
 Hm? What are you doing	Гм? Що ти тут
@@ -63071,3 +63071,603 @@ a great service your country,	велику послугу своїй країні,
 the Rune-Midgart's Kingdom.	Королівству Rune-Midgarts.
 Think about it!	Подумай лишень!
 You'd be making a great	Ти зробиш великий
+contribution, helping us	внесок, допомагаючи нам
+learn more about the age	більше дізнатися про епоху,
+when the gods showed	коли боги являлися
+themselves to humans!	людям!
+Nah, forget it.	Ні, забудьте.
+Yes, I'll do it!	Так, я це зроблю!
+W-Wait! Think about	С-стривай! Подумай, як
+the importance of learning	важливо дізнатися
+about the age of gods! If you	про епоху богів! Якщо ти
+don't help us, then who will?	нам не допоможеш, то хто?
+We need to work together to	Ми мусимо працювати разом, щоб
+build a better future, right?	будувати краще майбутнє, так?
+But you can't pay me.	Але ж ви не можете мені заплатити.
+Alright, I'll do it.	Гаразд, я це зроблю.
+It's like I said	Як я вже казала.
+before. I don't have	Мені нічим
+anything to pay you.	тобі заплатити.
+Curses! If this project had	Прокляття! Якби цей проєкт мав
+more funding, we'd have more	більше фінансування, у нас було б
+than a cheesy recruitment ad,	щось більше за дешеве оголошення
+and some professional staff	і професійний персонал,
+like those rich Schwaltzvalt	як у тих багатих дітлахів із Республіки
+Republic boys in the next room!	Schwartzvald у сусідній кімнаті!
+Fine, it's your choice	Гаразд, це твій вибір,
+whether you want to work	чи хочеш ти працювати
+for us. I'm just disappointed	на нас. Мені просто прикро,
+that someone like you won't	що хтось такий, як ти, не
+help us. I mean, don't you	допоможе нам. Тобто невже в тебе
+have any patriotism at all?	немає жодного патріотизму?
+Perfect! Now, you first	Чудово! Тепер спершу
+you need to go to the shrine	тобі треба піти до святилища
+and survey the area for your	й оглянути місцевість
+own benefit. Talk to the Boatman,^FFFFFF ^000000 and he'll take you there, okay?	самому. Поговори з Човнярем,^FFFFFF ^000000 і він тебе туди відвезе, гаразд?
+Hurry up and come back soon!	Поквапся й швидше повертайся!
+what are you guys	що ви тут
+doing over here?	робите?
+What are we doing...?	Що ми робимо...?
+This is the shrine expedition	Це офіс експедиції
+office. You know, we're doing	до святилища. Знаєш, ми
+research on the artifacts found	досліджуємо артефакти, знайдені
+in the Odin Shrine on behalf	в Odin Shrine, від імені
+of the Rune-Midgarts Kingdom.	Королівства Rune-Midgarts.
+About Alex and Julian	Про Алекс і Юліана
+Alright, now I understand.	Гаразд, тепер я розумію.
+These people in the other	Ці люди в сусідній
+room, Alex and Julian, are	кімнаті, Алекс і Юліан,
+they also working in this same	вони теж працюють у цій самій
+expedition in the Odin Shrine?	експедиції в Odin Shrine?
+...Oh. You must be working	...О. Ти, мабуть, працюєш
+for those rich Schwaltvalt	на тих багатих дітлахів із Республіки
+Republic kids. I can't work	Schwartzvald. Я зовсім не можу
+with that impudent girl, at	працювати з тією зухвалою дівчиною,
+all, so we're actually working	тож ми насправді працюємо
+in separate offices.	в окремих офісах.
+Sorry, let me introduce	Вибач, дозволь
+myself. I'm Laura Laurence,	представитися. Я Лаура Лоренс,
+the leader of the Odin Shrine	керівниця експедиції в Odin Shrine
+expedition for the Rune Midgarts^FFFFFF ^000000 Kingdom. Ashe Milton is my	від Королівства^FFFFFF ^000000 Rune-Midgarts. Еш Мілтон — мій
+assistant for this excavation.	помічник на цих розкопках.
+If you'd rather do	Якщо ти волієш
+a service for your	послужити своїй
+country and quit working	країні й кинути роботу
+for those wealthy snobs, then	на тих багатих снобів, то
+come back here and let me know.	повертайся сюди й скажи мені.
+Hey, I know you...	Гей, я тебе знаю...
+You're a volunteer for the	Ти доброволець в експедиції
+other office's expedition,	іншого офісу,
+right? Your timing couldn't	так? Ти прийшов якраз
+be more perfect. Why don't	вчасно. Чому б тобі
+you help us for a while?	трохи нам не допомогти?
+Basically, I want you	Загалом, я хочу, щоб ти
+to spy on that snobby girl,	шпигував за тією зарозумілою дівчиною,
+Alex of the Schwaltzvalt	Алекс з офісу Республіки
+Republic office, and report	Schwartzvald, і доповідав
+what she's actually doing to me. ^FFFFFF ^000000	мені, що вона насправді робить. ^FFFFFF ^000000
+I have to know...	Я мушу знати...
+I need to know whether	Мені треба знати, чи
+they discovered ''that thing''	знайшли вони вже «ту річ».
+already. They can't have found	Вони не могли знайти
+it before us. It's impossible!	її раніше за нас. Це неможливо!
+Anyway, just eavesdrop	Хай там як, просто підслухай
+on the Schwaltvalt Office	офіс Schwartzvald,
+by putting your ear really	приклавши вухо до самих
+close to the door, and listen	дверей, і послухай,
+to them talk. Will you do that?	про що вони говорять. Зробиш це?
+Of course, you're	Звісно, ти
+going to do it. Right?	це зробиш. Так?
+RIGHT?!	ТАК?!
+Yeah, yeah, whatever.	Так, так, байдуже.
+I s-s-s-suppose...!	М-м-м-мабуть...!
+Yes, Ma'am!	Так, пані!
+Now do it!	А тепер роби!
+Ask the Boatman to take	Попроси Човняра відвезти
+you to the Odin Shrine so	тебе до Odin Shrine, щоб
+that you can actually see it	ти міг побачити його
+for yourself. If you don't think^FFFFFF ^000000 you can handle the expedition,	на власні очі. Якщо думаєш, що не^FFFFFF ^000000 впораєшся з експедицією,
+then you can just let me know.	то просто скажи мені.
+Have you been to the	Ти вже був у
+Odin Shrine already?	Odin Shrine?
+I know it's scary, but we	Знаю, це страшно, але нам
+need to finish our research	треба закінчити дослідження
+for the good of mankind.	на благо людства.
+You're right, Ma'am.	Ваша правда, пані.
+Did you happen to	Чи не знайшов ти
+find anything while	чогось, поки
+you were there?	був там?
+Jellopies.	Jellopy.
+You can freakin' find	Та Jellopy можна знайти
+Jellopy anywhere! I meant,	де завгодно! Я мала на увазі,
+did you find anything special	чи знайшов ти щось особливе
+while you were at the shrine!	у святилищі!
+Well, that's fine.	Що ж, нічого.
+I did tell you to just	Я ж казала тобі просто
+take a look around, so	роззирнутися, тож
+I didn't expect you to	не чекала, що ти
+bring me anything.	мені щось принесеш.
+Anyway, are you still willing	Хай там як, ти ще хочеш
+to help us? I know that I said	нам допомогти? Знаю, я казала,
+that we can't pay you, but to	що ми не можемо тобі заплатити, але,
+be fair, I can offer you something from my special collection.	чесно кажучи, я можу запропонувати щось зі своєї особливої колекції.
+Who are the guys in the other room?	Хто ті хлопці в сусідній кімнаті?
+Oh, those are the	О, це
+Schwartzvalt Republic	представники Республіки Schwartzvald
+representatives for this	в цій
+Odin Shrine expedition.	експедиції в Odin Shrine.
+Personally, I think they're	Особисто я думаю, що вони
+just a bunch of rich phonies.	просто купка багатих пустодзвонів.
+And that Alex girl...	А та дівчина Алекс...
+She may seem polite,	Вона може здаватися ввічливою,
+but she's always giving	але завжди кидає
+these dirty looks, and	ці косі погляди й
+greets me with a fake	вітається зі мною фальшивою
+smile. I hate her!	усмішкою. Ненавиджу її!
+Ms. Laurence...!	Пані Лоренс...!
+Stop it, please!	Припиніть, будь ласка!
+It's embarassing to	Соромно
+hear you talk about	чути, як ви так говорите
+a colleague like that.	про колегу.
+C-colleague?! No way!	К-колегу?! Ну вже ні!
+I despise that spoiled brat,	Я зневажаю цю розпещену дівку,
+and she doesn't deserve the	і вона не заслуговує на
+position that her rich daddy	посаду, яку їй, мабуть,
+probably bought for her! Grrr!	купив багатий татко! Гр-р-р!
+Come back later, I'm too mad!	Приходь пізніше, я надто зла!
+If you're having second	Якщо в тебе є
+thoughts, it might not be	сумніви, то, може, працювати на мене
+the best idea to work for me.	не найкраща ідея.
+I mean, I believe in following	Тобто я вірю, що варто
+your gut instincts, you know?	слухатися свого чуття, знаєш?
+That's what I've been	Саме це я й
+waiting to hear! Alright,	хотіла почути! Гаразд,
+please fetch me ^3355FF5 Runes of	будь ласка, принеси мені ^3355FF5 Rune of
+the Darkness^000000 from the Odin	the Darkness^000000 з Odin
+Shrine. Go now, adventurer~	Shrine. Іди, шукачу пригод~
+Hm? You've got a job	Гм? У тебе ж є робота,
+to do, don't you? What	хіба ні? Що ти
+are you still doing here?	досі тут робиш?
+Don't worry, I'm leaving.	Не хвилюйтеся, я вже йду.
+You're supposed	Ти маєш
+of the Darkness^000000. Now,	of the Darkness^000000. Тож
+don't forget this time!	цього разу не забудь!
+Well, try to hurry up	Що ж, постарайся поквапитися,
+if you can. I'm already	якщо зможеш. Я вже
+behind schedule because	відстаю від графіка, бо
+we have to work with those	нам доводиться працювати з тими
+snobby rich kids in the	зарозумілими багатими дітлахами в
+other office. ^333333*Sigh...*^000000	іншому офісі. ^333333*Зітх...*^000000
+Oh, you've come back.	О, ти повернувся.
+So where are the Runes	То де ж Rune
+of the Darkness you brought?	of the Darkness, які ти приніс?
+Er, I don't have them yet...	Е-е, у мене їх ще немає...
+Right here!	Ось тут!
+This isn't really one	Це не та
+of those jobs where you	робота, де можна
+can take your time. Sure,^FFFFFF ^000000 I didn't give you a deadline, but	не поспішати. Так,^FFFFFF ^000000 я не давала тобі терміну, але
+we can't make progress on our^FFFFFF ^000000 research until you make progress.	ми не просунемося в дослідженнях,^FFFFFF ^000000 поки не просунешся ти.
+Oooh, nice job. It's good	О-о, чудова робота. Добре,
+that we have more of these	що в нас є більше цих штук
+to study. Though, it seems	для вивчення. Хоча, здається,
+that the more we research,	що більше ми досліджуємо,
+the quicker it seems that	то швидше здається, що
+we're not getting anywhere...	ми нікуди не просуваємося...
+Ashe. Why aren't we	Еше. Чому ми
+making any progress?	ніяк не просуваємося?
+What exactly have you	Що саме ти
+been doing? None of those	робив? На жодній із цих
+runes have any writing?	рун немає написів?
+Well, I think there's	Ну, думаю, написи
+supposed to be writing,	мають бути,
+but these runes are pretty	але ці руни досить
+old. I've got to polish this	старі. Мені треба відчистити цей
+gunk off without damaging	бруд, не пошкодивши
+any writing that's there...	написів, які там є...
+By the way, what have the other guys been doing?	До речі, а що роблять інші хлопці?
+What, they don't do anything but wasting their time?	Що, вони нічого не роблять, лише марнують час?
+Ah~ I see. They are thinking that this is the perfect excuse	А~ Зрозуміло. Вони вважають, що це ідеальний привід
+for them to relax and rest.	відпочити й розслабитися.
+Well, somehow they are the citizens of this country, you know.	Що ж, вони ж таки громадяни цієї країни, знаєш.
+What do you think those	Як думаєш, що роблять
+Schwaltzvalt snobs are doing?	ті сноби зі Schwartzvald?
+They must think this project	Вони, мабуть, вважають цей проєкт
+is an excuse for them to relax	приводом розслабитися
+and slack off! They can afford^FFFFFF ^000000 to, obviously. Hmpf! Rich people!	й байдикувати! Вони ж можуть^FFFFFF ^000000 собі це дозволити, очевидно. Хмпф! Багатії!
+They've got things so easy,	Їм усе так легко дається,
+while we're barely covering	а ми ледве покриваємо
+our research expenses!	витрати на дослідження!
+In fact, we've had to cut	Власне, нам довелося на всьому
+so many corners, skip	економити, пропускати
+meals and amenities...	їжу й відмовлятися від зручностей...
+I know! How can we	Знаю! Як можна
+carry on professional	вести професійні
+research in a shack?	дослідження в халупі?
+We're literally living at	Ми тут буквально живемо
+poverty standards here...	за межею бідності...
+Are we still researchers?	Чи ми ще дослідники?
+I know that!	Я знаю!
+I know that already!	Я це вже знаю!
+S-stop bringing it up!	П-перестань про це нагадувати!
+This is pathetic.	Це жалюгідно.
+I can't even afford the	У мене навіть немає
+energy to continue this	сил продовжувати цю
+conversation. You too,	розмову. Ти теж,
+why don't you take a rest?	чому б тобі не відпочити?
+What is this?!	Що це?!
+You're supposed to	Ти мав
+bring me 5 of them!	принести мені 5 штук!
+Is this your way of	Це твій спосіб
+saying that you don't	сказати, що ти не
+want to work for us?	хочеш на нас працювати?
+Why don't you say it	Чому б тобі не сказати це
+to my face, eh?	мені в обличчя, га?
+Ms. Laurence, please,	Пані Лоренс, будь ласка,
+calm down! We're in no	заспокойтеся! Ми не в тому
+position to yell at anyone,	становищі, щоб на когось кричати,
+especially volunteers! You	особливо на добровольців! Хто-хто,
+of all people should know	а ви мали б знати,
+that they're doing us a favor!	що вони роблять нам послугу!
+Okay, Ashe, I get it!	Гаразд, Еше, я зрозуміла!
+And as for you, I'll give	А тобі я дам
+you another chance. Next	ще один шанс. Коли
+time you see me, bring	наступного разу мене побачиш, принеси
+5 Runes of the Darkness!	5 Rune of the Darkness!
+...Only one?	...Лише одну?
+Look at me. I asked	Подивися на мене. Я просила
+you for five. I know that	в тебе п'ять. Знаю, що
+one is better than nothing...	одна краще, ніж нічого...
+But it's pretty darn close. Go	Але це майже те саме. Іди
+get me 4 more this instant!	й принеси мені ще 4 негайно!
+Huh? Th-that's all?!	Га? Ц-це все?!
+When I ask for 5 Runes	Коли я прошу 5 Rune
+of the Darkness, I mean	of the Darkness, я маю на увазі
+5, not 2. Now hurry up	5, а не 2. А тепер поквапся
+and just do what I asked!	й просто зроби, що я просила!
+One, two, three...	Одна, дві, три...
+That's it? Don't you	І все? Ти що, не
+know how to count to 5?	вмієш рахувати до 5?
+Go and get me more of those	Іди й принеси мені ще
+Runes of the Darkness now!	Rune of the Darkness негайно!
+I wonder how much progress	Цікаво, наскільки просунулися
+those pampered Schwaltzvalt	ті розпещені сноби
+snobs actually made. They've	зі Schwartzvald. У них є
+got the funds, so they could	гроші, тож вони цілком можуть
+actually be further ahead	бути попереду
+than we are right now...	нас...
+...Hey, you.	...Гей, ти.
+...Me?	...Я?
+Hey, hey!	Гей, гей!
+Hey hey hey!	Гей-гей-гей!
+What are you standing	Чого ти тут
+around here for? Go and	стовбичиш? Іди й
+eavesdrop on those snobs	підслухай тих снобів
+next door! I must know	по сусідству! Я мушу знати,
+what they're really up to!	що вони насправді задумали!
+Frankly, I know I'm paying	Чесно кажучи, знаю, що нічого
+you nothing to be spy, but	не плачу тобі за шпигунство, але
+please tell me what you	будь ласка, розкажи, що ти
+learned about the Schwaltzvalt	дізнався про Дослідницьку групу
+Republic Research Team.	Республіки Schwartzvald.
+Giantes	Giantes
+Ymir's Heart	Ymir's Heart
+I'm guessing that you're	Гадаю, ти
+already familiar with the	вже знайома з
+creature known as Giantes	істотою на ім'я Giantes,
+since you're an archaeologist.	адже ти археологиня.
+Of course! It's an	Звісно! Це
+ancient beast on which	давній звір, яким
+the Guardians were inspired.	надихалися творці Guardian.
+N-no way...! Are they here to	Н-не може бути...! Вони тут, щоб
+finish their guardian research?	закінчити дослідження guardian?
+What else did you learn?	Що ще ти дізнався?
+Well, have you	Ну, ви
+ever heard of Ymir's...	коли-небудь чули про Ymir's...
+...Heart?	...Heart?
+Ymir's Heart, right?	Ymir's Heart, так?
+Ashe, you know about	Еше, ти знаєш
+this? What exactly	про це? Що таке
+is Ymir's Heart?	Ymir's Heart?
+It's candy.	Це цукерка.
+It's a book.	Це книжка.
+It's a place.	Це місце.
+Ymir was a giant...	Імір був велетнем...
+It's this...	Це оце...
+Um, really...	Е-е, справді...
+Er, you see...	Е-е, розумієте...
+A lot of people know	Багато людей знає
+about Ymir's Heart...	про Ymir's Heart...
+You know the expression,	Знаєте вислів
+''Home is where the heart	«Дім там, де
+is?'' Er, well, Ymir's Heart...	серце»? Е-е, ну, Ymir's Heart...
+The truth is,	Правда в тому,
+Ymir was this giant...	що Імір був велетнем...
+Ymir's Heart?	Ymir's Heart?
+That's a clothing	Це ж бренд
+brand, isn't it? Yeah,	одягу, так? Так,
+it's popular amongst	він популярний серед
+the trendy crowd in the	модників у
+Clothing brand?	Бренд одягу?
+You mean those snobs	Тобто ті сноби
+are just spending their	просто проводять
+time talking about fashion	час, балакаючи про моду?
+in there? Huh. Don't they	Ха. Невже їм
+have better things to do?	більше нічим зайнятися?
+In the meantime, would	А тим часом чи не
+you do one more favor for	зробиш мені ще одну послугу?
+me? I'd like you to go to	Я хочу, щоб ти пішов
+the shrine one last time.	до святилища востаннє.
+I hear that it's built on	Я чула, що воно збудоване на
+two connected islands...	двох з'єднаних островах...
+I want you to check the	Я хочу, щоб ти оглянув
+inner island, and see	внутрішній острів і подивився,
+what you can find while	що зможеш знайти, поки
+I investigate the Schwaltzvalt	я розслідую Дослідницьку групу
+Research Team. I'm sorry, but	Schwartzvald. Вибач, але
+you're the only one I can ask.	ти єдиний, кого я можу попросити.
+Nothing...?	Нічого...?
+Are you sure that's	Ти певен, що це
+all you learned?	все, що ти дізнався?
+What could be going on?	Що ж там відбувається?
+Hopefully I'll be able	Сподіваюся, я зможу
+to find the answers...	знайти відповіді...
+Say, are you here	Слухай, ти тут
+for a job? We're looking	щодо роботи? Ми шукаємо
+for someone that's passionate	людину, яка захоплюється
+about ancient history. If you	давньою історією. Якщо ти
+want to make money, then this	хочеш заробити, то це
+this the wrong place for you~	не те місце для тебе~
+This is supposed to be	Це мали бути
+a collaborative excavation,	спільні розкопки,
+but the team leaders are too	але керівники груп надто
+stubborn and refuse to make	вперті й відмовляються
+any compromises. It's been	йти на будь-які компроміси. Це
+incredibly frustrating...	неймовірно дратує...
+Basically, each of our teams	Загалом, кожна наша група
+is conducting its own research	поки що веде власні дослідження.
+for now. Now, we need your help	Тепер нам потрібна твоя допомога,
+to find any relics from the Odin ^FFFFFF ^000000 Shrine. We'd appreciate it if you	щоб знайти будь-які реліквії з Odin ^FFFFFF ^000000 Shrine. Ми будемо вдячні, якщо ти
+brought as many as you can!	принесеш якомога більше!
+You sure you want	Ти певен, що хочеш
+to work for someone	працювати на когось
+like my boss? Can't	на кшталт моєї начальниці? Хіба
+you tell that she's	ти не бачиш, що вона
+evil? Escape from this	зла? Тікай із цього
+place while you still can!	місця, поки ще можеш!
+Julian...!	Юліане...!
+See what I mean?	Бачиш, про що я?
+Wow, you must really	Ого, ти, мабуть, справді
+like this kind of work,	любиш таку роботу,
+huh? I didn't really expect	га? Я не дуже чекав,
+that you'd go to the shrine...	що ти підеш до святилища...
+I'm amazed to see you	Я вражений, що ти так
+working so hard. You must	старанно працюєш. Ти, мабуть,
+like pleasing other people,	любиш догоджати іншим,
+I guess, but try not to be too	але намагайся не бути надто
+kind. Wouldn't want that...	добрим. Це ні до чого...
+Geez...	Ну й ну...
+You're a really nice	Ти справді добра
+person, you know that?	людина, знаєш?
+Just try not to be taken	Просто намагайся, щоб тебе
+for a sucker, okay?	не мали за простака, гаразд?
+Why are both of our	Чому обидві наші
+team leaders so bull	керівниці такі
+headed? Maybe it has	вперті? Може, це пов'язано
+something to do with	з тим, що вони
+them being old and single.	старі й самотні.
+Don't tell them I said that!	Не кажи їм, що я таке сказав!
+Hello, may I help you?	Вітаю, чим можу допомогти?
+unauthorized personnel	стороннім особам
+are prohibited from entering	вхід заборонено
+this area. Have you come to	до цієї зони. Ви прийшли
+assist in the expedition?	допомогти експедиції?
+Oh, you've here in response	О, ви тут за
+to the recruitment notice?	оголошенням про набір?
+Well then, let me give you	Що ж, тоді дозвольте мені
+a brief idea about the work.	коротко розповісти про роботу.
+First off, we can't pay you any	Насамперед, ми не можемо платити вам
+money, so you'd be a volunteer.	грошей, тож ви будете добровольцем.
+Instead, you're allowed to	Натомість ви можете
+keep whatever you excavate	залишити собі все, що відкопаєте
+in the Odin Shrine, so long	в Odin Shrine, якщо тільки
+as we don't need it for our	нам це не потрібно для
+research. This opportunity	досліджень. Ця нагода
+might prove worthwhile to you.	може виявитися для вас вигідною.
+Now, we should be working	Ми мали б працювати
+together with the Schwaltvalt	разом із Дослідницькою групою
+Republic's Research Team, but	Республіки Schwartzvald, але
+our leaders aren't getting along^FFFFFF ^000000 at all. There's just a huge	наші керівниці зовсім не^FFFFFF ^000000 ладнають. Це просто величезне
+clash of personalities...	зіткнення характерів...
+In any case, if you'd	Хай там як, якщо ви
+like to join us in our	хочете приєднатися до наших
+efforts to uncover the	зусиль, щоб розкрити
+secrets of the past, then	таємниці минулого, то
+please speak to Ms. Laurence.	будь ласка, поговоріть із пані Лоренс.
+So you're off to the	То ви вирушаєте до
+Odin Shrine? Good luck,	Odin Shrine? Щасти вам,
+and be careful, alright?	і будьте обережні, гаразд?
+Oh, you're back	О, ви повернулися
+earlier than I thought!	раніше, ніж я думав!
+I think someone with	Думаю, хтось із
+your talent can be	вашим талантом може
+a really big help to us!	стати нам великою підмогою!
+Hm? You've decided to	Гм? Ви вирішили
+help the Schwaltzvalt Team?	допомогти групі Schwartzvald?
+That's fine, but I'm afraid	Це нічого, але боюся,
+Ms. Laurence may be a little	пані Лоренс може трохи
+upset by that. Well, it's fine	засмутитися. Що ж, мене це
+with me. I don't really care.	влаштовує. Мені, власне, байдуже.
+How's the work coming	Як просувається
+along? I know the team	робота? Я знаю, що керівниці
+leaders hate each other,	груп ненавидять одна одну,
+but they should recognize	але їм варто визнати,
+that one person's victory	що перемога одного в
+in research is victory for all.	дослідженнях — перемога для всіх.
+Please keep up	Будь ласка, продовжуйте
+Well, it looks like	Що ж, схоже,
+everything turned out	зрештою все
+alright in the end, huh?	закінчилося добре, га?
+Good work getting those runes.	Чудова робота з тими рунами.
+Oh, dear, you don't	Ой, леле, ви
+look very well. Did	не дуже добре виглядаєте. Невже
+I know that Ms. Laurence	Я знаю, що пані Лоренс
+can be... vocally aggressive,	буває... гучно агресивною,
+but I'm sure that she really	але я певен, що вона справді
+appreciates all of your hard	цінує всю вашу тяжку
+work. Thank you so much for	працю. Щиро дякую за
+all of your efforts~	всі ваші старання~
+Why does Ms. Laurence	Чому пані Лоренс
+have to be this way?	має бути такою?
+I honestly think this	Чесно кажучи, думаю, це
+rivalry is awfully petty...	суперництво страшенно дріб'язкове...
+Don't worry	Не хвилюйтеся
+about it~	про це~
+Please don't ask	Будь ласка, не питайте
+me about anything...	мене ні про що...
+Besides, I mean	До того ж я не бажаю
+you no harm~	вам зла~
+So it means that everyone fooled me!	То всі мене дурили!
+== Laura is violently wielding a thick file in the air. ==	== Лаура люто розмахує товстою текою. ==
+Wh-what...?!	Щ-що...?!
+Does this mean	Тобто
+that everyone has	всі
+had me fooled this	мене дурили
+whole time?! This is	весь цей час?! Це
+complete lunacy!	повне божевілля!
+about, you crazy wench?	ти мелеш, божевільна відьмо?
+You saw the shrine on the	Ти бачила святилище на
+other side! That's no secret!	іншому боці! Це не таємниця!
+I'm not talking about that!	Я не про це!
+I saw your brother digging	Я бачила, як твій брат копає
+everywhere in town in the	по всьому місту
+middle of the night!	посеред ночі!
+Lies...!	Брехня...!
+Where the hell did	Звідки, в біса,
+you get that idea?	ти це взяла?
+What makes you think	З чого ти взяла, що
+there are artifacts buried	тут, у місті,
+around here inside town?	закопані артефакти?
+Besides, what makes you	До того ж з чого ти
+think that my brother would	взяла, що мій брат
+waste so much time doing	марнуватиме стільки часу на
+something so ridiculous?	таку безглузду справу?
+Hahahaha! Yeah,	Ха-ха-ха-ха! Так,
+defend your brother	захищай свого брата
+as much as you like,	скільки завгодно,
+you hypocrite! What do	лицемірко! Яке тобі
+you care about him, I know	до нього діло, я знаю,
+you two really hate each other!	що ви одне одного ненавидите!
+I dare you to say	Ану спробуй сказати
+that again! I'll make	це ще раз! Я подбаю,
+sure that you regret it!	щоб ти про це пошкодувала!
+I know that you were helping	Я знаю, що ти допомагала
+him in his excavations. There's	йому в розкопках. Не може
+no way so much progress can be	бути, щоб такого поступу досяг
+done by one man alone! In fact,	один чоловік! Власне,
+I have evidence that proves it!	у мене є докази!
+^3355FFLaura violently	^3355FFЛаура люто
+waves a thick file	розмахує товстою текою,
+clasped in her hands.^000000	затиснутою в руках.^000000
+Argh, that's--!	Ах, це ж--!
+Now tell me, what the	А тепер скажи мені, що
+hell is ''^FF0000Ymir's Heart?^000000''	в біса таке «^FF0000Ymir's Heart?^000000»
+Julian!	Юліане!
+Uh, this isn't my fault!	Е-е, я тут ні до чого!
+Sh-she doesn't have any	В-вона не має жодного
+right to come into our office!	права заходити до нашого офісу!
+Hah! Aren't we supposed to	Ха! Хіба ми не
+be equal partners in the same	рівноправні партнери в одній
+expedition? That's what I heard	експедиції? Так мені казали
+at the beginning! But you guys	на початку! Але ви
+have something different in mind! ^FFFFFF ^000000	задумали щось інше! ^FFFFFF ^000000
+It's awfully suspicious: you	Це страшенно підозріло: ви
+guys are only going out at	виходите лише
+night, and you're making so	вночі, а розкопки в Odin
+little progress with the Odin	Shrine ледь просуваються.
+Shrine excavation. Tell me,	Скажіть мені,
+what are your true goals?!	яка ваша справжня мета?!
+I-I don't know what you're	Я-я не знаю, про що ти
+talking about! J-Julian must	говориш! Ю-Юліан, мабуть,
+have gotten some mission, and	отримав якесь завдання і
+has been carrying it out without^FFFFFF ^000000 my consent! Don't go twisting	виконував його без^FFFFFF ^000000 моєї згоди! Не перекручуй
+the facts, you... you thief!	факти, ти... злодійко!
+Thief...?!	Злодійко...?!
+Look who's	Хто б
+talking!	казав!
+^3355FFLaura tossed the file	^3355FFЛаура відкинула теку
+away, and threateningly	й загрозливо
+rolled up her sleeves.^000000	закасала рукави.^000000
+S-stop!	С-стійте!
+Both of you!	Обидві!
+Stay out of	Не лізь
+this, Ashe!	у це, Еше!
+Yeah, this is none	Так, це не
+of your business!	твоя справа!
+Oh... Oh, dear!	Ох... Ох, леле!
+Just hit me?	Ти мене вдарила?
+You crazy...!	Ти божевільна...!
+This doesn't	Це зовсім
+look good at all!	не схоже на добре!
+^3355FFAshe picked up	^3355FFЕш підняв
+the file that Laura	теку, яку відкинула
+tossed away.^000000	Лаура.^000000
+Um, I've got a favor	Е-е, у мене до вас
+of my own to ask you.	є власне прохання.
+Would you please bring	Чи не віднесете
+this file to Morroc? Just	цю теку до Morroc? Просто
+bring it to my comrade	віддайте її моєму товаришеві
+over at the South Gate.	біля Південних воріт.
+I'm sorry, but we don't	Вибачте, але в нас
+have much time left. I guess	мало часу. Мабуть,
+this is the last time we will	ми бачимося
+ever see each other, so thank	востаннє, тож дякую
+you for all your help, friend.	за всю вашу допомогу, друже.
+Don't worry, my comrade	Не хвилюйтеся, мій товариш
+at Morroc's South Gate will	біля Південних воріт Morroc
+explain everything once you	усе пояснить, щойно ви
+find him. Please hurry!	його знайдете. Будь ласка, поспішіть!
+find him. Please hurry, and	його знайдете. Будь ласка, поспішіть і
+find him as soon as you can!	знайдіть його якнайшвидше!
+what I should do!	що мені робити!
+I've stopped caring	Мені вже байдуже,
+whether they fight or	б'ються вони чи
+not... I'm so not get	ні... Я не хочу
+involved. If you want,	встрявати. Якщо хочеш,
+you can try to stop them...	можеш спробувати їх зупинити...
+...Silence.	...Тихо.
+Don't turn, don't	Не обертайся, не
+flinch, don't even	здригайся, навіть не
+breathe. You're being	дихай. За тобою
+followed. Hold on a sec	стежать. Зачекай хвильку,
+while I take care of him.	поки я з ним розберуся.
+Good. You've done some	Добре. Ти добре
+good work. Just drop the file	попрацював. Просто кинь теку
+to the ground. And for your	на землю. І заради
+own good, don't turn around.	власного блага не обертайся.
+^3355FFYou drop the file	^3355FFТи кидаєш теку
+to the ground, and it	на землю, і вона
+immediately vanishes in	миттю зникає в
+a small whirlwind of sand.^000000	маленькому вихорі піску.^000000
+I know that you've	Я знаю, що ти
+gotten involved in all	вплутався в усе
+this unexpectedly. Before	це несподівано. Перш ніж
+I leave, have you got any	я піду, чи є в тебе
+questions? Otherwise, I'll go.	запитання? Інакше я піду.
+Who's Ashe?	Хто такий Еш?
+What happened to Laura?	Що сталося з Лаурою?
+You'll never see her	Ти її більше ніколи
+again. She's already	не побачиш. Її вже
+been assigned to a new	призначили на нове
+mission. If it makes you	завдання. Якщо тобі від цього
+feel better, she's one of the	легше, вона одна з
+members of ''Secret Wing.''	членів «Secret Wing».
+She'll be fine. If you're that	З нею все буде гаразд. Якщо тебе так
+interested in archaeology,	цікавить археологія,
+you'll be happy to know that	тобі буде приємно знати, що
+she'll run the excavation the	вона вестиме розкопки так,
+way she wants to. Rekenber and Arunafeltz should leave her alone.	як захоче. Rekenber і Arunafeltz мають дати їй спокій.
+You're probably curious	Тобі, мабуть, цікаво
+about Ashe, and perhaps	про Еша, а може,
+myself as well. Now, have you	і про мене. Скажи, ти
+ever heard of ''Secret Wing?''	колись чув про «Secret Wing»?
+Secret Wing is a secret	Secret Wing — це таємна

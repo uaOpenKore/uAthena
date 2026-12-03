@@ -62893,7 +62893,7 @@ co-workers, but quite	коллеги, но, честно
 frankly, they were forced	говоря, их мне навязало
 upon me by the Rune-Midgarts	Королевство Rune-Midgarts.
 Kingdom. It can't be helped...	Ничего не поделаешь...
-Anyway, I have to accept	Как бы то ни было, я должен принять
+Anyway, I have to accept	Как бы то ни было, я должна принять
 them to help international	их ради международных
 relations or something silly	отношений или какой-то подобной
 like that. They say they're here^FFFFFF ^000000 to research religious relics,	ерунды. Говорят, они здесь,^FFFFFF ^000000 чтобы исследовать религиозные реликвии,
@@ -62926,7 +62926,7 @@ you be headed to the	должен уже идти в
 shrine already?	святилище?
 What was I supposed to gather?	Что я должен был собрать?
 I'm leaving, I'm leaving!	Ухожу, ухожу!
-already? I asked you	уже? Я просил тебя
+already? I asked you	уже? Я просила тебя
 to bring me ^3355FF5 Runes	принести мне ^3355FF5 Rune
 of the Darkness^000000. Okay,	of the Darkness^000000. Ладно,
 now hurry up and get to it.	а теперь поторопись и берись за дело.
@@ -62965,8 +62965,8 @@ everything... D-don't stoop	всё... Н-не опускайся
 down to her level.	до её уровня.
 Alright, I'm not in any	Ладно, я не в
 position to make demands	положении что-то от тебя
-of you... But I would really	требовать... Но я был бы очень
-appreciate it if you would	благодарен, если бы ты
+of you... But I would really	требовать... Но я была бы очень
+appreciate it if you would	благодарна, если бы ты
 bring me 5 Runes of the	принёс мне 5 Rune of the
 Darkness as soon as possible.	Darkness как можно скорее.
 Oh! Thank you	О! Огромное
@@ -62984,8 +62984,8 @@ shut up for a bit?	немного помолчишь?
 Why? I'm the one who	А что? Это ведь я
 does all the grunt work	делаю всю чёрную работу
 and actual research.	и настоящие исследования.
-You think you're so	Ты считаешь себя таким
-big just ''supervising...''	важным, потому что лишь «надзираешь...»
+You think you're so	Ты считаешь себя такой
+big just ''supervising...''	важной, потому что лишь «надзираешь...»
 J-Julian!	Ю-Юлиан!
 Right, right, we've	Да, да, у нас
 got a visitor. Yeah,	гость. Да,
@@ -62998,15 +62998,15 @@ project soon. Thanks once	проект. Ещё раз спасибо
 again for all of your help.	за всю твою помощь.
 Hm? Oh, this isn't	Хм? О, этого
 enough Runes of the	не хватает Rune of the
-Darkness. I asked you	Darkness. Я просил тебя
+Darkness. I asked you	Darkness. Я просила тебя
 to bring me 5 of them...	принести мне 5 штук...
 ...Darn it! I think I might	...Чёрт! Кажется, я
-have miscalculated. Maybe	просчитался. Может, мне
+have miscalculated. Maybe	просчиталась. Может, мне
 I really do need more of	правда нужно больше
 these. What am I gonna do?	их. Что же мне делать?
 And what is that grey haired	И что задумала эта седовласая
 crone thinking? Hmmmm...	карга? Хм-м-м...
-O-Oh! I had no idea that	О-О! Я и не знал, что
+O-Oh! I had no idea that	О-О! Я и не знала, что
 you were there! Y-you	ты здесь! Т-ты
 didn't hear anything	не слышал ничего
 s-strange, did you?	с-странного, правда?
@@ -63019,7 +63019,7 @@ volunteers, but we should	добровольцев, но мы должны
 at least give them something!	хотя бы что-то им давать!
 How can she do this?! Oh, er,	Как она может такое делать?! О, э-э,
 let me introduce myself first.	позволь сначала представиться.
-As supervisor of this	Как руководителю этой
+As supervisor of this	Как руководительнице этой
 operation, I'm ashamed to	операции, мне стыдно
 say that the excavation is	говорить, что раскопки
 proceeding behind schedule.	отстают от графика.
@@ -63034,7 +63034,7 @@ reason why she's here...!	причина, почему она здесь...!
 something? I'm sorry,	что-то? Прости,
 but I can't help you	но я не могу тебе помочь
 right now. I'm pretty	сейчас. Я очень
-busy, so I just want to	занят, так что хочу, чтобы
+busy, so I just want to	занята, так что хочу, чтобы
 be left alone for a while.	меня на какое-то время оставили в покое.
 [Laura]	[Лаура]
 Hm? What are you doing	Хм? Что ты здесь
@@ -63071,3 +63071,603 @@ a great service your country,	великую услугу своей стране,
 the Rune-Midgart's Kingdom.	Королевству Rune-Midgarts.
 Think about it!	Подумай только!
 You'd be making a great	Ты сделаешь большой
+contribution, helping us	вклад, помогая нам
+learn more about the age	больше узнать об эпохе,
+when the gods showed	когда боги являлись
+themselves to humans!	людям!
+Nah, forget it.	Нет, забудьте.
+Yes, I'll do it!	Да, я это сделаю!
+W-Wait! Think about	П-погоди! Подумай, как
+the importance of learning	важно узнать
+about the age of gods! If you	об эпохе богов! Если ты
+don't help us, then who will?	нам не поможешь, то кто?
+We need to work together to	Мы должны работать вместе, чтобы
+build a better future, right?	строить лучшее будущее, да?
+But you can't pay me.	Но ведь вы не можете мне заплатить.
+Alright, I'll do it.	Ладно, я это сделаю.
+It's like I said	Как я уже говорила.
+before. I don't have	Мне нечем
+anything to pay you.	тебе заплатить.
+Curses! If this project had	Проклятье! Будь у этого проекта
+more funding, we'd have more	больше финансирования, у нас было бы
+than a cheesy recruitment ad,	что-то большее, чем дешёвое объявление,
+and some professional staff	и профессиональный персонал,
+like those rich Schwaltzvalt	как у тех богатеньких деток из Республики
+Republic boys in the next room!	Schwartzvald в соседней комнате!
+Fine, it's your choice	Ладно, это твой выбор,
+whether you want to work	хочешь ли ты работать
+for us. I'm just disappointed	на нас. Мне просто обидно,
+that someone like you won't	что кто-то такой, как ты, не
+help us. I mean, don't you	поможет нам. То есть неужели у тебя
+have any patriotism at all?	нет никакого патриотизма?
+Perfect! Now, you first	Отлично! Теперь сначала
+you need to go to the shrine	тебе нужно пойти в святилище
+and survey the area for your	и осмотреть местность
+own benefit. Talk to the Boatman,^FFFFFF ^000000 and he'll take you there, okay?	самому. Поговори с Лодочником,^FFFFFF ^000000 и он тебя туда отвезёт, ладно?
+Hurry up and come back soon!	Поторопись и скорее возвращайся!
+what are you guys	что вы здесь
+doing over here?	делаете?
+What are we doing...?	Что мы делаем...?
+This is the shrine expedition	Это офис экспедиции
+office. You know, we're doing	в святилище. Знаешь, мы
+research on the artifacts found	исследуем артефакты, найденные
+in the Odin Shrine on behalf	в Odin Shrine, от имени
+of the Rune-Midgarts Kingdom.	Королевства Rune-Midgarts.
+About Alex and Julian	Об Алекс и Юлиане
+Alright, now I understand.	Ладно, теперь я понимаю.
+These people in the other	Эти люди в соседней
+room, Alex and Julian, are	комнате, Алекс и Юлиан,
+they also working in this same	они тоже работают в этой же
+expedition in the Odin Shrine?	экспедиции в Odin Shrine?
+...Oh. You must be working	...О. Ты, наверное, работаешь
+for those rich Schwaltvalt	на тех богатеньких деток из Республики
+Republic kids. I can't work	Schwartzvald. Я совсем не могу
+with that impudent girl, at	работать с этой наглой девчонкой,
+all, so we're actually working	так что мы на самом деле работаем
+in separate offices.	в отдельных офисах.
+Sorry, let me introduce	Прости, позволь
+myself. I'm Laura Laurence,	представиться. Я Лаура Лоренс,
+the leader of the Odin Shrine	руководитель экспедиции в Odin Shrine
+expedition for the Rune Midgarts^FFFFFF ^000000 Kingdom. Ashe Milton is my	от Королевства^FFFFFF ^000000 Rune-Midgarts. Эш Милтон — мой
+assistant for this excavation.	помощник на этих раскопках.
+If you'd rather do	Если ты предпочтёшь
+a service for your	послужить своей
+country and quit working	стране и бросить работу
+for those wealthy snobs, then	на тех богатых снобов, то
+come back here and let me know.	возвращайся сюда и скажи мне.
+Hey, I know you...	Эй, я тебя знаю...
+You're a volunteer for the	Ты доброволец в экспедиции
+other office's expedition,	другого офиса,
+right? Your timing couldn't	да? Ты пришёл как нельзя
+be more perfect. Why don't	кстати. Почему бы тебе
+you help us for a while?	немного нам не помочь?
+Basically, I want you	В общем, я хочу, чтобы ты
+to spy on that snobby girl,	шпионил за этой заносчивой девчонкой,
+Alex of the Schwaltzvalt	Алекс из офиса Республики
+Republic office, and report	Schwartzvald, и докладывал
+what she's actually doing to me. ^FFFFFF ^000000	мне, что она на самом деле делает. ^FFFFFF ^000000
+I have to know...	Я должна знать...
+I need to know whether	Мне нужно знать,
+they discovered ''that thing''	нашли ли они уже «ту вещь».
+already. They can't have found	Они не могли найти
+it before us. It's impossible!	её раньше нас. Это невозможно!
+Anyway, just eavesdrop	Как бы то ни было, просто подслушай
+on the Schwaltvalt Office	офис Schwartzvald,
+by putting your ear really	приложив ухо к самой
+close to the door, and listen	двери, и послушай,
+to them talk. Will you do that?	о чём они говорят. Сделаешь это?
+Of course, you're	Конечно, ты
+going to do it. Right?	это сделаешь. Да?
+RIGHT?!	ДА?!
+Yeah, yeah, whatever.	Да, да, без разницы.
+I s-s-s-suppose...!	Н-н-н-наверное...!
+Yes, Ma'am!	Да, мэм!
+Now do it!	А теперь делай!
+Ask the Boatman to take	Попроси Лодочника отвезти
+you to the Odin Shrine so	тебя в Odin Shrine, чтобы
+that you can actually see it	ты мог увидеть его
+for yourself. If you don't think^FFFFFF ^000000 you can handle the expedition,	своими глазами. Если думаешь, что не^FFFFFF ^000000 справишься с экспедицией,
+then you can just let me know.	то просто скажи мне.
+Have you been to the	Ты уже был в
+Odin Shrine already?	Odin Shrine?
+I know it's scary, but we	Знаю, это страшно, но нам
+need to finish our research	нужно закончить исследования
+for the good of mankind.	на благо человечества.
+You're right, Ma'am.	Вы правы, мэм.
+Did you happen to	Не нашёл ли ты
+find anything while	чего-нибудь, пока
+you were there?	был там?
+Jellopies.	Jellopy.
+You can freakin' find	Да Jellopy можно найти
+Jellopy anywhere! I meant,	где угодно! Я имела в виду,
+did you find anything special	нашёл ли ты что-то особенное
+while you were at the shrine!	в святилище!
+Well, that's fine.	Что ж, ничего.
+I did tell you to just	Я ведь говорила тебе просто
+take a look around, so	осмотреться, так что
+I didn't expect you to	не ждала, что ты
+bring me anything.	мне что-то принесёшь.
+Anyway, are you still willing	Как бы то ни было, ты ещё хочешь
+to help us? I know that I said	нам помочь? Знаю, я говорила,
+that we can't pay you, but to	что мы не можем тебе заплатить, но,
+be fair, I can offer you something from my special collection.	честно говоря, я могу предложить что-то из своей особой коллекции.
+Who are the guys in the other room?	Кто те ребята в соседней комнате?
+Oh, those are the	О, это
+Schwartzvalt Republic	представители Республики Schwartzvald
+representatives for this	в этой
+Odin Shrine expedition.	экспедиции в Odin Shrine.
+Personally, I think they're	Лично я думаю, что они
+just a bunch of rich phonies.	просто кучка богатых пустозвонов.
+And that Alex girl...	А эта девчонка Алекс...
+She may seem polite,	Она может казаться вежливой,
+but she's always giving	но всегда бросает
+these dirty looks, and	эти косые взгляды и
+greets me with a fake	здоровается со мной фальшивой
+smile. I hate her!	улыбкой. Ненавижу её!
+Ms. Laurence...!	Госпожа Лоренс...!
+Stop it, please!	Прекратите, пожалуйста!
+It's embarassing to	Стыдно
+hear you talk about	слышать, как вы так говорите
+a colleague like that.	о коллеге.
+C-colleague?! No way!	К-коллеге?! Ну уж нет!
+I despise that spoiled brat,	Я презираю эту избалованную девицу,
+and she doesn't deserve the	и она не заслуживает
+position that her rich daddy	должности, которую ей, наверное,
+probably bought for her! Grrr!	купил богатый папочка! Гр-р-р!
+Come back later, I'm too mad!	Приходи позже, я слишком зла!
+If you're having second	Если у тебя есть
+thoughts, it might not be	сомнения, то, может, работать на меня
+the best idea to work for me.	не лучшая идея.
+I mean, I believe in following	То есть я верю, что стоит
+your gut instincts, you know?	слушаться своего чутья, знаешь?
+That's what I've been	Именно это я и
+waiting to hear! Alright,	хотела услышать! Ладно,
+please fetch me ^3355FF5 Runes of	пожалуйста, принеси мне ^3355FF5 Rune of
+the Darkness^000000 from the Odin	the Darkness^000000 из Odin
+Shrine. Go now, adventurer~	Shrine. Иди, искатель приключений~
+Hm? You've got a job	Хм? У тебя ведь есть работа,
+to do, don't you? What	разве нет? Что ты
+are you still doing here?	до сих пор здесь делаешь?
+Don't worry, I'm leaving.	Не волнуйтесь, я уже ухожу.
+You're supposed	Ты должен
+of the Darkness^000000. Now,	of the Darkness^000000. Так что
+don't forget this time!	в этот раз не забудь!
+Well, try to hurry up	Что ж, постарайся поторопиться,
+if you can. I'm already	если сможешь. Я уже
+behind schedule because	отстаю от графика, потому что
+we have to work with those	нам приходится работать с этими
+snobby rich kids in the	заносчивыми богатенькими детками в
+other office. ^333333*Sigh...*^000000	другом офисе. ^333333*Вздох...*^000000
+Oh, you've come back.	О, ты вернулся.
+So where are the Runes	Так где же Rune
+of the Darkness you brought?	of the Darkness, которые ты принёс?
+Er, I don't have them yet...	Э-э, у меня их ещё нет...
+Right here!	Вот они!
+This isn't really one	Это не та
+of those jobs where you	работа, где можно
+can take your time. Sure,^FFFFFF ^000000 I didn't give you a deadline, but	не торопиться. Да,^FFFFFF ^000000 я не давала тебе срока, но
+we can't make progress on our^FFFFFF ^000000 research until you make progress.	мы не продвинемся в исследованиях,^FFFFFF ^000000 пока не продвинешься ты.
+Oooh, nice job. It's good	О-о, отличная работа. Хорошо,
+that we have more of these	что у нас есть больше этих штук
+to study. Though, it seems	для изучения. Хотя, кажется,
+that the more we research,	чем больше мы исследуем,
+the quicker it seems that	тем быстрее кажется, что
+we're not getting anywhere...	мы никуда не продвигаемся...
+Ashe. Why aren't we	Эш. Почему мы
+making any progress?	никак не продвигаемся?
+What exactly have you	Что именно ты
+been doing? None of those	делал? Ни на одной из этих
+runes have any writing?	рун нет надписей?
+Well, I think there's	Ну, думаю, надписи
+supposed to be writing,	должны быть,
+but these runes are pretty	но эти руны довольно
+old. I've got to polish this	старые. Мне нужно отчистить этот
+gunk off without damaging	налёт, не повредив
+any writing that's there...	надписей, которые там есть...
+By the way, what have the other guys been doing?	Кстати, а что делают другие ребята?
+What, they don't do anything but wasting their time?	Что, они ничего не делают, только тратят время?
+Ah~ I see. They are thinking that this is the perfect excuse	А~ Понятно. Они считают, что это идеальный повод
+for them to relax and rest.	отдохнуть и расслабиться.
+Well, somehow they are the citizens of this country, you know.	Что ж, они ведь всё-таки граждане этой страны, знаешь.
+What do you think those	Как думаешь, что делают
+Schwaltzvalt snobs are doing?	эти снобы из Schwartzvald?
+They must think this project	Они, наверное, считают этот проект
+is an excuse for them to relax	поводом расслабиться
+and slack off! They can afford^FFFFFF ^000000 to, obviously. Hmpf! Rich people!	и бездельничать! Они ведь могут^FFFFFF ^000000 себе это позволить, очевидно. Хмпф! Богачи!
+They've got things so easy,	Им всё так легко даётся,
+while we're barely covering	а мы еле покрываем
+our research expenses!	расходы на исследования!
+In fact, we've had to cut	Собственно, нам пришлось на всём
+so many corners, skip	экономить, пропускать
+meals and amenities...	еду и отказываться от удобств...
+I know! How can we	Знаю! Как можно
+carry on professional	вести профессиональные
+research in a shack?	исследования в лачуге?
+We're literally living at	Мы здесь буквально живём
+poverty standards here...	за чертой бедности...
+Are we still researchers?	Мы ещё исследователи?
+I know that!	Я знаю!
+I know that already!	Я это уже знаю!
+S-stop bringing it up!	П-перестань об этом напоминать!
+This is pathetic.	Это жалко.
+I can't even afford the	У меня даже нет
+energy to continue this	сил продолжать этот
+conversation. You too,	разговор. Ты тоже,
+why don't you take a rest?	почему бы тебе не отдохнуть?
+What is this?!	Что это?!
+You're supposed to	Ты должен был
+bring me 5 of them!	принести мне 5 штук!
+Is this your way of	Это твой способ
+saying that you don't	сказать, что ты не
+want to work for us?	хочешь на нас работать?
+Why don't you say it	Почему бы тебе не сказать это
+to my face, eh?	мне в лицо, а?
+Ms. Laurence, please,	Госпожа Лоренс, пожалуйста,
+calm down! We're in no	успокойтесь! Мы не в том
+position to yell at anyone,	положении, чтобы на кого-то кричать,
+especially volunteers! You	особенно на добровольцев! Кто-кто,
+of all people should know	а вы должны знать,
+that they're doing us a favor!	что они оказывают нам услугу!
+Okay, Ashe, I get it!	Ладно, Эш, я поняла!
+And as for you, I'll give	А тебе я дам
+you another chance. Next	ещё один шанс. Когда
+time you see me, bring	в следующий раз меня увидишь, принеси
+5 Runes of the Darkness!	5 Rune of the Darkness!
+...Only one?	...Только одну?
+Look at me. I asked	Посмотри на меня. Я просила
+you for five. I know that	у тебя пять. Знаю, что
+one is better than nothing...	одна лучше, чем ничего...
+But it's pretty darn close. Go	Но это почти то же самое. Иди
+get me 4 more this instant!	и принеси мне ещё 4 немедленно!
+Huh? Th-that's all?!	А? Э-это всё?!
+When I ask for 5 Runes	Когда я прошу 5 Rune
+of the Darkness, I mean	of the Darkness, я имею в виду
+5, not 2. Now hurry up	5, а не 2. А теперь поторопись
+and just do what I asked!	и просто сделай, что я просила!
+One, two, three...	Одна, две, три...
+That's it? Don't you	И всё? Ты что, не
+know how to count to 5?	умеешь считать до 5?
+Go and get me more of those	Иди и принеси мне ещё
+Runes of the Darkness now!	Rune of the Darkness немедленно!
+I wonder how much progress	Интересно, насколько продвинулись
+those pampered Schwaltzvalt	эти избалованные снобы
+snobs actually made. They've	из Schwartzvald. У них есть
+got the funds, so they could	деньги, так что они вполне могут
+actually be further ahead	быть впереди
+than we are right now...	нас...
+...Hey, you.	...Эй, ты.
+...Me?	...Я?
+Hey, hey!	Эй, эй!
+Hey hey hey!	Эй-эй-эй!
+What are you standing	Чего ты здесь
+around here for? Go and	торчишь? Иди и
+eavesdrop on those snobs	подслушай этих снобов
+next door! I must know	по соседству! Я должна знать,
+what they're really up to!	что они на самом деле задумали!
+Frankly, I know I'm paying	Честно говоря, знаю, что ничего
+you nothing to be spy, but	не плачу тебе за шпионаж, но
+please tell me what you	пожалуйста, расскажи, что ты
+learned about the Schwaltzvalt	узнал об Исследовательской группе
+Republic Research Team.	Республики Schwartzvald.
+Giantes	Giantes
+Ymir's Heart	Ymir's Heart
+I'm guessing that you're	Полагаю, ты
+already familiar with the	уже знакома с
+creature known as Giantes	существом по имени Giantes,
+since you're an archaeologist.	ведь ты археолог.
+Of course! It's an	Конечно! Это
+ancient beast on which	древний зверь, которым
+the Guardians were inspired.	вдохновлялись создатели Guardian.
+N-no way...! Are they here to	Н-не может быть...! Они здесь, чтобы
+finish their guardian research?	закончить исследования guardian?
+What else did you learn?	Что ещё ты узнал?
+Well, have you	Ну, вы
+ever heard of Ymir's...	когда-нибудь слышали о Ymir's...
+...Heart?	...Heart?
+Ymir's Heart, right?	Ymir's Heart, да?
+Ashe, you know about	Эш, ты знаешь
+this? What exactly	об этом? Что такое
+is Ymir's Heart?	Ymir's Heart?
+It's candy.	Это конфета.
+It's a book.	Это книга.
+It's a place.	Это место.
+Ymir was a giant...	Имир был великаном...
+It's this...	Это вот...
+Um, really...	Э-э, правда...
+Er, you see...	Э-э, понимаете...
+A lot of people know	Многие люди знают
+about Ymir's Heart...	о Ymir's Heart...
+You know the expression,	Знаете выражение
+''Home is where the heart	«Дом там, где
+is?'' Er, well, Ymir's Heart...	сердце»? Э-э, ну, Ymir's Heart...
+The truth is,	Правда в том,
+Ymir was this giant...	что Имир был великаном...
+Ymir's Heart?	Ymir's Heart?
+That's a clothing	Это же бренд
+brand, isn't it? Yeah,	одежды, да? Да,
+it's popular amongst	он популярен среди
+the trendy crowd in the	модников в
+Clothing brand?	Бренд одежды?
+You mean those snobs	То есть эти снобы
+are just spending their	просто проводят
+time talking about fashion	время, болтая о моде?
+in there? Huh. Don't they	Ха. Неужели им
+have better things to do?	больше нечем заняться?
+In the meantime, would	А тем временем не
+you do one more favor for	сделаешь ли мне ещё одну услугу?
+me? I'd like you to go to	Я хочу, чтобы ты пошёл
+the shrine one last time.	в святилище в последний раз.
+I hear that it's built on	Я слышала, что оно построено на
+two connected islands...	двух соединённых островах...
+I want you to check the	Я хочу, чтобы ты осмотрел
+inner island, and see	внутренний остров и посмотрел,
+what you can find while	что сможешь найти, пока
+I investigate the Schwaltzvalt	я расследую Исследовательскую группу
+Research Team. I'm sorry, but	Schwartzvald. Прости, но
+you're the only one I can ask.	ты единственный, кого я могу попросить.
+Nothing...?	Ничего...?
+Are you sure that's	Ты уверен, что это
+all you learned?	всё, что ты узнал?
+What could be going on?	Что же там происходит?
+Hopefully I'll be able	Надеюсь, я смогу
+to find the answers...	найти ответы...
+Say, are you here	Слушай, ты здесь
+for a job? We're looking	насчёт работы? Мы ищем
+for someone that's passionate	человека, который увлечён
+about ancient history. If you	древней историей. Если ты
+want to make money, then this	хочешь заработать, то это
+this the wrong place for you~	не то место для тебя~
+This is supposed to be	Это должны были быть
+a collaborative excavation,	совместные раскопки,
+but the team leaders are too	но руководители групп слишком
+stubborn and refuse to make	упрямы и отказываются
+any compromises. It's been	идти на любые компромиссы. Это
+incredibly frustrating...	невероятно раздражает...
+Basically, each of our teams	В общем, каждая наша группа
+is conducting its own research	пока что ведёт собственные исследования.
+for now. Now, we need your help	Теперь нам нужна твоя помощь,
+to find any relics from the Odin ^FFFFFF ^000000 Shrine. We'd appreciate it if you	чтобы найти любые реликвии из Odin ^FFFFFF ^000000 Shrine. Мы будем благодарны, если ты
+brought as many as you can!	принесёшь как можно больше!
+You sure you want	Ты уверен, что хочешь
+to work for someone	работать на кого-то
+like my boss? Can't	вроде моей начальницы? Разве
+you tell that she's	ты не видишь, что она
+evil? Escape from this	злая? Беги из этого
+place while you still can!	места, пока ещё можешь!
+Julian...!	Юлиан...!
+See what I mean?	Видишь, о чём я?
+Wow, you must really	Ого, ты, наверное, правда
+like this kind of work,	любишь такую работу,
+huh? I didn't really expect	а? Я не особо ожидал,
+that you'd go to the shrine...	что ты пойдёшь в святилище...
+I'm amazed to see you	Я поражён, что ты так
+working so hard. You must	старательно работаешь. Ты, наверное,
+like pleasing other people,	любишь угождать другим,
+I guess, but try not to be too	но старайся не быть слишком
+kind. Wouldn't want that...	добрым. Это ни к чему...
+Geez...	Ну и ну...
+You're a really nice	Ты правда хороший
+person, you know that?	человек, знаешь?
+Just try not to be taken	Просто старайся, чтобы тебя
+for a sucker, okay?	не держали за простака, ладно?
+Why are both of our	Почему обе наши
+team leaders so bull	руководительницы такие
+headed? Maybe it has	упрямые? Может, это связано
+something to do with	с тем, что они
+them being old and single.	старые и одинокие.
+Don't tell them I said that!	Не говори им, что я такое сказал!
+Hello, may I help you?	Здравствуйте, чем могу помочь?
+unauthorized personnel	посторонним лицам
+are prohibited from entering	вход запрещён
+this area. Have you come to	в эту зону. Вы пришли
+assist in the expedition?	помочь экспедиции?
+Oh, you've here in response	О, вы здесь по
+to the recruitment notice?	объявлению о наборе?
+Well then, let me give you	Что ж, тогда позвольте мне
+a brief idea about the work.	коротко рассказать о работе.
+First off, we can't pay you any	Прежде всего, мы не можем платить вам
+money, so you'd be a volunteer.	денег, так что вы будете добровольцем.
+Instead, you're allowed to	Взамен вы можете
+keep whatever you excavate	оставить себе всё, что откопаете
+in the Odin Shrine, so long	в Odin Shrine, если только
+as we don't need it for our	нам это не нужно для
+research. This opportunity	исследований. Эта возможность
+might prove worthwhile to you.	может оказаться для вас выгодной.
+Now, we should be working	Мы должны бы работать
+together with the Schwaltvalt	вместе с Исследовательской группой
+Republic's Research Team, but	Республики Schwartzvald, но
+our leaders aren't getting along^FFFFFF ^000000 at all. There's just a huge	наши руководительницы совсем не^FFFFFF ^000000 ладят. Это просто огромное
+clash of personalities...	столкновение характеров...
+In any case, if you'd	Как бы то ни было, если вы
+like to join us in our	хотите присоединиться к нашим
+efforts to uncover the	усилиям, чтобы раскрыть
+secrets of the past, then	тайны прошлого, то
+please speak to Ms. Laurence.	пожалуйста, поговорите с госпожой Лоренс.
+So you're off to the	Так вы отправляетесь в
+Odin Shrine? Good luck,	Odin Shrine? Удачи вам,
+and be careful, alright?	и будьте осторожны, ладно?
+Oh, you're back	О, вы вернулись
+earlier than I thought!	раньше, чем я думал!
+I think someone with	Думаю, кто-то с
+your talent can be	вашим талантом может
+a really big help to us!	стать нам большим подспорьем!
+Hm? You've decided to	Хм? Вы решили
+help the Schwaltzvalt Team?	помочь группе Schwartzvald?
+That's fine, but I'm afraid	Это ничего, но боюсь,
+Ms. Laurence may be a little	госпожа Лоренс может немного
+upset by that. Well, it's fine	расстроиться. Что ж, меня это
+with me. I don't really care.	устраивает. Мне, собственно, всё равно.
+How's the work coming	Как продвигается
+along? I know the team	работа? Я знаю, что руководительницы
+leaders hate each other,	групп ненавидят друг друга,
+but they should recognize	но им стоит признать,
+that one person's victory	что победа одного в
+in research is victory for all.	исследованиях — победа для всех.
+Please keep up	Пожалуйста, продолжайте
+Well, it looks like	Что ж, похоже,
+everything turned out	в итоге всё
+alright in the end, huh?	закончилось хорошо, а?
+Good work getting those runes.	Отличная работа с этими рунами.
+Oh, dear, you don't	Ой, батюшки, вы
+look very well. Did	не очень хорошо выглядите. Неужели
+I know that Ms. Laurence	Я знаю, что госпожа Лоренс
+can be... vocally aggressive,	бывает... громко агрессивной,
+but I'm sure that she really	но я уверен, что она правда
+appreciates all of your hard	ценит весь ваш тяжёлый
+work. Thank you so much for	труд. Огромное спасибо за
+all of your efforts~	все ваши старания~
+Why does Ms. Laurence	Почему госпожа Лоренс
+have to be this way?	должна быть такой?
+I honestly think this	Честно говоря, думаю, это
+rivalry is awfully petty...	соперничество ужасно мелочное...
+Don't worry	Не волнуйтесь
+about it~	об этом~
+Please don't ask	Пожалуйста, не спрашивайте
+me about anything...	меня ни о чём...
+Besides, I mean	К тому же я не желаю
+you no harm~	вам зла~
+So it means that everyone fooled me!	Так все меня обманывали!
+== Laura is violently wielding a thick file in the air. ==	== Лаура яростно размахивает толстой папкой. ==
+Wh-what...?!	Ч-что...?!
+Does this mean	То есть
+that everyone has	все
+had me fooled this	меня обманывали
+whole time?! This is	всё это время?! Это
+complete lunacy!	полное безумие!
+about, you crazy wench?	ты несёшь, сумасшедшая ведьма?
+You saw the shrine on the	Ты видела святилище на
+other side! That's no secret!	другой стороне! Это не тайна!
+I'm not talking about that!	Я не об этом!
+I saw your brother digging	Я видела, как твой брат копает
+everywhere in town in the	по всему городу
+middle of the night!	посреди ночи!
+Lies...!	Враньё...!
+Where the hell did	Откуда, чёрт возьми,
+you get that idea?	ты это взяла?
+What makes you think	С чего ты взяла, что
+there are artifacts buried	здесь, в городе,
+around here inside town?	закопаны артефакты?
+Besides, what makes you	К тому же с чего ты
+think that my brother would	взяла, что мой брат
+waste so much time doing	будет тратить столько времени на
+something so ridiculous?	такое бессмысленное дело?
+Hahahaha! Yeah,	Ха-ха-ха-ха! Да,
+defend your brother	защищай своего брата
+as much as you like,	сколько угодно,
+you hypocrite! What do	лицемерка! Какое тебе
+you care about him, I know	до него дело, я знаю,
+you two really hate each other!	что вы друг друга ненавидите!
+I dare you to say	А ну попробуй сказать
+that again! I'll make	это ещё раз! Я позабочусь,
+sure that you regret it!	чтобы ты об этом пожалела!
+I know that you were helping	Я знаю, что ты помогала
+him in his excavations. There's	ему в раскопках. Не может
+no way so much progress can be	быть, чтобы такого успеха достиг
+done by one man alone! In fact,	один человек! Собственно,
+I have evidence that proves it!	у меня есть доказательства!
+^3355FFLaura violently	^3355FFЛаура яростно
+waves a thick file	размахивает толстой папкой,
+clasped in her hands.^000000	зажатой в руках.^000000
+Argh, that's--!	Ах, это же--!
+Now tell me, what the	А теперь скажи мне, что
+hell is ''^FF0000Ymir's Heart?^000000''	чёрт возьми такое «^FF0000Ymir's Heart?^000000»
+Julian!	Юлиан!
+Uh, this isn't my fault!	Э-э, я тут ни при чём!
+Sh-she doesn't have any	У-у неё нет никакого
+right to come into our office!	права заходить в наш офис!
+Hah! Aren't we supposed to	Ха! Разве мы не
+be equal partners in the same	равноправные партнёры в одной
+expedition? That's what I heard	экспедиции? Так мне говорили
+at the beginning! But you guys	в начале! Но вы
+have something different in mind! ^FFFFFF ^000000	задумали что-то другое! ^FFFFFF ^000000
+It's awfully suspicious: you	Это ужасно подозрительно: вы
+guys are only going out at	выходите только
+night, and you're making so	ночью, а раскопки в Odin
+little progress with the Odin	Shrine еле продвигаются.
+Shrine excavation. Tell me,	Скажите мне,
+what are your true goals?!	какова ваша настоящая цель?!
+I-I don't know what you're	Я-я не знаю, о чём ты
+talking about! J-Julian must	говоришь! Ю-Юлиан, наверное,
+have gotten some mission, and	получил какое-то задание и
+has been carrying it out without^FFFFFF ^000000 my consent! Don't go twisting	выполнял его без^FFFFFF ^000000 моего согласия! Не перевирай
+the facts, you... you thief!	факты, ты... воровка!
+Thief...?!	Воровка...?!
+Look who's	Кто бы
+talking!	говорил!
+^3355FFLaura tossed the file	^3355FFЛаура отбросила папку
+away, and threateningly	и угрожающе
+rolled up her sleeves.^000000	закатала рукава.^000000
+S-stop!	С-стойте!
+Both of you!	Обе!
+Stay out of	Не лезь
+this, Ashe!	в это, Эш!
+Yeah, this is none	Да, это не
+of your business!	твоё дело!
+Oh... Oh, dear!	Ох... Ох, батюшки!
+Just hit me?	Ты меня ударила?
+You crazy...!	Ты сумасшедшая...!
+This doesn't	Это совсем
+look good at all!	не похоже на хорошее!
+^3355FFAshe picked up	^3355FFЭш поднял
+the file that Laura	папку, которую отбросила
+tossed away.^000000	Лаура.^000000
+Um, I've got a favor	Э-э, у меня к вам
+of my own to ask you.	есть собственная просьба.
+Would you please bring	Не отнесёте ли
+this file to Morroc? Just	эту папку в Morroc? Просто
+bring it to my comrade	отдайте её моему товарищу
+over at the South Gate.	у Южных ворот.
+I'm sorry, but we don't	Простите, но у нас
+have much time left. I guess	мало времени. Наверное,
+this is the last time we will	мы видимся
+ever see each other, so thank	в последний раз, так что спасибо
+you for all your help, friend.	за всю вашу помощь, друг.
+Don't worry, my comrade	Не волнуйтесь, мой товарищ
+at Morroc's South Gate will	у Южных ворот Morroc
+explain everything once you	всё объяснит, как только вы
+find him. Please hurry!	его найдёте. Пожалуйста, поторопитесь!
+find him. Please hurry, and	его найдёте. Пожалуйста, поторопитесь и
+find him as soon as you can!	найдите его как можно скорее!
+what I should do!	что мне делать!
+I've stopped caring	Мне уже всё равно,
+whether they fight or	дерутся они или
+not... I'm so not get	нет... Я не хочу
+involved. If you want,	вмешиваться. Если хочешь,
+you can try to stop them...	можешь попробовать их остановить...
+...Silence.	...Тихо.
+Don't turn, don't	Не оборачивайся, не
+flinch, don't even	вздрагивай, даже не
+breathe. You're being	дыши. За тобой
+followed. Hold on a sec	следят. Подожди секунду,
+while I take care of him.	пока я с ним разберусь.
+Good. You've done some	Хорошо. Ты хорошо
+good work. Just drop the file	поработал. Просто брось папку
+to the ground. And for your	на землю. И ради
+own good, don't turn around.	собственного блага не оборачивайся.
+^3355FFYou drop the file	^3355FFТы бросаешь папку
+to the ground, and it	на землю, и она
+immediately vanishes in	мгновенно исчезает в
+a small whirlwind of sand.^000000	маленьком вихре песка.^000000
+I know that you've	Я знаю, что ты
+gotten involved in all	ввязался во всё
+this unexpectedly. Before	это неожиданно. Прежде чем
+I leave, have you got any	я уйду, есть ли у тебя
+questions? Otherwise, I'll go.	вопросы? Иначе я уйду.
+Who's Ashe?	Кто такой Эш?
+What happened to Laura?	Что случилось с Лаурой?
+You'll never see her	Ты её больше никогда
+again. She's already	не увидишь. Её уже
+been assigned to a new	назначили на новое
+mission. If it makes you	задание. Если тебе от этого
+feel better, she's one of the	легче, она одна из
+members of ''Secret Wing.''	членов «Secret Wing».
+She'll be fine. If you're that	С ней всё будет в порядке. Если тебя так
+interested in archaeology,	интересует археология,
+you'll be happy to know that	тебе будет приятно знать, что
+she'll run the excavation the	она будет вести раскопки так,
+way she wants to. Rekenber and Arunafeltz should leave her alone.	как захочет. Rekenber и Arunafeltz должны оставить её в покое.
+You're probably curious	Тебе, наверное, интересно
+about Ashe, and perhaps	про Эша, а может,
+myself as well. Now, have you	и про меня. Скажи, ты
+ever heard of ''Secret Wing?''	когда-нибудь слышал о «Secret Wing»?
+Secret Wing is a secret	Secret Wing — это тайная
