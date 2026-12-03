@@ -81657,3 +81657,303 @@ I... I'm sorry.	Я... Вибач.
 High Priest Zhed	Первосвященик Зед
 would like to see	хотів би побачити
 May ask why?	Можна спитати чому?
+Well, I actually have no	Що ж, я насправді гадки
+idea. I'm only supposed to	не маю. Мені лише доручили
+inform you that he's looking	повідомити, що він тебе
+for you. Please visit High	шукає. Будь ласка, відвідай
+Priest Zhed in the second	Первосвященика Зеда в другій
+right room of the temple.	кімнаті праворуч у храмі.
+^3377FF1 Feather of Birds^000000.	^3377FF1 Feather of Birds^000000.
+from Rune-Midgard.	з Rune-Midgard.
+How's it going?	Як справи?
+My power allows me to create rough	Моя сила дозволяє створювати сирі
+enchanted stones and to divide a	зачаровані камені й розділяти
+[Putsuchiritan]	[Пуцухірітан]
+Which would you like to do?	Що ти хочеш зробити?
+I see. It's your call.	Зрозуміло. Вирішувати тобі.
+Come back when you need me.	Повертайся, коли я знадоблюся.
+I am putting these shells into a	Я кладу ці мушлі в
+That's all I need...	Це все, що мені потрібно...
+I will be here.	Я буду тут.
+Hm? You need to enter	Гм? Тобі треба ввести
+Leave it as it is.	Залишити як є.
+Insert a Blue Gemstone.	Вставити Blue Gemstone.
+Insert a Yellow Gemstone.	Вставити Yellow Gemstone.
+Insert a Red Gemstone.	Вставити Red Gemstone.
+^3355FFYou left the eye socket as it was.^000000	^3355FFТи залишив очну западину як є.^000000
+into the eye socket.^000000	в очну западину.^000000
+^3355FFThe gemstone rolled back out of	^3355FFСамоцвіт викотився назад із
+the mouth of the skull.^000000	рота черепа.^000000
+with you. So you couldn't do what you	із собою. Тож ти не зміг зробити того, що
+had intended.^000000	задумав.^000000
+^3355FF..............................	^3355FF..............................
+Umbaumbah umgagaga.	Umbaumbah umgagaga.
+Umbaumbawoogawoo gababah.	Umbaumbawoogawoo gababah.
+Umbahumbabah gawoo.	Umbahumbabah gawoo.
+Umbah...wooum.	Umbah...wooum.
+Wooga umbar wooga umbar	Wooga umbar wooga umbar
+wooga woogagah.	wooga woogagah.
+Thanks so much!	Щиро дякую!
+If you can't find Absar	Якщо не знайдеш Абсара
+in the Tool Shop, then	в крамниці інструментів, то
+you might want to stop	тобі, може, варто зазирнути
+by the Tavern. A-auuugh!	до таверни. А-а-а-ах!
+^4D4DFF5 Maneater Roots^000000,	^4D4DFF5 Maneater Roots^000000,
+^4D4DFF2 Glacial Hearts^000000, and	^4D4DFF2 Glacial Hearts^000000, and
+Give me a second.	Дай мені секунду.
+What the hell?	Що за чорт?
+We should get one...	Нам треба один такий...
+Anyway, get out of here.	Хай там як, іди звідси.
+Where the heck	Де, в біса,
+Why, what a glorious	Ах, який чудовий
+day! I should sing a song	день! Треба заспівати пісню
+in praise of its wonder!	на хвалу його дивам!
+Ooooh... La la la-la~	О-о-ох... Ля-ля-ля-ля~
+Only authorized	Лише уповноважені
+I can't let you meet	Я не можу дозволити тобі побачити
+Vitre until I'm absolutely	Вітре, поки не буду цілком
+sure that you're not involved	певен, що ти не причетний
+with any espionage activities.	до шпигунства.
+Megaphone and Violin?	Мегафон і скрипка?
+Arg...	Ар-р...
+Heh! I love it when	Хе! Обожнюю, коли
+a plan comes together~	план спрацьовує~
+Let's get out of here!	Тікаймо звідси!
+This stinks. Why am	Це жахливо. Чому
+I locked up in here?	мене тут замкнули?
+I didn't do anything	Я нічого не зробив,
+to deserve this!	щоб на це заслужити!
+It's getting to be so	Стало так кепсько,
+bad that I even miss the	що я навіть сумую за
+sound of Hianna's voice.	голосом Хіанни.
+It's freakishly loud.	Він жахливо гучний.
+You couldn't outyell her	Її не перекричиш
+even with a Megaphone.	навіть мегафоном.
+Take care, and	Бережи себе й
+travel safely~	щасливої дороги~
+Oh, the dinner	О, вечеря
+party isn't finished yet.	ще не скінчилася.
+It'll be over before	Вона закінчиться, ти
+you even know it~	й оком не змигнеш~
+What's going on...?	Що відбувається...?
+Do you think you can help me?	Думаєш, ти можеш мені допомогти?
+Now, tell me, what	А тепер скажи, що
+exactly did they si--	саме вони спі--
+What? Wh-who the	Що? Х-хто ви, в біса,
+hell are you guys?!	такі?!
+Secret Service!	Таємна служба!
+Vitre Bizlleta--	Вітре Бізлетта--
+you're under arrest	ви заарештовані
+for espionage!	за шпигунство!
+Again? Didn't you just	Знову? Хіба ви щойно не
+arrest me just for being	арештовували мене лише за
+suspected of espionage?	підозру в шпигунстві?
+I think it's a little unfair	Думаю, трохи несправедливо
+to just capture me when	просто хапати мене, коли
+you don't have any proof.	у вас немає доказів.
+We just seized concrete	Ми щойно вилучили конкретні
+evidence of your illegal	докази вашої незаконної
+activities. It's probably	діяльності. Їх, мабуть,
+enough to imprison you	досить, щоб ув'язнити вас
+for life. Happy now?	довічно. Задоволені?
+You shouldn't have sent	Не слід було посилати
+that unsuspecting adventurer	нічого не підозрюючого шукача пригод
+to your news sources. We've	до ваших джерел. Ми
+taken them into custody	взяли їх під варту
+Chada, Ghez, Nosdan.	Чада, Гез, Носдан.
+That's them, right?	Це вони, так?
+Nooooooooo!	Ні-і-і-і-і-і-і-і!
+Adventurer, thank you for	Шукачу пригод, дякую за
+your cooperation. I am	співпрацю. Я
+Suden Griea, Secret Service	Суден Гріа, агент Таємної
+agent. I'm sure you have	служби. Певен, у тебе
+a lot of questions, but ^FF0000Lasda	багато питань, але ^FF0000Ласда
+Midar^000000 will answer them.	Мідар^000000 на них відповість.
+I'd explain here and now,	Я б пояснив тут і зараз,
+but I better dispose of	але краще позбудуся
+this trash with the rest of	цього покидька разом з усіма
+his scum buddies... in jail!	його дружками... у в'язниці!
+La la la la la la la la~	Ля-ля-ля-ля-ля-ля-ля-ля~
+A curse plagues the	Прокляття переслідує
+royal family, and it's	королівську родину, і воно
+been passed down to their	передалося їхній
+second child... la la la...	другій дитині... ля-ля-ля...
+No one can cure it... Oooh~	Ніхто не може його зцілити... О-о-ох~
+Hahaha! Isn't that	Ха-ха-ха! Хіба це не
+such a wonderful song?	чудова пісня?
+Let Vitre know each and	Передай Вітре кожне
+every word to it, okay?	її слово, гаразд?
+I have nothing to say to you.	Мені нема чого тобі сказати.
+Sha la la la la la	Ша-ля-ля-ля-ля-ля
+Prontera Knights gotta	Лицарі Prontera мають
+protect the palace~	захищати палац~
+Sha hoo hoo haaaaa	Ша-ху-ху-ха-а-а-а
+Geffen Knights gotta	Лицарі Geffen мають
+protect the magic tower~	захищати вежу магів~
+Na na na nan nan naaa	На-на-на-нан-нан-на-а-а
+Prontera! Geffen! Knights	Prontera! Geffen! Лицарі
+together! Protect the palace!	разом! Захистімо палац!
+Ooooooooooooh yeah!	О-о-о-о-о-о-ох так!
+And crush their foes to the west!	І розчавимо ворогів на заході!
+That's the secret plan! La la la~	Це таємний план! Ля-ля-ля~
+Wasn't that poetic?	Хіба не поетично?
+Now sing that song exactly	А тепер заспівай цю пісню Вітре
+as you heard it to Vitre.	точно так, як почув.
+Who dares stop the fearless	Хто сміє зупинити безстрашного
+warrior? Baphomet? Drake?	воїна? Baphomet? Drake?
+No, they're too weak! His	Ні, вони надто слабкі! Його
+steps now head to the group	кроки тепер ведуть до зграї
+of evil men trying to revive	лиходіїв, що намагаються відродити
+Satan Morroc. I mean, come on!	Satan Morroc. Ну справді!
+Sad news from an old comrade,	Сумні вісті від старого товариша:
+the evil group discovered...	зла зграя виявила...
+Time to stop Satan Morroc's	Час зупинити відродження
+revival~ La la la la la la la	Satan Morroc~ Ля-ля-ля-ля-ля-ля-ля
+What'd you think?	Що скажеш?
+Um, don't ask me about	Е, не питай мене про
+the lyrics. Just a weird	слова. Просто дивна
+artistic quirk I guess.	мистецька примха, мабуть.
+Oh, please sing that song	О, будь ласка, заспівай цю пісню
+to Vitre for me, okay?	Вітре за мене, гаразд?
+trouble finding	труднощі з пошуком
+locksmith in the market	слюсаря на ринку
+Wait... I should be	Стривай... Мені треба
+bringing Ms. Ivory all	принести пані Айворі всі
+of the soap ingredients.	інгредієнти для мила.
+What were they again...?	Які ж вони були...?
+I better get those...	Краще дістану їх...
+someone named Saraman	когось на ім'я Сараман,
+to get the soap ingredients...	щоб дістати інгредієнти для мила...
+I'd better use the soap to	Краще використаю мило, щоб
+make a key mold that I can	зробити зліпок ключа й
+bring over to Mr. Lockenlock.	віднести панові Локенлоку.
+so that he can make a key	щоб він зробив ключ
+I'll see you later~	До зустрічі~
+^333333*Sob*^000000...	^333333*Схлип*^000000...
+you really want to free	справді хочеш звільнити
+Curdie from her shackles.^000000	Керді з кайданів.^000000
+Go to the market and	Іди на ринок і
+find a lady selling organic	знайди пані, що продає органічне
+need that exact type of soap:	потрібне саме таке мило:
+nothing else will do.	інше не підійде.
+Chamelpu Soap?	Мило Chamelpu?
+What is th--	Що це за--
+No time to explain.	Нема часу пояснювати.
+You'd better hurry and	Краще поквапся й
+find her before she closes	знайди її, поки вона не зачинила
+shop for the day. The shop	крамницю на сьогодні. Власниця
+owner's a beauty, so it'll	крамниці — красуня, тож
+be tough for you to miss her.	її важко не помітити.
+^3355FFIt's a drunkard...	^3355FFЦе п'яниця...
+All I need is ^4D4DFF1 Steel^000000.	Мені потрібен лише ^4D4DFF1 Steel^000000.
+It won't take me more	Зробити ключ займе
+than five minutes to make	не більше п'яти хвилин,
+the key, so I can get it done	тож я зроблю його,
+as soon as you can bring	щойно ти принесеш
+me the Steel. I'll be waiting.	мені Steel. Чекатиму.
+Here. Take it.	Ось. Бери.
+Take the master key.	Бери майстер-ключ.
+Bring it to Thor Volcano	Неси його до вулкана Thor
+and rescue that poor kid.	і врятуй ту бідолашну дитину.
+We could get in a lot of	За це нам може
+trouble for doing this, but...	добряче перепасти, але...
+Hurry up and go!	Поквапся й іди!
+Make sure that you	Обов'язково поверни
+bring that child back	ту дитину цілою
+safe to her family!	її родині!
+Hey, that kid you saved...	Гей, та дитина, яку ти врятував...
+Curdie. She's safely back	Керді. Вона вже в безпеці
+in town. I feel so responsible	в місті. Я почуваюся таким винним
+about what happened. I mean,	через те, що сталося. Тобто
+she was locked up in shackles	вона була закута в кайдани,
+that I designed for the army.	які я сконструював для армії.
+Anyway, I'm packing my	Хай там як, я пакую
+things. I'm thinking of	речі. Думаю
+leaving this town for good.	покинути це місто назавжди.
+The army's rotten to the core	Армія прогнила наскрізь,
+for doing something like this.	якщо робить таке.
+You're a real good person,	Ти справді добра людина,
+and I'm glad I got to know	і я радий, що познайомився
+you. I don't know if we'll	з тобою. Не знаю, чи ми
+ever meet again, but it's	ще колись зустрінемося, але
+good that there are people	добре, що є такі люди,
+like you in this world.	як ти, у цьому світі.
+Alright, first I want	Гаразд, спершу я хочу,
+you to bring me the basic	щоб ти приніс мені базові
+stuff. Bring these items	речі. Принеси ці предмети
+in the exact amounts I ask	точно в тій кількості, яку я
+for, alright? Ratios are pretty	прошу, гаразд? Пропорції дуже
+important in making soap.	важливі для мила.
+Then we can move	Потім можна буде перейти
+on to the hard part.	до складної частини.
+[Beautiful Lady]	[Гарна пані]
+something? I'm still	щось? Я ще
+setting up shop now	відкриваю крамницю,
+so I'm not really ready	тож ще не готова
+to sell anything yet.	нічого продавати.
+Silk Sand Camel Soap.	Мило з верблюда Шовкового піску.
+[Saraman]	[Сараман]
+Zzzzz...	Хррр...
+Well, we can't forcefeed	Що ж, силоміць ми її
+her, but we can get her to	не нагодуємо, але можемо змусити
+munch a bit on some appetite	трохи пожувати стимулятор
+stimulant. I usually use that	апетиту. Я зазвичай даю його,
+if she's sick, but if you say	коли вона хворіє, але якщо ти кажеш,
+that this is an emergency...	що це надзвичайна ситуація...
+Alright, I guess we	Гаразд, мабуть, ми
+can try it. But I want you	можемо спробувати. Але я хочу,
+to bring me the ingredients.	щоб ти приніс мені інгредієнти.
+Get me... Let's see now...	Принеси мені... Так, подивимося...
+Once she nibbles this	Щойно вона погризе цей
+appetite stimulant, she'll	стимулятор апетиту, вона
+eat her feed like crazy.	жертиме корм як навіжена.
+Then the dung will flow	А тоді послід потече,
+like a faucet. Come on,	як із крана. Ну ж бо,
+why don't you give it a try?	спробуй?
+Oh, right. You should	А, точно. Ти маєш
+be able to get 5 lumps	отримати 5 грудочок
+of camel dung with those	верблюжого посліду з цими
+ingredients. That's a good	інгредієнтами. Це якраз
+amount to collect since that's	стільки, скільки треба, бо саме
+what Ms. Ivory usually orders.	стільки зазвичай замовляє пані Айворі.
+^3355FFThe camel sniffed the	^3355FFВерблюд обнюхав
+appetite stimulant, but	стимулятор апетиту, але
+brusquely turned its	різко відвернув
+*Chew Chew*	*Жує Жує*
+*Neigh Neigh*~	*Іго-го*~
+My name is Toby.	Мене звуть Тобі.
+I was born and raised here,	Я тут народився й виріс,
+and no one knows more about	і ніхто не знає цього міста
+this town than me. Feel free	краще за мене. Питай,
+to ask if you need to find	якщо треба знайти
+your way around here.	дорогу.
+After all these years...	Після стількох років...
+I'm finally useful to someone!	Я нарешті комусь корисний!
+...Ha...?	...Ха...?
+^3355FFFind Mr. Lockenlock	^3355FFЗнайди пана Локенлока
+in the market street, and	на ринковій вулиці й
+bring him a Yellow Potion.^000000	принеси йому Yellow Potion.^000000
+Of course! I should	Звісно! Мені слід
+^3355FFYou find a giant	^3355FFТи бачиш величезну
+vase full of beautiful	вазу, повну гарних
+flowers that look freshly	квітів, ніби щойно
+picked from a garden.^000000	зірваних у саду.^000000
+^3355FFThis house looks like	^3355FFСхоже, цей дім
+it's been abandoned for	давно покинутий:
+a while: the floor is thickly	підлогу вкрито товстим шаром
+covered with dust and many	пилу й безліччю
+pieces of discarded paper.^000000	викинутих папірців.^000000
+[Drunken Lady]	[П'яна пані]
+^3355FFThere's so much junk	^3355FFТут стільки мотлоху
+crammed in here!^000000	напхано!^000000
+I've taken enough	Я зробив досить
+measurements. I should	вимірювань. Час
+submit this report to the	подати звіт до
+geological camp now~	геологічного табору~
+I'm a research student working	Я студент-дослідник, що працює
+under Director Gio for the	під керівництвом директора Джо в
+Institute. Would you please	Інституті. Чи не поставите
+stamp this temperature	печатку на цьому звіті
+report for me?	про температуру?
+So, are we in any	То чи нам щось
+danger? Does it look	загрожує? Чи схоже
