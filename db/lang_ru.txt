@@ -80457,3 +80457,303 @@ You were so close...	Ты был так близко...
 Hey. Where's the zeny?!	Эй. Где zeny?!
 That's the most important,	Это самая важная,
 er, qualification of all!	э-э, требование из всех!
+and ^0000FF1,887 zeny^000000. Okay?	и ^0000FF1,887 zeny^000000. Ладно?
+I guess.	Наверное.
+Aren't you supposed	Разве ты не должен
+I can't believe	Не могу поверить
+Hmm... It looks like you didn't bring me enough materials.	Хм... Похоже, ты принёс мне мало материалов.
+All right!	Ладно!
+This should only take a second	Это займёт всего секунду
+Here, it's finally complete.	Вот, наконец готово.
+I present to you a Slotted Arm Guard.	Представляю тебе Slotted Arm Guard.
+In order to make a Slotted Arm Guard,	Чтобы сделать Slotted Arm Guard,
+I need 1 Slotted Guard	мне нужны 1 Slotted Guard,
+1 Arm Guard, and	1 Arm Guard и
+10,000 Zeny.	10,000 Zeny.
+Hmm.. It looks like there aren't enough materials.	Хм.. Похоже, материалов недостаточно.
+1 Mirror Shield, 1 Arm Guard	1 Mirror Shield, 1 Arm Guard
+Before I begin,	Прежде чем начать,
+I'll ask one last time.	спрошу в последний раз.
+In trade of the magical defence of the Arm Guard increasing, the shield's ability to block physical attacks may inevitably decrease.	В обмен на усиление магической защиты Arm Guard способность щита блокировать физические атаки неизбежно может снизиться.
+Hmm~ Well then~	Хм~ Что ж~
+Here it is -- it's complete.	Вот — готово.
+If you ever want me to create more items, come and ask me anytime.	Если когда-нибудь захочешь, чтобы я создал ещё предметы, приходи и проси когда угодно.
+In order to make an Improved Arm Guard, I require...	Чтобы сделать Improved Arm Guard, мне нужны...
+1 Mirror Shield, 1 Arm Guard,	1 Mirror Shield, 1 Arm Guard,
+What a shame.	Какая жалость.
+In order to create a Hakujin, I require...	Чтобы создать Hakujin, мне нужны...
+500 Skel-Bones, 5 Pearls	500 Skel-Bone, 5 Pearl
+10 Level 3 Heal Scrolls	10 Level 3 Heal Scroll
+and 120,000 Zeny.	и 120,000 Zeny.
+You wish to	Ты желаешь
+I chased after fame.	Я гнался за славой.
+It eluded me.	Она ускользнула от меня.
+I ran after happiness	Я бежал за счастьем,
+But never caught it.	Но так и не догнал.
+But tomorrow will still	Но завтра всё равно
+Be there, I'm sure.	Настанет, я уверен.
+Like the Water Mill	Как водяная мельница
+In Al De Baran	В Al De Baran,
+Which turns as	Что вертится, пока
+Life goes on.	Продолжается жизнь.
+Cheer up! Life goes on.	Не грусти! Жизнь продолжается.
+As surely as the Water	Так же верно, как
+Mill turns, tomorrow	Вертится мельница, завтра
+Will come.	Настанет.
+Have we met before?	Мы уже встречались?
+You seem to be	Кажется, ты
+Please forgive me, but I cannot play a song for free. The world is harsh, and a frail Bard such as myself must have some means to survive~	Прости, но я не могу играть песню бесплатно. Мир жесток, и такой хилый Бард, как я, должен как-то выживать~
+[Studying Scholar]	[Учёный за учёбой]
+Hmm... I see...	Хм... Понятно...
+Please find	Пожалуйста, найди
+When was the last time you saw her?	Когда ты в последний раз её видел?
+One day...	Однажды...
+^333333*Sob...*^000000	^333333*Всхлип...*^000000
+Don't touch anything!	Ничего не трогай!
+Get the hell	Убирайся к чёрту
+out of here!	отсюда!
+Get the hell out of here!	Убирайся к чёрту отсюда!
+I can't believe this.	Не могу в это поверить.
+Please take	Пожалуйста, возьми
+Can you hear me?	Ты меня слышишь?
+Look around.	Оглядись.
+Yes, that's right.	Да, верно.
+Please back away.	Пожалуйста, отойди.
+You are not permitted	Тебе не разрешено
+to enter!	входить!
+Where am I?	Где я?
+Ah, I see.	А, понятно.
+Let's do it!	Сделаем это!
+I shall send you	Я отправлю тебя
+Wanes in comparison.	Меркнет в сравнении.
+We lost our hearts	Мы потеряли сердца
+To that golden hair	Из-за тех золотых волос
+we gave..	мы отдали..
+[Entrance Notice]	[Объявление у входа]
+Only the quickest human being will possess the power of God.	Только самый быстрый человек завладеет силой Бога.
+2 Slick Paper,	2 Slick Paper,
+1 Oil Paper,	1 Oil Paper,
+3 Squid Ink,	3 Squid Ink,
+20 Blue Gemstones.	20 Blue Gemstone.
+Do you know the	Ты знаешь
+- As she released the grip of a sword, -	- Отпустив рукоять меча, -
+- she hit you with might by the nape of your neck. -	- она изо всех сил ударила тебя по затылку. -
+- She whispered to your ears.-	- Она прошептала тебе на ухо.-
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFАрагам никогда не копил предметы для улучшения.^000000
+Welcome to the inn.	Добро пожаловать в гостиницу.
+Wha...what are you! How the hell did you come in here!	Ч...что ты такое! Как ты, чёрт возьми, сюда попал!
+Get away, get away from me!	Прочь, прочь от меня!
+I cannot remember anything other than that.	Кроме этого, я ничего не помню.
+^333333*Yawn...*^000000	^333333*Зевает...*^000000
+[The Nineball]	[The Nineball]
+Welcome to Jawaii, the paradise resort!	Добро пожаловать в Jawaii, райский курорт!
+I agree, sir!	Согласен, господин!
+Do you want something from me?	Тебе что-то от меня нужно?
+If you need anything, try to	Если тебе что-то нужно, попробуй
+get it on your own!	достать это сам!
+Nobody is responsible on you	Никто за тебя не отвечает,
+but yourself!	кроме тебя самого!
+La la la~ La la la~	Ля-ля-ля~ Ля-ля-ля~
+Curse	Проклятие
+^3355FFWait a second! Right now, you're carrying too many items with you. Please come back after putting some of your things into Kafra Storage.^000000	^3355FFПодожди! Сейчас у тебя слишком много предметов. Пожалуйста, возвращайся, положив часть вещей на склад Kafra.^000000
+I can't believe how busy I am at work nowadays. I don't even have time to see any of my friends or go shopping.	Не могу поверить, как я сейчас занята на работе. Даже нет времени увидеться с друзьями или сходить по магазинам.
+^3355FFYou've received	^3355FFТы получил
+^3355FFThere is some writing engraved on this slab of stone. Since you can't read it and the stone looks weathered with time, it seems to be written in an ancient language.^000000	^3355FFНа этой каменной плите что-то вырезано. Ты не можешь это прочитать, а камень выветрен временем, так что, кажется, написано на древнем языке.^000000
+5 Yellow Gemstones,	5 Yellow Gemstone,
+10 Heart of Mermaid,	10 Heart of Mermaid,
+[Alchemist]	[Алхимик]
+Hmpf. I knew you had	Хмпф. Я так и знал, что ты
+no knowledge on	ничего не смыслишь в
+homunculus.	гомункулах.
+[Bringel]	[Брингель]
+I'll teach you all I know, but	Я научу тебя всему, что знаю, но
+[Sir Meroze]	[Сэр Мерозе]
+If it doesn't work, make it work!	Если не работает — заставь работать!
+Power without justice will kill you.	Сила без справедливости тебя убьёт.
+Justice without power is meaning less.	Справедливость без силы бессмысленна.
+Power is not justice.	Сила — не справедливость.
+Justice is power!	Справедливость — это сила!
+[*Sushi King* Leon]	[*Король суши* Леон]
+Well, alright.	Что ж, ладно.
+Oh, I'm sorry, but you	О, извини, но ты
+reading the text	читая текст,
+that was displayed	который появился
+on the screen.^000000	на экране.^000000
+Thank you so much!!	Огромное спасибо!!
+I promise I wil be quiet now. I will be the acting guardian for this house!	Обещаю, теперь буду сидеть тихо. Я буду исполняющим обязанности охранника этого дома!
+I will never forget your kindness of entertaining me.	Я никогда не забуду твоей доброты, что ты меня развлёк.
+A broom from Payon is the best!	Метла из Payon — лучшая!
+My son went to their place to get back the brooms, but he failed since the ghosts tricked him.	Мой сын ходил к ним забрать мётлы, но не смог, потому что призраки его обманули.
+Ah.. What should I do...	А.. Что же мне делать...
+as soon as you can.	как можно скорее.
+so many times that I've	столько раз, что я
+[Gloomy Male Voice]	[Мрачный мужской голос]
+Still investigating the	Всё ещё исследуешь
+monastery? Perhaps if	монастырь? Может, если бы
+you found any records	ты нашёл какие-нибудь записи,
+left behind by one of	оставленные одним из
+the residents over there...	тамошних жителей...
+I really don't want	Я правда не хочу
+to think about Zhed	думать о Зеде
+right now. He's just...	сейчас. Он просто...
+how I feel about Zhed.	что я чувствую к Зеду.
+We were wrong all along...	Мы всё время ошибались...
+This time, war is the answer.	В этот раз ответ — война.
+Oh, I'm fine,	О, я в порядке,
+Huh? What is it?	А? Что такое?
+Zzzz...	Хрр...
+Yes, I'm ready.	Да, я готов.
+Give me more time.	Дай мне ещё времени.
+Hold on to something:	Держись за что-нибудь:
+this will probably be	это, наверное, будет
+a pretty rocky ride...	довольно бурная поездка...
+Alright. Just let me know	Ладно. Просто скажи,
+^3355FFThis is the boat that	^3355FFЭто лодка, которая
+can take you to the	может отвезти тебя в
+monastery.^000000	монастырь.^000000
+Go to Monastery	Плыть в монастырь
+^3355FFYou set sail for	^3355FFТы отправляешься в плавание
+the monastery...^000000	в монастырь...^000000
+^3355FFYou decide to	^3355FFТы решаешь
+stay ashore.^000000	остаться на берегу.^000000
+Alright, but becareful.	Ладно, но осторожно.
+investigate the island?	исследовать остров?
+^3355FFYou find a man lying on	^3355FFТы видишь мужчину, лежащего
+the floor, wearing torn	на полу в порванной,
+yet luxurious clothing.	но роскошной одежде.
+He doesn't seem to be	Кажется, он совсем
+breathing at all...^000000.	не дышит...^000000.
+Ignore Him	Не обращать на него внимания
+I never thought the desert	Никогда бы не подумал, что в пустыне
+would be this hot! They built	так жарко! Здесь построили
+a town here?! How can they call	город?! Как можно считать
+this place inhabitable! What's	это место пригодным для жизни! А
+more, the crowds make things	ещё толпы делают всё
+around here so much hotter!	вокруг ещё жарче!
+Oh, I'm sorry, but I'm	О, извини, но я
+I-I don't know you, do I?	Я-я тебя не знаю, да?
+Sorry, but would you, um,	Извини, но не мог бы ты, э-э,
+High Priestess Niren...	Верховная жрица Нирен...
+Your Eminence...	Ваше Высокопреосвященство...
+I hope you understand	Надеюсь, вы понимаете
+Your Eminence.	Ваше Высокопреосвященство.
+Well, I'm actually in	Что ж, на самом деле я в
+pretty big trouble.	довольно большой беде.
+I borrowed some money	Я занял деньги
+from this loan shark	у ростовщика
+named ^0000FFBelder^000000 in Alberta.	по имени ^0000FFБелдер^000000 в Alberta.
+It was a bad move!	Это был плохой шаг!
+My business hasn't been	Дела шли
+good, but I felt like I didn't	плохо, но я чувствовал, что
+have a choice. I made enough	у меня нет выбора. Теперь я заработал
+money to repay him now, but	достаточно, чтобы вернуть долг, но
+then I lost my bond of debt.	потерял долговую расписку.
+When I asked Belder if	Когда я спросил Белдера,
+I could pay him back without	могу ли вернуть долг без
+that bond, he insisted that	расписки, он настаивал, что
+he didn't remember loaning	не помнит, чтобы давал
+money to me. I bet he just	мне деньги в долг. Готов поспорить, он просто
+wants to keep my collateral!	хочет оставить себе мой залог!
+I knew that guy was shady!	Я знал, что этот тип тёмный!
+Would you help me find my	Поможешь мне найти
+lost bond of debt? You see,	потерянную расписку? Понимаешь,
+the collateral I gave him	залог, который я ему дал,
+is really valuable to me.	очень ценен для меня.
+Do you know where you lost it?	Ты знаешь, где её потерял?
+If I knew where I lost	Если бы я знал, где её
+it, then it wouldn't be	потерял, она бы не была
+lost now, would it? Well,	потеряна, правда? Ну,
+I remember going to a union	помню, как ходил на собрание
+meeting, and I had a drink	профсоюза и выпил
+or two. Okay, I had a lot.	рюмку-другую. Ладно, много.
+H-hey! Where are you	Э-эй! Куда ты
+going?! You can't just	идёшь?! Нельзя просто
+leave me here! I need help!	бросить меня здесь! Мне нужна помощь!
+I don't understand.	Не понимаю.
+change your mind, please	передумаешь, пожалуйста,
+I don't know exactly	Я точно не знаю
+Accept His Request	Принять его просьбу
+Decline His Request	Отклонить его просьбу
+Please talk to Inventor	Пожалуйста, поговори с изобретателем
+Dorian in Izlude, and ask	Дорианом в Izlude и попроси
+him to restore my bond of	его восстановить мою долговую
+debt. I'll be waiting for	расписку. Я буду ждать
+you right here, okay?	тебя здесь, ладно?
+Really? I was hoping	Правда? Я надеялся,
+that you'd continue to	что ты и дальше
+help me, but... Alright.	будешь мне помогать, но... Ладно.
+I'm sure you've got other	Уверен, у тебя свои
+problems. If you change your	проблемы. Но если
+mind, though, just come back.	передумаешь, просто возвращайся.
+What's with that dirty look?	Чего ты так косо смотришь?
+There must be something	Наверное, что-то
+Ugh, just like a member	Тьфу, как и подобает представителю
+of the working class:	рабочего класса:
+hoarding all your items	копишь все свои вещи,
+like a packrat? Have the	как хомяк? Имей
+decency to relocate your	приличие перенести свои
+goods to Kafra Storage, please.	вещи на склад Kafra, пожалуйста.
+Allow me to explain how	Позволь объяснить, как
+the Mystic Dryer de Elegance	работает Мистическая Сушилка
+works. A glamourous ruby	Элегантная. Великолепный рубиновый
+engine whose design was born	двигатель, дизайн которого родился
+of my genius, generates a	из моего гения, создаёт
+powerful magnetic field.	мощное магнитное поле.
+The ruby engine's	Магнитное поле рубинового
+magnetic field operates	двигателя работает
+according to the ^FF00003 Centrifuge	согласно ^FF00003 Centrifuge
+Wavelength Theory^000000. Now,	Wavelength Theory^000000. Дальше
+pearl inset sensors detect	жемчужные датчики определяют
+the amount of calibration...	величину калибровки...
+Blah-blah--that's just	Бла-бла-бла — вот,
+about it in a nutshell.	коротко, и всё.
+Zzz...	Хрр...
+Please procure	Пожалуйста, достань
+^FF000020 Rusty Screws^000000,	^FF000020 Rusty Screws^000000,
+^FF000010 Iron Ores^000000,	^FF000010 Iron Ores^000000,
+^FF00005 Steel^000000,	^FF00005 Steel^000000,
+^FF00002 Rubies^000000, and	^FF00002 Rubies^000000, and
+^FF000010 Red Gemstones^000000.	^FF000010 Red Gemstones^000000.
+Dryer de Elegance.	Сушилку Элегантную.
+Mystic Dryer de Elegance	Мистическая Сушилка Элегантная
+First, insert a new rough	Сначала вставь новый сырой
+ruby into the ruby engine,	рубин в рубиновый двигатель
+and tighten the screw on	и закручивай винт на
+the joint until you hear	соединении, пока не услышишь
+a ^0000FFclick^000000. You'll break it	^0000FFщелчок^000000. Ты его сломаешь,
+if you tighten it further.	если закрутишь сильнее.
+Next you'll need to	Дальше нужно
+operate the four switches	воспользоваться четырьмя переключателями,
+coded by the colors red,	обозначенными цветами: красным,
+blue, yellow, and green.	синим, жёлтым и зелёным.
+Press the ^0000FFRed^000000 switch	Нажми ^0000FFКрасный^000000 переключатель,
+if the engine is in 1st	если двигатель на 1-й
+Gear. Press the ^0000FFBlue^000000	передаче. ^0000FFСиний^000000 —
+switch in 2nd Gear,	на 2-й передаче,
+^0000FFYellow^000000 for 3rd, and	^0000FFЖёлтый^000000 — на 3-й, а
+^0000FFGreen^000000 for 4th.	^0000FFЗелёный^000000 — на 4-й.
+The engine's sound is the	Звук двигателя — единственный
+only indicator of which	показатель того, какая
+gear is running. You'll	передача работает. Тебе
+have to figure that out	придётся разобраться
+on your own. I'm sorry	самому. Извини, что
+I designed it that way...	я так его спроектировал...
+Ah, one last tip!	А, последний совет!
+If you enter the correct	Если включишь правильную
+engine gear, the machine	передачу двигателя, машина
+will start without a problem,	запустится без проблем,
+even if you press the same	даже если нажмёшь тот же
+switch more than once.	переключатель несколько раз.
+if you get it started so	если запустишь её, чтобы
+I can verify if the Mystic	я мог проверить, полностью ли
+Dryer de Elegance is fully	Мистическая Сушилка Элегантная
+operational. Good luck now~	исправна. Удачи~
+^3355FF*Buzz Buzz*^000000	^3355FF*Жжж Жжж*^000000
+^3355FF*Purr Purr*^000000	^3355FF*Мур Мур*^000000
+You're carrying too much	У тебя слишком много
+Have you heard of the	Ты слышал о
+Find ^0000FFJhonnita^000000 in Alberta,	Найди ^0000FFДжониту^000000 в Alberta,
+^0000FFKimeunbang^000000 in Payon, and	^0000FFКимын Бана^000000 в Payon и
+^0000FFLeblo^000000 in Geffen. They wanted 	^0000FFЛебло^000000 в Geffen. Они тоже
+that diamond badly too, so	очень хотели тот алмаз, так что
+they'll remember if they	они запомнят, если
