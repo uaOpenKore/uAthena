@@ -122457,3 +122457,303 @@ give the Butcher to you, after paying	отдам тебе Butcher после оплаты
 the fee of 100000 zeny.	100000 zeny.
 Have you found ^ff00001000 Orc Claw^000000 and ^ff00001000 Skel Bone^000000 yet?	Ты уже нашёл ^ff00001000 Orc Claw^000000 и ^ff00001000 Skel Bone^000000?
 If you think it's too difficult,	Если думаешь, что это слишком трудно,
+you can choose to give up.	можешь отказаться.
+I'm not giving up!	Я не сдаюсь!
+I give up...	Я сдаюсь...
+Alright, I trust you.	Ладно, я тебе верю.
+You're giving up huh?	Сдаёшься, а?
+Well, I'll admit that the	Что ж, признаю, что
+test is quite difficult, but	испытание довольно сложное, но
+you can't handle this weapon	ты не справишься с этим оружием,
+if you can't handle the test.	если не справишься с испытанием.
+You may come back later to	Можешь вернуться позже и
+take the challenge again.	попробовать снова.
+I already got Lady Celena's	Я уже получила разрешение
+permission to let you use the	леди Celena на то, чтобы ты пользовался
+Butcher. You can use it once	Butcher. Можешь пользоваться им, как только
+you've paid me 100000 zeny.	заплатишь мне 100000 zeny.
+Do you want to pay now?	Хочешь заплатить сейчас?
+Alright. I await you to return	Ладно. Жду, когда ты вернёшься
+with the money.	с деньгами.
+Huh, I don't think you have	Хм, не думаю, что у тебя
+enough money on you.	при себе достаточно денег.
+Come back with the money,	Возвращайся с деньгами,
+alright?	ладно?
+Even if I give you the	Даже если я дам тебе
+One, two, three, four, five,	Один, два, три, четыре, пять,
+six... 99997, 99998, 99999...	шесть... 99997, 99998, 99999...
+100000. *ding~!* Very well!	100000. *дзинь~!* Очень хорошо!
+The fee is clear now. You may	Плата внесена. Теперь можешь
+take the ^ff0000Butcher^000000 now!	забрать ^ff0000Butcher^000000!
+Mr. F. Harrison from Lighthalzen	Господин F. Harrison из Lighthalzen
+is quite interested in your new	очень интересуется твоей новой
+toy there. Show it to him some	игрушкой. Покажи её ему
+time. He'll be glad.	как-нибудь. Он обрадуется.
+Make good use of it!	Пользуйся на здоровье!
+Aha, you got me all the	Ага, ты принёс мне все
+materials. Here, let me get down	материалы. Вот, сейчас же
+to it right away! It'll take	возьмусь за работу! Это займёт
+some time, so wait up...	немного времени, так что подожди...
+Eh? You don't have the materials	А? У тебя ещё нет
+with you yet?	материалов?
+To make Drifter, I will need	Чтобы сделать Drifter, мне нужны
+70 Steel, 5 Elunium,	70 Steel, 5 Elunium,
+3 Oridecon, 70 Coal, 50 Rusty	3 Oridecon, 70 Coal, 50 Rusty
+Screws, and also a fee of	Screw, а также плата
+50000 zeny.	50000 zeny.
+Come back to me once you have	Возвращайся ко мне, когда всё
+everything ready.	будет готово.
+If you don't want it anymore,	Если он тебе больше не нужен,
+you can cancel the request.	можешь отменить заказ.
+Don't cancel.	Не отменять.
+Cancel it.	Отменить.
+Well, please come back with the	Что ж, пожалуйста, возвращайся с
+materials. I'll be waiting.	материалами. Я буду ждать.
+Alright, request to make	Ладно, заказ на изготовление
+a Drifter for you is cancelled.	Drifter для тебя отменён.
+I wish you good luck	Желаю тебе удачи
+in your future.	в будущем.
+Even if I made you the	Даже если я сделаю тебе
+Ahh, here's the completed	А-ах, вот готовый
+Drifter for you.	Drifter для тебя.
+Please learn to use the	Пожалуйста, научись хорошо
+Gatlings well. The crazy	пользоваться Gatling. Безумное
+destruction will definitely	разрушение непременно
+be mentally helpful to you.	пойдёт тебе на пользу для души.
+I need a Special Metal Rod.	Мне нужен Special Metal Rod.
+Huh...? Hey, weren't you that guy	А...? Эй, разве ты не тот,
+who walked out of here with a	кто недавно ушёл отсюда с
+Butcher a while ago? How was the	Butcher? Ну как
+Butcher?	Butcher?
+...... WHAT!? YOU BROKE IT!?	...... ЧТО!? ТЫ ЕГО СЛОМАЛ!?
+I thought you would be able to	Я думала, ты сможешь
+use it well... You disappoint me!!!	хорошо им пользоваться... Ты меня разочаровал!!!
+You betrayed my faith in you!	Ты предал мою веру в тебя!
+You traitor! Traitor!! TRAITOR!!!!	Предатель! Предатель!! ПРЕДАТЕЛЬ!!!!
+Explain everything.	Объяснить всё.
+...... Whew.	...... Фух.
+So it was Mr. F. Harrison who	Значит, это господин F. Harrison его
+broke it, huh? I'm sorry, I should	сломал, а? Извини, мне не следовало
+not have suspected you.	тебя подозревать.
+Lady Celena has the special metal	Специальный металлический стержень, который
+rod that you want, but the doc is	ты хочешь, есть у леди Celena, но доктора
+not in right now, and no one else	сейчас нет, а больше никто
+knows where it is...	не знает, где он...
+I have other research right now	Я сейчас занята другим исследованием,
+so I can't waste my time looking	так что не могу тратить время на поиски
+for that... Grr... I need the	этого... Гр-р... Мне нужны
+Elemental Spheres to keep going	Elemental Sphere, чтобы продолжать
+with my research...	моё исследование...
+Make him an offer.	Предложить ей сделку.
+An offer? Like what?	Сделку? Какую?
+We find things for each other.	Будем искать вещи друг для друга.
+Hmm... That sounds good.	Хм... Звучит неплохо.
+Well, according to the offer,	Что ж, согласно сделке,
+I'll look for the rod for you,	я поищу для тебя стержень,
+while you find me those	а ты найдёшь мне те
+Elemental Spheres.	Elemental Sphere.
+Did you find them?	Ты их нашёл?
+I found 30 Poison Spheres.	Я нашёл 30 Poison Sphere.
+I found 30 Flare Spheres.	Я нашёл 30 Flare Sphere.
+I found 30 Lightning Spheres.	Я нашёл 30 Lightning Sphere.
+I found 30 Blind Spheres.	Я нашёл 30 Blind Sphere.
+I found 30 Freezing Spheres.	Я нашёл 30 Freezing Sphere.
+Just bring me whatever type	Просто приноси любые,
+you could find.	какие сможешь найти.
+Wow, you found them all for me!	Ого, ты нашёл их все для меня!
+I had to turn Lady Celena's lab	Мне тоже пришлось перевернуть лабораторию леди Celena,
+over to find this rod too.	чтобы найти этот стержень.
+Let's trade then!	Тогда меняемся!
+-You gave the Elemental	-Вы отдали Elemental
+Spheres to Research Coordinator and got	Sphere координатору исследований и получили
+the Metal Rod in return.-	взамен Metal Rod.-
+If you see Gunslingers around,	Если увидишь Gunslinger где-то рядом,
+please tell them that I have	пожалуйста, скажи им, что у меня
+the latest news on weapons.	самые свежие новости об оружии.
+If necessary, please send them	Если нужно, пожалуйста, присылай их
+here. Heheheheh...	сюда. Хе-хе-хе-хе...
+Ask about 'Butcher'.	Спросить о 'Butcher'.
+... Destruction... Madness...	... Разрушение... Безумие...
+Hmm... Attack speed over 180...	Хм... Скорость атаки свыше 180...
+Ah, sorry, I'm developing some	А, извини, я разрабатываю
+new weapons. Please don't	новое оружие. Пожалуйста, не
+disturb me.	мешай мне.
+I have news on the latest	У меня есть новости о новейшем
+weapons but... I guess you're	оружии, но... Наверное, ты
+too busy to hear them.	слишком занят, чтобы их слушать.
+Maybe next time I guess.	Наверное, в следующий раз.
+Ah, you heard the news	А, ты услышал новости
+shortly after the end	вскоре после завершения
+of the development eh?	разработки, а?
+^ff0000Butcher^000000 is the newest development	^ff0000Butcher^000000 — новейшая разработка
+by us, the Einbroch Firearm Lab.	нашей Лаборатории огнестрельного оружия Einbroch.
+It is the newest type of Gatling	Это новейший тип Gatling,
+we have developed. While	который мы разработали. Хотя
+^ff0000Drifter^000000 is a good weapon	^ff0000Drifter^000000 — тоже хорошее оружие,
+as well, the ^ff0000Butcher^000000 definitely has	у ^ff0000Butcher^000000 несомненно
+a much stronger firepower!	гораздо большая огневая мощь!
+Due to its strong firepower,	Из-за большой огневой мощи
+the Butcher was also dubbed	Butcher также прозвали
+as the 'Murderer'.	'Убийцей'.
+However, even Gunslingers could	Однако даже Gunslinger могут
+have troubles controlling such	испытывать трудности с управлением таким
+a powerful weapon.	мощным оружием.
+Do you think you can handle it?	Думаешь, справишься?
+Of course I can!!	Конечно, справлюсь!!
+The ^ff0000Butcher^000000 is a weapon that you	^ff0000Butcher^000000 — оружие, с которым
+can't handle without a strong	не справиться без сильной
+will. I'll see you again when	воли. Увидимся снова, когда
+you have enough confidence to	у тебя будет достаточно уверенности, чтобы
+handle this monster.	справиться с этим монстром.
+Aha, how self-confident you	Ага, какой ты
+are! However, I see people with	самоуверенный! Однако людей с такой
+such self-confidence everywhere.	самоуверенностью я вижу повсюду.
+You'll need to prove it...	Тебе придётся это доказать...
+But how... Hmm...	Но как... Хм...
+Hmmm......	Хм-м......
+Aha! I got it!	Ага! Придумала!
+Here, bring me ^ff00001000 Orc Claws^000000 and ^ff00001000 Skel Bone^000000.	Вот, принеси мне ^ff00001000 Orc Claw^000000 и ^ff00001000 Skel Bone^000000.
+If you can bring me these items,	Если сможешь принести эти предметы,
+I'll let you use the Butcher.	я позволю тебе пользоваться Butcher.
+Easy, ain't it? Go and prove	Легко, правда? Иди и докажи
+your ability then! Heheheh...	свои способности! Хе-хе-хе...
+Ah, you're here to learn about	А, ты пришёл узнать о
+the ^ff0000Drifter^000000 eh?	^ff0000Drifter^000000, а?
+The ^ff0000Drifter^000000 is one of the many	^ff0000Drifter^000000 — одно из многих
+highest-classed weapons developed	орудий высшего класса, разработанных
+by Lady Celena. It's an automatic	леди Celena. Это автоматический
+Gatling which boasts very high	Gatling с очень высокой
+rate of fire, which is the highest	скорострельностью — самой высокой
+among all Gunslinger weapons.	среди всего оружия Gunslinger.
+Of course, you will need the Skill	Конечно, тебе понадобится умение,
+to allow you to control Gatlings,	которое позволяет управлять Gatling,
+but he who contorls Gatlings well	но тот, кто хорошо управляет Gatling,
+will receive full aid from the	получит всю мощь
+^ff0000Drifter^000000.	^ff0000Drifter^000000.
+Do you want to try using the ^ff0000Drifter^000000?	Хочешь попробовать ^ff0000Drifter^000000?
+Um, no.	Э-э, нет.
+If you want to try it out	Если когда-нибудь захочешь попробовать,
+some time, come back here.	возвращайся сюда.
+Since it's really hard to find	Поскольку материалы для
+the materials for constructing	изготовления
+the ^ff0000Drifter^000000, we only make them	^ff0000Drifter^000000 очень трудно найти, мы делаем их
+on requests, and we require those	только на заказ и требуем,
+who want to use the ^ff0000Drifter^000000 to bring	чтобы желающие пользоваться ^ff0000Drifter^000000 приносили
+us the materials.	нам материалы.
+I'll tell you the materials	Я скажу тебе, какие материалы
+needed, just bring them and	нужны, просто принеси их, и
+we'll construct it for you.	мы его для тебя изготовим.
+To make a Drifter, we need	Чтобы сделать Drifter, нам нужны
+70 Steel, 5 Eluniums, 3	70 Steel, 5 Elunium, 3
+Oridecons, 70 Coal, 50 Rusty	Oridecon, 70 Coal, 50 Rusty
+Screws, and a fee of	Screw и плата
+50,000 zeny.	50,000 zeny.
+Come back after you found	Возвращайся, когда найдёшь
+them all.	их все.
+Eh? What? Am I the only	А? Что? Я что, единственная,
+person who can't see them?	кто их не видит?
+Bring me more!	Принеси мне ещё!
+Even if I gave you the	Даже если я дам тебе
+Hmm... Oh?	Хм... О?
+Ahh...... Eh?	А-ах...... А?
+Heheh... Hmm... Huh...?	Хе-хе... Хм... А...?
+May I have my Butcher back now?	Можно мне теперь обратно мой Butcher?
+Uh? Oh, umm... Heheh...	А? О, э-э... Хе-хе...
+Th-that, huh? Eh... Heheh...	Т-тот, а? Э... Хе-хе...
+Ahahahah! I uh...	А-ха-ха-ха! Я, э-э...
+That thing! BOOM!	Та штука! БУМ!
+Bam bam! I was gonna fire it!	Бах-бах! Я хотел из него выстрелить!
+But it resisted! So I went 'BAM!' with	Но он сопротивлялся! Так что я сделал 'БАХ!'
+my hand! MUAHAHAHAH!!	рукой! МУА-ХА-ХА-ХА!!
+And it broke...... *sob sob*	И он сломался...... *хнык-хнык*
+I call myself 'Dr. Everything' and	Я зову себя 'Dr. Everything' и
+I wanted to fix it myself, but I	хотел починить его сам, но
+don't seem to have the materials	у меня, похоже, нет материалов,
+to fix it... And the materials are	чтобы его починить... А материалы
+so rare too... *sob sob*	ещё и такие редкие... *хнык-хнык*
+Umm... I'm sorry for breaking	Э-э... Извини, что сломал
+it but... Could you get me the	его, но... Можешь достать мне
+materials I need for fixing it?	материалы для ремонта?
+Bring me those items, and I can	Принеси мне эти предметы, и я
+fix it, plus I'll modify it for	его починю, да ещё и модифицирую для
+you! I promise!!	тебя! Обещаю!!
+So please bring me the materials...	Так что пожалуйста, принеси мне материалы...
+*sob sob sob*	*хнык-хнык-хнык*
+I think only Lady Celena can	Думаю, только леди Celena может
+make those rods......	сделать те стержни......
+But first, you'll need to talk	Но сначала тебе нужно поговорить
+to Lady Celena's assistant, the 'Lab Director',	с помощником леди Celena, 'Директором лаборатории',
+and ask for his help.	и попросить помощи.
+That kid's a bit hysterical, but	Эта малышка немного истерична, но
+she'll be nice help if you talk	хорошо поможет, если говорить
+to her nicely...	с ней вежливо...
+I'm really sorry... Here, I'll	Мне правда жаль... Вот, я
+lend you my prized weapon,	одолжу тебе своё любимое оружие,
+'Crimson Bolt'. But make sure	'Crimson Bolt'. Но непременно
+you bring all those materials	принеси мне все те материалы,
+to me once you find them all!	как только их найдёшь!
+Promise me!!!	Пообещай мне!!!
+Talk to the 'Lab Director' for his	Поговори с 'Директором лаборатории' о
+assistance on the Rod.	помощи со стержнем.
+for me! I'll get to the repair	для меня! Сейчас же возьмусь за ремонт,
+right away, please hold on...	подожди немного...
+for me!	для меня!
+... But where's my treasured	... Но где мой драгоценный
+'Crimson Bolt'!? I will not fix	'Crimson Bolt'!? Я не починю
+your Butcher for you if you don't	твой Butcher, если ты не
+bring it back to me!!	вернёшь его мне!!
+Good thing you found the	Хорошо, что ты уже нашёл
+Special Metal Rod already.	Special Metal Rod.
+-You're overweight already.-	-У вас уже перегруз.-
+-Come back after dropping some	-Возвращайтесь, сначала избавившись
+stuff first.-	от части вещей.-
+Whew... Finally it's fixed, thanks	Фух... Наконец починено благодаря
+to your effort. I'm very sorry	твоим усилиям. Мне очень жаль,
+for breaking it, and thank you	что я его сломал, и спасибо
+for your effort. I feel guilty	за твои старания. Мне было стыдно
+for just fixing it, so I added	просто починить, так что я добавил
+some extra power on it. I hope	ему немного силы. Надеюсь,
+it'll work nicely for you.	он тебе хорошо послужит.
+Well, enjoy it.	Что ж, наслаждайся.
+Eh? Are you a Gunslinger?	А? Ты Gunslinger?
+I haven't seen that weapon	Я раньше не видел этого оружия
+in your hand before...	у тебя в руках...
+May I take a look? Please?	Можно взглянуть? Пожалуйста?
+C'mon, let me take a look!	Ну же, дай взглянуть!
+I'm bored out of my mind here!	Мне здесь невыносимо скучно!
+Pleeeeeeeeeeeease~?	Пожа-а-а-а-алуйста~?
+Hah! You think you're the only	Ха! Думаешь, только у тебя
+one with a cool weapon!? Well	крутое оружие!? А у меня
+I got my beautiful Crimson Bolt!	мой прекрасный Crimson Bolt!
+Hmph!!	Хмф!!
+Heheh... This is the newest	Хе-хе... Это же новейшая
+development by Einbroch Firearms	разработка Лаборатории огнестрельного
+Lab, the so-called uncontrollable	оружия Einbroch, так называемый неуправляемый
+'Destroyer Butcher', eh?	'Destroyer Butcher', а?
+Interesting... VERY interesting...	Интересно... ОЧЕНЬ интересно...
+Hey, let me try it out for a	Эй, дай я немного его
+bit, alright? Don't worry, I	испытаю, ладно? Не волнуйся, я
+know how to handle weapons,	умею обращаться с оружием,
+I won't break it!	не сломаю!
+That's that! Let's go~	Вот и всё! Пошли~
+Oh well... I'll just play with my	Ну и ладно... Поиграю со своим
+beautiful 'Crimson Bolt'.	прекрасным 'Crimson Bolt'.
+Wahhhhh!!! Wahh... NO more! NO more!	Ва-а-а-а!!! Ва-а... БОЛЬШЕ НЕ ХОЧУ! БОЛЬШЕ НЕ ХОЧУ!
+I won't... eat anymore stupid ^0000ffFruit^000000 things!!	Я не... буду больше есть эти дурацкие ^0000ffфрукты^000000!!
+Arhhggg!! I'VE HAD ENOUGH!!! I can't eat anymore ^0000ffFruits^000000! They	А-аргх!! С МЕНЯ ХВАТИТ!!! Я больше не могу есть ^0000ffфрукты^000000! Они
+taste so SOUR..... I have to PEEL them before I can eat them.....	такие КИСЛЫЕ..... Их надо ЧИСТИТЬ, прежде чем есть.....
+they feel sticky and squishy...... it's really ANNOYING!!!!	они липкие и мягкие...... это так РАЗДРАЖАЕТ!!!!
+[LIttle Morrison]	[Маленький Morrison]
+I just HATE FRUIT! I can't even get full off of the stuff.(~sigh~)	Я просто НЕНАВИЖУ ФРУКТЫ! Ими даже не наешься.(~вздыхает~)
+Give me something more edible..... give me some...... ^ff0000MEAT^000000!!!	Дайте чего-нибудь съедобнее..... дайте мне...... ^ff0000МЯСА^000000!!!
+...(sniff)....(sniff)(sniff).... Oh! Is that ^ff0000Meat^000000???	...(нюх)....(нюх)(нюх).... О! Это ^ff0000мясо^000000???
+Do you have some ^ff0000Meat^000000?!!!~(drools)~	У вас есть ^ff0000мясо^000000?!!!~(пускает слюни)~
+Umm... that yummy smell is making me SOOO HUNGRYYYY!!!l	Э-э... от этого вкусного запаха я ТАКО-О-ОЙ ГОЛОДНЫ-Ы-ЫЙ!!!l
+... Umm... excuse me..... could you give me some of that meat PLEEAASSSE?	... Э-э... извините..... можно мне немного того мяса, ПОЖА-А-АЛУЙСТА?
+Give him some	Дать ему немного
+Whoah~!!! It's real Meat, Meat!	Ого~!!! Настоящее мясо, мясо!
+Mmmm! It makes my mouth water.	М-м-м! У меня аж слюнки текут.
+Oh thank you. Now I feel happy. Yum Yum...	О, спасибо. Теперь я счастлив. Ням-ням...
+Boo...	У-у...
+Boo... Fine... Alright, Alright~!!! Selfish meanie!	У-у... Ладно... Хорошо, хорошо~!!! Жадина!
+Wahhhh!!! No matter how hard I try, I just can't eat Vegetables	Ва-а-а!!! Как я ни стараюсь, не могу есть овощи
