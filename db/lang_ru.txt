@@ -74471,3 +74471,603 @@ Go to Whale Island.	Отправиться на Китовый Остров.
 Stay put.	Остаться на месте.
 -Slowly, your hands are on the	-Твои руки медленно ложатся на
 Gusli, and the playing starts...	Gusli, и начинается игра...
+reminding you of the melody which	напоминая тебе мелодию, которую
+the aged stranger had played...-	играл пожилой незнакомец...-
+[Village resident]	[Житель деревни]
+So...something is rising from the sea!!!	Итак...что-то поднимается из моря!!!
+[Village Youth]	[Деревенский юноша]
+What...What is that...??	Что...Что это такое...??
+Ohohoh!... That's the whale	О-хо-хо!... Это же китовый
+island...!!! Someday, I hope to go there! Hahaha.	остров...!!! Когда-нибудь я надеюсь туда попасть! Ха-ха-ха.
+Oh my goodness... Slipped right out	Ох, Боже мой... Совсем вылетело
+of my mind... to forget equipping the Gusli.	из головы... забыл надеть Gusli.
+The aged stranger said that when I	Пожилой незнакомец говорил, что когда я
+want to go to Whale Island again, I	захочу снова попасть на Китовый Остров,
+should play the Gusli from this place...	мне следует сыграть на Gusli отсюда...
+I can go some other time.	Могу пойти в другой раз.
+I will do other work now.	Сейчас я займусь другим делом.
+seeewaaaaaaaaaaa	си-и-и-и-ва-а-а-а-а-а-а-а-а
+It's dangerous! Hide! Hurry!	Опасно! Прячьтесь! Быстрее!
+That... that is...	Это... это...
+Something... something is rising...	Что-то... что-то поднимается...
+Ah... That... That is... What...	А... Это... Это... Что...
+Now that all the monsters are gone,	Теперь, когда все монстры исчезли,
+we can start sailing again	мы можем снова плавать
+normally.	как обычно.
+[Gallina]	[Галина]
+Oh, where the heck is he?	Ох, куда же он делся?
+I'll teach him a lesson.	Я его проучу.
+He's timid like Dad.	Он робкий, как папа.
+[Anna]	[Анна]
+Mikhail, he's a coward, a crybaby.	Михаил — трус и плакса.
+It's because you didn't look after your brother. So you clean the house, Anna?	Это потому, что ты не присматривала за братом. Так ты уберёшь в доме, Анна?
+Oh, my................	Ох, батюшки................
+Talk to her.	Поговорить с ней.
+Just pass by her	Просто пройти мимо неё
+Oh, God!	Ох, Боже!
+I didn't see you there. Sorry!	Я вас не заметила. Простите!
+You want to buy a hotcake, don't you?	Вы хотите купить оладий, правда?
+I'm sorry but we're not ready to open the store..	Простите, но мы ещё не готовы открыть лавку..
+No, that's ok.	Нет, ничего.
+Is there something that I can help with? What's the matter?	Могу ли я чем-то помочь? Что случилось?
+My son, Mikhail broke our Matrushka while I was away from home.	Мой сын, Михаил, разбил нашу Матрёшку, пока меня не было дома.
+He's afraid that I would punish him. So he ran away.	Он боится, что я его накажу. Так что он убежал.
+How timid the boy is!	Какой робкий мальчик!
+I doubt that he'd be able to be a great general in the future	Сомневаюсь, что он когда-нибудь станет великим полководцем
+He used to come home at this time.	Обычно он приходил домой в это время.
+I'm worried that something bad has happened to him.	Я волнуюсь, что с ним что-то случилось.
+You look anxious. I'd like to help you to find your son.	Вы выглядите встревоженной. Я хотел бы помочь вам найти сына.
+Did you say I'm anxious?	Вы сказали, что я встревожена?
+I'm just anxious for him to get home.	Я просто жду, когда он придёт домой.
+...So I can punish him for what he did.	...Чтобы наказать его за то, что он сделал.
+But it's not good that I refuse your kindness	Но нехорошо отказываться от вашей доброты
+Will you find Mikhail for me?	Вы найдёте для меня Михаила?
+I was not serious.	Я не всерьёз.
+Yes, I will!	Да, найду!
+You meanie! I'm not in the mood for jokes.	Ой, какой вы злой! Мне не до шуток.
+Oh, God, You're so kind	Ох, Боже, вы так добры
+Mikhail is such a timid boy. I guess he didn't leave this village.	Михаил такой робкий мальчик. Полагаю, он не покинул деревню.
+Please bring him to me, then~	Пожалуйста, приведите его ко мне~
+I'm worried that he's making trouble somewhere...	Я волнуюсь, что он где-то натворит бед...
+Mikhail, my timid son must still be in this village.	Михаил, мой робкий сын, наверное, всё ещё в деревне.
+I'm sorry if he's shy and timid like his father.	Простите, если он застенчивый и робкий, как его отец.
+Mikhail hasn't come yet?	Михаил ещё не пришёл?
+No, where on earth is he?	Нет, куда же он делся?
+He came back with my Matrushka roughly pasted together and just left...	Он вернулся с моей Матрёшкой, кое-как склеенной, и просто ушёл...
+I'm sorry that I treated the little boy badly.	Мне жаль, что я плохо обращалась с малышом.
+He did his best in his own way.	Он старался как мог.
+That's ok. You will be a sweet mom to your little boy. haha	Ничего. Вы будете ласковой мамой для своего мальчика. ха-ха
+Yes. I'm sure I will. hoho..	Да. Уверена, что буду. хо-хо..
+Anna, my daughter made a mistake. She laid the blame upon her brother alone. I'll punish her too.	Анна, моя дочь, ошиблась. Она свалила всю вину на брата. Я накажу и её.
+I appreciate your effort. You went to a dangerous place to find my son	Я ценю ваши усилия. Вы ходили в опасное место, чтобы найти моего сына
+It often happens to me, hehe.	Такое со мной часто бывает, хе-хе.
+I can't afford to reward you with much but... I'll let you know how to make a delicious hotcake!	Я не могу щедро вас отблагодарить, но... я расскажу вам, как испечь вкусные оладьи!
+I have to work now but Larissa will tell you about that. She's our maid..	Мне сейчас нужно работать, но Лариса вам об этом расскажет. Она наша служанка..
+She's really a nice cook.	Она правда отлично готовит.
+Hotcakes of Moscovia are so delicious!	Оладьи Moscovia такие вкусные!
+Once you make it, I bet you that you'll love it.	Как только испечёте, спорю, вам понравится.
+Well, now I have to get to work!	Что ж, теперь мне пора за работу!
+I'll make you my hotcakes someday. Please visit me later	Когда-нибудь я испеку вам свои оладьи. Пожалуйста, загляните позже
+I'm always trying to prepare a new dish.	Я всегда пытаюсь придумать новое блюдо.
+What do you think of 'the most spicy chili hotcake in the world'?	Что вы думаете о «самых острых в мире оладьях с чили»?
+I think that will be great!	Думаю, это будет отлично!
+About where Mikhail might be hiding	О том, где может прятаться Михаил
+About their relationship	Об их отношениях
+About the situation	О ситуации
+Ask her about other things	Спросить её о другом
+End the conversation	Закончить разговор
+Where is Mikhail?	Где Михаил?
+Do you know where he is?	Ты знаешь, где он?
+If I had known that, I would have already found him, you fool.	Если бы я знала, я бы уже его нашла, дурак.
+Hahaha, you're right.	Ха-ха-ха, ты права.
+How's your relationship with your brother?	Какие у тебя отношения с братом?
+Mikhail always stays behind me and asks me to read books!	Михаил всегда ходит за мной и просит почитать ему книжки!
+And he cries too much.	И он слишком много плачет.
+It annoys me.	Меня это раздражает.
+And he only wants to play with me. That's why he has no friends.	И он хочет играть только со мной. Поэтому у него нет друзей.
+You seem very courageous.	Ты, похоже, очень смелая.
+I can understand why your mother worries about him.	Я понимаю, почему твоя мама за него волнуется.
+What were you doing when Mikhail broke your mother's Matrushka?	Что ты делала, когда Михаил разбил Матрёшку твоей мамы?
+I was there.	Я была там.
+Oh were you?	О, правда?
+When my parents were out, they asked me to take care of Mikhail.	Когда родителей не было, они попросили меня присматривать за Михаилом.
+I didn't want to do that but I'm his sister so I was reading a book next to him.	Я не хотела, но я ведь его сестра, так что читала книжку рядом с ним.
+He began to tease me to read a book for him and later, he annoyed me saying that he's hungry!	Он начал приставать ко мне, чтобы я почитала ему, а потом раздражать, говоря, что голоден!
+I was so bothered with him and I pretended not to hear him and kept reading. I guess it made him mad and so he broke the Matrushka.	Он мне так надоел, что я сделала вид, что не слышу, и читала дальше. Наверное, это его разозлило, и он разбил Матрёшку.
+He made trouble and began to cry!	Он натворил бед и начал плакать!
+He's such a timid boy...	Такой робкий мальчик...
+(giggling)	(хихикает)
+And then I told him that we should glue the pieces together before Mom came back, so Mikhail went to get ^3131FFpaste^000000 but he hasn't come back yet.	А потом я сказала ему, что нужно склеить кусочки, пока мама не вернулась, так что Михаил пошёл за ^3131FFклеем^000000, но до сих пор не вернулся.
+Where can you get it?	Где его можно достать?
+Why didn't you go with him?	Почему ты не пошла с ним?
+Do you think we kids know that?	Думаете, мы, дети, это знаем?
+He broke it and should get the thing by himself!	Он разбил, так пусть сам и достаёт!
+And Mom said that he should do his work for himself to become a great general.	А мама говорила, что он должен делать свою работу сам, чтобы стать великим полководцем.
+Don't you have any idea of where he might be?	Ты не представляешь, где он может быть?
+Is there anyone who is close to him?	Есть ли кто-то, кто с ним близок?
+(giggle) He's a fool and has no friends.	(хихикает) Он дурачок, и у него нет друзей.
+But among our villagers, the lady of ^3131FFInn 'Sticky Herb Tree'^000000 has held Mikhail dear.	Но среди наших сельчан хозяйка ^3131FFПостоялого двора «Липкое травяное дерево»^000000 очень любит Михаила.
+I have no idea anymore.	Я больше ничего не знаю.
+- Anna sticks her tongue out. -	- Анна показывает язык. -
+It's the only clue, I guess I'll go to ^3131FFInn 'Sticky Herb Tree'^000000?	Это единственная зацепка, наверное, пойду в ^3131FFПостоялый двор «Липкое травяное дерево»^000000?
+What am I going to ask her?	Что же мне у неё спросить?
+Anna,	Анна,
+Do you know what this is?	Ты знаешь, что это?
+I know that they have a game called RAGNAROK Online 2... and they like... what am I saying now... right?	Я знаю, что у них есть игра под названием RAGNAROK Online 2... и они любят... что я сейчас говорю... да?
+Mom's hotcakes are so delicious! Oh, it's sweet flavor!	Мамины оладьи такие вкусные! О, какой сладкий вкус!
+Everyone in this village likes Mom's hotcakes. Hehe.	Все в этой деревне любят мамины оладьи. Хе-хе.
+Mikhail is a timid fool!	Михаил — робкий дурачок!
+I have no idea about that thing.	Я понятия не имею, что это.
+Hmm ~ ~ ~ ~ 	Хм~ ~ ~ ~
+- Anna frowns at me and sticks out her tongue.	- Анна хмурится на меня и показывает язык.
+She doesn't want to talk to me -	Она не хочет со мной говорить -
+Ok, I got a clue from Anna and one thing that I have to do is go to ^3131FFInn 'Sticky Herb Tree'^000000.	Ладно, я получил зацепку от Анны, и единственное, что мне нужно сделать, — пойти в ^3131FFПостоялый двор «Липкое травяное дерево»^000000.
+Mikhail is foolish, timid and a coward!	Михаил — глупый, робкий и трус!
+Mik..ha..il	Ми..ха..ил
+He tattled on me to mom...	Он наябедничал на меня маме...
+Anna!	Анна!
+....I'm sorry.	....Прости.
+....I'm bored.	....Мне скучно.
+- There are sheets and a pillow which seem so neat and soft that I'll probably fall asleep as soon as I lie down on them. -	- Здесь простыни и подушка, такие опрятные и мягкие, что я, наверное, усну, как только на них лягу. -
+Check other things	Осмотреть другие вещи
+Look it over 	Осмотреть это
+- You'll examine the bed later -	- Ты осмотришь кровать позже -
+- You come near the bed to look it over. -	- Ты подходишь к кровати, чтобы её осмотреть. -
+- You didn't find anything -	- Ты ничего не нашёл -
+- There are sheets and a pillow which seem so neat and soft that I'll probably fall asleep as soon as I lie down on them -	- Здесь простыни и подушка, такие опрятные и мягкие, что я, наверное, усну, как только на них лягу -
+- It's a fire pot to heat the room or bake something -	- Это печь, чтобы обогревать комнату или что-то печь -
+- It's a fire pot that is used when Gallina bakes hotcakes.	- Это печь, в которой Галина печёт оладьи.
+It seems that this has not been used for a long time.	Похоже, ею давно не пользовались.
+I think I should ask his family where he might have fun off to -	Думаю, мне стоит спросить у его семьи, куда он мог пойти играть -
+It seems that it was used a long time ago. -	Похоже, ею пользовались давно. -
+Look it over	Осмотреть это
+- You decide to check out other things -	- Ты решаешь осмотреть другие вещи -
+- You come near the pot to look it over. -	- Ты подходишь к печи, чтобы её осмотреть. -
+- As you look it over very carefully, you find some pieces of bread on the floor around the fire pot! -	- Очень внимательно осмотрев, ты находишь несколько кусочков хлеба на полу у печи! -
+Mikhail is in the fire pot.	Михаил в печи.
+Mikhail is around the fire pot.	Михаил где-то у печи.
+There's nothing between pieces of bread and Mikhail.	Кусочки хлеба и Михаил никак не связаны.
+I finally found him.	Наконец я его нашёл.
+- You put your arm into the hole of the fire pot. -	- Ты засовываешь руку в отверстие печи. -
+- Something makes a rustling sound. -	- Что-то шуршит. -
+- You call Mikhail with a low voice. -	- Ты тихо зовёшь Михаила. -
+Mik-ha-il-.	Ми-ха-ил-.
+Mikhail.	Михаил.
+I know you're there, please come out.	Я знаю, что ты там, пожалуйста, выходи.
+Your mom and sister are worried about you.	Мама и сестра за тебя волнуются.
+.......hey.	.......эй.
+[Mikhail]	[Михаил]
+.......No, I can't............	.......Нет, я не могу............
+I'll.... be punished........	Меня.... накажут........
+No, you won't, Mikhail.	Нет, не накажут, Михаил.
+Your mom is worried about you so much.	Мама очень за тебя волнуется.
+Your sister, too.	И сестра тоже.
+You broke your mom's Matrushka by mistake, didn't you?	Ты ведь случайно разбил мамину Матрёшку, правда?
+I'll tell her about your mistake. Please come out.	Я расскажу ей о твоей ошибке. Пожалуйста, выходи.
+Oh.. ma.. matrushka..	Ой.. ма.. матрёшка..
+I didn't break..it.. it..wasn't.. just me!	Я не разбил..её.. это..был.. не только я!
+And?	И?
+Anna pushed me and bumped me......	Анна толкнула меня, и я врезался......
+But she told Mom that it was just me who broke it....	Но она сказала маме, что разбил только я....
+Oh, dear! You and Anna did that but she put all the blame on you?	Ох, батюшки! Вы с Анной сделали это вместе, а она свалила всю вину на тебя?
+Yes.....	Да.....
+You should come out and tell your mom the truth! Let's go Mikhail.	Тебе нужно выйти и сказать маме правду! Пойдём, Михаил.
+No! No, I can't!!	Нет! Нет, я не могу!!
+- A small-white hand comes out of the fire pot and grabs your ankle -	- Из печи высовывается маленькая белая рука и хватает тебя за лодыжку -
+No...I'm afraid that Mom will punish me...	Нет...Я боюсь, что мама меня накажет...
+Because Grandma's Matrushka is broken......	Потому что бабушкина Матрёшка разбита......
+Oh, my. Please don't cry little boy.	Ох, батюшки. Пожалуйста, не плачь, малыш.
+There's no way. I'll get a paste to bond all the pieces together. And then you can bring it back to your mom and apologize to her.	Ничего не поделаешь. Я достану клей, чтобы склеить все кусочки. А потом ты отнесёшь её маме и извинишься.
+Can you... get... a paste?	Вы можете... достать... клей?
+You don't believe me?	Не веришь мне?
+Ok, stay here. I'll be right back with the paste.	Ладно, оставайся здесь. Я скоро вернусь с клеем.
+- I need to know what's required for the paste.	- Мне нужно узнать, что нужно для клея.
+I'll ask that guy ^3131FFMr. Victor^000000 about them. -	Спрошу об этом того парня, ^3131FFгосподина Виктора^000000. -
+- I guess he's near the fire pot. Where can I find him? -	- Полагаю, он у печи. Где же его найти? -
+- I guess pieces of bread have nothing to do with Mikhail. -	- Полагаю, кусочки хлеба никак не связаны с Михаилом. -
+- Ok, what I have to do first is ask Mr.Victor what I need for the paste. -	- Ладно, сначала мне нужно спросить господина Виктора, что нужно для клея. -
+Hey, Mikhail. I've got the paste!.	Эй, Михаил. У меня есть клей!.
+......Really? are you serious?	......Правда? вы серьёзно?
+- You hand over the paste from Victor to Mikhail. -	- Ты отдаёшь Михаилу клей от Виктора. -
+Wow! Great!	Ого! Здорово!
+- He begins working on the broken Matrushka as if he was piecing together a puzzle. -	- Он берётся за разбитую Матрёшку, будто собирает пазл. -
+I've done it!!!!!!!	Я сделал это!!!!!!!
+Thank you so much!!!	Огромное спасибо!!!
+You're welcome, haha.	Пожалуйста, ха-ха.
+Anyway, can you promise me one thing?	Как бы то ни было, можешь пообещать мне одно?
+What?	Что?
+Bring back the Matrushka to your mother, and promise me that you will be a brave general in the future.	Отнеси Матрёшку маме и пообещай, что когда-нибудь станешь храбрым полководцем.
+OK, I will!	ХОРОШО, обещаю!
+Hoohoo, you're good boy.	Ху-ху, ты хороший мальчик.
+Now I'm gonna give this back to Mom.	Теперь я отдам это маме.
+[Landlord]	[Хозяйка]
+Oh, welcome to the Inn 'Sticky Herb Tree'.	О, добро пожаловать в Постоялый двор «Липкое травяное дерево».
+It is the most comfortable and calmest place in all of Moscovia.	Это самое уютное и спокойное место во всей Moscovia.
+Stay the night - 5000z	Остаться на ночь - 5000z
+Ask her about Mikhail.	Спросить её о Михаиле.
+Hope we can see you again next time hoho.	Надеюсь, ещё увидимся в следующий раз, хо-хо.
+Ok, I'll bring you the best room.	Ладно, я дам вам лучшую комнату.
+Please have a rest, young adventurer.	Пожалуйста, отдохните, юный искатель приключений.
+The service charge is 5000z.	Плата за услугу — 5000z.
+Please make sure you have enough money for the service.	Пожалуйста, позаботьтесь, чтобы у вас было достаточно денег на услугу.
+Oh~! You look great! Look at the solid muscle!	О~! Отлично выглядите! Какие крепкие мышцы!
+But you look tired. Is it because of a long journey?	Но вы, похоже, устали. Это из-за долгого путешествия?
+We've got a room available just for you. It's the best in town. How about staying the night?	У нас есть свободная комната как раз для вас. Лучшая в городе. Как насчёт того, чтобы остаться на ночь?
+I'll charge you at reasonable price for you, handsome guy.	Я возьму с вас умеренную цену, красавчик.
+Oh, you look great! Look at your fair skin! 	О, отлично выглядите! Какая светлая кожа!
+We've got a room available just for you. It's like a princess' room.	У нас есть свободная комната как раз для вас. Она как комната принцессы.
+How about staying the night? I'll mark down the price for you, beautiful lady.	Как насчёт того, чтобы остаться на ночь? Я сделаю вам скидку, красавица.
+Oh, I'm sorry but I didn't come to stay here.	О, простите, но я пришёл не ночевать.
+I'm looking for a kid and I've got something to ask you...	Я ищу ребёнка, и у меня есть к вам вопрос...
+What!?!?	Что!?!?
+Hey~ You've heard about 'give and take'?	Эй~ Вы слышали про «ты мне — я тебе»?
+Haven't you?	Разве нет?
+If you're my customer, I could offer you what you want but you're not!	Если бы вы были моим клиентом, я могла бы дать вам то, что вы хотите, но вы не клиент!
+If you promise me to stay overnight, I'll tell you about what you want to know. Deal?	Если пообещаете остаться на ночь, я расскажу вам то, что вы хотите знать. Договорились?
+Stay overnight and get the info. - 5000z	Остаться на ночь и получить информацию. - 5000z
+Well, get the info by yourself then.	Что ж, тогда добуду информацию сам.
+No way. You don't have enough money.	Ну нет. У вас недостаточно денег.
+Go away! I can't offer you a room.	Уходите! Я не могу дать вам комнату.
+Oh, God! You're as great as you look~	Ох, Боже! Вы так же великолепны, как и выглядите~
+Ok, I'll bring you to the room in a bit!!	Ладно, сейчас я провожу вас в комнату!!
+Come on, please follow me with your luggage.	Пойдёмте, пожалуйста, за мной с вашим багажом.
+Oh, let me carry them. Hohoho, you must be exhausted.	О, давайте я его понесу. Хо-хо-хо, вы, наверное, измотаны.
+I wish you a good night's rest. Hohoho.	Желаю вам хорошо отдохнуть ночью. Хо-хо-хо.
+You're up already?	Вы уже встали?
+Well since you're young you've probably already recovered all of your strength.	Что ж, раз вы молоды, вы, наверное, уже восстановили все силы.
+Hohoho.	Хо-хо-хо.
+Ask her about the inn	Спросить её о постоялом дворе
+The name of our inn came from a big apple tree which is outside of the village.	Название нашего постоялого двора происходит от большой яблони, которая растёт за деревней.
+I hope our inn will be the most famous place in Moscovia like the apple tree that distinguishes itself in the thick wood.	Надеюсь, наш постоялый двор станет самым известным местом в Moscovia, как та яблоня, которая выделяется в густом лесу.
+Mikhail?	Михаил?
+Ah! You're talking about a cute boy, Mr. Ibanoff's son?	А! Вы о том милом мальчике, сыне господина Ибанова?
+Yes I saw him. He was here a few hours ago.	Да, я его видела. Он был здесь несколько часов назад.
+He looked pale and asked me for a high-strength adhesive. He might've broken something important.	Он был бледен и просил у меня очень крепкий клей. Наверное, разбил что-то важное.
+I felt sorry for him because he was so tense. He's such a sweet boy. I'd like to make him my son.	Мне было его жаль, потому что он был такой напряжённый. Он такой милый мальчик. Я бы хотела, чтобы он был моим сыном.
+Hohoho	Хо-хо-хо
+So what happened?	Так что случилось?
+Did Mikhail get it?	Михаил его достал?
+Hoho, I don't really know. Maybe my husband does...	Хо-хо, я не знаю. Может, мой муж знает...
+He's not much to look at, but he's good at repairing and making stuff! hoho	Он не красавец, но хорошо умеет чинить и мастерить! хо-хо
+But it's been a long time since he was out of Moscovia so I can't ask him how to make adhesives now...	Но его уже давно нет в Moscovia, так что я не могу сейчас спросить, как делать клей...
+......And then?	......А дальше?
+I told him to go to the pub over there.	Я сказала ему пойти в паб вон там.
+I also told him not to drink what those guys offer to him!	А ещё сказала не пить то, что ему будут предлагать те ребята!
+Cause he's such a cute boy!	Потому что он такой милый мальчик!
+So, did he go there?	Так он туда пошёл?
+Yes he did-.	Да, пошёл-.
+As he's a good boy, he would go there.	Он хороший мальчик, так что должен был туда пойти.
+He's really gentle.	Он правда кроткий.
+OK. Thank you for your answers!	ХОРОШО. Спасибо за ваши ответы!
+I was unkind to make you stay here but wasn't it easier for you? hoho.	Нехорошо было с моей стороны заставить вас здесь остаться, но разве вам не стало легче? хо-хо.
+When it gets dark, promise me to come here again. Hoho	Когда стемнеет, пообещайте снова прийти сюда. Хо-хо
+When you need to take a rest, where will you go?	Когда вам нужно будет отдохнуть, куда вы пойдёте?
+You should come back here to Inn 'Sticky Herb Tree'. Ok?	Вам следует вернуться сюда, в Постоялый двор «Липкое травяное дерево». Ладно?
+I'll offer you better service next time.	В следующий раз я обслужу вас ещё лучше.
+Please be comfortable.	Пожалуйста, чувствуйте себя как дома.
+- Please stop here !! -	- Пожалуйста, остановитесь здесь !! -
+- You're carrying too many items -	- У вас слишком много предметов -
+- after using the kafra service -	- после использования Kafra Service -
+- Please stop here!! -	- Пожалуйста, остановитесь здесь!! -
+[Pub Owner]	[Хозяин паба]
+We've got another wanderer here	У нас ещё один странник
+Welcome to our pub.	Добро пожаловать в наш паб.
+I'm Alexandre of ^3131FF'Pub Stream'^000000. You can call me 'Sasha'.	Я Александр из ^3131FF«Паба Поток»^000000. Можете звать меня «Саша».
+Ask him about Mikhail.	Спросить его о Михаиле.
+Order a drink.	Заказать напиток.
+Sasha, has a little boy called 'Mikhail' came here?	Саша, сюда не приходил маленький мальчик по имени «Михаил»?
+Are you talking about the cute little boy? Yes he has came here.	Вы о том милом мальчике? Да, он приходил.
+He looked pale and needed a high-strength adhesive .	Он был бледен и искал очень крепкий клей.
+So what did you say ?	И что вы сказали?
+I don't know well about that thing.	Я не очень в этом разбираюсь.
+However, I know a person who may know about that so I introduced him to Mikhail.	Однако я знаю человека, который может знать, так что познакомил его с Михаилом.
+Who's that person?	Кто этот человек?
+It's Victor over there.	Это Виктор вон там.
+He's very careful about details so we call him ^3131FF'hedgehog Victor'^000000.	Он очень придирчив к мелочам, так что мы зовём его ^3131FF«ёжик Виктор»^000000.
+No one knows about it well except him.	Никто, кроме него, в этом хорошо не разбирается.
+Sasha, thanks a lot!	Саша, огромное спасибо!
+You're welcome.	Пожалуйста.
+Although you may be an experienced adventurer, you look so young.	Хоть вы, может, и опытный искатель приключений, выглядите вы очень молодо.
+I recommend you these drinks. Which one will you take?	Советую вам эти напитки. Что возьмёте?
+Milk - 1000z	Milk - 1000z
+Sticky_Herb juice - 1000z	Sticky_Herb juice - 1000z
+They are all expensive!	Они все дорогие!
+Here you are. This is what you ordered.	Вот, пожалуйста. Ваш заказ.
+How do you like Moscovia?	Как вам Moscovia?
+Yes, it's beautiful and gorgeous.	Да, она красивая и великолепная.
+Sasha, most of all, can you answer one question?	Саша, прежде всего, можете ответить на один вопрос?
+About what?	О чём?
+Has Mikhail come here?	Михаил сюда приходил?
+Yes he has.	Да, приходил.
+He looked pale and needed a high-strength adhesive.	Он был бледен и искал очень крепкий клей.
+I don't know much about adhesives.	Я мало разбираюсь в клеях.
+But, I know a person who may know about them so I introduced Mikhail to him.	Но я знаю человека, который может знать, так что познакомил Михаила с ним.
+Who's this person?	Кто этот человек?
+He's very careful about details so we call him ^3131FF'Hedgehog Victor'^000000.	Он очень придирчив к мелочам, так что мы зовём его ^3131FF«Ёжик Виктор»^000000.
+No one knows adhesives as well as he does.	Никто не разбирается в клеях так, как он.
+You'll need a lot of money while you're traveling.	В путешествии вам понадобится много денег.
+If you don't have enough money, I'll offer you a glass of water.	Если денег не хватает, я предложу вам стакан воды.
+Hahaha, too much for you eh cheapskate.	Ха-ха-ха, дороговато для вас, скряга.
+While I work in this pub, I can hear stories from all around the world.	Работая в этом пабе, я слышу истории со всего мира.
+They are all heroes of their life.	Все они — герои своей жизни.
+Each story interests me so a day passes quick.	Каждая история меня интересует, так что день проходит быстро.
+That's why I love my job.	Поэтому я люблю свою работу.
+Well, do you have some stories for me? or you've got something to ask me.	Что ж, у вас есть для меня истории? или вы хотите что-то спросить?
+I recommend you those drinks.	Советую вам эти напитки.
+Apple juice - 1000z	Apple juice - 1000z
+Enjoy yourself.	Наслаждайтесь.
+Hahaha, Here is the sightseeing place.	Ха-ха-ха, вот вам достопримечательность.
+Have you spoken to Victor?	Вы говорили с Виктором?
+I'm Alexandre of ^3131FF'Stream Pub'^000000. But, everyone calls me 'Sasha'.	Я Александр из ^3131FF«Паба Поток»^000000. Но все зовут меня «Саша».
+It's a fine day today. I feel like going out.	Сегодня хороший день. Хочется выйти на улицу.
+Could you spare a few minutes for me?	Не уделите мне несколько минут?
+[Victor]	[Виктор]
+What gives you the right to say such a thing?	Какое вы имеете право такое говорить?
+I'm busy appreciating wine in this glass.	Я занят: смакую вино в этом бокале.
+Pardon? You're drinking too.	Прошу прощения? Вы тоже пьёте.
+Ok, it's lonely to drink alone. I but I've gotten used to it.	Ладно, одиноко пить одному. Но я уже привык.
+Well, tell me what you have on your mind. I'm listening.	Что ж, говорите, что у вас на уме. Я слушаю.
+Have you seen a little boy who was looking for paste?	Вы видели маленького мальчика, который искал клей?
+You're talking about Mikhail?	Вы о Михаиле?
+He's such a sentimental boy. I was troubled by him	Такой чувствительный мальчик. Он меня огорчил
+By the way, how did you know that he came to see me? Did he say anything to you?	Кстати, откуда вы знаете, что он приходил ко мне? Он вам что-то говорил?
+Mikhail hasn't come back yet since he left to get the paste. He broke his mother's Matrushka..	Михаил до сих пор не вернулся, с тех пор как ушёл за клеем. Он разбил мамину Матрёшку..
+............What?	............Что?
+Hmm.. Oh dear.....	Хм.. Ох, батюшки.....
+I doubt he went there.	Сомневаюсь, что он туда пошёл.
+There?	Туда?
+Yes. Baba Yaga 'The Terrible' and other scary animals live there.	Да. Там живут Баба-Яга «Ужасная» и другие страшные звери.
+The little boy came here crying a few hours ago.	Мальчик пришёл сюда в слезах несколько часов назад.
+He's got something that needs to be stuck together, so he needed a high-strength adhesive.	У него есть что-то, что нужно склеить, так что ему нужен был очень крепкий клей.
+But I don't carry such a thing. So I told him to bring me some stuff for it.	Но у меня такого нет. Так что я сказал ему принести мне кое-что для него.
+To get the stuff for a high-strength adhesive, you need to go to an isolated swamp. You can reach it by boat and it takes a long time.	Чтобы достать составляющие для очень крепкого клея, нужно пойти на уединённое болото. Туда можно добраться на лодке, и это долго.
+But the way to the swamp is very dangerous. There are horrible monsters around it, all hunting with eager eyes.	Но путь к болоту очень опасен. Вокруг него ужасные монстры, которые охотятся жадными глазами.
+Especially, the old lady Baba Yaga who attacks anyone she sees. She especially likes youngsters like you. haha!	Особенно старая Баба-Яга, которая нападает на каждого, кого видит. Она особенно любит таких юнцов, как вы. ха-ха!
+heeheehee!!	хи-хи-хи!!
+...You turned pale! hahaha!!	...Вы побледнели! ха-ха-ха!!
+I'm exaggerating a little, it's true that there are scary things.	Я немного преувеличиваю, но правда, что там есть страшные вещи.
+But, I don't believe that a little and timid boy like Mikhail would go there. It's impossible!	Но я не верю, что маленький и робкий мальчик вроде Михаила пойдёт туда. Это невозможно!
+I said to him, 'you can never, ever go there' and told him to go back home.	Я сказал ему: «ты никогда-никогда не можешь туда идти» — и сказал возвращаться домой.
+He asked for the impossible so I calmed him down with some bread.	Он просил невозможного, так что я успокоил его хлебом.
+He was already white with fear that he broke his mother's matrushka. Do you think that he would go there?	Он уже был белым от страха, потому что разбил мамину матрёшку. Думаете, он бы туда пошёл?
+He might've just hidden himself somewhere, haha!	Наверное, он просто где-то спрятался, ха-ха!
+There's a large island near Moscovia. It takes so much time to reach there by a boat. So nobody wants to go there. 	Поблизости от Moscovia есть большой остров. Добраться туда на лодке очень долго. Так что никто не хочет туда ехать.
+If you go deep into its forest, you can find a swamp where sticky weeds are growing.	Если зайти глубоко в его лес, можно найти болото, где растут липкие травы.
+The way to go there is full of danger. Do think that a timid boy like Mikhail can go there?	Путь туда полон опасностей. Думаете, такой робкий мальчик, как Михаил, может туда пойти?
+You came back. Hmm, are you about to make me responsible that he's gone?	Вы вернулись. Хм, вы собираетесь обвинить меня в том, что он пропал?
+No, I found him. You don't have to worry.	Нет, я его нашёл. Вам не нужно волноваться.
+So, what do you want with me?	Так что вам от меня нужно?
+I promised him I'd make the high-strength adhesive. What do I have to do for that?	Я пообещал ему сделать очень крепкий клей. Что мне для этого нужно?
+Why are you so eager to make it? How important is the stuff?	Почему вы так стремитесь его сделать? Насколько важна та вещь?
+Well, I don't care...	Что ж, мне всё равно...
+There's a large island near Moscovia. It takes so much time to reach there by a boat. So nobody wants to go there.	Поблизости от Moscovia есть большой остров. Добраться туда на лодке очень долго. Так что никто не хочет туда ехать.
+You should bring ^3131FF'10 sticky herbs'^000000 and ^3131FF 1 medicine bowl^000000 to me.	Принесите мне ^3131FF«10 Sticky Herb»^000000 и ^3131FF 1 Medicine Bowl^000000.
+If you want to make adhesives	Если хотите сделать клей,
+get 10 sticky herbs and	добудьте мне 10 Sticky Herb и
+1 medicine bowl for me.	1 Medicine Bowl.
+Those sticky herbs are growing in the swamp. It may be dangerous but that shouldn't be a problem for you?	Эти Sticky Herb растут на болоте. Это может быть опасно, но для вас это ведь не проблема?
+What do you want with me this time??	Что вам от меня нужно на этот раз??
+Oh, you said you wanted an adhesive...	О, вы ведь говорили, что хотите клей...
+You're bothering me so much!	Вы мне так надоедаете!
+Give me the stuff! I'll make it quickly. You're annoying me!	Давайте вещи! Я быстро сделаю. Вы меня раздражаете!
+- He's making adhesive with a crunching sound -	- Он делает клей с хрустом -
+- And he may be rubbing something -	- И, кажется, что-то растирает -
+Ok, done!	Ладно, готово!
+I don't want you to bother me any longer!	Не хочу, чтобы вы мне ещё надоедали!
+He's annoying me so much. Give me the materials!	Он меня так раздражает. Давайте материалы!
+Oh dear? What are those things? I said 10 sticky herbs and 1 medicine bowl!!	Ох, батюшки? Что это за вещи? Я же сказал 10 Sticky Herb и 1 Medicine Bowl!!
+Even though I'm always in the pub, I have my own business... !	Хоть я всё время в пабе, у меня есть свои дела... !
+What are you staring at? Bring them to me right now!	Чего уставились? Принесите их мне немедленно!
+What did you say? I just want to drink peacefully!	Что вы сказали? Я просто хочу спокойно выпить!
+Oh, I got a good night's sleep. How long did I sleep?	О, я хорошо выспался. Сколько я спал?
+Although I was forced to stay here, it's true that it's got great facilities.	Хоть меня и заставили здесь остаться, здесь правда отличные условия.
+I feel refreshed.	Я чувствую себя отдохнувшим.
+Ok, I guess I will go to the landlord to get some info.	Ладно, наверное, пойду к хозяйке за информацией.
+- Your bag is very heavy today -	- Сегодня твоя сумка очень тяжёлая -
+- You feel sticky just looking at this swamp. -	- От одного взгляда на это болото тебе становится липко. -
+- Gas bubbles are rising. The atmosphere here is pretty scary -	- Поднимаются пузыри газа. Здесь довольно жутко -
+I don't see any traces of Mikhail. I think I should go back and check his house one more time.	Я не вижу никаких следов Михаила. Думаю, мне стоит вернуться и ещё раз проверить его дом.
+- You can see a small muddy swamp -	- Ты видишь маленькое грязное болото -
+- You feel sticky just looking at the swamp. -	- От одного взгляда на болото тебе становится липко. -
+- You stretch out to find sticky herbs. -	- Ты тянешься, чтобы найти липкие травы. -
+- You have pricked your finger on a Sticky Herb. -	- Ты уколол палец о Sticky Herb. -
+- You have pricked your finger on a Green Herb. -	- Ты уколол палец о Green Herb. -
+- You can see a small swamp which seems very muddy. -	- Ты видишь маленькое болото, которое кажется очень грязным. -
+[Larissa]	[Лариса]
+Oh, you're the adventurer that Madame told me about .	О, вы тот искатель приключений, о котором мне рассказывала Госпожа.
+Did you find her son?	Вы нашли её сына?
+I'm so glad. He's a good kid.	Я так рада. Он хороший мальчик.
+Here you are. This special pancake is for you.	Вот, пожалуйста. Этот особый блин для вас.
+It will be very delicious.	Он будет очень вкусным.
+Whenever you'd like to eat these pancake, you come on by.	Каждый раз, когда захотите таких блинов, приходите.
+I'll bake you the most delicious one.	Я испеку вам самый вкусный.
+Did the pancake taste good?	Блин был вкусный?
+Would you like another pancake?	Хотите ещё блин?
+Let me check if you have all the ingredients.	Дайте проверю, есть ли у вас все ингредиенты.
+A frying pan, milk... potion that softens the dough, cheese..honey..and firewood.	Сковородка, молоко... зелье, которое размягчает тесто, сыр..мёд..и дрова.
+Let us begin by kneading the dough.	Начнём с того, что замесим тесто.
+I'll add sugar and baking powder.	Я добавлю сахар и разрыхлитель.
+It can be mixed well with this sieve.	Через это сито всё хорошо перемешается.
+What should I do with the wheat flour?	Что мне делать с пшеничной мукой?
+Turn it down.	Перевернуть её.
+Pass it through a sieve.	Просеять через сито.
+Press it with your fist.	Придавить кулаком.
+Oh, my! What are you doing now?	Ох, батюшки! Что вы делаете?
+I'm going to do that from the beginning.	Сделаю это с самого начала.
+Look, pass it through a sieve.	Смотрите, просейте через сито.
+There you go. Just do it slowly while tapping the sides, sifting the sugar and baking powder through the sieve together.	Вот так. Просто делайте это медленно, постукивая по бокам, просеивая сахар и разрыхлитель через сито вместе.
+If we don't have the sieve, we can use our fist but we've got one. So we might as well use it right?	Если бы у нас не было сита, можно было бы воспользоваться кулаком, но оно есть. Так почему бы им не воспользоваться, правда?
+That way, it will mix well.	Так всё хорошо перемешается.
+And then I'm adding an egg, some milk and a white potion.	А потом добавляю яйцо, немного молока и белого зелья.
+What next?	Что дальше?
+Stir it up with great speed.	Быстро размешать.
+Do the same as she said.	Сделать, как она говорит.
+No, you don't have to do that way. It won't rise properly if you stir it too fast.	Нет, так не нужно. Если мешать слишком быстро, оно как следует не поднимется.
+You're very good at this!	У вас отлично получается!
+It'll rise while baking if you stir it properly	Если правильно размешать, оно поднимется во время выпекания
+Ok, let me bake now. Let's pour it on our pan and spread it around.	Ладно, теперь испеку. Выльем его на сковородку и распределим.
+Cook in low temperature. It'll rise and have bubbles on it.	Пеките на слабом огне. Оно поднимется, и на нём появятся пузырьки.
+When you see the bubbles, you can turn it over.	Когда увидите пузырьки, можно переворачивать.
+Cook in high temperature.	Печь на сильном огне.
+Can I turn it over now?	Можно уже переворачивать?
+No, you don't do that.	Нет, так не делайте.
+You'll burn it up.	Вы его сожжёте.
+Wait for a while.	Подождите немного.
+Hmm let's see. It's good.	Хм, посмотрим. Хорошо.
+You were good at it.	У вас хорошо получилось.
+Ok, turn it over. Oh it looks delicious	Ладно, переворачивайте. О, какой аппетитный
+What should I top it with? First I put some cheese but the rest is up to you...	Чем его полить? Сначала я кладу немного сыра, а остальное — на ваш вкус...
+Caviar	Икра
+Mushrooms	Грибы
+Strawberry jam	Клубничное варенье
+Sour cream	Сметана
+Ok. you want caviar. Fortunately, I still have a little left.	Ладно. Вы хотите икру. К счастью, у меня ещё немного осталось.
+Hoohoo, this'll be luxurious..	Ху-ху, это будет роскошно..
+Here we go. It's all done!	Вот и всё. Готово!
+Ok. you want mushrooms.. It has an earthly flavor.	Ладно. Вы хотите грибы.. У них землистый вкус.
+Ok, honey syrup goes perfectly with pancakes.	Ладно, медовый сироп идеально подходит к блинам.
+Who could get sick of pancakes with strawberry jam?	Кому могут надоесть блины с клубничным вареньем?
+Hoohoo it tastes sweet too.	Ху-ху, они ещё и сладкие.
+You want sour cream.. you will feel as if you fly in the sky.	Вы хотите сметану.. вы будете чувствовать себя так, будто летите в небе.
+It can help reduce stress.	Это помогает снять стресс.
+That's good. I have ingredients and several toppings but...	Хорошо. У меня есть ингредиенты и несколько начинок, но...
+It's still not enough. You need to get all of the things that we don't have now.	Этого ещё недостаточно. Вам нужно добыть всё, чего у нас сейчас нет.
+I need ^4d4dff1 old frying pan , 2 bottles of milk , 2 white potion, 1 cheese, 1 Trunk, 1 Honey ^000000.	Мне нужны ^4d4dff1 Old Frying Pan, 2 Milk, 2 White Potion, 1 Cheese, 1 Trunk, 1 Honey ^000000.
+We can bake our pancake when we get all of those.	Мы сможем испечь блин, когда всё это добудем.
+Ok we can bake it next time.	Ладно, испечём в следующий раз.
+I'm always available.	Я всегда здесь.
+Young lady is a practical joker and her brother is tenderhearted.	Молодая барышня — проказница, а её брат — мягкосердечный.
+By the way, I haven't seen him for quite some time.	Кстати, я давно его не видела.
+[Acorn Dealer]	[Торговец желудями]
+We have very fresh acorns. Everyone will like them!	У нас очень свежие жёлуди. Всем понравятся!
+You can buy one acorn for 100zeny!	Один жёлудь можно купить за 100zeny!
+Buy one.	Купить один.
+What can I use them for?	Для чего их можно использовать?
+Well uh...	Ну, э-э...
+You can grind them to make	Их можно смолоть и приготовить
+something to eat and you can feed squirrels.	что-то съедобное, а можно кормить белок.
+Someone can decorate their house	Кто-то может украшать ими
+with them but I don't know how...	дом, но не знаю как...
+they've got to be highly talented.	наверное, нужно быть очень талантливым.
+Haha.	Ха-ха.
+I'll bet you that they are very fresh!	Спорю, они очень свежие!
+How many acorns do you need?	Сколько желудей вам нужно?
+Do you want to cancel this trade?	Хотите отменить эту сделку?
+You can't buy more than 500.	Нельзя купить больше 500.
+Hello, I think you can't get acorns	Здравствуйте, думаю, вы не можете сейчас
+now. You're carrying too many	получить жёлуди. У вас слишком много
+items!	предметов!
+Please use Kafra service. I'll be	Пожалуйста, воспользуйтесь Kafra service. Я буду
+right here.	здесь.
+Hello? You've turned pale! Are you ok??	Здравствуйте? Вы побледнели! Всё в порядке??
+Do you have enough money?	У вас достаточно денег?
+Oh, thank you...	О, спасибо...
+What do you think of them? They're fresh, aren't they?	Что скажете? Свежие, правда?
+- It's an extraordinary big squirrel. -	- Это необычайно большая белка. -
+- When the animal comes across you, it starts to sniffle and purse up its lips. -	- Заметив тебя, зверёк начинает фыркать и надувать губы. -
+Give acorns to it.	Дать ей жёлуди.
+Ask about the squirrel.	Спросить о белке.
+- You take one of acorns out and hold it out to the squirrel. -	- Ты достаёшь один жёлудь и протягиваешь белке. -
+- It cocked it's ears up and begins to nibble the acorn quickly. -	- Она навостряет уши и начинает быстро грызть жёлудь. -
+- It makes a crunching sound -	- Слышен хруст -
+- After eating the acorn up, the squirrel dances around wildly. Suddenly it curls its body and throws something up with a spit-spit sound -	- Съев жёлудь, белка бешено танцует. Вдруг она сворачивается и с плевком что-то выбрасывает -
+It's so cute.	Какая она милая.
+[Aged Man]	[Старик]
+Is it bigger than an ordinary one?	Она больше обычной?
+I found it one day and was barely able to save it...	Однажды я нашёл её и еле спас...
+I felt that heaven had sent me a friend so that my life wouldn't be so lonely.	Я почувствовал, что небо послало мне друга, чтобы моя жизнь не была такой одинокой.
+But I didn't know that it eats so much, it won't give me any attention if I give anything ^3131FFbelow 20 acorns^000000.	Но я не знал, что она так много ест, она не обратит на тебя внимания, если дашь ^3131FFменьше 20 желудей^000000.
+That's why it's bigger than ordinary ones hahaha.	Поэтому она больше обычных, ха-ха-ха.
+- The squirrel looks at the acorn which you held for a while but it turned its head with indifference. -	- Белка какое-то время смотрит на жёлудь, который ты держишь, но равнодушно отворачивает голову. -
+[Baba Yaga, the Horrible]	[Баба-Яга, Ужасная]
+Who the hell are you?	Ты кто, чёрт возьми, такой?
+You want me to kick your ass!	Хочешь, чтобы я тебе надавала по заднице!
+No. They are...	Нет. Они...
+You have our Yaga Pestles!	У тебя наши Yaga Pestle!
+You have so many of them...	У тебя их так много...
+Who, who are you?	Кто, кто ты?
+You cannot beat my friends!	Ты не одолеешь моих друзей!
+I don't know where you got	Не знаю, где ты взял
+those Yaga Pestles, but	эти Yaga Pestle, но
+give them back to me!	отдай их мне!
+Who the hell are you.	Ты кто, чёрт возьми, такой.
+You, chicken,	Ты, цыплёнок,
+I need to kick your ass more.	мне нужно ещё тебе надавать.
+I will bewitch	Я заколдую
+and enslave you.	и порабощу тебя.
+Come here, Heeee!	Иди сюда, Хи-и-и-и!
+Recently, I have no appetite.	В последнее время у меня нет аппетита.
+But you will be	Но ты будешь
+a good appetizer.	хорошей закуской.
+Come here, Heeeeeeeee.	Иди сюда, Хи-и-и-и-и-и-и.
+Come here	Иди сюда
+to play a game	поиграем
+Heeeeeeeeeeee	Хи-и-и-и-и-и-и-и-и-и
+Come here,	Иди сюда,
+to play a game.	поиграем.
+Heeeeeeeee.	Хи-и-и-и-и-и-и-и.
+Let me live, leave me alone, and don't come near me.	Дай мне жить, оставь меня в покое и не подходи.
+Stop, I am hungry and scared.	Стой, я голодна и мне страшно.
+-She is blabbing something weird.-	-Она лепечет что-то странное.-
+Yes, if you let me live, I will compensate you	Да, если дашь мне жить, я отблагодарю тебя
+with a present, how about that?	подарком, как тебе такое?
+A present?	Подарком?
+I don't need.	Не надо.
+Yes, if you let me live	Да, если дашь мне жить,
+I will give you the Yaga Pestles	я отдам тебе Yaga Pestle
+Aren't you gathering them?	Ты ведь их собираешь?
+I don't need them anymore.	Мне они больше не нужны.
+Kaaaaaaaaaak!	Ка-а-а-а-а-а-а-а-ак!
+Please, let me live,	Пожалуйста, дай мне жить,
+I will do anything you want.	я сделаю всё, что захочешь.
+Don't you need any cream for wounds	Тебе не нужна мазь от ран
+or indigestion?	или от несварения?
+They are a bit dirty,	Они немного грязные,
+but very useful.	но очень полезные.
+How about this?	А как насчёт такого?
+I bewitch this country so that	Я заколдую эту страну так, что
+the winter will never come here again.	зима сюда больше никогда не придёт.
+I guess that people will like it and	Полагаю, людям это понравится, и
+I'm sure that the Csar	уверена, что Царь
+will award you for it.	тебя за это наградит.
+Ah? You seem	А? Тебе, похоже,
+interested... ya?	интересно... да?
+What do you think about that?	Что скажешь?
+Good, but I think you're lying.	Хорошо, но, думаю, ты лжёшь.
+I am not interested.	Мне неинтересно.
+Sure, you can trust me.	Конечно, можешь мне доверять.
+It is so complicated that I cannot	Это так сложно, что я не могу
+perform it on my own	сделать это сама
+I am not a liar.	Я не лгунья.
+But, the problem is...	Но проблема в том...
+I am not able to get the materials necessary	что я не могу достать нужные материалы,
+because I don't feel good.	потому что чувствую себя плохо.
+if you give me a hand,	если поможешь мне,
+I can use the magic that	я смогу использовать магию, которая
+stops winter from returning. Will you help me?	не даст зиме вернуться. Поможешь мне?
+Ok, I will.	Ладно, помогу.
+No. I don't like it.	Нет. Мне это не нравится.
+Ah, do you accept?	А, ты соглашаешься?
+Well, I thank you for your kindness.	Что ж, спасибо за доброту.
+Let's cooperate and	Будем сотрудничать и
+make my Secret Medicine.	сделаем моё Тайное Снадобье.
+Let me see... Ah...	Дай-ка гляну... А...
+It is not used often.	Им пользуются нечасто.
+I don't remember	Я не помню,
+where it is.	где оно.
+Could you please come back later?	Не придёшь ли позже?
+Heeeek,	Хи-и-ик,
+Just, just I need a little help.. It is really little.	Мне только, только нужно немного помощи.. Правда чуть-чуть.
+Please, don't kill me...	Пожалуйста, не убивай меня...
+'Hmmm, what should I do...'	«Хм-м, что же мне делать...»
+Akkk... What on earth did you do to me...	А-а-акх... Что же ты со мной сделал...
+Hmm... What do you want...	Хм... Чего ты хочешь...
+Akkkk!	А-а-акх!
+You came back..	Ты вернулся..
+If you tell the Csar that	Если скажешь Царю, что
+winter won't come back again	зима больше не вернётся,
+he will reward you.	он тебя наградит.
+Isn't that better for you	Разве это не лучше для тебя,
+than hurting me?	чем обижать меня?
+Ok, tell me the story.	Ладно, расскажи историю.
+Certainly, trust me.	Конечно, доверяй мне.

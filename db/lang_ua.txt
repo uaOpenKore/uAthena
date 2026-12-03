@@ -74471,3 +74471,603 @@ Go to Whale Island.	Вирушити на Китовий Острів.
 Stay put.	Лишитися на місці.
 -Slowly, your hands are on the	-Твої руки повільно лягають на
 Gusli, and the playing starts...	Gusli, і починається гра...
+reminding you of the melody which	нагадуючи тобі мелодію, яку
+the aged stranger had played...-	грав літній незнайомець...-
+[Village resident]	[Мешканець селища]
+So...something is rising from the sea!!!	Отже...щось здіймається з моря!!!
+[Village Youth]	[Сільський юнак]
+What...What is that...??	Що...Що це таке...??
+Ohohoh!... That's the whale	О-хо-хо!... Це ж китовий
+island...!!! Someday, I hope to go there! Hahaha.	острів...!!! Колись я сподіваюся туди потрапити! Ха-ха-ха.
+Oh my goodness... Slipped right out	Ох, Боже мій... Геть вилетіло
+of my mind... to forget equipping the Gusli.	з голови... забув вдягнути Gusli.
+The aged stranger said that when I	Літній незнайомець казав, що коли я
+want to go to Whale Island again, I	захочу знову потрапити на Китовий Острів,
+should play the Gusli from this place...	мені слід заграти на Gusli звідси...
+I can go some other time.	Можу піти іншим разом.
+I will do other work now.	Зараз я займуся іншою справою.
+seeewaaaaaaaaaaa	сі-і-і-і-ва-а-а-а-а-а-а-а-а
+It's dangerous! Hide! Hurry!	Небезпечно! Ховайтеся! Швидше!
+That... that is...	Це... це...
+Something... something is rising...	Щось... щось здіймається...
+Ah... That... That is... What...	А... Це... Це... Що...
+Now that all the monsters are gone,	Тепер, коли всі монстри зникли,
+we can start sailing again	ми можемо знову плавати
+normally.	як зазвичай.
+[Gallina]	[Галина]
+Oh, where the heck is he?	Ох, де ж він подівся?
+I'll teach him a lesson.	Я його провчу.
+He's timid like Dad.	Він боязкий, як тато.
+[Anna]	[Анна]
+Mikhail, he's a coward, a crybaby.	Михайло — боягуз і плакса.
+It's because you didn't look after your brother. So you clean the house, Anna?	Це тому, що ти не наглядала за братом. Тож ти прибереш у хаті, Анно?
+Oh, my................	Ох, леле................
+Talk to her.	Поговорити з нею.
+Just pass by her	Просто пройти повз неї
+Oh, God!	Ох, Боже!
+I didn't see you there. Sorry!	Я вас не помітила. Вибачте!
+You want to buy a hotcake, don't you?	Ви хочете купити оладок, правда?
+I'm sorry but we're not ready to open the store..	Вибачте, але ми ще не готові відчинити крамницю..
+No, that's ok.	Ні, нічого.
+Is there something that I can help with? What's the matter?	Чи можу я чимось допомогти? Що сталося?
+My son, Mikhail broke our Matrushka while I was away from home.	Мій син, Михайло, розбив нашу Матрьошку, поки мене не було вдома.
+He's afraid that I would punish him. So he ran away.	Він боїться, що я його покараю. Тож він утік.
+How timid the boy is!	Який боязкий хлопчик!
+I doubt that he'd be able to be a great general in the future	Сумніваюся, що він колись стане великим полководцем
+He used to come home at this time.	Зазвичай він приходив додому в цей час.
+I'm worried that something bad has happened to him.	Я хвилююся, що з ним щось сталося.
+You look anxious. I'd like to help you to find your son.	Ви виглядаєте стривоженою. Я хотів би допомогти вам знайти сина.
+Did you say I'm anxious?	Ви сказали, що я стривожена?
+I'm just anxious for him to get home.	Я просто чекаю, коли він прийде додому.
+...So I can punish him for what he did.	...Щоб покарати його за те, що він зробив.
+But it's not good that I refuse your kindness	Але негарно відмовлятися від вашої доброти
+Will you find Mikhail for me?	Ви знайдете для мене Михайла?
+I was not serious.	Я не серйозно.
+Yes, I will!	Так, знайду!
+You meanie! I'm not in the mood for jokes.	Ой, який ви злий! Мені не до жартів.
+Oh, God, You're so kind	Ох, Боже, ви такі добрі
+Mikhail is such a timid boy. I guess he didn't leave this village.	Михайло такий боязкий хлопчик. Гадаю, він не покинув селища.
+Please bring him to me, then~	Будь ласка, приведіть його до мене~
+I'm worried that he's making trouble somewhere...	Я хвилююся, що він десь накоїть біди...
+Mikhail, my timid son must still be in this village.	Михайло, мій боязкий син, мабуть, досі в селищі.
+I'm sorry if he's shy and timid like his father.	Вибачте, якщо він сором'язливий і боязкий, як його батько.
+Mikhail hasn't come yet?	Михайло ще не прийшов?
+No, where on earth is he?	Ні, де ж він подівся?
+He came back with my Matrushka roughly pasted together and just left...	Він повернувся з моєю Матрьошкою, абияк склеєною, і просто пішов...
+I'm sorry that I treated the little boy badly.	Мені шкода, що я погано поводилася з малим.
+He did his best in his own way.	Він старався як міг.
+That's ok. You will be a sweet mom to your little boy. haha	Нічого. Ви будете лагідною мамою для свого хлопчика. ха-ха
+Yes. I'm sure I will. hoho..	Так. Певна, що буду. хо-хо..
+Anna, my daughter made a mistake. She laid the blame upon her brother alone. I'll punish her too.	Анна, моя донька, помилилася. Вона звалила всю провину на брата. Я покараю й її.
+I appreciate your effort. You went to a dangerous place to find my son	Я ціную ваші зусилля. Ви ходили в небезпечне місце, щоб знайти мого сина
+It often happens to me, hehe.	Таке зі мною часто буває, хе-хе.
+I can't afford to reward you with much but... I'll let you know how to make a delicious hotcake!	Я не можу щедро вам віддячити, але... я розповім вам, як спекти смачні оладки!
+I have to work now but Larissa will tell you about that. She's our maid..	Мені зараз треба працювати, але Лариса вам про це розповість. Вона наша служниця..
+She's really a nice cook.	Вона справді чудово готує.
+Hotcakes of Moscovia are so delicious!	Оладки Moscovia такі смачні!
+Once you make it, I bet you that you'll love it.	Щойно спечете, закладаюся, вам сподобається.
+Well, now I have to get to work!	Що ж, тепер мені час до роботи!
+I'll make you my hotcakes someday. Please visit me later	Колись я спечу вам свої оладки. Будь ласка, завітайте пізніше
+I'm always trying to prepare a new dish.	Я завжди намагаюся вигадати нову страву.
+What do you think of 'the most spicy chili hotcake in the world'?	Що ви думаєте про «найгостріші у світі оладки з чилі»?
+I think that will be great!	Думаю, це буде чудово!
+About where Mikhail might be hiding	Про те, де може ховатися Михайло
+About their relationship	Про їхні стосунки
+About the situation	Про ситуацію
+Ask her about other things	Спитати її про інше
+End the conversation	Закінчити розмову
+Where is Mikhail?	Де Михайло?
+Do you know where he is?	Ти знаєш, де він?
+If I had known that, I would have already found him, you fool.	Якби я знала, я б уже його знайшла, дурню.
+Hahaha, you're right.	Ха-ха-ха, твоя правда.
+How's your relationship with your brother?	Які в тебе стосунки з братом?
+Mikhail always stays behind me and asks me to read books!	Михайло завжди ходить за мною й просить почитати йому книжки!
+And he cries too much.	І він забагато плаче.
+It annoys me.	Мене це дратує.
+And he only wants to play with me. That's why he has no friends.	І він хоче гратися лише зі мною. Тому в нього немає друзів.
+You seem very courageous.	Ти, схоже, дуже смілива.
+I can understand why your mother worries about him.	Я розумію, чому твоя мама за нього хвилюється.
+What were you doing when Mikhail broke your mother's Matrushka?	Що ти робила, коли Михайло розбив Матрьошку твоєї мами?
+I was there.	Я була там.
+Oh were you?	О, справді?
+When my parents were out, they asked me to take care of Mikhail.	Коли батьків не було, вони попросили мене наглядати за Михайлом.
+I didn't want to do that but I'm his sister so I was reading a book next to him.	Я не хотіла, але я ж його сестра, тож читала книжку поруч із ним.
+He began to tease me to read a book for him and later, he annoyed me saying that he's hungry!	Він почав набридати мені, щоб я почитала йому, а потім дратувати, кажучи, що голодний!
+I was so bothered with him and I pretended not to hear him and kept reading. I guess it made him mad and so he broke the Matrushka.	Він мені так набрид, що я вдала, що не чую, і читала далі. Мабуть, це його розлютило, і він розбив Матрьошку.
+He made trouble and began to cry!	Він накоїв біди й почав плакати!
+He's such a timid boy...	Такий боязкий хлопчик...
+(giggling)	(хихикає)
+And then I told him that we should glue the pieces together before Mom came back, so Mikhail went to get ^3131FFpaste^000000 but he hasn't come back yet.	А потім я сказала йому, що треба склеїти шматки, поки мама не повернулася, тож Михайло пішов по ^3131FFклей^000000, але досі не повернувся.
+Where can you get it?	Де його можна дістати?
+Why didn't you go with him?	Чому ти не пішла з ним?
+Do you think we kids know that?	Думаєте, ми, діти, це знаємо?
+He broke it and should get the thing by himself!	Він розбив, тож хай сам і дістає!
+And Mom said that he should do his work for himself to become a great general.	А мама казала, що він має робити свою роботу сам, щоб стати великим полководцем.
+Don't you have any idea of where he might be?	Ти не уявляєш, де він може бути?
+Is there anyone who is close to him?	Чи є хтось, хто з ним близький?
+(giggle) He's a fool and has no friends.	(хихикає) Він дурник, і в нього немає друзів.
+But among our villagers, the lady of ^3131FFInn 'Sticky Herb Tree'^000000 has held Mikhail dear.	Але серед наших селян пані з ^3131FFЗаїзду «Липке трав'яне дерево»^000000 дуже любить Михайла.
+I have no idea anymore.	Я більше нічого не знаю.
+- Anna sticks her tongue out. -	- Анна показує язика. -
+It's the only clue, I guess I'll go to ^3131FFInn 'Sticky Herb Tree'^000000?	Це єдина зачіпка, мабуть, піду до ^3131FFЗаїзду «Липке трав'яне дерево»^000000?
+What am I going to ask her?	Що ж мені в неї спитати?
+Anna,	Анно,
+Do you know what this is?	Ти знаєш, що це?
+I know that they have a game called RAGNAROK Online 2... and they like... what am I saying now... right?	Я знаю, що в них є гра під назвою RAGNAROK Online 2... і вони люблять... що я зараз кажу... так?
+Mom's hotcakes are so delicious! Oh, it's sweet flavor!	Мамині оладки такі смачні! О, який солодкий смак!
+Everyone in this village likes Mom's hotcakes. Hehe.	Усі в цьому селищі люблять мамині оладки. Хе-хе.
+Mikhail is a timid fool!	Михайло — боязкий дурник!
+I have no idea about that thing.	Я гадки не маю, що це.
+Hmm ~ ~ ~ ~ 	Гм~ ~ ~ ~
+- Anna frowns at me and sticks out her tongue.	- Анна насуплюється на мене й показує язика.
+She doesn't want to talk to me -	Вона не хоче зі мною говорити -
+Ok, I got a clue from Anna and one thing that I have to do is go to ^3131FFInn 'Sticky Herb Tree'^000000.	Гаразд, я отримав зачіпку від Анни, і єдине, що мені треба зробити, — піти до ^3131FFЗаїзду «Липке трав'яне дерево»^000000.
+Mikhail is foolish, timid and a coward!	Михайло — дурний, боязкий і боягуз!
+Mik..ha..il	Ми..хай..ло
+He tattled on me to mom...	Він наябедничав на мене мамі...
+Anna!	Анно!
+....I'm sorry.	....Вибач.
+....I'm bored.	....Мені нудно.
+- There are sheets and a pillow which seem so neat and soft that I'll probably fall asleep as soon as I lie down on them. -	- Тут простирадла й подушка, такі охайні й м'які, що я, мабуть, засну, щойно на них ляжу. -
+Check other things	Оглянути інші речі
+Look it over 	Оглянути це
+- You'll examine the bed later -	- Ти оглянеш ліжко пізніше -
+- You come near the bed to look it over. -	- Ти підходиш до ліжка, щоб його оглянути. -
+- You didn't find anything -	- Ти нічого не знайшов -
+- There are sheets and a pillow which seem so neat and soft that I'll probably fall asleep as soon as I lie down on them -	- Тут простирадла й подушка, такі охайні й м'які, що я, мабуть, засну, щойно на них ляжу -
+- It's a fire pot to heat the room or bake something -	- Це піч, щоб обігрівати кімнату чи щось пекти -
+- It's a fire pot that is used when Gallina bakes hotcakes.	- Це піч, у якій Галина пече оладки.
+It seems that this has not been used for a long time.	Схоже, нею давно не користувалися.
+I think I should ask his family where he might have fun off to -	Думаю, мені варто спитати в його родини, куди він міг піти гратися -
+It seems that it was used a long time ago. -	Схоже, нею користувалися давно. -
+Look it over	Оглянути це
+- You decide to check out other things -	- Ти вирішуєш оглянути інші речі -
+- You come near the pot to look it over. -	- Ти підходиш до печі, щоб її оглянути. -
+- As you look it over very carefully, you find some pieces of bread on the floor around the fire pot! -	- Дуже уважно оглянувши, ти знаходиш кілька шматочків хліба на підлозі біля печі! -
+Mikhail is in the fire pot.	Михайло в печі.
+Mikhail is around the fire pot.	Михайло десь біля печі.
+There's nothing between pieces of bread and Mikhail.	Шматочки хліба й Михайло ніяк не пов'язані.
+I finally found him.	Нарешті я його знайшов.
+- You put your arm into the hole of the fire pot. -	- Ти засовуєш руку в отвір печі. -
+- Something makes a rustling sound. -	- Щось шарудить. -
+- You call Mikhail with a low voice. -	- Ти тихо кличеш Михайла. -
+Mik-ha-il-.	Ми-хай-ло-.
+Mikhail.	Михайле.
+I know you're there, please come out.	Я знаю, що ти там, будь ласка, виходь.
+Your mom and sister are worried about you.	Мама й сестра за тебе хвилюються.
+.......hey.	.......гей.
+[Mikhail]	[Михайло]
+.......No, I can't............	.......Ні, я не можу............
+I'll.... be punished........	Мене.... покарають........
+No, you won't, Mikhail.	Ні, не покарають, Михайле.
+Your mom is worried about you so much.	Мама дуже за тебе хвилюється.
+Your sister, too.	І сестра теж.
+You broke your mom's Matrushka by mistake, didn't you?	Ти ж випадково розбив мамину Матрьошку, правда?
+I'll tell her about your mistake. Please come out.	Я розповім їй про твою помилку. Будь ласка, виходь.
+Oh.. ma.. matrushka..	Ой.. ма.. матрьошка..
+I didn't break..it.. it..wasn't.. just me!	Я не розбив..її.. це..був.. не лише я!
+And?	І?
+Anna pushed me and bumped me......	Анна штовхнула мене, і я врізався......
+But she told Mom that it was just me who broke it....	Але вона сказала мамі, що розбив лише я....
+Oh, dear! You and Anna did that but she put all the blame on you?	Ох, леле! Ви з Анною зробили це разом, а вона звалила всю провину на тебе?
+Yes.....	Так.....
+You should come out and tell your mom the truth! Let's go Mikhail.	Тобі треба вийти й сказати мамі правду! Ходімо, Михайле.
+No! No, I can't!!	Ні! Ні, я не можу!!
+- A small-white hand comes out of the fire pot and grabs your ankle -	- З печі висувається маленька біла рука й хапає тебе за щиколотку -
+No...I'm afraid that Mom will punish me...	Ні...Я боюся, що мама мене покарає...
+Because Grandma's Matrushka is broken......	Бо бабусина Матрьошка розбита......
+Oh, my. Please don't cry little boy.	Ох, леле. Будь ласка, не плач, малий.
+There's no way. I'll get a paste to bond all the pieces together. And then you can bring it back to your mom and apologize to her.	Нічого не вдієш. Я дістану клей, щоб склеїти всі шматки. А потім ти віднесеш її мамі й вибачишся.
+Can you... get... a paste?	Ви можете... дістати... клей?
+You don't believe me?	Не віриш мені?
+Ok, stay here. I'll be right back with the paste.	Гаразд, лишайся тут. Я скоро повернуся з клеєм.
+- I need to know what's required for the paste.	- Мені треба дізнатися, що потрібно для клею.
+I'll ask that guy ^3131FFMr. Victor^000000 about them. -	Спитаю про це того хлопця, ^3131FFпана Віктора^000000. -
+- I guess he's near the fire pot. Where can I find him? -	- Гадаю, він біля печі. Де ж його знайти? -
+- I guess pieces of bread have nothing to do with Mikhail. -	- Гадаю, шматочки хліба ніяк не пов'язані з Михайлом. -
+- Ok, what I have to do first is ask Mr.Victor what I need for the paste. -	- Гаразд, спершу мені треба спитати пана Віктора, що потрібно для клею. -
+Hey, Mikhail. I've got the paste!.	Гей, Михайле. У мене є клей!.
+......Really? are you serious?	......Справді? ви серйозно?
+- You hand over the paste from Victor to Mikhail. -	- Ти віддаєш Михайлові клей від Віктора. -
+Wow! Great!	Ого! Чудово!
+- He begins working on the broken Matrushka as if he was piecing together a puzzle. -	- Він береться за розбиту Матрьошку, наче складає пазл. -
+I've done it!!!!!!!	Я зробив це!!!!!!!
+Thank you so much!!!	Щиро дякую!!!
+You're welcome, haha.	Будь ласка, ха-ха.
+Anyway, can you promise me one thing?	Хай там як, чи можеш пообіцяти мені одне?
+What?	Що?
+Bring back the Matrushka to your mother, and promise me that you will be a brave general in the future.	Віднеси Матрьошку мамі й пообіцяй, що колись станеш хоробрим полководцем.
+OK, I will!	ДОБРЕ, обіцяю!
+Hoohoo, you're good boy.	Ху-ху, ти гарний хлопчик.
+Now I'm gonna give this back to Mom.	Тепер я віддам це мамі.
+[Landlord]	[Господиня]
+Oh, welcome to the Inn 'Sticky Herb Tree'.	О, ласкаво просимо до Заїзду «Липке трав'яне дерево».
+It is the most comfortable and calmest place in all of Moscovia.	Це найзатишніше й найспокійніше місце в усій Moscovia.
+Stay the night - 5000z	Залишитися на ніч - 5000z
+Ask her about Mikhail.	Спитати її про Михайла.
+Hope we can see you again next time hoho.	Сподіваюся, ще побачимося наступного разу, хо-хо.
+Ok, I'll bring you the best room.	Гаразд, я дам вам найкращу кімнату.
+Please have a rest, young adventurer.	Будь ласка, відпочиньте, юний шукачу пригод.
+The service charge is 5000z.	Плата за послугу — 5000z.
+Please make sure you have enough money for the service.	Будь ласка, подбайте, щоб у вас було досить грошей на послугу.
+Oh~! You look great! Look at the solid muscle!	О~! Чудово виглядаєте! Які міцні м'язи!
+But you look tired. Is it because of a long journey?	Але ви, схоже, втомилися. Це через довгу подорож?
+We've got a room available just for you. It's the best in town. How about staying the night?	У нас є вільна кімната саме для вас. Найкраща в місті. Як щодо того, щоб залишитися на ніч?
+I'll charge you at reasonable price for you, handsome guy.	Я візьму з вас помірну ціну, красеню.
+Oh, you look great! Look at your fair skin! 	О, чудово виглядаєте! Яка світла шкіра!
+We've got a room available just for you. It's like a princess' room.	У нас є вільна кімната саме для вас. Вона як кімната принцеси.
+How about staying the night? I'll mark down the price for you, beautiful lady.	Як щодо того, щоб залишитися на ніч? Я зроблю вам знижку, красуне.
+Oh, I'm sorry but I didn't come to stay here.	О, вибачте, але я прийшов не ночувати.
+I'm looking for a kid and I've got something to ask you...	Я шукаю дитину, і в мене є до вас питання...
+What!?!?	Що!?!?
+Hey~ You've heard about 'give and take'?	Гей~ Ви чули про «ти мені — я тобі»?
+Haven't you?	Хіба ні?
+If you're my customer, I could offer you what you want but you're not!	Якби ви були моїм клієнтом, я могла б дати вам те, що ви хочете, але ви не клієнт!
+If you promise me to stay overnight, I'll tell you about what you want to know. Deal?	Якщо пообіцяєте залишитися на ніч, я розповім вам те, що ви хочете знати. Домовилися?
+Stay overnight and get the info. - 5000z	Залишитися на ніч і отримати інформацію. - 5000z
+Well, get the info by yourself then.	Що ж, тоді здобуду інформацію сам.
+No way. You don't have enough money.	Ну ні. У вас недостатньо грошей.
+Go away! I can't offer you a room.	Ідіть геть! Я не можу дати вам кімнату.
+Oh, God! You're as great as you look~	Ох, Боже! Ви такі ж чудові, як і виглядаєте~
+Ok, I'll bring you to the room in a bit!!	Гаразд, зараз я проведу вас до кімнати!!
+Come on, please follow me with your luggage.	Ходімо, будь ласка, за мною з вашим багажем.
+Oh, let me carry them. Hohoho, you must be exhausted.	О, дайте я його понесу. Хо-хо-хо, ви, мабуть, виснажені.
+I wish you a good night's rest. Hohoho.	Бажаю вам добре відпочити вночі. Хо-хо-хо.
+You're up already?	Ви вже встали?
+Well since you're young you've probably already recovered all of your strength.	Що ж, оскільки ви молоді, ви, мабуть, уже відновили всі сили.
+Hohoho.	Хо-хо-хо.
+Ask her about the inn	Спитати її про заїзд
+The name of our inn came from a big apple tree which is outside of the village.	Назва нашого заїзду походить від великої яблуні, що росте за селищем.
+I hope our inn will be the most famous place in Moscovia like the apple tree that distinguishes itself in the thick wood.	Сподіваюся, наш заїзд стане найвідомішим місцем у Moscovia, як та яблуня, що вирізняється в густому лісі.
+Mikhail?	Михайло?
+Ah! You're talking about a cute boy, Mr. Ibanoff's son?	А! Ви про того милого хлопчика, сина пана Ібанова?
+Yes I saw him. He was here a few hours ago.	Так, я його бачила. Він був тут кілька годин тому.
+He looked pale and asked me for a high-strength adhesive. He might've broken something important.	Він був блідий і просив у мене дуже міцний клей. Мабуть, розбив щось важливе.
+I felt sorry for him because he was so tense. He's such a sweet boy. I'd like to make him my son.	Мені було його шкода, бо він був такий напружений. Він такий милий хлопчик. Я б хотіла, щоб він був моїм сином.
+Hohoho	Хо-хо-хо
+So what happened?	То що сталося?
+Did Mikhail get it?	Михайло його дістав?
+Hoho, I don't really know. Maybe my husband does...	Хо-хо, я не знаю. Може, мій чоловік знає...
+He's not much to look at, but he's good at repairing and making stuff! hoho	Він не красень, але добре вміє лагодити й майструвати! хо-хо
+But it's been a long time since he was out of Moscovia so I can't ask him how to make adhesives now...	Але його вже давно немає в Moscovia, тож я не можу зараз спитати, як робити клей...
+......And then?	......А далі?
+I told him to go to the pub over there.	Я сказала йому піти до пабу он там.
+I also told him not to drink what those guys offer to him!	А ще сказала не пити те, що йому пропонуватимуть ті хлопці!
+Cause he's such a cute boy!	Бо він такий милий хлопчик!
+So, did he go there?	То він туди пішов?
+Yes he did-.	Так, пішов-.
+As he's a good boy, he would go there.	Він гарний хлопчик, тож мав би туди піти.
+He's really gentle.	Він справді лагідний.
+OK. Thank you for your answers!	ДОБРЕ. Дякую за ваші відповіді!
+I was unkind to make you stay here but wasn't it easier for you? hoho.	Негарно було з мого боку змусити вас тут залишитися, але хіба вам не стало легше? хо-хо.
+When it gets dark, promise me to come here again. Hoho	Коли стемніє, пообіцяйте знову прийти сюди. Хо-хо
+When you need to take a rest, where will you go?	Коли вам треба буде відпочити, куди ви підете?
+You should come back here to Inn 'Sticky Herb Tree'. Ok?	Вам слід повернутися сюди, до Заїзду «Липке трав'яне дерево». Гаразд?
+I'll offer you better service next time.	Наступного разу я обслужу вас ще краще.
+Please be comfortable.	Будь ласка, почувайтеся як удома.
+- Please stop here !! -	- Будь ласка, зупиніться тут !! -
+- You're carrying too many items -	- У вас забагато предметів -
+- after using the kafra service -	- після використання Kafra Service -
+- Please stop here!! -	- Будь ласка, зупиніться тут!! -
+[Pub Owner]	[Власник пабу]
+We've got another wanderer here	У нас ще один мандрівник
+Welcome to our pub.	Ласкаво просимо до нашого пабу.
+I'm Alexandre of ^3131FF'Pub Stream'^000000. You can call me 'Sasha'.	Я Олександр із ^3131FF«Пабу Потік»^000000. Можете звати мене «Саша».
+Ask him about Mikhail.	Спитати його про Михайла.
+Order a drink.	Замовити напій.
+Sasha, has a little boy called 'Mikhail' came here?	Сашо, сюди не приходив маленький хлопчик на ім'я «Михайло»?
+Are you talking about the cute little boy? Yes he has came here.	Ви про того милого хлопчика? Так, він приходив.
+He looked pale and needed a high-strength adhesive .	Він був блідий і шукав дуже міцний клей.
+So what did you say ?	І що ви сказали?
+I don't know well about that thing.	Я не дуже на цьому знаюся.
+However, I know a person who may know about that so I introduced him to Mikhail.	Однак я знаю людину, яка може знати, тож познайомив її з Михайлом.
+Who's that person?	Хто ця людина?
+It's Victor over there.	Це Віктор он там.
+He's very careful about details so we call him ^3131FF'hedgehog Victor'^000000.	Він дуже прискіпливий до дрібниць, тож ми звемо його ^3131FF«їжак Віктор»^000000.
+No one knows about it well except him.	Ніхто, окрім нього, у цьому добре не знається.
+Sasha, thanks a lot!	Сашо, щиро дякую!
+You're welcome.	Будь ласка.
+Although you may be an experienced adventurer, you look so young.	Хоч ви, може, й досвідчений шукач пригод, виглядаєте ви дуже молодо.
+I recommend you these drinks. Which one will you take?	Раджу вам ці напої. Що візьмете?
+Milk - 1000z	Milk - 1000z
+Sticky_Herb juice - 1000z	Sticky_Herb juice - 1000z
+They are all expensive!	Вони всі дорогі!
+Here you are. This is what you ordered.	Ось, будь ласка. Ваше замовлення.
+How do you like Moscovia?	Як вам Moscovia?
+Yes, it's beautiful and gorgeous.	Так, вона гарна й розкішна.
+Sasha, most of all, can you answer one question?	Сашо, понад усе, чи можете відповісти на одне питання?
+About what?	Про що?
+Has Mikhail come here?	Михайло сюди приходив?
+Yes he has.	Так, приходив.
+He looked pale and needed a high-strength adhesive.	Він був блідий і шукав дуже міцний клей.
+I don't know much about adhesives.	Я мало знаюся на клеях.
+But, I know a person who may know about them so I introduced Mikhail to him.	Але я знаю людину, яка може знати, тож познайомив Михайла з нею.
+Who's this person?	Хто ця людина?
+He's very careful about details so we call him ^3131FF'Hedgehog Victor'^000000.	Він дуже прискіпливий до дрібниць, тож ми звемо його ^3131FF«Їжак Віктор»^000000.
+No one knows adhesives as well as he does.	Ніхто не знається на клеях так, як він.
+You'll need a lot of money while you're traveling.	У подорожі вам знадобиться багато грошей.
+If you don't have enough money, I'll offer you a glass of water.	Якщо грошей не вистачає, я запропоную вам склянку води.
+Hahaha, too much for you eh cheapskate.	Ха-ха-ха, задорого для вас, скнаро.
+While I work in this pub, I can hear stories from all around the world.	Працюючи в цьому пабі, я чую історії з усього світу.
+They are all heroes of their life.	Усі вони — герої свого життя.
+Each story interests me so a day passes quick.	Кожна історія мене цікавить, тож день минає швидко.
+That's why I love my job.	Тому я люблю свою роботу.
+Well, do you have some stories for me? or you've got something to ask me.	Що ж, у вас є для мене історії? чи ви хочете щось спитати?
+I recommend you those drinks.	Раджу вам ці напої.
+Apple juice - 1000z	Apple juice - 1000z
+Enjoy yourself.	Насолоджуйтеся.
+Hahaha, Here is the sightseeing place.	Ха-ха-ха, ось вам пам'ятне місце.
+Have you spoken to Victor?	Ви говорили з Віктором?
+I'm Alexandre of ^3131FF'Stream Pub'^000000. But, everyone calls me 'Sasha'.	Я Олександр із ^3131FF«Пабу Потік»^000000. Але всі звуть мене «Саша».
+It's a fine day today. I feel like going out.	Сьогодні гарний день. Хочеться вийти надвір.
+Could you spare a few minutes for me?	Чи не приділите мені кілька хвилин?
+[Victor]	[Віктор]
+What gives you the right to say such a thing?	Яке ви маєте право таке казати?
+I'm busy appreciating wine in this glass.	Я зайнятий: смакую вино в цьому келиху.
+Pardon? You're drinking too.	Перепрошую? Ви теж п'єте.
+Ok, it's lonely to drink alone. I but I've gotten used to it.	Гаразд, самотньо пити самому. Але я вже звик.
+Well, tell me what you have on your mind. I'm listening.	Що ж, кажіть, що у вас на думці. Я слухаю.
+Have you seen a little boy who was looking for paste?	Ви бачили маленького хлопчика, що шукав клей?
+You're talking about Mikhail?	Ви про Михайла?
+He's such a sentimental boy. I was troubled by him	Такий чутливий хлопчик. Він мене засмутив
+By the way, how did you know that he came to see me? Did he say anything to you?	До речі, звідки ви знаєте, що він приходив до мене? Він вам щось казав?
+Mikhail hasn't come back yet since he left to get the paste. He broke his mother's Matrushka..	Михайло досі не повернувся, відколи пішов по клей. Він розбив мамину Матрьошку..
+............What?	............Що?
+Hmm.. Oh dear.....	Гм.. Ох, леле.....
+I doubt he went there.	Сумніваюся, що він туди пішов.
+There?	Туди?
+Yes. Baba Yaga 'The Terrible' and other scary animals live there.	Так. Там живуть Баба-Яга «Жахлива» та інші страшні звірі.
+The little boy came here crying a few hours ago.	Хлопчик прийшов сюди в сльозах кілька годин тому.
+He's got something that needs to be stuck together, so he needed a high-strength adhesive.	У нього є щось, що треба склеїти, тож йому потрібен був дуже міцний клей.
+But I don't carry such a thing. So I told him to bring me some stuff for it.	Але в мене такого немає. Тож я сказав йому принести мені дещо для нього.
+To get the stuff for a high-strength adhesive, you need to go to an isolated swamp. You can reach it by boat and it takes a long time.	Щоб дістати складники для дуже міцного клею, треба піти до відлюдного болота. Туди можна дістатися човном, і це довго.
+But the way to the swamp is very dangerous. There are horrible monsters around it, all hunting with eager eyes.	Але шлях до болота дуже небезпечний. Довкола нього жахливі монстри, що полюють жадібними очима.
+Especially, the old lady Baba Yaga who attacks anyone she sees. She especially likes youngsters like you. haha!	Особливо стара Баба-Яга, яка нападає на кожного, кого бачить. Вона особливо любить таких молодиків, як ви. ха-ха!
+heeheehee!!	хі-хі-хі!!
+...You turned pale! hahaha!!	...Ви зблідли! ха-ха-ха!!
+I'm exaggerating a little, it's true that there are scary things.	Я трохи перебільшую, але правда, що там є страшні речі.
+But, I don't believe that a little and timid boy like Mikhail would go there. It's impossible!	Але я не вірю, що маленький і боязкий хлопчик, як Михайло, піде туди. Це неможливо!
+I said to him, 'you can never, ever go there' and told him to go back home.	Я сказав йому: «ти ніколи-ніколи не можеш туди йти» — і сказав повертатися додому.
+He asked for the impossible so I calmed him down with some bread.	Він просив неможливого, тож я заспокоїв його хлібом.
+He was already white with fear that he broke his mother's matrushka. Do you think that he would go there?	Він уже був білий від страху, бо розбив мамину матрьошку. Думаєте, він би туди пішов?
+He might've just hidden himself somewhere, haha!	Мабуть, він просто десь сховався, ха-ха!
+There's a large island near Moscovia. It takes so much time to reach there by a boat. So nobody wants to go there. 	Поблизу Moscovia є великий острів. Дістатися туди човном дуже довго. Тож ніхто не хоче туди їхати.
+If you go deep into its forest, you can find a swamp where sticky weeds are growing.	Якщо зайти глибоко в його ліс, можна знайти болото, де ростуть липкі трави.
+The way to go there is full of danger. Do think that a timid boy like Mikhail can go there?	Шлях туди сповнений небезпек. Думаєте, такий боязкий хлопчик, як Михайло, може туди піти?
+You came back. Hmm, are you about to make me responsible that he's gone?	Ви повернулися. Гм, ви збираєтеся звинуватити мене в тому, що він зник?
+No, I found him. You don't have to worry.	Ні, я його знайшов. Вам не треба хвилюватися.
+So, what do you want with me?	То що вам від мене треба?
+I promised him I'd make the high-strength adhesive. What do I have to do for that?	Я пообіцяв йому зробити дуже міцний клей. Що мені для цього треба?
+Why are you so eager to make it? How important is the stuff?	Чому ви так прагнете його зробити? Наскільки важлива та річ?
+Well, I don't care...	Що ж, мені байдуже...
+There's a large island near Moscovia. It takes so much time to reach there by a boat. So nobody wants to go there.	Поблизу Moscovia є великий острів. Дістатися туди човном дуже довго. Тож ніхто не хоче туди їхати.
+You should bring ^3131FF'10 sticky herbs'^000000 and ^3131FF 1 medicine bowl^000000 to me.	Принесіть мені ^3131FF«10 Sticky Herb»^000000 і ^3131FF 1 Medicine Bowl^000000.
+If you want to make adhesives	Якщо хочете зробити клей,
+get 10 sticky herbs and	дістаньте мені 10 Sticky Herb і
+1 medicine bowl for me.	1 Medicine Bowl.
+Those sticky herbs are growing in the swamp. It may be dangerous but that shouldn't be a problem for you?	Ці Sticky Herb ростуть на болоті. Це може бути небезпечно, але для вас це ж не проблема?
+What do you want with me this time??	Що вам від мене треба цього разу??
+Oh, you said you wanted an adhesive...	О, ви ж казали, що хочете клей...
+You're bothering me so much!	Ви мені так набридаєте!
+Give me the stuff! I'll make it quickly. You're annoying me!	Давайте речі! Я швидко зроблю. Ви мене дратуєте!
+- He's making adhesive with a crunching sound -	- Він робить клей із хрускотом -
+- And he may be rubbing something -	- І, здається, щось розтирає -
+Ok, done!	Гаразд, готово!
+I don't want you to bother me any longer!	Не хочу, щоб ви мені ще набридали!
+He's annoying me so much. Give me the materials!	Він мене так дратує. Давайте матеріали!
+Oh dear? What are those things? I said 10 sticky herbs and 1 medicine bowl!!	Ох, леле? Що це за речі? Я ж сказав 10 Sticky Herb і 1 Medicine Bowl!!
+Even though I'm always in the pub, I have my own business... !	Хоч я весь час у пабі, у мене є свої справи... !
+What are you staring at? Bring them to me right now!	Чого витріщаєтеся? Принесіть їх мені негайно!
+What did you say? I just want to drink peacefully!	Що ви сказали? Я просто хочу спокійно випити!
+Oh, I got a good night's sleep. How long did I sleep?	О, я добре виспався. Скільки я спав?
+Although I was forced to stay here, it's true that it's got great facilities.	Хоч мене й змусили тут залишитися, тут справді чудові умови.
+I feel refreshed.	Я почуваюся відпочилим.
+Ok, I guess I will go to the landlord to get some info.	Гаразд, мабуть, піду до господині по інформацію.
+- Your bag is very heavy today -	- Сьогодні твоя сумка дуже важка -
+- You feel sticky just looking at this swamp. -	- Від самого погляду на це болото тобі стає липко. -
+- Gas bubbles are rising. The atmosphere here is pretty scary -	- Здіймаються бульбашки газу. Тут досить моторошно -
+I don't see any traces of Mikhail. I think I should go back and check his house one more time.	Я не бачу жодних слідів Михайла. Думаю, мені варто повернутися й ще раз перевірити його дім.
+- You can see a small muddy swamp -	- Ти бачиш маленьке брудне болото -
+- You feel sticky just looking at the swamp. -	- Від самого погляду на болото тобі стає липко. -
+- You stretch out to find sticky herbs. -	- Ти тягнешся, щоб знайти липкі трави. -
+- You have pricked your finger on a Sticky Herb. -	- Ти вколов палець об Sticky Herb. -
+- You have pricked your finger on a Green Herb. -	- Ти вколов палець об Green Herb. -
+- You can see a small swamp which seems very muddy. -	- Ти бачиш маленьке болото, що здається дуже брудним. -
+[Larissa]	[Лариса]
+Oh, you're the adventurer that Madame told me about .	О, ви той шукач пригод, про якого мені розповідала Пані.
+Did you find her son?	Ви знайшли її сина?
+I'm so glad. He's a good kid.	Я така рада. Він гарний хлопчик.
+Here you are. This special pancake is for you.	Ось, будь ласка. Цей особливий млинець для вас.
+It will be very delicious.	Він буде дуже смачний.
+Whenever you'd like to eat these pancake, you come on by.	Щоразу, коли захочете таких млинців, приходьте.
+I'll bake you the most delicious one.	Я спечу вам найсмачніший.
+Did the pancake taste good?	Млинець був смачний?
+Would you like another pancake?	Хочете ще млинець?
+Let me check if you have all the ingredients.	Дайте перевірю, чи є у вас усі інгредієнти.
+A frying pan, milk... potion that softens the dough, cheese..honey..and firewood.	Сковорідка, молоко... зілля, що розм'якшує тісто, сир..мед..і дрова.
+Let us begin by kneading the dough.	Почнімо з того, що замісимо тісто.
+I'll add sugar and baking powder.	Я додам цукор і розпушувач.
+It can be mixed well with this sieve.	Через це сито все добре перемішається.
+What should I do with the wheat flour?	Що мені робити з пшеничним борошном?
+Turn it down.	Перевернути його.
+Pass it through a sieve.	Просіяти через сито.
+Press it with your fist.	Придавити кулаком.
+Oh, my! What are you doing now?	Ох, леле! Що ви робите?
+I'm going to do that from the beginning.	Зроблю це з самого початку.
+Look, pass it through a sieve.	Дивіться, просійте через сито.
+There you go. Just do it slowly while tapping the sides, sifting the sugar and baking powder through the sieve together.	Ось так. Просто робіть це повільно, постукуючи по боках, просіюючи цукор і розпушувач через сито разом.
+If we don't have the sieve, we can use our fist but we've got one. So we might as well use it right?	Якби в нас не було сита, можна було б скористатися кулаком, але воно є. Тож чому б ним не скористатися, правда?
+That way, it will mix well.	Так усе добре перемішається.
+And then I'm adding an egg, some milk and a white potion.	А потім додаю яйце, трохи молока й білого зілля.
+What next?	Що далі?
+Stir it up with great speed.	Швидко розмішати.
+Do the same as she said.	Зробити, як вона каже.
+No, you don't have to do that way. It won't rise properly if you stir it too fast.	Ні, так не треба. Якщо мішати надто швидко, воно як слід не підніметься.
+You're very good at this!	У вас чудово виходить!
+It'll rise while baking if you stir it properly	Якщо правильно розмішати, воно підніметься під час випікання
+Ok, let me bake now. Let's pour it on our pan and spread it around.	Гаразд, тепер спечу. Виллємо його на сковорідку й розподілимо.
+Cook in low temperature. It'll rise and have bubbles on it.	Печіть на слабкому вогні. Воно підніметься, і на ньому з'являться бульбашки.
+When you see the bubbles, you can turn it over.	Коли побачите бульбашки, можна перевертати.
+Cook in high temperature.	Пекти на сильному вогні.
+Can I turn it over now?	Можна вже перевертати?
+No, you don't do that.	Ні, так не робіть.
+You'll burn it up.	Ви його спалите.
+Wait for a while.	Зачекайте трохи.
+Hmm let's see. It's good.	Гм, подивимося. Добре.
+You were good at it.	У вас добре вийшло.
+Ok, turn it over. Oh it looks delicious	Гаразд, перевертайте. О, який апетитний
+What should I top it with? First I put some cheese but the rest is up to you...	Чим його полити? Спершу я кладу трохи сиру, а решта — на ваш смак...
+Caviar	Ікра
+Mushrooms	Гриби
+Strawberry jam	Полуничне варення
+Sour cream	Сметана
+Ok. you want caviar. Fortunately, I still have a little left.	Гаразд. Ви хочете ікру. На щастя, в мене ще трохи лишилося.
+Hoohoo, this'll be luxurious..	Ху-ху, це буде розкішно..
+Here we go. It's all done!	Ось і все. Готово!
+Ok. you want mushrooms.. It has an earthly flavor.	Гаразд. Ви хочете гриби.. Вони мають землистий смак.
+Ok, honey syrup goes perfectly with pancakes.	Гаразд, медовий сироп ідеально пасує до млинців.
+Who could get sick of pancakes with strawberry jam?	Кому можуть набриднути млинці з полуничним варенням?
+Hoohoo it tastes sweet too.	Ху-ху, вони ще й солодкі.
+You want sour cream.. you will feel as if you fly in the sky.	Ви хочете сметану.. ви почуватиметеся так, наче летите в небі.
+It can help reduce stress.	Це допомагає зняти стрес.
+That's good. I have ingredients and several toppings but...	Добре. У мене є інгредієнти й кілька начинок, але...
+It's still not enough. You need to get all of the things that we don't have now.	Цього ще недостатньо. Вам треба дістати все, чого в нас зараз немає.
+I need ^4d4dff1 old frying pan , 2 bottles of milk , 2 white potion, 1 cheese, 1 Trunk, 1 Honey ^000000.	Мені потрібні ^4d4dff1 Old Frying Pan, 2 Milk, 2 White Potion, 1 Cheese, 1 Trunk, 1 Honey ^000000.
+We can bake our pancake when we get all of those.	Ми зможемо спекти млинець, коли все це дістанемо.
+Ok we can bake it next time.	Гаразд, спечемо наступного разу.
+I'm always available.	Я завжди тут.
+Young lady is a practical joker and her brother is tenderhearted.	Молода панночка — пустунка, а її брат — м'якосердий.
+By the way, I haven't seen him for quite some time.	До речі, я давно його не бачила.
+[Acorn Dealer]	[Торговець жолудями]
+We have very fresh acorns. Everyone will like them!	У нас дуже свіжі жолуді. Усім сподобаються!
+You can buy one acorn for 100zeny!	Один жолудь можна купити за 100zeny!
+Buy one.	Купити один.
+What can I use them for?	Для чого їх можна використати?
+Well uh...	Ну, е-е...
+You can grind them to make	Їх можна змолоти й приготувати
+something to eat and you can feed squirrels.	щось їстівне, а можна годувати білок.
+Someone can decorate their house	Дехто може прикрашати ними
+with them but I don't know how...	дім, але не знаю як...
+they've got to be highly talented.	мабуть, треба бути дуже талановитим.
+Haha.	Ха-ха.
+I'll bet you that they are very fresh!	Закладаюся, вони дуже свіжі!
+How many acorns do you need?	Скільки жолудів вам потрібно?
+Do you want to cancel this trade?	Хочете скасувати цю угоду?
+You can't buy more than 500.	Не можна купити більше 500.
+Hello, I think you can't get acorns	Вітаю, думаю, ви не можете зараз
+now. You're carrying too many	отримати жолуді. У вас забагато
+items!	предметів!
+Please use Kafra service. I'll be	Будь ласка, скористайтеся Kafra service. Я буду
+right here.	тут.
+Hello? You've turned pale! Are you ok??	Вітаю? Ви зблідли! Усе гаразд??
+Do you have enough money?	У вас досить грошей?
+Oh, thank you...	О, дякую...
+What do you think of them? They're fresh, aren't they?	Що скажете? Свіжі, правда?
+- It's an extraordinary big squirrel. -	- Це надзвичайно велика білка. -
+- When the animal comes across you, it starts to sniffle and purse up its lips. -	- Помітивши тебе, звір починає пирхати й надимати губи. -
+Give acorns to it.	Дати їй жолуді.
+Ask about the squirrel.	Спитати про білку.
+- You take one of acorns out and hold it out to the squirrel. -	- Ти дістаєш один жолудь і простягаєш білці. -
+- It cocked it's ears up and begins to nibble the acorn quickly. -	- Вона нашорошує вуха й починає швидко гризти жолудь. -
+- It makes a crunching sound -	- Чути хрускіт -
+- After eating the acorn up, the squirrel dances around wildly. Suddenly it curls its body and throws something up with a spit-spit sound -	- З'ївши жолудь, білка шалено танцює. Раптом вона згортається й з плювком щось викидає -
+It's so cute.	Яка вона мила.
+[Aged Man]	[Старий]
+Is it bigger than an ordinary one?	Вона більша за звичайну?
+I found it one day and was barely able to save it...	Якось я знайшов її й ледве врятував...
+I felt that heaven had sent me a friend so that my life wouldn't be so lonely.	Я відчув, що небо послало мені друга, щоб моє життя не було таким самотнім.
+But I didn't know that it eats so much, it won't give me any attention if I give anything ^3131FFbelow 20 acorns^000000.	Але я не знав, що вона так багато їсть, вона не зверне на тебе уваги, якщо даси ^3131FFменше 20 жолудів^000000.
+That's why it's bigger than ordinary ones hahaha.	Тому вона більша за звичайних, ха-ха-ха.
+- The squirrel looks at the acorn which you held for a while but it turned its head with indifference. -	- Білка якийсь час дивиться на жолудь, який ти тримаєш, але байдуже відвертає голову. -
+[Baba Yaga, the Horrible]	[Баба-Яга, Жахлива]
+Who the hell are you?	Ти хто в біса такий?
+You want me to kick your ass!	Хочеш, щоб я тобі надавала по дупі!
+No. They are...	Ні. Вони...
+You have our Yaga Pestles!	У тебе наші Yaga Pestle!
+You have so many of them...	У тебе їх так багато...
+Who, who are you?	Хто, хто ти?
+You cannot beat my friends!	Ти не здолаєш моїх друзів!
+I don't know where you got	Не знаю, де ти взяв
+those Yaga Pestles, but	ці Yaga Pestle, але
+give them back to me!	віддай їх мені!
+Who the hell are you.	Ти хто в біса такий.
+You, chicken,	Ти, курчатко,
+I need to kick your ass more.	мені треба ще тобі надавати.
+I will bewitch	Я зачарую
+and enslave you.	й поневолю тебе.
+Come here, Heeee!	Іди сюди, Хі-і-і-і!
+Recently, I have no appetite.	Останнім часом у мене немає апетиту.
+But you will be	Але ти будеш
+a good appetizer.	гарною закускою.
+Come here, Heeeeeeeee.	Іди сюди, Хі-і-і-і-і-і-і.
+Come here	Іди сюди
+to play a game	пограємо
+Heeeeeeeeeeee	Хі-і-і-і-і-і-і-і-і-і
+Come here,	Іди сюди,
+to play a game.	пограємо.
+Heeeeeeeee.	Хі-і-і-і-і-і-і-і.
+Let me live, leave me alone, and don't come near me.	Дай мені жити, залиш мене в спокої й не підходь.
+Stop, I am hungry and scared.	Стій, я голодна й мені страшно.
+-She is blabbing something weird.-	-Вона белькоче щось дивне.-
+Yes, if you let me live, I will compensate you	Так, якщо даси мені жити, я віддячу тобі
+with a present, how about that?	подарунком, як тобі таке?
+A present?	Подарунком?
+I don't need.	Не треба.
+Yes, if you let me live	Так, якщо даси мені жити,
+I will give you the Yaga Pestles	я віддам тобі Yaga Pestle
+Aren't you gathering them?	Ти ж їх збираєш?
+I don't need them anymore.	Мені вони більше не потрібні.
+Kaaaaaaaaaak!	Ка-а-а-а-а-а-а-а-ак!
+Please, let me live,	Будь ласка, дай мені жити,
+I will do anything you want.	я зроблю все, що захочеш.
+Don't you need any cream for wounds	Тобі не потрібна мазь від ран
+or indigestion?	чи від нетравлення?
+They are a bit dirty,	Вони трохи брудні,
+but very useful.	але дуже корисні.
+How about this?	А як щодо такого?
+I bewitch this country so that	Я зачарую цю країну так, що
+the winter will never come here again.	зима сюди більше ніколи не прийде.
+I guess that people will like it and	Гадаю, людям це сподобається, і
+I'm sure that the Csar	певна, що Цар
+will award you for it.	тебе за це нагородить.
+Ah? You seem	А? Тобі, схоже,
+interested... ya?	цікаво... так?
+What do you think about that?	Що скажеш?
+Good, but I think you're lying.	Добре, але, думаю, ти брешеш.
+I am not interested.	Мені нецікаво.
+Sure, you can trust me.	Звісно, можеш мені довіряти.
+It is so complicated that I cannot	Це так складно, що я не можу
+perform it on my own	зробити це сама
+I am not a liar.	Я не брехуха.
+But, the problem is...	Але проблема в тому...
+I am not able to get the materials necessary	що я не можу дістати потрібних матеріалів,
+because I don't feel good.	бо почуваюся недобре.
+if you give me a hand,	якщо допоможеш мені,
+I can use the magic that	я зможу використати магію, що
+stops winter from returning. Will you help me?	не дасть зимі повернутися. Допоможеш мені?
+Ok, I will.	Гаразд, допоможу.
+No. I don't like it.	Ні. Мені це не подобається.
+Ah, do you accept?	А, ти погоджуєшся?
+Well, I thank you for your kindness.	Що ж, дякую за доброту.
+Let's cooperate and	Співпрацюймо й
+make my Secret Medicine.	зробимо мої Таємні Ліки.
+Let me see... Ah...	Дай-но гляну... А...
+It is not used often.	Ним користуються нечасто.
+I don't remember	Я не пам'ятаю,
+where it is.	де воно.
+Could you please come back later?	Чи не прийдеш пізніше?
+Heeeek,	Хі-і-ік,
+Just, just I need a little help.. It is really little.	Мені лише, лише треба трохи допомоги.. Справді трошки.
+Please, don't kill me...	Будь ласка, не вбивай мене...
+'Hmmm, what should I do...'	«Гм-м, що ж мені робити...»
+Akkk... What on earth did you do to me...	А-а-акх... Що ж ти мені зробив...
+Hmm... What do you want...	Гм... Чого ти хочеш...
+Akkkk!	А-а-акх!
+You came back..	Ти повернувся..
+If you tell the Csar that	Якщо скажеш Цареві, що
+winter won't come back again	зима більше не повернеться,
+he will reward you.	він тебе нагородить.
+Isn't that better for you	Хіба це не краще для тебе,
+than hurting me?	ніж кривдити мене?
+Ok, tell me the story.	Гаразд, розкажи історію.
+Certainly, trust me.	Звісно, довіряй мені.
