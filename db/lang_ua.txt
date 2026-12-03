@@ -112557,3 +112557,303 @@ Hide your tears and save your tears!	Сховай сльози й прибережи сльози!
 You should cry when having a clue for bad activity	Плакати треба, коли знайдеш зачіпку для поганої справи
 at crime spot!	на місці злочину!
 I will scold you once the investigation is over!	Я вичитаю тебе, щойно розслідування скінчиться!
+Visit Gobonge now.	Іди зараз до Gobonge.
+Inside of starry coral area,	У зоні зоряних коралів
+report to me after tormenting 20 ^0000FFRed Eruma^000000	доповіси мені, помучивши 20 ^0000FFRed Eruma^000000
+I will scold you once the investigation	Я вичитаю тебе, щойно розслідування
+is over!	скінчиться!
+visit Gobonge now.	іди зараз до Gobonge.
+A work to do means happy things!	Робота — це щастя!
+I ask you to do various bad activities!	Прошу тебе коїти різні погані справи!
+A group of cats that	Банда котів, що
+ate bad cans got	наїлася зіпсованих консервів,
+pain in stomache.	мучиться животами.
+They are lying at the north	Вони лежать на півночі
+of place but still rolling with anger.	цього місця, досі качаючись від злості.
+Haha... the village is becoming	Ха-ха... у селі стає
+peaceful and calm, but feels	мирно й тихо, але якось
+somewhat empty. This is not	порожньо. Це не звична
+usual scene that we can have.	для нас картина.
+Let's see there?	Глянемо туди?
+What is this security code?	Що це за код безпеки?
+Choose now, hurry!	Вибирай зараз, мерщій!
+NPC appear!	NPC з'являється!
+NPC walkout!	NPC іде!
+Reset setitem	Скинути setitem
+30 pcs of bad cans	30 шт. зіпсованих консервів
+Just before collecting cans	Просто перед збором консервів
+Start quest for Patrol Leader	Почати квест ватажка патруля
+First appearance!	Перша поява!
+Walk out!	Іде геть!
+Owing?	Заборгував?
+Meow neow meoow	Няв ньяв няу-у
+What... Meow .. Something... going... Heuheung~	Що... Няв .. Щось... відбувається... Хи-хинь~
+You don't have to know. Meow heuheuheuk... 	Тобі не треба знати. Няв хи-хи-хик... 
+He does not continue to talk.	Він більше не говорить.
+He might say like that with shaking his head.	Він міг би сказати так, хитаючи головою:
+'You are still young. That is why you don't understand my anguish and sadness...'	«Ти ще молодий. Тому й не розумієш моєї муки й смутку...»
+It is much better to do not know.	Набагато краще не знати.
+Meow meow meoooow~	Няв няв ня-а-ав~
+What is going on... Heu... heuk...	Що відбувається... Хи... хик...
+You don't have to know. Heu... heuk...	Тобі не треба знати. Хи... хик...
+Could not continue talk.	Не зміг продовжити розмову.
+Cheer him up.	Підбадьорити його.
+I comforted his wounded heart just standing by him.	Я втішив його поранене серце, просто стоячи поруч.
+This is unjust... Heuheuk...	Це несправедливо... Хи-хик...
+The chef... He always gives me scolding.	Кухар... Він завжди мене лає.
+I always clean up diligently.	Я завжди старанно прибираю.
+I have no idea where they are from... Heuheuk...	Не знаю, звідки вони беруться... Хи-хик...
+They penetrated into the ingredients...	Вони пролізли в продукти...
+They?	Вони?
+Yes, they are fast, small, hard and shiny black.	Так, швидкі, маленькі, тверді й блискучо-чорні.
+Meow... Also, white and wriggled...	Няв... А ще білі й звивисті...
+My chef is so clean.	Мій кухар такий охайний.
+It's ok. Clean, vermin and	Нічого. Чистота, шкідники й
+whatever... the unfair thing is	таке інше... несправедливо те,
+that I really killed vermin as well, meow.	що я справді вбивав і шкідників, няв.
+In addition, I clean up diligently.	До того ж я старанно прибираю.
+By the way, they are coming over and over again.	А вони знову й знову приходять.
+I don't know where they are from.	Не знаю, звідки вони беруться.
+Don't ask anymore.	Більше не питай.
+Asking for the place of vermin came.	Спитати, звідки шкідники.
+...what's wrong with your face?	...що з твоїм обличчям?
+Are you afraid of sending on an errand?	Боїшся, що тебе пошлють із дорученням?
+What are you thinking about me... meow, meow...?	За кого ти мене маєш... няв, няв...?
+It's not fair... meow, meow...	Це несправедливо... няв, няв...
+Poor sailor cat Cleanyang begins to cry.	Бідолашний кіт-моряк Cleanyang починає плакати.
+Does someone will go there and check it?	Невже хтось піде туди й перевірить?
+Please, search everywhere of the ship Navi?	Будь ласка, обшукай увесь корабель Navi?
+I can't live like this! Meow, meow!	Я не можу так жити! Няв, няв!
+There is definitely something I do not know. Meow.	Тут точно є щось, чого я не знаю. Няв.
+Meow... I'll clean this place up. Please find something instead of me.	Няв... Я тут приберу. Будь ласка, знайди щось замість мене.
+You leave the crying cat and move back.	Ти лишаєш кота, що плаче, і відходиш.
+Uh. What is that? Meow.	Е. Що це? Няв.
+This is cat's ship biscuit... It might be left for a long time...	Це котячий корабельний сухар... Мабуть, довго тут лежить...
+Yeah, this is it.	Так, це воно.
+There were infested with insects because sailors hided and left the cat's ship biscuit..	Там завелися комахи, бо моряки поховали й покинули котячі корабельні сухарі..
+I got a scolding cause of just teeth grinder?	Мене вилаяли лише через цей зуболамач?
+Teeth Grinder?	Зуболамач?
+That is right, meow.	Саме так, няв.
+This is stiff-baked bread for preserve easily during sailing, meow.	Це твердо випечений хліб, щоб довго зберігався в плаванні, няв.
+It is too hard, so if you just bite this, probably your canine will be broken, meow.	Він такий твердий, що якщо просто вкусити, мабуть, ікло зламаєш, няв.
+It is baked with just salt and flour for preserve long time that is why it does not have any taste.	Його печуть лише із солі й борошна, щоб довго зберігався, тому він зовсім без смаку.
+More than all..... look at this.	А головне..... поглянь сюди.
+Cleanyang breaks cat's ship biscuit with hammer and chisel	Cleanyang розбиває котячий корабельний сухар молотком і зубилом
+and hit on the floor. Then...	і стукає ним об підлогу. Тоді...
+........can you see something coming out from here?	........бачиш, як звідси щось вилазить?
+This is Weevil Bug..........	Це довгоносик..........
+It is such a castle of insects.	Справжній замок комах.
+Maybe someone really does not want to eat this.	Мабуть, хтось справді не хоче це їсти.
+These insects are left before we are settled on island and change the menu.	Ці комахи лишилися ще з тих часів, коли ми не оселилися на острові й не змінили меню.
+After settled on this island, we did not make cat's ship biscuit due to fresh ingredients.	Оселившись на цьому острові, ми не пекли котячих корабельних сухарів, бо були свіжі продукти.
+Please show this to chef and tell him that Cleanyang really cleaned up very well.	Будь ласка, покажи це кухареві й скажи, що Cleanyang справді дуже добре прибрав.
+Well... I'm still afraid of chef...	Ну... Я досі боюся кухаря...
+...please! Meow!	...будь ласка! Няв!
+Ah, that cat's ship biscuit is still fine, so just try to eat.	А, цей котячий корабельний сухар ще нормальний, спробуй з'їсти.
+Do you wonder what is that? It was a great food even though it's not look good...	Цікаво, що це? Хоч і не надто гарний на вигляд, це була чудова їжа...
+Please search the ship Navi and find the place of origin.	Будь ласка, обшукай корабель Navi й знайди, звідки це береться.
+I just believe you.	Я просто вірю тобі.
+If you show cat's ship biscuit to chef and those insects were from there,	Якщо покажеш котячий корабельний сухар кухареві, і ці комахи звідти,
+my misunderstanding will be resolved.	непорозуміння щодо мене розвіється.
+Why don't you go by yourself?	Чому б тобі не піти самому?
+Um... I still have to clean up...	Е-е... Мені ще треба прибирати...
+I'm still scared of my chef, so please.	Я досі боюся кухаря, тож, будь ласка.
+Chef gets angry.	Кухар сердиться.
+Just beg for mercy!	Просто благай про милість!
+Did you say that chef was more upset about cat's ship biscuit?	Ти кажеш, що кухар більше засмутився через котячий корабельний сухар?
+From now, I don't have to crying?	Відтепер мені не треба плакати?
+If chef needs something, Just bring it for him~	Якщо кухареві щось потрібно, просто принеси йому~
+Is that good for each other?	Так буде добре для всіх?
+When chef is satisfied and pleased, just come at that time.	Коли кухар буде задоволений і радий, тоді й приходь.
+I may not able to clean up until that time because I'm nervous. Meow....	До того часу я, мабуть, не зможу прибирати, бо нервую. Няв....
+Did you finish work what chef wanted?	Ти зробив те, що хотів кухар?
+By the way, why do you make cat's ship biscuit suddenly?	До речі, чого це раптом печуть котячі корабельні сухарі?
+New menu for you.	Нове меню для тебе.
+Meoooow----!!	Ня-а-а-ав----!!
+Keemeoooow!!	Кі-ня-а-а-ав!!
+Nyahuhuh... Kmeoooow!	Ня-ху-ху... Кня-а-а-ав!
+Nooo!!!!!!!!!!!	Ні-і-і!!!!!!!!!!!
+Without cat's ship biscuit was a heaven. I don't want to go hell again!!!!	Без котячих корабельних сухарів був рай. Я не хочу знову в пекло!!!!
+Kmeoooow... Kmeoooow... Kmeoooow~	Кня-а-ав... Кня-а-ав... Кня-а-ав~
+Tickling under the chin.	Полоскотати під підборіддям.
+Hit the end of nose.	Клацнути по кінчику носа.
+Tap on butt.	Поплескати по задку.
+Meoow... Koleung koleung...	Ня-а-ав... Мур-мур...
+Kyarreung...	Кя-а-рр...
+Huahhuah... Golgolgol...	Ха-ах-ха-ах... Мур-мур-мур...
+Eung Kya-!	Ен-кя-!
+Uh nyanyanyanaynyan!	У-ня-ня-ня-ня-ня!
+What the heck are you doing!	Що ти в біса робиш!
+Heu keeyangyang	Хи-кі-ня-ня
+Heunyang... Euhnyang-!	Хи-ня... Ех-ня-!
+Please stop...	Будь ласка, годі...
+Now, be calm.	Тепер заспокойся.
+I understand that chef's saying and huge plan.	Я розумію слова кухаря і його великий план.
+Hey, human who helped me, you, you!	Агов, людино, що мені допомогла, ти, ти!
+Could you do me favor.	Зробиш мені послугу?
+If the menu will be changed and provide cat's ship biscuit, definitely they appear...	Якщо меню зміниться й даватимуть котячі корабельні сухарі, вони неодмінно з'являться...
+Cat the Cat!	Кіт над котами!
+Cats who hide cat's ship biscuit secretly.	Коти, що потай ховають котячі корабельні сухарі.
+No one says that do not want to eat and throw away because they are scare chef.	Ніхто не каже, що не хоче їсти, й не викидає, бо всі бояться кухаря.
+Absolutely, they begin to hide cat's ship biscuit...	Вони неодмінно почнуть ховати котячі корабельні сухарі...
+And it will be infested by insects!	І там заведуться комахи!
+Chef will give a scolding again!	Кухар знову вилає!
+So let me see you everyday from provided cat's ship biscuit tomorrow.	Тож приходь до мене щодня, відколи завтра почнуть давати котячі корабельні сухарі.
+You did good job. This is a token of thanks.	Ти добре впорався. Ось знак подяки.
+Ohohohong...	О-хо-хо-хон...
+Euhohohohong...	Е-хо-хо-хо-хон...
+It's horrible... I got cat's ship biscuit but I don't know when It was made.	Жах... Мені дістався котячий корабельний сухар, але не знаю, коли його спекли.
+It's really hard. I almost lost my teeth.	Він справді твердий. Я ледь не втратив зуби.
+Chef might forget everything that he gave me a scolding cause of insects.	Кухар, мабуть, забув усе про те, як лаяв мене через комах.
+He got a shock by cat's ship biscuit. Is this bigger case than the clean up?	Його так шокував котячий корабельний сухар. Невже це важливіше за прибирання?
+I'm a cleaning cat Cleanyang~	Я кіт-прибиральник Cleanyang~
+Make a scratch others' door of house Meow~	Дряпаю чужі двері, няв~
+Meow~ Uh? Did you hear it?	Няв~ Е? Ти чув?
+This is my cleaning song.	Це моя пісенька прибирання.
+By the way, what is going on?	До речі, що відбувається?
+It's time to promise~	Час виконувати обіцянку~
+I'm here to see the result~	Я прийшов по результат~
+Shake your butt~	Повиляй задком~
+Uh? Not yet.	Е? Ще ні.
+Today's cat's ship biscuit is not provided yet, so I will know that after wait little bit more.	Сьогоднішні котячі корабельні сухарі ще не роздали, тож дізнаюся, трохи почекавши.
+It might be after chef's distribution of cat's ship biscuit.	Мабуть, після того як кухар роздасть котячі корабельні сухарі.
+Recently, there are 9 spot that hided cat's ship biscuit as well.	Останнім часом є 9 місць, де ховали котячі корабельні сухарі.
+It is so easy because I don't have to search everywhere, but...	Так легко, бо не треба шукати всюди, але...
+Please search the 9 spot where hiding frequently.	Будь ласка, обшукай 9 місць, де часто ховають.
+Is there guy who hide cat's ship biscuit today?	Сьогодні хтось ховав котячі корабельні сухарі?
+Probably there he is?	Може, він там?
+Try to search today.	Спробуй сьогодні пошукати.
+Maybe not today.	Мабуть, не сьогодні.
+The inside of ship Navi, home and cat tower too. Don't even miss a blade of grass.	Усередині корабля Navi, дім і котяча вежа теж. Не пропусти жодної травинки.
+Search everywhere.	Шукай усюди.
+Do you think so?	Ти так думаєш?
+If so, It's good thing.	Якщо так, це добре.
+Anyway, It is not infested of insects due to we find them and remove right away.	Хай там як, комахи не заводяться, бо ми знаходимо їх і одразу прибираємо.
+Um? Nobody request for collecting cat's ship biscuit today.	Е? Сьогодні ніхто не просив збирати котячі корабельні сухарі.
+By the way, what is the result report?	До речі, який результат?
+Are you sick?	Тобі погано?
+Um, the rising cat's ship biscuit spot!	Е, місце, де з'являються котячі корабельні сухарі!
+Did you collect all fully?	Ти все зібрав?
+I guess this is pretty enough.	Гадаю, цього цілком досить.
+Just take all finding cat's ship biscuit.	Просто забери всі знайдені котячі корабельні сухарі.
+Taste is not bad and have a resilient too...	Смак непоганий, і вони пружні...
+Ok today's work is enough. Please come tomorrow!	Гаразд, на сьогодні роботи досить. Приходь завтра!
+There will be tomorrow's cat's ship biscuit!	Будуть завтрашні котячі корабельні сухарі!
+Nya hahahong~	Ня-ха-ха-хон~
+Did you find all of them?	Ти всі знайшов?
+It is so easy because I don't have to search everywhere, but	Так легко, бо не треба шукати всюди, але
+please search the 9 spot where hiding frequently.	будь ласка, обшукай 9 місць, де часто ховають.
+Meooow-!	Ня-а-ав-!
+What are you doing? Meow!	Що ти робиш? Няв!
+Goreureureung...	Гр-р-р-р...
+Hmhm.	Хм-хм.
+Hey, don't do that.	Агов, не роби так.
+...isn't it a crime? Meow.	...хіба це не злочин? Няв.
+Cleanyang might not clean in a corner because it is not within his hand.	Cleanyang, мабуть, не прибирає в кутку, бо туди не дотягується.
+Uh? What are you doing over there?	Е? Що ти там робиш?
+Do not touch that!	Не чіпай!
+I'll clean up!	Я сам приберу!
+We have a common interest to talk.	У нас є спільна тема для розмови.
+There is no reason to search there like you.	Нема причини там шукати, як ти.
+Ignoring Thomas and search under the junk.	Не зважаючи на Thomas, обшукати під мотлохом.
+The place where the black shadow just passed, I don't how long been it is left.	Місце, де щойно промайнула чорна тінь; не знаю, як довго воно там лежить.
+Cleanyng might not clean in a corner because it is not within his hand.	Cleanyang, мабуть, не прибирає в кутку, бо туди не дотягується.
+He reached out and search under the junk.	Він простягнув руку й обшукав під мотлохом.
+The place where the dark shadow just passed, find a cat's ship biscuit that is hided recently.	У місці, де щойно промайнула темна тінь, знайдено нещодавно схований котячий корабельний сухар.
+This is ventilation window on the floor. It is really close to Cooking table	Це вентиляційне віконце в підлозі. Воно зовсім поруч із кухонним столом.
+I'm trying to ignore that but it is on my mind. What should I do?	Намагаюся не зважати, але воно не йде з думки. Що робити?
+Just look roughly.	Просто глянути абияк.
+I looked at the ventilation window well, but did not find any problem.	Я уважно оглянув вентиляційне віконце, але проблем не знайшов.
+It looks good from the top... I took it off because it's on my mind.	Згори виглядає добре... Я зняв його, бо воно не йшло з думки.
+I can see something the bottom of way of ventilation.	На дні вентиляційного ходу щось видно.
+This is bed for sailors. There is too much hair and so messy.	Це ліжко для моряків. Тут стільки шерсті й безладу.
+At the corner of under the bed is does not reached hand so I'm thinking too much about that.	Під ліжком у куток рукою не дістати, тож я все про нього думаю.
+Raise the matress slightly.	Трохи підняти матрац.
+Search under the bed.	Обшукати під ліжком.
+I slightly push and raise the part that touched edge of wall.	Я трохи відсуваю й піднімаю частину, що торкається краю стіни.
+I searched under the bed, but I didn't find any problem.	Я обшукав під ліжком, але проблем не знайшов.
+Maybe Cleanyang cleaned up. It's pretty good condition.	Мабуть, Cleanyang прибрав. Досить добрий стан.
+The bed for sailors.	Ліжко для моряків.
+Lots of cat's hair are attached.	Налипло багато котячої шерсті.
+It's easily ignored, so it's on my mind.	Це легко проґавити, тож воно не йде з думки.
+Search through the weeds.	Обшукати бур'яни.
+Search under the chair.	Обшукати під стільцем.
+I decide to search the forest that out of people's eye.	Я вирішив обшукати хащі, подалі від людських очей.
+I searched under the chair in rest area, but I didn't find any problem.	Я обшукав під стільцем у зоні відпочинку, але проблем не знайшов.
+It's pretty good condition even though it's outside.	Досить добрий стан, хоч і надворі.
+We already collected hiding cat's ship biscuit here.	Схований тут котячий корабельний сухар ми вже зібрали.
+Many weeds are growing under the cat tower.	Під котячою вежею росте багато бур'яну.
+It seems to be hard to clean.	Схоже, там важко прибирати.
+The pile of sand is billowed like a grave. Should be something in there.	Купа піску здіймається, мов могила. Там має щось бути.
+According to rumors, cats have a habit to bury with sand after stool...	Кажуть, коти мають звичку закопувати піском після туалету...
+Avoid this dirty place.	Оминути це брудне місце.
+Darn it-!	Трясця-!
+Right!	Точно!
+It may be cat's grave... Do not touch them!	Це, може, котяча могила... Не чіпай!
+Avoid, avoid~	Оминути, оминути~
+Close eyes and start to dig that pile of sand!	Заплющити очі й почати розкопувати купу піску!
+Therefore, something came out quickly from there and disappeared.	І тут щось швидко вискочило звідти й зникло.
+- Looks so strange. -	- Виглядає дуже дивно. -
+- That's it... -	- Ось воно... -
+Some weeds are growing under the low stairs.	Під низькими сходами росте бур'ян.
+It's really hard to find something fell under the stairs..	Під сходами дуже важко знайти те, що туди впало..
+To lie flat and look under the stairs carefully.	Лягти пластом і уважно заглянути під сходи.
+Sometimes, someone played with pulling people's ankle under the stairs	Колись хтось бавився тим, що хапав людей за щиколотки з-під сходів
+Now, I can't see mischievous boys or any strange thing.	Тепер я не бачу ні пустунів, ні чогось дивного.
+Out of people's hand under the stairs.	Під сходами, куди рукою не дістати.
+Sometimes, I look around there when I search for lost toys.	Іноді я заглядаю туди, коли шукаю загублені іграшки.
+This cat tower is for playing and resting.	Ця котяча вежа — для ігор і відпочинку.
+There are cat's bed near cat tower.	Біля котячої вежі є котячі ліжка.
+Specially, some cats love an out of the way place.	Особливо деякі коти люблять відлюдні місця.
+In the corner of the gap between the wall and locker that is used by cat's gamers,	У кутку щілини між стіною й шафкою, якою користуються коти-гравці,
+I can see something there. It's really hard to find object if drop there.	щось видно. Якщо туди щось упаде, знайти дуже важко.
+The corner of gap is between locker that is used by cat's gamers and wall.	Куток щілини між шафкою, якою користуються коти-гравці, і стіною.
+If drop kind of small toys there, never find them at all.	Якщо туди впаде якась дрібна іграшка, її вже ніколи не знайти.
+There is mark that shows something used to be jammed in gap of foothold in very bottom of cat tower.	У щілині опори в самому низу котячої вежі є слід, наче там щось застрягало.
+When I look cats on the cat tower, It looks like a tree landen with cats...	Коли дивлюся на котів на котячій вежі, вона схожа на дерево, обвішане котами...
+What is going on boy?	Що там таке, хлопче?
+I don't want to talk to you. Get away from me!	Я не хочу з тобою говорити. Іди геть!
+I'm ignored by uncomfortable cat.	Незручний кіт мене ігнорує.
+May not ignored if I'm getting stronger...	Може, не ігноруватиме, якщо я стану сильнішим...
+Even though I have no time to spare, I usually serve a plate of soup gladly, but now!	Хоч у мене немає вільної хвилини, зазвичай я радо подаю тарілку супу, але зараз!
+The ingredient is infested with worms cause of one stupid's carelessness!	Через недбалість одного дурня в продуктах завелися черв'яки!
+Therefore, when my blaze of anger becomes quiet like a calm sea, come back again!	Тож коли полум'я мого гніву вщухне, мов тихе море, приходь знову!
+By the way, where is that stupid!	До речі, де той дурень!
+Show the cat's ship biscuit.	Показати котячий корабельний сухар.
+Talk about story of Cleanyang.	Розповісти історію Cleanyang.
+Hm? is this cat's ship biscuit?	Хм? Це котячий корабельний сухар?
+Specially, I can feel the flow of time from this biscuit.	Від цього сухаря особливо відчувається плин часу.
+By the way, how can you have this?	До речі, звідки він у тебе?
+He is telling the story that place where he found cat's ship biscuit and	Він розповідає, де знайшов котячий корабельний сухар, і
+Explain the Cleanyang's story.	пояснює історію Cleanyang.
+Why that stupid?	Чому той дурень?
+Are you trying to make a thunder storm in the calm sea?!	Хочеш здійняти грозу на спокійному морі?!
+Pacify an angry chef	Заспокоїти розлюченого кухаря
+Explain a misunderstanding about Cleanyang and tell whole story of cat's ship biscuit.	Пояснити непорозуміння щодо Cleanyang і розповісти всю історію котячого корабельного сухаря.
+So this is happening because of cat buscuit?	Отже, все це через котячий сухар?
+Yes, is this story about that?	Так, ця історія про це?
+You are quick understand.	Ти швидко розумієш.
+..........He is such a jerk!	..........Ну й негідник!
+In addition, What? Find another one in captain's room?!	До того ж що? Знайшли ще один у каюті капітана?!
+Thomas......	Thomas......
+He has position that should take the lead to sailors, but he got a wrong?	Він має вести моряків за собою, а сам припустився такого?
+Ududuk.	Хрусь.
+This cat's ship biscuit was! Always thankful food to help our starvation during a long sailing!	Цей котячий корабельний сухар! Завжди вдячна їжа, що рятувала нас від голоду в довгому плаванні!
+No matter what taste, It always saves us at crossroads of life and death!	Хоч який смак, він завжди рятує нас на роздоріжжі життя й смерті!
+Although the situation is not able to use fire for a month, two month even 1000 days!	Навіть коли місяць, два, а то й 1000 днів не можна розпалити вогню!
+This is blessed food to guarantee on open sea!	Це благословенна їжа, що дає певність у відкритому морі!
+How many chef cats have difficult time to make a cat's ship biscuit!	Скільки котів-кухарів важко трудилися, щоб спекти котячий корабельний сухар!
+The military discipline has been relaxed because we settled down on island! Already forget the dangerous situation?!	Відколи ми осіли на острові, дисципліна розхлябалася! Уже забули про небезпеку?!
+Chef is outraged and very upset.	Кухар обурений і дуже засмучений.
+He mumbled and made a threatening sound with grind his teeth.	Він бурмотів і загрозливо скреготів зубами.
+Come back later when he calms down.	Повертайся пізніше, коли він заспокоїться.
+There you are? I made a bad break.	Ось і ти? Я невдало вийшов із себе.
+I made a big decision when you are out for me.	Поки тебе не було, я ухвалив важливе рішення.
+After settled down on Island, depraved mindset cause of plentiful foods.	Відколи ми осіли на острові, достаток їжі розбестив уми.
+Therefore, I'll change the menu that cat's ship biscuit is provided for one meal a day!.	Тож я зміню меню: раз на день даватимуть котячий корабельний сухар!
+Replace salt with seawater..	Замінити сіль морською водою..
+Could we get them easily on land?	Чи легко їх дістати на суходолі?
+I'll get the rest what I need.	Решту, що мені потрібно, я дістану сам.
+I'll fix their taste that is crazy for canned food.	Я виправлю їхній смак, що шаленіє від консервів.
+He approached like a calm sea that has horrible thunder storm	Він наблизився, мов спокійне море, що таїть жахливу грозу
+I'll give a pain like a god of sea's anger! Kmeow~~!!	Я завдам болю, мов гнів морського бога! Кня-а-ав~~!!
