@@ -99657,3 +99657,303 @@ I hope you can come and help me tomorrow too...!	Надеюсь, ты придёшь и поможешь 
 Hello!! You're here again! I'm Dove, an Map Examiner dispatched from the Juno Monster Society!	Привет!! Ты снова здесь! Я Dove, инспектор карты, отправленная Обществом монстров Juno!
 Today, you're done.	На сегодня ты всё.
 Please come back tomorrow.	Пожалуйста, приходи завтра.
+Um... I'm thirsty... is it okay to drink this?	Э-э... Мне хочется пить... можно это выпить?
+Clap.	Хлоп.
+Ummm... I feel weird...!	Ммм... Мне как-то странно...!
+[Map Examiner Lucia]	[Инспектор карты Lucia]
+Um... did you come to receive a request? Did you receive it...?	Э-э... ты пришёл за заказом? Ты его получил...?
+I'm a bit dazed right now, so please wait for a while and talk to me.	Я сейчас немного оглушена, так что подожди немного и заговори со мной.
+See you again, this is Lucia from the Juno Monster Society.	До встречи, это Lucia из Общества монстров Juno.
+I was desperate for a helping hand.	Мне отчаянно нужна была помощь.
+I hope you come back unharmed.	Надеюсь, ты вернёшься невредимым.
+Rachel is the closest.	Ближе всего — Rachel.
+Tell me back when you need it.	Скажи мне, когда понадобится.
+Then please prepare.	Тогда, пожалуйста, готовься.
+Someday... It's been quite some time since I left the monsters increasing in number little by little.	Когда-то... С тех пор как я оставила монстров понемногу размножаться, прошло немало времени.
+Now we have reached a critical level.	Теперь мы достигли критического уровня.
+I had no choice but to move at the Juno Monster Society.	Обществу монстров Juno не оставалось ничего иного, как действовать.
+This is how we dispatched Map Examiners to each area in need of subjugation.	Так что мы отправили инспекторов карт в каждую местность, которую нужно усмирить.
+Please come back to me when it's all over.	Пожалуйста, возвращайся ко мне, когда всё закончится.
+I'm glad you came back unharmed.	Я рада, что ты вернулся невредимым.
+I think it will be fine for a while.	Думаю, какое-то время всё будет в порядке.
+I hope you can come tomorrow as well.	Надеюсь, ты придёшь и завтра.
+Today's request is closed.	Сегодняшний заказ закрыт.
+I'll take it again tomorrow, so I'll see you then.	Завтра возьму снова, так что увидимся тогда.
+Um? What is this? I'll drink it first.	А? Что это? Сначала выпью.
+Woooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo~~~	У-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у-у~~~
+Hmm!!! It's a strange taste, but this is... er...	Хм!!! Странный вкус, но это... э-э...
+I'm sorry, I fell asleep for a while. I think I'll be able to come to my senses soon, so please wait for a while.	Извини, я немного задремал. Думаю, скоро приду в себя, так что подожди немного.
+Nice to meet you, I'm Shevko, Map Examiner of the Juno Monster Society.	Рад знакомству, я Shevko, инспектор карты Общества монстров Juno.
+Would you like to receive a subjugation quest?	Хочешь получить задание на усмирение?
+You just need to kill 80 monsters in this field where we are currently located.	Нужно лишь убить 80 монстров в этом поле, где мы сейчас находимся.
+Then I wish you good luck.	Тогда желаю удачи.
+The nearest city to this is Veins.	Ближайший отсюда город — Veins.
+If you need anything, please let me know.	Если что-то понадобится, скажи мне.
+Okay then, let's go.	Хорошо, тогда отправляемся.
+At some point the number of monsters inhabiting each field started to increase.	Когда-то количество монстров в каждом поле начало расти.
+I knew that the number of monsters was gradually increasing, but it was a result of not taking it seriously.	Я знал, что монстров постепенно становится больше, но это следствие того, что к этому не отнеслись серьёзно.
+In order to restore it back to its former state, the Juno Monster Society has dispatched Map Examiners to various places.	Чтобы вернуть всё к прежнему состоянию, Общество монстров Juno отправило инспекторов карт в разные места.
+I am one of those Map Examiners, and I am waiting for the subjugation of the brave adventurers.	Я один из этих инспекторов карт и жду, когда отважные искатели приключений усмирят монстров.
+Have a nice day	Хорошего дня
+After subjugation, please do not forget and let me know.	После усмирения, пожалуйста, не забудь и скажи мне.
+You came back unscathed... You must have been a great person.	Ты вернулся невредимым... Наверное, ты выдающийся человек.
+Thanks to you, I was able to successfully achieve today's subjugation goal, thank you.	Благодаря тебе я успешно достиг сегодняшней цели усмирения, спасибо.
+I hope to see you again tomorrow if possible.	Надеюсь, по возможности увидимся и завтра.
+Juno MonsterThe Society is in the process of subjugation quests. But you still look a little weak to carry out the quest.	Общество монстров Juno проводит задания на усмирение. Но ты ещё немного слабоват, чтобы его выполнить.
+Ah, adventurer! I'm requesting a monster subjugation investigation, how about it?	А, искатель приключений! Я предлагаю исследование по усмирению монстров, как насчёт этого?
+Iida Plain, if you kill 80 monsters within this field that I can see, our society will recognize your achievements and give you experience points.	Iida Plain: если убьёшь 80 монстров в этом поле, которое я вижу, наше общество признает твои заслуги и даст тебе опыт.
+If it can't be done...	Если это невозможно...
+It's the saddest thing to be here.	Самое грустное — быть здесь.
+It's really good. We're asking adventurers who pass by here to investigate monster subjugation, how about it?	Правда хорошо. Мы просим искателей приключений, проходящих здесь, взяться за исследование по усмирению монстров, как насчёт этого?
+Oh... Then what can I do?no.	О... Тогда что я могу поделать?нет.
+Hello!! My name is Irun Seo, an Map Examiner dispatched from the Juno Monster Society!	Привет!! Меня зовут Irun Seo, я инспектор карты, отправленный Обществом монстров Juno!
+Hello. This is Ranya from the Juno Monster Society.	Здравствуй. Это Ranya из Общества монстров Juno.
+Hello. You're here today!	Здравствуй. Ты сегодня здесь!
+I'm requesting monster subjugation investigations from adventurers passing by here. How is it?	Я предлагаю проходящим здесь искателям приключений исследование по усмирению монстров. Как тебе?
+I think the reason is that there are fewer people than before...	Думаю, причина в том, что людей стало меньше, чем раньше...
+Good. I'll wait here.	Хорошо. Я буду ждать здесь.
+Ah, adventurer. I'm taking a monster subjugation investigation request today, how is it?	А, искатель приключений. Сегодня я принимаю заказы на исследование по усмирению монстров, как тебе?
+Or, if you are nearby, we will support you with a teleportation service.	Или, если ты поблизости, мы поможем услугой телепортации.
+This Porto Luna, if you kill 80 monsters within this field that I can see, our society will recognize your achievements and give you experience points.	Porto Luna: если убьёшь 80 монстров в этом поле, которое я вижу, наше общество признает твои заслуги и даст тебе опыт.
+Ah... can you help us?	А... можешь нам помочь?
+Yes, I have registered!	Да, я зарегистрировал!
+I'm going to check if the population is throttled here.	Я проверю, сдерживается ли здесь популяция.
+Ah... Please help us...	А... Пожалуйста, помоги нам...
+I'm checking to see if the population is being controlled here.	Я проверяю, контролируется ли здесь популяция.
+The nearest place here is ^0033FF Veins^000000,	Ближайшее место отсюда — ^0033FF Veins^000000,
+Ha ha, are you also seeking new knowledge?	Ха-ха, ты тоже ищешь новых знаний?
+I'm sorry, but my knowledge doesn't concern you.	Извини, но мои знания тебя не касаются.
+Well, you've met all the qualifications except one: you need the Release spell.	Что ж, ты соответствуешь всем требованиям, кроме одного: тебе нужно заклинание Release.
+Learn the spell first. I've got so many things to tell you.	Сначала выучи заклинание. Мне столько нужно тебе рассказать.
+Welcome, my friend.	Добро пожаловать, друг.
+Congratulations on entering a brand new world of magic.	Поздравляю со вступлением в совершенно новый мир магии.
+We magic practitioners are always thirsty for new knowledge and power.	Мы, практики магии, всегда жаждем новых знаний и силы.
+We endure great hardship and pain to achieve what we want. When we finally do, the sense of accomplishment defies description. That's why both you and I have chosen the way of magic.	Мы переносим большие трудности и боль, чтобы достичь желаемого. А когда наконец достигаем, чувство свершения невозможно описать. Поэтому мы с тобой и выбрали путь магии.
+By the way, what brings you to me today?	Кстати, что привело тебя ко мне сегодня?
+Do you know the Reading Spell Book?	Ты знаешь Reading Spell Book?
+What's the Freezing Spell?	Что такое Freezing Spell?
+Can I have a Magic Book?	Можно мне Магическую книгу?
+Can I use the Reading Spell Book without the Freezing Spell?	Можно ли пользоваться Reading Spell Book без Freezing Spell?
+About the Ultimate Magic Book	Об Ultimate Magic Book
+Hah! You're silly.	Ха! Ты забавный.
+Reading Spell Book literally means 'read a spell book.' Do you know how to use Magic Books?	Reading Spell Book буквально означает 'читать книгу заклинаний'. Ты знаешь, как пользоваться Магическими книгами?
+Well then, you don't need an additional lecture.	Что ж, тогда дополнительная лекция тебе не нужна.
+Magic Books are an advanced type of magic scroll. While spells on scrolls disappear after one use, the ones in Magic Books can be cast multiple times.	Магические книги — это усовершенствованная разновидность магических свитков. Заклинания на свитках исчезают после одного использования, а заклинания из Магических книг можно применять много раз.
+Let's compare a spell on a scroll to a wire. When the wire is used to open a door or do something else, it's bent and crushed, losing its original shape. A spell from a Magic Book is more like a shape memory alloy.	Сравним заклинание на свитке с проволокой. Когда проволокой открывают дверь или делают что-то другое, она гнётся и мнётся, теряя исходную форму. А заклинание из Магической книги больше похоже на сплав с памятью формы.
+Huh, don't you now what shape memory alloy is? Eh, just remember this: a wire made from shape memory alloy restores its shape over time.	А, ты не знаешь, что такое сплав с памятью формы? Э, просто запомни: проволока из сплава с памятью формы со временем восстанавливает свою форму.
+Like the alloy, a spell on a Magic Book remains after a use, although reusing the spell has a downtime for its restoration.	Как и этот сплав, заклинание в Магической книге остаётся после использования, хотя для повторного использования ему нужно время на восстановление.
+...Oh, I didn't mean to talk for too long. Anyways, you can use Magic Books to cast spells that you've learned. Its concept is different from normal spells.	...Ой, я не хотел так долго говорить. Как бы там ни было, Магическими книгами можно применять выученные заклинания. Их суть отличается от обычных заклинаний.
+What's the difference?	Какая разница?
+Why do you have to write your existing spells in Magic Books, you asked?	Ты спрашиваешь, зачем записывать уже известные заклинания в Магические книги?
+That's a good question. It's related to Magic Binding.	Хороший вопрос. Это связано с Магическим связыванием.
+You already learned Release, which allows you to hold the energy of the four different elements before the actual casting. Magic Binding is similar to Release.	Ты уже выучил Release, позволяющее удерживать энергию четырёх разных стихий до самого применения. Магическое связывание похоже на Release.
+Since you've learned Release, you're capable of using Magic Binding as well. Well, let's talk about that later.	Раз ты выучил Release, ты способен использовать и Магическое связывание. Что ж, поговорим об этом позже.
+You know how to hold an existing spell, and then cast it at a desired timing via Release.	Ты умеешь удерживать имеющееся заклинание, а потом применять его в нужный момент через Release.
+Carrying the globes of the four elements is also related to Magic Binding.	Ношение сфер четырёх стихий тоже связано с Магическим связыванием.
+As you know, the four elements are Fire, Water, Wind, and Earth. Being able to employ them freely is the essential principle of magic.	Как ты знаешь, четыре стихии — это Огонь, Вода, Ветер и Земля. Умение свободно ими управлять — основной принцип магии.
+We Humans use torches to keep fire, fans to blow wind, and bowls to hold water. We also use clay to make earthenware.	Мы, люди, держим огонь в факелах, поднимаем ветер веерами и держим воду в мисках. Ещё мы лепим из глины посуду.
+Those activities may differ from magic, but both are the same in the sense of employing the four elements.	Эти занятия могут отличаться от магии, но и то, и другое — использование четырёх стихий.
+When you use complex magic spells to summon a storm, drop lightning, or burn an area, that consumes a lot of your energy, both physically and mentally.	Когда используешь сложные заклинания, чтобы вызвать бурю, низвести молнию или сжечь местность, это отнимает много сил — и физических, и душевных.
+When you fail to bind such powerful magic spells or fail to control them, you can receive irreparable damage to your mind and body.	Если не удастся связать такие мощные заклинания или удержать их под контролем, можно нанести непоправимый вред разуму и телу.
+That's why we use Magic Books to reduce that burden. It helps summon pre-cast spells while you're focusing on binding their magic power.	Поэтому мы и используем Магические книги, чтобы уменьшить эту нагрузку. Они помогают вызывать заранее подготовленные заклинания, пока ты сосредоточен на связывании их магической силы.
+There's one downside though: Magic Books cannot be used for spells that you haven't learned.	Но есть один недостаток: Магические книги нельзя использовать для заклинаний, которые ты не выучил.
+As I said earlier, spells in Magic Books tend to go back to what they are.	Как я уже говорил, заклинания в Магических книгах склонны возвращаться к исходному состоянию.
+That said, as a Circler, you cannot change or create spells in Magic Books.	Так что ты, как Circler, не можешь изменять или создавать заклинания в Магических книгах.
+Even if you create one, its power will be beyond your capacity.	Даже если создашь, их сила превысит твои возможности.
+In order to use the Reading Spell Book, you must learn the Freezing Spell to bind magic.	Чтобы пользоваться Reading Spell Book, нужно выучить Freezing Spell для связывания магии.
+The Freezing Spell is used for Magic Binding. It helps you to insert a magic spell to a circle.	Freezing Spell используют для Магического связывания. Он помогает вложить заклинание в круг.
+Circles of magic work organically with each other. When you use the Freezing Spell to bind a spell, the spell won't activate until you cast the release spell.	Круги магии органично взаимодействуют друг с другом. Когда связываешь заклинание с помощью Freezing Spell, оно не сработает, пока не применишь заклинание высвобождения.
+Of course, binding a spell continuously consumes your mana, but it consumes less mana than conventional magic spells.	Конечно, связанное заклинание постоянно тратит ману, но меньше, чем обычные заклинания.
+Magic Binding becomes more difficult when you use more powerful magic spells.	Чем мощнее заклинания, тем сложнее Магическое связывание.
+For weak spells, you can bind two to three of them with your circle. For more powerful spells, maybe one or two is possible.	Слабых заклинаний можно связать своим кругом два-три. Более мощных — пожалуй, одно-два.
+That all depends on your ability to control your spells. You'll have to try and experience Magic Binding after you first learn it to really understand.	Всё зависит от твоего умения управлять заклинаниями. Чтобы по-настоящему понять, придётся попробовать Магическое связывание, сначала выучив его.
+I'm sorry, but I only have Magic Books for beginners, but they're obviously not suitable for you. Do you still want one?	Извини, но у меня есть только Магические книги для новичков, а они тебе явно не подходят. Всё равно хочешь одну?
+Where can I find advanced books?	Где найти книги высокого уровня?
+Please go talk to [Lea] in the Archive. Tell her that you need one of the Magic Books that I've stored in there.	Пожалуйста, поговори с [Lea] в Архиве. Скажи ей, что тебе нужна одна из Магических книг, которые я там храню.
+For your information, she won't give it to you without anything in return. Expect her to ask you for something!	К твоему сведению: она не отдаст её просто так. Жди, что она что-то у тебя попросит!
+I'm sorry, but our management has recently decided to limit the availability of Magic Books for Multi Circlers. It's because their numbers are increasing more quickly than we expected.	Извини, но наше руководство недавно решило ограничить доступ Multi Circler к Магическим книгам. Их становится больше быстрее, чем мы ожидали.
+You could find one if you try hard, but I don't have any with me.	Если постараться, можно найти, но у меня с собой нет.
+If our management releases the restriction, you'll be the first one to know. Don't worry.	Если руководство снимет ограничение, ты узнаешь первым. Не волнуйся.
+Nothing will happen when you try to bind magic without using Magic Binding because you have nothing to hold magic.	Если пытаешься связать магию без Магического связывания, ничего не произойдёт, потому что тебе нечем её удержать.
+It's like water that needs a bowl to stay in place.	Это как вода, которой нужна миска, чтобы не разлиться.
+The problem is when you try to forcefully cast a spell that you haven't learned. It'll definitely backfire on you.	Проблема — когда силой пытаешься применить невыученное заклинание. Оно непременно ударит по тебе.
+Of course, the damage won't be severe: you'll fall asleep or be thrown into confusion. This is all because there's a conflict between your Magic Book and the force of Magic Binding when you're trying to summon and hold a unlearned spell.	Конечно, вред не будет серьёзным: ты уснёшь или впадёшь в замешательство. Всё из-за конфликта между Магической книгой и силой Магического связывания, когда пытаешься вызвать и удержать невыученное заклинание.
+Don't try it out just to see what happens for yourself! Falling asleep while casting a spell? There's nothing more humiliating than that to magic practitioners like us.	Не пробуй просто посмотреть, что будет! Уснуть, произнося заклинание? Для практиков магии, как мы, нет ничего унизительнее.
+I'm sorry, but could you ask someone else? I'm kind of busy right now.	Извини, можешь спросить кого-нибудь другого? Я сейчас немного занят.
+Huh, are you looking for the Ultimate Magic Book? Who sent you?	А, ты ищешь Ultimate Magic Book? Кто тебя послал?
+Ms. Lea.	Госпожа Lea.
+I'm sorry, but there's not much information left about the Ultimate Magic Book.	Извини, но об Ultimate Magic Book сохранилось немного сведений.
+A few scholars in the Midgard Continent once tried to collect ancient Magic Books and reproduce that book, but...	Несколько учёных континента Midgard когда-то пытались собрать древние Магические книги и воссоздать ту книгу, но...
+But what?	Но что?
+Oh yes, perhaps he might know something.	О да, возможно, он что-то знает.
+Yes, I knew this was coming!	Да, я знал, что к этому придёт!
+My brother is just like you. He's very interested in recreating the Ultimate Magic Book.	Мой брат такой же, как ты. Его очень интересует воссоздание Ultimate Magic Book.
+His name is Galfos.	Его зовут Galfos.
+He's been taking a great interest in the ancient Magic Books.	Он очень заинтересовался древними Магическими книгами.
+I didn't support him or give him any advice for his research since I thought he'd give on it pretty quickly, but...	Я не поддерживал его и не давал советов насчёт исследований, потому что думал, что он быстро бросит, но...
+If he's discovered anything useful, maybe it can helpful to you.	Если он нашёл что-то полезное, возможно, это тебе пригодится.
+Where's Galfos now?	Где сейчас Galfos?
+I've heard that he's near the Expedition Camp beyond the Dimensional Rift to seek information about the ancient Magic Books.	Я слышал, что он у Лагеря экспедиции за Пространственным разломом, ищет сведения о древних Магических книгах.
+Galfos is near the Expedition Camp beyond the Dimensional Rift.	Galfos у Лагеря экспедиции за Пространственным разломом.
+Ha ha, I'm sorry, but you should focus on strengthening your body rather than creating Magic Books.	Ха-ха, извини, но тебе лучше сосредоточиться на укреплении тела, а не на создании Магических книг.
+Master Velofos asked me to bring his Magic Book.	Мастер Velofos попросил меня принести его Магическую книгу.
+Are you borrowing a book?	Берёшь книгу?
+I want the Intermediate Magic Books.	Мне нужны Магические книги среднего уровня.
+I want the Superior Magic Books.	Мне нужны Магические книги высшего уровня.
+I want the Ultimate Magic Books.	Мне нужны Ultimate Magic Book.
+Ah, so you want the Intermediate Magic Books. If you pay a ^4d4dffloan deposit of 100,000z^000000, we will lend you an Intermediate Magic Books.	А, тебе нужны Магические книги среднего уровня. Если внесёшь ^4d4dffзалог 100,000z^000000, мы одолжим тебе Магическую книгу среднего уровня.
+Magic Book (Storm Gust)	Magic Book (Storm Gust)
+Magic Book (Lord of Vermillion)	Magic Book (Lord of Vermillion)
+Magic Book (Meteor Storm)	Magic Book (Meteor Storm)
+The ^4d4dffloan deposit is 100,000z^000000. The deposit has adjusted as the Magic Book has changed.	^4d4dffЗалог — 100,000z^000000. Залог изменён, потому что изменилась Магическая книга.
+Oh, do you want the Superior Magic Books? The policy has been changed to accept loan deposits unconditionally, instead of the existing demanding loan conditions.	О, тебе нужны Магические книги высшего уровня? Правила изменили: теперь вместо прежних строгих условий займа просто принимают залог.
+The Superior Magic Book ^4d4dffloan deposit is 500,000z^000000.	^4d4dffЗалог за Магическую книгу высшего уровня — 500,000z^000000.
+Magic Book (Drain Life)	Magic Book (Drain Life)
+Magic Book (Jack Frost)	Magic Book (Jack Frost)
+Magic Book (Earth Strain)	Magic Book (Earth Strain)
+Magic Book (Crimson Rock)	Magic Book (Crimson Rock)
+Magic Book (Chain Lightning)	Magic Book (Chain Lightning)
+The ^4d4dffloan deposit is 500,000z^000000. The deposit has adjusted as the Magic Book has changed.	^4d4dffЗалог — 500,000z^000000. Залог изменён, потому что изменилась Магическая книга.
+Did... Did you just say the Ultimate Magic Book?	Ты... Ты только что сказал Ultimate Magic Book?
+Oh, my....	Ох, боже...
+I can't believe someone actually wants that book.	Не могу поверить, что кому-то правда нужна эта книга.
+Please don't say that you don't have it.	Только не говори, что её нет.
+Frankly, I've never even seen the Ultimate Magic Book.	Честно говоря, я никогда даже не видела Ultimate Magic Book.
+You should ask Master Velofos if you want to know more about that book.	Если хочешь узнать больше об этой книге, спроси Мастера Velofos.
+I'm sorry that I can't help you more than that.	Жаль, что не могу помочь больше.
+You should ask Master Velofos for some information about that book.	Спроси Мастера Velofos об этой книге.
+Well... why don't you practice a little longer before that?	Что ж... может, сначала ещё немного потренируешься?
+In order to obtain the Ultimate Magic Book, you must reach Level 140 and learn Tetera Bolt and Comet.	Чтобы получить Ultimate Magic Book, нужно достичь уровня 140 и выучить Tetera Bolt и Comet.
+That book can't be used by just anyone, you know?	Этой книгой может пользоваться не каждый, понимаешь?
+Welcome to the Magic Archive. You can read and borrow books from here under certain conditions.	Добро пожаловать в Магический архив. Здесь можно читать и брать книги на определённых условиях.
+My right arm feels hot while my left arm feels cold. I can never get used to this weird weather!	Правая рука горит, а левая мёрзнет. Никогда не привыкну к этой странной погоде!
+Ah, I'll get myself in trouble if I stay here any longer. Maybe I'm already in...	Ох, если останусь здесь ещё, нарвусь на неприятности. А может, уже нарвался...
+I'm sorry, but I don't talk to people that aren't even ready for this.	Извини, но я не говорю с теми, кто к этому даже не готов.
+You look strong, but you don't seem to have any business with me.	С виду ты сильный, но, похоже, дел ко мне у тебя нет.
+What brings you to me?	Что привело тебя ко мне?
+I heard that you've studied the Ultimate Magic Book.	Я слышал, ты изучал Ultimate Magic Book.
+Why, are you interested too?	А что, тебя тоже интересует?
+I didn't know someone would actually take an interest in that book. Yes, I'm studying that magic book. How did you find that out?	Не думал, что кого-то правда заинтересует эта книга. Да, я изучаю эту магическую книгу. Как ты узнал?
+You're Velof's brother, right?	Ты брат Velof, так?
+Yes, I'm Galfos, and Velofos is my brother.	Да, я Galfos, а Velofos — мой брат.
+Wait a minute,	Погоди-ка,
+did the old man recommend me to you?	это старик посоветовал тебе меня?
+This is surprising. He never took my research very seriously. I'm glad that he finally changed his mind.	Вот неожиданность. Он никогда не воспринимал мои исследования всерьёз. Рад, что он наконец передумал.
+Heh! Your timing couldn't be better: I was looking for a test object.	Хе! Ты пришёл очень вовремя: я как раз искал подопытного.
+A test object?	Подопытного?
+Frankly, I'm only interested in creating the Ultimate Magic Book.	Честно говоря, меня интересует только создание Ultimate Magic Book.
+I'm not good at using magic, not to mention that I prefer fists in fighting. Nevertheless, I find Magic Books to be incredibly intriguing.	Я не мастер в магии, к тому же в бою предпочитаю кулаки. Тем не менее Магические книги кажутся мне невероятно увлекательными.
+The problem is that I can't use the Ultimate Magic Book, even if I made one. That's why I can't really test it on my own.	Беда в том, что я не могу пользоваться Ultimate Magic Book, даже если сделаю её. Поэтому я не могу испытать её сам.
+That's why I've been waiting for a true magic practitioner like you that can help me test my Ultimate Magic Book.	Поэтому я и ждал настоящего практика магии, как ты, который поможет испытать мою Ultimate Magic Book.
+(What is he talking about?)	(О чём он говорит?)
+My research is almost done,	Мои исследования почти завершены,
+and I need to solve one last problem to create the Magic Book.	и чтобы создать Магическую книгу, осталось решить одну последнюю проблему.
+To make the ancient Ultimate Magic Book, I need an artifact and some spells to fuse into it.	Чтобы сделать древнюю Ultimate Magic Book, мне нужен артефакт и заклинания, которые надо с ним сплавить.
+I've perfectly restored the spells based on the ancient documents, but I still have no information about the necessary artifact.	Заклинания я идеально восстановил по древним документам, но о нужном артефакте до сих пор ничего не знаю.
+Ah, but there's a silver lining!	А, но есть и луч надежды!
+(Now we're getting somewhere!)	(Ну наконец что-то дельное!)
+There's a great archive in El Dicastes, the Capital City of the Evil Giants, where all knowledge in this world is stored.	В El Dicastes, Столице Злых Великанов, есть большой архив, где хранятся все знания этого мира.
+Maybe that's the place to find some information about the artifact for this Ultimate Magic Book.	Возможно, именно там можно найти сведения об артефакте для этой Ultimate Magic Book.
+Oh, did you find	О, ты нашёл
+anything useful?	что-нибудь полезное?
+I've discovered everything about Comet.	Я узнал всё о Comet.
+I've mastered the zenith of Tetra Vortex.	Я овладел вершиной Tetra Vortex.
+Are you kidding me? You already have the book!	Ты шутишь? У тебя уже есть книга!
+Oh my, I sense incredible energy coming from you. This is great! Now we're ready to make the Ultimate Magic Book.	Ох, я чувствую от тебя невероятную энергию. Отлично! Теперь мы готовы сделать Ultimate Magic Book.
+There's one problem, though: I'm so broke that I don't even have enough money to buy the tools to make the book.	Есть, правда, одна проблема: я так беден, что мне даже на инструменты для книги денег не хватает.
+I need at least ^0000aa500,000 zeny^000000 to buy all the necessary tools. Do you have the money?	Чтобы купить все нужные инструменты, мне нужно как минимум ^0000aa500,000 zeny^000000. У тебя есть деньги?
+Wh-what? No!	Ч-что? Нет!
+Aw, you don't? It's disappointing, but there's nothing I can do. Come back when you have enough money, okay?	Ох, нет? Обидно, но ничего не поделаешь. Возвращайся, когда будет достаточно денег, ладно?
+Alright then, let's get started!	Ладно, тогда начнём!
+Man, I almost lost my control to the incredible magic energy! Here's your Magic Book.	Ох, я чуть не потерял контроль над этой невероятной магической энергией! Вот твоя Магическая книга.
+Thank you for making my dream come true. Feel free to come back if you need another one of these books.	Спасибо, что осуществил мою мечту. Приходи снова, если понадобится ещё одна такая книга.
+Hey, what did I tell you? I can't buy the tools to make the book without money!	Эй, что я тебе говорил? Без денег я не могу купить инструменты для книги!
+Are you sure that you've found something? It doesn't seem like you've learned what we need...	Ты уверен, что что-то нашёл? Не похоже, что ты узнал то, что нам нужно...
+Is there anything else you need?	Тебе ещё что-нибудь нужно?
+I better not forget to equip my ring.	Лучше не забыть надеть кольцо.
+When you approach the documents, an Evil Giant that looks like the archive manager tries to call Guard Galton. You should get out of here quickly.	Когда ты подходишь к документам, Злой Великан, похожий на хранителя архива, пытается позвать Стражу Galton. Нужно быстро убираться отсюда.
+The documents are making you feel nauseous. You should come back later after your stomach settles.	От документов тебя тошнит. Возвращайся позже, когда желудок успокоится.
+You don't feel as nauseous anymore. It should be safe to proceed now.	Тебя уже не так тошнит. Теперь можно продолжать.
+The documents in this container aren't legible. It's no use trying to read them.	Документы в этом контейнере невозможно прочитать. Нет смысла пытаться.
+You have discovered records about magic, acceleration, and particle waves.	Ты нашёл записи о магии, ускорении и волнах частиц.
+You have discovered records about magic, acceleration, and particle waves. These documents must be the ones that Galfos is looking for.	Ты нашёл записи о магии, ускорении и волнах частиц. Наверное, именно эти документы ищет Galfos.
+^660066In order to create the essence of lava, you must refine 40 Burning Hearts at the hottest place on the 2nd floor of the Thor's Volcano Dungeon.^000000	^660066Чтобы создать эссенцию лавы, нужно переплавить 40 Burning Heart в самом жарком месте на 2-м этаже Thor's Volcano Dungeon.^000000
+^660066You must do this by using the greatest power in that place. The Humans have used this method to study the acceleration of magic particles since ancient times.^000000	^660066Сделать это нужно с помощью величайшей силы того места. Люди с древних времён изучали этим способом ускорение магических частиц.^000000
+You have discovered the ^990099Lava Essence Creation Method^000000. Please check your Quest window for more details.	Ты узнал ^990099Способ создания эссенции лавы^000000. Подробности — в окне заданий.
+^660066The essence of flame can be refined on stable ground on the 1st floor of the Thor's Volcano Dungeon. 10 Love Coals are necessary to refine the essence.^000000	^660066Эссенцию пламени можно переплавить на устойчивой почве на 1-м этаже Thor's Volcano Dungeon. Для этого нужно 10 Love Coal.^000000
+^660066According to Humans' information, this essence constitutes one of the four natural elements.^000000	^660066По сведениям людей, эта эссенция — одна из четырёх природных стихий.^000000
+You have discovered the ^990099Flame Essence Creation Method^000000. Please check your Quest window for more details.	Ты узнал ^990099Способ создания эссенции пламени^000000. Подробности — в окне заданий.
+^660066I succeeded in refining the essence of glacier deep inside the 3rd floor of the Ice Cave. If you'd like to try, prepare 10 Ice Hearts and go to the following location.^000000	^660066Мне удалось переплавить эссенцию ледника глубоко на 3-м этаже Ice Cave. Если хочешь попробовать, приготовь 10 Ice Heart и иди по указанному месту.^000000
+You have discovered the ^990099Glacier Essence Creation Method^000000. Please check your Quest window for more details.	Ты узнал ^990099Способ создания эссенции ледника^000000. Подробности — в окне заданий.
+^660066I was able to refine the essence of fossil from old rocks on the 2nd floor of the Mine Dungeon. So far, that place is the most stable among all the testing grounds.	^660066Мне удалось переплавить эссенцию окаменелости из старых скал на 2-м этаже Mine Dungeon. Пока что это место самое стабильное из всех испытательных площадок.
+If you'd like to try, prepare 10 Jubilees and go to the dungeon. Good luck.^000000	Если хочешь попробовать, приготовь 10 Jubilee и иди в подземелье. Удачи.^000000
+You have discovered the ^990099Fossil Essence Creation Method^000000. Please check your Quest window for more details.	Ты узнал ^990099Способ создания эссенции окаменелости^000000. Подробности — в окне заданий.
+^660066In order to refine the essence of storm, I visited the Hermit's Checkerboard in Kunlun where the spirit of the wind resides.	^660066Чтобы переплавить эссенцию бури, я отправился к Hermit's Checkerboard в Kunlun, где живёт дух ветра.
+The refining process was easy, but I had a hard time finding the catalyst, Dragon Teeth.^000000	Переплавка была лёгкой, но я долго искал катализатор — Dragon Teeth.^000000
+You have discovered the ^990099Storm Essence Creation Method^000000. Please check your Quest window for more details.	Ты узнал ^990099Способ создания эссенции бури^000000. Подробности — в окне заданий.
+You suddenly feel sick, and this nausea won't go away easily. You should try finding the documents you need later.	Тебе вдруг становится плохо, и тошнота не проходит. Попробуй поискать нужные документы позже.
+Nothing here looks special.	Здесь нет ничего особенного.
+You no longer need to search this place.	Здесь больше искать не нужно.
+Please lighten your bag.	Пожалуйста, облегчи сумку.
+Someone already used this area.	Этим местом уже кто-то воспользовался.
+I would like to do more research, but if my life is really in danger...	Я хотел бы провести ещё исследования, но если моя жизнь действительно в опасности...
+I have no choice but to hire a strong and sincere adventurer. Hmm...	Ничего не поделаешь, придётся нанять сильного и добросовестного искателя приключений. Хм...
+I think level 200 would be enough... It's easy to say, but that is not the type of person who can be easily found.	Думаю, уровня 200 хватит... Легко сказать, но такого человека нелегко найти.
+Oh, oh my, my gosh. The strong and sincere adventurer I've been looking for has appeared here.	О, ох, боже мой. Сильный и добросовестный искатель приключений, которого я искал, появился здесь.
+Would you like to help me with my research?	Поможешь мне с исследованиями?
+Listen to the request	Выслушать просьбу
+Suspicious...	Подозрительно...
+Even if I look at you with my eyes I recognize your skills at a glance, please do something...!	Даже одного взгляда достаточно, чтобы увидеть твоё мастерство, пожалуйста, сделай что-нибудь...!
+What? Will you help me?	Что? Ты мне поможешь?
+No, that's it... Everyone refused, so the hanging words got stuck in my mouth.	Нет, просто... Все отказывались, так что слова застряли в горле.
+You're still cooperating...	Ты всё же соглашаешься...
+Come on, that's it. Of course someone as talented as you can go to Niflheim.	Ну же, вот и всё. Конечно, такой талантливый, как ты, может пойти в Niflheim.
+Of course I don't have many days left and it's not the right time for me to go and I can't come back in time.	Конечно, мне осталось немного дней, и мне не время идти, ведь я не успею вернуться.
+According to recent sources... Deep in the darkness of Niflheim, the dead hold a banquet,	По последним сведениям... В глубокой тьме Niflheim мертвецы устраивают пир,
+in a form we cannot imagine.	в форме, которую мы и представить не можем.
+But there is nowhere to hear more about it.	Но больше об этом нигде не услышать.
+You'll find out soon anyway, but I'm curious now.	Ты и так скоро узнаешь, но мне интересно уже сейчас.
+Can you take a look? I'll give you plenty of examples.	Можешь взглянуть? Я щедро отблагодарю.
+That's enough. Can I come back?	Хватит. Можно вернуться?
+What if I can't come back?	А если я не смогу вернуться?
+You wouldn't even think that you wouldn't be able to come back at your level...	С твоим уровнем ты и думать не должен, что не сможешь вернуться...
+If you're still that careful, okay. Come back when you're ready.	Если ты всё ещё такой осторожный, ладно. Возвращайся, когда будешь готов.
+Thank you. Turns out I forgot to introduce myself.	Спасибо. Оказывается, я забыл представиться.
+My name is Garim Springfield.	Меня зовут Garim Springfield.
+I worked at Sage Castle for a long time... Now that I'm retired, I want to spend some leisure time here and also put in requests...	Я долго работал в Sage Castle... Теперь, на пенсии, хочу провести здесь досуг, а заодно и давать поручения...
+Relax...	Спокойно...
+Okay. It's worth it.	Ладно. Оно того стоит.
+Grant an idle old man a wish.	Исполни желание старого бездельника.
+Then I'll wait for the good news.	Тогда буду ждать хороших новостей.
+What are you doing? Go fast.	Что ты делаешь? Иди быстрее.
+Huh? Did you really visit the banquet hall deep in Niflheim?	А? Ты правда побывал в пиршественном зале глубоко в Niflheim?
+You came back alive?	Ты вернулся живым?
+Okay then, tell me your story.	Ладно, тогда рассказывай.
+Hmm hmm... I see!	Хм-хм... Понятно!
+I am prepared like this, so I won't be afraid if I go later!	Я так подготовился, что не буду бояться, когда пойду туда потом!
+The research will last forever...!	Исследования будут длиться вечно...!
+I felt like I could do research even after dying, so I felt better.	Я почувствовал, что смогу исследовать даже после смерти, и мне полегчало.
+I can't sleep	Не могу уснуть
+What's the fuss that you can't sleep even after you're dead?	Что за шум, что нельзя уснуть даже после смерти?
+Let's get some sleep...	Поспать бы...
+I'm going to die because of the noise.	Я умру из-за этого шума.
+Huh? What? I don't deal with peddlers.	А? Что? Я с коробейниками дел не имею.
+You have a bad complexion	У тебя плохой вид
+Go back quietly	Иди себе потихоньку
+Oh, I did mean to ask you if you had sleeping pills... But I'm dead... You won't hear me... Hmm.	О, я как раз хотел спросить, нет ли у тебя снотворного... Но я мёртв... Ты меня не услышишь... Хм.
+Uh, how did you know?	Э-э, как ты узнал?
+My complexion must look real bad...	Наверное, у меня правда ужасный вид...
+Do you have a sleeping pill?	У тебя есть снотворное?
+I'm not a junkie	Я не наркоман
+Ah... I'm sorry. I misunderstood. All the people who have come this far were weird kids or people who sold drugs, so I kicked them out.	А... Извини. Я неправильно понял. Все, кто доходил сюда, были странными детьми или торговцами зельем, так что я их выгонял.
+By the way... how did you know that I am tired? Does my complexion look that bad?	Кстати... как ты узнал, что я уставший? Неужели у меня такой плохой вид?
+Actually, I've been dead for a while, but I've only recently come to Niflheim. So I decided to sleep here in this house...	На самом деле я давно умер, но в Niflheim попал только недавно. Так что решил спать здесь, в этом доме...
+I can't sleep at night because it's so noisy next door.	Ночью не могу уснуть, потому что по соседству такой шум.
+No, it's the pain of not being able to sleep because the next door is noisy even though I'm already dead..	Нет, это мука — не мочь уснуть из-за шума у соседей, хоть я уже и мёртв..
+Oh, not next door. They all ran away.	О, не по соседству. Они все сбежали.
+There's a reason why it is so cheap...	Недаром здесь так дёшево...
+Yes, <NAVI>[there]<INFO>niflheim,148,124,0,101,0</INFO></NAVI>	Да, <NAVI>[там]<INFO>niflheim,148,124,0,101,0</INFO></NAVI>
+The crazy villagers over there... they have a banquet every day.	Безумные селяне вон там... каждый день устраивают пир.
+I'm in there every day, every day!!	Я там каждый день, каждый день!!
+Ha... I know, even if it's every day, there's a set time.	Ха... Знаю, хоть и каждый день, но есть определённое время.
+By the way... If you were a drinker, who would have gone home on time, while you were alive, would you do that even in death?	Кстати... Если бы ты при жизни был любителем выпить, который вовремя возвращался домой, ты бы и после смерти так делал?
