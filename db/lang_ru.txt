@@ -118857,3 +118857,303 @@ I'd hate to go back home empty-handed again.	Не хотелось бы снова возвращаться д
 Maybe I should deal with the Buffalo Bandits myself.	Может, мне самому разобраться с Buffalo Bandits.
 When can we start working again?	Когда мы снова сможем работать?
 How long do we have to wait around?	Сколько нам ещё ждать?
+Ah, guys, please calm down.	Ах, ребята, пожалуйста, успокойтесь.
+You calm down. We're losing money every hour just by sitting around.	Сам успокойся. Мы каждый час теряем деньги, просто сидя без дела.
+We can't do anything until we get our supplies.	Мы ничего не можем, пока не получим припасы.
+And when would that be?	И когда это будет?
+There's nothing we could do. The Buffalo Bandits stole our last shipment, and it won't be the last time they do it.	Ничего не поделаешь. Buffalo Bandits украли нашу последнюю поставку, и это не в последний раз.
+I don't care. If I can't work tomorrow, then I'll walk out of here!	Мне всё равно. Если завтра не смогу работать, уйду отсюда!
+Does the sheriff even care about this situation?	Шерифу вообще есть дело до этого?
+He'd better.	Пусть бы было.
+Maybe I should join the Vigilantes.	Может, мне вступить в Vigilantes.
+Forget it. I tried, and got flat out rejected.	Забудь. Я пробовал — мне наотрез отказали.
+Sigh... How long do we have to wait?	Эх... Сколько нам ещё ждать?
+Did you know most buildings on the first level of Rock Ridge have a gigantic signboard in front of them?	Вы знали, что перед большинством домов первого уровня Rock Ridge стоит огромная вывеска?
+It's an interesting phenomenon. I think the signboards are supposed to make the buildings look like they have two stories, at least on the front.	Интересное явление. Думаю, вывески должны создавать впечатление, что дома двухэтажные, хотя бы спереди.
+Actually, they used to be two stories before the basement was created. The owners must miss having two stories.	Собственно, они и были двухэтажными, пока не появился подвал. Владельцы, наверное, скучают по второму этажу.
+Hey, why can't you give me a loan?	Эй, почему вы не можете дать мне ссуду?
+We're sorry, but we do not offer services to individual customers.	Извините, но мы не обслуживаем частных клиентов.
+Are you kidding me? I used your services yesterday. Look, don't you remember me?	Вы что, издеваетесь? Я вчера пользовался вашими услугами. Посмотрите, разве не помните меня?
+Let me see your ID. As you know, a lot of people here look alike.	Покажите удостоверение. Сами знаете, здесь многие похожи.
+I'm responsible for all transaction errors caused by misidentification. Please, you have to understand me.	Я отвечаю за все ошибки в операциях из-за неправильного опознания. Пожалуйста, поймите меня.
+Thank you for your understanding. Have a good day.	Спасибо за понимание. Хорошего дня.
+Are you looking for a good weapon? You know guns are the main weapons of this area, right?	Ищете хорошее оружие? Вы же знаете, что ружья — главное оружие в этих краях?
+Ah, the shop is closed. Sanders, the owner, went out to the desert, swinging a gun, to hunt the Buffalo Bandits himself. Then he fell and hurt his back.	А, магазин закрыт. Владелец, Sanders, сам подался в пустыню с ружьём охотиться на Buffalo Bandits. А потом упал и повредил спину.
+Don't worry. You can still buy a gun. Sanders Jr. has rented a corner of the tool shop, so he could sell a few guns there.	Не волнуйтесь. Ружьё всё равно можно купить. Sanders-младший арендовал угол в магазине инструментов, чтобы продавать там несколько ружей.
+He doesn't carry as wide a selection of products as his father, but he has an assortment of well-chosen models.	Выбор у него не такой широкий, как у отца, но есть подборка удачных моделей.
+Akuha! Nahari! Where have they gone?	Akuha! Nahari! Куда они подевались?
+Have you seen a couple of Cactus children, a boy and a girl?	Вы не видели двух детей-Cactus, мальчика и девочку?
+I've brought them here to show them around the strangers' village, and I lost them in a crowd.	Я привела их сюда показать деревню чужаков и потеряла в толпе.
+What should I do? Akuha! Nahari!	Что же мне делать? Akuha! Nahari!
+If you see them, please tell them their grandma is looking for them.	Если увидите их, пожалуйста, скажите, что их ищет бабушка.
+Did you hear that? The basement is haunted!	Ты слышала? В подвале водятся привидения!
+Word is that some worker couldn't get out in time before the basement was buried.	Говорят, какой-то рабочий не успел выбраться, когда подвал засыпали.
+This place has so many people coming in and out of it, it's hard to keep track of every one of them.	Здесь столько людей приходит и уходит, что за каждым не уследишь.
+Some workers went down to the basement for repair work and heard strange rustling noises.	Несколько рабочих спустились в подвал на ремонт и услышали странный шорох.
+When they found the source of noise? kyaaaahhh!	Когда нашли источник звука... ки-я-а-а-а!
+Lucas! Do you want me to kill you? Stop doing that!	Lucas! Хочешь, чтобы я тебя убила? Прекрати!
+Aww, I'm too scared to talk about this anymore.	Ох, мне слишком страшно об этом дальше говорить.
+The basement is haunted. You don't really believe that, do you?	В подвале привидения. Вы же в это на самом деле не верите?
+I think there are treasures down there.	Думаю, там внизу сокровища.
+And whoever spread that stupid rumor, he did it to keep others from finding out about the treasures.	А кто бы ни пустил этот глупый слух, сделал это, чтобы другие не узнали о сокровищах.
+Hm, I meant that as a joke, but maybe she really is scared.	Хм, я это в шутку, но, может, она правда боится.
+What do you say, Carola? How'd you like to go down there with me?	Что скажешь, Carola? Не хочешь спуститься туда со мной?
+Ah, adventurer. Let's keep this just between you and me, okay?	А, искатель приключений. Пусть это останется между нами, ладно?
+What am I looking at? Ah, those buffaloes. There's a large sum of money offered for their heads.	На что я смотрю? А, на тех буйволов. За их головы предлагают немалые деньги.
+The Vigilantes and the Sheriff have had enough with them, now that they started robbing the train.	Vigilantes и шерифу они уже осточертели, с тех пор как начали грабить поезда.
+But thanks to them, I've got a lucrative job.	Но благодаря им у меня прибыльная работа.
+I'm sorry, guys. I should've never taken you here...	Простите, ребята. Не надо было мне вас сюда везти...
+I didn't know there was no grass here.	Я не знал, что здесь нет травы.
+Just hang in there. I'm growing some grass for you out there. If it grows well, you wouldn't have to be hungry anymore.	Потерпите. Я выращиваю для вас траву вон там. Если хорошо вырастет, больше не будете голодать.
+The houses closer to the beach have always been prone to sinking, long before the first level was buried.	Дома ближе к пляжу всегда оседали, задолго до того, как засыпали первый уровень.
+This house sank little by little, until the ground couldn't hold its weight anymore.	Этот дом понемногу оседал, пока грунт уже не мог удержать его вес.
+What happened to its residents, you ask? You're an adventurer, why do you care?	Что случилось с жильцами, спрашиваете? Вы же искатель приключений, вам какое дело?
+I'm sorry, I didn't mean to get angry with you.	Извините, я не хотел на вас сердиться.
+It's just that... things haven't been good.	Просто... дела идут плохо.
+But at least I have work to do and food to eat, thanks to some people.	Но по крайней мере у меня есть работа и еда, благодаря некоторым людям.
+Where do I get work and food? Head up to the eastern gate. You'll see the along the way.	Где взять работу и еду? Идите к восточным воротам. По дороге увидите.
+You're too weak	Ты слишком слаб,
+to enter the basement.	чтобы войти в подвал.
+Are you going to go in?	Собираешься войти?
+You'd better get out of there	Лучше выбирайся оттуда,
+as soon as you're done.	как только закончишь.
+^0000ff[Carrying Limit Helper]^000000	^0000ff[Помощник по грузоподъёмности]^000000
+^0000ffDo you want to delete all the equipment this character is wearing?^000000	^0000ffУдалить всё снаряжение, надетое на этого персонажа?^000000
+^0000ffPPL Removal version.^000000	^0000ffВерсия для удаления PPL.^000000
+Delete all.	Удалить всё.
+Deletion aborted.	Удаление отменено.
+Some of the items cannot be deleted.	Некоторые предметы нельзя удалить.
+The command has been cancelled.	Команда отменена.
+Reset completed.	Сброс завершён.
+Hello~! I am a Cute Pet Manager	Привет~! Я менеджер Cute Pet,
+who is in charge of public relations	отвечающий за связи с общественностью
+for the New Upgraded Cute Pet system.	новой обновлённой системы Cute Pet.
+If you have any concerns regarding	Если у вас есть вопросы по
+the Cute Pet system I am here to guide you.	системе Cute Pet, я здесь, чтобы подсказать.
+Let me know which taming	Скажите, какой предмет приручения
+item you want,	вам нужен,
+then I will tell you the monster	и я скажу, какого монстра
+that you can tame with the item.	можно им приручить.
+Also I will explain what materials	А ещё объясню, какие материалы
+you need to bring in order to	нужно принести, чтобы
+get the taming item.	получить предмет приручения.
+If you already brought materials	Если вы уже принесли материалы
+to exchange for the taming item,	для обмена на предмет приручения,
+I can exchange it for taming items immediately.	я могу сразу обменять их.
+However, there is a limit	Однако обмен предметов приручения
+for exchanging taming items.	ограничен.
+You can only get taming items	Предметы приручения можно получить
+how many times you have exchanged.	столько раз, сколько вы обменивали.
+So, which taming item do you want?	Так какой предмет приручения вам нужен?
+Please choose one from the list.	Пожалуйста, выберите из списка.
+Ah, you have gathered all items	А, вы собрали все предметы
+with your friends. You can now	вместе с друзьями. Теперь вы можете
+Do you want to exchange with me?	Хотите обменять у меня?
+Don't Exchange	Не обменивать
+You don't? You will come back again.	Нет? Вы ещё вернётесь.
+Wise choice.	Мудрый выбор.
+I hope you and your pet get along.	Надеюсь, вы с питомцем поладите.
+You can use it for taming	Им можно приручать
+then you can exchange them	тогда можно обменять их
+How would you define victory?	Как бы вы определили победу?
+To fell the enemy...	Одолеть врага...
+However, the most important thing is...	Однако самое важное...
+Never to fall yourself!	Никогда не пасть самому!
+For that, you must better protect yourself.	Для этого нужно лучше себя защищать.
+You cannot protect 'others' while you hinder your 'own' protection.	Нельзя защитить «других», пренебрегая «собственной» защитой.
+Combine armor.	Создать броню.
+Prudence is also an important virtue in battle.	Благоразумие — тоже важная добродетель в бою.
+Wolf Armguard[1]	Wolf Armguard[1]
+Crescent Armguard[1]	Crescent Armguard[1]
+Ninja Scale Armor[1]	Ninja Scale Armor[1]
+Tenebris Latitantes[1]	Tenebris Latitantes[1]
+Wolf Armguard... One beastly piece of armor.	Wolf Armguard... Звериная броня.
+Do you feel the nature of the wolf?	Чувствуете природу волка?
+Both wild and charming...	И дикая, и очаровательная...
+Crescent Armguard... A thing of beauty and strength... With none the lesser.	Crescent Armguard... Вещь красоты и силы... Без уступок ни одной.
+Such beauty...	Какая красота...
+As if the whole body is overflowing with magic.	Будто всё тело переполняет магия.
+Ninja Scale Armor... It's said that a legendary Ninja once wore it.	Ninja Scale Armor... Говорят, её когда-то носил легендарный ниндзя.
+This is truly a legendary armor...	Это поистине легендарная броня...
+Even if I don't believe in legends...	Даже если я не верю в легенды...
+Shadow King's Armor... It was made to protect others.	Броня Короля Теней... Её создали, чтобы защищать других.
+Does the armor not appear as if there are two?	Разве не кажется, что брони две?
+You don't have enough ingredients.	У вас недостаточно ингредиентов.
+Look again...	Проверьте ещё раз...
+To make a ^ff0000Wolf Armguard, you need 1 Fox Armguard and 10 Blood of Wolf^000000.	Чтобы сделать ^ff0000Wolf Armguard, нужны 1 Fox Armguard и 10 Blood of Wolf^000000.
+Can you feel it? The throbbing of the wolf blood...	Чувствуете? Пульсацию волчьей крови...
+To make a ^ff0000Crescent Armguard, you need 1 Fox Armguard and 100 Crystal Fragments^000000.	Чтобы сделать ^ff0000Crescent Armguard, нужны 1 Fox Armguard и 100 Crystal Fragment^000000.
+A crescent as beautiful and clear as a crystal will be engraved on it.	На ней будет выгравирован полумесяц, красивый и чистый, как кристалл.
+To make a ^ff0000Ninja Scale Armor, you need 30 Fire Dragon Scales, 30 Ice Scales, and 30 Darkred Scale Pieces^000000.	Чтобы сделать ^ff0000Ninja Scale Armor, нужны 30 Fire Dragon Scale, 30 Ice Scale и 30 Darkred Scale Piece^000000.
+You can feel its legendary powers.	Чувствуется её легендарная сила.
+To make a ^ff0000Shadow King's Armor, you'll need a Special Ninja Suit with a slot and 10 Dark Pieces^000000.	Чтобы сделать ^ff0000Shadow King's Armor, нужны Special Ninja Suit со слотом и 10 Dark Piece^000000.
+With the darkness it erases existence itself...	Тьмой она стирает само существование...
+Chance to have 5 sec. of ATK+100, FLEE -50 upon melee attack.	Шанс получить на 5 сек. ATK+100, FLEE -50 при атаке ближнего боя.
+Shield Type, Defense 45, Slot 1	Тип: щит, защита 45, слотов 1
+Decreases post skill delay for 2% for every enhancement.	Уменьшает задержку после умения на 2% за каждое усиление.
+Shield Type, Defense 70, Slot 1	Тип: щит, защита 70, слотов 1
+MHP+15%, MSP-30%	MHP+15%, MSP-30%
+Armor Type, Defense 90, Slot 1	Тип: броня, защита 90, слотов 1
+Chance to activate Lvl. 1 Illusion - Shadow when attacked by melee attacks.	Шанс активировать Illusion - Shadow ур. 1 при получении атак ближнего боя.
+Armor Type, Defense 60, Slot 1	Тип: броня, защита 60, слотов 1
+No use crying over it later.	Потом плакать бесполезно.
+To attack is the best means of defense.	Нападение — лучшая защита.
+A powerful weapon ill make you truly complete.	Мощное оружие сделает вас по-настоящему завершённым.
+Of course, it would be better to have something special at hand.	Конечно, лучше иметь под рукой что-то особенное.
+Combine weapon.	Создать оружие.
+Being too careful could sometimes be lethal.	Чрезмерная осторожность порой бывает смертельной.
+Raksasa Dagger[1]	Raksasa Dagger[1]
+Mikatsuki[1]	Mikatsuki[1]
+Huuma Swirling Petal[2]	Huuma Swirling Petal[2]
+Raksasa Dagger can only be used after plenty of training.	Raksasa Dagger можно использовать только после долгих тренировок.
+What a beautiful luster...	Какой красивый блеск...
+Hmm... You do not have enough to make a Raksasa Dagger.	Хм... У вас недостаточно для Raksasa Dagger.
+Mikatsuki... A beautiful curve like the crescent moon...	Mikatsuki... Красивый изгиб, как у полумесяца...
+There aren't many who can make them.	Мало кто умеет их делать.
+Truly beautiful...	Поистине красив...
+I am so fortunate to be able to see such a magnificent dagger.	Мне так повезло увидеть такой великолепный кинжал.
+Hmm... You do not have enough to make a Mikatsuki.	Хм... У вас недостаточно для Mikatsuki.
+Huuma Swirling Petal... Have you ever seen petals swirl?	Huuma Swirling Petal... Вы когда-нибудь видели, как кружатся лепестки?
+Flying... petals!!	Летят... лепестки!!
+Hmm... You do not have enough to make a Huuma Swirling Petal.	Хм... У вас недостаточно для Huuma Swirling Petal.
+Why don't you check again?	Почему бы вам не проверить ещё раз?
+Some just can't give up what they hold.	Некоторые просто не могут отказаться от того, что имеют.
+For a ^ff0000Raksasa Dagger, you need 1 Murasame with 2 sockets and 1 Garnet^000000.	Для ^ff0000Raksasa Dagger нужны 1 Murasame с 2 гнёздами и 1 Garnet^000000.
+The garnet gives the Raksasa Dagger its unique color.	Гранат даёт Raksasa Dagger его неповторимый цвет.
+For a ^ff0000Mikatsuki, you need a Hakujin with a Slot and an Opal^000000.	Для ^ff0000Mikatsuki нужны Hakujin со слотом и Opal^000000.
+The opal is what gives off the translucent glow.	Именно опал даёт полупрозрачное сияние.
+For a ^ff0000Huuma Swirling Petal, you need one Huuma Calm Mind Shuriken and 100 Broken Shurikens^000000.	Для ^ff0000Huuma Swirling Petal нужны один Huuma Calm Mind Shuriken и 100 Broken Shuriken^000000.
+It may seem like too many shurikens are needed... But it is essential for the beautiful fluttering effect.	Может показаться, что сюрикенов нужно слишком много... Но это необходимо для красивого эффекта порхания.
+INT+3 MATK+100.	INT+3 MATK+100.
+Dagger Type, ATK 120, Slot 1	Тип: кинжал, ATK 120, слотов 1
+MATK + 120, Flucuated Casting and SP use decreased by 5% upon skill use.	MATK + 120, переменное время каста и расход SP уменьшаются на 5% при использовании умения.
+Dagger Type, ATK 50, Weapon Lvl. 4 Slot 1	Тип: кинжал, ATK 50, уровень оружия 4, слотов 1
+MATK + 50, Huuma Swirling Petal skill damage increased by 20%.	MATK + 50, урон умения Huuma Swirling Petal увеличивается на 20%.
+Shuriken Type, ATK 150	Тип: сюрикен, ATK 150
+Weapon Lvl. 3, Slot 2	Уровень оружия 3, слотов 2
+Once done, it cannot be undone.	Что сделано, того не вернёшь.
+You are carrying so much. Drop off some of your luggage and come back to me.	Вы несёте слишком много. Оставьте часть багажа и возвращайтесь ко мне.
+So how's that Pilebuncker working out for you?	Ну как вам тот Pilebuncker?
+I'm a retired Mechanic and I don't think I have any business with you.	Я Механик в отставке, и, думаю, у меня с вами нет дел.
+So? What does it feel like to be on a Madogear?	Ну? Каково это — быть на Madogear?
+It's something that's not allowed for those who failed to seek out their own path.	Это не позволено тем, кто не сумел найти собственный путь.
+Me? I retired a long time ago. Because I got into an accident... got badly hurt and won't be able to ride again. I am upset about it.	Я? Я давно в отставке. Попал в аварию... тяжело ранился и больше не смогу ездить. Мне обидно.
+So I've decided to stay here forging gears for Madogear.	Так что я решил остаться здесь и ковать детали для Madogear.
+Huh? I'm not saying I have any complaints about this work.	А? Я не говорю, что у меня есть какие-то претензии к этой работе.
+Forced to do something you don't like, there is nothing more miserable than that.	Нет ничего жалче, чем делать то, что не нравится, по принуждению.
+There are people who are happy just being props, you know, like being the wall for someone to lean on.	Есть люди, которым достаточно быть опорой, ну, как стена, на которую кто-то может опереться.
+That makes me feel good and I am about to make a new gear. I want you to help me. What do you say?	От этого мне хорошо, и я как раз собираюсь сделать новую деталь. Хочу, чтобы вы мне помогли. Что скажете?
+I am not that interested.	Мне не очень интересно.
+What are you going to make?	Что вы собираетесь сделать?
+Where do you get the materials?	Где взять материалы?
+I brought the materials.	Я принёс материалы.
+Nothing I can do	Тогда ничего
+about it then.	не поделаешь.
+Um, a huge metal stick that could smash an opponent in one hit!	Э-э, огромный металлический стержень, который может сокрушить противника одним ударом!
+It doesn't look fancy, but I've designed a spring-loaded device to attack with great strength.	Выглядит не шикарно, но я сконструировал пружинный механизм, чтобы бить с огромной силой.
+It's concealed, so when you find a chance, one shot could put an opponent in critical condition!	Он скрыт, так что, когда выпадет случай, один удар может довести противника до критического состояния!
+I can't wait to see it in action!	Не могу дождаться увидеть его в деле!
+If you were to imagine how good this kind of weapon could be, I will make it come true.	Если представите, каким хорошим может быть такое оружие, я воплощу это в жизнь.
+Bring me 200 Steel, 30 Flexible Tubes, and 1 Brocca. I could make what I just described with those materials.	Принесите мне 200 Steel, 30 Flexible Tube и 1 Brocca. Из этих материалов я смогу сделать то, что описал.
+You should be able get steel from many monsters like Kobolds.	Steel можно достать из многих монстров, например Kobold.
+Flexible Tubes are more rare, dropped by Metalings around Einbroch and Lighthalzen.	Flexible Tube реже, их роняют Metaling около Einbroch и Lighthalzen.
+Lastly, finding a Brocca is very hard, but you should be able to do something about it. Haha, go get it!	И наконец, найти Brocca очень трудно, но вы, наверное, что-нибудь придумаете. Ха-ха, идите!
+You haven't brought all of the materials that I asked for.	Вы принесли не все материалы, которые я просил.
+I have a habit of giving up what I've been making and trying to make new things when the inspiration comes up.	У меня привычка бросать то, что делаю, и браться за новое, когда приходит вдохновение.
+You'd better hurry!	Лучше поторопитесь!
+Oh, I've been waiting. You didn't come on time, so I was wondering if you forgot about it. Please wait there a little bit.	О, я ждал. Вы не пришли вовремя, так что я уже думал, не забыли ли вы. Пожалуйста, подождите немного.
+It's done. What do you think? Not bad, eh? Although I made it myself, I have to say it's pretty decently done.	Готово. Что скажете? Неплохо, а? Хоть я сделал сам, должен сказать, вышло довольно прилично.
+Combination of weight, volume and look at its color and gloss. It catches my heart!	Сочетание веса, объёма, а посмотрите на цвет и блеск. Аж сердце замирает!
+Uh, with little improvement, it could be mass produced and delivered. I'm sure I can make more of these so I will give this one to you.	Э-э, немного доработать — и можно будет выпускать серийно и поставлять. Я уверен, что смогу сделать ещё, так что этот отдам вам.
+Oh, and it turns out that I didn't need all that Steel after all. So here, take most of it back.	О, и оказалось, что столько Steel мне не понадобилось. Так что вот, заберите большую часть.
+[Frolo]	[Frolo]
+[Leiber]	[Leiber]
+[Dundar]	[Dundar]
+[Thefton]	[Thefton]
+Hey! I'm a new usher of Novice Castles.	Эй! Я новый распорядитель Novice Castles.
+Warp me to Novice Castles	Перенести меня в Novice Castles
+I'm sorry, you can't enter the sacred Novice Castles place.	Извините, вам нельзя входить в священные Novice Castles.
+Warp me to Prontera!	Перенести меня в Prontera!
+[Arl Fredo]	[Arl Fredo]
+[ Gnaucher ]	[ Gnaucher ]
+[ Esmark ]	[ Esmark ]
+[ Jyang ]	[ Jyang ]
+[ Kelbany ]	[ Kelbany ]
+[ Beeor ]	[ Beeor ]
+ ' Only brave warriors may lead the guild base.. '	 ' Только храбрые воины могут возглавить гильдейскую базу.. '
+(There is little switch over here....... Would you like to pull the switch?)	(Здесь есть маленький переключатель....... Дёрнуть его?)
+ ' ..... it seems that you are not brave enough...... ' 	 ' ..... похоже, ты недостаточно храбр...... '
+2. In order to take this guild base, you must defeat all the guardians that are protecting the guild base and eliminate the Emperium.	2. Чтобы захватить эту гильдейскую базу, нужно одолеть всех стражей, которые её защищают, и уничтожить Emperium.
+1. Honoring the ordinance of the	1. Чтя указ
+Divine Rune Midgard Kingdom of 	Божественного королевства Rune Midgard,
+base is in the private possession	база находится в частном владении
+2. The guild master of the	2. Мастер гильдии
+If anyone objects to that, raise your sword to honor yourself.	Если кто-то возражает, поднимите меч, чтобы защитить свою честь.
+Brave one... would you return to your honorable be?	Храбрец... вернёшься ли ты на своё почётное место?
+[Kafra Service]	[Служба Kafra]
+I am waiting for my master.  Brave adventurer, follow your destiny!	Я жду своего хозяина. Храбрый искатель приключений, следуй своей судьбе!
+Where are the guardians? Destroy these intruders!	Где стражи? Уничтожьте этих захватчиков!
+Kafra Service Employment / Dismissal	Найм / увольнение службы Kafra
+Enter Treasure Room	Войти в сокровищницу
+Guild Base Investment Information.	Сведения об инвестициях в гильдейскую базу.
+That is about it.	Вот и всё.
+^ff0000This Castle's commerce investment is already maxed at 100 points. You don't have to invest any further.^000000	^ff0000Торговые инвестиции этого замка уже на максимуме — 100 очков. Инвестировать больше не нужно.^000000
+If you improve your Commerce Investment, the guild's productive power increases to produce more goods.	Если увеличить торговые инвестиции, производственная мощность гильдии вырастет и товаров будет производиться больше.
+So an investment will be required if you're considering future growth.	Так что если думаете о будущем росте, инвестиции понадобятся.
+Invest Commerce.	Инвестировать в торговлю.
+Master, you do not have enough money to invest.  Investment has been cancelled.	Хозяин, у вас недостаточно денег для инвестиции. Инвестиция отменена.
+^ff0000This Castle's Defence Investment is already maxed at 100 points. You don't have to invest any further.^000000	^ff0000Оборонные инвестиции этого замка уже на максимуме — 100 очков. Инвестировать больше не нужно.^000000
+If you improve investment of defence, the durability of our Guardians and the Emperium will increase.	Если увеличить оборонные инвестиции, прочность наших стражей и Emperium вырастет.
+So if you consider our future battles, an investment will be required.	Так что с учётом будущих битв инвестиции понадобятся.
+Invest Defence.	Инвестировать в оборону.
+Master, you do not have enough money to invest in Defence.  Defence investment has been cancelled.	Хозяин, у вас недостаточно денег для инвестиции в оборону. Оборонная инвестиция отменена.
+I'm sorry Master but you cannot install any guardians right now.  Your guild must learn the Guild skill ^5533FFGuardian Research^000000 first.	Извините, хозяин, но сейчас вы не можете установить стражей. Сначала ваша гильдия должна изучить гильдейское умение ^5533FFGuardian Research^000000.
+Guardian Installation has been cancelled.	Установка стража отменена.
+Would you like to install a guardian? Guardians will protect the guild base from enemies.	Хотите установить стража? Стражи будут защищать гильдейскую базу от врагов.
+Please choose a guardian.	Пожалуйста, выберите стража.
+Would you really like to install a guardian? You need ^5533FF10,000 zeny^000000 to install one....	Правда хотите установить стража? Для этого нужно ^5533FF10,000 zeny^000000....
+Install	Установить
+I'm sorry Master, but you do not have enough zeny for a Guardian.	Извините, хозяин, но у вас недостаточно zeny на стража.
+Excuse me Master, but that guardian has already been installed.....	Прошу прощения, хозяин, но этот страж уже установлен.....
+Master.... don't you know that we can't install guardians during the War Of Emperium?!!	Хозяин.... разве вы не знаете, что во время War Of Emperium нельзя устанавливать стражей?!!
+Master, you don't have a contract with the Kafra Service Company.	Хозяин, у вас нет контракта с компанией Kafra Service.
+In order to hire a Kafra, you must first learn the Guild skill ^5533FFContract With Kafra^000000.	Чтобы нанять Kafra, сначала нужно изучить гильдейское умение ^5533FFContract With Kafra^000000.
+Would you like to employ the services of a Kafra? You will need ^5533FF10,000 Zeny^000000 to do so... 	Хотите воспользоваться услугами Kafra? Для этого нужно ^5533FF10,000 Zeny^000000...
+Employ Kafra.	Нанять Kafra.
+Master, you do not have enough money to employ a Kafra. Employment has been cancelled.	Хозяин, у вас недостаточно денег, чтобы нанять Kafra. Найм отменён.
+You have created a contract with the Kafra Service Company.	Вы заключили контракт с компанией Kafra Service.
+How do you do? I'm here to provide you with helpful service! I'll do the best I can to serve you.	Здравствуйте! Я здесь, чтобы оказывать вам полезные услуги! Я буду делать всё возможное, чтобы служить вам.
+I think the Kafra Service will benefit our guild members.	Думаю, служба Kafra будет полезна членам нашей гильдии.
+As you wish Master.  But I suggest we get a Kafra as soon as possible!	Как пожелаете, хозяин. Но советую как можно скорее взять Kafra!
+Would you like to dismiss the current Kafra?	Хотите уволить нынешнюю Kafra?
+Dismissal	Уволить
+Have I done anything wrong? If I did, will you please forgive me?	Я что-то сделала не так? Если да, вы меня простите?
+It's unfortunate that I won't be able to serve your guild anymore....	Жаль, что я больше не смогу служить вашей гильдии....
+The Kafra has been dismissed.  But... we should really get a Kafra as soon as possible!	Kafra уволена. Но... нам правда стоит как можно скорее взять Kafra!
+Thank you master, I'll do my best! ^^.	Спасибо, хозяин, я буду стараться! ^^.
+Master, I think you should keep the current Kafra Service because she is already trying her best to serve us	Хозяин, думаю, стоит оставить нынешнюю службу Kafra, потому что она уже изо всех сил старается нам служить
+Would you to go to our Treasure Room? Only you, the Guild Master, are allowed to enter this room.	Хотите пройти в нашу сокровищницу? Входить туда разрешено только вам, мастеру гильдии.
+Enter Treasure room.	Войти в сокровищницу.
+Please follow me through the secret passage way.	Пожалуйста, следуйте за мной по тайному ходу.
+You must pull down on the secret switch in order to get out.	Чтобы выйти, нужно дёрнуть тайный переключатель.
+The goods are produced everyday.	Товары производятся каждый день.
+You should get them whenever you can because they might dissapear if you take them at the wrong time.	Забирайте их, как только сможете, потому что они могут исчезнуть, если прийти не вовремя.
+As you wish, master.	Как пожелаете, хозяин.
+There is little switch over here	Здесь есть маленький переключатель
+Would you like to pull the switch down?	Дёрнуть переключатель?
+[ Grunday ]	[ Grunday ]
+[ Cherrios ]	[ Cherrios ]
+[ Garriet ]	[ Garriet ]
+[ DJ ]	[ DJ ]
+[ Najarf ]	[ Najarf ]
+[ Abrai ]	[ Abrai ]
+[ Rhay ]	[ Rhay ]
+[ Stick ]	[ Stick ]
+[ Bandred ]	[ Bandred ]
+[ Reiner ]	[ Reiner ]
+of my humble kitchen,	моей скромной кухни,
+Mademoiselle. But even	мадемуазель. Но даже
+the splendor of the Prontera	великолепие замка
+Castle pales to the radiance	Prontera меркнет перед сиянием
+of your captivating beauty.	вашей пленительной красоты.
+Tell me, who is the	Скажите, кто
