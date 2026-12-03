@@ -50771,3 +50771,603 @@ breeze is great!	ветерок чудесный!
 I love the sea!	Я люблю море!
 ...Hm?	...Хм?
 Awww man. Can't you tell I'm on vacation? All I wanted was some peaceful rest.	Ох, ну вот. Разве не видно, что я в отпуске? Я лишь хотел спокойно отдохнуть.
+Okay okay, you win. Once again, my reputation as a master craftsman precedes me.	Ладно, ладно, твоя взяла. Моя слава мастера снова идёт впереди меня.
+Let me know what item you're interested in, and maybe I'll make it for you...	Скажи, какая вещь тебя интересует, и, может, я её для тебя сделаю...
+Sooo...	Итак...
+You want me to make you a Bao Bao, huh? Alright, alright...	Хочешь, чтобы я сделал тебе Bao Bao, да? Ладно, ладно...
+Let's see, I'll need...	Посмотрим, мне понадобится...
+1 ^0000FFSilk Ribbon^000000	1 ^0000FFSilk Ribbon^000000
+50 ^0000FFHeroic Emlbem^000000	50 ^0000FFHeroic Emlbem^000000
+...Did you know this already?	...Ты это уже знал?
+So you want a Crescent Hairpin, huh? Man, I guess these things are pretty high in demand.	Значит, хочешь Crescent Hairpin, да? Ох, похоже, эти штуки очень востребованы.
+Okay, I'll need...	Ладно, мне понадобится...
+1 ^0000FFHeart hair pin^000000	1 ^0000FFHeart hair pin^000000
+10 ^0000FFSteel^000000	10 ^0000FFSteel^000000
+Weird. How'd you know I make Fashionable Glasses? I guess I must be more famous that I thought.	Странно. Откуда ты знаешь, что я делаю Fashionable Glasses? Наверное, я известнее, чем думал.
+I need to have...	Мне нужно...
+1 ^0000FFJack a Dandy^000000	1 ^0000FFJack a Dandy^000000
+1 ^0000FFScarlet Dyestuffs^000000	1 ^0000FFScarlet Dyestuffs^000000
+You want a heart hairpin, eh? Okay, I think I can work something out for you...	Хочешь заколку-сердце, а? Ладно, думаю, я что-нибудь для тебя придумаю...
+Just gimmie...	Просто дай мне...
+1200 ^0000FFCoral Reef^000000.	1200 ^0000FFCoral Reef^000000.
+[Tempestra]	[Темпестра]
+Ah, such a cool breeze. It's good to visit the seashore. I think it was the right choice to come here to take a break from my business.	Ах, какой прохладный ветерок. Хорошо побывать на морском побережье. Думаю, приехать сюда отдохнуть от дел было правильным решением.
+Ooh, the sun is too strong today. I'm glad that I brought my hat. I'm going to get a sunburn if my skin is exposed to the sun like this everyday.	Ох, солнце сегодня слишком печёт. Хорошо, что я взяла шляпу. Если моя кожа каждый день будет так под солнцем, я обгорю.
+Oh, I'm sooo thirsty! A nice, chilled Yellow Potion would be perfect right about now~	Ох, мне та-а-ак хочется пить! Хороший охлаждённый Yellow Potion сейчас был бы как раз~
+Let me treat you to a Yellow Potion.	Позвольте угостить вас Yellow Potion.
+What, you expect me to give you one?!	Что, ждёте, что я вам его дам?!
+Ah, thank you so much. I'm so glad to have met a friendly person like yourself.	Ах, огромное спасибо. Я так рада, что встретила такого приветливого человека, как вы.
+^3355FF*Gulp, gulp*^000000	^3355FF*Глоть, глоть*^000000
+Hyaaaaaa~~!!!	Я-а-а-а-а~~!!!
+It's so cold!! Thank you~~~	Какой холодный!! Спасибо~~~
+It's really hot, isn't it~?	Правда жарко, да~?
+You should wear your hat...	Вам стоит надеть шляпу...
+Yeah~ it's really hot....	Да~ правда жарко....
+I have	В моей комнате есть
+^0000FFSunday Hat^000000,	^0000FFSunday Hat^000000,
+^0000FFMage Hat^000000 and...	^0000FFMage Hat^000000 и...
+^0000FFMagician Hat^000000 and more in my room.	^0000FFMagician Hat^000000 и другие.
+I brought these hats so I can sell them and use the money for my vacation here, but now it looks like I have to wear one~	Я привезла эти шляпы, чтобы продать их и потратить деньги на отдых здесь, но теперь, похоже, придётся одну надеть~
+Sunday Hat!!?	Sunday Hat!!?
+Mage Hat?!?	Mage Hat?!?
+Magician Hat??!??	Magician Hat??!??
+Oh? Didn't you know? I'm a hat merchant. Didn't I tell you that before?	О? Вы не знали? Я торгую шляпами. Разве я вам не говорила?
+Hmm, I guess I didn't. I apologize. Ooh! You know what, I could make you a Sunday Hat~!	Хм, наверное, не говорила. Простите. О! Знаете что, я могу сделать вам Sunday Hat~!
+I'd need...	Мне понадобится...
+^0000FF250 Fabric^000000	^0000FF250 Fabric^000000
+^0000FF1 Slotted Hat^000000	^0000FF1 Slotted Hat^000000
+^0000FF1 Slotted Cap^000000	^0000FF1 Slotted Cap^000000
+^0000FF600 Soft feather^000000	^0000FF600 Soft feather^000000
+What?!? 	Что?!?
+You have all the items already? If there are forged items or slotted items with monster cards, then put them into your storage.	У вас уже есть все вещи? Если есть кованые вещи или вещи со слотами и картами монстров, положите их в хранилище.
+I just want to make something for the Yellow Potion, so I won't charge you any zeny for my hat making service.	Я просто хочу что-то сделать за Yellow Potion, так что не возьму с вас zeny за изготовление шляпы.
+Oh, please do.	О, пожалуйста.
+Alrighty. Just give me a moment...	Хорошо. Минутку...
+^3355FF*Thud! Boot!*	^3355FF*Бум! Бух!*
+*Thic-Tac!*^000000	*Тик-так!*^000000
+^3355FF*Beeeeeeeh~~~*^000000	^3355FF*Би-и-и-и-и~~~*^000000
+Here it is, tee hee~	Вот, хи-хи~
+Once again, thank you for your favour. I'll see you later~	Ещё раз спасибо за вашу доброту. До встречи~
+Oh alright~	О, ладно~
+If by any chance you visit me later, I'd be more than happy to make a hat for you~	Если случайно зайдёте потом, я с радостью сделаю вам шляпу~
+Well then, see you later~	Что ж, до встречи~
+I will tell you a secret, beause you gave me the Yellow Potion~	Расскажу вам секрет, потому что вы дали мне Yellow Potion~
+I'm looking forward seeing you again~~	С нетерпением жду новой встречи~~
+Hmm, I guess I didn't. I apologize. Ooh! You know what, I could make you a Mage Hat!	Хм, наверное, не говорила. Простите. О! Знаете что, я могу сделать вам Mage Hat!
+^0000FF1 Wizard Hat^000000	^0000FF1 Wizard Hat^000000
+^0000FF400 Dragon Scale^000000	^0000FF400 Dragon Scale^000000
+^0000FF50 Mould Powder^000000	^0000FF50 Mould Powder^000000
+^0000FF1 Elder Wilow Card^000000	^0000FF1 Elder Wilow Card^000000
+I just want to make something nice for you, so I won't charge you any zeny for my hat making service.	Я просто хочу сделать для вас что-то хорошее, так что не возьму с вас zeny за изготовление шляпы.
+How about that?	Как вам?
+Do you like it?	Нравится?
+Hmm, I guess I didn't. I apologize. Ooh! You know what, I could make you a Magician Hat!	Хм, наверное, не говорила. Простите. О! Знаете что, я могу сделать вам Magician Hat!
+^0000FF450 Ancient Lips^000000	^0000FF450 Ancient Lips^000000
+^0000FF1200 Solid Shell^000000	^0000FF1200 Solid Shell^000000
+You have all the items already?	У вас уже есть все вещи?
+If there are forged items or slotted items with monster cards, then put them into your storage.	Если есть кованые вещи или вещи со слотами и картами монстров, положите их в хранилище.
+Please do	Пожалуйста
+No thanks	Нет, спасибо
+Well, the hats I have with me are for my customers. If I use them for myself, I'll have nothing to sell...	Ну, шляпы, что у меня с собой, — для клиентов. Если я буду пользоваться ими сама, мне нечего будет продавать...
+I want to make something special for you because you showed me such kindness, but I don't have anything like that right now.	Я хочу сделать для вас что-то особенное, потому что вы были так добры ко мне, но сейчас у меня ничего такого нет.
+I think I can make a special item from the items you already have.	Думаю, я могу сделать особую вещь из тех вещей, что у вас уже есть.
+If there are any forged items or slotted items with monster cards, then put them into your Kafra storage.	Если есть кованые вещи или вещи со слотами и картами монстров, положите их в хранилище Kafra.
+Heh heh...	Хе-хе...
+I think I'll make you a Hat of the Sun God~	Думаю, я сделаю вам Hat of the Sun God~
+See! Here it is!!	Видите! Вот она!!
+Haha, I made this quicker than the speed of light!	Ха-ха, я сделала её быстрее скорости света!
+...Or maybe I just gave you the one I already had, and took your items. Hee hee!	...А может, я просто дала вам ту, что уже была, и забрала ваши вещи. Хи-хи!
+Anyway, I justed want to give something really nice to you...	Как бы то ни было, я просто хотела подарить вам что-то действительно хорошее...
+^0000FF1 Emblem of the Sun God^000000	^0000FF1 Emblem of the Sun God^000000
+^0000FF10 Gold^000000	^0000FF10 Gold^000000
+^0000FF40 Steel^000000	^0000FF40 Steel^000000
+^0000FF50 Coal^000000	^0000FF50 Coal^000000
+^0000FF2 Oridecon^000000	^0000FF2 Oridecon^000000
+If you have these, I can make you my fantastic 'Hat of the Sun God!'	Если это у вас есть, я могу сделать вам свою чудесную «Hat of the Sun God!»
+I just want to make something really special for you, so I won't charge you any zeny to make this hat.	Я просто хочу сделать для вас что-то действительно особенное, так что не возьму с вас zeny за эту шляпу.
+Umm, I appreciate it but, I guess you just ran out of Yellow Potions?	Э-э, я благодарна, но, наверное, у вас просто закончились Yellow Potion?
+....How rude!	....Как невежливо!
+[Kinsey]	[Кинси]
+What does a man have to do to get a stiff drink around here? I mean, there are absolutely no good bars in Alberta!	Что нужно сделать, чтобы здесь выпить чего-нибудь крепкого? То есть в Alberta нет ни одного приличного бара!
+ Well, the alcohol in the pub here is second rate, but I gotta admit, it's got a great atmosphere.	 Ну, выпивка в здешнем пабе второсортная, но, должен признать, атмосфера отличная.
+In fact, this old man is always there, telling stories about Turtle Island! But we're not sure if he's been there, or if he's just that drunk.	Собственно, там всегда есть старик, который рассказывает истории о Turtle Island! Но мы не уверены, бывал ли он там или просто такой пьяный.
+^3333FF*ting!*^000000	^3333FF*дзынь!*^000000
+Sounds fun~	Звучит весело~
+Hey, your eyes just lit up right when I said 'Turtle Island!' Hmm, let me try that again.	Эй, твои глаза аж засияли, как только я сказал «Turtle Island»! Хм, попробую ещё раз.
+'Tur-tle	'Tur-tle
+Is-land.'	Is-land.'
+You must be an adventurer. It seems like you really wanna learn more about that place, huh?	Ты, наверное, искатель приключений. Похоже, ты правда хочешь больше узнать о том месте, да?
+Why don't you look around near the pub, and look for that old man? He's usually pretty drunk, and speaks nonsense, but he might have something to say to you.	Почему бы тебе не поискать того старика возле паба? Он обычно изрядно пьян и несёт чепуху, но, может, что-то тебе расскажет.
+Oh, and um, I've been in his room before. He leaves some sort of letter lying around the table that has something to do with his Turtle Island stories.	О, и э-э, я бывал в его комнате. Он держит на столе какое-то письмо, связанное с его историями о Turtle Island.
+But if he asks for you to buy him a drink, I wouldn't do it. He's got like, three extra livers or something, so he'll drink you to bankruptcy.	Но если он попросит купить ему выпивку, я бы не покупал. У него будто три запасные печени, он пропьёт тебя до банкротства.
+Yeah, I guess it's pretty cool listening to his stories. But it would be even cooler if I could hear them in a better drinking establishment.	Да, наверное, слушать его истории довольно круто. Но было бы ещё круче слушать их в лучшем питейном заведении.
+I mean, they don't even serve a 'Boogieman,' much less a 'Cobo.' It's getting harder and harder to find those fine, fine specialty drinks.	То есть здесь даже «Boogieman» не наливают, не говоря уже о «Cobo». Найти эти чудесные фирменные напитки становится всё труднее.
+[Grandpa Turtle]	[Дедушка Черепаха]
+Ooog...	У-у-ух...
+So dizzy...	Как кружится голова...
+There isn't one decent drinking establishment in all of Alberta! But then again, why did I drink so much? Hmm...	Во всей Alberta нет ни одного приличного питейного заведения! Но, с другой стороны, зачем я столько пил? Хм...
+Tell me about Turtle Island	Расскажи мне о Turtle Island
+How can I get there?	Как туда добраться?
+Stop talking	Хватит болтать
+Turtle Island?	Turtle Island?
+Well, there's a lot of folklore about that place. Some folk say that there's a mountain of treasure there.	Что ж, о том месте много легенд. Некоторые говорят, что там гора сокровищ.
+Others folk say a potion that can prolong your lifespan can be found somewhere in Turtle Island. But nobody really knows for sure.	Другие говорят, что где-то на Turtle Island можно найти зелье, продлевающее жизнь. Но наверняка никто не знает.
+But I'm sure that Turtle Island does exist, and that something wonderful can be found there.	Но я уверен, что Turtle Island существует и что там можно найти что-то чудесное.
+But only someone with a good heart that's eager for adventure should be able to go to that kind of place.	Но попасть в такое место должен лишь тот, у кого доброе сердце и кто жаждет приключений.
+Tell me more, old man!	Расскажи больше, старик!
+Ha ha ha~!	Ха-ха-ха~!
+I like the shine in your eye, my boy! I can see a little bit of myself in those eyes. Yes...	Мне нравится блеск в твоих глазах, мальчик! Я вижу в них немного себя. Да...
+No use hiding the glint in your eyes, my dear! It's adventure you wish for, that much I can tell...	Не стоит прятать блеск в глазах, дорогая! Ты жаждешь приключений, это я вижу...
+Have you heard of a man named ^3355FFJornadan Niliria^000000? He, and a group of ten other men actually found Turtle Island!	Ты слышал о человеке по имени ^3355FFЙорнадан Нилирия^000000? Он с группой из десяти других мужчин действительно нашёл Turtle Island!
+^3355FFJornadan Niliria^000000 was a man of strength and conviction. He and his crew gathered every clue they could about Turtle Island.	^3355FFЙорнадан Нилирия^000000 был сильным и убеждённым человеком. Он и его команда собрали все возможные подсказки о Turtle Island.
+Even after learning all that they could, much of their voyage relied on their hope and faith that the Turtle Island legend was true...	Даже узнав всё, что могли, в своём путешествии они в основном полагались на надежду и веру, что легенда о Turtle Island правдива...
+After a long, arduous journey, their efforts were rewarded, and they landed on Turtle Island!	После долгого, изнурительного путешествия их усилия вознаградились, и они высадились на Turtle Island!
+However, it gets more complicated after that. I hear Niliria's crew had great difficulty getting back home for some reason.	Однако дальше всё усложняется. Я слышал, что команде Нилирии почему-то было очень трудно вернуться домой.
+If you want to learn more, why don't you go to the eastern end of the Alberta port? There's a scholar there that knows more of this story.	Если хочешь узнать больше, почему бы не пойти на восточный край порта Alberta? Там есть учёный, который знает больше об этой истории.
+He could probably shed more light on the subject of Turtle Island's legend.	Он, наверное, сможет больше рассказать о легенде Turtle Island.
+Ah, one more thing! Look around that scholar and you should find his ^3355FFJournal^000000. I promise that it will be an interesting read.	А, ещё одно! Поищи возле того учёного — должен найти его ^3355FFЖурнал^000000. Обещаю, читать будет интересно.
+The fire of youth!	Огонь молодости!
+When the winds die, may your dreams fill your sails~ Good luck to you!	Когда ветер стихнет, пусть твои мечты наполнят паруса~ Удачи тебе!
+Grrrr...!	Гррр...!
+I may not know much, but I won't talk to anyone motivated solely by greed. Go home!	Может, я и немного знаю, но не буду говорить с тем, кем движет одна жадность. Иди домой!
+If you go to eastern side of the Alberta port, you should find an old ferryboatman.	Если пойдёшь на восточную сторону порта Alberta, должен найти старого перевозчика.
+His name is ^3355FFGotanblue^000000. I believe he may know a way to Turtle Island. Heh heh, good luck~	Его зовут ^3355FFГотанблю^000000. Думаю, он может знать путь на Turtle Island. Хе-хе, удачи~
+Turtle Island...?	Turtle Island...?
+My, that place is difficult to find and even more difficult to travel to. You're sure you want to go? I would love to give you some advice, but I feel so dizzy after drinking so much...	Ох, то место трудно найти, а добраться туда ещё труднее. Ты уверен, что хочешь туда? Я бы с удовольствием дал тебе совет, но у меня так кружится голова после стольких рюмок...
+Ho ho ho...	Хо-хо-хо...
+Why don't you talk to a chubby little sailor I know named ^3355FFGotanblue^000000. You can find him loitering on one of the Alberta ports.	Почему бы тебе не поговорить с одним знакомым пухленьким моряком по имени ^3355FFГотанблю^000000. Его можно найти, когда он слоняется в одном из портов Alberta.
+Tell him that I sent you, and he may tell you more about Turtle Island. He may even know how to get there~	Скажи ему, что тебя прислал я, и он, может, расскажет больше о Turtle Island. Может, даже знает, как туда добраться~
+Well, then...	Что ж...
+Good luck~	Удачи~
+Even at this age...	Даже в таком возрасте...
+I don't understand	Не понимаю,
+how I can drink so much...	как я могу столько пить...
+[Gotanblue]	[Готанблю]
+Heh...	Хе...
+Your eyes...	Твои глаза...
+I can tell you're curious about Turtle Island. I guess you must have been talking to that drunken old man!	Вижу, тебе интересен Turtle Island. Наверное, ты говорил с тем пьяным стариком!
+Do you know about Turtle Island?	Ты знаешь о Turtle Island?
+Well, first I think it's fair to warn you that Turtle Island took the lives of my buddies. That's right, I was part of ^3355FFJornadan Niliria^000000's crew.	Что ж, сначала, думаю, честно предупредить: Turtle Island забрал жизни моих товарищей. Да, я был в команде ^3355FFЙорнадана Нилирии^000000.
+We wanted to find out if the legends about that island were true, so we left everything behind to learn the truth.	Мы хотели выяснить, правдивы ли легенды о том острове, так что бросили всё, чтобы узнать правду.
+Jornadan Niliria was one of the greatest treasure hunters ever, and he gathered men for his crew from around the globe. I'm proud to say that each member of our crew was the best in his field.	Йорнадан Нилирия был одним из величайших охотников за сокровищами, и он набирал людей в команду со всего мира. С гордостью говорю, что каждый в нашей команде был лучшим в своём деле.
+I happened to be the best at navigating. I was only twenty, but I was still invited to his team. It was such an honor to be accepted as an equal amongst these great men.	Я оказался лучшим в навигации. Мне было всего двадцать, но меня всё равно пригласили в команду. Было такой честью стать равным среди этих великих людей.
+Anyway, our biggest clue about Turtle Island's location hinted that it was near Alberta, so our voyage began from here.	Как бы то ни было, наша главная подсказка о местонахождении Turtle Island указывала, что он возле Alberta, так что наше путешествие началось отсюда.
+We sailed day and night, drifting for weeks, until one day, we were surrounded by an incredibly thick fog. We had no idea of which direction we were going and the mist wouldn't clear.	Мы плыли день и ночь, дрейфовали неделями, пока однажды нас не окружил невероятно густой туман. Мы не знали, куда плывём, а туман не рассеивался.
+But none of us had any regrets and we just kept moving onward. There would be no turning back!	Но никто из нас не жалел, и мы просто плыли дальше. Пути назад не было!
+Finally, a coral reef sudden appeared and we couldn't steer away from it. Our ship was critically damaged. But when the fog cleared, we saw that we had finally arrived at Turtle Island! It was real!	Наконец внезапно появился коралловый риф, и мы не смогли его обойти. Наш корабль был тяжело повреждён. Но когда туман рассеялся, мы увидели, что наконец прибыли на Turtle Island! Он был настоящий!
+After we made camp on shore and explored the island, we learned something quite remarkable.	Разбив лагерь на берегу и исследовав остров, мы узнали кое-что весьма примечательное.
+There was a man who had actually made it to Turtle Island before us. His records, however, never reached Rune-Midgard. He was a great swordmaster known simply as ^3355FFOne^000000.	Был человек, который на самом деле добрался до Turtle Island раньше нас. Однако его записи так и не дошли до Rune-Midgard. Это был великий мастер меча, известный просто как ^3355FFОдин^000000.
+According to his records, he had traveled alone to find Turtle Island and made it by himself. But we couldn't find any sign of him anywhere...	Согласно его записям, он отправился искать Turtle Island один и сам туда добрался. Но мы нигде не нашли ни одного его следа...
+As we explored Turtle Island further, we learned that not only was it abundant with treasure, but that it also held an item of great interest.	Исследуя Turtle Island дальше, мы узнали, что он не только богат сокровищами, но и хранит вещь чрезвычайной ценности.
+From the first explorer's record, some kind of amazing ^3355FFjewel fragment^000000 was mentioned.	В записях первого исследователя упоминался какой-то удивительный ^3355FFосколок драгоценного камня^000000.
+He had traveled to Turtle Island with the purpose of discovering secrets to the sword arts, and stumbled upon a jewel he claimed was the most beautiful in the world.	Он отправился на Turtle Island, чтобы открыть тайны искусства меча, и наткнулся на камень, который назвал самым красивым в мире.
+By the ^3355FFOne^000000's records, we were able to thoroughly explore all to be seen on Turtle Island. However...	По записям ^3355FFОдного^000000 мы смогли тщательно исследовать всё, что есть на Turtle Island. Однако...
+Even after months of searching, we could never find a trace of the jewel fragment. Eventually, we had to give up on our search.	Даже после месяцев поисков мы так и не нашли следа осколка камня. В итоге нам пришлось бросить поиски.
+Finally, we packed our things to leave the island. But then, as we were traveling at sea, we encountered a thick, blinding fog once again.	Наконец мы собрали вещи, чтобы покинуть остров. Но потом, в море, мы снова попали в густой, слепящий туман.
+We spent a month trying to steer through that mist. When we finally sailed out of that mist, we saw that we had arrived at the other side of Turtle Island!	Месяц мы пытались пробиться сквозь тот туман. Когда наконец выбрались из него, увидели, что приплыли к другой стороне Turtle Island!
+Our spirits were crushed!! We tried again and again to leave that place, and spent nearly a year trying to leave but we kept winding up at Turtle Island's shores.	Мы пали духом!! Мы снова и снова пытались покинуть то место, потратили почти год, но каждый раз оказывались у берегов Turtle Island.
+As we struggled with the fog, we lost our comrades one by one. In the end, Jornadan, the drunken old man you met, and myself were the only ones who were able to return home to Alberta.	Борясь с туманом, мы теряли товарищей одного за другим. В итоге только Йорнадан, тот пьяный старик, которого ты встретил, и я смогли вернуться домой, в Alberta.
+We were the only ones who did not give in to despair, and doggedly held onto our hopes. Still, it was by pure luck that we found a way back to Rune-Midgard.	Только мы не поддались отчаянию и упорно держались за надежду. И всё же мы нашли путь обратно в Rune-Midgard чистой случайностью.
+Well, that's my story. You know, if you want to learn more about Turtle Island, why don't you speak to the scholar on the eastern port of Alberta?	Что ж, это моя история. Знаешь, если хочешь узнать больше о Turtle Island, почему бы не поговорить с учёным в восточном порту Alberta?
+I'm sure he can tell give you details that even I wouldn't be able to provide...	Уверен, он расскажет тебе подробности, которых даже я не знаю...
+After my story of Turtle Island, you're still not afraid of going? I'm impressed! Alright then...	После моей истории о Turtle Island ты всё ещё не боишься туда идти? Впечатляешь! Что ж...
+If you wish for me to guide you there, I will charge you 10,000 zeny. I'm the only navigator that can guide you there and back safely.	Если хочешь, чтобы я тебя туда провёл, возьму 10,000 zeny. Я единственный штурман, который может безопасно провести тебя туда и обратно.
+Turtle island -> 10000 zeny	Turtle island -> 10000 zeny
+Alright!!	Ладно!!
+You've made your choice! With my experience, we will arrive without fail! I appreciate your spirit!	Ты сделал выбор! С моим опытом мы непременно приплывём! Ценю твой пыл!
+^3355FF*Choo Choo*^000000	^3355FF*Ту-ту*^000000
+Sorry, but you don't have enough zeny. I hope you understand that I can let my expertise and experience be undervalued...	Прости, но тебе не хватает zeny. Надеюсь, ты понимаешь, что я не могу позволить недооценивать своё мастерство и опыт...
+Well, if the spirit of adventure should happen to grab you, I will be here waiting.	Что ж, если тебя охватит дух приключений, я буду ждать здесь.
+Come back whenever you feel you're ready to hear my story, will you?	Возвращайся, когда будешь готов услышать мою историю, ладно?
+Ahhhh...!	А-а-ах...!
+Just look at that ocean! It covers the earth as far as the eye can see. Tell me that's not one of the most beautiful things you've ever seen...	Ты только взгляни на тот океан! Он покрывает землю, насколько хватает глаз. Скажи, разве это не одно из прекраснейших зрелищ, которые ты видел...
+Do you want	Хочешь
+to return	вернуться
+Go to Alberta	Отправиться в Alberta
+I certainly hope you've found what you were looking for. Alright, I guess there's always a time for an adventurer to return home...	Надеюсь, ты нашёл то, что искал. Что ж, наверное, для искателя приключений всегда наступает время возвращаться домой...
+^3355FF* Choo Choo *^000000	^3355FF* Ту-ту *^000000
+[Jornadan Niliria]	[Йорнадан Нилирия]
+Every single place	У каждого места
+has its own unique	свои неповторимые
+smells, sights and sounds.	запахи, виды и звуки.
+Even the great, ever expanding sky that's shared by all the peoples of the earth looks strange when you're in a new and foreign land.	Даже великое, бескрайнее небо, общее для всех народов земли, кажется странным, когда ты в новом, чужом краю.
+[Jornandan Niliria]	[Йорнадан Нилирия]
+Just like my	Как и моё
+time on Turtle Island.	время на Turtle Island.
+Hah Hah Hah~	Ха-ха-ха~
+About Turtle island	О Turtle island
+You're Jornadan Niliria?!	Вы — Йорнадан Нилирия?!
+Turtle...	Turtle...
+Island...	Island...
+It's almost silly, but Turtle Island was named simply because it's shaped just like a turtle.	Это почти смешно, но Turtle Island назвали так просто потому, что он имеет форму черепахи.
+Now, Turtle Island is surrounded by a dense fog. When we were first stuck in it, a lot of us believed it was the result of a curse, or some kind of magic.	Итак, Turtle Island окружён густым туманом. Когда мы впервые в нём застряли, многие из нас верили, что это последствие проклятия или какой-то магии.
+But in actuality, the fog is the result of a natural phenomenon. It's created by a waterfall inside a cave located on Turtle Island's coast.	Но на самом деле туман — природное явление. Его создаёт водопад в пещере на побережье Turtle Island.
+Once you attain understanding, the truth becomes so simple. I guess confusion and fear is the fog that clouds your judgment, your path on life.	Как только понимаешь, правда становится такой простой. Наверное, смятение и страх — это туман, затмевающий твоё суждение, твой жизненный путь.
+Believe it or not, I too used to fear the dangers of Turtle Island. But now that I understand most of its secrets, I look at my experiences at Turtle Island with fondness.	Хочешь верь, хочешь нет, я тоже когда-то боялся опасностей Turtle Island. Но теперь, когда я понимаю большинство его тайн, вспоминаю свои приключения на Turtle Island с теплотой.
+Still, there is one thing I haven't yet uncovered. The ^3355FFunknown jewel fragment^000000.	И всё же есть одна вещь, которую я ещё не раскрыл. ^3355FFНеизвестный осколок драгоценного камня^000000.
+So, until I find it, I'll keep researching and learn as much as I can until I do. Ha ha ha ha~!	Так что пока не найду его, я буду исследовать и узнавать как можно больше. Ха-ха-ха-ха~!
+You've heard of me?	Ты обо мне слышал?
+I suppose that you know about my treasure hunting days, and probably about Turtle Island.	Думаю, ты знаешь о моих днях охотника за сокровищами и, наверное, о Turtle Island.
+Well, as you can see, I'm a little older now. These old bones aren't what they used to be.	Что ж, как видишь, я немного постарел. Эти старые кости уже не те.
+But perhaps, someday, if my research bears fruit, I'll venture out once more and seek the one treasure I've never found...	Но, может, когда-нибудь, если мои исследования принесут плоды, я ещё раз отправлюсь искать то единственное сокровище, которое так и не нашёл...
+When you want to discover the truth, never give in to despair. If you never give up your search, the answer will come to you.	Когда хочешь узнать правду, никогда не поддавайся отчаянию. Если никогда не бросишь поиски, ответ придёт к тебе.
+By the way, I'm pretty hungry. Why doesn't Alberta have any good restaurants?! I hear they have good dimsum in Kunlun...	Кстати, я довольно голоден. Почему в Alberta нет хороших ресторанов?! Говорят, в Kunlun хорошие димсамы...
+[Explorer's Letter]	[Письмо исследователя]
+- O / X / XOVX -	- O / X / XOVX -
+If you find this letter, please don't disregard what you have read.	Если найдёте это письмо, пожалуйста, не пренебрегайте прочитанным.
+Although we have found Turtle Island, it seems our expedition will fail.	Хоть мы и нашли Turtle Island, похоже, наша экспедиция потерпит неудачу.
+Only half of our crew is left, and we only have enough food for ten more days. Our condition is truly grave.	От нашей команды осталась половина, а еды хватит лишь на десять дней. Наше положение действительно тяжёлое.
+This damn island must be cursed. There's nothing to eat and we're so close to starving!	Этот проклятый остров, наверное, проклят. Здесь нечего есть, и мы на грани голода!
+If we don't get help or find Alberta soon...	Если нам скоро не помогут или мы не найдём Alberta...
+We'll...	Мы...
+[Voyage log]	[Судовой журнал]
+03:20 am	03:20 ночи
+There's no light from the stars tonight, and we can't even see a hundred meters ahead of us. The men seem to feel something bad in the air.	Сегодня звёзды не светят, и мы не видим даже на сотню метров вперёд. Люди, кажется, чувствуют что-то недоброе в воздухе.
+[Voyage Log]	[Судовой журнал]
+The faces of my comrades betrayed their fears. They couldn't manage to sleep last night. I hope we will see sunrise soon...	Лица товарищей выдавали их страх. Прошлой ночью они не смогли уснуть. Надеюсь, скоро увидим рассвет...
+5 minutes ago, our comrade, Cooker, was killed when the mast suddenly cracked and fell on his head.	5 минут назад погиб наш товарищ Кукер, когда мачта вдруг треснула и упала ему на голову.
+The estimated time of death is 04:07. The mast broke due to the shock of the ship hitting a reef. The left side of the deck also suffered from serious damage.	Примерное время смерти — 04:07. Мачта сломалась от удара корабля о риф. Левая сторона палубы тоже получила серьёзные повреждения.
+While two of our workers were fixing the bottom of the deck, they were attacked by monsters that had snuck through cracks in the deck.	Пока двое наших рабочих чинили низ палубы, на них напали монстры, пролезшие сквозь щели в палубе.
+These two were lost in the attack. The estimated time of death was 04:32. Fortunately, we are able to stay afloat, but we must hurry and find land.	Эти двое погибли во время нападения. Примерное время смерти — 04:32. К счастью, мы держимся на плаву, но должны спешить и найти землю.
+From the damage to the deck, we've lost 30% of our supplies. At this rate, we'll run out of food soon.	Из-за повреждения палубы мы потеряли 30% припасов. Такими темпами еда скоро закончится.
+There seem to be more and more reefs to steer around, and they are growing larger as we travel. I wonder if we'll find land soon...	Рифов, которые нужно обходить, всё больше, и они всё крупнее. Интересно, скоро ли мы найдём землю...
+Written by	Написал
+Captain Jornadan Niliria	Капитан Йорнадан Нилирия
+^3355FFThe paper is torn and seaweed and mold are stuck to the paper. It seems this log is in very poor condition...^000000	^3355FFБумага порвана, к ней прилипли водоросли и плесень. Похоже, этот журнал в очень плохом состоянии...^000000
+^3355FFThere is a banana leaf between some of the pages. Here is what is written.^000000	^3355FFМежду страницами лежит банановый лист. Вот что написано.^000000
+O / X date	O / X число
+Just after we arrived on Turtle Island, we frantically searched all over for food.	Едва прибыв на Turtle Island, мы лихорадочно искали еду повсюду.
+It was so bad, that you could see the bones through our skin.	Было так плохо, что сквозь кожу просвечивали кости.
+X / X date	X / X число
+We found some kind of fruit to eat! It's covered in some sort of yellow skin and looks like a banana!	Мы нашли какой-то плод, который можно есть! Он покрыт какой-то жёлтой кожурой и похож на банан!
+XO / X date	XO / X число
+Well, it wasn't exactly like the bananas we have in Rune-Midgard, but it was very similar.	Ну, он был не совсем такой, как бананы в Rune-Midgard, но очень похож.
+O / O date	O / O число
+In the middle of the night, one of the men reported that he felt sick after eating the food.	Посреди ночи один из людей сообщил, что ему стало плохо после еды.
+OO / O date	OO / O число
+Another crew member, Berot Berot, was also found to have severe indigestion.	У другого члена команды, Берота Берота, тоже обнаружили тяжёлое расстройство пищеварения.
+It's now becoming very clear that the food we have been eating contains some kind of poison.	Теперь становится очень ясно, что еда, которую мы ели, содержит какой-то яд.
+XO / O date	XO / O число
+The third person to experience indigestion passed away today. We are all very worried.	Третий, у кого было расстройство пищеварения, сегодня умер. Мы все очень встревожены.
+Our suspicions were confirmed when we found that the animals on Turtle Island wouldn't eat the bananas we found.	Наши подозрения подтвердились, когда мы увидели, что животные на Turtle Island не едят найденные нами бананы.
+OX / O date	OX / O число
+We decided to seal away this poisonous fruit, but learned that it didn't rot, not even after we removed the skin.	Мы решили спрятать этот ядовитый плод, но выяснили, что он не гниёт, даже если снять кожуру.
+We have no idea why it's harmful to eat, or why it never perishes, but it be of some medical or scientific interest.	Мы не знаем, почему его вредно есть или почему он никогда не портится, но он может иметь медицинскую или научную ценность.
+In the meantime, we've decided to bury this fruit until we can get back to Alberta.	Тем временем мы решили закопать этот плод, пока не вернёмся в Alberta.
+^FF3355tur_dun01^000000	^FF3355tur_dun01^000000
+^FF3355X : 160 , Y : 81^000000	^FF3355X : 160 , Y : 81^000000
+^3355FFIn the Voyage log is a thin key marked with a skull. You've taken this Skull key, as it may be of some use later.^000000	^3355FFВ Судовом журнале тонкий ключ с отметкой черепа. Ты взял этот Ключ-череп, потому что он может пригодиться позже.^000000
+^3355FFYou notice a page with a stamp shaped like a bird's foot. The black ink smells sort of like fruit.^000000	^3355FFТы замечаешь страницу с печатью в форме птичьей лапки. Чёрные чернила пахнут чем-то фруктовым.^000000
+X / OO date	X / OO число
+We've found evidence that other people were here, and that we are not the first to find Turtle Island.	Мы нашли доказательства, что здесь были другие люди и что мы не первые нашли Turtle Island.
+There was at least one person who made it here before us. Hopefully, his records are on the island somewhere.	По крайней мере один человек добрался сюда раньше нас. Надеюсь, его записи где-то на острове.
+Starting tomorrow, we will begin searching for these hidden records.	С завтрашнего дня начнём искать эти скрытые записи.
+O / OO date	O / OO число
+We are having difficulty trying to find any records. Is it possible that the first people here wrote nothing of their journey?	Нам трудно найти хоть какие-то записи. Неужели первые люди здесь ничего не написали о своём путешествии?
+XO / OO date	XO / OO число
+We finally found the records we have been searching for.	Мы наконец нашли записи, которые искали.
+His notes were so hard to find because only one man, rather than a whole team, came to Turtle Island before us!	Его заметки было так трудно найти, потому что до нас на Turtle Island прибыл лишь один человек, а не целая команда!
+This man was a swordsman simply known as 'One.' His records tell much about what can be found on Turtle Island.	Этот человек был мечником, известным просто как «Один». Его записи многое рассказывают о том, что можно найти на Turtle Island.
+His records were written on animals skin, but they were durable and still easy to read after all this time.	Его записи написаны на шкурах животных, но они были прочны и всё ещё легко читались спустя столько времени.
+According to his notes, Turtle Island consists of 4 levels. Although there are no people here, but there are many traps and devices which operate through a mysterious force.	Согласно его заметкам, Turtle Island состоит из 4 уровней. Хотя людей здесь нет, здесь много ловушек и устройств, работающих благодаря загадочной силе.
+Still, it is certain that something has some control over Turtle Island.	И всё же несомненно, что что-то управляет Turtle Island.
+To keep this record safe, our crew has decided to hide this valuable record on the second level of Turtle Island.	Чтобы сохранить эти записи, наша команда решила спрятать эту ценную запись на втором уровне Turtle Island.
+Search here...	Ищите здесь...
+^FF3355tur_dun02^000000	^FF3355tur_dun02^000000
+^FF3355X : 132 , Y : 251^000000	^FF3355X : 132 , Y : 251^000000
+^3355FFThere is a picture of a tree in which there is a small keyhole clearly shown under the roots.^000000	^3355FFЗдесь изображено дерево, под корнями которого чётко видна маленькая замочная скважина.^000000
+^3355FFYou've gained^000000	^3355FFТы получил^000000
+^3355FFthe Roots key.^000000	^3355FFКлюч-корень.^000000
+^3355FFThese pages of this log are soiled with mud, and some of them are missing.^000000	^3355FFЭти страницы журнала испачканы грязью, некоторых не хватает.^000000
+O / XX date	O / XX число
+The greatest treasure of Turtle Island, the likes of which have never been seen, is hidden, sealed in some secret place...	Величайшее сокровище Turtle Island, которого никто никогда не видел, спрятано и запечатано в каком-то тайном месте...
+We have spent many days searching for it, but found not one trace.	Мы много дней его искали, но не нашли ни одного следа.
+In the meantime, we've collected many precious treasures. We've decided to take only some of it back home, and to leave the rest here.	Тем временем мы собрали много ценных сокровищ. Мы решили забрать домой лишь часть, а остальное оставить здесь.
+XO / XX date	XO / XX число
+We have hidden the treasure we have left behind to keep it from getting stolen.	Мы спрятали оставленное сокровище, чтобы его не украли.
+It is somewhere on the fourth level, the bottom of the island. The treasure is sealed in a box that is a relic from an ancient culture.	Оно где-то на четвёртом уровне, на дне острова. Сокровище запечатано в сундуке — реликвии древней культуры.
+However, the technology of this treasure box is very sophisticated, and it won't be easy to open by force.	Однако технология этого сундука очень сложна, и силой его открыть будет нелегко.
+^FF3355X : 203 , Y : 155^000000	^FF3355X : 203 , Y : 155^000000
+^3355FFYou find three small holes under the turtle stone. Within one of these holes is a thin key.^000000	^3355FFПод черепашьим камнем ты находишь три маленьких отверстия. В одном из них тонкий ключ.^000000
+^3355FFYou've gained ^000000	^3355FFТы получил ^000000
+^3355FFthe Security key^000000	^3355FFКлюч Безопасности^000000
+^3355FFYou've closed the voyage log.^000000	^3355FFТы закрыл судовой журнал.^000000
+^3355FFUnder the stone^000000	^3355FFПод камнем^000000
+^3355FFis a tiny key hole^000000	^3355FFкрошечная замочная скважина^000000
+^3355FFwith a skull mark.^000000	^3355FFс отметкой черепа.^000000
+^3355FFYou used the Skull key^000000	^3355FFТы вставил Ключ-череп^000000
+^3355FFin that key hole.^000000	^3355FFв ту замочную скважину.^000000
+^3355FF*Click! Click!*^000000	^3355FF*Щёлк! Щёлк!*^000000
+^3355FFSuddenly, the top of^000000	^3355FFВдруг верх^000000
+^3355FFthe stone opened and^000000	^3355FFкамня открылся, и^000000
+^3355FFsome items popped out!!^000000	^3355FFоттуда выскочили вещи!!^000000
+^3355FF5 Banana Juice^000000	^3355FF5 Banana Juice^000000
+^3355FF5 Banana^000000	^3355FF5 Banana^000000
+^3355FF5 Banana and^000000	^3355FF5 Banana и^000000
+^3355FFIt is a frightening^000000	^3355FFЭто жуткая^000000
+^3355FFstone tomb with a^000000	^3355FFкаменная гробница с^000000
+^3355FFhorrible skull on it.^000000	^3355FFужасным черепом.^000000
+^3355FFUnder the tree roots^000000	^3355FFПод корнями дерева^000000
+^3355FFmarked with a root insignia.^000000	^3355FFотметка в форме корня.^000000
+^3355FFYou used the Roots key^000000	^3355FFТы вставил Ключ-корень^000000
+^3355FF*Swishy swashy!*^000000	^3355FF*Шурх-шурх!*^000000
+^3355FFBetween the roots^000000	^3355FFМежду корнями^000000
+^3355FFa little door opens,^000000	^3355FFоткрывается маленькая дверца,^000000
+^3355FFrevealing an^000000	^3355FFа за ней^000000
+^3355FFold scroll.^000000	^3355FFстарый свиток.^000000
+[Old scroll]	[Старый свиток]
+^FF3355Following the^000000	^FF3355Следуя^000000
+^FF3355legend from^000000	^FF3355легенде^000000
+^FF3355my village,^000000	^FF3355моей деревни,^000000
+^FF3355I've come^000000	^FF3355я пришёл,^000000
+^FF3355to improve my^000000	^FF3355чтобы усовершенствовать^000000
+^FF3355swordmanship...^000000	^FF3355владение мечом...^000000
+^FF3355Only one who^000000	^FF3355Лишь тот, кто^000000
+^FF3355cuts the shell^000000	^FF3355разрубит панцирь^000000
+^FF3355of a turtle^000000	^FF3355черепахи,^000000
+^FF3355can become a^000000	^FF3355может стать^000000
+^FF3355grand master^000000	^FF3355великим мастером^000000
+^FF3355of the sword...^000000	^FF3355меча...^000000
+^FF3355To fufill this^000000	^FF3355Чтобы исполнить^000000
+^FF3355legend, I have^000000	^FF3355эту легенду, я^000000
+^FF3355come. I, 'One,'^000000	^FF3355пришёл. Я, «Один»,^000000
+^FF3355will cut the^000000	^FF3355разрублю^000000
+^FF3355turtle's shell!!^000000	^FF3355панцирь черепахи!!^000000
+^FF3355Go...^000000	^FF3355Иди...^000000
+^FF3355X : 46 , Y : 125^000000	^FF3355X : 46 , Y : 125^000000
+^3355FFInside the pile of turtle^000000	^3355FFВ куче черепашьих^000000
+^3355FFcrystals, a scroll is hidden.^000000	^3355FFкристаллов спрятан свиток.^000000
+^3355FFYou've gained a^000000	^3355FFТы получил^000000
+^3355FFTurtle Crystal key.^000000	^3355FFКлюч Черепашьего Кристалла.^000000
+^3355FFThere are old,^000000	^3355FFЗдесь старые,^000000
+^3355FFthick tree roots^000000	^3355FFтолстые корни,^000000
+^3355FFanchored into^000000	^3355FFвросшие^000000
+^3355FFthe ground here.^000000	^3355FFв землю.^000000
+^3355FFAmong the Turtle Crystals,^000000	^3355FFСреди Черепашьих Кристаллов^000000
+^3355FFyou find a strange key hole.^000000	^3355FFты находишь странную замочную скважину.^000000
+^3355FFYou use the	^3355FFТы вставляешь
+Turtle crystal key	Ключ Черепашьего Кристалла
+in the key hole.^000000	в замочную скважину.^000000
+^3355FFBetween the crystals,000000	^3355FFМежду кристаллами,000000
+^3355FFa small crystal plate^000000	^3355FFмаленькая хрустальная пластина,^000000
+^3355FFin which a message^000000	^3355FFна которой^000000
+^3355FFin engraved.^000000	^3355FFвыгравировано послание.^000000
+[Crystal Plate]	[Хрустальная Пластина]
+^3355AAI, the swordsman,^000000	^3355AAЯ, мечник^000000
+^3355AA'One,' has succeeded.^000000	^3355AA«Один», добился успеха.^000000
+^3355AAI've cut the turtle's shell.^000000	^3355AAЯ разрубил панцирь черепахи.^000000
+^3355AANow I shall try to^000000	^3355AAТеперь я попробую^000000
+^3355AAcut turtle crystal.^000000	^3355AAразрубить черепаший кристалл.^000000
+^3355AAThe surface of turtle^000000	^3355AAПоверхность черепашьего^000000
+^3355AAcrystal is so rough and^000000	^3355AAкристалла такая шершавая и^000000
+^3355AAirregular. I'll need^000000	^3355AAнеровная. Мне нужно^000000
+^3355AAto sharpen my skills.^000000	^3355AAотточить мастерство.^000000
+^3355AAIt's going to be tough,^000000	^3355AAБудет трудно,^000000
+^3355AAbut I will succeed...^000000	^3355AAно я добьюсь успеха...^000000
+[Crystal plate]	[Хрустальная пластина]
+^3355AAGo 5 steps east,^000000	^3355AAСделай 5 шагов на восток,^000000
+^3355AA30 steps south^000000	^3355AA30 шагов на юг^000000
+^3355AAand 5 steps around^000000	^3355AAи 5 шагов вокруг^000000
+^3355AAthe turtle pillar.^000000	^3355AAчерепашьего столба.^000000
+^3355AAThere you will find^000000	^3355AAТам ты найдёшь^000000
+^3355AAthe end of sword art.^000000	^3355AAвершину искусства меча.^000000
+^3355FFAt the edge of the crystal^000000	^3355FFНа краю хрустальной^000000
+^3355FFplate, is a long key.^000000	^3355FFпластины — длинный ключ.^000000
+^3355FFYou've gained the^000000	^3355FFТы получил^000000
+^3355FFTurtle Pillar key.^000000	^3355FFКлюч Черепашьего Столба.^000000
+^3355FFThere are so many Turtle^000000	^3355FFЗдесь так много Черепашьих^000000
+^3355FFCrystals that can only be^000000	^3355FFКристаллов, которые можно найти^000000
+^3355FFfound on Turtle island.^000000	^3355FFтолько на Turtle island.^000000
+^3355FFAt the base of the pillar^000000	^3355FFУ основания столба^000000
+^3355FFis a tiny key hole with^000000	^3355FFкрошечная замочная скважина с^000000
+^3355FFa turtle shaped mark.^000000	^3355FFотметкой в форме черепахи.^000000
+^3355FFYou used the	^3355FFТы вставил
+Turtle Pillar key	Ключ Черепашьего Столба
+in that key hole.^000000	в ту замочную скважину.^000000
+^3355FF*Click! Crack!*^000000	^3355FF*Щёлк! Треск!*^000000
+^3355FFAt the base of the pillar,^000000	^3355FFУ основания столба^000000
+^3355FFa little door appears, and^000000	^3355FFпоявляется маленькая дверца, и^000000
+^3355FFfrom that door an engraved^000000	^3355FFиз неё выкатывается^000000
+^3355FFstone bead rolls out.^000000	^3355FFкаменная бусина с гравировкой.^000000
+[Turtle Stone Bead]	[Черепашья Каменная Бусина]
+This turtle pillar is made of the strongest material on this island.	Этот черепаший столб сделан из самого прочного материала на этом острове.
+Cutting it is impossible for even someone with legendary skills. Even if I managed to cut it, all of Turtle Island would collapse upon me.	Разрубить его невозможно даже легендарному мастеру. А если бы мне и удалось, весь Turtle Island обрушился бы на меня.
+I've developed my mental skills, and trained using materials on this island. Sharpening my mind, I now know that I can cut this pillar in two.	Я развил силу духа и тренировался с материалами этого острова. Заострив разум, я теперь знаю, что могу разрубить этот столб надвое.
+Can this be the pinnacle of swordsmanship? Of the sword arts?	Неужели это вершина владения мечом? Искусства меча?
+For this final accomplishment, I leave behind an offering.	В честь этого последнего свершения я оставляю подношение.
+I intend to offer my gratitude to the blood of the monsters I have killed, and the materials I have used in my training.	Я хочу воздать дань крови убитых мною монстров и материалам, которыми пользовался в тренировках.
+^3355FFThere are many items^000000	^3355FFПод столбом^000000
+^3355FFunder the pillar...^000000	^3355FFмного вещей...^000000
+^3355FFAnimal Gore.^000000	^3355FFAnimal Gore.^000000
+^3355FFa Red Gemstone.^000000	^3355FFa Red Gemstone.^000000
+^3355FFa Red Frame^000000	^3355FFa Red Frame^000000
+^3355FFRed Scarf.^000000	^3355FFRed Scarf.^000000
+^3355FFa Sardonyx.^000000	^3355FFa Sardonyx.^000000
+^3355FFThis Turtle Pillar^000000	^3355FFЭтот Черепаший Столб^000000
+^3355FFis just one of^000000	^3355FFлишь один из^000000
+^3355FFmany pillars.^000000	^3355FFмногих столбов.^000000
+^3355FFOr is it...?^000000	^3355FFИли нет...?^000000
+^3355FFOn top of the stone	^3355FFНа верху камня
+is a small key hole	маленькая замочная скважина
+with the turtle mark.^000000	с отметкой черепахи.^000000
+Security Key	Ключ Безопасности
+in that hole.^000000	в ту скважину.^000000
+^3355FF*Tat tat tat tat*^000000	^3355FF*Тук-тук-тук-тук*^000000
+^3355FFThe back of the stone	^3355FFЗадняя часть камня
+split into two parts	раскололась надвое,
+revealing some hidden	открыв скрытые
+words engraved inside.^000000	выгравированные внутри слова.^000000
+[Turtle Stone]	[Черепаший Камень]
+The one who dreams to be a star of serenity must first hold the comet and three rays of light as one.	Тот, кто мечтает стать звездой покоя, должен сначала соединить в одно комету и три луча света.
+You already possess the comet, so I grant you the first light...	Комета у тебя уже есть, так что дарую тебе первый свет...
+- Light of the second stage -	- Свет второго уровня -
+^FF3355B2 , X : 75 , Y : 249^000000	^FF3355B2 , X : 75 , Y : 249^000000
+^3355FFAt the bottom of the stone	^3355FFНа дне камня,
+beneath the line of words,	под строкой слов,
+rests a brilliant red bead.^000000	лежит яркая красная бусина.^000000
+^3355FFYou set the red bead to the	^3355FFТы вставляешь красную бусину в
+Security key, fitting it	Ключ Безопасности, помещая её
+within one of three tiny holes.^000000	в одно из трёх крошечных отверстий.^000000
+^3355FFIt is just a	^3355FFЭто просто
+normal turtle	обычный черепаший
+stone. But	камень. Но
+on the top	на верху
+is written	написаны
+the words,	слова
+'1st stage.'^000000	«1-й уровень».^000000
+is a small keyhole	маленькая замочная скважина
+in the keyhole.^000000	в замочную скважину.^000000
+words along the inside.^000000	слова внутри.^000000
+You already possess the comet and the first light, so I now grant you the second light.	Комета и первый свет у тебя уже есть, так что теперь дарую тебе второй свет.
+[Turtle stone]	[Черепаший камень]
+- Light of the third stage -	- Свет третьего уровня -
+^FF3355B3 . X : 118 . Y : 233^000000	^FF3355B3 . X : 118 . Y : 233^000000
+At the bottom of the stone	На дне камня
+rests a brilliant yellow bead.	лежит яркая жёлтая бусина.
+^3355FFYou set the yellow bead	^3355FFТы вставляешь жёлтую бусину
+into the Security key, fitting it	в Ключ Безопасности, помещая её
+on the top,	на верху
+the words	слова
+'2nd stage'	«2-й уровень»
+are written.^000000	написаны.^000000
+You already possess the comet, and the first two lights. The final light is now yours.	Комета и первые два света у тебя уже есть. Теперь последний свет твой.
+- Star of Serenity -	- Звезда Покоя -
+^FF3355B4 . X : 113 . Y : 178^000000	^FF3355B4 . X : 113 . Y : 178^000000
+rests a brilliant blue bead.^000000	лежит яркая синяя бусина.^000000
+^3355FFYou set the blue bead to the	^3355FFТы вставляешь синюю бусину в
+into the Security Key, fitting it	Ключ Безопасности, помещая её
+'3rd stage,'	«3-й уровень»,
+^3355FFOn top of the statue	^3355FFНа верху статуи
+^3355FFThe statue split into	^3355FFСтатуя раскололась
+two parts revealing a	надвое, открыв
+metal plate underneath.^000000	металлическую пластину под ней.^000000
+[Metal Plate]	[Металлическая Пластина]
+To the one who dreams to be a star of serenity among the people: You know hold the comet and three rays of light as one.	Тому, кто мечтает стать звездой покоя среди людей: теперь ты соединил в одно комету и три луча света.
+^3355FFYou find a small lever	^3355FFТы находишь маленький рычаг
+at the bottom of the	внизу
+metal plate. You pull	металлической пластины. Ты тянешь
+it open like a drawer.^000000	его, открывая, как ящик.^000000
+^3355FFInside the drawer,	^3355FFВ ящике
+is a Gift Box. This	Gift Box. Этот
+Gift Box is now yours.^000000	Gift Box теперь твой.^000000
+is an Old Card Album.	Old Card Album.
+It is now yours to keep.^000000	Теперь он твой.^000000
+is an Old Purple Box.	Old Purple Box.
+is a Dead Branch.	Dead Branch.
+^3355FFIt is a turtle statue	^3355FFЭто черепашья статуя
+made of ordinary turtle	из обычного черепашьего
+stone. On top of it is	камня. На ней
+the word 'Security.'^000000	слово «Безопасность».^000000
+[Takuyaka]	[Такуяка]
+Where did all my men go?!	Куда делись все мои люди?!
+This is horrible~!	Это ужасно~!
+*Whew!*	*Фух!*
+Finally, another person.	Наконец ещё один человек.
+Tell me who you are!	Скажи, кто ты!
+How dare you speak to me in that tone! Don't you know who I am?! I'm Takuyaka, leader of the Security Knights of Alberta! Kobolds and Porings quiver in fear when they hear my name...	Как ты смеешь говорить со мной таким тоном! Разве не знаешь, кто я?! Я Такуяка, командир Рыцарей Охраны Alberta! Kobold и Poring дрожат от страха, услышав моё имя...
+So tell me the truth! You came here for treasure, didn't you?! You want it all for yourself! You bastard! Now get off this island! Go, shoo!	Так что говори правду! Ты пришёл сюда за сокровищами, да?! Хочешь всё себе! Ах ты негодяй! А ну прочь с этого острова! Иди, кыш!
+Well, your name sounds better than mine. And you have more hair on your head as well. Hmmm...	Что ж, твоё имя звучит лучше моего. И волос на голове у тебя больше. Хм...
+Do you have anything to give me? You know, some food or zeny? It's not like I really need it, it's just... Oh bother. Never mind. Perhaps we'll meet later.	Есть что мне дать? Ну, какой-нибудь еды или zeny? Не то чтобы мне очень надо, просто... Ох, неважно. Забудь. Может, ещё встретимся.
+I've heard that many treasures can be found on Turtle Island. If I can take enough home, I'll be rich! Well, we're supposed to rescue lost adventurers too, but whatever. As leader, I can do whatever I want!	Я слышал, что на Turtle Island можно найти много сокровищ. Если смогу забрать домой достаточно, разбогатею! Ну, мы ещё и должны спасать заблудившихся искателей приключений, но неважно. Как командир, я могу делать что хочу!
+However, we're totally lost. Meaning we can't find any treasure or even rescue any people. Grrr...! Where are my useless soldiers! I've probably spoiled them with too much food!	Однако мы совсем заблудились. То есть не можем найти ни сокровищ, ни даже спасти кого-то. Гррр...! Где мои никчёмные солдаты! Наверное, я избаловал их слишком сытной едой!
+If you see any of them, tell them they must assemble here! Alright?!	Если увидишь кого-то из них, скажи, что они должны собраться здесь! Ясно?!
+Me? I'm Takuyaka. A tall, dark, handsome, and dashing leader, as well as a fearsome knight! I have come to save the foolish people of Alberta that have come seeking treasure on Turtle Island.	Я? Я Такуяка. Высокий, смуглый, красивый и лихой командир, а ещё грозный рыцарь! Я пришёл спасать неразумных жителей Alberta, пришедших искать сокровища на Turtle Island.
+[Mudasamu]	[Мудасаму]
+Really, now?	Правда?
+Quiet!	Тихо!
+Anyway, we came here with the purest of intents. But right when we arrived, we were attacked by monsters! Because of the confusion from all the fighting, my soldiers were scattered.	Как бы то ни было, мы пришли сюда с чистейшими намерениями. Но как только мы прибыли, на нас напали монстры! Из-за неразберихи боя мои солдаты разбежались.
+Mudasamu!	Мудасаму!
+Why is this	Почему это случается
+happening to me!!!!	со мной!!!!
+Huh...!	А...!
+Why should you	Чего ты
+be surprised,	удивляешься,
+you chubby dwarf?	пухлый карлик?
+[Scared Voice]	[Испуганный голос]
+Wh-wh-whaat?!	Ч-ч-что?!
+[Terrified Voice]	[Перепуганный голос]
+What's that noise?!	Что это за шум?!
+M-M-Mudasamu!	М-м-мудасаму!
+Protect me!	Защити меня!
+And shut up.	И замолчи.
+My name is Mudasamu...	Меня зовут Мудасаму...
+Second in command of the	Заместитель командира
+Alberta Security Knights.	Рыцарей Охраны Alberta.
+We've come here to rescue treasure hunters that might be in trouble. However, our leader is this porky specimen right next to me. So I guess I foresaw that this mission would fail.	Мы пришли спасать охотников за сокровищами, которые могли попасть в беду. Однако наш командир — этот упитанный экземпляр рядом со мной. Так что, наверное, я предвидел, что миссия провалится.
+Basically, our leader was so distracted by the idea of finding treasure himself that we've lost our men. It's bad enough that he's a fat slob, but he's a greedy slob too!	По сути, наш командир так увлёкся мыслью самому найти сокровища, что мы растеряли людей. Мало того что он толстый неряха, так ещё и жадный!
+Hey, Mudasamu!	Эй, Мудасаму!
+Are you talking	Ты обо мне
+about me?!	говоришь?!
+No, fat one,	Нет, толстяк,
+we're not	мы не
+talking about you.	о тебе.
+I better be paid	Надеюсь, мне заплатят
+overtime for	сверхурочные за
+putting up with this.	то, что я это терплю.
+Where are they?	Где они?
+Oh hey! You're an adventurer, aren't you? Do you know where my comrades are?	О, эй! Ты ведь искатель приключений, да? Знаешь, где мои товарищи?
+Sorry, I don't.	Прости, не знаю.
+Why did you come here?	Зачем вы сюда пришли?
+[Passats]	[Пассатс]
+My name is Passats, a proud Security Knight of Alberta. We've obtained some information that some people came here to seek treasure.	Меня зовут Пассатс, я гордый Рыцарь Охраны Alberta. Мы получили сведения, что сюда пришли люди искать сокровища.
+Our task here is to save people, but when we arrived on Turtle Island, we were attacked by a mob of monsters! So we all got scattered.	Наша задача здесь — спасать людей, но когда мы прибыли на Turtle Island, на нас напала толпа монстров! Так что мы все разбежались.
+Now I'm all alone. If you find anyone else in my unit, would you let them know?	Теперь я совсем один. Если найдёшь кого-то ещё из моего отряда, сообщишь им?
+Ah well...	Ну что ж...
+Well, if you happen to find anyone else in my unit, would you let them know where I am?	Что ж, если случайно найдёшь кого-то ещё из моего отряда, скажешь им, где я?
+[Passat]	[Пассат]
+Oh, and if you find our leader, kick his butt, will you? It's so fat, there's no way you can miss.	О, и если найдёшь нашего командира, дай ему пинка, ладно? Его зад такой толстый, что не промахнёшься.
+And, um...	И, э-э...
+Cheer up!	Не грусти!
+There are a lot of stories about the amazing wealth that can be found on this island. However, everyone assumed that it was impossible to find Turtle Island.	О удивительных богатствах, которые можно найти на этом острове, ходит много историй. Однако все считали, что найти Turtle Island невозможно.
+But then, the problem began when some navigator actually knew the way to Turtle Island. I think he'll take just about anybody for 10,000 zeny!	Но проблема началась, когда какой-то штурман действительно знал путь на Turtle Island. Кажется, он возит кого угодно за 10,000 zeny!
+So anyway, some of the people of Alberta have been foolishly coming here, hoping to find treasure. But of course, they can't fight monsters.	Так что некоторые из жителей Alberta неразумно приходят сюда, надеясь найти сокровища. Но, конечно, сражаться с монстрами они не умеют.
+So now we're here in order to seek out towners in trouble, and send them safely back home. Of course, now it seems that we also need rescuing...	Так что мы здесь, чтобы разыскать горожан в беде и безопасно отправить их домой. Конечно, теперь, похоже, спасать нужно и нас...
+No clue.	Понятия не имею.
+How can that be?!	Как это?!
+Oh, don't be angry. I just drank too much vodka! Before we arrived I was still unconscious and when I finally sobered up, I was here. I'm so embarrassed~	Ой, не сердись. Я просто перебрал водки! Пока мы не прибыли, я был без сознания, а когда наконец протрезвел, уже был здесь. Мне так стыдно~
+I'm a victim too~	Я тоже жертва~
+[Jayprocat]	[Джейпрокат]
+Oh? Are you a civilian? Nice to meet you. I'm a mighty Security Knight of Alberta, Jayprocat.	О? Ты гражданский? Рад знакомству. Я могучий Рыцарь Охраны Alberta, Джейпрокат.
+What is that, exactly?	А это что, собственно, такое?
+I'm not impressed.	Меня не впечатлило.
+We're supposed to protect the people of Alberta. That's our job as proud Security Knights.	Мы должны защищать жителей Alberta. Это наша работа как гордых Рыцарей Охраны.
+So when a bunch of them caught treasure fever and started coming here, we came to rescue them. Anyway, that was the plan.	Так что когда кучу из них охватила сокровищная лихорадка и они начали сюда приходить, мы пришли их спасать. По крайней мере, таков был план.
+It turns out that by some joke by fate, our leader is this pudgy guy who attracted a mob on monsters to us by noisily digging up treasure, instead of doing what we were supposed to do.	Оказалось, что по какой-то шутке судьбы нашим командиром является этот пухленький, который вместо того, что мы должны были делать, шумно копал сокровища и приманил к нам толпу монстров.
+Why wasn't Mudasamu in charge? With him as leader, I would've been home for dinner...	Почему командиром не был Мудасаму? С ним я бы уже ужинал дома...
+It's true that we pretty much messed up our current mission to save anyone here seeking for treasure, since we need rescuing now as well.	Правда в том, что мы практически провалили нынешнюю миссию спасать искателей сокровищ, потому что теперь спасать нужно и нас.
+*Sniff*	*Шмыг*
+Why did we have to be attacked by so many monsters on my first mission? I'm... I'm just a new recruit...	Почему на моей первой миссии на нас должно было напасть столько монстров? Я... Я ведь лишь новобранец...
+Why did you run away?	Почему ты сбежал?
+I don't care.	Мне всё равно.
+No, I didn't just run away! The monsters were too stong and there were so many of them! Plus, it's our damn leader's fault.	Нет, я не просто сбежал! Монстры были слишком сильные, и их было так много! К тому же это вина нашего проклятого командира.
+The monsters are all highly evolved turtles. And this island even looks like a turtle! But I guess you knew that already.	Все монстры — высокоразвитые черепахи. И даже этот остров похож на черепаху! Но, наверное, ты это уже знал.
+I had no idea that this island's monsters were so much stronger than the ones that live near Alberta.	Я и понятия не имел, что монстры этого острова настолько сильнее тех, что живут возле Alberta.
+Their shells are so tough, and we can't seem to find any sort of weak point! I have no idea how to fight these turtles!	Их панцири такие прочные, а слабого места никак не найти! Я не знаю, как сражаться с этими черепахами!
+You're so mean...	Ты такой злой...
+I mean, I'm really new at this!	То есть я же совсем новичок!
+[Squall]	[Сквол]
+Am I the only one left? Where are all my comrades?! I... I'm about to go crazy!	Неужели остался только я? Где все мои товарищи?! Я... Я сейчас сойду с ума!
+Maybe they ran away?	Может, они сбежали?
+No, we would never run away from the face of danger.	Нет, мы никогда не сбежали бы перед лицом опасности.
+Well, we sort of did, but that was because it was a direct order from our leader! If a knight is loyal and proud, he will accept his leader's orders without question!	Ну, мы как бы сбежали, но это был прямой приказ командира! Верный и гордый рыцарь без вопросов выполняет приказы командира!
+Even if that leader is a little greedy, with hair that might be thinning...	Даже если тот командир немного жадный и волосы у него, возможно, редеют...
+^FF0000And has the body	^FF0000И тело у него, как
+of a pregnant whale^000000.	у беременной китихи^000000.
+Oh wait!	Ой, погоди!
+I shouldn't	Мне не следовало
+have said that!	этого говорить!
+What I meant	Я хотел
+to say was...	сказать...
+^CC0000And has the	^CC0000И тело у него, как
+body of a whale	у китихи, беременной
+pregnant with twins^000000.	двойней^000000.
+I'm so angry!	Я так зол!
+Why can't Mudasamu	Почему командиром
+be our leader?!	не может быть Мудасаму?!
+We had good plans for this mission, made by our second in command, Mudasamu. However, they were executely poorly by the first in command.	У нас были хорошие планы для этой миссии, составленные нашим заместителем командира Мудасаму. Однако командир выполнил их ужасно.
+Whenever Takuyaka leads a mission, he always manages to mess it up! Why do the leaders in Alberta like him anyway?!	Каждый раз, когда миссию возглавляет Такуяка, он непременно её проваливает! Почему он вообще нравится начальству Alberta?!
+I sweat and I bleed for the Alberta Security Knights, and still I'm tortured by the fact that Sir Porky commands us. I hate it!	Я проливаю пот и кровь за Рыцарей Охраны Alberta, а меня всё равно мучает то, что нами командует Господин Толстяк. Ненавижу это!
+Our weapon and armor budget is always gone after Takuyaka visits a buffet... Why do we have to be so miserable?!	Наш бюджет на оружие и доспехи всегда исчезает после того, как Такуяка посетит шведский стол... Почему мы должны так бедствовать?!
+[Nysurea]	[Нисурея]
+Hm? I'm surprised that someone around here is still alive.	Хм? Удивительно, что здесь кто-то ещё жив.
+I'm beginning to think all my comrades have been killed by the monsters here...	Я уже начинаю думать, что всех моих товарищей поубивали здешние монстры...
