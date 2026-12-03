@@ -117357,3 +117357,303 @@ Can you throw out some of them?	Можешь выбросить часть из них?
 Lope will be able to rest in peace now.	Теперь Lope сможет покоиться с миром.
 Thank you. I won't forget what you've done for me.	Спасибо. Я не забуду, что ты для меня сделал.
 Thank you. I won't forget your help.	Спасибо. Я не забуду твоей помощи.
+So you're quite good,	Значит, ты довольно умелый,
+since you passed through the Hazy Forest alive.	раз прошёл Hazy Forest живым.
+I'm completely messed up, you see,	А я, видишь, совсем разбит,
+so I can't afford to listen to the tales of your exploits.	так что не могу слушать рассказы о твоих подвигах.
+Now leave.	А теперь иди.
+You have a knack for pestering people, don't you?	Ты умеешь надоедать людям, правда?
+Euridi sent you, eh?	Тебя прислала Euridi, а?
+The Laphine couple is	Эта парочка Laphine
+anxious to kill me.	жаждет меня убить.
+Go and tell her!	Иди и скажи ей!
+That the stupid guide	Что глупый проводник
+pushed us reluctant tourists into the forest,	затолкал нас, не желавших туристов, в лес,
+and ran off to save his own skin!	а сам сбежал, спасая собственную шкуру!
+So you're sorry that it's me, not him, that's here?	Так вам жаль, что здесь я, а не он?
+He will be alive somewhere,	Он где-то жив,
+so go and try to find him! Just stop bothering me!	так что иди попробуй его найти! Только хватит мне докучать!
+That thing you have in your hand...	Та вещь у тебя в руке...
+It looks very strange.	Она очень странная на вид.
+I've never seen such a thing before.	Я такого никогда не видел.
+You'd better not keep that.	Лучше тебе её не держать.
+Can I have it?	Можно мне её?
+Don't give it to him.	Не отдавать ему.
+So I swallow it like this,	Так что я глотаю её вот так,
+and voila! Evidence gone!	и вуаля! Улики нет!
+Now I can sleep soundly, thank you!	Теперь я буду спать спокойно, спасибо!
+Why are you showing me such a thing?	Зачем ты мне такое показываешь?
+I don't know anything! I'm the victim here!	Я ничего не знаю! Я здесь жертва!
+I'm a victim of the schemes of the Laphine couple.	Я жертва козней парочки Laphine.
+It's unfair...	Это несправедливо...
+It's no use trying to talk to him any more.	Бесполезно дальше с ним говорить.
+Try talking to Euridi.	Попробуй поговорить с Euridi.
+This is unfair!	Это несправедливо!
+This is so totally unfair!	Это совсем несправедливо!
+What are you, a professional mover?	Ты что, профессиональный грузчик?
+Stomping about with a ton of stuff on your back!	Топаешь с кучей вещей на спине!
+I can't rest because of the noise!	Из-за этого шума я не могу отдохнуть!
+Throw away all that stuff!	Выброси весь тот хлам!
+I never imagined you'd find them all	Я и представить не мог, что ты их все найдёшь
+and piece them together.	и сложишь вместе.
+Is this a divine punishment...?	Это кара Божья...?
+Or Laphines' curse?	Или проклятие Laphine?
+That guide fellow,	Тот проводник
+he opened the gate out	открыл выход,
+when he was hit hard	когда его тяжело поразил
+by the poison.	яд.
+When I was hesitating whether to take him with me,	Когда я колебался, брать ли его с собой,
+he handed me that letter and the ring.	он дал мне то письмо и кольцо.
+Laphines' jewelry...	Украшение Laphine...
+It's rumored that nobody could ever have it except Laphines,	Говорят, никто, кроме Laphine, не может его иметь,
+including the Gods themselves.	даже сами Боги.
+So I had in my hands	Так что в моих руках было
+a treasure among treasures!	сокровище из сокровищ!
+How...! Just how on earth	Как...! Как же я
+could I have let it pass through!	мог его упустить!
+I was going to leave this place	Я собирался покинуть это место,
+as soon as I pulled myself together.	как только оправлюсь.
+But now I'm stuck here,	Но теперь я здесь застрял,
+affected by the poison myself.	потому что и сам отравился.
+I'll give you the ring back,	Я верну тебе кольцо,
+so please leave me alone!	так что, пожалуйста, оставь меня в покое!
+Then where could Lope...?	Тогда где же может быть Lope...?
+If he died near the exit of the forest,	Если он умер у выхода из леса,
+he must be somewhere around there,	он должен быть где-то там,
+in whatever form he might be in.	в каком бы облике ни был.
+I'm a victim, too!	Я тоже жертва!
+So leave me alone! I beg you!	Так что оставь меня в покое! Умоляю!
+He's sleeping.	Он спит.
+He seems to be in a very deep sleep.	Похоже, он очень крепко спит.
+Aaaarrrrrggggghhhh!!!!!!	А-а-а-а-р-р-р-р-г-г-г-г!!!!!!
+I can't see anything.	Я ничего не вижу.
+Answer, or I'll take you as an enemy and kill you.	Отвечай, или сочту тебя врагом и убью.
+Euridi is looking for you.	Euridi тебя ищет.
+Wraith, how can you be so harsh to me?	Wraith, как ты можешь быть ко мне такой жестокой?
+I asked you to wipe the name off my mind	Я просил тебя стереть то имя из моей памяти
+in return for bearing the curse!	в обмен на то, что несу проклятие!
+Will you please calm down and listen to...	Пожалуйста, успокойся и выслушай...
+My desire to help	Моё желание помочь
+led me to my death,	привело меня к смерти,
+And my desire to survive and take revenge	А моё желание выжить и отомстить
+led me to my rebirth.	привело к перерождению.
+I will not side with life any more.	Я больше не встану на сторону жизни.
+As soon as my transformation is over,	Как только моё превращение завершится,
+I will punish you all with the bloody confusion of the Hazy Forest,	я накажу вас всех кровавым смятением Hazy Forest,
+which saved my life!	которое спасло мне жизнь!
+You put the letter Euridi pieced together in Lope's hands.	Ты вкладываешь в руки Lope письмо, которое сложила Euridi.
+...This is!	...Это же!
+I feel Euridi's touch.	Я чувствую прикосновение Euridi.
+So the letter... was delivered to Euridi?	Значит, письмо... дошло до Euridi?
+This is unbelievable...	Не могу поверить...
+You see a ring glowing faintly on his left hand.	Ты видишь, как на его левой руке едва светится кольцо.
+I see a suspicious man. Should I try talking to him?	Я вижу подозрительного мужчину. Попробовать с ним заговорить?
+Aaaaarrrrrggghh!!!!!	А-а-а-а-р-р-р-г-г-х!!!!!
+Don't humans sleep?	Люди что, не спят?
+People should be sleeping at this hour.	В этот час люди должны спать.
+Why on earth are you bothering me?	Зачем ты мне докучаешь?
+I can't get any sleep because of you.	Из-за тебя я не могу уснуть.
+I have to sleep for my research tomorrow.	Мне нужно выспаться для завтрашнего исследования.
+You should go sleep too.	Тебе тоже стоит пойти поспать.
+Z z Z z	Х-р-р Х-р-р
+^FF0000He appears to be asleep.^000000	^FF0000Похоже, он спит.^000000
+Oh no~ My research tools...	Ой нет~ Мои исследовательские инструменты...
+What...... What was it?	Что...... Что это было?
+What is your business here?	Что тебя сюда привело?
+You're human...? Are you human...?	Ты человек...? Ты человек...?
+You... came from the underworld?	Ты... пришёл из подземного мира?
+Human beings are incredible...	Люди невероятны...
+You survived the crevice and made it here.	Ты пережил разлом и добрался сюда.
+You, come here for a minute.	Ты, подойди-ка на минутку.
+It's a simple experiment, so there's no need to be afraid.	Это простой эксперимент, так что нечего бояться.
+What a crazy Raffle. I must run away.	Какой сумасшедший Raffle. Нужно бежать.
+You said you had made it up from the Crevice,	Ты сказал, что поднялся из Разлома,
+so I was wondering what race you were,	так что мне было интересно, какой ты расы,
+but a mere human? How did you get up here?	а ты всего лишь человек? Как ты сюда добрался?
+What... I thought a human who made it up from the Crevice	Что... Я думал, человек, поднявшийся из Разлома,
+would be extraordinary,	будет необычным,
+but you're no more than a kid.	а ты лишь ребёнок.
+Go hunt more ^000000Porings^000000	Иди охоться ещё на ^000000Poring^000000
+and come back when your level is in the triple digits kid!	и возвращайся, когда твой уровень станет трёхзначным, малыш!
+You... You're not like the other humans.	Ты... Ты не такой, как другие люди.
+You're not running away...	Ты не убегаешь...
+You've got some serious guts...	У тебя настоящее мужество...
+Now I really want to do some experiments on you...	Теперь мне правда хочется провести на тебе эксперименты...
+Well... that's... um...	Ну... это... э-э...
+Ha ha... Just kidding...	Ха-ха... Шучу...
+I'm a Raffle researcher,	Я исследователь Raffle,
+but I don't research humans.	но людей не исследую.
+Actually, I have no idea	На самом деле я понятия не имею,
+what to research	что исследовать
+about humans...	в людях...
+Glad to hear that...	Рад это слышать...
+That's that. You're not busy, are you?	Ну, вот и всё. Ты же не занят?
+I'd like you to give me a hand...	Я хотел бы, чтобы ты мне помог...
+Help willingly.	Охотно помочь.
+Although you feel a little embarrassed, help anyhow.	Хоть немного неловко, всё равно помочь.
+Help with conviction.	Помочь с убеждённостью.
+Help adorably.	Помочь мило.
+You're suspicious, but help anyhow.	Ты подозрителен, но всё равно помочь.
+You have no choice. Help him.	Выбора нет. Помочь ему.
+I haven't met many humans	Я немного встречал людей,
+but you clearly care about	но ты явно заботишься о
+another person's hardship.	чужих бедах.
+You must be an ^FF0000extremely^000000 nice human.	Ты, наверное, ^FF0000необычайно^000000 хороший человек.
+I'll save my thanks for time's sake.	Поблагодарю потом, чтобы не терять времени.
+It's important, so please take care of it quickly.	Это важно, так что, пожалуйста, займись этим быстро.
+I can't proceed with the research because of it.	Из-за этого я не могу продолжать исследование.
+Here at the Mora Inn,	Здесь, на постоялом дворе Mora,
+there's a very famous bath.	есть очень известная купальня.
+If anybody, not just us Raffles,	Любой, не только мы, Raffle,
+goes into the bath water	кто окунётся в воду купальни,
+their wounds will be healed instantly...	мгновенно заживляет раны...
+So being a great researcher, I went into the bath	Так что я, как выдающийся исследователь, пошёл в купальню,
+to check it out further	чтобы подробнее это проверить,
+and... unfortunately...	и... к сожалению...
+I was attacked by a mysterious creature,	на меня напало таинственное существо,
+and I lost consciousness.	и я потерял сознание.
+When I woke up, I realized that	Очнувшись, я понял, что
+my important research tools were missing...	мои важные исследовательские инструменты пропали...
+So I was at a loss for what to do.	Так что я не знал, что делать.
+And here you are, a human,	И вот ты, человек,
+a brave, heroic human that arrived at Mora Village from the Crevice.	смелый, героический человек, пришедший в деревню Mora из Разлома.
+Your willingness to help has really taken this load off of my mind.	Твоя готовность помочь правда сняла с меня груз.
+Please go to the bath house and retrieve my research tools.	Пожалуйста, сходи в купальню и верни мои исследовательские инструменты.
+The sooner you get them back,	Чем быстрее ты их вернёшь,
+the sooner I can get back to my research.	тем быстрее я вернусь к исследованиям.
+You're back? Where are my research tools?	Ты вернулся? Где мои исследовательские инструменты?
+You still haven't found the research tools?	Ты до сих пор не нашёл исследовательские инструменты?
+I'm disappointed. Get yourself to the bath	Я разочарован. Иди в купальню
+and quickly retrieve my research tools	и быстрее верни мои исследовательские инструменты,
+taken away from me.	которые у меня забрали.
+Wow!! You found the research tools...?	Ого!! Ты нашёл исследовательские инструменты...?
+You're quite capable.	Ты довольно способный.
+I really like how you handle your work.	Мне правда нравится, как ты работаешь.
+I like you.	Ты мне нравишься.
+Do you want to work on my research with me?	Хочешь работать со мной над исследованием?
+I could use your help here and there,	Мне понадобится твоя помощь то тут, то там,
+until I'm done with this research.	пока я не закончу это исследование.
+Great. Thanks, and when we're done,	Отлично. Спасибо, и когда закончим,
+I'll pay you handsomely.	я щедро тебе заплачу.
+Also, for every research project that's completed,	А ещё за каждый завершённый исследовательский проект
+I'll also give you some pocket money.	буду давать тебе карманные деньги.
+Young Raffles these days... they are just plain stupid.	Нынешние молодые Raffle... просто глупые.
+I've always wanted a capable research assistant,	Я всегда хотел способного ассистента,
+but it hasn't been easy to find one.	но найти такого было непросто.
+By the way... Was it that difficult to	Кстати... Неужели так трудно было
+reclaim the research tools?	вернуть исследовательские инструменты?
+You're carrying some very heavy looking equipment.	Ты несёшь очень тяжёлое на вид снаряжение.
+Go lighten your load, and I'll pay you for your work.	Облегчи ношу, и я заплачу тебе за работу.
+I'm still preparing for the research.	Я ещё готовлюсь к исследованию.
+Unfortunately a few research tools	К сожалению, несколько исследовательских инструментов
+were damaged.	повреждено.
+Come to think of it, I don't think	Если подумать, кажется, я не
+I told you my name.	назвал тебе своего имени.
+My name is Inffle. If anybody	Меня зовут Inffle. Если кто-то
+asks you who you are working with,	спросит, с кем ты работаешь,
+you can say ^0000FFI'm working with Researcher Inffle.^000000	можешь сказать: ^0000FFЯ работаю с исследователем Inffle.^000000
+That's why I'm telling you my name.	Поэтому я и говорю тебе своё имя.
+Why? The inn is closed?	Почему? Постоялый двор закрыт?
+That's strange, it shouldn't be.	Странно, такого не должно быть.
+Why don't you go try again?	Почему бы тебе не попробовать ещё раз?
+Darn, I get more worked up the more I think about it.	Чёрт, чем больше думаю, тем больше злюсь.
+It's not like I went with bad intentions...	Я же не со злыми намерениями туда пошёл...
+I just wanted to do some research...	Я лишь хотел немного поисследовать...
+Can't believe I got attacked...	Не верится, что на меня напали...
+I just can't believe it...	Просто не верится...
+Good thing you're here.	Хорошо, что ты здесь.
+I've been thinking about	Я тут думал о
+the unidentified creature in the bath.	неизвестном существе в купальне.
+He's quite the little devil, to take research tools,	Вот чертёнок — забрать исследовательские инструменты,
+which are as important to a researcher as his life...	важные для исследователя, как жизнь...
+A research assistant's job	Работа ассистента —
+is to make sure that the researcher can focus on his research	заботиться, чтобы исследователь мог сосредоточиться на исследовании
+And not have to worry about anything else... VERY! Important.	и ни о чём другом не волноваться... ОЧЕНЬ! Важно.
+I'd like you to take my revenge	Я хочу, чтобы ты отомстил
+on the unidentified creature for me...	за меня неизвестному существу...
+I don't even want anything that drastic.	Мне даже ничего радикального не нужно.
+3 times! Go bully him for just 3 times.	3 раза! Пойди подосаждай ему всего 3 раза.
+pinch him, tickle him,	ущипни, пощекочи,
+whatever you want. Just bully him 3 times.	что угодно. Просто подосаждай ему 3 раза.
+How's the work going?	Как идёт работа?
+An assistant has to work swiftly and effectively.	Ассистент должен работать быстро и эффективно.
+Could it be that you have forgotten	Неужели ты забыл,
+what your task is?	какое у тебя задание?
+Exactly. What should I do?	Именно так. Что мне делать?
+Go bully the unidentified creature	Иди подосаждай неизвестному существу
+just 3 times.	всего 3 раза.
+pinch him, tickle him, or whatever.	ущипни, пощекочи или что угодно.
+Bully him 3 times.	Подосаждай ему 3 раза.
+So you taught him a lesson? Great. I feel avenged!	Значит, ты его проучил? Отлично. Я отомщён!
+For a while, I couldn't sleep	Какое-то время я не мог спать,
+because I couldn't stop thinking about the lost research tools.	потому что всё думал о потерянных исследовательских инструментах.
+That's that! We need to begin the bath research now.	Вот и всё! Теперь нужно начинать исследование купальни.
+I need to finish the research quickly,	Мне нужно быстро закончить исследование,
+so that I can start on a new topic.	чтобы взяться за новую тему.
+Go to the bath water	Иди к воде купальни
+with the sample tube that I give you,	с пробиркой, которую я тебе дам,
+and gather some samples.	и собери образцы.
+Here is the sample tube for collecting.	Вот пробирка для сбора.
+Go and collect 10 samples!	Иди собери 10 образцов!
+Have you collected the samples yet?	Ты уже собрал образцы?
+Please hurry up.	Пожалуйста, поторопись.
+You got the bath water sample. Great job.	Ты достал образец воды из купальни. Отличная работа.
+I'll have to run a few tests	Мне придётся провести несколько анализов
+with the bath water samples.	с образцами воды из купальни.
+It usually takes about 24 hours.	Обычно это занимает около 24 часов.
+Why don't you come back then?	Почему бы тебе тогда не вернуться?
+The basic tests have not been completed yet.	Основные анализы ещё не завершены.
+There's nothing for you to do now.	Сейчас тебе нечего делать.
+Go for a walk.	Сходи прогуляйся.
+Spend some money that I gave you.	Потрать немного денег, что я тебе дал.
+The basic tests are done.	Основные анализы готовы.
+As I thought...	Как я и думал...
+There were many interesting substances in the bath water.	В воде купальни было много интересных веществ.
+The most notable is this unidentifiable DNA.	Самое заметное — эта неизвестная ДНК.
+I didn't have a chance to compare it to a lot of DNA samples,	У меня не было возможности сравнить её с многими образцами ДНК,
+but I'm pretty sure that this DNA	но я почти уверен, что эту ДНК
+has been transformed by the mysterious substances of the bath.	изменили таинственные вещества купальни.
+After much thought,	Хорошо поразмыслив,
+I concluded that this DNA probably belongs to	я пришёл к выводу, что эта ДНК, наверное, принадлежит
+the unidentified creature that attacked me.	неизвестному существу, напавшему на меня.
+I'd better compare the two.	Нужно их сравнить.
+Please return to the bath	Пожалуйста, вернись в купальню
+If you can, please bring me 10 of them.	Если можешь, принеси мне 10 штук.
+Look carefully!	Смотри внимательно!
+I'm certain that the creature	Я уверен, что то существо
+As humans say,	Как говорят люди,
+I've been waiting forever for them.	я ждал их целую вечность.
+OK, I'll get to work right away.	Ладно, сейчас же возьмусь за работу.
+If you have any business to attend to, do so.	Если есть дела, займись ими.
+Why don't you go for a walk	Почему бы тебе не прогуляться
+and come back then?	и потом не вернуться?
+I'm still analyzing the DNA.	Я ещё анализирую ДНК.
+Why don't you go for a walk and come back then?	Почему бы тебе не прогуляться и потом не вернуться?
+This is not it.	Это не то.
+The samples that you collected belonged to a normal species.	Образцы, которые ты собрал, принадлежали обычному виду.
+Must be because so many species of creatures	Наверное, потому что в купальне бывало столько видов
+have been in the bath.	существ.
+I'm sorry, but please re-collect the samples.	Извини, но, пожалуйста, собери образцы ещё раз.
+Great! These samples are surely	Отлично! Эти образцы точно
+from the mysterious creature.	от таинственного существа.
+According to the analysis,	По результатам анализа,
+The DNA is a mutant form of fish DNA.	эта ДНК — мутировавшая форма рыбьей ДНК.
+I'm not sure how long this creature	Не знаю, как долго это существо
+has lived in the bath,	живёт в купальне,
+but this DNA is 70% evolved	но эта ДНК на 70% эволюционировала
+from the original fish DNA.	от исходной рыбьей ДНК.
+Where did this fish come from?	Откуда взялась эта рыба?
+How can it survive in the warm bath water?	Как она выживает в тёплой воде купальни?
+After the DNA analysis,	После анализа ДНК
+my head is filled with even more questions.	в моей голове ещё больше вопросов.
+The village elders say	Деревенские старейшины говорят,
+that the bath water comes from	что вода в купальню поступает
+the puddles around the village.	из луж вокруг деревни.
+If you get me a sample from the puddle	Если принесёшь мне образец из лужи
+to the east, at 2 o'clock from here,	на востоке, на 2 часа отсюда,
+I'll tell you what to do next.	я скажу, что делать дальше.
+You probably don't need to run around	Тебе, наверное, не придётся бегать,
+like you did collecting	как во время сбора
+the bath water samples.	образцов воды из купальни.
+If you get all 4 puddle samples at once	Если соберёшь все 4 образца из луж за раз,
+it may be more convenient. However,	может, будет удобнее. Однако
