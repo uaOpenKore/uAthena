@@ -90057,3 +90057,303 @@ able to get here and I don't	сюда попадает, и не
 know your reasons for coming,	знаю, зачем вы приходите,
 but this place is dangerous for	но это место опасно для
 I am sending you back	Я отправляю тебя обратно
+outside of this town.	за пределы этого города.
+If you can help it, you	Если можешь, лучше
+better not come back to	не возвращайся в
+I wish you safety from harm	Желаю тебе безопасности
+in your journeys, adventurer.	в странствиях, искатель приключений.
+*Sob*Sob*	*Всхлип*Всхлип*
+*Cries* Wahhh...!	*Плачет* У-а-а...!
+Elly, how could you	Элли, как ты могла
+leave me this way...	покинуть меня вот так...
+Neglect him.	Не обращать на него внимания.
+Ah, thank you for your kindness.	А, спасибо за доброту.
+*Sob* My wife died while I was on	*Всхлип* Моя жена умерла, пока я был
+a trip. I'm so sorry that I	в странствии. Мне так жаль, что я
+couldn't be with her when	не был рядом, когда
+the end came...	пришёл конец...
+I wish I could talk to my Elly,	Хотел бы я поговорить со своей Элли,
+although I know it's too late now.	хоть и знаю, что теперь уже поздно.
+*Cries* But... there is one last	*Плачет* Но... есть одна последняя
+hope that I have. My absolute	надежда. Мой самый
+final chance...	последний шанс...
+I was told that somewhere	Мне говорили, что где-то
+in this world, there exists a town	в мире есть город,
+where the dead reside. I might be	где живут мёртвые. Возможно, я
+able to meet my wife there, but	смог бы встретить там жену, но
+I cannot leave my children here	я не могу оставить здесь детей
+without me. *Cries*	одних. *Плачет*
+I can deliver your message to her.	Я могу передать ей ваше послание.
+I am so sorry to hear that.	Мне очень жаль это слышать.
+Oh, can you?	О, правда?
+generosity. If you can do	щедрость. Если ты сделаешь
+this for me, I would be	это для меня, я буду
+greatly indebted to you.	тебе очень обязан.
+You're an adventurer, aren't you?	Ты ведь искатель приключений, да?
+If your journeys take you to that	Если странствия приведут тебя в тот
+town of the dead, and if you	город мёртвых и если
+happen to meet her by chance...	случайно встретишь её...
+Please send Elly a message for me,	Пожалуйста, передай Элли от меня
+let her know that what happened	послание, скажи ей, что то, что случилось
+a month ago was all my fault.	месяц назад, — моя вина.
+Thank you for your help,	Спасибо за помощь
+and please take care.	и береги себя.
+*Cries* Is there no way that I	*Плачет* Неужели нет способа
+can see her again? If I could	увидеть её снова? Если бы я мог
+talk to her at least once more,	поговорить с ней хоть раз,
+even if it's the last time,	даже в последний,
+I would do anything...	я бы сделал что угодно...
+*Cries* Eeeeelllllyyyy~~~~!	*Плачет* Э-э-э-элли-и-и~~~~!
+I never thought that would be	Я и не думал, что это будет
+the last time we would see	наша последняя
+each other...	встреча...
+This place I was told about...	То место, о котором мне говорили...
+The town of the dead...	Город мёртвых...
+From what I remember, it was	Насколько помню, он
+located near some rest area.	возле какой-то зоны отдыха.
+All day and night, it's filled	Днём и ночью там раздаются
+with never ending screams of	нескончаемые крики
+agony and despair. I hope that	муки и отчаяния. Надеюсь,
+this will be helpful in your search.	это поможет тебе в поисках.
+Oh my! You really found the town,	Ох! Ты правда нашёл город,
+have you? I really appreciate that	да? Я очень ценю, что
+you've endured all this hardship	ты вытерпел все эти трудности
+for me... Um...So in the end...	ради меня... Э-э... Так в итоге...
+Were you able to meet my Elly?	Ты смог встретить мою Элли?
+Sorry, I couldn't.	Простите, не смог.
+Are you serious? What did she say?	Правда? Что она сказала?
+Did she say she will forgive me?	Она сказала, что простит меня?
+Yes. And she gave me...this.	Да. И она дала мне... это.
+Ah...In this box were the gifts	А... В этой шкатулке подарки,
+I gave her when we started	которые я дарил ей, когда мы начали
+seeing each other. She had a	встречаться. У неё была
+serious illness even before we	тяжёлая болезнь ещё до того, как мы
+met, so I promised her that I	познакомились, так что я обещал ей, что
+would cure her illness...	вылечу её...
+That's why I went on that trip...	Поэтому я и отправился в то путешествие...
+to find a cure or medicine	чтобы найти средство или лекарство
+for her... But my efforts turned	для неё... Но мои усилия
+out to be a good for nothing.	оказались напрасными.
+Anyway, I appreciate your	Как бы то ни было, я ценю твою
+generousity. I want to pay	щедрость. Я хочу отплатить
+you back for all the trouble	тебе за все хлопоты, которые
+I caused you, but I only have	я тебе доставил, но у меня есть лишь
+the medicine I found for her	лекарство, которое я нашёл от её
+illness during this trip.	болезни во время этого путешествия.
+I hope you will take this medicine	Надеюсь, ты возьмёшь это лекарство
+in your adventures.	в своих приключениях.
+Hmm...this is odd. I'm sure she would give you something as a token of meeting her. By any chance, is there anything that you've forgetten to bring me?	Хм... странно. Уверен, она дала бы тебе что-то в знак встречи с ней. Может, ты что-то забыл мне принести?
+I guess you misunderstood	Наверное, ты что-то
+something or you're trying	не так понял или пытаешься
+to scam a man in grief.	обмануть убитого горем человека.
+I see...you have failed to find	Ясно... тебе не удалось найти
+her... However, I also understand	её... Однако я также понимаю,
+that fulfilling my request may	что выполнить мою просьбу,
+be impossible...	возможно, невозможно...
+You've really gone out of your way	Ты правда приложил столько усилий,
+to help me, so I want to give you	чтобы мне помочь, так что я хочу дать тебе
+something as a token of my	что-то в знак моей
+gratitute.	благодарности.
+from harm in your journeys.	от бед в странствиях.
+...Wait! Doesn't that belong	...Постой! Разве это не
+to my wife, Elly? Why are you	моей жены, Элли? Зачем ты
+trying to cheat a grieving man...?	пытаешься обмануть убитого горем человека...?
+Well, long time no see.	О, давно не виделись.
+If you have a chance in the	Если будет возможность
+future, let's meet in the	в будущем, встретимся
+town of the dead later.	потом в городе мёртвых.
+The Town of the dead...	Город мёртвых...
+It's a very dangerous place.	Это очень опасное место.
+Why would you want to go there?	Зачем тебе туда?
+I have to meet somebody there.	Мне нужно там кое-кого встретить.
+It's a part of my adventure.	Это часть моего приключения.
+Someone you have to meet there...	Кого-то, кого нужно там встретить...
+Hmm... I suppose you wish to	Хм... Наверное, ты хочешь
+contact the dead...	связаться с мёртвыми...
+I can also see that you're	Я также вижу, что ты
+determined to go.	твёрдо решил идти.
+*Sigh* Okay, if you really want to	*Вздох* Ладно, если правда хочешь
+go, you must find a man named	пойти, ты должен найти человека по имени
+'Feylin.' It's very important to	«Фейлин». Очень важно
+let him know that I introduced	сказать ему, что это я
+him to you.	тебя к нему направил.
+He's not very trusting, but he	Он не очень доверчив, но
+likes roses a lot, so bring a rose	очень любит розы, так что принеси Rose
+for him. That way, he'll know for	для него. Так он точно
+sure that I've sent you.	будет знать, что тебя послал я.
+The town of the dead is located	Город мёртвых расположен
+north of this place. Remember, it	к северу отсюда. Помни:
+is very dangerous to go there,	ходить туда очень опасно,
+even for well experienced	даже для опытных
+adventurers, so...	искателей приключений, так что...
+Hahaha~ I guess you like adventure	Ха-ха-ха~ Видимо, ты любишь приключения
+as much as I do. Although it's a	так же, как и я. Хоть это
+very dangrous place, you will be	очень опасное место, твои усилия
+paid back for your effort after	окупятся, когда
+you get there. But be careful.	доберёшься туда. Но будь осторожен.
+What brings you here? I'm busy,	Что тебя сюда привело? Я занят,
+leave if you don't have any business.	уходи, если у тебя нет дела.
+Poor guy...	Бедняга...
+Poor girl...	Бедная девушка...
+Dying at such a young age...	Умереть такой молодой...
+I am always sorry to see the	Мне всегда жаль видеть,
+young pass away.	как умирают молодые.
+Oh, I see you're not dead yet,	О, вижу, ты ещё не мёртв,
+are you? It's unbelievable to	да? Невероятно
+see another living person	видеть ещё одного живого человека
+in this town.	в этом городе.
+Are you coming to rescue someone,	Ты пришёл кого-то спасти
+or do you have another purpose?	или у тебя другая цель?
+If you came here to meet a	Если ты пришёл встретиться с
+deceased friend of yours, you've	умершим другом, ты
+come to the wrong person.	обратился не к тому.
+Nobody in Niffelheim can	Никто в Niffelheim не может
+perform that kind of miracle...	сотворить такое чудо...
+I can tell you have been through	Вижу, ты прошёл
+much hardship, but unfortunately,	через немало трудностей, но, к сожалению,
+you came here for nothing. I hope	ты пришёл сюда зря. Надеюсь,
+you go back to where you came	ты вернёшься туда, откуда
+from before it's too late.	пришёл, пока не поздно.
+I've asked you to leave this	Я просил тебя немедленно покинуть
+town immediately. I'm sorry	этот город. Извини,
+but I know nothing about what	но я ничего не знаю о том,
+you are asking.	о чём ты спрашиваешь.
+You must know something...	Ты должен что-то знать...
+Otherwise, you wouldn't be	Иначе ты не был бы
+so stubborn. I am not sure	таким упрямым. Не знаю,
+who told you contacting the	кто тебе сказал, что связаться с
+dead might be possible...	мёртвыми возможно...
+But I surely wouldn't have told	Но я бы тебе точно не
+you. Besides, speaking about	сказал. К тому же говорить о
+such things is taboo.	таком — табу.
+Please consider leaving this	Пожалуйста, подумай о том, чтобы покинуть
+place as soon as possible.	это место как можно скорее.
+Nobody should stay in	Никому не следует оставаться
+Niflheim for too long.	в Niflheim слишком долго.
+Huh, Billik must have sent you.	Хм, тебя, наверное, послал Биллик.
+Since I'm indebted to him, I	Поскольку я ему обязан,
+suppose I will help you.	пожалуй, я тебе помогу.
+But let me warn you.	Но позволь предупредить.
+The price that I demand may be	Цена, которую я требую, может
+more that you expect...	быть выше, чем ты ожидаешь...
+I'm willing to do this.	Я готов на это.
+I don't think I can do this.	Не думаю, что справлюсь с этим.
+Alright, but you must promise	Ладно, но ты должен пообещать
+me that you will not let other	мне, что не позволишь другим
+people know what I am about	людям узнать то, что я
+to tell you.	сейчас тебе скажу.
+This sorcery requires great	Это колдовство требует большой
+sacrifice. Needless to say, there	жертвы. Само собой, есть
+is a chance that this spell may	вероятность, что заклинание
+fail. I must also have	не удастся. Мне также нужно
+10 Yggdrasil Leaf to cast this	10 Yggdrasil Leaf, чтобы прочитать это
+spell. Do you wish to continue?	заклинание. Желаешь продолжить?
+I see. Then we shall begin.	Ясно. Тогда начнём.
+Woombahsokasabahah!	Вумбахсокасабахах!
+Woombah woombah hoombabah!	Вумбах вумбах хумбабах!
+Yeeeeep!	Йи-и-ип!
+...I am sorry.	...Мне жаль.
+I have failed to summon	Мне не удалось вызвать
+who you wish to see. I am	того, кого ты хочешь видеть. Мне
+really sorry for this result.	правда жаль, что так вышло.
+Unfortunately, it may be	К сожалению, может быть
+impossible to summon the	невозможно вызвать
+spirit of the person with	дух человека, с которым
+whom you wished to speak...	ты хотел поговорить...
+.....Umm...	.....Э-э...
+...Wasn't I just dead?	...Разве я не была мертва?
+Um, do I know you?	Э-э, мы знакомы?
+I brought a message from your husband.	Я принёс послание от вашего мужа.
+Oh...I see...I'm sorry that I could not meet him before I died...	О... ясно... Мне жаль, что я не успела увидеть его перед смертью...
+So what is his message for me?	Так какое у него для меня послание?
+Forgive him for what happened a month ago.	Простите ему то, что случилось месяц назад.
+*Sigh* He's such a nice husband...	*Вздох* Он такой хороший муж...
+He pays such attention, even to	Он такой внимательный даже к
+the little things. Though, I	мелочам. Хотя
+should be the one apologizing	это я должна бы извиняться
+to him...	перед ним...
+Please give him this box, and tell	Пожалуйста, отдай ему эту шкатулку и скажи,
+him to forget about me. He should	чтобы он забыл меня. Пусть
+live the rest of his life happily	проживёт остаток жизни счастливо
+with someone else. Oh, also let	с кем-то другим. О, и передай
+him know that I forgive him.	ему, что я его прощаю.
+I am glad to hear from my	Я рада услышать о своём
+husband one more time. But I	муже ещё раз. Но,
+think I have to go now.	кажется, мне уже пора.
+Farewell...	Прощай...
+I guess you have accomplished what	Похоже, ты добился того,
+you wanted. Well then, be careful	чего хотел. Что ж, будь осторожен
+when you go back...	на обратном пути...
+If you don't have the	Если у тебя нет
+items, we cannot proceed.	предметов, мы не можем продолжить.
+Remember, I need 10 Yggdrasil	Помни, мне нужно 10 Yggdrasil
+Leaves to perform this spell.	Leaf, чтобы прочитать это заклинание.
+Please bring them as soon	Пожалуйста, принеси их
+as possible.	как можно скорее.
+I hope you will bring the items	Надеюсь, сначала ты принесёшь
+first. But... I don't have the	предметы. Но... Я не настолько
+confidence to promise that	уверен, чтобы обещать,
+this spell will cast successfully.	что заклинание удастся.
+Hmm... You don't seem to have	Хм... Кажется, тебе не хватает
+the strength to endure the	сил выдержать
+casting of this spell. At	это заклинание. С
+your current strength, this	твоей нынешней силой это
+spell will kill you.	заклинание тебя убьёт.
+I cannot take that risk.	Я не могу так рисковать.
+It's not a good idea to perform	Вообще не стоит совершать
+this kind of sorcery in the	такое колдовство
+first place because of the	из-за связанных с ним
+risks involved...	рисков...
+No matter how many times you ask	Сколько бы ты ни просил,
+me, I cannot help you. Please	я не могу тебе помочь. Пожалуйста,
+leave this place as soon as you can.	покинь это место как можно скорее.
+What makes you to come to such	Что заставило тебя прийти в такой
+a dangerous town? Please leave	опасный город? Пожалуйста, покинь
+this place as soon as you can.	это место как можно скорее.
+I wish I could make some clothing for my grandchildren for the festival season...	Хотела бы я сшить внукам одежду к праздничному сезону...
+Oh! Would you give me your ^3355FFSkirt of Virgin^000000? I'd need four of them. Please, I'm begging you.	О! Не дадите ли мне свой ^3355FFSkirt of Virgin^000000? Мне нужно четыре. Пожалуйста, умоляю.
+Oh! Thank you so much~ Now I can make some clothes for Kitty Cutty~	О! Огромное спасибо~ Теперь я смогу сшить одежду для Китти Катти~
+Ah, Wait! I almost forgot. I was quite a popular actress back in my youth. My actor friends gave me a wedding present when I left the Troupe. I've kept it to remind me of those precious times.	А, постойте! Чуть не забыла. В молодости я была довольно известной актрисой. Друзья-актёры подарили мне свадебный подарок, когда я ушла из труппы. Я хранила его на память о тех дорогих временах.
+If it's okay...	Если можно...
+I'd like to give you this.	Я хотела бы отдать это вам.
+Goodbye, adventurer~!	До свидания, искатель приключений~!
+Thank you for making an old woman so happy...	Спасибо, что так порадовали старушку...
+*Sigh* How can I get ^3355FFSkirt of Virgin^000000 by myself? I'm just so weak and feeble, even rolling in my rocking chair exhausts me. *Sniff* All I want is to make my grandchildren happy...	*Вздох* Как мне самой достать ^3355FFSkirt of Virgin^000000? Я такая слабая и немощная, что даже качаться в кресле-качалке меня утомляет. *Всхлип* Я лишь хочу порадовать внуков...
+I gather Mushrooms on the Mountain of Payon everyday. Time passes and before I know it, it's already fesitval season. I wish I could make clothing for my family this time of the year.	Я каждый день собираю грибы на Горе Payon. Время идёт, и не успеешь оглянуться, как уже праздничный сезон. Хотела бы я в это время года сшить одежду для семьи.
+But for that, I need ^3355FF4 Skirt of Virgin^000000...	Но для этого мне нужно ^3355FF4 Skirt of Virgin^000000...
+Young traveler, please help me. When you find some ^3355FFSkirt of Virgin^000000, please bring them to me. I'd really appreciate it...	Юный путник, пожалуйста, помогите мне. Когда найдёте ^3355FFSkirt of Virgin^000000, пожалуйста, принесите мне. Я буду очень благодарна...
+My family has produced and sold the special Winter product ^3355FFEar Muffs^000000 for many years. We just moved here, but the weather is always warm so we can hardly make a living.	Моя семья много лет делает и продаёт особый зимний товар ^3355FFEar Muffs^000000. Мы только что переехали сюда, но тут всегда тепло, так что едва сводим концы с концами.
+If you plan to travel to colder regions, I suggest that you bring some ^3355FFEar Muffs^000000...	Если собираетесь в более холодные края, советую взять с собой ^3355FFEar Muffs^000000...
+Ear Muffs are my family's specialty, and we provide it to customers who have ^FF33551 Cursed Ruby^000000, ^3311AA1 Headset,^000000 ^3355FF 200 Feathers^000000 and ^DDDD005000 Zeny^000000.	Ear Muffs — фирменное изделие нашей семьи, и мы даём их клиентам, у которых есть ^FF33551 Cursed Ruby^000000, ^3311AA1 Headset,^000000 ^3355FF 200 Feather^000000 и ^DDDD005000 Zeny^000000.
+Oh Yeah? That sounds good.	О, да? Звучит хорошо.
+No thank you, Ma'am.	Нет, спасибо, госпожа.
+Here, I will give you this pre-made one.	Вот, я дам вам этот готовый.
+Thank you for buying our product. You won't regret purchasing our Ear Muffs: Satisfaction guaranteed~	Спасибо за покупку нашего товара. Вы не пожалеете, что купили наши Ear Muffs: удовольствие гарантировано~
+Oh dear...	Ох, батюшки...
+You don't have enough money or items. Unfortunately, we can't give any discounts. Please understand that we have to make a living...	У вас не хватает денег или предметов. К сожалению, скидок мы не делаем. Пожалуйста, поймите, что нам нужно на что-то жить...
+That's fine.	Ничего.
+I believe we	Верю, что мы
+will meet again.	ещё встретимся.
+...One of these days.	...Когда-нибудь.
+ArrrGggghh!	А-а-ар-р-р!
+Ah, No I can't...	Ах, нет, я не могу...
+*Huk*	*Ик*
+Now even my eyes have gone mad!! Why do these bugs suddenly seem so cute?! Nooooooo~!!!	Теперь даже мои глаза сошли с ума!! Почему эти жуки вдруг кажутся такими милыми?! Не-е-е-е-ет~!!!
+Show Ora Ora	Показать Ora Ora
+Give Ora Ora	Отдать Ora Ora
+Oooooohhhh!!!	О-о-о-о-ох!!!
+Is, is this	Это, это
+the one?!	тот самый?!
+Ora Ora!!	Ora Ora!!
+I'll make it short! Give it to me, and I will give you my treasure! So how's my idea? Wanna deal?	Скажу коротко! Отдай его мне, а я дам тебе своё сокровище! Ну как тебе моя идея? Сделка?
+Muhahahahah!!!	Му-ха-ха-ха-ха!!!
+I finally have this!	Наконец он у меня!
+Stupid and Disgusting	Тупые и мерзкие
+Thief Bugs!!	жуки-воры!!
+You will pay!!!	Вы заплатите!!!
+Huk...Huk...	Ик...Ик...
+Sorry, I was out of control with pleasure for a while. Now, I will give my treasure as promised.	Извини, я на минуту потерял контроль от радости. Теперь я отдам своё сокровище, как обещал.
+When you wear this over your mouth and start to breathe, it filters junk out before getting to your lungs.	Когда надеваешь это на рот и начинаешь дышать, оно фильтрует грязь, прежде чем та попадёт в лёгкие.
+Kakakakakaka!	Ка-ка-ка-ка-ка!
+to use this	чтобы пользоваться этим
+Huhuhuhuhu...	Ху-ху-ху-ху...
