@@ -110157,3 +110157,303 @@ When you approach, they stop talking for a second and make a seat for you.	Коли 
 Start a conversation.	Почати розмову.
 Hey, young man.	Агов, юначе.
 It's very impressive that you're able to come this far...	Дуже вражає, що ти зміг дістатися так далеко...
+It's not fun listening to my story only.	Слухати лише мою історію нецікаво.
+You should go talk to Fome and Chiba, too.	Поговори ще з Fome і Chiba.
+And Let me know if you ever solve the mystery of Bifrost Tower.	І скажи мені, якщо колись розгадаєш таємницю Вежі Bifrost.
+I'll be looking forward to hearing from you, hahaha.	Чекатиму звісток від тебе, ха-ха-ха.
+Oh, look at this strange traveler. 	О, гляньте на цього дивного мандрівника. 
+Come here. My name is Litrip.	Підходь. Мене звати Litrip.
+You're from Mora?	Ти з Mora?
+You must have seen Bifrost Tower on the way then?	Тоді ти, мабуть, бачив дорогою Вежу Bifrost?
+I saw it from the outside. 	Я бачив її ззовні. 
+I've gone inside the tower.	Я заходив у вежу.
+Really? That's too bad.	Справді? Шкода.
+Well, but it's good to play it safe since there are frightful monsters inside the tower.	Ну, але краще перестрахуватися, бо у вежі страшні монстри.
+It's certainly better than losing your life by being rash.	Це точно краще, ніж утратити життя через необачність.
+I see. Wasn't it pretty crazy?	Зрозуміло. Хіба там не було шалено?
+Once upon a time, It used to be a very nice observatory.	Колись це була дуже гарна обсерваторія.
+Although it's occupied by horrible monsters now.	Хоча зараз її зайняли жахливі монстри.
+Seeing that you went into the tower and came out unharmed, I can tell you're pretty skilled.	Бачу, ти зайшов у вежу й вийшов неушкодженим, тож ти досить вправний.
+There's a rumor that a suspicious alchemist resides on top of the tower.	Ходять чутки, що на вершині вежі живе підозрілий алхімік.
+No one knows why, but I heard he's been there for a good while.	Ніхто не знає чому, але я чув, що він там уже чимало часу.
+If that alchemist is still alive, he could be a living history himself since the tower, the alchemist, and Bifrost have existed even before Eclage was founded. 	Якщо той алхімік ще живий, він сам може бути живою історією, адже вежа, алхімік і Bifrost існували ще до заснування Eclage. 
+A good number of people still challenge themselves to find the mysterious legend of Bifrost Tower but so far, none of them succeeded. 	Чимало людей досі намагаються розгадати таємничу легенду Вежі Bifrost, але поки що нікому не вдалося. 
+What about Laphines?	А що Laphine?
+Hmm, Laphines?	Хм, Laphine?
+For some reason, they're not interested in Bifrost Tower at all. 	Чомусь Вежа Bifrost їх зовсім не цікавить. 
+I think they perceive it just as a natural object.	Гадаю, вони сприймають її просто як природний об'єкт.
+They're actually more than capable of solving the mystery if they wanted to but I feel like they're just respecting the existence of Bifrost Tower.	Насправді, якби захотіли, вони цілком змогли б розгадати таємницю, але мені здається, що вони просто шанують існування Вежі Bifrost.
+However, they don't necessarily stop people from going into the tower, either. So I'm thinking maybe they're just not aware of it.	Однак вони й не забороняють людям заходити у вежу. Тож я думаю, може, вони просто про це не знають.
+If you're curious, go challenge yourself and solve the mystery of the tower.	Якщо цікаво, спробуй свої сили й розгадай таємницю вежі.
+My story ends here.	На цьому моя історія закінчується.
+Go ask Fome and Chiba. They should have useful information, too. 	Спитай Fome і Chiba. У них теж мають бути корисні відомості. 
+It seems like Laphines have some official affairs to do with you. 	Схоже, у Laphine до тебе якісь офіційні справи. 
+Didn't they tell you to come to the east gate?	Хіба тобі не казали прийти до східних воріт?
+You should go.	Тобі варто піти.
+Weren't you supposed to meet someone at the east gate?	Хіба ти не мав із кимось зустрітися біля східних воріт?
+Since the last time I saw you talking to the guard, I hear your name here and there. 	Відколи я бачив, як ти говориш із вартовим, я то тут, то там чую твоє ім'я. 
+Is it something important? You've become pretty famous here.	Щось важливе? Ти тут уже доволі відомий.
+The celebratory atmostphere for the new king is almost gone now.	Святкова атмосфера на честь нового короля майже розвіялася.
+But something feels weird here.	Але тут щось не так.
+Just like a feeling of emptiness that comes after an exciting festival...	Як те відчуття порожнечі, що настає після захопливого свята...
+I'm thinking about going to the tower again with Chiba.	Думаю знову піти до вежі з Chiba.
+I heard it's got a nice view.	Я чув, там гарний краєвид.
+If I'm lucky enough, I'll go to Mora, too.	Якщо пощастить, піду й до Mora.
+Although I prefer traveling alone,	Хоча я волію мандрувати сам,
+I don't mind having some company in dangerous areas.	у небезпечних місцях не проти мати компанію.
+But you...Hmm...I don't think you're skilled enough to travel around this area.	Але ти... Хм... Не думаю, що ти досить вправний, щоб мандрувати цими краями.
+I know Laphines perform a huge ceremony for the succession of kingship but I don't know exactly what the ceremony is about.	Я знаю, що Laphine влаштовують величезну церемонію на честь успадкування королівської влади, але не знаю, в чому саме вона полягає.
+It's a rare opportunity to see the ceremony with your own eyes since Mayor Jun lives pretty long. 	Побачити церемонію на власні очі — рідкісна нагода, бо Мер Jun живе досить довго. 
+You're a human from Midgard.	Ти людина з Midgard.
+I'm Chiba.	Я Chiba.
+As you can see, I'm a traveler just like you.	Як бачиш, я мандрівник, як і ти.
+I think local area information is the most important when traveling. 	Думаю, у подорожі найважливіші відомості про місцевість. 
+You think so, too?	Ти теж так думаєш?
+I heard there's a way to avoid a rift that is blocking Jotunheim...	Я чув, що є спосіб оминути розлам, який перекриває Jotunheim...
+Do people really travel through Hazy Forest?	Невже люди справді мандрують через Hazy Forest?
+By magic!	Магією!
+So it is.	Он як.
+That's how strong humans are, I guess.	Мабуть, ось наскільки сильні люди.
+When I was Mora, I heard there are many missing men in Hazy Forest...	Коли я був у Mora, то чув, що в Hazy Forest зникло багато людей...
+Indeed...people who get to Mora first use magic to help others travel?	Справді... ті, хто першими дістаються Mora, магією допомагають іншим подорожувати?
+That's brilliant.	Геніально.
+Anyway it's true that there are active interactions thanks to you people.	Хай там як, правда, що завдяки вам, людям, спілкування пожвавилося.
+I should be grateful for that.	Мушу бути за це вдячним.
+Do you want to know something more interesting?	Хочеш дізнатися щось цікавіше?
+Everyone in Alpheim knows about it, but I'm sure you people have never heard about it.	Усі в Alpheim про це знають, але певен, ви, люди, ніколи про це не чули.
+Among Laphines, have you seen the taller ones with especially bright skin and gorgeous wings?	Ти бачив серед Laphine вищих, з особливо світлою шкірою й розкішними крилами?
+They're the 'Donas.' By the way, normal-looking Laphines are called 'Papang' in their language. 	Це 'Dona'. До речі, звичайних на вигляд Laphine їхньою мовою звуть 'Papang'. 
+It sounds like some kind of a snack, but well, we should respect them. 	Звучить як назва якоїсь закуски, але, що ж, треба їх поважати. 
+The reason Donas are taller and gorgeous is because they're all candidates for Mayor.	Dona вищі й розкішніші, бо всі вони — кандидати в Мери.
+That is, they all have a chance of becoming the king.	Тобто кожен із них має шанс стати королем.
+We're not talking about upper class or lower class here. They are classified according to their job.	Мова не про вищий чи нижчий стан. Їх поділяють за родом занять.
+It might not be important, but it's good to know about it as a foreigner.	Може, це й не важливо, але чужинцеві добре про це знати.
+Anyway, Donas have strong magical powers and they live longer. But since there are not many of them most of them are assigned to important positions. 	Хай там як, Dona мають сильну магічну силу й живуть довше. Але їх небагато, тож більшість призначають на важливі посади. 
+Who knows? It might be good to win their favor. Hahaha.	Хтозна? Може, варто здобути їхню прихильність. Ха-ха-ха.
+The throne of the king of Laphines seems to be inherited by blood, but it isn't in reality.	Здається, трон короля Laphine успадковують за кров'ю, але насправді це не так.
+Mayor Jun is known to emerge among the Donas but it's just exactly that.	Відомо, що Мер Jun з'являється серед Dona, але саме лише так.
+He literally just emerges without any kind of a formal inheritance process.	Він буквально просто з'являється без жодної формальної процедури успадкування.
+Isn't it pretty interesting?	Хіба не цікаво?
+You received information related to Laphines from Chiba. 	Ти отримав від Chiba відомості про Laphine. 
+Let's go talk to other travelers.	Поговорімо з іншими мандрівниками.
+If I came earlier, I could have become a part of a historic moment...	Якби я прийшов раніше, міг би стати частиною історичної миті...
+but I missed it. Kekeke.	але я її проґавив. Ке-ке-ке.
+Wasn't there an Eclage Guard looking for you just now?	Хіба тебе щойно не шукав вартовий Eclage?
+You'd better respect Laphines as much as possible in order to avoid any discord.	Краще якомога більше поважати Laphine, щоб уникати розладу.
+It's the basis of traveling.	Це основа подорожей.
+Didn't you go somewhere with an Eclage Guard?	Хіба ти не ходив кудись із вартовим Eclage?
+If you're lost on the way, ask the guard at the east gate. 	Якщо заблукаєш дорогою, спитай вартового біля східних воріт. 
+So, you weren't a mere traveler after all.	Отже, ти зрештою не простий мандрівник.
+Mm...should I try to go through Hazy Forest?	М-м... може, спробувати пройти Hazy Forest?
+Maybe it's too much...isn't it?	Мабуть, це занадто... правда?
+I'll just go to the tower with Litrip again.	Я просто знову піду до вежі з Litrip.
+Oh, I should hurry and go back to where I was. 	О, треба мерщій повертатися туди, де я був. 
+Eh, good to see you again.	Е, радий знову тебе бачити.
+We should have introduced ourselves earlier if we knew we would run into each other so often like this.	Треба було раніше познайомитися, якби ми знали, що так часто перетинатимемося.
+I'm Minuel.	Я Minuel.
+It's such a common name. I don't even know what it means.	Таке поширене ім'я. Навіть не знаю, що воно означає.
+I think my parents just gave me a name that is easy on the ear.	Гадаю, батьки просто дали мені ім'я, приємне на слух.
+Come to think of it, I heard the news.	Якщо подумати, я чув новину.
+You've decided to work in Eclage...	Ти вирішив працювати в Eclage...
+It's just a rumor.	Це лише чутки.
+Do they have a job for me?	У них є для мене робота?
+That's too bad. There was a suitable job for you.	Шкода. Для тебе була відповідна робота.
+Actually I don't have any time for myself since I have to be here all the time.	Насправді в мене немає часу на себе, бо мені весь час треба бути тут.
+Not only I, but most Laphines who are in this business are faced with that position, too.	Не лише я — більшість Laphine на цій службі в такому самому становищі.
+So, we don't have any time to decorate our Yai. 	Тож у нас немає часу прикрашати свій Yai. 
+Of course we could buy the materials. But just like any other consumers, we would like to gather them on our own.	Звісно, матеріали можна купити. Але, як і будь-які покупці, ми хотіли б зібрати їх самі.
+Since you're free to go anywhere,	Оскільки ти вільно ходиш куди хочеш,
+could you gather some decorations for Yai?	чи не міг би ти зібрати прикраси для Yai?
+You need to find	Треба знайти
+5 Horns of Hillslion, 5 Magical Powers, and 5 Horse's Hooves each.	по 5 Horns of Hillslion, Magical Powers і Horse's Hooves.
+I would like to decorate it with unpolished beauty.	Я хотів би прикрасити його неогранованою красою.
+You can get the materials by hunting the monsters near Splendide, where I'm not supoosed to go.	Матеріали можна здобути, полюючи на монстрів біля Splendide, куди мені ходити не можна.
+I've heard some rumors about Hillslions, and they seem to appear in Sapha's areas.	Я чув чутки про Hillslion — схоже, вони з'являються в краях Sapha.
+Their horns, Mystic Horns of Cornuses that live in the grasslands and something called Horse's Hooves.	Їхні роги, Mystic Horns з Cornus, що живуть на луках, і щось, що зветься Horse's Hooves.
+I'm sure you would know more about those hooves than I do.	Певен, про ті копита ти знаєш більше за мене.
+Ha, do you really think so?	Ха, ти справді так думаєш?
+You will be coming here again.	Ти ще сюди прийдеш.
+Soon, in the near future. Hehehe	Скоро, найближчим часом. Хе-хе-хе
+I asked you for 5 Horns of Hillslion, 5 Mystic Horns, and 5 Horse's Hooves.	Я просив тебе принести 5 Horns of Hillslion, 5 Mystic Horns і 5 Horse's Hooves.
+You'll be able to get Mystic Horns by catching Cornuses near Splendide.	Mystic Horns можна здобути, вполювавши Cornus біля Splendide.
+These are great. Thank you so much.	Чудові. Щиро дякую.
+Soon, you'll be able to hear good news.	Незабаром почуєш добрі новини.
+You should look forward to it.	Чекай на них.
+Other Laphines around me have gone crazy about my Yai, decorated with by products of monsters. 	Інші Laphine довкола мене збожеволіли від мого Yai, прикрашеного трофеями з монстрів. 
+This could be a new trend.	Це може стати новою модою.
+Enjoy your trip.	Гарної подорожі.
+Oh, you are here!	О, ти тут!
+May I escort take you to the one who wants to meet you?	Дозволиш провести тебе до того, хто хоче з тобою зустрітися?
+Ah...is that right?	А... он як?
+I'll wait then.	Тоді я зачекаю.
+Don't worry about me.	Не хвилюйся за мене.
+I'll just wait here as long as it takes.	Я просто чекатиму тут скільки треба.
+Well, it's my job. Don't worry.	Ну, це моя робота. Не хвилюйся.
+I thought you sill had something to do.	Я думав, у тебе ще є справи.
+I see. Come find me whenever you need it.	Зрозуміло. Знайди мене, коли знадоблюся.
+I see you pretty often.	Я бачу тебе досить часто.
+I was notified in advance that the Chief of Staff requested for an audience.	Мене заздалегідь повідомили, що Керівник апарату просив про аудієнцію.
+But I'm afraid it's too early.	Але, боюся, ще зарано.
+I think you have to wait for a while.	Здається, доведеться трохи зачекати.
+Since it's about time, should I lead you in now?	Час уже настав, тож провести тебе всередину?
+Do as you wish although Mayor Jun might be upset if you keep him waiting for too long.	Роби як знаєш, хоча Мер Jun може засмутитися, якщо змусиш його довго чекати.
+May I escort you to the audience chamber?	Дозволиш провести тебе до зали аудієнцій?
+I thought you were using me for teleportation since you're here so often.	Я думав, ти користуєшся мною для телепортації, раз так часто тут буваєш.
+Mayor Jun wants to see you.	Мер Jun хоче тебе бачити.
+I don't have time to guide you right now, so I'll just tell you how to get there.	Зараз я не маю часу тебе провести, тож просто скажу, як туди дістатися.
+Go through the exit here, go up twice following the spiral road, and you'll find the entrance to the audience chamber.	Вийди через цей вихід, двічі піднімися спіральною дорогою — і знайдеш вхід до зали аудієнцій.
+This way please.	Сюди, будь ласка.
+Good to see you again.	Радий знову тебе бачити.
+The Chief of Staff? You have to go upstairs through the spiral road to see him.	Керівник апарату? Щоб його побачити, треба піднятися спіральною дорогою нагору.
+He's inside the conference hall, which is on the right side of the palace. 	Він у залі засідань, що праворуч у палаці. 
+Are you on your way from the palace again?	Ти знову з палацу?
+A scholar of magics sponsored by Shenime	Учений-маг, якого підтримує Shenime
+Is the Chief of Staff sponsoring a scholar of magics?	Керівник апарату підтримує вченого-мага?
+I had no idea...Now that I think about it...ah...that's why...	Я й гадки не мав... Якщо подумати... а... ось чому...
+When he gets off work,	Коли він закінчує роботу,
+I saw him going to the east side pretty often.	я досить часто бачив, як він іде на схід.
+His Yai is on the opposite side, but often I saw him heading east.	Його Yai з протилежного боку, але я часто бачив, як він прямує на схід.
+So I thought maybe he has someone to meet there.	Тож я подумав, може, в нього там із кимось зустріч.
+Now that I think about it, wouldn't that someone be the scholar that he is sponsoring?	Якщо подумати, чи не той це вчений, якого він підтримує?
+Of course it's just my guess...	Звісно, це лише мій здогад...
+But I'm glad if this could help you by any chance.	Але буду радий, якщо це тобі якось допоможе.
+I have to decorate Yai with the materials you brought me the other day, but I don't know when I could leave...	Мені треба прикрасити Yai матеріалами, які ти приніс днями, але не знаю, коли зможу відлучитися...
+I hope time passes as quickly as possible. 	Сподіваюся, час мине якнайшвидше. 
+Hey, what a strong and pleasant morning it is!	Агов, який бадьорий і приємний ранок!
+Wait, is it morning?	Стривай, а зараз ранок?
+Anyway, you seem so healthy just like a fresh-caught fish.	Хай там як, ти такий здоровий, наче щойно впіймана риба.
+Mm? What's that look for?	М-м? Чого ти так дивишся?
+A traveler from Mora told me that it's a popular way of saying hello...Did I say something wrong?	Мандрівник із Mora сказав мені, що це популярне привітання... Я сказав щось не те?
+Oh, by the way, the decorations you brought are very popular among other Laphines. 	О, до речі, прикраси, які ти приніс, дуже популярні серед інших Laphine. 
+I might have to ask you another favor later.	Може, згодом попрошу тебе ще про одну послугу.
+You need to find 10 Horns of Hillslion, 10 Mystic Horns, and 10 Horse's Hooves. 	Треба знайти 10 Horns of Hillslion, 10 Mystic Horns і 10 Horse's Hooves. 
+These are great. My friends will love it!	Чудові. Моїм друзям сподобається!
+Do you have a minute?	Маєш хвилинку?
+My friends love the by products of monsters that you brought me the other day and I was going to ask you if you could get some more. Is that okay?	Моїм друзям дуже сподобалися трофеї з монстрів, які ти приніс днями, і я хотів спитати, чи не дістанеш ще. Можна?
+Fine. I'll do it.	Гаразд. Зроблю.
+Maybe next time!	Може, наступного разу!
+The Horns of Hillslion, Mystic Horns, and Horse's Hooves that you brought were just so popular among my friends.	Horns of Hillslion, Mystic Horns і Horse's Hooves, які ти приніс, дуже сподобалися моїм друзям.
+I would like you to bring me 10 of each, please.	Принеси мені, будь ласка, по 10 кожного.
+Decorating Yai wildly and with unpolished beauty became a new trend among my friends.	Прикрашати Yai дико й неогранованою красою стало новою модою серед моїх друзів.
+Haha...I'll be waiting here, then.	Ха-ха... Тоді я чекатиму тут.
+Sorry, but no unauthorized entry is allowed here.	Вибач, але стороннім вхід сюди заборонено.
+I order them to lead you here.	Я наказав привести тебе сюди.
+I'm in charge of the military supplies that are sent to the outpost of Splendide.	Я відповідаю за військові припаси, які відправляють на аванпост Splendide.
+My name is Shenime.	Мене звати Shenime.
+Our supplies sent to Mora Village...	Наші припаси, відправлені до села Mora...
+oww...I'm sorry. I've been having this headache recently...	ой... Вибач. Останнім часом мене мучить головний біль...
+Anyway, I've heard that there are people	Хай там як, я чув, що є люди,
+who deliver our supplies to Splendide through Hazy Forest.	які доставляють наші припаси до Splendide через Hazy Forest.
+It's so good to see you in person. 	Як добре побачити тебе особисто. 
+People who are clever enough are already trying hard to build relationships with Eclage.	Досить кмітливі люди вже старанно налагоджують стосунки з Eclage.
+So, I'm not the first one?	Тож я не перший?
+Yes, you're not...oww...	Так, не перший... ой...
+But it doesn't matter.	Але це не важливо.
+You humans are already doing so much for Splendide and us. 	Ви, люди, вже стільки робите для Splendide й для нас. 
+Oh, the reason I'm frowning is because of this headache.	О, я хмурюся через цей головний біль.
+Don't get me wrong.	Не зрозумій мене неправильно.
+Um..anyway, to go on with my story...	Е-е.. хай там як, щоб продовжити...
+We are supposed to welcome you.	Ми маємо вас вітати.
+Should I get to the point now? I mean, the reason why I wanted to meet you. 	Перейти до суті? Тобто до того, чому я хотів із тобою зустрітися. 
+As you know already, we're disconnected from Splendide due to the accident in Bifrost.	Як ти вже знаєш, через подію в Bifrost ми відрізані від Splendide.
+And for us Laphines, it's hard to go against the will of the forest and Bifrost.	А нам, Laphine, важко йти проти волі лісу й Bifrost.
+I'm sure every fairy in Alpheim feels the same, too.	Певен, кожна фея в Alpheim почувається так само.
+Anyway, I want to know what's going on in Splendide and Jotunheim nowadays.	Хай там як, я хочу знати, що нині відбувається у Splendide і Jotunheim.
+I heard the battle against Manuk has recently calmed down to the point of a truce...	Я чув, що битва з Manuk нещодавно вщухла до перемир'я...
+and it could have been that they didn't get supplies in time.	і, може, вони не отримали припасів вчасно.
+You've answered Shenime's serious questions and describe the situation as far as you could remember.	Ти відповів на серйозні питання Shenime й описав ситуацію, наскільки пам'ятав.
+What you've told me is going to be very helpful.	Те, що ти розповів, дуже допоможе.
+Is there anything else you would like to talk about?	Хочеш поговорити ще про щось?
+I was told that Sapha made Yggdrasil Tree sick,	Мені казали, що Sapha зробили Дерево Yggdrasil хворим,
+and your side started a war in order to protect the tree	а ваша сторона почала війну, щоб захистити дерево,
+but what I know is a little bit different from that.	але те, що знаю я, трохи інакше.
+Apparently, the cause of the war seems to be the damage given to Yggdrasil Tree caused by Sapha's excessive mining, but...	Мабуть, причиною війни є шкода Дереву Yggdrasil через надмірний видобуток Sapha, але...
+Wait, stop there.	Стривай, годі.
+This war is like a holy war for us.	Для нас ця війна — наче священна.
+It's a war that we carry on upon our honor and dignity.	Це війна, яку ми ведемо заради честі й гідності.
+So whatever the truth you know is,	Тож хоч яку правду ти знаєш,
+if you're not going to hold responsibility for the backlash it might bring,	якщо не збираєшся відповідати за наслідки, які вона може спричинити,
+don't say anything at all.	нічого не кажи.
+Why are you trying to hide the truth...	Чому ти намагаєшся приховати правду...
+This is a matter between Yggdrasil the world-ash and its protector.	Це справа між Yggdrasil, світовим ясенем, і його захисником.
+Mayor Jun should be the one listening to your story, not me.	Тебе має вислухати Мер Jun, а не я.
+My work is done here.	Тут моя робота скінчена.
+What I'm saying is that I'm not the one to clear up your question.	Я кажу, що не мені розв'язувати твоє питання.
+I'll arrange a meeting with Mayor Jun for you.	Я влаштую тобі зустріч із Мером Jun.
+In the middle of the conversation, Shenime stopped talking and frowned as if he was having a headache again.	Посеред розмови Shenime замовк і скривився, наче в нього знову розболілася голова.
+After massaging his head for a while, he looked much better and continued to go on.	Трохи помасажувавши голову, він помітно повеселішав і продовжив.
+Promise me that you will not tell anyone 	Пообіцяй, що нікому не розкажеш
+about the truth that you believe.	про правду, в яку віриш.
+Yes, I promise.	Так, обіцяю.
+You put me on the spot.	Ти ставиш мене в незручне становище.
+I don't want you to be the cause of friction.	Я не хочу, щоб ти став причиною тертя.
+Can't you just keep it to yourself before discussing the matter with Mayor Jun?	Хіба не можна просто тримати це при собі, доки не обговориш це з Мером Jun?
+No, I can't!	Ні, не можу!
+Fine, I won't tell anyone.	Гаразд, нікому не скажу.
+I see that you've made up your mind.	Бачу, ти вирішив.
+It's your loss..	Тобі ж гірше..
+I'll arrange a meeting to let Mayor Jun get to know you.	Я влаштую зустріч, щоб Мер Jun із тобою познайомився.
+You need to wait a little bit. Please bear with us.	Треба трохи зачекати. Будь ласка, потерпи.
+I'll notify the guard that brought you here.	Я повідомлю вартового, що привів тебе сюди.
+Go find the guard after some time. 	Згодом знайди вартового. 
+Until then, I hope you have a good time.	А доти, сподіваюся, ти добре проведеш час.
+I'll send you to the plaza.	Я відправлю тебе на площу.
+By the way, the guard who is going to lead you will be at the east gate. Don't forget the time.	До речі, вартовий, що тебе проведе, буде біля східних воріт. Не забудь про час.
+Shenime is pressing his head with a hand and seems to be having a headache.	Shenime тисне рукою на голову, схоже, в нього болить голова.
+This headache has gotten worse recently.	Останнім часом цей головний біль посилився.
+....What brings you here?	....Що тебе сюди привело?
+Didn't Mayor call you?	Хіба Мер тебе не кликав?
+You should go talk to him.	Тобі варто з ним поговорити.
+Shenime held his hand out with a suspicious smile.	Shenime простягнув руку з підозрілою усмішкою.
+This is one of the places you should watch carefully.	Це одне з місць, за якими варто уважно стежити.
+Shouldn't you, a foreigner, consider it as an honor and receive the offer?	Хіба тобі, чужинцю, не варто вважати це за честь і прийняти пропозицію?
+You're hesitating too much.	Ти надто вагаєшся.
+[Stranger Laphine]	[Незнайомий Laphine]
+If you're looking for Shenime, that's too bad. I'm newly appointed to his position since he disappeared out of the blue.	Якщо шукаєш Shenime, то шкода. Мене нещодавно призначили на його посаду, бо він раптово зник.
+I have to work. So, if it's not anything important, I would like you to not bother me.	Мені треба працювати. Тож якщо нічого важливого, прошу мене не турбувати.
+You need to wait a little longer to see Mayor Jun.	Щоб побачити Мера Jun, треба ще трохи зачекати.
+He is pretty busy, so please bear with us.	Він досить зайнятий, тож, будь ласка, потерпи.
+There's another guard who was supposed to be guiding you...	Мав бути ще один вартовий, щоб тебе провести...
+I can't go anywhere right now.	Я зараз не можу нікуди відлучитися.
+There's a guard at the east side of the plaza near the gate.	На східному боці площі біля воріт є вартовий.
+I notified him already, so just ask him to guide you.	Я вже його повідомив, тож просто попроси його провести тебе.
+Did you tell Mayor Jun about what you think?	Ти розповів Мерові Jun, що думаєш?
+He should be the one to decide.	Вирішувати має він.
+It seems like you haven't even met him yet. Ask the guard to guide you.	Схоже, ти ще навіть із ним не зустрічався. Попроси вартового тебе провести.
+I've heard about you.	Я чув про тебе.
+You've decided to work for Eclage?	Ти вирішив працювати на Eclage?
+At the starting point of Bifrost, there should be a messenger stamping his feet.	Біля початку Bifrost має бути гонець, що тупцює на місці.
+It's a messenger that we sent in an effort to contact Splendide regularly,	Це гонець, якого ми послали, щоб регулярно підтримувати зв'язок зі Splendide,
+but I think it's still difficult to do so.	але, здається, це досі важко.
+If you could help us with that, wouldn't other Laphines think better of you?	Якби ти нам із цим допоміг, хіба інші Laphine не думали б про тебе краще?
+You are a foreigner yet you gained Mayor's recognition, which is rare.	Ти чужинець, але здобув визнання Мера, а це рідкість.
+I'm supposed to give you something..	Я маю тобі дещо дати..
+Oh, yes. Mayor has bestowed a wing on you.	О, так. Мер дарує тобі крило.
+It's nothing huge, but it's not common, either.	Нічого надзвичайного, але й не звичайне.
+Just shake it gently and you'll find yourself in Eclage anytime. 	Просто легенько струсни ним — і будь-коли опинишся в Eclage. 
+It's an item that fits you perfectly. I mean you, who work for the king. Hehe.	Предмет якраз для тебе. Тобто для тебе, що працює на короля. Хе-хе.
+Ah, you've come at just the right time.	А, ти прийшов саме вчасно.
+I heard you've been going to Bifrost Tower recently?	Я чув, ти останнім часом ходиш до Вежі Bifrost?
+I wanted to ask you a favor since you're going there anyway...	Я хотів попросити тебе про послугу, раз ти однаково туди ходиш...
+Actually, I'm sponsoring a scholar of magics.	Насправді я підтримую вченого-мага.
+He needs some materials for experiments, and I was told you can find the materials in Bifrost Tower. 	Йому потрібні матеріали для експериментів, і мені сказали, що їх можна знайти у Вежі Bifrost. 
+If it's okay, can you do me a favor?	Якщо ти не проти, зробиш мені послугу?
+Of course I'll give you a big reward.	Звісно, я щедро винагороджу тебе.
+I was worried since it's something unexpected for you. I'm so glad.	Я хвилювався, бо для тебе це несподівано. Як я радий.
+Collect the following items for me, please.	Будь ласка, збери для мене такі предмети.
+I need Dustballs and bookmarks made of fallen leaves.	Мені потрібні Dustball і закладки з опалого листя.
+Bring me 10 of each for now, please.	Поки що принеси по 10 кожного, будь ласка.
+Ah, that's too bad.	А, шкода.
+I'll ask someone else then.	Тоді попрошу когось іншого.
+I need 10 dustaballs and 10 bookmarks made of fallen leaves.	Мені потрібно 10 Dustball і 10 закладок з опалого листя.
+You found them!	Ти їх знайшов!
+This should last for a while. 	Цього має вистачити надовго. 
+Who is the scholar of magics?	Хто цей учений-маг?
+I'm just sponsoring him personally. 	Я просто особисто його підтримую. 
+Scholars and alchemists who belong to the door of truth fall short in many areas aside from research. 	Учені й алхіміки, що належать до брами істини, у багатьох справах, окрім досліджень, не надто тямущі. 
+Some of them can't make a living and things like that...	Дехто з них не може заробити на життя й таке інше...
+The one I'm sponsoring is one of them. 	Той, кого я підтримую, — один із них. 
+I would like to meet him.	Я хотів би з ним зустрітися.
+That's not going to be possible.	Це неможливо.
+He is in the middle of a very important experiment, and since he's so sensitive, he doesn't like meeting strangers. 	Він посеред дуже важливого експерименту, а оскільки він дуже чутливий, то не любить зустрічатися з незнайомцями. 
+It's difficult for me to tell you about him and besides, I'm not obligated to tell you about his personal information. 	Мені важко про нього розповідати, до того ж я не зобов'язаний розкривати тобі його особисті відомості. 
