@@ -127257,3 +127257,303 @@ Has been in service in Comodo... Current duty is unknown. Location : A casino in
 Security officer of Jawaii... Location : A tavern in Jawaii.	Офіцер безпеки Jawaii... Місцезнаходження: таверна в Jawaii.
 - No result has been found.-	- Нічого не знайдено.-
 - Search magic is being shut down.-	- Пошукова магія вимикається.-
+- There is no response from the search magic.-	- Пошукова магія не відповідає.-
+- Would you like to shut down immediately?-	- Вимкнути негайно?-
+ - If you shut down without properly closing the magic -	 - Якщо вимкнути, не закривши магію належним чином, -
+- there is a high possibility to damage unsaved data. -	- велика ймовірність пошкодити незбережені дані. -
+- ........search magic is being shut down. -	- ........пошукова магія вимикається. -
+You can tell our government doesn't really know how to allocate its funds and resources.	Видно, що наш уряд не дуже вміє розподіляти кошти й ресурси.
+First, there's Jawaii. Do newlyweds really need an entire island for themselves? Then again, I am single so I'm probably biased.	По-перше, Jawaii. Невже молодятам справді потрібен цілий острів? Утім, я неодружений, тож, мабуть, упереджений.
+And look at me. Geniuses aren't supposed to waste their precious time doing useless things for libraries!	А погляньте на мене. Генії не повинні марнувати свій дорогоцінний час на безглузді справи для бібліотек!
+Ah, please do not touch any books in that section. ...I'm sure there's nothing there that could be useful to you.	А, будь ласка, не чіпайте книжок у тому розділі. ...Певен, там немає нічого корисного для вас.
+Hey...! I thought I said not to touch those!	Гей...! Я ж казав їх не чіпати!
+Thank you. Feel free to browse through the other sections.	Дякую. Сміливо переглядайте інші розділи.
+It's really nice to have visitors in the Library, especially when so many people don't read books nowadays.	Дуже приємно, коли до бібліотеки приходять відвідувачі, особливо коли нині стільки людей не читає книжок.
+Ah, please do not touch any books in that section.	А, будь ласка, не чіпайте книжок у тому розділі.
+....there is nothing much useful for you there.	....там для вас нічого особливо корисного.
+I told you not to touch books there!	Я ж казав не чіпати там книжок!
+Good, you may go check other sections though.	Добре, але інші розділи можете переглянути.
+It's good to see a man visiting a library when people don't read books nowadays.	Приємно бачити, що людина приходить до бібліотеки, коли нині люди не читають книжок.
+This work is really getting to me. Going on a mission with my war buddies sounds a lot better than this.	Ця робота мене вже дістала. Піти на місію з бойовими товаришами — набагато краще, ніж оце.
+At least in those days, I felt like I was actually doing something useful!	Тоді принаймні я відчував, що роблю щось справді корисне!
+Before we went out on our last mission, the seven of us were like brothers and sisters. If ^FF0000he^000000 didn't disobey the order, we'd still be together today.	Перед нашою останньою місією ми всемеро були як брати й сестри. Якби ^FF0000він^000000 не порушив наказ, ми б і досі були разом.
+Wait, what was his name...? That's weird. There's no way I could forget something like that...	Стривайте, як же його звали...? Дивно. Не може бути, щоб я таке забув...
+H-how can I not remember his name! He's the reason my life is...!	Я-як я можу не пам'ятати його імені! Через нього моє життя...!
+^333333*Groan...*^000000	^333333*Стогне...*^000000
+I.... My head...	Я.... Моя голова...
+My head hurts...	Голова болить...
+^3355FFZan looks very confused and his eyes begin to glaze with a dazed look. You try speaking to him again, but he doesn't respond at all.^000000	^3355FFZan має дуже розгублений вигляд, і його очі скляніють. Ви знову пробуєте з ним заговорити, але він зовсім не відповідає.^000000
+How am I been doing?	Як я поживаю?
+Well, I work for the Blacksmith Guild, picking out good weapons to supply the Crusaders.	Ну, я працюю на Гільдію Blacksmith, відбираю добру зброю для постачання Crusader.
+Sometimes, I get really bored with what I'm doing. I keep trying to convince myself that my job's important to future Crusaders, but...	Іноді мені стає дуже нудно. Я весь час переконую себе, що моя робота важлива для майбутніх Crusader, але...
+You know what? A lot of people have been asking me weird questions about me recently. I feel like I'm getting spied on, but maybe I'm just getting paranoid.	Знаєте що? Останнім часом багато людей ставлять мені дивні питання про мене. Відчуваю, ніби за мною шпигують, але, може, це просто параноя.
+Yeah, on our final mission...	Так, на нашій останній місії...
+Final...? What the? I know it happened, but for some reason, all I can envision is a complete blank when I try to think about it.	Останній...? Що за? Я знаю, що це було, але чомусь, коли намагаюся про це думати, бачу лише порожнечу.
+I... I guess I need something to remind me? I know it happened, but... I'm so confused.	Я... Мабуть, мені потрібно щось, що нагадає? Я знаю, що це було, але... Я так заплутався.
+^3355FFZan seems to be having a very difficult time recalling that specific memory of his past.^000000	^3355FFZan, схоже, дуже важко пригадати саме цей спогад із минулого.^000000
+- You started telling him what you have read from the document.-	- Ви почали розповідати йому, що прочитали в документі.-
+The upper part decided to disband the 3rd squad... after the following mission.	Після цієї місії керівництво вирішило розформувати 3-й загін...
+During the mission, an unexpected incident happened... acting on his own ^0000FFauthority^000000.	Під час місії стався непередбачений інцидент... діяння на власний ^0000FFрозсуд^000000.
+The squad leader concluded the member's behaviour as ^0000FFinsubordination^000000...	Командир загону визнав поведінку члена ^0000FFнепокорою^000000...
+The 3rd squad was disbanded... Currently Rebarev Doug is researching the signs of God.	3-й загін розформували... Нині Rebarev Doug досліджує знаки Бога.
+Y-yeah that's right! And then three days after we started the mission, we found some kind of...	Т-так, правильно! А через три дні після початку місії ми знайшли якийсь...
+Well, I'm not sure what it was. But we found an ^0000FFunknown fragment^000000 that was a sign from God! And then...!	Ну, не знаю, що це було. Але ми знайшли ^0000FFневідомий уламок^000000, що був знаком від Бога! А тоді...!
+And then...	А тоді...
+Oh. Oh God.	О. О Боже.
+I can't remember...	Не пам'ятаю...
+I can't think about anything further than that. I can't even remember what we found. But I'm sure it was damned important.	Далі не можу ні про що думати. Навіть не пам'ятаю, що ми знайшли. Але певен, що це було страшенно важливо.
+^3355FFZan stood still in silence, with a pained look on his face.^000000	^3355FFZan стояв мовчки з болісним виразом обличчя.^000000
+I recalled something.	Я дещо згадав.
+3 days later from the day we started our mission, we found ^0000FFan unknown fragment^000000 that was a sign of God!	Через 3 дні після початку місії ми знайшли ^0000FFневідомий уламок^000000, що був знаком Бога!
+And then... And then... And then...	А тоді... А тоді... А тоді...
+I am sorry...I cannot remember more than that...	Вибачте...далі нічого не пам'ятаю...
+I cannot even remember what it was that we found...	Навіть не пам'ятаю, що ми знайшли...
+I have been suffering ^0000FFever since the 3 months^000000 later...	Я страждаю ^0000FFвідтоді, як минуло 3 місяці^000000...
+- He stood still with a painful look on his face.-	- Він стояв мовчки з болісним виразом обличчя.-
+^3355FFGrabbing his head, tearing his hair and writhing in Agony, Zan kept repeating the same words over and over again...^000000	^3355FFСхопившись за голову, рвучи на собі волосся й корчачись від муки, Zan знову й знову повторював ті самі слова...^000000
+3 days later! We f-found some ^0000FFfragment^000000! It was G-God's sign! But why can't I remember?! Why?!	Через 3 дні! Ми з-знайшли якийсь ^0000FFуламок^000000! Це був з-знак Бога! Але чому я не пам'ятаю?! Чому?!
+Hey yo.	Здоров.
+importance of supply?	важливість постачання?
+Any military force or party needs their supplies to be replenished...	Будь-якому війську чи загону треба поповнювати припаси...
+For instance, let's say your group go on hunting without a healer...	Наприклад, скажімо, ваша група йде на полювання без цілителя...
+I suppose that's why I'm working here in the Blacksmith Guild. As weapon quartermaster, I'm obligated to provide supplies for the Crusader forces.	Мабуть, тому я й працюю тут, у Гільдії Blacksmith. Як інтендант зброї я зобов'язаний постачати припаси силам Crusader.
+Oh... Well then. In that case.	О... Що ж. У такому разі.
+Let me tell you about some useful knowledge I learned while working with the Blacksmiths.	Розповім вам дещо корисне, чого навчився, працюючи з Blacksmith.
+A Blacksmith character's forging skills are affected by the DEX and LUK stats...	На кування персонажа Blacksmith впливають показники DEX і LUK...
+^3355FFThe Inn Employee eyes you suspiciously.^000000	^3355FFПрацівниця заїжджого двору підозріло на вас дивиться.^000000
+I don't think I know that person. I guess that guy left before I started working here, maybe?	Здається, я не знаю цієї людини. Мабуть, той хлопець пішов ще до того, як я почала тут працювати?
+^3355FFOnce you said that name, she immediately drew closer to you and began speaking in a low, threatening tone.^000000	^3355FFЩойно ви назвали це ім'я, вона одразу наблизилася до вас і заговорила тихим загрозливим тоном.^000000
+[Scary Inn Employee]	[Страшна працівниця заїжджого двору]
+Who the hell are you? If you try anything funny, I'll rip your heart out!	Хто ти в біса такий? Якщо щось утнеш, я вирву тобі серце!
+Why are you so curious?! Are you one of them?! How the hell did you find me?!	Чого ти такий допитливий?! Ти один із них?! Як ти, в біса, мене знайшов?!
+That old must be afraid of the rumor spreaded to public...	Той старий, мабуть, боїться, що чутки поширяться...
+...he must be that desperate to send men to find me.	...мабуть, він у такому відчаї, що посилає людей мене шукати.
+However! I am not in the mood for guiding you to him today!	Проте! Сьогодні я не в настрої вести тебе до нього!
+Okay, I think it's the time to give out a hint to the old dog. But, you got only one chance to listen to me.	Гаразд, гадаю, настав час дати старому псові підказку. Але ти маєш лише один шанс мене вислухати.
+I cannot trust you as I saw you lying.	Я не можу тобі довіряти, бо бачила, як ти брешеш.
+It's the time to go to bed!	Час спати!
+I am not in the mood for guiding you to him today!	Сьогодні я не в настрої вести тебе до нього!
+You're a sly dog, aren't you?	Ти хитрий пес, еге ж?
+Well, I don't think a hint will do any harm. Somehow you don't look that dangerous.	Що ж, гадаю, підказка не зашкодить. Чомусь ти не здаєшся таким уже небезпечним.
+I am sorry to tell you this...but	Вибач, що кажу це...але
+You are the type of a man that I hate the most!	ти саме той тип чоловіків, якого я найбільше ненавиджу!
+Oh well, sometimes that can be looked as cute.	Ну що ж, іноді це може здаватися милим.
+Listen to me well, I am giving you only one chance.	Слухай уважно, я даю тобі лише один шанс.
+I am sorry but I think you misunderstood something here.	Вибачте, але, гадаю, ви щось неправильно зрозуміли.
+When you move to the entrance, you can also enter a PvP zone though a PvP doorman.	Підійшовши до входу, ви також можете потрапити до PvP-зони через PvP-воротаря.
+Usually you can visit inns in big towns.	Зазвичай заїжджі двори є у великих містах.
+If you want to take some rest or to compete your power with others, this is the place where you come.	Якщо хочете відпочити чи помірятися силами з іншими, вам сюди.
+- She welcomed you with professional manner as though there was nothing happened. -	- Вона привітала вас професійно, ніби нічого не сталося. -
+Oh, also I have a secret to tell you...	О, а ще я маю вам дещо сказати по секрету...
+I was told that the inn master is planning some kind of shady business.	Мені казали, що господар заїжджого двору замишляє якусь темну справу.
+ - I think it was called as 'the rest project for all' or something...	 - Здається, це звалося 'проєкт відпочинку для всіх' чи якось так...
+But don't tell anyone that I told you this, please!	Але, будь ласка, нікому не кажіть, що це я вам сказала!
+- You tried your best to make him calm down and told him what you have found from the document.-	- Ви щосили намагалися його заспокоїти й розповіли, що знайшли в документі.-
+- You pulled out a doll and used it as though it spoke to him a story. -	- Ви дістали ляльку й ніби від її імені розповіли йому історію. -
+-You must find something that can make him calm down.-	-Треба знайти щось, що його заспокоїть.-
+- As you saw him acting like a child, it would be a good idea to bring something that is attractive to children. -	- Бачачи, що він поводиться як дитина, добре було б принести щось привабливе для дітей. -
+- He was nodded his head and chewing his finger happily just like children do when they're happy. -	- Він кивав головою й радісно гриз палець, як роблять щасливі діти. -
+- He seemed to be fine enough to be asked few questions.-	- Здавалося, він досить спокійний, щоб відповісти на кілька питань.-
+She...she's my sister. And she's also a rogue.	Вона...вона моя сестра. А ще вона rogue.
+My family always expected more... That was why I volunteered to be a crusader.	Моя родина завжди чекала більшого... Тому я й зголосився стати crusader.
+My sister was so upset at me... she got me a job in the inn anyway.	Сестра так на мене засмутилася... але однаково влаштувала мене на роботу в заїжджий двір.
+Oh, I remember something. She told me not to tell anyone...	О, я дещо згадав. Вона казала нікому не розповідати...
+- He whispered to your ears.-	- Він прошепотів вам на вухо.-
+She said... it seems rogue guild wants something from me.	Вона сказала... схоже, rogue guild чогось від мене хоче.
+How have I been doing? I am afraid of the people visiting me.	Як я поживаю? Я боюся людей, що до мене приходять.
+Rogue guild promised to protect me... but they scared the hell out of me sometimes.	Rogue guild обіцяла мене захистити... але іноді вони мене страшенно лякають.
+My sister said I acted strange after retirement... She's gonna spread rumors.	Сестра каже, що після відставки я поводився дивно... Вона поширюватиме чутки.
+I don't know...I cannot remember it...	Не знаю...не пам'ятаю...
+?!... Wait, I just remembered a thing...	?!... Стривайте, я щойно дещо згадав...
+I saw ^0000FFMegingjard^000000. That thing looked like a fragment of something.	Я бачив ^0000FFMegingjard^000000. Та річ була схожа на уламок чогось.
+Waaaaaaaaaaaaahhhhhhh! You are same as others! Go away!	Ва-а-а-а-а-а-а-а-а! Ви такі самі, як інші! Ідіть геть!
+Waaaaaaaaaaaaahhhhhhh! Go away!	Ва-а-а-а-а-а-а-а-а! Ідіть геть!
+And...that night...I heard an argue with the leader.	І...тієї ночі...я чув суперечку з командиром.
+Sleepy...my head is hurting. I want to rest now...	Спати хочеться...голова болить. Хочу відпочити...
+Wahhhhh! My head... is hurting so bad!	Ва-а-а-ах! Моя голова... так болить!
+It's quiet and boring, as per usual. Let's see if there's any Swordmen I can recruit today.	Як завжди, тихо й нудно. Подивимося, чи вдасться сьогодні завербувати якихось Swordman.
+Ah! Yeah, our old leader back in the 3rd Squad. Heh. I haven't seen him since we were disbanded.	А! Так, наш колишній командир у 3-му загоні. Хе. Я не бачив його відтоді, як нас розформували.
+Me? Yeah, I'm always busy recruiting future Crusaders.	Я? Так, я завжди зайнятий вербуванням майбутніх Crusader.
+We always welcome Swordmen of great ability!	Ми завжди раді здібним Swordman!
+How does it sound? Why don't you volunteer to become a Crusader?	Ну як? Чому б вам не зголоситися стати Crusader?
+Last mission? Eh, I don't really remember it.	Остання місія? Е, я її не дуже пам'ятаю.
+*yawn*...so boring.	*позіхає*...як нудно.
+Let's see...if there is any swordsman I can recruit...?	Подивимося...чи є якийсь swordsman, якого я можу завербувати...?
+Ah right. Our old leader. Now I remember: He was a pretty self righteous jerk!	А, точно. Наш колишній командир. Тепер згадав: він був досить самовдоволеним покидьком!
+Can you believe he used to say that ^0000FFno one is more religious than him^000000?!	Уявляєте, він казав, що ^0000FFніхто не побожніший за нього^000000?!
+In the records, it says that one of us was punished for insubordination. That's a complete lie.	У записах сказано, що одного з нас покарали за непокору. Це суцільна брехня.
+That's all I can remember. I better take some Green Herbs now.	Ось і все, що я пам'ятаю. Краще мені прийняти трохи Green Herb.
+Ah! Yeah, our old leader. I haven't seen him since we were disbanded.	А! Так, наш колишній командир. Я не бачив його відтоді, як нас розформували.
+Me? Yeah, I'm not doing so bad. Keeping busy recruiting future Crusaders.	Я? Так, у мене все непогано. Зайнятий вербуванням майбутніх Crusader.
+Huh...? Why would you want to know?	Га...? А навіщо вам знати?
+- You told him what you have found from the document. -	- Ви розповіли йому, що знайшли в документі. -
+The 3rd squad was secretly assigned to track down ^0000FFthe signs of God^000000.	3-й загін таємно отримав завдання вистежити ^0000FFзнаки Бога^000000.
+^3355FFAs he listened to the record of the 3rd Squad, Jack O looked a little confused.^000000	^3355FFСлухаючи запис про 3-й загін, Jack O виглядав трохи розгубленим.^000000
+Huh...? I might not be able to remember a whole lot, but the part about ^0000FFinsubordination^000000 can't be right.	Га...? Може, я й не пам'ятаю багато, але частина про ^0000FFнепокору^000000 не може бути правдою.
+Our old leader was so arrogant... Not a normal thing to say.	Наш колишній командир був такий пихатий... Таке не звичайно казати.
+Excuse me, I need to take some Green Herbs.	Перепрошую, мені треба прийняти трохи Green Herb.
+^3355FFJack O busily chewed on some Green Herbs.^000000	^3355FFJack O заклопотано жував Green Herb.^000000
+^333333*Yawn...*^000000 It's quiet and boring.	^333333*Позіхає...*^000000 Тихо й нудно.
+Basically, you'd be volunteering to be part of our military.	По суті, ви зголосилися б служити в нашому війську.
+By the way, bring a doll to the kid in front of me.	До речі, принесіть ляльку дитині переді мною.
+^333333*Sigh...*^000000 I haven't gotten any response from them. I don't know if I can wait much longer to join the Kafra Corporation.	^333333*Зітхає...*^000000 Від них досі жодної відповіді. Не знаю, чи довго ще зможу чекати, щоб вступити до Kafra Corporation.
+Oh, an adventurer! I actually used to be a Crusader. My name is Emma Searth.	О, шукач пригод! Колись я була Crusader. Мене звати Emma Searth.
+Sadly, I haven't succeeded yet because I was diagnosed with some weird ^0000FFamnesia^000000.	На жаль, мені поки не вдалося, бо в мене діагностували якусь дивну ^0000FFамнезію^000000.
+^3355FFThe scent of your Memory Bookmark seems to bring clarity to her thoughts.^000000	^3355FFАромат вашої Memory Bookmark, схоже, прояснює її думки.^000000
+I was born in a wealthy family... My parents insisted that I become a Sage or a Scholar.	Я народилася в заможній родині... Батьки наполягали, щоб я стала Sage чи Scholar.
+In the end, I ended up running away from them by joining the Crusaders. I got the chance to join an elite squad.	Зрештою я втекла від них, вступивши до Crusader. Мені випала нагода потрапити до елітного загону.
+But after that day, everything went wrong. I feel like we were even betrayed...	Але після того дня все пішло шкереберть. Мені здається, нас навіть зрадили...
+Ah, let's not talk about it. Maybe if you had some sort of ^0000FFmemory^000000 aid, like a bookmark...	А, не будемо про це. Може, якби у вас був якийсь засіб для ^0000FFпам'яті^000000, як-от закладка...
+One day, I happened to see Ms. Leilah at work here. She's my idol, and she's the reason why I want to become a Kafra Lady.	Одного дня я випадково побачила тут на роботі пані Leilah. Вона мій кумир, і саме через неї я хочу стати Kafra Lady.
+^3355FFRemembering that a Green Herb was able to relieve Jack O, you gave a Green Herb to Emma.^000000	^3355FFЗгадавши, що Green Herb допомогла Jack O, ви дали Emma Green Herb.^000000
+Let me try to remember every one in our squad. Jack O, The Nineball, Zan.Huadoku, Cuaque Donon, Myself... Egni... Egnigem?	Спробую згадати всіх у нашому загоні. Jack O, The Nineball, Zan.Huadoku, Cuaque Donon, я... Egni... Egnigem?
+I'm not even sure how much I've actually forgotten.	Я навіть не певна, скільки насправді забула.
+^0000FFJack O, The Nineball, Zan.Huadoku, Cuaque Donon, Egnigem.^000000 Oh, I really miss those guys...	^0000FFJack O, The Nineball, Zan.Huadoku, Cuaque Donon, Egnigem.^000000 О, як я сумую за ними...
+Egnigem... That name makes me so sad. I'm not quite sure why, but...	Egnigem... Від цього імені мені так сумно. Не знаю чому, але...
+Egnigem... That name makes me so sad.	Egnigem... Від цього імені мені так сумно.
+^3355FFEmma turns away before you can see her cry.^000000	^3355FFEmma відвертається, перш ніж ви встигаєте побачити її сльози.^000000
+I really appreciate you coming here. I want you to have this.	Я дуже ціную, що ви прийшли. Хочу, щоб це було у вас.
+Egnigem... I really want to remember everything.	Egnigem... Я так хочу все згадати.
+I hear the Kafra Ladies always travel around the world! Hopefully, one of these days, I'll be able to work for the Kafra Corporation too.	Кажуть, Kafra Lady завжди мандрують світом! Сподіваюся, колись і я зможу працювати в Kafra Corporation.
+Wha...? You wanna talk?	Шо...? Поговорити хочеш?
+What am I, your personal psychiatrist?! Lemme alone, I'm busy here!	Я тобі що, особистий психіатр?! Дай спокій, я зайнятий!
+Wha--? Him again?! Tell him I'm fine! Why's he gotta send all these people just to ask a silly question?	Шо--? Знову він?! Скажи йому, що я в порядку! Чого він посилає всіх цих людей, аби спитати дурницю?
+3rd squad? Yeah, I used to be in that. We used to be real good buddies.	3-й загін? Так, я там був. Ми були справжніми друзями.
+Zan.Huadoku, Cuaque Donon, Jack O, Emma Searth and The Nineball.	Zan.Huadoku, Cuaque Donon, Jack O, Emma Searth і The Nineball.
+Gambling? I love it! I love it the most when I leave with more Zeny than I came in with! Hahaha!	Азартні ігри? Обожнюю! Найбільше люблю, коли йду з більшою кількістю Zeny, ніж прийшов! Ха-ха-ха!
+A man's hobby is drinking, or didn't you know that? Mwahahaha!	Хобі справжнього чоловіка — випивка, ти що, не знав? Муа-ха-ха-ха!
+Hmm? What's up?	Хм? Шо таке?
+I'm busy here! Awright, now which one do I bet on...?	Я тут зайнятий! Так, на кого ж поставити...?
+Huh? What's that old geezer want this time? Tell 'em I'm fine! Why the hell does he keep sending people...	Га? Чого той старий пень знову хоче? Скажи йому, що я в порядку! Якого біса він усе посилає людей...
+What the hell!? Stop talking about him! I never wanna see his face again!	Якого біса!? Годі про нього! Я більше ніколи не хочу бачити його пику!
+Damn geezer... How much is he being paid for studying what we all found?!	Клятий старий... Скільки йому платять за дослідження того, що ми знайшли?!
+Yeah... I just don't care anymore.	Так... Мені вже просто байдуже.
+3rd squad? Yeah, I used to be in that.	3-й загін? Так, я там був.
+3rd squad? Don't know, don't care~ Do I look like a stupid Crusader?	3-й загін? Не знаю й знати не хочу~ Я що, схожий на дурного Crusader?
+Gambling?! I love gambling! But I haven't been lucky enough yet. Hahaha~!	Азартні ігри?! Обожнюю азартні ігри! Але мені поки не щастило. Ха-ха-ха~!
+Gambling...! Some risks you take, and others you shouldn't. I feel sorry for that guy, E--	Азартні ігри...! Одні ризики варто брати, інші — ні. Мені шкода того хлопця, E--
+Ergh...? Damn, I can never remember his name.	Е-ех...? Трясця, ніяк не можу згадати його імені.
+Where exactly do framed Crusaders go? Niflheim, Vahalla...?	Куди потрапляють обмовлені Crusader? До Niflheim, до Vahalla...?
+Speaking of which, I haven't had a drink for a looong time.	До речі, я так давно не пив.
+Oooh, looks like you've got a tasty beverage. Gimmie~!	О-о-о, схоже, у тебе є смачний напій. Дай~!
+^3355FFRoyal Myst dips his hand into your inventory and helps himself to an Alcohol.^000000	^3355FFRoyal Myst запускає руку у ваш інвентар і пригощається Alcohol.^000000
+Why mention it? You gonna bring me something I'll like? Bwahahaha!	Нащо згадувати? Принесеш мені щось, що мені сподобається? Бва-ха-ха-ха!
+^333333*Hiccup*^000000 Oh yeah, this is the stuff.	^333333*Гик*^000000 О так, оце воно.
+Hey! You did me a favor, so I'll tell you eeeeeverythiiing~~!!	Гей! Ти зробив мені послугу, тож я розповім тобі все-е-е-е~~!
+Eh heh heh~ I just know I'm gonna win this time!	Хе-хе-хе~ Я просто знаю, що цього разу виграю!
+I'm the 'The Nineball', the security officer of Jawaii!	Я 'The Nineball', офіцер безпеки Jawaii!
+I've been told that there have been many unruly drunkards here lately...	Мені казали, що останнім часом тут багато буйних п'яниць...
+It is in our best interest to make your experience here as enjoyable as possible.	У наших інтересах зробити ваше перебування тут якомога приємнішим.
+^3355FFHe acted very bright and friendly, but for a fleeting moment, you were able to glimpse a hint of sadness in his eyes.^000000	^3355FFВін поводився дуже жваво й привітно, але на коротку мить ви помітили в його очах тінь смутку.^000000
+^3355FFIt doesn't seem that you'll be able to get him to talk about what exactly happened in the 3rd Squad...^000000	^3355FFСхоже, змусити його розповісти, що саме сталося в 3-му загоні, не вдасться...^000000
+Why have you returned to this lonely place of darkness?	Навіщо ти повернувся до цього самотнього місця темряви?
+Please go back to the world of the living.	Будь ласка, повертайся до світу живих.
+I've been watching you. I see you've been busy looking for the truth, haven't you?	Я стежив за тобою. Бачу, ти зайнятий пошуком правди, так?
+I can provide you with the answers. I'm the only member to retain all of my memories...	Я можу дати тобі відповіді. Я єдиний член загону, що зберіг усі спогади...
+The official record is misleading. We found Megingjard in three days!	Офіційний запис оманливий. Ми знайшли Megingjard за три дні!
+Rebarev Doug wanted the belt for himself. I opposed him, and he killed me in a trap.	Rebarev Doug хотів пояс собі. Я виступив проти, і він убив мене в пастці.
+Rebarev reported a mutiny and said I led it. The squad was brainwashed for three months.	Rebarev доповів про бунт і сказав, що я його очолив. Загону три місяці промивали мізки.
+Now he studies the fragments using kingdom funds. You must find the truth.	Тепер він вивчає уламки за кошти королівства. Ти маєш знайти правду.
+The worst part is that Emma Searth has no recollection of me. I loved her, and now she's forgotten me.	Найгірше те, що Emma Searth мене не пам'ятає. Я кохав її, а тепер вона мене забула.
+I'm in Nifflheim because I can't move on without her.	Я в Nifflheim, бо не можу піти далі без неї.
+Thank you for listening to me...	Дякую, що вислухав...
+Listen... I'm going to imbue you with the ^FF0000last vestiges of my strength^000000...	Слухай... Я наділю тебе ^FF0000останніми рештками своєї сили^000000...
+As a Crusader... this is the best thing I can do.	Як Crusader... це найкраще, що я можу зробити.
+Imbuing you with the ^666666last vestiges of my strength^000000...	Наділяю тебе ^666666останніми рештками своєї сили^000000...
+May the heavens answer me as I call upon the light of justice!	Хай небеса відповідять мені, коли я закликаю світло справедливості!
+May you always shine with the light of truth.	Хай ти завжди сяєш світлом правди.
+I really wish that Emma Searth could remember me...	Як би я хотів, щоб Emma Searth мене згадала...
+^3355FFHis eyes seemed to moisten with sadness.^000000	^3355FFЙого очі, здавалося, зволожилися від смутку.^000000
+Were you betrayed by fate as well, or are you simply a wanderer?	Тебе теж зрадила доля, чи ти просто мандрівник?
+I can feel a strange force	Я відчуваю дивну силу,
+growing stronger and stronger,	що дедалі міцнішає
+somewhere on in Rune-Midgard.	десь у Rune-Midgard.
+Can you feel it?	Ти її відчуваєш?
+Something must be	Мабуть, щось
+going on!	відбувається!
+I'm waiting for the day	Я чекаю дня,
+when I'll finally get to	коли нарешті сам
+see Thor's thunder for myself.	побачу грім Thor.
+I believe that one of these days,	Я вірю, що колись
+my dream will become reality.	моя мрія здійсниться.
+In exchange for the ores that	В обмін на руду, яку
+you have brought me, I will	ти мені приніс, я
+give you one of my family	дам тобі один із родинних
+treasures.	скарбів.
+My ancestors will be glad	Мої предки будуть раді,
+that that their treasure was	що їхній скарб
+used for a good purpose.	послужило добрій справі.
+You have two options in	У тебе два варіанти
+choosing a treasure. You can	вибору скарбу. Можеш
+have a treasure that will be	узяти скарб, що буде
+useful to yourself, or something	корисним тобі, або щось,
+that may suit one of your friends.	що може пасувати комусь із друзів.
+So which treasure would you like to have?	То який скарб ти хочеш?
+An item that I can use.	Предмет, яким я можу користуватися.
+An item that my friend can use.	Предмет, яким може користуватися мій друг.
+I see. Give me a moment to find a suitable item for you.	Зрозуміло. Дай мені хвилинку знайти для тебе відповідний предмет.
+I see. Give me a moment to find a suitable item for your friend.	Зрозуміло. Дай мені хвилинку знайти відповідний предмет для твого друга.
+I seem to recall that I put	Здається, я поклав
+it somewhere around... Hmm.	його десь біля... Хм.
+It must be around--Ah!	Він має бути біля--А!
+Here we are~	Ось він~
+Once again, I thank you for the trouble you've gone through on my behalf.	Ще раз дякую за клопіт, якого ти зазнав заради мене.
+I'm unsure of how this treasure works, but I hope it will be useful to you. From what I know, I believe this is a rare item.	Не знаю, як працює цей скарб, але сподіваюся, він тобі знадобиться. Наскільки я знаю, це рідкісний предмет.
+I'll be waiting for the day when I'll see Thor's thunder for myself. I believe that, one of these days, the dream I've had will come true.	Я чекатиму дня, коли сам побачу грім Thor. Вірю, що колись моя мрія здійсниться.
+50 Rough Oridecon	50 Rough Oridecon
+I need 50 Rough Oridecon and 50 Rough Elunium.	Мені потрібні 50 Rough Oridecon і 50 Rough Elunium.
+I don't have much time, so go ahead and continue on your journeys if you can't bring those to me.	У мене небагато часу, тож якщо не можеш їх принести, мандруй далі.
+I sense a strange energy growing more powerful somewhere on this continent...	Я відчуваю, як десь на цьому континенті зростає дивна енергія...
+Can you feel it? Something must be going on!	Ти її відчуваєш? Мабуть, щось відбувається!
+I think we'd better wait and see what's happening. Someone will deliver the news to us. Though, I am unsure of whether or not it will be good news or bad...	Гадаю, краще почекати й подивитися, що станеться. Хтось принесе нам новини. Хоча не знаю, добрі вони будуть чи погані...
+You've met the four Dwarven Blacksmiths. I've heard that they will rarely speak to humans.	Ти зустрів чотирьох гномів-ковалів. Я чув, що вони рідко говорять із людьми.
+So you must be special if you were able to talk to them.	Тож ти, мабуть, особливий, якщо зміг із ними поговорити.
+Do you think that my dream will come true? Do you believe Thor's Mjolnir will appear before the eyes of humans? I'm afraid great change will come to this world.	Як думаєш, моя мрія здійсниться? Віриш, що Mjolnir Thor з'явиться перед людськими очима? Боюся, у світі настануть великі зміни.
+Thank you for going through such trouble on my behalf. I wish to give you one of my family treasures as a token of my gratitude.	Дякую, що зазнав стільки клопоту заради мене. Хочу дати тобі один із родинних скарбів на знак вдячності.
+However, I hope you understand that my family would grow suspicious if one of the treasures were to just go missing.	Проте сподіваюся, ти розумієш, що моя родина запідозрить щось, якщо один зі скарбів просто зникне.
+Hmm, however, I don't think they'll complain if I exchanged one of the treasures for something else. Let me think...	Хм, проте не думаю, що вони скаржитимуться, якщо я обміняю один зі скарбів на щось інше. Дай подумати...
+I should be able to give you one of our family heirlooms if you can bring be 50 Rough Oridecons and 50 Rough Eluniums.	Я зможу дати тобі одну з наших родинних реліквій, якщо принесеш мені 50 Rough Oridecon і 50 Rough Elunium.
+You don't have to do that if you don't want to. But it seems our family heirlooms would be more useful to an adventurer such as yourself...	Якщо не хочеш, можеш цього не робити. Але, схоже, наші родинні реліквії будуть кориснішими для такого шукача пригод, як ти...
+The Dwarven Blacksmiths must be upset at you for some reason.	Гноми-ковалі, мабуть, чомусь на тебе розсердилися.
+Remember my sister's suggestion and speak to them with great courtesy. Carefully choose words of respect lest they be insulted.	Пам'ятай пораду моєї сестри й говори з ними дуже ввічливо. Ретельно добирай шанобливі слова, щоб їх не образити.
+You should be okay now. By this time, they've probably forgotten the insult. But make sure you speak to my sister for advice first.	Тепер усе має бути гаразд. На цей час вони, мабуть, уже забули образу. Але неодмінно спершу порадься з моєю сестрою.
+Sorry for the trouble.	Вибач за клопіт.
+Listen...I can feel unknown energy arising somewhere in this continent.	Слухай...я відчуваю, як десь на цьому континенті здіймається невідома енергія.
+Can you feel it? There must be something going on...!	Ти її відчуваєш? Мабуть, щось відбувається...!
+I think we'd better wait to see what's happening. Someone will deliver the news to us. I am not sure if it will be a good news or a bad news.	Гадаю, краще почекати й подивитися, що станеться. Хтось принесе нам новини. Не знаю, добрі вони будуть чи погані.
+One of my ancestors supposedly was a servant of Thor. Still, I find it difficult to believe.	Один із моїх предків нібито був слугою Thor. Утім, мені важко в це повірити.
+If the gods have all these powers, how could a mere human be of any real assistance?	Якщо в богів стільки сили, як проста людина могла б їм справді допомогти?
+Adventurer, I have an interesting story to tell you. Last night, I had the most amazing dream where I was the servant of Thor, god of thunder.	Шукачу пригод, маю для тебе цікаву історію. Минулої ночі мені наснився дивовижний сон, у якому я був слугою Thor, бога грому.
+In this dream, I traveled with Thor to Jotunnheim, land of giants. During our journey, he told me many interesting stories about gods and heroes.	У цьому сні я мандрував із Thor до Jotunnheim, землі велетнів. Дорогою він розповідав мені багато цікавих історій про богів і героїв.
+Of course, I can't remember everything clearly, but it was truly fantastic.	Звісно, я не все чітко пам'ятаю, але це було справді чудово.
+For some reason, I can vividly recall what Thor told me about his weapon, Mjolnir. Mjolnir is a Dwarven masterpiece.	Чомусь я яскраво пам'ятаю, що Thor розповідав про свою зброю, Mjolnir. Mjolnir — шедевр гномів.
+Thor told me that Dwarves are extremely talented artisans, and their works are supreme. So as I was thinking about my dream, I remembered...	Thor сказав, що гноми — надзвичайно обдаровані майстри, а їхні витвори неперевершені. Тож, думаючи про свій сон, я згадав...
+There is a mountain that has the same name as Thor's weapon. Surely, the two have some relation to each other.	Є гора з такою самою назвою, як зброя Thor. Напевно, вони якось пов'язані.
+I've also recently heard a rumor that Dwarven Blacksmiths also reside on Mount Mjolnir.	А ще нещодавно я чув чутку, що на горі Mjolnir живуть гноми-ковалі.
+I understand the mountain is dangerous, and that I'm in no position to ask such a thing...	Розумію, що гора небезпечна й що я не маю права про таке просити...
+I can't help wanting to know for myself whether or not there is truth to my dream. Is it possible for Mjolnir to resurface?	Але не можу не хотіти сам дізнатися, чи є правда в моєму сні. Чи може Mjolnir знову з'явитися?
+If you don't mind, I'd like to ask you to explore this mountain and search for these Dwarven Blacksmiths.	Якщо не заперечуєш, я хотів би попросити тебе дослідити цю гору й пошукати тих гномів-ковалів.
+I see. But I still appreciate that you took the time to listen to me.	Зрозуміло. Але однаково дякую, що знайшов час мене вислухати.
+Hopefully someday I'll learn the truth about my dreams and about Mjolnir itself.	Сподіваюся, колись я дізнаюся правду про свої сни й про сам Mjolnir.
+Thank you, thank you so much! Even though it won't be easy, I have faith that if the Dwarven Blacksmiths do exist, you'll be able to find them.	Дякую, щиро дякую! Хоч це буде нелегко, я вірю, що коли гноми-ковалі існують, ти зможеш їх знайти.
+Oh, and please speak to my sister Roskva first. She is outside the North entrance of Prontera.	О, і, будь ласка, спершу поговори з моєю сестрою Roskva. Вона за північним входом до Prontera.
+I'm sure that she can give you useful information if you're fortunate enough to encounter the Dwarves.	Певен, вона дасть тобі корисні відомості, якщо тобі пощастить зустріти гномів.
+I'm truly lucky to meet such an adventurer like yourself. I wish you the best of luck.	Мені справді пощастило зустріти такого шукача пригод, як ти. Бажаю тобі успіхів.
+I believe in you. Just be courageous.	Я вірю в тебе. Тільки будь сміливим.
+can be found to the East.	можна знайти на сході.
+Travel in a clock wise direction	Мандруй за годинниковою стрілкою
+around Rune-Midgard and seek	довкола Rune-Midgard і шукай
+out the other Dwarves in order.	інших гномів по черзі.
+Your final destination will be	Твій кінцевий пункт —
+to the North.	на півночі.
+can be found to the North.	можна знайти на півночі.
+Travel in a counter clock wise	Мандруй проти годинникової
+direction around Rune-Midgard	стрілки довкола Rune-Midgard
+and seek out the other Dwarves	і шукай інших гномів
+in order. Your final destination	по черзі. Твій кінцевий пункт —
+will be to the East.	на сході.
+A long long time ago, many	Давним-давно сюди
+people used to frequent this	часто приходили люди.
+area. Friends and families	Друзі й родини
+would live here, sharing	жили тут, ділячи
+happiness and sadness.	радість і смуток.
