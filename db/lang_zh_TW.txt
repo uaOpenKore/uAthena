@@ -7413,3 +7413,569 @@ Hello, hello~	你好，你好~
 Why don't you buy	何不買一些
 some Red Potions?	Red Potion 呢？
 They're essential for travel, and these Red Potions are the best for newer adventurers~	它們是旅行的必需品，而這些 Red Potion 最適合新手冒險者~
+the powers and responsibilities	力量與責任——
+of a disciple of ^ff0000Taekwon Do^000000.	身為 ^ff0000Taekwon Do^000000 弟子的力量與責任。
+You certainly have an eye for bargains. Here you go, 10 Red Potions fresh from the... Potioner...	你真會找便宜貨。給你，10 瓶剛從……藥水師那裡做好的 Red Potion……
+You can't afford	你買不起
+these potions...	這些藥水……
+when you have enough	等你有足夠的
+Zeny, alright?	Zeny 再來，好嗎？
+There's no way you carry all of this! Why don't you put some of your stuff in Kafra Storage before coming back?	你根本拿不動這些！何不先把一些東西放進 Kafra 倉庫再回來？
+But don't	不過要是
+complain if	這些藥水
+these potions	賣完了，
+are sold out!	可別抱怨喔！
+I'm selling sets of	我在賣成套的
+Would you like some?	你要一些嗎？
+using my shop.	光顧我的店。
+Ooops!	哎呀！
+I'm sorry, but you don't have enough Zeny. I've got to stay in business somehow, you know?	很抱歉，你的 Zeny 不夠。我總得想辦法維持生意，你知道的吧？
+You better put some of your stuff in Kafra Storage, you can't carry much else!	你最好把一些東西放進 Kafra 倉庫，你拿不了更多東西了！
+Well, I'm sorry	嗯，很遺憾
+to hear that. But	聽到這個。不過
+I guess I'll see	我想我們
+you later.	改天見。
+Welcome to my shop.	歡迎光臨我的店。
+I'm just a young girl who's a victim of circumstance, forced to sell potions on the street for dirt cheap prices.	我只是個被命運捉弄的年輕女孩，被迫在街上用超低價賣藥水。
+to buy 10 Red Potions	買 10 瓶 Red Potion
+Now I can finally	現在我終於
+afford food again...	又買得起食物了……
+I am sorry, but you don't have enough money. Would you please get some more Zeny before coming back?	很抱歉，你的錢不夠。能不能請你多帶點 Zeny 再回來？
+You can't possibly carry any more items. Why don't you put your things in Kafra Storage first?	你不可能再拿更多道具了。何不先把東西放進 Kafra 倉庫？
+But I hope you	不過我希望你
+see that I'm offering	看得出我給你的
+you a really good price.	是非常好的價格。
+^666666*Sniff Sniff*^000000	^666666*吸鼻子*^000000
+Heh heh...!	嘿嘿……！
+you know your	你懂
+stuff. You're a	行情嘛。你自己
+Merchant yourself,	也是個 Merchant，
+But sorry buddy.	不過抱歉了，老兄。
+Rules are rules.	規矩就是規矩。
+You gotta meet my price	想要這些藥水，
+if you want these potions.	就得付我開的價。
+But sorry buddy. I can't let you carry more than you can handle.	不過抱歉了，老兄。我不能讓你拿超過你負荷的東西。
+You ought to free up some of your inventory space when you get the chance.	有機會的話，你應該騰出一些背包空間。
+Just looking	只是
+around, eh?	看看，是嗎？
+But you better take	不過看到真正的
+advantage of a real	好買賣時，
+deal when you see one!	你最好把握機會！
+Don't say anything.	什麼都別說。
+I know what you want.	我知道你要什麼。
+10 Red Potions, right?	10 瓶 Red Potion，對吧？
+I'll sell them to you	我就賣給你
+Good products at affordable prices! That's my ethic as a merchant.	好商品，合理價！這就是我身為商人的原則。
+Ooh, but you don't even have enough Zeny to purchase these potions. I'm sorry, but I can't sell these just to lose money, you know?	喔，可是你連買這些藥水的 Zeny 都不夠。很抱歉，我可不能賠本賣，你知道的吧？
+Ooh, but it doesn't look like you've got enough inventory space to carry any more items.	喔，可是看起來你沒有足夠的背包空間再拿更多道具了。
+Well, I can't force you to buy these, but I'm telling you that you're passing up a real bargain!	嗯，我不能強迫你買，但我告訴你，你錯過了一筆真正的好買賣！
+Let me give you	讓我給你
+As you've noticed, receiving any damage causes you to reel in pain, stunning you for an instant. Thus, rapidly attacking enemies are dangerous since it's difficult to counter or escape them.	你應該注意到了，受到任何傷害都會讓你痛得踉蹌，瞬間僵直。因此，快速攻擊的敵人很危險，因為很難反擊或逃脫。
+Activating Endure enables you to shrug off attacks. You'll receive damage, but enemy attacks will not impede you as much. This means you can counter enemy attacks or escape if you need to.	發動 Endure 能讓你不受攻擊影響。你仍會受到傷害，但敵人的攻擊不太會阻礙你。這表示需要時你可以反擊或逃跑。
+Of course, you can't use Endure forever. However, the more you increase the level of the Endure	當然，你不能一直使用 Endure。不過，Endure 技能的等級越高，
+skill, the longer Endure's effect will last. Also, remember that Endure also has a skill delay.	Endure 的效果就持續越久。另外，記住 Endure 也有技能延遲。
+No...?	沒有……？
+Ah, I see that you have a fairly good understanding of the Provoke skill. Let me reward you in this small way for your efforts.	啊，看來你對 Provoke 技能有相當程度的了解。讓我用這個小小的方式獎勵你的努力。
+Y-you've mastered	你、你已經精通了
+Provoke? Impressive!	Provoke？了不起！
+I see that you've made	看來你已經
+up your mind to become	下定決心要成為
+an outstanding Swordman.	一名傑出的 Swordman。
+Here is a small reward...	這是一點小獎勵……
+In order to effectively use Provoke, you must understand	要有效使用 Provoke，你必須了解
+how it works: Provoke infuriates your opponents, making them	它的運作方式：Provoke 會激怒你的對手，讓他們
+want to attack you.	想攻擊你。
+When provoked, an enemy will have greater attack strength, making it more dangerous, but will also have reduced defense, making your enemy easier to defeat.	被挑釁時，敵人的攻擊力會提高，變得更危險，但防禦力也會降低，讓你更容易擊敗敵人。
+Ideally, you may wish to use Provoke on enemies when they are weakened enough so that you can finish them off more quickly. But that's up to you.	理想上，你可能會想在敵人被削弱到一定程度時對他們使用 Provoke，這樣就能更快解決他們。不過這取決於你。
+Also, the higher the level of Provoke that is used, the higher the attack increase and defense decrease of your target.	另外，使用的 Provoke 等級越高，目標的攻擊力提升與防禦力下降就越多。
+As an Active Skill, Provoke will consume a small amount of SP, just like Bash. So be careful not to run out of SP when using this skill.	身為主動技能，Provoke 會像 Bash 一樣消耗少量 SP。所以使用這個技能時要小心別把 SP 用光。
+I see that you understand	看來你對 Bash 技能
+a little bit about the Bash skill. But still, it's not enough. Let me explain in detail...	有一點了解。不過還不夠。讓我詳細說明……
+Still, for your training efforts, let me give you a humble reward. But remember, we still have more	不過，為了你的訓練努力，讓我給你一點小小的獎勵。但記住，我們還有更多
+of the fundamentals to cover!	基礎要講！
+That can't be right.	那不可能是對的。
+It doesn't match with	它跟我剛剛
+this algorithm I just	想出來的演算法
+made up. You've got	不吻合。你得
+to try it again!	再試一次！
+Geil and Bankley.	Geil 和 Bankley。
+Geil's...?	Geil 的……？
+Bankley's...?	Bankley 的……？
+Muestro's...?	Muestro 的……？
+Do you have any ideas?	你有什麼想法嗎？
+...Are you sure that you heard	……你確定你沒聽錯
+him right? Why don't you go check it out again?	他的話嗎？何不再去確認一次？
+I really appreciate that.	真的很感謝你。
+still doing here?	還在這裡做什麼？
+Did you find	你找到
+So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high your raise your own STR is really up to you.	所以如果你覺得自己造成的傷害相當弱，可能會需要在 ^2F4F2FSTR^000000 上投入更多能力點數。要把 STR 提高到多少，完全取決於你。
+Remember that.	記住這一點。
+And please take this.	還有，請收下這個。
+Yes, I did.	是的，我做到了。
+You did a great job.	你做得很好。
+Please say hello	請替我
+to Sister Asthe for me.	向 Asthe 修女問好。
+Have a safe trip, little one...	一路平安，小傢伙……
+If you'd like,	如果你願意，
+I can send you to	我隨時可以送你
+the convent at anytime.	去修道院。
+Whenever you feel like	每當你覺得
+you need help, come to me.	需要幫助時，就來找我。
+a young Acolyte	一位年輕的 Acolyte
+In my opinion,	依我看，
+monsters borne of darkness.	誕生於黑暗的怪物。
+return to me.	回來找我。
+deliver this letter	送這封信
+I believe	我相信
+You already	你已經
+alright? I'll be right here.	好嗎？我就在這裡。
+Now it's time	現在是時候
+The last skill	最後一個技能
+Ho ho!	呵呵！
+The first is a package to a worker in the north. His name is ^3131FFVeiner^000000. The next delivery is for ^3131FFHedrick^000000, who's near the convent entrance.	第一個是送給北邊一位工人的包裹。他的名字是 ^3131FFVeiner^000000。下一個要送給在修道院入口附近的 ^3131FFHedrick^000000。
+The third one is from the Blacksmith Guild to the ^3131FFBlacksmith^000000 who makes weapons and armor for Monks. The fourth delivery goes to ^3131FFPriest Karven^000000 in the next building.	第三個是鐵匠公會要送給為 Monk 製作武器與防具的 ^3131FF鐵匠^000000。第四個要送給隔壁建築的 ^3131FFPriest Karven^000000。
+You don't seem to	你看起來不像
+I will teach you	我會教你
+Ho ho~	呵呵~
+Thank you very much!	非常感謝你！
+^CDB79ERoof roof!^000000	^CDB79E汪汪！^000000
+^333333*Sniff*^000000	^333333*吸鼻子*^000000
+My sister...	我的妹妹……
+I... I can't...!	我……我做不到……！
+^3355FFThis isn't a skill	^3355FF這不是
+that Acolytes can use...^000000	Acolyte 能使用的技能……^000000
+Did you	你有
+This is...!	這是……！
+I can't wait	我等不及
+Would you help	你願意幫忙
+[Weapon Merchant]	[武器商人]
+I'm okay for now.	我現在還好。
+It looks like you've	看來你身為
+learned quite a lot as	Acolyte 已經學到
+an Acolyte! I hate to admit it,	很多了！雖然不想承認，
+but you're too good for me to	但你已經厲害到我不能
+call you a rookie anymore~	再叫你菜鳥了~
+Oh my.. 	天哪..
+Ho ho~!	呵呵~！
+Good luck...	祝你好運……
+Good luck,	祝你好運，
+Oh...no.. ....so.....	喔……不..……所以……
+Are you telling me	你是在告訴我
+Every god never grows old	所有的神都永遠不會老
+Goddess of immortality.	不朽女神。
+^333333*Ahem*^000000	^333333*咳咳*^000000
+What did...	做了什麼……
+God...	神啊……
+Hello, hello!	你好，你好！
+Wouldn't it be	那不是
+Is something the matter?	有什麼事嗎？
+Ah, I see. Well,	啊，我明白了。嗯，
+Exactly!	正是如此！
+Alright...!	好……！
+Get a move on!	快點動身！
+You still need	你還需要
+to get ready?	準備嗎？
+Hurry it up!	快一點！
+Wait a moment.	等一下。
+Ah, so you've learned	啊，所以你已經學會了
+Whaddya think?	你覺得怎麼樣？
+so much stuff? You better put everything you don't need into Kafra Storage.	這麼多東西？你最好把不需要的東西都放進 Kafra 倉庫。
+Well, %s,	嗯，%s，
+Remember, you	記住，你
+W-Wait!	等、等一下！
+I really like this town.	我真的很喜歡這座城鎮。
+Aaaah!	啊啊啊！
+I did it!	我做到了！
+you want to ask me?	你想問我什麼？
+^666666Zzzzz...^000000	^666666Zzzzz……^000000
+I've been waiting	我一直在等
+a favor to ask of you.	有件事想拜託你。
+that noise?	那個聲音？
+something happen?	發生什麼事了嗎？
+Prontera Church.	Prontera 教堂。
+Well, I guess	嗯，我想
+Mmm....	嗯……
+Ah~ You're here?	啊~你來了？
+Let's see if you gathered all that's needed.	讓我看看你是否收集齊了所需的東西。
+Oh you gathered them all.	喔，你全都收集齊了。
+Now are you more used to using these skills?	現在你更習慣使用這些技能了嗎？
+Once you have trained more, you can	訓練更多之後，你就能
+combine different skills to form stronger attacks.	結合不同的技能形成更強的攻擊。
+Let's take a break now before we	我們先休息一下，再
+move on to explain the other skills.	繼續說明其他技能。
+Do it.	去做吧。
+I'm not sure what it may be.	我不確定那是什麼。
+^3355FFThere are traces of poison used in a battle. You can sense its power and decide that it would be safer not to get too close to it.^000000	^3355FF有戰鬥中使用過毒的痕跡。你感覺到它的威力，決定最好別靠太近。^000000
+^3355FFThere are traces of poison used in a battle. After examining the scene carefully, I feel a little dizzy.	^3355FF有戰鬥中使用過毒的痕跡。仔細檢查現場後，我覺得有點頭暈。
+^3355FFThere are signs of a pursuit that heads south.^000000	^3355FF有往南追逐的跡象。^000000
+^3355FFThe traces of battle seem to be leading in different directions. From the peculiar smell that permeates the area, it seems that some kind of lethal poison was used in the fight...^000000	^3355FF戰鬥的痕跡似乎通往不同的方向。從瀰漫在這一帶的奇特氣味看來，戰鬥中似乎使用了某種致命的毒……^000000
+The traces lead to the east.	痕跡通往東方。
+There are a peculiar set up footsteps.	有一組奇特的腳印。
+A new trace has been added.	新增了一道痕跡。
+I sense a strong poison nearby so	我感覺到附近有強烈的毒，所以
+it is hard to approach.	很難靠近。
+It will be hard without getting rid of the poison first.	不先除去毒的話會很困難。
+It is hard to approach because of a strong poison.	因為有強烈的毒，很難靠近。
+You can neutralize the poison momentarily	你可以用 Green Potion
+with the Green Potion.	暫時中和毒性。
+Use Green Potion.	使用 Green Potion。
+Don't use it.	不使用。
+Don't investigate.	不調查。
+Investigate.	調查。
+It's not something to be concerned about.	這沒什麼好擔心的。
+Found a piece of cloth.	找到一塊布。
+There is a trace from the south. It seems to be leading to the north but I can't seem to be able to tell as of yet.	有一道從南方來的痕跡。它似乎通往北方，但我還無法確定。
+There are traces of several that have stopped by.	有好幾個人停留過的痕跡。
+I can no longer see the traces of those that were pursuiting. I only see traces of the two.	我已經看不到追擊者的痕跡了。只看到兩個人的痕跡。
+There are traces of a small amont of people.	有少數人的痕跡。
+There are traces of a small battle.	有一場小規模戰鬥的痕跡。
+There seems to have been a small battle. Traces that come from the north and some from the southeast are mixed together.	這裡似乎發生過一場小規模戰鬥。來自北方和東南方的痕跡混在一起。
+Then the traces lead to the east. More may be found by investigating more.	然後痕跡通往東方。進一步調查也許能發現更多。
+I found a piece of cloth with blood on it like before.	我找到一塊和之前一樣沾著血的布。
+- You discovered a piece of cloth with blood -	- 你發現了一塊沾血的布 -
+I could not find any other traces. More investigation should follow.	我找不到其他痕跡了。應該再進一步調查。
+There are no other peculiar traces other than one leading west.	除了一道通往西方的痕跡外，沒有其他奇特的痕跡。
+Traces lead from the east. Ones of the pursuer and the one being pursued have become similar. The gap in between must be decreasing.	痕跡從東方延伸而來。追擊者與被追者的痕跡變得相似。兩者之間的距離一定在縮短。
+Traces of a pursuit continues. Someone must have been injured seeing there is blood.	追擊的痕跡持續著。看到有血，一定有人受傷了。
+There is blood here and there so other traces should be easy to find.	到處都有血跡，所以其他痕跡應該很容易找到。
+Traces lead to the north. Ones of the pursuer and the one being pursued have become similar. The gap in between must be decreasing.	痕跡通往北方。追擊者與被追者的痕跡變得相似。兩者之間的距離一定在縮短。
+There are traces leading to the north.	有通往北方的痕跡。
+Traces leading to the north have changed direction to the southwest. More pursuers seem to have joined and stalled the group.	通往北方的痕跡轉向了西南方。似乎有更多追擊者加入，拖住了那群人。
+Within the traces of the battle, there are some leading to the southwest.	在戰鬥的痕跡中，有一些通往西南方。
+Traces lead to the south. More pursuers have joined from the north making the traces clearer.	痕跡通往南方。更多追擊者從北方加入，讓痕跡更清楚了。
+Traces lead to the south.	痕跡通往南方。
+There are traces of a harsh battle. Poison seems to have been used here and there.	有一場激烈戰鬥的痕跡。似乎到處都用了毒。
+Continue following the traces.	繼續追蹤痕跡。
+Look around a little more.	再四處看看。
+Nothing special was found.	沒有發現什麼特別的東西。
+There seem to be some traps related to some different types of poison. Ones that have gone off and others that have not are mixed together.	似乎有一些與不同種類的毒有關的陷阱。已觸發和未觸發的混在一起。
+A peculiar looking trap is found. How about pouring some Green Potion on it like before?	發現一個外觀奇特的陷阱。像之前一樣倒些 Green Potion 在上面如何？
+Pour Green Potion.	倒 Green Potion。
+Do something else.	做別的事。
+No Green Potion is in possession.	身上沒有 Green Potion。
+It did not affect anything. Other things may be necessary.	沒有任何作用。可能需要其他東西。
+Investigate the area a little more.	再稍微調查一下這一帶。
+Hit the trap by accident.	不小心碰到了陷阱。
+Make powder out of Green Herb and sprinkle it. When placing a Red Gemstone on the trap, it glows and disappears. The trap is dismantled.	把 Green Herb 磨成粉撒上去。把 Red Gemstone 放在陷阱上時，它發出光芒後消失了。陷阱被拆除了。
+Make powder out of Green Herb and sprinkle it. Nothing happens. It may need some other catalyst.	把 Green Herb 磨成粉撒上去。什麼事都沒發生。可能需要其他催化劑。
+Make powder out of Red Gemstone and sprinkle it. Nothing happens. It may need some other catalyst.	把 Red Gemstone 磨成粉撒上去。什麼事都沒發生。可能需要其他催化劑。
+Seems to need some other catalyst.	似乎需要其他催化劑。
+In front of the dismantled trap, a piece of cloth soaked in blood is found before is there.	在被拆除的陷阱前，有一塊和之前一樣浸滿血的布。
+Found 'Blood Stained Cloth'.	找到了「Blood Stained Cloth」。
+There seem to be no other Traps. Traces lead to the south.	似乎沒有其他陷阱了。痕跡通往南方。
+Traces lead to the end of the cliff. No other traces can be found.	痕跡延伸到懸崖的盡頭。找不到其他痕跡了。
+It seems like the ones being pursued fell off the cliff. Traces of those pursuiting are here and there but seem to be divided into two.	被追的人似乎掉下了懸崖。追擊者的痕跡四處都是，但似乎分成了兩路。
+Return with the data up until now.	帶著目前為止的資料回去。
+No more traces other than ones from the north.	除了來自北方的痕跡，沒有其他痕跡了。
+Ah, now you have mastered the fundamentals of the Merchant class. Just keep practicing the basic principles, like researching the market for item prices, and you should be fine.	啊，現在你已經精通 Merchant 職業的基礎了。只要持續練習基本原則，像是研究道具的市場價格，你就沒問題了。
+Although everything we do is for money, never forget customer needs and always sell your products at a suitably fair price. Otherwise, no one may buy your goods!	雖然我們做的一切都是為了錢，但永遠別忘了顧客的需求，並且總是以適當公道的價格販售商品。否則，可能沒人會買你的東西！
+Well, there's nothing more I can teach you for now. Go out into the world and make your mark as a Merchant.	嗯，我現在沒有更多可以教你的了。到世界上去，以 Merchant 的身分闖出一番名號吧。
+visit me whenever	心血來潮的時候
+the mood strikes you.	隨時來找我。
+Good luck to you~	祝你好運~
+So, have you	那麼，你有
+Well done~	做得好~
+Nice work!	做得好！
+Next time, I'll discuss the Push Cart skill. Be ready for this lecture, as Push Cart is one of the more important skills for a Merchant.	下次，我會說明 Push Cart 技能。請為這堂課做好準備，因為 Push Cart 是 Merchant 比較重要的技能之一。
+Next time, I'll discuss the	下次，我會說明
+Push Cart skill. Be ready for this lecture, as Push Cart is one of the more important skills for a Merchant.	Push Cart 技能。請為這堂課做好準備，因為 Push Cart 是 Merchant 比較重要的技能之一。
+Let me see those	讓我看看那些
+Alright, my next lesson will hopefully offer you a bit more of a challenge. Come back when you think you're ready, alright?	好，希望我的下一堂課能給你多一點挑戰。覺得準備好時再回來，好嗎？
+Incredible!	太厲害了！
+You've actually mastered the Discount skill! You're such a great student. You deserve a bit of a reward!	你真的精通了 Discount 技能！你真是個好學生。你值得一點獎勵！
+Alright, my next lesson will hopefully offer you a bit more of a challenge. Come back when you	好，希望我的下一堂課能給你多一點挑戰。當你
+think you're ready, alright?	覺得準備好時再回來，好嗎？
+Okay. Now I think we're ready for me to discuss the ^871F78Discount^000000 skill. Come back when you'd like me to tell you more about it, okay?	好。現在我想我們可以來談 ^871F78Discount^000000 技能了。想聽更多時再回來，好嗎？
+First, there's the ^871F78Item Appraisal^000000 skill. This ability, once you've learned it, allows you to ^871F78identify unknown items^000000.	首先，是 ^871F78Item Appraisal^000000 技能。學會這個能力後，你就能^871F78鑑定未知的道具^000000。
+This skill works exactly like a ^871F78Magnifier^000000, so you won't have to spend any Zeny on them. Also, this skill is mastered at ^871F78Level 1^000000.	這個技能的作用和 ^871F78Magnifier^000000 完全一樣，所以你不必花 Zeny 買它們。另外，這個技能在 ^871F78等級 1^000000 就精通了。
+I see in your eyes that you've already learned to appraise items. Haha, although having that knowledge is reward in itself, let me give you something extra!	從你的眼神我看得出你已經學會鑑定道具了。哈哈，雖然擁有那份知識本身就是獎勵，讓我再多給你一點東西吧！
+If you've checked out the market for Red Potions, you know that my price is the best. I'm offering 10 Red Potions for only 410 Zeny!	如果你看過 Red Potion 的市價，就知道我的價格是最好的。我只要 410 Zeny 就賣你 10 瓶 Red Potion！
+This will be my	這將是我的
+Please listen carefully	請仔細聽
+That is all I have to teach you about Swordman skills. Hopefully, I've been able to clear up anything you haven't understood about your job and skills.	關於 Swordman 技能，我能教你的就這些了。希望我已經幫你釐清了你對職業和技能不了解的地方。
+As for the matter concerning	至於關於
+However, I'd like	不過，我想
+to ask that you keep the	請你把
+information you've learned	你得知的資訊
+to yourself. This matter is considered highly classified...	保密。這件事被視為高度機密……
+In any case, there's no need to worry about it anymore. But if we ever need assistance, I'll remember to ask you for your help.	總之，你已經不必再擔心這件事了。不過如果我們需要協助，我會記得請你幫忙。
+You've done very well. Continue training and if you reach ^5D478BJob Level 40^000000, you can be promoted to a Knight or a Crusader.	你做得非常好。繼續訓練，如果你達到 ^5D478B職業等級 40^000000，就能晉升為 Knight 或 Crusader。
+We Swordmen typically aren't prone to being sentimental, but I'm glad to have met you. Do your best and become a splendid Swordman.	我們 Swordman 通常不太感性，但我很高興認識你。盡你所能，成為一名出色的 Swordman 吧。
+Next time, I will tell you more about the Magnum Break skill.	下次，我會告訴你更多關於 Magnum Break 技能的事。
+I'll be here when you're ready to learn more.	當你準備好學更多時，我會在這裡。
+From that gleen of toughness upon your skin, I see now that I was foolish to ask. Well done~	從你皮膚上閃耀的堅韌光澤，我現在知道問這個太傻了。做得好~
+I see that you	看來你
+know how to use the	知道如何使用
+Endure skill. Still, it wouldn't hurt if I review the basic details regarding its use...	Endure 技能。不過，複習一下它的基本使用細節也無妨……
+Since you've learned the Endure skill already, I don't think I need to explain it any further. You've done well.	既然你已經學會 Endure 技能，我想不需要再多解釋了。你做得很好。
+The time has come	時候到了
+Ah, you've returned.	啊，你回來了。
+Now I ask that you train yourself in the use of Provoke. Come back	現在我要你練習使用 Provoke。當你
+to me when you have a sufficient understanding of the use of the Provoke skill.	充分理解 Provoke 技能的用法後再來找我。
+I wish for you to find a Knight named ^5D478BDequ'ee^000000 in ^5D478BGeffen^000000. Listen carefully, this is the message	我希望你去 ^5D478BGeffen^000000 找一位名叫 ^5D478BDequ'ee^000000 的 Knight。仔細聽好，這是
+I want you to give him.	我要你轉達給他的訊息。
+^0000FFWhat happened	^0000FF那個兇手
+to the murderer?^000000	怎麼樣了？^000000
+^0000FFDid you find out who he is? If you did, what are we supposed to do now?^000000	^0000FF你查出他是誰了嗎？如果查出來了，我們現在該怎麼做？^000000
+If you use those exact words, Dequ'ee will understand what	如果你用一字不差的話說，Dequ'ee 就會明白
+you're talking about. Remember his response and let me know his answer.	你在說什麼。記住他的回應，再把他的答案告訴我。
+It shouldn't be too hard fighting the monsters on the way to Geffen, but if you encounter any that are too strong, there's no shame in running away.	前往 Geffen 路上的怪物應該不難對付，但如果遇到太強的，逃跑也不丟臉。
+The Increase HP Recovery Skill	Increase HP Recovery 技能
+is a passive skill that is always in effect and does not consume	是一直生效、不消耗
+any of your SP.	任何 SP 的被動技能。
+It enables you to regenerate your health twice as fast. This might not seem like a big deal, but it will reduce the time you need to rest from battles.	它能讓你的生命恢復速度加倍。這看起來可能不算什麼，但它會減少你戰鬥後需要休息的時間。
+Hmm, you might be able to	嗯，你也許能
+use Bash quite well, but you are not a master of it yet. I encourage you to master Bash in order to unleash its true potential!	相當熟練地使用 Bash，但你還沒精通它。我鼓勵你精通 Bash，發揮它真正的潛力！
+How have you been doing?	你最近過得怎麼樣？
+I hope you continue	希望你繼續
+Are you serious?!	你是認真的嗎？！
+try... Wait!	試試……等等！
+I think that we	我想我們
+can make sense of this	能弄懂這個
+thing! Give me a while	東西！給我一點時間
+to formulate an algorithm!	想出一個演算法！
+This is going to	這將會
+What happened	怎麼了
+Who he is...	他是誰……
+Who is behind...	幕後是誰……
+out who he is?	查出他是誰了嗎？
+Did you figure out	你查出
+who's behind all this?	這一切的幕後主使是誰了嗎？
+murderer? Did you find	兇手？你查出
+out who he is? If you did,	他是誰了嗎？如果查出來了，
+murderer? Did you figure	兇手？你查出
+out who's behind all this?	這一切的幕後主使是誰了嗎？
+business with me?	找我有事嗎？
+Were you sent by the authorities? Quit giving me such a hard time! I'm not the murderer! I don't even know who was killed. I'm not the one you're looking for!	你是當局派來的嗎？別再找我麻煩了！我不是兇手！我甚至不知道誰被殺了。我不是你要找的人！
+Sure, some weird	沒錯，有個奇怪的
+guy told me some	傢伙告訴我某種
+kind of code related to all this, but that's it! That's all I know! I'm not the killer, I'm not an accessory, nothing!	跟這一切有關的密碼，但就這樣！我知道的就這些！我不是兇手，不是共犯，什麼都不是！
+That's the code. I can't believe that I'm unable to forget this.	那就是密碼。真不敢相信我怎麼也忘不掉。
+I mean, I think I was drunk	我是說，那傢伙告訴我的時候
+when that guy told me.	我應該是喝醉了。
+What's so important about this code, and why do you guys keep hounding me about the murder?!	這個密碼到底有什麼重要的，你們為什麼一直為了兇案追著我不放？！
+You're just	你就跟
+like all the others.	其他人一樣。
+You want the code	你想要
+I know, right?	我知道的密碼，對吧？
+Happy now? Now	滿意了嗎？現在
+leave me alone and	別煩我，
+catch the murderer.	去抓兇手吧。
+Help me!	救救我！
+Please help me!	拜託救救我！
+I'm no murderer!	我不是兇手！
+I'm practically	我幾乎
+harmless!	人畜無害！
+This is code I know.	這是我知道的密碼。
+Some strange person	之前有個奇怪的人
+told it to me earlier and said	告訴我，還說
+that I'd need to know it soon!	我很快就會需要知道它！
+He said that this code	他說這個密碼
+would save my life. First,	會救我一命。起初，
+I thought he was crazy, but for	我以為他瘋了，但不知
+some reason I can't forget it.	為什麼我就是忘不掉。
+It's like he used magic or something to make it stick out in my brain. Please leave me alone, this is all I know!	就好像他用了魔法之類的，讓它深深烙印在我腦海裡。拜託別煩我，我知道的就這些！
+I didn't kill anybody...!	我沒有殺任何人……！
+I'm innocent and don't	我是無辜的，沒有
+have anything to hide!	任何要隱瞞的事！
+But look...	不過你看……
+If it helps, let me give you this weird code that some strange guy gave me. I guess it's supposed to be some kind of clue.	如果有幫助的話，我把某個奇怪的傢伙給我的這個怪密碼告訴你。我想它應該是某種線索。
+Do you understand what	你懂這是什麼
+it means? I have no idea, but	意思嗎？我完全不懂，但
+I told you everything I know!	我知道的都告訴你了！
+I feel so violated!	我覺得好受侮辱！
+Once you prove I'm innocent, are you going to compensate me for	等你證明我是無辜的，你會賠償我
+my mental suffering!?	精神上的痛苦嗎？！
+Stop bothering me	別再煩我，
+and wasting your time.	浪費你的時間了。
+You're better off hunting	你最好去找
+for the real culprit!	真正的犯人！
+A Novice?	Novice？
+Heya pal.	嗨，朋友。
+You musta skipped the Novice Training Grounds altogether! Not that I blame you though. Anyway, it's ^2F4F2FSTR^000000 that increases your attack damage, got it?	你一定完全跳過了 Novice 訓練場！不過我不怪你。總之，提升攻擊傷害的是 ^2F4F2FSTR^000000，懂了嗎？
+It's a Passive skill, so it's always in effect and won't have to use any SP to use it. The higher your Double Attack skill level, the more double attacks you'll do.	它是被動技能，所以一直生效，不需要使用 SP。Double Attack 技能等級越高，你就越常發動二連擊。
+Just like the Double Attack skill, Increase Dodge is a Passive skill. It won't use SP and it's always in	和 Double Attack 技能一樣，Increase Dodge 也是被動技能。它不消耗 SP，而且一直
+effect. If you don't like to bruise, this is your skill.	生效。如果你不喜歡受傷，這就是你的技能。
+Of course, you use 	當然，你會在緊急時刻
+the Hiding skill to hide underground in an emergency, like when you're surrounded by tough enemies. Be careful though...	使用 Hiding 技能躲到地底，像是被強敵包圍的時候。不過要小心……
+Certain monsters will still be able to find you, no matter how well you hide. There are even a few monsters that can flush you out of hiding!	不管你躲得多好，某些怪物還是能找到你。甚至有幾種怪物能把你從藏身處逼出來！
+This attack skill has the chance	這個攻擊技能有機會
+to poison your enemy for a set amount of time. While poisoned, an enemy will constantly lose its HP and will have decreased defense.	讓敵人中毒一段時間。中毒時，敵人會持續失去 HP，防禦力也會降低。
+after you learn the Envenom skill. Detoxify allows you to counteract the effects of poison on a target.	在你學會 Envenom 技能之後。Detoxify 讓你能抵消目標身上的中毒效果。
+There was a fight happened at the south of town.	城鎮南方發生過一場戰鬥。
+It was midnight when it was happened	那是在半夜發生的，
+so only few people know about this.	所以只有少數人知道。
+I stayed up late for a guild meeting	我為了公會會議熬夜到很晚，
+I accidentally witnessed the fight.	不小心目擊了那場戰鬥。
+Later I went there where the fight was occurred.	後來我去了戰鬥發生的地方。
+All I found was the traces of fight were headed south.	我只找到往南延伸的戰鬥痕跡。
+It seems the trace has something to do with Assassins...	那些痕跡似乎和 Assassin 有關……
+since the traces are poisons scattered around the place.	因為那裡到處都散落著毒。
+But that is just my assumption.	不過那只是我的推測。
+If you are interested in, go follow the traces.	如果你有興趣，就去追蹤那些痕跡吧。
+But don't get so near the traces.	不過別太靠近那些痕跡。
+They are still poisonous.	它們還有毒。
+Oh, okay then.	喔，好吧。
+I expect to see you become stronger next time.	我期待下次看到你變得更強。
+I am still ivestigating.	我還在調查。
+Oh, you did!	喔，你辦到了！
+Okay, I am ready to listen.	好，我準備好聽了。
+I was anticipating to see this time come.	我一直期待著這一刻的到來。
+- You reported him with the result of investigation -	- 你向他報告了調查結果 -
+- and a scrap of cloth which you obtained during the mission. -	- 以及你在任務中取得的布片。-
+Hmm...I see.	嗯……我明白了。
+Let me see the cloth.	讓我看看那塊布。
+- You gave him the scrap of cloth. -	- 你把布片交給了他。-
+Umm...isn't this...?	嗯……這不是……？
+You brought me really important information.	你帶來了非常重要的情報。
+As you see, the pattern on this cloth	如你所見，這塊布上的圖案
+is one of the Assassin's peculiar codes.	是 Assassin 獨特的暗號之一。
+Especially this pattern looks like	特別是這個圖案，看起來像
+ones used by high assassins.	高階 Assassin 使用的。
+Well, with this, I can figure out	嗯，有了這個，我就能弄清楚
+what happened on that night.	那天晚上發生了什麼事。
+Take care now.	保重。
+You're %s !	你是 %s！
+You've grown so much!	你長大了好多！
+I'm truly proud of you.	我真為你驕傲。
+May you	願你
+always be blessed...	永遠受到祝福……
+Welcome, little one.	歡迎，小傢伙。
+Fate must have brought	一定是命運
+us together so that we'd	讓我們
+meet today. It's nice to meet you.	今天相遇。很高興認識你。
+But I am concerned that	不過我擔心
+you may not know what to do	從現在起你可能不知道
+as an Acolyte from here on...	身為 Acolyte 該做什麼……
+I'm not worried.	我不擔心。
+Seeing your eyes filled with such determination assures me. But if you run into any trouble, feel free to ask me for help. Good bye for now, blessed child.	看到你眼中充滿這樣的決心，我就放心了。不過如果遇到任何麻煩，儘管來找我幫忙。暫時再見了，受祝福的孩子。
+There is a convent northeast	Prontera 東北方
+of Prontera called the Saint Capitolina Convent. Go there and look for ^3131FF Sister Asthe^000000. She is a sweet and gentle soul who has	有一座名為 Saint Capitolina 的修道院。去那裡找 ^3131FF Asthe 修女^000000。她是個溫柔善良的人，
+much to teach you.	有很多東西可以教你。
+I look forward to seeing you	我期待看到你
+become a better Acolyte after learning from Sister Asthe's instructions. If you like, I can send you to the convent.	在 Asthe 修女的教導下成為更好的 Acolyte。如果你願意，我可以送你去修道院。
+Go to the convent.	前往修道院。
+You're looking for someone	你在找
+that handles things with Archers	在教堂負責
+at the church? Hmm...	Archer 事務的人？嗯……
+Ah, he's away at the convent right now. If you want to meet Bishop Maugins in the Saint Capitolina Convent, travel ^3131FFnorth^000000, ^3131FFeast^000000, ^3131FFeast^000000 and then ^3131FFeast^000000 from Prontera.	啊，他現在在修道院。如果你想見 Saint Capitolina 修道院的 Maugins 主教，從 Prontera 往 ^3131FF北^000000、^3131FF東^000000、^3131FF東^000000、再往 ^3131FF東^000000走。
+Oh my, you seem	天哪，你身為 Acolyte
+to be growing quickly	似乎成長得
+into your role as an Acolyte.	很快呢。
+Was the training difficult?	訓練辛苦嗎？
+You have something	你有東西
+to give me? Oh yes, the	要給我？喔對，
+receipt! I was wondering	收據！我還在想
+what had happened. Thank	發生了什麼事。謝謝
+you for all of your trouble.	你這麼費心。
+Oh my, oh my.	天哪，天哪。
+I wonder if there is	不知道有沒有
+anything I can give you?	什麼能給你的？
+How about one of these?	這個如何？
+I know I'm not offering much,	我知道我給的不多，
+but they were quite helpful to me when I was a young Acolyte like yourself.	但在我跟你一樣是年輕 Acolyte 的時候，它們幫了我很大的忙。
+Maces	Mace
+Clubs	Club
+You are such a good person,	你真是個好人，
+a true child of the light. I hope that many others will benefit from the purity of your heart and mind.	真正的光之子。希望許多人能受惠於你純潔的心靈。
+You must now find	現在你必須找到
+your own path and become	自己的道路，用
+a better Acolyte using	自己的力量
+your own strength.	成為更好的 Acolyte。
+I am worried, but I trust in your courage and affection. May you always be protected and may	我很擔心，但我相信你的勇氣與關愛。願你永遠受到保護，
+you always be blessed.	永遠受到祝福。
+Sister Asthe in the Saint Capitolina Convent is such	Saint Capitolina 修道院的 Asthe 修女是個
+a sincere and loving person.	真誠又充滿愛心的人。
+Would you like me to send you to the convent so that you can learn from this wonderful teacher?	要我送你去修道院，好讓你向這位優秀的老師學習嗎？
+How did such	像你這樣的人
+manage to reach	怎麼會來到
+this remote place?	這麼偏遠的地方？
+I came for fun.	我是來玩的。
+Priest Praupin suggested I come here.	Praupin 牧師建議我來這裡。
+This convent is always quiet and peaceful. Sitting on the benches and feeling the almighty presense all around you is such a relaxing, meditative experience.	這座修道院總是安靜祥和。坐在長椅上，感受全能者的存在環繞著你，是非常令人放鬆、適合冥想的體驗。
+Priest Praupin?	Praupin 牧師？
+He's a very kind man	他是個非常善良的人，
+who's always thinking	總是為
+about others. So he's	別人著想。所以他
+sent you to me for training?	派你來接受我的訓練？
+Before we begin,	在我們開始之前，
+why don't you rest	何不先
+for a little bit? You must be tired after traveling all the way here. When you're ready, just come	休息一下？一路旅行到這裡你一定累了。準備好時，就來
+see me, okay?	找我，好嗎？
+This castle, Saint Capitolina Convent, is a beautiful and peaceful place that brings	這座城堡，Saint Capitolina 修道院，是一個美麗祥和的地方，能讓
+calm to any heart.	任何人的心平靜下來。
+Shall we begin	我們開始
+the lessons?	上課吧？
+have you thought about what kind of Acolyte you would like to become? It's very important that you plan for the future that you want.	你想過要成為什麼樣的 Acolyte 嗎？為你想要的未來做計畫是非常重要的。
+One that supports others.	支援他人的人。
+One that punishes evil.	懲罰邪惡的人。
+Ah, you have such	啊，你有一顆
+a generous heart!	多麼慷慨的心！
+Healing the pain of others and supporting your comrades in battle. You must have become an Acolyte in order to become a ^3131FFPriest^000000.	治癒他人的痛苦，在戰鬥中支援同伴。你一定是為了成為 ^3131FFPriest^000000 而成為 Acolyte 的。
+Priests have great supportive abilities and the power to battle evil. They use weapons to battle monsters like other fighters, but are ^3131FFforbidden from using blades^000000.	Priest 擁有強大的支援能力與對抗邪惡的力量。他們像其他戰士一樣用武器對抗怪物，但^3131FF禁止使用刀刃^000000。
+We call those who use their fists as tools of divine punishment Monks. They deliver our message	我們把用拳頭作為神聖懲罰工具的人稱為 Monk。他們以一種更……
+of love and peace in a more... colorful manner.	多采多姿的方式傳遞我們愛與和平的訊息。
+But the path towards becoming	不過成為
+a Monk will require great patience and self-restraint. You'll often see Monks training their minds	Monk 的道路需要極大的耐心與自制。你常會看到 Monk 在各地
+and bodies throughout the land.	修練身心。
+Well, you still have a long way to go. The best thing to do would be to take your time planning and consider your future seriously.	嗯，你還有很長的路要走。最好的做法是慢慢規劃，認真考慮你的未來。
+is the most necessary	是 Acolyte 最需要的
+skill for an Acolyte?	技能？
+^3131FFHeal ^000000 is a basic, yet important skill for people like us. It can recover your own health as	^3131FFHeal ^000000 是我們這種人基本卻重要的技能。它能恢復你自己的生命，
+well as that of others.	也能恢復別人的。
+^3131FFAqua Benedicta^000000 blesses	^3131FFAqua Benedicta^000000 能祝福
+normal water and turns it into Holy Water. This is an important skill, but not considered one of the essentials that all Acolytes	一般的水，把它變成 Holy Water。這是個重要的技能，但不被視為所有 Acolyte
+should know.	都應該知道的必備技能之一。
+^3131FFHeal^000000 is the most important	^3131FFHeal^000000 是 Acolyte 能學到最重要的
+skill that an Acolyte can learn. It's a special ability that can save others and defeat the	技能。這是能拯救他人、擊敗
+^3131FFTeleport^000000 allows you to instantly move to another place. It is a great skill, but it's difficult to consider it necessary for all Acolytes.	^3131FFTeleport^000000 讓你能瞬間移動到別的地方。它是很棒的技能，但很難把它視為所有 Acolyte 的必備技能。
+^3131FFHeal^000000 is the most important skill that an Acolyte can learn. It's a special ability that can save others and defeat the	^3131FFHeal^000000 是 Acolyte 能學到最重要的技能。這是能拯救他人、擊敗
+You can use the holy power	你可以用 Heal 技能中的神聖力量
+in the Heal skill to attack Undead monsters (^3131FFShift + Heal^000000). The light of truth protects the righteous and destroys the wicked.	攻擊 Undead 怪物（^3131FFShift + Heal^000000）。真理之光保護正義之人，摧毀邪惡之徒。
+Just gather the	只要把
+strength within your	你心中的力量
+heart into your hands...	聚集到雙手……
+HEAL !!	HEAL！！
+I would like to give you an assignment, but what do you	我想給你一個作業，但你
+think? I believe learning the basics is your most important	覺得呢？我相信學習基礎是你現在
+task for now.	最重要的任務。
+Well then, learn	那麼，把
+the Heal skill up to	Heal 技能學到
+^3131FFLevel 3 ^000000 and then	^3131FF等級 3 ^000000，然後
+Your strength is undeveloped,	你的力量還沒發展起來，
+so fight weaker monsters for now.	所以現在先和較弱的怪物戰鬥。
+\tI will lend you a Mace from the church, so use it well and ^3131FFreturn it^000000 when you're done, alright?	\t我會從教堂借你一把 Mace，好好使用，用完後^3131FF還回來^000000，好嗎？
+First ^0033FFstart fighting monsters around each town such as Prontera^000000. It'd be more convenient to fight the monsters here, but they might be too strong for you right now.	首先^0033FF從 Prontera 等各城鎮周圍的怪物開始戰鬥^000000。在這裡和怪物戰鬥比較方便，但牠們現在對你來說可能太強了。
+I'll change your Save Point so that you will respawn in the convent. Once you've learned Level 3 Heal, you can use a Butterfly Wing to return here.	我會更改你的儲存點，讓你在修道院重生。學會 3 級 Heal 後，你可以使用 Butterfly Wing 回到這裡。
+You can also speak to ^3131FFPriest Praupin at the Prontera Church^000000	你也可以跟 ^3131FFProntera 教堂的 Praupin 牧師^000000說話，
+and he will send you back here.	他會送你回來這裡。
+He takes special care in helping young Acolytes.	他特別用心幫助年輕的 Acolyte。
+have a safe trip.	一路平安。
+You've already	你已經
+learned how to	學會如何
+properly use the	正確使用
+Heal skill. Very good!	Heal 技能了。非常好！
+I believe you're	我相信你
+ready for me to discuss	已經準備好讓我說明
+the next subject. Now,	下一個主題了。那麼，
+let's see... Hmm...	我看看……嗯……
+completed the assignment	已經完成作業了
+already. Good work!	。做得好！
+completed the assignment.	完成了作業。
+But you must have forgotten the Mace I've lent you. Would you bring it back so that I can return it to the church?	不過你一定忘了我借你的 Mace。能把它還回來，讓我還給教堂嗎？
+a hard time training	在練習學會 3 級 Heal 時
+to learn Level 3 Heal?	遇到困難了嗎？
+Please don't be discouraged.	請別灰心。
+The basics are crucial to gaining mastery of the more advanced skills that you'll learn later. Just keep in mind that all of your efforts and suffering will become glory	基礎對於精通你之後要學的更高階技能至關重要。只要記住，你所有的努力與辛苦都會化為榮耀
+and happiness.	與幸福。
+I suppose I can tell you a little more about the Acolyte job. You already know that Novices must train and go to Prontera Church to become an Acolyte, your First Job Class.	我想我可以再多告訴你一點 Acolyte 職業的事。你已經知道 Novice 必須訓練，並前往 Prontera 教堂才能成為 Acolyte——你的一轉職業。
+After you become an Acolyte	在你成為 Acolyte 並
+at ^3131FFJob Level 40^000000, you will have the opportunity to change to a more specialized Second Job Class.	達到 ^3131FF職業等級 40^000000 後，你就有機會轉職為更專精的二轉職業。
+When changing	轉職為
+to the Second Jobs,	二轉職業時，
+Acolytes can become ^3131FFPriests^000000,	Acolyte 可以成為 ^3131FFPriest^000000——
+the apostles of mercy, or ^3131FFMonks^000000	慈悲的使徒，或成為 ^3131FFMonk^000000——
+who carry out God's wrath.	執行神之憤怒的人。
+Priests and Monks can	Priest 和 Monk 可以
+change to the Transcendent Class	拜訪 Valhalla 的 Valkyrie
+by visiting Valkyrie in Valhalla. Priests can become ^3131FFHigh Priests^000000 and Monks can become ^3131FFChampions^000000.	轉為進階職業。Priest 可以成為 ^3131FFHigh Priest^000000，Monk 可以成為 ^3131FFChampion^000000。
