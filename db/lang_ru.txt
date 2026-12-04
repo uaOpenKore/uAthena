@@ -128157,3 +128157,303 @@ an adventurer like yourself	такого искателя приключений, как вы,
 to help us in our research?	помочь нам в исследовании?
 is destroyed, any ^FF0000Cards^000000	разрушится, все ^FF0000Cards^000000,
 inserted into the weapon will also	вставленные в него, тоже
+We won't experiment on you or anything, we just need you to run some simple errands. And of course, you will be rewarded.	Мы не будем ставить на вас опыты или что-то такое, просто нужно выполнить несколько простых поручений. И, конечно, вас наградят.
+Well, if you happen to find anyone that might work well as a temporary research assistant, would you recommend them to us?	Что ж, если случайно найдёте кого-то, кто мог бы стать временным лаборантом, порекомендуете его нам?
+I'm so sorry to ask this of you, but I hope you understand that we're seriously lacking in terms of human resources.	Мне очень жаль о таком просить, но надеюсь, вы понимаете, что нам серьёзно не хватает людей.
+Really~?!	Правда~?!
+Hahahahaha! I'm so glad to hear that!	Ха-ха-ха-ха-ха! Я так рада это слышать!
+Go inside and speak to the investigators there. They're all kind of swamped, so I'm sure they'll need your assistance.	Заходите внутрь и поговорите с исследователями. Они все завалены работой, так что, уверена, им понадобится ваша помощь.
+Oh, wait...	О, погодите...
+Let me give you a temporary admission pass. Thank you so much for your help~	Давайте я выдам вам временный пропуск. Огромное спасибо за помощь~
+a temporary	временный
+admission pass.^000000	пропуск.^000000
+It's really difficult to managing a laboratory. Rival labs always try to entice our staff away or interrupt our progress.	Управлять лабораторией правда трудно. Конкуренты постоянно пытаются переманить наших сотрудников или помешать работе.
+And because of this job, it's really hard for me to enjoy having a personal life...	А из-за этой работы мне очень трудно иметь личную жизнь...
+Hahahahaha...	Ха-ха-ха-ха...
+Please just ignore what I just said. It's really not that big of a deal. ^333333*Sigh...*^000000	Пожалуйста, просто не обращайте внимания на то, что я сказала. Это правда не такое уж большое дело. ^333333*Вздыхает...*^000000
+Ah, thank you for helping us out. I hope you'll continue to lend us your assistance.	А, спасибо, что помогаете нам. Надеюсь, вы и дальше будете нам помогать.
+Although our researchers are kind of strange, they're all pretty nice and they mean well.	Хоть наши исследователи немного странные, они все довольно милые и с добрыми намерениями.
+So I hope you understand if a few of them treat you in a way that seems kind of rude.	Так что надеюсь, вы поймёте, если кто-то из них будет обращаться с вами немного грубо.
+Ah... You really helped us out a lot. Thank you for all you have done.	А... Вы нам очень помогли. Спасибо за всё, что вы сделали.
+As you already know, we're trying to find out whether or not we can reproduce 'Sleipnir,' one of the tools used by the gods.	Как вы уже знаете, мы пытаемся выяснить, можно ли воссоздать 'Sleipnir', одно из орудий богов.
+However.... So far it seems impossible, at least with the technology that we currently have. Hmm...	Однако.... Пока что, похоже, это невозможно, по крайней мере с нынешними технологиями. Хм...
+Anyways, we will continue to research and hope that we'll be able to accomplish our goal of recreating Sleipnir someday.	Как бы там ни было, мы продолжим исследования и надеемся когда-нибудь достичь цели — воссоздать Sleipnir.
+Thanks to you, we were able to complete a rudimentary study of Sleipnir. Now we can plan out a more advanced study of Sleipnir.	Благодаря вам мы смогли завершить начальное исследование Sleipnir. Теперь можно планировать более глубокое исследование Sleipnir.
+Before I forget, let me give you your reward for assisting in our research projects. Please give me a minute...	Пока не забыла, давайте я выдам вам награду за помощь в исследованиях. Минутку, пожалуйста...
+Ah, there it is. It might not be much, but I hope you accept it as a token of my gratitude. Good luck on your travels!	А, вот она. Может, это и немного, но надеюсь, вы примете это в знак моей благодарности. Удачи в странствиях!
+Ah, I'll also need to take back that temporary pass I gave to you. I'm sorry, but it's protocol we have to follow...	А, мне также нужно забрать временный пропуск, который я вам дала. Извините, но таков у нас порядок...
+Once again, thank you for all your help~	Ещё раз спасибо за всю помощь~
+With your assistance, we successfully completed our rudimentary study.	С вашей помощью мы успешно завершили начальное исследование.
+From now on, we'll plan out our more advanced studies based on the information we now have on the godly artifacts.	Отныне мы будем планировать более глубокие исследования на основе сведений о божественных артефактах, которые теперь у нас есть.
+I can't even remember the last time I went out with a guy! At this rate, I might retire before I can find a boyfriend. Noooo, I'm still in my prime~!	Я даже не помню, когда в последний раз ходила на свидание! Такими темпами я уйду на пенсию раньше, чем найду парня. Не-е-ет, я ещё в расцвете сил~!
+Ah, you've come back. I know you were going to help us, but someone already applied for the assistant position.	А, вы вернулись. Я знаю, что вы собирались нам помочь, но на должность лаборанта уже кто-то подался.
+Anyway, we've already finished our current research projects. Now, we're in the planning stages for the next projects we'll be conducting...	Как бы там ни было, текущие исследовательские проекты мы уже завершили. Теперь планируем следующие проекты...
+Thank you anyway, though. I hope you will come and help us the next time we need assistance on our projects.	Всё равно спасибо. Надеюсь, вы придёте и поможете нам в следующий раз, когда понадобится помощь.
+Now that we've completed our rudimentary studies, we'll simply plan out our future research projects.	Теперь, когда мы завершили начальные исследования, просто будем планировать будущие проекты.
+Ah, are you the one whom Ms. Kirin referred? Yes, she said you were going to help me in my research.	А, вы тот, кого порекомендовала госпожа Kirin? Да, она говорила, что вы поможете мне с исследованием.
+Frankly, we don't really need anyone who doesn't specialize in our field of study.	Честно говоря, нам не очень нужен кто-то не из нашей области.
+But if you don't mind helping us out by doing little, menial tasks, then it'd probably bring some relief to our workload.	Но если вы не против помочь с мелкой чёрной работой, это, наверное, немного облегчит нашу нагрузку.
+What would be a good job for you?	Какая работа вам подойдёт?
+I got it!	Придумал!
+Why don't you go and visit ^FF0000Metto^000000 for me? Please bring me any news that he'd like to report.	Почему бы вам не навестить для меня ^FF0000Metto^000000? Пожалуйста, принесите мне новости, которыми он захочет поделиться.
+Since he's working on a project similar to mine, he might be in a position to help me. Metto lives in Juno, so you can easily find me.	Он работает над похожим проектом, так что, возможно, сможет мне помочь. Metto живёт в Juno, так что вы легко его найдёте.
+I guess you haven't found Metto yet. Although he might be a little over enthusiastic at times, he's not a bad guy at all.	Похоже, вы ещё не нашли Metto. Хоть он порой бывает слишком увлечённым, он совсем не плохой парень.
+We've been friends for a long time after working in the same field for so long. I wonder how he's doing?	Мы давно дружим, потому что столько лет работаем в одной области. Интересно, как он?
+Anyway, just ask him about any progress on his research. And if he happens to ask you for help, please lend him your assistance.	Как бы там ни было, просто спросите его о продвижении в исследовании. А если он попросит помощи, пожалуйста, помогите ему.
+Hmm? It seems like he has changed...	Хм? Похоже, он изменился...
+A mad scientist?	Безумный учёный?
+That doesn't sound right. In my wildest dreams, I never would have suspected Metto of turning out that way...	Это не похоже на правду. Даже в самых смелых снах я не подумал бы, что Metto таким станет...
+Huh. That's...	Хм. Это...
+That's too bad. I don't know what to say. We used to go watch movies and celebrate our birthdays together. P-please give me a moment...	Это очень жаль. Не знаю, что сказать. Мы вместе ходили в кино и праздновали дни рождения. П-пожалуйста, дайте мне минутку...
+Ah... You came back. Alright, let me give you the gist of what I'm researching.	А... Вы вернулись. Ладно, коротко расскажу, что я исследую.
+I'm trying to learn more about the '^FF0000Wheel of the Unknown^000000,' which was discovered to be a piece of the artifact known as ^FF0000Sleipnir^000000.	Я пытаюсь узнать больше о '^FF0000Wheel of the Unknown^000000', которое оказалось частью артефакта ^FF0000Sleipnir^000000.
+It looks like a normal cogwheel... But I can't figure out how it's supposed to work.	Оно похоже на обычное зубчатое колесо... Но я не могу понять, как оно должно работать.
+The most peculiar thing of all about this cogwheel is the metal of which it is composed.	Самое странное в этом колесе — металл, из которого оно сделано.
+It looks and feels like steel, but extreme heat and cold don't affect it. It also cannot be dented by any kind of impact or force I can apply to it.	На вид и на ощупь он как сталь, но на него не действуют ни сильный жар, ни холод. Его также нельзя прогнуть никаким ударом или силой, которую я могу приложить.
+Sometimes, I find that the Wheel of the Unknown resonates with certain objects, but I haven't got it to occur all of the time.	Иногда я замечаю, что Wheel of the Unknown резонирует с определёнными предметами, но это происходит не всегда.
+I'm guessing that I'm missing some sort of special condition that will make the Wheel of the Unknown resonate with specific materials.	Думаю, я упускаю какое-то особое условие, при котором Wheel of the Unknown будет резонировать с определёнными материалами.
+Anyway, I thank you for helping me out earlier. That's basically all I needed, so please talk to the other researchers and see if they need any assistance.	Как бы там ни было, спасибо, что помогли раньше. Это, собственно, всё, что мне было нужно, так что поговорите с другими исследователями и узнайте, не нужна ли им помощь.
+Oh, sorry. I'm quite busy compiling all of this information at the moment.	О, извините. Я сейчас очень занят упорядочиванием всех этих сведений.
+Let's see... Now how would I... ^333333*Mumble mumble*^000000	Посмотрим... Ну и как бы мне... ^333333*Бормочет*^000000
+Hmmm... How does this work? There's still too much we don't know about the godly artifacts. ^333333*Sigh*^000000	Хм-м... Как это работает? Мы ещё столько не знаем о божественных артефактах. ^333333*Вздыхает*^000000
+^333333*Yawn~*^000000	^333333*Зевает~*^000000
+Hmmmmm?	Хм-м-м?
+You're the temporary assistant, right? That's great, all of us are having a hard time working without much help.	Вы временный лаборант, да? Отлично, всем нам трудно работать без помощи.
+Let me explain to you the project that I'm working on.	Давайте я объясню проект, над которым работаю.
+I'm trying to find out everything I can about the '^FF0000Feather of Angel Wing^000000.' Supposedly, it's one of the parts of 'Sleipnir.'	Я пытаюсь узнать всё, что могу, о '^FF0000Feather of Angel Wing^000000'. Говорят, это одна из частей 'Sleipnir'.
+Right now, I'm focusing on studying the background story of this feather, as well as how it came to be a material for a godly artifact.	Сейчас я сосредоточен на истории этого пера и на том, как оно стало материалом для божественного артефакта.
+I was recently told that there is a person in Payon who actually knows this story. Very few people in the world are privy to having such knowledge.	Недавно мне сказали, что в Payon есть человек, который правда знает эту историю. Мало кто в мире обладает такими знаниями.
+Now, we don't have enough staff for me to send someone to Payon. Also, I don't feel safe taking this feather around with me.	У нас не хватает людей, чтобы кого-то послать в Payon. К тому же мне неспокойно носить это перо с собой.
+It shouldn't be that difficult to find the person who knows about Sleipnir's origin. However, you must memorize every single word of the story.	Найти человека, знающего происхождение Sleipnir, не должно быть трудно. Однако вы должны запомнить каждое слово истории.
+The results of this research could be affected by the words you deliver to me.	Результаты исследования могут зависеть от слов, которые вы мне передадите.
+Thank you for the trouble. There's no real time limit for this task, but the sooner you complete it, the better.	Спасибо за хлопоты. Строгого срока нет, но чем быстрее справитесь, тем лучше.
+Have a safe trip~	Счастливого пути~
+Mmm...? You haven't left for Payon yet to find the man who knows of Sleipnir's origin?	Мм...? Вы ещё не отправились в Payon искать человека, знающего происхождение Sleipnir?
+Please leave for Payon as soon as possible so that I can get the information that I need for my research. Thank you, and have a safe trip.	Пожалуйста, отправляйтесь в Payon как можно скорее, чтобы я получил нужные для исследования сведения. Спасибо и счастливого пути.
+Hmm, I see. Fascinating. However, I'm sure you've missed some important detail.	Хм, понятно. Увлекательно. Однако, уверен, вы упустили какую-то важную деталь.
+Are you sure you've listened to the tale in its entirety? I'm sorry to ask this of you, but would you go to Payon and listen to this story once more?	Вы уверены, что выслушали историю полностью? Извините, что прошу, но не сходите ли вы в Payon и не выслушаете ли эту историю ещё раз?
+Mm...? You haven't left for Payon yet...? I hope you can tell me the rest of the story soon.	Мм...? Вы ещё не отправились в Payon...? Надеюсь, вы скоро расскажете мне остальную историю.
+In the meantime, I will try to complete as much of my research as I can with the story details that you've already brought.	А пока я попробую завершить как можно больше исследования с теми подробностями истории, которые вы уже принесли.
+Hmm, I see. Fascinating. you've missed some important detail.	Хм, понятно. Увлекательно. Вы упустили какую-то важную деталь.
+Hmm. No, wait... That was the complete story. My apologies~	Хм. Нет, погодите... Это была полная история. Прошу прощения~
+Ah~ I stand corrected. Thank you for pointing out my error in judgment.	А~ Признаю ошибку. Спасибо, что указали на ошибку в моём суждении.
+Yes, it seems that the story you've just told me should be authentic. Of course, it's understandable if little changes are made, depending on the storyteller.	Да, похоже, история, которую вы мне только что рассказали, подлинная. Конечно, понятно, что мелкие изменения возможны в зависимости от рассказчика.
+Surely, I'll be able to answer some of my most important questions with the information you've brought to me, though it still won't be easy.	Наверняка благодаря принесённым вами сведениям я смогу ответить на несколько самых важных вопросов, хоть это и будет непросто.
+After all, finding answers tends to cause new questions to arise. Nonetheless, I thank you for your help.	В конце концов, поиск ответов обычно порождает новые вопросы. Тем не менее спасибо за помощь.
+Ah, you must be the new assistant. Pleased to meet you.	А, вы, наверное, новый лаборант. Рад знакомству.
+In all honesty, I was expecting someone with a bit more experience in the field of research, but it's understandable.	Честно говоря, я ожидал кого-то немного опытнее в исследовательском деле, но это понятно.
+After all, we're not in the position to expect professional assistance. In any case, I believe you'll bring a new perspective to our work.	В конце концов, мы не в том положении, чтобы ждать профессиональной помощи. Как бы там ни было, думаю, вы привнесёте в нашу работу свежий взгляд.
+I've almost completed my project and don't need too much in the way of manpower. However, the last task I need finished is difficult.	Я почти завершил свой проект, и много рук мне не нужно. Однако последнее задание, которое нужно выполнить, сложное.
+I was thinking of using my own funds to hire an outside agency, but there's no need to do that now that you're here~	Я думал нанять на собственные средства стороннее агентство, но теперь, когда вы здесь, в этом нет нужды~
+What I'd like to ask you to do is to gather materials so that I can create the 'Spirit of Fish.'	Я хотел бы попросить вас собрать материалы, чтобы я мог создать 'Spirit of Fish'.
+I'm not sure if I can actually produce it or not, but we can at least give this experiment a try.	Не знаю, правда ли получится его создать, но по крайней мере можно попробовать этот эксперимент.
+Basically, you and collect things like 'Fish Scales' or Fish Tails,' basically anything you can obtain from marine life.	По сути, собирайте вещи вроде 'Fish Scale' или 'Fish Tail' — всё, что можно добыть с морских существ.
+I don't need a ridiculous amount of one kind of material, I'd say about 10 of one kind of each item should work. Give or take 5...	Мне не нужно безумное количество чего-то одного, думаю, по 10 штук каждого предмета хватит. Плюс-минус 5...
+I should mention that I also require a good variety of marine related materials. You can't conduct an experiment without different objects to test, right?	Должен отметить, что мне также нужно большое разнообразие морских материалов. Нельзя же проводить эксперимент без разных объектов для проверки, верно?
+Anyway, I hope you don't run into too much trouble finding what I need for this experiment. Good luck~	Как бы там ни было, надеюсь, у вас не будет больших трудностей со сбором нужного для эксперимента. Удачи~
+Ah, you've returned. Okay, let me check what you brought to me. Hmm...	А, вы вернулись. Ладно, дайте взгляну, что вы принесли. Хм...
+Ooh... I could use these. And these too. Oh! You adventurers carry a lot of things, don't you?	О... Это мне пригодится. И это тоже. О! Вы, искатели приключений, носите с собой кучу вещей, правда?
+Ah....! The materials you have should be enough for me to conduct my experiment. Thank you so much.	А....! Ваших материалов должно хватить, чтобы я провёл эксперимент. Огромное спасибо.
+With these, I can continue my research without any problem. I'm pleasantly surprised with the job you've done.	С ними я смогу без проблем продолжить исследование. Приятно удивлён вашей работой.
+You really were such a great help. Thank you so much! Hahaha....!	Вы правда очень помогли. Огромное спасибо! Ха-ха-ха....!
+Now, there may be other researchers who might need your help in completing their projects. Why don't you ask around to see if they need anything?	Теперь, возможно, другим исследователям нужна ваша помощь в завершении проектов. Почему бы вам не расспросить, нужно ли им что-то?
+Still, you don't seem to have enough materials for me to complete my research. Remember, I need a huge variety.	Однако, похоже, у вас недостаточно материалов, чтобы я завершил исследование. Помните, мне нужно большое разнообразие.
+I'm sorry for the hassle, but do you think you could go out and collect things so that I can attempt to recreate the 'Spirit of Fish?'	Извините за хлопоты, но не могли бы вы пойти и собрать вещи, чтобы я попробовал воссоздать 'Spirit of Fish'?
+^333333*Sniff sniff*...	^333333*Шмыг-шмыг*...
+Oh, sorry. You must be the new assistan--^333333*Aaachoo!^000000 Ehhm, ^333333*Sniff sniff*^000000 I'm sorry. As you can see, I'm feeling a little bit under the weather.	О, извините. Вы, наверное, новый лабо--^333333*А-а-апчхи!^000000 Кхм, ^333333*Шмыг-шмыг*^000000 Извините. Как видите, мне немного нездоровится.
+It's good to know that you're help to help me. But ^333333*Achoooo! Sniff Sniff*^000000	Хорошо знать, что вы здесь, чтобы мне помочь. Но ^333333*Апчхи-и-и! Шмыг-шмыг*^000000
+Anyway, go look at --^333333*Aaachooo!*^000000 that ^333333*Achoooo!*^000000 thing... ^333333*Sniff sniff*^000000	Как бы там ни было, взгляните на --^333333*А-а-апчхи!*^000000 ту ^333333*Апчхи-и-и!*^000000 штуку... ^333333*Шмыг-шмыг*^000000
+I told you to go look at-- ^333333*Aaachhoooo!*^000000 that ^333333*Aaachoooo! Achoo! glhk glhk*^000000	Я же говорил посмотреть на-- ^333333*А-а-апчхи-и-и!*^000000 ту ^333333*А-а-апчхи-и-и! Апчхи! кх-кх*^000000
+*Sniff sniff...*^000000	*Шмыг-шмыг...*^000000
+So did you take a look at it? Yeah, I don't think you'd understand, even if you saw it. ^333333*glhk glhk*^000000	Так вы на неё посмотрели? Да, не думаю, что вы поняли бы, даже увидев. ^333333*кх-кх*^000000
+^333333*AAAAACHHHOOO!*^000000	^333333*А-А-А-А-АПЧХИ-И-И!*^000000
+That slab of stone, no wait, ^333333*Achoo!*^000000 the letters engraved on that thing are ancien--^333333*Achoo!*^000000 language is no longer used nowadays.	Эта каменная плита, нет, погодите, ^333333*Апчхи!*^000000 буквы, вырезанные на той штуке, — древ--^333333*Апчхи!*^000000 языком, которым сейчас уже не пользуются.
+I can't ^333333*glhk glhk*^000000 tell what ancient languag-- ^333333*Achoo!*^000000 it is, so... Hmm...	Я не могу ^333333*кх-кх*^000000 сказать, что это за древний язы-- ^333333*Апчхи!*^000000 так что... Хм...
+Considering ^333333*Achoo! Sniff sniff*^000000 the material used for the slab isn't ^333333*Sniff*^000000 ordinary stone, there must be some kind of device installed in it? ^333333*Cough*^000000	Учитывая, ^333333*Апчхи! Шмыг-шмыг*^000000 что материал плиты не ^333333*Шмыг*^000000 обычный камень, в неё, наверное, встроено какое-то устройство? ^333333*Кхе*^000000
+Not only that ^333333*Sniff sniff* letters are not just engraved. ^333333*AAAACHOO!*^000000 Something covers the ^333333*Cough*^000000 surface.	И не только это ^333333*Шмыг-шмыг* буквы не просто вырезаны. ^333333*А-А-А-АПЧХИ!*^000000 Что-то покрывает ^333333*Кхе*^000000 поверхность.
+I must ^333333*Cough cough*^000000 remove the device for so that I can ^333333*Cough cough*^000000 investigate this further ^333333*Sniff*^000000 Butjust look at me. I'm a wreck. I can't even ^333333*AAAACHOO!*^000000 ...talk.	Мне нужно ^333333*Кхе-кхе*^000000 снять устройство, чтобы я мог ^333333*Кхе-кхе*^000000 исследовать это дальше ^333333*Шмыг*^000000 Но посмотрите на меня. Я развалина. Я даже ^333333*А-А-А-АПЧХИ!*^000000 ...говорить не могу.
+^333333*Sniff sniff*^000000	^333333*Шмыг-шмыг*^000000
+So I hope you don't mind ^333333*Achoo!*^000000 helping me remove ^333333*Cough*^000000 the device. Thank you so much. ^333333*Sniff*^000000	Так что надеюсь, вы не против ^333333*Апчхи!*^000000 помочь мне снять ^333333*Кхе*^000000 устройство. Огромное спасибо. ^333333*Шмыг*^000000
+^333333Aaaaaccccchhhhoooo...!*^000000	^333333А-а-а-а-а-апчхи-и-и...!*^000000
+Um, what I meant to say w--^333333AAAACHOOO!*^000000	Э-э, я хотел сказать--^333333А-А-А-АПЧХИ!*^000000
+^333333*Sniff sniff...*^000000	^333333*Шмыг-шмыг...*^000000
+Oh... ^333333*Sniff*^000000 Now I see...	О... ^333333*Шмыг*^000000 Теперь вижу...
+^333333*glhk glhk*^000000	^333333*кх-кх*^000000
+I was~ ^333333*Achoo!*^000000 right, ^333333*Achoo!*^000000 Something was installed in the sl-^333333*Cough*^000000 slab. I couldn't look at it myself because of this damn ^333333*Cooooough c-c-cough*^000000 flu.	Я был~ ^333333*Апчхи!*^000000 прав, ^333333*Апчхи!*^000000 в пли-^333333*Кхе*^000000 плиту что-то было встроено. Я не мог сам её осмотреть из-за этого проклятого ^333333*Кхе-е-е кхе-кхе-кхе*^000000 гриппа.
+Great job~ You did some ^333333*Sniff*^000000 good work. Thank you so much for helping me. ^333333*Achoo! Achoo!*^000000	Отличная работа~ Вы хорошо ^333333*Шмыг*^000000 поработали. Огромное спасибо за помощь. ^333333*Апчхи! Апчхи!*^000000
+....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfn	....whgks ^ff00ffdirdnl^000000sjs wkrdjswhgks whdtnfn
+^ff00ffghswka^000000gks.........fusjs tmld.........	^ff00ffghswka^000000gks.........fusjs tmld.........
+^3355FFUpon taking a closer look at the stone slab, you see that there are small devices in the crevices of each engraved letter in one of the words.	^3355FFПрисмотревшись к каменной плите, вы видите, что в углублениях каждой вырезанной буквы одного из слов есть крохотные устройства.
+Zap~	Дзынь~
+^3355FFAs you press the word '^ff0000dirdnl^3355FF,' the slab emitted a strange beeping noise but nothing else happened. Perhaps you must press some of the other words.^000000	^3355FFКогда вы нажали на слово '^ff0000dirdnl^3355FF', плита странно пискнула, но больше ничего не произошло. Возможно, нужно нажать и другие слова.^000000
+^3355FFYou press the word '^ff0000tkaryf^3355FF,' and another beep was emitted from the slab.^000000	^3355FFВы нажимаете слово '^ff0000tkaryf^3355FF', и плита снова пищит.^000000
+^3355FFYou press on the word '^ff0000ghswka^3355FF,' resulting in an affirmative beep. Nothing has still happened, so perhaps you must press another word.^000000	^3355FFВы нажимаете слово '^ff0000ghswka^3355FF', и раздаётся одобрительный писк. Пока ничего не произошло, так что, наверное, нужно нажать ещё одно слово.^000000
+You decided to think up something different.	Вы решили придумать что-то другое.
+^666666*Eeeeeeeeee~*^000000	^666666*И-и-и-и-и-и-и-и-и~*^000000
+^3355FFThe slab began to vibrate and the engraved letters slowly disappeared, revealing a new set of words underneath.^000000	^3355FFПлита завибрировала, и вырезанные буквы медленно исчезли, открыв под собой новый набор слов.^000000
+wkrdjswhgks dirdnlsjs wkrdjswhgks whdtnfh	wkrdjswhgks dirdnlsjs wkrdjswhgks whdtnfh
+wkrdjswhgks dldgnsdjs wkrdjswhgks wkdusdnlrnlfn	wkrdjswhgks dldgnsdjs wkrdjswhgks wkdusdnlrnlfn
+thfdh duTsjswhsjs rhf tk dmqsjs rj ehddjfn	thfdh duTsjswhsjs rhf tk dmqsjs rj ehddjfn
+wkdusgks tkaryfdnl durjfflrhsjs wkrdjswhgks tkatnfu	wkdusgks tkaryfdnl durjfflrhsjs wkrdjswhgks tkatnfu
+wkrdjswhgks shfh wkrdjswhgks wkdus wkrdjswhgks dldgns	wkrdjswhgks shfh wkrdjswhgks wkdus wkrdjswhgks dldgns
+ghswkagks tkatnfusjs tmldaldgks akrnl	ghswkagks tkatnfusjs tmldaldgks akrnl
+^3355FFYou still don't understand what is written on the slab.^000000	^3355FFВы всё ещё не понимаете, что написано на плите.^000000
+After a while, the original engraving on the slab re-appeared, once again concealing the writing underneath. It seems you can only reveal the hidden letters temporarily.	Чуть позже первоначальная надпись на плите снова появилась, снова скрыв текст под ней. Похоже, скрытые буквы можно открыть лишь на время.
+^3355FFThis slab of stone has been weathered with time, and its surface is engraved with writing from a strange language.^000000	^3355FFЭту каменную плиту выветрило время, а на её поверхности вырезаны письмена странного языка.^000000
+^3355FFStrangely enough, the surface of the stone is emitting heat.^000000	^3355FFКак ни странно, поверхность камня излучает тепло.^000000
+No matter how old the stories are, you can always find good advice in folk tales and legends.	Какими бы древними ни были истории, в народных сказках и легендах всегда можно найти хороший совет.
+Despite the passing of time and mankind's progression, certain fundamentals of life are timeless and will never change.	Несмотря на течение времени и прогресс человечества, определённые основы жизни вне времени и никогда не меняются.
+Hmm...? Do you need anything from me? I will try to help you as much as I can.	Хм...? Вам что-то от меня нужно? Постараюсь помочь, чем смогу.
+I believe that it's no use having ability or power unless you use that power for the right purposes.	Я верю, что способности или сила ничего не стоят, если не использовать их для правильной цели.
+I must have misunderstood me. However, feel free to ask me for help if you ever need it.	Наверное, я вас неправильно понял. Однако смело обращайтесь за помощью, если она когда-нибудь понадобится.
+I consider helping others as special training for my spiritual improvement. I hope that you will act with kindness and generosity towards others as well.	Я считаю помощь другим особой тренировкой для духовного совершенствования. Надеюсь, вы тоже будете добры и щедры к другим.
+Ah, I see. I can tell you what I know about Sleipnir. Let's see now if I can remember everything about it.	А, понятно. Я могу рассказать, что знаю о Sleipnir. Посмотрим, вспомню ли всё.
+Ah yes. I remember it now. Yes, Sleipnir was the name of Odin's stallion.	А, да. Теперь вспомнил. Да, Sleipnir — так звали жеребца Odin.
+In the world of gods, there were three legendary stallions: Sleipnir, Svadilfari and Gullfaxi.	В мире богов было три легендарных жеребца: Sleipnir, Svadilfari и Gullfaxi.
+Gullfaxi was owned by Hrungnir, the king of the giants. Svadilfari, the stallion that sired Sleipnir, was also owned by a giant.	Gullfaxi принадлежал Hrungnir, королю великанов. Svadilfari, жеребец, ставший отцом Sleipnir, тоже принадлежал великану.
+Okay, now let's talk about how 'Sleipnir' was born. This story gives us a glimpse of the fallibility of gods and giants.	Ладно, теперь поговорим о том, как родился 'Sleipnir'. Эта история показывает, что и боги, и великаны могут ошибаться.
+In Asgard, the realm of the gods, there was a huge protective rampart that was almost completely destroyed in a recent war.	В Asgard, царстве богов, был огромный защитный вал, почти полностью разрушенный в последней войне.
+However... Gods being gods, they were not eager to rebuild the walls themselves.	Однако... боги есть боги, и им не очень хотелось восстанавливать стены самим.
+One day, a very skinny man rode on a dark horse and offered to rebuild, and even improve, the rampart protecting Asgard.	Однажды очень худой человек приехал на тёмном коне и предложил восстановить и даже улучшить вал, защищавший Asgard.
+His offer was tempting to the gods, who needed every protection from their enemies.	Его предложение было соблазнительным для богов, которым была нужна любая защита от врагов.
+This man promised to rebuild the Asgardian rampart in only 18 months, but in return he wanted the goddess Freya as his wife, as well as ownership of the sun and the moon.	Этот человек пообещал восстановить вал Asgard всего за 18 месяцев, но взамен хотел себе в жёны богиню Freya, а также солнце и луну.
+Now, this price was unreasonable for the gods to pay. The Asgardians were all insulted and angered by the stranger's demands. Still, they did want their rampart to be rebuilt.	Такая цена была для богов неприемлемой. Все в Asgard были оскорблены и разгневаны требованиями чужака. Но они всё же хотели, чтобы вал восстановили.
+..... Are you bored? If you are, we can finish this story later.	..... Вам скучно? Если так, можем закончить историю позже.
+I understand that my story was not that interesting. But I will try my best to entertain you next time. Please travel in safety.	Понимаю, что моя история была не очень интересной. Но в следующий раз я постараюсь вас развлечь. Пожалуйста, путешествуйте безопасно.
+Oh alright. Then let me continue.	О, ладно. Тогда продолжу.
+The gods were furious with the stranger's ridiculous demands. However, Loki proposed to Odin that they should let the stranger rebuild their defensive walls.	Боги пришли в ярость из-за нелепых требований чужака. Однако Loki предложил Odin позволить чужаку восстановить оборонительные стены.
+Loki suggested that if the stranger could complete most of the rampart renovation, but later than as agreed, the gods would not be obligated to pay the stranger any price.	Loki сказал, что если чужак восстановит большую часть вала, но позже, чем договорено, боги не будут обязаны ничем ему платить.
+Odin decided to follow Loki's advice, and told the stranger that the wall must be repaired in 6 months, instead of 18 months as the stranger had proposed. He could receive help from no man.	Odin решил последовать совету Loki и сказал чужаку, что стену нужно отремонтировать за 6 месяцев, а не за 18, как тот предлагал. И никто из людей не должен был ему помогать.
+In return, the stranger would be paid as he had asked if he could fulfill those conditions. Since he was just a man, it seemed impossible.	Взамен чужак получил бы то, что просил, если выполнит эти условия. Поскольку он был всего лишь человеком, это казалось невозможным.
+Hmmm... I know this story is quite long. Did you want to listen some more, or did you need a break?	Хм-м... Знаю, история довольно длинная. Хотите слушать дальше или вам нужно передохнуть?
+Ah.... I understand this story is quite long. My apologies. Alright, I'll wait for you to finish writing your notes.	А.... Понимаю, история довольно длинная. Прошу прощения. Ладно, подожду, пока вы допишете заметки.
+Okay, now where was I?	Ладно, так на чём я остановился?
+I understand that the tale of Sleipnir is pretty long. But if you have the patience, I will try to relate this story to you another time. Farewell~	Понимаю, что история о Sleipnir довольно длинная. Но если хватит терпения, я попробую рассказать её в другой раз. Прощайте~
+Oh good. Then please let me continue.	О, хорошо. Тогда позвольте продолжить.
+Now, the stranger insisted that he be able to use his horse to help him do this reconstruction work. Since the horse was rather plain and simple looking, Odin agreed.	Итак, чужак настоял, что может помогать себе в работе своим конём. Поскольку конь был довольно обычный и простой на вид, Odin согласился.
+Odin didn't think twice about his request, and regretted this decision upon observing the stranger's first day of rebuilding the rampart.	Odin не задумался над его просьбой и пожалел об этом решении, увидев первый день восстановления вала.
+Strangely enough, the stranger, using his horse to carry the materials, rebuilt the rampart at a speed that was inhuman.	Как ни странно, чужак, перевозя материалы на коне, восстанавливал вал с нечеловеческой скоростью.
+This upset the gods, since the stranger was actually a mighty giant in disguise. However, this did not violate their agreement, so the gods could do nothing.	Это огорчило богов, ведь чужак на самом деле был могучим переодетым великаном. Однако это не нарушало их соглашения, так что боги ничего не могли поделать.
+Although the stranger's skills were great, his horse greatly sped up the rampart reconstruction. This was the legendary magical horse, Svadilfari.	Хотя чужак и был мастером, его конь очень ускорял восстановление вала. Это был легендарный волшебный конь Svadilfari.
+The gods grew more anxious as the wall would soon be completed before the alloted six months were up. The Asgardians soon grew very angry with Loki.	Боги всё больше тревожились, ведь стену должны были завершить ещё до конца отведённых шести месяцев. В Asgard очень разгневались на Loki.
+Despite this, Loki remained calm and assured the gods that he had a plan. The gods distrusted his craftiness, and grew desperate as the stranger's work speedily progressed.	Несмотря на это, Loki оставался спокойным и уверял богов, что у него есть план. Боги не доверяли его хитростям и впадали в отчаяние, ведь работа чужака быстро продвигалась.
+Then, the reconstruction of the rampart suddenly halted. Both the gods and the stranger were equally surprised, as the horse Svadilfari was now missing.	И вдруг восстановление вала остановилось. И боги, и чужак одинаково удивились, ведь конь Svadilfari пропал.
+The stranger would now need to continue his work by himself.	Теперь чужаку пришлось бы продолжать работу самому.
+Hmmm... Are you still listening? If you're tired, I understand and we can stop for now.	Хм-м... Вы ещё слушаете? Если устали, я понимаю, можем пока остановиться.
+I know that this story might seem too long. But if you ever want to sit down and hear it again, I'll be glad to go over it again. Thank you for listening, adventurer.	Знаю, эта история может показаться слишком длинной. Но если когда-нибудь захотите сесть и послушать её снова, я охотно расскажу ещё раз. Спасибо, что слушали, искатель приключений.
+Oh alright, I'll go on then.	О, ладно, тогда продолжу.
+In their curiosity, the gods decided to investigate Savdilfari's disappearance.	Из любопытства боги решили выяснить, куда пропал Savdilfari.
+Surprisingly, they found that Svadilfari fell in love with a beautiful mare, which was why it did not work on the rampart.	К их удивлению, оказалось, что Svadilfari влюбился в прекрасную кобылу и поэтому не работал на валу.
+So when the 6 months passed, the stranger almost finished rebuilding the Asgardian walls. Only the castle gate was left untouched.	Так что когда прошло 6 месяцев, чужак почти закончил восстановление стен Asgard. Осталась нетронутой только крепостная брама.
+The gods were happy to tell the stranger that they could not pay him what he requested, since he did not complete the rampart as originally agreed.	Боги радостно сообщили чужаку, что не могут заплатить ему то, что он просил, ведь он не завершил вал, как было договорено.
+In his rage, the stranger accused the gods of tricking him so that they would not have to pay him with the sun, the moon and the beautiful goddess Freya. Then, he revealed his true identity.	В гневе чужак обвинил богов в том, что они его обманули, чтобы не платить солнцем, луной и прекрасной богиней Freya. А потом показал своё истинное лицо.
+He was a terrible frost giant, or Hrimthurs as they say.	Он был страшным ледяным великаном, или, как говорят, Hrimthurs.
+..... Are you bored? If you are, we can talk about this later you know.	..... Вам скучно? Если так, можем поговорить об этом позже.
+I see. Well, stories are meant to be enjoyed and I suppose you're not in the mood to sit and listen. But if you ever do want to hear about Sleipnir, feel free to visit me once again.	Понятно. Что ж, историями нужно наслаждаться, а вам, наверное, сейчас не до этого. Но если когда-нибудь захотите услышать о Sleipnir, смело приходите снова.
+Oh, I'm glad~ Some people would actually be sleeping after listening so long~	О, я рад~ Кто-то после такого долгого слушания уже спал бы~
+Anyway... The stranger turned out to be a giant training in stone masonry. Although he was invading Asgard, the gods didn't worry.	Как бы там ни было... Чужак оказался великаном, обучавшимся каменному ремеслу. Хоть он и вторгся в Asgard, боги не волновались.
+Thor quickly killed the giant with his mighty hammer, Mjolnir, by hurling it at the giant's head, which exploded into a thousand pieces.	Thor быстро убил великана своим могучим молотом Mjolnir, метнув его великану в голову, которая разлетелась на тысячу кусков.
+As for the horse, Svadilfari, it was nowhere to be found for a long, long time.	А коня Svadilfari ещё очень-очень долго нигде не могли найти.
+..... Are you bored? If you are, let's talk about this later.	..... Вам скучно? Если так, поговорим об этом позже.
+Ah.... I see that you really want to keep track of every important detail!	А.... Вижу, вы правда хотите не упустить ни одной важной детали!
+Okay then, travel safely~	Что ж, счастливого пути~
+After a while, Loki, who looked tattered and worn out, brought a strange looking pony with eight legs to Asgard.	Позже Loki, оборванный и измождённый, привёл в Asgard странного восьминогого жеребёнка.
+Loki introduced the pony as 'Sleipnir' and presented it to Odin as a present.	Loki назвал жеребёнка 'Sleipnir' и подарил его Odin.
+In actuality, Loki transformed into the mare that seduced Svadilfari so that it would no longer work on the rampart.	На самом деле Loki превратился в ту кобылу, что соблазнила Svadilfari, чтобы тот больше не работал на валу.
+So 'Sleipnir' was born from the legendary mare Svadilfari, and the god Loki who transformed himself into a horse.	Так что 'Sleipnir' родился от легендарного Svadilfari и бога Loki, превратившегося в лошадь.
+Now, stories that are spread through word of mouth might have differences in the small details, depending on who's telling the story.	Конечно, истории, передающиеся из уст в уста, могут различаться в мелких деталях в зависимости от рассказчика.
+Still, the fundamental story line should not be different. I don't usually get to practice storytelling, and I'm not too confident of the authenticity of my version.	Однако основной сюжет не должен отличаться. Мне нечасто приходится рассказывать истории, и я не очень уверен в достоверности своей версии.
+But I hope you will understand that I did my best. If you wish to listen to this story again, you're always welcome.	Но надеюсь, вы поймёте, что я старался. Если захотите послушать эту историю снова, всегда добро пожаловать.
+In times of agony, please reflect on your past to help you find a solution.	Во времена страданий, пожалуйста, вспоминайте своё прошлое, чтобы найти решение.
+Like the old myths and legends, your experiences are stories from which you can learn valuable lessons.	Как древние мифы и легенды, ваш опыт — это истории, из которых можно извлечь ценные уроки.
+I told you everything I know. Hopefully, I was of some help to you. Please treat others with the same generosity and kindness.	Я рассказал всё, что знаю. Надеюсь, я хоть немного помог. Пожалуйста, относитесь к другим так же щедро и по-доброму.
+Training isn't limited to just physical and mental conditioning. The way you lead your life and interact with other people can also be considered part of your training.	Тренировки не ограничиваются физической и умственной подготовкой. То, как вы живёте и общаетесь с людьми, тоже можно считать частью тренировки.
+Everyone will learn and benefit differently, depending on how they live their day to day lives.	Каждый учится и получает пользу по-своему, в зависимости от того, как живёт изо дня в день.
+There is some sort of security device on the right side. It seems the device needs to detect some kind of pass before you can enter.^000000	Справа какое-то охранное устройство. Похоже, чтобы войти, устройство должно обнаружить какой-то пропуск.^000000
+Ah, welcome to the Prontera Church also known as the Sanctuary.	А, добро пожаловать в церковь Prontera, которую также зовут Святилищем.
+Unfortunately I cannot be of much help to you.  For my fellow	К сожалению, я мало чем могу вам помочь. Но своим собратьям
+Priests and Acolytes however, I can help them to find their ^5555FF'hidden	Priest и Acolyte я могу помочь найти их ^5555FF'скрытую
+ability'^000000.	способность'^000000.
+Ahh... Brother!	А-а... Брат!
+Ahh... Sister!	А-а... Сестра!
+Does the task of caring for our lost sheep tire you out? Is it too	Забота о наших заблудших овцах вас утомляет? Это слишком
+much of a burden? Do not despair, I am here to assist you.	тяжкое бремя? Не отчаивайтесь, я здесь, чтобы помочь.
+About an Acolyte's ^5555FF'hidden ablitiy'^000000...	О ^5555FF'скрытой способности'^000000 Acolyte...
+Faced with great danger in an endless struggle with evil, our	В бесконечной борьбе со злом, перед лицом великой опасности, наши
+brethren are in much need of assistance.	братья и сёстры очень нуждаются в помощи.
+As acolytes approach their senior years in the clergy, they learn to	Когда Acolyte приближаются к старшим годам служения, они учатся
+call upon their inner power to use a special skill to aid them in	призывать внутреннюю силу, чтобы применить особое умение, которое помогает им в
+battle.	бою.
+That skill is ^5555FF'Holy Light'^000000.  Holy Light does damage to	Это умение — ^5555FF'Holy Light'^000000. Holy Light наносит урон
+all foes but is even more effective on the undead.	всем врагам, но ещё эффективнее против нежити.
+For someone like yourself to learn this skill, takes some hard work.	Чтобы такой, как вы, научился этому умению, нужно хорошо потрудиться.
+Would you like to learn this skill?	Хотите научиться этому умению?
+Very good.  You will need to find these items in order to learn the	Очень хорошо. Чтобы научиться умению, вам нужно найти такие
+skill:	предметы:
+Of course you will also need to have a sufficient level of	Конечно, вам также нужен достаточный уровень
+experience.  Namely a ^5555FFjob level of at least 30^000000.  This does	опыта. А именно ^5555FFуровень профессии не ниже 30^000000. Это
+not apply to Priests or Monks however, because of the vast amount of	не касается Priest и Monk, ведь у них уже огромный
+experience they already have.	опыт.
+Come back when you are ready.  I will be here.	Возвращайтесь, когда будете готовы. Я буду здесь.
+I understand your zeal.  You have much time yet to practice and gain	Я понимаю ваш пыл. У вас ещё много времени, чтобы практиковаться и набираться
+experience.  Go forth with many blessings...	опыта. Идите со многими благословениями...
+So, are you ready for the Holy Light training? Let me check....	Итак, вы готовы к тренировке Holy Light? Дайте проверю....
+Oh! Very good.  You have brought back all of the items I asked for.	О! Очень хорошо. Вы принесли все предметы, которые я просил.
+Ok lets get started...	Ладно, начнём...
+(after hours of praying and meditation)	(после часов молитвы и медитации)
+Yes! I feel it. You have released your hidden abilities and can now	Да! Я это чувствую. Вы высвободили свои скрытые способности и теперь можете
+use ^5555FFHoly Light^000000!	применять ^5555FFHoly Light^000000!
+You have done well.  May God bless you!	Вы хорошо справились. Да благословит вас Бог!
+I'm sorry but you need more training before I can teach you Holy	Извините, но вам нужно больше тренироваться, прежде чем я научу вас Holy
+Light.  Come back when your job level is at least 30.	Light. Возвращайтесь, когда ваш уровень профессии будет не ниже 30.
+I'm sorry but you don't have the required items for Holy Light.	Извините, но у вас нет нужных для Holy Light предметов.
+You need:	Вам нужно:
+Ah, I see you have been using Holy Light.  It is such a great skill	А, вижу, вы пользуетесь Holy Light. Это такое замечательное умение,
+that I truly believe it to be a gift from the lord himself.  May	что я искренне верю, что это дар от самого Господа. Да
+God be with you always.	пребудет с вами Бог всегда.
+Achoo!	Апчхи!
+Sigh	Эх
+I can't afford the medicine..	Я не могу позволить себе лекарство..
+You need Job level 40!	Вам нужен уровень профессии 40!
+Achoo!~	Апчхи!~
+Mixing chemical is so fun~ Achoo!	Смешивать химикаты так весело~ Апчхи!
+Oi?	Эй?
+What are you doing looking at other people's experiments!	Чего вы заглядываете в чужие эксперименты!
+Kids these days..	Нынешние дети..
+Sigh..	Эх..
+Hey you are back!	Эй, вы вернулись!
+Hmm... it doesn't look like	Хм... не похоже, что вы
+you are here to steal work	пришли красть работу,
+what bring you to 	что привело вас
+places like this?	в такие места?
+What kind of experiment are you conducting?	Какой эксперимент вы проводите?
+Im...well...	Я...ну...
+Can't you tell?	Разве не видно?
+...I guess its no use.	...Наверное, бесполезно.
+Do you remember how I yelled	Помните, как я накричал
+last time because you were looking at my work?	в прошлый раз, потому что вы смотрели на мою работу?
+As you can see, this is a shared laboratory.	Как видите, это общая лаборатория.
+It's for poor scientists	Она для бедных учёных,
+who can't afford a private lab	которые не могут позволить себе собственную лабораторию
+We pay a set amount of money to rent	Мы платим определённую сумму, чтобы арендовать
+a part of the laboratory	часть лаборатории
+..and I'm one of them.	..и я один из них.
+Because the space is shared by so many, its scary here.	Поскольку здесь работает столько людей, здесь страшно.
+There are people here who stole work from others	Здесь есть те, кто крал чужую работу
+and published them,	и публиковал её,
+and... it gets even worse. But	и... бывает ещё хуже. Но
+since we are all poor, we can't do much about it.	поскольку мы все бедные, ничего не можем поделать.
+Its not like we have	У нас нет
+other means of earning money,	других способов заработать,
+like that alchemist from far, far away	как у того алхимика из далёких краёв,
+who can earn money by	который может зарабатывать
+selling items to villagers.	продажей предметов крестьянам.
+Items...	Предметы...
+Oh, I know	О, знаю
+You are an adventurer right?	Вы же искатель приключений?
+If you can get me	Если достанете мне
+some items I need for experiments,	предметы для экспериментов,
+I'll tell you what I'm making	я скажу, что делаю
+Since I know that we won't be doing	Потому что знаю, что мы не будем
+experiments in the same area..	проводить эксперименты в одной области..
+Thing that I need right now are,	Сейчас мне нужно вот что:
