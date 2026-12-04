@@ -15927,3 +15927,63 @@ How you stand before me now, you will never last as a monk and will be tainted b
 Will you punishing those who are against	你會懲罰那些違背
 veritas and aequitas? ^CCCCCC(Truth and Justice)^000000	veritas 與 aequitas 的人嗎？^CCCCCC（真理與正義）^000000
 Who do you think we, the monks are for!	你以為我們武僧是為了什麼而存在！
+Any creature that is against the will of such spawns from the dregs of the world!	任何違背這份意志的生物，都是從世界的渣滓中誕生的！
+They are not worthy to exist!	它們不配存在！
+Return when you are ready to face and eliminate that which is evil.	等你準備好面對並消滅邪惡時再回來。
+Then you will know what you have to do next without my instructions.	到時候不用我指示，你也會知道接下來該做什麼。
+Will you cooperate with others who have the same goal as yours and sacrifice yourself as a means to an end?	你願意與擁有相同目標的人合作，並為了達成目的而犧牲自己嗎？
+Did you say no...? This is unacceptable...	你說不願意……？這是無法接受的……
+If you can help your comrades by sacrificing yourself that is a true display of purity.	如果你能犧牲自己幫助同伴，那才是純淨的真正展現。
+Go back and contemplate upon what it means to sacrifice yourself for those you care for.	回去好好思考為你所珍惜的人犧牲自己的意義。
+Sacrificing yourself for others may seem easy, but it's the most difficult thing to do as a human being.	為他人犧牲自己看似容易，卻是身為人最困難的事。
+Will you assist your comrades by gathering monsters to follow you?	你會為了幫助同伴而引誘怪物跟著你嗎？
+That is not acceptable. Purposely taunting monsters to follow you can be very dangerous and harmful to others. This is not the way of a monk.	那是不被允許的。故意挑釁怪物跟著你，對他人可能非常危險且有害。這不是武僧之道。
+... that behavior is regarded as careless and is not tolerated.	……那種行為被視為輕率，絕不容忍。
+Even though you may be nearly invincible when hardening your body that skill is meant to be used for emergency situation not to be used for such disrespectful use!	即使你在硬化身體時幾乎無敵，那個技能也是為緊急情況準備的，不是用來做這種無禮的事！
+You might feel that's helping others, but it's not true.	你也許覺得那是在幫助別人，但事實並非如此。
+Consider what it is you must do as a monk for others again.	重新思考身為武僧你必須為他人做些什麼。
+Will you yell and shout the same things over and over again in towns or in fields?	你會在城鎮或野外一次又一次地大喊同樣的話嗎？
+You are not allowed to do so. This doesn't apply only to monks but to everyone.	你不可以這麼做。這不只適用於武僧，而是適用於所有人。
+Nobody wants their peace disturbed!	沒有人希望自己的平靜被打擾！
+Even if you mean well by it, it is disrespectful and not allowed.	即使你是出於好意，那也是無禮且不被允許的。
+Are you willing to die for others on your monk's path of being a holy executioner?	在你成為神聖行刑者的武僧之路上，你願意為他人而死嗎？
+You cannot become a monk with such an attitude!!!	抱持那種態度，你無法成為武僧！！！
+If we can eliminate at least one more enemy of ours by sacrificing ourselves, that's what is expected of you as a holy executioner in whom we are trained to be.	如果犧牲自己能多消滅至少一個敵人，那就是我們訓練你成為的神聖行刑者所應盡之責。
+If you are unwilling to sacrifice yourself for those you care about,	如果你不願意為你所珍惜的人犧牲自己，
+how can you expect to reach true enlightenment?	你又怎能期望達到真正的開悟？
+Ponder upon the real meaning of life and death!!	好好思考生與死的真正意義！！
+Lastly, make your oath that you will keep these vows.	最後，立下誓言，你將遵守這些誓約。
+ I vow to keep these oaths.	 我發誓遵守這些誓言。
+...eh...no...	……呃……不……
+Then your training isn't completed.	那你的修練還沒完成。
+You will not be accepted as a monk my boy.	孩子，你不會被接納為武僧。
+You will not be accepted as a monk little girl.	小姑娘，你不會被接納為武僧。
+In light of this, your training will start again from the beginning....	有鑑於此，你的修練將從頭開始……
+Calm down yourself... I reconsidered... perhaps you are simply not ready for the commitment yet.	冷靜下來……我重新考慮了……也許你只是還沒準備好做出承諾。
+Come back later when you're ready...	等你準備好了再回來……
+I hope that you are able to realize what you are to become soon my boy...	孩子，希望你能早日明白自己將成為什麼……
+I hope that you are able to realize what you are to become soon my girl...	姑娘，希望你能早日明白自己將成為什麼……
+Then your training is complete...	那麼你的修練完成了……
+Please come closer.	請靠近一點。
+We welcome you brother, in our holy battle against evil!	兄弟，我們歡迎你加入對抗邪惡的聖戰！
+We welcome you sister, in our holy battle against evil!	姐妹，我們歡迎你加入對抗邪惡的聖戰！
+My brother, your oath has been heard by all around us.	我的兄弟，你的誓言已被周遭的一切聽見。
+My sister, your oath has been heard by all around us.	我的姐妹，你的誓言已被周遭的一切聽見。
+I will now perform the ultimate techniques upon your body...	現在我將在你身上施展終極技法……
+I will use these ancient techniques to amplify your strength through the use of pressure points on your body.	我將用這些古老的技法，透過你身上的穴位增強你的力量。
+Close your eyes.........	閉上眼睛………
+And relax your body.......	放鬆身體……
+^00CCCC- You breathe in deeply -^000000	^00CCCC- 你深深吸了一口氣 -^000000
+^CC0000- You feel fingers poking you all over your body with swiftness -^000000	^CC0000- 你感覺到手指飛快地戳遍你全身 -^000000
+Kiiii~~~Yahahhhhhhh!!!	Kiiii~~~Yahahhhhhhh!!!
+Ooooohaaa!!!	Ooooohaaa!!!
+Kiii~~~Yahahhhhhhh!!!	Kiii~~~Yahahhhhhhh!!!
+Haa~ Haa~ Haa~!!!!!	哈～哈～哈～！！！！！
+.... now open your eyes......	……現在睜開眼睛……
+....and see life through the eyes of a monk.	……用武僧的眼光看待人生。
+....You are a monk.	……你是武僧了。
+...heh.	……呵。
+Well...I guess I am too old to do that anymore...I was better when I was younger...	唉……我想我年紀太大，做不來這個了……年輕時我可厲害多了……
+...anyways, you are a monk now.	……總之，你現在是武僧了。
+I hope you will keep your vow..	希望你會遵守你的誓言……
+continue your training on your path and practice harder.	在你的道路上繼續修練，更加努力。
