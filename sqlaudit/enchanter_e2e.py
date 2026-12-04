@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """enchanter_e2e.py <run dir>: the random Enchanter (npc/merchants/enchanter.txt, forum tid=254, S. 2026-12-02).
 The character stands next to Enchanter#prt (prt_in 62,58); each step sets the inventory in the DB, talks, checks the DB.
- 1 the menu lists only enchantable items: a worn Cotton Shirt, a Knife [3]; not a forged Knife, a rented Shirt,
-   an unidentified Shirt, an Orcish Sword (MVP equipment)
+ 1 the menu lists only enchantable items: a worn Cotton Shirt, a Knife [3], an Orcish Sword (MVP equipment is
+   allowed since S. 2026-12-04); not a forged Knife, a rented Shirt, an unidentified Shirt
  2 Cotton Shirt (no slots, worn): cell 1 -> a stone of the armor pool, low strength, in the 4th card cell;
    100,000 zeny taken; the shirt stays worn, refine +4 and nothing else changes
  3 cell 2 (300,000, 70%): tried until it works; each try costs 300,000; the stone is mid strength, in the 3rd
@@ -102,14 +102,14 @@ try:
     sql("INSERT INTO inventory (char_id,nameid,amount,identify,card0,card1) VALUES (%d,1201,1,1,255,%d)" % (cid, 1))  # forged knife
     sql("INSERT INTO inventory (char_id,nameid,amount,identify,expire_time) VALUES (%d,2301,1,1,%d)" % (cid, end))    # rented shirt
     sql("INSERT INTO inventory (char_id,nameid,amount,identify) VALUES (%d,2301,1,0)" % cid)                          # unidentified shirt
-    sql("INSERT INTO inventory (char_id,nameid,amount,identify) VALUES (%d,1124,1,1)" % cid)                          # Orcish Sword: MVP only
+    sql("INSERT INTO inventory (char_id,nameid,amount,identify) VALUES (%d,1124,1,1)" % cid)                          # Orcish Sword: MVP only, enchantable
     srv("start"); time.sleep(7)
     talk([4])  # warm-up: the first login's own dialogs
     # 1 the menu
     setz(cid, 10000000)
     lines, menus, nid = talk([1, 255])
     m = menus[1] if len(menus) > 1 else []
-    check("1 enchant menu: the worn shirt and the knife only", nid and m[:-1] == ["(worn) +4 Cotton Shirt", "Knife [3]"], (nid, menus, lines))
+    check("1 enchant menu: the worn shirt, the knife and the MVP sword", nid and m[:-1] == ["(worn) +4 Cotton Shirt", "Knife [3]", "Orcish Sword"], (nid, menus, lines))
     # 2 cell 1 on the worn shirt
     z0 = state(cid)[1]
     lines, menus, nid = talk([1, "Cotton Shirt", 1])
