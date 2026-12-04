@@ -127045,3 +127045,54 @@ Check how many %s	檢查有多少 %s
 Click the ^0000cdquest icon in the main menu located in the upper left corner.	點擊位於左上角主選單中的^0000cd任務圖示。
 2. The guild master of the	2. 公會會長是
 ^ff0000%s^000000 guild, is ^0000FF%s^000000.	^ff0000%s^000000 公會的會長是 ^0000FF%s^000000。
+You can get free gifts by using your ^FF5533special reserve points^000000 in the ^3355FFSpecial Kafra Gift Event^000000!!	使用你的^FF5533特別儲備點數^000000，就能在^3355FFSpecial Kafra Gift Event^000000中免費獲得禮物！！
+Would you please bring it back to me? ^3355FF'The roughest salt in	你能幫我把它帶回來嗎？^3355FF「世界上
+the world'^000000.  It is an essential ingredient for pickling	最粗的鹽」^000000。這是醃漬不可或缺的材料
+I'm going to refine ^006400%s^8B4513 up to the +%s level^000000 with ^006400%s^000000.	我要把 ^006400%s^8B4513 精煉到 +%s^000000，使用 ^006400%s^000000。
+I command you to bring me	本大人命令你給我帶來
+the commoner's ^FF0000China^000000!	平民的^FF0000China^000000！
+with my noble thanks.	並獻上本大人高貴的謝意。
+Must I repeat myself?	還要本大人再說一次嗎？
+Bring me my ^FF0000Fish Cake Soup^000000	把本大人的^FF0000Fish Cake Soup^000000
+with ^FF00001 China^000000 so that I may	和^FF00001 個 China^000000 一起帶來，好讓本大人
+^3355FFEusan is seized	^3355FFEusan 激動得
+with emotion: it's	說不出話來：已經
+been so long since	好久沒有
+^333333*Sniff* *Cough	^333333*抽鼻子* *咳
+*Cough Cough*	*咳咳*
+*Sob* *Sniff*^000000	*啜泣* *抽鼻子*^000000
+^333333*Cough cough*^000000 did	^333333*咳咳*^000000 是
+^333333*Cough Cough*^000000 I must	^333333*咳咳*^000000 一定是
+have been mistaken...	我搞錯了……
+for your concern. My	謝謝你的關心。我
+^333333*Cough*^000000 name is Euslan,	^333333*咳*^000000 叫 Euslan，
+so much trouble for a useless	給一個沒用的人添了這麼多麻煩
+if they're planning to get rid of^FFFFFF ^000000 me, I've just run out of time.	如果他們打算除掉^FFFFFF ^000000我，那我已經沒時間了。
+of saying, ''Thanks a lot~''	說聲「真是太感謝了～」
+Heeeeee-YAH! How's that? That^FFFFFF ^000000 was almost a Magnum Break, right?	嘿嘿嘿嘿——呀！怎麼樣？剛剛那^FFFFFF ^000000幾乎就是 Magnum Break 了吧？
+Yeeeeeeeyoooop!	呀呀呀呀呀——喲！
+^3355FFnotebook on the ground.^000000	^3355FF地上的筆記本。^000000
+^804000it is written by hand, it^000000	^804000雖然是手寫的，^000000
+^804000is very well organized.^000000	^804000卻整理得非常整齊。^000000
+^800080She is so happy^000000!	^800080她非常開心^000000！
+ahead and brush her	幫她梳毛，
+you can milk her.	你就可以擠她的奶。
+^800080She is as usual^000000.	^800080她跟平常一樣^000000。
+comb her hair ^800080 5 times^000000.	幫她梳毛^800080 5 次^000000。
+need 3 Concentration Potions	需要 3 瓶 Concentration Potion
+^804000It seems that	^804000看來
+has something that	她有話
+she wants to tell you.^000000	想跟你說。^000000
+^3355FFTo use this comb to	^3355FF要用這把梳子
+brush Booboo the cow,	幫 Booboo 這頭牛梳毛，
+you will need to insert	你需要插入
+you can attempt to milk her.^000000	你就可以試著擠她的奶。^000000
+^3355FFThis giant magic comb was	^3355FF這把巨大的魔法梳子
+specially ordered from Geffen's	是向 Geffen 特別訂製的
+into its special slots.^000000	放進它的特殊插槽。^000000
+cow beings to express her^FFFFFF ^3355FF feelings in the center of Hugel.^000000	讓牛兒在 Hugel 中央^FFFFFF ^3355FF表達她的心情。^000000
+^3355FFNow it's time for you	^3355FF現在該你
+And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 winning streak yo~ New record yo~ Congrats yo~	而你贏了 ^DE2B21%s^000000，比 ^0000FF%s^000000 的 ^DE2B21%s^000000 連勝還多喲～新紀錄喲～恭喜喲～
+and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	而且公會會長可以打開^006400Treasure Box^000000，時間是^0000FF每天午夜^000000。
+Ok, I can give you ^CC00001 Eden Merit Badge^000000 for ^0000CC5 of your Old Purple Boxes^000000. Do you want to?	好，我可以給你^CC00001 個 Eden Merit Badge^000000，換你的^0000CC5 個 Old Purple Box^000000。要換嗎？
+Ok, I can give you ^ff0000%s Eden Merit Badge^000000 for ^00ff00%s^000000. Do you want to?	好，我可以給你^ff0000%s 個 Eden Merit Badge^000000，換^00ff00%s^000000。要換嗎？
