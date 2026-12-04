@@ -11,6 +11,7 @@ OVR = {
     **{i: 1324 for i in range(1938, 1947)},   # WoE SE treasure chests -> the classic Treasure Chest
     1978: 1365,                               # Hell Apocalips -> Apocalypse (schg_dun01)
 }
+NATIVE = {1785}  # drawn by uaRO.exe itself though its Aegis name is not in the table (Atroce, S. 04.12)
 b = open(EXE, "rb").read()
 exe = set(s.decode() for s in re.findall(rb"(?<=\x00)([A-Z][A-Z0-9_]{1,30})(?=\x00)", b))
 mobs = {}
@@ -41,7 +42,7 @@ def part(m):
 out = []
 for i in sorted(mobs):
     m = mobs[i]
-    if i in known or i < 1001 or i >= 4000: continue
+    if i in known or i in NATIVE or i < 1001 or i >= 4000: continue
     if i in OVR: t, why = OVR[i], "hand-picked"
     elif m["aegis"].startswith("G_") and m["aegis"][2:] in by_aegis: t, why = by_aegis[m["aegis"][2:]], "same monster"
     elif "treasure" in m["name"].lower(): t, why = 1324, "a treasure chest"
