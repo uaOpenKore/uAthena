@@ -129357,3 +129357,303 @@ but realize that there are those who	но осознай, что есть те, кто
 forget their identity while training in a cage	забывает, кто они, тренируясь в клетке,
 like those here.	как те, что здесь.
 I am the noble Prontera's	Я благородный рыцарь Prontera
+Aesop Razia of 7th Cavalry Division.	Aesop Razia из 7-го кавалерийского подразделения.
+If you want to call me, you have	Если хочешь ко мне обратиться,
+no need to call me by my surname.	не нужно называть меня по фамилии.
+Call me Aesop.	Зови меня Aesop.
+Still, should you want to observe,	Впрочем, если хочешь наблюдать,
+do so with respect and honour	делай это с уважением и честью
+of a proud knight.	гордого рыцаря.
+This skill that I will teach you	Это умение, которому я тебя научу,
+^FF0000has no effect on the skill tree	^FF0000не влияет на дерево умений,
+^FF0000and is earned only as a quest skill	^FF0000получается только как квестовое умение
+^FF0000and is able to be used as an active skill.^000000	^FF0000и используется как активное умение.^000000
+^FF0000It requires 40 sp each time	^FF0000Каждый раз оно требует 40 sp
+^FF0000and is used against one opponent.	^FF0000и применяется против одного противника.
+The distance to your enemy is	Расстояние до врага —
+the key to the damage, and the	ключ к урону: чем
+furthur you are to you opponent,	дальше ты от противника,
+stronger that attack.	тем сильнее атака.
+But according to those terms,	Но по тем же условиям
+you require a moment to recover	после атаки тебе нужен миг, чтобы
+after a charge. Thus, it cannot	прийти в себя. Так что им нельзя
+be abused frequently.	часто злоупотреблять.
+Rest information can be gathered	Остальное можешь узнать
+yourself. Yes... the	сам. Да...
+skill's name is ^FF0000Charge Attack^000000.	умение называется ^FF0000Charge Attack^000000.
+It's not a fancy name,	Название не изысканное,
+but you instantly get the	но сразу представляешь
+image of the attack, so that's good.	атаку, так что это хорошо.
+I will not give up and	Я тоже не сдамся и
+strive in honour of Knighthood as well.	буду бороться во имя чести рыцарства.
+FOR THE HONOUR OF KNIGHTHOOD!.	ЗА ЧЕСТЬ РЫЦАРСТВА!.
+HIIYAH!!	ХИ-ЙЯ!!
+TAAA!	ТА-А-А!
+- You can hear the shoutings -	- Слышны выкрики -
+- of training. They seem to be the -	- тренировки. Похоже, это те -
+- knights that Aesop was talking about. -	- рыцари, о которых говорил Aesop. -
+- They were working very hard. -	- Они очень усердно работали. -
+- Just looking at them is -	- Достаточно лишь на них -
+- enough. -	- посмотреть. -
+- You can see the Cavalry Division -	- Видно, как кавалерийское подразделение -
+- training very hard. -	- очень усердно тренируется. -
+- The loud shoutings are quite annoying, -	- Громкие выкрики довольно раздражают, -
+- but they are working hard -	- но они усердно работают -
+- and looking good. -	- и выглядят хорошо. -
+Work, work! We still have a long	Работайте, работайте! До перерыва ещё
+time until break! No one notices	далеко! Никто не заметит,
+if you die during training,	если вы погибнете на тренировке,
+so adapt yourself accordingly!	так что приспосабливайтесь!
+You always train and nothing's changed!	Вы всё время тренируетесь, а ничего не изменилось!
+Training is still training, so work hard!	Тренировка есть тренировка, так что работайте усердно!
+You're all still young grasshoppers!	Вы все ещё зелёные кузнечики!
+You have a wide future	У вас широкое будущее
+ahead of yourselves!	впереди!
+Work hard! The future of	Работайте усердно! Будущее
+Prontera rests on our shoulders!	Prontera на наших плечах!
+Our goal is to protect the people	Наша цель — всегда защищать людей
+of Prontera at all times!	Prontera!
+Since a knight was hired by the nation,	Поскольку рыцаря наняло государство,
+the salary is very high, you know.	жалованье очень высокое, знаете.
+You don't even have to do anything.	Даже ничего делать не надо.
+Just train and money rolls right in.	Просто тренируйся, а деньги сами текут.
+I'm gonna spend a few years here	Пробуду здесь несколько лет,
+and when I have crazy amount of money,	а когда будут бешеные деньги,
+I'm gonna retire and play.	уйду в отставку и буду развлекаться.
+Eek, I have to pretend I'm working	Ой, нужно делать вид, что я очень
+really hard. Go away.	усердно работаю. Уходите.
+HIYA! HEEYA! HOOHAH!!	ХИ-ЙЯ! ХИ-Е! ХУ-ХА!!
+Humph, gives so much pressure.	Хмф, такое давление.
+Hurray for Prontera Knights!	Слава рыцарям Prontera!
+When I get my paycheck,	Когда получу жалованье,
+I'm gonna get my wife a jeweled necklace.	куплю жене ожерелье с драгоценностями.
+She'll love it!	Она будет в восторге!
+Let's see... how long until payday?	Посмотрим... сколько до дня жалованья?
+Calculating date itself is	Считать дни само по себе
+quite entertaining, too..	довольно интересно..
+Everyday brings money~	Каждый день приносит деньги~
+It was a good idea to join knights, hahaha.	Хорошая была идея вступить в рыцари, ха-ха-ха.
+Yep... the Cavalry has no future...	Да... у кавалерии нет будущего...
+Well since I have nowhere to go,	Что ж, раз мне некуда идти,
+might as well as spend time here,	можно и побыть здесь,
+Just do what they tell me to do...	Просто делай, что говорят...
+Nothing much to see in life.	Ничего особенного в жизни.
+...No talking while training!	...Не разговаривать во время тренировки!
+Hey wait.. Why doesn't	Эй, погодите.. Почему
+Aesop ever train with us?	Aesop никогда не тренируется с нами?
+If you fought ^FF0000Wild Rose^000000 or ^FF0000Myst Case^000000	Если ты когда-то сражался с ^FF0000Wild Rose^000000 или ^FF0000Myst Case^000000,
+in the past, do you not have	то разве тебе не
+to spend time training?	нужно тренироваться?
+All he ever talks about is	Он только и говорит,
+when he caught them two	как поймал тех двух
+monsters. So annoying!	монстров. Так раздражает!
+Does a knight have to get ^FF0000five Candy Canes^000000 and	Разве рыцарь должен добыть ^FF0000пять Candy Cane^000000 и
+^FF0000 three witherless roses^000000	^FF0000 три witherless rose^000000,
+to be useful in this world?	чтобы быть полезным в этом мире?
+Dangit, I heard it so much,	Чёрт, я столько раз это слышал,
+I memorized the darn thing.	что выучил наизусть.
+And he just encages himself	А ещё он замыкается в себе,
+talking about some new technique or something	всё время болтая о каком-то новом приёме
+all the time. What a weirdo.	или что-то такое. Чудак.
+Training..is....so...(pant) hard.	Тренироваться..так...(пыхтит) тяжело.
+(pant pant) You have to consider	(пых-пых) Нужно считаться и с
+us knights with no strength! We	нами, рыцарями без силы! Мы
+have to live together...just because we're...	должны жить вместе...лишь потому, что мы...
+out of shape...its...not a sin. (pant)	не в форме...это...не грех. (пыхтит)
+What new magic spells will I discover today......??	Какие же новые заклинания я открою сегодня......??
+Hey! My friend! I see that you are a magic user.  If you look within yourself, you'll find that you have... 'HIDDEN ABILITIES'!!	Эй! Друг! Вижу, ты маг. Если заглянешь в себя, то найдёшь... 'СКРЫТЫЕ СПОСОБНОСТИ'!!
+'Hidden Abilities'.....?	'Скрытые способности'.....?
+For many years I studied the ancient magic of Geffen, and I recently re-discovered a forgotten magic spell that is quite useful.	Много лет я изучал древнюю магию Geffen и недавно заново открыл забытое заклинание, очень полезное.
+The spell uses your 'pyschokinetic energy' to 'coat' your body in a magical shield, protecting you from enemy attacks.	Заклинание использует твою 'психокинетическую энергию', чтобы 'покрыть' тело магическим щитом, защищающим от вражеских атак.
+Only highly trained magic users can learn this amazing spell.	Только хорошо натренированные маги могут выучить это удивительное заклинание.
+Those who want to use this spell must tap into the hidden energies and abilities buried deep within!	Кто хочет пользоваться этим заклинанием, должен открыть скрытые глубоко внутри энергии и способности!
+The spell is called ^5555FF'Energy Coat'^000000!.  Would you like me to teach it to you?	Заклинание называется ^5555FF'Energy Coat'^000000!. Хочешь, я тебя научу?
+Wow! Sounds great!	Ого! Звучит отлично!
+Meh... not interested.	Ме-е... не интересно.
+In order for me to teach you this spell I will need the following items:	Чтобы я научил тебя этому заклинанию, мне нужны такие предметы:
+You will also need to have a sufficient amount of experience.  For Mages, a job level of at least 35 is needed.	А ещё тебе нужен достаточный опыт. Для Mage нужен уровень профессии не ниже 35.
+Wizards and Sages are high level magic users and can learn the skill at any job level.	Wizard и Sage — высокоуровневые маги, они могут выучить умение на любом уровне профессии.
+When you are fully trained and have all of the required items come back and see me.	Когда будешь полностью натренирован и будут все нужные предметы, приходи ко мне.
+Hmf! Suit yourself.  Don't come complaining to me when get beat up by a bunch of spores!!	Хмф! Как знаешь. Только не приходи мне жаловаться, когда тебя отлупит стая спор!!
+The wise man must have patience!  Prepare yourself and return when you are ready.	Мудрец должен иметь терпение! Подготовься и возвращайся, когда будешь готов.
+Ohh my, ohh my...... This is going to be swell.  Hand over the items... Thank you.	О-о, о-о...... Это будет здорово. Давай предметы... Спасибо.
+You can now use the spell, 'Energy Coat'!! Use it wisely my friend!	Теперь ты можешь пользоваться заклинанием 'Energy Coat'!! Пользуйся мудро, друг!
+Didn't you listen to my explanation? You need a job level of at least 35 to learn 'Energy Coat'.	Ты что, не слушал моё объяснение? Чтобы выучить 'Energy Coat', нужен уровень профессии не ниже 35.
+Didn't you listen to my explanation? You need the following items for me to teach you 'Energy Coat':	Ты что, не слушал моё объяснение? Чтобы я научил тебя 'Energy Coat', нужны такие предметы:
+Well hello there.  The 'Energy Coat' skill is great, isn't it? Anyway, good luck with your journey.	Ну привет. Умение 'Energy Coat' отличное, правда? Как бы там ни было, удачи в странствиях.
+Muahahahahhhahahahahhahah!!	Муа-ха-ха-ха-ха-ха-ха-ха-ха-ха!!
+Pukakakakakkakakakakakakaka!!	Пу-ка-ка-ка-ка-ка-ка-ка-ка-ка-ка!!
+Necko's store is closed right now.  Come back later..... Hehe....	Лавка Necko сейчас закрыта. Приходите позже..... Хе-хе....
+Oh! Did you come here because you were intrigued by my boisterous voice? My voice is quite loud, isn't it?	О! Ты пришёл, потому что тебя заинтересовал мой громкий голос? Голос у меня довольно громкий, правда?
+After all you heared it from a far off distance.	В конце концов, ты услышал его издалека.
+I'll let you in on something....... My voice is more than just loud..... it's actually quite unique......	Открою тебе одну вещь....... Мой голос не просто громкий..... он на самом деле довольно необычный......
+You see, I know a skill that lets me shout in a way that actually helps me.... It is the ^3355FFCrazy Uproar^000000 skill!!!	Понимаешь, я знаю умение, которое позволяет кричать так, что это мне помогает.... Это умение ^3355FFCrazy Uproar^000000!!!
+Crazy Uproar uses your loud voice to boost your battle spirit!	Crazy Uproar использует твой громкий голос, чтобы поднять боевой дух!
+The skill requires ^FF55338 sp^000000 to use and in turn you will receive an additional ^3355FF4 STR for 5 min^000000!!	Умение требует ^FF55338 sp^000000, а взамен ты получишь дополнительно ^3355FF4 STR на 5 мин^000000!!
+This skill is very useful.  To learn it you must learn the essentials of sound.  There was a singer in Payon that taught sound theory.......	Это умение очень полезное. Чтобы выучить его, нужно освоить основы звука. В Payon была певица, которая преподавала теорию звука.......
+Unfortunately that person passed away so you can no longer learn those essentials..............	К сожалению, она умерла, так что этих основ уже не выучить..............
+Aww.... you look disappointed.... Do you really want to learn Crazy Uproar??	О-о.... ты, похоже, разочарован.... Ты правда хочешь выучить Crazy Uproar??
+Hmm..... I will teach you then, that is, if you truly wish to learn.  You will have to train your vocal cords.	Хм..... Тогда я тебя научу, то есть если ты правда хочешь учиться. Тебе придётся тренировать голосовые связки.
+You will also need to gather these items:	А ещё тебе нужно собрать такие предметы:
+Come back when you are ready! I think I shall do a little vocal training myself........	Возвращайся, когда будешь готов! А я, пожалуй, и сам немного потренирую голос........
+Bbooowuuuuuuuuuuuuuuuuuuuuuuuuuh!!	Бу-у-у-у-у-у-у-у-у-у-у-у-у-у-ух!!
+Once you've reached a ^3355FFjob level of 15^000000 come back and see me.  I'll tell you all about the secret to my voice.....	Когда достигнешь ^3355FFуровня профессии 15^000000, приходи ко мне. Я расскажу тебе все секреты своего голоса.....
+Uahahahahahahhahahahahahaha!	У-а-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха!
+Kyukwakakakakkakakakakakkakaka!	Кю-ква-ка-ка-ка-ка-ка-ка-ка-ка-ка-ка!
+Oh You've gathered the items! Very good, very good.  Now it's time to start your training.....	О, ты собрал предметы! Очень хорошо, очень хорошо. Теперь пора начать тренировку.....
+Repeat after me: Fa fa fa fa fa.... So so so so so..... La la la la la.... Mi mi mi mi mi mi......	Повторяй за мной: Фа-фа-фа-фа-фа.... Соль-соль-соль-соль-соль..... Ля-ля-ля-ля-ля.... Ми-ми-ми-ми-ми-ми......
+~several hours later~	~несколько часов спустя~
+Raaaaaawwwwrrrrrrrrrrr!....... Ha ha!! Excellent.  Your voice is now finely tuned for ^3355FFCrazy Uproar^000000.  Good job.	Р-р-р-р-ра-а-а-ау-у-у-у!....... Ха-ха!! Отлично. Теперь твой голос настроен для ^3355FFCrazy Uproar^000000. Молодец.
+You need to get these items for Crazy Uproar:	Для Crazy Uproar тебе нужно достать такие предметы:
+Hello again.  I can tell by the sound of your mighty voice that you are becoming very good at Crazy Uproar.	Снова привет. По звуку твоего могучего голоса слышу, что Crazy Uproar у тебя получается всё лучше.
+I am a merchant that deals with many things.  My name is Charlron.  If you ever find anything interesting, come back and try to negotiate a deal with me.	Я торговец, который имеет дело со многими вещами. Меня зовут Charlron. Если когда-нибудь найдёшь что-то интересное, приходи попробовать со мной договориться.
+Welcome young one.  Is selling fun for you? I am the merchant Charlron.	Добро пожаловать, юноша. Тебе нравится торговать? Я торговец Charlron.
+Aren't you tired of your old, and plain looking cart? Well I can help.	Тебе не надоела старая и простая на вид тележка? Что ж, я могу помочь.
+I have been doing some research on cart design recently and have come up with some new and interesting designs for the cart.	Недавно я исследовал дизайн тележек и придумал несколько новых интересных вариантов.
+I can change the way your cart looks for you.  Of course some conditions need to be met......	Я могу изменить вид твоей тележки. Конечно, должны быть выполнены некоторые условия......
+First you will need to bring me these items:	Сначала тебе нужно принести мне такие предметы:
+I'm a pretty famous merchant, so I don't really do business with beginners but..........	Я довольно известный торговец, так что с новичками дел не веду, но..........
+Once you've reached ^3355FFjob level 30^000000 I may consider doing business with you.	Когда достигнешь ^3355FFуровня профессии 30^000000, я, может, подумаю о делах с тобой.
+Oh good, you have all of the items.  Well here you are..... Hmm?... Oh these are the design sheets for your cart.	О, хорошо, у тебя все предметы. Что ж, вот..... Хм?... О, это чертежи для твоей тележки.
+Now that you have the proper materials, just follow these guides to make your cart look spectacular.	Теперь, когда у тебя есть нужные материалы, просто следуй этим инструкциям, и твоя тележка будет выглядеть эффектно.
+Good luck, see you around	Удачи, до встречи
+Come back when you've brought me these items:	Возвращайся, когда принесёшь мне такие предметы:
+Heh heh... It's nice to see fancy looking carts like yours on the streets of town.  Well back to the drawing board....	Хе-хе... Приятно видеть на улицах города такие нарядные тележки, как у тебя. Что ж, обратно к чертежам....
+Hmm... a young merchant.  You must use carts too right? Since you have to do all of that vending.....  But is that all you use your cart for?	Хм... молодой торговец. Ты ведь тоже пользуешься тележкой, да? Ведь тебе нужно торговать..... Но разве ты пользуешься тележкой только для этого?
+I researched some ways of using the cart differently.  One way involved cooking ramen and another involved jump-roping (don't ask).	Я исследовал, как ещё можно использовать тележку. Один способ — варить рамен, другой — прыгать через скакалку (не спрашивай).
+Still none of my new ideas were satisfactory.	Но ни одна из моих новых идей меня не устроила.
+I know what you mean.	Понимаю, о чём вы.
+You KNOW what I MEAN!! HOW the HECK would YOU KNOW what I MEAN????	Ты ПОНИМАЕШЬ, о чём Я?! ОТКУДА это ТЫ знаешь, о чём Я????
+In despair, I wandered through the fields with my cart.  Day after day I did this.... I was in a daze....	В отчаянии я бродил по полям со своей тележкой. День за днём. Я был как в тумане....
+Then I crossed paths with a very strong monster! I knew immediately that my life was in danger!	И вдруг я наткнулся на очень сильного монстра! Я сразу понял, что моя жизнь в опасности!
+I thought to myself, 'Why me! A weaponless, armorless merchant!?'	Я подумал: 'Почему я! Торговец без оружия и доспехов!?'
+I was scared to death... hoping that this would not be the end of me.  With what strength I had left, I tried a desperation move.....	Я до смерти испугался... надеясь, что это не конец. Из последних сил я сделал отчаянный ход.....
+I used my cart to attack the monster!!	Я атаковал монстра тележкой!!
+Just like that the monster was defeated!! Finally I had found another excellent use for the cart! A WEAPON!!!	И вот так монстр был побеждён!! Наконец я нашёл для тележки ещё одно отличное применение! ОРУЖИЕ!!!
+I called my newly found discovery ^3355FF'Cart Revolution'^000000!	Своё новое открытие я назвал ^3355FF'Cart Revolution'^000000!
+By using ^FF553312 sp^000000 you can spin your cart around your body doing major damage to an enemy!	Потратив ^FF553312 sp^000000, можно крутануть тележку вокруг себя и нанести врагу большой урон!
+The heavier your cart is, the more damage it will do.  Would you like to learn this skill?	Чем тяжелее тележка, тем больше урона. Хочешь выучить это умение?
+Actually I want to learn some sushi skills...	Вообще-то я хочу научиться суши...
+OK! I will give you the special training for Cart Revolution.  The first thing you will have to do is bring me these items:	ЛАДНО! Я устрою тебе особую тренировку Cart Revolution. Сначала тебе нужно принести мне такие предметы:
+^3355FF30 Sticky Mucus,	^3355FF30 Sticky Mucus,
+20 Fly wings,	20 Fly wings,
+15 Iron,	15 Iron,
+5 Tentacles,	5 Tentacles,
+2 Grape Juice,	2 Grape Juice,
+1 Banana Juice^000000.	1 Banana Juice^000000.
+Come back when you have all of these items.  Good luck.	Возвращайся, когда будут все эти предметы. Удачи.
+OK! I will give you the special training for Cart Revolution.	ЛАДНО! Я устрою тебе особую тренировку Cart Revolution.
+But first you will have to get yourself to a ^3355FFjob level of 35^000000! After you've done that, then we can talk.	Но сначала тебе нужно достичь ^3355FFуровня профессии 35^000000! Тогда и поговорим.
+[Sushi King Gershuan]	[Король суши Gershuan]
+Stupid!! You're waaay to young to even try your hand at sushi!!	Дурак!! Ты ещё слишком молод, чтобы даже пробовать суши!!
+It's good to see you again.  I'm glad you were able to get all of the items.  Take a minute to prepare, for your training is about to take place....	Рад снова тебя видеть. Рад, что ты смог достать все предметы. Приготовься, тренировка сейчас начнётся....
+First make sure your feet are shoulder width apart.  Balance is key! Now get into a good crouch... grasp the handles of the cart firmly but not too tight...	Сначала поставь ноги на ширине плеч. Равновесие — это главное! Теперь хорошо присядь... крепко, но не слишком, возьмись за ручки тележки...
+NOW SWING!!!	А ТЕПЕРЬ КРУТИ!!!
+Eh....... that was terrible.... Okay, lets try again.....	Э-э....... это было ужасно.... Ладно, попробуем ещё.....
+~many hours later~	~много часов спустя~
+YES!!! FINALLY! I could REALLY FEEL the power in that swing!	ДА!!! НАКОНЕЦ! Я ПРАВДА ПОЧУВСТВОВАЛ силу этого замаха!
+Give yourself a good pat on the back because you have just mastered Cart Revolution!	Похлопай себя по плечу, ведь ты только что освоил Cart Revolution!
+Take care of yourself and remember to fill that cart up so that it can do some major damage.	Береги себя и не забывай заполнять тележку, чтобы она наносила большой урон.
+So how do you like cart revolution? Remember, the ^3355FFheavier^000000 the cart, the ^3355FFgreater^000000 the damage.	Так как тебе cart revolution? Помни: чем ^3355FFтяжелее^000000 тележка, тем ^3355FFбольше^000000 урон.
+Hmm, seem to have trained	Хм, похоже, ты тренировался
+more than before. Feels much	больше, чем раньше. Чувствуется гораздо
+more powerful. Impressive.	большая сила. Впечатляет.
+Okay! I will teach	Ладно! Я научу
+you the skill once more.	тебя этому умению ещё раз.
+Haaaaaaaaaa........	Ха-а-а-а-а-а-а-а-а........
+Hooooooooo...	Ху-у-у-у-у-у-у-у...
+Ahh~tatatatata	А-а~та-та-та-та
+tadadadadadat!!!!	та-да-да-да-да-дат!!!!
+phew...	фух...
+As a special bonus,	В качестве особого бонуса
+I threw in Ki Explosion.	я добавил Ki Explosion.
+So use it well, alright?	Так что пользуйся на здоровье, ладно?
+If you're good, you're	Если всё в порядке,
+free to go. I'll say it again, though	можешь идти. Но скажу ещё раз:
+The skills??we learn are not meant	умения, которым мы учимся, не для того,
+to harm. Remember that.	чтобы причинять вред. Помни это.
+Ah, keep it a secret that	А, держи в секрете, что
+I taught you Ki Translation	я научил тебя Ki Translation,
+from other monks. If they find out,	от других monk. Если узнают,
+it'll be troublesome here.	здесь будут проблемы.
+You hear me?	Слышишь?
+Throw your materialistic greed aside,	Отбрось материальную жадность,
+how many times do...huh?	сколько раз...а?
+Oh, I don't know about	О, не знаю, что у тебя
+your mind, but you seem to have	на уме, но ты, похоже,
+thrown your desire for things aside.	отбросил жажду вещей.
+How long has it been since I seen such a person?!	Как давно я не видел такого человека?!
+I like you. I think you	Ты мне нравишься. Думаю, ты
+will be able to achieve	сможешь достичь
+justice and peace in	справедливости и мира в
+this world.	этом мире.
+Well, I don't want to	Что ж, не хочу
+show off or anything, but	хвастаться, но
+I will pass my special	я передам тебе своё особое
+skill to you. It's not great,	умение. Оно не великое,
+but~ other monks here don't know it	но~ другие monk здесь его не знают,
+so it's quite rare.	так что оно довольно редкое.
+Such an easy skill, but they can't use it..	Такое простое умение, а они не могут им пользоваться..
+It's because their minds are oppressed	Потому что их разум угнетает
+with materialistic greed.	материальная жадность.
+Eek, I spoke too long. Shall we	Ой, я заболтался. Начнём
+start our lesson?	урок?
+Meh, talking gets long	Эх, разговоры затягиваются,
+and it's not like you can use	а пользоваться этим умением
+this skill by talking, so	через болтовню не выйдет, так что
+I'll just embed it into your body.	я просто вложу его в твоё тело.
+Haaaaaaaa........	Ха-а-а-а-а-а-а-а........
+Ah~~~tatatatata!!!	А-а~~~та-та-та-та!!!
+tadadadadat!!!	та-да-да-да-дат!!!
+You can call it whatever,	Можешь называть как угодно,
+but the monks here call the skill	но monk здесь зовут умение,
+you just learned ^FF0000Ki Translation^000000.	которому ты только что научился, ^FF0000Ki Translation^000000.
+If you want to call it that too,	Если хочешь и ты так его звать,
+that is all good.	то и хорошо.
+^FF0000Casting time gets long	^FF0000Время применения долгое
+^FF0000and delay is long, too, so use wisely.	^FF0000и задержка тоже долгая, так что пользуйся разумно.
+^FF0000It sacrifices yourself to your party	^FF0000Оно жертвует тобой ради группы
+^FF0000as an active skill.	^FF0000как активное умение.
+^FF0000It uses up 40 SP per use.^000000	^FF0000Тратит 40 SP за раз.^000000
+You can get a feeling of the rest	Остальное почувствуешь сам,
+by practicing the skill yourself.	практикуя умение.
+but our body is not trained mainly for fighting.	но наше тело тренируют не для боя.
+Training is to clear our mind.	Тренировка — чтобы очистить разум.
+That is an important point	Это важно,
+you must always remember and act upon.	всегда помни это и так поступай.
+It seems I talked alot.	Кажется, я много наговорил.
+I have nothing to say,	Мне нечего сказать,
+and if you truly have given up	и если ты правда отбросил
+your greed, I trust you	жадность, верю, что ты
+will take responsibility with the skill.	будешь ответственно пользоваться умением.
+Then, take care.	Тогда береги себя.
+Ah, by the way, keep this skill	А, кстати, держи это умение
+a secret from monks around here.	в секрете от monk здесь.
+Things can get quite troublesome	Если они узнают,
+if they know...	могут быть проблемы...
+You won't tell, right?	Ты же не скажешь, правда?
+Then you're good to go.	Тогда можешь идти.
+I'll say it again, but our	Скажу ещё раз: нашими
+skills are not to be abused.	умениями нельзя злоупотреблять.
+You're filled with filthy greed.	Ты полон грязной жадности.
+What do you have a need for with	Зачем тебе в странствиях
+all those items when you travel?	все эти предметы?
+Rid yourself of materialistic greed.	Избавься от материальной жадности.
+Fighting is pointless.	Сражаться бессмысленно.
+The best thing for self-meditation is...	Лучшее для самосозерцания — это...
+Hmm? I've never seen you before.	Хм? Я тебя раньше не видел.
+Are you hear to listen to my	Ты пришёл послушать мои
+beliefs in strength?	убеждения о силе
+and justice?	и справедливости?
+Pathetic. Stupid monks	Жалко. Глупые monk
+here. Our main purpose is not	здесь. Наша главная цель — не
+fighting, and yet they all	бой, а они все
+concentrate their training	сосредотачивают тренировки
+in fighting... how vulgar.	на бою... как пошло.
+They all say that I am	Они все говорят, что это я
+the wrong one, which gets	ошибаюсь, и это
+annoying. I have my own ways	раздражает. У меня свой путь,
+and that is all I am	и только его я
+keeping to...	придерживаюсь...
+They have so much useless	У них столько бесполезной
+greed, that even if	жадности, что даже если бы
