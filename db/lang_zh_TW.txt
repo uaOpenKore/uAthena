@@ -13493,3 +13493,448 @@ I see. Well, if that's how you feel...	我明白了。嗯，如果你是那麼�
 Oh, a Taekwon. I guess MooHyun sent you here then.	喔，一位 Taekwon。我想是 MooHyun 叫你來的吧。
 Did you want me to warp you?	你要我把你傳送過去嗎？
 Hmph, wasting my time...	哼，浪費我的時間……
+Come back when you actually	等你真的
+DO want me to warp you.	想要我傳送你時再來。
+Great! With these items I can create a warp at any time.	太好了！有了這些道具，我隨時都能開啟傳送門。
+so if you need to warp again just ask me, okay?	所以如果你需要再傳送，就跟我說，好嗎？
+In order to warp you, I need rare magical items.	為了傳送你，我需要稀有的魔法道具。
+Did you need me to warp you again?	你需要我再傳送你一次嗎？
+It is always good to see a follower of a disciplined art.	見到修習紀律之術的人總是令人高興。
+I assume you came here to become a Star Gladiator.	我想你是來成為 Star Gladiator 的。
+So allow me to explain...	那麼讓我說明……
+The Sun, the Moon, and the Stars.	太陽、月亮與星辰。
+All have their own subtle	都各自擁有微妙的
+energies. We Star Gladiators use	能量。我們 Star Gladiator
+these energies in addition	運用這些能量，
+to our own strength to aid us	再加上自身的力量，
+in combat.	在戰鬥中助我們一臂之力。
+In here I teach Taekwons how to	在這裡我教導 Taekwon 如何
+tap into the energy of the sun.	汲取太陽的能量。
+I shall teach you this now.	我現在就教你。
+^0000FFYou spend several hours meditating^000000	^0000FF你們在太陽下一起^000000
+^0000FFtogehther under the sun.^000000	^0000FF冥想了好幾個小時。^000000
+^0000FFYou do start to feel warm, although^000000	^0000FF你確實開始覺得溫暖，不過^000000
+^0000FFthat's probably because you aren't^000000	^0000FF那大概是因為你沒有^000000
+^0000FFwearing any suncream.^000000	^0000FF擦防曬乳。^000000
+I shall now send you to your	現在我會送你去找
+next instructor.	下一位導師。
+It is good that you have	很好，你
+managed to come this far.	能走到這一步。
+My job here is to help	我在這裡的工作是幫助
+Taekwons become more in	Taekwon 更加
+touch with the energies of the Moon.	貼近月亮的能量。
+The Moon has calming energies.	月亮擁有平靜的能量。
+So you must be careful not	所以你必須小心
+to fall asleep while meditating	別在冥想時睡著
+Now, sit down.	現在，坐下。
+Stare into the Moon and feel.	凝視月亮，感受
+it's light flow through you.	它的光流過你的身體。
+^0000FFAfter a few minutes of meditation^000000	^0000FF冥想了幾分鐘後^000000
+^0000FFyour eyes start to grow heavy.^000000	^0000FF你的眼皮開始變重。^000000
+^0000FFcomposing yourself you force^000000	^0000FF你振作起來，強迫^000000
+^0000FFyourself awake, and feel a^000000	^0000FF自己清醒，感受到^000000
+^0000FFrenewed vigour.^000000	^0000FF重新湧現的活力。^000000
+I shall now send you to the	現在我會送你去找
+final instructor.	最後一位導師。
+Greetings Taekwon.	你好，Taekwon。
+I am here to teach you about	我在這裡教你關於
+the multiple energies that	來自星辰的
+come from the stars.	多種能量。
+Since you have the required items,	既然你有需要的道具，
+we shall now begin.	我們現在就開始吧。
+^0000FFAs you meditate you feel a^000000	^0000FF冥想時，你感覺到^000000
+^0000FFpower growing within you.^000000	^0000FF一股力量在體內增長。^000000
+^0000FFThis power does not feel like^000000	^0000FF這股力量不像是^000000
+^0000FFyour own, but like something^000000	^0000FF你自己的，而像是^000000
+^0000FFout there is giving you a hand.^000000	^0000FF外面有什麼在幫你一把。^000000
+It seems that you are indeed	看來你確實
+in touch with the sun, moon, and stars.	與太陽、月亮和星辰相通了。
+I wish you luck on your journey.	祝你旅途好運。
+It would seem you still have	看來你還有
+some unused skill points.	一些未使用的技能點數。
+Use these all up, then come	把它們全部用完，然後再來
+talk to me again.	和我談。
+In order to become one with	為了與星辰
+the stars, you will need to bring me:	合而為一，你需要帶給我：
+I will now send you back to	現在我會送你回去
+look for these items.	尋找這些道具。
+[Sensei Moohae]	[Moohae 師父]
+I seek the path	我追尋
+of enlightenment.	開悟之道。
+We monks	我們 monk
+shall hold true	將堅守
+to what we believe	我們的信念，
+and will help protect others	並透過我們一生
+through the teachings	所學的教誨
+we learn through our lives.	幫助保護他人。
+I commit myself to	我將自己奉獻給
+veritas and aequitas.	真理與公義。
+I will follow my path	我將走我的道路
+to enlightenment and purity.	邁向開悟與純淨。
+I will protect my	我將用生命
+brothers with my life.	保護我的弟兄。
+Evil shall never be	只要我還有一口氣，
+victorious while I breathe.	邪惡就永遠不會得勝。
+And shepherds we shall be,	我們將成為牧者，
+for thee my lord for thee.	為了祢，我主，為了祢。
+Power hath descended forth	力量已從
+from the hand	那手中降下
+flow a river forth to thee and	一條河流向祢流去，
+teeming with souls shall it ever be	將永遠充滿靈魂
+[Proctor]	[監考官]
+out thy command. And we shall	執行祢的命令。我們將
+[Rogue Guildsman]	[Rogue 公會成員]
+keheheh~!	咯嘿嘿~！
+I will tell this to the elders.	我會告訴長老們。
+He is in the north west.	他在西北方。
+You do not have what I asked for!	你沒有我要求的東西！
+These are the items I require, go find them all.	這些是我需要的道具，去把它們全部找來。
+[Keeper Chorip]	[看守者 Chorip]
+[Monk Apprentice]	[Monk 見習生]
+Heeheehee	嘻嘻嘻
+^3355FF1 Feather of Birds^000000 which will be used as a pen,	^3355FF1 個 Feather of Birds^000000 用來當筆，
+^3355FF1 Animal Skin^000000 which will be used as paper,	^3355FF1 個 Animal Skin^000000 用來當紙，
+^3355FF1 Trunk^000000 which will be used to bind a book,	^3355FF1 個 Trunk^000000 用來裝訂書本，
+^3355FF1 Squid Ink^000000 which will be used as ink,	^3355FF1 個 Squid Ink^000000 用來當墨水，
+Welcome to the Schweicherbil Magic Academy.	歡迎來到 Schweicherbil 魔法學院。
+He's in the left room.	他在左邊的房間。
+Goodbye, and have a good day.	再見，祝你有美好的一天。
+We are Crusaders,	我們是 Crusader，
+Let's see who is to see you next..	我看看下一個要見你的是誰……
+Ah... go find elder Touha.	啊……去找 Touha 長老。
+How can you think to be done?	你怎麼會以為已經完成了？
+Please visit Professor Claytos.	請去拜訪 Claytos 教授。
+A giant ash tree.	一棵巨大的白蠟樹。
+^3355FF1 Empty Bottle^000000 which will be used for holding squid ink.	^3355FF1 個 Empty Bottle^000000 用來裝烏賊墨汁。
+Fine, fine.	好啦，好啦。
+forgot where to go?	忘了要去哪裡？
+intrude my territory?	闖入我的地盤？
+^3355FF*Creeeeak*	^3355FF*嘎吱~*
+The door slowly opens.^000000	門慢慢打開了。^000000
+You're not from	你不是
+Alchemist Union.	鍊金術師協會的人。
+want, kid?	想要什麼，小子？
+total weight of	總重量
+total defense of	總防禦力
+an Alchemist.	一位 Alchemist。
+Please put your signature here.	請在這裡簽名。
+Your name is ... %s. It's a very nice name.	你的名字是……%s。很好聽的名字。
+Next, you will take an entrance test.	接下來，你要參加入學測驗。
+Please gather the following items.	請收集以下道具。
+Well done. Let me proceed with your application request.	做得好。讓我處理你的申請。
+4. Choose the monster that is a different type than the others.	4. 選出與其他怪物種類不同的怪物。
+Go visit Professor Hermes for the practical examination.	去拜訪 Hermes 教授參加實作測驗。
+I wish you luck.	祝你好運。
+Huh? Didn't you understand what I said?	咦？你沒聽懂我說的話嗎？
+[Test Helper]	[測驗助手]
+Meet with Moorenak Miyol who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.	去見在 Prontera 城堡地下地城修行的 Moorenak Miyol。去吧，先和他談談。
+Moorenak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...	Moorenak 和其他像他一樣的人會考驗你能力的極限，幫助你找到你的道路。完成他們的測驗後再回來找我……
+foretold Holy War	預言中
+that is to come.	即將到來的聖戰。
+warriors of holiness preparing for the great Holy War that is to come.	為即將到來的偉大聖戰做準備的神聖戰士。
+Hmm? What business do you have here?	嗯？你在這裡有什麼事？
+If you wish to enter this sacred area,	如果你想進入這個神聖的區域，
+Hmm you seem as though you have been training for this...	嗯，你看起來像是為此修行過……
+Hmm, you do not seem ready to become a monk.	嗯，你看起來還沒準備好成為 monk。
+To become a monk you must be,	要成為 monk，你必須是
+at least a job level 40 Acolyte.	至少職業等級 40 的 Acolyte。
+If not, you are not yet ready to become a monk.	否則，你還沒準備好成為 monk。
+and I will let you know if you are ready.	我會告訴你是否準備好了。
+I'll be waiting here for you.	我會在這裡等你。
+Hahahha that was a good joke!	哈哈哈，好笑的笑話！
+Yes, we all need to take a rest once in a while...	是啊，我們偶爾都需要休息一下……
+It is a good idea not to stress your self.	不給自己壓力是個好主意。
+Come in and make yourself comfortable.	進來，放輕鬆。
+Rest as long as you need to.	需要休息多久就休息多久。
+I hope that you become energized	希望你在觀察我們的弟兄
+when observing our brothers in their	追求心靈的開悟時
+pursuit of spiritual enlightenment.	能重新充滿活力。
+I hope you reach it too.	希望你也能達到開悟。
+%s, your turn.	%s，輪到你了。
+Tomoon is staying in the deepest room inside a building near this abbey.	Tomoon 待在這座修道院附近一棟建築最深處的房間。
+Alright! I wish you luck. If you get lost and can't find a way out, simply log out and log back in.	好！祝你好運。如果你迷路找不到出口，只要登出再重新登入就好。
+Then you will return to your save point. What's that mean? Heck if I know, I'm just told to say that. Oh yes and also, please cooperate with your comrades.	然後你就會回到你的儲存點。那是什麼意思？天曉得，我只是被吩咐要這麼說。喔對了，還有，請和你的同伴合作。
+I see. Take your time.	我明白了。慢慢來。
+Inside this test hall is the maze of spirits.	這座考場裡面是靈魂迷宮。
+There are spirits inside which will block you from moving freely.	裡面有靈魂會阻擋你自由移動。
+If you want to exit the test hall, you must make your way to the warp portal located at the opposite side from the start point.	如果你想離開考場，必須前往位於起點另一側的傳送門。
+....Oh yes and also there are monsters wandering around in the maze, please clear them.	……喔對了，迷宮裡還有怪物在遊蕩，請把牠們清掉。
+You did well. Please return to Tomoon, he's waiting for you.	你做得很好。請回到 Tomoon 那裡，他在等你。
+^CD6889%s %s^000000 and	^CD6889%s 個 %s^000000 和
+^660000completely wrong^000000.	^660000完全錯誤^000000。
+Didn't you see the	你沒看到
+other choices?!	其他選項嗎？！
+Minus points...!	扣分……！
+Hey hey~	嘿嘿~
+Listen carefully, and	仔細聽，然後
+the Rogue guild.	Rogue 公會。
+The password is ^0000FFAragham never hoarded upgrade items^000000.	密碼是 ^0000FFAragham never hoarded upgrade items^000000。
+This guy might be	這傢伙也許
+good for you, but...	對你有好處，但……
+He's a little dangerous.	他有點危險。
+You must be from	你一定是來自
+^3355FFThe door	^3355FF那扇門
+and come back	然後再回來
+Re-Test	重考
+the Rogue Guild!!	Rogue 公會！！
+Come back here	回到這裡
+I don't have time	我沒時間
+to fool around with	跟你
+you. Hurry up, get	鬼混。快點，
+ready, then take	準備好，然後去
+the test.	參加測驗。
+We are recruiting	我們在招募
+talented people	有新穎點子的
+with novel ideas.	人才。
+I want to become an Alchemist.	我想成為 Alchemist。
+Okay, now you need to learn	好，現在你需要學習
+the basics to being an Alchemist and learn the procedures for mixing chemicals and medicines.	成為 Alchemist 的基礎，並學習混合化學藥品與藥物的程序。
+But before all of that, you need to speak to Raspuchin. I'm not really sure what you'll be talking about with him...	不過在那之前，你需要和 Raspuchin 談談。我也不太確定你們會談些什麼……
+It shouldn't be anything extraordinary, but you're still required to speak to Raspuchin, since apparently he's a part of the Alchemist selection process.	應該不會是什麼特別的事，但你還是必須和 Raspuchin 談，因為他顯然是 Alchemist 選拔流程的一部分。
+Understand?	懂了嗎？
+I don't like it...	我不喜歡……
+So hurry up, become an Alchemist, do some good research, and you might turn out to be of some help to me. Hahahahahaha~!	所以快點成為 Alchemist，做些好研究，也許你會對我有點幫助。哈哈哈哈哈哈~！
+Now go to Darwin!	現在去找 Darwin！
+He'll teach you how to do the experiments. Just tell him that	他會教你怎麼做實驗。只要告訴他
+I sent you.	是我派你去的。
+Keheheheheheheheh~	咯嘿嘿嘿嘿嘿嘿嘿~
+Don't think this is the end of it!	別以為這樣就結束了！
+Harmona...	Harmona……
+your dreams, you	有了你的夢想，你
+have everything.	就擁有一切。
+Without them, you have	沒有夢想，你
+nothing more to lose.	就沒有什麼可失去的了。
+These cursed eyes...	這雙被詛咒的眼睛……
+They've lost sight of	它們很久以前
+my dreams a long time ago.	就看不見我的夢想了。
+Ha ha ha ha...	哈哈哈哈……
+Does paradise	天堂
+really exist...?	真的存在嗎……？
+Not without my love...	沒有我的愛就不存在……
+Not without Harmona...	沒有 Harmona 就不存在……
+Who is it...?	是誰……？
+^551A8B3 Medicine Bowls^000000,	^551A8B3 個 Medicine Bowl^000000，
+^551A8B1 Red Herb^000000,	^551A8B1 個 Red Herb^000000，
+^551A8B1 Yellow Herb^000000 and	^551A8B1 個 Yellow Herb^000000 和
+^551A8B1 White Herb^000000.	^551A8B1 個 White Herb^000000。
+Aah...	啊……
+Just a little...	再一點……
+A little bit more...	再一點點……
+Nooo! Just a little	不~！再一點點
+bit more and it	就
+would've been done!	完成了！
+Why...?!	為什麼……？！
+Why, another failure?!	為什麼，又失敗了？！
+My calculations were	我的計算是
+What, did you just want to watch? Fine, fine, but do it quietly and leave right when you're done.	什麼，你只是想看看？好啦好啦，但要安靜，看完馬上離開。
+Stay out of my way and don't go around touching stuff. There might be some volatile materials, so it'd be dangerous to have any accidents.	別擋我的路，也別到處亂碰東西。這裡可能有易爆的材料，出意外就危險了。
+necessary to make	製作
+a Counteragent?	Counteragent 需要什麼？
+a Mixture?	Mixture 需要什麼？
+What item do	你需要什麼
+you need to make	道具來製作
+Skill Points.	技能點數。
+Ah, well done.	啊，做得好。
+All you have to do now is speak to the Union Leader on the 2nd floor! Congratulations, you'll become an Alchemist very soon!	你現在只要去和 2 樓的協會會長談談就好！恭喜，你很快就會成為 Alchemist！
+Let me know about the Sage job change.	告訴我關於 Sage 轉職的事。
+People who are at job jevel 40 as Mage class are qualified to apply for enrollment.	Mage 系職業等級 40 的人有資格申請入學。
+Yes, everything's ready.	是的，都準備好了。
+Thank you, your application has been accepted.	謝謝，你的申請已被受理。
+Next, you will take the entrance test.	接下來，你要參加入學測驗。
+Well, I can't help you with that issue. If you don't have the fee, you are not allowed to enter the academy.	嗯，這件事我幫不了你。如果你沒有學費，就不能進入學院。
+Ah yes, take your time...	啊好，慢慢來……
+Sir Windsor	Windsor 爵士
+Are you a candidate for the Sage class?	你是 Sage 職業的候選人嗎？
+Sorry, give me some time.	抱歉，給我一點時間。
+Good, let's start immediately.	好，我們馬上開始。
+Do your best and come back safely!	盡你所能，平安回來！
+Yes, you don't need to hurry... take your time and come back.	是的，你不需要急……慢慢來再回來。
+Go ask for help from Professor Saphien. He's in the Lecture Room.	去請 Saphien 教授幫忙。他在講堂。
+Go ask for help from Professor Lucius. He's in the Monster Museum.	去請 Lucius 教授幫忙。他在怪物博物館。
+Yggdrasil is the name of the tree that is the source of life in this world.	Yggdrasil 是這個世界生命之源的那棵樹的名字。
+Okay, now I am starting the class.	好，現在我要開始上課了。
+Listen carefully, I will not accept dozing off in the middle of class.	仔細聽，我不允許在課堂中途打瞌睡。
+Hmm, did you prepare for class? Let's see...	嗯，你預習了嗎？我看看……
+A giant snake Yormungandr.	一條巨蛇 Yormungandr。
+A giant turtle and elephants.	一隻巨龜和幾頭大象。
+A giant dragon.	一條巨龍。
+Lutie, the winter land,	Lutie，冬之大地，
+Tritonia, where mermaids live,	Tritonia，人魚居住之地，
+Morroc, the desert city,	Morroc，沙漠之城，
+Asgard, where gods live.	Asgard，眾神居住之地。
+Schwarzwald, where citizens live.	Schwarzwald，市民居住之地。
+Prontera, the capital of Rune-Midgarts.	Prontera，Rune-Midgarts 的首都。
+...%s, have you lost your mind?	……%s，你瘋了嗎？
+Your work is too poor to be considered as a thesis!	你的作品太差，不能算是論文！
+I don't think you can submit your work to the dean.	我不認為你能把你的作品交給院長。
+Go study harder and try again!	去更努力讀書再試一次！
+A fabulous Mastella tree.	一棵很棒的 Mastella 樹。
+A giant willow.	一棵巨大的柳樹。
+A giant dead branch.	一根巨大的枯枝。
+can be cured from all the abnormal statuses.	能治癒所有異常狀態。
+can restore full HP and SP at once.	能一次恢復全部 HP 和 SP。
+can restore half of total HP and SP.	能恢復總 HP 和 SP 的一半。
+can be cured from Silence, Curse and Chaos.	能治癒沉默、詛咒與混亂。
+Go bring the following items to me.	去把以下道具帶來給我。
+5 ^3355FFNipper^000000,	5 個 ^3355FFNipper^000000，
+I will proceed with the class when you bring those to me.	你帶來之後我會繼續上課。
+Have fun.	玩得開心。
+Yes, they possess water property and at the same time they are fishes.	是的，牠們具有水屬性，同時也是魚類。
+Most fish class monsters live underwater, so they are attributed with the water property.	大多數魚類怪物都住在水裡，所以牠們被賦予水屬性。
+5 ^3355FFCobweb^000000,	5 個 ^3355FFCobweb^000000，
+5 ^3355FFMantis Scythe^000000,	5 個 ^3355FFMantis Scythe^000000，
+.....Monsters vary by physical appearance,	……怪物的外觀各不相同，
+...and possess various elemental properties.	……並擁有各種屬性。
+You must be aware of each monster's properties,	你必須了解每隻怪物的屬性，
+...and be aware that certain spells work differently on different monsters.	……並且知道某些法術對不同怪物的效果不同。
+You must be especially careful of holy property and shadow property monsters.	你必須特別小心聖屬性與闇屬性的怪物。
+50 ^3355FFCrystal Arrow^000000,	50 支 ^3355FFCrystal Arrow^000000，
+50 ^3355FFStone Arrow^000000,	50 支 ^3355FFStone Arrow^000000，
+50 ^3355FFWind Arrow^000000.	50 支 ^3355FFWind Arrow^000000。
+Water, Earth, Fire and Wind.	水、地、火、風。
+Earth, Water, Fire and Wind.	地、水、火、風。
+Water, Wind, Earth and Fire.	水、風、地、火。
+Magic with wind property is strong against water	風屬性魔法對水有效
+Magic with water property is strong against fire	水屬性魔法對火有效
+Magic with fire property is strong against earth	火屬性魔法對地有效
+However, that does not work on the opposite case 	不過，反過來則不成立
+This theory works the same for earth property weapons	這個理論對地屬性武器也一樣適用
+Elemental properties are varied by monster types	屬性依怪物種類而不同
+You must be aware of the limit of your ability.	你必須了解自己能力的極限。
+You must apply different types of property by the situation or place.	你必須依情況或地點運用不同的屬性。
+Red Potion is rumored to taste like strawberries.	傳說 Red Potion 嚐起來像草莓。
+The most adorable NPC is YuPi in Prontera	最可愛的 NPC 是 Prontera 的 YuPi
+Red Potion is rumored to be made out of Porings	傳說 Red Potion 是用 Poring 做的
+You never know the limits of magic	你永遠不知道魔法的極限
+Merchant Lady in Morroc is also as cute as YuPi.	Morroc 的商人小姐也跟 YuPi 一樣可愛。
+Nobody knows why Red Potion tastes like strawberries.	沒人知道為什麼 Red Potion 嚐起來像草莓。
+It is not suggested to be too addicted to magic spells.	不建議太沉迷於魔法。
+If I had a Bunny Band,	如果我有 Bunny Band，
+If so, what about the taste of White Potion?	如果是那樣，White Potion 是什麼味道？
+Only pertinent uses of magic, as well as rest	只有恰當地使用魔法，加上休息
+I would want to give it to her as a present.	我會想把它當禮物送給她。
+I can't even imagine the taste.	我連想像那個味道都想不出來。
+will guarantee you a safe battle.	才能保證你安全地戰鬥。
+Although the Bunny Band best fits the Acolyte class	雖然 Bunny Band 最適合 Acolyte 職業
+I love this thrilling feeling	我喜歡這種刺激的感覺
+Forming a party with people of different classes	和不同職業的人組隊
+I still wonder if the Bunny Band would be perfect for GOD-POING.	我還是在想 Bunny Band 是否完美適合 GOD-POING。
+I won't be able to drink it even if my HP is less than 1.	就算我的 HP 不到 1，我也喝不下去。
+is considered the best way to ready for battle.	被認為是準備戰鬥的最佳方法。
+Go and train yourself in preparation for the holy war that is coming. Victory will be in the hands of those who are most ready to receive it.	去修練吧，為即將到來的聖戰做準備。勝利將屬於準備最充分的人。
+warriors preparing	準備在聖戰中
+to fight in the Holy War.	作戰的戰士們。
+I see that you have been called to become a Crusader. We are assured of your will, but now we must test your capabilities.	我看得出你受到召喚要成為 Crusader。我們相信你的意志，但現在我們必須考驗你的能力。
+a Crusader.	Crusader。
+You haven't finished learning everything as a Swordsman. Use all of your remaining skill points, and then return to me.	你身為 Swordman 還沒學完一切。用完你所有剩下的技能點數，然後再回來找我。
+What is it...?	什麼事……？
+How is your training	你的修練
+We are preparing for the	我們正在準備
+Level 1	等級 1
+Level 2	等級 2
+Level 3	等級 3
+Level 4	等級 4
+you to take the next test.	你參加下一個測驗。
+Go to Prontera Castle	去 Prontera 城堡
+and meet Bliant Piyord.	見 Bliant Piyord。
+I will inform him that	我會通知他
+he will be testing you next.	下一個由他測驗你。
+in becoming a Crusader?	成為 Crusader 的進展如何？
+We are always waiting	我們一直在等待
+for more capable men and	更多有能力的男男
+women to join our ranks.	女女加入我們的行列。
+Come back and take	回來參加
+the test after you	測驗，在你
+the waiting room.	等候室。
+you must give me your name and job level!	你必須告訴我你的名字和職業等級！
+Tell him.	告訴他。
+To ignore another is disrespectful, get out!	無視別人是不禮貌的，出去！
+Hmm... %s is your name?	嗯……%s 是你的名字？
+...did I say it right?	……我念對了嗎？
+Okay, and your job level is %s correct?	好，你的職業等級是 %s，對嗎？
+To visit and learn about monks.	來參觀並了解 monk。
+I wish to become a monk...	我希望成為 monk……
+I'm tired and need to rest...	我累了，需要休息……
+We improve our bodies as well as our minds to reach true inner peace.	我們鍛鍊身體也鍛鍊心靈，以達到真正的內在平靜。
+May you find your inner peace as well.	願你也找到內在的平靜。
+That is good. Go see our sensei Moohae. Speak with him.	那很好。去見我們的師父 Moohae。和他談談。
+He will help you start your training.	他會幫你開始修行。
+Come back to me when you have trained more on your own	等你自己多修練一些再回來找我
+I hope that you will soon join us in our	希望你很快就加入我們
+path to inner peace and enlightenment.	走向內在平靜與開悟的道路。
+Umm... well...ah..	嗯……那個……啊……
+He diagnosed my physical status.	他診斷了我的身體狀況。
+You are not ready if you	如果你連一個簡單的問題
+cannot answer a simple question.	都答不出來，就還沒準備好。
+Leave me to my prayers.	讓我繼續祈禱。
+Go prepare and come back later when you're ready.	去準備，等準備好了再來。
+Go inside the building near this abbey.	進入這座修道院附近的建築。
+-He seems to be in meditation.-	-他似乎在冥想。-
+Which test hall do you wish to enter?	你想進入哪一個考場？
+Ru...ruu....run!	快……快……快跑！
+As I see vegetables growing, I feel myself growing within.	看著蔬菜成長，我感覺到自己的內在也在成長。
+As I see other monks working hard on growing vegetables,	看著其他 monk 努力種植蔬菜，
+it warms my heart to see others enjoying gardening as I do.	看到別人跟我一樣享受園藝，我的心就暖了起來。
+To be honest with you, I think gardening is the greatest thing ever...	老實跟你說，我認為園藝是世上最棒的事……
+We should give thanks to the brothers who prepare our food for us through their hard work.	我們應該感謝那些辛勤為我們準備食物的弟兄。
+Don't forget to thank them as you go by for their hard work.	經過時別忘了感謝他們的辛勞。
+So, are you ready to undergo this spiritual training?	那麼，你準備好接受這項心靈修行了嗎？
+Check the caution for the test.	確認測驗注意事項。
+in the spotlight!	站在聚光燈下！
+How are you	你好嗎
+Welco--Mmm?	歡迎——嗯？
+You can't change jobs	如果你還有技能點數，
+if you still have skill	就無法
+points left. Use the rest	轉職。用完剩下的點數
+and come back later.	再回來。
+Oh my~	哎呀~
+become a Dancer,	成為 Dancer，
+of the Comodo Casino?	Comodo 賭場的？
+1. What is the effect	1. 效果是什麼
+Kafra Headquarters	Kafra 總部
+How can a wanderer like me help you?	像我這樣的流浪者能幫你什麼？
+You have a nice voice.	你的聲音真好聽。
+Could you sing for me, please?	可以為我唱首歌嗎？
+if you become friends with ^008800Jack Frost^000000, you will receive something.	如果你和 ^008800Jack Frost^000000 成為朋友，你會收到一些東西。
+Ah... Everything is good, but you still have some skill points left.	啊……一切都很好，但你還有一些技能點數。
+Go learn the rest of the skills and come back.	去學完剩下的技能再回來。
+And I am going to give you a small present...	我還要送你一份小禮物……
+It doesn't matter what kind, as long as they are 60 of the same kind...	什麼種類都沒關係，只要是同一種的 60 個就行……
+What is life?	人生是什麼？
+And what use	錢又有什麼
+is money? ...Damn.	用？……可惡。
+Damn this worthless life!	去他的這毫無價值的人生！
+Hey, kid.	嘿，小子。
+are you lookin' at?	你在看什麼？
+Me? N-nothing!'	我？沒、沒什麼！
+Then get the	那就給我
+hell out of my face!	滾出我的視線！
+Didn't you hear me?	你沒聽到我說的嗎？
+Maybe I'll swing by the ^0000FFRogue Guild^000000 in ^0000FFParos Lighthouse^000000...	也許我會順道去一趟 ^0000FFParos Lighthouse^000000 的 ^0000FFRogue 公會^000000……
+I needz my money,	我需要我的錢，
+and they best have it...	他們最好有……
+Eh? You...you...?!	欸？你……你……？！
+Hey, haven't we met before?	嘿，我們是不是見過？
+Awww, ^FF0000I am sorry^000000! I think I misunderstood you from someone I know.	啊~^FF0000抱歉^000000！我想我把你誤認成我認識的人了。
+........It is strange though. Umm.	……不過真奇怪。嗯。
+I never misunderstand people...oh well, be safe anyway!	我從不認錯人的……算了，總之注意安全！
+Yo, what are you doin'?!	喂，你在幹嘛？！
+You can't change your job if you got unused skill points, so use 'em all up. You bettah check yo-self before you wreck yo-self.	如果你有未使用的技能點數就無法轉職，所以把它們全用完。你最好先管好你自己。
+So what's a kid	那麼像你這樣的
+like you doin' here?	小子在這裡做什麼？
+Oh, I get it now...	喔，我現在懂了……
+The widdle boy wants	小弟弟想要
+Lil' cutie wants 	小可愛想要
+to be a ^800000Rogue^000000.	成為 ^800000Rogue^000000。
+Eh, nice meetin' you, I guess. I'm Markie, and I do work for the Rogue Guild, a philanthro-- *ahem* a ^800000feelanthropist^000000 group, as you can see. So what's your name?	欸，大概很高興認識你吧。我是 Markie，我替 Rogue 公會工作，如你所見，那是一個慈善……*咳* 一個^800000「慈善」^000000團體。那你叫什麼名字？
+Heh heh! Cool name.	嘿嘿！酷名字。
+If it was dorky, we'd	如果名字很遜，我們會
+make you change it,	叫你改掉，
+so you're in luck.	所以你很幸運。
+So why you wanna join up with the Rogues? I guess you gave me your real name, so you'd be an honest Rogue. Not many of those around, heh heh~	那你為什麼想加入 Rogue？我猜你給了我你的真名，所以你會是個誠實的 Rogue。這種人可不多，嘿嘿~
+Rule number 1 for Rouges...	Rogue 的第 1 條規則……
+Never give out your real identity to most people, most of the time. It's just a little backup measure we like to use.	大多數時候，永遠別向大多數人透露你的真實身分。這只是我們喜歡用的一點保險措施。
+Right. I'm officially accepting your application, so now you gotta take a test. Don't sweat it, this first one is real simple.	好。我正式受理你的申請，所以現在你得參加測驗。別緊張，第一個很簡單。
+Let's get started!	我們開始吧！
+Okay, you probably screwed up last time 'cuz you were way too nervous. So just chill and pass	好，你上次大概是太緊張才搞砸的。所以放輕鬆，通過
+this test, okay?	這個測驗，好嗎？
