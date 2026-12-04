@@ -15672,3 +15672,78 @@ Complete strangers	完全陌生的人
 Scream, 'Evil one, go away!'	大喊「邪惡之物，退散！」
 Offer your soul and get a deal.	獻出你的靈魂做交易。
 Put Holy Water on a weapon and attack.	在武器上塗 Holy Water 後攻擊。
+Put on a Deviruchi hat.	戴上 Deviruchi 帽子。
+1. What level of 'Divine Protection' do you need to learn 'Demon Bane?'	1. 學習「Demon Bane」需要幾級的「Divine Protection」？
+2. If your INT is 30, including INT bonuses from quipment, at level 55, how much HP does Level 5 Heal recover?	2. 如果你的 INT 是 30（含裝備加成），等級 55 時，5 級 Heal 能恢復多少 HP？
+3. With Level 7 Divine Protection, by how much is your defense against the Undead increased?	3. 7 級 Divine Protection 能讓你對不死族的防禦提升多少？
+4. Which of the following spears can attack Nightmare, which is endowed with the Ghost attribute?	4. 以下哪支長矛能攻擊帶有念屬性的 Nightmare？
+5. What level of 'Heal' do you need to learn 'Cure?'	5. 學習「Cure」需要幾級的「Heal」？
+6. What is the attack speed when Level 3 Cavalier Mastery is learned?	6. 學會 3 級 Cavalier Mastery 時，攻擊速度是多少？
+7. Which of the following is not correct of the Demon Bane skill?	7. 以下關於 Demon Bane 技能的敘述，何者不正確？
+Increase attack on Undead	提升對不死族的攻擊力
+Only Acolytes can learn the skill	只有 Acolyte 能學習此技能
+When mastered, + 30 increase	技能練滿時，+ 30 提升
+Passive Skill	被動技能
+8. How much SP does Level 7 Heal use?	8. 7 級 Heal 消耗多少 SP？
+9. What status cannot be	9. 哪種狀態無法
+cured with the Cure skill?	用 Cure 技能治療？
+10. What best describes a Crusader?	10. 以下何者最能描述 Crusader？
+One preparing for matrimony.	為婚禮做準備的人。
+One preparing for the Holy War.	為聖戰做準備的人。
+One preparing consummation.	為圓房做準備的人。
+One preparing potions.	準備藥水的人。
+Good work~	辛苦了～
+Well, first let me	好，首先讓我
+look at your results.	看看你的成績。
+ %s's score	 %s 的分數
+is %s points...	是 %s 分……
+Superb! Now, it's time for	太棒了！現在，該進行
+Well done~ Now, it's time for	做得好～現在，該進行
+Seems like you prepared a lot so I'll let you pass this time.	看來你準備得很充分，這次就讓你通過吧。
+Hurry now and go take the next test.	快去接受下一個測驗吧。
+Go to the Prontera Castle and meet Bliant Piyord.	去 Prontera 城堡找 Bliant Piyord。
+I will inform him to prepare the next test.	我會通知他準備下一個測驗。
+Hmmm... What a pity.	嗯……真可惜。
+Go study some more and	再去多讀點書，
+take this test again, okay?	然後再來考一次，好嗎？
+Don't stress, you need to know a lot in order to pass this test. In any case, I'll be waiting right here. When you think you're ready, come back, alright?	別有壓力，要通過這個測驗需要知道很多東西。總之，我會在這裡等你。等你覺得準備好了再回來，好嗎？
+Like I mentioned before, you should go to Prontera Castle and meet with Bliant Piyord to take your next test. Good luck, and become a Crusder soon, alright?	就像我之前說的，你應該去 Prontera 城堡找 Bliant Piyord 接受下一個測驗。祝你好運，早日成為 Crusader，好嗎？
+What are you still doing here? You've already completed all the tests. Go talk to our leader, you're pretty much ready to become a Crusader now.	你怎麼還在這裡？你已經完成所有測驗了。去和我們的首領談談，你差不多可以成為 Crusader 了。
+You will soon join us in our preparations for the Holy War. Continue to live with faith after becoming a Crusader.	你很快就會和我們一起為聖戰做準備。成為 Crusader 後也請繼續懷著信仰生活。
+It seems that you're	看來你是
+an aspiring Crusader...	有志成為 Crusader 的人……
+But, it's not my turn	不過，還沒輪到我
+to test you quite yet.	來測驗你。
+Finish those other tests,	先完成其他測驗，
+and come to me once you're	等你收到指示後
+instructed. Until then,	再來找我。在那之前，
+How goes	你的修練
+your training?	進展得如何？
+Develop your faith. From faith springs strength and discipline. Day after day, train yourself and become a great Crusader.	培養你的信仰。力量與紀律源自信仰。日復一日地鍛鍊自己，成為偉大的 Crusader 吧。
+Train as a Swordsman and come to us when you think you are ready. If you have been called by Odin to become a Crusader, that would be even better.	以 Swordsman 的身分修練，等你覺得準備好了再來找我們。如果你受到 Odin 的召喚成為 Crusader，那就更好了。
+Even in these relatively peaceful times, our training is ceaseless. We must be ready for the day with the tides of darkness shall rush against mankind...	即使在這相對和平的時代，我們的修練也從未停止。我們必須為黑暗浪潮衝向人類的那一天做好準備……
+To become a Crusader, you must train until you are Job Level 40. For more details, please speak with our leader inside.	要成為 Crusader，你必須修練到職業等級 40。詳情請向裡面的首領詢問。
+May Odin	願 Odin
+It's nice	很高興
+It is now time	現在是時候
+for your final test.	進行你的最終測驗了。
+My name is Bliant Piyord and I too, am preparing for the Holy War. It must've been quite a hassle to come all this way.	我叫 Bliant Piyord，我也在為聖戰做準備。一路來到這裡想必很辛苦吧。
+This test will gauge your skills in battle. Only those with great fighting ability can become Crusaders.	這個測驗將衡量你的戰鬥技巧。只有擁有出色戰鬥能力的人才能成為 Crusader。
+To take the battle test, bring	要參加戰鬥測驗，請帶來
+1 ^3355FFHoly Water^000000. This will be used to purify you prior to taking the test.	1 個 ^3355FFHoly Water^000000。這將用於在測驗前淨化你。
+Shall we	我們要
+begin right away?	馬上開始嗎？
+Or do you need time	還是你需要時間
+to prepare yourself?	做好準備？
+Are you prepared	你現在準備好
+for the test now?	接受測驗了嗎？
+Would you like to begin now, or do you still need time to make preparations?	你想現在開始，還是仍需要時間準備？
+I would like to begin.	我想開始。
+Give me some time to prepare.	給我一點時間準備。
+Just a second, you do not have a Rosary equipped. As a Crusader, you must always have a Rosary on your person.	等一下，你沒有裝備 Rosary。身為 Crusader，你必須隨時帶著 Rosary。
+have a Rosary.	帶著 Rosary。
+For the battle test, please prepare one ^3355FFHoly water^000000.	戰鬥測驗請準備一個 ^3355FFHoly water^000000。
+I told you just to purify the candidates.	我說過了，只是要淨化應試者。
+Get prepares and come back to here.	做好準備再回來這裡。
+I will wait for you.	我會等你。
+Then, I'll start	那麼，我要開始
