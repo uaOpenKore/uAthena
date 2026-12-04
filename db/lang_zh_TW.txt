@@ -12353,3 +12353,303 @@ completed within	在 5 分鐘內
 I will give you exactly 5 minutes! You must proceed slowly and eliminate the Zombies.	我會給你剛好 5 分鐘！你必須慢慢前進並消滅 Zombie。
 Slay all the zombies and go through the warp at the end of the hall. Make sure that you kill them all.	殺光所有殭屍，然後穿過大廳盡頭的傳送點。一定要把牠們全部殺光。
 Whaaaaat...?	什~麼……？
+doing back here?	又回來這裡做什麼？
+Well, look who's the ^660000BMOC^000000 now. That's '^660000B^000000ig ^660000M^000000an ^660000O^000000n ^660000C^000000ampus,' if you didn't know. By the way, I was being sarcastic. You know, if you didn't notice.	嗯，看看現在誰是 ^660000BMOC^000000 了。那是「^660000B^000000ig ^660000M^000000an ^660000O^000000n ^660000C^000000ampus（校園大紅人）」的意思，如果你不知道的話。順便一提，我是在諷刺你。你知道的，如果你沒發現的話。
+Are you really	你當 Priest
+happy being a Priest?	真的開心嗎？
+There's no possible way.	絕對不可能。
+Alright, alright, for old time's sake, I'll let you pass me. But only this once. But I better not catch you again! This is evil turf, you hear?!	好啦好啦，看在老交情的份上，我讓你過去。但只有這一次。最好別再讓我抓到你！這裡是邪惡的地盤，聽到了嗎？！
+Hello little Aco.	你好啊，小 Aco。
+You must be here training hard to be a Priest. Funny, I know a lot of God's servants, actually. They tell me that it's really tough serving that God guy all the time. So... So ^666666tiring^000000 and ^666666unrewarding^000000.	你一定是在這裡努力修行要成為 Priest 吧。好笑的是，我其實認識很多神的僕人。他們告訴我，一直侍奉那個神真的很辛苦。好……好^666666累^000000又好^666666沒有回報^000000。
+I mean, people are always crying to Priests for help no matter where they are. And Priests never get anything in return...	我是說，不管在哪裡，人們總是哭著向 Priest 求救。而 Priest 從來得不到任何回報……
+It's tragic really, how unappreciated Priests are.	真是悲劇，Priest 多麼不受重視。
+It's so clear that any job is better. Anything at all...	很明顯任何職業都比較好。任何職業都是……
+Wouldn't life be so much easier if you weren't a Priest? And it'd be so easy. All you'd have to do is quit right now...	如果你不是 Priest，人生不是會輕鬆很多嗎？而且很簡單。你只要現在放棄就好……
+You're right, I quit!	你說得對，我放棄！
+Out of my sight, demon!	從我眼前消失，惡魔！
+^660000YES~!^000000 I mean...	^660000太好了~！^000000 我是說……
+Look at the ^660000time^000000.	看看^660000時間^000000。
+You better get going.	你最好上路了。
+BWAHAHAHAHAHAH!	噗哇哈哈哈哈哈哈！
+GET THE JOKE!?	懂這個笑話嗎！？
+Out of your sight?	從你眼前消失？
+I guess I'm not the	我想我不是你
+cutest thing you've	見過最可愛的
+ever seen, huh?	東西，是吧？
+But how about this...? Now, isn't this an attractive sight? A nice, shiny new card. Mint condition. Not too many people have this you know. But I happen to have soooo many, my pockets hurt.	那這個呢……？這不是很吸引人嗎？一張閃亮的新卡片。全新狀態。你知道的，擁有這個的人不多。不過我剛好有好~多~張，口袋都撐痛了。
+Isn't it everyone's dream to have one of these? Think about it, being a Priest can only bring you suffering...	擁有一張不是每個人的夢想嗎？想想看，當 Priest 只會帶給你苦難……
+You're right, I'll take it!	你說得對，我要！
+Silence!	安靜！
+This card can	這張卡片
+can be yours...	可以是你的……
+Theoretically!	理論上！
+BWAHAHAHAHAHAHAHA!	噗哇哈哈哈哈哈哈哈！
+Go and earn it yourself!	自己去賺吧！
+Did you just tell	你剛剛是叫
+me to shut up?	我閉嘴嗎？
+Oh ^660000your^000000 God.	喔，^660000你的^000000神啊。
+Fine, get going.	好吧，走吧。
+But you'll regret	不過你之後
+your decision later!	會後悔你的決定的！
+What are you doing here? You've already made your choice, there's no going back... Priest.	你在這裡做什麼？你已經做出選擇了，回不去了……Priest。
+Besides, this is none of your business. Whether or not this Acolyte becomes a Priest isn't up to you. Now get out of here, before I get violent.	何況，這不關你的事。這位 Acolyte 會不會成為 Priest 不是你能決定的。在我動粗之前快滾。
+Hold on there, Acolyte.	等一下，Acolyte。
+I'm not like Deviruchi,	我不像 Deviruchi，
+so I won't mince	所以我不會
+words with you.	跟你拐彎抹角。
+Now, why would you want to become a Priest? It's such a worthless, thankless job. If you want, I'll give you the chance to become a Novice. Then you can become something much better!	說吧，你為什麼想成為 Priest？那是一份毫無價值、吃力不討好的工作。如果你願意，我給你成為 Novice 的機會。然後你就能成為更好的職業！
+Of course, I'll let you redistribute your stat points by your base level. Now, isn't that a sweet deal...?	當然，我會讓你依基本等級重新分配能力點數。怎麼樣，很划算吧……？
+Deal, Deal!	成交，成交！
+No deal... Doppelganger.	不成交……Doppelganger。
+I shall return your	我會如你所願
+job to a Novice	把你的職業
+as you wish.	變回 Novice。
+I don't think you understood what I just offered. Think about it again. I mean, this is your one and only chance to undo your life mistakes. I mean, becoming an Acolyte?	我想你沒搞懂我剛提出的條件。再想想。我是說，這是你唯一一次修正人生錯誤的機會。我是說，成為 Acolyte？
+Just don't become a Priest. I won't ask you more than once. Then you can choose a better job... perhaps a Swordman like me.	就別成為 Priest。我只會問一次。然後你就能選更好的職業……也許是像我一樣的 Swordman。
+I don't want to be a Priest!	我不想當 Priest！
+I'll never listen to you!	我絕不會聽你的！
+Excellent choice. Now, never return to this place. I shall return your job to Novice as you wish.	明智的選擇。現在，永遠別回到這個地方。我會如你所願把你的職業變回 Novice。
+Hmpf. I admire	哼。我佩服
+your determination.	你的決心。
+Okay, you can pass.	好，你可以過去。
+For now.	暫時。
+But if by chance we meet again,	不過如果我們碰巧再見面，
+I assure you... You won't be happy at all to see me.	我保證……你一點都不會高興見到我。
+^330033All is doom, darkness and despair! Those who love you will betray you, and all that will be left is grieving and fury!^000000	^330033一切皆是毀滅、黑暗與絕望！愛你的人會背叛你，留下的只有悲傷與憤怒！^000000
+^330033To choose to become a servant of God is to choose eternal pain!	^330033選擇成為神的僕人，就是選擇永恆的痛苦！
+I shall personally see to that, mortal.^000000	我會親自確保這一點，凡人。^000000
+^330033Halt, human.	^330033站住，人類。
+Who has granted	是誰准許
+you passage?^000000	你通過的？^000000
+^330033You still wish to become a Priest?! Fool! Then, I shall not let you pass. Go back. Otherwise, you will not survive.^000000	^330033你還想成為 Priest？！愚蠢！那我就不讓你通過。回去。否則，你將無法生還。^000000
+^330033It would be so easy for me to snap your fragile body in twain and grind your bones to dust.	^330033對我來說，把你脆弱的身體折成兩半、把你的骨頭磨成粉末太容易了。
+Now, go back mortal!^000000	現在，回去吧，凡人！^000000
+I'm so sorry. Spare me!	我很抱歉。饒了我吧！
+God will protect me.	神會保護我。
+^330033It is no use to feign strength and courage. You are completely helpless before me. Your skills are laughable, and your weapons are but mere toys compared to my power.^000000	^330033假裝堅強勇敢是沒用的。在我面前你完全無助。你的技能可笑至極，你的武器和我的力量比起來不過是玩具。^000000
+^330033With just a wave of my hand, you will cease to exist. And no one will remember you. Tremble before the might of my infinite magic!^000000	^330033只要我一揮手，你就會消失。沒有人會記得你。在我無窮魔力的威勢前顫抖吧！^000000
+I beg you, don't...!	我求求你，不要……！
+Begone, vile fiend!	滾開，邪惡的魔鬼！
+^330033Why...	^330033為什麼……
+Why don't you fear me?!	你為什麼不怕我？！
+For a frail mortal, you	以一個脆弱的凡人來說，你
+are quite annoying.^000000	真是相當煩人。^000000
+^330033When next we meet, I will shall escort you to a realm of suffering where you shall spend years immersed in excruciating pain.	^330033下次見面時，我會帶你到一個苦難的國度，讓你在那裡沉浸在劇痛中度過好幾年。
+Mark my words...^000000	記住我的話……^000000
+I hate	我討厭
+Priests...	Priest……
+I don't have any business with you, servant of God. Just pass through.	我跟你沒什麼事，神的僕人。直接過去吧。
+Yes, human,	是的，人類，
+I know who you are.	我知道你是誰。
+I also know that Deviruchi, Doppelganger and the Dark Lord have all failed to convince you to turn away from the Priesthood.	我也知道 Deviruchi、Doppelganger 和黑暗之王都沒能說服你放棄成為 Priest。
+Now, I stand before	現在，我站在
+you to offer a deal.	你面前提出一個交易。
+I can grant you any treasure you desire and infinite power at your fingertips. Powerful weapons that humans have never before seen...	我可以賜予你任何你想要的寶物，以及唾手可得的無限力量。人類從未見過的強大武器……
+Mountains of zeny that you cannot possibly hope to spend in a lifetime. Though, who's to say that your lifespan should be limited? Fame, power, immortality: It can all be yours.	堆積如山的 zeny，你一輩子都花不完。不過，誰說你的壽命必須有限呢？名聲、力量、永生：一切都可以是你的。
+I will be yours to summon at anytime. All other humans will dread making you their enemy. You will become the most powerful person in all of history!	我會隨時供你召喚。所有其他人類都會畏懼與你為敵。你將成為歷史上最強大的人！
+Cease this foolishness of pursuing the Priesthood. Make a contract with me. The entire world is yours for the taking.	停止追求成為 Priest 的愚行吧。和我訂立契約。整個世界任你取用。
+No, Baphomet. You lose.	不，Baphomet。你輸了。
+Then we shall form a contract. You won't ever regret this moment...	那我們就訂立契約吧。你永遠不會後悔這一刻……
+Follow me.	跟我來。
+We will make the	我們會在我的
+contract in my	黑暗聖所
+sanctum of darkness.	訂立契約。
+Foolish human...	愚蠢的人類……
+You have made your choice. I will leave you alone for now, then. However, your training won't be as easy as you think.	你已經做出選擇了。那我暫時放過你。不過，你的修行不會像你想的那麼容易。
+I shall be preparing my troops for you. The day will come when I shall enjoy watching you writhe in agony as my fiends slowly devour you.	我會為你準備我的軍隊。總有一天，我會享受看著你在我的魔物慢慢吞噬你時痛苦掙扎。
+Ah yes, so you're the young Acolyte who wishes to become a Priest.	啊，是的，你就是希望成為 Priest 的年輕 Acolyte。
+I've received the message from Bishop Paul. Since you made the pilgrimage, I hope you accomplish your goal of becoming a Priest.	我收到了 Paul 主教的消息。既然你踏上了朝聖之路，希望你達成成為 Priest 的目標。
+Also, if you have a chance, please visit this abbey again. It's a sacred place for our Church.	另外，如果有機會，請再來拜訪這座修道院。這是我們教會的聖地。
+Well then, please head to your next destination for your pilgrimage. Be safe in your travels.	那麼，請前往你朝聖的下一個目的地吧。旅途平安。
+Please be hurry to the next destination for your pilgrimage. I hope you become a Priest soon.	請快點前往你朝聖的下一個目的地。希望你很快成為 Priest。
+May I ask why you have returned? Please go back and continue your religious practice.	我能問你為什麼回來嗎？請回去繼續你的宗教修行。
+I have no idea what brought you here, but please excuse me.	我不知道是什麼風把你吹來的，但請容我失陪。
+It seems you're	看來你正在
+training to become	修行，要成為
+a Priest.	Priest。
+However, at this point in your pilgrimage, I am not the person that you should be visiting.	不過，在你朝聖的這個階段，我不是你應該拜訪的人。
+Perhaps you should ask Bishop Paul or Sister Cecilia once again. Well, may God be with you...	也許你應該再問一次 Paul 主教或 Cecilia 修女。那麼，願神與你同在……
+Ah, are you	啊，你是
+a Priest trainee...?	Priest 見習生嗎……？
+We Priests are obliged to spread the message of God to	我們 Priest 有義務把神的訊息傳給
+the peoples of the Earth.	地上的人們。
+After you become a Priest, your travels may take you to the Morroc Pyramids. I hope that you may release the Undead there from the evil to which they are bound.	成為 Priest 後，你的旅程可能會帶你到 Morroc 金字塔。希望你能把那裡的不死生物從束縛牠們的邪惡中解放出來。
+I shall pray to	我會向
+God for safety	神祈禱你
+on your journey.	旅途平安。
+Please leave soon, and	請快點離開，
+May I ask you the reason you came back? Please continue your training.	我能問你為什麼回來嗎？請繼續你的修行。
+But that's your own fault.	不過那是你自己的錯。
+Now, go back to Church, kid.	現在，回教堂去吧，孩子。
+But that's your own fault. Go back to Church.	不過那是你自己的錯。回教堂去吧。
+A Priest	Priest
+trainee, eh? 	見習生，是嗎？
+I won't say	我不會說
+Just devote your	只要把你的
+life to God.	生命獻給神。
+Now go back to church.	現在回教堂去吧。
+Hereby, the first of	至此，你的
+your trials is now	第一項試煉
+completed.	已經完成。
+I told you to go back to church.	我叫你回教堂去。
+Or do you want to live with me here for the rest of your life...?	還是你想在這裡和我一起度過餘生……？
+Just go be a Priest. This isn't a playground for kids.	快去當 Priest 吧。這裡不是小孩子的遊樂場。
+...Acolyte, you don't have any business with me here.	……Acolyte，你在這裡跟我沒什麼事。
+? Excuse me, I am wondering if we have met before...?	？不好意思，我在想我們是不是見過……？
+Hey~ you have changed a lot! So, what happened?	嘿~你變了好多！發生了什麼事？
+I feel you have become so much powerful, eh?	我感覺你變得好強了，對吧？
+Congratulations and good luck with your life!	恭喜，祝你人生順利！
+Since you're already a Wizard, you don't have any more business with me...?	既然你已經是 Wizard 了，跟我就沒有其他事了吧……？
+Now, excuse me.	那麼，失陪了。
+Well, If you intended to ask me on a date... I appreciate it...hohoho.	嗯，如果你是想約我出去……我很感謝……呵呵呵。
+Well, if you fix me up with a cute guy... I'd appreciate it...hohoho!.	嗯，如果你幫我介紹一個可愛的男生……我會很感謝……呵呵呵！
+Oh my goodness, it's a novice~ ain't you the cutest little thing.	天哪，是 novice~你真是個小可愛。
+By the way honey, this place is for Wizards.	順便說，親愛的，這裡是 Wizard 的地方。
+If you are interested in magic,	如果你對魔法有興趣，
+Go visit the ^0000FFMage^000000 guild.	就去拜訪 ^0000FFMage^000000 公會。
+Huh? what brings you to such a high place...?	咦？什麼風把你吹到這麼高的地方來……？
+If you don't have any specific business, please leave immediately.	如果你沒有特別的事，請馬上離開。
+This place is for Wizards, you know?	這裡是 Wizard 的地方，你知道吧？
+Ok, then. Farewell.	好，那麼，再會。
+Huh? What are you doing way up here...?	咦？你在這麼高的地方做什麼……？
+I want to become a Wizard.	我想成為 Wizard。
+...nothing.	……沒什麼。
+I see... Well, of course you want to become a Wizard, otherwise you wouldn't have walked up all those stairs right?	我明白了……嗯，你當然想成為 Wizard，不然你就不會爬上那麼多樓梯了，對吧？
+Anyways, I would like to welcome you. I will assist you in becoming a Wizard.	總之，我想歡迎你。我會協助你成為 Wizard。
+My name is Catherine Medici. Just between me and you, I just became a Wizard too!	我的名字是 Catherine Medici。偷偷告訴你，我也才剛成為 Wizard！
+You can call me Cathy if you want. Hehehehehe~	你想的話可以叫我 Cathy。嘿嘿嘿嘿嘿~
+Many people want to become Wizards, but only the patient and strong ones will eventually accomplish their goals.	很多人想成為 Wizard，但只有有耐心又堅強的人最終能達成目標。
+In order to become a Wizard, one must undergo difficult quests.	要成為 Wizard，必須經歷困難的任務。
+Also only mages who have reached a job level of 40 or higher are qualified for these quests.	而且只有達到職業等級 40 以上的 mage 才有資格參加這些任務。
+Lower level mages aren't experienced enough with magic to become Wizards...	等級較低的 mage 對魔法還不夠有經驗，無法成為 Wizard……
+Well, I will give you more information when you apply for the job.	嗯，等你申請這份職業時，我會給你更多資訊。
+So! Do you want to apply now?	那麼！你要現在申請嗎？
+On second thought, Let me think about it.	仔細想想，讓我考慮一下。
+Hey hey, weren't you listening to me?	嘿嘿，你剛剛沒在聽我說話嗎？
+I told you that you need to be at least job level 40 to sign up for the quest...	我說過你至少要職業等級 40 才能報名參加任務……
+No need to hurry, go experience and ponder more about the world of magic.	不需要急，去體驗並深入思考魔法的世界吧。
+When I deem you're qualified, I will accept your application.	等我認為你有資格時，我會接受你的申請。
+Umm... You're well qualified, but you have some unused skill points left.	嗯……你完全符合資格，但你還有一些未使用的技能點數。
+You'd better learn more skills before applying again.	你最好多學一些技能再重新申請。
+Very well then, I accept your application.	很好，那我接受你的申請。
+Your name is...%s, isn't it? I am not sure if I pronounced it correctly?	你的名字是……%s，對吧？我不確定我念得對不對？
+The Wizard job change quest is divided into 3 parts.	Wizard 轉職任務分為 3 個部分。
+1st part, gathering magic items.	第 1 部分，收集魔法道具。
+2nd part, a written test.	第 2 部分，筆試。
+The last part is a practical magic test.	最後一部分是魔法實作測驗。
+Among one of these tests, we exempt those who are at job level 50.	這些測驗中，有一項我們會為職業等級 50 的人免除。
+It is enough to prove to us the effort it will take to become a Wizard if a mage has learned that much already.	如果 mage 已經學了這麼多，就足以向我們證明成為 Wizard 所需的努力了。
+Hmm, come to think of it, you're at job level 50!?	嗯，這麼說來，你職業等級 50 了！？
+You must have worked very hard. Your going to become a very powerful Wizard, I can feel it in you.	你一定非常努力。你將成為非常強大的 Wizard，我感覺得到。
+Ok. You already passed the 1st test then.	好。那你已經通過第 1 個測驗了。
+Don't get too laid back though, there are still 2 more tests left.	不過別太鬆懈，還有 2 個測驗。
+Go talk to the man in the corner and he will give you the remaining exams.	去和角落的那個男人談談，他會給你剩下的考試。
+Be careful. We have lost many Mages due to the difficulty of the exams.	要小心。我們有很多 Mage 因為考試太難而喪命。
+Then, since I have your application and everything else I need, I'll give you some info about the first test.	那麼，既然我有你的申請書和其他需要的東西，我給你一些關於第一個測驗的資訊。
+You can memorize this or write it down, doesn't matter. But remember it for sure.	你要背下來還是寫下來都沒關係。但一定要記住。
+The important part is that you must gather these items on your own.	重要的是你必須自己收集這些道具。
+The items you must collect are...	你必須收集的道具是……
+^3355FFCrystal Blue^000000 5 each,	^3355FFCrystal Blue^000000 各 5 個，
+...is it too hard? No, any would be Wizard should be able to at least get these items.	……太難了嗎？不，任何想成為 Wizard 的人至少都應該能拿到這些道具。
+Well, good luck.	那麼，祝你好運。
+I'll be happily waiting. ~Hehe.	我會開心地等你。~嘿嘿。
+Oh, ok then, take your time.	喔，好吧，那就慢慢來。
+Since I'll always be here, accepting applications...*sigh*...anyways! ~Hehehehe.	因為我會一直在這裡受理申請……*唉*……總之！~嘿嘿嘿嘿
+Geez, what a lame person.	天哪，真是個遜咖。
+You have no business here, hope you don't mind, now off you go!	你在這裡沒事，希望你不介意，快走吧！
+Let me see, did you get all the items?	我看看，你拿到所有道具了嗎？
+Then let's check...	那我們來確認……
+Perfect! You got all the items. I like!~	完美！你拿到所有道具了。我喜歡！~
+These items will be put to great use in our guild. ~Hehehee.	這些道具在我們公會會派上很大的用場。~嘿嘿嘿。
+Good for you! You passed the first test.	真有你的！你通過了第一個測驗。
+But there are still two more left, so don't get too relaxed.	不過還有兩個，所以別太放鬆。
+Go talk to the guy in the corner for the rest of the tests.	剩下的測驗去找角落的那個人。
+Hey, what's this? Umm...I don't think you have everything yet!	嘿，這是什麼？嗯……我想你還沒拿齊！
+It might've been tough coming all the way up here, what with this altitude and all, but go back and collect the items.	在這麼高的地方爬上來可能很辛苦，但回去把道具收集齊吧。
+Life's short enough as it is, so stop wasting your time and gather the items I told you before.	人生已經夠短了，所以別浪費時間，去收集我之前告訴你的道具。
+Don't forget this time, and bring all the items, ok?...	這次別忘了，把所有道具都帶來，好嗎？……
+Did you get all the items?	你拿到所有道具了嗎？
+Let's see... Do you have the right ones?...	我看看……你拿的對不對？……
+Perfect! Good job...I'm satisfied! ~Hehe	完美！做得好……我很滿意！~嘿嘿
+Our guild greatly appreciates these items and will use them wisely.	我們公會非常感謝這些道具，會好好使用它們。
+Good. You've passed the first test now.	很好。你現在通過第一個測驗了。
+But you still have two more tests to go, so don't get too laid back, because it only gets harder from here. ~Hehehe	不過你還有兩個測驗，所以別太鬆懈，因為從現在開始只會越來越難。~嘿嘿嘿
+Go talk to that guy in the corner to take the rest of the tests.	去找角落的那個人參加剩下的測驗。
+Eh, what's this? I don't think you have everything?	欸，這是什麼？我想你還沒拿齊？
+I regret that you had to go through the trouble of coming all the way up here, but go get the right items again.	很遺憾讓你費這麼大工夫爬上來，但再去拿正確的道具吧。
+Stop wasting your time and get the items I initially requested. For goodness sakes...This is the easiest part of the exam.	別浪費時間，去拿我一開始要求的道具。拜託……這可是考試最簡單的部分。
+^3355FFCrystsal Blue^000000 5 each,	^3355FFCrystsal Blue^000000 各 5 個，
+Don't forget them this time and gather the correct ones, ok? See you soon...	這次別忘了，收集正確的道具，好嗎？待會見……
+What is it? You didn't go talk to the guy in the corner?	怎麼了？你沒去找角落的那個人談嗎？
+You can't become a Wizard by just brining the items I requested, no no, that just wont do...	光是帶來我要求的道具是無法成為 Wizard 的，不不，那可不行……
+You can only prove yourself Wizard material after you take the two remaining tests.	你必須參加剩下的兩個測驗，才能證明你是當 Wizard 的料。
+I'll be waiting, so go now.	我會等你，現在去吧。
+*sigh*...Poor thing, what a pity.	*唉*……可憐的傢伙，真可惜。
+How can you think of trying to become a Wizard when you can't even answer those simple questions?	你連那些簡單的問題都答不出來，怎麼還想成為 Wizard？
+Let's see... Should I give you some hints as your senior?	我看看……身為你的前輩，我該不該給你一些提示呢？
+But I'm a bit thirsty, so give me 1 Apple Juice, and we got a deal. ~Hehehe	不過我有點渴，給我 1 杯 Apple Juice，我們就成交。~嘿嘿嘿
+Give me some hints, please.	請給我一些提示。
+I want to try again on my own!	我想自己再試一次！
+Yummers, Apple Juice is the best...	好好喝，Apple Juice 最棒了……
+Gulp gulp gulp... Haaaaaah... ~Hehe	咕嘟咕嘟咕嘟……哈啊啊啊……~嘿嘿
+Well then, I'll give you a hint for the second test.	那麼，我給你第二個測驗的提示。
+He asks three types of questions.	他會問三種問題。
+Questions about Magic, Monsters...	關於魔法、怪物……
+and Magicians...also known as Mages.	以及魔法師……也就是 Mage 的問題。
+It's up to him to decide which questions to ask.	問哪些問題由他決定。
+*sigh*...He'd look much better if he cut his hair and shaved...	*唉*……他如果剪剪頭髮刮刮鬍子會好看很多……
+He always looks so grungy because he doesn't take care of himself...*sigh*...pity, he could be a regular lady killer. ~tehehehe	他總是看起來邋裡邋遢，因為他不好好照顧自己……*唉*……可惜，他本來可以是個師奶殺手的。~嘻嘻嘻
+Anyways, as for the questions about magic...	總之，關於魔法的問題……
+They're usually about the spells you've learned.	通常是關於你學過的法術。
+If it's something you haven't learned or haven't experienced, or anything like that...	如果是你還沒學過或沒經歷過的東西之類的……
+I heard there's a nice place you can refer to that's very well organized.	我聽說有個整理得很好、可以參考的好地方。
+You just have to cast the spell, you know...the one that looks like a big bold *e* symbol.	你只要施放那個法術就好，你知道的……那個看起來像一個大大的粗體 *e* 符號的。
+The magic words are... iro.ragnarokonline.com ~Or so they say!	咒語是……iro.ragnarokonline.com ~據說是這樣！
+Strange spell, don't you think? I don't know how to make it work myself.	很奇怪的咒語，你不覺得嗎？我自己也不知道怎麼讓它生效。
+And about the monster questions.	至於怪物的問題。
+Fighting them yourself and learning is the best way to go about that.	親自和牠們戰鬥並學習是最好的方法。
+But you know in Prontera, there is a big library.	不過你知道在 Prontera 有一座大圖書館。
+You can get information about most of the monsters in that library.	你可以在那座圖書館取得大多數怪物的資訊。
+Going there and studying a bit more would work too.	去那裡多讀點書也可以。
+Last, but not least, questions about Mages.	最後但同樣重要的，關於 Mage 的問題。
+This is something that most others cannot teach you...	這是大多數人無法教你的……
+Because you are a Mage.	因為你就是 Mage。
+It's hard to know about others when you don't even know about yourself, right?	連自己都不了解，就很難了解別人，對吧？
+So if you get one of these questions, think about it carefully then answer.	所以如果你遇到這類問題，仔細想想再回答。
+Like I said, I'll think about it if you give me 1 Apple Juice.	就像我說的，如果你給我 1 杯 Apple Juice，我就考慮看看。
+If not... Well, you can think about it on your own. Hey I don't make the rules here i just follow em! Can't argue with this one though. ~tehehehe	如果不給……嗯，你可以自己想。嘿，規則不是我定的，我只是照著做！不過這條我可沒辦法反駁。~嘻嘻嘻
+Yeah, you get the most satisfaction when you solve things on your own.	對啊，自己解決問題時最有成就感。
+Go finish the rest of the tests with that spirit!	帶著那份精神去完成剩下的測驗吧！
+Well then, see you soon! *crosses fingers* dont end up like the others before you! May God rest thier souls...huh? Oh nothing! ~Hehehehe	那麼，待會見！*祈禱* 別落得跟你之前的那些人一樣！願神讓他們的靈魂安息……咦？喔沒什麼！~嘿嘿嘿嘿
+Hurry, he's waiting for you!	快點，他在等你！
+Tehehehe~ I was listening all along.	嘻嘻嘻~我一直都在聽。
+Well done in answering all those questions. I want to give something, like a present...	那些問題都答得很好。我想給你一些東西，像是禮物……
+You still have one more test to go, right?	你還有一個測驗，對吧？
+Just a bit more and you will be qualified to be a Wizard, so I'll give you the present then. ~Hehe	再一點點你就有資格成為 Wizard 了，到時候我再給你禮物。~嘿嘿
+See ya, well...hopefully!	再見，嗯……希望如此！
+He's waiting for you!	他在等你！
+Eh, did you leave in the middle of the test?	欸，你在測驗中途離開了嗎？
+You...*sigh*...I didn't think you would do such a dishonorable thing.	你……*唉*……我沒想到你會做出這麼不光彩的事。
+Granted you're a mage, but how could a guy be so weak?!	就算你是 mage，一個男生怎麼能這麼弱？！
+Well, at least your alive still. Go back and try harder this time. ~tehehehe	嗯，至少你還活著。回去這次更努力一點。~嘻嘻嘻
+Don't pretend to be weak just because you're a girl. Look at me! I did it, and so can you. You can't ask for sympathy.	別因為你是女生就裝柔弱。看看我！我做到了，你也可以。你不能博取同情。
+You came all this way to become a Wizard! Now come on, you can do it!!	你大老遠來就是為了成為 Wizard！來吧，你做得到的！！
+I agree that it is difficult, but not to the point of giving up.	我同意這很困難，但還不到要放棄的地步。
+You of all people should find the strength and patience to complete this test!	你比誰都更應該找到完成這個測驗的力量與耐心！
+So, try harder this time...	所以，這次更努力一點……
+He's waiting!	他在等你！
+Hey, what don't you get it?	嘿，你哪裡不懂？
+I said you must be at least job level 40 to change your job, got it?	我說過你至少要職業等級 40 才能轉職，懂了嗎？
+There is nothing to be in hurry, so why don't you take your time for studying?	沒什麼好急的，何不慢慢學習呢？
+When the time comes, I will welcome you with open arms.	時候到了，我會張開雙臂歡迎你。
+Are you done with all the tests? Oh drats, it seems like you still have some skill points left.	你完成所有測驗了嗎？喔可惡，看來你還有一些技能點數。
+Learn some other skills with your remaining points, and then come talk to me again.	用剩下的點數學一些其他技能，然後再來找我談。
+Wooooooooooooow...you finished all the tests?!	哇~~~~~~你完成所有測驗了？！
+Congratulations, congrats, congrats! Wooopiiieeeee! ~Hehehehehehe	恭喜，恭喜，恭喜！呼~~~耶~~~！~嘿嘿嘿嘿嘿嘿
+Well, no need to wait, I congratulate you. I hearby deem you Wizard.	嗯，不用再等了，我恭喜你。我在此宣布你為 Wizard。
+Since you're a Wizard now, act like a Wizard, got it?	既然你現在是 Wizard 了，就要有 Wizard 的樣子，懂了嗎？
+Us wizards have to be careful since we possess the ultimate power of magic.	我們 wizard 必須很小心，因為我們擁有魔法的終極力量。
+Don't go about casting spells in town for no reason, or bother others with spells that are in their own battle.	別無緣無故在城裡施法，也別用法術打擾別人自己的戰鬥。
+A Wizard's magic is meant for their own battles with monsters.	Wizard 的魔法是用來和怪物進行自己的戰鬥的。
+Go join parties with others and keep training.	去和別人組隊，繼續修行吧。
+And...oh, wait, I prepared a present for you, one sec.	還有……喔，等一下，我為你準備了禮物，等一下。
