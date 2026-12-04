@@ -16226,3 +16226,63 @@ It seems that	看來
 you aren't quite qualified to enroll in our school yet. You need to be at least Job Level 40.	你還不太符合入學資格。你至少需要職業等級 40。
 that you apply	等你符合
 again when you meet	條件時再來申請
+Just think about it.	好好想想吧。
+Don't forget to come back	如果你改變主意，
+if you change your mind.	別忘了回來喔。
+Hey, this place is only for authorized personnel. If you want to sing, you should go look into being a Bard.	喂，這裡只限授權人員進入。如果你想唱歌，應該去考慮成為 Bard。
+Not all Archers	不是所有 Archer
+can become Dancers.	都能成為 Dancer。
+At least, not without some sort of sex change~	至少，不變個性是不行的～
+Since you signed up earlier, I'll let you know some things you'll need to bring for your lessons.	既然你之前報名了，我就告訴你上課需要帶些什麼。
+We're short on some supplies, but you'll be using them for yourself anyway. Just think of it as part of the tuition, so don't worry too much.	我們缺了一些用品，不過反正你自己也會用到。就當作學費的一部分吧，別太在意。
+First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, you'll about ^CD688920 Sticky Mucus^000000 for shoe polish.	首先是學費 ^CD688910,000 Zeny^000000。然後，你需要大約 ^CD688920 個 Sticky Mucus^000000 當鞋油。
+Then, bring ^CD68893 Jellopy^000000 and ^CD68895 Red Potions^000000 to use as ointment. And of course, you'll need a pair of ^CD6889Shoes^000000.	接著，帶 ^CD68893 個 Jellopy^000000 和 ^CD68895 瓶 Red Potions^000000 當藥膏。當然，你還需要一雙 ^CD6889Shoes^000000。
+Once again, that's	再說一次，就是
+^CD688920 Sticky Mucus^000000,	^CD688920 個 Sticky Mucus^000000，
+^CD68893 Jellopy^000000,	^CD68893 個 Jellopy^000000，
+^CD68895 Red Potions^000000 and	^CD68895 瓶 Red Potions^000000 和
+^CD68891 Shoes^000000.	^CD68891 雙 Shoes^000000。
+First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, bring ^CD68895 Earthworm Peelings^000000 for polishing the floor and, of course, a pair of ^CD6889Boots^000000.	首先是學費 ^CD688910,000 Zeny^000000。然後，帶 ^CD68895 個 Earthworm Peelings^000000 來擦地板，當然，還有一雙 ^CD6889Boots^000000。
+Once again that's	再說一次，就是
+^CD68895 Earthworm Peelings^000000 and 	^CD68895 個 Earthworm Peelings^000000 和 
+^CD68891 Boots^000000.	^CD68891 雙 Boots^000000。
+First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, bring ^CD68892 Clam Shells^000000 for your costume, ^CD68895 Yellow Potions^000000 and ^CD688920 Jellopy^000000 to treat foot injuries.	首先是學費 ^CD688910,000 Zeny^000000。然後，帶 ^CD68892 個 Clam Shells^000000 做服裝，還有 ^CD68895 瓶 Yellow Potions^000000 和 ^CD688920 個 Jellopy^000000 治療腳傷。
+You'll also need to bring ^CD688910 Black Hairs^000000 to make wigs for the performances and, of course, a pair of ^CD6889Sandals^000000. Once again, that's...	你還需要帶 ^CD688910 根 Black Hairs^000000 做表演用的假髮，當然，還有一雙 ^CD6889Sandals^000000。再說一次，就是……
+^CD68892 Clam Shells^000000,	^CD68892 個 Clam Shells^000000，
+^CD68895 Yellow Potions^000000,	^CD68895 瓶 Yellow Potions^000000，
+^CD688920 Jellopy^000000,	^CD688920 個 Jellopy^000000，
+^CD688910 Black Hairs^000000 and	^CD688910 根 Black Hairs^000000 和
+^CD6889Sandals^000000.	^CD6889Sandals^000000。
+Once you've gathered everything that you need, come back so that we can begin the lessons, okay?	等你收集齊所有需要的東西，就回來讓我們開始上課，好嗎？
+everything!	全部都帶來了！
+let me take your	讓我收下你的
+tuition fee.	學費。
+Next, go to ^CD6889Bijou^000000, who is in charge of the interviewing process. She will have a couple of things she'll need to ask you.	接下來，去找負責面試的 ^CD6889Bijou^000000。她有幾件事要問你。
+everything yet?	還沒帶齊嗎？
+Let me remind you	讓我提醒你，
+so you can bring	這樣你下次就能帶來
+what you need next time.	需要的東西。
+Bring...	帶來……
+^CD6889Bijou^000000?	^CD6889Bijou^000000？
+You need to talk to her because she's in charge of the interviewing process. Don't worry, she should be somewhere here in the Dance School.	你需要和她談談，因為她負責面試。別擔心，她應該就在舞蹈學校的某個地方。
+I'll be looking	我會期待
+forward to a great	一場精彩的
+performance~	表演～
+Welcom--Hm?	歡迎——嗯？
+Hey, only authorized	喂，只有授權
+personnel are allowed	人員才能
+in here.	進入這裡。
+If you want to watch, be quiet and don't disturb the performers. Everyone here is busy practicing so that they can become fine Dancers.	如果你想觀賞，請保持安靜，不要打擾表演者。這裡的每個人都在忙著練習，好成為優秀的 Dancer。
+Ooh, a Bard! Do you have any new songs to show us? We can always use some musical accompaniment for our dances.	喔，是 Bard！你有新歌要給我們聽嗎？我們的舞蹈隨時都需要音樂伴奏。
+A lot of people	一定有很多人
+must love watching	喜歡看
+you dance. Are you	你跳舞。你
+enjoying the spotlight?	享受聚光燈嗎？
+Oh dear~	哎呀～
+You seem to have traveled quite a distance to watch me perform.	你似乎遠道而來看我表演。
+I'm sorry, but I've retired. Now I'm focusing on training new Dancers. If you go to the Center Stage, you can watch my students~	抱歉，我已經退休了。現在我專心培養新的 Dancer。如果你去中央舞台，就能看到我的學生們～
+I know you're excited, but the first step is the application. Go over to the left side of the stage where Aile can help you with that.	我知道你很興奮，不過第一步是申請。到舞台左邊去，Aile 會幫你辦理。
+G-goodness!	天、天啊！
+Look at that stomach fat!	看看那肚子上的肥肉！
+Well, it's not much, so you'll lose it in no time. Especially since I'll be handling your training~	嗯，沒有很多，所以你很快就會瘦下來。尤其是由我來負責你的訓練～
+The idea of the	……的想法
