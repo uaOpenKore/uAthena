@@ -7979,3 +7979,297 @@ who carry out God's wrath.	執行神之憤怒的人。
 Priests and Monks can	Priest 和 Monk 可以
 change to the Transcendent Class	拜訪 Valhalla 的 Valkyrie
 by visiting Valkyrie in Valhalla. Priests can become ^3131FFHigh Priests^000000 and Monks can become ^3131FFChampions^000000.	轉為進階職業。Priest 可以成為 ^3131FFHigh Priest^000000，Monk 可以成為 ^3131FFChampion^000000。
+Did you undertand all that?	你都懂了嗎？
+Ho ho ho~ No need to try to remember everything right now. You'll get the hang of it.	呵呵呵~現在不用急著全部記住。你會慢慢上手的。
+I just received this letter, but it seems to have been a mistake.	我剛收到這封信，但它似乎送錯了。
+It's actually addressed	它其實是寄給
+to Priest Gardron.	Gardron 牧師的。
+However, I'm a little busy with	不過我現在
+my work right now, so would you deliver this to Priest Gardron in the next building for me?	手邊的工作有點忙，你能幫我把它送給隔壁建築的 Gardron 牧師嗎？
+to Priest Gardron for me?	幫我送給 Gardron 牧師好嗎？
+You can find him in the	你可以在
+building nearby.	附近的建築找到他。
+You went to Payon on behalf of the convent for Priest Gardron? That must have been tough...	你代表修道院為 Gardron 牧師去了 Payon？那一定很辛苦……
+Now I'm going to teach you	現在我要教你
+about ^FF0000Blessing^000000. This is a holy skill that delivers the blessing of God. Blessing will temporarily raise ^3131FFSTR^000000,^3131FFINT^000000,^3131FFDEX^000000 and remove ^3131FFCurse^000000.	^FF0000Blessing^000000。這是傳遞神之祝福的神聖技能。Blessing 會暫時提升 ^3131FFSTR^000000、^3131FFINT^000000、^3131FFDEX^000000 並解除^3131FF詛咒^000000。
+Like Heal,	和 Heal 一樣，
+Blessing can be used	Blessing 也能
+against Undead monsters.	對 Undead 怪物使用。
+(^3131FFSHIFT + Blessing^000000)	（^3131FFSHIFT + Blessing^000000）
+Blessing will actually	Blessing 其實會
+place a curse on the Undead.	對 Undead 施加詛咒。
+Blessing can be learned after you learn Level 5 ^3131FFDivine Protection^000000. That's the skill that will increase your resistance to damage from Undead and Demon monsters.	學會 5 級 ^3131FFDivine Protection^000000 後就能學 Blessing。那是能提升你對 Undead 與 Demon 怪物傷害抗性的技能。
+Being able to serve God and	能侍奉神，並以祂的榮光
+bless others with his glory is a great honor. Well, that's all for this lesson.	祝福他人，是莫大的榮幸。好，這堂課就到這裡。
+Oh, yes...!	喔，對了……！
+In the cemetary northwest	在這裡西北方的墓地，
+of here, I've been taking care of a lost dog. Right now, it's time to feed him.	我一直在照顧一隻走失的狗。現在是餵牠的時間了。
+Sorry for the hassle,	抱歉麻煩你，
+but would you go and	但你能幫我
+feed the dog for me?	去餵那隻狗嗎？
+^3355FFSister Asthe gives	^3355FFAsthe 修女給了
+you some dog food.^000000	你一些狗食。^000000
+How to expel	如何驅逐
+an evil spirit?	邪靈？
+Why, it's the same	哎呀，就和
+way that you would	解除詛咒的
+remove a curse...	方法一樣……
+this is a test	這是神給你的
+given to you by God.	考驗。
+know the answer.	知道答案。
+Think carefully	仔細想想，
+and it will come.	答案就會出現。
+You remember that	你記得
+you can learn Divine	學會 Blessing 後
+Protection after learning	可以學習 Divine
+Blessing, right?	Protection，對吧？
+When you open the	打開
+Skill Window, you'll see that you can also learn ^3131FFDemon Bane^000000 and ^3131FFAngelus^000000, depending on your level of Divine Protection.	技能視窗時，你會看到依照 Divine Protection 的等級，你還能學習 ^3131FFDemon Bane^000000 和 ^3131FFAngelus^000000。
+Now, ^3131FFDemon Bane^000000 increases your Attack Strength against Undead and Demon monsters, so it's useful for those of us who serve God by expelling evil.	那麼，^3131FFDemon Bane^000000 能提升你對 Undead 與 Demon 怪物的攻擊力，所以對我們這些以驅逐邪惡侍奉神的人很有用。
+Once you have learned Level 3 Demon Bane, you can learn ^3131FFSignum Crucis^000000 which decreases the defense of the targeted Undead or Ghost monster.	學會 3 級 Demon Bane 後，你可以學習 ^3131FFSignum Crucis^000000，它能降低目標 Undead 或 Ghost 怪物的防禦力。
+^3131FFAngelus^000000 increases the defense in your party, including yourself. It is affected by the VIT stat, so the higher your VIT, the better it works.	^3131FFAngelus^000000 能提升包括你自己在內的隊伍防禦力。它受 VIT 能力值影響，所以 VIT 越高效果越好。
+That's about it	Divine Protection
+for Divine Protection.	大概就是這些了。
+Let's take a break before	在進入下一堂課之前
+we proceed to the next lesson,	我們先休息一下，
+for your next lesson.	準備你的下一堂課。
+Let's talk about the	我們來談談
+You can learn Increase AGI after you learn  Level 3 ^3131FFHeal^000000. True to its name, Increase AGI temporarily increases the ^3131FFagility (AGI)^000000 of its target.	學會 3 級 ^3131FFHeal^000000 後就能學 Increase AGI。顧名思義，Increase AGI 會暫時提升目標的^3131FF敏捷（AGI）^000000。
+also increases	它還會提升
+^3131FFDodge Rate^000000,	^3131FF迴避率^000000、
+^3131FFAttack Speed^000000,	^3131FF攻擊速度^000000
+and ^3131FFMovement Speed^000000.	以及^3131FF移動速度^000000。
+Try it for	你自己
+yourself, okay?	試試看，好嗎？
+Once you learn	學會
+Level 1 Increase AGI,	1 級 Increase AGI 後，
+you can begin learning	你就可以開始學習
+^3131FFDecrease AGI^000000.	^3131FFDecrease AGI^000000。
+Like you'd expect, Decrease AGI slows down enemies, reducing their agility, Movement Speed, Dodge Rate and Attack Speed. Its effect is the exact reverse of Increase AGI.	如你所料，Decrease AGI 會減緩敵人的速度，降低牠們的敏捷、移動速度、迴避率和攻擊速度。它的效果正好和 Increase AGI 相反。
+The last skill in the Heal skill tree is ^3131FFCure^000000. You can learn Cure after learning Level 2 Heal.	Heal 技能樹的最後一個技能是 ^3131FFCure^000000。學會 2 級 Heal 後就能學 Cure。
+Cure can remove irregular	Cure 能解除
+statuses like ^3131FFSilence^000000, ^3131FFCurse^000000,	^3131FF沉默^000000、^3131FF詛咒^000000
+and ^3131FFStone Curse^000000. When used on Undead monsters, Cure will	和^3131FF石化^000000等異常狀態。對 Undead 怪物使用時，Cure 會
+actually curse them.	反而詛咒牠們。
+For now, don't forget that the Increase AGI, Decrease AGI and	現在，別忘了 Increase AGI、Decrease AGI 和
+Cure skills can only be learned	Cure 技能只能透過
+by learning the Heal skill.	學習 Heal 技能來學到。
+You've been learning	你學得
+really quickly. I'm glad	真快。我很高興
+that we've gotten to this	我們已經進展到
+point already.	這一步了。
+Once you become	成為
+an Acolyte, you can	Acolyte 後，你可以
+learn the ^3131FFRuwach^000000 skill.	學習 ^3131FFRuwach^000000 技能。
+Ruwach is used to detect ^3131FFhidden enemies^000000. Mages have a similar skill called Sight, but only it can only detect enemies. Ruwach will simultaneously detect and	Ruwach 用來偵測^3131FF隱藏的敵人^000000。Mage 有一個類似的技能叫 Sight，但它只能偵測敵人。Ruwach 能同時偵測並
+damage hidden enemies.	傷害隱藏的敵人。
+After you have learned Ruwach,	學會 Ruwach 後，
+you can learn ^3131FFTeleport^000000. Teleport will instantly send you to a random spot on the map or to your Save Point.	你可以學習 ^3131FFTeleport^000000。Teleport 會把你瞬間送到地圖上的隨機地點或你的儲存點。
+After learning Level 2 Teleport, you can learn ^3131FFWarp Portal^000000 which will allow you to warp to a Memo Point, or saved destination, by consuming ^FF00001 Blue Gemstone^000000.	學會 2 級 Teleport 後，你可以學習 ^3131FFWarp Portal^000000，消耗 ^FF00001 個 Blue Gemstone^000000 就能傳送到記憶點，也就是儲存的目的地。
+Was that confusing?	有點混亂嗎？
+Just think that Teleport	只要想成 Teleport
+and Warp Portal allow servants	和 Warp Portal 能讓神的僕人
+of God to move swiftly from place	迅速地往來
+to place.	各地就好。
+I have my home and the convent saved as Memo Points, so I simply warp back and forth between work and home.	我把我家和修道院存成記憶點，所以我就在工作和家之間傳送來回。
+of the Ruwach tree	Ruwach 技能樹的
+is called ^3131FFPneuma^000000.	叫做 ^3131FFPneuma^000000。
+Pneuma shields characters	Pneuma 能保護
+within a 3*3 block, or a 9 cell area, from ^FF0000long range attacks^000000. If you party with Archers or other Bow users, be careful since you might accidentally block their attacks.	3*3 範圍，也就是 9 格內的角色不受^FF0000遠距離攻擊^000000。如果你和 Archer 或其他用弓的人組隊，要小心，你可能會不小心擋住他們的攻擊。
+There are some Undead monsters	有些 Undead 怪物
+that can attack from a distance, so protecting yourself with Pneuma and attacking with Heal would be a good strategy.	能從遠處攻擊，所以用 Pneuma 保護自己、再用 Heal 攻擊會是不錯的策略。
+Now, we've covered some	好，這堂課我們講了一些
+pretty complicated material in this lesson. Would you like to hear this again?	相當複雜的內容。你想再聽一次嗎？
+Listen again.	再聽一次。
+Move to the next topic.	進入下一個主題。
+give me a moment	給我一點時間
+to catch my breath~	喘口氣~
+What a smart Acolyte~	真是聰明的 Acolyte~
+Oh dear...!	天哪……！
+All of these things were delivered to me by accident! And some of these packages were supposed to	這些東西全都送錯到我這裡了！而且有些包裹本來應該
+be sent to the Prontera Sanctuary!	送到 Prontera 聖殿的！
+Would you do another favor for me again? Please distribute the mail here and to Prontera Church since	你能再幫我一個忙嗎？請把郵件分送到這裡和 Prontera 教堂，因為
+I simply don't have the time.	我實在沒有時間。
+It seems that some of these are more urgent than others, so would you please deliver them in a certain order?	看起來有些比其他的更緊急，所以能請你依照特定的順序送嗎？
+Oh, and this last delivery is a receipt for ^3131FFPriest Praupin^000000, the priest who told you about me.	喔，還有最後一件是給 ^3131FFPraupin 牧師^000000的收據，就是告訴你我的那位牧師。
+Here you go, the letters and packages...	給你，信件和包裹……
+have enough space	有足夠的空間
+to carry everything.	搬運所有東西。
+Why don't you put some of your things in Kafra Storage first?	何不先把一些東西放進 Kafra 倉庫呢？
+Okay, don't	好，別
+forget the order	忘了
+in which you need	你需要
+to deliver the letters	送信件
+and packages. That's	和包裹的順序。那
+Ah, you're finishing	啊，你送完
+making all of those deliveries? Thank you very much! How was it meeting Priest Praupin after such	所有東西了？非常感謝你！隔了這麼久再見到 Praupin 牧師，
+a long time?	感覺如何？
+We make relationships with other people throughout our lives and our memories of them live on in our hearts, you know.	我們一生中與他人建立關係，而對他們的回憶會活在我們心中，你知道的。
+When you feel lonely, let those memories shine through your dark gloom. Just thinking about the people you care about can heal your emotional wounds when times are rough.	當你感到孤單時，讓那些回憶照亮你的陰霾。在艱難的時候，光是想起你在乎的人就能療癒你情感的傷口。
+Those who can cherish the present can form lasting relationships. They're the first who will embrace happiness in the future. Remember that.	能珍惜當下的人才能建立長久的關係。他們會是最先擁抱未來幸福的人。記住這一點。
+I get the feeling that you have become a good friend to Priest Praupin. I hope that Priest Praupin continues to be a good friend to you as well.	我感覺你已經成為 Praupin 牧師的好朋友了。希望 Praupin 牧師也繼續當你的好朋友。
+the next time we	下次我們
+meet, I will give	見面時，我會給
+you my final lesson.	你最後一堂課。
+about is ^3131FFAqua Benedicta^000000.	要講的是 ^3131FFAqua Benedicta^000000。
+Water is so commonplace that	水是如此平凡，以至於
+we forget that it's at the center of nature. It's very basic, but essential.	我們忘了它是自然的核心。它非常基本，卻不可或缺。
+Place the water into a cup like so and focus all of your holy energy like this... And then...	像這樣把水倒進杯子裡，像這樣集中你所有的神聖力量……然後……
+Aqua	Aqua
+Benedicta!	Benedicta！
+This is how you create ^3131FFHoly Water^000000. Remember that your ^3131FFfeet must be touching water^000000 in order to use the Aqua Benedicta skill.	這就是製作 ^3131FFHoly Water^000000 的方法。記住，要使用 Aqua Benedicta 技能，你的^3131FF腳必須碰到水^000000。
+I have to teach you.	我要教你的。
+It may have been rough,	也許很辛苦，
+but you did a good job.	但你做得很好。
+Oh! If you go back to the Prontera Sanctuary, I believe you can learn a secret skill. It couldn't hurt to stop by and check.	喔！如果你回到 Prontera 聖殿，我相信你能學到一個秘密技能。去看看也無妨。
+Well, please don't forget what I've taught you. I hope you look back with fondness at our time together amongst these beautiful flowers. May God bless you~	那麼，請別忘了我教你的東西。希望你會懷念我們在這些美麗花朵間共度的時光。願神祝福你~
+If you get into an	如果你和別人
+argument with someone,	起了爭執，
+talk it over while sharing	就邊吃一頓
+a nice, warm meal.	溫暖的好菜邊談吧。
+With such warm delicious food in your body, all angry feelings will melt away like the snow.	有了溫暖又美味的食物下肚，所有憤怒的情緒都會像雪一樣融化。
+I'm not joking!	我不是在開玩笑！
+If you happen to get in a fight with someone close to you, this might help. I'm speaking from life experience, you know.	如果你剛好和親近的人吵架，這也許會有幫助。這可是我的人生經驗喔。
+You have something for me?	你有東西要給我？
+Oh! This is a letter from my mother back home. Thank you for bringing this to me, young Acolyte.	喔！這是我家鄉母親寄來的信。謝謝你帶給我，年輕的 Acolyte。
+I've worried about	我一直很擔心
+her, especially since	她，特別是她
+she is getting old now, but I'm relieved to hear that her health	現在年紀大了，不過聽到她身體
+is good. We are truly blessed...	很好我就放心了。我們真是蒙福……
+You have something for	你有東西要給
+me? A letter you say?	我？你說是一封信？
+Well, it seems that	嗯，看來
+you must have forgotten	你一定是忘了
+it or misplaced it somewhere.	或放錯地方了。
+You've returned!	你回來了！
+Let's see... One...	我看看……一……
+Two... Three...	二……三……
+You've done a great job	你代表修道院
+on behalf of the convent,	做得非常好，
+not to mention the fact that	更別說你
+you've protected the citizens	保護了 Payon 的
+of Payon from danger.	居民免於危險。
+May you always	願你永遠
+be blessed. Now, you	受到祝福。現在，你
+should return to Sister	應該回到 Asthe
+Asthe to continue your	修女那裡繼續你的
+Acolyte training.	Acolyte 訓練。
+A little while ago, the Payon Elder sent me a message. Apparently,	不久前，Payon 長老捎來一則訊息。顯然，
+the residents of Payon are being attacked by Zombies.	Payon 的居民正遭受殭屍攻擊。
+He has requested the convent for help, but we've got a big problem. We're running out of people here that can deal with this situation...	他向修道院請求協助，但我們有個大問題。我們這裡能處理這種狀況的人快不夠了……
+may I ask	我能不能請
+you to take care	你來處理
+of this task? Exterminate the Skeletons and Zombies in the	這個任務？消滅 Payon 地下城
+First Floor of Payon Dungeon.	第一層的 Skeleton 和 Zombie。
+Since you're still in basic training, I will give you some	因為你還在基礎訓練中，我會給你一些
+Now then...	那麼……
+Will you go to Payon?	你要去 Payon 嗎？
+Let's go to Payon!	我們去 Payon 吧！
+Um, let me get ready first.	嗯，讓我先準備一下。
+there to fight the monsters in Payon Dungeon so that you can return with 5 Decayed Nails. May God bless you...	那裡和 Payon 地下城的怪物戰鬥，帶著 5 個 Decayed Nail 回來。願神祝福你……
+May light always	願光永遠
+come and illuminate	到來，照亮
+the darkness. In times	黑暗。在艱難的
+of hardship, remind us	時刻，提醒我們
+that there are no miracles	沒有希望就沒有
+without hope...	奇蹟……
+^CDB79EBark bark!	^CDB79E汪汪！
+Woof woof!^000000	汪汪！^000000
+Give a treat.	給點心。
+Pet the dog.	摸摸狗。
+End actions.	結束動作。
+^CDB79EGrrrrrr...!^000000	^CDB79E嗚嗚嗚……！^000000
+^3355FFThe dog grinds	^3355FF狗咬著
+its teeth and glares	牙，兇狠地
+at you menacingly.^000000	瞪著你。^000000
+^CDB79ERoof roof~^000000	^CDB79E汪汪~^000000
+So cute~!	好可愛~！
+Sister...	姊姊……
+Thanks for helping me.	謝謝你幫我。
+I'm sad my older sister is no longer with me, but I oughta	姊姊不在我身邊了，我很難過，但我應該
+cheer up, right? I'll try my best!	振作起來，對吧？我會盡力的！
+Sister, don't go...	姊姊，別走……
+^333333*Sniff* *Cough cough!*^000000	^333333*吸鼻子* *咳咳！*^000000
+It h-hurts so... much...!	好、好痛……！
+Sis...ter...	姊……姊……
+Are you from	你是從
+the convent?	修道院來的嗎？
+Save...	救救……
+^333333*Sniff sniff*	^333333*吸鼻子*
+H-hurts...	好、好痛……
+She was so beautiful...	她好美……
+She was such a nice girl.	她是個很好的女孩。
+But then, one day...	可是有一天……
+This disgusting looking	一個噁心的
+person was coated in this icky stuff and attacked her. She was poisoned and her body became	傢伙全身沾滿噁心的東西攻擊了她。她中了毒，身體變得
+colder and... ^333333*Sniff*^000000	越來越冷……^333333*吸鼻子*^000000
+I was with her and I got sick too. I wasn't poisoned as badly, but	我和她在一起，也生病了。我中的毒沒那麼深，但
+my whole body feels heavy and I've been having these nightmares...	我全身沉重，還一直做噩夢……
+Will I join my	我會就這樣
+sister like this?	跟姊姊一樣嗎？
+^3355FFThis girl looks	^3355FF這個女孩看起來
+really sick. Maybe you	病得很重。也許你
+should take a better look	應該仔細看看
+and see what's wrong.^000000	她哪裡不對勁。^000000
+This is....!	這是……！
+A cursed spirit	一個受詛咒的靈魂
+is tormenting this	正在折磨這個
+poor young girl!	可憐的小女孩！
+I'll cure you...	我會治好你的……
+For sure.	一定。
+It hurts...!	好痛……！
+^3355FFYou go towards	^3355FF你走向
+the girl, place your hands	女孩，把手放在
+on her back and perform	她的背上，施展
+a holy spell...^000000	神聖的法術……^000000
+B.S Sacramenti!	B.S Sacramenti！
+I did it!!	我做到了！！
+^3355FFWhat a great	^3355FF這是你
+chance for you to	練習能力的
+practice your abilities!	大好機會！
+It seemed that this good deed has improved your skills.	這件善行似乎提升了你的技能。
+It's not working...	沒有效……
+Maybe it's because	也許是因為
+I'm still learning?	我還在學習？
+C-Cure...!	C-Cure……！
+S-Signum...	S-Signum……
+I feel...	我覺得……
+So relaxed.	好放鬆。
+So much lighter...	輕鬆多了。
+do this?	做這個？
+Is this the	這就是
+power of God?	神的力量嗎？
+^3355FFYou didn't learn	^3355FF你還沒學會
+this skill yet, so you're	這個技能，所以你
+not able to use it for now.^000000	現在還無法使用。^000000
+So very exhausted...	好累喔……
+Should I just go back home?	我是不是乾脆回家算了？
+You have a delivery	你有東西
+for me? Why, what	要送給我？哎呀，會是
+ever could it be?	什麼呢？
+It's Handmade Chocolate	是我親愛的寶貝
+from my honey bunny!	親手做的巧克力！
+Oh Bibi! You're the best!	喔 Bibi！你是最棒的！
+Oh right!	喔對了！
+Thank you very much for delivering this to me. Sorry, but I'm always excited to hear from my cutie pie~	非常感謝你送這個來給我。抱歉，每次收到我心肝寶貝的消息我都好興奮~
+to see her again!	再見到她！
+Bibi...! I loooove you!	Bibi……！我好愛好愛你！
+So very	好
+exhausted...	累喔……
+me carry my stuff?	幫我搬東西？
+P-please...	拜、拜託……
+Man I worked hard today!	老兄，我今天工作好認真！
+And so efficiently too!	而且效率也好高！
+Awesome job as usual,	一如往常地出色，
+Hedrick. You're number one!	Hedrick。你是第一名！
+Is this letter for me?	這封信是給我的嗎？
+I wonder who it's from.	不知道是誰寄的。
+Ah, it's from my mom!	啊，是我媽寄來的！
+very important.	非常重要。
+Oh, and this last delivery is a receipt for ^3131FFPriest Praupin^000000, the priest who told you about me. Alright, have a safe trip~	喔，還有最後一件是給 ^3131FFPraupin 牧師^000000的收據，就是告訴你我的那位牧師。好，一路平安~
+^3131FFIncrease AGI^000000 skill which is	^3131FFIncrease AGI^000000 技能，
+part of the Heal skill tree.	它屬於 Heal 技能樹。
+help if you return with	幫助，只要你帶著
+^3131FF5 Decayed Nails^000000.	^3131FF5 個 Decayed Nail^000000 回來。
+Once you have mastered Warp Portal you can ^3131FFremember three Memo Points^000000. You can't save Memo Points in in most fields or dungeons, but you can use the ^FF0000/memo^000000 command in	精通 Warp Portal 後，你可以^3131FF記住三個記憶點^000000。大多數野外或地下城無法儲存記憶點，但你可以使用 ^FF0000/memo^000000 指令，地點限於
+towns and certain fields.	城鎮和某些野外。
