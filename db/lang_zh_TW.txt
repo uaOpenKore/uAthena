@@ -9748,3 +9748,292 @@ So if you use this skill too often, you might end up bankrupt! So be really care
 Ah, I see that you've already tried this skill. How much money have you wasted using Mammonite? Not too much, I hope.	啊，看來你已經試過這個技能了。你用 Mammonite 浪費了多少錢？希望不會太多。
 Well, since you're still green, I feel awfully sorry if you've wasted Zeny. Why don't you take this as compensation?	嗯，既然你還是新手，如果你浪費了 Zeny，我會覺得很過意不去。何不收下這個當作補償？
 Did you learn the	你學會了
+with learning that	那個
+^871F78Over Charge^000000 skill?	^871F78Over Charge^000000 技能進行得如何？
+Increase Weight Limit	把 Increase Weight Limit
+skill up to Level 4	技能學到 4 級
+like I asked?	了嗎，照我說的？
+Ah. I can tell that you have. Not bad! By now you should be able to learn the ^871F78Discount^000000 skill, but I'll teach you about that later.	啊。我看得出你學了。不錯！現在你應該可以學 ^871F78Discount^000000 技能了，不過那個我晚點再教你。
+There are a few other basic skills which you can learn right away that I'll talk about first. Let's not rush~	有幾個其他的基本技能你馬上就能學，我先談那些。我們別急~
+No? That's fine.	還沒？沒關係。
+But I can't teach you	不過如果你連這些簡單的基礎都掌握不了，我就沒辦法
+much more if you can't grasp these simple basics, so hurry and learn those skills, okay?	教你更多了，所以快去學那些技能，好嗎？
+You've just started out as a Merchant, haven't you? How would you like to learn the fundamentals of business from an experienced colleague?	你才剛成為 Merchant，對吧？想不想跟一位經驗豐富的同行學習做生意的基礎呢？
+I'll make it on my own!	我會靠自己闖出一片天！
+Atta boy~!	好樣的~！
+Atta girl~!	好樣的~！
+But first things first!	不過凡事有先後！
+You better learn the	你最好先學
+^871F78Increase Weight Limit^000000 skill!	^871F78Increase Weight Limit^000000 技能！
+You can't really be a Merchant if you can't even carry around goods to sell. As you increase the level of this skill, you can carry around more items.	如果你連要賣的貨物都搬不動，就不算真正的 Merchant。提升這個技能的等級，你就能帶更多道具。
+Why don't you upgrade your	何不把你的
+Increase Weight Limit skill up to Level 4? After that, we can talk more about becoming a true Merchant.	Increase Weight Limit 技能提升到 4 級呢？之後，我們就能多談談成為真正 Merchant 的事。
+Ah, and I see that you've learned the ^871F78Increase Weight Limit^000000 skill to at least Level 4. You're a real go-getter, aren't you?	啊，看來你已經把 ^871F78Increase Weight Limit^000000 技能學到至少 4 級了。你真是個積極的人，對吧？
+Since your Increase Weight	既然你的 Increase Weight
+Limit skill level is high enough, you must be able to see a new skill in your Skill Window: ^871F78Discount^000000!	Limit 技能等級夠高了，你一定能在技能視窗中看到一個新技能：^871F78Discount^000000！
+But we'll discuss the Discount skill later. There are a few other basic skills which you can learn right away that I'll talk about first. Let's not rush~	不過 Discount 技能我們晚點再談。有幾個其他的基本技能你馬上就能學，我先談那些。我們別急~
+I'll talk about the Mammonite skill. For now, let me take a little bit of a break from all of this arduous study.	我會談談 Mammonite 技能。現在，讓我從這些辛苦的學習中稍微休息一下。
+And I'll tell you	還有我晚點會
+more about the Discount	多告訴你一些 Discount
+skill later. I always manage	技能的事。我總是
+to forget about that!	會忘記那個！
+On your own?	靠自己？
+Hahaha, that's the spirit!	哈哈哈，就是這種精神！
+But still, the advice I'm giving is free. It couldn't hurt to give what I say a little bit of thought.	不過，我給的建議是免費的。稍微考慮一下我說的話也無妨。
+Well, if you ever change your mind, stop by and talk to me anytime. And as a Merchant, you should know that free advice is the best!	嗯，如果你改變主意，隨時過來找我聊聊。而且身為 Merchant，你應該知道免費的建議是最好的！
+I will sell you 10 Red Potions for ^871F78420 zeny^000000. You'd better get them now while they're still here!	我用 ^871F78420 zeny^000000 賣你 10 瓶 Red Potion。趁還有貨快買吧！
+I will sell you 10 Red Potions for ^871F78410 zeny^000000. You'd better get them now while they're still here!	我用 ^871F78410 zeny^000000 賣你 10 瓶 Red Potion。趁還有貨快買吧！
+I will sell you 10 Red Potions for ^871F78390 zeny^000000. You'd better get them now while they're still here!	我用 ^871F78390 zeny^000000 賣你 10 瓶 Red Potion。趁還有貨快買吧！
+It's on the tip	話就在嘴邊，
+of my tongue, but	但我就是
+I can't quite remember...	想不起來……
+You know, the name of the company that has all those beautiful ladies working for it. Ka... Ka-something. Anyway, I hear they're concerned about their growing competition. 	你知道的，那家有很多漂亮小姐在工作的公司。Ka……Ka 什麼的。總之，聽說她們很擔心越來越多的競爭對手。
+It's none of my business, but it's good to know what's going on in	這不關我的事，但知道世界上
+the world, particularly if it'll affect the markets.	發生了什麼事是好事，特別是會影響市場的事。
+10 Red Potions for 340 Zeny.	10 瓶 Red Potion 340 Zeny。
+10 Red Potions for 390 Zeny.	10 瓶 Red Potion 390 Zeny。
+10 Red Potions for 400 Zeny.	10 瓶 Red Potion 400 Zeny。
+Recently, I hear that something	最近，我聽說王室
+has happened to the royal family.	發生了某件事。
+It's probably not even a reliable rumor, but I've heard that members of the royal family have been dying from some unknown cause.	這大概連可靠的傳聞都算不上，但我聽說王室成員一直因為不明原因死去。
+Now that's some morbid news!	這可真是個不祥的消息！
+Well, hopefully, there's no truth to it whatsoever. None at all...	嗯，希望那完全不是真的。一點都不是……
+for 390 Zeny, kind adventurer?	只要 390 Zeny，好心的冒險者？
+for 420 Zeny, kind adventurer?	只要 420 Zeny，好心的冒險者？
+for 340 Zeny, kind adventurer?	只要 340 Zeny，好心的冒險者？
+It's true that money isn't everything. I'm sure other things are important to have in order to be happy.	錢確實不是一切。我相信要幸福還需要擁有其他重要的東西。
+However, money can be much more dependable than some people I know. You can rely on money more than anything else in this world.	不過，錢比我認識的某些人可靠多了。在這世上，你可以依靠錢勝過一切。
+If you've checked out the market for Red Potions, you know that my price is the best. I'm offering 10 Red Potions for only 400 Zeny!	如果你看過 Red Potion 的市價，就知道我的價格是最好的。我只要 400 Zeny 就賣你 10 瓶 Red Potion！
+The Schwarzwald Republic...	Schwarzwald Republic……
+It's a really interesting country. There's Juno and a few other places worth looking around. 	那真是個有趣的國家。有 Juno 和其他幾個值得一逛的地方。
+They may not be the best places	它們也許不是最好的
+for sight seeing, but I'm sure they'll offer something of interest to you adventurers.	觀光景點，但我相信它們會為你們冒險者提供一些有趣的東西。
+for the low price of 420 Zeny~	只要 420 Zeny 的低價~
+for the low price of 340 Zeny~	只要 340 Zeny 的低價~
+for the low price of 400 Zeny~	只要 400 Zeny 的低價~
+I see too many people struggling to scrape every penny and put it all into their savings...	我看到太多人辛苦地省下每一分錢，全部存起來……
+Now, don't get me wrong. It's a good idea to invest in the future. But money exists to be spent! Enjoy every moment, that's what I say~	別誤會我。投資未來是個好主意。但錢就是要拿來花的！享受每一刻，我是這麼說的~
+Besides...	何況……
+You can't take	時候到了
+your money with you	你也帶不走
+when your time's up,	你的錢，
+Still wondering	還在煩惱
+what to do with	要怎麼
+your future, eh?	規劃你的未來，是嗎？
+If I may be so bold,	恕我冒昧，
+I suggest that you follow	我建議你走上
+the path of strength.	力量之路。
+Become... A Swordman.	成為……Swordman。
+If you wish to stake your life on the way of the sword, speak to the Swordman Association representative to the left.	如果你願意把生命押在劍之道上，就去跟左邊的劍士協會代表談談。
+Whatever you do,	不管你做什麼，
+I hope that you live out your life without any regrets. And if you do happen to become a Swordman,	我希望你過著無悔的人生。而如果你真的成為 Swordman，
+come back to me...	就回來找我……
+From your raiment,	從你的服裝，
+I see that you are	我看得出你是
+a man of the sword.	一位劍士。
+a woman of the sword.	一位女劍士。
+Your eyes tell me that	你的眼神告訴我
+you've seen many a battle.	你身經百戰。
+There's nothing that I can actually offer to teach you. But if you know any new Swordmen that show potential, please direct them to me.	我其實沒有什麼能教你的。不過如果你認識任何有潛力的新 Swordman，請叫他們來找我。
+Greetings adventurer.	你好，冒險者。
+If you happen to know	如果你剛好認識
+any new Swordmen,	任何新的 Swordman，
+please direct them to me.	請叫他們來找我。
+My specialty happens to be teaching the fundamentals of the Swordman job to green recruits that have just made the job change.	我的專長剛好是教導剛轉職的新兵 Swordman 這份職業的基礎。
+Although it would be great if everyone can wield a sword,	雖然如果每個人都能揮劍就太好了，
+I'm afraid there's nothing I can effectively teach to you. The methods of your job are...	恐怕我沒什麼能有效教你的。你這份職業的方法……
+Foreign to me.	對我來說很陌生。
+Greetings, my friend.	你好，我的朋友。
+There is nothing more	我沒有什麼
+that I can teach you...	能再教你的了……
+To improve your skills,	要提升你的技能，
+you must explore this vast world and experience all sorts of battle situations. And always commit yourself to your training.	你必須探索這個廣闊的世界，經歷各種戰鬥情境。而且永遠要投入你的訓練。
+final lecture to you.	給你的最後一堂課。
+as I tell you all about	我會告訴你所有關於
+Magnum Break.	Magnum Break 的事。
+Magnum Break, mastered at Skill Level 10, requires ^5D478BLevel 5 Bash^000000. When used, this skill inflicts splash damage to enemies surrounding the caster.	Magnum Break 在技能等級 10 時精通，需要 ^5D478B5 級 Bash^000000。使用時，這個技能會對施法者周圍的敵人造成範圍傷害。
+Enemies struck by Magnum Break	被 Magnum Break 打中的敵人
+will be pushed back by a Fire property attack. Afterwards, your weapon will temporarily inflict 20% more damage with Fire property attacks.	會被火屬性攻擊擊退。之後，你的武器會暫時以火屬性攻擊多造成 20% 的傷害。
+Magnum Break is ideal for use	Magnum Break 最適合在
+when surrounded by foes, but also keep in mind that it also inflicts a little damage on its caster.	被敵人包圍時使用，但也要記住它也會對施法者造成一點傷害。
+I see that you've been training in the use of Magnum Break. Although it is an awesome skill, it's not for every Swordman. Still, there's no harm in learning it.	看來你一直在練習使用 Magnum Break。雖然它是很棒的技能，但並不適合每個 Swordman。不過，學它也無妨。
+Here is a humble reward for	這是對你
+your great efforts. But do not let your talents allow you to grow arrogant!	巨大努力的一點小獎勵。但別讓你的天賦使你變得自大！
+that murderer, it's no longer in our hands. At this time, there's nothing that we can effectively	那個兇手的事，已經不在我們的掌握之中了。目前，我們無法有效地
+do about it.	處理。
+that murderer, it's no longer in our hands. At this time, there's nothing that we can effectively do about it.	那個兇手的事，已經不在我們的掌握之中了。目前，我們無法有效地處理。
+Before you go, please take this.	在你走之前，請收下這個。
+I hope that you make good use of it as you train to become stronger and stronger. Good luck out there.	希望你在訓練變得越來越強的路上好好運用它。祝你好運。
+Ah, you've returned. I've just received a communique from	啊，你回來了。我剛收到
+Dequ'ee. It seems you've been working very hard and that you've made the most of this experience.	Dequ'ee 的消息。看來你一直很努力，充分利用了這次的經驗。
+For now, I believe you'll benefit from learning some more about Swordman skills. First, let me tell you more about the Sword Masteries.	現在，我相信多學一些 Swordman 技能會對你有幫助。首先，讓我多告訴你一些劍術精通的事。
+There are two different kinds:	有兩種不同的類型：
+^5D478BOne Handed Sword Mastery^000000 and	^5D478BOne Handed Sword Mastery^000000 和
+^5D478BTwo Handed Sword Mastery^000000. Both	^5D478BTwo Handed Sword Mastery^000000。兩者
+are Passive Skills that increase your Attack Power as these skills are leveled up.	都是被動技能，隨著等級提升會增加你的攻擊力。
+One Handed Sword Mastery	One Handed Sword Mastery
+increases the damage of Daggers and One Handed Swords while Two Handed Sword Mastery increases the damage of Two Handed Swords.	會提升短劍和單手劍的傷害，而 Two Handed Sword Mastery 會提升雙手劍的傷害。
+Ah, from the way you handle your Sword, I see that you have mastered a Sword Mastery. I'm thoroughly impressed.	啊，從你揮劍的方式，我看得出你已經精通了劍術精通。我非常佩服。
+this small reward	這份小獎勵
+in recognition of	是表揚
+your accomplishment.	你的成就。
+You should leave as soon as possible to meet Dequ'ee in Geffen. You do remember where to find him, don't you?	你應該盡快出發去 Geffen 見 Dequ'ee。你還記得去哪裡找他吧？
+So how has your	那麼你的
+training for the Endure	Endure
+skill coming along?	技能訓練進行得如何？
+You're not quite	你還沒
+there yet. In the	完全達到。在
+meantime, I encourage	這段時間，我鼓勵
+you to double your efforts!	你加倍努力！
+So have you	那麼你
+learned how to use	學會如何使用
+the Endure skill yet?	Endure 技能了嗎？
+I recommend that you learn it as soon as you can. Endure is an invaluable skill for any Swordman to have!	我建議你盡快學會。Endure 對任何 Swordman 來說都是無價的技能！
+for me to tell you	讓我告訴你
+all I know about	我所知道關於
+the Endure skill.	Endure 技能的一切。
+Alright. Now I want you to train in the use of the Endure skill. You can become a great Swordman	好。現在我要你練習使用 Endure 技能。如果你能承受敵人的攻擊，
+if you can endure attacks	你就能成為
+from your enemies!	偉大的 Swordman！
+Hm. But judging from the gleen of toughness on your skin, I suppose teaching you about Endure would be a waste of your time. Well done!	嗯。不過從你皮膚上堅韌的光澤看來，我想教你 Endure 只是浪費你的時間。做得好！
+So have you been	那麼你
+learning more about	有在多學習
+the use of the Provoke skill?	Provoke 技能的使用嗎？
+Hmm, I acknowledge	嗯，我認可
+your progress, but you're not quite there yet. You've got to become more skilled in Provoke before	你的進步，但你還沒完全達到。在我
+I can continue my lectures.	繼續上課之前，你必須更熟練 Provoke。
+So how has your training	那麼你在
+in the use of the Provoke	Provoke 技能的使用
+skill been progressing?	訓練上進展如何？
+Ah, now I can see that you	啊，現在我看得出你
+know how to use it. That's a vast improvement over not being able to use it at all. Let me refesh you on Provoke's details.	知道怎麼用了。比起完全不會用，這是很大的進步。讓我幫你複習一下 Provoke 的細節。
+Alright, come back to me when you become sufficiently skilled in the use of Provoke. In the meantime, keep training.	好，等你足夠熟練 Provoke 的使用後再回來找我。在此期間，繼續訓練。
+Still haven't learned Provoke, eh? As a Swordman, I believe that it's important that you at least be able to use Provoke!	還沒學會 Provoke，是嗎？身為 Swordman，我認為至少能使用 Provoke 是很重要的！
+Ah, you've returned. For a new Swordman, you are doing quite	啊，你回來了。以新的 Swordman 來說，你做得
+well. So what is the message	相當好。那麼 Dequ'ee
+from Dequ'ee?	傳了什麼訊息？
+Well, now that we taken care	好，既然我們處理完
+of that, let me continue your instruction on Swordman skills. This time, we'll cover Provoke.	那件事了，讓我繼續教你 Swordman 技能。這次，我們要講 Provoke。
+learned Provoke yet?	學會 Provoke 了嗎？
+Hm. All the more reason why	嗯。那我就更應該
+I should explain it to you then.	向你說明了。
+Hm. You seem to have a basic understanding of Provoke, but let me give you a few details so that you can better understand the use of that skill.	嗯。你似乎對 Provoke 有基本的了解，不過讓我給你一些細節，好讓你更了解這個技能的用法。
+But now that I think about it, it may take you a while to travel to Geffen. I shall send you there myself! Good luck!	不過現在想想，你去 Geffen 可能要花上一段時間。我親自送你過去吧！祝你好運！
+Ah, you've returned. I know I said that I would teach you what I know about the Provoke skill, but...	啊，你回來了。我知道我說過要教你我所知道的 Provoke 技能，但……
+I actually have an important task that I'd like for you to perform. It's not very difficult: All you must do is deliver a message.	我其實有一個重要的任務想請你執行。不是很難：你只要傳遞一則訊息。
+Although there's a Warp service,	雖然有傳送服務，
+I recommend traveling by foot. You cannot grow strong without testing your strength and practicing your skills!	我建議你徒步旅行。不考驗你的力量、不練習你的技能，你就無法變強！
+Since you've mastered Bash,	既然你精通了 Bash，
+I feel that you're ready to learn more about Swordman skills.	我覺得你已經準備好學更多 Swordman 技能了。
+Now, you must be familiar with the ^5D478BIncrease HP Recovery Skill^000000. When	那麼，你一定很熟悉 ^5D478BIncrease HP Recovery 技能^000000。說到
+it comes to damage, you must be	傷害，你必須
+able to both take it and dish it out.	既能承受也能施予。
+But judging from that	不過從你那
+scrawny frame of yours,	瘦弱的體格看來，
+its looks like you haven't learned the Increase HP Recovery Skill at all...!	你似乎完全沒學過 Increase HP Recovery 技能……！
+I strongly suggest that you	我強烈建議你
+learn this skill! Of course, there are other Swordman skills that are just as important, though...	學這個技能！當然，還有其他同樣重要的 Swordman 技能……
+Ah! That healthy glow!	啊！那健康的光澤！
+I see that you've mastered this skill already. Let me give you a little reward for your hard training!	看來你已經精通這個技能了。讓我為你辛苦的訓練給你一點獎勵！
+Ah, and I see that you've already learned a little bit about it. But let me briefly tell you more about Increase HP Recovery.	啊，看來你已經學了一點。不過讓我簡單地多告訴你一些 Increase HP Recovery 的事。
+Increase HP Recovery is a fairly important skill, but whether or not you want to master that is really up to you.	Increase HP Recovery 是相當重要的技能，但要不要精通它真的取決於你。
+By now, I believe that you know enough about the Increase HP Recovery skill. Next time, I shall teach you what I know about the Provoke skill.	現在，我相信你已經足夠了解 Increase HP Recovery 技能了。下次，我會教你我所知道的 Provoke 技能。
+If you want to be	如果你想
+able to use the full	發揮 Bash 技能
+power of the Bash skill,	的全部威力，
+you better have mastered it	想讓我認可你是
+if you want me to acknowledge	一名 Swordman 同伴的話，
+you as a fellow Swordman.	你最好精通它。
+I hope you've been	希望你一直在
+training yourself in using	練習使用
+Bash. If you want to grow as a Swordman, you will have great	Bash。如果你想成為更好的 Swordman，你會非常
+need to master this skill.	需要精通這個技能。
+Hm. It doesn't look like you've gained mastery of Bash, but it seems like you're trying hard.	嗯。看起來你還沒精通 Bash，不過你似乎很努力。
+Let me review the use of the Bash skill to you. If you've heard this before, it'll be a good refresher.	讓我幫你複習 Bash 技能的用法。如果你之前聽過，就當作複習吧。
+Here's a little reward for all of your hard work. I hope you realize the importance of using Bash as	這是對你所有努力的一點獎勵。希望你在變強的過程中
+you grow stronger.	了解使用 Bash 的重要性。
+Have you been learning	你一直在學習
+the art of using Bash? I fervently believe that the Bash skill is the essense of Swordmanship!	使用 Bash 的技藝嗎？我堅信 Bash 技能就是劍術的精髓！
+Still haven't mastered Bash, eh? Well, in any case, I think you've made some progress.	還沒精通 Bash，是嗎？嗯，總之我想你已經有一些進步了。
+Let me explain the use of the Bash skill to you. If you've heard this before, it'll be a good refresher.	讓我向你說明 Bash 技能的用法。如果你之前聽過，就當作複習吧。
+For your efforts and patience, I offer you this small reward. Please take it and grow even stronger...	為了你的努力與耐心，我送你這份小獎勵。請收下，變得更強吧……
+I believe that every true Swordman should master the Bash skill. If you ever do master the skill as a Swordman, come back to me.	我相信每一位真正的 Swordman 都應該精通 Bash 技能。如果你身為 Swordman 精通了這個技能，就回來找我。
+You still can't even use Bash...? What's the use of a sword if not to smash things?! Come back to me	你連 Bash 都還不會用……？劍不拿來砸東西還能做什麼？！等你學會
+once you've learned how to use	使用那個技能之後
+that skill!	再回來找我！
+Ah, a comrade in arms.	啊，一位戰友。
+Allow me to introduce myself. I am Shurank Chainlier, a Knight in the service of the Prontera Chivalry.	請容我自我介紹。我是 Shurank Chainlier，效力於 Prontera Chivalry 的 Knight。
+It concerns me deeply that the Swordmen of today may not truly understand the way of the sword. And to think that they may become Knights later...	我很擔心現在的 Swordman 可能並不真正了解劍之道。而一想到他們之後可能會成為 Knight……
+Have you been training	你一直在訓練
+to be an expert Swordman?	成為專業的 Swordman 嗎？
+If so, you must learn the	如果是，你必須學習
+fundamentals, the first of	基礎，其中第一個
+which is the ^5D478BBash^000000 skill.	就是 ^5D478BBash^000000 技能。
+^333333*Gasp*^000000	^333333*倒抽一口氣*^000000
+Those soft, delicate hands! You've never learned how to use Bash, haven't you?! How do you expect to lead battles without knowing Bash?	那雙柔軟細嫩的手！你從沒學過如何使用 Bash，對吧？！不會 Bash 你要怎麼帶領戰鬥？
+Now, if you wish to become a true Swordman, you must learn the Bash skill. There's no question about it: You've got to know these basics! Take this, and learn to Bash!	那麼，如果你想成為真正的 Swordman，就必須學 Bash 技能。毫無疑問：你一定要懂這些基礎！拿著這個，去學 Bash 吧！
+I see that you've gained some proficiency with the Bash skill. But still, it's not enough. Let me explain...	看來你已經對 Bash 技能有一些熟練度了。不過，還不夠。讓我說明……
+But if you wish to become an expert Swordman in my eyes, you must master Bash!	不過如果你想在我眼中成為專業的 Swordman，你必須精通 Bash！
+Frustrated with	對當
+being a Novice?	Novice 感到沮喪嗎？
+I know, I know,	我知道，我知道，
+we've all been	我們都曾經
+there once.	經歷過。
+If you want to become stronger,	如果你想變強，
+why don't you consider becoming a Swordman? It'll require discipline on your part, but that job will shape you into a tough warrior.	何不考慮成為 Swordman 呢？這需要你自律，但這份職業會把你塑造成堅強的戰士。
+It's ultimately your decision.	最終還是由你決定。
+I don't know how you want to live your life, but you should give the Swordman job some serious thought...	我不知道你想怎麼過你的人生，但你應該認真考慮 Swordman 這份職業……
+A fellow sword wielder!	一位持劍的同伴！
+There must be many who must	一定有很多人
+depend on the strength of your blade. It's an awesome responsibility, but we can never let our allies down in battle...	仰賴你的劍之力。這是莫大的責任，但我們在戰鬥中永遠不能讓同伴失望……
+Not a fan of swords, are you?	你不喜歡劍，是嗎？
+Well, if you were, we'd have	嗯，如果你喜歡，我們就有
+something to talk about.	話題可以聊了。
+Not much	這裡沒什麼
+conversation	可以聊的
+happening here.	話題。
+Pretty boring...	真無聊……
+to train yourself in	磨練自己
+the ways of the sword.	劍之道。
+There's an art to	揮舞刀刃
+wielding a blade...	是一門藝術……
+to keep an eye on Bankley?	監視 Bankley？
+Suicide...?	自殺……？
+But there's no need to kill	可是如果他懷疑自己被抓到了，
+himself if he suspected that he's been caught. Something shady's going on here!	也沒必要自殺啊。這裡面一定有鬼！
+Well, you've done a good job.	嗯，你做得很好。
+As for the other three suspects, I'll make sure that they're monitored by members of the Swordman Association.	至於其他三名嫌犯，我會確保劍士協會的成員監視他們。
+Still, I don't think we'll learn anything new from those three.	不過，我不認為我們能從那三個人身上得到什麼新的線索。
+It looks like this case is closed for now. Once again, thanks for your help.	看來這件案子暫時結案了。再次感謝你的幫忙。
+Why don't you report back to Shurank now? I guess he still	你何不現在回去向 Shurank 報告呢？我想他還
+wants to show you the ropes of Swordmanship.	想教你劍術的訣竅。
+What are still doing here?	你還在這裡做什麼？
+Hurry and check on Bankley!	快去查看 Bankley！
+There's no telling what	不知道他
+he might be up to!	會做出什麼事！
+I get it now!	我懂了！
+This is a complex transposition cipher in which we remove one person's code from the rest of them. So who do you think is	這是一個複雜的換位密碼，要從其他人的密碼中移除某一個人的密碼。那麼你覺得誰是
+the murderer?	兇手？
+Bankley...?	Bankley……？
+Hey, you might be	嘿，你說不定
+right. Let me check...	說對了。讓我確認一下……
+Yeah, when you take out Bankley's password from the rest of them and read it all in the right order...	對，把 Bankley 的密碼從其他人的密碼中移除，再按正確的順序讀……
+Alright! It looks like Bankley is the murderer! Although we can't trust this 100%, this evidence is pretty conclusive.	好！看來 Bankley 就是兇手！雖然不能百分之百相信，但這個證據相當確鑿。
+Hurry over to Morroc and monitor Bankley in case he does anything desperate. If something happens, report to me right away!	快去 Morroc 監視 Bankley，以防他做出什麼絕望的事。如果發生什麼事，立刻向我報告！
+I guess these codes need to be arranged in a certain order before we can figure out its secrets.	我想這些密碼需要按某種順序排列，我們才能解開它的秘密。
+Hm, you guess the order and I'll try to formulate a cryptanalysis based on your guess.	嗯，你猜猜順序，我會根據你的猜測試著進行密碼分析。
+Okay, Muetro's	好，Muetro 的
+Okay, Hans's	好，Hans 的
+Okay, Geil's	好，Geil 的
+Okay, Bankley's	好，Bankley 的
+I've just got a new	我剛得到
+lead on the possible	關於兇手可能
+identity of the killer.	身分的新線索。
+I've just heard that all our suspects have pieces of some	我剛聽說我們所有的嫌犯都有某種
+sort of code. If we can put the code together and decipher it, we can figure out who the murderer might be.	密碼的一部分。如果能把密碼拼起來解讀，就能查出誰可能是兇手。
+Did you get all the codes	你從所有嫌犯那裡
+from all the suspects? First,	拿到所有密碼了嗎？首先，
+tell me the code that Hans had.	告訴我 Hans 的密碼。
+That's certainly	這聽起來
+strange sounding.	真奇怪。
+Now, tell me Bankley's.	現在，告訴我 Bankley 的。
