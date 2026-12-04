@@ -16166,3 +16166,63 @@ Excellent job!!	做得太好了！！
 I knew you'd make it through!	我就知道你能過關！
 Now...I will give you a secret potion which will double your physical strength.	現在……我要給你一瓶能讓你體力加倍的祕藥。
 Drink this potion and you will be able to become a monk!!!	喝下這瓶藥水，你就能成為武僧了！！！
+... now go back to sensei Moohae!!!	……現在回去找 Moohae 師父！！！
+I already told you, go back to sensei Moohae!!!	我已經跟你說過了，回去找 Moohae 師父！！！
+....be quiet.	……安靜。
+I will not allow anyone to cause any trouble in this abbey.	我不會允許任何人在這座修道院裡惹麻煩。
+You'd better not be thinking about causing any trouble.	你最好別想惹任何麻煩。
+So, are you ready to undergo the spiritual training?	那麼，你準備好接受心靈修練了嗎？
+All monsters in the monk job chance place have been reset.	武僧轉職場所的所有怪物已重置。
+Timer's activated.	計時器已啟動。
+They say the	聽說
+famous dance school	Comodo 這裡
+here in Comodo is going	有名的舞蹈學校
+to open soon.	快要開幕了。
+To be a prima donna	為了成為首席舞者
+I want to sign up too,	我也想報名，
+but the requirements are	可是條件
+so specific. I wonder if	太特別了。我在想
+I should just try anyways...	要不要乾脆試試看……
+Aah....	啊……
+A prima donna	首席舞者
+I'll be able to watch them become Dancers right before my eyes...!	我能親眼看著她們成為 Dancer……！
+It's great to be	生在這個時代
+a man in this day and age! Hurray for the Comodo Theater!	當個男人真好！Comodo 劇場萬歲！
+You want	你也
+to go, too?	想去嗎？
+It's a good opportunity to watch the Dancer job change test.	這是觀看 Dancer 轉職測驗的好機會。
+Go to the Job Change Area	前往轉職區
+Yaay~~	耶～～
+Well, I can't	嗯，如果你不想
+help it if you don't	陪我去，
+want to accompany me.	那我也沒辦法。
+One two three four,	一二三四，
+Two two three four,	二二三四，
+three four, three four,	三四，三四，
+one two three four.	一二三四。
+Um?	嗯？
+I'm sorry, but you're interrupting my practice by looking at me funny.	抱歉，你用奇怪的眼神看著我，打擾到我練習了。
+.....Hey, haven't I seen you before?	……喂，我是不是見過你？
+That's weird, I can't remember where I've seen you.	真奇怪，我想不起來在哪裡見過你。
+if you have any new songs. We can always use some new music to complement our performances.	如果你有新歌的話。我們隨時都需要新音樂來搭配表演。
+Do many people enjoy	有很多人喜歡
+your performances?	你的表演嗎？
+Hey, only authorized personnel can come here. Not just anyone can enter the Dance School.	喂，只有授權人員才能進來這裡。不是誰都能進舞蹈學校的。
+If you want to watch, why don't you go to the Dance Stage in town?	如果你想觀賞，何不去鎮上的舞台呢？
+'Comodo Dance School,'	「Comodo 舞蹈學校」，
+where we teach various dances from different countries. We provide entertainement for travelers from all over the world.	我們教授來自各國的各種舞蹈，為來自世界各地的旅人提供娛樂。
+We also provide the opportunity for aspiring Dancers to become famous throughout the Rune-Midgarts Kingdom! Doesn't dancing in the spotlight sound spectacular?	我們也為有志成為 Dancer 的人提供在 Rune-Midgarts 王國揚名的機會！在聚光燈下跳舞聽起來是不是很精彩？
+I think it's fair to let you know that our school is selective. So we don't accept students who don't seem to have the talent to become Dancers.	我想應該先讓你知道，我們學校是有篩選的。所以我們不收看起來沒有成為 Dancer 天分的學生。
+Do you want to sign up? You only have to write a couple of things on the application, and you can just come to the lessons once or twice and try it out.	你想報名嗎？你只要在申請書上寫幾樣東西，然後來上一兩次課試試看就行。
+So what do	那麼
+you want to do~?	你想怎麼做呢～？
+Fill out the application.	填寫申請書。
+I'll pass.	我就不用了。
+Good choice!!	好選擇！！
+Just fill out the application right there.	就在那邊填寫申請書吧。
+^3355FF*Shuffle Shuffle*^000000	^3355FF*沙沙 沙沙*^000000
+Wow! What a pretty name! Just a moment, I have to show this to the director, so come back in a little bit, okay?	哇！好漂亮的名字！稍等一下，我得把這個拿給校長看，過一會兒再回來，好嗎？
+It seems that	看來
+you aren't quite qualified to enroll in our school yet. You need to be at least Job Level 40.	你還不太符合入學資格。你至少需要職業等級 40。
+that you apply	等你符合
+again when you meet	條件時再來申請
