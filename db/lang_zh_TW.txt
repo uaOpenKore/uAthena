@@ -2418,3 +2418,880 @@ I don't like that place	我一點都不喜歡
 at all. Do you want to return	那個地方。你想回去
 There. I made a ^FF3355+^000000 mark	好了。我在你的小地圖上做了 ^FF3355+^000000 標記，
 on your mini-map so that you can	這樣你就能
+with me?	跟我一起嗎？
+Take me far away.	帶我遠離這裡。
+I'll be fine by myself.	我一個人沒問題。
+Okay. I see you are an	好吧。我看得出你是個
+adventurer, but at least	冒險者，不過至少
+you're a wise one.	你是個聰明的冒險者。
+I don't want to stay here.	我不想待在這裡。
+That's your problem now.	那是你的問題了。
+I don't want to be part	我不想參加
+of this expedition.	這次的探險。
+^000000This light...	^000000這道光……
+^000000N-No! This is	^000000不、不！這是
+^000000Ahhhh...	^000000啊啊啊……
+Are you sure you want to enter the Juperos Core?	你確定要進入 Juperos Core 嗎？
+Leave Juperos Core?	要離開 Juperos Core 嗎？
+You see some pipes for a sewage system.	你看到一些下水道的管線。
+You found the way into the lab.	你找到了進入研究所的路。
+Go in.	進去。
+Do not go in.	不進去。
+Non-Advanced class characters must be at least base level 95 to enter level 3 of the Bio Lab Dungeon	非進階職業的角色必須至少基本等級 95 才能進入 Bio Lab 地下城第 3 層
+Advanced class characters must be at least base level 90 to enter level 3 of the Bio Lab Dungeon	進階職業的角色必須至少基本等級 90 才能進入 Bio Lab 地下城第 3 層
+^3355FFThere are 3 oddly	^3355FF這根柱子的表面上
+shaped grooves on	有 3 個形狀
+the surface of this	奇特的凹槽。
+column. It seems that	看起來
+certain dragon body parts	某些龍的身體部位
+would fit perfectly into	正好能嵌進
+the column grooves.^000000	柱子的凹槽。^000000
+Insert Dragon Body Parts	放入龍的身體部位
+Eat Dragon Body Parts	吃掉龍的身體部位
+^3355FFYou carefully place a	^3355FF你小心地把一顆
+Dragon Canine into one of	Dragon Canine 放進其中一個
+the grooves, and then you	凹槽，接著你
+hear a powerful rumbling	聽到柱子內部傳來
+from within the column.^000000	一陣強烈的轟隆聲。^000000
+^3355FFYou slowly insert a	^3355FF你慢慢地把一片
+Dragon Scale into another	Dragon Scale 放進柱子的
+of the column's grooves,	另一個凹槽，
+trigerring another small	柱子又引發了
+tremor from the column.^000000	一陣小小的震動。^000000
+^3355FFYou cautiously insert	^3355FF你謹慎地把
+a Dragon Tail into the	Dragon Tail 放進
+final groove. Lights shine	最後一個凹槽。光芒
+forth from cracks in the	從柱子表面的
+column's surface...^000000	裂縫中射出……^000000
+^3355FFThe ground beneath	^3355FF你腳下的
+your feet begins to	地面開始
+violently shake.^000000	劇烈搖晃。^000000
+^3355FFYou gingerly place a	^3355FF你小心翼翼地把
+Dragon's Canine, a Dragon	Dragon's Canine、Dragon
+Scale, and a Dragon Tail into	Scale 和 Dragon Tail 放進
+your mouth and slowly begin	嘴裡，慢慢開始
+to chew. Nothing happens	咀嚼。什麼事都沒發生，
+and the taste of these items	而且這些東西的味道
+is surprisingly putrid.^000000	出奇地噁心。^000000
+^3355FFThis column looks	^3355FF這根柱子看起來
+very similar to the	和你在湖裡
+one you've seen in	看到的那根
+the lake. There is	非常相似。表面上
+a conspicious blue	有一個顯眼的藍色
+groove on its surface.^000000	凹槽。^000000
+Touch the Groove	觸摸凹槽
+Remove Item from Groove	從凹槽取出道具
+^3355FF*Clatter Clatter*^000000	^3355FF*喀啦喀啦*^000000
+You hear a faint rumbling	你聽到柱子內部
+from inside the column.^000000	傳來微弱的轟隆聲。^000000
+*Ggghhhhhzzzz!*	*嗡嗡嗡嗡嗡嗡！*
+*BAM!*	*砰！*
+^3355FFThe light shining from	^3355FF從柱子凹槽射出的光
+the column's groove grows	越來越亮，你感覺
+brighter as you feel the	腳下的地面
+ground beneath your feet	開始慢慢
+begin to slowly sink away...^000000	下沉……^000000
+^3355FF*Ppppsssh!*	^3355FF*噗嘶嘶！*
+You accidentally	你不小心
+broke the item.^000000	弄壞了道具。^000000
+^3355FF*Gggggggghhhhhhhhzzzzzzjjjjhh!*^000000	^3355FF*嗡嗡嗡嗡嗡嗡嗡嗡嗡嗡！*^000000
+The tremors in the ground	地面的震動
+make it difficult to stand	讓你很難站穩，
+steadily, but suddently you	但突然間你
+are warped somewhere else...^000000	被傳送到別的地方……^000000
+Halt right there!	站住！
+We have information	我們接到情報，
+that you've been secretly	說你一直在秘密
+communicating with	聯絡
+Baba Yaga, the Horrible.	可怕的 Baba Yaga。
+If you have something to say,	如果你有話要說，
+speak to the Csar.	就跟 Csar 說。
+Come with us.	跟我們走。
+^3131FF- Those who serve the Sun will die, Go to the North. -^000000	^3131FF- 侍奉太陽者將死，往北去。-^000000
+^3131FF- Those who advance may get hurt but are courageous of heart and those who move back will remain safe.	^3131FF- 前進者可能會受傷，但心懷勇氣；後退者將保平安。
+If you have courage, step forward. Otherwise, step backward. -^000000	若你有勇氣，就向前一步；否則就退後。-^000000
+- You won't advance. -	- 你不打算前進。-
+^3131FF- Those who advance may get hurt but are brave of heart and those who move back will remain safe.	^3131FF- 前進者可能會受傷，但心懷英勇；後退者將保平安。
+If you are brave, then take a step forward. Otherwise, step back. -^000000	若你英勇，就向前一步；否則就退後。-^000000
+^3131FF- Those who advance may get hurt but are valorous of heart and those who move back will remain safe.	^3131FF- 前進者可能會受傷，但心懷豪勇；後退者將保平安。
+If you valorous, then take a step forward. Otherwise, step back. -^000000	若你豪勇，就向前一步；否則就退後。-^000000
+^3131FF- Those who step forward will gain honor but may die, those who step backward will have courage but may still get hurt.	^3131FF- 向前者將獲得榮譽但可能會死，退後者將擁有勇氣但仍可能受傷。
+If you are truly brave, step forward. Otherwise, step back -^000000	若你真的勇敢，就向前一步；否則就退後 -^000000
+- You bravely step forward. -	- 你勇敢地向前一步。-
+Those who have courage will go back, otherwise step forward and stay. -^000000	有勇氣的人會回去，否則就向前一步留下。-^000000
+There is writing on a big rock.	一塊大岩石上刻著字。
+Those who are afraid of the death will go back, otherwise step forward and stay. -^000000	怕死的人會回去，否則就向前一步留下。-^000000
+- If you want to protect your life, go back -	- 若你想保住性命，就回去 -
+- You find a ship at anchor. -	- 你發現一艘下了錨的船。-
+Take the ship and go back to the village.	搭船回村子。
+Explore more.	繼續探索。
+- You board the ship and pull at the oars. -	- 你登上船，划起槳來。-
+- That unknown area arouses your interest. -	- 那片未知的區域引起了你的興趣。-
+I'm sorry, but you don't	很抱歉，你沒有
+[Airship Staff]	[飛空艇職員]
+Congratulations!	恭喜！
+[Airport Staff]	[機場職員]
+Welcome	歡迎
+[Pilot]	[駕駛員]
+How would you like	你想要
+Board the Airship	搭乘飛空艇
+The Airship boarding fee	飛空艇的登機費
+is 1,200 zeny, but if you've	是 1,200 zeny，但如果你
+got a Free Ticket for Airship,	有 Free Ticket for Airship，
+the fee will be waived. Will	就可以免費。你要
+you board the Airship?	搭乘飛空艇嗎？
+Good!	好！
+Ooh...	喔……
+Is that right?	是這樣嗎？
+^0000FF*Rolling and rumbling*	^0000FF*咕嚕咕嚕轟隆隆*
+Would you like to continue?	要繼續嗎？
+Rune-Midgard continent.	Rune-Midgard 大陸。
+Sorry, but you lose this	抱歉，你輸了這
+Welcome to the Airport.	歡迎來到機場。
+Please head this	請往這邊走
+way to board the Airship.	搭乘飛空艇。
+Exit to Main Terminal	前往主航廈的出口
+If you leave the	如果你離開
+main terminal, you'll	主航廈，你必須
+have to pay the admission	再次支付入場
+fee again in order to board	費用才能搭乘
+the Airship. Are you sure	飛空艇。你確定
+that you want to exit?	要離開嗎？
+Alright, thank you	好的，感謝
+for your patronage	你的惠顧，
+and I hope you have	祝你
+a pleasant flight~	飛行愉快~
+you and have a good day.	你，祝你有美好的一天。
+Come back anytime when	想吃
+you feel like having an	蘋果當點心的時候，
+Apple to snack on~	隨時再來喔~
+*Grind grind*	*磨磨磨*
+I hope you enjoy!	希望你喜歡！
+Enter the following	請輸入以下
+^000000[Nils]	^000000[Nils]
+[Swordsman Shimizu]	[劍士 Shimizu]
+Welcome to the International Airship.	歡迎搭乘國際飛空艇。
+Please use this door to	請使用這扇門前往
+your intended destination,	你的目的地，
+please head down the stairs	請走下樓梯，
+and ask the Arrival Staff to lead	請入境職員帶你
+you to the main terminal. Thank	前往主航廈。謝謝
+you, and enjoy your travels.	你，祝你旅途愉快。
+now with your total of ^FF0000%s^000000. Do	現在你的總點數是 ^FF0000%s^000000。
+you wanna roll one more die?	你還要再擲一顆骰子嗎？
+Remember, you'll bust if all three	記住，如果三顆骰子
+of your dice total more than 12.	的總和超過 12 就爆了。
+Not gonna roll, huh?	不擲了，是嗎？
+Alright, I see that you	好吧，我看你
+I'm sorry, but you lose	很抱歉，你輸了
+game, %s. Them's	這局，%s。這就是
+the breaks, I suppose...	運氣吧，我想……
+I rolled a ^0000FF%s^000000, giving	我擲出了 ^0000FF%s^000000，
+[Airship Crew]	[飛空艇機組員]
+If we've landed at	如果我們已經抵達
+your destination and	你的目的地，
+you'd like to leave the	而你想離開
+Airship, please use the	飛空艇，請使用
+stairs up ahead. Thank	前方的樓梯。感謝
+you for you patronage.	你的惠顧。
+to the Airship.	到飛空艇。
+Using the Airship	使用飛空艇
+Captain's Cabin	船長室
+Facilities	設施
+Well, I hope you like	嗯，希望你喜歡
+your flight aboard	搭乘我們
+our Airships. Thank	飛空艇的旅程。謝謝
+When you see a broadcast	當你聽到廣播
+announcing that we have	宣布我們已經
+arrived at your destination,	抵達你的目的地時，
+please use one of the exits	請使用位於
+located at the north and	飛空艇南北兩端
+south ends of the Airship	的出口
+If you happen to miss	如果你不小心
+your stop, don't worry.	錯過了站，別擔心。
+The airship is constantly	飛空艇會一直
+on route and you'll get	繞行航線，你還有
+another chance to arrive	機會抵達
+to your intended destination.	你的目的地。
+The Captain's Cabin	船長室
+is located at the front	位於飛空艇的
+of the Airship. There, you	前方。在那裡，你
+can meet the captain and	可以見到飛空艇的
+the pilot of the Airship.	船長和駕駛員。
+The Airship provides	飛空艇提供
+various Mini Games for	各種迷你遊戲，
+the entertainment of all	讓所有乘客
+our passengers. We invite	娛樂。歡迎
+you to try your luck and skills	你在飛空艇的迷你遊戲中
+in the Airship's Mini Games~	試試運氣與技巧~
+Welcome to Meltz's	歡迎光臨 Meltz 的
+Shop where you can	商店，你可以在這裡
+purchase Apples or grind	購買蘋果，或把蘋果磨成蘋果汁。
+Buy Apples	購買蘋果
+Make Apple Juice	製作蘋果汁
+Thanks for stopping	謝謝你光臨
+by my shop. Farewell!	我的商店。再見！
+Please enter the amount	請輸入你想購買的
+of Apples that you wish to	蘋果數量。
+buy. Each Apple is 15 zeny	每顆蘋果 15 zeny，
+and you can buy a maximum	一次最多
+of 500 at a time. Please enter	可以買 500 顆。輸入
+"0" to cancel your order.	「0」即可取消訂單。
+The maximum amount of apples	一次最多
+you can buy at the same time	可以購買的蘋果數量
+is 500. %s is clearly	是 500 顆。%s 顯然
+over 500.	超過 500 了。
+A total of ^FF0000%s^000000 Apples.	總共 ^FF0000%s^000000 顆蘋果。
+will cost you ^FF0000%s^000000 zeny.	需要 ^FF0000%s^000000 zeny。
+Thanks for stopping by	謝謝你光臨
+my shop. I hope you enjoy	我的商店。希望你喜歡
+the flavor of these Apples~!	這些蘋果的味道~！
+I'm sorry buy you don't	很抱歉，你
+seem to have enough zeny.	的 zeny 似乎不夠。
+Okay, I'll need	好的，我需要
+^FF00003 Apples and 1 Empty Bottle^000000	^FF00003 顆 Apple 和 1 個 Empty Bottle^000000
+to make 1 Apple Juice for you.	才能幫你做 1 杯 Apple Juice。
+Would you like to proceed?	要繼續嗎？
+please wait	請稍等
+just a moment.	一下。
+*Clang...!*	*鏘……！*
+Please feel free to	冒險者，需要蘋果
+stop by for your Apple	或蘋果汁的時候，
+and Apple Juice needs	隨時
+at anytime, adventurer~	歡迎過來~
+have enough materials to	足夠的材料來
+create a bottle of Apple Juice.	製作一瓶 Apple Juice。
+Remember, I need 3 Apples	記住，我需要 3 顆 Apple
+and 1 Empty Bottle to do it.	和 1 個 Empty Bottle 才能製作。
+Oh, hello adventurer.	喔，你好，冒險者。
+I am currently on a	我目前正在進行
+sacred journey, offering	一趟神聖的旅程，
+prayer for the sake of the	為了
+Um, this Airship is	嗯，這艘飛空艇是
+to Lutie, isn't it? I've	開往 Lutie 的，對吧？我
+been waiting so long,	等了好久，
+but I haven't heard any	卻一直沒聽到
+broadcast about Lutie.	關於 Lutie 的廣播。
+Oh wooow~	哇哦~
+The sky looks	從那上面看
+so different and	天空好不一樣，
+pretty from up there!	好漂亮！
+^FF0000RO Typing Challenge^000000.	^FF0000RO 打字挑戰^000000。
+Would you like to play	你想玩
+a quick typing game?	一場快速打字遊戲嗎？
+Play ^FF0000RO Typing Challenge^000000	玩 ^FF0000RO 打字挑戰^000000
+View Top Records	查看最高紀錄
+Feel free to take on the	隨時都可以來挑戰
+Ro Typing Challenge	Ro 打字挑戰。
+anytime. I'll be here~	我會一直在這裡~
+Okay, we have	好，我們有
+a new challenger!	一位新的挑戰者！
+text as quickly as you	請盡快輸入文字，
+can without making any	不要
+mistakes! Let's start~!	打錯！開始吧~！
+Your typing time	你的打字時間
+was ^FF0000%s seconds^000000	是 ^FF0000%s 秒^000000
+and your score is	你的分數是
+^0000FF%s^000000 points	^0000FF%s^000000 分
+It's a new record.	這是新紀錄。
+I'll put you on the high-	我馬上把你
+score list immediately.	列入高分榜。
+I'm sorry you didn't type	很抱歉，你沒有
+all characters correctly.	把所有字元都打對。
+But remember, practice makes	不過記住，熟能
+perfect!	生巧！
+The RO Typing Challenge	RO 打字挑戰
+is a game where you enter	是一個要你盡快
+the given text as quickly as you	輸入指定文字的
+can. The name of the top player	遊戲。最高分玩家的名字
+is recorded for posterity. If you	會被永久記錄。如果你
+want fame, here's your chance!	想出名，機會來了！
+I'd just like to let	我只是想讓
+you know that you type	你知道，你要把
+all the text that you see	看到的所有文字
+in the single input line that	輸入到給你的
+you're given. So don't press	那一行輸入框裡。所以別按
+the enter key, just click 'OK'.	Enter 鍵，只要按「OK」就好。
+is the current	是目前的
+record holder with	紀錄保持者，
+a record of ^0000FF%s^000000	紀錄是 ^0000FF%s^000000
+points. Try to beat	分。下次試著
+that record next time~	打破那個紀錄吧~
+Longitude, 131 degrees east.	經度，東經 131 度。
+Latitude, 37 degrees north.	緯度，北緯 37 度。
+We're right on course, captain.	船長，我們正循著航線前進。
+Looks like a really	看起來是個
+cloudy day. Always hard	多雲的日子。天空
+to navigate when the skies	不晴朗時總是
+aren't clear. Guess we'll	很難導航。看來我們
+need to amp the radar.	得把雷達調強了。
+The Captain is a good	船長是個好人，
+man and I can't think of	我想不出還有誰
+a finer person to command	比他更適合指揮
+this ship. Still, he's pretty	這艘船。不過，他
+tough, a real slave driver.	相當嚴厲，是個真正的工作狂。
+[^ff0000Tarlock^000000]	[^ff0000Tarlock^000000]
+^ff0000Hey...!^000000	^ff0000喂……！^000000
+^ff0000Less chit-chat^000000	^ff0000少聊天^000000
+^ff0000and more piloting!^000000	^ff0000多開船！^000000
+R-right away, sir!	是、是，馬上，長官！
+(See what I mean?)	（懂我的意思了吧？）
+This uniform is	這套制服
+really dapper, but	很體面，但
+it's way too thick to	在飛空艇上穿
+wear around the Airship.	實在太厚了。
+No one ever really	從來沒有人
+comes into this room.	會進這個房間。
+And the captain IS a reindeer.	而且船長還是一頭馴鹿。
+I could just strip to my boxers.	我乾脆脫到只剩內褲好了。
+Oh...! Hello there!	喔……！你好！
+E-e-enjoying your flight?!	飛、飛、飛行愉快嗎？！
+It's so weird!	好奇怪喔！
+I went to visit the	我去拜訪
+Airship Captain and	飛空艇船長，
+all I saw was this	結果只看到
+weird reindeer. Oh!	一頭奇怪的馴鹿。喔！
+Do you think that...	你覺得會不會……
+As I expected, the	果然不出我所料，
+in-flight meals are	機上餐點
+three star quality at best.	頂多只有三星水準。
+^111111*Harrrumph*^000000 I really should	^111111*哼*^000000 我真該
+have brought my chef so that	帶我的廚師來，
+I could enjoy a real meal.	這樣才能享用真正的一餐。
+Hi, I'm Clarice~	嗨，我是 Clarice~
+to wager some Apples	要用一些蘋果
+in a friendly game of Dice?	來玩個友誼骰子賭局嗎？
+Finally, after five	終於，等了
+years of waiting...	五年……
+I can have my revenge!	我可以報仇了！
+I just...	我只是……
+Have to make sure that	得確保
+I don't keep missing my	我別一直坐過
+stop. But soon, very soon,	站。但很快，非常快，
+vengeance will be mine!	復仇將屬於我！
+Welcome to the Schwarzwald Republic's Airship.	歡迎搭乘 Schwarzwald Republic 的飛空艇。
+to ^FF0000Einbroch^000000,^FF0000Hugel^000000 or	前往 ^FF0000Einbroch^000000、^FF0000Hugel^000000 或
+^FF0000Lighthalzen^000000?	^FF0000Lighthalzen^000000？
+to ^FF0000Izlude^000000 or ^FF0000Rachel^000000?	前往 ^FF0000Izlude^000000 或 ^FF0000Rachel^000000？
+Welcome to Juno Airport.	歡迎來到 Juno 機場。
+board the Airship that will	搭乘將一路
+be flying all the way to Izlude	飛往 Rune-Midgarts 王國
+in the Rune-Midgarts Kingdom.	Izlude 的飛空艇。
+Otherwise, if Juno is	否則，如果 Juno 是
+Play Dice Game	玩骰子遊戲
+Learn Dice Game Rules	了解骰子遊戲規則
+I'm up for a game of	只要你想玩
+dice whenever you feel	骰子，我隨時
+like it. Just talk to me if	奉陪。如果你突然
+you ever get hit with the	想賭一把，
+sudden urge to gamle, kay?	就來找我，好嗎？
+The rules for the Dice game	骰子遊戲的規則
+are pretty simple. First, you	很簡單。首先，你
+place a bet by wagering Apples.	用蘋果下注。
+You can bet a maximum of 50	每次最多可以押
+Apples at a time. To keep things	50 顆蘋果。為了
+legal, I can only accept Apples.	合法起見，我只收蘋果。
+But hey, if all that zeny	不過嘿，如果那些 zeny
+is burning a hole in your	在你口袋裡燙手，
+pocket, head over to Fruitz	就去 Fruitz 那邊，
+and you can buy as many	想買多少蘋果
+Apples as you want, playah~	都可以，玩家~
+Now, we begin with me	現在，由我先
+rolling wto 6-sided dice.	擲兩顆六面骰。
+When it's your turn, you'll	輪到你的時候，你
+roll two 6-sided dice. After	也擲兩顆六面骰。之後，
+that, both of us will have the	我們兩個都可以
+option of rolling a third die.	選擇是否擲第三顆骰子。
+Now here's the important	重點來了。
+thing. If your total is higher	如果你的總和超過
+than 12, you'll bust, meaning	12，你就爆了，也就是
+that you lose. Otherwise, the	你輸了。否則，
+person with the higher total	總和較高的人
+is the winner. Got it?	獲勝。懂了嗎？
+Now, you'll be the first	接著，由你先
+to decide whether or not	決定要不要
+you'll roll the third die. Then,	擲第三顆骰子。然後，
+depending on your result, I'll	根據你的結果，我
+roll my third die... Or maybe not.	再決定要不要擲我的第三顆……
+When you win, you'll	如果你贏了，你會
+receive twice as many	得到兩倍於
+Apples as you wagered.	下注數量的蘋果。
+But if we happen to tie, you	但如果我們平手，
+get the Apples that you bet	你下注的蘋果
+returned to you. Fair, right?	會退還給你。很公平吧？
+Ooh, so you'll play with	喔，所以你要
+me? Great! How many	跟我玩？太好了！你
+Apples would you like to bet?	要押幾顆蘋果？
+Remember, you can wager	記住，你最多可以
+up to 50 Apples. If you'd like	押 50 顆蘋果。如果你想
+Changed your mind?	改變主意了？
+I understand. Well then,	我明白。那麼，
+I hope we can play sometime.	希望下次能一起玩。
+So you'll be	所以你要
+betting ^FF0000%s^000000 Apples.	押 ^FF0000%s^000000 顆蘋果。
+Mm, made a mistake?	嗯，弄錯了？
+Alright, please enter the	好的，請輸入
+number of Apples you	你想在這局
+wish to place in this bet	押的蘋果數量
+You don't have that	你身上沒有
+many Apples with you,	那麼多蘋果，
+now do you?	對吧？
+Now we can start	現在我們可以開始
+this game! I'll roll first~	這局遊戲了！我先擲~
+I rolled a %s and a %s,	我擲出了 %s 和 %s，
+giving me a total of %s.	總和是 %s。
+Now it's your turn,	現在輪到你了，
+Roll Dice.	擲骰子。
+you rolled a %s and a %s,	你擲出了 %s 和 %s，
+giving you a total of ^FF0000%s^000000.	總和是 ^FF0000%s^000000。
+Well, well, well.	哎呀呀。
+Both of us have a total	我們兩個的總和
+of %s. Well, the ball's in	都是 %s。好了，球在
+your court. Are you going	你手上。你要
+to roll your third die,	擲第三顆骰子嗎？
+Since my total is only ^0000FF%s^000000,	因為我的總和只有 ^0000FF%s^000000，
+you have the advantage for	這局你
+Since my total is ^0000FF%s^000000,	因為我的總和是 ^0000FF%s^000000，
+I have the advantage for	這局我
+Roll another dice.	再擲一顆骰子。
+Don't Roll.	不擲。
+You better hope I roll	你最好祈禱我
+too high and bust, or	擲太高爆掉，不然
+I'll beat you for sure!	我一定會贏你！
+Okay, here goes nothing...	好，豁出去了……
+don't want to risk rolling	不想冒險擲出
+higher than 12 and busting.	超過 12 而爆掉。
+I'll go ahead and roll then.	那我就擲囉。
+Well, then I'm not	那麼，我也
+gonna roll either.	不擲了。
+That means that I	這表示我
+have a total of ^0000FF%s^000000	的總和是 ^0000FF%s^000000，
+wich beats your ^FF0000%s^000000.	贏過你的 ^FF0000%s^000000。
+this game, %s. Better	這局，%s。祝你
+luck next time.	下次好運。
+Oh my... You rolled a ^FF000%s^000000,	哎呀……你擲出了 ^FF000%s^000000，
+making your total ^FF0000%s^000000.	總和變成 ^FF0000%s^000000。
+That's more then 12, meaning you bust.	超過 12 了，你爆了。
+game, %s.	這局，%s。
+Oh hey! You rolled	喔嘿！你擲出了
+a ^FF0000%s^000000, giving you a total	^FF0000%s^000000，總和
+of ^FF0000%s^000000. Now, if I don't	是 ^FF0000%s^000000。現在如果我不
+roll, I'll lose for sure!	擲，我一定會輸！
+I'm gonna go for it...	我要拚了……
+a ^FF0000%s^000000, giving	^FF0000%s^000000，
+you a total of ^FF0000%s^000000.	你的總和是 ^FF0000%s^000000。
+Wich still isn't enough	還是不夠
+to beat my ^0000FF%s^000000.	贏過我的 ^0000FF%s^000000。
+Eh? I rolled a ^0000FF%s^000000, making	咦？我擲出了 ^0000FF%s^000000，
+my total ^0000FF%s^000000. I hate to say	總和變成 ^0000FF%s^000000。雖然不想
+it, but I gambled and lost.	承認，但我賭輸了。
+Take your winnings before	在我哭出來之前
+I cry, %s~!	拿走你的獎品吧，%s~！
+I rolled a %s, which	我擲出了 %s，
+gives me a total of ^0000FF%s^000000.	總和是 ^0000FF%s^000000。
+But... It's still not enough	但是……還是不夠
+to beat your ^FF0000%s^000000. It looks	贏過你的 ^FF0000%s^000000。看來
+like I can't compete with	我比不過
+you, %s...	你，%s……
+me a total of ^0000FF%s^000000 which	我的總和是 ^0000FF%s^000000，
+beats your total of ^FF0000%s^000000.	贏過你的總和 ^FF0000%s^000000。
+me a total of ^0000FF%s^000000, which	我的總和是 ^0000FF%s^000000，
+is the same as your total.	和你的總和一樣。
+Well, this game didn't have a	嗯，這局遊戲沒有
+winner or loser, %s.	贏家也沒有輸家，%s。
+Einbroch Airport.	Einbroch 機場。
+board the Airship wich stops	搭乘停靠
+over Lighthalzen and Juno in	Schwarzwald Republic 的 Lighthalzen 和 Juno
+the Schwarzwald Republic	的飛空艇
+Otherwise, if Einbroch is	否則，如果 Einbroch 是
+How do you think? Do you like it?	你覺得怎麼樣？喜歡嗎？
+I will change your Hair with this Again.	我再用這個幫你換髮型。
+Is that OK for you??	這樣可以嗎？？
+No..I don't like it..	不……我不喜歡……
+Now it begins~. Hold still~	現在開始囉~。別動~
+If you move, you will have very bad style.	如果你亂動，髮型會變得很糟。
+Just trust me on this!!	相信我就對了！！
+- Clip clip Clip clip -	- 喀嚓喀嚓 喀嚓喀嚓 -
+- Klit klit Klit klit -	- 咔嚓咔嚓 咔嚓咔嚓 -
+- Snap snap Snap snap -	- 啪嚓啪嚓 啪嚓啪嚓 -
+Wow~ it came out very well~~	哇~剪得非常好~~
+If you'd like to have another hair style,	如果你想換別的髮型，
+Well~ choose again please~	嗯~請再選一次~
+There should be a style you like.	一定會有你喜歡的造型。
+Just remember the number you like the most and tell me.	只要記住你最喜歡的編號再告訴我就好。
+you are welcome welcome to vi tis me anytime~ HoHoHo	歡迎隨時來找我~ 呵呵呵
+Yeah~ I'd love to.	好啊~我很樂意。
+How may I help you?	有什麼可以為你效勞的嗎？
+[Old Pharmacist]	[老藥劑師]
+[Dye Maker Java Dullihan]	[染料師 Java Dullihan]
+[Hairdresser Jovovich]	[美髮師 Jovovich]
+- too many items with you. -	- 身上的道具太多了。-
+[Inventor Jaax]	[發明家 Jaax]
+- Currently you're carrying -	- 你目前身上帶著 -
+Get lost!	滾開！
+Nothing	沒有
+Well then,	那麼，
+[Ice Cream Maker]	[冰淇淋師傅]
+[Enchanter]	[附魔師]
+Excellent!	太好了！
+[Apprentice Craftsman]	[見習工匠]
+Talk	交談
+There you go!	好了！
+You don't have enough zeny.	你的 zeny 不夠。
+You don't have	你沒有
+[Peco Peco Breeder]	[Peco Peco 飼育員]
+What can I do for you?	有什麼我能為你做的嗎？
+What do you need?	你需要什麼？
+[Buying Agent]	[收購代理人]
+You are overweight.	你超重了。
+Sure, no problem.	當然，沒問題。
+- Wait a moment! -	- 請稍等！-
+Hey, hey...	嘿，嘿……
+[Falcon Breeder]	[獵鷹飼育員]
+Good day!	你好！
+Anyways...	總之……
+Talk.	交談。
+You rascal! What did you expect?! Coming here with nothing. Tsk!	你這小子！你以為會怎樣？！什麼都沒帶就跑來。嘖！
+You rascal! You don't even have all the materials and you want me to make you potions?!	你這小子！材料都沒帶齊就想要我幫你做藥水？！
+Here you go. It's all done so you can take it. But remember! Abusing medicine is not good.	拿去吧。都做好了，你可以拿走。但記住！濫用藥物可不好。
+[Milk Vendor]	[牛奶小販]
+You don't have enough	你沒有足夠的
+You changed your mind?	你改變主意了嗎？
+Please clear your inventory.	請清空你的背包。
+Deal.	成交。
+What do you want to do?	你想做什麼？
+%sCancel	%s取消
+Actually, I don't want anything.	其實，我什麼都不需要。
+Grrr...	咕嚕嚕……
+Bleh!	呸！
+Are you...	你是……
+What is this?	這是什麼？
+A Class	A 級
+S Class	S 級
+No, thanks	不用了，謝謝
+people.	人們。
+Go ahead.	請吧。
+Come back when you're ready.	準備好了再來吧。
+I can't refine that item any further.	那個道具已經無法再精煉了。
+       %s Zeny	       %s Zeny
+Another item	其他道具
+Enough	夠了
+What would you like to know?	你想知道什麼？
+How many would you like?	你要幾個？
+I need 5 rough ones!	我需要 5 個原石！
+- Please come back later -	- 請稍後再來 -
+Make Dyestuffs	製作染料
+Listen	聆聽
+Stop talking.	別說了。
+Oh~ 'Trickdead' style!	喔~「Trickdead」造型！
+Oh~'Double Strafe' style!	喔~「Double Strafe」造型！
+I will do my best	我會盡力的
+This is the (1) style.	這是第 (1) 號造型。
+I hope you like this (1) style.	希望你喜歡這個第 (1) 號造型。
+This is the (2) style.	這是第 (2) 號造型。
+Yaeh~ I'd love to.	好啊~我很樂意。
+I hope you like this (2) style.	希望你喜歡這個第 (2) 號造型。
+This is the (3) style.	這是第 (3) 號造型。
+I hope you like this (3) style.	希望你喜歡這個第 (3) 號造型。
+This is the (4) style.	這是第 (4) 號造型。
+I hope you like this (4) style.	希望你喜歡這個第 (4) 號造型。
+This is the (5) style.	這是第 (5) 號造型。
+I hope you like this (5) style.	希望你喜歡這個第 (5) 號造型。
+This is the (6) style.	這是第 (6) 號造型。
+I hope you like this (6) style.	希望你喜歡這個第 (6) 號造型。
+This is the (7) style.	這是第 (7) 號造型。
+I hope you like this (7) style.	希望你喜歡這個第 (7) 號造型。
+This is the (8) style.	這是第 (8) 號造型。
+I hope you like this (8) style.	希望你喜歡這個第 (8) 號造型。
+This is the (9) style.	這是第 (9) 號造型。
+I hope you like this (9) style.	希望你喜歡這個第 (9) 號造型。
+This is the (10) style.	這是第 (10) 號造型。
+I hope you like this (10) style.	希望你喜歡這個第 (10) 號造型。
+This is the (11) style.	這是第 (11) 號造型。
+I hope you like this (11) style.	希望你喜歡這個第 (11) 號造型。
+This is the (12) style.	這是第 (12) 號造型。
+I hope you like this (12) style.	希望你喜歡這個第 (12) 號造型。
+This is the (13) style.	這是第 (13) 號造型。
+I hope you like this (13) style.	希望你喜歡這個第 (13) 號造型。
+This is the (14) style.	這是第 (14) 號造型。
+I hope you like this (14) style.	希望你喜歡這個第 (14) 號造型。
+This is the (15) style.	這是第 (15) 號造型。
+I hope you like this (15) style.	希望你喜歡這個第 (15) 號造型。
+This is the (16) style.	這是第 (16) 號造型。
+I hope you like this (16) style.	希望你喜歡這個第 (16) 號造型。
+This is the (17) style.	這是第 (17) 號造型。
+I hope you like this (17) style.	希望你喜歡這個第 (17) 號造型。
+This is the (18) style.	這是第 (18) 號造型。
+I hope you like this (18) style.	希望你喜歡這個第 (18) 號造型。
+This is the (19) style.	這是第 (19) 號造型。
+I hope you like this (19) style.	希望你喜歡這個第 (19) 號造型。
+How many?	要幾個？
+Make as many as I can.	盡量做越多越好。
+I want to choose an amount.	我想自己選數量。
+Here. Take them.	給你，拿去吧。
+Then pick a number below 100. If you don't want any, just enter '0'. With the materials you have, you can make about %s potions.	那就選一個 100 以下的數字。如果不想要，就輸入「0」。用你現有的材料，大約可以做 %s 瓶藥水。
+Make up your mind, will you?!	快點決定好嗎？！
+Are you deaf? I said less than 100!	你聾了嗎？我說少於 100！
+If you bring me	如果你帶來
+You do not	你沒有
+have enough zeny.	足夠的 zeny。
+I'm sorry, but you're	很抱歉，你
+[PecoPeco Breeder]	[PecoPeco 飼育員]
+If you would like	如果你想要
+Do you need a Falcon?	你需要獵鷹嗎？
+Young fool!	年輕的傻瓜！
+Come back any time.	隨時歡迎再來。
+Fresh Ice Cream made with snow from Lutie!	用 Lutie 的雪做的新鮮冰淇淋！
+Hey, you're carrying	嘿，你身上帶著
+Just remember, ^FF0000you won't be able to use the Quiver when your carried weight is 90% of your maximum weight limit^000000.	記住，^FF0000當你的負重達到最大負重上限的 90% 時，就無法使用 Quiver^000000。
+Just keep track	只要時不時
+of how much you're	注意一下
+carrying from time	自己身上
+to time and you should	帶了多少東西，
+be alright.	應該就沒問題了。
+What will it be?	要什麼呢？
+Hmm~ Ok~	嗯~好~
+Come again~	歡迎再來~
+I, Kashin of the Wind, will always be at this place.	我，風之 Kashin，會一直待在這個地方。
+Alright. If there's	好的。如果還有
+something else I can help	其他我能幫忙的
+you with, please tell me.	事，請告訴我。
+%s will	%s 將
+Which class would you like to try?	你想嘗試哪個等級？
+C Class	C 級
+B Class	B 級
+Ooh, A Class.	喔，A 級。
+This is some high risk territory!	這可是高風險領域！
+Do you still want to try to add a Slot?	你還是要嘗試增加插槽嗎？
+I'd like to go ahead with this Slot Addition attempt, but you're missing a few things.	我很想進行這次的插槽追加，但你少了一些東西。
+You sure that you have the equipment, required materials and the zeny?	你確定你有裝備、所需材料和 zeny 嗎？
+No deal.	不成交。
+Uh oh, the number you entered	呃，你輸入的數字
+seemed incorrect.	似乎不正確。
+You'd better check how many Red	你最好確認一下你能拿到
+Potions you can get.	多少瓶 Red Potion。
+Hah...!	哈……！
+Feel free to come	隨時
+back any time.	歡迎再來。
+Hm, what's that look for?	嗯，你那是什麼表情？
+Is there something on my face?	我臉上有東西嗎？
+do you want?	你想要什麼？
+I guess you	我猜你
+Cell 1: 100,000 zeny, it always works.	第 1 格：100,000 zeny，一定成功。
+Cell 2: 300,000 zeny, success chance 70%.	第 2 格：300,000 zeny，成功率 70%。
+Cells 3 and 4: 500,000 zeny each, success chance 40%.	第 3 和第 4 格：每格 500,000 zeny，成功率 40%。
+Welcome to Christopher's Workshop. Ye can find all yer forging equipment here. So what can I help ye with?	歡迎來到 Christopher 的工坊。所有鍛造用具這裡都找得到。有什麼能幫你的？
+Purchase Anvil	購買鐵砧
+Purchase Forging Item	購買鍛造道具
+Purchase Metal	購買金屬
+Purify Rough Ores	精煉原礦
+Higher quality Anvils gives ye a better chance ta make better weapons, ye know. But they cost more than yer typical ones.	品質越好的鐵砧，打造出好武器的機率越高，你知道的。不過它們也比一般的貴。
+This is the cheapest one but it's very efficient.	這是最便宜的，但非常實用。
+Ah! Ye have a good eye for anvils. This here is the proper anvil for a Blacksmith.	啊！你對鐵砧很有眼光。這才是 Blacksmith 該用的鐵砧。
+This is the best anvil in my workshop! With this ye'll be the best Blasksmith in no time.	這是我工坊裡最好的鐵砧！有了它，你很快就會成為最強的 Blacksmith。
+I'm sorry but I don't have anything better than a Golden Anvil.	很抱歉，我沒有比 Golden Anvil 更好的了。
+Maybe 'Ringgel' the legendary Anvil maker would have one... but he be a hard fellow ta find.	傳說中的鐵砧工匠「Ringgel」也許有……不過那傢伙很難找。
+A respectable Blacksmith uses fine tools. Ye will come ta know my tools as being the finest around!	一流的 Blacksmith 會用好工具。你會知道我的工具是這一帶最好的！
+Choose anything you want.	選你想要的吧。
+This is a prerequisite for Metal refining!!	這是精煉金屬的必需品！！
+So, how many do ye wish to buy? If you want to quit, please input the number '0'. However, you the maximum amount you can buy is 1000	那麼，你要買幾個？如果要放棄，請輸入數字「0」。不過，你最多可以買 1000 個
+Sorry, you can't buy more than 1000 furnace at a time.	抱歉，你一次不能買超過 1000 個熔爐。
+I have 2 kinds of metals for sale. Which do ye like?	我有 2 種金屬在賣。你要哪一種？
+I can purify yer rough Oridecon and rough Elunium ores. I'll need 5 rough ores to make 1 pure one.	我可以精煉你的 Oridecon 原石和 Elunium 原石。5 個原石可以做成 1 個純礦。
+Well... which one do ye want ta make?	那麼……你想做哪一種？
+I don't think I can let ye have this at a lower price. I can't afford ta loose profits because of ye.	我想我沒辦法便宜賣你。我可不能因為你虧錢。
+You don't seem to have enough strength to carry this.	你的力氣似乎不夠搬這個。
+Thank you for shopping at my workshop. Feel free to come anytime whenever you need.	感謝你在我的工坊購物。需要的時候隨時歡迎再來。
+I am the Armsmith... I refine weapons and armor up to ^0000FF+20^000000.	我是武器鍛造師……我能把武器和防具精煉到 ^0000FF+20^000000。
+Worn or in your bag, it doesn't matter.	穿在身上或放在背包裡都沒關係。
+Refine an item	精煉道具
+How does refining work?	精煉是怎麼運作的？
+You have nothing I could refine.	你沒有我能精煉的東西。
+What shall I refine? ([E] — worn)	要精煉哪一件？（[E] — 穿戴中）
+Chance: ^008800%s^000000, random break: ^CC0000%s^000000	機率：^008800%s^000000，隨機損壞：^CC0000%s^000000
+Protection on failure: %s	失敗時的保護：%s
+On failure the item ^CC0000breaks^000000.	失敗時道具會^CC0000損壞^000000。
+On failure the item loses ^CC0000%s^000000 level(s).	失敗時道具會降低 ^CC0000%s^000000 級。
+Needs: %s %s (have %s)	需要：%s %s（擁有 %s）
+Chance: ^008800%s^000000	機率：^008800%s^000000
+Needs: 1 %s (have %s)	需要：1 %s（擁有 %s）
+       1 %s (have %s)	       1 %s（擁有 %s）
+^008800Refine!^000000	^008800精煉！^000000
+You are short of:^CC0000%s^000000.	你還缺少：^CC0000%s^000000。
+Clang! Clang! Clang! ... ^008800Success!^000000 It is +%s now.	鏘！鏘！鏘！……^008800成功！^000000現在是 +%s 了。
+Clang! ...Crack! ^CC0000The item broke by bad luck^000000. It happens...	鏘！……喀！^CC0000運氣不好，道具損壞了^000000。這種事難免……
+It failed... but the protection held: the item stays +%s.	失敗了……不過保護生效了：道具維持 +%s。
+^CC0000It failed^000000. The item dropped to +%s.	^CC0000失敗了^000000。道具降到了 +%s。
+^CC0000It failed and the item broke^000000...	^CC0000失敗了，道具損壞了^000000……
+Again	再一次
+How refining works	精煉的運作方式
+What one attempt costs	一次嘗試的費用
+That's enough, thanks	這樣就夠了，謝謝
+I refine weapons and armor up to ^0000FF+20^000000.	我能把武器和防具精煉到 ^0000FF+20^000000。
+The first levels are safe as before (armor to +4, weapon level 1 to +7, 2 to +6, 3 to +5, 4 to +4).	前幾級跟以前一樣安全（防具到 +4，1 級武器到 +7，2 級到 +6，3 級到 +5，4 級到 +4）。
+Then the chance falls in even steps all the way to +20: from 60% to 10% for armor and level 4 weapons, to 20% for level 1-3 weapons.	之後機率會平均地一路降到 +20：防具與 4 級武器從 60% 降到 10%，1-3 級武器降到 20%。
+Your ^0000FFDEX^000000 and ^0000FFLUK^000000 (with gear and buffs) add to it: +1% per 13 DEX and +1% per 14 LUK.	你的 ^0000FFDEX^000000 與 ^0000FFLUK^000000（包含裝備與增益）也會加成：每 13 DEX +1%，每 14 LUK +1%。
+If it fails, the item ^CC0000breaks^000000. I always tell you the chance before you try.	如果失敗，道具會^CC0000損壞^000000。我總會在你嘗試前告訴你機率。
+Sometimes (1 failure in 100) the item only loses 1 level.	有時（每 100 次失敗中有 1 次）道具只會降 1 級。
+With HD protection (^0000FFHD Oridecon^000000 + ^0000FFHD Bradium^000000, for armor ^0000FFHD Elunium^000000 + ^0000FFHD Carnium^000000, in place of the plain ones) it does not break but loses 3 levels.	有了 HD 保護（以 ^0000FFHD Oridecon^000000 + ^0000FFHD Bradium^000000，防具則以 ^0000FFHD Elunium^000000 + ^0000FFHD Carnium^000000 取代一般材料），道具不會損壞，但會降 3 級。
+I can refine what you wear and what you carry in your bag.	你穿在身上的和背包裡的我都能精煉。
+Weapon: 1 ^0000FFOridecon^000000 and my fee (weapon level 1 - 50, 2 - 200, 3 - 5,000, 4 - 20,000 zeny).	武器：1 個 ^0000FFOridecon^000000 與我的工錢（1 級武器 50、2 級 200、3 級 5,000、4 級 20,000 zeny）。
+Armor: 1 ^0000FFElunium^000000 and 2,000 zeny.	防具：1 個 ^0000FFElunium^000000 與 2,000 zeny。
+From +11 to +20 also 1 ^0000FFBradium^000000 for a weapon or 1 ^0000FFCarnium^000000 for armor.	從 +11 到 +20，武器另需 1 個 ^0000FFBradium^000000，防具另需 1 個 ^0000FFCarnium^000000。
+Materials and the fee go on every attempt, whether it works or not.	不論成功與否，每次嘗試都會消耗材料與工錢。
+Hello, Im selling metals I just mined.	你好，我在賣剛挖出來的金屬。
+Phracon - 200z	Phracon - 200z
+Emveretarcon - 1000z	Emveretarcon - 1000z
+You do not have enough zeny!	你的 zeny 不夠！
+You can't hold that many!	你拿不了那麼多！
+Buy a POSITIVE amount!	請購買「正數」的數量！
+Too much!	太多了！
+Bring 5 Rough Oridecons or Eluniums, and I'll make a pure one.	帶 5 個 Rough Oridecon 或 Rough Elunium 來，我就幫你做一個純礦。
+Purify All Rough Oridecons	精煉所有 Rough Oridecon
+Purify All Rough Eluniums	精煉所有 Rough Elunium
+Make 1 Oridecon	製作 1 個 Oridecon
+Make 1 Elunium	製作 1 個 Elunium
+Ask about stones	詢問關於礦石的事
+You need at least 5 rough ores.	你至少需要 5 個原石。
+I took %s rough ores and made %s pure stones. You have %s leftovers.	我收下了 %s 個原石，做成了 %s 個純礦。你還剩 %s 個。
+Here is your Oridecon.	這是你的 Oridecon。
+Here is your Elunium.	這是你的 Elunium。
+Enchanted stones possess elemental properties...	附魔石擁有屬性……
+I can repair any equipment.	我可以修理任何裝備。
+Nothing to repair today!	今天沒有需要修理的東西！
+Repair %s for %s Zeny?	要花 %s Zeny 修理 %s 嗎？
+Not enough Zeny!	Zeny 不夠！
+- after you put some items into kafra storage. -	- 在你把一些道具放進 Kafra 倉庫之後。-
+Such a nice day. Days like this are perfect to make dyes.	真是好天氣。這種日子最適合做染料了。
+Erm, I don't really have much to say to you. But, if you would like me to tell you about my life, I can do that. It's a little long and boring, but would you like to listen?	呃，我其實沒什麼話好跟你說。不過，如果你想聽我講講我的人生，我可以說給你聽。有點長又有點無聊，你要聽嗎？
+Don't Listen	不聽
+As long as I can remember, my father has been making dyes. He used to spend countless hours making dyes of different colors. Even when my mother passed away, he never stopped.	從我有記憶以來，我父親就一直在做染料。他常常花上無數個小時做各種顏色的染料。就連我母親過世時，他也從沒停下來。
+At one point in my life, I became rebellious and ran away from home. I didn't want to be stuck to the family business and wanted to try other things.	我人生中曾有一段時間很叛逆，離家出走了。我不想被家業綁住，想嘗試其他事情。
+I eventually wound up back home to carry on the family tradition, making dyes for 15 years already. I guess it was really in my blood.	最後我還是回到家繼承家業，到現在做染料已經 15 年了。我想這真的流在我的血液裡吧。
+Something I realized these days is that now I can understand my father. Why my father devoted everything to making dyes...	這陣子我體會到，現在我能理解我父親了。理解他為什麼把一切都奉獻給染料……
+In the middle of all that tedious and hard work, he probably felt the magic of those colors passing on so many dreams for other people.	在那些枯燥又辛苦的工作中，他大概感受到了那些顏色的魔力，為許多人傳遞了夢想。
+It was probably for those dreams that he tried so hard to make dyes for his customers...	他大概就是為了那些夢想，才那麼努力為客人做染料……
+Heh... How do I know this? Well, that's the way I feel right now. Since a couple years ago, I've been able to hear what the colors were saying...	呵……我怎麼知道的？嗯，因為我現在就是這種感覺。從幾年前開始，我就能聽見顏色在說什麼……
+[Dye Maker Java Dullian]	[染料師 Java Dullian]
+Just watch. Someday, I'm going to succeed in making the color my father wanted to, but never got the chance to make.	等著瞧吧。總有一天，我會成功做出我父親想做卻一直沒機會做出來的顏色。
+Ahahahaha...	啊哈哈哈哈……
+Well, I guess no one would want to listen to a measly dyemaker's story anyway. Hahaha....	嗯，我想反正也沒人想聽一個小小染料師的故事吧。哈哈哈……
+Great! If you want it, I'll make it for you. I promise I'll make you the color you want. But what color dye would you like to make? The fee is different depending on the color.	太好了！如果你想要，我就幫你做。我保證做出你想要的顏色。不過你想做什麼顏色的染料呢？顏色不同，費用也不同。
+Why, do you ask? Just remember that there are colors that are easy to make, and those that require more effort and work. Please don't think the fee is too expensive.	你問為什麼？記住，有些顏色很容易做，有些則需要更多心力。請別覺得費用太貴。
+The color of the dye is special, made with all my heart and soul.	染料的顏色很特別，是我用全心全意做出來的。
+Eeeehhhh!! What's this? You change your mind now!? So disappointing...	欸欸欸！！這是怎樣？你現在改變主意了！？真令人失望……
+I'm not bragging or anything. But I have the skills to make dyestuff. If you ever need dyestuff, please come to me. I'll make them for you at a reasonable price.	我不是在吹牛。但我有做染料的技術。如果你需要染料，請來找我。我會用合理的價格幫你做。
+Mmm... I need 30 Red Herbs, 1 Counteragent, and 1 Empty Bottle to make Red Dyestuffs. The fee is only 3000 zeny to make it.	嗯……要做 Red Dyestuffs，我需要 30 個 Red Herb、1 個 Counteragent 和 1 個 Empty Bottle。工錢只要 3000 zeny。
+Mmm... I need 30 Yellow Herbs, 1 Couneragent, and 1 Empty Bottle to make Lemon Dyestuffs. The fee is only 3000 zeny to make it.	嗯……要做 Lemon Dyestuffs，我需要 30 個 Yellow Herb、1 個 Counteragent 和 1 個 Empty Bottle。工錢只要 3000 zeny。
+Mmm... I need 20 Blue Herbs, 1 Counteragent, and 1 Empty Bottle to make Cobaltblue Dyestuff. It's hard to use the Blue Herb, so the fee is going to be 3500 zeny.	嗯……要做 Cobaltblue Dyestuff，我需要 20 個 Blue Herb、1 個 Counteragent 和 1 個 Empty Bottle。Blue Herb 很難處理，所以工錢是 3500 zeny。
+Mmm... I need 5 Blue Herbs, 20 Green Herbs, 20 Yellow Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle to make Darkgreen Dyestuffs. Don't get all of the materials confused. The fee is only 5000 zeny.	嗯……要做 Darkgreen Dyestuffs，我需要 5 個 Blue Herb、20 個 Green Herb、20 個 Yellow Herb、1 個 Counteragent、1 個 Mixture 和 1 個 Empty Bottle。別把材料搞混了。工錢只要 5000 zeny。
+Mmm... I need 20 Red Herbs, 20 Yellow Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle to make Orange Dyestuff. The fee is going to be 5000 zeny.	嗯……要做 Orange Dyestuff，我需要 20 個 Red Herb、20 個 Yellow Herb、1 個 Counteragent、1 個 Mixture 和 1 個 Empty Bottle。工錢是 5000 zeny。
+Mmm... I need 10 Blue Herbs, 30 Red Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle to make Violet Dyestuffs. The fee will be 5000 zeny.	嗯……要做 Violet Dyestuffs，我需要 10 個 Blue Herb、30 個 Red Herb、1 個 Counteragent、1 個 Mixture 和 1 個 Empty Bottle。工錢是 5000 zeny。
+Mmm... I need 30 White Herbs, 1 Counteragent, and 1 Empty bottle to make White Dyestuffs. The fee will be 3000 zeny.	嗯……要做 White Dyestuffs，我需要 30 個 White Herb、1 個 Counteragent 和 1 個 Empty bottle。工錢是 3000 zeny。
+Mmm... I need 30 of each Red, Yellow, and Green Herb, 5 Blue Herbs, 1 Counteragent, 1 Mixture, and 1 Empty Bottle. The process takes longer and more effort than the others, so it is going to be 7000 zeny.	嗯……我需要 Red、Yellow、Green Herb 各 30 個、5 個 Blue Herb、1 個 Counteragent、1 個 Mixture 和 1 個 Empty Bottle。製作過程比其他的更久、更費力，所以要 7000 zeny。
+Ah! I think you would have everything ready. Would you like to start the process?	啊！我想你應該都準備好了。要開始製作嗎？
+Okay! I believe you would have everything ready. Would you like to start the process?	好！我相信你應該都準備好了。要開始製作嗎？
+Okay! I believe you would have everything ready. Shall we begin the process?	好！我相信你應該都準備好了。我們開始製作吧？
+Okay! I believe you would have everything prepared. Would you like to start the process?	好！我相信你應該都準備好了。要開始製作嗎？
+Hmmm. Not enough...	嗯。不夠……
+I don't think I'll be able to make the color you want with those materials. Why don't you go get some more materials...?	用這些材料，我想我做不出你想要的顏色。何不再去多找一些材料……？
+Hmm... It came out pretty well. A very rich color. Of course I'll be trying harder to make a more charming color...	嗯……做得相當不錯。顏色非常飽滿。當然，我會更努力做出更迷人的顏色……
+Well, then. Stop by whenever you need more dyes.	那麼，需要更多染料的時候隨時過來吧。
+Eeeehhhh!! What's this?	欸欸欸！！這是怎樣？
+You change your mind now!? So disappointing...	你現在改變主意了！？真令人失望……
+Oh, no! Your hair is damaged. It seems as if you may need professional treatment. Come sit over here, please. Come.	喔，不！你的頭髮受損了。看來你需要專業護理。請過來這邊坐。來。
+Eh!? Oh my! Oh no no no no! Your hair is sooo damaged! It's not good if you leave your hair like this.	欸！？天啊！不不不不！你的頭髮受損得好嚴重！就這樣放著可不行。
+Would you let me treat your hair? Please?	讓我幫你護理頭髮好嗎？拜託？
+Wow! Your hair would be perfect once it's dyed~ How about dying your hair for a change?	哇！你的頭髮染色後一定很完美~要不要換個髮色呢？
+Dye Hair	染髮
+Tips and Information	小提示與資訊
+Yes yes, good choice~	對對，好選擇~
+Well then, this is your chance for a make-over, your chance to blossom in beauty! Choose the color you would like.	那麼，這是你改頭換面、綻放美麗的機會！選擇你想要的顏色吧。
+What do you think? Did you want a different color?	你覺得怎麼樣？想要不同的顏色嗎？
+Okay! Choose the color that you would like.	好！選擇你想要的顏色吧。
+Hmm, I'm sort of disappointed. I wanted to do a better job. But I promise I'll do it better next time. Please come again~	嗯，我有點失望。我本來想做得更好的。不過我保證下次會做得更好。請再來喔~
+Red, please.	紅色，麻煩你。
+Yellow, please.	黃色，麻煩你。
+Violet, please.	紫色，麻煩你。
+Orange, please.	橘色，麻煩你。
+Green, please.	綠色，麻煩你。
+Blue, please.	藍色，麻煩你。
+White, please.	白色，麻煩你。
+Black, please.	黑色，麻煩你。
+Actually, I like my hair as it is.	其實，我喜歡現在的頭髮。
+You must like your hair color~	你一定很喜歡你的髮色吧~
+Eehh~? You're not going to dye your hair? I'm a little sad...	欸~？你不染頭髮嗎？我有點難過……
+Eh? But that's the hair color you already have. Please choose a different color.	欸？可是那就是你現在的髮色呀。請選別的顏色。
+The fee is 1000 zeny. Do you not have enough...?	費用是 1000 zeny。你的錢不夠嗎……？
+When you're feeling down , when you get dumped, when you want to impress someone, or even when you just want to stand out...	當你心情低落時、被甩時、想讓某人刮目相看時，甚至只是想引人注目時……
+For that special place and time, wouldn't you want a hairstyle of your very own? As long as you have the appropriate dyestuffs, I will make your hair look wonderful.	在那個特別的時刻與場合，你難道不想要一個專屬於你的髮型嗎？只要你有合適的染料，我就能讓你的頭髮變得美美的。
+And try not to worry too much about the fee. Acquiring beauty is the same as acquiring everything. Hehe~	也別太擔心費用。獲得美麗就等於獲得一切。嘿嘿~
+* Fees and Information *	* 費用與資訊 *
+- 1 Dyestuffs item of the color of hair you want.	- 1 個你想要的髮色的 Dyestuffs。
+- 1000 zeny fee.	- 1000 zeny 的費用。
+Men or Women...	不論男女……
+Everyone has the right and obligation to be beautiful.	每個人都有變美的權利與義務。
+Eh?! But you need the item '%s' to dye your hair %s...	欸？！可是要把頭髮染成%s，你需要道具「%s」……
+Welcome~~Welcome~~	歡迎~~歡迎~~
+Welcome to the one of the best Hair shop, Veronicas Beauty Saloon!!	歡迎來到最棒的美髮店之一——Veronica 美容沙龍！！
+HoHoHo	呵呵呵
+Come here for new hair, right?	你是來換新髮型的，對吧？
+Look through the Hair Styles.	瀏覽髮型。
+Change Hair Style	變更髮型
+There are 19 Hair Styles, 1~19!!!	共有 19 種髮型，1~19 號！！！
+Which number do you want to look at first?	你想先看哪一號？
+If you want to stop looking, please choose 0.	如果不想看了，請選 0。
+It is very neat feature and comfortable.	這個造型非常俐落又舒適。
+Oh~'Two-Handed Sword Mastery' style!	喔~「Two-Handed Sword Mastery」造型！
+It's style is very similar to one of the famous Swordsman.	這個造型跟某位知名的 Swordsman 很像。
+Oh~'Napalm Beat' style!	喔~「Napalm Beat」造型！
+It makes feeling there is unknown power...	讓人感覺有股未知的力量……
+It will make your mind is very clear.	會讓你的頭腦非常清晰。
+Oh~'Angelus' style!	喔~「Angelus」造型！
+It feels calm your reference.	讓人感覺心平氣和。
+Oh~'Pushcart' style!	喔~「Pushcart」造型！
+This is the style based on motive of string cart..	這是以手推車為靈感的造型..
+Oh~'Envenom' style!	喔~「Envenom」造型！
+It makes feel addicting into something..	讓人感覺會對什麼東西上癮..
+Oh~'Bowling Bash' style!	喔~「Bowling Bash」造型！
+Once people sees it, they will fall for it.	大家一看到就會迷上它。
+Oh~'Venom Dust' style!	喔~「Venom Dust」造型！
+It is the style gives feeling deadly charm.	這個造型給人致命魅力的感覺。
+Oh~'Turn Undead' style!	喔~「Turn Undead」造型！
+It gives feeling one attack can make Devils disappear!	讓人感覺一擊就能讓惡魔消失！
+Oh~'Dragnology' style!	喔~「Dragnology」造型！
+This is the style bases on motive of mysterious Dragon...	這是以神秘的龍為靈感的造型……
+Oh~'Mace Mastery' style!	喔~「Mace Mastery」造型！
+It looks very hard and attractive.	看起來非常堅硬又有魅力。
+Oh~'Thunderstorm' style!	喔~「Thunderstorm」造型！
+It feels hit by Thunderstorm!!	感覺像被雷暴擊中一樣！！
+Oh~'Encore' style!	喔~「Encore」造型！
+It is the style make people feels like asking you to sing~	這個造型會讓人想請你唱歌~
+Oh~'Grommtooht' style!	喔~「Grommtooht」造型！
+It feels like you will be picked by hair!	感覺會被抓住頭髮！
+Oh~'Blitz Beat' style!	喔~「Blitz Beat」造型！
+It feels it will attack 5 times...?	感覺會攻擊 5 次……？
+Oh~'Ore Discovery' style!	喔~「Ore Discovery」造型！
+It feels like picking up things while walking.	感覺走路時會撿到東西。
+Oh~'Fire Pillar' style!	喔~「Fire Pillar」造型！
+It has been a great style over the one generation...!	這可是流行了整整一個世代的好造型……！
+Oh~'Guillotine Fist' style!	喔~「Guillotine Fist」造型！
+It feels like betting all at once!!	感覺會一次孤注一擲！！
+It is the style people wants to stroke your hair.	這個造型讓人想摸摸你的頭髮。
+Oh~'Bash' style!	喔~「Bash」造型！
+It feels unrevealed strong power is hidden inside of....	讓人感覺內在隱藏著未顯露的強大力量……
+Oh~'Frost Diver' style!	喔~「Frost Diver」造型！
+It feels cold, but also warm....	感覺很冷，卻也很溫暖……
+Oh~'Arrow Shower' style!	喔~「Arrow Shower」造型！
+It feels very refreshed~	感覺非常清爽~
+Oh~'Heal' style!	喔~「Heal」造型！
+It feels mind in cured.	讓人感覺心靈被治癒了。
+Oh~'Vending' style!	喔~「Vending」造型！
+It seems like making lots of money.	看起來會賺很多錢。
+It makes whomever dash twice.	會讓任何人衝刺兩次。
+Oh~'Gloria' style!	喔~「Gloria」造型！
+Its nobleness and holiness moods are great.	它高貴又神聖的氣息非常棒。
+Oh~'Increase Sp Recovery' style!	喔~「Increase Sp Recovery」造型！
+It makes fell like recovering spirit fully.	讓人感覺精神完全恢復了。
+Oh~'Prepare Potion' style!	喔~「Prepare Potion」造型！
+It feels a wound is healed already.	感覺傷口已經癒合了。
