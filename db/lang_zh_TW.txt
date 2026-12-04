@@ -9159,3 +9159,592 @@ I get some rest. Would you like to join me and listen to the flowing water?	休�
 It's not the greatest feeling if you stay here for too long, but the sound of this water reminds me of home. Did you see the lake by the Icarus Guild? These waters remind me of that place.	在這裡待太久感覺不太好，但這水聲讓我想起家鄉。你看過 Icarus 公會旁邊的湖嗎？這些水讓我想起那個地方。
 ^FF3131DEX^000000 ^3131Ffincreases the damage^000000	^FF3131DEX^000000 ^3131Ff會提升傷害^000000，
 of Archer class weapons that fire arrows. These include ^3131FFBows^000000, ^3131FFInstruments^000000 and ^3131FFWhips^000000.	對象是 Archer 職業射箭的武器。這些武器包括^3131FF弓^000000、^3131FF樂器^000000和^3131FF鞭^000000。
+I haven't talked	我已經好久
+like this in so long.	沒有這樣說話了。
+I'm so tired, I think	我好累，我想
+I'll rest just a little...	我稍微休息一下……
+^3355FFArthail of the Wind	^3355FF風之 Arthail
+has fallen fast asleep.^000000	已經沉沉睡去。^000000
+So peaceful~	好平靜~
+^3355FFThe rhythm of the lapping waters gently eases you into a state of perfect relaxation. The cold, crisp water would feel so refreshing if you dipped your feet into it...^000000	^3355FF水波拍打的節奏溫柔地讓你進入完全放鬆的狀態。如果把腳伸進冰涼清澈的水裡，一定會非常舒服……^000000
+AAAAAAAAAAAAAAAHHHHHHHHHHH!!!!!	啊啊啊啊啊啊啊啊啊啊啊啊！！！！！
+What the--?!	怎麼回事——？！
+That sounds like	那聽起來像是
+screams coming from	從 Prontera 城堡裡
+inside Prontera Castle!	傳出的尖叫聲！
+^3355FFYou try to wake Arthail	^3355FF你試著叫醒 Arthail，
+but he's deeply asleep	但他睡得很沉，
+and won't budge at all.^000000	一動也不動。^000000
+I can't help it then.	那就沒辦法了。
+I'd better go check	我最好自己
+this out on my own.	去看看。
+^333333Zzzzz...^000000	^333333Zzzzz……^000000
+Where did you go?	你去哪裡了？
+I thought you might have been kidnapped since you weren't	我醒來時你不在這裡，
+here when I woke up.	我還以為你被綁架了。
+So everyone said nothing	所以你問起你聽到的尖叫聲時，
+happened when you asked	大家都說什麼事
+about the shrieks you heard?	都沒發生？
+That's really peculiar...	那真的很奇怪……
+Even the Emperium you mentioned earlier. I thought it was supposed to be a rare item, but why is it so easy for so many people to get	就連你剛剛提到的 Emperium 也是。我以為它應該是稀有道具，為什麼這麼多人能這麼輕易地
+one? It's very strange...	得到一個？真的很奇怪……
+Huh. I better investigate this	嗯。我最好再多
+a little more, so I'll stay here to gather more information. For now, you should head back to Payon and let Master Kavaruk know that I'm doing alright.	調查一下，所以我會留在這裡收集更多情報。現在，你應該回 Payon，告訴 Kavaruk 大師我一切安好。
+And one day...	而且總有一天……
+I guess I'll finally	我想我終於
+have a song that I can	會有一首能
+share with you.	和你分享的歌。
+Hearken, all	聽著，所有
+of you who seek	追求
+fame and glory!	名聲與榮耀的人！
+I hold in my hand this ^3131FFEmperium^000000, sign that I am favored by destiny! Brave ones, I bid you, lend me	我手中握著這顆 ^3131FFEmperium^000000，這是命運眷顧我的證明！勇敢的人們，我請求你們，借給我
+your power!	你們的力量！
+Nothing can stop us!	沒有什麼能阻止我們！
+So long as this jewel	只要這顆寶石
+is in my possession,	在我手中，
+those who call themselves	自稱為
+my comrades will never	我同伴的人就永遠
+know the taste of defeat!	不會嘗到失敗的滋味！
+Did you see that	你看到那個
+new guild master?	新的公會會長了嗎？
+Talk about getting	真是在
+on your soapbox!	大放厥詞！
+Doesn't he know that there	他難道不知道現在
+are a lot of famous guilds around nowadays? Why would anyone want	有很多有名的公會嗎？誰會想
+to join his small no-name guild?	加入他那個沒沒無名的小公會？
+Now, if I become a Wizard,	嗯，如果我成為 Wizard，
+I'm going to join the best guild around. Casting spells to help the strongest Knights and the most powerful Priests would make me	我要加入最好的公會。施法幫助最強的 Knight 和最厲害的 Priest，會讓我
+look really cool!	看起來超酷的！
+Bwahahah!	噗哇哈哈！
+Just thinking	光是想到
+about it makes	就讓我
+me so excited!	好興奮！
+The royal family	王室
+is extremely busy	目前
+at the moment, handling	非常忙碌，處理
+our nation's administration.	國家的政務。
+I heard screams	我聽到外面
+from outside! Did	有尖叫聲！是不是
+Ah, there are a few stray cats running around, those Wild Roses, so those noises you heard must have been them. Everything is fine here in the palace.	啊，外面有幾隻流浪貓在亂跑，就是那些 Wild Rose，你聽到的聲音一定是牠們。宮殿裡一切都很好。
+^3355FFThe urgency that the Minister expressed earlier has been	^3355FF部長先前表現出的急迫已經
+replaced with a stone cold feeling of sternness. He probably won't tell you much more information,	被冰冷嚴肅的態度取代。不管你怎麼問，
+no matter how much you ask him.	他大概都不會再透露更多資訊了。
+I hear that	我聽說
+the royal family	王室
+might be in sort of	可能遇到了
+trouble. Is there any	某種麻煩。有什麼
+way I could help?	我能幫忙的嗎？
+You must be mistaken.	你一定是弄錯了。
+The royal family is fine,	王室很好，
+especially since our	特別是我們的
+kingdom is at peace.	王國正處於和平之中。
+Perhaps you've gotten that idea because it's very difficult to meet any member of the royal family. Please understand that they're	也許你會有這種想法，是因為很難見到王室的任何成員。請理解他們
+all very busy trying to serve	都非常忙於為
+the people.	人民服務。
+As a holy servant, I'm sure that you'll find plenty of other people who have need of your help and abilities outside of the palace.	身為神聖的僕人，我相信你在宮殿外會找到很多需要你幫助與能力的人。
+Contact the	聯絡
+Hurry, this is urgent!	快點，這很緊急！
+I doubt that you're here to change to the Monk job, but may I help you with something? Perhaps you're here for a confession?	我想你不是來轉職為 Monk 的，不過有什麼我能幫你的嗎？也許你是來告解的？
+Hm? Work related to the Palace? Yes, I'm in charge of that area. So how may I help you?	嗯？與宮殿相關的工作？是的，那方面由我負責。有什麼我能幫你的嗎？
+Has something happened to the Kingdom?	王國發生了什麼事嗎？
+Of course not!	當然沒有！
+The king and I regularly write to each other, but I haven't heard of anything in particular. Please don't worry yourself.	國王和我定期通信，但我沒聽說什麼特別的事。請別擔心。
+Good luck on	祝你
+your journeys,	旅途順利，
+...Now, I have something to think about. Please visit me later, young sheep..	……現在，我有些事要想想。請改天再來找我，年輕的羔羊..
+~sign reads...~	~告示牌上寫著……~
+Greetings!! This is the Geffen Magic Academy.  Come in if you have an interest in all things magic!	歡迎！！這裡是 Geffen 魔法學院。如果你對魔法的一切有興趣，請進！
+ready yet.	還沒準備好。
+Come back after	多加訓練後
+you've trained more.	再回來吧。
+Be more confident in your job.	對你的職業更有自信一點。
+Sometimes other jobs may seem	有時其他職業看起來
+better but take a look back at yourself	比較好，但回頭多看看
+a little more. You should regain confidence	自己吧。這樣
+by doing so.	你應該就能重拾自信。
+My training isn't very helpful to those that are already skilled in magic. I'm afraid you'll have to rely on yourself to improve your skills.	我的訓練對已經精通魔法的人沒什麼幫助。恐怕你得靠自己提升技能了。
+I'm Mana, a trainer in charge of those who have justed joined the Mage Guild.	我是 Mana，負責剛加入魔法師公會的人的訓練師。
+I've only been doing this job for a little while, but I'm here to help you if you want to learn more about the Mage job.	我做這份工作才不久，但如果你想多了解 Mage 這個職業，我會在這裡幫你。
+Will you teach me?	你會教我嗎？
+Perhaps later...	也許晚點吧……
+that should be fine.	那也沒關係。
+I look forward to	期待
+meeting you again~	再見到你~
+And don't worry,	還有別擔心，
+Everyone is a beginner	每個人都曾經
+at one point or another.	是初學者。
+You can only get better!	你只會越來越好！
+shall we start	那我們從
+with the basics then?	基礎開始吧？
+Instead of raw physical strength, Mages use the power of the elements: ^ff0000Fire^000000, ^5C4033Earth^000000, ^93DB70Wind^000000, ^0000FFWater^000000. Mages even have ^CFB53BGhost^000000 property spells.	Mage 使用的不是單純的體力，而是元素的力量：^ff0000火^000000、^5C4033地^000000、^93DB70風^000000、^0000FF水^000000。Mage 甚至有^CFB53B念^000000屬性的法術。
+Now, if an enemy has an elemental property, it will be able to resist some elements and suspectible to others.	那麼，如果敵人有元素屬性，牠就能抵抗某些元素，並對其他元素較為脆弱。
+^FF0000Fire^000000 is strong against Earth but weak against Water.  Now, ^5C4033Earth^000000 is strong against Wind, but weak against Fire.	^FF0000火^000000剋地，但怕水。而^5C4033地^000000剋風，但怕火。
+^0000FFWater^000000 is strong against Fire but weak against Wind. And finally, ^93DB70Wind^000000 is strong against Water but weak against Earth.	^0000FF水^000000剋火，但怕風。最後，^93DB70風^000000剋水，但怕地。
+Was I talking too much?	我說太多了嗎？
+Let's take a break and continue later. I'm still new to this, so I'm a little bushed~!	我們休息一下，等會兒再繼續吧。我還是新手，所以有點累了~！
+to continue our	要繼續我們
+discussion on the elements?	關於元素的討論嗎？
+Remember that each monster has an elemental property and that each property has a level. Understanding the elements will help you win battles.	記住，每隻怪物都有元素屬性，而每種屬性都有等級。了解元素能幫助你贏得戰鬥。
+In other words, even the same properties	換句話說，即使是相同的屬性
+have different features that must be considered.	也有必須考慮的不同特徵。
+I will explain the properties now.	現在我來說明各種屬性。
+^ff0000Fire^000000	^ff0000火^000000
+^5C4033Earth^000000	^5C4033地^000000
+^93DB70Wind^000000	^93DB70風^000000
+^0000FFWater^000000	^0000FF水^000000
+^CFB53BGhost^000000	^CFB53B念^000000
+In general, monsters that have the '^ff0000Fire^000000'	一般來說，有「^ff0000火^000000」
+property have strong attacks.	屬性的怪物攻擊力很強。
+Therefore, Mages who are generally physically weaker.	因此，對一般體質較弱的 Mage 來說，
+Even the slightest hit can be critical.	就算是最輕微的攻擊都可能致命。
+The skills with a '^ff0000fire^000000' property	「^ff0000火^000000」屬性的技能
+are 'Sight', 'Fire Bolt' 'Fire Wall'	有「Sight」、「Fire Bolt」、「Fire Wall」
+and 'Fire Ball'.	和「Fire Ball」。
+When fighting '^ff0000fire^000000' property monsters	和「^ff0000火^000000」屬性怪物戰鬥時
+...Usually when alone?	……通常是單獨的時候？
+Use 'Frost Diver' to freeze the monster first.	先用「Frost Diver」冰凍怪物。
+If you fight '^ff0000fire^000000' with '^ff0000fire^000000'	如果用「^ff0000火^000000」攻擊「^ff0000火^000000」
+it will do little or no damage at all.	幾乎或完全不會造成傷害。
+The most distinctive of the '^ff0000fire^000000' property	「^ff0000火^000000」屬性中最有特色的
+skills is 'Fire Wall'. It can be used	技能是「Fire Wall」。它在一個畫面中
+up to 3 times in one screen.	最多可以使用 3 次。
+The 'Fire Wall' remains on the ground	「Fire Wall」會留在地面上，
+and any monster that runs into it will	任何撞上它的怪物都會
+be damaged. The monster then moves away	受到傷害。然後怪物會往
+in the opposite direction from which	牠接近時的反方向
+they approached.	移開。
+But 'Undead' monsters are only injured	不過「Undead」怪物只會受到
+slightly and still move in the same	輕微傷害，而且仍會往同一個
+direction so beware.	方向移動，所以要小心。
+Usually, '^5C4033Earth^000000' property monsters	通常，「^5C4033地^000000」屬性的怪物
+have good targeting. So no matter how	命中率很高。所以不管
+how high your dodge rate is, even Mages	你的迴避率多高，就算是 Mage
+have a hard time avoiding the attacks.	也很難閃過攻擊。
+'^5C4033Earth^000000'property spells include	「^5C4033地^000000」屬性的法術包括
+'Stone Curse' but it is hard to	「Stone Curse」，不過很難
+classify it as '^5C4033Earth^000000' but for now	把它歸類為「^5C4033地^000000」，現在
+we'll leave it as is.	我們就先這樣歸類。
+'^5C4033Earth^000000' property monsters are	「^5C4033地^000000」屬性的怪物
+generally weak against 'Fire Wall'.	一般都怕「Fire Wall」。
+'^5C4033Earth^000000' is weak against '^ff0000fire^000000'	「^5C4033地^000000」怕「^ff0000火^000000」
+so 'Fire Wall' stops the monster and	所以「Fire Wall」能擋住怪物並
+does damage.	造成傷害。
+In the same way '^ff0000fire^000000' property spells	同樣地，「^ff0000火^000000」屬性的法術
+such as 'Fire Ball' or 'Fire Bolt' can	像是「Fire Ball」或「Fire Bolt」也
+be used to do damage the monsters also.	能用來傷害怪物。
+Oh..and	喔..還有
+When you 'Stone Curse' a monster	當你對怪物使用「Stone Curse」時，
+the monster becomes of '^5C4033earth^000000' property.	怪物會變成「^5C4033地^000000」屬性。
+If you use this point very well, you can do	如果你好好運用這一點，就能
+much more damange when battling.	在戰鬥中造成更多傷害。
+Generally '^93DB70wind^000000' property monsters	一般「^93DB70風^000000」屬性的怪物
+avoid attacks very well.	非常會閃避攻擊。
+But Mages never really attack directly	不過 Mage 從不直接攻擊，
+so there is no need to worry about	所以不需要擔心
+this aspect.	這一點。
+But '^93DB70wind^000000' property monsters	不過「^93DB70風^000000」屬性的怪物
+are swift, so you must be careful when attacking.	動作迅速，所以攻擊時一定要小心。
+'^93DB70Wind^000000' property skills include	「^93DB70風^000000」屬性的技能包括
+'Lightning Bolt' and 'Thunder Storm'.	「Lightning Bolt」和「Thunder Storm」。
+When attacking '^93DB70wind^000000' property monsters	攻擊「^93DB70風^000000」屬性的怪物時
+it is good to use '^5C4033earth^000000' property skills.	使用「^5C4033地^000000」屬性的技能比較好。
+But while Wizards do have teh ability to do quite	不過雖然 Wizard 有能力造成
+some damage, Mages do not yet have the power to	相當的傷害，但 Mage 還沒有
+'attack with an ^5C4033earth^000000' property skill.	「使用^5C4033地^000000」屬性技能攻擊的力量。
+So it is good to use a '^ff0000fire^000000' element	所以使用「^ff0000火^000000」屬性的
+skill. '^93DB70Wind^000000' property or	技能比較好。「^93DB70風^000000」屬性或
+'^0000FFwater^000000' property skills do little	「^0000FF水^000000」屬性的技能對
+or no damage to '^93DB70wind^000000' property monsters.	「^93DB70風^000000」屬性的怪物幾乎或完全沒有傷害。
+'^0000FFWater^000000' property monsters have	「^0000FF水^000000」屬性的怪物
+strong health. When battling such monsters	生命力很強。和這種怪物戰鬥
+it usually takes longer than others.	通常比和其他怪物花更久的時間。
+But '^0000FFwater^000000' property monsters are	不過「^0000FF水^000000」屬性的怪物
+affected more by level then monsters of other	受屬性等級的影響比其他
+properties.	屬性的怪物更大。
+In other words a monster that is level 2 of the '^93DB70wind^000000'	換句話說，2 級「^93DB70風^000000」
+property gets hit '150' by a '^5C4033earth^000000' property skill,	屬性的怪物被「^5C4033地^000000」屬性技能打中受到「150」，
+a level 2 '^0000FFwater^000000' property monster	而 2 級「^0000FF水^000000」屬性的怪物
+will receive '175' damage from a '^93DB70wind^000000' property skill.	會從「^93DB70風^000000」屬性技能受到「175」的傷害。
+If you use these properties well you should be	如果你好好運用這些屬性，應該
+able to fight '^0000FFwater^000000' property monsters quickly.	就能快速擊敗「^0000FF水^000000」屬性的怪物。
+'^0000FFWater^000000' property skills include 'Cold Bolt'	「^0000FF水^000000」屬性的技能包括「Cold Bolt」
+and 'Frost Driver'.	和「Frost Driver」。
+'^ff0000Fire^000000' property monsters are weak against these attacks.	「^ff0000火^000000」屬性的怪物怕這些攻擊。
+Oh, and 'Frost Diver' has a special characteristic.	喔，還有「Frost Diver」有一個特殊的特性。
+When attacking a monster with 'Frost Driver'	用「Frost Driver」攻擊怪物時，
+there is a chance that the monster can be frozen.	有機會冰凍怪物。
+At that time the monster temporarily turns into a	那時怪物會暫時變成
+'^0000FFwater^000000' property.	「^0000FF水^000000」屬性。
+If you use this idea, then it should be easier to	如果你運用這個概念，和怪物
+fight the monsters.	戰鬥應該會更容易。
+Let me explain a little about the '^CFB53Bghost^000000' property.	我來稍微說明一下「^CFB53B念^000000」屬性。
+There aren't many '^CFB53Bghost^000000' property monsters	「^CFB53B念^000000」屬性的怪物不多，
+so it is a bit tedious.	所以有點麻煩。
+'^CFB53BGhost^000000' property magic includes	「^CFB53B念^000000」屬性的魔法包括
+'Napalm Beat' and 'Soul Strike' and also	「Napalm Beat」和「Soul Strike」，還有
+the hard to classify 'Safety Wall'.	難以歸類的「Safety Wall」。
+The first two are very useful when attacking '^CFB53Bghost^000000' property	前兩者在攻擊「^CFB53B念^000000」屬性
+monsters, but if the monster has no property, 	怪物時非常有用，但如果怪物沒有屬性，
+the skills may not do any damage whatsoever.	這些技能可能完全無法造成傷害。
+So be careful when you choose to use them.	所以選擇使用它們時要小心。
+Mmm.. and 'Safety Wall' is a slightly different	嗯..而「Safety Wall」是有點不同的
+skill. It makes a are surrounded by a wall where	技能。它會形成一個被牆包圍的區域，
+one person can enter and be protected from 	讓一個人進入並免受
+close physical attacks.	近距離的物理攻擊。
+But it cannot protect you from distant	不過它無法保護你免受遠距離
+attacks or strong monster's property attacks	攻擊或強大怪物的屬性攻擊，
+so be careful when using the skill.	所以使用這個技能時要小心。
+I'm a li~~~ ttle busy too so I can't explain it several times.	我也有點~~~忙，所以沒辦法解釋好幾次。
+So listen carefully until you have absorbed all the	所以這次要仔細聽，直到你吸收所有的
+information this time.	資訊為止。
+Then the explanation..	那麼說明..
+Quit for sure.	一定要結束。
+I'll move onto the next subject then.	那我就進入下一個主題了。
+Do you understand the concept of properties now?	你現在了解屬性的概念了嗎？
+It may be a bit confusing, but over time	也許有點混亂，但隨著時間
+you should be able to get the hang of it.	你應該就能掌握訣竅。
+Now I will explain about magic and skills.	現在我來說明魔法與技能。
+I'll first explain the basic skills.	我先說明基本技能。
+'Fire Bolt' 'Cold Bolt'	「Fire Bolt」「Cold Bolt」
+'Lightning Bolt' 'Napalm Beat'	「Lightning Bolt」「Napalm Beat」
+These are the four basic ones.	這四個是基本的技能。
+These can damage one opponent or monster.	它們能傷害一個對手或怪物。
+Most of the other skills require the	大多數其他技能都需要
+knowledge of these basic skills first.	先學會這些基本技能。
+'Fire Bolt' has the '^ff0000fire^000000' property,	「Fire Bolt」是「^ff0000火^000000」屬性，
+'Cold Bolt' has the '^0000FFwater^000000' property,	「Cold Bolt」是「^0000FF水^000000」屬性，
+Lightning Bolt' has the '^93DB70wind^000000' property,	「Lightning Bolt」是「^93DB70風^000000」屬性，
+and 'Napalm Beat' has the '^CFB53Bghost^000000' property.	而「Napalm Beat」是「^CFB53B念^000000」屬性。
+The damage that these skills can do	這些技能能造成的傷害
+grows as the level of gets higher.	會隨著等級提高而增加。
+And there are some other basic skills	還有其他一些基本技能，
+such as 'Sight', 'Stone Curse' and	像是「Sight」、「Stone Curse」和
+'Increase SP Recovery'.	「Increase SP Recovery」。
+'Sight' reveals hidden enemies but the	「Sight」能讓隱藏的敵人現形，但
+range is not that great so be careful.	範圍沒有那麼大，所以要小心。
+'Stone Curse', as mentioned before can	「Stone Curse」如前面所說，能以
+curse a target with a certain chance.	一定機率詛咒目標。
+But be aware that you need a 'Red Gemstone'	不過要注意，這個技能需要
+for the skill to work.	「Red Gemstone」才能發動。
+Opponents that are cursed with 'Stone Curse'	被「Stone Curse」詛咒的對手
+become '^5C4033earth^000000' properties.	會變成「^5C4033地^000000」屬性。
+And a cursed enemy can't move on its	而且被詛咒的敵人無法
+own free will.	自由行動。
+'Increase SP Recovery' is sort of hard	「Increase SP Recovery」很難
+to call a magic skill. It increases the	稱作魔法技能。它會增加
+amount of SP you recover when sitting	你坐下休息時
+down to rest.	恢復的 SP 量。
+So it will reduce the time you need to	所以它會減少你需要
+sit and rest. It doesn't help you directly	坐下休息的時間。它在戰鬥時
+when battling, but makes things a lot easier.	沒有直接的幫助，但能讓事情輕鬆許多。
+This should be enough explaining about the	基本技能的說明
+basic skills. Now before we move onto the	應該就夠了。現在在我們進入
+higher level skills, here is an assignment	更高階的技能之前，這裡有一個作業
+for you. Hoho..	要給你。呵呵..
+If you go north of here, Geffen, there is	從這裡 Geffen 往北走，有一座
+a big bridge and monsters called a 'Pupa'.	大橋和叫做「Pupa」的怪物。
+They don't move and do not attack when	牠們不會移動，被攻擊時
+attacked.	也不會反擊。
+Attack these 'Pupa' and gather 10 'Chrysalis'.	攻擊這些「Pupa」，收集 10 個「Chrysalis」。
+Be careful because these 'Pupa' may turn	要小心，因為這些「Pupa」可能會變成
+into a 'Creamy'.	「Creamy」。
+It may be hard for you to fight a 'Creamy' yet	你現在可能還很難對付「Creamy」，
+so if the 'Pupa' is acting weird be extra careful.	所以如果「Pupa」舉止怪異，要格外小心。
+Not quite enough.	還不太夠。
+Come back when you have gathered some more.	等你收集多一點再回來吧。
+This is a bonus.	這是額外獎勵。
+You need a little bit more.	你還需要再多一點。
+You can do it!	你做得到的！
+'10 ^ff0000Chrysalis^000000', ok?	「10 個 ^ff0000Chrysalis^000000」，好嗎？
+Now shall we discuss the more advanced skills?	那麼我們來討論更進階的技能吧？
+'Soul Strike' is a '^CFB53Bghost^000000' property	「Soul Strike」是「^CFB53B念^000000」屬性的
+skill. Once you have leared a certain amount of	技能。學會一定程度的
+'Napalm Beat' you can learn it as well.	「Napalm Beat」後也能學它。
+When you train more the power of your	訓練越多，你的
+'Soul Strike' will become stronger and 	「Soul Strike」威力就越強，
+you will be able to cast it faster.	施放得也越快。
+'Safety Wall' can be learned after you have 	訓練一定程度的「Napalm Beat」
+trained a certain amount of 'Napalm Beat'	和「Soul Strike」後，
+and 'Soul Strike'. As mentioned before, it	就能學「Safety Wall」。如前面所說，它
+blocks most close range attacks.	能擋住大多數近距離攻擊。
+But it does not block infinitely.  It will only	不過它不能無限阻擋。它只會
+provide a shield for a certain amount of	在一定的攻擊次數與時間內
+attacks and time. Of course this varies	提供保護。當然這會
+depending on how much you train.	依你訓練的程度而有所不同。
+'Fire Ball' is a '^ff0000fire^000000' property skill	「Fire Ball」是「^ff0000火^000000」屬性技能，
+and can be learned after a certain amount of 'Fire Bolt'.	學會一定程度的「Fire Bolt」後就能學。
+If 'Fire Bolt' attacks one opponent 'Fire Ball'	如果說「Fire Bolt」攻擊一個對手，「Fire Ball」
+attacks several within a certain range.	則攻擊一定範圍內的好幾個對手。
+'Frost Diver' is a '^0000FFwater^000000' property	「Frost Diver」是「^0000FF水^000000」屬性的
+skill and can learned after training with 'Cold Bolt'	技能，訓練「Cold Bolt」後就能學。
+While it can damage the opponent, the main	雖然它能傷害對手，但主要
+purpose is to freeze the enemy.	目的是冰凍敵人。
+Enemies hit by 'Frost Diver' will be damaged	被「Frost Diver」打中的敵人會受到傷害，
+and freeze at the same time by a certain	同時有一定的
+amount of chance.	機率被冰凍。
+When the enemy is frozen it will change to	敵人被冰凍時，會變成
+have the '^0000FFwater^000000' property.	「^0000FF水^000000」屬性。
+The amount of damage and chance to be	造成的傷害和被冰凍的
+frozen increases the more you train.	機率會隨著訓練而增加。
+'Thunderstorm' is a '^93DB70wind^000000' property	「Thunderstorm」是「^93DB70風^000000」屬性的
+skill and can be learned after training 'Lightning Bolt'.	技能，訓練「Lightning Bolt」後就能學。
+While 'Lightning Bolt' attacks one particular	「Lightning Bolt」攻擊特定的一個
+enemy, 'Thunderstorm' attacks all enemies	敵人，而「Thunderstorm」會攻擊
+within a certain range. It is somewhat similar	一定範圍內的所有敵人。有點類似
+to how 'Fire Ball' works.	「Fire Ball」的運作方式。
+'Fire Wall' is a '^ff0000fire^000000' property	「Fire Wall」是「^ff0000火^000000」屬性的
+skill that can be learned after training 'Fire Ball'	技能，訓練「Fire Ball」
+and 'Sight'.	和「Sight」後就能學。
+'Fire Wall' works differently from the	「Fire Wall」的運作方式和
+the other skills. While other skills attack	其他技能不同。其他技能攻擊
+one particular opponent, 'Fire Wall'	特定的一個對手，而「Fire Wall」
+targets an area.	瞄準的是一個區域。
+So it is like....	所以就像……
+     opponent	     對手
+          me	          我
+The target is not the enemy but rather the	目標不是敵人，而是
+space between yourself and the enemy.	你和敵人之間的空間
+or the floor. You can use it to make a 	或地面。你可以用它在
+'Fire Wall' between yourself and the enemy	你和敵人之間製造「Fire Wall」，
+and block its path.	擋住牠的去路。
+During that time, you can go ahead and use	在那段時間，你就可以安全地使用
+a skill that will cause more damage safely.	能造成更多傷害的技能。
+Depending on how you use 'Fire Wall'	依「Fire Wall」的使用方式，
+it can be very powerful.	它可以非常強大。
+'Energy Coat' is mmm.....	「Energy Coat」嘛，嗯……
+a unique skill and cannot be learned	是個獨特的技能，無法用
+in a normal way. You can only learn	一般的方式學習。你只能
+the skill from 'Blizardis' who is at	向在 Mage 轉職處的
+the Mage Job Change Place.	「Blizardis」學習這個技能。
+'Blizardis' will tell you the details.	「Blizardis」會告訴你詳細內容。
+Did you understand the explanation?	你理解這些說明了嗎？
+Mmm....I wanted to give you something more	嗯……我本來想給你更像
+like a mission, but we need more information	任務的東西，但在做其他事之前
+before we do anything else.	我們需要更多情報。
+I'll let you know when we are done.	等我們準備好再通知你。
+Oh and this is a present.	喔，這是禮物。
+Become a great Wizard~	成為一名偉大的 Wizard 吧~
+Oh good, you came.	喔，太好了，你來了。
+There are a lot of strange things going	最近發生了很多
+on these days and we've been short on	奇怪的事，我們一直
+hands. Recently something happened in Morroc.	人手不足。最近 Morroc 發生了一些事。
+So we received a couple requests from the Thief Guild.	所以我們收到了盜賊公會的幾個請求。
+But everyone is out doing work so we're having trouble.	不過大家都出去工作了，所以我們很頭痛。
+If possible, do you think you can go?	如果可以的話，你覺得你能去嗎？
+Of course you will be compensated when you	當然，你回來時會得到
+return and we will give you some things to support you.	報酬，我們也會給你一些東西支援你。
+Hoho..of course...	呵呵..當然……
+I shall send you to Morroc.	我會送你去 Morroc。
+Go meet 'Eirhan' in front of the Morroc Pyramid.	去 Morroc 金字塔前面找「Eirhan」。
+Oh and when you're done, make sure you  come back.	喔，完成後一定要回來。
+Oh well. If you want to help later	喔好吧。如果你之後想幫忙，
+feel free to come back. We're very	隨時歡迎回來。我們最近
+short on hands these days.	非常缺人手。
+But keep up the good work.	不過繼續努力吧。
+I was told ahead of time that you	我已經事先聽說你
+accomplished your mission very	出色地完成了
+well.. hoho.	任務..呵呵。
+It seems like a problemthe two	看來這似乎是秘密活動的兩個
+organizations that are secretly active 	組織
+may have caused.. 	可能引起的問題..
+I thought they were separate....	我以為他們是各自獨立的……
+But it seems the two may have a deeper	但看來兩者的關係可能
+relationship than I had thought.	比我想的更深。
+Any more is out of your range..	再多的事就超出你的範圍了..
+so leave the rest to the guild.	剩下的就交給公會吧。
+Oh, and this is in appreciation	喔，這是感謝你
+for helping the guild.	幫助公會的謝禮。
+I see....	我明白了……
+There is something going on in the Rune	Rune Midgard 王國
+Midgard kingdom for sure. That is why our	一定發生了什麼事。所以我們
+guild is busy as well.	公會也很忙。
+Keep up with the good work please.	請繼續努力。
+Ah..and 'Eirhan' is doing well also, right?	啊..「Eirhan」也過得很好，對吧？
+Hoho...	呵呵……
+You seemed to have trained very well.	你似乎訓練得非常好。
+There is nothing much I can teach you.	我沒有什麼能教你的了。
+You must seek your own ways of training now.	現在你必須尋找自己的訓練方式。
+There are traces of poison used in a battle. You can sense its power and decide that it would be safer not to get too close to it.^000000	有戰鬥中使用過毒的痕跡。你感覺到它的威力，決定最好別靠太近。^000000
+The traces lead to the east. There is one peculiar footstep amongst them all that caugh my attention. Seems like the one of the person being pursued.	痕跡通往東方。在所有痕跡中，有一個奇特的腳印引起了我的注意。似乎是被追的人留下的。
+The traces lead to the east. There is one peculiar footstep amongst them all that caugh my attention. Seems like the one of the people being chased.	痕跡通往東方。在所有痕跡中，有一個奇特的腳印引起了我的注意。似乎是被追捕者之一留下的。
+There are traces of several who have went by.	有好幾個人經過的痕跡。
+The footsteps of the one being chased after is rather peculiar. It almost seems as if it was left on purpose.	被追的人的腳印相當奇特。幾乎像是故意留下的。
+The footsteps of the one being chased after is rather peculiar. It almost seems like it was left on purpose.	被追的人的腳印相當奇特。幾乎像是故意留下的。
+Another peculiar trace has been added. Unlike the others, it is small and clear, It seems like another has joined in.	又多了一道奇特的痕跡。和其他的不同，它小而清晰，似乎又有一個人加入了。
+Another peculiar trace has been added.	又多了一道奇特的痕跡。
+Unlike the others, it is small and clear.	和其他的不同，它小而清晰。
+It seems like another has joined in.	似乎又有一個人加入了。
+The traces are divided into ones from the East	痕跡從東方而來，
+split into North and South.	分成了北方和南方。
+The poison has gotten weaker. After investigating the scene where the poison has cleared I see a piece of cloth.	毒變弱了。調查毒已散去的現場後，我看到一塊布。
+The cloth drenched in blood has strange letters on it. It could be a good clue.	那塊浸滿血的布上有奇怪的文字。這可能是個好線索。
+It would be faster to follow the traces than investigate this scene.	追蹤痕跡會比調查這個現場更快。
+Can't find anything else. Only the traces split into two remain.	找不到其他東西了。只剩下分成兩路的痕跡。
+The traces from the east split into	從東方來的痕跡分成了
+the north and south.	北方和南方。
+The poison got weaker after using the potion.	使用藥水後毒變弱了。
+After investigating the scene where the poison	調查毒
+is cleared I see a piece of cloth.	已散去的現場後，我看到一塊布。
+The cloth drenched in blood has strange	那塊浸滿血的布上有奇怪的
+letters on it. It could be a good clue.	文字。這可能是個好線索。
+It would be faster to follow the traces rather	追蹤痕跡會比
+than investigating this scene.	調查這個現場更快。
+Can't find anything else.	找不到其他東西了。
+Only the traces split into two remain.	只剩下分成兩路的痕跡。
+Many of the traces are connected. They seemed to have stopped here for a while, but headed north.	許多痕跡相連在一起。他們似乎在這裡停留了一陣子，然後往北走了。
+Many of the traces are connected. They seemed to have stopped here for a while, but then headed north.	許多痕跡相連在一起。他們似乎在這裡停留了一陣子，然後才往北走。
+There are traces of about two people that stopped by.	有大約兩個人停留過的痕跡。
+There seem to be traces of approximately two people that stopped by.	似乎有大約兩個人停留過的痕跡。
+There are some traces, but I can't tell what they are.	有一些痕跡，但我看不出是什麼。
+There are traces leading to the east.	有通往東方的痕跡。
+Traces lead to the east.	痕跡通往東方。
+Hello stranger.	你好，陌生人。
+I wish I could	我真希望能
+offer you help	在你的冒險中
+on your adventures...	給你幫助……
+However, what I have to teach would only benefit Merchants. Trading and monkey making are my areas of expertise. If you have any Merchant friends, send them to me.	不過，我能教的東西只對 Merchant 有幫助。交易和賺錢是我的專長。如果你有 Merchant 朋友，就叫他們來找我。
+Technically, yes, you're a Merchant, but I know an expert when I see one. You've been through the Merchant life before, I can tell!	嚴格來說，是的，你是 Merchant，但我一看就知道你是專家。你以前就經歷過 Merchant 的生活了，我看得出來！
+We can't even begin	我們甚至無法
+to fathom the number	想像這個廣闊的
+of markets and people	世界上
+out there in this wide,	有多少市場
+wide world of ours.	和人。
+All of them are possible customers and business partners. Of course, it'll be up to you to meet them.	他們都可能成為顧客和生意夥伴。當然，要靠你自己去認識他們。
+If you can be sincerely kind to everyone that you meet, you'll	如果你能真心善待遇到的每一個人，
+have no problem.	就不會有問題。
+How much have	你對 Vending
+you learned	學了
+about Vending?	多少？
+You've taught yourself well. Here, you've earned this little reward~	你自學得很好。來，這是你應得的小獎勵~
+Oh, I see that you're very serious about being a Merchant. I'm proud that you've managed to master this skill! Here, you deserve this reward!	喔，看來你對當 Merchant 非常認真。我很驕傲你能精通這個技能！來，你值得這份獎勵！
+Haven't learned Level 4 Vending yet, huh? Just keep in mind that being able to vend things is one	還沒學會 4 級 Vending，是嗎？記住，能夠販賣東西是
+of the defining characteristics of being a Merchant!	Merchant 的決定性特徵之一！
+I believe it's time	我想是時候
+for my final lecture.	上我的最後一堂課了。
+I'll discuss the definitive	我要說明 Merchant 最具代表性的
+skill of the Merchant: ^871F78Vending^000000. Please listen carefully.	技能：^871F78Vending^000000。請仔細聽。
+The Vending skill is an active skill which allows you to open your own shop where you stand. Vending allows you to do real business with other people.	Vending 技能是主動技能，能讓你在站立的地方開設自己的商店。Vending 讓你能和其他人做真正的生意。
+However, you can only vend items that are stored in your PushCart, so you'll need one of those. The maximum price you can set for	不過，你只能販賣放在手推車裡的道具，所以你需要一台。每樣道具
+each item is 10 million Zeny.	能設定的最高價格是一千萬 Zeny。
+Basically, you've got to learn the Push Cart skill first before you can learn the Vending skill.	基本上，你必須先學會 Push Cart 技能才能學 Vending 技能。
+The higher the level of the Vending skill, the more items you can vend at one time. Vending is mastered at Skill Level 10.	Vending 技能的等級越高，你一次能販賣的道具就越多。Vending 在技能等級 10 時精通。
+Level 1 Vending allows you	1 級 Vending 讓你
+to vend a total of 3 items at one time. Each time you level up the Vending skill, the total number of items you can vend will	一次總共能販賣 3 樣道具。每提升一級 Vending 技能，能販賣的道具總數就會
+increase by one.	增加一樣。
+But I see that you must already know that, huh? Well, seeing as you're so clever, I think you've earned this little prize~	不過看來你早就知道了，對吧？嗯，既然你這麼聰明，我想你應得這份小獎品~
+But it looks like I just put my foot in my mouth. I'm sorry, I didn't notice that you already mastered the Vending skill...	不過看來我說錯話了。抱歉，我沒注意到你已經精通了 Vending 技能……
+You're such an	你真是個
+excellent student!	優秀的學生！
+Please, take this	請收下這份
+little reward for	小獎勵，作為
+all your efforts~	你所有努力的回報~
+For your final assignment, I will ask you to learn the Vending skill up to Skill Level 4. Of course, once you do, I'll give you a little reward. I'll be waiting, so do your best~	你的最後作業，我要你把 Vending 技能學到技能等級 4。當然，做到之後我會給你一點獎勵。我會等你的，加油~
+learned Push Cart up	把 Push Cart 學到
+to Level 4 like I asked?	4 級了嗎，照我說的？
+You've been a very	你是個非常
+cooperative student.	合作的學生。
+You deserve a little	你的努力值得
+reward for your effort~	一點獎勵~
+You've actually went above and beyond mastered the Push Cart skill. Great work!	你竟然超越要求，精通了 Push Cart 技能。做得好！
+Still not there, huh?	還沒達到，是嗎？
+Well, remember that you need	嗯，記住你需要
+Level 5 Increase Weight Limit before you can learn the Push	5 級的 Increase Weight Limit 才能學 Push
+Cart skill. I hope that helps.	Cart 技能。希望這有幫助。
+Now to talk about	現在來談談
+^871F78Push Cart^000000. First off, you need to know Level 5 Increase Weight Limit before you can even learn the Push Cart skill.	^871F78Push Cart^000000。首先，你必須先學會 5 級 Increase Weight Limit 才能學 Push Cart 技能。
+Push Cart can be mastered at	Push Cart 在
+Skill Level 10. This skill allows you to carry a Push Cart with you. You can carry a maximum of 100 different kinds of items that weigh less than 8,000.	技能等級 10 時精通。這個技能讓你能帶著手推車。你最多可以攜帶 100 種、總重量低於 8,000 的道具。
+As you can see, this skill is an advanced form of the Increase Weight Limit skill. You can procure a PushCart from most Kafra Ladies for a certain fee.	如你所見，這個技能是 Increase Weight Limit 技能的進階版。你可以支付一定的費用向大多數 Kafra 小姐租借手推車。
+Once you have rented a Cart, you can hold on to it so long as you don't take it off. The disadvantage to using a PushCart is that your movement speed is reduced to	租到手推車後，只要你不把它卸下，就能一直留著。使用手推車的缺點是你的移動速度會降到
+almost half! Horrible, isn't it?	幾乎一半！很糟糕吧？
+Fortunately, when you increase	幸好，當你提升
+the level of the Push Cart skill, your movement speed will slowly be restored. With Push Cart Level 10, a PushCart won't slow you	Push Cart 技能的等級時，你的移動速度會慢慢恢復。Push Cart 10 級時，手推車完全不會
+down at all!	讓你變慢！
+Ah, and I see that you've been focusing on learning Push Cart. Although you might still have a problem with your movement	啊，看來你一直專注在學 Push Cart。雖然你的移動
+speed, it shouldn't be a big deal.	速度可能還有點問題，但應該沒什麼大不了的。
+Wonderful! You've already	太棒了！你已經
+mastered the Push Cart skill.	精通了 Push Cart 技能。
+You truly deserve a little bit of a reward~	你真的值得一點獎勵~
+For now, why don't	現在，何不
+you learn the Push Cart	把 Push Cart
+skill up to Level 4? Once	技能學到 4 級呢？
+you do that, I can go on to	做到之後，我就可以
+my next lecture.	上下一堂課。
+How is it going	學習
+I can tell that	我看得出
+you've done just	你完全
+as I asked. Please,	照我說的做了。請
+take this little reward~	收下這份小獎勵~
+You actually	你真的
+mastered Over Charge?	精通了 Over Charge？
+Most impressive! You deserve a small reward for your work!	太令人佩服了！你的努力值得一份小獎勵！
+Mm? You haven't	嗯？你還沒把
+learned Over Charge	Over Charge 學到
+up to Skill Level 4 yet?	技能等級 4 嗎？
+There's no rush, but I won't be able to lecture on anything until you finish this little task.	不急，不過在你完成這個小任務之前，我沒辦法上任何課。
+Ah, ready to	啊，已經準備好
+learn already,	要學了，
+are you? Alright,	是嗎？好，
+let me tell you	讓我告訴你
+about ^871F78Over Charge^000000.	^871F78Over Charge^000000 的事。
+Like Discount, Over Charge is a Passive skill that can be mastered at Skill Level 10. Therefore, it doesn't require SP to use it.	和 Discount 一樣，Over Charge 是在技能等級 10 時精通的被動技能。因此，使用它不需要 SP。
+Over Charge allows you to sell items to NPC shops for more Zeny. The higher your Over Charge Skill Level, the more Zeny you'll receive for items sold to NPCs.	Over Charge 讓你能以更多的 Zeny 把道具賣給 NPC 商店。Over Charge 的技能等級越高，賣給 NPC 的道具就能拿到越多 Zeny。
+Ah, you've already learned Level 4 Over Charge. Perfect! Let me give you a little reward~	啊，你已經學會 4 級 Over Charge 了。太完美了！讓我給你一點獎勵~
+Amazing! You've already mastered the Over Charge skill! You must have wanted this reward badly~	太驚人了！你已經精通了 Over Charge 技能！你一定很想要這份獎勵~
+Personally, I think you should learn this skill for sure! For your next assignment, learn Over Charge up to Level 4. It shouldn't be too difficult to do.	我個人認為你一定要學這個技能！你的下一個作業，把 Over Charge 學到 4 級。應該不會太難。
+Once you do that,	做到之後，
+we can talk about	我們就可以談
+more advanced stuff.	更進階的東西。
+Do your best~	加油~
+Red Potions. Now,	Red Potion。那麼，
+how much did you	這些你
+pay for these...?	付了多少錢……？
+It looks like...	看起來……
+You were scammed!	你被騙了！
+D-don't worry, though,	別、別擔心，
+I won't tell anybody.	我不會告訴任何人的。
+Oh well, it happens even to the best of us. Just think of this as an invaluable learning experience.	喔好吧，就算是高手也會遇到這種事。就把這當作寶貴的學習經驗吧。
+Now, why don't you go to Prontera and try to buy 10 Red Potions from an NPC for the cheapest price again?	現在，何不去 Prontera，再試著用最便宜的價格向 NPC 買 10 瓶 Red Potion 呢？
+Red Potions. Ah, it seems you researched the market and bought the cheapest ones! Great work!	Red Potion。啊，看來你研究了市場，買到最便宜的了！做得好！
+Alright, next time, we'll talk about the skill that you can learn after knowing how to Discount:	好，下次我們要談的是學會 Discount 後可以學的技能：
+^871F78Over Charge^000000.	^871F78Over Charge^000000。
+You'll find some NPCs	你會在 Prontera
+selling 10 Red Potions	找到一些販賣
+in Prontera. Your task	10 瓶 Red Potion 的 NPC。你的任務
+is to buy the potions	是用最便宜的價格
+for the cheapest price.	買到藥水。
+First, you'll probably want to research the market price for Red Potions. And always, be careful of scammers and cheats!	首先，你大概會想研究一下 Red Potion 的市價。還有，永遠要小心騙子和奸商！
+I've given it some thought and I've come up with a little challenge for you. Bring me... 10 Red Potions!	我考慮了一下，想出了一個給你的小挑戰。帶給我……10 瓶 Red Potion！
+It's not too hard, but the stipulation I'm adding is that you've got to find the merchant selling Red Potions for the cheapest price.	不算太難，不過我加了一個條件：你得找到 Red Potion 賣得最便宜的商人。
+So first, you'll need to research the market price for Red Potions. Also, be careful of scammers! If the price is too good to be true, it usually is.	所以首先，你需要研究 Red Potion 的市價。還有，小心騙子！如果價格好得難以置信，通常就是假的。
+Ha ha ha, let me make your goal a bit less confusing.  You will need to buy 10 Red Potions from an NPC in Prontera.	哈哈哈，讓我把你的目標說得簡單一點。你需要向 Prontera 的 NPC 買 10 瓶 Red Potion。
+Prontera's a bit far from here, isn't it? I'll just use this Kafra Warp-- Mahnsoo has a bunch for	Prontera 離這裡有點遠，對吧？我就用這個 Kafra 傳送——Mahnsoo 不知為何有一大堆——
+some reason --to send you there right now. Get ready...!	現在就送你過去。準備好……！
+So, how is it going with learning the Discount skill? Like I always say, if you can't make a bargain, you can't be a Merchant!	那麼，學習 Discount 技能進行得如何？就像我常說的，不會討價還價的人當不了 Merchant！
+Ah, you've learned	啊，你已經學會
+how to use the Discount skill	如何好好使用 Discount 技能
+well enough. Good, here's a little reward for your hard work~	了。很好，這是你努力的一點獎勵~
+Not yet, huh?	還沒有，是嗎？
+Well, you should be able to reach that goal soon. After all, it's one of the basics of being a Merchant!	嗯，你應該很快就能達到那個目標。畢竟，這是當 Merchant 的基礎之一！
+Now, I was going	那麼，我本來
+to tell you about	要告訴你
+the Discount skill, right?	Discount 技能的事，對吧？
+The ^871F78Discount^000000 skill allows you to buy items at lower prices from NPC shops. It is a ^871F78Passive Skill^000000 which is always in effect and does not consume SP.	^871F78Discount^000000 技能讓你能用較低的價格向 NPC 商店購買道具。它是一直生效、不消耗 SP 的^871F78被動技能^000000。
+The Discount skill is	Discount 技能在
+mastered at ^871F78Level 10^000000. The higher the skill level, the less you have to pay for items at NPC shops.	^871F78等級 10^000000 時精通。技能等級越高，你在 NPC 商店買道具要付的錢就越少。
+Oooh, good work.	喔喔，做得好。
+raised your Discount	已經把你的 Discount
+to Level 4 already.	提升到 4 級了。
+Here, take this	來，收下這份
+small reward~	小獎勵~
+Alright! Now, in order to become closer towards becoming a true Merchant, I want you to learn the Discount skill up to Level 4.	好！現在，為了更接近成為真正的 Merchant，我要你把 Discount 技能學到 4 級。
+It'd be nicer if you could	如果你能
+master it, but you might be more interested in devoting your time to other skills.	精通它會更好，但你可能更想把時間投入在其他技能上。
+Still, you can't ignore the fact that bargaining is an essential skill for a Merchant! Come back to me when you're ready~	不過，你不能忽視討價還價是 Merchant 必備的技能！準備好時再回來找我~
+Ah, you've come back to learn more. Let's see, what was I going to tell you about... Right, Mammonite!	啊，你回來學更多了。我看看，我本來要告訴你什麼……對了，Mammonite！
+^871F78Mammonite^000000 is a skill that lets you greatly damage targets with Zeny. Money really is power!	^871F78Mammonite^000000 是讓你用 Zeny 對目標造成巨大傷害的技能。金錢真的就是力量！
+The upside is that it inflicts great damage and only uses a little SP. However, the downside is that it will also consume your Zeny!	它的優點是能造成很大的傷害，而且只消耗一點 SP。不過，缺點是它也會消耗你的 Zeny！
+So if you use this skill too often, you might end up bankrupt! So be really careful. Also, as the Skill Level for Mammonite increases, so does the attack strength and Zeny consumption.	所以如果你太常使用這個技能，可能會破產！所以要非常小心。另外，隨著 Mammonite 的技能等級提升，攻擊力和 Zeny 消耗也會增加。
+Ah, I see that you've already tried this skill. How much money have you wasted using Mammonite? Not too much, I hope.	啊，看來你已經試過這個技能了。你用 Mammonite 浪費了多少錢？希望不會太多。
+Well, since you're still green, I feel awfully sorry if you've wasted Zeny. Why don't you take this as compensation?	嗯，既然你還是新手，如果你浪費了 Zeny，我會覺得很過意不去。何不收下這個當作補償？
+Did you learn the	你學會了
