@@ -130557,3 +130557,303 @@ Cool Event Corporation withdrew	Cool Event Corporation відкликала
 their investment into the tower	свої інвестиції в проєкт
 reconstruction project. They	відбудови вежі. Вона
 basically abandoned Rekenber Corporation in the tower effort.	по суті покинула Rekenber Corporation у справі з вежею.
+But well...	Але що ж...
+Shortly after that happened,	Невдовзі після того
+Rekenber Corporation took over	Rekenber Corporation поглинула
+Cool Event Corporation. I mean,	Cool Event Corporation. Тобто
+the company retains its name, but it's a Rekenber company now.	компанія зберегла назву, але тепер це компанія Rekenber.
+It all sounds awfully	Усе це звучить вельми
+shady. Please do me a favor	підозріло. Будь ласка, зробіть ласку
+and don't tell anyone that	й нікому не кажіть, що
+I told you this rumor, okay?	це я розповів вам цю чутку, гаразд?
+^3355FFIt's a peculiar machine	^3355FFЦе дивна машина,
+that emits a strange buzzing	що видає чудне
+hum. After looking closer,	дзижчання. Придивившись,
+you can faintly perceive an	ви ледь помічаєте
+energy barrier surrounding	енергетичний бар'єр довкола
+the machine.^000000	машини.^000000
+^3355FFA mysterious field of	^3355FFЗагадкове поле
+energy seems to surround	енергії, схоже, оточує
+the mechanical device and	механічний пристрій, і
+its power prevents you from	його сила не дає вам
+approaching the machine.^000000	наблизитися до машини.^000000
+Smash the Energy Field	Розбити енергетичне поле
+^3355FFYou smash the energy	^3355FFВи щосили б'єте
+field with your weapon	по енергетичному полю
+using all of your strength,	своєю зброєю,
+but you weren't able to	але не можете
+break down the barrier.	пробити бар'єр.
+You probably need a more	Вам, мабуть, потрібна
+powerful weapon...^000000	могутніша зброя...^000000
+hand, you smash the energy	в руці, ви щосили б'єте по енергетичному
+field with all of your strength. After absorbing the impact, the	полю. Поглинувши удар,
+field fizzles out with a soft,	поле згасає з тихим,
+gentle ''pzzzzzh'' sound.^000000	м'яким звуком ''пш-ш-ш-ш''.^000000
+Investigate Device	Дослідити пристрій
+^3355FFAs you investigate the	^3355FFДосліджуючи
+device, you accidentally	пристрій, ви випадково
+press a button, resulting	натискаєте кнопку, через що
+in a loud beeping noise	лунає гучний писк
+and the activation of	і вмикається
+the monitor screen.^000000	екран монітора.^000000
+Read the Screen	Прочитати екран
+Ignore the Screen	Не зважати на екран
+^426F42I've used the Gate Seal	^426F42Я використав технологію Gate Seal,
+technology to seal the gate	щоб запечатати браму
+and the charm stones. Although	й charm stones. Хоч
+the seals are in place, I can't	печаті на місці, я не можу
+stop worrying that they might	перестати непокоїтися, що вони можуть
+break in the future.^000000	зламатися в майбутньому.^000000
+^426F42I can't relax when a, shall	^426F42Я не можу заспокоїтися, коли, скажімо так,
+I say, particular group covets	певна група жадає
+the charm stones and can easily	charm stones і може легко
+break the seals. To deter them,	зламати печаті. Щоб їх відстрашити,
+I've changed the Gate destination before sealing the Gate.^000000	я змінив пункт призначення Gate, перш ніж запечатати Gate.^000000
+^426F42I didn't check the exact	^426F42Я не перевірив точних
+destination coordinates for	координат призначення
+the Gate after I changed them,	Gate після зміни,
+but the destination gives me	але від того місця мені
+a warm, comforting feeling,	тепло й затишно,
+so it's definitely not hell.^000000	тож це точно не пекло.^000000
+^3355FFYou've read all the	^3355FFВи прочитали весь
+text displayed on the	текст, що з'явився на
+screen. Judging from the	екрані. Судячи зі
+content, there is probably	змісту, мабуть, є ще текст
+more text before and after the	до й після
+section shown on the screen.^000000	показаного на екрані уривка.^000000
+Further Investigate Machine	Далі досліджувати машину
+Finish Investigation	Завершити дослідження
+^3355FFYou have found	^3355FFВи знайшли
+a small key on the	маленький ключ у
+corner of the machine.	кутку машини.
+Just touching this key	Від самого дотику до цього ключа
+gives you a strange feeling.^000000	у вас дивне відчуття.^000000
+^3355FFYou decide to ignore the	^3355FFВи вирішуєте не зважати на
+text displayed on the screen,	текст на екрані
+and immediately discover a	й одразу помічаєте
+small key laid on the corner	маленький ключ у кутку
+of the machine. Just touching	машини. Від самого дотику
+it gives you a strange feeling.^000000	до нього у вас дивне відчуття.^000000
+^3355FFThis device is currently	^3355FFЦей пристрій зараз
+inactivated and not in	вимкнений і не
+operation. However, you	працює. Проте,
+may have use for it later...^000000	можливо, згодом він вам знадобиться...^000000
+^3355FFYou find a number pad	^3355FFВи знаходите цифрову клавіатуру
+underneath the monitor.	під монітором.
+As you press one of the	Коли ви натискаєте одну з
+number keys, you hear a	цифрових клавіш, лунає
+beep as the screen activates.^000000	писк і вмикається екран.^000000
+Please enter a 3 digit	Будь ласка, введіть тризначне
+number. Do not use a	число. Не використовуйте
+single number more than	одну цифру більше
+once or use the number 0.	одного разу й не використовуйте цифру 0.
+Number input	Умову введення
+requirement has	числа
+not been fulfilled.	не виконано.
+Please enter a	Будь ласка, введіть
+3 digit number.	тризначне число.
+Violation of number	Порушення параметрів
+input parameter. The	введення числа. Було
+number 0 has been input,	введено цифру 0
+or a number has been	або якусь цифру
+input more than once.	введено більше одного разу.
+You have input...	Ви ввели...
+Calculating Results...	Обчислення результатів...
+Please wait a moment...	Будь ласка, зачекайте...
+Input number accepted.	Введене число прийнято.
+Access authorized.	Доступ дозволено.
+^3355FFAfter the screen displays	^3355FFПісля того як на екрані з'являється
+the access authorization	повідомлення про дозвіл
+notice, some new text is	доступу, на екрані
+displayed on the screen,	з'являється новий текст,
+and a storage unit slides	а під монітором висувається
+open beneath the monitor.^000000	сховище.^000000
+^426F42That could only mean she	^426F42Це могло означати лише одне: вона
+came here for Satan Morroc.	прийшла сюди по Satan Morroc.
+After I investigated the area,	Дослідивши місцевість,
+I found traces of a battle that	я знайшов сліди битви, у якій
+involved several human sized creatures and one giant monster.^000000	брали участь кілька істот людського зросту й один велетенський монстр.^000000
+^426F42I'm guessing that her group	^426F42Гадаю, її група
+actually fought Satan Morroc	справді билася з Satan Morroc
+and managed to wound it	і змогла тяжко його
+severely. It looks like Satan	поранити. Схоже, Satan
+Morroc retreated to the south	Morroc відступив на південь,
+and her group followed it.^000000	а її група пішла за ним.^000000
+^426F42Strangely, I haven't found	^426F42Дивно, але я не знайшов
+any traces of her, which is	жодних її слідів, що
+especially suspicious since	особливо підозріло, адже
+other evidence in the area has	інші сліди в цій місцевості
+remained for hundreds of years.	збереглися сотні років.
+But I can't figure out why...^000000	Але я не можу збагнути чому...^000000
+reading the Log Entry.^000000	читати запис журналу.^000000
+^3355FFYou find a small, shining	^3355FFУ порожньому кутку
+key in an empty corner of the	сховища монітора ви знаходите
+Monitor's Storage receptacle.	маленький блискучий ключ.
+Merely holding it makes you	Від самого дотику до нього
+feel some strange sensation.^000000	у вас дивне відчуття.^000000
+^3355FFAfter a short while,	^3355FFЗа якусь мить
+you hear a low pitched	ви чуєте низький
+beep. The screen's text	писк. Текст на екрані
+disappears, and the storage	зникає, а сховище
+receptable under the monitor	під монітором
+slides shut, concealing itself.^000000	засувається, ховаючись.^000000
+*Beeeeep*	*Пі-і-і-і-іп*
+Unauthorized	Недозволена
+numerical sequence.	числова послідовність.
+in correct place	на правильному місці
+authorization	дозволу
+sequence was...	послідовність була...
+Authorization number	Число дозволу
+will change upon retry.	зміниться при новій спробі.
+^3355FFYou find nothing here,	^3355FFВи нічого тут не знаходите,
+aside from the faded	крім вицвілих
+patterns that mark the floor.^000000	візерунків на підлозі.^000000
+^3355FFYou perceive small text at the	^3355FFВи помічаєте дрібний текст
+bottom of the green screen	унизу зеленого екрана:
+that reads, ''Operation of this	''Для роботи цього
+device requires presense of	пристрою потрібна присутність
+four or more personnel detected	чотирьох чи більше осіб, виявлених
+by pressure plate system.''^000000	системою нажимних плит.''^000000
+^3355FFYou carefully investigate	^3355FFВи уважно оглядаєте
+your surroundings and notice	все довкола й помічаєте
+a gleaming spot on the ground	блискучу пляму на землі
+next to the mechanical device.^000000	біля механічного пристрою.^000000
+^3355FFAs you approach the device, the	^3355FFКоли ви наближаєтеся до пристрою,
+floor around it begins to glow.	підлога довкола нього починає світитися.
+Text appears on the device's	На екрані пристрою з'являється
+screen, and a storage receptacle beneath the monitor slides open.^000000	текст, а під монітором висувається сховище.^000000
+^426F42After the whole ordeal,	^426F42Після всього пережитого
+I decided to leave. But	я вирішив піти. Але
+before I could do that,	перш ніж це зробити,
+I had to seal the Gate	я мусив запечатати Gate,
+that led to that place.^000000	що вела в те місце.^000000
+^426F42If someone were to find	^426F42Якби хтось знайшов
+this tower and use the Gate	цю вежу й використав Gate
+for evil ends, the world will be plagued with an era of chaos.	для злих цілей, світ поринув би в епоху хаосу.
+Of course, they'd stop me if they knew I was sealing the Gate...^000000	Звісно, вони зупинили б мене, якби знали, що я запечатую Gate...^000000
+^426F42It took me a very long time,	^426F42Це забрало дуже багато часу,
+but I managed to secretly	але мені вдалося таємно
+seal the Gate. But before	запечатати Gate. Але перш ніж
+I began sealing the Gate,	почати запечатувати Gate,
+I decided to examine it	я вирішив дослідити її
+further, just in case.^000000	докладніше, про всяк випадок.^000000
+^426F42In my studies of the Gate,	^426F42Вивчаючи Gate,
+I discovered that it derives	я з'ясував, що вона черпає
+its power from the Charm	силу з Charm
+Stones. So to prevent anyone	Stones. Тож щоб ніхто
+from misusing its power, I've separately sealed the stones...^000000	не зловживав її силою, я окремо запечатав камені...^000000
+^3355FFYou've found a small	^3355FFВи знайшли маленький
+shining key inside the	блискучий ключ у
+storage receptacle located	сховищі, розташованому
+underneath the monitor.^000000	під монітором.^000000
+^3355FFYou found a deactivated	^3355FFВи знайшли вимкнений
+mechanical device with an	механічний пристрій із
+interesting series of wheels.^000000	цікавим набором коліс.^000000
+^3355FFYou find a mechanical	^3355FFВи знаходите механічний
+device that has many	пристрій із багатьма
+wheels. A black screen	колесами. Збоку на машині
+is mounted on the side	закріплено
+of the machine.^000000	чорний екран.^000000
+^3355FFAs you scrutinize the	^3355FFКоли ви роздивляєтеся
+wheels, they respond to	колеса, вони реагують на
+the key in your inventory by	ключ у вашому інвентарі,
+emitting light and strange	випромінюючи світло й дивні
+noises. After a while, they	звуки. Згодом вони
+stop and become silent.^000000	зупиняються й затихають.^000000
+Investigate the Machine Chasis	Дослідити корпус машини
+Investigate the Wheels	Дослідити колеса
+^3355FFThe key in your inventory	^3355FFКлюч у вашому інвентарі,
+does not seem to be affecting	схоже, ніяк не впливає
+the machine's chasis. The	на корпус машини.
+screen mounted on the side	Екран збоку
+is still blank and deactivated.^000000	досі темний і вимкнений.^000000
+^3355FFYou touch the wheels and	^3355FFВи торкаєтеся коліс і
+find that they are actually	бачите, що вони насправді
+moving very slowly. You note	дуже повільно рухаються. Ви помічаєте,
+that there are 2 small wheels	що тут 2 малі колеса
+and 3 larger wheels, totaling	й 3 великі, разом
+5 wheels on this machine.^000000	5 коліс на цій машині.^000000
+^3355FFThe big wheels are moving	^3355FFВеликі колеса рухаються
+vertically, up and down, as	вертикально, вгору й униз,
+they press against the smaller	натискаючи на менші
+wheels to make them rotate.^000000	колеса й змушуючи їх обертатися.^000000
+^3355FFJudging from the machine's	^3355FFСудячи з того, як машина
+shaking and jittery joises, the	трясеться й торохтить,
+wheels may be misaligned.	колеса, можливо, розлагоджені.
+You might be able to activate	Можливо, вам удасться запустити
+the machine by properly	машину, правильно
+aligning all the wheels.^000000	вирівнявши всі колеса.^000000
+^3355FFWhich wheel would	^3355FFЯке колесо
+you want to shift?^000000	ви хочете зрушити?^000000
+1st Small Wheel	1-ше мале колесо
+2nd Small Wheel	2-ге мале колесо
+1st Big Wheel	1-ше велике колесо
+2nd Big Wheel	2-ге велике колесо
+3rd Big Wheel	3-тє велике колесо
+Check Current Wheel Configuration	Перевірити поточне положення коліс
+Reset Wheels to Default Configuration	Скинути колеса до початкового положення
+1st Small Wheel: No Change	1-ше мале колесо: без змін
+1st Small Wheel: Down	1-ше мале колесо: униз
+1st Small Wheel: Up	1-ше мале колесо: угору
+1st Small Wheel: Pressed	1-ше мале колесо: натиснуте
+2nd Small Wheel: No Change	2-ге мале колесо: без змін
+2nd Small Wheel: Pressed	2-ге мале колесо: натиснуте
+2nd Small Wheel: Down	2-ге мале колесо: униз
+2nd Small Wheel: Up	2-ге мале колесо: угору
+1st Big Wheel: No Change	1-ше велике колесо: без змін
+1st Big Wheel: Up	1-ше велике колесо: угору
+1st Big Wheel: Moved	1-ше велике колесо: зрушене
+1st Big Wheel: Down	1-ше велике колесо: униз
+2nd Big Wheel: No Change	2-ге велике колесо: без змін
+2nd Big Wheel: Moved	2-ге велике колесо: зрушене
+2nd Big Wheel: Up	2-ге велике колесо: угору
+2nd Big Wheel: Down	2-ге велике колесо: униз
+3rd Big Wheel: No Change	3-тє велике колесо: без змін
+3rd Big Wheel: Down	3-тє велике колесо: униз
+3rd Big Wheel: Up	3-тє велике колесо: угору
+3rd Big Wheel: Moved	3-тє велике колесо: зрушене
+^3355FFAs you adjust the wheels,	^3355FFКоли ви налаштовуєте колеса,
+they suddenly immobilize with	вони раптом завмирають із
+a firm click. Then, the device's screen activates and displays	чітким клацанням. Тоді вмикається екран пристрою й показує
+some text while a storage	якийсь текст, а відсік
+compartment underneath	під монітором
+the monitor slides open.^000000	висувається.^000000
+^426F42It was never the humans	^426F42Цю вежу збудували
+or the gods that built this	не люди й не боги:
+tower: it was the demons.	її збудували демони.
+Intrigued by this information,	Зацікавлений цим,
+I decided to try to learn why they had constructed Thanatos Tower.^000000	я вирішив спробувати з'ясувати, навіщо вони збудували Thanatos Tower.^000000
+^426F42In my research, I learned	^426F42Під час досліджень я дізнався,
+that this tower was used as a	що цю вежу використовували як
+gate to summon demons from hell during the thousand year war,	браму для виклику демонів із пекла під час тисячолітньої війни
+and that the infamous Satan Morroc was one of those summoned here.^000000	і що сумнозвісного Satan Morroc викликали сюди серед інших.^000000
+^426F42Satan Morroc... I admit	^426F42Satan Morroc... Визнаю,
+that I'm interested in learning	мені цікаво дізнатися
+more about his appearance since	більше про його появу, адже
+that occurred at around the same time as when she came to	це сталося приблизно тоді ж, коли вона прийшла до
+Thanatos Tower...^000000	Thanatos Tower...^000000
+^3355FFInside the monitor	^3355FFУсередині відсіку
+storage compartment,	під монітором
+you find a small, shining	ви знаходите маленький блискучий
+key that you decide to take.^000000	ключ і вирішуєте його взяти.^000000
+^3355FFThis mechanical device is	^3355FFЦей механічний пристрій
+activated, as evidenced by	увімкнений, про що свідчать
+its gleaming, moving wheels.^000000	його блискучі колеса, що обертаються.^000000
+^3355FFYou don't see the need to	^3355FFВи не бачите потреби
+investigate if nothing seems	досліджувати, якщо ніщо не здається
+peculiar or out of place...^000000	дивним чи недоречним...^000000
+^3355FFYou find a peculiar	^3355FFВи знаходите дивний
+mechanical device that	механічний пристрій, що
+is not in operation.^000000	не працює.^000000
+^3355FFYou find a machine that	^3355FFВи знаходите машину, що
+emits a soft light and weak	випромінює м'яке світло й тихо
+hum. There is a monitor, with	гуде. Перед машиною є монітор,
+several different colored	під ним кілька
+keyholes beneath it, in	різнокольорових
+front of the machine.^000000	замкових шпарин.^000000
+^3355FFYou also notice that there	^3355FFВи також помічаєте, що є
+are several slots that seem	кілька гнізд, які, схоже,
+to be the perfect size for	ідеально підходять за розміром
+your keys and Charm Stones.	для ваших Key і Charm Stone.
+^3355FFYou insert the keys into the	^3355FFВи вставляєте ключі в
+keyholes, matching them by	замкові шпарини, підбираючи їх за
