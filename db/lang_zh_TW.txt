@@ -6849,3 +6849,567 @@ Hmm... Ok.	嗯……好。
 Ok.. Very well.	好..很好。
 Then deliver this letter to Field Cat Joe.	那就把這封信送給野貓 Joe。
 It just says in there that until we're prepared, we should consider a truce.	信裡只寫著，在我們準備好之前，應該考慮休戰。
+Absolutely make sure to bring back his reply.	一定要把他的回信帶回來。
+By the way, my sources told me Field Cat Joe has gone to Einbroch.	對了，我的消息來源說野貓 Joe 去了 Einbroch。
+Not sure why he went there though...	不過不知道他為什麼去那裡……
+He's pretty good in changing his appearance,	他很擅長變裝，
+so it might be very difficult to find him.	所以可能很難找到他。
+You'll have to look with your eyes peeled and search. He likes high places.	你得睜大眼睛仔細找。他喜歡高的地方。
+Look around well.	好好找找。
+Ok~	好~
+I don't wish to simply learn a few techniques.	我不想只學幾招而已。
+I'll go find someone else.	我會去找別人。
+Find somebody else.	去找別人吧。
+I guess I wasted my breath.	看來我白費唇舌了。
+Well, off with you now.	好，你走吧。
+Hmm... It's nothing I need immediately, but do hurry.	嗯……我不是馬上需要，但請快點。
+Field Cat Joe is at Einbroch.	野貓 Joe 在 Einbroch。
+Don't forget to bring me back his reply.	別忘了把他的回信帶回來給我。
+I have to make sure he doesn't claim otherwise later.	我得確保他之後不會反悔。
+Did you bring me back his reply?	你把他的回信帶回來了嗎？
+Ohh. I see you've met him and brought me his reply.	喔喔。看來你見到他，還把回信帶回來了。
+Well... Let's See.	嗯……我看看。
+- Rip rip... -	- 嘶啦嘶啦…… -
+- He carefully reads the letter you brought to him -	- 他仔細地讀著你帶來的信 -
+Ugh~!!! How can this be!	嗚~！！！怎麼會這樣！
+He refused my request for a short truce!!!	他拒絕了我短暫休戰的請求！！！
+Did he remake his Kunai?	他重新做好苦無了嗎？
+What now...	現在怎麼辦……
+I'm sorry, but I'd appreciate it if you can do me a favor.	很抱歉，但如果你能幫我一個忙，我會很感激。
+I need to create weapons to fight against that Bastard Joe but I don't have enough ingredients.	我需要打造武器來對付那個混蛋 Joe，但材料不夠。
+If you can get me these ingredients, then i'll acknowledge your abilities and make you a ninja.	如果你能幫我找到這些材料，我就認可你的能力，讓你成為忍者。
+What I need is...	我需要的是……
+1 Phracon and 5 Cyfar.	1 個 Phracon 和 5 個 Cyfar。
+Time is of the essence, so please hurry.	時間緊迫，所以請快點。
+Wait!!	等等！！
+Those are...	那些是……
+What's the matter? Is there a problem?	怎麼了？有什麼問題嗎？
+I just got these ingredients for Joe...	我剛剛才幫 Joe 找了這些材料……
+Uggghhhh...	嗚嗚嗚……
+What did you say?!!!	你說什麼？！！！
+Then by sending you to him, I've ended up helping him...!	那我派你去找他，結果反而幫了他……！
+Aaahhh...	啊啊啊……
+Why, why~ What a fool I am! An Idiot! A moron!!	為什麼，為什麼~我真是個傻瓜！白癡！蠢蛋！！
+Ah.. Ah.. I'll calm down.	啊..啊..我冷靜一下。
+Hugh.. Hugh..	呼..呼..
+You must help me, for now.	現在你一定要幫我。
+Since things have become like this, there's no time to explain now.	事情既然變成這樣，現在沒時間解釋了。
+Hurry and get me what I need.	快去幫我找我需要的東西。
+Uhh...Sure..	呃……好..
+Hurrrry~~!!	快~點~！！
+- Let's bring Mr. Gai 1 Phracon -	- 帶 1 個 Phracon 給 Gai 先生 -
+- And 5 Cyfars -	- 還有 5 個 Cyfar -
+Get me 1 Phracon and 5 Cyfars.	幫我拿 1 個 Phracon 和 5 個 Cyfar 來。
+What you have isn't what I said I need before.	你拿的不是我之前說我需要的東西。
+It's urgent, so please hurry.	這很緊急，所以請快點。
+Please come back after you've learned all the basic skills.	請學會所有基本技能後再回來。
+Oh, Did you bring me the things I need?	喔，你把我需要的東西帶來了嗎？
+Hmm~ I see you've brought me what I need.	嗯~看來你把我需要的東西帶來了。
+Whew~ You've made it in time.	呼~你及時趕到了。
+You work better than I thought.	你比我想的還能幹。
+As promised, I'll officially turn you into a Ninja.	依照約定，我會正式讓你成為 Ninja。
+Let me properly introduce myself.	讓我好好自我介紹一下。
+I am an Upper Rank Ninja from the Doga Ninja Clan of the East.	我是東方 Doga 忍者一族的上忍。
+I'm operating as a Search Captain to find Kazuma-san, the leader of the village I'm from.	我正以搜索隊長的身分行動，尋找我故鄉村子的首領 Kazuma 大人。
+Tell you the truth, there's a lot of complication going on internally in the Ninja Clan lately, which was why I was hesitant to allow you to become a Ninja.	老實說，最近忍者一族內部有很多複雜的狀況，所以我一直猶豫要不要讓你成為 Ninja。
+But seeing how Joe has complimented you highly and have completed my request well, I've changed my mind.	不過看到 Joe 這麼稱讚你，你也出色地完成了我的請求，我改變主意了。
+Being a Ninja is a lonely job.	Ninja 是一份孤獨的工作。
+You must value your jobs but also never forget your humanity.	你必須重視你的工作，但也永遠別忘了你的人性。
+You're in for a lot of struggle from here on.	從現在起，你會經歷很多艱辛。
+Although we keep our identity secret, we operate in every single town.	雖然我們隱藏身分，但我們在每座城鎮都有行動。
+The creation and usage of the basic equiptment of Ninjas is kept secret.	Ninja 基本裝備的製作與使用都是保密的。
+The purchase and sale of Ninja gear is strictly regulated, so try to be careful.	Ninja 裝備的買賣受到嚴格管制，所以要小心。
+Well, I hereby recognize you as a member of the Doga Ninja Clan.	那麼，我在此承認你為 Doga 忍者一族的一員。
+Be quick as a Hawk from the Wind of the East.	像東風中的老鷹一樣迅速。
+And light as a Leaf wavering in the Wind of the West!!	像西風中飄搖的落葉一樣輕盈！！
+Haaa!!!!	哈啊！！！！
+It looks like you need to train more.	看來你需要多加訓練。
+Come back after you gained more muscle.	等你練出更多肌肉再回來。
+Hmm, how have you been?	嗯，你最近好嗎？
+You don't know when and where you may be asked to go on a mission, so don't put off your training for a single day.	你不知道什麼時候、在哪裡會被派去執行任務，所以一天都別荒廢訓練。
+What the...! A super baby!	搞什麼……！一個超級寶寶！
+Has this location been so exposed that even babies know where it is?	這個地點已經曝光到連寶寶都知道在哪裡了嗎？
+Oh no~ Ah no~	喔不~啊不~
+What the.. What's that stench?!	搞什麼..那是什麼臭味？！
+I was wondering what was causing that stench -- it was you.	我還在想是什麼東西這麼臭——原來是你。
+Why, you're so young, there's still a milk mustache on your lips from drinking from your mother's bosoms.	哎呀，你還這麼小，嘴唇上還留著喝媽媽奶留下的奶鬍子呢。
+Get lost, squirt.	滾開，小鬼。
+Oh, I see you've become a Ninja	喔，看來你成了 Ninja
+There will be many hardships in the future, so don't slack off in training.	未來會有很多艱辛，所以別在訓練上偷懶。
+Hyaa~ This sure is a high spot.	呼呀~這裡真高。
+I've been to many different lands, but this is the highest place I've found so far.	我去過很多不同的地方，但這是我目前找到最高的地方。
+My only regret is that I can't spend more time looking around this spectacular view...	我唯一的遺憾是沒辦法花更多時間欣賞這壯觀的景色……
+Hiyaa~ This sure is a high place, right?	嗨呀~這地方真高，對吧？
+I've traveled to many countries, but this is the first time I've seen such a tall building.	我去過很多國家，但這是我第一次看到這麼高的建築。
+The air is clean, the town is quiet, and all the houses are short and cozy where I come from.	我的家鄉空氣清新、城鎮安靜，所有房子都矮矮的、很舒適。
+Ah! No way!	啊！不會吧！
+Amatsu?!!!	Amatsu？！！！
+Not Amatsu...	不是 Amatsu……
+Then are you from Izlude?	那你是從 Izlude 來的嗎？
+Yes, that's correct.	對，沒錯。
+I'm from Izlude.	我從 Izlude 來。
+Due to personal reasons, I'm temporarily visiting this resource-rich country.	因為私人原因，我暫時來這個資源豐富的國家拜訪。
+Oh, do you happen to know a person named Field Cat Joe?	喔，你剛好認識一個叫野貓 Joe 的人嗎？
+He's a Ninja from Amatsu	他是來自 Amatsu 的 Ninja
+I need to find him.	我得找到他。
+I don't know. I've never heard of such a name.	我不知道。我從沒聽過這個名字。
+I guess you must have some important reason why you must meet that person.	我想你一定有什麼重要的理由非見那個人不可。
+Yes. I have to deliver this letter to him so that I may become a Ninja too.	是的。我必須把這封信交給他，這樣我才能成為 Ninja。
+Hmm... Judging by your clothes, I see you're a traveler too.	嗯……從你的服裝看來，你也是個旅人。
+Come to think of it, you may be able to find the person you are looking for.	說起來，你也許能找到你要找的人。
+I think I may have met him once in this village.	我想我在這個村子裡可能見過他一次。
+I'd like to help you find him together, but I still have some things to do first...	我很想幫你一起找他，但我還有一些事得先做……
+If you help me out with what I'm doing, then I will search for Crimson Panther Joe with you.	如果你幫我完成我正在做的事，我就和你一起找緋紅豹 Joe。
+I'll just search for him alone.	我自己找他就好。
+Ok, I'll help you.	好，我幫你。
+Ah, I understand.	啊，我明白了。
+Good luck looking for him. If you need help later, come and talk to me before I leave...	祝你找得順利。如果之後需要幫忙，在我離開前來找我吧……
+Hmm.. Let's see.	嗯..我看看。
+I've come here to gather some raw materials so that I may create something I need.	我來這裡收集一些原料，好製作我需要的東西。
+I will be seeking the materials I need too, but I'm always running short in raw materials.	我也會自己找需要的材料，但我總是缺原料。
+I'd be grateful if you could find me 1 Phracon and 5 Cyfar.	如果你能幫我找 1 個 Phracon 和 5 個 Cyfar，我會很感激。
+- Let's go find 1 Phracon and 5 Cyfar.-	- 去找 1 個 Phracon 和 5 個 Cyfar 吧。-
+I asked for 1 Phracon and 5 Cyfar.	我要的是 1 個 Phracon 和 5 個 Cyfar。
+It looks like you didn't gather the amount I've requested.	看來你沒有收集到我要求的數量。
+I don't need it immediately, but I'd appreciate it if you could get those items for me.	我不是馬上需要，但如果你能幫我拿到那些道具，我會很感激。
+I see you've accurately brought back what I need.	看來你準確地把我需要的東西帶回來了。
+Hmm... Very well.	嗯……很好。
+You've brought me the things I need, so I will not help you. Hmm...	你把我需要的東西帶來了，所以我不會幫你。嗯……
+Let's see that letter.	讓我看看那封信。
+Hmm? Are you perhaps here because Gai sent you here?	嗯？你是不是 Gai 派來的？
+Gasp... Then you're Field Cat...	啊……那你就是野貓……
+I'm not Field Cat Joe, but Crimson Panther Joe.	我不是野貓 Joe，是緋紅豹 Joe。
+The only person who teases me as 'Field Cat' is Gai. Haha.	唯一會叫我「野貓」取笑我的人只有 Gai。哈哈。
+Sigh... Is that how it is?	唉……原來是這樣嗎？
+If you want to become a Ninja, you can't just trust your eyes.	如果你想成為 Ninja，就不能只相信自己的眼睛。
+Very few Ninjas, if any, where the stereotypical outfits depicted in picture books. And even if they did, you'd be lucky to spot one.	很少有 Ninja 會穿著繪本裡描繪的那種典型服裝。就算有，你能看到一個也算走運了。
+Don't forget that as soon as you reveal your identity as a Ninja, your life is at stake.	別忘了，一旦暴露你 Ninja 的身分，你的性命就危在旦夕。
+Even who I've said I am or anything I've said so far could be false.	就連我說我是誰，或我到目前為止說的任何話，都可能是假的。
+Ok...	好……
+Well, Let's see it -- that letter.	那麼，讓我看看——那封信。
+Ah, Yes.	啊，好的。
+Here.	給你。
+-Rustle, rustle -	- 沙沙，沙沙 -
+Hmm~~ Let's see...	嗯~~我看看……
+I was thinking it might be another one of Gai's childish challenge letters, but I see it's a letter requesting truce.	我還以為又是 Gai 幼稚的挑戰書，原來是一封請求休戰的信。
+But there's no need for a truce for me...	但我不需要休戰……
+Thanks to you, I've already acquired all the raw materials needed to create a Kunai. Haha~	多虧了你，我已經拿到了製作苦無所需的所有原料。哈哈~
+I'll write you a reply, regardless. Seeing how you've acquired my raw materials so quickly, with a bit of a sharper eye, I believe you could become an excellent Ninja.	不管怎樣，我都會寫封回信給你。看你這麼快就幫我拿到原料，只要眼光再銳利一點，我相信你能成為優秀的 Ninja。
+I'll write you a response to Gai's letter right now.	我現在就幫你寫給 Gai 的回信。
+Hmm Hmm...	嗯嗯……
+...Scribble... Scribble...	……唰唰……唰唰……
+Here. Here it is.	給你。在這裡。
+You'll know what's written inside as soon as you show *him* the letter.	只要你把信拿給*他*看，就會知道裡面寫了什麼。
+- You recieve the letter that Joe-	- 你收到了 Joe-
+- has just now scribbled down -	- 剛剛潦草寫在-
+- on paper.-	- 紙上的信。-
+Well, you better get a move on.	好，你最好快點出發。
+If you want to become a Ninja.	如果你想成為 Ninja 的話。
+And if you do become a Ninja, we may end up meet each other frequently.	如果你真的成了 Ninja，我們可能會常常碰面。
+I'll be looking forward to it.	我會很期待的。
+Yes... Well, I better get going...	好的……那我該走了……
+Ah, It would probably take you a considerably long time to reach Amatsu.	啊，你要到 Amatsu 大概得花上相當長的時間。
+Allow me to send you, %s to Amatsu.	讓我把你 %s 送到 Amatsu 吧。
+We'll meet again..	我們會再見面的..
+Hmm, I don't know what happened, but it seems you've returned to me without reaching Gai first.	嗯，我不知道發生了什麼事，但看來你還沒找到 Gai 就回來找我了。
+If you would like, I can send you to amatsu again.	如果你願意，我可以再送你去 Amatsu。
+I'll take you back to Amatsu.	我帶你回 Amatsu。
+Yes, please send me to Amatsu.	好，請送我去 Amatsu。
+Decisions are best when decided yourself.	自己做的決定是最好的。
+I will now send you to Amatsu.	我現在就送你去 Amatsu。
+Is Gai bothering you with a lot of bothersome tasks?	Gai 是不是用很多麻煩的差事煩你？
+Don't give up -- it'll all come in handy during your training.	別放棄——這些在你的訓練中都會派上用場。
+This land. Our once	這片土地。我們曾經
+beautiful world as been	美麗的世界已被
+stained by evil: there are	邪惡玷污：有
+too many men corrupted by	太多人被黑暗
+darkness, too many monsters	腐化，太多怪物
+threatening the innocent...	威脅著無辜的人……
+The havoc that reigns in this	這個世界肆虐的混亂
+world is too much for normal	對一般人來說太過沉重，
+humans, which cannot stand	他們無法
+up for themselves against such	獨自對抗
+overwhelming odds. Still, one	如此壓倒性的困境。不過，人
+must aspire to overcome them.	必須立志去克服它們。
+And so, I've dedicated	所以，我致力於
+myself to becoming stronger.	讓自己變得更強。
+I have been training to achieve	我一直在修行以求
+enlightenment, developing an art	開悟，發展出一門
+to hone the mind and body that	磨練身心的武藝，
+I wish to share with the world.	我希望與世人分享。
+I may not be able to change	我也許無法獨自
+the world on my own, but I'll	改變世界，但我
+never stop training myself	永遠不會停止
+spiritually and physically.	身心的修行。
+I know that the answer	我知道答案
+will come in time...	終會到來……
+If you have not decided on	如果你還沒決定
+the path you wish to take in	人生中想走的道路，
+life, I'd like you to consider	我希望你考慮
+becoming a practitioner of my	成為我這門武藝的
+art. It won't be easy, but it will	修行者。這不容易，但它會
+lead you to great strength...	帶你獲得強大的力量……
+Okay, I will join you.	好，我加入你。
+Very well... I accept you	很好……我接受你
+as my student. In beginning	成為我的弟子。在訓練
+training, your physical body	開始時，你的身體
+must first be conditioned in	必須先經過鍛鍊，
+order to perform the skills	才能施展你將要
+that you will be learning.	學習的技能。
+The mind is not necessarily	心靈不一定
+bound to the limits of the body,	受限於肉體，
+but you will never fulfill your	但若不整合身心，
+true potential without integrating	你永遠無法發揮
+mind and body. Go, gain ^ff00001 more	真正的潛力。去吧，再提升 ^ff00001
+Base Level^000000, and then return.	級基本等級^000000，然後回來。
+I understand this is not an	我明白這對 Novice 來說
+easy task for Novices, but you	不是容易的任務，但你
+must ready yourself for the	必須為這份職業的
+hardship for this job. I shall	艱辛做好準備。我期待
+expect you to be stronger	下次見面時
+the next time we meet.	你會變得更強。
+I understand. One's life can	我明白。人生可以
+take many paths, but you can	有許多道路，但你
+only choose to travel on one	一次只能選擇
+at a time. I hope that you work	走一條。冒險者，希望你
+towards enlightenment in your	以你自己的方式
+very own way, adventurer.	朝開悟邁進。
+How unfortunate!	真可惜！
+You're not yet ready to	以你目前的職業等級，
+begin training under my	你還沒準備好
+tutelege with your current	接受我的
+Job Level. Please return when you	指導。請在職業等級
+reach Job Level 9 or higher.	達到 9 級以上時再來。
+It seems that you have already	看來你已經
+chosen a path of life..	選擇了人生的道路..
+You must gain ^ff00001 more	你必須再提升 ^ff00001
+Base Level^000000 to prove that	級基本等級^000000，來證明
+you can endure the hardship	你能承受這份職業
+that entails this job. Never	帶來的艱辛。永遠別
+neglect your training.	荒廢你的訓練。
+Good I sense that you	很好，我感覺到你
+are more in tune with your	與你的內在力量
+inner strength. That is the	更加契合了。那是
+natural result of leveling up.	升級自然的結果。
+We're ready to proceed with	我們可以進行
+the next portion of training.	下一階段的訓練了。
+For your spiritual training,	在你的心靈訓練中，
+I will ask you a series of	我會問你一連串
+questions to test your spirit.	問題來考驗你的精神。
+Relax. Answer as honestly	放輕鬆。盡可能誠實地
+as you can. Your will and	回答。你的意志與
+convictions will be tested.	信念將受到考驗。
+As a practitioner of my	身為我這門武藝的
+art, the ability to quickly	修行者，迅速
+make the best decision will	做出最佳決定的能力
+be necessary in battle. Now,	在戰鬥中是必要的。現在，
+we will begin te questioning.	我們開始提問。
+When you encounter	當你遇到
+great difficulty, how do	極大的困難時，你
+you generally respond?	通常如何回應？
+I face it head on.	我正面迎擊。
+Avoid it somehow.	想辦法避開。
+Regroup and analyze the problem.	重整旗鼓並分析問題。
+Yes, that is the answer	是的，這就是
+I wanted. Even if you cannot	我想要的答案。即使你一開始
+handle a problem at first, we	無法處理問題，這樣
+can only benefit from such	堅定的決心也只會
+strong determination. Don't	帶來好處。別讓
+let any obstacle stop you.	任何障礙阻止你。
+Even if you fail, you	即使你失敗了，只要
+can only learn from the	全力以赴，你就能
+experience when you give	從經驗中
+your all. Half-hearted	學習。半途而廢的
+attempts rarely yield	嘗試很少能
+fruitful results.	有豐碩的成果。
+Seeing as you already	既然你已經
+understance the importance	理解意志的
+of one's will, we'll proceed	重要性，我們就進入
+to the next question.	下一個問題。
+On your travels, you will	在你的旅途中，你會
+encounter many people with	遇到許多
+differing backgrounds and	背景和觀點
+viewpoints. Inevitably, you	各不相同的人。無可避免地，你
+will encounter someone whose	會遇到某個你
+way of life you cannot fathom.	無法理解其生活方式的人。
+Likewise, this person will	同樣地，這個人也
+not understand your way of	不會理解你的生活
+life. When your two viewpoints	方式。當你們的觀點
+clash, causing heated conflict,	衝突，引發激烈爭執時，
+how would you respond?	你會如何回應？
+Insist that I'm right, regardless	不管怎樣都堅持我是對的
+Disregard conflicting viewpoint	無視相衝突的觀點
+Accept differences and learn from them	接受差異並從中學習
+It's important to have your	擁有自己的看法
+own opinion. However, you	很重要。不過，你
+must recognize that you may	必須體認到自己可能
+be wrong, and an opposing	是錯的，而相反的
+view may have some merit.	觀點也可能有可取之處。
+There is no one right	沒有唯一正確的
+answer and the light of	答案，真理之光
+truth can take many shades.	可以有許多色彩。
+Such is the way of nature.	這就是自然之道。
+To force ideas on others is	把想法強加於人
+an oppressive practice.	是一種壓迫。
+Do not limit yourself	不要把自己侷限
+to a single view, and do	在單一的觀點，也
+not stifle your growth by	不要因為固守單一的真理
+adhering to a single truth.	而阻礙自己的成長。
+Contemplate on this, and	好好思考這一點，
+then speak with me again.	然後再來跟我說話。
+It is important to get	與人和睦相處
+along with others, but	很重要，但
+you  will bring no value	如果沒有你自己獨特的
+to this world without your	貢獻、想法和意見，
+own unique contributions,	你就無法為這個世界
+thoughts and opinions.	帶來任何價值。
+A conflict of ideals, when	理念的衝突，若能
+conducted with respect for	在尊重自己與他人的
+yourself and others, is a	前提下進行，就是
+great opportunity to broaden	拓展你對他人眼中
+your understanding of the	這個世界的理解的
+world as it is to others.	絕佳機會。
+Reflect on this idea of	好好思考這個
+establishing harmony with	與自己和諧、
+the self, and harmony with	與他人和諧的想法。
+others. Then, return to me.	然後再回來找我。
+Good. You must see	很好。你必須看清
+differences for what they	差異的真實
+truly are. You must also	面貌。你也必須
+take criticism to your own	以優雅和真誠的
+views with grace and	考量接受
+sincere consideration.	對自己觀點的批評。
+It is impossible to know	不可能知道
+everything in this world.	這世上的一切。
+It is impossible to understand	也不可能理解
+every view. But that does not	每一種觀點。但這並不
+mean that views you do not	代表你不理解的觀點
+understand are meritless.	就毫無價值。
+The one with whom you	與你
+disagree may have the	意見不合的人，也許
+answer you do not know.	擁有你不知道的答案。
+In your time of weakness,	在你軟弱的時候，
+this person may be your	這個人可能會是你
+greatest help. Remember that.	最大的助力。記住這點。
+I am satisfied by the	我對你給我的
+answers you have given	答案感到
+me. Please reflect on what	滿意。請稍微
+we have discussed for a little	反思我們討論過的
+while. When your mind is calm,	內容。當你的心平靜下來時，
+Fool! How do you expect	傻瓜！如果你逃避
+to mature if you run away	挑戰，要怎麼
+from challenges? Fear can	成長？恐懼可以
+be a healthy reaction that	是能救你一命的
+can save your life, but true	健康反應，但真正的
+cowardice is despicable.	懦弱是可鄙的。
+It disappoints me to	聽到你這麼說
+hear you say that. Never	讓我很失望。永遠
+say such a thing to me again.	別再對我說這種話。
+Hm. Contemplate the meanings	嗯。好好思考勇氣
+of courage and cowardice, and	與懦弱的意義，
+then speak to me once again.	然後再來跟我說話。
+Regroup? It is good to do that	重整旗鼓？在你被擊敗後
+after you have been defeated.	這麼做是好的。
+But it is best to face problems	但最好是一遇到問題
+once you encounter them.	就正面面對。
+You will not always have	你不會總是
+the luxury of regrouping.	有重整旗鼓的餘裕。
+Problems can be predicted	問題可以預測
+and analyzed, but I think	和分析，但我認為
+immediate retreat is unwise.	立即撤退是不明智的。
+Contemplate on your fears,	好好思考你的恐懼，
+as well as what you define as	以及你如何定義
+failure. Then, you return to me.	失敗。然後再回來找我。
+Are you feeling calm	你感到平靜
+and at peace? I will ask	安寧嗎？我要問
+you a very important question.	你一個非常重要的問題。
+Give me your honest answer.	給我你誠實的答案。
+^ff0000Are you ready to dedicate	^ff0000你準備好全心投入
+yourself to the special art	我將教你的這門特殊武藝，
+I will teach you, and uphold	並維護它
+the dignity of its philosophy?^000000	哲學的尊嚴了嗎？^000000
+Very well. You are no	很好。你不再
+longer just a student.	只是個學生了。
+You are now entrusted with	現在你被賦予了
+"Taekwon" has the meaning	「Taekwon」的意思是
+of "punching and kicking",	「拳與腳」，
+and "Do" has the meaning	而「Do」的意思是
+of "art." This martial art is	「道」。這門武術
+focused on skills using	著重於使用
+the fists and the feet.	拳頭和腳的技巧。
+Please use this discipline	請用這門修行
+to hone your body and mind	磨練你的身心，
+and learn the skills that are	學習最適合你的
+best suited to you. Never	技巧。永遠別
+shirk your training, or bring	逃避訓練，也別讓
+shame to Taekwon Do.	Taekwon Do 蒙羞。
+You are still young, so	你還年輕，所以
+I assume you'll want a job	我想你會想要一個職業
+title. Mm. In that case, you	頭銜。嗯。這樣的話，你
+are now a ^ff0000Taekwon Boy^000000.	現在是 ^ff0000Taekwon Boy^000000。
+Yes, that sounds good.	對，聽起來不錯。
+Please, take this training	請收下這套訓練
+uniform and guard set: make	道服和護具：好好
+good use of these gifts. As	利用這些禮物。在
+you travel and train, enlighten	旅行和修行時，向他人
+others about our art and learn	傳授我們的武藝，也從他們身上
+what you can from them in return.	學習你能學到的東西。
+It is now time for you to	現在是你
+embark on your own journey	踏上自己的旅程、
+to find new challenges to	尋找新挑戰
+develop your strength.	來增強實力的時候了。
+Carry yourself with pride	以 Taekwon Do 修行者的身分
+as a Taekwon Do practitioner...	抬頭挺胸……
+Very well. I wish you luck.	很好。祝你好運。
+I hope to see you again	希望改天
+sometime, %s.	再見到你，%s。
+Hm, perhaps you are not	嗯，也許你還沒
+quite ready to progress from	完全準備好從
+your status as a student to	學生的身分晉升為
+a full fledged disciple.	正式的弟子。
+When you feel prepared,	當你覺得準備好時，
+coming along? As your	進展如何？隨著你的
+techniques become more	技巧變得更加
+refined or spectacular,	精練或華麗，
+never forget that you can	永遠別忘了你
+always rely on the basics.	隨時都能依靠基礎。
+[Dog]	[狗]
+[Master Kavaruk]	[Kavaruk 大師]
+[Voices from Window]	[窗內傳來的聲音]
+There's no way	不可能
+So then the full	那麼完整的
+code would be...	密碼應該是……
+I can decode it the	我可以照現在這樣
+way it is now. Let's	解碼。我們
+try another combination.	試試另一種組合。
+Teleport	傳送
+Really?	真的嗎？
+[Priest Praupin]	[Priest Praupin]
+A large group of people seem to have gone by.	似乎有一大群人經過了這裡。
+Alright, then	好，那麼
+What should I do?	我該怎麼做？
+[Priest Gardron]	[Priest Gardron]
+Hmmm?	嗯？
+[Acolyte]	[Acolyte]
+the person with	擁有
+the third code	第三個密碼的人
+would be...?	會是……？
+don't you?	不是嗎？
+Well, that's all	嗯，就這些了
+^3355FFNothing happened.	^3355FF什麼事都沒發生。
+Eh?	咦？
+I'm sorry...	很抱歉……
+Are you alright?	你還好嗎？
+Hahahaha!	哈哈哈哈！
+[Mage]	[Mage]
+[Minister]	[部長]
+Thank you very much.	非常感謝你。
+Hmm....	嗯……
+So Shurank is asking,	所以 Shurank 在問，
+[Voice from Window]	[窗內傳來的聲音]
+That doesn't seem to	那看起來不像
+be the message I'm supposed to receive from Shurack. I need his exact message or I can't send	我應該從 Shurack 那裡收到的訊息。我需要他確切的訊息，否則我無法送出
+a response...	回覆……
+What's that?	那是什麼？
+It doesn't look like	看起來不像
+Let's go!	我們走吧！
+[Alchemist Guildmember]	[煉金術士公會成員]
+[Bishop Maugins]	[Maugins 主教]
+There are some traces, but I cannot tell what they are.	有一些痕跡，但我看不出是什麼。
+There are traces of many that have gone by.	有許多人經過的痕跡。
+There are some traces remaining, but I cannot tell what they are.	還留有一些痕跡，但我看不出是什麼。
+Whoa, hold on!	哇，等一下！
+Wait, wait!	等等，等等！
+to ask of you.	要拜託你。
+Next time we speak, I will tell you what I know about the ^5D478BEndure^000000 skill. When you're ready to learn, come back to me.	下次我們談話時，我會告訴你我所知道的 ^5D478BEndure^000000 技能。準備好學習時，再回來找我。
+Am I right?	我說得對嗎？
+Not yet.	還沒。
+Hmm.....	嗯……
+Welcome back~	歡迎回來~
+Speaking of which...	說到這個……
+Hahaha~!	哈哈哈~！
+What are you still	你還在
+Great...!	太好了……！
+Okay...!	好……！
+Nothing much.	沒什麼。
+It looks like	看起來
+Ah, once again, I have	啊，我又有
+another task for you to perform. Please visit Dequ'ee in Geffen since it seems he has something	一個任務要給你。請去 Geffen 拜訪 Dequ'ee，他似乎有事
+Hurry and meet with Dequ'ee and return to me when you complete whatever it is that he wishes for you to do.	快去見 Dequ'ee，完成他希望你做的事後再回來找我。
+Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,	Bash 是一個 10 級精通的主動技能，能重擊你的目標。本質上，
+it's a highly damaging attack!	它是威力很高的攻擊！
+Since it's an active skill, Bash consumes SP each time it is	因為是主動技能，Bash 每次使用都會
+used. If you're not careful, you'll be out of SP in no time...!	消耗 SP。如果你不小心，很快就會把 SP 用光……！
+Hey there.	嘿，你好。
+supposed to do now?	現在該做什麼？
+Oh my!	天哪！
+Would you please	能不能請你
+Alright,	好，
+^333333*Cough cough!*^000000	^333333*咳咳！*^000000
+Leave it to me!	交給我吧！
+Because of beautiful	因為美麗的
+Goddess, Idun.	女神 Idun。
+Keeper of the apples of youth	青春蘋果的守護者
+Ooh...!	喔喔……！
+Wait a minute...	等一下……
+Why are you carrying	你為什麼帶著
+Wow!	哇！
+brave adventurer.	勇敢的冒險者。
+Hoho..	呵呵..
+Next time, I'll talk about the skill that sets Merchants apart from all the other classes: ^871F78Vending^000000. So don't miss it!	下次，我會談談讓 Merchant 與其他職業不同的技能：^871F78Vending^000000。所以別錯過了！
+Alright, next time	好，下次
+Please come back	請再回來
+Good choice~	好選擇~
+...Huh?	……咦？
+aren't you?	不是嗎？
+You haven't	你還沒有
+Those calluses...!	那些繭……！
+Only a master of the Bash skill has those kinds of hands. Great work, Swordman. I'm very impressed.	只有精通 Bash 技能的人才會有這樣的手。做得好，Swordman。我非常佩服。
+Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping	這是表揚你目前努力的小小獎品。不過還別鬆懈！在掌握
+all of the basics.	所有基礎之前，你還有很長的路要走。
+Well, that's all I can tell you about Bash for now. As for its subtle nuances, you'll have to experience them for yourself	嗯，關於 Bash，我現在能告訴你的就這些了。至於它微妙的細節，你得在
+in battle.	戰鬥中親自體會。
+code is what we'll	的密碼是我們
+use first. Now, whose	要先用的。那麼，你
+code do you think	覺得誰的
+should go second?	密碼應該排第二？
+If you did...	如果你做到了……
+Why are we...	我們為什麼……
+What are we...	我們在……
+Why are sitting	我們為什麼坐在
+around, doing nothing?!	這裡什麼都不做？！
+'What happened to the killer?	「兇手怎麼了？
+What are we	我們在
+'What happened to the	「怎麼了
+I see. Well, I understand that it is difficult.	我明白了。嗯，我理解這很困難。
+Do not go.	別去。
+It's been a while.	好久不見。
+Ah, yes.	啊，對了。
+I see that you've	我看你已經
+Are you having	你有
+Blessing!	祝福！
+Good, good.	很好，很好。
+that skill will work.^000000	那個技能就會生效。^000000
+Thanks a lot!	非常感謝！
+[Sound by Window]	[窗邊傳來的聲音]
+I don't know...	我不知道……
+with something?	什麼事嗎？
+I want to quit.	我想放棄。
+Go.	去吧。
+Hey, you're back!	嘿，你回來了！
+Wh-wha...?	什、什麼……？
+Really now?	真的嗎？
+What was	那是什麼
+[New Guild Master]	[新公會會長]
+Listen carefully.	仔細聽好。
+What would you like to do?	你想做什麼？
+Don't do it.	別這麼做。
+^3355FFThere are signs that show that some kind of scuffle might have occurred here, but you can't exactly tell what exactly happened.^000000	^3355FF有跡象顯示這裡可能發生過某種扭打，但你無法確切看出發生了什麼事。^000000
+There are traces of many people going by.	有許多人經過的痕跡。
+And feel free to	也請隨時
+Ah, you're back!	啊，你回來了！
+I'll talk about the Mammonite skill. For now, let me take a little bit of a break from all of this arduous lecture. ^666666*Whew!*^000000	我會談談 Mammonite 技能。現在，讓我從這些辛苦的講課中稍微休息一下。^666666*呼！*^000000
+Hello, hello~	你好，你好~
+Why don't you buy	何不買一些
+some Red Potions?	Red Potion 呢？
+They're essential for travel, and these Red Potions are the best for newer adventurers~	它們是旅行的必需品，而這些 Red Potion 最適合新手冒險者~
