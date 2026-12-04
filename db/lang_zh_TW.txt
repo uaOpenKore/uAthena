@@ -15500,3 +15500,103 @@ So...do you have the time? I'm kidding, girlfriend!	所以……你有空嗎？�
 Okay~ so its now or never~ tee hee~	好～就是現在，機不可失～嘻嘻～
 I taught you everything I know. Don't be nervous, you'll be okay~	我把我知道的都教給你了。別緊張，你沒問題的～
 .....Magic spells are varied into 4 elements such as	……魔法咒語分成 4 種屬性，例如
+Each property has an opposing property,	每種屬性都有相剋的屬性，
+Magic with earth property is strong against wind.	地屬性魔法對風很強。
+Tee hee, so... are you done with your thesis? What do you think of your work? I think you did fine~	嘻嘻，所以……你的論文寫完了嗎？你覺得自己寫得如何？我覺得你寫得不錯～
+Don't forget, this is the first and the last time you'll write a thesis, okay? Tee hee~	別忘了，這是你第一次也是最後一次寫論文喔，好嗎？嘻嘻～
+Okay, now you can show the dean your thesis~	好，現在你可以把論文拿給院長看了～
+You're almost there~ tee hee.	你就快完成了～嘻嘻。
+What are you still doing here, sweet cheeks? Tee hee~	小可愛，你怎麼還在這裡？嘻嘻～
+Oh, poor dear. Did you already forget what I told you? Do you want me to remind you? Not a problem, tee hee.	喔，可憐的孩子。你已經忘了我說過的話？要我提醒你嗎？沒問題，嘻嘻。
+You are supposed to prepare all of those items, aren't you?	你應該要準備好所有那些道具的，不是嗎？
+Hurry baaack~! Tee hee~	快點回來喔～！嘻嘻～
+What are you doing here, dearie? Don't you want to meet the dean and show him your stuff?	親愛的，你在這裡做什麼？你不想去見院長，讓他看看你的成果嗎？
+Take it from me, boys like him won't wait for you forever, tee hee~	相信我，像他那樣的男人可不會永遠等你，嘻嘻～
+I know, I know...you wanna play with little ol' me. But you should become a Sage first.	我知道，我知道……你想和我玩。不過你應該先成為 Sage。
+Please hurry up, tee hee.	請快一點，嘻嘻。
+Well well...what do we have here?	哎呀呀……這是誰呀？
+You're not a Sage. Pity, sweet thang like yourself...	你不是 Sage。真可惜，像你這麼可愛的……
+But seeing as you're not here for business, you must be here for...	不過既然你不是來辦正事的，那你一定是來……
+...PLEASURE. Wait, where are you going, hon?	……尋歡作樂的。等等，你要去哪裡，親愛的？
+Welcome to the Sage practical examination hall.	歡迎來到 Sage 實地測驗場。
+If you wish to take the test right now, please enter the waiting room.	如果你想現在接受測驗，請進入等候室。
+If someone is currently taking the test, please wait until that person finishes.	如果有人正在接受測驗，請等待那個人結束。
+The progression of the test is announced on the entire map. An announcement will be made when the next person is ready to leave the waiting room.	測驗的進度會向整張地圖廣播。下一個人可以離開等候室時會發布公告。
+The Test takes 5 ~ 10 minutes per each person.	每個人的測驗需時 5 ~ 10 分鐘。
+If you wish to leave the arena, please log out from the game.	如果你想離開競技場，請登出遊戲。
+You don't belong here, my friend.	朋友，你不屬於這裡。
+Be advised to continue practicing yourself.	建議你繼續自我修練。
+Chaos will one day arise to challenge our principles of peace, justice and order. Until we have eliminated evil and created our ideal world, we must not cease training.	總有一天，混沌會崛起，挑戰我們和平、正義與秩序的原則。在我們消滅邪惡、創造理想世界之前，絕不能停止修練。
+If you wish to join us, you must first learn the Swordsman discipline and train yourself thoroughly...	如果你想加入我們，你必須先學習 Swordsman 的修練並徹底鍛鍊自己……
+As it happened one thousand years ago, evil forces will one day attack in droves in an attempt to take over the world once again.	正如一千年前發生過的，邪惡勢力終有一天會成群來襲，企圖再次佔領世界。
+We are Crusaders, warriors preparing for the Holy War.	我們是 Crusader，為聖戰做準備的戰士。
+to this place?	到這個地方？
+I want to prepare for the Holy War!	我想為聖戰做準備！
+You wish to become	你想成為
+a Crusader...?	Crusader……？
+Joining us is not as	加入我們並不像
+easy as it sounds.	聽起來那麼容易。
+I am Michael Halig. I am one of but many Crusaders preparing for the Holy War. We continuously train ourselves with sincere faith and endless loyalty.	我是 Michael Halig。我是眾多為聖戰做準備的 Crusader 之一。我們以真誠的信仰與無盡的忠誠不斷鍛鍊自己。
+We recruit Swordsmen that express exceptional faith, or those who were born as warriors	我們招募展現非凡信仰的 Swordsman，或是生來就是戰士的人，
+by Odin's will.	這是 Odin 的旨意。
+Possessing the ^3355FFChivalry Emblem^000000 and ^3355FFHand of God^000000 is seen as a sign that you have been called to become a Crusader.	擁有 ^3355FFChivalry Emblem^000000 和 ^3355FFHand of God^000000 被視為你受到召喚、將成為 Crusader 的徵兆。
+After obtaining those items and passing our tests, you too, can become a Crusader.	取得那些道具並通過我們的測驗後，你也能成為 Crusader。
+I don't know what type of person you are right now though. But	不過我現在還不知道你是什麼樣的人。但是
+I shall test you if you desire. Are you willing to endure these tests in preparation for the Holy War?	如果你願意，我會測驗你。你願意為了準備聖戰而承受這些考驗嗎？
+I'd like to think about it.	我想考慮一下。
+You're not ready yet.	你還沒準備好。
+You need to be at least	你至少需要
+Job Level 40 to become	職業等級 40 才能成為
+Train yourself more as a Swordsman and wait for your calling. I understand your intent, but as of now, you cannot join us.	作為 Swordsman 再多鍛鍊自己，等待你的召喚。我明白你的心意，但目前你還無法加入我們。
+I shall test you to see if you are fit to become a Crusader.	我會測驗你，看看你是否適合成為 Crusader。
+Mmm. I can't discern whether or not you have the heart to become a Crusader. However, if you have the will and put forth the effort, you may have what it takes.	嗯。我無法看出你是否擁有成為 Crusader 的心。不過，只要你有意志並付出努力，或許你具備這份資質。
+This is my test for you. Bring me the following items and prove your determination to me.	這是我給你的考驗。把以下道具帶來，向我證明你的決心。
+Show me the strength of your will by gathering these items. If you prove successful, you will progress to the next test. May Odin protect you.	收集這些道具，讓我看看你的意志有多堅強。如果成功，你就能進入下一個測驗。願 Odin 保佑你。
+Nobody knows when the Holy War will come. We must prepare in advance and cannot afford to slacken	沒有人知道聖戰何時會到來。我們必須事先準備，不能鬆懈
+our training.	我們的修練。
+If you feel that participating in the Holy War is your calling, please come back right away and take the test to become	如果你覺得參與聖戰是你的使命，請立刻回來接受測驗，成為
+If you, too, are a man of the sword, constantly train and prepare yourself. No one knows when the Holy War may begin.	如果你也是劍之男兒，就要不斷修練、做好準備。沒有人知道聖戰何時會開始。
+As a woman of the sword, you must train diligently and constantly. Prepare yourself, for no one knows when the Holy War may be coming.	身為劍之女子，你必須勤奮不懈地修練。做好準備，因為沒有人知道聖戰何時會到來。
+Have you proven your determination with the task I have given you, or do you possess the items proving that you have received your calling?	你是否已經以我交付的任務證明了你的決心，或者你擁有證明你已受到召喚的道具？
+I must acknowledge your efforts and determination. You may now proceed to take the next test.	我必須認可你的努力與決心。你現在可以接受下一個測驗了。
+Ah, you still have not completed the task I have given to you. Bring me the following items, and prove your will to become a Crusader to me...	啊，你還沒完成我交付的任務。把以下道具帶來，向我證明你成為 Crusader 的意志……
+If you put forth the effort, you'll be able to accomplish this task. May Odin protect you on your journeys.	只要付出努力，你就能完成這項任務。願 Odin 在旅途中保佑你。
+Congratulations on completing all of your tests. You are truly worthy of fighting alongside side us in the Holy War as a Crusader.	恭喜你完成所有測驗。你確實有資格作為 Crusader 與我們並肩參與聖戰。
+Together, let us ready ourselves and be victorious over evil and tyranny!	讓我們一起做好準備，戰勝邪惡與暴政！
+Behold...!	看哪……！
+You are now a Crusader!	你現在是 Crusader 了！
+When the Holy War comes, we shall fight side by side against the forces of evil.	當聖戰來臨時，我們將並肩對抗邪惡勢力。
+Now you are	現在你是
+one of us!	我們的一員了！
+...Brother.	……兄弟。
+...Comrade.	……同志。
+And use this in times of dire peril. It will give you strength when your wounds are most grievous.	在危急時刻使用這個。當你傷勢最重時，它會給你力量。
+Never forget that the Holy War is approaching. We must be prepare for the inevitable tide of evil that will sweep this world. Now, go forth and fight for the principles of freedom and justice!	永遠別忘記聖戰正在逼近。我們必須為那席捲世界、無法避免的邪惡浪潮做好準備。現在，出發吧，為自由與正義的原則而戰！
+It seems that you have not yet completed all of the testing. You will not be ready to become a Crusader until you have completed the tests set before you.	看來你還沒完成所有測驗。在完成擺在你面前的考驗之前，你還沒準備好成為 Crusader。
+Return to me when you have completed all of your tests. When you finally prove eligible, you will join the proud ranks of the mighty Crusaders.	完成所有測驗後再回來找我。當你終於證明自己有資格時，你將加入強大 Crusader 的光榮行列。
+Don't linger around in a place like this and forge your own path towards discovering your own strengths. The day that we will join hands in battle will come soon.	別在這種地方徘徊，去開創自己的道路，發掘自己的力量吧。我們攜手作戰的日子很快就會到來。
+A Novice...?	Novice……？
+So green, and yet,	如此青澀，卻又
+so much potential.	潛力無窮。
+Let me assure you that I'm no criminal. I'm here merely to train myself. Perhaps as you become stronger, you will understand.	我向你保證我不是罪犯。我只是在這裡修練自己。也許等你變強了，你就會明白。
+Hm. You have no business in a place like this. Please leave, and do not interrupt my training.	嗯。你在這種地方沒有事情要辦。請離開，不要打擾我修練。
+What do you want...?	你想做什麼……？
+If you have no business here,	如果你在這裡沒有事情要辦，
+then please leave. A tranquil state of mind is essential in self training...	那就請離開。平靜的心境對自我修練至關重要……
+I wish to improve the sense of serenity in my heart in preparation for the Holy War that is to come. So please, do not disturb me.	我希望為即將到來的聖戰提升內心的寧靜。所以請不要打擾我。
+Do you have business	你找我
+with me, man of the sword?	有事嗎，劍之男兒？
+with me, woman of the sword?	有事嗎，劍之女子？
+I'd like to take the Crusader test.	我想接受 Crusader 測驗。
+You wish to become a Crusader...? Hm, fighting in the Holy War is an admirable goal we may both share.	你想成為 Crusader……？嗯，參與聖戰是我們都可以追求的崇高目標。
+Let me take	讓我
+a look at your face.	看看你的臉。
+Hmm. You wish to become a Crusader, but do not wear a Rosary? I have no business with you if you cannot uphold our customs.	嗯。你想成為 Crusader，卻沒戴 Rosary？如果你無法遵守我們的習俗，我就沒什麼好跟你談的。
+You seem so-so, but also young and ambitious. Ambition may work against you if it is not tempered with patience.	你看起來普普通通，但年輕又有野心。野心若不以耐心調和，可能會對你不利。
+Don't give me a reason to doubt you, and show me your patience. You must endure my test with your patience if you wish to become a Crusader.	別讓我有理由懷疑你，讓我看看你的耐心。如果你想成為 Crusader，就必須以耐心撐過我的測驗。
+You may take my test right away. It's actually quite simple. All you must do is walk to the end of the corridor.	你可以馬上接受我的測驗。其實很簡單。你只需要走到走廊的盡頭。
+You must keep one thing in mind. Under no condition are you allowed to kill the monsters.	你必須記住一件事。無論如何都不准殺死怪物。
+You seem to have a lot of time on your hands. Why don't you do something more productive, like pick Jellopy off the streets or something?	你似乎閒得很。何不做點更有意義的事，比如去街上撿 Jellopy 之類的？
+You're the Swordman from before. What happened, did you fail?	你是之前那個 Swordman。怎麼了，失敗了嗎？
+Let me retake the test.	讓我重新接受測驗。
+What kind of test was that?!	那是什麼測驗啊？！
