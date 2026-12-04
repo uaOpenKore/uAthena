@@ -97481,7 +97481,7 @@ I'll just say that it was	я просто скажу, что его
 stolen from my shop by	украл из моей лавки
 some thief. I should get	какой-то вор. Мне бы и все
 rid of all my keys too...	свои ключи выбросить...
-\t[Locksmith Lockenlock]	
+\t[Locksmith Lockenlock]	\t[Слесарь Lockenlock]
 [Lockenlock]	[Локенлок]
 Zzzz... Argh!	Хр-р-р... Ар-р!
 ...Zzz...	...Хр-р...
@@ -130990,3 +130990,53 @@ illumination becomes blinding.^000000	свет не становится ослепительным.^000000
 ^3355FFAn overwhelming force	^3355FFНепреодолимая сила
 acts against you, preventing	противодействует тебе, не давая
 you from proceeding this way...^000000	пройти этим путём...^000000
+^008800Refine!^000000	^008800Улучшить!^000000
+Back outside	Назад наружу
+No, I don't wanna remove any.	Нет, я не хочу ничего снимать.
+Look up monsters by floor	Поиск монстров по этажам
+About Clock Tower	О Clock Tower
+About the %s Floor	Об этаже %s
+Move to the %s Floor	Перейти на этаж %s
+End Dialogue	Закончить разговор
+Raise Wheel	Поднять колесо
+Lower Wheel	Опустить колесо
+Who are you to ask?	А кто ты такой, чтобы спрашивать?
+First, tell me who you are.	Сначала скажи, кто ты.
+Y-you're a reindeer?!	Т-ты северный олень?!
+How does this Airship fly?	Как летает этот Airship?
+Board [Passenger %s/%s]	Сесть [Пассажиров %s/%s]
+Jeepney?	Jeepney?
+Are there any other Jeepneys?	А есть другие Jeepney?
+Ah... Yes...	А... Да...
+Exchange for %s	Обменять на %s
+Show me other items.	Покажите другие предметы.
+I say no! I don't need that!!	Я сказал нет! Мне это не нужно!!
+I'm not ready	Я не готов
+Exchange my %s	Обменять мой %s
+Manual	Инструкция
+Trade %s	Обменять %s
+Trade Novice equipments	Обменять снаряжение новичка
+Please make me a quiver.	Пожалуйста, сделайте мне колчан.
+What's a quiver?	Что такое колчан?
+View rental equipments	Посмотреть снаряжение в аренду
+^4d4dffOpen the box 1 time (1 %s)^000000	^4d4dffОткрыть шкатулку 1 раз (1 %s)^000000
+It does seem impossible. You should give up.	Это действительно кажется невозможным. Лучше сдайся.
+Sorry, I'm a stupid %s.	Простите, я глупый %s.
+Sure, I'm a cool %s.	Конечно, я крутой %s.
+Enchant Initialization	Сбросить зачарование
+Complete Adjustment	Завершить настройку
+Time (%s)	Время (%s)
+Allow me through	Пропустите меня
+Give me a bottle of %s.	Дайте мне бутылку %s.
+I refuse.	Я отказываюсь.
+Send %s.	Отправить %s.
+Do not pass.	Не пропускать.
+I recommend %s	Советую %s
+See you tomorrow	До завтра
+Give me 1 %s, Rachel	Дайте мне 1 %s, Rachel
+Give me 1 %s with Veins	Дайте мне 1 %s из Veins
+Information guide	Справка
+I'm curious about what you're talking about.	Мне интересно, о чём вы говорите.
+Break up now.	Разойтись сейчас.
+No, my own choice!	Нет, мой собственный выбор!
+^4d4dffOpen the box 10 times (10 %ss)^000000	^4d4dffОткрыть шкатулку 10 раз (10 шт. %s)^000000

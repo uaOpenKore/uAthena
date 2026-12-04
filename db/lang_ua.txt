@@ -97481,7 +97481,7 @@ I'll just say that it was	я просто скажу, що його
 stolen from my shop by	вкрав із моєї крамниці
 some thief. I should get	якийсь злодій. Мені б і всі
 rid of all my keys too...	свої ключі позбутися...
-\t[Locksmith Lockenlock]	
+\t[Locksmith Lockenlock]	\t[Слюсар Lockenlock]
 [Lockenlock]	[Локенлок]
 Zzzz... Argh!	Хр-р-р... Ар-р!
 ...Zzz...	...Хр-р...
@@ -130990,3 +130990,53 @@ illumination becomes blinding.^000000	світло не стає сліпучим.^000000
 ^3355FFAn overwhelming force	^3355FFНездоланна сила
 acts against you, preventing	протидіє тобі, не даючи
 you from proceeding this way...^000000	пройти цим шляхом...^000000
+^008800Refine!^000000	^008800Покращити!^000000
+Back outside	Назад надвір
+No, I don't wanna remove any.	Ні, я не хочу нічого знімати.
+Look up monsters by floor	Пошук монстрів за поверхом
+About Clock Tower	Про Clock Tower
+About the %s Floor	Про %s поверх
+Move to the %s Floor	Перейти на %s поверх
+End Dialogue	Завершити розмову
+Raise Wheel	Підняти колесо
+Lower Wheel	Опустити колесо
+Who are you to ask?	А хто ти такий, щоб питати?
+First, tell me who you are.	Спершу скажи, хто ти.
+Y-you're a reindeer?!	Т-ти північний олень?!
+How does this Airship fly?	Як літає цей Airship?
+Board [Passenger %s/%s]	Сісти [Пасажирів %s/%s]
+Jeepney?	Jeepney?
+Are there any other Jeepneys?	А є інші Jeepney?
+Ah... Yes...	А... Так...
+Exchange for %s	Обміняти на %s
+Show me other items.	Покажіть інші предмети.
+I say no! I don't need that!!	Кажу ж, ні! Мені це не потрібно!!
+I'm not ready	Я не готовий
+Exchange my %s	Обміняти мій %s
+Manual	Інструкція
+Trade %s	Обміняти %s
+Trade Novice equipments	Обміняти спорядження новачка
+Please make me a quiver.	Будь ласка, зробіть мені сагайдак.
+What's a quiver?	Що таке сагайдак?
+View rental equipments	Переглянути спорядження в оренду
+^4d4dffOpen the box 1 time (1 %s)^000000	^4d4dffВідкрити скриньку 1 раз (1 %s)^000000
+It does seem impossible. You should give up.	Це справді здається неможливим. Краще здайся.
+Sorry, I'm a stupid %s.	Вибачте, я дурний %s.
+Sure, I'm a cool %s.	Звісно, я крутий %s.
+Enchant Initialization	Скинути зачарування
+Complete Adjustment	Завершити налаштування
+Time (%s)	Час (%s)
+Allow me through	Пропустіть мене
+Give me a bottle of %s.	Дайте мені пляшку %s.
+I refuse.	Я відмовляюся.
+Send %s.	Відправити %s.
+Do not pass.	Не пропускати.
+I recommend %s	Раджу %s
+See you tomorrow	До завтра
+Give me 1 %s, Rachel	Дайте мені 1 %s, Rachel
+Give me 1 %s with Veins	Дайте мені 1 %s з Veins
+Information guide	Довідка
+I'm curious about what you're talking about.	Мені цікаво, про що ви говорите.
+Break up now.	Розійтися зараз.
+No, my own choice!	Ні, мій власний вибір!
+^4d4dffOpen the box 10 times (10 %ss)^000000	^4d4dffВідкрити скриньку 10 разів (10 шт. %s)^000000
