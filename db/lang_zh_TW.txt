@@ -16611,3 +16611,181 @@ I'll sing a short melody...	我唱一小段旋律……
 and you try after.	然後你跟著唱。
 Here I go.	我開始了。
 Ehem *clears throat*	咳嗯 *清清喉嚨*
+Oy, You got the lyrics wrong!	喂，你歌詞唱錯了！
+Can't you even sing along..?	你連跟著唱都不會嗎……？
+Your pronunciation is very unclear.	你的發音很不清楚。
+Do a better job next time.	下次表現好一點。
+Wonderful! Finished it in one try!	太棒了！一次就唱完了！
+You can become a great Bard. 	你能成為偉大的 Bard。 
+Mmm... So you will not become a Bard.	嗯……所以你不會成為 Bard。
+But I want to give you a souvenir...	不過我想送你一份紀念品……
+Do you want to just change jobs now?	你想現在就轉職嗎？
+Or do you want a present.	還是想要禮物？
+Just change my job please.	請直接幫我轉職。
+I'd be thankful for a present.	如果有禮物我會很感激。
+So bring some trunks.	那就帶些 trunks 來。
+Very well! Hope you sing happy enjoyable songs.	很好！希望你唱出快樂愉悅的歌。
+Live like the wind and the clouds!	像風和雲一樣生活吧！
+See you again next time!	下次見！
+Hmm... very well, bring some trunks.	嗯……很好，帶些 trunks 來。
+I will give you a gift once you bring them.	你帶來後我會送你禮物。
+Eh, you still haven't become his friend?	咦，你還沒和他成為朋友嗎？
+Talking will not be enough.	光是聊天還不夠。
+And talk with the village people, too...	也要和村裡的人聊聊……
+Hmm... this time you can do better, right?	嗯……這次你能做得更好，對吧？
+Let's try again, you can do it.	我們再試一次，你做得到的。
+I'll sing one part...	我唱一段……
+and you try it after.	然後你跟著唱。
+Here we go.	開始了。
+*Ehem*	*咳嗯*
+So don't forget the trunks.	所以別忘了 trunks。
+It doesn't matter what kind, as long as they are 60 of the same sort...	哪種都無所謂，只要是同一種的 60 個……
+Mmm? Seems like you haven't prepared all trunks the yet? 	嗯？你似乎還沒準備好所有的 trunks？ 
+Do you want to just change jobs anyways?	你還是想直接轉職嗎？
+Yes, just change my job already.	是的，直接幫我轉職吧。
+No, I'll go prepare them.	不，我去準備。
+Hmm... ok, bring some ^3355FFtrunks^000000.	嗯……好，帶些 ^3355FFtrunks^000000 來。
+Doesn't matter what kind, as long as they are 60 of the same sort.	哪種都無所謂，只要是同一種的 60 個。
+I'll give you a present if you bring them.	你帶來的話我會送你禮物。
+Whee~ whee~ whee~	咻～咻～咻～
+Good job. I will make you a job change souvenir with this.	做得好。我會用這些幫你做一份轉職紀念品。
+Wait just a moment.	稍等一下。
+^3355FFScrape Scrape Tang Tang^000000	^3355FF刮刮 噹噹^000000
+^3355FFSqueak Squeak Scratch Scratch^000000	^3355FF吱吱 嘎嘎^000000
+Here you go, a souvenir. It is useful when you sing.	給你，一份紀念品。唱歌時很有用。
+Hope you sing happy songs.	希望你唱快樂的歌。
+[Lost Soul]	[迷失的靈魂]
+Thank you for hearing me out.	謝謝你聽我說。
+Please talk to the others first.	請先和其他人談談。
+^0000FF- 1 3-Carat Diamond^000000	^0000FF- 1 個 3-Carat Diamond^000000
+^0000FF- 1 Witherless Rose^000000	^0000FF- 1 朵 Witherless Rose^000000
+^0000FF- 1 Immortal Heart^000000	^0000FF- 1 個 Immortal Heart^000000
+Please find these things quickly...	請盡快找到這些東西……
+I have said all I have needed to say. Thank you.	我想說的都說完了。謝謝你。
+I am here because I wanted	我在這裡是因為我曾想要
+*sniff sniff*	*抽泣 抽泣*
+The little boy is crying and	小男孩在哭，
+it doesn't look like you're	看起來你
+going to be able to stop him.	沒辦法讓他停下來。
+Hey, Thank you for helping	嘿，謝謝你
+me earlier ^_^	剛才幫了我 ^_^
+Excuse me. *sniff*	不好意思。*抽泣*
+I don't suppose you couldvhelp me?	你應該沒辦法幫我吧？
+Go on...	說吧……
+No, I'm busy.	不，我很忙。
+Waaaaaaaaaaaaaah~	哇啊啊啊啊啊啊啊～
+Well you see, I was doing some	是這樣的，我在幫
+shopping for my daddy, who's	我爸爸買東西，他是
+an alchemist, and on my way home	Alchemist，結果在回家路上
+a thief came and took my shopping!	有個小偷搶走了我買的東西！
+I'll get you your stuff.	我會幫你把東西拿回來。
+Awww, that's too bad.	喔，那真糟糕。
+Really!?	真的嗎！？
+You'll do that for me?	你願意幫我？
+Ok, what I need is:	好，我需要的是：
+Wow, Thank you so much!	哇，太謝謝你了！
+You're so helpful, I think I	你真熱心，我想我
+know of a few other people	知道還有幾個人
+who could use your help.	需要你的幫助。
+Lead the way.	帶路吧。
+Umm... Not right now.	嗯……現在不行。
+Okay, come back when you change your mind.	好吧，改變主意再回來。
+Awww... you haven't found all the items yet.	喔……你還沒找到所有道具。
+Remember, it was:	記住，是：
+Okay, here we go.	好，我們走吧。
+It seems you have some skill	你似乎還有剩餘的
+points left. I can't warp you	技能點數。在你用完之前，
+to my friends until you use them.	我無法把你傳送到我朋友那裡。
+Welcome to the lost plane	歡迎來到迷失的境域
+This is where souls of	這裡是那些
+those who have passed on	已經逝去的靈魂
+go if they have not yet	所來之處，他們仍未
+let go of what they believe	放下自己認為
+they were meant to do.	命中注定要做的事。
+to protect people with my	用我強壯的手臂
+strong arms.	保護人們。
+Yet they were not strong	然而它們卻不夠強壯，
+enough to protect myself	無法保護我自己
+and those I truly loved...	和我真正所愛的人……
+So now I float here in	所以現在我在死亡中
+death, reflecting on the past	漂浮於此，反思過去，
+and how it could have been	想著如果我更強大，
+different had I been stronger.	一切會有多麼不同。
+But with time I have decided	但隨著時間過去，我明白了
+that dwelling on the past	沉溺於過去
+accomplishes nothing.	毫無意義。
+Only actions can protect	只有行動才能保護
+those around you.	你身邊的人。
+You seem strong.	你看起來很強。
+I shall join you, and add	我將與你同在，把
+My strength to yours so	我的力量加到你身上，
+that you might protect others.	讓你能保護他人。
+I have said all I have	我想說的
+needed to say. Thank you.	都說完了。謝謝你。
+It seems that you already know where you are.	看來你已經知道自己身在何處了。
+to cure the sick an injured	用我的草藥和藥水
+with my herbs and potions.	治療病人和傷者。
+But I was inexperienced	但我經驗不足，
+and accidentally mixed	不小心混合了
+ingrediants I should not have...	不該混合的材料……
+Those I was trying to save,	我想拯救的人、
+myself, and families in the	我自己，還有附近的
+close vicinity all in flames	家庭全都陷入火海，
+because of my incompetance.	都是因為我的無能。
+I've spent years here furious	我在這裡氣了自己好多年，
+at myself for making that one	只因為犯了那一個
+simple mistake.	簡單的錯誤。
+Sure, lots of people make	當然，很多人都會
+mistakes, but seldom on that scale.	犯錯，但很少錯到那種程度。
+And so I shall join you, so as to	所以我將與你同在，
+be a guiding voice, reminding you	成為引導你的聲音，提醒你
+that you should always prethink	行動之前永遠要
+your own actions.	先想清楚。
+I guess it's time for my story...	我想該輪到我說故事了……
+Study. Study. Study.	讀書。讀書。讀書。
+All I ever did was study.	我這輩子只做了讀書這件事。
+Oh! The things I learnt.	喔！我學到的那些東西。
+My vocabulary was larger than	我的詞彙量比
+others, I new the names of all	別人多，我知道當地所有
+the local plants, I even helped	植物的名字，我甚至協助
+in the writing of the code for	撰寫了 AI 守護者
+the AI Guardian, Apocolypse.	Apocolypse 的程式碼。
+But in all my time studying	但在我讀書的所有時間裡，
+I never made any time for	我從未留時間給
+friends, and never spent any	朋友，也從未花時間
+time with my family.	陪伴家人。
+It wasn't until one day when I got sick from lack of sleep and	直到有一天我因為睡眠不足而病倒，
+no one came to my aid, that I realised just how lonely I was.	卻沒有人來幫我，我才明白自己有多孤單。
+So I wish to join with you.	所以我希望與你同在。
+I shall be that gentle reminder	我將成為溫柔的提醒，
+that no matter how important	無論某件事
+something is to you, you must	對你有多重要，你都必須
+always make time for friends and family.	永遠留時間給朋友和家人。
+So you have listened to the tales of my friends?	所以你聽了我朋友們的故事？
+They aren't bad people they've just been depressed for so very long.	他們不是壞人，只是消沉了太久太久。
+But they seem to have renewed vigour since they talked to you.	但和你談過之後，他們似乎重新振作了。
+I haven't seen them this lively ever.	我從沒見過他們這麼有活力。
+You seem to have a gift with people, so with your permisson,	你似乎很懂得與人相處，所以如果你同意，
+I would like to make you a Soul Linker.	我想讓你成為 Soul Linker。
+Very Well then.	那好吧。
+You are now a Soul Linker.	你現在是 Soul Linker 了。
+Please try to help others.	請試著幫助他人。
+If you change your mind come and talk to me.	如果你改變主意，就來找我談。
+Honor to the warriors!	向戰士們致敬！
+to Valhalla,	前往 Valhalla，
+the Hall of Honor.	榮譽殿堂。
+yourself comfortable	在這裡的期間
+while you are here.	請自在一點。
+When you're ready,	等你準備好了，
+It is still possible for you to learn more skills. Please use	你還可以學習更多技能。請先用完
+all of your remaining Skill Points before returning to me.	所有剩餘的技能點數再回來找我。
+I will ask the	我會問
+One...	一……
+memories.	記憶。
+Two......	二……
+Welcome to the Library of the Schweicherbil Magic Academy.	歡迎來到 Schweicherbil 魔法學院圖書館。
+Honors to the warriors!	向戰士們致敬！
+Honor to	向
+the warriors.	戰士們致敬。
+come back to me.	回來找我。
+You will now end	你現在將結束
