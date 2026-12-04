@@ -129057,3 +129057,303 @@ teach you, so just	вас научу, так что
 wait a little~	немного подождите~
 Iron Hammer is gone~	Iron Hammer пропал~
 Waaah~ What do I do~	Ва-а-ах~ Что же мне делать~
+If you bring it one more time	Если принесёте ещё раз,
+I promise to	обещаю
+do my best~	постараться~
+WAAAAAAAAH~!!!	ВА-А-А-А-А-А-АХ~!!!
+AWwwwwn~	О-о-о-ох~
+OMG~!!!	БОЖЕ~!!!
+Not again?!!	Опять?!!
+Tada~!!! Done~!!	Та-дам~!!! Готово~!!
+Hehehe~!!!	Хе-хе-хе~!!!
+I just wanted to scare you~	Я просто хотела вас напугать~
+haha~	ха-ха~
+I finished the skill	Я завершила умение
+and tested it myself.	и сама его испытала.
+Now, with counterfeit I will teach,	Теперь с помощью фальшивок я научу
+-^ff0000 Unfairly Trick^000000-skill	вас умению -^ff0000 Unfairly Trick^000000-
+to you, hehe~.	хе-хе~.
+As a bonus, after you learn this,	А в качестве бонуса, выучив его,
+you can go to our teacher	вы можете пойти к нашему учителю,
+pay a visit to Goodday and have	навестить Goodday, и он научит
+-^ff0000 Greed^000000- skill taught	вас умению -^ff0000 Greed^000000-
+to you as well~.	тоже~.
+Then I will teach you right away...	Тогда я сейчас же вас научу...
+Lend me a paper to write on	Одолжите мне бумажку, чтобы записать,
+and your ear~	и своё ухо~
+-whisper whisper~ whisper whisper~	-шу-шу~ шу-шу~
+Use it as I taught you,	Пользуйтесь, как я научила,
+hope it'll help.	надеюсь, поможет.
+making so many mistakes	наделала столько ошибок
+in the process~.	в процессе~.
+Then, if you find time again	Тогда, если снова будет время,
+come and visit me~	приходите ко мне~
+To achieve the new job quest	Чтобы выполнить новый квест профессии
+-^ff0000Greed^000000- in your list	-^ff0000Greed^000000- из своего списка,
+go visit Goodday at Einbroch's	навестите Goodday в гильдии
+blacksmith guild~.	кузнецов Einbroch~.
+It's been a while~	Давно не виделись~
+Visit me often~	Заходите почаще~
+My name is Akki, was hired by 	Меня зовут Akki, меня наняла
+the Blacksmith Guild to teach.	Гильдия Blacksmith, чтобы учить
+and pass down the skills.	и передавать умения.
+I apologize, but	Прошу прощения, но
+Job Level. You cannot learn it yet.	уровень профессии. Вам ещё нельзя этому учиться.
+Good weather, isn't it?	Хорошая погода, правда?
+It is an excellent day for	Отличный день для
+I want to go by a shining stream	Хочу пойти к сияющему ручью
+with ultimate materials and	с лучшими материалами и
+blazing fire and forget myself	жарким огнём и забыть обо всём
+something special~	что-то особенное~
+Oh ho~	О-хо~
+Is it because you transcended?	Это потому, что вы перевоплотились?
+You look amazing~	Вы отлично выглядите~
+I will give you the skill you	Я снова дам вам умение, которому вы
+learned before again~	научились раньше~
+I am the one who is in charge	Я отвечаю
+of the quest-skills of Blacksmith.	за квестовые умения Blacksmith.
+My name is Master Gooday.	Меня зовут мастер Gooday.
+Most prefer just Gooday, though.	Хотя большинство зовёт просто Gooday.
+A new skill was invented with	Вместе с Merchant Guild создали
+Merchant Guild. Now, the Blacksmith guild	новое умение. Теперь гильдия Blacksmith
+is having an event to	проводит мероприятие, чтобы
+pass down teh skill to	передать это умение
+fellow members.	своим членам.
+Because of this event,	Из-за этого мероприятия
+We have to send even untrained	нам приходится посылать учить даже неопытных
+blacksmiths out to teach skills.	кузнецов.
+Causes me intense troubles	Порой это доставляет мне большие
+sometimes.	хлопоты.
+Hmm, you look like a Blacksmith yourself.	Хм, вы, похоже, тоже Blacksmith.
+Why don't you treat yourself to	Почему бы вам не порадовать себя
+the new -^ff0000 Greed^000000-skill	новым умением -^ff0000 Greed^000000-
+today?	сегодня?
+Whether you learn or not	Учиться или нет —
+is your choice, but I think	ваш выбор, но, по-моему,
+it's one very good	это очень хорошее
+skill~	умение~
+If you want to learn, I will	Если хотите выучить, я
+explain the skill to you and teach	объясню вам умение и научу
+you all the basics of it.	всем его основам.
+Sure, I'd like to learn.	Конечно, я хочу выучить.
+Later~	Позже~
+Mm, Good thinking.	Мм, здравая мысль.
+The newly invented skill	Новое умение
+-^ff0000Greed^000000- allows you to	-^ff0000Greed^000000- позволяет
+automatically loot the items	автоматически подбирать предметы,
+not picked up within 5x5 radius	которые лежат в радиусе 5x5,
+and place them into your inventory.	и класть их в инвентарь.
+It's a very useful and convinient skill,	Это очень полезное и удобное умение,
+While travelling, all kinds of items	В странствиях любые предметы,
+including rare and important ones	в том числе редкие и важные,
+can be achieved very quickly	можно очень быстро собрать
+and put into your inventory.	и положить в инвентарь.
+Every merchant's dream,	Мечта каждого торговца,
+wouldn't you agree?	не так ли?
+Since you decided to learn,	Раз вы решили учиться,
+before starting, you must	прежде чем начать, вы должны
+go through a simple test	пройти простое испытание,
+to see if you qualify.	чтобы проверить, достойны ли вы.
+So listen carefully and follow	Так что слушайте внимательно и выполняйте
+directions.	указания.
+Now, go out and	А теперь идите и
+That is all that is	Это всё, что
+required for teh skill.	нужно для умения.
+Now get started.	А теперь беритесь за дело.
+Mm. Is that so?	Мм. Вот как?
+Ah, it is good to	А, хорошо, когда
+live your life busy	молодая жизнь
+when you're young.	полна дел.
+Just use your time	Просто используйте своё время
+Mm~ back already.	Мм~ уже вернулись.
+Well, without checking, I can tell	Что ж, даже не проверяя, вижу,
+you're quite off from	что вы довольно далеки от того,
+what I asked for.	что я просил.
+This is what I wanted.	Вот что мне было нужно.
+Mm, back already?	Мм, уже вернулись?
+You came back earlier than expected.	Вы вернулись раньше, чем я думал.
+Well, then allow me to see	Что ж, тогда позвольте мне взглянуть
+your bag.	в вашу сумку.
+Hmm~~~~~	Хм-м-м~~~~~
+Ah~ Hmm~	А~ Хм~
+Mm~ You did just as	Мм~ Вы сделали именно так,
+I asked you to. Good.	как я просил. Хорошо.
+Alright, you pass the test.	Ладно, вы прошли испытание.
+The time spent and experience	Потраченное время и опыт,
+gained while collecting the items	полученный при сборе предметов,
+are more important than the	важнее
+price that comes out when you	цены, которую получите, когда
+sell the items.	продадите предметы.
+I wanted to let you know that.	Я хотел, чтобы вы это знали.
+Of course, as a blacksmith,	Конечно, от кузнеца
+you are expected to look at every	ожидают, что он будет видеть в каждом
+item as a possibility to bring you zeny,	предмете возможность заработать zeny,
+but you are also capable	но, по-моему, вы также
+personally of knowledge and	способны на знание и
+honour, in my opinion.	честь.
+You may not think the test	Вам, может, кажется, что испытание
+and the skill have any relationship	и умение никак не связаны
+to each other, but.	между собой, но.
+That was the test and teaching	Такое испытание и наставление
+that my Master passed to me	передал мне мой Мастер,
+when I first became a	когда я впервые стал
+blacksmith.	кузнецом.
+There are too many people	В этом мире слишком много людей,
+trying to gain money	которые стремятся к деньгам
+before anything in this world,	превыше всего,
+and it pains me to see people	и мне больно видеть людей,
+living to see only money	которые видят в своих предметах
+in their items and forgetting	лишь деньги и забывают
+about honour and love of life.	о чести и любви к жизни.
+Forging items and weapons	Ковать предметы и оружие,
+that your friends and others need	которые нужны друзьям и другим,
+and travelling the world to	и путешествовать по миру,
+venture out and face danger yourself	самому идти навстречу опасности
+to seek the materials for refining	в поисках материалов для заточки —
+is the purpose and honour	вот цель и честь
+of blacksmith.	кузнеца.
+The name of the skill	Умение, которое я вам дам,
+I will give to you is called	называется
+-^ff0000 Greed^000000- but	-^ff0000 Greed^000000-, но
+I hope it will be used as	надеюсь, для вас оно будет иметь
+another meaning to you	другой смысл,
+once you receive it.	когда вы его получите.
+Then here is your skill.	Так что вот ваше умение.
+On a day like this, I want to put	В такой день хочется закинуть
+my backpack on and climb a dangerous	рюкзак за спину и подняться на опасную
+mountain where all kinds of goods lie	гору, где лежат всякие товары,
+and go off collecting them.	и пойти их собирать.
+Why don't you become a	Почему бы вам когда-нибудь не стать
+blacksmith someday?	кузнецом?
+Maybe I'll teach you a little skill	Может, я научу вас небольшому умению,
+if you bring me a few things...	если принесёте мне несколько вещей...
+Bring me these items and we'll	Принесите мне эти предметы, и
+see if I feel like giving it to you.	посмотрим, захочу ли я вам его дать.
+1 Red Potion	1 Red Potion
+20 Sticky Mucus	20 Sticky Mucus
+3 Empty Bottles	3 Empty Bottles
+5 Jellopies	5 Jellopies
+1 Unripe Apple	1 Unripe Apple
+1 Grape	1 Grape
+1 Coal	1 Coal
+3 Cyfars	3 Cyfars
+Time to roll my lucky dice.	Пора бросить мои счастливые кости.
+Good luck, I almost never lose.	Удачи, я почти никогда не проигрываю.
+I can't believe I lost!	Не могу поверить, что проиграл!
+I NEVER lose...	Я НИКОГДА не проигрываю...
+I win again!!	Я снова выиграл!!
+I'm not teaching you	В этот раз я
+anything this time. Come	ничему не научу. Приходите,
+back if you want to Try	если захотите попробовать
+again	ещё раз
+If you are not a Crusader,	Если вы не Crusader,
+then you have no business	то у вас нет ко мне
+with me...	дел...
+Hey, you were lucky I	Эй, вам повезло, что я
+even taught you the	вообще научил вас
+skill I did! Don't press	того умения! Не испытывайте
+your luck.	судьбу.
+1 Crystal Mirror	1 Crystal Mirror
+1 Alcohol	1 Alcohol
+1 China	1 China
+1 Apple	1 Apple
+3 Bananas	3 Bananas
+5 Well-baked Cookies	5 Well-baked Cookies
+I can teach you a secret	Я могу научить вас тайному
+technique passed down through	приёму, который передаётся в моей
+my family for generations. My	семье из поколения в поколение. Моя
+family has guarded this secret	семья годами хранила эту тайну,
+for years, but I could teach	но я мог бы научить
+for a few supplies.	за несколько припасов.
+I am running low on on a few	У меня заканчиваются некоторые
+things. Here is my list:	вещи. Вот мой список:
+5 Cursed Rubys	5 Cursed Rubys
+5 Harpy's Feathers	5 Harpy's Feathers
+30 Pet Food	30 Pet Food
+Come back when you've Learned	Возвращайтесь, когда больше узнаете
+more about being a Hunter.	о том, как быть Hunter.
+You need to have at least 40	Сначала вам нужно иметь как минимум 40
+levels as a hunter first.	уровней как hunter.
+Ahh, my apprentice, you	А-а, мой ученик, ты
+came to visit me...	пришёл меня навестить...
+Is there something I can	Чем я могу тебе
+help you with? I believe	помочь? Кажется,
+you have the wrong old man.	ты не к тому старику пришёл.
+Hmm? You are...	Хм? Ты...
+Ah, you want to learn about	А, ты хочешь снова выучить
+Charge Attack again? Alright, then	Charge Attack? Ладно, тогда
+I will teach you.	я тебя научу.
+...The Candy cane and Witherless Rose	...Candy cane и Witherless Rose,
+you brought, can you please	что ты принёс, можешь, пожалуйста,
+show them to me?	мне показать?
+Show them	Показать
+Don't show them	Не показывать
+... I remember them. Back when	... Я помню их. Когда-то
+I lived in the jaws of death, suffering.	я жил в пасти смерти, страдая.
+It was extremely painful, but ah,	Было ужасно больно, но ах,
+the happiness experienced as	какое счастье я испытывал,
+I became stronger.	становясь сильнее.
+Is it so... the beginning. Free from	Неужели так... начало. Свободный от
+thoughts of inconfidence and	мыслей о неуверенности и
+striving to be the best	стремящийся быть лучшим
+in the world...	в мире...
+I want to return back to the	Я хочу вернуться к
+beginning and try my best	началу и ещё раз
+once more. Even though	постараться изо всех сил. Даже если
+I may lose everything, to seek	я могу всё потерять, искать
+my meaning seems worth it.	свой смысл, кажется, того стоит.
+Life may betray me,	Жизнь может меня предать,
+But then, I will try even harder	Но тогда я буду стараться ещё больше
+and never give up.	и никогда не сдамся.
+I sincerely thank you,	Искренне благодарю тебя,
+my young knight.	мой юный рыцарь.
+In return, I present you	Взамен я дарую тебе
+a skill I discovered in my days.	умение, которое открыл в своё время.
+It's not much, but	Это немного, но
+it will be of help in the future.	потом оно тебе поможет.
+Talk to me when you are ready.	Поговори со мной, когда будешь готов.
+Is that so? Too bad.	Вот как? Жаль.
+See me again if you	Приходи снова, если
+change your mind.	передумаешь.
+That's all a boring old tale and	Это всё скучная старая история, и
+I cannot return to such time, and yet,	я не могу вернуться в то время, а между тем
+life was much more thrilling then.	жизнь тогда была гораздо увлекательнее.
+Those eyes... Ah, you must have	Эти глаза... А, ты, наверное,
+seen the ways of our cavalry.	видел, как живёт наша кавалерия.
+I won't ask you how you felt	Я не буду спрашивать, что ты почувствовал
+or what you thought.	или что подумал.
+What am I a knight of? What	Рыцарем чего я являюсь? Ради чего
+am I training for? I can no longer	я тренируюсь? Я уже не
+recollect.	припоминаю.
+...It's a boring life tale. Past	...Это скучная жизненная история. Прошлое
+or not, I have no answer	или нет, у меня нет ответа
+of now. That is the destiny	на сегодня. Такова судьба
+of one who lost freedom in a mass.	того, кто потерял свободу в толпе.
+Observation? That is good.	Наблюдать? Это хорошо.
+You can observe training as well,	Можешь и на тренировку посмотреть,
+so go out to the training area if you want to.	так что иди на тренировочную площадку, если хочешь.
+Sir Meroze is probably out there	Сэр Meroze, наверное, там
+training the cavalry.	тренирует кавалерию.
+...a new faced knight.	...новое лицо среди рыцарей.
+Which division are you from?	Из какого ты подразделения?
+I am knight of the 7th Cavalry Division,	Я рыцарь 7-го кавалерийского подразделения,
+Aesop Razia.	Aesop Razia.
+Ah, not part of the Cavalry Division?	А, ты не из кавалерийского подразделения?
+A knight of liberty... how envious.	Свободный рыцарь... как завидно.
+Better than being caged within walls	Лучше, чем сидеть в клетке за стенами
+and not being able to do anything	и не иметь возможности ничего делать
+or just plain not doing anything.	или просто ничего не делать.
+I do not know what you think of	Не знаю, что ты думаешь о
+the Division, but matters are	подразделении, но дела
+worse than what others think.	хуже, чем думают другие.
+If you want to see what I mean,	Если хочешь увидеть, о чём я,
+go observe as the others train.	сходи посмотри, как тренируются остальные.
+They are probably training in the area	Они, наверное, тренируются на площадке
+to the side. Go watch them.	сбоку. Иди посмотри.
+Go confirm the misery	Убедись в этой убогости
+with your own two eyes.	своими глазами.
+A knight of liberty like yourself might now know,	Свободный рыцарь, как ты, может и не знать,
+but realize that there are those who	но осознай, что есть те, кто
+forget their identity while training in a cage	забывает, кто они, тренируясь в клетке,
+like those here.	как те, что здесь.
+I am the noble Prontera's	Я благородный рыцарь Prontera
