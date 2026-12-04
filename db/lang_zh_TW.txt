@@ -16333,3 +16333,52 @@ Dancer job change	Dancer 轉職
 applications?	申請？
 of the combined skill,	合奏技能
 ^CD6889Mental Sensing^000000?	^CD6889Mental Sensing^000000 的？
+Instant monster death.	讓怪物立即死亡。
+Doubles damage.	傷害加倍。
+Increases experience.	增加經驗值。
+Increases attack speed.	提升攻擊速度。
+2. Which is considered	2. 跳完舞後，
+bad etiquette on the dance	在舞池上
+floor after a dance?	哪種行為被視為失禮？
+Thank your partner.	感謝你的舞伴。
+Praise your partner's dance.	稱讚舞伴的舞技。
+Ask to dance a different dance.	邀請對方跳另一支舞。
+Criticize your partner.	批評你的舞伴。
+3. Which is not an	3. 一起跳舞時
+appropriate response	對方出錯，
+when someone makes	以下哪一種
+a mistake while you	回應
+are dancing together?	並不恰當？
+Smile at each other and continue dancing.	相視一笑，繼續跳舞。
+Point out the mistake.	指出對方的錯誤。
+Ignore it if the dancer does not realize it.	如果對方沒發現就別在意。
+Give them a smile.	給對方一個微笑。
+can you change jobs	你可以在哪裡轉職
+to a Dancer?	成為 Dancer？
+5. How many dungeons	5. 有幾座地下城
+are directly connected	直接連接
+to Comodo?	Comodo？
+6. Which of the following	6. 以下哪一個
+is not a Cute Pet monster?	不是可愛寵物怪物？
+7. Who is the most	7. 誰是最
+graceful dancer?	優雅的舞者？
+8. What is the	8. Comodo 的
+exact name of the	Kafra 正式名稱
+Kafra in Comodo?	是什麼？
+9. What is my name?	9. 我叫什麼名字？
+10. What is the	10. 以下何者是
+effect of ^CD6889Lullaby^000000?	^CD6889Lullaby^000000 的效果？
+Casts the Blind effect in the area.	使區域內產生黑暗效果。
+Casts the Sleep effect on the area.	使區域內產生睡眠效果。
+Puts a night effect on the area.	使區域內產生夜晚效果。
+Freezes the area.	冰凍區域。
+of the skill ^CD6889Dance Lessons^000000?	技能 ^CD6889Dance Lessons^000000 的效果？
+Increases INT	提升 INT
+Increases the effect of dancing skills	提升舞蹈技能的效果
+Increase damage of Whip weapons.	提升鞭類武器的傷害。
+Inflict Stun on a certain area around the caster.	使施術者周圍一定範圍內的目標昏迷。
+2. What dance uses shoes	2. 哪一種舞蹈使用
+that are designed to make	特別設計的鞋子，
+sound as the dancer rolls	讓舞者在轉動腳步
+their feet and taps the	並踏擊地面時
+ground to create a rhythm?	發出聲響創造節奏？
