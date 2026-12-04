@@ -4765,3 +4765,892 @@ After you confirm that the items	在你確認道具
 are the ones you want to trade,	是你想交易的東西之後，
 When you choose the ^800fffRequest a deal^000000	當你選擇 ^800fff要求交易^000000
 ^800fffwith^000000 command, doing Right-Click.	^800fff（對象）^000000指令（按右鍵）時，
+press the 'Trade' button to finish	按下「Trade」按鈕即可完成
+the trade.	交易。
+If either of the traders do not	如果任何一方
+press the 'OK' button the trade	沒有按「OK」按鈕，交易
+cannot be completed.	就無法完成。
+If either of the traders presses	如果任何一方按下
+the 'Cancel' button to the right of	視窗右側的「Cancel」按鈕
+the window,	，
+the trade will be canceled.	交易就會取消。
+Now, let me explain to you about	現在，讓我向你說明
+the party system.	隊伍系統。
+Party system allows you to organise	隊伍系統讓你能和其他人
+a small group with people	組成一個小團體，
+in order to assist you in hunting	一起狩獵
+aggressive monsters together	主動攻擊的怪物
+or to have fun together.	或一起玩樂。
+You can organise a party by	你可以按下
+pressing the friend button	基本資訊視窗上的
+on the basic information windows or	好友按鈕，或
+by typing a command:	在聊天視窗
+on your chat windows.	輸入指令來組隊。
+Of course, you must be ^4d4dffat least^000000	當然，你的基本技能必須^4d4dff至少^000000
+^4d4dffbasic level 7 or above^000000 for using	^4d4dff達到 7 級以上^000000才能使用
+this party system.	這個隊伍系統。
+I could explain more about the	我還可以進一步說明
+distribution of items or	道具的分配，或
+the distribution of experience	隊伍成員一起獲得的
+which party members have gained	經驗值分配
+together,	，
+but I wish you could try on your	但我希望你之後
+own later.	自己試試看。
+I really want to be in a party with	我真的很想跟你組隊，
+you and help you to level up...	幫你升級……
+It will be unfair to other	不過這對其他
+novices,	Novice 不公平，
+you know... Joining a party is	你知道的……接受隊長的
+possible by accepting an offer from	邀請
+a party master.	就能加入隊伍。
+There is no level requirement for	加入隊伍
+joining a party.	沒有等級限制。
+That's all for the party system.	隊伍系統就是這些了。
+..........by the way, could you	……對了，你能不能
+tell me how to look so cute like	告訴我怎樣才能像你
+you?	這麼可愛？
+I wish I could look cute as you	真希望我能像你
+do.......	一樣可愛……
+Anyhow, I really thank to God.	總之，真的很感謝神。
+Let's shout	我們一起喊
+'Praise the Creator!'	「讚美造物主！」
+You can ^4d4dffopen a chat room^000000	基本技能達到 ^4d4dff4 級以上^000000
+with ^4d4dffbasic skill level 4 or above.^000000	就可以^4d4dff開啟聊天室^000000。
+You can use the chat button on the	你可以使用基本資訊視窗上的
+basic information windows	聊天按鈕
+or by pressing 'Alt+C'	或按「Alt+C」
+Once you open a chat room,	開啟聊天室後，
+you could check chat room member's	你可以在角色名稱上按右鍵
+information by right clicking on a	查看聊天室成員的
+character name.	資訊。
+Also you can register the character	你也可以用同樣的方式
+as your friend through the same	把那個角色登錄為
+way.	好友。
+If you are the master of the room,	如果你是聊天室的主人，
+you can change the room setup.	可以變更聊天室的設定。
+While in the chatting room, you	待在聊天室裡時，你
+cannot hear any chat outside of the	聽不到聊天室外面
+chat room.	的任何聊天。
+...if you have some time,	……如果你有空，
+I can spare some of my time for you	我可以抽點時間陪你
+to open our own chat room on a boat	在 Al De Baran 的船上
+in Al De Baran	開我們自己的聊天室
+..... but I am an NPC.	……不過我是 NPC。
+... ... ....I see.... ...	……我懂了……
+... ... .... Hmm	……嗯
+I know I hang out with you because	我知道我陪著你是因為
+I am an NPC.	我是 NPC。
+But it's ok. Don't worry about	不過沒關係。別擔心
+me.	我。
+I am happy enough for now.	我現在已經夠開心了。
+All throughout the Rune-Midgard's	在整個 Rune-Midgard
+kingdom territory there is a huge	王國的領土上，有一個名為 Kafra 的
+trading center named Kafra,	大型貿易中心，
+which provides many convenience	為冒險者提供許多
+services to adventurers	便利的服務，
+such as personal storage service.	像是個人倉庫服務。
+An NPC at the right side of this	這個大廳右側的
+hall,	NPC
+is one of the Kafra employees.	就是一位 Kafra 職員。
+at ^4d4dffbasic skill 6 or above.^000000	（基本技能需達 ^4d4dff6 級以上^000000）。
+If you haven't listened to the	如果你還沒聽過
+Kafra Employee for the services	Kafra 職員介紹
+they're providing to adventurers,	她們為冒險者提供的服務，
+please do.	請去聽聽看。
+When you carry too much items at	當你一次帶太多
+once,	道具時，
+you cannot attack or recover	就無法攻擊或恢復
+yourself.	自己。
+so I recommend you to have some	所以我建議你保留一些
+available space	空間
+and you use Storage, which is Kafra	並使用 Kafra 的
+Service.	倉庫服務。
+Oh, do you? you're as smart as much	喔，是嗎？你跟你的可愛程度
+as you are cute!	一樣聰明呢！
+I, Pitch am very impressed with	我，Pitch，對此印象深刻
+Our official website has many	我們的官方網站有很多
+resources, doesn't it?	資源，對吧？
+Do you wish to learn about a different subject?	你想學習其他主題嗎？
+^4d4dffEmoticons^000000 are commonly used online	^4d4dff表情符號^000000在網路上常用來
+for ^4d4dffdisplaying your feelings^000000 and	^4d4dff表達你的感受^000000，並讓
+better communication between 	彼此之間的溝通更順暢
+However, in Ragnarok,	不過，在 Ragnarok 中，
+there is a requirement for using	使用表情符號
+emoticons.	有一個條件。
+You must be at least ^4d4dffbasic skill^000000	你的^4d4dff基本技能^000000必須至少
+^4d4dfflevel 2 or above^000000 in order to use 	^4d4dff達到 2 級以上^000000才能使用
+emoticons	表情符號
+You can check emoticons you have	按「Alt+L」和「Alt+M」
+registered as shortcut keys and	可以查看你登錄為快捷鍵的
+the list of available emoticons by	表情符號以及
+pressing 'Alt+L' and 'Alt+M'.	可用的表情符號清單。
+this is also fully explained on our	這些在我們的
+official website as well.	官方網站上也有完整說明。
+Ah! I must say,	啊！我必須說，
+the honest expression of one's	誠實表達自己的
+feelings is essential for a	感受對一段
+relationship.	關係至關重要。
+Yes, I agree with your point of	是的，我同意你的
+view that too much touchy-feely	看法，太過多愁善感
+could be a problem!	可能會是個問題！
+However, sice the chatting is the	不過，因為聊天是
+only way of expressing oneself to	在網路上向他人
+others online,	表達自己的唯一方式，
+emoticons are much more helpful to	表情符號對
+display your emotions.	表達情緒很有幫助。
+Oh well, so what I was saying is,	喔，總之我要說的是，
+you can directly use emoticons by	你可以用「Alt+M」
+registering them on your shortcut	把表情符號登錄在快捷鍵上
+keys with the 'Alt+M'	直接使用
+or you can type a command for an	或在聊天視窗輸入
+emoticon on your chat windows such	表情符號的指令，例如
+as ^4d4dff/heh^000000	^4d4dff/heh^000000
+You can play rock, scissors and	你可以玩剪刀、石頭
+paper	、布
+by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	按 ^4d4dffCTRL^000000 加 ^4d4dff-^000000、^4d4dff=^000000 和 ^4d4dff\\^000000
+key.	鍵。
+Of course you can type ^4d4dff/gawi^000000,	當然，你也可以在聊天視窗輸入 ^4d4dff/gawi^000000、
+^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 和 ^4d4dff/bo^000000
+which mean rock, scissors and paper	它們是韓文的石頭、剪刀、布
+in Korean on your chat windows.	。
+There are many new emoticons which	新增了許多
+have been newly added,	新的表情符號，
+please check all new emoticon	請在聊天視窗輸入
+commands by typing ^4d4dff/emotion^000000 on your	^4d4dff/emotion^000000 查看所有新的表情符號
+chat windows.	指令。
+............HuHu	……呼呼
+Don't you need anything else?	你還需要什麼嗎？
+I hope you are healthy.	祝你身體健康。
+Do you want to battle without	你想在不懂基本知識的情況下
+knowing the basic knowledge?	就去戰鬥嗎？
+Go meet the helper right next to	先去找我旁邊的助手，
+me, and listen to him first.	聽聽他怎麼說吧。
+The 2nd course is for Monster hunting,	第 2 個課程是狩獵怪物，
+you can use what you've learned in	你可以運用在
+the Practical Course.	實作課程中學到的東西。
+I hope you fight well with monsters,	希望你運用所學，
+based on what you know.	和怪物好好戰鬥。
+You don't need to feel the burden, I	你不需要有壓力，我
+just want you to enjoy the experience	只是希望你享受
+of being engaged in battle.	戰鬥的體驗。
+If you want to get out of the 2nd	如果你想離開第 2
+course, talk to the helper who is in	個課程，就去找
+the North section of the field.	場地北區的助手。
+Now then, do you want to try?	那麼，你要試試看嗎？
+I want to learn more.	我想再多學一點。
+Just feel free to fight.	儘管去戰鬥吧。
+These will help you if you have	遇到緊急狀況時，
+an emergency.	這些會幫上你的忙。
+I will give you a weapon and	我會給你一把武器和
+guard.	防具。
+Then, you can talk to our	然後，你可以去找左邊的
+instructor to the left and learn	教官，學習
+more. When you are ready, please	更多。準備好後，請
+come back again.	再回來。
+I told you that you have to be	我跟你說過你必須
+But as you know 'A failure can	不過你也知道，「失敗
+become a stepping stone to	為成功
+success'	之母」
+No, I want to prepare more.	不，我想再多準備一下。
+Then, why don't you talk to the	那麼，你何不去找
+helper who is next to me?	我旁邊的助手呢？
+When you are ready, please come	準備好後，請
+back again.	再回來。
+You have passed the 1st training	你通過了第 1 個訓練
+course! Wow~ I guess now you	課程！哇~我想現在你
+understand a little bit more about	對 Ragnarok Online
+Ragnarok Online.	更了解一點了。
+You will learn the fundamentals of	你將透過這堂課學到
+actual battle through this class.	實戰的基礎。
+If you did your best throught the	如果你在
+Informative class, you are supposed	資訊課程中盡了全力，
+to have been given some starting	應該已經拿到一些
+equipment.	初始裝備。
+Please check your	在投入戰鬥前，
+equipment before you engage in	請檢查你的
+battle. Are you sure you've	裝備。你確定
+equipped all of your equipment,	已經穿戴好所有裝備，
+your weapons and armor?	包括武器和防具了嗎？
+Do you understand these battle commands?	你明白這些戰鬥指令嗎？
+Now, I will teach you about monster	現在，我會教你怪物的
+behaviors and properties, experience	行為與屬性、戰鬥中
+gained through battle, and items you	獲得的經驗值，以及
+can earn from dead monsters.	擊敗怪物後能得到的道具。
+Field Combat Training can be	野外戰鬥訓練
+actually pretty dangerous for	對新冒險者來說
+new adventurers. Let me give you	其實相當危險。讓我
+a little more strenght through the	用我的魔法力量
+power of my magic.	給你多一點力量吧。
+Haaaaaaa~!	哈啊啊啊啊~！
+Which subject	你想要我
+should I cover	先講
+first for you?	哪個主題？
+Feel free to ask me if you have any questions.	有任何問題，儘管問我。
+Oh, do you want to listen again?	喔，你想再聽一次嗎？
+Which one do you want to know?	你想知道哪一個？
+Basic info on Monster Hunting	狩獵怪物的基本資訊
+First, you place the cursor on a	首先，把游標放在
+monster. When you left click, you	怪物上。按下左鍵，你
+will hit the monster once.	就會攻擊怪物一次。
+If you are too lazy to keep left	如果你懶得一直
+clicking, left click on the monster	按左鍵，就按住
+while holding the ^4D4DFF'CTRL'^000000 key. You	^4D4DFF'CTRL'^000000 鍵再用左鍵點擊怪物。你
+will then continue attacking the	就會持續攻擊
+monster until one of you is dead,	怪物，直到其中一方死亡，
+or you run away.	或你逃跑為止。
+You can also just hold down the	你也可以在游標
+left mouse button while the cursor	位於怪物上時按住
+is on the monster. Still, there are	滑鼠左鍵。不過，還是有
+some people who are even too lazy	一些人懶到
+If you're one of them, type the	如果你是其中之一，就在聊天視窗
+comman ^E79E29/nc^000000 in your Chat Window.	輸入指令 ^E79E29/nc^000000。
+Then, when you left click	這樣，當你用左鍵點擊
+a monster, you'll just continuously	怪物時，就會持續
+attack it!	攻擊它！
+If a monster happens to have the	如果怪物剛好有
+Undead property, you can use the	Undead 屬性，你剛好
+'Heal' skill to attack if you	有「Heal」技能的話，
+happen to have it.	就可以用它來攻擊。
+When you use the Heal skill while	當你按住
+holding down the ^4D4DFF'Shift'^000000 key, you	^4D4DFF'Shift'^000000 鍵使用 Heal 技能時，你
+can target the monster with the	可以把 Heal 技能
+Heal skill to damage it.	對準怪物造成傷害。
+Of course for this skill, we do	當然，這個技能也
+have a very convenient option for	有很方便的選項
+lazy people too.	給懶人用。
+Type the command ^E79E29/ns^000000 in your Chat	在聊天視窗輸入指令 ^E79E29/ns^000000
+This will allow you to attack	這樣你就能用 Heal 技能
+monsters by using the heal skill	攻擊怪物，
+without holding the shift key.	不需要按住 shift 鍵。
+Handy, huh?	很方便吧？
+There are many aggressive monsters.	有許多主動攻擊的怪物。
+They will attack you, before you're	牠們會在你
+even close to them.	還沒靠近時就攻擊你。
+Also there are few monsters	另外，也有一些怪物
+that are very cooperative with their	非常團結。
+tribe. If you attack one of them,	如果你攻擊其中一隻，
+others will come after you for	其他的就會來找你
+revenge.	報仇。
+Every monster are specified with	每隻怪物都有
+their types, sizes and properties.	各自的種族、體型和屬性。
+For instance, monster types are 	舉例來說，怪物的種族
+include: demi-human, brute, immortal	包括：亞人、動物、不死
+or devil	或惡魔
+Once you acknowledge which type a	一旦你知道怪物
+monster is, you will be able to 	是哪個種族，你就能
+lead an easy battle.	輕鬆地戰鬥。
+Also, if you can have some cards	另外，如果你有一些
+for your weapons which increases	能提升對特定種族
+the damage upon certain monster	怪物傷害的
+types,	武器卡片，
+or cards for your armours which	或能減少
+reduces the damage taken, it will	所受傷害的防具卡片，
+be much easier for you to battle	和怪物戰鬥
+against monsters.	就會容易得多。
+Monsters are seperated by their	怪物依體型
+sizes such as small, medium and	分為小型、中型和
+large.	大型。
+There are a few cards that allows	有一些卡片
+you	能讓你
+to do more damage followed by the	依怪物的體型
+monster size.	造成更多傷害。
+Also every weapon have their	另外，每種武器都有
+strengths and weaknesses. Size of the	各自的優缺點。武器的
+weapon affects on the damage of the 	體型修正會影響
+weapon dealth with monsters.	武器對怪物造成的傷害。
+For instance, dagger class weapons	舉例來說，短劍類武器
+do 100% damage on the small sized	對小型
+mosnters but they only do 50% on	怪物造成 100% 的傷害，但對
+You are allowed to use your	你可以使用你的
+^4d4dffpersonal Kafra storage^000000	^4d4dff個人 Kafra 倉庫^000000
+to use the ^4D4DFF'Ctrl'^000000 key every time	連每次都按 ^4D4DFF'Ctrl'^000000 鍵
+they attack a monster.	攻擊怪物都嫌麻煩。
+the large monsters.	大型怪物只能造成 50%。
+For the monster property, there are	怪物的屬性有
+water, wind, earth, fire, shadow	水、風、地、火、暗
+ghost and holy.	念和聖。
+If you attack a monster with the	如果你用相剋的屬性
+opposite property of it, you can do	攻擊怪物，就能造成
+more damages than the damage you	比平常更多的
+normally do.	傷害。
+Also, if you attack a monster with	另外，如果你用與怪物
+the same property of the monster,	相同的屬性攻擊，
+the damage will be significantly	傷害會大幅
+reduced or you will do no damage at	降低，甚至完全
+all, also there is a possibility 	無法造成傷害，還有可能
+that you will heal the monster.	反而治療怪物。
+For instance, in case of a ghost	舉例來說，對於念屬性的
+property monster, normal weapons	怪物，一般武器
+cannot do any damage on the	完全無法對牠
+monster, but weapons with property	造成傷害，但有屬性的武器
+can.	可以。
+Basically, a character who deals	基本上，對怪物造成
+the most damage on a monster	最多傷害的角色
+receives the most experience points	能從該怪物獲得
+from the monster.	最多經驗值。
+Therefore you receive a certain %	因此你會依照
+of experience points in proportion	你對怪物 HP 造成的傷害
+to the damage you've done on the HP	比例，獲得
+amount of a monster.	一定 % 的經驗值。
+Let's say, there is a character	假設有一個角色
+name 'Z'. Z does 65 damage on a 	名叫「Z」。Z 對一隻
+monster that possess 100 HP and	擁有 100 HP、死亡時
+gives 1000 experience points when	給予 1000 經驗值的怪物
+it's dead. Then, the expereicen	造成了 65 點傷害。那麼
+points Z receives from the monster	Z 從這隻怪物獲得的經驗值
+will be '650'.	就是「650」。
+This is how you gain the experience	經驗值就是這樣
+points.	獲得的。
+However, this rule applies	不過，這個規則
+differently following certain	在某些情況下
+situations.	會有所不同。
+If there are two people who did the 	如果有兩個人對同一隻怪物
+same 65 damage on one monster, the	都造成了 65 點傷害，
+experience points that each one of	他們各自從怪物
+them receives from the monster	獲得的經驗值
+beco\tmes different, affected by	會依怪物
+remaining HP amount of the	剩餘的 HP
+monster.	而有所不同。
+For instance, somebody 	舉例來說，有人
+does damage on a monster while	在你攻擊怪物時
+you're hitting it and he did the	也對牠造成傷害，而且
+same amount of damage you did.	跟你造成的傷害一樣多。
+Then, you will receive 2/3 of the	那麼，你會獲得該怪物
+whole experience points that	所能給予的全部經驗值的
+monster can give you, the other one	2/3，另一個人
+will receive 1/3.	則獲得 1/3。
+However, attacking a monster that	不過，在 Ragnarok Online 中，
+somebody already started to hit is	不建議攻擊別人
+not suggested in Ragnarok Online.	已經開始攻擊的怪物。
+That action is regarded as an 	那種行為被視為
+ill-mannered behaviour. For party	沒禮貌的舉動。組隊時，
+play, the master can set up	隊長可以把
+the experience distribution to the	經驗值分配設定為
+equally share option.	平均分配選項。
+With this method, party members can 	用這個方法，隊伍成員可以
+share their experience followed by 	依照角色等級和
+their character level and numbers	隊伍人數
+of the party.	分享經驗值。
+Also there is an experience	此外，組隊還有
+benefit for party play which allows	經驗值加成，讓你
+you to gain more experience points	比單獨遊玩
+than playing solo,	獲得更多經驗值，
+you can take advantage of the	你可以利用這個
+system for faster leveling.	系統更快升級。
+When you kill monsters, you can	擊敗怪物時，你有機會
+obtain items by chance. Besides,	獲得道具。另外，
+certain characters can use the	某些角色可以使用
+'Steal' skill in order to steal	「Steal」技能
+items from monsters.	從怪物身上偷取道具。
+Don't you worry about the steal	別擔心偷竊
+skill causing you to not find any	技能會讓你擊敗怪物後
+items after you kill them. The	找不到任何道具。
+steal skill works on the item drop	偷竊技能的道具
+rate independently from the normal	機率與一般的
+rate.	掉落率是各自獨立的。
+In case you kill a mosnter with 	如果你和其他人
+other people, a person who did the	一起擊敗怪物，造成
+most damage has a prior rights to	最多傷害的人擁有
+obtain items.	取得道具的優先權。
+Please take care of the equipment	請好好愛惜你在
+you've received through the	訓練課程中獲得的
+training courses. Once you lose the	裝備。一旦弄丟了
+equipment, you can never get them	這些裝備，就再也
+back.	拿不回來了。
+Hey there~	嘿，你好~
+I'm here to provide	我在這裡
+you with a little instruction	給你一些指導
+These monsters are all weak	這些怪物都很弱，
+and easy to kill. But be careful,	很容易打倒。不過要小心，
+a lot of them are aggressive	牠們很多都會主動攻擊，
+and out for blood!	渴望鮮血！
+But don't worry so much,	不過別太擔心，
+They're not impossible for	對 Novice 來說牠們
+Novices. So would you	並非無法戰勝。所以你要
+You have practised a lot, would you like to go on with further training?	你已經練習很多了，要繼續進一步的訓練嗎？
+Don't forget about everything you've learnt here. Have a nice trip.	別忘了你在這裡學到的一切。旅途愉快。
+So you want to stay here longer? Continue training, and train hard!	所以你想在這裡多待一會兒？繼續訓練，努力訓練吧！
+You have come from far away.	你從遠方而來。
+Thank you for coming here	感謝你來到這裡
+My name is Bruce, and I come	我叫 Bruce，我來
+My work is to help Novices	我的工作是幫助 Novice
+to choose their jobs.	選擇他們的職業。
+So, I will briefly explain each	所以，我會簡單說明每個
+job.	職業。
+I will explain the following jobs:	我會說明以下職業：
+^0000FFSwordsman, Mage, Archer, Merchant, Thief and Acolyte.^000000	^0000FFSwordsman、Mage、Archer、Merchant、Thief 和 Acolyte。^000000
+Which job do you want to hear about?	你想聽哪個職業的介紹？
+Literally, Swordsman means one who	顧名思義，Swordsman 指的是
+specialises in wielding swords.	專精於揮劍的人。
+Swordsman can also choose to use	Swordsman 也可以選擇使用
+spears, but I must say, it is a rare	長矛，不過我必須說，這很
+occurance.	少見。
+Swordsman posses strong physical	Swordsman 擁有強健的
+strength.	體魄。
+This is so they can equip heavy armours	所以他們能裝備沉重的防具
+and weapons.	和武器。
+Most weapon classes, except for	除了弓和法杖之外，
+bows and rods, are equipable by the	大多數武器類別
+Swordsman class.	Swordsman 職業都能裝備。
+The only weakness of the Swordman	Swordsman 職業唯一的
+class is that they cannot use	弱點是他們無法使用
+magic spells.	魔法。
+However, it is compensated for	不過，這可以
+by using elemental weapons.	用屬性武器來彌補。
+The benefits of being a Swordsman	身為 Swordsman 的好處
+is the enormous amount of HP.	是擁有大量的 HP。
+You can bear the damage from your	你可以輕鬆承受
+enemy with ease.	敵人的傷害。
+Furthermore, once you learn your	而且，一旦你學會
+strong attack skills, there is no	強力的攻擊技能，在近戰中
+one that can beat the Swordsman	沒有人能打敗
+class in a melee fight.	Swordsman 職業。
+Swordsman takes the position of	Swordsman 擔任
+tanker, to protect weaker classes	坦克的角色，保護較弱的職業
+from being attacked or hurt.	不受攻擊或傷害。
+Swordsman is the ideal character for	Swordsman 是擔任
+the party leader position	隊長的理想角色
+Swordsman can advance into the	Swordsman 可以晉升為
+^FF0000Knight, or Crusader^000000 classes	^FF0000Knight 或 Crusader^000000 職業
+for their 2nd class profession.	作為他們的二轉職業。
+The mage class specialises in	Mage 職業專精於
+manipulating: fire, water, earth	操控火、水、地
+and lightening, to damage their	和雷，來傷害他們的
+However, due to their physical	不過，由於他們體質
+weakness, they are only allowed	虛弱，只能
+to equip rods and knives as	裝備法杖和小刀作為
+weapons, and light armours for	武器，以及輕型防具
+defense	作為防禦
+Despite their physical weakness,	儘管體質虛弱，
+they are able to do massive damage	他們能用強大的法術
+with their powerful spells.	造成巨大的傷害。
+This fact alone attracts many	光是這一點就吸引了
+people to this class	許多人選擇這個職業
+the Mage is considered as the	Mage 被視為
+damage dealer of the party	隊伍中的輸出者
+Mage can advance into a	Mage 可以晉升為
+^FF0000Wizard^000000 or ^FF0000Sage^000000	^FF0000Wizard^000000 或 ^FF0000Sage^000000
+Archer class specialises in	Archer 職業專精於
+using bows. In a party, archers are	使用弓。在隊伍中，Archer
+in charge of long range attacks.	負責遠距離攻擊。
+This allows them to attack,	這讓他們能在
+and kill monsters from a safe distance	安全的距離攻擊並擊敗怪物
+Archers are physically weak,	Archer 體質虛弱，
+however, they possess a high	不過，他們擁有很高的
+level of accuracy with powerful	命中率，搭配強力的
+long range bows.	遠程弓。
+Every Archer may advance into	每位 Archer 都能晉升為
+the ^FF0000Hunter^000000 class.	^FF0000Hunter^000000 職業。
+Alternatively, male archers may	另外，男性 Archer 可以
+advance into the ^FF0000Bard^000000,	晉升為 ^FF0000Bard^000000，
+and female Archers may become a	而女性 Archer 可以成為
+^FF0000Dancer^000000, as their 2nd class profession	^FF0000Dancer^000000，作為她們的二轉職業
+The Merchant class specialises in	Merchant 職業專精於
+commerce. Due to their strong and	商業。由於他們有強大且
+influential guild, Merchants can	有影響力的公會，Merchant
+buy and sell to NPCs for a better	能用比其他職業更好的價格
+price than other classes.	向 NPC 買賣。
+In Ragnarok Online, the Merchant	在 Ragnarok Online 中，Merchant
+class possess various economically	職業擁有各種對經濟
+beneficial skills.	有利的技能。
+They may buy items at a discount	他們可以用折扣價向
+from NPCs, and sell items to NPCs	NPC 購買道具，並以比平常
+at a higher price than normal.	更高的價格賣給 NPC。
+In addition Merchants may rent a	此外，Merchant 可以租用
+cart that greatly expands their	手推車，大幅擴充
+carrying capacity, and allows	負重能力，還能
+them to open shops with their	用自己的道具和價格
+own items and prices.	開設商店。
+Merchant can advance into a	Merchant 可以晉升為
+^FF0000Blacksmith^000000 or ^FF0000Alchemist^000000	^FF0000Blacksmith^000000 或 ^FF0000Alchemist^000000
+The Thief class are experts at using	Thief 職業擅長使用
+dagger class weapons as their main	短劍類武器作為主要
+weapon. They attack fast, and they	武器。他們攻擊快速，
+can dodge attacks from enemies with ease.	還能輕鬆閃避敵人的攻擊。
+The Thief is also an expert at	Thief 也擅長
+hiding and stealing from their	躲藏和偷取
+enemies. Furthermore, their use	敵人的東西。此外，他們使用
+of poison to weaken their foes	毒來削弱敵人，
+is a feared trait of this class.	是這個職業令人畏懼的特點。
+When you are in a dangerous	當你處於危險的
+situation, or you want to hide	情況，或想隱藏
+your body, you can use a skill	自己時，可以使用技能
+to dig into the ground.	鑽進地底。
+Thief can advance into either	Thief 可以晉升為
+^FF0000Assassin^000000, or ^FF0000Rogue^000000	^FF0000Assassin^000000 或 ^FF0000Rogue^000000
+as the 2nd class profession.	作為二轉職業。
+The Acolyte is God's messenger to	Acolyte 是神派往
+Rune-Midgard. Acolytes have	Rune-Midgard 的使者。Acolyte 擁有
+skills that makes all classes	讓所有職業在戰鬥中
+more potent in battle, as well as	更強大的技能，以及
+the life saving heal ability.	拯救生命的治療能力。
+The Acolyte's support abilities	Acolyte 的輔助能力
+make them a welcome addition to	讓他們在任何隊伍中
+any party. The acolyte is what	都大受歡迎。Acolyte 能
+makes parties survive in	讓隊伍在困境中
+difficult situations, allowing	存活下來，讓
+other classes to focus	其他職業專注於
+themselves on defeating the enemy.	擊敗敵人。
+'Acolyte' is one of the jobs, who	「Acolyte」是玩家想組隊時
+are really needed when users want	真正需要的
+to play in a party.	職業之一。
+Acolyte may become a ^FF0000Priest^000000, or	Acolyte 可以成為 ^FF0000Priest^000000 或
+^FF0000Monk^000000 as their 2nd class profession.	^FF0000Monk^000000，作為他們的二轉職業。
+For more information, please visit	更多資訊，請造訪
+our official website at	我們的官方網站
+'http://ragnarok.co.kr'	'http://ragnarok.co.kr'
+Hanson is waitinging for you now,	Hanson 正在等你，
+good luck out there.	祝你好運。
+My name is 'Hanson'	我的名字是「Hanson」
+I am in charge of the third course,	我負責第三個課程，
+which is the 'Personality Test'.	也就是「性格測驗」。
+Your name is ^A62A2A'%s'^000000.	你的名字是 ^A62A2A'%s'^000000。
+Before you take this test,	在你參加這個測驗之前，
+go to meet 'Bruce' right next to	先去找我旁邊的「Bruce」
+me and listen about Jobs.	聽聽職業的介紹。
+then, come back to me.	然後，再回來找我。
+You have made an effort to come	你努力來到
+here. You have just finished	這裡。你剛剛完成了
+learning about job classes.	職業的學習。
+This will be your 3rd test, the	這是你的第 3 個測驗，
+personality test, but it's not	性格測驗，不過它不是
+a mandatory course.	必修課程。
+That is, if you do not wish to take	也就是說，如果你不想上
+this course, you can decide to pass	這個課程，可以決定跳過
+without taking it. However, if you	不參加。不過，如果你
+take this course, there will be	參加這個課程，會有
+some benefits.	一些好處。
+Firstly, you will receive many	首先，你會在課程中獲得許多
+health items during the course.	恢復道具。
+They will be very helpful when	當你加入 Ragnarok Online
+you join the Ragnarok Online	社群時，它們會非常
+community.	有用。
+Secondly, after you finish the	其次，在你完成
+course, we suggest a job class	課程後，我們會建議
+best suited to your personality,	最適合你性格的職業，
+and teleport you to a town where	並把你傳送到可以
+you can change into the job we	轉職為我們建議職業的
+suggested. And there are many	城鎮。除了這兩個好處，
+other supplies for you besides	還有許多其他
+these two benefits.	補給品要給你。
+Now! What would you like to do?	那麼！你想怎麼做？
+Do you wish to start Ragnarok	你想立刻開始 Ragnarok
+Online immediately, or to take	Online，還是參加
+this personality test?	這個性格測驗？
+I'll take the test.	我要參加測驗。
+Let me start Ragnarok Online Please.	請讓我開始 Ragnarok Online。
+Excellent choice! You're	很棒的選擇！你
+You're supposed to take every	如果你真的想成為
+training course if you really	準備充分的玩家，
+want to be a well-prepared	就應該參加每個
+player! Honestly, if you	訓練課程！老實說，如果你
+didn't take this course,	不參加這個課程，
+I would be disappointed in you.	我會對你很失望。
+Alright, let me start the 1st	好，讓我開始第 1
+Please releax and take it easy,	請放輕鬆，慢慢來，
+among the next examples.	從下列例子中選擇。
+Remember, this test is only to	記住，這個測驗只是
+check your personality, there	為了了解你的性格，
+is no set standard for right	沒有對錯的
+or wrong. Now! Let's start	標準。那麼！我們開始
+the test!	測驗吧！
+Please choose the most familiar	請從這些例子中，
+word to you, from these examples.	選出你最熟悉的詞。
+Study	學習
+Exercise	運動
+Public service	公共服務
+Violence	暴力
+Change	改變
+Conserve	節約
+Consumer	消費者
+Seller	賣家
+Producer	生產者
+Celebrity	名人
+Prudence	謹慎
+Theory	理論
+The past	過去
+The reality	現實
+The future	未來
+Please answer with 'yes' or 'no' to	請用「是」或「否」回答
+the next questions.	接下來的問題。
+To die with honor is better than to live with disgrace.	光榮地死去勝過屈辱地活著。
+You are often upset to see someone	你常常因為看到
+who is better than you	比你優秀的人而心煩
+You don't mind exploring dangerous	你不介意探索危險的
+places.	地方。
+You are a leader-type person.	你是領導型的人。
+While exploring a dungeon, you	在探索地下城時，你
+encountered a no-way out.	遇到了死路。
+As you examined a wall beside you,	當你檢查身旁的牆壁時，
+there was a button-looking stone	發現一顆像按鈕的石頭，
+with a 'do not push' sign.	上面寫著「請勿按壓」。
+You see the 'do not push' sign	你看到「請勿按壓」的牌子，
+and have an urge to push the	有股想按下按鈕的
+button. Do you push it?	衝動。你會按嗎？
+You often see things that don't	你常常看到不存在的
+exist	東西
+You feel you can fly	你覺得從懸崖掉下來時
+when falling from a cliff.	自己能飛起來。
+Money talks. I can buy even human being if I want.	有錢能使鬼推磨。只要我想，連人都買得到。
+Now, let me give you some different	現在，我要問你一些不同的
+questions.	問題。
+Please relax and take it easy,	請放輕鬆，慢慢來，
+from the next examples	從以下例子中選擇
+As you check your tight	當你檢查自己緊湊的
+schedule....	行程表時……
+You feel like a robot.	你覺得自己像個機器人。
+You are proud and satisfied.	你感到自豪又滿足。
+Schedule... what schedule?	行程……什麼行程？
+During window shopping, you found a	逛街時，你在一家店裡
+really interesting item in a store	發現了一樣非常有趣的東西，
+and you're debating whether to buy	正在猶豫要不要
+it or not.	買下來。
+Before you purchase an item,	在你購買道具之前，
+first thing you do is...	你會先做的事是……
+Think about if you need it.	想想自己是否需要它。
+Check the price.	確認價格。
+Buy it without thinking twice...!	想都不想就買……！
+You (____Fill in blank___) to compete	你（____填空____）和其他人
+with other people.......	競爭……
+Don't mind...	不介意……
+Don't like...	不喜歡……
+Don't care...	不在乎……
+You're responsible for a task that	你負責一項需要和許多人
+requires you to cooperate with many	合作的任務。
+If you handle it by yourself, it	如果你自己處理，
+takes a long time with a lot of	會花很長的時間和很多
+effort.	心力。
+But if you cooperate with others,	但如果和其他人合作，
+it will be simple and an enjoyable	就會變成簡單又愉快的
+task. You would...	任務。你會……
+Handle it by myself even if it's hard.	即使辛苦也自己處理。
+Ask friends to help.	請朋友幫忙。
+You happened to find a girl who	你碰巧發現一個女孩
+fainted on the street.	昏倒在街上。
+Carry her to a hospital.	把她送到醫院。
+Considder my priority before taking an action.	行動前先考慮自己的優先事項。
+Just ignore it.	直接無視。
+You happened to pick up	你碰巧撿到了
+some 'clothing'	一些「衣物」
+Check the brand.	檢查品牌。
+Wonder who lost it.	好奇是誰弄丟的。
+Find the owner.	尋找失主。
+Leave it where it was.	放回原處。
+You happened to slip your tongue in	你在談話中
+the middle of a conversation.	不小心說溜了嘴。
+What would be your reaction?	你會有什麼反應？
+Pretend it's a joke.	假裝是在開玩笑。
+Change the subject.	轉移話題。
+Analyse it.	分析原因。
+Apologise honestly.	誠實地道歉。
+one. She asks you to buy a	的人。她請你買一個
+one. He asks you to buy a	的人。他請你買一個
+Buy the item for her/him.	幫她／他買。
+Say 'no'.	說「不」。
+Promise to buy it next time.	答應下次再買。
+Ok!! That's all for the test.	好！！測驗就到這裡。
+You have finished all training	你已完成訓練場的所有
+grounds courses. Congratulations!	課程。恭喜！
+I am so proud of you.	我真為你驕傲。
+I prepared some items for you since	因為你通過了性格測驗，
+you passed the personality test.	我為你準備了一些道具。
+Please take these.	請收下。
+Mr/Ms. ^A62A2A'%s'^000000!	^A62A2A'%s'^000000 先生／小姐！
+I will recommend to you a	在我分析完你的
+suitable job, after I finish	結果之後，
+analysing the results of your	會向你推薦一個適合的職業。
+It's almost over . .	快結束了……
+Here's the final result of your	這是你測驗的最終
+test, Mr/Ms. ^A62A2A'%s'^000000!!	結果，^A62A2A'%s'^000000 先生／小姐！！
+Although you are direct and	雖然你直率又
+'to the point', you are also	一針見血，但你同時也
+thoughtful and simple.	體貼又單純。
+You clearly wish that you can	你顯然希望自己能
+become an important person in	成為這個世界上
+this world. In addition to	重要的人。除此之外，
+this, you always try to help	你總是盡力幫助
+the weak.	弱者。
+^696969Swordsman^000000.	^696969Swordsman^000000。
+You always tried to understand	即使不認識對方，
+the feelings of a fallen person	你也總是試著理解
+despite not knowing them.	失意之人的感受。
+YOu also wanted the other	你也希望對方
+person to understand your feelings	能理解你的感受
+^696969Archer^000000.	^696969Archer^000000。
+You are curious, and want to	你充滿好奇心，想要
+explore all around the world.	探索全世界。
+You also want satisfaction.	你也渴望滿足感。
+^696969Thief^000000.	^696969Thief^000000。
+You didn't want to be seen as	你不想被看作
+stupid, and you really enjoyed the	笨蛋，而且你真的很享受這些
+tests. You also want to be independant.	測驗。你也想要獨立。
+^696969Mage^000000.	^696969Mage^000000。
+You are a person whom is really	你是一個非常
+understanding and kind,	善解人意又親切的人，
+and would suffer for the sake	願意為了他人
+of another person.	受苦。
+^696969Acolyte^000000s.	^696969Acolyte^000000。
+You are keen to analyse the market,	你熱衷於分析市場，
+you are very neat and want to be	非常整潔，渴望變得
+strong. You are also a determined	強大。你也很有決心，
+and are responsible for all your	為自己的所有
+actions.	行為負責。
+^696969Merchant^000000.	^696969Merchant^000000。
+So, would you like to accept our	那麼，你要接受我們的
+recommendation, or would you like	推薦，還是
+to choose a job on your own?	自己選擇職業？
+No, my own choice!	不，我自己選！
+Great! I guarantee that it is	太好了！我保證這是
+a good decision!	一個好決定！
+^882420Item Offer List^000099	^882420道具贈送清單^000099
+^0000304 Free Tickets for Kafra Storage	^0000304 張 Free Ticket for Kafra Storage
+4 Free Tickets for Kafra Transportation	4 張 Free Ticket for Kafra Transportation
+4 Free Tickets for the Cart Service	4 張 Free Ticket for the Cart Service
+5 Free Tickets for Kafra Transportation	5 張 Free Ticket for Kafra Transportation
+^0000997 Phracons	^0000997 個 Phracon
+10 Novices Red Potions^000000	10 瓶 Novice Red Potion^000000
+you can use the 'Falchion'	你可以使用「Falchion」
+you can use the 'Composite Bow'	你可以使用「Composite Bow」
+you can use the 'Main Gauche'	你可以使用「Main Gauche」
+you can use the 'Rod'	你可以使用「Rod」
+you can use the 'Mace'	你可以使用「Mace」
+you can use the 'Battle Axe'	你可以使用「Battle Axe」
+instead of the Novice Knife	來取代 Novice Knife
+'Phracon' will be spent when	精煉 1 級武器時
+you refine Lv 1 weapons.	會消耗「Phracon」。
+Some of the famous refiners	有些知名的精煉師
+work only intowns.	只在城鎮裡工作。
+Visit one of them with Phracon.	帶著 Phracon 去找他們吧。
+Yes, yes...	是的，是的……
+So this is your choice?	所以這就是你的選擇？
+Did you not care about	你不在乎
+our recommendation?	我們的推薦嗎？
+Please choose the profession	請選擇你
+that you want.	想要的職業。
+%s is your choise.	你選擇了 %s。
+^882420Item Offer List	^882420道具贈送清單
+^0000301 Adventurer's Suit	^0000301 件 Adventurer's Suit
+^00009910 Novices Red Potions	^00009910 瓶 Novice Red Potion
+^0000995 Free Tickets for Kafra Transportation	^0000995 張 Free Ticket for Kafra Transportation
+'Zeny' is the current currency	「Zeny」是 Ragnarok Online
+within Ragnarok Online.	目前通用的貨幣。
+Later, you can use the	之後，你可以使用
+'Adventurer's Suit'	「Adventurer's Suit」
+instead of the Novice Plate	來取代 Novice Plate
+Good luck, ^A62A2A' %s '^000000,	祝你好運，^A62A2A' %s '^000000，
+and farewell.	再會了。
+is 'Izlude'. The Swordsman	是「Izlude」。Swordsman
+association is located in the	協會位於
+west side of the city.	城市的西邊。
+is named 'Payon'.	名叫「Payon」。
+The Archer association can be	Archer 協會
+found in the small village	位於東北方的
+to the north-east.	小村莊裡。
+is called 'Morroc'.	名叫「Morroc」。
+The thief guild is in the	盜賊公會位於
+underground 1st floor of the	「Morroc」西北方
+pyramid, which is North-west	金字塔的
+of 'Morroc'.	地下 1 樓。
+is called 'Geffen'.	名叫「Geffen」。
+The Mage association is located	Mage 協會位於
+to the north-west of the city.	城市的西北方。
+is called 'Prontera'.	名叫「Prontera」。
+The good father can be found	你可以在「Prontera」東北角的
+in the church located in the	教堂裡
+north-east corner of 'Prontera'.	找到那位好神父。
+is called 'Alberta'.	名叫「Alberta」。
+The Merchant association is	Merchant 協會
+located in the south-western	位於城市的
+section of the city.	西南區。
+You'll now be teleported.	現在你將被傳送。
+Hello, Novice!	你好，Novice！
+Are you enjoying yourself as a novice, the preferred class of the common man?	身為 Novice——平凡人最愛的職業——你玩得開心嗎？
+Would you like to join the Novice Guild and add your common character	你想加入 Novice 公會，把你平凡的角色
+to the common pool of talent so that we can perform common services?	加入平凡的人才庫，讓我們提供平凡的服務嗎？
+If you join us, I'll change your class from Novice to the highly skilled Super Novice!	如果你加入我們，我會把你的職業從 Novice 變成技術高超的 Super Novice！
+I'm sold!	我被說服了！
+Super Novice is Super Stupid	Super Novice 超級蠢
+Well, to make an informed choice...	嗯，為了做出明智的選擇……
+You're on the road to becoming an uncommonly common individual.	你正走在成為不平凡的平凡人的路上。
+Common is a great word, isn't it?	「平凡」是個很棒的詞，不是嗎？
+Just because you've applied to become a member of the Novice Guild doesn't mean automatic admission.	申請成為 Novice 公會的成員，並不代表會自動入會。
+There are requirements you must meet.	你必須符合一些條件。
+Being a guild of common men, it's only fitting that you bring me a common item as an entry requirement.	身為平凡人的公會，入會條件自然是帶一些平凡的道具來給我。
+So, go and find thirty each of: 	所以，去找以下道具各三十個：
+   ^FF0000Sticky Mucus^000000 and	   ^FF0000Sticky Mucus^000000 和
+   ^FF0000Resin^000000.	   ^FF0000Resin^000000。
+Once you collect this common number of common items, head on back to this common guild of common men.	一旦你收集到這平凡數量的平凡道具，就回到這個平凡人的平凡公會吧。
+Hm...That's an attitude shared by a lot of common criminals and other commonly marginalized types.	嗯……許多平凡的罪犯和其他常被邊緣化的人都有這種態度。
+...They don't understand the fulfillment gained by a common pool of friends.	……他們不懂平凡朋友圈帶來的滿足感。
+Of course, it's common to change one's mind as well.	當然，改變主意也是很平凡的事。
+If you do, please drop by again.	如果你改變主意了，請再來。
+Oh, you want to know a bit more about this guild, eh?	喔，你想多了解這個公會一點，是嗎？
+I'll be happy to explain!	我很樂意說明！
+Let me tell you about Kima, the guild founder.	讓我告訴你公會創始人 Kima 的事。
+Kima founded this guild because those of common ancestry and common our status had no place	Kima 創立這個公會，是因為出身平凡、地位平凡的人們沒有地方
+to assemble and enjoy each other's company.	聚在一起享受彼此的陪伴。
+- Tozel talks for ten minutes. - 	- Tozel 說了十分鐘。-
+- His tone is so common that it bores you to tears. -	- 他的語氣平凡到讓你無聊得想哭。-
+...Anyway, the Novice guild has propsered greatly since its founding.	……總之，Novice 公會自創立以來就非常興盛。
+We pride ourselves on our slogan 'Common Man, Common Goals, Common Dreams'!	我們以標語「平凡的人、平凡的目標、平凡的夢想」為傲！
+Well, your performance seems to be uh...common, but that's good enough for us!	嗯，你的表現似乎呃……很平凡，但對我們來說這就夠了！
+Welcome to the Novice Guild!	歡迎加入 Novice 公會！
+According to my promise, I'll make you a Super Novice.	依照我的承諾，我會把你變成 Super Novice。
+Maybe?!	也許吧？！
+- Tozel's uncommon demeanor catches you off guard, -	- Tozel 不平凡的舉止讓你措手不及，-
+- leaving you speechless! -	- 讓你說不出話來！-
+Hahahah!  Were you surprised?!	哈哈哈！嚇到了嗎？！
+Just because we're common people doesn't mean we can't be misfits sometimes!	我們是平凡人，不代表我們有時候不能當怪胎！
+So, now your new life as a Super Novice begins!	那麼，你身為 Super Novice 的新生活開始了！
+Now you're a part of Kima's legacy!	現在你是 Kima 傳承的一份子了！
+Please continue his good (but common) name.	請繼續傳承他美好（但平凡）的名聲。
+You need to have a class level of ^0000FFat least 9^000000 in order to join us.	你的職業等級必須^0000FF至少 9^000000 才能加入我們。
+You need to have a primary level of ^0000FFat least 45^000000 in order to join us.	你的基本等級必須^0000FF至少 45^000000 才能加入我們。
+Well...it seems you still have some skill points.	嗯……看來你還有一些技能點數。
+You need to have ^0000FFNO^000000 skill points left in order to join our guild.	你必須^0000FF不剩任何^000000技能點數才能加入我們的公會。
+Did you forget what you were supposed to find?	你忘了要找什麼了嗎？
+I'll tell you again.	我再告訴你一次。
+You need to find thirty each of	你需要找以下道具各三十個
+^FF0000  Sticky Muscus^000000 and	^FF0000  Sticky Muscus^000000 和
+^FF0000  Resin^000000.	^FF0000  Resin^000000。
+You're a member of the Novice Guild now.	你現在是 Novice 公會的成員了。
+There's no need to have exceptional talents here.	這裡不需要有過人的才華。
+Your common vigilance is all we require.	我們只需要你平凡的警覺。
+Go, then, and live a common and unexceptional life, in order to bring respect to our guild.	那麼去吧，過著平凡又不出眾的生活，為我們公會贏得尊敬。
+Hey!  You're not a man of common heritage!	喂！你不是平凡出身的人！
+I'm Tozel, the master of the Novice Guild.	我是 Tozel，Novice 公會的會長。
+This place is for people who who have common goals,	這裡是給有平凡目標、
+common beliefs, common lives.	平凡信念、平凡生活的人的地方。
+For you, an uncommon person, this place is anathema.	對你這種不平凡的人來說，這裡是禁地。
+Such people don't have a place in our common society.  I'm sorry.	這種人在我們平凡的社會裡沒有容身之處。抱歉。
+You're pretty common.	你相當平凡。
+A common man should live a happy life.	平凡的人應該過著幸福的生活。
+You should consider joining the Novice Guild.	你應該考慮加入 Novice 公會。
+GO NOVICE CLASS!	Novice 職業加油！
+Hahahahahahahaha!	哈哈哈哈哈哈哈！
+Yaaaaaaaaaaaaaaaaaaaaaaaay!	耶耶耶耶耶耶耶耶耶耶！
+You're a member of the Novice Guild!  Sweet!	你是 Novice 公會的成員！讚！
+Are you trying to extend the Guild's legacy of uneventfulness?	你是想延續公會平淡無奇的傳統嗎？
+I'm Guildmaster Tozel's number one man!	我是會長 Tozel 的頭號手下！
+You're one of those people who rejected the common way of life!	你是那些拒絕平凡生活方式的人之一！
+You might be dangerous to those who walk the common path!	你可能會對走在平凡道路上的人造成危險！
+Oh, a Super Novice!	喔，一位 Super Novice！
+You're annoyed that the other Kafras won't lend you a cart?	你在煩惱其他 Kafra 不肯租手推車給你嗎？
+No problem!	沒問題！
+I can lend you a cart, but try to keep a low profile,	我可以租手推車給你，但請保持低調，
+because we are under orders from Kafra management not to lend carts to any Novice.	因為 Kafra 管理層命令我們不准把手推車租給任何 Novice。
+There will be a fee of ^FF00001900zeny^000000 to use the cart.	使用手推車需要支付 ^FF00001900zeny^000000 的費用。
+You need to have the Push Cart skill in order to use a cart.	你必須有 Push Cart 技能才能使用手推車。
+If you don't have this skill,	如果你沒有這個技能，
+you won't be able to use the cart and You'll lose your money.	就無法使用手推車，錢也會白花。
+Do you want me to lend you a cart?	要我租手推車給你嗎？
+Lend me a cart	租一台手推車給我
+Not Necessary	不需要
+Since I'm secretly lending you a cart,	因為我是偷偷租手推車給你，
+I can't ensure you have the Push Cart skill.	我無法確認你有沒有 Push Cart 技能。
+If you don't, you won't be able to use the cart and You'll lose your money.	如果你沒有，就無法使用手推車，錢也會白花。
+Are you sure you want the cart?	你確定要手推車嗎？
+I heard you the first time!	我第一次就聽到了！
+Uhhh...wait a minute...	呃……等一下……
+Thanks for using the Kafra service, even if it is under the table.	感謝你使用 Kafra 服務，即使是檯面下的。
+Hehehehehe...	嘿嘿嘿嘿嘿……
