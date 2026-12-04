@@ -8273,3 +8273,594 @@ help if you return with	幫助，只要你帶著
 ^3131FF5 Decayed Nails^000000.	^3131FF5 個 Decayed Nail^000000 回來。
 Once you have mastered Warp Portal you can ^3131FFremember three Memo Points^000000. You can't save Memo Points in in most fields or dungeons, but you can use the ^FF0000/memo^000000 command in	精通 Warp Portal 後，你可以^3131FF記住三個記憶點^000000。大多數野外或地下城無法儲存記憶點，但你可以使用 ^FF0000/memo^000000 指令，地點限於
 towns and certain fields.	城鎮和某些野外。
+Whoa...!	哇……！
+Holy cow!	天哪！
+This letter is	這封信
+full of the energy	充滿了
+of motherly love!	母愛的力量！
+Here, why don't	來，何不
+you have one of the	吃一塊她寄給我的
+cookies she sent me?	餅乾呢？
+The stuff I requested from the guild is finally here!	我向公會要的東西終於到了！
+It's pretty tough to keep everything in stock since this is such a remote place.	這裡這麼偏僻，要讓所有東西都有庫存真的很難。
+Hey, thanks so much!	嘿，真是太感謝了！
+Oh, and come here if	喔，如果你
+you need anything, okay?	需要什麼，就來這裡，好嗎？
+May you rest	願你永遠
+in peace forever...	安息……
+I'm saying prayers	我正在為
+for the recently departed.	最近過世的人祈禱。
+If it's not urgent, please	如果不急的話，請
+come again at another time.	改天再來。
+A letter?	一封信？
+Oh. It must be from	喔。一定是
+my younger sister.	我妹妹寄來的。
+What could she want	她這次
+this time?	又想要什麼呢？
+I hope she realizes	希望她能領悟
+the word of God and returns	神的話語，再次
+to living a good life once	過上好日子。
+again. Thank you very much.	非常謝謝你。
+rest in peace...	安息吧……
+Hi, hi~	嗨，嗨~
+I'm Gloria.	我是 Gloria。
+You wanna know	你想知道
+something neat	關於我名字的
+about my name?	有趣小事嗎？
+My father was a Blacksmith in Geffen, and supposedly he finished an incredible weapon on the day	我父親是 Geffen 的鐵匠，據說在我出生的那天，
+I was born. He thought it was a sign of good luck, so he named	他完成了一把了不起的武器。他認為這是好運的徵兆，所以就
+the weapon after me!	用我的名字為那把武器命名！
+It's a little strange knowing that there's a weapon named after	知道有一把武器以你的名字命名有點奇怪，
+you, but I like my name very much. I mean, it's not like my parents named me after that weapon, right?	但我非常喜歡我的名字。我是說，我父母又不是用那把武器的名字幫我取名的，對吧？
+I'm still	我還在
+in training and I'm	訓練中，而且
+always making mistakes!	總是犯錯！
+And I get scolded	幾乎一直
+almost all the time...	被罵……
+But there's one thing	不過有一件事
+that I can do really well!	我做得非常好！
+Warp portal!	Warp portal！
+I know Level 2 Warp Portal!	我會 2 級 Warp Portal！
+One of my Memo Points is here	我的一個記憶點在這裡，
+and the other is in Prontera.	另一個在 Prontera。
+Anyway, whenever	總之，只要
+you need to, I can	你需要，我就可以
+send you to Prontera.	送你去 Prontera。
+Just let me know, okay?	告訴我就好，好嗎？
+Send me to Prontera.	送我去 Prontera。
+In order to use	要使用
+Warp Portal, you need	Warp Portal，你需要
+one ^3131FFBlue Gemstone^000000.	一個 ^3131FFBlue Gemstone^000000。
+Is this to help me?	這是為了幫我嗎？
+Wow, I'm touched!	哇，我好感動！
+Here we go~!!	出發囉~！！
+W-warp Portal!	W-warp Portal！
+Did you learn all that from Asthe? That's so great...	這些都是你跟 Asthe 學的嗎？太厲害了……
+You must be so much better than me that I can't even brag about warping to	你一定比我強太多了，我都不好意思再炫耀能傳送到
+Prontera anymore. ^333333*Sniff*^000000	Prontera 了。^333333*吸鼻子*^000000
+The sun is very	今天的陽光
+warm today, don't	好溫暖，你不
+think? Very pleasant	覺得嗎？今天天氣
+weather today...	真宜人……
+A newbie Acolyte?	新手 Acolyte？
+It doesn't even seem	看起來你
+like you've learned	好像還沒學會
+that many skills?	很多技能？
+In my days	在我還是
+as an Acolyte,	Acolyte 的時候，
+I trained by attacking	我靠攻擊
+^3131FFgreen frogs^000000 till my knuckles	^3131FF綠色青蛙^000000來訓練，打到
+bled from all the punching!	指節都流血了！
+I beat up ^3131FFwooden sticks	我一直痛揍^3131FF那些
+about to collapse^000000 and these	快要倒下的木棒^000000和
+^3131FFhuge mushrooms^000000 all the time!	^3131FF巨大的蘑菇^000000！
+I trained by fighting those ^3131FFdisgusting cockroaches^000000.	我靠和那些^3131FF噁心的蟑螂^000000戰鬥來訓練。
+Actually, that's not such a good memory when I think about it.	其實，現在想想，那不是什麼好回憶。
+I trained by fighting ^3131FFZombies^000000 in the dungeon of that town with all of those trees.	我在那個滿是樹的城鎮的地下城和 ^3131FFZombie^000000 戰鬥來訓練。
+You'll have to go through a lot until you reach the point where I'm at right now. Ho ho ho! You still have a looong way to go~	在你達到我現在的程度之前，你還得經歷很多事。呵呵呵！你還有好長的路要走呢~
+Rookie.	菜鳥。
+A young Acolyte?	年輕的 Acolyte？
+You seem to have just	你似乎才剛
+started learning your skills?	開始學習技能？
+When I was	在我
+around your age,	差不多你這個年紀時，
+I'd fight with those ^3131FFwhite	我會和那些^3131FF白色
+mice^000000 and ^3131FFbig roaches^000000~	老鼠^000000和^3131FF大蟑螂^000000戰鬥~
+I'd walk straight into the	我會直接走進
+^3131FFdepths of the ocean^000000 to find monsters to hunt.	^3131FF深海^000000尋找要狩獵的怪物。
+I used to fight ^3131FFcreepy	我以前會和^3131FF長相
+looking tree monsters^000000.	詭異的樹木怪物^000000戰鬥。
+I used to fight hundreds	我以前和數百隻
+of ^3131FFuuuuuug~ly orcs^000000.	^3131FF醜~到~爆的獸人^000000戰鬥。
+I would fight the ^3131FFmonkeys	我會和^3131FF修道院
+in front of the convent^000000.	前面的猴子^000000戰鬥。
+Those were	那些都是
+bad memories.	不好的回憶。
+If someone told me	如果有人叫我
+to go there again,	再去那裡，
+I'd go insane.	我會發瘋的。
+Still, it seems you	不過看來你
+have a long way to go	要成為一名經驗豐富的
+until you become a well	Acolyte
+experienced Acolyte. Ho ho~	還有很長的路要走。呵呵~
+young friend.	年輕的朋友。
+Well, well, well~	哎呀呀~
+Hello, young Acolyte.	你好，年輕的 Acolyte。
+You're still kind of	你還有點
+green, but I guess you're	生嫩，不過我想你
+not exactly a beginner either.	也不完全是初學者了。
+I remember that when	我記得在
+I was your age, I used to	我你這個年紀時，
+fight these ^3131FFfearsome evil spirits^000000 all the time in that castle ^3131FFwest of Geffen^000000.	我一直在 ^3131FFGeffen 西邊^000000的那座城堡和這些^3131FF可怕的惡靈^000000戰鬥。
+I wonder how I survived all that?	真不知道我是怎麼活下來的？
+play with these ^3131FFcute	一直和這些^3131FF可愛的
+Poporings^000000 all the time!	Poporing^000000 玩！
+Still, I had to be careful from their attacks. At that time they were pretty strong!	不過，我還是得小心牠們的攻擊。那時候牠們相當強！
+fight with ^3131FFgun shooting ghosts!^000000 Sure, they were scary, but beating them was a piece of cake if you have Pneuma!	和^3131FF會開槍的鬼魂！^000000戰鬥。當然，牠們很可怕，但有 Pneuma 的話要打敗牠們易如反掌！
+beat up those ^3131FFarrow shooting devils^000000 almost everyday in the castle west of Geffen. Boy, was there a lot of them back then.	幾乎每天都在 Geffen 西邊的城堡痛揍那些^3131FF會射箭的惡魔^000000。天哪，那時候牠們可真多。
+battle these really ^3131FFfat pigs^000000. They were pretty strong, so they always gave me a hard time.	和這些^3131FF超胖的豬^000000戰鬥。牠們相當強，所以總是讓我很頭痛。
+beat up these ^3131FFliving chunks of	痛揍這些^3131FF沙漠中
+sand in the desert^000000. I swear, they were alive!	活生生的沙塊^000000。我發誓，牠們是活的！
+Ah, memories~	啊，回憶~
+Of course, if I had	當然，如果我
+the chance to do it all	有機會全部
+over again, I don't know	重來一次，我不知道
+if I would take it...	我會不會接受……
+Anyway, you have	總之，你
+plenty of adventures	還有很多冒險
+waiting for you. I hope	在等著你。希望
+you'll make many fond	你在還是 Acolyte 的時候
+memories when you're	能留下許多美好的
+still an Acolyte.	回憶。
+young friend~	年輕的朋友~
+- You hear something by the window. -	- 你聽到窗邊有聲音。-
+^3355FFThere's some kind	^3355FF有某種
+of noise coming from	聲音從那邊的
+yonder window...^000000	窗戶傳來……^000000
+^3355FFThere's nothing here.^000000	^3355FF這裡什麼都沒有。^000000
+^A68064Sir...	^A68064大人……
+Something doesn't	宮殿那邊
+seem right at the palace.^000000	似乎不太對勁。^000000
+^CD6600What's wrong?	^CD6600怎麼了？
+Did something happen?^000000	發生什麼事了嗎？^000000
+^A68064I'm not sure.	^A68064我不確定。
+I can't explain exactly what it is, but the officials seem frightened about something. Maybe there	我說不清楚到底是什麼，但官員們似乎在害怕什麼。也許
+was some sort of accident?^000000	發生了某種意外？^000000
+^CD6600Hmm, I wouldn't know.	^CD6600嗯，我不知道。
+Why don't we just wait and see	何不我們就靜觀其變，
+what happens? I'm sure the truth will come out one way or another.^000000	看看會發生什麼事？我相信真相遲早會水落石出的。^000000
+^A68064\tAlright, sir.	^A68064\t好的，大人。
+Still, I can't help	不過，我還是
+but feel uneasy...^000000	忍不住感到不安……^000000
+^A68064I heard from an	^A68064我聽一位
+official at the palace	宮殿官員說
+that they're requesting	他們請求
+us for an exorcism.^000000	我們進行驅魔。^000000
+^CD6600Exorcism?	^CD6600驅魔？
+Did Zombies attack	難道是殭屍攻擊了
+the kingdom or something?^000000	王國之類的嗎？^000000
+^A68064No, I don't think	^A68064不，我想
+that's the case, but	不是那樣，但
+they are requesting	他們在請求
+a highly skilled holy person...^000000	一位技藝高超的聖職者……^000000
+^CD6600Hmm...	^CD6600嗯……
+I wonder what	不知道
+exactly is going on...^000000	到底發生了什麼事……^000000
+^A68064I will inform you	^A68064我一聽到
+as soon as I hear	什麼消息
+something.^000000	就會通知您。^000000
+^CD6600Thank you...^000000	^CD6600謝謝你……^000000
+^A68064...Sir, do you know anything about the ^855E42curse of the Geobourg family^A68064?^000000	^A68064……大人，您知道 ^855E42Geobourg 家族的詛咒^A68064嗎？^000000
+^CD6600The Geobourgs?	^CD6600Geobourg 家族？
+there's a curse on	王族身上
+the royal family?^000000	有詛咒？^000000
+^A68064Yes...	^A68064是的……
+That may be why his	這也許就是
+highness, King Tristam III,	國王陛下 Tristam 三世
+and his courtiers have been	和他的朝臣最近
+acting strangely lately...^000000	舉止怪異的原因……^000000
+^A68064You see...	^A68064您看……
+Yormungard is	據說 Yormungard
+said to have cursed	在 Rune-Midgarts 建國之初
+the Geobourg family when Rune-Midgarts was first established.^000000	就詛咒了 Geobourg 家族。^000000
+^CD6600Yormungard?!	^CD6600Yormungard？！
+How can we hope	我們怎麼可能
+to combat its magic?	對抗它的魔法？
+Not even the Asgardians	就連 Asgard 的眾神
+could deal with that	都對付不了那條
+giant serpent's power!^000000	巨蛇的力量！^000000
+^A68064It's horrible...	^A68064太可怕了……
+Because of the curse,	因為這個詛咒，
+the first child of every generation of the Geobourg family will supposedly die an early death...^000000	據說 Geobourg 家族每一代的長子都會早死……^000000
+^CD6600Are you saying that all of the first princes and princesses	^CD6600你是說到今天為止，所有的長王子和長公主
+have died to this day? If this is true, it'd cause trouble if word got out...^000000	都死了嗎？如果這是真的，消息傳出去可就麻煩了……^000000
+^CD6600Is that what happened	^CD6600宮殿裡發生的
+in the palace? Did the eldest prince pass away recently?^000000	就是這件事嗎？長王子最近過世了嗎？^000000
+^A68064\tNo...	^A68064\t不……
+Actually, the second	其實，過世的是
+eldest prince passed	二王子，
+away, not the first.^000000	不是長王子。^000000
+^CD6600What!?^000000	^CD6600什麼！？^000000
+^A68064L-lower your voice!^000000	^A68064小、小聲一點！^000000
+^CD6600So...	^CD6600那麼……
+How did it happen?	是怎麼發生的？
+Was it an accident?^000000	是意外嗎？^000000
+^A68064\tThey haven't determined	^A68064\t他們還沒查明
+the exact reason of the death yet. But the court officials want us to see if we can undo Yormungard's curse once and for all.^000000	確切的死因。但朝廷官員希望我們看看能否一勞永逸地解除 Yormungard 的詛咒。^000000
+^CD6600Yormungard's curse?	^CD6600Yormungard 的詛咒？
+Is it possible to remove it after so many years? Such ancient	過了這麼多年還有可能解除嗎？這麼古老的
+magic may be too powerful for	魔法對我們教會裡
+any of us in the Church...^000000	任何人來說可能都太強大了……^000000
+^A68064This task is monumentally huge!	^A68064這任務非常艱鉅！
+And if we should fail, we'd lose the faith of our constituents. The Church and the Royal Court truly need a miracle...^000000	而且如果我們失敗了，就會失去信眾的信任。教會和王室真的需要一個奇蹟……^000000
+^CD6600Well, what's the Church's response? Are we really going to send someone to lift the curse of a monster that can challenge the Asgardians?^000000	^CD6600那麼，教會的回應是什麼？我們真的要派人去解除一個能挑戰 Asgard 眾神的怪物所下的詛咒嗎？^000000
+^A68064I'm not quite sure.	^A68064我不太確定。
+Those that might have	那些可能具備
+the necessary skill are	必要技術的人
+too old. Still, they're	都太老了。不過，他們
+not giving up hope...^000000	還沒有放棄希望……^000000
+^A68064This situation is very important to the reputation of the royal family and stability of the kingdom, so everyone's been very careful	^A68064這件事對王室的聲譽和王國的穩定非常重要，所以大家都非常小心
+about keeping quiet.^000000	地保持沉默。^000000
+^A68064For now, I'll return to the kingdom and let you know if I hear of any other news. Still, since everyone needs to be so careful, it may be	^A68064現在，我要回王國去，如果聽到其他消息再通知您。不過，因為大家都非常小心，可能
+a while until I learn anything new.^000000	要過一段時間我才會知道新的消息。^000000
+^CD6600Thank you very much.	^CD6600非常感謝你。
+I'll be waiting to hear	我會等著
+from you again.^000000	你的消息。^000000
+^CD6600Oh dear God.	^CD6600喔，親愛的神。
+Please expel the darkness that approaches the Rune Midgarts Kingdom. Please protect us with your light and compassion.^000000	請驅逐逼近 Rune Midgarts 王國的黑暗。請用祢的光與慈悲保護我們。^000000
+Ooh, you're an Archer?	喔，你是 Archer？
+There was a time when I too	我也曾經
+was an Archer. But I've changed jobs, so now I entertain the masses with my songs and humor.	是 Archer。不過我轉職了，所以現在我用歌曲和幽默娛樂大眾。
+Let me tell you a joke!	讓我說個笑話給你聽！
+Trust me, it's hilarious~	相信我，超好笑的~
+A termite walks	一隻白蟻
+into a bar and says,	走進酒吧說：
+'Is the bar tender here?'	「這裡的吧台是木頭做的嗎？」
+Bwehehehehe!	噗嘿嘿嘿嘿！
+Goodness,	天哪，
+I'm funny!	我真幽默！
+Now, you try!	現在換你了！
+Come on, make	來吧，編
+up a joke~!	一個笑話~！
+A joke, eh?	笑話，是嗎？
+the... Priest...	那個……Priest……
+say to the Verit?	對 Verit 說了什麼？
+'HEAL!'	「HEAL！」
+Um... Get it?	呃……懂了嗎？
+My...	我的……
+That was the greatest	那是我這輩子
+joke I've ever heard in my	聽過最棒的
+life! You really have a natural	笑話！你真的很有
+talent for showmanship! You	表演天分！你
+just have to become a Bard!	一定要成為 Bard！
+Scream!	尖叫！
+W-Wow...	哇、哇……
+I don't know why, but that was truly amazing. You must have	不知道為什麼，但那真是太驚人了。你一定有
+what it takes to become a Dancer...	成為 Dancer 的本事……
+But before any of that, you've got to get rid of the Archer look, no?	不過在那之前，你得先擺脫 Archer 的樣子，對吧？
+Actually I'm a member of	其實我是
+the ^3131FFArcher's Guild^000000 'Icarus' which is to the ^3131FFleft of the job change office^000000. You should be able to	^3131FF轉職辦公室左邊^000000的 ^3131FF弓箭手公會^000000「Icarus」的成員。你應該可以
+learn a lot from there.	在那裡學到很多。
+Now now, go learn	好啦好啦，去學會
+everything and change	一切然後轉職，
+jobs so that you can	這樣你就能
+come play with me!	來跟我一起玩了！
+You're...!	你是……！
+I've been working	我一直在構思
+on a new joke here,	一個新笑話，
+but I could use some	不過我需要一些
+feedback. You ready?	意見。準備好了嗎？
+What did the male	男 Merchant 對
+Merchant say to the	跳舞的 Isis
+dancing Isis? Give up?	說了什麼？猜不到？
+'Mammonite!'	「Mammonite！」
+Get it? 'Cuz he	懂了嗎？因為他
+throws money at her	把錢丟向她，
+and the word Mammonite	而 Mammonite 這個詞
+sounds-- wait. It's not funny	聽起來——等等。如果還得解釋
+if I have to explain it, huh?	就不好笑了，對吧？
+nice if we could	如果我們哪天
+perform together	能一起表演
+one of these days?	不是很好嗎？
+You look bored...	你看起來好無聊……
+Is life really that	人生真的有那麼
+mundane and tiresome?	平淡又令人厭倦嗎？
+Then... I shall make	那麼……我就讓
+you laugh...	你笑出來……
+These are the	這是一名
+famous last words	黑手黨殺手
+of a mafia hit man...	著名的遺言……
+'Who put the	「是誰把
+violin in this	小提琴放進
+violin case?!'	這個琴盒裡的？！」
+Bwahahahahahahah!	噗哇哈哈哈哈哈哈！
+Get the joke?	懂這個笑話嗎？
+ Archer Job Change Office  --->  	 Archer 轉職辦公室  --->  
+ <---     Icarus  	 <---     Icarus  
+Hello, young one.	你好，年輕人。
+I am Master Kavaruk	我是 Icarus 弓箭手公會的
+of the Icarus Archer Guild.	Kavaruk 大師。
+I bid you welcome.	我歡迎你的到來。
+Ask about 'Icarus.'	詢問「Icarus」的事。
+Ask about recent news.	詢問最近的消息。
+Talk about Archers.	談談 Archer。
+heard the story	聽過
+of Icarus before?	Icarus 的故事嗎？
+Icarus was a brave young man who flew through the sky using wings held together by beeswax. Out of curiosity, he flew too close to the sun, his wings melted, and he fell to his death.	Icarus 是一位勇敢的年輕人，他用蜂蠟黏合的翅膀在天空飛翔。出於好奇，他飛得離太陽太近，翅膀融化了，最後墜落身亡。
+Although his is a tragic story, Icarus had a courageous heart	雖然他的故事是個悲劇，但 Icarus 擁有一顆勇敢的心，
+that we should look up to as	值得我們視為
+our standard.	榜樣。
+The members of our guild are those who not only wish to be brave, but to reach out for our dreams like Icarus did. Our members are aspiring Archers, former Archers and current Archers.	我們公會的成員不只希望變得勇敢，更要像 Icarus 一樣追逐夢想。我們的成員有立志成為 Archer 的人、前 Archer，以及現役 Archer。
+If you'd like to become an Archer, why don't you go around and learn	如果你想成為 Archer，何不四處走走，學一些
+a few things about the profession? I'm sure you'll be able to hear plenty of stories around here.	關於這個職業的事呢？我相信你在這裡能聽到很多故事。
+Since you're an Archer, you might	既然你是 Archer，四處走走、
+benefit from going around and listening to everyone else's battle experiences. Becoming familiar with different fight scenarios will help you in the future.	聽聽其他人的戰鬥經驗可能會對你有幫助。熟悉不同的戰鬥情境將來會幫上你的忙。
+In fact, there are a few members in our guild who handle Falcons and Arrows, just like you.	其實，我們公會有幾位成員和你一樣操控獵鷹和箭矢。
+...But I don't seem to see any of them around here right now. They're always out exploring, I suppose. I'm sure that you'll be able to meet one of your colleagues	……不過我現在好像沒看到他們在這裡。我想他們總是在外面探險吧。不過我相信你總有一天能在這裡
+here sometime, though.	遇見你的同行。
+In fact, a few of our	其實，我們公會有幾位
+members specialize in	成員專精於
+capturing the fascination	用優雅的舞蹈
+of those watching with their	吸引觀眾的目光，
+graceful dances, just like you.	就像你一樣。
+...But I don't seem to see	……不過我現在好像沒看到
+any of them around here right now. They never seem to remain in one	他們在這裡。他們似乎從不會在一個
+place for very long. Still, I'm sure of them will turn up here	地方待太久。不過，我相信總有一天他們之中
+one of these days.	會有人出現在這裡。
+In fact, a few of our members	其實，我們有幾位成員
+are highly skilled in singing and entertaining their allies, much in the same way you do.	非常擅長歌唱和娛樂同伴，和你很像。
+...But I don't seem to see any of them around here right now. They always wander wherever the wind takes them, but I'm sure one of them will wander back here one	……不過我現在好像沒看到他們在這裡。他們總是隨風四處漂泊，但我相信總有一天他們之中
+of these days.	會有人漂回這裡。
+They happen to know a lot of information about jobs related to Archers. Why don't you speak to them and learn more about	他們剛好知道很多與 Archer 相關職業的資訊。何不和他們談談，多了解
+these other jobs?	這些其他的職業呢？
+Oh, it's a good thing	喔，幸好
+you're here, %s.	你來了，%s。
+I've just received request for support from the Alchemist	我剛收到 Al De Baran 煉金術士公會
+Guild in Al De Baran.	的支援請求。
+They've been taking care	他們一直在照顧
+of a Flora field as a way of supplying their funds, but recently some stray cats seem to have been destroying the plants there.	一片 Flora 田作為資金來源，但最近似乎有一些流浪貓在破壞那裡的植物。
+Although the Alchemists have been using Alchemy to summon the Flora again to keep the field running, it's causing a strain on their resources.	雖然煉金術士們一直用煉金術再次召喚 Flora 來維持田地運作，但這讓他們的資源吃緊。
+They are willing to give rewards for bringing materials such as ^3131FFManeater Blossoms^000000 and ^3131FFStems^000000 which will help them restore	他們願意為帶來 ^3131FFManeater Blossom^000000 和 ^3131FFStem^000000 等材料的人提供獎勵，這些材料能幫助他們恢復
+their Flora.	他們的 Flora。
+If you're interested, it would probably be best to speak to the Alchemist Guild member who is waiting to hear from us at the ^3131FFshop next to road south of Icarus^000000.	如果你有興趣，最好去找在 ^3131FFIcarus 南邊道路旁的商店^000000等我們消息的煉金術士公會成員談談。
+Actually, we have a problem.	其實，我們有個問題。
+The position of master seems to have a lot of power, but I always need to remain here. I don't have the luxury of being able to leave my post.	大師這個職位看起來很有權力，但我總是必須待在這裡。我沒有離開崗位的餘裕。
+I asked a member of Icarus to	我請了 Icarus 的一名成員
+wander about the Rune Midgarts kingdom and gather news and information about what has been going on recenty.	在 Rune Midgarts 王國四處遊歷，收集最近發生的消息與情報。
+He has been sending me letters containing detailed information, but all of a sudden, I've lost contact with him. I'm concerned over what may have happened.	他一直寄給我包含詳細資訊的信，但突然間，我和他失去了聯絡。我很擔心可能發生了什麼事。
+Would you please go find ^3131FFArthail of the Wind^000000 for me? Although he doesn't like people, I've ordered for him to wander within the crowds to gather information.	你能幫我去找^3131FF風之 Arthail^000000 嗎？雖然他不喜歡人群，我還是命令他混在人群中收集情報。
+Please find out if he is all right and help him with whatever he	請確認他是否平安，並幫助他
+may need. In the meantime, I will be waiting to hear from you. Thank you very much.	處理他可能需要的事。在此期間，我會等你的消息。非常感謝你。
+Find Arthail	幫我找
+of the Wind for me.	風之 Arthail。
+He must be somewhere	他一定在
+in Prontera...	Prontera 的某處……
+Hmmm, I see. Thank you	嗯，我明白了。謝謝你
+for bringing me the news. As Arthail has said, I shall wait until he has more news for me.	帶來消息。就像 Arthail 說的，我會等他有更多消息。
+You should also train and prepare for the future as well.	你也應該訓練，為將來做好準備。
+Recently, I haven't heard any noteworthy news. For now, the warmth of the sun seems to be protecting the peace here.	最近我沒聽到什麼值得注意的消息。目前，溫暖的陽光似乎守護著這裡的和平。
+But if I hear of	不過如果我聽到
+any interesting rumors,	任何有趣的傳聞，
+I will let you know.	我會告訴你。
+So are you	那麼你
+interested in	有興趣
+becoming an Archer?	成為 Archer 嗎？
+Although I can't deny that you're an expert, I suppose it is a good idea to review the basics of archery from time to time. Would you like to try some refresher training?	雖然我不能否認你是個專家，但我想偶爾複習一下射箭的基礎是個好主意。你想試試複習訓練嗎？
+As an Archer, I can see that you'd want to make sure that you have a strong grasp on the fundamentals	身為 Archer，我看得出你會想確保自己牢牢掌握
+of our job. Would you like some specialized instruction?	這份職業的基礎。你想接受一些專門的指導嗎？
+Although you may not be able	雖然你也許無法
+to directly apply archery related knowledge, it's a good idea to understand the capabilities of	直接運用射箭相關的知識，但了解你的 Archer 夥伴
+your Archer allies.	有什麼能力是個好主意。
+some specialized instruction to learn more about the Archer job?	接受一些專門的指導，多了解 Archer 這個職業嗎？
+Ah yes. Well then, please	啊，是的。那麼，請
+take this message over to ^3131FFSeisner^000000 who is in the Training Grounds west of Icarus.	把這則訊息帶給在 Icarus 西邊訓練場的 ^3131FFSeisner^000000。
+Kavaruk's message	Kavaruk 給
+for Seisner.^000000	Seisner 的訊息。^000000
+Seisner is very diligent,	Seisner 非常勤奮、
+composed, intelligent and	沉著、聰明，而且
+extremely capable. I believe	非常能幹。我相信
+that you can learn much from her.	你能從她身上學到很多。
+Icarus will always welcome	Icarus 永遠張開
+you with open arms. If you	雙臂歡迎你。如果你
+ever change your mind, feel	改變主意，
+free to come back.	隨時歡迎回來。
+doing here? Go to the	在這裡做什麼？去
+hills west of Icarus and	Icarus 西邊的山丘，
+talk to ^3131FFSeisner^000000 to begin your special training.	跟 ^3131FFSeisner^000000 說話，開始你的特別訓練。
+Did you have a good experience? Learning theory alone is never too enjoyable, but it is necessary.	你的體驗好嗎？光學理論從來都不太有趣，但這是必要的。
+Now it is time to experience the principles you've just learned firsthand. Go speak to ^3131FFRaiden Karus^000000, who is just outside of this building, and he'll tell you about the different skills.	現在是親身體驗你剛學到的原理的時候了。去找就在這棟建築外的 ^3131FFRaiden Karus^000000 說話，他會告訴你各種技能的事。
+Still, there's no need for you to do any field training since only Archers can actually participate	不過，你不需要做任何實地訓練，因為只有 Archer 才能真正參加
+in that.	那個訓練。
+Raiden Karus is just outside of this building. Didn't you see him on your way in?	Raiden Karus 就在這棟建築外。你進來的路上沒看到他嗎？
+You're great	你現在
+just as you are now.	這樣就很棒了。
+Still, if you feel like you need something, speak to any of the guild members and listen to their life experiences.	不過，如果你覺得需要什麼，就和任何一位公會成員談談，聽聽他們的人生經驗。
+Hey, you're carrying an	嘿，你帶的東西
+awful lot of stuff. You ought	可真多。你應該
+to put some of your things	把一些東西
+into Kafra Storage...	放進 Kafra 倉庫……
+Ah, what is it?	啊，什麼事？
+Tell me about skills.	告訴我技能的事。
+Er, not really...	呃，沒什麼……
+Huh. So Master	咦。所以是 Kavaruk
+Kavaruk told you	大師叫你
+to come to me, eh?	來找我的，是嗎？
+Alright. Okay.	好吧。好。
+Alright. You sure	好吧。你確定
+you've got nothing	沒有什麼
+to ask me? You had	要問我的嗎？你剛剛
+that look, you know?	一副想問的樣子，你知道嗎？
+Fine. I'm an incredibly	好吧。我是個超級
+busy guy, but I'll make time for you. I'll teach you what I know about Archer skills... On one condition!	大忙人，但我會為你撥出時間。我會把我所知道的 Archer 技能教給你……有一個條件！
+From here on out, you gotta	從現在開始，你得
+call me ^3131FFChief^000000, got it? Stick with me and you'll become the second best archer in the world! How	叫我^3131FF老大^000000，懂嗎？跟著我，你就會成為世界第二厲害的弓箭手！
+about it, kid?	怎麼樣，小子？
+You got it, Chief!	沒問題，老大！
+Ugh, no thanks~!	呃，不用了，謝謝~！
+That's the way to go!	這就對了！
+Good good~ Call me Chief	很好很好~從現在開始
+from now on, you hear?	叫我老大，聽到了嗎？
+Huh? What kind of attitude	咦？這是什麼態度？
+is that? Ah, I get it. You're not mature enough to recognize greatness when it's right	啊，我懂了。你還不夠成熟，偉大就在你眼前
+before you.	你卻認不出來。
+Don't worry...	別擔心……
+When you come crawlin'	等你爬著
+back, I'll reconsider	回來求我時，我會重新考慮
+teaching you.	教你的。
+How much do you know?	你知道多少？
+Mmmmmmmmmm...	嗯嗯嗯嗯嗯……
+^3355FFRaiden Karus narrows his experienced eyes and sizes you up.^000000	^3355FFRaiden Karus 瞇起他經驗豐富的眼睛打量著你。^000000
+Hey! You're ready to change jobs, aren't you? Don't waste time here and just get a new job already! Eh, or you can ask Master Kavaruk for something to do.	嘿！你已經準備好轉職了，對吧？別在這裡浪費時間，快去轉職吧！呃，或者你可以向 Kavaruk 大師要點事做。
+Alright! We got a fresh Archer here! You're lucky you came to me, I'm the best teacher you can find! But let me warn you, I teach at a really fast pace, so try to keep	好！這裡有個新鮮的 Archer！你來找我真是走運，我是你能找到最好的老師！不過我警告你，我教得很快，所以盡量
+up. Okay? Good.	跟上。好嗎？很好。
+Okay, I'm ready to begin the lessons! Come back over here once you've got your bow and arrows and everything else ready, got it?	好，我準備好開始上課了！等你的弓箭和其他東西都準備好再過來，懂了嗎？
+Okay. It looks like you know	好。看來你懂
+some stuff. But even if you're	一些東西。不過就算你
+a little experienced, there's still room for you to learn. So try and keep up, got it?	有點經驗，還是有學習的空間。所以盡量跟上，懂了嗎？
+Well, I'm ready to teach whenever you're ready to learn. Come back once your bow and arrows and everything else is ready, alright?	嗯，你準備好學的時候，我隨時準備好教。等你的弓箭和其他東西都準備好再回來，好嗎？
+You ready? I think it's fair to remind you that I won't tolerate any complaining! Just do what	準備好了嗎？我想先提醒你，我可不容許任何抱怨！只要照
+I say and you'll be the second best Archer in the world! After me, of course~	我說的做，你就會成為世界第二厲害的 Archer！當然是在我之後~
+If you don't like it, you can just quit! No reason to stick around	如果你不喜歡，可以直接放棄！反正如果跟不上老大，也沒理由
+if you can't keep up with the Chief, anyway.	留下來。
+Please teach me... Chief!	請教我……老大！
+That's what I'm talkin' about! Yeah! Just trust me and you'll learn almost everything about Archer skills! Let's get started!	這才像話！耶！只要相信我，你就能學到幾乎所有 Archer 技能的事！我們開始吧！
+Yes, Chief!	是，老大！
+I like your style!	我喜歡你的風格！
+Now, open your Skill Window (Alt+S). You oughta be able to see two skills: ^FF0000Owl's Eye^000000 and ^FF0000Double Strafe^000000. First, I'll talk about Owl's Eye.	現在，打開你的技能視窗（Alt+S）。你應該能看到兩個技能：^FF0000Owl's Eye^000000 和 ^FF0000Double Strafe^000000。首先，我來談談 Owl's Eye。
+We Archers need to be able to preceive the movements of our targets from far away. Now, even during the night, nothing can escape the eyes of an owl.	我們 Archer 必須能從遠處察覺目標的動作。就算是在夜晚，也沒有什麼能逃過貓頭鷹的眼睛。
+So we gotta train our vision so that we see the way owls do. Now	所以我們得訓練視力，像貓頭鷹那樣看東西。如果
+if you can't aim at your targets, you'd be horrible at archery, right? You gotta have Accuracy!	你瞄不準目標，射箭就會很糟，對吧？你必須有命中率！
+Now, your first assignment	現在，你的第一個作業
+is to learn ^3131FFLevel 3 Owl's Eye^000000!	是學會 ^3131FF3 級 Owl's Eye^000000！
+From Prontera, if you travel south, south and then west, you can fight Condors for your training.	從 Prontera 往南、往南再往西走，你可以和 Condor 戰鬥來訓練。
+You can head somewhere	你想去別的地方
+else if you want, but if you don't know any training areas, then	也可以，但如果你不知道任何訓練地點，
+just follow my great advice.	就照我的偉大建議做吧。
+I'll follow your advice, Chief!	我會照你的建議做，老大！
+I'll hunt somewhere else...	我會去別的地方狩獵……
+I'll send you to	我先送你
+Prontera for now,	去 Prontera，
+so don't forget the	別忘了我
+directions I gave you.	給你的方向。
+Travel ^3131FFsouth^000000, ^3131FFsouth^000000,	往 ^3131FF南^000000、^3131FF南^000000，
+and then ^3131FFwest^000000.	再往 ^3131FF西^000000 走。
+Leave right away~	馬上出發~
+W-wait, let me get ready!	等、等一下，讓我準備一下！
+When you struggle	當你在
+through the hardships	艱苦的訓練中
+of training, just think	掙扎時，就想想
+about trying to become as	要努力變得像
+good as the greatest Archer	史上最偉大的 Archer
+ever: me.	一樣厲害：也就是我。
+Off you go!	出發吧！
+To Prontera!	前往 Prontera！
+What do you possibly	你到底需要
+need to prepare? Alright,	準備什麼？好吧，
+do whatever it is you	做你需要做的
+need to do...	事吧……
+Say what...?	你說什麼……？
+But the next time	不過下次
+you come here, you better	你來這裡時，最好
+know Level 3 Owl's Eye!	已經學會 3 級 Owl's Eye！
+Huh. So you already know a little about Owl's Eye already, huh? Well then, I guess I oughta talk about something you don't know about!	咦。所以你已經懂一點 Owl's Eye 了，是嗎？那我想我應該講點你不知道的東西！
+Huh. Okay.	咦。好吧。
+And here I was	我還正準備
+getting ready to	把我所有的
+teach you all my	射箭秘訣
+archery secrets!	都教給你呢！
+Ah, you're	啊，你
+finally back.	終於回來了。
+You've kept me	你讓我
+waiting for a while!	等了好一陣子！
+Ah, but your eyes look a lot sharper than they used to be.	啊，不過你的眼睛看起來比以前銳利多了。
+Here, this is a small, special reward for you.	來，這是給你的一點特別獎勵。
+Not bad, but you really should master Owl's Eye. That means	不錯，但你真的應該精通 Owl's Eye。也就是說
+you need to learn it all the way	你要把它
+up to Level 10!	一路學到 10 級！
+Now, I guess I'll	那麼，我想下一堂課
+talk about a different	我會談談
+skill in my next lecture, kay?	另一個技能，好嗎？
+Come back when you're ready	準備好學新東西時
+to learn something new~	再回來~
+Hey! I told	喂！我叫
+you to learn	你學
+Level 3 Owl's Eye!	3 級 Owl's Eye！
+Try not to learn something	盡量別不小心學了
+else by accident, okay?	別的東西，好嗎？
+Alright, open	好，打開
+your Skill Window.	你的技能視窗。
+Since you have Level 3	既然你有 3 級
+Owl's Eye, now you oughta be	Owl's Eye，現在你應該
+able to see the Vulture's Eye	也能在清單中看到
+skill in the list too.	Vulture's Eye 技能了。
+Now when you think	那麼，當你想到
+about vultures, what	禿鷹時，
+exactly comes to mind?	腦海中浮現的是什麼？
+Sharp, precise eyes.	銳利又精準的眼睛。
+You, Chief.	你，老大。
+Well, I am famous	嗯，我可是以
+for my incredible	驚人的視力和
+vision and precision!	精準度聞名！
+^333333*Ahem*^000000 Anyway...	^333333*咳咳*^000000 總之……
+Vultures circle the sky, find a target on the ground, and then very swiftly swoop down and ensnare their prey in their claws.	禿鷹在空中盤旋，找到地面上的目標，然後迅速俯衝，用爪子抓住獵物。
+No doubt about it.	毫無疑問。
+Vultures are awesome!	禿鷹太棒了！
+The ^3131FFVulture's Eye^000000 skill allows	^3131FFVulture's Eye^000000 技能能讓
+you to train your vision to be like a vulture's. You'll increase your Attack Accuracy and can target enemies from further away.	你把視力訓練得像禿鷹一樣。你的攻擊命中率會提高，還能從更遠的地方瞄準敵人。
+I know that you can attack	我知道你現在已經能
+from a distance now, but don't	從遠處攻擊了，但別
+be satisfied with just your current attack range. Learn Vulture's Eye so you can attack from even further distances.	滿足於目前的攻擊範圍。學習 Vulture's Eye，你就能從更遠的地方攻擊。
+Now for your	現在是你的
+second assignment!	第二個作業！
+Go hunt Mandagora!	去狩獵 Mandagora！
+Mandagora don't move,	Mandagora 不會移動，
+so they're perfect for target	所以最適合
+practice from a distance!	遠距離的打靶練習！
+Alright, Mandagora usually live around Mt. Mjolnir. I can send you to Prontera, so just travel north, then east from there to find	好，Mandagora 通常住在 Mt. Mjolnir 附近。我可以送你去 Prontera，從那裡往北再往東走就能找到
+some of them.	牠們。
+Remember, the most	記住，最
+important thing is to level the Vulture's Eye skill and test the distance of your attack range.	重要的是提升 Vulture's Eye 技能的等級，並測試你的攻擊範圍距離。
+You've got plenty of arrows	你有很多箭可以
+for that, so go for it!	用，所以去吧！
+Here's a little something to encourage you. Since Mandagora are Earth property monsters, these Fire Arrows will work really well.	這是一點鼓勵你的小東西。因為 Mandagora 是地屬性怪物，這些 Fire Arrow 會非常有效。
+Ready to go?	準備好出發了嗎？
+W-wait a minute!	等、等一下！
+learned Vulture's Eye!	學會了 Vulture's Eye！
+Why did I spend so much time explaining about it? Well, I guess we're ready to move on to the next lesson...	那我幹嘛花這麼多時間解釋它？嗯，我想我們可以進入下一堂課了……
+Mandagora lives in the area north and east of Prontera. Learn up to Level 3 Vulture's Eye and get acquainted with your attack range.	Mandagora 住在 Prontera 北邊和東邊的區域。把 Vulture's Eye 學到 3 級，熟悉你的攻擊範圍。
+ready to go?	準備好出發了嗎？
+a little something about Vulture's Eye! What do you think about it now? Ah, and here's a little reward for you before I start the next lesson~	一點關於 Vulture's Eye 的事！你現在覺得怎麼樣？啊，在我開始下一堂課之前，這是給你的一點獎勵~
+Up till now we've	到目前為止我們
+studied Passive Skills.	學的都是被動技能。
+You know, Owl's Eye	你知道的，Owl's Eye
+and Vulture's Eye.	和 Vulture's Eye。
+Even though you may not be doing anything, Passive Skills are always in effect. Now, it's time for me to teach you about an Active Skill	就算你什麼都沒做，被動技能也一直在生效。現在，是時候教你 Archer 的
+for Archers. Ready?	主動技能了。準備好了嗎？
+Today I'll tell	今天我要
+you all about	告訴你所有關於
+^3131FFDouble Strafe^000000!	^3131FFDouble Strafe^000000 的事！
+Exciting, yes?	很興奮吧？
+I already know	我已經知道
+about Double Strafe.	Double Strafe 了。
+Next lesson...	下一堂課……
+Just like its name, Double Strafe allows you to attack enemies with your arrows twice in a row! Booyah~	正如其名，Double Strafe 能讓你連續用箭攻擊敵人兩次！耶~
+As Double Strafe's level rises, its attack strength also increases. If you master this skill, you can do a great amount of damage to your enemies!	隨著 Double Strafe 的等級提升，它的攻擊力也會增加。如果你精通這個技能，就能對敵人造成大量傷害！
+Hold your bow and arrow	像這樣拿著
+like this, concentrate, aim,	弓和箭，集中精神，瞄準，
+then fire twice with all your	然後用全力
+might! Practice Double Strafe	射兩次！好好練習 Double Strafe，
+enough and you'll get used to it!	你就會習慣的！
+Now, there's another skill known as ^FF0000Arrow Shower^000000. Where Double Strafe uses 2 Arrows, Arrow Shower fires a bunch of arrows at once.	還有另一個技能叫 ^FF0000Arrow Shower^000000。Double Strafe 用 2 支箭，而 Arrow Shower 會一次射出一堆箭。
+Not even I can handle	連我都沒辦法
+Arrow Shower all that well since it's really hard. Still, maybe if you trained more at it, you'd manage to pull it off?	把 Arrow Shower 用得很好，因為它真的很難。不過，也許你多加練習就能做到？
+Now, I've taught you a lot of stuff and I wanna make sure you retain all of it. That's why I want you to take this midterm. Your mission: ^FF0000Attack the Hydras^000000!	好，我教了你很多東西，我想確定你都記住了。所以我要你參加這個期中考。你的任務：^FF0000攻擊 Hydra^000000！
+There's a ship that	在 Prontera 的衛星城市 Izlude，
+leads to Byalan Island in Izlude, Prontera's satellite city. Ride that ship to Byalan Island.	有一艘通往 Byalan Island 的船。搭那艘船去 Byalan Island。
+In the center of that island is the entrance to a dungeon where a lot of Hydras live. Remember that it's a water dungeon, and that ^3131FFWater resists Fire^000000, ^3131FFbut is weak against Wind^000000.	那座島的中央有一個地下城的入口，那裡住著很多 Hydra。記住，那是一座水屬性的地下城，而^3131FF水能抵抗火^000000，^3131FF但怕風^000000。
+Bring all of that and you pass~	全部帶回來你就及格了~
+It's easier to find Izlude if you pass by Prontera, so head towards the fields near Prontera. Alright, off you go, %s~	經過 Prontera 比較容易找到 Izlude，所以往 Prontera 附近的原野走吧。好，出發吧，%s~
+Let's see now...	我看看……
+Good! You pass.	很好！你及格了。
+Don't forget that you gotta keep training and improve your skills. Before you know it, you'll be an expert almost as good as me!	別忘了你必須持續訓練、提升技能。不知不覺中，你就會成為幾乎跟我一樣厲害的專家！
+You gotta bring	你必須帶
+^3131FF10 Tentacles^000000 and	^3131FF10 個 Tentacle^000000 和
