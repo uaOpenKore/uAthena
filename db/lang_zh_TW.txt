@@ -8864,3 +8864,298 @@ Good! You pass.	很好！你及格了。
 Don't forget that you gotta keep training and improve your skills. Before you know it, you'll be an expert almost as good as me!	別忘了你必須持續訓練、提升技能。不知不覺中，你就會成為幾乎跟我一樣厲害的專家！
 You gotta bring	你必須帶
 ^3131FF10 Tentacles^000000 and	^3131FF10 個 Tentacle^000000 和
+Now go and bring ^3131FF10 Tentacles^000000	現在去帶回 ^3131FF10 個 Tentacle^000000
+from hunting Hydra and ^3131FF1 Crystal Blue^000000, which you can get from hunting the Mushrooms there.	（狩獵 Hydra 取得）和 ^3131FF1 個 Crystal Blue^000000（狩獵那裡的蘑菇取得）。
+^3131FF1 Crystal Blue^000000 to pass my midterm! Go back to the dungeon on Byalan Island and get them!	^3131FF1 個 Crystal Blue^000000 才能通過我的期中考！回 Byalan Island 的地下城去拿吧！
+Alright, now there's only	好，現在只剩
+one more skill you need to know about. Personally, I think this one is crucial for every Archer...	一個你需要知道的技能了。我個人認為這個技能對每位 Archer 都至關重要……
+Open your Skill Window.	打開你的技能視窗。
+Make sure that you learn	一定要學
+^FF0000Increase Concentration^000000.	^FF0000Increase Concentration^000000。
+Now, how can I describe	那麼，我該怎麼描述
+how to do it?	做法呢？
+I guess that first, you gotta quiet your mind and enter a state of complete concentration. Steadily draw your bowstring back. If there's even a millisecond of imbalance, you'll miss.	我想首先，你得讓心靜下來，進入完全專注的狀態。穩穩地把弓弦往後拉。只要有一毫秒的不平衡，你就會射偏。
+We use Increase Concentration	我們用 Increase Concentration
+to keep ourselves calm and focused to ^3131FFmaximize certain abilities and stats^000000. This skill enhances our performance as Archers immensely!	讓自己保持冷靜專注，^3131FF最大化某些能力與能力值^000000。這個技能能大幅提升我們身為 Archer 的表現！
+You might not be able	你現在也許
+to see it now, but as you become more skilled, you'll eventually recognize all the benefits of this skill.	還看不出來，但隨著你越來越熟練，最終你會認識到這個技能的所有好處。
+It was a pain in the	雖然
+ass, but we're finally	很麻煩，但我們終於
+done with all of your lessons.	上完你所有的課了。
+Ah, but it's not time for	啊，不過你
+you to relax yet! Since I've given you a midterm, it's only fitting that I also give you a final!	還不能放鬆！既然我給了你期中考，當然也要給你期末考！
+Surprised, huh?	嚇到了吧？
+Well, this test is a little harder, but I'll help you out so there's	嗯，這個測驗有點難，不過我會幫你，所以
+no need for you to fret.	不用擔心。
+Now, go to Mt. Mjolnir and hunt Floras. Your test will be to bring back ^3131FF5 Maneater Blossoms^000000 and	現在，去 Mt. Mjolnir 狩獵 Flora。你的測驗是帶回 ^3131FF5 個 Maneater Blossom^000000 和
+^3131FF20 Stems^000000.	^3131FF20 個 Stem^000000。
+I know it's a little dangerous,	我知道有點危險，
+but I've got a pal who'll be there to help you. Of course, she's still in training, but...	不過我有個夥伴會在那裡幫你。當然，她還在訓練中，不過……
+And one last thing.	還有最後一件事。
+Take some of these.	拿一些這個去。
+This stuff is just a little something to encourage you, so don't take it the wrong way! Now hurry up, get what I asked for,	這只是一點鼓勵你的小東西，別誤會了！現在快去拿我要的東西，
+and come back!	然後回來！
+Ha-ha~!	哈哈~！
+You look more like	你現在看起來
+a veteran than a rookie	不像菜鳥，更像
+now! Yeap, I can see it	老手了！對，我從你的
+in your eyes.	眼神看得出來。
+Right, did you get a chance to meet my Acolyte pal, Mafra? She's pretty shy, but I hope you two got along.	對了，你有機會見到我的 Acolyte 夥伴 Mafra 嗎？她很害羞，不過希望你們處得來。
+I'm happy to tell	我很高興告訴
+you that you've passed	你，你通過了
+my final exam! Here, take	我的期末考！來，收下
+this little reward!	這份小獎勵！
+Well, it's like you're a full fledged Archer now. Honestly,	嗯，你現在就像個完全成熟的 Archer 了。老實說，
+I've got nothing more to teach you. Well, about archery, anyway.	我沒有東西能教你了。嗯，至少射箭方面是這樣。
+Well, if you talk to him, Master Kavaruk might have something for you to do. He happens to have me running around to doing errands	嗯，如果你去跟 Kavaruk 大師談談，他可能會有事要你做。他也常常叫我幫他
+for him too. That creep!	跑腿。那個討厭鬼！
+It'd make me really happy if you get to the point where you develop a true love for the art of archery. I'll see you sometime, okay?	如果你能真正愛上射箭這門藝術，我會非常開心。改天見，好嗎？
+need to head over to	需要去
+Mt. Mjolnir and get me	Mt. Mjolnir 幫我拿
+^3131FF5 Maneater Blossoms^000000	^3131FF5 個 Maneater Blossom^000000
+and ^3131FF20 Stems^000000.	和 ^3131FF20 個 Stem^000000。
+From Prontera, you'd get to Mt. Mjolnir by traveling ^3131FFnorth^000000, ^3131FFnorth^000000 and then ^3131FFeast^000000. But if you want,	從 Prontera 往 ^3131FF北^000000、^3131FF北^000000 再往 ^3131FF東^000000 走就能到 Mt. Mjolnir。不過如果你想，
+I can just send you there.	我可以直接送你過去。
+Oh, and if you get	喔，如果你有
+the chance, give a hello to my Acolyte pal over there for me~	機會，幫我跟那邊的 Acolyte 夥伴打聲招呼~
+Um, sure. But	嗯，好啊。不過
+there's no reason to	就算這是我給你的
+get so nervous, even if	期末考，
+this my final exam for you.	也沒必要這麼緊張。
+There's so much lush greenery	這裡有好多青翠的綠意，
+and the birds are always singing. Payon really is peaceful.	鳥兒總是在唱歌。Payon 真的很祥和。
+Of course, I've got friends here that I can trust with my life. We always argue, but we all want what's best for each other.	當然，我在這裡有能託付性命的朋友。我們總是在吵架，但我們都希望對方好。
+Wouldn't you	你不
+agree that it's	覺得有
+wonderful to have	好朋友
+great friends?	很美好嗎？
+Everything is green and birds singing all around.. such a peaceful place Payon is.	到處都是綠意，四處都是鳥鳴..Payon 真是個祥和的地方。
+I feel so happy laying in the grass and looking up at the sky.	躺在草地上仰望天空，我覺得好幸福。
+It might also be because I have my trustable friends here with me. Haha.	也許也是因為我身邊有值得信賴的朋友吧。哈哈。
+We always argue, but we care for each other deep down inside.	我們總是在吵架，但心底都很在乎彼此。
+..'friend' is a wonderful word. Don't you agree?	..「朋友」是個美好的詞。你不覺得嗎？
+Allow me to introduce myself. I'm the Archer of all Archers, ^3131FFRaiden Karus^000000, Master of the Icarus Guild!	讓我自我介紹一下。我是弓箭手中的弓箭手，Icarus 公會的大師 ^3131FFRaiden Karus^000000！
+Right now, we're having a special event! The application fee for the Icarus Guild has been slashed by 50%! Join now and there'll be no annual fees!	現在我們正在舉辦特別活動！Icarus 公會的入會費打五折！現在加入就沒有年費！
+During our special event, we'll have no job class restrictions!	特別活動期間，不限職業！
+As an added bonus, all new male members will be introduced to beautiful Dancer girls!	額外加碼，所有新的男性成員都會被介紹給美麗的 Dancer 女孩！
+And new female members will have the special opportunity to go out on a date with me! Don't miss out!	而新的女性成員則有特別的機會和我約會！別錯過了！
+Join right now	現在就加入，
+for a one time fee of only ^3131FF1,000,000, zeny^000000! Hurry and join the Icarus Guild while	一次只要 ^3131FF1,000,000 zeny^000000！趁這個優惠
+this offer still lasts!	還在，快加入 Icarus 公會吧！
+Raiden...	Raiden……
+Stop messing around.	別胡鬧了。
+Hey there, kid. The real	嘿，小子。Icarus 公會
+master of the Icarus Guild	真正的大師
+is in that building.	在那棟建築裡。
+Arpesto...!	Arpesto……！
+Why'd you...?!	你為什麼……？！
+There's no application fee.	沒有入會費。
+But I'll still date all of	不過我還是會跟那些
+those cute girls...	可愛的女孩約會……
+The sky still looks clear, but recently the winds that have been blowing through the land seem to carry with them an air of misfortune.	天空看起來還是很晴朗，但最近吹過這片土地的風似乎帶著不祥的氣息。
+Danger's coming?	危險要來了？
+Heh! Chill, gramps~	嘿！放輕鬆，老爹~
+I got it covered!	我搞得定！
+Ho ho...	呵呵……
+Energetic, but	有活力，但
+cocky. Kids nowadays...	太自大了。現在的孩子……
+Double Strafe!	Double Strafe！
+Only an Archer	只有 Archer
+could make that shot!	能射出那一箭！
+Now, there are some	嗯，有些
+Thief class people who also use arrows, but they're better suited to using Knives. We Archers are	Thief 職業的人也會用箭，但他們更適合用小刀。我們 Archer
+the arrow specialists!	才是箭的專家！
+^3355FFYou show Seisner	^3355FF你把 Kavaruk 大師
+the letter that Master	寫給 Seisner 的信
+Kavaruk has written	拿給
+to her for you.^000000	她看。^000000
+So Master Kavaruk	所以 Kavaruk 大師
+wants me to teach	要我教
+you about Archers and Archery? Alright, what would you like to know more about?	你關於 Archer 和射箭的事？好，你想多了解什麼？
+About Archers.	關於 Archer。
+Stats for Archers	Archer 的能力值
+Archers specialize	Archer 專精於
+in shooting ^3131FFarrows^000000. We usually attack from a distance, but before we increase our Dodge Rate, we're pretty weak when it comes to one on one battles.	射^3131FF箭^000000。我們通常從遠處攻擊，但在提升迴避率之前，我們在一對一戰鬥中相當弱。
+Therefore, Archers tend to attack before the enemy gets too close.	因此，Archer 傾向在敵人靠得太近之前先攻擊。
+We also like to party with other people who can offer close	我們也喜歡和能提供近距離
+range protection.	保護的人組隊。
+Now, only Novices can	那麼，只有 Novice 在
+become Archers after reaching	達到職業等級 10 並學會所有 Basic Skill 後，
+Job Level 10 and learning all of the Basic Skills.	才能成為 Archer。
+Well experienced Archers can move on and change to the Second Job Class, becoming ^3131FFHunters^000000, ^3131FFBards^000000 if they are male, or ^3131FFDancers^000000 if they are female.	經驗豐富的 Archer 可以進一步轉職為二轉職業，成為 ^3131FFHunter^000000，男性可以成為 ^3131FFBard^000000，女性可以成為 ^3131FFDancer^000000。
+If you reach Level 99	如果你以二轉職業角色
+as a Second Job Class character, you can change to a Transcendent Class with Valkyrie's help.	達到 99 級，就可以在 Valkyrie 的幫助下轉為進階職業。
+Hunters can ultimately transcend into ^3131FFSnipers^000000, Bards into ^3131FFMinstrels^000000, and Dancers into ^3131FFGypsies^000000. I know that's pretty complex.	Hunter 最終能晉升為 ^3131FFSniper^000000，Bard 晉升為 ^3131FFMinstrel^000000，Dancer 晉升為 ^3131FFGypsy^000000。我知道這相當複雜。
+So you want to	所以你想
+know more about Stats	多了解能力值
+and how they affect Archer abilities? I'll do my best to explain.	以及它們如何影響 Archer 的能力？我會盡力說明。
+STR typically increases the damage of attacks. However, Archer class characters use weapons that rely on ^FF3131DEX^000000 to increase their damage.	STR 通常會提升攻擊的傷害。不過，Archer 職業的角色使用的武器是依靠 ^FF3131DEX^000000 來提升傷害的。
+In a sense, STR might not be necessary for Archers, although I'm sure there are skills or situations where STR will come in handy.	某種意義上，STR 對 Archer 可能不是必要的，不過我相信在某些技能或情況下 STR 會派上用場。
+For instance, if you run out of arrows (which is every Archer's nightmare) and need to equip a Knife, having some STR might	舉例來說，如果你的箭用完了（這是每位 Archer 的惡夢），需要裝備小刀時，有些 STR 可能
+be helpful.	會有幫助。
+Increasing STR will also	提升 STR 也會
+increase the amount of weight	增加任何角色
+that any character can carry. So if you have more STR, you can carry around more arrows.	能攜帶的重量。所以 STR 越高，你就能帶更多箭。
+^FF3131AGI^000000 as you know, 	如你所知，^FF3131AGI^000000 
+^3131Ffincreases Attack Speed	^3131Ff會提升攻擊速度
+(ASPD)^000000 and affects ^3131FF Dodge Rate^000000.	（ASPD）^000000，並影響^3131FF 迴避率^000000。
+One of the drawbacks of being an Archer is having weaker strength and lower Dodge Rate. However, the Dodge Rate disadvantage is lessened by increasing your ^FF3131AGI^000000.	身為 Archer 的缺點之一是力量較弱、迴避率較低。不過，提升 ^FF3131AGI^000000 能減輕迴避率的劣勢。
+^3131FFVIT^000000 will increase	^3131FFVIT^000000 會提升
+your Maximum HP and	你的最大 HP 和
+resistance to damage.	對傷害的抗性。
+Although Archers don't	雖然 Archer 並不
+specialize in having any special kind of defense, having VIT will help alleviate the defensive weakness of the Archer class.	專精於任何特殊的防禦，但擁有 VIT 能減輕 Archer 職業在防禦上的弱點。
+VIT might be helpful	依你的用法，
+depending on how you use it. Still, I wouldn't recommend focusing too much on increasing your VIT if you're an Archer.	VIT 可能會有幫助。不過，如果你是 Archer，我不建議太專注於提升 VIT。
+^FF0000INT^000000 is more	^FF0000INT^000000 對
+important to the	Archer 職業來說
+Archer class than	比你想像的
+you would think~	更重要~
+As you increase ^FF0000INT^000000, you'll raise your Maximum SP, meaning you	提升 ^FF0000INT^000000，你的最大 SP 就會提高，代表你
+can use special skills more often.	能更常使用特殊技能。
+For Hunters, one of the Second Job Classes for Archers, having higher INT will increase the damage inflicted by ^3131FFFalcons^000000.	對 Archer 的二轉職業之一 Hunter 來說，INT 越高，^3131FF獵鷹^000000造成的傷害就越大。
+Now DEX is almost	那麼 DEX 幾乎
+without a doubt the	毫無疑問是
+most important stat	任何 Archer
+for any Archer.	最重要的能力值。
+Dexterity enhances an Archer's ability to hit weak points and do more damage, which is why weapons that use arrows don't rely on STR like weapons used by other classes.	靈巧能提升 Archer 擊中弱點、造成更多傷害的能力，這就是為什麼用箭的武器不像其他職業的武器一樣依賴 STR。
+Just like any other class, ^FF3131DEX^000000 increases ^3131FFAccuracy (HIT)^000000 and slightly enhances Attack Speed (ASPD).	和其他職業一樣，^FF3131DEX^000000 會提升^3131FF命中率（HIT）^000000，並稍微提升攻擊速度（ASPD）。
+^FF0000LUK^000000 affects your	^FF0000LUK^000000 會影響你的
+Perfect Dodge rate	完全迴避率
+and Critical rate.	和爆擊率。
+For Hunters, one of the Second Classes for the Archer, LUK increases the chance of ^3131FFBlitz Beat^000000 occurring automatically. So Hunters who rely on their Falcons might want to invest in LUK.	對 Archer 的二轉職業之一 Hunter 來說，LUK 會提高 ^3131FFBlitz Beat^000000 自動發動的機率。所以依賴獵鷹的 Hunter 可能會想投資 LUK。
+So is there	那麼還有
+anything else that	什麼
+Once an Archer shoots an arrow,	Archer 一旦射出箭，
+he can't stop its flight or change his target. That's why Archers need to be level headed and really careful in battle.	就無法停止它的飛行或改變目標。這就是為什麼 Archer 在戰鬥中需要頭腦冷靜、非常小心。
+Someday, I'd like to become a great Archer and use my skills for the good of Rune Midgard.	總有一天，我想成為一名偉大的 Archer，用我的技術造福 Rune Midgard。
+Thanks for listening.	謝謝你的聆聽。
+I know I gave you a lot of information, but I think it's important that everyone	我知道我給了你很多資訊，但我認為讓每個人
+understands archery.	都了解射箭是很重要的。
+If you feel comfortable enough with the knowledge I've taught you, you should go back to Master Kavaruk. But if you still have questions, you can always come and ask me.	如果你對我教你的知識感到足夠熟悉，就應該回去找 Kavaruk 大師。不過如果你還有問題，隨時都可以來問我。
+H-hello!	你、你好！
+Umm, umm...	嗯，嗯……
+Are you R-Raiden Karus's	你也是 R-Raiden Karus 的
+friend t-too?	朋、朋友嗎？
+M-my name is Mafra.	我、我叫 Mafra。
+Ever since he saved my life, Raiden has a-always been a good f-friend to me. He's such a great Archer	自從他救了我一命，Raiden 一、一直是我的好朋、朋友。他是那麼棒的 Archer
+and a really nice person!	又是個非常好的人！
+Um, and...	嗯，還有……
+Uh... Oh no~	呃……喔不~
+What am I supposed	我應、應該
+t-to tell you...?	跟你說什麼來著……？
+Oh, since I'm training to be an Acolyte, I'm supposed to help out the people he's teaching. So...	喔，因為我正在訓練成為 Acolyte，我應該要幫助他在教的人。所以……
+Let's h-help each other train!	我們互、互相幫助訓練吧！
+Um, is that okay?	嗯，可以嗎？
+Raiden Karus is mine!	Raiden Karus 是我的！
+Thank you, thank you!	謝謝你，謝謝你！
+I''ll try my very best!	我會盡全力的！
+Oh... Oh.	喔……喔。
+If you don't need	如果你不需要
+my help, I guess	我的幫助，我想
+that's alright...	那也沒關係……
+Eh?!	咦？！
+R-really?	真、真的嗎？
+I guess he doesn't	我想如果他
+need to tell me if	已經有女朋友了，
+he already has a girlfriend...	也不需要告訴我……
+Y-you're a man!	你、你是男的！
+D-d-d-don't tease me	別、別、別那樣
+like that! I'm serious!	捉弄我！我是認真的！
+And he's so brave	而且他那麼勇敢
+and funny and smart.	又風趣又聰明。
+Y-you're lucky to have him.	你、你有他真幸運。
+^333333*Sniff*^000000 I... I...	^333333*吸鼻子*^000000 我……我……
+^333333*Sniffle*^000000	^333333*抽泣*^000000
+I'll d-do my best to help you!	我會盡、盡力幫助你的！
+I wish you both happiness! (Waaaaaah~!)	祝你們幸福！（哇啊啊啊~！）
+Wait, I know...	等等，我知道……
+Y-you're... ^666666*Yawn*^000000	你、你是……^666666*打呵欠*^000000
+So sleepy. Take this for now...	好睏。先拿著這個……
+Raiden Karus?	Raiden Karus？
+I feel asleep fo--	我睡著了……
+^666666Zzzzzzz...^000000	^666666Zzzzzzz……^000000
+^666666Zzzz^000000--Oooh!	^666666Zzzz^000000——喔喔！
+J-just take this before	在我又睡著之前
+I fall asleep again~! ^666666*Yawn*^000000	快、快拿著這個~！^666666*打呵欠*^000000
+Okay~!	好~！
+Let me try	讓我試著
+casting a spell	施個法術
+to help you! Yaa~p!	幫你！呀~！
+W-why does	為、為什麼
+traveling make	旅行會讓
+me sooo sleepy...?	我好睏……？
+^666666Zzzzzzzz...^000000	^666666Zzzzzzzz……^000000
+for the Icarus Guild	讓 Icarus 公會
+to send somebody	派人
+to help us! Finally!	來幫我們！終於！
+Would you like to sell ^3131FFStems^000000	你願意把 ^3131FFStem^000000
+and ^3131FFManeater Blossoms^000000 to	和 ^3131FFManeater Blossom^000000 賣給
+the Alchemist Guild? We'll buy	煉金術士公會嗎？我們會用
+each Stem for ^3131FF30 Zeny^000000 and each	每個 Stem ^3131FF30 Zeny^000000、每個
+Maneater Blossom for ^3131FF130 Zeny^000000.	Maneater Blossom ^3131FF130 Zeny^000000 的價格收購。
+Sell all Stems and Maneater Blossoms.	賣掉所有 Stem 和 Maneater Blossom。
+Don't sell anything.	什麼都不賣。
+This will really help	這真的會幫
+us in maintaining our	我們維持
+Flora field! I really	Flora 田！我真的
+appreciate your help~	很感謝你的幫忙~
+I'm on the verge of begging!	我都快要用求的了！
+The Alchemist Guild really needs lots of new supplies to keep our Flora field running!	煉金術士公會真的需要大量新的補給來維持 Flora 田的運作！
+I don't know if you've heard	我不知道你有沒有
+from Kavaruk, but our Flora field is getting ruined by stray cats.	聽 Kavaruk 說過，我們的 Flora 田正被流浪貓破壞。
+No matter how much we chase	不管我們怎麼趕，
+them away, they always manage to come back. We really have no choice but to replace what they destroy.	牠們總會設法回來。我們真的別無選擇，只能補回牠們破壞的東西。
+We'll reward you if you can bring us ^3131FFStems^000000 and ^3131FFManeater Blossoms^000000	如果你能帶 ^3131FFStem^000000 和 ^3131FFManeater Blossom^000000 來
+to help us in our field maintenance efforts. These Flora are crucial since they provide funds for our guild. Without them...	幫助我們維護田地，我們會給你獎勵。這些 Flora 很重要，因為它們是我們公會的資金來源。沒有它們……
+Isn't anyone coming	難道沒有人
+to help us? We're facing	來幫我們嗎？我們正面臨
+a really huge crisis here!	非常大的危機！
+I am the Bard	我是只為
+who sings only for	自己歌唱的
+himself. The gentle	Bard。溫柔的
+breeze is the only	微風是我唯一的
+audience I have.	聽眾。
+I am Arthail	我是
+of the Wind.	風之 Arthail。
+I sing for no man,	我不為任何人歌唱，
+so you had best be on	所以你最好
+your way. I'm sorry, but	繼續上路吧。很抱歉，
+I have no songs to share.	我沒有歌可以分享。
+Master Kavaruk told me to find you!	Kavaruk 大師叫我來找你！
+I suppose it	我想這也
+can't be helped.	沒辦法。
+I really should	我真的應該
+have contacted him.	聯絡他的。
+However, I'm very tired from the long trip. I'm exhausted from the crowding of this city and the hundreds of talking people.	不過，長途旅行讓我非常疲倦。這座城市的擁擠和數百個人的說話聲讓我筋疲力盡。
+I can't handle it all...	我應付不來……
+Why can't I be like everyone else? It seems that as I approach people, my heart retreats further away from them. I wonder why that is?	為什麼我不能跟其他人一樣？似乎我越靠近人群，我的心就離他們越遠。我不知道為什麼會這樣？
+I became a Bard to try to fix this social complex of mine, but to	我成為 Bard 是為了試著改善我的社交障礙，但
+no avail. Still, I feel much more at ease when I sing. Ah, but I've said too much already.	徒勞無功。不過，唱歌時我覺得自在多了。啊，我已經說太多了。
+Master Kavaruk	Kavaruk 大師
+asked you to help	請你來幫
+me? Well then, I have	我？那麼，我有
+Here in the capital of the	在 Rune Midgarts 王國的首都，
+Rune Midgarts Kingdom, there's supposed to be a fountain in the central plaza. Everyone seems to stop and chat over there.	中央廣場應該有一座噴泉。大家似乎都會在那裡停下來聊天。
+However, I have a fear of other people and I can't bring myself to go near the crowds of people there. It's embarassing for me to admit this as a Bard...	不過，我害怕人群，沒辦法讓自己靠近那裡的人群。身為 Bard 承認這點真讓我難為情……
+Would you please go and see if there's any news being spread around in that area for me?	能請你幫我去看看那一帶有沒有流傳什麼消息嗎？
+I'm ashamed to ask,	我很不好意思開口，
+but would you go the fountain in Prontera's central plaza and see	但你能去 Prontera 中央廣場的噴泉，看看
+if there's any news?	有沒有什麼消息嗎？
+Another person	又有一個人
+found an Emperium	找到了 Emperium，
+and is starting a	正在成立一個
+brand new guild...	全新的公會……
+^3131FFEmperium^000000...	^3131FFEmperium^000000……
+There are a lot of ambitious people in Morroc that want one of those. Even in my hometown of Payon,	Morroc 有很多野心勃勃的人想要一個。就連在我的家鄉 Payon，
+there are people clamoring to obtain one...	也有人吵著想得到一個……
+Supposedly, having an Emperium	據說擁有 Emperium
+will give you the power to change the world. People are bound to be attracted to it.	就能得到改變世界的力量。人們一定會被它吸引。
+I sense something	我感覺到某種
+dark and ominous...	黑暗而不祥的東西……
+I wonder what it could be?	不知道那會是什麼？
+I'm probably just stressed and exhausted. I'll feel better once	我大概只是壓力太大又太累了。等我
+I get some rest. Would you like to join me and listen to the flowing water?	休息一下就會好的。你要和我一起聽流水聲嗎？
+It's not the greatest feeling if you stay here for too long, but the sound of this water reminds me of home. Did you see the lake by the Icarus Guild? These waters remind me of that place.	在這裡待太久感覺不太好，但這水聲讓我想起家鄉。你看過 Icarus 公會旁邊的湖嗎？這些水讓我想起那個地方。
+^FF3131DEX^000000 ^3131Ffincreases the damage^000000	^FF3131DEX^000000 ^3131Ff會提升傷害^000000，
+of Archer class weapons that fire arrows. These include ^3131FFBows^000000, ^3131FFInstruments^000000 and ^3131FFWhips^000000.	對象是 Archer 職業射箭的武器。這些武器包括^3131FF弓^000000、^3131FF樂器^000000和^3131FF鞭^000000。
