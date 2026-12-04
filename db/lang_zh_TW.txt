@@ -13938,3 +13938,531 @@ Right. I'm officially accepting your application, so now you gotta take a test. 
 Let's get started!	我們開始吧！
 Okay, you probably screwed up last time 'cuz you were way too nervous. So just chill and pass	好，你上次大概是太緊張才搞砸的。所以放輕鬆，通過
 this test, okay?	這個測驗，好嗎？
+Go talk to Smith. His test might be pretty hard. He's one of the guys who makes sure that people pay up their debts to us. So yeah, he might be a bit of a hard case.	去找 Smith 談談。他的測驗可能很難。他是負責確保別人還清欠我們的債的人之一。所以嘛，他可能有點難搞。
+That guy can be pretty anal, but we need a guy like him in our guild. Anyway, be careful. Lots of luck to you, pal.	那傢伙可能很龜毛，但我們公會需要像他那樣的人。總之，小心點。祝你好運，老兄。
+Hey yo...	嘿喲……
+Do your best.	盡你所能。
+Fresh meat. This'll be	新鮮的肉。這會是
+a cinch to--Wait! Er, I wasn't talkin' about you! I meant the other fresh meat~	小菜一碟——等等！呃，我不是在說你！我是說另一塊新鮮的肉~
+You did a good job, guy.	你做得很好，老兄。
+Now, lemme change your	現在，讓我把你的
+job to Rogue. You earned it!	職業轉成 Rogue。這是你應得的！
+Congrats~!	恭喜~！
+You look	你看起來
+sooo dope!	超~酷的！
+Oh! It's you!	喔！是你！
+You were actually able to put up with that guy? Good stuff! Must've had a rough time collect all those items, eh?	你居然受得了那傢伙？真不錯！收集那些道具一定很辛苦吧，嗯？
+Congrats!	恭喜！
+You've been	你一直
+doin' a great job~	表現得很好~
+It's time	是時候
+for me to make	讓我來
+a speech~ *Ahem*	演講一下了~*咳*
+Enjoy your freedom as a Rogue. Just remember that you gotta be free and responsible at the same time. So treat other guys the way you wanna be treated, kay? Alright, seeya round.	好好享受當 Rogue 的自由吧。只要記得，你必須同時自由又負責。所以用你希望別人對待你的方式對待別人，好嗎？好啦，再見。
+Hold on, I need to get ready!	等等，我需要準備一下！
+Get ready...?	準備……？
+Take your sweet	你就慢慢
+time, why don't you?	來吧，何不呢？
+But hurry up and	不過快點
+come back, got it?	回來，懂嗎？
+pick the right answer.	選出正確答案。
+Capish? Now, lemme	懂了嗎？現在，讓我
+read these questions...	念這些問題……
+1. Choose the skill necessary for learning ^880000Stalk^000000.	1. 選出學習 ^880000Stalk^000000 所需的技能。
+2. In comparison to the Merchant's Level 10 ^880000Discount^000000 skill, how much more of a discount, in terms of percent, can a Rogue get with Level 10 ^880000Haggle^000000 skill?	2. 與 Merchant 的 10 級 ^880000Discount^000000 技能相比，Rogue 的 10 級 ^880000Haggle^000000 技能能多打幾成的折扣？
+3. What is the correct description for the skill, ^880000Mug^000000?	3. 關於 ^880000Mug^000000 技能的正確描述是什麼？
+Steal items from players	從玩家身上偷道具
+Steal items from monsters	從怪物身上偷道具
+Steal Zeny from monsters	從怪物身上偷 Zeny
+Steal Zeny from players	從玩家身上偷 Zeny
+4. How many Rogues does it require to activate the skill, ^880000Slyness^000000?	4. 啟動 ^880000Slyness^000000 技能需要多少 Rogue？
+1 Rogues + 2 Assassin	1 名 Rogue + 2 名 Assassin
+1 Thief + 2 Rogue	1 名 Thief + 2 名 Rogue
+4 Thieves	4 名 Thief
+2 Rogues	2 名 Rogue
+5. Choose the skill that you can learn at Level 5 ^880000Divest Helm^000000.	5. 選出 ^880000Divest Helm^000000 5 級時可以學的技能。
+6. Choose the skill which allows its user to move while hiding.	6. 選出能讓使用者在隱匿中移動的技能。
+7. Choose the card that increases the accuracy rate of its owner.	7. 選出能提升持有者命中率的卡片。
+9. How much SP does the skill ^880000Double Attack^000000 require when used with a Dagger?	9. 搭配 Dagger 使用時，^880000Double Attack^000000 技能需要多少 SP？
+Passive skill, no SP required.	被動技能，不需要 SP。
+Passive skill, 10 SP	被動技能，10 SP
+10. Choose the most efficient dagger to use in the Byalan Dungeon.	10. 選出在 Byalan 地下城使用最有效率的短劍。
+1. Which monster drops a slotted Gladius?	1. 哪隻怪物會掉落有插槽的 Gladius？
+2. Which monster drops a slotted Main-Gauche?	2. 哪隻怪物會掉落有插槽的 Main-Gauche？
+3. Choose the class that is able to create unique potions.	3. 選出能製作特殊藥水的職業。
+4. Choose the weapon that Rogues aren't allowed to use.	4. 選出 Rogue 不能使用的武器。
+5. Choose the property that the monster Hode possesses.	5. 選出 Hode 怪物具有的屬性。
+6. Choose the monster that is unable to be tamed for as a Cute Pet.	6. 選出無法馴服成為可愛寵物的怪物。
+7. Choose the monster that receives more damage from a Dagger with the Fire property.	7. 選出受到火屬性 Dagger 攻擊時傷害較高的怪物。
+8. Choose the town that doesn't have any guild castles.	8. 選出沒有任何公會城堡的城鎮。
+9. Choose the plant that drops Blue Herbs.	9. 選出會掉落 Blue Herb 的植物。
+10. Choose the monster that does not have the Undead property.	10. 選出不具有不死屬性的怪物。
+1. By what percentage is the flee rate increased when a Thief masters the ^880000Improve Dodge^000000?	1. Thief 精通 ^880000Improve Dodge^000000 時，迴避率會提升多少百分比？
+2. Choose the monster that detects a characters using the Hiding or Cloaking skill.	2. 選出能偵測使用 Hiding 或 Cloaking 技能角色的怪物。
+3. Choose the location where Thieves can change their jobs to Rogues.	3. 選出 Thief 可以轉職成 Rogue 的地點。
+4. In which town can Novices change their jobs to Thieves?	4. Novice 可以在哪個城鎮轉職成 Thief？
+5. Choose the card that does not affect the DEX stat.	5. 選出不影響 DEX 能力值的卡片。
+6. So what's cool about being a Rogue?	6. 那麼當 Rogue 酷在哪裡？
+Being totally badass.	超級狠角色。
+The clothes, the style.	衣服，風格。
+Getting to call other people, 'foo''	可以叫別人「蠢蛋」
+Excellent attack strength	出色的攻擊力
+7. When is it possible to change jobs from Thief to Rogue?	7. 什麼時候可以從 Thief 轉職成 Rogue？
+At job Level 30	職業等級 30 時
+At job Level 35	職業等級 35 時
+At Job Level 40	職業等級 40 時
+At Job Level 50	職業等級 50 時
+8. You want to dye your hair blue. What town do you go to, and in which direction, with 12 o' clock being North.	8. 你想把頭髮染成藍色。你要去哪個城鎮、往哪個方向？以 12 點鐘為北。
+Morroc, 7 o'clock	Morroc，7 點鐘
+Prontera, 7 o'clock	Prontera，7 點鐘
+Morroc, 5 o'clock	Morroc，5 點鐘
+Prontera, 1 o'clock	Prontera，1 點鐘
+9. Choose the mushroom that is required on the Thief job change quest.	9. 選出 Thief 轉職任務需要的蘑菇。
+10. Choose the card that least benefits the Rogue class.	10. 選出對 Rogue 職業幫助最小的卡片。
+*Whew~*	*呼~*
+Finally.	終於。
+We're done.	我們結束了。
+You got...	你得了……
+%s points.	%s 分。
+Good. You passed.	很好。你通過了。
+We don't gotta	我們不用
+do that again.	再來一次了。
+But don't get too comfortable just yet, you got more o' these tests. Your next one will be from Smith.	不過先別太得意，你還有更多這種測驗。下一個是 Smith 給你的。
+Go find Smith and finish up this test, yeah? Be careful though, Smith's a pretty anal guy.	去找 Smith 完成這個測驗，好嗎？不過要小心，Smith 是個很龜毛的傢伙。
+Aw crud... You failed!	啊可惡……你不及格！
+Man, you shoulda learned more when you had the chance. Thanks for wasting my time.	老兄，你應該趁有機會時多學一點。謝謝你浪費我的時間。
+*Sigh...* Lemme give you some tips, yeah? I'm supposed to tell you about some kind of ^990000iro.ragnarokonline.com^000000 to help you learn what you need to know.	*唉……* 給你一些建議吧，好嗎？我應該告訴你某個叫 ^990000iro.ragnarokonline.com^000000 的東西，幫你學會你需要知道的事。
+Of course, I don't know what the heck it means, but if you understand it, it'll probably help you out a lot.	當然，我也不知道那到底是什麼意思，但如果你懂，大概會對你很有幫助。
+Whoa, slow down newbie. We only accept people who are at least Thief Job Level 40. I ain't risking myself by letting you in before you're ready. Got it?	哇，慢點，菜鳥。我們只收至少 Thief 職業等級 40 的人。我才不會冒險在你準備好之前讓你進來。懂了嗎？
+What's an Assassin doin' here? Uh, you haven't been assigned to kill someone in the Rogue Guild, are you?	Assassin 在這裡做什麼？呃，你不會是被派來殺 Rogue 公會的人吧？
+In any case, don't mess with us! You can't catch me... I'm a smooth criminal!	總之，別惹我們！你抓不到我的……我是個滑溜的罪犯！
+Don't get it, huh? It's something I always used to say to Huey. If you're in the Assassin Guild, you oughta have met him...	不懂是吧？這是我以前常對 Huey 說的話。如果你在 Assassin 公會，應該見過他……
+Eh, right now we don't	欸，現在公會
+any requests from the	沒有給你的
+guild for you, so just	委託，所以
+check back again later.	晚點再來看看。
+Get your ugly	在我幫你那張臉
+ass out of here	重新裝潢之前，
+before I redecorate	帶著你那醜屁股
+that face of yours!	滾出這裡！
+From here on, I will	從現在起，我將
+verify your qualification.	確認你的資格。
+Before we get started,	在我們開始之前，
+I want you to know	我想讓你知道
+about something...	一件事……
+All new Rogues are required to pay an application fee, so I hope you take care of that first.	所有新的 Rogue 都必須繳交申請費，所以希望你先處理好。
+What you have to understand is that the Rogue Guild does a lot of business, ^666666sometimes illegally^000000, that needs financial backup.	你必須明白，Rogue 公會做很多生意，^666666有時是非法的^000000，需要財務上的支援。
+I will let you know...	我會告訴你……
+I will let you know......	我會告訴你……
+I will let you know........	我會告訴你……
+By the way.....	對了……
+Damn...	可惡……
+Annoying!	煩死了！
+Today, I'm in a pissed off mood, ya' know why?! I haven't collected any bills! God! Idiot Thieves coming at me all the time, wanting to become Rogues!	今天我心情很差，你知道為什麼嗎？！我一張帳都沒收到！天哪！白痴 Thief 一直來找我，想成為 Rogue！
+Jesus! Now I understand why our leader told us that working as customer support sucks.	老天！現在我懂為什麼我們老大說做客服很爛了。
+That god damn guild master assigned me to this shitty job. I'm better than this F$@king job!	那個該死的公會會長把我派到這個爛工作。我比這個他X的工作強多了！
+That dipshit who just tried to change his job, the one before you...	剛才想轉職的那個蠢蛋，在你之前的那個……
+You know what the f#@k he talked to me about?!?	你知道他跟我說了什麼鬼話嗎？！？
+What the f#@k you looking at...? %s? That's your name!?	你他X的在看什麼……？%s？那是你的名字！？
+I didn't mean to make you upset. I just came here to so I could become a Rogue.	我不是故意惹你生氣的。我只是來這裡成為 Rogue 的。
+Holy shit on a stick, what the f#$k was I just f!#king talking about, you moron!	天殺的，我剛剛他X的在說什麼，你這白痴！
+Just leave me alone! Just leave alone! Just leave me alone!	別管我！別管我！別管我！
+Do whatever you want, okay? Just do whatever the F$!!K you want...!!	你想怎樣就怎樣，好嗎？你他X的想怎樣就怎樣……！！
+Your application fee... ^FF000010,000 zeny^000000!!	你的申請費……^FF000010,000 zeny^000000！！
+Don't even think about coming back until you've got all those or I'll kill you where you stand.	在你湊齊那些之前想都別想回來，不然我當場殺了你。
+What the F$@k? Did you just say I'm annoying you? Shut up, you ungrateful prick!	什麼鬼？你剛剛是說我很煩嗎？閉嘴，你這忘恩負義的混蛋！
+I just added ^FF000010 Raccoon Leaf^000000 to the list. You better get it!	我剛剛在清單上加了 ^FF000010 個 Raccoon Leaf^000000。你最好拿來！
+Three thousand, two hundred seventy two. Three thousand, two hundred seventy three. Three thousand, two hundred seventy four...	三千兩百七十二。三千兩百七十三。三千兩百七十四……
+Headache...	頭痛……
+This is too much	這麼多 zeny
+zeny to count.	數不完。
+Uh...?	呃……？
+What are you doing here? If you're going to talk about the job change, you need to speak to the other guy first.	你在這裡做什麼？如果你要談轉職的事，得先和另一個傢伙談。
+...Shit!	……可惡！
+I lost count!	我數到哪忘了！
+Ummm...let's see...	嗯……我看看……
+Wow, you've brought each and every single thing I asked you to. Good work... I salute you.	哇，你把我要的每一樣東西都帶來了。做得好……我向你致敬。
+^CCCCCC- Middle Finger -^000000'	^CCCCCC- 比中指 -^000000
+*Grins*	*咧嘴笑*
+Since you showed such great effort, I'm going to write a recommendation letter for you. I usually don't do that, you know.	既然你展現了這麼大的努力，我要幫你寫一封推薦信。你知道，我通常不這麼做的。
+But I'm sure you'll be a great asset to the Rogue Guild. Hmm, I don't have a blank piece of paper right now, so take this instead...	不過我相信你會是 Rogue 公會的一大資產。嗯，我現在沒有空白的紙，所以改拿這個吧……
+I know, I know. I'm supposed to control myself in the work place. Getting enraged is a bad habit...	我知道，我知道。我應該在工作場所控制自己。發脾氣是個壞習慣……
+How was I... *Mumble...*	我怎麼會……*咕噥……*
+How did... I remember...	我怎麼……記得……
+*Sigh* It was all because of my bad temper!	*唉* 都是因為我的壞脾氣！
+Wah....!!!	哇……！！！
+^3355FFIt might be a better	^3355FF也許晚點
+idea to come back later.^000000	再來比較好。^000000
+Listen this time!	這次給我聽好！
+Application fee:	申請費：
+^FF000010000 zeny^000000,	^FF000010000 zeny^000000，
+^FF000010 Raccoon Leaf^000000!!	^FF000010 個 Raccoon Leaf^000000！！
+of coming back	別想
+without them!	沒帶就回來！
+Who would should	我該把你
+I send you to...?	送去找誰呢……？
+Right! I know	對了！我知道
+just the guy~!	一個合適的人~！
+Go visit Aragham Junior who lives South of the Sandarman Fortress. That area is located one field east from here.	去拜訪住在 Sandarman 要塞南方的 Aragham Junior。那個區域在這裡往東一片原野。
+He's a pretty nice guy, you know. He works hard and is really good at bill collecting.	你知道，他人挺好的。他工作努力，很會收帳。
+Before he joined the Rogue Guild, people have been trying to kill him for something his father did in the past. So, he became a runaway.	在他加入 Rogue 公會之前，人們一直因為他父親過去做的事想殺他。所以他成了逃亡者。
+Well anyway, that's why he's been with us. We've been helping him hide from his enemies.	總之，這就是他一直和我們在一起的原因。我們一直幫他躲避他的敵人。
+Ah, you might want to remember the password if you want to meet him. He doesn't let anybody in his house without the password.	啊，如果你想見他，最好記住密碼。沒有密碼他不讓任何人進他家。
+Well, I will wish you luck. His place isn't that far from here, so come back as soon as possible. Being swift... That is the spirit of the Rogue.	那麼，祝你好運。他住的地方離這裡不遠，所以盡快回來。迅速……那就是 Rogue 的精神。
+I want you to meet Antonio Junior, son of Antonio the first. For some reason people have been trying to kill him because of something his father did in the past.	我要你去見 Antonio Junior，也就是 Antonio 一世的兒子。不知為何，人們一直因為他父親過去做的事想殺他。
+He was brought up in Payon, but he's staying in an empty house near the Kokomo beach at the moment.	他在 Payon 長大，不過他目前住在 Kokomo 海灘附近的一間空屋裡。
+I've heard lately that he's been complaining a lot about the noise outside of his house, and he fears an assassination attempt. Anyway...	我最近聽說他一直抱怨他家外面很吵，他害怕有人暗殺他。總之……
+He's kind of tense, so he throws a dagger at anyone who approches his house. He has a violent personality.	他有點神經緊張，所以會對任何靠近他家的人丟短劍。他的個性很暴力。
+However, he does have magnificiant business skills. And he also loves gambling. Once you get to know him, he'll take care of your Rogue training really well.	不過，他的確有出色的生意手腕。而且他也很愛賭博。一旦你認識他，他會好好照顧你的 Rogue 修練。
+His name is	他的名字是
+Hollgrehenn Junior,	Hollgrehenn Junior，
+a genius at manipulation.	操縱人心的天才。
+However, because of something his father did long ago, people ahve been trying to kill him. Because of this, he is very high strung and will throw daggers at people he doesn't trust.	不過，因為他父親很久以前做的事，人們一直想殺他。因此他非常神經質，會對他不信任的人丟短劍。
+Our leader has been able to get him to join our guild, and his brilliant mind has been an asset to us. Once you get to know him, he'll take care of your Rogue training really well.	我們老大設法讓他加入了我們的公會，他聰明的頭腦一直是我們的資產。一旦你認識他，他會好好照顧你的 Rogue 修練。
+Alright... Now that I've calmed down, I can inform you of your next destination. *Whew*	好……現在我冷靜下來了，可以告訴你下一個目的地了。*呼*
+Go and find Hermanthorn Junior, who is living near the ^0000FFthe checkpoint of Paros Lighthouse^000000, which is at the border between Morroc and Comodo.	去找住在 ^0000FFParos Lighthouse 檢查站^000000附近的 Hermanthorn Junior，那裡位於 Morroc 和 Comodo 的邊界。
+Ah...almost forgot, keep in mind not to mention anything about upgrading items. This is very important.	啊……差點忘了，記住別提到任何關於精煉道具的事。這非常重要。
+Head one field East and enter the building that is South of the Sandarman Fortress to meet Aragham Junior.	往東走一片原野，進入 Sandarman 要塞南方的建築去見 Aragham Junior。
+Go to the building	去往 Comodo
+at Kokomo Beach,	途中的
+which is on the way	Kokomo 海灘
+to Comodo, to meet	那棟建築，去見
+Antonio Junior.	Antonio Junior。
+Go to the field South of Sandarman Fortress, which is on the way to Morroc from here, to meet Hollgrehenn Junior.	去 Sandarman 要塞南方的原野見 Hollgrehenn Junior，那裡在從這裡往 Morroc 的路上。
+to go somewhere	要去別的地方
+else to complete	完成
+your Rogue training?	你的 Rogue 修練嗎？
+First, the	首先，
+application fee:	申請費：
+^FF000010,000 zeny^000000.	^FF000010,000 zeny^000000。
+We also need	我們還需要
+you to bring	你帶來
+^FF0000%s^000000 and	^FF0000%s^000000 和
+Did you just say that	你剛剛是說
+you're willing to donate	你願意為公會
+more for the guild?	捐更多嗎？
+That sounds sweet,	聽起來真不錯，
+I appreciate that.	我很感謝。
+Okay, we've got the application fee, ^FF000010,000 zeny^000000, %s %s, %s %s, %s %s and %s %s...	好，我們收到了申請費 ^FF000010,000 zeny^000000、%s %s、%s %s、%s %s 和 %s %s……
+Great, great...	很好，很好……
+I think you	我想你
+brought everything.	都帶齊了。
+Alright, wait just a moment while	好，等我一下，
+I prepare these things. Let's see... Your next test is...	我準備這些東西。我看看……你的下一個測驗是……
+What the f$@k!? You didn't bring all the required items?! Are you telling me that you need to check the requirements again!?	搞什麼鬼！？你沒帶齊所有需要的道具？！你是在跟我說你需要再確認一次條件嗎！？
+Now listen...!	現在聽好……！
+Bring ^FF000010,000 zeny^000000,	帶來 ^FF000010,000 zeny^000000，
+and the following items...	以及以下道具……
+You got it this time?	這次懂了嗎？
+.....Get lost!	……滾！
+You must be one of the	你一定是
+ones Mr. Smith wasn't	Smith 先生
+too happy with...	不太滿意的那些人之一……
+He threw a fit and you brought him all the items he asked for, didn't you? Well, I can see that you're still pretty naive. Hahaha~	他發了一頓脾氣，然後你把他要的道具全帶給他了，對吧？嗯，看得出你還挺天真的。哈哈哈~
+I suppose he suckered you into gathering those items, and then passed you on to me. Sad, really.	我想他騙你去收集那些道具，然後把你推給我。真可悲。
+Well, since you were tortured by him, I'll try to be especially generous to you. My test for you will be simple, so simple.	嗯，既然你被他折磨過，我會特別寬待你。我給你的測驗會很簡單，超簡單。
+All you have to do is go through a underground tunnel, and walk all the way back to the Rogue Guild.	你只要穿過一條地下隧道，一路走回 Rogue 公會就好。
+There is one thing I should tell you, though. You might want to be careful inside, alright?	不過有件事我該告訴你。在裡面最好小心點，好嗎？
+A bunch of pricks have been throwing Dead Branches and casting Hocus Pocus all over the place...	一群混蛋到處丟 Dead Branch 和施放 Hocus Pocus……
+Just make it back to the Rogue Guild alive. That's all you have to do!	只要活著回到 Rogue 公會就好。你要做的就只有這樣！
+Oh right. This is really important. You need a password to enter the tunnel. To unlock the door, the four number combination is ^0000FF3019^000000.	喔對了。這非常重要。進入隧道需要密碼。要打開門，四位數密碼是 ^0000FF3019^000000。
+are you doing here.	你在這裡做什麼。
+Scram, why don't you?	何不滾開呢？
+^3355FFThe door is locked. You'll need to enter the four number combination to open it.^000000	^3355FF門鎖著。你需要輸入四位數密碼才能打開。^000000
+^3355FFIt didn't work. Please re-enter the four number combination.^000000	^3355FF沒有用。請重新輸入四位數密碼。^000000
+^3355FFPlease enter a combination of four numbers.^000000	^3355FF請輸入四位數的密碼。^000000
+has opened.^000000	已經打開了。^000000
+that I changed the	我換了
+password? *Wink Wink*	密碼？*眨眼眨眼*
+is still locked.^000000	還是鎖著。^000000
+from the Rogue Guild...	來自 Rogue 公會……
+Aragham Junior,	Aragham Junior，
+Rogue of the Desert.	沙漠的 Rogue。
+Are you ready to learn	你準備好學習
+how to be a Rogue?	如何當 Rogue 了嗎？
+See, as a Rogue, our motto is, '^0000FFAvoid the strong! Be malicious to the weak!^000000' That rule especially goes true for monsters.	你看，身為 Rogue，我們的座右銘是「^0000FF避開強者！對弱者使壞！^000000」這條規則特別適用於怪物。
+Avoid the strong!	避開強者！
+Be malicious to the weak!	對弱者使壞！
+It's a simple rule...	很簡單的規則……
+Now, remember it as you go through ^0000FFthe Underground Tunnel^000000. Try to walk all the way to the Rogue Guild.	現在，穿過^0000FF地下隧道^000000時記住它。試著一路走到 Rogue 公會。
+There will be a few monsters, but don't worry. I know you're strong. Alright, are you ready to go or what?	會有一些怪物，但別擔心。我知道你很強。好，你準備好要走了沒？
+Yes, let's go.	好，我們走吧。
+I think you'll do well this time. Another motto Rogues have is '^0000FFFailure teaches success^000000.' Well, then again...	我想你這次會做得很好。Rogue 的另一句座右銘是「^0000FF失敗為成功之母^000000」。嗯，話說回來……
+You've come here to kill me, haven't you? N-no! I'm can't die yet! Get lost! Otherwise, I'll kill you first!	你是來殺我的，對吧？不、不！我還不能死！滾開！不然我先殺了你！
+you back here?	你又回來了？
+take a rest	出發前
+before you leave?	要休息一下嗎？
+From the	來自
+Rogue guild, huh?	Rogue 公會，是嗎？
+I'm Hollgrehenn Junior. I tend to a lot of our underground business. So are you ready to take on my test?	我是 Hollgrehenn Junior。我管理很多我們的地下生意。那麼你準備好接受我的測驗了嗎？
+We Rogues share this motto: ^0000FFAvoid the strong! Be malicious to the weak!^000000 This rule applies to any threat, especially monsters.	我們 Rogue 都奉行這句座右銘：^0000FF避開強者！對弱者使壞！^000000這條規則適用於任何威脅，特別是怪物。
+It's easy to remember.	很容易記住。
+Just don't forget to put it into practice. You got it?	只是別忘了付諸實行。懂了嗎？
+For my test, you'll go through the ^0000FFUnderground Tunnel^000000. Follow it all the way back to the Rogue Guild.	我的測驗是讓你穿過^0000FF地下隧道^000000。沿著它一路走回 Rogue 公會。
+There are some monsters there, but that'll be part of your training. Now, are you ready to go or not?	那裡有一些怪物，但那也是你修練的一部分。那麼，你準備好要走了沒？
+You failed.	你失敗了。
+Gonna try again?	要再試一次嗎？
+the Rogue Guild...	Rogue 公會……
+You better get out	如果你知道
+of here right now	什麼對你好，
+if you know what's	最好現在就
+good for you...	滾出這裡……
+Beat it before	在我改變主意之前
+I change my mind	快滾
+about killing you.	殺了你。
+Come to visit?	來拜訪嗎？
+We Rogues gotta	我們 Rogue 得
+stick together, huh?	團結一致，對吧？
+the Rogue guild?	Rogue 公會？
+If you wanna learn	如果你想學
+about becoming a Rogue,	怎麼成為 Rogue，
+then shut up and stay put.	那就閉嘴待著。
+^0000FFAvoid the strong! Be malicious to the weak!^000000 That's our motto for battling monsters.	^0000FF避開強者！對弱者使壞！^000000那是我們對付怪物的座右銘。
+Show no mercy when you fight weaker monsters, and try to keep away from stronger monsters.	和較弱的怪物戰鬥時毫不留情，並盡量遠離較強的怪物。
+Now, I want you to walk all the way to the Rogue Guild through this ^0000FFUnderground Tunnel^000000.	現在，我要你穿過這條^0000FF地下隧道^000000一路走到 Rogue 公會。
+There are monsters there, but if you avoid the strong and be malicious to the weak, you'll be fine.	那裡有怪物，但只要你避開強者、對弱者使壞，就不會有事。
+W-wait~	等、等一下~
+I hope you do	希望你
+not fail this test	不會在這個測驗失敗
+You can only become	你只有通過
+a Rogue if you pass...	才能成為 Rogue……
+You failed...?	你失敗了……？
+I guess that's life.	我想這就是人生。
+Are you gonna try	你要再試
+again or what?	一次嗎？
+Remember, I'm doing	記住，我是在
+you a favor here...	幫你的忙……
+Now, don't come back	那麼，在你成為 Rogue
+until you're a Rogue.	之前別回來。
+You've come here to kill me?! I won't let you!! Come on, give me your best shot! You can't fight if I rip out your eyes!	你是來殺我的？！我不會讓你得逞！！來啊，使出你的全力！我把你的眼睛挖出來你就打不了了！
+Hey, how's it goin'?	嘿，最近怎樣？
+Take it easy, and just	放輕鬆，出發前
+relax before you leave.	先休息一下。
+^F08080Tah dah~	^F08080噹噹~
+Monsters for the	Rogue 轉職用的
+Rogue Job Change	怪物
+have been reset^000000.	已經重置了^000000。
+Alchemist Unio--	鍊金術師協……
+I-Impossible! How c-can	不、不可能！這種事怎、怎麼
+something like this happen?	會發生？
+I'm sorry. I was confused,	抱歉。我搞混了，
+that's all. You look just like	就這樣。你看起來很像
+someone I used to know. 	我以前認識的某個人。
+Still, I get this weird	不過，我對你還是有種
+feeling about you...	奇怪的感覺……
+Welcome, %s.	歡迎，%s。
+The Alchemist Union	鍊金術師協會
+is busy today, like always.	今天一如往常地忙碌。
+Everyone is busy with their	大家都忙著
+own research, but recently, some headway has been made in the field of biotechnology.	自己的研究，不過最近在生物技術領域有了一些進展。
+Everyone is hoping that the biotechnological studies will yield positive results. Speaking of which, I wonder how the Alchemists working on artificial life are doing...	大家都希望生物技術研究能有好的成果。說到這個，不知道研究人工生命的 Alchemist 們進展如何……
+If you're interested in working with chemistry, visit us later when you become more knowledgable.	如果你對化學工作有興趣，等你知識更豐富時再來拜訪我們。
+Just one thing:	只有一件事：
+You've got to have	你必須先以
+knowledge of items	Merchant 的身分
+as a Merchant first.	具備道具知識。
+If you know any exceptional Merchants, by all means, please refer them to us. Those types of people tend to have a talent for Alchemy and experimentation~	如果你認識任何傑出的 Merchant，請務必把他們介紹給我們。那類人往往有鍊金與實驗的天分~
+I would like to learn about Alchemists.	我想了解 Alchemist。
+Alchemists study and create new substances and items out of existing materials. Our knowledge allows us to change the properties of chemicals at the atomic level.	Alchemist 研究並用現有材料創造新的物質與道具。我們的知識讓我們能在原子層級改變化學物質的性質。
+Most people think our final goal	大多數人以為我們的最終目標
+is to create gold, but that's not the entire truth. We also want to create things like medicines	是製造黃金，但那並不完全正確。我們也想創造像藥物
+and new materials.	和新材料這樣的東西。
+A few of us research the	我們之中有少數人研究
+creation of life, although many of us consider that god's territory. That field is so complex, most of us deal with slightly less complicated projects anyway.	生命的創造，雖然我們很多人認為那是神的領域。那個領域太複雜了，反正我們大多數人都在處理稍微不那麼複雜的計畫。
+If you are interested in becoming an Alchemist, I recommend that you first get a lot of experience as a Merchant. Being a Merchant is a great opportunity to learn about materials as you deal with them.	如果你有興趣成為 Alchemist，我建議你先以 Merchant 身分累積大量經驗。當 Merchant 是在處理材料時學習材料的大好機會。
+Whether or not you try to become	要不要試著成為
+an Alchemist is your decision. The road to becoming an Alchemist is very challenging, and you'll need to focus on experimentation and research, instead of commerce.	Alchemist 是你的決定。成為 Alchemist 的道路非常艱難，你需要專注於實驗與研究，而不是商業。
+My name is Parmy Gianino	我是鍊金術師協會的
+of the Alchemist Union.	Parmy Gianino。
+If you join our Union and	如果你加入我們的協會並
+complete the training, you	完成訓練，你
+will be officially recognized	就會被正式認可
+as an Alchemist and be able	為 Alchemist，並能
+to contribute to our research.	為我們的研究做出貢獻。
+But we don't accept everyone.	不過我們不是誰都收。
+You must have a lot of tenacity	你必須擁有極大的毅力，
+and sincere devotion in exploring	以及真誠投入探索
+the various fields of science.	各種科學領域的熱忱。
+There are a couple	加入鍊金術師協會
+of requirements to join	有幾個
+the Alchemist Union, but	條件，不過
+we'll discuss that	我們等你申請後
+after you apply.	再討論。
+Well then, would	那麼，你
+you like to apply	想申請
+for registration?	登記嗎？
+I would like to apply.	我想申請。
+I'm sorry to say that	很遺憾，
+you're not experienced	你身為 Merchant 的經驗
+enough as a Merchant to	還不夠，
+join us right now.	現在還無法加入我們。
+You must be at least	你必須至少
+^551A8BJob Level 40^000000 to become	^551A8B職業等級 40^000000 才能成為
+an Alchemist. Come back	Alchemist。等你達到
+later when you meet the	職業等級的條件
+Job Level requirement, okay?	再來，好嗎？
+Alright, your application has been accepted. Now, you must pay the 50,000 Zeny application fee and bring some items before you can begin your formal training.	好，你的申請已被受理。現在，在開始正式訓練之前，你必須支付 50,000 Zeny 的申請費並帶來一些道具。
+But if you bring an ^551A8BOld Magic Book^000000 and ^551A8BHammer of Blacksmith^000000,	不過如果你帶來 ^551A8BOld Magic Book^000000 和 ^551A8BHammer of Blacksmith^000000，
+we will accept that as a substitute for the item requirement.	我們會接受它們代替道具條件。
+Please sign	請在
+the application.	申請書上簽名。
+Good, good. Now, if you have	很好，很好。現在，如果你
+the Zeny for your application fee ready, I will tell you which items you will need to bring. Now, pay attention.	準備好了申請費的 Zeny，我會告訴你需要帶哪些道具。仔細聽。
+Uh oh. You don't	哎呀。你
+seem to have enough Zeny.	似乎沒有足夠的 Zeny。
+Come back to me when you have 50,000 Zeny, otherwise we can't process your application.	等你有 50,000 Zeny 再來找我，否則我們無法處理你的申請。
+needs to bring...	需要帶來……
+^551A8B7 Berserk Potions^000000.	^551A8B7 瓶 Berserk Potion^000000。
+^551A8B100 Mini Furnaces^000000.	^551A8B100 個 Mini Furnace^000000。
+^551A8B7,500 Fire Arrows^000000.	^551A8B7,500 支 Fire Arrow^000000。
+Once you've gathered	收集好
+those items, come back	那些道具後，
+to me and your training	回來找我，你作為
+as an Alchemist will begin.	Alchemist 的訓練就會開始。
+Talented Merchants	有才華的 Merchant
+are always welcome here.	在這裡永遠受歡迎。
+Please come back soon.	請盡快回來。
+if you need anything.	如果你需要什麼的話。
+Well now~!	好啦~！
+You've brought an	你帶來了
+Old Magic Book and	Old Magic Book 和
+a Hammer of Blacksmith.	Hammer of Blacksmith。
+We'll put these items	我們會好好
+to good use.	利用這些道具。
+Seems like	看來
+you're all ready.	你都準備好了。
+The Union will put	協會會好好
+these items to good use.	利用這些道具。
+Aren't you ready?	你還沒準備好嗎？
+Like I said before,	就像我之前說的，
+you must bring	你必須帶來
+have prepared the	已經準備好
+required items.	需要的道具。
+Go and talk to	去和
+Mr. Raspuchin.	Raspuchin 先生談談。
+He's involved in the	他參與
+Alchemist selection process, whatever that might mean.	Alchemist 的選拔流程，不管那代表什麼。
+Hopefully, it	希望
+won't be too much of	不會有
+a problem. I guess he'll just interview you, and ask you	太大的問題。我想他只會面試你，問你
+some simple questions.	一些簡單的問題。
+I'm busy right now~	我現在很忙~
+Why don't you ask	如果你不確定
+someone else if you're	接下來要拜訪誰，
+not sure who to visit	何不去問
+next? Good luck~	別人呢？祝你好運~
+Eh? What do you want?!	欸？你想要什麼？！
+You're not here to steal my experimental results or plagiarize my work, are you? How dare you consider intellectual theft!	你不是來偷我的實驗成果或抄襲我的研究吧？竟敢打算竊取智慧財產！
+You're not, are you?	你不是吧？
+Well, as a colleague,	嗯，身為同行，
+let me just warn you	讓我警告你，
+that such tricks aren't	這種把戲在
+tolerated here in the	鍊金術師協會
+Alchemist Union!	是不被容許的！
+How cute, you've come	真可愛，你大老遠
+all this way just to play...	跑來就只是為了玩……
+go this time...	這次就放你走……
+But next time, don't	不過下次，別
+expect to leave so easily...	期待能這麼輕易離開……
+What is it?!	什麼事？！
+You're curious as	你很好奇
+to what I'm doing?	我在做什麼？
+Heehee	嘻嘻
+Why, I'm busy	喔，我當然在忙著
+researching,	做研究
+of course!	啊！
+Once this	一旦這瓶
+potion is complete...	藥水完成……
+You can use it to take	你就能用它
+over an entire nation!	佔領整個國家！
+Hee hee hee!	嘻嘻嘻！
+Something this	這麼
+dangerous has to	危險的東西必須
+be kept a secret!	保密！
+A Merchant should go and set up shop and vend items. Why are you wandering in a place like this?	Merchant 應該去擺攤賣東西。你在這種地方晃什麼？
+Heheheh~!	嘿嘿嘿~！
+Go vend somwhere else!	去別的地方擺攤！
+And leave me to my	讓我繼續我的
+dark enterprise!	黑暗事業！
+Learn Alchemy?!	學鍊金術？！
+Don't even speak	別說
+such nonsense!	那種蠢話！
+Even if you tried studying for a thousand years, maybe even more, it'd be useless to you! Forget about it and just worry about your store!	就算你學一千年，甚至更久，對你也沒用！忘了吧，擔心你的店就好！
+Join the Union!?	加入協會！？
+I just don't...!	我就是不……！
+Nowadays, anyone thinks they can	現在，每個人都以為
+be Alchemists just by knowing how to mix a few herbs. That's why my interview is necessary.	只要知道怎麼混合幾種藥草就能成為 Alchemist。所以我的面試是必要的。
+I plan on weeding out all the dumb and incompetent, and chase them	我打算淘汰所有愚蠢和無能的人，把他們
+all away! We don't need morons!	全部趕走！我們不需要白痴！
+Maybe I've	也許我
+misjudged you.	看錯你了。
+You might be a pretty boy,	你也許是個漂亮男孩，
+but I can tell you're smart	但從你的眼睛
+from your eyes.	我看得出你很聰明。
+Huh. You're a cutie alright,	哼。你確實很可愛，
+but I can tell you've got brains.	但我看得出你有腦袋。
+You're not just some stupid kid.	你不只是個愚蠢的孩子。
+I can tell youve gone through some rough times as a Merchant. Excellent. Keh heh heh~	我看得出你身為 Merchant 吃過一些苦。很好。咯嘿嘿嘿~
+Fine, just so we don't insult each other's intelligence, I'll just let you pass the interview.	好吧，為了不侮辱彼此的智商，我就讓你通過面試。
+Surprised, are you?	驚訝嗎？
+Keheheh~ If you thought	咯嘿嘿~如果你以為
+becoming an Alchemist was	成為 Alchemist
+just a matter of changing	只是換件
+your clothes, then you're	衣服的事，那你
+sadly mistaken.	就大錯特錯了。
+Now, try solving	現在，試著解出
+all these problems.	所有這些問題。
+Let's see how smart	讓我看看你
+really are.	到底有多聰明。
+Excellent! Great!	太棒了！很好！
+You got them all correct!?	你全部答對了！？
+Keheheh, I have no choice but to acknowledge you...	咯嘿嘿，我不得不認可你……
+You got one wrong!	你錯了一題！
+But I'll let it slide.	不過我就放你一馬。
+You pass the interview!	你通過面試了！
+You've got serious	你的數學
+weaknesses in math,	有嚴重的弱點，
+but I'll let you go this time...	不過這次就放你過關……
+Keheheh! Idiot!	咯嘿嘿！白痴！
+Just listening to your	光是聽你的
+answers is making me feel	答案就讓我覺得
+stupider! You might as well	自己變笨了！你乾脆
+have got them all wrong!	全答錯算了！
+How can a person that	一個連這些簡單的
+can't even answer all of	問題都答不出來的人
+these simple questions think	怎麼能想
+of becoming an Alchemist?!	成為 Alchemist？！
+any right?	有答對任何一題嗎？
+Fool! Even if you make one little mistake, everything goes wrong	笨蛋！在鍊金術中，就算只犯一個小錯，一切都會出錯！
+in Alchemy! Now get out of here!	現在給我出去！
+You make me sick!	你讓我噁心！
+You want to take	你想再考
+the test again?!	一次測驗？！
+I thought I told	我以為我叫
+you to leave!	你離開了！
+I don't like this!	我不喜歡這樣！
+Fine...	好吧……
+I'll try to overlook your pitiful performance last time and give	我會試著忽略你上次可悲的表現，再給
+you another chance. Don't screw	你一次機會。別再
+up again, got it?	搞砸了，懂嗎？
+give me all the	這次給我
+^551A8Bright^000000 answers	全部^551A8B正確^000000的答案
+this time.	。
+Go and find Darwin now.	現在去找 Darwin。
+You've become	你已經成為
+In your quest	在你追求
+to make your	實現你的
+dreams come true,	夢想時，
+do not lose what	別失去
+you cherish.	你珍惜的東西。
+My love...	我的愛……
+A wolf?	狼？
+Or a human?	還是人？
+You must be seeking	你一定在尋找
+something, are you not?	什麼，不是嗎？
+Everyone has desires	每個人都有想要
+to fulfill. Be be careful.	實現的願望。要小心。
+Do not be like the wild	別像那隻被花吸引的
+wolf drawn to the flowers.	野狼。
+In your efforts to gain something else, you may end up sacrificing something precious to you.	在努力得到其他東西的過程中，你可能會犧牲對你珍貴的東西。
+Cultivating joy and happiness	培養喜悅與幸福
