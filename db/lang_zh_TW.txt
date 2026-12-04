@@ -16286,3 +16286,50 @@ G-goodness!	天、天啊！
 Look at that stomach fat!	看看那肚子上的肥肉！
 Well, it's not much, so you'll lose it in no time. Especially since I'll be handling your training~	嗯，沒有很多，所以你很快就會瘦下來。尤其是由我來負責你的訓練～
 The idea of the	……的想法
+perfect body sure	完美身材，自我
+has changed since	年輕時以來
+I was young. Anyway...	確實變了不少。總之……
+Let's start	我們從
+with the interview.	面試開始吧。
+I'm only going to ask	我只會問
+a couple of simple things	幾個簡單的問題，
+so don't worry~	別擔心～
+Oh, you're back~	喔，你回來了～
+Have you studied	你有多讀
+some more? Try to	一點書嗎？這次
+pass this time, okay?	要通過喔，好嗎？
+1. The Dancer's dance, ^CD6889Lady Luck^000000,	1. Dancer 的舞蹈 ^CD6889Lady Luck^000000
+increases which of the following?	會提升以下哪一項？
+Intelligence (INT)	智力（INT）
+Dexterity (DEX)	敏捷（DEX）
+Vitality (VIT)	體力（VIT）
+Critical Attack Rate	爆擊率
+2. Of the following,	2. 以下哪一項
+which can you not consider	不能算是
+to be a dance?	舞蹈？
+best describes a Dancer?	最能描述 Dancer？
+Person who yells.	大吼大叫的人。
+A loud person.	很吵的人。
+A person who dances.	跳舞的人。
+A person who sings.	唱歌的人。
+4. Which of the following	4. 以下哪一項
+cannot be associated with Comodo?	與 Comodo 無關？
+Beach city.	海灘城市。
+Dancer Job Change.	Dancer 轉職。
+Always dark like the night.	總是像夜晚一樣黑暗。
+Dungeons in 3 directions.	三個方向都有地下城。
+A lot of Thieves.	有很多 Thief。
+5. Before Comodo, what is the region name of the region NorthEast of Pharoah's Lighthouse Island?	5. 在 Comodo 之前，Pharoah 燈塔島東北方的地區叫什麼名字？
+6. Who is the most	6. 誰是最
+beautiful dancer?	美麗的舞者？
+7. Of the following,	7. 以下哪一位
+who can perform together	能和 Dancer
+with a Dancer?	一起表演？
+8. Which of the following	8. 以下哪一項
+is not a specialty of Comodo?	不是 Comodo 的特產？
+9. Who is the manager	9. 誰是
+10. Who accepts the	10. 誰負責受理
+Dancer job change	Dancer 轉職
+applications?	申請？
+of the combined skill,	合奏技能
+^CD6889Mental Sensing^000000?	^CD6889Mental Sensing^000000 的？
