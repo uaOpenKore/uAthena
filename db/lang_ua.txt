@@ -129957,3 +129957,303 @@ As great as Bash is though, I often felt that it could be even better if there w
 I decided to withdraw from the battlefield and research ways of making bash more powerful.	Я вирішив піти з поля бою й дослідити, як зробити bash могутнішим.
 I discovered that if one could strike an enemy's weak point with a precisely placed Bash, an opponent would be left utterly paralyzed!!	Я відкрив, що якщо влучно вдарити Bash у слабке місце ворога, супротивник буде цілком паралізований!!
 I then went on to develop the skill, ^ff0000'Fatal Blow'^000000, which allows you to do just that!	Тоді я розробив уміння ^ff0000'Fatal Blow'^000000, що дає змогу саме це робити!
+With rigorous training, one can learn to stun an opponent with a mighty Bash.	Наполегливо тренуючись, можна навчитися приголомшувати супротивника могутнім Bash.
+Since you seem to be so fond of Bash, I'd be willing to teach you the skill.	Оскільки ти так любиш Bash, я готовий навчити тебе цього вміння.
+However, I must warn you that a lot of hard work will be required.	Проте мушу попередити, що доведеться чимало попрацювати.
+So what do you think? Are you interested?	То що скажеш? Цікаво?
+You betcha!!	Ще б пак!!
+Nah.... Not really.	Не-е.... Не дуже.
+Any advice on how to eat sushi?	Порадите, як їсти суші?
+Hahaha! I knew you love Bash as much as I do.	Ха-ха-ха! Я знав, що ти любиш Bash так само, як і я.
+In order for me to teach you Fatal Blow, you must have at least ^5555FFlevel 5 Bash^000000.  You then need to give me these items:	Щоб я навчив тебе Fatal Blow, тобі потрібен щонайменше ^5555FFBash рівня 5^000000. А тоді треба дати мені такі предмети:
+- 10 ^FF0000Fire Arrows^000000,	- 10 ^FF0000Fire Arrows^000000,
+- 10 ^FF0000Silver Arrows^000000,	- 10 ^FF0000Silver Arrows^000000,
+- 1 ^FF0000Banana Juice^000000,	- 1 ^FF0000Banana Juice^000000,
+- 30 ^FF0000Tentacles^000000,	- 30 ^FF0000Tentacles^000000,
+- and 5 ^FF0000Royal Jelly^000000.	- and 5 ^FF0000Royal Jelly^000000.
+When you have gathered all of these items come back and see me.	Коли збереш усі ці предмети, приходь до мене.
+I see... I must have misjudged you...	Зрозуміло... Мабуть, я помилився в тобі...
+The best way to eat sushi is with your hands.  That is the basic method.  Oh, and dip the FISH, NOT the RICE, into the soy sauce.	Найкраще їсти суші руками. Це основний спосіб. О, і вмочуй у соєвий соус РИБУ, а НЕ РИС.
+That way you get a richer flavor.  Also, always eat the kind that is in season.	Так смак буде насиченішим. А ще завжди їж сезонні.
+Eating in the order of white fish, then blue fish, will make it taste even better!	Якщо їсти спершу білу рибу, а потім синю, буде ще смачніше!
+Mmmmm..... I love sushi!!!	М-м-м-м..... Обожнюю суші!!!
+So you're back.  Did you get what I asked for?	То ти повернувся. Ти дістав те, що я просив?
+Great work.  You have everything I need for me to teach you Fatal Blow.	Чудова робота. У тебе є все, щоб я навчив тебе Fatal Blow.
+OK, lets get started.	Гаразд, почнімо.
+!SMACK!~!CRACK!~!THWACK!~!BASH!.......... !SMACK!~!CRACK!~!THWACK!~!BASH!..........	!ЛЯСЬ!~!ТРІСЬ!~!ГУП!~!БАХ!.......... !ЛЯСЬ!~!ТРІСЬ!~!ГУП!~!БАХ!..........
+(5 hours later)	(5 годин потому)
+Yes! That's it! You have just mastered Fatal Blow!	Так! Саме так! Ти щойно опанував Fatal Blow!
+Use it wisely young warrior!!	Користуйся мудро, юний воїне!!
+Hmm... you still don't have enough items.  Come back when you do.	Хм... тобі все ще бракує предметів. Повертайся, коли матимеш.
+Wait a minute... you have to train a little more before learning this skill.	Стривай... тобі треба ще трохи потренуватися, перш ніж вивчати це вміння.
+You need to have at least a ^5555FFlevel 5 Bash^000000.	Тобі потрібен щонайменше ^5555FFBash рівня 5^000000.
+So how is Fatal Blow? Isn't it great!! Hahaha! I knew you'd like it.	То як тобі Fatal Blow? Чудово ж!! Ха-ха-ха! Я знав, що тобі сподобається.
+Go on and Bash the heck out of those monsters! Hahaha.	Іди й лупцюй Bash тих монстрів на всю силу! Ха-ха-ха.
+I am Thomas De Knight of the Prontera Chivalry.  I am very busy now so please leave me alone.	Я Thomas De, лицар Prontera Chivalry. Я зараз дуже зайнятий, тож, будь ласка, дай мені спокій.
+Oh no! You must have been hurt in battle! Are you OK?	О ні! Тебе, мабуть, поранили в бою! Ти в порядку?
+It must have been a hard fought battle for you to receive such serious injuries....	Мабуть, то був запеклий бій, раз ти отримав такі тяжкі поранення....
+Being a Swordsman or Knight comes with a lot of responsibility and requires a great deal of self sacrifice.	Бути Swordsman чи Knight — велика відповідальність, що вимагає чималої самопожертви.
+For Swordsmen and Knights there is a wonderful skill that can aid in the recovery of HP.	Для Swordsman і Knight є чудове вміння, що допомагає відновлювати HP.
+I present to you..... ^5555FF'Moving HP Recovery'^000000!! This skill allows you to recover HP while moving!	Представляю тобі..... ^5555FF'Moving HP Recovery'^000000!! Це вміння дає змогу відновлювати HP під час руху!
+The skill has not been perfected yet so the amount of HP recovered is a little low.  Still, it is helpful.	Уміння ще не доведене до досконалості, тож HP відновлюється трохи мало. Проте воно корисне.
+What do you think? Would you like to learn this skill?	Що скажеш? Хочеш вивчити це вміння?
+What a great skill! I would like to learn it!!	Яке чудове вміння! Я хочу його вивчити!!
+Very well.  I will tell you what is needed to learn this skill.  First you must have a job level of 35 or greater.	Дуже добре. Я скажу, що потрібно, щоб вивчити це вміння. Спершу тобі треба мати рівень професії 35 чи вище.
+This however doesn't apply to Knights or Crusaders.  You will also need:	Проте це не стосується Knight і Crusader. А ще тобі знадобиться:
+The bottles are proof that you have fought fiercely and have used many potions.  The Padded Armor is proof of an experienced fighter.	Пляшки — доказ того, що ти запекло бився й використав багато зілля. Padded Armor — доказ досвідченого бійця.
+The Moth Wings..... well... really aren't necessary.  It's just that my niece received a bug hunting assignment for summer vacation.......	Moth Wings..... ну... насправді не обов'язкові. Просто моя племінниця отримала на літні канікули завдання ловити комах.......
+I would get them myself... it's just... I must work here all day long so I don't have any time to go out and get them.......	Я б дістав їх сам... просто... мушу працювати тут цілий день, тож не маю часу піти по них.......
+Don't you think it's sad that I have to stay in once place everyday without even being able to go outside??	Хіба не сумно, що мені доводиться щодня стояти на одному місці, навіть не маючи змоги вийти надвір??
+Please.... find a pair of Moth Wings for my niece?.... (~sniff~sniff~)....	Будь ласка.... знайди пару Moth Wings для моєї племінниці?.... (~шмиг~шмиг~)....
+If you don't..... I won't teach you anything!! Muahahahaha!!	А якщо ні..... я нічого тебе не навчу!! Муа-ха-ха-ха-ха!!
+What?? What did you say?.....	Що?? Що ти сказав?.....
+Ah, you've come back.  Let's, see... are you ready for HP Moving Recovery?....	А, ти повернувся. Подивімося... ти готовий до HP Moving Recovery?....
+Great! You have everything needed to learn this skill.  Take a deep breath.... let us begin.	Чудово! У тебе є все, щоб вивчити це вміння. Глибоко вдихни.... почнімо.
+(2 hours later)	(2 години потому)
+Can you feel it? Can you feel the energy flowing in you while you move around?	Відчуваєш? Відчуваєш, як енергія тече тобою, коли ти рухаєшся?
+Haha! You have just learned HP Moving Recovery!	Ха-ха! Ти щойно вивчив HP Moving Recovery!
+Congratulations on learning the new skill and thank you for the Moth Wings! ^_^	Вітаю з новим умінням і дякую за Moth Wings! ^_^
+As I said before you need to bring me these items:	Як я вже казав, тобі треба принести мені такі предмети:
+You are not yet experienced enough to learn this skill.  Come back when you have a job level of at least 35.	Тобі ще бракує досвіду, щоб вивчити це вміння. Повертайся, коли матимеш рівень професії щонайменше 35.
+Ah, you're looking well.  That HP Moving Recovery skill must be very helpful.	А, ти добре виглядаєш. Уміння HP Moving Recovery, мабуть, дуже знадобилося.
+Well, continued success on your adventure!	Що ж, успіхів у пригодах і надалі!
+So how's your adventure going? I hope there will be good days ahead of you.	То як твої пригоди? Сподіваюся, попереду на тебе чекають добрі дні.
+Who am I? Oh, I'm just a kind knight named Juan.  Don't mind me.  Hahahaha....	Хто я? О, я просто добрий лицар на ім'я Juan. Не зважай на мене. Ха-ха-ха-ха....
+Oh no! You have more injuries since the last time I saw you.	О ні! Відколи я тебе бачив, поранень стало більше.
+You went into battle like this? It seems like you're straining yourself.	Ти пішов у бій отак? Схоже, ти себе перенапружуєш.
+Even though you may have a lot of strength, there is only so much you can do when you have reached your limits.	Хоч у тебе й багато сили, коли досягаєш межі, можна зробити лише стільки.
+So don't overestimate your own power.	Тож не переоцінюй своєї сили.
+Of course you could always use the ^5555FF'skill'^000000 we developed to overcome these limits.....	Звісно, завжди можна скористатися ^5555FF'вмінням'^000000, яке ми розробили, щоб подолати ці межі.....
+Eh! What are you talking about?	Е! Про що ти?
+Haha! There's no such thing....	Ха-ха! Такого не буває....
+Keuuuuuhhh!	Ке-у-у-у-у-ух!
+The skill is called ^5555FFBerserk^000000.  It has been deemed the flower of the battlefield!	Уміння зветься ^5555FFBerserk^000000. Його вважають квіткою поля бою!
+When your health is low, you can call upon your hidden potential by provoking yourself.	Коли здоров'я мало, можна закликати прихований потенціал, розпалюючи себе.
+A surge of energy will flow through your body giving you greater attack power at the cost of defensive strength.	Тілом проллється хвиля енергії, даючи більшу силу атаки ціною захисту.
+With this you will be able to fight on with a FIERY RAGE and an absolute disregard to your own safety!!	З нею ти зможеш битися далі з ПАЛКОЮ ЛЮТТЮ, геть не зважаючи на власну безпеку!!
+The enemy will be shocked by your new found strength!!	Ворог буде шокований твоєю новою силою!!
+This skill is especially great for those who fight with a no-holds-bar mentality.	Це вміння особливо добре для тих, хто б'ється без жодних обмежень.
+Did you get all of that down? Please come back when you are ready.  I look forward to seeing you again.	Ти все записав? Будь ласка, повертайся, коли будеш готовий. Чекаю на нову зустріч.
+Bleh! Have you been a fool all of your life?? Go away and don't talk to me.	Бе! Ти що, усе життя дурень?? Іди геть і не говори зі мною.
+Keuuuuuuuuuuuuuuuuuuh!	Ке-у-у-у-у-у-у-у-у-у-у-у-у-у-ух!
+Oooowwwwwwwwuuuuuuuuuuhhhhhh!	О-о-о-у-у-у-у-у-у-у-у-у-у-у-ух!
+Keuaaaaaaaaaaaaaaaaaah!	Ке-у-а-а-а-а-а-а-а-а-а-а-а-а-ах!
+Oh, nice to meet you.	О, радий знайомству.
+You can go on your way now.	Можеш іти своєю дорогою.
+Good job my dear friend.  You have all 4 of the items I asked for.	Молодець, мій любий друже. У тебе всі 4 предмети, які я просив.
+In return I will now teach you the skill: ^FF0000Berserk^000000.	Натомість я навчу тебе вміння: ^FF0000Berserk^000000.
+Great job you have done well and deserve this skill.	Чудова робота, ти добре впорався й заслужив це вміння.
+Muhahahaha!! Don't hold back young warrior, fight without any fears or regrets!!	Му-ха-ха-ха-ха!! Не стримуйся, юний воїне, бийся без страху й жалю!!
+You have the eyes of a person who has seen death first hand!!	У тебе очі людини, що бачила смерть віч-на-віч!!
+But, because of Berserk, I'm sure you have been able to escape it many times as well.	Але, певен, завдяки Berserk ти теж не раз її уникав.
+Your kind isn't welcome here.	Таким, як ти, тут не раді.
+Although thieves and assassins have basic skills which aid them in their jobs, most don't have the 'special' skills which can make them truly great!	Хоч у thief і assassin є базові вміння, що допомагають у роботі, більшість не має 'особливих' умінь, що можуть зробити їх по-справжньому великими!
+I just happen to be the ONLY one who can teach them these skills!	А я якраз ЄДИНИЙ, хто може їх цих умінь навчити!
+If you ever decide to become a Thief or an Assassin, come back here and I'll teach you these cool skills.	Якщо колись вирішиш стати Thief чи Assassin, повертайся, і я навчу тебе цих крутих умінь.
+And if you know anyone who already is one, send them to me.  I'm willing to teach anyone who's interested.	А якщо знаєш когось, хто вже ним є, відправ до мене. Я готовий навчати будь-кого, кому цікаво.
+During the course of your life you will experience many things.	За життя ти багато чого переживеш.
+You many have trouble understanding the importance of some of these experiences, and may even consider them to be useless to you.	Можливо, тобі буде важко зрозуміти важливість деякого досвіду, і ти навіть вважатимеш його марним.
+But do not be to hasty with your judgement of them, for some of these experience may actually prove to be beneficial for you.	Але не поспішай із судженнями, бо дещо з цього досвіду може виявитися тобі корисним.
+Let me explain:	Поясню:
+-Sand Attack	-Sand Attack
+-Back Slide	-Back Slide
+-Find Stone	-Find Stone
+-Stone Fling	-Stone Fling
+-I will be back later.	-Я повернуся пізніше.
+The most important aspect of being a good Thief/Assassin is stealth.  One should never be seen or touched unless he/she wants to be	Найважливіше для доброго Thief/Assassin — непомітність. Тебе ніколи не мають бачити чи торкатися, якщо ти сам того не хочеш
+Some may consider this cowardly but I don't see it that way.	Дехто вважає це боягузтвом, але я так не думаю.
+We live in a world where it is the survival of the fittest and you must do whatever it takes to survive.....	Ми живемо у світі, де виживає найсильніший, і ти мусиш робити все, щоб вижити.....
+Even if this means throwing sand in an enemy's face.  That is why the skill, ^5555FFSand Attack^000000, was created.	Навіть якщо це означає жбурнути ворогові в обличчя пісок. Ось чому створили вміння ^5555FFSand Attack^000000.
+This skill allows the user to throw and kick sand in the eyes of an opponent, temporarily blinding them.	Це вміння дає змогу кинути й копнути пісок супротивникові в очі, тимчасово засліпивши його.
+This effectively impairs the opponent's ability to defend or attack giving the user a brief but great advantage.	Це помітно погіршує здатність супротивника захищатися чи атакувати, даючи короткочасну, але велику перевагу.
+In order to learn this skill you will need to gather ^5555FF5 Fine Grit^000000 and a ^FF3355'Leather Bag of Infinity'^000000.	Щоб вивчити це вміння, тобі треба зібрати ^5555FF5 Fine Grit^000000 і ^FF3355'Leather Bag of Infinity'^000000.
+You will also need a job level of at least ^5555FF25^000000.	А ще тобі потрібен рівень професії щонайменше ^5555FF25^000000.
+People tend to focus on attack and damage, but it's necessary to understand that FLEEING is JUST AS IMPORTANT as attacking!	Люди зосереджуються на атаці й шкоді, але треба розуміти, що ВТЕЧА так САМО ВАЖЛИВА, як атака!
+We thieves/assassins pride ourselves on our speed and ability to quickly dodge.	Ми, thief/assassin, пишаємося своєю швидкістю й умінням швидко ухилятися.
+Of course I'm sure you've noticed that there is a downside to that speed and quickness.....	Звісно, певен, ти помітив, що в цієї швидкості й спритності є зворотний бік.....
+If we DO get hit, depending on the monster, that single hit could put us in serious danger!	Якщо нас ТАКИ вдарять, то, залежно від монстра, один-єдиний удар може поставити нас під серйозну загрозу!
+I can understand how funny it is to watch a monster constantly miss while its attacking you, but......	Розумію, як смішно дивитися, як монстр постійно промахується, атакуючи тебе, але......
+If you get attacked by a large group of monsters..... you may not even have room to dodge and that won't be at all funny.	Якщо на тебе нападе велика зграя монстрів..... тобі може навіть не вистачити місця ухилятися, і це вже зовсім не смішно.
+That's why most Thieves/Assassins fear large mobs and will flee at the first sign of them.	Ось чому більшість Thief/Assassin бояться великих зграй і тікають, щойно їх побачать.
+There are those however, that do not fear being overwhelmed by a large mob.	Проте є ті, хто не боїться, що їх задавить велика зграя.
+These are the people who have learned a unique skill that allows them to deal with mob situations.	Це ті, хто опанував унікальне вміння, що допомагає впоратися з такими ситуаціями.
+The skill enables the user to quickly 'back' out of the way of a mob, putting a great deal of distance between the two.	Уміння дає змогу швидко 'відскочити' від зграї, утворивши між вами велику відстань.
+The skill is called ^5555FFBack Slide^000000 and requires a lot of practice to master.	Уміння зветься ^5555FFBack Slide^000000, і щоб його опанувати, треба багато практикуватися.
+If you wish to learn this skill you will first need to bring in ^5555FF20 Grasshopper's Legs^000000.	Якщо хочеш вивчити це вміння, спершу принеси ^5555FF20 Grasshopper's Legs^000000.
+Think of it as the first part of your training.	Вважай це першою частиною тренування.
+If you are a Thief, you will also need to have a job level of at least ^5555FF35^000000.	Якщо ти Thief, тобі також потрібен рівень професії щонайменше ^5555FF35^000000.
+They can throw a rock at a far away target with great accuracy and strength.	Вони можуть влучно й сильно кинути камінь у далеку ціль.
+Of course not every stone can be used as a weapon.  That is why the skill, ^5555FFFind Sone^000000, was developed.	Звісно, не кожен камінь годиться як зброя. Ось чому розробили вміння ^5555FFFind Sone^000000.
+With practice one can learn to pick out a stone that has a weight and shape that is fit for 'flinging'.	Практикуючись, можна навчитися вибирати камінь, вага й форма якого придатні для 'кидання'.
+Once mastered a Thieve/Assassin will be able to pick up stones from any location.	Опанувавши це, Thief/Assassin зможе підбирати камені будь-де.
+Think about it... the ability to use a long range weapon without spending any zeny.... isn't it great?	Подумай лише... змога користуватися дальньою зброєю, не витрачаючи жодних zeny.... хіба не чудово?
+If you want to learn this skill you must do a little training first.  Start by picking up ^5555FF1 Bear's Footskin^000000.	Якщо хочеш вивчити це вміння, спершу трохи потренуйся. Почни з того, що підбереш ^5555FF1 Bear's Footskin^000000.
+Then try to find ^5555FF1 Zargon^000000.  Next pick out ^5555FF5 Spawn^000000.  Once you've done all this come back and see me.	Потім спробуй знайти ^5555FF1 Zargon^000000. Далі вибери ^5555FF5 Spawn^000000. Коли все це зробиш, приходь до мене.
+Collecting those items will help you develop the skills necessary to learn Find Stone.	Збір цих предметів допоможе розвинути навички, потрібні, щоб вивчити Find Stone.
+They can throw a stone at a target far away with great accuracy and strength.	Вони можуть влучно й сильно кинути камінь у далеку ціль.
+These guild members call this skill ^5555FFStone Fling^000000.  It is extremely useful and doesn't cost any zeny.	Члени гільдії звуть це вміння ^5555FFStone Fling^000000. Воно надзвичайно корисне й не коштує жодних zeny.
+If you wish to learn Stone Fling you must first bring me ^5555FF2 Garlet and 2 Scell^000000.	Якщо хочеш вивчити Stone Fling, спершу принеси мені ^5555FF2 Garlet і 2 Scell^000000.
+You will also need to have mastered ^5555FFFind Stone^000000 as well.	Також тобі треба опанувати ^5555FFFind Stone^000000.
+It seems that you are not experienced enough yet....	Схоже, тобі ще бракує досвіду....
+Alright, you've got all the items.  Now it's time to learn.... the... ultimate.... attack.... Sand Attack!!!	Гаразд, у тебе всі предмети. Тепер час вивчити.... найвищу.... атаку.... Sand Attack!!!
+Look down at your feet.  See that? The very thing your stepping on is the secret behind this skill.........  SAND!!	Глянь собі під ноги. Бачиш? Саме те, на чому ти стоїш, — секрет цього вміння......... ПІСОК!!
+Okay, grab a handful....... yep, that much will do....... now.........	Гаразд, візьми жменю....... ага, стільки вистачить....... а тепер.........
+THROW IT AT ME!!!	КИДАЙ У МЕНЕ!!!
+(AHHH!! My EYES!!! Son of a)......... ya see how effective that was........ (JEEZE that STINGS!!).......	(А-А-А!! Мої ОЧІ!!! Трясця)......... бачиш, як ефективно........ (БОЖЕ, як ПЕЧЕ!!).......
+Anyways that's all there is too it....... (CRAP that's a lot of sand!!).... So yeah, Sand Attack, use it as a last resort...... (AWW MAN!!)	Хай там як, оце й усе....... (ТРЯСЦЯ, скільки піску!!).... Тож так, Sand Attack — застосовуй як останній засіб...... (ОТ ХАЛЕПА!!)
+Oh and it does Earth Property damage....... (I gotta find a better way to teach this).........	О, і воно завдає шкоди стихії Earth....... (Треба знайти кращий спосіб цього навчати).........
+You need ^5555FF5 Fine Grit^000000 and a ^FF3355'Leather Bag of Infinity'^000000.	Тобі потрібні ^5555FF5 Fine Grit^000000 і ^FF3355'Leather Bag of Infinity'^000000.
+You need to have a ^5555FFJob level of 25^000000 to learn Sand Attack.	Щоб вивчити Sand Attack, тобі потрібен ^5555FFрівень професії 25^000000.
+Oh you're back... hopefully not to throw any more sand in my eyes, heh heh.... heh........ heh..............	О, ти повернувся... сподіваюся, не для того, щоб знову сипнути мені піску в очі, хе-хе.... хе........ хе..............
+Great, you have the grasshopper legs.  While you were collecting them I'm sure you picked up on many of the characteristics of grasshoppers.	Чудово, у тебе лапки коників. Певен, збираючи їх, ти помітив багато рис коників.
+You will need that knowledge because this skill is based on the movement of the grasshopper.  Like it you will become quick, agile, and have a keen eyesight.	Ці знання тобі знадобляться, бо вміння засноване на рухах коника. Як і він, ти станеш швидким, спритним і матимеш гострий зір.
+Okay, lets begin........	Гаразд, почнімо........
+~fwoosh~	~ш-ш-шух~
+~fwooooosh~	~ш-ш-ш-ш-шух~
+~fwoooooooooooooooosh~	~ш-ш-ш-ш-ш-ш-ш-ш-ш-ш-шух~
+Ah! You've got it.  Just like a pro.  With this skill being overwhelmed by mobs is a thing of the past.	А! Вийшло. Як у профі. З цим умінням бути задавленим зграєю — у минулому.
+You need ^5555FF20 Grasshopper's Legs^000000.	Тобі потрібно ^5555FF20 Grasshopper's Legs^000000.
+You need a ^5555FFJob level of 35^000000 to learn Back Slide.	Щоб вивчити Back Slide, тобі потрібен ^5555FFрівень професії 35^000000.
+Seeing as you already have Back Slide..... why don't you 'Back' on outta here.....	Раз у тебе вже є Back Slide..... чому б тобі не 'відскочити' звідси.....
+Ah! I see that you're fully prepared to learn this skill.  Let us begin....	А! Бачу, ти цілком готовий вивчити це вміння. Почнімо....
+There are many stones on the floor here.  Pick them all up one by one and examine each one carefully.	Тут на підлозі багато каменів. Підбери їх усі по одному й уважно роздивися кожен.
+Get a feel for how much each one weighs and become aware of how each one has a different texture.	Відчуй, скільки важить кожен, і зверни увагу, що в кожного своя фактура.
+You must become one with the stone... it is the only way you will be able to use it effectively...	Ти маєш стати єдиним цілим із каменем... лише так ти зможеш ефективно ним користуватися...
+~ an hour later... ~	~ годину потому... ~
+Very good.  You have chosen some fine stones.  This tells me that you have now perfected the Find Stone skill.	Дуже добре. Ти вибрав добрі камені. Це свідчить, що ти довів уміння Find Stone до досконалості.
+Have fun using it.	Користуйся на здоров'я.
+You need ^5555FF1 Bear's Footskin, 1 Zargon, and 5 Spawns^000000 to learn Find Stone.	Щоб вивчити Find Stone, тобі потрібні ^5555FF1 Bear's Footskin, 1 Zargon і 5 Spawn^000000.
+Picking up stones can be fun but...... don't spend all day doing it OK?.....	Збирати камені може бути весело, але...... не витрачай на це весь день, гаразд?.....
+Good! You look like you're ready for me to teach you the Stone Fling skill.  Let us begin....	Добре! Схоже, ти готовий, щоб я навчив тебе вміння Stone Fling. Почнімо....
+First, loosen up your arm.  Next, find a good quality stone using Find Stone.  Now close your eyes and visualize the target in your mind.	Спершу розслаб руку. Далі знайди добрий камінь за допомогою Find Stone. Тепер заплющ очі й уяви ціль.
+Now imagine yourself going straight through the target! Continue to visualize this!	А тепер уяви, як ти проходиш крізь ціль наскрізь! Продовжуй це уявляти!
+~ 1/2 hour later... ~	~ пів години потому... ~
+Think of the stone as an extension of your body.  Keep the target clear in your mind! You are one with the stone, the stone is one with you.....	Вважай камінь продовженням свого тіла. Тримай ціль чітко в думках! Ти єдиний із каменем, камінь єдиний із тобою.....
+Open your eyes! SEE THE TARGET!! Throw the stone at the target as if you were hurling yourself towards it! DO IT NOW!!	Розплющ очі! ПОБАЧ ЦІЛЬ!! Кидай камінь у ціль, ніби кидаєшся до неї сам! ЗАРАЗ!!
+!!Whooooossshh!!................. !!Thwack!!	!!Ш-ш-ш-ш-шух!!................. !!Бах!!
+Haha! Excellent! It's a bullseye.  You have now mastered Stone Fling, congratulations.	Ха-ха! Чудово! Просто в яблучко. Тепер ти опанував Stone Fling, вітаю.
+As you can see this is a skill that relies heavily on concentration.	Як бачиш, це вміння дуже залежить від зосередженості.
+As long as you keep your mind focused you will have on problems using this skill.	Доки твій розум зосереджений, проблем із цим умінням не буде.
+You need ^5555FF2 Scell and 2 Garlet^000000, and the ability to use ^5555FFFind Stone^000000 to learn Stone Fling.	Щоб вивчити Stone Fling, тобі потрібні ^5555FF2 Scell і 2 Garlet^000000, а також уміння ^5555FFFind Stone^000000.
+So Stone Fling is coming in handy huh? Just make sure you don't hit the wrong monster	То Stone Fling знадобився, га? Тільки дивись не влуч не в того монстра
+I am a humble merchant here in Payon.  I buy leather hides, brought in by the hunters, to make leather pouches to sell.	Я скромний торговець тут, у Payon. Я купую шкури, які приносять мисливці, і роблю з них шкіряні торбинки на продаж.
+I grew up around leather and am quite good at working with it.	Я виріс серед шкіри й досить добре вмію з нею працювати.
+There is a Thief guild in the Morroc area.	У краї Morroc є гільдія Thief.
+I know someone there that sends me Thieves in need of the items I make, such as the ^5533FF'Leather Bag of Infinity'^000000.	Я знаю там одного, хто посилає до мене Thief, яким потрібні мої вироби, як-от ^5533FF'Leather Bag of Infinity'^000000.
+Hello.  So you were sent by Alcouskou to obtain a ^5533FF'Leather Bag of Infinity'^000000........	Вітаю. Отже, тебе прислав Alcouskou по ^5533FF'Leather Bag of Infinity'^000000........
+I will be more than happy to make one for you............	Я з радістю її для тебе зроблю............
+But this bag is very special, and I will need some special items in order to make it.	Але ця торбина дуже особлива, і щоб її зробити, мені знадобляться особливі предмети.
+Here are the items that I will need:	Ось предмети, які мені знадобляться:
+- 5 ^5533FFScorpion Tails^000000	- 5 ^5533FFScorpion Tails^000000
+- 1 ^5533FFCobweb^000000	- 1 ^5533FFCobweb^000000
+- 1 ^5533FFCactus Needle^000000	- 1 ^5533FFCactus Needle^000000
+- 1 ^5533FFEarthworm Peeling^000000.	- 1 ^5533FFEarthworm Peeling^000000.
+Once you have all of these items I will be able to make the Bag of Infinity for you.	Коли матимеш усі ці предмети, я зможу зробити тобі Bag of Infinity.
+Nice to see you again.  Do you have all of the items? Lets see........	Радий знову тебе бачити. У тебе всі предмети? Подивімося........
+Great you have everything I asked for.  Let me start making the bag right away.......	Чудово, у тебе все, що я просив. Зараз же візьмуся за торбину.......
+~( 30 minutes later )~	~( 30 хвилин потому )~
+Here you go, one Leather Bag of Infinity.  Enjoy!	Ось, будь ласка, Leather Bag of Infinity. Користуйся на здоров'я!
+10 Crystal Blue	10 Crystal Blue
+10 Green Live	10 Green Live
+10 Red Blood	10 Red Blood
+10 Wind of Verdure	10 Wind of Verdure
+It's gone, it's gone!	Зникла, зникла!
+Where the hell did it go?!	Куди ж вона в біса поділася?!
+Oh man, who could have	Ох, хто ж міг її
+taken it? Wait, was it... You?!	забрати? Стривайте, це були... Ви?!
+Actually, Welshyun sent me.	Взагалі-то мене прислав Welshyun.
+No way man, don't go nuts.	Та ні, не божеволійте.
+Nuts?! Oh, you wanna	Божеволіти?! О, хочете
+see crazy, is that it?! You	побачити божевілля, так?! Хочете
+wanna see insaaaane?!	побачити шаленство?!
+Cuz I'll go freakin' medieval	Бо я вам такий гармидер улаштую,
+if you keep bothering me!!	якщо й далі мені докучатимете!!
+My mentor, Welshyun?	Мій наставник, Welshyun?
+Huh. Is there a report	Хм. Є якийсь звіт,
+I haven't submitted to him	якого я йому ще не
+yet? So what was it called?	здав? То як він звався?
+"Monster Life in	"Monster Life in
+the Geffen Area"?	the Geffen Area"?
+Oh no. My mentor took	О ні. Мій наставник забрав
+that three days ago!	його три дні тому!
+Is he still up to his	Невже він знову взявся за
+old tricks again?	свої старі витівки?
+Awww nuts!	О-о, трясця!
+Where the heck is	Де ж мій
+my Master Science	Master Science
+Reference Book?	Reference Book?
+It was right here	Вона ж лежала тут
+three days ago...	три дні тому...
+My mentor Welshyun's	Мій наставник Welshyun
+been playing jokes again,	знову жартує,
+so you better go talk to him.	тож краще поговоріть із ним.
+Damn. Where is that Master	Трясця. Де ж та Master
+Science Reference Book?	Science Reference Book?
+I haven't completed	Я не завершував
+any research related	жодного дослідження на
+to that subject. Or did I?	цю тему. Чи завершував?
+Anyway, I need the exact	Хай там як, мені потрібна точна
+name of the report you want!	назва звіту, який ви хочете!
+Oh hey, I remember you~	О, гей, я вас пам'ятаю~
+So did my mentor send you	То мій наставник знову чомусь
+to me again for some reason?	прислав вас до мене?
+^3151FFYou cautiously hand Enoz the	^3151FFВи обережно передаєте Enoz
+Master Science Reference Book.	Master Science Reference Book.
+Yes! Oh yes!	Так! О так!
+This is the book	Це та книга,
+I lost three days	яку я загубив три дні
+ago! Thanks so much!	тому! Щиро дякую!
+Now I can finally finish	Тепер я нарешті зможу завершити
+this research project that--	цей дослідницький проєкт, що--
+Wait, the page I really	Стривайте, сторінки, яка мені справді
+need is missing! And there's	потрібна, немає! А тут
+some sort of note... Umm...	якась записка... Е-е...
+^111111"Enoz I think this page	^111111"Enoz, гадаю, ця сторінка
+is worth at least one Apple	варта щонайменше одного Apple
+Juice. Right? --Welshyun"^000000.	Juice. Правда? --Welshyun"^000000.
+NOooOOoOo!	Ні-і-і-і-і-і!
+Not agaaaaain!	Тільки не зно-о-ову!
+WHy is he always	ЧОМУ він завжди
+playing these pranks?!	так жартує?!
+Apple Juice! I need	Apple Juice! Мені потрібен
+some Apple Juice!	Apple Juice!
+^3151FFIt looks like it's time	^3151FFСхоже, час
+to get 1 Blue Gemstone,	дістати 1 Blue Gemstone
+and then bring it back	й віднести її
+to Welshyun the Sage.	мудрецеві Welshyun.
+Gone! It's gone!	Зникла! Вона зникла!
+Where did the book	Куди поділася книга,
+I really need go to?	яка мені так потрібна?
+Oh no oh no oh no oh no!	О ні, о ні, о ні, о ні!
+Waaaaah, I'm gonna cry!	Ва-а-а-ах, я зараз заплачу!
+I am Gatei Knumm, keeper	Я Gatei Knumm, доглядач
+of this Thanatos Tower.	цієї Thanatos Tower.
+Thanatos Tower?	Thanatos Tower?
+Entrance Fee.	Вхідна плата.
+Enter the tower	Увійти до вежі
+Yes, the tower in front	Так, вежа перед вами —
+of you was an ancient ruins	давні руїни, що
+that got its name from a word	отримали назву від слова,
+written on a stone plate found	написаного на кам'яній плиті, знайденій
+inside. Today, this place is	всередині. Нині це місце —
+a popular tourist attraction.	популярна туристична пам'ятка.
+This tower grew in popularity	Вежа стала популярною
+for adventurers when the	серед шукачів пригод, коли
+Rekenber Corporation began	Rekenber Corporation почала
+tower reconstruction efforts.	відбудову вежі.
+The 1st and 2nd floors are now	1-й і 2-й поверхи вже
+repaired and free of monsters.	відремонтовано й очищено від монстрів.
+However, reconstruction of	Проте відбудову
+the 3rd and higher floors is	3-го й вищих поверхів
+incomplete. Those levels are	не завершено. Ці поверхи
+still infested with monsters, so we're contracting temp workers	досі кишать монстрами, тож ми наймаємо тимчасових працівників,
+to exterminate all of them.	щоб їх усіх знищити.
+temporary contract work,	тимчасовій роботі за контрактом
+or would like to know about	чи хочете дізнатися про
+this place in detail, please	це місце детальніше, будь ласка,
+ask one of the guides inside.	спитайте когось із провідників усередині.
+Thank you and enjoy your visit~	Дякуємо й приємного відвідування~
+Everyone is welcome to	Усі охочі можуть
+enjoy Thanatos Tower.	насолоджуватися Thanatos Tower.
+Only the 1st and 2nd floors	Лише 1-й і 2-й поверхи
+are open to the public at	відкриті для публіки
