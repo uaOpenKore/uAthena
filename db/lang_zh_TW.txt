@@ -113808,9 +113808,6 @@ Don't be surprised. His singing voice really inspires courage and gives strength
 Adventurer, I'm going to take Brother Jubilee to Sister Gem. Could you take a look around this place? I'll be back as soon as I can.	冒險者，我要把 Jubilee 兄弟帶去找 Gem 姊妹。你能幫我看看這個地方嗎？我會盡快回來。
 Watch for illusions. The notebook's owner's memories manifest themselves sporadically around here.	小心幻象。筆記本主人的記憶會不時在這附近顯現出來。
 Also, I've sensed an evil presence. Please be careful.	另外，我感覺到了邪惡的氣息。請務必小心。
-<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!	來一杯<i>清爽</i>的 <b>%s</b>，<font color = 2ECCFA>洗淨</font>你<font color = DF0101>緊繃</font>的胃吧！
-It has an <b>excellent effect</b> on urgency, overeating and indigestion.	對於腹脹、暴食和消化不良有<b>絕佳的效果</b>。
-<font size = 10, color = DF0101>Caution: There is a report that excessive consumption of the product in a state of accumulated fatigue due to its strong carbonation effect may cause temporary memory loss.</font>	<font size = 10, color = DF0101>注意：有報告指出，在疲勞累積的狀態下過量飲用本產品，因其強烈的碳酸作用，可能會造成暫時性的記憶喪失。</font>
 I'm Mumuz, Assistant Superintendent of the Juno Monster Society.	我是 Mumuz，Juno Monster Society 的助理主任。
 Hey, I'm Mumuz, the assistant of the Juno Monster Society.	嘿，我是 Mumuz，Juno Monster Society 的助理。
 The Society has recently determined that some regional monsters have become excessively ferocious or have increased their numbers.	協會最近判定，部分地區的怪物變得過度凶暴，或是數量增加了。
