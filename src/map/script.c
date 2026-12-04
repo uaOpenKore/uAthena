@@ -3583,6 +3583,7 @@ static const struct { const char* code; bool cp1251; } lang_info[] = {
 #define LANG_EN 1
 #define LANG_UK 2
 #define LANG_RU 3
+#define LANG_UTF8_MARK "\xEF\xBB\xBF"	// starts every translation of a UTF-8 dictionary (see script_lang_load)
 static struct dbt* lang_db[LANG_COUNT];	// [l] the dictionary of language l (none for English)
 static int lang_entries[LANG_COUNT];
 // [lang] The server's own chat lines are often printf output ("Base Level: 5 ..."): a dictionary entry whose English
@@ -3778,7 +3779,17 @@ void script_lang_load(void)
 			if( line[0] == '\0' || tab[1] == '\0' || strdb_get(lang_db[l], line) )
 				continue;	// the first entry for a text wins
 			{
-				char *en = aStrdup(line), *tr = aStrdup(tab + 1);
+				char *en = aStrdup(line), *tr;
+				if( lang_info[l].cp1251 )
+					tr = aStrdup(tab + 1);
+				else
+				{	// a UTF-8 translation starts with the UTF-8 BOM: BornRok reads the text it is in as UTF-8 (other
+					// server text is cp1251, and "\xEF\xBB\xBF" = "п»ї" never occurs in it), menus have one per option
+					size_t tl = strlen(tab + 1);
+					tr = (char*)aMalloc(tl + 4);
+					memcpy(tr, LANG_UTF8_MARK, 3);
+					memcpy(tr + 3, tab + 1, tl + 1);
+				}
 				strdb_put(lang_db[l], en, tr);
 				if( lang_is_template(en) )
 				{
