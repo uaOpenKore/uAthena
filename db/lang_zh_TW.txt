@@ -1,0 +1,997 @@
+// [lang] NPC dialog dictionary (zh_TW): <English text><TAB><translation>, one per line, utf-8; \t \n \\ escaped.
+Warped.	已傳送。
+Map not found.	找不到地圖。
+Invalid coordinates, using random target cell.	座標無效，改用隨機目標格。
+Character not found.	找不到角色。
+Jump to %s	跳至 %s
+Jump to %d %d	跳至 %d %d
+Character respawn point saved.	角色重生點已儲存。
+Warping to respawn point.	正在傳送至重生點。
+Speed changed.	速度已變更。
+Options changed.	選項已變更。
+Invisible: Off	隱身：關閉
+Invisible: On	隱身：開啟
+Your job has been changed.	你的職業已變更。
+You've died.	你已經死亡。
+Character killed.	角色已被擊殺。
+Player warped (message sent to player too).	玩家已被傳送（也已通知該玩家）。
+You've been revived!	你已復活！
+HP, SP recovered.	HP、SP 已恢復。
+Item created.	道具已建立。
+Invalid item ID or name.	道具 ID 或名稱無效。
+All of your items have been removed.	你所有的道具都已被移除。
+Base level raised.	基本等級已提升。
+Base level lowered.	基本等級已降低。
+Job level can't go any higher.	職業等級已無法再提升。
+Job level raised.	職業等級已提升。
+Job level lowered.	職業等級已降低。
+Help commands:	說明指令：
+File help.txt not found.	找不到檔案 help.txt。
+No player found.	找不到玩家。
+1 player found.	找到 1 名玩家。
+%d players found.	找到 %d 名玩家。
+PvP: Off.	PvP：關閉。
+PvP: On.	PvP：開啟。
+GvG: Off.	GvG：關閉。
+GvG: On.	GvG：開啟。
+You can't use this command with this class.	此職業無法使用這個指令。
+Appearance changed.	外觀已變更。
+An invalid number was specified.	指定的數值無效。
+Invalid location number or name.	位置編號或名稱無效。
+All monsters summoned!	已召喚所有怪物！
+Invalid monster ID or name.	怪物 ID 或名稱無效。
+Impossible to decrease the number/value.	無法降低數量／數值。
+Stat changed.	能力值已變更。
+You're not in a guild.	你不在公會中。
+You're not the master of your guild.	你不是公會會長。
+Guild level change failed.	公會等級變更失敗。
+%s recalled!	%s 已被召回！
+Base level can't go any higher.	基本等級已無法再提升。
+Character's job changed.	角色的職業已變更。
+Invalid job ID.	職業 ID 無效。
+You already have some GM powers.	你已經擁有部分 GM 權限。
+Character revived.	角色已復活。
+This option cannot be used in PK Mode.	此選項無法在 PK 模式下使用。
+'%s' stats:	「%s」的能力值：
+No player found in map '%s'.	在地圖「%s」中找不到玩家。
+1 player found in map '%s'.	在地圖「%s」中找到 1 名玩家。
+%d players found in map '%s'.	找到 %d 名玩家位於地圖「%s」。
+Character's respawn point changed.	角色的重生點已變更。
+Character's options changed.	角色的選項已變更。
+Night Mode Activated.	夜晚模式已啟動。
+Day Mode Activated.	白天模式已啟動。
+The holy messenger has given judgement.	神聖的使者已作出審判。
+Judgement has passed.	審判已經結束。
+Mercy has been shown.	已展現慈悲。
+Mercy has been granted.	已賜予慈悲。
+Character's base level raised.	角色的基本等級已提升。
+Character's base level lowered.	角色的基本等級已降低。
+Character's job level can't go any higher.	角色的職業等級已無法再提升。
+character's job level raised.	角色的職業等級已提升。
+Character's job level lowered.	角色的職業等級已降低。
+You have learned the skill.	你已學會該技能。
+You have forgotten the skill.	你已遺忘該技能。
+Guild siege warfare start!	公會攻城戰開始！
+Guild siege warfare has already started.	公會攻城戰已經開始了。
+Guild siege warfare end!	公會攻城戰結束！
+Siege warfare hasn't started yet.	攻城戰尚未開始。
+You have received all skills.	你已獲得所有技能。
+The reference result of '%s' (name: id):	「%s」的查詢結果（名稱：ID）：
+It is %d affair above.	以上共 %d 筆。
+Give a display name and monster name/id please.	請輸入顯示名稱以及怪物名稱／ID。
+Your GM level doesn't authorize you to do this action on this player.	你的 GM 等級不足以對此玩家執行這個操作。
+Please, use one of this number/name:	請使用以下其中一個編號／名稱：
+Cannot spawn emperium.	無法生成 Emperium。
+All stats changed!	所有能力值已變更！
+Invalid time for ban command.	封鎖指令的時間無效。
+Sorry, but a player name have at least 4 characters.	抱歉，玩家名稱至少需要 4 個字元。
+Sorry, but a player name has 23 characters maximum.	抱歉，玩家名稱最多 23 個字元。
+Sending request to login server...	正在向登入伺服器送出請求……
+Sorry, it's already the night. Impossible to execute the command.	抱歉，現在已經是夜晚，無法執行此指令。
+Sorry, it's already the day. Impossible to execute the command.	抱歉，現在已經是白天，無法執行此指令。
+Character's base level can't go any higher.	角色的基本等級已無法再提升。
+All characters recalled!	所有角色已被召回！
+All online characters of the %s guild are near you.	%s 公會所有在線角色都已來到你身邊。
+Incorrect name/ID, or no one from the guild is online.	名稱／ID 錯誤，或該公會沒有人在線。
+All online characters of the %s party are near you.	%s 隊伍所有在線角色都已來到你身邊。
+Incorrect name or ID, or no one from the party is online.	名稱或 ID 錯誤，或該隊伍沒有人在線。
+Item database reloaded.	道具資料庫已重新載入。
+Monster database reloaded.	怪物資料庫已重新載入。
+Skill database reloaded.	技能資料庫已重新載入。
+Scripts reloaded.	腳本已重新載入。
+Login-server asked to reload GM accounts and their level.	已要求登入伺服器重新載入 GM 帳號及其等級。
+Mounted Peco.	已騎乘 Peco。
+No longer spying on the %s guild.	不再監視 %s 公會。
+Spying on the %s guild.	正在監視 %s 公會。
+No longer spying on the %s party.	不再監視 %s 隊伍。
+Spying on the %s party.	正在監視 %s 隊伍。
+All items have been repaired.	所有道具都已修理完畢。
+No item need to be repaired.	沒有需要修理的道具。
+Player has been nuked!	玩家已被核爆！
+NPC Enabled.	NPC 已啟用。
+This NPC doesn't exist.	此 NPC 不存在。
+NPC Disabled.	NPC 已停用。
+%d item(s) removed by a GM.	GM 移除了 %d 個道具。
+%d item(s) removed from the player.	已從玩家身上移除 %d 個道具。
+%d item(s) removed. Player had only %d on %d items.	已移除 %d 個道具。玩家原本只有 %d 個（共 %d 個道具）。
+Character does not have the item.	角色身上沒有該道具。
+GM has sent you to jail.	GM 已將你送進監獄。
+Player warped to jail.	玩家已被送進監獄。
+This player is not in jail.	此玩家不在監獄中。
+A GM has discharged you.	GM 已將你釋放。
+Player unjailed.	玩家已出獄。
+Disguise applied.	已套用偽裝。
+Monster/NPC name/ID hasn't been found.	找不到怪物／NPC 的名稱或 ID。
+Undisguise applied.	已解除偽裝。
+You're not disguised.	你沒有偽裝。
+Cannot clone a player of higher GM level than yourself.	無法複製 GM 等級比你高的玩家。
+You've reached your slave clones limit.	你的奴僕分身已達上限。
+Evil clone spawned.	已生成邪惡分身。
+Unable to spawn evil clone.	無法生成邪惡分身。
+Clone spawned.	已生成分身。
+Unable to spawn clone.	無法生成分身。
+Slave clone spawned.	已生成奴僕分身。
+Unable to spawn slave clone.	無法生成奴僕分身。
+Character's disguise applied.	已對角色套用偽裝。
+Character's undisguise applied.	已解除角色的偽裝。
+Character is not disguised.	角色沒有偽裝。
+Commands are disabled on this map.	此地圖已停用指令。
+Invalid e-mail. If you have default e-mail, type a@a.com.	電子郵件無效。如果你使用預設電子郵件，請輸入 a@a.com。
+Invalid new e-mail. Please enter a real e-mail.	新的電子郵件無效。請輸入真實的電子郵件。
+New e-mail must be a real e-mail.	新的電子郵件必須是真實的電子郵件。
+New e-mail must be different from the current e-mail.	新的電子郵件必須與目前的電子郵件不同。
+Information sent to login-server via char-server.	資訊已透過角色伺服器傳送至登入伺服器。
+Impossible to increase the number/value.	無法增加數量／數值。
+No GM found.	找不到 GM。
+1 GM found.	找到 1 名 GM。
+%d GMs found.	找到 %d 名 GM。
+%s is Unknown Command.	%s 是未知的指令。
+%s failed.	%s 失敗。
+Impossible to change your job.	無法變更你的職業。
+HP or/and SP modified.	HP 和／或 SP 已修改。
+HP and SP are already with the good value.	HP 和 SP 已經是正確的數值。
+Base level can't go any lower.	基本等級已無法再降低。
+Job level can't go any lower.	職業等級已無法再降低。
+PvP is already Off.	PvP 已經是關閉狀態。
+PvP is already On.	PvP 已經是開啟狀態。
+GvG is already Off.	GvG 已經是關閉狀態。
+GvG is already On.	GvG 已經是開啟狀態。
+Your memo point #%d doesn't exist.	你的記憶點 #%d 不存在。
+All monsters killed!	所有怪物都已被消滅！
+No item has been refined!	沒有道具被精煉！
+1 item has been refined!	1 件道具已精煉！
+%d items have been refined!	%d 件道具已精煉！
+This item (%d: '%s') is not an equipment.	此道具（%d：「%s」）不是裝備。
+This item is not an equipment.	此道具不是裝備。
+%d - void	%d - 空
+You replace previous memo position %d - %s (%d,%d).	你取代了先前的記憶點 %d - %s（%d,%d）。
+Note: you don't have the 'Warp' skill level to use it.	注意：你的「Warp」技能等級不足，無法使用。
+Number of status points changed!	能力點數已變更！
+Number of skill points changed!	技能點數已變更！
+Number of zenys changed!	Zeny 數量已變更！
+Impossible to decrease a stat.	無法降低能力值。
+Impossible to increase a stat.	無法提升能力值。
+Guild level changed.	公會等級已變更。
+The monster/egg name/ID doesn't exist.	怪物／蛋的名稱或 ID 不存在。
+You already have a pet.	你已經擁有寵物了。
+Pet friendly value changed!	寵物親密度已變更！
+Pet friendly is already in the good value.	寵物親密度已經是正確的數值。
+Sorry, but you have no pet.	抱歉，你沒有寵物。
+Pet hungry value changed!	寵物飽食度已變更！
+Pet hungry is already in the good value.	寵物飽食度已經是正確的數值。
+You can now rename your pet.	你現在可以為寵物改名了。
+You can already rename your pet.	你已經可以為寵物改名了。
+This player can now rename his/her pet.	此玩家現在可以為寵物改名了。
+This player can already rename his/her pet.	此玩家已經可以為寵物改名了。
+Sorry, but this player has no pet.	抱歉，此玩家沒有寵物。
+Impossible to change the character's job.	無法變更角色的職業。
+Character's base level can't go any lower.	角色的基本等級已無法再降低。
+Character's job level can't go any lower.	角色的職業等級已無法再降低。
+All players have been kicked!	所有玩家都已被踢出！
+You already have this quest skill.	你已經擁有此任務技能。
+This skill number doesn't exist or isn't a quest skill.	此技能編號不存在，或不是任務技能。
+This skill number doesn't exist.	此技能編號不存在。
+This player has learned the skill.	此玩家已學會該技能。
+This player already has this quest skill.	此玩家已經擁有此任務技能。
+You don't have this quest skill.	你沒有此任務技能。
+This player has forgotten the skill.	此玩家已遺忘該技能。
+This player doesn't have this quest skill.	此玩家沒有此任務技能。
+WARNING: more than 1000 spiritballs can CRASH your server and/or client!	警告：超過 1000 顆氣彈可能會使你的伺服器和／或客戶端當機！
+You already have this number of spiritballs.	你已經擁有這個數量的氣彈。
+'%s' skill points reseted!	「%s」的技能點數已重置！
+'%s' stats points reseted!	「%s」的能力點數已重置！
+'%s' skill and stats points reseted!	「%s」的技能與能力點數已重置！
+Character's number of skill points changed!	角色的技能點數已變更！
+Character's number of status points changed!	角色的能力點數已變更！
+Character's number of zenys changed!	角色的 Zeny 數量已變更！
+Cannot mount a Peco while in disguise.	偽裝時無法騎乘 Peco。
+You can not mount a peco with your job.	你的職業無法騎乘 Peco。
+Unmounted Peco.	已下 Peco。
+This player cannot mount a Peco while in disguise.	此玩家偽裝時無法騎乘 Peco。
+This player mounted a peco.	此玩家已騎乘 Peco。
+This player cannot mount a peco with his/her job.	此玩家的職業無法騎乘 Peco。
+Now, this player no longer has a peco.	此玩家已不再騎乘 Peco。
+%d day	%d 天
+%d days	%d 天
+%s %d hour	%s %d 小時
+%s %d hours	%s %d 小時
+%s %d minute	%s %d 分鐘
+%s %d minutes	%s %d 分鐘
+%s and %d second	%s %d 秒
+%s and %d seconds	%s %d 秒
+Party modification is disabled on this map.	此地圖已停用隊伍修改。
+Guild modification is disabled on this map.	此地圖已停用公會修改。
+Your effect has changed.	你的效果已變更。
+Server time (normal time): %A, %B %d %Y %X.	伺服器時間（一般時間）：%A, %B %d %Y %X。
+Game time: The game is in permanent daylight.	遊戲時間：遊戲處於永久白天。
+Game time: The game is in permanent night.	遊戲時間：遊戲處於永久夜晚。
+Game time: The game is in night for %s.	遊戲時間：遊戲將維持夜晚 %s。
+Game time: After, the game will be in permanent daylight.	遊戲時間：之後，遊戲將處於永久白天。
+Game time: The game is in daylight for %s.	遊戲時間：遊戲將維持白天 %s。
+Game time: After, the game will be in permanent night.	遊戲時間：之後，遊戲將處於永久夜晚。
+Game time: After, the game will be in night for %s.	遊戲時間：之後，遊戲將維持夜晚 %s。
+Game time: A day cycle has a normal duration of %s.	遊戲時間：一個晝夜循環的正常長度為 %s。
+Game time: After, the game will be in daylight for %s.	遊戲時間：之後，遊戲將維持白天 %s。
+%d monster(s) summoned!	已召喚 %d 隻怪物！
+You can now kill anybody	你現在可以殺死任何人
+You are now killable by anyone	你現在可以被任何人殺死
+Map skills are off	地圖技能已關閉
+Map skills are on	地圖技能已開啟
+Server Uptime: %ld days, %ld hours, %ld minutes, %ld seconds.	伺服器運行時間：%ld 天 %ld 小時 %ld 分鐘 %ld 秒。
+Your GM level doesn't authorize you to do this action.	你的 GM 等級不允許你執行這個操作。
+You are not authorized to warp to this map.	你沒有權限傳送到這張地圖。
+You are not authorized to warp from your current map.	你沒有權限從目前的地圖傳送。
+You are not authorized to warp to your save map.	你沒有權限傳送到你的儲存點地圖。
+You have already opened your storage. Close it first.	你已經開啟了倉庫，請先關閉。
+You have already opened your guild storage. Close it first.	你已經開啟了公會倉庫，請先關閉。
+You are not in a guild.	你不在公會中。
+You are not authorized to memo this map.	你沒有權限在這張地圖設定記憶點。
+GM command configuration reloaded.	GM 指令設定已重新載入。
+Battle configuration reloaded.	戰鬥設定已重新載入。
+Status database reloaded.	狀態資料庫已重新載入。
+Player database reloaded.	玩家資料庫已重新載入。
+Sent packet 0x%x (%d)	已送出封包 0x%x（%d）
+Invalid packet	無效的封包
+This item cannot be traded.	此道具無法交易。
+Script could not be loaded.	無法載入腳本。
+Script loaded.	腳本已載入。
+This item cannot be dropped.	此道具無法丟棄。
+This item cannot be stored.	此道具無法存放。
+%s has bought your item(s).	%s 購買了你的道具。
+Some of your items cannot be vended and were removed from the shop.	你有部分道具無法販售，已從商店中移除。
+'%s' designated maps reseted!	「%s」的指定地圖已重置！
+Reloaded the Message of the Day.	已重新載入每日訊息。
+Displaying first %d out of %d matches	顯示前 %d 筆結果（共 %d 筆）
+You can't drop items on this map	你無法在這張地圖丟棄道具
+You can't trade on this map	你無法在這張地圖交易
+Commands available:	可用的指令：
+%d commands found.	找到 %d 個指令。
+No commands found.	找不到指令。
+You can't open shop on this map	你無法在這張地圖開設商店
+Usage: @request <petition/message to online GMs>.	用法：@request <給線上 GM 的請求／訊息>。
+(@request): %s	（@request）：%s
+@request sent.	@request 已送出。
+Invalid name.	名稱無效。
+You can't create chat rooms on this map	你無法在這張地圖建立聊天室
+You need to be a party leader to use this command.	你必須是隊長才能使用這個指令。
+Target character must be online and be in your party.	目標角色必須在線並且在你的隊伍中。
+Leadership transferred.	隊長已移交。
+You've become the party leader.	你已成為隊長。
+There's been no change in the setting.	設定沒有任何變更。
+Killer state reset	殺手狀態已重置
+You are no longer killable	你已不能再被殺死
+The player is now killable	該玩家現在可以被殺死
+The player is no longer killable	該玩家已不能再被殺死
+Weather effects will dispell on warp/refresh	天氣效果會在傳送／重新整理時消失
+None Taken	未占領
+One Castle	一座城堡
+Two Castles	兩座城堡
+Three Castles	三座城堡
+Four Castles	四座城堡
+Five Castles	五座城堡
+Six Castles	六座城堡
+Seven Castles	七座城堡
+Eight Castles	八座城堡
+Nine Castles	九座城堡
+Ten Castles	十座城堡
+Eleven Castles	十一座城堡
+Twelve Castles	十二座城堡
+Thirteen Castles	十三座城堡
+Fourteen Castles	十四座城堡
+Fifteen Castles	十五座城堡
+Sixteen Castles	十六座城堡
+Seventeen Castles	十七座城堡
+Eighteen Castles	十八座城堡
+Nineteen Castles	十九座城堡
+Twenty Castles	二十座城堡
+Twenty One Castles	二十一座城堡
+Twenty Two Castles	二十二座城堡
+Twenty Three Castles	二十三座城堡
+Total Domination	全面統治
+Super player:%d	超級玩家：%d
+Super player+:%d	超級玩家+：%d
+Mediator:%d	仲裁者：%d
+Sub-GM:%d	副 GM：%d
+Sub-GM+:%d	副 GM+：%d
+GM:%d	GM：%d
+GM Chief:%d	GM 主管：%d
+Administrator:%d	管理員：%d
+| Party: '%s'	| 隊伍：「%s」
+| Guild: '%s'	| 公會：「%s」
+| L:%d/%d | Job: %s	| 等級：%d/%d | 職業：%s
+| Location: %s %d %d	| 位置：%s %d %d
+Duel: You can't use @invite. You aren't a duelist.	決鬥：你無法使用 @invite，你不是決鬥者。
+Duel: The limit of players has been reached.	決鬥：已達玩家人數上限。
+Duel: Player name not found.	決鬥：找不到玩家名稱。
+Duel: The Player is in the duel already.	決鬥：該玩家已在決鬥中。
+Duel: Invitation has been sent.	決鬥：已送出邀請。
+Duel: You can't use @duel without @reject.	決鬥：未使用 @reject 前，你無法使用 @duel。
+Duel: You can take part in duel once per %d minutes.	決鬥：你每 %d 分鐘只能參加一次決鬥。
+Duel: Invalid value.	決鬥：數值無效。
+Duel: You can't use @leave. You aren't a duelist.	決鬥：你無法使用 @leave，你不是決鬥者。
+Duel: You've left the duel.	決鬥：你已離開決鬥。
+Duel: You can't use @accept without a duel invitation.	決鬥：沒有決鬥邀請時，你無法使用 @accept。
+Duel: The duel invitation has been accepted.	決鬥：已接受決鬥邀請。
+Duel: You can't use @reject without a duel invitation.	決鬥：沒有決鬥邀請時，你無法使用 @reject。
+Duel: The duel invitation has been rejected.	決鬥：已拒絕決鬥邀請。
+Duel: You can't invite %s because he/she isn't on the same map.	決鬥：你無法邀請 %s，因為對方不在同一張地圖。
+ -- Duels: %d/%d, Members: %d/%d, Max players: %d --	 -- 決鬥：%d/%d，成員：%d/%d，最多玩家：%d --
+ -- Duels: %d/%d, Members: %d/%d --	 -- 決鬥：%d/%d，成員：%d/%d --
+ -- Duel has been created (Use @invite/@leave) --	 -- 決鬥已建立（使用 @invite/@leave）--
+ -- Player %s invites %s to duel --	 -- 玩家 %s 邀請 %s 進行決鬥 --
+Blue -- Player %s invites you to PVP duel (Use @accept/@reject) --	Blue -- 玩家 %s 邀請你進行 PVP 決鬥（使用 @accept/@reject）--
+ <- Player %s has left the duel --	 <- 玩家 %s 已離開決鬥 --
+ -> Player %s has accepted the duel --	 -> 玩家 %s 已接受決鬥 --
+ -- Player %s has rejected the duel --	 -- 玩家 %s 已拒絕決鬥 --
+Main chat has been activated.	主頻道已啟用。
+Main chat already activated.	主頻道已經是啟用狀態。
+Main chat has been disabled.	主頻道已停用。
+Main chat already disabled.	主頻道已經是停用狀態。
+Main chat is currently enabled. Usage: @main <on|off>, @main <message>.	主頻道目前為啟用。用法：@main <on|off>、@main <訊息>。
+Main chat is currently disabled. Usage: @main <on|off>, @main <message>.	主頻道目前為停用。用法：@main <on|off>、@main <訊息>。
+You cannot use Main chat while muted.	禁言期間無法使用主頻道。
+You should enable main chat with "@main on" command.	你應該先使用「@main on」指令啟用主頻道。
+Autorejecting is activated.	自動拒絕已啟動。
+Autorejecting is deactivated.	自動拒絕已關閉。
+You request has been rejected by autoreject option.	你的請求已被自動拒絕選項拒絕。
+Autorejected trade request from %s.	已自動拒絕來自 %s 的交易請求。
+Autorejected party invite from %s.	已自動拒絕來自 %s 的隊伍邀請。
+Autorejected guild invite from %s.	已自動拒絕來自 %s 的公會邀請。
+Autorejected alliance request from %s.	已自動拒絕來自 %s 的同盟請求。
+Autorejected opposition request from %s.	已自動拒絕來自 %s 的敵對請求。
+Autorejected friend request from %s.	已自動拒絕來自 %s 的好友請求。
+Usage: @jailfor <time> <character name>	用法：@jailfor <時間> <角色名稱>
+You have been jailed for %d years, %d months, %d days, %d hours and %d minutes	你已被監禁 %d 年 %d 個月 %d 天 %d 小時 %d 分鐘
+%s in jail for %d years, %d months, %d days, %d hours and %d minutes	%s 被監禁 %d 年 %d 個月 %d 天 %d 小時 %d 分鐘
+You already have a homunculus	你已經擁有生命體了
+Night Mode is already active	夜晚模式已經是啟動狀態
+Your account time limit is: %d-%m-%Y %H:%M:%S.	你的帳號時限為：%d-%m-%Y %H:%M:%S。
+Day Mode is activated	白天模式已啟動
+Night Mode is activated	夜晚模式已啟動
+Guardian Angel, can you hear my voice? ^^;	守護天使，你聽得見我的聲音嗎？^^;
+My name is %s, and I'm a Super Novice~	我的名字是 %s，我是 Super Novice~
+Please help me~ T.T	請幫幫我~ T.T
+This player has been banned for %d minute(s).	此玩家已被封鎖 %d 分鐘。
+This player hasn't been banned (Ban option is disabled).	此玩家未被封鎖（封鎖選項已停用）。
+You have no messages.	你沒有任何訊息。
+%d - From : %s (New - Priority)	%d - 寄件者：%s（新 - 重要）
+%d - From : %s (New)	%d - 寄件者：%s（新）
+%d - From : %s	%d - 寄件者：%s
+You have %d new messages.	你有 %d 封新訊息。
+You have %d unread priority messages.	你有 %d 封未讀的重要訊息。
+You have no new messages.	你沒有新訊息。
+Message not found.	找不到訊息。
+Reading message from %s.	正在閱讀來自 %s 的訊息。
+Cannot delete unread priority mail.	無法刪除未讀的重要郵件。
+You have received new mail, use @listmail before deleting.	你收到了新郵件，刪除前請先使用 @listmail。
+Message deleted.	訊息已刪除。
+You must wait 10 minutes before sending another message.	你必須等待 10 分鐘才能再傳送訊息。
+Access Denied.	拒絕存取。
+Character does not exist.	角色不存在。
+Mail has been sent.	郵件已送出。
+You have new mail.	你有新郵件。
+Possible use of BOT (99%% of chance) or modified client by '%s' (account: %d, char_id: %d). This player ask your name when you are hidden.	「%s」（帳號：%d，角色 ID：%d）可能使用 BOT（機率 99%%）或修改過的客戶端。此玩家在你隱身時查詢了你的名字。
+Character '%s' (account: %d) is trying to use a bot (it tries to detect a fake player).	角色「%s」（帳號：%d）正嘗試使用 BOT（它試圖偵測假玩家）。
+Character '%s' (account: %d) is trying to use a bot (it tries to detect a fake mob).	角色「%s」（帳號：%d）正嘗試使用 BOT（它試圖偵測假怪物）。
+Hack on trade: character '%s' (account: %d) try to trade more items that he has.	交易作弊：角色「%s」（帳號：%d）試圖交易超過所持數量的道具。
+This player has %d of a kind of item (id: %d), and tried to trade %d of them.	此玩家擁有某種道具 %d 個（ID：%d），卻試圖交易 %d 個。
+This player has been definitivly blocked.	此玩家已被永久封鎖。
+'%s' won %s's %s (chance: %0.02f%%)	「%s」贏得了 %s 的 %s（機率：%0.02f%%）
+'%s' stole %s's %s (chance: %0.02f%%)	「%s」偷走了 %s 的 %s（機率：%0.02f%%）
+(Automessage has been sent)	（已送出自動訊息）
+Away [AT] - "%s"	離開 [AT] -「%s」
+Away - "%s"	離開 -「%s」
+Away automessage has been activated.	離開自動訊息已啟用。
+Away automessage has been disabled.	離開自動訊息已停用。
+Usage: @away,@aw <message>. Enter empty message for disable it.	用法：@away,@aw <訊息>。輸入空白訊息即可停用。
+You should be vending to use @autotrade.	你必須正在販售才能使用 @autotrade。
+Wedding	婚禮
+Christmas	聖誕節
+Unknown Job	未知職業
+To use one command, type it inside the message window where you usually type to chat.	要使用指令，請在平常輸入聊天的訊息視窗中輸入。
+@h/@help - display this help guide.	@h/@help - 顯示這份說明。
+@h2/@help2 - displays the second help guide.	@h2/@help2 - 顯示第二份說明。
+--- MESSAGE CMD ---	--- 訊息指令 ---
+@main [on|off|message] - Turns on or off global chat (@main must be on to see global chat messages)	@main [on|off|訊息] - 開啟或關閉全頻聊天（必須開啟 @main 才能看到全頻訊息）
+@noask - Auto rejects Deals/Invites	@noask - 自動拒絕交易／邀請
+@playtime - Time played today and the time left before the daily play-time limit.	@playtime - 今天的遊玩時間，以及距離每日遊玩時間上限的剩餘時間。
+@buyplaytime <minutes> - Buy back played minutes for zeny (the price grows with your base level).	@buyplaytime <分鐘> - 用 Zeny 買回已用的遊玩分鐘（價格隨基本等級提高）。
+@autopay on|off - Pay every minute you play in zeny instead of using up the daily play-time limit.	@autopay on|off - 每遊玩一分鐘就用 Zeny 支付，而不消耗每日遊玩時間上限。
+@gmotd - Broadcasts the Message of The Day file to all players.	@gmotd - 向所有玩家廣播每日訊息檔案。
+@me <message> - Displays normal text as a message in this format: *name message* (like /me in mIRC)	@me <訊息> - 以 *名字 訊息* 的格式顯示一般文字（如同 mIRC 的 /me）
+@fakename [Name] - Changes your name to your choice temporarly.	@fakename [名字] - 暫時把你的名字改成你選的名字。
+@npctalk [NPC Name],[Message] - Forces a NPC to display a message in normal chat.	@npctalk [NPC 名稱],[訊息] - 強制 NPC 在一般聊天中說出訊息。
+/b/@broadcast <message> - Broadcasts a GM message with name of the GM (in yellow)	/b/@broadcast <訊息> - 廣播帶有 GM 名字的 GM 訊息（黃色）
+/nb <message>/@kami <message> - Broadcasts a GM message without name of the GM (in yellow)	/nb <訊息>/@kami <訊息> - 廣播不帶 GM 名字的 GM 訊息（黃色）
+@kamib <message> - Broadcasts a GM message without name of the GM (in blue)	@kamib <訊息> - 廣播不帶 GM 名字的 GM 訊息（藍色）
+/lb/@localbroadcast <message> - Broadcasts a GM message with name of the GM (in yellow) ONLY on your map	/lb/@localbroadcast <訊息> - 只在你的地圖廣播帶有 GM 名字的 GM 訊息（黃色）
+/nlb <message> - Broadcasts a GM message without name of the GM (in yellow) ONLY on your map	/nlb <訊息> - 只在你的地圖廣播不帶 GM 名字的 GM 訊息（黃色）
+--- INFORMATION CMD ---	--- 資訊指令 ---
+@commands - Displays a list of commands that you can use.	@commands - 顯示你可以使用的指令列表。
+@rates - Displays the server's current rates.	@rates - 顯示伺服器目前的倍率。
+@uptime - Displays how long the server has been online.	@uptime - 顯示伺服器已經運行多久。
+@showdelay - Shows/Hides the "there is a delay after this skill" message.	@showdelay - 顯示／隱藏「此技能後有延遲」訊息。
+@mobinfo/@monsterinfo/@mi [Mob ID|Part of monster name] - Shows Monster Info (rates, stats, drops, MVP stuff)	@mobinfo/@monsterinfo/@mi [怪物 ID|部分怪物名稱] - 顯示怪物資訊（倍率、能力值、掉落物、MVP 資料）
+@iteminfo/@ii [Item ID|Part of item name] - Shows Item info (type, price, etc)	@iteminfo/@ii [道具 ID|部分道具名稱] - 顯示道具資訊（類型、價格等）
+@whodrops [Item ID|Part of item name] - Shows who drops an item (mobs with highest drop rates)	@whodrops [道具 ID|部分道具名稱] - 顯示誰會掉落該道具（掉落率最高的怪物）
+@version - Displays SVN version of the server	@version - 顯示伺服器的 SVN 版本
+@email <actual@email> <new@email> - to change your e-mail (characters protection)	@email <目前@email> <新@email> - 變更你的電子郵件（角色保護）
+@where [char name] - Tells you the location of a character	@where [角色名稱] - 告訴你某個角色的位置
+@time/@date/@server_date/@serverdate/@server_time/@servertime - Display the date/time of the server	@time/@date/@server_date/@serverdate/@server_time/@servertime - 顯示伺服器的日期／時間
+@showexp - Displays/Hides Experience gained.	@showexp - 顯示／隱藏獲得的經驗值。
+@showzeny - Displays/Hides Zeny gained.	@showzeny - 顯示／隱藏獲得的 Zeny。
+@mobsearch [Mob ID|Monster Name] - Shows the location of a certain mob on the current map.	@mobsearch [怪物 ID|怪物名稱] - 顯示目前地圖上某種怪物的位置。
+@who/@whois/@w [match_text] - Display a listing of who is online and their party/guild.	@who/@whois/@w [比對文字] - 列出線上玩家及其隊伍／公會。
+@who2 [match_text] - Display a listing of who is online and their job.	@who2 [比對文字] - 列出線上玩家及其職業。
+@who3 [match_text] - Display a listing of who is online and where.	@who3 [比對文字] - 列出線上玩家及其所在位置。
+@whomap/@whomap2/@whomap3 [map] - like @who/@who2/@who3 but only for specifical map.	@whomap/@whomap2/@whomap3 [地圖] - 與 @who/@who2/@who3 相同，但只針對指定地圖。
+@whogm [match_text] - Like @who+@who2+who3, but only for GM.	@whogm [比對文字] - 與 @who+@who2+who3 相同，但只顯示 GM。
+@charcartlist <char name> - Displays all items of a player's cart.	@charcartlist <角色名稱> - 顯示玩家手推車中的所有道具。
+@guildspy <guild_name/id> - You will receive all messages of the guild channel (Chat logging must be enabled)	@guildspy <公會名稱/ID> - 你會收到該公會頻道的所有訊息（必須啟用聊天記錄）
+@partyspy <party_name/id> - You will receive all messages of the party channel (Chat logging must be enabled)	@partyspy <隊伍名稱/ID> - 你會收到該隊伍頻道的所有訊息（必須啟用聊天記錄）
+@whobot - Players online over a minute who send more than 1 tick/s (a client ticks every few seconds, OpenKore 10/s).	@whobot - 在線超過一分鐘且每秒送出超過 1 次 tick 的玩家（客戶端每幾秒 tick 一次，OpenKore 每秒 10 次）。
+@mapinfo [<0-3> [map]] - Give information about a map (general info +: 0: no more, 1: players, 2: NPC, 3: shops/chat).	@mapinfo [<0-3> [地圖]] - 顯示地圖資訊（一般資訊 +：0：無，1：玩家，2：NPC，3：商店／聊天室）。
+--- CHANGE GM STATE CMD ---	--- 變更 GM 狀態指令 ---
+@die - Kills yourself	@die - 讓自己死亡
+@go <number/city_name> - Warps you to a city.	@go <編號/城市名稱> - 把你傳送到某座城市。
+/shift/@jumpto/@warpto/@goto <char name> - Warps you to selected character	/shift/@jumpto/@warpto/@goto <角色名稱> - 把你傳送到指定角色身邊
+@follow <char_name> - follow a player	@follow <角色名稱> - 跟隨某位玩家
+@mountpeco - Give/remove you a peco (Class is required, but not skill)	@mountpeco - 給你／移除 Peco（需要職業，不需要技能）
+@disguise <monster_name_or_monster_ID> - Change your appearence to other players to a mob.	@disguise <怪物名稱或怪物 ID> - 讓其他玩家看到你變成怪物的樣子。
+@undisguise - Restore your normal appearance.	@undisguise - 恢復你的正常外觀。
+@model <hair ID: 0-17> <hair color: 0-8> <clothes color: 0-4> - Changes your characters appearence.	@model <髮型 ID：0-17> <髮色：0-8> <衣服顏色：0-4> - 變更角色外觀。
+@size <1-3> Changes your size (1-Smallest 2-Biggest 3-Normal)	@size <1-3> 變更你的體型（1-最小 2-最大 3-正常）
+/hide/@hide - Makes you character invisible (GM invisibility). Type /hide or@hide again become visible.	/hide/@hide - 讓你的角色隱形（GM 隱身）。再輸入一次 /hide 或 @hide 即可現身。
+@save - Sets respawn point to current spot	@save - 把重生點設在目前位置
+@load/@return - Warps you to your save point	@load/@return - 把你傳送到儲存點
+/mm//mapmove/@warp/@rura/@mapmove <mapname> <x> <y> - Warps you to the selected position	/mm//mapmove/@warp/@rura/@mapmove <地圖名稱> <x> <y> - 把你傳送到指定位置
+@jump [x [y]]- Randomly warps you like a flywing.	@jump [x [y]]- 像 Fly Wing 一樣隨機傳送你。
+@job/@jobchange <job ID> - Changes your job	@job/@jobchange <職業 ID> - 變更你的職業
+ ---- Baby Classes ----	 ---- 寶寶職業 ----
+@heal [<HP> <SP>] - Heals the desired amount of HP and SP. No value specified will do a full heal.	@heal [<HP> <SP>] - 恢復指定數量的 HP 和 SP。未指定數值時完全恢復。
+@option <param1> <param2> <param3> - Adds different visual effects on or around your character	@option <參數1> <參數2> <參數3> - 在你的角色身上或周圍加上不同的視覺效果
+@dye/@ccolor <clothes color: 0-4> - Changes your characters appearence (only clothes color).	@dye/@ccolor <衣服顏色：0-4> - 變更角色外觀（只改衣服顏色）。
+@hairstyle/@hstyle <hair ID: 0-17> - Changes your characters appearence (only hair style).	@hairstyle/@hstyle <髮型 ID：0-17> - 變更角色外觀（只改髮型）。
+@haircolor/@hcolor <hair color: 0-8> - Changes your characters appearence (only hair color).	@haircolor/@hcolor <髮色：0-8> - 變更角色外觀（只改髮色）。
+@speed <1-1000> - Changes you walking speed. 1 being the fastest and 1000 the slowest. Default 150.	@speed <1-1000> - 變更你的移動速度。1 最快，1000 最慢。預設 150。
+@effect <effect_id> [flag] - Give an efect to your character.	@effect <效果 ID> [flag] - 給你的角色一個效果。
+@dropall - throws all your possession on the ground	@dropall - 把你身上所有東西丟到地上
+@storeall - puts all your possessions in storage	@storeall - 把你身上所有東西放進倉庫
+@killable - make your character killable	@killable - 讓你的角色可以被殺死
+@memo [memo_position] - set/change a memo location (no position: display memo points).	@memo [記憶點位置] - 設定／變更記憶點（不指定位置：顯示記憶點）。
+@spiritball <number: 1-1000> - Gives you "spirit spheres" like from the skill "Call Spirits"	@spiritball <數量：1-1000> - 給你像「Call Spirits」技能一樣的「氣彈」
+\t(If the number you use is > 1000, your server may become instable or crash)	\t（如果數量 > 1000，伺服器可能會不穩定或當機）
+@questskill <#> - Gives you the specified quest skill	@questskill <#> - 給你指定的任務技能
+@lostskill <#> - Takes away the specified quest skill from you	@lostskill <#> - 移除你指定的任務技能
+@skillid <name> - look up a skill by name	@skillid <名稱> - 依名稱查詢技能
+@useskill <skillid> <skillv> <target> - use a skill on target	@useskill <技能 ID> <技能等級> <目標> - 對目標使用技能
+ @marry <player1>,<player2> - marry two players	 @marry <玩家1>,<玩家2> - 讓兩名玩家結婚
+ @divorce <player>  - divorces the two players (you need just one name of them)	 @divorce <玩家>  - 讓兩名玩家離婚（只需其中一人的名字）
+@alive - Revives yourself from death	@alive - 讓自己從死亡中復活
+@lvup/@blevel/@baselvlup <number of levels> - Raises your base level the desired number of levels. The max is 255 (User Defined).	@lvup/@blevel/@baselvlup <等級數> - 將你的基本等級提升指定的等級數。上限為 255（可自訂）。
+@joblvup/@jlevel/@joblvlup <number of levels> -Raises your job level the desired number of levels. The max is 50 For Basic Classes. For Super Novice and Advanced Classes it is 70.	@joblvup/@jlevel/@joblvlup <等級數> - 將你的職業等級提升指定的等級數。一般職業上限為 50，Super Novice 與進階職業為 70。
+@allskill/@allskills/@skillall/@skillsall - Give you all skills.	@allskill/@allskills/@skillall/@skillsall - 給你所有技能。
+@stpoint <number of points> - Gives you the desired number of stat points.	@stpoint <點數> - 給你指定數量的能力點數。
+@skpoint <number of points> - Gives you the desired number of skill points.	@skpoint <點數> - 給你指定數量的技能點數。
+@zeny <amount> - Gives you desired amount of Zeny.	@zeny <數量> - 給你指定數量的 Zeny。
+@str,@agi,@vit,@int,@dex,@luk <amount> - Adds desired amount to any stat. For example "@str 10" raises your str by 10	@str,@agi,@vit,@int,@dex,@luk <數量> - 為任一能力值增加指定數量。例如「@str 10」會讓 str 增加 10
+@statall/@statsall/@allstats/@allstat [value] - Adds value in all stats (maximum if no value).	@statall/@statsall/@allstats/@allstat [數值] - 為所有能力值增加數值（未指定則加到上限）。
+ @addwarp <map name> <x coord> <y coord>	 @addwarp <地圖名稱> <x 座標> <y 座標>
+--- MONSTERS CMD ---	--- 怪物指令 ---
+@killmonster2 - kill all monsters of your map (without drops)	@killmonster2 - 消滅你所在地圖的所有怪物（不掉落道具）
+/monster <monster_name> - Spawns 1 of the desired monster.	/monster <怪物名稱> - 生成 1 隻指定的怪物。
+@spawn/@monster/@summon <monster_name_or_monster_ID> [<number to spawn> [<desired_monster_name> [<x coord> [<y coord>]]]]	@spawn/@monster/@summon <怪物名稱或怪物 ID> [<生成數量> [<自訂怪物名稱> [<x 座標> [<y 座標>]]]]
+@monster2 <desired_monster_name> <monster_name_or_monster_ID> [<number to spawn> [<x coord> [<y coord>]]]	@monster2 <自訂怪物名稱> <怪物名稱或怪物 ID> [<生成數量> [<x 座標> [<y 座標>]]]
+@spawn/@monster/@summon/@monster2 "desired monster name" <monster_name_or_monster_ID> [<number to spawn> [<x coord> [<y coord>]]]	@spawn/@monster/@summon/@monster2 "自訂怪物名稱" <怪物名稱或怪物 ID> [<生成數量> [<x 座標> [<y 座標>]]]
+@spawn/@monster/@summon/@monster2 <monster_name_or_monster_ID> "desired monster name" [<number to spawn> [<x coord> [<y coord>]]]	@spawn/@monster/@summon/@monster2 <怪物名稱或怪物 ID> "自訂怪物名稱" [<生成數量> [<x 座標> [<y 座標>]]]
+\tSpawns the desired monster with any desired name.	\t以任意自訂名稱生成指定的怪物。
+@monstersmall [Mob ID|Mob Name] - Spawns a smaller version of a monster.	@monstersmall [怪物 ID|怪物名稱] - 生成較小的怪物。
+@monsterbig [Mob ID|Mob Name] - Spawns a larger version of a monster.	@monsterbig [怪物 ID|怪物名稱] - 生成較大的怪物。
+@killmonster [map] - kill all monsters of the map (they drop)	@killmonster [地圖] - 消滅該地圖的所有怪物（會掉落道具）
+--- MISC CMD ---	--- 其他指令 ---
+@autoloot [on|off|#] - Makes items go straight into your inventory.	@autoloot [on|off|#] - 讓道具直接進入你的背包。
+@autotrade/@at - Allows you to vend while you are offline.	@autotrade/@at - 讓你離線時也能繼續販售。
+@changegm [Player Name] - Changes the leader of your guild (You must be guild leader)	@changegm [玩家名稱] - 變更你的公會會長（你必須是公會會長）
+@changeleader [Player Name] - Changes the leader of your party (You must be party leader)	@changeleader [玩家名稱] - 變更你的隊長（你必須是隊長）
+@request [Message] - Sends a message to all connected GMs (via the gm whisper system)	@request [訊息] - 傳送訊息給所有在線的 GM（透過 GM 密語系統）
+@sound [Path way to file in Data or GRF file] - Plays a sound from the data or grf file located on the client.	@sound [Data 或 GRF 檔案中的檔案路徑] - 播放客戶端 data 或 grf 檔案中的音效。
+@clone [Player Name] - Spawns a supportive clone of the given player.	@clone [玩家名稱] - 生成該玩家的輔助型分身。
+@slaveclone [Player Name] - Spawns a supportive clone of the given player that follows the creator around.	@slaveclone [玩家名稱] - 生成會跟隨建立者的該玩家輔助型分身。
+@evilclone [Player Name] - Spawns an agressive clone of the given player.	@evilclone [玩家名稱] - 生成該玩家的攻擊型分身。
+@changesex - Changes your gender.	@changesex - 變更你的性別。
+--- DUEL CMD ---	--- 決鬥指令 ---
+@duel - Starts a duel.	@duel - 開始決鬥。
+@invite - Invites a player to a duel.	@invite - 邀請玩家參加決鬥。
+@accept - Accepts an invitation to a duel.	@accept - 接受決鬥邀請。
+@reject - Rejects an invitation to a duel.	@reject - 拒絕決鬥邀請。
+@leave - Leaves a duel.	@leave - 離開決鬥。
+@exp - Displays current levels and % progress	@exp - 顯示目前等級與進度（% progress）
+--- MAIL SYSTEM --- (SQL Only) (Must be enabled)	--- 郵件系統 ---（僅 SQL）（必須啟用）
+@checkmail - Check # of messages.	@checkmail - 查看訊息數量。
+@listmail - List all messages.	@listmail - 列出所有訊息。
+@listnewmail - List only new mail.	@listnewmail - 只列出新郵件。
+@readmail - Read a message.	@readmail - 閱讀訊息。
+@sendmail - Send mail.	@sendmail - 傳送郵件。
+deletemail - Deletes a message.	deletemail - 刪除訊息。
+@sendprioritymail - Sends priority mail (cannot be deleted until read)	@sendprioritymail - 傳送重要郵件（閱讀前無法刪除）
+--- ITEMS CMD ---	--- 道具指令 ---
+@storage - Opens storage	@storage - 開啟倉庫
+@itemreset - Remove all your items.	@itemreset - 移除你所有的道具。
+@gstorage - Opens guild storage	@gstorage - 開啟公會倉庫
+@itemcheck - Check your items with authorised items.	@itemcheck - 以允許的道具清單檢查你的道具。
+@idsearch <part_of_item_name> - Search all items that name have part_of_item_name	@idsearch <部分道具名稱> - 搜尋名稱包含該文字的所有道具
+@refine <equip position> <+/- amount>	@refine <裝備位置> <+/- 數量>
+@produce <equip name or equip ID> <element> <# of very's>	@produce <裝備名稱或裝備 ID> <屬性> <very 的數量>
+\tElement: 0=None 1=Ice 2=Earth 3=Fire 4=Wind	\t屬性：0=無 1=水 2=地 3=火 4=風
+\tYou can add up to 3 Star Crumbs and 1 element	\t最多可加入 3 個 Star Crumb 與 1 個屬性
+@repairall - Repair all items of your inventory	@repairall - 修理背包中所有道具
+/item <item_name> - Gives you 1 of the desired item.	/item <道具名稱> - 給你 1 個指定的道具。
+@item <item name or ID> <quantity> - Gives you the desired item.	@item <道具名稱或 ID> <數量> - 給你指定的道具。
+@item2 <item name or ID> <quantity> <identified_flag> <refine> <broken_flag> <Card1> <Card2> <Card3> <Card4> - Gives you the desired item.	@item2 <道具名稱或 ID> <數量> <鑑定旗標> <精煉> <損壞旗標> <Card1> <Card2> <Card3> <Card4> - 給你指定的道具。
+--- PVP CMD ---	--- PVP 指令 ---
+@pvpon - Turns pvp on on the current map	@pvpon - 在目前地圖開啟 PvP
+@pvpoff - Turns pvp off on the current map	@pvpoff - 在目前地圖關閉 PvP
+@gvgon/@gpvpon - Turns gvg on on the current map	@gvgon/@gpvpon - 在目前地圖開啟 GvG
+@gvgoff/@gpvpoff - Turns gvg off on the current map	@gvgoff/@gpvpoff - 在目前地圖關閉 GvG
+@agitstart - Starts War of Emperium	@agitstart - 開始 War of Emperium
+@agitend - End War of Emperium	@agitend - 結束 War of Emperium
+--- GROUPS CMD ---	--- 團體指令 ---
+@party <party_name> - Create a party.	@party <隊伍名稱> - 建立隊伍。
+@guild <guild_name> - Create a guild.	@guild <公會名稱> - 建立公會。
+@guildlvup/@guildlvlup <# of levels> - Raise Guild by desired number of levels	@guildlvup/@guildlvlup <等級數> - 將公會提升指定的等級數
+@guildrecall <guild_name/id> - Warps all online characters of a guild to you.	@guildrecall <公會名稱/ID> - 把公會所有在線角色傳送到你身邊。
+@partyrecall <party_name/id> - Warps all online characters of a party to you.	@partyrecall <隊伍名稱/ID> - 把隊伍所有在線角色傳送到你身邊。
+--- PETS CMD ---	--- 寵物指令 ---
+@petrename - Re-enable pet rename	@petrename - 重新允許寵物改名
+@pettalk [Message] - Makes your pet say a message.	@pettalk [訊息] - 讓你的寵物說話。
+@petfriendly <#> - Set pet friendly amount (0-1000) 1000 = Max	@petfriendly <#> - 設定寵物親密度（0-1000）1000 = 最高
+@pethungry <#> - Set pet hungry amount (0-100) 100 = Max	@pethungry <#> - 設定寵物飽食度（0-100）100 = 最高
+@hatch - Create a pet from your inventory eggs list.	@hatch - 從背包中的寵物蛋孵化寵物。
+@makeegg <pet_id> - Gives pet egg for monster number in pet DB	@makeegg <寵物 ID> - 給你寵物資料庫中該怪物編號的寵物蛋
+--- REMOTE CHAR CMD ---	--- 遠端角色指令 ---
+@kick <char name> - Kicks specified character off the server	@kick <角色名稱> - 把指定角色踢出伺服器
+@charkillable <char name> - make another character killable	@charkillable <角色名稱> - 讓另一個角色可以被殺死
+@unjail/@discharge <char name> - Discharges specified character/prisoner	@unjail/@discharge <角色名稱> - 釋放指定的角色／囚犯
+@kill <char name> - Kills specified character.	@kill <角色名稱> - 殺死指定的角色。
+@chardropall <char name> - throws all a chars possession on the ground	@chardropall <角色名稱> - 把該角色身上所有東西丟到地上
+@charstoreall <char name> - puts all of anothers charactes possessions in storage	@charstoreall <角色名稱> - 把另一個角色身上所有東西放進倉庫
+/recall/@recall <char name> - Warps target character to you.	/recall/@recall <角色名稱> - 把目標角色傳送到你身邊。
+@revive <char name> - Revives target character.	@revive <角色名稱> - 復活目標角色。
+@charblock/@block <char name> - Blocks definitively a account	@charblock/@block <角色名稱> - 永久封鎖帳號
+@charunblock/@unblock <char name> - Unblocks a account	@charunblock/@unblock <角色名稱> - 解除封鎖帳號
+@charban/@ban/@banish/@charbanish <time> <name> - Ban temporarily a account	@charban/@ban/@banish/@charbanish <時間> <名稱> - 暫時封鎖帳號
+\ttime usage: adjustment (+/- value) and element (y/a, m, d/j, h, mn, s)	\t時間用法：調整（+/- 數值）與單位（y/a、m、d/j、h、mn、s）
+\tExample: @ban +1m-2mn1s-6y testplayer	\t範例：@ban +1m-2mn1s-6y testplayer
+@charunban/@unban/@unbanish/@charunbanish <name> - Unban a account	@charunban/@unban/@unbanish/@charunbanish <名稱> - 解除帳號的暫時封鎖
+@jail <char name> - Sends specified character in jails	@jail <角色名稱> - 把指定角色送進監獄
+@trade <char name> - Open a trade window with a another player	@trade <角色名稱> - 與另一名玩家開啟交易視窗
+@recallall - Warps every character online to you.	@recallall - 把所有在線角色傳送到你身邊。
+@doom - Kills all NON GM chars on the server.	@doom - 殺死伺服器上所有非 GM 角色。
+@doommap - Kills all non GM characters on the map.	@doommap - 殺死地圖上所有非 GM 角色。
+@raise - Resurrects all characters on the server.	@raise - 復活伺服器上所有角色。
+@raisemap - Resurrects all characters on the map.	@raisemap - 復活地圖上所有角色。
+--- ENVIRONMENT CMD ---	--- 環境指令 ---
+@night - Uses @option 00 16 00 on all characters. All characters are in darkness.	@night - 對所有角色使用 @option 00 16 00，所有角色陷入黑暗。
+@day - Uses @option 00 00 00 on all characters.	@day - 對所有角色使用 @option 00 00 00。
+@skillon - turn skills on for a map	@skillon - 開啟地圖的技能
+@skilloff - turn skills on for a map	@skilloff - 關閉地圖的技能
+@rain - Makes all maps to have the rain weather effect.	@rain - 讓所有地圖出現下雨的天氣效果。
+@snow - Makes all maps to have the snow weather effect.	@snow - 讓所有地圖出現下雪的天氣效果。
+@clouds - Makes all maps to have the cloudy weather effect.	@clouds - 讓所有地圖出現多雲的天氣效果。
+@clouds2 - Makes all maps to have another cloudy weather effect.	@clouds2 - 讓所有地圖出現另一種多雲的天氣效果。
+@fog - Makes all maps to have the fog weather effect.	@fog - 讓所有地圖出現霧的天氣效果。
+@fireworks - Makes all maps to have the fireworks weather effect.	@fireworks - 讓所有地圖出現煙火效果。
+@sakura - Makes all maps to have the sakura weather effect.	@sakura - 讓所有地圖出現櫻花效果。
+@leaves - Makes all maps to have the leaves weather effect.	@leaves - 讓所有地圖出現落葉效果。
+--- ADMIN CMD ---	--- 管理員指令 ---
+@shownpc <NPC name> - Enable a NPC	@shownpc <NPC 名稱> - 啟用 NPC
+@hidenpc <NPC name> - Disable a NPC	@hidenpc <NPC 名稱> - 停用 NPC
+@loadnpc <path to script> - Load script	@loadnpc <腳本路徑> - 載入腳本
+@unloadnpc <NPC name> - Unload script	@unloadnpc <NPC 名稱> - 卸載腳本
+@adjgmlvl <level> <char name> - Do a temporary adjustment of the GM level of a player	@adjgmlvl <等級> <角色名稱> - 暫時調整玩家的 GM 等級
+@adjcmdlvl <level> <command> - Do a temporary adjustment of the GM level of a command	@adjcmdlvl <等級> <指令> - 暫時調整指令所需的 GM 等級
+@kickall - Kick all characters off the server	@kickall - 把所有角色踢出伺服器
+@mapexit - Kick all players and shut down map-server.	@mapexit - 踢出所有玩家並關閉地圖伺服器。
+@reloaditemdb - Reload item database.	@reloaditemdb - 重新載入道具資料庫。
+@reloadmobdb - Reload monster database.	@reloadmobdb - 重新載入怪物資料庫。
+@reloadskilldb - Reload skills definition database.	@reloadskilldb - 重新載入技能定義資料庫。
+@reloadscript - Reload all scripts.	@reloadscript - 重新載入所有腳本。
+@reloadgmdb - Reload GM levels.	@reloadgmdb - 重新載入 GM 等級。
+@gat - For debugging (you inspect around gat)	@gat - 除錯用（檢查周圍的 gat）
+@packet - For debugging (packet variety)	@packet - 除錯用（各種封包）
+@nuke <char name> -	@nuke <角色名稱> -
+@GM <password> - it becomes GM! (password is set in login_athena.conf)	@GM <密碼> - 成為 GM！（密碼設定在 login_athena.conf）
+Usage:	用法：
+   Value: <type=B(default),W,L><number> or S<length>"<string>"	   數值：<類型=B（預設）,W,L><數字> 或 S<長度>"<字串>"
+Unexpected end of string	字串意外結束
+Please, enter a map (usage: @warp/@rura/@mapmove <mapname> <x> <y>).	請輸入地圖（用法：@warp/@rura/@mapmove <地圖名稱> <x> <y>）。
+Please, enter a player name (usage: @where <char name>).	請輸入玩家名稱（用法：@where <角色名稱>）。
+Please, enter a player name (usage: @jumpto/@warpto/@goto <char name>).	請輸入玩家名稱（用法：@jumpto/@warpto/@goto <角色名稱>）。
+Please, enter at least a option (usage: @option <param1:0+> <param2:0+> <param3:0+>).	請至少輸入一個選項（用法：@option <參數1:0+> <參數2:0+> <參數3:0+>）。
+Please, enter job ID (usage: @job/@jobchange <job ID>).	請輸入職業 ID（用法：@job/@jobchange <職業 ID>）。
+Please, enter a valid job ID (usage: @job/@jobchange <job ID>).	請輸入有效的職業 ID（用法：@job/@jobchange <職業 ID>）。
+Please, enter a player name (usage: @kill <char name>).	請輸入玩家名稱（用法：@kill <角色名稱>）。
+Please, enter a message (usage: @kami <message>).	請輸入訊息（用法：@kami <訊息>）。
+Please, enter color and message (usage: @kamic <color> <message>).	請輸入顏色與訊息（用法：@kamic <顏色> <訊息>）。
+Invalid color.	顏色無效。
+Please, enter an item name/id (usage: @item <item name or ID> [quantity]).	請輸入道具名稱／ID（用法：@item <道具名稱或 ID> [數量]）。
+Please, enter all informations (usage: @item2 <item name or ID> <quantity>	請輸入所有資訊（用法：@item2 <道具名稱或 ID> <數量>
+  <Identify_flag> <refine> <attribut> <Card1> <Card2> <Card3> <Card4>).	  <鑑定旗標> <精煉> <屬性> <Card1> <Card2> <Card3> <Card4>）。
+Please, enter a level adjustment (usage: @lvup/@blevel/@baselvlup <number of levels>).	請輸入等級調整值（用法：@lvup/@blevel/@baselvlup <等級數>）。
+Please, enter a level adjustment (usage: @joblvup/@jlevel/@joblvlup <number of levels>).	請輸入等級調整值（用法：@joblvup/@jlevel/@joblvlup <等級數>）。
+Please, enter a password (usage: @gm <password>).	請輸入密碼（用法：@gm <密碼>）。
+You can not use @go on this map.	你無法在這張地圖使用 @go。
+Give a monster name/id please.	請輸入怪物名稱／ID。
+Invalid monster ID	怪物 ID 無效
+Please, enter a position and a amount (usage: @refine <equip position> <+/- amount>).	請輸入位置與數量（用法：@refine <裝備位置> <+/- 數量>）。
+Please, enter at least an item name/id (usage: @produce <equip name or equip ID> <element> <# of very's>).	請至少輸入道具名稱／ID（用法：@produce <裝備名稱或裝備 ID> <屬性> <very 的數量>）。
+Your actual memo positions are (except respawn point):	你目前的記憶點為（不含重生點）：
+Packet mode changed.	封包模式已變更。
+Please, enter a status type/flag (usage: @packet <status type> <flag>).	請輸入狀態類型／旗標（用法：@packet <狀態類型> <旗標>）。
+Please, enter a number (usage: @stpoint <number of points>).	請輸入數字（用法：@stpoint <點數>）。
+Please, enter a number (usage: @skpoint <number of points>).	請輸入數字（用法：@skpoint <點數>）。
+Please, enter an amount (usage: @zeny <amount>).	請輸入數量（用法：@zeny <數量>）。
+Please, enter a valid level (usage: @guildlvup/@guildlvlup <# of levels>).	請輸入有效的等級（用法：@guildlvup/@guildlvlup <等級數>）。
+Please, enter a monster/egg name/id (usage: @makeegg <pet_id>).	請輸入怪物／蛋的名稱或 ID（用法：@makeegg <寵物 ID>）。
+Please, enter a valid value (usage: @petfriendly <0-1000>).	請輸入有效的數值（用法：@petfriendly <0-1000>）。
+Please, enter a valid number (usage: @pethungry <0-100>).	請輸入有效的數字（用法：@pethungry <0-100>）。
+Please, enter a player name (usage: @recall <char name>).	請輸入玩家名稱（用法：@recall <角色名稱>）。
+You are not authorised to warp somenone to your actual map.	你沒有權限把別人傳送到你目前的地圖。
+You are not authorized to warp this player from its actual map.	你沒有權限把此玩家從其目前地圖傳送走。
+Please, enter a player name (usage: @revive <char name>).	請輸入玩家名稱（用法：@revive <角色名稱>）。
+Please, enter a player name (usage: @charblock/@block <name>).	請輸入玩家名稱（用法：@charblock/@block <名稱>）。
+Please, enter ban time and a player name (usage: @charban/@ban/@banish/@charbanish <time> <name>).	請輸入封鎖時間與玩家名稱（用法：@charban/@ban/@banish/@charbanish <時間> <名稱>）。
+Please, enter a player name (usage: @charunblock <player_name>).	請輸入玩家名稱（用法：@charunblock <玩家名稱>）。
+Please, enter a player name (usage: @charunban <player_name>).	請輸入玩家名稱（用法：@charunban <玩家名稱>）。
+Please, enter a player name (usage: @kick <charname>).	請輸入玩家名稱（用法：@kick <角色名稱>）。
+Please, enter a quest skill number (usage: @questskill <#:0+>).	請輸入任務技能編號（用法：@questskill <#:0+>）。
+Please, enter a quest skill number (usage: @lostskill <#:0+>).	請輸入任務技能編號（用法：@lostskill <#:0+>）。
+Please, enter a spirit ball number (usage: @spiritball <number: 0-1000>).	請輸入氣彈數量（用法：@spiritball <數量：0-1000>）。
+Please, enter a party name (usage: @party <party_name>).	請輸入隊伍名稱（用法：@party <隊伍名稱>）。
+Please, enter a guild name (usage: @guild <guild_name>).	請輸入公會名稱（用法：@guild <公會名稱>）。
+War of Emperium SE is currently in progress.	War of Emperium SE 正在進行中。
+War of Emperium SE has been initiated.	War of Emperium SE 已開始。
+War of Emperium SE is currently not in progress.	War of Emperium SE 目前未在進行。
+War of Emperium SE has been ended.	War of Emperium SE 已結束。
+Please, enter a part of item name (usage: @idsearch <part_of_item_name>).	請輸入部分道具名稱（用法：@idsearch <部分道具名稱>）。
+Please, enter a guild name/id (usage: @guildrecall <guild_name/id>).	請輸入公會名稱／ID（用法：@guildrecall <公會名稱/ID>）。
+Please, enter a party name/id (usage: @partyrecall <party_name/id>).	請輸入隊伍名稱／ID（用法：@partyrecall <隊伍名稱/ID>）。
+Please, enter at least a valid list number (usage: @mapinfo <0-3> [map]).	請至少輸入一個有效的清單編號（用法：@mapinfo <0-3> [地圖]）。
+------ Map Info ------	------ 地圖資訊 ------
+------ Map Flags ------	------ 地圖旗標 ------
+----- Players in Map -----	----- 地圖中的玩家 -----
+----- NPCs in Map -----	----- 地圖中的 NPC -----
+----- Chats in Map -----	----- 地圖中的聊天室 -----
+Please, enter a player name (usage: @charmountpeco <char_name>).	請輸入玩家名稱（用法：@charmountpeco <角色名稱>）。
+The mapserver has spy command support disabled.	地圖伺服器已停用監視指令。
+Please, enter a guild name/id (usage: @guildspy <guild_name/id>).	請輸入公會名稱／ID（用法：@guildspy <公會名稱/ID>）。
+Please, enter a party name/id (usage: @partyspy <party_name/id>).	請輸入隊伍名稱／ID（用法：@partyspy <隊伍名稱/ID>）。
+Please, enter a player name (usage: @nuke <char name>).	請輸入玩家名稱（用法：@nuke <角色名稱>）。
+Please, enter a NPC name (usage: @tonpc <NPC_name>).	請輸入 NPC 名稱（用法：@tonpc <NPC 名稱>）。
+Please, enter a NPC name (usage: @enablenpc <NPC_name>).	請輸入 NPC 名稱（用法：@enablenpc <NPC 名稱>）。
+Please, enter a NPC name (usage: @hidenpc <NPC_name>).	請輸入 NPC 名稱（用法：@hidenpc <NPC 名稱>）。
+Please, enter a script file name (usage: @loadnpc <file name>).	請輸入腳本檔案名稱（用法：@loadnpc <檔案名稱>）。
+Please, enter a NPC name (usage: @npcoff <NPC_name>).	請輸入 NPC 名稱（用法：@npcoff <NPC 名稱>）。
+Please, enter an item name/id, a quantity and a player name (usage: @chardelitem <item_name_or_ID> <quantity> <player>).	請輸入道具名稱／ID、數量與玩家名稱（用法：@chardelitem <道具名稱或 ID> <數量> <玩家>）。
+Please, enter a player name (usage: @jail <char_name>).	請輸入玩家名稱（用法：@jail <角色名稱>）。
+Please, enter a player name (usage: @unjail/@discharge <char_name>).	請輸入玩家名稱（用法：@unjail/@discharge <角色名稱>）。
+Invalid time for jail command.	監禁指令的時間無效。
+You are not in jail.	你不在監獄中。
+You have been jailed indefinitely.	你已被無限期監禁。
+You have been jailed for an unknown amount of time.	你已被監禁，期限不明。
+Please, enter a player name (usage: @charjailtime <character name>).	請輸入玩家名稱（用法：@charjailtime <角色名稱>）。
+This player has been jailed indefinitely.	此玩家已被無限期監禁。
+This player has been jailed for an unknown amount of time.	此玩家已被監禁，期限不明。
+Please, enter a Monster/NPC name/id (usage: @disguise <monster_name_or_monster_ID>).	請輸入怪物／NPC 名稱或 ID（用法：@disguise <怪物名稱或怪物 ID>）。
+Please, enter a Monster/NPC name/id (usage: @disguiseall <monster_name_or_monster_ID>).	請輸入怪物／NPC 名稱或 ID（用法：@disguiseall <怪物名稱或怪物 ID>）。
+Please, enter a message (usage: @broadcast <message>).	請輸入訊息（用法：@broadcast <訊息>）。
+Please, enter a message (usage: @localbroadcast <message>).	請輸入訊息（用法：@localbroadcast <訊息>）。
+Please, enter a Monster/NPC name/id and a player name (usage: @chardisguise <monster_name_or_monster_ID> <char name>).	請輸入怪物／NPC 名稱或 ID 與玩家名稱（用法：@chardisguise <怪物名稱或怪物 ID> <角色名稱>）。
+Please, enter a player name (usage: @charundisguise <char name>).	請輸入玩家名稱（用法：@charundisguise <角色名稱>）。
+Please enter 2 emails (usage: @email <actual@email> <new@email>).	請輸入 2 個電子郵件（用法：@email <目前@email> <新@email>）。
+Please, enter a type and a send flag (usage: @effect <type> <flag>).	請輸入類型與傳送旗標（用法：@effect <類型> <旗標>）。
+Please, enter a player name (usage: @cartlist <char name>).	請輸入玩家名稱（用法：@cartlist <角色名稱>）。
+No item found in the cart of this player.	此玩家的手推車中沒有道具。
+Usage: @npcmove <X> <Y> <npc_name>	用法：@npcmove <X> <Y> <NPC 名稱>
+Follow mode OFF.	跟隨模式：關閉。
+Follow mode ON.	跟隨模式：開啟。
+Ever play 52 card pickup?	玩過 52 張撿牌遊戲嗎？
+It is done	完成了
+run this command again..	再執行一次這個指令..
+You can't open the storage currently.	你目前無法開啟倉庫。
+Had to open the characters storage window...	必須開啟角色的倉庫視窗...
+The character currently can't use the storage.	該角色目前無法使用倉庫。
+Everything you own has been put away for safe keeping.	你擁有的所有東西都已被妥善收好。
+go to the nearest kafka to retrieve it..	請到最近的 Kafra 領回..
+   -- the management	   -- 管理部
+Usage: @useskill <skillnum> <skillv> <target>	用法：@useskill <技能編號> <技能等級> <目標>
+Usage: @displayskill <skillnum> {<skillv>}>	用法：@displayskill <技能編號> {<技能等級>}>
+Usage: @skilltree <skillnum> <target>	用法：@skilltree <技能編號> <目標>
+Usage: @marry <player1>,<player2>	用法：@marry <玩家1>,<玩家2>
+They are married.. wish them well	他們結婚了..祝福他們吧
+Usage: @divorce <player>.	用法：@divorce <玩家>。
+debug mark set	已設定除錯標記
+malloc changes logged	已記錄 malloc 變更
+Usage: @grind <target>	用法：@grind <目標>
+Usage: @changelook [<position>] <view id> -- [] = optional	用法：@changelook [<位置>] <外觀 ID> -- [] = 可選
+Position: 1-Top 2-Middle 3-Bottom 4-Weapon 5-Shield	位置：1-頭上 2-頭中 3-頭下 4-武器 5-盾牌
+You need to be a Guild Master to use this command.	你必須是公會會長才能使用這個指令。
+Command usage: @changegm <guildmember name>	指令用法：@changegm <公會成員名稱>
+Target character must be online and be a guildmate.	目標角色必須在線並且是公會成員。
+Command usage: @changeleader <party member name>	指令用法：@changeleader <隊伍成員名稱>
+Command usage: @changeoption <pickup share: yes/no> <item distribution: yes/no>	指令用法：@changeoption <拾取共享：yes/no> <道具分配：yes/no>
+Autoloot is now off.	自動拾取已關閉。
+The rain has stopped.	雨停了。
+It is made to rain.	開始下雨了。
+Snow has stopped falling.	雪停了。
+It is made to snow.	開始下雪了。
+Cherry tree leaves no longer fall.	櫻花不再飄落。
+Cherry tree leaves is made to fall.	櫻花開始飄落。
+The clouds has disappear.	雲消失了。
+Clouds appear.	出現了雲。
+The alternative clouds disappear.	另一種雲消失了。
+Alternative clouds appear.	出現了另一種雲。
+The fog has gone.	霧散了。
+Fog hangs over.	起霧了。
+Leaves no longer fall.	落葉不再飄落。
+Fallen leaves fall.	落葉開始飄落。
+Fireworks are ended.	煙火結束了。
+Fireworks are launched.	煙火施放了。
+Please, enter a sound filename. (usage: @sound <filename>)	請輸入音效檔案名稱。（用法：@sound <檔案名稱>）
+All dropped items have been cleaned up.	所有掉落的道具都已清除。
+Please, enter the correct info (usage: @npctalk <npc name>, <message>).	請輸入正確的資訊（用法：@npctalk <NPC 名稱>, <訊息>）。
+Usage: @adjcmdlvl <lvl> <command>.	用法：@adjcmdlvl <等級> <指令>。
+You can't make a command require higher GM level than your own.	你無法讓指令所需的 GM 等級高於你自己的等級。
+You can't adjust the level of a command which's level is above your own.	你無法調整所需等級高於你自己等級的指令。
+@command level changed.	@指令等級已變更。
+@command not found.	找不到 @指令。
+Usage: @adjgmlvl <lvl> <user>.	用法：@adjgmlvl <等級> <使用者>。
+Usage: @setbattleflag <flag> <value>.	用法：@setbattleflag <旗標> <數值>。
+unknown battle_config flag	未知的 battle_config 旗標
+battle_config set as requested	已依要求設定 battle_config
+Player unmuted	玩家已解除禁言
+Player is not muted	玩家沒有被禁言
+Usage: @mute <time> <character name>.	用法：@mute <時間> <角色名稱>。
+Be more specific, can't send more than	請更具體一點，無法傳送超過
+There are no items to appraise.	沒有需要鑑定的道具。
+Please, enter a player AID (usage: @jumptoid/@warptoid/@gotoid <account id>).	請輸入玩家 AID（用法：@jumptoid/@warptoid/@gotoid <帳號 ID>）。
+Please, enter a player AID (usage: @recallid2 <account id>).	請輸入玩家 AID（用法：@recallid2 <帳號 ID>）。
+Please, enter a player AID (usage: @kickid2 <account id>).	請輸入玩家 AID（用法：@kickid2 <帳號 ID>）。
+Please, enter a player AID (usage: @reviveid2 <account id>).	請輸入玩家 AID（用法：@reviveid2 <帳號 ID>）。
+Please, enter a player AID (usage: @killid2 <account id>).	請輸入玩家 AID（用法：@killid2 <帳號 ID>）。
+You must specify a message number.	你必須指定訊息編號。
+Message number cannot be negative or zero.	訊息編號不能是負數或零。
+You must specify a recipient and a message.	你必須指定收件者與訊息。
+You have no quests.	你沒有任何任務。
+--- Quests (completed) ---	--- 任務（已完成）---
+--- Quests (active) ---	--- 任務（進行中）---
+@quest <N> = details, @quest <N> cancel = drop	@quest <N> = 詳細資訊，@quest <N> cancel = 放棄
+Usage: @quest <N> [cancel]   (N from @quests)	用法：@quest <N> [cancel]   （N 來自 @quests）
+No quest with that number. Type @quests.	沒有這個編號的任務。請輸入 @quests。
+@quest <N> cancel = drop this quest	@quest <N> cancel = 放棄這個任務
+Usage: @market <item name>	用法：@market <道具名稱>
+No vendors selling that.	沒有商人在販售這個道具。
+Buying stores are disabled on this server.	此伺服器已停用收購商店。
+You need the Open Buying Store skill (learn it from the Buying Shop NPC).	你需要「Open Buying Store」技能（向 Buying Shop NPC 學習）。
+Usage: @buystore add <itemID> <amount> <price> | list | remove <itemID> | open <title> | close	用法：@buystore add <道具ID> <數量> <價格> | list | remove <道具ID> | open <標題> | close
+A buying store is already open. Close it first (@buystore close).	收購商店已經開啟。請先關閉（@buystore close）。
+Usage: @buystore add <itemID> <amount> <price>	用法：@buystore add <道具ID> <數量> <價格>
+Unknown item id.	未知的道具 ID。
+Invalid amount or price.	數量或價格無效。
+That item cannot be bought through a buying store.	這個道具無法透過收購商店收購。
+That item is already on your buying list.	這個道具已經在你的收購清單中。
+Close the store first (@buystore close) to edit the list.	請先關閉商店（@buystore close）再編輯清單。
+Usage: @buystore remove <itemID>	用法：@buystore remove <道具ID>
+That item is not on your buying list.	這個道具不在你的收購清單中。
+Removed from buying list.	已從收購清單中移除。
+Your buying list is empty. Add items with '@buystore add <itemID> <amount> <price>'.	你的收購清單是空的。請用「@buystore add <道具ID> <數量> <價格>」加入道具。
+Your buying list (not open yet):	你的收購清單（尚未開店）：
+A buying store is already open.	收購商店已經開啟。
+Add items first: '@buystore add <itemID> <amount> <price>'.	請先加入道具：「@buystore add <道具ID> <數量> <價格>」。
+Invalid total cost.	總金額無效。
+You can't open a buying store here right now.	你現在無法在這裡開設收購商店。
+Failed to open buying store (check items, zeny or weight).	開設收購商店失敗（請檢查道具、Zeny 或負重）。
+Buying store closed.	收購商店已關閉。
+You have no open buying store.	你沒有開啟中的收購商店。
+Open buying stores ('@buymarket <id>' for details):	開啟中的收購商店（「@buymarket <id>」查看詳情）：
+  (none)	  （無）
+No such open buying store.	沒有這間開啟中的收購商店。
+Sell with: @sellto <id> <itemID> <amount>	販售方式：@sellto <id> <道具ID> <數量>
+Usage: @sellto <storeid> <itemID> <amount>   (see @buymarket)	用法：@sellto <商店id> <道具ID> <數量>   （見 @buymarket）
+Invalid amount.	數量無效。
+You don't have that item.	你沒有那個道具。
+You don't have that many of that item in one stack.	你同一組中沒有那麼多個該道具。
+Sale failed (store full, out of budget, no longer wanted, or too far).	販售失敗（商店已滿、預算不足、已不再收購，或距離太遠）。
+No dishes ready. Need a Cookbook (Lv1-5) + ingredients. Try '@cooking all'.	沒有可以製作的料理。需要料理書（Lv1-5）與食材。試試「@cooking all」。
+Type '@cooking <number>' to cook a dish listed above.	輸入「@cooking <編號>」來製作上面列出的料理。
+Type '@cooking <number>' to cook (needs the Cookbook + ingredients).	輸入「@cooking <編號>」來烹飪（需要料理書與食材）。
+Usage: @cooking | @cooking all | @cooking <number>	用法：@cooking | @cooking all | @cooking <編號>
+Cooking success!	烹飪成功！
+The dish was ruined...	料理失敗了……
+You lack the required Cookbook or ingredients.	你缺少所需的料理書或食材。
+Invalid dish number. Use @cooking to list.	料理編號無效。請用 @cooking 查看清單。
+== Custom chat commands (this server) ==	== 自訂聊天指令（本伺服器）==
+@quests / @quest <N> [cancel] - quest journal: list / detail / cancel	@quests / @quest <N> [cancel] - 任務日誌：清單／詳情／放棄
+@status (@cd) - your active status effects + skill cooldowns	@status (@cd) - 你目前的狀態效果與技能冷卻
+@whereis <mob> - where a monster spawns (maps+count) and what it drops	@whereis <怪物> - 怪物出現的地點（地圖與數量）及其掉落物
+@market <item> - search open vending shops for an item + price	@market <道具> - 在開啟中的販售商店搜尋道具與價格
+@cooking (@cook) - cooking UI	@cooking (@cook) - 烹飪介面
+@achievements (@ach) - your achievements + progress	@achievements (@ach) - 你的成就與進度
+@title <N> / @title off - set or clear an earned title	@title <N> / @title off - 設定或清除已獲得的稱號
+@merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - 你所僱用傭兵的狀態（HP/SP/忠誠度/技能）
+Close the window you have open first.	請先關閉你開著的視窗。
+The Rental Exchange is closed.	租借交易所已關閉。
+Title cleared.	稱號已清除。
+Title set.	稱號已設定。
+You don't have that title. Use @title to list.	你沒有那個稱號。請用 @title 查看清單。
+Usage: @whereis <mob name>	用法：@whereis <怪物名稱>
+Spawns:	出現地點：
+Drops:	掉落物：
+--- Status (buffs/debuffs) ---	--- 狀態（增益／減益）---
+No active status.	沒有生效中的狀態。
+--- Cooldowns ---	--- 冷卻 ---
+No cooldowns.	沒有冷卻中的技能。
+Please, enter a Monster/ID (usage: @mobinfo <monster_name_or_monster_ID>).	請輸入怪物／ID（用法：@mobinfo <怪物名稱或怪物 ID>）。
+ Drops:	 掉落物：
+This monster has no drops.	這隻怪物沒有掉落物。
+This monster has no MVP prizes.	這隻怪物沒有 MVP 獎勵。
+Please, enter a level adjustment: (usage: @homlevel <+/- # of levels>.	請輸入等級調整值：（用法：@homlevel <+/- 等級數>。
+You do not have a homunculus.	你沒有生命體。
+Your homunculus doesn't evolve.	你的生命體無法進化。
+Please, enter a homunculus id: (usage: @makehomun <homunculus id>.	請輸入生命體 ID：（用法：@makehomun <生命體 ID>。
+Invalid Homunculus id.	生命體 ID 無效。
+Please, enter a friendly value: (usage: @homfriendly <friendly value[0-1000]>.	請輸入親密度：（用法：@homfriendly <親密度[0-1000]>。
+Please, enter a hunger value: (usage: @homhungry <hunger value[0-100]>.	請輸入飽食度：（用法：@homhungry <飽食度[0-100]>。
+Homunculus stats :	生命體能力值：
+usage: @homshuffle <Alchemist's name>	用法：@homshuffle <Alchemist 名稱>
+Use this to recalculate your (or someone else's) homunculus growth data	用來重新計算你（或其他人）生命體的成長資料
+Homunculus stats altered	生命體能力值已變更
+Please, enter Item name or its ID (usage: @iteminfo <item_name_or_ID>).	請輸入道具名稱或其 ID（用法：@iteminfo <道具名稱或 ID>）。
+Please, enter Item name or its ID (usage: @whodrops <item name or ID>).	請輸入道具名稱或其 ID（用法：@whodrops <道具名稱或 ID>）。
+usage: @adopt <player1>,<player2>,<player3>.	用法：@adopt <玩家1>,<玩家2>,<玩家3>。
+They are too young to be parents!	他們太年輕，還不能當父母！
+They are family.. wish them luck	他們是一家人了..祝他們好運
+Cannot determine SVN revision	無法取得 SVN 版本
+Please, enter a message (usage: @me <message>).	請輸入訊息（用法：@me <訊息>）。
+You are now inmune to attacks.	你現在對攻擊免疫。
+Returned to normal state.	已恢復一般狀態。
+Returned to real name.	已恢復真實名稱。
+You must enter a name.	你必須輸入名稱。
+Fake name must be at least two characters.	假名至少需要兩個字元。
+Fake name enabled.	已啟用假名。
+Gained exp will not be shown.	不再顯示獲得的經驗值。
+Gained exp is now shown	現在會顯示獲得的經驗值
+Gained zeny will not be shown.	不再顯示獲得的 Zeny。
+Gained zeny is now shown	現在會顯示獲得的 Zeny
+Skill delay failures won't be shown.	不再顯示技能延遲失敗訊息。
+Skill delay failures are shown now.	現在會顯示技能延遲失敗訊息。
+You must enter a name or character ID.	你必須輸入名稱或角色 ID。
+Reset 'Feeling' maps.	已重置「Feeling」地圖。
+Packet 0x%x length: %d	封包 0x%x 長度：%d
+Unknown packet: 0x%x	未知的封包：0x%x
+Name: %s 	名稱：%s 
+Name: %s (GM:%d) | Location: %s %d %d	名稱：%s（GM:%d）| 位置：%s %d %d
+Name: %s | Location: %s %d %d	名稱：%s | 位置：%s %d %d
+Name: %s (GM:%d) | BLvl: %d | Job: %s (Lvl: %d)	名稱：%s（GM:%d）| 基本等級：%d | 職業：%s（等級：%d）
+Name: %s | BLvl: %d | Job: %s (Lvl: %d)	名稱：%s | 基本等級：%d | 職業：%s（等級：%d）
+Name: %s (GM:%d) | Party: '%s' | Guild: '%s'	名稱：%s（GM:%d）| 隊伍：「%s」| 公會：「%s」
+Name: %s | Party: '%s' | Guild: '%s'	名稱：%s | 隊伍：「%s」| 公會：「%s」
+Name: %s (GM)	名稱：%s（GM）
+       BLvl: %d | Job: %s (Lvl: %d)	       基本等級：%d | 職業：%s（等級：%d）
+       Party: '%s' | Guild: '%s'	       隊伍：「%s」| 公會：「%s」
+Name: %s | Zeny: %d	名稱：%s | Zeny：%d
+Please, enter a speed value (usage: @speed <%d-%d>).	請輸入速度數值（用法：@speed <%d-%d>）。
+Please, enter a valid speed value (usage: @speed <%d-%d>).	請輸入有效的速度數值（用法：@speed <%d-%d>）。
+Please, enter a speed and a player name (usage: @charspeed <speed <%d-%d>> <char name>).	請輸入速度與玩家名稱（用法：@charspeed <速度 <%d-%d>> <角色名稱>）。
+Not enough zeny: @storage costs %d zeny.	Zeny 不足：@storage 需要 %d Zeny。
+Not enough zeny: @gstorage costs %d zeny.	Zeny 不足：@gstorage 需要 %d Zeny。
+Please, enter at least a value (usage: @model <hair ID: %d-%d> <hair color: %d-%d> <clothes color: %d-%d>).	請至少輸入一個數值（用法：@model <髮型 ID：%d-%d> <髮色：%d-%d> <衣服顏色：%d-%d>）。
+Please, enter a clothes color (usage: @dye/@ccolor <clothes color: %d-%d>).	請輸入衣服顏色（用法：@dye/@ccolor <衣服顏色：%d-%d>）。
+Please, enter a hair style (usage: @hairstyle/@hstyle <hair ID: %d-%d>).	請輸入髮型（用法：@hairstyle/@hstyle <髮型 ID：%d-%d>）。
+Please, enter a hair color (usage: @haircolor/@hcolor <hair color: %d-%d>).	請輸入髮色（用法：@haircolor/@hcolor <髮色：%d-%d>）。
+Please, enter a valid position (usage: @memo <memo_position:%d-%d>).	請輸入有效的位置（用法：@memo <記憶點位置:%d-%d>）。
+Please, enter a valid value (usage: @str,@agi,@vit,@int,@dex,@luk <+/-adjustment>).	請輸入有效的數值（用法：@str,@agi,@vit,@int,@dex,@luk <+/-調整值>）。
+Because you are not authorised to warp from some maps, %d player(s) have not been recalled.	由於你沒有權限從某些地圖傳送，有 %d 名玩家沒有被召回。
+Map Name: %s | Players In Map: %d | NPCs In Map: %d | Chats In Map: %d	地圖名稱：%s | 地圖中的玩家：%d | 地圖中的 NPC：%d | 地圖中的聊天室：%d
+No Exp Penalty: %s | No Zeny Penalty: %s	無經驗值懲罰：%s | 無 Zeny 懲罰：%s
+No Save (Return to last Save Point)	無法儲存（回到上一個儲存點）
+No Save, Save Point: %s,Random	無法儲存，儲存點：%s,隨機
+No Save, Save Point: %s,%d,%d	無法儲存，儲存點：%s,%d,%d
+Player '%s' (session #%d) | Location: %d,%d	玩家「%s」（連線 #%d）| 位置：%d,%d
+NPC %d: %s | Direction: %s | Sprite: %d | Location: %d %d	NPC %d：%s | 方向：%s | 圖像：%d | 位置：%d %d
+Chat %d: %s | Player: %s | Location: %d %d	聊天室 %d：%s | 玩家：%s | 位置：%d %d
+   Users: %d/%d | Password: %s | Public: %s	   使用者：%d/%d | 密碼：%s | 公開：%s
+Base Level: %d (%.3f%%) | Job Level: %d (%.3f%%)	基本等級：%d（%.3f%%）| 職業等級：%d（%.3f%%）
+------ Cart items list of '%s' ------	------「%s」的手推車道具清單 ------
+%d item(s) found in %d kind(s) of items.	找到 %d 個道具，共 %d 種。
+New warp NPC => %s	新的傳送 NPC => %s
+skill %d: %s	技能 %d：%s
+Player is using %s skill tree (%d basic points)	玩家使用 %s 技能樹（%d 基本點數）
+I do not believe the player can use that skill	我不認為該玩家能使用那個技能
+player requires level %d of skill %s	玩家需要 %d 級的技能 %s
+I believe the player meets all the requirements for that skill	我認為該玩家符合該技能的所有需求
+The divorce has failed.. Cannot find player '%s' or his(her) partner online.	離婚失敗了..找不到在線的玩家「%s」或其伴侶。
+'%s' and his(her) partner are now divorced.	「%s」與其伴侶現在已經離婚。
+Cannot find player '%s' online	找不到在線的玩家「%s」
+MVP Monster: '%s'/'%s'/'%s' (%d)	MVP 怪物：「%s」/「%s」/「%s」（%d）
+Monster: '%s'/'%s'/'%s' (%d)	怪物：「%s」/「%s」/「%s」（%d）
+ Level:%d  HP:%d  SP:%d  Base EXP:%u  Job EXP:%u	 等級：%d  HP：%d  SP：%d  基本經驗：%u  職業經驗：%u
+ ATK:%d~%d  Range:%d~%d~%d  Size:%s  Race: %s  Element: %s (Lv:%d)	 ATK：%d~%d  射程：%d~%d~%d  體型：%s  種族：%s  屬性：%s（Lv:%d）
+ MVP Bonus EXP:%d  %02.02f%%	 MVP 獎勵經驗：%d  %02.02f%%
+Item: '%s'/'%s'[%d] (%d) Type: %s | Extra Effect: %s	道具：「%s」/「%s」[%d]（%d）類型：%s | 額外效果：%s
+NPC Buy:%dz%s, Sell:%dz%s | Weight: %.1f 	NPC 收購：%dz%s，販售：%dz%s | 重量：%.1f 
+ - Maximal monsters drop chance: %02.02f%%	 - 怪物最高掉落機率：%02.02f%%
+Item: '%s'[%d]	道具：「%s」[%d]
+- Common mobs with highest drop chance (only max %d are listed):	- 掉落機率最高的一般怪物（最多列出 %d 隻）：
+Cannot find player %s online	找不到在線的玩家 %s
+eAthena Version SVN r%s	eAthena 版本 SVN r%s
+Autoloot is on: items with drop rates of %0.02f%% and below, free for your account. Usage: @autoloot on|off|<drop rate %%>	自動拾取已開啟：掉落率在 %0.02f%% 以下的道具，你的帳號免費。用法：@autoloot on|off|<掉落率 %%>
+Autoloot is off (free for your account). Usage: @autoloot on|off|<drop rate %%>	自動拾取已關閉（你的帳號免費）。用法：@autoloot on|off|<掉落率 %%>
+Autolooting items with drop rates of %0.02f%% and below.	自動拾取掉落率在 %0.02f%% 以下的道具。
+Invalid mob id %s!	無效的怪物 ID %s！
+Mob Search... %s %s	搜尋怪物... %s %s
+Quest [%d] (id %d) cancelled.	任務 [%d]（id %d）已放棄。
+Item not found: %s	找不到道具：%s
+Vendors selling %s:	販售 %s 的商人：
+  ...(+%d more)	  ...（還有 %d 個）
+Your buying list is full (%d slots from Vending level).	你的收購清單已滿（依 Vending 等級共 %d 格）。
+Added: %s x%d @ %dz  (%d/%d slots). Use '@buystore open <title>' when ready.	已加入：%s x%d @ %dz（%d/%d 格）。準備好時請使用「@buystore open <標題>」。
+Buying store #%d open ("%s"), budget left %dz:	收購商店 #%d 已開啟（「%s」），剩餘預算 %dz：
+Not enough zeny to back the buying store (need %.0f, you have %d).	Zeny 不足以支撐收購商店（需要 %.0f，你有 %d）。
+Buying store #%d opened with %d item(s), budget %dz. Buyers: @sellto %d <itemID> <amount>.	收購商店 #%d 已開啟，共 %d 個道具，預算 %dz。賣家：@sellto %d <道具ID> <數量>。
+  [%d] %s  wants x%u @ %dz	  [%d] %s  收購 x%u @ %dz
+Sold %s x%d for %dz.	已售出 %s x%d，獲得 %dz。
+%s (aid %d, IP %s): %u.%02u ticks/s, online %u min, walk pad %s - %s	%s（aid %d，IP %s）：%u.%02u tick/秒，在線 %u 分鐘，移動填充 %s - %s
+@whobot: %d of %d online: %d tick more than %u.%02u/s, %d walk like OpenKore and tick under %u.%02u/s (%d online over a minute).	@whobot：%d / %d 在線：%d 個 tick 超過 %u.%02u/秒，%d 個像 OpenKore 一樣移動且 tick 低於 %u.%02u/秒（%d 個在線超過一分鐘）。
+Active title: %s	目前稱號：%s
+Mob not found: %s	找不到怪物：%s
+[Status] %s: %ds	[狀態] %s：%d秒
+[Status] SC#%d: %ds	[狀態] SC#%d：%d秒
+[CD] %s: %ds	[冷卻] %s：%d秒
+Can't show Boss mobs!	無法顯示 Boss 怪物！
+Hungry : %d - Intimacy : %u	飽食度：%d - 親密度：%u
+Stats: Str %d / Agi %d / Vit %d / Int %d / Dex %d / Luk %d	能力值：Str %d / Agi %d / Vit %d / Int %d / Dex %d / Luk %d
+Homunculus growth stats (Lv %d %s):	生命體成長能力值（Lv %d %s）：
+Max HP: %d (%d~%d)	最大 HP：%d（%d~%d）
+Max SP: %d (%d~%d)	最大 SP：%d（%d~%d）
+Please, enter a job and a player name (usage: #job/#jobchange <job ID> <char name>).	請輸入職業與玩家名稱（用法：#job/#jobchange <職業 ID> <角色名稱>）。
+Please, enter a player name (usage: #petrename <char name>).	請輸入玩家名稱（用法：#petrename <角色名稱>）。
+Please, enter a valid value (usage: 	請輸入有效的數值（用法：
+Please, enter a player name (usage: #stats <char name>).	請輸入玩家名稱（用法：#stats <角色名稱>）。
+Please, enter a player name (usage: #reset <charname>).	請輸入玩家名稱（用法：#reset <角色名稱>）。
+Please, enter valid options and a player name (usage: #option <param1> <param2> <param3> <charname>).	請輸入有效的選項與玩家名稱（用法：#option <參數1> <參數2> <參數3> <角色名稱>）。
+Please, enter a valid save point and a player name (usage: #save <map> <x> <y> <charname>).	請輸入有效的儲存點與玩家名稱（用法：#save <地圖> <x> <y> <角色名稱>）。
+You are not authorised to set this map as a save map.	你沒有權限把這張地圖設為儲存地圖。
+Usage: @spiritball <number: 0-1000>) <CHARACTER_NAME>.	用法：@spiritball <數量：0-1000>) <角色名稱>。
+Please, enter a player name (usage: #itemlist <char name>).	請輸入玩家名稱（用法：#itemlist <角色名稱>）。
+No item found on this player.	此玩家身上沒有道具。
+usage: #effect <type+> <target>.	用法：#effect <類型+> <目標>。
+No item found in the storage of this player.	此玩家的倉庫中沒有道具。
+This player has no storage.	此玩家沒有倉庫。
+Please, enter an item name/id (usage: #item <item name or ID> <quantity> <char name>).	請輸入道具名稱／ID（用法：#item <道具名稱或 ID> <數量> <角色名稱>）。
+Usage: #warp/#rura/#rura+ <mapname> <x> <y> <char name>	用法：#warp/#rura/#rura+ <地圖名稱> <x> <y> <角色名稱>
+You are not authorised to warp someone to this map.	你沒有權限把別人傳送到這張地圖。
+You are not authorised to warp this player from its actual map.	你沒有權限把此玩家從其目前地圖傳送走。
+Please, enter a number and a player name (usage: #zeny <zeny> <name>).	請輸入數字與玩家名稱（用法：#zeny <zeny> <名稱>）。
+Usage: #fakename <char name> <fake name>.	用法：#fakename <角色名稱> <假名>。
+Buying store #%d by %s @ %s %d,%d "%s":	收購商店 #%d（%s）@ %s %d,%d「%s」：
