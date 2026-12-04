@@ -128457,3 +128457,303 @@ I'll tell you what I'm making	я скажу, що роблю
 Since I know that we won't be doing	Бо знаю, що ми не будемо
 experiments in the same area..	проводити експерименти в одній галузі..
 Thing that I need right now are,	Зараз мені потрібно ось що:
+So come back when you've got the items.	Тож повертайтеся, коли матимете предмети.
+You can buy them at the toolshop.	Їх можна купити в крамниці інструментів.
+Things in here are all	Усе, що тут є, —
+personal properties.	особиста власність.
+The items that I asked for are...	Предмети, які я просив:
+4 Empty Potion Botles	4 Empty Potion Botles
+and... er....	і... е-е....
+5 Blue Gemstones,	5 Blue Gemstones,
+5 Red Gemstones,	5 Red Gemstones,
+10 Large Jellopy,	10 Large Jellopy,
+10 Heart of Mermaid	10 Heart of Mermaid
+10 Snake Scales.	10 Snake Scales.
+10 Powders of Butterfly	10 Powders of Butterfly
+Hmmmm no I don't really need that.	Хм-м-м, ні, це мені не дуже потрібно.
+I have a friend who gave me a bunch	Друг мені дав цілу купу,
+and I still have some left...	і в мене ще трохи лишилося...
+What was it?	Що ж там було?
+Yes ,	Так,
+Do you have all of them with you?	У вас усе це є при собі?
+If you don't want to do it then tell me.	Якщо не хочете, то скажіть.
+I'm a busy person too!	Я теж зайнята людина!
+If you can, please hurry.	Якщо можете, будь ласка, покваптеся.
+Well, you don't have to do this, you know...	Ну, ви не мусите цього робити, знаєте...
+It doesn't seem like they are in a bad shape...	Здається, вони в непоганому стані...
+Well I'll accept them.	Що ж, я їх прийму.
+Let's see.. hmm	Подивімося.. хм
+What do you think I am making with all these?	Як думаєте, що я з усього цього роблю?
+Medicine?	Ліки?
+Bomb?	Бомбу?
+Yes. It's medicine.	Так. Це ліки.
+Bomb? Hahaha. No.	Бомбу? Ха-ха-ха. Ні.
+It's a medicine.	Це ліки.
+Of course, I could earn a lot of money	Звісно, я міг би заробити купу грошей,
+by making bombs....BUT	роблячи бомби....АЛЕ
+I don't want to end up dead	я не хочу загинути,
+because one of them blows up	бо одна з них вибухне,
+while I'm making it.	поки я її роблю.
+I just don't have	У мене просто немає
+a good place to do experiments.	доброго місця для експериментів.
+that's one of the reasons	це одна з причин,
+why we can't make powerful bombs	чому ми не можемо робити потужні бомби
+Well, not like I want to make it myself.	Ну, не те щоб я сам хотів їх робити.
+You see,	Розумієте,
+If this medicine can react	якщо ці ліки зреагують
+in the body,	в організмі,
+The body's composition changes	склад тіла змінюється
+very rapidly.	дуже швидко.
+Let's see. For example,	Подивімося. Наприклад,
+if we are talking about high temperatures..	якщо говорити про високі температури..
+Originally, human body can't stand	Від природи людське тіло не витримує
+high temperatures.	високих температур.
+Of course we can't stand in fire,	Звісно, ми не можемо стояти у вогні,
+but the reason why when we get burnt	а причина того, що, коли ми обпікаємося,
+that part of skin dies, is because	ця ділянка шкіри відмирає, —
+a part of body which transports material	частина тіла, що переносить речовини,
+gets BBQ'ed and dies.	підсмажується, як барбекю, і відмирає.
+It's the same reason why we die	З тієї самої причини ми й помираємо
+from high fever.	від високої гарячки.
+The experiments I'm conducting right now	Експерименти, які я зараз проводжу,
+will produce medicine	дадуть ліки,
+which will make us immune to	що зроблять нас несприйнятливими
+getting damaged by heat.	до шкоди від жару.
+But there are side effects.	Але є побічні ефекти.
+You are going to be weak to	Ви станете вразливими до
+the opposite property.	протилежної властивості.
+Not like we can do much about it	Тут нічого не вдієш,
+since we are doing this mechanically	бо ми робимо це механічно
+'Creating' something implies	'Створювати' щось означає,
+that you are ready to take responsibilities	що ти готовий відповідати
+of things that you didn't mean to do	за те, чого не хотів,
+but happens anyways..	але воно однаково сталося..
+Anyways....	Хай там як....
+I am going to need one more favor...	Мені знадобиться ще одна послуга...
+because I need.. about 20 of	бо мені потрібно.. десь 20
+Maneater Blossom to perform experiments on.	Maneater Blossom для експериментів.
+Could you go get them for me?	Можете мені їх дістати?
+Sorry.. but I'm busy.	Вибачте.. але я зайнятий.
+Yup I'll do them for you.	Ага, дістану.
+What am I going to get in return?	А що я отримаю натомість?
+You just told me that you would	Ви ж щойно сказали, що
+bring me the items and	принесете предмети, а
+you didn't collect any?	нічого не зібрали?
+If you didn't want to do it	Якщо не хотіли,
+you could have told me.	могли б так і сказати.
+I don't care whether if you come or not.	Мені байдуже, прийдете ви чи ні.
+Oh, right. Large Jellopy.	О, точно. Large Jellopy.
+...wasn't what I asked for.	...це не те, що я просив.
+I already have enough Large Jellopy	Large Jellopy в мене зараз
+with me right now...	і так досить...
+I asked for something else.	Я просив дещо інше.
+Blue Gemstones...	Blue Gemstone...
+Did I ask for them?	Я їх просив?
+Red Gemstones...	Red Gemstone...
+Did I ask for these?	Я їх просив?
+Where did you wander off to	Де ви блукали
+in the middle of my explanation?	посеред мого пояснення?
+I am making a medicine right now.	Я зараз роблю ліки.
+I told you that I am making a medicine...	Я ж казав, що роблю ліки...
+Do you need me to explain ?	Вам пояснити?
+Well never mind then.	Ну, тоді байдуже.
+I am really busy right now.	Я зараз дуже зайнятий.
+I told you I'm busy right?	Я ж казав, що зайнятий, так?
+and if you keep wandering around here	І якщо ви й далі тинятиметеся тут
+without any business	без діла,
+people are going to turn hostile	люди почнуть ставитися до вас
+towards you. Okay?	вороже. Гаразд?
+Okay okay.	Гаразд, гаразд.
+I was wondering if I could help.	Я думав, чи не можу я допомогти.
+Then go already.	Тоді йдіть уже.
+...I don't know why you changed your mind	...Не знаю, чому ви передумали,
+But it doesn't matter as long as.	Але це неважливо, аби
+I can continue my research	я міг продовжити дослідження
+Cough, Cough	Кахи, кахи
+...Sigh.	...Ох.
+If I didn't have any fits	Якби не ці напади,
+I could finish very quickly...	я б закінчив дуже швидко...
+.....is it asking for too much from my body?.	.....невже я забагато вимагаю від свого тіла?.
+hahaha...	ха-ха-ха...
+20 Maneater Blossoms.	20 Maneater Blossom.
+...Please.	...Будь ласка.
+It'd be great if you could bring it to me as soon as possible.	Було б чудово, якби ви принесли їх якнайшвидше.
+[Pisruij]	[Pisruij]
+...Thanks a lot.	...Щиро дякую.
+Thanks so much.. Doing all these for me...	Дуже дякую.. Стільки для мене робите...
+Okay, now if I add these blossoms to the clover brew	Гаразд, тепер якщо додати ці квіти до відвару конюшини
+OY...	ОЙ...
+I need 20 more	Мені потрібно ще 20
+Maneater Blossom to do experiment...	Maneater Blossom для експерименту...
+ == Mesmerized in a deep thouht ==	 == Поринув у глибокі роздуми ==
+...Sigh it's not working as well as I thought it would.	...Ох, виходить не так добре, як я думав.
+Could you get me another Maneater Blossom?...	Можете дістати мені ще Maneater Blossom?...
+Please..?	Будь ласка..?
+...Thanks.	...Дякую.
+..Looks like I've placed another burden on you.	..Схоже, я знову звалив на вас тягар.
+Well then, all I have to do is add this and..	Що ж, тепер треба лише додати це й..
+Aha!...	Ага!...
+I think I could do this	Гадаю, я зміг би це зробити,
+If I had just one more	якби мав ще лише одну
+Maneater Blossom...	Maneater Blossom...
+ == Thinks very hard ==	 == Напружено думає ==
+ == He is squinting at the ==	 == Він мружиться на ==
+ == Remains of his broken glasses. ==	 == рештки своїх розбитих окулярів. ==
+ == It seems like that no matter how you look at it ==	 == Схоже, хоч як на нього дивись, ==
+ == he looks much, much better ==	 == він виглядає набагато, набагато краще ==
+ == without his glasses. ==	 == без окулярів. ==
+Give'Something'.	Дати 'Щось'.
+Don't give him anything.	Нічого йому не давати.
+ == I gave him the set of glasses ==	 == Я дав йому окуляри ==
+It did blow up but the test tube didn't break..	Вибухнуло, але пробірка не розбилася..
+Haha..I was surprized	Ха-ха..Я здивувався
+For no reason then.	Тоді просто так.
+Let's see the result...	Подивімося на результат...
+...Good Good.	...Добре, добре.
+I think in theory, I have succeeded.	Гадаю, теоретично мені вдалося.
+Although it might have problems	Хоча можуть бути проблеми
+because of the ethics involved with	через етичний бік
+giving chemicals to	давання хімікатів
+humans for purposes like this..	людям для таких цілей..
+It's not like there haven't been	Не те щоб таких експериментів
+those types of experiments so	ніколи не було, тож
+I think it'd be fine but.	гадаю, усе гаразд, але.
+Would you like to try this?	Хочете це спробувати?
+You are someone who would like to	Ви з тих, хто любить
+go out side and run around	виходити надвір і бігати,
+so you will have times when you	тож у вас будуть нагоди
+can put this to a good use	добре цим скористатися
+Certainly!	Звісно!
+no...	ні...
+Sigh. Well then, should I get started on the next experiement...	Ох. Що ж, тоді взятися за наступний експеримент...
+ == Don't have much to give to him. ==	 == Нема чого йому дати. ==
+...I think you look so much better without glasses...	...Гадаю, без окулярів ви виглядаєте набагато краще...
+Erm.. hahahaha.	Е-е.. ха-ха-ха-ха.
+Nothing nothing!	Нічого, нічого!
+I think in theory it's a success,	Гадаю, теоретично це успіх,
+Do you want to learn how to make it?	Хочете навчитися це робити?
+Sigh. Well then should I get started on the next experiement...	Ох. Що ж, тоді взятися за наступний експеримент...
+....I guess,	....Мабуть,
+You haven't found much use for that item.	вам не дуже знадобився той предмет.
+Has the item been very helpful to you?	Предмет вам дуже допоміг?
+Well....I'm selling these but	Ну....я їх продаю, але
+It's not like I'll sign the books	не те щоб я підписував книжки,
+if you bring them in truckloads.	якщо ви привезете їх цілими возами.
+Well, too bad.	Що ж, шкода.
+I guess I'll have to go get them myself...	Мабуть, доведеться самому їх добувати...
+Well I kept my part of the deal	Що ж, свою частину угоди я виконав,
+So, you don't have anymore business with me	тож у вас до мене більше справ немає
+I'll be waiting for you.	Я чекатиму на вас.
+Brewing clovers...	Варю конюшину...
+Oh, what's that for?	О, а це для чого?
+Where do you use this?	Де це використовують?
+Well..its not brewing just clovers...	Ну..це не просто відвар конюшини...
+It has some herbs in them as well,	Там є ще й трави,
+I don't have much experiences with adventuring	у мене мало досвіду в пригодах,
+so I can't get good quality herbs so	тож добрих трав я дістати не можу,
+I just dig them out from nearby	просто викопую їх поблизу
+and use them.	й використовую.
+As you can see I have bad eyesight,	Як бачите, у мене поганий зір
+and really bad heart	й дуже хворе серце,
+so I have to avoid working too hard	тож мені не можна надто напружуватися,
+but these experiments are the only joy for me...	але ці експерименти — моя єдина радість...
+...I don't know if you understand.	...Не знаю, чи ви розумієте.
+I can get herbs myself	Трави я можу дістати сам,
+But I can't really get	Але
+Maneater Blossoms	Maneater Blossom мені не дістати,
+So I am asking for a favor from you.	Тож прошу вас про послугу.
+Please have a safe trip.	Будь ласка, бережіть себе в дорозі.
+Oh, are you trying to one up me now eh?	О, ви що, хочете мене перевершити, га?
+Okay. I am a very poor guy but	Гаразд. Я дуже бідний, але
+if I ever succeed with this	якщо мені колись це вдасться,
+I'll teach you the secrets for free.	я задарма навчу вас секретів.
+How's that?	Як вам таке?
+Well I'm too busy...	Ну, я надто зайнятий...
+Well okay then...	Ну гаразд тоді...
+Ha Ha	Ха-ха
+I've finally made it,	Нарешті я зробив
+A cursed chemical which	прокляту хімічну речовину, яка
+Can dissolve anything...	може розчинити будь-що...
+....But test tube isn't melting...	....Але пробірка не плавиться...
+Did I fail again.	Знову не вдалося.
+Ugh, only if I had money	Тьху, якби ж у мене були гроші
+Person next to me always mutters about curses.	Сусід поруч постійно бурмоче про прокляття.
+And the other four-eyed idiot	А інший чотириокий бовдур
+Always coughs. Sigh	постійно кашляє. Ох
+Only if I had some money	Якби ж у мене були гроші,
+I wouldn't have to go through this.	мені не довелося б через це проходити.
+== There is a messy pile of ==	== Тут безладна купа ==
+== Books and papers lying around. ==	== книжок і паперів. ==
+== But the owner of the table still ==	== Але власник столу все ж ==
+== manages to find things that are needed. ==	== примудряється знаходити потрібне. ==
+Nice day, huh?	Гарний день, еге ж?
+Whoa whoa~!	Ой-ой-ой~!
+Please! Don't	Будь ласка! Нічого
+touch anything!	не чіпайте!
+I'm dealing with highly	Я тут працюю з дуже
+volatile chemicals here!	нестійкими хімікатами!
+homunculus?	гомункул?
+I shouldn't say	Мені не слід
+anything, but look	нічого казати, але пошукайте
+for someone named	когось на ім'я
+Bringel in Lighthalzen.	Bringel у Lighthalzen.
+Rune-Midgarts, right?	Rune-Midgarts, так?
+I hear that the	Я чув, що тамтешні
+Alchemists from	алхіміки досить
+over there are pretty	вправні.
+skilled. I wonder if I'll	Цікаво, чи матиму я
+ever get the change to	колись нагоду
+collaborate with any of them...	попрацювати з кимось із них...
+Alright. Pull one test	Гаразд. Витягнути одну
+tube out of the machine,	пробірку з апарата,
+replace the other test	поставити іншу пробірку
+tube over here and then	сюди, а тоді
+clean the first test tube?	помити першу?
+Or do I clean the test tube,	Чи спершу помити пробірку,
+put it into the machine and	вставити її в апарат, а
+then replace the other one?	потім замінити іншу?
+I'm so confused with this	Я так заплутався в цій
+procedure! If only I didn't	процедурі! Якби ж я не
+lose the instructions...	загубив інструкцію...
+It takes so long for	Цьому пристроєві так довго
+this device to process	обробляти всі дані
+all the data and give me	й видавати мені
+the results. Still, the wait	результати. Утім, очікування
+heightens my anticipation...	лише посилює нетерпіння...
+Out of all humans,	З усіх людей,
+I believe Kellasus is	я вважаю, Kellasus
+the one who has come	найближче підійшов
+closest to discovering	до розгадки
+the secrets of life. He	таємниць життя. Він
+never fails to amaze me...	не перестає мене дивувати...
+I'm also impressed by the	А ще мене вражає те,
+fact that he doesn't let his	що робота не заважає йому
+work keep him from being the	бути найкращим батьком
+best father and husband that	і чоловіком для своєї
+he can for his family. He's	родини. Він
+an example for all of us.	приклад для всіх нас.
+Kellasus really is	Kellasus справді
+an amazing person.	дивовижна людина.
+There isn't one Alchemist	Немає жодного знайомого мені
+that I know who doesn't look	алхіміка, що не
+up to him in the realms of	рівнявся б на нього і в науці,
+both science and personal life.	і в особистому житті.
+I already taught you	Я вже навчив вас
+skills of the homunculus...	умінь гомункула...
+...You're really hard to handle.	...З вами справді важко.
+I don't think I should	Не думаю, що мені варто
+teach you biotechnology.	навчати вас біотехнології.
+Besides that, you know	До того ж ви
+nothing about homunculus!	нічого не знаєте про гомункулів!
+I've learned that	Я вивчив, що
+Oh really?	Он як?
+I will have to test you	Тоді мені доведеться перевірити
+on your knowledge of	ваші знання
+homunculus then.	про гомункулів.
+First question.	Перше питання.
+What is the skill that lets the	Яке вміння дає
+homunculus stay in peace?	гомункулу спочити?
+That's right. Second question.	Правильно. Друге питання.
+What is the item	Який предмет
+that is required to	потрібен, щоб
+summon or create	викликати чи створити
