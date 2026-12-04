@@ -10037,3 +10037,566 @@ tell me the code that Hans had.	告訴我 Hans 的密碼。
 That's certainly	這聽起來
 strange sounding.	真奇怪。
 Now, tell me Bankley's.	現在，告訴我 Bankley 的。
+What the hell is that...?	那到底是什麼……？
+It's certainly cryptic.	真是夠神秘的。
+What about Muetro's?	Muetro 的呢？
+be tough to figure	很難弄懂。
+out. Alright, now	好，現在
+tell me Geil's.	告訴我 Geil 的。
+Alright, great.	好，太好了。
+Now all we have to	現在我們只要
+do is figure out what	弄清楚這一切
+all of this means.	代表什麼就好了。
+be really difficult.	會非常困難。
+We have to figure this	我們一定要弄清楚
+out, it's the only clue	這是我們唯一的
+that we have...	線索……
+Are you sure that's right?	你確定那是對的嗎？
+No, no, I don't think it is.	不，不，我不這麼認為。
+Would you check that code and interrogate the suspects again	如果需要的話，你能再確認一下那個密碼，
+if you need to?	再次審問嫌犯嗎？
+Didn't I ask you	我不是請你
+to interrogate the	去審問
+suspects over in Morroc?	Morroc 的嫌犯嗎？
+We need to finish this	我們必須盡快
+investigation as soon	完成這次
+as possible!	調查！
+Ah, you're here!	啊，你來了！
+Shurank must have	一定是 Shurank
+asked you to help me.	請你來幫我的。
+As you've probably figured out, I'm currently investigating a murder. Basically, I want you to help me figure out who the killer is.	你大概已經猜到了，我目前在調查一件兇殺案。基本上，我要你幫我查出兇手是誰。
+As for the victim, well, that's classified information. You understand, don't you?	至於被害人嘛，那是機密資訊。你明白的，對吧？
+Now, I want you to go to Morroc and interrogate four suspects. Their names are ^5D478BMuetro^000000, ^5D478BGeil^000000, ^5D478BHans^000000	現在，我要你去 Morroc 審問四名嫌犯。他們的名字是 ^5D478BMuetro^000000、^5D478BGeil^000000、^5D478BHans^000000
+and ^5D478BBankley^000000. It shouldn't be too difficult.	和 ^5D478BBankley^000000。應該不會太難。
+After you speak to all of them, come back and report to me. And it's especially important that you remember or write down any important clues you might get	和他們所有人談過之後，回來向我報告。特別重要的是，你要記住或寫下
+from our suspects.	從嫌犯那裡得到的任何重要線索。
+Also, keep in mind that this is a special mission for the Swordman Association. So keep everything you learn a secret. Understood?	另外，記住這是劍士協會的特別任務。所以你得知的一切都要保密。明白嗎？
+Now go and see if you can learn anything from Muetro, Geil, Hans and Bankley. We've got to figure out the killer's identity as soon as we can!	現在去看看能不能從 Muetro、Geil、Hans 和 Bankley 那裡問出什麼。我們必須盡快查出兇手的身分！
+Morroc is a little far. Alright, I'll drop you off somewhere	Morroc 有點遠。好吧，我送你到
+near that city.	那座城市附近。
+Still receiving	還在接受
+special training	Shurank 的
+from Shurank?	特別訓練嗎？
+Swordmen nowadays are getting sloppier and sloppier. Someone has to keep the new guys in line and on their toes!	現在的 Swordman 越來越散漫了。總得有人讓新人守規矩、保持警覺！
+Go and deliver my	去把我的
+message to Shurank.	訊息帶給 Shurank。
+Let him now that we aren't	讓他知道我們還不
+sure of the killer's identity,	確定兇手的身分，
+but we have a list of suspects.	但我們有一份嫌犯名單。
+Sooner or later, we'll figure	我們遲早會查出
+out who he is.	他是誰。
+Are you the Swordman	你是 Shurank 派來的
+sent by Shurank? Good,	Swordman 嗎？很好，
+I've been waiting...	我一直在等……
+Now tell me...	那麼告訴我……
+What message does	Shurank 有什麼
+Shurank have for me?	訊息要給我？
+Killer...	殺手……
+Murderer...	兇手……
+to the killer?	那個殺手怎麼了？
+Did you find out who he is? If you did, why are we sitting around, doing nothing?'	你查出他是誰了嗎？如果查出來了，我們為什麼還坐在這裡什麼都不做？」
+Did you find out who he is? If you did, what are we supposed to do now?'	你查出他是誰了嗎？如果查出來了，我們現在該怎麼做？」
+Did you figure out who's behind all this? If you did, why are we sitting around, doing nothing?'	你查出這一切的幕後主使是誰了嗎？如果查出來了，我們為什麼還坐在這裡什麼都不做？」
+Did you figure out who's behind all this? If you did, what are we supposed to do now?'	你查出這一切的幕後主使是誰了嗎？如果查出來了，我們現在該怎麼做？」
+to the murderer?	那個兇手怎麼了？
+why are we sitting around,	我們為什麼還坐在這裡，
+doing nothing?'	什麼都不做？」
+what are we supposed to do now?'	我們現在該怎麼做？」
+I understand	我理解
+his concerns.	他的擔憂。
+Alright, now please	好，現在請
+give him this answer.	把這個答覆帶給他。
+We haven't found	我們還沒
+out who the murderer	確定兇手
+is for sure. However,	是誰。不過，
+we have a list of suspects	我們有一份嫌犯名單，
+and we'll figure it out soon.	很快就會查出來。
+Thank you for taking the trouble to come this far. Let me reward you with some experience points.	謝謝你費心來到這麼遠的地方。讓我用一些經驗值獎勵你。
+Take care	保重
+of yourself,	自己，
+brave Swordman.	勇敢的 Swordman。
+If you did, why are we sitting around, doing nothing?'	如果查出來了，我們為什麼還坐在這裡什麼都不做？」
+If you did, what are we	如果查出來了，我們
+Do you have any	你有任何
+We should all	我們都應該
+strive to live in	努力與同胞
+peace and harmony	和平和諧地
+with our fellow man.	共同生活。
+But fear, distrust and panic always seem to get in the way and mess up world events. We've got to find it within ourselves to get along with others. Don't you agree?	但恐懼、不信任與恐慌似乎總是從中作梗，攪亂世事。我們必須從自身找到與他人相處的方法。你不同意嗎？
+I try and I try, but sometimes ridiculous things happen and	我一再努力，但有時荒謬的事發生了，
+I can't do anything about them.	我卻什麼都做不了。
+I suppose it's fate. There's no escaping what I can't possibly	我想這就是命運。我無法逃避那些我不可能
+hope to control or understand.	控制或理解的事。
+But I don't think I can be of any help to you. Right now, it seems that I've got problems of my own...	不過我想我幫不上你的忙。現在，看來我自己也有麻煩……
+^3355FFBankley had a pitiable	^3355FFBankley 臉上帶著
+expression on his face.^000000	可憐的表情。^000000
+^3355FFHis body is completely lifeless. There's a long, deep wound in his chest, and a blood drenched knife is clenched in his right hand.^000000	^3355FF他的身體已經完全沒有生命跡象。他的胸口有一道又長又深的傷口，右手緊握著一把沾滿血的小刀。^000000
+^3355FFHe's dead!^000000	^3355FF他死了！^000000
+^3355FFBankley had a sad, pitiable expression on his face. Since the color is still fresh in his cheeks, he died only a little while ago.	^3355FFBankley 臉上帶著悲傷可憐的表情。他的臉頰還有血色，所以他才剛死不久。
+^3355FFThere is a long, deep wound in his chest, and a blood drenched knife is clenched in his right hand.^000000	^3355FF他的胸口有一道又長又深的傷口，右手緊握著一把沾滿血的小刀。^000000
+Even though I can't afford it now, my dream is to travel around the world and visit all of its great cities!	雖然我現在負擔不起，但我的夢想是環遊世界，造訪所有偉大的城市！
+Someday, I'm sure I'll get the chance to make my dreams	總有一天，我相信我會有機會讓夢想
+come true. But for now, I'll have to live as best as I can.	成真。不過現在，我只能盡力過好每一天。
+Still thinking	還在想
+what job you're	你要選
+gonna choose...	什麼職業……
+Listen, if you ever decide to become a Thief--a smart choice	聽著，如果你哪天決定成為 Thief——我得說這是個聰明的選擇——
+I might add--come and talk to me. I'll show you the ropes!	就來找我談談。我會教你訣竅！
+Whaaaat are you	你在這裡
+doin' here? There's	做什~麼？我
+nothing I can teach you!	沒什麼能教你的！
+You're waaay beyond me!	你遠~遠超過我了！
+In fact, I think	其實，我覺得
+you're qualified	你有資格
+to teach me some stuff!	教我一些東西！
+Come on! I need new moves!	拜託！我需要新招式！
+I'm Yierhan.	我是 Yierhan。
+I happen to be	我剛好是
+the guy in charge	負責訓練
+of training new Thieves.	新 Thief 的人。
+Training?	訓練？
+Training? Right now?	訓練？現在？
+Yeah, training. I mean, this kind of stuff is second nature to some people, but other guys need a little more help. So this is one of those 'just in case' things.	對，訓練。我是說，這種事對某些人來說是天生的，但有些人需要多一點幫助。所以這是那種「以防萬一」的東西。
+Right now?	現在？
+Yeah, right now!	對，就是現在！
+But if you're not ready for some reason, I guess I can wait.	不過如果你因為某些原因還沒準備好，我想我可以等。
+Alright, first of all, Thieves use melee attacks. Well, most of us do. There are a few who like using long range Bows. But all of us are good at bein' fast!	好，首先，Thief 用的是近戰攻擊。嗯，我們大多數是。有少數人喜歡用遠程的弓。但我們所有人都很擅長速度！
+So for melee attacks, which stat increases your damage? Come on	那麼對於近戰攻擊，哪個能力值會提升你的傷害？拜託
+now, you should know this if you didn't skip the Novice Training Grounds.	喔，如果你沒跳過 Novice 訓練場，你應該知道這個。
+Say whaaat? ^6B8E23INT^000000 affects magic damage, magic defense and some skills. Thieves don't even work with magic!	你說什~麼？^6B8E23INT^000000 影響的是魔法傷害、魔法防禦和一些技能。Thief 根本不用魔法！
+Yeah, that's right! If you wanna increase your damage, you need	對，沒錯！如果你想提升傷害，你需要
+to put some stat points into ^2F4F2FSTR^000000. Increasing STR also increases	把一些能力點數投入 ^2F4F2FSTR^000000。提升 STR 也會增加
+your Max Weight Limit too.	你的最大負重上限。
+Sure, ^23238EDEX^000000 and LUK can	當然，^23238EDEX^000000 和 LUK
+also increase your attack damage, but they're insignificant compared to STR. I repeat: ^660000insignificant^000000.	也能提升你的攻擊傷害，但跟 STR 比起來微不足道。我再說一次：^660000微不足道^000000。
+Say whaaat? ^23238EDEX^000000 affects	你說什~麼？^23238EDEX^000000 影響的是
+your attack accuracy, not your damage! Well, unless you're using	你的命中率，不是傷害！嗯，除非你用的是
+a Bow. Otherwise, it increases your damage only by a tiny bit.	弓。否則，它只會提升一點點傷害。
+Alright, enough about stats.	好，能力值講夠了。
+You know what? I think I'll just talk to you about the skills that we Thieves use.	你知道嗎？我想我就跟你談談我們 Thief 使用的技能吧。
+So level up your skills, learn a few new ones if you want, and	所以去提升你的技能，想學的話就學幾個新的，
+then come back over here.	然後再回來這裡。
+Okay, let me see your skills. You know you gotta change your battle strategy depending on what skills you have, right? Skills are just as important as stats!	好，讓我看看你的技能。你知道你必須依照你擁有的技能改變戰鬥策略，對吧？技能跟能力值一樣重要！
+You haven't learned any skills yet? Come on, it's your skills that'll set you apart from Novices and everyone else!	你還沒學任何技能嗎？拜託，正是技能讓你與 Novice 和其他人區分開來！
+Level %s Double Attack.	%s 級 Double Attack。
+Nice! This skill gives you the chance to attack twice in one	不錯！這個技能讓你有機會一次攻擊
+attack. Wicked!	打兩下。太讚了！
+Level %s Increase Dodge?	%s 級 Increase Dodge？
+That increases your Flee Rate, meaning you've got a better chance of dodging attacks from your enemies.	它會提升你的迴避率，代表你有更好的機會閃避敵人的攻擊。
+Whoa, so you've	哇，所以你
+got Level %s Steal~	有 %s 級 Steal~
+Now that's the skill which gives our job its name! You can't use	那可是讓我們這份職業得名的技能！不過你不能
+it against people, though...	對人使用……
+But you can use Steal to take items from monsters. If you're lucky, you can get some good items that way. Oh, and Steal doesn't affect monster drop rates.	但你可以用 Steal 從怪物身上拿道具。運氣好的話，可以用這種方式拿到一些好道具。喔，而且 Steal 不會影響怪物的掉落率。
+You've learned	你學了
+Level %s Hiding?	%s 級 Hiding？
+Let's see, you can only learn	我看看，你只能在
+that after learning the Steal skill up to a certain level.	把 Steal 技能學到一定等級後才能學它。
+know Level %s Envenom.	會 %s 級 Envenom。
+You like being dangerous,	你喜歡當個危險人物，
+Eh, but remember.	呃，不過要記住。
+If the monster's too strong for you, you might not be able to poison it. So don't go crazy.	如果怪物對你來說太強，你可能沒辦法讓牠中毒。所以別太瘋狂。
+Level %s Detoxify.	%s 級 Detoxify。
+If you took the trouble to learn that, you must be the cautious	如果你費心學了那個，你一定是
+type or something.	謹慎型的人之類的。
+You can only learn Detoxify	你只能學 Detoxify
+Alright, I guess	好，我想
+if you want to know	如果你想知道
+about any other skills,	任何其他技能，
+I can explain real quick.	我可以快速說明一下。
+skills you want	有你想要
+explained or is this	我說明的技能嗎，還是
+pretty much stuff you	這些差不多都是你
+already know?	已經知道的東西？
+Just like its name,	顧名思義，
+Double Attack gives your attacks the chance to be a double attack, two strikes in one blow.	Double Attack 讓你的攻擊有機會變成二連擊，一擊打兩下。
+gives a nice boost	能大幅提升
+to your Flee Rate that	你的迴避率，這是
+the other jobs don't offer.	其他職業沒有的。
+Why take your lumps when you	能完全避開的話，
+can avoid them altogether?	何必挨打呢？
+Steal is an Active Skill that has the chance of nabbing you some	Steal 是有機會讓你拿到一些免費道具的
+free items! You can't use it against other people, though.	主動技能！不過你不能對其他人使用。
+But you can use Steal to take items from monsters! If you're lucky, you can get some good items that way. Oh, and Steal doesn't affect monster drop rates.	但你可以用 Steal 從怪物身上拿道具！運氣好的話，可以用這種方式拿到一些好道具。喔，而且 Steal 不會影響怪物的掉落率。
+Hiding is an active skill where you submerge yourself underground. You can only stay hidden so long, and you can't move, but sometimes it's better than being found!	Hiding 是讓你潛入地底的主動技能。你只能躲一段時間，而且不能移動，但有時候這總比被發現好！
+Envenom is an offensive Active Skill that every Thief should know. But that's just what I think.	Envenom 是每位 Thief 都應該知道的攻擊型主動技能。不過那只是我的想法。
+Since Thieves deal	因為 Thief
+quite a bit with poison,	常和毒打交道，
+we've got to have a way	我們必須有辦法
+to, well, have a taste	嗯，嘗嘗
+of our own medicine.	自己的藥。
+You can learn Detoxify	你可以學 Detoxify
+I'm tired of explaining these skills anyway. Let's move on to	反正我也解釋這些技能解釋累了。我們進入
+the next part of Thief training...	Thief 訓練的下一個部分吧……
+Now that you're such an expert on skills, I want you to level up your skills and come back, got it?	既然你現在是技能專家了，我要你提升技能後再回來，懂了嗎？
+Alright, we studied the skills and you've been practicing a little, right? You better have...	好，我們研究了技能，你也練習了一點，對吧？最好是有……
+Alright, now I got some actual fight training I want you to do. Here's a chance for you to figure what skills are best for which situations.	好，現在我有一些實戰訓練要你做。這是讓你弄清楚哪些技能最適合哪些情況的機會。
+Go and get me	去幫我拿
+10 ^ff0000Feather of Birds^000000.	10 個 ^ff0000Feather of Birds^000000。
+You can go ahead and kill Pickies to get those. It really shouldn't be that hard. Oh, and use this Wing thingee to come back.	你可以去打 Picky 拿到那些。應該不會太難。喔，還有用這個翅膀之類的東西回來。
+'Ey, you don't	喂，你沒有
+have the 10 ^ff0000Feather of Birds^000000 I asked you for 	我要你拿的 10 個 ^ff0000Feather of Birds^000000 
+Remember, experience is more important	記住，經驗比知識
+that knowledge.	更重要。
+Ah~ there you go.	啊~這就對了。
+Well done, my friend.	做得好，我的朋友。
+These feathers are the token of your self-improvement.	這些羽毛是你自我提升的證明。
+I hope you will continue to do your best.	希望你繼續盡你所能。
+Do you have any question?	你有任何問題嗎？
+Regarding the Traces.	關於那些痕跡。
+You found the traces, huh?	你找到了那些痕跡，是嗎？
+I really didn't want to tell you this	我真的不想告訴你這個，
+as you just have become a thief...but...	因為你才剛成為 thief……不過……
+It was nice to meet you.	很高興認識你。
+Hahaha...nice to meet you, too.	哈哈哈……我也很高興認識你。
+I hope you will do your best to practice hard.	希望你盡力努力練習。
+If you do, you will become one of the greatest thieves.	這樣的話，你會成為最偉大的盜賊之一。
+For your information, Green Herb and Green Potion	順便告訴你，Green Herb 和 Green Potion
+counteracts poison. And if someone	能解毒。而如果有人
+takes out a Red Gemstone in front of you, beware.	在你面前拿出 Red Gemstone，要小心。
+He might try to use poison with the Gemstone.	他可能會試著用寶石施毒。
+So, how are you lately?	那麼，你最近好嗎？
+Fighting against an unknown enemy always	與未知的敵人戰鬥總是
+have a big danger within.	伴隨著很大的危險。
+It seems outsiders have been wielding their power,	外人似乎一直在施展他們的力量，
+so be careful.	所以要小心。
+When you are on adventure, you should be careful	當你在冒險時，對一切都應該
+for everything. Not only monsters are your enemies but	小心。不只怪物是你的敵人，
+people, even your comrades.	人也是，甚至你的同伴也是。
+I heard that an assassin who	我聽說有一名在執行任務的
+was on a misson has never come back.	assassin 再也沒有回來。
+Although the assassin guild was reported his mission was complete,	雖然 assassin 公會回報說他的任務已經完成，
+he has not come back to them yet.	但他還沒回到他們那裡。
+He was a very competent man...as I remember.	他是個非常能幹的人……我記得。
+Anyways, take care of yourself well.	總之，好好保重。
+So, did you complete your mission?	那麼，你完成任務了嗎？
+I know it is a pretty difficult one though.	我知道那是個相當困難的任務。
+let's ask other higher guild members to take care	調查結果就交給其他
+of the result of investigation.	高階公會成員處理吧。
+You did your job perfect and now I want	你把工作做得很完美，現在我要
+you to focus on your skill trainings.	你專注在技能訓練上。
+Please take this.	請收下這個。
+This is a reward for your great job.	這是你出色工作的獎勵。
+Always cherish your dream.	永遠珍惜你的夢想。
+Life without a dream cannot become a perfect one.	沒有夢想的人生不可能完美。
+I am a thief trainer.	我是盜賊訓練師。
+And I can tell you are not a thief.	我看得出你不是 thief。
+You should become a thief if you wanted to	如果你想
+be taught by me...hahaha.	接受我的教導，就應該成為 thief……哈哈哈。
+That's weird, usually only Thieves hang around this joint. What's someone like you doing here? Unless...	真奇怪，通常只有 Thief 會在這裡出沒。像你這樣的人在這裡做什麼？除非……
+I'm here on behalf of 'Mana.'	我是代表「Mana」來的。
+Ah, I've been expecting you. Good good, I asked Mana for help with something.	啊，我一直在等你。很好很好，我請 Mana 幫我一件事。
+You came at just the right time. You see, there have been something strange has been found in South Morroc.	你來得正是時候。你看，在 Morroc 南方發現了一些奇怪的東西。
+Basically, we found traces of poison there were used in a fight. We were going to investigate it, but we've been distracted by other pressing matters.	基本上，我們在那裡發現了戰鬥中使用過毒的痕跡。我們本來要調查，但被其他緊急的事情分了心。
+That's why we've been asking support from the Mage Guild. Fortunately, I'm well acquainted with Mana, so...	所以我們一直在請求魔法師公會的支援。幸好，我和 Mana 很熟，所以……
+Anyway, please head to South Morroc since it seems to be the best place to begin your investigation. You'll see what we've found right outside the South Morroc gate.	總之，請前往 Morroc 南方，那裡似乎是開始調查的最佳地點。你會在 Morroc 南門外看到我們發現的東西。
+There's stories of some highly skilled Assassin that has never returned from a mission...	有傳聞說一名技藝高超的 Assassin 執行任務後就再也沒有回來……
+What's strange about it is that the Assassin Guild has reported that the mission was actually completed.	奇怪的是，Assassin 公會回報說任務其實已經完成了。
+Be careful, my friend. It seems your mission might be related to that mysterious Assassin...	要小心，我的朋友。你的任務似乎和那名神秘的 Assassin 有關……
+So how is it going lately?	那麼你最近怎麼樣？
+I have had so many other works recently	我最近有太多其他工作，
+to focus on the investigation.	沒辦法專心調查。
+I finished to investigate.	我調查完了。
+Ah, please take my token of gratitute.	啊，請收下我的謝禮。
+I will send a message to 'Mana' regarding your help.	我會傳訊息給「Mana」，告訴她你幫了忙。
+As I assumed, it was not done by only a group.	如我所料，這不是只有一個集團做的。
+There are at least two or three groups involved with this.	至少有兩三個集團牽涉其中。
+Hmm...I am concerned that something bad might happen soon.	嗯……我擔心很快會發生什麼壞事。
+The most romantic 	沙漠中最浪漫的
+thing in the desert is	事，當然
+of course the sand storm. Hahaha.	是沙塵暴。哈哈哈。
+[Bishop Paul]	[Paul 主教]
+[Guildmaster]	[公會會長]
+[The Anonymous One]	[無名氏]
+[Sir Gray]	[Gray 爵士]
+[Assassin 'Khai']	[Assassin「Khai」]
+[Captain Herman]	[Herman 隊長]
+[Sir Siracuse]	[Siracuse 爵士]
+[Sister Cecilia]	[Cecilia 修女]
+[Hunter Guildmaster]	[獵人公會會長]
+[Lady Amy]	[Amy 夫人]
+[Hunter Sherin]	[獵人 Sherin]
+[Sir Windsor]	[Windsor 爵士]
+[Father Peter]	[Peter 神父]
+[Ferocious-looking guy]	[兇神惡煞的傢伙]
+[Sir Andrew]	[Andrew 爵士]
+[Sir Edmond]	[Edmond 爵士]
+[Hunter Guildsman]	[獵人公會成員]
+[Demon Hunter]	[惡魔獵人]
+Mmm?	嗯？
+[Assassin Expert 'Huey']	[Assassin 專家「Huey」]
+Swordman %s.	Swordman %s。
+How are the tests?	測驗進行得如何？
+[Dark Lord]	[黑暗之王]
+[Blacksmith Guildsman]	[鐵匠公會成員]
+I would like to take the test to change jobs.	我想參加轉職測驗。
+What is the	什麼是
+[Wizard Guildsman]	[巫師公會成員]
+Why did you	你為什麼
+Your name is	你的名字是
+It may be difficult,	也許會很困難，
+but do your best.	但盡力而為吧。
+This is not a normal	這不是一般的
+Anyway, take this	總之，拿著這個
+Ah~ You do not know	啊~你不知道
+who to visit next?	接下來該去找誰嗎？
+It's just that	只是
+you had that	你臉上
+look on your	有那種
+face.	表情。
+come to Amy?	來找 Amy？
+[Hunter]	[Hunter]
+Give me a minute.	給我一點時間。
+Silence	沉默
+Do you have	你有
+something to	什麼事
+ask me?	要問我嗎？
+Are you interested	你有興趣
+What should you do?	你應該做什麼？
+What is the test?	測驗是什麼？
+Any warnings?	有什麼注意事項嗎？
+Begin test.	開始測驗。
+May God bless you...	願神祝福你……
+Blind	失明
+^8E6B23%s %s^000000, and	^8E6B23%s 個 %s^000000，以及
+^8E6B23%s %s^000000, the kind	^8E6B23%s 個 %s^000000，就是
+you can buy from	可以從
+an NPC shop.	NPC 商店買到的那種。
+^3355FFThe handle reads:	^3355FF握柄上寫著：
+of Geschupenschte	Geschupenschte
+Mark 2.' It does seem	Mark 2。」它似乎
+to have a completely	有種完全
+different feel.^000000	不同的感覺。^000000
+your receipt.	你的收據。
+Chaos	混亂
+3. Which of the following	3. 以下哪一個
+%s points...	%s 分……
+the Prontera Chivalry.	Prontera Chivalry。
+let's begin!	我們開始吧！
+let's begin.	我們開始吧。
+Wrong!	錯！
+Aww~	唉~
+a Knight?	Knight？
+What is it...	是什麼……
+wisely.	明智地。
+First...	首先……
+I apologize for	我很抱歉
+What brings you	是什麼風把你
+What are the passing requirements?	及格的條件是什麼？
+This is to test your ability to move swiftly and locate targets in various situations.	這是測試你在各種情況下迅速移動與找到目標的能力。
+I'll send you right now.	我現在就送你過去。
+I'll send you to the testing place. There is a waiting room, but if someone else is taking the test, you must wait in the chatroom.	我會送你到考場。那裡有等候室，但如果有其他人正在考試，你必須在聊天室裡等待。
+Let's begin.	我們開始吧。
+Good. I will send you to the training ground. When you get there, please speak to Brother Peter who is in charge of the training.	很好。我會送你到訓練場。到了之後，請和負責訓練的 Peter 修士說話。
+take your time.	慢慢來。
+May God grant you	願神賜予你
+the strength to	克服恐懼的
+overcome your fears...	力量……
+Brother %s...	%s 弟兄……
+Sister %s...	%s 姊妹……
+these days?	最近？
+It wasn't done in one try like mine was, but I'll let you slide...	雖然不像我那樣一次就成功，但我就放你一馬吧……
+*sneeze* Don't relax just yet, there's still the matter of the third and final test.	*哈啾* 先別放鬆，還有第三個也是最後的測驗。
+I advise you to rest a bit while the final test is prepared. Your gonna need it. Hahahahaha~	我建議你在準備最終測驗時休息一下。你會需要的。哈哈哈哈哈~
+[Arena Assistant]	[競技場助手]
+You can't change to the Blacksmith Job Class without first using all your skill points. Please come back after wisely using your skill points.	你必須先用完所有技能點數才能轉職為 Blacksmith。請明智地使用技能點數後再回來。
+Oh ho ho!	喔呵呵！
+You're a Merchant!	你是 Merchant！
+Excellent! I was	太好了！我正
+in need of some help!	需要幫手！
+Comodo - Berserk Potion	Comodo - Berserk Potion
+Stun	暈眩
+by a Merchant?	由 Merchant？
+5. Where is the	5. 哪裡是
+7. Which one of the following	7. 以下哪一個
+has the highest defense rate?	防禦率最高？
+Panties	內褲
+8. For Level 3 weapons,	8. 對於 3 級武器，
+what is the ^8E6B23Safe^000000 limit	^8E6B23安全^000000精煉上限
+for upgrading?	是多少？
+up to + 3	到 + 3
+up to + 4	到 + 4
+up to + 5	到 + 5
+up to + 6	到 + 6
+Credit	信用
+Money	金錢
+Rhetoric	修辭
+Oh ho ho~	喔呵呵~
+at the handle...	在握柄上……
+You still haven't	你還沒有
+Here is	這是
+When will my	我的……什麼時候
+^666666*Ghyklk*^000000	^666666*咯咯*^000000
+4. In which town	4. 在哪個城鎮
+this is the	這是
+Prontera Chivalry.	Prontera Chivalry。
+I want to change my job to a Knight.	我想轉職為 Knight。
+Just visiting.	只是來看看。
+Lastly...	最後……
+We, the members of the	我們
+Prontera Chivalry, are putting our best effort in protecting peace in this world.	Prontera Chivalry 的成員正盡最大努力守護這個世界的和平。
+Even during the battles we face each and every day, we dream of	即使在每天面對的戰鬥中，我們也夢想著
+a bright future that is to come.	即將到來的光明未來。
+^236B8E%s %s^000000 and	^236B8E%s 個 %s^000000 和
+I shall be	我會
+Offense and defense.	攻擊與防禦。
+Is there a way to have both without compromising one or the other?	有沒有辦法兩者兼得而不犧牲任何一方？
+Two-handed weapons greatly	雙手武器大幅
+improve your offense but decrease your defenses. Is there something that can overcome this weakness?	提升你的攻擊力，卻會降低你的防禦力。有什麼能克服這個弱點嗎？
+A weapon or some sort	那樣的武器或某種
+of technique like that	技術
+would help Knights greatly...	對 Knight 會有很大的幫助……
+For your next	你的下一個
+You again?	又是你？
+everyone else's	其他人的
+the captain.	隊長。
+waiting room.	等候室。
+the Prontera Chivalry~	Prontera Chivalry~
+to the captain	給隊長
+anything more.	再多。
+So listen carefully	所以仔細聽好
+You are a Knight and you are looking for a party in Morroc.	你是 Knight，正在 Morroc 找隊伍。
+How would you go about doing so?	你會怎麼做？
+Open a chat room and wait.	開一個聊天室等待。
+Pick it up and keep it.	撿起來收著。
+I'll let you	我會讓你
+Wandering Swordman?	流浪的 Swordman？
+The life that you	你想要的
+want will soon be	人生很快就會
+before your eyes.	出現在你眼前。
+Everything will	一切都會
+come in perfect	井然有序地
+order.	到來。
+Young one,	年輕人，
+use your time	運用你的時間
+No point in	時間過去之後
+harboring regret	懷抱悔恨
+once time has passed.	也沒有意義。
+A young Swordman.	一位年輕的 Swordman。
+decide to become	決定成為
+Ah, a wonderful idea. A Knight's strength must be used to protect the weak and defend righteousness.	啊，真是個好主意。Knight 的力量必須用來保護弱者、捍衛正義。
+Sadly, there are a few Knights who shame us by forgetting the ideals that should be basic to Knighthood...	可悲的是，有少數 Knight 忘記了 Knight 精神最基本的理想，讓我們蒙羞……
+My friends.	我的朋友們。
+Health is	健康是
+every man's	每個人的
+treasure!	寶藏！
+You are an Archer, and you don't know where you should go to hunt. What do you do?	你是 Archer，不知道該去哪裡狩獵。你會怎麼做？
+[Guild Receptionist]	[公會接待員]
+You will pass if you are able to escape in the 12 o'clock direction of the map after you hit the switch.	按下開關後，如果你能從地圖的 12 點鐘方向逃出，就算及格。
+Hmm. Warnings... Well, if you fall into a trap, you have to start from the beginning. Also, only one person can take the test at a time.	嗯。注意事項……嗯，如果你掉進陷阱，就必須從頭開始。另外，一次只能有一個人參加測驗。
+If the person in front succeeds, resigns or fails, the next person waiting in the chatroom is sent to the testing area. If nobody is waiting, the test will begin as soon as you enter the chatroom.	如果前面的人成功、放棄或失敗，在聊天室等待的下一個人就會被送到考場。如果沒有人在等，你一進入聊天室測驗就會開始。
+You have to hunt down certain monsters with a particular name, but you must avoid all of the traps here at the same time.	你必須獵殺某些有特定名字的怪物，同時避開這裡所有的陷阱。
+Within the given time, you will start in the 6 o'clock direction of the map, hunt the target monsters, and hit the escape switch that will appear in the center of the map.	在限定時間內，你會從地圖的 6 點鐘方向出發，獵殺目標怪物，然後按下出現在地圖中央的逃脫開關。
+You will pass if you are able to escape in the 12 o'clock direction of the map when the switch is activated.	開關啟動後，如果你能從地圖的 12 點鐘方向逃出，就算及格。
+Mmm. Warnings... Well, if you fall into a trap, you have to start the test over from the beginning. And only one person can take the test at a time.	嗯。注意事項……嗯，如果你掉進陷阱，就必須從頭開始測驗。而且一次只能有一個人參加測驗。
+If the person currently taking the test passes or fails, the next person waiting in the chatroom is sent to the testing area. If nobody is waiting, the test will begin as soon as you enter the chatroom.	如果目前參加測驗的人及格或失敗，在聊天室等待的下一個人就會被送到考場。如果沒有人在等，你一進入聊天室測驗就會開始。
+Oh, you must be	喔，你一定是
+Re-test	重考
+with you, brother.	與你同在，弟兄。
+with you, sister.	與你同在，姊妹。
+I want to be a Priest.	我想成為 Priest。
+May god bless you, brother.	願神祝福你，弟兄。
+May god bless you, sister.	願神祝福你，姊妹。
+I believe.	我相信。
+Brother %s!	%s 弟兄！
+Sister %s!	%s 姊妹！
+Are you here to help an Acolyte friend for the spiritual training? That's great~ I think you'll do a good job.	你是來幫一位 Acolyte 朋友進行心靈訓練的嗎？太好了~我想你會做得很好。
+Please hold on.	請稍等。
+I want to go back.	我想回去。
+Hm? What is it you need?	嗯？你需要什麼？
+Well, no problem. You can	嗯，沒問題。你可以
+afford to take your time.	慢慢來。
+You wanna go back??	你想回去？？
+I understand. I suppose you have some important reason or business that you must attend to. Come back whenever you can.	我明白。我想你有重要的理由或事情必須處理。有空時再回來吧。
+Please hold on for a while. Another acolyte is in the training ground right now.	請稍等一下。另一位 acolyte 現在正在訓練場裡。
+If you want to take the test, please wait a while and talk to me again.	如果你想參加測驗，請等一下再跟我說話。
+Good choice!	好選擇！
+Now go!!	現在去吧！！
+Never step into	永遠別再
+the light again!	踏入光明！
+^330033Don't ever come back!^000000	^330033永遠別再回來！^000000
+continue your training.	繼續你的訓練。
+A Priest trainee, eh?	Priest 見習生，是嗎？
+Well, you got the wrong person. If you're supposed to meet up with me at all, it'd be later.	嗯，你找錯人了。如果你真的要來見我，也應該是之後的事。
+The first test is collecting magic items.	第一個測驗是收集魔法道具。
+^3355FFRed Gemstone^000000 10 each,	^3355FFRed Gemstone^000000 各 10 個，
+^3355FFBlue Gemstone^000000 10 each,	^3355FFBlue Gemstone^000000 各 10 個，
+^3355FFYellow Gemstone^000000 10 each,	^3355FFYellow Gemstone^000000 各 10 個，
+^3355FFGreen Live^000000 5 each,	^3355FFGreen Live^000000 各 5 個，
+^3355FFRed Blood^000000 5 each,	^3355FFRed Blood^000000 各 5 個，
+^3355FFWind of Verdure^000000 5 each,	^3355FFWind of Verdure^000000 各 5 個，
+It might be a bit hard, so be careful, I wouldn't want you ending up like most of the Mages that come for these exams...poor souls indeed, may they rest in peace. ~Hehehe.	可能有點難，所以要小心，我可不希望你落得跟大多數來參加這些考試的 Mage 一樣的下場……真是可憐的靈魂，願他們安息。~嘿嘿嘿。
+I would like to continue with the tests.	我想繼續進行測驗。
+Napalm Beat Lv 4	Napalm Beat Lv 4
+SP 40, 6 times	SP 40，6 次
+SP 35, 6 times	SP 35，6 次
+SP 40, 7 times	SP 40，7 次
+SP 35, 7 times	SP 35，7 次
+Hahahaha~ Don't relax just yet, there's still the third test.	哈哈哈哈~先別放鬆，還有第三個測驗。
+*sneeze* I advise you to rest a bit while the final test is prepared...Hahahahah~	*哈啾* 我建議你在準備最終測驗時休息一下……哈哈哈哈~
+You got %s points.	你得到了 %s 分。
+[Dog called 'Maria']	[一隻叫「Maria」的狗]
+You seem lost...	你看起來迷路了……
+You've applied, and now you're looking for the items right?	你已經申請了，現在在找道具，對吧？
+I can't help you directly, but I can give you some advice.	我不能直接幫你，但我可以給你一些建議。
+But come back when	不過等你
+the requirements.	符合條件時再回來。
+You scored	你的分數是
+Being an Assassin means	成為 Assassin 代表
+Hey hey. I don't have time for chit-chat, I'm a pretty busy guy. There's all these Merchants working hard to become Blacksmiths.	嘿嘿。我沒時間閒聊，我是個大忙人。有好多 Merchant 正在努力成為 Blacksmith。
+Wait a minute, I think I've met you before.	等一下，我想我見過你。
+Ummm.....	嗯……
+Are you the one who broke my weapon and ran away? Or are you the one who tortured me so that I'd forge a weapon for you? Why can't I remember?	你是那個弄壞我的武器然後跑掉的人嗎？還是那個折磨我、逼我幫你鍛造武器的人？我怎麼想不起來？
+I can't remember who you are for the life of me. Is this deja vu?	我怎麼也想不起來你是誰。這是既視感嗎？
+Argh!! This is really bugging me! But still, I can sense that there's something special about you. Oh well, whatever. Have a good day~	啊啊！！這真讓我心煩！不過，我感覺得到你有什麼特別之處。喔好吧，隨便啦。祝你有美好的一天~
+We are Workers of Steel,	我們是鋼鐵工匠，
+the Blacksmith Guild.	鐵匠公會。
+We pour the fervor	我們把靈魂的熱忱
+and passion of our souls into	與激情注入
+our craft. Our skills of melting metal into new weapons	我們的手藝。我們把金屬熔化成新武器
+and tools is truly a form of art!	和工具的技術，真正是一門藝術！
+what a very	真是一位
+pretty lady!	美麗的小姐！
+Are you interested in	你有興趣
+becoming a Blacksmith?	成為 Blacksmith 嗎？
+First, you must become a Merchant before you can become a Blacksmith. Go to the city of Alberta to learn the Merchant trade.	首先，你必須先成為 Merchant 才能成為 Blacksmith。去 Alberta 城學習 Merchant 的行業吧。
+Oh, are you interested in having a weapon forged? I'm sorry to disappoint you, but I actually have a lot of business to attend to.	喔，你有興趣請人鍛造武器嗎？很抱歉讓你失望，但我其實有很多事要處理。
+There's not much we can offer you here. And you can't really help out around here unless you know how to make stuff...	我們這裡沒什麼能給你的。而且除非你知道怎麼做東西，否則在這裡也幫不上忙……
+Oh? What's a magic user doing here? I'm surprised. Usually this kind of rough work is beneath you intellectual types.	喔？魔法使用者在這裡做什麼？我很驚訝。通常這種粗活對你們這些知識份子來說太低下了。
+Oh! Am I correct in assuming you're a member of the Clergy? Would you please bless me before you leave!	喔！我猜你是神職人員對吧？在你離開前能請你祝福我嗎！
+But there really isn't anything for you to steal here. Well, there are the Daggers we keep in the back, but...	不過這裡真的沒什麼東西能讓你偷。嗯，後面倒是有我們存放的短劍，不過……
+So how's the pharmacy business going on recently?	那麼最近藥局的生意怎麼樣？
+Well, my forging business does not seem to grow any longer.	嗯，我的鍛造生意好像沒辦法再成長了。
+Oh! Long time no see.	喔！好久不見。
+Have you come to purchase supplies from Christopher? These days I'm stuck behind this desk. My body's itching to strike the ol' anvil.	你是來向 Christopher 買補給品的嗎？最近我一直被困在這張桌子後面。我的身體好想敲打那個老鐵砧。
+Why don't you stop struggling	何不別再當 Merchant
+to make zeny as a Merchant and	辛苦地賺 zeny，
+join the elite Blacksmith class?	加入菁英的 Blacksmith 職業呢？
+If you're interested, fill out this application with your name	如果你有興趣，請在這份申請書上填寫你的名字
+and Job Level.	和職業等級。
+Fill out Application.	填寫申請書。
+What are the requirements?	有什麼條件？
+Um, I need to think about it.	嗯，我需要考慮一下。
+Looks like you	看來你
+meet the Job Level	符合職業等級的
+Requirement.	條件。
+You see, we don't accept just anybody into our guild. First, we only accept experienced Merchants with a true desire to become great Blacksmiths. Let's see...	你看，我們公會不是誰都收的。首先，我們只接受真心想成為偉大 Blacksmith 的資深 Merchant。我看看……
+^3355FF*Shuffling of papers*^000000	^3355FF*翻動文件的聲音*^000000
+One of our Blacksmiths in Einbech, ^8E6B23Geschupenschte^000000 has sent us word that he's short on help. Your first test of character will be to help him out.	我們在 Einbech 的一位 Blacksmith ^8E6B23Geschupenschte^000000 傳話說他人手不足。你的第一個品格測驗就是去幫他。
+Be careful	要小心
+and good luck!	祝你好運！
+Hmmm, it seems that you lack experience as a Merchant. We require that you are at least Job Level 40, you see.	嗯，看來你身為 Merchant 的經驗不足。你知道的，我們要求至少職業等級 40。
+I feel bad turning you away after you've come so far, but rules are rules. Sorry to disappoint you, but we'll welcome you back once you're ready.	你大老遠來卻被拒絕，我很過意不去，但規定就是規定。抱歉讓你失望，等你準備好我們會歡迎你回來。
+You want to know our requirements? First, you need to have Job Level 40 or higher as a Merchant. Second, you need to pass a test that will be given by the Blacksmith Guild.	你想知道我們的條件？第一，你身為 Merchant 必須達到職業等級 40 以上。第二，你必須通過鐵匠公會給的測驗。
+The test may consist of difficult tasks, but it's definitely not impossible. You will need to deliver certain items to different areas around the world	測驗可能包含困難的任務，但絕對不是不可能。你需要把某些道具送到世界各地
+to complete the test.	才能完成測驗。
+to see you again.	再見到你。
+You haven't left yet?	你還沒走嗎？
+Go to Alberta and find ^8E6B23Geschupenschte^000000. Finish helping him out, and when you're done, come back to me.	去 Alberta 找 ^8E6B23Geschupenschte^000000。幫他完成工作後，再回來找我。
+Was the work you did for ^8E6B23Geschupenschte^000000 to your liking? He's known for being pretty exacting...	你為 ^8E6B23Geschupenschte^000000 做的工作還合你的意嗎？他以要求嚴格聞名……
+Great job!!	做得好！！
+You have passed	你通過了
+the first test...	第一個測驗……
+Hm? You look surprised.	嗯？你看起來很驚訝。
+I guess you didn't know that there's more than one test. 	我想你不知道測驗不只一個。
+Haha, but don't worry, you are not going to travel that far.	哈哈，不過別擔心，你不用跑那麼遠。
