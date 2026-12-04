@@ -15600,3 +15600,75 @@ You seem to have a lot of time on your hands. Why don't you do something more pr
 You're the Swordman from before. What happened, did you fail?	你是之前那個 Swordman。怎麼了，失敗了嗎？
 Let me retake the test.	讓我重新接受測驗。
 What kind of test was that?!	那是什麼測驗啊？！
+I'll let you retake the test as much as you like. But if you continuously fail, there's an inherent problem with your	你想重考幾次都可以。但如果一直失敗，那就是你的
+state of mind.	心態本身有問題。
+Where have you left your Rosary? You can't let that lie around just anywhere. We are supposed to be warriors of holiness.	你把 Rosary 放到哪裡去了？那可不能隨便亂放。我們應該是神聖的戰士。
+Carelessly losing things is an attitude for mere Swordsmen. If you really want to retake the test, you must respect the Crusader traditions.	粗心大意弄丟東西是普通 Swordsman 的態度。如果你真的想重考，就必須尊重 Crusader 的傳統。
+Your problem is your habit of hitting monsters the moment you see one. You must develop your patience and endurance.	你的問題在於一看到怪物就出手的習慣。你必須培養耐心與毅力。
+Just focus...	專心就好……
+Your only goal is to walk from one end of the corridor to the other. It's simple when you think	你唯一的目標就是從走廊的一端走到另一端。仔細想想
+about it.	其實很簡單。
+No matter what you do, do not kill any of the monsters. This time, think carefully before you draw your sword.	無論如何，都不要殺死任何怪物。這次拔劍之前請好好想清楚。
+Who are you to say that you don't like my test? With that kind of attitude, you'll never become a Crusader.	你憑什麼說你不喜歡我的測驗？以那種態度，你永遠成不了 Crusader。
+I can understand if you are easily frustrated, but you must overcome your frustration to pass this test.	我能理解你容易感到挫折，但你必須克服挫折才能通過這個測驗。
+Hmm, seems like you did well. It shouldn't have been too hard. You no longer have any business	嗯，看來你做得不錯。應該不會太難。你和我已經沒有
+with me.	什麼事要辦了。
+For your next test, go look for Gabriel Valentine in the Prontera Sanctuary. Well then, I'll see you around.	下一個測驗，去 Prontera 聖堂找 Gabriel Valentine。那麼，後會有期。
+You still have tests to complete if you want to become a Crusader, don't you?	如果你想成為 Crusader，你還有測驗要完成，不是嗎？
+Welcome, fellow Crusader.	歡迎，Crusader 同伴。
+coming along?	進展如何？
+You must not forget to train everyday, and prepare for the day the Holy War will come upon us.	千萬別忘了每天修練，為聖戰降臨的那天做好準備。
+Welcome, I am a Crusader.	歡迎，我是 Crusader。
+I am preparing for the	我正在準備迎接
+If you are interested in becoming a Crusader, you must train first as a Swordman. Come and visit us again when you believe that you have learned enough as a Swordman...	如果你有興趣成為 Crusader，必須先以 Swordman 的身分修練。等你覺得作為 Swordman 學得夠多了，再來拜訪我們吧……
+We are located in the Prontera Central Palace, so if you have time, it wouldn't hurt to stop by.	我們位於 Prontera 中央宮殿，如果有空，順道來看看也無妨。
+Welcome, we are Crusaders.	歡迎，我們是 Crusader。
+I hope you will train yourself in preparation for the future as well.	希望你也能為了將來而鍛鍊自己。
+Welcome. We are Crusaders.	歡迎。我們是 Crusader。
+If you would like to become a Crusader, please speak with our leader in the Prontera Central Palace.	如果你想成為 Crusader，請到 Prontera 中央宮殿和我們的首領談談。
+Did you do well	那些痛苦的測驗
+on those painful tests?	你表現得好嗎？
+I will be conducting your next test.	你的下一個測驗由我負責。
+My name is Gabriel Valentine. I, too, am preparing for the Holy War. For the time being, I act as guard for this church.	我叫 Gabriel Valentine。我也在為聖戰做準備。目前我擔任這座教堂的守衛。
+I will test to see if you have acquired the knowledge that is necessary to become a Crusader.	我要測驗你是否已具備成為 Crusader 所需的知識。
+We can't very well win the Holy War just by swinging a sword.	光靠揮劍可打不贏聖戰。
+you 10 questions.	你 10 個問題。
+Answer them correctly.	請正確回答。
+Did you prepare	這次測驗
+well for this test?	你準備好了嗎？
+Let's try again,	我們再試一次，
+shall we...?	好嗎……？
+Once again, I'm going	我會再一次
+to give you 10 questions	給你 10 個問題
+choose the correct answer.	請選出正確答案。
+1. Which attribute is the most effective in atttacking the Undead?	1. 攻擊不死族時，哪種屬性最有效？
+Neutral	無屬性
+Undead	不死屬性
+Holy	聖屬性
+2. If the monster is a Level 2 Undead, how much more damage does a Holy attack do compared to Fire?	2. 如果怪物是 2 級不死屬性，聖屬性攻擊比火屬性攻擊多造成多少傷害？
+3. What item can you not get from an Evil Druid?	3. 哪個道具無法從 Evil Druid 身上取得？
+4. Which Undead monster	4. 哪個不死族怪物
+has the highest HP?	HP 最高？
+5. Which of the following monsters is a different size than the others?	5. 以下哪個怪物的體型和其他不同？
+6. Which card grants you tolerance to Undead property attacks?	6. 哪張卡片能讓你抵抗不死屬性攻擊？
+7. What was the relationship between Munak and Bongun before they passed away?	7. Munak 和 Bongun 生前是什麼關係？
+Big Brother and Little Sister	哥哥和妹妹
+Childhood friends in the same village	同村的青梅竹馬
+Stepbrother and sister	異父異母的兄妹
+Complete strangers	完全陌生的人
+8. Which of the following monsters is not aggressive?	8. 以下哪個怪物不是主動攻擊型？
+9. What is the name of the shield in which a Munak Card has been inserted?	9. 插入 Munak Card 的盾牌叫什麼名字？
+10. Which of the following monsters does not drop Memento?	10. 以下哪個怪物不會掉落 Memento？
+1. Which of the following monsters is a different attribute than the others?	1. 以下哪個怪物的屬性和其他不同？
+2. Which sword is effective in attacking Demon monsters?	2. 哪把劍攻擊惡魔系怪物有效？
+3. Which item is NOT dropped by Dokebi?	3. 哪個道具不是 Dokebi 掉落的？
+4. Which Demon monster has the most HP?	4. 哪個惡魔系怪物 HP 最多？
+5. Which Demon monster is a different size than the others?	5. 哪個惡魔系怪物的體型和其他不同？
+6. Which shield reduces damage inflicted by Demon monsters?	6. 哪面盾牌能減少惡魔系怪物造成的傷害？
+7. Which attribute is the most effective on the Wind Ghost?	7. 對 Wind Ghost 最有效的是哪種屬性？
+8. Which monster is different from the other Demon monsters?	8. 哪個怪物和其他惡魔系怪物不同？
+9. What effect does the Marionette Card have?	9. Marionette Card 有什麼效果？
+10. Which of the following is an effective way to react when encountering a demon monster?	10. 遇到惡魔系怪物時，以下哪種反應方式有效？
+Scream, 'Evil one, go away!'	大喊「邪惡之物，退散！」
+Offer your soul and get a deal.	獻出你的靈魂做交易。
+Put Holy Water on a weapon and attack.	在武器上塗 Holy Water 後攻擊。
