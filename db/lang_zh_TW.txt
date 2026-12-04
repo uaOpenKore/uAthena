@@ -14466,3 +14466,540 @@ Do not be like the wild	別像那隻被花吸引的
 wolf drawn to the flowers.	野狼。
 In your efforts to gain something else, you may end up sacrificing something precious to you.	在努力得到其他東西的過程中，你可能會犧牲對你珍貴的東西。
 Cultivating joy and happiness	培養喜悅與幸福
+is much like cultivating flowers.	就像培育花朵一樣。
+If something is missing, the	如果缺了什麼，
+flower will wilt away...	花就會枯萎……
+to this kind of place?	來這種地方？
+I want to learn how to experiment.	我想學怎麼做實驗。
+Tell me more about flowers.	告訴我更多關於花的事。
+learn Alchemy?	學鍊金術？
+Everything I know,	我所知道的一切，
+I've learned for the	都是為了
+sake of making my	讓我的夢想
+dream come true...	成真而學的……
+I'll teach	我會教
+you the basics...	你基礎……
+But everything you	不過你之後
+learn afterwards must	學的一切都必須
+be directed through	由你自己的
+your own motivations.	動機引導。
+how to make simple	如何製作簡單的
+medicine. So please	藥。所以請
+bring the following	馬上帶來以下
+materials right away.	材料。
+^551A8B3 Empty Bottles^000000,	^551A8B3 個 Empty Bottle^000000，
+Once you have	等你
+prepared everything,	都準備好了，
+Flowers...?	花……？
+In the darkest	在我心中
+recesses of my mind,	最黑暗的角落，
+there is a blossum	有一朵花
+that I faintly remember...	我隱約記得……
+For the one that	為了我
+I love, I put all	所愛的人，我把
+of my efforts into	所有的努力都投入
+researching that one thing.	研究那一件事。
+I won't tell you the details,	我不會告訴你細節，
+but I was basically researching	但基本上我在研究
+the relationship between	狼與花之間的
+wolves and flowers.	關係。
+But yes...	不過是的……
+It was a flower.	那是一朵花。
+With its shine, it was said	據說它的光芒
+to let you see paradise.	能讓你看見天堂。
+The ^551A8BIllusion Flower^000000...	^551A8BIllusion Flower^000000……
+I even made	我甚至做出了
+a Homunculus,	一個 Homunculus，
+but no one believed that I could create new life from a flower...	但沒有人相信我能從一朵花創造出新的生命……
+Well, some other things happened, and now I have nothing left. Time no longer has any meaning for me.	嗯，後來發生了一些事，現在我什麼都不剩了。時間對我來說已經沒有任何意義。
+Where have you gone?	你去哪裡了？
+I hope you're in a field	希望你在一片
+of beautiful flowers...	美麗的花田裡……
+Consider what	想想什麼
+is most precious	對你來說
+to you. It cannot	最珍貴。如果你
+be protected if you	不認清它，
+do not recognize it.	就無法保護它。
+You are the one who	你就是那個
+wishes to learn Alchemy.	想學鍊金術的人。
+Have you prepared everything?	你都準備好了嗎？
+That Illusion Flower.	那朵 Illusion Flower。
+How did you get that?	你是怎麼得到的？
+Where did you find it?!	你在哪裡找到的？！
+The flower that slowly	在月光下
+blooms under the	慢慢綻放的
+moonlight?	那朵花？
+It's beautiful...!	好美……！
+Th-That flower...	那、那朵花……
+Please let me see it.	請讓我看看。
+The Illusion Flower!	Illusion Flower！
+Uwaaaaaaah!!	嗚哇啊啊啊啊！！
+as to let me have this flower?	能把這朵花給我嗎？
+I'm sure that this is the Moonlight Flower that I've been seeking!	我確定這就是我一直在尋找的 Moonlight Flower！
+Sorry, I can't give it to you.	抱歉，我不能給你。
+I brought it to give to you.	我帶來就是要給你的。
+You can't give	你不能把
+such a precious	這麼珍貴的
+flower to just anyone.	花隨便給人。
+Well... It's okay.	嗯……沒關係。
+It just brought back old memories. I shouldn't have asked in the first place. In any case, please bring what is needed for the experiment.	它只是勾起了往日的回憶。我一開始就不該問的。總之，請把實驗需要的東西帶來。
+Please leave that flower	請把那朵花
+somewhere else. It brings	放到別處。它勾起
+back too many memories...	太多回憶了……
+serious?!	你是認真的嗎？！
+Such a precious flower.	這麼珍貴的花。
+Ah, Harmona, my love...	啊，Harmona，我的愛……
+I shall repay you for this.	我會報答你的。
+I shall plant all of my knowledge of Alchemy directly into your mind...	我會把我所有的鍊金術知識直接植入你的腦中……
+Open your eyes wide,	睜大你的眼睛，
+and look into my eyes!!	看著我的眼睛！！
+Don't stop until the end!!	直到最後都別停下！！
+^666666*Gasp...*^000000	^666666*倒抽一口氣……*^000000
+You are now	你現在是
+an Alchemist!!	Alchemist 了！！
+Go to the Union	去協會
+and cast away the last	拋開 Merchant 生活的
+vestiges of Merchant life!!	最後痕跡吧！！
+Seems like you have everything ready. As promised, I will teach you how to make simple medicine.	看來你都準備好了。如約定的，我會教你怎麼製作簡單的藥。
+First, prepare the Medicine Bowl. Then, you put the Herbs inside, like this, and slowly crush them.	首先，準備 Medicine Bowl。然後，像這樣把藥草放進去，慢慢搗碎。
+Pour small amounts	倒入少量
+of clean water and stir	乾淨的水，攪拌
+the mixture until it thickens.	直到混合物變稠。
+Afterwards, add some more Herbs.	之後，再加入一些藥草。
+That's how you make it. If you think you have enough, gently pour the mixture into an empty bottle.	就是這樣做的。如果你覺得夠了，就把混合物輕輕倒進空瓶子裡。
+There you go,	好了，
+it's complete.	完成了。
+Now, make some medicine	現在，用我剛才
+using the simple procedure	說明的簡單程序
+I just explained to you.	做些藥吧。
+Prepare the Medicine Bowl.	準備 Medicine Bowl。
+Put the Medicine Bowl on your head.	把 Medicine Bowl 戴在頭上。
+Kick the Medicine Bowl.	踢 Medicine Bowl。
+Put some dirt in the Medicine Bowl.	在 Medicine Bowl 裡放一些泥土。
+Put some Herbs in the Medicine Bowl.	在 Medicine Bowl 裡放一些藥草。
+Put a Harp in the Medicine Bowl.	在 Medicine Bowl 裡放一把豎琴。
+...Eh!?	……欸！？
+That's not	那不是
+medicine!	藥！
+A Harp?	豎琴？
+And how would	那你要
+you do that?	怎麼做？
+Crush the Herbs.	搗碎藥草。
+Crush the Medicine Bowl.	搗碎 Medicine Bowl。
+Crush Darwin's foot.	踩碎 Darwin 的腳。
+Wh-What are	你、你在
+you doing!?	做什麼！？
+Agh...!	啊……！
+think you're	你以為你
+doing?!	在做什麼？！
+Spray clean water.	噴灑乾淨的水。
+Drink clean water.	喝乾淨的水。
+Pour clean water.	倒入乾淨的水。
+taking a break?	在休息嗎？
+Continue crushing the Herbs.	繼續搗碎藥草。
+Continue eating the Herbs.	繼續吃藥草。
+Continue dancing and singing.	繼續唱歌跳舞。
+Eat the Herbs?	吃藥草？
+I think you need	我想你需要
+to focus on the	專心在
+task at hand...	手上的工作……
+Singing and	唱歌
+dancing? Alchemists	跳舞？Alchemist
+don't do that, have	不做那種事，
+you gone crazy?	你瘋了嗎？
+Put noodles in and fry it.	放入麵條下鍋炒。
+Pour it in an empty bottle.	倒進空瓶子裡。
+Hold the Medicine Bowl and drink it.	拿起 Medicine Bowl 喝下去。
+We're Alchemists,	我們是 Alchemist，
+not restaurant chefs.	不是餐廳廚師。
+Pretty sloppy...	真是草率……
+You messed up the mixture	你沒照程序做，所以把混合物
+since you didn't follow the procedure! Get some more ingredients so you can try it	搞砸了！再去拿一些材料，好再試
+again until you get it right.	一次，直到做對為止。
+It came out pretty well considering it's your first time. Go ahead and keep the medicines that you've just made.	以第一次來說做得很不錯。你剛做的藥就留著吧。
+Now, go into the next room	現在，去隔壁的房間
+and speak to Van Helmont to	和 Van Helmont 談談，
+Never forget...	永遠別忘記……
+You must always protect	你必須永遠保護
+what is most precious to you.	對你最珍貴的東西。
+Have you forgotten	你忘了
+what you need to bring?	要帶什麼嗎？
+Let me remind you once	讓我再提醒你
+again. You must come	一次。你必須
+back with...	帶著……回來
+^551A8B3 Empty Bottle^000000,	^551A8B3 個 Empty Bottle^000000，
+when you are	等你
+ready...	準備好……
+I said to go	我說了去找
+to Van Helmont.	Van Helmont。
+I'd like to teach you	我很想再教你
+more, but I can't.	更多，但我不能。
+Harmona, my love.	Harmona，我的愛。
+I can't even see the flower anymore. My soul quietly	我已經連花都看不見了。我的靈魂也
+withers as well..	靜靜地枯萎……
+I have already given you all of my knowledge and have nothing more	我已經把我所有的知識都給了你，沒有什麼可以
+to teach you.	再教你的了。
+Go to the second floor and talk to speak to our Union Leader. Once	去二樓和我們的協會會長談談。
+you do that, your life as an Alchemist will begin.	那之後，你身為 Alchemist 的人生就會開始。
+I'm busy!! Don't	我很忙！！別
+bother me and get	打擾我，
+on your way.	走你的路吧。
+Now, come on...	好了，快點……
+You'll never get	如果你只是偷懶，
+any research completed if you just slack off. Go out and learn all that you can.	永遠完成不了任何研究。出去盡你所能地學習。
+Reading science journals and performing experiments. That's what Alchemy is all about. Now, let me get back to work!	閱讀科學期刊和做實驗。那才是鍊金術的全部。好了，讓我回去工作！
+all correct! W-Wait...!	全部正確！等、等一下……！
+Perhaps, if I capacitated the thermal flux by using the neutronic gradient, it just might work...!	也許，如果我利用中子梯度來容納熱通量，就可能行得通……！
+Arrrrgh...!	啊啊啊……！
+Why isn't this formula working? What's wrong? In theory, it's all correct, but there must be an error in the formula somewhere...	為什麼這個公式不行？哪裡錯了？理論上全都正確，但公式中一定有某處錯誤……
+I pour it in here, and it should stop. Wait, this is the wrong solution! How could I make such	我把它倒在這裡，應該就會停止。等等，這是錯的溶液！我怎麼會犯
+a dumb mistake?! When did these	這麼蠢的錯誤？！這些是什麼時候
+get switched?!	被調換的？！
+I just need to fix this part.	我只需要修正這部分。
+No need to start over. I just	不需要重新開始。我只
+need to fix it... But wait. Wait...	需要修正它……不過等等。等等……
+You...?	你……？
+An Alchemist?	Alchemist？
+What a funny Merchant.	真是個好笑的 Merchant。
+Well, that's nice, but I have very urgent experiments that require	嗯，很好，但我有非常緊急的實驗需要
+my attention, so don't get	我處理，所以別
+in the way.	礙事。
+Teach me something.	教我一些東西。
+Didn't I just tell you not to bother me? What's so hard to understand about that?	我不是才叫你別打擾我嗎？那有什麼難懂的？
+Fine, fine. I'll give you an assignment. Learn something	好啦，好啦。我給你一個作業。去學點
+new and come back. Let's see.	新的東西再回來。我看看。
+What would be good...	什麼比較好呢……
+Okay, I got it.	好，我想到了。
+Go learn how to make	去向 Molgenstein 學習
+a Counteragent and Mixture	怎麼製作
+from Molgenstein.	Counteragent 和 Mixture。
+You don't need to bring anything. Just go watch him at work and have him tell you how he makes those solutions. Got it?	你不需要帶任何東西。只要去看他工作，請他告訴你他怎麼做那些溶液。懂了嗎？
+Well then, see you later.	那麼，待會見。
+You'd better get going as	你最好趕快出發
+So if I recalibrate the combustion rate of this compound, that should negate any cohesive tendencies in this particle flux...	所以如果我重新校準這種化合物的燃燒速率，應該就能抵消這粒子通量中的任何凝聚傾向……
+But what am I going to do	但我該怎麼處理
+about all of this spontaneous	這些自發的
+crystallization?! I can't very well remove this matrix, I need it for the catalyst to reach the triple point.	結晶呢？！我不能就這樣移除這個基質，我需要它讓催化劑到達三相點。
+Damn!	可惡！
+What am	我該
+I going to do?!	怎麼辦？！
+Alright, if I make an incision here in the Tentacle, and add a Jellopy and Sticky Mucus solution into the... Where the hell did my Medicine Bowl go?	好，如果我在 Tentacle 這裡切個口，再把 Jellopy 和 Sticky Mucus 溶液加進……我的 Medicine Bowl 到底跑哪去了？
+Did I use them all at a time like this?! I wonder if Nicholas has any left. Ugh, what a pain. Wait. Wait a minute...	在這種時候我全都用完了嗎？！不知道 Nicholas 還有沒有剩。唉，真麻煩。等等。等一下……
+I want to become an Alchemist?	我想成為 Alchemist？
+Ah, of course. The Merchant from before. So what did you learn from Molgenstein? I didn't just send you there for fun, you know.	啊，當然。之前那個 Merchant。那你從 Molgenstein 那裡學到了什麼？你知道，我可不是為了好玩才派你去那裡的。
+Let me ask you	讓我問你
+some questions to	一些問題，
+check what you've	確認你學到了
+learned.	什麼。
+Which item is not	哪一項道具不是
+What item is not	什麼道具不是
+Weren't you listening to Molgenstein at all? Maybe you	你根本沒在聽 Molgenstein 說話嗎？也許你
+have to watch him make it again.	得再看他做一次。
+If you can't tell the exact items that you need in an experiment,	如果你說不出實驗中需要的確切道具，
+you might end up hurting yourself!	你可能會傷到自己！
+Good, you've learned well.	很好，你學得很好。
+Okay, now you know something about experimentation. You're done here, so now I can continue with my experiments.	好，現在你對實驗有些了解了。你在這裡的事結束了，所以我可以繼續我的實驗了。
+Go out and find the room next	出去找隔壁的
+to this one and talk to Nicholas. He'll continue your training.	房間，和 Nicholas 談談。他會繼續你的訓練。
+Go! We both have	去吧！我們都有
+more important	更重要的
+things to do!	事要做！
+Be honest. You don't know, do you?! Didn't I say to go to Molgenstein and have him teach you?!	老實說。你不知道，對吧？！我不是叫你去找 Molgenstein 請他教你嗎？！
+Don't even think about coming back until you talk to him! Now stop bothering me and get out of here!	在你和他談過之前想都別想回來！現在別再煩我，給我出去！
+I thought I told you to	我不是叫你
+talk to Nicholas next door?	去和隔壁的 Nicholas 談嗎？
+I need to continue my research,	我需要繼續我的研究，
+and you need to finish becoming an Alchemist. Come on, get moving!	而你需要完成成為 Alchemist 的過程。快點，動起來！
+all correct! Wait...	全部正確！等等……
+Perhaps, if I capacitated the thermal flux by using the neutronic gradient, it just might work...	也許，如果我利用中子梯度來容納熱通量，就可能行得通……
+You have transcended...	你已經轉生超越了……
+You don't belong here.	你不屬於這裡。
+Go and explore the wide world, my friend.	去探索廣闊的世界吧，我的朋友。
+So how is your	你的研究
+research coming along?	進展得怎麼樣？
+At times you get results that are unexpected from an experiment. Although these may be setbacks in your research, such results can also lead to new discoveries.	有時實驗會得到出乎意料的結果。雖然這些可能是你研究中的挫折，但這樣的結果也可能帶來新的發現。
+If you discover something new,	如果你發現了新東西，
+come and tell us. Don't forget that we are all working together to unlock the mysteries of science!	就來告訴我們。別忘了我們都在一起努力解開科學的奧秘！
+You shouldn't be	你不應該
+playing in a place	在這種地方
+like this.	玩。
+There are a lot of volatile chemicals and dangerous	這棟建築裡有很多易爆的化學藥品和危險
+materials in this building. It'd be a lot better if you just played outside.	材料。你最好去外面玩。
+doing here in the	在鍊金術師協會
+Alchemist Union?	做什麼？
+I'm afraid there's	如果你不是
+not much we can offer	我們協會的成員，
+you here if you're not	恐怕我們在這裡
+a member of our Union.	沒什麼能提供給你的。
+A Merchant?	Merchant？
+in learning Alchemy?	對學鍊金術有興趣？
+This is the Alchemist Union.	這裡是鍊金術師協會。
+We research and experiment with many different substances in order to create new materials without using magic.	我們研究並實驗許多不同的物質，以便不使用魔法就能創造新材料。
+Someday, we hope to unlock	總有一天，我們希望解開
+the secret of life, as well as the other mysteries of science.	生命的祕密，以及科學的其他奧秘。
+After being traveling as a Merchant for a long time, you must have developed some scientific curiosity. If you'd like to learn Alchemy, why don't you try joining the Alchemist Union?	以 Merchant 身分旅行了這麼久，你一定培養出了一些科學上的好奇心。如果你想學鍊金術，何不試著加入鍊金術師協會？
+Hmm...you don't seem to be qualified yet.	嗯……你似乎還沒有資格。
+Remember, you must reach at least job level 40 to become an Alchemist.	記住，你必須至少達到職業等級 40 才能成為 Alchemist。
+Ah, you're almost	啊，你幾乎
+ready to become an	準備好成為
+Alchemist, but you must	Alchemist 了，但你必須
+first allocate your unused	先分配你未使用的
+Talk to me again	等你用完
+once you have spent	所有多餘的
+all of your extra	點數後
+have learned all of	已經學會了
+the basics of Alchemy.	鍊金術的所有基礎。
+Henceforth, you are	從今以後，你
+now a member of our	就是我們
+illustrious Union.	光榮協會的一員了。
+I hope you learn a lot...	希望你學到很多……
+something special.	一些特別的東西。
+You can use this to	你可以用這個
+begin your life	開始你的
+of research.	研究人生。
+something to help	一些能幫助
+you begin your	你開始
+research.	研究的東西。
+I'll see	那麼
+you later then...	待會見……
+Remember to carry	記得
+yourself with pride	帶著自尊行事
+as an Alchemist!	身為 Alchemist！
+I believe you've	我想你
+already registered	已經登記
+for training to become	參加訓練要成為
+Please listen to the	請聽
+other Alchemists and follow their instructions carefully. You will learn much from them.	其他 Alchemist 的話，仔細照他們的指示做。你會從他們身上學到很多。
+You're the upstart	你就是那個
+Merchant that wants	想成為 Alchemist 的
+to become an Alchemist?	暴發戶 Merchant？
+Not just anyone can become an Alchemist, you know. You've got to have motivation and clear goals and a strong sense of focus.	你知道，不是誰都能成為 Alchemist。你必須有動機、明確的目標和強烈的專注力。
+Alchemists must memorize many chemical equations, scientific laws and a lot of other information. It's actually pretty tough.	Alchemist 必須記住許多化學方程式、科學定律和許多其他資訊。其實相當困難。
+If you can't focus, you'll be confused later when you look at Alchemy charts. My test will judge your ability to do just that.	如果你無法專注，之後看鍊金術圖表時就會一頭霧水。我的測驗會評斷你這方面的能力。
+Find the words scrambled	從我給你的一組字母中
+in the group of letters I give you. They can be made by using some	找出打亂的單字。可以用其中一部分
+or all of the letters.	或全部的字母組成。
+You pass if you	如果你
+choose the word	選出
+that is ^551A8BIN^000000 the puzzle.	^551A8B在^000000謎題中的單字，你就通過。
+Ah, you finished.	啊，你完成了。
+Excellent job!	做得太好了！
+Great, you found all of those hidden words. With that kind of concentration, you should have no problem memorizing information.	很好，你找到了所有隱藏的單字。有這種專注力，記住資訊應該沒問題。
+Come back in a little bit while	等一下再來，讓我
+I prepare the next assignment	準備你訓練的
+for your training.	下一個作業。
+Oh, and before you talk to	喔，還有在你再找
+me again, make sure you have	我說話之前，確保你的
+^551A8Bplenty of room in your inventory^000000.	^551A8B背包有足夠的空間^000000。
+^666666*Gasp!*^000000 H-horrible!	^666666*倒抽一口氣！*^000000 太、太糟了！
+Judging from these results, you obviously have a problem with concentrating.	從這些結果判斷，你顯然有專注力的問題。
+If you can't even solve these easy word puzzles, how can you keep track of your experiments and research?	如果你連這些簡單的單字謎題都解不出來，要怎麼追蹤你的實驗與研究？
+and rest a bit before	何不先休息一下
+you take the test again?	再重考呢？
+You're carrying too much stuff! First, put some of your things in Kafra Storage.	你帶太多東西了！先把一些東西放進 Kafra 倉庫。
+assignment, you'll	這個作業，你需要
+need to travel to ^551A8BJuno^000000.	前往 ^551A8BJuno^000000。
+There, you'll need to talk to ^551A8BBain^000000 and ^551A8BBajin^000000. Those two are doing Alchemy research with the Sages	在那裡，你需要和 ^551A8BBain^000000 及 ^551A8BBajin^000000 談談。他們兩個正在和 Juno 的 Sage 們
+in Juno. You'll learn something by assisting them with their project.	一起進行鍊金術研究。協助他們的計畫你會學到一些東西。
+Come back here to me after you	幫完他們之後
+help them out. They'll need all of these items to continue their experiments.	回來找我。他們需要所有這些道具才能繼續實驗。
+1 Mixture,	1 個 Mixture，
+5 Burnt Tree,	5 個 Burnt Tree，
+5 Fine Sand,	5 個 Fine Sand，
+3 Rough Oridecon	3 個 Rough Oridecon
+and 3 Rough Elunium.	以及 3 個 Rough Elunium。
+Have a safe trip	一路平安，
+and come back in	完好無缺地
+one piece.	回來。
+Didn't I say to	我不是說了
+go to Juno and help	去 Juno 幫
+Bain and Bajin with	Bain 和 Bajin 做
+their Alchemy research?	他們的鍊金術研究嗎？
+I just got a message from Bain	我剛收到 Bain
+and Bajin. They let me know that they were very happy with your assistance.	和 Bajin 的消息。他們告訴我他們對你的協助非常滿意。
+If you were good enough	如果你好到
+to help out those brothers,	能幫上那對兄弟，
+you definitely qualify to be	你絕對有資格成為
+^666666*Mumble Mumble*^000000	^666666*咕噥咕噥*^000000
+Haha, I have seen many people	哈哈，我見過很多人，
+but it seems you possess special power and abilities.	但你似乎擁有特別的力量與能力。
+You'd better leave and increase your reputation.	你最好離開去提升你的名聲。
+Never forget that once you also used to be a novice.	永遠別忘了你也曾經是 novice。
+What brings you here? Is there anything bothering you recently?	什麼風把你吹來的？最近有什麼煩心事嗎？
+Although you're already a Sage, that doesn't mean you can stop studying.	雖然你已經是 Sage 了，但那不代表你可以停止學習。
+Our knowledge is the mainspring of activity which helps the kingdom to be developed faster.	我們的知識是讓王國更快發展的動力來源。
+Please keep this in mind: you must study and record everything you've discovered so that all in the kingdom may benefit.	請記住：你必須研究並記錄你發現的一切，讓王國的所有人都能受益。
+Hahah, so my little Novice, what brings you this way? ...I guess you're on a sightseeing trip?	哈哈，那麼我的小 Novice，什麼風把你吹來的？……我猜你是來觀光的？
+You must have had a really hard time to reach this place. I must say, you seem interested in the Sage class.	你一定費了很大工夫才來到這裡。我得說，你似乎對 Sage 職業有興趣。
+If you aspire to become a Sage, you must first live life as a Mage. Only then shall you have a chance.	如果你立志成為 Sage，就必須先以 Mage 的身分生活。只有那樣你才有機會。
+I am looking forward seeing you again.	我期待再見到你。
+*Chuckle* Although we've been studying this world for a long time, I know that studying in itself will fulfill all the needs of the people.	*輕笑* 雖然我們研究這個世界已經很久了，但我知道研究本身就能滿足人們的所有需求。
+Other classes are just as important to the welfare of Rune-Midgarts...	其他職業對 Rune-Midgarts 的福祉也同樣重要……
+However, if you happen to meet a Sage down the road, I hope you will lend him your assistance.	不過，如果你在路上碰巧遇到 Sage，希望你能幫他一把。
+And if you do, he shall repay you in kind...	如果你那麼做，他會同樣回報你……
+Welcome, young one. I can see that you're intrigued by the wonders of magic.	歡迎，年輕人。我看得出你對魔法的奇妙很感興趣。
+So what kind of business brings you to me?	那麼是什麼事讓你來找我？
+I would like to be a Sage.	我想成為 Sage。
+Hm? Do you wish to become a Sage?	嗯？你希望成為 Sage？
+Well then, I would like to suggest a few things that are required of a Sage.	那麼，我想提出幾件 Sage 必須具備的事。
+Sages are those who promote the development of this continent through the endless studying and recording of all knowledge related to this world.	Sage 是透過不斷研究與記錄關於這個世界的一切知識，來促進這片大陸發展的人。
+Becoming a Sage is more than just a costume change: It's an important job where you must be always aware of your duty and responsibility to the people.	成為 Sage 不只是換件服裝：這是一份重要的工作，你必須時時意識到你對人們的職責與責任。
+You may want to enter an enrollment application to the Schweicherbil Magic Academy.	你也許該向 Schweicherbil 魔法學院提交入學申請。
+I believe they can explain in detail what you need to become a Sage.	我相信他們能詳細說明成為 Sage 需要什麼。
+Sage job change...hmm...an interesting turn of phrase, I must say.	Sage 轉職……嗯……我得說，這是個有趣的說法。
+Although that is what we say, it is very inappropriate to think of becoming a Sage as merely changing a job.	雖然我們這麼說，但把成為 Sage 想成只是轉換職業是非常不恰當的。
+In order to be a Sage, you must enter an application to the Schweicherbil Magic Academy.	要成為 Sage，你必須向 Schweicherbil 魔法學院提交申請。
+You will then take the entrance examination.	然後你會參加入學考試。
+After the examination, you will be assigned to study a specific subject...	考試之後，你會被分配研究特定的主題……
+and finally, you will submit your dissertation to the university.	最後，你要把你的論文提交給大學。
+I am the one who evaluates your dissertation.	我就是評審你論文的人。
+When you pass all the courses, you will become a Sage.	當你通過所有課程，你就會成為 Sage。
+Please visit the Schweicherbil Magic Academy.	請去拜訪 Schweicherbil 魔法學院。
+A young Sage named Metheus Sylphe will accept your application.	一位名叫 Metheus Sylphe 的年輕 Sage 會受理你的申請。
+I see...Well, seeing as you have leisure time to spare, I encourage you to peruse as many books as you can.	我明白了……嗯，既然你有空閒時間，我鼓勵你盡可能多讀書。
+You can find and research every worldly matter within their pages.	你可以在書頁中找到並研究世上的每一件事。
+Ah yes, you can not become the most intelligent person merely by reading all the books around you...	啊是的，光是讀遍身邊所有的書，並不能讓你成為最聰明的人……
+However, for a Sage such as myself, the knowledge found in books is most important.	不過，對我這樣的 Sage 來說，書中找到的知識最重要。
+You don't seem to be qualified yet.	你似乎還沒有資格。
+Remember, you must reach at least job level 40 to become a Sage.	記住，你必須至少達到職業等級 40 才能成為 Sage。
+You possess remaining skill points...	你還有剩餘的技能點數……
+Before you submit your dissertation, please take care this matter first.	在提交論文之前，請先處理這件事。
+Ho~ So? Did you finally complete your dissertation? Well done.	喔~那麼？你終於完成論文了？做得好。
+Although it's roughly written, it's well done for a beginner.	雖然寫得有點粗糙，但以初學者來說做得很好。
+Ah yes...you seem to be proficient in studying.	啊是的……你似乎很擅長研究。
+Congratulations! You have now become a Sage.	恭喜！你現在成為 Sage 了。
+Always remember to keep a studious and analytical mindset.	永遠記得保持好學與善於分析的心態。
+Also, keep this dissertation and treat it with care, since it is one and only book you have written.	還有，好好保管這篇論文並小心對待，因為這是你寫的唯一一本書。
+You may have need of it one of these days. And it shall forever remind of this grandiose moment.	總有一天你可能會需要它。而且它會永遠讓你想起這偉大的時刻。
+Well then...May God fill your path with knowledge.	那麼……願神讓你的道路充滿知識。
+Study with diligence!!	勤奮學習吧！！
+Hmm? What has happened to you? Where did you leave your dissertation?	嗯？你怎麼了？你把論文放到哪裡去了？
+Please bring it to me so that you may pass the test.	請把它帶來給我，好讓你通過測驗。
+Wait...you didn't lose it, did you?	等等……你沒弄丟吧？
+Well...that's your business. It is regrettable that you won't be able to get a chance to write a book anymore.	嗯……那是你的事。很遺憾你再也沒有機會寫書了。
+*Chuckle* Becoming a Sage isn't as simple as you may have assumed.	*輕笑* 成為 Sage 不像你想的那麼簡單。
+You cannot become a Sage because your magic skills are inadequate...	你的魔法技能不足，無法成為 Sage……
+Study diligently, and return when you finish your dissertation.	勤奮學習，完成論文後再回來。
+Until then, farewell!	在那之前，再會！
+Schweicherbil Magic	Schweicherbil 魔法
+Academy. W-wait a second...	學院。等、等一下……
+Do I know you from somewhere?	我是不是在哪裡見過你？
+We've met before, haven't	我們見過面，
+we? Oh gosh, I must sound	對吧？天哪，我聽起來一定
+pretty crazy. I'm sorry, I guess it's because I haven't been	很瘋狂。抱歉，大概是因為我
+sleeping too well? Oh well,	最近沒睡好吧？算了，
+have a good day, adventurer~	祝你有美好的一天，冒險者~
+Oh nice to meet you again, long time no see.	喔，很高興再見到你，好久不見。
+So how's it going with the studying?	你的學業進展如何？
+It's okay to study books and magic scrolls all day, 	整天研讀書本和魔法卷軸是沒關係，
+but you must go outside and fight with monsters as much as you can in order to be a well experienced Sage.	但你必須盡可能到外面和怪物戰鬥，才能成為經驗豐富的 Sage。
+If you know any Sage candidates, please give them some advice...	如果你認識任何 Sage 候選人，請給他們一些建議……
+Also, please give my regards to your colleagues as well.	還有，也請替我向你的同事們問好。
+This place is specialized in Sage class training. Mostly, what we do is study about monsters and magic spells.	這裡專門進行 Sage 職業的訓練。我們做的主要是研究怪物與魔法。
+We always welcome new students.	我們永遠歡迎新學生。
+By passing selected courses, we will then approve them as Sages.	通過選定的課程後，我們就會認可他們為 Sage。
+If you're interested in the Sage class, please come again.	如果你對 Sage 職業有興趣，請再來。
+And have a good day.	祝你有美好的一天。
+This place is specialized in Sage class training. What we do is study about monsters and magic spells.	這裡專門進行 Sage 職業的訓練。我們做的是研究怪物與魔法。
+If you have any Mage friends, please let them know about this academy.	如果你有 Mage 朋友，請告訴他們這座學院。
+Oh, You're a Mage. How may I assist you?	喔，你是 Mage。有什麼能幫你的嗎？
+I want to enroll in the school.	我想入學。
+I see. Do you wish to become a Sage?	我明白了。你希望成為 Sage？
+Unfortunately, we are not in charge of changing your job to the Sage class.	很遺憾，我們不負責把你的職業轉成 Sage。
+After you enter this academy and pass certain courses...	在你進入這座學院並通過特定課程之後……
+you will receive official approval to conduct studies as a Sage.	你會獲得以 Sage 身分進行研究的正式認可。
+For this reason, we do not speak of this proccess as a job change, but as graduation.	因此，我們不把這個過程稱為轉職，而是稱為畢業。
+Anyway, if you enter your application for this academy, I will inform you about the registration fee and will let you take the test.	總之，如果你提交這座學院的申請，我會告訴你註冊費並讓你參加考試。
+For your information, if you bring ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000, 	提供你參考，如果你帶來 ^3355FFOld Magicbook^000000 和 ^3355FFNecklace of Wisdom^000000，
+you don't have to pay for the Registration Fee to enroll in the school.	就不需要支付入學的註冊費。
+After you register, you will be able to take the entrance test.	註冊之後，你就能參加入學考試。
+If you pass the test, you will write a thesis for a given subject.	如果你通過考試，你要為指定的主題寫一篇論文。
+The Dean of the academy will decide whether or not you are qualified.	學院的院長會決定你是否有資格。
+If you're granted admission, you will be able to join in study and research activities as a Sage.	如果你獲准入學，就能以 Sage 身分參與研究活動。
+You're always welcome to join us.	永遠歡迎你加入我們。
+I see, you want to join the academy. Once again, welcome to the Schweicherbil Magic Academy.	我明白了，你想加入學院。再一次，歡迎來到 Schweicherbil 魔法學院。
+People who have already met the basic requirement by reaching at Mage job level 40 are qualified for enrollment.	已達到 Mage 職業等級 40 這項基本條件的人有資格入學。
+A small registration fee will also be required.	還需要一筆小小的註冊費。
+The registration fee is 70,000 zeny.	註冊費是 70,000 zeny。
+However, if you bring ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000, you will be exempt from this fee.	不過，如果你帶來 ^3355FFOld Magicbook^000000 和 ^3355FFNecklace of Wisdom^000000，就能免除這筆費用。
+So, do you wish to apply immediately?	那麼，你要馬上申請嗎？
+The fee is much too expensive.	費用太貴了。
+I will come back later.	我晚點再來。
+I'm sorry, but you haven't met the basic requirements yet.	抱歉，你還沒達到基本條件。
+Please go study more and reach Mage job level 40 first.	請去多學習，先達到 Mage 職業等級 40。
+You have unused skill points left. Please go learn all those skills you've been planning to learn.	你還有未使用的技能點數。請去學會所有你打算學的技能。
+We do not accept any ambiguous candidates.	我們不接受任何猶豫不決的候選人。
+Very well. Let's complete your application form.	很好。我們來填寫你的申請表。
+Oh, you've mastered the Mage job! You're great!! *Clap Clap Clap*	喔，你已經精通 Mage 職業了！你真厲害！！*啪啪啪*
+In reward for your great effort, you will be exempt from the registration fee!	為了獎勵你的努力，你將免除註冊費！
+Will you pay the registration fee with 70,000 zeny?	你要用 70,000 zeny 支付註冊費嗎？
+Or will you give me ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000?	還是要給我 ^3355FFOld Magicbook^000000 和 ^3355FFNecklace of Wisdom^000000？
+Pay 70,000 zeny.	支付 70,000 zeny。
+Give him Old Magicbook and Necklace of Wisdom.	給他 Old Magicbook 和 Necklace of Wisdom。
+What a shame! It seems you didn't bring enough money for tuition.	真可惜！看來你沒帶夠學費。
+Please make sure you have at least 70,000 zeny to enroll in classes.	請確定你至少有 70,000 zeny 才能入學上課。
+Umm...It seems you didn't bring any of those?	嗯……看來你一樣都沒帶？
+I suppose you left them somewhere behind. Please go get them, and then come back.	我想你把它們忘在某處了。請去拿來再回來。
+Before we talk about the registration fee, it seems you haven't met the basic requirement yet, Mage job level 40.	在我們談註冊費之前，看來你還沒達到基本條件 Mage 職業等級 40。
+Please go study more, and then come back to enroll.	請去多學習，然後再來入學。
+Even if you might think it's absurdly expensive, it's a justifiable price to pay in order to become a Sage.	即使你可能覺得貴得離譜，但為了成為 Sage，這是合理的代價。
+Anyway... oh! You mastered the Mage job! You're truly exemplary!! *Clap Clap Clap*.	總之……喔！你精通了 Mage 職業！你真是模範！！*啪啪啪*。
+As a reward for your great effort, you will be exempt from the registration fee!	為了獎勵你的努力，你將免除註冊費！
+Okay, let's complete the application form.	好，我們來填寫申請表。
+Please visit professor Claytos.	請去拜訪 Claytos 教授。
+Even if you may think it's absurdly expensive, it's a justifiable price to pay in order to become a Sage.	即使你可能覺得貴得離譜，但為了成為 Sage，這是合理的代價。
+Alternatively, you could try to find ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000.	或者，你可以試著找到 ^3355FFOld Magicbook^000000 和 ^3355FFNecklace of Wisdom^000000。
+If you don't wish to do that, you must save some money for the registration fee.	如果你不想那樣做，就必須存一些錢付註冊費。
+Oh, I guess you don't have enough money?	喔，我想你錢不夠？
+Under the existing provisions, you must pay 70,000 zeny for the application...	依照現行規定，申請必須支付 70,000 zeny……
+Please...is there any way?	拜託……有沒有什麼辦法？
+Ok, I will come back later.	好，我晚點再來。
+Hmmm...then I shall offer a special option!	嗯……那我就提供一個特別方案！
+You will pay 30,000 zeny and bring some items as compensation for the tuition discount.	你支付 30,000 zeny，並帶來一些道具作為學費折扣的補償。
+25 ^3355FFIron Ore^000000	25 個 ^3355FFIron Ore^000000
+If you bring those items, your tuition will be 30,000 zeny, in lieu of the original 70,000 zeny fee.	如果你帶來那些道具，你的學費就是 30,000 zeny，而不是原本的 70,000 zeny。
+25 ^3355FFSquid Ink^000000	25 個 ^3355FFSquid Ink^000000
+If you bring the aforementioned items, the tuition fee will be 30,000 zeny, rather than the original 70,000 zeny fee.	如果你帶來上述道具，學費將是 30,000 zeny，而不是原本的 70,000 zeny。
+If you bring those items, your tuition will only be 30,000 zeny, instead of the original 70,000 zeny fee.	如果你帶來那些道具，你的學費只要 30,000 zeny，而不是原本的 70,000 zeny。
+I am sure it's a very reasonable option for you.	我相信這對你來說是非常合理的方案。
+Ah yes, before gathering all of those items, if you happen to have 70,000 zeny, I will be more than happy to receive the full payment.	啊對了，在收集所有那些道具之前，如果你碰巧有 70,000 zeny，我會非常樂意收下全額。
+That is, after all, our original policy.	畢竟那是我們原本的方針。
+Alternatively, you can bring me ^3355FFOld Magicbook^000000 and ^3355FFNecklace of Wisdom^000000.	或者，你可以帶給我 ^3355FFOld Magicbook^000000 和 ^3355FFNecklace of Wisdom^000000。
+I see, take your time. You can also take a look around.	我明白了，慢慢來。你也可以四處看看。
+Welcome, once again.	再次歡迎。
+I am sorry to say that you are not ready yet.	很遺憾，你還沒準備好。
+Although you brought all of the items, the money you have now is less than 30,000 zeny.	雖然你帶來了所有道具，但你現在的錢不到 30,000 zeny。
+As I told you before, you must bring all of those items, as well as the 30,000 zeny together.	就像我之前說的，你必須同時帶來所有那些道具以及 30,000 zeny。
+Please make sure that you have the required items and money.	請確定你有需要的道具和錢。
+I am sorry to say that it seems you didn't bring all of the required items.	很遺憾，看來你沒帶齊所有需要的道具。
+I shall remind you what to bring, in case you have forgotten.	萬一你忘了，我再提醒你要帶什麼。
+Please bring the following items to me.	請把以下道具帶來給我。
+If you bring all of these items, your tuition fee will be reduced from 70,000 zeny to 30,000 zeny.	如果你帶來所有這些道具，你的學費會從 70,000 zeny 減為 30,000 zeny。
+Let's complete the application form.	我們來填寫申請表。
+Your name is ... %s. It sounds very sagacious.	你的名字是……%s。聽起來很睿智。
+Your name is ... %s. Interesting name.	你的名字是……%s。有趣的名字。
+Ah yes, everything is in readiness.	啊是的，一切都準備就緒。
+Huh? What are you doing here? You're supposed to be taking the entrance test by now.	咦？你在這裡做什麼？你現在應該在參加入學考試了。
+Please visit Professor Claytos in the left room.	請去左邊房間拜訪 Claytos 教授。
+Oh, are you done with the dissertation?	喔，你完成論文了嗎？
+Sure, you can submit it to Dean Kayron.	當然，你可以把它交給 Kayron 院長。
+So long as you make the effort, you should achieve good results.	只要你努力，應該就能取得好成績。
+Oh sorry, this is a rather inconvenient time to converse.	喔抱歉，現在不太方便談話。
+Please come back later. I apologize for troubling you.	請晚點再來。抱歉打擾你了。
+Eh? What? Why are you back here?	欸？什麼？你為什麼又回來了？
+Do you want to enter the school again?	你想再入學一次嗎？
+Now, I understand how you feel. Since you graduated, you have become a Sage. A Sage...until the end of your days.	好，我懂你的感受。自從你畢業後，你就成了 Sage。一輩子的 Sage……
+So, be strong and independent. Try to explore some places where nobody else has ventured to go.	所以，要堅強獨立。試著去探索一些沒有人去過的地方。
+Don't forget to record everything you've experienced.	別忘了記錄你經歷的一切。
+You must share your knowledge with others by taking excellent notes.	你必須透過做出色的筆記和別人分享你的知識。
+What are you doing here, kid?	你在這裡做什麼，小鬼？
+This is a Magic Academy, not a day care center.	這裡是魔法學院，不是托兒所。
+Go outside and play with the Porings. That's your job.	去外面和 Poring 玩。那才是你的工作。
+Go out, chop chop!!	出去，快快快！！
+Well...look who came crawling back. Magic addict.	嗯……看看誰爬回來了。魔法上癮者。
+Yeah yeah, so it's not so bad to be devoted to magic.	好啦好啦，熱衷魔法也不算太壞。
+But I hope you remember, no one can live alone.	不過希望你記得，沒有人能獨自生活。
+Although you're strong enough for solo play, you must cooperate and help other people. That's what a Wizard shoud stand for.	雖然你強到能單獨行動，但你必須和別人合作並幫助他們。那才是 Wizard 應有的樣子。
+Hmm... I understand that you want to enter our prestigious academy, but since you chose to live as a different class,	嗯……我明白你想進入我們著名的學院，但既然你選擇了以不同的職業生活，
+I don't think you can become a Sage.	我不認為你能成為 Sage。
+So, don't go around regretting why you chose a job other than Sage. You'd better go out and hunt, leveling up your current job.	所以，別到處後悔為什麼選了 Sage 以外的職業。你最好出去打獵，提升你現在職業的等級。
