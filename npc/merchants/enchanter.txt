@@ -33,8 +33,6 @@ OnInit:
 	setarray $@ench_G[0],8009,8012,8015,8042,8123,8126,8129,8132,8135,8138,8141,8144,8147,8150,8153,8156,8159,8162,8165,8168,8171,8174,8177,8180,8183,8186,8189,8192,8195,8201;
 	setarray $@ench_F[0],8009,8012,8015,8027,8030,8045,8048,8108,8123,8126,8198,8201,8204,8207,8210,8213;
 	setarray $@ench_C[0],8000,8003,8006,8009,8012,8015,8018,8021,8024,8027,8030,8033,8036,8039,8042,8045,8048,8051,8054,8057,8060,8063,8066,8069,8072,8075,8078,8081,8084,8087,8090,8093,8096,8099,8102,8105,8108,8117,8120,8123,8126,8186,8189,8192,8195,8198,8201,8204,8213;
-	// never enchanted: MVP equipment = dropped only by MVPs (mob_db), by no other monster, sold by no shop (S. 2026-12-02)
-	setarray $@ench_ban[0],1124,1128,1175,1242,1371,1377,1387,1392,1393,1411,1447,1474,1476,1477,1484,1560,1565,1648,1724,1727,1815,1985,2000,2345,2346,2347,2348,2350,2357,2421,2423,2515,2519,2524,2554,2648,2649,2650,2651,2659,2660,2661,2662,2677,2678,2679,2700,2702,2729,5104,5123,5160,13046,13047,13062,13069,13070,13090,13460,13461,13462,16001,18103,28010;
 	end;
 }
 geffen_in,108,174,4	duplicate(Enchanter#prt)	Enchanter#gef	84
@@ -72,12 +70,12 @@ S_Info:
 	mes "[Enchanter]";
 	mes "The bonus is random and depends on the kind of item. The same bonus never comes twice on one item.";
 	mes "A re-roll puts a new random enchantment into a cell you choose, at that cell's price. It always works.";
-	mes "I don't enchant forged, named, rented or MVP items.";
+	mes "I don't enchant forged, named or rented items.";
 	close;
 
 // ---- getarg(0): 0 = enchant (needs a free cell), 1 = re-roll (needs an enchantment) ----
 S_Enchant:
-	// a full inventory x the ban list is far over check_gotocount (2048 loop turns): 'infinity loop' on prod 03.12
+	// a full inventory scan is far over check_gotocount (2048 loop turns): 'infinity loop' on prod 03.12
 	freeloop 1;
 	set .@mode, getarg(0);
 	getinventorylist;
@@ -213,9 +211,6 @@ S_Kind:
 	if (.@t != 4 && .@t != 5) return "";
 	if (!getarg(1) || getarg(2)) return "";	// unidentified / rented
 	if (getarg(3) == 255 || getarg(3) == 254 || getarg(3) == -256) return "";	// forged / named / pet egg
-	for (set .@b,0; .@b < getarraysize($@ench_ban); set .@b,.@b+1) {
-		if ($@ench_ban[.@b] == getarg(0)) return "";
-	}
 	set .@l, getiteminfo(getarg(0),5);
 	if (.@l > 1023) return "";	// costumes and other special locations
 	if (.@t == 4) return "W";
