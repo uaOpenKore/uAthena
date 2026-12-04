@@ -16106,3 +16106,63 @@ Oh well, it's your choice.	唉，那是你的選擇。
 You can choose which one you want.	你可以選擇你想要的那一個。
 Tolerance - Gathering Mushrooms	忍耐力 - 採集蘑菇
 Self-Control - Marathon	自制力 - 馬拉松
+You have decided to take the test of tolerance by ^FF0000gathering mushrooms^000000.	你決定透過^FF0000採集蘑菇^000000接受忍耐力測驗。
+You have decided to take the test of self control by taking a ^FF0000marathon^000000.	你決定透過^FF0000馬拉松^000000接受自制力測驗。
+Welcome... this place is a training place for monks, Saint Capitolina Abbey.	歡迎……這裡是武僧的修練之地，Saint Capitolina 修道院。
+When you go inside....you will meet Tomoon the oldest monk who succeeds to the predecessors,	進去之後……你會見到繼承先人衣缽、最年長的武僧 Tomoon，
+Please be advised and do not touch anything.	請注意，不要觸碰任何東西。
+And please avoid talking loud in front of Tomoon.	還有，請避免在 Tomoon 面前大聲說話。
+I hope you will have a great time in here.	希望你在這裡度過美好的時光。
+W... welcome!	歡……歡迎！
+Th... this place is for testing the tolerance of monk candidates!	這……這裡是考驗武僧候選人耐力的地方！
+Ju... just run...	只……只要跑……
+until you're told to stop,	直到被叫停為止，
+M... m... me? I'll run one of these days!	我……我……我？我總有一天也會跑的！
+M... monk... are you going to be... a... m...m...monk??	武……武僧……你要成為……武……武……武僧嗎？？
+Ar...are...you...sure you are.. aren't... going to quit?	你……你……確定你……不……不會放棄嗎？
+Keep running.	繼續跑。
+%s...q.q..q. .quit! ...the marathon!! Y...you do not have what it takes to be a m... monk!	%s……放、放……放棄！……馬拉松！！你……你沒有成為武……武僧的資格！
+Until you're told to stop,	直到被叫停為止，
+[Supervisor]	[監督者]
+Now...you may go visit Tomoon.	現在……你可以去拜訪 Tomoon 了。
+Tomoon is in the deepest room inside a building near this abbey.	Tomoon 在這座修道院附近一棟建築最深處的房間裡。
+You didn't bring enough mushrooms... go get some more.	你帶來的蘑菇不夠……再去多採一些。
+Or is it you want to quit... do you want to quit?	還是你想放棄……你想放棄嗎？
+Then move!	那就動起來！
+.....I figured as much....you don't have a spirit.	……我就知道……你沒有那種精神。
+Nice to meet you. My name is Hyunmoo. I am in charge of the mushroom test.	很高興認識你。我叫 Hyunmoo，負責蘑菇測驗。
+Your task will be to gather mushrooms.	你的任務是採集蘑菇。
+Picking the mushrooms is to train your tolerance.	採蘑菇是為了鍛鍊你的忍耐力。
+We planted a garden in order to survive as well as to discipline our minds.	我們開闢了一座菜園，既為了生存，也為了修練心志。
+I believe there is no better way to find true inner peace then to be one with nature.	我相信要找到真正的內心平靜，沒有比與大自然合而為一更好的方法了。
+So we created our garden, however these mushrooms started sprouting up everywhere!	所以我們建了菜園，然而這些蘑菇卻開始到處冒出來！
+What we ask of you as part of your training is to remove these mushrooms.	作為修練的一部分，我們要你清除這些蘑菇。
+Go help the others remove as many mushrooms as you can and bring me back	去幫其他人盡可能清除蘑菇，然後帶回
+enough ^FF0000Orange Net Mushrooms^000000 and ^FF0000Orange Gooey Mushroom^000000 as proof.	足夠的 ^FF0000Orange Net Mushrooms^000000 和 ^FF0000Orange Gooey Mushroom^000000 作為證明。
+Now, go get some mushrooms.	現在，去採蘑菇吧。
+Check back with me when you have picked some, I will tell you if it is enough.	採了一些之後回來找我，我會告訴你夠不夠。
+And remember, find peace when gardening.	還有記住，在園藝中尋找平靜。
+...or do you want to quit?	……還是你想放棄？
+Alright then, keep going.	好吧，那就繼續。
+.....yeah I thought as much....you don't have the spirit needed to become a monk.	……嗯，我就知道……你沒有成為武僧所需的精神。
+...hmm... not bad.	……嗯……不錯。
+Ok, you passed.	好，你通過了。
+Go meet Tomoon for your next test.	去見 Tomoon 接受下一個測驗。
+Didn't I tell you to go meet ^FF0000Tomoon^000000? Or do you want to pick some more mushrooms?	我不是叫你去見 ^FF0000Tomoon^000000 嗎？還是你想再採些蘑菇？
+Didn't I tell you to go meet Tomoon? Or do you want to pick more mushrooms?	我不是叫你去見 Tomoon 嗎？還是你想再採些蘑菇？
+Welcome young one.	歡迎，年輕人。
+My name is Tomoon, I am in charge of the last test of spiritual training!	我叫 Tomoon，負責心靈修練的最後測驗！
+Now you don't need to be instructed any more then this:	現在你不需要更多指示，就這一句：
+^990000Terminate every living thing in your way!^000000 That's all!	^990000消滅擋在你面前的一切生物！^000000就這樣！
+While you're wandering around within the maze, if you encounter any evil creatures, just kill them! Release their tortured souls!!	在迷宮中徘徊時，如果遇到任何邪惡的生物，就殺了牠們！釋放牠們受折磨的靈魂！！
+Do not compare us to the weakling priests! We are monks and we will always be the strongest!!	別把我們和那些軟弱的 Priest 相提並論！我們是武僧，永遠是最強的！！
+We are not like priests who cower behind the strength of others!	我們不像躲在別人力量背後的 Priest！
+Now, focus!! Keep your fists tight and your eyes open! It's time to show me what you got.	現在，集中精神！！握緊拳頭，睜大眼睛！是時候讓我看看你的本事了。
+Let's see if you got what it takes to be a true monk!!	讓我們看看你是否具備成為真正武僧的條件！！
+Hmm... you failed?	嗯……你失敗了？
+Cheer up! Failure is but a process to success!	打起精神！失敗不過是通往成功的過程！
+Go! Start again! Kill them all!!	去吧！重新開始！把牠們全殺光！！
+Excellent job!!	做得太好了！！
+I knew you'd make it through!	我就知道你能過關！
+Now...I will give you a secret potion which will double your physical strength.	現在……我要給你一瓶能讓你體力加倍的祕藥。
+Drink this potion and you will be able to become a monk!!!	喝下這瓶藥水，你就能成為武僧了！！！
