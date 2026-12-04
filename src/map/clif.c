@@ -319,6 +319,55 @@ int clif_foreachclient(int (*func)(struct map_session_data*, va_list),...) //rec
 }
 
 /*==========================================
+ * [lang] Chat in UTF-8 (S. 2026-12-04: hieroglyphs in chat). A BornRok sends a chat line cp1251 can't hold as the
+ * UTF-8 BOM + UTF-8 (after the cp1251 "Name : "); a BornRok that reads UTF-8 (sd->state.utf8_text) gets it as is.
+ * Any other client (uaRO.exe, uOK) reads cp1251: called on the copy in its send buffer, this re-encodes the part
+ * from the first BOM in place -- the BOMs dropped, Cyrillic to cp1251, any other character '?', a byte that is not
+ * UTF-8 (a cp1251 name) kept -- and zeroes the bytes it freed: the packet keeps its length, the text its NUL.
+ *------------------------------------------*/
+static void clif_chat_utf8fix(int fd)
+{
+	struct map_session_data* sd;
+	unsigned char* p;
+	int off, len, i, o;
+	if (!session_isActive(fd) || (sd = (struct map_session_data*)session[fd]->session_data) == NULL || sd->state.utf8_text)
+		return;
+	p = WFIFOP(fd,0);
+	switch (WBUFW(p,0)) {
+	case 0x8d: case 0x109: case 0xdf: off = 8; break; // area / party / chat-room chat: AID.L before the text
+	case 0x8e: case 0x17f: off = 4; break;            // own chat, guild chat
+	case 0x97: off = 28; break;                       // whisper: nick.24
+	default: return;
+	}
+	len = WBUFW(p,2);
+	for (i = off; i + 2 < len; i++)
+		if (p[i] == 0xEF && p[i+1] == 0xBB && p[i+2] == 0xBF)
+			break;
+	if (i + 2 >= len)
+		return;
+	for (o = i; i < len && p[i]; ) {
+		unsigned int c = p[i], cp = 0;
+		int n = c < 0x80 ? 1 : (c >= 0xC2 && c <= 0xDF) ? 2 : (c >= 0xE0 && c <= 0xEF) ? 3 : (c >= 0xF0 && c <= 0xF4) ? 4 : 0, k;
+		for (k = 1; n && k < n; k++)
+			if (i + k >= len || (p[i+k] & 0xC0) != 0x80)
+				n = 0;
+		if (n == 0) { p[o++] = p[i++]; continue; } // not UTF-8 here: a cp1251 byte, keep it
+		cp = n == 1 ? c : n == 2 ? (c & 0x1F) : n == 3 ? (c & 0x0F) : (c & 0x07);
+		for (k = 1; k < n; k++)
+			cp = (cp << 6) | (p[i+k] & 0x3F);
+		i += n;
+		if (cp == 0xFEFF)
+			continue;
+		p[o++] = cp < 0x80 ? (unsigned char)cp
+		       : (cp >= 0x410 && cp <= 0x44F) ? (unsigned char)(cp - 0x410 + 0xC0)
+		       : cp == 0x401 ? 0xA8 : cp == 0x451 ? 0xB8 : cp == 0x404 ? 0xAA : cp == 0x454 ? 0xBA
+		       : cp == 0x406 ? 0xB2 : cp == 0x456 ? 0xB3 : cp == 0x407 ? 0xAF : cp == 0x457 ? 0xBF
+		       : cp == 0x490 ? 0xA5 : cp == 0x491 ? 0xB4 : '?';
+	}
+	memset(p + o, 0, len - o);
+}
+
+/*==========================================
  * clif_sendAREA*wp
  *------------------------------------------*/
 int clif_send_sub(struct block_list *bl, va_list ap)
@@ -369,7 +418,7 @@ int clif_send_sub(struct block_list *bl, va_list ap)
 			// don't send to not move the pointer of the packet for next sessions in the loop
 		} else {
 			if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-				memcpy(WFIFOP(fd,0), buf, len);
+				memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 				WFIFOSET(fd,len);
 			}
 		}
@@ -405,7 +454,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 				sd->state.auth) {
 				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 					WFIFOHEAD(i, len);
-					memcpy(WFIFOP(i,0), buf, len);
+					memcpy(WFIFOP(i,0), buf, len); clif_chat_utf8fix(i);
 					WFIFOSET(i,len);
 				}
 			}
@@ -418,7 +467,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 				sd->state.auth && sd->bl.m == bl->m) {
 				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 					WFIFOHEAD(i,len);
-					memcpy(WFIFOP(i,0), buf, len);
+					memcpy(WFIFOP(i,0), buf, len); clif_chat_utf8fix(i);
 					WFIFOSET(i,len);
 				}
 			}
@@ -463,7 +512,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 					if ((fd=cd->usersd[i]->fd) >0 && session[fd]) // Added check to see if session exists [PoW]
 					{
 						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len);
+						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 						WFIFOSET(fd,len);
 					}
 				}
@@ -477,7 +526,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 				sd->state.mainchat && (fd=sd->fd))
 			{
 				WFIFOHEAD(fd,len);
-				memcpy(WFIFOP(fd,0), buf, len);
+				memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 				WFIFOSET(fd, len);
 			}
 		}
@@ -515,7 +564,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 
 				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 					WFIFOHEAD(fd,len);
-					memcpy(WFIFOP(fd,0), buf, len);
+					memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 					WFIFOSET(fd,len);
 				}
 			}
@@ -529,7 +578,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 				{
 					if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len);
+						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 						WFIFOSET(fd,len);
 					}
 				}
@@ -549,7 +598,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 					continue;
 				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { 
 					WFIFOHEAD(i, len);
-					memcpy(WFIFOP(i,0), buf, len);
+					memcpy(WFIFOP(i,0), buf, len); clif_chat_utf8fix(i);
 					WFIFOSET(i,len);
 				}
 			}
@@ -558,7 +607,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 	case SELF:
 		if (sd && (fd=sd->fd) && packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 			WFIFOHEAD(fd,len);
-			memcpy(WFIFOP(fd,0), buf, len);
+			memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 			WFIFOSET(fd,len);
 		}
 		break;
@@ -596,7 +645,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 
 					if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len);
+						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 						WFIFOSET(fd,len);
 					}
 				}
@@ -609,7 +658,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 					sd->state.auth && (fd=sd->fd) && sd->guildspy == g->guild_id) {
 					if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
 						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len);
+						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
 						WFIFOSET(fd,len);
 					}
 				}
@@ -5582,6 +5631,7 @@ int clif_wis_message(int fd, const char* nick, const char* mes, int mes_len) // 
 	WFIFOW(fd,2) = mes_len + NAME_LENGTH + 4;
 	memcpy(WFIFOP(fd,4), nick, NAME_LENGTH);
 	memcpy(WFIFOP(fd,28), mes, mes_len);
+	clif_chat_utf8fix(fd); // [lang] a UTF-8 whisper to a cp1251 client
 	WFIFOSET(fd,WFIFOW(fd,2));
 	return 0;
 }
