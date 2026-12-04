@@ -128757,3 +128757,303 @@ That's right. Second question.	Правильно. Друге питання.
 What is the item	Який предмет
 that is required to	потрібен, щоб
 summon or create	викликати чи створити
+a homunculus?	гомункула?
+Correct. But this is not the end yet.	Правильно. Але це ще не кінець.
+What is the name	Як називається
+of a skill	вміння,
+that could let you	що дає змогу
+revive a homunculus?	відродити гомункула?
+Oh it's you again? You're really determined.	О, знову ви? Ви справді рішучі.
+Well most of the Alchemist	Що ж, більшість Alchemist —
+are people who never	люди, що ніколи
+let go of their dreams	не відмовляються від мрій
+Let's talk about others	Поговорімо про інше
+You've spoke to my son?	Ви говорили з моїм сином?
+He wants me to get back? Okay, well...	Він хоче, щоб я повернувся? Що ж...
+I guess you've deserved it.	Гадаю, ви це заслужили.
+Here you are, secrets of homunculus are yours now~	Ось, тепер секрети гомункулів ваші~
+No wonder these things	Не дивно, що ці речі
+break all the time! These	постійно ламаються! Цими
+machines have been totally	машинами геть
+abused! Ugh, there's no	зловживали! Тьху, ніхто
+appreciation for all of this	не цінує всіх цих
+convenient technology...	зручних технологій...
+Yeah, all of this lab	Так, усе це лабораторне
+equipment is really sensitive,	обладнання дуже чутливе,
+not to mention expensive. If	не кажучи вже про ціну. Якщо
+you ever handle this stuff, you	колись матимете з ним справу,
+need to be extra cautious.	будьте особливо обережні.
+Alchemy is wondrous...	Алхімія дивовижна...
+It incorporates every	Вона охоплює всі
+science and many other	науки й багато інших
+fields of knowledge that	галузей знань, тож
+it's not enough to be jack	мало бути майстром
+of all trades... No...	на всі руки... Ні...
+In a sense, you must	У певному сенсі треба
+be a master of all trades	бути майстром усіх ремесел,
+to be proficient in Alchemy	щоб опанувати Алхімію
+But it's incredibly rewarding to	Але вона неймовірно винагороджує
+those of us who never stop asking	тих із нас, хто ніколи не перестає питати,
+how and why our world works.	як і чому влаштований наш світ.
+Oh, you're here to learn about Homunculus?	О, ви прийшли дізнатися про Homunculus?
+Well, I can't really help you...	Що ж, я не дуже можу допомогти...
+However, I've heard about a skill named	Проте я чув про вміння під назвою
+Homunculus Resurrection.	Homunculus Resurrection.
+It seems it is a very important thing	Схоже, воно дуже важливе
+for people working on them.	для тих, хто з ними працює.
+Isn't this hotel great?	Хіба цей готель не чудовий?
+I can relax on the couch	Я можу відпочивати на канапі
+And not care about what I	й не думати про те, що
+did in the past...	робив у минулому...
+Did you see my	Ви бачили мого
+daddy at the lab?	тата в лабораторії?
+Tell him I said hi!	Передайте йому привіт!
+Where's daddy?	Де тато?
+daddy to come back	тато повернувся
+from the lab.	з лабораторії.
+Eh?... First time seeing an archer or something? Why don't you just	Га?... Уперше бачиш лучника чи що? Чому б тобі не
+go about your business and leave me be.  I only talk to high level	займатися своїми справами й не дати мені спокій. Я говорю лише з високорівневими
+Archer types........	лучниками........
+Hmmm?.... Oh you seem to be a high level Archer type.  Why don't we	Хм?.... О, ти, схоже, високорівневий лучник. Чому б нам не
+converse for a while, eh? Let me start off by talking about my	поговорити трохи, га? Почну з розповіді про своє
+childhood.... . . . . . . . . . . .	дитинство.... . . . . . . . . . . .
+When I turned 15, I decided I'd work for a Blacksmith........	Коли мені виповнилося 15, я вирішив працювати на Blacksmith........
+............... ~(blah blah blah)~...................	............... ~(бла-бла-бла)~...................
+.... man was my Junior Prom a mess...........	.... ну й безлад був на моєму випускному...........
+..~(blah blah)~........ ~(blah blah)~.........	..~(бла-бла)~........ ~(бла-бла)~.........
+(many grueling hours later.....)	(багато виснажливих годин потому.....)
+So that's how I found out how to create all of these different	Ось так я й навчився робити всі ці різні
+kinds of arrows for myself.  It definitely comes in handy.	види стріл для себе. Це точно стає в пригоді.
+Say, would you like me to teach you?  We've had such a nice talk	Слухай, хочеш, я тебе навчу? Ми так гарно поговорили,
+that I feel like can trust you with this knowledge.......	що, здається, я можу довірити тобі ці знання.......
+Zzz... Eh!! Uh, Arrows... making... yes, teach.	Хр-р... Га!! Е-е, стріли... робити... так, навчіть.
+Zzzzz... Eh! Uh... where am I????	Хр-р-р-р... Га! Е-е... де я????
+Alright then!  In order for me to teach you the art of ^5533FF'Arrow	Гаразд! Щоб я навчив тебе мистецтва ^5533FF'Arrow
+Crafting'^000000, you must first bring me these items:	Crafting'^000000, спершу принеси мені ці предмети:
+^FF335520 Resin,	^FF335520 Resin,
+7 Poison Spores,	7 Poison Spores,
+41 Pointed Scales,	41 Pointed Scales,
+13 Trunks,	13 Trunks,
+1 Red potion^000000	1 Red potion^000000
+Let me teach you this special skill.... It's called, my boot up	Дай я навчу тебе цього особливого вміння.... Воно зветься «мій чобіт
+your A........	у твою с........
+!!!!SMACK!!!!	!!!!ЛЯСЬ!!!!
+You've brought all of the items... very good.  Lets begin.....	Ти приніс усі предмети... дуже добре. Почнімо.....
+~ hands you a very long list of ingredients ~	~ дає тобі дуже довгий список інгредієнтів ~
+There you are.  You're all set.	Ось. Усе готово.
+Hmm?...... What do you mean 'that's it'?....... What else were you	Хм?...... Що означає «і все»?....... А чого ще ти
+expecting...... With that list you will be able to make any kind of	чекав...... З цим списком ти зможеш робити будь-які
+arrows you want.......	стріли, які захочеш.......
+I hope you didn't expect some kind of elaborate ceremony or some	Сподіваюся, ти не чекав якоїсь пишної церемонії чи
+kind of unique and lengthy training.......	якогось унікального й довгого навчання.......
+...... Well good luck and have fun making arrows.  I've got other	...... Що ж, щасти й розважайся, роблячи стріли. У мене є інші
+things to do if you don't mind.......	справи, якщо не заперечуєш.......
+Hmmm?.... Sorry but I've got nothing left to teach you.  Just keep	Хм?.... Вибач, але мені більше нічого тебе навчити. Просто роби
+on making those arrows..... For us Archer types there can never be	й далі ті стріли..... Для нас, лучників, стріл ніколи
+too many arrows.....	не буває забагато.....
+Hmm?... Do you have something to say to me? Unfortunately I have	Хм?... Хочеш мені щось сказати? На жаль, мені
+nothing to say to you.....	нічого тобі сказати.....
+It's sad but conversations with people who have ^5533FFlow job levels^000000 such	Шкода, але розмови з людьми з ^5533FFнизьким рівнем професії^000000, як
+as yourself always seem to end abruptly..... Maybe if you trained a	ти, завжди якось раптово уриваються..... Може, якби ти потренувався
+little bit longer we would have more to talk about............	трохи довше, нам було б про що поговорити............
+What does life need from a lonely lad like me?	Чого життя хоче від такого самотнього хлопця, як я?
+Hi, I'm the master of the skill ^0033FFArrow Repel^000000. I might be able to	Привіт, я майстер уміння ^0033FFArrow Repel^000000. Можливо, я зможу
+teach you the skill, but only if you help me get the ingredients	навчити тебе цього вміння, але лише якщо допоможеш дістати інгредієнти
+for my Grandma's soup.	для бабусиного супу.
+Arrow Repel allows you to use your arrows to repel, push back, an	Arrow Repel дає змогу стрілами відкидати, відштовхувати
+enemy and keep them at a distance.  This is a great skill for us	ворога й тримати його на відстані. Чудове вміння для нас,
+Archer types.	лучників.
+I need the following:	Мені потрібно:
+- 2 ^FF0000Emeralds^000000	- 2 ^FF0000Emeralds^000000
+- 3 ^FF0000Yoyo tails^000000	- 3 ^FF0000Yoyo tails^000000
+- 10 ^FF0000Tentacles^000000	- 10 ^FF0000Tentacles^000000
+- 10 ^FF0000Bill of birds^000000	- 10 ^FF0000Bill of birds^000000
+- 36 ^FF0000Banana Juices^000000	- 36 ^FF0000Banana Juices^000000
+Hurry hurry!	Мерщій, мерщій!
+Oh I think you're a bit inexperienced to learn anything from me,	О, здається, ти ще надто недосвідчений, щоб чогось у мене навчитися,
+come back later!  Maybe around ^5533FFjob level 35^000000 or so.....	приходь пізніше! Десь на ^5533FFрівні професії 35^000000.....
+OH! Marvelous you brought me all the ingredients!	О! Чудово, ти приніс усі інгредієнти!
+Now it'll be my pleasure to teach you the skill ^0033FFArrow Repel^000000	Тепер я з радістю навчу тебе вміння ^0033FFArrow Repel^000000
+There you go! Happy hunting in the future.	Ось! Щасливого полювання надалі.
+Hey! It's you again? I'm afraid I've taught you everything I know.	Гей! Знову ти? Боюся, я навчив тебе всього, що знаю.
+you need to steal some things	тобі треба дещо для мене вкрасти
+for me:	:
+3 Sapphires	3 Sapphires
+1 Ruby	1 Ruby
+Sorry, but I'm on service of Shadowmen.	Вибач, але я на службі в Shadowmen.
+I'm a little thirsty. Bring me	Я трохи хочу пити. Принеси мені
+1 Tropical Sograt	1 Tropical Sograt
+more about being a Bard.	більше про те, як бути Bard.
+Woah~	Ого~
+It's been a really long time~	Як же давно ми не бачилися~
+Maybe it's because you've trained so much	Мабуть, ти багато тренувався,
+but you are looking good~	бо виглядаєш чудово~
+I will teach you the skill	Я знову навчу тебе вміння,
+you learned before again~	якого ти вже навчився раніше~
+if you find time again	якщо знову матимеш час,
+feel free to drop by again~	сміливо заходь~
+it's been planned me for to	мені судилося
+remain in this spot, hehe~	лишатися на цьому місці, хе-хе~
+Then, good luck on our travels.	Тоді щасти в мандрах.
+Bye bye~	Бувай~
+The weather is wonderful today.	Сьогодні чудова погода.
+In a weather like this,	У таку погоду
+vending is very good,	торгувати дуже добре,
+but hunting is	але й полювати
+extraordinary as well.	неймовірно добре.
+I am blacksmith Akki,	Я коваль Akki,
+hired to teach ^ff0000 Unfairly Trick^000000 to fellow smiths	мене найняли вчити ^ff0000 Unfairly Trick^000000 ковалів
+of the Blacksmith	з Гільдії
+Guild.	Blacksmith.
+The quest skill I teach,	Квестове вміння, якого я навчаю,
+ -^ff0000Unfairly Trick^000000 is-	 -^ff0000Unfairly Trick^000000 —-
+-^ff0000a skill that decreases^000000-	-^ff0000вміння, що зменшує^000000-
+-^ff0000zeny required for Mammonite by 10%^000000-	-^ff0000кількість zeny для Mammonite на 10%^000000-
+-^ff0000 and it is a passive skill.^000000-.	-^ff0000 і це пасивне вміння.^000000-.
+Seeing from a professional's view,	На професійний погляд,
+find this skill useful	вміння вам знадобиться,
+if you get it.	якщо ви його отримаєте.
+Take a chance and learn it.	Скористайтеся нагодою й вивчіть його.
+- Akki appears to be reading-	- Akki, схоже, читає-
+-to me from a book called-	-мені з книжки під назвою-
+-'Blacksmith Guild Guide.-	-'Посібник Гільдії Blacksmith'.-
+-Can you put your faith in the blacksmith?-	-Чи можна довіряти цій ковальці?-
+Learn it.	Вивчити.
+I will learn it.	Я вивчу.
+Good choice~!	Добрий вибір~!
+There is a skill,	Є таке вміння,
+a sneaky one, that the guild	хитреньке, яке гільдія
+was able to produce... hehe~~	змогла створити... хе-хе~~
+Well, then I will explain to you	Що ж, тоді поясню вам
+the basics of the skill.	основи вміння.
+-Akki reopens the booklet-	-Akki знову розгортає книжечку-
+-and starts reading it.-	-і починає читати.-
+The zeny used in	Zeny, що витрачаються на
+Mammonite can be saved while	Mammonite, можна заощадити,
+still preserving the power with	зберігши силу, за допомогою
+the skill.-^ff0000 Unfairly Trick^000000-is	вміння-^ff0000 Unfairly Trick^000000-. Це
+a trick skill that uses counterfeit	хитре вміння, що використовує фальшиві
+zeny for your Mammonite	zeny для Mammonite
+during battles.	під час битв.
+To learn this skill, you must	Щоб вивчити це вміння,
+make counterfeit zeny first,	спершу треба зробити фальшиві zeny,
+so get every material	тож дістаньте всі матеріали,
+I list and then	які я перелічу, а тоді
+The items needed are...	Потрібні предмети...
+One 1 Steel, Five 5 Coal, One 1 Iron Hammer,	One 1 Steel, Five 5 Coal, One 1 Iron Hammer,
+And... um... hmm... um...	І... е-е... хм... е-е...
+um~~~~~~~~~~~	е-е~~~~~~~~~~~
+Um~! Just a moment.	Е-е~! Хвилинку.
+I'm still new here...	Я тут ще новенька...
+I underlined it somewhere...	Я десь це підкреслила...
+Where is it....	Де ж воно....
+Where is it~?!!!~~~	Де ж воно~?!!!~~~
+-She turns pages frantically-	-Вона гарячково гортає сторінки-
+Oh yay, I found it!	О, ура, знайшла!
+Found it, I found it~	Знайшла, знайшла~
+Then I will list it again.	Тоді перелічу ще раз.
+1 Steel, 5 Coal, 1 Iron Hammer,	1 Steel, 5 Coal, 1 Iron Hammer,
+500 zeny to use as prints.	500 zeny як зразок для друку.
+and 1 Detrimindexta required	і ще потрібен 1 Detrimindexta,
+are listed here, hehe	так тут написано, хе-хе
+-Could this girl-	-Невже ця дівчина-
+-really teach the skill...-	-справді може навчити вміння...-
+you don't seem to trust me!!	ви мені, схоже, не вірите!!
+You, standing there!!!	Ви, що стоїте там!!!
+Is that really how	Ви справді так
+you're thinking?!	думаєте?!
+Yes. That is so.	Так. Саме так.
+Wahh, of course...	Ва-а-ах, звісно...
+But it's been only	Але я ж лише
+3 months since I joined!!!!!!	3 місяці як вступила!!!!!!
+I, Akki, do not give up.	Я, Akki, не здаюся.
+Worry not, hang on~!!!	Не хвилюйтеся, тримайтеся~!!
+Mwhahahahaha~	Муа-ха-ха-ха-ха~
+Just bring the material	Просто принесіть матеріали,
+and I will teach them to you.	і я вас навчу.
+Well, then go get the	Що ж, тоді йдіть по
+things I listed~	перелічені речі~
+I'll list them again.	Перелічу їх ще раз.
+Then~! Go began~!	Тоді~! Уперед~!
+Meanwhile, I will be eating	А я тим часом поїм
+this melon bread I bought.	цю динну булочку, що купила.
+Yum...	Смакота...
+Huh? What?!!	Га? Що?!!
+You do not trust me	Ви мені досі
+yet?~	не вірите?~
+Waaah! Please learn it~	Ва-а-ах! Будь ласка, вивчіть~
+I will try hard~!!!	Я старатимуся~!!!
+Please~ Please~	Будь ласка~ Будь ласка~
+The blacksmith master	Майстер-коваль
+told me to raise my	сказав мені підняти
+reputation more~	репутацію~
+WAaaaah~~~	Ва-а-а-ах~~
+Just one more time.. I....	Ще лише раз.. Я....
+Waaaaaah~	Ва-а-а-а-ах~
+I'll get in trouble again.	Мені знову дістанеться.
+Sobs~	Хлип~
+Oh yay~ you got all the materials?	О, ура~ ви принесли всі матеріали?
+Let me see them~~	Дайте гляну~~
+Hmmm~~	Хм-м~~
+Wow, perfect~	Ого, ідеально~
+Alright~!!	Гаразд~!!
+First, I will test	Спершу я сама випробую
+the skill myself with	вміння з цими
+the materials, so	матеріалами, тож
+wait a few	зачекайте кілька
+moments~	хвилинок~
+You need 500 zeny to use as prints	Вам потрібно 500 zeny як зразок для друку,
+but you haven't enough.	але у вас недостатньо.
+Go make yourself 500 zeny~	Ідіть добудьте 500 zeny~
+Did you get everything?	Ви все дістали?
+Hmm, let's see...	Хм, подивімося...
+Uhoh, you're short~	Ой-ой, бракує~
+Oh~!!!	О~!!!
+You're here again~	Ви знову тут~
+Um~ Uummmm...	Е-е~ Е-е-е-е...
+The truth is...	Правда в тому...
+I was making counterfeit	що я робила фальшиві
+and I failed... WAaah~!	й нічого не вийшло... Ва-а-ах~!
+Sorry~ Just don't	Вибачте~ Тільки не кажіть
+tell the guild master~~	майстрові гільдії~~
+Wah wah~	Ва-ва~
+Give me one more chance~	Дайте мені ще один шанс~
+I really cann do well~	Я справді можу все добре зробити~
+Oh really...	Он як...
+Please please~	Будь ласка, будь ласка~
+1 Steel and 3 Coals	1 Steel and 3 Coals
+Get it one more time~	Дістаньте ще раз~
+Pleeeaaassseee~	Будь ла-а-а-аска~
+Is that all you need?	Це все, що треба?
+Yes~!!! You're a kind person!	Так~!!! Ви добра людина!
+You will live a long life~	Ви житимете довго~
+To say it again,	Ще раз кажу:
+1 Steel	1 Steel
+and 3 Coals~!!!	і 3 Coal~!!!
+Oh~ You brought them~!	О~ Ви принесли~!
+Yay~ Really, thanks~	Ура~ Справді, дякую~
+I'll do better this time.	Цього разу я зроблю краще.
+Wait a few moments.	Зачекайте кілька хвилинок.
+To list the needed	Ще раз перелічу
+materials again..	потрібні матеріали..
+1 Steel and	1 Steel і
+3 Coals~!	3 Coal~!
+What...no!!!	Що...ні!!!
+again?!!!	знову?!!!
+Waaah~	Ва-а-ах~
+While I was forging	Поки я кувала,
+the Iron Hammer broke	зламався Iron Hammer,
+so I couldn't do it~	тож нічого не вийшло~
+Waaaaah sobs~~~~	Ва-а-а-а-ах, хлип~~~~
+-I need to get her another Iron Hammer-	-Мабуть, доведеться дістати їй ще один Iron Hammer-
+-I guess. argh.-	-тьху.-
+-.......Why is..-	-.......Чому ж..-
+-argh...tiring...-	-тьху...як утомливо...-
+Oh~!!	О~!!
+You brought it~!	Ви принесли~!
+So kind~	Такі добрі~
+Then I will really really	Тоді я справді-справді
+teach you, so just	вас навчу, тож
+wait a little~	трохи зачекайте~
+Iron Hammer is gone~	Iron Hammer зник~
+Waaah~ What do I do~	Ва-а-ах~ Що ж мені робити~

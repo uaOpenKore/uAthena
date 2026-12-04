@@ -128757,3 +128757,303 @@ That's right. Second question.	Правильно. Второй вопрос.
 What is the item	Какой предмет
 that is required to	нужен, чтобы
 summon or create	призвать или создать
+a homunculus?	гомункула?
+Correct. But this is not the end yet.	Правильно. Но это ещё не конец.
+What is the name	Как называется
+of a skill	умение,
+that could let you	которое позволяет
+revive a homunculus?	возродить гомункула?
+Oh it's you again? You're really determined.	О, снова вы? Вы правда решительны.
+Well most of the Alchemist	Что ж, большинство Alchemist —
+are people who never	люди, которые никогда
+let go of their dreams	не отказываются от своей мечты
+Let's talk about others	Поговорим о другом
+You've spoke to my son?	Вы говорили с моим сыном?
+He wants me to get back? Okay, well...	Он хочет, чтобы я вернулся? Что ж...
+I guess you've deserved it.	Думаю, вы это заслужили.
+Here you are, secrets of homunculus are yours now~	Вот, теперь секреты гомункулов ваши~
+No wonder these things	Неудивительно, что эти вещи
+break all the time! These	постоянно ломаются! Этими
+machines have been totally	машинами совсем
+abused! Ugh, there's no	злоупотребляли! Тьфу, никто
+appreciation for all of this	не ценит все эти
+convenient technology...	удобные технологии...
+Yeah, all of this lab	Да, всё это лабораторное
+equipment is really sensitive,	оборудование очень чувствительное,
+not to mention expensive. If	не говоря уже о цене. Если
+you ever handle this stuff, you	когда-нибудь будете с ним работать,
+need to be extra cautious.	будьте особенно осторожны.
+Alchemy is wondrous...	Алхимия удивительна...
+It incorporates every	Она охватывает все
+science and many other	науки и многие другие
+fields of knowledge that	области знаний, так что
+it's not enough to be jack	мало быть мастером
+of all trades... No...	на все руки... Нет...
+In a sense, you must	В каком-то смысле нужно
+be a master of all trades	быть мастером всех ремёсел,
+to be proficient in Alchemy	чтобы овладеть Алхимией
+But it's incredibly rewarding to	Но она невероятно вознаграждает
+those of us who never stop asking	тех из нас, кто никогда не перестаёт спрашивать,
+how and why our world works.	как и почему устроен наш мир.
+Oh, you're here to learn about Homunculus?	О, вы пришли узнать о Homunculus?
+Well, I can't really help you...	Что ж, я не очень могу помочь...
+However, I've heard about a skill named	Однако я слышал об умении под названием
+Homunculus Resurrection.	Homunculus Resurrection.
+It seems it is a very important thing	Похоже, оно очень важно
+for people working on them.	для тех, кто с ними работает.
+Isn't this hotel great?	Разве этот отель не чудесный?
+I can relax on the couch	Я могу отдыхать на диване
+And not care about what I	и не думать о том, что
+did in the past...	делал в прошлом...
+Did you see my	Вы видели моего
+daddy at the lab?	папу в лаборатории?
+Tell him I said hi!	Передайте ему привет!
+Where's daddy?	Где папа?
+daddy to come back	папа вернулся
+from the lab.	из лаборатории.
+Eh?... First time seeing an archer or something? Why don't you just	А?... Впервые видишь лучника или что? Почему бы тебе не
+go about your business and leave me be.  I only talk to high level	заниматься своими делами и не оставить меня в покое. Я говорю только с высокоуровневыми
+Archer types........	лучниками........
+Hmmm?.... Oh you seem to be a high level Archer type.  Why don't we	Хм?.... О, ты, похоже, высокоуровневый лучник. Почему бы нам не
+converse for a while, eh? Let me start off by talking about my	поговорить немного, а? Начну с рассказа о своём
+childhood.... . . . . . . . . . . .	детстве.... . . . . . . . . . . .
+When I turned 15, I decided I'd work for a Blacksmith........	Когда мне исполнилось 15, я решил работать на Blacksmith........
+............... ~(blah blah blah)~...................	............... ~(бла-бла-бла)~...................
+.... man was my Junior Prom a mess...........	.... ну и бардак был на моём выпускном...........
+..~(blah blah)~........ ~(blah blah)~.........	..~(бла-бла)~........ ~(бла-бла)~.........
+(many grueling hours later.....)	(много изнурительных часов спустя.....)
+So that's how I found out how to create all of these different	Вот так я и научился делать все эти разные
+kinds of arrows for myself.  It definitely comes in handy.	виды стрел для себя. Это точно пригождается.
+Say, would you like me to teach you?  We've had such a nice talk	Слушай, хочешь, я тебя научу? Мы так хорошо поговорили,
+that I feel like can trust you with this knowledge.......	что, кажется, я могу доверить тебе эти знания.......
+Zzz... Eh!! Uh, Arrows... making... yes, teach.	Хр-р... А!! Э-э, стрелы... делать... да, научите.
+Zzzzz... Eh! Uh... where am I????	Хр-р-р-р... А! Э-э... где я????
+Alright then!  In order for me to teach you the art of ^5533FF'Arrow	Ладно! Чтобы я научил тебя искусству ^5533FF'Arrow
+Crafting'^000000, you must first bring me these items:	Crafting'^000000, сначала принеси мне эти предметы:
+^FF335520 Resin,	^FF335520 Resin,
+7 Poison Spores,	7 Poison Spores,
+41 Pointed Scales,	41 Pointed Scales,
+13 Trunks,	13 Trunks,
+1 Red potion^000000	1 Red potion^000000
+Let me teach you this special skill.... It's called, my boot up	Давай я научу тебя этому особому умению.... Оно называется «мой сапог
+your A........	в твою з........
+!!!!SMACK!!!!	!!!!ШМЯК!!!!
+You've brought all of the items... very good.  Lets begin.....	Ты принёс все предметы... очень хорошо. Начнём.....
+~ hands you a very long list of ingredients ~	~ даёт тебе очень длинный список ингредиентов ~
+There you are.  You're all set.	Вот. Всё готово.
+Hmm?...... What do you mean 'that's it'?....... What else were you	Хм?...... Что значит «и всё»?....... А чего ещё ты
+expecting...... With that list you will be able to make any kind of	ожидал...... С этим списком ты сможешь делать любые
+arrows you want.......	стрелы, какие захочешь.......
+I hope you didn't expect some kind of elaborate ceremony or some	Надеюсь, ты не ожидал какой-то пышной церемонии или
+kind of unique and lengthy training.......	какого-то уникального и долгого обучения.......
+...... Well good luck and have fun making arrows.  I've got other	...... Что ж, удачи и развлекайся, делая стрелы. У меня есть другие
+things to do if you don't mind.......	дела, если не возражаешь.......
+Hmmm?.... Sorry but I've got nothing left to teach you.  Just keep	Хм?.... Извини, но мне больше нечему тебя научить. Просто делай
+on making those arrows..... For us Archer types there can never be	и дальше те стрелы..... Для нас, лучников, стрел никогда
+too many arrows.....	не бывает слишком много.....
+Hmm?... Do you have something to say to me? Unfortunately I have	Хм?... Хочешь мне что-то сказать? К сожалению, мне
+nothing to say to you.....	нечего тебе сказать.....
+It's sad but conversations with people who have ^5533FFlow job levels^000000 such	Жаль, но разговоры с людьми с ^5533FFнизким уровнем профессии^000000, как
+as yourself always seem to end abruptly..... Maybe if you trained a	ты, всегда как-то внезапно обрываются..... Может, если бы ты потренировался
+little bit longer we would have more to talk about............	немного дольше, нам было бы о чём поговорить............
+What does life need from a lonely lad like me?	Чего жизнь хочет от такого одинокого парня, как я?
+Hi, I'm the master of the skill ^0033FFArrow Repel^000000. I might be able to	Привет, я мастер умения ^0033FFArrow Repel^000000. Возможно, я смогу
+teach you the skill, but only if you help me get the ingredients	научить тебя этому умению, но только если поможешь достать ингредиенты
+for my Grandma's soup.	для бабушкиного супа.
+Arrow Repel allows you to use your arrows to repel, push back, an	Arrow Repel позволяет стрелами отбрасывать, отталкивать
+enemy and keep them at a distance.  This is a great skill for us	врага и держать его на расстоянии. Отличное умение для нас,
+Archer types.	лучников.
+I need the following:	Мне нужно:
+- 2 ^FF0000Emeralds^000000	- 2 ^FF0000Emeralds^000000
+- 3 ^FF0000Yoyo tails^000000	- 3 ^FF0000Yoyo tails^000000
+- 10 ^FF0000Tentacles^000000	- 10 ^FF0000Tentacles^000000
+- 10 ^FF0000Bill of birds^000000	- 10 ^FF0000Bill of birds^000000
+- 36 ^FF0000Banana Juices^000000	- 36 ^FF0000Banana Juices^000000
+Hurry hurry!	Быстрее, быстрее!
+Oh I think you're a bit inexperienced to learn anything from me,	О, кажется, ты ещё слишком неопытен, чтобы чему-то у меня научиться,
+come back later!  Maybe around ^5533FFjob level 35^000000 or so.....	приходи позже! Где-то на ^5533FFуровне профессии 35^000000.....
+OH! Marvelous you brought me all the ingredients!	О! Чудесно, ты принёс все ингредиенты!
+Now it'll be my pleasure to teach you the skill ^0033FFArrow Repel^000000	Теперь я с удовольствием научу тебя умению ^0033FFArrow Repel^000000
+There you go! Happy hunting in the future.	Вот! Удачной охоты в будущем.
+Hey! It's you again? I'm afraid I've taught you everything I know.	Эй! Снова ты? Боюсь, я научил тебя всему, что знаю.
+you need to steal some things	тебе нужно кое-что для меня украсть
+for me:	:
+3 Sapphires	3 Sapphires
+1 Ruby	1 Ruby
+Sorry, but I'm on service of Shadowmen.	Извини, но я на службе у Shadowmen.
+I'm a little thirsty. Bring me	Мне немного хочется пить. Принеси мне
+1 Tropical Sograt	1 Tropical Sograt
+more about being a Bard.	больше о том, как быть Bard.
+Woah~	Ого~
+It's been a really long time~	Как же давно мы не виделись~
+Maybe it's because you've trained so much	Наверное, ты много тренировался,
+but you are looking good~	потому что выглядишь отлично~
+I will teach you the skill	Я снова научу тебя умению,
+you learned before again~	которому ты уже учился раньше~
+if you find time again	если снова будет время,
+feel free to drop by again~	смело заходи~
+it's been planned me for to	мне суждено
+remain in this spot, hehe~	оставаться на этом месте, хе-хе~
+Then, good luck on our travels.	Тогда удачи в странствиях.
+Bye bye~	Пока~
+The weather is wonderful today.	Сегодня чудесная погода.
+In a weather like this,	В такую погоду
+vending is very good,	торговать очень хорошо,
+but hunting is	но и охотиться
+extraordinary as well.	невероятно хорошо.
+I am blacksmith Akki,	Я кузнец Akki,
+hired to teach ^ff0000 Unfairly Trick^000000 to fellow smiths	меня наняли учить ^ff0000 Unfairly Trick^000000 кузнецов
+of the Blacksmith	из Гильдии
+Guild.	Blacksmith.
+The quest skill I teach,	Квестовое умение, которому я учу,
+ -^ff0000Unfairly Trick^000000 is-	 -^ff0000Unfairly Trick^000000 —-
+-^ff0000a skill that decreases^000000-	-^ff0000умение, которое уменьшает^000000-
+-^ff0000zeny required for Mammonite by 10%^000000-	-^ff0000количество zeny для Mammonite на 10%^000000-
+-^ff0000 and it is a passive skill.^000000-.	-^ff0000 и это пассивное умение.^000000-.
+Seeing from a professional's view,	С профессиональной точки зрения,
+find this skill useful	умение вам пригодится,
+if you get it.	если вы его получите.
+Take a chance and learn it.	Воспользуйтесь случаем и выучите его.
+- Akki appears to be reading-	- Akki, похоже, читает-
+-to me from a book called-	-мне из книги под названием-
+-'Blacksmith Guild Guide.-	-'Пособие Гильдии Blacksmith'.-
+-Can you put your faith in the blacksmith?-	-Можно ли доверять этой кузнечихе?-
+Learn it.	Выучить.
+I will learn it.	Я выучу.
+Good choice~!	Хороший выбор~!
+There is a skill,	Есть такое умение,
+a sneaky one, that the guild	хитренькое, которое гильдия
+was able to produce... hehe~~	смогла создать... хе-хе~~
+Well, then I will explain to you	Что ж, тогда объясню вам
+the basics of the skill.	основы умения.
+-Akki reopens the booklet-	-Akki снова раскрывает книжечку-
+-and starts reading it.-	-и начинает читать.-
+The zeny used in	Zeny, которые тратятся на
+Mammonite can be saved while	Mammonite, можно сэкономить,
+still preserving the power with	сохранив силу, с помощью
+the skill.-^ff0000 Unfairly Trick^000000-is	умения-^ff0000 Unfairly Trick^000000-. Это
+a trick skill that uses counterfeit	хитрое умение, которое использует фальшивые
+zeny for your Mammonite	zeny для Mammonite
+during battles.	во время битв.
+To learn this skill, you must	Чтобы выучить это умение,
+make counterfeit zeny first,	сначала нужно сделать фальшивые zeny,
+so get every material	так что достаньте все материалы,
+I list and then	которые я перечислю, а потом
+The items needed are...	Нужные предметы...
+One 1 Steel, Five 5 Coal, One 1 Iron Hammer,	One 1 Steel, Five 5 Coal, One 1 Iron Hammer,
+And... um... hmm... um...	И... э-э... хм... э-э...
+um~~~~~~~~~~~	э-э~~~~~~~~~~~
+Um~! Just a moment.	Э-э~! Минутку.
+I'm still new here...	Я здесь ещё новенькая...
+I underlined it somewhere...	Я где-то это подчеркнула...
+Where is it....	Где же оно....
+Where is it~?!!!~~~	Где же оно~?!!!~~~
+-She turns pages frantically-	-Она лихорадочно листает страницы-
+Oh yay, I found it!	О, ура, нашла!
+Found it, I found it~	Нашла, нашла~
+Then I will list it again.	Тогда перечислю ещё раз.
+1 Steel, 5 Coal, 1 Iron Hammer,	1 Steel, 5 Coal, 1 Iron Hammer,
+500 zeny to use as prints.	500 zeny как образец для печати.
+and 1 Detrimindexta required	и ещё нужен 1 Detrimindexta,
+are listed here, hehe	так здесь написано, хе-хе
+-Could this girl-	-Неужели эта девушка-
+-really teach the skill...-	-правда может научить умению...-
+you don't seem to trust me!!	вы мне, похоже, не верите!!
+You, standing there!!!	Вы, стоящий там!!!
+Is that really how	Вы правда так
+you're thinking?!	думаете?!
+Yes. That is so.	Да. Именно так.
+Wahh, of course...	Ва-а-ах, конечно...
+But it's been only	Но я ведь всего
+3 months since I joined!!!!!!	3 месяца как вступила!!!!!!
+I, Akki, do not give up.	Я, Akki, не сдаюсь.
+Worry not, hang on~!!!	Не волнуйтесь, держитесь~!!
+Mwhahahahaha~	Муа-ха-ха-ха-ха~
+Just bring the material	Просто принесите материалы,
+and I will teach them to you.	и я вас научу.
+Well, then go get the	Что ж, тогда идите за
+things I listed~	перечисленными вещами~
+I'll list them again.	Перечислю их ещё раз.
+Then~! Go began~!	Тогда~! Вперёд~!
+Meanwhile, I will be eating	А я тем временем поем
+this melon bread I bought.	эту дынную булочку, что купила.
+Yum...	Вкуснятина...
+Huh? What?!!	А? Что?!!
+You do not trust me	Вы мне всё ещё
+yet?~	не верите?~
+Waaah! Please learn it~	Ва-а-ах! Пожалуйста, выучите~
+I will try hard~!!!	Я буду стараться~!!!
+Please~ Please~	Пожалуйста~ Пожалуйста~
+The blacksmith master	Мастер-кузнец
+told me to raise my	сказал мне поднять
+reputation more~	репутацию~
+WAaaaah~~~	Ва-а-а-ах~~
+Just one more time.. I....	Ещё только раз.. Я....
+Waaaaaah~	Ва-а-а-а-ах~
+I'll get in trouble again.	Мне снова влетит.
+Sobs~	Хнык~
+Oh yay~ you got all the materials?	О, ура~ вы принесли все материалы?
+Let me see them~~	Дайте взгляну~~
+Hmmm~~	Хм-м~~
+Wow, perfect~	Ого, идеально~
+Alright~!!	Ладно~!!
+First, I will test	Сначала я сама испытаю
+the skill myself with	умение с этими
+the materials, so	материалами, так что
+wait a few	подождите несколько
+moments~	минуток~
+You need 500 zeny to use as prints	Вам нужно 500 zeny как образец для печати,
+but you haven't enough.	но у вас недостаточно.
+Go make yourself 500 zeny~	Идите раздобудьте 500 zeny~
+Did you get everything?	Вы всё достали?
+Hmm, let's see...	Хм, посмотрим...
+Uhoh, you're short~	Ой-ой, не хватает~
+Oh~!!!	О~!!!
+You're here again~	Вы снова здесь~
+Um~ Uummmm...	Э-э~ Э-э-э-э...
+The truth is...	Правда в том...
+I was making counterfeit	что я делала фальшивые
+and I failed... WAaah~!	и ничего не вышло... Ва-а-ах~!
+Sorry~ Just don't	Извините~ Только не говорите
+tell the guild master~~	мастеру гильдии~~
+Wah wah~	Ва-ва~
+Give me one more chance~	Дайте мне ещё один шанс~
+I really cann do well~	Я правда могу всё хорошо сделать~
+Oh really...	Вот как...
+Please please~	Пожалуйста, пожалуйста~
+1 Steel and 3 Coals	1 Steel and 3 Coals
+Get it one more time~	Достаньте ещё раз~
+Pleeeaaassseee~	Пожа-а-а-алуйста~
+Is that all you need?	Это всё, что нужно?
+Yes~!!! You're a kind person!	Да~!!! Вы добрый человек!
+You will live a long life~	Вы будете жить долго~
+To say it again,	Ещё раз говорю:
+1 Steel	1 Steel
+and 3 Coals~!!!	и 3 Coal~!!!
+Oh~ You brought them~!	О~ Вы принесли~!
+Yay~ Really, thanks~	Ура~ Правда, спасибо~
+I'll do better this time.	В этот раз я сделаю лучше.
+Wait a few moments.	Подождите несколько минуток.
+To list the needed	Ещё раз перечислю
+materials again..	нужные материалы..
+1 Steel and	1 Steel и
+3 Coals~!	3 Coal~!
+What...no!!!	Что...нет!!!
+again?!!!	опять?!!!
+Waaah~	Ва-а-ах~
+While I was forging	Пока я ковала,
+the Iron Hammer broke	сломался Iron Hammer,
+so I couldn't do it~	так что ничего не вышло~
+Waaaaah sobs~~~~	Ва-а-а-а-ах, хнык~~~~
+-I need to get her another Iron Hammer-	-Похоже, придётся достать ей ещё один Iron Hammer-
+-I guess. argh.-	-тьфу.-
+-.......Why is..-	-.......Почему же..-
+-argh...tiring...-	-тьфу...как утомительно...-
+Oh~!!	О~!!
+You brought it~!	Вы принесли~!
+So kind~	Такой добрый~
+Then I will really really	Тогда я правда-правда
+teach you, so just	вас научу, так что
+wait a little~	немного подождите~
+Iron Hammer is gone~	Iron Hammer пропал~
+Waaah~ What do I do~	Ва-а-ах~ Что же мне делать~
