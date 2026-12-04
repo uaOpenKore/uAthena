@@ -39,7 +39,6 @@
 1762,1753	// Frus -> Frus (same monster)
 1763,1754	// Skeggiold -> Skeggiold (same monster)
 1764,1755	// Skeggiold -> Skeggiold (same monster)
-1785,1252	// Atroce -> Garm (alike)
 1786,1769	// Agav -> Agav (same monster)
 1787,1770	// Echio -> Echio (same monster)
 1788,1777	// Ice Titan -> Ice Titan (same monster)
