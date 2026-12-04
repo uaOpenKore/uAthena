@@ -129057,3 +129057,303 @@ teach you, so just	вас навчу, тож
 wait a little~	трохи зачекайте~
 Iron Hammer is gone~	Iron Hammer зник~
 Waaah~ What do I do~	Ва-а-ах~ Що ж мені робити~
+If you bring it one more time	Якщо принесете ще раз,
+I promise to	обіцяю
+do my best~	постаратися~
+WAAAAAAAAH~!!!	ВА-А-А-А-А-А-АХ~!!!
+AWwwwwn~	О-о-о-ох~
+OMG~!!!	БОЖЕ~!!!
+Not again?!!	Знову?!!
+Tada~!!! Done~!!	Та-дам~!!! Готово~!!
+Hehehe~!!!	Хе-хе-хе~!!!
+I just wanted to scare you~	Я просто хотіла вас налякати~
+haha~	ха-ха~
+I finished the skill	Я завершила вміння
+and tested it myself.	й сама його випробувала.
+Now, with counterfeit I will teach,	Тепер за допомогою фальшивок я навчу
+-^ff0000 Unfairly Trick^000000-skill	вас уміння -^ff0000 Unfairly Trick^000000-
+to you, hehe~.	хе-хе~.
+As a bonus, after you learn this,	А як бонус, вивчивши його,
+you can go to our teacher	ви можете піти до нашого вчителя,
+pay a visit to Goodday and have	навідати Goodday, і він навчить
+-^ff0000 Greed^000000- skill taught	вас уміння -^ff0000 Greed^000000-
+to you as well~.	теж~.
+Then I will teach you right away...	Тоді я зараз же вас навчу...
+Lend me a paper to write on	Позичте мені папірець, щоб записати,
+and your ear~	і своє вухо~
+-whisper whisper~ whisper whisper~	-шу-шу~ шу-шу~
+Use it as I taught you,	Користуйтеся, як я навчила,
+hope it'll help.	сподіваюся, допоможе.
+making so many mistakes	наробила стільки помилок
+in the process~.	у процесі~.
+Then, if you find time again	Тоді, якщо знову матимете час,
+come and visit me~	приходьте до мене~
+To achieve the new job quest	Щоб виконати новий квест професії
+-^ff0000Greed^000000- in your list	-^ff0000Greed^000000- зі свого списку,
+go visit Goodday at Einbroch's	навідайте Goodday у гільдії
+blacksmith guild~.	ковалів Einbroch~.
+It's been a while~	Давно не бачилися~
+Visit me often~	Заходьте частіше~
+My name is Akki, was hired by 	Мене звати Akki, мене найняла
+the Blacksmith Guild to teach.	Гільдія Blacksmith, щоб навчати
+and pass down the skills.	й передавати вміння.
+I apologize, but	Перепрошую, але
+Job Level. You cannot learn it yet.	рівень професії. Вам ще не можна цього вивчати.
+Good weather, isn't it?	Гарна погода, правда?
+It is an excellent day for	Чудовий день для
+I want to go by a shining stream	Хочу піти до сяйливого струмка
+with ultimate materials and	з найкращими матеріалами й
+blazing fire and forget myself	палким вогнем і забути про все
+something special~	щось особливе~
+Oh ho~	О-хо~
+Is it because you transcended?	Це тому, що ви перевтілилися?
+You look amazing~	Ви чудово виглядаєте~
+I will give you the skill you	Я знову дам вам уміння, якого ви
+learned before again~	навчилися раніше~
+I am the one who is in charge	Я відповідаю
+of the quest-skills of Blacksmith.	за квестові вміння Blacksmith.
+My name is Master Gooday.	Мене звати майстер Gooday.
+Most prefer just Gooday, though.	Хоча більшість кличе просто Gooday.
+A new skill was invented with	Разом із Merchant Guild створили
+Merchant Guild. Now, the Blacksmith guild	нове вміння. Тепер гільдія Blacksmith
+is having an event to	проводить захід, щоб
+pass down teh skill to	передати це вміння
+fellow members.	своїм членам.
+Because of this event,	Через цей захід
+We have to send even untrained	нам доводиться посилати вчити навіть недосвідчених
+blacksmiths out to teach skills.	ковалів.
+Causes me intense troubles	Часом це завдає мені великих
+sometimes.	клопотів.
+Hmm, you look like a Blacksmith yourself.	Хм, ви, схоже, теж Blacksmith.
+Why don't you treat yourself to	Чому б вам не потішити себе
+the new -^ff0000 Greed^000000-skill	новим умінням -^ff0000 Greed^000000-
+today?	сьогодні?
+Whether you learn or not	Вивчати чи ні —
+is your choice, but I think	ваш вибір, але, як на мене,
+it's one very good	це дуже добре
+skill~	вміння~
+If you want to learn, I will	Якщо хочете вивчити, я
+explain the skill to you and teach	поясню вам уміння й навчу
+you all the basics of it.	всіх його основ.
+Sure, I'd like to learn.	Звісно, я хочу вивчити.
+Later~	Пізніше~
+Mm, Good thinking.	Мм, слушна думка.
+The newly invented skill	Нове вміння
+-^ff0000Greed^000000- allows you to	-^ff0000Greed^000000- дає змогу
+automatically loot the items	автоматично підбирати предмети,
+not picked up within 5x5 radius	які лежать у радіусі 5x5,
+and place them into your inventory.	і класти їх в інвентар.
+It's a very useful and convinient skill,	Це дуже корисне й зручне вміння,
+While travelling, all kinds of items	У мандрах будь-які предмети,
+including rare and important ones	зокрема рідкісні й важливі,
+can be achieved very quickly	можна дуже швидко зібрати
+and put into your inventory.	й покласти в інвентар.
+Every merchant's dream,	Мрія кожного торговця,
+wouldn't you agree?	хіба ні?
+Since you decided to learn,	Оскільки ви вирішили вчитися,
+before starting, you must	перш ніж почати, ви маєте
+go through a simple test	пройти просте випробування,
+to see if you qualify.	щоб перевірити, чи ви гідні.
+So listen carefully and follow	Тож слухайте уважно й виконуйте
+directions.	вказівки.
+Now, go out and	А тепер ідіть і
+That is all that is	Це все, що
+required for teh skill.	потрібно для вміння.
+Now get started.	А тепер беріться до справи.
+Mm. Is that so?	Мм. Он як?
+Ah, it is good to	А, добре, коли
+live your life busy	молоде життя
+when you're young.	сповнене справ.
+Just use your time	Просто використовуйте свій час
+Mm~ back already.	Мм~ уже повернулися.
+Well, without checking, I can tell	Що ж, навіть не перевіряючи, бачу,
+you're quite off from	що ви досить далекі від того,
+what I asked for.	що я просив.
+This is what I wanted.	Ось що мені було потрібно.
+Mm, back already?	Мм, уже повернулися?
+You came back earlier than expected.	Ви повернулися раніше, ніж я думав.
+Well, then allow me to see	Що ж, тоді дозвольте мені глянути
+your bag.	у вашу сумку.
+Hmm~~~~~	Хм-м-м~~~~~
+Ah~ Hmm~	А~ Хм~
+Mm~ You did just as	Мм~ Ви зробили саме так,
+I asked you to. Good.	як я просив. Добре.
+Alright, you pass the test.	Гаразд, ви пройшли випробування.
+The time spent and experience	Витрачений час і досвід,
+gained while collecting the items	здобутий під час збору предметів,
+are more important than the	важливіші за
+price that comes out when you	ціну, яку отримаєте, коли
+sell the items.	продасте предмети.
+I wanted to let you know that.	Я хотів, щоб ви це знали.
+Of course, as a blacksmith,	Звісно, як від коваля,
+you are expected to look at every	від вас чекають, що ви бачитимете в кожному
+item as a possibility to bring you zeny,	предметі можливість заробити zeny,
+but you are also capable	але, як на мене, ви також
+personally of knowledge and	здатні на знання й
+honour, in my opinion.	честь.
+You may not think the test	Вам, може, здається, що випробування
+and the skill have any relationship	й уміння ніяк не пов'язані
+to each other, but.	між собою, але.
+That was the test and teaching	Таке випробування й науку
+that my Master passed to me	передав мені мій Майстер,
+when I first became a	коли я вперше став
+blacksmith.	ковалем.
+There are too many people	У цьому світі забагато людей,
+trying to gain money	що прагнуть грошей
+before anything in this world,	понад усе,
+and it pains me to see people	і мені боляче бачити людей,
+living to see only money	що бачать у своїх предметах
+in their items and forgetting	лише гроші й забувають
+about honour and love of life.	про честь і любов до життя.
+Forging items and weapons	Кувати предмети й зброю,
+that your friends and others need	які потрібні друзям та іншим,
+and travelling the world to	і мандрувати світом,
+venture out and face danger yourself	самому йти назустріч небезпеці
+to seek the materials for refining	в пошуках матеріалів для заточки —
+is the purpose and honour	ось мета й честь
+of blacksmith.	коваля.
+The name of the skill	Уміння, яке я вам дам,
+I will give to you is called	зветься
+-^ff0000 Greed^000000- but	-^ff0000 Greed^000000-, але
+I hope it will be used as	сподіваюся, для вас воно матиме
+another meaning to you	інший сенс,
+once you receive it.	коли ви його отримаєте.
+Then here is your skill.	Тож ось ваше вміння.
+On a day like this, I want to put	У такий день хочеться закинути
+my backpack on and climb a dangerous	рюкзак за спину й піднятися на небезпечну
+mountain where all kinds of goods lie	гору, де лежать усілякі товари,
+and go off collecting them.	і піти їх збирати.
+Why don't you become a	Чому б вам колись не стати
+blacksmith someday?	ковалем?
+Maybe I'll teach you a little skill	Може, я навчу вас невеликого вміння,
+if you bring me a few things...	якщо принесете мені кілька речей...
+Bring me these items and we'll	Принесіть мені ці предмети, і
+see if I feel like giving it to you.	подивимося, чи захочу я вам його дати.
+1 Red Potion	1 Red Potion
+20 Sticky Mucus	20 Sticky Mucus
+3 Empty Bottles	3 Empty Bottles
+5 Jellopies	5 Jellopies
+1 Unripe Apple	1 Unripe Apple
+1 Grape	1 Grape
+1 Coal	1 Coal
+3 Cyfars	3 Cyfars
+Time to roll my lucky dice.	Час кинути мої щасливі кості.
+Good luck, I almost never lose.	Щасти, я майже ніколи не програю.
+I can't believe I lost!	Не можу повірити, що програв!
+I NEVER lose...	Я НІКОЛИ не програю...
+I win again!!	Я знову виграв!!
+I'm not teaching you	Цього разу я
+anything this time. Come	нічого не навчу. Приходьте,
+back if you want to Try	якщо захочете спробувати
+again	ще раз
+If you are not a Crusader,	Якщо ви не Crusader,
+then you have no business	то у вас немає до мене
+with me...	справ...
+Hey, you were lucky I	Гей, вам пощастило, що я
+even taught you the	взагалі навчив вас
+skill I did! Don't press	того вміння! Не випробовуйте
+your luck.	долю.
+1 Crystal Mirror	1 Crystal Mirror
+1 Alcohol	1 Alcohol
+1 China	1 China
+1 Apple	1 Apple
+3 Bananas	3 Bananas
+5 Well-baked Cookies	5 Well-baked Cookies
+I can teach you a secret	Я можу навчити вас таємного
+technique passed down through	прийому, що передається в моїй
+my family for generations. My	родині з покоління в покоління. Моя
+family has guarded this secret	родина роками берегла цю таємницю,
+for years, but I could teach	але я міг би навчити
+for a few supplies.	за кілька припасів.
+I am running low on on a few	У мене закінчуються деякі
+things. Here is my list:	речі. Ось мій список:
+5 Cursed Rubys	5 Cursed Rubys
+5 Harpy's Feathers	5 Harpy's Feathers
+30 Pet Food	30 Pet Food
+Come back when you've Learned	Повертайтеся, коли більше дізнаєтеся
+more about being a Hunter.	про те, як бути Hunter.
+You need to have at least 40	Спершу вам треба мати щонайменше 40
+levels as a hunter first.	рівнів як hunter.
+Ahh, my apprentice, you	А-а, мій учню, ти
+came to visit me...	прийшов мене навідати...
+Is there something I can	Чим я можу тобі
+help you with? I believe	допомогти? Здається,
+you have the wrong old man.	ти не до того старого прийшов.
+Hmm? You are...	Хм? Ти...
+Ah, you want to learn about	А, ти хочеш знову вивчити
+Charge Attack again? Alright, then	Charge Attack? Гаразд, тоді
+I will teach you.	я тебе навчу.
+...The Candy cane and Witherless Rose	...Candy cane і Witherless Rose,
+you brought, can you please	що ти приніс, можеш, будь ласка,
+show them to me?	мені показати?
+Show them	Показати
+Don't show them	Не показувати
+... I remember them. Back when	... Я пам'ятаю їх. Колись
+I lived in the jaws of death, suffering.	я жив у пащі смерті, страждаючи.
+It was extremely painful, but ah,	Було страшенно боляче, але ах,
+the happiness experienced as	яке щастя я відчував,
+I became stronger.	стаючи сильнішим.
+Is it so... the beginning. Free from	Невже так... початок. Вільний від
+thoughts of inconfidence and	думок про невпевненість і
+striving to be the best	прагнучи бути найкращим
+in the world...	у світі...
+I want to return back to the	Я хочу повернутися до
+beginning and try my best	початку й ще раз
+once more. Even though	постаратися щосили. Навіть якщо
+I may lose everything, to seek	я можу все втратити, шукати
+my meaning seems worth it.	свій сенс, здається, того варте.
+Life may betray me,	Життя може мене зрадити,
+But then, I will try even harder	Але тоді я старатимуся ще більше
+and never give up.	й ніколи не здамся.
+I sincerely thank you,	Щиро дякую тобі,
+my young knight.	мій юний лицарю.
+In return, I present you	Натомість я дарую тобі
+a skill I discovered in my days.	вміння, яке відкрив свого часу.
+It's not much, but	Це небагато, але
+it will be of help in the future.	згодом воно тобі допоможе.
+Talk to me when you are ready.	Поговори зі мною, коли будеш готовий.
+Is that so? Too bad.	Он як? Шкода.
+See me again if you	Приходь знову, якщо
+change your mind.	передумаєш.
+That's all a boring old tale and	Це все нудна стара історія, і
+I cannot return to such time, and yet,	я не можу повернутися в той час, а проте
+life was much more thrilling then.	життя тоді було набагато захопливішим.
+Those eyes... Ah, you must have	Ці очі... А, ти, мабуть,
+seen the ways of our cavalry.	бачив, як живе наша кавалерія.
+I won't ask you how you felt	Я не питатиму, що ти відчув
+or what you thought.	чи що подумав.
+What am I a knight of? What	Лицарем чого я є? Заради чого
+am I training for? I can no longer	я тренуюся? Я вже не
+recollect.	пригадую.
+...It's a boring life tale. Past	...Це нудна життєва історія. Минуле
+or not, I have no answer	чи ні, у мене немає відповіді
+of now. That is the destiny	на сьогодні. Така доля
+of one who lost freedom in a mass.	того, хто втратив свободу в натовпі.
+Observation? That is good.	Спостерігати? Це добре.
+You can observe training as well,	Можеш і на тренування подивитися,
+so go out to the training area if you want to.	тож іди на тренувальний майданчик, якщо хочеш.
+Sir Meroze is probably out there	Сер Meroze, мабуть, там
+training the cavalry.	тренує кавалерію.
+...a new faced knight.	...нове обличчя серед лицарів.
+Which division are you from?	З якого ти підрозділу?
+I am knight of the 7th Cavalry Division,	Я лицар 7-го кавалерійського підрозділу,
+Aesop Razia.	Aesop Razia.
+Ah, not part of the Cavalry Division?	А, ти не з кавалерійського підрозділу?
+A knight of liberty... how envious.	Вільний лицар... як заздрісно.
+Better than being caged within walls	Краще, ніж сидіти в клітці за стінами
+and not being able to do anything	й не мати змоги нічого робити
+or just plain not doing anything.	чи просто нічого не робити.
+I do not know what you think of	Не знаю, що ти думаєш про
+the Division, but matters are	підрозділ, але справи
+worse than what others think.	гірші, ніж думають інші.
+If you want to see what I mean,	Якщо хочеш побачити, про що я,
+go observe as the others train.	піди подивися, як тренуються інші.
+They are probably training in the area	Вони, мабуть, тренуються на майданчику
+to the side. Go watch them.	збоку. Іди подивися.
+Go confirm the misery	Переконайся в цій жалюгідності
+with your own two eyes.	на власні очі.
+A knight of liberty like yourself might now know,	Вільний лицар, як ти, може й не знати,
+but realize that there are those who	але усвідом, що є ті, хто
+forget their identity while training in a cage	забуває, хто вони, тренуючись у клітці,
+like those here.	як ті, що тут.
+I am the noble Prontera's	Я шляхетний лицар Prontera
