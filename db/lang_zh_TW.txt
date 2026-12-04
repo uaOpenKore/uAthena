@@ -15747,3 +15747,63 @@ I told you just to purify the candidates.	我說過了，只是要淨化應試�
 Get prepares and come back to here.	做好準備再回來這裡。
 I will wait for you.	我會等你。
 Then, I'll start	那麼，我要開始
+the test. You will	測驗。你將
+be purified with the	用你準備的
+Holy Water you prepared.	Holy Water 接受淨化。
+Go and enter	去進入
+Defeat the monsters	打倒
+that appear in	出現在
+the 4 stages.	4 個階段中的怪物。
+Prepare 1 ^3355FFHoly Water^000000 to take the battle test. As I've said, it will be used to purify you prior to taking the test.	參加戰鬥測驗請準備 1 個 ^3355FFHoly Water^000000。如我所說，它將用於在測驗前淨化你。
+have prepared	已經準備了
+1 Holy Water.	1 個 Holy Water。
+waiting.	等候中。
+You have completed	你已經完成
+all the tests to	成為 Crusader 的
+become a Crusader.	所有測驗。
+Go talk to our	去和裡面的
+leader inside.	首領談談吧。
+We welcome you into	我們歡迎你加入
+the ranks of those	為即將到來的
+preparing for the	聖戰做準備的
+coming Holy War.	行列。
+Are you not one of the ones in the process of becoming a Crusader?	你不是正在努力成為 Crusader 的人之一嗎？
+It's not your turn	還沒輪到你
+to take my test yet.	接受我的測驗。
+Come back after taking	等你接受完
+all the other tests.	所有其他測驗再回來。
+I'll see you soon.	待會見。
+May Odin's blessings	願 Odin 的祝福
+be with you.	與你同在。
+You will take	你將在這裡
+the last test here.	接受最後的測驗。
+If you are ready for	如果你準備好接受
+the test, enter the	測驗，請進入
+Only one person can take the test at a time. If someone else is already testing, please wait until the testing area is made available once again.	一次只能有一個人接受測驗。如果已經有人在測驗，請等到測驗場地再次開放。
+Each person will get 4 minutes to complete the test. If you wish to leave in the middle of the test, please disconnect from the game.	每個人有 4 分鐘完成測驗。如果你想中途離開，請中斷遊戲連線。
+Go forth and defeat all	去打倒所有
+the monsters that appear.	出現的怪物。
+You will not pass if any	只要還有任何一隻
+are remaining.	留下，你就無法通過。
+4 minutes. Go forth	4 分鐘。去吧，
+and do your best...	盡你所能……
+....Eh?	……咦？
+Oh!^FF0000gosh^000000! I am sorry, I think I misunderstood you from someone I know.	喔！^FF0000天啊^000000！抱歉，我想我把你誤認成我認識的人了。
+It is odd...I never misunderstand people...oh, well. Have a good day.	真奇怪……我從來不會認錯人的……算了。祝你有美好的一天。
+Now, please tell me your name and job level.	現在，請告訴我你的名字和職業等級。
+Very well... why have you come here	很好……你為什麼來到這裡
+We monks live our lives for spiritual enlightenment.	我們武僧為了心靈的開悟而活。
+Come back to me when you have trained more	等你修練得更多再來找我
+I hope that you will soon join us on our	希望你很快就能加入我們，走上
+path of inner peace and enlightenment.	內心平靜與開悟之路。
+What do you think? Did your visit reveal anything to your spirit?	你覺得如何？這次造訪是否讓你的心靈有所領悟？
+I wish to become a monk.	我想成為武僧。
+I need to rest...	我需要休息……
+I see, there is no shame in that.	我明白，這沒什麼好丟臉的。
+I hope that your experience here with	希望你在這裡與
+our brothers has helped you become one	我們的兄弟們相處的經驗，能幫助你
+step closer to true enlightenment.	離真正的開悟更近一步。
+You must give me your name, job level, and level!	你必須告訴我你的名字、職業等級和等級！
+Now, please tell me your name as well as your job level!	現在，請告訴我你的名字以及職業等級！
+Okay, Now, why have you come here	好，那麼，你為什麼來到這裡
+We monks live our lives for God and spiritual enlightenment.	我們武僧為了神與心靈的開悟而活。
