@@ -16382,3 +16382,54 @@ that are designed to make	特別設計的鞋子，
 sound as the dancer rolls	讓舞者在轉動腳步
 their feet and taps the	並踏擊地面時
 ground to create a rhythm?	發出聲響創造節奏？
+is not a characteristic of a Dancer?	不是 Dancer 的特徵？
+Uses Dance skills. 	使用舞蹈技能。
+Attacks from a distance.	從遠距離攻擊。
+Uses Whips.	使用鞭子。
+Uses Two-handed swords.	使用雙手劍。
+4. Which town has	4. 哪個城鎮
+the most Dancers?	Dancer 最多？
+5. Of the following,	5. 以下哪一位
+who dances most beautifully?	舞跳得最美？
+6. What is the Dancer	6. Dancer 比其他
+better at than the other	職業
+job classes?	更擅長什麼？
+Health	健康
+Acting 	演戲
+Dancing 	跳舞
+Magic 	魔法
+7. Who is the manager	7. 誰是
+8. What item cannot	8. 哪個道具
+be equipped by a Dancer?	Dancer 無法裝備？
+Two-handed Sword	雙手劍
+9. Do you think you	9. 你覺得你
+can say this quiz is	能說這份測驗
+frustrating and annoying?	令人沮喪又煩人嗎？
+10. Which of the following	10. 以下哪一位
+is not a Jazz musician?	不是爵士音樂家？
+Good job~	做得好～
+It seems like you	看來你
+answered all the	所有問題都
+questions~	答完了～
+Your score is	你的分數是
+Very well done!	非常好！
+A perfect score!	滿分！
+There aren't too many people who apply for the Dancer job with this kind of knowledge. I'm sorry for judging you by your looks~	帶著這麼多知識來申請 Dancer 的人可不多。抱歉我以貌取人了～
+Whew~	呼～
+Now you only have the Dance Test. While we prepare the test, why don't you rest a bit? Ho ho ho~	現在你只剩舞蹈測驗了。我們準備測驗的時候，你何不休息一下？呵呵呵～
+It wasn't perfect, but I'll let you pass.	雖然不是滿分，但我讓你通過。
+You.. You failed!	你……你不及格！
+Was it too hard?	太難了嗎？
+When I was young, everyone knew at least enough to pass this test. Go and study some more before coming back, okay?	我年輕的時候，每個人都至少知道足以通過這個測驗的東西。再去多讀點書然後回來，好嗎？
+for the Dance Test?	舞蹈測驗的？
+If you like, I can	如果你願意，我可以
+explain the instructions.	說明測驗方式。
+Listen to instructions.	聽取說明。
+Go to the testing area.	前往測驗區。
+First of all, each person gets ^CD68891 minute^000000 for the test, and everyone dances ^CD6889one at a time^000000. Don't worry if you've never danced before~	首先，每個人有 ^CD68891 分鐘^000000 的測驗時間，每個人^CD6889輪流一個一個^000000跳。如果你從沒跳過舞也別擔心～
+Once you enter the testing area, you will see the stage. First, ^CD6889change your camera angle so that it faces forward^000000. It will probably work if you ^CD6889double-click on the right mouse button^000000.	進入測驗區後，你會看到舞台。首先，^CD6889調整你的視角，讓它面向正前方^000000。^CD6889按兩下滑鼠右鍵^000000應該就可以了。
+If you don't reset your camera angle, you may get the ^CD6889Up, Down, Left, Right^000000 commands confused.	如果你不重設視角，可能會搞混^CD6889上、下、左、右^000000的指令。
+Wait for your turn in the ^CD6889waiting room^000000. If the person in front of you fails, or if it's your turn in line, your test will begin.	在^CD6889等候室^000000等待輪到你。如果你前面的人失敗了，或是輪到你了，你的測驗就會開始。
+If there are a lot of people, not everyone might fit in the waiting room. If that's the case, just create an orderly line~	如果人很多，等候室可能擠不下所有人。那樣的話，就排好隊吧～
+When the test begins, the music will be broadcast, as well as the direction in which you should move. Just follow the instructions and move your legs.	測驗開始時，會播放音樂並告訴你該往哪個方向移動。只要照著指示移動雙腳就好。
+Remember, ^CD6889you will be disqualified if you don't perform the steps with the right timing^000000. Be careful, the test is very strict~	記住，^CD6889如果你沒有在正確的時機踏出舞步，就會被取消資格^000000。小心，測驗非常嚴格～
