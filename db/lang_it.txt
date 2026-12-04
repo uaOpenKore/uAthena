@@ -127549,3 +127549,280 @@ There is little switch over here	C'è una piccola leva qui
 Would you like to pull the switch down?	Vuoi abbassare la leva?
 [Kafra Service]	[Servizio Kafra]
 I am here to serve only ^5533FF%s^000000 members. Please use different Kafra Service. Thank you.	Sono qui per servire solo i membri di ^5533FF%s^000000. Usa un altro Servizio Kafra. Grazie.
+her?	lei?
+^4d4dff(MATK)^000000 and your ^4D4DFFdefense against magic attack (MDEF)	^4d4dff(MATK)^000000 e la tua ^4D4DFFdifesa contro gli attacchi magici (MDEF)
+^FF3131DEX^000000 ^3131Ffincreases the damage^000000	^FF3131DEX^000000 ^3131Ffaumenta il danno^000000
+no matter how much you ask him.	per quanto tu glielo chieda.
+get here?!	arrivare qui?!
+the ^8E6B23Discount^000000 skill?	l'abilità ^8E6B23Discount^000000?
+it!	!
+best facilities and attractions of any other place.	le migliori strutture e attrazioni di qualsiasi altro posto.
+Lutie is a great place for those who don't want to worry about	Lutie è un posto fantastico per chi non vuole preoccuparsi di
+anything.  So may happiness be with you... Merry Christmas!!	nulla. Che la felicità sia con te... Buon Natale!!
+Did ^3355FF'Jack Frost'^000000 tell you about me? Oh I see... he is a	Ti ha parlato di me ^3355FF'Jack Frost'^000000? Oh, capisco... è un
+snowman who has no legs.  It's a shame he can't come here to see	pupazzo di neve senza gambe. Peccato che non possa venire qui a
+me... I appreciate you to coming here for him. I will visit him	trovarmi... Ti ringrazio di essere venuto qui per lui. Un giorno
+someday.	andrò a trovarlo.
+There is a man who knows about Jack Frost's secret.....	C'è un uomo che conosce il segreto di Jack Frost.....
+That man is ^3355FF'Hairy Uncle Ken'^000000... Yes, he definitely knows...	Quell'uomo è ^3355FF'Hairy Uncle Ken'^000000... Sì, di sicuro lo conosce...
+One day when an apprentice of the great alchemist visited Lutie,	Un giorno, quando un apprendista del grande alchimista visitò Lutie,
+I listened to the conversation between Hairy Uncle Ken and	ascoltai la conversazione tra Hairy Uncle Ken e
+Jack Frost.	Jack Frost.
+Once upon a time, a great alchemist came to Jack Frost's home	Tanto tempo fa, un grande alchimista arrivò nella terra natale di
+land and found him dying and melting away into water.  He revived	Jack Frost e lo trovò in fin di vita, mentre si scioglieva in acqua.
+him with several ores of magic and some other things.....	Lo riportò in vita con alcuni minerali magici e altre cose.....
+Well, as far as the details of the story, I recommend you listen	Beh, per i dettagli della storia, ti consiglio di ascoltare
+to what ^3355FF'Hairy Uncle Ken'^000000 has to say.	ciò che ha da dire ^3355FF'Hairy Uncle Ken'^000000.
+Meeeerrrrrrryyyy Christmas !	Buuuuuoooon Natale !
+Welcome to the Christmas Town!!	Benvenuto nella Città del Natale!!
+Your face is glowing... The weather here is really ... Cold!	Hai il viso che brilla... Il tempo qui è davvero... freddo!
+And it's so cold that it makes you look like........	Ed è così freddo che sembri........
+A ^3355FF' Red Little Apple '^000000,	Una ^3355FF' Piccola Mela Rossa '^000000,
+HarHarHarHar!	HarHarHarHar!
+Try not to catch a cold.  The flu in Lutie is very strong.......	Cerca di non prendere freddo. L'influenza a Lutie è molto forte.......
+... Speaking of the cold, that reminds me...	... A proposito di freddo, mi è venuto in mente...
+My kid recently caught a serious cold.... It happened at midnight	Mio figlio ha preso da poco un brutto raffreddore.... È successo a mezzanotte
+and all the pharmacies were closed.  I was desperate so I went to	e tutte le farmacie erano chiuse. Ero disperato, così sono andato
+the abandoned ^5533FFToy Factory^000000 .......	nella ^5533FFToy Factory^000000 abbandonata.......
+Little monster were running around all over... even ^5533FFIce Porings^000000!	Mostriciattoli correvano ovunque... persino ^5533FFIce Porings^000000!
+People here often call them Ice Ball Porings... anyways I grabbed	Da queste parti li chiamano spesso Ice Ball Poring... comunque ne ho preso
+one of them and ran back to the house.  I put it on top of my	uno e sono corso a casa. Lo{ho messo sopra la testa di
+childs head...	mio figlio...
+And what do you know... his fever cooled down right away! Heh! This	E sai che c'è... la febbre gli è passata subito! Eh! Questo
+is such a convenient village to live in.  I've talked too much....	è un villaggio comodissimo in cui vivere. Ho parlato troppo....
+Good luck to you!	Buona fortuna!
+Oh yeah ? Peterson told you to come speak to me, did he?	Ah sì? Ti ha detto Peterson di venire a parlare con me, eh?
+Haw Haw Haw ! ! Yeah, yeah, I know him a little bit . .	Haw Haw Haw ! ! Sì, sì, lo conosco un po' . .
+To be honest, you can say I'm his weak point!	A dire il vero, si può dire che io sia il suo punto debole!
+Cause I know the secret of ^3355FF'Jack Frost's birth'^000000!!	Perché conosco il segreto della ^3355FF'nascita di Jack Frost'^000000!!
+Are you curious about it? *Chuckles* Yeah, I can tell by your face.	Sei curioso? *Ridacchia* Sì, lo vedo dalla tua faccia.
+However! Don't think that I'd tell you this secret for nothing...	Però! Non pensare che ti rivelerò questo segreto gratis...
+Come to think of it... I am feeling really thirsty now....	Ora che ci penso... ho proprio sete....
+Bring me ^3355FF'1 Squid Ink'^000000 and ^3355FF'1 Sticky Muscus'^000000!!!	Portami ^3355FF'1 Squid Ink'^000000 e ^3355FF'1 Sticky Muscus'^000000!!!
+Wahhahaha! Don't look at me like that! My tastes are none of your	Wahhahaha! Non guardarmi così! I miei gusti non sono affari
+business!!! Start finding a way to get me what I want, otherwise	tuoi!!! Comincia a trovare il modo di portarmi ciò che voglio, altrimenti
+...... you won't get what YOU want.... *Chuckles*	...... non otterrai ciò che VUOI TU.... *Ridacchia*
+Oh ?! *Chuckles* !! You seem to be a reliable person..	Oh ?! *Ridacchia* !! Sembri una persona affidabile..
+Good! Ok, first I need something to drink....	Bene! Ok, prima mi serve qualcosa da bere....
+^3355FF- Handed him Squid Ink and  -^000000	^3355FF- Gli hai dato Squid Ink e -^000000
+^3355FF- Sticky Muscus. -^000000	^3355FF- Sticky Muscus. -^000000
+Burrrrpppp - Ok now ! Well now, it's the time for my story...	Burrrrpppp - Ok, ora ! Bene, è il momento della mia storia...
+Keep in mind this is the story from what I know......	Tieni a mente che è la storia per quanto ne so io......
+I am not sure how much you heard about this though . .	Non so però quanto ne hai già sentito . .
+A long, long, time ago, there was a great Alchemist living in	Tanto, tanto tempo fa, viveva un grande Alchemist
+the far north.  His name was ^3355FF' Philip Varsez '^000000 !!	nell'estremo nord. Il suo nome era ^3355FF' Philip Varsez '^000000 !!
+He was eager to keep beyond the bounds of new alchemy,	Era ansioso di spingersi oltre i confini della nuova alchimia,
+and new alchemy needed rare materials to be accomplished as	e la nuova alchimia richiedeva materiali rari per essere realizzata
+he wanted.  So he decided to go travel all over the world to	come voleva. Così decise di viaggiare per tutto il mondo
+look for items possessing Strong Magic Force within.	in cerca di oggetti con una forte Forza Magica al loro interno.
+Eventually he arrived at a village of freezing weather,	Alla fine arrivò in un villaggio dal clima gelido,
+somewhere up north...	da qualche parte a nord...
+As immediately came inside the village he encountered a grim	Appena entrato nel villaggio si trovò davanti una scena
+scene..... Everything was destroyed.... there was nothing left.	cupa..... Tutto era distrutto.... non era rimasto nulla.
+People groaned and moaned in pain, and were dying...	La gente gemeva e si lamentava dal dolore, e stava morendo...
+It was the worst scene he'd ever witnessed.	Era la scena peggiore che avesse mai visto.
+Suddenly some strange force caught his attention.... That	All'improvviso una strana forza attirò la sua attenzione.... Quella
+strange thing was a snowman that was melting down into water	strana cosa era un pupazzo di neve che si scioglieva in acqua
+....^3355FF' Jack Frost '^000000! Even more astonishing was	....^3355FF' Jack Frost '^000000! Ancora più sorprendente era
+the fact that it held 2 crying babies in its arms.  So the	il fatto che teneva in braccio 2 bambini in lacrime. Così il
+great alchemist could assumed the snowman sacrificed itself to	grande alchimista poté intuire che il pupazzo di neve si era sacrificato per
+protect them from great danger.	proteggerli da un grande pericolo.
+It touched the Alchemist to see that, and he decided to save	Vedere ciò commosse l'Alchemist, che decise di salvare
+the life of snowman with his great power of alchemy.  He	la vita al pupazzo di neve con il suo grande potere alchemico.
+transported the snowman to Lutie, this Christmas Town, the	Trasportò il pupazzo di neve a Lutie, questa Città del Natale, il
+safest place in this world.	luogo più sicuro di questo mondo.
+Some time later, rumors began to circulate that not only was	Qualche tempo dopo, iniziarono a circolare voci secondo cui Jack Frost
+Jack Frost saved by the mercy of the Alchemist, but also	non era stato salvato solo dalla misericordia dell'Alchemist, ma anche
+because of the snow that Jack Frost was made out of.	grazie alla neve di cui Jack Frost era fatto.
+The truth is, Jack Frost was made out of snow covering up the	La verità è che Jack Frost era fatto della neve che copriva il
+mysterious field where Magical flowers and plants grew all	misterioso campo dove crescevano fiori e piante magici
+over.	ovunque.
+Muhahaha -	Muhahaha -
+Alrighty then... this is the whole story as far as I know.	Bene allora... questa è tutta la storia per quanto ne so.
+How about you now? Did my story satisfy you? Haw Haw Haw!!	E tu? La mia storia ti ha soddisfatto? Haw Haw Haw!!
+Oh well... Now I regret to say, I have no idea about the	Oh beh... Ora mi dispiace dirlo, ma non so nulla della
+special ability that Jack Frost has that creates unlimited	capacità speciale di Jack Frost di creare infiniti
+Christmas presents...	regali di Natale...
+ ^3355FF' Mima '^000000 the excellent kimchi maker	 ^3355FF' Mima '^000000, l'eccellente preparatrice di kimchi,
+knows about it through and through... If you're interested	la conosce a fondo... Se ti interessa
+you'd better to go visit her.  Alrighty, Merry Christmas !!	faresti meglio ad andarla a trovare. Bene, Buon Natale !!
+*sob*sob*........ I'm so lonely..... I can't go anywhere! I	*snif*snif*........ Sono così solo..... Non posso andare da nessuna parte!
+am stuck here day and night... frozen to this cold earth....	Sono bloccato qui giorno e notte... congelato su questa terra fredda....
+^0000FFJack Frost?^000000	^0000FFJack Frost?^000000
+A secret Toy Factory?	Una Fabbrica di Giocattoli segreta?
+I was created by a human..... A giant snow doll is what some call me.....	Sono stato creato da un umano..... Alcuni mi chiamano un gigantesco pupazzo di neve.....
+I remember being born somewhere very cold......	Ricordo di essere nato in un posto molto freddo......
+Just like Lutie, this is a chilly little town.... I used to be happy up north but.......	Proprio come Lutie, questa è una cittadina gelida.... Al nord ero felice, ma.......
+On day a horrible old lady came to my village...... Her name was.... ^790079'Mariposum'^000000......	Un giorno una orribile vecchia arrivò nel mio villaggio...... Si chiamava.... ^790079'Mariposum'^000000......
+I heard she came from some place extremely hot..... Some weird village in some kind of cave.	Ho sentito che veniva da un posto estremamente caldo..... Uno strano villaggio in una specie di caverna.
+On the fourth night after she arrived here, she went to central square.......	La quarta notte dopo il suo arrivo qui, andò nella piazza centrale.......
+Without warning she started casting horrible spells....... Suddenly a huge storm emerged.....	Senza preavviso iniziò a lanciare incantesimi orribili....... All'improvviso scoppiò una tempesta enorme.....
+Almost immediately the powerful storm knocked my friend and I unconscious........	Quasi subito la potente tempesta fece svenire me e il mio amico........
+I don't know how long I was out, but when I woke up I found myself right here in Lutie..........	Non so per quanto tempo sono rimasto privo di sensi, ma quando mi sono svegliato ero qui a Lutie..........
+But my friends were not...... I have lost all of my friends.......... I feel so lonely.......	Ma i miei amici no...... Ho perso tutti i miei amici.......... Mi sento così solo.......
+Somewhere in Lutie there is a place that looks just like a ^5533FFToy	Da qualche parte a Lutie c'è un posto che sembra proprio una ^5533FFFabbrica
+Factory^000000....... It's well decorated and looks like a lot of	di Giocattoli^000000....... È ben decorata e sembra molto
+fun but.......	divertente, ma.......
+I heard that it is overrun with possessed toy soldiers and gift	Ho sentito che è invasa da soldatini di giocattolo posseduti e da
+boxes........	scatole regalo........
+Part of me is intrigued by this place and I would like to see it	Una parte di me è incuriosita da questo posto e vorrei vederlo
+just once..... But part of me is also a little frighten of the	almeno una volta..... Ma una parte di me ha anche un po' paura dei
+possessed toys.....	giocattoli posseduti.....
+So long! Come visit me any time.  Merry Christmas!	A presto! Vieni a trovarmi quando vuoi. Buon Natale!
+Did you hear something from 'Debra'? Heh heh... the people of	Hai sentito qualcosa da 'Debra'? Eh eh... la gente di
+Lutie call me a mysterious Snowman... honestly I am nothing but	Lutie mi chiama misterioso Pupazzo di neve... in verità non sono altro che
+a simple snowman... heh heh.	un semplice pupazzo di neve... eh eh.
+Besides I don't even know who I really am. Maybe I know as much	Inoltre non so nemmeno chi sono davvero. Forse so di me stesso tanto quanto
+about myself as do the people here.	ne sanno le persone di qui.
+Mr.^3355FF'Peterson'^000000 gave me his name card and told me to visit	Il signor ^3355FF'Peterson'^000000 mi ha dato il suo biglietto da visita e mi ha detto di fargli visita
+him whenever I wanted to.... but as you can see.....	quando volevo.... ma come vedi.....
+I don't have any legs so I can't go anywhere..... 	Non ho gambe, quindi non posso andare da nessuna parte.....
+How did I get here...? Why can I communicate with humans...?	Come sono arrivato qui...? Perché posso comunicare con gli umani...?
+How can I......??	Come posso......??
+Did you meet 'Peterson'? He is a honest and diligent guy . .	Hai incontrato 'Peterson'? È un tipo onesto e diligente . .
+And I know . . He fell in love with 'Debra'....	E lo so . . Si è innamorato di 'Debra'....
+hehehehehe...	eheheheheh...
+I think 'Debra' needs to be more generous. She is very kind to	Penso che 'Debra' dovrebbe essere più generosa. È gentilissima con
+everyone, except Peterson.  But I know... Debra likes Peterson	tutti, tranne che con Peterson. Ma lo so... a Debra piace Peterson
+as much as he does here...	quanto lui piace a lei...
+You spoke with ^3355FF'Hairy Uncle Ken '^000000?	Hai parlato con ^3355FF'Zio Ken il Peloso'^000000?
+Hairy Uncle Ken has loud voice, and doesn't take showers.....	Zio Ken il Peloso ha una voce forte e non fa la doccia.....
+he smells kinda bad.... but he is a very funny and diligent guy.	puzza un po'.... ma è un tipo molto divertente e diligente.
+Everybody likes him.	Piace a tutti.
+He enjoys drinking some strange kind of drink......	Gli piace bere una strana bevanda......
+They say it is a miracle that he doesn't have a stomachache.	Dicono che sia un miracolo che non abbia mal di stomaco.
+Heh~ . .I love this guy too . .	Eh~ . . Voglio bene anche a lui . .
+Hmmm you did you meet ^3355FF'Mima'^000000, the kimchi expert?	Hmmm, hai incontrato ^3355FF'Mima'^000000, l'esperta di kimchi?
+Yeah yeah.  I've been keeping this for here.  Here you go, It is	Sì sì. Lo tenevo da parte per lei. Tieni, è
+the salt she wants.	il sale che vuole.
+^3355FF' Got the roughest salt in the world'^000000.	^3355FF'Hai il sale più grezzo del mondo'^000000.
+I like her cooking because it is so delicious.	Mi piace la sua cucina perché è deliziosa.
+Sometimes she offers me cups of ice flakes with grape syrup...	A volte mi offre tazze di ghiaccio tritato con sciroppo d'uva...
+^3355FF' The roughest salt in the world '^000000	^3355FF' Il sale più grezzo del mondo '^000000
+hopefully you will deliver it safely to her . .	spero che glielo consegnerai sano e salvo . .
+Boring Clown 'Howie'... At first glance, he looks a dumb,	Il Clown Noioso 'Howie'... A prima vista sembra un clown stupido
+talent less clown..... But he has a pure heart and is always	e senza talento..... Ma ha un cuore puro e si prende sempre
+taking care of the 2 orphans...	cura dei 2 orfani...
+'Charlie ' the boy of optimism.	'Charlie', il ragazzo dell'ottimismo.
+He will become a big shot in future . .	Diventerà un pezzo grosso in futuro . .
+Just like me ! -	Proprio come me ! -
+Hahahaha . . . . .	Hahahaha . . . . .
+. . . . . Thank you for listening to me so far.	. . . . . Grazie per avermi ascoltato fin qui.
+I very much appreciate you trying to understand me,	Apprezzo molto che tu cerchi di capirmi,
+even though you are a stranger here.	anche se sei un forestiero da queste parti.
+I think you know more about me than anyone else in this town.	Credo che tu sappia di me più di chiunque altro in questa città.
+Hahahaha.... I want to give you a small present in return.	Hahahaha.... Voglio farti un piccolo regalo in cambio.
+Tah dah!! Pick up anything you want in here - !!	Ta-dan!! Prendi quello che vuoi qui dentro - !!
+^3355FF- Stir the gift bag -^000000	^3355FF- Mescola il sacco dei regali -^000000
+^3355FF- 5 Candy -^000000!	^3355FF- 5 Candy -^000000!
+^3355FF- 10 Candy -^000000!	^3355FF- 10 Candy -^000000!
+^3355FF- 5 Candy Cane-^000000!	^3355FF- 5 Candy Cane-^000000!
+^3355FF- 10 Candy Cane-^000000!	^3355FF- 10 Candy Cane-^000000!
+^3355FF- 1 Piece of Cake-^000000!	^3355FF- 1 Piece of Cake-^000000!
+^3355FF- 2 Piece of Cake-^000000!	^3355FF- 2 Piece of Cake-^000000!
+^3355FF- 5 Cookie-^000000!	^3355FF- 5 Cookie-^000000!
+^3355FF- 10 Cookie-^000000!	^3355FF- 10 Cookie-^000000!
+Welcome dear my friend -	Benvenuto, mio caro amico -
+You are always welcomed in this Christmas Town.	Sei sempre il benvenuto in questa Città del Natale.
+Especially by me, Jack Frost !	Soprattutto da me, Jack Frost !
+Merry Christmas !!	Buon Natale !!
+Meeee~RrrrrYYYY Christmas~!	Buuuon~NaaaTaaale~!
+La La La! La La La La!~	La La La! La La La La!~
+Dum di Dum di Dum	Dum di Dum di Dum
+Hey, Clown, what are you doing?	Ehi, Clown, che stai facendo?
+About the Snowman	Sul Pupazzo di neve
+Quit conversation	Termina la conversazione
+La La La~ Dum di Dum di Dum........ Huh?.....	La La La~ Dum di Dum di Dum........ Eh?.....
+Oh, I'm working on a show to entertain two lovely kids....	Oh, sto preparando uno spettacolo per divertire due bambini adorabili....
+^5533FFCharlie and Marsha^000000.... and it's not easy!	^5533FFCharlie e Marsha^000000.... e non è facile!
+Beleive it or not you have to be smart, talented, and of course	Che ci crediate o no, per fare il clown bisogna essere intelligenti, di talento e, naturalmente,
+funny to be a clown.  It's getting tougher and tougher to make kids	divertenti. Far ridere i bambini è sempre più difficile
+laugh nowadays.... they just get bored so easily.... *sigh*	al giorno d'oggi.... si annoiano così facilmente.... *sospiro*
+So I have to push myself to be more creative.... to act funnier and	Quindi devo spingermi a essere più creativo.... a recitare in modo più buffo e
+talk funnier...... to make them laugh out loud!!	a parlare in modo più buffo...... per farli ridere a crepapelle!!
+HaHaHaHa! HeHeHeHeHe! HoHoHoHoHo! Merry Christmas!!	HaHaHaHa! HeHeHeHeHe! HoHoHoHoHo! Buon Natale!!
+You mean ^5533FF' Jack Frost '^000000? Of course I know him.  Everyone	Intendi ^5533FF' Jack Frost '^000000? Certo che lo conosco. Tutti
+knows Jack Frost the Snowman.  Sometimes I go and chat with him.	conoscono Jack Frost il Pupazzo di neve. A volte vado a fare due chiacchiere con lui.
+I even do performances for him.  But I'm not quite sure if he likes	Faccio persino degli spettacoli per lui. Ma non sono sicuro che gli piacciano....
+them.... cause whenever I finish my act.... He doesn't seem to have	perché ogni volta che finisco il mio numero.... Lui non sembra avere
+any kind of reaction to it.....	alcuna reazione.....
+How could he not like an amazing show like mine??	Come può non piacergli uno spettacolo straordinario come il mio??
+There's something strange about Jack Frost.... anyways...	C'è qualcosa di strano in Jack Frost.... comunque...
+La La La~ Dum di Dum di Dum	La La La~ Dum di Dum di Dum
+Merry Christmas- !!	Buon Natale- !!
+Dum di Dum di Dum... Ah ha ! I assume you're here because of	Dum di Dum di Dum... Ah ah! Immagino che tu sia qui per
+Jack Frost? Well, after all it is nothing peculiar....	Jack Frost? Beh, in fondo non è nulla di strano....
+It's about two naughty kids, ^3355FF'Charlie'^000000 and ^3355FF'Marsha'^000000,	Si tratta di due monelli, ^3355FF'Charlie'^000000 e ^3355FF'Marsha'^000000,
+they are regular viewers of my show.  Did you heard about the	che seguono sempre il mio programma.  Hai sentito parlare dell'
+incindent happened in the northland from Hairy Uncle Ken by any	incidente avvenuto nel nord da Hairy Uncle Ken, per
+chance?	caso?
+will receive a message stating '^0099FFYou^000000	riceverai un messaggio che dice '^0099FFYou^000000
+So you want to hire a %s	Quindi vuoi assumere un %s
+Is that mouth-watering	Questo è quel delizioso
+^006400Satay^000000 for me?	^006400Satay^000000 per me?
+Lemme alone so I can	Lasciami in pace così posso
+have any mission reward	avere una ricompensa della missione
+questions, please ask ^3355FFLiei^000000.	domande, chiedi a ^3355FFLiei^000000.
+You're %s, yes?	Sei %s, giusto?
+don't have any %s	non hai nessun %s
+%s, then	%s, allora
+%s EXP	%s EXP
+exchange all of your %s	scambiare tutti i tuoi %s
+%s EXP. Thank you,	%s EXP. Grazie,
+Ah, you're %s, right?	Ah, sei %s, vero?
+%s temp workers waiting to	%s lavoratori temporanei in attesa di
+to ask me?	da chiedermi?
+^3355FFThis %s is far	^3355FFQuesto %s è lontano
+Anyway, I'll open up the	Comunque, aprirò il
+^3355FFYou retrieve the	^3355FFRecuperi il
+Kiehl's old robotic body.^000000	vecchio corpo robotico di Kiehl.^000000
+^333333*Sniff sniff*...	^333333*Sniff sniff*...
+^FF0000Yellow, Green, and Red colors^000000.	^FF0000colori Giallo, Verde e Rosso^000000.
+^3355FFYou give Errende the letter	^3355FFConsegni la lettera a Errende
+been destroyed can be revived	distrutti possono essere riportati in vita
+a guess on whether the total	una previsione sul fatto che il totale
+^0000FFEven^000000. Afterwards, the coin	^0000FFPari^000000. Dopodiché, la moneta
+guess, remember to	previsione, ricordati di
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	dire ^0000FFDispari^000000 o ^0000FFPari^000000.
+You can only declare	Puoi solo dichiarare
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	la tua previsione come ^0000FFDispari^000000 o ^0000FFPari^000000.
+him know that we miss the guy?	fargli sapere che ci manca?
+He may be busy, but he'll always^FFFFFF ^000000 be our irreplaceable buddy.	Sarà anche impegnato, ma sarà sempre^FFFFFF ^000000 il nostro insostituibile amico.
+Some of that legendary	Un po' di quel leggendario
+about from ^3355FFToruna^000000. Sure, it	di cui mi ha parlato ^3355FFToruna^000000. Certo,
+the Village Chief here, and	il Capo Villaggio di qui, e
+some of that legendary Comodo^FFFFFF ^000000 Cheese that ^3355FFToruna^000000 told me about.	un po' di quel leggendario Formaggio Comodo^FFFFFF ^000000 di cui mi ha parlato ^3355FFToruna^000000.
+Next, you need to bring	Poi, devi portarmi
+me ^3355FF1 Shining Shell^000000. Hurry	^3355FF1 Shining Shell^000000. Sbrigati
+here while you go and	qui mentre vai a
+look for a ^3355FFScale Shell^000000	cercare una ^3355FFScale Shell^000000
+I want to ask you to bring me:	Voglio chiederti di portarmi:
+^3355FF1 Stinky Scale^000000. Easy, right?	^3355FF1 Stinky Scale^000000. Facile, no?
+my soul for the opportunity.	la mia anima per questa opportunità.
+^3355FFAs you approached, this	^3355FFMentre ti avvicinavi, questo
+let out a deep breath in a vain	emise un profondo respiro nel vano
+attempt to relieve his tension.^000000	tentativo di alleviare la tensione.^000000
+Including myself, there are	Me compreso, ci sono
+^3131FF3 members of the Rekenber	^3131FF3 membri del Rekenber
+Historical Research Group^000000	Historical Research Group^000000
+song of this myth, you'd be	canzone di questo mito, saresti
+^333333*Ahem*^000000 As you see, I'm	^333333*Ehm*^000000 Come vedi, sono
+now on.	d'ora in poi.
+with it.	con esso.
+^FF00002 scary lookin'	^FF00002 dall'aria spaventosa
+once upon a time, its	un tempo, i suoi
+mysteries were a challenge.^000000	misteri erano una sfida.^000000
+^3355FFYou've come upon a	^3355FFTi sei imbattuto in una
+door that leads outside.^000000	porta che porta all'esterno.^000000
+^3355FFYou found a passage that	^3355FFHai trovato un passaggio che
+but you get the feeling that	ma hai la sensazione che
+guard. Otherwise, I might	guardia. Altrimenti, potrei
+never finish this job!^000000)	non finire mai questo lavoro!^000000)
+open some kind of lock.	aprire una specie di serratura.
+Army's a regular customer~	L'Esercito è un cliente abituale~
+already... Too late.	già... Troppo tardi.
+^3355FFYou help Shinokas	^3355FFAiuti Shinokas
+your hands have been	le tue mani sono state
+stained with his blood.^000000	macchiate del suo sangue.^000000
+to apologize to my	scusarmi con i miei
+friends... ^333333*Cough!*^000000	amici... ^333333*Cough!*^000000
