@@ -11023,7 +11023,7 @@ mastered Mammonite skill?	攻擊時要花多少 Zeny？
 skill is mastered?	的折扣率是多少？
 5. What is the maximum	5. 精通
 overcharge items sold to	賣給 NPC 的道具
-NPCs after mastering the	最多能
+NPCs after mastering the	最多能多賣幾 %——指
 1. Which of the	1. 以下哪一種
 following monsters	怪物
 drops Steel?	會掉落 Steel？
@@ -11163,3 +11163,593 @@ who to visit?	該去拜訪誰？
 I believe the Knights in charge of testing have set an order in which you must visit them. I suppose it helps the testing process.	我相信負責測驗的 Knight 們已經設定了你必須拜訪他們的順序。我想這有助於測驗的進行。
 First, go and visit	首先，去拜訪
 Sir Andrew for your first test. Don't be too nervous, he'll explain everything once you talk to him.	Andrew 爵士進行你的第一個測驗。別太緊張，你跟他說話時他會解釋一切。
+discount rate when	時
+the ^8E6B23Discount^000000	^8E6B23Discount^000000 技能
+percentage that you can	後，
+^8E6B23Overcharge^000000 skill?	^8E6B23Overcharge^000000 技能？
+It appears that you have finished one test. Let's see. Sir Andrew, who must this Swordman visit next?	看來你完成了一個測驗。我看看。Andrew 爵士，這位 Swordman 接下來該去拜訪誰？
+I said to	我說過要
+visit Sir Siracuse.	去拜訪 Siracuse 爵士。
+Funny, I thought I told	真奇怪，我以為我告訴過
+you. Did I forget...?	你了。我忘了嗎……？
+Did you hear?	你聽到了嗎？
+Go to Sir Siracuse and take his test. Once you complete his test, do not forget who you're supposed to visit next as well.	去找 Siracuse 爵士參加他的測驗。完成他的測驗後，也別忘了接下來要去拜訪誰。
+You've completed two tests.	你已經完成兩個測驗了。
+Sir Siracuse, who must this Swordman visit next?	Siracuse 爵士，這位 Swordman 接下來該去拜訪誰？
+Um, who was next...?	嗯，下一個是誰來著……？
+Right! Sir Windsor!	對了！Windsor 爵士！
+Head over to	去找
+Sir Windsor Benedict for your next test. Listen carefully to the Knights in charge of testing so that you don't feel lost, alright?	Windsor Benedict 爵士參加你的下一個測驗。仔細聽負責測驗的 Knight 說的話，你才不會不知所措，好嗎？
+Sir Windor...?	Windor 爵士……？
+Who must this	這位 Swordman
+Swordman visit	接下來該去
+next?	拜訪誰？
+...Amy Beatrice.	……Amy Beatrice。
+Ah, go and visit	啊，去拜訪
+Lady Amy and take her test. Make sure you pay attention to who you must go to for your next test.	Amy 夫人參加她的測驗。一定要注意你下一個測驗該去找誰。
+Lady Amy, who	Amy 夫人，這位
+must this Swordman	Swordman 接下來
+visit next?	該去拜訪誰？
+I said to visit	我說過要去拜訪
+Sir Edmond!	Edmond 爵士！
+Now, go and speak	現在，去和
+to Sir Edmond. He will	Edmond 爵士談談。他會
+be in charge of your	負責你的
+next test.	下一個測驗。
+Don't you only have to visit one more person? The Knight in	你不是只剩一個人要拜訪了嗎？負責
+charge of the final test	最終測驗的 Knight
+is Sir Gray Prospheiro.	是 Gray Prospheiro 爵士。
+This world operates according	這個世界依照
+to the law of cause and effect.	因果法則運作。
+All will be revealed in the end.	一切終將揭曉。
+Be alert and do	保持警覺，盡你
+your best, as this	所能，因為這
+is the last test.	是最後的測驗。
+after you have	在你
+completed the	完成
+final test.	最終測驗之後。
+Finish the last test.	完成最後的測驗。
+Once that is complete, all the Knights involved in your testing shall gather, and we will evaluate your performance.	完成之後，參與你測驗的所有 Knight 都會聚在一起，我們會評估你的表現。
+You cannot change jobs if you have unused skill points remaining. Return once you have distributed all your skill points.	如果你還有未使用的技能點數，就無法轉職。分配完所有技能點數後再回來。
+Oh, have you completed all the tests? But not everyone who completes the tests can	喔，你完成所有測驗了嗎？不過並不是每個完成測驗的人都能
+become a Knight.	成為 Knight。
+During the test we see how loyal, honorable and strong you are. We also see if you were courteous and if you know the value of modesty and reverence.	在測驗中，我們會看你多忠誠、多有榮譽感、多強大。我們也會看你是否有禮貌，是否懂得謙遜與尊敬的價值。
+Through this process, I have also observed your actions. All seven of our opinions will be reflected in the decision of your job change.	在這個過程中，我也觀察了你的行為。我們七個人的意見都會反映在你轉職的決定上。
+We shall listen	我們來聽聽
+to everyone's thoughts!	每個人的想法！
+Andrew, what do you think?	Andrew，你覺得呢？
+I approve!	我贊成！
+Having lived as	至今以
+a Swordsman up	Swordsman 的身分
+until now	活過來
+is enough.	就足夠了。
+This one has	這個人
+gathered items	收集了
+that are troublesome	很難取得的
+to obtain. I approve!	道具。我贊成！
+I believe he will continue to be loyal after becoming a Knight.	我相信他成為 Knight 後會繼續保持忠誠。
+I believe she will continue to be loyal after becoming a Knight.	我相信她成為 Knight 後會繼續保持忠誠。
+What a nice review.	真是不錯的評價。
+Siracuse, what are your thoughts?	Siracuse，你的想法是？
+Heh, very well. Not quite what	嘿，很好。不完全是
+I would want, but hopefully will become better in the future.	我想要的，但希望將來會變得更好。
+After becoming a Knight, you must build a good reputation through honor. Ehh... I approve.	成為 Knight 後，你必須透過榮譽建立好名聲。呃……我贊成。
+Windsor,	Windsor，
+what about you?	你呢？
+....Approved.	……贊成。
+he disapproves.	他不贊成。
+Then, let's listen	那麼，我們來聽聽
+to Amy's opinion.	Amy 的意見。
+Mmm~ He's so polite!	嗯~他好有禮貌！
+He'll grow to be a wonderful Knight. And he's got such cute widdle cheeeeks~ Hee hee!	他會成長為一名出色的 Knight。而且他的臉頰好可~愛~嘻嘻！
+Mmm~ She should be great!	嗯~她應該會很棒！
+She's very courteous and also very cute, so a few more points! Heh~	她非常有禮貌又非常可愛，所以多加幾分！嘿~
+I shouldn't be saying things like this!	我不應該說這種話的！
+A strange review,	真是奇怪的評價，
+but I believe	不過我相信
+she approves.	她是贊成的。
+Edmond, speak	Edmond，請說
+He seems a little rough, but something bright shines within him. With polish and refinement, his true value will shine forth	他看起來有點粗獷，但內在有某種東西在閃耀。經過琢磨與修煉，他真正的價值會像
+as the sun.	太陽一樣發光。
+It's difficult to see, but there is a spiritual beauty within her. With polish and refinement, her true value will glow as resplendently	雖然不容易看出，但她內在有一種心靈之美。經過琢磨與修煉，她真正的價值會像
+as the moon.	月亮一樣燦爛發光。
+Gray. I would like	Gray。我想
+to hear your thoughts.	聽聽你的想法。
+A young gentleman coming here with the determination to become a Knight is enough...	一位帶著成為 Knight 的決心來到這裡的年輕紳士就足夠了……
+A young lady coming here with the determination to become a Knight is enough...	一位帶著成為 Knight 的決心來到這裡的年輕女士就足夠了……
+Everyone	所有人
+has approved.	都贊成。
+No one has opposed.	沒有人反對。
+Then I shall tell	那麼我就告訴
+you my opinion.	你我的意見。
+My decision is...	我的決定是……
+I approve.	我贊成。
+You may not have finished all the tests perfectly, but you have all the necessary qualities to become	你也許沒有完美地完成所有測驗，但你具備成為
+a Knight.	Knight 所需的一切特質。
+I hereby declare	我在此宣布
+you a member of	你成為
+Protect the weak and	保護弱者，
+live with honor.	榮譽地活著。
+We have prepared a small gift to congratulate you on your job change. Please use it when you are in battle as you honorably protect others.	我們準備了一份小禮物祝賀你轉職。當你在戰鬥中光榮地保護他人時，請使用它。
+Go forth!	去吧！
+The future of	Rune-Midgard 的
+Rune-Midgard	未來
+rests on your	就落在你的
+shoulders!	肩上！
+a member of	的一員，
+the Chivalry.	騎士團。
+You must work diligently to gather food as well as save zeny to buy equipment. Save everything you	你必須勤奮地收集食物，並存 zeny 買裝備。在戰鬥中找到的一切都要存起來，
+find in battle, even the smallest Jellopy.	就算是最小的 Jellopy。
+But it's not good	不過太貪心
+to be too greedy.	也不好。
+After all, we are Knights.	畢竟，我們是 Knight。
+Hey there,	嘿，你好，
+little Novice.	小 Novice。
+You might that you're	你可能覺得你
+weak right now, but someday	現在很弱，但總有一天
+you'll become stronger.	你會變強的。
+Dream of a bright future, and go look forward on the path that you choose to take.	夢想一個光明的未來，朝你選擇的道路前進吧。
+May I help you	有什麼能幫你的嗎
+I would like to take the test.	我想參加測驗。
+You wish	你希望
+to become a Knight.	成為 Knight，
+correct?	對嗎？
+I am a Knight of	我是
+the Prontera Chivalry,	Prontera Chivalry 的 Knight，
+Andrew Shylock.	Andrew Shylock。
+your first test.	你的第一個測驗。
+I will be testing your sense of loyalty. Every Knight must possess this virtue. For this exam, you will be gathering prizes from	我要測試你的忠誠心。每位 Knight 都必須具備這項美德。這次考試，你要收集
+the battlefield.	戰場上的戰利品。
+Hold on there.	等一下。
+You look like you've	你看起來已經
+mastered being	精通了
+a Swordsman.	Swordsman。
+Impressive...!	了不起……！
+On second thought,	仔細想想，
+I don't think your	我認為你的
+loyalty needs to	忠誠心不需要
+be tested.	測試了。
+Please go to my fellow Knight, Sir Siracuse, as he will give you your next test. Well done in mastering the Swordman job.	請去找我的 Knight 同伴 Siracuse 爵士，他會給你下一個測驗。精通了 Swordman 職業，做得好。
+Without	廢話
+further ado,	不多說，
+Go and gather the	去收集
+following items...	以下道具……
+waiting here for	在這裡等
+you to bring the	你帶來我列出的
+items I've listed.	道具。
+Did you gather	你收集到
+all the items?	所有道具了嗎？
+Let's check and see...	我們來確認一下……
+Perfect! We appreciate your effort in gathering these items. Thesee will be used to support the Chivalry's finances.	完美！我們感謝你努力收集這些道具。它們會用來支持騎士團的財務。
+Please visit my fellow Knight, Sir Siracuse, and continue the tests with the dedication and loyalty you've shown to me this day.	請去拜訪我的 Knight 同伴 Siracuse 爵士，以你今天展現的奉獻與忠誠繼續測驗。
+I think you're	我想你
+still missing some	還少了一些
+items. In case you	道具。萬一你
+forgot, let me	忘了，讓我
+remind you...	提醒你……
+Now, please take this test seriously and with sincerity.	現在，請認真誠懇地面對這個測驗。
+Now, I'll be waiting for you	那麼，我會等你
+to complete this task.	完成這個任務。
+Did you have something you needed to ask me? You should go and take the next test. Hurry, Sir Siracuse is waiting for you~	你有什麼事需要問我嗎？你應該去參加下一個測驗。快點，Siracuse 爵士在等你~
+You must have finished all the tests. Good job! You should go see our Captain so that we can all give our evaluation.	你一定完成了所有測驗。做得好！你應該去見我們的隊長，好讓我們大家給你評價。
+Did you have something you needed to ask me? You should go and take your next test. Do your best.	你有什麼事需要問我嗎？你應該去參加你的下一個測驗。盡你所能吧。
+I know you can do it!	我知道你做得到！
+The Chivalry's been	騎士團最近
+doing pretty well.	相當順利。
+We've been	我們一直在
+testing new members,	測試新成員，
+but not all of them	但並不是所有人
+show as much promise	都像你這麼
+as you.	有潛力。
+I hope these new recruits all behave themselves, and don't	希望這些新人都能守規矩，不要
+bring shame to the Chivalry.	讓騎士團蒙羞。
+If you catch any of the new guys acting in a way unbecoming of a Knight, scold them for me please?	如果你發現任何新人的行為不像 Knight，能幫我罵罵他們嗎？
+What is a Novice	Novice 在這裡
+doing here?	做什麼？
+Are you interested in becoming a Knight? You just can't change into a Knight from a Novice, you know.	你有興趣成為 Knight 嗎？你知道的，你不能直接從 Novice 轉職為 Knight。
+First, you have	首先，你必須
+to become a well	成為一名經驗
+experienced Swordman	豐富的 Swordman，
+before you can consider	才能考慮
+becoming a Knight.	成為 Knight。
+Oh, to become	喔，要成為
+a Knight? Come to	Knight？這麼
+think of it, aren't	說來，你不就是
+you the guy that	剛剛申請的
+you the girl that	那個人
+just applied?	嗎？
+Your name was	你的名字是
+But, before you come to me, you must visit the others. The way	不過，在你來找我之前，你必須先拜訪其他人。依我
+I see it, you haven't proven that you know the basics. But I'll	看，你還沒證明你懂基礎。不過等你
+reconsider once you	通過第一個測驗，
+pass the first test.	我會重新考慮。
+Aren't you supposed to be taking Andrew's test? You can't just skip that, you know! All of our tests are important.	你不是應該在參加 Andrew 的測驗嗎？你知道的，你不能跳過那個！我們所有的測驗都很重要。
+Speak to Sir Andrew first.	先去和 Andrew 爵士說話。
+My test for you will come after you've finished his test.	我給你的測驗會在你完成他的測驗之後。
+Sir Andrew sent me to take your test.	Andrew 爵士派我來參加你的測驗。
+I see, you've passed the first test. Very well, I'll make some time for you. Let me introduce myself. My name is James Siracuse.	我明白了，你通過了第一個測驗。很好，我會為你撥出一些時間。讓我自我介紹一下。我的名字是 James Siracuse。
+This test will measure how much you know about Knighthood. More importantly, I want to know your thoughts about honor.	這個測驗會衡量你對 Knight 精神了解多少。更重要的是，我想知道你對榮譽的想法。
+Don't be nervous, I won't keep you too long. These will be quick questions. Plus, you still have to see the others, right?	別緊張，我不會耽誤你太久。這些是很快的問題。而且，你還得去見其他人，對吧？
+Please answer	請迅速
+promptly.	作答。
+A Knight must possess great strength, defense, speed, and the skill to wield a Two-Handed Sword. Which of the following weapons are not affected by the Two Hand Quicken skill?	Knight 必須擁有強大的力量、防禦、速度，以及揮舞雙手劍的技術。以下哪一種武器不受 Two Hand Quicken 技能影響？
+That's a Two-Handed Sword!	那是雙手劍！
+Are you sure you want to be a Knight? You don't even know the basics...	你確定你想成為 Knight 嗎？你連基礎都不知道……
+If you're not sure about anything, go into town and ask any Knight. You need to learn more about Knights before applying for the job!	如果你有任何不確定的事，就去城裡問任何一位 Knight。在申請這份職業之前，你需要多了解 Knight！
+Good, now let me ask about some skills. Which of the following is not necessary to learn Bowling Bash?	很好，現在我來問一些技能的事。以下哪一個不是學 Bowling Bash 的必要條件？
+You need that to learn Bowling Bash! You should learn more about the Knight class before applying for the job!	學 Bowling Bash 需要那個！在申請這份職業之前，你應該多了解 Knight 職業！
+Knights can also use Spears, unlike other jobs, and have skills related to Spears as well. What skills are not necessary to learn the skill Brandish Spear?	和其他職業不同，Knight 也能使用長矛，也有與長矛相關的技能。學習 Brandish Spear 技能時，哪些技能不是必要的？
+Wrong! You need to learn that to learn Brandish Spear! How can you not know about Knights if you want to become one?	錯！學 Brandish Spear 需要那個！想成為 Knight 怎麼能不了解 Knight？
+If you aren't sure about anything, go into town and ask any Knight	如果你有任何不確定的事，就去城裡請任何一位 Knight
+for help. Come back after you've learned more about Knights.	幫忙。多了解 Knight 之後再回來。
+Some Spears also have magical attributes, just like spells. Of the following, which can attack a Nightmare, which has the Ghost attribute?	有些長矛也像法術一樣有魔法屬性。以下哪一種能攻擊念屬性的 Nightmare？
+Wrong! You'll be doing absolutely no damage with that type of Spear! Come back after you've learned more about Knights!	錯！用那種長矛你完全無法造成任何傷害！多了解 Knight 之後再回來！
+If you have a question, just ask any Knight in town. This is basic knowledge for us!	如果你有問題，就問城裡任何一位 Knight。這對我們來說是基本常識！
+When you become a Knight you can ride a Peco Peco. However, your attack speed decreases once you're mounted on a Peco Peco.	成為 Knight 後你可以騎 Peco Peco。不過，騎上 Peco Peco 後你的攻擊速度會降低。
+But, you can counter this speed decrease as you learn the Cavalier Mastery skill. What percentage of your normal attack speed will you have after learning Level 3 Cavalier Mastery?	不過，學會 Cavalier Mastery 技能可以抵消這個速度下降。學會 3 級 Cavalier Mastery 後，你的攻擊速度會是平常的百分之幾？
+70 % of normal attack speed	平常攻擊速度的 70 %
+80 % of normal attack speed	平常攻擊速度的 80 %
+90 % of normal attack speed	平常攻擊速度的 90 %
+100 % of normal attack speed	平常攻擊速度的 100 %
+Don't bother riding a Peco Peco if you don't know about Cavalier Mastery!	如果你不知道 Cavalier Mastery，就別費心騎 Peco Peco 了！
+You better come back after you've learned a little more about Knights!	你最好多了解一點 Knight 之後再回來！
+I'm pretty sure you know a decent amount about Knights. Now, let me ask you some personal questions about Knights.	我很確定你對 Knight 相當了解。現在，讓我問你一些關於 Knight 的個人問題。
+What should you do when you run into a Novice asking for help in town?	當你在城裡遇到求助的 Novice 時，你該怎麼做？
+Tell the Novice of a reasonable hunting area.	告訴 Novice 一個合適的狩獵地點。
+Let the Novice fight while you take the damage.	讓 Novice 戰鬥，由你承受傷害。
+Give the Novice a bunch of Zeny and items.	給 Novice 一大堆 Zeny 和道具。
+Of course, even a Novice needs to learn how to be independent. Giving good guidance to Novices is one of the best things we can do.	當然，即使是 Novice 也需要學會獨立。給 Novice 好的指導是我們能做的最好的事之一。
+You have the wrong idea. Do you really believe that is helping the Novice? Give a man a fish, he will eat for a day. Teach him to fish, he will eat for a lifetime!	你的想法錯了。你真的認為那是在幫助 Novice 嗎？授人以魚，不如授人以漁！
+Do you really believe that this will truly help the poor Novice? It's generous but, they will not know the true value of zeny and items until they earn it themselves.	你真的認為這能真正幫助可憐的 Novice 嗎？這很慷慨，但他們要等到自己賺到，才會知道 zeny 和道具的真正價值。
+Now, how should	那麼，在隊伍中
+you act within	你應該
+a party?	怎麼做？
+Protect everyone in the front of the battle.	在戰鬥前線保護所有人。
+Gather monsters and destroy them at once.	把怪物聚集起來一次消滅。
+Get as many items possible, at all cost.	不惜一切代價拿到越多道具越好。
+That's it! Our strength and attacks are very important in a party. All Knights should engage in a battle with that mindset.	就是這樣！我們的力量與攻擊在隊伍中非常重要。所有 Knight 都應該以這種心態投入戰鬥。
+Are you crazy? Don't you realize the flaw in that kind of thinking? You can't control large mobs. What if they kill you? Who will protect the innocent?	你瘋了嗎？你沒發現那種想法的缺陷嗎？你控制不了一大群怪物。如果牠們殺了你怎麼辦？誰來保護無辜的人？
+I see your greed and we will have none of it here! It seems you do not truly care for others!	我看到了你的貪婪，我們這裡容不下那種東西！看來你並不真正關心別人！
+what's the most	Knight 必須擁有
+important value	最重要的
+a Knight must have?	價值是什麼？
+Honor	榮譽
+Wealth	財富
+Status	地位
+Right, above all else, Knights must be honorable! We live and die for honor! Always keep that in mind.	沒錯，Knight 最重要的就是榮譽！我們為榮譽而生、為榮譽而死！永遠記住這點。
+You're scum! You strive to become a Knight for personal wealth? Get lost! We will not accept someone like you in our Chivalry!	你這人渣！你努力成為 Knight 是為了個人財富？滾開！我們騎士團不會接受像你這樣的人！
+So you're trying to become famous through the Chivalry? That's pathetic. We won't accept someone like you in our Chivalry!	所以你想透過騎士團出名？真可悲。我們騎士團不會接受像你這樣的人！
+end of my test.	我的測驗結束了。
+test, please go	測驗，請去
+see Sir Windsor.	見 Windsor 爵士。
+He's very quiet,	他非常安靜，
+but don't let that	但別讓那
+get to you.	影響到你。
+I wish to take the test again.	我想再參加一次測驗。
+prepared this time?	這次準備好了嗎？
+here we go again...	那麼再來一次……
+You already took my test, didn't you? You're done here. You should go visit Sir Windsor now...	你已經參加過我的測驗了，不是嗎？你在這裡的事已經完成了。你現在應該去拜訪 Windsor 爵士……
+You finished	你也完成
+tests as well?	測驗了嗎？
+go and see the	去見
+captain. We'll all	隊長。我們都會
+be there to evaluate	在那裡評估
+your performance.	你的表現。
+Hey again.	又是你。
+Did you need something?	你需要什麼嗎？
+Sorry, but I'm busy at the moment. You should go and finish the rest of your tests.	抱歉，我現在很忙。你應該去完成剩下的測驗。
+Protect.	守護。
+...Go play	……去外面
+outside.	玩。
+...Hmpf.	……哼。
+...It's not my turn.	……還沒輪到我。
+.....What?	……什麼？
+...Follow me.	……跟我來。
+...Fine.	……好吧。
+...This way.	……這邊。
+...Talk to	……去跟
+...You're	……你
+done here.	在這裡的事完成了。
+...Question?	……問題？
+What kind of test is this?	這是什麼樣的測驗？
+How do I take the test?	我要怎麼參加測驗？
+I'd like to leave.	我想離開。
+...You fight monsters.	……你和怪物戰鬥。
+...Kill them all.	……把牠們全部殺光。
+...Three stages.	……三個階段。
+Beat them all.	全部擊敗。
+......3 minutes	……每個階段
+for each stage.	3 分鐘。
+...Go in the	……進入
+...Then it	……然後就
+will begin.	會開始。
+...You have to wait	……如果有人在考試，
+if someone is testing.	你就得等。
+...You can go in	……等那個人結束後
+after that person.	你就可以進去。
+...On to	……進入
+the next level.	下一關。
+...One stage left.	……還剩一個階段。
+...Very good.	……非常好。
+...Go talk to	……現在去跟
+Amy Beatrice now.	Amy Beatrice 說話。
+I wonder, why	我在想，你為什麼
+have you come	會來
+to visit me?	拜訪我呢？
+You're not having	你當 Knight
+trouble as a Knight,	沒有遇到困難
+are you? Well, I think	吧？嗯，我覺得
+you're doing well~	你做得很好~
+Of course~	當然~
+You're a member of	你是
+What a cute	多可愛的
+little Novice!	小 Novice！
+Soooooo cute!	好~可~愛~！
+in becoming a Knight	以後有興趣
+later on? You'd be	成為 Knight 嗎？你會
+a great Knight~	是很棒的 Knight~
+Remember, you're	記住，你
+going to be a Knight,	要成為 Knight 喔，
+alright? Promise?	好嗎？說好了？
+We're only Knights,	我們只是 Knight，
+but hope you enjoy	但希望你在這裡
+your stay here.	玩得愉快。
+Ooh, you're	喔，你是
+a Swordsman...?	Swordsman……？
+Did you come to	你是來
+change jobs to	轉職為
+To apply, talk	要申請的話，
+all the way over	去找那邊的
+there. Hee hee~	人。嘻嘻~
+You applied to change jobs! Okay! You'll soon be a Knight with that kind of determination!	你申請轉職了！好！有那種決心，你很快就會成為 Knight！
+You have to go	在跟 Amy 說話之前，
+to the other Knights	你必須先去找
+before talking to Amy.	其他的 Knight。
+I'd love to test	我很想從頭開始
+you from the beginning,	測試你，
+but I'm not allowed to.	但我不被允許。
+Sir Windsor told me to--	Windsor 爵士叫我——
+No need to say	不用說了
+Welcome! It's time	歡迎！現在是
+to take Amy's test!	Amy 的測驗時間！
+My name is Amy Beatrice,	我的名字是 Amy Beatrice，
+a proud Lady Knight of the Prontera Chivalry. Amy's test will test your etiquette as a Knight~	Prontera Chivalry 驕傲的女 Knight。Amy 的測驗會測試你身為 Knight 的禮儀~
+I'll tell you a story and you choose an answer whenever	我會講一個故事，每當我問問題時
+I ask a question. Your etiquette will be judged on your answers.	你就選一個答案。你的禮儀會依你的答案來評判。
+and answer as if you're	作答時要當作你
+already a Knight, okay?	已經是 Knight 了，好嗎？
+Then,	那麼，
+Shout out that you are looking for a party.	大喊你在找隊伍。
+Look for people seeking Knights.	尋找在找 Knight 的人。
+You have formed a party with equal leveled players. There's a Priest, a Wizard, a Hunter, an Assassin, and a Blacksmith...	你和等級相當的玩家組成了隊伍。有 Priest、Wizard、Hunter、Assassin 和 Blacksmith……
+The six of you decide to go hunt and have decided to go to the Pyramids.	你們六個人決定去狩獵，選擇去金字塔。
+You reach Level 4	你和隊伍
+of the Pyramids	抵達了金字塔
+with your party.	第 4 層。
+Check out the area and plan ahead.	偵查這一帶並事先計畫。
+Gather monsters for your party members.	幫隊伍成員聚集怪物。
+Lead the party slowly at the front.	在前方慢慢帶領隊伍。
+But some rude players came with a group of monsters and disappeared! What should you do?	不過有些沒禮貌的玩家帶著一群怪物過來然後消失了！你該怎麼辦？
+Keep the monsters from reaching the party.	阻止怪物靠近隊伍。
+Defend while the party retreats.	在隊伍撤退時負責防守。
+Run away on your Peco Peco.	騎著 Peco Peco 逃跑。
+Luckily, you all lived through the crisis. But as you walk, you find a person, who is not in your party, collapsed on the ground.	幸好，你們全都度過了危機。但走著走著，你發現一個不屬於你們隊伍的人倒在地上。
+The person is asking politely for help. What should you do?	那個人有禮貌地請求幫助。你該怎麼辦？
+Ask your party's Priest to help.	請隊伍的 Priest 幫忙。
+Say you will help for Zeny.	說要收 Zeny 才幫忙。
+Ignore and move on.	無視並繼續前進。
+You must bid farewell to your party members because you must go somewhere else.	因為你必須去別的地方，你得和隊伍成員道別。
+But you find	不過你在戰鬥中
+a rare item during	發現了
+the battle. What	一件稀有道具。你
+should you do?	該怎麼辦？
+Give it to who deserves it the most.	把它給最應得的人。
+Pretend like nothing happened and keep it.	假裝什麼事都沒發生，自己留著。
+Decide with party who gets it.	和隊伍一起決定誰拿。
+You end up with the item and you go to Prontera to sell it. There are many people with shops and chat rooms opened selling items.	最後道具歸你，你去 Prontera 賣它。有很多人開著商店和聊天室在賣道具。
+What should you	你該怎麼做
+do to sell your item?	才能賣掉你的道具？
+Shout out loud to everyone.	對所有人大聲喊。
+Inquire if there is anyone that is interested.	詢問有沒有人有興趣。
+While you are waiting,	在你等待的時候，
+someone comes and begs	有人過來向你乞討
+for items and zeny.	道具和 zeny。
+Give them some Zeny and items.	給他們一些 Zeny 和道具。
+Simply ignore them.	直接無視他們。
+Give suggestions for a place to hunt.	建議他們一個狩獵地點。
+Now you decide to go to the Hidden Temple by yourself. You happily ride on your Peco Peco.	現在你決定一個人去 Hidden Temple。你開心地騎著 Peco Peco。
+But you run into	不過你遇到
+someone that is lost.	一個迷路的人。
+Tell the person how to reach the exit.	告訴那個人怎麼到出口。
+Lead the person to the exit.	帶那個人到出口。
+Give a Butterfly Wing.	給一個 Butterfly Wing。
+You've been hunting for a while, and now you're low on HP!	你已經狩獵了一陣子，現在 HP 很低！
+It's red now, which is very dangerous.	它現在是紅色的，非常危險。
+Ah, then a Priest	啊，這時一位 Priest
+happens to walk by.	剛好經過。
+How would you ask	你會怎麼請
+the Priest for a Heal?	Priest 幫你 Heal？
+Would it be possible to get a heal please?	能請你幫我治療嗎？
+Can I have a heal?	可以幫我 heal 嗎？
+Heal plz!!	Heal plz！！
+You are now very	你現在非常
+exhausted and it's time	疲憊，是時候
+to go back to town.	回城鎮了。
+You then find	這時你在
+a rare item on	街上發現
+the street.	一件稀有道具。
+What should	你該
+you do?	怎麼辦？
+Ask around to find the owner.	四處詢問尋找失主。
+Simply walk by.	直接走過去。
+that was the	這就是
+end of my test!	我測驗的結尾！
+Well done, that kind of mentality is needed for a Knight! For your next test, visit Sir Edmond, please~	做得好，Knight 就是需要那種心態！你的下一個測驗，請去拜訪 Edmond 爵士~
+I'll have nice comments about you for the captain. Do well on the tests you have left, okay?	我會跟隊長說你的好話。剩下的測驗要好好表現，好嗎？
+Well, it wasn't perfect,	嗯，雖然不完美，
+but I think you know enough	但我想你懂的禮儀
+about etiquette to be	已經足夠成為
+a fine Knight.	一名優秀的 Knight。
+Now, it's time for you to go to Sir Edmond for your next test. Do well on the rest of your tests. You better promise~	現在，該去找 Edmond 爵士參加你的下一個測驗了。剩下的測驗要好好表現。你最好答應我~
+To be honest, I don't think your attitude is good enough to be a Knight quite yet.	老實說，我覺得你的態度還不夠好，還不能成為 Knight。
+If you really act like that, everyone will think Knights are rude! Think about how you answered my questions and come again later.	如果你真的那樣做，大家會覺得 Knight 很沒禮貌！想想你是怎麼回答我的問題的，晚點再來吧。
+retake the test, okay?	再考一次，好嗎？
+Mmm~?	嗯~？
+Have you learned	你學到
+what you did wrong	上次哪裡做錯了
+last time? If you	嗎？如果你
+fail again, I'm going	又失敗了，我會
+to be mad!	生氣喔！
+and answer as if you	作答時要當作你
+are a Knight.	是 Knight。
+You have to go to	你下一個測驗
+Sir Edmond for your	要去找
+next test, okay?	Edmond 爵士，好嗎？
+everyone to decide	大家來決定
+on your job change!	你的轉職！
+Let's go talk to our	我們去跟
+captain. Don't worry	隊長說話吧。別
+too much. It should	太擔心。應該
+be okay.	沒問題的。
+You still have	你還有
+other tests to take.	其他測驗要參加。
+Hurry and finish~	快點完成~
+Think of your	把你的心
+mind as if it were	想像成
+flowing water.	流水。
+Flowing water	流水
+avoids obstacles,	避開障礙，
+going on its way...	繼續流向前方……
+Knights must be	Knight 必須能夠
+able to pass things,	在任何情況下
+like calm water, in	像平靜的水一樣
+any situation.	通過一切。
+Trees with deep roots don't sway with the wind. The fact that powerful skills must be built on strong basics is immutable...	根深的樹不會隨風搖擺。強大的技能必須建立在紮實的基礎上，這是不變的道理……
+Your future	你的未來
+can even be	甚至可能
+decided now...	現在就決定了……
+Everything in this world exists in harmony. Living without disrupting this harmony is the right way to live...	這世上的一切都和諧地存在。不破壞這份和諧地活著，才是正確的生活方式……
+Those with ominous thoughts will only dream such dreams. It's better to have no dreams at all than to have dreams of sadness and despair.	懷著不祥念頭的人只會做那樣的夢。與其做悲傷絕望的夢，不如完全不做夢。
+A seed must first be nestled	種子必須先埋進
+in the earth before the seed may sprout. Then, the sprout must grow leaves before its buds blossom into flowers...	土裡才能發芽。然後，嫩芽必須長出葉子，花苞才會綻放成花……
+If not...	否則……
+The flower will	花就會
+be incomplete.	不完整。
+Go to the others	先去找其他人，
+first, so that you	這樣你才能
+may find your path...	找到你的道路……
+Wandering Swordman.	流浪的 Swordman。
+Lady Amy sent me.	Amy 夫人派我來的。
+It is now time to take my test. Please do your best, as you have done on the other tests.	現在是參加我的測驗的時候了。請盡你所能，就像你在其他測驗中一樣。
+Edmond Groster.	Edmond Groster。
+I am a member of	我是
+Knights are in the position for others to follow. Therefore, you must modestly think about the world's order and have the personality to fit the role you will play.	Knight 處於讓他人追隨的位置。因此，你必須謙遜地思考世界的秩序，並具備符合你將扮演角色的品格。
+You must not make careless decisions. Your will should bend as the reeds or be as firm as stone when the situation calls for it.	你絕不能草率地做決定。你的意志應該視情況像蘆葦一樣彎曲，或像石頭一樣堅定。
+You must not kill monsters without reason and not take joy in doing so. Take this time to quietly think about this on your own...	你絕不能無故殺怪物，也不能以此為樂。趁這段時間自己靜靜地思考這一點……
+Then, we shall	那麼，我們
+begin the test.	開始測驗吧。
+Keep in mind	記住
+the quality of	尊敬的
+reverence.	品質。
+The life you want	你想要的人生
+will soon be before	很快就會出現在
+your eyes.	你眼前。
+I'm sorry, I didn't mean to...	很抱歉，我不是故意……
+You were too careless in the last test. A Knight's sword exists to protect others, not to torment weaker monsters.	你在上次的測驗中太粗心了。Knight 的劍是為了保護他人而存在，而不是用來折磨弱小的怪物。
+In a world where everything exists in harmony, you can't have humans continuously destroying without purpose. This principle applies to the real world, not to this test alone.	在一個萬物和諧共存的世界，不能讓人類毫無目的地持續破壞。這個原則適用於真實世界，不只是這個測驗。
+The test	測驗
+shall begin.	即將開始。
+Show me your	讓我看看你的
+patience...	耐心……
+I have seen your character for myself. It is now time for you to take the last test. Go and speak	我已親眼見識了你的品格。現在是你參加最後測驗的時候了。去和
+to Sir Gray...	Gray 爵士說話吧……
+Go and speak	去和
+to our captain.	我們的隊長說話。
+for all of us to	讓我們所有人
+evaluate your	評估你的
+performance.	表現。
+The glint of light	這把刀刃散發的
+that shines off this blade cannot be put into words. This is the weapon every Knight must have.	光芒無法用言語形容。這是每位 Knight 都必須擁有的武器。
+^3355FFClaymore^000000!	^3355FFClaymore^000000！
+Every Knight	每位 Knight
+would want one!	都會想要一把！
+About ^3355FFClaymore^000000	關於 ^3355FFClaymore^000000
+Buy Claymore	購買 Claymore
+Claymore, one of the best among the famous swords you can attain in Rune-Midgarts's Prontera!! Its value is priceless when considered by a Knight.	Claymore，是在 Rune-Midgarts 的 Prontera 能取得的最好的名劍之一！！對 Knight 來說它的價值無可估量。
+Now, the Prontera Chivalry is making these fabulous Claymores. For Knights, they are only ^3355FF74,000^000000 Zeny.	現在，Prontera Chivalry 正在製作這些出色的 Claymore。對 Knight 只要 ^3355FF74,000^000000 Zeny。
+But not only that, you need	不只如此，由於 Claymore 的特性，你還需要
+1 ^3355FFSteel^000000 because of the Claymore's characteristics. If you like, I can create one for you. For the honor of the Prontera Chivalry!	1 個 ^3355FFSteel^000000。如果你願意，我可以為你打造一把。為了 Prontera Chivalry 的榮譽！
+It seems that you are carrying too many things. You don't have enough space for a heavy Claymore in your inventory.	看來你帶了太多東西。你的背包沒有足夠的空間放沉重的 Claymore。
+go and organize	先去整理
+your items first.	你的道具吧。
+You are ready!	你準備好了！
+You must know the	你一定知道
+true value of	Claymore 的
+a Claymore!	真正價值！
+I shall make	我現在
+it right now!!	就打造！！
+The basics of	製作 Claymore 的
+making the Claymore	基礎
+is easy. Watch~!	很簡單。看好了~！
+^3355FF*Stir Stir*^000000	^3355FF*攪拌攪拌*^000000
+^3355FF*Ooncha Ooncha*^000000	^3355FF*嘿咻嘿咻*^000000
+Okay, it's ready!	好，完成了！
+Every Knight's pride:	每位 Knight 的驕傲：
+a fine ^3355FFClaymore^000000.	一把精良的 ^3355FFClaymore^000000。
+You attained a reliable item.	你得到了一件可靠的道具。
+It'll be a good companion on your adventures.	它會是你冒險中的好夥伴。
+I realize you may really want a Claymore, but I can't make it without the materials.	我明白你可能很想要 Claymore，但沒有材料我就做不出來。
+^3355FF74,000 zeny^000000 and ^3355FF1 Steel!^000000.	^3355FF74,000 zeny^000000 和 ^3355FF1 個 Steel！^000000。
+you have everything	你把一切都
+ready. I shall be	準備好。我會
+waiting...	等你……
+Any Knight should be able to wield a Claymore as if it were an extension of their body. I used to look forward to brandishing my Claymore in battle...	任何 Knight 都應該能像揮舞自己身體的一部分一樣揮舞 Claymore。我以前很期待在戰鬥中揮舞我的 Claymore……
+Believe it	信不信
+or not, I was	由你，我
+once a Novice	曾經也是 Novice
+I never really planned to become a Knight, but I did decide to become a strong person. Somehow, along my journeys, I ended up joining the Prontera Chivalry. Ha ha ha!	我從沒真正打算成為 Knight，但我確實決定要成為一個堅強的人。不知怎麼的，在旅途中我就加入了 Prontera Chivalry。哈哈哈！
+Yes, what can	是的，有什麼
+Hoho, I see.	呵呵，我明白了。
+So you took	所以你參加了
+test?	測驗？
+Then shall	那麼我們
+we begin mine?	開始我的吧？
+It's not really	不過這其實
+a test though.	不算測驗。
+Let's talk	我們輕鬆地
+casually,	聊聊，
+shall we?	好嗎？
+To become stronger...	為了變強……
+To help my guild...	為了幫助我的公會……
+Because I'm unsatisfied with myself right now...	因為我對現在的自己不滿意……
+To become stronger, you say?	你說為了變強？
+Yes, Knights are indeed strong.	是的，Knight 確實很強。
+But why gain strength?	但為什麼要獲得力量？
+Is it to show off to others? To attain fame? Or do you have a diferent reason? What do you think is so good about gaining strength as a Knight?	是為了向別人炫耀嗎？為了出名？還是你有其他理由？你認為身為 Knight 獲得力量有什麼好處？
+Gain wealth and fame.	獲得財富與名聲。
+I can protect myself.	我能保護自己。
+I can protect others.	我能保護別人。
+Of course, wealth and fame have their place in the world. But we as Knights must live for higher virtues.	當然，財富與名聲在世上有其地位。但我們身為 Knight，必須為更高的美德而活。
+Good thinking. You must first be able to protect yourself in order to protect others. To this end, you must constantly train, and never give in to laziness.	想法很好。你必須先能保護自己，才能保護別人。為此，你必須不斷訓練，永遠不屈服於懶惰。
+Ah, to help your guild, or maybe even your party. Our wise and benevolent King Tristram the 3rd gave us these golden words...	啊，為了幫助你的公會，甚至你的隊伍。我們英明仁慈的國王 Tristram 三世給了我們這句金玉良言……
+^8B7500Beyond the calm river, lies a dangerous waterfall. Therefore, you must always be prepared for everything...^000000	^8B7500平靜的河流之外，就是危險的瀑布。因此，你必須永遠為一切做好準備……^000000
+So how do you	那麼你
+think you can	認為你能
+help your guild?	怎麼幫助你的公會？
+My guild needs me.	我的公會需要我。
+I can help gather funds for my guild.	我能幫公會籌措資金。
+I can protect my guild members.	我能保護我的公會成員。
+Anyone, anywhere in this world,	這世上任何地方的任何人，
+has a place where they are needed. Never neglect someone in need, even if he is not a guild member.	都有需要他的地方。永遠別忽視需要幫助的人，即使他不是公會成員。
+Of course wealth is important.	財富當然很重要。
+But we Knights must live for higher virtues.	但我們 Knight 必須為更高的美德而活。
+Satisfaction, you say.	你說滿足。
+It seems like you are	看來你
+already a fine Swordman.	已經是一名出色的 Swordman 了。
+Is there a particular reason you wish to be a Knight?	你有什麼特別的理由想成為 Knight 嗎？
+I don't know about	我不知道
+Swordmen, but Knights do not allow self-indulgence. There are those so obsessed with gaining strength that they cannot control themselves.	Swordman 如何，但 Knight 不容許自我放縱。有些人太執著於獲得力量，以致無法控制自己。
+What part of yourself	你現在對自己的
+are you not satisfied	哪個部分
+with right now?	不滿意？
+Goal.	目標。
