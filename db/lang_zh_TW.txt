@@ -3231,7 +3231,7 @@ And try not to worry too much about the fee. Acquiring beauty is the same as acq
 - 1000 zeny fee.	- 1000 zeny 的費用。
 Men or Women...	不論男女……
 Everyone has the right and obligation to be beautiful.	每個人都有變美的權利與義務。
-Eh?! But you need the item '%s' to dye your hair %s...	欸？！可是要把頭髮染成%s，你需要道具「%s」……
+Eh?! But you need the item '%s' to dye your hair %s...	欸？！可是你需要道具「%s」才能把頭髮染成%s……
 Welcome~~Welcome~~	歡迎~~歡迎~~
 Welcome to the one of the best Hair shop, Veronicas Beauty Saloon!!	歡迎來到最棒的美髮店之一——Veronica 美容沙龍！！
 HoHoHo	呵呵呵
@@ -3295,3 +3295,875 @@ Oh~'Increase Sp Recovery' style!	喔~「Increase Sp Recovery」造型！
 It makes fell like recovering spirit fully.	讓人感覺精神完全恢復了。
 Oh~'Prepare Potion' style!	喔~「Prepare Potion」造型！
 It feels a wound is healed already.	感覺傷口已經癒合了。
+Oh~'Grand Cross' style!	喔~「Grand Cross」造型！
+It feels like a firm faith.	感覺像堅定的信仰。
+Oh~'Intimidate' style!	喔~「Intimidate」造型！
+It seems you saw this style somewhere...?	你好像在哪裡看過這個造型……？
+Oh~'Spiritual Sphere Absorption' style!	喔~「Spiritual Sphere Absorption」造型！
+Its catch people's spirits.	它能抓住人們的心。
+Oh~'Gypsy's Kiss' style!	喔~「Gypsy's Kiss」造型！
+It makes people think you are very kind to all...	讓人覺得你對大家都很親切……
+Oh~'Counter Attack' style!	喔~「Counter Attack」造型！
+It feels it will kick when someone is near.	感覺有人靠近就會踢過去。
+Oh~'Ankle Snare' style!	喔~「Ankle Snare」造型！
+This is the style hardly moved	這是一個幾乎不會動的造型
+Oh~'Hammer Fall' style!	喔~「Hammer Fall」造型！
+It will make feeling dizzy.	會讓人感到頭暈。
+Oh~'Jupiter Thunder' style!	喔~「Jupiter Thunder」造型！
+It feels very neat.	感覺非常俐落。
+Oh~'Whirlwind' style!	喔~「Whirlwind」造型！
+It feels very refreshed like wind.	感覺像風一樣清爽。
+Did you find a style you like?	找到你喜歡的造型了嗎？
+If you want to change your hair style at anytime, I will do my best!!	如果你隨時想換髮型，我都會盡力的！！
+Sorry, there aren't any Hairstyles with that number.	抱歉，沒有那個編號的髮型。
+Please choose a number from 1 to 19.	請選擇 1 到 19 的數字。
+Well, then... Please choose Hair Style you like most.	那麼……請選擇你最喜歡的髮型。
+There are 19 different Hair Styles.	共有 19 種不同的髮型。
+Numbers from 1 to 19~	編號從 1 到 19~
+you are welcome welcome to vitis me anytime~ HoHoHo	歡迎隨時來找我~ 呵呵呵
+There are no such numbers like that!	沒有那樣的編號！
+Please check your number~	請確認你的編號~
+If you want to change your hairstyle, you need several items.	如果你想換髮型，需要幾樣道具。
+Since, you need many items....	因為需要很多道具……
+I think you should write those down.	我想你最好記下來。
+3 Counteragents,	3 個 Counteragent，
+3 Mixtures,	3 個 Mixture，
+100 Daenggies,	100 個 Daenggie，
+100 Short Daenggies,	100 個 Short Daenggie，
+100 Black Hairs,	100 個 Black Hair，
+100 Golden Hairs,	100 個 Golden Hair，
+100 Glossy Hair.	100 個 Glossy Hair。
+And also you need 99,800zeny.	另外還需要 99,800 zeny。
+If you gather them all...	如果你全部收集齊了……
+I will show you what I can do~!!	我就讓你見識我的本事~！！
+HoHoHo.	呵呵呵。
+Everyone has rights to become beautiful...	每個人都有變美的權利……
+I wish you can find your hair style which fits on you well~	希望你能找到適合你的髮型~
+I really do~	真心的~
+Err....Are you a customer...?	呃……你是客人嗎……？
+Make Potion	製作藥水
+Instruction of making potions	藥水製作說明
+Why are you carrying these so many!	你為什麼帶這麼多東西！
+Don't be greedy, carry only as much you need!	別貪心，只帶你需要的就好！
+You are too heavy to receive potions from me...	你太重了，無法從我這裡拿藥水……
+Go store some items in your storage first!	先去把一些道具放進倉庫吧！
+You have all the stuff ready, right? Which one would you like?	東西都準備好了吧？你要哪一種？
+Red Potion.	Red Potion。
+Orange Potion.	Orange Potion。
+Yellow Potion.	Yellow Potion。
+White Potion.	White Potion。
+Blue Potion.	Blue Potion。
+Green Potion.	Green Potion。
+With medicine, you can increase a person's ability to regenerate. But, they're only good up to a point. *Sigh* I'm starting to think of the days when I was young. I must be getting old.	藥物可以提升人的再生能力。但效果有其極限。*嘆氣* 我開始想起年輕時的日子了。我一定是老了。
+Anyways, a potion is merely a potion. Nothing more and nothing less.	總之，藥水就只是藥水。不多也不少。
+Hrrrmm...	嗯嗯……
+You young ones can be quite annoying. But, since you asked, I'll explain.	你們這些年輕人真是煩人。不過既然你問了，我就說明一下。
+Herbs work well by themselves, but if you use my special techniques and skills to make potions out of them, the effect is much much greater.	草藥本身就很有效，但如果用我的特殊技術和手藝把它們做成藥水，效果會好上許多許多。
+If you ask eagerly and politely, I will make them for you. But, not for free... Don't worry though, I only charge a small fee, so it's not that expensive.	如果你熱切又有禮貌地拜託，我就幫你做。不過不是免費的……別擔心，我只收一點點費用，不會太貴。
+Red Potion - ^0098E52 Red Herbs, 1 Empty Bottle, 2 zeny fee.^000000	Red Potion - ^0098E52 個 Red Herb、1 個 Empty Bottle、2 zeny 工錢。^000000
+Orange Potion - ^0098E51 Red Herb, 1 Yellow Herb, 1 Empty Bottle, 5 zeny fee.^000000	Orange Potion - ^0098E51 個 Red Herb、1 個 Yellow Herb、1 個 Empty Bottle、5 zeny 工錢。^000000
+Yellow Potion - ^0098E52 Yellow Herbs, 1 Empty Bottle, 10 zeny.^000000	Yellow Potion - ^0098E52 個 Yellow Herb、1 個 Empty Bottle、10 zeny。^000000
+White Potion - ^0098E52 White Herbs, 1 Empty Bottle, 20 zeny fee.^000000	White Potion - ^0098E52 個 White Herb、1 個 Empty Bottle、20 zeny 工錢。^000000
+Blue Potion - ^0098E52 Blue Herbs, 1 Empty Bottle, 30 zeny fee.^000000	Blue Potion - ^0098E52 個 Blue Herb、1 個 Empty Bottle、30 zeny 工錢。^000000
+Green Potion - ^0098E52 Green Herbs, 1 Empty Bottle, 3 zeny fee.^000000	Green Potion - ^0098E52 個 Green Herb、1 個 Empty Bottle、3 zeny 工錢。^000000
+What a boring person. If you have something to say, why don't you say it?!	真是個無趣的人。有話要說的話，何不說出來？！
+Take a Rest -> 1000 zeny	休息 -> 1000 zeny
+Your respawn point	你的重生點
+has been saved.	已儲存。
+please come again.	歡迎再來。
+I'm sorry, but the service charge	很抱歉，服務費
+is 5,000 zeny. Please make sure	是 5,000 zeny。下次入住前
+that you have enough money to check	請確認你
+in next time, okay?	有足夠的錢，好嗎？
+enjoy your rest~	好好休息吧~
+1 Empty Bottle and	1 個 Empty Bottle 和
+15 Zeny, I'll exchange	15 Zeny，我就跟你
+them for 1 Milk. How	換 1 瓶 Milk。
+does that sound?	你覺得怎麼樣？
+Exchange all empty bottles.	交換所有空瓶。
+any Empty Bottles.	任何 Empty Bottle。
+I can't really give you	我真的沒辦法
+this milk any other	用其他方式
+way, you know...	把牛奶給你，你知道的……
+Oh, whoa~!	喔，哇~！
+zeny to exchange all	zeny 來把這些
+these Empty Bottles for	Empty Bottle 全部
+Milk. You need to have	換成 Milk。你至少需要
+at least %s zeny.	%s zeny。
+Would you make	你能不能
+a little more room	在背包裡
+in your inventory	騰出一點空間，
+before I give you	我再把
+all of this milk?	這些牛奶都給你？
+Honorable Knight,	尊貴的 Knight，
+would you like to rent	你要租一隻
+a Peco Peco? The rental	Peco Peco 嗎？租金
+fee is 2500 zeny.	是 2500 zeny。
+Rent Peco Peco	租借 Peco Peco
+bankrupt?	破產了？
+not eligible for this	沒有資格使用這項
+service. Please go learn	服務。請先去學會
+the Peco Peco Ride skill first.	Peco Peco Ride 技能。
+You're already	你已經
+mounted on a	騎著
+Peco Peco.	Peco Peco 了。
+I'm sorry, but these	很抱歉，這些
+Peco Pecos are only	Peco Peco 只提供給
+available for Knights	Knight
+and Lord Knights.	和 Lord Knight。
+Welcome, Crusader.	歡迎，Crusader。
+Welcome, Paladin.	歡迎，Paladin。
+We have a special	我們為你準備了
+Peco Peco prepared	特別的 Peco Peco。
+for you. To rent one	租一隻
+will cost 3500 zeny.	要 3500 zeny。
+Rent a PecoPeco	租借 PecoPeco
+a Peco Peco please	要租 Peco Peco 的話，請
+bring 3500 zeny...	帶 3500 zeny 來……
+You must first learn	你必須先學會
+to ride a PecoPeco before	騎乘 PecoPeco，
+I can rent one to you.	我才能租給你。
+You are already	你已經
+mounted on a Peco Peco.	騎著 Peco Peco 了。
+See you around.	回頭見。
+Please be aware that	請注意，
+this Peco Peco rental	這項 Peco Peco 租借
+service is strictly for	服務僅限
+Crusaders and Paladins.	Crusader 與 Paladin。
+You can rent your own	你可以租一隻自己的
+trusty bird of prey for a	可靠猛禽，租金
+fee of just %s zeny~	只要 %s zeny~
+Rent Falcon	租借獵鷹
+enough zeny?!	錢不夠嗎？！
+You better start	你最好開始
+hunting money	獵錢
+instead of monsters~	而不是獵怪物~
+Gosh~	天哪~
+Go learn how to	先去學會如何
+manage a Falcon	操控獵鷹
+first! I can't rent one	吧！如果你
+to you if you can't	駕馭不了，
+handle it, you know.	我可不能租給你。
+You already have	你已經有
+a Falcon. It's right	獵鷹了。牠就在
+there, can't you see it?	那裡，你看不到嗎？
+W-wait, where're	等、等一下，你
+you goin'? These	要去哪？這些
+Falcons are top notch,	獵鷹可是一流的，
+I guarantee it! C'mon, yo~	我保證！別走嘛~
+Falcons can only	獵鷹只有
+be used by Hunters	Hunter 和 Sniper
+and Snipers, capish?	能用，懂嗎？
+...Heh heh, jealous?	……嘿嘿，羨慕嗎？
+You already hold a Bulk Buyer License.	你已經持有 Bulk Buyer License 了。
+Use ^0000FF@buystore^000000 to manage your buying store.	請使用 ^0000FF@buystore^000000 管理你的收購商店。
+A ^8B4513Bulk Buyer License^000000 lets you open a	^8B4513Bulk Buyer License^000000 可以讓你開設
+^0000FFbuying store^000000 - post items you want to BUY,	^0000FF收購商店^000000——張貼你想「收購」的道具，
+and other adventurers sell them to you for zeny.	其他冒險者就會把它們賣給你換取 zeny。
+...but this trade secret is for the	……不過這個商業機密只屬於
+^8B4513Merchant^000000 guild only. Sorry.	^8B4513Merchant^000000 公會。抱歉。
+The license costs ^FF000010,000z^000000.	執照費用是 ^FF000010,000z^000000。
+Shall I register you?	要幫你登記嗎？
+Register me	幫我登記
+Not now	現在不用
+You don't have 10,000 zeny.	你沒有 10,000 zeny。
+Done! You may now open a buying store.	完成了！你現在可以開設收購商店了。
+Manage it with ^0000FF@buystore^000000.	使用 ^0000FF@buystore^000000 管理。
+Sellers find you with ^0000FF@buymarket^000000	賣家會用 ^0000FF@buymarket^000000 找到你
+and sell with ^0000FF@sellto^000000.	並用 ^0000FF@sellto^000000 販售。
+Welcome to the Alchemist Union.	歡迎來到煉金術士聯盟。
+How can I assist you today?	今天有什麼可以為你效勞的嗎？
+Purchase materials.	購買材料。
+Purchase a production manual.	購買製作手冊。
+Cancel Deal.	取消交易。
+What would you like?	你要什麼？
+Medicine Bowl - 8z	Medicine Bowl - 8z
+Enter '0' if you want to quit.	如果要放棄，請輸入「0」。
+Manuals are generally 100,000 zeny.	手冊一般是 100,000 zeny。
+Except for a couple of special manuals.	有幾本特別的手冊除外。
+An %s Creation Guide??	%s Creation Guide？？
+That will be %s,000 zeny.	那要 %s,000 zeny。
+Purchase.	購買。
+Thank you for buying!	謝謝惠顧！
+Come again.	歡迎再來。
+You don't seem to have enough money.	你的錢似乎不夠。
+Hmm.... it seems that you are overweight...	嗯……你好像超重了……
+Then come again next time.	那就下次再來吧。
+Enjoy it now, it won't be on sale for long!	趁現在好好享受，不會賣太久喔！
+^0000FF100 Zeny^000000 Ice Cream,	^0000FF100 Zeny^000000 的冰淇淋，
+Ice Cream!	冰淇淋！
+Gimme Ice Cream!	給我冰淇淋！
+Cancel Trade	取消交易
+Everyone wants our delicious ice cream, but we have limited amount,	大家都想要我們美味的冰淇淋，但數量有限，
+so you can only purchase 5 at a time!!	所以一次只能買 5 個！！
+Here you go  %s  Ice Cream for you.	給你，這是你的 %s 個冰淇淋。
+Deal is canceled.	交易已取消。
+Sorry, but you can only buy 5 at a time.	抱歉，一次只能買 5 個。
+Sorry, but you need more money.	抱歉，你的錢不夠。
+Are you sure you don't want any?	你確定不要嗎？
+I won't be selling it for long, and once I run out, there won't be anymore!!!	我不會賣太久，賣完就沒有了！！！
+way too much stuff. Why don't you stash it away in Kafra Storage? We can talk after you do that, right?	東西太多了。何不先放進 Kafra 倉庫呢？放好之後我們再談，好嗎？
+My name is Jaxx.	我叫 Jaxx。
+Without ego, I can	不是我自誇，
+say that I am perhaps the	我大概是
+^663300greatest inventor of our time^000000.	^663300當代最偉大的發明家^000000。
+[Inventor Jaxx]	[發明家 Jaxx]
+This time, I've	這一次，我
+created something	創造了
+truly extraordinary. I call them... ^663300Magic Quivers^000000 !! This will be remembered in history as an	真正非凡的東西。我稱它為……^663300魔法箭袋^000000！！這將在歷史上被記為一場
+arrow revolution!	箭矢革命！
+I've studied magic and quivers for years, working night and day until I finally figured how to condense arrows with magic! With magic quivers, you'll be carrying more arrows, but with less weight!	我研究魔法與箭袋多年，日以繼夜地工作，終於找到用魔法壓縮箭矢的方法！有了魔法箭袋，你能攜帶更多的箭，重量卻更輕！
+Would you like to try using one of my arrow quivers? I have no doubt that someone like you can appreciate my genius!	你想試用我的箭袋嗎？我毫不懷疑像你這樣的人能欣賞我的天才！
+Are you carrying any Arrows with you? I'll provide you with a quiver that can carry %s of your %ss for only ^FF3131%s Zeny^000000.	你身上有帶箭嗎？我可以提供能裝 %s 支 %s 的箭袋，只要 ^FF3131%s Zeny^000000。
+Store as many Arrows in quivers as possible	把盡可能多的箭裝進箭袋
+Purchase 1 quiver	購買 1 個箭袋
+Number of	箭的
+Arrows: ^3131FF%s ^000000	數量：^3131FF%s ^000000
+Maximum Number	可購買的
+of Purchasable	箭袋
+Quivers: ^3131FF%s ^000000	最大數量：^3131FF%s ^000000
+Zeny required: ^3131FF%s Zeny^000000	所需 Zeny：^3131FF%s Zeny^000000
+buy as many Quivers	要用你目前身上的箭
+as you can for the Arrows	購買
+you are currently carrying?	盡可能多的箭袋嗎？
+I'm sorry, but you don't have enough Zeny. I can't just give these away after working years	很抱歉，你的 Zeny 不夠。我花了好幾年
+to develop this revolutionary technology!	開發這項革命性的技術，可不能白白送人！
+When the glory of owning	擁有箭袋的榮耀
+a quiver is so close?	近在眼前了嗎？
+You don't even	你連
+have %s Zeny?	%s Zeny 都沒有？
+I'm so sorry. I had no	真是抱歉。我不知道
+idea that you were so...	你竟然這麼……
+^333333Destitute^000000.	^333333窮困^000000。
+Do you not see that this invention can forever change the way Arrows are carried?! The future is now!	你難道看不出這項發明能永遠改變攜帶箭的方式嗎？！未來就是現在！
+You can carry a maximum of 500 Arrows within this quiver. It was made using my secret method,	這個箭袋最多能裝 500 支箭。它是用我的秘密方法製作的，
+so the total weight of the Arrows and Quiver is less than carrying the Arrows alone.	所以箭和箭袋的總重量比單獨攜帶箭還輕。
+It's a miracle of science! One that you can experience for yourself if you bring me at least 500 Arrows and 500 Zeny for each Quiver.	這是科學的奇蹟！只要你帶至少 500 支箭，以及每個箭袋 500 Zeny，就能親自體驗。
+I am Kashin of the Wind. I distribute trade items to the shadows.	我是風之 Kashin。我把交易品分發給暗影中的人。
+It doesn't seem like you are a Ninja... Just take a good look around and be on your way.	你看起來不像 Ninja……好好看一看就上路吧。
+I'm Kashin!	我是 Kashin！
+If you're ever short on Shurikens, come and see me.	如果你的手裏劍不夠了，就來找我。
+Choose what you want.	選你要的吧。
+Poison Kunais	Poison Kunai
+Frost Kunais	Frost Kunai
+Wind Kunais	Wind Kunai
+Earth Kunais	Earth Kunai
+Fire Kunais	Fire Kunai
+If you give me %s %s and %s %s, I'll give you a pack of 10 %s.	如果你給我 %s 個 %s 和 %s 個 %s，我就給你一包 10 個的 %s。
+You can trade up to 500 packs at a time.	一次最多可以交換 500 包。
+If you don't want to trade, just enter 0 as the amount.	如果不想交換，數量輸入 0 即可。
+You've exceeded the input amount!	你超過輸入數量了！
+Enter a valid number next time~!	下次請輸入有效的數字~！
+Hmm... this is no good~	嗯……這不行~
+You don't have enough materials to trade in for the amount of Kunai's that you want.	你的材料不夠換你想要數量的 Kunai。
+Bring some more if you want this amount.	想要這個數量的話，再多帶一些來吧。
+Your bag is too full to carry the trade items. Come back after you made room for the traded items.	你的背包太滿，裝不下交換的道具。騰出空間後再來吧。
+Ok~ Very well!	好~沒問題！
+Amount verified!	數量確認！
+Here are your traded items.	這是你交換的道具。
+I am the Casing Dealer, Kenny!	我是彈殼商人 Kenny！
+I'm here to package the Shells	我在這裡為 Gunslinger
+and Bullets for Gunslingers.	包裝彈殼和子彈。
+But you don't look like a	不過你看起來不像
+Gunslinger to me. I'm afraid	Gunslinger。恐怕
+that I must ask you to leave	等你看完之後，
+after you're done looking around.	我得請你離開了。
+If your bullets are getting	如果你的子彈
+too heavy, come to me!	太重了，就來找我！
+I can make you Casings and Packs,	我可以幫你做彈匣和彈藥包，
+which will let you carry the	讓你能用更輕的重量
+Spheres at a lower weight!	攜帶 Sphere！
+Come on! Take a look!	來吧！看看吧！
+Please input the amount you want.	請輸入你想要的數量。
+cost 500 Shells of Blood	需要 500 個 Shell of Blood
+cost 500 %ss	需要 500 個 %s
+and 500 zeny each.	以及每個 500 zeny。
+You can trade a maximum of 50.	最多可以交換 50 個。
+Input 0 if you want to cancel.	如果要取消，請輸入 0。
+You've exceeded the limit!	你超過上限了！
+Try again next time?	下次再試試？
+Huh......	咦……
+materials to trade for	材料來換
+the number of items you	你想要
+want. Please come with the	數量的道具。請帶
+correct amount of items.	正確數量的道具來。
+Erm... You don't have enough money.	呃……你的錢不夠。
+The fee is 500 zeny	費用是 500 zeny
+Check your zeny and come again.	確認一下你的 zeny 再來吧。
+Ah very well!	啊，好的！
+The number is confirmed!	數量確認了！
+I'll get you the Packs right away.	我馬上幫你拿彈藥包。
+I'll get you the Casings right away.	我馬上幫你拿彈匣。
+I'm Bullet-tooth Tony!	我是金牙 Tony！
+Whenever your out of bullets,	每當你子彈用完時，
+Visit me!!!	就來找我！！！
+Now~! Friend~Companion~ Buddy~	來吧~！朋友~夥伴~兄弟~
+What do you need?!	你需要什麼？！
+Choose anything~!	隨便選~！
+And pay money~!	然後付錢~！
+Mmm~ Okay~	嗯~好~
+Please visit again~	歡迎再來~
+I, Bullet-tooth Tony,	我，金牙 Tony，
+Will always be here~!!!	會一直在這裡~！！！
+I'm a trader who supplies	我是為 Gunslinger
+Gunslingers with trade items.	提供交易品的商人。
+I am called Bullet-tooth Tony.	大家叫我金牙 Tony。
+I don't think you are a Gunslinger	我想你不是 Gunslinger
+So just look around	所以就隨便看看
+and go.	然後走吧。
+Input the amount you wish to purchase.	請輸入你想購買的數量。
+We trade 30 %ss for	我們用 30 個 %s 交換
+1 Phracon,	1 個 Phracon、
+1 Emveretarcon,	1 個 Emveretarcon
+and %s %s.	以及 %s 個 %s。
+The maximum number you can trade is 500.	最多可以交換 500 個。
+If you want to cancel, input 0.	如果要取消，請輸入 0。
+Invalid Amount!	數量無效！
+Enter again~!	請重新輸入~！
+I cannot give it to you because your inventory is full. Come back after your inventory has more space.	你的背包滿了，我沒辦法給你。等背包有更多空間再來吧。
+Oh~ Good!	喔~很好！
+Trade number checked!	交換數量確認！
+I'll trade immediately.	我馬上幫你交換。
+Tsk Tsk~	嘖嘖~
+You do not have	你沒有
+enough items for the	足夠的道具
+items you want to trade.	來交換你想要的東西。
+Prepare again and come back.	重新準備好再來吧。
+I'm an engineer that specializes in adding Slots to normal Weapons and Armor.	我是一名工程師，專門為一般武器和防具追加插槽。
+My service fee, the required materials and the chance of success all depend on the specific item I'm working on.	我的服務費、所需材料與成功率，全都取決於我處理的道具。
+Adding Slots may seem simple, but it's far more complicated than it looks.	追加插槽看似簡單，其實比看起來複雜得多。
+If you're interested in my service, let me know.	如果你對我的服務有興趣，就告訴我。
+Add Slot to Weapon	為武器追加插槽
+Add Slot to Armor	為防具追加插槽
+Slot Attempt Info	插槽嘗試資訊
+You want to add a Slot to a weapon?	你想為武器追加插槽？
+I categorize weapons by their difficulty in adding a Slot, C Class being easiest and S Class the most difficult.	我依追加插槽的難度把武器分級，C 級最簡單，S 級最困難。
+C Class, eh?	C 級，是嗎？
+Now, I can only upgrade certain equipment in that class, so please choose one of the following items, so we can try to add a Slot to it.	在這個等級，我只能強化特定的裝備，所以請從以下道具中選一件，我們來試著為它追加插槽。
+B Class?	B 級？
+Alright, this is the average equipment category.	好，這是中等難度的裝備類別。
+Please choose the weapon to which you'd like me to try to add a Slot.	請選擇你想讓我嘗試追加插槽的武器。
+Alright, which weapon would you like me to try adding a Slot?	好，你想讓我為哪件武器嘗試追加插槽？
+Whoa, whoa, whoa...	哇、哇、哇……
+S class? Alright...	S 級？好吧……
+It'd be a near miracle if I can actually pull this off.	如果我真的能做到，那幾乎是奇蹟了。
+Okay... Which weapon shall we try adding a Slot to?	好……我們要為哪件武器嘗試追加插槽？
+Armor, you said?	你說防具？
+Armor is divided into 4 different classes, depending on the work difficulty.	防具依工作難度分成 4 個等級。
+C Class is the easiest one, and S Class he hardest one.	C 級最簡單，S 級最困難。
+C Class Armor, eh?	C 級防具，是嗎？
+Sounds reasonable.	聽起來很合理。
+Which armor would you like to try adding a Slot?	你想為哪件防具嘗試追加插槽？
+You have chosen average B Class.	你選了中等的 B 級。
+So, what kind of armor do you have?	那麼，你有什麼樣的防具？
+Alright, which armor would you like me to try adding a Slot?	好，你想讓我為哪件防具嘗試追加插槽？
+Um... S Class?	呃……S 級？
+You sure about this?	你確定嗎？
+Alright... Let me know the Armor to which you'd like to add a Slot, and I'll tell what I need to try it.	好吧……告訴我你想追加插槽的防具，我會告訴你嘗試所需的東西。
+Well, I haven't really refined the art of Slot Addition.	嗯，我其實還沒把追加插槽的技術練到爐火純青。
+It's so complicated that I'd be lying if I told you that I knew every factor that affected the process.	它複雜到如果我說我知道影響過程的每個因素，那就是在說謊。
+Still, I do notice a few trends...	不過，我確實注意到一些規律……
+In some towns, Slot addition attempts are more successful for equipment with fewer upgrades.	在某些城鎮，強化次數越少的裝備，追加插槽越容易成功。
+In other towns, the opposite is true.	在其他城鎮，則正好相反。
+isn't that really peculiar?	是不是很奇怪？
+Oh, theres also something really important that you should know.	喔，還有一件非常重要的事你應該知道。
+If you ask me to add a Slot to something, make sure that you don't have multiples of it in your inventory.	如果你要我為某樣東西追加插槽，請確保你的背包裡沒有好幾件相同的道具。
+Heres an example: if you have a +7 Manteau and a normal Manteau in your inventory, then I will randomly pick on of them for my Slot Addition attempt.	舉個例子：如果你的背包裡有一件 +7 Manteau 和一件普通的 Manteau，我會隨機挑其中一件來嘗試追加插槽。
+Just remember to be careful.	記得要小心。
+Again, ^FF0000only carry one of the equipment to wich you want me to add a Slot^000000.	再說一次，^FF0000只帶一件你想讓我追加插槽的裝備^000000。
+All other equipment with the same name should be placed in your Kafra Storage, got it?	其他同名的裝備都應該放進 Kafra 倉庫，懂了嗎？
+Take it easy, adventurer.	放輕鬆，冒險者。
+If you ever want to try adding a Slot to some of your equipment, come back and let me know.	如果你想為某些裝備追加插槽，隨時回來告訴我。
+Seeya~	再見~
+You want to add a Slot to a %s?	你想為 %s 追加插槽？
+Alright, please bring me ^FF0000%s %ss^000000, and my^FF0000 %s,000,000 zeny^000000 service fee.	好，請帶 ^FF0000%s 個 %s^000000，以及我的^FF0000 %s,000,000 zeny^000000 服務費來。
+Alright, please bring me ^FF0000%s %ss^000000, and my^FF0000 %s,000 zeny^000000 service fee.	好，請帶 ^FF0000%s 個 %s^000000，以及我的^FF0000 %s,000 zeny^000000 服務費來。
+Alright, please bring me ^FF0000%s %s^000000, ^FF0000%s %s^000000 and my^FF0000 %s,000,000 zeny^000000 service fee.	好，請帶 ^FF0000%s 個 %s^000000、^FF0000%s 個 %s^000000，以及我的^FF0000 %s,000,000 zeny^000000 服務費來。
+Alright, please bring me ^FF0000%s %s^000000, ^FF0000%s %s^000000 and my^FF0000 %s,000 zeny^000000 service fee.	好，請帶 ^FF0000%s 個 %s^000000、^FF0000%s 個 %s^000000，以及我的^FF0000 %s,000 zeny^000000 服務費來。
+Ah, and don't forget to bring that %s!	啊，別忘了帶那件 %s 來！
+I can try to add a slot now if you have the required items and zeny.	如果你有所需的道具與 zeny，我現在就可以嘗試追加插槽。
+However, you should know that there's a chance that I might fail.	不過你應該知道，我有可能會失敗。
+Therefore, I need to give you a fair warning...	所以我必須先好好警告你……
+If this attempt to add a Slot to your Weapon fails, then the ^FF0000Weapon^000000, ^FF0000and any Cards compounded to it will be destroyed^000000.	如果這次為武器追加插槽失敗，^FF0000武器^000000^FF0000以及鑲嵌在上面的所有卡片都會被摧毀^000000。
+If you have all the required materials, my zeny service fee and the Armor, then we can go ahead with the Slot Addition attempt.	如果你有所有需要的材料、我的 zeny 服務費和防具，我們就可以進行追加插槽。
+But before that, I must warn you of the risk.	不過在那之前，我必須警告你風險。
+If this attempt to add a Slot to your Armor fails, then the ^FF0000Armor^000000, ^FF0000it's upgrades^000000 ^FF0000and any Cards compounded to it will be destroyed^000000.	如果這次為防具追加插槽失敗，^FF0000防具^000000、^FF0000它的強化^000000 ^FF0000以及鑲嵌在上面的所有卡片都會被摧毀^000000。
+Attempt Slot Addition	嘗試追加插槽
+Need some time to think about it, huh?	需要一點時間考慮，是嗎？
+Alright, I can understand.	好吧，我能理解。
+Just remember that life's no fun if you're always playing it safe~	只是要記得，人生如果總是求穩就沒意思了~
+Alright then, let the work begin!	好，那就開工吧！
+You'd better pray for a successful result.	你最好祈禱結果成功。
+Great, it seems to be successful.	太好了，看來成功了。
+It looks pretty well done. Congratulations!	做得相當不錯。恭喜！
+See you again, buddy!	下次見，夥伴！
+Wah! ...I am so sorry, it failed.	哇！……真是非常抱歉，失敗了。
+However, I am completely innocent.	不過，我完全是無辜的。
+This is your luck, and it is destined by god, okay?	這是你的運氣，是神注定的，好嗎？
+Don't be so disappointed, and try next time.	別太失望，下次再試吧。
+I wish you good luck next time!	祝你下次好運！
+I'm considering becoming a Slotting Engineer.	我正在考慮成為插槽工程師。
+It's a new field where you can add Slots to equipment, and it'd be cool if I can work in such a lucrative career.	這是一個能為裝備追加插槽的新領域，如果能在這麼賺錢的行業工作就太棒了。
+There's a huge element of luck involved in successfully adding Slots from what I can understand.	據我所知，追加插槽能否成功，運氣占了很大的成分。
+You fail sometimes, but if you're super lucky, you can add two Slots.	有時會失敗，但如果你超級幸運，還能追加兩個插槽。
+Crazy. Huh?	很誇張吧？
+But don't get too excited.	不過別太興奮。
+Only certain equipment can handle the addition of two extra Slots.	只有特定的裝備能承受追加兩個插槽。
+There's so much more I have to learn before I can even be an apprentice...	在我能當上學徒之前，還有好多東西要學……
+You will exceed your weight limit if you exchange for the Red Potions.	如果換成 Red Potion，你會超過負重上限。
+Do you have any collection items such as %s or %s?	你有沒有收集品，像是 %s 或 %s？
+...how about %s?..	……%s 呢？..
+Oh, yeah, I need those for something.	喔，對，我需要那些來做某件事。
+Of course I am not asking you to give those for free!	我當然不是要你免費給我！
+How about... if I give you 1 Red	這樣吧……我用 1 瓶 Red
+Potion for %s %s or %s %s?	Potion 換你的 %s 個 %s 或 %s 個 %s，如何？
+Think you're ripping me off...	覺得我在坑你……
+So which item do you bring me?	那麼你要給我哪種道具？
+Hey, where are all those	喂，你答應給我的
+%s you promised?	%s 都到哪去了？
+Okay, let me take a look at the stuff you brought.	好，讓我看看你帶來的東西。
+You have total %s %s...	你總共有 %s 個 %s……
+I can give you	這些我可以
+total %s Red Potion for those.	總共給你 %s 瓶 Red Potion。
+What do you say? Deal?	你怎麼說？成交嗎？
+Bah~ whatever.	哼~隨便啦。
+You know the exact number of Red Potions	你知道能換到的 Red Potion
+You can get Red Potions	Red Potion 一次
+from minimum 1 to maximum 100 at once.	最少 1 瓶、最多 100 瓶。
+If you change your mind, enter '0'	如果你改變主意，請輸入「0」
+to cancel.	取消。
+What...how the hell did you even	什麼……你到底為什麼
+bother to talk to me?	要跟我說話？
+Leave, I don't deal with whimsical	走開，我不跟反覆無常的人做生意
+Thanks, it was a good deal.	謝謝，這是筆好交易。
+Did you say I am ripping you off?!	你說我在坑你？！
+You got to know how ignorant that comment was!	你該知道那句話有多無知！
+When you check the price of each item,	你去查查每樣道具的價格，
+I am doing a losing business.	我做的是賠本生意。
+If you don't want to do then, fine!	不想做的話，那就算了！
+Hah, no problem.	哈，沒問題。
+Bring me two	帶兩顆
+Gemstones of the	相同顏色的
+same color, and I will	寶石來，我就
+change them to Gemstones	把它們換成
+of a different color.	不同顏色的寶石。
+Blue Gemstones into Red ones!	把 Blue Gemstone 換成紅色的！
+Red Gemstones into Yellow ones!	把 Red Gemstone 換成黃色的！
+Yellow Gemstones into Blue ones!	把 Yellow Gemstone 換成藍色的！
+You're kidding me, right?	你在開玩笑吧？
+I can't provide you with this	如果你不給我至少
+service if you don't	這項服務
+give me at least	我沒辦法提供
+I believe I can create	我相信我能用你目前
+a total of %s %ss	總共做出 %s 個 %s
+using the %ss	持有的 %s
+that you currently have.	來製作。
+Give me as many as you can.	能給多少就給多少。
+I want to set the amount.	我想自己設定數量。
+I quit.	我不做了。
+So how many	那麼要幾個
+The maximum number	可以輸入的
+that you can enter is 100.	最大數量是 100。
+None at all?	一個都不要？
+changed your mind...	改變主意了……
+I asked you to enter	我請你輸入
+an amount no greater	不超過 100 的
+than 100, remember...?	數量，記得嗎……？
+I am in charge of Enchanting Armors. Simply put, I've been studying ways to power-up armor.	我負責為防具附魔。簡單來說，我一直在研究強化防具的方法。
+If by any chance, you would want to enchant your armor, bring me 400,000 zeny and the armor you want to enchant and you are all set to go.	如果你想為防具附魔，帶 400,000 zeny 和你想附魔的防具來，就可以開始了。
+I've been studying ways to enhance an armor to maximize its capability.	我一直在研究如何強化防具，以發揮它最大的能力。
+Enchanting is an awesome skill that infuses a mysterious status powers into the armor's hidden socket.	附魔是一項很棒的技術，能把神秘的狀態力量注入防具隱藏的插槽。
+However, you have to keep in mind that if there are two armors of the same kind in your possession, the Enchantment will be applied in the order they are placed in your inventory.	不過你要記住，如果你身上有兩件同種類的防具，附魔會依它們在背包中的排列順序套用。
+In that case, the Enchantment may be applied to an item which you didn't mean to Enchant. So just bring ^5555ffONE Armor^000000 you want enchanted to be safe...	那樣的話，附魔可能會套用到你不想附魔的道具上。所以為了安全，只帶^5555ff一件^000000你想附魔的防具來……
+I'm not responsible for what would happen if you have more than one of the same kind in your inventory.	如果你背包裡有多件同種類的道具，發生什麼事我可不負責。
+Non Slotted Armor.	無插槽防具。
+Slotted Armor.	有插槽防具。
+High Grade Armor.	高級防具。
+Please come back when you have any interest in enchanting your armor.	如果你有興趣為防具附魔，請再來找我。
+Hmm? There's nothing to be enchanted!	嗯？沒有可以附魔的東西！
+Please come back with just ONE equipment to be enchanted.	請只帶一件要附魔的裝備來。
+This armor is only rented. I can't put a socket into somebody else's property.	這件防具是租來的。我不能在別人的財產上開插槽。
+Please take the armor off first.	請先把防具脫下來。
+Socket enchant will cost you 400,000 zeny. And there will be a random option enchanted. Of course, there is a chance that the enchant fails.	插槽附魔需要 400,000 zeny。會附加隨機的選項。當然，附魔也有失敗的機率。
+Don't worry, the Refine Level and the Cards of your armor stay as they are.	別擔心，你防具的精煉等級和卡片都會保持原樣。
+^ff5555If the enchant fails, the zeny is gone.^000000	^ff5555如果附魔失敗，zeny 就沒了。^000000
+An enchant the armor already has will be replaced.	防具已有的附魔會被取代。
+Do you still want to try an Enchant?	你還是要嘗試附魔嗎？
+Hmm... Let me think it over.	嗯……讓我考慮一下。
+Well, I can't blame you. Safety first, eh?	嗯，我不怪你。安全第一，對吧？
+Now you have a nice day.	那麼祝你有美好的一天。
+Quite of an adventurer huh? Well, shall we?	真是個冒險家呢？好，我們開始吧？
+Well that's too bad.	嗯，真可惜。
+The requested equipment has failed to enchant.	所要求的裝備附魔失敗了。
+I can put a hidden enchantment into your equipment.	我可以為你的裝備加入隱藏的附魔。
+Refine and cards stay. A failed try costs only the zeny, never the item.	精煉與卡片都會保留。失敗只會損失 zeny，絕不會損失道具。
+Enchant an item	為道具附魔
+Re-roll an enchantment	重新附魔
+How does it work?	這是怎麼運作的？
+An enchantment goes into a hidden cell of the item: the card cells above its own slots.	附魔會放進道具的隱藏格：位於它本身插槽之上的卡片格。
+An item without slots has 4 such cells, with 1 slot - 3, with 2 slots - 2, with 3 slots - 1.	沒有插槽的道具有 4 個這樣的格子，1 個插槽的有 3 個，2 個插槽的有 2 個，3 個插槽的有 1 個。
+The Apprentice Craftsman's stone counts as the first cell.	見習工匠的石頭算作第一格。
+The further the cell, the stronger the enchantment.	格子越後面，附魔越強。
+The bonus is random and depends on the kind of item. The same bonus never comes twice on one item.	加成是隨機的，取決於道具的種類。同一件道具上不會出現兩次相同的加成。
+A re-roll puts a new random enchantment into a cell you choose, at that cell's price. It always works.	重新附魔會以該格的價格，在你選擇的格子放入新的隨機附魔。一定會成功。
+I don't enchant forged, named, rented or MVP items.	我不為鍛造品、署名道具、租借道具或 MVP 道具附魔。
+You have nothing I have enchanted.	你沒有我附魔過的東西。
+You have no item I can enchant, or every hidden cell of it is taken.	你沒有我能附魔的道具，或它的隱藏格都已被占用。
+It has no enchantment yet.	它還沒有附魔。
+Which enchantment shall I replace?	要替換哪一個附魔？
+Cells 3 and 4: 500,000 zeny each, it always works for a re-roll.	第 3 和第 4 格：每格 500,000 zeny，重新附魔一定成功。
+Go ahead	請吧
+There is no enchantment left that this item doesn't have already.	已經沒有這件道具還沒擁有的附魔了。
+It didn't take this time. Your item is unharmed.	這次沒有成功。你的道具毫髮無傷。
+Something went wrong, I can't enchant this item. Here is your zeny back.	出了點問題，我無法為這件道具附魔。這是退還給你的 zeny。
+Done! The new enchantment:	完成了！新的附魔：
+[Training Grounds Receptionist]	[訓練場接待員]
+After you change your job,	轉職之後，
+The most suitable profession for you is,	最適合你的職業是，
+The town you will be sent to	你將被送往的城鎮
+Please remember this.	請記住這一點。
+What would you do?	你要做什麼？
+[Training Grounds Guard]	[訓練場衛兵]
+Do you need my help?	需要我幫忙嗎？
+later.	稍後。
+remember that.	記住這一點。
+Your name is...	你的名字是……
+Can I see your application?	能讓我看看你的申請書嗎？
+Lectures are boring.	課程好無聊。
+I will send you to him for free of charge.	我會免費送你去找他。
+I will send you to the next course,	我會送你去下一個課程，
+the Practical Lecture course.	實作課程。
+What? No.	什麼？不要。
+Yes, please send me!	好，請送我過去！
+Then, find me later when you need me.	那麼，需要我的時候再來找我。
+I know the lecture is not worth it!	我就知道課程不值得上！
+HaHaHaHa!!!!	哈哈哈哈！！！！
+I am bored. Send me to Practical Course.	好無聊。送我去實作課程。
+Get EXP, Items as much as you can.	盡可能多獲得經驗值和道具。
+I want to go to town.	我想去城鎮。
+I will give	我會給你
+It's a good idea.	好主意。
+Wait for a moment.	請稍等一下。
+May God be with you.	願神與你同在。
+The Kafra Corporation	Kafra Corporation
+So be careful.	所以要小心。
+as well.	也一樣。
+Let's say you're at level 40	假設你的等級是 40
+Please remember that.	請記住這一點。
+enemies.	敵人。
+active skills.	主動技能。
+Then, I will give you some additional help.	那麼，我會再給你一些額外的幫助。
+EXP	經驗值
+Items	道具
+It's nice to meet you.	很高興認識你。
+In Ragnarok Online,	在 Ragnarok Online 中，
+as their 2nd class profession.	作為他們的二轉職業。
+I will now move you directly into the world of Ragnarok Online.	現在我會直接把你送到 Ragnarok Online 的世界。
+For more information 	更多資訊
+please visit the official	請造訪官方
+Ragnarok Online website.	Ragnarok Online 網站。
+Finally, %s	最後，%s
+I hope that you can become a good player.	希望你能成為一名好玩家。
+Good luck, and have a safe journey.	祝你好運，旅途平安。
+personality test.	性格測驗。
+choose the most familiar answer	選擇最熟悉的答案
+you can receive for %s, don't you?	確切數量吧（用 %s 換）？
+Experience	經驗值
+You're on a trip with your beloved	你帶著心愛的
+souvenir that's not particularly	不是特別需要的紀念品
+needed.	在旅行。
+After you receive all the	在你領取所有
+supplies, I will send you to	補給品之後，我會把你送到
+the associated town.	相關的城鎮。
+^0000305 Free Tickets for Kafra Storage	^0000305 張 Free Ticket for Kafra Storage
+^000030100 Zeny^000000	^000030100 Zeny^000000
+All the supplies have been given to	所有補給品都已經給
+you. Please, check it again.	你了。請再確認一下。
+I will give a brief explanation	我會簡單說明
+about these items.	這些道具，
+which I offered you before.	也就是我之前給你的。
+Well...it seems your level is a little too common at the moment.	嗯……你目前的等級好像有點太普通了。
+^FF0000 ==^000000 ^E40CAA[Welcome] ^CC0000to^FF9000Training ^0000FFGrounds^FF0000==^000000	^FF0000 ==^000000 ^E40CAA[歡迎] ^CC0000來到^FF9000訓練 ^0000FF場^FF0000==^000000
+Training Grounds!	訓練場！
+My name is Shion.	我的名字是 Shion。
+Yes, this is the first time we've	是的，我們當然是
+met, of course. Hahahah~	第一次見面。哈哈哈~
+Now that we've met, is there	既然見面了，有沒有
+anything I can help you with?	什麼我能幫你的？
+I'm here for your questions~	有問題就問我吧~
+Where should I go?	我該去哪裡？
+About Basic Interfaces.	關於基本介面。
+What the hell are you!	你到底是什麼人！
+Do you see the bridge to your	你看到你右邊
+right side? Just cross the bridge	的那座橋了嗎？只要過橋
+and you'll arrive at a castle. All	就會到一座城堡。你
+you have to do is walk inside!	只要走進去就好了！
+The entrance of the castle	城堡的入口
+is a ^0000FFspinning white light.^000000 These	是一道^0000FF旋轉的白光^000000。這些
+portals are what allow you to move	傳送門能讓你從一個區域
+from one zone to another.	移動到另一個區域。
+Do you know how to move?	你知道怎麼移動嗎？
+Left click on a spot, and you'll	用左鍵點一個位置，你就會
+walk over to that spot. Piece of	走到那個位置。小事
+cake, huh?	一樁，對吧？
+So go for it!	那就去吧！
+Basically, you must enter the	基本上，你必須進入
+castle in order to start your	城堡才能開始你的
+adventures.	冒險。
+There are soldiers	入口有士兵，
+at the entrance, so don't	所以不用
+worry about getting lost.	擔心迷路。
+Take care now~!	保重喔~！
+Interface...	介面……
+click', 'double-click'	「點擊」、「雙擊」
+and 'drag' is? .	和「拖曳」是什麼？.
+click just one time,	只點一下，
+it is called 'click'	叫做「點擊」
+click twice straightly,	連續點兩下，
+it is called 'double-click'.	叫做「雙擊」。
+'Drag' is dragging your mouse	「拖曳」是按住「左鍵」
+to the right, left, up and down	同時把滑鼠往右、往左、
+when holding 'left-click'.	往上和往下拖動。
+when you block a sentence in word	在文書處理程式中
+processor program	選取一段文字時
+you use this function	就會用到這個功能
+You need to have some basic knowledge	在了解介面之前，
+before you know the interface.	你需要一些基本知識。
+You will see it often in the game and...	你在遊戲中會常常看到它，而且……
+If you cross the bridge on your right side,	如果你走過右邊的橋，
+you can go learn in the castle.	就可以到城堡裡學習。
+This is The Training Grounds	這是給新 Novice 的
+for new novices.	訓練場。
+You should go there.	你應該去那裡。
+Ah, the building's entrance is...	啊，建築的入口是……
+^0000FFSmall Spiral  Light.^000000	^0000FF小小的螺旋光。^000000
+Click it exactly and jump in there.	準確地點擊它，跳進去吧。
+If you get in there, you will meet other helpers.	進去之後，你會遇到其他助手。
+Don't worry too much.	別太擔心。
+Who? me? I am nov_Shion!	誰？我？我是 nov_Shion！
+Gosh, you are so rude.	天哪，你真沒禮貌。
+I am doing free service, without payment.	我可是在做免費服務，沒拿報酬的。
+I feel so bad.	我好難過。
+Why are you	你為什麼
+still here?	還在這裡？
+^6A6A6A*Sigh...*	^6A6A6A*唉……*
+Hey, when you enter the Training	嘿，當你進入訓練
+Grounds, you'll earn all sorts of	場，你會得到各種
+things that will help you play the	幫助你玩遊戲的
+game. You'll even have the chance	東西。你甚至有機會
+to get Zeny and other rewards.	得到 Zeny 和其他獎勵。
+You can even gain	你甚至可以像這樣
+experience like this!	獲得經驗值！
+Everything you'll learn here in the	你在訓練場學到的
+Training Grounds will benefit your	一切都會對你的
+gameplay. So just think positive,	遊戲有幫助。所以往好處想，
+okay?	好嗎？
+Hey, man.	嘿，老兄。
+Do you still have some business with me?	你還有事找我嗎？
+Whoo, I don't need to be angry.	呼，我不需要生氣。
+(Calm down, Calm down)	（冷靜、冷靜）
+How can I help you	有什麼我能幫你的
+No, no.	不，不。
+Why don't you go back to the	你何不回到
+Training Grounds?	訓練場呢？
+Can you see a bridge on your right side?	你看得到右邊的橋嗎？
+Cross the bridge and enter the castle.	過橋後進入城堡。
+There will be a helper waiting for you	城堡裡會有一位助手
+inside the castle.	在等你。
+Ah, if you cannot see the entrance,	啊，如果你看不到入口，
+try to drag your mouse when holding right click.	試著按住右鍵拖動滑鼠。
+It will help you to see the hidden spot.	能幫你看到隱藏的地方。
+Then, Good bye!	那麼，再見！
+And when you face a lady,	還有，面對女士的時候，
+you need to be a little more polite.	你需要更有禮貌一點。
+The Training Grounds	訓練場
+are located just past	就在
+the bridge located	右邊那座
+to the right.	橋的另一頭。
+Although you'll	雖然你
+be sitting through	得上
+some classes, you	一些課，但你
+won't regret it.	不會後悔的。
+Welcome to the Training Grounds.	歡迎來到訓練場。
+You are now in the outer court yard. Please go inside the castle to begin your training.	你現在在外庭。請進入城堡開始你的訓練。
+Come in!	請進！
+I would like	我想
+to welcome you to	歡迎你來到
+the Training Grounds!	訓練場！
+In here, you can prepare	在這裡，你可以為
+yourself for your future	未來在 Ragnarok 世界
+adventures throughout the	各地的冒險
+Ragnarok world!	做好準備！
+Go, Novice, go!	加油，Novice，加油！
+Fight, and grow stronger! Look towards a brighter tomorrow!	戰鬥吧，變得更強！展望更光明的明天！
+You are at the entrance	你現在在
+of the ^3355FFTraining Grounds^000000.	^3355FF訓練場^000000的入口。
+If you're new	如果你是
+to the Ragnarok world,	Ragnarok 世界的新手，
+please choose the	請選擇
+^3355FFTraining Grounds Introduction^000000	^3355FF訓練場介紹^000000
+menu for more information.	選單了解更多資訊。
+Apply for training.	申請訓練。
+Direct access to Ragnarok Online.	直接進入 Ragnarok Online。
+^3355FFTraining Grounds Introduction.^000000	^3355FF訓練場介紹。^000000
+I need a moment to think.	我需要想一下。
+Thank you for applying for Novice training. For detailed information of each training course, please inquire the Guides for assistance.	感謝你申請 Novice 訓練。關於各訓練課程的詳細資訊，請向嚮導詢問。
+To get you started, we will supply you with a provision of 50 Zeny. When you have questions about the training course process, please feel free to ask any of the Instructors.	為了讓你起步，我們會提供 50 Zeny 的補給。對訓練課程的流程有疑問時，請隨時詢問任何一位教官。
+You will now be transferred	現在你將被傳送
+to the Training Grounds.	到訓練場。
+Please do your	請盡你
+best, and I wish you	最大的努力，祝你
+the best of luck!	好運！
+This training grounds was established in order to provide useful information to new players of Ragnarok Online by the Rune-Midgards Kingdom's Board of Education.	這座訓練場是由 Rune-Midgards 王國教育委員會設立的，目的是為 Ragnarok Online 的新玩家提供實用資訊。
+The training course is organized into two parts: the Basic Knowledge classes, and Field Combat training.	訓練課程分為兩個部分：基礎知識課程，以及野外戰鬥訓練。
+Through the first course, players will learn the necessary knowledge for a smoother gaming experience.	透過第一個課程，玩家將學到讓遊戲體驗更順暢的必要知識。
+In Field Combat Training,	在野外戰鬥訓練中，
+players will engage in actual battle with weak monsters so they can learn the basics of fighting.	玩家會和弱小的怪物實際戰鬥，學習戰鬥的基礎。
+With this battle practice,	透過這個戰鬥練習，
+players will be able to gain more experience before they enter the real world.	玩家在進入真實世界前就能獲得更多經驗。
+At the end of the training, we will provide an introduction to the 1st Job Classes. This will help players decide which job class is best for them.	訓練結束時，我們會介紹一轉職業。這將幫助玩家決定哪個職業最適合自己。
+If you wish to participate in the training grounds, please choose '^3355FFApply for training^000000' in the menu.	如果你想參加訓練場的訓練，請在選單中選擇「^3355FF申請訓練^000000」。
+Otherwise, if you want to skip the basic training and immediately enter the world of Ragnarok Online, please choose '^3355FFDirect access to Ragnarok Online^000000.'	否則，如果你想跳過基礎訓練，立刻進入 Ragnarok Online 的世界，請選擇「^3355FF直接進入 Ragnarok Online^000000。」
+Please, take your time.	請慢慢考慮。
+Nice to meet you. could you show me your application?	很高興認識你。能讓我看看你的申請書嗎？
+Yes, I checked it.	好，我確認過了。
+I will teach the real basic interface to %s.	我會教 %s 最基本的介面。
+This is not forced to you so if you don't want, you don't need to take this course.	這不是強制的，如果你不想上，可以不用上這門課。
+Listen about 'Interface'.	聽聽「介面」的說明。
+No lecture, I just want Practical Course.	不要上課，我只想上實作課程。
+You can move any window by dragging your mouse.	你可以用滑鼠拖曳移動任何視窗。
+I will explain from the basic location where you start on the screen.	我會從你在畫面上開始的基本位置說明。
+First of all, if you look at the top left part of the screen,	首先，如果你看畫面的左上方，
+You can see your name and level in the window.	可以在視窗中看到你的名字和等級。
+It also shows how much EXP you have.	它也會顯示你有多少經驗值。
+This is a Character's ^0000FFBasic Information^000000.	這是角色的^0000FF基本資訊^000000。
+I will increase your EXP.	我來提升你的經驗值。
+watch how the EXP will change in the basic Information window.	看看基本資訊視窗中的經驗值如何變化。
+Did you see it?	你看到了嗎？
+and let's see...	那麼，我們來看看……
+You can open your 'Inventory' and make a party through the Information window.	你可以透過資訊視窗開啟「背包」和建立隊伍。
+The secon EXP bar is your Job EXP.	第二條經驗值條是你的職業經驗值。
+To learn a ^0000FFSkill^000000 you need a skill point.	要學習^0000FF技能^000000，你需要技能點數。
+You will gain a skill point bt getting a Job EXP level.	提升職業等級就能獲得技能點數。
+There is a chat window in the bottom left of the screen.	畫面的左下方有一個聊天視窗。
+You can scroll with your mouse to see what you've said in the past and	你可以用滑鼠滾動查看以前說過的話，
+you can change to 'send to party' and 'send to guildsmen' by clicking on the blue dot.	也可以點擊藍點切換成「傳送給隊伍」和「傳送給公會成員」。
+The conversation window is always in open state.	對話視窗一直是開啟狀態。
+You will use it a lot.	你會很常用到它。
+In the top right of the screen,	在畫面的右上方，
+there is a minimap it indicates your current location, party members and guilsmen.	有一個小地圖，顯示你目前的位置、隊伍成員和公會成員。
+When you stay in a field, the ^0000FF Red Point is an Exit^000000.	當你在野外時，^0000FF紅點是出口^000000。
+Is it helpful?	有幫助嗎？
+Let's see more, try to open every window by clicking in the Basic Information Window.	我們再多看一些，試著點擊基本資訊視窗開啟每個視窗。
+Like item window, Equipment, status, etc.	像是道具視窗、裝備、狀態等等。
+You might have gotten bored even though I tried to teach you briefly.	雖然我盡量簡短地教你，你可能還是覺得無聊了。
+It is Job EXP this time.	這次是職業經驗值。
+Increase Basic Skill with it.	用它提升 Basic Skill。
+Assistant Edwin will give you more details about things.	助手 Edwin 會告訴你更多細節。
+If you want to learn more, go meet him.	如果你想學更多，就去找他。
+I will send you to the Practical Course.	我會送你去實作課程。
+If you think you need to take more lectures,	如果你覺得需要再上更多課，
+Come to see me anytime.	隨時來找我。
+You didn't take the skill lectures.	你還沒上技能課程。
+The Skill Instructor is on your leftside.	技能教官在你的左邊。
+If you take this course You will learn useful skill information, so pay attention.	上這門課你會學到實用的技能資訊，所以要專心聽。
+Well, find the skill instructor.	那麼，去找技能教官吧。
+You didn't take the items lectures.	你還沒上道具課程。
+The Item Instructor is on my rightside.	道具教官在我的右邊。
+You can learn how to use items, and other windows.	你可以學到如何使用道具和其他視窗。
+It will be helpful.	會很有幫助的。
+Well, Go to the item instructor.	那麼，去找道具教官吧。
+You finished all the required sourses.	你已經完成所有必修課程了。
+have you listened to the other Assistants?	你聽過其他助手的說明了嗎？
+The next stage is practical monster-hunting.	下一個階段是實際狩獵怪物。
+Move to next course!	前往下一個課程！
+I want to look arround more.	我想再多看看。
+Send me to Town!	送我去城鎮！
+The next course is practical monster-hunting.	下一個課程是實際狩獵怪物。
+Pay attention to what he says, and finish the course safely.	注意聽他說的話，平安地完成課程。
+That is a good idea.	好主意。
+We have just taught you some of the	我們剛剛教了你一些
+required basic knowledge;	必要的基礎知識；
+however if it is not enough, please meet the	不過如果不夠，請去找
+other assistants so you can learn more details.	其他助手，學習更多細節。
+If you don't know where you have to go,	如果你不知道該去哪裡，
+come and ask me.	就來問我。
+Are you sure you want to move to town?	你確定要前往城鎮嗎？
+If you think you've learnt enough,	如果你覺得學得夠了，
+go to the right side and meet the	就往右邊去找
+^0000FFKafra Service.^000000	^0000FFKafra 服務^000000。
+The Kafra Service offers	Kafra 服務提供
+'Teleportation Service'	「傳送服務」
+'Storage Service'	「倉庫服務」
+Meet them	去找她們
+and use their service.	並使用她們的服務吧。
+.......If you leave here	……如果你離開這裡，
+I cannot see you anymore	我就再也見不到你了
+but	但是
+I hope that you are blessed wherever you go.	我希望你不論到哪裡都能受到祝福。
+It is such a good name!	真是個好名字！
+Let's start this class?	我們開始上課吧？
+What do you teach me?	你要教我什麼？
+Send me to Practical Course!	送我去實作課程！
+I live and die for fighting!	我為戰鬥而生、為戰鬥而死！
+Some sort of special skill!!!!!!	某種特別的技能！！！！！！
+Ah! no, I made a mistake.	啊！不，我搞錯了。
+I will teach you how to use it.	我來教你怎麼使用。
+First of all, Increasing your skill level.	首先，提升你的技能等級。
+Your Skill Window is in Basic Information.	你的技能視窗在基本資訊裡。
+Click ^0000FFSkill^000000.	點擊^0000FF技能^000000。
+Another window pops up, right?	跳出了另一個視窗，對吧？
+Short key is ^0000FFS when holding down alt^000000.	快捷鍵是^0000FF按住 alt 再按 S^000000。
+From now we will say like 'Alt+S'.	之後我們就說「Alt+S」。
+Did you open it?	打開了嗎？
+Do you see Basic Skill down there?	你看到下面的 Basic Skill 了嗎？
+Skill point might be 1.	技能點數應該是 1。
+There is a mumber Clock 'Lv Up Button' at the right side beside basic skill.	在 basic skill 旁邊的右側有一個「Lv Up 按鈕」。
+Did you increase your skill?	你提升技能了嗎？
+If you have any questions, ask Pitch Judas	如果有任何問題，就問 Pitch Judas
+hmmm...	嗯……
+I am thinking of a useful skill.	我在想一個實用的技能。
+Right, right!	對，對！
+I will teach you First Aid Skill.	我來教你 First Aid 技能。
+In Emergencies, you can use this skill.	緊急時刻你可以使用這個技能。
+^0000FF-You've learned First Aid Skill-^000000	^0000FF-你學會了 First Aid 技能-^000000
+Now, if you open your skill window,	現在，如果你打開技能視窗，
+^0000FFFirst Aid^000000 will be there.	^0000FFFirst Aid^000000 就會在那裡。
+Try to double-click to use it!	試著雙擊來使用它！
+^0000FF-You received some Job Exp.-^000000	^0000FF-你獲得了一些職業經驗值。-^000000
+When you use your skill, SP decreases.	使用技能時，SP 會減少。
+If you use First Aid skill, it will recover some HP.	如果使用 First Aid 技能，會恢復一些 HP。
+It will be useful for New Novices.	對新的 Novice 來說很實用。
+Thanks for your attention!	謝謝你認真聽！
+Oh, I am feeling so good.	喔，我心情真好。
+I will give you a Plus-Exp!	我給你一些額外經驗值！
+Since I am a cool guy!	因為我是個酷傢伙！
+My lecture ends here.	我的課到此結束。
+It was short and had many services.	雖然很短，但有很多服務。
+Do you want to know more? then, ask other users.	想知道更多？那就去問其他玩家吧。
+If you think that is hard, go to talk to Assistant.	如果你覺得那很難，就去找助手談談。
+He will teach you well.	他會好好教你的。
+Let me look around.	讓我四處看看。
+Send me to the Practical Course.	送我去實作課程。
+If you think, you learned enough anybody will be fine.	如果你覺得學得夠了，找誰都可以。
+Ask one of our insctructors, they will help you.	問我們任何一位教官，他們會幫你的。
+Cheer Up!	加油！
+What, can I help you?	什麼事，需要我幫忙嗎？
+Uh?	嗯？
+You didn't take interface lectures	你還沒上介面課程
+I will go take it!	我會去上的！
+Yes, it's good thinking.	對，這想法很好。
+HaHaHa.	哈哈哈。
+He is in the middle.	他在中間。
+It is easy to find him.	很容易找到他。
+What can I help you?	有什麼我能幫你的？
+You didn't take the item lecture?	你還沒上道具課程嗎？
+I will go and take it!	我會去上的！
+Yes, it is a good thinking.	對，這想法很好。
+I will send you to the service.	我會送你去服務那裡。
+You've finished all the courses.	你已經完成所有課程了。
+Ah, you came back to see me	啊，你回來找我了
+because I am so nice.	因為我人很好。
+Is it right?	對吧？
+have you met the Assistants?	你見過助手們了嗎？
+Send me to the next course.	送我去下一個課程。
