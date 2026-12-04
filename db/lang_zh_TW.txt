@@ -12053,3 +12053,303 @@ What are the requirements to pass the test?	通過測驗的條件是什麼？
 Okay, good luck.	好，祝你好運。
 I'll send you right now...	我現在就送你過去……
 Eh? Why don't I give you any Silver Arrows? Well, you shouldn't expect to get anything when you didn't even bring the materials.	咦？我為什麼不給你任何 Silver Arrow？嗯，連材料都沒帶就別期待得到任何東西。
+Yes, let's start.	好，我們開始吧。
+Ah, wait a moment.	啊，等一下。
+Okay!! Now...	好！！現在……
+Pass this time!	這次要通過！
+you're done with	你完成
+your preparations.	準備了。
+Wow. You're back in one piece!	哇。你完好無缺地回來了！
+I mean, good job. Well then, I'll give you the item which serves as proof that you passed the test.	我是說，做得好。那麼，我會給你證明你通過測驗的道具。
+Now hurry back to the Hunter Guild, and join us~	現在快回獵人公會加入我們吧~
+I see you're not in a hurry to become a Hunter. I was running around with joy, wildly brandishing my bow the first month I became a Hunter. Hehe~	看來你不急著成為 Hunter。我成為 Hunter 的第一個月，開心地揮舞著弓瘋狂地跑來跑去。嘿嘿~
+They're waiting	他們在
+for you back	獵人公會
+at the Hunter Guild.	等你回去。
+What do you want? I'm on an official trip and am busy at the moment. Now if you'll excuse me.	你想要什麼？我在出差，現在很忙。失陪了。
+Good day. Welcome to the Hunter testing site. The test begins when you enter the next room.	你好。歡迎來到 Hunter 考場。你進入下一個房間時測驗就會開始。
+As explained before, hunt 4 or more of the monsters named ^3355FFJob change monster^000000. Upon doing so, a switch in the center of the map will then appear.	如前面說明的，獵殺 4 隻以上名叫 ^3355FFJob change monster^000000 的怪物。這樣做之後，地圖中央就會出現一個開關。
+When you destroy the switch, the exit will appear in the 12 o'clock direction of the map. Complete everything within the given time and escape.	當你破壞開關時，地圖的 12 點鐘方向會出現出口。在限定時間內完成一切並逃出。
+If you faint in the middle, fall into a trap, or go over the time limit, you'll fail. Then you must then retake the test.	如果你中途昏倒、掉進陷阱或超過時限，你就會失敗。那樣你就必須重考。
+We will provide the arrows, so just make sure that you bring a bow. Well, then. Please enter when you are ready.	我們會提供箭，所以只要確定你帶了弓就好。那麼，準備好時請進入。
+Did you mess up?	你搞砸了嗎？
+I'll recover some	我先幫你恢復一些
+of your HP and SP for now.	HP 和 SP。
+If it's too hard, it wouldn't hurt to try again next time. Would you like to resign for now?	如果太難了，下次再試也無妨。你要先放棄嗎？
+Keep trying.	繼續嘗試。
+Resign.	放棄。
+Okay. Do your best and become a great Hunter. Please enter the waiting room. If someone is already taking the test, you must wait until that person is done.	好。盡你所能，成為偉大的 Hunter。請進入等候室。如果已經有人在考試，你必須等那個人考完。
+Very well. I'll send you to Payon. Hope to see you next time. Don't forget to save when you leave.	好的。我會送你去 Payon。希望下次再見到你。離開時別忘了儲存。
+You shouldn't be here. How about finding the required job change item first?	你不應該在這裡。何不先去找需要的轉職道具？
+^3355FFThere are 3 buttons	^3355FF逃脫開關上
+on the escape switch.^000000	有 3 個按鈕。^000000
+Escape	逃脫
+^3355FFThe Escape Warp Portal	^3355FF逃脫傳送門
+has now been activated.^000000	現在已經啟動。^000000
+^3355FFCanceling	^3355FF取消
+Operation.^000000	操作。^000000
+^3355FFYou will soon be	^3355FF你很快就會
+returned to the	被送回
+waiting room.^000000	等候室。^000000
+Ah, I sense that you are a warrior that has been to Valhalla. You who have been reborn... We are here to look after you.	啊，我感覺到你是去過 Valhalla 的戰士。你這轉生之人……我們在這裡照看你。
+Do not let evil conquer your soul. You have enough courage and power to overcome the hardest situation. May God bless you...	別讓邪惡征服你的靈魂。你有足夠的勇氣與力量克服最艱難的處境。願神祝福你……
+It is good to see you again, Brother %s. Once again, God's grace has caused our paths to cross.	很高興再見到你，%s 弟兄。神的恩典再次讓我們的道路交會。
+It is good to see you once again, Sister %s. The grace of God has brought you once more before me.	很高興再次見到你，%s 姊妹。神的恩典再次把你帶到我面前。
+I'm pleased to see that you are continuing to lead the children of God on the right path. Is there anything I can help you with today?	我很高興看到你繼續引領神的孩子們走在正確的道路上。今天有什麼我能幫你的嗎？
+How is your health?	您身體好嗎？
+I want to help this Acolyte.	我想幫助這位 Acolyte。
+Father, I need your help.	神父，我需要您的幫助。
+Thank you for your concern. I'm doing fine and am in good health. Please give my regards to your brothers and sisters.	謝謝你的關心。我很好，身體也很健康。請替我向你的弟兄姊妹們問好。
+Keep in mind that we are God's messengers on this Earth. Always remember that we must always help others.	記住我們是神在這世上的使者。永遠記得我們必須幫助他人。
+Ah, that's a good idea. Helping young Acolytes should also be one of a Priest's priorities.	啊，好主意。幫助年輕的 Acolyte 也應該是 Priest 的優先事項之一。
+However, there are certain things that an Acolyte must do alone. All Acolytes must complete their divine test by themselves.	不過，有些事 Acolyte 必須獨自完成。所有 Acolyte 都必須獨自完成他們神聖的試煉。
+I hope you will assist your Acolyte friend in the second test, the spiritual training.	我希望你在第二個測驗，也就是心靈修行中協助你的 Acolyte 朋友。
+You need to bring ^0000FF1 Rosary^000000 in order to accompany an Acolyte in spiritual training. If you have one of those, I can send you to the test area now.	要陪同 Acolyte 進行心靈修行，你需要帶 ^0000FF1 個 Rosary^000000。如果你有，我現在就可以送你到考場。
+Do you wish to help him out during the spiritual training?	你希望在心靈修行中幫助他嗎？
+I will now send you to the training place for Acolytes. Please send my regards to Brother Peter...	我現在會送你到 Acolyte 的修行地點。請替我向 Peter 修士問好……
+I hope you will assist this Acolyte in becoming a Priest.	我希望你協助這位 Acolyte 成為 Priest。
+Unfortunately you didn't bring a ^0000FFRosary^000000. You need one of those in order to be in the testing area.	很遺憾你沒有帶 ^0000FFRosary^000000。你需要一個才能進入考場。
+I see, take your time. Don't forget to bring a ^0000FFRosary^000000...	我明白了，慢慢來。別忘了帶 ^0000FFRosary^000000……
+You must be strong. Have faith, as you are loved by God. I pray the wounds of the body are healed soon...	你必須堅強。要有信心，因為你為神所愛。我祈禱你身上的傷很快痊癒……
+God, please look after your poor children. Help them overcome their hardships and difficulties. Refresh their spirits...	神啊，請照看祢可憐的孩子們。幫助他們克服苦難與困難。振奮他們的精神……
+I hope my invocation has eased your pain. Now please go forth and spread God's message. May God be with you...	希望我的祈禱減輕了你的痛苦。現在請出發去傳揚神的訊息。願神與你同在……
+You are in	你在
+the Sanctuary.	聖殿裡。
+I want to be an Acolyte.	我想成為 Acolyte。
+If you wish to become an Acolyte, please visit the other room.	如果你想成為 Acolyte，請去另一個房間。
+Oh I see. However, you must first become an Acolyte before becoming a Priest. Please visit the other room.	喔，我明白了。不過，你必須先成為 Acolyte 才能成為 Priest。請去另一個房間。
+Please make yourself at home. On Earth, nowhere is safer than this Sanctuary.	請把這裡當自己家。在這世上，沒有地方比這座聖殿更安全。
+What brings you here	什麼風把你
+to Prontera Sanctuary?	吹到 Prontera 聖殿來？
+Information about Priests.	關於 Priest 的資訊。
+Priests have the authority to perform and administer religious rites.	Priest 擁有執行與主持宗教儀式的權柄。
+You must first be thoroughly disciplined as an Acolyte before you can be promoted to the position of Priest.	你必須先以 Acolyte 的身分受到徹底的鍛鍊，才能晉升為 Priest。
+When you reach Acolyte Job level 40, you will be able to apply for the Priest test.	當你達到 Acolyte 職業等級 40，就能申請 Priest 測驗。
+If you pass the test, you will be able to use more powerful skills that will be effective against Demon and Undead creatures...	如果你通過測驗，就能使用對惡魔與不死生物有效的更強大技能……
+With all of your ability, you will play an important role in towns and dungeons.	憑著你所有的能力，你會在城鎮與地下城扮演重要的角色。
+Our duty and obligation as Priests is to devote ourselves to helping others without expecting reward.	我們身為 Priest 的職責與義務，是不求回報地全心幫助他人。
+As we help others, we must not expect to treat us in a similar fashion. To be a great Priest is your choice and responsibility, not anyone else's.	在幫助他人時，我們不能期待別人以同樣的方式對待我們。成為偉大的 Priest 是你自己的選擇與責任，不是別人的。
+However, those who receive should be polite. You should give an outstanding example, but you should also have your limits as a human.	不過，接受幫助的人應該要有禮貌。你應該樹立傑出的榜樣，但身為人也應該有你的界限。
+I hope I explained enough of the class. Why don't you go outside and talk to some of the other Priests if you want to learn more about our way of life?	希望我對這個職業的說明足夠了。如果你想多了解我們的生活方式，何不出去和其他 Priest 談談？
+Please make yourself at home. Nowhere on Earth is safer than the Prontera Sanctuary.	請把這裡當自己家。這世上沒有地方比 Prontera 聖殿更安全。
+bless you.	祝福你。
+May God bless	願神祝福
+you, Brother.	你，弟兄。
+you, Sister.	你，姊妹。
+you to me?	你來找我？
+How are you, Father?	您好嗎，神父？
+I see. So you wish to be a Priest. God will be delighted by your decision and will bless you.	我明白了。所以你希望成為 Priest。神會為你的決定感到喜悅並祝福你。
+I am Bishop Paul Cervantes, and am in charge of the Prontera Parish.	我是 Paul Cervantes 主教，負責 Prontera 教區。
+I am glad to meet a person as eager and devoted to God such as yourself.	我很高興遇見像你這樣熱切又虔誠侍奉神的人。
+If you set your mind on becoming a Priest, you must undergo several tests. Only Acolytes who reach job level 40 are qualified for testing.	如果你下定決心成為 Priest，就必須經歷幾項測驗。只有達到職業等級 40 的 Acolyte 才有資格接受測驗。
+If you satisfy the requirements, I suggest that you apply for the Priest job first. Do you wish to apply now?	如果你符合條件，我建議你先申請 Priest 職業。你要現在申請嗎？
+I need some time to think about it...	我需要一些時間考慮……
+You are not yet qualified to be a Priest. Please go out into the world and broaden your experiences.	你還沒有資格成為 Priest。請到世界上去，拓展你的經驗。
+There are still things that you must learn as an Acolyte. However, I look forward to meeting you again very soon.	身為 Acolyte 你還有需要學習的東西。不過，我期待很快再見到你。
+You have skill points left.	你還有剩下的技能點數。
+I strongly recommend that you use all of these skill points before you apply for the Priest job change test.	我強烈建議你在申請 Priest 轉職測驗前用完所有技能點數。
+Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Brother %s.	現在我來說明 Priest 的三項試煉。這些考驗會帶給你許多苦難，但我希望你能完成它們，%s 弟兄。
+Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Sister %s.	現在我來說明 Priest 的三項試煉。這些考驗會帶給你許多苦難，但我希望你能完成它們，%s 姊妹。
+For the First Trial, you will make a pilgrimage, and visit three acscetic Priests in a specific order.	第一項試煉，你要進行朝聖，依特定順序拜訪三位苦修的 Priest。
+The Second Trial will consist of spiritual training. You must resist the temptations of Demons and the Undead.	第二項試煉是心靈修行。你必須抵抗惡魔與不死生物的誘惑。
+In the Final Trial, you will promise your devotion to God. Your willingness to sacrifice yourself will also be questioned.	在最後的試煉中，你要宣誓對神的奉獻。你自我犧牲的意願也會受到考驗。
+Acolytes that have reached Job Level 50 will be exempt from the First Trial, the pilgrimage, as they have already demonstrated their enthusiasm and devotion.	達到職業等級 50 的 Acolyte 可免除第一項試煉——朝聖，因為他們已經展現了熱忱與奉獻。
+I can see the great effort you have exerted to reach job level 50. You have been a loyal servant to God.	我看得出你為達到職業等級 50 付出了巨大的努力。你一直是神忠實的僕人。
+Now, you may go directly go to the Second Trial: Spiritual Training. For this training, you may bring a Priest with you.	現在，你可以直接進入第二項試煉：心靈修行。這項修行，你可以帶一位 Priest 一起去。
+I have no doubt that you will do a good job by yourself. However, it will be easier with the aid of a Brother or Sister that has already become a Priest.	我毫不懷疑你獨自也能做得很好。不過，有一位已經成為 Priest 的弟兄或姊妹幫忙會更容易。
+Well, are you ready for the Spiritual Training?	那麼，你準備好進行心靈修行了嗎？
+No problem, take your time.	沒問題，慢慢來。
+May God give you the strength to overcome your fears...	願神賜予你克服恐懼的力量……
+Well, let me tell you the order of the ascetic Priests that you must visit for your pilgrimage.	那麼，讓我告訴你朝聖時必須拜訪的苦修 Priest 的順序。
+First, please visit Father	首先，請去拜訪位於
+Rubalkabara who is Northeast	Prontera 遺跡東北方的
+of the Prontera Ruins.	Rubalkabara 神父。
+Second, please visit Sister Mathilda. She is located in	第二，請去拜訪 Mathilda 修女。她位於
+an area near Morroc, Southwest of Prontera.	Prontera 西南方、Morroc 附近的地區。
+The third Priest you must visit is Father Yosuke. He is in a field Northwest of Prontera.	你必須拜訪的第三位 Priest 是 Yosuke 神父。他在 Prontera 西北方的一片原野。
+Well then, I wish you a safe journey. If you have any questions, please ask Sister Cecilia.	那麼，祝你一路平安。如果你有任何問題，請問 Cecilia 修女。
+When you return from your pilgrimage, I will let you know	你朝聖回來後，我會告訴你
+of the next test.	下一個測驗。
+bless you...	祝福你……
+You are always welcomed.	永遠歡迎你。
+I am doing fine	我很好，
+and am in good health.	身體也很健康。
+I hope you will continue to go on your mission as God's servant, brother.	希望你繼續以神的僕人身分執行你的使命，弟兄。
+I hope you will continue to go on your mission as God's servant, sister.	希望你繼續以神的僕人身分執行你的使命，姊妹。
+Hopefully, our paths	希望我們的道路
+will cross again.	會再次交會。
+May I ask you the reason you're still here? You didn't forget your pilgrimage, did you?	我能問你為什麼還在這裡嗎？你沒忘記你的朝聖吧？
+Sorry father, I need to check the order.	抱歉，神父，我需要確認順序。
+No no no, not at all.	不不不，完全沒有。
+Ah, I see. I will let you know the order of pilgrimage again, and hope that you will have a safe journey.	啊，我明白了。我再告訴你一次朝聖的順序，希望你一路平安。
+First, meet Father Rubalkabara. He's at the Northeast of the Prontera ruins.	首先，見 Rubalkabara 神父。他在 Prontera 遺跡的東北方。
+Then, remember to meet Sister Mathilda. She's somewhere near the town of Morroc, Southwest of Prontera.	然後，記得去見 Mathilda 修女。她在 Prontera 西南方的 Morroc 鎮附近某處。
+And lastly, please seek out Father Yosuke. He is in the a field Northwest of Prontera.	最後，請去找 Yosuke 神父。他在 Prontera 西北方的一片原野。
+Well then, I shall pray for your safe journey. If you want more information, please ask Sister Cecilia.	那麼，我會為你的旅程祈禱平安。如果你想要更多資訊，請問 Cecilia 修女。
+When you get back from the pilgrimage, I will let you know the next test.	你朝聖回來後，我會告訴你下一個測驗。
+I see. But still, if you have any questions, you may wish to ask Sister Cecilia. She will address any of your concerns.	我明白了。不過，如果你有任何問題，也許會想問 Cecilia 修女。她會解答你的任何疑問。
+Well then, I shall pray for your safe journey. May God bless you...	那麼，我會為你的旅程祈禱平安。願神祝福你……
+I see you have returned from your meeting with Father Rubalkabara. How is he doing? I am worried about his health, since he's been there all alone... 	看來你和 Rubalkabara 神父見完面回來了。他好嗎？我很擔心他的健康，因為他一直獨自待在那裡……
+For your next quest, you should meet Sister Mathilda. I shall be awaiting your safe return.	你接下來應該去見 Mathilda 修女。我會等你平安歸來。
+I see that you have returned from your journey to meet Sister Mathilda. She has been meditating in the hot, dry desert for a long time.	看來你和 Mathilda 修女見完面回來了。她已經在炎熱乾燥的沙漠中冥想很久了。
+Finally, it is now time for you to meet Father Yosuke. He is doing penance somewhere around a field Northwest of Prontera. Please seek him out, and then return here to me.	最後，是時候去見 Yosuke 神父了。他正在 Prontera 西北方一片原野附近苦修。請去找他，然後回到我這裡。
+You've accomplished	你完成了
+your pilgrimage.	你的朝聖。
+Now it is time to begin your spiritual training. As I mentioned before, you may bring a Priest to help you during this training.	現在是開始心靈修行的時候了。如我先前所說，你可以帶一位 Priest 在修行中幫你。
+Although you cannot receive their help throughout all of the testing, they can at least help you during the spiritual training.	雖然你無法在所有測驗中都得到他們的幫助，但至少在心靈修行中他們能幫你。
+Well, are you ready for	那麼，你準備好進行
+the spiritual training?	心靈修行了嗎？
+You seem confident about the spiritual training. Shall we begin?	你似乎對心靈修行很有信心。我們開始吧？
+You look tired and exhausted. However, you must endure even more suffering once you become a Priest.	你看起來又累又疲憊。不過，一旦成為 Priest，你必須忍受更多的苦難。
+Please endure these trials for the sake of your dream. Why don't you challenge the spiritual training again?	為了你的夢想，請忍受這些試煉。何不再挑戰一次心靈修行呢？
+I'll try again.	我再試一次。
+Good. I will send you to the training ground. Please ask for help from Brother Peter.	很好。我會送你到修行場。請向 Peter 修士求助。
+I am glad that you've done well with the spiritual training. Congratulations. You are now qualified to be called a Priest.	我很高興你在心靈修行中表現得很好。恭喜。你現在有資格被稱為 Priest 了。
+Now, you must go and swear your devotion to God with Sister Cecilia. Don't be nervous...	現在，你必須去和 Cecilia 修女一起宣誓你對神的奉獻。別緊張……
+Just answer honestly, and listen to the voice of God that speaks quietly in your heart.	只要誠實回答，聆聽神在你心中輕聲說話的聲音。
+I will be here	我會在這裡
+Hmm? You haven't made your oath yet...? Without the conviction of an oath to God, you may be tempted by evil at anytime.	嗯？你還沒宣誓嗎……？沒有向神宣誓的信念，你隨時都可能受到邪惡的誘惑。
+You should go to sister Cecilia and promise your devotion to God. Return here with honor, and listen to the voice of God that speaks quietly in your heart.	你應該去找 Cecilia 修女，宣誓你對神的奉獻。帶著榮譽回到這裡，聆聽神在你心中輕聲說話的聲音。
+You have remaining skills points. Please use these skill points to upgrade your skills, and then return to me.	你還有剩下的技能點數。請用這些技能點數提升你的技能，然後再回來找我。
+Congratulations, you have completed the trials required of all Priests. Let me promote you to the position of Priest right away.	恭喜，你完成了所有 Priest 必經的試煉。讓我馬上把你晉升為 Priest。
+God, grant your power to your servant standing before you.	神啊，請將祢的力量賜予站在祢面前的僕人。
+Let him send your message throughout the ends of the earth.	讓他將祢的訊息傳遍地極。
+Let her send your message throughout the ends of the earth.	讓她將祢的訊息傳遍地極。
+Make this servant of yours an instrument of your miraculous works...	讓祢的這位僕人成為祢奇蹟之工的器皿……
+Now you are born again as a Priest. I congratulate you, and hope you will greatly help other people for the rest of your life.	現在你以 Priest 的身分重生了。我恭喜你，希望你在餘生中大大地幫助他人。
+This book is for you. I hope it will aid you in spreading God's message on earth.	這本書是給你的。希望它能幫助你在世上傳揚神的訊息。
+In commemoration of your job change, I am giving you a bible. This will lighten your way to the path of righteousness.	為紀念你轉職，我送你一本聖經。它會照亮你通往正義的道路。
+You've shown great effort, and have made admirable progress in your personal quest for holiness. Please lead your life as a sincere Priest...	你展現了極大的努力，在個人追求聖潔的道路上取得了令人敬佩的進步。請以真誠的 Priest 身分過你的人生……
+May god bless you, brother. It brings my heart joy to see that you working hard to carry out the will of God.	願神祝福你，弟兄。看到你努力實踐神的旨意，我的心充滿喜悅。
+May god bless you, sister. It brings my heart joy to see that you working hard to carry out the will of God.	願神祝福你，姊妹。看到你努力實踐神的旨意，我的心充滿喜悅。
+Prontera parish welcomes you.	Prontera 教區歡迎你。
+Oh, you haven't chosen a job yet? Why don't you consider devoting your life to God?	喔，你還沒選職業嗎？何不考慮把你的生命奉獻給神呢？
+You can lead a fulfilling life as an Acolyte, helping out other people in need.	身為 Acolyte，你可以幫助其他需要幫助的人，過著充實的生活。
+If you're interested, please ask the Priest in the other room. You won't ever regret the choice to become an Acolyte.	如果你有興趣，請問另一個房間的 Priest。你永遠不會後悔選擇成為 Acolyte。
+When you reach Job level 40 as an Acolyte, you can be promoted to a Priest.	當你以 Acolyte 身分達到職業等級 40，就能晉升為 Priest。
+But please...	不過請……
+Take your time, and decide what job will be the best for you.	慢慢來，決定哪個職業最適合你。
+Welcome to Prontera parish. How may I help you?	歡迎來到 Prontera 教區。有什麼能幫你的嗎？
+Tell me more about Priests.	告訴我更多關於 Priest 的事。
+Messengers of God are usually known as Priests. After becoming an Acolyte, you can train with the goal of becoming a Priest.	神的使者通常被稱為 Priest。成為 Acolyte 後，你可以以成為 Priest 為目標修行。
+Servants of God are prohibited to use weapons based on blades. For us, the meaning of battle with monsters is not in the killing, but in the enlightening of their souls.	神的僕人被禁止使用刀刃類的武器。對我們來說，與怪物戰鬥的意義不在於殺戮，而在於啟迪牠們的靈魂。
+Well, it will be better that you meet Priests for yourself and speak with them. If you are ready to become a Priest, speak with Bishop Paul in this room.	嗯，你最好自己去見見 Priest 並和他們談談。如果你準備好成為 Priest，就和這個房間的 Paul 主教談談。
+I believe he can give you specific requirement information about the Priest class. Yes, I think it's a good idea.	我相信他能給你關於 Priest 職業的具體條件資訊。是的，我想這是個好主意。
+I see. Well, feel free to relax and make yourself at home. Nowhere on earth is safer than the Prontera Sanctuary.	我明白了。那麼，請放輕鬆，把這裡當自己家。這世上沒有地方比 Prontera 聖殿更安全。
+May God bless you, brother.	願神祝福你，弟兄。
+May God bless you, sister.	願神祝福你，姊妹。
+May I ask what brings you here?	我能問問是什麼風把你吹來的嗎？
+I wish to become a Priest.	我希望成為 Priest。
+I see. You've devoted yourself to God. Many Acolytes wish to become Priests to continue on their personal journey towards holiness.	我明白了。你已將自己奉獻給神。許多 Acolyte 希望成為 Priest，繼續他們追求聖潔的個人旅程。
+Let me introduce myself. I am Cecilia Margarita, and I am in charge of part of the Priest job change process.	讓我自我介紹。我是 Cecilia Margarita，負責 Priest 轉職流程的一部分。
+I've been supporting many people in becoming Priests ever since I joined the Prontera Parish. That is one of my main responsibilities.	自從加入 Prontera 教區以來，我一直在幫助許多人成為 Priest。這是我主要的職責之一。
+In order to become a Priest, you must complete 3 trials. A pilgrimage, a session of spiritual training, and an oath of devotion to God.	要成為 Priest，你必須完成 3 項試煉。朝聖、一段心靈修行，以及向神宣誓奉獻。
+If you wish to become a servant of God, please apply for the Priest job with Bishop Paul, and complete all 3 trials.	如果你希望成為神的僕人，請向 Paul 主教申請 Priest 職業，並完成全部 3 項試煉。
+If you experience a problem during any of your trials, feel free to visit me. I will help you as much as I can.	如果你在任何試煉中遇到問題，隨時來找我。我會盡我所能幫助你。
+Make yourself at home. I insist that you recover and take a rest in this Sanctuary. May God bless you...	請把這裡當自己家。我堅持要你在這座聖殿恢復體力好好休息。願神祝福你……
+Ah, you've started your pilgrimage. Please do your best to accomplish this first trial.	啊，你開始朝聖了。請盡力完成這第一項試煉。
+The first Priest you must meet is Father Rubalkabara. He is in the ruins Northeast of Prontera.	你必須見的第一位 Priest 是 Rubalkabara 神父。他在 Prontera 東北方的遺跡。
+Travel one field North from Prontera, and then three fields East, and you will arrive at the ruins.	從 Prontera 往北走一片原野，再往東走三片原野，就會抵達遺跡。
+Of course, you can also head 1 field East from Prontera, then go 1 field north, and then go 2 fields East...	當然，你也可以從 Prontera 往東走一片原野，再往北走一片原野，然後往東走兩片原野……
+Father Rubalkabara will be at the entrance of the Prontera Ruins. Be careful. That place is a habitat for aggressive Chocos.	Rubalkabara 神父會在 Prontera 遺跡的入口。要小心。那裡是主動攻擊的 Choco 的棲息地。
+After meeting Father Rubalkabara, please visit Sister Mathilda and Father Yosuke. You can check your quest progress with me if you have any questions later.	見過 Rubalkabara 神父之後，請去拜訪 Mathilda 修女和 Yosuke 神父。之後如果有任何問題，可以來找我確認你的任務進度。
+Well then, have a good journey. Please don't give up to short lived tribulations, and I hope that you accomplish your goals.	那麼，祝你旅途愉快。請別向短暫的苦難屈服，希望你達成你的目標。
+Oh, you've met Father Rubalkabara. Now it's time for you to visit Sister Mathilda. She is near a town named Morroc.	喔，你見過 Rubalkabara 神父了。現在是時候去拜訪 Mathilda 修女了。她在一個叫 Morroc 的城鎮附近。
+She has been training her religious discipline somewhere in a field North of Morroc. If you look around that field, you will be able to find her.	她一直在 Morroc 北方某處的原野修練宗教紀律。如果你在那片原野四處找找，就能找到她。
+Of course, sometimes I want to devote myself to training like those other Priests, but I have my duty to assist those Acolytes applying for the Priest job.	當然，有時我也想像其他 Priest 一樣全心投入修行，但我有協助申請 Priest 職業的 Acolyte 的職責。
+But I believe this is God's will, and that this is the work he has intended me to do as his servant. Have a safe journey, and come back safely.	不過我相信這是神的旨意，是祂要我以僕人身分做的工作。祝你一路平安，平安歸來。
+Now, the final Priest that you must meet is Father Yosuke. I've heard that he is training near a lake located Northwest of Prontera.	現在，你必須見的最後一位 Priest 是 Yosuke 神父。我聽說他在 Prontera 西北方的一座湖附近修行。
+From Prontera, travel one field North, and then two fields towards the West. You may also travel two fields West first, and then travel one field to the North.	從 Prontera 往北走一片原野，再往西走兩片原野。你也可以先往西走兩片原野，再往北走一片原野。
+Although there are still two trials awaiting you, I have faith that you will be able to accomplish your goal of becoming a Priest...	雖然還有兩項試煉在等著你，但我相信你能達成成為 Priest 的目標……
+Welcome. You demonstrated great effort to accomplish your first trial. Now, speak to Bishop Paul so that you can begin your next trial on your path to Priesthood.	歡迎。你為了完成第一項試煉付出了極大的努力。現在，去和 Paul 主教談談，好開始你通往 Priest 之路的下一項試煉。
+The spiritual training is much more difficult than the pilgrimage, but I believe in you.	心靈修行比朝聖困難得多，但我相信你。
+I hope that you find someone who has already become a Priest to help during the spiritual training. Good luck, and have faith.	希望你在心靈修行中找到已經成為 Priest 的人幫忙。祝你好運，要有信心。
+Oh, you haven't finished the spiritual training yet?	喔，你還沒完成心靈修行嗎？
+I cannot let you know the specific details, but as long as you believe in yourself and have faith in all that is good, you will succeed.	我不能告訴你具體細節，但只要你相信自己，對一切美善懷有信心，你就會成功。
+Please speak to Father Peter in the test hall for more details. He is a close friend of Bishop Paul and may give you some useful tips for the spiritual training.	更多細節請和考場的 Peter 神父談談。他是 Paul 主教的好友，也許能給你一些心靈修行的實用建議。
+Yes, I understand that you've been through a really difficult situation. However, do not give up and succumb to temptation. You must be able to resist evil to become a Priest.	是的，我明白你經歷了非常困難的處境。不過，別放棄，也別屈服於誘惑。要成為 Priest，你必須能抵抗邪惡。
+If you know somebody who has already become a Priest, ask them to help you during your spiritual training.	如果你認識已經成為 Priest 的人，請他們在心靈修行中幫你。
+May God give you guidance and protection. When you complete your training, please come back to me.	願神給你指引與保護。完成修行後，請回來找我。
+Welcome! I'm so glad to see you've come back! Now, there is one last trial left for you to complete.	歡迎！看到你回來我好高興！現在，你只剩最後一項試煉要完成了。
+We will now begin your formal oath for the Priesthood. Make yourself comfortable, and just answer with your heart.	現在我們要開始你成為 Priest 的正式宣誓。放輕鬆，用你的心回答就好。
+Brother %s,	%s 弟兄，
+Sister %s,	%s 姊妹，
+Are you willing	你願意
+to give your life to God?	把生命獻給神嗎？
+Aw...? How could you give me that kind of answer? I assume you're not ready to be a Priest yet...	啊……？你怎麼能給我那種答案？我想你還沒準備好成為 Priest……
+You should reflect a little more on the teachings of holiness and come back later. You can't be a Priest if your spirit is weak.	你應該多反思聖潔的教誨，之後再來。如果你的精神軟弱，就無法成為 Priest。
+Will you take advantage of the holy abilities given by God for selfish, destructive or greedy ends?	你會把神賜予的神聖能力用於自私、破壞或貪婪的目的嗎？
+Aw...? God won't grant you the power of holiness if your goals aren't just and pure. Meditate on your motivations for a while, and then come back to me.	啊……？如果你的目標不正當純潔，神不會賜予你神聖的力量。好好冥想一下你的動機，然後再回來找我。
+Think about the qualities that make Priests people of respect. You can't be a Priest if your spirit is not in accordance with God.	想想讓 Priest 受人尊敬的特質是什麼。如果你的精神與神不一致，就無法成為 Priest。
+Will you help aid others, even complete strangers, in battles by easing their suffering?	你會在戰鬥中幫助他人，甚至完全陌生的人，減輕他們的痛苦嗎？
+No, no. You've got the wrong idea. God authorizes us to use his power to support his children. You must help people in danger: it is your obligation.	不，不。你的想法錯了。神授權我們使用祂的力量來支持祂的孩子。你必須幫助身處危險的人：這是你的義務。
+Go and observe the adventurers that are fighting for peace in this world. They will teach you what you must do in order to help them.	去觀察那些為世界和平而戰的冒險者。他們會教你為了幫助他們你必須做什麼。
+Are you willing to sacrifice yourself for the sake of others?	你願意為了他人犧牲自己嗎？
+How can you say no...? That's one of the basic principles of Priesthood. You must value the welfare of others over your own safety.	你怎麼能說不……？這是 Priest 的基本原則之一。你必須把他人的福祉看得比自身安全更重要。
+Go and think about the value of suffering and the meaning of sacrifice. When you think you understand more about helping those in need, come back to me.	去思考苦難的價值與犧牲的意義。當你覺得更了解如何幫助需要的人時，再回來找我。
+Will you repeatly say the same phrase in public in order to send God's message to his children?	你會為了把神的訊息傳給祂的孩子，在公共場合一再重複同一句話嗎？
+No no no... You've got it wrong. Even though your purpose is to spread God's message, no one will eagerly accept what you say when you spam text.	不不不……你搞錯了。即使你的目的是傳揚神的訊息，你洗頻時也不會有人樂於接受你說的話。
+You must be a moral person, and display maturity and respect to other players. This kind of attitude applies for all classes,	你必須是一個有品德的人，對其他玩家展現成熟與尊重。這種態度適用於所有職業，
+Will you lure many monsters to help your party members level up?	你會引來大量怪物幫隊伍成員升級嗎？
+No, you won't. Luring many monsters does more harm than good. There is no exception. That behavior is totally unacceptable.	不，你不會。引來大量怪物弊大於利。沒有例外。那種行為完全不可接受。
+Even if it looks like you are aiding your party members, such action results in bad karma. Please reflect on that for a while.	即使看起來像是在幫助隊伍成員，那種行為也會帶來惡業。請好好反省一下。
+Will you follow God, no matter what it takes, even if he demands you to kill yourself?	即使神要求你自盡，你也會不惜一切代價追隨祂嗎？
+With that spirit, you can't be a Priest. If it is God's will to sacrifice yourself for a good purpose, you must carry out God's will as his servant.	有那種精神，你無法成為 Priest。如果神的旨意是為了美好的目的犧牲自己，身為祂的僕人你就必須執行神的旨意。
+Besides, God has also given Priests the resurrection power. Think about the meaning of life and death again, and then come back to me.	何況，神也賜予了 Priest 復活的力量。再想想生與死的意義，然後再回來找我。
+You have demonstrated your devotion to God. Will you swear to adhere to his teachings for the rest of your days?	你已經展現了對神的奉獻。你願意發誓在餘生中遵守祂的教誨嗎？
+Now, you have completed your oath of Priesthood and accomplished all three trials required to become a Priest.	現在，你完成了 Priest 的宣誓，也完成了成為 Priest 所需的全部三項試煉。
+Now go to Bishop Paul. And remember, we are all brothers and sisters in the eyes of God. Peace be with you...	現在去找 Paul 主教吧。記住，在神的眼中我們都是弟兄姊妹。願平安與你同在……
+You've come so far...	你都走到這一步了……
+Why would you want	為什麼要
+to throw this all away...?	全部拋棄呢……？
+I hope that you've reflected on what you've said last time, and that you now have the attitude to become a Priest.	希望你已經反思了上次說的話，現在有了成為 Priest 的態度。
+You've completed all three trials required for the Priesthood. Bishop Paul is now waiting for you.	你已經完成了成為 Priest 所需的全部三項試煉。Paul 主教正在等你。
+Peace be with you...	願平安與你同在……
+So good to see you again!	真高興再見到你！
+Remember, no matter how much you want to help this Acolyte, this is not your quest.	記住，不管你多想幫助這位 Acolyte，這不是你的任務。
+You may assist and lighten your friend's burden, but you take upon this task for yourself.	你可以協助減輕朋友的負擔，但這項任務你是為自己承擔的。
+Are you gonna help him right now?	你要現在就幫他嗎？
+Go for it! As your Acolyte enters, the test will begin. Now, I will send you to the testing area.	去吧！你的 Acolyte 一進入，測驗就會開始。現在，我會送你到考場。
+What for?	為了什麼？
+Well, so long as you arrive in time to help your friend, it will be okay.	嗯，只要你及時趕到幫助你的朋友就沒問題。
+go ahead. God bless	去吧。神祝福
+you, and take care!	你，保重！
+I congratulate you	我恭喜你
+for passing the first trail.	通過第一項試煉。
+Peter S. Alberto.	Peter S. Alberto。
+How is my buddy Paul?	我的好友 Paul 怎麼樣？
+Is he doing alright	他還好嗎
+Oh, I keep forgetting that he was promoted to Bishop. I think I'm supposed to call him Bishop Paul, or 'His Excellency.' Haha~	喔，我老是忘記他已經升為主教了。我想我應該叫他 Paul 主教，或「閣下」。哈哈~
+Anyway, let me give you a brief explanation of the spiritual training. Are you familiar with what the spiritual training is for Priests?	總之，讓我簡單說明一下心靈修行。你熟悉 Priest 的心靈修行是什麼嗎？
+Haha, I like you! But it never hurts to have too much information. The more well informed you are, the more easily you'll pass the test!	哈哈，我喜歡你！不過資訊永遠不嫌多。你知道得越多，就越容易通過測驗！
+Oh, no need to be sorry. I'm here to give you the information you need anyway. So, don't worry.	喔，不用道歉。反正我在這裡就是要給你需要的資訊。所以，別擔心。
+In spiritual training, you will be defeating evil creatures. Creatures of the Undead and Demons are all evil. In choosing to serve darkness, they are our enemies!	在心靈修行中，你要擊敗邪惡的生物。不死生物和惡魔都是邪惡的。牠們選擇侍奉黑暗，就是我們的敵人！
+There are too many evil creatures that roam this world against the will of God. Innocents suffer as a result of their malignance.	有太多違背神旨意的邪惡生物在這個世界上遊蕩。無辜的人因牠們的惡意而受苦。
+We, as Priests, are obligated to exterminate all those creatures, thus spreading love and peace.	我們身為 Priest，有義務消滅所有那些生物，從而傳播愛與和平。
+This training will test your ability to eliminate evil. Since this trial is pretty difficult to be accomplished by yourself,	這項修行會考驗你消滅邪惡的能力。因為這項試煉相當難獨自完成，
+I recommend getting help from a Priest if you can.	如果可以的話，我建議你請一位 Priest 幫忙。
+If you are close to a Priest, you'd better ask him to assist you during this trial. Now, are you ready?	如果你和某位 Priest 很熟，最好請他在這項試煉中協助你。那麼，你準備好了嗎？
+Now, let the spiritual training begin. It's simple. Just kill them all. Show no mercy to the creatures of darkness!	現在，讓心靈修行開始吧。很簡單。只要把牠們全部殺光。對黑暗的生物毫不留情！
+Go for it!	去吧！
+Are you ready this time?	這次準備好了嗎？
+Complete this trial quickly,	快點完成這項試煉，
+and become a Priest!	成為 Priest 吧！
+Are you ready then?	那麼你準備好了嗎？
+Now, let the spiritual training begin. For the glory of God, for peace on earth, and goodwill towards all men...	現在，讓心靈修行開始吧。為了神的榮耀、地上的和平，以及對眾人的善意……
+Go...	去吧……
+Kill those	殺掉那些
+misbegotten creatures!	不該存在的生物！
+Go back!	回去！
+So good to see you!	真高興見到你！
+Well, another Acolyte is in the training ground right now. You'll need to wait a little bit longer...	嗯，現在另一位 Acolyte 在修行場裡。你需要再等一下……
+Please come back a little later. If this acolyte's done with the training, I will send you to the training area.	請晚點再來。如果這位 acolyte 修行結束了，我會送你到修行場。
+Peace...	願平安……
+Be with you.	與你同在。
+When the Priest applicant enters, 5 minutes will be given to complete this trial. Proceed slowly and help your Acolyte.	Priest 申請者進入時，會有 5 分鐘時間完成這項試煉。慢慢前進，幫助你的 Acolyte。
+Enter through the warp at the end of the hall, where you will be lead to the next test hall.	從大廳盡頭的傳送點進入，你會被帶到下一個考場。
+This trial must be	這項試煉必須
+completed within	在 5 分鐘內
+5 minutes. Best of luck~	完成。祝你好運~
+I will give you exactly 5 minutes! You must proceed slowly and eliminate the Zombies.	我會給你剛好 5 分鐘！你必須慢慢前進並消滅 Zombie。
+Slay all the zombies and go through the warp at the end of the hall. Make sure that you kill them all.	殺光所有殭屍，然後穿過大廳盡頭的傳送點。一定要把牠們全部殺光。
+Whaaaaat...?	什~麼……？
