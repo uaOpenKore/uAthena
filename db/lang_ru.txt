@@ -130557,3 +130557,303 @@ Cool Event Corporation withdrew	Cool Event Corporation отозвала
 their investment into the tower	свои инвестиции в проект
 reconstruction project. They	восстановления башни. Она
 basically abandoned Rekenber Corporation in the tower effort.	по сути бросила Rekenber Corporation в деле с башней.
+But well...	Но что ж...
+Shortly after that happened,	Вскоре после этого
+Rekenber Corporation took over	Rekenber Corporation поглотила
+Cool Event Corporation. I mean,	Cool Event Corporation. То есть
+the company retains its name, but it's a Rekenber company now.	компания сохранила название, но теперь это компания Rekenber.
+It all sounds awfully	Всё это звучит весьма
+shady. Please do me a favor	подозрительно. Пожалуйста, сделайте одолжение
+and don't tell anyone that	и никому не говорите, что
+I told you this rumor, okay?	это я рассказал вам этот слух, хорошо?
+^3355FFIt's a peculiar machine	^3355FFЭто странная машина,
+that emits a strange buzzing	которая издаёт странное
+hum. After looking closer,	жужжание. Присмотревшись,
+you can faintly perceive an	вы едва замечаете
+energy barrier surrounding	энергетический барьер вокруг
+the machine.^000000	машины.^000000
+^3355FFA mysterious field of	^3355FFЗагадочное поле
+energy seems to surround	энергии, похоже, окружает
+the mechanical device and	механическое устройство, и
+its power prevents you from	его сила не даёт вам
+approaching the machine.^000000	приблизиться к машине.^000000
+Smash the Energy Field	Разбить энергетическое поле
+^3355FFYou smash the energy	^3355FFВы изо всех сил бьёте
+field with your weapon	по энергетическому полю
+using all of your strength,	своим оружием,
+but you weren't able to	но не можете
+break down the barrier.	пробить барьер.
+You probably need a more	Вам, наверное, нужно
+powerful weapon...^000000	более мощное оружие...^000000
+hand, you smash the energy	в руке, вы изо всех сил бьёте по энергетическому
+field with all of your strength. After absorbing the impact, the	полю. Поглотив удар,
+field fizzles out with a soft,	поле гаснет с тихим,
+gentle ''pzzzzzh'' sound.^000000	мягким звуком ''пш-ш-ш-ш''.^000000
+Investigate Device	Исследовать устройство
+^3355FFAs you investigate the	^3355FFИсследуя
+device, you accidentally	устройство, вы случайно
+press a button, resulting	нажимаете кнопку, из-за чего
+in a loud beeping noise	раздаётся громкий писк
+and the activation of	и включается
+the monitor screen.^000000	экран монитора.^000000
+Read the Screen	Прочитать экран
+Ignore the Screen	Не обращать внимания на экран
+^426F42I've used the Gate Seal	^426F42Я использовал технологию Gate Seal,
+technology to seal the gate	чтобы запечатать врата
+and the charm stones. Although	и charm stones. Хотя
+the seals are in place, I can't	печати на месте, я не могу
+stop worrying that they might	перестать беспокоиться, что они могут
+break in the future.^000000	сломаться в будущем.^000000
+^426F42I can't relax when a, shall	^426F42Я не могу успокоиться, когда, скажем так,
+I say, particular group covets	определённая группа жаждет
+the charm stones and can easily	charm stones и может легко
+break the seals. To deter them,	сломать печати. Чтобы их отпугнуть,
+I've changed the Gate destination before sealing the Gate.^000000	я изменил пункт назначения Gate, прежде чем запечатать Gate.^000000
+^426F42I didn't check the exact	^426F42Я не проверил точные
+destination coordinates for	координаты назначения
+the Gate after I changed them,	Gate после изменения,
+but the destination gives me	но от того места мне
+a warm, comforting feeling,	тепло и уютно,
+so it's definitely not hell.^000000	так что это точно не ад.^000000
+^3355FFYou've read all the	^3355FFВы прочитали весь
+text displayed on the	текст, появившийся на
+screen. Judging from the	экране. Судя по
+content, there is probably	содержанию, наверное, есть ещё текст
+more text before and after the	до и после
+section shown on the screen.^000000	показанного на экране отрывка.^000000
+Further Investigate Machine	Дальше исследовать машину
+Finish Investigation	Завершить исследование
+^3355FFYou have found	^3355FFВы нашли
+a small key on the	маленький ключ в
+corner of the machine.	углу машины.
+Just touching this key	От одного прикосновения к этому ключу
+gives you a strange feeling.^000000	у вас странное ощущение.^000000
+^3355FFYou decide to ignore the	^3355FFВы решаете не обращать внимания на
+text displayed on the screen,	текст на экране
+and immediately discover a	и сразу замечаете
+small key laid on the corner	маленький ключ в углу
+of the machine. Just touching	машины. От одного прикосновения
+it gives you a strange feeling.^000000	к нему у вас странное ощущение.^000000
+^3355FFThis device is currently	^3355FFЭто устройство сейчас
+inactivated and not in	выключено и не
+operation. However, you	работает. Однако,
+may have use for it later...^000000	возможно, позже оно вам пригодится...^000000
+^3355FFYou find a number pad	^3355FFВы находите цифровую клавиатуру
+underneath the monitor.	под монитором.
+As you press one of the	Когда вы нажимаете одну из
+number keys, you hear a	цифровых клавиш, раздаётся
+beep as the screen activates.^000000	писк и включается экран.^000000
+Please enter a 3 digit	Пожалуйста, введите трёхзначное
+number. Do not use a	число. Не используйте
+single number more than	одну цифру более
+once or use the number 0.	одного раза и не используйте цифру 0.
+Number input	Условие ввода
+requirement has	числа
+not been fulfilled.	не выполнено.
+Please enter a	Пожалуйста, введите
+3 digit number.	трёхзначное число.
+Violation of number	Нарушение параметров
+input parameter. The	ввода числа. Была
+number 0 has been input,	введена цифра 0
+or a number has been	или какая-то цифра
+input more than once.	введена более одного раза.
+You have input...	Вы ввели...
+Calculating Results...	Вычисление результатов...
+Please wait a moment...	Пожалуйста, подождите...
+Input number accepted.	Введённое число принято.
+Access authorized.	Доступ разрешён.
+^3355FFAfter the screen displays	^3355FFПосле того как на экране появляется
+the access authorization	сообщение о разрешении
+notice, some new text is	доступа, на экране
+displayed on the screen,	появляется новый текст,
+and a storage unit slides	а под монитором выдвигается
+open beneath the monitor.^000000	хранилище.^000000
+^426F42That could only mean she	^426F42Это могло означать лишь одно: она
+came here for Satan Morroc.	пришла сюда за Satan Morroc.
+After I investigated the area,	Исследовав местность,
+I found traces of a battle that	я нашёл следы битвы, в которой
+involved several human sized creatures and one giant monster.^000000	участвовали несколько существ человеческого роста и один огромный монстр.^000000
+^426F42I'm guessing that her group	^426F42Думаю, её группа
+actually fought Satan Morroc	действительно сражалась с Satan Morroc
+and managed to wound it	и смогла тяжело его
+severely. It looks like Satan	ранить. Похоже, Satan
+Morroc retreated to the south	Morroc отступил на юг,
+and her group followed it.^000000	а её группа пошла за ним.^000000
+^426F42Strangely, I haven't found	^426F42Странно, но я не нашёл
+any traces of her, which is	никаких её следов, что
+especially suspicious since	особенно подозрительно, ведь
+other evidence in the area has	другие следы в этой местности
+remained for hundreds of years.	сохранились сотни лет.
+But I can't figure out why...^000000	Но я не могу понять почему...^000000
+reading the Log Entry.^000000	читать запись журнала.^000000
+^3355FFYou find a small, shining	^3355FFВ пустом углу
+key in an empty corner of the	хранилища монитора вы находите
+Monitor's Storage receptacle.	маленький блестящий ключ.
+Merely holding it makes you	От одного прикосновения к нему
+feel some strange sensation.^000000	у вас странное ощущение.^000000
+^3355FFAfter a short while,	^3355FFЧерез некоторое время
+you hear a low pitched	вы слышите низкий
+beep. The screen's text	писк. Текст на экране
+disappears, and the storage	исчезает, а хранилище
+receptable under the monitor	под монитором
+slides shut, concealing itself.^000000	задвигается, скрываясь.^000000
+*Beeeeep*	*Пи-и-и-и-ип*
+Unauthorized	Недопустимая
+numerical sequence.	числовая последовательность.
+in correct place	на правильном месте
+authorization	разрешения
+sequence was...	последовательность была...
+Authorization number	Число разрешения
+will change upon retry.	изменится при новой попытке.
+^3355FFYou find nothing here,	^3355FFВы ничего здесь не находите,
+aside from the faded	кроме выцветших
+patterns that mark the floor.^000000	узоров на полу.^000000
+^3355FFYou perceive small text at the	^3355FFВы замечаете мелкий текст
+bottom of the green screen	внизу зелёного экрана:
+that reads, ''Operation of this	''Для работы этого
+device requires presense of	устройства требуется присутствие
+four or more personnel detected	четырёх или более человек, обнаруженных
+by pressure plate system.''^000000	системой нажимных плит.''^000000
+^3355FFYou carefully investigate	^3355FFВы внимательно осматриваете
+your surroundings and notice	всё вокруг и замечаете
+a gleaming spot on the ground	блестящее пятно на земле
+next to the mechanical device.^000000	рядом с механическим устройством.^000000
+^3355FFAs you approach the device, the	^3355FFКогда вы приближаетесь к устройству,
+floor around it begins to glow.	пол вокруг него начинает светиться.
+Text appears on the device's	На экране устройства появляется
+screen, and a storage receptacle beneath the monitor slides open.^000000	текст, а под монитором выдвигается хранилище.^000000
+^426F42After the whole ordeal,	^426F42После всего пережитого
+I decided to leave. But	я решил уйти. Но
+before I could do that,	прежде чем это сделать,
+I had to seal the Gate	я должен был запечатать Gate,
+that led to that place.^000000	ведущие в то место.^000000
+^426F42If someone were to find	^426F42Если бы кто-то нашёл
+this tower and use the Gate	эту башню и использовал Gate
+for evil ends, the world will be plagued with an era of chaos.	для злых целей, мир погрузился бы в эпоху хаоса.
+Of course, they'd stop me if they knew I was sealing the Gate...^000000	Конечно, они остановили бы меня, если бы знали, что я запечатываю Gate...^000000
+^426F42It took me a very long time,	^426F42Это заняло очень много времени,
+but I managed to secretly	но мне удалось тайно
+seal the Gate. But before	запечатать Gate. Но прежде чем
+I began sealing the Gate,	начать запечатывать Gate,
+I decided to examine it	я решил исследовать их
+further, just in case.^000000	подробнее, на всякий случай.^000000
+^426F42In my studies of the Gate,	^426F42Изучая Gate,
+I discovered that it derives	я выяснил, что они черпают
+its power from the Charm	силу из Charm
+Stones. So to prevent anyone	Stones. Так что чтобы никто
+from misusing its power, I've separately sealed the stones...^000000	не злоупотреблял их силой, я отдельно запечатал камни...^000000
+^3355FFYou've found a small	^3355FFВы нашли маленький
+shining key inside the	блестящий ключ в
+storage receptacle located	хранилище, расположенном
+underneath the monitor.^000000	под монитором.^000000
+^3355FFYou found a deactivated	^3355FFВы нашли выключенное
+mechanical device with an	механическое устройство с
+interesting series of wheels.^000000	интересным набором колёс.^000000
+^3355FFYou find a mechanical	^3355FFВы находите механическое
+device that has many	устройство со множеством
+wheels. A black screen	колёс. Сбоку на машине
+is mounted on the side	закреплён
+of the machine.^000000	чёрный экран.^000000
+^3355FFAs you scrutinize the	^3355FFКогда вы разглядываете
+wheels, they respond to	колёса, они реагируют на
+the key in your inventory by	ключ в вашем инвентаре,
+emitting light and strange	испуская свет и странные
+noises. After a while, they	звуки. Вскоре они
+stop and become silent.^000000	останавливаются и затихают.^000000
+Investigate the Machine Chasis	Исследовать корпус машины
+Investigate the Wheels	Исследовать колёса
+^3355FFThe key in your inventory	^3355FFКлюч в вашем инвентаре,
+does not seem to be affecting	похоже, никак не влияет
+the machine's chasis. The	на корпус машины.
+screen mounted on the side	Экран сбоку
+is still blank and deactivated.^000000	по-прежнему тёмный и выключен.^000000
+^3355FFYou touch the wheels and	^3355FFВы касаетесь колёс и
+find that they are actually	видите, что они на самом деле
+moving very slowly. You note	очень медленно движутся. Вы замечаете,
+that there are 2 small wheels	что здесь 2 маленьких колеса
+and 3 larger wheels, totaling	и 3 больших, всего
+5 wheels on this machine.^000000	5 колёс на этой машине.^000000
+^3355FFThe big wheels are moving	^3355FFБольшие колёса движутся
+vertically, up and down, as	вертикально, вверх и вниз,
+they press against the smaller	нажимая на меньшие
+wheels to make them rotate.^000000	колёса и заставляя их вращаться.^000000
+^3355FFJudging from the machine's	^3355FFСудя по тому, как машина
+shaking and jittery joises, the	трясётся и тарахтит,
+wheels may be misaligned.	колёса, возможно, разлажены.
+You might be able to activate	Возможно, вам удастся запустить
+the machine by properly	машину, правильно
+aligning all the wheels.^000000	выровняв все колёса.^000000
+^3355FFWhich wheel would	^3355FFКакое колесо
+you want to shift?^000000	вы хотите сдвинуть?^000000
+1st Small Wheel	1-е малое колесо
+2nd Small Wheel	2-е малое колесо
+1st Big Wheel	1-е большое колесо
+2nd Big Wheel	2-е большое колесо
+3rd Big Wheel	3-е большое колесо
+Check Current Wheel Configuration	Проверить текущее положение колёс
+Reset Wheels to Default Configuration	Сбросить колёса в исходное положение
+1st Small Wheel: No Change	1-е малое колесо: без изменений
+1st Small Wheel: Down	1-е малое колесо: вниз
+1st Small Wheel: Up	1-е малое колесо: вверх
+1st Small Wheel: Pressed	1-е малое колесо: нажато
+2nd Small Wheel: No Change	2-е малое колесо: без изменений
+2nd Small Wheel: Pressed	2-е малое колесо: нажато
+2nd Small Wheel: Down	2-е малое колесо: вниз
+2nd Small Wheel: Up	2-е малое колесо: вверх
+1st Big Wheel: No Change	1-е большое колесо: без изменений
+1st Big Wheel: Up	1-е большое колесо: вверх
+1st Big Wheel: Moved	1-е большое колесо: сдвинуто
+1st Big Wheel: Down	1-е большое колесо: вниз
+2nd Big Wheel: No Change	2-е большое колесо: без изменений
+2nd Big Wheel: Moved	2-е большое колесо: сдвинуто
+2nd Big Wheel: Up	2-е большое колесо: вверх
+2nd Big Wheel: Down	2-е большое колесо: вниз
+3rd Big Wheel: No Change	3-е большое колесо: без изменений
+3rd Big Wheel: Down	3-е большое колесо: вниз
+3rd Big Wheel: Up	3-е большое колесо: вверх
+3rd Big Wheel: Moved	3-е большое колесо: сдвинуто
+^3355FFAs you adjust the wheels,	^3355FFКогда вы настраиваете колёса,
+they suddenly immobilize with	они вдруг замирают с
+a firm click. Then, the device's screen activates and displays	чётким щелчком. Затем включается экран устройства и показывает
+some text while a storage	какой-то текст, а отсек
+compartment underneath	под монитором
+the monitor slides open.^000000	выдвигается.^000000
+^426F42It was never the humans	^426F42Эту башню построили
+or the gods that built this	не люди и не боги:
+tower: it was the demons.	её построили демоны.
+Intrigued by this information,	Заинтересовавшись этим,
+I decided to try to learn why they had constructed Thanatos Tower.^000000	я решил попробовать выяснить, зачем они построили Thanatos Tower.^000000
+^426F42In my research, I learned	^426F42Во время исследований я узнал,
+that this tower was used as a	что эту башню использовали как
+gate to summon demons from hell during the thousand year war,	врата для призыва демонов из ада во время тысячелетней войны
+and that the infamous Satan Morroc was one of those summoned here.^000000	и что печально известного Satan Morroc призвали сюда среди прочих.^000000
+^426F42Satan Morroc... I admit	^426F42Satan Morroc... Признаю,
+that I'm interested in learning	мне интересно узнать
+more about his appearance since	больше о его появлении, ведь
+that occurred at around the same time as when she came to	это случилось примерно тогда же, когда она пришла в
+Thanatos Tower...^000000	Thanatos Tower...^000000
+^3355FFInside the monitor	^3355FFВнутри отсека
+storage compartment,	под монитором
+you find a small, shining	вы находите маленький блестящий
+key that you decide to take.^000000	ключ и решаете его взять.^000000
+^3355FFThis mechanical device is	^3355FFЭто механическое устройство
+activated, as evidenced by	включено, о чём говорят
+its gleaming, moving wheels.^000000	его блестящие вращающиеся колёса.^000000
+^3355FFYou don't see the need to	^3355FFВы не видите необходимости
+investigate if nothing seems	исследовать, если ничто не кажется
+peculiar or out of place...^000000	странным или неуместным...^000000
+^3355FFYou find a peculiar	^3355FFВы находите странное
+mechanical device that	механическое устройство, которое
+is not in operation.^000000	не работает.^000000
+^3355FFYou find a machine that	^3355FFВы находите машину, которая
+emits a soft light and weak	испускает мягкий свет и тихо
+hum. There is a monitor, with	гудит. Перед машиной есть монитор,
+several different colored	под ним несколько
+keyholes beneath it, in	разноцветных
+front of the machine.^000000	замочных скважин.^000000
+^3355FFYou also notice that there	^3355FFВы также замечаете, что есть
+are several slots that seem	несколько гнёзд, которые, похоже,
+to be the perfect size for	идеально подходят по размеру
+your keys and Charm Stones.	для ваших Key и Charm Stone.
+^3355FFYou insert the keys into the	^3355FFВы вставляете ключи в
+keyholes, matching them by	замочные скважины, подбирая их по
