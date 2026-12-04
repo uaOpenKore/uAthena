@@ -122721,3 +122721,2351 @@ I am here to serve only ^5533FF%s^000000 members. Please use different Kafra Ser
 [ Stick ]	[ Stick ]
 [ Bandred ]	[ Bandred ]
 [ Reiner ]	[ Reiner ]
+   @send len <packet hex number>	   @send len <packet hex number>
+   @send <packet hex number> {<value>}*	   @send <packet hex number> {<value>}*
+You can learn Increase AGI after you learn  Level 3 ^3131FFHeal^000000. True to its name, Increase AGI temporarily increases the ^3131FFagility (AGI)^000000 of its target.	Increase AGIは、Level 3の^3131FFHeal^000000を習得すると覚えられます。その名の通り、Increase AGIは対象の^3131FF素早さ(AGI)^000000を一時的に上昇させます。
+Once you learn	まず、習得したら
+Level 1 Increase AGI,	Level 1のIncrease AGIを、
+Asthe to continue your	Astheのもとへ戻り、
+help if you return with	戻ってきてくれれば助かります。
+person was coated in this icky stuff and attacked her. She was poisoned and her body became	人物は、この気持ちの悪い物にまみれて彼女を襲いました。彼女は毒を受け、体は
+colder and... ^333333*Sniff*^000000	冷たくなって……^333333*ぐすっ*^000000
+on her back and perform	彼女の背中に手を当てて、
+a holy spell...^000000	聖なる魔法を……^000000
+practice your abilities!	自分の力を試してみなさい！
+Send me to Prontera.	Prontera/に送ってください。
+In order to use	使うためには、
+bled from all the punching!	殴りすぎて血が出たよ！
+What did the male	その男の
+Merchant say to the	Merchantは
+I am Master Kavaruk	私はMaster Kavarukだ。
+of the Icarus Archer Guild.	Icarus Archer Guildの者だ。
+Although the Alchemists have been using Alchemy to summon the Flora again to keep the field running, it's causing a strain on their resources.	AlchemistたちはAlchemyでFloraを再び召喚してフィールドを維持していますが、それが資源の負担になっています。
+They are willing to give rewards for bringing materials such as ^3131FFManeater Blossoms^000000 and ^3131FFStems^000000 which will help them restore	^3131FFManeater Blossom^000000や^3131FFStem^000000といった素材を持ってきてくれれば、報酬を出すそうです。それが復旧の助けになります。
+before you.	お前の前で。
+you to learn	お前が習得するために
+Level 3 Owl's Eye!	Level 3のOwl's Eyeを！
+Since you have Level 3	Level 3の
+Owl's Eye, now you oughta be	Owl's Eyeを習得したから、次は
+You know, Owl's Eye	いいかい、Owl's Eyeは
+and Vulture's Eye.	Vulture's Eyeと並ぶスキルだ。
+Even though you may not be doing anything, Passive Skills are always in effect. Now, it's time for me to teach you about an Active Skill	何もしていなくても、パッシブスキルは常に効果を発揮している。さて、今度はアクティブスキルについて教えてやろう。
+you all about	すべてを教えよう。
+^3131FFDouble Strafe^000000!	^3131FFDouble Strafe^000000だ！
+I already know	もう知っているよ、
+about Double Strafe.	Double Strafeについては。
+Not even I can handle	私でさえ、
+Arrow Shower all that well since it's really hard. Still, maybe if you trained more at it, you'd manage to pull it off?	Arrow Showerはかなり難しくて、うまく扱えない。それでも、もっと鍛えればできるようになるかもしれないぞ？
+need to head over to	向かってほしい。
+Mt. Mjolnir and get me	Mt. Mjolnirへ行って、
+Thief class people who also use arrows, but they're better suited to using Knives. We Archers are	矢を使うThief系の者もいるが、彼らはKnifeの方が向いている。我々Archerこそ、
+the arrow specialists!	矢の専門家なのだ！
+Kavaruk has written	Kavarukが書いた
+Now, only Novices can	今や、初心者だけが
+become Archers after reaching	Archerになれる。到達後に
+of Archer class weapons that fire arrows. These include ^3131FFBows^000000, ^3131FFInstruments^000000 and ^3131FFWhips^000000.	矢を放つArcher系の武器のダメージだ。^3131FFBow^000000、^3131FFInstrument^000000、^3131FFWhip^000000などが含まれる。
+of the Wind.	風の。
+from outside! Did	外からだ！
+In the same way '^ff0000fire^000000' property spells	同じように、'^ff0000火^000000'属性の魔法、
+such as 'Fire Ball' or 'Fire Bolt' can	'Fire Ball'や'Fire Bolt'などは
+skill. Once you have leared a certain amount of	スキル。一定のレベルまで習得すると、
+'Napalm Beat' you can learn it as well.	'Napalm Beat'も覚えられます。
+When you train more the power of your	鍛えるほど、
+'Soul Strike' will become stronger and 	'Soul Strike'の威力が強くなり、
+'Safety Wall' can be learned after you have 	'Safety Wall'は、
+trained a certain amount of 'Napalm Beat'	'Napalm Beat'と
+and 'Soul Strike'. As mentioned before, it	'Soul Strike'を一定まで鍛えると覚えられます。前に述べたように、
+within a certain range. It is somewhat similar	一定の範囲内で。少し似ています、
+to how 'Fire Ball' works.	'Fire Ball'の仕組みに。
+the skill from 'Blizardis' who is at	'Blizardis'から習得できます。彼は
+the Mage Job Change Place.	Mage転職所にいます。
+However, you can only vend items that are stored in your PushCart, so you'll need one of those. The maximum price you can set for	ただし、露店で売れるのはPushCartに入れた品だけなので、それが必要です。設定できる最大価格は、
+each item is 10 million Zeny.	1つにつき1000万Zenyです。
+Push Cart can be mastered at	Push Cartは
+Skill Level 10. This skill allows you to carry a Push Cart with you. You can carry a maximum of 100 different kinds of items that weigh less than 8,000.	スキルレベル10で習得を極められます。このスキルで、Push Cartを引いて歩けます。重量8,000未満のアイテムを最大100種類まで運べます。
+How is it going	調子はどうだい？
+^871F78Over Charge^000000 skill?	^871F78Over Charge^000000スキルは？
+let me tell you	教えよう。
+about ^871F78Over Charge^000000.	^871F78Over Charge^000000についてだ。
+And I'll tell you	それから、さらに
+more about the Discount	Discountについて教えよう。
+So how has your	それで、
+training for the Endure	Endureの訓練は
+learned how to use	使い方を
+the Endure skill yet?	Endureスキルは習得したか？
+learning more about	さらに学んで
+the use of the Provoke skill?	Provokeスキルの使い方は？
+So how has your training	それで、訓練は
+in the use of the Provoke	Provokeの使い方の
+Ah, and I see that you've already learned a little bit about it. But let me briefly tell you more about Increase HP Recovery.	ああ、すでに少しは習得しているようだな。だが、Increase HP Recoveryについて簡単に説明しておこう。
+Increase HP Recovery is a fairly important skill, but whether or not you want to master that is really up to you.	Increase HP Recoveryはかなり重要なスキルだが、極めるかどうかはお前次第だ。
+By now, I believe that you know enough about the Increase HP Recovery skill. Next time, I shall teach you what I know about the Provoke skill.	もうIncrease HP Recoveryスキルについては十分理解しただろう。次回は、Provokeスキルについて私の知ることを教えよう。
+If you want to be	もし〜したいなら、
+need to master this skill.	このスキルを極める必要がある。
+you grow stronger.	強くなっていく。
+It concerns me deeply that the Swordmen of today may not truly understand the way of the sword. And to think that they may become Knights later...	今のSwordmanたちが剣の道を本当に理解していないのではと、深く憂えている。しかも、彼らが後にKnightになるかもしれないとは……
+Have you been training	訓練はしているか？
+if you need to?	必要ならば？
+near that city.	その街の近くだ。
+Swordmen nowadays are getting sloppier and sloppier. Someone has to keep the new guys in line and on their toes!	最近のSwordmanはますますだらしなくなっている。誰かが新入りたちを締めて、気を引き締めさせなければ！
+Go and deliver my	私の……を届けてくれ。
+be taught by me...hahaha.	私が教えてやろう……はははは。
+That's weird, usually only Thieves hang around this joint. What's someone like you doing here? Unless...	妙だな、ここにいるのは普通Thiefだけだぞ。お前のような者がここで何をしている？まさか……
+2. What status can	2. どのステータスが
+^8E6B23Hammer Fall^000000 skill?	^8E6B23Hammer Fall^000000スキルで？
+9. What item	9. どのアイテムが
+the ^8E6B23Trunks^000000 item?	^8E6B23Trunks^000000アイテムで？
+2. How much Zeny	2. Zenyはいくらで
+for a Merchant to use	必要なものは何か。
+the ^8E6B23Vending^000000 Skill?	^8E6B23Vending^000000スキルを。
+to deliver my	私の……を届けに
+Arc Wand?	Arc Wandは？
+When will I get	いつになったら
+my special Arc Wand?	特別なArc Wandをもらえるの？
+is required to learn	習得するために必要なのは、
+the ^8E6B23Discount^000000 skill?	^8E6B23Discount^000000スキルの？
+2. When you attack	2. 攻撃すると
+with ^8E6B23Hammerfall^000000,	^8E6B23Hammerfall^000000で、
+4. What is the	4. 最大の
+the ^8E6B23Discount^000000	^8E6B23Discount^000000の
+5. What is the maximum	5. 最大の
+percentage that you can	割合は？
+^8E6B23Overcharge^000000 skill?	^8E6B23Overcharge^000000スキルの？
+5. How many Iron Ore	5. Iron Oreは
+is required to make	作るのに必要な数は？
+can you learn the	習得できるのは
+the battlefield.	戦場。
+pass the first test.	最初の試験に合格し、
+happens to walk by.	たまたま通りかかる。
+How would you ask	どう尋ねる？
+you do?	あなたならどうする？
+that shines off this blade cannot be put into words. This is the weapon every Knight must have.	この刃が放つ輝きは、言葉では言い表せない。Knightなら誰もが持つべき武器だ。
+^3355FFClaymore^000000!	^3355FFClaymore^000000だ！
+But not only that, you need	それだけではなく、
+1 ^3355FFSteel^000000 because of the Claymore's characteristics. If you like, I can create one for you. For the honor of the Prontera Chivalry!	Claymoreの特性上、^3355FFSteel^000000が1個必要だ。望むなら、私が作ってやろう。Prontera Chivalryの名誉のために！
+The basics of	基本は、
+making the Claymore	Claymoreの作り方だ。
+The last part is a practical magic test.	最後は実技の魔法試験です。
+enough, kid.	十分だろう、小僧。
+Yes, you may think	そう、お前は思っているかもしれない、
+of Assassins as much	Assassinというものを
+1. By what percentage is the flee rate increased when a Thief masters the ^880000Improve Dodge^000000?	1. Thiefが^880000Improve Dodge^000000を習得すると、回避率は何パーセント上がるでしょう？
+which is on the way	建物へ行き、
+My name is Parmy Gianino	私の名前はParmy Gianinoです。
+of the Alchemist Union.	Alchemist協会の者です。
+your clothes, then you're	服を……それなら、
+Fool! Even if you make one little mistake, everything goes wrong	愚か者！ほんの小さなミスでも、すべてが台無しになるのだ
+in Alchemy! Now get out of here!	Alchemyではな！さっさと出ていけ！
+to become an Alchemist?	Alchemistになるために？
+I just got a message from Bain	Bainから連絡が来たところです
+When you come to the next class, bring ^3355FF1 Holy Water^000000~	次の授業には、^3355FFHoly Water 1個^000000を持ってきてね～
+I hope you have at least one Priest friend. Oh, you don't? Well, it couldn't hurt to get friendly with one.	せめてPriestの友達が1人はいるといいわね。えっ、いないの？まあ、仲良くなっておいて損はないわよ。
+^3355FF1 Holy Water^000000,	^3355FFHoly Water 1個^000000を、
+have prepared	用意しました
+1 Holy Water.	Holy Water 1個を。
+famous dance school	有名なダンススクールが
+here in Comodo is going	ここComodoで開かれる
+you want to do~?	あなたがしたいことは～？
+are dancing together?	一緒に踊っているのは？
+questions~	問題～
+and bravery will be lead by	そして勇気ある者は、
+Valkyrie to Valhalla, the Hall	Valkyrieに導かれてValhallaへ、
+of prosperity. The	繁栄の殿堂へと向かう。
+Will you serve Rune-Midgard	Rune-Midgardのために
+as a Scholar?	Scholarとして仕えるか？
+There is nothing you can get for	この船では、タダで手に入るものは
+free on this ship, if you want	何もないぞ。欲しければ
+Carrot.	Carrotを。
+If you're interested in my offer,	私の申し出に興味があるなら、
+Red Potions please.	Red Potionをください。
+Let's see	ええと
+For each upgrade level, attack strength increases by 2 for level 1 weapons. On level 2 weapons, 3 attack strength is added.	武器は精錬するごとに、Lv1武器では攻撃力が2ずつ上がります。Lv2武器では3ずつ上がります。
+On level 3 weapons, 5 attack strength is added for each level, and for level 4 weapons, 7 attack strength is added for each level.	Lv3武器では精錬ごとに攻撃力が5ずつ、Lv4武器では7ずつ上がります。
+Even during the first time 	最初のときでさえ
+the kingdom of Rune-Midgard	Rune-Midgard王国が
+working hard is no fun, but	一生懸命働くのは楽しくないが、
+people would know so much~	みんなが多くのことを知っていたら～
+it could drop Large Jellopy,	Large Jellopyや
+Iron Ore or even Iron. That	Iron Ore、さらにIronを落とすこともあります。
+them, they'll drop	それらを倒すと、
+Old Pick, Lantern, Iron,	Old Pick、Lantern、Iron、
+Steel, Coal, Flashlight	Steel、Coal、Flashlight、
+and Rusty Iron Plate.	そしてRusty Iron Plateを落とします。
+local monsters?	この辺りのモンスターについて？
+if I ever saw one.	見たことがあるならな。
+as they are right now.	今のままで
+we can't even see sunlight here.	ここでは日の光すら見えない。
+in Einbech.	Einbechで。
+opinion, I think the miners dug	私の考えでは、鉱夫たちが
+too deep and disturbed... ^FF0000it^000000.	深く掘りすぎて、^FF0000あれ^000000を目覚めさせてしまったのだと思う。
+So I guess I'm one of the	だから私は、
+You know, no one seems	誰も知らないようだ。
+It's like they appeared out of	まるで何もないところから
+different from Ungoliant since	Ungoliantとは違って、
+it likes to be near different	様々なものの近くにいたがる。
+Supposedly, just a piece of an	噂では、ほんの一欠片の
+Obsidian in a Jung Processor has	Jung Processorに入ったObsidianには
+them isn't so easy.	それらを倒すのは簡単ではありません。
+drops Clear Jewel, Piece of	Clear Jewel、Piece of
+Black Crystal, Coal, Elunium,	Black Crystal、Coal、Eluniumを落とします。
+they're small, neutral monsters	小さくて中立のモンスターで、
+which drop Honey, Screw, Well-baked	Honey、Screw、Well-baked
+Cookie and Oridecon Hammer.	Cookie、Oridecon Hammerを落とします。
+do, especially those snobs in	いるものだ、特にあの気取った連中は
+Einbroch! Einbech must be the	Einbroch！Einbechが一番に違いない！
+...*Hiccup*...	……*ヒック*……
+^FF0000Hot^000000!	^FF0000熱い^000000！
+in trouble...	困っているんだ……
+^990000What part of ^FF0000I will whup you where you stand^000000 ^990000do you not understand?! Now, quit it you pervert!^000000	^990000^FF0000その場でぶちのめしてやる^000000^990000のどこが分からないの！？もうやめなさい、この変態！^000000
+First off, be accountable for your own money and use a budget that works for you. A good rule of thumb? For every ten zeny you earn, put one zeny aside and either save it or invest it for later.	まず、自分のお金に責任を持ち、自分に合った予算を立てましょう。目安は、10 Zeny稼ぐごとに1 Zenyを取っておき、貯金するか将来のために投資することです。
+And whatever you do, don't work as a psychic advisor in Rune-Midgard. The real cash, apparently, is in discovering new countries. Why didn't I do that?!	それと、Rune-Midgardで霊能アドバイザーだけはやめておくことです。本当に稼げるのは、新しい国を発見することらしいですよ。どうして私はそうしなかったのでしょう！？
+The Monster Races	モンスターの種族は
+are probably the biggest	おそらく最大の
+shop!	店！
+is heading	は
+towards ^666699Izlude^000000.	^666699Izlude^000000へ向かっています。
+is headed back	は
+towards ^003399Alberta^000000.	^003399Alberta^000000へ引き返しています。
+Why don't you try	試しに
+a '^0000FFKiss of Fire	'^0000FFKiss of Fire
+the Spinbird Kick^000000?'	Spinbird Kick^000000'はどうだ？
+where you came from.	あなたが来た場所へ。
+your friends, you'll receive spe--	友達に……特別な--
+like me to tell you?	教えてほしいか？
+tourism office, the Observation	観光案内所によれば、Observation
+Tower was built do tourists	Towerは観光客が景色を
+can enjoy the sights.	楽しめるように建てられました。
+that our land has to offer.	この土地が誇る景色を。
+person.	人。
+the world'^000000.  It is an essential ingredient for pickling	^000000。漬物を作るのに欠かせない材料なのです。
+structure material, the mysterious snow.	建材になる、不思議な雪。
+Hohohoho . . Ah and, lately I've heard some surprising news from	ホホホホ……ああ、それと、最近
+who can communicate with humans.	人間と意思疎通ができる者。
+safest place in this world.	この世で最も安全な場所。
+Some time later, rumors began to circulate that not only was	しばらくして、噂が広まり始めた。
+^3355FF- 1 Piece of Cake-^000000!	^3355FF- 1 Piece of Cake-^000000！
+^3355FF- 2 Piece of Cake-^000000!	^3355FF- 2 Piece of Cake-^000000！
+on the training.	訓練について。
+^3131FFLoomin, the boy	^3131FF少年のLoomin
+in adoration and worship.	憧れと崇拝のまなざしで。
+directly assist our pope.	我らが教皇を直接補佐する。
+They wear more colorful	より色鮮やかな
+Don't you think that cave	あの洞窟、面白いと
+near Comodo village is interesting?	思いませんか？Comodoの村の近くにある。
+One is a ^3355FFBlue Herb^000000 which will make you forget about reality and keep you in this virtual reality^000000.	一つは^3355FFBlue Herb^000000で、現実を忘れさせ、この仮想現実の中にとどまらせてしまう^000000。
+teleport service.	転送サービス。
+Well if you can't afford a small ^FF000025,000z^000000 you shouldent be a Treasure Hunter yet.	25,000zという^FF0000ちっぽけな金^000000も払えないようでは、まだTreasure Hunterになるべきではないな。
+As I know I look old, I have just never been able to find one, now that I am retired from the Treasure Hunter Guild there is no more action for me...	見ての通り私は年寄りに見えるだろうが、一つも見つけられなくてな。Treasure Hunter Guildを引退した今では、もう刺激もない……
+If you can get me one I shall reward you.	もし一つ手に入れてくれたら、礼をしよう。
+A blood red bat that's much	はるかに強い、
+stronger than Familiar. It also	Familiarよりもずっと強い、血のように赤いコウモリ。
+ground.	地面に。
+half woman, as well as one of	半分は女性の姿をしており、
+Osiris' trusted champions.	Osirisが信頼する勇者の一人。
+delicious.	おいしい。
+The undeveloped version of the	未成熟な姿の
+Thief Bug. Even as babies, they're	Thief Bug。幼体でも、
+Nose Fish?	Nose Fish？
+to drop items.	アイテムをドロップする。
+^FF0000Swordman, Acolyte, Mage,	^FF0000Swordman、Acolyte、Mage、
+^FF0000weight of your carried items in	^FF0000所持品の重量が
+your Inventory is reduced to 0^000000.	インベントリで0になる^000000。
+^FF0000Swordman, Acolyte,	^FF0000Swordman、Acolyte、
+The desert version of the Poring	Poringの砂漠版で、
+that has a pale orange colour. It	薄いオレンジ色をしている。
+beautiful colour, but can be	美しい色をしているが、
+one of them is threatened.	そのうちの一匹が脅かされると。
+^0099FFItem Drops^000000: Bill of Birds, Yellow	^0099FFドロップアイテム^000000：Bill of Birds、Yellow
+Herb, Red Herb	Herb、Red Herb
+1. Lunatic	1. Lunatic
+his alleriges.	彼のアレルギーのせいで。
+Culvert, it'd be a disaster!	Culvertで、大惨事になってしまう！
+weight problem.	体重の問題。
+magic.	魔法。
+abusive hours of labour Zerom	Zeromは、ファラオのために
+A giant Poring rarely seen in the	めったに見られない巨大なPoring。
+Morroc Desert, Mt. Mjolnir or the	Morocc砂漠、Mt. Mjolnir、
+Prontera Maze. It may be the Master	Prontera Maze。これが主かもしれない。
+first learn ^009933Level 5 Enlarge Weight^000000	まず^009933Enlarge Weight Limit^000000のレベル5を
+to open the Cart Window labeled	Cartウィンドウを開いてください。
+Cart Window. You can also click the	Cartウィンドウです。また、
+Drag and drop items from the	アイテムをドラッグ＆ドロップして
+^009933Available items for Vending^000000	^009933Available items for Vending^000000
+check the prices of your items in	に入れてください。価格を確認してください。
+the ^009933My Shop^000000 window, and your sales	^009933My Shop^000000ウィンドウで確認しないと、販売に失敗することがあります。
+process may fail. Also, be aware	また、
+that a Mini Furnace will be used	ダブルクリックするたびにMini Furnaceが
+each time you double-click it,	使われることにも
+provide the opportunity for	機会を提供しています。
+adventurers to change their jobs to	冒険者がDancerや
+Dancers and Bards.	Bardに転職できる。
+In order to access the Culver, you	Culverに入るには、
+must volunteer as a monster	モンスターに志願しなければならない。
+^6B1312Road^000000, the Magma Dungeon. Nogg Road	^6B1312Road^000000、Magma Dungeon。Nogg Road
+Alchemist job change.	Alchemistへの転職。
+There is a fully trained Santa	十分に訓練されたSantaがいます。
+can send you to the magical town of	魔法の町
+^1D2585Lutie^000000. If you're interested in	^1D2585Lutie^000000へ送ってくれます。ご興味があれば、
+Especially, please be attentive with a boss monster	特に、ボスモンスターの
+called ^6B1312Lord of the Death^000000.	^6B1312Lord of the Death^000000には注意してください。
+ You even split a pea between friends! Don't be so cruel. Reflect upon yourself and apologize! 	 豆一粒でも友達と分け合うものです！そんなに冷たくしないで。反省して謝りましょう！ 
+ Oh no! Your friend is ignoring you! Offer a bottle of juice to your friend! Your friendship may come back? 	 大変！友達に無視されています！ジュースを1本差し出してみましょう！友情が戻るかもしれません。 
+the word, ''Bingo.''	「Bingo」という言葉。
+which can only be used within	これはこの
+this arcade. You also can't^FFFFFF ^000000 trade medals with other players.	アーケード内でのみ使えます。また、他のプレイヤーとメダルを^FFFFFF^000000交換することもできません。
+under special conditions. You	特別な条件で。
+can also play Monster Racing	Monster Racingで
+games to win more medals.	遊んで、さらにメダルを獲得することもできます。
+accepting a marriage proposal.	結婚の申し込みを受ける。
+that they only have 3 minutes	3分しかないことを。
+to finish speaking to Bishop	Bishopとの会話を終えるまで
+you can paste the name into	名前を貼り付けられます。
+the input prompt by pressing	キーを押すと、入力欄に
+As a groom, you need to prepare	新郎は、
+^3377FF1 Tuxedo^000000 and pay ^3377FF1,300,000 zeny^000000.	^3377FF1 Tuxedo^000000を用意し、^3377FF1,300,000 Zeny^000000を支払う必要があります。
+bring the Diamond Ring	Diamond Ringを持ってきて、
+to exchange with your partner	パートナーと交換する。
+true to %s,	%sに誠実であることを、
+The Monster Museum was founded by	Monster Museumは、
+the Sages of the Schweicherbil	Schweicherbilの賢者たちによって設立された。
+Creamy.	Creamy。
+An insect which is considered as	昆虫とされる
+a Libelluidae, or Dragon Fly. It	Libelluidae、つまりDragon Fly。
+a sleeping poison.	眠り薬。
+Please check your new	新しい
+Arena Point total in the	Arena Pointの合計を確認してください。
+You want to hire a	%s傭兵を
+So you want to hire a %s	%sを雇いたいのですね。
+Grade %s Mercenary?	ランク%sの傭兵ですか？
+Oh... Your Loyalty rating	おや……あなたの忠誠度が
+You can't give this scroll	このスクロールは渡せません
+and we use different criteria	依頼者が雇う際には異なる基準を使っています。
+for our clients to hire them.	雇うための基準が異なります。
+There's no zeny fee, but you	Zenyの手数料はかかりませんが、
+words, you pay 400 Loyalty	つまり、400の忠誠度を支払う
+to hire a 10th Grade Mercenary.	10等級の傭兵を雇うには、
+You must also be at	また、
+hire a 10th Grade Mercenary.	10等級の傭兵を雇う必要があります。
+Are you still interested in	まだこの契約を結ぶ
+forming this contract?	ご意思はございますか？
+form a contract with one.	契約を結ぶ必要があります。
+I'm sorry, but you must	申し訳ありませんが、
+Congratulations! It looks	おめでとうございます！
+like you're planning in taking	どうやら引き受けるおつもりのようですね
+Al De Baran's Turbo Track, I can,	換えることができます。
+Please enter the number	交換したい回数を
+of times you wish to convert	入力してください。
+Turbo Track Points to	Turbo Track Pointを
+perform this Arena	このアリーナを行うために
+You have converted	交換しました
+10 Turbo Track Points	10 Turbo Track Point
+name will now be listed in	名前がこれから掲載されます
+the Time Force Battle Arena	Time Force Battle Arenaに
+and ^3131FF%s seconds. Thank you	そして^3131FF%s秒です。ありがとうございました
+to inform you about	お知らせします
+the Izlude Arena's	Izlude Arenaについて
+Now, there are two modes	さて、モードは2つあります
+under Acolyte Class Mode.	Acolyteクラスモードの下に。
+warped to the ^3131DDFinale Waiting	^3131DDFinale Waiting
+Room^000000 where you'll be rewarded	Room^000000に転送され、報酬が
+selling the brand new	売り出し中の新品の
+^007777Universal Catalog Silver^000000!	^007777Universal Catalog Silver^000000です！
+It gives a high chance of	高い確率で
+causing the Bleeding status	出血状態を引き起こします
+when you're using Pierce or Clashing Spiral~	PierceやClashing Spiralを使うときに～
+when using close-range physical attacks.	近接物理攻撃を使うときに。
+This is a ^DC143CTwo-Handed Sword^000000	これは^DC143CTwo-Handed Sword^000000で、
+which most swordmen can use.	ほとんどの剣士が使えます。
+To say that a diamond such as the	このような、
+^FF82FF'17 Carat Diamond'^000000 is too expensive, 	^FF82FF「17 Carat Diamond」^000000が高すぎるなどと言うのは、
+Well, what's in a name? I can turn your army padding into a piece of art if you bring ^ff00005 Mora Coins and an Army Padding^000000.	まあ、名前なんてどうでもいいでしょう？^ff00005枚のMora CoinとArmy Padding^000000を持ってきてくれれば、あなたのArmy Paddingを芸術品に変えてあげますよ。
+Bring me ^8888005 Mora Coins^000000 and an Army Padding, and we can add some art together!	^888800Mora Coin 5枚^000000とArmy Paddingを持ってきてください。一緒に芸術を加えましょう！
+4 %s can be exchanged into 1 Free Ticket for Warp, Airship or the Cart Service, or 1 Free Ticket for Peco Ride, 15 Novice Fly Wing, 5 Novice Butterfly Wing, 30 Novice Potion.	%s 4個は、Warp・Airship・Cartサービスの無料チケット1枚、またはPeco乗りの無料チケット1枚、Novice Fly Wing 15個、Novice Butterfly Wing 5個、Novice Potion 30個と交換できます。
+Armor, Hood, Sandals, Main Gauche and Guard for Novice from Criatura Academy can be exchanged into 4 %s.	Criatura AcademyのNovice用Armor、Hood、Sandals、Main Gauche、Guardは、%s 4個と交換できます。
+I'm going to refine ^006400%s^8B4513 up to the +%s level^000000 with ^006400%s^000000.	^006400%s^8B4513を+%sまで^000000、^006400%s^000000で精錬するぞ。
+You should pay me 10,000 zeny	10,000 Zenyいただきます
+to go to Moscovia.	Moscoviaへ行くには。
+You need 10,000 zeny	10,000 Zenyが必要です
+to go to Moscovia	Moscoviaへ行くには
+Please don't believe his foolish stories	彼のバカげた話を信じないでください
+that he fought alongside a ^FF0000Cuttlefish^000000.	^FF0000Cuttlefish^000000と一緒に戦ったなんて話を。
+every day!	毎日ね！
+We have plenty of Bradium	Bradiumはたくさんあります
+because of him!	彼のおかげで！
+You can see Bradium	Bradiumは
+everywhere you go.	どこへ行っても目にできます。
+He was going there to borrow	彼はそこへ借りに行くところだった
+Eremes's reference books,	Eremesの参考書を、
+but he also hoped to see	だが同時に会いたいとも
+when seen in close-up,	近くで見ると、
+Please don't touch it. Only those that have a contract with '^0000FFRenkenber^000000' can progress.	触らないでください。「^0000FFRenkenber^000000」と契約を結んだ者だけが先へ進めます。
+Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with'^0000FFRenkenber^000000'.	Thanatos Towerは12階建てですが、一般に開放されているのは3階だけです。先へ進みたいなら、「^0000FFRenkenber^000000」と契約を結んでいなければなりません。
+^0000FF1 Green Lace^000000,	^0000FFGreen Lace 1個^000000、
+^0000FF1 Silk Ribbon^000000,	^0000FFSilk Ribbon 1個^000000、
+^0000FF1 Slotted Bucket Hat^000000	^0000FFSlotted Bucket Hat 1個^000000
+Slotted Bucket Hat. Got it.	Slotted Bucket Hatだな。分かった。
+And a Special Metal Rod	そしてSpecial Metal Rod
+used in the Butcher...	Butcherで使われた……
+small and insignificant to ask.	頼むには小さく、取るに足らないこと。
+the now nigh invincible god.	今や無敵に近い神。
+told Loki about the secret of	Lokiに、秘密を話した
+Mysteltainn. The next time the^FFFFFF ^000000 gods played their game of throwing	Mysteltainnの。次に^FFFFFF ^000000神々が投げ合う遊びをしたとき、
+is such that the more you	使えば使うほど
+use the Grimtooth, the more^FFFFFF ^000000 it burns away at your very soul...	Grimtoothを^FFFFFF ^000000あなたの魂そのものを焼き尽くしていく……
+require you to prove that you	あなたが
+are worthy of the Grimtooth's	Grimtoothにふさわしいと
+4 monsters that I like. I am going to think	私の好きなモンスターが4種類います。考えてみます
+of a monster among the 4, you will guess what it is.	その4種類のうち1種類を思い浮かべるので、それが何か当ててください。
+and visit us again here	またここに
+in Thanatos Tower.	Thanatos Towerへお越しください。
+It's where I found the	そこで見つけたのです
+Skirt of Virgin I'm about	Skirt of Virginを、私が
+knows no bounds. --Tyus."	果てしない。――Tyus」
+Please take this	こちらを
+Nile Rose, which will	Nile Roseを受け取ってください。
+then you're not authorized to	それなら、あなたには許可がありません
+enter the ^FF0000Kiel Hyre Academy^000000.	^FF0000Kiel Hyre Academy^000000に入る許可が。
+Let's see...You can	ええと……
+Yoyos, and you can get flour	小麦粉は
+grandpa left for me in	おじいちゃんが私に残してくれた
+the ^FF0000cottage study^000000? You're	^FF0000小屋の書斎^000000に？あなたは
+You'll already learn if you	もう学ぶことになるでしょう
+meet Puppet, but I want to tell	Puppetに会えば、でも伝えたい
+but keep getting visions of	でも見続けてしまうのです
+the Fenrir-Wolf.	Fenrir-Wolfの幻を。
+you treat yourself to	ご褒美に
+my specialty, Kasis's	私の自慢の、Kasisの
+Crunch Toast? It looks	Crunch Toastはいかが？見た目も
+^FF0000slotted Bucket Hats that	^FF0000Slotted Bucket Hatで
+the chance to have a	チャンスを
+Rice Cake this delicious	こんなにおいしいRice Cakeを
+I'm sure he can fix your	きっと彼なら、あなたの
+Butcher for you.	Butcherを直してくれますよ。
+In other words, I want you	つまり、あなたに
+to bring ^FF0000twenty 20 Stems^000000 and	^FF0000Stemを20個^000000と
+^FF0000three 3 Shoots^000000 to me	^FF0000Shootを3個^000000、私のところへ
+hiding in the mountains	山奥に隠れている
+Have you heard the	あなたは聞いたことがありますか？
+legend of Mysteltainn?	Mysteltainnの伝説を。
+It's a tree, known for being	それは、ある木として知られている
+''Mysteltainn.''	「Mysteltainn」。
+There's only one person	あの剣を鍛えられる者は
+that Mysteltainn sword. I...	Mysteltainnの剣を……私は、
+I think he used to live in	彼はかつて、あの辺りに
+It doesn't matter how	どれほど
+powerful the Executioner	強力なExecutionerでも、
+The last person to wield	最後にそれを振るった者は
+the Executioner almost lost	Executionerのせいで危うく
+can forge that accursed	あの呪われたものを鍛え直せるのは
+Executioner anew...	Executionerを新たに……
+the consequences...	その結果を……
+Hmm. You don't know enough	ふむ。あなたはまだ十分に
+about the Grimtooth for me to	Grimtoothのことを知らないので、私は
+power of that sword!	あの剣の力を！
+create a blade that can	刃を作り出すために、
+withstand the might of the	その力に耐えうる
+Grimtooth's curse magic.	Grimtoothの呪いの魔力に。
+the Grimtooth its immense	Grimtoothに計り知れない
+in order to for me to forge	私が鍛えるために、
+the Grimtooth. Bring those	Grimtoothを。それを持ってきなさい。
+the Grimtooth. Hurry and	Grimtoothを。急いで
+bring me one of those...	それを1つ持ってきてください……
+are capable of controlling its	それを操る力を持つ者は
+ask me about it again.	もう一度私に聞きなさい。
+Hm. In order for me	ふむ。私が
+to forge the Executioner,	Executionerを鍛えるには、
+I need you to bring me	あなたに持ってきてもらう必要があります。
+^0099FF2 Executioner's Gloves^000000.	^0099FFExecutioner's Gloveを2個^000000。
+Hm. You've forgotten to	ふむ。あなたは
+bring me ^0099FF50 Amulets^000000. I need	^0099FFAmuletを50個^000000持ってくるのを忘れていますね。必要なのです。
+power. My fears will be allayed	力が。私の不安も和らぐでしょう、
+if you bring ^0099FF1 Emperium^000000.	^0099FFEmperiumを1個^000000持ってきてくれれば。
+time, let me tell you a story	時間があるので、お話をしましょう。
+about Mysteltainn, one of the	Mysteltainnについて、
+complete the pentagram.	五芒星を完成させなさい。
+thing that could harm Baldur...	Baldurを傷つけられる唯一のもの……
+object seemed to adore.	あの物が気に入っているようだった。
+weakness. Now, the gods regularly made a game of throwing objects	弱点。さて、神々はよく遊びで、物をダーツのようにBaldurに投げつけていた。
+like darts at Baldur since he was immune to everything else.	彼はほかの何にも傷つかなかったからだ。
+its twigs and tricked Baldur's	その小枝を使い、Baldurの
+blind brother into throwing it at Baldur in one of their games.	目の見えない兄をだまして、遊びの最中にBaldurへ投げさせたのだ。
+and Walker more often!	WalkerともっとWalkerを！
+craftsmanship! Now, if my	技術だ！さて、もし
+older brothers have already^FFFFFF ^000000 helped you, I shall do the same.	兄たちがすでに^FFFFFF ^000000あなたを助けたのなら、私も同じようにしよう。
+You... You've been found	お前は……お前は
+worthy of the Mysteltainn?	Mysteltainnにふさわしいと認められたのか？
+Young man... I'll read this to you if	若者よ……もしよければ、これを読んでやろう。
+Young lady... I'll read this to you if	お嬢さん……もしよければ、これを読んでやろう。
+you give it to me with a Danggie,	Danggieと一緒に私に渡してくれるなら、
+you!	あなたに！
+alive?	生きて？
+I am Gatei Knumm, keeper	私はGatei Knumm、
+of this Thanatos Tower.	このThanatos Towerの管理人です。
+our loyal customers and contract workers get a special discount~	大切なお客様や契約社員の皆様には、特別割引がございます～
+enter Thanatos Tower?	Thanatos Towerに入りますか？
+The entry fee is ^FF00005,000 zeny^000000.	入場料は^FF00005,000 Zeny^000000です。
+Welcome to Thanatos Tower.	Thanatos Towerへようこそ。
+The tower's reconstruction is	塔の再建は
+we've lost many researchers to the tower monsters, we won't give up!	塔のモンスターに多くの研究者を奪われましたが、私たちは諦めません！
+Rekenber is convinced that this	Rekenberは、これが
+1. This employment agreement	1. 本雇用契約は
+is effective between Rekenber	Rekenberと
+presented to the Employer.	雇用主に提示されるものとする。
+a discount on the Entry Fee	入場料の割引を
+to the Thanatos Tower.	Thanatos Towerへの。
+Reward Department	報酬部
+that you enjoy your visit	ご滞在を
+here to Thanatos Tower.	ここThanatos Towerで、お楽しみください。
+entering the lower floors...	下の階に入るときは……
+same way you that you entered.	入ったときと同じ方法で。
+reconstruction project.	再建プロジェクト。
+with Rekenber Corporation...	Rekenber Corporationとの……
+of Thanatos Tower. Some say	Thanatos Towerの。ある者は
+it might have been Satan Morroc, but I wouldn't know for sure.	Satan Morrocかもしれないと言うが、確かなことは分からん。
+a warm, comforting feeling,	温かく心安らぐ感覚、
+Please wait a moment...	少々お待ちください……
+^3355FFAfter the screen displays	^3355FF画面に表示された後、
+the access authorization	アクセス認可が
+feel some strange sensation.^000000	奇妙な感覚を覚える。^000000
+^3355FFAfter a short while,	^3355FFしばらくすると、
+you hear a low pitched	低い音が
+corresponding color, and place	対応する色に合わせて、置いて
+...So then we decided	……それで私たちは
+to dispatch some Assassin	Assassin Crossを
+Crosses to defeat Satan Morroc.	派遣してSatan Morrocを倒すことにした。
+must be the tower where	はきっと、あの塔だ。
+Satan Morroc is gathering	Satan Morrocが集まっている
+the fate of mankind. We must	人類の運命を。我々は
+defeat Satan Morroc. There is	Satan Morrocを倒さねばならない。
+to deliver the tablet	石版を届けて
+and the Hellion's gem to	Hellionの宝石を
+from my student Enoz in	私の教え子のEnozから
+the Geffen Tower. Thank	Geffen Towerの。ありがとう。
+took this Master Science	このMaster Science
+Reference Book from Enoz,	Reference BookをEnozから受け取り、
+to him for me? Oh, and please	彼に渡してくれますか？ それと、
+bring back 1 Blue Gemstone.	Blue Gemstoneを1個持ち帰ってください。
+Please deliver the Master	Master Science
+Science Reference Book to	Reference Bookを
+Enoz, and come back to me	Enozに届けて、私のところへ
+with 1 Blue Gemstone.	Blue Gemstoneを1個持って戻ってください。
+Ah, I've heard that	ああ、聞いたよ。
+Enoz received the Master	EnozがMaster
+I was planning on using	使うつもりだった、
+the Blue Gemstone you gave	あなたがくれたBlue Gemstoneを
+this map will lead you to	この地図はあなたを
+Hellion Revenant. Let me	Hellion Revenantへ導く。
+know, normally I'd tell you	知っていれば、普段なら
+to make like a moonwalker	ムーンウォークで立ち去れと言うところだが、
+strange lookin' cogwheel.	奇妙な形の歯車。
+What do these clues mean?!	この手がかりはどういう意味だ？！
+^7151FF"Veggie Lady N9 W3 BINGO."	^7151FF「Veggie Lady N9 W3 BINGO」
+north, 3 steps west. And now...	北へ、西へ3歩。そして今度は……
+see where I found that	私がそれを見つけた場所を見てごらん
+Stone Heart, got it?	Stone Heartだぞ、いいな？
+You should check it out.	確認しておくといいぞ。
+of the slab and begin	石板の
+to rub a Green Herb over	上にGreen Herbをこすりつけるのだ。
+seal its evil power.	その邪悪な力を封印せよ。
+up before he completed turning	彼が完全に姿を変える前に、
+into the Hellion Revenant.	Hellion Revenantになってしまう前に。
+^3151FFYou have received the	^3151FFお前は受け取った
+place, I reveal the truth about	この場所で、私は真実を明かそう。
+the Hellion Revenant. It was	Hellion Revenantのことを。それは
+gem."	宝石のせいだ」と。
+is out special Schwaltz Beer.	こちらが当店特製のSchwaltz Beerです。
+^3355FF*Gulp gulp gulp*^000000	^3355FF*ゴクゴクゴク*^000000
+Please deliver that bottle	私が渡したWineの瓶を、
+of Wine I gave you to Mrs.	あの方のところへ届けてください。
+Well, not really, but you know...	いや、そういうわけでもないんだけど、まあ……
+please bring the cookies to	クッキーを彼のところまで
+him at ^FF0000Kiel Hyre cottage^000000?	^FF0000Kiel Hyreの家^000000に持っていってもらえませんか？
+become a great career woman,	立派なキャリアウーマンになるために、
+but I can trust you! You see...	でもあなたなら信頼できるわ！実はね……
+^3355FFdiscovered the note^000000	^3355FFメモを見つけた。^000000
+^3355FFlocked inside the Steel Box.^000000	^3355FFSteel Boxの中に入っていた。^000000
+^3355FFthis crammed bookshell^000000	^3355FFぎっしり詰まったこの本棚には^000000
+^3355FFis labeled with the note,^000000	^3355FFメモが貼られている。^000000
+Ah, isn't this the	あら、これは
+key that Kiel Hyre gave	Kiel Hyreが渡した
+Hyre before that can happen!	それが起こる前に、Hyreを止めなければ！
+Have you already	もう
+robotics, why don't you speak	ロボット工学のことなら、
+with ^3355FFAllysia^000000? She can explain	^3355FFAllysia^000000に聞いてみてはどうでしょう？私より詳しく説明できますよ。
+than I can. I tend to ramble...	私より詳しいですから。私は話が長くなりがちで……
+^3355FFKiehl^000000 is my only son,	^3355FFKiehl^000000は私のたった一人の息子で、
+absolutely no clue...	まったく見当もつきません……
+That button Elly was	Ellyが持っていた
+holding has ^3355FFKiehl's emblem^000000	あのボタンには、^3355FFKiehlの紋章^000000が
+man in black menacing the	学生たちを脅していた
+students? That was probably	黒ずくめの男ですか？
+^3355FFKaiser^000000, Kiehl's bodyguard.	^3355FFKaiser^000000、Kiehlの護衛でしょう。
+questions soon enough.	じきに質問にも答えよう。
+It's you. So how can	あなたでしたか。それで、
+About ^3355FFAllysia^000000...	^3355FFAllysia^000000について……
+apperance on her.	彼女に姿を現したのです。
+to get revenge on Rosimier, so	Rosimierへの復讐のために、
+Rekenber Corporation!	Rekenber Corporationだ！
+were friends... Though,	友人でした……もっとも、
+that I might have	私が
+the truth. You are correct.	真実です。その通りです。
+Rosimiers fell, but I wasn't	Rosimier家は滅びましたが、私は
+Aside from that	それはそうと、
+her, if only he didn't drive	彼が追い詰めさえしなければ、彼女は
+commit suicide. Take a good	自ら命を絶ったのです。よく見ておきなさい。
+an experimental, and unstable,	実験的で不安定な
+form of the Condensed Magic	Condensed Magicの
+So were you able	それで、
+to retrieve Allysia's	Allysiaの
+Please, retrieve Allysia's Ring	どうか、Allysiaの指輪を
+from Kiehl's heart!	Kiehlの心から取り戻してください！
+Scrolls were 100,000 times	Scrollは通常の10万倍も
+more powerful than ordinary	強力で、普通の
+human-like emotion, but their	人間のような感情を持っていますが、
+years because they were	年もの間、それらは
+make from imitation Ymir Heart	Ymir Heartの模造品から作られ、
+just like ordinary humans.	普通の人間と同じように
+critical errors, and can be	致命的な欠陥があり、
+cheaply mass processed.	安く大量に加工できる。
+government. We're investigating	政府の者だ。我々は調査している。
+abnormal activity between Kiel	Kielの間の異常な動きを
+with Kiel Hyre in person. You	Kiel Hyre本人と。あなたは
+with here. I'll tell you what	ここにいる者とだ。話しておこう、
+Kiel Hyre. CEO of the	Kiel Hyre。
+Kiel Hyre Foundation,	Kiel Hyre Foundationの理事長で、
+as a small Einbroch store whose	Einbrochの小さな店だった
+Rekenber Corperation offered	Rekenber Corperationが提案してきた
+a merger with the Kiel Hyre	Kiel Hyreとの合併を
+sure why they wanted Kiel	なぜ特にKiel
+Hyre in particular to repair	Hyreに修理を頼んだのかは
+with his secretary, Allysia.	秘書のAllysiaと一緒に。
+secretary, Allysia. He...	秘書のAllysia。彼は……
+excuse of conducting research.	研究という名目で。
+There's an old lady in	Junoに、ある女性を
+Juno that knew a woman	知っているおばあさんが
+then I think you should talk	それなら、話を聞いてみるといいと思います。
+to the ^3355FFfisherman that lives^000000	^3355FFに住んでいる漁師^000000に
+First Box	First Box
+Second Box	Second Box
+^3355FFthree drawers.^000000	^3355FF引き出しが3つある。^000000
+First Drawer	First Drawer
+Second Drawer	Second Drawer
+Third Drawer	Third Drawer
+^3355FFThe first drawer is locked.^000000	^3355FF1番目の引き出しには鍵がかかっている。^000000
+^3355FFThere is a letter inside^000000	^3355FF中には手紙が入っていた。^000000
+^3355FFwas sent by a person^000000	^3355FFある人物から送られたもので、^000000
+^3355FFwith the initials, K.H.,^000000	^3355FF差出人のイニシャルはK.H.だ。^000000
+specially manufactured by	特別に製造された
+but you break one of your	だが、あなたは
+Solid Iron Pieces.^000000	Solid Iron Piece。^000000
+to Juno...since there are various convenience travelling	さまざまな便利な移動手段があるからな。
+was sent to the holy place	聖なる地へ送られた
+ by will of the Valkyrie.	 Valkyrieの意思によって。
+For some reason, I can vividly recall what Thor told me about his weapon, Mjolnir. Mjolnir is a Dwarven masterpiece.	なぜか、Thorが語ってくれた彼の武器Mjolnirのことを鮮明に思い出す。Mjolnirはドワーフの傑作だ。
+Thor told me that Dwarves are extremely talented artisans, and their works are supreme. So as I was thinking about my dream, I remembered...	Thorによれば、ドワーフは非常に優れた職人で、その作品は至高なのだという。夢のことを考えていて、思い出したのだ。
+The reason this mountain is	この山が
+called Mount Mjolnir is because	Mount Mjolnirと呼ばれる理由は、
+And I am going to tell you	そして、これから話そう。
+the reason why this mountain has been called	この山がそう呼ばれている理由を。
+as Mountain Mjolnir... during the battle against demons	Mountain Mjolnirと……悪魔との戦いの最中に
+the earth using Mjolnir. Because of the impact,	Mjolnirで大地を打った。その衝撃で、
+the ground around the spot rose high	その場所の周りの地面が高く隆起し、
+Perhaps an ambitious dwarf could forge	野心あるドワーフなら、
+a treasure is similar to Mjolnir.	Mjolnirに似た宝を鍛えられるかもしれない。
+But it will not happen to be exactly the same as the original Mjolnir.	だが、元のMjolnirと全く同じものにはならないだろう。
+The original one cannot be held by a human being	元のものは、人間には持てないのだ。
+I want to compete	もっと強い相手と
+and fight with stronger	競い合い、戦いたい。
+tears of sacrifice. We must	犠牲の涙を。それまで
+wait until then.	待たなければならない。
+Okay, let me give you the mandatory	では、必須の
+is destroyed, any ^FF0000Cards^000000	破壊された場合、^FF0000カード^000000は
+You forgot to	忘れていたな。
+^3355FF*Clang Clang!*^000000	^3355FF*カンカン！*^000000
+Great! Which one should I	よし！どれから
+upgrade first, huh?	強化しようかな？
+^ff0000a monster card^000000!	^ff0000モンスターカード^000000！
+^ff0000Your weapon will be just gone^000000, do you understand?	^ff0000武器が消えてなくなってしまいます^000000が、よろしいですね？
+It's always a pleasure to engage	お相手できて
+I'll be more then glad,	喜んで
+if you wear the Red Ribbon.	Red Ribbonを身につけていればね。
+^FF0000So,	^FF0000だから、
+It is a symbol of	それは
+the fame and strength of an Orc Hero... Just like you humans.	Orc Heroの名声と強さの証だ……お前たち人間と同じようにな。
+only 20,000,000 Renown	残りは20,000,000 Renownの
+Detective Caps left!	Detective Capだけです！
+Now, if you have only	さて、もし
+1 Bucket Hat, we can begin.	Bucket Hatを1個お持ちなら、始められます。
+Now I can make your	これで、あなたの
+Baby Pacifier. Let's see	Baby Pacifierを作れます。では
+I was begging for it, but	ねだったのですが、
+Royal Jelly is too expensive	Royal Jellyは高すぎて
+Oh, would it be alright	あの、よろしければ
+if I have this Royal Jelly?	このRoyal Jellyをいただいてもいいですか？
+You're carrying 1 Black	Black
+Dyestuffs, 1 Frozen Rose,	Dyestuffを1個、Frozen Roseを1個お持ちですね。
+Really? Well, I can sew	本当ですか？それなら、縫い上げて
+together a ^0000FFRed Bonnet^000000.	^0000FFRed Bonnet^000000を作れますよ。
+Did you bring everything that	作るのに必要なものは
+you need to make a ^0000FFRed Bonnet^000000?	全部持ってきましたか？ ^0000FFRed Bonnet^000000を。
+Now you've reached the	今やあなたは
+point where even Injustice	Injusticeですら
+hell she is, I'm going	何者だろうと、私は
+to see Zealotus and give	Zealotusに会いに行って
+adventurer, would want to help	冒険者が、手を貸したいと
+out Phendark? Did Zealotus	思うでしょうか？Phendarkを。Zealotusが
+blackmail you or something?	あなたを脅したのですか？
+probably help him	おそらく彼を
+^3131FF369 Dark Crystal Fragments^000000	^3131FF369個のDark Crystal Fragment^000000
+Feeding him all of those	彼にそれだけ
+Dark Crystal Fragments didn't	Dark Crystal Fragmentを与えても
+or my brand name muffler	私のブランド物のマフラーか
+refined by Monsieur Antonio?	Monsieur Antonioが精錬したものですか？
+Perhaps you are in awe	今日はこんな簡単な
+today with making a simple	料理を作るだけなので、
+dish. Okay, ^FF0000I don't teach recipes	拍子抜けかもしれませんね。では、^FF0000レシピは一度しか教えません
+more than once^000000, ^FF0000so make sure	から^000000、^FF0000必ず
+that you write this down^000000. Now	書き留めておいてください^000000。では
+Please bring	持ってきてください
+We can make	作れますよ
+''Honey Grape Juice.''	「Honey Grape Juice」を。
+please bring me	持ってきてください
+Potions in a bain-marie...	Potionを湯せんにして……
+Hurry and bring me the	急いで持ってきてください
+ingredients for Grape Juice	Grape Juiceの材料を
+time like this! Quickly, now!	こんな時に！早く！
+Having trouble finding	見つけるのに
+Grapes? Just pop open	Grapeで困っていますか？開けてみてください
+preparing ingredients	材料を準備して
+for Frog Egg and Squid	Frog EggとSquid
+Boil the Nippers in Yellow	Nipperを、Yellow
+Potion on low heat for about	Potionで弱火で約
+Ah, so you're done	ああ、終わったのですね
+with the Level 1 Cookbook.	Level 1 Cookbookを。
+Egg and Squid Ink soup.	Egg and Squid Inkスープ。
+^4D4DFF1 Yellow Potion^000000 for	^4D4DFFYellow Potion 1個^000000と
+Steamed Crab Nippers.	Steamed Crab Nippers。
+^4D4DFF1 Cooking Oil^000000 for	^4D4DFFCooking Oil 1個^000000と
+Fried Monkey Tails.	Fried Monkey Tails。
+Bundle of Food to Chulsoo.	Chulsooに届けるFoodの包み。
+I just received a	先ほど受け取りました
+Outdoor Cooking Kit - 500z	Outdoor Cooking Kit - 500z
+Home Cooking Kit - 1,000z	Home Cooking Kit - 1,000z
+types of cooking kits,	調理キットの種類は
+although there is a superior	ですが、より優れた
+Professional Cooking Kit that	Professional Cooking Kitもあります
+I know you left Prontera on	あなたがPronteraを出たのは
+bad terms with Sir Charles,	Sir Charlesとの仲がこじれたからでしょう、
+be what I've been missing...	私に足りなかったものなのかもしれない……
+properly learn it. The greatest	きちんと学ぶために。最も偉大な
+it was possible to make things	作れるということを
+like Fried Monkey Tails delicious. But I can't believe that nonsense!	Fried Monkey Tailをおいしく作れるなんて。でも、そんなばかげた話は信じられません！
+Great, you have brought everything	よし、全部持ってきたな
+to make ^FF0000Feather Beret^000000!	^FF0000Feather Beret^000000を作るためのものを！
+In the meantime, I am going to prepare	その間に、私は準備をしておこう
+the work by using these Log and Elastic Band.	このLogとElastic Bandを使って作業を
+to make a %s. Excellent.	%sを作るために。素晴らしい。
+^FF0000Yellow, Green, and Red colors^000000.	^FF0000Yellow、Green、Redの色^000000。
+was worried about that no one	誰も私の
+would be able to handle my ^ff0000Butcher^000000	^ff0000Butcher^000000を扱えないのではと
+for it. Also, you need to obtain	心配していた。それと、手に入れる必要がある
+permission to use the Butcher from	Butcherを使う許可を
+Butcher. You can use it once	Butcher。一度
+you've paid me 100000 zeny.	100000 zenyを払えば使えるようになる。
+Since it's really hard to find	なかなか見つからないので
+make those rods......	あの棒を作るには……
+But first, you'll need to talk	だがその前に、話を
+Heheh... This is the newest	へへへ……これは最新の
+development by Einbroch Firearms	Einbroch Firearmsによる開発品
+Look out for this really shady Merchant that hangs out behind	とても怪しいMerchantに気をつけろ。裏にたむろしている
+the Pub in Geffen.	Geffenの酒場のな。
+Um, have you ever	ええと、あなたは
+tasted Comodo cheese?	Comodoのチーズを食べたことがありますか？
+the information we have?	私たちが持っている情報を？
+experience they already have.	すでに持っている経験を。
+while I'm making it.	私が作っている間に。
+gets BBQ'ed and dies.	BBQにされて死ぬ。
+lose the instructions...	説明書をなくして……
+Guild.	ギルド。
+-^ff0000a skill that decreases^000000-	-^ff0000減らすスキル^000000-
+-^ff0000zeny required for Mammonite by 10%^000000-	-^ff0000Mammoniteに必要なZenyを10%^000000-
+The zeny used in	使うZenyは
+Mammonite can be saved while	Mammoniteの際に節約できます
+a trick skill that uses counterfeit	偽物のZenyを使う
+zeny for your Mammonite	Mammoniteの小細工スキル
+I will give to you is called	あなたに授けるのは
+-^ff0000 Greed^000000- but	-^ff0000Greed^000000-というものだが
+You need to have at least 40	まずはハンターとして
+levels as a hunter first.	少なくとも40レベルは必要だ。
+Ah, you want to learn about	ああ、もう一度学びたいのか
+Charge Attack again? Alright, then	Charge Attackを？よし、では
+...The Candy cane and Witherless Rose	……持ってきたCandy caneとWitherless Roseを
+you brought, can you please	お願いできますか
+in the world...	世界で……
+Those eyes... Ah, you must have	その目……ああ、きっと
+Ah, keep it a secret that	ああ、秘密にしておいてくれ
+I taught you Ki Translation	私がKi Translationを教えたことは
+thrown your desire for things aside.	欲望を捨て去った。
+this world.	この世界。
+keeping to...	守り続ける……
+though.	だが。
+but if you cannot train your body	だが、もし体を鍛えられないなら
+to use Ki Translation first,	まずKi Translationを使うために、
+He refuses to teach.	彼は教えることを拒んでいる。
+pass the test, the skill is useless	試験に合格しても、スキルは役に立たない
+without Ki Translation...	Ki Translationがなければ……
+but he refuses to pass the skill	だが彼はスキルを伝えることを拒んでいる
+of Ki Translation to others.	Ki Translationを他人に。
+In order for me to teach you First Aid you need to have at least a^0000ff Job Level of 3^000000.	First Aidを教えるには、少なくとも^0000ffジョブレベル3^000000が必要だ。
+Where the heck is	いったいどこにあるんだ、
+my Master Science	私のMaster Scienceは
+^3151FFIt looks like it's time	^3151FFそろそろ
+to get 1 Blue Gemstone,	Blue Gemstoneを1個手に入れて、
+Emveretarcon to basically	Emveretarconで全体を
+hold everything together.^000000	しっかり固定する時のようだ。^000000
+^3355FFThe support frame	^3355FF支持フレームの
+fixing this part	この部分を直すのが
+is a top priority.^000000	最優先だ。^000000
+^3355FFThe frame has been	^3355FFフレームは
+reinforced with wood.^000000	木材で補強された。^000000
+^3355FFIt looks like the gate's	^3355FF門全体の耐久力を
+overall endurance needs to	何かで
+be reinforced with something.^000000	補強する必要がありそうだ。^000000
+^3355FFYou tried using wood	^3355FF門を補強するために
+to reinforce the gate.^000000	木材を使ってみた。^000000
+^3355FFYou tried using steel	^3355FF鋼鉄を使ってみたが、
+it's not working well at all.	まったくうまくいっていない。
+^3355FFYou hammered the	^3355FFOrideconを
+oridecon: it looks	叩いて加工した。
+like this will work.^000000	これならうまくいきそうだ。^000000
+^3355FFThe damage to the gate	^3355FF門の損傷部分には
+cracks. You'll have to	亀裂が入っている。何とかして
+weld them solid somehow.^000000	溶接でふさぐ必要がある。^000000
+^3355FFYou used steel to weld	^3355FF鋼鉄を使ってすべての
+all the cracks: the gate is	亀裂を溶接した。門は
+is starting to look more solid.^000000	より頑丈に見えてきた。^000000
+^3355FFNow you need to make	^3355FF次は、門が
+sure that the gate is held	しっかりと一つに
+together pretty solidly.^000000	固定されているか確認しよう。^000000
+^3355FFYou successfully used	^3355FFEmveretarconを使って
+the emveretarcon to repair	門の損傷の大部分を
+much of the gate's damage.^000000	修復することに成功した。^000000
+^3355FFWell, it looks like	^3355FFどうやら、
+you're just about done	門の修理は
+with repairing the gate.^000000	ほぼ終わったようだ。^000000
+^3355FFUnfortunately, the Fortress	^3355FF残念ながら、砦の門は
+Gate can't be reconstructed:	再建できない。
+the Emperium is no longer here.^000000	Emperiumはもうここにないのだ。^000000
+^3355FFThe Fortress Gate has	^3355FF砦の門の修理に
+been successfully repaired!^000000	成功した！^000000
+^3355FFThe wall has been breached,	^3355FF壁が破られてしまった。
+You lost some of your	修理用の資材を
+repair resources...^000000	いくつか失った……^000000
+^3355FFYou can't attempt to repair	^3355FF必要な材料がすべて
+the Fortress Gate if you don't	そろっていなければ、砦の門の
+have all the needed materials.^000000	修理はできない。^000000
+pass to the other side.	向こう側へ通り抜けられる。
+^3355FF*Rummage rummage*	^3355FFゴソゴソ……
+^3355FFIt is impossible to	^3355FFGuardianを
+rebuild the Guardian	再建することは
+the Emperium Center?^000000	Emperiumの中心部では不可能だ。^000000
+in your Kafra Storage?	Kafra倉庫にありますか？
+enemies can even enter.	敵が入ることさえできます。
+The stones are located in	石は
+^4D4DFFGate Houses^000000 which must be	^4D4DFF門の詰所^000000にあり、それを
+from reaching the Emperium.	Emperiumに近づけないようにするためです。
+been destroyed can be revived	破壊されたものは復活させることが
+me the order. I can also report^FFFFFF ^000000 the status of the Guardian Stones.	私に命じてください。^FFFFFF ^000000Guardian Stoneの状況もご報告できます。
+^4D4DFFFortress Gates^000000 are the second ^FFFFFF ^000000 line of guild stronghold defense,	^4D4DFF砦の門^000000はギルド砦防衛の第二の^FFFFFF ^000000防衛線であり、
+destroyed Fortress Gates.	破壊された砦の門を。
+Many flags link directly to	多くの旗が直接
+the flag near the Emperium.	Emperiumの近くの旗につながっています。
+You must pay ^FF0000%s^000000	^FF0000%s^000000を支払う必要があります
+more zeny to make a second	Zenyを追加で支払えば、2回目の投資ができます。
+defense will enhance the	防衛への投資は、
+You can invest in defense	防衛への投資は
+once per day, but if you pay	1日1回ですが、
+more zeny, you can invest	Zenyを追加で支払えば、
+Our contract will expire	契約は1か月で
+after one month, so we must	切れますので、
+I'm sorry, but the Pushcart	申し訳ありませんが、Pushcartの
+rental service can only be	レンタルサービスは
+used by Merchant, Blacksmith,	Merchant、Blacksmith、
+rented a Pushcart.	Pushcartを借りた方のみご利用いただけます。
+The Pushcart rental fee	Pushcartのレンタル料は
+exclusively contracted	専属契約を結んでいます。
+^FF0000%s^000000 Guild.	^FF0000%s^000000ギルド。
+Once you make up your	覚悟を決めたら、
+focus on finishing it, 'kay?	それを終わらせることに集中してくれよ？
+^3355FFYou take out your	^3355FFあなたは
+Crest Piece and place	Crest Pieceを取り出して、
+Portal to the other side is	向こう側へのPortalが
+activated. You then retrieve	作動した。その後、
+your Crest Piece.^000000	Crest Pieceを回収した。^000000
+Well, I hope	まあ、
+Einbroch was originally	Einbrochはもともと
+Then why are you here?	では、なぜここにいるのですか？
+[Megass]	[Megass]
+Red Switch	Red Switch
+Blue Switch	Blue Switch
+Yellow Switch	Yellow Switch
+Green Switch	Green Switch
+to get away from here.	ここから逃げ出すために。
+^333333*Cough Cough*	^333333ゴホゴホ……
+notebooks lying on	ノートが
+this bookshelf.^000000	この本棚に置かれている。^000000
+Would you like a couple?	いくつかいかがですか？
+cooking tools.	調理器具。
+I... am a strict pacifist~	私は……厳格な平和主義者なんだ～
+they belong to Nightmares,	それらはNightmareのもので、
+dressing up in Fabric and	Fabricで着飾って
+Thanks a bundle, pal.	ほんとに助かったよ、相棒。
+system development employees.	システム開発担当の従業員たち。
+The ^3131FFBall Room^000000, where	^3131FF舞踏会場^000000では、
+various official events are	さまざまな公式行事が
+You... n-need.... 10 Green	あんた……ひ、必要……なのは……Green
+Stone, seek out a man named	Stoneを手に入れるには、
+^3355FFNigirboran^000000. He will judge	^3355FFNigirboran^000000という男を訪ねなさい。彼が見極めるでしょう。
+whether you are worthy	あなたが
+of the Comodo Cheese...	Comodo Cheeseにふさわしいかどうかを……
+Now, you should be	では、
+able to find Nigiroban	Nigirobanを見つけられるはずです
+but I do know that you'll need	ただ、必要になるものは分かっています。
+the ^3355FFAwakening Stone^000000, the ^3355FFBook^000000	^3355FFAwakening Stone^000000、^3355FFBook^000000
+^3355FFof the Lamb^000000 and the ^3355FFSlate of^000000	^3355FFof the Lamb^000000、そして^3355FFSlate of^000000
+Let's see... After you	ええと……Hullarisと
+speak to Hullaris, you	話したあとは、
+should go to Al De Baran	Al De Baranへ行って
+and find someone named	ある人物を探しなさい。
+^3355FFMeteurengut^000000 to learn about	^3355FFMeteurengut^000000という人物に会って、詳しく聞くのです。
+I finally created the ^0000FFpoison	ついに^0000FF毒を
+he wished to create^000000!	作り出す方法を完成させたぞ^000000！
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom categorized by dungeon, to help our readers find them easily.	当図書館のモンスター図鑑には、Rune-Midgart王国に生息するすべてのモンスターがダンジョン別に分類されており、読者の皆様が簡単に探せるようになっています。
+The other library across the street also has Monster Encyclopedias.	向かいにあるもう一つの図書館にも、Monster Encyclopediaがありますよ。
+I need to take these to Juno	これをJunoまで持っていかないと
+from the Prontera Library	Prontera図書館から
+I borrowed some money	私はお金を借りたんです
+from this loan shark	Albertaにいる
+named ^0000FFBelder^000000 in Alberta.	^0000FFBelder^000000という高利貸しから。
+according to the ^FF00003 Centrifuge	^FF00003 Centrifugeの
+Wavelength Theory^000000. Now,	Wavelength Theory^000000に従って。さて、
+the joint until you hear	カチッと音がするまで
+a ^0000FFclick^000000. You'll break it	関節を^0000FFひねってください^000000。折れてしまいますよ
+a guess on whether the total	合計が
+^0000FFEven^000000. Afterwards, the coin	^0000FF偶数^000000になるか予想します。その後、コインを
+^0000FF1 Matchstick^000000,	^0000FF1 Matchstick^000000、
+^0000FF2 Alcohol^000000, and	^0000FF2 Alcohol^000000、
+I'll drag you over to the	お前を引きずって
+Prontera Knightage or the	Prontera騎士団か
+I can find the Z Gang.	Z Gangを見つけられる。
+get this report over	この報告書を片付けて
+the agent in Geffen?	Geffenにいる工作員に？
+^3355FFYou received a	^3355FFきつく折りたたまれた
+tightly folded note.^000000	メモを受け取った。^000000
+Where's that	あの
+Green Herb?	Green Herbはどこだ？
+the alcohol, did you?	アルコールは持ってきてないだろうな？
+Make sure to take	必ず持っていってくださいね
+^3355FFYou received a note that	^3355FFいたずら書きの中に
+through doodles.^000000	紛れたメモを受け取った。^000000
+It doesn't feel any different	見た目は
+from a Red Potion, but it	Red Potionと変わらないが、
+with Ghalstein until this	この件が終わるまでGhalsteinと
+Please go meet with ^3131FFthe Marine Sphere Bottle manufacturer^000000,	^3131FFMarine Sphere Bottleの製造者^000000のところへ行って、
+and purchase some Marine Sphere Bottles.	Marine Sphere Bottleを買ってきてください。
+You won't get in trouble	面倒なことには
+if I can find the jewel and	宝石が見つかれば
+50,000z - 1 Lottery Ticket	50,000z - Lottery Ticket 1枚
+100,000z - 2 Lottery Ticket	100,000z - Lottery Ticket 2枚
+150,000z - 3 Lottery Ticket	150,000z - Lottery Ticket 3枚
+than five minutes to make	作れると聞いています。
+the key, so I can get it done	鍵も作れるので、すぐに
+in the market street, and	市場通りで
+bring him a Yellow Potion.^000000	Yellow Potionを持っていってやれ。^000000
+store some of your items	先にKafra倉庫に
+in Kafra Storage first?	荷物を預けませんか？
+10 Zargon.	10 Zargon。
+It seems that there are	どうやら
+the perfect thing	ぴったりのものを
+mother might ^FF0000hate^000000 me!	母に^FF0000嫌われ^000000てしまうかも！
+A man should wear nice	男性たるもの、大切な場では
+That's great news!	それは素晴らしい知らせだ！
+^3355FFIn her excitement,	^3355FF彼女は興奮のあまり、
+Fayruz begins to	Fayruzは
+the chance to answer her.^000000	答える暇もなく話し始めた。^000000
+Now if you'll excuse	それでは、失礼します。
+your help, %s.	%sさん、ご協力に感謝します。
+^8B6914Scholars are certain	^8B6914学者たちは確信している
+that the Juperos civilization	Juperos文明が
+ground, but it is now buried	かつては地上にあったが、今では
+beneath the El Mes Plateau.	El Mes台地の下に埋もれていると。
+ruin are still nebulous...^000000	廃墟の謎は、いまだ多く残されている……^000000
+^8B6914There is much speculation	^8B6914Juperosが滅びた理由については
+about the reasons for Jupero's	多くの憶測があるが、
+downfall, but any documentation	記録はすべて
+^8B6914In spite of this lack	^8B6914実証的で確かな資料が
+of empirical or concrete	乏しいにもかかわらず、
+Juperos, our modern world	Juperos、我々の現代は
+^8B6914Juperos was built over	^8B6914Juperosは平和な時代の
+an era of peace just after	幕開けの直後に
+of the eastern field.	東のフィールドにある。
+::You can become a member	::あなたはEden Groupの
+::of the Eden Group	::メンバーになれます
+::you will get an	::すると
+::"^006400Eden Group Mark^000000".	::「^006400Eden Group Mark^000000」がもらえます。
+:: You cannot proceed in	:: 先へは進めません
+:: ^0000FF%s Hunting^000000.	:: ^0000FF%s討伐^000000。
+:: about the mission	:: ミッションについて
+:: ^0000FF%s Hunting^000000	:: ^0000FF%s討伐^000000
+You just finished a request. Adventure is important but taking a rest is important too. There will always be a request waiting for.	依頼を一つ達成したところですね。冒険も大切ですが、休むことも大切です。依頼はいつでも待っていますから。
+Please clear ^FF000030 Snowier^000000 on the second floor of Ice dungeon.	Ice Dungeonの2階にいる^FF000030匹のSnowier^000000を倒してください。
+What kind of Magic Book do you want?	どんなMagic Bookをご希望ですか？
+You already have that Magic Book. You can't borrow a new book until you return the current one.	そのMagic Bookはすでにお持ちです。今お持ちの本を返却するまで、新しい本は借りられません。
+^0000FF1 Slotted Hat^000000	^0000FFSlotted Hat 1個^000000
+^0000FF1 Slotted Cap^000000	^0000FFSlotted Cap 1個^000000
+'Tur-tle	「タ・ー・トル
+Is-land.'	ア・イ・ランド」
+He said it is good	あの人が言うには
+with Red Potion soup.	Red Potionのスープが合うそうだ。
+strangers anymore!	もう見知らぬ人じゃないよ！
+of footprints that heads	足跡が
+towards the ^5C3317East^3355FF.^000000	^5C3317東^3355FFへ向かっている。^000000
+best for preparing	作るのに
+Tom Yum Goong for you?	Tom Yum Goongには何が一番でしょう？
+Ah, you wanna know	ああ、知りたいんですね
+where ^3131FFMali the Spicy^000000 is?	^3131FFMali the Spicy^000000の居場所を？
+The freshest Shrimp that	新鮮なShrimpは
+I've been looking for! Well done~	探していたものです！よくやりました～
+Make sure you ask	必ず
+Mr. Thongpool to give	Thongpoolさんに頼んで
+while you're taking a rest.	休んでいる間に。
+What did you	何を
+My customers never get tired of	私のお客さんは
+the taste of my Tom Yum Goong!	Tom Yum Goongの味に飽きることがありません！
+But the fantastic taste	でも、あの素晴らしい味の
+of Tom Yum Goong	Tom Yum Goongは
+I hope you will enjoy	楽しんでいただけると
+your Tom Yum Goong~	嬉しいです、Tom Yum Goong～
+now that I think about it, I don't	今思えば、私は
+know how much Tom Yum Goong	Tom Yum Goongがどれほど
+then our comrades that died	それなら、死んでいった仲間たちが
+to help ^FF0000banish that witch^000000 would	^FF0000あの魔女を退治する^000000のに協力してくれるなら、
+barbeque, but I understand	バーベキューだが、分かってはいる
+that he has to protect Comodo.	彼はComodoを守らなければならないのだと。
+guy knows more about the	あの男は、
+cave that Comodo was built	Comodoが建てられた洞窟について
+Some of that legendary	あの伝説の
+^3355FFComodo Cheese^000000 that I heard	^3355FFComodo Cheese^000000のことを聞いたんだ
+the Village Chief here, and	ここの村長に、そして
+they brought me here to	彼らは私をここへ連れてきて、
+Comodo was so that I could	Comodoを作ったのは、私が
+I didn't even know our Chief	うちの村長に
+had friends outside of Comodo.	Comodoの外に友達がいたなんて知らなかった。
+there are many fascinating	魅力的な事実が
+facts about Comodo. Can	Comodoにはたくさんあります。
+clearing out this huge, open	この広大で開けた
+area, the Comodo Cave.	エリア、Comodo Caveを片付けて。
+I saw him, he was in the	彼を見かけたよ。
+Comodo Bar, so you can	Comodo Barにいたから、
+Well, I like to think of	まあ、私は
+Comodo as unique. What's	Comodoを唯一無二の場所だと思っているんだ。どうだい？
+already told you about the	もう話してくれたんだろう？
+man in the Comodo Bar, yes?	Comodo Barの男のことを。
+He keeps insisting	彼は言い張っているんだ、
+village of excitement and	興奮と
+leisure, Comodo was once	安らぎの村、Comodoはかつて
+through his leadership that	彼の指導力によって
+Comodo grew into a thriving	Comodoは繁栄する
+areas of the Comodo region.	Comodo地方の各地を。
+There's much to do	やることはたくさんあるよ、
+in this city of Comodo,	このComodoの街には、
+over there? All he does	あそこの男は？
+is talk about Comodo Cheese,	Comodo Cheeseの話ばかりだ、
+Damn it! I know for a fact	くそっ！ 確かに知っているんだ、
+that the idea of Comodo even	Comodoという発想すら
+Can he talk about anything else	他の話はできないのか、
+aside from Comodo Cheese?	Comodo Cheese以外の。
+just because I've never seen	見たことがないからといって、
+Comodo Cheese doesn't mean	Comodo Cheeseが存在しないとは限らないだろう。
+I hear that the Dance	聞いたところによると、Dance
+Academy only accepts female	Academyは女性の
+Archers to become prospective	Archerだけを、見習いとして
+show my lucky bottle cap	私のラッキー王冠をお見せして、
+to Manzi, okay? You can find	Manziに渡してね。
+him inside Comodo's Casino~	彼はComodoのCasinoの中にいるわ～
+^3355FFYou give Manzi the	^3355FFあなたはManziに、
+lucky bottle cap that you	あなたが持っているラッキー王冠を
+you? Well, you better train	あなたは？ なら、しっかり鍛えておくことね。
+until you can pass it. Otherwise, eating Comodo Cheese could	合格できるようになるまで。そうしないと、Comodo Cheeseを食べたら
+mean your death, you know.	命を落とすことになるわよ。
+with it. I've got faith in you~	頑張って。あなたを信じているわ～
+^3355FFYou present the token that	^3355FFあなたは、
+signifies that you passed	Nigirboranの試験に合格した証である
+Nigirboran's test to Hullaris.^000000	トークンをHullarisに差し出した。^000000
+Ah, I was right after all.	ああ、やはり思った通りだ。
+I'm glad to see that you've	あなたが
+eating Comodo Cheese is	Comodo Cheeseを食べるのは、
+a rare and coveted honor!	稀少で誰もが憧れる名誉なのだ！
+^3355FFHullaris carefully	^3355FFHullarisは
+each and every morsel...	ひと口ひと口を丁寧に味わった……
+It's sublimely delicious!^000000	至高のおいしさだ！^000000
+^3355FFAfter you finish eating the	^3355FFComodo Cheeseを食べ終えると、
+quiet confidence of being able	何でも成し遂げられるという
+to accomplish anything.^000000	静かな自信が湧いてきた。^000000
+training. If you were to eat	修行だ。もし今、
+the Comodo Cheese now...	Comodo Cheeseを食べたら……
+seem well trained. I think you	よく鍛えられているようだ。あなたは
+can eat the Comodo Cheese	Comodo Cheeseを食べても大丈夫だと思う。
+immediately faint from	すぐに気絶してしまうだろう。
+are far too weak to	あなたは弱すぎて、
+handle the Comodo Cheese	Comodo Cheeseには耐えられない。
+you'll find a man named	そこにいる男は、
+^3355FFMeteurengut^000000. He should be	^3355FFMeteurengut^000000という名前だ。彼なら
+let me take them now and	今すぐ私が預かって、
+begin work on the Book of	Book of the Lambの
+you can take your time...	ゆっくりで構わないわ……
+look for a ^3355FFScale Shell^000000	^3355FFScale Shell^000000を探して
+of the Lamb isn't much use...	Lambだけでは、あまり役に立たない……
+If you want me to	私に頼みたいなら、
+the Lamb, you need	Lambを、必要なのは
+^3355FF1 Shining Scale^000000. There's	^3355FFShining Scale 1個^000000だ。
+Oh, right. I asked you to	ああ、そうだった。
+bring me a Stinky Scale.	Stinky Scaleを持ってくるように頼んだのだったな。
+^3355FFZaka completes	^3355FFZakaは
+the creation of the	作り上げた。
+Alright, you've eaten of the	よし、お前は
+Awakening Stone, obtained the	Awakening Stoneを手に入れ、
+Slate of Muriniel, and now have	Slate of Murinielも手に入れ、
+Only a truly great adventurer	真に偉大な冒険者だけが、
+can release these doomed^FFFFFF ^000000 swords and actually wield them...	この呪われた^FFFFFF ^000000剣を解き放ち、使いこなせるのだ……
+To a man like me, the	私のような男には、
+Awakening Stone are unmistakable. ^FFFFFF ^000000	Awakening Stoneの気配は間違えようがない。^FFFFFF ^000000
+Yeah, alright. You seem to	ああ、いいだろう。
+Awakening Stone, Book of the^FFFFFF ^000000 Lamb, and the Slate of Muriniel.	Awakening Stone、Book of the^FFFFFF ^000000 Lamb、そしてSlate of Muriniel。
+you don't strike me as crazy	お前は狂っているようには
+at all. Alright, we're done here. Take this Stamp of Muriniel:	見えないな。よし、これで終わりだ。このStamp of Murinielを受け取れ。
+it's the official qualification	これは公式の資格を示す
+token to own a doomed sword.	呪われた剣を所有するための証だ。
+^3355FFYou receive the	^3355FFあなたは
+Stamp of Muriniel.^000000	Stamp of Murinielを受け取った。^000000
+Mysteltainn, Executioner,	Mysteltainn、Executioner、
+and Ogretooth... These are	そしてOgretooth……これらは
+of the Witch even happened...	魔女の一件が起きる前のことだ……
+out those that are worthy of,^FFFFFF ^000000 well, I don't know if I can say...	相応しい者を選び出す、^FFFFFF ^000000まあ、言ってよいのかは分からないが……
+in helping others.	人助けにも。
+exercise too.	運動にもなります。
+can produce different results.	異なる結果を生むこともあります。
+didn't you?	そうでしょう？
+Talk to him about the Vending Machine	Vending Machineについて彼に話を
+Items in the Vending Machine	Vending Machineの中の
+probably wondering why	不思議に思っているでしょう、
+a Knight like me is in a	私のようなKnightが
+According to an employee of Rekenber Corporation,	Rekenber Corporationの社員によると、
+which has been leading Einbech's mining business,	Einbechの鉱業を牽引してきた
+Waaaaah!	わあああ！
+^660000While trying to remember what happened, you encounter a woman who passes by you. You instinctively reach for her shoulder to get her attention.^000000	^660000記憶をたどろうとしていると、通りかかった女性に出会った。思わず彼女の肩に手を伸ばして呼び止めようとする。^000000
+Hey, where am I...?	ねえ、ここはどこ……？
+^660000Surprisingly, your arm passed through her body.^000000	^660000驚いたことに、あなたの腕は彼女の体をすり抜けた。^000000
+the end came...	終わりが来た……
+without me. *Cries*	私がいないまま。*泣*
+in your adventures.	あなたの冒険で。
+When I saw a Pretty Flower blooming in the abandoned Garden, I realized It was my friend which shared my fate.	荒れ果てたGardenに咲くPretty Flowerを見たとき、私と同じ運命を背負った友だと気づいたの。
+Although it is a Common and Normal Flower to others, she gave me the reason to study again. I could achieve my goals because of her.	他の人にはありふれた普通の花でも、彼女は私にもう一度学ぶ理由をくれた。彼女のおかげで目標を達成できたの。
+find out the truth of the past, but it definitely won't be easy.	過去の真実を突き止めるのは、決して簡単ではないでしょう。
+new material to study.	新しい研究材料。
+you were supposed to deliver.	あなたが届けるはずだった。
+I work in the Rekenber Historical Research as its 1st scholar. We	私はRekenber Historical Researchで第1学者として働いています。私たちは
+recently finished our project on the Schwaltzvalt Republic.	最近、Schwaltzvalt Republicに関するプロジェクトを終えました。
+one praising the 7 who	7人を称える者の
+founded the Rune-Midgarts	Rune-Midgartsを
+Right now, I'm spending	今は、
+time in Morroc to visit the	Morrocを訪れるために時間を過ごしています。
+town's culture and background.	町の文化や背景を
+be at Mount Mjolnir, located	Mount Mjolnirにいるはずだ。
+in the northern region of the	それは北部地域の
+family, I'll finally outshine that Karlomoff! Bwahahahahaha!	一族の一員になれば、ついにあのKarlomoffを出し抜けるぞ！ ブワッハッハッハッハ！
+^333333(Drat, she didn't give me	^333333（ちぇっ、教えてもらえなかったな……
+Oh well, I guess I better head	仕方ない、
+back to the priests...)^000000	司祭たちのところへ戻るか……）^000000
+to complete my research.	研究を完成させるためだ。
+Would you please find my	私の
+find him in the ancient ruins	古代の遺跡で
+in Mount Mjolnir, north in the	Mount Mjolnirの北にある
+was a connection between	つながりがあったのだ。
+the song that Kaanu has been	Kaanuが歌い続けている歌と、
+singing and Jormungand's curse.	Jormungandの呪いとの間に。
+even if it was related to	たとえそれが
+the Jormungand curse.	Jormungandの呪いに関係していたとしても。
+I better head back	急いで
+to Prontera Church	Prontera Churchに戻り、
+and let Father Bamph	Father Bamphに
+know about this information.)^000000	この情報を伝えなければ）^000000
+return to Prontera Church.	Prontera Churchに戻ってください。
+after the exorcism failed...	悪魔祓いが失敗した後……
+Please visit Bonnie	Bonnieを訪ねて
+Imbullea in Mount Mjolnir	Mount MjolnirのImbulleaで
+to see if you can learn more	詳しい話が聞けるか確かめてください。
+happened after the attempted exorcism of the Jormungand curse.	悪魔祓いの失敗後に何があったのか。Jormungandの呪いを祓おうとした後のことです。
+Ah, have you spoken	ああ、もう話は
+about, including the discovery	聞きましたか？ 発見された
+of a fragment of Red Gemstone	Red Gemstoneの欠片のことも含めて、
+in the secret ceremonial grounds. 	秘密の儀式場で。 
+grounds. Don't forget that we	儀式場へ持ってきてもらえますか。忘れないでください、
+need^3131FF 1 Yellow Gemstone^000000 and ^3131FF1 Green Potion^000000 to test for poison.	毒を調べるのに^3131FFYellow Gemstoneを1個^000000と^3131FFGreen Potionを1個^000000が必要です。
+I believe that you should	調べるべきだと思います。
+investigate the city of ^9370DBRachel^000000.	^9370DBRachel^000000の街を。
+Is... Is that the mark left	こ、これは……
+behind by Jormungand's curse?	Jormungandの呪いが残した印か？
+note that the mark resembles	その印が似ていることに
+^3355FFYou poured a little bit	^3355FFYellow GemstoneとGreen Potionで作った
+of the solution made from	溶液を、
+a Green Potion and	Green Potionと
+a Yellow Gemstone in	Yellow Gemstoneで
+order to test and confirm	確かめるために。
+on this prince's body have	この王子の体にあった印は
+vanished after you applied	消えてしまった。
+the Green Potion and Yellow	Green PotionとYellow
+Gemstone solution to the skin.^000000	Gemstoneの溶液を肌に塗ったら。^000000
+in Morroc. Go find someone	Morroccにいる。誰か探して
+Did I tell you that you need	必要だと言いましたか？
+^3377FF1 Mr. Smile^000000?	^3377FF1個のMr. Smile^000000ですよ。
+as your sense of honor.	名誉を重んじる心と同じように。
+^3355FFYou join the two stamps together.^000000	^3355FF2枚のスタンプを合わせた。^000000
+^3355FFYou got the	^3355FFを手に入れた。
+Next... Let's talk about	次は……
+the haunting of a Goblin mob...!	Goblinの群れの怪奇について話そう……！
+about the bloody fight at the	あの血みどろの戦いについて、
+haunting of a Goblin mob...	Goblinの群れの怪奇……
+whale's back!?!	クジラの背中で！？
+make a new one.	新しいのを作ってくれ。
+You should do your duty and go find the whale island.	務めを果たして、クジラの島を探しに行くんだ。
+I don't want to hear your terrible 	お前のひどい話は聞きたくない。
+Ok then, who was the first?!	では、最初は誰だった！？
+high quality fish from Veins	Veinsから今朝届いたばかりの
+just this morning.	高級魚ですよ。
+talking at the next table	隣のテーブルで話していることを
+while you're waiting.^000000	待っている間に聞いてみては。^000000
+I really saw it, the greatest	本当に見たんだ、世界一の
+fish in the world! Last time	魚を！ この前
+I went to Veins, I glimpsed	Veinsに行ったとき、
+the Veins Golden Stripe	Veins Golden Stripe
+Stickleback! It's true!	Sticklebackをちらっと見たんだ！ 本当だ！
+doesn't know what's going	何が起きているのか
+on either. The ^32CD32Rune-Midgarts	分からないそうだ。^32CD32Rune-Midgarts
+official^000000 has gone missing too.	の役人^000000も行方不明になっている。
+you'll be able to do so again	また同じようにできるようになります。
+^3311FFin private^000000. You'll definitely	^3311FF人目につかない場所^000000で。きっと
+any unecessary interruptions.	余計な邪魔も入りませんから。
+Maybe I should check	確認してみようかな。
+he's a fisherman^000000	漁師だし^000000
+this place for a while?	しばらくここを？
+I stumbled in a field	フィールドでつまずいて……
+near Comodo... I remember	Comodoの近くだった……
+Four Cursed Jewels?	Four Cursed Jewelsだと？
+I hear that one of them,	そのうちの一つは、
+I'm sure it's one of the Four	間違いなくFour Cursed Jewelsの一つだ。
+Cursed Jewels. You wouldn't	Cursed Jewelsを
+Destruction.	Destruction。
+to look at the emerald, talk	エメラルドを見てもらうには、
+to this scholar in Comodo.	Comodoにいるこの学者に話しなさい。
+So were you able to	それで、
+sell the Unlucky Emerald?	Unlucky Emeraldは売れましたか？
+Why don't you ask my	私の
+scholar friend in Comodo	Comodoにいる学者の友人に
+Why don't you visit my	私の
+scholar friend in Comodo,	Comodoにいる学者の友人を訪ねてみてはどうですか、
+discounted price of just	割引価格のたった
+I hope. Anyway, her name is	いいんだけど。とにかく、彼女の名前は
+pain and all that.	痛みやら何やらで。
+I hear the Rogue Guild	Rogue Guildが
+back together again?	また一つになると聞きました。
+Well, it's a large	ええと、大きな
+warehouse over in Comodo.	倉庫がComodoにあります。
+you'll find anything at all.	何か見つかるとは思えませんが。
+is a large warehouse over	大きな倉庫が
+in Comodo. I doubt you'll	Comodoにあります。見つかるかどうか
+is a large warehouse in	大きな倉庫が
+Comodo where I doubt you'll	Comodoにあって、見つかるかどうか
+also stole the Book of	Book of Forbidden Mysteryも
+Forbidden Mystery from	盗みました。
+We initially believed	最初は、
+that Catfoii was just	Catfoiiはただの
+you! One of the Rogues	あなた！ Rogueの一人が
+dispatched to Comodo found	Comodoに派遣されて
+forgotten what I wanted.	アイテム：絶対に
+can carry the Treasure	Treasureを運べるのは
+You are the new owner	あなたが新しい持ち主です。
+of the Unlucky Emerald.	Unlucky Emeraldの。
+the Unlucky Emerald with you.	Unlucky Emeraldを持ち歩いてください。
+Please find that shaman	Albertaにいるあのシャーマンを探して、
+in Alberta, and ask if he can	彼に頼めるかどうか
+souls before they wreck	魂が人生をめちゃくちゃにする前に、
+havoc on your life!	聞いてみてください！
+saving your very soul.	まさに魂を救うことになるのです。
+world of the living?	生者の世界で？
+some fallen warrior.	倒れた戦士のものだ。
+of the picture.	絵の。
+for the Rogue Guild. You	Rogue Guildのために。お前は
+But I still want to	だが、それでも私は
+reassure the people in	Z Gangが全員閉じ込められたことを、
+with the Z Gang all locked up.	人々を安心させたいのだ。
+that poison, okay?	その毒を治してくれよ、な？
+I meant to say ^0000FFGreen	言い間違えた、^0000FFGreen
+Herb^000000, okay? *Phew~*	いいな？ *ふぅ～*^000000
+Someone's poisoned	誰かが毒に
+biggie. Hey, bring me	大変なんだ。おい、
+a Green Herb, will you?	Green Herbを持ってきてくれないか？
+water, we gotta use	水では足りないから、
+a Counteragent, right?	Counteragentを使わなきゃな？
+be totally good to	きっと万事うまくいく、
+make a Counteragent.	Counteragentを作ろう。
+making the Counteragent...	Counteragentを作っている最中に……
+I was supposed to use this	私は本来これを使うはずだったのに、
+Detrimindexta, not the other	Detrimindextaではなく、もう一方を
+^3355FFAn issue of the	^3355FFDancer誌の
+Dancer magazine,	とある号、
+''Harmonic Lick'' catches	「Harmonic Lick」が
+entertainment magazine,	芸能雑誌、
+''Magnum Break'' catches	「Magnum Break」が
+of the Drawers and obtained	Drawersの
+a ^000000Polygon^3355FF. You're pretty happy	^000000Polygon^3355FFを手に入れた。あなたはとても嬉しくなった
+how stupid they've been	彼らがどれほど愚かだったか
+Maku and Digotz for me.	MakuとDigotzを私のために
+^3355FFPerhaps it would	^3355FFおそらく
+he is searching for.^000000	彼が探しているもの。^000000
+MY LEEEEGS!! OH MY GOD	俺の足がああああ！！なんてことだ
+^3355FFThere's something on	^3355FF床の上に
+the floor, but you can't	何かあるが、
+in your inventory...	インベントリに……
+It's over.	もう終わりだ。
+^3131FFThis is the end!	^3131FFこれで終わりだ！
+This is the end!^000000	これで終わりだ！^000000
+worth picking up.	拾う価値はない。
+^3131FFYou pick up an old	^3131FF古い何かを拾った
+you can't open its clasp to see	留め金が開かず、中を見ることができない
+all of their suffering	彼らの苦しみのすべては
+is tied to the ^FF0000Rekenber	^FF0000Rekenber
+Corporation^000000 and that	Corporation^000000と
+^FF0000Regenschirm Laboratory^000000.	^FF0000Regenschirm Laboratory^000000につながっている。
+scientific research.	科学研究。
+one of our major projects.	我々の主要プロジェクトの一つ。
+to provide more convenient	より便利なものを提供するため、
+a more logical standpoint.	より論理的な観点から。
+to give you an answer.	お答えするために。
+more specific inquiries.	より具体的なお問い合わせ。
+there is ^FF0000something there	^FF0000そこには何か
+know that we've received	私たちが受け取ったことをご承知おきください
+of people from the ^FF0000eastside	^FF0000東側
+slums^000000. We believe they are	スラム^000000の人々から。彼らは
+action, nothing happens.	行動しても何も起こらない。
+Schwartzvalt Republic,	Schwartzvalt Republic、
+in the Kafra Headquarters	Kafra Headquartersの
+in Al De Baran. It is a very	Al De Baranにある。とても
+this, there's a researcher	この件に関して、研究者が
+from Rekenber named	Rekenberの
+work, not only for the	仕事のため、
+sake of the Schwaltzvalt	Schwaltzvaltのためだけでなく
+on all of Rune-Midgard.	Rune-Midgard全体に。
+really deep inside could...	ずっと奥深くにあるものなら……
+about your mission.	任務について。
+sacrifice before we can allow ourselves the luxury of mourning	悲しみに浸る余裕を持てるようになる前に、犠牲を払わねばならない
+agents, almost all of Secret	工作員、Secret Wingのほぼ全員が
+Wing must pull out of the	撤退しなければならない
+ought to look for any files	あらゆるファイルを探すべきだ
+containing any information	あらゆる情報を含む
+regarding ^3355FFRekenber's secret	^3355FFRekenberの秘密に関する
+that Shinokas discovered^000000.	Shinokasが発見したもの^000000を。
+hear hushed whispers	ひそひそ声が聞こえる
+just over the wall.^000000	壁のすぐ向こうから。^000000
+You have 3 minutes to	3分間で
+search the Information Archive.	Information Archiveを調べてください。
+^8C1717It is believed that Kafra's	^8C1717Kafraの
+3rd Security Team has alrady	3rd Security Teamがすでに
+began construction of Einbroch	Einbrochの建設を
+in 927 in order to obtain more	927年に、より多くを得るために
+is about as large as your fist	あなたのこぶしくらいの大きさだ
+might be just the	ちょうどよいかもしれない
+thing that ^000000Ghalstein^3355FF	^000000Ghalstein^3355FFが
+for us! Alright, let me tell you about your first real job. As	頼むぞ！では、最初の本当の仕事について説明しよう。
+really tell him anything.	彼には何も話せない
+to talk to Garins, right?	Garinsと話すんだったよな？
+of my assignment?	私の任務の？
+find him. In fact, I don't	見つけられない。実際、
+think that Garins even works	Garinsがここで働いているのかさえ
+never be too proud to ask for help. He still needs to learn...	助けを求めることを恥じてはいけない。彼はまだ学ぶ必要がある……
+of this laboratory facility.	この研究施設の。
+of some scheduling conflict.	スケジュールの都合で。
+sure you don't know, Lyozien?	本当に知らないのか、Lyozien？
+out for myself. Oh, hey...	自分で確かめるさ。ああ、おい……
+gotta get these packages to	この荷物を届けないと
+Mr. Ahmam. When we arrive	Ahmamさんに。到着したら
+they're definitely bad guys.	間違いなく悪党だ。
+Republic for our next job.	次の仕事のためにRepublicへ。
+Just talk to my brother	私の兄に話してくれ
+worry about it. Thank you for	気にしないでくれ。ありがとう
+probably ripped a little	少し破れて
+that is covering one	覆っている
+please! Bring me a White Potion	お願い！White Potionを持ってきて
+as soon as you can! ^333333*Cough!*^000000	できるだけ早く！^333333*ゴホッ！*^000000
+I-It hurts so much...	い、痛い……
+A White Potion just has	White Potionには
+^3355FFYou find an	^3355FFあなたは
+Old Blue Box deep	Old Blue Boxを奥深くで
+then. I guess I'm just a little	それなら。ただ少し
+jumpy is all. ^333333*Cough, cough~*^000000	神経質になってるだけさ。^333333*ゴホッ、ゴホッ～*^000000
+While I was working for Rekenber,^FFFFFF ^000000 I was working on mass producing	Rekenberで働いていた頃、^FFFFFF ^000000私は大量生産を手がけていた
+imitations of the legendary sword, ''Executioner.'' They wouldn't be	伝説の剣「Executioner」の模造品を。それらは
+I get the feeling that Dono	Donoは
+would never tell Rekenber about	Rekenberには決して話さない気がする
+it. Huh. This isn't a lot of	それを。ふむ。あまり多くはないな
+Red Plant Stem Powder,	Red Plant Stem Powder、
+later than everyone else.	他の誰よりも遅れて。
+him just knows he didn't do it.	彼はやっていないと分かっている。
+^3355FFYou receive a small bag	^3355FF小さな袋を受け取った
+of Red Plant Stem Powder.^000000	Red Plant Stem Powderの。^000000
+and get that bag of Red	その袋を取ってきて、Red
+Plant Stem Powder to	Plant Stem Powderを
+If you know anyone	誰か知っているなら
+who can create Marine Sphere Bottles for you,	Marine Sphere Bottleを作れる人を、
+From now on, I will reward you every time when you bring me	これからは、持ってくるたびに報酬を渡そう
+a certain amount of the Handcuffs.	一定数のHandcuffsを。
+I was told that Rekenber succeeded	Rekenberが成功したと聞いた
+in creating a type of machine called ^FF0000Guardian^000000.	^FF0000Guardian^000000という機械を作ることに。
+- You were staggered for the fact that	- あなたは驚きのあまり
+you forgot to bring the Marine Sphere Bottle with you. -	Marine Sphere Bottleを持ってくるのを忘れてしまった。 -
+So... hun...gry...	は、腹が……へった……
+F-food... Give me...	め、飯を……くれ……
+F-food... Must... replenish...	め、飯……補給を……しなければ……
+Crab... Nippers... Please...	カニの……ハサミを……頼む……
+^3355FFIt sounds like	^3355FFどうやら
+Steamed Crab Nippers.^000000	Steamed Crab Nippersのようだ。^000000
+I'll bring you Steamed Crab Nippers	Steamed Crab Nippersを持ってきて
+Weirdo! Why don't you	変なやつだな！
+get out of that barrel,	その樽から
+^3355FFFor now, you should	^3355FFひとまず、
+tell Torpy and his mom	Torpyとそのお母さんに
+where Torpy's father is	Torpyのお父さんが
+hiding so they won't	隠れている場所を教えて、
+worry about him so much.	あまり心配しないようにしてあげなさい。
+^800080this extraordinary barrel.^000000	^800080この風変わりな樽。^000000
+^800080How long does Torpy's father plan to stay within the barrel?^000000	^800080Torpyのお父さんは、いつまで樽の中にいるつもりなのだろうか？^000000
+^800080That barrel will become a symbolic object^000000	^800080その樽は、象徴的な存在となるだろう。^000000
+^800080that pays tribute to the firm will of Torpy's father^000000	^800080Torpyのお父さんの固い意志をたたえる、^000000
+^800080who is trying hard to avoid keeping the promise with his son to find his wife.^000000	^800080息子との「妻を探す」という約束を果たすまいと懸命になっている人の。^000000
+^800080You hear something bustling from the hole in the barrel.^000000	^800080樽の穴から、ガサゴソと騒がしい音が聞こえる。^000000
+^800080However, it doesn't seem to be a big deal.^000000	^800080だが、大したことではなさそうだ。^000000
+leave now and deliver	今すぐ出発して、
+that Fish Cake Soup to	Fish Cake Soupを
+your delivery, then bring me	配達を終えたら、私のところへ
+^FF00001 Whip^000000 so that I can spank you	^FF00001個のWhip^000000を持ってきなさい。お仕置きをしてあげるから
+I know it sounds unfair	不公平な頼みだというのは
+of me to ask you to bring	分かっているが、持ってきて
+^FF00001 Bookclip in Memory^000000 with	^FF00001個のBookclip in Memory^000000と
+trustworthy person! Go	信頼できる者よ！行って
+and bring me 1 Mushroom	Mushroomを1個
+it is suitably prepared. Go!	適切に調理されたなら。行け！
+the commoner's ^FF0000China^000000!	庶民の^FF0000China^000000を！
+enjoy my meals on the finest	最高級の
+go back to Hugel to find him.	Hugelに戻って彼を探すんだ。
+her. You give Euslan the	彼女に。EuslanにThierryの
+medicine as Thierry requested.^000000	頼みどおり薬を渡してください。^000000
+...I understand.	……分かりました。
+^3355FFYou hear the sound of	^3355FFという音が
+fainter and fainter. One of the	どんどん小さくなっていく。男たちの
+men must be walking away.^000000	誰かが立ち去っているようだ。^000000
+someone to help me	誰かに手伝って
+milk Booboo, especially	Boobooの乳を搾るのを、特に
+1 set of 5 Milk,	Milkを5個1セット、
+1 set of 3 Honey,	Honeyを3個1セット、
+1 set of 5 Orange Potions,	Orange Potionを5個1セット、
+supposed to bring me	持ってくることに
+a Rapier with 2 Slots?	スロット2つのRapierを
+If you want me to milk	私に乳搾りを
+Chapter 1: How to Milk Booboo	第1章：Boobooの乳の搾り方
+Chapter 2: How to Treat Booboo	第2章：Boobooの扱い方
+need 3 Concentration Potions	Concentration Potionが3個必要です
+to insert into Booboo's comb.	Boobooのとさかに差し込むために。
+you will need to insert	差し込む必要があります
+3 Concentration Potions.	Concentration Potionを3個。
+this isn't much, but please	大したものではありませんが、
+accept this Old Blue Box.	このOld Blue Boxをお受け取りください。
+office. You know, we're doing	事務所で。実は、私たちは
+research on the artifacts found	で発見された遺物の
+the leader of the Odin Shrine	Odin神殿調査隊の
+expedition for the Rune Midgarts^FFFFFF ^000000 Kingdom. Ashe Milton is my	隊長で、Rune Midgarts^FFFFFF ^000000王国の者です。Ashe Miltonは私の
+waiting to hear! Alright,	聞きたくてたまらないんだ！よし、
+the Darkness^000000 from the Odin	Odin神殿から^000000持ってきてください
+is an excuse for them to relax	休んでサボるための口実なんだ。
+and slack off! They can afford^FFFFFF ^000000 to, obviously. Hmpf! Rich people!	それができるのさ、当然だろ！ふん！金持ちめ！^FFFFFF ^000000
+you for five. I know that	頼んだはずです。
+When I ask for 5 Runes	Runes of the Darknessを5個と言ったら、
+of the Darkness, I mean	つまり
+One, two, three...	1、2、3……
+That's it? Don't you	それだけ？
+for now. Now, we need your help	今のところは。さて、あなたの助けが必要です
+to find any relics from the Odin ^FFFFFF ^000000 Shrine. We'd appreciate it if you	Odin神殿の遺物を探してください。^FFFFFF ^000000 ご協力いただけるとありがたいです
+feel better, she's one of the	気分がよくなるわ、彼女は
+heard is all true. The ghost	聞いた話は全て本当だ。ゴーストが
+of Giantes still remains within	Giantesが、まだ中に残っている
+just fine. I found Phobe	無事だった。Phobeを見つけたのは
+loitering around Freya's	Freyaの辺りをうろついていた
+Spring. Er, he's not willing	Spring。ええと、彼は
+be in the temple right now.	今は神殿にいるはずだ。
+If you ask for High	High
+was a good starting point.	いい出発点だった。
+ran away from home, so.	家出したので、
+to drown herself in Freya's	Freyaに身投げしようと
+Spring. She's gone from my	Spring。私の元から
+and master of arcane spells.	奥深き魔法の使い手にして主。
+I know magic that even High	High
+place to get that ice, right?	その氷の入手場所は、そうだろう？
+If you bring me Ice Pieces	Ice Pieceを持ってきてくれたら
+I need comes from Glacial	私に必要なものは、Glacial
+Hearts. You can obtain those	Heartから手に入る。
+donate the 50,000 zeny for each	1枚につき50,000 Zenyを寄付して
+Lottery Ticket, which also happens to be the minimum donation amount.	Lottery Ticketは最低寄付額でもある。
+accept donations in increments of	寄付は
+50,000 zeny up to 150,000 zeny.	50,000 Zenyから150,000 Zenyまで受け付けている。
+really quickly, you know...	すぐに済むから、ね……
+^333333*Sniff*^000000 What should I do?	^333333*ぐすっ*^000000 どうしよう？
+this long, and I really need	こんなに長く、どうしても
+to go inside. ^333333*Sob*^000000 P-Panno!	中に入りたいんです。^333333*うえーん*^000000 P、Panno！
+The gate just opened and	門がちょうど開いて
+the temple! ^333333*Whew*^000000 I was	神殿へ！^333333*ふぅ*^000000 私は
+Hey, %s~!	ねえ、%s～！
+Paper, Scissors?	Paper、Scissors？
+no matter how many	どれだけ
+sort of knowledge.	知識。
+order to preserve our sanctity.	私たちの神聖さを守るために。
+Once you gather	集めたら
+^FF000040 Glacial Hearts^000000,	^FF000040個のGlacial Heart^000000を、
+Ah, but before you go, let	ああ、行く前に
+me warn you not to ^FF0000go near	注意しておくが、^FF0000近づくな
+^3355FFYou told High Priest	^3355FFHigh Priestに伝えた
+Zhed about the group of	Zhedに、あの集団のことを
+^3131FFYou told High Priest	^3131FFHigh Priestに伝えた
+Zhed about the shackled	Zhedに、鎖につながれた
+child in Thor Volcano, and	Thor Volcanoの子供のこと、そして
+are the ones that established	設立したのは
+the military camp  at Thor Volcano.	Thor Volcanoの軍事基地を。
+that place for volcanic activity,	あの場所の火山活動を調べるため、
+hidden over there in the camp.	あそこの基地に隠されている。
+reproducing Ymir's Heart,	Ymir's Heartを複製する
+sneak into the camp at	基地に忍び込んで
+Thor Volcano for the sake of	Thor Volcanoの
+protecting international peace.	国際平和を守るために。
+Volcano disturbs me greatly.	火山のことが、ひどく気にかかる。
+It's almost certain that they	ほぼ間違いなく、彼らが
+Who is in charge of that	誰が責任者なのだ
+camp at Thor's Volcano?	Thor's Volcanoの基地の？
+that he sees as beneath him.	自分より下だと見なす者に。
+This is a geological	これは地質学的な
+report about Thor Volcano?	Thor Volcanoの報告書か？
+found on the volcano. That	火山で見つかった。その
+to help you sneak into	忍び込む手助けをするために
+the Thor Volcano camp?	Thor Volcanoの基地に？
+upon you for your generosity...	あなたの寛大さに感謝します……
+Don't have any Lottery	Lottery Ticketを
+there? Oh, you've gathered	そこに？おお、集めたのですね
+40 Glacial Hearts and brought	40個のGlacial Heartを持ってきて
+course of action, but...	方法だが、しかし……
+But that's not the case	だが、そうではない
+your talk with the pope, but	法王との話について、
+you make sure not to mention	決して口にしないように
+Tell me, how did you come	教えてくれ、どうやって
+to know Bekento, er, I mean,	Bekentoと、いや、その、
+open some kind of lock.	何らかの鍵を開けるためのものだ。
+^3355FFYou insert the Small	^3355FFあなたは、
+Key that you found in	で見つけたSmall Keyを差し込んだ。
+pick up stones all day long...	一日中石を拾っているんだ……
+medicine for my granddaughter!	孫娘のための薬なんです！
+the crazy eyes!	あの狂気じみた目つき！
+it? I mean, it looks just like	これは？ だって、見た目は
+Iron Ore. Why the hell is	Iron Oreそっくりじゃないか。なぜ
+to do for now is to find	今のところやるべきことは、
+^FF0000Morroc^000000, and see what	^FF0000Morroc^000000へ行って、
+I still can't believe	いまだに信じられません。
+Vitre is being held	Vitreは捕らえられています
+1 dish of ^FF0000Fried Monkey Tails^000000	^FF0000Fried Monkey Tails^000000を1皿
+Bring me a plate of	持ってきてください。
+^FF0000Fried Monkey Tails^000000.	^FF0000Fried Monkey Tails^000000を。
+Sounds pretty cool, huh?	なかなかいいでしょ？
+^3355FFYou can hear someone	^3355FF誰かの声が聞こえてくる。
+mumbling from the cell	独房の中から、ぶつぶつと
+next to Vitre's.^000000	Vitreの隣の房だ。^000000
+the door swings open with	ドアが開く。
+a very loud noise.^000000	とても大きな音を立てて。^000000
+just because someone's	誰かが
+^3355FFVitre raised the Megaphone	^3355FFVitreはMegaphoneを持ち上げ、
+another deep breath.^000000	もう一度深呼吸をした。^000000
+a Megaphone and	Megaphoneと
+a Violin? Please	Violinを。お願い、
+hurry, I don't have	急いで、私には
+want to know that?	知りたいの？
+I really need one!	どうしても必要なの！
+that Dancer Job Change	Dancerの転職
+place in Comodo. They're	Comodoにあるわ。
+way over there.	ずっと向こうよ。
+I'll lend you my Megaphone	戻ってきたら、Megaphoneを
+once you come back. So...	貸してあげるわ。だから……
+didn't need that	それは必要
+Megaphone as	なかったので、Megaphoneは
+you with today?	今日はどのようなご用件ですか？
+isn't enough money for	お金が足りません。
+a Megaphone. Be sure	Megaphoneには。必ず
+I think he's probably in the	たぶん彼は
+Northern Cave in Comodo.	ComodoのNorthern Caveにいると思う。
+I'll go search Thor	Thor
+Volcano to find your	Volcanoまで探しに行って、あなたの
+I'd better search	探しに行った方が
+Thor Volcano for Curdie,	Thor Volcanoでいいな、Curdieを。
+your sister back to town	妹さんを町まで
+with a Butterfly Wing.	Butterfly Wingで連れ戻して
+comes back from overseas.	海外から戻ってくるまで。
+end up hurting you...!	傷つけてしまうことになる……！
+she's forced to remain	彼女がここに
+here for much longer.^000000	長くいることになる。^000000
+carefully wrap it.	丁寧に包みます。
+going to send you back to	あなたを町まで
+town with a Butterfly Wing.	Butterfly Wingで送り返します。
+arrive safely and see	無事に到着し、
+I can part with just	お渡しできるのは
+1 Yellow Potion.	Yellow Potion1個だけです。
+soap. You need to get a bottle	石鹸です。Chamelepu Soapの
+of Chamelepu Soap. You will	瓶を手に入れてください。
+soap, and get a bottle of	石鹸を手に入れ、
+Chamelepu Soap. You will	Chamelepu Soapの瓶を。
+that they locked up in	閉じ込められている
+Thor Volcano...	Thor Volcano……
+you brought me? They're for	持ってきたのは？これは
+making soap alright. ^FF0000That's	確かに石鹸の材料だ。^FF0000
+in certain countries.	特定の国では。
+why we have a special contract^FFFFFF ^000000 with Ms. Ivory to make her soap.	だから、Ivoryさんの石鹸を作るために特別な契約^FFFFFF ^000000を結んでいるのです。
+We can try feeding her the stimulant, and make it poop.	興奮剤を食べさせれば、排便させられるかもしれない。
+Please, help me find	どうか探してください、
+my Soony, my Silk Sand	私のSoony、Silk Sand
+Thank you for finding my	見つけてくれて
+precious Silk Sand Camel	ありがとう、大切なSilk Sand Camelを。
+locksmith, and he makes almost	鍵屋で、ほとんどの
+all the keys and locks in Veins	鍵と錠前をVeinsで作っている
+^3355FFYou take the thick report	^3355FFあなたは厚い報告書を手に取った。
+labeled ''Veins Geological	「Veins Geological
+^3355FFYou decided not to climb	^3355FFあなたは登るのをやめた。
+confirmation on it. That's	その確認が必要だ。
+We are on a sacred mission	我々は神聖な使命の途中だ。
+to recover the pieces of	欠片を取り戻すための。
+Now, there's a country	さて、ある国がある。
+called the Rune-Midgarts	Rune-Midgartsという
+on these guardians.	この守護者たちについて。
+I give you an Oridecon.	Oridecon1個を差し上げます。
+Good, you brought	よし、持ってきたな。
+once again so that I can	もう一度、私が
+give you 1 Oridecon.	Oridecon1個をやろう。
+if she'll be okay or not.	彼女が無事かどうか。
+wife is... ^333333*S-Sob*^000000	妻は……^333333*う、うう*^000000
+You're a chef.	あなたはシェフね。
+^EEA9B8pleasure^000000, well, please don't	^EEA9B8快楽^000000なんて、ええと、言わないでね。
+Hope you enjoy	お楽しみください、
+heat and getting all ^EEA9B8hot and	熱でとても^EEA9B8熱く、
+sweaty^000000. Ooh, how exciting~!	汗ばんで^000000。まあ、ドキドキするわ～！
+Use it!	使ってね！
+And visit me someday again. Huhuhu..	またいつか会いに来てね。フフフ……
+you ^EEA9B8naughty little man^000000?	^EEA9B8いけない坊や^000000ね？
+you ^EEA9B8naughty, naughty girl^000000?	^EEA9B8いけない子^000000ね？
+Tools.	道具。
+is ^EEA9B8desire^000000. The burning desire	それは^EEA9B8欲望^000000。燃え上がる欲望
+great! If that was what you meant, then you are absolutely right!	素晴らしい！そういう意味なら、まさにその通りよ！
+But any other meaning	でも、それ以外の意味なら
+would you please give me	お願いですから
+30 ^0000FFJubilee^000000 and 4 ^0000FFLarge Jellopy^000000.	^0000FFJubilee^000000を30個と^0000FFLarge Jellopy^000000を4個ください。
+You might not have all	全部は持っていないかも
+that Jubilee and Large Jellopy	しれませんね、JubileeとLarge Jellopyを。
+What brings to	どんなご用かしら、
+me, you ^EEA9B8naughty girl^000000?	私に、^EEA9B8いけない子^000000ね？
+none at all...?	一つもないの……？
+Large Jellopy...!	Large Jellopy……！
+Next time, be sure	次は必ず
+to bring 6 Large Jellopy,	Large Jellopyを6個持ってきてください。
+so there's no need for	ですから、必要ありません。
+in the factory as well.	工場でも同様に。
+were burnt out...	焼き切れていた……
+than the others I've had	これまで見てきた
+you examine.	調べてください。
+really give it a name, but	名前をつけるほどでは
+and fix it right away.	すぐに直してください。
+factory. You shouldn't have	工場。あなたは
+I want you to check	確認してほしいのです
+operating fine for now...	今のところは正常に動いています……
+from above to flatten them. It	上から押しつぶすのです。
+seems that one of them may	そのうちの一つが
+It's a time consuming	時間のかかる作業で、
+task I'd rather do on my	できれば自分でやりたいのですが、
+own. However, between that	作業員の管理と
+and managing the workforce,	両立すると、
+I don't have enough time...	時間が足りません……
+I know something like	こんなことを
+this is too much to ask,	お願いするのは図々しいですが、
+but I'll accept any help	どんな助けでも受け入れます。
+anyone offers me. I'm	それほど
+that desperate.	切羽詰まっているのです。
+Alright, I'll have you	では、あなたには
+inspect the machines	工場の機械を
+in the factory one by one.	一台ずつ点検してもらいます。
+It's imperative that we know	把握することが不可欠です。
+what needs to be repaired	何を修理すべきか、
+and what's working fine.	何が正常に動いているかを。
+status. I'm fairly certain that	状況を。ほぼ間違いなく
+it broke a long time ago, but	ずいぶん前に壊れたのですが、
+it wouldn't hurt to make sure.	念のため確認しておいて損はありません。
+You should find it easily.	すぐに見つかるはずです。
+When you finish your	点検が終わったら、
+inspection, report back	私のところへ報告に
+to me so I can tell you	来てください。次に
+which machine to check	どの機械を調べるか
+next. Thanks again for	お伝えします。改めて、
+offering to help.	手伝いを申し出てくださって。
+Well, it's a living.	まあ、これも仕事ですから。
+this, but I hope the higher	こんなことを言うのもなんですが、上の方々が
+ups will consider improving	この職場環境の改善を
+the work environment here...	考えてくれるといいのですが……
+your kindness.	あなたの親切に感謝します。
+And please don't	それと、
+let anyone know about	私が今話したことは
+anything I just told you.	誰にも言わないでください。
+Zelmeto asked you to inspect.	Zelmetoが点検を頼んだ機械だ。
+It looks totally broken: screws	完全に壊れているようだ。ネジは
+are missing, and the iron cover	いくつも外れ、鉄のカバーは
+has been bent open, revealing	こじ開けられたように曲がり、
+pressure governor looks	圧力調整器は
+perfectly fine. But after you	まったく問題なさそうに見える。だが、よく調べてみると、
+check it more carefully, you	奇妙な軋み音がして、
+find that it's making strange	表面のネジもいくつか
+grinding noises and a few of	緩んでいる。
+doesn't look like it has	特に問題はなさそうに見える。だが、
+any problems. But after	表面を
+tapping on its surface,	叩いてみると、
+you hear a disheartening	気が滅入るような空洞音が響く。
+hollow sound. It looks like	どうやら
+look jittery and clumsy. The	動きがぎこちなく、不安定に見える。
+mechanical arm also doesn't	機械の腕も、運んでいる荷重に
+look powerful enough to bear	耐えられるほどの力はなさそうだ。
+the loads that it's carrying. The screws in the conveyor look	コンベアのネジは
+pipe didn't take very long.	パイプの点検にはそれほど時間はかからなかった。
+It's bloated and worn out	長時間の過負荷と圧力で
+from long durations of 	膨れ上がり、
+being overloaded with	すり減っている。
+pressure. It's a wonder	今まで破裂していないのが
+it hasn't exploded yet.	不思議なくらいだ。
+to have similar problems	小型版と同じような問題を
+as its smaller version. Its	抱えているようだ。
+movements are awkward,	動きはぎこちなく、
+erratic and weak, and almost	不規則で弱々しく、ほとんど
+what they found was	彼らが見つけたのは
+the Ymir Heart Piece,	Ymir Heart Pieceで、
+tunnel and killed them. But	トンネルに入り、彼らを殺した。だが、
+I suppose I was tricked as well. ^3131FFThey^000000 never intended to keep their end of our agreement.	私も騙されたのだろう。^3131FFやつら^000000は、最初から約束を守る気などなかったのだ。
+After I destroyed the tunnel,	トンネルを破壊した後、
+spending the rest of my life being pursued and running from place to place. What the hell was that ^3131FFore^000000 and why was it so important?	残りの人生を追われ、逃げ回って過ごすことになった。あの^3131FF鉱石^000000は一体何で、なぜそれほど重要だったんだ？
+and search Einbroch for that	Einbrochを探し回って、
+strange, mysterious ore.	あの不思議な鉱石を見つけてください。
+Kappellthaine Manor	Kappellthaine Manor
+for that ore? It's on the way	その鉱石を探すなら、途中にあります。
+machine with many cords	たくさんのコードと
+and folds of barbed wire.^000000	有刺鉄線が絡み合った機械。^000000
+You know. Something.	ほら、あれだよ。何かだ。
+I have a total of ^FF000011^000000	私の合計は^FF000011^000000
+and you have total ^FF00005^000000.	あなたの合計は^FF00005^000000だ。
+crappy to classy!	ダサいのから上品なものまで！
+I got a total of ^FF00008^000000,	俺の合計は^FF00008^000000で、
+and you have total ^FF000011^000000.	お前の合計は^FF000011^000000だ。
+and we'll play again some time~	また今度遊ぼうぜ～
+I got a total of ^FF000010^000000,	俺の合計は^FF000010^000000で、
+and you have a total of ^FF00007^000000.	お前の合計は^FF00007^000000だ。
+me those lucky	幸運の
+Apples. ^333333*Hiccup*^000000	Apple。^333333*ヒック*^000000
+Hahaha! Th-thank you~	はははっ！あ、ありがとう～
+^333333*Hic-hic-hiccup!*^000000	^333333*ヒッ、ヒック！*^000000
+Hehe, you're welcome.	へへ、どういたしまして。
+about that? ^333333*Hiccup*^000000	どう思う？^333333*ヒック*^000000
+must have been a piece	それはきっと
+of ^3131FFYmir's Heart^333333. I better	^3131FFYmir's Heart^333333の欠片だったに違いない。
+lived through some really horrible experience. I can't help but feel really sorry for the old guy.	よほどひどい経験をしてきたのだろう。あの老人が気の毒でならない。
+between our towns must end...	私たちの町の間の……は終わらせなければ……
+forget it. Oh, and if you pass by Einbech, would you thank Clitzer for the flower for me please?	気にしないでくれ。ああ、Einbechを通るなら、花のお礼にClitzerによろしく伝えてくれないか。
+like that before. It's called	以前、あんなものは見たことがない。
+a Tuxedo, right? Something	Tuxedoというのだったか。何か
+you've really opened	あなたのおかげで目が覚めました。
+my eyes. From now on,	これからは、
+I know you well enough	あなたのことは十分わかっているから、
+any ^FF0000Coal^000000. Ho ho ho ho~	^FF0000Coal^000000は渡さんよ。ほっほっほっほ～
+take you.	連れていこう。
+between our two towns.	二つの町の間の
+but to endure through this...	だが、これに耐え抜くとは……
+a lucky gentleman, I'm sure.	きっと幸運な紳士なのでしょう。
+seem to match for some reason.	なぜか、どうも合わないようです。
+any of your statements.	あなたの言うことは、どれも
+being rude to you earlier.	先ほどは失礼なことをしました。
+about. Just like you said, there was an engraved message on it.	について。あなたの言った通り、刻まれたメッセージがありました。
+but weirdly enough, you can	しかし不思議なことに、
+easily recall them from memory.^000000	簡単に記憶から思い出せる。^000000
+ancient era. But if this is true, I may have to rework my thesis...	古代の話だ。だが、これが本当なら、私の論文を書き直さなければならないかもしれない……
+me? I'll reward you, of course.	頼めるか？もちろん、お礼はする。
+sometimes, you know?	たまにはね。
+If you find more of	もし、さらに
+these Transparent	Transparentを見つけたら、
+in that city's rise and fall.	その都市の興亡に関わる
+artifact known as Ymir's heart.	Ymir's heartとして知られる遺物。
+transformed into the monster	モンスターに変わり、
+we now know as Chimera. He	今ではChimeraとして知られている。彼は
+I guess Poring Salad is	Poring Saladは
+the most popular feast	最も人気のある料理だと思います。
+^8B6914P.S.	^8B6914追伸
+And you can find the weird	それと、奇妙な
+plant called ^0000FFNepenthes^000000	植物^0000FFNepenthes^000000が見つかります。
+environment!	環境！
+I've packed enough tools, so...	道具は十分に詰めたから……
+other creatures such as	他の生き物、
+Satan Morroc and traversed	Satan Morrocなどと、そして横断し
+My brother will be happy to	兄も喜ぶでしょう。
+see this Nepenthes specimen?	このNepenthesの標本を見て。
+restraining them with fighting against	抑え込みながら戦い、
+the harsh cold of Jotunheim	Jotunheimの
+machine. Does it	機械。これは
+even do anything?^000000	何か役に立つのか？^000000
+brother, Captain Ferlock.	兄のFerlock隊長。
+understand.	理解しました。
+Therefore, it uses an amplifier	そのため、増幅装置を使っている。
+called ^ff0000Rune Mechanism^000000.	それが^ff0000Rune Mechanism^000000だ。
+why you were investigating	なぜあなたが調べていたのか、
+Ymir's Heart Piece. Are you	Ymir's Heart Pieceのことを。あなたは
+However, the public isn't	ただし、一般には
+supposed to know that Varmunt	Varmuntが
+are being controlled to steal	Airshipの
+our Airships' Rune Stones.	Rune Stoneを盗むよう操られているとは知られていません。
+specializes in international	国際線に特化しており、
+this information to yourself	この情報は胸にしまっておいて、
+and let me know if you learn anything new about this situation.	この件について新しいことが分かったら知らせてください。
+It's too important to the	安全と安心にとって
+security and safety of	あまりにも重要なことです。
+give you my reply until you	返事をするのは、君が
+hunt those monsters and get	あのモンスターを狩って、
+^ff00002 Prickly Fruit^000000 back for me?	^ff0000Prickly Fruitを2個^000000持ってきてくれてからだ。
+it if you'd help me out on	手伝ってくれるなら、
+^3131ffYou received a letter from the Captain.^000000	^3131ff隊長からの手紙を受け取った。^000000
+from some guy named	という男から
+Mr. Mawong, her mentor	彼女の師匠のMawongさん
+^3355FFYou tell Hallen everything	^3355FFあなたはHallenに、これまで学んだことを
+that you've learned from	すべて話した。
+careful not to make any	ただし、くれぐれも
+mention of Ymir's Heart Piece.^000000	Ymir's Heart Pieceのことは口にしないように。^000000
+game for Apples!	Appleをかけたゲームだ！
+(^333333Wait, I met that guy when	(^333333待てよ、あいつには会ったことが
+these animals by collecting their	動物たちの
+Bill of Birds but lately they seem	Bill of Birdsを集めて……だが最近は
+the robber is.	犯人が誰なのか。
+my friend would do such a thing!!	友達がそんなことをするなんて！！
+He must have stolen the 	彼はきっと
+necklace to take revenge on 	ネックレスを盗んで復讐したのだ。
+have been the culprit, but 	犯人だったのかもしれないが、
+the alcohol for more gambling	賭け事のための酒代にするためだ。
+as he ran out of money.	金が尽きたからな。
+to earn her trust!	彼女の信頼を得るために！
+than I already am...	今よりもっと……
+a bit more...	もう少し……
+you would clear all Nyadventures	Nyadventureを全部クリアしてくれるニャ
+made by the Meow Bravery Team!	Meow Bravery Teamが作ったものをニャ！
+How many Malangdo Cans for an Adventure Card?	Adventure Cardには、Malangdo Canが何個必要ですか？
+Then I will give you our '^0000FFCat Gamers Certificate^000000'.	そうしたら、私たちの『^0000FFCat Gamers Certificate^000000』を差し上げます。
+Heh~ Ok, %s. I will see you in an hour. Heh~	ヘヘ～、わかりました、%s。1時間後にお会いしましょう。ヘヘ～
+I shall make a '^0000FFCat Gamers Certificate^000000' right away. Heh~	すぐに『^0000FFCat Gamers Certificate^000000』を作りますね。ヘヘ～
+Come back in an hour and I will get you a '^0000FFCat Gamers Certificate^000000'.	1時間後にまた来てください。『^0000FFCat Gamers Certificate^000000』をお渡しします。
+Heh~ You want to get the '^0000FFCat Gamers Certificate^000000' faster. Heh~ It's not really easy to get such a certificate easily.	ヘヘ～、『^0000FFCat Gamers Certificate^000000』を早く欲しいのですね。ヘヘ～簡単に手に入る証明書ではありませんよ。
+^4d4dffPhong in Mumbaki turns his head and dark shadows appear.	^4d4dffMumbakiのPhongが顔をそむけると、暗い影が現れた。
+If people can stop being afraid by holding on to your old shirt button, then that button is a Spiritual Protection.	古いシャツのボタンを握りしめて、人々が怖がらなくなるのなら、そのボタンはSpiritual Protectionです。
+^4d4dffAs Mumbaki said, giving out some items to serve as a Spiritual Protection would be a good idea.	^4d4dffMumbakiの言うとおり、Spiritual Protectionになる品を配るのはいい考えだ。
+What would be adequate as a Spiritual Protection..^000000	Spiritual Protectionにふさわしいものは何だろう……^000000
+Can you find Holy Water and Blue Gemstone that you spoke of?	お話に出たHoly WaterとBlue Gemstoneは見つかりましたか？
+While I'm working on the Spiritual Protection, you can give out the Holy Artifacts.	私がSpiritual Protectionを作っている間に、Holy Artifactsを配ってください。
+Love and Spiritual Protection for all.	すべての人に愛とSpiritual Protectionを。
+Materials for making a Spiritual Protection are	Spiritual Protectionを作るための材料は
+Gather the flowers and take it to Mumbaki to get an Offering Bouquet made.	花を集めてMumbakiのところへ持っていけば、Offering Bouquetを作ってもらえます。
+Give the Bouquet to Miss Diwata to cheer her up.	BouquetをMiss Diwataに渡して、元気づけてあげてください。
+Nobody cares for each other anymore	もう誰も互いを思いやらなくなった
+because of Bakonawa...	Bakonawaのせいで……
+The legend that	その伝説は
+I must tell what I know to the ^0000FFOld Legend Teller^000000	知っていることを^0000FFOld Legend Teller^000000に伝えなければ
+in Malaya.	Malayaで。
+Do you know how many people have been	どれだけの人々が
+sacrificed by Bakonawa?	Bakonawaの生贄になったか知っていますか？
+I lost my father and my friend	私は父と友人を
+to that Bakonawa.	あのBakonawaに奪われました。
+they are simply missing or if they have been	単に行方不明なのか、それとも
+killed by Bakonawa.	Bakonawaに殺されたのか。
+What if Bakonawa	もしBakonawaが
+appears because of you?	あなたのせいで現れたらどうするんです？
+The guard need many sharp leaves for a decoration reason. Some other adventurers started searching them.	衛兵が飾りつけ用に、鋭い葉をたくさん必要としている。他の冒険者たちも探し始めているぞ。
+They need pretty many quantity of the leaves so they want 26 sharp leaves from you. I know it's hard. Wish you good luck!	かなりの量の葉が必要なので、君に鋭い葉を26枚持ってきてほしいそうだ。大変なのは分かっている。幸運を祈るぞ！
+I've been gathering exploit certifications of Sapha for a year now to meet Ahat.	Ahatに会うために、もう1年もSaphaの功績証明書を集めているんだ。
+But I'm far from it because it takes a high position and some bribery for a low creature like me to meet him.	だが、俺のような下っ端が会うには高い地位と賄賂が必要で、まだ全然足りない。
+If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	^4d4dffレベル100^00000以上の友達がいたら、私のところへ話しに来るよう伝えておいてくれ、いいな？
+confirmed that the testing substances were	試験用の物質が
+You bully the unidentified creature for the second time. It's definitely entertaining.	あなたは正体不明の生き物を二度目にいじめた。間違いなく面白い。
+You bully the unidentified creature for the third time. It's fun, but now it is time to stop.	あなたは正体不明の生き物を三度目にいじめた。楽しいが、もうやめる時間だ。
+So I can trade you ^0000CC1 Carrot for 3 Jellopy^000000.	だから、^0000CCCarrot1個とJellopy3個^000000で交換してやるよ。
+You can get Well-baked Cookie from 'Cookies' who wears red or green shirts.	赤や緑のシャツを着た「Cookie」から、Well-baked Cookieが手に入ります。
+For getting Piece of Cake, you should look for 'Mystcases'.	Piece of Cakeを手に入れるなら、「Mystcase」を探してください。
+You have to bring '5 Mole Whiskers' and '3 Mole Claws' to complete the mission.	ミッションを達成するには、「Mole Whisker5個」と「Mole Claw3個」を持ってくる必要があります。
+You can get those items from 'Martins'.	それらのアイテムは「Martin」から手に入ります。
+Shield Type, Defense 45, Slot 1	Shield Type、防御力45、スロット1
+Shield Type, Defense 70, Slot 1	Shield Type、防御力70、スロット1
+Would you to go to our Treasure Room? Only you, the Guild Master, are allowed to enter this room.	Treasure Roomへご案内しましょうか？ 入室できるのは、ギルドマスターであるあなただけです。
+Enter Treasure room.	Treasure Roomに入る。
+@agitstart - Starts War of Emperium	@agitstart - 攻城戦を開始します
+@agitend - End War of Emperium	@agitend - 攻城戦を終了します
+Please, enter a Monster/NPC name/id (usage: @disguise <monster_name_or_monster_ID>).	モンスター/NPCの名前かIDを入力してください（使い方：@disguise <monster_name_or_monster_ID>）。
+Please, enter a Monster/NPC name/id (usage: @disguiseall <monster_name_or_monster_ID>).	モンスター/NPCの名前かIDを入力してください（使い方：@disguiseall <monster_name_or_monster_ID>）。
+Let's see... One...	ええと……1……
+Two... Three...	2……3……
+should return to Sister	Asthe修道女のところへ戻って、
+of this task? Exterminate the Skeletons and Zombies in the	この任務の続きを。Payon Dungeonのスケルトンとゾンビを退治するのです。
+First Floor of Payon Dungeon.	Payon Dungeonの地下1階です。
+each Stem for ^3131FF30 Zeny^000000 and each	Stem1つにつき^3131FF30 Zeny^000000、
+Maneater Blossom for ^3131FF130 Zeny^000000.	Maneater Blossom1つにつき^3131FF130 Zeny^000000だ。
+Be careful because these 'Pupa' may turn	この'Pupa'は'Creamy'に
+into a 'Creamy'.	変わることがあるので気をつけてください。
+As for the other three suspects, I'll make sure that they're monitored by members of the Swordman Association.	残りの3人の容疑者は、Swordman Associationの者に監視させておく。
+Still, I don't think we'll learn anything new from those three.	それでも、その3人から新しい情報は得られないと思う。
+Are you the Swordman	お前はShurankに
+sent by Shurank? Good,	遣わされたSwordmanか？よし、
+is one Jellopy worth?	Jellopy1個は売れる？
+3. What is required	3. Merchantが使うのに
+9. What monster does	9. Iron Oreを落とさない
+NOT drop Iron Ore?	モンスターはどれ？
+From Prontera, travel one field North, and then two fields towards the West. You may also travel two fields West first, and then travel one field to the North.	Prontera/から北へ1フィールド、そして西へ2フィールド進みなさい。先に西へ2フィールド進み、それから北へ1フィールド進んでも構いません。
+Although there are still two trials awaiting you, I have faith that you will be able to accomplish your goal of becoming a Priest...	まだ2つの試練が待っていますが、あなたならPriestになるという目標を達成できると信じています……
+Among one of these tests, we exempt those who are at job level 50.	これらの試験のうち1つは、ジョブレベル50の者は免除となります。
+Well then, I'll give you a hint for the second test.	では、2番目の試験のヒントをあげましょう。
+He asks three types of questions.	彼は3種類の質問をします。
+Hahahahahahah~ Well done, you passed the second test.	はははははは～、お見事、2番目の試験に合格です。
+Hahaha~ Since you only missed one problem, you passed the second test.	はははは～、間違いが1問だけだったので、2番目の試験に合格です。
+Sheez... You didn't do very well, but you passed the second test.	やれやれ……あまり出来はよくなかったが、2番目の試験は合格だ。
+*cough* *Cough* Well done, you passed the second test.	*コホン* *コホン* うむ、よくやった。2次試験は合格だ。
+Hahahaha~ I'll let you slide by since you only missed one problem. You passed the second test.	ハハハハ～、間違えたのは1問だけだから大目に見てやろう。2次試験は合格だ。
+But it is obviously more difficult to handle 2 weapons at a time than using just one. The Left and Right Hand Mastery skills increase the damage when using two Daggers.	だが、2つの武器を同時に扱うのは、1つだけ使うよりも明らかに難しい。Left Hand MasteryとRight Hand Masteryのスキルは、Dagger2本を使うときのダメージを増やしてくれる。
+However, if you don't want to use two Daggers, you won't need this skill. You will see how 'Left Hand Mastery' works as soon as you reach 'Right Hand Mastery' Level 2.	しかし、Dagger2本を使いたくないのであれば、このスキルは必要ない。Right Hand MasteryをLv2にすれば、すぐにLeft Hand Masteryの働きが分かるだろう。
+Head one field East and enter the building that is South of the Sandarman Fortress to meet Aragham Junior.	東に1フィールド進み、Sandarman Fortressの南にある建物に入って、Aragham Juniorに会ってください。
+Go to the building	Comodoへ向かう途中にある
+to Comodo, to meet	Antonio Juniorに
+Antonio Junior.	会ってください。
+Monsters for the	Rogueへの転職に
+Rogue Job Change	必要なモンスターは
+You've brought an	あなたはOld Magic Bookと
+Old Magic Book and	Hammer of Blacksmithを
+a Hammer of Blacksmith.	持ってきてくれましたね。
+How much profit do you	Tightsを買った場合、
+make if you buy Tights	どれだけ利益が出ますか？
+Didn't I say to	Juno へ行って、
+go to Juno and help	あちらのAlchemy研究を
+their Alchemy research?	手伝うように言ったはずだぞ？
+It couldn't hurt to get friendly with an Aco or Priest...tee hee.	AcolyteかPriestと仲良くなっておいて損はないわよ……うふふ。
+1. What level of 'Divine Protection' do you need to learn 'Demon Bane?'	1. 'Demon Bane'を習得するには、'Divine Protection'が何レベル必要ですか？
+2. If your INT is 30, including INT bonuses from quipment, at level 55, how much HP does Level 5 Heal recover?	2. 装備のINTボーナスを含めてINTが30、レベル55のとき、Lv5のHealで回復するHPはいくつですか？
+8. What is the	8. Comodoにいる
+exact name of the	Kafraの正確な名前は
+Kafra in Comodo?	何でしょう？
+People say the legendary weapon	伝説の武器Gungnirは、
+Gungnir never misses its target. I	決して的を外さないと言われている。私は
+About Alchemy in Payon	Payonの錬金術について
+Definition of Alchemy	錬金術の定義
+Most people don't know that there was an oriental form of Alchemy that developed in Payon.	Payonで東洋式の錬金術が発展していたことは、あまり知られていません。
+These Payon Alchemists were able to create Gold out of different materials. However, Payon Alchemy never advanced as much as the Alchemy in Al De Baran.	Payonの錬金術師たちは、さまざまな素材からGoldを作り出せました。しかし、Payonの錬金術はAl De Baranの錬金術ほどには発展しませんでした。
+Materials for Alchemy in Payon were scarse and interest in that field eventually waned. Now, you can only study Alchemy here in Al De Baran.	Payonでは錬金術の材料が乏しく、やがてその分野への関心も薄れていきました。今では、錬金術を学べるのはここAl De Baranだけです。
+Still, I can't help but wonder what secrets were lost after the Payon art of Alchemy disappeared from the face of the Earth...	それでも、Payonの錬金術がこの世から消えたとき、どんな秘密が失われたのかと思わずにはいられません……
+You can talk about Rune Midgard's alchemy	Al De Baranの錬金術師ギルドを抜きにして
+without talking about the Al De Baran Alchemist Guild!	Rune Midgardの錬金術は語れません！
+The original Kafra Mascot, the classic blue haired lady! Candidate Number One: ^3355FFPavianne^000000!	元祖Kafraマスコット、青い髪の正統派美女！エントリーナンバー1番：^3355FFPavianne^000000！
+Her graceful ponytail takes mens' breath away! The fan favorite amongst teen males! Candidate Number Two: ^5533FFBlossom^000000!	優雅なポニーテールは男性を魅了します！10代男子に大人気！エントリーナンバー2番：^5533FFBlossom^000000！
+Her long, straight hair, like silk from the East, is her charm point. Direct from Payon, it's Candidate Number Three: ^555555Jasmine^000000!	東洋の絹のような長いストレートヘアがチャームポイント。Payonからやってきた、エントリーナンバー3番：^555555Jasmine^000000！
+A tomboy with bright orange, shortly cut hair. Candidate Number Four: ^1133DDRoxie^000000!	鮮やかなオレンジ色のショートヘアのおてんば娘。エントリーナンバー4番：^1133DDRoxie^000000！
+Intelligent, sophisticated and never seen without her luxurious glasses. It's Candidate Number Five: ^33FF55Leilah^000000!	知的で洗練され、豪華な眼鏡を片時も外さない、エントリーナンバー5番：^33FF55Leilah^000000！
+Multiple items of the same type will only take up one Slot in the Item and Etc. tabs. For example, 324 Jellopies would take up only one Slot, and 22 Red Potions would take another Slot.	同じ種類の複数のアイテムは、アイテムタブとその他タブでは1スロットしか使いません。例えば、Jellopy324個でも1スロット、Red Potion22個でもう1スロットです。
+However, in the Equip tab, each and every single item takes up its own Slot. I guess that's because each and every single equipment can be uniquely upgraded by forging or through Cards.	ただし、装備タブでは1つ1つのアイテムがそれぞれ1スロットを使います。装備品はどれも、精錬やカードによって固有に強化できるからでしょうね。
+There's a total of 300 Slots for all three item categories in the Kafra Storage, so it might be helpful to remember that.	Kafra倉庫には、3つのアイテム分類を合わせて全部で300スロットあります。覚えておくと役に立つかもしれません。
+FIVE THOUSAND AND EIGHT HUNDRED YEARS?! THAT'S INSANE!	5800年ですって！？そんなばかな！
+Arrrrghh! Shut up and listen! It took me a week to memorize all this! My memory isn't as good as the other Kafra Employees...!	うわああっ！黙って聞きなさい！これを全部覚えるのに1週間かかったのよ！私の記憶力は、他のKafra職員ほどよくないんだから……！
+Gambling...? The games	ギャンブル……？ここComodoで
+provided here in the Comodo	提供されているゲームは
+saliva. You migh not want	唾液。Poporingについては
+to know about Poporing...	知らないほうがいいかもしれません……
+to know where Noxious and	NoxiousとVenomousが
+Venomous have come form.	どこから来たのかを。
+Now, an adventurer that	さて、Ungoliantを倒すことに
+managed to kill an Ungoliant	成功した冒険者が
+That's a Helmet	それはOrc Heroの
+of Orc Hero!	Helmetだ！
+does look just like an	本物のGladiusに
+actual Gladius, does it	そっくりでしょう？
+This is an elevator which leads	これはObservation Towerへ
+to the Observation Tower. We are	続くエレベーターです。
+If you have to go through the desert, you have to look out for the Desert Wolves. Those things are so mean and vicious...	砂漠を通るなら、Desert Wolfに気をつけるんだ。あいつらは本当に意地が悪くて凶暴だからな……
+Those wolves are always traveling around in a pack. If they find that you're threatening one of them, you'll have to take all of them on.	あのオオカミどもは、いつも群れで行動している。1匹でも脅かされたと感じたら、全部を相手にすることになるぞ。
+[Volume I: The Birth of Light]	[第1巻：光の誕生]
+[Volume II: Blood of the Wolf]	[第2巻：狼の血]
+[Volume III: Crimson Wine]	[第3巻：深紅のワイン]
+[Volume IV: Ashes and Shadows]	[第4巻：灰と影]
+[Volume V: The Last Dawn]	[第5巻：最後の夜明け]
+Hmmm you don't seem to have ^FF000025,000z^000000 %s. Please come back when you do.	ふむ、^FF000025,000 Zeny^000000 %sが足りないようだな。持ってからまた来なさい。
+Thank you for this delivery. Sorry about the smell, Its a box of Toad Tounges	届けてくれてありがとう。臭いは勘弁してくれ、Toad Tounguesの箱なんだ。
+Hello %s, Where is my box of Toad Tounges?.	やあ%s、私のToad Tounguesの箱はどこだ？
+^FF0000[Monster Encyclopedia]^000000	^FF0000[モンスター図鑑]^000000
+This is a Monster Encyclopedia	これはモンスター図鑑です
+seems a tiny bit stronger than	Poringよりも少しだけ
+Poring, though.	強いようだ。
+power to generate wealth. Using	富を生み出す力。Mammoniteを使うのは
+Mammonite is no big deal to them.	彼らにとって大したことではない。
+suffers for his Pharaoh.	過酷な長時間労働に耐えている。
+A Thief Bug with a shell that	甲羅が鮮やかな金色に
+shimmers in a brilliant, golden	輝くThief Bug。
+Remember, only items inside your	覚えてください。Vendingスキルで売れるのは、
+Cart can be sold with the Vending	Cartの中にあるアイテムだけです。
+skill. Press the '^009933Alt^000000' and ^009933W^000000' keys	'^009933Alt^000000'と'^009933W^000000'キーを押して、
+Payon Cave consists of 5 levels full of Undead and Demon monsters. Beware of swarms of Hydra in the third and fourth levels.	Payon Caveは5階層からなり、アンデッドや悪魔系のモンスターが大勢います。3階と4階ではHydraの群れに注意してください。
+In the fifth level, there is a pretty, yet dreadful boss monster known as ^6B1312Moonlight^000000 that spawns at certain times. Approach with extreme caution.	5階には、美しくも恐ろしい^6B1312Moonlight^000000というボスモンスターが、特定の時間に出現します。十分に注意して近づいてください。
+You can buy Berserk Potions, a	Comodoの特産品である
+special product of Comodo, from the	Berserk Potionを購入できます。
+Bathories. Beware of the Clock	Bathory。巡回している
+Tower Keepers on patrol.	Clock Tower Keeperに気をつけてください。
+Anyway, it costs 1,000 zeny	ところで、1回につき1,000 Zenyかかります
+to play each bingo game~	Bingoゲームを1回遊ぶのに～
+Caterpillar is rumored to be the	Caterpillarは、上位種であるCreamy Fearの
+larva of Creamy Fear, the advanced	幼虫だと噂されている。
+unknown whether or not these	これらが攻撃なのか、Blazzerの
+are attacks or the Blazzer's	何かなのかは不明です。
+Hire Mercenary	傭兵の雇用
+Mercenary Info	傭兵の情報
+with the %s Mercenary	%s傭兵との
+call a Mercenary to your side.	傭兵を呼び寄せる。
+Mercenary. Have you considered	傭兵です。もっと下の等級の
+hiring a lower grade Mercenary?	傭兵を雇うことをお考えになりましたか？
+Turn off Mercenary NPC	傭兵NPCをオフにする
+Turn on Mercenary NPC	傭兵NPCをオンにする
+earned Turbo Track Points at	Al De BaranのTurbo Trackで貯めたTurbo Track Pointなら、
+I will take 15 Bloody Coins for each try. I will enchant one slot amount for every 15 Coins. Of course, 3 is the maximum.	1回につき、Bloody Coinを15枚いただきます。コイン15枚ごとに、スロット1つ分のエンチャントをしてあげましょう。もちろん、最大は3つまでですよ。
+Well, it is so natural that the destruction rate will get higher as the upgrade level increases. I would recommend you to stop first or second try, tee-hee.	まあ、強化レベルが上がるほど破壊率が高くなるのは当然のことです。1回目か2回目でやめておくことをお勧めしますよ、うふふ。
+You can choose one of 2 types and the fee for each try is 15 Bloody Coins.. I will get them right before enchanting it.	2種類から選べて、1回の手数料はBloody Coin 15枚です。エンチャントする直前にいただきますよ。
+A random stat one among STR/AGI/DEX	STR/AGI/DEXのうちランダムな能力値1つ
+A random stat among INT/VIT/DEX	INT/VIT/DEXのうちランダムな能力値1つ
+Okay, let's try the first enchantment. Usually, they are not broken. About 95% success rate?	では、1回目のエンチャントを試してみましょう。普通は壊れません。成功率は約95%ですよ。
+Ho~ Second enchantment. Now it became dangerous. The success rate is about 70%. Do you want continue? The whole accessory will be blown if fail.	ほぉ～、2回目のエンチャントですね。ここからは危険ですよ。成功率は約70%です。続けますか？失敗するとアクセサリーごと消し飛びますよ。
+I enchant weapons only once. There's no failure, so you can just think of it as the bonus effect, tee-hee.	武器へのエンチャントは1回だけです。失敗はないので、おまけ効果だと思ってください、うふふ。
+Good. Let's start the first enchantment. I will add one of the special battle effects. Of course, you don't have to be afraid because there's no failure, kuku.	よろしい。1回目のエンチャントを始めましょう。特別な戦闘効果を1つ付与します。もちろん失敗はないので、怖がる必要はありませんよ、くくく。
+The second enchantment. I will buff one of the previous states. There also is no failure, so don't worry, kukuku	2回目のエンチャントです。前の状態のうち1つを強化します。これも失敗はないので、ご心配なく、くくく。
+Okay, let's begin the first enchantment.	では、1回目のエンチャントを始めましょう。
+Okay, let's proceed with the second enchantment.	では、2回目のエンチャントに進みましょう。
+3.Change Card into Coin	3.カードをコインに交換
+4.Change Coin into Card	4.コインをカードに交換
+No.3, when you choose Coin Exchange, system will collect ONE card from your inventory randomly to exchange into ONE Coin.	3番、コイン交換を選ぶと、システムがインベントリからカードをランダムに1枚回収し、コイン1枚に交換します。
+No.4, when you choose Card Excahnge, system will collect FIVE coin from your inventory to exchange into ONE Card randomly.	4番、カード交換を選ぶと、システムがインベントリからコインを5枚回収し、ランダムなカード1枚に交換します。
+Some claim that this is the very same diamond	これこそ、Comodoで
+that was seen by Kachua in Comodo!	Kachuaが見たという、あのダイヤだと言う人もいます！
+The fourth slot has already been enchanted. Shall I enchant the third slot as well?	4番目のスロットはすでにエンチャント済みです。3番目のスロットもエンチャントしましょうか？
+Starting to enchant the third slot.	3番目のスロットのエンチャントを始めます。
+This equipment is not currently enchanted. Shall I enchant the fourth slot?	この装備はまだエンチャントされていません。4番目のスロットをエンチャントしましょうか？
+Starting to enchant the fourth slot.	4番目のスロットのエンチャントを始めます。
+I happen to have a few army paddings in stock. Would you like to buy one? The price is 1 Mora Coin. So cheap.	Army Paddingの在庫が少しあります。1つ買いますか？値段はMora Coin 1枚です。お安いでしょう。
+However, I'll embroider it with velvet threads, and add three options to it.	ただし、ベルベットの糸で刺繍をして、オプションを3つ付けますよ。
+Ice Cream~	アイスクリームだよ～
+Get 'yer Ice Cream!	アイスクリームはいかが！
+Anyway, get 'yer Ice Cream right here while it's nice and cold.	さあさあ、冷たいうちにアイスクリームをここで買っていきな。
+Don't miss your chance to eat the greatest Ice Cream in all the land~!	この国で一番のアイスクリームを食べる機会をお見逃しなく～！
+As long as we have a steady	Bradiumが
+supply of Bradium	安定して供給される限り
+Seiren knocked on Eremes's door	Seirenは胸を高鳴らせながら
+with his heart pounding.	Eremesの部屋のドアをノックした。
+[Monster Tamer Iwado]	[モンスターテイマーIwado]
+[Monster Tamer Shogo]	[モンスターテイマーShogo]
+I will give you a piece of paper.	紙を1枚あげよう。
+You will write down one among 'Rock, Paper, or Scissors'.	「Rock、Paper、Scissors」のうち1つを書くんだ。
+At Four, a tender kiss.	4つで、優しいキス。
+At Seven, you fall in love~	7つで、恋に落ちる～
+get Wine from the pub in	WineはJunoの酒場で、
+Juno, Cacaos from hunting	CacaoはYoyoを狩って、
+Please go start your journey to find the trace of goddess	Valkyrieが言ったとおり、女神の痕跡を探す旅に出てください
+from Lutie, as what Valkyrie said.	Lutieから。
+The same kind of Armor will have the same Defense. However, if an Armor has a slot, you can insert a Monster Card which will add an enhancement to that armor.	同じ種類の防具は同じ防御力を持ちます。ただし、スロットのある防具にはモンスターカードを挿せば、その防具を強化できます。
+Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodies.	モンスターカードもスロット付き防具も、モンスターからのドロップは稀なので、貴重な品です。
+At Eight we turn away...	8時、私たちは背を向ける……
+At Nine, love is reborn.	9時、愛が生まれ変わる。
+At Ten, my Love is gone.	10時、私の愛は消えた。
+At Eleven I find out why.	11時、その理由に気づく。
+At Twelve I see his new girlfriend?	12時、彼の新しい彼女を見かける？
+At Twelve I see her new boyfriend?	12時、彼女の新しい彼氏を見かける？
+At Eight, we're both in love.	8時、私たちは二人とも恋をしている。
+At Nine, you know my heart.	9時、あなたは私の想いを知る。
+At Ten, I know you've	10時、あなたがもう
+Whisper: 'Will you marry me?'	ささやく：「結婚してくれませんか？」
+At Twelve, our two hearts	12時、私たち二人の心は
+I keep thinking about	ずっとGrimtoothのことを
+Grimtooth, and it occurred	考えていて、ふと思い当たったのだ。
+I can tell that you don't know	あなたはまだ、Mysteltainnについて
+enough about the Mysteltainn	十分に知らないようですね。
+Hmm. You don't understand	ふむ。あなたはMysteltainnについて
+enough about Mysteltainn for	まだ十分に理解していませんね。
+You don't know anything	あなたはExecutionerのことを
+about the Executioner. Learn	何も知らない。学んでくるのだ。
+By all means, resist	ぜひとも、Mysteltainnの
+Mysteltainn's tragic curse!	悲劇的な呪いに抗ってください！
+In order to enchant	Executionerに
+the Executioner with	付与するには、
+If you happen to obtain the	もしあなたがExecutionerを
+Executioner, the seal should	手に入れたなら、封印は
+Bring me 30 of one ore among Muscovite, Biotite or Pyroxene.	Muscovite、Biotite、Pyroxeneのうち、どれか1種類の鉱石を30個持ってきてください。
+Remember you are going to bring 30 of one ore.	持ってくるのは1種類の鉱石を30個ですよ。覚えておいてください。
+it. Fortunately, the juice from	幸い、Green Herbの汁が
+the Green Herb makes the	石板の文字を
+You who have come	Tablet Pieceを求めて
+for the Tablet Piece,	やって来たお前よ、
+Nile Rose in which the	Hellionの宝石が封印された
+Hellion's gem is sealed.	Nile Roseを。
+^3355FFYou successfully open the^000000	^3355FFGolden Keyで^000000
+^3355FFSteel Box with the Golden Key,^000000	^3355FFSteel Boxを無事に開けると、^000000
+I am going to think about the poem	Valkyrieから聞いたという詩について考えてみよう。
+Hahaha, I guess you would not have a hard time to come	はは、Junoへ来るのは難しくなかっただろうな。
+You can imagine just how	Mjolnirがどれほど
+unfathomly powerful Mjolnir is.	途方もなく強力か、想像できるだろう。
+However, humans can never hope	しかし、人間がMjolnirを見ることも、
+to see or even wield Mjolnir. Only	振るうことも望めない。ただ
+^3355FFAs you press the word '^ff0000dirdnl^3355FF,' the slab emitted a strange beeping noise but nothing else happened. Perhaps you must press some of the other words.^000000	^3355FF'^ff0000dirdnl^3355FF'という文字を押すと、石板から奇妙なピッという音が鳴ったが、他には何も起きなかった。他の文字を押す必要があるのかもしれない。^000000
+^3355FFYou press the word '^ff0000tkaryf^3355FF,' and another beep was emitted from the slab.^000000	^3355FF'^ff0000tkaryf^3355FF'という文字を押すと、石板からもう一度ピッという音が鳴った。^000000
+^3355FFYou press on the word '^ff0000ghswka^3355FF,' resulting in an affirmative beep. Nothing has still happened, so perhaps you must press another word.^000000	^3355FF'^ff0000ghswka^3355FF'という文字を押すと、肯定的なピッという音が鳴った。まだ何も起きていないので、別の文字を押す必要があるのかもしれない。^000000
+I mean, there are guys	つまり、Bloody Murdererの
+like Bloody Murderer out	ような連中が
+against me! Less manly	私に逆らうなんて！Injusticeより男らしくないだと？！
+than Injustice?! I'll just	私はただ
+So you've finished the	Level 4 Cookbookを
+Level 4 Cookbook. That's	終えたのですね。それは
+You're done with the	Level 5 Cookbookを
+Level 5 Cookbook? Good	終えたのですか？よろしい
+and I'll let you borrow a	Level 3 Cookbookをお貸ししますから
+Level 3 Cookbook, okay?	それでいいですね？
+One, two, three, four, five,	1、2、3、4、5、
+six... 99997, 99998, 99999...	6……99997、99998、99999……
+70 Steel, 5 Eluniums, 3	Steelを70個、Eluniumを5個、
+Oridecons, 70 Coal, 50 Rusty	Oridecon 3個、Coal 70個、Rusty
+Screws, and a fee of	Screw 50個、それと手数料
+At Four, a tender kiss...	4時には、優しいキス……
+At Seven, you fall in love...	7時には、恋に落ちる……
+Does a knight have to get ^FF0000five Candy Canes^000000 and	騎士は^FF0000Candy Caneを5個^000000と
+^FF0000 three witherless roses^000000	^FF0000Witherless Roseを3本^000000も集めねばならないのか
+You then need to give me:^ff0000 5 Red Herbs^000000,^00bb00 5 Clovers^000000, and an^aaaa00 Old Bandage^000000.	それから、^ff0000Red Herbを5個^000000、^00bb00Cloverを5個^000000、そして^aaaa00Old Bandage^000000を1つ渡してもらおう。
+You can get the bandage from the^0000ff 'Newbie Assistant'^000000 located on the second floor of the Castle.	包帯は、砦の2階にいる^0000ff「Newbie Assistant」^000000からもらえる。
+Being a Swordsman or Knight comes with a lot of responsibility and requires a great deal of self sacrifice.	SwordmanやKnightという立場には大きな責任が伴い、多大な自己犠牲が求められます。
+For Swordsmen and Knights there is a wonderful skill that can aid in the recovery of HP.	SwordmanとKnightには、HPの回復を助けるすばらしいスキルがあります。
+over this stronghold. The one	この砦を守り抜け。Emperiumを
+that breaks the Emperium will	破壊した者が
+need to do is destroy this	あとはこのEmperiumを
+Emperium to gain ownership	破壊して、所有権を
+You can make one investment	投資は1日に1回できますが、
+each day, but if you can make	追加のZenyを支払えば
+two investments if you pay	2回投資することもできます。
+durability of our Guardians	GuardianやEmperiumの耐久力を高めます。
+and the Emperium. We'll need	必要になるのは
+Items in the Treasure Room	宝物庫のアイテムは
+are produced once each day.	1日に1回生産されます。
+was activated to keep the	Crest Pieceが作動しないように
+Crest Piece from activating	作動させていた。
+^3355FF*Scribble*	^3355FFカキカキ……
+*Scribble*^000000	カキカキ……^000000
+Herbs... 1 Yellow Potions...	Herbを10個……Yellow Potionを1個……
+best chance of entering the Thor	Thor Volcanoの野営地に怪しまれず
+Volcano camp without suspicion.	入り込める最大の好機です。
+Second	2番目
+Third	3番目
+Fourth	4番目
+thanks to my friends, ^3355FFRochito^000000,	^3355FFRockha^000000にも、私からの感謝を
+Why don't you keep one of the feathers? Who knows? It may bring you good luck.	羽を1枚持っていったらどうだい？もしかしたら、幸運を運んでくれるかもしれないよ。
+^660000You picked up one of the big dark feathers from the ground.	^660000地面に落ちていた大きな黒い羽を1枚拾った。
+One!	1つ！
+Ok! I will pick one of them up!	よし！その中から1つ拾ってみよう！
+I understand that it takes	5分もあれば
+You couldn't outyell her	Megaphoneを使っても
+even with a Megaphone.	彼女の声には勝てないわよ。
+^666666You didn't bring	^666666Large Jellopyを
+any Large Jellopy...?^000000.	持ってきていないようですね……？^000000
+clothes, like a Formal Suit	Formal SuitやTuxedoのような
+or a Tuxedo, for important	素敵な服を
+This is the first volume of the report. I'm glad that we've restored atleast the first part.	これは報告書の第1巻です。少なくとも第1部は復元できてよかったです。
+Unfortunately, this is the first volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	残念ながら、これはすでに復元済みの報告書の第1巻です。申し訳ありませんが、残りの巻のページを探す必要があります。
+This is the second volume of the report. I'm glad that we've restored atleast the second part.	これは報告書の第2巻です。少なくとも第2部は復元できてよかったです。
+Unfortunately, this is the second volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	残念ながら、これはすでに復元済みの報告書の第2巻です。申し訳ありませんが、残りの巻のページを探す必要があります。
+This is the third volume of the report. I'm glad that we've restored atleast the third part.	これは報告書の第3巻です。少なくとも第3部は復元できてよかったです。
+Unfortunately, this is the third volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	残念ながら、これはすでに復元済みの報告書の第3巻です。申し訳ありませんが、残りの巻のページを探す必要があります。
+This is the fourth volume of the report. I'm glad that we've restored atleast the fourth part.	これは報告書の第4巻です。少なくとも第4部は復元できてよかったです。
+Unfortunately, this is the fourth volume of the report which we've restored already. I'm sorry, but we need to find pages for the rest of the volumes.	残念ながら、これはすでに復元済みの報告書の第4巻です。申し訳ありませんが、残りの巻のページを探す必要があります。
+First Gem is buried under the Mushroom-like structure near Fairy's village.	1つ目の宝石は、Fairyの村の近くにあるキノコのような建造物の下に埋まっています。
+And the Second Gem is buried under the tree near Giant's village.	そして2つ目の宝石は、Giantの村の近くにある木の下に埋まっています。
+Bring back those two gems and that would help me greatly.	その2つの宝石を持ち帰ってくれれば、とても助かります。
+Retrieve three ^FF0000Lost Belongings^000000 from Tiyanak	Tiyanakから^FF0000Lost Belongings^000000を3個取り返してきてください
+Retrieve five ^FF0000Lost Belongings^000000 from Tiyanak	Tiyanakから^FF0000Lost Belongings^000000を5個取り返してきてください
+Anyway, the first floor door is open, so let's go inside.	とにかく、1階の扉は開いているから、中に入ろう。
+Everything would be meaningless if the second floor door is not opened.	2階の扉が開かなければ、すべて無意味になってしまいます。
+Don't you know how many others would want the book you already have? It's a bit selfish to want more than one, you know.	今お持ちの本を借りたい人がどれだけいるか、ご存じないのですか？ 2冊以上欲しがるなんて、少々身勝手ですよ。
+I have a lot	Poringの人形を
+of Poring dolls...	たくさん持っているの……
+^3355FFYou've gained a^000000	^3355FFTurtle Crystal keyを^000000
+^3355FFTurtle Crystal key.^000000	^3355FF手に入れた。^000000
+^3355FFThere are so many Turtle^000000	^3355FFTurtle Islandでしか^000000
+^3355FFCrystals that can only be^000000	^3355FF見つからないTurtle Crystalが^000000
+^3355FFfound on Turtle island.^000000	^3355FFたくさんある。^000000
+That's too bad. Change is a very fun thing.	それは残念だ。変化はとても楽しいものなのに。
+...Change...	……変化……
+700z A set!	700z 1セット！
+74z A piece!	74z 1個！
+350z A set!	350z 1セット！
+37z A piece!	37z 1個！
+She is the best cook when it	Tom Yum Goongを作らせたら
+comes to Tom Yum Goong!	彼女が一番の料理人です！
+There's more to do than	Comodoには、ギャンブル以外にも
+gambling in Comodo, you	やることがあるのよ。
+listen, you want to learn more	聞いて、Comodo Cheeseについて
+about Comodo Cheese, right?	もっと知りたいんでしょう？
+you want to learn more about	幻のComodo Cheeseについて
+the elusive Comodo Cheese.	知りたいなら、
+There is man that you	Comodoで見つけなければならない
+must find in Comodo named	男がいる。名前は
+presenses of the Book of the	Book of the Lamb、Slate of Muriniel、
+Lamb, the Slate of Muriniel,	Awakening Stoneの存在は紛れもなく感じ取れる。
+Write down the first line of the song.	歌の1行目を書いてください。
+Write down the second line of the song.	歌の2行目を書いてください。
+Write down the third line of the song.	歌の3行目を書いてください。
+Write down the fourth line of the song.	歌の4行目を書いてください。
+A fragment from	Red Gemstoneの
+a Red Gemstone?	欠片だって？
+Finally, the first Tristram of	そしてついに、Gaebolg家の
+the Gaebolg family defeated	初代Tristramが
+suffer from the curse placed	Jormungandが倒される前にかけた
+by Jormungand before its defeat. 	呪いに苦しんでいる。 
+you please bring 1 Yellow	Yellow Gemstoneを1個と
+Gemstone and 1 Green Potion	Green Potionを1個、
+Yellow Gemstone and Green	少しだけかけた。
+^3355FFYou open a bottle of	^3355FFGreen Potionの瓶を開けて、
+Green Potion and insert a	Yellow Gemstoneを
+Yellow Gemstone. The gem	入れた。宝石が
+You can buy one acorn for 100zeny!	どんぐり1個100Zenyで買えるよ！
+Buy one.	1つ買う。
+Excuse me, have you heard of a keymaker who knows how to make a '^0000ffGolden Key^000000'?	すみません、'^0000ffGolden Key^000000'の作り方を知っている鍵職人をご存じですか？
+Hmm, are you an adventurer? Who told you about the '^0000ffGolden Key^000000'?	ふむ、あなたは冒険者ですか？ '^0000ffGolden Key^000000'のことは誰から聞いたのですか？
+How many do you want me to make? Tell me the number less than 100. If you don't want, tell me zero. Kehehehehe.	いくつ作ってほしいんだい？ 100未満の数を言いな。いらないなら0と言いな。ケヘヘヘヘ。
+- Baba Yaga grinds the Banannas -	- Baba YagaがBannanaをすりつぶす -
+Who was the second?	2番目は誰だった？
+Who was the third?	3番目は誰だった？
+And then who was the forth?	それで、4番目は誰だった？
+If you just toss the	もしSardonyxを
+Sardonyx over here,	こちらへ投げてくれれば、
+I'll summon all the High	High Priestと
+Priests and Priestesses	High Priestessを全員召喚しよう
+I heard that you obtained	Unlucky Emeraldを
+the Unlucky Emerald from	手に入れたと聞きましたよ。
+and ask him to examine your	Unlucky Emeraldを
+Unlucky Emerald? The more	調べてもらうのです。
+It better not be something	GarletやZargonのような
+like a Garlet or a Zargon!	ものでなければいいが！
+You need Detrimindexta	Counteragentを作るには、
+to make a Counteragent,	Detrimindextaが必要なんだ。
+As they lost their jobs to guardians, they rose in rebellion called ^FF0000Mercenary Rebellion^000000.	守護者に仕事を奪われた彼らは、^FF0000傭兵の反乱^000000と呼ばれる反乱を起こした。
+This Mercenary Rebellion was greatly responded to by the public.	この傭兵の反乱は、世間から大きな反響を呼んだ。
+in the Mercenary Rebellion.	傭兵の反乱で。
+- You told him what you knew about the Mercenary Rebellion. -	- あなたは傭兵の反乱について知っていることを彼に話した。 -
+Jellopies.	Jellopyを。
+You can freakin' find	Jellopyなんて、
+Jellopy anywhere! I meant,	どこにでもあるだろ！つまり、
+...Only one?	……1個だけ？
+Look at me. I asked	私を見てください。5個
+You sure you want to pay	本当にMegaphoneの代金を
+the money for a Megaphone?	支払うおつもりですか？
+^3355FFYou use the power	^3355FFあなたはButterfly Wingの
+of a Butterfly Wing to	力を使って、
+Would you mind if I keep	この Transparent Plate を
+this Transparent Plate for	預かってもいいかな？
+You know, that was my ninety-third attempt to make a fire with wet firewood.	ほら、濡れた薪で火を起こそうとしたのは、これで93回目だったんだ。
+Wait, was that the ninty fourth ot ninety fifth?	待てよ、94回目だったか、95回目だったか？
+[Familiar Female Voice]	[聞き覚えのある女性の声]
+Shut up! It's creepy that you all look alike. Bring it on! I'm not afraid of you!	黙れ！みんな同じ顔でうんざりだ！かかってこい！お前たちなんて怖くない！
+Arc gave me three Yggdrasilberries and...	Arcが私にYggdrasilberryを3個くれて、それから……
+I've found... three. Six of them should be enough.	3個見つけた……。6個あれば十分だろう。
+tell you know about the Rune	Rune StoneとYmir's Heart Pieceについて
+Stone and Ymir's Heart Piece.	知っていることを教えてください。
+flights and suffers from the	Gremlinの侵入に悩まされているため、
+Gremlin invasions, so we are	我々は
+You might learn more about	Ymir's Heart Pieceについて、
+Ymir's Heart Piece, you know?	もっと分かるかもしれないぞ？
+There are four of us.	私たちは4人です。
+Two?	2人？
+Good. There are three adventurers in the tower right now.	よし。今、塔の中には冒険者が3人いる。
+The first adventurer went inside just now. He's pretty young and I gave him a good scolding. You'll find him in just a few minutes.	1人目の冒険者はさっき入ったばかりだ。かなり若かったので、きつく叱っておいたよ。あと数分もすれば会えるだろう。
+The second adventurer seemed like an uptight lady. I wonder how she's doing.	2人目の冒険者は、堅物そうな女性だった。どうしているやら。
+The third adventurer is the problem here...I don't know what he's doing but he's been inside for about a month now.	3人目の冒険者が問題でな……何をしているのかは知らんが、もう1か月ほど中にいるんだ。
+Only one can, dear.	1個だけよ、あなた。
+Since you will be our team's practicing partner, please come back in an hour.	あなたには私たちのチームの練習相手になってもらうので、1時間後にまた来てください。
+I was very sick and had to take a day off...	ひどい病気で、1日休まなきゃならなかったんだ……
+Just one freaking day...	たった1日なのに……
+Of course! There are several of them but you must get the three thickest ones.	もちろん！何本かありますが、一番太い3本を手に入れなければなりません。
+These three manes are the weak point. You can tame a Tikbalang by pulling the manes out.	この3本のたてがみが弱点です。たてがみを抜けば、Tikbalangを手なずけられます。
+It is too dangerous to fight against	Bakonawaと戦うのは
+Bakonawa. There is a chance	あまりに危険です。
+Recently, there have been more people that have	最近、Bakonawaに
+been harmed by Bakonawa.	傷つけられる人がさらに増えています。
+It seems we would no longer be able to	もうBakonawaを鎮める儀式は
+hold rituals to calm Bakonawa.	行えなくなりそうです。
+The second trap will be set up	2つ目の罠は、
+near a place where it connects from	Baryo Mahiwaga FieldからBakonawa Lakeへ
+Baryo Mahiwaga Field to Bakonawa Lake.	つながる場所の近くに仕掛けます。
+We just finished our village meeting on	Bakonawaをどうするかについての
+what to do about Bakonawa.	村の会議が、ちょうど終わったところです。
+seven ^FF0000Lost Belongings^000000	^FF0000Lost Belongings^000000を7個
+Retrieve seven ^FF0000Lost Belongings^000000 from Tiyanak	Tiyanakから^FF0000Lost Belongings^000000を7個取り戻す
+A random skill is casted up to the first and second steps but	1段階目と2段階目まではランダムなスキルが発動するが、
+There is a risk of the item breaking during the third upgrade.	3段階目の強化では、アイテムが壊れる危険がある。
+first step of upgrade.	強化の1段階目。
+First upgrade step requires ^8000801 Sapha Certification^000000. Do you want to proceed?	強化の1段階目には^800080Sapha Certificationが1個^000000必要だ。進めるか？
+second step of upgrade.	強化の2段階目。
+Second upgrade step requires ^9900992 Exploit Certifications of Sapha^000000. Do you want to proceed?	強化の2段階目には^990099Exploit Certifications of Saphaが2個^000000必要だ。進めるか？
+There was only one floor inside the mine,	鉱山の中はもともと1階しかなかったが、
+but recently, we've drilled another floor below it.	最近、その下にもう1階掘り進めたんだ。
+There are a lot of ores buried in that floor, so we've been producing several times the amount we did on the first floor.	その階には鉱石がたくさん埋まっていて、1階の数倍の量を産出している。
+We know another passage leads to the second floor of the mine.	鉱山の2階へつながる別の通路があることも分かっている。
+Soon, I'm going to take a few miners who recovered enough to work on the second floor of the mine.	もうすぐ、働けるまで回復した鉱夫を何人か連れて、鉱山の2階へ行くつもりだ。
+The Cacti and the members of this village are on good terms, and recently more coyotes have been seen along the road that leads to their village.	Cactusたちとこの村の者は仲が良いのだが、最近、彼らの村へ続く道沿いでCoyoteをよく見かけるようになった。
+Coyotes aren't aggressive, but they still keep the Cacti from coming in and out of their village freely.	Coyoteは攻撃的ではないが、それでもCactusたちが村を自由に出入りする妨げにはなっている。
+From the four puddles around the village,	村の周りにある4つの水たまりから、
+We are the legendary order of the Neighborhood Knights, founded just five minutes ago!	我々は5分前に結成された、伝説のNeighborhood Knights団だ！
+We have four chiefs but no foot soldiers...	団長は4人もいるのに、兵隊がいない……
+You may be tempted by the aroma of our ^006400Satay^000000 and you may eat one but, if you eat more than that you won't be able to share the ^006400Satay^000000	^006400Satay^000000の香りに誘われて1本食べるのはいいが、それ以上食べたら^006400Satay^000000を
+If you are attracted by the aroma of the ^006400Satay^000000, you may eat one but, if you eat more you won't be able to share ^006400Satay^000000 with our friends.	^006400Satay^000000の香りに誘われて1本食べるのはいいが、それ以上食べたら、友達と^006400Satay^000000を分けられなくなるぞ。
+Second person to be delivered ^006400Satay^000000 is someone who stays across the river.	^006400Satay^000000を届ける2人目は、川の向こうにいる人だ。
+First is ^006400KVM^000000. It is a 5vs5 battle with the goal of reducing the number of people on either side.	1つ目は^006400KVM^000000。5対5の戦いで、どちらかの人数を減らすことが目的だ。
+The second one is 10vs10. You attack the supply depots of your opponents and in turn, you protect your supply depots. This is called ^006400Tierra^000000.	2つ目は10対10だ。敵の補給所を攻撃し、自分たちの補給所を守る。これを^006400Tierra^000000という。
+The third and final one is called ^006400Flavius^000000. This one is also 10vs10. For this one, you attack the crystals of your opponents while trying to protect your own.	3つ目、最後は^006400Flavius^000000という。これも10対10だ。自分たちのクリスタルを守りながら、敵のクリスタルを攻撃する。
+Exactly... now it's time to hunt Orc Ladies.	その通り……さあ、Orc Ladyを狩る時間だ。
+If you want to conquer Orc Village completely, you should kill them before they have more Orc Babies.	Orc Villageを完全に制圧したいなら、Orc Babyがこれ以上増える前に倒すことだ。
+One Eden Group Hat.	Eden Group Hat 1個。
+One Eden Group Uniform I.	Eden Group Uniform I 1個。
+One pair of Eden Group Boots I.	Eden Group Boots I 1組。
+One Eden Group Manteau.	Eden Group Manteau 1個。
+If you're interested in my offer, get me the Jellopies I mentioned.	俺の話に興味があるなら、言ったとおりJellopyを持ってこい。
+Hmm, look dude, I said 3 Jellopies for 1 Carrot... got it?	なあ、Jellopy3個とCarrot1個だと言っただろ……分かったか？
+Martins can be found in the Mjolnir Dead Pit, but the second floor is dangerous, so be careful!	MartinはMjolnir Dead Pitにいますが、2階は危険なので気をつけてください！
+The monster ^FF0000Venatu^000000 in juperos has 4 types of colors. Which means there are four types of monsters.	juperosにいるモンスターの^FF0000Venatu^000000には4色あります。つまり、4種類のモンスターがいるということです。
+I thought they are the same because they look the same. Is it only me? I can not distinguish. Hunt 30 of each Green, Orange and Blue ones just to be sure.	見た目が同じだから同じものだと思っていたのですが、私だけでしょうか？区別がつきません。念のため、緑、オレンジ、青をそれぞれ30匹ずつ狩ってください。
+Egnigem Cenia (Swordman Monster)	Egnigem Cenia (Swordmanモンスター)
+Armeyer Dinze (Merchant Monster)	Armeyer Dinze (Merchantモンスター)
+Wickebine Tres (Thief Monster)	Wickebine Tres (Thiefモンスター)
+Kavach Icarus (Archer Monster)	Kavach Icarus (Archerモンスター)
+Errende Ebecee (Acolyte Monster)	Errende Ebecee (Acolyteモンスター)
+Laurell Weinder (Mage Monster)	Laurell Weinder (Mageモンスター)
+I am making a story about Uni-Horn Scaraba. One means less than two!~ I started but it is difficult to finish. Can you help me?	Uni-Horn Scarabaについての物語を作っているの。1つは2つより少ない！～始めてはみたけど、終わらせるのが難しくて。手伝ってくれる？
+They also have some stories right? First, I wonder about the shape of the one with one horn.	彼らにも物語があるのよね？まず、1本角のものの形が気になるわ。
+I am making a story... Two means less than three~ I started to make a story but I can not finish. Will you help me?	物語を作っているの……2つは3つより少ない～物語を作り始めたけど、終わらせられなくて。手伝ってくれる？
+That horn thing bothers me a little bit. What is the difference between one and two horns? Just appearance?	あの角のことが少し気になるの。1本角と2本角の違いって何？ただの見た目？
+^ff0000You have already invested twice today, and that's the limit.^000000 I'm expecting to see our riches grow at a high level.	^ff0000本日はすでに2回投資されましたので、それが上限です。^000000 私たちの富が大きく増えるのを楽しみにしております。
+You can invest up to two times a day, but the second time costs more	投資は1日に2回までできますが、2回目は費用が高くなります
