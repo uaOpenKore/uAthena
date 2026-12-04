@@ -15230,3 +15230,153 @@ These roots stretch into 3 different places.	這些根延伸到 3 個不同的�
 The first root reaches Asgard where the gods live and 	第一條根延伸到眾神居住的 Asgard，
 where we, mere humans, haven't yet explored or experienced.	那是我們凡人尚未探索或經歷過的地方。
 The second root reaches Jotunnheim where all the giants live.	第二條根延伸到所有巨人居住的 Jotunnheim。
+We've been told this name many times through myths and legends.	我們在神話與傳說中多次聽過這個名字。
+The third one reaches Niflheim.	第三條根延伸到 Niflheim。
+That place is rumored to be covered with a thick, black fog.	據說那個地方被濃厚的黑霧覆蓋。
+Items, such as Seed of Yggdrasil, Yggdrasilbrry and Leaf of Yggdrasil are	Seed of Yggdrasil、Yggdrasilberry 和 Leaf of Yggdrasil 等道具
+considered a part of Yggdrasil tree.	被視為 Yggdrasil 樹的一部分。
+Yggdrasilberry has a fascinating scent that is rumored to	Yggdrasilberry 有迷人的香氣，據說能
+restore full HP and SP at once.	一次完全恢復 HP 和 SP。
+The seed of Yggdrasil which has the fragrance of a blooming flower and the flavor of nut is rumored to	Yggdrasil 的種子有盛開花朵的芬芳和堅果的風味，據說能
+restore half of HP and SP at once.	一次恢復一半的 HP 和 SP。
+The leaf of Yggdrasil which is filled with vital force is rumored to	充滿生命力的 Yggdrasil 之葉，據說能
+revive the dead, bringing them back to this world.	讓死者復活，把他們帶回這個世界。
+Lastly... if by some chance you discover a way into Asgard in the future, 	最後……如果將來你碰巧發現通往 Asgard 的路，
+I hope you will find the Yggdrasil tree.	希望你能找到 Yggdrasil 樹。
+Even though the story of the Yggdrasil tree only exists in myths and legends, 	即使 Yggdrasil 樹的故事只存在於神話與傳說中，
+we Sages are obligated to discover the truth of the Yggdrasil tree.	我們 Sage 也有義務找出 Yggdrasil 樹的真相。
+That is the end of today's class.	今天的課到此結束。
+Please record the articles you've learned today, and try to remember as much as you can.	請記錄今天學到的內容，盡量記住。
+In the next class, you will write a thesis about Yggdrasil...	下一堂課，你要寫一篇關於 Yggdrasil 的論文……
+Please bring the following items to prepare for class.	請帶來以下道具為上課做準備。
+^3355FF1 Empty Bottle^000000 which will be used for holding the squid ink.	^3355FF1 個 Empty Bottle^000000 用來裝烏賊墨汁。
+I will help you to write your thesis when you're ready with all those items.	等你備齊所有道具，我會幫你寫論文。
+I am looking forward to the next class with you.	我期待和你上下一堂課。
+Now, you're writing your thesis.	現在，你在寫論文。
+I will assist you with your writing.	我會協助你寫作。
+.....There is a ocean around the continent,	……大陸周圍有一片海洋，
+The ocean is coiled up by	盤踞在海洋中的是
+The continent consists of three places such as,	大陸由以下三個地方組成，
+Mt.Mjolnir, where spiders live,	Mt.Mjolnir，蜘蛛居住之地，
+Uranos, where titans live,	Uranos，巨人居住之地，
+Utgard, where titans live,	Utgard，巨人居住之地，
+Mt.Mjolnir where spiders live,	Mt.Mjolnir 蜘蛛居住之地，
+Uranos where titans live,	Uranos 巨人居住之地，
+Utgard where titans live,	Utgard 巨人居住之地，
+Midgard, where humans live,	Midgard，人類居住之地，
+Rune-Midgarts where humans live,	Rune-Midgarts 人類居住之地，
+Midgard, where humans live in,	Midgard，人類所居住之地，
+Rune-Midgarts, where humans live,	Rune-Midgarts，人類居住之地，
+Abguard, where gods live.	Abguard，眾神居住之地。
+Abguard where gods live.	Abguard 眾神居住之地。
+The continent consists of the three places stated above.	大陸由上述三個地方組成。
+.....as we studied from the last class,	……如我們上一堂課所學，
+Yggdrasil is...	Yggdrasil 是……
+The root of Yggdrasil is divided into 3 parts. Those parts reach to 3 places...	Yggdrasil 的根分成 3 部分。那些部分延伸到 3 個地方……
+One who has a Seed of Yggdrasil,	擁有 Seed of Yggdrasil 的人，
+Oh, did you finish already? Well done.	喔，你已經寫完了？做得好。
+Please handle this with care, because you won't be able to do this ever again.	請小心保管，因為你再也無法做這件事了。
+I assume you're ready to submit your work to the dean.	我想你準備好把作品交給院長了。
+Whether you will pass the test or not is his decision.	你是否通過測驗由他決定。
+I am not sure that you're ready to write a thesis.	我不確定你準備好寫論文了。
+I am afraid to say I already informed you of what you need.	很遺憾，我已經告訴過你需要什麼了。
+I will assist you in writing your thesis.	我會協助你寫論文。
+Please bring all those items with you.	請把所有那些道具帶來。
+Huh? Aren't you supposed to head over to the dean?	咦？你不是應該去找院長嗎？
+If you've finished writing your thesis, please bring it to the dean.	如果你寫完論文了，請把它交給院長。
+You can have only one chance to write your thesis before you become a Sage.	成為 Sage 之前，你只有一次寫論文的機會。
+So please move on.	所以請繼續前進。
+I am not sure if you have business with me, but please come back later.	我不確定你找我有沒有事，但請晚點再來。
+I have some issues to think about..	我有一些問題要思考……
+What is your business with me?	你找我有什麼事？
+You must make a reservation a week in advance if you have any questions.	如果你有任何問題，必須提前一週預約。
+You don't know how busy person I am...don't you?	你不知道我有多忙……對吧？
+If you're a Sage, you're supposed to know about me by now.	如果你是 Sage，現在應該已經知道我了。
+You have too much time on your hands. Go explore some dungeons.	你時間太多了。去探索一些地下城吧。
+I think it will be more helpful than wasting your time on me.	我想那會比把時間浪費在我身上更有幫助。
+What brings you to me, kid?	什麼風把你吹來的，小鬼？
+You'd better go out and play with your pals. 	你最好出去和你的朋友玩。
+This is not a place where you can fool around.	這裡不是你能胡鬧的地方。
+Hmm? What brings you to me? Are you interested in watching monsters?	嗯？什麼風把你吹來的？你對觀察怪物有興趣嗎？
+You're allowed to watch. However, do not disturb them by making any fuss.	你可以看。不過，別吵鬧打擾牠們。
+And keep your hands off, some of these guys are way too dangerous to touch.	還有別伸手，這些傢伙有些危險到不能碰。
+By the way, if you catch any rare monsters in future, let me know.	順便說，如果你將來抓到任何稀有怪物，告訴我。
+I am willing to purchase those at any cost.	我願意不惜代價收購。
+Welcome to my class, did you earn good results in the practical exam?	歡迎來上我的課，你的實作測驗成績好嗎？
+My name is Lucius Celsus, the expert of Biology.	我的名字是 Lucius Celsus，生物學專家。
+Huh...how rude of you! You're expected to introduce yourself to me as soon as I greet you!	嗯……你真沒禮貌！我一跟你打招呼，你就應該向我自我介紹！
+What is your name, young one?	你叫什麼名字，年輕人？
+A fine name. It's nice to meet you.	好名字。很高興認識你。
+So, are you aware of the subject you're studying?	那麼，你知道你要研究的主題嗎？
+As you know, your topic of study is monsters.	如你所知，你的研究主題是怪物。
+How many times have you fought with monsters?	你和怪物戰鬥過幾次？
+Well, I can't even count.	嗯，多到數不清。
+A few times, I guess...	我想幾次吧……
+Oh shut up, you brat. Don't be so sure about yourself.	喔閉嘴，你這小鬼。別對自己那麼有把握。
+Even if you have much experience with monsters, you will have a hard time comprehending my lecture.	即使你和怪物交手的經驗很多，也會很難理解我的講課。
+Yes, that's what I guessed about you. You're just book smart.	是的，我就猜你是這樣。你只有書本上的聰明。
+However, I am sure you will encounter most of the monsters mentioned in my lecture.	不過，我確定你會遇到我講課中提到的大部分怪物。
+Make sure you're ready for the practical examination during my lecture.	確保你在我講課期間準備好實作測驗。
+5 ^3355FFTentacle^000000,	5 個 ^3355FFTentacle^000000，
+5 ^3355FFSingle Cell^000000,	5 個 ^3355FFSingle Cell^000000，
+5 ^3355FFFish Tail^000000.	5 個 ^3355FFFish Tail^000000。
+5 ^3355FFClam Flesh^000000,	5 個 ^3355FFClam Flesh^000000，
+5 ^3355FFHeart of Mermaid^000000.	5 個 ^3355FFHeart of Mermaid^000000。
+Go bring following items to me.	去把以下道具帶來給我。
+5 ^3355FFTendon^000000,	5 個 ^3355FFTendon^000000，
+5 ^3355FFSharp Scale^000000.	5 個 ^3355FFSharp Scale^000000。
+You showed great effort to gather all of those.	你為了收集那些東西展現了極大的努力。
+Well, I am not sure if you gathered them by yourself or bought them from shops...	嗯，我不確定你是自己收集的還是從商店買的……
+Somehow the monsters that drop those items have something in common.	總之，掉落那些道具的怪物有一個共同點。
+Can you tell me what that similarity is?	你能告訴我那個相似之處是什麼嗎？
+They possess water property.	牠們具有水屬性。
+They are fishes.	牠們是魚類。
+They are aggressive.	牠們會主動攻擊。
+Um...they monsters.	嗯……牠們是怪物。
+...I didn't know Phens were aggressive nowadays?	……我怎麼不知道 Phen 現在會主動攻擊了？
+Or do Marina and Plankton team up to start a fight with you?	還是 Marina 和 Plankton 會聯手找你打架？
+All the monsters from which you obtained these items are not agressive... get a grip.	你取得這些道具的怪物全都不會主動攻擊……清醒點。
+They are all fishes and possess water property.	牠們全都是魚類，而且具有水屬性。
+What...! What are you here for!? You are here to study about specific monsters, microcephalic moron!	什麼……！你來這裡做什麼！？你是來研究特定怪物的，你這小腦袋的白痴！
+Sigh...they are all fishes and possess water property.	唉……牠們全都是魚類，而且具有水屬性。
+Not all fish class monsters possess water property, but most of them do.	並非所有魚類怪物都具有水屬性，但大部分是。
+So which kind of magic would work best on most fish class monsters?	那麼哪一種魔法對大部分魚類怪物最有效？
+Lightening Bolt.	Lightening Bolt。
+Fire Bolt.	Fire Bolt。
+Thunder Storm.	Thunder Storm。
+Frost Diver.	Frost Diver。
+That's right, Lightening Bolt, which possesses the wind property, works best on water property monsters.	沒錯，具有風屬性的 Lightening Bolt 對水屬性怪物最有效。
+Although you might want to be careful of monsters that recognize magic casting.	不過你可能要小心會偵測詠唱的怪物。
+What? Fire Bolt! Fire cannot beat water, you imbecile!	什麼？Fire Bolt！火贏不了水，你這蠢蛋！
+Most fishes are attributed with the water property. Therefore, they are weak to wind property magic spells. Don't you get it?	大部分魚類被賦予水屬性。因此，牠們弱於風屬性魔法。你懂不懂？
+Yeah, Thunder Storm spell is fine... it's a wind property spell.	是啊，Thunder Storm 也可以……那是風屬性法術。
+However, you will be in trouble if you use the spell in a poorly chosen spot.	不過，如果在選錯的地點使用這個法術，你會有麻煩。
+I can't fathom such stupidity! This question asks you to choose a property that counters water! Don't you get it?	我無法理解這種愚蠢！這個問題要你選出剋制水的屬性！你懂不懂？
+Logically, any magic spell possessing the water property cannot overcome the water atrribute monsters!	按照邏輯，任何具有水屬性的魔法都無法戰勝水屬性的怪物！
+By the way, although some monsters such as Penomena or Aster are considered to be fish class monsters, 	順便說，雖然像 Penomena 或 Aster 這樣的怪物被視為魚類怪物，
+they have a different property than the others. You'd better be careful with them.	但牠們的屬性與其他怪物不同。你最好小心牠們。
+Okay, let me teach you about insect monsters.	好，讓我教你關於昆蟲怪物的事。
+Let's see... hmm... hmm...	我看看……嗯……嗯……
+5 ^3355FFShell^000000,	5 個 ^3355FFShell^000000，
+5 ^3355FFInsect Feeler^000000.	5 個 ^3355FFInsect Feeler^000000。
+5 ^3355FFHorn^000000,	5 個 ^3355FFHorn^000000，
+5 ^3355FFSnail's Shell^000000,	5 個 ^3355FFSnail's Shell^000000，
+5 ^3355FFMoth Dust^000000.	5 個 ^3355FFMoth Dust^000000。
+5 ^3355FFWorm Peeling^000000,	5 個 ^3355FFWorm Peeling^000000，
+5 ^3355FFRainbow Shell^000000.	5 個 ^3355FFRainbow Shell^000000。
+5 ^3355FFSolid Shell^000000.	5 個 ^3355FFSolid Shell^000000。
+What, you already forgot what I told you just a minute before?	什麼，你已經忘了我一分鐘前告訴你的事？
+What a nusance... listen carefully this time.	真麻煩……這次仔細聽。
+Well done. So, did you watch insects while gathering those items?	做得好。那麼，你在收集那些道具時有觀察昆蟲嗎？
+Oh well, I believe you did a good job with the task.	嗯，我相信你把任務做得很好。
+Insect class monsters do not share the same property most of the time, 	昆蟲類怪物大多數時候屬性並不相同，
+You must think twice before you cast a magic spell on an insect.	對昆蟲施放魔法前你必須三思。
+It's remarkable that insects can detect hidden objects.	值得注意的是昆蟲能偵測隱藏的物體。
+Therefore, any hiding skill such as the Hiding skill or Cloaking skill will not work on insect monsters.	因此，任何隱匿技能，例如 Hiding 或 Cloaking 技能，對昆蟲怪物都無效。
+Some insects form a group and live together.	有些昆蟲會成群一起生活。
+They are controlled by the head of the group...	牠們由群體的首領控制……
+For instance, Maya the queen ant...	例如，螞蟻女王 Maya……
+Mistress, the queen of hornets,	黃蜂女王 Mistress，
+or Golden Thiefbug, the king of thiefbugs...	或是 Thiefbug 之王 Golden Thiefbug……
+You cannot beat those boss monsters alone, 	你無法獨自打倒那些 boss 怪物，
+you'd better form a party if you want to fight with them.	如果你想和牠們戰鬥，最好組隊。
