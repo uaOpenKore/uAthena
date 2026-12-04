@@ -4167,3 +4167,601 @@ because I am so nice.	因為我人很好。
 Is it right?	對吧？
 have you met the Assistants?	你見過助手們了嗎？
 Send me to the next course.	送我去下一個課程。
+Assistants?	助手們？
+Oh, Right.	喔，對了。
+You should go to the Practical Lecture Course.	你應該去上實作課程。
+Ah, I wish I could hunt mobs in the field.	啊，真希望我也能去野外打怪。
+This job is so boring.	這份工作好無聊。
+My fists have gotten a bit rusty.	我的拳頭都有點生鏽了。
+Ok, I will send you! You should grow up well!	好，我送你過去！你要好好成長喔！
+Huh? you look like	咦？你看起來像
+'you didn't do it before'.	「以前沒做過」的樣子。
+Listen to me. We teach briefly,	聽我說。我們盡可能
+not boring, but fast	教得簡短、不無聊，
+as much as we can.	而且快速。
+However, it is not good enough for	不過，對某些人來說，
+some people educationally.	在教學上還不夠充分。
+There will be some people who	總有一些人
+want to learn more.	想學更多。
+so, to satisfy this, some	所以，為了滿足他們，
+Assistants	就有一些助手
+exist to help those people.	在這裡幫助那些人。
+Go and meet them!	去找他們吧！
+Especially, Pitch Judas...	特別是 Pitch Judas……
+He will teach you well about skills.	他會好好教你技能的事。
+Even though he looks dangerous.	雖然他看起來很危險。
+Do you want to go to town? You can	你想去城鎮嗎？你可以
+use Kafra services.	使用 Kafra 服務。
+Make a right from here and go straight,	從這裡右轉直走，
+you will see her.	就會看到她。
+HaHaHa!	哈哈哈！
+Why don't you hurry up to meet	你何不快點去見
+her?	她呢？
+Good, there is nothing better than experiencing reality.	很好，沒有什麼比親身體驗更好的了。
+Practical Course!	實作課程！
+Hmm... I am so bored.	嗯……我好無聊。
+Huh? Are you new here?	咦？你是新來的嗎？
+You want to take an Item Lecture, don't you?	你想上道具課程，對吧？
+No, I just want to pass.	不，我只是想路過。
+Where is town?	城鎮在哪裡？
+I will make it a short lecture.	我會長話短說。
+I know you are bored.	我知道你很無聊。
+Firstly, open the 'Inventory' window.	首先，打開「背包」視窗。
+Click 'Item' in the Basic Information Window.	點擊基本資訊視窗中的「Item」。
+It will show you the items that it contains.	它會顯示裡面的道具。
+The inventory is divided into 3 sections such as item, equip and etc.	背包分成 3 個區塊：道具、裝備和其他。
+Now, would you click the item tab?	現在，你可以點擊道具分頁嗎？
+in the Inventory Window? I just	在背包視窗中？我剛
+gave you a Novice Potion. You can	給了你一瓶 Novice Potion。你可以
+drink it by double-clicking it. Go	雙擊它來喝。去
+ahead, try it!	試試看吧！
+Nice~!	很好~！
+And here's	這是
+a little reward	一點小獎勵，
+just for listening.	謝謝你認真聽。
+Let me explain about	我來說明
+When you click on the 'equip tab',	當你點擊「裝備分頁」時，
+you can view every item in your	可以看到你背包中
+inventory that you can equip. Let	所有可以裝備的道具。
+me give you some equipment so that	我給你一些裝備，
+you can try them on.	讓你試穿看看。
+Got them? Good.	拿到了嗎？很好。
+Now, double-click	現在，雙擊
+on the Novice Slippers	我剛給你的
+I just gave you to	Novice Slippers
+put them on.	把它穿上。
+Hooray~!	好耶~！
+You did it!	你做到了！
+press the ^0000FF'F12'^000000 key?	按一下 ^0000FF'F12'^000000 鍵？
+This will summon your	這會在畫面上叫出你的
+Hotkey bar on your screen.	快捷列。
+There is a column from ^0000FFF1 to F9^000000	有一列從 ^0000FFF1 到 F9^000000
+If you took a skill lecture,	如果你上過技能課程，
+you are supposed to have 'First Aid'.	應該會有「First Aid」。
+Drag the skill to the 'Short key window'.	把技能拖到「快捷鍵視窗」。
+Do you understand ?	懂了嗎？
+To use skills, you need some skill point,	要使用技能，你需要一些技能點數，
+and anyway, you cannot put passive skills in the 'Short key window'.	而且被動技能無法放進「快捷鍵視窗」。
+'Alice' simple and good quality lecture ends here.	「Alice」簡單又優質的課程到此結束。
+Lastly I will give you some items, which can help you.	最後我會給你一些能幫上忙的道具。
+However, ^FF0000do not use the Fly Wing or Butterfly Wing ^000000in these Training Grounds or you could be stuck here forever. Those items are for when you graduate, okay?	不過，^FF0000不要在訓練場裡使用 Fly Wing 或 Butterfly Wing^000000，否則你可能會永遠困在這裡。那些道具是畢業之後用的，好嗎？
+you some Job experience!	給你一些職業經驗值！
+Then, Practical Course!	那麼，實作課程！
+Is there any Instructor that you didn't meet yet?	還有你沒見過的教官嗎？
+They are not gracious as much as I am	他們沒有我這麼親切
+However, some assistants are really good,	不過，有些助手真的很棒，
+and there are some hidden things.	而且還有一些隱藏的東西。
+So if you want, you can stay here longer and know them.	所以如果你願意，可以在這裡多待一會兒認識他們。
+If not ask anybody and tell them where you want to go.	如果不想，就問任何人，告訴他們你想去哪裡。
+You didn't take a interface lecture.	你還沒上介面課程。
+Chris will be dissapointed.	Chris 會很失望的。
+Why don't you go and meet him?	你何不去見他呢？
+Ok, I will meet him.	好，我會去見他。
+It is boring, I want to go to Practical Course.	好無聊，我想去實作課程。
+What do I have todo to goto town?	要去城鎮該怎麼做？
+When you came here, you had to see 'Interface Instructor'.	你來這裡時，應該要先見「介面教官」。
+He is in the middle of the hall.	他在大廳的中央。
+Also he has some gifts for you!	而且他還有禮物要給你！
+You don't want to lose those presents, do you?	你不想錯過那些禮物吧？
+Oh, you didn't take ^0000FFSkill Lecture^000000 yet.	喔，你還沒上^0000FF技能課程^000000。
+Shecil will be dissapointed.	Shecil 會很失望的。
+Why don't you go meet her?	你何不去見她呢？
+Yes, I will meet her.	好，我會去見她。
+Boring, I want to go to Practical Course.	好無聊，我想去實作課程。
+How to get to town?	要怎麼去城鎮？
+Shecil is on the left side of the hall.	Shecil 在大廳的左邊。
+I will send you there.	我送你過去。
+Study Hard!	好好學習！
+Huh? did you get lost?	咦？你迷路了嗎？
+Do you need some help?	需要幫忙嗎？
+I think you learned enough.	我想你學得夠多了。
+Do you want to go somewhere?	你想去什麼地方嗎？
+I don't know where I can go.	我不知道我能去哪裡。
+Hmm... You already know how to use items and skills.	嗯……你已經知道怎麼使用道具和技能了。
+Practical Course still remains.	還剩下實作課程。
+Do you want to go to Practical Course?	你想去實作課程嗎？
+Then, I will send you.	那麼，我送你過去。
+You got your equipment that I gave you right?	你拿到我給你的裝備了吧？
+Wear those tight.	把它們穿好。
+Ok, I will let you go.	好，我放你走了。
+If you need anything, call me anytime.	需要什麼的話，隨時叫我。
+Boring	好無聊
+Do you want to go to the Practical Course directly?	你想直接去實作課程嗎？
+Hmmm... Did you meet every instructor?	嗯……你見過每位教官了嗎？
+It's better for you to meet all of them.	最好每一位都見過。
+Only Practical Course!	只要實作課程！
+Huh.. You are so energetic.	哈……你真有活力。
+I want you to listen to the instructor carefully.	我希望你仔細聽教官說的話。
+The information that you learn there may save your life.	你在那裡學到的資訊可能會救你一命。
+Ok, I will send you there.	好，我送你過去。
+Yes, You might want to meet people more here	對，你可能想在這裡多認識一些人
+there are some Assistants who can help you.	有一些助手可以幫助你。
+You ought to receive items as much as you can here	你應該在這裡盡量多領取道具
+then, you can leave.	然後再離開。
+If you want to go to town, you can ask the kafra Employee to go.	如果你想去城鎮，可以請 Kafra 職員送你去。
+Prontera, Morroc, Payon, etc...	Prontera、Morroc、Payon 等等……
+She will send you wherever you want to go	她會把你送到任何你想去的地方
+The Kafra services are	Kafra 服務是
+I've been dispatched from Kafra Corporation Headquarters to assist new players such as yourself.	我是從 Kafra Corporation 總部派來協助像你這樣的新玩家的。
+Please, take heed!	請注意！
+If you move to a town	如果你移動到城鎮
+^4d4dffYou will be unable to return to the Training Grounds ever again^000000.	^4d4dff你將再也無法回到訓練場^000000。
+Teleport Service	傳送服務
+About Kafra services	關於 Kafra 服務
+I see, you must want to teleport to a town in Rune-Midgard imediately. First, let me briefly inform you about the different towns and cities in Ragnarok.	我明白了，你一定想立刻傳送到 Rune-Midgard 的城鎮。首先，讓我簡單介紹 Ragnarok 的各個城鎮與城市。
+Prontera is the capital of the Rune-Midgards kingdom, and its satellite, Izlude, is closeby.	Prontera 是 Rune-Midgards 王國的首都，它的衛星城市 Izlude 就在附近。
+^996633Morroc^000000 is in the desert. It's the town where you can change your job to the Thief and Assassin classes.	^996633Morroc^000000 位於沙漠中。在那裡可以轉職為 Thief 與 Assassin。
+^006600Payon^000000 is in the mountains, and is famous for its Archer Village, where Novices can change their jobs to Archers.	^006600Payon^000000 位於山區，以弓箭手村聞名，Novice 可以在那裡轉職為 Archer。
+The city of magic, ^993300Geffen^000000, is where people go to become Mages and Wizards.	魔法之城 ^993300Geffen^000000 是人們成為 Mage 與 Wizard 的地方。
+^003399Alberta^000000, the port city, is where the Merchant Guild is located. You must also go to Alberta if you wish to travel by sea.	港口城市 ^003399Alberta^000000 是商人公會所在地。如果你想走海路旅行，也必須去 Alberta。
+Please choose	請選擇
+your destination.	你的目的地。
+Practical Course	實作課程
+You will be sent to Practical Course.	你將被送到實作課程。
+You have decided	你決定
+to go to Prontera.	前往 Prontera。
+Desert City, Morroc.	沙漠之城 Morroc。
+In the middle of town, there is a beautiful oasis.	城鎮中央有一片美麗的綠洲。
+I will pray you keep your hope in your heart always.	我會祈禱你永遠心懷希望。
+Hm? do you want to be an archer?	嗯？你想成為 Archer 嗎？
+I will send you to Payon.	我送你去 Payon。
+Harbor City, Alberta.	港口城市 Alberta。
+This town is a base of trade.	這座城鎮是貿易的據點。
+If you want to see different cultures, you have to go through here.	如果你想見識不同的文化，就必須經過這裡。
+HuHu... I think you are going to go to the Merchant Association.	呼呼……我想你是要去商人協會吧。
+City of Magic.	魔法之城。
+There is a big 'Geffen Tower' in the middle of town.	城鎮中央有一座巨大的「Geffen Tower」。
+I will send you arround the water fountain.	我會把你送到噴泉附近。
+Let me introduce you	讓我向你介紹
+to the Kafra Services.	Kafra 服務。
+In the menu, please choose	請在選單中選擇
+the service you'd like to	你想
+learn more about.	進一步了解的服務。
+Save service.	儲存服務。
+Storage service.	倉庫服務。
+Teleport service.	傳送服務。
+Cart rental service.	手推車租借服務。
+When you talk to a Kafra Employee and ask for the save Service, the location of where you will revive, after being defeated in battle, will be changed.	當你和 Kafra 職員交談並要求儲存服務時，你在戰鬥中倒下後復活的地點就會改變。
+Your Respawn Point is always the last place where you have saved. Using a Butterfly Wing will return you to the place where you	你的重生點永遠是你最後儲存的地方。使用 Butterfly Wing 會讓你回到你
+last saved.	最後儲存的地方。
+The save Service	儲存服務
+is also provided by	也是由
+the Kafra Corporation	Kafra Corporation
+free of charge~!	免費提供的~！
+The Kafra Corporation is the world's largest company with a long and distinguished history on the Rune-Midgard continent.	Kafra Corporation 是 Rune-Midgard 大陸上歷史悠久、聲譽卓著的世界最大企業。
+You can store and retrieve	你可以隨時在任何城鎮
+your items in any town at your convenience. This Storage is shared by every character on one account.	存放和取出你的道具。同一帳號的所有角色共用這個倉庫。
+It's unreasonable to carry all of your items with you when you don't need them right away. Please use our Storage and keep your items safe and secure.	把暫時用不到的道具全都帶在身上是不合理的。請使用我們的倉庫，安全地保管你的道具。
+Our convenient Storage Service	我們便利的倉庫服務
+is provided to our customers for a small fee which is different from town to town.	只向顧客收取少許費用，各城鎮的費用不同。
+However, you must be	不過，你必須
+at least ^3355FFBasic Skill Level 6^000000	至少擁有 ^3355FFBasic Skill 等級 6^000000
+to use the Storage.	才能使用倉庫。
+There are 3 different item sections of the Storage into which items are organized: Consumable, Equipment and Etc.	倉庫分為 3 個不同的道具區塊：消耗品、裝備和其他。
+There are a maximum of 300 Inventory Slots in Kafra Storage, meaning you can have up to 300 different kinds of items in Storage.	Kafra 倉庫最多有 300 個欄位，也就是說你最多可以存放 300 種不同的道具。
+Remember though, that in the case of Equipment, each item takes up one Inventory Slot. The maximum number of items that can be placed in Kafra Storage is 30,000.	不過請記住，裝備每件都會占用一個欄位。Kafra 倉庫能存放的道具總數最多為 30,000 個。
+provides our valued customers with a convenient Teleport Service which greatly cuts down on your	為我們珍視的顧客提供便利的傳送服務，大幅縮短你的
+traveling time.	旅行時間。
+Our Teleport Service is safe and comfortable, and will allow you to fully explore the various lands of the Rune-Midgard continent.	我們的傳送服務安全又舒適，能讓你盡情探索 Rune-Midgard 大陸的各個地方。
+We thank our valued customers for their great support and continue to provide them with the best	我們感謝顧客們的大力支持，並將持續提供最好的
+of service.	服務。
+provides a Cart Rental Service to Merchants, as well as Blacksmiths and Alchemists.	為 Merchant 以及 Blacksmith 和 Alchemist 提供手推車租借服務。
+The flamboyantly mysterious	那個華麗又神秘的
+^CE6300Super Novice^000000 can use Carts, but we officially don't have a contract with that class. Still, somehow...	^CE6300Super Novice^000000 也能使用手推車，但我們官方並沒有和那個職業簽約。不過，不知怎麼的……
+Anyway, Merchants, Blacksmiths and Alchemists must also learn the ^3355FFPush Cart^000000 skill in order to be able to rent a cart.	總之，Merchant、Blacksmith 和 Alchemist 也必須學會 ^3355FFPush Cart^000000 技能才能租借手推車。
+The Cart Rental service	手推車租借服務的
+charge will differ from	費用依
+town to town.	城鎮而有所不同。
+I hope you are satisfied with my	希望你滿意我
+explanation about the Kafra corporation.	對 Kafra corporation 的說明。
+We, Soldiers, are guiding Novices here in the gate way of town.	我們士兵在城鎮的入口這裡為 Novice 引路。
+When you go to a new town, Please visit Guide Soldier and receive their information for the map.	去到新的城鎮時，請拜訪嚮導士兵，取得地圖的資訊。
+Some soldiers wear different garment in some towns.	有些城鎮的士兵穿著不同的服裝。
+I just anted to let you know about it as a reference.	我只是想讓你知道，作為參考。
+Go meet them and talk to them.	去見見他們，跟他們談談吧。
+If you want to go to town, ask the Kafra Employee right before you.	如果你想去城鎮，就問你正前方的 Kafra 職員。
+She will send you to town.	她會送你去城鎮。
+I am an Interface Assistant.	我是介面助手。
+Choose what you want to know more about.	選擇你想進一步了解的內容。
+Basic Information Window	基本資訊視窗
+Party Window	隊伍視窗
+Item Window	道具視窗
+Option Window	選項視窗
+Equipment Window	裝備視窗
+Let's see the Basic Information Window.	我們來看看基本資訊視窗。
+You can find your name, base level, you job and your job  level displayed on the window.	你可以在視窗上看到你的名字、基本等級、職業和職業等級。
+^800FFFBase lvl^000000 is your character's level.	^800FFF基本等級^000000是你角色的等級。
+^800FFFJob level^000000 shown under the base level meant the job level of your character's class.	顯示在基本等級下方的^800FFF職業等級^000000是你角色職業的等級。
+If you took the Instructors lectures, of course, you will understand those.	如果你上過教官的課，當然就會明白這些。
+On the basic inforamtion window,	在基本資訊視窗上，
+your current experience showup aswell.	也會顯示你目前的經驗值。
+Experience points in Ragnarok Online are indicated by % and base and job level are seperate.	Ragnarok Online 中的經驗值以 % 表示，基本等級和職業等級是分開的。
+When either reaches 100% it will be raised by one level,	任一個達到 100% 時就會提升一級，
+this bar will then reset to 0% for the next level.	然後經驗條會重置為 0%，迎接下一級。
+HP means your Health Points.	HP 是你的生命值。
+When it raches 0, you will faint and not be able to fight.	歸零時，你就會倒下，無法戰鬥。
+You can either return to your save point or wait until somebody revives you.	你可以回到儲存點，或等待別人復活你。
+If you die on fields or dungeons,	如果你在野外或地下城死亡，
+you will receive a^4d4dff -1% EXP penalty^000000.	會受到^4d4dff -1% 經驗值懲罰^000000。
+SP means your Spell Points.	SP 是你的魔力值。
+when you become a 1st class,	成為一轉職業後，
+you will learn unique skills of the class and then you will be able to use your SP.	你會學到該職業特有的技能，然後就能使用 SP 了。
+Your skill instructor will teach you more about your skills.	技能教官會教你更多關於技能的事。
+If you want to check your weight limit,	如果你想確認負重上限，
+you can check thr weight at the bottom left of the basic window.	可以在基本視窗的左下方查看重量。
+It will show your current weight / your maximum weight limit.	它會顯示你目前的重量 / 最大負重上限。
+??If your weight becomes over 50% of the maximum,	??如果你的重量超過最大值的 50%，
+your HP and SP will not restore naturally.	你的 HP 和 SP 就不會自然恢復。
+The numerical value next to the weight limit shows the current amount of money you have.	負重上限旁邊的數值顯示你目前擁有的金錢。
+The currency used in the Rune-Midgard Kingdom is Zeny.	Rune-Midgard 王國使用的貨幣是 Zeny。
+There are buttons at the right side of the window.	視窗的右側有一些按鈕。
+They are all part of the interface menu.	它們都屬於介面選單。
+Click them one by one, check what you can do with them.	一個一個點擊，看看能用它們做什麼。
+The shortcut key for minimising / maximizing the basic information window is 'Alt+V' refer to your information.	縮小 / 放大基本資訊視窗的快捷鍵是「Alt+V」，請參考。
+You can open the party window by pressing the friend buttin on the basic infomation window,	你可以按基本資訊視窗上的好友按鈕開啟隊伍視窗，
+or you can use 'Alt+Z' for it's shortcut.	或使用快捷鍵「Alt+Z」。
+You can check all members of your party with this window.	你可以用這個視窗查看所有隊伍成員。
+The founder of the party can determine the distribution of EXP and items to the party.	隊伍的創建者可以決定經驗值和道具在隊伍中的分配方式。
+You can also see the location of your members on the mini-map.	你也可以在小地圖上看到成員的位置。
+On the party window, not only your party members but also your friends showup.	隊伍視窗上不只會顯示隊伍成員，也會顯示你的好友。
+You can whisper them or delete them from your friends list.	你可以對他們密語，或把他們從好友名單中刪除。
+You can learn about organizing a party from your skill instructor.	你可以向技能教官學習組隊的方法。
+Oh, well, I guess it's best if you try it out on your own.	喔，嗯，我想最好還是你自己試試看。
+The item window is divided into 3 sections.	道具視窗分成 3 個區塊。
+Such as item, equip and etc.	分別是道具、裝備和其他。
+Items is used for consumeable items.	道具是用來放消耗品的。
+Equip is for equipment items	裝備是放裝備道具的
+Etc is for miscelanious items.	其他是放雜物的。
+Your weight limit does limit the amount of items you can carry with you ans the limitation of the amount of an item.	負重上限會限制你能攜帶的道具數量，以及單一道具的數量上限。
+In this case, you must use the Kafra storage.	這種情況下，你必須使用 Kafra 倉庫。
+Also, equipment and consumeable items can be set on the hotkey window.	另外，裝備和消耗品可以設定在快捷鍵視窗上。
+You can open the Hotkey window by pressing F12, you can put items there from F1 to F9.	按 F12 可以開啟快捷鍵視窗，你可以把道具放在 F1 到 F9。
+You can switch the hotkey windows by pressing the F12 key again.	再按一次 F12 鍵可以切換快捷鍵視窗。
+You can open the option window with the option button on the basic information window,	你可以用基本資訊視窗上的選項按鈕開啟選項視窗，
+but you can use the 'Alt+O' command aswell.	也可以使用「Alt+O」指令。
+You can adjust sound, skin and transparency of the skin through the option window.	你可以透過選項視窗調整音效、介面外觀和外觀的透明度。
+With the sound button,	用音效按鈕，
+you can turn the background music on / off or turn the volume up or down.	你可以開關背景音樂，或調高調低音量。
+With the effect button, you can adjust the sound effects volume.	用效果按鈕，你可以調整音效的音量。
+With the skin option, you can change the menu skin.	用外觀選項，你可以變更選單外觀。
+Scroll up / down the list of skins you have, and choose a skin.	上下捲動你擁有的外觀清單，選擇一個外觀。
+You can also download skins from our website.	你也可以從我們的網站下載外觀。
+The snap option allows your mouse cursor to automatically move to a nearby target.	吸附選項能讓你的滑鼠游標自動移到附近的目標。
+When you click to attack,	當你點擊攻擊時，
+the cursor of the mouse will automatically change into a sword.	滑鼠游標會自動變成一把劍。
+Skill and item targeting also work with the snap option.	技能和道具的目標選取也適用吸附選項。
+It could be useful or annoying if you're not used to it	如果你不習慣，它可能很有用，也可能很煩人
+Well... once you get used to it,	嗯……一旦你習慣了，
+you will be able to adjust your own snap options.	就能自己調整吸附選項。
+Well, it all depends on your experience.	嗯，這全看你的經驗。
+That's all there is for the option window.	選項視窗就是這些了。
+Click the equip button on your basic window or press 'Alt+Q'.	點擊基本視窗上的裝備按鈕或按「Alt+Q」。
+You will see the items that your character has equiped now.	你會看到你的角色目前穿戴的道具。
+For starters, every character starts with a kife and a cotton shirt.	一開始，每個角色都從一把小刀和一件棉襯衫開始。
+There are 2 ways of changing your equipment.	變更裝備有 2 種方法。
+Double click equipment in the item window or drag an item to the equipment window.	在道具視窗中雙擊裝備，或把道具拖到裝備視窗。
+You can also switch your equipment by placing them on the F12 hotkey bar.	你也可以把裝備放在 F12 快捷列上來切換裝備。
+You will understand this when you try it on your own.	你自己試試看就會明白了。
+Feel free to ask me anytime.	隨時都可以問我。
+Welcome new adventurer.	歡迎，新冒險者。
+I, Jarre Riotte will help you learn about the fundamental rules of your characters status.	我，Jarre Riotte，會幫助你了解角色狀態的基本規則。
+items in the ^0000FFequip^000000 tab	背包視窗中^0000FF裝備^000000分頁
+of the Inventory Window.	的道具。
+I am willing to help you learn more about the statuses more then anything else,	我最樂意幫你了解能力值了，
+so feel free to ask me about the character abilities you're wondering about.	所以有任何關於角色能力的疑問，儘管問我。
+It is called 'Status'.	這叫做「Status」。
+STR stands for Strength, AGI stansds for Agility.	STR 代表力量，AGI 代表敏捷。
+VIT stand for Vitality, INT stands for Intelligence.	VIT 代表體力，INT 代表智力。
+DEX stands for Dexterity, LUK stands for Luck.	DEX 代表靈巧，LUK 代表幸運。
+Str and Agi.	Str 與 Agi。
+Vit and Int.	Vit 與 Int。
+Dex and Luk.	Dex 與 Luk。
+Let me explain Strength first.	我先說明力量。
+^4D4DFFFStrength(STR)^000000 increases ^4D4DFFFphysical attack damage(ATK)^000000 	^4D4DFFF力量（STR）^000000會提升^4D4DFFF物理攻擊傷害（ATK）^000000 
+and your ^4D4DFFFmaximum weight limit^000000.	以及你的^4D4DFFF最大負重上限^000000。
+1 STR increases 1 physical attack damage,	1 點 STR 會提升 1 點物理攻擊傷害，
+also certain attack damage bonuses occur by increments of 10 STR.	而且每 10 點 STR 還會產生特定的攻擊傷害加成。
+For instance,	舉例來說，
+let's say your current strength is	假設你目前的力量是
+Your original STR is 48, 1 at the 	你原本的 STR 是 48，結尾的 1
+end is a bonus status.	是加成能力值。
+Out of total 49, when you double 4,	總共 49，把
+the head number of 49 by 4,	49 的十位數 4 平方，
+you will have 16 as the physical	你就會得到 16 的
+attack damage bonus	物理攻擊傷害加成
+Let's say you leveled up and now	假設你升級了，現在
+your strength is 49+1.	你的力量是 49+1。
+Then your STR's total is 50,	那麼你的 STR 總和是 50，
+the bonus on the physical attack	物理攻擊
+damage will be 25.	傷害的加成就是 25。
+If your STR is 100, 10 the head	如果你的 STR 是 100，100 的
+number of 100, times 10 will be a	十位數 10 乘以 10 就是
+Ok, now let's move on to Agility.	好，現在我們來談敏捷。
+Agility affects on ^4d4dffthe Flee Rate^000000	敏捷會影響^4d4dff迴避率^000000
+which allows you to avoid enemies'	讓你能閃避敵人的
+attack and the characters ^4d4dffAttackSpeed^000000.	攻擊，以及角色的^4d4dff攻擊速度^000000。
+1 AGI increases 1 Flee Rate,	1 點 AGI 提升 1 點迴避率，
+1 level increases 1 Flee Rate	1 級也提升 1 點迴避率
+Therefore, ^4d4dffFlee Rate equals AGI +^000000	因此，^4d4dff迴避率等於 AGI +^000000
+^4d4dfflevel.^000000	^4d4dff等級。^000000
+Alright, I will give you an	好，我給你
+example.	舉個例子。
+possessing 40 AGI.	擁有 40 點 AGI。
+Following the Flee Rate formula,	按照迴避率的公式，
+your flee rate will be a total of	你的迴避率總共是
+The Flee Rate is divided into	迴避率分為
+normal Flee Rate + perfect dodge,	一般迴避率 + 完全迴避，
+AGI is only involved with the	AGI 只與
+normal Flee Rate.	一般迴避率有關。
+The perfect flee rate is related to	完全迴避率與
+LUK status,	LUK 能力值有關，
+we will discuss about the status	我們之後再談那個能力值
+As your Attack Speed (ASPD) is	當你的攻擊速度（ASPD）
+increased, the delay between one	提升時，一次攻擊到
+attack and the next is reduced.	下一次攻擊之間的延遲會縮短。
+ASPD is the numerical value of the	ASPD 是
+increment and differs by job class.	增加量的數值，依職業而有所不同。
+Our next subject will be Vitality	下一個主題是體力
+(VIT) and Intelligence.	（VIT）與智力。
+^4D4DFFVitality^000000 affects the ^4D4DFFMaximum HP, amount of HP restoration and defense.^000000	^4D4DFF體力^000000會影響^4D4DFF最大 HP、HP 恢復量與防禦力。^000000
+The amount of HP increased by 1 VIT	1 點 VIT 提升的 HP 量
+differs by job class,	依職業而不同，
+the Swordsman class benefit the most	在所有職業中，
+from VIT increment out of all	Swordsman 職業從
+classes.	VIT 獲得的好處最多。
+Let's check defenses.	我們來看看防禦力。
+On your stat window,	在你的能力值視窗上，
+Defense will show as DEF. Defense	防禦力會顯示為 DEF。防禦力
+is shown as 2 different numerical	會顯示為 2 個不同的
+values,	數值，
+How Vitality affects these values	體力對這些數值的影響
+is shown as the second number of	顯示在兩個數值中的
+the two.	第二個。
+Now you must be wondering about the	現在你一定很好奇
+first of the 2 numerical values.	2 個數值中的第一個。
+The first one shows the defense	第一個顯示的是
+from your equipment and armour.	來自你的裝備和防具的防禦力。
+The defense increased by equipments	裝備提升的防禦力
+reduces the amount of damage	會依總傷害的 %
+you're dealt from an enemy by a %	減少你從敵人
+of the total damage and the defense	受到的傷害，而
+from VIT reduces the amount of	VIT 帶來的防禦力則依數值
+damage by number.	減少傷害量。
+I guess you understood, didn't you?	我想你明白了，對吧？
+The next subject is about	下一個主題是
+Intelligence (INT).	智力（INT）。
+If you wish to major in some kind	如果你想專攻某種
+of complicated work,	複雜的工作，
+which requires you to be extremely	需要你極度
+intelligence and knowledgeable,	聰明又博學，
+I can recommend you to the	我可以推薦你去
+Schwicherbil Magic Academy.	Schwicherbil 魔法學院。
+Oh well, let's talk about INT.	喔，好吧，我們來談 INT。
+INT affects the maximum amount of	INT 會影響
+^4D4DFFSP, SP restoration,^000000	^4D4DFF最大 SP、SP 恢復量、^000000
+the ^4D4DFFdamage of your magic attack^000000	^4D4DFF魔法攻擊的傷害^000000
+^4d4dff(MATK)^000000 and your ^4D4DFFdefense against magic attack (MDEF)	^4d4dff（MATK）^000000以及你的^4D4DFF魔法防禦力（MDEF）
+The SP amount and MATK increased by	1 點 INT 提升的 SP 量與 MATK
+1 INT is dependent on job class,	取決於職業，
+just like VIT.	就像 VIT 一樣。
+Just like normal DEF,	就像一般的 DEF 一樣，
+Your MDEF shows as 2 different 	你的 MDEF 也會顯示為 2 個不同的
+numerical values,	數值，
+what INT affects are shown on the	INT 影響的部分顯示在
+second value.	第二個數值。
+In order to study elements which	為了研究構成這個世界的
+consist of this world	元素
+You must be intelligent enough and	你必須夠聰明，
+must improve the knowledge.	還必須增進知識。
+So scholars like me or wizards,	所以像我這樣的學者或巫師，
+place their priority into INT.	都把 INT 放在第一優先。
+Our last subject is Dexterity (DEX)	我們最後的主題是靈巧（DEX）
+and Luck (LUK).	與幸運（LUK）。
+Ironically those 2 stats are	諷刺的是，這 2 種能力值
+totally opposed to each other by	在本質上
+their means, you know.	完全相反，你知道的。
+Dexterity is result in your effort	靈巧是你為了精準
+to be accurate and Luck is result	所付出的努力成果，而幸運則是
+in your pure luck.	純粹的運氣。
+Hahaha....	哈哈哈……
+Oh, don't worry me, I am just 	喔，別在意，我只是
+talking to myself.	在自言自語。
+Now, shall we start?	那麼，我們開始吧？
+Dexterity mainly affects your	靈巧主要影響你的
+accuracy,	命中率、
+attack speed (ASPD) and your average	攻擊速度（ASPD）與你的平均
+attack strength.	攻擊力。
+Let me explain...	讓我說明……
+If you have low DEX, the difference	如果你的 DEX 很低，
+between the minimum damage and the	最小傷害與
+maximum damage becomes huge,	最大傷害之間的差距會變得很大，
+also the average damage is not stable.	平均傷害也不穩定。
+That's why DEX is important.	所以 DEX 很重要。
+Especially in the case of using	特別是使用
+^4D4DFFbows^000000 as your main weapon,	^4D4DFF弓^000000作為主要武器時，
+attack strength is based on ^4D4DFFDEX^000000.	攻擊力是以 ^4D4DFFDEX^000000 為基礎。
+If you wish to become an archer,	如果你想成為 Archer，
+please focus on DEX.	請專注在 DEX 上。
+Also the accuracy is affected by	另外，命中率受
+character level + Dex	角色等級 + Dex 影響
+possessing 20 DEX,	擁有 20 點 DEX，
+your accuracy equals 40 + 20, so	你的命中率等於 40 + 20，所以
+Also DEX reduces the casting time	另外，DEX 還能縮短
+of spells.	法術的詠唱時間。
+Now, let me explain about LUK.	現在，讓我說明 LUK。
+LUK (Luck) affects the chance for a	LUK（幸運）會影響
+critical attack,	爆擊的機率、
+the Flee Rate and a small amount of	迴避率，以及你對怪物造成的
+damage you deal to monsters.	少量傷害。
+For critical attack,	關於爆擊，
+the start value is 1 for everyone	每個人的初始值都是 1
+and it's increased by ^4D4DFF1^000000	每 ^4D4DFF3 點 LUK^000000
+for every ^4D4DFF3 LUK.^000000	就會提升 ^4D4DFF1^000000。
+With more LUK, comes more chances	LUK 越高，對你的
+to do critical attacks to your	敵人發動爆擊的機率就越高
+A critical attack means an attack 	爆擊是指能
+that pierces the defense of an	穿透敵人
+enemy.	防禦的攻擊。
+A critical attack has a	爆擊有
+distinguished damage effect as	獨特的傷害效果，
+For every 10 LUK you get 1 point to	每 10 點 LUK 能讓你的
+your perfect dodge, which is a kind	完全迴避增加 1 點，這是一種
+of Flee Rate.	迴避率。
+When you perform a perfect dodge a	當你完全迴避時，
+^FF7F00Lucky^000000 effect shows up on your head	頭上會出現 ^FF7F00Lucky^000000 效果
+and you will perfectly avoid an	你會完全閃過
+attack from an enemy.	敵人的一次攻擊。
+Well, I must, luck is a good	嗯，我必須說，幸運是個好
+thing to have,	東西，
+but that doesn't mean you need it	但這不代表你需要
+before everything else.	把它放在第一優先。
+Do you have any other questions?	你還有其他問題嗎？
+I hope my class was helpful to you.	希望我的課對你有幫助。
+I really hope so.	我真的這麼希望。
+Welcome. I have been waiting for	歡迎。我已經等你
+you for a long time!!	好久了！！
+Oh look at this cute little 	喔，看看這個可愛的
+novice!	小 Novice！
+I, Pitch, feel so responsible for	我，Pitch，對你的
+your performance,	表現感到責任重大，
+I will be teaching you with my	我會盡我
+best effort.	最大的努力教你。
+Passive and Active Skills.	被動與主動技能。
+Passive, Basic Skills.	被動、基本技能。
+Use of Emoticons	表情符號的使用
+You have chosen the passive and	你選擇了被動與
+I am explaining the passive skills	我先說明被動技能，
+first, please pay attention.	請注意聽。
+First, could you open your skill	首先，你可以按「Alt+S」
+windows by pressing 'Alt+S'.	打開技能視窗嗎？
+Can you see an available skill in	你在技能樹視窗中
+Skill Tree window?	看得到可用的技能嗎？
+After you increase Basic Skill,	在你提升 Basic Skill 後，
+There will be 'Passive' on the	右邊會出現
+right	「Passive」
+Now, to see Basic Skill's	現在，要查看 Basic Skill 的
+description	說明
+Please, do right-click the icon.	請在圖示上按右鍵。
+'Enable to apply to Basic Interface	「可套用至基本介面
+Skills'	技能」
+Do you see this sentence?	你看到這句話了嗎？
+Every skill are really needed when	每個技能在你玩這個遊戲時
+you play this game.	都非常需要。
+You must not spend your SP with	你不必為這些技能
+these skills.	消耗 SP。
+Briefly, passive skill means a	簡單來說，被動技能是指
+skill that does not consume SP to	不消耗 SP 就能
+be activated	發揮作用的技能
+Most of the time, those are the	大多數時候，它們是
+most basic skills for a job class.	職業最基本的技能。
+On the contrary,	相反地，
+um! active skills means a skill that	嗯！主動技能是指
+requires SP to be activated.	需要 SP 才能發動的技能。
+Also you must use an active skill	而且你必須手動
+manually by clicking its icon or	點擊圖示或
+by registering it as short key	把它登錄為快捷鍵
+in order to activate it.	才能發動主動技能。
+As you use an active skill, a	使用主動技能時，
+certain amount of SP will be spent	會消耗技能所需的
+as much as the skill requires.	一定量的 SP。
+The Bash skill for Swordsman, Heal	像是 Swordsman 的 Bash、
+for Acolytes, are active skills for	Acolyte 的 Heal，就是
+instance.	主動技能。
+If you did pay attention in your	如果你在課堂上
+Classes	有認真聽
+you are supposed to have a skill,	你應該會有一個技能，
+which is 'First Aid'	就是「First Aid」
+Double-Click it to use it.	雙擊它來使用。
+The skill will start with spending	技能會在消耗
+SP	SP 後開始
+For your understanding, I would	為了讓你理解，我會
+say,	這麼說，
+most skills which are focused on	大多數著重於職業
+mental or physical training of the	心理或身體訓練的
+job classes	技能
+are described as passive skills.	都被歸類為被動技能。
+And skills which need its user to	而需要使用者
+activate them manually	依需要
+by their needs are described as	手動發動的技能則被歸類為
+If you are still not sure about my	如果你對我的課
+lesson	還不太確定
+I am willing to go over it once	我很樂意再講一次
+The pure passive skills!	純粹的被動技能！
+The starting skills of Ragnarok! 8	Ragnarok 的初始技能！玩遊戲
+things you must be aware of to	必須知道的
+play!	8 件事！
+Our first subject is basic skills	我們的第一個主題是基本技能
+When you right click with your	當你用滑鼠
+mouse on your skill windows,	在技能視窗上按右鍵，
+you can check the descriptions of	就可以查看技能的
+the skills.	說明。
+However, for your better	不過，為了讓你
+understanding, I prepared this	更容易理解，我準備了這堂
+lesson.	課。
+Trade and Exchange	交易與交換
+Organising & Joining party	組隊與加入隊伍
+Opening Chat room	開啟聊天室
+Storage Use	使用倉庫
+No thanks, I know already.	不用了，我已經知道了。
+When you go visit our official	當你造訪我們的官方
+website at ^4d4dffhttp://ragnarok.co.kr^000000,	網站 ^4d4dffhttp://ragnarok.co.kr^000000 時，
+you can find a full explanation	可以找到關於
+about trade and exchange with	交易與交換的完整說明
+pictures.	和圖片。
+In order to trade items or Zeny	要和其他人交易道具或 Zeny，
+with other people, you must learn	你必須至少學會
+at least level 1 basic skill.	1 級的基本技能。
+For a trade,	交易時，
+the distance between you and the	你和對方之間的
+other person is very important!	距離非常重要！
+You must be very close to trade	你必須非常靠近
+with another and then right click	對方，然後在對方身上
+on the person, once.	按一次右鍵。
+That's very important, once.	很重要，只按一次。
+it will show a trade request	會顯示與對方的
+windows with the person.	交易請求視窗。
+The actual trade windows will open	對方接受你的
+between you and the person at the	提議後，
+same time	你和對方之間
+after the person accepts your	會同時
+offer.	開啟真正的交易視窗。
+If you are more than 2 cells away	如果你和對方的距離
+from the person,	超過 2 格，
+you cannot ask a trade. So, please	就無法要求交易。所以，請
+For item trade, you should click an	交易道具時，你要點擊
+item and drag it to the left side	道具並把它拖到
+of the window.	視窗的左側。
+For Zeny trade, you can enter the	交易 Zeny 時，你可以輸入
+amount of Zeny you want to trade.	想交易的 Zeny 數量。
+After placing items or Zeny into	把道具或 Zeny 放進
+the trade windows	交易視窗後
+you should press the 'OK' button on	你應該按下視窗
+the bottom of the windows.	底部的「OK」按鈕。
+Of course, you must confirm the	當然，你必須
+trade of any items by clicking the	點擊「OK」按鈕
+'OK' button	確認交易的道具
+before you can complete the trade.	才能完成交易。
+After you confirm that the items	在你確認道具
+are the ones you want to trade,	是你想交易的東西之後，
+When you choose the ^800fffRequest a deal^000000	當你選擇 ^800fff要求交易^000000
+^800fffwith^000000 command, doing Right-Click.	^800fff（對象）^000000指令（按右鍵）時，
