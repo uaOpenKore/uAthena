@@ -6253,3 +6253,599 @@ The dyemaker in Morroc. Not bad. Receipt?	Morroc 的染料師。不錯。收據�
 Oh hohohoho~! The Kafra Babe on Byalan Island?! Awesome! Anyway, did you bring the receipt?	喔呵呵呵呵~！Byalan Island 的 Kafra 美女？！太棒了！總之，你有帶收據來嗎？
 Wait a sec.	等一下。
 Where's the receipt?	收據在哪裡？
+If you don't have the receipt, you fail the test! You better talk to Mahnsoo if you wanna retake it, alright? Pay attention next time!	沒有收據的話，你的測驗就失敗了！如果想重考，最好去跟 Mahnsoo 說，好嗎？下次注意點！
+...Great! Everything's perfect! I'll report your success to the Guildmaster. You should talk to Chief Mahnsoo now, alright?	……太好了！一切都很完美！我會把你的成功報告給公會會長。你現在該去找 Mahnsoo 酋長了，好嗎？
+You're back?	你回來了？
+So how did	那麼
+the delivery go?	送貨順利嗎？
+*Sob* I lost the package.	*嗚嗚* 我把包裹弄丟了。
+Are you kidding me? You'll fail the test if you lose the package!	你在開玩笑吧？弄丟包裹的話測驗就失敗了！
+Awwww man. Well, if you wanna restart the test, talk to Mahnsoo, okay? You're lucky you're getting another chance!	唉唉唉。嗯，如果你想重新測驗，就去找 Mahnsoo，好嗎？你能再有一次機會算你走運！
+Hey, what are you still doing here? Shouldn't you be on your way already?	嘿，你怎麼還在這裡？你不是早該上路了嗎？
+I need a new package.	我需要一個新包裹。
+Oh, yeah. You're right!	喔，對。你說得對！
+So where did	那麼
+the package go?	包裹到哪去了？
+*Sob* I lost it!	*嗚嗚* 我弄丟了！
+I have it right here.	就在我這裡。
+Lost it?!	弄丟了？！
+You failed the test!	你的測驗失敗了！
+*Sigh* If you want to restart the test, go visit Mahnsoo in the other room, alright?	*唉* 如果你想重新測驗，就去另一個房間找 Mahnsoo，好嗎？
+I thought	我還以為
+you lost it.	你弄丟了。
+need a new one.	需要一個新的。
+*Sigh* Man, you're starting to become a pain in the ass. Hold on, lemme cancel your record...	*唉* 老兄，你開始變得很煩人了。等一下，讓我取消你的紀錄……
+I need some time to get everything in order, so come back later.	我需要一點時間把一切整理好，晚點再來吧。
+What a bummer...	真掃興……
+My Merchant License test.	我的 Merchant 執照測驗。
+I'm looking for part time work.	我在找兼職工作。
+So what's	那麼
+your name?	你叫什麼名字？
+Huh. Your name's not on my list. Did you apply for the job change quest or what?	咦。你的名字不在我的名單上。你申請轉職任務了嗎？
+You gotta apply first by talking to Chief Mahnsoo in the center	你得先去跟這棟建築中央的
+of this building, okay?	Mahnsoo 酋長申請，好嗎？
+Alright, there you go. Lemme give you the package. Now, choose the destination of the delivery.	好，給你。我把包裹交給你。現在，選擇送貨的目的地。
+Prontera.	Prontera。
+Geffen.	Geffen。
+Morocc.	Morocc。
+Byalan Island.	Byalan Island。
+Okay, now you need to give me the package's Serial Number. If you wanna cancel, just enter '0', alright?	好，現在你需要告訴我包裹的序號。如果要取消，只要輸入「0」，好嗎？
+Are you sure that you wanna cancel?	你確定要取消嗎？
+Let me try again.	讓我再試一次。
+Alright, we'll cancel for now.	好，那就先取消吧。
+Hey hey. That number's not valid! Enter a value from 1000000 to 5000000. got it?	喂喂。那個號碼無效！請輸入 1000000 到 5000000 之間的數值。懂了嗎？
+Destination is Prontera. The Serial Number is %s. Are you positive?	目的地是 Prontera。序號是 %s。你確定嗎？
+Destination is Geffen. Phew! That's really far! The Serial Number is %s. Are you positive?	目的地是 Geffen。呼！那真的很遠！序號是 %s。你確定嗎？
+Destination is Morocc. That's pretty far away! The Serial Number is %s. Are you positive?	目的地是 Morocc。那相當遠！序號是 %s。你確定嗎？
+Lucky you! Your destination is Byalan Island. The Serial Number is %s. Are you positive?	你真幸運！你的目的地是 Byalan Island。序號是 %s。你確定嗎？
+Positive.	確定。
+Whoops! Wrong number!	哎呀！號碼錯了！
+Alright. Take this package and guard it with your life until it's safely delivered to the customer. Don't lose this thing, got it?	好。拿著這個包裹，用生命守護它，直到安全送到客人手上。別把它弄丟了，懂嗎？
+Well then, I wish you luck. Remember, you gotta bring me	那麼，祝你好運。記住，送完貨後
+a receipt once you finish the delivery, okay?	一定要把收據帶回來給我，好嗎？
+Part time job? Sorry pal, no jobs yet. The Paymaster's department can never balance our budget...	兼職工作？抱歉，朋友，目前還沒有工作。發薪部門永遠平衡不了我們的預算……
+Nothing, eh?	沒事，是嗎？
+I guess you enjoy	那我猜你很喜歡
+bothering people for	無緣無故
+no reason then, yeah?	打擾別人，是吧？
+Yes! You've come to	是的！你來對
+the right place.	地方了。
+Please set the	請把
+package down	包裹放在
+over there.	那邊。
+package I ordered?	我訂的包裹？
+Let me check the Serial Number of the package so I can give you the receipt, okay?	讓我確認一下包裹的序號，好給你收據，好嗎？
+I don't think this is the package we ordered. The Serial Number should be 3012685. See?	我想這不是我們訂的包裹。序號應該是 3012685。看到了嗎？
+I don't think this is the package we ordered. The Serial Number should be 3487372. See?	我想這不是我們訂的包裹。序號應該是 3487372。看到了嗎？
+I don't think this is the package we ordered. The Serial Number should be 3012685 or 3487372. Well, one of those two...	我想這不是我們訂的包裹。序號應該是 3012685 或 3487372。嗯，其中一個……
+See you again	改天
+sometime!	再見！
+You're gonna	你要
+go back? Okay	回去了？好，
+then, take care!	那就保重！
+Mr. Java Dullihan is the one and only, the best dye maker on the Rune-Midgard continent.	Java Dullihan 先生是 Rune-Midgard 大陸上獨一無二、最好的染料師。
+Aaaand I'm proud to say that I'm his student! Someday, I'll be able to make really beautiful dyes too!	而我很驕傲地說，我是他的學生！總有一天，我也能做出真正美麗的染料！
+Of course, I'm still learning the basics right now, but someday...	當然，我現在還在學基礎，但總有一天……
+Ah, you must be with the Merchant Guild. Finally, my package has arrived! Alright...!	啊，你一定是商人公會的人。終於，我的包裹送到了！好……！
+You must be very tired	你一定很累了，
+from having to travel	在這種天氣
+in this kind	還得
+of weather...	長途跋涉……
+package?	包裹？
+Alright, let me	好，讓我
+check the Serial Number...	確認一下序號……
+2989396. Yes, this is what we ordered. Here is your receipt.	2989396。是的，這就是我們訂的。這是你的收據。
+2191737. Yes, this is what we ordered. Here is your receipt.	2191737。是的，這就是我們訂的。這是你的收據。
+Uh oh, this is the wrong number. This isn't what we ordered...	喔喔，號碼錯了。這不是我們訂的……
+should be 2989396.	應該是 2989396。
+should be 2191737.	應該是 2191737。
+should be 2989396	應該是 2989396
+or 2191737, one of	或 2191737，其中
+those two.	一個。
+Look here!	你看！
+Don't you see	你沒看出
+something	有什麼
+is wrong?	不對勁嗎？
+Merchant Guildsman~	商人公會的人~
+I give you my thanks.	我向你致謝。
+My package should have arrived by now. Huh. I guess the Merchant Guild might be running a little late...	我的包裹現在應該到了。咦。我想商人公會可能有點延誤……
+Oh! Thank you for	喔！謝謝你
+traveling such a long	大老遠
+way to come over here~	來到這裡~
+2485741. Right, this is	2485741。對，這是
+2328137. Right, this is	2328137。對，這是
+ordered had the serial number 2485741. I'm sure it's not this.	訂的序號是 2485741。我確定不是這個。
+ordered had the serial number 2328137. I'm sure it's not this.	訂的序號是 2328137。我確定不是這個。
+ordered had the serial number 2328137 or 2328137.	訂的序號是 2328137 或 2328137。
+I'm afraid there	恐怕
+must be some kind	一定是哪裡
+of mistake. Perhaps	出錯了。也許
+you should go back to	你應該回到
+the Merchant Guild to	商人公會
+clear up this situation?	把狀況弄清楚？
+Kafra Corportation,	Kafra Corportation，
+where the service is	服務永遠
+always on your side~	站在你這邊~
+As you can see, the	如你所見，
+Swordman Assocation	劍士協會
+has moved to Izlude, a	已經搬到了 Prontera 的
+satellite city of Prontera.	衛星城市 Izlude。
+Currently, we offer a Teleport	目前，我們提供前往 Izlude 的
+Service to Izlude for 600 zeny.	傳送服務，費用 600 zeny。
+Use	使用
+for this Teleport Service.	這項傳送服務。
+Um, is there	嗯，你來這裡
+some special reason	有什麼特別的
+as to why you're here?	原因嗎？
+3318702. Right, this is	3318702。對，這是
+3543625. Right, this is	3543625。對，這是
+ordered had the serial number 3318702. I'm sure it's not this.	訂的序號是 3318702。我確定不是這個。
+ordered had the serial number 3543625. I'm sure it's not this.	訂的序號是 3543625。我確定不是這個。
+ordered had the serial number 3318702 or 3543625.	訂的序號是 3318702 或 3543625。
+This is from Chief Mahnsoo of the Merchant Guild...	這是商人公會 Mahnsoo 酋長託我帶來的……
+Oh~! A letter from	喔~！是
+Mahnsoo! Thank you	Mahnsoo 的信！太
+so much, I've been dying	謝謝你了，我一直
+to hear from him. How is	好想聽到他的消息。他
+he doing, is he alright?	過得好嗎，他還好嗎？
+I can't wait to read it...	我等不及要讀它了……
+Oh, thank you for	喔，謝謝你
+going through all the	不辭辛勞
+trouble of delivering all	把這些都
+of this. This isn't anything	送過來。這不是什麼
+special, but please take it.	特別的東西，但請收下。
+Well, see you again~	那麼，再見了~
+Ah, I sense you have endured	啊，我感覺到你經歷過
+a past life experience. You must have learned many things before entering Valhalla.	前世。你在進入 Valhalla 之前一定學到了很多事。
+Unfortunately, I don't think you're ready to become an Acolyte yet. Please finish learning all of the Basic Skills first.	可惜，我認為你還沒準備好成為 Acolyte。請先學完所有 Basic Skill。
+In the meantime,	在那之前，
+I will wait until	我會一直等到
+you are ready.	你準備好。
+with you.	與你同在。
+Well, I welcome you	嗯，歡迎你
+back from Valhalla and	從 Valhalla 回來，
+wish you luck on your	祝你在新的人生旅程中
+new life's journey.	好運。
+Now, venture forth and seek those who need your help. May God light your path.	現在，出發去尋找需要你幫助的人吧。願神照亮你的道路。
+Now, venture forth to seek people who need your help. May God enlighten your way.	現在，出發去尋找需要你幫助的人吧。願神啟迪你的道路。
+I sense that you have endured a past life experience. You must have learned many things before entering Valhalla.	我感覺到你經歷過前世。你在進入 Valhalla 之前一定學到了很多事。
+However, I can tell that you are not suited to be an Acolyte. Please remember who you were in your past life and find your path.	不過，我看得出你不適合當 Acolyte。請記住你前世是誰，找到你的道路。
+What is it that you seek?	你在尋求什麼？
+Father, I want to be a Acolyte.	神父，我想成為 Acolyte。
+Acolyte Requirements.	Acolyte 的條件。
+Just looking around.	只是看看。
+Are you feeling okay today? I can tell by your attire that you are already an Acolyte. You're not joking around, are you?	你今天還好嗎？從你的穿著我看得出你已經是 Acolyte 了。你不是在開玩笑吧？
+I'm sorry, but we can only accept Novices as applicants for the job change to Acolyte.	很抱歉，我們只接受 Novice 申請轉職為 Acolyte。
+Do you truly	你真心
+wish to become	希望成為
+a servant of God?	神的僕人嗎？
+Yes Father, I do.	是的，神父，我願意。
+Nope, I lied.	不，我說謊了。
+Good. I accept %s's will to become an Acolyte. You understand that you must do penance before you can become a servant of God, right?	很好。我接受 %s 成為 Acolyte 的意願。你明白在成為神的僕人之前，你必須先進行苦修，對吧？
+Well, I will	那麼，我會
+give you a mission...	給你一個任務……
+Please visit ^000077Father Rubalkabara^000000, a member of the Prontera Parish, and return here. He has been practicing asceticism in the ^000077Relics NorthEast of Prontera City^000000.	請去拜訪 Prontera 教區的成員 ^000077Rubalkabara 神父^000000，然後回到這裡。他一直在 ^000077Prontera 城東北方的遺跡^000000修行。
+Please visit ^000077Mother Mathilda^000000 and then return to me. She has been practicing asceticism near ^000077Morroc Town, SouthWest of Prontera City^000000.	請去拜訪 ^000077Mathilda 修女^000000，然後回到我這裡。她一直在 ^000077Prontera 城西南方的 Morroc 鎮^000000附近修行。
+Please visit ^000077Father Yosuke^000000 and return here. He has been practicing asceticism around ^000077a bridge somewhere NorthWest of Prontera^000000.	請去拜訪 ^000077Yosuke 神父^000000，然後回到這裡。他一直在 ^000077Prontera 西北方某座橋^000000附近修行。
+May the grace of God light your path and guide you during your journey of penance.	願神的恩典照亮你的道路，在你苦修的旅程中指引你。
+You lied?	你說謊了？
+It is good that you	你能
+have confessed your	坦承自己的
+wrongdoing. Go in	過錯是好事。安心
+peace, my son.	去吧，我的孩子。
+Oh, you've come back. Let me check and see if you are ready to serve God. Let's see...	喔，你回來了。讓我確認你是否準備好侍奉神。我看看……
+Good Lord! Haven't you accomplished the Basic Training yet?! It's important that you finish that!	天哪！你還沒完成基礎訓練嗎？！完成它很重要！
+You should have trained more! Go back and make sure you reach Novice Job Level 9 and learn all of the Basic Skills!	你應該多訓練一些！回去確認你達到 Novice 職業等級 9，並學會所有 Basic Skill！
+Oh? I can't find your name on the Registration List.	喔？我在登記名單上找不到你的名字。
+Please visit ^000077Father Rubalkabara^000000, a member of the Prontera Parish, and return here.	請去拜訪 Prontera 教區的成員 ^000077Rubalkabara 神父^000000，然後回到這裡。
+He has been practicing asceticism in the ^000077Relics at the NorthEast of Prontera City^000000.	他一直在 ^000077Prontera 城東北方的遺跡^000000修行。
+Please Visit ^000077Mother Mathilda^000000 and return here to me.	請去拜訪 ^000077Mathilda 修女^000000，然後回到我這裡。
+She has been practicing asceticism near ^000077Morroc Town, located SouthWest of Prontera City^000000.	她一直在 ^000077位於 Prontera 城西南方的 Morroc 鎮^000000附近修行。
+Please visit ^000077 Father Yosuke ^000000 and return here to me.	請去拜訪 ^000077 Yosuke 神父 ^000000，然後回到我這裡。
+He has been practicing asceticism near a ^000077bridge somewhere to the NorthWest of Prontera^000000.	他一直在 ^000077Prontera 西北方某座橋^000000附近修行。
+May the grace of God brighten your path and guide you on your journey of penance.	願神的恩典照亮你的道路，在你苦修的旅程中指引你。
+Your name is on the list and you've proven your qualification.	你的名字在名單上，你也證明了你的資格。
+I am proud to say that you are now ready to become an Acolyte!	我很驕傲地說，你現在已經準備好成為 Acolyte 了！
+Always remember to be thankful to God, who is taking care of us all the time.	永遠記得感謝一直照顧著我們的神。
+Always use your gifts to serve Him by helping others. In chaos and times of difficulty, face your hardships with unwavering faith.	永遠用你的天賦幫助他人來侍奉祂。在混亂與困難的時刻，以堅定不移的信仰面對你的苦難。
+Lastly, I want to sincerely congratulate you on persevering through your trial of penance.	最後，我要誠摯地恭喜你堅持完成了苦修的試煉。
+Do you wish to become an Acolyte? You must fulfill two requirements.	你想成為 Acolyte 嗎？你必須滿足兩個條件。
+First, you have to reach at least Novice Job Level 9 and learn all of the Basic Skills. Second, you will be given a trial of penance to overcome.	第一，你必須至少達到 Novice 職業等級 9，並學會所有 Basic Skill。第二，你必須克服一場苦修的試煉。
+For your trial, please visit ^000077Father Rubalkabara ^000000 and then return here to me.	你的試煉是去拜訪 ^000077Rubalkabara 神父 ^000000，然後回到我這裡。
+He is practicing asceticism in the ^000077Relics at the NorthEast of Prontera City^000000.	他在 ^000077Prontera 城東北方的遺跡^000000修行。
+For your trial, please visit ^000077Mother Mathilda^000000 and return here to me.	你的試煉是去拜訪 ^000077Mathilda 修女^000000，然後回到我這裡。
+She has been practicing asceticism near ^000077Morroc, located to the SouthWest of Prontera City^000000.	她一直在 ^000077位於 Prontera 城西南方的 Morroc^000000附近修行。
+For your trial, please visit ^000077Father Yosuke^000000 and return here to me.	你的試煉是去拜訪 ^000077Yosuke 神父^000000，然後回到我這裡。
+He has been practicing asceticism around a bridge somewhere ^000077NorthWest of Prontera^000000.	他一直在 ^000077Prontera 西北方^000000某座橋附近修行。
+May the grace of God light your path and guide you on your journey of penance.	願神的恩典照亮你的道路，在你苦修的旅程中指引你。
+The destination for this trial will be decided once you fill the application form.	試煉的目的地會在你填寫申請表後決定。
+Please come back after fulfilling the two requirements I've asked of you. As long as your desire to serve God and others is sincere, you will be able to make it.	滿足我要求的兩個條件後請再回來。只要你侍奉神與他人的心意是真誠的，你就能做到。
+Please take care. They should know that you've met me by the time you arrive at the Prontera Sanctuary.	請保重。等你抵達 Prontera 聖殿時，他們應該已經知道你見過我了。
+I've sent a carrier pigeon with a message. I hope it will arrive there safely...	我已經派信鴿送出消息。希望它能平安抵達……
+Oh...? You must be the one who aspires to become an Acolyte. I've already received news from the Sanctuary that you might be coming.	喔……？你一定是想成為 Acolyte 的那位。我已經從聖殿收到你可能會來的消息了。
+Now, your name was %s, right? Excellent, thank you for visiting me.	那麼，你的名字是 %s，對吧？太好了，謝謝你來拜訪我。
+I believe you've been told much about Acolytes from Friar Mareusis. Plus, there's plenty of helpful people in the Prontera Sanctuary.	我相信 Mareusis 修士已經跟你說了很多關於 Acolyte 的事。而且 Prontera 聖殿裡有很多樂於助人的人。
+I guess there's really no need for me to teach you much. Besides, I'm sure your someone from your generation may have trouble listening to an old man like me. Hahaha~	我想我真的沒什麼需要教你的。何況，我相信你們這一代的人可能很難聽進我這種老頭子的話。哈哈哈~
+Still, lessons may come from the places you'd least expect. God loves to teach his children in strange ways. You'll see.	不過，教誨可能來自你最意想不到的地方。神喜歡用奇特的方式教導祂的孩子。你會明白的。
+Well, I'll send the message telling them that you've come to visit me. So, you may now return to the Prontera Sanctuary.	好，我會送出消息告訴他們你來拜訪過我了。所以，你現在可以回 Prontera 聖殿了。
+Are you one of the	你是
+Acolyte applicants...?	Acolyte 申請者之一嗎……？
+I don't think your name	我想你的名字
+is on my list. Hmmm...	不在我的名單上。嗯……
+Why don't you go back to the Prontera Sanctuary and check again?	你何不回 Prontera 聖殿再確認一次呢？
+Huh? What brings you here? This is a very dangerous place for a Novice like yourself!	咦？什麼風把你吹來的？對你這種 Novice 來說，這裡非常危險！
+Welcome to the Deep. Feel free to sit and contemplate God's message with me. This place is beautiful, even if danger accompanies its sense of serenity...	歡迎來到深處。請隨意坐下，和我一起沉思神的訊息。這地方很美，即使危險伴隨著它的寧靜……
+Have you come into the Deep here for training? Or are you just a Wanderer?	你是來深處修行的嗎？還是只是個流浪者？
+Whoever you are, please take care of yourself. The monsters in here are shockingly strong, contrary to their cute appearance.	不管你是誰，請保重。這裡的怪物外表可愛，卻強得驚人。
+I will send a carrier pigeon to the Prontera Sanctuary. When you return, the Priest there should already have received my message.	我會派信鴿到 Prontera 聖殿。等你回去時，那裡的 Priest 應該已經收到我的消息了。
+I will pray to God, and hope that you become an Acolyte soon.	我會向神祈禱，希望你很快成為 Acolyte。
+Ah, you must be one of the Acolyte applicants. I sincerely welcome you.	啊，你一定是 Acolyte 申請者之一。我誠摯地歡迎你。
+What is your name? %s? Let's see... Ah, you're on my list.	你叫什麼名字？%s？我看看……啊，你在我的名單上。
+I will send a message to the Sanctuary confirming that you, %s visited me and completed your penance.	我會送消息到聖殿，確認你 %s 來拜訪過我，完成了苦修。
+Please return to the Prontera Sanctuary and speak to the Priest in charge.	請回到 Prontera 聖殿，和負責的 Priest 談談。
+You must be one	你一定是
+of the Acolyte applicants.	Acolyte 申請者之一。
+I sincerely welcome you.	我誠摯地歡迎你。
+Now, what is your name?	那麼，你叫什麼名字？
+%s? Let's see...	%s？我看看……
+It seems your name	看來你的名字
+is not on my list...	不在我的名單上……
+Perhaps you should return to the Prontera Sanctuary and check the destination for your penance trial once again.	也許你應該回 Prontera 聖殿，再確認一次你苦修試煉的目的地。
+How is your practice coming along? I certainly hope you're enjoying living in the grace of God.	你的修行進行得如何？我真心希望你享受活在神的恩典中。
+Have you any more business with me?! You don't! Go back to the Sanctuary now!	你還有事找我嗎？！沒有！現在就回聖殿去！
+Whatever you are,	不管你是什麼，
+you look like an	你看起來像
+Acolyte applicant.	Acolyte 申請者。
+Not bad, not bad. You withstood the penance trial pretty well.	不錯，不錯。你把苦修試煉撐得很好。
+So what's your name?	那麼，你叫什麼名字？
+%s, huh?	%s，是嗎？
+Okay. I'll send a message to the Sanctuary that you, %s, came to visit me.	好。我會送消息到聖殿，說你 %s 來拜訪過我。
+Now go back to the Santuary and finish becoming an Acolyte, kid.	現在回聖殿去完成成為 Acolyte 的事吧，孩子。
+You look like an Acolyte Applicant. Am I right?	你看起來像 Acolyte 申請者。我說得對嗎？
+Not bad at all, you've made it all the way here from Prontera. So what's your name, kid?	一點都不差，你從 Prontera 一路來到這裡。那麼，孩子，你叫什麼名字？
+%s, huh? Why isn't your name on my list?	%s，是嗎？你的名字怎麼不在我的名單上？
+You probably made a mistake. Go back to the Santuary, and check with the Bishop.	你大概搞錯了。回聖殿去，跟主教確認一下。
+Novice.	Novice。
+There something	你有什麼
+you wanna tell me?	想告訴我的嗎？
+If you like, come sit here with me and meditate the great truths. God's majesty is truly inspiring...	如果你願意，來這裡跟我一起坐下沉思偉大的真理。神的威嚴真是令人敬畏……
+Do you have anything to say? Because unfortunately for you,	你有什麼要說的嗎？因為很不巧，
+I don't any replies.	我沒有任何回覆。
+It...	這……
+Can't be...	不可能……
+You've been reborn, haven't you?	你轉生了，對吧？
+I see you're retreading the path of the Swordman! Once you've gotten used to brandishing a sword, you can never go back!!	我看你又走上了 Swordman 的道路！一旦你習慣了揮劍，就再也回不去了！！
+Hmm? Ah, you must first master the Basic Skills before you are ready to become a Swordman.	嗯？啊，你必須先精通 Basic Skill，才能準備好成為 Swordman。
+Come back to me when you have finished learning the Basic Novice Skills.	學完 Novice 的 Basic Skill 後再回來找我。
+Excellent! Let me promote you to a Swordman right away!	太好了！我馬上把你升為 Swordman！
+Hmm... You look like a well-experienced Swordman. Still, I'm sure that you must train to improve your skills and gain strength!	嗯……你看起來像個經驗豐富的 Swordman。不過，我確信你還必須訓練以提升技能、增強力量！
+You're a reborn	你是轉生的
+warrior, aren't you?	戰士，對吧？
+It seems that being	看來成為
+a Swordman is not part	Swordman 並不是
+of your destiny. I'm sorry,	你的命運。很抱歉，
+but it seems there is nothing	但看來我沒有什麼
+I can do for you.	能為你做的。
+Swordman Association!	劍士協會！
+brings you to us?	什麼風把你吹來的？
+Job Change	轉職
+About Swordman.	關於 Swordman。
+About the Job requirements.	關於轉職條件。
+Job change? Muhahaha! But you're already a Swordman! Be proud and be strong!	轉職？哈哈哈！但你已經是 Swordman 了！要驕傲、要堅強！
+Haha! Oh boy. I'm flattered, but you already have another job! Still, I can't blame you...	哈哈！天哪。我受寵若驚，但你已經有別的職業了！不過我也不怪你……
+So you wish to become a proud Swordman? By all means, please sign up!	所以你想成為驕傲的 Swordman？當然，請報名吧！
+Sign up.	報名。
+Ah, yes. Your application will be reviewed as soon as possible.	啊，好的。你的申請會盡快審核。
+If you have already met the requirements, you can take an interview right now. Would you like to?	如果你已經符合條件，現在就可以參加面試。要參加嗎？
+Alright then. Feel free to come back whenever you are ready. All you ahve to do now is meet our requirements. Good luck to you.	好，那準備好時隨時歡迎回來。你現在只要符合我們的條件就好。祝你好運。
+Hm? Alright, come back whenever you change your mind. The world can always use another Swordman!	嗯？好，改變主意時隨時再來。這個世界永遠需要更多的 Swordman！
+Hm, you still haven't learned all of the Basic Skills. You need to do that before you can become a Swordman.	嗯，你還沒學會所有 Basic Skill。成為 Swordman 之前必須先學會。
+Check the requirements for job change again, and come back when you are ready.	再確認一次轉職條件，準備好再回來。
+Hm, you've learned all of the Basic Skills but didn't take the test yet. You must first pass the exam before you can change your job to Swordman.	嗯，你學會了所有 Basic Skill，但還沒參加測驗。你必須先通過考試才能轉職為 Swordman。
+Enter the room to my right so that you can take the test. You'll need to speak to my right so you can enter the examination area.	進入我右邊的房間參加測驗。你需要跟我右邊的人說話才能進入考場。
+Hahaha! Congratulations! Now you are fully qualified to be a real Swordman! I will transform you right away!	哈哈哈！恭喜！現在你完全有資格成為真正的 Swordman 了！我馬上幫你轉職！
+Once again, congratulations. I expect that you will be a good representative of the Swordman Association.	再次恭喜。我期待你成為劍士協會的優秀代表。
+So you wish to know more about the mighty Swordman job? Well, then...	所以你想多了解強大的 Swordman 職業？那麼……
+Amongst the First Class jobs, the Swordman is the best melee fighter for three reasons.	在一轉職業中，Swordman 是最好的近戰戰士，理由有三。
+There are 3 reasons why Swordy is the best to approch a fight!	Swordy 最適合近身戰鬥的理由有 3 個！
+First, Swordman has the benefit of additional HP. Second, Swordman generally have access to a wider selection fo weapons than the other First Class jobs.	第一，Swordman 有額外 HP 的優勢。第二，Swordman 能使用的武器種類通常比其他一轉職業更多。
+And third, most of the Swordman skills are crushing physical attacks! In my opinion, being a Swordman is the best job ever!	第三，Swordman 的技能大多是壓倒性的物理攻擊！依我看，Swordman 是最棒的職業！
+But there's no need to tell you the requirements. You've met them and already became a Swordman! Well, anyway...	不過沒必要告訴你條件了。你已經符合條件，也已經成為 Swordman 了！嗯，總之……
+It's too late for you to become a Swordman. You already have another job. Still, there's no harm in telling you...	你已經來不及成為 Swordman 了。你已經有別的職業了。不過，告訴你也無妨……
+First, you must learn all 9 of the Basic Skills. If you can't complete this requirement, you won't be able to change to any job.	首先，你必須學會全部 9 級的 Basic Skill。如果無法滿足這個條件，你就無法轉職為任何職業。
+Second, you must pass the Swordman Test. Inquire the Test Manager located in the waiting room of the Swordman Test.	第二，你必須通過 Swordman 測驗。請向位於 Swordman 測驗等候室的測驗管理員詢問。
+If you can complete these 2 requirements, you can change to a Swordman anytime you want.	只要完成這 2 個條件，你隨時都可以轉職為 Swordman。
+Ah, youth!	啊，青春！
+Sorry guy, but I can only allow Novices to enter the Test Hall.	抱歉，老兄，我只能讓 Novice 進入考場。
+Who the hell are you?! Nobody, other than Novices, is permitted to come in here!	你到底是誰？！除了 Novice 以外，任何人都不准進來這裡！
+Stop! I can't let you in until you learn all of the Basic Skills. The Test Hall isn't for goofing off!	站住！在你學會所有 Basic Skill 之前，我不能讓你進去。考場可不是讓你鬼混的地方！
+Hey. You need to talk to the Swordman in the center of the room, not me.	嘿。你需要跟房間中央的 Swordman 說話，不是跟我。
+Stop! If you want to take the Swordman Test, you'll need to fill out an application first.	站住！如果你想參加 Swordman 測驗，必須先填寫申請表。
+The Swordman in the center of the room can help you with that, got it?	房間中央的 Swordman 可以幫你辦理，懂了嗎？
+I will tell you about the Test! Listen carefully, I won't repeat myself.	我來告訴你測驗的事！仔細聽好，我不會重複。
+The purpose of this test is to confirm whether or not you are qualified to be a Swordman. As you know, a Swordman needs physical strength and spirit!	這個測驗的目的是確認你是否有資格成為 Swordman。如你所知，Swordman 需要體力與精神力！
+Without those, you won't be able to become a Swordman. Now, the conditions for completing this test are very simple.	沒有這些，你就無法成為 Swordman。好，完成這個測驗的條件非常簡單。
+You will travel through three courses and must reach the final checkpoint within ^FF000010 minutes^000000.	你要穿越三條路線，並在 ^FF000010 分鐘^000000內抵達最後的檢查點。
+If you choose to 'Surrender,' or if you run out of time, you will not pass the test.	如果你選擇「投降」，或時間用完，就無法通過測驗。
+If you find that you are not strong enough to pass the test, head to the entrance of the course and talk to the checkpoint manager.	如果你發現自己不夠強，無法通過測驗，就到路線的入口跟檢查點管理員說話。
+As you travel through the three courses, you may fall to a random, underground area. The course is designed so that you can still find your way back.	在穿越三條路線時，你可能會掉進隨機的地下區域。路線的設計讓你仍然可以找到回去的路。
+However, be careful, as this will waste your time! Godspeed to you.	不過要小心，這會浪費你的時間！祝你一路順風。
+Hm? How did you get inside? You're not supposed to be in here, so please leave now.	嗯？你是怎麼進來的？你不該在這裡，請現在離開。
+Who are you?! This place is for the Swordman Test! You're not allowed to be in here! Leave now!	你是誰？！這裡是 Swordman 測驗的場地！你不准待在這裡！現在離開！
+So are you the one who wants to be a Swordman? Alright! You look reliable!	所以你就是想成為 Swordman 的人？好！你看起來很可靠！
+Try to relax and do your best. This course isn't so difficult.	試著放輕鬆，盡你所能。這條路線沒那麼難。
+Retesting? Try not to worry about it. It's good that you don't back down from a challenge! Here, take these and cheer up!	重考？別太擔心。不在挑戰面前退縮是好事！來，拿著這些，打起精神！
+Don't ever give up! Now retesting!	永遠別放棄！現在重考！
+I sencerely congratulate you for passing the test!	我衷心恭喜你通過了測驗！
+I already sent your test result to the Job Department.Please inquire at the Officer in Centre.Thank you.	我已經把你的測驗結果送到轉職部門了。請向中央的負責官員詢問。謝謝。
+[Medic]	[醫護兵]
+This is the %s check point!Cheer up!	這是第 %s 個檢查點！加油！
+Do you surrender?	你要投降嗎？
+Bravo! Go for it again!	太棒了！再試一次！
+Applicant %s. Do you surrender??	申請者 %s。你要投降嗎？？
+[Master Miller]	[Miller 大師]
+[The Wise Bull Horn]	[智慧牛角]
+[Crimson Panther Joe]	[緋紅豹 Joe]
+Ee~~Ye~Ee~~ Hooma~ Raa~~Nae~Eee~~	咿~~耶~咿~~ 呼瑪~ 啦~~內~咿~~
+-I'll need-	-我需要-
+-3 Rainbow Shells-	-3 個 Rainbow Shell-
+-10 Shells, 3 Feathers-	-10 個 Shell、3 個 Feather-
+-1 Trunk, 3 Zargons,-	-1 個 Trunk、3 個 Zargon、-
+-and 3 Green Herbs.-	-還有 3 個 Green Herb。-
+-Let's get a glass of Milk-	-我們去喝杯 Milk 吧-
+-Singing a weird-	-唱著一首奇怪的-
+-song-	-歌-
+-Let's take the Gift-	-現在把禮物-
+-to Mr.Miller now.-	-帶給 Miller 先生吧。-
+Field Cat Joe!	野貓 Joe！
+come and speak to me.	來跟我說話。
+I'm a Security Chief and also	我是保安主任，也是
+a Gunslinger Instructor, you may call me	Gunslinger 教官，你可以叫我
+Master Miller.	Miller 大師。
+I can't be distracted from my duty	我現在不能
+at this moment.	分心於我的職責。
+I want to become a Gunslinger.	我想成為 Gunslinger。
+Wasting my time is like,	浪費我的時間，
+wasting gold.	就像浪費黃金。
+Get out of my sight immediatly.	立刻從我眼前消失。
+You still look young	你看起來還很年輕
+but the look in your eyes...	但你眼中的神色……
+I can sense a powerful force.	我感覺到一股強大的力量。
+Hmm...Okay.	嗯……好吧。
+First, if you have the will to become a Gunslinger	首先，如果你有成為 Gunslinger 的意志
+you will need to go through some tests	你需要通過一些測驗
+and also interview and Training Sessions.	還有面試和訓練課程。
+No, I need time to think.	不，我需要時間考慮。
+Hmm..Is that so.	嗯……是嗎。
+Well, it is important...	嗯，這很重要……
+Think carefully and if you have the spirit,	仔細想想，如果你有那份精神，
+please, come back later.	請之後再來。
+Hmm. Okay.	嗯。好。
+deliver this letter I am giving to you	把我給你的這封信
+to Payon's Alchemist,	送給 Payon 的煉金術士
+'The Wise Bull Horn'	「智慧牛角」
+and hand the letter to him.	並親手交給他。
+He will judge you and	他會評判你，
+will report back to us if 	並向我們回報
+you are up to our standards.	你是否符合我們的標準。
+Allright, I'll do that.	好，我會去做。
+Hurry up and get moving.	快點出發吧。
+'The Wise Bull Horn' is	「智慧牛角」
+currently in Payon.	目前在 Payon。
+I guess he gave you	我猜他交代了你
+some errands to run.	一些差事。
+I think he saw potential in you.	我想他看出了你的潛力。
+That's a lot of errands	那可真多差事
+I already told you, the	我早就說過，那個
+old man is pretty serious.	老人家相當嚴格。
+Perform your task well.	好好完成你的任務。
+Mm~ I'll be waiting for your news.	嗯~我會等你的消息。
+I hope you'll become one of us.	希望你能成為我們的一份子。
+We'll be practically family..	我們幾乎就是一家人了..
+Learn all your Basic Skills first!!	先學會你所有的 Basic Skill！！
+Ohh, I see you got something from the old man	喔喔，我看你從老人家那裡拿到了東西
+This is rare.	這很少見。
+Under normal circumstances...	一般情況下……
+this would not be allowed...	這是不被允許的……
+Nice, nice.	很好，很好。
+Mm..Okay.	嗯……好。
+The old man gave his	老人家給了他的
+blessings, so I do not have any	祝福，所以我沒有任何
+reason to reject your application.	理由拒絕你的申請。
+Okay, from now on you'll be a Gunslinger.	好，從現在起你就是 Gunslinger 了。
+From now on, you are a gunslinger.	從現在起，你就是 gunslinger。
+After this, for every moment that you live,	在這之後，你活著的每一刻，
+remember can never leave your side	都要記住，永遠不能離身的
+is your gun. We must remember the gun	是你的槍。我們必須記住，槍
+and even every one of its bullets	甚至它的每一顆子彈
+has its own product number,	都有自己的產品編號，
+and can be checked up by us.	我們都能查到。
+For purchasing guns and ammo	購買槍枝和彈藥
+the only place you can buy them	唯一能買的地方
+is from our special gunslinger	是我們設在各地的
+guild stores in various places.	gunslinger 公會專門店。
+Of course, this is tedious.	當然，這很麻煩。
+But this is all to...	但這一切都是為了……
+not let these guns	不讓這些槍
+fall in the wrong hands, so	落入壞人之手，所以
+please forgive us for any inconvenience.	造成任何不便還請見諒。
+There are also	還有
+other reasons.	其他原因。
+You'll no doubt find some of them	你一定會發現其中一些
+These are all the instructions	這些全都是
+from Lady Celena, our	我們的公會會長
+guild leader.	Celena 小姐的指示。
+After a bit of time	過一段時間後
+we will give you missions.	我們會給你任務。
+You will understand more	你會更了解的
+I'm sure we'll see each other again.	我相信我們會再見面的。
+So here's to a nice time	那麼，祝我們
+working together.	合作愉快。
+Hmm, I think you	嗯，我認為你
+have the potential	有潛力
+but you're not yet strong enough.	但你還不夠強。
+Keep getting stronger and	繼續變強，
+come back later.	之後再來吧。
+Oh~ It's been a long time~	喔~好久不見~
+So, how have your travels been?	那麼，你的旅途如何？
+Remember, always take care	記住，永遠要好好
+of your gun.	照顧你的槍。
+Ouch~	哎喲~
+How did a baby come here~	怎麼會有小寶寶來這裡~
+Peekaboo~	躲貓貓~
+Where's your mommy~	你媽媽在哪裡~
+It's a dangerous place here.	這裡很危險。
+Go play somewhere else.	去別的地方玩吧。
+Don't get distracted with me.	別被我分心了。
+Get on with your traveling.	繼續你的旅程吧。
+Zzz...Zzz	Zzz……Zzz
+...Hmm... Young one	……嗯……年輕人
+What is it that you want.	你想要什麼。
+Mr. Miller sent me here.	Miller 先生派我來的。
+Miller...	Miller……
+Mm...Hmm. So Dark Fox	嗯……嗯。所以是暗狐
+sent you here...	派你來的……
+He is wise and cunning...	他聰明又狡猾……
+that is willing to sacrifice himself for his teammates.	是個願意為隊友犧牲自己的人。
+mm...If he sent you..	嗯……如果是他派你來的..
+Then you should be rather capable...	那你應該相當有能力……
+Wait...come closer...	等等……靠近一點……
+mmm...	嗯……
+mmmmm....	嗯嗯嗯……
+mmm...Bright eyes and...	嗯……明亮的眼睛，還有……
+a serious face...also...	嚴肅的臉……還有……
+a very good attitude...a good sense of...	非常好的態度……很強的……
+responsibility...	責任感……
+But still not enough.	但還不夠。
+Lack of experience...	缺乏經驗……
+And you still don't have the blessing of the land...	而且你還沒有得到這片土地的祝福……
+You'll get injured at this rate...	照這樣下去你會受傷的……
+Very well, I shall craft you a gift...	好吧，我來為你打造一份禮物……
+If you wish to follow this path...	如果你想走上這條路……
+Gather 3 Rainbow Shells,	收集 3 個 Rainbow Shell、
+10 Shells, 3 Feathers,	10 個 Shell、3 個 Feather、
+1 Trunk, 3 Zargons, and 3 Green Herbs,	1 個 Trunk、3 個 Zargon 和 3 個 Green Herb，
+then bring them to me.	然後帶來給我。
+If you show the gift that you just received	如果你把剛拿到的禮物
+to Dark Fox. Then he will definitely...	拿給暗狐看。那他一定會……
+accept you.	接受你。
+Oh...give them to me.	喔……給我吧。
+There is time to be consumed to	製作禮物
+make the gift, wait for a while.	需要一些時間，等一下吧。
+Mm...You came right on time.	嗯……你來得正是時候。
+The preparation finished just now.	準備剛剛完成。
+It is a rather simple gift.	這是相當簡單的禮物。
+But that's because I haven't worked in so long.	不過那是因為我好久沒做了。
+Ahh...I feel tired now...	啊……我現在覺得好累……
+The last time I crafted this...	我上次做這個……
+Was well over ten years ago.	已經是十多年前的事了。
+I also followed this path once...	我也曾走過這條路……
+and I once battled...	我也曾經……
+with such an item.	拿著這樣的東西戰鬥。
+Meeting Celena's father	遇見 Celena 的父親
+feels just like yesterday,	就像昨天的事一樣，
+time really flies.	時間過得真快。
+Like the smooth western wind.	就像平順的西風。
+Though there would always be painful	雖然總會有痛苦的
+memories...but my followers...	回憶……但我的追隨者們……
+especially people like...	特別是像……
+Celena and Dark Fox.	Celena 和暗狐這樣的人。
+Ahh, young people, and my followers...	啊，年輕人們，還有我的追隨者們……
+I thank you...	謝謝你們……
+Though now, I am already old...	不過現在，我已經老了……
+In a short while...	過不了多久……
+I will return...to the land	我就會回歸……大地
+I feel so tired...	我好累……
+I'm so sorry...but if you could...	很抱歉……但如果你可以……
+Promise me something...	答應我一件事……
+Promise to do...something for me.	答應為我……做一件事。
+I suddenly feel like...	我突然覺得……
+drinking a glass of milk.	好想喝一杯牛奶。
+Take it as a request...from an old man.	就當作是……一個老人的請求吧。
+For 'The Wise Bull Horn'.-	為了「智慧牛角」。-
+-for 'The Wise Bull Horn'.-	-為了「智慧牛角」。-
+You are truly a kind young man.	你真是個善良的年輕人。
+Now get on the road.	現在上路吧。
+Take this Gift made bye me	拿著我做的這份禮物
+and show it to Dark Fox.	去給暗狐看。
+You have my blessings	你得到了我的祝福
+to become a Gunslinger.	去成為 Gunslinger。
+-'The Wise Bull Horn'. I feel strange.-	-「智慧牛角」。我覺得好奇怪。-
+-'The Wise Bull Horn'.-	-「智慧牛角」。-
+-I feel strange.-	-我覺得好奇怪。-
+Mm...It's been a while.	嗯……好久不見了。
+Hopefully you'll become a strong Gunslinger.	希望你能成為強大的 Gunslinger。
+Some force must have lead your feet to this dark alley because you are needed here.	一定是某種力量把你引到這條黑暗的小巷，因為這裡需要你。
+Would you like to walk the path of Patience?	你願意走上忍耐之路嗎？
+No, I don't want to go.	不，我不想去。
+Yep, I'll walk the path.	好，我會走這條路。
+Then farewell.	那麼，再會了。
+Very well, I'll send you over right away.	好，我馬上送你過去。
+This isn't where you should be.	這裡不是你該待的地方。
+Come back after you've become stronger.	等你變強了再回來。
+Go back to where you came from.	回到你來的地方去吧。
+What the~!!	搞什麼~！！
+You can see me!	你看得到我！
+Toriyaaa~!	喝呀~！
+-He throws a bundle of wooden chopsticks at you-	-他朝你丟出一把木筷子-
+-Dart dart dart!-	-咻咻咻！-
+Oww~!	好痛~！
+Jeez~! What do you think you're doing!	天哪~！你以為你在做什麼！
+I see you're not a hitman sent to kill me.	看來你不是派來殺我的刺客。
+Oh jeez... What did I get myself into.	喔天哪……我到底惹上了什麼事。
+This guy is nuts.	這傢伙瘋了。
+Hasn't even seen me and is throwing stuff around...	根本還沒看到我就到處亂丟東西……
+Urrgh~! Anger, anger~~	嗚嗚~！氣死了，氣死了~~
+My forever rival and enemy...	我永遠的對手兼敵人……
+Gahhhhh~~~!!!	嘎啊啊啊~~~！！！
+Urrgh~Urrgh~	嗚嗚~嗚嗚~
+Pft! Pft! Pft~	噗！噗！噗~
+-What the.. He's not listening to me at all-	-搞什麼……他根本沒在聽我說話-
+What the! Who are you?!	搞什麼！你是誰？！
+And how did you get so close to me out of nowhere?	你是怎麼不知不覺靠我這麼近的？
+Take this!	吃我這招！
+Agh~	啊~
+Ugh, please, can you quit that?	呃，拜託，你能不能別鬧了？
+What you've done so far, anyway...	你到目前為止做的事，總之……
+Oho	喔呵
+What incredible skill~	真是驚人的身手~
+You've evaded all my techniques.	你閃過了我所有的招式。
+- What techniques is he talking about? -	- 他說的是什麼招式？-
+- And he's still not listening to me... -	- 而且他還是沒在聽我說話……-
+Hmm~ Yes~	嗯~是的~
+Do you have some business with me?	你找我有什麼事嗎？
+Ah...umm...	啊……嗯……
+I came to see you because I want to be a Ninja.	我來找你是因為我想成為 Ninja。
+Oho~ You've come to the right person.	喔呵~你找對人了。
+But!	不過！
+It might be a little tough.	這可能有點困難。
+Huh~ Why~	咦~為什麼~
+First off, I don't know if I can really trust you, and in my opinion..	首先，我不知道能不能真的信任你，而且依我看..
+It seems you don't have enough experience.	你似乎經驗不足。
+So that's why i'm going to say..	所以我要說的是..
+Go!!! Get Lost~!	走！！！滾開~！
+Hmm yes...	嗯，對……
+That's my final word.	這就是我的最後結論。
+Well, get going if you understood.	好，懂了就快走吧。
+As you can see, I'm a very busy person...	如你所見，我是個非常忙的人……
+I have a lot of enemies around me, so I can't let my guard down for a single moment.	我身邊有很多敵人，所以一刻都不能鬆懈。
+I'm better leave to train for my next duel.	我最好離開去為下一場決鬥訓練。
+Yioooop~!	呦~！
+Next time I will win for sure!	下次我一定會贏！
+Just you wait!	給我等著！
+Field Cat Joe ?	野貓 Joe？
+Why are you fighting with a cat?	你為什麼在跟貓打架？
+Huh? Oh oops! Hahaha~ Hehe~	咦？喔糟糕！哈哈哈~嘿嘿~
+Field Cat is that guy nickname.	野貓是那傢伙的綽號。
+He's a very mischievous fellow.	他是個非常調皮的傢伙。
+Ther's not a method he won't use to win.	為了贏，他什麼手段都會用。
+And not only that -- The skills he uses are very brilliant and very strong.	不只如此——他用的技巧非常高明又非常強。
+It just so happens him and I have run out of Shuriken and Scrolls, so we're in a truce. Haha.	剛好他和我的手裏劍和捲軸都用完了，所以我們正在休戰。哈哈。
+Well, if you really want to become a Ninja, how about you do me a favor?	嗯，如果你真的想成為 Ninja，何不幫我一個忙？
+If you fulfill this favor well, then although I can't make you a ninja, I can teach you a few techniques. You never know!	如果你好好完成這個忙，雖然我不能讓你成為忍者，但我可以教你幾招。誰知道呢！
+Accept to do the favor	答應幫忙
+Refuse to do the favor	拒絕幫忙
+Hmm... Ok.	嗯……好。
+Ok.. Very well.	好..很好。
+Then deliver this letter to Field Cat Joe.	那就把這封信送給野貓 Joe。
+It just says in there that until we're prepared, we should consider a truce.	信裡只寫著，在我們準備好之前，應該考慮休戰。
