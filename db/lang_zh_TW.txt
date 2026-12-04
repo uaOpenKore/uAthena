@@ -15987,3 +15987,62 @@ Well...I guess I am too old to do that anymore...I was better when I was younger
 ...anyways, you are a monk now.	……總之，你現在是武僧了。
 I hope you will keep your vow..	希望你會遵守你的誓言……
 continue your training on your path and practice harder.	在你的道路上繼續修練，更加努力。
+Now...you may leave where the wind may take you.	現在……你可以隨風而去了。
+Oh and I have a gift for you before you leave.	喔，在你離開前我有份禮物要送你。
+You are...an acolyte..?	你是……Acolyte……？
+If you seek consultation, go to the Sanctuary in Prontera. This place is for Monks, not for you.	如果你需要諮詢，請去 Prontera 的聖堂。這裡是武僧的地方，不是你的。
+Unless you intend to become a monk....please leave.	除非你打算成為武僧……否則請離開。
+How's your practice going?	你的修行進展如何？
+I hope you are still training and keeping your vows.	希望你仍在修練並遵守你的誓言。
+We must always continue our training in life and stay true to our path.	我們在人生中必須不斷修練，堅守自己的道路。
+Otherwise evil will come and taint our mind with impurities.	否則邪惡就會到來，以污穢玷污我們的心靈。
+Don't forget your vows, stay on your path and	別忘了你的誓言，堅守你的道路，
+do not let any evil taint your pure heart.	不要讓任何邪惡玷污你純淨的心。
+If you seek consultation, go to the Sanctuary in Prontera.	如果你需要諮詢，請去 Prontera 的聖堂。
+We do not have anything of interest to you here, please leave and do not disturb the other monks.	這裡沒有你感興趣的東西，請離開，不要打擾其他武僧。
+What brings you to me.	你為何來找我？
+Do you wish to share a conversation with me?	你想和我聊聊嗎？
+Oh, I see. You're on the monk in training.	喔，我明白了。你是正在修練的武僧。
+You already possess a similar spirit as a monk's.	你已經具備和武僧相似的精神。
+By the looks of you, it seems, you	看你的樣子，似乎你
+have already visited Sensei Moohae. Good.	已經拜訪過 Moohae 師父了。很好。
+Let me inform you about certain things you must know as a monk.	讓我告訴你身為武僧必須知道的一些事。
+Then I will help you to strengthen your body so that you can bear your next training.	然後我會幫助你強化身體，讓你能承受接下來的修練。
+Calm your mind.	平靜你的心。
+Relax your body...are you ready?	放鬆你的身體……準備好了嗎？
+Please come back when you're ready.	等你準備好了再回來。
+Ok...then.	好……那麼。
+Please repeat after me.	請跟著我唸。
+Ok, that is all. Now repeat what I have spoken.	好，就是這些。現在重複我說過的話。
+...well done, that was perfect. You pay attention well...	……做得好，完美無缺。你很專心……
+However, now is not the time to relax. Your path is still long ahead of you.	不過，現在還不是放鬆的時候。你的道路還很漫長。
+Now as I promised, I will help strengthen your body.	現在，如我所承諾的，我會幫助你強化身體。
+Focus your mind and do not move.	集中精神，不要動。
+^33CCFFYou feel wind all around your body.^000000	^33CCFF你感覺到風環繞著你的全身。^000000
+^33CCFFAn energy within you grows.^000000	^33CCFF一股能量在你體內增長。^000000
+I feel what grows within you.	我感覺到你體內增長的東西。
+You may now continue on...	你現在可以繼續前進了……
+...the next course will be with Boohae.	……下一個課程由 Boohae 負責。
+I wish you well on your journey.	祝你旅途順利。
+Don't forget, his name is ^CC0000Boohae^000000.	別忘了，他的名字是 ^CC0000Boohae^000000。
+I see you did not pay attention.. If you wish to become a monk, you must take this seriously.	看來你沒有專心……如果你想成為武僧，就必須認真看待。
+Perhaps the path of a monk is too difficult for you?	也許武僧之路對你來說太難了？
+You must take this seriously if you wish to continue...	如果你想繼續，就必須認真看待……
+I will give you another chance.	我再給你一次機會。
+If you cannot pay attention and repeat what I ask you to, I will not allow you to continue your training here..	如果你無法專心並重複我要你唸的話，我就不會讓你在這裡繼續修練……
+Now, pay attention this time...	現在，這次要專心……
+Ok, that is the end.	好，結束了。
+That's it... were you paying attention?.	就是這樣……你有在專心聽嗎？
+I hope you were paying attention this time. This is a sacred family prayer.	希望你這次有專心聽。這是神聖的家族禱詞。
+Hmm... did you forget who to visit?	嗯……你忘了要去拜訪誰了嗎？
+I wonder about your abilities if you cannot remember such a simple thing.	如果連這麼簡單的事都記不住，我真懷疑你的能力。
+...are you testing my patience?	……你在考驗我的耐心嗎？
+You wear my patience thin...	你快把我的耐心磨光了……
+... go visit Boohae.	……去拜訪 Boohae。
+...do your best for the final test.	……最後的測驗要盡力。
+Never shall innocent blood be shed.	無辜之血絕不可流。
+Yet the blood of the wicked shall flow like a river.	然而惡人之血將如河流般奔流。
+We shall spread our blackened wings and be the vengeful striking hammer of god.	我們將展開漆黑的羽翼，成為神那復仇的打擊之鎚。
+We shall flow a river forth to thee, and teeming with souls shall it ever be.	我們將向你奔流成河，其中永遠充滿靈魂。
+...You don't have to be afraid of me...	……你不必怕我……
+...excuse me...?	……不好意思……？
