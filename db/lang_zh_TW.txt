@@ -1523,3 +1523,898 @@ can be found in the	可以在這裡找到
 The Tool Shop	道具店
 Kafra Corporation, which	而 Kafra Corporation
 I'm sorry, but Cool Event	很抱歉，Cool Event
+Palace	宮殿
+City Guide.	城市嚮導。
+Train Station	火車站
+Factory	工廠
+Village Guide	村莊嚮導
+So where do you want to go?	那麼你想去哪裡？
+If you like to get rid of all the location marks on your Mini-Map,	如果你想清除小地圖上所有的位置標記，
+Okay, they are gone now. If you have more locations to ask, just let me know.	好的，標記都清除了。如果還有其他地點想問，儘管告訴我。
+make sure that building locations will be marked on your mini-map at the upper right side of your screen.	建築物的位置會標示在畫面右上角的小地圖上。
+If you cannot see your mini-map, use the short cut key ''ctrl+tab'' or press the ''Map'' button on your basic information windows, okay?	如果你看不到小地圖，請使用快捷鍵「ctrl+tab」，或按基本資訊視窗中的「Map」按鈕，好嗎？
+And you can also zoom out your mini-map by using the ''-'' button in case you cannot view the entire map of the village.	如果看不到整個村莊的地圖，你也可以用「-」按鈕縮小小地圖。
+Please take your time	請慢慢來
+on your mini-map.	在你的小地圖上。
+handles Job Changes	負責轉職
+southwest corner	西南角
+be too hard to find.	應該不難找。
+^FF6633+^000000 -> Kafra Main Office 	^FF6633+^000000 -> Kafra 總部 
+^0000FF+^000000 -> Weapon Shop 	^0000FF+^000000 -> 武器店 
+^00FFFF+^000000 -> Sorcerer Guild (Closed)	^00FFFF+^000000 -> 魔法師公會（已關閉）
+^FF5555+^000000 -> Alchemist Guild	^FF5555+^000000 -> 煉金術士公會
+Bar	酒吧
+go to ^FF3355+^000000	請前往 ^FF3355+^000000
+to find the Palace.	即可找到宮殿。
+go to ^CE6300+^000000	請前往 ^CE6300+^000000
+to find the Tool Shop.	即可找到道具店。
+go to ^55FF33+^000000	請前往 ^55FF33+^000000
+to find the Weapon Shop.	即可找到武器店。
+go to ^3355FF+^000000	請前往 ^3355FF+^000000
+to find the Bar.	即可找到酒吧。
+Fishing Spot	釣魚點
+Chief's House	村長的家
+Remove Marks from Mini-Map.	移除小地圖上的標記。
+Einbech. There, you can	Einbech。在那裡，你可以
+is located in the eastern	位於東邊
+Okay, the marks from	好的，你小地圖上的
+your Mini-Map have been	標記已經
+removed. If you need any	移除了。如果你需要任何
+please let me or one of the	請告訴我或其他
+Through the technology of	透過
+we've upgraded to a digital	我們已升級為數位
+information system that allows	資訊系統，能夠
+us to mark locations on your	在你的小地圖上標示位置
+Mini-Map for easier navigation.	，方便你找路。
+We hope that you	希望你
+enjoy your travels	旅途愉快
+Hotel	飯店
+The Train Station is	火車站位於
+The Weapon Shop is	武器店位於
+located in the center of	位於中央
+Geffen Tower	Geffen Tower
+from the center of Geffen.	從 Geffen 的中心。
+center of Geffen.	Geffen 的中心。
+The Pub can be	酒吧可以在
+If you need any guidance	如果你需要任何指引
+Armory	軍械庫
+Welcome to Louyang,	歡迎來到 Louyang，
+Ask Building Locations.	詢問建築物位置。
+Remove all marks from mini-map.	移除小地圖上所有標記。
+Dragon Castle	龍之城
+Doctor's Office	醫生的診所
+The Dragon Castle is located at ^FF3355+^000000. It is where all the nobles reside, including our lord.	龍之城位於 ^FF3355+^000000。包括我們的領主在內，所有貴族都住在那裡。
+Since you're an outsider, I guess it would be appropriate for you to visit our lord first.	既然你是外地人，我想你應該先去拜見我們的領主。
+We have a very skillful doctor.	我們有一位醫術非常高明的醫生。
+You can find her office at ^CE6300+^000000.	她的診所在 ^CE6300+^000000。
+It is said that there	據說
+is no disease she cannot cure. Well, I can't guarantee if that's true or not.	沒有她治不好的病。嗯，我不敢保證是不是真的。
+We have a City Hall where the federal government operates.	我們有一座聯邦政府運作的市政廳。
+It is located at ^A5BAAD+^000000.	它位於 ^A5BAAD+^000000。
+If you have any problems,	如果你遇到任何問題，
+you should talk with the	應該去找
+employees in City Hall.	市政廳的職員談談。
+The Weapon Shop is located at ^55FF33+^000000.	武器店位於 ^55FF33+^000000。
+You will see	你會看到
+marvelous weapons forged	由 Louyang 經驗豐富的
+by the well-experienced	鐵匠們
+blacksmiths of Louyang.	鍛造的精良武器。
+The Tool Shop is located at ^3355FF+^000000.	道具店位於 ^3355FF+^000000。
+Knowing your enemy	知己知彼
+is half the battle!	百戰百勝！
+It's also safer to prepare yourself than to be sorry later. Why don't you go check their supplies?	事先做好準備總比事後後悔安全。何不去看看他們的商品呢？
+When you get tired during your trip, I suggest that you visit the Tavern. It's located at ^00FF00+^000000.	旅途中累了的話，我建議你去酒館。它位於 ^00FF00+^000000。
+The Tavern is a good place	酒館是個好地方，
+to meet other tourists, as well as to hear of any news that may be helpful to know.	可以認識其他觀光客，也能聽到一些可能有用的消息。
+If you wish to remove all marks	如果你想移除小地圖上
+on your mini-map, please choose 'Remove all marks from mini-map.' from the menu.	所有的標記，請從選單中選擇「移除小地圖上所有標記。」。
+Please don't hesitate	請別客氣
+The Forge is	鍛造場位於
+you cannot find outside of this	你在這裡以外找不到的
+If you want to remove the location	如果你想移除小地圖上的
+marks from your mini-map, please	位置標記，請
+mini-map' from the menu.	從選單中選擇「移除小地圖上的標記」。
+mountain city of Payon.	山城 Payon。
+If you're unfamiliar with this	如果你不熟悉這個
+area, I can help you find what	地區，我可以幫你找到
+you're looking for around here.	你在附近要找的東西。
+^FF0000Archer Guild^000000	^FF0000弓箭手公會^000000
+The Empress	女皇
+here in the city of Payon.	就在 Payon 城裡。
+Be safe in	祝你
+your travels,	旅途平安，
+Prontera Chivalry	Prontera Chivalry
+Trading Post	貿易站
+Library	圖書館
+Job Agency	職業介紹所
+Prontera Castle	Prontera 城堡
+of the central fountain.	中央噴泉的。
+central fountain area.	中央噴泉一帶。
+When you are using the ''Village Guide'' menu,	使用「村莊嚮導」選單時，
+pure enchanted stone into rough ones.	把純淨的附魔石變成原石。
+the Port City. Feel free	港口城市。如果你
+to ask me if you're having	在城裡找不到
+trouble finding anything in	什麼東西，或只是需要
+town, or if you just need	城市的導覽，
+guidance around the city.	儘管問我。
+^FF0000Merchant Guild^000000	^FF0000商人公會^000000
+The Merchant Guild	商人公會
+to the Merchant Class,	負責 Merchant 職業，
+and is located in the	位於
+of Alberta.	Alberta 的。
+southern end of Alberta.	Alberta 的南端。
+is kind of close	離
+to the center of	Alberta 的中心
+Alberta. It shouldn't	不遠。應該不難
+There's an Inn	有一間旅館
+at the northern	在 Alberta
+end of Alberta	的北端，
+where you can rest.	你可以在那裡休息。
+The Forge in Alberta	Alberta 的鍛造場
+is in the same building	和商人公會
+as the Merchant Guild.	在同一棟建築裡。
+It's to the southwest.	在西南方。
+here in the city of Alberta.	就在 Alberta 城裡。
+Be safe when you	旅行時要注意安全，
+travel and don't hesitate	如果對 Alberta 有任何
+to ask me if you have any	問題，
+questions about Alberta.	儘管問我。
+I'm just an ordinary guard	我只是個普通的衛兵，
+that you could find in any other city. I don't think I even have a name...	在任何城市都找得到的那種。我想我連名字都沒有……
+I am in charge of the Service Guides from the Al De Baran Garrison. Let me guide you	我負責 Al De Baran 駐軍的服務嚮導。讓我帶你
+through our town!	認識我們的城鎮吧！
+Get Location Guide.	取得位置導覽。
+^515151+^000000 -> Pub	^515151+^000000 -> 酒吧
+^3355FF+^000000 -> Item Shop	^3355FF+^000000 -> 道具店
+We are sworn to protect Al De Baran! May the forces of evil always be crushed by the	我們誓言保護 Al De Baran！願邪惡勢力永遠被
+righteous fist of good!	正義之拳粉碎！
+I'm just an	我只是個
+ordinary guard,	普通的衛兵，
+the kind you can	那種你在
+find in any other city.	任何城市都找得到的。
+When I'm not too busy	當我不忙著
+protecting the Al De Baran	保護 Al De Baran 的
+populace, I'm here giving directions to adventurers	居民時，我就在這裡為像你這樣的
+like yourself.	冒險者指路。
+Kafra Main Office 	Kafra 總部 
+Weapon Shop 	武器店 
+Sorcerer Guild 	魔法師公會 
+Pub 	酒吧 
+Item Shop 	道具店 
+Alchemist Guild 	煉金術士公會 
+End Conversation 	結束對話 
+^515151+^000000 -> Pub 	^515151+^000000 -> 酒吧 
+^3355FF+^000000 -> Item Shop 	^3355FF+^000000 -> 道具店 
+We are sworn to	我們誓言
+protect Al De Baran!	保護 Al De Baran！
+May the forces of good	願正義的力量
+always prevail over evil~	永遠戰勝邪惡~
+Welcome to Amatsu,	歡迎來到 Amatsu，
+the town of kind towners	一個居民親切、
+and beautiful cherry blossoms.	櫻花美麗的城鎮。
+I'm Amachang,	我是 Amachang，
+the 13th Miss Amatsu.	第 13 屆 Amatsu 小姐。
+I will guide you about town	我將以 Amatsu 小姐的身分
+as Miss Amatsu.	為你介紹這座城鎮。
+if you want to know something.	如果你想知道什麼的話。
+Welcome, tourist from Rune-Midgard.	歡迎，來自 Rune-Midgard 的觀光客。
+I'm the guide of	我是我們美麗城鎮
+our beautiful town, Amatsu.	Amatsu 的嚮導。
+Welcome to Ayotaya.	歡迎來到 Ayotaya。
+Our beautiful village is built	我們美麗的村莊建在
+above the water, surrounded	水面上，四周
+by a dense forest.	環繞著茂密的森林。
+There are many tourist attractions in this village that you won't be able to find anywhere else. Our fish markets and the the unique architecture of our buildings is enough reason to visit Ayotaya.	這個村莊有許多別處看不到的觀光景點。光是我們的魚市場和獨特的建築風格，就值得你來 Ayotaya 一遊。
+Please feel free	請隨意
+to take a look around.	四處看看。
+Building Locations.	建築物位置。
+Remove marks from mini-map.	移除小地圖上的標記。
+Where would	你想
+you like to visit?	去哪裡參觀？
+Shrine	神殿
+At our Weapon Shop,	在我們的武器店，
+you will find great weapons	你會找到勇敢的 Ayotaya 航海者
+favored by brave Ayotayan seafarers.	愛用的好武器。
+Our Weapon Shop	我們的武器店
+is located at ^55FF33+^000000.	位於 ^55FF33+^000000。
+We Ayotayans always make sure we have everything we need before we go traveling. It never hurts to be prepared, doesn't it?	我們 Ayotaya 人出門旅行前總會確保準備好一切所需。有備無患，不是嗎？
+Our Tool Shop	我們的道具店
+is located at ^3355FF+^000000.	位於 ^3355FF+^000000。
+One of the basics of adventuring is gathering information, or at least that's what they say. You can meet people from all sorts of places in the Tavern. I'm sure you can learn something useful there.	冒險的基本之一就是收集情報，至少大家是這麼說的。你可以在酒館遇到來自各地的人，我相信你在那裡能學到有用的東西。
+Of course, you must	當然，你一定要
+drop by our Tavern.	來我們的酒館看看。
+It is located at ^00FF00+^000000.	它位於 ^00FF00+^000000。
+If you wish to pray to God, or achieve a state of peace in your mind, why don't you visit our Shrine? Even if it's just for sight-seeing, everyone is	如果你想向神祈禱，或讓心靈達到平靜，何不去我們的神殿呢？即使只是觀光，那裡也
+welcome there.	歡迎所有人。
+Our Shrine	我們的神殿
+is located at ^00FF00+^000000.	位於 ^00FF00+^000000。
+Since Ayothaya was built above the surface of the water and close to a beach, it's been a favorite spot for fishermen. Why don't you catch some fish for dinner at the Fishing Spot?	因為 Ayothaya 建在水面上又靠近海灘，一直是漁夫最愛的地方。何不到釣魚點釣些魚當晚餐呢？
+Our famous	我們著名的
+is located at ^00FF00+^000000	位於 ^00FF00+^000000
+If you wish to remove location marks on your mini-map, please select the 'Remove marks from mini-map' command from the menu.	如果你想移除小地圖上的位置標記，請從選單中選擇「移除小地圖上的標記」指令。
+I've removed all the	我已經移除了
+location marks from	你小地圖上
+your mini-map.	所有的位置標記。
+your travels.	你的旅途。
+Welcome to Comodo, the	歡迎來到 Comodo，
+city of dreams and fantasy,	夢想與幻想之城，
+where the nightlife never ends!	夜生活永不停歇的地方！
+I know this area really well,	我對這一帶非常熟悉，
+so let me know if you need	如果你需要指路，
+directions anywhere here.	儘管告訴我。
+Casino	賭場
+Hula Dance Stage ^3355FF(Dancer Job Change)^000000	草裙舞舞台 ^3355FF（Dancer 轉職）^000000
+Weapon and Armor Shop	武器與防具店
+Tourist Shop	觀光紀念品店
+Kafra Co. Western Branch	Kafra Co. 西部分店
+Campground	露營地
+^FF6633+^000000, on your Mini-Map to find the	小地圖上的 ^FF6633+^000000，即可找到
+Casino, a haven for rest for	賭場，疲憊旅人的
+weary travlers and the heart	休憩天堂，也是
+of Comodo's nightlife.	Comodo 夜生活的中心。
+^0000FF+^000000, on your Mini-Map to find the	小地圖上的 ^0000FF+^000000，即可找到
+Hula Dance Stage, the place	草裙舞舞台，女性
+where female Archers can	Archer 可以在那裡
+change jobs to Dancers.	轉職為 Dancer。
+^00FFFF+^000000, on your Mini-Map to find the	小地圖上的 ^00FFFF+^000000，即可找到
+Weapon and Armor shop. Be	武器與防具店。
+sure to check that shop for	一定要去那裡看看
+any special items that are	Comodo 獨有的
+unique to Comodo!	特別商品！
+^515151+^000000, on your Mini-Map to find the	小地圖上的 ^515151+^000000，即可找到
+Tool Shop. If you've never been	道具店。如果你從沒
+there before, then I suggest	去過，我建議你
+you check it out and stock up	去看看，備齊
+on tools you might need later.	之後可能需要的道具。
+^3355FF+^000000, on your Mini-Map to find the	小地圖上的 ^3355FF+^000000，即可找到
+Tourist Shop where you can 	觀光紀念品店，你可以在那裡
+buy gifts that can only be found^FFFFFF ^000000 in the Comodo region~	買到只有在^FFFFFF ^000000 Comodo 地區才有的禮物~
+Western branch of the Kafra	Kafra Corporation 的
+Corporation. They offer some	西部分店。他們提供一些
+pretty important services that^FFFFFF ^000000 you may want to check out later.	相當重要的服務，^FFFFFF ^000000 你之後可能會想去看看。
+Chief's House. You're welcome	村長的家。歡迎你
+to visit him, and he's usually	去拜訪他，他通常
+happy to have visitors.	很樂意有訪客。
+Pub. There, you can meet other	酒吧。在那裡，你可以認識
+tourists, relax, and socialize	其他觀光客，放鬆一下，
+in an enjoyable environment~	在愉快的氣氛中交朋友~
+Campground. Gather with your	露營地。和你的
+family and friends, and enjoy	家人朋友聚在一起，
+the special barbeque of	享受 Comodo 露營地
+Comodo's camping grounds~	特製的烤肉吧~
+Actually, it always looks	其實，Comodo 看起來
+like nighttime in Comodo	總是像晚上一樣，
+because it's built in a huge	因為它建在一個巨大的
+cave. We don't get any sunlight	洞窟裡。這裡照不到陽光，
+here, but the darkness here is	但這裡的黑暗
+more exciting than gloomy~	與其說陰沉，不如說令人興奮~
+Welcome to Einbech,	歡迎來到 Einbech，
+the Mining Town. We're	礦業之城。我們
+here to assist tourists,	在這裡為觀光客服務，
+so if you have any questions,	如果你有任何問題，
+please feel free to ask us.	儘管問我們。
+Swordman Guild	劍士公會
+Mine	礦坑
+The Train Stations are	火車站
+located in the northwest	位於 Einbech 的西北
+and northeast parts of	與東北部，
+take a train to Einbroch.	可以搭火車前往 Einbroch。
+The Tavern is located	酒館位於
+in the southern part of	Einbech 的
+Einbech. It's a nice place	南部。是辛苦一天後
+to relax after a long day.	放鬆的好地方。
+You can find the Tool	道具店
+Shop in the center of	位於
+purchase any tools you	Einbech 中心，可以買到
+might need for your travels.	旅途中可能需要的道具。
+The Swordman Guild	劍士公會
+outskirts of Einbech. It's	位於 Einbech 郊外。
+under construction and they	目前正在施工，
+haven't started accepting	他們還沒開始
+applications.	受理申請。
+The Mine, which is	礦坑是
+Einbech's major industry,	Einbech 的主要產業，
+is located in the northern	位於這座城鎮的
+part of this town. It's where	北部。我們所有的礦石
+we get all our ores, although monsters get in the miners' way.	都來自那裡，不過怪物會妨礙礦工。
+guidance around Einbech,	關於 Einbech 的導覽，
+other Einbech Guides know.	其他 Einbech 嚮導都知道。
+here in Einbech, adventurer.	冒險者，就在 Einbech 這裡。
+here in Einbech.	就在 Einbech 這裡。
+to Einbroch,	到 Einbroch，
+the City of Steel.	鋼鐵之城。
+Please ask me if you	如果你有任何問題，
+have any questions.	儘管問我。
+^FF0000Airport^000000	^FF0000機場^000000
+Plaza	廣場
+Blacksmith Guild	鐵匠公會
+Einbroch Tower	Einbroch 塔
+The ^FF0000Airport^000000 is located	^FF0000機場^000000位於
+in the northwestern part	城市的西北
+of the city. There you can	部。在那裡你可以
+see our city's pride and joy, the Airship. Remember that you must pay admission to board the Airship.	看到我們城市的驕傲——飛空艇。記得搭乘飛空艇需要付費。
+located in the northeast	位於 Einbroch 的東北
+part of Einbroch. Trains	部。往返這裡
+running between here	與 Einbech 的
+and Einbech run all day	火車每天
+long, everyday.	全天行駛。
+The Factory, perhaps the	工廠也許是
+most important facility in	Einbroch 最重要的
+Einbroch, is located in the	設施，位於
+southern part of the city.	城市的南部。
+The Plaza, our biggest	廣場是我們最大的
+shopping district, can be	購物區，就在
+found just east from the	Einbroch 中心
+center of Einbroch.	的東邊。
+The Hotel is east of	飯店位於
+the Plaza and offers top	廣場的東邊，提供頂級的
+caliber accomodations.	住宿設施。
+There, you can enjoy your	在那裡，你可以舒適地
+stay in Einbroch in comfort~	享受在 Einbroch 的時光~
+located north from the	位於
+Plaza. There you can	廣場的北邊。在那裡你可以
+purchase weapons for	購買
+your personal use.	自己要用的武器。
+The Laboratory is an	研究所是
+annex of the Factory and	工廠的附屬設施，
+is located in the southwest	位於 Einbroch 的
+sector of Einbroch.	西南區。
+The Blacksmith Guild is	鐵匠公會位於
+located in the southeast	Einbroch 的東南
+part of Einbroch. You can	部。你可以
+upgrade your equipment	利用他們的服務
+by using their services.	強化你的裝備。
+The Einbroch Tower is	Einbroch 塔位於
+the city. From the top of	城市中。從塔頂
+the tower, you can view	你可以眺望
+all of Einbroch.	整個 Einbroch。
+guidance around Einbroch,	關於 Einbroch 的導覽，
+other Einbroch Guides know.	其他 Einbroch 嚮導都知道。
+here in Einbroch, adventurer.	冒險者，就在 Einbroch 這裡。
+here in Einbroch.	就在 Einbroch 這裡。
+Oh, and please be	喔，還有，請
+aware of the Smog Alerts.	留意霧霾警報。
+the City of Magic. If you	魔法之城。如果你
+need any guidance around	需要城裡的
+the city, feel free to ask me	導覽，儘管問我，
+and I'll do my best to assist you. ^FFFFFFcobo^000000	我會盡力幫助你。^FFFFFFcobo^000000
+^FF0000Magic Acedemy^000000	^FF0000魔法學院^000000
+Forge Shop	鍛造店
+The Magic Academy in	位於 Geffen
+northwest Geffen handles	西北方的魔法學院負責
+Job Changes to the Mage class.	Mage 職業的轉職。
+The Forge Shop is	鍛造店
+located just southeast	就位於東南方
+can be found northwest	可以在西北方找到
+Tool Shop by heading	道具店，從
+southwest from the	往西南方走
+found northeast	在東北方
+from the Geffen Tower.	可以從 Geffen Tower 找到。
+The Inn can be	旅館
+found by traveling	從
+northeast from the	往東北方走就能找到
+Geffen Tower is found	Geffen Tower 位於
+The Wizard Guild is at the	巫師公會在塔
+top, and there's even a dungeon	頂，塔下甚至還有一座地下城。
+underneath it. There's many a	那座塔有許多
+mystery surrounding that tower...	謎團……
+here in the city of Geffen.	就在 Geffen 城裡。
+Alright, adventurer.	好了，冒險者。
+I wish you safety on	祝你在
+your journeys through	可能前往的土地上
+the lands you may travel...	旅途平安……
+Oh, hello~ you are one energetic adventurer.	喔，你好~你真是個充滿活力的冒險者。
+Welcome to Hugel. I was honored to guide you to this beautiful village.	歡迎來到 Hugel。能為你介紹這個美麗的村莊是我的榮幸。
+If this is the first time for you to use the guide services, why don't you check the ''Notice'' menu first?	如果這是你第一次使用嚮導服務，何不先看看「公告」選單呢？
+I can tell you any building location as long as it is in Hugel.	只要是在 Hugel 的建築物，我都能告訴你位置。
+Church	教堂
+Party Supplies Shop	派對用品店
+^3131FFHunter Job Change Place^000000	^3131FFHunter 轉職處^000000
+^3131FFShrine Expedition's Place^000000	^3131FF神殿探險隊的住處^000000
+Monster Race Arena	怪物賽跑競技場
+Bingo Game Room	賓果遊戲室
+Well, to me, this Church is rather like a place for old folks like me, you know...	嗯，對我來說，這座教堂比較像是我們這些老人家的地方，你知道的……
+Pudding rather than praise.	與其讚美，不如給布丁。
+You'd better unpack your stuffs first before you start looking around this village.	在開始逛這個村莊之前，你最好先把行李放下。
+It is the building right next to me.	就是我旁邊那棟建築。
+Yes, when you travel, you want to drop by a pub and make new friends.	是啊，旅行時總想去酒吧坐坐，交些新朋友。
+Go east from here, then you will arrive at the pub.	從這裡往東走，就會到酒吧了。
+A while ago, strangers came to village and built that strange airport kind of thing...	不久前，一些陌生人來到村裡，蓋了那個奇怪的機場之類的東西……
+What do they call it? Airship?	他們叫它什麼來著？飛空艇？
+Well, we have a weapon shop in the center of village.	嗯，村子中央有一間武器店。
+But I don't know if there is any weapon that you find useful.	但我不知道有沒有你用得上的武器。
+Yes, I love Hugel brand Red Potions. I haven't tasted Red Potions from any other brands yet...hohoho. 	對，我最愛 Hugel 牌的 Red Potion。我還沒嚐過其他牌子的 Red Potion 呢……呵呵呵。
+The tool shop is located in the center of village.	道具店位於村子中央。
+The party supplies shop is around the center of village.	派對用品店在村子中央附近。
+Make sure that you will not use any firecracker stuffs near other people, because it is dangerous, you know?	千萬別在別人附近玩鞭炮之類的東西，很危險的，你知道嗎？
+Oh, are you an aspiring Hunter?	喔，你想成為 Hunter 嗎？
+Then head northeast following the beach, then you will find the Hunter job change place.	那就沿著海灘往東北走，就會找到 Hunter 轉職處。
+I heard that the shrine expedition is staying in a house at the west.	我聽說神殿探險隊住在西邊的一間房子裡。
+They have put some kind of sign in the middle of village, so I guess that they are hiring people for something...	他們在村子中央立了一塊告示牌，所以我猜他們在招人做什麼事……
+I wonder what they are doing in here...hmmm.	不知道他們在這裡做什麼……嗯。
+I also like playing Monster Race games. It is pretty fun, you know?	我也喜歡玩怪物賽跑遊戲。滿好玩的，你知道嗎？
+Oh, you haven't tried it yet? No~ you'd better try. Trust me, you will like it.	喔，你還沒試過嗎？不~你最好試試看。相信我，你會喜歡的。
+Do you like bingo games? If you do, go visit Euklan's Bingo Game Room.	你喜歡賓果遊戲嗎？喜歡的話，就去 Euklan 的賓果遊戲室吧。
+just ask me again, and choose ''Remove Marks from Mini-Map'' menu.	只要再問我一次，選擇「移除小地圖上的標記」選單即可。
+When you are using the ''Village Guide'' menu, 	使用「村莊嚮導」選單時，
+This guide job is pretty exciting. Hohoho~	這份嚮導工作真是令人興奮。呵呵呵~
+Welcome to Izlude,	歡迎來到 Izlude，
+Prontera's satellite city.	Prontera 的衛星城市。
+around Izlude, feel free	關於 Izlude 的事，
+to ask me at anytime.	隨時都可以問我。
+^FF0000Swordman Association^000000	^FF0000劍士協會^000000
+Swordman Hall	劍士會館
+Arena	競技場
+Izlude Marina	Izlude 碼頭
+The Swordman Association	劍士協會
+is located on an island that is	位於
+in west Izlude. If you're thinking of changing jobs to Swordman,	Izlude 西邊的一座島上。如果你想轉職為 Swordman，
+you should check it out.	應該去看看。
+The Swordman Hall	劍士會館
+island connected to Izlude.	位於與 Izlude 相連的島上。
+Izlude's famous	Izlude 著名的
+Arena is located at the	競技場位於
+northern end of Izlude.	Izlude 的北端。
+Marina in the northeast	碼頭在 Izlude 的
+part of Izlude. There, you can	東北部。在那裡，你可以
+ride a ship which will take you	搭船前往
+to Alberta or Byalan Island.	Alberta 或 Byalan Island。
+You can easily	你可以輕鬆地
+find the Weapon Shop	在 Izlude 西北部
+in northwest Izlude.	找到武器店。
+The Tool Shop shouldn't	道具店在
+be too hard to find in the	Izlude 的東北部，
+northeast part of Izlude.	應該不難找。
+here in the city of Izlude.	就在 Izlude 城裡。
+Okay then, feel	好了，如果你
+free to come to me	在 Izlude 迷了路，
+if you ever feel lost	隨時
+around Izlude, alright?	來找我，好嗎？
+A place that takes the vision of the future, and gives it form in the present. Welcome to	將未來的願景化為現實的地方。歡迎來到
+the city of Juno!	Juno 之城！
+Sage Castle (Sage Job Change Place)	賢者城（Sage 轉職處）
+Street of Book Stores	書店街
+Juphero Plaza	Juphero 廣場
+Library of the Republic	共和國圖書館
+Schweicherbil Magic Academy	Schweicherbil 魔法學院
+Monster Museum	怪物博物館
+^FF3355+^000000 -> Armory	^FF3355+^000000 -> 軍械庫
+^3355FF+^000000 -> Tool Shop	^3355FF+^000000 -> 道具店
+^33FF55+^000000 -> Sage Castle	^33FF55+^000000 -> 賢者城
+( Sage Job Change Place )	（Sage 轉職處）
+^FF3355+^000000 -> Street of Book Stores	^FF3355+^000000 -> 書店街
+^3355FF+^000000 -> Juphero Plaza	^3355FF+^000000 -> Juphero 廣場
+^33FF55+^000000 -> Library of the Republic	^33FF55+^000000 -> 共和國圖書館
+^FF3355+^000000 -> Schweicherbil Magic Academy	^FF3355+^000000 -> Schweicherbil 魔法學院
+^3355FF+^000000 -> Monster Museum	^3355FF+^000000 -> 怪物博物館
+^FF3355+^000000 -> Forge	^FF3355+^000000 -> 鍛造場
+The forge is located underneath Armory.	鍛造場位於軍械庫下方。
+^FF3355+^000000 -> Airport	^FF3355+^000000 -> 機場
+A great city of wise men.	一座偉大的智者之城。
+A city of Knowledge!	知識之城！
+Welcome to Juno.	歡迎來到 Juno。
+a city with a long	一座擁有悠久
+and colorful history.	而多采多姿歷史的城市。
+Recently we've developed	最近我們開闢了
+an ocean lane to accomodate	一條海上航線，
+positive exchange with	以促進與外國的
+foreign nations.	良好交流。
+Louyang is well-known for various specialties in addition to its rich history. Here you can find many things unique to our land.	Louyang 除了歷史悠久，還以各種特產聞名。在這裡你可以找到許多我們這片土地獨有的東西。
+and we invite you to enjoy	我們誠摯邀請你享受
+your trip here in Louyang.	在 Louyang 的旅程。
+There, I've erased all the marks on your mini-map. Feel free to ask me about building locations whenever you need to.	好了，我已經清除了你小地圖上的所有標記。需要的話，隨時問我建築物的位置。
+I guess it's fun	我想偶爾
+sometimes to go exploring	自己去探索
+on your own. Take care.	也很有趣。保重。
+an ancient land with	一片古老的土地，
+a history full of tales	擁有充滿勇敢事蹟的
+of bravery.	歷史。
+We now provide an ocean lane to accomodate foreign travelers and intercultural exchange from which all can benefit.	我們現在提供海上航線，方便外國旅客往來，並促進對大家都有益的文化交流。
+Louyang is famous for	Louyang 以其
+its elaborate history, as well as specialties that are unique to this nation. Please take your time and enjoy your stay.	豐富的歷史和這個國家獨有的特產聞名。請慢慢享受你的停留。
+Done! All the marks on your mini-map are erased. Feel free to ask me about building locations whenever you need to.	完成了！你小地圖上的所有標記都已清除。需要的話，隨時問我建築物的位置。
+I understand that you want to explore Louyang and see the	我明白你想親自探索 Louyang，
+sights for yourself. Alright then, take care!	欣賞風景。好吧，保重！
+Welcome to Lighthalzen,	歡迎來到 Lighthalzen，
+the Corporation City-State.	企業城邦。
+around the city, feel free	關於城裡的事，
+to ask me and I'll do my	儘管問我，我會
+very best to help you.	盡全力幫助你。
+Please be aware that I'm	請注意，我
+in charge of providing info	負責提供
+regarding the West District	西區的
+select the location that you'd	選擇你想
+like to learn more about.	進一步了解的地點。
+But before that,	不過在那之前，
+would you like me	要我
+^FF0000Rekenber Corporation^000000	^FF0000Rekenber Corporation^000000
+Train Staition	火車站
+Police Station	警察局
+Bank	銀行
+Merchant Guild	商人公會
+Jewelry Shop	珠寶店
+Departement Store	百貨公司
+Rekenber Corporation,	Rekenber Corporation，
+the largest company in	共和國最大的公司，
+in located in northwestern	位於
+the headquarters building.	它的總部大樓。
+the city, where we have	城市中，我們在那裡有
+a direct railroad to Einbroch.	直通 Einbroch 的鐵路。
+Our Police Station is just	我們的警察局就在
+north of the city's center.	市中心北邊。
+Please don't hesitate to report	如果發現任何可疑人物
+any suspicious persons and	或可疑活動，
+activity, or if you have any	或遇到任何
+problems whatsoever.	問題，請不要猶豫，立即報案。
+The Bank is located	銀行
+just opposite to the	就位於
+which is a pretty good idea	仔細想想，這其實
+when I think about it, actually. ^FFFFFFspacer^000000	是個相當好的安排。^FFFFFFspacer^000000
+Our Hotel is located in	我們的飯店位於
+the middle of the South Plaza.	南廣場的中央。
+Due to its quality services and	由於服務品質優良、
+luxurious accomodations, this	住宿豪華，這間
+hotel is extremely popular.	飯店非常受歡迎。
+The Airport is to the far	機場在中央步道的
+west of the Central Promenade.	最西邊。
+You can travel anywhere within	搭乘飛空艇，
+the Schwaltzvalt Republic by	你可以前往
+riding on one of the Airships.	Schwarzwald Republic 的任何地方。
+The Merchant Guild can be	商人公會
+found in the southwestern	位於
+The Jewelry Shop is	珠寶店
+located just west of	就位於
+the South Plaza.	南廣場的西邊。
+located at the end of	位於
+the Central Promenade.	中央步道的盡頭。
+It's at least worth a look	如果你認真想在這一帶
+if you're serious about	冒險，
+adventuring around here.	至少值得去看看。
+The Department Store is	百貨公司位於
+located in the middle of	位於城市中央的
+and most convenient place for	最方便的地方，
+shopping for almost everything.	幾乎什麼都買得到。
+here in Lighthalzen.	就在 Lighthalzen 這裡。
+Lighthalzen is divided	Lighthalzen 被
+into the East and West	一條貫穿市中心的
+districts by a railroad that	鐵路分成
+runs right through the middle.	東區和西區。
+There are always guards on	衛兵總是在
+watch to protect the peace.	巡邏，維護和平。
+to report any suspicious	請向我們通報任何可疑的
+activity or persons to us.	活動或人物。
+We hope that you enjoy	冒險者，希望你
+our fair city, adventurer.	喜歡我們美麗的城市。
+Welcome to Morroc,	歡迎來到 Morroc，
+the frontier town of the	位於邊境的城鎮，
+Please ask me for help if	如果你在城裡
+you're having any trouble	找不到什麼東西，
+finding anything in town.	儘管請我幫忙。
+^FF0000Thief Guild^000000	^FF0000盜賊公會^000000
+Mercenary Guild	傭兵公會
+The Thief Guild is	盜賊公會
+in charge of all Job	負責所有
+Changes to the Thief	Thief 職業的
+Class. From what I hear,	轉職。據我所知，
+you can find them inside	你可以在附近的
+the Pyramids nearby...	金字塔裡找到他們……
+is in the southeast	位於 Morroc 的
+end of Morroc.	東南端。
+There are Inns	在 Morroc 的
+where you can rest	東南端和
+at the southeast and	東北端都有
+northeast ends of Morroc.	可以休息的旅館。
+Pub in northeast Morroc.	酒吧在 Morroc 東北部。
+The Mercenary	傭兵
+Guild is located	公會位於
+in East Morroc.	Morroc 東部。
+located just	就位於
+southwest from	Morroc 中心
+the center of Morroc.	的西南方。
+here in the city of Morroc.	就在 Morroc 城裡。
+try to stay out of	冒險者，在外面
+too much trouble	盡量別惹上
+out there, adventurer.	太多麻煩。
+You must be lost...	你一定是迷路了……
+Why would anyone come	怎麼會有人來到
+to this horrid, dreadful	這個可怕又恐怖的
+of Lighthalzen. Now, please	Lighthalzen 資訊。現在，請
+Lighthalzen. You can't miss	Lighthalzen 的西北部。你一定會看到
+Lighthalzen Police Station,	Lighthalzen 警察局的正對面，
+part of Lighthalzen.	Lighthalzen 的西南部。
+Lighthalzen and is the biggest	Lighthalzen，是規模最大、
+place on purpose...??	地方來……？？
+Ever since I stumbled fell down into this giant tree, I've suffered endlessly here. I've wasted years in sadness, being unable to escape Niflheim.	自從我不小心掉進這棵巨樹之後，就在這裡無止境地受苦。我在悲傷中虛度了好幾年，始終無法逃離 Niflheim。
+But in searching for an	不過為了尋找
+escape route, I probably know	逃生路線，我大概比任何人
+this town better than anyone	都更了解這座城鎮
+else. I guess knowing the	。我想，了解這裡的
+layout might help you escape	布局或許能幫你逃出去
+if it weren't so futile.	——如果那不是白費力氣的話。
+Ask building locations.	詢問建築物位置。
+Remove marks on the mini-map.	移除小地圖上的標記。
+So, um, which place do you want to know about?	那麼，嗯，你想知道哪個地方？
+Witch's castle	女巫的城堡
+Tool shop	道具店
+Weapon shop	武器店
+go to the castle where that	你可以去那個
+creepy witch lives.	恐怖女巫住的城堡。
+I went there once, but then I	我去過一次，但後來
+ran away and decided that I	逃走了，並決定
+should try to not die as much	盡可能
+as possible. That's pretty	不要死太多次。這差不多
+much my life goal here in	就是我在 Niflheim 的
+Niflheim.	人生目標。
+The Tool shop is located	道具店位於
+at the ^CE6300+^000000 mark I made	我做的 ^CE6300+^000000 標記處
+They sell some unique items that	他們賣一些
+town. Of course, they weren't so	這座城鎮特有的道具。當然，在我發現
+special once I realized no	沒有任何
+Potion can ease the pain I feel.	Potion 能減輕我的痛苦後，它們就不那麼特別了。
+...I wish I was in prison.	……我寧願待在監獄裡。
+The Weapon shop is located	武器店位於
+at the ^55FF33+^000000 mark I made	我做的 ^55FF33+^000000 標記處
+They sell some unique items which	他們賣一些
+town... Of course, fighting	這座城鎮特有的道具……當然，和
+the monsters here will just	這裡的怪物戰鬥只會
+make them angrier. You may as	讓牠們更生氣。你還不如
+well let them eat you.	乾脆讓牠們吃掉你。
+The Pub is located at	酒吧位於
+the ^3355FF+^000000 mark I've made	我做的 ^3355FF+^000000 標記處
+Sometimes I see dead people in the	有時我會看到死人在
+Pub enjoying themselves, having a	酒吧裡盡情享樂，
+good time. I used to be able to	玩得很開心。我以前也曾
+have fun once, but now all I feel	能開心過，但現在我感受到的
+is the cold tingle of loneliness	只有孤獨與絕望
+and despair...every waking moment.	冰冷的刺痛……每個清醒的時刻。
+choose 'Remove marks on the	請選擇「移除小地圖上的
+I removed the location marks from	我已經移除了你小地圖上的
+your mini-map. Go ahead and ask	位置標記。如果你想再
+me if you want to mark the	標示建築物位置，
+building locations again. It	儘管問我。這
+helps me ignore the depression	能幫我忘記一直
+that gnaws at me constantly.	啃噬著我的憂鬱。
+It's not a good idea to search	一個人探索
+Niflheim by yourself...	Niflheim 可不是好主意……
+At least try to be careful.	至少要小心一點。
+Central Palace	中央宮殿
+Palace Annex	宮殿別館
+Royal Kitchen	皇家廚房
+The Archer Guild handles	弓箭手公會負責
+Job Changes to the Archer	Archer 職業的
+Class. You'll need to enter	轉職。你需要前往
+the Archer Village which is	位於 Payon
+to the northeast of Payon.	東北方的弓箭手村。
+northwest corner of	位於
+the city of Payon.	Payon 城的西北角。
+is located near	位於
+the northwest	Payon 的
+corner of Payon.	西北角附近。
+found in the northeast	位於 Payon 的
+part of Payon. It's the	東北部。是
+best place to relax after	狩獵一整天後
+a long day of hunting.	放鬆的最佳地點。
+The Central Palace	中央宮殿
+is located to the north	位於
+within the city of Payon.	Payon 城內的北邊。
+can be found to the	可以在
+northwest in Payon.	Payon 的西北方找到。
+The Palace Annex	宮殿別館
+western part of Payon.	位於 Payon 的西部。
+The Royal Kitchen	皇家廚房
+is located near the	位於
+northern end of Payon.	Payon 的北端附近。
+situated near	位於
+the center of Payon.	Payon 的中心附近。
+Please, select a menu.	請選擇選單。
+Would you like to leave indicators on the mini-map?	要在小地圖上留下標示嗎？
+The Archer Guild,	弓箭手公會
+found northeast in	位於弓箭手村
+the Archer Village,	的東北方，
+to the Archer Class.	負責 Archer 職業的轉職。
+You can find	你可以在
+a Tool Shop in	弓箭手村的
+the northeast corner	東北角
+of the Archer Village.	找到道具店。
+The entrance to	Payon 地下城的
+the Payon Dungeon	入口
+is located at the west	位於村子的
+end of the village.	西端。
+If you'd like to erase the marks on the mini-map, select menu, 'Wipe all indicators on the mini-map'.	如果你想清除小地圖上的標記，請選擇選單中的「清除小地圖上所有標示」。
+Welcome to Prontera,	歡迎來到 Prontera，
+the beautiful capital of the	Rune-Midgarts 王國
+Rune-Midgarts Kingdom. If	美麗的首都。如果
+you have questions or need^FFFFFF33333^000000 help finding something in the^FFFFFFco^000000 city, don't hesitate to ask.	你有問題或需要^FFFFFF33333^000000幫忙在^FFFFFFco^000000城裡找東西，儘管問我。
+Swordman Association	劍士協會
+^0000FFSanctuary^000000	^0000FF聖殿^000000
+The Swordman Association,	負責 Swordman 職業
+which handles Job Changes	轉職的劍士協會
+to the Swordman class, has	已經
+moved to Izlude. This facility	搬到 Izlude 了。這棟設施
+is just an empty building now.	現在只是一棟空建築。
+The Prontera Sanctuary	Prontera 聖殿
+handles Job Changes to	負責
+the Acolyte class, and can	Acolyte 職業的轉職，
+be found in the northeast	位於 Prontera 的
+corner of Prontera.	東北角。
+The Prontera Chivralry,	負責首都
+which is responsible for	安全的
+the safety of our capital, is	Prontera Chivalry
+in Prontera's northwest corner.	位於 Prontera 的西北角。
+is located northeast	位於東北方
+is located northwest	位於西北方
+The Inns in Prontera are	Prontera 的旅館
+located both to the east	位於 Prontera
+and west of Prontera's	中央噴泉的東邊和西邊
+The Trading Post	貿易站
+can be found southeast	位於中央噴泉的
+from the central fountain.	東南方。
+The Pub is located	酒吧位於
+southeast of the fountain,	噴泉的東南方，
+behind the Trading Post.	貿易站的後面。
+If you head north from	從中央噴泉
+the central fountain, you'll	往北走，你會
+find an empty area in which	看到一片空地，從那裡
+both branches of the Prontera	往東或往西走，就能進入
+Library can be accessed if you	Prontera 圖書館的
+head towards the east or west.	兩座分館。
+The Job Agency is	職業介紹所
+just southwest of the	就位於
+The Prontera Castle is	Prontera 城堡
+located at the northern	位於這座城市的
+sector of this city. You can	北區。你可以
+go to the fields that are north	穿過城堡的後門，
+of Prontera by going through	前往 Prontera
+the castle's rear exit.	北邊的原野。
+The City Hall	市政廳
+is located in the	位於
+in our city of Prontera.	在我們的 Prontera 城裡。
+here in the city of Prontera.	就在 Prontera 城裡。
+Well, adventurer...	好了，冒險者……
+I hope your journeys	希望你在
+through Rune-Midgard	Rune-Midgard 的旅程
+are both fun and safe.	既有趣又平安。
+Welcome to the capital of	歡迎來到
+Arunafeltz, Rachel where a warm	Arunafeltz 的首都 Rachel，女神 Freya
+breath of goddess Freya reaches.	溫暖的氣息所及之處。
+If this is the first time for you	如果這是你第一次
+to use the guide services, why	使用嚮導服務，何不
+don't you check the "Notice" menu first?	先看看「公告」選單呢？
+I can tell you any building location as long as it is in Rachel.	只要是在 Rachel 的建築物，我都能告訴你位置。
+Cheshrumnir	Cheshrumnir
+Cheshrumnir is a holy ground where pope, the incarnation of goddess Freya stays.	Cheshrumnir 是女神 Freya 的化身——教宗所在的聖地。
+Take the road to the norh to find the building.	沿著往北的路走就能找到那棟建築。
+You can rest your fatigue off the journey in the Inn.	你可以在旅館消除旅途的疲勞。
+The left building next to me is the Inn of Rachel.	我左邊的建築就是 Rachel 的旅館。
+Do you want to check out the weapons that are sold in Rachel?	想看看 Rachel 販售的武器嗎？
+The weapon shop is located nearby the western gate.	武器店位於西門附近。
+Rachel tool shop sells the best quality potions.	Rachel 的道具店販售品質最好的藥水。
+It's located nearby the western gate.	它位於西門附近。
+The Airport is located outside the eastern gate.	機場位於東門外。
+just ask me again, and choose "Remove Marks from Mini-Map" menu.	只要再問我一次，選擇「移除小地圖上的標記」選單即可。
+Hope you have a wonderfull journey	祝你旅途愉快，
+in Arunafeltz.	在 Arunafeltz 玩得開心。
+This is a very strange place...	這真是個奇怪的地方……
+It's underdeveloped, and there	這裡尚未開發，而且
+are a number of complex, winding paths...	有許多複雜又蜿蜒的小路……
+However, since I have been here	不過，因為我已經在這裡
+for months, I am familiar with	待了好幾個月，我很熟悉
+this area's geography and points	這一帶的地理和
+of interest in this village.	村裡值得一看的地方。
+You're welcome to ask me about the	歡迎問我
+locations of buildings.	建築物的位置。
+Locations of buildings.	建築物的位置。
+Remove marks on the mini map.	移除小地圖上的標記。
+So, which one do you want to check?	那麼，你想看哪一個？
+Shaman's House	巫師的家
+Bungee Jump Place	高空彈跳處
+I have made a ^FF3355+^000000 mark	我做了 ^FF3355+^000000 標記
+Only the chief knows the language	只有酋長懂得
+of the outside world. So you'd	外面世界的語言。所以你
+better visit him before anything else.	最好先去拜訪他。
+I have made a ^CE6300+^000000 mark	我做了 ^CE6300+^000000 標記
+The Utan Shaman has some	Utan 巫師擁有某種
+sort of mystic power...	神秘的力量……
+People say she can create rough	人們說她能製造附魔原石，
+enchanted stones, and divide a	並把一顆
+I have made a ^55FF33+^000000 mark	我做了 ^55FF33+^000000 標記
+The Utans are usually well armed	Utan 族通常全副武裝，
+in preparation for attacks from	以防範
+their enemies. Apparently, they	敵人的攻擊。顯然，他們
+have been attacked from the outside many times in the past.	過去曾多次遭受外來攻擊。
+I have made a ^3355FF+^000000 mark	我做了 ^3355FF+^000000 標記
+There are many useful things for	道具店裡有許多
+traveling in the Tool Shop, so why don't you go look around?	旅行用的實用物品，何不去看看呢？
+I have made a ^00FF00+^000000 mark	我做了 ^00FF00+^000000 標記
+Umbala has a unique locale called	Umbala 有個獨特的地方叫做
+the 'Bungee Jump Place'.	「高空彈跳處」。
+If you're interested in testing	如果你有興趣考驗
+your courage, why don't you go	自己的勇氣，何不
+and partake in this Utan	親自參加這個 Utan
+ritual yourself?	儀式呢？
+marks on your mini map, please	如果要移除小地圖上的標記，請
+choose 'Remove marks on the mini map' menu.	選擇「移除小地圖上的標記」選單。
+I removed all the marks from your	我已經移除了你小地圖上的
+mini map. Feel free to ask me	所有標記。如果你想要我
+again if you want me to mark building locations.	再次標示建築物位置，儘管問我。
+It's fun to learn Utan culture on your own. Take care.	自己去認識 Utan 文化也很有趣。保重。
+No	不
+Yes	是
+[Soldier]	[士兵]
+Sure.	好啊。
+Forget it.	算了。
+[Desert Coast Sailor]	[沙漠海岸水手]
+Take care.	保重。
+- There is writing on a big rock. -	- 一塊大岩石上刻著字。-
+Go back.	回去。
+Stay.	留下。
+Explain the situation.	說明情況。
+We're the Csar's soldiers.	我們是 Csar 的士兵。
+We're called out for emergencies,	我們被召來處理緊急狀況，
+don't disturb us anymore.	別再打擾我們了。
+Step forward.	向前走。
+- You sense danger and decide to go back -	- 你感覺到危險，決定回去 -
+- You decided to stay. -	- 你決定留下。-
+Have you ever heard	你聽說過
+It feels like...	感覺好像……
+Its warmth is...	它的溫暖……
+Wrapping all over me...	包覆著我全身……
+Ah, it's so nice...	啊，好舒服……
+No! This is wrong!	不！這不對！
+wrong! Something	不對！有什麼
+weird's happening!	奇怪的事發生了！
+I gotta get away!	我得離開這裡！
+It feels like	感覺好像
+I'm floating...	我飄起來了……
+^3355FFThe light emanating from	^3355FF從溝槽發出的光
+the groove distorts and	扭曲了，
+the column starts to shake.	柱子開始搖晃。
+We expected	我們早就料到
+that you would appear again.	你會再次出現。
+What is your business with the Csar?	你找 Csar 有什麼事？
+Run away.	逃跑。
+I should get out of here...	我應該離開這裡……
+-I explain what happend until now.-	-我說明了到目前為止發生的事。-
+If you have something to say, speak	如果你有話要說，
+to the Csar.	就跟 Csar 說。
+If you leave to this place,	如果你離開這個地方，
+you will be considered as our enemy.	你會被視為我們的敵人。
+- You follow the way before you. -	- 你沿著眼前的路走。-
+- You decide to stay. -	- 你決定留下。-
+^3131FF- Those who stay may die but will gain honor, those who go back may get hurt but will gain courage.	^3131FF- 留下的人可能會死，但會獲得榮譽；回去的人可能會受傷，但會獲得勇氣。
+Hey you! Yes, you!	嘿，你！對，就是你！
+about Nameless Island?...	關於 Nameless Island 的事？……
+Shh! Not that loudly!	噓！小聲點！
+Rumors say there is an	謠傳那裡有一座
+old monastery... you might	古老的修道院……你也許
+want to take a look at it...	會想去看看……
+But you know... It is kind	不過你知道……談論
+of forbidden to talk about	那個地方算是
+this place... Sure, going	一種禁忌……當然，要去
+there is somewhat impossible.	那裡也幾乎不可能。
+I can lead you there.	我可以帶你去。
+10.000 zenys.	10.000 zeny。
+And I'll make sure nobody	而且我會確保沒有人
+knows you went there. It looks	知道你去過那裡。看起來
+like a fair trade, doesn't it?	很公平吧？
+Did you really think I would	你真以為我會
+take that much risk for free?	免費冒這麼大的風險？
+No money, no travel, understood?	沒錢就不帶你去，懂嗎？
+Haha! I knew you truly were	哈哈！我就知道你是個
+an adventurer! Let's go!	真正的冒險者！出發吧！
+I hope you didn't forget	希望你沒有忘記
+anything...	什麼東西……
+Fine, as you wish.	好吧，隨你。
+Remember, don't talk to	記住，別跟
+anyone about that place,	任何人提起那個地方，
+or you might have problems...	否則你可能會有麻煩……
+It's not like I care	我才不是在乎
+about you... But please,	你……不過拜託，
+be careful, I heard some	小心點，我聽到
+screams from the center of	島的中央傳來
+the island...	一些尖叫聲……
+I'm going back to Veins,	我要回 Veins 了，
+I don't like that place	我一點都不喜歡
+at all. Do you want to return	那個地方。你想回去
+There. I made a ^FF3355+^000000 mark	好了。我在你的小地圖上做了 ^FF3355+^000000 標記，
+on your mini-map so that you can	這樣你就能
