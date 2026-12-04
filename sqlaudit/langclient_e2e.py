@@ -9,7 +9,9 @@ lang_be.txt (cp1251) and lang_de.txt (UTF-8), and removes them at the end.
  1 the original client: the Sorceress offers English, Ukrainian, Russian and Belarusian, not German
  2 choosing Belarusian: #lang 32, the legacy #gl_lang / #gl_ru 0, and the next dialog is in Belarusian; the Sorceress
    still says "Hello!"
- 3 BornRok with UTF-8 (BRK bit 2): German is offered too; choosing it sets #lang 7 and the dialog is in German (UTF-8)
+ 3 BornRok with UTF-8 (BRK bit 2): German is offered too; choosing it sets #lang 7 and the dialog is in German (UTF-8),
+   the translation starting with the UTF-8 BOM (BornRok reads that text as UTF-8, all other server text as cp1251);
+   a cp1251 translation (Belarusian) has no BOM
  4 the same account on the original client: German cannot be shown there, so the dialog stays English
  5 choosing Ukrainian: #lang 2 and the legacy #gl_lang 1 (the scripts' own Ukrainian branches)
  6 Uzbek (S. 2026-12-03, one of ms fil sw uz added in plain Latin = cp1251): offered on the original client, #lang 38,
@@ -84,13 +86,14 @@ try:
           (reg("#lang"), reg("#gl_lang"), reg("#gl_ru")))
     t, m = talk(1, npc=b"LangProbe")
     check("2 the next dialog is in Belarusian", "Прывітанне!".encode("cp1251") in t, t)
+    check("3 a cp1251 translation has no UTF-8 BOM", not any(b"\xef\xbb\xbf" in x for x in t), t)
     t, m = talk(6)  # Close
     check("2 the Sorceress still talks English", b"Hello!" in t and "Прывітанне!".encode("cp1251") not in t, t)
     t, m = talk(4, **BRK_UTF8)  # the menu is in list order: German (7) before Belarusian (32)
     check("3 BornRok with UTF-8: German offered", m[:1] == ["English:Ukrainian:Russian:German (client language):Belarusian:Uzbek:Close"], m)
     check("3 German chosen: #lang 7", reg("#lang") == "7", reg("#lang"))
     t, m = talk(1, npc=b"LangProbe", **BRK_UTF8)
-    check("3 the dialog is in German, UTF-8", "Hallo, Grüße!".encode("utf-8") in t, t)
+    check("3 the dialog is in German, UTF-8", b"\xef\xbb\xbf" + "Hallo, Grüße!".encode("utf-8") in t, t)
     t, m = talk(1, npc=b"LangProbe")
     check("4 the original client: German can't be shown, the dialog stays English", b"Hello!" in t, (t, m))
     t, m = talk(2)
