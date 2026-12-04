@@ -15807,3 +15807,63 @@ You must give me your name, job level, and level!	你必須告訴我你的名字
 Now, please tell me your name as well as your job level!	現在，請告訴我你的名字以及職業等級！
 Okay, Now, why have you come here	好，那麼，你為什麼來到這裡
 We monks live our lives for God and spiritual enlightenment.	我們武僧為了神與心靈的開悟而活。
+That is good. Go see our sensei Moohae, speak with him	很好。去見我們的師父 Moohae，和他談談，
+and he will help you start new training.	他會幫助你開始新的修練。
+Listen carefully on your journey.	在旅途中要仔細聆聽。
+There is much to learn.	有很多東西要學。
+Hmm... would you like to meet sensei Moohae?	嗯……你想見 Moohae 師父嗎？
+He is in the south east area in 'The Hall of Monks'.	他在「武僧殿堂」的東南區。
+I hope you do well in your training and I look forward to seeing you again.	祝你修練順利，期待再見到你。
+Welcome to the central chamber of our Church.	歡迎來到我們教會的中央殿堂。
+Please, try not to disturb the other monks.	請盡量不要打擾其他武僧。
+Even if you are a monk yourself.	即使你自己也是武僧。
+How dare you set foot in	你竟敢踏入
+this holy building! ! !	這座神聖的建築！！！
+Where is your respect?!	你的敬意到哪去了？！
+Leave this place ! ! !	離開這裡！！！
+Hmmm... come in.	嗯……進來吧。
+You may learn something...	你也許能學到些什麼……
+Hmm.....you wish to see our sensei Moohae?	嗯……你想見我們的師父 Moohae？
+He is in the south east section of this building.	他在這棟建築的東南區。
+I look forward to seeing you become a monk and joining us.	期待看到你成為武僧加入我們。
+Greetings, you seem to be on a pure path.	你好，你似乎走在純淨的道路上。
+Come in, come in, what can I do for you today?	進來，進來，今天有什麼需要我幫忙的？
+If you have free skill points, you will lose them during a job change.	如果你還有剩餘的技能點數，轉職時會失去。
+Make sure to use any skill points you have.	請務必用完你所有的技能點數。
+I sense a fighting spirit, do you wish to become a monk? 	我感覺到一股鬥志，你想成為武僧嗎？ 
+My apologies... It has been some time since	抱歉……我已經很久
+I have sensed someone with your strength.	沒有感受到像你這樣的力量了。
+I hope you find your path young one.	年輕人，希望你找到自己的道路。
+There are still those who wish to follow the old ways.	仍有人希望遵循古老的道路。
+A strong young man. I am pleased of your will to join us.	真是個強壯的年輕人。我很高興你有意加入我們。
+Such a delicate flower. I am pleased to see your will to join us.	真是朵嬌嫩的花。我很高興看到你有意加入我們。
+Oh, you are the new pupil that wishes to join us...	喔，你就是想加入我們的新弟子……
+Well there are a few things that you should know prior to beginning your training.	嗯，在開始修練之前，有幾件事你應該知道。
+We monks are on a path of inner peace and enlightenment.	我們武僧走在內心平靜與開悟的道路上。
+We strive to bring such peace to all others with great care.	我們致力於細心地將這份平靜帶給所有人。
+We monks achieve this from mental and physical training.	我們武僧透過心靈與身體的修練達成這點。
+We search for enlightenment in our surroundings and in nature.	我們在周遭環境與大自然中尋求開悟。
+It is, of course, important to always keep our original faith in God.	當然，始終保持對神的初心是很重要的。
+This is not an easy life and the true test of becoming a monk is having the ability to endure all of which I said...	這不是輕鬆的生活，成為武僧真正的考驗在於能否承受我所說的一切……
+The life of a monk is not for everybody, only those strong enough can become a monk.	武僧的生活並不適合每個人，只有足夠堅強的人才能成為武僧。
+Now, that you understand all of this,	現在，你已經明白這一切，
+prepare yourself to train	準備好鍛鍊
+your strength and spirit.	你的力量與精神吧。
+Let us start with a simple task.	我們從一個簡單的任務開始。
+Find these items and return to me.	找到這些道具後回來找我。
+Why the face? This is a test of your abilities.	幹嘛擺那種臉？這是對你能力的考驗。
+What's wrong? This is a test of your abilities.	怎麼了？這是對你能力的考驗。
+You do understand don't you? This is a test of your abilities.	你明白的吧？這是對你能力的考驗。
+Don't look at me like that. This is a test of your abilities.	別那樣看著我。這是對你能力的考驗。
+You don't seem concerned, this is a test of your abilities You should take this seriously.	你似乎不太在意，這是對你能力的考驗，你應該認真看待。
+It is a test of your abilities so make sure you acquire these on your own.	這是對你能力的考驗，所以務必靠自己取得這些。
+Don't be concerned, I believe you can do it. This is only to test your abilities.	別擔心，我相信你做得到。這只是為了考驗你的能力。
+If you are unable to return with these items, you are not yet ready to become a monk.	如果你無法帶著這些道具回來，你還沒準備好成為武僧。
+Be sure to collect all the items I listed.	務必收集我列出的所有道具。
+You are back, did you bring what I asked?	你回來了，我要的東西帶來了嗎？
+Well done, you found all the items.	做得好，你找到所有道具了。
+5 Sticky Mucus,	5 個 Sticky Mucus，
+10 Earthworm Peeling,	10 個 Earthworm Peeling，
+20 Green Herb.	20 個 Green Herb。
+...eh?	……咦？
+Very good, you found all the items.	很好，你找到所有道具了。
