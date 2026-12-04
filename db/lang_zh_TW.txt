@@ -15867,3 +15867,63 @@ Well done, you found all the items.	做得好，你找到所有道具了。
 20 Green Herb.	20 個 Green Herb。
 ...eh?	……咦？
 Very good, you found all the items.	很好，你找到所有道具了。
+Why did you return?	你為什麼回來了？
+20 Yoyo Tail,	20 個 Yoyo Tail，
+5 Iron Ore,	5 個 Iron Ore，
+3 Blue Herb.	3 個 Blue Herb。
+See, that wasn't so bad you real found all the items.	看吧，沒那麼難，你真的找到所有道具了。
+The next step will be given	下一步將由
+to you by Touha.	Touha 交給你。
+30 Stem,	30 個 Stem，
+5 Jellopy	5 個 Jellopy
+10 Worm Peelings	10 個 Worm Peelings
+Impressive, you really found all the items.	了不起，你真的找到所有道具了。
+Your next step will be with..	你的下一步要找……
+elder Touha. Go find him.	長老 Touha。去找他吧。
+5 Solid Shell,	5 個 Solid Shell，
+20 Shell,	20 個 Shell，
+5 Zargon.	5 個 Zargon。
+Hello again. Back so soon?	又見面了。這麼快就回來了？
+Very nice, you found all the items.	非常好，你找到所有道具了。
+Where are the items...?	道具在哪裡……？
+5 Cyfar,	5 個 Cyfar，
+10 White Herb,	10 個 White Herb，
+10 Yellow Herb.	10 個 Yellow Herb。
+Excellent, all the items I asked for.	太好了，我要的道具都齊了。
+10 Tooth of Bat,	10 個 Tooth of Bat，
+5 Bear's Foot skin	5 個 Bear's Foot skin
+20 Poison Spore	20 個 Poison Spore
+Wow, you found all the items!!	哇，你找到所有道具了！！
+5 Porcupine Quill,	5 個 Porcupine Quill，
+20 Cobweb,	20 個 Cobweb，
+10 Bug Leg.	10 個 Bug Leg。
+I told you already.	我已經告訴過你了。
+Go find ^CC0000Touha^000000.	去找 ^CC0000Touha^000000。
+He is a little north west of here.	他在這裡的西北邊一點。
+Oh, are you still in the process of training?	喔，你還在修練中嗎？
+Hurry and finish!	快點完成吧！
+I hear good things coming from your training.	我聽說你的修練進展得很好。
+Good luck and work hard. You will do great things as a monk.	祝你好運，努力修練。你會成為了不起的武僧。
+.......Hmmm.....	…………嗯……
+Go to Tomoon, get a special potion from him. It will look like a green potion, but it isn't. Bring it to me...	去找 Tomoon，向他拿一瓶特製藥水。看起來像綠色藥水，但其實不是。把它帶來給我……
+Do you still have the medicine you were supposed to bring?	你應該帶來的藥還在嗎？
+You must drink that green potion to strengthen yourself for becoming a monk.	你必須喝下那瓶綠色藥水，強化自己以成為武僧。
+Have you finished the task? Good, so you do have what it takes to become a monk.	你完成任務了嗎？很好，看來你確實具備成為武僧的條件。
+You didn't throw away the precious potion did you?	你沒把那珍貴的藥水丟掉吧？
+The potion you drank earlier must be taking its effect by now.	你剛才喝下的藥水現在應該已經生效了。
+Now that you drank the potion your training to become a monk will begin shortly...	既然你喝了藥水，你成為武僧的修練很快就會開始……
+But first, answer me these questions.	不過首先，回答我這些問題。
+Do you dedicate the remainder of your life to the pursuit of purity?	你願意將餘生奉獻於追求純淨嗎？
+....with that kind of reply...	……用那種回答……
+Have you not enough heart to become a monk?	你沒有足夠的心志成為武僧嗎？
+Do you feel you have not suffered enough?	你覺得自己受的苦還不夠嗎？
+Think about it a little more and return!	再多想想再回來！
+We cannot accept a monk who is tainted with doubt...	我們無法接受心存疑慮的武僧……
+Will you take advantage of the abilities gained through our training to use for personal benefit?	你會利用修練得來的能力謀取私利嗎？
+...then we cannot accept you as a monk. We, monks do not practice for personal benefit.	……那我們就無法接受你成為武僧。我們武僧不為私利而修行。
+We lead our lives honorably and as holy executioners to the damned.	我們光榮地生活，作為神聖的行刑者審判那些受詛咒之人。
+Go back where you're from and reconsider what it means to be a monk...	回到你來的地方，重新思考成為武僧的意義……
+How you stand before me now, you will never last as a monk and will be tainted by that which is evil...	以你現在站在我面前的樣子，你永遠當不了武僧，還會被邪惡所玷污……
+Will you punishing those who are against	你會懲罰那些違背
+veritas and aequitas? ^CCCCCC(Truth and Justice)^000000	veritas 與 aequitas 的人嗎？^CCCCCC（真理與正義）^000000
+Who do you think we, the monks are for!	你以為我們武僧是為了什麼而存在！
