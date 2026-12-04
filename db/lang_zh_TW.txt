@@ -10600,3 +10600,566 @@ the first test...	第一個測驗……
 Hm? You look surprised.	嗯？你看起來很驚訝。
 I guess you didn't know that there's more than one test. 	我想你不知道測驗不只一個。
 Haha, but don't worry, you are not going to travel that far.	哈哈，不過別擔心，你不用跑那麼遠。
+Please go talk to the guildsman inside the building for more details about your next test.	關於你的下一個測驗，請去和建築裡的公會成員談談了解詳情。
+I want to change my job quickly! But...oh well.	我想快點轉職！不過……算了。
+Grrr! Enough is enough!	咕嚕嚕！夠了！
+I'm sorry, but I'm sure you understand, right? We can't just casually accept anybody into	很抱歉，不過我相信你能理解，對吧？我們不能隨便接受任何人
+our guild!	加入我們的公會！
+If we don't keep our standards,	如果我們不維持標準，
+we won't be able to maintain the respectability of the Blacksmith Guild!	就無法維持鐵匠公會的聲譽！
+We can't embarass our guild in this manner! *Ahem* Anyway, you talk to the guildsman inside the building now.	我們不能讓公會這樣蒙羞！*咳咳* 總之，你現在去和建築裡的公會成員談談吧。
+Are you saying you're going	你是說你要
+to quit the application process? That's an insult to our guild!	放棄申請程序？那是對我們公會的侮辱！
+Get out of here! With that kind of attitude, you can forget becoming a member of the Blacksmith Guild!	出去！帶著那種態度，你就別想成為鐵匠公會的成員了！
+You have no spirit!	你沒有骨氣！
+If you can't endure this, you'll never be a Blacksmith!	如果你連這都忍受不了，你永遠成不了 Blacksmith！
+Um? Haven't you talk to the guildsman yet?	嗯？你還沒和公會成員談過嗎？
+If you haven't, I suggest you to do so as soon as possible.	如果還沒，我建議你盡快去。
+Excellent, I can tell by the twinkle in your eye that you were successful. I can now bestow upon you the gift of the smithing, the art of the Blacksmith.	太好了，從你眼中的光芒我看得出你成功了。現在我可以賜予你鍛造的天賦——Blacksmith 的技藝。
+Always remember that we are creators, and artists over metals. Be wary that you do not fall into the pitfalls of selfishness	永遠記住我們是創造者，是金屬的藝術家。要小心別陷入自私
+and greed.	與貪婪的陷阱。
+Here is a little	這是一份小小的
+gift to mark the	禮物，紀念
+beginning of your	你身為 Blacksmith 的
+life as a Blacksmith.	新生活的開始。
+Congratulations!!!	恭喜！！！
+I'm ^8E6B23Geschupenschte^000000,	我是 ^8E6B23Geschupenschte^000000，
+a Blacksmith by trade.	職業是 Blacksmith。
+But, of course,	不過，當然，
+I wouldn't bother you	如果你很忙，
+if you're busy. Go along	我不會打擾你。必要的話
+your way if you must~	就請便吧~
+I should know	我應該知道
+how it's like	忙碌是
+to be busy~	什麼滋味~
+Am I correct in assuming you are the help sent by the Blacksmith Guild? There aren't many trustyworthy people I can hire to help me, so I'm always	我猜你就是鐵匠公會派來幫忙的人吧？我能雇用的可靠人手不多，所以我總是
+short on help.	缺人幫忙。
+Hmm, in any case,	嗯，總之，
+you are the help that was sent, right? Okay, I have some work for you that must be handled	你就是派來幫忙的人，對吧？好，我有一些工作必須
+right away!	馬上處理！
+Some time ago, I had a boy working for me who had no experience and bought the wrong supplies! It was terrible...	前一陣子，我雇了一個沒經驗的男孩，他買錯了補給品！真是糟透了……
+Anyone would hate to lose money through a foolish mistake like that. However, I have a slightly more difficult job for you.	任何人都不想因為那種愚蠢的錯誤而損失金錢。不過，我有一份稍微困難一點的工作要給你。
+However, I want to make sure that you have some basic knowledge as a Merchant. I'd like to ask you some questions, if that's okay.	不過，我想確認你身為 Merchant 有基本的知識。如果可以的話，我想問你一些問題。
+Um, can I have some time to prepare?	嗯，可以給我一點時間準備嗎？
+1. Which one of the following regions is matched incorrectly	1. 以下哪個地區
+with its specialty item?	與其特產配對錯誤？
+2. What status can	2. 以下哪一個是能造成
+Sleep	睡眠
+3. Which one of the following skills cannot be performed	3. 以下哪個技能
+4. Where can you find a store	4. 哪裡能找到
+that sells Blue Gemstones?	販賣 Blue Gemstone 的商店？
+located in Geffen?	位於 Geffen 的？
+8 o'clock direction from the town square	城鎮廣場的 8 點鐘方向
+11 o'clock direction from the town square	城鎮廣場的 11 點鐘方向
+6 o'clock direction from the town square	城鎮廣場的 6 點鐘方向
+5 o'clock direction from the town square	城鎮廣場的 5 點鐘方向
+6. Which weapon	6. 哪一種武器
+cannot be used	無法使用
+9. What item	9. 哪一種道具
+can be made using	可以用
+the ^8E6B23Trunks^000000 item?	^8E6B23Trunk^000000 道具製作？
+10. The most important	10. 身為 Merchant
+part of being a Merchant is...?	最重要的是……？
+Integrity	誠信
+1. Among the following cities, which one is not correctly matched with its specialty?	1. 以下城市中，哪一個與其特產配對錯誤？
+2. How much Zeny	2. 一個 Jellopy
+is one Jellopy worth?	值多少 Zeny？
+3. What is required	3. 以下哪一個是
+Must have a Cart.	必須有手推車。
+Must have items to sell.	必須有要賣的道具。
+Must be wielding a weapon.	必須持有武器。
+Must be wearing armor.	必須穿著防具。
+4. Where can you	4. 在哪裡
+change your Job to	可以轉職
+become a Merchant?	成為 Merchant？
+Weapons Dealer	武器商人
+located in Morroc?	位於 Morroc 的？
+7 o'clock from the town's center	城鎮中心的 7 點鐘方向
+11 o'clock from the town's center	城鎮中心的 11 點鐘方向
+6 o'clock from the town's center	城鎮中心的 6 點鐘方向
+5 o'clock from the town's center	城鎮中心的 5 點鐘方向
+6. What weapon	6. 哪一種武器
+can a Merchant	Merchant
+not use?	無法使用？
+9. What monster does	9. 哪一種怪物
+NOT drop Iron Ore?	不會掉落 Iron Ore？
+10. What is most	10. 對 Merchant 來說
+important to a Merchant?	什麼最重要？
+Umm. You did a good job!	嗯。你做得很好！
+Let's see...your score is...%s points.	我看看……你的分數是……%s 分。
+You'll have	以這個分數，
+no problem	你完全
+with this score!	沒問題！
+I will entrust you with a job!	我會把工作交給你！
+Give me a little time to make the necessary arrangements.	給我一點時間做必要的安排。
+When you get back, I'll be ready!	你回來時，我就準備好了！
+How do I say this?	我該怎麼說呢？
+How did you fail again?!	你怎麼又失敗了？！
+If you plan to perform your duties in this manner, I can't trust you with any kind of job...	如果你打算這樣執行你的職責，我就無法把任何工作交給你……
+It pains me to say this, but it seems you need to study a little more. You can never be	我很難過地說，但看來你需要再多讀一點書。以這個分數，你永遠
+a Blacksmith with	當不成
+this score!	Blacksmith！
+Ah, of course I don't mind if you came back a little later. Being prepared prevents disasters	啊，當然我不介意你晚點再來。畢竟，做好準備能預防日後的
+later, after all. No harm in	災難。謹慎一點
+being careful~	也無妨~
+studied a little	這次有多
+more this time?	讀一點書了嗎？
+I admit that it's pretty unreasonable to expect anyone to get a perfect score the first time around, so I'll give you	我承認期望任何人第一次就拿滿分是相當不合理的，所以我給你
+a little break...	一點寬限……
+You can miss	你可以答錯
+one problem!	一題！
+Alright, let's start	好，我們開始
+with the questions~	問問題吧~
+Now, where were	那麼，那些
+those order request forms...	訂單表放到哪去了……
+^3355FF*Shuffling of Papers*	^3355FF*翻動文件*
+*Rustling of Papers*^000000	*紙張沙沙聲*^000000
+Oh! Here it is!	喔！在這裡！
+This is order that	這是延誤
+has been delayed	最久的
+the most...	訂單……
+Well, to make	嗯，要製作
+this you will need...	這個你需要……
+Collecting these items will be your test. Coincidentally, it's also a bit of a good way for me to save money. I'll repeat what you'll need to bring back to me...	收集這些道具就是你的測驗。巧的是，這也是我省錢的好方法。我再重複一次你需要帶回來給我的東西……
+Good luck	祝你
+on your first job!	第一份工作順利！
+I requested?	我要求的？
+to get 3 Steel?	要拿 3 個 Steel？
+Oh, I guess it was	喔，我想終究
+two after all. Let's see...	是兩個。我看看……
+Yeah, you got everything!	對，你全都拿到了！
+Now, just give me a second.	現在，給我一點時間。
+Oh, you should make sure that you are not carrying ^FF0000more than one %s^000000, you should really only have an %s that you bought from an NPC shop in your inventory.	喔，你應該確認你身上^FF0000沒有超過一個 %s^000000，你的背包裡真的應該只有一個從 NPC 商店買的 %s。
+Oh, could you give me a second?	喔，能給我一點時間嗎？
+Oh, I brought what you asked for.	喔，我帶來了你要的東西。
+Hmmm, it would be	嗯，把
+a good idea to put the	剩下的道具
+rest of your items	放進 Kafra 倉庫
+in Kafra Storage.	會是個好主意。
+Great~!!	太好了~！！
+^3355FF*Crash Crash!*^000000	^3355FF*鏘鏘！*^000000
+Wooooo~~~	喔喔喔~~~
+All done...	全部完成……
+Okay, now take this to ^8E6B23Baisulist^000000 in Geffen of Rune-Midgarts Kingdom. Simply deliver it and bring me the receipt.	好，現在把這個拿給 Rune-Midgarts 王國 Geffen 的 ^8E6B23Baisulist^000000。只要送到並把收據帶回來給我就好。
+Arc Wand! Look closely	Arc Wand！仔細看看
+'Super Arc Wand	「Super Arc Wand
+to ^8E6B23Baisulist^000000 in Geffen of Rune-Midgarts Kingdom,	給 Rune-Midgarts 王國 Geffen 的 ^8E6B23Baisulist^000000，
+Okay, now take this to ^8E6B23Wickebine^000000 in Morroc of Rune-Midgarts Kingdom. Simply deliver it and bring me the receipt.	好，現在把這個拿給 Rune-Midgarts 王國 Morroc 的 ^8E6B23Wickebine^000000。只要送到並把收據帶回來給我就好。
+Gladius! Look closely	Gladius！仔細看看
+'Super Gladius	「Super Gladius
+to ^8E6B23Wickebine^000000 in Morroc of Rune-Midgarts Kingdom,	給 Rune-Midgarts 王國 Morroc 的 ^8E6B23Wickebine^000000，
+Okay, now take this to ^8E6B23Krongast^000000 in Lighthalzen. Simply deliver it and bring me the receipt.	好，現在把這個拿給 Lighthalzen 的 ^8E6B23Krongast^000000。只要送到並把收據帶回來給我就好。
+Tsurugi! Look closely	Tsurugi！仔細看看
+at the blade...	刀刃……
+^3355FFThe blade reads:	^3355FF刀刃上寫著：
+'Fine-edged	「Fine-edged
+Tsurugi Special.'	Tsurugi Special」。
+It does seem to feel	它確實感覺
+completely different	和一般的 Tsurugi
+than normal Tsurugis...^000000	完全不同……^000000
+to ^8E6B23Krongast^000000 in Izlude	給 Izlude 的 ^8E6B23Krongast^000000
+Okay, now take this to ^8E6B23Talpiz^000000 in Payon of Rune-Midgarts Kingdom. Simply deliver this and bring me the receipt.	好，現在把這個拿給 Rune-Midgarts 王國 Payon 的 ^8E6B23Talpiz^000000。只要送到並把收據帶回來給我就好。
+Arbalest! Look closely	Arbalest！仔細看看
+at the bow...	弓……
+^3355FFThe bow reads:	^3355FF弓上寫著：
+Arbalest Luxury Edition.	Arbalest Luxury Edition。
+It does seem more luxurious	它確實比一般的 Arbalest
+than regular Arbalests.^000000	更豪華。^000000
+to ^8E6B23Talpiz^000000 in Payon of Rune-Midgarts Kindgom,	給 Rune-Midgarts 王國 Payon 的 ^8E6B23Talpiz^000000，
+Okay, now take this to ^8E6B23Bismarc^000000 in Hugel. Simply deliver this and bring back the receipt.	好，現在把這個拿給 Hugel 的 ^8E6B23Bismarc^000000。只要送到並把收據帶回來就好。
+Ring Pommel Saber!	Ring Pommel Saber！
+Look closely at	仔細看看
+the handle...	握柄……
+'Green Herbal	「Green Herbal
+The power of Green Herbs, which is imbued in this sword, can be very useful! You can save someone from slowly dying of poison by stabbing them quickly with this weapon!	注入這把劍的 Green Herb 力量非常有用！你可以迅速用這把武器刺一下，拯救中毒慢慢死去的人！
+to ^8E6B23Bismarc^000000 in Hugel	給 Hugel 的 ^8E6B23Bismarc^000000
+and don't forget	還有別忘了
+the receipt!	收據！
+brought all the items.	把所有道具都帶來了。
+Do you need to be reminded	你需要我提醒你
+or something? Bring me...	什麼嗎？帶給我……
+Now, be sure to have	那麼，回來的時候
+everything I need when	一定要帶齊
+you come back. Remember,	我需要的東西。記住，
+this is a test! You can't	這是測驗！如果你偷懶
+be a Blacksmith if you	就當不成
+slack off!	Blacksmith！
+Hurry and deliver	快去送
+the package~!	包裹~！
+Did you forget	你忘了
+where to go?	要去哪裡嗎？
+In Geffen, at the	在 Geffen 城鎮中心的
+11 o'clock direction from the town center, you will find ^8E6B23Baisulist^000000. And don't forget the receipt.	11 點鐘方向，你會找到 ^8E6B23Baisulist^000000。還有別忘了收據。
+Find the Swordmace	去 Morroc 找 Swordmace
+dealer ^8E6B23Wickebine^000000 in Morroc. And don't forget the receipt.	商人 ^8E6B23Wickebine^000000。還有別忘了收據。
+In Lighthalzen, 6 o'clock direction from the town center, you will find ^8E6B23Krongast^000000 near the weapon shop. And don't forget the receipt.	在 Lighthalzen 城鎮中心的 6 點鐘方向，武器店附近，你會找到 ^8E6B23Krongast^000000。還有別忘了收據。
+In Payon, at the 5 o'clock direction from the town center, you will find ^8E6B23Talpiz^000000. And don't forget the receipt.	在 Payon 城鎮中心的 5 點鐘方向，你會找到 ^8E6B23Talpiz^000000。還有別忘了收據。
+In Hugel, at the 1 o'clock direction from the town center, you will find ^8E6B23Bismarc^000000 near the airship. And don't forget the receipt.	在 Hugel 城鎮中心的 1 點鐘方向，飛空艇附近，你會找到 ^8E6B23Bismarc^000000。還有別忘了收據。
+completed	完成
+the delivery?	送貨了嗎？
+Let's see that receipt~	讓我看看收據~
+Yes sir, here it is.	是的，先生，在這裡。
+Receipt? I, uh, have it somewhere.	收據？我，呃，放在某個地方了。
+You're truly	你真是個
+a great Merchant!	了不起的 Merchant！
+Return to ^8E6B23Altiregen^000000 in Einbroch, the guy you first met when you applied for the Blacksmith job.	回到 Einbroch 找 ^8E6B23Altiregen^000000，就是你申請 Blacksmith 職業時第一個見到的人。
+I have faith that you	我相信你
+will be a great Blacksmith!	會成為偉大的 Blacksmith！
+You mean...	你是說……
+You didn't get	你沒有拿到
+a receipt?	收據？
+A receipt is	收據是
+a Merchant's best friend!	Merchant 最好的朋友！
+It's necessary to your job!	這是你工作必需的！
+You'll have to start your	你必須重新開始
+test all over again!	整個測驗！
+Return when you	找到收據
+find the receipt~	再回來吧~
+You didn't forget	你沒忘記
+to receive a receipt.	拿收據。
+Right...?	對吧……？
+very much	非常
+your help.	謝謝你的幫忙。
+Return to Einbroch	回到 Einbroch
+and see ^8E6B23Altiregen^000000!	去見 ^8E6B23Altiregen^000000！
+You already finished	你已經在我這裡
+your test here with me!	完成測驗了！
+And surprisingly, I don't	而且令人驚訝的是，我今天
+need any more help, today.	不需要更多幫忙了。
+Being	當
+a Blacksmith	Blacksmith
+is truly great!	真是太棒了！
+Mwahahahahah!!	哇哈哈哈哈哈！！
+to deliver my	來送我的
+Arc Wand?	Arc Wand？
+You sure this is what I ordered, right? I mean, if it's been used,	你確定這是我訂的，對吧？我是說，如果是用過的，
+I don't want it.	我可不要。
+Whoops, this is one of the items I use...	哎呀，這是我在用的道具之一……
+I'm sure! It's brand new!	我確定！是全新的！
+wait a little longer.	再等一下。
+Please hurry with	請快點送我的
+my delivery~	貨~
+You're	你
+absolutely sure?	絕對確定嗎？
+Thank you so much for traveling all the way here. That Geschupenschte, please smack him for me when you meet him for being so late on this order...	非常謝謝你大老遠跑來。那個 Geschupenschte，你見到他時幫我敲他一下，這張訂單拖這麼久……
+Please wait	請等
+a second, let	一下，讓
+me give you a receipt~	我給你收據~
+Oh, and good luck~	喔，還有祝你好運~
+the delivery~	送貨~
+since I've been	因為我一直
+I ordered something	我前一陣子
+from there a while ago,	從那裡訂了東西，
+but I haven't received	但一直沒收到
+my delivery...	我的貨……
+Could the Blacksmith Guild	鐵匠公會
+be undermanned? I can't think of any other reason for them to be late...	是不是人手不足？我想不出他們遲到還有什麼其他原因……
+When will I get	我什麼時候才能拿到
+my special Arc Wand?	我特製的 Arc Wand？
+It's here!	到了！
+This is what I ordered, right?	這是我訂的，對吧？
+I don't want any used or old Gladius that you might have!	我可不要你那裡任何用過的或舊的 Gladius！
+Whoops, not that one.	哎呀，不是那個。
+I guarantee you it is new.	我向你保證是新的。
+with my Gladius~	我的 Gladius~
+- She seems to be upset. -	- 她似乎很不高興。-
+Finally! Now...	終於！現在……
+Let me have	讓我
+a look!	看看！
+- She looks very happy. -	- 她看起來非常開心。-
+Are you with the	你是
+Einbroch Blacksmith Guild?	Einbroch 鐵匠公會的人嗎？
+Give this message to Geschupenschte!	把這則訊息帶給 Geschupenschte！
+'^660000You're late!	「^660000你遲到了！
+Do you know how long	你知道我
+I've been waiting?!^000000'	等了多久嗎？！^000000」
+But, this is also	不過，這也是
+a masterfully crafted item.	一件精心打造的道具。
+Tell him I'm satisfied with the quality of the workmanship.	告訴他我對做工的品質很滿意。
+Here's the receipt.	這是收據。
+I think you did	我想你做得
+a good job.	很好。
+Thanks for the delivery.	謝謝你送貨來。
+be inflicted with the	的狀態？——用
+^8E6B23Hammer Fall^000000 skill?	^8E6B23Hammer Fall^000000 技能
+for a Merchant to use	Merchant 使用
+the ^8E6B23Vending^000000 Skill?	^8E6B23Vending^000000 技能需要什麼？
+They're late.	他們遲到了。
+They're late,	他們遲到了，
+they're late,	他們遲到了，
+they're late~!	他們遲到了~！
+How long does it take for something to ship from Geschupenschte? Usually, the Geffen Blacksmith Guild is pretty prompt...	從 Geschupenschte 那裡寄東西要花多久？通常 Geffen 的鐵匠公會都相當準時……
+Ooohh...	喔喔……
+This is very	這真是
+upsetting...	令人生氣……
+Ohhhhhh~	喔喔喔~
+Is it here?	到了嗎？
+Very nice.	很好。
+Let me take a look.	讓我看看。
+So you're sure this is the item	所以你確定這是我訂的
+I ordered, right? I wouldn't want it if it's been used.	道具，對吧？如果是用過的我可不要。
+Whoops, this one is used!	哎呀，這是用過的！
+It was just made, so it's new.	它才剛做好，所以是新的。
+Please deliver	請把
+the right sword!	正確的劍送來！
+long enough already...	已經夠久了……
+You double checked?	你再次確認過了嗎？
+Alright then, I'll take it!	好吧，我收下了！
+This is good.	很好。
+Much better than	比我預期的
+what I expected.	好多了。
+With this sword...	有了這把劍……
+My special moves will be even more powerful! I may even be able to perfect my fast attacking techniques! I love it!	我的必殺技會變得更強！說不定我還能完善我的快攻技巧！我太喜歡了！
+you a receipt.	給你收據。
+for the delivery.	謝謝你送貨。
+When will the sword	我訂的劍
+I ordered finally arrive?	到底什麼時候才會到？
+I need to try my ultimate skill, ^2F4F4FFine Edge^000000 with it.	我需要用它試試我的終極技能 ^2F4F4FFine Edge^000000。
+Ahhhhhhh!	啊啊啊啊啊！
+I need to	我一定要
+have that sword!	得到那把劍！
+Is it finally here?	終於到了嗎？
+The package I ordered?	我訂的包裹？
+Um, this is what I ordered, right? I don't want an Arbalest that's been used before.	嗯，這是我訂的，對吧？我可不要用過的 Arbalest。
+Whoops, this is a used one.	哎呀，這是用過的。
+I'm sure it's new.	我確定是新的。
+Hmmmm.	嗯嗯嗯。
+Please hurry	請快點
+and bring the	把正確的
+correct item.	道具送來。
+I've waited too	我已經等了
+long already...	太久了……
+So, you're sure?	所以你確定？
+Let me take a look...	讓我看看……
+*wheet whoo*	*咻~呼*
+Very nice!!	太棒了！！
+This is truly a quality made custom item. I love how there is a case for an eye patch! I really reallly love this~	這真是品質優良的訂製品。我好喜歡它附有放眼罩的盒子！我真的真的好喜歡~
+For something of this quality,	這種品質的東西，
+I can even sell it for a high price even after I've used it!	就算我用過了也能賣個好價錢！
+Here!	給你！
+your hard work.	你的辛勞。
+Really,	真的，
+I can't say it	我怎麼說
+enough. This is	都不夠。這是
+top quality work~!	頂級的手藝~！
+order arrive?	訂單到了嗎？
+A custom made Arbalest	一把訂製的 Arbalest
+with a quality case to hold your eye patches. Only one person can make something like that...	附有放眼罩的精美盒子。能做出那種東西的只有一個人……
+Ahhhhhh...	啊啊啊啊……
+The waiting	這種等待
+is unbearable!	真讓人受不了！
+Sweet God...	仁慈的神……
+Have you sent	祢派了
+an angel...?	一位天使來嗎……？
+Is that the Ring Pommel Saber	那是我訂的
+I ordered? It's my only hope...	Ring Pommel Saber 嗎？它是我唯一的希望……
+^666666*Huuuk*^000000 This is what I ordered, right? I needed one especially	^666666*呼呃*^000000 這是我訂的，對吧？我需要一把特別製作來
+made to stop this poison...	阻止這種毒的……
+Whoops, this is my own Ring Pommel Saber.	哎呀，這是我自己的 Ring Pommel Saber。
+I'm sure this is the one.	我確定就是這把。
+N-Nooo...	不、不要……
+Hurry...!	快點……！
+I need that	我需要那把
+sword for its	劍裡的
+an...ti...d-dote!	解……毒……劑！
+^3355FFIt looks like	^3355FF看起來
+he's slowly dying...!	他正慢慢死去……！
+You'd better hurry.^000000	你最好快一點。^000000
+^666666*Ghklk*^000000	^666666*咯咯*^000000
+Give it...!	給我……！
+Pleeeease!	拜託~！
+^3355FFBismarc stabs	^3355FFBismarc 用
+himself, repeatedly,	注入了 Green Herb 力量的
+with the Ring Pommel Saber	Ring Pommel Saber
+that has been imbued with	一再地
+the power of Green Herbs.^000000	刺向自己。^000000
+*Gasp gasp*	*喘氣喘氣*
+Help me up.	扶我起來。
+The poison is	毒
+still coarsing	還在我身體裡
+through my body...	流竄……
+OwwwWWWW!!	好痛痛痛！！
+IT'S BURNING!	好燙！
+*Gasp Gasp*	*喘氣喘氣*
+*Whew* Okay,	*呼* 好了，
+antidote working now.	解毒劑生效了。
+Just what I needed.	正是我需要的。
+T-take it...!	拿、拿去……！
+It's yours!	是你的了！
+You saved	你救了
+my life...	我一命……
+^666666*Huk Hukk*^000000	^666666*呼呃 呼呃*^000000
+o-order arrive...?	訂、訂單到了嗎……？
+The poison in	我體內的毒……
+my body... the pain...	那種痛……
+excruciating... L-lord...	難以忍受……神、神啊……
+When is the	解毒劑
+antidote gonna	什麼時候
+get here?!	才會到？！
+Oh...so you're the one who wants to be a blacksmith?	喔……所以你就是想成為 blacksmith 的人？
+Nice, heh heh.	很好，嘿嘿。
+As you've realized from your past tests, you won't be promoted from Merchant to Blacksmtih immediately.	從之前的測驗你應該已經明白，你不會立刻從 Merchant 升為 Blacksmith。
+How much do you truly understand about smithing? Are you ready for me to ask you some questions?	你真正了解鍛造多少？你準備好讓我問你一些問題了嗎？
+No, not yet~	不，還沒~
+My test is simple.	我的測驗很簡單。
+I'll ask five questions.	我會問五個問題。
+If you miss too many,	如果你錯太多，
+you fail. And I won't	就不及格。而且我不會
+tell you what you missed.	告訴你錯在哪裡。
+and answer carefully...	仔細作答……
+1. What ability	1. 學習
+is required to learn	哪個能力是
+the ^8E6B23Discount^000000 skill?	^8E6B23Discount^000000 技能的必要條件？
+2. When you attack	2. 用
+with ^8E6B23Hammerfall^000000,	^8E6B23Hammerfall^000000 攻擊時，
+what status effect can	能對敵人造成
+you inflict on enemies?	什麼狀態效果？
+Blindness	失明
+3. How much Zeny is spent	3. 用精通的
+when attacking with the	Mammonite 技能
+mastered Mammonite skill?	攻擊時要花多少 Zeny？
+(Level 10 Mammonite)	（10 級 Mammonite）
+4. What is the	4. 精通
+skill is mastered?	的折扣率是多少？
+5. What is the maximum	5. 精通
+overcharge items sold to	賣給 NPC 的道具
+NPCs after mastering the	最多能
+1. Which of the	1. 以下哪一種
+following monsters	怪物
+drops Steel?	會掉落 Steel？
+2. Which of the following	2. 以下哪一種
+stones can be made from	石頭可以用
+Red Bloods?	Red Blood 製作？
+stones do you have the most	你的 Kafra 倉庫裡哪一種石頭
+of in your Kafra Storage?	最多？
+4. In general,	4. 一般來說，
+which of the following	以下哪一種
+properties receives the	屬性受到
+most damage from a Wind	風屬性武器的
+attribute weapon?	傷害最大？
+Fire Property	火屬性
+Water Property	水屬性
+Earth Property	地屬性
+Wind Property	風屬性
+5. How many Iron Ore	5. 製作 1 個 Steel
+is required to make	需要
+1 Steel?	多少 Iron Ore？
+5 Iron Ore 	5 個 Iron Ore 
+4 Iron Ore	4 個 Iron Ore
+3 Iron Ore	3 個 Iron Ore
+6 Iron Ore	6 個 Iron Ore
+1. What do you usually	1. 在街上偶然
+do when you meet someone	遇到某人時，
+randomly on the street?	你通常會怎麼做？
+Ask them what they need.	問他們需要什麼。
+Have a brief conversation.	簡短地聊一下。
+Ignore them.	無視他們。
+Give items and run away.	給道具然後跑掉。
+2. In what village	2. 在哪個村莊
+can you learn the	可以學到
+^8E6B23Crazy Uproar^000000 and	^8E6B23Crazy Uproar^000000 和
+^8E6B23Change Cart^000000 skills?	^8E6B23Change Cart^000000 技能？
+3. From the center of Einbroch,	3. 從 Einbroch 中心看，
+in which direction is the Blacksmith Guild?	鐵匠公會在哪個方向？
+11 o'clock	11 點鐘
+5 o'clock	5 點鐘
+7 o'clock	7 點鐘
+12 o'clock	12 點鐘
+can you find the	能找到
+most Blacksmiths?	最多 Blacksmith？
+5. Which of the	5. 以下哪一種
+following statuses	能力值
+affect your skill	會影響你身為
+as a Blacksmith?	Blacksmith 的技術？
+You've completed	你完成了
+the quiz. Let's see...	測驗。我看看……
+You earned	你得到了
+Very nice!	非常好！
+You just passed!	你剛好及格！
+However, don't let your early success make you overconfident. A Blacksmith's life isn't a picnic. As proof that you have passed the test, I give you this Hammer of Blacksmith.	不過，別因為初期的成功就過度自信。Blacksmith 的生活可不輕鬆。作為通過測驗的證明，我給你這把 Hammer of Blacksmith。
+Take this Hammer	拿著這把 Hammer
+of Blacksmith and go back to the Einbroch Blacksmith Guild. Okay then? I wish you the best of luck!	of Blacksmith 回到 Einbroch 的鐵匠公會。好嗎？祝你好運！
+You failed! You better study up before coming back here.	你不及格！你最好讀點書再來。
+With your knowledge, or lack thereof, you'll just end up hurting yourself holding a hammer!	以你的知識，或者說缺乏知識，拿著鐵鎚只會傷到自己！
+Please prepare	請做好
+yourself and return	準備，等你準備好
+when you are ready...	再回來……
+Yeap, you just passed the Blacksmith job test~	對，你剛通過了 Blacksmith 的轉職測驗~
+Why don't you go back to Mr.Geschupenschte?	何不回去找 Geschupenschte 先生呢？
+Don't forget to bring the Hammer of Blacksmith with you!	別忘了帶著 Hammer of Blacksmith！
+Oh, also make sure that you have no skill point left before you change your job~	喔，還有轉職前要確認你沒有剩下任何技能點數~
+I had to deal with the heat when I was in Morroc,	我在 Morroc 時得忍受炎熱，
+and now I have to deal with the smog in this Einbroch!	現在在 Einbroch 又得忍受霧霾！
+But, I must admit that this is the perfect place for Blacksmiths because we have an abundance of crafting material supplies as well as highly developed equipment.	不過我必須承認，這裡是 Blacksmith 的完美據點，因為我們有豐富的工藝材料，還有高度發達的設備。
+We, Blacksmiths are trying our best to forge the best of the best weapons.	我們 Blacksmith 正盡全力鍛造最頂級的武器。
+We pledge our honor on that!	我們以榮譽發誓！
+Good day, are you here to visit Blacksmith Guild?	你好，你是來拜訪鐵匠公會的嗎？
+I thank you for coming this far to visit our guild. However, I regret to inform you that Blacksmith Guild has been	感謝你大老遠來拜訪我們的公會。不過，很遺憾地通知你，鐵匠公會已經
+moved to ^3131FF'Einbroch' in the Schwaltzvalt Republic^000000.	搬到 ^3131FFSchwarzwald Republic 的「Einbroch」^000000了。
+You can travel to Schwaltzvalt Republic by using the airship.	你可以搭飛空艇前往 Schwarzwald Republic。
+I can provide you a teleport service to Izlude, where you can use the airship.	我可以提供你前往 Izlude 的傳送服務，你可以在那裡搭飛空艇。
+Would you like to move to Izlude immediately?	你要立刻前往 Izlude 嗎？
+How to go to Einbroch	如何前往 Einbroch
+Oops, haven't you used the airship yet?	哎呀，你還沒搭過飛空艇嗎？
+Unlike Rune-Midgarts Kingdom, Schwalitzvalt Republic has 'the airship' instead of teleport services to move between towns.	和 Rune-Midgarts 王國不同，Schwarzwald Republic 在城鎮間移動用的是「飛空艇」而不是傳送服務。
+In ^3131FF'Izlude'^000000, you can use ^3131FF'the international airship'^000000 which travels between ^3131FFIzlude and Juno in Schwaltzvalt Republic^000000.	在 ^3131FF「Izlude」^000000，你可以搭乘往返於 ^3131FFIzlude 與 Schwarzwald Republic 的 Juno^000000 之間的 ^3131FF「國際飛空艇」^000000。
+Take the airship, and go to Juno. Then from Juno, you need to take ^3131FFthe domestic airship^000000 to go to Einbroch.	搭飛空艇到 Juno。然後從 Juno 搭^3131FF國內飛空艇^000000前往 Einbroch。
+Remember, you are ^3131FFnot going outside of the airport^000000 upon transit from the international to the domestic airship.	記住，從國際飛空艇轉搭國內飛空艇時，^3131FF不要走出機場^000000。
+It might sound complicated, but you will know once you are in the airport.	聽起來可能很複雜，不過到了機場你就知道了。
+When you arrive in Blacksmith Guild, please send my regard to my coworkers!	你抵達鐵匠公會時，請替我向同事們問好！
+Excuse me, but you do not have enough money.	不好意思，你的錢不夠。
+Please take care!	請保重！
+Hm? You're... What is it about you? I've been an honorable Knight for a long time, but I cannot understand this feeling I'm getting from you...	嗯？你是……你身上有什麼？我當了很久光榮的 Knight，卻無法理解你給我的這種感覺……
+May god bless your body and soul, warrior. I hope you will show your courage and protect those who are weaker than you.	願神祝福你的身心，戰士。希望你展現勇氣，保護比你弱小的人。
+Ah, a member of our Chivalry.	啊，我們騎士團的一員。
+I hope you are living up to my expectations. We have vowed to be strong for our kingdom, even if death is upon us...	希望你沒有辜負我的期望。我們發誓為王國而強大，即使死亡降臨……
+I want to change my job to Swordman.	我想轉職為 Swordman。
+A-ha~	啊哈~
+A Swordman, you say?	你說 Swordman？
+I'm sorry, lad, but you've	抱歉，小夥子，你
+I'm sorry, lass, but you've	抱歉，小姑娘，你
+come to the wrong place!	走錯地方了！
+This isn't the Swordsman guild, it's the Prontera Chivalry! If you wish to become a Swordman, visit the Swordman Guild located in Izlude.	這裡不是劍士公會，是 Prontera Chivalry！如果你想成為 Swordman，就去 Izlude 的劍士公會。
+Ah, I see that you have great ambition. But you must first become a Swordman before becoming	啊，看來你雄心勃勃。不過你必須先成為 Swordman 才能成為
+a Knight. One step at a time...	Knight。一步一步來……
+First, visit the Swordman guild in Izlude. Then, come visit us again once you have become a well experienced Swordman.	首先，去 Izlude 的劍士公會。等你成為經驗豐富的 Swordman 後，再來拜訪我們。
+You must have lots of free time. Why don't you go hunt some monsters instead of wandering about aimlessly?	你一定很閒。何不去狩獵一些怪物，而不是漫無目的地閒晃呢？
+Welcome. We, the proud Knights of the Prontera Chivalry, will give our lives for king and country! Please enjoy your stay.	歡迎。我們，Prontera Chivalry 驕傲的 Knight，願為國王與國家獻出生命！請好好參觀。
+Welcome, this is	歡迎，這裡是
+A young man who wishes	一位希望
+A young lady who wishes	一位希望
+to become a Knight!	成為 Knight 的年輕人！
+Our Prontera Chivalry	我們 Prontera Chivalry
+will assist you.	會協助你。
+First of all, I am the captain of the Prontera Chivalry, Herman Phon Efesirsus. I'm pleased to meet young people eager to join the Prontera Chivalry.	首先，我是 Prontera Chivalry 的隊長 Herman Phon Efesirsus。我很高興見到渴望加入 Prontera Chivalry 的年輕人。
+We only accept Swordmen	我們只接受職業等級
+who are at least Job Level 40.	至少 40 的 Swordman。
+We cannot consider applicants that are not yet experienced enough to become Knights.	我們無法考慮經驗還不足以成為 Knight 的申請者。
+Once you apply, and we find	一旦你申請，而我們認為
+you eligible, we will begin the job change procedure. Would you	你符合資格，我們就會開始轉職程序。你
+like to apply now?	要現在申請嗎？
+Yes, I would like to apply.	是的，我想申請。
+I'd like to think about it please.	請讓我考慮一下。
+Ah, you are not yet ready to become a Knight! Didn't I specifically mention the Job Level 40 requirement?	啊，你還沒準備好成為 Knight！我不是特別提過職業等級 40 的條件嗎？
+Of course I understand your strong desire to join us, but now is not the time. Go out and fight some more monsters. We will be here waiting.	我當然理解你想加入我們的強烈渴望，但現在還不是時候。出去多和一些怪物戰鬥吧。我們會在這裡等你。
+You cannot change jobs if you have unused skill points remaining. Return when you have used	如果你還有未使用的技能點數，就無法轉職。等你用完
+all of your skill points.	所有技能點數再回來。
+Let me explain the job change procedure. You must visit a series of Knights and pass each	讓我說明轉職程序。你必須拜訪一系列的 Knight，並通過每一位
+of their tests.	的測驗。
+Once all the tests are completed, every Knight involved in your testing will gather and discuss your performance.	所有測驗完成後，參與你測驗的每一位 Knight 都會聚在一起討論你的表現。
+The Knights must unanimously approve of you before you can join the Prontera Chivalry. If only one person objects, you must	在你加入 Prontera Chivalry 之前，必須獲得所有 Knight 一致的認可。只要有一個人反對，你就必須
+start over.	從頭開始。
+But I believe if you persist with an earnest heart, you shall be acknowledged by the Knights and ultimately recognized as a member of our Chivalry.	不過我相信，只要你以真誠的心堅持下去，終將得到 Knight 們的認可，並被承認為我們騎士團的一員。
+So, let's not waste any more time talking! Go and meet these Knights and begin their tests. Once you have completed all of the tests, come back to me.	那麼，我們別再浪費時間說話了！去見這些 Knight，開始他們的測驗吧。完成所有測驗後，再回來找我。
+Well, I don't want to pressure you. Take your time and think it over. Return when you are ready to	嗯，我不想給你壓力。慢慢考慮吧。等你準備好
+change jobs, for we will be waiting.	轉職時再回來，我們會等你。
+Come to think of it, aren't you a Swordman? It looks like you've encountered many foes in battle.	說起來，你不是 Swordman 嗎？看起來你在戰鬥中遇過很多敵人。
+You should consider changing jobs to a Knight. Come and talk to me if you are interested.	你應該考慮轉職為 Knight。如果有興趣就來找我談談。
+your time in	慢慢
+looking around.	參觀吧。
+what can I do for you?	有什麼我能為你做的嗎？
+Ah, you don't know	啊，你不知道
+who to visit?	該去拜訪誰？
+I believe the Knights in charge of testing have set an order in which you must visit them. I suppose it helps the testing process.	我相信負責測驗的 Knight 們已經設定了你必須拜訪他們的順序。我想這有助於測驗的進行。
+First, go and visit	首先，去拜訪
+Sir Andrew for your first test. Don't be too nervous, he'll explain everything once you talk to him.	Andrew 爵士進行你的第一個測驗。別太緊張，你跟他說話時他會解釋一切。
