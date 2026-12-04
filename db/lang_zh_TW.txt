@@ -124380,3 +124380,2668 @@ And once you find laughter,	而一旦你找到了笑，
 no matter how painful	無論你的處境
 your situation might be,	有多麼痛苦，
 you can survive it.	你都能撐過去。
+ground.	地面。
+delicious.	美味。
+than one.	不只一個。
+Nose Fish?	Nose Fish？
+to drop items.	掉落道具。
+^0099FFItem Drops^000000: Moth Dust, Moth Wing	^0099FF掉落道具^000000：Moth Dust、Moth Wing
+cost.	代價。
+contempt.	輕蔑。
+^0099FFItem Drops^000000: Acorn, Fluff, Animal	^0099FF掉落道具^000000：Acorn、Fluff、Animal
+become invisible!	變成隱形！
+^0099FFItem Drops^000000: Raccoon Leaf, Animal	^0099FF掉落道具^000000：Raccoon Leaf、Animal
+incredibly angry when touched.	被碰到時會非常憤怒。
+^0099FFItem Drops^000000: Porcupine Quill,	^0099FF掉落道具^000000：Porcupine Quill、
+hurt.	受傷。
+the wedding ceremony.	婚禮儀式。
+^CC9933You have to refine	^CC9933你必須自己精煉
+items on your own to	道具，才能
+make great equipment!^000000	做出很棒的裝備！^000000
+^330099It's a waste to	^330099組隊伍
+form parties in	去地下城
+dungeons! I can	根本是浪費！我
+make it on my own!^000000	自己就能搞定！^000000
+^666666Hell, I've trained	^666666哼，我從
+all by myself since	轉職前開始就
+to my job change!^000000	一個人訓練了！^000000
+^666600I CHOOSE to spend	^666600我是「選擇」
+Christmas alone...	一個人過聖誕節……
+playing Solitaire and	玩接龍和
+doing crossword puzzles!^000000	填字遊戲！^000000
+^CC9966Women may break my	^CC9966女人也許會打破我的
+take... my FREEDOM!^000000	拿走……我的自由！^000000
+^669900...We're the free! We're	^669900……我們是自由的！我們是
+the Invincible Single Army!^000000	無敵的單身軍團！^000000
+the rest of your lives. May your future be blessed with peace	你們餘生都能平安喜樂，願你們的未來充滿和平的祝福
+^FF0000No.^000000	^FF0000不。^000000
+appearance. When it poses as a	外表。當牠偽裝成
+^993300- The Sign Post Reads -^000000	^993300- 標示牌上寫著 -^000000
+Southwest to Comodo	西南方往 Comodo
+Seemed too heavy to lift.^000000	似乎太重了，抬不起來。^000000
+Although I offer unlimited	雖然我提供無限
+stalks.	莖。
+from the ground.	從地面。
+^0099FFItem Drops^000000: Red Blood,	^0099FF掉落道具^000000：Red Blood、
+magic.	魔法。
+Blacksmith or Alchemist, you must	Blacksmith 或 Alchemist，你必須
+^009933Limit^000000, and then learn the ^009933Pushcart^000000	^009933Limit^000000，然後學習^009933Pushcart^000000
+your movement speed. You can	你的移動速度。你可以
+to sell what is inside your cart,	販賣你推車裡的東西，
+that youc an learn ^009933Vending^000000,	這樣你就能學會^009933Vending^000000，
+Cart Window. You can also click the	推車視窗。你也可以點擊
+check the prices of your items in	確認你道具的價格，在
+the ^009933My Shop^000000 window, and your sales	^009933My Shop^000000 視窗中，你的銷售
+enchanted stones or metals that you	你附魔的石頭或金屬
+^0099FFcraft^000000.	^0099FF製作^000000。
+From Juno, ^2D3832Al De Baran^000000, a city of	從 Juno 出發，^2D3832Al De Baran^000000，一座
+the Rune-Midgarts Kingdom, is	Rune-Midgarts 王國的
+In the fifth level, the boss	在第五層，頭目
+monster ^6B1312Pharaoh^000000 will appear at	怪物^6B1312Pharaoh^000000 會出現在
+the word, ''Bingo.''	「Bingo」這個詞。
+accepting a marriage proposal.	接受求婚。
+character.	角色。
+clothing.	服裝。
+for people to produce winter coats.	讓人製作冬季外套。
+while he was still alive.	在他還活著的時候。
+Please check your new	請檢查你的新
+to the friendly ^3131FFVendigos.^000000	給友善的^3131FFVendigos。^000000
+with me and increase your	跟我一起，並提升你的
+item carrying capacity ^FF000010 times^000000.	道具負重上限^FF000010 倍^000000。
+%s Mercenary Guild.	%s 傭兵公會。
+Grade %s Mercenary?	%s 級傭兵？
+with the %s Mercenary	與 %s 傭兵
+when you convert more than 10	當你一次兌換超過 10
+Track Points at one time, you can only convert in ^4D4DFFmultiples of 10^000000.	點 Track Points 時，只能以^4D4DFF10 的倍數^000000兌換。
+in %s min and %s seconds!	在 %s 分 %s 秒內！
+Acolyte Mode, finishing	Acolyte 模式，完成
+and ^3131FF%s^000000 seconds. Thank you	又 ^3131FF%s^000000 秒。謝謝你
+listen to ^3131FFTrocco^000000 for the mission objectives that you will have to	請聽取^3131FFTrocco^000000說明你必須完成的任務目標，
+of ^3131FF8 minutes^000000. Don't forget~	^3131FF8 分鐘^000000。別忘了喔~
+warped to the ^3131DDFinale Waiting	傳送到^3131DDFinale 等候
+Room^000000 where you'll be rewarded	室^000000，你將在那裡獲得獎勵
+when using close-range physical attacks.	使用近距離物理攻擊時。
+This is a ^DC143CTwo-Handed Sword^000000	這是一把^DC143C雙手劍^000000
+which most swordmen can use.	大多數 Swordman 都能使用。
+He said I can drink it	他說我可以喝下去
+only after I sleep for over ^FF0000100 days^000000.	但必須先睡滿^FF0000100 天^000000。
+I've forgotten how many ^FF0000nights^000000	我已經忘了睡過多少個^FF0000夜晚^000000
+I've already slept... boo hoo!	了……嗚嗚！
+when seen in close-up,	近看的時候，
+Now, you must hurry up! ^0000FFOnly one of each godly item^000000 will be given to humans ^FF0000right after all the seals are released^000000!	現在，你必須快點了！^0000FF每種神之道具只會給人類一件^000000，就在^FF0000所有封印解除之後^000000！
+told Loki about the secret of	把 Mysteltainn 的祕密
+Mysteltainn. The next time the^FFFFFF ^000000 gods played their game of throwing	告訴了 Loki。下一次眾^FFFFFF ^000000神玩投擲遊戲時
+in the middle, there are no	在中間，沒有
+hurry back with them!	快帶著它們回來！
+^333333*Whew!*^000000	^333333*呼！*^000000
+to fully understand all of the	充分了解
+risks that come with wielding^FFFFFF ^000000 that sword. Yes, you're too green.	揮舞^FFFFFF ^000000那把劍所伴隨的風險。是的，你還太嫩了。
+power, I need you to bring	力量，我需要你帶來
+^0099FF5 Cursed Rubies^000000. Hurry	^0099FF5 個 Cursed Rubies^000000。快點
+and bring them to me soon.	然後盡快拿來給我。
+^0099FF10 Blades of Darkness^000000	^0099FF10 個 Blades of Darkness^000000
+everything ready, but	一切都準備好了，但是
+I'll need ^0099FF1 Broken Sword	我還需要 ^0099FF1 個 Broken Sword
+Handle^000000 in order to forge	Handle^000000 才能鍛造
+to forge the Executioner,	出 Executioner，
+^0099FF2 Executioner's Gloves^000000.	^0099FF2 個 Executioner's Gloves^000000。
+In order to craft the	為了製作
+^0099FF10 Bloody Edges^000000. Find	^0099FF10 個 Bloody Edges^000000。去找
+Go, hurry and get them!	快去，趕快把它們拿來！
+bring me ^0099FF50 Amulets^000000. I need	帶給我 ^0099FF50 個 Amulets^000000。我需要
+I'm still unsure of whether you	我還不確定你是否
+if you bring ^0099FF1 Emperium^000000.	如果你帶來 ^0099FF1 個 Emperium^000000。
+older brothers have already^FFFFFF ^000000 helped you, I shall do the same.	哥哥們已經^FFFFFF ^000000幫助過你了，我也會這麼做。
+especially. Oh, right! Materials!^FFFFFF ^000000 I need these for the pentagram!	尤其是這個。喔，對了！材料！^FFFFFF ^000000我需要這些來製作五芒星！
+was really happy when I made her	當我幫她做出
+hair like ^000077Danggie^000000...	像 ^000077Danggie^000000 那樣的頭髮時，她真的很開心……
+alive?	還活著嗎？
+enter Thanatos Tower?	進入 Thanatos Tower 嗎？
+The entry fee is ^FF00005,000 zeny^000000.	入場費是 ^FF00005,000 Zeny^000000。
+agreement first? Let's	先談好協議吧？我們
+see. Your name is...	來看看。你的名字是……
+have any mission reward	有任何任務獎勵
+questions, please ask ^3355FFLiei^000000.	有問題的話，請詢問 ^3355FFLiei^000000。
+Liei Kuniziet of the	Liei Kuniziet，隸屬於
+Employee Mission	員工任務
+Reward Department	獎勵部門
+to rebuild to tower, and expand	重建塔，並擴建
+It all sounds awfully	這聽起來非常
+shady. Please do me a favor	可疑。拜託你幫個忙，
+and don't tell anyone that	不要告訴任何人
+I told you this rumor, okay?	是我告訴你這個傳聞的，好嗎？
+^3355FFIt's a peculiar machine	^3355FF這是一台奇特的機器，
+that emits a strange buzzing	發出奇怪的嗡嗡
+hum. After looking closer,	聲。仔細一看，
+you can faintly perceive an	你隱約能察覺到
+energy barrier surrounding	機器周圍有一道能量屏障。
+the machine.^000000	^000000
+^3355FFA mysterious field of	^3355FF一道神祕的能量場
+energy seems to surround	似乎環繞著
+the mechanical device and	這台機械裝置，
+its power prevents you from	它的力量讓你無法
+approaching the machine.^000000	靠近這台機器。^000000
+Smash the Energy Field	擊碎能量場
+^3355FFYou smash the energy	^3355FF你用盡全力
+field with your weapon	以武器擊打
+using all of your strength,	能量場，
+but you weren't able to	但無法
+break down the barrier.	破壞這道屏障。
+You probably need a more	你大概需要更
+powerful weapon...^000000	強力的武器……^000000
+^3355FFWith your %s in	^3355FF手持 %s，
+hand, you smash the energy	你用盡全力
+field with all of your strength. After absorbing the impact, the	擊碎能量場。吸收衝擊之後，
+field fizzles out with a soft,	能量場發出輕柔的
+gentle ''pzzzzzh'' sound.^000000	「啵嘶嘶嘶」聲後消失了。^000000
+Investigate Device	調查裝置
+^3355FFAs you investigate the	^3355FF在調查
+device, you accidentally	裝置時，你不小心
+press a button, resulting	按下了一個按鈕，
+in a loud beeping noise	發出響亮的嗶嗶聲，
+and the activation of	並啟動了
+the monitor screen.^000000	螢幕。^000000
+Read the Screen	閱讀螢幕內容
+Ignore the Screen	忽略螢幕
+^426F42I've used the Gate Seal	^426F42我使用了 Gate Seal
+technology to seal the gate	技術封印了傳送門
+the seals are in place, I can't	封印已經就位，我仍然擔心
+stop worrying that they might	它們
+break in the future.^000000	將來會被破壞。^000000
+^426F42I can't relax when a, shall	^426F42當某個，該怎麼說呢，
+I say, particular group covets	特定的團體覬覦
+break the seals. To deter them,	破壞封印時，我無法安心。為了阻止他們，
+I've changed the Gate destination before sealing the Gate.^000000	我在封印傳送門之前更改了傳送門的目的地。^000000
+^426F42I didn't check the exact	^426F42更改之後，我沒有確認
+destination coordinates for	傳送門
+the Gate after I changed them,	的確切目的地座標，
+but the destination gives me	不過那個目的地讓我有一種
+a warm, comforting feeling,	溫暖安心的感覺，
+so it's definitely not hell.^000000	所以絕對不是地獄。^000000
+^3355FFYou've read all the	^3355FF你已經讀完
+text displayed on the	螢幕上顯示的
+screen. Judging from the	所有文字。從
+content, there is probably	內容來看，螢幕顯示的段落
+more text before and after the	前後
+section shown on the screen.^000000	可能還有更多文字。^000000
+Further Investigate Machine	進一步調查機器
+Finish Investigation	結束調查
+^3355FFYou have found	^3355FF你在機器的角落
+a small key on the	發現了
+corner of the machine.	一把小鑰匙。
+Just touching this key	光是觸碰這把鑰匙，
+gives you a strange feeling.^000000	就讓你有種奇怪的感覺。^000000
+^3355FFYou decide to ignore the	^3355FF你決定無視
+text displayed on the screen,	螢幕上顯示的文字，
+and immediately discover a	隨即發現機器的一角
+small key laid on the corner	放著一把小鑰匙。
+of the machine. Just touching	光是碰觸它，
+it gives you a strange feeling.^000000	就讓你有種奇怪的感覺。^000000
+^3355FFThis device is currently	^3355FF這個裝置目前
+inactivated and not in	處於未啟動且
+operation. However, you	未運作的狀態。不過，
+may have use for it later...^000000	你之後或許用得上……^000000
+^3355FFYou find a number pad	^3355FF你在螢幕下方
+underneath the monitor.	發現了一個數字鍵盤。
+As you press one of the	當你按下其中一個
+number keys, you hear a	數字鍵時，
+beep as the screen activates.^000000	聽到嗶的一聲，螢幕亮了起來。^000000
+Please enter a 3 digit	請輸入一組 3 位數的
+number. Do not use a	數字。同一個數字
+single number more than	不可重複使用，
+once or use the number 0.	也不可使用數字 0。
+Number input	數字輸入
+requirement has	條件
+not been fulfilled.	尚未滿足。
+Please enter a	請輸入
+3 digit number.	3 位數的數字。
+Violation of number	違反數字
+input parameter. The	輸入規則。
+number 0 has been input,	輸入了數字 0，
+or a number has been	或是有數字
+input more than once.	重複輸入。
+You have input...	你輸入的是……
+Calculating Results...	正在計算結果……
+Please wait a moment...	請稍候……
+Input number accepted.	輸入的數字已接受。
+Access authorized.	存取已授權。
+^3355FFAfter the screen displays	^3355FF螢幕顯示出存取授權
+the access authorization	通知之後，
+notice, some new text is	螢幕上出現了一些新的文字，
+displayed on the screen,	同時螢幕下方的
+and a storage unit slides	儲存裝置
+open beneath the monitor.^000000	滑了開來。^000000
+^426F42That could only mean she	^426F42那只可能表示她
+came here for Satan Morroc.	是為了 Satan Morroc 而來。
+After I investigated the area,	我調查了這一帶之後，
+I found traces of a battle that	發現了戰鬥的痕跡，
+involved several human sized creatures and one giant monster.^000000	參與者有數個人類大小的生物和一隻巨大的怪物。^000000
+^426F42I'm guessing that her group	^426F42我猜她的隊伍
+actually fought Satan Morroc	確實與 Satan Morroc 交戰過，
+and managed to wound it	並且成功將牠
+severely. It looks like Satan	重創。看起來 Satan
+Morroc retreated to the south	Morroc 往南方撤退，
+and her group followed it.^000000	而她的隊伍追了上去。^000000
+^426F42Strangely, I haven't found	^426F42奇怪的是，我沒有發現
+any traces of her, which is	任何她的蹤跡，
+especially suspicious since	這一點尤其可疑，
+other evidence in the area has	因為這一帶的其他證據
+remained for hundreds of years.	已經留存了數百年。
+But I can't figure out why...^000000	但我想不通這是為什麼……^000000
+reading the Log Entry.^000000	讀完這則紀錄之後。^000000
+^3355FFYou find a small, shining	^3355FF你在監視器儲存槽的
+key in an empty corner of the	空角落裡發現了
+Monitor's Storage receptacle.	一把閃閃發光的小鑰匙。
+Merely holding it makes you	光是拿著它，
+feel some strange sensation.^000000	就讓你有種奇怪的感覺。^000000
+^3355FFAfter a short while,	^3355FF過了一會兒，
+you hear a low pitched	你聽到一聲
+beep. The screen's text	低沉的嗶聲。螢幕上的文字
+disappears, and the storage	消失了，
+receptable under the monitor	螢幕下方的儲存裝置
+slides shut, concealing itself.^000000	也滑動關閉，隱藏了起來。^000000
+*Beeeeep*	*嗶——*
+Unauthorized	未經授權的
+numerical sequence.	數字序列。
+in correct place	位置正確的
+in sequence total: ^FF0000%s^000000	數字總數：^FF0000%s^000000
+Correct number total: ^FF0000%s^000000	正確的數字總數：^FF0000%s^000000
+authorization	授權
+sequence was...	序列為……
+Authorization number	授權數字
+will change upon retry.	將在重試時改變。
+^3355FFYou find nothing here,	^3355FF你在這裡什麼也沒發現，
+aside from the faded	只有地板上
+patterns that mark the floor.^000000	褪色的圖案。^000000
+^3355FFYou perceive small text at the	^3355FF你注意到綠色螢幕
+bottom of the green screen	底部有一行小字，
+that reads, ''Operation of this	寫著：「操作此
+device requires presense of	裝置需要壓力板系統
+four or more personnel detected	偵測到
+by pressure plate system.''^000000	四人以上在場。」^000000
+^3355FFYou carefully investigate	^3355FF你仔細調查
+your surroundings and notice	周圍的環境，注意到
+a gleaming spot on the ground	機械裝置旁的地面上
+next to the mechanical device.^000000	有一處閃閃發亮的地方。^000000
+^3355FFAs you approach the device, the	^3355FF當你靠近裝置時，
+floor around it begins to glow.	周圍的地板開始發光。
+Text appears on the device's	裝置的螢幕上
+screen, and a storage receptacle beneath the monitor slides open.^000000	出現了文字，螢幕下方的儲存裝置滑了開來。^000000
+^426F42After the whole ordeal,	^426F42經歷了這一切之後，
+I decided to leave. But	我決定離開。但是
+before I could do that,	在離開之前，
+I had to seal the Gate	我必須封印 Gate
+that led to that place.^000000	通往那個地方。^000000
+^426F42If someone were to find	^426F42如果有人找到了
+this tower and use the Gate	這座塔並使用這道 Gate
+for evil ends, the world will be plagued with an era of chaos.	來做壞事，世界將陷入一個混亂的時代。
+Of course, they'd stop me if they knew I was sealing the Gate...^000000	當然，要是他們知道我正在封印 Gate，一定會阻止我的……^000000
+^426F42It took me a very long time,	^426F42我花了很長的時間，
+but I managed to secretly	才總算偷偷
+seal the Gate. But before	封印了 Gate。不過在
+I began sealing the Gate,	開始封印 Gate 之前，
+I decided to examine it	我決定先進一步
+further, just in case.^000000	調查它，以防萬一。^000000
+^426F42In my studies of the Gate,	^426F42在研究 Gate 的過程中，
+I discovered that it derives	我發現它的力量
+its power from the Charm	來自 Charm
+Stones. So to prevent anyone	Stones。所以為了防止任何人
+from misusing its power, I've separately sealed the stones...^000000	濫用它的力量，我把這些石頭分別封印了起來……^000000
+^3355FFYou've found a small	^3355FF你在顯示器下方的
+shining key inside the	儲物箱裡
+storage receptacle located	發現了
+underneath the monitor.^000000	一把閃閃發光的小鑰匙。^000000
+^3355FFYou found a deactivated	^3355FF你發現了一個已停止運作的
+mechanical device with an	機械裝置，
+interesting series of wheels.^000000	上面有一排很有趣的轉輪。^000000
+^3355FFYou find a mechanical	^3355FF你發現了一個
+device that has many	有許多轉輪的
+wheels. A black screen	機械裝置。機器的側面
+is mounted on the side	裝有
+of the machine.^000000	一個黑色螢幕。^000000
+^3355FFAs you scrutinize the	^3355FF當你仔細查看
+wheels, they respond to	轉輪時，它們對
+the key in your inventory by	你身上的鑰匙產生了反應，
+emitting light and strange	發出光芒與奇怪的
+noises. After a while, they	聲響。過了一會兒，它們
+gate to summon demons from hell during the thousand year war,	透過 Gate 在千年戰爭期間召喚來自地獄的惡魔，
+and that the infamous Satan Morroc was one of those summoned here.^000000	而惡名昭彰的 Satan Morroc 就是被召喚到這裡的其中之一。^000000
+^426F42Satan Morroc... I admit	^426F42Satan Morroc……我承認，
+that occurred at around the same time as when she came to	那件事發生的時間，和她來到
+Thanatos Tower...^000000	Thanatos Tower 的時間差不多……^000000
+^3355FFInside the monitor	^3355FF你在顯示器裡面
+you find a small, shining	發現了一把閃閃發光的
+key that you decide to take.^000000	小鑰匙，並決定拿走它。^000000
+^3355FFThis mechanical device is	^3355FF這個機械裝置
+activated, as evidenced by	正在運作，
+its gleaming, moving wheels.^000000	從閃亮轉動的轉輪就能看出來。^000000
+^3355FFYou don't see the need to	^3355FF如果沒有發現任何
+investigate if nothing seems	奇怪或不對勁的地方，
+peculiar or out of place...^000000	你就不需要調查……^000000
+Lower Wheel	下方轉輪
+^3355FFYou find a peculiar	^3355FF你發現了一個奇特的
+mechanical device that	機械裝置，
+is not in operation.^000000	目前沒有在運作。^000000
+^3355FFYou find a machine that	^3355FF你發現了一台機器，
+several different colored	機器前方下面
+keyholes beneath it, in	有幾個不同顏色的
+front of the machine.^000000	鑰匙孔。^000000
+^3355FFYou also notice that there	^3355FF你還注意到
+to be the perfect size for	似乎正好是合適的大小，可以
+^3355FFYou insert the keys into the	^3355FF你把鑰匙插入
+keyholes, matching them by	鑰匙孔，依照
+corresponding color, and place	對應的顏色配對，並放上
+text appears on the screen, and the monitor's storage slides open.^000000	螢幕上出現了文字，顯示器的儲物箱也滑了開來。^000000
+^426F42As I followed her trail to	^426F42當我循著她的足跡前往
+I dropped by a small village	時，我順道經過一座小村莊，
+where I learned about a tower	在那裡聽說了一座
+that refuses entry to humans.^000000	拒絕人類進入的塔。^000000
+^426F42I instantly realized that she	^426F42我立刻意識到她
+I headed over there and when	就在那裡，於是我趕了過去，
+I arrived, I was shocked: it was grotesque and didn't resemble	到達時我大吃一驚：那裡怪異得很，完全不像
+a human building at all.^000000	人類建造的建築。^000000
+^426F42I was also amazed--	^426F42我也感到驚嘆——
+advanced technology was	要建造這座塔錯綜複雜的結構，
+probably necessary to build the tower's intricate structures.	大概需要先進的技術。
+I then learned an interesting fact while searching the tower...^000000	後來我在搜索這座塔時，得知了一件有趣的事……^000000
+^3355FFYou search the storage	^3355FF你搜索了儲物箱，
+the machine's activity halts.	機器的運作隨之停止。
+You then retrieve the Charm	接著你取回了 Charm
+Stones and your other keys.^000000	Stones 和你的其他鑰匙。^000000
+^3355FFYou retrieve the Charm	^3355FF你取回了 Charm
+You attempt to	你試著
+with a burst of blue light.^000000	伴隨著一道藍色的光芒。^000000
+^3355FFYou gently hold the blue	^3355FF你輕輕握住藍色的
+^333333Thanatos! We've got a	^333333Thanatos！我們收到了一則
+message from the guild.	來自公會的訊息。
+They want us to stop what	他們要我們停止
+^333333W-We better hurry...^000000	^333333我、我們最好快點……^000000
+with a burst of red light.^000000	伴隨著一道紅色的光芒。^000000
+^3355FFYou gently hold the red	^3355FF你輕輕握住紅色的
+But honestly, the chances of 	但說實話，
+success are about 1 percent.	成功的機率大約只有百分之一。
+It's better than nothing, but... It's freakin' Satan Morroc...^000000	總比什麼都沒有好，可是……對手可是 Satan Morroc 啊……^000000
+with a burst of black light.^000000	伴隨著一道黑色的光芒。^000000
+^3355FFYou gently hold the black	^3355FF你輕輕握住黑色的
+^333333We found it! So this	^333333我們找到了！所以這就是
+there's... There's thousands	那裡有……有成千上萬
+of them... Is there any hope	個……我們還有任何希望嗎？
+at all for us? For mankind?^000000	人類還有希望嗎？^000000
+with a burst of yellow light.^000000	伴隨著一道黃色的光芒。^000000
+^3355FFYou gently hold the yellow	^3355FF你輕輕握住黃色的
+^333333Hi, I'm Lucil. Sorry,	^333333嗨，我是 Lucil。抱歉，
+I'm late, but I was far 	我來晚了，因為我去了很遠的
+away on another mission...^000000	地方執行另一個任務……^000000
+^333333I am Thanatos...^000000	^333333我是 Thanatos……^000000
+^333333Why does she make me	^333333為什麼她要讓我
+things I want and want	想要那些我渴望的東西
+'She make me feel strange...as if I found my lost half...'	「她讓我感覺很奇妙……彷彿找回了失去的另一半……」
+with a burst of green light.^000000	綻放出一道綠色的光芒。^000000
+^3355FFYou gently hold the green	^3355FF你輕輕地握住那綠色的
+^333333This battle will determine	^333333這場戰鬥將決定
+defeat Satan Morroc. There is	擊敗 Satan Morroc。別無
+no alternative. Who's with me?! 	選擇。誰與我同行？！
+is too strong! We c-can't...^000000	太強了！我們無、無法……^000000
+^333333Foolish weakling humans.	^333333愚蠢又軟弱的人類。
+You should have known better.	你們早該明白的。
+^333333GGGRRRRAH! H-HOW DARE YOU	^333333GGGRRRRAH！你、你們怎敢
+HUMANS! HOW DARE YOOOOOOOU....! 	人類！你們怎敢啊啊啊啊……！
+the statue begin to glow with	雕像開始散發出
+a glimmering red light.^000000	閃爍的紅色光芒。^000000
+Reference Book.	參考書。
+reveal a piece of a tablet.	露出了石板的一角。
+^3151FFThe message engraved on	^3151FF刻在上面的訊息
+who finds this, please seek	發現這個的人，請尋找
+^3151FFThe message is signed	^3151FF訊息的署名是
+C-code number?	密、密碼號碼？
+Awww...I don't know!	啊啊啊……我不知道啦！
+now: ^7151FF16754213^000000. One	現在：^7151FF16754213^000000。有一個
+didn't get it: ^7151FF16754213^000000.	沒記住：^7151FF16754213^000000。
+You don't got the zeny.	你沒有足夠的 Zeny。
+^111111*Sob*	^111111*嗚嗚*
+clue leading to the Hellion	通往 Hellion 的線索
+^3151FFAs you told Chilias about	^3151FF當你向 Chilias 說起
+Mrs. ^ff0000Lecollane^000000, who should be	^ff0000Lecollane^000000 夫人，她應該在
+even ask for your name. I'm	連你的名字都沒問。我是
+^FF0000Ellyja^000000, but everyone calls me,	^FF0000Ellyja^000000，不過大家都叫我
+''Elly.'' What's your name?	「Elly」。你叫什麼名字？
+It's ^3355FF%s^000000.	是 ^3355FF%s^000000。
+please bring the cookies to	可以請你把餅乾帶給
+him at ^FF0000Kiel Hyre cottage^000000?	在 ^FF0000Kiel Hyre 小屋^000000 的他嗎？
+a letter for me?	給我的信嗎？
+^3355FFand started reading the letter^000000	^3355FF並開始讀起那封信^000000
+Which handle would^000000	你想要哪一個把手呢？^000000
+dangerous or difficult for humans.	對人類來說危險或困難的事。
+^3355FFKiehl^000000 has proceeded to	^3355FFKiehl^000000 已經開始
+located Kiel Hyre?	找到 Kiel Hyre 的位置了嗎？
+^3355FFand wore it around her wrist.^000000	^3355FF並把它戴在她的手腕上。^000000
+good news. Excuse me...	好消息。失陪一下……
+of your professional	你的專業
+he was twenty years old, and	他二十歲的時候，
+^3355FFYou show Allysia's	^3355FF你把 Allysia 的
+portrait to the old woman.^000000	肖像拿給老婦人看。^000000
+exit for you. Farewell~	為你準備的出口。再見~
+^3355FFYou retrieve the	^3355FF你取出了
+ring from the heart of	戒指，它位於
+Kiehl's old robotic body.^000000	Kiehl 舊機械身體的核心中。^000000
+Hum hum hum....	嗯嗯嗯……
+^4D4DFFThe ring was given to the giants	^4D4DFF這枚戒指曾被交給巨人們
+I seem to recall that you've asked me to give you some information if I ever have any. Well, now I have and shall share it with you~	我記得你之前請我，如果有任何情報就告訴你。嗯，現在我有了，就跟你分享吧~
+The usefulness of this information all depends on you. Now, have you heard of the ^3333CCMonster Research Organization^000000?	這個情報有沒有用，全看你自己了。那麼，你聽說過 ^3333CCMonster Research Organization^000000 嗎？
+^3355FFYou scratch away at the moss, and feel that the surface of the rock has even recesses.	^3355FF你刮開苔蘚，感覺到岩石表面有些凹陷。
+inserted into the weapon will also	插入武器的
+you have with me?	你和我之間有什麼
+the land of giants.	巨人之地。
+^333333*Sniff sniff*...	^333333*吸吸鼻子*……
+I was~ ^333333*Achoo!*^000000 right, ^333333*Achoo!*^000000 Something was installed in the sl-^333333*Cough*^000000 slab. I couldn't look at it myself because of this damn ^333333*Cooooough c-c-cough*^000000 flu.	我剛剛~ ^333333*哈啾！*^000000 對，^333333*哈啾！*^000000 石、石板上裝了什麼東西。^333333*咳咳*^000000 因為這該死的 ^333333*咳咳咳咳咳*^000000 感冒，我自己沒辦法去看。
+Did you bring everything that	你把所有東西都帶來了嗎
+you need to make a ^0000FFRed Bonnet^000000?	製作 ^0000FFRed Bonnet^000000 所需的？
+between you and me,	只有你和我之間知道，
+^3355FFZealotus takes the red	^3355FFZealotus 拿起紅色的
+candle you've given her and	你給她的蠟燭，然後
+to glow with an eerie light.^000000	開始散發詭異的光芒。^000000
+Probably whip me.	大概會鞭打我吧。
+^3355FFbrandish your Whip.^000000	^3355FF揮舞你的 Whip。^000000
+^3355FF*Snap!*	^3355FF*啪！*
+*Crack crack crack!*	*啪啪啪！*
+*Snap snap snap crack!*^000000	*啪啪啪啪！*^000000
+That stuff I said before?	我之前說的那些話？
+^333333*Sniff!*^000000	^333333*吸鼻子！*^000000
+properly learn it. The greatest	好好學會它。所有
+ingredient of them all... ^D02090heart^000000. After all this time, I understand.	材料中最棒的……^D02090心^000000。經過這麼久，我終於明白了。
+to make a %s. Excellent.	製作出 %s。太棒了。
+when I've finished creating it!	等我製作完成之後！
+Alright, I'll give the ^ff0000Butcher^000000 to you.	好吧，我會把 ^ff0000Butcher^000000 交給你。
+Since it's really hard to find	由於 Drifter 實在很難找到，
+the ^ff0000Drifter^000000, we only make them	^ff0000Drifter^000000，我們只接受
+on requests, and we require those	訂製，而且我們要求
+who want to use the ^ff0000Drifter^000000 to bring	想使用 ^ff0000Drifter^000000 的人帶來
+still preserving the power with	同時仍保有力量，
+the skill.-^ff0000 Unfairly Trick^000000-is	技能——^ff0000 Unfairly Trick^000000——是
+to you as well~.	也給你~
+to Welshyun the Sage.	給賢者 Welshyun。
+order according to their	依照順序，根據它們的
+magic properties and power.^000000	魔法屬性與力量。^000000
+The stones are located in	石頭位於
+^4D4DFFGate Houses^000000 which must be	^4D4DFFGate Houses^000000，必須
+from reaching the Emperium.	阻止他們接近 Emperium。
+Guardian Stones can ^4D4DFFrecall	守護石可以^4D4DFF召回
+your Guardians^000000 for protection.	你的守護者^000000來保護你。
+Guardian Stones that have	被摧毀的守護石
+been destroyed can be revived	可以在一段時間後復活，
+after a certain time, but one of^FFFFFF ^000000 the guild members must give	但必須由^FFFFFF ^000000公會成員下達命令給
+me the order. I can also report^FFFFFF ^000000 the status of the Guardian Stones.	我。我也可以回報^FFFFFF ^000000守護石的狀態。
+^4D4DFFFortress Gates^000000 are the second ^FFFFFF ^000000 line of guild stronghold defense,	^4D4DFF要塞大門^000000是公會據點防禦的第二^FFFFFF ^000000道防線，
+it is not as easy to restore	所以要修復並不容易。
+Fortress Gates can only be	要塞大門只有在
+restored when the ^4D4DFFguild	^4D4DFF據點的公會
+master of a stronghold	會長
+changes^000000, or if ^4D4DFFrestoration	更換^000000時，或是^4D4DFF修復
+master of the stronghold^000000.	據點的會長^000000。
+Strongholds have many	據點有許多
+Link Flags that allow you	連結旗幟，可以讓你
+Barricades. Usually, ^4D4DFFFlag 1	路障。通常，^4D4DFF旗幟 1
+links to the Gate House^000000.	連結到守門室^000000。
+to the members of the	給
+^FF0000%s^000000 Guild.	^FF0000%s^000000 公會的成員。
+them, right? Right!	對吧？對吧！
+a little novice chef~	小小見習廚師~
+you can put this fire out	你可以把這團火撲滅
+with conventional means.^000000	用一般的方法。^000000
+Use Freezing Snow Powder.	使用 Freezing Snow Powder。
+^3355FFYou sprinkle the Freezing Snow	^3355FF你把 Freezing Snow
+Powder onto the flame. It	Powder 撒在火焰上。火焰
+flickers before extinguising.^000000	閃爍了幾下便熄滅了。^000000
+Use Ice Scale.	使用 Ice Scale。
+^3355FFYou throw the Ice Scale into	^3355FF你把 Ice Scale 丟進
+the flame, it crackles before	火焰中，火焰劈啪作響後
+extinguising.^000000	熄滅了。^000000
+The sooner I do that, the	我越快做完這件事，
+sooner I can help Curdie.	就能越快幫助 Curdie。
+feebly on the ground.^000000	虛弱地倒在地上。^000000
+^3355FFYou already found the	^3355FF你已經找到
+camel, so you need to collect	駱駝了，所以你需要收集
+want to free Curdie.^000000	想要解救 Curdie。^000000
+ingredients: 5 of those	材料：5 個
+^3355FFThere's a lot of	^3355FF有很多
+this bookshelf.^000000	這個書架。^000000
+please use it on the ^FF0000Strange Hydra^000000s that	請對^FF0000Strange Hydra^000000使用，
+you can find at the beach.	你可以在海灘找到牠們。
+is used by ^3131FFRegenschirm^000000,	是由 ^3131FFRegenschirm^000000 使用，
+our laboratory affiliate. For	我們的實驗室附屬單位。為了
+^333333*Sniff*	^333333*嗅嗅*
+^0000FF1 Wizard Hat^000000	^0000FF1 個 Wizard Hat^000000
+I just want to make something nice for you, so I won't charge you any zeny for my hat making service.	我只是想為你做點好東西，所以不會收你任何 Zeny 的製帽費用。
+^FF3355tur_dun01^000000	^FF3355tur_dun01^000000
+^3355FFYou've gained ^000000	^3355FF你獲得了 ^000000
+^3355FFAt the bottom of the stone	^3355FF在石頭的底部
+the words,	這些文字，
+words along the inside.^000000	內側有文字。^000000
+on the top,	在頂端，
+are written.^000000	被寫在上面。^000000
+is an Old Purple Box.	是一個 Old Purple Box。
+our unique little village.	我們獨特的小村莊。
+Stone, seek out a man named	Stone，去找一個名叫
+^3355FFNigirboran^000000. He will judge	^3355FFNigirboran^000000 的人。他會評判
+but I do know that you'll need	但我知道你會需要
+^3355FFof the Lamb^000000 and the ^3355FFSlate of^000000	^3355FFof the Lamb^000000 和 ^3355FFSlate of^000000
+and find someone named	並找到一個名叫
+^3355FFMeteurengut^000000 to learn about	^3355FFMeteurengut^000000 的人，了解
+I shall need	我會需要
+^3355FF1 Blue Gemstone^000000.	^3355FF1 個 Blue Gemstone^000000。
+The first Sage that you	你遇到的第一位 Sage
+in the city of ^3355FFJuno^000000 in the	在 ^3355FFJuno^000000 城的
+away from this restaurant	遠離這間餐廳
+without getting caught...^000000	而不被抓到……^000000
+I finally created the ^0000FFpoison	我終於做出了^0000FF毒藥
+he wished to create^000000!	他想要製造的東西^000000！
+Oh, please deliver	喔，請送給
+you to ^FF0000Mr. Karlomoff^000000, who	給^FF0000 Karlomoff 先生^000000，他
+*The great serpent*	*偉大的巨蛇*
+*swallowed the sea.*	*吞噬了大海。*
+*The eagle of the rainbow*	*彩虹之鷹*
+^FF0000*Then snake scales grew on*^000000	^FF0000*然後蛇鱗長滿了*^000000
+^FF0000*the eagle, and it slowly died.*^000000	^FF0000*那隻鷹，牠慢慢地死去。*^000000
+^3355FFRodafrian seemed very	^3355FFRodafrian 似乎非常
+to return to Father Bamph.^000000	回到 Father Bamph 身邊。^000000
+But I can never really tell	但我始終分不清
+singing that song?	唱那首歌？
+^3355FFThe little boy quietly	^3355FF小男孩安靜地
+dog sitting next to him.^000000	坐在他身旁的狗。^000000
+Ignore them	別理他們
+taught me to sing it, you	教我唱的，你
+^3355FFThe boy continued speaking	^3355FF男孩繼續說著
+acting as if you didn't exist.^000000	表現得好像你不存在一樣。^000000
+Mommy seems upset	媽媽似乎很不開心
+more about that song? Try	更多關於那首歌的事嗎？試試
+^3355FFThe woman's lip tightens	^3355FF女人的嘴唇緊抿
+feel very uncomfortable.^000000	感到非常不自在。^000000
+why Mommy is always	為什麼媽媽總是
+why Mommy never smiles...	為什麼媽媽從不微笑……
+^3355FFThe little boy still	^3355FF小男孩仍然
+^3355FFYou relate all of the	^3355FF你把所有的事都
+transpired here must be kept	在這裡發生的事必須保密
+Gemstone^000000 and ^3131FF1 Green Potion^000000	Gemstone^000000 和 ^3131FF1 個 Green Potion^000000
+are always getting lost too...	也總是會弄丟……
+the residents over there...	那裡的居民們……
+from this loan shark	從這個放高利貸的人那裡
+named ^0000FFBelder^000000 in Alberta.	在 Alberta 一位名叫 ^0000FFBelder^000000 的人。
+of the working class:	勞動階級的：
+if you tighten it further.	如果再鎖得更緊的話。
+Press the ^0000FFRed^000000 switch	按下^0000FF紅色^000000開關
+if the engine is in 1st	如果引擎處於 1 檔
+value of the coins is ^0000FFOdd^000000 or	硬幣的點數是^0000FF奇數^000000或
+^0000FFEven^000000. Afterwards, the coin	^0000FF偶數^000000。之後，硬幣
+I'll be right here, hahaha~	我就在這裡等你，哈哈哈~
+^0000FF10 Burning Hearts^000000.	^0000FF10 個 Burning Heart^000000。
+you than a rival treasure	比起一個競爭對手的寶藏，更適合你
+stays north in town apparently^FFFFFF ^000000 confirmed the treasure's location.	似乎位於城鎮北邊^FFFFFF ^000000，確認了寶藏的位置。
+you to make all my efforts up	你來彌補我所有的努力
+^FF00002 Zargons^000000, we can talk	^FF0000 2 個 Zargon^000000，我們才能談
+I already found it, but...	我已經找到了，但是……
+this weird document labeled	這份奇怪的文件，上面標著
+^3355FFThe torn document	^3355FF破損的文件
+''^FF0000Treasure]^000000.''	「^FF0000Treasure]^000000。」
+Would you do me a favor,	你可以幫我一個忙嗎，
+my hiding place?	我的藏身處？
+^3355FFThere's something	^3355FF有某個東西
+Hello, how may	你好，請問
+Bring me	帶給我
+^FF00001 Holy Water^000000,	^FF0000 1 個 Holy Water^000000，
+^FF00001 Red Blood^000000,	^FF0000 1 個 Red Blood^000000，
+^FF00001 Witherless Rose^000000,	^FF0000 1 朵 Witherless Rose^000000，
+^FF00001 Crystal Blue^000000, and	^FF0000 1 個 Crystal Blue^000000，還有
+Eh, thanks for comin' so	呃，謝謝你這麼
+paper, jump off these hills	紙，從這些山丘上跳下去
+and try to fly. Dumb, I know.^000000	然後試著飛起來。我知道很蠢。^000000
+^856363Today it was my turn to	^856363今天輪到我了
+I think about it. Boy, I hope	我一想到就覺得，唉，真希望
+we don't do that again.^000000	我們不要再那樣做了。^000000
+^856363Maku, Digotz and me went	^856363Maku、Digotz 和我一起去了
+a really exciting day. But	非常刺激的一天。不過
+then, we ran into a monster!^000000	接著，我們遇到了怪物！^000000
+^856363I wanted to run away but Maku	^856363我想逃跑，但是 Maku
+bad and the monster got away.	很糟糕，怪物逃走了。
+Boy, mom was not happy...^000000	唉，媽媽很不高興……^000000
+cold and Maku keeps saying	感冒了，Maku 一直說
+it's Digotz's fault he got sick.^FFFFFF ^856363 But he's always asking me to	Digotz 害他生病的。^FFFFFF ^856363可是他老是要我
+go visit him and see if he's okay.^000000	去看看他，看他有沒有好一點。^000000
+^856363Mom and dad keep telling	^856363爸爸媽媽一直告訴我
+poor. He's one of the best guys	很窮。他是我認識的最棒的人之一
+that I'll ever know.^000000	我這輩子都不會忘記。^000000
+^856363Digotz's family is really	^856363Digotz 的家境真的
+doctors say I need for my	醫生說我需要的
+illness. ^333333*Cough Cough*^000000	病。^333333*咳咳*^000000
+been permitted beforehand.	事先已經獲得許可。
+your way around here.	你在這裡的路。
+more ^FF0000Cave Master^000000 sightings	更多 ^FF0000Cave Master^000000 的目擊情報
+when the tunnels started	當隧道開始
+and a pen for this list...	還需要一支筆來寫這份清單……
+^333333*Titter~*^000000 I don't need	^333333*嘻嘻~*^000000 我不需要
+cooking utensils. Bring	烹飪用具。帶來
+6 ^0000FFLarge Jellopy^000000. That's it!	6 個 ^0000FFLarge Jellopy^000000。就這樣！
+my smithing colleages, though...	不過，我的鍛造同行們……
+Why ^EEA9B8don't^000000 you	為什麼你^EEA9B8不^000000
+I'm much more confident	我有自信多了
+in that field. ^333333*Tee hee~*^000000	在那個領域。^333333*嘻嘻~*^000000
+having a nightmare.	正在做惡夢。
+beneath the El Mes Plateau.	El Mes Plateau 的下方。
+difficult to find. As for now, any evidence we have regarding	很難找到。目前，我們所掌握關於
+Juperos is inconclusive.^000000	Juperos 的證據都還無法定論。^000000
+^0000ffYou may fall into the gap of the crack, unfortunately, so please watch out.^000000	^0000ff很遺憾，你可能會掉進裂縫的縫隙中，所以請小心。^000000
+Anyhow, I don't know very much about it, since I've just started this. If you want to ask about the Yggdrasil Berry, go to my house in the ^6666ccwest of Malangdo^000000.	總之，我才剛開始做這個，所以不太清楚。如果你想詢問關於 Yggdrasil Berry 的事，請到位於^6666ccMalangdo 西邊^000000的我家。
+Please bring that kind of ^4d4dff10 Grain^000000 and ^4d4dff 1 Plain Sauce^000000.	請帶來那種 ^4d4dff10 個 Grain^000000 和 ^4d4dff 1 個 Plain Sauce^000000。
+^4d4dffIf you go through all the compasses, you will see Meowbell from the ship Navi at last!	^4d4dff走完所有的羅盤之後，你終於能在 Navi 號船上見到 Meowbell 了！
+Ok, I can give you ^ff0000%s^000000 for ^0066CC5 of your Eden Merit Badge(s)^000000.	好的，我可以給你 ^ff0000%s^000000 來換取 ^0066CC5 個 Eden Merit Badge^000000。
+The Palace can be found ^ff0000+^000000 at the	宮殿位於^ff0000+^000000
+end of the North sea from	北海的盡頭，從
+^FF3355X : 46 , Y : 125^000000	^FF3355X : 46 , Y : 125^000000
+^3355FFyou find a strange key hole.^000000	^3355FF你發現了一個奇怪的鑰匙孔。^000000
+^3355FFYou use the	^3355FF你使用了
+Turtle crystal key	Turtle crystal key
+in the key hole.^000000	插入鑰匙孔。^000000
+^3355FFBetween the crystals,000000	^3355FF在水晶之間，000000
+^3355FFin engraved.^000000	^3355FF刻著。^000000
+^3355AAbut I will succeed...^000000	^3355AA但我會成功的……^000000
+[Crystal plate]	[水晶板]
+of footprints that heads	一串腳印，朝向
+towards the ^5C3317East^3355FF.^000000	^5C3317東方^3355FF。^000000
+then our comrades that died	那麼我們那些死去的同伴
+to help ^FF0000banish that witch^000000 would	幫忙^FF0000驅逐那個女巫^000000將會
+lead to something, you know?	會有所收穫的，你懂嗎？
+Some of that legendary	一些傳說中的
+^3355FFComodo Cheese^000000 that I heard	我聽說的 ^3355FFComodo Cheese^000000
+the Village Chief here, and	這裡的村長，還有
+some of that legendary Comodo^FFFFFF ^000000 Cheese that ^3355FFToruna^000000 told me about.	一些傳說中的 Comodo^FFFFFF ^000000 Cheese，就是 ^3355FFToruna^000000 告訴我的那個。
+leisure, Comodo was once	閒暇時，Comodo 曾經
+a haven for evil creatures, ruled^FFFFFF ^000000 by a witch named Meropusum?	是邪惡生物的棲身之地，由一個名叫 Meropusum 的女巫^FFFFFF ^000000統治，你知道嗎？
+that might be able to give you	也許能讓你
+the chance to try it for yourself! His name is ^3355FFManzi^000000 , and you can	有機會親自試試！他的名字是 ^3355FFManzi^000000 ，你可以
+trouble or anything, am I?	麻煩或什麼的，對吧？
+^3355FFYou give Manzi the	^3355FF你把
+lucky bottle cap that you	你從 Magatsu 那裡得到的
+received from Magatsu.^000000	幸運瓶蓋交給了 Manzi。^000000
+Ah, she won't take you	啊，她不會接受你的
+show her this. Magatsu gave	給她看這個。Magatsu 給了
+you his lucky bottle cap, so I'm^FFFFFF ^000000 gonna give you my lucky coin!	你他的幸運瓶蓋，所以我^FFFFFF ^000000要把我的幸運硬幣送給你！
+^3355FFYou received Manzi's	^3355FF你收到了 Manzi 的
+scram and play somewhere else!	快滾，到別的地方玩去！
+here with the shirt on your back,^FFFFFF ^000000 you know? Some people don't	身上只剩一件襯衫^FFFFFF ^000000，你懂嗎？有些人不
+we've groovin' on some more~	我們還要繼續嗨下去~
+we've living on the floor~	我們還住在地板上~
+^3355FFYou present Muzi's lucky	^3355FF你把 Muzi 的幸運
+coin to the old woman.^000000	硬幣交給了老婆婆。^000000
+where I can get some.	知道哪裡可以弄到。
+not a true cheese, although^FFFFFF ^000000 you may think so from its taste.	不是真正的起司，雖然^FFFFFF ^000000從味道來看你可能會這麼想。
+No, it's much more...	不，它遠比那更……
+is the ^3355FFAwakening Stone^000000. Now,	就是^3355FFAwakening Stone^000000。現在，
+the Slate of Muriniel. However,	Slate of Muriniel。不過，
+I do know that a man in Morroc^FFFFFF ^000000 can create the Book of the Lamb...	我知道在 Morroc 有個人^FFFFFF ^000000能製作 Book of the Lamb……
+recognize the subtle emanation	察覺到那股微妙的氣息
+Slate of Muriniel from you. Best^FFFFFF ^000000 of luck to you, adventurer...	從你身上取得 Slate of Muriniel。祝你^FFFFFF ^000000好運，冒險者……
+for you. A man like that can	為你效勞。像那樣的人可以
+The ^3355FFSlate of Muriniel^000000	^3355FFSlate of Muriniel^000000
+It is one of the best kept	它是保守得最好的
+the secrets of its creation, but^FFFFFF ^000000 I must also share the power	祕密之一，但是^FFFFFF ^000000我也必須分享這份力量
+Finally, you've come.	你終於來了。
+those items. All that is left for^FFFFFF ^000000 you is the Book of the Lamb...	那些道具。你只剩下^FFFFFF ^000000 Book of the Lamb 了……
+requires multiple stages of	需要經過多個階段
+I need is ^3355FF2 Snake Scales^000000,	我需要的是^3355FF2 個 Snake Scales^000000，
+so please bring those soon.	所以請盡快帶來。
+to bring me ^3355FF1 Scale Shell^000000.	帶給我^3355FF1 個 Scale Shell^000000。
+convenient for you if I told	如果我告訴你，會比較方便
+^3355FF2 Snake Scales^000000. Come back	^3355FF2 個 Snake Scales^000000。拿到之後
+to me once you get them,	就回來找我，
+help enhance the book's	有助於強化這本書的
+me ^3355FF1 Shining Shell^000000. Hurry	我^3355FF1 個 Shining Shell^000000。快點
+^3355FF1 Stinky Scale^000000. Easy, right?	^3355FF1 個 Stinky Scale^000000。很簡單吧？
+Scale can be used to	Scale 可以用來
+to come back here with	帶著它回到這裡
+^3355FF1 Shining Scale^000000. There's	^3355FF1 個 Shining Scale^000000。有
+no way to work around it...	沒有辦法繞過它……
+^3355FFZaka completes	^3355FFZaka 完成了
+Book of the Lamb.^000000	Book of the Lamb。^000000
+I can finally see this	我終於能看到這個
+order some wine first.	先點些酒吧。
+inspection process!	檢查過程了！
+^3355FFToy factory manager Titicupe begins to jump around and emit screams of unbridled ecstacy. At this point, it's not difficult to doubt his sanity, as well as his genius.	^3355FF玩具工廠經理 Titicupe 開始蹦蹦跳跳，發出難以抑制的狂喜尖叫。此時，很難不讓人懷疑他的理智，以及他的天才。
+you still have legs...	你還有腿……
+adventurers, so...	冒險者們，所以……
+himself off and began to	他整理好自己，開始
+carefully pile the books.^000000	小心地把書堆好。^000000
+been handed down orally...	一直口耳相傳……
+You can find ^3131FFFather Bamph^000000	你可以找到^3131FF Father Bamph^000000
+in ^3131FFProntera Church^000000. When you 	在^3131FF Prontera 教會^000000。當你
+suffer from the curse placed	承受被施加的詛咒
+To this day...	直到今天……
+^FF0000Every first prince of	^FF0000每一位第一王子
+at a young age^000000. That is	在年幼時^000000。這就是
+appeared hopeless, King	看似毫無希望，國王
+to remove this curse. In the end, ^3131FFBonnie Imbullea^000000 was chosen to	來解除這個詛咒。最後，^3131FFBonnie Imbullea^000000 被選中去
+in the secret ceremonial grounds. 	在祕密的儀式場地中。
+grounds. Don't forget that we	場地。別忘了我們
+need^3131FF 1 Yellow Gemstone^000000 and ^3131FF1 Green Potion^000000 to test for poison.	需要^3131FF 1 個 Yellow Gemstone^000000 和 ^3131FF1 個 Green Potion^000000 來檢驗是否有毒。
+examine the third prince.	檢查第三王子。
+Do you have a ^3131FFYellow	你有 ^3131FFYellow
+Gemstone^000000 and ^3131FFGreen Potion^000000	Gemstone^000000 和 ^3131FFGreen Potion^000000 嗎
+the curse took the life of	詛咒奪走了生命
+^3355FFBeneath one of the	^3355FF在其中一隻
+notice a dark mark. Upon	注意到一個黑色印記。掀起
+pulling up the sleeve, you	袖子後，你
+the scales of a serpent.^000000	看到了蛇的鱗片。^000000
+^3355FFYou poured a little bit	^3355FF你倒了一點
+You waited a while, but there was no reaction from the solution.^000000	你等了一會兒，但溶液沒有任何反應。^000000
+to exorcise this powerful	驅除這個強大的
+^3355FFYou examine the body of	^3355FF你檢查了
+marks on the first prince.^000000	第一王子身上的印記。^000000
+How did we overlook this?	我們怎麼會忽略了這一點？
+^3355FFYou poured a little of the	^3355FF你倒了一點用
+solution made from Green	Green 製成的溶液
+^3355FFYou and Father Bamph	^3355FF你和 Father Bamph
+on the second prince's skin.^000000	在第二王子的皮膚上。^000000
+now on.	從現在起。
+personally.	親自。
+the south beach.	南邊的海灘。
+talking at the next table	隔壁桌正在談論
+while you're waiting.^000000	趁你等待的時候。^000000
+those ^32CD32smugglers coming from	那些從^32CD32南方
+the south^000000 a few months ago.	而來的走私客^000000，大約在幾個月前。
+For now, you'd better talk	現在，你最好去找
+to High Priest Zhed.^000000	High Priest Zhed 談談。^000000
+from High Priest Zhed.	來自 High Priest Zhed。
+^3355FFNiren angrily grabbed the	^3355FFNiren 憤怒地抓住了
+softened as she slowly scanned	她慢慢地掃視，神情
+what Zhed had to tell her.^000000	緩和下來，聽 Zhed 要對她說的話。^000000
+grass. A few ^32CD32animal corpses^3355FF	草地。幾具^32CD32動物屍體^3355FF
+the jackpot. Huh?	中大獎了。嗯？
+head as you fall into	頭，當你陷入
+then come back safe, %s.	然後平安回來，%s。
+I don't like being near people!	我不喜歡靠近人群！
+^3355FFHigh Priest Zhed and High	^3355FFHigh Priest Zhed 和 High
+They seem worried about	他們似乎很擔心
+what will happen...^000000	將會發生什麼事……^000000
+You came... Thank you...	你來了……謝謝你……
+^3355FFThe pope faintly smiled	^3355FF教宗微微一笑
+at High Priest Zhed, glad	看向 High Priest Zhed，很高興
+to finally see him again.^000000	終於能再見到他。^000000
+well be shocked...	一定會很震驚的……
+^3355FFHigh Priest Zhed explained	^3355FF大祭司 Zhed 解釋了
+split between the moderates	溫和派與強硬派祭司之間的
+and hard liners among the	分裂，
+priests, the corruption...^000000	以及腐敗的情況……^000000
+^3355FFHe also explained the role	^3355FF他還說明了
+Rekenber Corporation, and	Rekenber 公司的角色，以及
+the hard liner priests grab	強硬派祭司們如何在 Thor Volcano
+for power at Thor Volcano.^000000	爭奪權力。^000000
+^3355FFThe pope stared at	^3355FF教皇一邊聽他說話，
+shock as he spoke.^000000	一邊震驚地凝視著他。^000000
+again. When you are ready,	再來一次。當你準備好時，
+fix the Mystic Dryer de	就去修理 Mystic Dryer de
+Elegance? That's expected:	Elegance？這也難怪：
+I didn't really design it for the^FFFFFF ^000000 common user in mind. Well,	我設計它的時候，並沒有考慮到^FFFFFF ^000000 一般使用者。嗯，
+why don't you try it again?	要不要再試一次？
+Ah, I underestimated you.	啊，我小看你了。
+You really repaired the	你真的把
+Mystic Dryer de Elegance~	Mystic Dryer de Elegance 修好了~
+This is a testament to my	這證明了我
+incredible teaching prowess.	出色的教學能力。
+Congratulations are in order!	值得恭喜！
+Now all you have to do	現在你只需要
+is insert the damaged	放入損壞的
+document and press the	文件，然後按下
+switch. Simple, yes?	開關。很簡單吧？
+Well, I'm afraid my	嗯，恐怕我對你
+usefulness to you has	已經沒有
+been all used up. Ah,	任何用處了。啊，
+but I'll make sure to	不過如果我需要
+contact you if I need	你的協助，
+your kind of help. Farewell~	我會聯絡你的。再見~
+Ah, hello! How have	啊，你好！最近
+you been? Are you in need	過得如何？你需要
+of my artistic inventions?	我的藝術發明嗎？
+Or did you just miss me?	還是你只是想我了？
+Wh-what are you doing?	你、你在做什麼？
+D-don't sully my wonderful	別、別用你那雙
+masterpieces with your	粗俗的手
+uncultured hands!	弄髒我的傑作！
+Can't you see that the	你看不出來
+machine won't work without	沒有材料的話
+the materials? Even a simple	機器是不會動的嗎？連小孩
+child should understand that!	都應該明白這點！
+^3355FFThis must be Dorian's	^3355FF這一定就是 Dorian 的
+Mystic Dryer de Elegance.	Mystic Dryer de Elegance。
+What do you want to do?^000000	你想做什麼？^000000
+Check the Machine	檢查機器
+Replace the Engine	更換引擎
+Tighten the Screw	鎖緊螺絲
+Press a Switch	按下開關
+^3355FFThere's no power	^3355FF這台龐然大物
+in this behemoth	般的機器
+of a machine.^000000	沒有任何動力。^000000
+^3355FFYou replace the rough	^3355FF你把紅寶石引擎中
+ruby in the ruby engine	的粗糙紅寶石
+with a new rough ruby.	換成了新的粗糙紅寶石。
+It clicks into place	它喀的一聲
+inside the engine core.^000000	卡進了引擎核心。^000000
+^3355FFThe ruby in the	^3355FF引擎中的
+engine has already	紅寶石
+been replaced.^000000	已經更換過了。^000000
+^3355FFYou probably need	^3355FF你大概需要
+to replace the ruby	先更換引擎中的
+in the engine first.^000000	紅寶石。^000000
+^0000FF*Click*^000000	^0000FF*喀*^000000
+^3355FF*KrrICK-ICK-ICK-KOOM*^000000	^3355FF*KrrICK-ICK-ICK-KOOM*^000000
+^3355FFYou tightened the	^3355FF你把螺絲
+screw too tightly!	鎖得太緊了！
+The joint is broken...	接合處壞掉了……
+You should go back	你應該回去
+to Dorian for help.^000000	找 Dorian 幫忙。^000000
+^3355FFSomething must have	^3355FF一定是哪裡
+gone wrong. You'd be	出錯了。你最好
+better off starting	從頭
+from the beginning...^000000	開始……^000000
+^3355FFYou need to replace	^3355FF在碰這些開關之前，
+the engine's ruby and	你需要更換引擎的紅寶石，
+tighten the main screw	並鎖緊
+before you mess with	主螺絲。
+these switches.^000000	^000000
+^3355FFYou need to tighten	^3355FF你需要先鎖緊
+the scren before you can	螺絲，才能
+start the engine safely.	安全地啟動引擎。
+^3355FFThe Mystic Dryer de	^3355FFMystic Dryer de
+Elegance started with	Elegance 發出巨大的嗡嗡聲
+a mighty buzz, and the	而啟動，
+sound lowers to a calm	穩定後聲音
+hum as it stabilizes.	逐漸轉為平穩的低鳴。
+It looks like you fixed it!^000000	看來你修好了！^000000
+^3355FFYou should tell Dorian	^3355FF你應該先告訴 Dorian，
+first so that you can	這樣才能
+use this machine.^000000	使用這台機器。^000000
+^3355FFThe machine is	^3355FF機器正在
+vibrating weakly.	微弱地震動。
+Which switch do	你想按下
+you want to press?^000000	哪一個開關？^000000
+^3355FF*Buzzz Buzzz*^000000	^3355FF*嗡嗡 嗡嗡*^000000
+^3355FFThe machine is vibrating	^3355FF機器正在震動，
+a little bit more strongly.	而且稍微強烈了一點。
+Which switch will	你現在要
+you try now?^000000	試哪一個開關呢？^000000
+^3355FF*Purrr Purr*^000000	^3355FF*嗚嚕嚕 嗚嚕*^000000
+^3355FF*Bzzz Bzzz*	^3355FF*嗡嗡 嗡嗡*
+*Bzzz Bzzz*	*嗡嗡 嗡嗡*
+The machine's vibrations	機器的震動
+are a bit more stable now.	現在比較穩定了。
+Which switch will you try?^000000	你要試哪一個開關呢？^000000
+^3355FF*Bzzzz Bzzzz*^000000	^3355FF*嗡嗡嗡 嗡嗡嗡*^000000
+^3355FF*Pzzzz Pzzz*	^3355FF*啪滋滋 啪滋滋*
+*Pzzzz Pzzz*	*啪滋滋 啪滋滋*
+The machine is vibrating	機器現在
+fairly strongly now. Which	震動得相當強烈。
+switch will you try?^000000	你要試哪一個開關呢？^000000
+^3355FFPzzzzz Pzzzz*^000000	^3355FF啪滋滋滋 啪滋滋*^000000
+It sounds like you're	聽起來你好像
+done fixing my Mystic	已經修好我的 Mystic 了。
+Why don't you come	要不要回來一趟，
+back so I can explain	讓我說明
+how you can use it?	該怎麼使用它呢？
+^3355FFYou lift the main	^3355FF你拉起主要的
+operational switch,	操作開關，
+turning on a light and	燈亮了起來，
+opening a convenient	並打開了一個方便的
+slot. You insert the	插槽。你把
+wet bond of debt.^000000	濕潤的債券放了進去。^000000
+^3355FFThe engine's pistons	^3355FF引擎的活塞
+and cylinders churn	與汽缸發出熱鬧的
+with a lively din, and	轟鳴聲，
+when the heater stops,	加熱器停止後，
+the slot reopens.^000000	插槽再次開啟。^000000
+So this is the original	所以這就是 Muff
+bond of debt that Muff	弄丟的原版債券嗎？
+lost? It looks... Perfect!	看起來……完美無缺！
+You already used this	你已經用這台機器
+machine to restore the	修復過
+bond of debt. There's no	債券了。不需要
+need to mess around	再繼續
+with it any longer.	擺弄它了。
+Don't you dare lay	你可別敢
+a hand on my precious	碰我珍貴的
+masterpiece inventions! 	傑作發明！ 
+stuff with you. Dump it	東西帶在身上。放進
+in Kafra Storge, sell it,	Kafra 倉庫、賣掉、
+drop it, whatever, before	丟掉都行，總之
+you come talk to me, okay?	在來找我說話之前處理好，好嗎？
+Four Cursed Jewels?	四大詛咒寶石？
+I hear that one of them,	我聽說其中一顆，
+the Diamond of Destruction,	毀滅之鑽，
+just appeared recently.	最近才剛出現。
+What I'd do to find it...	我真想找到它啊……
+Don't be too suprised.	不要太驚訝。
+I've heard of you here	我在這裡到處
+and there. Heh heh~!	都聽過你的事。嘿嘿~！
+What'd you hear?	你聽說了什麼？
+I wanted to ask you about	我想問你
+the Four Cursed Jewels.	關於四大詛咒寶石的事。
+All the merchants in the	這一帶的
+area are talking about them.	商人都在談論它們。
+Anyway, I was able to obtain	總之，我成功取得了
+the Diamond of Destruction!	毀滅之鑽！
+(^666666Hmm... He might	（^666666嗯……他可能
+be talking about that	是在說 Muff 當作債務抵押
+jewel Muff gave to Belder	交給 Belder 的
+as collateral for his debt.^000000)	那顆寶石。^000000）
+I paid a hefty sum for it,	我花了一大筆錢買下它，
+but then I lost it after	結果幾天後
+just a few days. I kept it	就弄丟了。我明明把它
+under high security, but	放在嚴密的保全之下，
+that didn't stop the thief...	卻還是擋不住小偷……
+It's a risky job, but	這是份危險的工作，
+I want to employ you to	但我想僱用你
+find where my diamond went.	去查出我的鑽石下落。
+It'd be best if you could get	最好是你能把它
+it back, but I can understand	找回來，不過如果辦不到
+if you can't. You up for it?	我也能理解。你願意嗎？
+Sure, I'll help you.	當然，我會幫你。
+Great! I knew it was	太好了！我就知道
+a good idea to find you.	找你是個好主意。
+The thief didn't leave any	小偷沒有留下任何
+clues, but he should have	線索，不過他
+some problems selling the gem.	要賣出這顆寶石應該會有困難。
+It's one of a kind, you know.	畢竟它是獨一無二的。
+Visiting the large	先去拜訪
+jewelry shops in the	大型珠寶店
+would be a good start.	會是個好的開始。
+Their merchants know the	那裡的商人
+most about those jewels.	最了解這些寶石。
+The thief will also have	小偷還必須
+to sell the jewel to a jeweler	把寶石賣給付得起
+that can afford astronomical	天價的珠寶商。
+prices. There are three big	你應該查看三個
+locations you should check.	主要的地點。
+Well, I'll be right	好了，我會
+here. I hope you come	在這裡等著。希望你
+back with some good news.	帶回好消息。
+Really? I went through	真的嗎？我費了
+a lot of trouble to find	好大一番功夫才找到
+you, but... I understand.	你，但是……我明白了。
+If you have a change of	如果你改變了
+heart, I'll be willing to	心意，我願意
+hire you for your expertise.	聘請你，借重你的專業。
+So it's true...	原來是真的……
+People say you're	人們說你
+just a Novice, but	只是個 Novice，但
+you still help them	你還是會幫他們
+out with their problems.	解決各種問題。
+I've got a few buddies	我在 Swordman 協會
+in the Swordman Association.	有幾個朋友。
+They dropped your name when	我說我正在找
+I mentioned I was looking	聰明又強壯的人時，
+for someone smart and strong.	他們就提到了你的名字。
+discounted price of just	優惠價，只要
+nothing compared to what	根本不算什麼，跟
+you can gank. ^666666*Ahem*^000000	你能搶到的相比。^666666*咳哼*^000000
+the case here, is it?	這裡的情況，對吧？
+him. I wonder how he's	他。不知道他
+been doing lately...	最近過得好不好……
+Oh, hello	喔，你好
+Um, was there	嗯，有什麼
+something you wanted?	事想找我嗎？
+Rogue Guild's Decoding Request	Rogue 公會的解碼委託
+Ah, Marybell sent you?	啊，是 Marybell 派你來的嗎？
+I see. I've been struggling	這樣啊。我一直在努力
+trying to decrypt this letter.	破解這封信。
+Did you want to take a look?	你想看看嗎？
+This looks like a piece	這看起來像一張
+of blank paper, but if you	空白的紙，但只要
+add just the right amount	加上恰到好處的
+of heat and light, you can	熱度與光線，就能
+read its contents. This is	讀出內容。這是
+some powerful encryption!	相當強大的加密！
+So far, I've only decrypted	到目前為止，我只破解了
+just a portion of the letter's	信中的一小部分
+content. Unfortunately, I ran	內容。可惜我
+out of the materials I need to	用光了測量所需的材料，
+measure how much light and heat	無法得知要用多少光和熱
+I need to unlock this message.	才能解開這則訊息。
+I'm pretty swamped over	我這裡忙得不可開交，
+here, but if you're working	不過既然你是在為
+for Marybell, I don't think	Marybell 做事，想必
+you'd mind doing a favor	你不介意幫我
+for me. Would you gather	一個忙。你能幫我
+the materials I need?	收集我需要的材料嗎？
+So did you bring the	那麼，你帶來了
+things I need to measure	我測量所需的
+how much light and heat	東西了嗎？我要用它們
+I need to reveal the rest	算出需要多少光和熱，
+of this secret Z Gang letter?	才能顯現這封 Z Gang 密信的其餘部分。
+Oh, good. Thanks a lot.	喔，太好了。真是謝謝你。
+Now I should do my part,	現在輪到我了，
+and decrypt the rest of	來破解這封信的
+this letter. Mm... Just	其餘部分。嗯……
+give me a second to	請給我一點時間，
+make some adjustments...	讓我調整一下……
+Oh, what? This language...	喔，什麼？這種語言……
+It's ancient! Aegye hasn't	這是古代語言！Aegye 已經
+been used in... centuries.	有好幾個世紀沒人使用了。
+I've seen Aegye used in the	我以前在《Book of Forbidden Mystery》
+Book of Forbidden Mystery	被偷走之前，
+before it was stolen.	看過 Aegye 的用法。
+There's a legend about	傳說有一個古代文明，
+an ancient civilization that	為我們現代社會
+set the foundation for our	奠定了基礎。
+modern society. The Aegye	Aegye 語言
+language was considered	曾被視為
+a subcultural phenomenon.	一種次文化現象。
+Aegye was popular among	Aegye 在孩子們
+children and rebellious	和叛逆的青少年之間很流行，
+teens, but was considered	但在成為主流之前
+vulgar until it entered the	一直被認為很粗俗。
+mainstream. Then, somehow... 	然後，不知怎麼地……
+Aegye destroyed that	Aegye 一旦普及，
+ancient people's lingual	就摧毀了那個古代民族的
+system and civilization	語言系統
+once it was popularized.	與文明。
+That is why there is strong	這就是為什麼今天
+Aegye censorship today.	對 Aegye 的審查如此嚴格。
+In fact, the existence	事實上，Aegye 的存在
+of Aegye is supposed to	本來應該是
+be a huge secret. That	天大的祕密。那種
+language is responsible	語言要為
+for one of the greatest	有史以來最大的
+disasters of all time.	災難之一負責。
+So what's the letter say?	那麼，信上寫了什麼？
+Mm... Let me check...	嗯……讓我看看……
+My knowledge in Aegye	我對 Aegye 的了解
+is very limited, so...	非常有限，所以……
+That's the nature	這就是
+of Aegye: it is chaotic,	Aegye 的特性：混亂無序，
+and barely legible!	而且幾乎無法辨讀！
+Regardless, this letter	無論如何，這封信
+is invaluable as research	對我的研究來說
+material for my studies.	是無價的資料。
+It will be enough	只要你把訊息
+for Marybell if you	一字不漏地轉達給
+deliver the message to	Marybell，
+her verbatim. Listen	她就會滿意了。聽好了
+to me carefully, and	仔細聽我說，而且
+maybe write this down.	也許該把這個記下來。
+I'm sure Marybell is	我相信 Marybell 正
+waiting to learn the	等著想知道
+whereabouts of the Z Gang,	Z Gang 的下落，
+and this letter might have	而這封信也許藏有
+a clue. Oh, and remember...	線索。喔，還有，記得……
+Please tell Marybell	請把
+the contents of the	Z Gang 那封信的
+Z Gang's letter so that	內容告訴 Marybell，
+I can keep the original	好讓我能保留原件
+document for research purposes.	作為研究之用。
+Encryption is the art of	加密是一門把真相
+hiding truth in layers of	隱藏在層層祕密中的
+secrecy. My specialty is	藝術。我的專長是
+in unraveling the truth	透過破解加密
+by breaking encryption.	來揭開真相。
+This slab is speaking	這塊石板正在對
+to me! I... I think. Now	我說話！我……我想是吧。
+where have I heard	我以前在哪裡
+talking like this before?	聽過這樣的說話方式呢？
+Oh, right! This is that	喔，對了！這就是
+trashy language, Aegye,	Gooho Ahn 跟我提過的
+that Gooho Ahn told me	那種低劣的語言，Aegye。
+about. It still sounds	對我來說，它聽起來
+like... A poor excuse	還是……一種拙劣的
+for language to me.	語言。
+I should talk to it. Um...	我該跟它說說話。嗯……
+Etner n2d sspawrod.^000000	Etner n2d sspawrod.^000000
+Whoa! It's saying	哇！它說的
+something different now!	話變得不一樣了！
+I must be doing alright.	我一定做得不錯。
+Now what do I say?	接下來該說什麼？
+Etner r3d sspawrod.^000000	Etner r3d sspawrod.^000000
+Heh! I'm on the right	嘿！我走對
+track. Now what do I say?	路了。接下來該說什麼？
+Um... Now what...?	嗯……接下來要……？
+Waaaah! Waaah!	哇啊啊！哇啊！
+What th--?! What's	什、什麼--？！
+happening?! I'm being	怎麼回事？！我被
+sucked away somewhere!	吸到某個地方去了！
+Hm? Did I do something	嗯？是我做錯了什麼嗎？
+wrong? It just stopped	它突然
+working all of a sudden.	就停止運作了。
+^FF0000Rrsoy, rrsoy.	^FF0000Rrsoy, rrsoy.
+Ai cn'at elt yoo ni ofr nwo. Plzea ecmo ckba tela.^000000	Ai cn'at elt yoo ni ofr nwo. Plzea ecmo ckba tela.^000000
+I think I should	我想我應該
+try this again.	再試一次。
+This slab looks pretty	這塊石板看起來
+strange. Is it making	很奇怪。它是不是在發出
+noises? Hmm... Maybe this	聲音？嗯……說不定這
+is a clue to the Z Gang!	是 Z Gang 的線索！
+I'll come back later	我晚點再回來
+to investigate this~	調查這個~
+This used to be	這裡以前是
+where the Z Gang	Z Gang
+would hide out.	的藏身處。
+Good riddance! 	終於擺脫他們了！ 
+This is a peculiar	這是一塊奇特的
+looking slab. It sounds	石板。聽起來
+like... What are those	像是……那些是什麼
+noises? Huh. Weird.	聲音？咦。真奇怪。
+It's like it's just	感覺就像它只是
+talking gibberish.	在胡言亂語。
+^FF0000*Creak Creak*^000000	^FF0000*嘎吱 嘎吱*^000000
+Did I just...	我剛剛是不是……
+Hear something	聽到了什麼
+it? Let me go baaaack~!	……讓我回去啦啊啊~！
+You cowardly Z Gang!	你們這些膽小的 Z Gang！
+Come out and surrender!	快出來投降！
+I've defeated your monster	我已經打敗
+soldiers already!	你們的怪物士兵了！
+This is our greatest	這是我們有史以來
+crisis ever! I don't	最大的危機！我
+know what to do, meow!	不知道該怎麼辦，喵！
+The Z Gang's not going	Z Gang 還不會
+to surrender yet! Come	投降！出來吧，
+forth, my loyal servants	我忠誠的黑暗
+of the darkness!	僕從們！
+No-no-no-meow!	不-不-不要喵！
+Not that button!	不要按那個按鈕！
+Huh? Why...?	咦？為什麼……？
+You mess with the	你敢惹
+Z Gang, you--wait.	Z Gang，你--等等。
+Let's just do this later.	我們晚點再來吧。
+You know, when you're carrying	你知道的，等你身上帶的
+fewer items with you. Then,	道具少一點的時候。
+we can rumble in peace.	這樣我們才能安心大幹一場。
+too much stuff. You'd	東西太多了。你最好
+better put some of your	先把一些
+items away first in Kafra	道具存到 Kafra
+Storage or something.	倉庫之類的地方。
+Argh...! What'd 	啊……！你做了
+you do, Louis?	什麼，Louis？
+many items: get rid of	道具太多了：把多餘的
+your extra stuff, put it in	東西處理掉，存進
+Kafra Storage, sell it, or	Kafra 倉庫、賣掉，
+whatever, before coming back.	或隨便怎麼處理，再回來。
+H-hello? Would you help me?	你、你好？你能幫幫我嗎？
+You'd be saving this poor man's	你這是在救這個可憐人的
+life if you would just do me	如果你願意幫我這個忙，
+this favor. Please...	我會感激一輩子。拜託……
+Okay, what can I do to help?	好吧，我能幫上什麼忙？
+It feels so good to talk to	終於有人願意跟我說話了，
+someone after being ignored	被人無視了這麼久，
+all this time! I might appear to	真是太好了！我看起來也許像
+be a beggar, but I'm actually a	個乞丐，但其實我是來自
+treasure hunter from Prontera.	Prontera 的寶藏獵人。
+Umm... So?	嗯……所以呢？
+I was so sure I could find	剛開始的時候，我很確定
+the treasure here in Morroc	能在 Morroc 找到寶藏……
+when I first started... I did	我做了所有的調查
+all my research and prep work.	和準備工作。
+But after hiring teams of other	但在僱用了好幾組其他
+hunters and researchers...	獵人和研究人員之後……
+I've spent my entire fortune,	我花光了所有的財產，
+and I'm still not any closer	卻還是離寶藏
+to finding that treasure.	一點也沒有更近。
+just in the northern part of^FFFFFF ^000000 this town. It can't be that hard.	就在這個城鎮的北邊^FFFFFF ^000000。應該沒那麼難。
+I did. Still, I've got a pretty^FFFFFF ^000000 good feeling that you'll find it.	我找過了。不過，我有一種很^FFFFFF ^000000好的預感，你一定會找到的。
+the warrior you keep talking	你一直提到的那位戰士
+Ah, it's over here.	啊，在這邊。
+''^666666When the chief and his	「^666666當酋長和他的
+half conscious, but living.^000000''	半昏迷，但還活著。^000000」
+be some peace and quiet	有一點平靜與安寧
+got trouble reading!	讀不懂就麻煩了！
+gotta do is bring Alcohol~	你要做的就是帶來 Alcohol~
+up for it some with my saavy.	靠我的聰明才智來彌補一些。
+acknowledge my instructions.	承認我的指示。
+help? Then bring me...	幫忙嗎？那就帶給我……
+...^FF000020 Jellopy^000000.	……^FF000020 個 Jellopy^000000。
+you tell I'm dealin'	你看得出我在做什麼
+for baby faced guys like you!	適合像你這種娃娃臉的傢伙！
+on the ground.^000000	在地上。^000000
+on the ground. They	在地上。它們
+but they're all mixed up.^000000	但全都混在一起了。^000000
+^3355FFWhile you are	^3355FF當你
+with a clink. You decide	發出一聲清脆的響聲。你決定
+to keep this ^000000Red Key^3355FF.^000000	保留這把 ^000000Red Key^3355FF。^000000
+budge. If it's too hard	動也不動。如果太難
+something hidden behind it.^000000	後面藏著什麼東西。^000000
+hard to move with just	光靠蠻力
+brute strength alone.^000000	很難移動。^000000
+it under the picture	在畫的下方
+pry the picture off the wall.^000000	把畫從牆上撬下來。^000000
+^3355FFBehind the picture, you	^3355FF在畫的後面，你
+find that the following	發現寫著以下的
+numbers are written:^000000	數字：^000000
+were written behind the	寫在
+these numbers must have	這些數字一定
+some kind of importance.^000000	有某種重要性。^000000
+^3355FFThere is a picture	^3355FF這裡有一幅畫
+Look beneath picture.	看看畫的下面。
+^3355FFThere are some	^3355FF有一些
+picture, but now there is	畫，但現在
+no need to memorize them.^000000	不需要背下來了。^000000
+^3355FFThe drawer here	^3355FF這裡的抽屜
+but it's locked and	但是上了鎖，
+you can't open it.^000000	你打不開。^000000
+in which you found the	你在其中找到了
+^000000Jackknife^3355FF. It is now empty	^000000Jackknife^3355FF。現在它是空的
+You now possess the ^000000Cube^3355FF	你現在擁有 ^000000Cube^3355FF
+that was under the bed.^000000	就在床底下。^000000
+the experiment tube to open	實驗管打開
+and reveal an ^000000Oval^3355FF which you	露出一個 ^000000Oval^3355FF，你
+you choose to take with you.^000000	選擇帶在身上。^000000
+you notice an artificial	你注意到一個人工的
+^3355FFThere is a narrow,	^3355FF有一個狹窄的、
+rectangular card slot	長方形的卡片插槽
+in front of the tube.^000000	就在管子前面。^000000
+ground splits open, revealing	地面裂開，露出
+an underground staircase.^000000	一道通往地下的階梯。^000000
+Go downstairs	走下樓梯
+^3355FFYou walk down	^3355FF你沿著
+the long flight	長長的
+of winding stairs...^000000	螺旋階梯往下走……^000000
+^3355FF..............	^3355FF..............
+Nothing happened.^000000	什麼也沒發生。^000000
+Cube Hole	Cube Hole
+^3355FFYou insert the Oval	^3355FF你把 Oval 放入
+into the Oval shaped	橢圓形的
+hole where it fits perfectly.^000000	洞中，剛好完美吻合。^000000
+^3355FFThe Oval shaped hole	^3355FF橢圓形的洞
+Besides, it's not you have	況且，你也沒有
+any Ovals to spare, anyway.^000000	多餘的 Oval 可用。^000000
+^3355FFYou insert the Cube	^3355FF你放入了 Cube
+Your formal Kindergarten	你受過的正規幼稚園
+training is finally justified.^000000	訓練終於派上用場了。^000000
+^3355FFYou already placed	^3355FF你已經放置了
+but that would just be	但那樣只是
+a total waste of time.^000000	完全浪費時間。^000000
+^3355FFFortunately, the	^3355FF幸好，
+The Polygon fits perfectly,	Polygon 完美吻合，
+almost as if it were destiny.^000000	彷彿是命中注定。^000000
+^3355FFThe Polygon is already	^3355FFPolygon 已經
+Trust that this is as much	請相信，這個 Polygon 能為你做的
+as this Polygon can do for you.^000000	就只有這麼多了。^000000
+are now filled with the	現在已被
+objects you've inserted.^000000	你放入的物品填滿。^000000
+Open the box.	打開箱子。
+^3355FFYou open the box	^3355FF你打開了箱子
+You pocket this ^000000Laboratory	你將這張^000000 Laboratory
+Permit^3355FF, knowing that you	Permit^3355FF收進口袋，因為你知道
+will be needing it later.	之後會需要用到它。
+^3355FFYou find the open box	^3355FF你發現了一個打開的箱子
+once upon a time, its	從前，它的
+mysteries were a challenge.^000000	奧祕曾是一項挑戰。^000000
+^3355FFYou've come upon a	^3355FF你來到了一扇
+door that leads outside.^000000	通往外面的門前。^000000
+^3355FFYou found a passage that	^3355FF你發現了一條通道，
+but you get the feeling that	但你有種感覺，
+you shouldn't enter it for now.^000000	現在還是不要進去比較好。^000000
+just seem to be kind of new	似乎都還算新
+^3355FFDigotz has passed	^3355FFDigotz 已經
+away, but the look on	過世了，但他臉上的
+his face seems very	表情看起來
+peaceful and content.^000000	十分平靜而滿足。^000000
+^3355FFDigotz is seriously	^3355FFDigotz 身受
+injured from a wound	重傷，傷口
+embedded in his belly.^000000	深深嵌在他的腹部。^000000
+a regular Kid Pegasus~	一隻普通的 Kid Pegasus~
+Benkaistein even write that?!	Benkaistein 居然連這個也寫了？！
+and please take care of	還請多多照顧
+^3355FFPerhaps it would	^3355FF或許最好
+be best if you help	還是幫助他
+he is searching for.^000000	尋找他要找的東西。^000000
+Oh, how could I lose something	噢，我怎麼會弄丟
+^3355FFUpon briefly glancing at	^3355FF稍微看了一下
+this student's belongings,	這名學生的物品，
+mentioned by Maku and Digotz!^000000	就是 Maku 和 Digotz 提到的！^000000
+your voice down?	你小聲一點嗎？
+^3355FFThis student seems to	^3355FF這名學生似乎
+be dilligently conducting	正在認真地
+intensive research on some	進行某項深入的
+it would be best to leave him	最好還是別打擾他，
+alone so that he can study.^000000	讓他安靜讀書。^000000
+^3355FFThere's nothing	^3355FF這裡沒有
+really need anymore.^000000	真正需要的東西了。^000000
+^3355FFThis book is labeled,	^3355FF這本書的標籤寫著：
+''Benkaistein's Journal	「Benkaistein 的日誌
+what Benkaistein was trying	Benkaistein 想要
+bring this and show it to him.^000000	把這個帶去給他看。^000000
+^3355FFThere's nothing of	^3355FF目前這裡
+over here for now.^000000	沒有什麼東西。^000000
+please let me see her...!	請讓我見她一面……！
+^3355FF*Clink*^000000	^3355FF*叮噹*^000000
+worth picking up.	值得撿起來的。
+^3131FFYou pick up an old	^3131FF你撿起了一個舊的
+you can't open its clasp to see	你無法打開它的扣環，看看
+what this pendant contains.^000000	這個墜飾裡裝著什麼。^000000
+we have such proactive	我們有這麼積極的
+Please visit the Help Desk	請前往服務台
+^3131FFThere's no trace of	^3131FF這裡沒有任何
+files remain here in the lab.^000000	檔案留在實驗室裡。^000000
+^3355FFEven if it wasn't	^3355FF即使不是
+as if he had something to hide... ^000000	好像他有什麼事要隱瞞……^000000
+reports about disappearances	有關失蹤事件的報告
+of people from the ^FF0000eastside	來自^FF0000東區
+slums^000000. We believe they are	貧民窟^000000的人們。我們相信他們是
+because of his position, you can only see him during certain hours.	因為他的職位，你只能在特定時間見到他。
+I present %s.	我獻上 %s。
+A Mister %s	%s 先生
+It's true that companies	的確，有些公司
+here too. Go and talk to	也在這裡。去再找
+^3355FFGhalstein^000000 again. It's time	^3355FFGhalstein^000000 談談吧。是時候
+clear until this is all over.	一直到這一切結束。
+a blind eye and provide just	睜一隻眼閉一隻眼，還提供
+anyone with ^FF0000hi-tech weapons	任何人^FF0000高科技武器
+and guardians^000000? It's like you're	和守衛^000000嗎？這就像你在
+for us! Alright, let me tell you about your first real job. As	為了我們！好吧，讓我告訴你你的第一份正式工作。一如
+always: ^FF0000keep it on the down-low^000000.	往常：^FF0000要低調行事^000000。
+the domestic ones, and meet	國內的那些，然後在裡面見
+a man named ^FF0000Lyozien^000000 inside.	一位名叫^FF0000Lyozien^000000的男子。
+I doubt whether he cares about	我懷疑他是否在乎
+his father! I told that lazy kid^FFFFFF ^000000 to hurry and bring me my meds...	他父親！我叫那個懶小子^FFFFFF ^000000趕快把我的藥拿來……
+his no good hoodlum friends!	他那些不成材的混混朋友！
+Argh! The pain is getting worse!^FFFFFF ^000000 I... I need my medication!	啊！疼痛越來越嚴重了！^FFFFFF ^000000我……我需要我的藥！
+able to get my prescription	能拿到我的處方
+refilled, that's all. ^333333*Haaak*	重新開藥，就這樣。^333333*哈啊*
+*Cough-cough-cooooooough!*^000000	*咳咳咳咳咳——！*^000000
+you'll be alright?	你會沒事的吧？
+^333333*Haaaak* *Reeetch*^000000	^333333*哈啊* *嘔*^000000
+^333333*Reeeeetch*	^333333*嘔嘔嘔*
+*Hhhh, Hhhhh, Hhhh*	*哈……哈啊……哈……*
+*Haaaaack* *Retch*^000000	*哈啊啊* *嘔*^000000
+I better call it a day...	我還是早點收工吧……
+Please ask my ^333333*Cough*^000000	請幫我告訴我的^333333*咳*^000000
+wife Siria in my home in	妻子 Siria，我家在
+^333333*Reeetch*^000000 Hugel for m-my	^333333*嘔*^000000 Hugel，幫我拿、拿
+medicine. Th-thank you...	藥。謝、謝謝你……
+^333333*Haaaaack* *Hhh, haaaack*^000000	^333333*哈啊啊……*　*呼、呼啊……*^000000
+him medicine from Siria	他，從 Siria 那裡拿來的藥
+^3355FFYou administer the	^3355FF你讓他服下了
+who slowly regains	慢慢恢復
+consciousness.^000000	意識的人。^000000
+^333333*Cough, cough*^000000	^333333*咳、咳*^000000
+to her, I... I won't forgive	如果她出了事，我……我不會原諒
+now. ^333333*Sob*^000000 Please, please...	現在。^333333*嗚嗚*^000000 拜託，拜託你……
+we started our professional	我們開始職業
+careers, we both decided to work^FFFFFF ^000000 for the Rekenber Corporation.	生涯後，我們兩個都決定到^FFFFFF ^000000 Rekenber Corporation 工作。
+curious, but I didn't listen.	很好奇，但我沒有聽。
+Ever since then, I went to his^FFFFFF ^000000 office as often as I could, making	從那之後，我就盡可能常去他的^FFFFFF ^000000 辦公室，
+that night, but I braved the	那天晚上，但我還是冒險
+I right? Okay, just give me	我說得沒錯吧？好，就請給我
+a moment. While you're waiting,^FFFFFF ^000000 go ahead and relax, look around...	一點時間。在你等待的時候，^FFFFFF ^000000 請放鬆一下，到處看看吧……
+^3355FFMakkie sifted the powder	^3355FFMakkie 把粉末篩好，
+and Morriphen wearing white	和穿著白色
+lab coats on the table.^000000	實驗袍的 Morriphen 放在桌上。^000000
+up at our current jobs.	看看我們現在的工作。
+I don't know what happened to^FFFFFF ^000000 him since our days at Rekenber...	自從 Rekenber 的那段日子後，我就不知道^FFFFFF ^000000 他怎麼樣了……
+He even helped me get this job~	他甚至還幫我找到了這份工作~
+Anyway, if you see him, or if	總之，如果你見到他，或者
+^3355FFYou receive a small bag	^3355FF你收到了一個小袋子，
+of Red Plant Stem Powder.^000000	裡面裝著 Red Plant Stem Powder。^000000
+At the same time, I have so many customers to serve...	同時，我還有好多客人要招呼……
+Oh~ how kind of you! Thank you so much~	喔~你人真好！非常感謝你~
+so I want to make "^3131FFMushroom Flavor Cookies^000000" for him.	所以我想為他做「^3131FF蘑菇口味餅乾^000000」。
+"^3131FFMoks Mushrooms^000000" which only grow in Hugel have such appetizing scent.	只生長在 Hugel 的「^3131FFMoks Mushrooms^000000」有著令人食指大動的香氣。
+Can you hear my inner fighting spirit as a cookie baker?	你聽得到我身為餅乾師傅的鬥志嗎？
+There were many obstacles in my way to become the best cookie baker.	我在成為最棒餅乾師傅的路上遇過許多阻礙。
+I am going to challenge on baking ^FF0000Clam Cookies^000000 today!	我今天要挑戰烘焙^FF0000蛤蜊餅乾^000000！
+you will find clams near the ferry.	你可以在渡口附近找到蛤蜊。
+Please gather ^3131FF5 Clam Flesh^000000 from the clams.	請從蛤蜊身上收集 ^3131FF5 個 Clam Flesh^000000。
+I think that the time has come to let him know	我想是時候讓他知道了
+...... ^3131FFDevil's Cookies^000000!	……^3131FFDevil's Cookies^000000！
+When you go outside of Hugel, you will find "^3131FFMoks Bugs^000000"	離開 Hugel 之後，你會看到「^3131FFMoks Bugs^000000」
+Devil's Cookies are so delicious, so they are rumored to dazzle the eaters with	Devil's Cookies 實在太好吃了，據說會讓吃的人如痴如醉，
+the mysteriously crunch texture and the sweetness, and to allure them to hell without them knowing.	那神祕的酥脆口感與甜味，會在不知不覺間把人誘入地獄。
+Please pick up "^3131FF5 Clams^000000" from a fish trap in the ferry.	請從渡口的魚簍裡撿「^3131FF5 個 Clam^000000」。
+Please bring "^3131FF5 Moks Bug Shells^000000" from outside of Hugel.	請從 Hugel 外面帶來「^3131FF5 個 Moks Bug Shell^000000」。
+If you have some time, why don't you go spend some time with him?	如果你有空，何不去陪陪他呢？
+Oh, hello. Ms. Shede asked me to drop you by. Nice to meet you, I am ^3131FF%s^000000.	喔，你好。Shede 小姐請我順道去找你。很高興認識你，我是 ^3131FF%s^000000。
+Perhaps we will learn something from each other's story.	也許我們能從彼此的故事中學到些什麼。
+Then I guess that you have not been deeply impressed by this country.	那麼我想你對這個國家還沒有留下深刻的印象吧。
+Yes, my name is ^3131FF%s^000000.	是的，我的名字是 ^3131FF%s^000000。
+^3131FF%s^000000, I have many interesting stories for you.	^3131FF%s^000000，我有很多有趣的故事要說給你聽。
+Thank you so much for your effort.	非常感謝你的努力。
+^FF0000Guardians^000000.	^FF0000Guardian^000000。
+We are using Guardians to protect important facilities	我們使用 Guardian 來保護重要設施
+perform experimental research on living bodies.	對活體進行實驗研究。
+Marine Sphere Bottles in ^3131FFEinbech^000000,	位於 ^3131FFEinbech^000000 的 Marine Sphere Bottle，
+blast tunnels inside mines.	炸開礦坑內的隧道。
+And explode ^3131FFthe bio experiment equipment^000000 in the 2nd level of bio lab!	然後在生化實驗室第 2 層引爆^3131FF生物實驗設備^000000！
+that you are the only hope that I have.	你是我唯一的希望。
+And explode ^3131FFthe bio experiment equipment^000000 in the 2nd level of bio lab.	然後在生化實驗室第 2 層引爆^3131FF生物實驗設備^000000。
+some failed experimental objects remaining within the laboratory.	實驗室內還殘留著一些失敗的實驗體。
+those experimental objects are identified with ^3131FFHandcuffs^000000.	那些實驗體都標有 ^3131FFHandcuffs^000000。
+Kanainne is dead!	Kanainne 死了！
+K-Kanainne! ^333333*Sob*^000000	K-Kanainne！^333333*嗚嗚*^000000
+I've missed you so much!	我好想你！
+happened to him. *Sniff*	他發生了什麼事。*抽泣*
+be punished. You should be	受到懲罰。你應該
+spanked. If you want to finish	被打屁股。如果你想完成
+your delivery, then bring me	你的配送，就帶給我
+^FF00001 Whip^000000 so that I can spank you	^FF00001 個 Whip^000000，讓我好好打你一頓
+for your impertinence, girl!	懲罰你的無禮，小妹妹！
+Finally... My soup!	終於……我的湯！
+And you brought me my Whip!	而且你還帶來了我的 Whip！
+Don't worry, I'll only give you	別擔心，我只會狠狠打你
+just one hard spanking. It'll	一下而已。很快
+be over before you know it~	就結束了~
+^3355FF*Slap*^000000	^3355FF*啪*^000000
+Heeyah!!	嘿呀！！
+^3355FF*SLAP*^000000	^3355FF*啪！*^000000
+Ooh, did I accidentally	噢，我是不是不小心
+whip you twice? Heh heh...	打了你兩下？呵呵……
+Well, I'm satisfied. I'll go	嗯，我滿意了。我會
+ahead and tell Celette that	去告訴 Celette，
+you did a good job... I hope	說你做得很好……希望
+you come deliver my soup again~	你還會再來送湯給我~
+^FF00001 Fish Cake Soup^000000...	^FF00001 份 Fish Cake Soup^000000……
+^FF00001 Whip^000000... Is that too	^FF00001 個 Whip^000000……這樣對女孩子來說
+much for a girl to ask?	是不是要求太多了？
+I'm hungry, and I want to	我餓了，而且我想
+hit somebody! What's wrong	打人！這有什麼不對嗎？
+with that, huh? Now hurry up!	嗯？現在快點！
+Oh, finally, I've been	噢，終於，我一直在
+waiting for my order of	等我向 Cellette 訂的
+Fish Cake Soup from Cellette!	Fish Cake Soup！
+Aaaah, it smells oh so delicious~ ^FFFFFF ^000000	啊啊啊，聞起來好香喔~ ^FFFFFF ^000000
+Argh, but you're late!	哼，不過你遲到了！
+This is your fault, you	這是你的錯，
+know that, right? Well,	你知道吧？嗯，
+it's not a big deal, but	雖然沒什麼大不了，
+I can forgive you if you	但如果你幫我
+help me with my collection.	收集收藏品，我就原諒你。
+Just bring me	只要帶給我
+1 Bookclip in Memory,	1 個 Bookclip in Memory，
+alright? Oh, and don't	好嗎？喔，還有，不要
+eat my soup before	在你送來之前，我要先喝我的湯
+you deliver it to me!	你就送到我這裡來吧！
+Great, you really brought	太好了，你真的帶來了
+me a Bookclip in Memory!	Bookclip in Memory！
+Yes, this'll make a fine	沒錯，這會是我收藏品中
+addition to my collection~	很棒的一件~
+Oh, and give me my soup.	喔，還有，把我的湯給我。
+Thanks again for delivering~	再次感謝你的配送~
+I know it sounds unfair	我知道要你帶來
+of me to ask you to bring	這個聽起來不太公平，
+^FF00001 Bookclip in Memory^000000 with	^FF00001 個 Bookclip in Memory^000000 連同
+my ^FF0000Fish Cake Soup^000000, but well...	我的 ^FF0000Fish Cake Soup^000000，不過嘛……
+I'd feel left out if	如果我不這麼做，
+I didn't do it. I know	我會覺得被冷落的。我知道
+all of Cellette's other	Cellette 的其他
+customers are asking the	客人也都會要求
+people delivering their soup	送湯的人
+for all sorts of crazy things.	去做各式各樣瘋狂的事情。
+my Fish Cake Soup?	我的 Fish Cake Soup 呢？
+How could you be so late?!	你怎麼會這麼晚？！
+Don't you know that your	你難道不知道你的
+incompetence also reflects	無能也會連累
+on Cellette and her shop?!	Cellette 和她的店嗎？！
+I can't let you continue	我不能再讓你繼續
+delivering for Cellette	幫 Cellette 送貨，
+unless you prove that you're	除非你向我證明你是
+dependable to me. Erm, bring	可靠的。呃，帶給
+me ^FF00001 Mushroom Spore^000000, and	我 ^FF00001 個 Mushroom Spore^000000，
+I'll forget this whole thing.	我就當這件事沒發生過。
+Great! You brought me	太好了！你帶來了
+1 Mushroom Spore! This	1 個 Mushroom Spore！這
+will taste perfect with my	配上我這碗
+bowl of Fish Cake Soup~	Fish Cake Soup 一定美味極了~
+Alright, maybe I can	好吧，也許我可以
+count on you to work	再信任你一陣子，
+for my roommate Cellette	讓你繼續為我的室友 Cellette
+a little while longer. Oh, and	工作。喔，還有，
+please tell her to not to come^FFFFFF ^000000 home so late all the time, okay?	請告訴她別老是這麼晚回家^FFFFFF ^000000，好嗎？
+Hey! I thought you	喂！我還以為你
+wanted to prove that	想證明
+you're a reliable and	自己是個可靠又
+trustworthy person! Go	值得信賴的人！去
+and bring me 1 Mushroom	幫我帶 1 個 Mushroom
+Spore with my Fish Cake Soup!	Spore 連同我的 Fish Cake Soup 來！
+Well, I thought you'd	嗯，我還以為你
+never come to deliver	永遠不會來送
+my Fish Cake Soup. You're	我的 Fish Cake Soup 了。你
+awfully late, you know that?	遲到得太離譜了，你知道嗎？
+Still, the smell is just so^FFFFFF ^000000 appetizing, I can barely resist...	不過，這香味實在太^FFFFFF ^000000誘人，我幾乎無法抗拒……
+Hm, but as the first son	嗯，但身為 Franchefeschu
+of the Franchefeschu family,	家族的長子，
+I cannot eat this soup unless	除非湯品經過妥善準備，否則我不能喝。去吧！
+it is suitably prepared. Go!	我命令你帶給我
+Realize that I'm compromising	普通的 China 給我，
+with you by asking you to bring	已經是我對你的讓步了……我向來
+me regular China... I always	都用最上等的
+enjoy my meals on the finest	玻璃器皿和餐具用餐。
+glass and tableware available.	我們貴族就是這樣生活的~
+That's how we noblemen live~	啊，所以你把
+Ah, so you've delivered	我的 Fish Cake Soup 連同像樣的 China 送來了。嗯，這讓
+my Fish Cake Soup with some	我很滿意。現在，我可以用
+proper China. Yes, this pleases	符合 Franchefeschu 家族
+me. Now, I may enjoy this meal	身分的方式享用這頓餐點了。
+in a manner befitting the	雖然這個 China 低於
+Franchefeschu family.	我的標準，但我也明白
+Although this China is	這已經是你
+below my standards, I also	能做到的極限了。是的，接受
+understand that this is the	這個是我的……貴族義務。
+best you can do. Yes, to accept	請你退下，
+this is my... noblesse oblige.	回到 Cellette 那裡，
+Please take your leave,	並帶去我高貴的謝意。
+and return to Cellette	還要我再說一次嗎？
+properly enjoy my meal.	已經好久好久
+someone has tried	*咳咳*
+to speak to her.^000000	*啜泣* *吸鼻子*^000000
+Hello, wh-what	沒事！
+you want? ^333333*Sniff*^000000	^333333*咳咳*^000000 我一定
+Nothing!	是弄錯了……
+Oh, I'm s-sorry...	非、非常謝謝你
+Th-thank you so much	很高興認識你。
+You should keep your promise	你應該遵守你的承諾
+to her by asking the crewmen on	去向 Schwaltvalt Republic 國內航線上的船員
+the Schwaltvalt Republic domestic flights about Euslan's fiancee.^000000	打聽 Euslan 未婚夫的消息。^000000
+^333333*Cough*^000000 Maybe it's too	^333333*咳*^000000 也許這樣的期望
+much to hope for, but did	太高了，不過
+you learn anything about	你有沒有打聽到
+where my fiancee might be?	我未婚夫可能在哪裡呢？
+Well, I met Kaci on the Airship.	嗯，我在飛行船上遇到了 Kaci。
+Oh, Kaci works on the	喔，Kaci 在
+Airship? It's been so long	飛行船上工作嗎？我們好久
+since I've seen her. I guess	沒見面了。自從我生病之後
+we've lost touch ever since	我們就失去了聯絡……不過
+I've gotten sick... Still, I'm	能聽到她的消息，
+glad to have heard from her.	我很高興。
+Oh, how fortunate! So Kaci	喔，太幸運了！那麼 Kaci
+knows where Thierry might be?	知道 Thierry 可能在哪裡嗎？
+^333333*Cough*^000000 Ah, he went to Hugel.	^333333*咳*^000000 啊，他去了 Hugel。
+I have a brother that lives	我有個哥哥住在
+there, though it's been a while	那裡，不過我已經很久
+since I've heard from him...	沒有他的消息了……
+Um, if you don't mind, would	嗯，如果你不介意的話，
+you please do another favor	可以再幫我一個忙嗎？
+for me? If you travel to Hugel,	如果你去 Hugel，
+would you find Thierry and tell	可以找到 Thierry 並告訴他
+that I'm alright? He must be	我很好嗎？他現在一定
+so worried about he by now...	很擔心我了……
+^333333*Cough Cough*^000000 It might	^333333*咳咳*^000000 也許
+be a good idea to ask my	可以去問問我哥哥
+brother Eukran, who's working	Eukran，他在 Hugel 擔任
+as a Bingo game coordinator	賓果遊戲的主持人，
+in Hugel, since he might know	他可能知道
+where Thierry is. ^333333*Cough*^000000	Thierry 在哪裡。^333333*咳*^000000
+I know that it's a lot	我知道這個請求
+to ask, so please don't	很過分，所以如果不順路，
+trouble yourself if it's out	請不要勉強。不過，
+of your way. Still, I'd really	如果你剛好經過 Hugel，
+appreciate your help if you	我會非常感激你的幫忙。
+happen to pass through Hugel.	如果你剛好經過 Hugel，我會非常感激。
+If you get the chance,	如果有機會的話，
+please visit my brother	請去 Hugel 拜訪我哥哥
+Eukran in Hugel, and ask	Eukran，
+him where my Thierry might be.	問問他我的 Thierry 可能在哪裡。
+Thank you again for your kindness. ^FFFFFF ^000000	再次感謝你的好意。^FFFFFF ^000000
+^3355FFEuslan is waiting for	^3355FFEuslan 正在等你
+you to bring her news from	帶來她未婚夫 Thierry 的
+her fiancee Thierry. You better	消息。你最好
+go back to Hugel to find him.	回 Hugel 去找他。
+Oh, you've returned!	喔，你回來了！
+^333333*Cough*^000000 Were you able to	^333333*咳*^000000 你有
+speak to my brother and	和我哥哥談過，
+find my fiancee Thierry?	找到我的未婚夫 Thierry 了嗎？
+^333333You tell Euslan that you	^333333你告訴 Euslan 你
+were able to find Thierry,	找到了 Thierry，
+and that he has managed to	而且他已經設法
+procure some medicine for	弄到了藥，
+her. You give Euslan the	你依照 Thierry 的請求，
+medicine as Thierry requested.^000000	把藥交給了 Euslan。^000000
+*Sniff* I don't deserve	*啜泣* 我不配擁有
+such a wonderful man. Why	這麼好的人。那個傻瓜
+did that silly fool go through	為什麼要為了我這個沒用的
+woman like me. *Cough* I still^FFFFFF ^000000 don't understand it... I don't...	危險的地方？沒有人會無緣無故^FFFFFF ^000000 去 Odin Shrine。
+dangerous place? No one goes^FFFFFF ^000000 to the Odin Shrine for no reason.	如果他們打算除掉^FFFFFF ^000000 我，那我的時間已經不多了。
+as soon as you can. My Euslan	立刻，並且讓我
+right away, and get me	說出：「非常感謝你~」
+under the ground just northeast	學會怎麼使用這個東西！
+of her. Read them carefully, and^FFFFFF ^000000 you should be able to milk her	嘿啊啊啊啊——！怎麼樣？那^FFFFFF ^000000 差不多是 Magnum Break 了吧？
+learn how to use this thing!	呀啊啊啊啊喲喲喲！
+expresses five different	感到喜悅，那麼你就
+feels joy, then you go	你就可以擠她的奶了。
+^800080 3 times^000000.	替她梳頭 ^800080 5 次^000000。
+Boop boop boo~	有話想
+^3355FFMaybe you should learn more	^3355FF這把巨大的魔法梳子是
+^3355FFAwwww...	^3355FF啊啊啊……
+Booboo the cow looks	乳牛 Booboo 看起來
+so disappointed. She	好失望。她
+to close herself off	想把自己封閉起來
+from the rest of the world...^000000	與世隔絕……^000000
+^3355FFBooboo the cow	^3355FF乳牛 Booboo
+seems fairly content,	看起來相當滿足，
+and is singing a serenade.^000000	還唱著小夜曲。^000000
+for now. Now, we need your help	目前就先這樣。現在，我們需要你的幫助，
+to find any relics from the Odin ^FFFFFF ^000000 Shrine. We'd appreciate it if you	尋找 Odin ^FFFFFF ^000000 神殿的任何遺物。如果你能的話，我們會很感激。
+at the beginning! But you guys	一開始是這樣！但你們
+have something different in mind! ^FFFFFF ^000000	心裡卻有不同的打算！^FFFFFF ^000000
+to your senses, you	回過神來，你
+and thank you for everything.	也謝謝你所做的一切。
+^3355FFYou received a letter	^3355FF你收到了一封
+of recommendation	推薦信
+from Vincent.^000000	來自 Vincent。^000000
+from his pocket and	從他的口袋裡
+of the security guards in	其中一名警衛，在
+wouldn't wash off my hands...	怎麼洗也洗不掉我手上的……
+my own lips, she went mad...	她碰到自己的嘴唇後，就發瘋了……
+Bruspetti confronted	Bruspetti 當面質問
+it with you the next time	下次和你談話時，請拿給她看
+you talk to Katinshuell.^000000	你跟 Katinshuell 談話。^000000
+you can figure out if she and	你就能判斷她和
+Katinshuell are connected...^000000	Katinshuell 是否有關聯……^000000
+like a real creep.	像個真正的怪人。
+So don't touch it.^000000	所以不要碰它。^000000
+are willing to act.	願意採取行動。
+uncommon. I hope you know that.	並不少見。希望你明白這一點。
+by the Valkyries. Now, how	由 Valkyrie 們。那麼，要怎麼
+hidden there. High Priest Zhed	藏在那裡。大祭司 Zhed
+seemed disturbed by your words.^000000	似乎被你的話困擾了。^000000
+some time to realize it	花了一些時間才意識到
+in all that confusion.	在那一片混亂之中。
+Yes, it might not be the	是的，現在或許不是
+perfect time to bring down	打倒強硬派的
+the hard-liner faction right	最佳時機，
+now, but the opportunity	但機會
+should present itself soon.	很快就會出現。
+Thank you for all your help.	感謝你所有的幫助。
+Please relax for a while,	請先休息一下，
+and I'll take care of the rest.	剩下的交給我處理。
+When the time to strike comes,	當出手的時機來臨時，
+I will be contacting you again.	我會再聯絡你。
+Together, we can protect	我們攜手合作，就能守護
+peace between our nations.	我們兩國之間的和平。
+I'll be sure to contact	我一定會再聯絡
+you again for your help	你，請你再次協助
+when the time is right.	當時機成熟的時候。
+I'm sure there are others	我相信現在還有其他人
+that may need you now...	可能需要你……
+I'm glad to see that you're	很高興看到你
+here. I think... I think an	來了。我想……我想
+opportunity has arisen in	出現了一個機會，
+which I could use your	讓我能借助你
+expert assistance.	專業的協助。
+Though, I fear that I may be	不過，我擔心自己可能
+making the wrong decision.	做出了錯誤的決定。
+After all, I no longer have	畢竟，我在其他祭司之間
+much influence among the	已經沒有
+other priests... I can't help	多少影響力了……我忍不住
+but think I'm in the wrong.	覺得是不是我錯了。
+Don't lose heart,	不要灰心，
+High Priest Zhed.	大祭司 Zhed。
+I... I believe in you!	我……我相信你！
+I guess you're right.	我想你說得對。
+As you well know, the	如你所知，
+highest authority in	最高權威
+the reincarnation of	是我們女神 Freya
+our goddess Freya.	的轉世。
+Unfortunately, she is too	不幸的是，她太過
+young and innocent, and she	年幼天真，
+doesn't yet have the experience	還沒有經驗
+to assert control, and stamp	去掌握大權，並杜絕
+out the in-fighting and	祭司之間的內鬥
+corruption among the priests.	與腐敗。
+In these desperate times,	在這種絕望的時刻，
+we will need someone to	我們需要有人
+provide strong and confident	為人民提供堅定而自信的
+leadership to the people	領導，
+is lost to war and violence.	在戰爭與暴力中消逝。
+I know it may not be	我知道這或許不
+right, but someone	正確，但必須有人
+must do something	採取行動，
+before the other High	以免其他大
+Priests ruin our nation.	祭司毀掉我們的國家。
+Y-you're not thinking	你、你該不會
+of overthrowing the	想推翻
+pope are you? I-isn't	教皇吧？這、這
+that a bit extreme?	不是有點太極端了嗎？
+What? No, no!	什麼？不，不是的！
+Don't jump to conclusions	不要妄下結論
+like that! Don't misunderstand	這樣！請不要誤會
+me: I'm loyal to our pope.	我：我對我們的教皇忠心耿耿。
+I actually want to work	事實上，我想
+very closely with the pope,	與教皇密切合作，
+in essense, rule together with	本質上，是與她共同統治，
+her by combining my experience	結合我的經驗
+and her wisdom. It's ambitious,	與她的智慧。這很有野心，
+but what else can I do?	但我還能怎麼辦呢？
+You remember how you	你還記得你是如何
+stopped the hard-liner	阻止強硬派
+priests from carrying out	祭司們
+their plans for war in the	在 Thor Volcano 營地
+Thor Volcano camp? That will	發動戰爭的計畫嗎？那只能
+only stop them temporarily.	暫時阻止他們而已。
+They'll eventually prepare	他們終究會再次準備
+to act out in violence again.	採取暴力行動。
+We need a permanent solution	我們需要一個永久的解決方法，
+to ensure that this sort of	確保這種事
+thing doesn't happen again.	不會再次發生。
+We need to convince the	我們必須說服
+pope to finally act, and	教皇終於採取行動，
+give my policy of peace	並讓她全力支持
+her full support. Will	我的和平政策。
+you help me to do this?	你願意幫我嗎？
+Well... Asking for the	嗯……尋求
+pope's support is the only	教皇的支持是我
+solution I've been able to	唯一能找到的解決辦法。
+find. Do you have any ideas	你有什麼想法
+for protecting peace here	來守護這裡的和平嗎？
+It's a good idea, but	這是個好主意，但
+I fear that it will only	我擔心它只會
+be effective in the short	在短期內有效。
+term. Why don't we just	我們何不先
+try what I've proposed first?	試試我提出的方法呢？
+Hmm, now how can	嗯，那麼我們該如何
+we convince the pope to	說服教皇
+support us? Even as Freya's	支持我們呢？即使她是 Freya 的
+reincarnation... She's just	轉世……她也只是
+a young girl. She probably	個年輕的女孩。她大概
+knows nothing of politics.	對政治一無所知。
+It'd probably be best to	或許最好的辦法
+tell her exactly what is	就是把實際發生的事
+happening. The full truth.	全部告訴她。完整的真相。
+In my heart, I know that	我心裡明白，
+would be best.	那樣是最好的。
+But... Maybe it would	但是……也許
+be better if we sugar	稍微美化一下
+coated it a little bit.	會比較好。
+She might not be too	如果我們讓她受到太大的衝擊，
+receptive to us if we	她可能
+totally shock her.	就不太願意接受我們了。
+Hmm... What do you	嗯……你
+think? Should we stick	覺得呢？我們該堅持
+with the truth, or do you	說出真相，還是
+think it'd be better if we	你認為在必要的時候
+exaggerate and... lie when	誇大其詞，甚至……
+we feel it's necessary?	說謊會比較好？
+Truth	真相
+Lies	謊言
+That's what I think too.	我也是這麼想的。
+Although I'm worried about	雖然我很擔心
+how the pope will react at	教皇對我們的訊息
+our message, I should have	會有什麼反應，但我應該
+faith. I should have faith.	抱持信心。我應該抱持信心。
+I suppose that you may	我想你說得或許有道理。
+have a point. It might not	讓她直接面對
+be a good idea to totally	醜陋的真相，
+expose her to the ugly	也許不是個好主意。
+truth. I'll try to be as	我會盡可能
+honest as I can...	誠實地說……
+Well, there's no time	好了，時間不能浪費。
+to waste. The two of us may	光靠我們兩個人，也許
+not be enough to convince	不足以說服
+the pope to act for peace.	教皇為和平採取行動。
+I already have someone in	我心裡已經有
+mind that might help us.	一個可能幫得上忙的人選。
+That sounds good.	聽起來不錯。
+Who is he?	他是誰？
+My old friend, High Priest	我的老朋友，High Priest
+Niren. I'm not sure if she'll	Niren。在我們之間發生了那些事之後，
+help me after all that's	我不確定她
+happened between us. She	是否還願意幫我。
+may even think I deserve	她甚至可能認為我
+to be excommunicated...	活該被逐出教會……
+Come on, it wouldn't	拜託，試試看
+hurt to try! Besides,	又不會怎樣！況且，
+Niren isn't a bad person.	Niren 不是壞人。
+Maybe she'll understand	如果你好好解釋，
+the way you see things	也許她會理解
+if you explain them?	你看待事情的方式？
+You're right, of course.	你說得對。
+I'm just grasping at straws	我只是在病急亂投醫，
+here, but she and I both used	但她和我以前都
+to believe that peace was	相信和平
+possible. I don't know why	是可能的。我不明白
+she joined the hard-liners...	她為什麼會加入強硬派……
+Would you please talk to	你可以去和她談談，
+her, and just see how she's	看看她過得
+doing? It might not be a good	如何嗎？不過，現在也許不是
+time to mention our plan	馬上提起
+right away, though...	我們計畫的好時機……
+If you think that you	如果你認為你有機會
+have a chance of convincing	說服
+her, then feel free and offer	她，那就請放心提出
+my proposal. Her office is	我的提案。她的辦公室
+located across from here,	就在這裡對面，
+but she's always very busy...	但她總是非常忙碌……
+There's actually	事實上，
+a good chance that	很有可能
+she is away somewhere	她正好外出
+on business. She is highly	處理公務。你知道的，她
+loved by the people, you know.	深受人民愛戴。
+Please speak to Niren,	請去和 Niren 談談，
+and she if she'd be willing	問問她是否願意
+to help us convince the pope	幫助我們說服教皇，
+to enforce peace in our nation.	讓我們的國家實行和平。
+So did you get a chance	那麼，你有機會
+to speak to Niren? How did	和 Niren 談過了嗎？她
+she respond to my proposal?	對我的提案有什麼回應？
+^3355FFYou explain Niren's reasons	^3355FF你說明了 Niren
+for her disappointment in	對溫和派
+the Moderate priest faction,	神職人員感到失望的原因，
+and tell Zhed that she intends	並告訴 Zhed 她打算
+to carry out the plans for war.	執行開戰的計畫。
+Hmm... This explains why	嗯……這就說明了為什麼
+she and some other high	她和其他一些高階
+priests started being absent	神職人員開始不在
+from their offices. Many of	自己的辦公室了。其中許多人
+them were invited over to	都受邀前往
+the Schwaltzvalt Republic...	Schwaltzvalt 共和國……
+Regardless, I know for	無論如何，我很清楚
+a fact that war is never	戰爭絕對不是
+a solution. It only brings	解決辦法。它只會帶來
+death and destruction.	死亡與毀滅。
+I'm going to write	我要寫一封信，
+a letter that I want	希望你
+you to give to Niren.	交給 Niren。
+go talk to ^FF0000Sir Krieg^000000 in	去找在 ^FF0000Krieg 先生^000000
+Morroc Castle. Get his	Morroc 城堡裡的人。去拿他的
+the door swings open with	門伴隨著一聲
+a very loud noise.^000000	巨響打開了。^000000
+yelling at you? Forget it~	對你大吼大叫？算了吧~
+^3355FFVitre raised the Megaphone	^3355FFVitre 舉起了 Megaphone
+to his mouth, and drew in	湊到嘴邊，又深深地
+another deep breath.^000000	吸了一口氣。^000000
+from the hospital.	從醫院出來。
+something I can do...	我能做點什麼……
+^3355FFYou come across	^3355FF你發現
+a little girl lying on the	一個小女孩昏倒
+ground unconscious.^000000	在地上。^000000
+Hey, kid! Wake up!	喂，小朋友！醒醒！
+^3355FFShe has a pulse, but	^3355FF她還有脈搏，不過
+lightly slap her cheek	你輕輕拍了拍她的臉頰
+to wake her up.^000000	想把她叫醒。^000000
+some way to free you.	辦法讓你自由。
+^333333*Sob*^000000 R-really...?	^333333*啜泣*^000000 真、真的嗎……？
+I'll be back as soon as I can!	我會盡快回來的！
+^3355FFSomeone in town	^3355FF鎮上的某個人
+only hope to free Curdie	是唯一能讓 Curdie 擺脫
+from these chains.^000000	這些鎖鏈的希望。^000000
+they're... They're...	它們……它們是……
+^3355FFCurdie is curled up on	^3355FFCurdie 蜷縮在
+shut, her entire body	緊閉著，她全身
+trembling with fear.^000000	因恐懼而顫抖。^000000
+^3355FFOn the ground, you see	^3355FF你看見地上
+similarly to that used by	有和 Rachel 士兵
+the Rachel soldiers.^000000	所使用的類似的東西。^000000
+^3355FFIt seems that someone	^3355FF似乎有人
+has come by to give	來過這裡，給
+Curdie food and water.^000000	Curdie 送了食物和水。^000000
+^3355FFCurdie squints at you	^3355FFCurdie 瞇著眼睛看著你
+up in this cave.	在這個洞窟裡。
+^3355FFYou'd better find the	^3355FF你最好去找
+the soap ingredients if	肥皂的材料，如果
+^3355FFYou should be leaving	^3355FF你應該要離開了
+Silk Sand Camel Soap,	Silk Sand Camel Soap，
+over to Mr. Lockenlock.^000000	交給 Lockenlock 先生。^000000
+^3355FFCurdie is exactly	^3355FFCurdie 正是
+soup next to her, so it's	旁邊有湯，所以
+clear that someone has	很明顯有人
+been feeding her.^000000	一直在餵她。^000000
+^3355FFYou pour the soap into	^3355FF你把肥皂倒進
+the shackle's lock to create	鎖頭的鎖孔裡，做出
+can use to make a key.^000000	可以用來製作鑰匙的模子。^000000
+food says that they won't	食物說他們不會
+^3355FFCurdie's eyes are	^3355FFCurdie 的眼神
+disfocused and are	渙散無神，
+here for much longer.^000000	在這裡待太久。^000000
+your best to help me.	盡力幫助我。
+to hurry a little bit.	要稍微快一點。
+^3355FFYou extract the soap	^3355FF你把肥皂
+from the lock, and	從鎖裡取出，
+the mold back to town	把模子帶回鎮上
+^3355FFYou have to hurry back	^3355FF你必須趕快回去
+to unlock Curdie's shackles.^000000	替 Curdie 解開腳鐐。^000000
+Hang on, Curdie!	撐住，Curdie！
+I hope this key works...	希望這把鑰匙行得通……
+^3355FFYou unlock the	^3355FF你用
+shackles with	Lockenlock 先生的鑰匙
+Mr. Lockenlock's key.^000000	解開了腳鐐。^000000
+^333333*Crack*^000000	^333333*喀嚓*^000000
+^3355FFCurdie's legs are	^3355FFCurdie 的雙腿
+of a Butterfly Wing to	一片 Butterfly Wing 來
+rid of all my keys too...	把我所有的鑰匙也都處理掉了……
+ordered something, then you	訂了什麼東西，那麼你
+could just come back tomorrow.	明天再來就可以了。
+Um, this is an emergency!	呃，這是緊急狀況！
+Mr. Lockenlock told me to	Lockenlock 先生叫我
+come here to get some kind	來這裡拿某種
+of special soap. I need it	特殊的肥皂。我需要它
+to make a mold for him	來幫他做一個模具，
+to make a key for me...	好讓他幫我做一把鑰匙……
+Oh? You locked yourself	喔？你把自己鎖在
+out? Ah, Mr. Lockenlock	外面了嗎？啊，Lockenlock 先生
+must have been talking	一定是在說
+about my organic Chamelepu	我的有機 Chamelepu
+soap. It's an artistic soap	肥皂。那是一種可以輕鬆塑形的
+that you can shape easily~	藝術肥皂～
+Chamelepu Soap!	Chamelepu Soap！
+My Chamelepu Soap	我的 Chamelepu Soap
+is pretty popular. It's	相當受歡迎。那是
+a liquid soap that you can	一種液態肥皂，可以倒進
+pour into anything, and it'll	任何東西裡，它就會
+harden into any shape that	硬化成你想要的
+you want. Neat, huh?	任何形狀。很棒吧？
+Well, as I told you earlier,	嗯，就像我先前告訴你的，
+I ran out of every soap ingredient,	我所有的肥皂原料都用完了，
+so I cannot make any more soap today.	所以今天沒辦法再做肥皂了。
+You should come back tomorrow evening	如果你想買肥皂，
+if you want to buy the soap.	請明天傍晚再來。
+If you really need it	如果你真的急著要，
+right away, I can still	只要你能把所有的材料
+make it for you if can	帶來，我還是可以
+bring all the ingredients.	幫你做。
+They might be a bit hard	不過，那些材料可能
+to obtain, though...	有點難取得……
+That's fine. The	沒關係。對我來說
+important thing for me	重要的是
+is to get this soap as	盡快拿到
+soon as I possibly can!	這個肥皂！
+Oh, great! You brought	喔，太好了！你把
+everything! Now... It's	全部都帶來了！那麼……
+time for you to do the,	接下來該由你來做那個，
+um, hard part.	嗯，最困難的部分了。
+Please tell the	請你告訴鎮上
+Silk Sand Camel farm	Silk Sand Camel 牧場的
+owner in town that I sent	主人是我叫你來的，
+you, and show him the	並把你目前為我收集到的
+ingredients that you've	材料
+gathered for me so far.	拿給他看。
+Why would I want	我為什麼要去見
+to see the guy that	照顧 Silk Sand Camel
+takes care of Silk Sand	的那個人？
+Camels? What does he	他和肥皂
+have to do with soap?	有什麼關係？
+Don't sweat it for now...	現在先別擔心……
+Just go visit Mr. Saraman,	去拜訪 Saraman 先生就對了，
+the Camel Farm owner.	他是駱駝牧場的主人。
+I can't wait for you that long,	我沒辦法等你那麼久，
+so please come back here	所以請你回到這裡來
+Mr. Saraman...?	Saraman 先生……？
+Okay, so I need to visit	好吧，所以如果我真的想請你
+him if I really need you	做肥皂，
+to make the soap...	就得去拜訪他……
+I need to make more of	我得再多做一些肥皂，但是材料
+my soap, but I've run out	已經用完了。嗯，
+of ingredients. Well, there's	沒有材料我也
+not much I can do without them,	無能為力，
+so maybe it'd be better if	所以今天乾脆
+I just close up shop today...	打烊也許比較好……
+Hm, did Soony give you	嗯，Soony 有沒有
+any trouble? I'm guessing	給你添麻煩？我猜
+that's why it's been taking	這就是為什麼你花了這麼久
+you so long to get all that	才把那些駱駝糞
+camel dung over here.	送到這裡來。
+It was a pretty big	那真的很麻煩……
+hassle... But hopefully,	不過，希望
+this will all be worth it.	一切都是值得的。
+Anyway, take this camel	總之，把這些駱駝糞拿去吧。
+dung. I don't want to	我不想再
+handle it for much longer.	碰它太久了。
+Yes, I can understand that.	嗯，我可以理解。
+Even though it's in bottles,	雖然裝在瓶子裡，
+it's pretty gross that these	但這些瓶子居然還是溫的，
+bottles are still warm...	實在有點噁心……
+Anyway, we're good to go.	好了，準備就緒。
+Let me make you some soap~	讓我來幫你做肥皂～
+You spent a lot of	你為了拿到這些
+time and energy to get	花了很多時間和
+these, so I won't charge	心力，所以我不跟你
+you for my service. Besides,	收取服務費。而且，
+you brought enough materials	你帶來的材料很充足，
+that I'll have some left over.	我還會有剩下的。
+^3355FFMs. Ivory put on a pair	^3355FFIvory 小姐戴上了一雙
+of long gloves, and mixed	長手套，並將材料
+the ingredients. She then	混合在一起。接著她
+placed them in a clean bottle.^000000	把它們裝進乾淨的瓶子裡。^000000
+Here's your soap! After	這是你的肥皂！把肥皂
+you pour the soap into	倒進某個東西之後，
+something, don't forget	別忘了在大約二十秒後
+to put it into a larger bottle	把它放進
+after about twenty seconds.	更大的瓶子裡。
+And um... Don't let	而且，嗯……不要讓
+anyone else know what	其他人知道我
+I use to make this soap.	用什麼來做這個肥皂。
+People won't buy it if they	如果人們知道自己是用那種東西
+knew they were washing their	洗臉，就不會
+faces with... You know...	買了……你懂的……
+Don't worry, I won't	別擔心，我不會
+tell anyone. Thanks	告訴任何人。謝謝你
+for making the soap! 	幫忙做肥皂！ 
+^333333*Phew!*^000000 It's been	^333333*呼！*^000000 今天真是
+a long day. I think	漫長的一天。我想
+I'll close up shop now~	我現在要打烊了~
+Zzz... Zzzzzz...	呼……呼呼呼……
+Excuse me. Hello~	打擾一下。你好~
+Ms. Ivory sent me	Ivory 小姐讓我帶著
+here with these soap	這些肥皂材料來
+ingredients? She said	這裡？她說如果想請她
+I had to come to you if	製作，就必須來找
+I wanted her to make it.	你。
+Soap, eh? Oh, I see.	肥皂，是嗎？喔，我明白了。
+You must be here to get	你一定是來拿
+some fresh camel dung.	新鮮駱駝糞便的。
+Wh-what?	什、什麼？
+My God!	天哪！
+A-are you sure?	你、你確定嗎？
+Tell me you're joking!	告訴我你在開玩笑！
+Sure as sin, and	千真萬確，
+honest to God.	絕對是真的。
+Yeah, those ingredients	沒錯，你帶來給我的
+you brought me? They're for	那些材料？確實是用來
+making soap alright. ^FF0000That's	做肥皂的。^FF0000那是
+what we feed the camels^000000 so	我們餵給駱駝吃的東西^000000，好讓
+that they make a whole lotta	牠們製造大量的
+dung. Dung to make soap.	糞便。用糞便來做肥皂。
+Oh, don't worry. Camel	喔，別擔心。駱駝
+dung is sterile, completely	糞便是無菌的，完全
+safe. In fact, it smells nice,	安全。事實上，它聞起來很香，
+has medicinal properties, and	具有藥用價值，而且
+it's considered a delicacy	在某些國家
+in certain countries.	還被視為美味佳餚。
+Sadly, Silk Sand Camels	可惜，Silk Sand Camel
+are almost extinct, so I only	幾乎絕種了，所以這座農場
+have one on this farm. That's	只有一隻。這就是為什麼我們
+why we have a special contract^FFFFFF ^000000 with Ms. Ivory to make her soap.	與 Ivory 小姐簽有特別合約^FFFFFF ^000000來製作她的肥皂。
+Say... I wasn't expecting	說起來……我沒料到
+her to send a deliveryman	她會在明天之前
+until tomorrow. Why are	派送貨員來。你為什麼
+you here so early anyway?	這麼早就來了？
+Actually, this is kind	其實，這有點像是
+of an emergency. You see,	緊急狀況。是這樣的，
+I need the soap to make a	我需要用肥皂來做
+key mold because I lost--	鑰匙模具，因為我弄丟了——
+Never mind, never mind.	算了，算了。
+I'm sorry I asked! So this	抱歉我問了！所以這
+is a personal favor for you,	是你的私人請託，
+huh? Well, there's a bit of	對吧？嗯，在那之前
+a problem that we need to	有個小問題
+solve first. Listen up...	需要先解決。聽好了……
+We can only get camel	駱駝吃過東西之後，
+dung after a camel eats,	我們才能取得駱駝糞便，
+right? Well, my camel isn't	對吧？嗯，我的駱駝
+used to eating so late in the	不習慣這麼晚才
+day. Even if we put food in	吃東西。就算把食物放在
+front of her, she won't eat it.	她面前，她也不會吃。
+What? Isn't there	什麼？
+something we can do?	難道沒有什麼辦法嗎？
+I mean, I'm talking about	我是說，
+a life or death matter!	這可是攸關生死的大事！
+*Sigh* ...This isn't good... Okay then, let's do this.	*嘆氣*……這可不妙……好吧，那就這麼辦。
+Sometimes I make an appetite stimulant for the camel	當駱駝生病、什麼都不肯吃的時候，我有時會幫她調製開胃劑。
+when she's sick and wouldn't eat anything.	我們可以試著餵她吃開胃劑，讓她排便。
+We can try feeding her the stimulant, and make it poop.	你把東西都帶來了嗎？
+Did you bring everything?	來，我得先把這些東西
+Here, I need to mix it all	全部混合在一起，
+together first before you	你才能餵給我的
+can feed it to my camel.	駱駝。
+Just a minute now...	請稍等一下……
+^3355FFSaraman mixed all	^3355FFSaraman 把所有的
+of the ingredients,	材料混合起來，
+and gingerly poured	並小心翼翼地
+them into a bottle.^000000	倒進瓶子裡。^000000
+Alright, now bring	好了，現在把這個
+this to the camels over	拿去給那邊的駱駝。
+there. Only my Silk Sand	只有我的 Silk Sand Camel
+Camel will know to eat it,	知道要吃它，
+so she'll come after you.	所以她會跟著你過來。
+Mr. Saraman, none	Saraman 先生，
+of the camels will eat	所有駱駝都不肯吃
+this appetite stimulant...	這個開胃劑……
+Am I doing something wrong?	是我做錯了什麼嗎？
+Oh, yes, well...	喔，對，嗯……
+One of my workers	我的一名員工
+just came by, and told me	剛剛來過，告訴我
+that my Silk Sand Camel	我的 Silk Sand Camel
+disappeared somewhere...	不知道跑到哪裡去了……
+This is terrible news!	這真是個壞消息！
+My precious Silk Sand	我寶貝的 Silk Sand
+Camel... It's my biggest	Camel……那是我最大的
+business investment! I'm	事業投資！沒有她我就
+ruined without it! Please...	完蛋了！拜託……
+I'll reward you if you can	如果你能幫我
+find my camel for me!	找到我的駱駝，我就給你獎勵！
+your eyes, and reach inside	你的眼睛，然後伸手進去
+Gio's purple box of goodies.^000000	摸出 Gio 的紫色寶物箱。^000000
+^3355FFWell, you've done all	^3355FF好了，你已經完成所有
+Now would be a good time	現在正是個好時機，
+to return to High Priest Zhed.^000000	回去找 High Priest Zhed 吧。^000000
+^3131FFCurrent Temperature: 2300 ThT^000000	^3131FF目前溫度：2300 ThT^000000
+temperature measurements	溫度測量
+just to be absolutely sure.	只是為了萬無一失。
+^3131FFCurrent Temperature: 2500 ThT^000000	^3131FF目前溫度：2500 ThT^000000
+activity of this volcano	這座火山的活動
+^3355FFWait... You should take	^3355FF等等……你應該
+advantage of this situation.	好好利用這個情況。
+is standing over the flaming	站在熊熊燃燒的火焰上，
+heat and getting all ^EEA9B8hot and	感受熱氣，變得 ^EEA9B8火熱又
+sweaty^000000. Ooh, how exciting~!	汗流浹背^000000。哦，真刺激～！
+important factor in cooking,	是烹飪中很重要的因素，
+you ^EEA9B8naughty, naughty girl^000000?	你這個 ^EEA9B8壞壞的、壞壞的女孩^000000？
+What you really need	你真正需要的
+is ^EEA9B8desire^000000. The burning desire	是 ^EEA9B8慾望^000000。那股熊熊燃燒的慾望
+you here, %s?	你來這裡做什麼，%s？
+that ignorant. I... I just	那麼無知。我……我只是
+^666666*Titter*^000000 Next time you drop	^666666*咯咯*^000000 下次你再來的時候
+I've been waiting for someone. But... It looks like that person won't be coming back anyway.	我一直在等一個人。但是……看來那個人再也不會回來了。
+And the people who live in cities can be so uptight! I've known more than a few who look down on people who live in smaller towns.	而且住在城市裡的人實在太拘謹了！我認識不少瞧不起小城鎮居民的人。
+I'm sorry, I guess I went a little overboard. ^666666*Titter*^000000 Next time you drop by, we'll talk about something more fun, 'kay? Buhbye~	抱歉，我好像有點說過頭了。^666666*咯咯*^000000 下次你來的時候，我們聊點更有趣的事，好嗎？掰掰～
+at least	至少
+be severely damaged.	會嚴重受損。
+the surface screws are loose.	表面的螺絲鬆了。
+it hasn't exploded yet.	它還沒有爆炸。
+screaming and rambling	尖叫並胡言亂語，
+is totally incoherent.^000000	完全語無倫次。^000000
+It ^FF0000IS^000000 you!	^FF0000就是^000000你！
+their intentions can't be good.	他們的意圖絕對不單純。
+Ymir's Heart. It was found	Ymir's Heart。它是在
+a long time ago in ^3131FFEinbech^000000	很久以前於 ^3131FFEinbech^000000
+win me Dice games!	幫我贏得骰子遊戲！
+Bwahaha--^333333*Hiccup!*^000000	哇哈哈--^333333*嗝！*^000000
+^333333(That thing I saw	^333333（我看到的那個東西
+wires in the Laboratory	研究室裡的電線
+of ^3131FFYmir's Heart^333333. I better	是 ^3131FFYmir's Heart^333333 的。我最好
+tell Shinokas about this.)^000000	把這件事告訴 Shinokas。）^000000
+I feel great!	我感覺好極了！
+and you have total ^FF00002^000000.	而你總共有 ^FF00002^000000。
+^3355FFThe open window rattles	^3355FF敞開的窗戶嘎嘎作響，
+are welcomed by a sudden	迎接你的是一陣突如其來的
+chill. A trail of red footprints	寒意。一串紅色的腳印
+lies near your feet.^000000	就在你的腳邊。^000000
+^3355FFA grey sheet lies	^3355FF一張灰色的床單
+rumpled on the bed,	凌亂地鋪在床上，
+stains in between the folds.^000000	皺褶之間有污漬。^000000
+that old act that way, but	那個老傢伙會那樣，不過
+^8B0000*Beep Boop*^000000	^8B0000*嗶嗶啵啵*^000000
+password in 60 seconds.	密碼。
+Failure to do so will result	若未照做將會
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBC以 p-po-poi-po-poi-poin-poing 之力
+GOD-POING. I NEVER LOSE!^000000	GOD-POING。我從不會輸！^000000
+will initiate lockout.	將啟動鎖定。
+You cannot enter.^000000	你不能進入。^000000
+will be refreshed. Here goes!	將會重新整理。開始囉！
+^3355FF*Knead Knead*	^3355FF*揉揉揉*
+%s? Oh my...	%s？哎呀……
+misheard you. Ho ho ho ho~	我聽錯了。呵呵呵呵～
+forgotten your ^FF0000Coals^000000.	忘了帶你的 ^FF0000Coals^000000。
+commoner. Ho ho ho ho~	平民。呵呵呵呵～
+I'm sure you've noticed	我相信你現在
+the strained relationship	已經注意到
+between Einbroch and Einbech	Einbroch 和 Einbech 之間
+by now. It's a shame, really.	緊張的關係了。真是遺憾。
+As Einbroch grew wealthier	隨著 Einbroch 越來越富有，
+and Einbech became more	Einbech 變得越來越
+destitude, the affluent began	貧困，富人開始
+despising the impoverished.	鄙視窮人。
+I suppose it follows that the poor started to resent the rich.	我想接下來，窮人也開始怨恨富人了。
+It might be said that	可以說
+both towns have been	兩個城鎮
+trying to take advantage	都在設法
+of each other, but it's	利用對方，不過
+clear that Einbroch has	很明顯 Einbroch
+always had the upper hand.	一直佔上風。
+In fact, because of	事實上，由於
+this rift between our	我們城市之間的
+cities, our families are	這道裂痕，我們的家族
+taught not to associate	都被教導不要
+with the people of Einbech.	與 Einbech 的人來往。
+Now, I believe that most	現在，我認為大多數
+people who live in Einbech	住在 Einbech 的人
+are peons, but that does not	都是下等人，但這並不
+mean I will not give them a	代表我不會給他們
+chance to prove their worth.	證明自己價值的機會。
+Why should I deprive	如果卑微的人證明了
+the lowly of my gracious	自己值得尊敬，
+presense if they prove	我又何必吝於
+themselves meritable?	賜予他們我的恩惠呢？
+Oh, that was scrumptious!	哦，真是美味極了！
+If you wish to pay me another	如果你想再來拜訪我，
+visit, don't forget to bring some Coal with you. Tah tah~	別忘了帶一些 Coal 來。再見囉～
+Oh, my apologies!	哦，真是抱歉！
+I suppose you're just	我想你只是
+here for sight seeing,	來這裡觀光的嗎，
+or perhaps you're running	還是說你正在
+some sort of adventurer's	替哪位冒險者
+errand. Am I right?	跑腿呢？我說得對吧？
+I know you well enough	我對你夠了解，
+to know that you wouldn't	知道你不會這麼失禮，
+be so rude as to stop by	空著手跑來
+and chat without bringing	跟我閒聊，
+any ^FF0000Coal^000000. Ho ho ho ho~	而沒有帶任何 ^FF0000Coal^000000。呵呵呵呵~
+My word!	我的天啊！
+all of that dirty Coal	你竟然帶著那些骯髒的 Coal
+with you? You poor,	到處跑嗎？
+impoverished thing.	你這個可憐的窮人。
+Oh! Dear me,	喔！哎呀，
+I've nearly forgotten~	我差點就忘了~
+How divinely silly of me!	我真是糊塗得可愛呀！
+Once again, I graciously	我再次欣然
+accept your small gift on	收下你這份小小的禮物，
+behalf of the Kappellthaines.	代表 Kappellthaine 家族。
+Let me share a little	讓我來分享一點
+bit of history concerning	關於我們可愛的
+our lovely Einbroch. At one	Einbroch 的歷史。曾經
+time, there was only Einbech,	只有 Einbech 這個
+the mining village. You can	礦業村莊。你可以
+imagine how long ago that was.	想像那是多久以前的事了。
+However, the minerals	然而，在 Einbech 開採出來的
+and ores mined in Einbech	礦物與礦石，
+need to be processed and	必須在工廠裡加工
+refined in factories that were	與精煉，而那些工廠
+all built in a nearby industrial complex which became Einbroch.	全都建在附近的工業區，也就是後來的 Einbroch。
+Now every citizen in	如今 Einbroch 的每一位市民
+Einbroch is wealthy and	都很富裕，
+it's well known that there	而且眾所周知，
+is a higher standard of	這裡的生活水準
+living here than in Einbech.	比 Einbech 更高。
+Goodness, I believe	天哪，我想
+it's time for a spot of tea~	該來杯下午茶了~
+The next time you wish to have	下次你想
+an audience with me, it would	與我會面時，
+behoove you to bring another	最好再帶上
+gift of Coal. Toodles~	一份 Coal 當禮物。再會~
+My apologies, but you	很抱歉，但你
+must first prove to me	必須先向我證明
+that you are worthy of	你值得與我
+conversation. Why don't	交談。何不
+you deliver more of those	再送來更多
+^FF0000Coals^000000, mmm?	^FF0000Coal^000000 呢，嗯？
+After all, I have no other	畢竟，我沒有其他方法
+means of knowing whether	可以知道你是否
+or not you appreciate the time	感激我犧牲時間
+I sacrifice by socializing with	與你這種身分的人
+someone of your status.	交際。
+My, you've already	哎呀，你已經
+brought the Coal?	把 Coal 帶來了嗎？
+How charmingly	你真是
+prompt you are~	迷人又迅速呢~
+On behalf of the	我就代表
+Kappellthaine family,	Kappellthaine 家族，
+I shall ignore your lowly	無視你卑微的
+status and graciously	身分，欣然
+accept your small gift.	收下你這份小小的禮物。
+Do you hail from	你是來自
+Einbech, adventurer?	Einbech 嗎，冒險者？
+Ah, the Rune-Midgarts	啊，Rune-Midgarts
+kingdom! I've visited your	王國！我去過你們的
+country. It's quite quaint	國家。那裡相當古樸，
+and Jawaii is very lovely.	而且 Jawaii 非常可愛。
+Well, I shall try to	嗯，我會試著
+find some use for these.	為這些東西找些用途。
+I'm afraid the gift I've asked	恐怕我向你索取的
+from you isn't very practical.	禮物並不是很實用。
+How is Coal usually used?	Coal 通常是用來做什麼的呢？
+Ah, I have a novel idea!	啊，我有個新點子！
+intoxicatingly wild if	如果 Megass 舉辦
+Megass were to hold one	一場下層階級
+of those social functions that	那麼熱愛的社交活動，
+the lower classes are so fond	不知會是多麼
+of? A 'barbeque,' yes?	令人陶醉的狂野？叫做「烤肉」，是吧？
+In any case, if you	總之，如果你
+bring me more of that	再帶給我更多
+Coal, you would be even	Coal，你會更
+more favored by me and	受到我的青睞，
+you'll become a recipient	成為我恩惠的
+of my good graces. Ho ho~	接受者。呵呵~
+A wandering	一個流浪的
+adventurer...?	冒險者……？
+How sinfully	真是罪惡般地
+intriguing!	引人好奇！
+Oh, do not worry.	喔，別擔心。
+I'm sure the beauty of	我想是我家的美麗
+my home has captured your	引起了你的好奇心。我那粗魯的
+curiosity. My brutish excuse	丈夫要是發現你，
+for a husband would have you	肯定會揍你一頓……
+beat if he found you...	不過我可比
+But I'm far more genteel	Megass 文雅多了。
+than Megass. You're more	非常歡迎你
+than welcome to enjoy the	隨意欣賞家裡的擺設。
+furnishings. Ho ho ho ho~	呵呵呵呵~
+My son learned	我兒子從
+an awful lot from	這裡學到了很多
+your good example.	你的好榜樣。
+As a mother, I really	身為一個母親，我真的
+appreciate everything	很感謝你為他
+you've done for him.	所做的一切。
+Well, adventurer,	好了，冒險者，
+I will be praying for	無論你的旅途
+your safety wherever	將你帶往何方，
+your journeys may	我都會為你的平安
+take you.	祈禱。
+I can't bear to see the	我實在不忍心看到我們兩個城鎮
+petty hatred between our	之間那些無謂的仇恨，
+two towns stop my son from	阻止我兒子
+seeing the woman he loves...	去見他所愛的女人……
+Thank you for helping my	謝謝你幫助我的
+son. He may look like a fool	兒子。他愛上一個來自 Einbroch 的人，也許看起來像個傻瓜，
+for falling in love with someone from Einbroch, but he's an honest	但他是個誠實
+hard working man.	又勤奮的男人。
+Then again, it was bound to	話說回來，這種事
+happen sometime. Einbech is	遲早會發生的。Einbech 是
+a very poor town while Einbroch	一個很貧窮的城鎮，而 Einbroch
+is a very rich town. I'd understand if you don't agree, but opposites attract sooner or later.	是一個很富有的城鎮。如果你不同意我也能理解，但異性相吸，遲早的事。
+If my son and Calla can	如果我兒子和 Calla 能
+work things out, maybe it	把事情處理好，
+would improve relations	也許能改善我們兩個城鎮
+between our two towns.	之間的關係。
+I certainly hope so...	我真心希望如此……
+Still, I'm quite baffled!	不過，我還是很困惑！
+I raised my son to have more	我把兒子養大，是要他在心碎的時候
+guts than to wallow in misery	更有骨氣，而不是沉溺於痛苦之中。
+when his heart's broken. And	而且
+I still have no idea how he got together with such a rich woman.	我還是不明白他是怎麼和這麼有錢的女人在一起的。
+Do you have any idea	你有什麼辦法
+how we can put an end	可以讓我們兩個城鎮
+to the hate between our	之間的仇恨
+two towns? I don't want to	結束嗎？我不想
+see this couple separated	看到這對情侶
+because of such pettiness.	因為這種小事而分開。
+Welcome to my humble	歡迎來到我簡陋的
+abode, adventurer. I'm	住處，冒險者。
+sorry if I'm a poor host.	如果招待不周，還請見諒。
+As you can see, we have	如你所見，我們必須
+to share this house with	和其他家庭共用這間房子，
+other families so we don't	所以我們沒有
+have much open space or	太多空間，也沒有隱私。
+privacy. I'm afraid we can't	恐怕連最基本的舒適
+afford even basic comfort.	都負擔不起。
+For now, this is the best	目前，這已經是
+we can do. We don't have	我們能做到的最好了。我們沒有
+the zeny to buy a house or	Zeny 可以買房子
+land, so we have no choice	或土地，所以別無選擇，
+but to endure through this...	只能忍耐下去……
+This city is full of sky	這座城市到處都是高聳入雲的
+high smokestacks and	煙囪，
+the droning hum of machines.	還有機器發出的嗡嗡聲。
+Sure, the air is polluted,	沒錯，空氣是被汙染了，
+but I think it's a fair price	但我認為為了財富
+to pay for wealth and a	和現代舒適的生活，
+modern life of comfort.	這是合理的代價。
+Screw the environment!	環境算什麼！
+I'd much rather live like	我寧願過這樣的生活，
+this than end up like those	也不想變得像
+backwards vagrants in that	那個骯髒的 Einbech 裡那些落伍的流浪漢。他們
+filthy Einbech. Don't they	難道不知道
+know that money makes	錢能使
+the world go 'round?	世界運轉嗎？
+a lucky gentleman, I'm sure.	我相信他是個幸運的人。
+look like shacks in comparison.	相比之下都像是破棚屋。
+beauty and elegance.	美麗與優雅。
+of the ''vain and extravagant	「虛榮又奢侈的」
+ancient era. But if this is true, I may have to rework my thesis...	古代。但如果這是真的，我可能得重寫我的論文了……
+sometimes, you know?	有時候，你知道的？
+and making out the sounds	並辨認出那些聲音
+for some weird reason.^000000	出於某種奇怪的原因。^000000
+I walked too much...	我走太多路了……
+and my body hurts.	身體好痛。
+Wawa, what is this~	哇哇，這是什麼～
+Hey, is that for me?	嘿，那是給我的嗎？
+Ahhh, it's exciting~	啊啊，好興奮～
+I love it.	我好喜歡。
+I want to unwrap it right now~	我現在就想拆開它～
+I'm grateful~	我好感激～
+Uhuhu.	嘿嘿嘿。
+Why hasn't the product	為什麼我一個月前
+that I ordered one month	訂的商品
+ago come yet?	還沒送來呢？
+I really wanted it.	我真的很想要它。
+I really love it~~	我真的好喜歡～～
+What is... it~~?	這是……什麼～～？
+It, it's a secret...	這、這是祕密……
+The more I study around here,	我在這附近研究得越多，
+the more I find strange things.	就發現越多奇怪的事物。
+It seems to stimulate my	這似乎激發了
+passion as a scientist?	我身為科學家的熱情？
+Are you Gerard?	你是 Gerard 嗎？
+Instructor Lugen sent	Lugen 教官
+me for an errand.	派我來跑腿。
+Ah! Supplies.	啊！補給品。
+The supplies that ran out.	用完的那些補給品。
+I am so hungry that	我餓得要命，
+I was considering	所以我正在考慮
+going back to the camp.	要回營地了。
+I really appreciate this.	真的很感謝你。
+You ran out of supplies, but	你的補給品用完了，但是
+you didn't go back to the camp?	你卻沒有回營地嗎？
+This place is really interesting	這個地方真的很有趣，
+and I don't want to leave at all.	我一點也不想離開。
+Please tell the instructor that	請告訴教官，
+I won't be back for some time.	我有一段時間不會回去了。
+Hhhh, I am starving.	呼……我餓死了。
+When will the supplies come?	補給品什麼時候才會來啊？
+It is killing me...	我快要撐不住了……
+Hu, I am full now.	呼，我現在吃飽了。
+Time to continue on	是時候繼續進行
+with the exploration!!!	探索了！！！
+I was born in a desert	我出生在沙漠，
+and have never seen	從來沒有見過
+a field so green.	如此翠綠的野外。
+So, to study here.	所以，在這裡做研究
+is very interesting.	非常有趣。
+By the way... is this a	對了……這是
+mushroom or a tree?	蘑菇還是樹呢？
+Hhh, I am cold...	呼……我好冷……
+Mr. Alberto, take this.	Alberto 先生，請收下這個。
+The Instructor sent	教官派我
+me on an errand.	來跑腿。
+I finally got it.	我終於拿到了。
+My coat...sniff.	我的外套……嗚嗚。
+It's freezing here.	這裡冷得要命。
+Sniff...	嗚嗚……
+Ah, I am sorry but...	啊，不好意思，但是……
+My hands are so cold	我的手太冷了，
+that I cannot open it.	沒辦法打開它。
+Can you open it for me?.	你可以幫我打開嗎？
+- Opening someone -	- 打開別人的 -
+- else's stuff makes -	- 東西會讓 -
+- me feel strange. -	- 我覺得很奇怪。 -
+Hopefully it'll warm you up.	希望這能讓你暖和一點。
+Yes I really appreciate it.	是的，真的很感謝你。
+It makes me feel alive.	讓我覺得自己還活著。
+that I am still alive.	我還活著。
+Sniff.	嗚嗚。
+It's so cold here~~	這裡好冷～～
+the wind chills me to the bones~	寒風冷到骨子裡了～
+I am still cold even	即使穿著這件厚重的外套，
+with this heavy coat.	我還是覺得很冷。
+I need to order more clothes.	我需要訂購更多衣服。
+What are these weird	這裡到處設置的
+structures set up	這些奇怪的
+here and there?	建築物是什麼？
+Huu, I made this and	呼，這是我做的，
+this is really great.	真的很棒。
+When I am back	等我回到
+to the motherland,	祖國之後，
+I will open a shop for it!!	我要為它開一間店！！
+Have you had it?	你吃過了嗎？
+My chocolate pie!!!	我的巧克力派！！！
+This food is a real miracle!!	這種食物真是奇蹟！！
+Where is she?	她在哪裡？
+I was just wandering	我只是在
+around Morroc and	Morroc 附近閒逛，
+became faint. then	然後就昏了過去。接著
+I found myself here.	我就發現自己在這裡了。
+I want to go back to my house.	我想回家。
+- You find a branch -	- 你發現了一根樹枝 -
+- You got the branch. -	- 你拿到了樹枝。 -
+- This branch is decayed. -	- 這根樹枝腐朽了。 -
+This is useless.	這沒有用。
+I need to find others...	我得去找其他的……
+- There's nothing useful. -	- 沒有任何有用的東西。 -
+Oh! Now you need to	喔！現在你需要
+knot it and finish it.	把它打結，完成它。
+And this post should be knotted.	而且這根柱子需要打結。
+Then please do it to that post.	那麼請對那根柱子也這樣做。
+This post is repaired.	這根柱子修好了。
+Please do the same thing	請對其他的柱子
+on the other posts.	也做同樣的事。
+Oh! Now you need to knot it and	喔！現在你需要把它打結，
+finish it.	完成它。
+Ohhh!!!!	喔喔喔！！！！
+The broken posts are perfectly fixed!	壞掉的柱子完美地修好了！
+Please go ahead and do	請繼續去做
+what you have to do.	你該做的事吧。
+Oh, me? Don't worry.	喔，我嗎？別擔心。
+I'm fine by myself.	我自己沒問題的。
+I'm Rumis Block, and	我是 Rumis Block，
+I'm working here on behalf of	我代表
+the monsternomics academy	怪物經濟學院
+from the Schwaltzvalt Republic.	來自 Schwaltzvalt 共和國，在這裡工作。
+Botanist Terris Block is	植物學家 Terris Block 是
+my older twin brother.	我的雙胞胎哥哥。
+This place is freezing. Not only	這個地方冷得要命。不只
+that, it's deserted and too	如此，還荒涼又太
+quiet... Everything around us is	安靜了……我們周圍的一切
+watching and threatening us.	都在監視並威脅著我們。
+You know, I didn't want to	你知道嗎，我本來不想
+come here...	來這裡的……
+In fact, none of us	事實上，我們誰都
+wanted to come here.	不想來這裡。
+I mean, no one knows	我是說，沒有人知道
+what kind of danger lurks	這裡潛伏著什麼樣的危險
+in this unknown world.	在這個未知的世界裡。
+It was my brother Terris who	是我哥哥 Terris 要
+wanted me to come along.	我一起來的。
+He was selected first as the	他最先被選為大陸探險隊的
+botanist of the continental	植物學家。
+expedition. He had to drag me	我本來不想來，
+here 'cuz I didn't want to come.	他硬是把我拖來這裡。
+I guess he didn't want to be	我想他是不想獨自一人
+alone in this world far away	待在這個遠離文明的世界，
+from civilization. Instead, he	所以才
+decided to drag me here and	把我拖來，
+force me to join the expedition	逼我加入探險隊，
+so he doesn't feel lonely!	這樣他就不會寂寞了！
+Why, do I sound like	怎麼，我聽起來像是
+someone blaming someone	在把自己人生的不幸
+else for the misery in his life?	怪罪到別人身上嗎？
+I'm telling you, it's the truth.	我告訴你，這是真的。
+There are people that want 	有些人想要
+to escape the expedition by	故意把自己弄病，
+getting themselves sick on purpose.	好逃離這趟探險。
+I know it's too late to	我知道現在抱怨
+complain now, but...	已經太遲了，不過……
+Every day I pray to God to	我每天都向神祈禱，
+let me go back home safely.	希望能平安回家。
+That's the only thing that	這是唯一支撐
+keeps me going. Everything	我走下去的事。這裡的一切
+around here is watching me.	都在盯著我看。
+It's suffocating, you know?	讓人喘不過氣，你懂嗎？
+When do you go back?	什麼時候回去嗎？
+That's the problem.	這就是問題所在。
+We Specialists are required	我們這些專家必須
+to submit our study reports	向探險隊的領導者
+to the expedition's leaders.	提交研究報告。
+We are here to explore	我們是來探索
+and study this world.	並研究這個世界的。
+I'm sure the management will	我相信管理階層會
+tell me when to go back, but	告訴我何時回去，但
+I don't expect it to be any time	我不覺得會很快。
+soon. It'll be at least after	至少要等到
+I submit my report.	我提交報告之後。
+I must tell you,	我必須告訴你，
+I hate this place!	我討厭這個地方！
+It gives me the creeps!	這裡讓我毛骨悚然！
+Yes, I'm a monster scholar	沒錯，我是個怪物學者，
+But I've been afraid of creatures even when I was on the Rune Midgard Continent...	但即使在 Rune Midgard Continent 的時候，我就一直很怕生物……
+No, but can't you see?	不，難道你看不出來嗎？
+This place is totally new to me,	這個地方對我來說完全陌生，
+and everything is so unknown...	一切都是那麼未知……
+I may be a monster scholar,	我也許是個怪物學者，
+but I'm afraid...	但我很害怕……
+Of many things...	害怕很多事物……
+The president of United	United Midgard Corporation 的
+Midgard Corporation has	總裁
+asked me to find some	要我找一些
+monsters that are edible.	可以食用的怪物。
+But look outside. Look!	但你看看外面。看啊！
+Do you see Mandragoras	你有看到躲在冰冷灌木叢中的
+hiding in the icy bushes?	Mandragora 嗎？
+Those are called ^3131FFNepentheses^000000.	那些叫做 ^3131FFNepenthese^000000。
+Aren't they quite savage-	它們看起來不是很兇猛
+looking and intimidating?	又嚇人嗎？
+They look as if they	它們好像
+want to sting me with	想用那些尖銳的刺
+those sharp thorns!	來螫我一樣！
+I'd rather starve to	我寧可餓死，
+death than study	也不要研究
+those dangerous and	那些危險又
+grotesque monsters!	醜陋的怪物！
+No one can dare	在這麼危險的環境中，
+venture through	沒有人敢
+such a threatening	冒險
+environment!	穿越！
+I'm scared of this place.	我很害怕這個地方。
+in this area.	在這個區域。
+keep destroying the precious meters	不斷破壞珍貴的儀表，
+with their ^3131FFHeinous Hoops^000000!	用牠們的 ^3131FFHeinous Hoops^000000！
+of them as possible	盡可能多的
+Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	總之，每找到 0000FF10 頁^000000 報告，請就帶來給我。我會試著把它們整理好。
+he is quiet sometimes.	他有時很安靜。
+^3355FFThat was the last page of the journal. You picked it up so that you can bring it over to ^3131FFTarsha.^000000	^3355FF那是日誌的最後一頁。你把它撿了起來，好帶去給 ^3131FFTarsha^000000。
+passes within the boiler.	在鍋爐內通過。
+steam engine.	蒸汽引擎。
+Stone and Ymir's Heart Piece.	Stone 和 Ymir's Heart 的碎片。
+tenured professor at Juno	Juno 的終身教授
+result of his work for them is the invention of the Rune Stone.	他為他們工作的成果，就是發明了 Rune Stone。
+creation process.	製作過程。
+this, would you now?	你現在不會這麼做吧？
+like a dream come true~	就像美夢成真一樣~
+I don't know much about him.	我對他不太了解。
+to the archive has already	前往檔案室的人
+seen you holding the file.^000000	已經看到你拿著那份檔案了。^000000
+Airship. Wait, wait...	Airship。等等，等等……
+Airship's flight mechanics.	Airship 的飛行原理。
+Airship, alright? Now hurry!	Airship，好嗎？現在快點！
+^333333Total of correct numbers	^333333正確數字的總數
+Total of correct numbers misplaced: ^ff0000%s^333333.	位置錯誤的正確數字總數：^ff0000%s^333333。
+Please use these results	請利用這些結果
+to make a more accurate guess.^000000	做出更準確的猜測。^000000
+^FF0000The correct password	^FF0000正確的密碼
+for this session was	在這次遊戲中是
+^000000%s^FF0000 - ^000000%s^000000 - ^000000%s^FF0000. Password	^000000%s^FF0000 - ^000000%s^000000 - ^000000%s^FF0000。密碼
+will now be reset.^000000	現在將被重設。^000000
+various people.	各式各樣的人。
+^000099How he makes things up so randomly... I don't have anything to say anymore...^000000	^000099他怎麼能這麼隨便亂編啊……我已經無話可說了……^000000
+%s is you doing whatever Shenime tells you to do and finding out the truth...?	%s 就是你照著 Shenime 說的去做，並找出真相……嗎？
+We have to take care of the Orb and Shenime, but the biggest problem right now is %s taking care -.	我們得處理 Orb 和 Shenime，但現在最大的問題是 %s 負責處理 -。
+Then we return to the problem of %s- ....	那我們回到 %s- 的問題上……
+Let Kar proceed with the official works and %s let - be in charge of finding Shenime.	讓 Kar 去處理正式的公務，而 %s 就讓 - 負責尋找 Shenime。
+^FF0000%s^000000 for game ^C1653E%s^000000.	^FF0000%s^000000 給遊戲 ^C1653E%s^000000。
+^FF0000%s^000000 the flag for game ^C1653E%s^000000.	^FF0000%s^000000 遊戲 ^C1653E%s^000000 的旗幟。
+This is why this grudge must be resolved.	所以這份怨恨必須化解。
+Please bring the ^FF0000Slate Piece^000000.	請帶來^FF0000石板碎片^000000。
+You have a good heart young man!	年輕人，你有一顆善良的心！
+You will see a ^0000FFMalaya Immigrant^000000.	你會看到一位^0000FFMalaya 移民^000000。
+Let's tell the ^0000FFOld Legend Teller^000000 in Malaya	我們去告訴 Malaya 的^0000FF老傳說講述者^000000
+about what I discovered.	我所發現的事吧。
+I must tell what I know to the ^0000FFOld Legend Teller^000000	我必須把我所知道的告訴^0000FF老傳說講述者^000000
+in Malaya.	在 Malaya 的那位。
+the missing people	失蹤的人們
+Would you visit ^0000FFOld Legend Teller^000000	有空的時候，你能去拜訪一下^0000FF老傳說講述者^000000
+when you have a chance?	嗎？
+I could always use help getting rid of sea anemones.	我隨時都需要人幫忙清除海葵。
+Hello. Are you new to this place? You should be ^FF0000at least Level 99 (job 70)^000000 to stay here comfortably?	你好。你是第一次來這裡嗎？想在這裡待得舒適，你應該要有^FF0000至少 99 等（職業等級 70）^000000吧？
+Grr, I can't believe you! You're getting only half your dinner tonight!	哼，真不敢相信你！今天晚上你只能吃一半的晚餐！
+He's an angel when he's in sleep, but... sigh... I already have a headache, just thinking about what he might do when he wakes up ^FF0000after 4:00 a.m.^000000	他睡著的時候像個天使，可是……唉……光是想到他^FF0000凌晨 4:00 過後^000000醒來會做什麼事，我就已經頭痛了。
+Adventurer, thank you for coming back. We've checked all the holes Spotty dug inside the village, but we couldn't find what we were looking for. He must have taken it to the wasteland.	冒險者，謝謝你回來。我們已經檢查過 Spotty 在村子裡挖的所有洞，但沒找到我們要找的東西。牠一定是把它帶到荒野去了。
+As I told you before, we've got something for you this time: ^0000CD1 Rock Ridge Coin^000000. Say, could you help us?	就像我之前說的，這次我們有東西要給你：^0000CD1 個 Rock Ridge Coin^000000。你能幫幫我們嗎？
+Today Spotty took a %s. Could you look for it? It may be easily replaceable, but I can't keep buying things every time Spotty takes something.	今天 Spotty 叼走了 %s。你能幫忙找找嗎？它也許很容易買到替代品，但我不能每次 Spotty 叼走東西就一直重新買。
+By the way, what's that shining thing in your hand?	對了，你手上那個閃閃發亮的東西是什麼？
+Oh, you want to ^FF0000lighten your bag^000000 first before showing it to me. Sure!	喔，你想先^FF0000減輕背包的負擔^000000再給我看嗎？沒問題！
+Spotty tired itself out and fell asleep. Could you come back tomorrow after 4:00 a.m.? We'll have something to give you next time.	Spotty 累壞了，已經睡著了。你能明天凌晨 4:00 過後再來嗎？下次我們會有東西要給你。
+Did you find what we asked? I can't see it because you're carrying too much stuff with you. Could you ^FF0000lighten your bag^000000 first?	你找到我們要的東西了嗎？你身上帶的東西太多，我看不到。可以請你先^FF0000減輕背包的負擔^000000嗎？
+Those evil bandits, how could they shoot their guns near puppies?	那些邪惡的強盜，怎麼可以在小狗附近開槍呢？
+Ah, you must have forgotten about your payment. Please go ^FF0000make some room in your bag^000000 for it.	啊，你一定是忘了領取報酬。請去^FF0000把背包騰出一些空間^000000來放它。
+Honey! Did Spotty take my watch?	親愛的！Spotty 是不是拿走了我的手錶？
+Let me see what time it is... It's not past ^FF00004:00 a.m.^000000 yet. Could you come back later?	我看看現在幾點……還沒過^FF0000凌晨 4:00^000000呢。你能晚點再來嗎？
+Adventurer, I've been waiting for you! You came to avenge Spotty on the Buffalo Bandits, right?	冒險者，我一直在等你！你是來為 Spotty 向 Buffalo Bandits 報仇的，對吧？
+As usual, please hunt ^FF00003 bandits of each kind: yellow, black, and white mane^000000.	和往常一樣，請狩獵^FF0000黃色、黑色、白色鬃毛的強盜各 3 隻^000000。
+This appears to be the puddle to the %s	這似乎就是通往 %s 的水窪
+I hear that there are more ^0000FFLope's Clues^000000	我聽說還有更多的^0000FFLope's Clues^000000
+in the Hazy Forest.	在 Hazy Forest。
+Many ^006400Memorial Dungeon^000000s exist, but we will give you hints to help you find Memorial Dungeon in the world of Midgard.	^006400Memorial Dungeon^000000 有很多，但我們會給你一些提示，幫助你在 Midgard 世界中找到 Memorial Dungeon。
+how much %s	多少 %s
+Check how many %s	檢查有多少 %s
+Click the ^0000cdquest icon in the main menu located in the upper left corner.	點擊位於左上角主選單中的^0000cd任務圖示。
+2. The guild master of the	2. 公會會長是
+^ff0000%s^000000 guild, is ^0000FF%s^000000.	^ff0000%s^000000 公會的會長是 ^0000FF%s^000000。
