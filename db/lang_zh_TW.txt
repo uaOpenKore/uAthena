@@ -16046,3 +16046,63 @@ We shall spread our blackened wings and be the vengeful striking hammer of god.	
 We shall flow a river forth to thee, and teeming with souls shall it ever be.	我們將向你奔流成河，其中永遠充滿靈魂。
 ...You don't have to be afraid of me...	……你不必怕我……
 ...excuse me...?	……不好意思……？
+You just interrupted my meditation, I should break your legs...	你打斷了我的冥想，我該打斷你的腿……
+I will give you a chance to explain why you interrupted me.	我給你個機會解釋你為什麼打擾我。
+Well, start explaining... or you'll be crawling soon...	好，開始解釋吧……不然你很快就得用爬的了……
+Touha sent me.	是 Touha 派我來的。
+Sorry, nothing.	抱歉，沒事。
+...you must have a death wish to have interrupted me intentionally...	……故意打擾我，你一定是不想活了……
+Well then, let's see....	那麼，讓我看看……
+....your body seems..	……你的身體似乎……
+strengthened. Good...	變強了。很好……
+What did you do with Touha?	你和 Touha 做了什麼？
+We recited a holy pledge.	我們唸誦了神聖的誓詞。
+... I see...	……我明白了……
+Didn't he do anything for you?	他沒有為你做什麼嗎？
+He taught me about being a monk.	他教了我成為武僧的道理。
+He modified my body.	他改造了我的身體。
+That is unimportant to me...	那對我來說不重要……
+Stop disturbing me and go away!	別再打擾我，走開！
+The teachings of becoming a monk are learned after becoming one.	成為武僧的教誨，要在成為武僧之後才能學到。
+This is not what I am looking for...	這不是我要的……
+Very well, you seem to realize your body has something new inside.	很好，你似乎察覺到身體裡有了新的東西。
+Well then, we shall move on to the next step...	那麼，我們進入下一步……
+...You interrupted me to tell me that...?	……你打擾我就為了說這個……？
+Get lost before I break your legs...	在我打斷你的腿之前快滾……
+Alright... well we have two tests...	好吧……我們有兩種測驗……
+Choose which one you want to do...	選擇你想做的那一個……
+Gathering mushrooms	採集蘑菇
+Marathon	馬拉松
+Hmm....gathering mushrooms. So you want to test your tolerance huh?	嗯……採集蘑菇。所以你想考驗自己的忍耐力是吧？
+Good choice. Forcing your physical limits to their boundaries and grants a higher amount of self control.	好選擇。把體能逼到極限，能帶來更強的自制力。
+So, are you ready? You won't need anything but a great deal of determination.	那麼，準備好了嗎？除了強大的決心，你什麼都不需要。
+The gathering mushroom test is intended,	採集蘑菇測驗的目的，
+to test your patience.	是考驗你的耐心。
+Other monk candidates will be with you for the same test,	其他武僧候選人也會和你一起參加同樣的測驗，
+The more people that are there, the less mushrooms they'll find.	人越多，每個人能找到的蘑菇就越少。
+So I hope you will understand that they are testing their patience, just like you.	所以希望你能理解，他們和你一樣都在考驗自己的耐心。
+Welcome back, did you prepare? You won't need anything except strong legs.	歡迎回來，準備好了嗎？除了強壯的雙腿，你什麼都不需要。
+The marathon is intended,	馬拉松的目的，
+to test your self-control ability.	是考驗你的自制能力。
+All you have to do is run around the building as many times as you're required.	你只要繞著建築物跑規定的圈數就行。
+Well... get going.	好……出發吧。
+Now, go visit 'Tomoon'. How many times should I tell you this?	現在，去拜訪「Tomoon」。這件事我要跟你說幾次？
+Now you have a lot of chance to damage your body because you're so exhausted right now.	你現在非常疲憊，身體很容易受傷。
+'Tomoon' is staying in a deepest place inside a building near this abbey.	「Tomoon」待在這座修道院附近一棟建築的最深處。
+Hmmmm....!!	嗯嗯嗯……！！
+....this place is for those	……這個地方是給
+ in testing for becoming a monk.	 正在接受武僧測驗的人的。
+Huh? Did you just say Boohae?	嗯？你剛才說 Boohae？
+Boohae... tends to hide in some quite places, so you might not be able to find him. For instance... a corner...	Boohae……喜歡躲在安靜的地方，所以你可能找不到他。比如說……某個角落……
+Is your name %s?	你的名字是 %s 嗎？
+Alright you're cool... go on in. Your test is waiting for you. Good luck.	好，你沒問題……進去吧。你的測驗在等著你。祝你好運。
+Yeah right, I know who you are... get in there... your test is ready.	是啦，我知道你是誰……進去吧……你的測驗準備好了。
+...please be quiet inside.	……裡面請保持安靜。
+So, which test do you want to do...?	那麼，你想做哪一種測驗……？
+From what I've heard, you chose the mushroom test...	據我所知，你選擇了蘑菇測驗……
+Oh well, it's still your choice.	唉，那還是你的選擇。
+Well, as far as I've been told, you chose the marathon test...	嗯，據我所知，你選擇了馬拉松測驗……
+Oh well, it's your choice.	唉，那是你的選擇。
+You can choose which one you want.	你可以選擇你想要的那一個。
+Tolerance - Gathering Mushrooms	忍耐力 - 採集蘑菇
+Self-Control - Marathon	自制力 - 馬拉松
