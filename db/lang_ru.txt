@@ -77909,7 +77909,6 @@ You have used %s to create ^999900%s Essence^000000.	Ты использовал %s, чтобы со
 ^008800The %s Essence will last permanently, unless there's a problem.^000000	^008800Эссенция %s будет действовать постоянно, если не возникнет проблем.^000000
 ^008888You have failed to refine the essence using %s.^000000	^008888Тебе не удалось очистить эссенцию с помощью %s.^000000
 You've already created %s Essence in this area.	Ты уже создал Эссенцию %s в этой местности.
-<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!	<font color = 2ECCFA>Clean</font> through your <font color = DF0101>cramped</font> stomach with a glass of <i>refreshing</i> <b>%s</b>!
 I was tasked with assisting Map Examiners in promoting the Monster Society in the city and managing %s vending machines.	Мне поручили помогать Исследователям карт, рекламировать Общество монстров в городе и управлять торговыми автоматами %s.
 Yes, if you buy me a bottle of %s, I will warp it in a cool and refreshing way.	Да, если купишь мне бутылку %s, я телепортирую тебя прохладно и освежающе.
 You seem to have finished drinking the %s?	Похоже, ты уже допил %s?
@@ -99432,8 +99431,6 @@ Sorry, maybe I should ask someone else for help...	Извини, наверное, стоит попро
 Thank you for coming back so quickly.	Спасибо, что так быстро вернулся.
 Thanks to your work, data collection has never been easier.	Благодаря твоей работе собирать данные ещё никогда не было так легко.
 I'll send the results to the investigation team soon, thank you!!	Я скоро отправлю результаты исследовательскому отряду, спасибо!!
-It has an <b>excellent effect</b> on urgency, overeating and indigestion.	Обладает <b>отличным эффектом</b> при срочных позывах, переедании и несварении.
-<font size = 10, color = DF0101>Caution: There is a report that excessive consumption of the product in a state of accumulated fatigue due to its strong carbonation effect may cause temporary memory loss.</font>	<font size = 10, color = DF0101>Внимание: есть сообщение, что чрезмерное употребление продукта в состоянии накопленной усталости из-за сильной газированности может вызвать временную потерю памяти.</font>
 I'm Mumuz, Assistant Superintendent of the Juno Monster Society.	Я Mumuz, помощник смотрителя Общества монстров Juno.
 Hey, I'm Mumuz, the assistant of the Juno Monster Society.	Эй, я Mumuz, помощник Общества монстров Juno.
 The Society has recently determined that some regional monsters have become excessively ferocious or have increased their numbers.	Недавно Общество выяснило, что некоторые местные монстры стали чрезмерно свирепыми или их стало больше.
