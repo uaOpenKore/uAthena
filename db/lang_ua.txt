@@ -129357,3 +129357,303 @@ but realize that there are those who	але усвідом, що є ті, хто
 forget their identity while training in a cage	забуває, хто вони, тренуючись у клітці,
 like those here.	як ті, що тут.
 I am the noble Prontera's	Я шляхетний лицар Prontera
+Aesop Razia of 7th Cavalry Division.	Aesop Razia з 7-го кавалерійського підрозділу.
+If you want to call me, you have	Якщо хочеш до мене звернутися,
+no need to call me by my surname.	не треба називати мене на прізвище.
+Call me Aesop.	Клич мене Aesop.
+Still, should you want to observe,	Утім, якщо хочеш спостерігати,
+do so with respect and honour	роби це з повагою й честю
+of a proud knight.	гордого лицаря.
+This skill that I will teach you	Це вміння, якого я тебе навчу,
+^FF0000has no effect on the skill tree	^FF0000не впливає на дерево вмінь,
+^FF0000and is earned only as a quest skill	^FF0000отримується лише як квестове вміння
+^FF0000and is able to be used as an active skill.^000000	^FF0000і використовується як активне вміння.^000000
+^FF0000It requires 40 sp each time	^FF0000Щоразу воно потребує 40 sp
+^FF0000and is used against one opponent.	^FF0000і застосовується проти одного супротивника.
+The distance to your enemy is	Відстань до ворога —
+the key to the damage, and the	ключ до шкоди: що
+furthur you are to you opponent,	далі ти від супротивника,
+stronger that attack.	то сильніша атака.
+But according to those terms,	Але за тими ж умовами
+you require a moment to recover	після атаки тобі потрібна мить, щоб
+after a charge. Thus, it cannot	оговтатися. Тож ним не можна
+be abused frequently.	часто зловживати.
+Rest information can be gathered	Решту можеш дізнатися
+yourself. Yes... the	сам. Так...
+skill's name is ^FF0000Charge Attack^000000.	вміння зветься ^FF0000Charge Attack^000000.
+It's not a fancy name,	Назва не вишукана,
+but you instantly get the	але одразу уявляєш
+image of the attack, so that's good.	атаку, тож це добре.
+I will not give up and	Я теж не здамся й
+strive in honour of Knighthood as well.	боротимусь на честь лицарства.
+FOR THE HONOUR OF KNIGHTHOOD!.	ЗА ЧЕСТЬ ЛИЦАРСТВА!.
+HIIYAH!!	ХІ-ЙЯ!!
+TAAA!	ТА-А-А!
+- You can hear the shoutings -	- Чути вигуки -
+- of training. They seem to be the -	- тренування. Схоже, це ті -
+- knights that Aesop was talking about. -	- лицарі, про яких казав Aesop. -
+- They were working very hard. -	- Вони дуже старанно працювали. -
+- Just looking at them is -	- Досить лише на них -
+- enough. -	- подивитися. -
+- You can see the Cavalry Division -	- Видно, як кавалерійський підрозділ -
+- training very hard. -	- дуже старанно тренується. -
+- The loud shoutings are quite annoying, -	- Гучні вигуки досить дратують, -
+- but they are working hard -	- але вони старанно працюють -
+- and looking good. -	- і виглядають добре. -
+Work, work! We still have a long	Працюйте, працюйте! До перерви ще
+time until break! No one notices	далеко! Ніхто не помітить,
+if you die during training,	якщо ви загинете на тренуванні,
+so adapt yourself accordingly!	тож пристосовуйтеся!
+You always train and nothing's changed!	Ви весь час тренуєтеся, а нічого не змінилося!
+Training is still training, so work hard!	Тренування є тренування, тож працюйте старанно!
+You're all still young grasshoppers!	Ви всі ще зелені коники!
+You have a wide future	У вас широке майбутнє
+ahead of yourselves!	попереду!
+Work hard! The future of	Працюйте старанно! Майбутнє
+Prontera rests on our shoulders!	Prontera на наших плечах!
+Our goal is to protect the people	Наша мета — завжди захищати людей
+of Prontera at all times!	Prontera!
+Since a knight was hired by the nation,	Оскільки лицаря найняла держава,
+the salary is very high, you know.	платня дуже висока, знаєте.
+You don't even have to do anything.	Навіть нічого робити не треба.
+Just train and money rolls right in.	Просто тренуйся, а гроші самі течуть.
+I'm gonna spend a few years here	Пробуду тут кілька років,
+and when I have crazy amount of money,	а коли матиму шалені гроші,
+I'm gonna retire and play.	піду у відставку й розважатимуся.
+Eek, I have to pretend I'm working	Ой, треба вдавати, що я дуже
+really hard. Go away.	старанно працюю. Ідіть геть.
+HIYA! HEEYA! HOOHAH!!	ХІ-ЙЯ! ХІ-Є! ХУ-ХА!!
+Humph, gives so much pressure.	Хмф, такий тиск.
+Hurray for Prontera Knights!	Слава лицарям Prontera!
+When I get my paycheck,	Коли отримаю платню,
+I'm gonna get my wife a jeweled necklace.	куплю дружині намисто з коштовностями.
+She'll love it!	Вона буде в захваті!
+Let's see... how long until payday?	Подивімося... скільки до дня платні?
+Calculating date itself is	Рахувати дні саме по собі
+quite entertaining, too..	досить цікаво..
+Everyday brings money~	Щодня приносить гроші~
+It was a good idea to join knights, hahaha.	Добра була ідея вступити до лицарів, ха-ха-ха.
+Yep... the Cavalry has no future...	Так... кавалерія не має майбутнього...
+Well since I have nowhere to go,	Що ж, оскільки мені нікуди йти,
+might as well as spend time here,	можна й побути тут,
+Just do what they tell me to do...	Просто роби, що кажуть...
+Nothing much to see in life.	Нічого особливого в житті.
+...No talking while training!	...Не розмовляти під час тренування!
+Hey wait.. Why doesn't	Гей, стривайте.. Чому
+Aesop ever train with us?	Aesop ніколи не тренується з нами?
+If you fought ^FF0000Wild Rose^000000 or ^FF0000Myst Case^000000	Якщо ти колись бився з ^FF0000Wild Rose^000000 чи ^FF0000Myst Case^000000,
+in the past, do you not have	то хіба тобі не
+to spend time training?	треба тренуватися?
+All he ever talks about is	Він тільки й говорить,
+when he caught them two	як спіймав тих двох
+monsters. So annoying!	монстрів. Так дратує!
+Does a knight have to get ^FF0000five Candy Canes^000000 and	Хіба лицар має добути ^FF0000п'ять Candy Cane^000000 і
+^FF0000 three witherless roses^000000	^FF0000 три witherless rose^000000,
+to be useful in this world?	щоб бути корисним у цьому світі?
+Dangit, I heard it so much,	Трясця, я стільки разів це чув,
+I memorized the darn thing.	що вивчив напам'ять.
+And he just encages himself	А ще він замикається в собі
+talking about some new technique or something	весь час балакаючи про якийсь новий прийом
+all the time. What a weirdo.	чи щось таке. Дивак.
+Training..is....so...(pant) hard.	Тренуватися..так...(хекає) важко.
+(pant pant) You have to consider	(хек-хек) Треба зважати й на
+us knights with no strength! We	нас, лицарів без сили! Ми
+have to live together...just because we're...	мусимо жити разом...лише тому, що ми...
+out of shape...its...not a sin. (pant)	не у формі...це...не гріх. (хекає)
+What new magic spells will I discover today......??	Які ж нові закляття я відкрию сьогодні......??
+Hey! My friend! I see that you are a magic user.  If you look within yourself, you'll find that you have... 'HIDDEN ABILITIES'!!	Гей! Друже! Бачу, ти маг. Якщо зазирнеш у себе, то знайдеш... 'ПРИХОВАНІ ЗДІБНОСТІ'!!
+'Hidden Abilities'.....?	'Приховані здібності'.....?
+For many years I studied the ancient magic of Geffen, and I recently re-discovered a forgotten magic spell that is quite useful.	Багато років я вивчав давню магію Geffen і нещодавно знову відкрив забуте закляття, дуже корисне.
+The spell uses your 'pyschokinetic energy' to 'coat' your body in a magical shield, protecting you from enemy attacks.	Закляття використовує твою 'психокінетичну енергію', щоб 'вкрити' тіло магічним щитом, що захищає від ворожих атак.
+Only highly trained magic users can learn this amazing spell.	Лише добре натреновані маги можуть вивчити це дивовижне закляття.
+Those who want to use this spell must tap into the hidden energies and abilities buried deep within!	Хто хоче користуватися цим закляттям, мусить відкрити приховані глибоко всередині енергії та здібності!
+The spell is called ^5555FF'Energy Coat'^000000!.  Would you like me to teach it to you?	Закляття зветься ^5555FF'Energy Coat'^000000!. Хочеш, я тебе навчу?
+Wow! Sounds great!	Ого! Звучить чудово!
+Meh... not interested.	Ме-е... не цікаво.
+In order for me to teach you this spell I will need the following items:	Щоб я навчив тебе цього закляття, мені потрібні такі предмети:
+You will also need to have a sufficient amount of experience.  For Mages, a job level of at least 35 is needed.	А ще тобі потрібен достатній досвід. Для Mage потрібен рівень професії щонайменше 35.
+Wizards and Sages are high level magic users and can learn the skill at any job level.	Wizard і Sage — високорівневі маги, вони можуть вивчити вміння на будь-якому рівні професії.
+When you are fully trained and have all of the required items come back and see me.	Коли будеш повністю натренований і матимеш усі потрібні предмети, приходь до мене.
+Hmf! Suit yourself.  Don't come complaining to me when get beat up by a bunch of spores!!	Хмф! Як знаєш. Тільки не приходь мені скаржитися, коли тебе відлупцює зграя спор!!
+The wise man must have patience!  Prepare yourself and return when you are ready.	Мудрець мусить мати терпіння! Підготуйся й повертайся, коли будеш готовий.
+Ohh my, ohh my...... This is going to be swell.  Hand over the items... Thank you.	О-о, о-о...... Це буде чудово. Давай предмети... Дякую.
+You can now use the spell, 'Energy Coat'!! Use it wisely my friend!	Тепер ти можеш користуватися закляттям 'Energy Coat'!! Користуйся мудро, друже!
+Didn't you listen to my explanation? You need a job level of at least 35 to learn 'Energy Coat'.	Ти що, не слухав моє пояснення? Щоб вивчити 'Energy Coat', потрібен рівень професії щонайменше 35.
+Didn't you listen to my explanation? You need the following items for me to teach you 'Energy Coat':	Ти що, не слухав моє пояснення? Щоб я навчив тебе 'Energy Coat', потрібні такі предмети:
+Well hello there.  The 'Energy Coat' skill is great, isn't it? Anyway, good luck with your journey.	Ну привіт. Уміння 'Energy Coat' чудове, правда? Хай там як, щасти в мандрах.
+Muahahahahhhahahahahhahah!!	Муа-ха-ха-ха-ха-ха-ха-ха-ха-ха!!
+Pukakakakakkakakakakakakaka!!	Пу-ка-ка-ка-ка-ка-ка-ка-ка-ка-ка!!
+Necko's store is closed right now.  Come back later..... Hehe....	Крамниця Necko зараз зачинена. Приходьте пізніше..... Хе-хе....
+Oh! Did you come here because you were intrigued by my boisterous voice? My voice is quite loud, isn't it?	О! Ти прийшов, бо тебе зацікавив мій гучний голос? Голос у мене досить гучний, правда?
+After all you heared it from a far off distance.	Зрештою, ти почув його здалеку.
+I'll let you in on something....... My voice is more than just loud..... it's actually quite unique......	Відкрию тобі одну річ....... Мій голос не просто гучний..... він насправді досить незвичайний......
+You see, I know a skill that lets me shout in a way that actually helps me.... It is the ^3355FFCrazy Uproar^000000 skill!!!	Розумієш, я знаю вміння, яке дає змогу кричати так, що це мені допомагає.... Це вміння ^3355FFCrazy Uproar^000000!!!
+Crazy Uproar uses your loud voice to boost your battle spirit!	Crazy Uproar використовує твій гучний голос, щоб підняти бойовий дух!
+The skill requires ^FF55338 sp^000000 to use and in turn you will receive an additional ^3355FF4 STR for 5 min^000000!!	Уміння потребує ^FF55338 sp^000000, а натомість ти отримаєш додатково ^3355FF4 STR на 5 хв^000000!!
+This skill is very useful.  To learn it you must learn the essentials of sound.  There was a singer in Payon that taught sound theory.......	Це вміння дуже корисне. Щоб вивчити його, треба опанувати основи звуку. У Payon була співачка, що викладала теорію звуку.......
+Unfortunately that person passed away so you can no longer learn those essentials..............	На жаль, вона померла, тож тих основ уже не вивчити..............
+Aww.... you look disappointed.... Do you really want to learn Crazy Uproar??	О-о.... ти, схоже, розчарований.... Ти справді хочеш вивчити Crazy Uproar??
+Hmm..... I will teach you then, that is, if you truly wish to learn.  You will have to train your vocal cords.	Хм..... Тоді я тебе навчу, тобто якщо ти справді хочеш учитися. Тобі доведеться тренувати голосові зв'язки.
+You will also need to gather these items:	А ще тобі треба зібрати такі предмети:
+Come back when you are ready! I think I shall do a little vocal training myself........	Повертайся, коли будеш готовий! А я, мабуть, і сам трохи потренуюся голосом........
+Bbooowuuuuuuuuuuuuuuuuuuuuuuuuuh!!	Бу-у-у-у-у-у-у-у-у-у-у-у-у-у-ух!!
+Once you've reached a ^3355FFjob level of 15^000000 come back and see me.  I'll tell you all about the secret to my voice.....	Коли досягнеш ^3355FFрівня професії 15^000000, приходь до мене. Я розповім тобі всі секрети свого голосу.....
+Uahahahahahahhahahahahahaha!	У-а-ха-ха-ха-ха-ха-ха-ха-ха-ха-ха!
+Kyukwakakakakkakakakakakkakaka!	Кю-ква-ка-ка-ка-ка-ка-ка-ка-ка-ка-ка!
+Oh You've gathered the items! Very good, very good.  Now it's time to start your training.....	О, ти зібрав предмети! Дуже добре, дуже добре. Тепер час почати тренування.....
+Repeat after me: Fa fa fa fa fa.... So so so so so..... La la la la la.... Mi mi mi mi mi mi......	Повторюй за мною: Фа-фа-фа-фа-фа.... Соль-соль-соль-соль-соль..... Ля-ля-ля-ля-ля.... Мі-мі-мі-мі-мі-мі......
+~several hours later~	~кілька годин потому~
+Raaaaaawwwwrrrrrrrrrrr!....... Ha ha!! Excellent.  Your voice is now finely tuned for ^3355FFCrazy Uproar^000000.  Good job.	Р-р-р-р-ра-а-а-ау-у-у-у!....... Ха-ха!! Чудово. Тепер твій голос налаштований для ^3355FFCrazy Uproar^000000. Молодець.
+You need to get these items for Crazy Uproar:	Для Crazy Uproar тобі треба дістати такі предмети:
+Hello again.  I can tell by the sound of your mighty voice that you are becoming very good at Crazy Uproar.	Знову привіт. За звуком твого могутнього голосу чую, що Crazy Uproar у тебе виходить дедалі краще.
+I am a merchant that deals with many things.  My name is Charlron.  If you ever find anything interesting, come back and try to negotiate a deal with me.	Я торговець, що має справу з багатьма речами. Мене звати Charlron. Якщо колись знайдеш щось цікаве, приходь спробувати зі мною домовитися.
+Welcome young one.  Is selling fun for you? I am the merchant Charlron.	Ласкаво просимо, юначе. Тобі подобається торгувати? Я торговець Charlron.
+Aren't you tired of your old, and plain looking cart? Well I can help.	Тобі не набрид старий і простий на вигляд візок? Що ж, я можу допомогти.
+I have been doing some research on cart design recently and have come up with some new and interesting designs for the cart.	Нещодавно я досліджував дизайн візків і придумав кілька нових цікавих варіантів.
+I can change the way your cart looks for you.  Of course some conditions need to be met......	Я можу змінити вигляд твого візка. Звісно, мають бути виконані деякі умови......
+First you will need to bring me these items:	Спершу тобі треба принести мені такі предмети:
+I'm a pretty famous merchant, so I don't really do business with beginners but..........	Я досить відомий торговець, тож з новачками справ не веду, але..........
+Once you've reached ^3355FFjob level 30^000000 I may consider doing business with you.	Коли досягнеш ^3355FFрівня професії 30^000000, я, може, подумаю про справи з тобою.
+Oh good, you have all of the items.  Well here you are..... Hmm?... Oh these are the design sheets for your cart.	О, добре, у тебе всі предмети. Що ж, ось..... Хм?... О, це креслення для твого візка.
+Now that you have the proper materials, just follow these guides to make your cart look spectacular.	Тепер, коли в тебе є потрібні матеріали, просто дотримуйся цих інструкцій, і твій візок виглядатиме ефектно.
+Good luck, see you around	Щасти, до зустрічі
+Come back when you've brought me these items:	Повертайся, коли принесеш мені такі предмети:
+Heh heh... It's nice to see fancy looking carts like yours on the streets of town.  Well back to the drawing board....	Хе-хе... Приємно бачити на вулицях міста такі ошатні візки, як у тебе. Що ж, назад до креслень....
+Hmm... a young merchant.  You must use carts too right? Since you have to do all of that vending.....  But is that all you use your cart for?	Хм... молодий торговець. Ти ж теж користуєшся візком, так? Адже тобі треба торгувати..... Але хіба ти користуєшся візком лише для цього?
+I researched some ways of using the cart differently.  One way involved cooking ramen and another involved jump-roping (don't ask).	Я досліджував, як ще можна використати візок. Один спосіб — варити рамен, інший — стрибати через скакалку (не питай).
+Still none of my new ideas were satisfactory.	Але жодна з моїх нових ідей мене не задовольнила.
+I know what you mean.	Розумію, про що ви.
+You KNOW what I MEAN!! HOW the HECK would YOU KNOW what I MEAN????	Ти РОЗУМІЄШ, про що Я?! ЗВІДКИ це ТИ знаєш, про що Я????
+In despair, I wandered through the fields with my cart.  Day after day I did this.... I was in a daze....	У відчаї я блукав полями зі своїм візком. День за днем. Я був як у тумані....
+Then I crossed paths with a very strong monster! I knew immediately that my life was in danger!	Аж раптом я натрапив на дуже сильного монстра! Я одразу зрозумів, що моє життя в небезпеці!
+I thought to myself, 'Why me! A weaponless, armorless merchant!?'	Я подумав: 'Чому я! Торговець без зброї й обладунків!?'
+I was scared to death... hoping that this would not be the end of me.  With what strength I had left, I tried a desperation move.....	Я до смерті злякався... сподіваючись, що це не кінець. З останніх сил я зробив відчайдушний хід.....
+I used my cart to attack the monster!!	Я атакував монстра візком!!
+Just like that the monster was defeated!! Finally I had found another excellent use for the cart! A WEAPON!!!	І отак монстра було переможено!! Нарешті я знайшов для візка ще одне чудове застосування! ЗБРОЯ!!!
+I called my newly found discovery ^3355FF'Cart Revolution'^000000!	Своє нове відкриття я назвав ^3355FF'Cart Revolution'^000000!
+By using ^FF553312 sp^000000 you can spin your cart around your body doing major damage to an enemy!	Витративши ^FF553312 sp^000000, можна крутнути візок довкола себе й завдати ворогові великої шкоди!
+The heavier your cart is, the more damage it will do.  Would you like to learn this skill?	Що важчий візок, то більше шкоди. Хочеш вивчити це вміння?
+Actually I want to learn some sushi skills...	Взагалі-то я хочу вивчити суші...
+OK! I will give you the special training for Cart Revolution.  The first thing you will have to do is bring me these items:	ГАРАЗД! Я влаштую тобі особливе тренування Cart Revolution. Спершу тобі треба принести мені такі предмети:
+^3355FF30 Sticky Mucus,	^3355FF30 Sticky Mucus,
+20 Fly wings,	20 Fly wings,
+15 Iron,	15 Iron,
+5 Tentacles,	5 Tentacles,
+2 Grape Juice,	2 Grape Juice,
+1 Banana Juice^000000.	1 Banana Juice^000000.
+Come back when you have all of these items.  Good luck.	Повертайся, коли матимеш усі ці предмети. Щасти.
+OK! I will give you the special training for Cart Revolution.	ГАРАЗД! Я влаштую тобі особливе тренування Cart Revolution.
+But first you will have to get yourself to a ^3355FFjob level of 35^000000! After you've done that, then we can talk.	Але спершу тобі треба досягти ^3355FFрівня професії 35^000000! Тоді й поговоримо.
+[Sushi King Gershuan]	[Король суші Gershuan]
+Stupid!! You're waaay to young to even try your hand at sushi!!	Дурню!! Ти ще надто молодий, щоб навіть пробувати суші!!
+It's good to see you again.  I'm glad you were able to get all of the items.  Take a minute to prepare, for your training is about to take place....	Радий знову тебе бачити. Радий, що ти зміг дістати всі предмети. Приготуйся, тренування зараз почнеться....
+First make sure your feet are shoulder width apart.  Balance is key! Now get into a good crouch... grasp the handles of the cart firmly but not too tight...	Спершу постав ноги на ширині плечей. Рівновага — це головне! Тепер добре присядь... міцно, але не надто, візьмися за ручки візка...
+NOW SWING!!!	А ТЕПЕР КРУТИ!!!
+Eh....... that was terrible.... Okay, lets try again.....	Е-е....... це було жахливо.... Гаразд, спробуймо ще.....
+~many hours later~	~багато годин потому~
+YES!!! FINALLY! I could REALLY FEEL the power in that swing!	ТАК!!! НАРЕШТІ! Я СПРАВДІ ВІДЧУВ силу цього замаху!
+Give yourself a good pat on the back because you have just mastered Cart Revolution!	Поплескай себе по плечу, бо ти щойно опанував Cart Revolution!
+Take care of yourself and remember to fill that cart up so that it can do some major damage.	Бережи себе й не забувай заповнювати візок, щоб він завдавав великої шкоди.
+So how do you like cart revolution? Remember, the ^3355FFheavier^000000 the cart, the ^3355FFgreater^000000 the damage.	То як тобі cart revolution? Пам'ятай: що ^3355FFважчий^000000 візок, то ^3355FFбільша^000000 шкода.
+Hmm, seem to have trained	Хм, схоже, ти тренувався
+more than before. Feels much	більше, ніж раніше. Відчувається набагато
+more powerful. Impressive.	більша сила. Вражає.
+Okay! I will teach	Гаразд! Я навчу
+you the skill once more.	тебе цього вміння ще раз.
+Haaaaaaaaaa........	Ха-а-а-а-а-а-а-а-а........
+Hooooooooo...	Ху-у-у-у-у-у-у-у...
+Ahh~tatatatata	А-а~та-та-та-та
+tadadadadadat!!!!	та-да-да-да-да-дат!!!!
+phew...	фух...
+As a special bonus,	Як особливий бонус
+I threw in Ki Explosion.	я додав Ki Explosion.
+So use it well, alright?	Тож користуйся на здоров'я, гаразд?
+If you're good, you're	Якщо все гаразд,
+free to go. I'll say it again, though	можеш іти. Але скажу ще раз:
+The skills??we learn are not meant	уміння, яких ми вчимося, не для того,
+to harm. Remember that.	щоб завдавати шкоди. Пам'ятай це.
+Ah, keep it a secret that	А, тримай у секреті, що
+I taught you Ki Translation	я навчив тебе Ki Translation,
+from other monks. If they find out,	від інших monk. Якщо дізнаються,
+it'll be troublesome here.	тут будуть проблеми.
+You hear me?	Чуєш?
+Throw your materialistic greed aside,	Відкинь матеріальну жадібність,
+how many times do...huh?	скільки разів...га?
+Oh, I don't know about	О, не знаю, що в тебе
+your mind, but you seem to have	на думці, але ти, схоже,
+thrown your desire for things aside.	відкинув жагу до речей.
+How long has it been since I seen such a person?!	Як давно я не бачив такої людини?!
+I like you. I think you	Ти мені подобаєшся. Гадаю, ти
+will be able to achieve	зможеш досягти
+justice and peace in	справедливості й миру в
+this world.	цьому світі.
+Well, I don't want to	Що ж, не хочу
+show off or anything, but	хизуватися, але
+I will pass my special	я передам тобі своє особливе
+skill to you. It's not great,	вміння. Воно не велике,
+but~ other monks here don't know it	але~ інші monk тут його не знають,
+so it's quite rare.	тож воно досить рідкісне.
+Such an easy skill, but they can't use it..	Таке просте вміння, а вони не можуть ним користуватися..
+It's because their minds are oppressed	Бо їхній розум гнітить
+with materialistic greed.	матеріальна жадібність.
+Eek, I spoke too long. Shall we	Ой, я забалакався. Почнімо
+start our lesson?	урок?
+Meh, talking gets long	Ех, розмови затягуються,
+and it's not like you can use	а користуватися цим умінням
+this skill by talking, so	через балачки не вийде, тож
+I'll just embed it into your body.	я просто вкладу його в твоє тіло.
+Haaaaaaaa........	Ха-а-а-а-а-а-а-а........
+Ah~~~tatatatata!!!	А-а~~~та-та-та-та!!!
+tadadadadat!!!	та-да-да-да-дат!!!
+You can call it whatever,	Можеш називати як завгодно,
+but the monks here call the skill	але monk тут звуть уміння,
+you just learned ^FF0000Ki Translation^000000.	якого ти щойно навчився, ^FF0000Ki Translation^000000.
+If you want to call it that too,	Якщо хочеш і ти так його звати,
+that is all good.	то й добре.
+^FF0000Casting time gets long	^FF0000Час застосування довгий
+^FF0000and delay is long, too, so use wisely.	^FF0000і затримка теж довга, тож користуйся розважливо.
+^FF0000It sacrifices yourself to your party	^FF0000Воно жертвує тобою заради групи
+^FF0000as an active skill.	^FF0000як активне вміння.
+^FF0000It uses up 40 SP per use.^000000	^FF0000Витрачає 40 SP за раз.^000000
+You can get a feeling of the rest	Решту відчуєш сам,
+by practicing the skill yourself.	практикуючи вміння.
+but our body is not trained mainly for fighting.	але наше тіло тренують не для бою.
+Training is to clear our mind.	Тренування — щоб очистити розум.
+That is an important point	Це важливо,
+you must always remember and act upon.	завжди пам'ятай це й так чини.
+It seems I talked alot.	Здається, я багато наговорив.
+I have nothing to say,	Мені нема чого сказати,
+and if you truly have given up	і якщо ти справді відкинув
+your greed, I trust you	жадібність, вірю, що ти
+will take responsibility with the skill.	відповідально користуватимешся вмінням.
+Then, take care.	Тоді бережи себе.
+Ah, by the way, keep this skill	А, до речі, тримай це вміння
+a secret from monks around here.	в секреті від monk тут.
+Things can get quite troublesome	Якщо вони дізнаються,
+if they know...	можуть бути проблеми...
+You won't tell, right?	Ти ж не скажеш, правда?
+Then you're good to go.	Тоді можеш іти.
+I'll say it again, but our	Скажу ще раз: нашими
+skills are not to be abused.	вміннями не можна зловживати.
+You're filled with filthy greed.	Ти сповнений брудної жадібності.
+What do you have a need for with	Навіщо тобі в мандрах
+all those items when you travel?	усі ці предмети?
+Rid yourself of materialistic greed.	Позбудься матеріальної жадібності.
+Fighting is pointless.	Битися безглуздо.
+The best thing for self-meditation is...	Найкраще для самоспоглядання — це...
+Hmm? I've never seen you before.	Хм? Я тебе раніше не бачив.
+Are you hear to listen to my	Ти прийшов послухати мої
+beliefs in strength?	переконання про силу
+and justice?	й справедливість?
+Pathetic. Stupid monks	Жалюгідно. Дурні monk
+here. Our main purpose is not	тут. Наша головна мета — не
+fighting, and yet they all	бій, а вони всі
+concentrate their training	зосереджують тренування
+in fighting... how vulgar.	на бою... як вульгарно.
+They all say that I am	Вони всі кажуть, що це я
+the wrong one, which gets	помиляюся, і це
+annoying. I have my own ways	дратує. У мене свій шлях,
+and that is all I am	і лише його я
+keeping to...	дотримуюся...
+They have so much useless	У них стільки марної
+greed, that even if	жадібності, що навіть якби
