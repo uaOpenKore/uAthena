@@ -5654,3 +5654,602 @@ I heard you the first time!	我第一次就聽到了！
 Uhhh...wait a minute...	呃……等一下……
 Thanks for using the Kafra service, even if it is under the table.	感謝你使用 Kafra 服務，即使是檯面下的。
 Hehehehehe...	嘿嘿嘿嘿嘿……
+Hmmm.  It seems you're short of funds.	嗯。看來你的錢不夠。
+HI There, Dear Super Novice.	你好，親愛的 Super Novice。
+I'm sorry but I can't help you, you already have an cart!	很抱歉，我幫不了你，你已經有手推車了！
+I'm sorry, but I'm not taking customers right now.	很抱歉，我現在不接待客人。
+Please try asking the other Kafra staff for assistance.	請向其他 Kafra 職員尋求協助。
+[Chief Mahnsoo]	[Mahnsoo 酋長]
+[Thief Guide]	[盜賊嚮導]
+[Swordman]	[劍士]
+[Archer Guildsman]	[弓箭手公會成員]
+[Mage Guildsman]	[魔法師公會成員]
+[Father Mareusis]	[Mareusis 神父]
+[Mixing Machine]	[混合機]
+[Union Staff Kay]	[聯盟職員 Kay]
+[Father Yosuke]	[Yosuke 神父]
+[Father Rubalkabara]	[Rubalkabara 神父]
+[Comrade]	[夥伴]
+[Mother Mathilda]	[Mathilda 修女]
+[Mr. Irrelevant]	[無關先生]
+[Dyer's Student]	[染料師的學生]
+[Guild Staff]	[公會職員]
+Process Halted.	程序已中止。
+ [Union Staff Kay] 	 [聯盟職員 Kay] 
+[Test Hall Staff]	[考場職員]
+make me a	幫我做一個
+Please Check again.	請再確認一次。
+[Mage Test Solution No. 1]	[Mage 測驗溶液 No. 1]
+* Ingredients List *	* 材料清單 *
+* Solvent Agent *	* 溶劑 *
+* Magic Power Serial Code *	* 魔力序號 *
+* Catalyst *	* 催化劑 *
+(Provided by	（由
+Mixing Machine)	混合機提供）
+[Mage Test Solution No. 2]	[Mage 測驗溶液 No. 2]
+[Mage Test Solution No. 3]	[Mage 測驗溶液 No. 3]
+[Mage Test Solution No. 4]	[Mage 測驗溶液 No. 4]
+the one we ordered. Oh,	我們訂的那個。喔，
+and don't forget this receipt!	別忘了這張收據！
+Error: Item limit exceeded. Please enter values less than 10,000 try again.	錯誤：超過道具上限。請輸入小於 10,000 的數值再試一次。
+Where to Find:	取得地點：
+the Merchant Guild?	商人公會？
+The Serial Number	序號
+May God be	願神
+be with you...	與你同在……
+Hey, dude.	嘿，老兄。
+Anyway, you gotta gather two kinds of Mushrooms: ^0000FFOrange Net Mushrooms^000000 and ^0000FFOrange Gooey Mushrooms^000000.	總之，你得收集兩種蘑菇：^0000FFOrange Net Mushroom^000000 和 ^0000FFOrange Gooey Mushroom^000000。
+Be careful, since there are monsters are the farm that are there to protect the Mushrooms. So this will be no walk in the park.	要小心，農場裡有保護蘑菇的怪物。所以這可不是去公園散步。
+When you come back here after gathering Mushrooms, you'll be graded on the Mushrooms you've collected.	收集完蘑菇回來這裡後，我們會根據你收集的蘑菇評分。
+Each Orange Net Mushroom gets you 3 points, and you get 1 point for each Orange Gooey Mushroom. You need a total of 25 points to pass the test.	每個 Orange Net Mushroom 得 3 分，每個 Orange Gooey Mushroom 得 1 分。你總共需要 25 分才能通過測驗。
+Go outside and keep going ahead toward the Eastern Field of the Pyramids. Then you will see one of our comrades between two columns.	出去後一直往金字塔東邊的原野走。然後你會在兩根柱子之間看到我們的一位夥伴。
+Speak to that guy, and he'll take you to the farm through the backdoor.	跟那傢伙說話，他會從後門帶你進農場。
+On that field, I think his coordinates are '^FF0000141, 125^000000.' Just type ^3355FF/where^000000 in the right side of your chat box to check your present coordinates.	在那片原野上，我想他的座標是「^FF0000141, 125^000000」。只要在聊天框右側輸入 ^3355FF/where^000000，就能確認你目前的座標。
+Are you sure you're	你確定你
+Hahahahahahah!	哈哈哈哈哈哈哈！
+Now then,	那麼，
+Now it's time for	現在是時候
+Cannot find the item.	找不到道具。
+Process Halting.	程序中止中。
+Red Gemstone.	Red Gemstone。
+Alright, Deal.	好，成交。
+2 Jellopy	2 個 Jellopy
+3 Fluff	3 個 Fluff
+A small spring in Payon, the Archer Village.	弓箭手村 Payon 的一處小泉水。
+1 Fluff	1 個 Fluff
+1 carat Diamond	1 克拉 Diamond
+Hello there,	你好，
+Alright, that's	好，這才是
+the spirit.	應有的精神。
+Do you want to	你要
+Excellent, excellent.	太好了，太好了。
+The package's	包裹的
+Serial Number is	序號是
+what brings	是什麼風
+You're from	你來自
+Where's the	哪裡是
+receipt.	收據。
+A delivery from	送來的貨物，來自
+Oh, yes, please set	喔，好的，請把它
+it down right over there...	放在那邊……
+You must be really tired	搬了這麼久，
+after carrying it for so long!	你一定很累了！
+W-wait. Didn't you bring it?	等、等一下。你沒帶來嗎？
+Where's the package?	包裹在哪裡？
+Now, let me check	現在，讓我確認
+the serial number...	序號……
+Mmmm? Hold on. This is	嗯？等一下。這是
+the wrong package. What we	錯的包裹。我們
+for going through	感謝你
+all of that trouble~	費了這麼多工夫~
+Oh ho...	喔呵……
+Huh? Do I know you? It's creepy that you seem so familiar. You don't have a twin, do you?	咦？我認識你嗎？你看起來好面熟，真讓人發毛。你該不會有雙胞胎吧？
+What, do you want to be a Thief? I'm sorry, but you look like you need more training.	什麼，你想當 Thief？抱歉，你看起來還需要更多訓練。
+Take your time and learn all the Basic Skills, will you? Well then, see you later~!	慢慢來，把 Basic Skill 都學會吧，好嗎？那麼，待會見~！
+Well, I got this feeling like you've been through a lifetime of fighting, so I'm promoting you to a Thief right this minute. I better give you tough guys what you want...	嗯，我感覺你好像身經百戰，所以我現在就把你升為 Thief。我還是給你們這些硬漢想要的東西吧……
+Since you've become a Thief, live as a Thief. Now, go for it! Next~	既然你成了 Thief，就像個 Thief 一樣活下去。去吧！下一位~
+Hey, baby~	嘿，寶貝~
+Hey, baby.	嘿，寶貝。
+...Hey! You look too goody-goody to want to be a Thief!! Now scram, I'm busy. Next!	……喂！你看起來太乖了，不像想當 Thief 的人！！快滾，我很忙。下一位！
+If you have a problem, feel free to speak to me anytime, alright?	有問題的話，隨時來找我，好嗎？
+What the heck...?	搞什麼……？
+Now, that's	哇，那可真是
+a big sword.	把大劍。
+Trying to make	想要彌補
+up for something	什麼東西嗎
+...Buddy?	……老兄？
+What's a Mage doin' here? Shouldn't you be doing card tricks elsewhere? Oh well, it's a free country...	Mage 在這裡做什麼？你不是該去別的地方變紙牌魔術嗎？算了，這是個自由的國家……
+Oh wait,	喔，等等，
+it's not...	並不是……
+Get outta here!	給我滾出去！
+Man, shouldn't you	喂，你們
+Archers be playing	Archer 不是應該
+in the forest	在森林裡
+or something?	玩之類的嗎？
+You know we all steal for a living, right? What are you doing in this kinda place, Acolyte?	你知道我們都是靠偷東西過活的吧？Acolyte，你在這種地方做什麼？
+You're a Merchant,	你是 Merchant，
+right? Why are you	對吧？你幹嘛
+walking into a den	走進
+of Thieves?!	盜賊窩？！
+It's like you're begging	這簡直像在求
+us to steal from you!	我們偷你的東西！
+Come on, hurry and	快點，趕快
+get outta here~	滾出去~
+Am I dying?	我快死了嗎？
+Why else would a Priest come here? I guess I better start confessing all of my misdeeds.	不然 Priest 怎麼會來這裡？我看我最好開始懺悔我所有的罪行了。
+Didn't you use to be one of us?! Man, you changed. You seem real dangerous now...	你以前不也是我們的一份子嗎？！老兄，你變了。你現在看起來真危險……
+Man, you got real cool all of a sudden! You must have some skills I can only dream of!	老兄，你突然變得超酷的！你一定有我只敢夢想的技能！
+*Sigh* Look, there's really no need for you to be in this kind of place. You oughta go where you ought to go.	*唉* 聽著，你真的沒必要待在這種地方。你該去你該去的地方。
+You gathered Mushrooms for	你為了 Thief 測驗
+the Thief test, right?	收集蘑菇，對吧？
+Here, talk to the other guy right next to me. He's the one in charge of checking your Mushrooms.	來，跟我旁邊那傢伙說話。他負責檢查你的蘑菇。
+So how was the	蘑菇農場
+Mushroom Farm?	怎麼樣？
+Have any fun?	好玩嗎？
+Yeah, kinda Cool.	嗯，還滿酷的。
+It was horrible.	太可怕了。
+Heh heh! That's a good attitude. In our line of work, you gotta enjoy getting your hands dirty, one way or another.	嘿嘿！態度不錯。在我們這一行，你得享受弄髒雙手，不管用什麼方式。
+Yeah? I've been there too, so I can see why that place isn't everyone's cup of tea. Still, being a Thief isn't all glamour and trendy night life.	是嗎？我也去過那裡，所以我懂為什麼那地方不是每個人都喜歡。不過，當 Thief 可不全是光鮮亮麗的夜生活。
+Hey, whaddya doin' here? Aren't you supposed to be gathering Mushrooms? Or did you need it explained to you again?	嘿，你在這裡做什麼？你不是該去收集蘑菇嗎？還是你需要我再解釋一次？
+No, that's okay.	不，不用了。
+*Sigh* Well, there's always one in the bunch. Alright, listen carefully.	*唉* 嗯，總會有這種人。好吧，仔細聽好。
+Alright, for your test, you gotta steal Mushrooms from a farm. Don't worry, the guy who owns the farm deserves to be robbed.	好，你的測驗是從一座農場偷蘑菇。別擔心，農場主人活該被搶。
+Huh. For a second there, I thought you had something really important to tell me.	哈。我剛剛還以為你有什麼很重要的事要告訴我。
+What brings you down	什麼風把你
+here to this rathole?	吹到這個鼠窩來？
+ready to try again?	準備好再試一次了嗎？
+Hey, I came here to be a Thief!	嘿，我是來當 Thief 的！
+Nah, I'm just looking around.	不，我只是看看。
+Heh, I like your confidence. Still, you know being a Thief isn't all what it's cracked up to be.	嘿，我喜歡你的自信。不過，你也知道當 Thief 沒有傳說中那麼好。
+want to be	想成為
+a Thief?	Thief 嗎？
+No, just wasting your time.	不，只是在浪費你的時間。
+Why did you become a Thief?	你為什麼成為 Thief？
+Really...	真的……
+I can see that.	我看得出來。
+Me...?	我……？
+I had no choice at the time. It was either steal or starve. But it's not like I need to give you my life story.	我當時沒得選。不偷就會餓死。不過我也沒必要跟你講我的人生故事。
+So do you want to	那麼你要不要
+apply to become	申請成為
+a Thief or not?	Thief？
+I'm too scared to be a Thief!	我太害怕了，不敢當 Thief！
+Alright, tell	好，告訴
+me your name.	我你的名字。
+What kind of name is %s? Anyway, give me a second.	%s 是什麼名字啊？總之，給我一點時間。
+Alright, your registration has been processed. Okay, you can begin your test if you're ready.	好，你的登記已經處理好了。好了，如果你準備好了就可以開始測驗。
+Yeah, I'm ready.	嗯，我準備好了。
+No, I'm not ready yet.	不，我還沒準備好。
+Not ready?	還沒準備好？
+How can you	你怎麼會
+not be ready?!	還沒準備好？！
+Too scared?!?	太害怕了？！？
+Oh, please...!	喔，拜託……！
+That's hilarious!	太好笑了！
+Give me	給我
+one second.	一點時間。
+%s? Um, where is it? Ah, here it is. Let's see...	%s？嗯，在哪裡呢？啊，在這裡。我看看……
+Isn't that cute? I can see you're ambitious, but you gotta learn all of the Basic Skills before you can become a Thief.	真可愛，不是嗎？我看得出你很有野心，但你必須先學會所有 Basic Skill 才能成為 Thief。
+Alright. I looked at your Felony Record, and you seem to have a very interesting history. You might have what it takes to be a Thief.	好。我看過你的犯罪紀錄了，你的經歷似乎很有趣。你也許有當 Thief 的本事。
+Because I feel like it, I now decree that you have passed this interview. Good work!	因為我高興，我現在宣布你通過了這場面試。幹得好！
+Now, your actual abilities will need to be tested. Do you know anything about the test?	現在，要測試你的真正能力了。你對這個測驗有任何了解嗎？
+Oh yeah? Well, this makes things a lot easier.	喔，是嗎？那事情就簡單多了。
+Alright, let me inform you then. Listen carefully. This test decides if you are worthy of becoming a Thief.	好，那我就告訴你。仔細聽好。這個測驗決定你是否有資格成為 Thief。
+You will be sneaking to Shibu's Farm. He is the worst Merchant, in terms of character, in Morroc.	你要偷偷潛入 Shibu 的農場。就人品來說，他是 Morroc 最差勁的 Merchant。
+Alright, for your test, you gotta steal Mushrooms from his farm. Don't worry, that guy deserves to be robbed.	好，你的測驗是從他的農場偷蘑菇。別擔心，那傢伙活該被搶。
+Don't forget to make plans and prepare yourself before you go inside the Mushroom Farm. Move as quickly as you can and try not to get killed, alright?	進入蘑菇農場前，別忘了先擬好計畫、做好準備。盡快行動，盡量別被殺，好嗎？
+We don't have any special events yet. Come some other time when there's news, alright?	我們目前還沒有特別活動。有消息時再來吧，好嗎？
+You don't look	你看起來
+like a Thief.	不像 Thief。
+What the heck are	你到底
+you doing here anyway?	在這裡做什麼？
+What's the matter? If you want to be a Thief, speak to the girl beside me.	怎麼了？如果你想當 Thief，就跟我旁邊的女孩說話。
+Did you pass the interview?	你通過面試了嗎？
+Ah, the guide told me about you. So, let me check your mushrooms...	啊，嚮導跟我說過你的事了。那麼，讓我檢查一下你的蘑菇……
+What the hell...	搞什麼……
+You don't have any Mushrooms at all! Go back and get them. Otherwise, you won't pass the test and become a Thief!	你一個蘑菇都沒有！回去拿。不然你就無法通過測驗成為 Thief！
+First, let me check the Orange Net Mushrooms you got.	首先，我來檢查你拿到的 Orange Net Mushroom。
+Huh, %s of them.	哈，有 %s 個。
+Now I'll just check your Orange Gooey Mushrooms. That's %s you gathered.	現在我來檢查你的 Orange Gooey Mushroom。你收集了 %s 個。
+So that would	所以你的
+bring your total to...	總分是……
+Hmmm. %s degrees, multiplied by the speed of light, divided by the integral of pi times height plus the absolute value of politics...	嗯。%s 度，乘以光速，除以 pi 乘以高度的積分，再加上政治的絕對值……
+You got more	你得到了
+than 25 points!	超過 25 分！
+Exactly 25 points!	剛好 25 分！
+You did it! Badass!	你做到了！太猛了！
+Definitely less than the 25 points you need to pass. Go out there and get me more Mushrooms!	絕對少於通過所需的 25 分。出去給我找更多蘑菇來！
+You have passed the official Thief Test. You are now one of us.	你通過了正式的 Thief 測驗。你現在是我們的一份子了。
+Congratulations on becoming a Thief! From now, be an honorable representative of the Thief's Guild.	恭喜你成為 Thief！從現在起，要當盜賊公會光榮的代表。
+If you bring disgrace to our guild, you will be killed. I expect you to bring our comrades pride.	如果你讓公會蒙羞，你會被殺。我期待你為我們的夥伴帶來榮耀。
+*Ahem* Welcome to the Guild, comrade! I'm Brad, and I'm in charge of human resources here.	*咳咳* 歡迎加入公會，夥伴！我是 Brad，負責這裡的人事。
+Here is a small subsidy for a Newbie like you. Spend it whereever you want. Alright then, I'll see you around~	這是給你這種新手的一點補助。想花在哪裡都行。好了，那就回頭見~
+Ah, I see that you are now a Thief. I always knew you'd join us.	啊，我看你現在是 Thief 了。我一直知道你會加入我們。
+Stealing from a Mushroom farm is too easy for you now. You should build up your skills and master our craft.	從蘑菇農場偷東西對你來說太簡單了。你應該提升技能，精通我們的手藝。
+I could use a good, hard drink.	我真想好好喝一杯烈酒。
+Gimme your money.	把錢交出來。
+Kidding, I'm off the clock.	開玩笑的，我下班了。
+WHO YOU CALLING A PSYCHO?!?!	你說誰是瘋子？！？！
+I've got nothing to say to you. Would you mind leaving me alone?	我沒什麼好跟你說的。能不能別管我？
+Today looks like a good day to go to the pyramids and hunt with some of my friends.	今天看起來是和朋友去金字塔狩獵的好日子。
+Hahahahaha~!	哈哈哈哈哈~！
+passed the test yet?	通過測驗了嗎？
+Alright, I'll let you in...	好，我讓你進去……
+You've come to take the test, right? I can see in your eyes that you know something.	你是來參加測驗的，對吧？從你的眼神我看得出你知道些什麼。
+Your name is %s? Ah, it's on the list. Alright, I'll let you into the Mushroom Farm , but I can't guarantee your safety...	你的名字是 %s？啊，在名單上。好，我讓你進蘑菇農場，不過我不能保證你的安全……
+There is this strange smell coming from... You. Now why would that be?	有一股奇怪的味道從……你身上傳來。為什麼會這樣呢？
+Hey Novice! Why don't you join the ranks of the Thief Guild? You newbies are always welcome to join us and our selfish cause.	嘿，Novice！何不加入盜賊公會的行列？我們永遠歡迎你們這些新手加入，參與我們自私的大業。
+You can get more information in the Underground Room in the Pyramid 1 BF.	你可以在金字塔地下 1 樓的地下室獲得更多資訊。
+Hey, I know you.	嘿，我認識你。
+You took this test	你以前
+before, didn't you?	參加過這個測驗，對吧？
+Ah, you must have been	啊，你一定是去過
+to Valhalla and been reborn.	Valhalla 轉生了。
+Wow, that's so impressive!	哇，真了不起！
+You'd better learn all the Basic Skills first before you can become an Archer.	你最好先學會所有 Basic Skill，才能成為 Archer。
+Alright, see you later.	好，待會見。
+Well then. I don't	那麼，我也
+need to say anything else.	不需要再多說什麼了。
+I know you'll make a great Archer...	我知道你會成為很棒的 Archer……
+Although there's no special	雖然這次沒有特別的
+reward for you this time, I hope you understand. Take care of yourself.	獎勵，希望你能諒解。保重。
+Hey, what are	嘿，你在
+you doing here...?	這裡做什麼……？
+I can tell that you're not cut out to be an Archer. It sort of feels like you're meant to do	我看得出你不適合當 Archer。你似乎注定要做
+something else...	別的事……
+Good day. How may I help you?	你好。有什麼可以幫你的嗎？
+I want to be an Archer.	我想成為 Archer。
+I need the requirements, please.	請告訴我條件。
+Nothing, thanks.	沒事，謝謝。
+You've already become an Archer...	你已經成為 Archer 了……
+You don't look much like a Novice at all...	你看起來一點都不像 Novice……
+Anyway, whatever you are, you can't choose a job as an Archer because you have a job already.	總之，不管你是什麼，你已經有職業了，無法選擇 Archer 職業。
+Do you want to be an Archer?	你想成為 Archer 嗎？
+If so, you need to fill out this application form.	如果想，你需要填寫這份申請表。
+Apply.	申請。
+Okay, sign here. Alright, um, I'll promote you once you meet the requirements.	好，在這裡簽名。好，嗯，等你符合條件我就幫你轉職。
+If you think you've met them already, we can check that now.	如果你覺得已經符合了，我們現在就可以確認。
+Alright, let me check.	好，讓我確認一下。
+I understand. Be my guest if you want to look at the requirements.	我明白了。如果你想看看條件，請便。
+Are you...%s?	你是……%s？
+Well, you're not at the right job level. Please check the requirements again.	嗯，你的職業等級不夠。請再確認一下條件。
+Your job level must be at least 10, and don't forget you should learn all of the Basic Skills. Once you've done that, come back.	你的職業等級必須至少 10，而且別忘了要學會所有 Basic Skill。做到之後再回來。
+let's see...	我看看……
+I will appraise the value of the various types of Trunks, needed to produce a Bow, that you've brought.	我來鑑定你帶來的、製作弓所需的各種 Trunk 的價值。
+Unfortunately you didn't bring any of the required items. There's nothing for me to appraise.	可惜你沒有帶任何所需的道具。沒有東西可以鑑定。
+ Grade S : %s ea, Grade: %s . 	 S 級：%s 個，分數：%s。 
+ Grade A : %s ea, Grade : %s . 	 A 級：%s 個，分數：%s。 
+ Grade B : %s ea, Grade : %s . 	 B 級：%s 個，分數：%s。 
+ Grade C : %s ea, Grade : %s . 	 C 級：%s 個，分數：%s。 
+Total Grades: ^FF0000%s^000000 / 40	總分：^FF0000%s^000000 / 40
+Less than 25!? You have to get a grade of at least 25! Come on, try harder!	少於 25！？你必須至少得到 25 分！加油，再努力一點！
+Total Grades: ^0000FF%s^000000 / 40	總分：^0000FF%s^000000 / 40
+Wow! More than 40!	哇！超過 40！
+Excellent! Congratulations!	太棒了！恭喜！
+More than 30! Nice job!	超過 30！做得好！
+*Sigh* Well, you just barely passed... Anyway, well done.	*唉* 嗯，你只是勉強及格……總之，做得好。
+I'll transfer these Trunks to our Bow Production Department. Now that you've met the requirements, let me promote you right away!	我會把這些 Trunk 送到我們的製弓部門。既然你已經符合條件，我馬上幫你轉職！
+You are now an Archer!	你現在是 Archer 了！
+Of course, we expect that you will help contribute towards the future of the Archer Guild with your efforts.	當然，我們期待你努力為弓箭手公會的未來做出貢獻。
+Ah, your bow has arrived from the Bow Production Department. Here, take it! It's yours~	啊，製弓部門把你的弓送來了。來，拿去！這是你的~
+Now, off you go. Hunt with pride, knowing you were trained by one of the best!	那麼，出發吧。帶著驕傲去狩獵，你可是由最優秀的人訓練出來的！
+I will explain the requirements for being an Archer.	我來說明成為 Archer 的條件。
+You're already an Archer. You should know these already...	你已經是 Archer 了。你應該早就知道這些了……
+Wait a second. You've chosen a different job already. You don't need to know this~	等一下。你已經選了別的職業了。你不需要知道這些~
+So...Yeah...no real reason to tell you the requirements...	所以……嗯……沒什麼理由告訴你條件……
+First of all, you have to the Job Level 9 as a Novice, and know all of the Basic Skills.	首先，你必須以 Novice 身分達到職業等級 9，並學會所有 Basic Skill。
+An Archer needs extremely high concentration and reflexes, so we do not accept those who have little patience.	Archer 需要極高的專注力與反應力，所以我們不接受缺乏耐心的人。
+You also have to gather ^FF0000Trunks^000000. There are 4 different types of Trunks, each of differing quality. You'll be given different grades for your Trunks, depending on their quality.	你還必須收集 ^FF0000Trunk^000000。Trunk 有 4 種，品質各不相同。依照 Trunk 的品質，你會得到不同的分數。
+In order to become an Archer, you must receive a grade of at least ^0000FF25^000000 points out of 40. You can get Trunks from 'Willow,' the tree. Be careful, though. They can be tough monsters.	要成為 Archer，你必須在 40 分中至少得到 ^0000FF25^000000 分。你可以從樹木「Willow」身上取得 Trunk。不過要小心，它們可能是很難纏的怪物。
+Whoa, long time no see! But weren't you supposed to be dead?	哇，好久不見！不過你不是應該死了嗎？
+Ah, you must have been reborn. Well, I'm glad to have you back.	啊，你一定是轉生了。嗯，很高興你回來了。
+I'm sorry, but I don't think you're ready to learn magic yet. Why don't you go finish learning the Basic Skills first?	很抱歉，我想你還沒準備好學習魔法。何不先去把 Basic Skill 學完呢？
+Take your time. The more you learn, the more ready you'll be to learn magic again.	慢慢來。你學得越多，就越能準備好再次學習魔法。
+Well, since you have passed the Mage test once, I will not question your qualification. You want to have your magic skills back immediately, don't you?	嗯，既然你曾經通過 Mage 測驗，我就不質疑你的資格了。你想立刻取回你的魔法技能，對吧？
+Wow, for some reason, you look way better than you did before. Anyway, I believe you will do a better job being a Mage as well.	哇，不知怎麼的，你看起來比以前好多了。總之，我相信你也會成為更好的 Mage。
+Is there anything more I can help you with? If not, why don't you go test your skills? The world is waiting for you~!	還有什麼我能幫你的嗎？如果沒有，何不去測試你的技能呢？世界正在等著你~！
+What, are you interested in the Mage guild? I didn't want to tell you this, but you don't belong here.	什麼，你對魔法師公會有興趣？我本來不想說，但你不屬於這裡。
+I am not sure why you're still standing in front of me, but I can tell that you're not meant to be a Mage.	我不知道你為什麼還站在我面前，但我看得出你不適合當 Mage。
+Yo. What's up?	喲。怎麼了？
+I want to be a Mage.	我想成為 Mage。
+Tell me the Requirements.	告訴我條件。
+Pretty much nothing.	沒什麼事。
+Hey, haven't you realized? You're aleady a Mage, silly!	嘿，你還沒發現嗎？你已經是 Mage 了，傻瓜！
+One of these days you'll realize the power inside of you when you can make Fire with your mind!	總有一天，當你能用意念生火時，你就會發現你內在的力量！
+Hey~ C'mon. Quit playing games. You can't be a Mage because you already have another Job.	嘿~拜託。別鬧了。你已經有別的職業了，不能當 Mage。
+Wanna be a Mage, eh...?	想當 Mage，是嗎……？
+Hey, look at you! You're kinda cute~! Not my type though...	嘿，看看你！你還滿可愛的~！不過不是我的菜……
+Oooh, you're such a hot babe~!	喔喔，你真是個辣妹~！
+I like girls like you~	我喜歡像你這樣的女孩~
+Right, you said that you wanna be a Mage? Alright then, please sign the Mage Application.	對了，你說你想當 Mage？那好，請在 Mage 申請書上簽名。
+Sign Up.	簽名。
+Okay. Sign right there. Oh, you're very good at spelling. Alright. So your name is... %s.	好。在那裡簽名。喔，你的拼字很好。好。所以你的名字是……%s。
+me to give you the test.	要我給你測驗。
+Make me a ^3355FFMixed Solution No. 1^000000	幫我做 ^3355FFMixed Solution No. 1^000000
+Make me a ^3355FFMixed Solution No. 2^000000	幫我做 ^3355FFMixed Solution No. 2^000000
+Make me a ^3355FFMixed Solution No. 3^000000	幫我做 ^3355FFMixed Solution No. 3^000000
+Make me a ^3355FFMixed Solution No. 4^000000	幫我做 ^3355FFMixed Solution No. 4^000000
+You can find the neccessary ingredients inside the Guide Book in this Guild. So you better look up what you need before you go.	你可以在這個公會的指南書裡找到所需的材料。所以出發前最好先查一下需要什麼。
+Once you collect all the ingredients you, use the machine in the center of the room to mix the solution. Good luck!	收集完所有材料後，就用房間中央的機器混合溶液。祝你好運！
+Whaaaaat~?! Right after you tell me that you wanna become a Mage, you change your mind?! Be a bit more decisive!	什麼~？！才剛說想當 Mage 就改變主意？！果斷一點吧！
+Yeah? Ready...?	是嗎？準備好了嗎……？
+Oh, what a bummer. You haven't met the requirements yet.	喔，真可惜。你還沒符合條件。
+[Mage Guildman]	[魔法師公會成員]
+Go back and reach Novice Job level 9 first. Don't forget that you also have to learn all of the Basic Skills before you come back.	先回去把 Novice 職業等級練到 9。別忘了回來之前也要學會所有 Basic Skill。
+%s's test was...	%s 的測驗是……
+Making Mixed Solution No. 1.	製作 Mixed Solution No. 1。
+Making Mixed Solution No. 2.	製作 Mixed Solution No. 2。
+Making Mixed Solution No. 3.	製作 Mixed Solution No. 3。
+Making Mixed Solution No. 4.	製作 Mixed Solution No. 4。
+Okay, let me	好，讓我
+check if you made your	確認你的溶液
+solution accurately...	做得是否準確……
+Hey, where's the Solution	嘿，我要的溶液
+I asked for...? I can't check it if you don't show it to me, right?	在哪裡……？你不拿給我看，我就沒辦法確認，對吧？
+This isn't the	這不是
+Solution I asked for!	我要的溶液！
+You're supposed to make Mixed Solution No. 1 and bring it back to me. Now go and try it again.	你應該要做 Mixed Solution No. 1 帶回來給我。現在去重做一次。
+You're supposed to make Mixed Solution No. 2 and bring it back to me. Now go and try it again.	你應該要做 Mixed Solution No. 2 帶回來給我。現在去重做一次。
+You're supposed to make Mixed Solution No. 3 and bring it back to me. Now go and try it again.	你應該要做 Mixed Solution No. 3 帶回來給我。現在去重做一次。
+You're supposed to make Mixed Solution No. 4 and bring it back to me. Now go and try it again.	你應該要做 Mixed Solution No. 4 帶回來給我。現在去重做一次。
+Hmm. I can see that you tried really hard. For a beginner's attempt, this is really good.	嗯。看得出你真的很努力。以初學者來說，這做得非常好。
+Great work!	做得好！
+Alright! I'm pleased to say that you've passed the Mage Test. I will transform you right away!	好！我很高興地宣布你通過了 Mage 測驗。我馬上幫你轉職！
+You are now a Mage!	你現在是 Mage 了！
+'Welcome to My World~'	「歡迎來到我的世界~」
+Heh heh, I just wanted to say that. You know, it's a quote from a well-known movie~	嘿嘿，我只是想說說看。你知道的，那是一部知名電影的台詞~
+Now that you're a Mage just like us, let's be friends, okay?	既然你跟我們一樣是 Mage 了，我們當朋友吧，好嗎？
+Wanna be a Mage, eh?	想當 Mage，是嗎？
+For a cutie like you, I'd be happy to explain the requirements!	對你這種可愛的人，我很樂意說明條件！
+I'd be happy to explain the requirements for a pretty girl like you!	對你這樣的漂亮女孩，我很樂意說明條件！
+First of all, you have to reach Novice Job Level 10 and learn all of the Basic Skills. Then, you'll have to pass the Mage Test.	首先，你必須達到 Novice 職業等級 10 並學會所有 Basic Skill。然後，你得通過 Mage 測驗。
+Your test is to	你的測驗是
+^3355FFMixed Solution No. 1^000000	^3355FFMixed Solution No. 1^000000
+^3355FFMixed Solution No. 2^000000	^3355FFMixed Solution No. 2^000000
+^3355FFMixed Solution No. 3^000000	^3355FFMixed Solution No. 3^000000
+^3355FFMixed Solution No. 4^000000	^3355FFMixed Solution No. 4^000000
+You can look up the ingredients you'll need to make the Solution inside the Guide Book in this Guild.	你可以在這個公會的指南書裡查到製作溶液所需的材料。
+You will be informed as to which Mixed Solution you will need to create after signing the application form.	簽完申請表後，你會被告知需要製作哪一種 Mixed Solution。
+Let me know when you are ready to become a Mage, alright?	準備好成為 Mage 時就告訴我，好嗎？
+This machine is the property of the Geffen Mage Guild and is used only for mixing solutions for magic purposes.	這台機器是 Geffen 魔法師公會的財產，僅用於混合魔法用途的溶液。
+Use Machine.	使用機器。
+Choose the	選擇
+Solvent for	溶液的
+the Solution.	溶劑。
+Payon Solution.	Payon Solution。
+Morroc Solution.	Morroc Solution。
+No Solvent.	不使用溶劑。
+Jellopy: %s ea.	Jellopy：%s 個。
+Fluff: %s ea.	Fluff：%s 個。
+Milk: %s ea.	Milk：%s 個。
+Solvent: None.	溶劑：無。
+Solvent: Payon Solution.	溶劑：Payon Solution。
+Solvent: Morroc Solution.	溶劑：Morroc Solution。
+Please choose if you wish to begin mixing, or to re-enter the number of items to be mixed.	請選擇要開始混合，或重新輸入要混合的道具數量。
+Begin Mixing.	開始混合。
+Re-Enter Number of Items.	重新輸入道具數量。
+Reset.	重置。
+Please place the items into the Mixing Receptacle. Make sure the item amounts are correct.	請把道具放進混合容器。請確認道具數量正確。
+You cannot adjust or restore items once they are placed into the Mixing Receptacle.	道具一旦放進混合容器，就無法調整或取回。
+If everything is correct, press the 'Mix' button when you are ready. Otherwise, press the 'Cancel' button.	如果一切正確，準備好時請按「Mix」按鈕。否則，請按「Cancel」按鈕。
+Press 'Mix' Button.	按「Mix」按鈕。
+Press 'Cancel' Button.	按「Cancel」按鈕。
+Place items into the Mixing Receptacle now. Please wait.	現在把道具放進混合容器。請稍候。
+Insufficient Jellopy.	Jellopy 不足。
+Insufficient Fluff.	Fluff 不足。
+Insufficient Milk.	Milk 不足。
+Solution not found.	找不到溶液。
+Items are Ready.	道具已準備好。
+Close the Lid.	關上蓋子。
+Reset Complete.	重置完成。
+Initiate again?	重新開始？
+Nothing found.	什麼都沒找到。
+Select items to mix.	選擇要混合的道具。
+Jellopy.	Jellopy。
+Fluff.	Fluff。
+Milk.	Milk。
+Ready to Mix.	準備混合。
+Please enter the 	請輸入
+Serial Number of	魔力粉末的
+the Magic Powder.	序號。
+Do you want to skip this Menu?	你要跳過這個選單嗎？
+Invalid Serial Number.	序號無效。
+The Serial Number is #%s, correct?	序號是 #%s，對嗎？
+Confirm.	確認。
+Choose a	選擇
+Catalyst Stone.	催化石。
+Yellow Gemstone.	Yellow Gemstone。
+Blue Gemstone.	Blue Gemstone。
+1carat Diamond.	1carat Diamond。
+Skip.	跳過。
+All Set.	全部設定完成。
+Initiating	開始
+Mixing process.	混合程序。
+Please Wait.	請稍候。
+- Proverb of the Day -	- 今日諺語 -
+An Eye for an Eye: When you take from a person, you must replace or repay in some way.	以眼還眼：當你從別人那裡拿走東西，就必須以某種方式補償或償還。
+Credibility is a Man's Currency: There's a value in genuine trust that cannot be measured.	信用是人的貨幣：真誠的信任有著無法衡量的價值。
+What Goes Around Comes Around: Ultimately, you will be treated in the way you treat others.	善有善報，惡有惡報：最終，你怎麼對待別人，別人就怎麼對待你。
+It means 'When you harm Another you will be harmed by him in an unavoidable situation'.	意思是「當你傷害別人時，你也會在無法避免的情況下被他傷害」。
+A good neighbor is better than a distant brother: When you need help, you can count on those close to you.	遠親不如近鄰：當你需要幫助時，可以依靠身邊的人。
+Birds of a Feather Flock Together: You can look at a person's friends as an indicator of their character.	物以類聚：你可以從一個人的朋友看出他的品格。
+Mage Test Solution No. 1.	Mage 測驗溶液 No. 1。
+Mage Test Solution No. 2.	Mage 測驗溶液 No. 2。
+Mage Test Solution No. 3.	Mage 測驗溶液 No. 3。
+Mage Test Solution No. 4.	Mage 測驗溶液 No. 4。
+Unexpected	發生
+Error Occurred.	意外錯誤。
+Mixing Complete.	混合完成。
+You want a Solution? Hmm, give me 50 Zeny and at least 1 Empty Test Tube.	你要溶液嗎？嗯，給我 50 Zeny 和至少 1 個 Empty Test Tube。
+Hey! You don't have enough money to cover my 50 Zeny charge.	喂！你的錢不夠付我的 50 Zeny 費用。
+You can't carry solutions without a bottle! Bring me an Empty Test Tube.	沒有瓶子是裝不了溶液的！帶一個 Empty Test Tube 來給我。
+Would you like a Solution? Then please give me 50 Zeny and at least 1 Empty Testtube.	你要溶液嗎？那麼請給我 50 Zeny 和至少 1 個 Empty Testtube。
+I'm sorry, but you don't have enough money to cover the 50 Zeny fee.	很抱歉，你的錢不夠付 50 Zeny 的費用。
+You can't carry liquids without using a bottle. Bring an Empty Test Tube the next time you see me.	不用瓶子是裝不了液體的。下次來見我時，帶一個 Empty Test Tube。
+[Guide Book]	[指南書]
+This Guide Book is the property of the Geffen Mage Association. Please handle with care.	這本指南書是 Geffen 魔法師協會的財產。請小心使用。
+Solution No. 1.	溶液 No. 1。
+Solution No. 2.	溶液 No. 2。
+Solution No. 3.	溶液 No. 3。
+Solution No. 4.	溶液 No. 4。
+Close.	關閉。
+3 Jellopy	3 個 Jellopy
+None	無
+6 Jellopy	6 個 Jellopy
+Morroc Solution	Morroc Solution
+A small spring near entrance of pyramid in Morroc.	Morroc 金字塔入口附近的一處小泉水。
+Long time no see!	好久不見！
+Hey, you didn't quit	嘿，你沒有放棄
+your business, did you?	你的生意吧？
+You've actually been to Valhalla?! Wow, you've come a long way...	你真的去過 Valhalla 了？！哇，你可走了好長一段路……
+It seems that you're not ready to become a Merchant again. Go finish learning the Basic Novice Skills first.	看來你還沒準備好再次成為 Merchant。先去把 Novice 的 Basic Skill 學完吧。
+Don't worry, we'll always have a Merchant position open for you. Just come back when you're ready, okay?	別擔心，我們永遠為你保留 Merchant 的位置。準備好時再回來就好，好嗎？
+I guess it's destiny that we meet like this once more. Alright. Once again, let me change you into a Merchant!	我想我們能再次這樣相遇是命中注定。好。讓我再一次把你變成 Merchant！
+Ah~ How nostalgic. Just like old times! Alright, do your best!	啊~好懷念。就像以前一樣！好，加油吧！
+I'm so bored...	好無聊……
+When will I hear from my lovely Blossom?	什麼時候才能收到我可愛的 Blossom 的消息呢？
+How do you like	當 Merchant
+being a Merchant?	感覺如何？
+Having a way with	懂得
+money certainly	理財
+has its perks,	當然有它的好處，
+does it not?	不是嗎？
+We Merchants hate people who are two faced. It's bad for business.	我們 Merchant 討厭兩面三刀的人。那對生意不好。
+People who always try to take advantage of other people by selling things at a ridiculous price just so they can make money that they'll waste are the worst.	那些總想用離譜價格賣東西佔別人便宜、只為了賺錢來揮霍的人是最差勁的。
+Well, in any case, we only accept Novices for job changes to the Merchant class. But I appreciate your interest in what we do.	嗯，總之，我們只接受 Novice 轉職為 Merchant 職業。不過還是感謝你對我們工作的興趣。
+Unfortunately, you failed to earn your Merchant License this time.	可惜，這次你沒能取得 Merchant 執照。
+I'll erase your records, so come back anytime when you want to reapply.	我會刪除你的紀錄，想重新申請時隨時再來。
+I'm pleased to tell you	我很高興地告訴你
+that I have good news!	一個好消息！
+The Merchant Guild accepted your application. You've proven that you are fully qualified to become a Merchant.	商人公會接受了你的申請。你已證明自己完全有資格成為 Merchant。
+The only thing to take care of is your Membership Fee.	只剩下會費的事要處理。
+Pay the rest of the 500 Zeny	支付剩下的 500 Zeny
+I suppose you currently don't have enough zeny to pay the rest of your Membership fee right now.	我想你現在沒有足夠的 zeny 支付剩下的會費。
+Please return when you have earned the 500 zeny that you need to become a Merchant.	等你賺到成為 Merchant 所需的 500 zeny 再回來吧。
+Ah yes...!	啊，好的……！
+Now your	現在你的
+membership	會費
+is paid in full.	已經全部付清了。
+I suppose you need some time to gather some zeny to pay your membership fee. Please come	我想你需要一些時間湊會費。準備好後請盡快
+back as soon as you're ready.	回來。
+I'm very pleased that you are joining the Merchant Guild and hope that you will play an active part in Rune-Midgarts' economy.	我很高興你加入商人公會，希望你能在 Rune-Midgarts 的經濟中扮演活躍的角色。
+*Ahem* Aaaaand let me give you a little bit of money for delivering that message to Blossom for me.	*咳咳* 還有，我給你一點錢，謝謝你幫我把訊息帶給 Blossom。
+I hope you'll help me again next time~	希望你下次再幫我~
+The message you were supposed to deliver as per my request? You've forgotten about that? Oh well. Good work!	我請你送的那則訊息？你忘了嗎？喔，算了。做得好！
+Our goal is to control 20 % of the world's income! We're going to need young, eager people like you!	我們的目標是掌控世界 20% 的收入！我們需要像你這樣年輕又熱切的人！
+But overall, we'll also be happy just to make loads of money.	不過整體來說，只要能賺大把的錢我們就很開心了。
+But we all know that~	不過大家都知道這點~
+First, get the delivery package from the storehouse, and then take it to the former Swordman's Association in Prontera.	首先，從倉庫拿取要送的包裹，然後把它送到 Prontera 舊的劍士協會。
+When you get there, give the package to the Kafra Employee stationed near there. Her name is Blossom. Did you get all that?	到了那裡，把包裹交給駐守在附近的 Kafra 職員。她的名字是 Blossom。都記住了嗎？
+Remember, the Serial Number of the package is ^3355FF2485741^000000.	記住，包裹的序號是 ^3355FF2485741^000000。
+Remember, the Serial Number of the package is ^3355FF2328137^000000.	記住，包裹的序號是 ^3355FF2328137^000000。
+First, get the delivery package from the storehouse, and then take it to the Mage Guild in Geffen.	首先，從倉庫拿取要送的包裹，然後把它送到 Geffen 的魔法師公會。
+When you get there, give the package to the Mage Guildsman in charge. Remember, the packages Serial Number is ^3355FF2989396^000000.	到了那裡，把包裹交給負責的魔法師公會成員。記住，包裹的序號是 ^3355FF2989396^000000。
+When you get there, give the package to the Mage Guildsman in charge. Remember, the packages Serial Number is ^3355FF2191737^000000.	到了那裡，把包裹交給負責的魔法師公會成員。記住，包裹的序號是 ^3355FF2191737^000000。
+First, get the delivery package from the storehouse, and then take it to Morroc.	首先，從倉庫拿取要送的包裹，然後把它送到 Morroc。
+You'll have to find Java Dullihan, the Dyemaker, so that you can deliver the product he ordered.	你得找到染料師 Java Dullihan，把他訂購的商品送給他。
+But he's a little forgetful, so give it to one of his students. Remember, the package's Serial Number is ^3355FF3012685^000000.	不過他有點健忘，所以把它交給他的學生之一。記住，包裹的序號是 ^3355FF3012685^000000。
+But he's a little forgetful, give it to one of his students. Remember, the package's Serial Number is ^3355FF3487372^000000.	不過他有點健忘，把它交給他的學生之一。記住，包裹的序號是 ^3355FF3487372^000000。
+First, get the package from the storehouse, and then give it to the Kafra Employee stationed on Byalan Island. Her name is Blossom.	首先，從倉庫拿取包裹，然後交給駐守在 Byalan Island 的 Kafra 職員。她的名字是 Blossom。
+Remember, the package's Serial Number is ^3355FF3318702^000000.	記住，包裹的序號是 ^3355FF3318702^000000。
+Remember, the package's Serial Number is ^3355FF3543625^000000.	記住，包裹的序號是 ^3355FF3543625^000000。
+Aaaannnnd...	還有……
+Don't forget to deliver that message for me~	別忘了幫我把那則訊息送到~
+Don't forget your destination and the package's Serial Number.	別忘了你的目的地和包裹的序號。
+You'll need to tell them	你需要把它們告訴
+to the storekeeper.	倉庫管理員。
+The storehouse is in the room	倉庫就在我
+to my right. There, you can talk	右邊的房間。在那裡，你可以和
+to the storekeeper, and he'll	倉庫管理員說話，他會
+help you out.	幫你處理。
+After you make the delivery, return to the storehouse and give the receipt to the storekeeper.	送完貨後，回到倉庫把收據交給倉庫管理員。
+Then, come back	然後，再回來
+and see me.	找我。
+So, what brings you to	那麼，是什麼風把你
+the Merchant Association?	吹到商人協會來？
+I want to be a Merchant.	我想成為 Merchant。
+Tell me about Merchants.	告訴我 Merchant 的事。
+Tell me the requirements.	告訴我條件。
+be a Merchant?	成為 Merchant？
+First, you have to be a Novice with Job Level 10. Once you do that, make sure you learn all of the Basic Skills.	首先，你必須是職業等級 10 的 Novice。做到之後，請確認你學會了所有 Basic Skill。
+We're not just	我們不只是
+simple money makers!	單純賺錢的人！
+We pride ourselves on having standards and only accepting qualified applicants!	我們以有標準、只接受合格申請者為傲！
+Alright, you'll need to fill out this application and prepare 1,000 Zeny for your Membership Fee.	好，你需要填寫這份申請書，並準備 1,000 Zeny 的會費。
+If you don't have all the money,	如果你沒有那麼多錢，
+I can just take 500 Zeny now.	我可以先收 500 Zeny。
+You can pay the rest after you	剩下的你可以在
+pass the test and earn your	通過測驗、取得
+Merchant Guild License.	商人公會執照後再付。
+Are you ready to join now?	你準備好加入了嗎？
+Ummm, maybe later...	嗯，也許晚點吧……
+Let me check if you	讓我確認你是否
+filled out everything	把申請表上的
+on your application form...	所有欄位都填好了……
+Hmm... 	嗯……
+That's a nice name.	真是個好名字。
+This application will	這份申請書
+only be registered once	只有在會費
+the Membership Fee is paid.	付清後才會登記。
+How do you wish to	你想怎麼
+handle the fee?	支付費用？
+Pay all 1,000 Zeny now!	現在付清 1,000 Zeny！
+Two payments of 500 Zeny.	分兩次各付 500 Zeny。
+That's 1,000 zeny.	這是 1,000 zeny。
+It seems don't have enough zeny to pay all of the fee right now. Why don't you just pay 500 zeny now? Think about it.	看來你現在沒有足夠的 zeny 付清全部費用。何不先付 500 zeny 呢？考慮一下吧。
+That's 500 Zeny. Although I don't think splitting payment is a good idea for any Merchant, it's alright since you're still learning.	這是 500 Zeny。雖然我不認為分期付款對任何 Merchant 來說是好主意，但你還在學習，所以沒關係。
+It seems you don't have the funds to pay half of the membership fee. Please come back once you collect the zeny that you need.	看來你連一半的會費都付不出來。等你湊到需要的 zeny 再回來吧。
+Feel free to return anytime	準備好時
+when you are ready, alright?	隨時歡迎回來，好嗎？
+You don't have enough zeny now? That's no problem. Take your time and come back when you're	你現在的 zeny 不夠？沒問題。慢慢來，等你
+ready, okay?	準備好再來，好嗎？
+Alright, you're now on the list of applicants. Ah, before I get started let me say just one thing.	好，你現在已經在申請者名單上了。啊，在開始之前，讓我說一件事。
+There are some dumb and greedy people out there who do not know what it means to be a Merchant.	外面有些愚蠢又貪婪的人，根本不懂當 Merchant 的意義。
+I hope you won't turn out to be like them, will you?	希望你不會變成那樣，好嗎？
+explain what you	說明你
+need to do for the	在 Merchant 執照測驗中
+Merchant License Test.	需要做什麼。
+First, get the delivery package from the storehouse, then go to the former Swordman's Association in Prontera.	首先，從倉庫拿取要送的包裹，然後前往 Prontera 舊的劍士協會。
+When you get there, visit the Kafra Employee stationed there. Her name is Blossom. Did you get	到了那裡，去找駐守在那裡的 Kafra 職員。她的名字是 Blossom。你
+all of that?	都記住了嗎？
+First, get the delivery package from the storehouse, and then go to the Mage Guild in Geffen. When you get there, visit the Mage Guildsman in charge.	首先，從倉庫拿取要送的包裹，然後前往 Geffen 的魔法師公會。到了那裡，去找負責的魔法師公會成員。
+First, get the delivery package from the storehouse, and then go to Morroc. There you must find Java Dullihan, the dyemaker.	首先，從倉庫拿取要送的包裹，然後前往 Morroc。你必須在那裡找到染料師 Java Dullihan。
+He's a bit forgetful, so you should probably give the package to one of his students.	他有點健忘，所以你最好把包裹交給他的學生之一。
+First, get the delivery package from the storehouse, and then give it to the Kafra Employee stationed on Byalan Island.	首先，從倉庫拿取要送的包裹，然後交給駐守在 Byalan Island 的 Kafra 職員。
+Ummmm...	嗯……
+And I also have	我還有
+a bit of a personal	一個私人的
+request for you.	小請求。
+Would you please give her this message when you deliver the package? Please~	送包裹時，你能幫我把這則訊息交給她嗎？拜託~
+Don't forget your destination and the package's Serial Number. You will need to tell those to the storekeeper in the storehouse to the right of me.	別忘了你的目的地和包裹的序號。你需要把它們告訴我右邊倉庫裡的倉庫管理員。
+After the delivery, give the receipt to the storekeeper, and then come back and see me.	送完貨後，把收據交給倉庫管理員，然後回來找我。
+Merchant?	Merchant？
+Well, we basically sell goods to make money. That is the way	嗯，我們基本上是靠賣東西賺錢。這就是
+of the Merchant.	Merchant 之道。
+I guess we may not be the best at fighting, and we don't have many special attacks. We've got no healing skills...	我想我們可能不擅長戰鬥，也沒有很多特殊攻擊。我們也沒有治療技能……
+But we can buy goods at lower prices from NPC shops and sell them at a higher price to other people~	但我們能用較低的價格從 NPC 商店買東西，再用較高的價格賣給別人~
+Our ultimate attack skill is 'Mammonite.' The strength of Mammonite comes from the anger	我們的終極攻擊技能是「Mammonite」。Mammonite 的力量來自
+when we're forced to throw away perfectly good zeny.	被迫丟掉好好的 zeny 時的憤怒。
+Throwing away zeny like that	那樣把 zeny 丟掉
+causes a deadly rage to well up in the heart of any Merchant!	會讓任何 Merchant 的心中湧起致命的怒火！
+Just thinking about it	光是想到
+makes my blood boil!	就讓我熱血沸騰！
+Anyway, we can use most	總之，我們能使用
+weapons except Bows, Rods, and Two-Handed Swords. But we can always sell those.	除了弓、法杖和雙手劍以外的大多數武器。不過那些我們隨時都能賣掉。
+We Merchants generally	我們 Merchant 通常
+have money on our minds...	滿腦子都是錢……
+There are three conditions that must be fulfilled before you can become a Merchant.	成為 Merchant 之前，必須符合三個條件。
+First, You have to be a Novice with Job Level 10, and have learned all of the Basic Skills.	第一，你必須是職業等級 10 的 Novice，並學會所有 Basic Skill。
+Second, You have to pay a 1,000 Zeny Membership Fee. I believe any Merchant candidate should be able to earn 1,000 Zeny with ease.	第二，你必須支付 1,000 Zeny 的會費。我相信任何 Merchant 候選人都能輕鬆賺到 1,000 Zeny。
+Third, there is a License Test to test your physical strength and sense of direction. You will deliver a package to a specific person in a specific location.	第三，有一個測驗你的體力和方向感的執照測驗。你要把包裹送到特定地點的特定人物手上。
+How ya doin'?	你好嗎？
+Hey you. We don't have any open positions for part time work. If you wanna earn some zeny, you'll hafta look elsewhere.	嘿，你。我們沒有兼職的職缺。如果你想賺點 zeny，得去別的地方找。
+Hey you. Yeah, you.	嘿，你。對，就是你。
+If you wanna restart the test, go visit Mahnsoo in the other room. Then we can talk.	如果你想重新開始測驗，就去另一個房間找 Mahnsoo。然後我們再談。
+Alright! Everything looks perfect! I'll report your success to the guildmaster. Now go talk to Chief Mahnsoo, yeah?	好！一切看起來都很完美！我會把你的成功報告給公會會長。現在去跟 Mahnsoo 酋長說話吧，好嗎？
+Oh, yeah? Okay, lemme check. Your name is %s? Alright, your destination was...	喔，是嗎？好，讓我確認一下。你的名字是 %s？好，你的目的地是……
+Wow! You met the Kafra babe in Prontera?! Lucky you~ ...Receipt?	哇！你見到 Prontera 的 Kafra 美女了？！真幸運~……收據呢？
+Geffen Magic Academy. Okay, receipt?	Geffen 魔法學院。好，收據呢？
+The dyemaker in Morroc. Not bad. Receipt?	Morroc 的染料師。不錯。收據呢？
+Oh hohohoho~! The Kafra Babe on Byalan Island?! Awesome! Anyway, did you bring the receipt?	喔呵呵呵呵~！Byalan Island 的 Kafra 美女？！太棒了！總之，你有帶收據來嗎？
+Wait a sec.	等一下。
+Where's the receipt?	收據在哪裡？
