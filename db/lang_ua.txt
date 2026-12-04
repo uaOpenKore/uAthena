@@ -130857,3 +130857,136 @@ to be the perfect size for	ідеально підходять за розміром
 your keys and Charm Stones.	для ваших Key і Charm Stone.
 ^3355FFYou insert the keys into the	^3355FFВи вставляєте ключі в
 keyholes, matching them by	замкові шпарини, підбираючи їх за
+corresponding color, and place	відповідним кольором, і кладеш
+the Charm Stones in the machine slots. The stones begin to glow,	Charm Stones у гнізда машини. Камені починають світитися,
+text appears on the screen, and the monitor's storage slides open.^000000	на екрані з'являється текст, а сховище монітора висувається.^000000
+^426F42As I followed her trail to	^426F42Ідучи її слідом
+the north, I passed many	на північ, я минув багато
+deserted places. Finally,	безлюдних місць. Нарешті
+I dropped by a small village	я завітав до маленького села,
+where I learned about a tower	де дізнався про вежу,
+that refuses entry to humans.^000000	що не впускає людей.^000000
+^426F42I instantly realized that she	^426F42Я одразу зрозумів, що вона,
+must have gone to the tower.	мабуть, пішла до вежі.
+I headed over there and when	Я рушив туди, а коли
+I arrived, I was shocked: it was grotesque and didn't resemble	прибув, був вражений: вона була потворна й зовсім не скидалася
+a human building at all.^000000	на людську будівлю.^000000
+^426F42I was also amazed--	^426F42А ще я був здивований —
+advanced technology was	щоб звести складні конструкції вежі,
+probably necessary to build the tower's intricate structures.	мабуть, знадобилися передові технології.
+I then learned an interesting fact while searching the tower...^000000	Потім, обшукуючи вежу, я дізнався цікавий факт...^000000
+^3355FFYou search the storage	^3355FFТи обшукуєш відсік
+compartment beneath the	під
+screen and find a strange	екраном і знаходиш дивний
+key. As soon as you take it,	ключ. Щойно ти його береш,
+the machine's activity halts.	машина зупиняється.
+You then retrieve the Charm	Тоді ти забираєш Charm
+Stones and your other keys.^000000	Stones та інші ключі.^000000
+^3355FFYou retrieve the Charm	^3355FFТи забираєш Charm
+Stones and keys that you	Stones і ключі, які
+inserted into the machine.^000000	вставив у машину.^000000
+You attempt to	Ти намагаєшся
+with a burst of blue light.^000000	зі спалахом синього світла.^000000
+^3355FFYou gently hold the blue	^3355FFТи обережно береш синій
+in the seal, insert the blue	у печатці, вставляєш синій
+^333333Thanatos! We've got a	^333333Thanatos! Нам надійшло
+message from the guild.	повідомлення від гільдії.
+They want us to stop what	Вони хочуть, щоб ми кинули
+we're doing and return now!^000000	все й негайно поверталися!^000000
+^333333W-We better hurry...^000000	^333333Т-треба поспішати...^000000
+with a burst of red light.^000000	зі спалахом червоного світла.^000000
+^3355FFYou gently hold the red	^3355FFТи обережно береш червоний
+in the seal, insert the red	у печатці, вставляєш червоний
+...So then we decided	...Тож ми вирішили
+to dispatch some Assassin	відправити кількох Assassin
+Crosses to defeat Satan Morroc.	Cross, щоб перемогти Satan Morroc.
+But honestly, the chances of 	Але, чесно кажучи, шанси на
+success are about 1 percent.	успіх — десь 1 відсоток.
+It's better than nothing, but... It's freakin' Satan Morroc...^000000	Краще, ніж нічого, але... Це ж клятий Satan Morroc...^000000
+with a burst of black light.^000000	зі спалахом чорного світла.^000000
+^3355FFYou gently hold the black	^3355FFТи обережно береш чорний
+in the seal, insert the black	у печатці, вставляєш чорний
+^333333We found it! So this	^333333Знайшли! Отже, це,
+must be the tower where	мабуть, та вежа, де
+Satan Morroc is gathering	Satan Morroc збирає
+his minions... Dear God,	своїх посіпак... Боже милий,
+there's... There's thousands	їх... Їх тисячі...
+of them... Is there any hope	Чи є бодай якась надія
+at all for us? For mankind?^000000	для нас? Для людства?^000000
+with a burst of yellow light.^000000	зі спалахом жовтого світла.^000000
+^3355FFYou gently hold the yellow	^3355FFТи обережно береш жовтий
+in the seal, insert the yellow	у печатці, вставляєш жовтий
+^333333Hi, I'm Lucil. Sorry,	^333333Привіт, я Lucil. Вибачте,
+I'm late, but I was far 	я запізнилася, але була далеко
+away on another mission...^000000	на іншому завданні...^000000
+^333333I am Thanatos...^000000	^333333Я Thanatos...^000000
+^333333Why does she make me	^333333Чому через неї мені
+feel so strange inside?	так дивно на душі?
+I feel everything I was	Я відчуваю все, чого мені
+missing before, all the	бракувало раніше, усе,
+things I want and want	чого я хочу і ким хочу
+to be, she brings, she	бути, вона приносить, вона
+completes. How... funny...^000000	доповнює. Як... кумедно...^000000
+'She make me feel strange...as if I found my lost half...'	'Через неї мені дивно... ніби я знайшов свою втрачену половину...'
+with a burst of green light.^000000	зі спалахом зеленого світла.^000000
+^3355FFYou gently hold the green	^3355FFТи обережно береш зелений
+in the seal, insert the green	у печатці, вставляєш зелений
+^333333This battle will determine	^333333Ця битва вирішить
+the fate of mankind. We must	долю людства. Ми мусимо
+defeat Satan Morroc. There is	перемогти Satan Morroc. Іншого
+no alternative. Who's with me?! 	вибору немає. Хто зі мною?!
+^333333*Cough Cough* The demon	^333333*Кхе-кхе* Демон
+is too strong! We c-can't...^000000	надто сильний! Ми н-не можемо...^000000
+^333333Foolish weakling humans.	^333333Нерозумні жалюгідні людці.
+You should have known better.	Вам слід було знати своє місце.
+...This cannot be! Isn't this--? 	...Не може бути! Невже це--?
+^333333GGGRRRRAH! H-HOW DARE YOU	^333333Р-Р-Р-Р-РА-А-А! Я-ЯК ВИ СМІЄТЕ,
+HUMANS! HOW DARE YOOOOOOOU....! 	ЛЮДИ! ЯК ВИ СМІЄТЕ-Е-Е-Е....!
+your Red Charm Stone and	твій Red Charm Stone і
+the statue begin to glow with	статуя починають світитися
+a glimmering red light.^000000	мерехтливим червоним світлом.^000000
+Red Charm Stone, the	Red Charm Stone,
+^3355FFAs you approach this statue, one of your Charm Stones begins to	^3355FFКоли ти наближаєшся до цієї статуї, один із твоїх Charm Stones починає
+glow. However, the statue itself is not responding. You probably	світитися. Проте сама статуя не реагує. Мабуть,
+need all the Charm Stones in	щоб повністю її активувати, потрібні всі
+order to fully activate it.^000000	Charm Stones.^000000
+your Blue Charm Stone begins	твій Blue Charm Stone починає
+to glow with a glimmering blue	світитися мерехтливим синім
+light, and the statue responds	світлом, а статуя відповідає
+by shimmering with a red glow.^000000	червоним сяйвом.^000000
+Blue Charm Stone, the	Blue Charm Stone,
+your Black Charm Stone begins	твій Black Charm Stone починає
+to emanate an eerie darkness.	випромінювати моторошну темряву.
+In response, the statue starts glowing with a sinister red light.^000000	У відповідь статуя починає світитися зловісним червоним світлом.^000000
+Black Charm Stone, the	Black Charm Stone,
+your Yellow Charm Stone	твій Yellow Charm Stone
+starts shining a bright yellow	починає сяяти яскравим жовтим
+light, and the statue emits	світлом, а статуя випромінює
+a glimmering red glow.^000000	мерехтливе червоне сяйво.^000000
+Yellow Charm Stone, the	Yellow Charm Stone,
+your Green Charm Stone begins	твій Green Charm Stone починає
+radiating soft green light, and	випромінювати м'яке зелене світло,
+and the statue starts to shine	а статуя починає сяяти
+with a bright red glow.^000000	яскравим червоним світлом.^000000
+Green Charm Stone, the	Green Charm Stone,
+^3355FFThe crest on the ground	^3355FFГерб на землі,
+surrounded by the five	оточений п'ятьма
+glowing statues has now	сяйливими статуями, тепер
+activated, and is emitting	активувався й випромінює
+a fearsome, powerful energy.^000000	страхітливу, могутню енергію.^000000
+middle of this purple crest.^000000	посередині цього фіолетового герба.^000000
+of Misery would fit perfectly	of Misery ідеально підійшов би,
+Fragment of Misery	Fragment of Misery
+middle of this green crest.^000000	посередині цього зеленого герба.^000000
+of Agony would fit perfectly	of Agony ідеально підійшов би,
+middle of this blue crest.^000000	посередині цього синього герба.^000000
+of Hatred would fit perfectly	of Hatred ідеально підійшов би,
+middle of this red crest.^000000	посередині цього червоного герба.^000000
+of Despair would fit perfectly	of Despair ідеально підійшов би,
+^3355FFAs you approach the	^3355FFКоли ти наближаєшся до
+crest, it begins shining	герба, він сяє дедалі
+brighter and brighter until its	яскравіше, доки його
+illumination becomes blinding.^000000	світло не стає сліпучим.^000000
+^3355FFAn overwhelming force	^3355FFНездоланна сила
+acts against you, preventing	протидіє тобі, не даючи
+you from proceeding this way...^000000	пройти цим шляхом...^000000
