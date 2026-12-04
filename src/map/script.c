@@ -3586,6 +3586,10 @@ static const struct { const char* code; bool cp1251; } lang_info[] = {
 #define LANG_UTF8_MARK "\xEF\xBB\xBF"	// starts every translation of a UTF-8 dictionary (see script_lang_load)
 static struct dbt* lang_db[LANG_COUNT];	// [l] the dictionary of language l (none for English)
 static int lang_entries[LANG_COUNT];
+// [lang] Entries for one NPC or one gender (S. 2026-12-04: Ukrainian/Russian verbs agree with the player's gender, a
+// line can mean something else to another NPC): "<NPC unique name>::<text>", "~f::<text>" (female player), and both
+// "<NPC unique name>::~f::<text>". Counted per dictionary so one without any skips the extra lookups.
+static int lang_overrides[LANG_COUNT];
 // [lang] The server's own chat lines are often printf output ("Base Level: 5 ..."): a dictionary entry whose English
 // text has printf specifiers is also a template, matched against such a line, its values put into the translation
 // in the same order. The pointers are the dictionary's own strings.
@@ -3764,6 +3768,7 @@ void script_lang_load(void)
 			lang_db[l]->clear(lang_db[l], lang_db_final);
 		lang_entries[l] = 0;
 		lang_ntmpl[l] = 0;	// its pointers were into the dictionary just cleared
+		lang_overrides[l] = 0;
 		snprintf(file, sizeof(file), "db/lang_%s.txt", l == LANG_UK ? "ua" : lang_info[l].code);
 		if( (fp = fopen(file, "r")) == NULL )
 			continue;
@@ -3791,7 +3796,9 @@ void script_lang_load(void)
 					memcpy(tr + 3, tab + 1, tl + 1);
 				}
 				strdb_put(lang_db[l], en, tr);
-				if( lang_is_template(en) )
+				if( strstr(en, "::") != NULL )
+					lang_overrides[l]++;	// an NPC / gender entry: looked up by its key only, never a template
+				else if( lang_is_template(en) )
 				{
 					if( lang_ntmpl[l] == lang_maxtmpl[l] )
 					{
@@ -3882,8 +3889,35 @@ const char* script_lang_chat(struct map_session_data* sd, const char* text, char
 	return text;
 }
 
+/// An NPC's line (npcid 0: none) in the player's language: the entry for this NPC and gender, for this NPC, for this
+/// gender, else as script_lang_chat (the plain entry or a template).
+const char* script_lang_npc(struct map_session_data* sd, int npcid, const char* text, char* out, size_t outlen)
+{
+	int l = script_lang_of(sd);
+	if( l == LANG_EN || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+		return text;
+	if( lang_overrides[l] > 0 )
+	{
+		struct block_list* bl = npcid ? map_id2bl(npcid) : NULL;
+		const char* npc = (bl && bl->type == BL_NPC) ? ((struct npc_data*)bl)->exname : NULL;
+		bool female = (sd->status.sex == 0);
+		char key[4200];
+		const char* t;
+		if( npc && female && snprintf(key, sizeof(key), "%s::~f::%s", npc, text) < (int)sizeof(key) &&
+			(t = (const char*)strdb_get(lang_db[l], key)) != NULL )
+			return t;
+		if( npc && snprintf(key, sizeof(key), "%s::%s", npc, text) < (int)sizeof(key) &&
+			(t = (const char*)strdb_get(lang_db[l], key)) != NULL )
+			return t;
+		if( female && snprintf(key, sizeof(key), "~f::%s", text) < (int)sizeof(key) &&
+			(t = (const char*)strdb_get(lang_db[l], key)) != NULL )
+			return t;
+	}
+	return script_lang_chat(sd, text, out, outlen);
+}
+
 /// A select / menu option list ("a:b:c") in the player's language, option by option, into out (size outlen).
-const char* script_lang_menu(struct map_session_data* sd, const char* menu, char* out, size_t outlen)
+const char* script_lang_menu(struct map_session_data* sd, int npcid, const char* menu, char* out, size_t outlen)
 {
 	const char *p = menu;
 	size_t w = 0;
@@ -3897,7 +3931,7 @@ const char* script_lang_menu(struct map_session_data* sd, const char* menu, char
 		if( n >= sizeof(part) )
 			return menu;	// absurdly long option: leave the menu as it is
 		memcpy(part, p, n); part[n] = '\0';
-		t = script_lang_chat(sd, part, tr, sizeof(tr));	// an entry, or a template for an option built from pieces
+		t = script_lang_npc(sd, npcid, part, tr, sizeof(tr));	// an entry, or a template for an option built from pieces
 		tl = strlen(t);
 		if( w + tl + 2 > outlen )
 			return menu;

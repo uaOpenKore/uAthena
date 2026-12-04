@@ -2230,7 +2230,7 @@ int clif_scriptmes(struct map_session_data *sd, int npcid, const char *mes)
 	int slen;
 	char tr[4096];
 	if (!sd->lang_off_npc || sd->lang_off_npc != npcid)
-		mes = script_lang_chat(sd, mes, tr, sizeof(tr));	// [lang] an entry, or a template ("...%s...") for lines built from pieces
+		mes = script_lang_npc(sd, npcid, mes, tr, sizeof(tr));	// [lang] this NPC's / gender's entry, the entry, or a template
 	slen = strlen(mes) + 9;
 	WFIFOHEAD(fd, slen);
 	WFIFOW(fd,0)=0xb4;
@@ -2308,7 +2308,7 @@ int clif_scriptmenu(struct map_session_data* sd, int npcid, const char* mes)
 	char tr[16384];
 
 	if (!sd->lang_off_npc || sd->lang_off_npc != npcid)
-		mes = script_lang_menu(sd, mes, tr, sizeof(tr));	// [lang] option by option
+		mes = script_lang_menu(sd, npcid, mes, tr, sizeof(tr));	// [lang] option by option
 	slen = strlen(mes) + 8;
 
 	if (!sd->state.using_fake_npc && (npcid == fake_nd->bl.id || ((bl = map_id2bl(npcid)) && (bl->m!=sd->bl.m ||
@@ -5332,7 +5332,7 @@ int clif_displaymessage(const int fd, const char* mes)
 		char tr[2048];
 		// [lang] the player's language (a player's client session only)
 		if (session_isValid(fd) && session[fd]->func_parse == clif_parse && session[fd]->session_data)
-			mes = script_lang_chat((struct map_session_data*)session[fd]->session_data, mes, tr, sizeof(tr));
+			mes = script_lang_npc((struct map_session_data*)session[fd]->session_data, 0, mes, tr, sizeof(tr));
 		len_mes = strlen(mes);
 
 		if (len_mes > 0) { // don't send a void message (it's not displaying on the client chat). @help can send void line.
@@ -7718,7 +7718,7 @@ int clif_disp_onlyself(struct map_session_data *sd, const char *mes, int len)
 		const char* t;
 		memcpy(line, mes, len);
 		line[len] = '\0';
-		if ((t = script_lang_chat(sd, line, tr, sizeof(tr))) != line) {
+		if ((t = script_lang_npc(sd, 0, line, tr, sizeof(tr))) != line) {
 			mes = t;
 			len = (int)strlen(t);
 		}

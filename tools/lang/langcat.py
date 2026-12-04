@@ -11,6 +11,8 @@ Ukrainian is db/lang_ua.txt). This tool reads every string the server can transl
   langcat.py carry OLD_REV [--apply]             translations follow English text the scripts changed since OLD_REV
   langcat.py stat                                per language: entries, and how many catalog strings they cover
 
+A key can also be "<NPC unique name>::<text>", "~f::<text>" (a female player) or "<NPC unique name>::~f::<text>":
+an entry for one NPC and / or gender (Ukrainian/Russian verbs agree with the player's gender); import takes them too.
 Kinds: mes (a dialog line), menu (a select / prompt / menu option), tmpl (a line or option built with +, matched as a
 "...%s..." template), sys (the server's own chat lines: conf/msg_athena.conf, conf/help*.txt, @command replies).
 Flags: typed (holds an answer the player must TYPE back -- keep it English), fmt (printf specifiers), color (^RRGGBB),
@@ -449,10 +451,11 @@ def cmd_import(a):
         en, tr = unesc(c[0]), unesc(c[col])
         if not tr or d.get(en) == tr:
             continue
-        if en not in cat:
+        base = base_text(en)
+        if base not in cat:
             bad.append((no, en, ["not in the catalog (the scripts don't show this text)"]))
             continue
-        why = problems(en, tr, a.code, cat[en].flags)
+        why = problems(base, tr, a.code, cat[base].flags)
         (bad.append((no, en, why)) if why else ok.append((en, tr, None)))
     for no, en, why in bad:
         print("line %d rejected: %s -- %s" % (no, "; ".join(why), en[:70]))
@@ -461,6 +464,13 @@ def cmd_import(a):
         print("%d written to %s, %d rejected" % (n, dict_path(a.code), len(bad)))
     else:
         print("%d would be written, %d rejected (--apply writes)" % (len(ok), len(bad)))
+
+
+def base_text(key):
+    """The English text of a dictionary key: "<NPC>::~f::text", "<NPC>::text" and "~f::text" are entries for one NPC
+    (its unique name) and / or a female player; the map-server tries them before the plain text."""
+    m = re.match(r"^(?:[^:\t]+::)?(?:~f::)?(.*)$", key, re.S) if "::" in key else None
+    return m.group(1) if m else key
 
 
 def git(*args):
