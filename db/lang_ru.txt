@@ -130257,3 +130257,303 @@ Everyone is welcome to	Все желающие могут
 enjoy Thanatos Tower.	наслаждаться Thanatos Tower.
 Only the 1st and 2nd floors	Только 1-й и 2-й этажи
 are open to the public at	открыты для публики
+this time. The entrance fee	в этот раз. Входная плата —
+is 5,000 zeny per person.	5 000 zeny с человека.
+5,000 zeny may seem a little	5 000 zeny может показаться немного
+steep for a tourist attraction,	дорого для туристической достопримечательности,
+but trust me, this tower provides a very unique experience. Also,	но поверьте, эта башня дарит совершенно уникальные впечатления. А ещё
+our loyal customers and contract workers get a special discount~	наши постоянные клиенты и контрактные работники получают особую скидку~
+enter Thanatos Tower?	войти в Thanatos Tower?
+The entry fee is ^FF00005,000 zeny^000000.	Входная плата — ^FF00005 000 zeny^000000.
+Welcome back! Since you've	С возвращением! Поскольку у вас
+got a temporary Rekenber	временный рабочий контракт
+work contract, your entrance	Rekenber, ваша входная
+fee is only 3,000 zeny.	плата — всего 3 000 zeny.
+Thank you, and	Спасибо и,
+please keep up the	пожалуйста, работайте
+good work. Ah, and don't	так же хорошо. А, и не
+forget: safety first when	забывайте: безопасность прежде всего, когда
+you fight those monsters!	сражаетесь с теми монстрами!
+Hm. I'm sorry, but you	Хм. Извините, но вам,
+don't seem to have enough	похоже, не хватает
+zeny for the entrance fee.	zeny на входную плату.
+Ah, I've received your	А, я получил вашу
+entrance fee. Thank you	входную плату. Большое
+very much. Now, I hope	спасибо. Надеюсь,
+you enjoy your visit	вам понравится посещение
+to Thanatos Tower~	Thanatos Tower~
+Welcome to Thanatos Tower.	Добро пожаловать в Thanatos Tower.
+The tower's reconstruction is	Восстановление башни —
+a Rekenber Corporation project,	проект Rekenber Corporation,
+and the 1st and 2nd floors are	и 1-й и 2-й этажи
+now open to the public. So	уже открыты для публики. Так что
+Tower Information	О башне
+Temporary Work Contract	Временный рабочий контракт
+When this tower was built,	Когда построили эту башню,
+who built it, and its purpose	кто её построил и зачем —
+are all mysteries. There are	всё это тайны. Ходит
+many rumors about it being a	много слухов, что это
+Mage lab, a hero's monument,	лаборатория магов, памятник герою
+or a demon fortress...	или крепость демонов...
+The Rekenber Corporation has	Rekenber Corporation
+been researching the origin of	исследует происхождение
+this tower, but has not yet been able to confirm anything. Although	этой башни, но пока ничего не смогла подтвердить. Хотя
+we've lost many researchers to the tower monsters, we won't give up!	мы потеряли много исследователей из-за монстров башни, мы не сдадимся!
+Rekenber is convinced that this	Rekenber убеждена, что эта
+tower holds many secrets, and	башня хранит много секретов, и
+successfully reconstructed the	успешно восстановила
+first 2 floors of this tower in	первые 2 этажа этой башни
+the pursuit of this knowledge.	в поисках этих знаний.
+Currently, we are focused on	Сейчас мы сосредоточены на
+reconstructing the tower's 3rd	восстановлении 3-го
+and 4th floors. Luckily, many	и 4-го этажей башни. К счастью, многие
+adventurers are exterminating	искатели приключений уничтожают
+the monsters on those floors, working under temporary contracts.	монстров на тех этажах, работая по временным контрактам.
+At this rate, we expect	Такими темпами мы ожидаем
+to complete reconstruction	завершить восстановление
+of the 3rd and 4th floors in	3-го и 4-го этажей
+the near future, bringing us	в ближайшее время, что приблизит нас
+closer to our goal of opening all 12 floors of Thanatos Tower.	к цели — открыть все 12 этажей Thanatos Tower.
+Tower Monsters?	Монстры башни?
+Temp Contract Work?	Временная работа по контракту?
+Yes, when we began	Да, когда мы начали
+reconstruction of the	восстановление
+Thanatos Tower, these	Thanatos Tower, эти
+monsters that look like angels	монстры, похожие на ангелов,
+just appeared out of nowhere	появились из ниоткуда
+to attack all the workers.	и напали на всех рабочих.
+At first, witnesses thought	Сначала свидетели думали,
+that these monsters might	что эти монстры могут
+be, you know, actual angels.	быть, ну, настоящими ангелами.
+But if they were, why were they	Но если так, зачем бы они
+attacking for no reason?	нападали без причины?
+Anyway, we asked the Juno 	Как бы там ни было, мы попросили
+Sage Academy to investigate	Sage Academy в Juno исследовать
+them, and they confirmed that	их, и там подтвердили, что
+these angelic creatures are true monsters--their resemblance to	эти ангельские существа — настоящие монстры, а их сходство с
+angels is merely coincidence.	ангелами — лишь совпадение.
+To develop the floors above	Чтобы освоить этажи выше
+the 2nd floor, we're going to	2-го, нам
+need as many temp contract	понадобится столько временных
+workers as we can hire. Why	работников, сколько сможем нанять. Почему бы
+don't you consider working	вам не подумать о работе
+for us under a temp contract?	у нас по временному контракту?
+Well, if you have any	Что ж, если у вас есть какие-то
+questions, feel free to	вопросы, смело
+ask me later. My name is	спрашивайте меня позже. Меня зовут
+Ditze Lappa. Have a good day!	Ditze Lappa. Хорошего дня!
+You may have already heard	Вы, наверное, уже слышали
+from the Tower Keeper, but	от смотрителя башни, что
+we're contracting adventurers to exterminate the tower monsters	мы нанимаем искателей приключений, чтобы уничтожать монстров башни
+in the 3rd and higher levels on	на 3-м и более высоких этажах
+a temporary employee basis.	в качестве временных работников.
+I'm in charge of hiring	Я отвечаю за найм
+temp contract workers, so	временных работников, так что
+talk to me if you're interested. Only temp workers are allowed	обращайтесь ко мне, если интересно. Только временные работники имеют
+to access the higher levels	доступ к верхним этажам
+Sure, I'd like to work for you.	Да, я хочу у вас работать.
+But come and talk to	Но приходите поговорить
+me as soon as you decide	со мной, как только решите,
+that you want to help with	что хотите помочь с
+the tower reconstruction by	восстановлением башни,
+working for Rekenber.	работая на Rekenber.
+Would you please fill	Пожалуйста, сначала
+out this employment	заполните этот трудовой
+agreement first? Let's	договор. Посмотрим.
+see. Your name is...	Вас зовут...
+Alright, please read	Хорошо, пожалуйста, внимательно прочитайте
+this agreement carefully.	этот договор.
+If you agree with all of	Если вы согласны со всеми
+the conditions, go ahead	условиями, просто
+and just sign the bottom.	подпишите внизу.
+^3355FFDitze hands you the	^3355FFDitze передаёт вам
+Employment Agreement	Трудовой договор,
+document for you to read.^000000	чтобы вы его прочитали.^000000
+- Employment Agreement -	- Трудовой договор -
+1. This employment agreement	1. Этот трудовой договор
+is effective between Rekenber	заключён между Rekenber
+1-1. This employment agreement	1-1. Этот трудовой договор
+is classified as a Mercernary	классифицируется как наёмнический
+contract between both parties.	контракт между обеими сторонами.
+2. The terms of this contract	2. Условия этого контракта
+immediately take effect once	вступают в силу, как только
+it is signed by both parties	его подпишут обе стороны
+(Employer and Employee).	(Работодатель и Работник).
+3. When the Employee performs	3. Когда Работник выполняет
+a mission, the mission results	задание, результаты задания
+must be verified with acceptible physical proof that must be	должны быть подтверждены приемлемым вещественным доказательством, которое нужно
+presented to the Employer.	предъявить Работодателю.
+3-1. Please refer to Section	3-1. Примеры приемлемых
+7A for examples of acceptible	доказательств уничтожения монстров см.
+proof of monster extermination.	в разделе 7A.
+3-2. Acceptible proof is	3-2. Приемлемые доказательства
+determined and defined by a	определяет и устанавливает
+representative of the Employer.	представитель Работодателя.
+4. Employer will allot rewards	4. Работодатель выдаёт награды
+to Employees after receiving	Работникам, получив
+extermination proof.	доказательства уничтожения.
+4-1. Possible rewards for	4-1. Возможные награды за
+monster exterminations may	уничтожение монстров могут
+include the following.	включать следующее.
+13. This contract's terms are	13. Условия этого контракта
+only applicable within Thanatos	действуют только в пределах Thanatos
+Tower.	Tower.
+14. Employees will receive	14. Работники получают
+a discount on the Entry Fee	скидку на входную плату
+to the Thanatos Tower.	в Thanatos Tower.
+Employer Signature____________	Подпись Работодателя____________
+Employee Signature____________	Подпись Работника____________
+^3355FFYou sign two copies of the	^3355FFВы подписываете два экземпляра
+Employment Agreement.^000000	Трудового договора.^000000
+Thank you. Now, you are	Спасибо. Теперь вы
+an official employee of the	официальный сотрудник
+Rekenber Corporation! Well,	Rekenber Corporation! Ну,
+within the limits of this tower	по крайней мере в пределах этой башни.
+anyway. This contract doesn't	Этот контракт не
+apply outside of this place.	действует за пределами этого места.
+From now on, you can talk	Отныне вы можете говорить
+to the 2nd Floor Guide to	с проводником 2-го этажа, чтобы
+enter the 3rd Floor. If you	попасть на 3-й этаж. Если
+have any mission reward	у вас вопросы по
+questions, please ask ^3355FFLiei^000000.	наградам за задания, спрашивайте ^3355FFLiei^000000.
+If you want to check	Если хотите проверить
+your work, please talk	свою работу, говорите
+to the 2nd Floor Guide.	с проводником 2-го этажа.
+Thank you, and welcome	Спасибо и добро пожаловать
+to the Rekenber Corporation~	в Rekenber Corporation~
+Oh? Was there an article	О? В контракте был пункт,
+within the contract that you	с которым вы
+disagreed with? Hm. Well,	не согласны? Хм. Что ж,
+that's fine. But if you change	ничего страшного. Но если передумаете,
+your mind, please come back	возвращайтесь и спрашивайте
+and ask me anytime. Thank you~	меня когда угодно. Спасибо~
+For more detailed information	Подробнее
+about monster exterminations,	об уничтожении монстров
+please ask the 2nd Floor Guide	спрашивайте проводника 2-го этажа
+and the Guide next to me. Well,	и проводника рядом со мной. Что ж,
+we hope you enjoy your experience working with Rekenber Corporation~	надеемся, вам понравится работать с Rekenber Corporation~
+Good day, I'm	Добрый день, я
+Liei Kuniziet of the	Liei Kuniziet из
+Employee Mission	отдела наград
+Reward Department	сотрудникам за задания
+Employee's mission reward?	Награда сотрудника за задание?
+Currently, Rekenber Corporation	Сейчас Rekenber Corporation
+is contracting temp employees	нанимает временных работников,
+to develop the higher levels	чтобы освоить верхние этажи
+of Thanatos Tower. If you'd	Thanatos Tower. Если
+like to apply, please ask	хотите подать заявку, спрашивайте
+Ditze right next to me.	Ditze рядом со мной.
+Thank you. Ah, and I hope	Спасибо. А, и надеюсь,
+that you enjoy your visit	вам понравится посещение
+here to Thanatos Tower.	Thanatos Tower.
+Reward	Награда
+Let me check our temp	Проверю записи
+employee records for--ah.	временных работников насчёт... а.
+Here it is. Alright, so would	Вот. Хорошо, так не
+you please tell me what kind	скажете ли, пожалуйста, какое
+of mission proof you brought?	доказательство задания вы принесли?
+Red Feather	Red Feather
+Blue Feather	Blue Feather
+Please do your best	Пожалуйста, старайтесь
+to exterminate the	уничтожать
+monsters that infest	монстров, которые кишат
+the higher floors of	на верхних этажах
+the Thanatos Tower~	Thanatos Tower~
+Please check your inventory one more time...	Пожалуйста, проверьте инвентарь ещё раз...
+The reward for each	Награда за каждый
+1,000 zeny	1,000 zeny
+2,000 EXP	2,000 EXP
+you will receive a total of...	вы получите в сумме...
+So would you like to	Так хотите ли вы
+for your reward now?	на награду сейчас?
+Great! Here is your	Отлично! Вот ваши
+and please keep up	и, пожалуйста, работайте
+Just come back and	Просто возвращайтесь и
+talk to me whenever	говорите со мной каждый раз,
+you want to receive	когда захотите получить
+your reward, alright?	награду, хорошо?
+You are in front of the entrance to the 3rd Floor. Only contracted	Вы стоите перед входом на 3-й этаж. Только контрактные
+temp employees are authorized	временные работники имеют допуск
+to enter that area. For Rekenber temp contract information, please	туда. О временных контрактах Rekenber, пожалуйста,
+speak to the 2nd Floor Guide.	спрашивайте проводника 2-го этажа.
+I'm sorry, how	Извините, чем
+can I help you?	могу помочь?
+Oh, alright. Let me	О, хорошо. Дайте
+check and see if you're	проверить, есть ли вы
+on our temp list. Hmmm...	в нашем списке временных. Хм-м...
+First, we need to wait until	Сначала нужно дождаться,
+at least 5 temps are gathered	пока соберутся как минимум 5 временных,
+to form a work group. Right	чтобы образовать рабочую группу. Сейчас
+now, there are a total of	всего
+enter the 3rd Floor.	попасть на 3-й этаж.
+If you can, try to get	Если можете, попробуйте попросить
+your friends to help you	друзей помочь вам
+by coming near me. Please	и подойти ко мне. Пожалуйста,
+understand that we have this	поймите, что это требование
+temp worker group requirement	к группе временных работников —
+for various safety reasons.	по соображениям безопасности.
+Great, you're just	Отлично, вы как раз
+in time. We just met	вовремя. Мы только что набрали
+the minimum 5 temp group	минимальную группу из 5 временных,
+requirement, so we'll open	так что скоро откроем
+the gate to the 3rd Floor soon.	ворота на 3-й этаж.
+The gate to the 3rd Floor	Ворота на 3-й этаж
+will close shortly, so enter it	скоро закроются, так что заходите
+as soon as you can. We have	как можно быстрее. Мы должны
+to close it quickly because we	закрывать их быстро, потому что мы
+can't have the tower monsters	не можем позволить монстрам башни
+entering the lower floors...	попасть на нижние этажи...
+This gate is the only passage	Эти ворота — единственный проход,
+that connects to the 3rd Floor.	ведущий на 3-й этаж.
+After the 4th Floor, passages	После 4-го этажа проходы
+between floors only travel one	между этажами ведут только в одну
+way, meaning you can't exit the	сторону, то есть выйти тем же путём,
+same way you that you entered.	которым вошли, не получится.
+You see, there's a strange	Понимаете, на 5-й этаж
+power that affects the 5th	и все этажи выше
+Floor, and all floors above,	действует странная сила,
+which doesn't allow people to	которая не даёт людям
+backtrack through the passage in which they entered the floor.	вернуться тем проходом, которым они попали на этаж.
+So if you ascend past the	Так что если поднимаетесь выше
+4th Floor, please be careful	4-го этажа, будьте осторожны
+and make sure that you find	и обязательно найдите
+a way to get back. Also, the	путь назад. А ещё
+monsters grow more powerful	монстры становятся сильнее,
+as you ascend the tower...	чем выше вы поднимаетесь...
+Because the higher levels are	Поскольку верхние этажи
+too dangerous, we only open the	слишком опасны, мы открываем
+3rd Floor Gate when 5 or more	ворота на 3-й этаж, только когда здесь
+are gathered here. Therefore,	собирается 5 или больше человек. Поэтому
+you may need to wait if less	вам, возможно, придётся ждать, если
+than 5 temps have gathered.	собралось меньше 5 временных.
+About Satan Morroc...	О Satan Morroc...
+Satan Morroc...?	Satan Morroc...?
+Ummm... Isn't talking	Э-э-э... Разве говорить
+about that a little taboo?	об этом не немного табу?
+I mean, people get angry	То есть люди злятся
+or scared just hearing	или пугаются, лишь услышав
+that name, you know?	это имя, понимаете?
+It's important that I know more.	Мне важно знать больше.
+I'm sorry, I didn't know...	Извините, я не знал...
+When the Rekenber Corporation	Когда Rekenber Corporation
+started reconstruction of the	начала восстановление
+Thanatos Tower, the Cool Event	Thanatos Tower, Cool Event
+Corporation was their biggest	Corporation была её крупнейшим
+business partner in the tower	деловым партнёром в проекте
+reconstruction project.	восстановления башни.
+Yeah, I remember that Cool	Да, помню, Cool
+Event Corp. invested huge	Event Corp. вложила огромные
+amounts of zeny and manpower	суммы zeny и людские ресурсы,
+to rebuild to tower, and expand	чтобы восстановить башню и расширить
+their business relationship	свои деловые отношения
+with Rekenber Corporation...	с Rekenber Corporation...
+But then, there was some	Но потом произошёл какой-то
+kind of accident. An explosion	несчастный случай. Взрыв
+happened in the upper floors	произошёл на верхних этажах
+of Thanatos Tower. Some say	Thanatos Tower. Некоторые говорят,
+it might have been Satan Morroc, but I wouldn't know for sure.	что это, возможно, был Satan Morroc, но наверняка я не знаю.
+Because of that explosion,	Из-за того взрыва
+Cool Event Corporation withdrew	Cool Event Corporation отозвала
+their investment into the tower	свои инвестиции в проект
+reconstruction project. They	восстановления башни. Она
+basically abandoned Rekenber Corporation in the tower effort.	по сути бросила Rekenber Corporation в деле с башней.
