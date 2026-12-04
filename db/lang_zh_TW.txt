@@ -995,3 +995,531 @@ You are not authorised to warp this player from its actual map.	你沒有權限�
 Please, enter a number and a player name (usage: #zeny <zeny> <name>).	請輸入數字與玩家名稱（用法：#zeny <zeny> <名稱>）。
 Usage: #fakename <char name> <fake name>.	用法：#fakename <角色名稱> <假名>。
 Buying store #%d by %s @ %s %d,%d "%s":	收購商店 #%d（%s）@ %s %d,%d「%s」：
+Or: #fakename <char name> to disable.	或：#fakename <角色名稱> 即可停用。
+Character does not has a fake name.	該角色沒有假名。
+Please, enter a level adjustment and a player name (usage: #baselvl <#> <nickname>).	請輸入等級調整值與玩家名稱（用法：#baselvl <#> <暱稱>）。
+Please, enter a level adjustment and a player name (usage: #joblvl <#> <nickname>).	請輸入等級調整值與玩家名稱（用法：#joblvl <#> <暱稱>）。
+Please, enter a quest skill number and a player name (usage: #questskill <#:0+> <nickname>).	請輸入任務技能編號與玩家名稱（用法：#questskill <#:0+> <暱稱>）。
+Please, enter a quest skill number and a player name (usage: @charlostskill <#:0+> <char_name>).	請輸入任務技能編號與玩家名稱（用法：@charlostskill <#:0+> <角色名稱>）。
+Please, enter a player name (usage: @charskreset <charname>).	請輸入玩家名稱（用法：@charskreset <角色名稱>）。
+Please, enter a player name (usage: @charstreset <charname>).	請輸入玩家名稱（用法：@charstreset <角色名稱>）。
+Please, enter a number and a player name (usage: @charskpoint <amount> <name>).	請輸入數字與玩家名稱（用法：@charskpoint <數量> <名稱>）。
+Please, enter a number and a player name (usage: @charstpoint <amount> <name>).	請輸入數字與玩家名稱（用法：@charstpoint <數量> <名稱>）。
+Please, enter a player name (usage: @charchangesex <name>).	請輸入玩家名稱（用法：@charchangesex <名稱>）。
+Please, enter a player name (usage: #feelreset <charname>).	請輸入玩家名稱（用法：#feelreset <角色名稱>）。
+Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	名稱：%s | 基本等級：%d | 職業：%s（等級：%d）| HP：%d/%d | SP：%d/%d
+------ Items list of '%s' ------	------「%s」的道具清單 ------
+------ Storage items list of '%s' ------	------「%s」的倉庫道具清單 ------
+[Transmutation Master]	[轉化大師]
+[Blessing Master]	[祝福大師]
+[Card Exchanger]	[卡片交換商]
+[Shady Dealer]	[可疑商人]
+[Merchant]	[商人]
+[Item Spawner]	[道具生成員]
+[Sorceress]	[女巫]
+I will grant you power!	我會賜予你力量！
+Just trust me.	相信我就對了。
+Receive the blessing (249 zeny)	接受祝福（249 zeny）
+The spirit of your class (299 zeny)	你職業的靈魂（299 zeny）
+The blessing costs 249 zeny.	祝福需要 249 zeny。
+Done! Good luck on your journey!	完成了！祝你旅途順利！
+There is no spirit for your class.	你的職業沒有對應的靈魂。
+The spirit costs 299 zeny.	靈魂需要 299 zeny。
+Done! The spirit is with you.	完成了！靈魂與你同在。
+[Mail Service]	[郵政服務]
+The postal service welcomes you.	郵政服務歡迎你。
+Check Mail	查看郵件
+Send a Letter	寄信
+[Recipient]	[收件人]
+Recipient name?	收件人名稱？
+[Slot %s/3]	[欄位 %s/3]
+Current weight: ^0000FF%s.%s^000000 / 2000.0	目前重量：^0000FF%s.%s^000000 / 2000.0
+Would you like to attach an item?	要附加道具嗎？
+No, that's it	不用，就這樣
+Hello. I am a card collector.	你好。我是卡片收藏家。
+If you give me ^FF0000%s^000000 of any cards,	如果你給我任意 ^FF0000%s^000000 張卡片，
+I will give you one ^0000FFOld Card Album^000000.	我會給你一本 ^0000FFOld Card Album^000000。
+I have 20 cards to trade.	我有 20 張卡片可以交換。
+You don't have enough cards.	你的卡片不夠。
+I found only ^FF0000%s^000000 cards.	我只找到 ^FF0000%s^000000 張卡片。
+Please come back when you have at least %s.	等你至少有 %s 張時再來吧。
+Excellent! I will take 20 of your cards now.	太好了！我現在收下你的 20 張卡片。
+Here is your album. Use it wisely!	這是你的卡冊。好好使用吧！
+Fine. Many people want my albums anyway.	好吧。反正很多人都想要我的卡冊。
+Go away, I don't know you!	走開，我不認識你！
+Yes, yes... The young man who helped old Panas!	對，對……就是幫助過老 Panas 的那個年輕人！
+Here are my goods for ^CD0000Bronze Coins^000000:	這是我用 ^CD0000Bronze Coin^000000 交換的商品：
+Blessing Scroll 10 lvl (1 coins)	Blessing Scroll 10 lvl（1 枚硬幣）
+Agility Scroll 10 lvl (1 coins)	Agility Scroll 10 lvl（1 枚硬幣）
+Elemental Converter Fire (2 coins)	Elemental Converter Fire（2 枚硬幣）
+Elemental Converter Water (2 coins)	Elemental Converter Water（2 枚硬幣）
+Elemental Converter Earth (2 coins)	Elemental Converter Earth（2 枚硬幣）
+Elemental Converter Wind (2 coin)	Elemental Converter Wind（2 枚硬幣）
+Giant Fly Wing (2 coins)	Giant Fly Wing（2 枚硬幣）
+Halohalo (5 coins)	Halohalo（5 枚硬幣）
+Box of Sunlight (1 coins)	Box of Sunlight（1 枚硬幣）
+Bloody Brunch (25 coins)	Bloody Brunch（25 枚硬幣）
+You don't have enough coins! Come back when you have them.	你的硬幣不夠！等你有了再來吧。
+Greetings. I can destroy any item from your inventory.	你好。我可以銷毀你背包中的任何道具。
+I ^FF0000cannot see^000000 items that you are currently wearing.	我^FF0000看不到^000000你身上正穿戴著的道具。
+Destroy ^FF0000%s^000000?	要銷毀 ^FF0000%s^000000 嗎？
+Amount: %s	數量：%s
+Goodbye!	再見！
+Psst... Hey, you! Come closer, don't draw any attention.	噓……喂，你！靠過來，別引人注意。
+Look, here's the deal... Some rich guy in Prontera was talking too much, and this chest accidentally... uh... changed owners.	聽好了，是這樣的……Prontera 有個有錢人話太多，結果這個箱子不小心……呃……換了主人。
+Anyway, it's too hot for me to keep. Take this ^FF0000Jewel Box^000000 for just ^0000FF1 Silver Coin^000000.	總之，這東西太燙手，我留不住。這個 ^FF0000Jewel Box^000000 只要 ^0000FF1 Silver Coin^000000 就給你。
+Deal, give me the box	成交，把箱子給我
+No, I don't buy stolen goods	不，我不買贓物
+Fine, beat it! But if you say a word to the guards — I'll find you.	好吧，滾！但你要是跟衛兵說一個字——我會找到你。
+Are you kidding me? You don't even have one coin!	你在開玩笑嗎？你連一枚硬幣都沒有！
+Get lost before I call my guild mates.	在我叫公會的人來之前快滾。
+Here! Remember — we never met. Now disappear.	拿去！記住——我們從沒見過。現在消失吧。
+Greetings, traveler. I possess ancient knowledge that allows me to change the form and essence of things.	你好，旅人。我擁有能改變事物形態與本質的古老知識。
+I can offer you several ritual options.	我可以提供你幾種儀式選項。
+I can make your Lord Kaho's Horns look like a Helm of Sun God.	我可以讓你的 Lord Kaho's Horns 看起來像 Helm of Sun God。
+This will cost you 1,000,000 zeny.	這需要 1,000,000 zeny。
+Oh, this is a very complex exchange. If you give me a full set of rare accessories, I will create a special hat for you.	喔，這是非常複雜的交換。如果你給我一整套稀有飾品，我就為你打造一頂特別的帽子。
+I will need:	我需要：
+- Angel Wings and Evil Wings,	- Angel Wings 和 Evil Wings，
+- Elven Ears,	- Elven Ears，
+- Angel Wing Ears and Evil Wing Ears.	- Angel Wing Ears 和 Evil Wing Ears。
+It will also cost 1,000,000 zeny for the work.	另外還要 1,000,000 zeny 的工錢。
+It seems you are missing one or more items from the set.	看來你少了一件或多件套組中的道具。
+Check your inventory and come back.	檢查一下你的背包再來吧。
+The ritual has been completed successfully! Wear your new item with pride!	儀式成功完成了！驕傲地戴上你的新道具吧！
+I cannot change what you do not have. Bring me Lord Kaho's Horns.	我無法改變你沒有的東西。把 Lord Kaho's Horns 帶來給我。
+You do not have enough gold to perform such a complex ritual.	你的錢不夠進行這麼複雜的儀式。
+As you wish. My doors are always open for those who seek change.	如你所願。我的大門永遠為尋求改變的人敞開。
+Use Storage	使用倉庫
+try again.	請再試一次。
+[Cool Event Corp. Staff]	[Cool Event Corp. 職員]
+[Cool Event Corp. Voting Staff]	[Cool Event Corp. 投票職員]
+[Kafra Voting Staff]	[Kafra 投票職員]
+Cool Event Corp is currently winning by %s votes.	Cool Event Corp 目前以 %s 票領先。
+Kafra Corp is currently winning by %s votes.	Kafra Corp 目前以 %s 票領先。
+The vote is currently tied.	目前票數相同。
+Thank you and have a nice day.	謝謝你，祝你有美好的一天。
+Rent a Pushcart	租借手推車
+I'm sorry, but you don't have enough Zeny.	抱歉，你的 Zeny 不夠。
+Your respawn point has been saved.	你的重生點已儲存。
+Welcome to Kafra Service!	歡迎使用 Kafra 服務！
+Would you like to go back to the world of the living?	你想回到活人的世界嗎？
+Teleport to Prontera costs ^FF00002,000 Zeny^000000.	傳送到 Prontera 需要 ^FF00002,000 Zeny^000000。
+Teleport to Prontera	傳送到 Prontera
+Open Storage	開啟倉庫
+Have a safe journey!	祝你一路平安！
+Welcome to Cool Event Corp.	歡迎來到 Cool Event Corp.
+Due to technical issues,	由於技術問題，
+Let me find the papers...	我找一下文件……
+Thank you for using Kafra Services.	感謝你使用 Kafra 服務。
+Our staff is always working to surpass your expactations. How may I assist you today?	我們的員工一直努力超越你的期待。今天有什麼可以為你效勞的嗎？
+Thank you for using our service~	感謝你使用我們的服務~
+You need the Novice's Basic Skill Level 6.	你需要 Novice 的 Basic Skill 等級 6。
+You don't have enough Zeny (40 needed).	你的 Zeny 不夠（需要 40）。
+Let me open your personal storage. Have a good day!	我來為你開啟個人倉庫。祝你有美好的一天！
+Only for Merchants and related classes.	僅限 Merchant 及相關職業。
+You need the Pushcart Skill.	你需要 Pushcart 技能。
+You already have a Pushcart.	你已經有手推車了。
+Rental fee is 800 Zeny. OK?	租金是 800 Zeny。可以嗎？
+You don't have enough Zeny.	你的 Zeny 不夠。
+Thank you for stopping by. Please visit us again.	感謝你的光臨。歡迎再來。
+Holy...!	天啊……！
+Will this place	這地方
+ever get cleaned up?!	到底會不會有人打掃啊？！
+so much dust here, it's	這裡灰塵多到
+almost a health hazard!	簡直危害健康了！
+How may I help you today?	今天有什麼可以為你效勞的嗎？
+Are you sure you would like to	你確定要
+make these changes?	進行這些變更嗎？
+Okay, you fixed the vote	好了，你已確定投票結果
+or Cancel to cancel.	或選擇 Cancel 取消。
+The election is currently in election mode.	目前為選舉模式。
+Cool Event Corp is currently the DTS warper.	Cool Event Corp 目前是 DTS 傳送商。
+Kafra Corp is currently the DTS warper.	Kafra Corp 目前是 DTS 傳送商。
+provide the Dungeon Teleport	提供地下城傳送
+limitations, only one company	限制，只有一家公司
+Thank you for your time.	感謝你撥冗。
+Dungeon Teleport Service	地下城傳送服務
+Thank you and have a good day.	謝謝你，祝你有美好的一天。
+I'm sorry, but the	很抱歉，
+Welcome to Kafra Corp.  We will stay with you wherever you go.	歡迎來到 Kafra Corp.。無論你到哪裡，我們都與你同在。
+Welcome... Kafra Services.... Will be with you even if you die.....	歡迎……Kafra 服務……即使你死了也會與你同在……
+Welcome, ^5533FF%s^000000 members.  We will stay with you wherever you go	歡迎，^5533FF%s^000000 的成員。無論你到哪裡，我們都與你同在
+So, have you come from a faraway land to study our culture, or are you just sightseeing?	那麼，你是從遠方來研究我們的文化，還是只是來觀光的呢？
+In either case, why not stay awhile?	不管是哪一種，何不多待一會兒呢？
+The air is eternally heavy with the	空氣中永遠瀰漫著
+scent of pleasant wildflowers.	宜人的野花香氣。
+With our many Kafra	有我們眾多的 Kafra
+service locations, you're never	服務據點，你永遠
+far from home.	離家不遠。
+Because of the ^FF0000Limited Transport Agreement^000000, the Kafra Corporation cannot provide Teleport Services in the Schwarzwald Republic.	由於^FF0000有限運輸協定^000000，Kafra Corporation 無法在 Schwarzwald Republic 提供傳送服務。
+We ask that you please	請你
+use the Airship Service	改為使用飛空艇服務。
+instead. Thank you for your	感謝你的
+understanding and cooperation.	諒解與配合。
+I'm sorry but another guild member is using the guild storage	很抱歉，另一位公會成員
+right now.  Please wait until that person is finished.	正在使用公會倉庫。請等那位成員使用完畢。
+I am sorry but you have to be at least Novice level 6 if you want to use the storage.	很抱歉，你必須至少是 Novice 等級 6 才能使用倉庫。
+Dear you don't have enough money. The Storage fee is 40 Zeny.	親愛的，你的錢不夠。倉庫費用是 40 Zeny。
+Close this window to open your storage.	關閉這個視窗即可開啟你的倉庫。
+We hope to see you again soon.	希望很快再見到你。
+Please set your destination.	請設定你的目的地。
+Dear you don't have enough money. Please check your funds again.	親愛的，你的錢不夠。請再檢查一下你的錢包。
+I'm sorry dear.  The Cart service is only provided for the Merchant and Blacksmith Class.	很抱歉，親愛的。手推車服務只提供給 Merchant 與 Blacksmith 職業。
+I'm sorry but you need the skill ^0000FF'Pushcart'^000000 to rent a cart.	很抱歉，你需要 ^0000FF'Pushcart'^000000 技能才能租借手推車。
+Excuse me... but you already have a cart....	不好意思……你已經有手推車了……
+The Cart Fee is 800 Zeny.  Do you want to Rent a Cart?	手推車費用是 800 Zeny。要租借手推車嗎？
+-Rent a Cart.	-租借手推車。
+-Cancel.	-取消。
+Dear, you don't have enough Money. You need 800 Zeny.	親愛的，你的錢不夠。你需要 800 Zeny。
+Here is your cart.	這是你的手推車。
+WIP...	施工中……
+-Special Reserve Check	-查詢特別積分
+-Storage Password Service	-倉庫密碼服務
+-Kafra Locations	-Kafra 據點
+-Cancel	-取消
+Here is your current amount of special reserve points:	這是你目前的特別積分：
+Remember to continue using Kafra services such as Storage and Teleport, to earn more special reserve points.	記得繼續使用倉庫、傳送等 Kafra 服務，以累積更多特別積分。
+You can trade them in at the Kafra Main Office in Al De Baran for useful items and cool prizes.	你可以在 Al De Baran 的 Kafra 總部用積分兌換實用道具與很酷的獎品。
+The flashing signals on your mini-map point to the locations of all of the Kafra Agents in this city.	小地圖上閃爍的訊號標示了這座城市所有 Kafra 職員的位置。
+Thank you for using Kafra Services.  We hope to see you again soon.	感謝你使用 Kafra 服務。希望很快再見到你。
+We, Kafra Corporation.... Will be with you.... whenever.... wherever... therefore.... please don't forget us.....	我們，Kafra Corporation……會與你同在……無論何時……無論何地……所以……請不要忘記我們……
+Enter your storage password:	請輸入你的倉庫密碼：
+Your storage is protected with a password. What would you do now?	你的倉庫有密碼保護。你現在要做什麼？
+Kafra Services proudly presents you a new service:	Kafra 服務自豪地為你帶來新服務：
+Additional storage protection with a password.	以密碼為倉庫提供額外保護。
+At first, please enter your ^0000FFold password^000000.	首先，請輸入你的^0000FF舊密碼^000000。
+Wrong password. You can't set a new password.	密碼錯誤。你無法設定新密碼。
+Now enter your ^FF0000new password^000000 to protect your storage from thieves.	現在輸入你的^FF0000新密碼^000000，保護倉庫不被小偷偷走。
+The password hasn't been changed.	密碼沒有變更。
+You've protected your storage with a secret password.	你已用秘密密碼保護你的倉庫。
+Please, enter your password before its removal.	移除前請先輸入你的密碼。
+The password hasn't been removed.	密碼沒有移除。
+You've successfully cleared your storage password.	你已成功清除倉庫密碼。
+Wrong password. We won't return your 1000z.	密碼錯誤。我們不會退還你的 1000z。
+Please, next time enter correct password.	下次請輸入正確的密碼。
+Enter a number 1000~10000000:	請輸入 1000~10000000 之間的數字：
+You shouldn't use such short password.	你不應該使用這麼短的密碼。
+You can't use such big password.	你不能使用這麼大的密碼。
+Let me open your personal storage for you.	我來為你開啟個人倉庫。
+Our staff is always working to surpass your expactations for quality service. So how may I assist you today?	我們的員工一直努力讓服務品質超越你的期待。今天有什麼可以為你效勞的嗎？
+Your Respawn Point has been saved here in the village of Hugel.	你的重生點已儲存在 Hugel 村。
+Thank you for using the Cool Event Corp. service~	感謝你使用 Cool Event Corp. 的服務~
+I'm sorry, but you need the Novice's Basic Skill Level 6 to use the Storage Service.	很抱歉，你需要 Novice 的 Basic Skill 等級 6 才能使用倉庫服務。
+I'm sorry, but you don't have enough Zeny. Storage fee is 40 Zeny.	很抱歉，你的 Zeny 不夠。倉庫費用是 40 Zeny。
+Let me open your personal storage for you right away. Have a good day~	我馬上為你開啟個人倉庫。祝你有美好的一天~
+I'm sorry, but the Pushcart rental service is only available to Merchants.	很抱歉，手推車租借服務只提供給 Merchant。
+You can only rent a cart after learning the Pushcart Skill.	你必須學會 Pushcart 技能後才能租借手推車。
+You already have a Pushcart equipped.	你已經裝備了手推車。
+The Pushcart rental fee is 800 Zeny. Would you like to rent a Pushcart?	手推車租金是 800 Zeny。要租借手推車嗎？
+Help us become the best by providing us with your opinions. Thank you.	請提供你的意見，幫助我們成為最好的服務。謝謝。
+Your Respawn Point has been saved here in Rachel.	你的重生點已儲存在 Rachel。
+Your Respawn Point has been saved here in Veins.	你的重生點已儲存在 Veins。
+*Cough cough* There's	*咳咳* 這裡有
+Ack! I'm totally	啊！我被這些工作
+swamped with all this	壓得喘不過氣
+work! But I don't wannna	了！可是我一點都
+do any of it. That's it!	不想做。就這樣！
+I totally need a break	我真的需要休息一下
+I wonder if Saera	不知道 Saera
+would ever consider	會不會考慮
+going out with me?	跟我約會？
+That would be nice~	那就太好了~
+I don't like this.	我不喜歡這個。
+But I don't like that	可是我也不喜歡那個
+idea either. What will	點子。新的活動
+I do for a new event, eh?	我該辦什麼才好呢？
+I need something	我需要一個
+major, something that'll	大型的、能夠
+really shake up the world,	真正撼動世界的活動，
+something epochal, but what?	劃時代的活動，可是是什麼呢？
+Hey, do you have any ideas	嘿，你有什麼點子嗎
+The employees seem	員工們最近
+to be having too much	在彼此之間
+fun amongst themselves	似乎玩得太開心了
+recently. This does not	。這可不是
+bode well at all...	什麼好兆頭……
+It looks like I'm	看來我
+just going to have to	只好
+start cracking that whip	更常、更用力地
+more often and much	揮鞭子
+harder. Ha ha ha ha!	了。哈哈哈哈！
+temporary headquarters	臨時總部
+of Cool Event Corporation	Cool Event Corporation 的
+Why, I didn't even	哎呀，我竟然沒
+notice you there,	注意到你在這裡，
+%s. What would	%s。你今天
+you like to do today?	想做什麼呢？
+Our headquarters building	我們的總部大樓
+is currently undergoing	目前正在
+reconstruction, so we are	重建中，所以我們
+basing our operations in	暫時把營運據點
+this place for the meantime	設在這裡
+Currently, Kafra Corporation	目前，Kafra Corporation
+and Cool Event Corp are working	與 Cool Event Corp 正在
+on a collaborative program that	合作一項計畫，
+will provide direct teleport	將提供直達地下城的
+services to dungeons.	傳送服務。
+both companies cannot provide	兩家公司無法為同一座
+teleport services to the same	地下城提供
+dungeon. Therefore, we will be	傳送服務。因此，我們將
+selecting our valued customers	選出我們珍視的顧客，
+to choose the company they want.	讓他們選擇想要的公司。
+Only a limited number of	只會選出有限數量的
+voters will be chosen, so	投票者，所以
+you can check your voting	你可以到兩家參與公司的
+eligibility at the headquarters	總部確認你的
+of both participating companies.	投票資格。
+Thank you for your patronage~	感謝你的惠顧~
+It appears that you are	看來你
+eligible to vote	有投票資格，
+so please cast your	所以請到任何一位
+vote at any Voting Staff	投票職員那裡
+representative. Thank you~	投下你的票。謝謝~
+You are eligible to vote, but	你有投票資格，但
+you have already voted. Thank	你已經投過票了。感謝
+you for your participation	你的參與
+Umm, sure..	嗯，好吧..
+To who would you like to give votes to?	你要把票投給誰？
+Please input the amount you wish to give to Kafra Corp	請輸入你要給 Kafra Corp 的票數
+You inputted %s for Kafra	你為 Kafra 輸入了 %s
+of Kafra Corp.	Kafra Corp. 的
+Please input new vote for Cool Event Corp	請輸入 Cool Event Corp 的新票數
+You inputted %s for Cool Event Corp	你為 Cool Event Corp 輸入了 %s
+of Cool Event Corp.	Cool Event Corp. 的
+Type Kafra for Kafra-enabled warp,	輸入 Kafra 為 Kafra 傳送，
+Cool for Cool Event Corp-enabled	輸入 Cool 為 Cool Event Corp
+warp ,Election for election mode,	傳送，輸入 Election 為選舉模式，
+Set to election mode.	已設為選舉模式。
+Cool Event Corp. is now the DTS warper.	Cool Event Corp. 現在是 DTS 傳送商。
+Kafra Corp. is now the DTS warper.	Kafra Corp. 現在是 DTS 傳送商。
+Please input a correct name for the election	請輸入正確的選舉名稱
+Type Kafra for election records to show Kafra,	輸入 Kafra 讓選舉紀錄顯示 Kafra，
+Cool for Cool for election records to show Cool Event Corp,	輸入 Cool 讓選舉紀錄顯示 Cool Event Corp，
+None for no winner in election records,	輸入 None 表示選舉紀錄中沒有勝者，
+There was no previous winner	之前沒有勝者
+Cool Event Corp was the last winner	Cool Event Corp 是上一次的勝者
+Kafra Corp was the last winner	Kafra Corp 是上一次的勝者
+Set records to show no previous winner.	已設定紀錄為沒有上一次的勝者。
+Cool Event Corp. is now the previous winner.	Cool Event Corp. 現在是上一次的勝者。
+Kafra Corp. is now the previous winner.	Kafra Corp. 現在是上一次的勝者。
+Please input a correct name	請輸入正確的名稱
+for previous winner	作為上一次的勝者
+Are you sure you would like to run	你確定要再次
+the vote check again?	執行投票檢查嗎？
+Vote check run again.	已再次執行投票檢查。
+Hello! Don't forget to make	你好！別忘了
+your voice be heard and make	發出你的聲音，
+sure you vote in the elections	一定要在
+between Cool Event Corp. and	Cool Event Corp. 與
+Kafra Corporation for control of	Kafra Corporation 爭奪
+the Dungeon Teleport Service!	地下城傳送服務的選舉中投票！
+As you may be aware, we	你或許已經知道，我們
+are holding an election to	正在舉辦選舉，
+Service. How may I help you?	服務。有什麼可以為你效勞的嗎？
+Cool Event Corp. has been	Cool Event Corp. 一直在
+planning to provide a new	計畫為顧客提供
+Dungeon Teleport Service to	新的地下城傳送服務，
+its customers, a service not	這是
+already provided by the Kafra	Kafra Corporation
+Corporation. However...	尚未提供的服務。然而……
+already monopolizes the	已經壟斷了
+public teleportation market,	公共傳送市場，
+actually also had plans to	其實也計畫
+provide a similar service.	提供類似的服務。
+Because of technological	由於技術上的
+can be chosen as the provider	可以被選為
+of this Dungeon Teleport Service.	這項地下城傳送服務的提供者。
+Hence, we will let the customers	因此，我們讓顧客
+decide through these elections.	透過這些選舉來決定。
+Multiple elections will be	將舉辦多次選舉，
+held so that our customers	讓我們的顧客
+can test out the special services	能親自試用
+of each company for themselves.	每家公司的特別服務。
+However, keep in mind that you	不過請記住，你
+must be eligible in order to vote.	必須具備資格才能投票。
+For voter eligibility	關於投票資格的
+details, please visit our	詳細資訊，請前往我們
+headquarters in the city of	位於
+Lighthalzen located in the	Schwarzwald Republic 的 Lighthalzen
+Schwarzwald Republic.	市的總部。
+Cool Event Corp and the	Cool Event Corp 與
+Kafra Corporation have both	Kafra Corporation 都
+been planning to provide a	計畫提供
+Teleport Service to dungeons.	前往地下城的傳送服務。
+But due to technological	但由於技術上的
+can serve as provider for this	同一時間只能有一家
+Dungeon Teleport Service at a	擔任這項地下城傳送服務的
+time. There, both companies have	提供者。因此兩家公司
+agreed to hold special elections	同意舉辦特別選舉
+Each company has its own	每家公司對地下城傳送
+policies and guarantees in	服務都有自己的
+regards to the Dungeon Teleport	政策與保證，
+Service, and in this election, the	而在這次選舉中，
+customers will ultimately decide	最終由顧客決定
+and choose what's best for them.	並選擇對自己最好的。
+For now, the Dungeon	目前，地下城
+Teleport Service will be	傳送服務將以
+provided in a series of trial	一系列試行期
+periods. This way, customers can	的方式提供。這樣顧客
+see the benefits of both companies	就能在做出最終決定前
+before making the final decision	看到兩家公司的優點
+If you are qualified,	如果你符合資格，
+please vote in each election	請在每次選舉中投票，
+to decide which company will	決定由哪家公司
+Service for the next trial period.	負責下一個試行期的服務。
+Thank you for your support~	感謝你的支持~
+I'm sorry, but you are not	很抱歉，你目前
+eligible to vote at this time.	沒有投票資格。
+Please visit our headquarters	請前往我們位於
+in Lighthalzen for information	Lighthalzen 的總部，了解
+related to acquiring voting	取得投票權的
+rights. Thank you for your time.	相關資訊。感謝你撥冗。
+Oh, I'm so sorry, but you	喔，真是抱歉，你
+are currently not qualified to	目前不符合
+vote. For voting qualification	投票資格。關於投票資格的
+information, please visit the	資訊，請前往
+Al De Baran Kafra Headquarters.	Al De Baran 的 Kafra 總部。
+Checking your credentials, you	確認過你的資格，你
+are able to vote for the	可以在這次
+elections. Who would you like	選舉中投票。你要
+to vote for?	投給誰呢？
+It appears that you qualify	看來你具備
+to vote for the Dungeon	地下城傳送服務
+Teleport Service elections.	選舉的投票資格。
+Who would you like to vote for	你要投給誰
+Thank you for voting for us.	感謝你投票給我們。
+Your vote has been counted,	你的票已經計入，
+and we appreciate your input	我們非常感謝你的意見
+We thank you for your vote.	感謝你的投票。
+Your opinion matters very much	你的意見非常重要，
+and has been counted for Cool	已計入 Cool
+Event Corp.	Event Corp. 的票數。
+Thank you for your opinion.	感謝你的意見。
+Your vote for Kafra corp.	你投給 Kafra corp. 的票
+has been counted. Thank	已經計入。感謝
+Your vote for us has been	你投給我們的票已經
+counted. We thank you very	計入。非常感謝
+much for your input, and	你的意見，
+we hope that we meet your	希望我們能滿足
+adventuring needs and	你冒險的需求與
+standards of excellence.	卓越的標準。
+Dungeon Teleport Service is	地下城傳送服務在
+unavailable during elections	選舉期間暫停，
+and will be reactivated after the	將在選舉結果公布後
+election results are announced.	重新開放。
+Corp. does not currently offer	Corp. 由於上次選舉的結果，目前不提供
+the Dungeon Teleport Service	地下城傳送服務
+due to the results of the last	。
+election. Please vote for us	下次請投給我們，
+next time, alright? Good day~	好嗎？祝你有美好的一天~
+Sorry, but the elections for	抱歉，決定使用哪個
+which Dungeon Teleport System	地下城傳送系統的
+to use is currently going on	選舉目前
+right now. We are unable to	正在進行中。在結果公布前
+vote until results are announced	我們無法提供服務
+We're sorry, but Kafra Corp	很抱歉，由於上次選舉
+doesn't currently offer the	的結果，Kafra Corp
+Dungeon Teleport System due	目前不提供
+to last election's results,	地下城傳送系統，
+Please vote for Kafra Corp	下次請投給 Kafra Corp
+next time~	喔~
+Please remember that we	請記得我們
+cannot accept Free Warp Tickets	無法接受 Free Warp Ticket
+or award Special Reserve Points	也不會給予特別積分
+for this service. Now, please	。現在，請
+choose your destination.	選擇你的目的地。
+Thank you for choosing the	感謝你選擇
+Please keep in mind that the	請注意
+Free Warp Tickets and Kafra	Free Warp Ticket 與 Kafra
+Special Reserve Points do not	特別積分不適用
+apply in this special service.	於這項特別服務。
+Umm, apparently you don't have	嗯，看來你沒有
+adequate funds for your	足夠的資金支付
+selected warp. Please check	所選的傳送。請確認
+that you have the correct amount	你有足夠的金額，
+of money, and try again later	稍後再試
+It appears as if you don't	看來你
+have enough zeny for the warp	沒有足夠的 zeny 支付傳送
+Please check your funds and	請檢查你的資金並
+Cool Event Corp. is always	Cool Event Corp. 一直
+working to make sure that	努力確保
+not only are our customers	不只讓顧客
+satisfied, but that we also	滿意，更要
+exceed your utmost standards.	超越你的最高標準。
+We, here at Kafra Corporation,	我們 Kafra Corporation
+are alwyas endeavoring to provide	一直致力於為你提供
+you with the best services. We hope	最好的服務。希望
+that we meet your adventuring needs	我們能滿足你冒險的需求
+and the standards of excellence.	與卓越的標準。
+Opening storage. Please wait.	正在開啟倉庫，請稍候。
+[Representative]	[代表]
+[Payon Guide]	[Payon 嚮導]
+Tool Shop	道具店
+[Lighthalzen Guide]	[Lighthalzen 嚮導]
+[Prontera Guide]	[Prontera 嚮導]
+Weapon Shop	武器店
+[Einbroch Guide]	[Einbroch 嚮導]
+[Hugel Guide Granny]	[Hugel 嚮導奶奶]
+[Geffen Guide]	[Geffen 嚮導]
+to mark locations	在你的小地圖上
+on your Mini-Map?	標示位置嗎？
+[Einbech Guide]	[Einbech 嚮導]
+[Izlude Guide]	[Izlude 嚮導]
+[Morroc Guide]	[Morroc 嚮導]
+[Alberta Guide]	[Alberta 嚮導]
+Remove Marks from Mini-Map	移除小地圖上的標記
+[Rachel Guide]	[Rachel 嚮導]
+Your Mini-Map is located	你的小地圖位於
+in the upper right corner	畫面的右上角
+of the screen. If you can't	。如果你看不到，
+see it, press the Ctrl + Tab	請按 Ctrl + Tab
+keys or click the ''Map'' button in your Basic Info Window.	鍵，或點擊基本資訊視窗中的「Map」按鈕。
+On your Mini-Map,	在你的小地圖上，
+click on the ''+'' and ''-''	點擊「+」與「-」
+symbols to zoom in and	符號即可放大
+our of your Mini-Map. We	或縮小小地圖。我們
+hope you enjoy your travels	希望你旅途愉快
+Please ask me to ''Remove	如果你不想再顯示
+Marks from Mini-Map'' if you	位置標記，
+no longer wish to have the	請要我
+location marks displayed	「移除小地圖上的標記」
+Please refer to the cross mark,	請參考十字標記，
+Please select	請從
+a location from	以下選單中
+the following menu.	選擇一個地點。
+Inn	旅館
+Advances in sorcery and	魔法與科技的
+technology have allowed	進步讓
+us to update our information	我們得以更新資訊
+system, enabling up to mark	系統，能在你的小地圖上
+locations on your Mini-Map	標示位置
+for easier navigation.	，方便你找路。
+On the mini-map,	在小地圖上，
+Have a good time	祝你在 Amatsu
+in Amatsu.	玩得愉快。
+Pub	酒吧
+City Guide	城市嚮導
+Notice	公告
+Thank you, have a good day.	謝謝你，祝你有美好的一天。
+[Al De Baran Guard]	[Al De Baran 衛兵]
+Please tell me	請告訴我
+[Guide Man]	[嚮導]
+Notice.	公告。
+You can find the	你可以找到
+Please look	請看
+at the mini map.	小地圖。
+The Weapon Shop	武器店
+Tavern	酒館
+Airport	機場
+Where would you like to go?	你想去哪裡？
+on your mini map.	在你的小地圖上。
+Forge	鍛造場
+^FF5555+^000000, on your Mini-Map to find the	小地圖上的 ^FF5555+^000000，即可找到
+the Schwaltzvalt Republic,	Schwarzwald Republic 的
+Please look at the mini map.	請看小地圖。
+City Hall	市政廳
+can be found in the	可以在這裡找到
+The Tool Shop	道具店
+Kafra Corporation, which	而 Kafra Corporation
+I'm sorry, but Cool Event	很抱歉，Cool Event
