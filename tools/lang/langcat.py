@@ -343,24 +343,32 @@ def proper_names():
 
 
 Entry = collections.namedtuple("Entry", "en kind where count flags")
-TYPED = set()  # the typed answers catalog() found
+TYPED = {}     # the typed answers catalog() found -> the files that ask for them
+EN_FILES = {}  # catalog text -> the files that show it
 
 
 def answers_in(en):
-    """The typed answers (as the script writes them) that en holds."""
+    """The typed answers (as the script writes them) that en holds: a long one anywhere in it; a short one (a word
+    like "Cancel") only when en is the whole answer and shown by a script that asks for it -- elsewhere the same word
+    is just a menu option."""
     plain = COLOR.sub("", en).lower()
-    return [a for a in TYPED if a.lower() == plain.strip(" *.-'\"") or (len(a) >= 10 and a.lower() in plain)]
+    files = EN_FILES.get(en, set())
+    return [a for a, af in TYPED.items() if (len(a) >= 10 and a.lower() in plain) or
+            (a.lower() == plain.strip(" *.-'\"") and (len(a) >= 10 or af & files))]
 
 
 def catalog():
     """{en: Entry} of every translatable string, scripts first (load order), then the system lines."""
     cat = collections.OrderedDict()
-    typed = set()
+    typed = collections.defaultdict(set)
+    EN_FILES.clear()
     names = proper_names()
     for f in npc_files():
         text = open(f, encoding="cp1251", errors="replace").read()
-        typed |= typed_answers(text)
+        for a in typed_answers(text):
+            typed[a].add(f)
         for en, kind, no, npc in extract(text, f):
+            EN_FILES.setdefault(en, set()).add(f)
             if en in cat:
                 cat[en] = cat[en]._replace(count=cat[en].count + 1)
             else:
