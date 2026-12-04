@@ -1,0 +1,13 @@
+// lang_override_e2e.py: the same English line in two NPCs, so a dictionary can give one NPC its own translation
+new_zone01.gat,62,113,4	script	LangOverA	719,{
+	mes "Ready?";
+	select("Yes:No");
+	mes "Done.";
+	close;
+}
+new_zone01.gat,63,113,4	script	LangOverB	719,{
+	mes "Ready?";
+	select("Yes:No");
+	mes "Done.";
+	close;
+}

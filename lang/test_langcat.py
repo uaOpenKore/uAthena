@@ -2,7 +2,8 @@
 """test_langcat.py [path/to/tools/lang/langcat.py]: the translation catalog tool on a tiny server tree in a temp dir.
  1 catalog: mes / select / menu / template (+) strings with kind, place (file:line NPC) and flags (typed, fmt, color)
  2 export --missing lists only what the dictionary lacks
- 3 import checks colour codes, printf specifiers, typed answers, cp1251; --apply writes the good rows only
+ 3 import checks colour codes, printf specifiers, typed answers, cp1251; --apply writes the good rows only; it takes
+   entries for one NPC / a female player ("Tester::text", "~f::text") of texts the scripts show
  4 a UTF-8 language's dictionary is written in UTF-8
  5 carry: a script line whose English changed keeps its translation (with a review comment); lines whose colour codes
    changed are left to translate anew"""
@@ -86,6 +87,14 @@ check("3 cp1251 checked", "not encodable in cp1251" in out, out)
 w("ws.tsv", "en\twhere\tflags\tru\nType ^FF0000Open Sesame^000000 to enter.\t\t\tНаберите ^FF0000Open Sesame^000000, чтобы войти.\n", "utf-8")
 run("import", "ru", "ws.tsv", "--apply")
 check("3 typed answer kept English: accepted", "Наберите ^FF0000Open Sesame^000000" in open("db/lang_ru.txt", encoding="cp1251").read())
+
+w("ws.tsv", "en\twhere\tflags\tru\nTester::Say the password.\t\t\tТестер: назови пароль.\n"
+  "~f::Say the password.\t\t\tНазови пароль, красавица.\nTester::~f::Ready\t\t\tГотова\n", "utf-8")
+out = run("import", "ru", "ws.tsv", "--apply")
+ru = open("db/lang_ru.txt", encoding="cp1251").read()
+check("3 NPC and gender entries accepted", "Tester::Say the password.\tТестер: назови пароль." in ru and
+      "~f::Say the password.\tНазови пароль, красавица." in ru, out)
+check("3 NPC/gender entry of a text the scripts lack: rejected", "Tester::~f::Ready" not in ru and "not in the catalog" in out, out)
 
 w("ws.tsv", "en\twhere\tflags\tde\nSay the password.\t\t\tSag das Passwort, Grüße.\n", "utf-8")
 run("import", "de", "ws.tsv", "--apply")
