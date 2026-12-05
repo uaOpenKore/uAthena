@@ -424,7 +424,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 int do_final_clif(void);
 int do_init_clif(void);
 
-// Questlog window (dormant unless PACKETVER >= 20080000)
+// Questlog window (BornRok sessions only)
 void clif_quest_send_list(struct map_session_data *sd);
 void clif_quest_send_mission(struct map_session_data *sd);
 void clif_quest_add(struct map_session_data *sd, struct quest *qd, int index);
