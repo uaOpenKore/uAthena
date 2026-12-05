@@ -4920,7 +4920,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(enchant_set,"iii"),
 	// [lang] the player's NPC dialog language
 	BUILDIN_DEF(getlang,""),
-	BUILDIN_DEF(langok,"i"),
+	BUILDIN_DEF(langok,"i?"),
 	BUILDIN_DEF(setlang,"i"),
 	BUILDIN_DEF(nolang,""),
 	BUILDIN_DEF2(progressbar,"progressbar_npc","*"),	// no cast-bar packet here either
@@ -14913,11 +14913,16 @@ BUILDIN_FUNC(getlang)
 
 /// langok(<lang>) -> 1 if the attached player can be offered that language: English, or one with a dictionary that
 /// the player's client can show
+/// langok(<lang>, 1) -> the same for BornRok (every language with a dictionary), whatever client the player runs
 BUILDIN_FUNC(langok)
 {
 	TBL_PC* sd = script_rid2sd(st);
 	int l = script_getnum(st,2);
-	script_pushint(st, sd && script_lang_shows(sd, l) && (l == LANG_EN || lang_entries[l] > 0));
+	int any = script_hasdata(st,3) && script_getnum(st,3);
+	if (any)
+		script_pushint(st, l == LANG_EN || (l > LANG_EN && l < LANG_COUNT && lang_entries[l] > 0));
+	else
+		script_pushint(st, sd && script_lang_shows(sd, l) && (l == LANG_EN || lang_entries[l] > 0));
 	return 0;
 }
 

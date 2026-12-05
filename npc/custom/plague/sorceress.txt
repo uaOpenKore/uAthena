@@ -31,6 +31,18 @@ function	script	F_Sorceress	{
 		mes "Choose the language the world will speak to you in.";
 	}
 	next;
+	// Second page (S. 2026-12-05): every language BornRok can show NPC dialogs in, and where to get it.
+	set .@all$, "";
+	for (set .@i, 1; .@i <= 40; set .@i, .@i + 1) {
+		if (langok(.@i, 1)) {
+			if (.@all$ != "") set .@all$, .@all$ + ", ";
+			set .@all$, .@all$ + callfunc("F_ClientLangName", .@i);
+		}
+	}
+	mes "[Sorceress]";
+	mes "The BornRok client supports these languages: " + .@all$ + ".";
+	mes "You can download BornRok on our forum and at the sites bornrok.com & uaro.kiev.ua";
+	next;
 	set .@k, 0;
 	set .@menu$, "";
 	for (set .@i, 1; .@i <= 40; set .@i, .@i + 1) {
