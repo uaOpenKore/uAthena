@@ -13009,16 +13009,16 @@ static int packetdb_readdb(void)
 }
 
 // ===== Questlog window (ported from eAthena) =====================================
-// Dormant under uAthena's PACKETVER 7: the bodies (and the quest_db dependency)
-// compile to empty stubs, so the quest engine runs headless. Bump PACKETVER to a
-// date-based value >= 20080000 (with a compatible client) to light up the journal.
-#if PACKETVER >= 20080000
+// uAthena's PACKETVER is 7, but BornRok understands the 2008 questlog packets (0x2b1-0x2b7):
+// they go to BornRok sessions only (S. 2026-12-05: Eden board quests missing from the journal).
+// uaRO.exe gets none of them, as before.
 #include "quest.h"  // quest_db[] for the quest-window packets
-#endif
 
 void clif_quest_send_list(struct map_session_data * sd)
 {
-#if PACKETVER >= 20080000
+	if( sd == NULL || !sd->state.bornrok )
+		return;
+	{
 	int fd = sd->fd;
 	int i;
 	int len = sd->avail_quests*5+8;
@@ -13035,12 +13035,14 @@ void clif_quest_send_list(struct map_session_data * sd)
 	}
 
 	WFIFOSET(fd, len);
-#endif
+	}
 }
 
 void clif_quest_send_mission(struct map_session_data * sd)
 {
-#if PACKETVER >= 20080000
+	if( sd == NULL || !sd->state.bornrok )
+		return;
+	{
 	int fd = sd->fd;
 	int i, j;
 	int len = sd->avail_quests*104+8;
@@ -13071,12 +13073,14 @@ void clif_quest_send_mission(struct map_session_data * sd)
 	}
 
 	WFIFOSET(fd, len);
-#endif
+	}
 }
 
 void clif_quest_add(struct map_session_data * sd, struct quest * qd, int index)
 {
-#if PACKETVER >= 20080000
+	if( sd == NULL || !sd->state.bornrok )
+		return;
+	{
 	int fd = sd->fd;
 	int i;
 	struct mob_db *mob;
@@ -13085,7 +13089,7 @@ void clif_quest_add(struct map_session_data * sd, struct quest * qd, int index)
 	WFIFOW(fd, 0) = 0x2b3;
 	WFIFOL(fd, 2) = qd->quest_id;
 	WFIFOB(fd, 6) = qd->state;
-	WFIFOB(fd, 7) = qd->time - quest_db[index].time;
+	WFIFOL(fd, 7) = qd->time - quest_db[index].time; // svrTime (was a lone byte: 8-10 went out uninitialized)
 	WFIFOL(fd, 11) = qd->time;
 	WFIFOW(fd, 15) = quest_db[index].num_objectives;
 
@@ -13101,24 +13105,28 @@ void clif_quest_add(struct map_session_data * sd, struct quest * qd, int index)
 	}
 
 	WFIFOSET(fd, packet_len(0x2b3));
-#endif
+	}
 }
 
 void clif_quest_delete(struct map_session_data * sd, int quest_id)
 {
-#if PACKETVER >= 20080000
+	if( sd == NULL || !sd->state.bornrok )
+		return;
+	{
 	int fd = sd->fd;
 
 	WFIFOHEAD(fd, packet_len(0x2b4));
 	WFIFOW(fd, 0) = 0x2b4;
 	WFIFOL(fd, 2) = quest_id;
 	WFIFOSET(fd, packet_len(0x2b4));
-#endif
+	}
 }
 
 void clif_quest_update_objective(struct map_session_data * sd, struct quest * qd, int index)
 {
-#if PACKETVER >= 20080000
+	if( sd == NULL || !sd->state.bornrok )
+		return;
+	{
 	int fd = sd->fd;
 	int i;
 	int len = quest_db[index].num_objectives*12+6;
@@ -13137,12 +13145,14 @@ void clif_quest_update_objective(struct map_session_data * sd, struct quest * qd
 	}
 
 	WFIFOSET(fd, len);
-#endif
+	}
 }
 
 void clif_quest_update_status(struct map_session_data * sd, int quest_id, bool active)
 {
-#if PACKETVER >= 20080000
+	if( sd == NULL || !sd->state.bornrok )
+		return;
+	{
 	int fd = sd->fd;
 
 	WFIFOHEAD(fd, packet_len(0x2b7));
@@ -13150,7 +13160,7 @@ void clif_quest_update_status(struct map_session_data * sd, int quest_id, bool a
 	WFIFOL(fd, 2) = quest_id;
 	WFIFOB(fd, 6) = active;
 	WFIFOSET(fd, packet_len(0x2b7));
-#endif
+	}
 }
 
 /*==========================================
