@@ -3250,11 +3250,23 @@ int pc_bonus3(struct map_session_data *sd,int type,int type2,int type3,int val)
 		break;
 	case SP_AUTOSPELL:
 		if(sd->state.lr_flag != 2)
-			pc_bonus_autospell(sd->autospell, MAX_PC_BONUS, type2, type3, val, 0, current_equip_card_id);
+		{
+			// Support or self (non-auto-target) skills target the wearer, not the enemy (later eAthena/rAthena rule):
+			// Assumptio/Heal/Increase AGI on hit used to land on the attacking monster.
+			int target = skill_get_inf(type2);
+			target = target&INF_SUPPORT_SKILL || (target&INF_SELF_SKILL && !(skill_get_inf2(type2)&INF2_NO_TARGET_SELF));
+			pc_bonus_autospell(sd->autospell, MAX_PC_BONUS, target?-type2:type2, type3, val, 0, current_equip_card_id);
+		}
 		break;
 	case SP_AUTOSPELL_WHENHIT:
 		if(sd->state.lr_flag != 2)
-			pc_bonus_autospell(sd->autospell2, MAX_PC_BONUS, type2, type3, val, 0, current_equip_card_id);
+		{
+			// Support or self (non-auto-target) skills target the wearer, not the enemy (later eAthena/rAthena rule):
+			// Assumptio/Heal/Increase AGI on hit used to land on the attacking monster.
+			int target = skill_get_inf(type2);
+			target = target&INF_SUPPORT_SKILL || (target&INF_SELF_SKILL && !(skill_get_inf2(type2)&INF2_NO_TARGET_SELF));
+			pc_bonus_autospell(sd->autospell2, MAX_PC_BONUS, target?-type2:type2, type3, val, 0, current_equip_card_id);
+		}
 		break;
 	case SP_HP_LOSS_RATE:
 		if(sd->state.lr_flag != 2) {
