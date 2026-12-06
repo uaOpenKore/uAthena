@@ -3610,6 +3610,8 @@ static int do_final_autobonus_sub (DBKey key,void *data,va_list ap)
 /*==========================================
  * I
  *------------------------------------------*/
+static void script_lang_free(void);
+
 int do_final_script()
 {
 	if(mapreg_dirty>=0)
@@ -3631,6 +3633,8 @@ int do_final_script()
 		}
 		linkdb_final(&sleep_db);
 	}
+
+	script_lang_free(); // the NPC dialog dictionaries (they made the whole 46 MB map-server_sql.leaks)
 
 	if (str_data)
 		aFree(str_data);
@@ -3838,6 +3842,22 @@ static int lang_db_final(DBKey key, void* data, va_list ap)
 	aFree((char*)key.str);
 	aFree(data);
 	return 0;
+}
+
+/// Frees the dictionaries at shutdown (a reload clears them in script_lang_load).
+static void script_lang_free(void)
+{
+	int l;
+	for( l = LANG_EN + 1; l < LANG_COUNT; l++ )
+	{
+		if( lang_db[l] != NULL )
+			lang_db[l]->destroy(lang_db[l], lang_db_final);
+		lang_db[l] = NULL;
+		if( lang_tmpl[l] != NULL )
+			aFree(lang_tmpl[l]);
+		lang_tmpl[l] = NULL;
+		lang_ntmpl[l] = lang_maxtmpl[l] = lang_entries[l] = 0;
+	}
 }
 
 void script_lang_load(void)
