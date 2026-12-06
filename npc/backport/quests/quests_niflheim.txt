@@ -204,7 +204,7 @@ OnTouch:
 	end;
 }
 
-niflheim,169,71,1	script	#Graveyard2	111,1,1,{
+niflheim,169,71,1	script	#Graveyard2	111,2,2,{
 	end;
 
 OnTouch:
