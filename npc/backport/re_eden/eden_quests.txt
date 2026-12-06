@@ -710,22 +710,12 @@ moc_fild11,180,253,5	script	Talking Dog#para03	972,{
 			mes "[Talking Dog]";
 			mes "Or not. Hehe, anyway thanks for your help.";
 			mes "The oasis has almost been secured now.";
-			mes "Ok, it's the last step!";
 			next;
-			mes "[Talking Dog]";
-			mes "There's an annoying monster that hides in the sand and poisons people out of nowhere.";
-			next;
-			mes "[Talking Dog]";
-			mes "All beautiful things have some poison inside but these actually kill.";
-			mes "Kill Scorpions which are called the poison of the desert!";
-			next;
-			mes "[Talking Dog]";
-			mes "It's the last step so let's make it simple";
-			mes "Just hunt 5!";
-			mes "Bow wow!";
+			// uaRO (S. 06.12): no Scorpion step -- Lv.24 Scorpions are too strong for this Lv.12 course;
+			// the dog finishes the course right after the Desert Wolves.
 			set para_suv01,4;
 			changequest 7130,7131;
-			close;
+			goto L_DesertDone;
 		}
 		mes "[Talking Dog]";
 		mes "I don't want you to show any pity.";
@@ -740,8 +730,9 @@ moc_fild11,180,253,5	script	Talking Dog#para03	972,{
 		percentheal 100,100;
 		close;
 	}
+L_DesertDone:
 	if (para_suv01 == 4) {
-		if (checkquest(7131,HUNTING) == 2) {
+		if (checkquest(7131) > -1) {	// uaRO: the Scorpion hunt is skipped, the step counts as done
 			mes "[Talking Dog]";
 			mes "Um. Excellent.";
 			mes "You are awesome!";
