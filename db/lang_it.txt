@@ -127823,3 +127823,24 @@ your hands have been	le tue mani sono state
 stained with his blood.^000000	macchiate del suo sangue.^000000
 to apologize to my	scusarmi con i miei
 friends... ^333333*Cough!*^000000	amici... ^333333*Cough!*^000000
+-Save	-Salva
+-Use Storage	-Usa il deposito
+-Rent a Cart	-Noleggia un carretto
+-Guide	-Guida
+-Other Information Check	-Altre informazioni
+-Use Teleport Service	-Usa il teletrasporto
+-Use Guild Storage	-Usa il deposito della gilda
+Byalan, Level 4	Byalan, livello 4
+Clock Tower, Basement 3	Clock Tower, sotterraneo 3
+Glastheim Entrance	Ingresso di Glastheim
+Toy Factory, Level 2	Toy Factory, livello 2
+Clock Tower, Level 3	Clock Tower, livello 3
+Lava Dungeon, Level 2	Lava Dungeon, livello 2
+-> Next Page	-> Pagina successiva
+<- Back	<- Indietro
+== Cancel ==	== Annulla ==
+Back/Exit	Indietro/Esci
+Money Changer	Cambiavalute
+I can exchange your coins. What do you need?	Posso cambiare le tue monete. Di cosa hai bisogno?
+You don't have enough coins!	Non hai abbastanza monete!
+Here is your exchange.	Ecco il tuo cambio.

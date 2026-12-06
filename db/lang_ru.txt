@@ -131037,3 +131037,24 @@ I'm curious about what you're talking about.	Мне интересно, о чём вы говорите.
 Break up now.	Разойтись сейчас.
 No, my own choice!	Нет, мой собственный выбор!
 ^4d4dffOpen the box 10 times (10 %ss)^000000	^4d4dffОткрыть шкатулку 10 раз (10 шт. %s)^000000
+-Save	-Сохранить
+-Use Storage	-Воспользоваться хранилищем
+-Rent a Cart	-Арендовать тележку
+-Guide	-Справка
+-Other Information Check	-Другая информация
+-Use Teleport Service	-Воспользоваться телепортом
+-Use Guild Storage	-Воспользоваться хранилищем гильдии
+Byalan, Level 4	Byalan, уровень 4
+Clock Tower, Basement 3	Clock Tower, подвал 3
+Glastheim Entrance	Вход в Glastheim
+Toy Factory, Level 2	Toy Factory, уровень 2
+Clock Tower, Level 3	Clock Tower, уровень 3
+Lava Dungeon, Level 2	Lava Dungeon, уровень 2
+-> Next Page	-> Следующая страница
+<- Back	<- Назад
+== Cancel ==	== Отмена ==
+Back/Exit	Назад/Выход
+Money Changer	Меняла
+I can exchange your coins. What do you need?	Я могу обменять твои монеты. Что тебе нужно?
+You don't have enough coins!	У тебя недостаточно монет!
+Here is your exchange.	Вот твой обмен.

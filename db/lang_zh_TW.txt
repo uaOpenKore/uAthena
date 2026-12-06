@@ -127093,3 +127093,24 @@ And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 
 and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	而且公會會長可以打開^006400Treasure Box^000000，時間是^0000FF每天午夜^000000。
 Ok, I can give you ^CC00001 Eden Merit Badge^000000 for ^0000CC5 of your Old Purple Boxes^000000. Do you want to?	好，我可以給你^CC00001 個 Eden Merit Badge^000000，換你的^0000CC5 個 Old Purple Box^000000。要換嗎？
 Ok, I can give you ^ff0000%s Eden Merit Badge^000000 for ^00ff00%s^000000. Do you want to?	好，我可以給你^ff0000%s 個 Eden Merit Badge^000000，換^00ff00%s^000000。要換嗎？
+-Save	-儲存
+-Use Storage	-使用倉庫
+-Rent a Cart	-租借手推車
+-Guide	-指南
+-Other Information Check	-其他資訊
+-Use Teleport Service	-使用傳送服務
+-Use Guild Storage	-使用公會倉庫
+Byalan, Level 4	Byalan 第4層
+Clock Tower, Basement 3	Clock Tower 地下第3層
+Glastheim Entrance	Glastheim 入口
+Toy Factory, Level 2	Toy Factory 第2層
+Clock Tower, Level 3	Clock Tower 第3層
+Lava Dungeon, Level 2	Lava Dungeon 第2層
+-> Next Page	-> 下一頁
+<- Back	<- 返回
+== Cancel ==	== 取消 ==
+Back/Exit	返回/離開
+Money Changer	兌換商
+I can exchange your coins. What do you need?	我可以幫你兌換硬幣。你需要什麼？
+You don't have enough coins!	你的硬幣不夠！
+Here is your exchange.	這是你兌換的。

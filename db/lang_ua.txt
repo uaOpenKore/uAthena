@@ -131037,3 +131037,24 @@ I'm curious about what you're talking about.	Мені цікаво, про що ви говорите.
 Break up now.	Розійтися зараз.
 No, my own choice!	Ні, мій власний вибір!
 ^4d4dffOpen the box 10 times (10 %ss)^000000	^4d4dffВідкрити скриньку 10 разів (10 шт. %s)^000000
+-Save	-Зберегти
+-Use Storage	-Скористатися сховищем
+-Rent a Cart	-Орендувати візок
+-Guide	-Довідка
+-Other Information Check	-Інша інформація
+-Use Teleport Service	-Скористатися телепортом
+-Use Guild Storage	-Скористатися сховищем гільдії
+Byalan, Level 4	Byalan, рівень 4
+Clock Tower, Basement 3	Clock Tower, підвал 3
+Glastheim Entrance	Вхід у Glastheim
+Toy Factory, Level 2	Toy Factory, рівень 2
+Clock Tower, Level 3	Clock Tower, рівень 3
+Lava Dungeon, Level 2	Lava Dungeon, рівень 2
+-> Next Page	-> Далі
+<- Back	<- Назад
+== Cancel ==	== Скасувати ==
+Back/Exit	Назад/Вихід
+Money Changer	Міняйло
+I can exchange your coins. What do you need?	Я можу обміняти твої монети. Що тобі потрібно?
+You don't have enough coins!	У тебе недостатньо монет!
+Here is your exchange.	Ось твій обмін.
