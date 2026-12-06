@@ -113,10 +113,9 @@ moc_fild11,0,0,0,0	monster	Hode	1127,10,0,0,0
 moc_fild11,0,0,0,0	monster	Deniro	1105,10,0,0,0
 moc_fild11,0,0,0,0	monster	Piere	1160,10,0,0,0
 moc_fild11,0,0,0,0	monster	Andre	1095,10,0,0,0
-// Eden "conquer the desert" course (Talking Dog, moc_fild11): its Condor / Baby Desert Wolf / Scorpion targets
+// Eden "conquer the desert" course (Talking Dog, moc_fild11): its Condor / Baby Desert Wolf targets (no Scorpion step)
 moc_fild11,0,0,0,0	monster	Condor	1009,20,0,0,0
 moc_fild11,0,0,0,0	monster	Baby Desert Wolf	1107,25,0,0,0
-moc_fild11,0,0,0,0	monster	Scorpion	1001,15,0,0,0
 moc_fild11,197,216,0,0	monster	Shining Plant	1083,1,1800000,900000,1
 
 moc_fild12,0,0,0,0	monster	Picky	1049,50,0,0,0
