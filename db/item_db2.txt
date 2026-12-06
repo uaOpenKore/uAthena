@@ -919,7 +919,7 @@
 27110,AngerGazeti_Card,Furious Gazeti Card,6,20,,10,,,,,,,,16,,,,,{ bonus bLongAtkDef,20; },{},{}
 27112,AngerIceTitan_Card,Furious Ice Titan Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,(5*(1+getrefine())); },{},{}
 27081,AngerMoonlight_Card,Angry Moonlight Flower Card,6,20,,10,,,,,,,,16,,,,,{ skill "PA_PRESSURE",4; },{},{}
-27082,AngerNineTail_Card,Angry Nine Tail Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
+27082,AngerNineTail_Card,Angry Nine Tail Card,6,20,,10,,,,,,,,16,,,,,{ bonus bCritAtkRate,10; bonus bCritical,(getrefine()>=10?15:5); },{},{}
 27111,AngerSnowier_Card,Furious Snowier Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bAddItemHealRate,11522,50; bonus2 bAddItemHealRate,11523,50; bonus2 bAddItemHealRate,11524,50; },{},{}
 4513,Angra_Mantis_Card,Angra Mantis Card,6,20,,10,,,,,,,,769,,,,,{ bonus bCritAtkRate,2; if (BaseClass == Job_Thief) { bonus bCritAtkRate,getrefine()/2; } },{},{}
 4596,AntiqueBook_Card,Antique Book Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
@@ -959,7 +959,7 @@
 27256,Blut_Hase_Card,Blut Hase Card,6,20,,10,,,,,,,,64,,,,,{ bonus bAtkRate,3; bonus bLongAtkRate,5; },{},{}
 27105,Bomi_Card,Bomi Card,6,20,,10,,,,,,,,128,,,,,{ skill "HW_NAPALMVULCAN",4; },{},{}
 300104,Bookworm_Card,Bookworm Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
-4472,Bradium_Goram_Card,Bradium Golem Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4472,Bradium_Goram_Card,Bradium Golem Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Brute,10; },{},{}
 27324,Brinaranea_Card,Brinaranea Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300241,Brutal_Murderer_Card,Brutal Murderer Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4582,Bungisngis_Card,Bungisngis Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMaxHPrate,(getrefine()/2); },{},{}
@@ -1002,7 +1002,7 @@
 4659,Eggring_Card,Eggring Card,6,20,,10,,,,,,,,16,,,,,{ bonus bLuk,2; bonus bMaxHP,50; },{},{}
 4577,Elvira_Card,Elvira Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
 27305,EL_A17T_Card,EL A17T Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
-4583,Engkanto_Card,Engkanto Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
+4583,Engkanto_Card,Engkanto Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bAddEle,Ele_Poison,30; bonus2 bMagicAddEle,Ele_Poison,30; bonus2 bIgnoreDefRate,RC_Plant,30; },{},{}
 300109,EP17_2_Cramp_Card,Sewage Cramp Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
 300121,EP17_2_Marc_Card,Boiling Marc Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 300118,EP17_2_Phen_Card,Boiling Phen Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
@@ -1137,7 +1137,7 @@
 300238,ILL_Vitata_Card,Diligent Vitata Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 4637,Immotal_Corps_Card,Immortal Corps Card,6,20,,10,,,,,,,,4,,,,,{ bonus bHPGainValue,50; bonus bSPGainValue,5; bonus bNoRegen,1; bonus bNoRegen,2; },{},{}
 27168,Irene_Elder_Card,Irene High Elder Card,6,20,,10,,,,,,,,4,,,,,{ bonus bHit,10 + 5 * (getrefine()/3); },{},{}
-4474,Jakudam_Card,Zakudam Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4474,Jakudam_Card,Zakudam Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_DemiHuman,10; },{},{}
 4589,Jejeling_Card,Jejeling Card,6,20,,10,,,,,,,,4,,,,,{ bonus bMaxHP,200*readparam(bVit)/10; },{},{}
 300006,Jeweliant_Card,Jewelry Ant Card,6,20,,10,,,,,,,,8,,,,,{},{},{}
 27261,Jew_Card,Ju Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
@@ -1161,7 +1161,7 @@
 27025,Lich_Lord_Card,Lich Lord Card,6,20,,10,,,,,,,,128,,,,,{},{},{}
 4511,Little_Fatum_Card,Little Fatum Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300255,Litus_Card,Litus Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
-27103,LivingDead_Card,Living Dead Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
+27103,LivingDead_Card,Living Dead Card,6,20,,10,,,,,,,,16,,,,,{ bonus bBaseAtk,20; bonus bUnbreakableWeapon,0; bonus bUnbreakableArmor,0; },{},{}
 27328,LivingDeath_Card,Corrupt Life Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMaxHP,500; bonus bMaxSP,50; bonus2 bSubRace,RC_Angel,-50; },{},{}
 4579,Lora_Card,Warrior Lola Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300243,Lude_Gal_Card,Lude Gal Card,6,20,,10,,,,,,,,136,,,,,{ if (BaseJob == JOB_NOVICE) { bonus bMatkRate,10; bonus bMaxSP,500; } },{},{}
@@ -1216,7 +1216,7 @@
 300247,Pierrotzoist_Card,Pierrotzoist Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 4476,Pinguicula_Card,Pinguicula Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Insect,10; },{},{}
 4468,Pinguicula_Dark_Card,Dark Pinguicula Card,6,20,,10,,,,,,,,769,,,,,{ bonus bBaseAtk,10; bonus2 bAddMonsterDropItem,7932,10; bonus2 bAddMonsterDropItem,7933,10; bonus2 bAddMonsterDropItem,7934,10; bonus2 bAddMonsterDropItem,7935,10; bonus2 bAddMonsterDropItem,7936,10; bonus2 bAddMonsterDropItem,7937,10; },{},{}
-27121,Piranha_Card,Piranha Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
+27121,Piranha_Card,Piranha Card,6,20,,10,,,,,,,,64,,,,,{ bonus2 bAddRace,RC_Fish,(getrefine()>=9?15:10); bonus2 bMagicAddRace,RC_Fish,(getrefine()>=9?15:10); },{},{}
 300107,Pitaya_Boss_Card,Boss Pitaya Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bAddItemHealRate,513,500; bonus2 bAddItemHealRate,512,500; },{},{}
 300124,Pitaya_B_Card,Blue Pitaya Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300125,Pitaya_G_Card,Green Pitaya Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
@@ -1307,7 +1307,7 @@
 4586,Tikbalang_Card,Tikbalang Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 4625,Timeholder_Card,Time Holder Card,6,20,,10,,,,,,,,2,,,,,{ bonus bMatkRate,20; bonus bUseSPrate,10; },{},{}
 4630,Time_Keeper_Card,Nightmare Timer Keeper Card,6,20,,10,,,,,,,,64,,,,,{ bonus3 bAutoSpell,"NPC_WIDECURSE",2,30; },{},{}
-27123,Toucan_Card,Toucan Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
+27123,Toucan_Card,Toucan Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bMagicAddRace,RC_Insect,(getrefine()>=9?15:10); },{},{}
 300002,Toxious_Card,Toxious Card,6,20,,10,,,,,,,,16,,,,,{ bonus bLongAtkDef,5; bonus bMaxHPrate,10; },{},{}
 4668,Trance_Spore_Card,Trance Spore Card,6,20,,10,,,,,,,,769,,,,,{ bonus bVit,1; bonus bInt,1; },{},{}
 4573,Trentini_Card,Trentini Card,6,20,,10,,,,,,,,4,,,,,{ bonus bFlee,10; if (BaseJob == Job_Dancer) { bonus bMaxHPrate,10; bonus bMaxSPrate,5; } },{},{}
@@ -1330,7 +1330,7 @@
 4665,Wild_Honet_Card,Wild Hornet Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,5; },{},{}
 4532,Wild_Rider_Card,Wild Rider Card,6,20,,10,,,,,,,,64,,,,,{ bonus bAgi,1; bonus3 bAutoSpell,"AL_INCAGI",1,50; },{},{}
 27087,WizardOfVeritas_Card,Truthful Wizard Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
-27157,Wood_Goblin_Card,Wood Goblin Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
+27157,Wood_Goblin_Card,Wood Goblin Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bAddEle,Ele_Water,(getrefine()>=9?10:5); bonus2 bAddEle,Ele_Earth,(getrefine()>=9?10:5); bonus2 bSubEle,Ele_Water,-5; bonus2 bSubEle,Ele_Earth,-5; },{},{}
 31023,XM_Celine_Kimi_Card,Celine Kimi Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 31017,XM_Cookie_Card,Vicious Cookie Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 31020,XM_Hylozoist_Card,Malicious Baby Ghost Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
@@ -1518,3 +1518,22 @@
 22980,InfinityD_ReturnScroll,Return of Infinite Dungeon,2,0,,10,,,,,0xFFFFFFFF,,,,,,,,{ warp "cmd_fild07",83,270; },{},{}
 26101,P_Foxtail3,Eden Group Foxtail Staff III,4,20,,0,150,,1,,0xFFFFFFFF,,,2,3,60,,,{ bonus bDex,5; bonus bInt,5; bonus bLongAtkRate,7; },{},{}
 // ===== end renewal script-items =====
+
+// Cards for in-game mobs that had none (dumps/forge/fill-mob-drops.py)
+4462,Hardrock_Mommos_Card,Hardrock Mammoth Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,5; if (getrefine()>=12) { bonus bDef,20; bonus bMaxHPrate,10; } if (getrefine()>=14) bonus bMaxHPrate,3; },{},{}
+4463,Tendrilion_Card,Tendrilrion Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritical,5; if (getrefine()>=12) bonus bBaseAtk,35; if (getrefine()>=14) bonus bCritical,10; },{},{}
+4464,Aunoe_Card,Aunoe Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritAtkRate,20; },{},{}
+4465,Panat_Card,Fanat Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,10; if (getiteminfo(getequipid(EQI_HAND_R),11)==3) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; } },{},{}
+4466,Beholder_Master_Card,Beholder Master Card,6,20,,10,,,,,,,,2,,,,,{ bonus bLongAtkRate,3; if (getiteminfo(getequipid(EQI_HAND_R),11)==11) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; } },{},{}
+4467,Heavy_Metaling_Card,Heavy Metaling Card,6,20,,10,,,,,,,,64,,,,,{ bonus bStr,2; if (BaseClass==Job_Merchant) bonus2 bSkillAtk,"MC_CARTREVOLUTION",50; },{},{}
+4469,Naga_Card,Naga Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Fish,10; },{},{}
+4475,Cobalt_Mineral_Card,Cobalt Mineral Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Formless,10; },{},{}
+4477,Hell_Apocalips_Card,Hell Apocalypse Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Demon,10; },{},{}
+4587,Tiyanak_Card,Tiyanak Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bCriticalAddRace,RC_DemiHuman,12; bonus2 bCriticalAddRace,RC_Brute,12; bonus2 bCriticalAddRace,RC_Fish,12; },{},{}
+27122,Curupira_Card,Curupira Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddEle,Ele_Water,3+(getrefine()>=7?5:0)+(getrefine()>=9?7:0); },{},{}
+27124,Jaguar_Card,Jaguar Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bMagicAddRace,RC_Brute,10+(getrefine()>=9?5:0); },{},{}
+27125,Headless_Mule_Card,Headless Mule Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
+27126,Boitata_Card,Boitata Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bAddEle,Ele_Wind,40; bonus2 bAddEle,Ele_Earth,40; bonus2 bAddRace,RC_Brute,40; bonus2 bAddRace,RC_Insect,40; },{},{}
+27159,Uzhas_Card,Uzhas Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bMagicAddRace,RC_Demon,(getrefine() >= 9 ? 15 : 10); },{},{}
+27161,Mavka_Card,Mavka Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
+27162,Gopinich_Card,Gopinich Card,6,20,,10,,,,,,,,769,,,,,{ bonus bSPDrainValue,5; bonus bUseSPrate,50; },{},{}
