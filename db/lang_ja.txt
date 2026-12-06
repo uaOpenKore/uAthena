@@ -125069,3 +125069,24 @@ I am making a story... Two means less than three~ I started to make a story but 
 That horn thing bothers me a little bit. What is the difference between one and two horns? Just appearance?	あの角のことが少し気になるの。1本角と2本角の違いって何？ただの見た目？
 ^ff0000You have already invested twice today, and that's the limit.^000000 I'm expecting to see our riches grow at a high level.	^ff0000本日はすでに2回投資されましたので、それが上限です。^000000 私たちの富が大きく増えるのを楽しみにしております。
 You can invest up to two times a day, but the second time costs more	投資は1日に2回までできますが、2回目は費用が高くなります
+-Save	-セーブ
+-Use Storage	-倉庫を利用する
+-Rent a Cart	-カートを借りる
+-Guide	-案内
+-Other Information Check	-その他の情報
+-Use Teleport Service	-テレポートサービスを利用する
+-Use Guild Storage	-ギルド倉庫を利用する
+Byalan, Level 4	Byalan 4階
+Clock Tower, Basement 3	Clock Tower 地下3階
+Glastheim Entrance	Glastheim 入口
+Toy Factory, Level 2	Toy Factory 2階
+Clock Tower, Level 3	Clock Tower 3階
+Lava Dungeon, Level 2	Lava Dungeon 2階
+-> Next Page	-> 次のページ
+<- Back	<- 戻る
+== Cancel ==	== キャンセル ==
+Back/Exit	戻る/終了
+Money Changer	両替商
+I can exchange your coins. What do you need?	コインを両替できますよ。何が必要ですか？
+You don't have enough coins!	コインが足りません！
+Here is your exchange.	はい、両替です。
