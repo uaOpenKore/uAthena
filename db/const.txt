@@ -373,6 +373,8 @@ bMagicSPGainValue	2043
 bAddClassDropItem	2044
 bAutoSpellOnSkill	2045
 bAddEffOnSkill	2046
+bMatk	2047
+bMagicAtkEle	2048
 
 bRestartFullRecover	2000
 bNoCastCancel	2001

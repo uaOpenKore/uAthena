@@ -823,6 +823,8 @@ struct map_session_data {
 	int atk_rate;
 	int speed_rate,hprecov_rate,sprecov_rate;
 	int matk_rate;
+	int matk_add;	// flat MATK (bonus bMatk), added after matk_rate; reset in status_calc_pc
+	int magic_atk_ele[ELE_MAX];	// magic damage +% when the SKILL has this element (bonus2 bMagicAtkEle); reset in status_calc_pc
 	int critical_rate,hit_rate,flee_rate,flee2_rate,def_rate,def2_rate,mdef_rate,mdef2_rate;
 
 	int hp_loss_tick;
@@ -1323,7 +1325,8 @@ enum _sp {
 	SP_MAGIC_HP_GAIN_VALUE, SP_MAGIC_SP_GAIN_VALUE, //2042-2043 (backported bonuses; uAthena-local numbers, not eAthena's)
 	SP_ADDCLASSDROPITEM, //2044
 	SP_AUTOSPELL_ONSKILL, //2045
-	SP_ADDEFF_ONSKILL //2046
+	SP_ADDEFF_ONSKILL, //2046
+	SP_MATK, SP_MAGIC_ATK_ELE //2047-2048 (renewal-card backport: flat MATK, magic damage +% by the skill's element)
 	//Note: 1030 (was SP_FREE3) and 2022 (was SP_FREE) are now SP_SP_REGEN_RATE / SP_HP_REGEN_RATE.
 	//No free legacy slots remain; add new bonus types at the end of the 2000+ range.
 };

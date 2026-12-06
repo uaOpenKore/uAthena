@@ -1790,6 +1790,8 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	sd->hprecov_rate = 100;
 	sd->sprecov_rate = 100;
 	sd->atk_rate = sd->matk_rate = 100;
+	sd->matk_add = 0;
+	memset(sd->magic_atk_ele, 0, sizeof(sd->magic_atk_ele));
 	sd->critical_rate = sd->hit_rate = sd->flee_rate = sd->flee2_rate = 100;
 	sd->def_rate = sd->def2_rate = sd->mdef_rate = sd->mdef2_rate = 100;
 	sd->regen.state.block = 0;
@@ -2280,6 +2282,10 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	if(sd->matk_rate != 100){
 		status->matk_max = status->matk_max * sd->matk_rate/100;
 		status->matk_min = status->matk_min * sd->matk_rate/100;
+	}
+	if(sd->matk_add){
+		status->matk_max = cap_value((int)status->matk_max + sd->matk_add, 0, USHRT_MAX);
+		status->matk_min = cap_value((int)status->matk_min + sd->matk_add, 0, USHRT_MAX);
 	}
 
 	if(sd->hit_rate < 0)
@@ -2914,6 +2920,10 @@ void status_calc_bl_sub_pc(struct map_session_data *sd, unsigned long flag)
 		if(sd->matk_rate != 100){
 			status->matk_max = status->matk_max * sd->matk_rate/100;
 			status->matk_min = status->matk_min * sd->matk_rate/100;
+		}
+		if(sd->matk_add){
+			status->matk_max = cap_value((int)status->matk_max + sd->matk_add, 0, USHRT_MAX);
+			status->matk_min = cap_value((int)status->matk_min + sd->matk_add, 0, USHRT_MAX);
 		}
 
 		status->matk_min = status_calc_matk(&sd->bl, &sd->sc, status->matk_min);

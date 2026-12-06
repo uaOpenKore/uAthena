@@ -922,7 +922,7 @@
 27082,AngerNineTail_Card,Angry Nine Tail Card,6,20,,10,,,,,,,,16,,,,,{ bonus bCritAtkRate,10; bonus bCritical,(getrefine()>=10?15:5); },{},{}
 27111,AngerSnowier_Card,Furious Snowier Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bAddItemHealRate,11522,50; bonus2 bAddItemHealRate,11523,50; bonus2 bAddItemHealRate,11524,50; },{},{}
 4513,Angra_Mantis_Card,Angra Mantis Card,6,20,,10,,,,,,,,769,,,,,{ bonus bCritAtkRate,2; if (BaseClass == Job_Thief) { bonus bCritAtkRate,getrefine()/2; } },{},{}
-4596,AntiqueBook_Card,Antique Book Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
+4596,AntiqueBook_Card,Antique Book Card,6,20,,10,,,,,,,,4,,,,,{ bonus bMatk,5*(readparam(bInt)/10); },{},{}
 4675,Archbishop_Card,Arch Bishop Magaleta Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
 27249,Archi_Card,Arhi Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 4629,Arc_Elder_Card,Arc Elder Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
@@ -951,9 +951,9 @@
 4662,Big_Eggring_Card,Big Eggring Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
 4636,Bijou_Card,Bijou Card,6,20,,10,,,,,,,,32,,,,,{},{},{}
 27086,BitterArcherSk_Card,Resentful Soldier Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
-27083,BitterBonGun_Card,Resentful Bongun Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
-27085,BitterMunak_Card,Resentful Munak Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
-27084,BitterSohee_Card,Resentful Sohee Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
+27083,BitterBonGun_Card,Resentful Bongun Card,6,20,,10,,,,,,,,16,,,,,{ bonus bBaseAtk,20; bonus bMatk,20; },{},{}
+27085,BitterMunak_Card,Resentful Munak Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,15; bonus bMatk,15; },{},{}
+27084,BitterSohee_Card,Resentful Sohee Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMatk,10; if (getrefine()>=10) bonus bMatkRate,2; },{},{}
 4527,Black_Coelacanth_Card,Dark Coelacanth Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxHPrate,10; bonus bDef,100; },{},{}
 300245,Bluemoon_Loli_Ruri_Card,Blue Moon Loli Ruri Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 27256,Blut_Hase_Card,Blut Hase Card,6,20,,10,,,,,,,,64,,,,,{ bonus bAtkRate,3; bonus bLongAtkRate,5; },{},{}
@@ -1037,7 +1037,7 @@
 27166,Faceworm_Egg_Card,Faceworm Egg Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 27167,Faceworm_L_Card,Faceworm Larva Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
 27164,Faceworm_Q_Card,Faceworm Queen Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
-4607,FaithfulManager_Card,Faithful Manager Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4607,FaithfulManager_Card,Faithful Manager Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,5; bonus bMatk,5; if (getiteminfo(getequipid(EQI_HAND_R),11)==15) { if (getrefine()>=10) { bonus bBaseAtk,20; bonus bMatk,20; } if (getrefine()>=14) { bonus bBaseAtk,20; bonus bMatk,20; } } },{},{}
 27263,Fei_Kanabian_Card,Fay Kanavian Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 27182,Felock_Card,Captain Ferlock Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4556,Fenrir_Card,Fenrir Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
@@ -1154,10 +1154,10 @@
 4663,Leaf_Lunatic_Card,Leaf Lunatic Card,6,20,,10,,,,,,,,64,,,,,{ bonus bMaxSP,5; },{},{}
 4520,Leak_Card,Leak Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
 27158,Les_Card,Les Card,6,20,,10,,,,,,,,32,,,,,{ bonus2 bSubEle,Ele_Wind,30; },{},{}
-4597,LichternB_Card,Lichtern Blue Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
-4600,LichternG_Card,Lichtern Yellow Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
-4599,LichternR_Card,Lichtern Red Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
-4598,LichternY_Card,Lichtern Green Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
+4597,LichternB_Card,Lichtern Blue Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Water,(getrefine()>=9?10:5); },{},{}
+4600,LichternG_Card,Lichtern Yellow Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Earth,(getrefine()>=9?10:5); },{},{}
+4599,LichternR_Card,Lichtern Red Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Fire,(getrefine()>=9?10:5); },{},{}
+4598,LichternY_Card,Lichtern Green Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Ghost,(getrefine()>=9?10:5); },{},{}
 27025,Lich_Lord_Card,Lich Lord Card,6,20,,10,,,,,,,,128,,,,,{},{},{}
 4511,Little_Fatum_Card,Little Fatum Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300255,Litus_Card,Litus Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
@@ -1283,7 +1283,7 @@
 300115,Sanare3_Card,Spell Addicted Sanare Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
 27308,Sanare_Card,Sanare Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4610,Sarah_Card,Sarah Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
-4505,Scaraba_Card,Scaraba Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
+4505,Scaraba_Card,Scaraba Card,6,20,,10,,,,,,,,136,,,,,{ bonus bMatk,20; bonus bMaxSPrate,-1; },{},{}
 27017,Scr_MT_Robots_Card,Scrap Robots Card,6,20,,10,,,,,,,,4,,,,,{ if (getrefine()<7) bonus2 bSubRace,RC_Formless,10; else { bonus2 bSubRace,RC_Formless,15; bonus2 bAddMonsterDropItem,7317,10; bonus2 bAddMonsterDropItem,998,5; bonus2 bAddMonsterDropItem,7319,3; bonus2 bAddMonsterDropItem,7095,3; } },{},{}
 4521,Sedora_Card,Sedora Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritAtkRate,15; },{},{}
 4682,ShadowChaser_Card,Shadow Chaser Gertie Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
@@ -1299,12 +1299,12 @@
 4564,Stalker_Card,Stalker Gertie Card,6,20,,10,,,,,,,,16,,,,,{ bonus bHit,(readparam(bLuk)>=110)?40:20; bonus5 bAutoSpellWhenHit,"ST_FULLSTRIP",1,100,BF_WEAPON,1; },{},{}
 4698,Step_Card,Step Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4672,Sura_Card,Sura Chen Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
-27101,SweetNightM_Card,Sweet Nightmare Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
+27101,SweetNightM_Card,Sweet Nightmare Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMatk,20; bonus bNoCastCancel,0; },{},{}
 300078,Sweety_Card,Sweety Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4666,Sw_Roda_Frog_Card,Sweet Roda Frog Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxSP,10; bonus bMaxHP,300; },{},{}
 4639,Tappy_Card,Taffy Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
 300262,The_One_Card,The One Card,6,20,,10,,,,,,,,64,,,,,{ bonus bUseSPrate,50; bonus bMatkRate,10; bonus2 bMagicAddRace,RC_Undead,50; bonus2 bMagicAddRace,RC_Dragon,50; },{},{}
-4586,Tikbalang_Card,Tikbalang Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
+4586,Tikbalang_Card,Tikbalang Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Wind,(getrefine()>=9?10:5); },{},{}
 4625,Timeholder_Card,Time Holder Card,6,20,,10,,,,,,,,2,,,,,{ bonus bMatkRate,20; bonus bUseSPrate,10; },{},{}
 4630,Time_Keeper_Card,Nightmare Timer Keeper Card,6,20,,10,,,,,,,,64,,,,,{ bonus3 bAutoSpell,"NPC_WIDECURSE",2,30; },{},{}
 27123,Toucan_Card,Toucan Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bMagicAddRace,RC_Insect,(getrefine()>=9?15:10); },{},{}
@@ -1532,8 +1532,8 @@
 4587,Tiyanak_Card,Tiyanak Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bCriticalAddRace,RC_DemiHuman,12; bonus2 bCriticalAddRace,RC_Brute,12; bonus2 bCriticalAddRace,RC_Fish,12; },{},{}
 27122,Curupira_Card,Curupira Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddEle,Ele_Water,3+(getrefine()>=7?5:0)+(getrefine()>=9?7:0); },{},{}
 27124,Jaguar_Card,Jaguar Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bMagicAddRace,RC_Brute,10+(getrefine()>=9?5:0); },{},{}
-27125,Headless_Mule_Card,Headless Mule Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
+27125,Headless_Mule_Card,Headless Mule Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bMagicAtkEle,Ele_Water,20; bonus2 bMagicAtkEle,Ele_Holy,20; },{},{}
 27126,Boitata_Card,Boitata Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bAddEle,Ele_Wind,40; bonus2 bAddEle,Ele_Earth,40; bonus2 bAddRace,RC_Brute,40; bonus2 bAddRace,RC_Insect,40; },{},{}
 27159,Uzhas_Card,Uzhas Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bMagicAddRace,RC_Demon,(getrefine() >= 9 ? 15 : 10); },{},{}
-27161,Mavka_Card,Mavka Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
+27161,Mavka_Card,Mavka Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bMagicAtkEle,Ele_Fire,20; bonus2 bMagicAtkEle,Ele_Earth,20; },{},{}
 27162,Gopinich_Card,Gopinich Card,6,20,,10,,,,,,,,769,,,,,{ bonus bSPDrainValue,5; bonus bUseSPrate,50; },{},{}
