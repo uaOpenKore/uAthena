@@ -4799,8 +4799,10 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		break;
 
 	case MC_IDENTIFY:
-		if(sd)
-			clif_item_identify_list(sd);
+		// No unidentified item: the client got no list and nothing happened at all, which read as
+		// "the skill does not work" (S. 06.12) -> say why.
+		if(sd && clif_item_identify_list(sd) == 0)
+			clif_displaymessage(sd->fd, "You have no unidentified items to appraise.");
 		break;
 
 	// Weapon Refining [Celest]
