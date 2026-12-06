@@ -125090,3 +125090,38 @@ Money Changer	両替商
 I can exchange your coins. What do you need?	コインを両替できますよ。何が必要ですか？
 You don't have enough coins!	コインが足りません！
 Here is your exchange.	はい、両替です。
+You are helpless.	お前は無力だな。
+That means that you never regret anything!	つまり、君は何も後悔しないということだ！
+to forge a good weapon.	良い武器を鍛えるために。
+All the successful men in the history tried their best!	歴史上成功した者は皆、全力を尽くしたのだ！
+I handed the letter to Captain Ferlock.	手紙をFerlock船長に渡しました。
+You finished reading the letter?	手紙は読み終わった？
+Already finished reading?	もう読み終わったの？
+Give him Tarlock's Letter.	Tarlockの手紙を渡す。
+Here are the items I've found.	見つけたアイテムです。
+Civil Services	市民サービス
+Archive Room	資料室
+Situation Room	作戦室
+Residential Zone 1	居住区1
+Residential Zone 2	居住区2
+Residential Zone 3	居住区3
+Pub Burman Flone	パブ Burman Flone
+Battle Station	戦闘配置所
+Galten Quarters	Galten居住区
+Why don't you go to ^A2314BMalangdo^000000?	^A2314BMalangdo^000000に行ってみない？
+Huh! You are so annoying. Let me send you to ^A2314BMalangdo^000000 for ^0000FF1000 Zeny^000000.	ふん！うるさいな。^A2314BMalangdo^000000まで^0000FF1000 Zeny^000000で送ってやるよ。
+You have a little relationship with fleet of cat. I'll give you special discount price ^0000FF999 Zeny^000000 to ^A2314BMalangdo^000000, because you have relationship with fleet.	猫の船団と少し縁があるね。だから特別割引で^0000FF999 Zeny^000000、^A2314BMalangdo^000000まで送ってあげる。
+Where is the money? You don't have a sense of honor.	お金はどこ？恥を知りなよ。
+You gave several help to our cat's fleet so let me give you special that with 50% discount price ^0000FF500 Zeny^000000. I'll send you to ^A2314BMalangdo^000000.	猫の船団を何度も助けてくれたから、50%割引の^0000FF500 Zeny^000000でいいよ。^A2314BMalangdo^000000に送ってあげる。
+You don't have any money for paying 50% discount price? I can't believe it.	50%割引でも払えないの？信じられない。
+Have a nice day in Malangdo.	Malangdoで良い一日を。
+It is difficult for free.	タダでは無理だよ。
+Have a full of fortune day in Malangdo...	Malangdoで幸運に満ちた一日を…
+It is difficult even though you have a relationship with the fleet.	船団と縁があっても、それは無理だよ。
+Thanks, have a wonderful trip.	ありがとう、良い旅を。
+There are full of fortune and jackpot in Malangdo.	Malangdoには幸運と大当たりがいっぱい。
+Oh my god. You don't have 500 zeny? It is difficult for free.	なんてこと。500 zenyもないの？タダでは無理だよ。
+Have a nice trip and come again.	良い旅を。また来てね。
+Free for the hero of our fleet!!	船団の英雄はタダだよ！！
+No one objects to the hero of our fleet staying in Malangdo...	船団の英雄がMalangdoに滞在するのに、文句を言う者はいないさ…
+Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	ほう～とても珍しい頭装備をお探しだね、友よ。お目が高い。

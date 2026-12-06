@@ -127844,3 +127844,38 @@ Money Changer	Cambiavalute
 I can exchange your coins. What do you need?	Posso cambiare le tue monete. Di cosa hai bisogno?
 You don't have enough coins!	Non hai abbastanza monete!
 Here is your exchange.	Ecco il tuo cambio.
+You are helpless.	Sei impotente.
+That means that you never regret anything!	Significa che non ti penti mai di nulla!
+to forge a good weapon.	per forgiare una buona arma.
+All the successful men in the history tried their best!	Tutti gli uomini di successo della storia hanno dato il massimo!
+I handed the letter to Captain Ferlock.	Ho consegnato la lettera al capitano Ferlock.
+You finished reading the letter?	Hai finito di leggere la lettera?
+Already finished reading?	Hai già finito di leggere?
+Give him Tarlock's Letter.	Dagli la lettera di Tarlock.
+Here are the items I've found.	Ecco gli oggetti che ho trovato.
+Civil Services	Servizi civili
+Archive Room	Archivio
+Situation Room	Sala operativa
+Residential Zone 1	Zona residenziale 1
+Residential Zone 2	Zona residenziale 2
+Residential Zone 3	Zona residenziale 3
+Pub Burman Flone	Pub Burman Flone
+Battle Station	Postazione di battaglia
+Galten Quarters	Quartieri Galten
+Why don't you go to ^A2314BMalangdo^000000?	Perché non vai a ^A2314BMalangdo^000000?
+Huh! You are so annoying. Let me send you to ^A2314BMalangdo^000000 for ^0000FF1000 Zeny^000000.	Uff! Sei proprio fastidioso. Ti mando a ^A2314BMalangdo^000000 per ^0000FF1000 Zeny^000000.
+You have a little relationship with fleet of cat. I'll give you special discount price ^0000FF999 Zeny^000000 to ^A2314BMalangdo^000000, because you have relationship with fleet.	Hai qualche legame con la flotta dei gatti. Per questo ti faccio uno sconto: ^0000FF999 Zeny^000000 fino a ^A2314BMalangdo^000000.
+Where is the money? You don't have a sense of honor.	Dove sono i soldi? Non hai senso dell'onore.
+You gave several help to our cat's fleet so let me give you special that with 50% discount price ^0000FF500 Zeny^000000. I'll send you to ^A2314BMalangdo^000000.	Hai aiutato più volte la nostra flotta dei gatti, quindi ti faccio il 50% di sconto: ^0000FF500 Zeny^000000. Ti mando a ^A2314BMalangdo^000000.
+You don't have any money for paying 50% discount price? I can't believe it.	Non hai soldi nemmeno con lo sconto del 50%? Non ci credo.
+Have a nice day in Malangdo.	Buona giornata a Malangdo.
+It is difficult for free.	Gratis è difficile.
+Have a full of fortune day in Malangdo...	Che a Malangdo la fortuna ti accompagni tutto il giorno...
+It is difficult even though you have a relationship with the fleet.	È difficile, anche se hai legami con la flotta.
+Thanks, have a wonderful trip.	Grazie, buon viaggio.
+There are full of fortune and jackpot in Malangdo.	A Malangdo la fortuna e i jackpot non mancano.
+Oh my god. You don't have 500 zeny? It is difficult for free.	Oh mio dio. Non hai 500 zeny? Gratis è difficile.
+Have a nice trip and come again.	Buon viaggio e torna presto.
+Free for the hero of our fleet!!	Gratis per l'eroe della nostra flotta!!
+No one objects to the hero of our fleet staying in Malangdo...	Nessuno ha nulla da ridire se l'eroe della nostra flotta resta a Malangdo...
+Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Oh~ Cerchi un copricapo davvero unico, amico mio. Hai un ottimo occhio.

@@ -131058,3 +131058,38 @@ Money Changer	Міняйло
 I can exchange your coins. What do you need?	Я можу обміняти твої монети. Що тобі потрібно?
 You don't have enough coins!	У тебе недостатньо монет!
 Here is your exchange.	Ось твій обмін.
+You are helpless.	Ти безпорадний.
+That means that you never regret anything!	Це означає, що ти ніколи ні про що не шкодуєш!
+to forge a good weapon.	щоб викувати добру зброю.
+All the successful men in the history tried their best!	Усі успішні люди в історії старалися з усіх сил!
+I handed the letter to Captain Ferlock.	Я передав лист капітанові Ferlock.
+You finished reading the letter?	Ти дочитав лист?
+Already finished reading?	Уже дочитав?
+Give him Tarlock's Letter.	Віддати йому лист Tarlock.
+Here are the items I've found.	Ось предмети, які я знайшов.
+Civil Services	Цивільні служби
+Archive Room	Архів
+Situation Room	Оперативна кімната
+Residential Zone 1	Житлова зона 1
+Residential Zone 2	Житлова зона 2
+Residential Zone 3	Житлова зона 3
+Pub Burman Flone	Паб Burman Flone
+Battle Station	Бойовий пост
+Galten Quarters	Квартали Galten
+Why don't you go to ^A2314BMalangdo^000000?	Може, вирушиш на ^A2314BMalangdo^000000?
+Huh! You are so annoying. Let me send you to ^A2314BMalangdo^000000 for ^0000FF1000 Zeny^000000.	Ха! Який ти набридливий. Відправлю тебе на ^A2314BMalangdo^000000 за ^0000FF1000 Zeny^000000.
+You have a little relationship with fleet of cat. I'll give you special discount price ^0000FF999 Zeny^000000 to ^A2314BMalangdo^000000, because you have relationship with fleet.	Ти трохи знайомий з котячим флотом. Тому дам тобі знижку: ^0000FF999 Zeny^000000 до ^A2314BMalangdo^000000.
+Where is the money? You don't have a sense of honor.	А де гроші? Совісті в тебе немає.
+You gave several help to our cat's fleet so let me give you special that with 50% discount price ^0000FF500 Zeny^000000. I'll send you to ^A2314BMalangdo^000000.	Ти не раз допомагав нашому котячому флоту, тож дам тобі знижку 50%: ^0000FF500 Zeny^000000. Відправлю тебе на ^A2314BMalangdo^000000.
+You don't have any money for paying 50% discount price? I can't believe it.	У тебе немає грошей навіть зі знижкою 50%? Не можу повірити.
+Have a nice day in Malangdo.	Гарного дня на Malangdo.
+It is difficult for free.	Задарма важко.
+Have a full of fortune day in Malangdo...	Хай на Malangdo тобі щастить увесь день...
+It is difficult even though you have a relationship with the fleet.	Навіть попри знайомство з флотом — важко.
+Thanks, have a wonderful trip.	Дякую, чудової подорожі.
+There are full of fortune and jackpot in Malangdo.	На Malangdo повно удачі й джекпотів.
+Oh my god. You don't have 500 zeny? It is difficult for free.	Боже мій. У тебе немає 500 zeny? Задарма важко.
+Have a nice trip and come again.	Гарної подорожі, приходь ще.
+Free for the hero of our fleet!!	Для героя нашого флоту — безкоштовно!!
+No one objects to the hero of our fleet staying in Malangdo...	Ніхто не заперечує, щоб герой нашого флоту гостював на Malangdo...
+Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Хо~ Ти шукаєш дуже незвичайний головний убір, друже. У тебе чудовий смак.
