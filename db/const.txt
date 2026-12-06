@@ -375,6 +375,17 @@ bAutoSpellOnSkill	2046
 bAddEffOnSkill	2047
 bMatk	2048
 bMagicAtkEle	2049
+bAddEffMagic	2050
+bAddEffMagicWhenHit	2051
+bSkillUseSP	2052
+bAddRace2DropItem	2053
+bBreakEleImmune	2054
+RC2_GOBLIN	1
+RC2_KOBOLD	2
+RC2_ORC	3
+RC2_GOLEM	4
+RC2_GUARDIAN	5
+RC2_SCARABA	6
 
 bRestartFullRecover	2000
 bNoCastCancel	2001

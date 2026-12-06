@@ -122,8 +122,7 @@ MANUAL = {
     'TENDRILION_CARD': 'bonus bCritical,5; if (getrefine()>=12) bonus bBaseAtk,35; if (getrefine()>=14) bonus bCritical,10;',
     'PANAT_CARD': 'bonus bBaseAtk,10; if (getiteminfo(getequipid(EQI_HAND_R),11)==3) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; }',
     'BEHOLDER_MASTER_CARD': 'bonus bLongAtkRate,3; if (getiteminfo(getequipid(EQI_HAND_R),11)==11) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; }',
-    # bSkillUseSP (flat SP cost cut) does not exist here: only the damage part is ported.
-    'HEAVY_METALING_CARD': 'bonus bStr,2; if (BaseClass==Job_Merchant) bonus2 bSkillAtk,"MC_CARTREVOLUTION",50;',
+    'HEAVY_METALING_CARD': 'bonus bStr,2; if (BaseClass==Job_Merchant) { bonus2 bSkillAtk,"MC_CARTREVOLUTION",50; bonus2 bSkillUseSP,"MC_CARTREVOLUTION",12; }',
     'TIYANAK_CARD': 'bonus2 bCriticalAddRace,RC_DemiHuman,12; bonus2 bCriticalAddRace,RC_Brute,12; bonus2 bCriticalAddRace,RC_Fish,12;',
     'CURUPIRA_CARD': 'bonus2 bMagicAddEle,Ele_Water,3+(getrefine()>=7?5:0)+(getrefine()>=9?7:0);',
     'JAGUAR_CARD': 'bonus2 bMagicAddRace,RC_Brute,10+(getrefine()>=9?5:0);',
@@ -152,6 +151,15 @@ MANUAL = {
     'BITTERSOHEE_CARD': 'bonus bMatk,10; if (getrefine()>=10) bonus bMatkRate,2;',
     'SWEETNIGHTM_CARD': 'bonus bMatk,20; bonus bNoCastCancel,0;',
     'FAITHFULMANAGER_CARD': 'bonus bBaseAtk,5; bonus bMatk,5; if (getiteminfo(getequipid(EQI_HAND_R),11)==15) { if (getrefine()>=10) { bonus bBaseAtk,20; bonus bMatk,20; } if (getrefine()>=14) { bonus bBaseAtk,20; bonus bMatk,20; } }',
+    # S. 2026-12-06 (cards_not_working.xlsx): replacements for renewal mechanics we do not have
+    'Q_SCARABA_CARD': 'bonus2 bAddRace2,RC2_SCARABA,30; bonus3 bAddRace2DropItem,603,RC2_SCARABA,50;',
+    'MIMING_CARD': 'bonus2 bAddEff,Eff_Stun,300;',
+    'LITTLE_FATUM_CARD': 'bonus2 bAddEffMagic,Eff_Silence,1000;',
+    'RED_ERUMA_CARD': 'bonus2 bAddEffMagic,Eff_Curse,100;',
+    'MATTDRAINLIAR_CARD': 'bonus2 bSubEle,Ele_Fire,25;',
+    'LEAK_CARD': 'bonus bStr,3; bonus2 bAddEffWhenHit,Eff_Confusion,100; bonus2 bAddEffWhenHit,Eff_Stun,100; bonus2 bAddEffMagicWhenHit,Eff_Confusion,100; bonus2 bAddEffMagicWhenHit,Eff_Stun,100;',
+    'BANASPATY_CARD': 'bonus2 bBreakEleImmune,Ele_Fire,100;',
+    'BITTERARCHERSK_CARD': 'if (getiteminfo(getequipid(EQI_HAND_R),11)==11) { bonus3 bAutoSpell,"AC_DOUBLE",5,30; if (getrefine()>=15) bonus bLongAtkRate,20; }',
 }
 
 # ---- what is in the game ----------------------------------------------------------
@@ -257,10 +265,13 @@ for fn in ('item_db.txt', 'item_db2.txt'):
     hit = 0
     for n, ln in enumerate(lines):
         p = ln.split(',')
-        if len(p) > 3 and p[0].isdigit() and p[1].upper() in MANUAL and ln.rstrip().endswith(',{},{},{}'):
-            assert script_is_safe(MANUAL[p[1].upper()]), p[1]
-            lines[n] = ln.rstrip()[:-len('{},{},{}')] + '{ %s },{},{}' % MANUAL[p[1].upper()]
-            print('ported script', p[0], p[1]); hit += 1
+        if len(p) > 3 and p[0].isdigit() and p[1].upper() in MANUAL:
+            m = re.match(r'^(.*,)(\{.*?\}),\{\},\{\}\s*$', ln)
+            want = '{ %s }' % MANUAL[p[1].upper()]
+            if m and m.group(2) != want:
+                assert script_is_safe(MANUAL[p[1].upper()]), p[1]
+                lines[n] = m.group(1) + want + ',{},{}'
+                print('ported script', p[0], p[1]); hit += 1
     if WRITE and hit: open(path, 'w', encoding='latin-1').write('\n'.join(lines))
 if WRITE and new_cards:
     with open(os.path.join(DB, 'item_db2.txt'), 'a', encoding='latin-1') as o:

@@ -269,6 +269,9 @@ static int battle_attr_fix_ratio(struct block_list *src, struct block_list *targ
 			status_change_end(target, SC_SPIDERWEB, -1);
 		}
 	}
+	if (ratio <= 0 && src && src->type == BL_PC && target && target->type == BL_MOB &&
+		((TBL_PC*)src)->ele_immune_break[atk_elem] > 0)
+		ratio = ((TBL_PC*)src)->ele_immune_break[atk_elem]; // bonus2 bBreakEleImmune (Banaspaty Card)
 	if (ratio_out) *ratio_out = ratio;
 	if ((md = battle_elemark_target(src, target)) != NULL && md->state.elemark)
 		ratio = elemark_boost_ratio(ratio); // [elemark] this hit uses the monster's mark

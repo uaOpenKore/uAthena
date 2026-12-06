@@ -1854,6 +1854,9 @@ static void read_constdb(void)
 			{"bMagicHPGainValue",SP_MAGIC_HP_GAIN_VALUE}, {"bMagicSPGainValue",SP_MAGIC_SP_GAIN_VALUE},
 			{"bAddClassDropItem",SP_ADDCLASSDROPITEM}, {"bAutoSpellOnSkill",SP_AUTOSPELL_ONSKILL},
 			{"bAddEffOnSkill",SP_ADDEFF_ONSKILL}, {"bMatk",SP_MATK}, {"bMagicAtkEle",SP_MAGIC_ATK_ELE},
+			{"bAddEffMagic",SP_ADDEFF_MAGIC}, {"bAddEffMagicWhenHit",SP_ADDEFF_MAGIC_WHENHIT},
+			{"bSkillUseSP",SP_SKILL_USE_SP}, {"bAddRace2DropItem",SP_ADD_RACE2_DROPITEM},
+			{"bBreakEleImmune",SP_BREAK_ELE_IMMUNE},
 		};
 		int i;
 		for( i = 0; i < (int)ARRAYLENGTH(bonus_check); i++ ) {
@@ -8249,7 +8252,9 @@ BUILDIN_FUNC(bonus)
 		pc_bonus(sd, type, val);
 		break;
 	case 4:
-		type2 = script_getnum(st,3);
+		// skill name allowed (bSkillAtk,"MC_CARTREVOLUTION",50 ...): script_getnum on a string gave 0, so the
+		// ~50 item scripts written with skill names hit skill 0 and did nothing
+		type2 = data_isstring(script_getdata(st,3)) ? skill_name2id(script_getstr(st,3)) : script_getnum(st,3);
 		val   = script_getnum(st,4);
 		pc_bonus2(sd, type, type2, val);
 		break;

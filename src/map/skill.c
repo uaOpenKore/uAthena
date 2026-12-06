@@ -1486,6 +1486,19 @@ int skill_additional_effect (struct block_list* src, struct block_list *bl, int 
 		break;
 	}
 
+	if(sd && attack_type&BF_MAGIC)
+	{	// bonus2 bAddEffMagic: status on the target of a damaging magic hit
+		int i, type;
+		for(i=0; i < MAX_PC_BONUS && sd->addeff[i].flag; i++)
+		{
+			if (!(sd->addeff[i].flag&ATF_MAGIC) || !sd->addeff[i].rate)
+				continue;
+			type = sd->addeff[i].id;
+			skill = skill_get_time2(StatusSkillChangeTable[type],7);
+			status_change_start(bl,type,sd->addeff[i].rate,7,0,0,0,skill,0);
+		}
+	}
+
 	if(sd && attack_type&BF_WEAPON &&
 		skillid != WS_CARTTERMINATION &&
 		skillid != AM_DEMONSTRATION &&
@@ -1498,6 +1511,7 @@ int skill_additional_effect (struct block_list* src, struct block_list *bl, int 
 			if (attack_type&BF_LONG) // Any ranged physical attack takes status arrows into account (Grimtooth...) [DracoRPG]
 				rate += sd->addeff[i].arrow_rate;
 			if (!rate) continue;
+			if (sd->addeff[i].flag&ATF_MAGIC) continue;	// magic-only entry (bAddEffMagic)
 
 			if ((sd->addeff[i].flag&(ATF_LONG|ATF_SHORT)) != (ATF_LONG|ATF_SHORT))
 			{	//Trigger has range consideration.
@@ -1707,6 +1721,7 @@ int skill_counter_additional_effect (struct block_list* src, struct block_list *
 			if (attack_type&BF_LONG)
 				rate+=dstsd->addeff2[i].arrow_rate;
 			if (!rate) continue;
+			if (dstsd->addeff2[i].flag&ATF_MAGIC) continue;	// magic-only entry (bAddEffMagicWhenHit)
 
 			if ((dstsd->addeff2[i].flag&(ATF_LONG|ATF_SHORT)) != (ATF_LONG|ATF_SHORT))
 			{	//Trigger has range consideration.
@@ -1722,6 +1737,19 @@ int skill_counter_additional_effect (struct block_list* src, struct block_list *
 			
 			if (dstsd->addeff2[i].flag&ATF_SELF && !status_isdead(bl))
 				status_change_start(bl,type,rate,7,0,0,0,time,0);
+		}
+	}
+
+	if(dstsd && attack_type&BF_MAGIC && src != bl)
+	{	// bonus2 bAddEffMagicWhenHit: status on whoever hits us with magic
+		int i, type, time;
+		for(i=0; i < MAX_PC_BONUS && dstsd->addeff2[i].flag; i++)
+		{
+			if (!(dstsd->addeff2[i].flag&ATF_MAGIC) || !dstsd->addeff2[i].rate)
+				continue;
+			type = dstsd->addeff2[i].id;
+			time = skill_get_time2(StatusSkillChangeTable[type],7);
+			status_change_start(src,type,dstsd->addeff2[i].rate,7,0,0,0,time,0);
 		}
 	}
 
@@ -8523,6 +8551,15 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 
 	if(sd->dsprate!=100)
 		sp=sp*sd->dsprate/100;
+	{	// bonus2 bSkillUseSP: flat SP cost cut for one skill
+		int i;
+		for (i = 0; i < ARRAYLENGTH(sd->skillusesp) && sd->skillusesp[i].id; i++)
+			if (sd->skillusesp[i].id == skill) {
+				sp -= sd->skillusesp[i].val;
+				if (sp < 0) sp = 0;
+				break;
+			}
+	}
 
 	switch(skill) {
 	case SA_CASTCANCEL:
