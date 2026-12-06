@@ -1539,3 +1539,4 @@
 27162,Gopinich_Card,Gopinich Card,6,20,,10,,,,,,,,769,,,,,{ bonus bSPDrainValue,5; bonus bUseSPrate,50; },{},{}
 6495,Eden_Merit_Badge,Eden Merit Badge,3,0,,0,,,,,,,,,,,,,{},{},{}
 6549,Courtesy_Ticket,Courtesy Ticket,3,0,,0,,,,,,,,,,,,,{},{},{}
+2589,Fallen_Angel_Wing,Fallen Angel Wing,5,20,,200,,3,,1,0xFFFFFFFF,7,2,4,,1,1,0,{ bonus bAllStats,1; bonus bBaseAtk,readparam(bStr)/20; bonus bMatk,readparam(bInt)/20; bonus2 bSubEle,Ele_Neutral,readparam(bVit)/20; bonus bAspdRate,readparam(bAgi)/20; bonus bLongAtkRate,readparam(bDex)/20; bonus bCritAtkRate,readparam(bLuk)/20; },{},{}

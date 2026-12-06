@@ -275,3 +275,4 @@
 6219,123,100	// Para_Team_Mark
 22508,123,100	// Para_Team_Mark_
 6549,123,100	// Courtesy Ticket (Eden): no drop/trade/sell/cart/storage, like rA
+2589,1,100	// Fallen Angel Wing (Eden, Merry Badger): no drop, like rA
