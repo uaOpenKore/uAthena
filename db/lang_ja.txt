@@ -125224,3 +125224,154 @@ Near Splendide	Splendide付近
 Midgard Allied Forces Post	Midgard連合軍駐屯地
 Manuk Field	Manukフィールド
 Near El Dicastes	El Dicastes付近
+Increases damage of Rampage Blaster by 15%.	Rampage Blasterのダメージが15%増加。
+Increases damage of Arrow Storm by 10%.	Arrow Stormのダメージが10%増加。
+Increases damage of Psychic Wave by 10%.	Psychic Waveのダメージが10%増加。
+Increases damage of Dragon Breath - Water by 10%.	Dragon Breath - Waterのダメージが10%増加。
+Increases damage of Cart Cannon by 10%.	Cart Cannonのダメージが10%増加。
+Increases damage of Crimson Rock by 10%.	Crimson Rockのダメージが10%増加。
+Increases damage of Triangle Shot by 15%.	Triangle Shotのダメージが15%増加。
+Increases damage of Axe Tornado by 15%.	Axe Tornadoのダメージが15%増加。
+Increases damage of Severe Rainstorm by 15%.	Severe Rainstormのダメージが15%増加。
+Increases damage of Adoramus by 15%.	Adoramusのダメージが15%増加。
+Increases damage of Banishing Point by 15%.	Banishing Pointのダメージが15%増加。
+Increases damage of Rolling Cutter by 15%.	Rolling Cutterのダメージが15%増加。
+Increases damage of Knuckle Arrow by 15%.	Knuckle Arrowのダメージが15%増加。
+Increases damage of Diamond Dust by 15%.	Diamond Dustのダメージが15%増加。
+Increases damage of Fatal Menace by 15%.	Fatal Menaceのダメージが15%増加。
+Increases damage of Eswhoo by 20%.	Eswhooのダメージが20%増加。
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Falling Star, Solar Burst and Full Moon Kickのダメージが20%増加。
+Increases damage of Swirling Petal by 25%.	Swirling Petalのダメージが25%増加。
+Increases damage of Flaming Petals by 20%.	Flaming Petalsのダメージが20%増加。
+Increases damage of Hammer of God and Round Trip by 20%.	Hammer of God and Round Tripのダメージが20%増加。
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Picky Peck and Catnip Meteorのダメージが20%増加。
+Increases damage of Aimed Bolt by 15%.	Aimed Boltのダメージが15%増加。
+Increases damage of Arms Cannon by 15%.	Arms Cannonのダメージが15%増加。
+Increases damage of Judex by 15%.	Judexのダメージが15%増加。
+Increases damage of Comet by 15%.	Cometのダメージが15%増加。
+Increases damage of Ray of Genesis by 15%.	Ray of Genesisのダメージが15%増加。
+Increases damage of Ignition Break by 15%.	Ignition Breakのダメージが15%増加。
+Increases damage of Crazy Weed by 20%.	Crazy Weedのダメージが20%増加。
+Increases damage of Reverberation by 15%.	Reverberationのダメージが15%増加。
+1% chance to absorb 1% physical damage into HP.	1%の確率で物理ダメージの1%をHPとして吸収。
+1% chance to absorb 1% physical damage into SP.	1%の確率で物理ダメージの1%をSPとして吸収。
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	全スキルの固定詠唱時間が0.5秒減少。
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	全スキルの固定詠唱時間が0.3秒減少。
+Enables the use of Level 3 Double Attack.	Lv3のDouble Attackが使用可能。
+Increases Critical Damage by 20%.	クリティカルダメージが20%増加。
+Decreases Variable Casting Time by 10%.	変動詠唱時間が10%減少。
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	クリティカルダメージが15%増加。Katar Mastery Lv10習得時、Lv3のDouble Attackが使用可能
+Magic Card Album! Whoaaa!	魔法のカードアルバム！うおおお！
+Is this some kind of fraud? Huh?	これって詐欺？え？
+Is this some kind of fraud?	これって詐欺？
+Brush.	ブラシ。
+I caught a lot of strange fishes!	変な魚がたくさん釣れた！
+I met an Admiral Tomas...	Tomas提督に会ったよ…
+You've delivered the message, so let's get away.	伝言は届けたし、さっさと逃げよう。
+You didn't deliver the right message, but let's still get away.	正しい伝言じゃなかったけど、とにかく逃げよう。
+Last	最後
+Hmm, we are even. Let's play again.	うーん、引き分けだ。もう一回やろう。
+I lost!	負けた！
+So I win!!	私の勝ち！！
+Hmm, we are even. Let's play again meow.	うーん、引き分けだニャ。もう一回やろうニャ。
+I lost meow!	負けたニャ！
+So I win meow!!	私の勝ちニャ！！
+You waved the flag	旗を振った
+You didn't wave the flag	旗を振らなかった
+Not enough Flag Points, could not wave	フラッグポイントが足りず、振れなかった
+Didn't wave	振らなかった
+Did wave	振った
+Enchant Archangel Wing	Archangel Wingにエンチャント
+^999999You do not have enough zeny!^000000	^999999zenyが足りません！^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999Archangel Wingを装備していません！^000000
+Oh, you completed all your requests. Confirmation complete.	おや、依頼を全部終えたんだね。確認完了だ。
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	完了だ。明日までは他の依頼を始められないから、有名なパブで休んでみては？
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	数量の確認が終わった。ああ、休むのかい？なら首都の有名なパブに行ってみては？おいしい料理はないけどね…。
+Well received. One less thing to worry about now.	確かに受け取った。これで心配事がひとつ減ったよ。
+Vermillion on the Beach.	Vermillion on the Beach。
+The Knits at the square are interested in Ahat.	広場のKnitたちはAhatに興味があるようだ。
+I heard from Pioms that most of the Saphas are interested in the minister.	Piomsから聞いたが、Saphaのほとんどは大臣に興味があるらしい。
+Galtens are interested in the Cat Merchant for their cat ears.	Galtenは猫耳のせいで猫商人に興味があるらしい。
+Rock Pile	岩の山
+Dirt Pile	土の山
+Split Earth	地割れ
+Try to knock down the rock pile.	岩の山を崩してみる。
+Study the pile closely.	山をよく調べる。
+Stomp on it with your feet.	足で踏みつける。
+Poke around in the dirt pile.	土の山をつついてみる。
+Bare handed	素手
+Midsection punch	ボディブロー
+Headbutt	頭突き
+Wiggle wiggle	くねくね
+Screw punch	スクリューパンチ
+Mumble muble	ぶつぶつ
+Fruit-Carrying Insects	果物を運ぶ虫
+Flowery Hunters	花の狩人
+Small but Ferocious...	小さいけれど獰猛…
+An Unknown Grudge	正体不明の恨み
+Blondie Ann	金髪のAnn
+Material for the Preservative	防腐剤の材料
+A Symbol of Resistance	抵抗の象徴
+Material for First Aid Kits	救急箱の材料
+Symbols of Courage	勇気の象徴
+Good for Stamina...	スタミナにいい…
+The Latest Trend in Talismans	お守りの最新流行
+Keep Your Valuables Safe	貴重品は大切に
+Material for Knee Protectors	膝当ての材料
+Poison for Poison...	毒には毒を…
+Don't Slip and Fall	滑って転ばないで
+As you shake the palm tree...	ヤシの木を揺らすと…
+As you give the palm tree a quick kick to its proverbial shin...	ヤシの木のすねをさっと蹴飛ばすと…
+I asked you to get 20 Iron Ore, and 10 Iron.	Iron Oreを20個とIronを10個頼んだはずだよ。
+I asked you to get 20 Used Iron Plate.	Used Iron Plateを20個頼んだはずだよ。
+Ok, you've chosen to raise physical attack.	よし、物理攻撃を上げることにしたんだね。
+Ok, you've chosen to raise magical attack.	よし、魔法攻撃を上げることにしたんだね。
+Brute	動物
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	闘志：3~5のランダム値（ATK+HIT）が付与されます。
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	魔法：4~6のランダム値（MATK＋変動詠唱短縮）が付与されます。
+Archery stats will be given randomly by 1~3 (Range atack rate).	弓術：1~3のランダム値（遠距離攻撃力）が付与されます。
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	クリティカル：1~4のランダム値（クリティカルダメージ＋CRI）が付与されます。
+MHP stats will be given randomly by 1~3 (Increase MHP %).	MHP：1~3のランダム値（MHP %増加）が付与されます。
+SP stats will be given randomly by 25~75.	SP：25~75のランダム値が付与されます。
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	攻撃ディレイ：1~3のランダム値（攻撃後ディレイ%減少）が付与されます。
+STR stats will be given randomly by 3~5.	STR：3~5のランダム値が付与されます。
+AGI stats will be given randomly by 2~4.	AGI：2~4のランダム値が付与されます。
+VIT stats will be given randomly by 3~5.	VIT：3~5のランダム値が付与されます。
+INT stats will be given randomly by 3~5.	INT：3~5のランダム値が付与されます。
+DEX stats will be given randomly by 3~5.	DEX：3~5のランダム値が付与されます。
+LUK stats will be given randomly by 3~5.	LUK：3~5のランダム値が付与されます。
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Morocc の村人たちは、Sphinx Dungeon のモンスターが増えていることを心配している。
+- Meidi from Morocc -	- Morocc の Meidi -
+I am very afraid that the monsters from Glast Heim will attack us.	Glast Heim のモンスターが襲ってくるのではと、とても怖いです。
+- Ancellia from Geffen -	- Geffen の Ancellia -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	私のように戦えない者にとって、モンスターが多くて旅がずっと難しくなりました。
+- Jeanbai, traveler -	- 旅人 Jeanbai -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	Al De Baran の時計塔の甘いメロディーを聴くのが好きだったのに、モンスターの騒音で何も聞こえなくなりました。
+- Rizingsetter, President of the Love Clock community -	- Love Clock 同好会会長 Rizingsetter -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	冒険に出たいけど、やることが多すぎる。私が行けないなら、他の人も行けないはず！
+- Funfy, who wants to go on an adventure -	- 冒険に出たい Funfy -
+Give me strength!	力をくれ！
+Isn't there anything good?	何かいい物はない？
+How do I take skills and stats?	スキルとステータスはどう振るの？
+Tell me how to operate.	操作方法を教えて。
+Anything good?	何かいい物ある？
+Check Ingredients.	材料を確認する。
+Check Stats.	ステータスを確認する。
+Sir Siracuse sent me to you.	Siracuse卿にあなたの所へ行くよう言われました。
+I want to try again!	もう一度挑戦したい！
+Hello! I'm researching this world and looking for ingredients.	こんにちは！この世界を研究していて、材料を探しているんだ。
+I haven't thought of a new task. Come back next hour!	新しい課題はまだ考えていないんだ。次の時間にまた来て！
+Great! This is exactly what I need. Here is your coin.	素晴らしい！まさにこれが欲しかった。コインをどうぞ。
+Hmm, it seems you don't have enough. Back to searching!	うーん、足りないみたいだ。探しに戻って！
+I can't find it (3h penalty)	見つからない（3時間のペナルティ）
+Still searching	まだ探している
+I'll help	手伝うよ
+I have everything, let's craft the wings!	全部そろったよ、翼を作ろう！
+Nothing, I'm still collecting	何でもない、まだ集めているところ
+Hand in feathers	羽を渡す
+Nothing, just passing by	何でもない、通りかかっただけ
+Change Lord Kaho's Horns to Helm of Sun God	Lord Kaho's HornsをHelm of Sun Godに変える
+Exchange a set of wings and ears for a hat	翼と耳のセットを帽子と交換する
+Nothing needed	何もいらない
+Change appearance	見た目を変える
+Exchange set	セットを交換する

@@ -131192,3 +131192,154 @@ Near Splendide	Возле Splendide
 Midgard Allied Forces Post	Пост союзных сил Midgard
 Manuk Field	Поле Manuk
 Near El Dicastes	Возле El Dicastes
+Increases damage of Rampage Blaster by 15%.	Увеличивает урон Rampage Blaster на 15%.
+Increases damage of Arrow Storm by 10%.	Увеличивает урон Arrow Storm на 10%.
+Increases damage of Psychic Wave by 10%.	Увеличивает урон Psychic Wave на 10%.
+Increases damage of Dragon Breath - Water by 10%.	Увеличивает урон Dragon Breath - Water на 10%.
+Increases damage of Cart Cannon by 10%.	Увеличивает урон Cart Cannon на 10%.
+Increases damage of Crimson Rock by 10%.	Увеличивает урон Crimson Rock на 10%.
+Increases damage of Triangle Shot by 15%.	Увеличивает урон Triangle Shot на 15%.
+Increases damage of Axe Tornado by 15%.	Увеличивает урон Axe Tornado на 15%.
+Increases damage of Severe Rainstorm by 15%.	Увеличивает урон Severe Rainstorm на 15%.
+Increases damage of Adoramus by 15%.	Увеличивает урон Adoramus на 15%.
+Increases damage of Banishing Point by 15%.	Увеличивает урон Banishing Point на 15%.
+Increases damage of Rolling Cutter by 15%.	Увеличивает урон Rolling Cutter на 15%.
+Increases damage of Knuckle Arrow by 15%.	Увеличивает урон Knuckle Arrow на 15%.
+Increases damage of Diamond Dust by 15%.	Увеличивает урон Diamond Dust на 15%.
+Increases damage of Fatal Menace by 15%.	Увеличивает урон Fatal Menace на 15%.
+Increases damage of Eswhoo by 20%.	Увеличивает урон Eswhoo на 20%.
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Увеличивает урон Falling Star, Solar Burst and Full Moon Kick на 20%.
+Increases damage of Swirling Petal by 25%.	Увеличивает урон Swirling Petal на 25%.
+Increases damage of Flaming Petals by 20%.	Увеличивает урон Flaming Petals на 20%.
+Increases damage of Hammer of God and Round Trip by 20%.	Увеличивает урон Hammer of God and Round Trip на 20%.
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Увеличивает урон Picky Peck and Catnip Meteor на 20%.
+Increases damage of Aimed Bolt by 15%.	Увеличивает урон Aimed Bolt на 15%.
+Increases damage of Arms Cannon by 15%.	Увеличивает урон Arms Cannon на 15%.
+Increases damage of Judex by 15%.	Увеличивает урон Judex на 15%.
+Increases damage of Comet by 15%.	Увеличивает урон Comet на 15%.
+Increases damage of Ray of Genesis by 15%.	Увеличивает урон Ray of Genesis на 15%.
+Increases damage of Ignition Break by 15%.	Увеличивает урон Ignition Break на 15%.
+Increases damage of Crazy Weed by 20%.	Увеличивает урон Crazy Weed на 20%.
+Increases damage of Reverberation by 15%.	Увеличивает урон Reverberation на 15%.
+1% chance to absorb 1% physical damage into HP.	1% шанс превратить 1% физического урона в HP.
+1% chance to absorb 1% physical damage into SP.	1% шанс превратить 1% физического урона в SP.
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	Уменьшает фиксированное время каста всех навыков на 0.5 сек.
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	Уменьшает фиксированное время каста всех навыков на 0.3 сек.
+Enables the use of Level 3 Double Attack.	Позволяет использовать Double Attack 3 уровня.
+Increases Critical Damage by 20%.	Увеличивает критический урон на 20%.
+Decreases Variable Casting Time by 10%.	Уменьшает переменное время каста на 10%.
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	Увеличивает критический урон на 15%. Даёт Double Attack 3 уровня, если изучен Katar Mastery 10 уровня
+Magic Card Album! Whoaaa!	Волшебный альбом карт! Ого-го!
+Is this some kind of fraud? Huh?	Это какое-то мошенничество? А?
+Is this some kind of fraud?	Это какое-то мошенничество?
+Brush.	Щётка.
+I caught a lot of strange fishes!	Я поймал много странной рыбы!
+I met an Admiral Tomas...	Я встретил адмирала Tomas...
+You've delivered the message, so let's get away.	Ты передал сообщение, так что сматываемся.
+You didn't deliver the right message, but let's still get away.	Ты передал не то сообщение, но всё равно сматываемся.
+Last	Последний
+Hmm, we are even. Let's play again.	Хм, ничья. Сыграем ещё.
+I lost!	Я проиграл!
+So I win!!	Значит, я победил!!
+Hmm, we are even. Let's play again meow.	Хм, ничья. Сыграем ещё, мяу.
+I lost meow!	Я проиграл, мяу!
+So I win meow!!	Значит, я победил, мяу!!
+You waved the flag	Ты махнул флажком
+You didn't wave the flag	Ты не махнул флажком
+Not enough Flag Points, could not wave	Недостаточно очков флажка, махнуть не удалось
+Didn't wave	Не махнул
+Did wave	Махнул
+Enchant Archangel Wing	Зачаровать Archangel Wing
+^999999You do not have enough zeny!^000000	^999999У тебя недостаточно zeny!^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999На тебе не надет Archangel Wing!^000000
+Oh, you completed all your requests. Confirmation complete.	О, ты выполнил все поручения. Проверка завершена.
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	Готово. До завтра новых поручений не будет, может, отдохнёшь в знаменитом пабе?
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	Проверка количества завершена. А-а, собираешься отдохнуть? Тогда загляни в знаменитый паб Столицы. Правда, вкусной еды там нет....
+Well received. One less thing to worry about now.	Получено. Теперь одной заботой меньше.
+Vermillion on the Beach.	Vermillion on the Beach.
+The Knits at the square are interested in Ahat.	Knit на площади интересуются Ahat.
+I heard from Pioms that most of the Saphas are interested in the minister.	Pioms говорил, что большинство Sapha интересуются министром.
+Galtens are interested in the Cat Merchant for their cat ears.	Galten интересуются Кошачьим торговцем из-за его кошачьих ушей.
+Rock Pile	Груда камней
+Dirt Pile	Куча земли
+Split Earth	Трещина в земле
+Try to knock down the rock pile.	Попробовать развалить груду камней.
+Study the pile closely.	Внимательно рассмотреть кучу.
+Stomp on it with your feet.	Потоптать ногами.
+Poke around in the dirt pile.	Покопаться в куче земли.
+Bare handed	Голыми руками
+Midsection punch	Удар в корпус
+Headbutt	Удар головой
+Wiggle wiggle	Виляй-виляй
+Screw punch	Винтовой удар
+Mumble muble	Бормочет-бормочет
+Fruit-Carrying Insects	Насекомые-носильщики фруктов
+Flowery Hunters	Цветочные охотники
+Small but Ferocious...	Маленькие, но свирепые...
+An Unknown Grudge	Неизвестная обида
+Blondie Ann	Блондинка Ann
+Material for the Preservative	Материал для консерванта
+A Symbol of Resistance	Символ сопротивления
+Material for First Aid Kits	Материал для аптечек
+Symbols of Courage	Символы мужества
+Good for Stamina...	Полезно для выносливости...
+The Latest Trend in Talismans	Новейшая мода на талисманы
+Keep Your Valuables Safe	Береги свои ценности
+Material for Knee Protectors	Материал для наколенников
+Poison for Poison...	Яд против яда...
+Don't Slip and Fall	Не поскользнись
+As you shake the palm tree...	Ты трясёшь пальму...
+As you give the palm tree a quick kick to its proverbial shin...	Ты быстро пинаешь пальму по её «голени»...
+I asked you to get 20 Iron Ore, and 10 Iron.	Я просил принести 20 Iron Ore и 10 Iron.
+I asked you to get 20 Used Iron Plate.	Я просил принести 20 Used Iron Plate.
+Ok, you've chosen to raise physical attack.	Хорошо, ты выбрал повысить физическую атаку.
+Ok, you've chosen to raise magical attack.	Хорошо, ты выбрал повысить магическую атаку.
+Brute	Зверь
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	Боевой дух: случайно 3~5 (ATK+HIT).
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	Магия: случайно 4~6 (MATK + уменьшение переменного времени каста).
+Archery stats will be given randomly by 1~3 (Range atack rate).	Стрельба: случайно 1~3 (урон дальних атак).
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	Крит: случайно 1~4 (критический урон + CRI).
+MHP stats will be given randomly by 1~3 (Increase MHP %).	MHP: случайно 1~3 (MHP %).
+SP stats will be given randomly by 25~75.	SP: случайно 25~75.
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	Задержка атаки: случайно 1~3 (уменьшение задержки атаки %).
+STR stats will be given randomly by 3~5.	STR: случайно 3~5.
+AGI stats will be given randomly by 2~4.	AGI: случайно 2~4.
+VIT stats will be given randomly by 3~5.	VIT: случайно 3~5.
+INT stats will be given randomly by 3~5.	INT: случайно 3~5.
+DEX stats will be given randomly by 3~5.	DEX: случайно 3~5.
+LUK stats will be given randomly by 3~5.	LUK: случайно 3~5.
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Жители Morocc обеспокоены тем, что в Sphinx Dungeon всё больше монстров.
+- Meidi from Morocc -	- Meidi из Morocc -
+I am very afraid that the monsters from Glast Heim will attack us.	Я очень боюсь, что монстры из Glast Heim нападут на нас.
+- Ancellia from Geffen -	- Ancellia из Geffen -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	Тем, кто, как я, не умеет сражаться, из-за большого количества монстров путешествовать гораздо труднее.
+- Jeanbai, traveler -	- Jeanbai, путешественник -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	Я любил слушать сладкую мелодию часовой башни Al De Baran, но теперь из-за шума монстров ничего не слышно.
+- Rizingsetter, President of the Love Clock community -	- Rizingsetter, председатель сообщества Love Clock -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	Я хочу отправиться в приключение, но у меня столько дел. Если не могу я, то и другие не смогут!
+- Funfy, who wants to go on an adventure -	- Funfy, мечтающая о приключениях -
+Give me strength!	Дай мне сил!
+Isn't there anything good?	Нет ничего хорошего?
+How do I take skills and stats?	Как брать навыки и характеристики?
+Tell me how to operate.	Расскажи, как управлять.
+Anything good?	Что-нибудь хорошее есть?
+Check Ingredients.	Проверить ингредиенты.
+Check Stats.	Проверить характеристики.
+Sir Siracuse sent me to you.	Сэр Siracuse послал меня к вам.
+I want to try again!	Хочу попробовать ещё раз!
+Hello! I'm researching this world and looking for ingredients.	Привет! Я исследую этот мир и ищу ингредиенты.
+I haven't thought of a new task. Come back next hour!	Я ещё не придумал новое задание. Приходи в следующий час!
+Great! This is exactly what I need. Here is your coin.	Отлично! Именно то, что нужно. Вот твоя монета.
+Hmm, it seems you don't have enough. Back to searching!	Хм, кажется, тебе не хватает. Возвращайся к поискам!
+I can't find it (3h penalty)	Не могу найти (штраф 3 ч)
+Still searching	Ещё ищу
+I'll help	Я помогу
+I have everything, let's craft the wings!	У меня всё есть, давай делать крылья!
+Nothing, I'm still collecting	Ничего, я ещё собираю
+Hand in feathers	Сдать перья
+Nothing, just passing by	Ничего, просто прохожу мимо
+Change Lord Kaho's Horns to Helm of Sun God	Сменить Lord Kaho's Horns на Helm of Sun God
+Exchange a set of wings and ears for a hat	Обменять набор крыльев и ушей на шляпу
+Nothing needed	Ничего не нужно
+Change appearance	Сменить внешний вид
+Exchange set	Обменять набор

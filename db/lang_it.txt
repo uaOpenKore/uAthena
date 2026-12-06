@@ -127978,3 +127978,154 @@ Near Splendide	Vicino a Splendide
 Midgard Allied Forces Post	Avamposto delle forze alleate di Midgard
 Manuk Field	Campo di Manuk
 Near El Dicastes	Vicino a El Dicastes
+Increases damage of Rampage Blaster by 15%.	Aumenta il danno di Rampage Blaster del 15%.
+Increases damage of Arrow Storm by 10%.	Aumenta il danno di Arrow Storm del 10%.
+Increases damage of Psychic Wave by 10%.	Aumenta il danno di Psychic Wave del 10%.
+Increases damage of Dragon Breath - Water by 10%.	Aumenta il danno di Dragon Breath - Water del 10%.
+Increases damage of Cart Cannon by 10%.	Aumenta il danno di Cart Cannon del 10%.
+Increases damage of Crimson Rock by 10%.	Aumenta il danno di Crimson Rock del 10%.
+Increases damage of Triangle Shot by 15%.	Aumenta il danno di Triangle Shot del 15%.
+Increases damage of Axe Tornado by 15%.	Aumenta il danno di Axe Tornado del 15%.
+Increases damage of Severe Rainstorm by 15%.	Aumenta il danno di Severe Rainstorm del 15%.
+Increases damage of Adoramus by 15%.	Aumenta il danno di Adoramus del 15%.
+Increases damage of Banishing Point by 15%.	Aumenta il danno di Banishing Point del 15%.
+Increases damage of Rolling Cutter by 15%.	Aumenta il danno di Rolling Cutter del 15%.
+Increases damage of Knuckle Arrow by 15%.	Aumenta il danno di Knuckle Arrow del 15%.
+Increases damage of Diamond Dust by 15%.	Aumenta il danno di Diamond Dust del 15%.
+Increases damage of Fatal Menace by 15%.	Aumenta il danno di Fatal Menace del 15%.
+Increases damage of Eswhoo by 20%.	Aumenta il danno di Eswhoo del 20%.
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Aumenta il danno di Falling Star, Solar Burst and Full Moon Kick del 20%.
+Increases damage of Swirling Petal by 25%.	Aumenta il danno di Swirling Petal del 25%.
+Increases damage of Flaming Petals by 20%.	Aumenta il danno di Flaming Petals del 20%.
+Increases damage of Hammer of God and Round Trip by 20%.	Aumenta il danno di Hammer of God and Round Trip del 20%.
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Aumenta il danno di Picky Peck and Catnip Meteor del 20%.
+Increases damage of Aimed Bolt by 15%.	Aumenta il danno di Aimed Bolt del 15%.
+Increases damage of Arms Cannon by 15%.	Aumenta il danno di Arms Cannon del 15%.
+Increases damage of Judex by 15%.	Aumenta il danno di Judex del 15%.
+Increases damage of Comet by 15%.	Aumenta il danno di Comet del 15%.
+Increases damage of Ray of Genesis by 15%.	Aumenta il danno di Ray of Genesis del 15%.
+Increases damage of Ignition Break by 15%.	Aumenta il danno di Ignition Break del 15%.
+Increases damage of Crazy Weed by 20%.	Aumenta il danno di Crazy Weed del 20%.
+Increases damage of Reverberation by 15%.	Aumenta il danno di Reverberation del 15%.
+1% chance to absorb 1% physical damage into HP.	1% di probabilità di assorbire l'1% del danno fisico come HP.
+1% chance to absorb 1% physical damage into SP.	1% di probabilità di assorbire l'1% del danno fisico come SP.
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	Riduce il tempo di lancio fisso di tutte le abilità di 0.5 secondi.
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	Riduce il tempo di lancio fisso di tutte le abilità di 0.3 secondi.
+Enables the use of Level 3 Double Attack.	Permette di usare Double Attack di livello 3.
+Increases Critical Damage by 20%.	Aumenta il danno critico del 20%.
+Decreases Variable Casting Time by 10%.	Riduce il tempo di lancio variabile del 10%.
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	Aumenta il danno critico del 15%. Permette Double Attack Lv 3 se hai imparato Katar Mastery Lv 10
+Magic Card Album! Whoaaa!	Album di carte magico! Wooow!
+Is this some kind of fraud? Huh?	È una specie di truffa? Eh?
+Is this some kind of fraud?	È una specie di truffa?
+Brush.	Spazzola.
+I caught a lot of strange fishes!	Ho preso un sacco di pesci strani!
+I met an Admiral Tomas...	Ho incontrato l'ammiraglio Tomas...
+You've delivered the message, so let's get away.	Hai consegnato il messaggio, quindi andiamocene.
+You didn't deliver the right message, but let's still get away.	Non hai consegnato il messaggio giusto, ma andiamocene lo stesso.
+Last	Ultimo
+Hmm, we are even. Let's play again.	Mmh, siamo pari. Giochiamo ancora.
+I lost!	Ho perso!
+So I win!!	Quindi ho vinto io!!
+Hmm, we are even. Let's play again meow.	Mmh, siamo pari. Giochiamo ancora, miao.
+I lost meow!	Ho perso, miao!
+So I win meow!!	Quindi ho vinto io, miao!!
+You waved the flag	Hai sventolato la bandiera
+You didn't wave the flag	Non hai sventolato la bandiera
+Not enough Flag Points, could not wave	Punti bandiera insufficienti, impossibile sventolare
+Didn't wave	Non sventolato
+Did wave	Sventolato
+Enchant Archangel Wing	Incanta Archangel Wing
+^999999You do not have enough zeny!^000000	^999999Non hai abbastanza zeny!^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999Non hai equipaggiato l'Archangel Wing!^000000
+Oh, you completed all your requests. Confirmation complete.	Oh, hai completato tutte le richieste. Verifica completata.
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	Fatto. Fino a domani non puoi iniziare altre richieste: perché non vai a riposarti nel famoso pub?
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	Controllo delle quantità completato. Ahhh, vai a riposarti? Allora perché non visiti il famoso pub della Capitale? Però non hanno cibo buono....
+Well received. One less thing to worry about now.	Ricevuto. Ora c'è una preoccupazione in meno.
+Vermillion on the Beach.	Vermillion on the Beach.
+The Knits at the square are interested in Ahat.	I Knit della piazza sono interessati ad Ahat.
+I heard from Pioms that most of the Saphas are interested in the minister.	Ho sentito da Pioms che la maggior parte dei Sapha è interessata al ministro.
+Galtens are interested in the Cat Merchant for their cat ears.	I Galten sono interessati al Mercante Gatto per le sue orecchie da gatto.
+Rock Pile	Mucchio di rocce
+Dirt Pile	Mucchio di terra
+Split Earth	Terra spaccata
+Try to knock down the rock pile.	Prova ad abbattere il mucchio di rocce.
+Study the pile closely.	Esamina attentamente il mucchio.
+Stomp on it with your feet.	Calpestalo con i piedi.
+Poke around in the dirt pile.	Fruga nel mucchio di terra.
+Bare handed	A mani nude
+Midsection punch	Pugno al busto
+Headbutt	Testata
+Wiggle wiggle	Dimenati dimenati
+Screw punch	Pugno a vite
+Mumble muble	Borbotta borbotta
+Fruit-Carrying Insects	Insetti che trasportano frutta
+Flowery Hunters	Cacciatori fioriti
+Small but Ferocious...	Piccoli ma feroci...
+An Unknown Grudge	Un rancore sconosciuto
+Blondie Ann	Ann la bionda
+Material for the Preservative	Materiale per il conservante
+A Symbol of Resistance	Un simbolo di resistenza
+Material for First Aid Kits	Materiale per kit di pronto soccorso
+Symbols of Courage	Simboli di coraggio
+Good for Stamina...	Fa bene alla resistenza...
+The Latest Trend in Talismans	L'ultima moda in fatto di talismani
+Keep Your Valuables Safe	Tieni al sicuro i tuoi oggetti di valore
+Material for Knee Protectors	Materiale per ginocchiere
+Poison for Poison...	Veleno contro veleno...
+Don't Slip and Fall	Non scivolare
+As you shake the palm tree...	Mentre scuoti la palma...
+As you give the palm tree a quick kick to its proverbial shin...	Mentre dai alla palma un calcio veloce sui suoi proverbiali stinchi...
+I asked you to get 20 Iron Ore, and 10 Iron.	Ti avevo chiesto 20 Iron Ore e 10 Iron.
+I asked you to get 20 Used Iron Plate.	Ti avevo chiesto 20 Used Iron Plate.
+Ok, you've chosen to raise physical attack.	Ok, hai scelto di aumentare l'attacco fisico.
+Ok, you've chosen to raise magical attack.	Ok, hai scelto di aumentare l'attacco magico.
+Brute	Bestia
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	Spirito combattivo: bonus casuale 3~5 (ATK+HIT).
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	Magia: bonus casuale 4~6 (MATK + riduzione del tempo di lancio variabile).
+Archery stats will be given randomly by 1~3 (Range atack rate).	Tiro con l'arco: bonus casuale 1~3 (danno a distanza).
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	Critico: bonus casuale 1~4 (danno critico + CRI).
+MHP stats will be given randomly by 1~3 (Increase MHP %).	MHP: bonus casuale 1~3 (MHP %).
+SP stats will be given randomly by 25~75.	SP: bonus casuale 25~75.
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	Ritardo d'attacco: bonus casuale 1~3 (riduzione ritardo d'attacco %).
+STR stats will be given randomly by 3~5.	STR: bonus casuale 3~5.
+AGI stats will be given randomly by 2~4.	AGI: bonus casuale 2~4.
+VIT stats will be given randomly by 3~5.	VIT: bonus casuale 3~5.
+INT stats will be given randomly by 3~5.	INT: bonus casuale 3~5.
+DEX stats will be given randomly by 3~5.	DEX: bonus casuale 3~5.
+LUK stats will be given randomly by 3~5.	LUK: bonus casuale 3~5.
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Gli abitanti di Morocc sono preoccupati per l'aumento dei mostri nello Sphinx Dungeon.
+- Meidi from Morocc -	- Meidi di Morocc -
+I am very afraid that the monsters from Glast Heim will attack us.	Ho molta paura che i mostri di Glast Heim ci attacchino.
+- Ancellia from Geffen -	- Ancellia di Geffen -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	Per chi non sa combattere, come me, viaggiare è molto più difficile a causa dei tanti mostri.
+- Jeanbai, traveler -	- Jeanbai, viaggiatore -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	Adoravo ascoltare la dolce melodia della Torre dell'Orologio di Al De Baran, ma ora non sento più nulla per il rumore dei mostri.
+- Rizingsetter, President of the Love Clock community -	- Rizingsetter, presidente della comunità Love Clock -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	Voglio partire all'avventura ma ho così tante cose da sbrigare. Se non posso io, non può nessuno!
+- Funfy, who wants to go on an adventure -	- Funfy, che vuole partire all'avventura -
+Give me strength!	Dammi forza!
+Isn't there anything good?	Non c'è niente di buono?
+How do I take skills and stats?	Come prendo abilità e statistiche?
+Tell me how to operate.	Dimmi come si gioca.
+Anything good?	Qualcosa di buono?
+Check Ingredients.	Controlla gli ingredienti.
+Check Stats.	Controlla le statistiche.
+Sir Siracuse sent me to you.	Sir Siracuse mi ha mandato da te.
+I want to try again!	Voglio riprovare!
+Hello! I'm researching this world and looking for ingredients.	Ciao! Sto studiando questo mondo e cerco ingredienti.
+I haven't thought of a new task. Come back next hour!	Non ho ancora pensato a un nuovo compito. Torna tra un'ora!
+Great! This is exactly what I need. Here is your coin.	Ottimo! È proprio quello che mi serve. Ecco la tua moneta.
+Hmm, it seems you don't have enough. Back to searching!	Mmh, sembra che non ne hai abbastanza. Torna a cercare!
+I can't find it (3h penalty)	Non riesco a trovarlo (penalità 3 ore)
+Still searching	Sto ancora cercando
+I'll help	Ti aiuto io
+I have everything, let's craft the wings!	Ho tutto, creiamo le ali!
+Nothing, I'm still collecting	Niente, sto ancora raccogliendo
+Hand in feathers	Consegna le piume
+Nothing, just passing by	Niente, sono solo di passaggio
+Change Lord Kaho's Horns to Helm of Sun God	Cambia Lord Kaho's Horns in Helm of Sun God
+Exchange a set of wings and ears for a hat	Scambia un set di ali e orecchie con un cappello
+Nothing needed	Non mi serve niente
+Change appearance	Cambia aspetto
+Exchange set	Scambia il set

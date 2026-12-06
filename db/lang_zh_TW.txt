@@ -127248,3 +127248,154 @@ Near Splendide	Splendide附近
 Midgard Allied Forces Post	Midgard聯軍駐地
 Manuk Field	Manuk平原
 Near El Dicastes	El Dicastes附近
+Increases damage of Rampage Blaster by 15%.	Rampage Blaster的傷害增加15%。
+Increases damage of Arrow Storm by 10%.	Arrow Storm的傷害增加10%。
+Increases damage of Psychic Wave by 10%.	Psychic Wave的傷害增加10%。
+Increases damage of Dragon Breath - Water by 10%.	Dragon Breath - Water的傷害增加10%。
+Increases damage of Cart Cannon by 10%.	Cart Cannon的傷害增加10%。
+Increases damage of Crimson Rock by 10%.	Crimson Rock的傷害增加10%。
+Increases damage of Triangle Shot by 15%.	Triangle Shot的傷害增加15%。
+Increases damage of Axe Tornado by 15%.	Axe Tornado的傷害增加15%。
+Increases damage of Severe Rainstorm by 15%.	Severe Rainstorm的傷害增加15%。
+Increases damage of Adoramus by 15%.	Adoramus的傷害增加15%。
+Increases damage of Banishing Point by 15%.	Banishing Point的傷害增加15%。
+Increases damage of Rolling Cutter by 15%.	Rolling Cutter的傷害增加15%。
+Increases damage of Knuckle Arrow by 15%.	Knuckle Arrow的傷害增加15%。
+Increases damage of Diamond Dust by 15%.	Diamond Dust的傷害增加15%。
+Increases damage of Fatal Menace by 15%.	Fatal Menace的傷害增加15%。
+Increases damage of Eswhoo by 20%.	Eswhoo的傷害增加20%。
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Falling Star, Solar Burst and Full Moon Kick的傷害增加20%。
+Increases damage of Swirling Petal by 25%.	Swirling Petal的傷害增加25%。
+Increases damage of Flaming Petals by 20%.	Flaming Petals的傷害增加20%。
+Increases damage of Hammer of God and Round Trip by 20%.	Hammer of God and Round Trip的傷害增加20%。
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Picky Peck and Catnip Meteor的傷害增加20%。
+Increases damage of Aimed Bolt by 15%.	Aimed Bolt的傷害增加15%。
+Increases damage of Arms Cannon by 15%.	Arms Cannon的傷害增加15%。
+Increases damage of Judex by 15%.	Judex的傷害增加15%。
+Increases damage of Comet by 15%.	Comet的傷害增加15%。
+Increases damage of Ray of Genesis by 15%.	Ray of Genesis的傷害增加15%。
+Increases damage of Ignition Break by 15%.	Ignition Break的傷害增加15%。
+Increases damage of Crazy Weed by 20%.	Crazy Weed的傷害增加20%。
+Increases damage of Reverberation by 15%.	Reverberation的傷害增加15%。
+1% chance to absorb 1% physical damage into HP.	1%機率將1%物理傷害吸收為HP。
+1% chance to absorb 1% physical damage into SP.	1%機率將1%物理傷害吸收為SP。
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	所有技能的固定詠唱時間減少0.5秒。
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	所有技能的固定詠唱時間減少0.3秒。
+Enables the use of Level 3 Double Attack.	可使用Lv3的Double Attack。
+Increases Critical Damage by 20%.	暴擊傷害增加20%。
+Decreases Variable Casting Time by 10%.	變動詠唱時間減少10%。
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	暴擊傷害增加15%。若已學會Katar Mastery Lv10，可使用Lv3的Double Attack
+Magic Card Album! Whoaaa!	魔法卡片相簿！哇啊啊！
+Is this some kind of fraud? Huh?	這是詐騙嗎？蛤？
+Is this some kind of fraud?	這是詐騙嗎？
+Brush.	刷子。
+I caught a lot of strange fishes!	我抓到了好多奇怪的魚！
+I met an Admiral Tomas...	我遇到了Tomas提督…
+You've delivered the message, so let's get away.	你已經傳達了訊息，我們快溜吧。
+You didn't deliver the right message, but let's still get away.	你傳達的訊息不對，不過我們還是先溜吧。
+Last	最後
+Hmm, we are even. Let's play again.	嗯，平手。再來一局吧。
+I lost!	我輸了！
+So I win!!	所以我贏了！！
+Hmm, we are even. Let's play again meow.	嗯，平手喵。再來一局吧喵。
+I lost meow!	我輸了喵！
+So I win meow!!	所以我贏了喵！！
+You waved the flag	你揮了旗子
+You didn't wave the flag	你沒有揮旗子
+Not enough Flag Points, could not wave	旗子點數不足，無法揮旗
+Didn't wave	沒揮
+Did wave	揮了
+Enchant Archangel Wing	附魔Archangel Wing
+^999999You do not have enough zeny!^000000	^999999你的zeny不足！^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999你沒有裝備Archangel Wing！^000000
+Oh, you completed all your requests. Confirmation complete.	喔，你完成了所有委託。確認完畢。
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	完成了。明天之前不能再接其他委託，要不要去那間有名的酒館休息一下？
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	數量確認完畢。啊，你要休息嗎？那去首都那間有名的酒館看看吧？不過那裡沒什麼好吃的…。
+Well received. One less thing to worry about now.	收到了。現在少了一件煩心事。
+Vermillion on the Beach.	Vermillion on the Beach。
+The Knits at the square are interested in Ahat.	廣場上的Knit對Ahat很感興趣。
+I heard from Pioms that most of the Saphas are interested in the minister.	聽Pioms說，大部分的Sapha都對大臣很感興趣。
+Galtens are interested in the Cat Merchant for their cat ears.	Galten因為貓耳而對貓商人很感興趣。
+Rock Pile	石堆
+Dirt Pile	土堆
+Split Earth	地裂
+Try to knock down the rock pile.	試著推倒石堆。
+Study the pile closely.	仔細調查這堆。
+Stomp on it with your feet.	用腳踩一踩。
+Poke around in the dirt pile.	在土堆裡翻找。
+Bare handed	赤手空拳
+Midsection punch	腹部重擊
+Headbutt	頭槌
+Wiggle wiggle	扭來扭去
+Screw punch	螺旋拳
+Mumble muble	嘀嘀咕咕
+Fruit-Carrying Insects	搬運水果的昆蟲
+Flowery Hunters	花之獵人
+Small but Ferocious...	雖小卻兇猛…
+An Unknown Grudge	不明的怨恨
+Blondie Ann	金髮的Ann
+Material for the Preservative	防腐劑的材料
+A Symbol of Resistance	抵抗的象徵
+Material for First Aid Kits	急救箱的材料
+Symbols of Courage	勇氣的象徵
+Good for Stamina...	對體力有益…
+The Latest Trend in Talismans	護身符的最新潮流
+Keep Your Valuables Safe	保管好你的貴重物品
+Material for Knee Protectors	護膝的材料
+Poison for Poison...	以毒攻毒…
+Don't Slip and Fall	別滑倒了
+As you shake the palm tree...	你搖了搖椰子樹…
+As you give the palm tree a quick kick to its proverbial shin...	你朝椰子樹的「小腿」迅速踢了一腳…
+I asked you to get 20 Iron Ore, and 10 Iron.	我請你帶20個Iron Ore和10個Iron來。
+I asked you to get 20 Used Iron Plate.	我請你帶20個Used Iron Plate來。
+Ok, you've chosen to raise physical attack.	好，你選擇了提升物理攻擊。
+Ok, you've chosen to raise magical attack.	好，你選擇了提升魔法攻擊。
+Brute	動物
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	鬥志：隨機給予3~5（ATK+HIT）。
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	魔法：隨機給予4~6（MATK＋減少變動詠唱時間）。
+Archery stats will be given randomly by 1~3 (Range atack rate).	射術：隨機給予1~3（遠距離攻擊）。
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	暴擊：隨機給予1~4（暴擊傷害＋CRI）。
+MHP stats will be given randomly by 1~3 (Increase MHP %).	MHP：隨機給予1~3（MHP %增加）。
+SP stats will be given randomly by 25~75.	SP：隨機給予25~75。
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	攻擊延遲：隨機給予1~3（減少攻擊延遲%）。
+STR stats will be given randomly by 3~5.	STR：隨機給予3~5。
+AGI stats will be given randomly by 2~4.	AGI：隨機給予2~4。
+VIT stats will be given randomly by 3~5.	VIT：隨機給予3~5。
+INT stats will be given randomly by 3~5.	INT：隨機給予3~5。
+DEX stats will be given randomly by 3~5.	DEX：隨機給予3~5。
+LUK stats will be given randomly by 3~5.	LUK：隨機給予3~5。
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Morocc的居民擔心Sphinx Dungeon裡的怪物越來越多。
+- Meidi from Morocc -	- Morocc的Meidi -
+I am very afraid that the monsters from Glast Heim will attack us.	我很害怕Glast Heim的怪物會來襲擊我們。
+- Ancellia from Geffen -	- Geffen的Ancellia -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	像我這樣不會戰鬥的人，因為怪物太多，旅行變得困難許多。
+- Jeanbai, traveler -	- 旅人Jeanbai -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	我以前很喜歡聽Al De Baran鐘塔的甜美旋律，但現在怪物太吵，什麼都聽不到了。
+- Rizingsetter, President of the Love Clock community -	- Love Clock社團會長Rizingsetter -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	我想去冒險，但要處理的事情太多了。我去不了，別人也別想去！
+- Funfy, who wants to go on an adventure -	- 想去冒險的Funfy -
+Give me strength!	給我力量！
+Isn't there anything good?	沒有什麼好東西嗎？
+How do I take skills and stats?	技能和屬性要怎麼點？
+Tell me how to operate.	告訴我怎麼操作。
+Anything good?	有什麼好東西嗎？
+Check Ingredients.	確認材料。
+Check Stats.	確認屬性。
+Sir Siracuse sent me to you.	Siracuse爵士派我來找你。
+I want to try again!	我想再試一次！
+Hello! I'm researching this world and looking for ingredients.	你好！我正在研究這個世界，尋找材料。
+I haven't thought of a new task. Come back next hour!	我還沒想到新任務。下個小時再來吧！
+Great! This is exactly what I need. Here is your coin.	太好了！正是我需要的。這是你的硬幣。
+Hmm, it seems you don't have enough. Back to searching!	嗯，看來你帶的不夠。繼續去找吧！
+I can't find it (3h penalty)	找不到（懲罰3小時）
+Still searching	還在找
+I'll help	我來幫忙
+I have everything, let's craft the wings!	我都準備好了，來做翅膀吧！
+Nothing, I'm still collecting	沒事，我還在收集
+Hand in feathers	交出羽毛
+Nothing, just passing by	沒事，只是路過
+Change Lord Kaho's Horns to Helm of Sun God	把Lord Kaho's Horns換成Helm of Sun God
+Exchange a set of wings and ears for a hat	用一套翅膀和耳朵換一頂帽子
+Nothing needed	什麼都不需要
+Change appearance	改變外觀
+Exchange set	交換套裝
