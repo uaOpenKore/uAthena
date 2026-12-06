@@ -1341,7 +1341,7 @@
 31016,XM_Tree_Card,Decorated Evil Tree Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxHP,1000; bonus bMaxSP,150; bonus bFlee,-25; },{},{}
 4641,Zombie_Guard_Card,Zombie Guard Card,6,20,,10,,,,,,,,32,,,,,{ bonus bNoRegen,2; bonus bSPDrainValue,1; },{},{}
 // ===== Backport renewal shop-items (GENERATED) =====
-2171,Fox_Armguard,Fox Wrist Guard,5,40000,,200,,45,,1,0xFFFFFFFF,,,32,,99,,1,{ bonus bFlee,5; },{},{}
+2171,Fox_Armguard,Fox Wrist Guard,5,40000,,200,,45,,1,0xFFFFFFFF,7,2,32,,99,,1,{ bonus bFlee,5; },{},{}
 6493,Makibishi,Makibishi,3,30,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 6512,Charm_Fire,Fire Amulet,3,50,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 6513,Charm_Ice,Ice Amulet,3,50,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
@@ -1366,14 +1366,14 @@
 12680,Sg_Blue_Potion_Box,Siege Blue Potion Box,2,20,,200,,,,,0xFFFFFFFF,,,,,,,,{ getitem 11549,10; },{},{}
 12786,Change_Slot_Card,Character Position Change Coupon,2,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 12849,Combination_Kit,Combination Kit,2,40,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
-13120,H_FEATHER_H_FIRE,Heaven's Feather & Hell's Fire,4,1200000,,800,150,,9,1,0xFFFFFFFF,,,34,3,99,,,{},{},{}
-13122,ALTAIR_ARES,Altair & Ares,4,1450000,,1000,200,,9,,0xFFFFFFFF,,,34,3,99,,,{ bonus bHit,5; bonus bAspdRate,10; bonus bLongAtkRate,30; },{},{}
-13189,COLORSCOPE,Color Scope,4,1350000,,1200,240,,9,2,0xFFFFFFFF,,,34,3,99,,,{ bonus bCritical,30; bonus bHit,20; },{},{}
-13192,DEATHFIRE,Death Fire,4,1250000,,2000,400,,9,1,0xFFFFFFFF,,,34,3,99,,,{ bonus bSplashRange,1; bonus bAtkRange,5; bonus bHit,-50; bonus bAspdRate,-10; },{},{}
-13193,R_THUNDER,Rolling Thunder,4,1350000,,1800,280,,9,1,0xFFFFFFFF,,,34,3,99,,,{ bonus bSplashRange,1; bonus bHit,-10; bonus bAspdRate,-10; bonus3 bAutoSpell,"MG_THUNDERSTORM",5,30; },{},{}
-13194,P_BREAKER,Peace Breaker,4,1950000,,1400,250,,9,,0xFFFFFFFF,,,34,3,99,,,{ bonus bSplashRange,1; bonus bHit,-25; bonus bAspdRate,25; },{},{}
-13195,RAG203,RAG203,4,1800000,,1300,260,,9,,0xFFFFFFFF,,,34,3,99,,,{ bonus bCritical,15; bonus bHit,10; bonus4 bAutoSpell,"AL_DECAGI",1,30,1; },{},{}
-13197,MINIMAY,Mini Mei,4,1600000,,500,220,,9,2,0xFFFFFFFF,,,34,2,99,,,{ bonus bCritical,5; bonus bHit,-5; },{},{}
+13120,H_FEATHER_H_FIRE,Heaven's Feather & Hell's Fire,4,1200000,,800,150,,9,1,0xFFFFFFFF,7,2,34,3,99,,,{},{},{}
+13122,ALTAIR_ARES,Altair & Ares,4,1450000,,1000,200,,9,,0xFFFFFFFF,7,2,34,3,99,,,{ bonus bHit,5; bonus bAspdRate,10; bonus bLongAtkRate,30; },{},{}
+13189,COLORSCOPE,Color Scope,4,1350000,,1200,240,,9,2,0xFFFFFFFF,7,2,34,3,99,,,{ bonus bCritical,30; bonus bHit,20; },{},{}
+13192,DEATHFIRE,Death Fire,4,1250000,,2000,400,,9,1,0xFFFFFFFF,7,2,34,3,99,,,{ bonus bSplashRange,1; bonus bAtkRange,5; bonus bHit,-50; bonus bAspdRate,-10; },{},{}
+13193,R_THUNDER,Rolling Thunder,4,1350000,,1800,280,,9,1,0xFFFFFFFF,7,2,34,3,99,,,{ bonus bSplashRange,1; bonus bHit,-10; bonus bAspdRate,-10; bonus3 bAutoSpell,"MG_THUNDERSTORM",5,30; },{},{}
+13194,P_BREAKER,Peace Breaker,4,1950000,,1400,250,,9,,0xFFFFFFFF,7,2,34,3,99,,,{ bonus bSplashRange,1; bonus bHit,-25; bonus bAspdRate,25; },{},{}
+13195,RAG203,RAG203,4,1800000,,1300,260,,9,,0xFFFFFFFF,7,2,34,3,99,,,{ bonus bCritical,15; bonus bHit,10; bonus4 bAutoSpell,"AL_DECAGI",1,30,1; },{},{}
+13197,MINIMAY,Mini Mei,4,1600000,,500,220,,9,2,0xFFFFFFFF,7,2,34,2,99,,,{ bonus bCritical,5; bonus bHit,-5; },{},{}
 13215,AP_Ammo,Armor-Piercing Bullet,10,5,,1,50,,,,0x01000000,7,2,32768,,99,,3,{ bonus bAtkEle,Ele_Neutral; },{},{}
 13216,Blaze_Bullet,Blazing Bullet,10,5,,1,40,,,,0x01000000,7,2,32768,,99,,3,{ bonus bAtkEle,Ele_Fire; },{},{}
 13217,Freezing_Bullet,Freezing Bullet,10,5,,1,40,,,,0x01000000,7,2,32768,,99,,3,{ bonus bAtkEle,Ele_Water; },{},{}
@@ -1388,7 +1388,7 @@
 13231,Poison_Bullet,Poison Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Poison; bonus2 bAddEff,Eff_Poison,500; },{},{}
 13232,Blind_Bullet,Blind Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Dark; bonus2 bAddEff,Eff_Blind,500; },{},{}
 13294,Explosive_Kunai,Explosive Kunai,10,100,,1,50,,,,0xFFFFFFFF,,,,,99,,,{ bonus bAtkEle,Ele_Neutral; },{},{}
-15053,Special_Ninja_Suit,Special Ninja Suit,5,10000,,1200,,70,,,0xFFFFFFFF,,,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
+15053,Special_Ninja_Suit,Special Ninja Suit,5,10000,,1200,,70,,,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
 18005,Ice_Cannon_Ball,Ice Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,,,,,99,,,{ bonus bAtkEle,Ele_Water; },{},{}
 18006,Lightning_Cannon_Ball,Lightning Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,,,,,99,,,{ bonus bAtkEle,Ele_Wind; },{},{}
 18007,Stone_Cannon_Ball,Stone Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,,,,,99,,,{ bonus bAtkEle,Ele_Earth; },{},{}
@@ -1405,9 +1405,9 @@
 25232,Cheap_Lubricant,Cheap Lubricant,3,1000,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 25233,Wad_Of_Cotton,Cotton Tufts,3,1000,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 25377,High_Class_Pet_food,Luxurious Pet Food,3,10000,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
-28200,END_OF_HORIZON,End Of The Horizon,4,2700000,,2400,410,,9,1,0xFFFFFFFF,,,34,3,99,,,{ bonus3 bAddEff,Eff_Stun,500,ATF_LONG; bonus3 bAddEff,Eff_Blind,500,ATF_LONG; },{},{}
-28201,Southern_Cross_R,Southern Cross,4,2800000,,2000,480,,9,,0xFFFFFFFF,,,34,3,99,,,{},{},{}
-31144,C_Indi_Feather_Band,Costume Indian Feather Headband,5,0,,0,,,,,0xFFFFFFFF,,,,,1,,809,{},{},{}
+28200,END_OF_HORIZON,End Of The Horizon,4,2700000,,2400,410,,9,1,0xFFFFFFFF,7,2,34,3,99,,,{ bonus3 bAddEff,Eff_Stun,500,ATF_LONG; bonus3 bAddEff,Eff_Blind,500,ATF_LONG; },{},{}
+28201,Southern_Cross_R,Southern Cross,4,2800000,,2000,480,,9,,0xFFFFFFFF,7,2,34,3,99,,,{},{},{}
+31144,C_Indi_Feather_Band,Costume Indian Feather Headband,5,0,,0,,,,,0xFFFFFFFF,7,2,,,1,,809,{},{},{}
 100003,ILL_Piece_A,Red Phantom Resonance Stone,11,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 100004,ILL_Piece_B,Azure Mirage Resonance Stone,11,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 100158,Mado_Box02,Mado Strengthening Suit,2,10000,,300,,,,,0xFFFFFFFF,,,,,99,,,{},{},{}
@@ -1436,14 +1436,14 @@
 1220004,Kunai_Of_Hamaya,Kunai Of Hamaya,10,30,,1,30,,,,0xFFFFFFFF,,,,,1,,,{ bonus bAtkEle,Ele_Holy; },{},{}
 // ===== end renewal shop-items =====
 // ===== Backport renewal script-items (GENERATED) =====
-1583,P_Dic1,Eden Book I,4,0,,0,135,,1,,0xFFFFFFFF,,,2,3,60,,,{},{},{}
-1658,P_Staff3,Eden Staff III,4,0,,0,60,,1,,0xFFFFFFFF,,,2,3,60,,,{ bonus bInt,4; },{},{}
-2172,Wolf_Armguard,Wolf Wrist Guard,5,45000,,250,,70,,1,0xFFFFFFFF,,,32,,99,,1,{},{},{}
-2173,Crescent_Armguard,Crescent Wrist Guard,5,45000,,250,,45,,1,0xFFFFFFFF,,,32,,99,,1,{ bonus bDelayrate,-(getrefine()*2); },{},{}
-2473,Para_Team_Boots4,Eden Team Boots IV,5,0,,0,,20,,,0xFFFFFFFF,,,64,,60,,,{ bonus bAgiVit,1; bonus bHPrecovRate,28; bonus bSPrecovRate,12; },{},{}
-2571,Para_Team_Manteau2,Eden Team Manteau II,5,0,,0,,18,,,0xFFFFFFFF,,,4,,60,,,{ bonus bFlee,12; bonus2 bSubEle,Ele_Neutral,10; },{},{}
-2872,G_Honor_Certificate,G Honor Certificate,5,0,,0,,,,,0xFFFFFFFF,,,136,,1,,,{},{},{}
-2951,Kvasir_Ring_Blue,Kvasir Ring Blue,5,0,,100,,,,,0xFFFFFFFF,,,136,,1,,,{},{},{}
+1583,P_Dic1,Eden Book I,4,0,,0,135,,1,,0xFFFFFFFF,7,2,2,3,60,,,{},{},{}
+1658,P_Staff3,Eden Staff III,4,0,,0,60,,1,,0xFFFFFFFF,7,2,2,3,60,,,{ bonus bInt,4; },{},{}
+2172,Wolf_Armguard,Wolf Wrist Guard,5,45000,,250,,70,,1,0xFFFFFFFF,7,2,32,,99,,1,{},{},{}
+2173,Crescent_Armguard,Crescent Wrist Guard,5,45000,,250,,45,,1,0xFFFFFFFF,7,2,32,,99,,1,{ bonus bDelayrate,-(getrefine()*2); },{},{}
+2473,Para_Team_Boots4,Eden Team Boots IV,5,0,,0,,20,,,0xFFFFFFFF,7,2,64,,60,,,{ bonus bAgiVit,1; bonus bHPrecovRate,28; bonus bSPrecovRate,12; },{},{}
+2571,Para_Team_Manteau2,Eden Team Manteau II,5,0,,0,,18,,,0xFFFFFFFF,7,2,4,,60,,,{ bonus bFlee,12; bonus2 bSubEle,Ele_Neutral,10; },{},{}
+2872,G_Honor_Certificate,G Honor Certificate,5,0,,0,,,,,0xFFFFFFFF,7,2,136,,1,,,{},{},{}
+2951,Kvasir_Ring_Blue,Kvasir Ring Blue,5,0,,100,,,,,0xFFFFFFFF,7,2,136,,1,,,{},{},{}
 6401,Palm_O,Palm Oil,3,0,,500,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 6402,Oil_Palm_F,Palm Oil Fruit,3,0,,50,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 6403,Comodo_L,Comodo Leather,3,5,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
@@ -1499,24 +1499,24 @@
 12848,Falcon_Pipe,Falcon Flute,11,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 12874,Frost_Giant_Blood,Frost Giant Blood,2,0,,100,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 12875,Golem_Stone,Golem Stone,2,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
-13066,P_Dagger3,Eden Dagger III,4,0,,0,165,,1,,0xFFFFFFFF,,,2,3,60,,,{},{},{}
-13067,Caress,Keris,4,20,,700,107,,1,1,0xFFFFFFFF,,,2,3,30,,,{ bonus2 bHPDrainRate,20,10; },{},{}
-13076,Raksasa_Dagger,Nachal Sword,4,40000,,600,120,,1,1,0xFFFFFFFF,,,2,3,99,,,{ bonus bInt,3; },{},{}
-13114,P_Revolver3,Eden Revolver III,4,0,,0,76,,7,,0xFFFFFFFF,,,34,3,60,,,{ bonus bHit,-5; },{},{}
-13313,Huuma_Swirling_Petal,Flower Huuma Shuriken,4,100000,,1500,150,,1,2,0xFFFFFFFF,,,34,3,99,,,{},{},{}
-15031,Para_Team_Armor,Paradise Uniform IV,5,0,,0,,70,,,0xFFFFFFFF,,,16,,60,,,{ bonus bMdef,5; bonus bMaxHP,500; bonus bMaxSP,50; bonus bStr,1; bonus bInt,1; bonus bDex,1; },{},{}
-15054,Ninja_Scale_Armor,Ninja Scale Armor,5,10000,,1800,,90,,1,0xFFFFFFFF,,,16,,99,,,{ bonus bMaxHPrate,15; bonus bMaxSPrate,-30; },{},{}
-15055,Tenebris_Latitantes,Tenebris Latitantes,5,10000,,1500,,60,,1,0xFFFFFFFF,,,16,,99,,,{},{},{}
-15056,Special_Ninja_Suit_,Special Ninja Suit,5,10000,,1200,,70,,1,0xFFFFFFFF,,,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
-18106,P_Bow3,Eden Bow III,4,0,,0,140,,5,,0xFFFFFFFF,,,34,3,60,,,{},{},{}
-18514,Para_Team_Hat2,Eden Team Hat II,5,0,,0,,5,,1,0xFFFFFFFF,,,256,,60,,682,{},{},{}
-18520,Jaty_C,Jaty Crown,5,20,,100,,1,,,0xFFFFFFFF,,,256,,1,,686,{},{},{}
-18755,Feather_Beret_,Feather Beret,5,0,,600,,1,,1,0xFFFFFFFF,,,256,,1,,224,{},{},{}
-19585,C_Feather_Beret,Costume Feather Beret,5,0,,0,,,,,0xFFFFFFFF,,,,,1,,224,{},{},{}
-19619,C_Corsair,Costume Corsair,5,0,,0,,,,,0xFFFFFFFF,,,,,,,105,{ bonus bVit,1; },{},{}
+13066,P_Dagger3,Eden Dagger III,4,0,,0,165,,1,,0xFFFFFFFF,7,2,2,3,60,,,{},{},{}
+13067,Caress,Keris,4,20,,700,107,,1,1,0xFFFFFFFF,7,2,2,3,30,,,{ bonus2 bHPDrainRate,20,10; },{},{}
+13076,Raksasa_Dagger,Nachal Sword,4,40000,,600,120,,1,1,0xFFFFFFFF,7,2,2,3,99,,,{ bonus bInt,3; },{},{}
+13114,P_Revolver3,Eden Revolver III,4,0,,0,76,,7,,0xFFFFFFFF,7,2,34,3,60,,,{ bonus bHit,-5; },{},{}
+13313,Huuma_Swirling_Petal,Flower Huuma Shuriken,4,100000,,1500,150,,1,2,0xFFFFFFFF,7,2,34,3,99,,,{},{},{}
+15031,Para_Team_Armor,Paradise Uniform IV,5,0,,0,,70,,,0xFFFFFFFF,7,2,16,,60,,,{ bonus bMdef,5; bonus bMaxHP,500; bonus bMaxSP,50; bonus bStr,1; bonus bInt,1; bonus bDex,1; },{},{}
+15054,Ninja_Scale_Armor,Ninja Scale Armor,5,10000,,1800,,90,,1,0xFFFFFFFF,7,2,16,,99,,,{ bonus bMaxHPrate,15; bonus bMaxSPrate,-30; },{},{}
+15055,Tenebris_Latitantes,Tenebris Latitantes,5,10000,,1500,,60,,1,0xFFFFFFFF,7,2,16,,99,,,{},{},{}
+15056,Special_Ninja_Suit_,Special Ninja Suit,5,10000,,1200,,70,,1,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
+18106,P_Bow3,Eden Bow III,4,0,,0,140,,5,,0xFFFFFFFF,7,2,34,3,60,,,{},{},{}
+18514,Para_Team_Hat2,Eden Team Hat II,5,0,,0,,5,,1,0xFFFFFFFF,7,2,256,,60,,682,{},{},{}
+18520,Jaty_C,Jaty Crown,5,20,,100,,1,,,0xFFFFFFFF,7,2,256,,1,,686,{},{},{}
+18755,Feather_Beret_,Feather Beret,5,0,,600,,1,,1,0xFFFFFFFF,7,2,256,,1,,224,{},{},{}
+19585,C_Feather_Beret,Costume Feather Beret,5,0,,0,,,,,0xFFFFFFFF,7,2,,,1,,224,{},{},{}
+19619,C_Corsair,Costume Corsair,5,0,,0,,,,,0xFFFFFFFF,7,2,,,,,105,{ bonus bVit,1; },{},{}
 22508,Para_Team_Mark_,Eden Group Mark,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 22980,InfinityD_ReturnScroll,Return of Infinite Dungeon,2,0,,10,,,,,0xFFFFFFFF,,,,,,,,{ warp "cmd_fild07",83,270; },{},{}
-26101,P_Foxtail3,Eden Group Foxtail Staff III,4,20,,0,150,,1,,0xFFFFFFFF,,,2,3,60,,,{ bonus bDex,5; bonus bInt,5; bonus bLongAtkRate,7; },{},{}
+26101,P_Foxtail3,Eden Group Foxtail Staff III,4,20,,0,150,,1,,0xFFFFFFFF,7,2,2,3,60,,,{ bonus bDex,5; bonus bInt,5; bonus bLongAtkRate,7; },{},{}
 // ===== end renewal script-items =====
 
 // Cards for in-game mobs that had none (dumps/forge/fill-mob-drops.py)
