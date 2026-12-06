@@ -137,6 +137,21 @@ MANUAL = {
     'ANGERNINETAIL_CARD': 'bonus bCritAtkRate,10; bonus bCritical,(getrefine()>=10?15:5);',
     'LIVINGDEAD_CARD': 'bonus bBaseAtk,20; bonus bUnbreakableWeapon,0; bonus bUnbreakableArmor,0;',
     'ENGKANTO_CARD': 'bonus2 bAddEle,Ele_Poison,30; bonus2 bMagicAddEle,Ele_Poison,30; bonus2 bIgnoreDefRate,RC_Plant,30;',
+    # need bMatk / bMagicAtkEle (src: SP_MATK, SP_MAGIC_ATK_ELE, 2047-2048)
+    'SCARABA_CARD': 'bonus bMatk,20; bonus bMaxSPrate,-1;',
+    'TIKBALANG_CARD': 'bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Wind,(getrefine()>=9?10:5);',
+    'ANTIQUEBOOK_CARD': 'bonus bMatk,5*(readparam(bInt)/10);',
+    'LICHTERNB_CARD': 'bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Water,(getrefine()>=9?10:5);',
+    'LICHTERNY_CARD': 'bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Ghost,(getrefine()>=9?10:5);',
+    'LICHTERNR_CARD': 'bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Fire,(getrefine()>=9?10:5);',
+    'LICHTERNG_CARD': 'bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Earth,(getrefine()>=9?10:5);',
+    'MAVKA_CARD': 'bonus2 bMagicAtkEle,Ele_Fire,20; bonus2 bMagicAtkEle,Ele_Earth,20;',
+    'HEADLESS_MULE_CARD': 'bonus2 bMagicAtkEle,Ele_Water,20; bonus2 bMagicAtkEle,Ele_Holy,20;',
+    'BITTERBONGUN_CARD': 'bonus bBaseAtk,20; bonus bMatk,20;',
+    'BITTERMUNAK_CARD': 'bonus bBaseAtk,15; bonus bMatk,15;',
+    'BITTERSOHEE_CARD': 'bonus bMatk,10; if (getrefine()>=10) bonus bMatkRate,2;',
+    'SWEETNIGHTM_CARD': 'bonus bMatk,20; bonus bNoCastCancel,0;',
+    'FAITHFULMANAGER_CARD': 'bonus bBaseAtk,5; bonus bMatk,5; if (getiteminfo(getequipid(EQI_HAND_R),11)==15) { if (getrefine()>=10) { bonus bBaseAtk,20; bonus bMatk,20; } if (getrefine()>=14) { bonus bBaseAtk,20; bonus bMatk,20; } }',
 }
 
 # ---- what is in the game ----------------------------------------------------------

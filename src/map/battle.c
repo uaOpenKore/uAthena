@@ -2558,6 +2558,8 @@ struct Damage battle_calc_magic_attack(
 				cardfix=cardfix*(100+sd->magic_addele[tstatus->def_ele])/100;
 			cardfix=cardfix*(100+sd->magic_addsize[tstatus->size])/100;
 			cardfix=cardfix*(100+sd->magic_addrace[is_boss(target)?RC_BOSS:RC_NONBOSS])/100;
+			if (s_ele >= 0 && s_ele < ELE_MAX)	// bonus2 bMagicAtkEle: by the skill's own element
+				cardfix=cardfix*(100+sd->magic_atk_ele[s_ele])/100;
 			for(i=0;i<sd->add_mdmg_count;i++) {
 				if(sd->add_mdmg[i].class_ == t_class) {
 					cardfix=cardfix*(100+sd->add_mdmg[i].rate)/100;

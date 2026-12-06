@@ -2406,6 +2406,10 @@ int pc_bonus(struct map_session_data *sd,int type,int val)
 		if(sd->state.lr_flag != 2)
 			sd->matk_rate += val;
 		break;
+	case SP_MATK:	// bonus bMatk,n -- flat MATK
+		if(sd->state.lr_flag != 2)
+			sd->matk_add += val;
+		break;
 	case SP_IGNORE_DEF_ELE:
 		if(val >= ELE_MAX) {
 			if(battle_config.error_log)
@@ -2834,6 +2838,14 @@ int pc_bonus2(struct map_session_data *sd,int type,int type2,int val)
 		}
 		if(sd->state.lr_flag != 2)
 			sd->magic_addele[type2]+=val;
+		break;
+	case SP_MAGIC_ATK_ELE:	// bonus2 bMagicAtkEle,e,n -- magic damage +n% when the skill's element is e
+		if(type2 < 0 || type2 >= ELE_MAX) {
+			ShowError("pc_bonus2: SP_MAGIC_ATK_ELE: Invalid element %d\n", type2);
+			break;
+		}
+		if(sd->state.lr_flag != 2)
+			sd->magic_atk_ele[type2]+=val;
 		break;
 	case SP_MAGIC_ADDRACE:
 		if(sd->state.lr_flag != 2)
