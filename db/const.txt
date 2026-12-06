@@ -368,13 +368,13 @@ bIgnoreDefRate	1087
 bHealPower	1088
 bSkillHeal2	1089
 bHealpower2	1090
-bMagicHPGainValue	2042
-bMagicSPGainValue	2043
-bAddClassDropItem	2044
-bAutoSpellOnSkill	2045
-bAddEffOnSkill	2046
-bMatk	2047
-bMagicAtkEle	2048
+bMagicHPGainValue	2043
+bMagicSPGainValue	2044
+bAddClassDropItem	2045
+bAutoSpellOnSkill	2046
+bAddEffOnSkill	2047
+bMatk	2048
+bMagicAtkEle	2049
 
 bRestartFullRecover	2000
 bNoCastCancel	2001

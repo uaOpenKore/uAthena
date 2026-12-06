@@ -1845,6 +1845,24 @@ static void read_constdb(void)
 		}
 	}
 	fclose(fp);
+
+	// const.txt and the SP_ enum (map.h) are kept in step by hand; 2042-2046 drifted one off for
+	// months (every backported bonus ran its neighbour's handler). Check the uAthena-local tail.
+	{
+		static const struct { const char* name; int sp; } bonus_check[] = {
+			{"bAddSkillBlow",SP_ADD_SKILL_BLOW}, {"bSPVanishRate",SP_SP_VANISH_RATE},
+			{"bMagicHPGainValue",SP_MAGIC_HP_GAIN_VALUE}, {"bMagicSPGainValue",SP_MAGIC_SP_GAIN_VALUE},
+			{"bAddClassDropItem",SP_ADDCLASSDROPITEM}, {"bAutoSpellOnSkill",SP_AUTOSPELL_ONSKILL},
+			{"bAddEffOnSkill",SP_ADDEFF_ONSKILL}, {"bMatk",SP_MATK}, {"bMagicAtkEle",SP_MAGIC_ATK_ELE},
+		};
+		int i;
+		for( i = 0; i < (int)ARRAYLENGTH(bonus_check); i++ ) {
+			int id = search_str(bonus_check[i].name);
+			if( id < 0 || str_data[id].type != C_INT || str_data[id].val != bonus_check[i].sp )
+				ShowError("const.txt: %s is %d, the server expects %d (map.h SP_ enum) -- items using it run the wrong bonus.\n",
+					bonus_check[i].name, id < 0 ? -1 : str_data[id].val, bonus_check[i].sp);
+		}
+	}
 }
 
 /*==========================================
