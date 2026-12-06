@@ -270,3 +270,7 @@
 //12932,91,100	// Pet_Egg_Scroll
 //12933,91,100	// Pet_Egg_Scroll
 //12934,91,100	// Pet_Egg_Scroll
+
+// Eden Group Mark: membership = the mark in the inventory; keep it there (S. 06.12)
+6219,123,100	// Para_Team_Mark
+22508,123,100	// Para_Team_Mark_
