@@ -31,24 +31,8 @@ moc_para01,36,38,3	script	Mission [11 - 25]#Tuto	4_BOARD3,{
 	}
 	for (set .@i,11124; .@i < 11134; set .@i,.@i+1 )
 		if (checkquest(.@i,PLAYTIME) == 2) erasequest .@i;
-	for (set .@i,11114; .@i < 11124; set .@i,.@i+1 ) {
-		set .@j, checkquest(.@i,HUNTING);
-		if (.@j == 2) {
-			mes " - You must collect your - ";
-			mes " - reward before starting - ";
-			mes " - a new mission. - ";
-			mes " ";
-			mes " - Manager : Spike - ";
-			close;
-		}
-		else if (.@j >= 0) {
-			mes " - You can only request - ";
-			mes " - one mission at a time. - ";
-			mes " ";
-			mes " - Manager : Spike - ";
-			close;
-		}
-	}
+	// uaRO (S. 06.12): several missions at once -- no "one mission at a time" lock; L_Quest refuses
+	// only the mission that is already taken.
 	if (BaseLevel < 11) {
 		mes " - There are no tasks - ";
 		mes " - open for you right now. - ";
@@ -83,6 +67,13 @@ moc_para01,36,38,3	script	Mission [11 - 25]#Tuto	4_BOARD3,{
 	}
 
 L_Quest:
+	if (checkquest(getarg(0)) > -1) {
+		mes " - You are already doing - ";
+		mes " - the ^4d4dff"+ getarg(1) +"^000000 mission. - ";
+		mes " ";
+		mes " - Manager : Spike - ";
+		close;
+	}
 	set .@quest_status, checkquest(getarg(0)+10,PLAYTIME);
 	if (.@quest_status == 0 || .@quest_status == 1) {
 		mes " - Mission ^4d4dff"+ getarg(1) +"^000000 - ";
@@ -125,12 +116,14 @@ moc_para01,32,30,6	script	Spike	4_F_CHILD,{
 				case 11123: callsub L_Quest,.@i,"Collect Poison Spores",6000,7033,5;
 			}
 		}
-		else if (.@j >= 0) {
-			mes "[Spike]";
-			mes "You haven't finished your mission yet.";
-			mes "Keep up the good work. You are almost done.";
-			close;
-		}
+		else if (.@j >= 0)
+			set .@busy,1;	// in progress: look on, a finished one may follow (several missions at once)
+	}
+	if (.@busy) {
+		mes "[Spike]";
+		mes "You haven't finished your mission yet.";
+		mes "Keep up the good work. You are almost done.";
+		close;
 	}
 	mes "[Spike]";
 	mes "Are you looking for a job?";
