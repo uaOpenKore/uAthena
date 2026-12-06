@@ -5775,7 +5775,7 @@ int clif_item_identify_list(struct map_session_data *sd)
 		sd->menuskill_id = MC_IDENTIFY;
 		sd->menuskill_val = c;
 	}
-	return 0;
+	return c;	// the number of unidentified items listed (0 = nothing was sent)
 }
 
 /*==========================================
