@@ -131093,3 +131093,253 @@ Have a nice trip and come again.	Гарної подорожі, приходь ще.
 Free for the hero of our fleet!!	Для героя нашого флоту — безкоштовно!!
 No one objects to the hero of our fleet staying in Malangdo...	Ніхто не заперечує, щоб герой нашого флоту гостював на Malangdo...
 Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Хо~ Ти шукаєш дуже незвичайний головний убір, друже. У тебе чудовий смак.
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	Хо~ Ти шукаєш дуже цінну зброю, друже. У тебе чудовий смак.
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	Хо~ Ти шукаєш дуже рідкісний аксесуар, друже. У тебе чудовий смак.
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	Мені потрібні ^0000ff1000 ^000000Bloody Coins і ^0000ff+9 або вище Lush Rose^000000 для ^0000ffCeline's Ribbon^000000. Матеріалів вистачає?
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	Підготуй ^0000ff1000 ^000000Bloody Coins і один ^0000ff +9 або вище Lush Rose^000000 для ^0000ffCeline's Ribbon^000000. Не забудь!
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	Ти справді хочеш обміняти? ^ff0000Заточка, ефекти й карта предмета зникнуть, повернути їх не можна^000000. Подумай добре!
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	Мені потрібні ^0000ff2000 ^000000Bloody Coins і один ^0000ffGrand Cross (slot)^000000 для ^0000ffNoble Cross^000000. Матеріалів вистачає?
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	Підготуй ^0000ff 2000 ^000000Bloody Coins і один ^0000ff Grand Cross (slot)^000000 для ^0000ffNoble Cross^000000. Не забудь!
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	Мені потрібні ^0000ff1000 ^000000Bloody Coins і по одному ^0000ffHurt Mind, Kind Heart та Red Lantern ^000000для ^0000ffEvilspirit Gloves^000000. Матеріалів вистачає?
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	Підготуй ^0000ff1000 ^000000Bloody Coins і по одному ^0000ffHurt Mind, Kind Heart та Red Lantern ^000000для ^0000ffEvilspirit Gloves^000000. Не забудь!
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	Ти справді хочеш обміняти? ^ff0000Ефекти й карта предмета зникнуть, повернути їх не можна^000000. До того ж, якщо в тебе кілька однакових предметів, я не знаю, який буде обрано. Подумай про це.
+You blow hot and cold, this fickle friend.!	То гаряче, то холодне — мінливий ти друг!
+Wise! The third enchantment is too greedy.	Мудро! Третє зачарування — це вже жадібність.
+Strength	Сила
+Intelligence	Інтелект
+Agility	Спритність
+Dexterity	Влучність
+^999999Armor-[Not equipped]^000000	^999999Броня-[Не одягнено]^000000
+^999999Left Hand-[Not equipped]^000000	^999999Ліва рука-[Не одягнено]^000000
+^999999Right Hand-[Not equipped]^000000	^999999Права рука-[Не одягнено]^000000
+^999999Garment-[Not equipped]^000000	^999999Накидка-[Не одягнено]^000000
+^999999Accessory-[Not equipped]^000000	^999999Аксесуар-[Не одягнено]^000000
+^999999Helm-[Not equipped]^000000	^999999Шолом-[Не одягнено]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	Вселити силу '^F2766EWill of Warrior^000000'
+Not enough ^999999'Will of Warrior'^000000	Недостатньо ^999999'Will of Warrior'^000000
+Dwell the power of '^952420Thirst for Blood^000000'	Вселити силу '^952420Thirst for Blood^000000'
+Not enough ^999999'Thirst for Blood'^000000	Недостатньо ^999999'Thirst for Blood'^000000
+Consume the '^88C6F7Chill of the Dead^000000'	Використати '^88C6F7Chill of the Dead^000000'
+Not enough ^999999'Chill of the Dead'^000000	Недостатньо ^999999'Chill of the Dead'^000000
+^999999Not enough 'Chill of the Dead'^000000	^999999Недостатньо 'Chill of the Dead'^000000
+Remove the power of '^F2766EWill of Warrior^000000'	Прибрати силу '^F2766EWill of Warrior^000000'
+^999999There's no power to remove^000000	^999999Немає сили, яку можна прибрати^000000
+Remove the power of '^952420Thirst for Blood^000000'	Прибрати силу '^952420Thirst for Blood^000000'
+Upper Hat	Верхній головний убір
+Left hand	Ліва рука
+Right hand	Права рука
+Socket	Слот
+Alright, let's do it!	Гаразд, робімо!
+I got it. Just do it quickly!	Зрозумів. Тільки швидше!
+Explanation	Пояснення
+^ff3333Cannot exchange to higher level coin^000000	^ff3333Не можна обміняти на монету вищого рівня^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaaОбміняти на монету вищого рівня (недостатньо)^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333Не можна обміняти на монету нижчого рівня^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaaОбміняти на монету нижчого рівня (недостатньо)^000000
+High	Вищий
+Low	Нижчий
+No, I'll purchase with cans.	Ні, куплю за бляшанки.
+I don't want to purchase any.	Нічого не хочу купувати.
+(^2502FDAble to Replicate^000000)	(^2502FDМожна відтворити^000000)
+(^777777Insufficient ingredients^000000)	(^777777Не вистачає інгредієнтів^000000)
+Exchange my 17 Carat Diamond for zeny...	Обміняти мій 17 Carat Diamond на zeny...
+ATK Type	Тип ATK
+Critical Type	Тип крит
+Evasion Type	Тип ухилення
+Healer Type	Тип цілителя
+Spell Ability 1	Магічна здібність 1
+Assist Ability 1	Допоміжна здібність 1
+Assist Ability 2	Допоміжна здібність 2
+Range Type	Тип дальній
+Physical Type	Тип фізичний
+Spell Ability 2	Магічна здібність 2
+Petrify	Скам'яніння
+Frozen	Заморожування
+^0000ffNext^000000	^0000ffДалі^000000
+I want arrows	Я хочу стріли
+[Shield] [Armor] [Garment]	[Щит] [Броня] [Накидка]
+[Helmet] [Accessory] [Shoes]	[Шолом] [Аксесуар] [Взуття]
+[Sword] [Spear] [Axe] [Katar]	[Меч] [Спис] [Сокира] [Катар]
+[Mace] [Staff] [Fist] [Book]	[Булава] [Посох] [Кастет] [Книга]
+[Bow] [Gun] [Musical Instrument] [Whip]	[Лук] [Вогнепальна] [Музичний інструмент] [Батіг]
+Head upper	Голова верх
+Accessory 1	Аксесуар 1
+Accessory 2	Аксесуар 2
+Head middle	Голова середина
+Head lower	Голова низ
+- [Empty]	- [Порожньо]
+Shadow	Тінь
+Ghost	Привид
+Medium	Середній
+Small	Малий
+Big	Великий
+Formless	Безформний
+Animal	Тварина
+Plant	Рослина
+Insect	Комаха
+Fish	Риба
+Demon	Демон
+Demihuman	Напівлюдина
+Angel	Ангел
+Dragon	Дракон
+Stat	Характеристики
+Skill	Навички
+Grade	Ранг
+Default	За замовчуванням
+Entrance to Mora	Вхід у Mora
+Near Eclage	Біля Eclage
+Near Splendide	Біля Splendide
+Midgard Allied Forces Post	Пост союзних сил Midgard
+Manuk Field	Поле Manuk
+Near El Dicastes	Біля El Dicastes
+Increases damage of Rampage Blaster by 15%.	Збільшує шкоду Rampage Blaster на 15%.
+Increases damage of Arrow Storm by 10%.	Збільшує шкоду Arrow Storm на 10%.
+Increases damage of Psychic Wave by 10%.	Збільшує шкоду Psychic Wave на 10%.
+Increases damage of Dragon Breath - Water by 10%.	Збільшує шкоду Dragon Breath - Water на 10%.
+Increases damage of Cart Cannon by 10%.	Збільшує шкоду Cart Cannon на 10%.
+Increases damage of Crimson Rock by 10%.	Збільшує шкоду Crimson Rock на 10%.
+Increases damage of Triangle Shot by 15%.	Збільшує шкоду Triangle Shot на 15%.
+Increases damage of Axe Tornado by 15%.	Збільшує шкоду Axe Tornado на 15%.
+Increases damage of Severe Rainstorm by 15%.	Збільшує шкоду Severe Rainstorm на 15%.
+Increases damage of Adoramus by 15%.	Збільшує шкоду Adoramus на 15%.
+Increases damage of Banishing Point by 15%.	Збільшує шкоду Banishing Point на 15%.
+Increases damage of Rolling Cutter by 15%.	Збільшує шкоду Rolling Cutter на 15%.
+Increases damage of Knuckle Arrow by 15%.	Збільшує шкоду Knuckle Arrow на 15%.
+Increases damage of Diamond Dust by 15%.	Збільшує шкоду Diamond Dust на 15%.
+Increases damage of Fatal Menace by 15%.	Збільшує шкоду Fatal Menace на 15%.
+Increases damage of Eswhoo by 20%.	Збільшує шкоду Eswhoo на 20%.
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Збільшує шкоду Falling Star, Solar Burst and Full Moon Kick на 20%.
+Increases damage of Swirling Petal by 25%.	Збільшує шкоду Swirling Petal на 25%.
+Increases damage of Flaming Petals by 20%.	Збільшує шкоду Flaming Petals на 20%.
+Increases damage of Hammer of God and Round Trip by 20%.	Збільшує шкоду Hammer of God and Round Trip на 20%.
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Збільшує шкоду Picky Peck and Catnip Meteor на 20%.
+Increases damage of Aimed Bolt by 15%.	Збільшує шкоду Aimed Bolt на 15%.
+Increases damage of Arms Cannon by 15%.	Збільшує шкоду Arms Cannon на 15%.
+Increases damage of Judex by 15%.	Збільшує шкоду Judex на 15%.
+Increases damage of Comet by 15%.	Збільшує шкоду Comet на 15%.
+Increases damage of Ray of Genesis by 15%.	Збільшує шкоду Ray of Genesis на 15%.
+Increases damage of Ignition Break by 15%.	Збільшує шкоду Ignition Break на 15%.
+Increases damage of Crazy Weed by 20%.	Збільшує шкоду Crazy Weed на 20%.
+Increases damage of Reverberation by 15%.	Збільшує шкоду Reverberation на 15%.
+1% chance to absorb 1% physical damage into HP.	1% шанс перетворити 1% фізичної шкоди на HP.
+1% chance to absorb 1% physical damage into SP.	1% шанс перетворити 1% фізичної шкоди на SP.
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	Зменшує фіксований час касту всіх навичок на 0.5 сек.
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	Зменшує фіксований час касту всіх навичок на 0.3 сек.
+Enables the use of Level 3 Double Attack.	Дає змогу використовувати Double Attack 3 рівня.
+Increases Critical Damage by 20%.	Збільшує критичну шкоду на 20%.
+Decreases Variable Casting Time by 10%.	Зменшує змінний час касту на 10%.
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	Збільшує критичну шкоду на 15%. Дає Double Attack 3 рівня, якщо вивчено Katar Mastery 10 рівня
+Magic Card Album! Whoaaa!	Чарівний альбом карт! Ого-го!
+Is this some kind of fraud? Huh?	Це якесь шахрайство? Га?
+Is this some kind of fraud?	Це якесь шахрайство?
+Brush.	Щітка.
+I caught a lot of strange fishes!	Я впіймав багато дивної риби!
+I met an Admiral Tomas...	Я зустрів адмірала Tomas...
+You've delivered the message, so let's get away.	Ти передав повідомлення, тож тікаймо.
+You didn't deliver the right message, but let's still get away.	Ти передав не те повідомлення, але все одно тікаймо.
+Last	Останній
+Hmm, we are even. Let's play again.	Хм, нічия. Зіграймо ще.
+I lost!	Я програв!
+So I win!!	Отже, я переміг!!
+Hmm, we are even. Let's play again meow.	Хм, нічия. Зіграймо ще, няв.
+I lost meow!	Я програв, няв!
+So I win meow!!	Отже, я переміг, няв!!
+You waved the flag	Ти махнув прапорцем
+You didn't wave the flag	Ти не махнув прапорцем
+Not enough Flag Points, could not wave	Недостатньо очок прапорця, махнути не вдалося
+Didn't wave	Не махнув
+Did wave	Махнув
+Enchant Archangel Wing	Зачарувати Archangel Wing
+^999999You do not have enough zeny!^000000	^999999У тебе недостатньо zeny!^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999На тобі немає Archangel Wing!^000000
+Oh, you completed all your requests. Confirmation complete.	О, ти виконав усі доручення. Перевірку завершено.
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	Готово. До завтра нових доручень не буде, може, відпочинеш у знаменитому пабі?
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	Перевірку кількості завершено. А-а, збираєшся відпочити? Тоді зазирни до знаменитого пабу Столиці. Щоправда, смачної їжі там немає....
+Well received. One less thing to worry about now.	Отримано. Тепер на одну турботу менше.
+Vermillion on the Beach.	Vermillion on the Beach.
+The Knits at the square are interested in Ahat.	Knit на площі цікавляться Ahat.
+I heard from Pioms that most of the Saphas are interested in the minister.	Pioms казав, що більшість Sapha цікавляться міністром.
+Galtens are interested in the Cat Merchant for their cat ears.	Galten цікавляться Котячим торговцем через його котячі вуха.
+Rock Pile	Купа каміння
+Dirt Pile	Купа землі
+Split Earth	Тріщина в землі
+Try to knock down the rock pile.	Спробувати розвалити купу каміння.
+Study the pile closely.	Уважно роздивитися купу.
+Stomp on it with your feet.	Потоптати ногами.
+Poke around in the dirt pile.	Покопирсатися в купі землі.
+Bare handed	Голіруч
+Midsection punch	Удар у корпус
+Headbutt	Удар головою
+Wiggle wiggle	Вихилясь-вихилясь
+Screw punch	Гвинтовий удар
+Mumble muble	Бурмоче-бурмоче
+Fruit-Carrying Insects	Комахи-носії фруктів
+Flowery Hunters	Квіткові мисливці
+Small but Ferocious...	Малі, але люті...
+An Unknown Grudge	Невідома образа
+Blondie Ann	Білявка Ann
+Material for the Preservative	Матеріал для консерванту
+A Symbol of Resistance	Символ опору
+Material for First Aid Kits	Матеріал для аптечок
+Symbols of Courage	Символи мужності
+Good for Stamina...	Корисно для витривалості...
+The Latest Trend in Talismans	Найновіша мода на талісмани
+Keep Your Valuables Safe	Бережи свої цінності
+Material for Knee Protectors	Матеріал для наколінників
+Poison for Poison...	Отрута проти отрути...
+Don't Slip and Fall	Не посковзнися
+As you shake the palm tree...	Ти трусиш пальму...
+As you give the palm tree a quick kick to its proverbial shin...	Ти швидко копаєш пальму по її «гомілці»...
+I asked you to get 20 Iron Ore, and 10 Iron.	Я просив принести 20 Iron Ore і 10 Iron.
+I asked you to get 20 Used Iron Plate.	Я просив принести 20 Used Iron Plate.
+Ok, you've chosen to raise physical attack.	Гаразд, ти обрав підвищити фізичну атаку.
+Ok, you've chosen to raise magical attack.	Гаразд, ти обрав підвищити магічну атаку.
+Brute	Звір
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	Бойовий дух: випадково 3~5 (ATK+HIT).
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	Магія: випадково 4~6 (MATK + зменшення змінного часу касту).
+Archery stats will be given randomly by 1~3 (Range atack rate).	Стрільба: випадково 1~3 (шкода дальніх атак).
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	Крит: випадково 1~4 (критична шкода + CRI).
+MHP stats will be given randomly by 1~3 (Increase MHP %).	MHP: випадково 1~3 (MHP %).
+SP stats will be given randomly by 25~75.	SP: випадково 25~75.
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	Затримка атаки: випадково 1~3 (зменшення затримки атаки %).
+STR stats will be given randomly by 3~5.	STR: випадково 3~5.
+AGI stats will be given randomly by 2~4.	AGI: випадково 2~4.
+VIT stats will be given randomly by 3~5.	VIT: випадково 3~5.
+INT stats will be given randomly by 3~5.	INT: випадково 3~5.
+DEX stats will be given randomly by 3~5.	DEX: випадково 3~5.
+LUK stats will be given randomly by 3~5.	LUK: випадково 3~5.
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Жителі Morocc стурбовані тим, що в Sphinx Dungeon дедалі більше монстрів.
+- Meidi from Morocc -	- Meidi з Morocc -
+I am very afraid that the monsters from Glast Heim will attack us.	Я дуже боюся, що монстри з Glast Heim нападуть на нас.
+- Ancellia from Geffen -	- Ancellia з Geffen -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	Тим, хто, як я, не вміє битися, через велику кількість монстрів подорожувати набагато важче.
+- Jeanbai, traveler -	- Jeanbai, мандрівник -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	Я любив слухати солодку мелодію годинникової вежі Al De Baran, але тепер через шум монстрів нічого не чути.
+- Rizingsetter, President of the Love Clock community -	- Rizingsetter, голова спільноти Love Clock -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	Я хочу вирушити в пригоду, але в мене стільки справ. Якщо не можу я, то й інші не зможуть!
+- Funfy, who wants to go on an adventure -	- Funfy, яка мріє про пригоди -
+Give me strength!	Дай мені сили!
+Isn't there anything good?	Немає нічого хорошого?
+How do I take skills and stats?	Як брати навички й характеристики?
+Tell me how to operate.	Розкажи, як керувати.
+Anything good?	Щось хороше є?
+Check Ingredients.	Перевірити інгредієнти.
+Check Stats.	Перевірити характеристики.
+Sir Siracuse sent me to you.	Сер Siracuse послав мене до вас.
+I want to try again!	Хочу спробувати ще раз!
+Hello! I'm researching this world and looking for ingredients.	Привіт! Я досліджую цей світ і шукаю інгредієнти.
+I haven't thought of a new task. Come back next hour!	Я ще не придумав нового завдання. Приходь наступної години!
+Great! This is exactly what I need. Here is your coin.	Чудово! Саме те, що треба. Ось твоя монета.
+Hmm, it seems you don't have enough. Back to searching!	Хм, здається, тобі не вистачає. Повертайся до пошуків!
+I can't find it (3h penalty)	Не можу знайти (штраф 3 год)
+Still searching	Ще шукаю
+I'll help	Я допоможу
+I have everything, let's craft the wings!	У мене все є, робімо крила!
+Nothing, I'm still collecting	Нічого, я ще збираю
+Hand in feathers	Здати пір'я
+Nothing, just passing by	Нічого, просто проходжу повз
+Change Lord Kaho's Horns to Helm of Sun God	Змінити Lord Kaho's Horns на Helm of Sun God
+Exchange a set of wings and ears for a hat	Обміняти набір крил і вух на капелюх
+Nothing needed	Нічого не треба
+Change appearance	Змінити вигляд
+Exchange set	Обміняти набір

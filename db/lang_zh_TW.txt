@@ -127149,3 +127149,253 @@ Have a nice trip and come again.	祝你旅途愉快，歡迎再來。
 Free for the hero of our fleet!!	我們船隊的英雄免費！！
 No one objects to the hero of our fleet staying in Malangdo...	沒有人會反對我們船隊的英雄待在Malangdo…
 Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	喔～朋友，你在找非常獨特的頭飾呢。真有眼光。
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	喔～朋友，你在找非常珍貴的武器呢。真有眼光。
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	喔～朋友，你在找非常稀有的飾品呢。真有眼光。
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	需要^0000ff1000 ^000000Bloody Coins和^0000ff+9以上的Lush Rose^000000來換^0000ffCeline's Ribbon^000000。材料夠嗎？
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	請準備^0000ff1000 ^000000Bloody Coins和一個^0000ff +9以上的Lush Rose^000000來換^0000ffCeline's Ribbon^000000。別忘了！
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	真的要交換嗎？^ff0000物品的精煉值、效果和卡片都會消失，且無法退還^000000。請三思！
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	需要^0000ff2000 ^000000Bloody Coins和一個^0000ffGrand Cross (slot)^000000來換^0000ffNoble Cross^000000。材料夠嗎？
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	請準備^0000ff 2000 ^000000Bloody Coins和一個^0000ff Grand Cross (slot)^000000來換^0000ffNoble Cross^000000。別忘了！
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	需要^0000ff1000 ^000000Bloody Coins，以及^0000ffHurt Mind、Kind Heart、Red Lantern ^000000各一個來換^0000ffEvilspirit Gloves^000000。材料夠嗎？
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	請準備^0000ff1000 ^000000Bloody Coins，以及^0000ffHurt Mind、Kind Heart、Red Lantern ^000000各一個來換^0000ffEvilspirit Gloves^000000。別忘了！
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	真的要交換嗎？^ff0000物品的效果和卡片都會消失，且無法退還^000000。而且如果你有好幾個相同的物品，我也不知道會選到哪一個。請想清楚。
+You blow hot and cold, this fickle friend.!	你真是反覆無常的朋友！
+Wise! The third enchantment is too greedy.	明智！第三次附魔太貪心了。
+Strength	力量
+Intelligence	智力
+Agility	敏捷
+Dexterity	靈巧
+^999999Armor-[Not equipped]^000000	^999999鎧甲-[未裝備]^000000
+^999999Left Hand-[Not equipped]^000000	^999999左手-[未裝備]^000000
+^999999Right Hand-[Not equipped]^000000	^999999右手-[未裝備]^000000
+^999999Garment-[Not equipped]^000000	^999999披肩-[未裝備]^000000
+^999999Accessory-[Not equipped]^000000	^999999飾品-[未裝備]^000000
+^999999Helm-[Not equipped]^000000	^999999頭盔-[未裝備]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	注入'^F2766EWill of Warrior^000000'之力
+Not enough ^999999'Will of Warrior'^000000	^999999'Will of Warrior'^000000不足
+Dwell the power of '^952420Thirst for Blood^000000'	注入'^952420Thirst for Blood^000000'之力
+Not enough ^999999'Thirst for Blood'^000000	^999999'Thirst for Blood'^000000不足
+Consume the '^88C6F7Chill of the Dead^000000'	消耗'^88C6F7Chill of the Dead^000000'
+Not enough ^999999'Chill of the Dead'^000000	^999999'Chill of the Dead'^000000不足
+^999999Not enough 'Chill of the Dead'^000000	^999999'Chill of the Dead'不足^000000
+Remove the power of '^F2766EWill of Warrior^000000'	移除'^F2766EWill of Warrior^000000'之力
+^999999There's no power to remove^000000	^999999沒有可移除的力量^000000
+Remove the power of '^952420Thirst for Blood^000000'	移除'^952420Thirst for Blood^000000'之力
+Upper Hat	頭上
+Left hand	左手
+Right hand	右手
+Socket	插槽
+Alright, let's do it!	好，來吧！
+I got it. Just do it quickly!	知道了，快點做吧！
+Explanation	說明
+^ff3333Cannot exchange to higher level coin^000000	^ff3333無法兌換成高級硬幣^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaa兌換成高級硬幣（不足）^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333無法兌換成低級硬幣^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaa兌換成低級硬幣（不足）^000000
+High	高級
+Low	低級
+No, I'll purchase with cans.	不，我用罐頭買。
+I don't want to purchase any.	我什麼都不想買。
+(^2502FDAble to Replicate^000000)	(^2502FD可複製^000000)
+(^777777Insufficient ingredients^000000)	(^777777材料不足^000000)
+Exchange my 17 Carat Diamond for zeny...	把我的17 Carat Diamond換成zeny…
+ATK Type	ATK型
+Critical Type	暴擊型
+Evasion Type	迴避型
+Healer Type	治療型
+Spell Ability 1	魔法能力1
+Assist Ability 1	輔助能力1
+Assist Ability 2	輔助能力2
+Range Type	遠程型
+Physical Type	物理型
+Spell Ability 2	魔法能力2
+Petrify	石化
+Frozen	冰凍
+^0000ffNext^000000	^0000ff下一步^000000
+I want arrows	我想要箭
+[Shield] [Armor] [Garment]	[盾牌] [鎧甲] [披肩]
+[Helmet] [Accessory] [Shoes]	[頭盔] [飾品] [鞋子]
+[Sword] [Spear] [Axe] [Katar]	[劍] [長矛] [斧] [拳刃]
+[Mace] [Staff] [Fist] [Book]	[鈍器] [法杖] [拳套] [書]
+[Bow] [Gun] [Musical Instrument] [Whip]	[弓] [槍械] [樂器] [鞭子]
+Head upper	頭上
+Accessory 1	飾品1
+Accessory 2	飾品2
+Head middle	頭中
+Head lower	頭下
+- [Empty]	- [空]
+Shadow	暗
+Ghost	念
+Medium	中型
+Small	小型
+Big	大型
+Formless	無形
+Animal	動物
+Plant	植物
+Insect	昆蟲
+Fish	魚貝
+Demon	惡魔
+Demihuman	人形
+Angel	天使
+Dragon	龍
+Stat	屬性
+Skill	技能
+Grade	等級
+Default	預設
+Entrance to Mora	Mora入口
+Near Eclage	Eclage附近
+Near Splendide	Splendide附近
+Midgard Allied Forces Post	Midgard聯軍駐地
+Manuk Field	Manuk平原
+Near El Dicastes	El Dicastes附近
+Increases damage of Rampage Blaster by 15%.	Rampage Blaster的傷害增加15%。
+Increases damage of Arrow Storm by 10%.	Arrow Storm的傷害增加10%。
+Increases damage of Psychic Wave by 10%.	Psychic Wave的傷害增加10%。
+Increases damage of Dragon Breath - Water by 10%.	Dragon Breath - Water的傷害增加10%。
+Increases damage of Cart Cannon by 10%.	Cart Cannon的傷害增加10%。
+Increases damage of Crimson Rock by 10%.	Crimson Rock的傷害增加10%。
+Increases damage of Triangle Shot by 15%.	Triangle Shot的傷害增加15%。
+Increases damage of Axe Tornado by 15%.	Axe Tornado的傷害增加15%。
+Increases damage of Severe Rainstorm by 15%.	Severe Rainstorm的傷害增加15%。
+Increases damage of Adoramus by 15%.	Adoramus的傷害增加15%。
+Increases damage of Banishing Point by 15%.	Banishing Point的傷害增加15%。
+Increases damage of Rolling Cutter by 15%.	Rolling Cutter的傷害增加15%。
+Increases damage of Knuckle Arrow by 15%.	Knuckle Arrow的傷害增加15%。
+Increases damage of Diamond Dust by 15%.	Diamond Dust的傷害增加15%。
+Increases damage of Fatal Menace by 15%.	Fatal Menace的傷害增加15%。
+Increases damage of Eswhoo by 20%.	Eswhoo的傷害增加20%。
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Falling Star, Solar Burst and Full Moon Kick的傷害增加20%。
+Increases damage of Swirling Petal by 25%.	Swirling Petal的傷害增加25%。
+Increases damage of Flaming Petals by 20%.	Flaming Petals的傷害增加20%。
+Increases damage of Hammer of God and Round Trip by 20%.	Hammer of God and Round Trip的傷害增加20%。
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Picky Peck and Catnip Meteor的傷害增加20%。
+Increases damage of Aimed Bolt by 15%.	Aimed Bolt的傷害增加15%。
+Increases damage of Arms Cannon by 15%.	Arms Cannon的傷害增加15%。
+Increases damage of Judex by 15%.	Judex的傷害增加15%。
+Increases damage of Comet by 15%.	Comet的傷害增加15%。
+Increases damage of Ray of Genesis by 15%.	Ray of Genesis的傷害增加15%。
+Increases damage of Ignition Break by 15%.	Ignition Break的傷害增加15%。
+Increases damage of Crazy Weed by 20%.	Crazy Weed的傷害增加20%。
+Increases damage of Reverberation by 15%.	Reverberation的傷害增加15%。
+1% chance to absorb 1% physical damage into HP.	1%機率將1%物理傷害吸收為HP。
+1% chance to absorb 1% physical damage into SP.	1%機率將1%物理傷害吸收為SP。
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	所有技能的固定詠唱時間減少0.5秒。
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	所有技能的固定詠唱時間減少0.3秒。
+Enables the use of Level 3 Double Attack.	可使用Lv3的Double Attack。
+Increases Critical Damage by 20%.	暴擊傷害增加20%。
+Decreases Variable Casting Time by 10%.	變動詠唱時間減少10%。
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	暴擊傷害增加15%。若已學會Katar Mastery Lv10，可使用Lv3的Double Attack
+Magic Card Album! Whoaaa!	魔法卡片相簿！哇啊啊！
+Is this some kind of fraud? Huh?	這是詐騙嗎？蛤？
+Is this some kind of fraud?	這是詐騙嗎？
+Brush.	刷子。
+I caught a lot of strange fishes!	我抓到了好多奇怪的魚！
+I met an Admiral Tomas...	我遇到了Tomas提督…
+You've delivered the message, so let's get away.	你已經傳達了訊息，我們快溜吧。
+You didn't deliver the right message, but let's still get away.	你傳達的訊息不對，不過我們還是先溜吧。
+Last	最後
+Hmm, we are even. Let's play again.	嗯，平手。再來一局吧。
+I lost!	我輸了！
+So I win!!	所以我贏了！！
+Hmm, we are even. Let's play again meow.	嗯，平手喵。再來一局吧喵。
+I lost meow!	我輸了喵！
+So I win meow!!	所以我贏了喵！！
+You waved the flag	你揮了旗子
+You didn't wave the flag	你沒有揮旗子
+Not enough Flag Points, could not wave	旗子點數不足，無法揮旗
+Didn't wave	沒揮
+Did wave	揮了
+Enchant Archangel Wing	附魔Archangel Wing
+^999999You do not have enough zeny!^000000	^999999你的zeny不足！^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999你沒有裝備Archangel Wing！^000000
+Oh, you completed all your requests. Confirmation complete.	喔，你完成了所有委託。確認完畢。
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	完成了。明天之前不能再接其他委託，要不要去那間有名的酒館休息一下？
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	數量確認完畢。啊，你要休息嗎？那去首都那間有名的酒館看看吧？不過那裡沒什麼好吃的…。
+Well received. One less thing to worry about now.	收到了。現在少了一件煩心事。
+Vermillion on the Beach.	Vermillion on the Beach。
+The Knits at the square are interested in Ahat.	廣場上的Knit對Ahat很感興趣。
+I heard from Pioms that most of the Saphas are interested in the minister.	聽Pioms說，大部分的Sapha都對大臣很感興趣。
+Galtens are interested in the Cat Merchant for their cat ears.	Galten因為貓耳而對貓商人很感興趣。
+Rock Pile	石堆
+Dirt Pile	土堆
+Split Earth	地裂
+Try to knock down the rock pile.	試著推倒石堆。
+Study the pile closely.	仔細調查這堆。
+Stomp on it with your feet.	用腳踩一踩。
+Poke around in the dirt pile.	在土堆裡翻找。
+Bare handed	赤手空拳
+Midsection punch	腹部重擊
+Headbutt	頭槌
+Wiggle wiggle	扭來扭去
+Screw punch	螺旋拳
+Mumble muble	嘀嘀咕咕
+Fruit-Carrying Insects	搬運水果的昆蟲
+Flowery Hunters	花之獵人
+Small but Ferocious...	雖小卻兇猛…
+An Unknown Grudge	不明的怨恨
+Blondie Ann	金髮的Ann
+Material for the Preservative	防腐劑的材料
+A Symbol of Resistance	抵抗的象徵
+Material for First Aid Kits	急救箱的材料
+Symbols of Courage	勇氣的象徵
+Good for Stamina...	對體力有益…
+The Latest Trend in Talismans	護身符的最新潮流
+Keep Your Valuables Safe	保管好你的貴重物品
+Material for Knee Protectors	護膝的材料
+Poison for Poison...	以毒攻毒…
+Don't Slip and Fall	別滑倒了
+As you shake the palm tree...	你搖了搖椰子樹…
+As you give the palm tree a quick kick to its proverbial shin...	你朝椰子樹的「小腿」迅速踢了一腳…
+I asked you to get 20 Iron Ore, and 10 Iron.	我請你帶20個Iron Ore和10個Iron來。
+I asked you to get 20 Used Iron Plate.	我請你帶20個Used Iron Plate來。
+Ok, you've chosen to raise physical attack.	好，你選擇了提升物理攻擊。
+Ok, you've chosen to raise magical attack.	好，你選擇了提升魔法攻擊。
+Brute	動物
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	鬥志：隨機給予3~5（ATK+HIT）。
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	魔法：隨機給予4~6（MATK＋減少變動詠唱時間）。
+Archery stats will be given randomly by 1~3 (Range atack rate).	射術：隨機給予1~3（遠距離攻擊）。
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	暴擊：隨機給予1~4（暴擊傷害＋CRI）。
+MHP stats will be given randomly by 1~3 (Increase MHP %).	MHP：隨機給予1~3（MHP %增加）。
+SP stats will be given randomly by 25~75.	SP：隨機給予25~75。
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	攻擊延遲：隨機給予1~3（減少攻擊延遲%）。
+STR stats will be given randomly by 3~5.	STR：隨機給予3~5。
+AGI stats will be given randomly by 2~4.	AGI：隨機給予2~4。
+VIT stats will be given randomly by 3~5.	VIT：隨機給予3~5。
+INT stats will be given randomly by 3~5.	INT：隨機給予3~5。
+DEX stats will be given randomly by 3~5.	DEX：隨機給予3~5。
+LUK stats will be given randomly by 3~5.	LUK：隨機給予3~5。
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Morocc的居民擔心Sphinx Dungeon裡的怪物越來越多。
+- Meidi from Morocc -	- Morocc的Meidi -
+I am very afraid that the monsters from Glast Heim will attack us.	我很害怕Glast Heim的怪物會來襲擊我們。
+- Ancellia from Geffen -	- Geffen的Ancellia -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	像我這樣不會戰鬥的人，因為怪物太多，旅行變得困難許多。
+- Jeanbai, traveler -	- 旅人Jeanbai -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	我以前很喜歡聽Al De Baran鐘塔的甜美旋律，但現在怪物太吵，什麼都聽不到了。
+- Rizingsetter, President of the Love Clock community -	- Love Clock社團會長Rizingsetter -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	我想去冒險，但要處理的事情太多了。我去不了，別人也別想去！
+- Funfy, who wants to go on an adventure -	- 想去冒險的Funfy -
+Give me strength!	給我力量！
+Isn't there anything good?	沒有什麼好東西嗎？
+How do I take skills and stats?	技能和屬性要怎麼點？
+Tell me how to operate.	告訴我怎麼操作。
+Anything good?	有什麼好東西嗎？
+Check Ingredients.	確認材料。
+Check Stats.	確認屬性。
+Sir Siracuse sent me to you.	Siracuse爵士派我來找你。
+I want to try again!	我想再試一次！
+Hello! I'm researching this world and looking for ingredients.	你好！我正在研究這個世界，尋找材料。
+I haven't thought of a new task. Come back next hour!	我還沒想到新任務。下個小時再來吧！
+Great! This is exactly what I need. Here is your coin.	太好了！正是我需要的。這是你的硬幣。
+Hmm, it seems you don't have enough. Back to searching!	嗯，看來你帶的不夠。繼續去找吧！
+I can't find it (3h penalty)	找不到（懲罰3小時）
+Still searching	還在找
+I'll help	我來幫忙
+I have everything, let's craft the wings!	我都準備好了，來做翅膀吧！
+Nothing, I'm still collecting	沒事，我還在收集
+Hand in feathers	交出羽毛
+Nothing, just passing by	沒事，只是路過
+Change Lord Kaho's Horns to Helm of Sun God	把Lord Kaho's Horns換成Helm of Sun God
+Exchange a set of wings and ears for a hat	用一套翅膀和耳朵換一頂帽子
+Nothing needed	什麼都不需要
+Change appearance	改變外觀
+Exchange set	交換套裝
