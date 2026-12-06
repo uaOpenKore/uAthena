@@ -1321,14 +1321,16 @@ enum _sp {
 	SP_SP_GAIN_RACE, SP_SUBRACE2, SP_ADDEFF_WHENHIT_SHORT,	// 2031-2033
 	SP_UNSTRIPABLE_WEAPON,SP_UNSTRIPABLE_ARMOR,SP_UNSTRIPABLE_HELM,SP_UNSTRIPABLE_SHIELD,  // 2034-2037
 	SP_INTRAVISION, SP_ADD_MONSTER_DROP_ITEMGROUP, SP_SP_LOSS_RATE, // 2038-2040
-	SP_ADD_SKILL_BLOW, SP_SP_VANISH_RATE, //2041
-	SP_MAGIC_HP_GAIN_VALUE, SP_MAGIC_SP_GAIN_VALUE, //2042-2043 (backported bonuses; uAthena-local numbers, not eAthena's)
-	SP_ADDCLASSDROPITEM, //2044
-	SP_AUTOSPELL_ONSKILL, //2045
-	SP_ADDEFF_ONSKILL, //2046
-	SP_MATK, SP_MAGIC_ATK_ELE //2047-2048 (renewal-card backport: flat MATK, magic damage +% by the skill's element)
+	SP_ADD_SKILL_BLOW, SP_SP_VANISH_RATE, //2041-2042
+	SP_MAGIC_HP_GAIN_VALUE, SP_MAGIC_SP_GAIN_VALUE, //2043-2044 (backported bonuses; uAthena-local numbers, not eAthena's)
+	SP_ADDCLASSDROPITEM, //2045
+	SP_AUTOSPELL_ONSKILL, //2046
+	SP_ADDEFF_ONSKILL, //2047
+	SP_MATK, SP_MAGIC_ATK_ELE //2048-2049 (renewal-card backport: flat MATK, magic damage +% by the skill's element)
 	//Note: 1030 (was SP_FREE3) and 2022 (was SP_FREE) are now SP_SP_REGEN_RATE / SP_HP_REGEN_RATE.
 	//No free legacy slots remain; add new bonus types at the end of the 2000+ range.
+	//db/const.txt must carry the SAME numbers: 2042-2046 were one off from 2026-06 to 2026-12-06
+	//(every backported bonus ran the handler of the one before it).
 };
 
 enum _look {
