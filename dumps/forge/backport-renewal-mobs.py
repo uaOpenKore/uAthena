@@ -23,7 +23,7 @@ import re
 
 UA = '/root/uAthena/db'
 RA = '/tmp/rathena-ref/db'
-EXP_DIV, JEXP_DIV, MEXP_DIV = 120, 72, 120
+EXP_DIV, JEXP_DIV, MEXP_DIV = 1, 1, 1  # 2026-12-06: renewal exp is NOT inflated (was 120, 72, 120: 824 mobs gave ~1/120 exp)
 MAX_NORMAL_DROPS = 9   # Drop1..Drop9 ; slot 10 is the card slot
 
 MD_BOSS, MD_DETECTOR = 0x20, 0x100
