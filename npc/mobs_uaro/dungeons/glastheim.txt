@@ -82,6 +82,7 @@ gl_church,155,92,10,10	monster	Mimic	1191,1,30000,15000,0
 gl_church,155,75,10,10	monster	Mimic	1191,2,60000,30000,0
 gl_church,155,54,10,10	monster	Mimic	1191,1,30000,15000,0
 gl_chyard,0,0,0,0	monster	Ghoul	1036,35,0,0,0
+gl_chyard,0,0,0,0	monster	Dark Priest	1198,20,0,0,0
 gl_chyard,0,0,0,0	monster	Zombie	1015,20,0,0,0
 gl_chyard,0,0,0,0	monster	Wraith	1192,45,0,0,0
 gl_chyard,0,0,0,0	monster	Evil Druid	1117,10,0,0,0

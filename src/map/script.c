@@ -4115,6 +4115,7 @@ BUILDIN_FUNC(mercenary_sc_start);
 BUILDIN_FUNC(mercenary_get_calls);
 BUILDIN_FUNC(mercenary_set_calls);
 BUILDIN_FUNC(mercenary_get_faith);
+BUILDIN_FUNC(getmercinfo); // [Backport] rA getmercinfo for the Eden tutorial
 BUILDIN_FUNC(mercenary_set_faith);
 BUILDIN_FUNC(getequipid);
 BUILDIN_FUNC(getequipname);
@@ -4520,6 +4521,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(mercenary_get_calls,"i"),
 	BUILDIN_DEF(mercenary_set_calls,"ii"),
 	BUILDIN_DEF(mercenary_get_faith,"i"),
+	BUILDIN_DEF(getmercinfo,"i"),
 	BUILDIN_DEF(mercenary_set_faith,"ii"),
 	BUILDIN_DEF(progressbar,"si"),	// [Backport] no-op (PV7 has no cast-bar packet)
 	BUILDIN_DEF(getequipid,"i"),
@@ -7686,6 +7688,33 @@ BUILDIN_FUNC(mercenary_set_calls)
 
 	*calls += value;
 	*calls = cap_value(*calls, 0, INT_MAX);
+	return 0;
+}
+
+/// getmercinfo(<type>) [Backport] rA subset: info on the attached player's hired mercenary.
+/// 0 id, 1 class, 2 name, 5 kill count, 6 remaining contract (ms), 7 level; 0 / "" without a mercenary.
+BUILDIN_FUNC(getmercinfo)
+{
+	struct map_session_data *sd = script_rid2sd(st);
+	struct mercenary_data *md = sd ? sd->md : NULL;
+	int type = script_getnum(st,2);
+
+	if( type == 2 ) {
+		script_pushconststr(st, (md && md->db) ? md->db->name : "");
+		return 0;
+	}
+	if( md == NULL ) {
+		script_pushint(st,0);
+		return 0;
+	}
+	switch( type ) {
+		case 0: script_pushint(st,md->mercenary.mercenary_id); break;
+		case 1: script_pushint(st,md->mercenary.class_); break;
+		case 5: script_pushint(st,md->mercenary.kill_count); break;
+		case 6: script_pushint(st,md->mercenary.life_time); break;
+		case 7: script_pushint(st,md->db ? md->db->lv : 0); break;
+		default: script_pushint(st,0); break;
+	}
 	return 0;
 }
 
