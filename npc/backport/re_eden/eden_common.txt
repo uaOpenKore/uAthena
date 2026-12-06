@@ -322,7 +322,10 @@ OnTouch:
 	end;
 }
 
-moc_para01,47,39,3	script	#warp_2_pass	111,{
+// uaRO: the door is an invisible NPC the original client cannot click (S. 06.12: "the BK room cannot be
+// reached") -> it also opens when walked into.
+moc_para01,47,39,3	script	#warp_2_pass	111,1,1,{
+OnTouch:
 	if (callfunc("F_HasEdenGroupMark")) {
 		mes "[Lime Evenor]";
 		mes "Oh, it is an exclusive place only for Eden's members.";
