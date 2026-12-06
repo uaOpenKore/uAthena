@@ -127879,3 +127879,102 @@ Have a nice trip and come again.	Buon viaggio e torna presto.
 Free for the hero of our fleet!!	Gratis per l'eroe della nostra flotta!!
 No one objects to the hero of our fleet staying in Malangdo...	Nessuno ha nulla da ridire se l'eroe della nostra flotta resta a Malangdo...
 Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Oh~ Cerchi un copricapo davvero unico, amico mio. Hai un ottimo occhio.
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	Oh~ Cerchi un'arma davvero preziosa, amico mio. Hai un ottimo occhio.
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	Oh~ Cerchi un accessorio davvero raro, amico mio. Hai un ottimo occhio.
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	Mi servono ^0000ff1000 ^000000Bloody Coins e ^0000ff+9 o superiore Lush Rose^000000 per ^0000ffCeline's Ribbon^000000. Hai abbastanza materiali?
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	Prepara ^0000ff1000 ^000000Bloody Coins e una ^0000ff +9 o superiore Lush Rose^000000 per ^0000ffCeline's Ribbon^000000. Non dimenticarlo!
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	Vuoi davvero scambiarli? ^ff0000Raffinamento, effetti e carta dell'oggetto spariranno e non avrai rimborsi^000000. Pensaci bene!
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	Mi servono ^0000ff2000 ^000000Bloody Coins e una ^0000ffGrand Cross (slot)^000000 per ^0000ffNoble Cross^000000. Hai abbastanza materiali?
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	Prepara ^0000ff 2000 ^000000Bloody Coins e una ^0000ff Grand Cross (slot)^000000 per ^0000ffNoble Cross^000000. Non dimenticarlo!
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	Mi servono ^0000ff1000 ^000000Bloody Coins e un ^0000ffHurt Mind, Kind Heart e Red Lantern ^000000ciascuno per ^0000ffEvilspirit Gloves^000000. Hai abbastanza materiali?
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	Prepara ^0000ff1000 ^000000Bloody Coins e un ^0000ffHurt Mind, Kind Heart e Red Lantern ^000000ciascuno per ^0000ffEvilspirit Gloves^000000. Non dimenticarlo!
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	Vuoi davvero scambiarli? ^ff0000Effetti e carta dell'oggetto spariranno e non avrai rimborsi^000000. Inoltre, se hai più oggetti uguali, non so quale verrà scelto. Pensaci.
+You blow hot and cold, this fickle friend.!	Un giorno sì e uno no, amico volubile!
+Wise! The third enchantment is too greedy.	Saggio! Il terzo incantamento è troppa avidità.
+Strength	Forza
+Intelligence	Intelligenza
+Agility	Agilità
+Dexterity	Destrezza
+^999999Armor-[Not equipped]^000000	^999999Armatura-[Non equipaggiata]^000000
+^999999Left Hand-[Not equipped]^000000	^999999Mano sinistra-[Non equipaggiata]^000000
+^999999Right Hand-[Not equipped]^000000	^999999Mano destra-[Non equipaggiata]^000000
+^999999Garment-[Not equipped]^000000	^999999Mantello-[Non equipaggiato]^000000
+^999999Accessory-[Not equipped]^000000	^999999Accessorio-[Non equipaggiato]^000000
+^999999Helm-[Not equipped]^000000	^999999Elmo-[Non equipaggiato]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	Infondi il potere di '^F2766EWill of Warrior^000000'
+Not enough ^999999'Will of Warrior'^000000	Non abbastanza ^999999'Will of Warrior'^000000
+Dwell the power of '^952420Thirst for Blood^000000'	Infondi il potere di '^952420Thirst for Blood^000000'
+Not enough ^999999'Thirst for Blood'^000000	Non abbastanza ^999999'Thirst for Blood'^000000
+Consume the '^88C6F7Chill of the Dead^000000'	Consuma '^88C6F7Chill of the Dead^000000'
+Not enough ^999999'Chill of the Dead'^000000	Non abbastanza ^999999'Chill of the Dead'^000000
+^999999Not enough 'Chill of the Dead'^000000	^999999Non abbastanza 'Chill of the Dead'^000000
+Remove the power of '^F2766EWill of Warrior^000000'	Rimuovi il potere di '^F2766EWill of Warrior^000000'
+^999999There's no power to remove^000000	^999999Non c'è alcun potere da rimuovere^000000
+Remove the power of '^952420Thirst for Blood^000000'	Rimuovi il potere di '^952420Thirst for Blood^000000'
+Upper Hat	Copricapo superiore
+Left hand	Mano sinistra
+Right hand	Mano destra
+Socket	Slot
+Alright, let's do it!	Va bene, facciamolo!
+I got it. Just do it quickly!	Ho capito. Fallo in fretta!
+Explanation	Spiegazione
+^ff3333Cannot exchange to higher level coin^000000	^ff3333Impossibile cambiare in moneta di livello superiore^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaaCambia in moneta di livello superiore (non abbastanza)^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333Impossibile cambiare in moneta di livello inferiore^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaaCambia in moneta di livello inferiore (non abbastanza)^000000
+High	Superiore
+Low	Inferiore
+No, I'll purchase with cans.	No, compro con le lattine.
+I don't want to purchase any.	Non voglio comprare nulla.
+(^2502FDAble to Replicate^000000)	(^2502FDReplicabile^000000)
+(^777777Insufficient ingredients^000000)	(^777777Ingredienti insufficienti^000000)
+Exchange my 17 Carat Diamond for zeny...	Scambia il mio 17 Carat Diamond con zeny...
+ATK Type	Tipo ATK
+Critical Type	Tipo critico
+Evasion Type	Tipo evasione
+Healer Type	Tipo guaritore
+Spell Ability 1	Abilità magica 1
+Assist Ability 1	Abilità di supporto 1
+Assist Ability 2	Abilità di supporto 2
+Range Type	Tipo distanza
+Physical Type	Tipo fisico
+Spell Ability 2	Abilità magica 2
+Petrify	Pietrificazione
+Frozen	Congelamento
+^0000ffNext^000000	^0000ffAvanti^000000
+I want arrows	Voglio delle frecce
+[Shield] [Armor] [Garment]	[Scudo] [Armatura] [Mantello]
+[Helmet] [Accessory] [Shoes]	[Elmo] [Accessorio] [Scarpe]
+[Sword] [Spear] [Axe] [Katar]	[Spada] [Lancia] [Ascia] [Katar]
+[Mace] [Staff] [Fist] [Book]	[Mazza] [Bastone] [Pugno] [Libro]
+[Bow] [Gun] [Musical Instrument] [Whip]	[Arco] [Arma da fuoco] [Strumento musicale] [Frusta]
+Head upper	Testa superiore
+Accessory 1	Accessorio 1
+Accessory 2	Accessorio 2
+Head middle	Testa centrale
+Head lower	Testa inferiore
+- [Empty]	- [Vuoto]
+Shadow	Ombra
+Ghost	Fantasma
+Medium	Medio
+Small	Piccolo
+Big	Grande
+Formless	Amorfo
+Animal	Animale
+Plant	Pianta
+Insect	Insetto
+Fish	Pesce
+Demon	Demone
+Demihuman	Semiumano
+Angel	Angelo
+Dragon	Drago
+Stat	Statistiche
+Skill	Abilità
+Grade	Grado
+Default	Predefinito
+Entrance to Mora	Ingresso di Mora
+Near Eclage	Vicino a Eclage
+Near Splendide	Vicino a Splendide
+Midgard Allied Forces Post	Avamposto delle forze alleate di Midgard
+Manuk Field	Campo di Manuk
+Near El Dicastes	Vicino a El Dicastes

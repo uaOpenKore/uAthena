@@ -131093,3 +131093,102 @@ Have a nice trip and come again.	Гарної подорожі, приходь ще.
 Free for the hero of our fleet!!	Для героя нашого флоту — безкоштовно!!
 No one objects to the hero of our fleet staying in Malangdo...	Ніхто не заперечує, щоб герой нашого флоту гостював на Malangdo...
 Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Хо~ Ти шукаєш дуже незвичайний головний убір, друже. У тебе чудовий смак.
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	Хо~ Ти шукаєш дуже цінну зброю, друже. У тебе чудовий смак.
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	Хо~ Ти шукаєш дуже рідкісний аксесуар, друже. У тебе чудовий смак.
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	Мені потрібні ^0000ff1000 ^000000Bloody Coins і ^0000ff+9 або вище Lush Rose^000000 для ^0000ffCeline's Ribbon^000000. Матеріалів вистачає?
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	Підготуй ^0000ff1000 ^000000Bloody Coins і один ^0000ff +9 або вище Lush Rose^000000 для ^0000ffCeline's Ribbon^000000. Не забудь!
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	Ти справді хочеш обміняти? ^ff0000Заточка, ефекти й карта предмета зникнуть, повернути їх не можна^000000. Подумай добре!
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	Мені потрібні ^0000ff2000 ^000000Bloody Coins і один ^0000ffGrand Cross (slot)^000000 для ^0000ffNoble Cross^000000. Матеріалів вистачає?
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	Підготуй ^0000ff 2000 ^000000Bloody Coins і один ^0000ff Grand Cross (slot)^000000 для ^0000ffNoble Cross^000000. Не забудь!
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	Мені потрібні ^0000ff1000 ^000000Bloody Coins і по одному ^0000ffHurt Mind, Kind Heart та Red Lantern ^000000для ^0000ffEvilspirit Gloves^000000. Матеріалів вистачає?
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	Підготуй ^0000ff1000 ^000000Bloody Coins і по одному ^0000ffHurt Mind, Kind Heart та Red Lantern ^000000для ^0000ffEvilspirit Gloves^000000. Не забудь!
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	Ти справді хочеш обміняти? ^ff0000Ефекти й карта предмета зникнуть, повернути їх не можна^000000. До того ж, якщо в тебе кілька однакових предметів, я не знаю, який буде обрано. Подумай про це.
+You blow hot and cold, this fickle friend.!	То гаряче, то холодне — мінливий ти друг!
+Wise! The third enchantment is too greedy.	Мудро! Третє зачарування — це вже жадібність.
+Strength	Сила
+Intelligence	Інтелект
+Agility	Спритність
+Dexterity	Влучність
+^999999Armor-[Not equipped]^000000	^999999Броня-[Не одягнено]^000000
+^999999Left Hand-[Not equipped]^000000	^999999Ліва рука-[Не одягнено]^000000
+^999999Right Hand-[Not equipped]^000000	^999999Права рука-[Не одягнено]^000000
+^999999Garment-[Not equipped]^000000	^999999Накидка-[Не одягнено]^000000
+^999999Accessory-[Not equipped]^000000	^999999Аксесуар-[Не одягнено]^000000
+^999999Helm-[Not equipped]^000000	^999999Шолом-[Не одягнено]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	Вселити силу '^F2766EWill of Warrior^000000'
+Not enough ^999999'Will of Warrior'^000000	Недостатньо ^999999'Will of Warrior'^000000
+Dwell the power of '^952420Thirst for Blood^000000'	Вселити силу '^952420Thirst for Blood^000000'
+Not enough ^999999'Thirst for Blood'^000000	Недостатньо ^999999'Thirst for Blood'^000000
+Consume the '^88C6F7Chill of the Dead^000000'	Використати '^88C6F7Chill of the Dead^000000'
+Not enough ^999999'Chill of the Dead'^000000	Недостатньо ^999999'Chill of the Dead'^000000
+^999999Not enough 'Chill of the Dead'^000000	^999999Недостатньо 'Chill of the Dead'^000000
+Remove the power of '^F2766EWill of Warrior^000000'	Прибрати силу '^F2766EWill of Warrior^000000'
+^999999There's no power to remove^000000	^999999Немає сили, яку можна прибрати^000000
+Remove the power of '^952420Thirst for Blood^000000'	Прибрати силу '^952420Thirst for Blood^000000'
+Upper Hat	Верхній головний убір
+Left hand	Ліва рука
+Right hand	Права рука
+Socket	Слот
+Alright, let's do it!	Гаразд, робімо!
+I got it. Just do it quickly!	Зрозумів. Тільки швидше!
+Explanation	Пояснення
+^ff3333Cannot exchange to higher level coin^000000	^ff3333Не можна обміняти на монету вищого рівня^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaaОбміняти на монету вищого рівня (недостатньо)^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333Не можна обміняти на монету нижчого рівня^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaaОбміняти на монету нижчого рівня (недостатньо)^000000
+High	Вищий
+Low	Нижчий
+No, I'll purchase with cans.	Ні, куплю за бляшанки.
+I don't want to purchase any.	Нічого не хочу купувати.
+(^2502FDAble to Replicate^000000)	(^2502FDМожна відтворити^000000)
+(^777777Insufficient ingredients^000000)	(^777777Не вистачає інгредієнтів^000000)
+Exchange my 17 Carat Diamond for zeny...	Обміняти мій 17 Carat Diamond на zeny...
+ATK Type	Тип ATK
+Critical Type	Тип крит
+Evasion Type	Тип ухилення
+Healer Type	Тип цілителя
+Spell Ability 1	Магічна здібність 1
+Assist Ability 1	Допоміжна здібність 1
+Assist Ability 2	Допоміжна здібність 2
+Range Type	Тип дальній
+Physical Type	Тип фізичний
+Spell Ability 2	Магічна здібність 2
+Petrify	Скам'яніння
+Frozen	Заморожування
+^0000ffNext^000000	^0000ffДалі^000000
+I want arrows	Я хочу стріли
+[Shield] [Armor] [Garment]	[Щит] [Броня] [Накидка]
+[Helmet] [Accessory] [Shoes]	[Шолом] [Аксесуар] [Взуття]
+[Sword] [Spear] [Axe] [Katar]	[Меч] [Спис] [Сокира] [Катар]
+[Mace] [Staff] [Fist] [Book]	[Булава] [Посох] [Кастет] [Книга]
+[Bow] [Gun] [Musical Instrument] [Whip]	[Лук] [Вогнепальна] [Музичний інструмент] [Батіг]
+Head upper	Голова верх
+Accessory 1	Аксесуар 1
+Accessory 2	Аксесуар 2
+Head middle	Голова середина
+Head lower	Голова низ
+- [Empty]	- [Порожньо]
+Shadow	Тінь
+Ghost	Привид
+Medium	Середній
+Small	Малий
+Big	Великий
+Formless	Безформний
+Animal	Тварина
+Plant	Рослина
+Insect	Комаха
+Fish	Риба
+Demon	Демон
+Demihuman	Напівлюдина
+Angel	Ангел
+Dragon	Дракон
+Stat	Характеристики
+Skill	Навички
+Grade	Ранг
+Default	За замовчуванням
+Entrance to Mora	Вхід у Mora
+Near Eclage	Біля Eclage
+Near Splendide	Біля Splendide
+Midgard Allied Forces Post	Пост союзних сил Midgard
+Manuk Field	Поле Manuk
+Near El Dicastes	Біля El Dicastes

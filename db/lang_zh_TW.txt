@@ -127149,3 +127149,102 @@ Have a nice trip and come again.	祝你旅途愉快，歡迎再來。
 Free for the hero of our fleet!!	我們船隊的英雄免費！！
 No one objects to the hero of our fleet staying in Malangdo...	沒有人會反對我們船隊的英雄待在Malangdo…
 Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	喔～朋友，你在找非常獨特的頭飾呢。真有眼光。
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	喔～朋友，你在找非常珍貴的武器呢。真有眼光。
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	喔～朋友，你在找非常稀有的飾品呢。真有眼光。
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	需要^0000ff1000 ^000000Bloody Coins和^0000ff+9以上的Lush Rose^000000來換^0000ffCeline's Ribbon^000000。材料夠嗎？
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	請準備^0000ff1000 ^000000Bloody Coins和一個^0000ff +9以上的Lush Rose^000000來換^0000ffCeline's Ribbon^000000。別忘了！
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	真的要交換嗎？^ff0000物品的精煉值、效果和卡片都會消失，且無法退還^000000。請三思！
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	需要^0000ff2000 ^000000Bloody Coins和一個^0000ffGrand Cross (slot)^000000來換^0000ffNoble Cross^000000。材料夠嗎？
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	請準備^0000ff 2000 ^000000Bloody Coins和一個^0000ff Grand Cross (slot)^000000來換^0000ffNoble Cross^000000。別忘了！
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	需要^0000ff1000 ^000000Bloody Coins，以及^0000ffHurt Mind、Kind Heart、Red Lantern ^000000各一個來換^0000ffEvilspirit Gloves^000000。材料夠嗎？
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	請準備^0000ff1000 ^000000Bloody Coins，以及^0000ffHurt Mind、Kind Heart、Red Lantern ^000000各一個來換^0000ffEvilspirit Gloves^000000。別忘了！
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	真的要交換嗎？^ff0000物品的效果和卡片都會消失，且無法退還^000000。而且如果你有好幾個相同的物品，我也不知道會選到哪一個。請想清楚。
+You blow hot and cold, this fickle friend.!	你真是反覆無常的朋友！
+Wise! The third enchantment is too greedy.	明智！第三次附魔太貪心了。
+Strength	力量
+Intelligence	智力
+Agility	敏捷
+Dexterity	靈巧
+^999999Armor-[Not equipped]^000000	^999999鎧甲-[未裝備]^000000
+^999999Left Hand-[Not equipped]^000000	^999999左手-[未裝備]^000000
+^999999Right Hand-[Not equipped]^000000	^999999右手-[未裝備]^000000
+^999999Garment-[Not equipped]^000000	^999999披肩-[未裝備]^000000
+^999999Accessory-[Not equipped]^000000	^999999飾品-[未裝備]^000000
+^999999Helm-[Not equipped]^000000	^999999頭盔-[未裝備]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	注入'^F2766EWill of Warrior^000000'之力
+Not enough ^999999'Will of Warrior'^000000	^999999'Will of Warrior'^000000不足
+Dwell the power of '^952420Thirst for Blood^000000'	注入'^952420Thirst for Blood^000000'之力
+Not enough ^999999'Thirst for Blood'^000000	^999999'Thirst for Blood'^000000不足
+Consume the '^88C6F7Chill of the Dead^000000'	消耗'^88C6F7Chill of the Dead^000000'
+Not enough ^999999'Chill of the Dead'^000000	^999999'Chill of the Dead'^000000不足
+^999999Not enough 'Chill of the Dead'^000000	^999999'Chill of the Dead'不足^000000
+Remove the power of '^F2766EWill of Warrior^000000'	移除'^F2766EWill of Warrior^000000'之力
+^999999There's no power to remove^000000	^999999沒有可移除的力量^000000
+Remove the power of '^952420Thirst for Blood^000000'	移除'^952420Thirst for Blood^000000'之力
+Upper Hat	頭上
+Left hand	左手
+Right hand	右手
+Socket	插槽
+Alright, let's do it!	好，來吧！
+I got it. Just do it quickly!	知道了，快點做吧！
+Explanation	說明
+^ff3333Cannot exchange to higher level coin^000000	^ff3333無法兌換成高級硬幣^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaa兌換成高級硬幣（不足）^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333無法兌換成低級硬幣^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaa兌換成低級硬幣（不足）^000000
+High	高級
+Low	低級
+No, I'll purchase with cans.	不，我用罐頭買。
+I don't want to purchase any.	我什麼都不想買。
+(^2502FDAble to Replicate^000000)	(^2502FD可複製^000000)
+(^777777Insufficient ingredients^000000)	(^777777材料不足^000000)
+Exchange my 17 Carat Diamond for zeny...	把我的17 Carat Diamond換成zeny…
+ATK Type	ATK型
+Critical Type	暴擊型
+Evasion Type	迴避型
+Healer Type	治療型
+Spell Ability 1	魔法能力1
+Assist Ability 1	輔助能力1
+Assist Ability 2	輔助能力2
+Range Type	遠程型
+Physical Type	物理型
+Spell Ability 2	魔法能力2
+Petrify	石化
+Frozen	冰凍
+^0000ffNext^000000	^0000ff下一步^000000
+I want arrows	我想要箭
+[Shield] [Armor] [Garment]	[盾牌] [鎧甲] [披肩]
+[Helmet] [Accessory] [Shoes]	[頭盔] [飾品] [鞋子]
+[Sword] [Spear] [Axe] [Katar]	[劍] [長矛] [斧] [拳刃]
+[Mace] [Staff] [Fist] [Book]	[鈍器] [法杖] [拳套] [書]
+[Bow] [Gun] [Musical Instrument] [Whip]	[弓] [槍械] [樂器] [鞭子]
+Head upper	頭上
+Accessory 1	飾品1
+Accessory 2	飾品2
+Head middle	頭中
+Head lower	頭下
+- [Empty]	- [空]
+Shadow	暗
+Ghost	念
+Medium	中型
+Small	小型
+Big	大型
+Formless	無形
+Animal	動物
+Plant	植物
+Insect	昆蟲
+Fish	魚貝
+Demon	惡魔
+Demihuman	人形
+Angel	天使
+Dragon	龍
+Stat	屬性
+Skill	技能
+Grade	等級
+Default	預設
+Entrance to Mora	Mora入口
+Near Eclage	Eclage附近
+Near Splendide	Splendide附近
+Midgard Allied Forces Post	Midgard聯軍駐地
+Manuk Field	Manuk平原
+Near El Dicastes	El Dicastes附近

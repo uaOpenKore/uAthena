@@ -125125,3 +125125,102 @@ Have a nice trip and come again.	良い旅を。また来てね。
 Free for the hero of our fleet!!	船団の英雄はタダだよ！！
 No one objects to the hero of our fleet staying in Malangdo...	船団の英雄がMalangdoに滞在するのに、文句を言う者はいないさ…
 Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	ほう～とても珍しい頭装備をお探しだね、友よ。お目が高い。
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	ほう～とても貴重な武器をお探しだね、友よ。お目が高い。
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	ほう～とても珍しいアクセサリーをお探しだね、友よ。お目が高い。
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	^0000ff1000 ^000000Bloody Coinsと^0000ff+9以上のLush Rose^000000で^0000ffCeline's Ribbon^000000と交換するよ。材料は足りてる？
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	^0000ff1000 ^000000Bloody Coinsと^0000ff +9以上のLush Rose^000000を1つ、^0000ffCeline's Ribbon^000000のために用意してね。忘れずに！
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	本当に交換するの？^ff0000精錬値、効果、カードは消えて、返金もできないよ^000000。よく考えてね！
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	^0000ff2000 ^000000Bloody Coinsと^0000ffGrand Cross (slot)^000000 1つで^0000ffNoble Cross^000000と交換するよ。材料は足りてる？
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	^0000ff 2000 ^000000Bloody Coinsと^0000ff Grand Cross (slot)^000000 1つを^0000ffNoble Cross^000000のために用意してね。忘れずに！
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	^0000ff1000 ^000000Bloody Coinsと^0000ffHurt Mind、Kind Heart、Red Lantern ^000000を各1つで^0000ffEvilspirit Gloves^000000と交換するよ。材料は足りてる？
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	^0000ff1000 ^000000Bloody Coinsと^0000ffHurt Mind、Kind Heart、Red Lantern ^000000各1つを^0000ffEvilspirit Gloves^000000のために用意してね。忘れずに！
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	本当に交換するの？^ff0000効果とカードは消えて、返金もできないよ^000000。それに同じ物を複数持っていたら、どれが選ばれるかわからないよ。よく考えて。
+You blow hot and cold, this fickle friend.!	気まぐれな友だなあ！
+Wise! The third enchantment is too greedy.	賢いね！3つ目のエンチャントは欲張りすぎだ。
+Strength	力
+Intelligence	知力
+Agility	素早さ
+Dexterity	器用さ
+^999999Armor-[Not equipped]^000000	^999999鎧-[未装備]^000000
+^999999Left Hand-[Not equipped]^000000	^999999左手-[未装備]^000000
+^999999Right Hand-[Not equipped]^000000	^999999右手-[未装備]^000000
+^999999Garment-[Not equipped]^000000	^999999肩-[未装備]^000000
+^999999Accessory-[Not equipped]^000000	^999999アクセサリー-[未装備]^000000
+^999999Helm-[Not equipped]^000000	^999999兜-[未装備]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	'^F2766EWill of Warrior^000000'の力を宿す
+Not enough ^999999'Will of Warrior'^000000	^999999'Will of Warrior'^000000が足りない
+Dwell the power of '^952420Thirst for Blood^000000'	'^952420Thirst for Blood^000000'の力を宿す
+Not enough ^999999'Thirst for Blood'^000000	^999999'Thirst for Blood'^000000が足りない
+Consume the '^88C6F7Chill of the Dead^000000'	'^88C6F7Chill of the Dead^000000'を消費する
+Not enough ^999999'Chill of the Dead'^000000	^999999'Chill of the Dead'^000000が足りない
+^999999Not enough 'Chill of the Dead'^000000	^999999'Chill of the Dead'が足りない^000000
+Remove the power of '^F2766EWill of Warrior^000000'	'^F2766EWill of Warrior^000000'の力を取り除く
+^999999There's no power to remove^000000	^999999取り除く力がない^000000
+Remove the power of '^952420Thirst for Blood^000000'	'^952420Thirst for Blood^000000'の力を取り除く
+Upper Hat	頭上段
+Left hand	左手
+Right hand	右手
+Socket	スロット
+Alright, let's do it!	よし、やろう！
+I got it. Just do it quickly!	わかった。早くやって！
+Explanation	説明
+^ff3333Cannot exchange to higher level coin^000000	^ff3333上位コインに交換できません^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaa上位コインに交換（不足）^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333下位コインに交換できません^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaa下位コインに交換（不足）^000000
+High	上位
+Low	下位
+No, I'll purchase with cans.	いや、缶で買うよ。
+I don't want to purchase any.	何も買いたくない。
+(^2502FDAble to Replicate^000000)	(^2502FD複製可能^000000)
+(^777777Insufficient ingredients^000000)	(^777777材料不足^000000)
+Exchange my 17 Carat Diamond for zeny...	17 Carat Diamondをzenyに交換する…
+ATK Type	ATKタイプ
+Critical Type	クリティカルタイプ
+Evasion Type	回避タイプ
+Healer Type	ヒーラータイプ
+Spell Ability 1	魔法能力1
+Assist Ability 1	支援能力1
+Assist Ability 2	支援能力2
+Range Type	遠距離タイプ
+Physical Type	物理タイプ
+Spell Ability 2	魔法能力2
+Petrify	石化
+Frozen	凍結
+^0000ffNext^000000	^0000ff次へ^000000
+I want arrows	矢が欲しい
+[Shield] [Armor] [Garment]	[盾] [鎧] [肩]
+[Helmet] [Accessory] [Shoes]	[兜] [アクセサリー] [靴]
+[Sword] [Spear] [Axe] [Katar]	[剣] [槍] [斧] [カタール]
+[Mace] [Staff] [Fist] [Book]	[鈍器] [杖] [ナックル] [本]
+[Bow] [Gun] [Musical Instrument] [Whip]	[弓] [銃] [楽器] [鞭]
+Head upper	頭上段
+Accessory 1	アクセサリー1
+Accessory 2	アクセサリー2
+Head middle	頭中段
+Head lower	頭下段
+- [Empty]	- [空き]
+Shadow	闇
+Ghost	念
+Medium	中型
+Small	小型
+Big	大型
+Formless	無形
+Animal	動物
+Plant	植物
+Insect	昆虫
+Fish	魚貝
+Demon	悪魔
+Demihuman	人間
+Angel	天使
+Dragon	竜
+Stat	ステータス
+Skill	スキル
+Grade	ランク
+Default	デフォルト
+Entrance to Mora	Mora入口
+Near Eclage	Eclage付近
+Near Splendide	Splendide付近
+Midgard Allied Forces Post	Midgard連合軍駐屯地
+Manuk Field	Manukフィールド
+Near El Dicastes	El Dicastes付近
