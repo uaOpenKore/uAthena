@@ -583,7 +583,7 @@ moc_para01,13,22,4	script	Merry Badger#xch	882,{
 	mes "As I get more authorization I can offer more things to trade with you, so definitely keep me in mind when visiting the Eden Group.";
 	next;
 	// switch( select( "Redeem Badges", "Trade in FOR badges", "Exchange Rates", "15 Job Manuals - 1 JM Box", "Sky Fortress Tickets", "Weekly Special" ) ) {// Sky Fortress Tickets meaningless without the instance
-	switch( select( "Redeem Badges", "Trade in FOR badges", "Exchange Rates", "15 Job Manuals - 1 JM Box", "", "Weekly Special" ) ) {
+	switch( select( "Redeem Badges", "Trade in FOR badges", "Exchange Rates", "15 Job Manuals - 1 JM Box", "Fallen Angel Wing", "Weekly Special" ) ) {
 	case 1:
 		setarray .@menu_list$[0],
 			"4 EMB for 10 KVM Badge",
@@ -599,7 +599,7 @@ moc_para01,13,22,4	script	Merry Badger#xch	882,{
 			"",	// "5 EMB for Miracle Buff" (item doesn't exist in db)
 			"1 EMB for Yggdrasil Leaf",
 			"",	// "5 EMB for Rental Wing of Beelzebub" (item doesn't exist in db)
-			"5 EMB for Rental Halter Lead",
+			"",	// "5 EMB for Rental Halter Lead" (item 17162 doesn't exist in db: the badges were taken for nothing)
 			"5 EMB for 20 Blue Herbs",
 			"Token of Siegfried",
 			"Nothing Now";
@@ -817,6 +817,7 @@ moc_para01,13,22,4	script	Merry Badger#xch	882,{
 		mes "^00CC005 Eden Merit Badges^000000 = ^0000CC5x Token Of Siegfried^000000";
 		mes "^00CC007 Eden Merit Badges^000000 = ^0000CC1x Job Battle Manual^000000";
 		mes "^00CC008 Eden Merit Badges^000000 = ^0000CC1x Reset Stone^000000";
+		mes "^00CC00" + .fawing_cost + " Eden Merit Badges^000000 = ^0000CC1x Fallen Angel Wing^000000";
 		next;
 		mes "[Merry Badger]";
 		mes "This is what you can give me to get ^00CC001 Eden Merit Badge^000000!";
@@ -846,25 +847,29 @@ moc_para01,13,22,4	script	Merry Badger#xch	882,{
 		getitem 13990,1; //Job_Manual50_Box
 		close;
 	case 5:
+		// uaRO (S. 07.12): Sky Fortress tickets are useless here (no instance) -> the slot sells the Fallen Angel Wing,
+		// which had no source at all although the Enchanter below upgrades it.
 		mes "[Merry Badger]";
-		mes "I don't really understand why but I have this stack of coupons to sell.";
-		mes "Do you want to exchange 25 Eden Merit Badges for 1 dungeon ticket? If you are VIP your ticket will last much longer!";
+		mes "Now this is something special: a ^0000CCFallen Angel Wing^000000.";
+		mes "It is yours for ^00CC00" + .fawing_cost + " Eden Merit Badges^000000.";
 		next;
 		if (select( "Yes", "No" ) == 2) {
 			mes "[Merry Badger]";
 			mes "I understand, lets see if you'd like something different!";
 			close;
 		}
-		if (countitem(6495) < 25) {
+		if (countitem(6495) < .fawing_cost) {
 			mes "[Merry Badger]";
 			mes "You don't have enough badges!";
 			close;
 		}
-		delitem 6495,25;
-		if (vip_status(VIP_STATUS_ACTIVE))
-			getitem 17570,1;// Sky Fortress Ticket 3 Hour Box
-		else
-			getitem 17569,1;// Sky Fortress Ticket 1 Hour Box
+		if (checkweight(2589,1) == 0) {
+			mes "[Merry Badger]";
+			mes "You are carrying too much, make some room first!";
+			close;
+		}
+		delitem 6495,.fawing_cost;
+		getitem 2589,1;// Fallen_Angel_Wing
 		mes "[Merry Badger]";
 		mes "There you go! What else would you like?";
 		close;
@@ -912,6 +917,10 @@ moc_para01,13,22,4	script	Merry Badger#xch	882,{
 			next;
 		}
 	}
+	end;
+
+OnInit:
+	set .fawing_cost, 30;	// Fallen Angel Wing price in Eden Merit Badges
 	end;
 
 //callsub L_Exchange,<badge cost>,<item id>,<amount>;
