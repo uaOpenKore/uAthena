@@ -1792,6 +1792,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	sd->atk_rate = sd->matk_rate = 100;
 	sd->matk_add = 0;
 	memset(sd->magic_atk_ele, 0, sizeof(sd->magic_atk_ele));
+	memset(sd->ele_immune_break, 0, sizeof(sd->ele_immune_break));
 	sd->critical_rate = sd->hit_rate = sd->flee_rate = sd->flee2_rate = 100;
 	sd->def_rate = sd->def2_rate = sd->mdef_rate = sd->mdef2_rate = 100;
 	sd->regen.state.block = 0;
@@ -1861,6 +1862,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		+ sizeof(sd->skillheal2)
 		+ sizeof(sd->skillblown)
 		+ sizeof(sd->skillcast)
+		+ sizeof(sd->skillusesp)
 		+ sizeof(sd->add_def)
 		+ sizeof(sd->add_mdef)
 		+ sizeof(sd->add_dmg)

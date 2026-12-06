@@ -2837,6 +2837,45 @@ int pc_bonus2(struct map_session_data *sd,int type,int type2,int val)
 		if(sd->state.lr_flag != 2)
 			sd->magic_addele[type2]+=val;
 		break;
+	case SP_ADDEFF_MAGIC:	// bonus2 bAddEffMagic,eff,n -- n/100 % chance to inflict eff on the target of a damaging MAGIC hit
+		if (type2 < 0 || type2 > SC_MAX) {
+			ShowWarning("pc_bonus2 (Add Effect magic): %d is not supported.\n", type2);
+			break;
+		}
+		if(sd->state.lr_flag != 2)
+			pc_bonus_addeff(sd->addeff, MAX_PC_BONUS, type2, val, 0, ATF_MAGIC|ATF_TARGET);
+		break;
+	case SP_ADDEFF_MAGIC_WHENHIT:	// bonus2 bAddEffMagicWhenHit,eff,n -- n/100 % chance to inflict eff on whoever hits us with MAGIC
+		if (type2 < 0 || type2 > SC_MAX) {
+			ShowWarning("pc_bonus2 (Add Effect magic when hit): %d is not supported.\n", type2);
+			break;
+		}
+		if(sd->state.lr_flag != 2)
+			pc_bonus_addeff(sd->addeff2, MAX_PC_BONUS, type2, val, 0, ATF_MAGIC|ATF_TARGET);
+		break;
+	case SP_SKILL_USE_SP:	// bonus2 bSkillUseSP,skill,n -- the skill costs n SP less (flat, after bUseSPrate)
+		if(sd->state.lr_flag == 2)
+			break;
+		for (i = 0; i < ARRAYLENGTH(sd->skillusesp) && sd->skillusesp[i].id != 0 && sd->skillusesp[i].id != type2; i++);
+		if (i == ARRAYLENGTH(sd->skillusesp)) {
+			ShowDebug("run_script: bonus2 bSkillUseSP reached its limit (%d skills per character), skill %d (%d SP) lost.\n", (int)ARRAYLENGTH(sd->skillusesp), type2, val);
+			break;
+		}
+		if (sd->skillusesp[i].id == type2)
+			sd->skillusesp[i].val += val;
+		else {
+			sd->skillusesp[i].id = type2;
+			sd->skillusesp[i].val = val;
+		}
+		break;
+	case SP_BREAK_ELE_IMMUNE:	// bonus2 bBreakEleImmune,e,n -- element-e hits on a monster immune to e (ratio <= 0%) deal n% instead
+		if(type2 < 0 || type2 >= ELE_MAX) {
+			ShowError("pc_bonus2: SP_BREAK_ELE_IMMUNE: Invalid element %d\n", type2);
+			break;
+		}
+		if(sd->state.lr_flag != 2 && val > sd->ele_immune_break[type2])
+			sd->ele_immune_break[type2] = val;
+		break;
 	case SP_MAGIC_ATK_ELE:	// bonus2 bMagicAtkEle,e,n -- magic damage +n% when the skill's element is e
 		if(type2 < 0 || type2 >= ELE_MAX) {
 			ShowError("pc_bonus2: SP_MAGIC_ATK_ELE: Invalid element %d\n", type2);
@@ -3255,6 +3294,23 @@ int pc_bonus3(struct map_session_data *sd,int type,int type2,int type3,int val)
 	case SP_ADD_MONSTER_DROP_ITEM:
 		if(sd->state.lr_flag != 2)
 			pc_bonus_item_drop(sd->add_drop, &sd->add_drop_count, type2, 0, 1<<type3, val);
+		break;
+	case SP_ADD_RACE2_DROPITEM:	// bonus3 bAddRace2DropItem,item,race2,rate -- drop <item> from monsters of a mob_race2_db group
+		if (type3 <= 0 || type3 >= MAX_MOB_RACE_DB) {
+			ShowWarning("pc_bonus3 (Add Race2 Drop Item): race2 group %d is not supported.\n", type3);
+			break;
+		}
+		if(sd->state.lr_flag != 2 && pc_bonus_item_drop(sd->add_drop, &sd->add_drop_count, type2, 0, 0, val))
+		{	// pc_bonus_item_drop merges by item id: keep a race2 entry apart from race-based ones of the same item
+			int k;
+			ARR_FIND(0, sd->add_drop_count, k, sd->add_drop[k].id == type2);
+			if (k < sd->add_drop_count) {
+				if (sd->add_drop[k].race != 0)
+					ShowWarning("pc_bonus3 (Add Race2 Drop Item): item %d already has a race drop bonus; race2 group %d ignored.\n", type2, type3);
+				else
+					sd->add_drop[k].race2 = type3;
+			}
+		}
 		break;
 	case SP_ADDCLASSDROPITEM:	// bonus3 bAddClassDropItem,item,mobclass,rate -- drop <item> from a specific mob class (id), encoded as a negative race
 		if(sd->state.lr_flag != 2)

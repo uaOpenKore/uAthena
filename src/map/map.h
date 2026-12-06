@@ -243,7 +243,8 @@ enum auto_trigger_flag {
 	ATF_SELF=0x01,
 	ATF_TARGET=0x02,
 	ATF_SHORT=0x04,
-	ATF_LONG=0x08
+	ATF_LONG=0x08,
+	ATF_MAGIC=0x10	// addeff / addeff2 entry that triggers on MAGIC hits only (bAddEffMagic / bAddEffMagicWhenHit)
 };
 
 struct block_list {
@@ -755,7 +756,7 @@ struct map_session_data {
 	} addeff3[MAX_PC_BONUS];
 	struct { //skillatk raises bonus dmg% of skills, skillheal increases heal%, skillblown increases bonus blewcount for some skills.
 		short id, val;
-	} skillatk[MAX_PC_BONUS], skillheal[5], skillheal2[5], skillblown[MAX_PC_BONUS], skillcast[MAX_PC_BONUS]; //skillheal2: per-skill heal RECEIVED +% (bonus2 bSkillHeal2); skillcast: per-skill cast-rate (bonus2 bCastRate)
+	} skillatk[MAX_PC_BONUS], skillheal[5], skillheal2[5], skillblown[MAX_PC_BONUS], skillcast[MAX_PC_BONUS], skillusesp[MAX_PC_BONUS]; //skillheal2: per-skill heal RECEIVED +% (bonus2 bSkillHeal2); skillcast: per-skill cast-rate (bonus2 bCastRate)
 	struct {
 		short class_, rate;
 	}	add_def[MAX_PC_BONUS], add_mdef[MAX_PC_BONUS],
@@ -763,6 +764,7 @@ struct map_session_data {
 	struct s_add_drop { 
 		short id, group;
 		int race, rate;
+		short race2;	// >0: only monsters of this mob_race2_db group (bonus3 bAddRace2DropItem)
 	} add_drop[MAX_PC_BONUS];
 	struct {
 		int nameid;
@@ -825,6 +827,7 @@ struct map_session_data {
 	int matk_rate;
 	int matk_add;	// flat MATK (bonus bMatk), added after matk_rate; reset in status_calc_pc
 	int magic_atk_ele[ELE_MAX];	// magic damage +% when the SKILL has this element (bonus2 bMagicAtkEle); reset in status_calc_pc
+	int ele_immune_break[ELE_MAX];	// bonus2 bBreakEleImmune,e,n: our element-e hits on a MONSTER that is immune (ratio <= 0%) use n% instead; reset in status_calc_pc
 	int critical_rate,hit_rate,flee_rate,flee2_rate,def_rate,def2_rate,mdef_rate,mdef2_rate;
 
 	int hp_loss_tick;
@@ -1326,7 +1329,9 @@ enum _sp {
 	SP_ADDCLASSDROPITEM, //2045
 	SP_AUTOSPELL_ONSKILL, //2046
 	SP_ADDEFF_ONSKILL, //2047
-	SP_MATK, SP_MAGIC_ATK_ELE //2048-2049 (renewal-card backport: flat MATK, magic damage +% by the skill's element)
+	SP_MATK, SP_MAGIC_ATK_ELE, //2048-2049 (renewal-card backport: flat MATK, magic damage +% by the skill's element)
+	SP_ADDEFF_MAGIC, SP_ADDEFF_MAGIC_WHENHIT, SP_SKILL_USE_SP, SP_ADD_RACE2_DROPITEM, //2050-2053 (renewal-card backport)
+	SP_BREAK_ELE_IMMUNE //2054 (Banaspaty Card)
 	//Note: 1030 (was SP_FREE3) and 2022 (was SP_FREE) are now SP_SP_REGEN_RATE / SP_HP_REGEN_RATE.
 	//No free legacy slots remain; add new bonus types at the end of the 2000+ range.
 	//db/const.txt must carry the SAME numbers: 2042-2046 were one off from 2026-06 to 2026-12-06

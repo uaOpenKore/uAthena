@@ -935,7 +935,7 @@
 31025,As_Wind_Ghost_Card,Immortal Wind Ghost Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 27113,AwakenKtullanux_Card,Awaken Ktullanux Card,6,20,,10,,,,,,,,16,,,,,{},{},{}
 4591,Bakonawa_Card,Bakonawa Card,6,20,,10,,,,,,,,16,,,,,{ bonus bStr,4; bonus5 bAutoSpellWhenHit,"NPC_WIDEBLEEDING",4,20,BF_WEAPON,0; },{},{}
-4518,Banaspaty_Card,Banaspaty Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4518,Banaspaty_Card,Banaspaty Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bBreakEleImmune,Ele_Fire,100; },{},{}
 4590,Bangungot_Card,Bangungot Card,6,20,,10,,,,,,,,16,,,,,{ bonus bInt,4; bonus5 bAutoSpellWhenHit,"NPC_WIDESLEEP",4,20,BF_MAGIC,0; },{},{}
 4660,Basilisk1_Card,Scout Basilisk Card,6,20,,10,,,,,,,,32,,,,,{},{},{}
 4661,Basilisk2_Card,Charge Basilisk Card,6,20,,10,,,,,,,,32,,,,,{},{},{}
@@ -950,7 +950,7 @@
 4626,Big_Ben_Card,Big Ben Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Formless,5; bonus2 bMagicAddRace,RC_Demon,5; },{},{}
 4662,Big_Eggring_Card,Big Eggring Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
 4636,Bijou_Card,Bijou Card,6,20,,10,,,,,,,,32,,,,,{},{},{}
-27086,BitterArcherSk_Card,Resentful Soldier Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+27086,BitterArcherSk_Card,Resentful Soldier Card,6,20,,10,,,,,,,,2,,,,,{ if (getiteminfo(getequipid(EQI_HAND_R),11)==11) { bonus3 bAutoSpell,"AC_DOUBLE",5,30; if (getrefine()>=15) bonus bLongAtkRate,20; } },{},{}
 27083,BitterBonGun_Card,Resentful Bongun Card,6,20,,10,,,,,,,,16,,,,,{ bonus bBaseAtk,20; bonus bMatk,20; },{},{}
 27085,BitterMunak_Card,Resentful Munak Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,15; bonus bMatk,15; },{},{}
 27084,BitterSohee_Card,Resentful Sohee Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMatk,10; if (getrefine()>=10) bonus bMatkRate,2; },{},{}
@@ -1152,14 +1152,14 @@
 27257,Kuro_Akuma_Card,Kuro Akuma Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 300258,Lava_Eater_Card,Lavaeter Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 4663,Leaf_Lunatic_Card,Leaf Lunatic Card,6,20,,10,,,,,,,,64,,,,,{ bonus bMaxSP,5; },{},{}
-4520,Leak_Card,Leak Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
+4520,Leak_Card,Leak Card,6,20,,10,,,,,,,,4,,,,,{ bonus bStr,3; bonus2 bAddEffWhenHit,Eff_Confusion,100; bonus2 bAddEffWhenHit,Eff_Stun,100; bonus2 bAddEffMagicWhenHit,Eff_Confusion,100; bonus2 bAddEffMagicWhenHit,Eff_Stun,100; },{},{}
 27158,Les_Card,Les Card,6,20,,10,,,,,,,,32,,,,,{ bonus2 bSubEle,Ele_Wind,30; },{},{}
 4597,LichternB_Card,Lichtern Blue Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Water,(getrefine()>=9?10:5); },{},{}
 4600,LichternG_Card,Lichtern Yellow Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Earth,(getrefine()>=9?10:5); },{},{}
 4599,LichternR_Card,Lichtern Red Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Fire,(getrefine()>=9?10:5); },{},{}
 4598,LichternY_Card,Lichtern Green Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMatk,10; bonus2 bMagicAtkEle,Ele_Ghost,(getrefine()>=9?10:5); },{},{}
 27025,Lich_Lord_Card,Lich Lord Card,6,20,,10,,,,,,,,128,,,,,{},{},{}
-4511,Little_Fatum_Card,Little Fatum Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4511,Little_Fatum_Card,Little Fatum Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bAddEffMagic,Eff_Silence,1000; },{},{}
 300255,Litus_Card,Litus Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 27103,LivingDead_Card,Living Dead Card,6,20,,10,,,,,,,,16,,,,,{ bonus bBaseAtk,20; bonus bUnbreakableWeapon,0; bonus bUnbreakableArmor,0; },{},{}
 27328,LivingDeath_Card,Corrupt Life Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMaxHP,500; bonus bMaxSP,50; bonus2 bSubRace,RC_Angel,-50; },{},{}
@@ -1167,7 +1167,7 @@
 300243,Lude_Gal_Card,Lude Gal Card,6,20,,10,,,,,,,,136,,,,,{ if (BaseJob == JOB_NOVICE) { bonus bMatkRate,10; bonus bMaxSP,500; } },{},{}
 4584,Manananggal_Card,Manananggal Card,6,20,,10,,,,,,,,2,,,,,{ bonus bSPDrainValue,1; bonus bMaxSPrate,-1; },{},{}
 4585,Mangkukulam_Card,Mangkukulam Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxSPrate,10; bonus bHPGainValue,-666; },{},{}
-27102,MattDrainliar_Card,Matt Drainliar Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
+27102,MattDrainliar_Card,Matt Drainliar Card,6,20,,10,,,,,,,,769,,,,,{ bonus2 bSubEle,Ele_Fire,25; },{},{}
 27148,Matter_Kimera_Card,Material Chimera Card,6,20,,10,,,,,,,,136,,,,,{ bonus bFlee,(BaseLevel >= 90 ? 20 : 10); },{},{}
 6717,MaxHP_Stone,Stamina Stone (Middle),6,10,,100,,,,,,,,0,,,,,{},{},{}
 6718,MaxSP_Stone,Magic Stone (Lower),6,10,,100,,,,,,,,0,,,,,{},{},{}
@@ -1175,7 +1175,7 @@
 27180,Mechaspider_Card,Mechaspider Card,6,20,,10,,,,,,,,8,,,,,{ bonus bBreakWeaponRate,1000; bonus bBreakArmorRate,1000; },{},{}
 4593,Menblatt_Card,Menblatt Card,6,20,,10,,,,,,,,4,,,,,{ bonus bLongAtkRate,readparam(bDex)/10; },{},{}
 27318,Miguel_Card,Miguel Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
-4510,Miming_Card,Miming Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4510,Miming_Card,Miming Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bAddEff,Eff_Stun,300; },{},{}
 27326,MinionOfMorocc_Card,Morocc's Minion Card,6,20,,10,,,,,,,,16,,,,,{ bonus bBaseAtk,100; bonus bAspdRate,25; bonus bMaxHPrate,-20; },{},{}
 4533,Mini_Octopus_Card,Octopus Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4673,Minstrel_Card,Minstel Alphoccio Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
@@ -1248,7 +1248,7 @@
 4633,P_Archer_Skeleton_Card,Enhanced Archer Skeleton Card,6,20,,10,,,,,,,,2,,,,,{ bonus bLongAtkRate,(BaseLevel>=100?12:10); },{},{}
 4446,P_Skeleton_Card,Enhanced Skeleton Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,15; bonus2 bAddEff,Eff_Stun,(BaseLevel>=100?300:200); },{},{}
 4634,P_Soldier_Skeleton_Card,Enhanced Soldier Skeleton Card,6,20,,10,,,,,,,,2,,,,,{ if (BaseLevel<100) { bonus bCritical,9; } else { bonus bCritical,10; bonus bCritAtkRate,5; } },{},{}
-4507,Q_Scaraba_Card,Queen Scaraba Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4507,Q_Scaraba_Card,Queen Scaraba Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bAddRace2,RC2_SCARABA,30; bonus3 bAddRace2DropItem,603,RC2_SCARABA,50; },{},{}
 300281,R001_Bestia_Card,R001-Bestia Card,6,20,,10,,,,,,,,64,,,,,{ bonus bUseSPrate,50; bonus bMatkRate,10; bonus2 bMagicAddRace,RC_Fish,50; bonus2 bMagicAddRace,RC_Insect,50; },{},{}
 27319,R48_85_Bestia_Card,R48-85-BESTIA Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bAddEle,Ele_Poison,40; },{},{}
 4572,Randel_Card,Randel Card,6,20,,10,,,,,,,,4,,,,,{ bonus bFlee,10; skill "CR_AUTOGUARD",3; },{},{}
@@ -1270,7 +1270,7 @@
 27259,Rechenier_Card,Licheniyes Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
 300079,Redpepper_Card,Red Pepper Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bMagicAddRace,RC_Fish,30; bonus2 bMagicAddRace,RC_Formless,30; bonus2 bMagicAddEle,Ele_Holy,30; bonus2 bMagicAddEle,Ele_Water,30; },{},{}
 300080,Redpepper_H_Card,Senior Red Pepper Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bMagicAddRace,RC_Fish,50; bonus2 bMagicAddRace,RC_Formless,50; bonus2 bMagicAddEle,Ele_Holy,50; bonus2 bMagicAddEle,Ele_Water,50; },{},{}
-4531,Red_Eruma_Card,Red Eruma Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
+4531,Red_Eruma_Card,Red Eruma Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bAddEffMagic,Eff_Curse,100; },{},{}
 300265,Regen_Scientist_Card,Regenschirm Scientist Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 27015,RepairRobot_T_Card,Repair Robot Turbo Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 300105,Roaming_Splbook_Card,Roaming Spellbook Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
@@ -1525,7 +1525,7 @@
 4464,Aunoe_Card,Aunoe Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritAtkRate,20; },{},{}
 4465,Panat_Card,Fanat Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,10; if (getiteminfo(getequipid(EQI_HAND_R),11)==3) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; } },{},{}
 4466,Beholder_Master_Card,Beholder Master Card,6,20,,10,,,,,,,,2,,,,,{ bonus bLongAtkRate,3; if (getiteminfo(getequipid(EQI_HAND_R),11)==11) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; } },{},{}
-4467,Heavy_Metaling_Card,Heavy Metaling Card,6,20,,10,,,,,,,,64,,,,,{ bonus bStr,2; if (BaseClass==Job_Merchant) bonus2 bSkillAtk,"MC_CARTREVOLUTION",50; },{},{}
+4467,Heavy_Metaling_Card,Heavy Metaling Card,6,20,,10,,,,,,,,64,,,,,{ bonus bStr,2; if (BaseClass==Job_Merchant) { bonus2 bSkillAtk,"MC_CARTREVOLUTION",50; bonus2 bSkillUseSP,"MC_CARTREVOLUTION",12; } },{},{}
 4469,Naga_Card,Naga Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Fish,10; },{},{}
 4475,Cobalt_Mineral_Card,Cobalt Mineral Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Formless,10; },{},{}
 4477,Hell_Apocalips_Card,Hell Apocalypse Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Demon,10; },{},{}
