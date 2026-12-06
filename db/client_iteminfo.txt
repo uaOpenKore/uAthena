@@ -216,3 +216,5 @@
 8213	Ench Move speed +1%	^0000FFMove speed +1%^000000\nAn enchantment put into a hidden card cell by the Enchanter (cell 1 strength).\nFound on: shoes, accessories.
 8214	Ench Move speed +2%	^0000FFMove speed +2%^000000\nAn enchantment put into a hidden card cell by the Enchanter (cell 2 strength).\nFound on: shoes, accessories.
 8215	Ench Move speed +3%	^0000FFMove speed +3%^000000\nAn enchantment put into a hidden card cell by the Enchanter (cells 3 and 4 strength).\nFound on: shoes, accessories.
+6495	Eden Merit Badge	A badge the Eden Group gives for its missions.\nTrade it at Merry Badger in the Eden Group headquarters.\nWeight: 0
+6549	Courtesy Ticket	A ticket the Eden Group gives to its members.\nCannot be dropped, traded or stored.\nWeight: 0

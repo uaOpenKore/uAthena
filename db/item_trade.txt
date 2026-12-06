@@ -274,3 +274,4 @@
 // Eden Group Mark: membership = the mark in the inventory; keep it there (S. 06.12)
 6219,123,100	// Para_Team_Mark
 22508,123,100	// Para_Team_Mark_
+6549,123,100	// Courtesy Ticket (Eden): no drop/trade/sell/cart/storage, like rA

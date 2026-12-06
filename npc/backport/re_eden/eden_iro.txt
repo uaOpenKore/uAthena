@@ -1132,9 +1132,10 @@ moc_para01,30,187,4	script	Mail Annex Station	888,{
 	case 1:
 		mes "[Mail Annex Station]";
 		mes "Sending you to the Mail Annex Room.";
-		close2;
-		warp "auction_03",151,23;
-		end;
+		// uaRO: auction_03 (the Mail Annex) is not on this server
+		mes "[Mail Annex Station]";
+		mes "Sorry, the Mail Annex is closed for now.";
+		close;
 	case 2:
 		mes "[Mail Annex Station]";
 		mes "Ok then!";

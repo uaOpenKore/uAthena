@@ -20,561 +20,561 @@
 
 // Main Quest :: TutorialVer2
 //============================================================
-//[BACKPORT-UNRESOLVED:getmercinfo] moc_para01,34,178,3	script	Tutorial Instructor	904,{
-//[BACKPORT-UNRESOLVED:getmercinfo] 	if (Class == Job_Novice) {
+moc_para01,34,178,3	script	Tutorial Instructor	904,{
+	if (Class == Job_Novice) {
 		// Fall through
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9167) == -1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 	OnStartQuest:
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (@tutorial_restart) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			set .@tutorial_restart,1;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			set @tutorial_restart,0;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Lately, it has been said that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "they are developing ways to add options";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "to put in sockets or add statuses";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "on equipment that normally don't have it.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "They call that ^006400Enchant^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "After seeing that being developed,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "I was so inspired by it";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "that I worked hard to discover";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "a way to do it and I finally";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "made my own way to ^006400Enchant^000000!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "But in order do to this";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "I need some special materials.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "If you're okay with it...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Do you think you can";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "help me out by gathering them?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		switch(select("Sure, I can help out!:I'm a little busy right now...")) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 1:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "However, looking at you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "in your current state makes me";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "doubt your ability to gather";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "the items I need...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Well, I guess if you employ";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "a ^006400Mercenary^000000 for this";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "then I think I can entrust you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "with my requests... right?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "In order to employ a Mercenary,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "go find the ^006400Mercenary Guild^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "which is by the front door of ^8B4513Prontera^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Go to the ^006400Information Agent^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "and ask them where the ^006400Mercenary Guild Official^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "is located and they will let you know.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			if (.@tutorial_restart) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9167;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9168;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9169;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9170;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9171;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9172;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				completequest 9173;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				erasequest 9173;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Now... Hurry and employ";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "a ^006400Mercenary^000000 and come back to me!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			setquest 9167;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 2:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Well since you said you're busy";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "I can't be helped...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "When you're not so busy, come find me again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9167) == 0 || checkquest(9167) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (!getmercinfo(1)) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "You haven't gotten a mercenary yet.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "In order to employ a Mercenary,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "go find the ^006400Mercenary Guild^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "which is by the front door of ^8B4513Prontera^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Go to the ^006400Information Agent^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "and ask them where the ^006400Mercenary Guild Official^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "is located and they will let you know.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Now... Hurry and employ";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "a ^006400Mercenary^000000 and come back to me!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "If a 006400Mercenary^000000 gives you direct effect";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "by fighting for you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "then a ^006400Pet^000000 helps you indirectly with their";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "abilities and varied appearances,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "and it captures your heart.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Try raising a ^006400Pet^000000 in the future as well.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Now, let's see... In order to";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "get this ^006400Enchant^000000 to succeed";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "you have to go gather some materials for me...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "What I need is...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "..............";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		select("I don't think I heard you clearly...");
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "I really don't like to repeat myself..";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "If you ask me again like that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "does it just make your mouth tired?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "In these situations, open your ^006400Quest Window^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "and you can see what is requested of you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "and the details of my request.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "If you look at the top left";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "in the area with the information,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "it says ^006400QUEST^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "and if you click that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "it'll show all information";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "that pertains to the request.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Once you verify what materials";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "you need go gather from";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "the ^006400Quest Window^000000,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "come find and talk to me again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		completequest 9167;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		setquest 9168;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9168) == 0 || checkquest(9168) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (checkweight(607,1) == 0) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			if (MaxWeight - Weight < getiteminfo(607, ITEMINFO_WEIGHT)) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "You seemed to be sluggish with a lot of items";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "in your inventory making you heavy...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "It'll be hard to do my request";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "when you're heavy with all that junk!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Go empty out your inventory and come back to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			} else {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "It seems that you have";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "one too many items on you...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "If you want to help me out";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "then you're gonna have to put some";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "stuff away then come back.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Did you open your ^006400Quest Window^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "to verify the materials?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		switch(select("Yup!:No...:Where is the Quest Window...")) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 1:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Oh yeah? Then shall I test you to see";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "if you really checked it?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Write down what material I asked you to get.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			input .@inputstr$;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			if (.@inputstr$ == "10 Jellopy") {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Good, you know.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Now, are you feeling pretty familiar";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "about the ^006400Quest Window^000000?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "But there is an issue...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "You know what material to collect,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "but gathering that won't be easy.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Also, there is one thing";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "I absolutely think you need to try.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "And that is...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "the ^006400Universal Silver Catalog^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "The ^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "can be obtained from";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "the ^0000FFCatalogue Wizard^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "that is located in the Eden Group Headquarter.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Now, go and obtain";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "a ^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "then come back and talk to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				completequest 9168;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				setquest 9169;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "You... still don't seem";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "to know much about the";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400Quest Window^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "I will inform you again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			break;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 2:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Hurry and check to see";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "what materials are required in";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "your ^006400Quest Window^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 3:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			break;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "If you look at the top left";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "in the area with the information,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "it says ^006400QUEST^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "and if you click that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "it'll show all information";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "that pertains to the request.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Once you verify what materials";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "you need go gather from";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "the ^006400Quest Window^000000,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "come find and talk to me again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9169) == 0 || checkquest(9169) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (countitem(12580) == 0) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Hmm? So I noticed that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "you haven't gone and picked up a";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400Universal Silver Catalog^000000 yet!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "You can get the";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "from the ^0000FFCatalogue Wizard^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "who is located in the Eden Group Headquarter.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "So, go and get the";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "then come back to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Oh! You managed to get a";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "^006400Universal Silver Catalog^000000!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "This lets you browse and search";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "through all the various stores";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "that are on the same map and";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "are open for vending.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "It only costs 200 zeny for one";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "of these and with it you can";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "search up to 10 times.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "You can say that it's a necessity.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "So, go to the area you want";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "and try out the ^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "then come and find me";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "after you've done this.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		completequest 9169;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		setquest 9170;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9170) == 0 || checkquest(9170) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (countitem(12580)) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Hmm... It seems that you still have";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "the ^006400Universal Silver Catalog^000000 in your inventory.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Since you're saying you forgot how to use it";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "I'll explain it to you again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "You see... the ^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "lets you browse and search";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "through all the various stores";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "that are on the same map and";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "are open for vending.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "So, go to the area you want";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "and try out the ^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "them come and find me";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "after you've done this.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "How do you feel after trying out";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "the ^006400Universal Silver Catalog^000000?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "It feels a lot easier than";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "going through each individual";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "vendor and finding the item";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "you need, right?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Now, go out and gather";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "the materials I need and";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "I will make sure to give you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "a fantastic ^006400enchant^000000!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "I'll be waiting!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		completequest 9170;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		setquest 9171;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9171) == 0 || checkquest(9171) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (countitem(909) < 10) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "It seems you didn't bring";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "enough materials. Did you forget";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "what you needed to gather?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			switch(select("Yeah...:Nope!")) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "I've been told that if you click the";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "thing on the top left that says";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "^006400QUEST^000000, it'll show you all";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "the information that you need";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "that pertains to your requests.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Once you gather all the materials";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "that are listed in your ^006400Quest Window^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "come and talk to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "When you gather the items";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "come to me and I will show you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "an awesome ^006400ENCHANT^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "I'll be waiting!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (checkweight(607,6) == 0) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			if (MaxWeight - Weight < getiteminfo(607, ITEMINFO_WEIGHT)) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Your inventory seems to be really full";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "with various stuff... Do you think";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "you can get anything done when you're so";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "weighed down? Go put some stuff away";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "then come back to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			} else {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "You seem to have too much stuff";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "in your inventory... Go put some";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "stuff away then come back to me";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "when you have less suff on you.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "You got everything I asked for!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "So~ Shall we start on the awesome";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Enchant that I found and developed?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		specialeffect EF_BASH3D2;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Okay! Now for the first skill!!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "To add a new ability to your armor...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "^006400HIDDEN SOCKET ENCHANT^000000!!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		specialeffect EF_BASH3D2;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "And for the second skill!!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "To add a new socket into your";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "weapon and shield...";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "^006400SOCKET ENCHANT^000000!!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "There. The Enchant is done. You can't understand the process by just watching me, so I'll let you look at the items themselves.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		delitem 909,10; //Jellopy
-//[BACKPORT-UNRESOLVED:getmercinfo] 		completequest 9171;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		setquest 9172;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		getitem2 15033,1,1,0,0,0,0,0,4702; //Tutorial_Mattle[Strength3]
-//[BACKPORT-UNRESOLVED:getmercinfo] 		getitem 15033,1; //Tutorial_Mattle
-//[BACKPORT-UNRESOLVED:getmercinfo] 		getitem 15034,1; //Tutorial_Mattle_
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Those items cannot be";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "worn or traded so don't even";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "think about running away with them.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "When you're done looking at them,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "give them back to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9172) == 0 || checkquest(9172) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		if (countitem(15033) == 0 || countitem(15034) == 0) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "What did you do with the Enchanted";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "items I lent to you to look at?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Until you bring back the fruits of";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "my labor, I don't want to talk to you,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "let alone see your face.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Are you done looking over";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "the items I Enchanted?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		switch(select("Yes, thank you.:I haven't looked at them yet.")) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 1:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "So what did you think after inspecting it? Now that you've looked at an actual Enchanted item, do you understand it?";
+	} else if (checkquest(9167) == -1) {
+	OnStartQuest:
+		if (@tutorial_restart) {
+			set .@tutorial_restart,1;
+			set @tutorial_restart,0;
+		}
+		mes "[Tutorial Instructor]";
+		mes "Lately, it has been said that";
+		mes "they are developing ways to add options";
+		mes "to put in sockets or add statuses";
+		mes "on equipment that normally don't have it.";
+		mes "They call that ^006400Enchant^000000.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "After seeing that being developed,";
+		mes "I was so inspired by it";
+		mes "that I worked hard to discover";
+		mes "a way to do it and I finally";
+		mes "made my own way to ^006400Enchant^000000!";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "But in order do to this";
+		mes "I need some special materials.";
+		mes "If you're okay with it...";
+		mes "Do you think you can";
+		mes "help me out by gathering them?";
+		next;
+		switch(select("Sure, I can help out!:I'm a little busy right now...")) {
+		case 1:
+			mes "[Tutorial Instructor]";
+			mes "However, looking at you";
+			mes "in your current state makes me";
+			mes "doubt your ability to gather";
+			mes "the items I need...";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Well, I guess if you employ";
+			mes "a ^006400Mercenary^000000 for this";
+			mes "then I think I can entrust you";
+			mes "with my requests... right?";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "In order to employ a Mercenary,";
+			mes "go find the ^006400Mercenary Guild^000000";
+			mes "which is by the front door of ^8B4513Prontera^000000.";
+			mes "Go to the ^006400Information Agent^000000";
+			mes "and ask them where the ^006400Mercenary Guild Official^000000";
+			mes "is located and they will let you know.";
+			next;
+			if (.@tutorial_restart) {
+				erasequest 9167;
+				erasequest 9168;
+				erasequest 9169;
+				erasequest 9170;
+				erasequest 9171;
+				erasequest 9172;
+				completequest 9173;
+				erasequest 9173;
+			}
+			mes "[Tutorial Instructor]";
+			mes "Now... Hurry and employ";
+			mes "a ^006400Mercenary^000000 and come back to me!";
+			setquest 9167;
+			close;
+		case 2:
+			mes "[Tutorial Instructor]";
+			mes "Well since you said you're busy";
+			mes "I can't be helped...";
+			mes "When you're not so busy, come find me again.";
+			close;
+		}
+	} else if (checkquest(9167) == 0 || checkquest(9167) == 1) {
+		if (!getmercinfo(1)) {
+			mes "[Tutorial Instructor]";
+			mes "You haven't gotten a mercenary yet.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "In order to employ a Mercenary,";
+			mes "go find the ^006400Mercenary Guild^000000";
+			mes "which is by the front door of ^8B4513Prontera^000000.";
+			mes "Go to the ^006400Information Agent^000000";
+			mes "and ask them where the ^006400Mercenary Guild Official^000000";
+			mes "is located and they will let you know.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Now... Hurry and employ";
+			mes "a ^006400Mercenary^000000 and come back to me!";
+			close;
+		}
+		mes "[Tutorial Instructor]";
+		mes "Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "If a 006400Mercenary^000000 gives you direct effect";
+		mes "by fighting for you";
+		mes "then a ^006400Pet^000000 helps you indirectly with their";
+		mes "abilities and varied appearances,";
+		mes "and it captures your heart.";
+		mes "Try raising a ^006400Pet^000000 in the future as well.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "Now, let's see... In order to";
+		mes "get this ^006400Enchant^000000 to succeed";
+		mes "you have to go gather some materials for me...";
+		mes "What I need is...";
+		mes "..............";
+		next;
+		select("I don't think I heard you clearly...");
+		mes "[Tutorial Instructor]";
+		mes "I really don't like to repeat myself..";
+		mes "If you ask me again like that";
+		mes "does it just make your mouth tired?";
+		mes "In these situations, open your ^006400Quest Window^000000";
+		mes "and you can see what is requested of you";
+		mes "and the details of my request.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "If you look at the top left";
+		mes "in the area with the information,";
+		mes "it says ^006400QUEST^000000";
+		mes "and if you click that";
+		mes "it'll show all information";
+		mes "that pertains to the request.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "Once you verify what materials";
+		mes "you need go gather from";
+		mes "the ^006400Quest Window^000000,";
+		mes "come find and talk to me again.";
+		completequest 9167;
+		setquest 9168;
+		close;
+	} else if (checkquest(9168) == 0 || checkquest(9168) == 1) {
+		if (checkweight(607,1) == 0) {
+			if (MaxWeight - Weight < getiteminfo(607, ITEMINFO_WEIGHT)) {
+				mes "[Tutorial Instructor]";
+				mes "You seemed to be sluggish with a lot of items";
+				mes "in your inventory making you heavy...";
+				mes "It'll be hard to do my request";
+				mes "when you're heavy with all that junk!";
+				mes "Go empty out your inventory and come back to me.";
+				close;
+			} else {
+				mes "[Tutorial Instructor]";
+				mes "It seems that you have";
+				mes "one too many items on you...";
+				mes "If you want to help me out";
+				mes "then you're gonna have to put some";
+				mes "stuff away then come back.";
+				close;
+			}
+		}
+		mes "[Tutorial Instructor]";
+		mes "Did you open your ^006400Quest Window^000000";
+		mes "to verify the materials?";
+		next;
+		switch(select("Yup!:No...:Where is the Quest Window...")) {
+		case 1:
+			mes "[Tutorial Instructor]";
+			mes "Oh yeah? Then shall I test you to see";
+			mes "if you really checked it?";
+			mes "Write down what material I asked you to get.";
+			next;
+			input .@inputstr$;
+			if (.@inputstr$ == "10 Jellopy") {
+				mes "[Tutorial Instructor]";
+				mes "Good, you know.";
+				mes "Now, are you feeling pretty familiar";
+				mes "about the ^006400Quest Window^000000?";
+				mes "But there is an issue...";
+				mes "You know what material to collect,";
+				mes "but gathering that won't be easy.";
+				next;
+				mes "[Tutorial Instructor]";
+				mes "Also, there is one thing";
+				mes "I absolutely think you need to try.";
+				mes "And that is...";
+				mes "the ^006400Universal Silver Catalog^000000.";
+				next;
+				mes "[Tutorial Instructor]";
+				mes "The ^006400Universal Silver Catalog^000000";
+				mes "can be obtained from";
+				mes "the ^0000FFCatalogue Wizard^000000";
+				mes "that is located in the Eden Group Headquarter.";
+				next;
+				mes "[Tutorial Instructor]";
+				mes "Now, go and obtain";
+				mes "a ^006400Universal Silver Catalog^000000";
+				mes "then come back and talk to me.";
+				completequest 9168;
+				setquest 9169;
+				close;
+			}
+			mes "[Tutorial Instructor]";
+			mes "You... still don't seem";
+			mes "to know much about the";
+			mes "^006400Quest Window^000000.";
+			mes "I will inform you again.";
+			next;
+			break;
+		case 2:
+			mes "[Tutorial Instructor]";
+			mes "Hurry and check to see";
+			mes "what materials are required in";
+			mes "your ^006400Quest Window^000000.";
+			close;
+		case 3:
+			break;
+		}
+		mes "[Tutorial Instructor]";
+		mes "If you look at the top left";
+		mes "in the area with the information,";
+		mes "it says ^006400QUEST^000000";
+		mes "and if you click that";
+		mes "it'll show all information";
+		mes "that pertains to the request.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "Once you verify what materials";
+		mes "you need go gather from";
+		mes "the ^006400Quest Window^000000,";
+		mes "come find and talk to me again.";
+		close;
+	} else if (checkquest(9169) == 0 || checkquest(9169) == 1) {
+		if (countitem(12580) == 0) {
+			mes "[Tutorial Instructor]";
+			mes "Hmm? So I noticed that";
+			mes "you haven't gone and picked up a";
+			mes "^006400Universal Silver Catalog^000000 yet!";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "You can get the";
+			mes "^006400Universal Silver Catalog^000000";
+			mes "from the ^0000FFCatalogue Wizard^000000";
+			mes "who is located in the Eden Group Headquarter.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "So, go and get the";
+			mes "^006400Universal Silver Catalog^000000";
+			mes "then come back to me.";
+			close;
+		}
+		mes "[Tutorial Instructor]";
+		mes "Oh! You managed to get a";
+		mes "^006400Universal Silver Catalog^000000!";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "This lets you browse and search";
+		mes "through all the various stores";
+		mes "that are on the same map and";
+		mes "are open for vending.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "It only costs 200 zeny for one";
+		mes "of these and with it you can";
+		mes "search up to 10 times.";
+		mes "You can say that it's a necessity.";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "So, go to the area you want";
+		mes "and try out the ^006400Universal Silver Catalog^000000";
+		mes "then come and find me";
+		mes "after you've done this.";
+		completequest 9169;
+		setquest 9170;
+		close;
+	} else if (checkquest(9170) == 0 || checkquest(9170) == 1) {
+		if (countitem(12580)) {
+			mes "[Tutorial Instructor]";
+			mes "Hmm... It seems that you still have";
+			mes "the ^006400Universal Silver Catalog^000000 in your inventory.";
+			mes "Since you're saying you forgot how to use it";
+			mes "I'll explain it to you again.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "You see... the ^006400Universal Silver Catalog^000000";
+			mes "lets you browse and search";
+			mes "through all the various stores";
+			mes "that are on the same map and";
+			mes "are open for vending.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "So, go to the area you want";
+			mes "and try out the ^006400Universal Silver Catalog^000000";
+			mes "them come and find me";
+			mes "after you've done this.";
+			close;
+		}
+		mes "[Tutorial Instructor]";
+		mes "How do you feel after trying out";
+		mes "the ^006400Universal Silver Catalog^000000?";
+		mes "It feels a lot easier than";
+		mes "going through each individual";
+		mes "vendor and finding the item";
+		mes "you need, right?";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "Now, go out and gather";
+		mes "the materials I need and";
+		mes "I will make sure to give you";
+		mes "a fantastic ^006400enchant^000000!";
+		mes "I'll be waiting!";
+		completequest 9170;
+		setquest 9171;
+		close;
+	} else if (checkquest(9171) == 0 || checkquest(9171) == 1) {
+		if (countitem(909) < 10) {
+			mes "[Tutorial Instructor]";
+			mes "It seems you didn't bring";
+			mes "enough materials. Did you forget";
+			mes "what you needed to gather?";
+			next;
+			switch(select("Yeah...:Nope!")) {
+			case 1:
+				mes "[Tutorial Instructor]";
+				mes "I've been told that if you click the";
+				mes "thing on the top left that says";
+				mes "^006400QUEST^000000, it'll show you all";
+				mes "the information that you need";
+				mes "that pertains to your requests.";
+				next;
+				mes "[Tutorial Instructor]";
+				mes "Once you gather all the materials";
+				mes "that are listed in your ^006400Quest Window^000000";
+				mes "come and talk to me.";
+				close;
+			case 2:
+				mes "[Tutorial Instructor]";
+				mes "When you gather the items";
+				mes "come to me and I will show you";
+				mes "an awesome ^006400ENCHANT^000000.";
+				mes "I'll be waiting!";
+				close;
+			}
+		}
+		if (checkweight(607,6) == 0) {
+			if (MaxWeight - Weight < getiteminfo(607, ITEMINFO_WEIGHT)) {
+				mes "[Tutorial Instructor]";
+				mes "Your inventory seems to be really full";
+				mes "with various stuff... Do you think";
+				mes "you can get anything done when you're so";
+				mes "weighed down? Go put some stuff away";
+				mes "then come back to me.";
+				close;
+			} else {
+				mes "[Tutorial Instructor]";
+				mes "You seem to have too much stuff";
+				mes "in your inventory... Go put some";
+				mes "stuff away then come back to me";
+				mes "when you have less suff on you.";
+				close;
+			}
+		}
+		mes "[Tutorial Instructor]";
+		mes "You got everything I asked for!";
+		mes "So~ Shall we start on the awesome";
+		mes "Enchant that I found and developed?";
+		next;
+		specialeffect EF_BASH3D2;
+		mes "[Tutorial Instructor]";
+		mes "Okay! Now for the first skill!!";
+		mes "To add a new ability to your armor...";
+		mes "^006400HIDDEN SOCKET ENCHANT^000000!!";
+		next;
+		specialeffect EF_BASH3D2;
+		mes "[Tutorial Instructor]";
+		mes "And for the second skill!!";
+		mes "To add a new socket into your";
+		mes "weapon and shield...";
+		mes "^006400SOCKET ENCHANT^000000!!";
+		next;
+		mes "[Tutorial Instructor]";
+		mes "There. The Enchant is done. You can't understand the process by just watching me, so I'll let you look at the items themselves.";
+		delitem 909,10; //Jellopy
+		completequest 9171;
+		setquest 9172;
+		getitem2 15033,1,1,0,0,0,0,0,4702; //Tutorial_Mattle[Strength3]
+		getitem 15033,1; //Tutorial_Mattle
+		getitem 15034,1; //Tutorial_Mattle_
+		next;
+		mes "[Tutorial Instructor]";
+		mes "Those items cannot be";
+		mes "worn or traded so don't even";
+		mes "think about running away with them.";
+		mes "When you're done looking at them,";
+		mes "give them back to me.";
+		close;
+	} else if (checkquest(9172) == 0 || checkquest(9172) == 1) {
+		if (countitem(15033) == 0 || countitem(15034) == 0) {
+			mes "[Tutorial Instructor]";
+			mes "What did you do with the Enchanted";
+			mes "items I lent to you to look at?";
+			mes "Until you bring back the fruits of";
+			mes "my labor, I don't want to talk to you,";
+			mes "let alone see your face.";
+			close;
+		}
+		mes "[Tutorial Instructor]";
+		mes "Are you done looking over";
+		mes "the items I Enchanted?";
+		next;
+		switch(select("Yes, thank you.:I haven't looked at them yet.")) {
+		case 1:
+			mes "[Tutorial Instructor]";
+			mes "So what did you think after inspecting it? Now that you've looked at an actual Enchanted item, do you understand it?";
 			// Item deletions moved below to prevent errors.
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Thanks to you I was able to see great results of my research and study.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "If you have any questions about anything that I discussed with you, I will tell you everything! Thanks for your hard work!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			delitem 15033,2;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			delitem 15034,1;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			completequest 9172;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			setquest 9173;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			getexp 5000,2500;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 2:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Take your time to look them over";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "then bring them back to me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 	} else if (checkquest(9173) == 0 || checkquest(9173) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		mes "Do you have any questions?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 		next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		switch(select("Can I do the same quest again?:About the Quest Window...:About ENCHANT...:About Searching Vends...:About Mercenary and Pets...:End Conversation.")) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 1:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			if (checkquest(9173,PLAYTIME) == 0 || checkquest(9173,PLAYTIME) == 1) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "The one method to do the same quests repeatdedly is to do the ^006400Daily Quests^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Once you complete a ^006400Daily Quest^000000 and turn it in, wait about a day then come back to get the request and do it all over again!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "If you received a daily quest, look at bottom right of the ^006400Quest Window^000000. There is a section that is called ^006400LIMITED^000000. In that section, it'll tell you how much time needs to pass before you can pick up another daily quest.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "It seems you still have some time left to wait out after finishing my quest. Wait it out a bit more, then come find me and you can get the same quest again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "It seems that about a day has passed since you've finished my quest. Alright, so like the ^006400Daily Quests^000000, you can get a quest from me. Did you want to proceed?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			switch(select("Yes:No")) {
-//[BACKPORT-UNRESOLVED:getmercinfo] 			case 1:
-//[BACKPORT-UNRESOLVED:getmercinfo] 				set @tutorial_restart,1;
-//[BACKPORT-UNRESOLVED:getmercinfo] 				goto OnStartQuest;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			case 2:
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				mes "Okay. But if you change your mind and want to receive a quest, come find me.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 				close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			}
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 2:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "They say that the ^006400Quest Window^000000 details out everything you need to know about your quests.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "If you look at the top left";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "in the area with the information,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "it says ^006400QUEST^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "and if you click that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "it'll show all information";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "that pertains to the request.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Using the ^006400Quest Window^000000 will make your life easier. It'll tell you where to go, what items to get or who to find and etc.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 3:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400ENCHANT^000000, in general, is divided into two parts: ^006400SOCKET ENCHANT^000000 and ^006400HIDDEN SOCKET ENCHANT^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400SOCKET ENCHANT^000000 is used to add a SOCKET into equipments and ^006400HIDDEN SOCKET ENCHANT^000000 is used to put in stats into a socket of an armor.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Of course, in order to do this we are in need of some materials and there is a chance that it may fail, but that's the risk you're taking.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "The people who do the ^006400SOCKET ENCHANT^000000 can be found in ^8B4513Prontera, Morocc, Payon,^000000. ^8B4513Rhitalzen^000000 is in the Refinery and ^0000FFSeiyablem^000000 and ^0000FFReiablem^000000 can be found near the entrance.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "The one who does ^006400HIDDEN SOCKET ENCHANT^000000 is found at the 6 o'clock location of ^8B4513Prontera^000000. Look for the ^0000FFCraftman Apprentice^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Do you think you understand a little bit more about ^006400ENCHANT^000000?";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 4:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "^006400Vend Search^000000 can be utilized by the ^006400Universal Silver Catalog^000000 item. Since you search through as vends on that map, it'll make it easier for you to find the item that you're looking for.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "The ^006400Universal Silver Catalog^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "can be obtained from ";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "the ^0000FFCatalogue Wizard^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "that is located in the Eden Group Headquarter.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "It only costs 200 zeny for one";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "of these and with it you can";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "search up to 10 times.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "You can say that it's a necessity.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "So, are you getting familiar with ^006400Vend Search^000000? Don't just stand there and listen to me. Go ahead and try it for yourself!";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 5:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Depending on what you need, ^006400Mercenary^000000 and ^006400Pet^000000 can be used in various ways.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "If a 006400Mercenary^000000 gives you direct effect";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "by fighting for you";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "then a ^006400Pet^000000 helps you indirectly with their";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "abilities and varied appearances,";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "and it captures your heart.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "In order to employ a Mercenary";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Go find the ^006400Mercenary Guild^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "which is by the front door of ^8B4513Prontera^000000.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Go to the ^006400Information Agent^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "and ask them where the ^006400Mercenary Guild Official^000000";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "is located and they will let you know.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "In order to get a ^006400Pet^000000, while hunting you will obtain taming items. Use the tame on the monster it's for and you can get a pet.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Because there is a chance for failure, please use the taming item with great care.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "That aside... you can get a ^006400Mercenary^000000 from the Mercenary Guild and you can get a ^006400Pet^000000 by trading or buying it from another player.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			next;
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "Now, do you understand a bit more about using a ^006400Mercenary^000000 and a ^006400Pet^000000? I hope you get a chance to use them in the future.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		case 6:
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			mes "If you have any questions, come find me again.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 			close;
-//[BACKPORT-UNRESOLVED:getmercinfo] 		}
-//[BACKPORT-UNRESOLVED:getmercinfo] 	}
-//[BACKPORT-UNRESOLVED:getmercinfo] 	mes "[Tutorial Instructor]";
-//[BACKPORT-UNRESOLVED:getmercinfo] 	mes "Lately, it has been said that";
-//[BACKPORT-UNRESOLVED:getmercinfo] 	mes "they are developing ways to add options";
-//[BACKPORT-UNRESOLVED:getmercinfo] 	mes "to put in sockets or add statuses";
-//[BACKPORT-UNRESOLVED:getmercinfo] 	mes "on equipment that normally don't have it.";
-//[BACKPORT-UNRESOLVED:getmercinfo] 	close;
-//[BACKPORT-UNRESOLVED:getmercinfo] }
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Thanks to you I was able to see great results of my research and study.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "If you have any questions about anything that I discussed with you, I will tell you everything! Thanks for your hard work!";
+			delitem 15033,2;
+			delitem 15034,1;
+			completequest 9172;
+			setquest 9173;
+			getexp 5000,2500;
+			close;
+		case 2:
+			mes "[Tutorial Instructor]";
+			mes "Take your time to look them over";
+			mes "then bring them back to me.";
+			close;
+		}
+	} else if (checkquest(9173) == 0 || checkquest(9173) == 1) {
+		mes "[Tutorial Instructor]";
+		mes "Do you have any questions?";
+		next;
+		switch(select("Can I do the same quest again?:About the Quest Window...:About ENCHANT...:About Searching Vends...:About Mercenary and Pets...:End Conversation.")) {
+		case 1:
+			if (checkquest(9173,PLAYTIME) == 0 || checkquest(9173,PLAYTIME) == 1) {
+				mes "[Tutorial Instructor]";
+				mes "The one method to do the same quests repeatdedly is to do the ^006400Daily Quests^000000.";
+				next;
+				mes "[Tutorial Instructor]";
+				mes "Once you complete a ^006400Daily Quest^000000 and turn it in, wait about a day then come back to get the request and do it all over again!";
+				mes "[Tutorial Instructor]";
+				mes "If you received a daily quest, look at bottom right of the ^006400Quest Window^000000. There is a section that is called ^006400LIMITED^000000. In that section, it'll tell you how much time needs to pass before you can pick up another daily quest.";
+				next;
+				mes "[Tutorial Instructor]";
+				mes "It seems you still have some time left to wait out after finishing my quest. Wait it out a bit more, then come find me and you can get the same quest again.";
+				close;
+			}
+			mes "[Tutorial Instructor]";
+			mes "It seems that about a day has passed since you've finished my quest. Alright, so like the ^006400Daily Quests^000000, you can get a quest from me. Did you want to proceed?";
+			next;
+			switch(select("Yes:No")) {
+			case 1:
+				set @tutorial_restart,1;
+				goto OnStartQuest;
+			case 2:
+				mes "[Tutorial Instructor]";
+				mes "Okay. But if you change your mind and want to receive a quest, come find me.";
+				close;
+			}
+		case 2:
+			mes "[Tutorial Instructor]";
+			mes "They say that the ^006400Quest Window^000000 details out everything you need to know about your quests.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "If you look at the top left";
+			mes "in the area with the information,";
+			mes "it says ^006400QUEST^000000";
+			mes "and if you click that";
+			mes "it'll show all information";
+			mes "that pertains to the request.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Using the ^006400Quest Window^000000 will make your life easier. It'll tell you where to go, what items to get or who to find and etc.";
+			close;
+		case 3:
+			mes "[Tutorial Instructor]";
+			mes "^006400ENCHANT^000000, in general, is divided into two parts: ^006400SOCKET ENCHANT^000000 and ^006400HIDDEN SOCKET ENCHANT^000000.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "^006400SOCKET ENCHANT^000000 is used to add a SOCKET into equipments and ^006400HIDDEN SOCKET ENCHANT^000000 is used to put in stats into a socket of an armor.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Of course, in order to do this we are in need of some materials and there is a chance that it may fail, but that's the risk you're taking.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "The people who do the ^006400SOCKET ENCHANT^000000 can be found in ^8B4513Prontera, Morocc, Payon,^000000. ^8B4513Rhitalzen^000000 is in the Refinery and ^0000FFSeiyablem^000000 and ^0000FFReiablem^000000 can be found near the entrance.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "The one who does ^006400HIDDEN SOCKET ENCHANT^000000 is found at the 6 o'clock location of ^8B4513Prontera^000000. Look for the ^0000FFCraftman Apprentice^000000.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Do you think you understand a little bit more about ^006400ENCHANT^000000?";
+			close;
+		case 4:
+			mes "[Tutorial Instructor]";
+			mes "^006400Vend Search^000000 can be utilized by the ^006400Universal Silver Catalog^000000 item. Since you search through as vends on that map, it'll make it easier for you to find the item that you're looking for.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "The ^006400Universal Silver Catalog^000000";
+			mes "can be obtained from ";
+			mes "the ^0000FFCatalogue Wizard^000000";
+			mes "that is located in the Eden Group Headquarter.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "It only costs 200 zeny for one";
+			mes "of these and with it you can";
+			mes "search up to 10 times.";
+			mes "You can say that it's a necessity.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "So, are you getting familiar with ^006400Vend Search^000000? Don't just stand there and listen to me. Go ahead and try it for yourself!";
+			close;
+		case 5:
+			mes "[Tutorial Instructor]";
+			mes "Depending on what you need, ^006400Mercenary^000000 and ^006400Pet^000000 can be used in various ways.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "If a 006400Mercenary^000000 gives you direct effect";
+			mes "by fighting for you";
+			mes "then a ^006400Pet^000000 helps you indirectly with their";
+			mes "abilities and varied appearances,";
+			mes "and it captures your heart.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "In order to employ a Mercenary";
+			mes "Go find the ^006400Mercenary Guild^000000";
+			mes "which is by the front door of ^8B4513Prontera^000000.";
+			mes "Go to the ^006400Information Agent^000000";
+			mes "and ask them where the ^006400Mercenary Guild Official^000000";
+			mes "is located and they will let you know.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "In order to get a ^006400Pet^000000, while hunting you will obtain taming items. Use the tame on the monster it's for and you can get a pet.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Because there is a chance for failure, please use the taming item with great care.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "That aside... you can get a ^006400Mercenary^000000 from the Mercenary Guild and you can get a ^006400Pet^000000 by trading or buying it from another player.";
+			next;
+			mes "[Tutorial Instructor]";
+			mes "Now, do you understand a bit more about using a ^006400Mercenary^000000 and a ^006400Pet^000000? I hope you get a chance to use them in the future.";
+			close;
+		case 6:
+			mes "[Tutorial Instructor]";
+			mes "If you have any questions, come find me again.";
+			close;
+		}
+	}
+	mes "[Tutorial Instructor]";
+	mes "Lately, it has been said that";
+	mes "they are developing ways to add options";
+	mes "to put in sockets or add statuses";
+	mes "on equipment that normally don't have it.";
+	close;
+}
 
 moc_para01,32,179,4	script	Tutorial Goal	895,{
 	if (checkweight(608,7) == 0) {
