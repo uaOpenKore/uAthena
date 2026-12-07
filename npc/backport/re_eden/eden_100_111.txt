@@ -945,7 +945,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 		callsub S_Hunting,13040,112000,186500,"Loli Ruri";
 		callsub S_Hunting,13042,106000,148000,"Medusa";
 		callsub S_Hunting,13044,112000,186500,"Anubis";
-		setarray .@quest_id[0],13004,13006,13008,130010,13012,13014,13016,13018,13020,13022,13024,13026,13041,13043,13045;
+		setarray .@quest_id[0],13004,13006,13008,13010,13012,13014,13016,13018,13020,13022,13024,13026,13041,13043,13045;
 		for (set .@i,0; .@i < 15; set .@i,.@i+1 ) {
 			if (checkquest(.@quest_id[.@i],PLAYTIME) == 2) {
 				erasequest .@quest_id[.@i];

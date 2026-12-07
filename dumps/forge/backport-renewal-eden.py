@@ -75,6 +75,8 @@ GAP_BUILTINS = (RA_BUILTINS - UA_BUILTINS) - {"DUPLICATE"}
 # verbatim (substring replace) after consumeitem, before generic gap-commenting; each
 # logged as SITEFIX. Keeps regeneration deterministic (vs hand-editing generated files).
 SITE_FIXES = [
+    # Gelkah (eden_100_111): rAthena typo 130010 for the timer quest 13010, so its daily cooldown never cleared.
+    ('13008,130010,13012', '13008,13010,13012'),
     # F_Malaya_Jeepney loop: getargcount() (absent in uAthena) -> getarg sentinel.
     # uAthena getarg is "i?": getarg(n, default) returns default when arg n is absent.
     ('.@i < getargcount()', 'getarg(.@i, "\\x7F") != "\\x7F"'),
