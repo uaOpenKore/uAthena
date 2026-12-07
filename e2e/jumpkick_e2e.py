@@ -41,9 +41,25 @@ check("1 direct cast on the monster hits", hit is not None, "dmg=%s autorun=%s f
 st.drain(2)
 use_skill(s.map_sock, 421, me)
 hit, auto, fail = watch(1.5, mob)
-check("2a self cast -> 0x147 for 421 with the attack inf", (421, 1) in auto, "%s" % (auto,))
+check("2a self cast -> 0x147 for 421 with the attack inf (once, no ping-pong)", auto == [(421, 1)], "%s" % (auto,))
 use_skill(s.map_sock, 421, mob)
 hit, auto, fail = watch(2.5, mob)
 check("2b then the cast on the monster hits", hit is not None, "dmg=%s autorun=%s fail=%s" % (hit, auto, fail))
+# 3 Asura Strike (271, inf attack) on the monster at once, outside a combo: it used to get a 0x147 first
+st.drain(3)
+for cmd in ("@job 15", "@allskill", "@spiritball 5", "@heal"):
+    chat(s.map_sock, cmd); st.drain(0.8)
+use_skill(s.map_sock, 270, me); st.drain(2)  # Fury: Asura needs it outside a combo
+chat(s.map_sock, "@spiritball 5"); st.drain(0.8)
+mob = spawn()
+use_skill(s.map_sock, 271, mob)
+hit, auto = None, []
+for pid, p in st.packets(8):
+    if pid == 0x1DE:
+        sid, src, dst = struct.unpack_from("<HII", p, 2)
+        if sid == 271 and dst == mob: hit = struct.unpack_from("<i", p, 24)[0]
+    elif pid == 0x147: auto.append(struct.unpack_from("<HH", p, 2))
+    elif pid == 0x110: auto.append(("fail", struct.unpack_from("<H", p, 2)[0], p[8], p[9]))
+check("3 Asura Strike on the monster at once hits", hit is not None, "dmg=%s autorun=%s" % (hit, auto))
 s.quit_game(wait=1)
 print("ALL OK" if all(res) else "SOME FAILED")
