@@ -1,0 +1,9 @@
+-	script	CondorTest	-1,{
+	end;
+OnWhisperGlobal:
+	if (@whispervar0$ == "take") setquest 11115;
+	if (@whispervar0$ == "spike") { erasequest 11115; setquest 11125; }
+	if (@whispervar0$ == "kills") { set .@i, 0; }
+	dispbottom "condor " + checkquest(11115) + " " + checkquest(11115,HUNTING) + " " + checkquest(11125) + " " + checkquest(11125,PLAYTIME);
+	end;
+}
