@@ -10,6 +10,8 @@
 #include "../common/malloc.h"
 #include "../common/strlib.h"
 #include "../common/showmsg.h"
+#include "inter.h"
+#include "char_save.h"	// [csave]
 
 struct s_pet *pet_pt;
 
@@ -239,6 +241,7 @@ int mapif_create_pet(int fd, int account_id, int char_id, short pet_class, short
 
 int mapif_load_pet(int fd, int account_id, int char_id, int pet_id){
 	memset(pet_pt, 0, sizeof(struct s_pet));
+	csave_wait_key(CSAVE_KEY_PET, pet_id); // [csave] its queued save first
 
 	// A DB error is answered with nothing: "not your pet" would make the map-server drop the character's pet.
 	if (inter_pet_fromsql(pet_id, pet_pt) < 0)
@@ -260,6 +263,33 @@ int mapif_load_pet(int fd, int account_id, int char_id, int pet_id){
 	return 0;
 }
 
+// [csave] A pet save (an UPDATE of its row) on the save lane; a load / delete of the pet waits for it.
+struct csave_pet { struct csave_job job; struct s_pet p; };
+
+static int csave_pet_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_pet* j = (struct csave_pet*)job;
+	struct s_pet* p = &j->p;
+	char t_name[NAME_LENGTH*2];
+	char name[NAME_LENGTH];
+	safestrncpy(name, p->name, NAME_LENGTH); // a renamed pet's name can fill all 24 bytes without a NUL
+	jstrescapecpy(t_name, name);
+	sprintf(c->buf, "UPDATE `%s` SET `class`='%d',`name`='%s',`account_id`='%d',`char_id`='%d',`level`='%d',`egg_id`='%d',`equip`='%d',`intimate`='%d',`hungry`='%d',`rename_flag`='%d',`incuvate`='%d' WHERE `pet_id`='%d'",
+		pet_db, p->class_, t_name, p->account_id, p->char_id, p->level, p->egg_id,
+		p->equip, p->intimate, p->hungry, p->rename_flag, p->incuvate, p->pet_id);
+	return CSQL_QUERY(c);
+}
+
+static void csave_pet_done(struct csave_job* job, int latest)
+{
+	struct csave_pet* j = (struct csave_pet*)job;
+	if (!job->ok)
+		ShowError("inter_pet: saving pet %d - %s failed: %s\n", j->p.pet_id, j->p.name, job->err);
+	else if (save_log)
+		ShowInfo("Pet saved %d - %s.\n", j->p.pet_id, j->p.name);
+	aFree(j);
+}
+
 int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
 	//here process pet save request.
 	int len;
@@ -278,7 +308,17 @@ int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
 			data->intimate = 0;
 		else if(data->intimate > 1000)
 			data->intimate = 1000;
-		inter_pet_tosql(data->pet_id,data);
+		if (data->pet_id > 0) { // [csave] an existing pet: on the save lane
+			struct csave_pet* j = (struct csave_pet*)aCalloc(1, sizeof(struct csave_pet));
+			memcpy(&j->p, data, sizeof(struct s_pet));
+			j->job.account_id = account_id;
+			j->job.key_kind = CSAVE_KEY_PET;
+			j->job.key = data->pet_id;
+			j->job.work = csave_pet_work;
+			j->job.done = csave_pet_done;
+			csave_submit(&j->job);
+		} else
+			inter_pet_tosql(data->pet_id,data);
 		mapif_save_pet_ack(fd, account_id, 0);
 	}
 
@@ -286,6 +326,7 @@ int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
 }
 
 int mapif_delete_pet(int fd, int pet_id){
+	csave_wait_key(CSAVE_KEY_PET, pet_id); // [csave] its queued save first
 	mapif_delete_pet_ack(fd, inter_pet_delete(pet_id));
 
 	return 0;

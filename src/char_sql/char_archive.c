@@ -27,6 +27,7 @@
 #include "../common/sqlarchive.h"
 #include "char.h"
 #include "inter.h"
+#include "char_save.h"
 #include "int_guild.h"
 #include "int_party.h"
 #include "int_homun.h"
@@ -388,6 +389,7 @@ int char_archive_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	if (archive_mode == 1 && archive_report_day == lt->tm_yday)
 		return 0;
 	inter_write_sync(); // [dbasync] the queued guild writes first: the archive moves guild_member rows
+	csave_wait_all(); // [csave] and the queued character saves: it moves their rows
 	if (login_has_created)
 		snprintf(cond, sizeof(cond), "(`lastlogin` > '0000-00-00 00:00:00' AND `lastlogin` < NOW() - INTERVAL %d DAY"
 			" OR `lastlogin` = '0000-00-00 00:00:00' AND (`created` IS NULL OR `created` < NOW() - INTERVAL %d DAY))", archive_days, archive_days);

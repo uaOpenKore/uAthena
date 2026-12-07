@@ -41,7 +41,7 @@ endif
 onlinestat.o: onlinestat.c $(CHAR_ALL_H)
 	$(COMPILE.c) $(ONLINESTAT_DEF) $(OUTPUT_OPTION) $<
 
-../../char-server_sql: char.o char_archive.o char_idcompact.o char_webstorage.o char_rental.o char_async_load.o onlinestat.o inter.o int_party.o int_guild.o int_storage.o int_pet.o int_homun.o int_quest.o int_achievement.o int_mercenary.o itemdb.o async_db.o $(COMMON_OBJ)
+../../char-server_sql: char.o char_archive.o char_idcompact.o char_webstorage.o char_rental.o char_async_load.o char_save.o onlinestat.o inter.o int_party.o int_guild.o int_storage.o int_pet.o int_homun.o int_quest.o int_achievement.o int_mercenary.o itemdb.o async_db.o $(COMMON_OBJ)
 	$(CC) -o $@ $^ $(LIB_S) $(MONGOC_LIBS)
 
 clean:
@@ -53,8 +53,9 @@ clean:
 async_db.o: ../common/async_db.c ../common/async_db.h ../common/showmsg.h $(wildcard ../../Makefile.cache)
 	$(COMPILE.c) $(OUTPUT_OPTION) $<
 
-char.o: char.c char.h char_async_load.h ../common/strlib.h itemdb.h ../common/showmsg.h
+char.o: char.c char.h char_async_load.h char_save.h ../common/strlib.h itemdb.h ../common/showmsg.h
 char_async_load.o: char_async_load.c char_async_load.h ../common/showmsg.h
+char_save.o: char_save.c char_save.h char_async_load.h inter.h ../common/showmsg.h
 inter.o: inter.c inter.h int_party.h int_guild.h int_storage.h int_pet.h int_homun.h ../common/mmo.h char.h ../common/socket.h ../common/showmsg.h
 int_party.o: int_party.c int_party.h inter.h ../common/mmo.h char.h ../common/socket.h ../common/timer.h ../common/db.h ../common/showmsg.h
 int_guild.o: int_guild.c int_guild.h inter.h ../common/mmo.h char.h ../common/socket.h ../common/db.h ../common/showmsg.h

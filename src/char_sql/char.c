@@ -26,6 +26,7 @@
 #include "char_rental.h"
 #include "char.h"
 #include "char_async_load.h"	// async character-load lane (auth-resilience)
+#include "char_save.h"	// [csave] saves on their own DB connection
 
 #include <sys/types.h>
 #include <sys/socket.h>
@@ -152,6 +153,7 @@ struct char_session_data{
 	int found_char[MAX_CHARS];
 	char email[40]; // e-mail (default: a@a.com) by [Yor]
 	int connect_until_time; // # of seconds 1/1/1970 (timestamp): Validity limit of the account (0 = unlimited)
+	t_tick save_wait_tick; // [csave] when char_auth_ok started holding this login for the account's queued saves (0 = not held)
 	t_tick auth_wait_tick; // [auth-queue] when char_auth_ok started holding this login because the account was still online (0 = not held)
 	int auth_wait_tid;           // [auth-queue] pending re-check of a held login (char_auth_wait_timer), INVALID_TIMER if none
 	unsigned authed : 1;         // [auth-queue] char_auth_ok let this login through (char list sent)
@@ -217,7 +219,6 @@ struct online_char_data {
 // [metrics] SAVEMETRIC: map-server saves over 10 minutes (written, refused for an offline character, failed
 // in SQL), the pending retries, and how long a final (logout) save takes; RELOGMETRIC: the accounts that select
 // a character more than 10 times in an hour (bots in a reconnect loop).
-static unsigned int sm_ok = 0, sm_rejected = 0, sm_failed = 0;
 static int savemetric_interval = 600, relogmetric_interval = 3600; // seconds (char_athena.conf)
 static char map_server_ip_allow[256] = ""; // [s2s] more map-server addresses (char_athena.conf), besides this host
 #define SM_SAMPLES 512
@@ -278,10 +279,7 @@ void set_char_online(int map_id, int char_id, int account_id)
 
 	if ( char_id != 99 ) {
 		sprintf(tmp_sql, "UPDATE `%s` SET `online`='1' WHERE `char_id`='%d'",char_db,char_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		inter_write(tmp_sql); // [csave] queued: a save of this character in progress holds its row
 
 		if (max_account_id < account_id || max_char_id < char_id)
 		{	//Notify map-server of the new max IDs [Skotlex]
@@ -343,12 +341,7 @@ void set_char_offline(int char_id, int account_id)
 			idb_remove(char_db_,char_id);
 
 		sprintf(tmp_sql,"UPDATE `%s` SET `online`='0' WHERE `char_id`='%d'", char_db, char_id);
-
-		if (mysql_query(&mysql_handle, tmp_sql))
-		{
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		inter_write(tmp_sql); // [csave] queued: a save of this character in progress holds its row
 	}
 
 	if ((character = idb_get(online_char_db, account_id)) != NULL)
@@ -544,27 +537,27 @@ static void* create_charstatus(DBKey key, va_list args)
 	return cp;
 }
 #endif //TXT_SQL_CONVERT
-int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
+// [csave] The SQL of one character save, one transaction. Runs on the save lane (char_save.h) against the
+// baseline the lane keeps for the character (cp: what the DB holds), on its own connection c. p may be changed
+// (skill ids). save_status gets the sections written. 0 = stored, 1 = rolled back (c->err says why).
+static int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch);
+static int char_save_core(struct csql* c, int char_id, struct mmo_charstatus *p, struct mmo_charstatus *cp,
+	const unsigned char* eq_inv, const unsigned char* eq_cart, char* save_status)
+{
 	int i=0,j;
 	int count = 0;
 	int diff = 0;
 	int errors = 0, tx; // one transaction: any failed statement rolls the whole save back
 	char *tmp_ptr; //Building a single query should be more efficient than running
 		//multiple queries for each thing about to be saved, right? [Skotlex]
-	char save_status[128]; //For displaying save information. [Skotlex]
-	struct mmo_charstatus *cp;
-	struct itemtmp mapitem[MAX_GUILD_STORAGE];
+	char* tmp_sql = c->buf; // shadows the global buffer: the worker thread has its own
+	static struct itemtmp mapitem[MAX_GUILD_STORAGE]; // the save lane runs one save at a time
 
 	if (char_id!=p->char_id) return 0;
 
-#ifndef TXT_SQL_CONVERT
-	cp = idb_ensure(char_db_, char_id, create_charstatus);
-#else
-	cp = aCalloc(1, sizeof(struct mmo_charstatus));
-#endif
-	tx = sql_tx_begin();
+	tx = csql_tx_begin(c);
 
-	memset(save_status, 0, sizeof(save_status));
+	save_status[0] = '\0';
 	diff = 0;
 	//map inventory data
 	for(i=0;i<MAX_INVENTORY;i++){
@@ -572,6 +565,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 			diff = 1;
 		if(p->inventory[i].nameid>0){
 			mapitem[count].flag=0;
+			mapitem[count].isequip = eq_inv[i];
 			mapitem[count].id = p->inventory[i].id;
 			mapitem[count].nameid=p->inventory[i].nameid;
 			mapitem[count].amount = p->inventory[i].amount;
@@ -587,7 +581,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	}
 	//printf("- Save item data to MySQL!\n");
 	if (diff) {
-		if (!memitemdata_to_sql(mapitem, count, p->char_id,TABLE_INVENTORY))
+		if (!memitemdata_core(c, mapitem, count, p->char_id,TABLE_INVENTORY))
 			strcat(save_status, " inventory");
 		else
 			errors++;
@@ -602,6 +596,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 			diff = 1;
 		if(p->cart[i].nameid>0){
 			mapitem[count].flag=0;
+			mapitem[count].isequip = eq_cart[i];
 			mapitem[count].id = p->cart[i].id;
 			mapitem[count].nameid=p->cart[i].nameid;
 			mapitem[count].amount = p->cart[i].amount;
@@ -617,7 +612,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	}
 
 	if (diff) {
-		if (!memitemdata_to_sql(mapitem, count, p->char_id,TABLE_CART))
+		if (!memitemdata_core(c, mapitem, count, p->char_id,TABLE_CART))
 			strcat(save_status, " cart");
 		else
 			errors++;
@@ -628,11 +623,8 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	jstrescapecpy(t_name, p->name);
 	sprintf(tmp_sql, "REPLACE INTO `%s` (`char_id`, `account_id`, `char_num`, `name`)  VALUES ('%d', '%d', '%d', '%s')",
 		char_db, p->char_id, p->account_id, p->char_num, t_name);
-	if(mysql_query(&mysql_handle, tmp_sql))
-	{
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		errors++;
+	if (CSQL_QUERY(c)) {
+			errors++;
 	} else
 		strcat(save_status, " creation");
 }
@@ -674,10 +666,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 			p->account_id, p->char_id
 		);
 
-		if(mysql_query(&mysql_handle, tmp_sql))
-		{
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		} else
 			strcat(save_status, " status");
@@ -706,10 +695,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 			cap_value(p->karma, -128, 127), cap_value(p->manner, -128, 127), p->fame,
 			p->account_id, p->char_id
 		);
-		if(mysql_query(&mysql_handle, tmp_sql))
-		{
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		} else
 			strcat(save_status, " status2");
@@ -719,26 +705,19 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	if (chardates_on && p->base_level >= CHARDATES_MAX_BASE && p->job_level >= CHARDATES_MAX_JOB &&
 		(cp->base_level < CHARDATES_MAX_BASE || cp->job_level < CHARDATES_MAX_JOB)) {
 		sprintf(tmp_sql, "UPDATE `%s` SET `maxed`=NOW() WHERE `char_id`='%d' AND `maxed` IS NULL", char_db, p->char_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		} else
 			strcat(save_status, " maxed");
 	}
 
 	if (playlimit_on) {
-		// daily play-time limit: a save of an older day (sent before a reset, arriving after it) keeps the
-		// minutes the current day already has instead of bringing yesterday's back
-		p->play_minutes = playlimit_saved_minutes(p->play_date, play_reset_date, p->play_minutes, cp->play_minutes);
-		p->play_date = play_reset_date;
+		// (p->play_minutes / play_date were settled on the game thread: mmo_char_tosql)
 		if (p->play_minutes != cp->play_minutes || p->play_date != cp->play_date) {
 			sprintf(tmp_sql, "UPDATE `%s` SET `play_minutes`='%d', `play_date`='%d' WHERE `char_id`='%d'",
 				char_db, p->play_minutes, p->play_date, p->char_id);
-			if (mysql_query(&mysql_handle, tmp_sql)) {
-				ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-				errors++;
+			if (CSQL_QUERY(c)) {
+			errors++;
 			} else
 				strcat(save_status, " playtime");
 		}
@@ -758,10 +737,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	{ //Save memo
 		//`memo` (`memo_id`,`char_id`,`map`,`x`,`y`)
 		sprintf(tmp_sql,"DELETE FROM `%s` WHERE `char_id`='%d'",memo_db, p->char_id);
-		if(mysql_query(&mysql_handle, tmp_sql))
-		{
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		}
 
@@ -779,11 +755,8 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 		if (count)
 		{	//Dangerous? Only if none of the above sprintf worked. [Skotlex]
 			tmp_ptr[-1] = '\0'; //Remove the trailing comma.
-			if(mysql_query(&mysql_handle, tmp_sql))
-			{
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-				errors++;
+			if (CSQL_QUERY(c)) {
+			errors++;
 			} else
 				strcat(save_status, " memo");
 		} else //Memo Points cleared (how is this possible?).
@@ -808,10 +781,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 		
 		//`skill` (`char_id`, `id`, `lv`)
 		sprintf(tmp_sql,"DELETE FROM `%s` WHERE `char_id`='%d'",skill_db, p->char_id);
-		if(mysql_query(&mysql_handle, tmp_sql))
-		{
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		}
 		tmp_ptr = tmp_sql;
@@ -830,11 +800,8 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 		if (count)
 		{
 			tmp_ptr[-1] = '\0';	//Remove trailing comma.
-			if(mysql_query(&mysql_handle, tmp_sql))
-			{
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-				errors++;
+			if (CSQL_QUERY(c)) {
+			errors++;
 			} else
 				strcat(save_status, " skills");
 		} else //Skills removed (reset?)
@@ -852,9 +819,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	if(diff == 1)
 	{	//Save friends	
 		sprintf(tmp_sql, "DELETE FROM `%s` WHERE `char_id`='%d'", friend_db, char_id);
-		if(mysql_query(&mysql_handle, tmp_sql)){
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		}
 		  
@@ -871,11 +836,8 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 		if (count)
 		{
 			tmp_ptr[-1] = '\0';	//Remove the last comma. [Skotlex]
-			if(mysql_query(&mysql_handle, tmp_sql))
-			{
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-				errors++;
+			if (CSQL_QUERY(c)) {
+			errors++;
 			} else
 				strcat(save_status, " friends");
 		} else //Friend list cleared.
@@ -896,9 +858,7 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 	}
 	if(diff) {
 		tmp_ptr[-1] = 0;
-		if(mysql_query(&mysql_handle, tmp_sql)){
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		if (CSQL_QUERY(c)) {
 			errors++;
 		} else {
 			strcat(save_status, " hotkeys");
@@ -907,28 +867,176 @@ int mmo_char_tosql(int char_id, struct mmo_charstatus *p){
 #endif
 
 	// [Backport] hired mercenary soldier owner data (mer_id, loyalty, calls)
-	if( mercenary_owner_tosql(char_id, p) )
-		strcat(save_status, " mercenary");
-	else
-		errors++;
-
-	if (!sql_tx_end(tx && !errors)) {
-		// Nothing of it is stored and the cache keeps the last stored state, so the next save of this
-		// character writes all of it again (see char_pending_keep for the final save).
-		ShowError("Saving char %d - %s failed and was rolled back.\n", char_id, p->name);
-#ifdef TXT_SQL_CONVERT
-		aFree(cp);
-#endif
-		return 1;
+	// (written when it changed: it was a REPLACE on every save)
+	if (p->mer_id != cp->mer_id || p->arch_calls != cp->arch_calls || p->arch_faith != cp->arch_faith
+	 || p->spear_calls != cp->spear_calls || p->spear_faith != cp->spear_faith
+	 || p->sword_calls != cp->sword_calls || p->sword_faith != cp->sword_faith) {
+		sprintf(tmp_sql, "REPLACE INTO `mercenary_owner` (`char_id`, `merc_id`, `arch_calls`, `arch_faith`, `spear_calls`, `spear_faith`, `sword_calls`, `sword_faith`) VALUES ('%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d')",
+			char_id, p->mer_id, p->arch_calls, p->arch_faith, p->spear_calls, p->spear_faith, p->sword_calls, p->sword_faith);
+		if (CSQL_QUERY(c))
+			errors++;
+		else
+			strcat(save_status, " mercenary");
 	}
-	if (save_status[0]!='\0' && save_log)
-		ShowInfo("Saved char %d - %s:%s.\n", char_id, p->name, save_status);
-#ifndef TXT_SQL_CONVERT
-	memcpy(cp, p, sizeof(struct mmo_charstatus));
-#else
-	aFree(cp);
-#endif
+
+	// Nothing of a failed save is stored and the baseline keeps the last stored state, so the next save of
+	// this character writes all of it again (char_pending_keep keeps a failed final save).
+	return csql_tx_end(c, tx, tx && !errors) ? 0 : 1;
+}
+
+//==========================================================================================================
+// [csave] Character saves on the save lane (char_save.h).
+// The lane keeps, per character, the state its last stored save left in the DB (the baseline) and writes the
+// differences against it, like the char_db_ cache did; the cache here now holds the newest state handed to the
+// lane. A failed save leaves the baseline as it was, so the next save of the character writes everything since.
+//==========================================================================================================
+static void char_pending_keep(const struct mmo_charstatus* p);
+static void char_pending_drop(int char_id);
+static unsigned int sm_ok = 0, sm_rejected = 0, sm_failed = 0;
+
+enum { CSAVE_CHAR_SAVE = 0, CSAVE_CHAR_BASE };
+struct csave_char {
+	struct csave_job job;	// first: the lane hands the job back
+	int kind;		// CSAVE_CHAR_SAVE / CSAVE_CHAR_BASE
+	int final_;		// the save on logout: the baseline goes after it
+	struct mmo_charstatus p;
+	unsigned char eq_inv[MAX_INVENTORY], eq_cart[MAX_CART];
+	char status[128];	// sections written (set by the lane)
+};
+
+// The baselines: touched by the lane's jobs only (one worker thread, or the game thread without a lane).
+#define CSAVE_BASE_BUCKETS 1024
+struct csave_base { int char_id; struct csave_base* next; struct mmo_charstatus st; };
+static struct csave_base* csave_bases[CSAVE_BASE_BUCKETS];
+static struct mmo_charstatus csave_zero; // no baseline (the char-server restarted under an online character): write all
+
+static struct csave_base** csave_base_slot(int char_id)
+{
+	struct csave_base** b = &csave_bases[(unsigned int)char_id % CSAVE_BASE_BUCKETS];
+	while (*b && (*b)->char_id != char_id)
+		b = &(*b)->next;
+	return b;
+}
+
+static void csave_base_set(int char_id, const struct mmo_charstatus* st)
+{
+	struct csave_base** b = csave_base_slot(char_id);
+	if (*b == NULL) {
+		*b = (struct csave_base*)malloc(sizeof(struct csave_base)); // plain malloc: not the game thread's memory manager
+		if (*b == NULL)
+			return; // no baseline: the next save writes everything
+		(*b)->char_id = char_id;
+		(*b)->next = NULL;
+	}
+	memcpy(&(*b)->st, st, sizeof(struct mmo_charstatus));
+}
+
+static void csave_base_drop(int char_id)
+{
+	struct csave_base** b = csave_base_slot(char_id);
+	if (*b) {
+		struct csave_base* n = *b;
+		*b = n->next;
+		free(n);
+	}
+}
+
+// LANE: one job.
+static int csave_char_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_char* j = (struct csave_char*)job;
+	struct csave_base* b;
+	if (j->kind == CSAVE_CHAR_BASE) {
+		csave_base_set(j->p.char_id, &j->p);
+		return 0;
+	}
+	b = *csave_base_slot(j->p.char_id);
+	if (char_save_core(c, j->p.char_id, &j->p, b ? &b->st : &csave_zero, j->eq_inv, j->eq_cart, j->status))
+		return 1; // the baseline stays: the next save writes these changes too
+	if (j->final_)
+		csave_base_drop(j->p.char_id); // logged out: a new login brings a new baseline
+	else
+		csave_base_set(j->p.char_id, &j->p);
 	return 0;
+}
+
+// GAME thread: the job is done.
+static void csave_char_done(struct csave_job* job, int latest)
+{
+	struct csave_char* j = (struct csave_char*)job;
+	if (j->kind == CSAVE_CHAR_SAVE) {
+		if (job->ok) {
+			if (j->status[0] != '\0' && save_log)
+				ShowInfo("Saved char %d - %s:%s.\n", j->p.char_id, j->p.name, j->status);
+			char_pending_drop(j->p.char_id); // it wrote everything since the last stored state
+			sm_ok++;
+		} else {
+			ShowError("Saving char %d - %s failed and was rolled back: %s\n", j->p.char_id, j->p.name, job->err);
+			if (latest)
+				char_pending_keep(&j->p); // written again by char_pending_timer (a newer save covers it otherwise)
+			sm_failed++;
+		}
+		if (j->final_)
+			savemetric_final(job->total_ms);
+		if (job->total_ms >= 200 && metrics_log)
+			ShowWarning("[SAVEMETRIC] slow_save cid=%d name='%s' ms=%d (in the save queue + the DB, the main loop did not wait)\n",
+				j->p.char_id, j->p.name, job->total_ms);
+	}
+	aFree(j);
+}
+
+static struct csave_char* csave_char_new(int kind, const struct mmo_charstatus* p)
+{
+	struct csave_char* j = (struct csave_char*)aCalloc(1, sizeof(struct csave_char));
+	j->kind = kind;
+	memcpy(&j->p, p, sizeof(struct mmo_charstatus));
+	j->job.account_id = p->account_id;
+	j->job.char_id = p->char_id;
+	j->job.key_kind = kind == CSAVE_CHAR_SAVE ? CSAVE_KEY_CHAR : 0;
+	j->job.key = p->char_id;
+	j->job.work = csave_char_work;
+	j->job.done = csave_char_done;
+	return j;
+}
+
+// GAME thread: hand a character save to the lane. The playtime of an older day is settled here (it needs the
+// cache), the cache takes the new state at once. Returns 0 (a failure is handled when the job is done).
+static int mmo_char_tosql_ex(int char_id, struct mmo_charstatus *p, int final_)
+{
+	struct mmo_charstatus *cp;
+	struct csave_char* j;
+	int i;
+
+	if (char_id != p->char_id)
+		return 0;
+	cp = idb_ensure(char_db_, char_id, create_charstatus);
+	if (playlimit_on) {
+		// daily play-time limit: a save of an older day (sent before a reset, arriving after it) keeps the
+		// minutes the current day already has instead of bringing yesterday's back
+		p->play_minutes = playlimit_saved_minutes(p->play_date, play_reset_date, p->play_minutes, cp->play_minutes);
+		p->play_date = play_reset_date;
+	}
+	j = csave_char_new(CSAVE_CHAR_SAVE, p);
+	j->final_ = final_;
+	for (i = 0; i < MAX_INVENTORY; i++)
+		j->eq_inv[i] = p->inventory[i].nameid > 0 && itemdb_isequip(p->inventory[i].nameid) ? 1 : 0;
+	for (i = 0; i < MAX_CART; i++)
+		j->eq_cart[i] = p->cart[i].nameid > 0 && itemdb_isequip(p->cart[i].nameid) ? 1 : 0;
+	char_pending_drop(char_id); // this save carries everything since the last stored state
+	memcpy(cp, p, sizeof(struct mmo_charstatus));
+	csave_submit(&j->job);
+	return 0;
+}
+
+int mmo_char_tosql(int char_id, struct mmo_charstatus *p)
+{
+	return mmo_char_tosql_ex(char_id, p, 0);
+}
+
+// GAME thread: a character was loaded from the DB: what the lane diffs its next save against.
+static void csave_char_baseline(const struct mmo_charstatus* cp)
+{
+	csave_submit(&csave_char_new(CSAVE_CHAR_BASE, cp)->job);
 }
 
 #ifndef TXT_SQL_CONVERT
@@ -1006,32 +1114,55 @@ static struct mmo_charstatus* char_pending_get(int char_id)
 }
 
 // 1 when nothing is pending for the character or it has been written now.
-static int char_pending_flush(int char_id)
+// [csave] Hands a failed save of the character to the lane again (if there is one) and, with wait, waits until
+// its queued saves are in the DB. 1 = nothing pending is left for it.
+static int char_pending_flush_ex(int char_id, int wait)
 {
+	static struct mmo_charstatus tmp; // mmo_char_tosql drops (frees) the pending copy
 	struct mmo_charstatus* copy = char_pending_get(char_id);
-	if (copy == NULL)
-		return 1;
-	if (mmo_char_tosql(char_id, copy))
-		return 0;
-	ShowInfo("char_pending: the failed save of char %d - %s is written now.\n", char_id, copy->name);
-	char_pending_drop(char_id);
-	return 1;
+	if (copy != NULL && (wait || csave_pending_char(char_id) == 0)) {
+		memcpy(&tmp, copy, sizeof(tmp));
+		ShowInfo("char_pending: the failed save of char %d - %s is written again.\n", char_id, tmp.name);
+		mmo_char_tosql(char_id, &tmp);
+	}
+	if (wait)
+		csave_wait_char(char_id);
+	return char_pending_get(char_id) == NULL && csave_pending_char(char_id) == 0;
 }
 
-static int char_pending_flush_account_sub(DBKey key, void* data, va_list ap)
+static int char_pending_flush(int char_id)
+{
+	return char_pending_flush_ex(char_id, 1);
+}
+
+// The pending characters (of one account, or all with account_id 0): ids first, the flushes change the db.
+static int char_pending_ids_sub(DBKey key, void* data, va_list ap)
 {
 	int account_id = va_arg(ap, int);
-	int* failed = va_arg(ap, int*);
-	if (((struct mmo_charstatus*)data)->account_id == account_id && !char_pending_flush(key.i))
-		(*failed)++;
+	int* ids = va_arg(ap, int*);
+	int* n = va_arg(ap, int*);
+	int max = va_arg(ap, int);
+	if ((account_id == 0 || ((struct mmo_charstatus*)data)->account_id == account_id) && *n < max)
+		ids[(*n)++] = key.i;
 	return 0;
+}
+
+static int char_pending_ids(int account_id, int* ids, int max)
+{
+	int n = 0;
+	char_pending_db->foreach(char_pending_db, char_pending_ids_sub, account_id, ids, &n, max);
+	return n;
 }
 
 // 1 when no character of the account has a pending save left.
 static int char_pending_flush_account(int account_id)
 {
-	int failed = 0;
-	char_pending_db->foreach(char_pending_db, char_pending_flush_account_sub, account_id, &failed);
+	int ids[64], n = char_pending_ids(account_id, ids, 64), i, failed = 0;
+	for (i = 0; i < n; i++)
+		if (!char_pending_flush(ids[i]))
+			failed++;
+	if (!csave_wait_account(account_id))
+		failed++;
 	return failed == 0;
 }
 
@@ -1041,25 +1172,28 @@ int char_webstorage_account_flush(int account_id)
 	return char_pending_flush_account(account_id);
 }
 
-static int char_pending_timer_sub(DBKey key, void* data, va_list ap)
-{
-	char_pending_flush(key.i);
-	return 0;
-}
-
 static int char_pending_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
-	char_pending_db->foreach(char_pending_db, char_pending_timer_sub);
+	int ids[256], n = char_pending_ids(0, ids, 256), i;
+	for (i = 0; i < n; i++)
+		char_pending_flush_ex(ids[i], 0); // no waiting on a timer: the lane writes it
 	return 0;
 }
 
-static int char_pending_final_sub(DBKey key, void* data, va_list ap)
+// Shutdown: the last try for every pending save (logged when it fails).
+static void char_pending_final(void)
 {
-	if (!char_pending_flush(key.i)) {
-		ShowError("char_pending: char %d - %s could not be saved before shutdown.\n", key.i, ((struct mmo_charstatus*)data)->name);
-		aFree(data);
-	}
-	return 0;
+	int ids[1024], n, i;
+	// The queued saves first, while everything their done() handlers touch (char_pending_db, the accreg
+	// pending db) still exists; a failed one comes back as pending and gets its last try below.
+	if (csave_pending_all() > 0)
+		ShowStatus("csave: writing %d queued saves before shutdown...\n", csave_pending_all());
+	csave_wait_all();
+	n = char_pending_ids(0, ids, 1024);
+	for (i = 0; i < n; i++)
+		if (!char_pending_flush(ids[i]))
+			ShowError("char_pending: char %d could not be saved before shutdown.\n", ids[i]);
+	csave_wait_all();
 }
 #endif //TXT_SQL_CONVERT
 
@@ -1119,8 +1253,13 @@ void item_cache_mark_split(struct mmo_charstatus* cp, const struct mmo_charstatu
 			memset(&cp->cart[i], 0, sizeof(cp->cart[i]));
 }
 
-int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tableswitch)
+// [csave] The item rows of one container: runs on the save lane (character saves) or the game thread (storage).
+// mapitem[].isequip must be filled in (itemdb_isequip is not for the worker thread).
+static int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch)
 {
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	char* tmp_sql = c->buf; // shadows the global buffer: the worker thread has its own
 	int i,j, flag;
 	unsigned int id; // the row id: int(11) UNSIGNED, past 2^31-1 an int went negative and every UPDATE/DELETE missed its row (dupes)
 	int errors = 0; // failed statements: the caller rolls the save back
@@ -1149,53 +1288,49 @@ int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tab
 
 	str_p += sprintf(str_p, " FROM `%s` WHERE `%s`='%d'", tablename, selectoption, char_id);
 
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	if (CSQL_QUERY(c)) {
 		return 1;
 	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res == NULL) { // without the stored rows every item would be INSERTed again (a full dupe)
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	res = mysql_store_result(c->h);
+	if (res == NULL) { // without the stored rows every item would be INSERTed again (a full dupe)
+		c->buf[0] = '\0';
+		if (c->capture) { if (c->err[0] == '\0') snprintf(c->err, sizeof(c->err), "%s (at %s:%d - item rows)", mysql_error(c->h), __FILE__, __LINE__); }
+		else ShowSQL("DB error - %s\n", mysql_error(c->h));
 		return 1;
 	}
-	if (sql_res) {
-		while ((sql_row = mysql_fetch_row(sql_res))) {
+	if (res) {
+		while ((row = mysql_fetch_row(res))) {
 			flag = 0;
-			id = (unsigned int)strtoul(sql_row[0], NULL, 10);
+			id = (unsigned int)strtoul(row[0], NULL, 10);
 			for(i = 0; i < count; i++) {
 				if(mapitem[i].flag == 1)
 					continue;
-				if(mapitem[i].nameid == atoi(sql_row[1])
-					&& mapitem[i].card[0] == atoi(sql_row[7])
-					&& mapitem[i].card[2] == atoi(sql_row[9])
-					&& mapitem[i].card[3] == atoi(sql_row[10])
+				if(mapitem[i].nameid == atoi(row[1])
+					&& mapitem[i].card[0] == atoi(row[7])
+					&& mapitem[i].card[2] == atoi(row[9])
+					&& mapitem[i].card[3] == atoi(row[10])
 					// a rental and a permanent stack of the same item are different items: matched to each other,
 					// the quick update below swapped their amounts but kept each row's expire_time
-					&& mapitem[i].expire_time == (unsigned int)strtoul(sql_row[7+MAX_SLOTS],NULL,10)
+					&& mapitem[i].expire_time == (unsigned int)strtoul(row[7+MAX_SLOTS],NULL,10)
 				) {	//They are the same item.
-					for (j = 0; j<MAX_SLOTS && mapitem[i].card[j] == atoi(sql_row[7+j]); j++);
+					for (j = 0; j<MAX_SLOTS && mapitem[i].card[j] == atoi(row[7+j]); j++);
 					if (j == MAX_SLOTS &&
-						mapitem[i].amount == atoi(sql_row[2]) &&
-						mapitem[i].equip == atoi(sql_row[3]) &&
-						mapitem[i].identify == atoi(sql_row[4]) &&
-						mapitem[i].refine == atoi(sql_row[5]) &&
-						mapitem[i].attribute == atoi(sql_row[6]) &&
-						mapitem[i].expire_time == (unsigned int)strtoul(sql_row[7+MAX_SLOTS],NULL,10))
+						mapitem[i].amount == atoi(row[2]) &&
+						mapitem[i].equip == atoi(row[3]) &&
+						mapitem[i].identify == atoi(row[4]) &&
+						mapitem[i].refine == atoi(row[5]) &&
+						mapitem[i].attribute == atoi(row[6]) &&
+						mapitem[i].expire_time == (unsigned int)strtoul(row[7+MAX_SLOTS],NULL,10))
 					{ //Do nothing.
 					} else
 //==============================================Memory data > SQL ===============================
 #ifndef TXT_SQL_CONVERT
-					if(!itemdb_isequip(mapitem[i].nameid))
+					if(!mapitem[i].isequip)
 					{	//Quick update of stackable items. Update Qty and Equip should be enough, but in case we are also updating identify
 						sprintf(tmp_sql,"UPDATE `%s` SET `equip`='%d', `identify`='%d', `amount`='%d' WHERE `id`='%u' LIMIT 1",
 							tablename, mapitem[i].equip, mapitem[i].identify,mapitem[i].amount, id);
-						if(mysql_query(&mysql_handle, tmp_sql))
-						{
-							ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-							ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-							errors++;
+						if (CSQL_QUERY(c)) {
+		errors++;
 						}
 					} else
 #endif //TXT_SQL_CONVERT
@@ -1212,11 +1347,8 @@ int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tab
 						str_p += sprintf(str_p,", `amount`='%d' WHERE `id`='%u' LIMIT 1",
 							mapitem[i].amount, id);
 						
-						if(mysql_query(&mysql_handle, tmp_sql))
-						{
-							ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-							ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-							errors++;
+						if (CSQL_QUERY(c)) {
+		errors++;
 						}
 					}
 					flag = mapitem[i].flag = 1; //Item dealt with,
@@ -1225,15 +1357,12 @@ int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tab
 			}
 			if(!flag) { //Item not updated, remove it.
 				sprintf(tmp_sql,"DELETE from `%s` where `id`='%u'", tablename, id);
-				if(mysql_query(&mysql_handle, tmp_sql))
-				{
-					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-					errors++;
+				if (CSQL_QUERY(c)) {
+		errors++;
 				}
 			}
 		}
-		mysql_free_result(sql_res);
+		mysql_free_result(res);
 	}
 
 	for(i = 0; i < count; i++) {
@@ -1254,15 +1383,24 @@ int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tab
 			str_p +=sprintf(str_p,", '%u'",mapitem[i].expire_time); // [Backport] rental
 
 			strcat(tmp_sql, ")");
-			if(mysql_query(&mysql_handle, tmp_sql))
-			{
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-				errors++;
+			if (CSQL_QUERY(c)) {
+		errors++;
 			}
 		}
 	}
 	return errors ? 1 : 0;
+}
+
+int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tableswitch)
+{
+	int i;
+	for (i = 0; i < count; i++)
+#ifndef TXT_SQL_CONVERT
+		mapitem[i].isequip = itemdb_isequip(mapitem[i].nameid) ? 1 : 0;
+#else
+		mapitem[i].isequip = 1;
+#endif
+	return memitemdata_core(csql_main(), mapitem, count, char_id, tableswitch);
 }
 
 #ifndef TXT_SQL_CONVERT
@@ -1273,6 +1411,12 @@ int mmo_char_fromsql(int char_id, struct mmo_charstatus* p, bool load_everything
 	char t_msg[128] = "";
 	char* str_p = tmp_sql;
 	struct mmo_charstatus* cp;
+
+	// [csave] its queued saves first: a load must not overtake them
+	if (load_everything)
+		char_pending_flush(char_id);
+	else
+		csave_wait_char(char_id);
 
 	memset(p, 0, sizeof(struct mmo_charstatus));
 
@@ -1526,6 +1670,7 @@ int mmo_char_fromsql(int char_id, struct mmo_charstatus* p, bool load_everything
 	cp = idb_ensure(char_db_, char_id, create_charstatus);
 	memcpy(cp, p, sizeof(struct mmo_charstatus));
 	item_cache_mark_split(cp, p);
+	csave_char_baseline(cp); // [csave] what the next save of it is diffed against
 	return 1;
 }
 
@@ -1907,6 +2052,7 @@ int delete_char_sql(int char_id, int partner_id)
 	inter_write_sync(); // [dbasync] the queued guild writes reach guild_member before its rows are deleted here
 
 	char_pending_drop(char_id); // the character goes away: a failed save of it must not bring it back
+	csave_wait_char(char_id); // [csave] and its queued saves land before its rows are deleted
 
 	sprintf(tmp_sql, "SELECT `name`,`account_id`,`party_id`,`guild_id`,`base_level`,`homun_id` FROM `%s` WHERE `char_id`='%d'",char_db, char_id);
 
@@ -2347,6 +2493,24 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 		}
 		character->fd = fd;
 	}
+	// [csave] The account's last saves are still queued (a relog during a DB stall): hold the login until they
+	// are written instead of letting the character list wait for them on the main loop. After 30 s it goes
+	// on (the load then waits by itself).
+	if (csave_pending_account(sd->account_id) > 0) {
+		t_tick now = gettick();
+		if (sd->save_wait_tick == 0)
+			sd->save_wait_tick = now ? now : 1;
+		if (DIFF_TICK(now, sd->save_wait_tick) < 30000) {
+			sd->auth_wait_tid = add_timer(now + 20, char_auth_wait_timer, fd, sd->account_id);
+			return;
+		}
+	}
+	if (sd->save_wait_tick != 0) {
+		unsigned int ms = (unsigned int)DIFF_TICK(gettick(), sd->save_wait_tick);
+		if (ms >= 100)
+			ShowInfo("csave: login of account %d held %u ms for its queued saves.\n", sd->account_id, ms);
+		sd->save_wait_tick = 0;
+	}
 	sd->authed = 1;
 	if (login_fd > 0) {
 		// request to login-server to obtain e-mail/time limit
@@ -2530,6 +2694,7 @@ int parse_fromlogin(int fd)
 			acc = RFIFOL(fd,2);
 			sex = RFIFOB(fd,6);
 			if (acc > 0) {
+				csave_wait_account(acc); // [csave] the queued saves of its characters first
 				sprintf(tmp_sql, "SELECT `char_id`,`class`,`skill_point`,`guild_id` FROM `%s` WHERE `account_id` = '%d'",char_db, acc);
 				if (mysql_query(&mysql_handle, tmp_sql)) {
 					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
@@ -3218,17 +3383,10 @@ int parse_frommap(int fd)
 				(character = idb_get(online_char_db, aid)) != NULL &&
 				character->char_id == cid))
 			{
-				t_tick t0 = gettick_nocache();
+				// [csave] queued on the save lane; a failure is kept for a retry when the job is done, and a load
+				// of this character waits for its queued saves, so the ack below may go at once
 				memcpy(&char_dat, RFIFOP(fd,13), sizeof(struct mmo_charstatus));
-				if (mmo_char_tosql(cid, &char_dat)) {
-					char_pending_keep(&char_dat); // rolled back: written again by char_pending_timer
-					sm_failed++;
-				} else {
-					char_pending_drop(cid); // this newer save supersedes a failed older one
-					sm_ok++;
-				}
-				if (RFIFOB(fd,12))
-					savemetric_final(DIFF_TICK32(gettick_nocache(), t0));
+				mmo_char_tosql_ex(cid, &char_dat, RFIFOB(fd,12) ? 1 : 0);
 			} else {	//This may be valid on char-server reconnection, when re-sending characters that already logged off.
 				ShowError("parse_from_map (save-char): Received data for non-existant/offline character (%d:%d).\n", aid, cid);
 				sm_rejected++;
@@ -3641,8 +3799,7 @@ int parse_frommap(int fd)
 				break;
 			character->autotrade = true;
 			sprintf(tmp_sql, "UPDATE `%s` SET `online`='0' WHERE `char_id`='%d'", char_db, cid);
-			if (mysql_query(&mysql_handle, tmp_sql))
-				ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
+			inter_write(tmp_sql); // [csave] queued: a save of this character in progress holds its row
 			if (login_fd > 0 && !session[login_fd]->eof) { // the login-server: the account is not online
 				WFIFOHEAD(login_fd,6);
 				WFIFOW(login_fd,0) = 0x272c;
@@ -4068,6 +4225,7 @@ static void char_load_finish_ok(struct achar_ctx* r)
 	cp = idb_ensure(char_db_, cd->char_id, create_charstatus);
 	memcpy(cp, cd, sizeof(struct mmo_charstatus));
 	item_cache_mark_split(cp, cd);
+	csave_char_baseline(cp); // [csave] what the next save of it is diffed against
 
 	if (log_char) {
 		char escaped_name[NAME_LENGTH*2];
@@ -5089,7 +5247,7 @@ void do_final(void)
 	acl_destroy(char_load_lane); // stop the async char-load worker + join
 	char_load_lane = NULL;
 	// a last try for character saves that failed (each failure is logged); needs the item db, so before it goes
-	char_pending_db->foreach(char_pending_db, char_pending_final_sub);
+	char_pending_final(); // [csave] through the save lane, waiting for it
 	char_pending_db->destroy(char_pending_db, NULL);
 	//check SQL save progress.
 	//wait until save char complete
@@ -5098,6 +5256,7 @@ void do_final(void)
 	set_all_offline_sql();
 
 	inter_final();
+	csave_final(); // [csave] everything queued is written, then the lane stops
 	// after inter_final: its last try of the failed storage saves needs the item db too (prod 26.11: SIGSEGV here,
 	// the item db was freed first and storage_tosql -> itemdb_isequip used it)
 	do_final_itemdb();
@@ -5343,6 +5502,9 @@ int do_init(int argc, char **argv)
 	// until there is work (it used to wake 20 times a second for a 20 ms poll timer, even when idle) and
 	// hands a loaded character over at once instead of up to 50 ms later. The poll timer only stays as
 	// the fallback when there is no eventfd.
+	// [csave] the saves get their own lane (char_save.h)
+	csave_init(char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port, default_codepage);
+
 	char_load_lane = acl_create("char_load", char_server_ip, char_server_id, char_server_pw,
 		char_server_db, char_server_port, default_codepage, char_load_work, char_load_done);
 	if (char_load_lane) {

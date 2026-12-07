@@ -12,6 +12,7 @@
 #include "../common/async_db.h"
 #include "char_idcompact.h"
 #include "inter.h"
+#include "char_save.h"	// [csave]
 #include "int_party.h"
 #include "int_guild.h"
 #include "int_storage.h"
@@ -128,54 +129,53 @@ int sql_tx_end(int ok)
 }
 
 //--------------------------------------------------------
-// Save registry to sql. Returns -1 when the save failed and was rolled back (the stored variables are as
-// they were before it).
-int inter_accreg_tosql(int account_id, int char_id, struct accreg *reg, int type){
-
+// [csave] The SQL of one variable save, one transaction, on connection c (the save lane or the game thread).
+// 0 = stored, 1 = rolled back (the stored variables are as they were before it).
+static int accreg_core(struct csql* c, int account_id, int char_id, const struct accreg *reg, int type)
+{
 	int j, tx, errors = 0;
 	char temp_str[64]; //Needs be twice the source to ensure it fits [Skotlex]
 	char temp_str2[512];
-	if (account_id<=0) return 0;
-	reg->account_id=account_id;
-	reg->char_id = char_id;
 
 	switch (type) {
 		case 3: //Char Reg
-		//`global_reg_value` (`type`, `account_id`, `char_id`, `str`, `value`)
-			sprintf(tmp_sql,"DELETE FROM `%s` WHERE `type`=3 AND `char_id`='%d'",reg_db, char_id);
+			sprintf(c->buf,"DELETE FROM `%s` WHERE `type`=3 AND `char_id`='%d'",reg_db, char_id);
 			break;
 		case 2: //Account Reg
-		//`global_reg_value` (`type`, `account_id`, `char_id`, `str`, `value`)
-			sprintf(tmp_sql,"DELETE FROM `%s` WHERE `type`=2 AND `account_id`='%d'",reg_db, account_id);
+			sprintf(c->buf,"DELETE FROM `%s` WHERE `type`=2 AND `account_id`='%d'",reg_db, account_id);
 			break;
-		case 1: //Account2 Reg
-			ShowError("inter_accreg_tosql: Char server shouldn't handle type 1 registry values (##). That is the login server's work!\n");
-			return 0;
 		default:
-			ShowError("inter_accreg_tosql: Invalid type %d\n", type);
-			return 0;
-			
+			return 1;
 	}
-	tx = sql_tx_begin(); // the DELETE and the INSERTs below go in together or not at all
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	tx = csql_tx_begin(c); // the DELETE and the INSERTs below go in together or not at all
+	if (CSQL_QUERY(c))
 		errors++;
-	}
-
 	for(j=0;j<reg->reg_num && !errors;j++){
-		if(reg->reg[j].str != NULL){
-			sprintf(tmp_sql,"INSERT INTO `%s` (`type`, `account_id`, `char_id`, `str`, `value`) VALUES ('%d','%d','%d','%s','%s')",
-				reg_db, type, type!=3?reg->account_id:0, type==3?reg->char_id:0,
+		{
+			sprintf(c->buf,"INSERT INTO `%s` (`type`, `account_id`, `char_id`, `str`, `value`) VALUES ('%d','%d','%d','%s','%s')",
+				reg_db, type, type!=3?account_id:0, type==3?char_id:0,
 				jstrescapecpy(temp_str,reg->reg[j].str), jstrescapecpy(temp_str2,reg->reg[j].value));
-			if(mysql_query(&mysql_handle, tmp_sql) ) {
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+			if (CSQL_QUERY(c))
 				errors++;
-			}
 		}
 	}
-	if (!sql_tx_end(tx && !errors)) {
+	return csql_tx_end(c, tx, tx && !errors) ? 0 : 1;
+}
+
+// Save registry to sql on the game thread. Returns -1 when the save failed and was rolled back.
+int inter_accreg_tosql(int account_id, int char_id, struct accreg *reg, int type){
+	if (account_id<=0) return 0;
+	reg->account_id=account_id;
+	reg->char_id = char_id;
+	if (type == 1) {
+		ShowError("inter_accreg_tosql: Char server shouldn't handle type 1 registry values (##). That is the login server's work!\n");
+		return 0;
+	}
+	if (type != 2 && type != 3) {
+		ShowError("inter_accreg_tosql: Invalid type %d\n", type);
+		return 0;
+	}
+	if (accreg_core(csql_main(), account_id, char_id, reg, type)) {
 		ShowError("inter_accreg_tosql: saving the %s variables of %d failed and was rolled back.\n",
 			type == 3 ? "character" : "account", type == 3 ? char_id : account_id);
 		return -1;
@@ -215,6 +215,10 @@ static int accreg_pending_flush(int type, int key)
 	struct accreg* copy = (struct accreg*)idb_get(accreg_pending(type), key);
 	if (copy == NULL)
 		return 1;
+	if (!csave_wait_account(copy->account_id)) // [csave] not past a queued save of the account
+		return 0;
+	if ((copy = (struct accreg*)idb_get(accreg_pending(type), key)) == NULL)
+		return 1; // the wait finished a newer save, which dropped it
 	if (inter_accreg_tosql(copy->account_id, copy->char_id, copy, type) < 0)
 		return 0;
 	ShowInfo("inter_accreg: the failed save of the %s variables of %d is written now.\n", type == 3 ? "character" : "account", key);
@@ -247,6 +251,47 @@ static int accreg_pending_final_sub(DBKey key, void* data, va_list ap)
 }
 #endif //TXT_SQL_CONVERT
 #ifndef TXT_SQL_CONVERT
+
+// [csave] A variable save on the save lane (char_save.h); a failed one is kept for accreg_pending_timer.
+struct csave_reg { struct csave_job job; int type; struct accreg reg; };
+
+static int csave_reg_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_reg* j = (struct csave_reg*)job;
+	return accreg_core(c, j->reg.account_id, j->reg.char_id, &j->reg, j->type);
+}
+
+static void csave_reg_done(struct csave_job* job, int latest)
+{
+	struct csave_reg* j = (struct csave_reg*)job;
+	if (!job->ok) {
+		ShowError("inter_accreg: saving the %s variables of %d failed and was rolled back: %s\n",
+			j->type == 3 ? "character" : "account", job->key, job->err);
+		if (latest)
+			accreg_pending_keep(j->type, job->key, &j->reg);
+	}
+	aFree(j);
+}
+
+static void inter_accreg_save_async(int account_id, int char_id, const struct accreg* reg, int type)
+{
+	struct csave_reg* j;
+	if (account_id <= 0)
+		return;
+	j = (struct csave_reg*)aCalloc(1, sizeof(struct csave_reg));
+	j->type = type;
+	memcpy(&j->reg, reg, sizeof(struct accreg));
+	j->reg.account_id = account_id;
+	j->reg.char_id = char_id;
+	j->job.account_id = account_id;
+	j->job.char_id = type == 3 ? char_id : 0;
+	j->job.key_kind = type == 3 ? CSAVE_KEY_CHARREG : CSAVE_KEY_ACCREG;
+	j->job.key = type == 3 ? char_id : account_id;
+	j->job.work = csave_reg_work;
+	j->job.done = csave_reg_done;
+	accreg_pending_drop(type, j->job.key); // this save carries all of them: it supersedes a failed older one
+	csave_submit(&j->job);
+}
 
 // Load account_reg from sql (type=2)
 int inter_accreg_fromsql(int account_id,int char_id, struct accreg *reg, int type)
@@ -684,6 +729,8 @@ int mapif_account_reg_reply(int fd,int account_id,int char_id, int type)
 	// Room for every variable (at most 13 + 96*288 bytes): the reply used to stop at 5000 bytes, and the
 	// map-server's next save then deleted the variables it never got.
 	WFIFOHEAD(fd, 13 + MAX_REG_NUM*(sizeof(reg->reg[0].str)+sizeof(reg->reg[0].value)));
+	if ((type == 2 || type == 3) && !csave_wait_account(account_id)) // [csave] their queued saves first
+		return 0;
 	if (type == 2 || type == 3) // a failed save of these variables must reach the DB before they are read
 		if (!accreg_pending_flush(type, type == 3 ? char_id : account_id))
 			return 0; // still failing: no reply, as for a read error
@@ -935,13 +982,8 @@ int mapif_parse_Registry(int fd)
 	}
 	reg->reg_num=j;
 
-	{
-		int type = RFIFOB(fd,12), key = (type == 3) ? RFIFOL(fd,8) : RFIFOL(fd,4);
-		if (inter_accreg_tosql(RFIFOL(fd,4),RFIFOL(fd,8),reg, type) < 0)
-			accreg_pending_keep(type, key, reg); // rolled back: written again by accreg_pending_timer
-		else
-			accreg_pending_drop(type, key); // this newer save supersedes a failed older one
-	}
+	// [csave] on the save lane; a read of these variables waits for it (mapif_account_reg_reply)
+	inter_accreg_save_async(RFIFOL(fd,4), RFIFOL(fd,8), reg, RFIFOB(fd,12));
 	mapif_account_reg(fd,RFIFOP(fd,0));	// Send updated accounts to other map servers.
 	return 0;
 }

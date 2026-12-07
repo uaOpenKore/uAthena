@@ -35,6 +35,7 @@ struct itemtmp {
 	char attribute;
 	short card[4];
 	unsigned int expire_time; // [Backport] rental expiry timestamp
+	char isequip; // [csave] itemdb_isequip(nameid), filled in on the game thread
 };
 enum {
 	TABLE_INVENTORY,
