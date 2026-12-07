@@ -6366,15 +6366,15 @@ int skill_castend_pos (int tid, t_tick tick, intptr_t id, intptr_t data)
 	} while(0);
 
 	ud->canact_tick = tick;
-	ud->skillid = ud->skilllv = 0;
 	if(sd) {
-		clif_skill_fail(sd,ud->skillid,0,0);
+		clif_skill_fail(sd,ud->skillid,0,0); // before the id is cleared: the client must know which skill failed
 		sd->skillitem = sd->skillitemlv = 0;
 	}
 	else if (hd && hd->master)
 		clif_skill_fail(hd->master, ud->skillid, 0, 0);
 	else if(md)
 		md->skillidx  = -1;
+	ud->skillid = ud->skilllv = 0;
 	return 0;
 
 }
