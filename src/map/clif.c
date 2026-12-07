@@ -10368,6 +10368,12 @@ void clif_parse_UseSkillToId(int fd, struct map_session_data *sd)
 	if (skillnotok(skillnum, sd))
 		return;
 
+	// Flying Side Kick is a self skill in skill_db (the old client casts it on itself and the 0x147 below asks for
+	// the target). OpenKore and BornRok send it on the target at once: take that as the chosen target, not
+	// turn it into a self cast that only gets the 0x147 again (07.12: "can't cast on BornRok and OpenKore").
+	if (skillnum == TK_JUMPKICK && target_id != sd->bl.id && target_id > 0 && map_id2bl(target_id) != NULL)
+		sd->state.skill_flag = 1;
+
 	if (sd->bl.id != target_id && !sd->state.skill_flag && tmp&INF_SELF_SKILL)
 		target_id = sd->bl.id; //What good is it to mess up the target in self skills? Wished I knew... [Skotlex]
 
