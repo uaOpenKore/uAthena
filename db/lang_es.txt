@@ -128365,3 +128365,440 @@ Exchange a set of wings and ears for a hat	Intercambiar un set de alas y orejas 
 Nothing needed	No necesito nada
 Change appearance	Cambiar apariencia
 Exchange set	Intercambiar set
+you can check your voting	puedes consultar tu elegibilidad
+eligibility at the headquarters	para votar en el Cuartel General
+of both participating companies.	de ambas compañías participantes.
+Hula Dance Stage ^3355FF(Dancer Job Change)^000000	Escenario de Hula Dance ^3355FF(Cambio de clase a Dancer)^000000
+Kafra Co. Western Branch	Kafra Co. Western Branch
+^3131FFHunter Job Change Place^000000	^3131FFLugar de cambio de clase de Hunter^000000
+Izlude Marina	Izlude Marina
+Sage Castle (Sage Job Change Place)	Sage Castle (Lugar de cambio de clase de Sage)
+( Sage Job Change Place )	( Lugar de cambio de clase de Sage )
+The Mercenary	The Mercenary
+Oh my... You rolled a ^FF000%s^000000,	Vaya... Sacaste un ^FF000%s^000000,
+carrying from time	llevándolo de vez en
+to time and you should	cuando y estarás
+be alright.	bien.
+Now, to see Basic Skill's	Ahora, para ver la descripción de Basic Skill
+description	descripción
+Please, do right-click the icon.	Por favor, haz clic derecho en el ícono.
+you cannot attack or recover	no puedes atacar ni recuperarte
+yourself.	a ti mismo.
+so I recommend you to have some	así que te recomiendo llevar algunos
+There are many new emoticons which	Hay muchos emoticones nuevos que
+have been newly added,	se han agregado recientemente,
+please check all new emoticon	por favor revisa todos los emoticones nuevos
+There are a few cards that allows	Hay algunas cartas que permiten
+you	tú
+to do more damage followed by the	para hacer más daño, seguido del
+Trying to make	Intentando compensar
+up for something	algo
+...Buddy?	...¿Amigo?
+Birds of a Feather Flock Together: You can look at a person's friends as an indicator of their character.	Birds of a Feather Flock Together: Puedes ver a los amigos de una persona como un indicador de su carácter.
+Job Change	Job Change
+...Scribble... Scribble...	...Scribble... Scribble...
+^3355FFNothing happened.	^3355FFNo pasó nada.
+that noise?	¿ese ruido?
+something happen?	¿pasó algo?
+Prontera Church.	Iglesia de Prontera.
+^CD6600Thank you very much.	^CD6600Muchas gracias.
+I'll be waiting to hear	Estaré esperando saber
+from you again.^000000	de ti otra vez.^000000
+ Archer Job Change Office  --->  	 Archer Job Change Office  --->  
+Owl's Eye, now you oughta be	Owl's Eye, ahora deberías
+able to see the Vulture's Eye	poder ver el Vulture's Eye
+^3131Ffincreases Attack Speed	^3131Ffaumenta la velocidad de ataque
+I haven't talked	No he hablado
+like this in so long.	así en mucho tiempo.
+I'm so tired, I think	Estoy tan cansado que creo
+the Mage Job Change Place.	el lugar de Mage Job Change.
+training for the Endure	entrenamiento para el Endure
+Suicide...?	Suicide...?
+Receipt? I, uh, have it somewhere.	¿Recibo? Yo, eh, lo tengo por ahí en algún lado.
+We would like to inform that the Hunter Job Change Location	Queremos informarle que la ubicación del Hunter Job Change
+Welcome to the Wizard Job Change Arena.	Bienvenido a la Wizard Job Change Arena.
+Application fee:	Application fee:
+Rogue Job Change	Rogue Job Change
+If you know any exceptional Merchants, by all means, please refer them to us. Those types of people tend to have a talent for Alchemy and experimentation~	Si conoces a algún Mercader excepcional, por favor, recomiéndanoslo. Ese tipo de personas suele tener talento para la Alchemy y la experimentación~
+Go to the Job Change Area	Ir al Job Change Area
+Dancer Job Change.	Dancer Job Change.
+[Biochemist]	[Biochemist]
+yourself comfortable	cómodo
+while you are here.	mientras estés aquí.
+with this incredible skill. But	con esta increíble habilidad. Pero
+remember to train hard to acquire	recuerda entrenar duro para adquirirla.
+it!	¡Hazlo!
+Please Do not Scribble or Damage on the Interior.	Por favor, no rayes ni dañes el interior.
+I am and not learn	Yo estoy y no aprendo
+a little something	un poquito
+about this world of ours~	sobre este mundo nuestro~
+Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!	¡El amor siempre es divertido! Incluso en este mundo sombrío, el amor nos rodea con su cálido resplandor. ¡Valora a esa persona especial para ti y vuelve para otra lectura!
+But, they are unable to get married	Pero no pueden casarse
+these days..	en estos tiempos...
+It's all because there are	Todo se debe a que hay
+the lease that this city	el alquiler que esta ciudad
+makes me pay cuts into	me hace pagar reduce
+my profits. It's almost not	mis ganancias. Casi no es
+perfect chair would	la silla perfecta
+be like? It would be	sería? Sería
+plush and have electronic	mullida y tendría componentes electrónicos
+and Two. And before you	y Dos. Y antes de que te pongas raro, el Paso Tres
+get all weird, Step Three	es "Pide mi número de teléfono."
+is "Ask for my phone number."	y para todos los efectos,
+and for all intents	está
+soundly asleep.^000000	profundamente dormido.^000000
+ the Monster Research	 la Monster Research
+Organization has been formed.	Organization ha sido formada.
+Talented people around the world have joined forces in an effort to deduce the origin of monsters, and a way to eliminate them once and for all.	Personas talentosas de todo el mundo han unido fuerzas para deducir el origen de los monstruos y encontrar una manera de eliminarlos de una vez por todas.
+You may now take a Treasure Hunting Quest as you see fit.	Ahora puedes aceptar una misión de Treasure Hunting cuando quieras.
+^FF0000[Dungeon Monster Encyclopedia]^000000	^FF0000[Dungeon Monster Encyclopedia]^000000
+^FF0000[Monster Encyclopedia]^000000	^FF0000[Monster Encyclopedia]^000000
+This is a Monster Encyclopedia	Esta es una Monster Encyclopedia
+Fish Monster with a sharp, long nose	Monstruo pez con una nariz larga y afilada
+^993300- The Sign Post Reads -^000000	^993300- The Sign Post Reads -^000000
+The elderly version of the Willow	La versión anciana del Willow
+^6B1312Road^000000, the Magma Dungeon. Nogg Road	^6B1312Road^000000, el Magma Dungeon. Nogg Road
+the Rune-Midgarts Kingdom, is	del Reino de Rune-Midgarts, está
+located to the South.	ubicada al sur.
+Welcome to Al De Baran, the border	Bienvenido a Al De Baran, la frontera
+ It is a hint saying that a strong hairstyle is the key to turning over the situation. Change your hairstyle! 	 Es una pista que dice que un peinado fuerte es la clave para cambiar la situación. ¡Cambia tu peinado! 
+ Treasure the present.. is what the card is saying. 	 Aprecia el presente... es lo que dice la carta. 
+ Smoking in a mine is an imprudent, life-threatening thing to do. You are wasting your precious life with that kind of behavior. 	 Fumar en una mina es una imprudencia que pone en riesgo la vida. Estás desperdiciando tu preciosa vida con ese tipo de comportamiento. 
+ You need strength to study! Get stronger! Running is a start! 	 ¡Necesitas fuerza para estudiar! ¡Hazte más fuerte! ¡Correr es un buen comienzo! 
+ Being close friends despite differences is true friendship! Shelter each other's differences! 	 ¡Ser buenos amigos a pesar de las diferencias es la verdadera amistad! ¡Protejan las diferencias de los demás! 
+Unlike other turtles on on Turtle	A diferencia de otras tortugas en Turtle
+Creamy.	Cremoso.
+you can sense the Owl Duke's	puedes sentir el Owl Duke
+^FF0000Gym Pass^000000 each time,	un ^FF0000Gym Pass^000000 cada vez,
+and we'll be good to go.	y estaremos listos para partir.
+But don't get too excited:	Pero no te emociones demasiado:
+%s Mercenary Guild.	Gremio de Mercenary %s.
+So you want to hire a %s	Así que quieres contratar a un %s
+Mercenary. Have you considered	Mercenary. ¿Has considerado
+Mercenary. You must have	Mercenary. Debes tener
+Grade Mercenary. I wish you	Grade Mercenary. Te deseo
+[Special Vending Machine]	[Special Vending Machine]
+^0000FF[%s] costs	^0000FF[%s] cuesta
+Great decision! Do you want it on your ^0000cdleft^000000? Or the ^0000cdright^000000 side? I'm confident either way!...	¡Gran decisión! ¿La quieres en el lado ^0000cdizquierdo^000000? ¿O en el ^0000cdderecho^000000? ¡Estoy seguro de que quedará bien de cualquier modo!...
+<The Queen of ants! Boss Monster Maya! I view it's disgusting - huh? Maya did not get two? Okay I got it. Drop the rock! - Maya love grape explorer>	<¡La reina de las hormigas! ¡Monstruo jefe Maya! Me parece asqueroso... ¿eh? ¿Maya no consiguió dos? Está bien, entendido. ¡Suelta la piedra! - Maya ama al explorador de uvas>
+[Monster Tamer Iwado]	[Monster Tamer Iwado]
+[Monster Tamer Shogo]	[Monster Tamer Shogo]
+Monster Taming is the way in which players can get certain monsters to become their pets.	Monster Taming es la forma en que los jugadores pueden lograr que ciertos monstruos se conviertan en sus mascotas.
+Crunch Toast? It looks	¿Crunch Toast? Parece
+Whisper: 'Will you marry me?'	Whisper: '¿Te casarías conmigo?'
+I was led here by	Me trajo aquí
+this thing. It's called	esta cosa. Se llama
+the Seal of Muriniel.	el Seal of Muriniel.
+the pentagram and come	el pentagrama y ven
+into possession of one of	a poseer una de
+the doomed swords? I'm	las espadas malditas? Yo
+Monster taming has never been more popular than it is now! Why not join in on all of the excitement?....	¡La domesticación de Monster nunca ha sido más popular que ahora! ¿Por qué no te unes a toda la emoción?....
+if you couldn't figure this	si no pudiste resolver esto,
+out, then this puzzle must	¡entonces este acertijo debe
+be freakin' impossible!	ser increíblemente imposible!
+man in black menacing the	hombre de negro que amenazaba a los
+students? That was probably	estudiantes? Probablemente fue
+^3355FFKaiser^000000, Kiehl's bodyguard.	^3355FFKaiser^000000, el guardaespaldas de Kiehl.
+have something	tienes algo
+that you wanted	que querías
+to ask me?	preguntarme?
+concrete evidence yet,	pruebas concretas aún,
+Show James's Note	Mostrar James's Note
+and tried to take that damned	e intentó quitarle esa maldita
+thing away from her, and	cosa, y
+throw it into the river...	arrojarla al río...
+of your professional	de tu relación
+relationship with the	profesional con el
+And about Kiehl.	Y sobre Kiehl.
+see about that! Go ahead,	¡Eso lo veremos! Adelante,
+try to find me, adventurer.^000000.	intenta encontrarme, aventurero.^000000.
+Pick Up Vase	Recoger el jarrón
+Yay~ Let's burn	¡Yupi~ Vamos a quemar
+everything down~	todo~
+Quick, %s,	¡Rápido, %s,
+Me? Yeah, I'm not doing so bad. Keeping busy recruiting future Crusaders.	¿Yo? Sí, no me va mal. Ocupado reclutando a futuros Crusaders.
+^333333*Sniff sniff*...	^333333*Sniff sniff*...
+soon. There are my friends	pronto. Están mis amigos
+to worry about, as well as	de qué preocuparme, además de
+the sake of my business.	el bien de mi negocio.
+What? Did you	¿Qué? ¿Necesitabas
+need something?	algo?
+N-Nothing.	N-Nada.
+the hell happened to Phendark's	demonios le pasó a Phendark
+from the Grapes like this--	de las Grapes así--
+we can't use pre-made Grape	no podemos usar Grape Juice
+Juice for the sake of freshness. Then, you need to boil the Red	ya preparado por frescura. Luego, tienes que hervir el Red
+for Frog Egg and Squid	¡para la Sopa de Huevo de Frog y Squid
+Ink Soup right now!	Ink ahora mismo!
+You have to be careful	Tienes que tener cuidado
+There's a lot of grueling	Cocinar implica mucho trabajo
+work that goes into cooking,	agotador,
+as well as a lot of finesse.	además de mucha delicadeza.
+Professional Cooking Kit that	Professional Cooking Kit que
+ever since our king disappeared. I wonder if King Tristram III's	desde que nuestro rey desapareció. Me pregunto si la desaparición del rey Tristram III
+disappearance is related to Sir	tendrá relación con el cambio de humor
+Charles's change in mood?	de Sir Charles.
+I mean, Sir Charles seems	Es decir, Sir Charles parece
+able to understand Sir 	poder entender un poco mejor a Sir
+Charles a little better 	Charles después de
+after tasting this food.	probar esta comida.
+^FF0000Yellow, Green, and Red colors^000000.	^FF0000Los colores amarillo, verde y rojo^000000.
+^3355FFYou give Errende the letter	^3355FFLe entregas la carta a Errende
+I got bored watching him do the same thing over and over and over again, but I think the Monster Research Organization would like him if I introduced him.	Me aburrí de verlo hacer lo mismo una y otra y otra vez, pero creo que a la Monster Research Organization le gustaría si se lo presentara.
+it's not enough to be jack	no basta con ser un aprendiz
+of all trades... No...	de todo... No...
+In a sense, you must	En cierto sentido, debes
+Eh?... First time seeing an archer or something? Why don't you just	¿Eh?... ¿Es la primera vez que ves a un arquero o qué? Mejor
+go about your business and leave me be.  I only talk to high level	ocúpate de tus asuntos y déjame en paz. Solo hablo con los de alto nivel,
+Archer types........	tipos Archer........
+personally of knowledge and	personalmente de conocimiento y
+honour, in my opinion.	honor, en mi opinión.
+You may not think the test	Puede que no pienses que la prueba
+Observation? That is good.	¿Observation? Eso es bueno.
+^FF0000has no effect on the skill tree	^FF0000no tiene efecto en el árbol de habilidades
+[Man in Hiding]	[Hombre en Hiding]
+^3355FFElunium has been	^3355FFSe ha obtenido Elunium
+^3355FFOridecon has been	^3355FFSe ha obtenido Oridecon
+^3355FFStones have been	^3355FFSe han obtenido Stones
+Change the rudder forward to the	Change el timón hacia adelante, hacia el
+Guild Treasure Room?	¿Sala del Tesoro del clan? 
+I'm sorry, but the Pushcart	Lo siento, pero el Pushcart
+in forging and cooking! Now,	en la forja y la cocina! Ahora,
+on the other hand, if you put	por otro lado, si pones
+in all the effort but didn't learn any of the skills, you'll still get nowhere fast, right? Right!	todo tu esfuerzo pero no aprendiste ninguna de las habilidades, de todos modos no llegarás a ninguna parte rápido, ¿verdad? ¡Correcto!
+(Whisper)	(Whisper)
+^3355FFYou find a box with	^3355FFEncuentras una caja con
+three distinctively	tres distintivos
+Exit	Salir
+and ask them where the ^006400Mercenary Guild Official^000000	y pregúntales dónde está el ^006400Mercenary Guild Official^000000
+is located and they will let you know.	y te lo dirán.
+If you look at the top left	Si miras en la parte superior izquierda
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom categorized by dungeon, to help our readers find them easily.	La Monster Encyclopedia de nuestra biblioteca tiene catalogados por calabozo todos los monstruos del Reino de Rune-Midgart, para que nuestros lectores los encuentren fácilmente.
+The other library across the street also has Monster Encyclopedias.	La otra biblioteca al otro lado de la calle también tiene Monster Encyclopedias.
+magnetic field operates	el campo magnético funciona
+according to the ^FF00003 Centrifuge	según las ^FF00003 Centrifuge
+please tell him that I'll	por favor dile que
+have it delivered to him	se lo haré llegar
+shortly. In a while, maybe?	en breve. ¿Dentro de un rato, quizás?
+this weird document labeled	este extraño documento llamado
+to use it at all, though.	usarlo, de todos modos.
+^3355FFThe torn document	^3355FFEl documento rasgado
+Time to stop Satan Morroc's	Es hora de detener a Satan Morroc
+W-when will my son	¿C-cuándo volverá mi hijo
+come back from	de
+the factory...?!	la fábrica...?!
+a handmade ^3163FFYummiest Red Potion in the whole world^000000 ...but...	un ^3163FFYummiest Red Potion in the whole world^000000 hecho a mano... pero...
+^660000Rock,	^660000Rock,
+witch. It's just an old fairy	bruja. Es solo un viejo cuento
+tale, son: no reason to	de hadas, hijo: no hay razón para
+feel frightened at all.	sentir miedo.
+is talk about Comodo Cheese,	es hablar del Comodo Cheese,
+aside from Comodo Cheese?	además del Comodo Cheese?
+Comodo Cheese doesn't mean	Comodo Cheese no significa
+lady is one of Comodo's	dama es una de las
+Talk to him about the Vending Machine	Habla con él sobre la Vending Machine
+Items in the Vending Machine	Los objetos de la Vending Machine
+Oh right! You need to know what kind of items to put into the Vending Machine to get what you want, yes? Go ahead... Ask me~	¡Ah, claro! Necesitas saber qué tipo de objetos poner en la Vending Machine para obtener lo que quieres, ¿verdad? Adelante... Pregúntame~
+Vending Machine.	Vending Machine.
+Please keep this in mind because this Vending Machine does not provide any returns, refunds or exchanges.	Ten esto presente, porque esta Vending Machine no ofrece devoluciones, reembolsos ni cambios.
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom, categorized by dungeon to help the readers find them easily.	La Monster Encyclopedia de nuestra biblioteca incluye a todos los monstruos del Reino de Rune-Midgart, clasificados por calabozo para que los lectores los encuentren con facilidad.
+(Scribble)	(Scribble)
+you find that 7 keys	descubres que faltan 7 teclas
+are missing in the	en el
+middle of the keyboard.	centro del teclado.
+^3131FF3 members of the Rekenber	^3131FF3 miembros del Rekenber
+Historical Research Group^000000	Grupo de Investigación Histórica^000000
+not to tell anybody, though.	que no se lo diga a nadie, sin embargo.
+my father. However, your version seems to reveal the secret curse	mi padre. Sin embargo, tu versión parece revelar la maldición secreta
+of the Gaebolgs. Please tell me, where did you hear that song?	de los Gaebolg. Dime, ¿dónde escuchaste esa canción?
+Well, I first heard this	Bueno, la escuché por primera vez
+Imbullea in Mount Mjolnir	Imbullea en Mount Mjolnir
+about that song, or about what	sobre esa canción, ni sobre lo que
+happened after the attempted exorcism of the Jormungand curse.	pasó después del intento de exorcismo de la maldición de Jormungand.
+Ah, have you spoken	Ah, ¿has hablado
+have learned anything new.	han aprendido algo nuevo.
+^3355FFYou related everything	^3355FFLe contaste todo
+of a fragment of Red Gemstone	de un fragmento de Red Gemstone
+Red Gemstone? There's	¿Red Gemstone? Hay
+titles and pay the 700 zeny	títulos y pagues 700 Zeny
+penalty charge. Aftewards,	de multa. Después,
+we will provide you with	te proporcionaremos
+talk to him, he'll provide you	habla con él, te dará
+with some useful information	información útil
+for your journey. Good luck.	para tu viaje. Buena suerte.
+test their luck with that gem,	probar su suerte con esa gema,
+now that I think about it.	ahora que lo pienso.
+Ah, here's an idea.	Ah, tengo una idea.
+Um, was there	Mmm, ¿había
+something you wanted?	algo que querías?
+Rogue Guild's Decoding Request	Solicitud de descifrado del Gremio de Rogue
+Huh? Z Gang? Treasure?	¿Eh? ¿Z Gang? ¿Treasure?
+Emerald, right? Would	Emerald, ¿verdad? ¿Te
+Emerald. It's time you forget	Emerald. Ya es hora de que olvides
+^FF00002 scary lookin'	^FF00002 de aspecto aterrador
+^3355FFWhile you are	^3355FFMientras estás
+rummaging through	revisando
+the files, a Red Key	los archivos, una Red Key
+chest. There used to be	cofre. Antes había
+a utility ^000000Axe^3355FF on top of	un ^000000Axe^3355FF utilitario encima de
+you choose to take with you.^000000	que decidas llevar contigo.^000000
+you notice an artificial	notas un objeto artificial
+^3355FFThere is a narrow,	^3355FFHay un camino estrecho,
+the poor will disturb the peace	los pobres perturbarán la paz
+and order of the city. It's a dumb rule made for dumb people.	y el orden de la ciudad. Es una regla tonta hecha para gente tonta.
+Still, it's pretty scary that	Aun así, da bastante miedo que
+the most fearless of us.	los más valientes de nosotros.
+^856363Digot's been sick for three	^856363Digot lleva enfermo tres
+be best if you help	sería mejor que ayudaras a
+Benkaistein look for	Benkaistein a buscar
+he is searching for.^000000	lo que él está buscando.^000000
+of using the most humane	de usar los métodos más
+methods depending on the	humanitarios según el
+experiment. And of course, he should only be testing on animals.	experimento. Y por supuesto, solo debería hacer pruebas en animales.
+(Whisper) I hope you will become his source of strength.	(Whisper) Espero que te conviertas en su fuente de fortaleza.
+facing some aggressive	enfrentando una competencia
+competition from Cool	agresiva de Cool
+Event Corp, which is	Event Corp, que está
+to see if there are any	para ver si hay
+new developments in the	novedades en la
+investigation involving	investigación que involucra a
+first honor Jargeah's noble	honrar primero al noble de Jargeah
+sacrifice before we can allow ourselves the luxury of mourning	sacrificio antes de poder darnos el lujo de llorar
+our loss. Let me read these files first before you deliver them...	nuestra pérdida. Déjame leer primero estos archivos antes de que los entregues...
+for us! Alright, let me tell you about your first real job. As	¡por nosotros! Muy bien, te hablaré de tu primer trabajo de verdad. Como
+always: ^FF0000keep it on the down-low^000000.	siempre: ^FF0000mantén un perfil bajo^000000.
+the domestic ones, and meet	los nacionales, y reúnete con
+a man named ^FF0000Lyozien^000000 inside.	un hombre llamado ^FF0000Lyozien^000000 adentro.
+to me for another job, okay?	conmigo para otro trabajo, ¿de acuerdo?
+Talk to ^FF0000Lyozien^000000, our	Habla con ^FF0000Lyozien^000000, nuestro
+the corporation building.	el edificio de la corporación.
+Young people like him should	Los jóvenes como él no deberían
+never be too proud to ask for help. He still needs to learn...	ser nunca demasiado orgullosos para pedir ayuda. Todavía tiene que aprender...
+able to get my prescription	poder conseguir mi receta
+refilled, that's all. ^333333*Haaak*	surtida de nuevo, eso es todo. ^333333*Haaak*
+*Cough-cough-cooooooough!*^000000	*¡Tos, tos, toooooooos!*^000000
+Leave him	Déjalo
+you'll be alright?	¿vas a estar bien?
+^333333*Haaaak* *Reeetch*^000000	^333333*Haaaak* *Aaaarg*^000000
+^333333*Reeeeetch*	^333333*Aaaaarg*
+*Hhhh, Hhhhh, Hhhh*	*Hhhh, Hhhhh, Hhhh*
+*Haaaaack* *Retch*^000000	*Haaaaack* *Arg*^000000
+I can't just leave	No puedo simplemente dejarte
+you alone if you	solo si
+sound like that.	suenas así.
+I better call it a day...	Mejor dejo todo por hoy...
+Please ask my ^333333*Cough*^000000	Por favor, pídele a mi ^333333*Cof*^000000
+wife Siria in my home in	esposa Siria en mi casa en
+^333333*Reeetch*^000000 Hugel for m-my	^333333*Guaaack*^000000 Hugel para m-mi
+medicine. Th-thank you...	medicina. G-gracias...
+^333333*Haaaaack* *Hhh, haaaack*^000000	^333333*Jaaaack* *Hhh, jaaaack*^000000
+him medicine from Siria	medicina de Siria
+^3355FFYou administer the	^3355FFLe administras el
+who slowly regains	quien recobra lentamente
+consciousness.^000000	el conocimiento.^000000
+^333333*Cough, cough*^000000	^333333*Cof, cof*^000000
+Red Plant Stem Powder,	Polvo de Red Plant Stem,
+On the very top paper, a period and a title saying 'Report of the **th Research'	En el primer papel, había un punto y un título que decía 'Informe de la **ª Investigación'
+were written.	estaban escritos.
+Good, I must take this with me.	Bien, debo llevarme esto conmigo.
+When is that husband	¿Cuándo va a salir ese
+of mine going to come	marido mío
+out of that barrel? He	de ese barril? Él
+to close herself off	a encerrarse
+from the rest of the world...^000000	del resto del mundo...^000000
+^3355FFBooboo the cow	^3355FFBooboo la vaca
+Jellopy anywhere! I meant,	¡Jellopy por ningún lado! Quiero decir,
+are just spending their	solo están perdiendo
+time talking about fashion	el tiempo hablando de moda
+in there? Huh. Don't they	ahí dentro? Vaya. ¿No
+really good deal for the two	muy buen trato para los dos
+of us when you think about it.	de nosotros cuando lo piensas.
+Perfect, you brought me	Perfecto, me trajiste
+Hah! Got you!	¡Ja! ¡Te atrapé!
+be better if we sugar	mejor si lo endulzamos
+coated it a little bit.	un poquito.
+She might not be too	Puede que ella no esté muy
+I guess you didn't	Supongo que no esperabas
+expect to hear something	escuchar algo
+like that. ^666666*Sigh*^000000 I'm feeling	así. ^666666*Suspiro*^000000 Me siento
+Great, we can get	Genial, podemos empezar
+started and m--	y co--
+Liar. You don't even know	Mentiroso. Ni siquiera conoces
+my friend in a prison in	a mi amigo en una prisión de
+^FF0000Morroc^000000, and see what	^FF0000Morroc^000000, y verás qué
+in the Dancer Job Change	en el Job Change de Dancer
+since she got back, she gets	desde que regresó, se asusta
+frightened whenever she	cada vez que
+sees the soldiers in town.	ve a los soldados en la ciudad.
+I've already made all	Ya hice todas
+the keys and locks for this	las llaves y cerraduras de este
+town, so no one's really had	pueblo, así que nadie ha tenido
+I'll just say that it was	Solo diré que fue
+stolen from my shop by	robado de mi tienda por
+some thief. I should get	un ladrón. Debería
+Oh no! Did something	¡Oh no! ¿Pasó algo
+bad happen to her?	le pasó algo malo?
+Quick, tell me!	¡Rápido, dímelo!
+a geological researcher	un investigador geológico
+instead of as a soldier.^000000)	en lugar de como soldado.^000000)
+We must be ever	Siempre debemos estar
+I'm the plant	Soy el encargado de la planta
+superintendant of this	superintendente de esta
+factory. Most of my employees	fábrica. La mayoría de mis empleados
+lives? Did you already	vidas? ¿Ya olvidaste
+forget what you did	lo que hiciste
+here in Einbech?!	aquí en Einbech?!
+that you don't	que no sabes
+know anything	nada
+about ^3131FFHikeman^000000?	sobre ^3131FFHikeman^000000?
+that ore if it's worth killing for. That's why I've risked sneaking into Einbroch. Supposedly, an ore similar to the one we found has	ese mineral si vale la pena matar por él. Por eso me arriesgué a infiltrarme en Einbroch. Se supone que hace poco trajeron aquí un mineral similar al que encontramos.
+been transported here recently.	hace poco.
+Did you find it?	¿Lo encontraste?
+^3355FFShinokas's	^3355FFEl cuerpo
+body has grown	de Shinokas ha crecido
+has been pestering my	ha estado molestando a mi
+daughter named Clitzer.	hija llamada Clitzer.
+Perhaps they are one	Quizás sean uno
+that I ordered one month	que pedí hace un mes
+ago come yet?	ya llegó?
+I really wanted it.	Lo quería muchísimo.
+Tracking Satan Morroc is not or major concern anymore. Our expedition was formed in such hase that so may things can cause problems in this group.	Rastrear a Satan Morroc ya no es nuestra mayor preocupación. Nuestra expedición se formó con tanta prisa que muchas cosas pueden causar problemas en este grupo.
+We'll guarantee that you'll	Te garantizamos que se te
+be provided with various	brindarán diversas
+conveniences during your	comodidades durante tu
+Shut up! It's creepy that you all look alike. Bring it on! I'm not afraid of you!	¡Cállate! Es espeluznante que todos se parezcan. ¡Bring it on! ¡No les tengo miedo!
+enjoyed--he even became a	disfrutó; incluso se convirtió en
+tenured professor at Juno	profesor titular en la Universidad de Juno...
+University--Varmunt was never able to finance his own research.	Varmunt nunca pudo financiar su propia investigación.
+provoked, and that they tend	provocados, y que tienden
+to shy away from people, they	a evitar a las personas,
+are being controlled to steal	están siendo controlados para robar
+things, so was he actually	cosas, así que, ¿acaso él
+hoping that you would	esperaba que tú
+help me get them back.	me ayudaras a recuperarlas?
+Do you think I'll do	¿Crees que haría
+something like that just	algo así
+for some money?	solo por dinero?
+nobody had told you	nadie te había dicho
+Strangely chaotic furnitures,	Muebles extrañamente caóticos,
+Poppy who didn't bark at the robber, and Luen and Cruyan who made up an ill-prepared story at the shock of it all, and if you follow these leads...	Poppy que no le ladró al ladrón, y Luen y Cruyan que inventaron una historia mal preparada por la impresión, y si sigues estas pistas...
+Stop... Please stop...	Detente... Por favor, detente...
+And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 winning streak yo~ New record yo~ Congrats yo~	Y has ganado ^DE2B21%s^000000 más que la racha de ^0000FF%s^000000 de ^DE2B21%s^000000 victorias, yo~ Nuevo récord, yo~ ¡Felicidades, yo~
+You have so many children.	Tienes muchos hijos.
+I'm sure she's lost in the woods because of mischievous spirits.	Seguro que se perdió en el bosque por culpa de unos espíritus traviesos.
+If she's cursed, it will be difficult to get her out of there.	Si está maldita, será difícil sacarla de ahí.
+Keeping our culture and tradition is very important.	Mantener nuestra cultura y tradición es muy importante.
+Greetings young adventurer! I represent the Midgardian Mercenary Mission.	¡Saludos, joven aventurero! Represento a la Midgardian Mercenary Mission.
+Lots of missions such as a Monster Hunting, Delivery Goods, Finding People.	Hay muchas misiones, como Monster Hunting, Delivery Goods y Finding People.
+Puppet Master's Agony	Puppet Master's Agony
+-- Puppet Master Woonute --	-- Puppet Master Woonute --
+Orange beard gluey mushroom...	Orange beard gluey mushroom...
+Orange mushroom? I do not know.	¿Orange mushroom? No lo sé.
+Egnigem Cenia (Swordman Monster)	Egnigem Cenia (Swordman Monster)
+Armeyer Dinze (Merchant Monster)	Armeyer Dinze (Merchant Monster)
+Wickebine Tres (Thief Monster)	Wickebine Tres (Thief Monster)
+Kavach Icarus (Archer Monster)	Kavach Icarus (Archer Monster)
+Errende Ebecee (Acolyte Monster)	Errende Ebecee (Acolyte Monster)
+Laurell Weinder (Mage Monster)	Laurell Weinder (Mage Monster)
+Black Nightmare Incarnation	Black Nightmare Incarnation
+and purposes, is	a todos los efectos,
