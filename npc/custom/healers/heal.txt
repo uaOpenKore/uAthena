@@ -60,7 +60,7 @@ prontera.gat,150,184,5	script	Healer#h1-1::Healer	742,{
 
 morocc.gat,159,96,5	duplicate(Healer)	Healer#h1-2	742
 ayothaya.gat,155,111,5	duplicate(Healer)	Healer#h1-3	742
-geffen.gat,121,61,5	duplicate(Healer)	Healer#h1-4	742
+geffen.gat,127,62,5	duplicate(Healer)	Healer#h1-4	742
 umbala.gat,94,162,5	duplicate(Healer)	Healer#h1-5	742
 payon.gat,180,105,5	duplicate(Healer)	Healer#h1-6	742
 alberta.gat,185,144,5	duplicate(Healer)	Healer#h1-7	742
