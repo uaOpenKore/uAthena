@@ -120,8 +120,11 @@ int quest_change(TBL_PC * sd, int qid1, int qid2)
 
 	if( quest_check(sd, qid1, HAVEQUEST) < 0 )
 	{
-		ShowError("quest_change: Character %d doesn't have quest %d.\n", sd->status.char_id, qid1);
-		return -1;
+		// [questchange] The script keeps the quest's real progress in its own variable; a character whose log lacks
+		// the previous step (taken before that step was in quest_db, or a log lost on the way) would never see the
+		// quest again: give it the next step instead of refusing (S. 2026-12-08: 37496, quests 3051 / 3052).
+		ShowInfo("quest_change: character %d doesn't have quest %d, adding quest %d.\n", sd->status.char_id, qid1, qid2);
+		return quest_add(sd, qid2);
 	}
 
 	if( (j = quest_search_db(qid2)) < 0 )
