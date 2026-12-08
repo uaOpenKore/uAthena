@@ -233,7 +233,15 @@ void vending_openvending(struct map_session_data *sd,int len,char *message,int f
 			return;
 		}
 		for(i = 0, j = 0; (85 + 8 * j < len) && (i < MAX_VENDING); i++, j++) {
+			int k;
 			sd->vending[i].index = *(short*)(p+8*j)-2;
+			// [venddup] the same cart slot listed twice showed several rows sharing one index: picking one picked
+			// them all (S. 2026-12-08, identical rings in a shop). A slot already in this shop is skipped.
+			ARR_FIND(0, i, k, sd->vending[k].index == sd->vending[i].index);
+			if (k < i) {
+				i--;
+				continue;
+			}
 			if (sd->vending[i].index < 0 || sd->vending[i].index >= MAX_CART ||
 				!itemdb_cantrade(&sd->status.cart[sd->vending[i].index], pc_isGM(sd), pc_isGM(sd)) ||
 				sd->status.cart[sd->vending[i].index].expire_time) // [Backport] rentals can't be vended
