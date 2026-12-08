@@ -887,6 +887,10 @@ enum _skill {
 	NPC_WIDESTUN,
 	NPC_VAMPIRE_GIFT,
 	NPC_WIDESOULDRAIN,
+	// [npcmorroc] rAthena NPC skills of Satan Morroc (S. 2026-12-08)
+	NPC_TALK = 682,
+	NPC_HELLPOWER,
+	NPC_WIDEHELLDIGNITY,
 
 	KN_CHARGEATK = 1001,
 	CR_SHRINK,

@@ -3990,7 +3990,7 @@ static int mob_readskilldb(void)
 			if( strcmp(sp[1],"clear")==0 ){
 				if (mob_id < 0)
 					continue;
-				memset(mob_db_data[mob_id]->skill,0,sizeof(struct mob_skill));
+				memset(mob_db_data[mob_id]->skill,0,sizeof(mob_db_data[mob_id]->skill));	// the whole list (it cleared only the first skill)
 					mob_db_data[mob_id]->maxskill=0;
 				continue;
 			}

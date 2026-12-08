@@ -389,6 +389,8 @@ void initChangeTables(void)
 	add_sc(NPC_ANTIMAGIC, SC_ARMORCHANGE);
 	add_sc(NPC_WIDECURSE, SC_CURSE);
 	add_sc(NPC_WIDESTUN, SC_STUN);
+	set_sc(NPC_HELLPOWER, SC_HELLPOWER, SI_BLANK, SCB_NONE);	// [npcmorroc]
+	add_sc(NPC_WIDEHELLDIGNITY, SC_HELLPOWER);
 
 	set_sc(CR_SHRINK, SC_SHRINK, SI_SHRINK, SCB_NONE);
 	set_sc(RG_CLOSECONFINE, SC_CLOSECONFINE2, SI_CLOSECONFINE2, SCB_NONE);
@@ -6411,6 +6413,7 @@ int status_change_clear(struct block_list *bl,int type)
 		case SC_FOOD_INT_CASH:
 		case SC_FOOD_DEX_CASH:
 		case SC_FOOD_LUK_CASH:
+		case SC_HELLPOWER:	// [npcmorroc] rA NoRemoveOnDead: it is what blocks the revive
 			continue;
 		}
 		status_change_end(bl, i, INVALID_TIMER);

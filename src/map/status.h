@@ -298,6 +298,8 @@ enum {
 	SC_MERC_HITUP,
 	SC_MERC_QUICKEN,
 
+	SC_HELLPOWER,	// [npcmorroc] NPC_HELLPOWER / NPC_WIDEHELLDIGNITY: no resurrection while it lasts
+
 	SC_MAX, //Automatically updated max, used in for's to check we are within bounds.
 };
 int SkillStatusChangeTable(int skill);
