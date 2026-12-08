@@ -125272,3 +125272,726 @@ Please follow me through the secret passage way.	비밀 통로를 통해 저를 
 of the ^ff0000%s^000000 guild.	^ff0000%s^000000 길드의
 2. The guild master of the	2. 길드 마스터는
 ^ff0000%s^000000 guild, is ^0000FF%s^000000.	^ff0000%s^000000 길드는 ^0000FF%s^000000 입니다.
+%d players found in map '%s'.	%d명의 플레이어가 '%s' 맵에서 발견되었습니다.
+Please, enter a Monster/NPC name/id (usage: @disguise <monster_name_or_monster_ID>).	Monster/NPC의 이름 또는 ID를 입력해 주세요. (사용법: @disguise <monster_name_or_monster_ID>)
+Please, enter a Monster/NPC name/id (usage: @disguiseall <monster_name_or_monster_ID>).	Monster/NPC의 이름 또는 ID를 입력해 주세요. (사용법: @disguiseall <monster_name_or_monster_ID>)
+Please, enter a Monster/NPC name/id and a player name (usage: @chardisguise <monster_name_or_monster_ID> <char name>).	Monster/NPC의 이름 또는 ID와 플레이어 이름을 입력해 주세요. (사용법: @chardisguise <monster_name_or_monster_ID> <char name>)
+Message number cannot be negative or zero.	메시지 번호는 음수이거나 0일 수 없습니다.
+Please, enter a Monster/ID (usage: @mobinfo <monster_name_or_monster_ID>).	Monster 이름 또는 ID를 입력해 주세요. (사용법: @mobinfo <monster_name_or_monster_ID>)
+MVP Monster: '%s'/'%s'/'%s' (%d)	MVP 몬스터: '%s'/'%s'/'%s' (%d)
+Monster: '%s'/'%s'/'%s' (%d)	몬스터: '%s'/'%s'/'%s' (%d)
+Teleport to Prontera costs ^FF00002,000 Zeny^000000.	Prontera로 이동하는 데 ^FF00002,000 Zeny^000000가 듭니다.
+Remember to continue using Kafra services such as Storage and Teleport, to earn more special reserve points.	Storage나 Teleport 같은 Kafra 서비스를 계속 이용하시면 특별 적립 포인트를 더 많이 받으실 수 있으니 잊지 마세요.
+Teleport Service to dungeons.	던전으로 가는 Teleport 서비스입니다.
+Teleport Service elections.	Teleport 서비스 선거.
+Sage Castle (Sage Job Change Place)	Sage Castle (Sage 전직 장소)
+Wich still isn't enough	그래도 아직 부족해
+to beat my ^0000FF%s^000000.	내 ^0000FF%s^000000을(를) 이기기에는.
+But... It's still not enough	하지만... 아직도 부족해
+to beat your ^FF0000%s^000000. It looks	네 ^FF0000%s^000000을(를) 이기기엔 말이야. 그런 것 같군
+Fresh Ice Cream made with snow from Lutie!	Lutie의 눈으로 만든 신선한 아이스크림이에요!
+This is the best anvil in my workshop! With this ye'll be the best Blasksmith in no time.	이게 내 작업장에서 가장 좋은 모루라네! 이걸 쓰면 금세 최고의 Blacksmith가 될 걸세.
+Mmm... I need 30 Yellow Herbs, 1 Couneragent, and 1 Empty Bottle to make Lemon Dyestuffs. The fee is only 3000 zeny to make it.	음... Lemon Dyestuffs를 만들려면 Yellow Herb 30개, Couneragent 1개, Empty Bottle 1개가 필요해. 제작 비용은 3000 zeny밖에 안 해.
+It feels hit by Thunderstorm!!	Thunderstorm에 맞은 것 같아!!
+Here you go  %s  Ice Cream for you.	자, %s 아이스크림 나왔습니다.
+have %s Zeny?	%s Zeny 있나요?
+It's a miracle of science! One that you can experience for yourself if you bring me at least 500 Arrows and 500 Zeny for each Quiver.	과학의 기적입니다! Quiver 하나당 Arrow 500개와 500 Zeny를 가져오시면 직접 체험하실 수 있답니다.
+Poison Kunais	Poison Kunais
+Frost Kunais	Frost Kunais
+Wind Kunais	Wind Kunais
+Earth Kunais	Earth Kunais
+Fire Kunais	Fire Kunais
+Potion for %s %s or %s %s?	%s %s 포션 또는 %s %s 포션 중 어느 쪽으로 하시겠습니까?
+Our Teleport Service is safe and comfortable, and will allow you to fully explore the various lands of the Rune-Midgard continent.	저희 Teleport 서비스는 안전하고 편안하며, Rune-Midgard 대륙의 다양한 땅을 마음껏 탐험하실 수 있게 해 드립니다.
+You are allowed to use your	당신의
+back.	되돌릴 수 있습니다.
+Here's the final result of your	다음은 당신의
+test, Mr/Ms. ^A62A2A'%s'^000000!!	시험 최종 결과입니다, ^A62A2A'%s'^000000 님!!
+In order to become an Archer, you must receive a grade of at least ^0000FF25^000000 points out of 40. You can get Trunks from 'Willow,' the tree. Be careful, though. They can be tough monsters.	Archer가 되려면 40점 만점에 최소 ^0000FF25^000000점 이상을 받아야 합니다. 'Willow' 나무에게서 Trunk를 얻을 수 있습니다. 하지만 조심하세요. 만만치 않은 몬스터들이니까요.
+Right, you said that you wanna be a Mage? Alright then, please sign the Mage Application.	그래, Mage가 되고 싶다고 했지? 좋아, 그럼 Mage 지원서에 서명해 주게.
+Birds of a Feather Flock Together: You can look at a person's friends as an indicator of their character.	유유상종: 친구를 보면 그 사람의 성격을 짐작할 수 있습니다.
+Wow! You met the Kafra babe in Prontera?! Lucky you~ ...Receipt?	우와! Prontera에서 Kafra 아가씨를 만났다고요?! 좋겠다~ ...영수증은요?
+The dyemaker in Morroc. Not bad. Receipt?	Morroc의 염색 장인이라. 나쁘지 않군요. 영수증은요?
+Have you come into the Deep here for training? Or are you just a Wanderer?	수련하러 Deep에 오셨나요? 아니면 그냥 떠돌이신가요?
+Amongst the First Class jobs, the Swordman is the best melee fighter for three reasons.	First Class 직업 중에서 Swordman은 세 가지 이유로 최고의 근접 전투가입니다.
+First, Swordman has the benefit of additional HP. Second, Swordman generally have access to a wider selection fo weapons than the other First Class jobs.	첫째, Swordman은 추가 HP라는 이점이 있습니다. 둘째, Swordman은 대체로 다른 First Class 직업보다 사용할 수 있는 무기의 종류가 더 다양합니다.
+mind and body. Go, gain ^ff00001 more	심신을 단련하게. 가서 ^ff00001개를 더
+You must gain ^ff00001 more	^ff00001개를 더
+the powers and responsibilities	그 힘과 책임을
+of a disciple of ^ff0000Taekwon Do^000000.	^ff0000Taekwon Do^000000 제자로서 짊어지게 될 것이다.
+Endure skill. Still, it wouldn't hurt if I review the basic details regarding its use...	Endure 스킬. 그래도 사용법의 기본을 다시 복습해 두는 것도 나쁘지 않겠지...
+I'll change your Save Point so that you will respawn in the convent. Once you've learned Level 3 Heal, you can use a Butterfly Wing to return here.	당신의 세이브 포인트를 수도원으로 바꿔 드리겠습니다. Heal 3레벨을 익히고 나면 Butterfly Wing을 사용해 이곳으로 돌아올 수 있습니다.
+Pneuma shields characters	Pneuma는 캐릭터를
+within a 3*3 block, or a 9 cell area, from ^FF0000long range attacks^000000. If you party with Archers or other Bow users, be careful since you might accidentally block their attacks.	3*3 블록, 즉 9칸 범위 안에서 ^FF0000원거리 공격^000000으로부터 보호해 줍니다. Archer나 다른 활 사용자와 파티를 맺을 때는 그들의 공격을 실수로 막을 수 있으니 조심하세요.
+There are some Undead monsters	일부 Undead 몬스터들은
+that can attack from a distance, so protecting yourself with Pneuma and attacking with Heal would be a good strategy.	멀리서 공격할 수 있으니 Pneuma로 몸을 보호하고 Heal로 공격하는 것이 좋은 전략입니다.
+not to mention the fact that	게다가
+First Floor of Payon Dungeon.	Payon Dungeon 1층에서였지.
+Well experienced Archers can move on and change to the Second Job Class, becoming ^3131FFHunters^000000, ^3131FFBards^000000 if they are male, or ^3131FFDancers^000000 if they are female.	충분히 경험을 쌓은 Archer는 2차 직업으로 전직하여 ^3131FFHunter^000000, 남성이라면 ^3131FFBard^000000, 여성이라면 ^3131FFDancer^000000가 될 수 있습니다.
+Hunters can ultimately transcend into ^3131FFSnipers^000000, Bards into ^3131FFMinstrels^000000, and Dancers into ^3131FFGypsies^000000. I know that's pretty complex.	Hunter는 최종적으로 ^3131FFSniper^000000로, Bard는 ^3131FFMinstrel^000000로, Dancer는 ^3131FFGypsy^000000로 전생할 수 있습니다. 꽤 복잡하죠?
+For Hunters, one of the Second Job Classes for Archers, having higher INT will increase the damage inflicted by ^3131FFFalcons^000000.	Archer의 2차 직업 중 하나인 Hunter는 INT가 높을수록 ^3131FFFalcon^000000이 입히는 피해가 늘어납니다.
+For Hunters, one of the Second Classes for the Archer, LUK increases the chance of ^3131FFBlitz Beat^000000 occurring automatically. So Hunters who rely on their Falcons might want to invest in LUK.	Archer의 2차 직업 중 하나인 Hunter는 LUK이 높을수록 ^3131FFBlitz Beat^000000가 자동으로 발동할 확률이 올라갑니다. 그러니 Falcon에 의지하는 Hunter라면 LUK에 투자해 보는 것도 좋겠습니다.
+In the same way '^ff0000fire^000000' property spells	마찬가지로 '^ff0000화^000000' 속성 마법은
+such as 'Fire Ball' or 'Fire Bolt' can	'Fire Ball'이나 'Fire Bolt' 같은
+There's nothing that I can actually offer to teach you. But if you know any new Swordmen that show potential, please direct them to me.	내가 실제로 가르쳐 줄 만한 건 없네. 하지만 가능성이 보이는 새내기 Swordman이 있거든 내게 보내 주게.
+For now, I believe you'll benefit from learning some more about Swordman skills. First, let me tell you more about the Sword Masteries.	우선은 Swordman 스킬에 대해 좀 더 배워 두는 것이 도움이 될 걸세. 먼저 Sword Mastery부터 설명해 주지.
+It concerns me deeply that the Swordmen of today may not truly understand the way of the sword. And to think that they may become Knights later...	요즘 Swordman들이 검의 도를 제대로 모르는 것 같아 몹시 걱정스럽소. 그런 자들이 나중에 Knight가 될지도 모른다니...
+Swordmen nowadays are getting sloppier and sloppier. Someone has to keep the new guys in line and on their toes!	요즘 Swordman들은 갈수록 해이해지고 있어! 누군가는 신참들을 바짝 군기 잡아 줘야지!
+Alright, first of all, Thieves use melee attacks. Well, most of us do. There are a few who like using long range Bows. But all of us are good at bein' fast!	자, 우선 Thief는 근접 공격을 써. 뭐, 대부분은 말이야. 개중에는 원거리 Bow를 즐겨 쓰는 녀석도 있지만. 아무튼 우린 다들 빠른 게 장기라고!
+Say whaaat? ^6B8E23INT^000000 affects magic damage, magic defense and some skills. Thieves don't even work with magic!	뭐라고? ^6B8E23INT^000000는 마법 데미지와 마법 방어, 그리고 몇몇 스킬에 영향을 줘. Thief는 마법과는 상관도 없잖아!
+You know what? I think I'll just talk to you about the skills that we Thieves use.	그거 알아? 우리 Thief들이 쓰는 스킬에 대해 얘기해 주는 게 낫겠어.
+If you do, you will become one of the greatest thieves.	그렇게 하면 넌 위대한 도둑 중 한 명이 될 거야.
+That's weird, usually only Thieves hang around this joint. What's someone like you doing here? Unless...	이상하군, 보통은 Thief들만 이곳에 어슬렁거리는데. 너 같은 사람이 여긴 무슨 일이지? 설마...
+I'm here on behalf of 'Mana.'	저는 'Mana'님을 대신해서 왔습니다.
+with its specialty item?	특산품으로 말이에요?
+It does seem more luxurious	일반 Arbalest보다 더 고급스러워 보이긴 하네요.
+than regular Arbalests.^000000	일반 Arbalest보다^000000
+11 o'clock direction from the town center, you will find ^8E6B23Baisulist^000000. And don't forget the receipt.	마을 중심에서 11시 방향으로 가면 ^8E6B23Baisulist^000000를 찾을 수 있습니다. 영수증도 잊지 마세요.
+Find the Swordmace	Swordmace를
+dealer ^8E6B23Wickebine^000000 in Morroc. And don't forget the receipt.	^8E6B23Wickebine^000000을 Morroc에서 찾으세요. 영수증도 잊지 마세요.
+Receipt? I, uh, have it somewhere.	영수증? 그, 어딘가에 있을 텐데요.
+As you've realized from your past tests, you won't be promoted from Merchant to Blacksmtih immediately.	지난 시험들을 통해 알았겠지만, Merchant에서 Blacksmith로 바로 전직할 수는 없습니다.
+with ^8E6B23Hammerfall^000000,	공격하면 ^8E6B23Hammerfall^000000,
+the ^8E6B23Discount^000000	^8E6B23Discount^000000
+^8E6B23Overcharge^000000 skill?	^8E6B23Overcharge^000000 스킬의 최대
+can you learn the	Change Cart 스킬을
+^8E6B23Change Cart^000000 skills?	^8E6B23Change Cart^000000 스킬은 언제 배울 수 있습니까?
+You will find the new Job Change Location at ^ff0000 Hugel 208 222 ^000000.	새로운 전직 장소는 ^ff0000 Hugel 208 222 ^000000에 있습니다.
+Here they are: the interview questions~ First of all, my name is 'Sherin.' Nice to meet you!	면접 질문지가 여기 있어요~ 먼저, 제 이름은 'Sherin'이에요. 만나서 반가워요!
+Well, look who's the ^660000BMOC^000000 now. That's '^660000B^000000ig ^660000M^000000an ^660000O^000000n ^660000C^000000ampus,' if you didn't know. By the way, I was being sarcastic. You know, if you didn't notice.	오, 이제 ^660000BMOC^000000가 되셨군요. 모르실까 봐 말씀드리자면 '^660000B^000000ig ^660000M^000000an ^660000O^000000n ^660000C^000000ampus'의 약자예요. 참고로 비꼬는 거였어요. 혹시 눈치 못 채셨을까 봐요.
+Welcome to the Wizard Job Change Arena.	Wizard 전직 시험장에 오신 것을 환영합니다.
+There aren't many Bowmen with the gall to even come close to this place. Well, what do you think you're doin' here?!	이곳 근처에 올 배짱이 있는 Bowman은 별로 없지. 그래, 여기서 뭘 하고 있는 거냐?!
+You can't change your job if you still have unused skill points from First Job. You better use up those skill points first.	1차 직업에서 사용하지 않은 스킬 포인트가 남아 있으면 전직할 수 없습니다. 먼저 스킬 포인트를 모두 사용하세요.
+Well then, go ask to take the test again with 'The Anonymous.'	그럼 'The Anonymous'에게 가서 다시 시험을 보겠다고 말하세요.
+^3355FFVenom Splasher^000000 is a skill that, after it is used on a target, will cause it to explode when its HP is less than a certain amount after three seconds.	^3355FFVenom Splasher^000000는 대상에게 사용하면 3초 후 HP가 일정 수치 이하일 때 폭발하게 만드는 스킬입니다.
+2. Choose a monster which detects hiding/cloaking Thieves and Assassins.	2. 숨거나 은신한 Thief와 Assassin을 감지하는 몬스터를 고르세요.
+4. Choose the town where Thieves can change their jobs.	4. Thief가 전직할 수 있는 마을을 고르세요.
+I would ask 'Khai,' the one who processed your application, for advice.	신청서를 처리해 준 'Khai'에게 조언을 구해 보겠어요.
+Go ask 'Khai,' the guy who takes care of your test application, maybe he will help you.	시험 신청을 담당하는 'Khai'에게 가서 물어보게. 도움을 줄지도 모르네.
+Rule number 1 for Rouges...	Rogue의 제1규칙...
+3. Choose the location where Thieves can change their jobs to Rogues.	3. Thief가 Rogue로 전직할 수 있는 장소를 고르세요.
+4. In which town can Novices change their jobs to Thieves?	4. Novice는 어느 마을에서 Thief로 전직할 수 있습니까?
+Today, I'm in a pissed off mood, ya' know why?! I haven't collected any bills! God! Idiot Thieves coming at me all the time, wanting to become Rogues!	오늘은 기분이 아주 더러워, 왜인 줄 알아?! 수금을 하나도 못 했거든! 젠장! 멍청한 Thief 녀석들이 허구한 날 찾아와서 Rogue가 되고 싶다고 난리야!
+^CCCCCC- Middle Finger -^000000'	^CCCCCC- 가운뎃손가락 -^000000'
+^FF000010,000 zeny^000000.	^FF000010,000 zeny^000000.
+How much profit do you	이익은 얼마일까요?
+make if you buy Tights	Tights를 구입해서
+these simple questions think	이런 간단한 문제들이라고 생각
+The ^551A8BIllusion Flower^000000...	^551A8BIllusion Flower^000000는...
+choose the word	단어를 고르세요
+that is ^551A8BIN^000000 the puzzle.	퍼즐에 ^551A8B있는^000000 단어를.
+Carelessly losing things is an attitude for mere Swordsmen. If you really want to retake the test, you must respect the Crusader traditions.	물건을 부주의하게 잃어버리는 것은 일개 Swordman의 태도다. 정말로 시험을 다시 보고 싶다면 Crusader의 전통을 존중해야 한다.
+1. What level of 'Divine Protection' do you need to learn 'Demon Bane?'	1. 'Demon Bane'을 배우려면 'Divine Protection'이 몇 레벨이어야 합니까?
+2. If your INT is 30, including INT bonuses from quipment, at level 55, how much HP does Level 5 Heal recover?	2. 장비의 INT 보너스를 포함해 INT가 30이고 레벨이 55일 때, 레벨 5 Heal은 HP를 얼마나 회복합니까?
+5. What level of 'Heal' do you need to learn 'Cure?'	5. 'Cure'를 배우려면 'Heal'이 몇 레벨이어야 합니까?
+Like I mentioned before, you should go to Prontera Castle and meet with Bliant Piyord to take your next test. Good luck, and become a Crusder soon, alright?	전에 말했듯이 Prontera Castle로 가서 Bliant Piyord를 만나 다음 시험을 치르도록 하게. 행운을 비네. 어서 Crusader가 되길 바라네, 알겠나?
+Train as a Swordsman and come to us when you think you are ready. If you have been called by Odin to become a Crusader, that would be even better.	Swordman으로 수련을 쌓고 준비가 되었다고 생각하면 우리를 찾아오게. Odin의 부름을 받아 Crusader가 되려는 것이라면 더욱 좋겠군.
+10. What is the	10. 다음 중
+effect of ^CD6889Lullaby^000000?	^CD6889Lullaby^000000의 효과는?
+Also, in order to preserve the original 'Book of Ymir,' we have decided to accept donations from people who wish to read the copy we have provided.	또한 'Book of Ymir' 원본을 보존하기 위해, 저희가 제공하는 사본을 읽고자 하시는 분들의 기부를 받기로 했습니다.
+Izlude Marina -> 500 zeny.	Izlude Marina -> 500 Zeny.
+Also, when you mouse over equipment in the Item Window or Vending Window, the name of the item will be followed by the number of its Slots in brackets.	또한 아이템 창이나 노점 창에서 장비에 마우스를 올리면 아이템 이름 뒤에 괄호 안에 슬롯 수가 표시됩니다.
+About Alchemy in Payon	Payon의 연금술에 대하여
+Definition of Alchemy	연금술의 정의
+Most people don't know that there was an oriental form of Alchemy that developed in Payon.	Payon에서 발달한 동양식 연금술이 있었다는 사실을 아는 사람은 많지 않습니다.
+These Payon Alchemists were able to create Gold out of different materials. However, Payon Alchemy never advanced as much as the Alchemy in Al De Baran.	이 Payon의 Alchemist들은 여러 재료로 금을 만들어 낼 수 있었습니다. 하지만 Payon의 연금술은 Al De Baran의 연금술만큼 발전하지는 못했습니다.
+Materials for Alchemy in Payon were scarse and interest in that field eventually waned. Now, you can only study Alchemy here in Al De Baran.	Payon의 연금술은 재료가 부족했고 그 분야에 대한 관심도 결국 시들해졌습니다. 이제는 이곳 Al De Baran에서만 연금술을 배울 수 있습니다.
+Still, I can't help but wonder what secrets were lost after the Payon art of Alchemy disappeared from the face of the Earth...	그래도 Payon의 연금술이 이 세상에서 사라진 뒤 어떤 비밀이 함께 사라졌을지 궁금해지지 않을 수 없군요...
+Every floor of this tower is connected to each other by a certain device we like to call 'Warp Gear.'	이 탑의 모든 층은 우리가 '워프 기어'라고 부르는 장치로 서로 연결되어 있습니다.
+Her graceful ponytail takes mens' breath away! The fan favorite amongst teen males! Candidate Number Two: ^5533FFBlossom^000000!	우아한 말총머리가 남자들의 숨을 멎게 합니다! 10대 남학생들이 가장 사랑하는 후보! 후보 2번: ^5533FFBlossom^000000!
+Multiple items of the same type will only take up one Slot in the Item and Etc. tabs. For example, 324 Jellopies would take up only one Slot, and 22 Red Potions would take another Slot.	같은 종류의 아이템 여러 개는 아이템 탭과 기타 탭에서 슬롯을 하나만 차지합니다. 예를 들어 Jellopy 324개는 슬롯 하나만 차지하고, Red Potion 22개는 슬롯을 하나 더 차지합니다.
+Homeland of Alchemy,Aldebaran!	연금술의 고향, Aldebaran!
+Please Do not Scribble or Damage on the Interior.	내부에 낙서를 하거나 훼손하지 말아 주세요.
+machines that I belive	제가 알기로는
+were called 'Gigantes.'	'Gigantes'라고 불렸던 기계들입니다.
+Metaling is still like	Metaling은 여전히 이렇게
+If you defeat a Metaling,	Metaling을 쓰러뜨리면
+it could drop Large Jellopy,	Large Jellopy를 드롭할 수도 있고,
+opinion, I think the miners dug	제 생각에는 광부들이 너무
+too deep and disturbed... ^FF0000it^000000.	깊이 파서 ^FF0000그것^000000을 건드린 것 같습니다...
+Let's see. Ah, the monsters that	어디 보자. 아, 광산 던전에만
+are unique to the Mine Dungeon	나오는 몬스터는
+are Noxious, Venomous, Porcellio	Noxious, Venomous, Porcellio
+and Obsidian. Wich one do you	그리고 Obsidian입니다. 어느 쪽을
+want to know more about?	더 알고 싶으신 것이 있나요?
+I'm surrounded	저는 둘러싸여 있어요
+by all these ^FF0000people^000000!	이 ^FF0000사람들^000000에게!
+I hear that it was originally called the Rune-Midgard Kingdom, after our continent. However, for some reason, the name was changed to 'Rune-Midgarts.'	원래는 우리 대륙의 이름을 따서 Rune-Midgard 왕국이라고 불렀다고 하더군요. 그런데 어떤 이유에선지 이름이 'Rune-Midgarts'로 바뀌었답니다.
+Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!	사랑은 언제나 즐거운 법이죠! 이 삭막한 세상에서도 사랑은 포근한 빛으로 우리를 감싸 줍니다. 당신에게 소중한 그분을 아끼시고, 또 점을 보러 오세요!
+First off, be accountable for your own money and use a budget that works for you. A good rule of thumb? For every ten zeny you earn, put one zeny aside and either save it or invest it for later.	우선 자기 돈은 스스로 책임지고, 자신에게 맞는 예산을 세우세요. 간단한 요령이 있다면? 10 zeny를 벌 때마다 1 zeny는 따로 떼어 저축하거나 나중을 위해 투자하는 거예요.
+Well, the Juno Monster Musuem is now open to the public. They have a fascinating exhibit and various monsters are now on display!	자, Juno Monster Musuem이 이제 일반에 공개되었습니다. 흥미로운 전시물이 있고 다양한 몬스터들이 전시되어 있어요!
+But Izlude is a beautiful town right next to the ocean, as well as beautiful Bylan Island.	하지만 Izlude는 바다 바로 옆에 있는 아름다운 마을이고, 아름다운 Bylan Island도 가까이에 있답니다.
+That's exactly why you're dumb, you idiot! And what's this about the 'the ideal Swordman?' I still remember the last time you used Magnum Break...	그러니까 네가 멍청하다는 거야, 이 멍청아! 그리고 '이상적인 Swordman'이라니 그게 무슨 소리야? 네가 지난번에 Magnum Break를 썼을 때가 아직도 생각나는데...
+That's exactly why you're dumb, you idiot! And what was that about the 'ideal Swordman?' You remember the last time you used Magnum Break?!	그러니까 네가 멍청하다는 거야, 이 멍청아! 그리고 '이상적인 Swordman'이라니 그게 무슨 소리였지? 네가 지난번에 Magnum Break를 썼을 때 기억 안 나?!
+I recommend a '^0000FFBlack Russian Double^000000.' It will make you dream of lying in a vast Russian field...	'^0000FFBlack Russian Double^000000'을 추천해 드립니다. 드넓은 러시아의 들판에 누워 있는 꿈을 꾸게 해 줄 거예요...
+You can find cure-all medicines, mysterious occurrences, and martial artists all in one place!	만병통치약, 신비한 사건, 무술가까지 한곳에서 모두 만나 보실 수 있습니다!
+Hohohoho . . Ah and, lately I've heard some surprising news from	호호호호 . . 아, 그리고 요즘 놀라운 소식을 들었다네.
+However he got a warm heart.  Sometimes I talk to ' Jack Frost '	하지만 마음은 따뜻한 녀석이야. 가끔 ' Jack Frost '와 이야기를 나누곤 하지.
+I've spent seven years training to get a black belt in this game!	나는 이 게임에서 검은 띠를 따려고 7년을 수련했다고!
+That blueish glow around you! You're really, really strong! That's soooo cool! You must not be afraid of anything, not even Desert Wolves.	당신 주위의 그 푸르스름한 빛! 정말, 정말 강하시네요! 너무너무 멋져요! 아무것도 두렵지 않으시겠어요, Desert Wolf조차도요.
+If you have to go through the desert, you have to look out for the Desert Wolves. Those things are so mean and vicious...	사막을 지나가야 한다면 Desert Wolf를 조심해야 해요. 그 녀석들은 정말 사납고 포악하거든요...
+Later, I learned that it wasn't a normal cactus I found, but the monster we call 'Muka.' So, try to bring water on your long trips, it might save you some pain.	나중에 알고 보니 내가 발견한 건 평범한 선인장이 아니라 'Muka'라고 부르는 몬스터였어. 그러니 먼 길을 떠날 때는 물을 챙겨 가게나. 고생을 덜 수 있을지도 모르니.
+What are you doing here all the way in Morroc? You know, this place is full of Thieves, Rogues and Assassins, right?	이 멀리 Morroc까지 무슨 일로 왔나요? 이곳은 Thief, Rogue, Assassin이 득실거리는 곳이라는 걸 알고 있죠?
+The 'Mirage Tower,' the head building of Sograt Desert, is supposed to appear in this awesome sandstorm! But, I still haven't found it.	Sograt Desert의 중심 건물인 'Mirage Tower'가 이 굉장한 모래폭풍 속에서 나타난다고 하더군요! 하지만 아직 찾지 못했어요.
+The Lord of Death always sees everything...	죽음의 군주는 언제나 모든 것을 보고 계신다...
+I am a scholar in the Monster Research organization of the Rune Midgarts Kingdom. Do you have any questions about monsters?	저는 Rune Midgarts 왕국 몬스터 연구 기관의 학자입니다. 몬스터에 대해 궁금한 점이 있으신가요?
+Trapping skills, which make hunting monsters much easier, were developed enable here in Payon. Experts in the new skills were dubbed 'Hunters' by our previous Chief.	몬스터 사냥을 훨씬 쉽게 해 주는 트랩 스킬은 바로 여기 Payon에서 개발되었습니다. 새로운 스킬의 전문가들은 전임 수장님께서 'Hunter'라고 부르셨지요.
+Heh heh! I will for sure! 'Strife, the courageous Knight.' It sounds cool, doesn't it?	헤헤! 꼭 그렇게 될 거야! '용감한 Knight, Strife.' 멋지지 않아?
+Here in the Eastern branch of the Prontera Library, we provide Monster Encyclopedias in which creatures are organized by their properties. We also have books on Merchant and Blacksmith skills.	이곳 Prontera 도서관 동관에서는 생물을 특성별로 분류한 몬스터 도감을 제공합니다. Merchant와 Blacksmith의 스킬에 관한 책도 있습니다.
+When you go outside of Prontrea heading to north east, you will arrive at the peaceful ruins. I have been there a while ago, to deliver something to a priest.	Prontera에서 북동쪽으로 나가시면 평화로운 유적에 도착하실 거예요. 저는 얼마 전에 사제님께 무언가를 전해 드리러 그곳에 다녀온 적이 있어요.
+^3131FFLoomin, the boy	^3131FF소년 Loomin
+You are very lucky to have me tell you this story. This only happens by ^FF33551 out of a 1,000 chance^000000.	이 이야기를 들려주는 걸 큰 행운으로 아시게. 이런 일은 ^FF3355천 번에 한 번^000000 있을까 말까 한 일이니까.
+Near Juno, there exists a fallen angel named 'False Angel.' It feigns innocence, pretending to bless adventurers and then stabbing them in the back without any warning.	Juno 근처에는 'False Angel'이라는 타락한 천사가 있습니다. 순수한 척 모험가들을 축복해 주는 듯하다가 아무 경고도 없이 등 뒤에서 공격합니다.
+Among the Sage's weapons, there is a 'Dagger of Counter.'	Sage가 쓸 수 있는 무기 중에는 'Dagger of Counter'가 있습니다.
+[Volume I: The Birth of Light]	[제1권: 빛의 탄생]
+[Volume II: Blood of the Wolf]	[제2권: 늑대의 피]
+[Volume III: Crimson Wine]	[제3권: 진홍빛 와인]
+[Volume IV: Ashes and Shadows]	[제4권: 재와 그림자]
+[Volume V: The Last Dawn]	[제5권: 마지막 새벽]
+Sorry but you are higher than level one, and cause of this you are a true novice.	죄송하지만 레벨이 1보다 높으셔서 진정한 초보자라고 할 수 없습니다.
+It can't be worn in a castle during the War of Emperium.	공성전 중에는 성에서 착용할 수 없습니다.
+Glasses... I can't see any glasses...	안경이라... 안경은 보이지 않는데...
+It has been refined %s times... Adding ^FF00005000z^000000 per time.	%s번 제련되었습니다... 한 번당 ^FF00005000z^000000가 추가됩니다.
+There has been a farmer that keeps having all his crops eaten by ^FF0000Thief Bugs, Porings, and Lunitics^000000 here is a lost of what I need you to do. He is nexting East of Prontera.	^FF0000Thief Bug, Poring, Lunatic^000000에게 작물을 계속 먹히는 농부가 있네. 자네가 해 줄 일은 여기 적혀 있네. 그는 Prontera 동쪽에 있다네.
+There is an old Widow in pontera, she recently lost her husband due to a monster attack.She has requested a Guild member to come talk to her at the Pontera Graveyard.	Prontera에 늙은 미망인이 한 분 계십니다. 최근 몬스터의 습격으로 남편을 잃으셨습니다. 그분이 Prontera 묘지에서 길드원 한 분이 와서 이야기를 나눠 주기를 요청하셨습니다.
+Jeramiah ordered a Special Jur from our weapon shop.Your Job is to deliver it to him in the Assasin Temple.	Jeramiah가 우리 무기점에 Special Jur를 주문했습니다. 당신이 할 일은 Assassin 사원에 있는 그에게 그것을 전달하는 것입니다.
+A female assasin has a quest for you, she is nexting outside the Ghost Ship.There have been reports of evil undead pirates lurking around inside the ship.	여성 Assassin이 당신에게 맡길 퀘스트가 있습니다. 그녀는 Ghost Ship 밖에 있습니다. 배 안에 사악한 언데드 해적들이 숨어 있다는 보고가 있었습니다.
+Well this is what I need you to do, bring me 50 Decayed Nails - awile back Payon Cave used to be a safe place to go...But now things have gone out of controll and Zombies have invaded the first floor...	그럼 자네가 할 일을 말해 주지. Decayed Nail 50개를 가져다주게. 얼마 전까지만 해도 Payon Cave는 안전한 곳이었는데... 지금은 상황이 걷잡을 수 없게 되어 Zombie들이 1층을 점령했다네...
+When second floor you have reached,slay skeletons of evil.	2층에 도착하면 사악한 Skeleton들을 처치하세요.
+Hello, the reason why I brought you here was because of a long time ago I made a friend, which happened to be a Whipser.	안녕하세요, 여기로 모신 이유는 오래전에 제가 친구를 한 명 사귀었는데, 그 친구가 마침 Whisper였기 때문입니다.
+Hello %s, Where is my box of Toad Tounges?.	안녕하세요, %s님. 제 Toad Tounges 상자는 어디 있나요?
+Bring me back 1 Nine Tales!	Nine Tails 1마리를 가져다주세요!
+Bow's	Bow의
+Katar's	Katar의
+Knuckle's	Knuckle의
+Mace's	Mace의
+Whips	Whips
+To make one, I will need one pair of ^000088Sunglasses^000000 and 400000z.	이를 만들려면 ^000088Sunglasses^000000 한 쌍과 400000z가 필요합니다.
+It is in Al de Baran Karfa Inc. warehouse area.	Al de Baran의 Kafra Inc. 창고 구역에 있습니다.
+I am the 2nd oldest and calmest of the 4 brothers that makes all the newer hats. You will need to bring me the correct items for each hat, so I can make them.	저는 새로운 모자를 모두 만드는 4형제 중 둘째이자 가장 차분한 사람입니다. 모자마다 알맞은 재료를 가져와 주셔야 제가 만들어 드릴 수 있습니다.
+I am 3rd oldest and wisest of the 4 brothers that makes all the newer hats. You will need to bring me the correct items for each hat so I can make them.	저는 새로운 모자를 모두 만드는 4형제 중 셋째이자 가장 현명한 사람입니다. 모자마다 알맞은 재료를 가져와 주셔야 제가 만들어 드릴 수 있습니다.
+Please include 5 million zeny for my efforts.	제 수고비로 5,000,000 zeny도 함께 준비해 주세요.
+General Bjorn in Ayothaya didn't even let me finish! As soon as he heard your name, he ordered the third legion to pack up. They gladly left the hot tropics and are already marching to your call.	Ayothaya의 Bjorn 장군은 내 말을 끝까지 듣지도 않았어! 자네 이름을 듣자마자 제3군단에 출발 준비를 하라고 명령하더군. 군단은 무더운 열대 지방을 기꺼이 떠나 벌써 자네의 부름에 응해 행군하고 있다네.
+Well then, if you ever need help — my strong paw and sharp fangs are always at your service. Our pack is moving out immediately! Return to Lucian and tell him that the third legion is already on its way.	그럼 앞으로 도움이 필요하면 언제든 말하게. 내 튼튼한 앞발과 날카로운 송곳니는 늘 자네 곁에 있을 걸세. 우리 무리는 지금 바로 출발한다! Lucian에게 돌아가 제3군단이 이미 오고 있다고 전해 주게.
+Our leader, the great lord **Dracula**, is waiting for you on the **second floor** of this mansion. I am opening the passage for you.	우리의 지도자이신 위대한 군주 **Dracula** 님께서 이 저택의 **2층**에서 당신을 기다리고 계십니다. 통로를 열어 드리겠습니다.
+Your path leads to the second floor, to Lord Dracula. Do not test my patience again, I have plenty of dust to clean on this ancient furniture!	당신이 갈 길은 2층의 Dracula 님께로 이어져 있습니다. 다시는 내 인내심을 시험하지 마십시오. 이 오래된 가구에 쌓인 먼지를 치울 일이 산더미니까요!
+The desert version of the Poring	Poring의 사막 버전으로
+that has a pale orange colour. It	옅은 주황색을 띠고 있다.
+seems a tiny bit stronger than	Poring보다
+Poring, though.	아주 조금 더 강해 보인다.
+Payon Cave consists of 5 levels full of Undead and Demon monsters. Beware of swarms of Hydra in the third and fourth levels.	Payon Cave는 Undead와 Demon 몬스터로 가득한 5개 층으로 이루어져 있습니다. 3층과 4층에서는 Hydra 떼를 조심하세요.
+In the fifth level, there is a pretty, yet dreadful boss monster known as ^6B1312Moonlight^000000 that spawns at certain times. Approach with extreme caution.	5층에는 특정 시간에 나타나는 아름답지만 무시무시한 보스 몬스터 ^6B1312Moonlight^000000이(가) 있습니다. 극도로 조심해서 접근하세요.
+In the third level, monsters tend to attack adventurers in swarms, so avoid being surrounded. Since this area is a mine, many Ores can be found within the depths of this dungeon.	3층에서는 몬스터들이 모험가를 떼로 공격하는 경향이 있으니 포위당하지 않도록 하세요. 이곳은 광산이라서 던전 깊은 곳에서 Ore를 많이 찾을 수 있습니다.
+In first level, there is the thief guild where people can change their jobs into Thief.	1층에는 Thief로 전직할 수 있는 도적 길드가 있습니다.
+ It is a hint saying that a strong hairstyle is the key to turning over the situation. Change your hairstyle! 	 강력한 헤어스타일이 상황을 뒤집는 열쇠라는 힌트입니다. 헤어스타일을 바꿔 보세요! 
+ That is what it believes to be wealth. Oooh! 	 그것이 바로 그것이 생각하는 부(富)입니다. 오오! 
+ Treasure the present.. is what the card is saying. 	 현재를 소중히 하라... 카드가 전하는 말입니다.
+ Smoking in a mine is an imprudent, life-threatening thing to do. You are wasting your precious life with that kind of behavior. 	 광산에서 담배를 피우는 건 생명을 위협하는 무모한 짓입니다. 그런 행동으로 소중한 목숨을 낭비하고 계시는군요. 
+ Monster card reading uses the cards of familiar monsters around us to get advice about our future, love, and many other things. 	 Monster 카드 점은 우리 주변의 친숙한 몬스터 카드로 미래와 사랑, 그 밖의 여러 가지에 대한 조언을 얻는 것입니다. 
+ Love is bending yourself for someone! Service! Sacrifice! 	 사랑이란 누군가를 위해 자신을 굽히는 것! 봉사! 희생! 
+ You need strength to study! Get stronger! Running is a start! 	 공부하려면 체력이 필요해! 더 강해져라! 달리기가 시작이다! 
+ Being close friends despite differences is true friendship! Shelter each other's differences! 	 서로 다른데도 가깝게 지내는 것이 진정한 우정이다! 서로의 다름을 감싸 주어라! 
+As a groom, you need to prepare	신랑은 이런 것을 준비하셔야 합니다.
+^3377FF1 Tuxedo^000000 and pay ^3377FF1,300,000 zeny^000000.	^3377FFTuxedo 1개^000000와 ^3377FF1,300,000 zeny^000000를 내셔야 합니다.
+As a bride, you need to prepare	신부는 이런 것을 준비하셔야 합니다.
+1 Wedding Dress and pay a fee	Wedding Dress 1개와 수수료
+of 1,200,000 zeny. Grooms must	1,200,000 zeny를 내셔야 합니다. 신랑은
+bring a Tuxedo and pay 1,300,000 zeny to get married.	Tuxedo를 가져오고 1,300,000 zeny를 내야 결혼할 수 있습니다.
+Welcome to the Swordsman Academy.	Swordsman Academy에 오신 것을 환영합니다.
+%s Mercenary?	%s 용병인가요?
+Grade %s Mercenary?	%s등급 용병인가요?
+HP and SP for you, %s.	%s님의 HP와 SP입니다.
+If you obtain '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.	'^F2766EWill of Warrior^000000' 또는 '^952420Thirst for Blood^000000'를 얻고, 그 힘을 받아들일 수 있는 장비도 함께 구했다면 나에게 가져오게. 기다리고 있겠네.
+New medicine developed by the joint effort of Alchemy Union of 3 countries. Gives the user supernatural powers for a short period of time.	3개국 Alchemy 연합이 힘을 모아 개발한 신약입니다. 짧은 시간 동안 사용자에게 초자연적인 힘을 줍니다.
+I have been collecting portraits for an year already. Now it's time to show people my collection.	벌써 1년째 초상화를 모으고 있어요. 이제 사람들에게 제 수집품을 보여 줄 때가 됐답니다.
+[Apple Bomb Craft Book] 100,000 zeny	[Apple Bomb Craft Book] 100,000 Zeny
+[Pineapple Bomb Craft Book] 100,000 zeny	[Pineapple Bomb Craft Book] 100,000 Zeny
+[Coconut Bomb Craft Book] 100,000 zeny	[Coconut Bomb Craft Book] 100,000 Zeny
+[Melon Bomb Craft Book] 100,000 zeny	[Melon Bomb Craft Book] 100,000 Zeny
+[Banana Bomb Craft Book] 100,000 zeny	[Banana Bomb Craft Book] 100,000 Zeny
+[Plant Gene Cultivation Method] 100,000 zeny	[Plant Gene Cultivation Method] 100,000 Zeny
+[Superior Potion Craft Manual] 100,000 zeny	[Superior Potion Craft Manual] 100,000 Zeny
+[Mix Cooking Book] 100,000 zeny	[Mix Cooking Book] 100,000 Zeny
+[Health Improvement Research Book] 100,000 zeny	[Health Improvement Research Book] 100,000 Zeny
+[Vigor Drink Recipe] 100,000 zeny	[Vigor Drink Recipe] 100,000 Zeny
+Allow to use 'Cicada Skin Shed'(Lv 1). Cool down time for this skill will be 30 seconds. When equipping it, SP consumption for using any skill will be doubled, When taking it off, SP - 1200.	'Cicada Skin Shed'(Lv 1)를 사용할 수 있게 됩니다. 이 스킬의 재사용 대기 시간은 30초입니다. 장착하면 모든 스킬의 SP 소모량이 두 배가 되며, 해제하면 SP가 1200 감소합니다.
+From those monsters, I could find rare items like '^F2766EWill of Warrior^000000', '^952420Thirst for Blood^000000', and '^88C6F7Chill of the Dead^000000' which you cannot find in any other place.	그 몬스터들에게서 다른 곳에서는 구할 수 없는 '^F2766EWill of Warrior^000000', '^952420Thirst for Blood^000000', '^88C6F7Chill of the Dead^000000' 같은 희귀한 아이템을 찾을 수 있었다네.
+Those '^F2766EWill of Warrior^000000' and '^952420Thirst for Blood^000000'..... are aggressive but warm materials.	'^F2766EWill of Warrior^000000'와(과) '^952420Thirst for Blood^000000'은(는)..... 공격적이지만 따뜻한 재료라네.
+If you bring me 10 '^F2766EWill of Warrior^000000' or 10 '^952420Thirst for Blood^000000', I will dwell some power to certain equipments that you can find in the Lab..	'^F2766EWill of Warrior^000000' 10개 또는 '^952420Thirst for Blood^000000' 10개를 가져오면, 연구소에서 구할 수 있는 특정 장비에 힘을 깃들게 해 주겠네..
+And if you are not satisfied with the power you got, bring me 10 '^88C6F7Chill of the Dead^000000', and I will take off that power.	그리고 얻은 힘이 마음에 들지 않으면 '^88C6F7Chill of the Dead^000000' 10개를 가져오게. 그 힘을 제거해 주겠네.
+Hm.... This equipment cannot accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.	음.... 이 장비는 '^F2766EWill of Warrior^000000'나 '^952420Thirst for Blood^000000'의 힘을 받아들일 수 없군.
+OHHH.. This equipment could accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.	오오.. 이 장비는 '^F2766EWill of Warrior^000000'나 '^952420Thirst for Blood^000000'의 힘을 받아들일 수 있겠군.
+Not enough '^F2766EWill of Warrior^000000'. You need to bring 10 '^F2766EWill of Warrior^000000'	'^F2766EWill of Warrior^000000'가 부족하네. '^F2766EWill of Warrior^000000' 10개를 가져와야 하네.
+This equipment already has the power of '^F2766EWill of Warrior^000000'.	이 장비에는 이미 '^F2766EWill of Warrior^000000'의 힘이 깃들어 있네.
+Not enough '^952420Thirst for Blood^000000'. You need to bring 10 '^952420Thirst for Blood^000000'	'^952420Thirst for Blood^000000'가 부족하네. '^952420Thirst for Blood^000000' 10개를 가져와야 하네.
+This equipment already has the power of '^952420Thirst for Blood^000000'.	이 장비에는 이미 '^952420Thirst for Blood^000000'의 힘이 깃들어 있네.
+Not enough '^88C6F7Chill of the Dead^000000'. You need to bring 10 '^88C6F7Chill of the Dead^000000'	'^88C6F7Chill of the Dead^000000'가 부족하네. '^88C6F7Chill of the Dead^000000' 10개를 가져와야 하네.
+The power of '^952420Thirst for Blood^000000' has been perfectly removed.	'^952420Thirst for Blood^000000'의 힘이 완벽하게 제거되었네.
+The power of '^F2766EWill of Warrior^000000' has been perfectly removed.	'^F2766EWill of Warrior^000000'의 힘이 완벽하게 제거되었네.
+While I dwell the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', the equipment could be not capable of accepting it and will be destroyed as a result..	'^F2766EWill of Warrior^000000'나 '^952420Thirst for Blood^000000'의 힘을 깃들게 하는 동안 장비가 그 힘을 견디지 못하고 파괴될 수도 있네..
+No.3, when you choose Coin Exchange, system will collect ONE card from your inventory randomly to exchange into ONE Coin.	3번, Coin Exchange를 선택하면 시스템이 인벤토리에서 카드 1장을 무작위로 가져가 Coin 1개로 교환해 줍니다.
+No.4, when you choose Card Excahnge, system will collect FIVE coin from your inventory to exchange into ONE Card randomly.	4번, Card Excahnge를 선택하면 시스템이 인벤토리에서 Coin 5개를 가져가 무작위 카드 1장으로 교환해 줍니다.
+Do you want to exchange ONE Card into ONE Coin?	카드 1장을 Coin 1개로 교환하시겠습니까?
+Removal has been completed. Make sure you can move freely now.	제거가 완료되었습니다. 이제 자유롭게 움직일 수 있는지 확인해 보세요.
+This is a ^DC143CTwo-Handed Sword^000000	이것은 ^DC143CTwo-Handed Sword^000000
+which most swordmen can use.	대부분의 Swordman이 사용할 수 있는 무기입니다.
+Snow Flip has special effects on ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.	Snow Flip은 ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000에 특별한 효과가 있습니다.
+The price is a mere 500 million zeny!	가격은 단돈 5억 zeny입니다!
+There is also a 1,000,000z service fee.	별도로 1,000,000z의 수수료도 있습니다.
+To say that a diamond such as the	17 Carat Diamond 같은 다이아몬드를
+^FF82FF'17 Carat Diamond'^000000 is too expensive, 	^FF82FF'17 Carat Diamond'^000000가 너무 비싸다고 하시면,
+The third slot is is not enchanted. Please check again.	세 번째 슬롯은 인챈트되어 있지 않습니다. 다시 확인해 주세요.
+The fourth slot has already been enchanted. Shall I enchant the third slot as well?	네 번째 슬롯은 이미 인챈트되어 있습니다. 세 번째 슬롯도 인챈트할까요?
+Starting to enchant the third slot.	세 번째 슬롯의 인챈트를 시작합니다.
+This equipment is not currently enchanted. Shall I enchant the fourth slot?	이 장비는 현재 인챈트되어 있지 않습니다. 네 번째 슬롯을 인챈트할까요?
+Starting to enchant the fourth slot.	네 번째 슬롯의 인챈트를 시작합니다.
+Ring, Shoes, Shawl, Robe, Shield, or Weapon.	Ring, Shoes, Shawl, Robe, Shield 또는 Weapon입니다.
+Let me explain. One reinforcement costs you two Coins.	설명해 드리죠. 강화 1회에 Coin 2개가 듭니다.
+Vending Machine for Novices.	초보자용 자판기.
+4 %s can be exchanged into 1 Free Ticket for Warp, Airship or the Cart Service, or 1 Free Ticket for Peco Ride, 15 Novice Fly Wing, 5 Novice Butterfly Wing, 30 Novice Potion.	%s 4개를 Warp, Airship 또는 Cart Service 무료 이용권 1장, 또는 Peco Ride 무료 이용권 1장, Novice Fly Wing 15개, Novice Butterfly Wing 5개, Novice Potion 30개로 교환할 수 있습니다.
+Anyway, get 'yer Ice Cream right here while it's nice and cold.	어쨌든 시원할 때 여기서 Ice Cream 사 가세요.
+Don't miss your chance to eat the greatest Ice Cream in all the land~!	이 땅에서 제일가는 Ice Cream을 맛볼 기회를 놓치지 마세요~!
+Oh, you are a tourist. This is the '^0000FFPagoda^000000' worshiping the great Buddha. Please be respectful of the monks praying here.	아, 관광객이시군요. 이곳은 위대한 부처님을 모시는 '^0000FFPagoda^000000'입니다. 이곳에서 기도하는 스님들께 예의를 지켜 주세요.
+This is Monster Information Retrieval System. Information of the monsters that appear in this dungeon can be searched. Enter Monster Name, including spaces, when searching.	몬스터 정보 검색 시스템입니다. 이 던전에 출현하는 몬스터의 정보를 검색할 수 있습니다. 검색할 때는 띄어쓰기를 포함하여 몬스터 이름을 입력해 주세요.
+Monster search system will now shut down.	몬스터 검색 시스템을 종료합니다.
+Robot Factory is comprised of 2 floors, and monsters that appear here are mostly formless. Constant monster self destructs to repel any invaders, so be cautious.	Robot Factory는 2개 층으로 이루어져 있으며, 이곳에 출현하는 몬스터는 대부분 무형입니다. 침입자를 물리치기 위해 몬스터가 계속 자폭하니 조심하세요.
+Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with '^0000FFRenkenber^000000'.	Thanatos Tower는 12개 층으로 이루어져 있지만, 일반에 공개된 곳은 3개 층뿐입니다. 더 나아가려면 '^0000FFRenkenber^000000'와(과) 계약을 맺어야 합니다.
+Please don't touch it. Only those that have a contract with '^0000FFRenkenber^000000' can progress.	만지지 마세요. '^0000FFRenkenber^000000'와(과) 계약한 사람만 나아갈 수 있습니다.
+Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with'^0000FFRenkenber^000000'.	Thanatos Tower는 12개 층으로 이루어져 있지만, 일반에 공개된 곳은 3개 층뿐입니다. 더 나아가려면 '^0000FFRenkenber^000000'와(과) 계약을 맺어야 합니다.
+You have signed the contract with '^0000FFRenkenber^000000', the following information are now available. To revise the information, contact Adventurer Group or '^0000FFRenkenber^000000'with information tip.	'^0000FFRenkenber^000000'와(과) 계약하셨으므로 다음 정보를 이용할 수 있습니다. 정보를 수정하려면 모험가 그룹 또는 '^0000FFRenkenber^000000'에게 정보를 제보해 주세요.
+This tunnel consists of two floors, and most monsters that appear here are insect-type.	이 터널은 2개 층으로 이루어져 있으며, 이곳에 출현하는 몬스터는 대부분 곤충형입니다.
+Gunslinder and Ninja^000000.	Gunslinder와 Ninja^000000입니다.
+Gunther? I don't think he would do this. He always puts lines in his songs like 'doubleharmony for you.' Plus, he's too silly for that.	Gunther? 그가 이럴 리 없어요. 노래에 늘 '당신을 위한 doubleharmony' 같은 가사를 넣는 사람인걸요. 게다가 그럴 만큼 영악하지도 못해요.
+^ff00ffghswka^000000gks ........fusjs tmld.........	^ff00ffghswka^000000gks ........fusjs tmld.........
+Monster Taming is the way in which players can get certain monsters to become their pets.	Monster Taming은 플레이어가 특정 몬스터를 펫으로 만들 수 있는 방법입니다.
+then you're not authorized to	그렇다면 당신은
+enter the ^FF0000Kiel Hyre Academy^000000.	^FF0000Kiel Hyre Academy^000000에 들어갈 권한이 없습니다.
+Let's see...You can	어디 보자... 자네는
+get Wine from the pub in	Juno의 술집에서 Wine을 구하고,
+Juno, Cacaos from hunting	Yoyo를 사냥해서 Cacao를 얻고,
+Yoyos, and you can get flour	밀가루는
+Giant worms still jump out of nowhere, freaking out innocent travellers like myself, and the Sandmen still kick people in the ass!	Giant worm은 여전히 아무 데서나 튀어나와서 저처럼 죄 없는 여행자를 놀라게 하고, Sandman은 여전히 사람들 엉덩이를 걷어찬다니까요!
+Treasure will select its owner with its will. Let's see if it recognizes you as the owner or not!	보물은 스스로 주인을 고른다. 네가 주인으로 인정받을 수 있는지 어디 한번 보자!
+The same kind of Armor will have the same Defense. However, if an Armor has a slot, you can insert a Monster Card which will add an enhancement to that armor.	같은 종류의 방어구는 방어력이 같습니다. 하지만 슬롯이 있는 방어구에는 몬스터 카드를 삽입해서 그 방어구를 강화할 수 있습니다.
+Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodies.	몬스터 카드와 슬롯이 있는 방어구는 둘 다 몬스터에게서 드물게 드롭되기 때문에 귀한 물건입니다.
+^0000FF50,000 zeny^000000.	^0000FF50,000 zeny^000000입니다.
+Sphere, or 30 Freezing Sphere.	Sphere 또는 Freezing Sphere 30개가 필요하다네.
+Whisper: 'Will you marry me?'	귓속말: '저와 결혼해 주시겠어요?'
+He kept on mumbling to himself ^0000FF'Karvodainirol... Detrimindexta... Alcohol^000000...'	그는 계속 혼잣말로 ^0000FF'Karvodainirol... Detrimindexta... Alcohol^000000...' 하고 중얼거렸습니다.
+power, I need you to bring	힘을 얻으려면 자네가
+I'll need ^0099FF1 Broken Sword	^0099FFBroken Sword 1개가 필요하다네.
+However, they taught each of us different parts of the pentagram.	하지만 그들은 우리 각자에게 오망성의 서로 다른 부분을 가르쳐 주었어.
+was really happy when I made her	그녀를 그렇게 만들어 주었을 때
+hair like ^000077Danggie^000000...	머리를 ^000077Danggie^000000처럼...
+I really wish I could make her hair	그녀의 머리를 다시
+into a ^000077Danggie^000000 again. I really	^000077Danggie^000000 머리로 만들어 줄 수 있으면 좋겠어. 정말로
+or Rose Quartz.	또는 Rose Quartz.
+is effective between Rekenber	Rekenber 사이에 효력이 발생한다.
+Corporation (''Employer'') and  %s(''Employee'').	Corporation(이하 "고용주")과(와) %s("피고용인") 사이에 체결한다.
+13. This contract's terms are	13. 이 계약의 조건은
+only applicable within Thanatos	Thanatos
+Tower.	Tower 내에서만 적용된다.
+Reward Department	보상 부서
+I was allowed to keep.	내가 가질 수 있었던 것이야.
+awesome force, this Solid	엄청난 힘으로 이 Solid
+Iron Piece you could use to	Iron Piece를 사용할 수 있었을 텐데
+Were they really for Freya's Necklace...	그게 정말 Freya's Necklace를 위한 것이었나...
+For some reason, I believe you'll be able to find some sort of clue about what happened these past two years one of these days.	왠지 모르게 자네라면 언젠가 지난 2년 동안 무슨 일이 있었는지 단서를 찾아낼 수 있을 것 같네.
+The last time I saw her alive was in Geffen. Two years after that, I saw her buried in her grave. Didn't I tell you this?	그녀가 살아 있는 모습을 마지막으로 본 건 Geffen에서였어. 그로부터 2년 뒤에는 무덤에 묻힌 모습을 봤지. 말하지 않았던가?
+I wanted you to find out what happened in those two years before she died. I wanted to know what led her to her death.	나는 자네가 그녀가 죽기 전 2년 동안 무슨 일이 있었는지 알아내 주길 바랐네. 무엇이 그녀를 죽음으로 이끌었는지 알고 싶었어.
+Two years later, she was buried in this grave after her body was found by some adventurers. I was given the broken shards of armor and a blood stained ribbon she left behind.	2년 후, 어느 모험가들이 그녀의 시신을 발견했고 그녀는 이 무덤에 묻혔네. 나는 그녀가 남긴 부서진 방어구 조각과 피 묻은 리본을 건네받았지.
+Are you a friend of Lowen's? Hm? The man in the Sanctuary? That must be Hermite.	Lowen의 친구인가? 음? Sanctuary에 있는 그 남자? 그렇다면 Hermite겠군.
+Ever since you guys failed on a mission, you've spent two years here killing monsters?	임무에 실패한 뒤로 자네들은 2년 동안 여기서 몬스터를 죽이며 지냈단 말인가?
+They waited for me in Nifflheim for two years, since they didn't want me to misunderstand them. They never blamed me for what happened.	그들은 내가 오해하지 않도록 2년 동안 Nifflheim에서 나를 기다렸어. 그날 일어난 일로 나를 탓한 적은 한 번도 없었지.
+This must be the place where everything happened two years ago. Good, good...	여기가 2년 전에 모든 일이 벌어진 곳이로군. 좋아, 좋아...
+You must understand, my position requires me to remain in this area 24 hours, 7 days a week. I cannot leave without the consent of the upper hierarchy.	이해해 주셔야 합니다. 제 직책상 하루 24시간, 일주일 내내 이 지역을 지켜야 해서요. 상부의 허락 없이는 이곳을 떠날 수 없습니다.
+It's quiet and boring, as per usual. Let's see if there's any Swordmen I can recruit today.	여느 때처럼 조용하고 지루하군. 오늘은 영입할 Swordman이 있는지 살펴볼까.
+We always welcome Swordmen of great ability!	뛰어난 능력을 지닌 Swordman은 언제나 환영이다!
+Me? Yeah, I'm not doing so bad. Keeping busy recruiting future Crusaders.	나 말인가? 그래, 나쁘지 않게 지내고 있어. 미래의 Crusader를 영입하느라 바쁘지.
+You can imagine just how	Mjolnir가 얼마나
+unfathomly powerful Mjolnir is.	헤아릴 수 없이 강력한지 상상할 수 있을 걸세.
+However, humans can never hope	하지만 인간은 결코
+to see or even wield Mjolnir. Only	Mjolnir를 보거나 다룰 수 없네. 오직
+As you already know, we're trying to find out whether or not we can reproduce 'Sleipnir,' one of the tools used by the gods.	이미 알다시피 우리는 신들이 사용하던 도구 중 하나인 'Sleipnir'를 재현할 수 있는지 알아보고 있다네.
+I'm trying to find out everything I can about the '^FF0000Feather of Angel Wing^000000.' Supposedly, it's one of the parts of 'Sleipnir.'	나는 '^FF0000Feather of Angel Wing^000000'에 대해 알 수 있는 건 모두 알아내려고 하고 있네. 'Sleipnir'의 부품 중 하나라고 하더군.
+What I'd like to ask you to do is to gather materials so that I can create the 'Spirit of Fish.'	자네에게 부탁하고 싶은 건 'Spirit of Fish'를 만들 수 있도록 재료를 모아 오는 일일세.
+Basically, you and collect things like 'Fish Scales' or Fish Tails,' basically anything you can obtain from marine life.	간단히 말해, 자네가 'Fish Scales'나 'Fish Tails' 같은, 바다 생물에게서 얻을 수 있는 것들을 모아 주게.
+I'm sorry for the hassle, but do you think you could go out and collect things so that I can attempt to recreate the 'Spirit of Fish?'	번거롭게 해서 미안하지만, 'Spirit of Fish'를 다시 만들어 볼 수 있도록 나가서 재료를 좀 모아다 줄 수 있겠나?
+^ff00ffghswka^000000gks.........fusjs tmld.........	^ff00ffghswka^000000gks.........fusjs tmld.........
+We talk about the Orc Hero just now.	방금 Orc Hero에 대해 이야기했다.
+Ok, come again after you've won 10 thousand victories.	좋다, 1만 번의 승리를 거둔 뒤에 다시 와라.
+Fight the best warrior of the Orc Warrior.	Orc Warrior 중 최강의 전사와 싸워라.
+You are the human that is reconized as an Orc Warrior!	너는 Orc Warrior로 인정받은 인간이다!
+not to bring a ^FF0000slotted Bucket	^FF0000슬롯이 있는 Bucket은 가져오지 마세요
+1 Bucket Hat, we can begin.	Bucket Hat 1개가 있으면 시작할 수 있어요.
+Oh! You brought me	오! 저에게
+some Royal Jelly to	Royal Jelly를 가져오셨군요.
+eat, as well as everything	먹을 것과 함께 필요한 재료도 모두 있네요.
+I need to make a Baby Pacifier.	Baby Pacifier를 만드는 데 말이에요.
+Did you bring everything that	필요한 재료를 전부
+you need to make a ^0000FFRed Bonnet^000000?	^0000FFRed Bonnet^000000을(를) 만들 재료는 다 가져오셨습니까?
+mixture and carefully stir	혼합물을 넣고 조심스럽게 저은 뒤
+it into the Red Potion...	Red Potion에 섞어 주세요...
+When the pulp is fully	과육이 완전히
+mixed into the Red Potion,	Red Potion에 섞이면,
+Honey Grape Juice, aren't you?	Honey Grape Juice 맞으시죠?
+disappearance is related to Sir	실종은 Sir와 관련이 있습니다
+he was only trying his best to	그는 그저 최선을 다하려던 것뿐이었습니다
+help improve your cooking.^000000	당신의 요리 실력이 나아지도록 돕기 위해서였습니다.^000000
+^333333 Sir Charles always wished	^333333 Sir Charles는 언제나 바랐습니다
+that delivered this food also	이 음식을 배달한 사람도
+^FF0000Yellow, Green, and Red colors^000000.	^FF0000노란색, 초록색, 빨간색^000000이어야 한다고.
+If you're looking for monster information, why don't you check the Pronrera Library or the Monster Museum here in Juno?	몬스터 정보를 찾고 있다면 Prontera 도서관이나 여기 Juno에 있는 Monster Museum을 확인해 보는 게 어때요?
+At first, he only sold red pots.	처음에 그는 붉은 포션만 팔았어요.
+Ah, welcome to the Prontera Church also known as the Sanctuary.	아, Sanctuary라고도 불리는 Prontera 교회에 오신 것을 환영합니다.
+Maneater Blossom to perform experiments on.	Maneater Blossom으로 실험을 하려고 해.
+Maneater Blossom to do experiment...	Maneater Blossom으로 실험을 하려고...
+Observation? That is good.	관찰? 좋은 생각이야.
+pass the test, the skill is useless	시험에 통과하지 못하면 그 스킬은 쓸모가 없네
+without Ki Translation...	Ki Translation 없이는...
+So give up Ki Explosion now.	그러니 지금 Ki Explosion은 포기하게.
+Go take that statement	가서 그 진술서를 가져가게
+I have no fun or nice things to say to anyone other then Swordsmen.	나는 Swordsman이 아닌 사람에게는 해 줄 재미난 말도, 좋은 말도 없다네.
+For Swordsmen and Knights there is a wonderful skill that can aid in the recovery of HP.	Swordsman과 Knight에게는 HP 회복을 도와주는 멋진 스킬이 있지.
+Although thieves and assassins have basic skills which aid them in their jobs, most don't have the 'special' skills which can make them truly great!	Thief와 Assassin도 직업에 도움이 되는 기본 스킬은 있지만, 대부분 자신을 진정으로 위대하게 만들어 줄 '특별한' 스킬은 갖고 있지 않아!
+We thieves/assassins pride ourselves on our speed and ability to quickly dodge.	우리 Thief/Assassin은 빠른 속도와 재빠른 회피 능력에 자부심을 갖고 있지.
+That's why most Thieves/Assassins fear large mobs and will flee at the first sign of them.	그래서 대부분의 Thief/Assassin은 몬스터 떼를 두려워하고 그 기미만 보여도 달아난다네.
+Once mastered a Thieve/Assassin will be able to pick up stones from any location.	이 스킬을 터득하면 Thief/Assassin은 어디서든 돌을 주울 수 있게 될 걸세.
+I know someone there that sends me Thieves in need of the items I make, such as the ^5533FF'Leather Bag of Infinity'^000000.	그곳에 내가 만드는 아이템이 필요한 Thief들을 보내 주는 지인이 있다네. 예를 들면 ^5533FF'Leather Bag of Infinity'^000000 같은 것 말일세.
+^4D4DFFGate Houses^000000 which must be	^4D4DFFGate Houses^000000는 반드시
+protected to prevent enemies	보호해야 하며, 적의 침입을
+been destroyed can be revived	막아야 합니다. 파괴된 것은
+after a certain time, but one of^FFFFFF ^000000 the guild members must give	일정 시간이 지나면 되살릴 수 있지만, 길드원 중^FFFFFF 한 명^000000이
+a little novice chef~	작은 초보 요리사랍니다~
+Crest Piece and place	Crest Piece를 가져다
+was activated to keep the	작동하여
+Good day. I'm from the Third Scout Party under direct command of the commander of the Midgard Expedition.	안녕하십니까. 저는 Midgard 원정대 사령관 직속 제3 정찰대 소속입니다.
+But now they even have	하지만 이제는 그들마저
+The ^3131FFBall Room^000000, where	^3131FFBall Room^000000은
+Volcano camp without suspicion.	의심받지 않고 Volcano 캠프로
+not his fists! You wanna	주먹이 아니라! 한번
+Ha! You misplaced the Supply Box?!	하! 보급 상자를 잃어버렸다고?!
+I've already pulled out a Yggdradsil... but is there anyting else..?	이미 Yggdradsil은 꺼내 놨는데... 또 다른 게 있나..?
+It was blessed by the Holy Water, yes?	성수로 축복받은 거 맞지?
+Baryo Mahiwaga Field connects to Bakonawa Lake.	Baryo Mahiwaga Field는 Bakonawa Lake와 이어져 있습니다.
+Would you please express my	제 마음을
+Stone, seek out a man named	Stone, 찾아가서 이름을 가진 사람을
+You must have something to protect yourself from Lusalka. '^0000ffHoly Water^000000' will protect you from Lusalka'a gaze.	Lusalka로부터 몸을 지킬 만한 것이 필요합니다. '^0000ffHoly Water^000000'가 Lusalka의 시선을 막아 줄 겁니다.
+Don't forget. You have to bring '^0000ffHoly Water^000000' with you, and find her from ^ff00005 pm to 6 am PST^000000.	잊지 마세요. '^0000ffHoly Water^000000'를 꼭 챙겨서 ^ff0000PST 기준 오후 5시부터 오전 6시 사이^000000에 그녀를 찾아가야 합니다.
+a guess on whether the total	총합이 얼마일지 짐작해 보는 것
+^3131ffYou place the	^3131ff당신은
+Republic, so maybe the crewmen	Republic이니, 어쩌면 선원들은
+Satan Morroc. I mean, come on!	Satan Morroc. 아니, 말도 안 되잖아!
+^3355FFThe camel sniffed the	^3355FF낙타가 냄새를 맡았다.
+^8B6914In spite of this lack	^8B6914이러한 부족함에도 불구하고
+R, otherwise known as 'Rayan,' performed a ritual to break Satan Morocc's seal.	'Rayan'이라고도 불리는 R이 Satan Morocc의 봉인을 깨뜨리기 위한 의식을 행했습니다.
+Please, I ask you. Please shut Mr. Clever's mouth. I've been listening to him for a year now and it's driving me insane. I can't beat a prisoner either...	부탁드립니다. 제발 Clever 씨의 입 좀 다물게 해 주세요. 1년째 그의 말을 듣고 있는데 미쳐 버릴 것 같아요. 저도 죄수를 때릴 수는 없고...
+Sea cucumbers, sea squirts, sea anemones to the right. Seaweed and kelp downstairs. Anchovies and drums to the gathering place. Let the rest stack assortatively in the corner.	해삼, 우렁쉥이, 말미잘은 오른쪽으로. 미역과 다시마는 아래층으로. 멸치와 조기는 집하장으로. 나머지는 구석에 종류별로 쌓아 두게.
+In time, Samuel brought Seaweed and tuna here.	이윽고 Samuel이 미역과 참치를 여기로 가져왔다.
+Anyway, the first floor door is open, so let's go inside.	어쨌든 1층 문은 열려 있으니 안으로 들어가자.
+Everything would be meaningless if the second floor door is not opened.	2층 문이 열리지 않으면 모든 게 무의미해.
+Hope you enjoy the '^7A96E0Pintados Festival^000000'.	'^7A96E0Pintados Festival^000000'을 즐겁게 보내시길 바랍니다.
+The entrance to the second floor of the mine is ^4d4dfffarther south from the main entrance of the mine^000000.	광산 2층 입구는 ^4d4dff광산 정문에서 더 남쪽^000000에 있습니다.
+In the middle of Bifrost is a small village called 'Mora.' All the supplies from the mainland come through that villagee.	Bifrost 한가운데에는 'Mora'라는 작은 마을이 있습니다. 본토에서 오는 모든 물자가 그 마을을 거쳐 들어옵니다.
+::you will get an	::을(를) 받게 됩니다.
+::"^006400Eden Group Mark^000000".	::"^006400Eden Group Mark^000000".
+Please clear ^FF000030 Snowier^000000 on the second floor of Ice dungeon.	Ice dungeon 2층에 있는 ^FF000030마리의 Snowier^000000를 처치해 주세요.
+I mean, they don't even serve a 'Boogieman,' much less a 'Cobo.' It's getting harder and harder to find those fine, fine specialty drinks.	'Boogieman'은커녕 'Cobo'조차 내놓지 않는다니까요. 그런 멋진 특선 음료를 찾기가 점점 어려워지네요.
+Our spirits were crushed!! We tried again and again to leave that place, and spent nearly a year trying to leave but we kept winding up at Turtle Island's shores.	우리는 의욕을 완전히 잃었어!! 그곳을 벗어나려고 몇 번이고 시도하며 거의 1년을 보냈지만, 번번이 Turtle Island의 해안으로 되돌아오고 말았지.
+There's no light from the stars tonight, and we can't even see a hundred meters ahead of us. The men seem to feel something bad in the air.	오늘 밤은 별빛 하나 없어서 100미터 앞도 보이지 않습니다. 선원들도 불길한 기운을 느끼는 것 같습니다.
+The estimated time of death is 04:07. The mast broke due to the shock of the ship hitting a reef. The left side of the deck also suffered from serious damage.	추정 사망 시각은 04:07입니다. 배가 암초에 부딪힌 충격으로 돛대가 부러졌습니다. 갑판 왼쪽도 심하게 파손되었습니다.
+These two were lost in the attack. The estimated time of death was 04:32. Fortunately, we are able to stay afloat, but we must hurry and find land.	이 두 사람은 습격으로 목숨을 잃었다. 추정 사망 시각은 04:32. 다행히 배는 떠 있을 수 있지만, 서둘러 육지를 찾아야 한다.
+This man was a swordsman simply known as 'One.' His records tell much about what can be found on Turtle Island.	이 남자는 'One'이라고만 알려진 검사였다. 그의 기록에는 Turtle Island에서 발견할 수 있는 것들이 상세히 적혀 있다.
+To keep this record safe, our crew has decided to hide this valuable record on the second level of Turtle Island.	이 기록을 안전하게 지키기 위해 선원들은 이 귀중한 기록을 Turtle Island 2층에 숨기기로 했다.
+It is somewhere on the fourth level, the bottom of the island. The treasure is sealed in a box that is a relic from an ancient culture.	그것은 4층, 섬의 가장 밑바닥 어딘가에 있다. 보물은 고대 문명의 유물인 상자 안에 봉인되어 있다.
+Anyway, be careful in this third level of Turtle Island. A lot of our men were annihilated when they went to explore the East and North sides, so be careful!	아무튼 Turtle Island 3층에서는 조심해라. 동쪽과 북쪽을 탐험하러 갔던 많은 대원들이 전멸했으니 각별히 조심하도록!
+That's too bad. Change is a very fun thing.	안타깝군요. 변화는 아주 즐거운 것인데 말이죠.
+Hmm. The Chief said Dokebi earned 20 million zeny by hacking others' accounts...	흠. 족장님 말씀이 Dokebi가 다른 사람들의 계정을 해킹해서 2,000만 zeny를 벌었다던데...
+Ah! I think, in his intense fear, he was screaming something about some kind of '^FF0000Shuda^000000,' or whatever. But what could it possibly mean?	아! 극심한 공포에 질려서 '^FF0000Shuda^000000'인지 뭔지 하는 것에 대해 소리를 지르고 있었던 것 같아. 하지만 대체 무슨 뜻일까?
+I've got this craving for Ms. Mali the Spicy's food, especially her 'Tom Yum Goong.'	Ms. Mali the Spicy의 음식, 특히 'Tom Yum Goong'이 너무 먹고 싶어.
+'^3131FFTom Yum Goong^000000' is the best.	'^3131FFTom Yum Goong^000000'이 최고야.
+I recommend that you go	당신이 가서
+I've been looking for! Well done~	제가 찾던 거예요! 잘했어요~
+I could get 100 Jellopies for that much!	그 정도면 Jellopy를 100개나 살 수 있겠네!
+You might fill your hungry stomach with that many Jellopies but they wouldn't taste as good as my Shrimp!	그 정도 Jellopy로 배고픈 배를 채울 수는 있겠지만, 내 Shrimp만큼 맛있지는 않을걸!
+and explain why the Chief	족장님이 왜 참석하지 못하는지
+cannot attend the barbeque.^000000	설명해 주세요.^000000
+accurately, the Awakening	정확히는 Awakening
+this little test anytime~	이 작은 시험은 언제든지 도전하세요~
+Would you please bring me	가져다주시겠어요?
+^3355FF1 Cobweb^000000? You can obtain	^3355FFCobweb 1개^000000를 말이에요? 얻을 수 있는 곳은
+of the Awakening Stone and the	Stone과
+Slate of Muriniel from you. Best^FFFFFF ^000000 of luck to you, adventurer...	Slate of Muriniel을 받겠네. 행운을^FFFFFF ^000000 빌겠네, 모험가여...
+Slate of Muriniel for you...	자네에게 줄 Slate of Muriniel...
+understand the value of the	그 가치를 이해하는
+Awakening Stone, Book of the^FFFFFF ^000000 Lamb, and the Slate of Muriniel.	Awakening Stone, Book of the^FFFFFF ^000000 Lamb, 그리고 Slate of Muriniel.
+Lately, people in Alberta say that he is really trying to help folks and that his demand for Jellopies is just a coverup.  Well, you should take a look at what he has to offer.	요즘 Alberta 사람들 말로는 그가 정말로 사람들을 도우려 애쓰고 있고, Jellopy를 요구하는 건 그저 위장일 뿐이라더군요.  뭐, 그가 무엇을 내놓는지 한번 살펴보세요.
+It's a quatrain, of course.	물론 사행시지요.
+Since I was one of the best Assassins of the 'Canine of Desert,' I did far more than my share of monster killing.	저는 'Canine of Desert'에서 손꼽히는 Assassin이었던 만큼, 몬스터를 처치한 일도 남들보다 훨씬 많았소.
+I met Bai Long who is now lord of this town. But back then, he was known as the 'Street Knight.'	지금은 이 마을의 영주가 된 Bai Long을 만났소. 하지만 그때는 'Street Knight'라고 불리고 있었지.
+Ask about 'Canine of Desert.'	'Canine of Desert'에 대해 물어본다.
+I just told you what 'Canine of Desert.' If you can't remember what I just told you, it's no use for me to explain further. You go ahead and tell me what it is.	방금 'Canine of Desert'가 무엇인지 말해 주지 않았소. 방금 한 말도 기억하지 못한다면 더 설명해 봐야 소용이 없소. 어서 그게 무엇인지 말해 보시오.
+^3355FFYou run away	^3355FF도망친다
+We've protected this land for forty years from the invasions of evil creatures!	우리는 사악한 생물들의 침입으로부터 40년 동안 이 땅을 지켜 왔다!
+Oh right! You need to know what kind of items to put into the Vending Machine to get what you want, yes? Go ahead... Ask me~	아, 맞다! 원하는 걸 얻으려면 Vending Machine에 어떤 아이템을 넣어야 하는지 알아야겠죠? 어서 물어보세요~
+Please keep this in mind because this Vending Machine does not provide any returns, refunds or exchanges.	이 Vending Machine은 반품, 환불, 교환이 되지 않으니 꼭 명심해 주세요.
+Anyway, thank you for coming by 'MacMillan's Workshop.' But think about buying something next time, will ya?	어쨌든 'MacMillan's Workshop'에 들러 줘서 고맙소. 하지만 다음에는 뭐라도 하나 사 갈 생각을 해 보시오, 알겠소?
+What? Don't you know Mammi, one of the three greatest Rune-Midgart's idols?	뭐? 루네미드가츠 3대 아이돌 중 한 명인 Mammi를 몰라?
+My Mammi said that she's fallen in love with a book written by ^FF0000'Oliver Hilpert'^000000 of Schwaltzvalt: ^FF0000'The Crow of the Fate,'^000000 but I didn't have a chance of even looking at it!	Mammi가 Schwaltzvalt의 ^FF0000'Oliver Hilpert'^000000가 쓴 책 ^FF0000'The Crow of the Fate'^000000에 푹 빠졌다고 했는데, 나는 구경조차 못 해 봤어!
+Gosh, it's you. What took you so long? Wasn't Prontera Library, like, five minutes away?	어휴, 너구나. 왜 이렇게 늦었어? Prontera Library는 5분 거리 아니었어?
+Oh, I don't want you to panic too much... Hmm... what I want to say is, Tristan the third, the ruler of Rune Midgarts...	아, 너무 놀라지 않았으면 좋겠는데... 음... 내가 하고 싶은 말은, Rune Midgarts의 통치자이신 Tristan 3세께서...
+Leaves to perform this spell.	이 주문을 외우려면 잎이 필요합니다.
+When I saw a Pretty Flower blooming in the abandoned Garden, I realized It was my friend which shared my fate.	버려진 정원에서 피어난 Pretty Flower를 보았을 때, 저와 운명을 함께하는 친구라는 걸 깨달았습니다.
+Although it is a Common and Normal Flower to others, she gave me the reason to study again. I could achieve my goals because of her.	남들에게는 흔하고 평범한 꽃이지만, 그녀는 제게 다시 공부할 이유를 주었습니다. 그녀 덕분에 목표를 이룰 수 있었습니다.
+Did I tell you that you need	내가 말했던가? 자네에게 필요한 것은
+^3377FF1 Mr. Smile^000000?	^3377FFMr. Smile 1개^000000라고?
+When you go north from Al De Baran, you will arrive at 'Elmeth Plateau,' a place covered with molten rock.	Al De Baran에서 북쪽으로 가면 용암이 굳은 바위로 뒤덮인 'Elmeth Plateau'에 도착합니다.
+In Juno, you can visit places such as the 'Juphero Plaza,' 'Juno Conference Hall,' 'Schweicherbil Magic Academy', or the 'Monster Museum.' These places are famous around the world!	Juno에서는 'Juphero Plaza', 'Juno Conference Hall', 'Schweicherbil Magic Academy', 'Monster Museum' 같은 곳을 방문할 수 있습니다. 모두 세계적으로 유명한 곳이지요!
+You may also wish to drop by the 'Sage Castle,' where people can change their jobs into 'Sage,' one of the more unique classes.	조금 특별한 직업인 'Sage'로 전직할 수 있는 'Sage Castle'에도 한번 들러 보세요.
+It's rumored that this scientist is responsible for creating 'Blazer,' a monster made of magic flame.	이 과학자가 마법의 불꽃으로 이루어진 몬스터 'Blazer'를 만들어 냈다는 소문이 있습니다.
+What's up? Dear Chare is taking a rest.	무슨 일이지? 사랑하는 Chare는 쉬고 있어.
+I've heard about a '^0000ffGolden Key^000000' that can open anything. There is a keymaker in town.	무엇이든 열 수 있다는 '^0000ffGolden Key^000000'에 대해 들은 적이 있습니다. 마을에 열쇠 장인이 있다고 하더군요.
+As you see, I look like a monster so I am not able to go there. I want you to find this keymaker and ask about the '^0000ffGolden Key^000000'.	보다시피 저는 몬스터처럼 생겨서 그곳에 갈 수가 없습니다. 이 열쇠 장인을 찾아가서 '^0000ffGolden Key^000000'에 대해 물어봐 주세요.
+I hope you can help me find that '^0000ffGolden Key^000000' that can open anything.	무엇이든 열 수 있는 '^0000ffGolden Key^000000'를 찾는 일을 도와주셨으면 합니다.
+I've heard about a keymaker in Moscovia who knows how to make a '^0000ffGolden Key^000000'.	Moscovia에 '^0000ffGolden Key^000000'를 만들 줄 아는 열쇠 장인이 있다고 들었습니다.
+Excuse me, have you heard of a keymaker who knows how to make a '^0000ffGolden Key^000000'?	실례합니다만, '^0000ffGolden Key^000000'를 만들 줄 아는 열쇠 장인에 대해 들어 보셨습니까?
+Hmm, are you an adventurer? Who told you about the '^0000ffGolden Key^000000'?	흠, 모험가인가? '^0000ffGolden Key^000000'에 대해 누구에게 들었지?
+Well, then... The keymaker for the '^0000ffGolden Key^000000'.	그렇다면... '^0000ffGolden Key^000000'를 만드는 열쇠 장인 말이로군.
+I'm the only one in this town that knows what materials are needed to make the '^0000ffGolden Key^000000'! Bahaha!	'^0000ffGolden Key^000000'를 만드는 데 필요한 재료를 아는 사람은 이 마을에서 나뿐이지! 으하하!
+The Golden!!.........................	Golden!!.........................
+Ah! Thank you so much! His name is '^0000ffIgor^000000'. Ah, give these earrings to him. He gave them to me as a present.	아! 정말 고맙습니다! 그분의 이름은 '^0000ffIgor^000000'입니다. 아, 이 귀걸이를 그분께 전해 주세요. 선물로 받은 것입니다.
+How many do you want me to make? Tell me the number less than 100. If you don't want, tell me zero. Kehehehehe.	몇 개나 만들어 줄까? 100보다 작은 숫자로 말해. 필요 없으면 0이라고 해. 케헤헤헤헤.
+Let's play best out of 5. So if you win 3 games, I promise to stay quiet!	5판 3선승제로 하자! 네가 3판을 이기면 조용히 있겠다고 약속하지!
+Ok then, who was the first?!	좋아, 그럼 첫 번째는 누구였지?!
+Who was the second?	두 번째는 누구였지?
+Who was the third?	세 번째는 누구였지?
+And then who was the forth?	그럼 네 번째는 누구였지?
+those ^32CD32smugglers coming from	몇 달 전 ^32CD32남쪽에서 온
+the south^000000 a few months ago.	밀수업자들^000000 때문이지요.
+Why don't you visit my	Comodo에 있는
+scholar friend in Comodo,	제 학자 친구를 찾아가서
+and ask him to examine your	Unlucky Emerald를 감정해
+Unlucky Emerald? The more	달라고 부탁해 보세요.
+from that antique appraiser	Comodo의 그 골동품 감정사에게서
+in Comodo... You're the one	들었어... 네가 바로 그 사람이구나
+that dig up the Unlucky	Unlucky를 파내는
+Emerald, right? Would	Emerald 맞죠? 
+Herbs^000000. Bring me ^0000FF1 Green	Herbs^000000를 가져와 주세요. ^0000FFGreen
+^FF00002 scary lookin'	^FF0000무섭게 생긴 2마리
+It's 20 friggin' Jellopies!	Jellopy 20개란 말이야, 빌어먹을!
+(Whisper) I hope you will become his source of strength.	(속삭이며) 그의 힘이 되어 주시길 바랍니다.
+the card pass that	카드 패스를
+Ordinary mushrooms don't smell that good, but	보통 버섯은 그렇게 좋은 냄새가 나지 않지만
+"^3131FFMoks Mushrooms^000000" which only grow in Hugel have such appetizing scent.	Hugel에서만 자라는 "^3131FFMoks Mushrooms^000000"는 아주 먹음직스러운 향이 납니다.
+People's eyes tell many things to me.	사람의 눈은 내게 많은 것을 말해 주지.
+As they lost their jobs to guardians, they rose in rebellion called ^FF0000Mercenary Rebellion^000000.	일자리를 수호자들에게 빼앗기자 그들은 ^FF0000용병 반란^000000이라 불리는 봉기를 일으켰습니다.
+This Mercenary Rebellion was greatly responded to by the public.	이 용병 반란은 대중의 큰 호응을 얻었습니다.
+Mercenary Rebellion was a huge issue back then.	용병 반란은 당시 엄청난 사건이었지.
+believe it so badly...	너무나 믿기지 않아...
+^3355FFManainne is sobbing	^3355FFManainne이 흐느끼고 있다
+leave her alone to her despair	절망 속에 홀로 내버려 둔 채
+and unfathomable sense of loss.^000000	헤아릴 수 없는 상실감을 느끼며.^000000
+Phobe's mother, is one of them.	Phobe의 어머니도 그중 한 명이에요.
+^3355FFYou received a letter	^3355FF편지를 받았습니다
+1 Hammer in your inventory?	인벤토리에 Hammer 1개가 있나요?
+Lottery Ticket, which also happens to be the minimum donation amount.	Lottery Ticket입니다. 최소 기부 금액이기도 하죠.
+50,000 zeny up to 150,000 zeny.	50,000 zeny에서 150,000 zeny까지입니다.
+will need to gather ^FF000040 Glacial	^FF0000Glacial 40개를
+Ah, but before you go, let	아, 가시기 전에 잠깐만
+Volcano disturbs me greatly.	Volcano는 정말 마음에 걸려.
+^3355FFYou explain Niren's reasons	^3355FFNiren의 사정을 설명했다.
+^3355FFYou relate the details of	^3355FF자세한 내용을 전했다.
+^3355FFUpon picking up the	^3355FF주워 들자
+^3355FFThis must be the	^3355FF이것이 틀림없이
+^3355FFYou insert the Small	^3355FFSmall을 끼워 넣었다.
+^3355FFWhy would so many of these	^3355FF어째서 이렇게 많은
+mountain 'cause no one's	산에 아무도 없어서
+languid peasants in Einbech.	Einbech의 나른한 농부들이지.
+It seems you've	보아하니 자네는
+you deliver more of those	그런 것들을 더 가져다주면
+^FF0000Coals^000000, mmm?	^FF0000Coals^000000, 음?
+Just go ahead and hunt monsters, or whatever and collect 300 jellopies.	그냥 몬스터를 사냥하든 뭘 하든 해서 jellopies를 300개 모아 와.
+Hi, my name is %s. I'm the assistant of Monster Scholar Rumis Block.	안녕하세요, 제 이름은 %s입니다. Monster Scholar Rumis Block의 조수예요.
+Tracking Satan Morroc is not or major concern anymore. Our expedition was formed in such hase that so may things can cause problems in this group.	Satan Morroc을 추적하는 일은 더 이상 중요한 문제가 아닙니다. 우리 원정대는 너무 급하게 꾸려져서 이 일행에는 문제가 될 만한 일이 많습니다.
+Or... do you have any ^0000ffMystic Horns^000000 with you? Of course, I'm not saying that I want it for free. If you'd give me 5 ^0000ff5 Mystic Horns^000000, I'd give you my Rune-Midgart's Strawberry Cake.	그럼... 혹시 ^0000ffMystic Horns^000000를 가지고 있나요? 물론 공짜로 달라는 건 아니에요. ^0000ff5 Mystic Horns^000000를 주신다면 제 Rune-Midgart's Strawberry Cake를 드릴게요.
+Leaves and 30 Brown Roots.	Leaves와 Brown Root 30개.
+The Midgard Expedition is conducted by a group of explorers from the three countries of Rune Midgard and the Mercenary Association. We're here to explore the Ash-Vacuum.	Midgard 원정대는 Rune Midgard 세 나라의 탐험가들과 Mercenary Association이 함께 꾸린 단체입니다. 우리는 Ash-Vacuum을 탐사하러 왔습니다.
+If you have business with me. please talk to my secretary and schedule an appointment. My office is on the second floor.	나에게 볼일이 있다면 비서에게 말해서 약속을 잡으십시오. 내 사무실은 2층에 있습니다.
+By the way, I saw you touch this 'Bloody Crystal of Darkness.'	그런데 당신이 이 'Bloody Crystal of Darkness'를 만지는 걸 봤습니다.
+Scholars suspect the recent space-time phenomenon has been caused by the 'Bloody Crystals of the Darkness,'	학자들은 최근의 시공간 현상이 'Bloody Crystals of the Darkness' 때문에 일어났다고 의심하고 있습니다.
+^4d4dff30 Holy Waters, Runes of Darkness, and Bloody Runes^000000.	^4d4dffHoly Water 30개, Runes of Darkness, Bloody Rune^000000.
+Shut up! It's creepy that you all look alike. Bring it on! I'm not afraid of you!	닥쳐! 다들 똑같이 생겨서 소름 끼쳐! 덤벼 봐! 너희 따위 무섭지 않아!
+You have found a Dandelion Member who was killed by Rin.	Rin에게 살해당한 Dandelion 단원을 발견했습니다.
+Sometimes you can find Yggdrasilberries around there.	가끔 그 근처에서 Yggdrasilberry를 찾을 수 있어요.
+You should be able to find some Yggdrasilberries there.	그곳에 가면 Yggdrasilberry를 좀 찾을 수 있을 거예요.
+Arc gave me three Yggdrasilberries and...	Arc가 Yggdrasilberry를 세 개 줬는데...
+I heard that the cold side of the field outside of the Expedition Camp has a Unidentified Mineral that can't be found in Rune Midgard.	Expedition Camp 바깥 필드의 추운 쪽에는 Rune Midgard에서는 찾을 수 없는 Unidentified Mineral이 있다고 들었어요.
+The ^3131FFSoul of Alfheim^000000!	^3131FFSoul of Alfheim^000000!
+Finally, I became a crewman on this Airship. It's been twenty years... I can't even remember my daughter's name.	드디어 이 비공정의 선원이 되었지. 벌써 20년이야... 딸아이 이름조차 기억나지 않는군.
+Do you know 'Miner's Song?'	'Miner's Song'을 아십니까?
+I met a little girl in Einbroch who was singing 'Miner's Song.' Apparently, her mother, Tarsha, taught it to her.	Einbroch에서 'Miner's Song'을 부르는 어린 소녀를 만났어요. 어머니인 Tarsha가 가르쳐 줬다고 하더군요.
+I don't see any ^00CE00Earthworm Peerlings^000000.	^00CE00Earthworm Peerling^000000이 보이지 않아요.
+I need some ^FF0000Bill of Birds^000000 for my, uh, research...	제, 음, 연구를 위해 ^FF0000Bill of Birds^000000가 필요해요...
+It seems like yesterday when I saved enough Jellopies to buy a Tsurugi, but even that Tsurugi is deserted somewhere in the storage.	Jellopy를 충분히 모아서 Tsurugi를 사던 게 엊그제 같은데, 그 Tsurugi마저 창고 어딘가에 버려져 있군.
+It seems like yesterday when I saved enough Jellopies to buy a Tsurugi, but even that Tsurugi is deserted somewhere in storage.	Jellopy를 충분히 모아서 Tsurugi를 사던 게 엊그제 같은데, 그 Tsurugi마저 창고 어딘가에 버려져 있군.
+have been the culprit, but 	범인일 수도 있지만
+as he ran out of money.	돈이 떨어졌기 때문이지.
+But she didn't say it doesn't break things, right? So, if you ever visit Malando, be aware of those cats called 'Strip' and 'Shatter.' I'm a Rune Knight and I still catch Porings...you don't want to be like me...	하지만 부서지지 않는다고는 안 했잖아? 그러니 Malando에 가게 되면 'Strip'과 'Shatter'라는 고양이들을 조심해. 난 Rune Knight인데도 아직 Poring을 잡고 있다고... 너는 나처럼 되지 마.
+Whew~ How refreshing. You are the only visitor I could appreciate this entire past year of imprisonment.	휴~ 상쾌하군. 지난 1년간의 감금 생활 중에 내가 반길 수 있는 손님은 자네뿐이야.
+Hmm? What happened to the canned food you had until a minute ago? Why are your hands empty now?	응? 조금 전까지 갖고 있던 통조림은 어디 갔어? 왜 지금 손이 비어 있지?
+That happened about a year ago from the dimension that I'm currently in. Because we wanted to draw the elders' attention to our idea, we made them focus on only two issues, home tree's restoration or the land's restoration.	내가 지금 있는 차원 기준으로 약 1년 전 일이야. 우리 생각에 장로들의 관심을 끌고 싶어서, 장로들이 home tree의 복구와 땅의 복구, 이 두 가지 문제에만 집중하게 만들었지.
+The adventurer on the third floor is starving!	3층에 있는 모험가가 굶주리고 있어요!
+Jellopies are good collectables...but I think it's a little too common. Is there anything else?	Jellopy는 모으기 좋은 물건이지만... 너무 흔한 것 같아요. 다른 건 없나요?
+I just remembered! I threw one Diary Frog to the first floor of the tower.	방금 생각났어! 내가 Diary Frog 한 마리를 탑 1층으로 던졌어.
+Another Diary Frog probably got thrown onto the first floor of the tower.	아마 다른 Diary Frog 한 마리가 탑 1층으로 던져졌을 거야.
+They're the 'Donas.' By the way, normal-looking Laphines are called 'Papang' in their language. 	그들이 'Dona'야. 참고로 평범하게 생긴 Laphine은 그들의 말로 'Papang'이라고 해. 
+5 Horns of Hillslion, 5 Magical Powers, and 5 Horse's Hooves each.	Horn of Hillslion 5개, Magical Power 5개, Horse's Hoof 5개씩이야.
+Their horns, Mystic Horns of Cornuses that live in the grasslands and something called Horse's Hooves.	그들의 뿔, 초원에 사는 Cornus의 Mystic Horn, 그리고 Horse's Hoof라는 것이야.
+I asked you for 5 Horns of Hillslion, 5 Mystic Horns, and 5 Horse's Hooves.	제가 Horns of Hillslion 5개, Mystic Horns 5개, Horse's Hooves 5개를 부탁드렸지요.
+You need to find 10 Horns of Hillslion, 10 Mystic Horns, and 10 Horse's Hooves. 	Horns of Hillslion 10개, Mystic Horns 10개, Horse's Hooves 10개를 찾아오셔야 합니다. 
+The Horns of Hillslion, Mystic Horns, and Horse's Hooves that you brought were just so popular among my friends.	당신이 가져온 Horns of Hillslion, Mystic Horns, Horse's Hooves가 제 친구들 사이에서 정말 인기가 많았어요.
+However, a third party came into the scene unexpectedly.	그런데 뜻밖에 제3자가 나타났습니다.
+I will heighten security around it.	그 주변의 경비를 강화하겠습니다.
+It took you less than a second to say no, how clear is that.	싫다고 말하는 데 1초도 안 걸렸군요. 참 분명하네요.
+Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and kelp downstairs, and send anchovies and drums to the gathering place. Let the rest stack assortatively in the corner!	해삼, 우렁쉥이, 말미잘은 오른쪽으로! 미역과 다시마는 아래층으로, 멸치와 북어는 집합 장소로 보내라! 나머지는 구석에 종류별로 쌓아 두고!
+Seaweed, Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and glasses downstairs! Send anchovies and drums to the gathering place! Let the rest stack assortatively in the corner!	미역, 해삼, 우렁쉥이, 말미잘은 오른쪽으로! 미역과 유리잔은 아래층으로! 멸치와 북어는 집합 장소로 보내라! 나머지는 구석에 종류별로 쌓아 두고!
+Seaweed and kiwi downstairs! Anchovies and cod to the gathering place! Let the rest stack assortatively in the corner?	미역과 키위는 아래층으로! 멸치와 대구는 집합 장소로! 나머지는 구석에 종류별로 쌓아 둘까?
+It costs one Malangdo Can.	Malangdo Can 한 개가 필요해요.
+I said I can exchange Adventure Card with one Malango Can~	Malango Can 한 개면 Adventure Card로 교환해 줄 수 있다고 했잖아~
+Then I will give you our '^0000FFCat Gamers Certificate^000000'.	그럼 우리 '^0000FFCat Gamers Certificate^000000'를 드릴게요.
+I shall make a '^0000FFCat Gamers Certificate^000000' right away. Heh~	지금 바로 '^0000FFCat Gamers Certificate^000000'를 만들어 드리겠습니다. 헤헤~
+Come back in an hour and I will get you a '^0000FFCat Gamers Certificate^000000'.	한 시간 뒤에 다시 오시면 '^0000FFCat Gamers Certificate^000000'를 구해다 드리겠습니다.
+Heh~ You want to get the '^0000FFCat Gamers Certificate^000000' faster. Heh~ It's not really easy to get such a certificate easily.	헤헤~ '^0000FFCat Gamers Certificate^000000'를 더 빨리 받고 싶으신가 봐요. 헤헤~ 그런 증명서를 쉽게 구하기는 정말 쉽지 않답니다.
+Heh~ I may be worrying too much... But, please wear this '^0000FFCat Gamers Certificate^000000', and play the game. Heh~	헤헤~ 제가 너무 걱정하는 걸지도 모르지만... 이 '^0000FFCat Gamers Certificate^000000'를 착용하고 게임을 즐겨 주세요. 헤헤~
+When practicing, you must equip the '^0000FFCat Gamers Certificate^000000' item~ Don't forget, meow~	연습할 때는 '^0000FFCat Gamers Certificate^000000' 아이템을 꼭 장착해야 해~ 잊지 마, 냐옹~
+But, you don't have the certificate yo~ Certificate helps you save the game record yo~ You must have it! yo~	그런데 증명서가 없네요~ 증명서가 있어야 게임 기록을 저장할 수 있어요~ 꼭 있어야 해요~
+And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 winning streak yo~ New record yo~ Congrats yo~	그리고 ^DE2B21%s^000000 연승을 ^0000FF%s^000000님의 ^DE2B21%s^000000 연승보다 더 많이 달성하셨어요~ 신기록이에요~ 축하해요~
+Nyah~ Ong~ Certificate complete!!	냐앙~ 옹~ 증명서 완성!!
+The '^F80835Tikbalang Belt^000000' is used to capture Tikbalangs without the hassle. But that doesn't mean it's 100% successful. Interested? Do you want me to make one for you?	'^F80835Tikbalang Belt^000000'은(는) 번거로움 없이 Tikbalang을 잡을 때 쓰는 물건이에요. 하지만 100% 성공하는 건 아니랍니다. 관심 있으신가요? 하나 만들어 드릴까요?
+The '^F80835Tikbalang Belt^000000' is already created.	'^F80835Tikbalang Belt^000000'은(는) 이미 만들어져 있습니다.
+Bring me 3 Tikbalang's Thick Spines and 5 Lesser Agimats to make a '^F80835Tikbalang Belt^000000' to help you easily capture Tikbalangs.	Tikbalang을 쉽게 잡을 수 있도록 도와주는 '^F80835Tikbalang Belt^000000'을(를) 만들려면 Tikbalang's Thick Spine 3개와 Lesser Agimat 5개를 가져오세요.
+He he... Now we can hold the '^7A96E0Pintados Festival^000000'.	헤헤... 이제 '^7A96E0Pintados Festival^000000'을(를) 열 수 있겠군요.
+He he... The fun '^7A96E0Pintados Festival^000000' is in full swing.	헤헤... 즐거운 '^7A96E0Pintados Festival^000000'이(가) 한창입니다.
+Today's the first day of the '^7A96E0Pintados Festival^000000'. The festival is held for 7 days, so have fun.	오늘은 '^7A96E0Pintados Festival^000000' 첫째 날이에요. 축제는 7일 동안 열리니 마음껏 즐기세요.
+Village tattooists draw tattoos only during the '^7A96E0Pintados Festival^000000'.	마을 문신사들은 '^7A96E0Pintados Festival^000000' 기간에만 문신을 그려 준답니다.
+Today's the third day of the '^7A96E0Pintados Festival^000000'.	오늘은 '^7A96E0Pintados Festival^000000' 사흘째예요.
+I'm so sad. Many adventurers helped to hold the '^7A96E0Pintados Festival^000000' and now only one day is left.	너무 슬퍼요. 많은 모험가님들이 '^7A96E0Pintados Festival^000000'을 열도록 도와주셨는데, 이제 딱 하루밖에 안 남았네요.
+Oh gosh! It's already the last day of the '^7A96E0Pintados Festival^000000'. Can't believe there won't be more festivities.	어머나! 벌써 '^7A96E0Pintados Festival^000000'의 마지막 날이에요. 더는 축제가 열리지 않는다니 믿기지 않아요.
+But '^FF8440Bongisungisu^000000' appeared out of nowhere and took the items away from me.	그런데 '^FF8440Bongisungisu^000000'가 어디선가 갑자기 나타나서 제 물건들을 빼앗아 갔어요.
+But I'm in deep trouble. The '^7A96E0Pintados Festival^000000' can't be held without those items. What should I do.	하지만 큰일이에요. 그 물건들이 없으면 '^7A96E0Pintados Festival^000000'을 열 수 없거든요. 어떻게 해야 할까요.
+Sigh... We are still short of materials to start the '^7A96E0Pintados Festival^000000'.	휴... '^7A96E0Pintados Festival^000000'을 시작하기에는 아직 재료가 부족해요.
+This holy task isn't done every day. Tattoos are drawn only during the '^7A96E0Pintados Festival^000000'.	이 신성한 일은 매일 하는 게 아니랍니다. 문신은 '^7A96E0Pintados Festival^000000' 기간에만 그려 드려요.
+The holy task of drawing Tattoos is only done during the '^7A96E0Pintados Festival^000000'. Sorry but looks like the festival is not on.	문신을 그리는 신성한 일은 '^7A96E0Pintados Festival^000000' 기간에만 합니다. 죄송하지만 지금은 축제 기간이 아닌 것 같네요.
+You've come right on time during the '^7A96E0Pintados Festival^000000'.	'^7A96E0Pintados Festival^000000' 기간에 딱 맞춰 오셨군요.
+There is no time like during the holy '^7A96E0Pintados Festival^000000' to draw Tattoos.	문신을 그리기에는 신성한 '^7A96E0Pintados Festival^000000' 기간만 한 때가 없답니다.
+They need pretty many quantity of the leaves so they want 26 sharp leaves from you. I know it's hard. Wish you good luck!	잎이 꽤 많이 필요해서 자네에게 날카로운 잎 26개를 부탁하더군. 힘든 일이란 건 알지만, 행운을 빌겠네!
+But as the Cat Merchant mentioned, we shouldn't rule out the possibility that he might be from a third party.	하지만 Cat Merchant가 말했듯이, 그가 제3자일 가능성도 배제해서는 안 되네.
+The delegation is in the room at the right on the second floor.	대표단은 2층 오른쪽 방에 있습니다.
+It's the room at the right on the second floor.	2층 오른쪽 방입니다.
+Because it is always better to strengthen amnity as a third party then taking sides in a conflict.	갈등 속에서 어느 한쪽 편을 드는 것보다 제3자로서 우호를 다지는 것이 언제나 더 낫기 때문입니다.
+I've been gathering exploit certifications of Sapha for a year now to meet Ahat.	Ahat을(를) 만나기 위해 1년째 Sapha의 공적 증명서를 모으고 있습니다.
+There is a risk of the item breaking during the third upgrade.	세 번째 제련 때는 아이템이 파괴될 위험이 있습니다.
+Well... it comes with the same risks as the ^990099Feral Boots^000000 of breaking at the third step of upgrade.	글쎄... ^990099Feral Boots^000000와 마찬가지로 세 번째 제련 단계에서 파괴될 위험이 있습니다.
+^8000801Golden Bell^000000 is an accessory. Brare spent 40 years making this! Or maybe 4 years! Oh well, come back when you need anything!	^800080Golden Bell^000000은 액세서리예요. Brare가 40년이나 걸려서 만들었답니다! 아니, 4년이던가! 뭐, 필요한 게 있으면 또 오세요!
+There are a lot of ores buried in that floor, so we've been producing several times the amount we did on the first floor.	저 층에는 광석이 많이 묻혀 있어서 1층에서 캐던 양의 몇 배를 생산하고 있습니다.
+No. Because there's a way to get to the second floor of the mine.	아니. 광산 2층으로 갈 수 있는 길이 있거든.
+The bandits are only on the first floor. We could sneak into the second floor and continue to mine.	산적들은 1층에만 있어. 우리는 2층으로 몰래 들어가서 계속 채굴할 수 있어.
+So I'm thinking we should sneak into the second floor and gather ores.	그래서 2층으로 몰래 들어가 광석을 모으는 게 좋겠다고 생각하고 있어.
+We know another passage leads to the second floor of the mine.	다른 통로가 광산 2층으로 이어진다는 건 알고 있습니다.
+Soon, I'm going to take a few miners who recovered enough to work on the second floor of the mine.	곧 충분히 회복되어 일할 수 있게 된 광부 몇 명을 데리고 광산 2층으로 갈 겁니다.
+They're on the first floor, so we're just going to block the elevator.	그들은 1층에 있으니 엘리베이터만 막으면 됩니다.
+I want 100 million Zeny in advance.	선금으로 1억 Zeny를 원합니다.
+Spotty tired itself out and fell asleep. Could you come back tomorrow after 4:00 a.m.? We'll have something to give you next time.	Spotty가 지쳐서 잠들었어요. 내일 새벽 4시 이후에 다시 와 주시겠어요? 다음에는 드릴 게 생길 거예요.
+Could you come back again? If you're not busy, you're welcome anytime after 4:00 a.m each day.	다시 와 주시겠어요? 바쁘지 않으시다면 매일 새벽 4시 이후에는 언제든 환영이에요.
+We should do this just once a day. They would know something is amiss if we get rid of too many of them at once. Please come back tomorrow after 4:00 a.m.	이 일은 하루에 한 번만 하는 게 좋겠습니다. 한꺼번에 너무 많이 없애면 뭔가 이상하다는 걸 눈치챌 테니까요. 내일 새벽 4시 이후에 다시 와 주세요.
+She was worried sick when I decided to leave for this continent a year ago.	일 년 전에 제가 이 대륙으로 떠나기로 했을 때 어머니는 걱정이 이만저만이 아니셨어요.
+Some Cacti don't like the pioneers, but, Leaf, remember they're also children of Mother Nature.	Cactus 중에는 개척민을 싫어하는 녀석들도 있지만, Leaf, 그들도 자연의 어머니가 낳은 자식들이라는 걸 기억해라.
+Mayor Costell's solution was to bury the first level and build a new village on top of it. And now what used to be the first floor is the basement. The second floor is actually the first.	Costell 시장이 내놓은 해결책은 1층을 묻어 버리고 그 위에 새 마을을 짓는 것이었지. 그래서 예전의 1층이 지금은 지하가 됐고, 2층이 사실상 1층이 된 거야.
+It's five million Zeny. How much money is that?	500만 Zeny야. 그게 얼마나 큰돈인지 알겠어?
+Pretty little ladies like you can have it at two hundred Zeny.	그대처럼 예쁜 아가씨라면 200 Zeny에 드리지요.
+I'll give you a special discount. This feather accessory here is just two million Zeny. This handkerchief here is - oh, wow! - just five million!	특별히 할인해 드리지요. 여기 이 깃털 액세서리는 겨우 200만 Zeny입니다. 이 손수건은 - 오, 세상에! - 단돈 500만 Zeny예요!
+Did you know most buildings on the first level of Rock Ridge have a gigantic signboard in front of them?	Rock Ridge 1층의 건물 대부분 앞에 거대한 간판이 서 있다는 걸 알고 계셨나요?
+It's an interesting phenomenon. I think the signboards are supposed to make the buildings look like they have two stories, at least on the front.	흥미로운 현상이에요. 적어도 건물 앞쪽에서는 2층짜리 건물처럼 보이게 하려고 간판을 세운 것 같아요.
+Actually, they used to be two stories before the basement was created. The owners must miss having two stories.	사실 지하가 생기기 전에는 원래 2층짜리였어요. 주인들이 2층이 있던 시절을 그리워하는 게 분명해요.
+The houses closer to the beach have always been prone to sinking, long before the first level was buried.	해변에 가까운 집들은 1층이 묻히기 훨씬 전부터 늘 땅이 가라앉기 쉬웠어요.
+My name is Theore, and I work for 'Bazett Teablack's Institute of Culture of the Other World.' 	제 이름은 Theore이고, 'Bazett Teablack's Institute of Culture of the Other World'에서 일하고 있습니다. 
+The unidentified creature runs at you with its teeth bared, but you dodge the attack while counting Zenies.	정체불명의 생물이 이빨을 드러내고 달려들지만, 당신은 Zeny를 세면서 공격을 피합니다.
+We are the legendary order of the Neighborhood Knights, founded just five minutes ago!	우리는 겨우 5분 전에 창설된 전설의 Neighborhood Knights 기사단이다!
+Keeping our culture and tradition is very important.	우리의 문화와 전통을 지키는 것은 매우 중요합니다.
+Especially this traditional wine, which has been made for four generations! But ^FF0000Ark^000000 is short of supply.	특히 4대째 만들어 온 이 전통주는요! 하지만 ^FF0000Ark^000000가 부족합니다.
+My family has been making Arks for four generations.	우리 집안은 4대째 Ark를 만들어 왔습니다.
+Good liquid needs fresh oil. I was able to make liquid for ten years and deliver it all on time.	좋은 액체를 만들려면 신선한 기름이 필요해요. 저는 10년 동안 액체를 만들어 제때 전부 납품할 수 있었습니다.
+Besides, the weird girl from ^3131FFthe second floor^000000 is crying all the time. Her cries drive me crazy.	게다가 ^3131FF2층^000000에 사는 이상한 여자애가 늘 울어대요. 그 울음소리 때문에 미치겠습니다.
+Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.	^006400Mercenary^000000와 함께 있는 모습을 보니 확실히 더 믿음이 가는군요.
+Now, are you feeling pretty familiar	자, 이제 좀 익숙해지셨나요?
+about the ^006400Quest Window^000000?	^006400Quest Window^000000에 대해서는요?
+Banana roll or stripe straw... anything.	바나나 롤이든 줄무늬 빨대든... 아무거나.
+Ok. Let's drive the Desert Wolves out of here.	좋아. 여기서 Desert Wolf들을 몰아내자.
+After hunting the 10 Desert Wolves come back again.	Desert Wolf를 10마리 사냥한 뒤에 다시 와.
+Um... You are not on the third step of the training?	음... 훈련 3단계를 하고 있는 게 아닌가요?
+When Orc Babies grow up they become strong Orc Warriors.	Orc Baby는 자라면 강한 Orc Warrior가 된답니다.
+When you were fighting Orc Babies, you probably have been attacked by them.	Orc Baby와 싸울 때 아마 공격을 받았을 겁니다.
+There are Orc Warriors, Orc Ladies and Orc Babies in Orc Village.	Orc Village에는 Orc Warrior, Orc Lady, Orc Baby가 있습니다.
+Exactly... now it's time to hunt Orc Ladies.	맞아요... 이제 Orc Lady를 사냥할 차례입니다.
+If you want to conquer Orc Village completely, you should kill them before they have more Orc Babies.	Orc Village를 완전히 정복하고 싶다면 Orc Baby가 더 늘어나기 전에 처치해야 합니다.
+Go and hunt 10 Orc Ladies.	가서 Orc Lady를 10마리 사냥하세요.
+One Eden Group Hat.	Eden Group Hat 1개.
+One Eden Group Uniform I.	Eden Group Uniform I 1개.
+One pair of Eden Group Boots I.	Eden Group Boots I 1켤레.
+One Eden Group Manteau.	Eden Group Manteau 1개.
+Greetings young adventurer! I represent the Midgardian Mercenary Mission.	안녕하세요, 젊은 모험가님! 저는 Midgardian Mercenary Mission을 대표하고 있습니다.
+Our organization is 10,000 strong! Now let me see if you are registered for this service.	저희 조직은 규모가 10,000명이나 됩니다! 이제 이 서비스에 등록되어 있는지 확인해 보겠습니다.
+If you're interested in my offer, get me the Jellopies I mentioned.	제 제안에 관심이 있으시다면 말씀드린 Jellopy를 가져다주세요.
+Hmm, look dude, I said 3 Jellopies for 1 Carrot... got it?	이봐, 내가 Jellopy 3개에 Carrot 1개라고 했잖아... 알겠어?
+So do you want to trade the 1st one in your inventory for ^00CC00%s Random Safe to 7 Certificates^000000?	그럼 인벤토리의 첫 번째 아이템을 ^00CC00%s Random Safe to 7 Certificates^000000(으)로 교환하시겠습니까?
+Ok, I can give you ^CC00001 Eden Merit Badge^000000 for ^0000CC5 of your Old Purple Boxes^000000. Do you want to?	좋아요, ^CC00001 Eden Merit Badge^000000를 ^0000CC5개의 Old Purple Box^000000와 바꿔 드릴 수 있습니다. 하시겠어요?
+Ok, I can give you ^ff0000%s Eden Merit Badge^000000 for ^00ff00%s^000000. Do you want to?	좋아요, ^ff0000%s Eden Merit Badge^000000를 ^00ff00%s^000000와(과) 바꿔 드릴 수 있습니다. 하시겠어요?
+You don't have enough 'Skel-Bones'... You can find it when you hunt Skeletons.	'Skel-Bones'가 부족해... Skeleton을 사냥하면 구할 수 있어.
+You can get Yoyo Tails from 'Yoyo's', Acorn from 'Coco's' and Raccoon Leaf from 'Smokies'.	Yoyo Tail은 'Yoyo'에게서, Acorn은 'Coco'에게서, Raccoon Leaf는 'Smokie'에게서 얻을 수 있어요.
+Martins can be found in the Mjolnir Dead Pit, but the second floor is dangerous, so be careful!	Martin은 Mjolnir Dead Pit에서 찾을 수 있지만, 2층은 위험하니 조심하게!
+Lots of missions such as a Monster Hunting, Delivery Goods, Finding People.	몬스터 사냥, 물건 배달, 사람 찾기 등 다양한 임무가 많습니다.
+If you are interested, please hunt 30 Mummies and bring 30 Rotten Bandages. You can find them in the Pyramid West of Morocc.	관심이 있다면 Mummy 30마리를 사냥해서 Rotten Bandage 30개를 가져다주세요. Morocc 서쪽의 Pyramid에서 찾을 수 있습니다.
+So, please help us, hunt 30 Hunter Flies. Then the flies can be reduced slowly.	그러니 저희를 도와 Hunter Fly 30마리를 사냥해 주세요. 그러면 파리를 서서히 줄일 수 있을 겁니다.
+You're not a mature enough adventurer. You should be at least base level 99 (job 70). So basically at least a third class.	아직 충분히 성숙한 모험가가 아니군. 최소한 베이스 레벨 99(잡 70)는 되어야 해. 그러니까 적어도 3차 직업은 되어야 한다는 말이지.
+You think you're a veteran just because you've become a third class...	3차 직업이 됐다고 해서 베테랑이라도 된 줄 아는군...
+Majoururos is not easy to hunt so be careful. The request is to clear ^FF000030 Majoruros^000000 in the underground cave second floor.	Majoruros는 사냥하기 쉽지 않으니 조심하세요. 의뢰 내용은 지하 동굴 2층의 ^FF0000Majoruros 30마리^000000를 처치하는 것입니다.
+You are a little bit too mature of an adventurer. You have no business with me. Just leave. My business is with new third class adventurers up to level 99 (job 70).	자네는 모험가로서 좀 너무 노련하군. 나와는 볼일이 없으니 그만 가게. 내 용건은 99레벨(잡 70)까지의 신규 3차 직업 모험가들에게 있네.
+I thought they are the same because they look the same. Is it only me? I can not distinguish. Hunt 30 of each Green, Orange and Blue ones just to be sure.	생김새가 똑같아서 같은 건 줄 알았어요. 저만 그런가요? 구분이 안 돼요. 확실히 하기 위해 Green, Orange, Blue를 각각 30마리씩 사냥해 주세요.
+Orange beard gluey mushroom...	주황 수염 끈적 버섯...
+Sanctuary in Rachel is prohibited to normal people from entering. You gotta know that.	Rachel의 Sanctuary는 일반인의 출입이 금지되어 있어. 알아 둬야 해.
+A sword woman who is stronger than any swordmen. Egnigem Cenia. That is her name. I am not sure if that is her or someone else.	어떤 검사보다도 강한 여검사. Egnigem Cenia. 그게 그녀의 이름이야. 그 사람이 그녀인지 다른 사람인지는 잘 모르겠어.
+I swear I'll give it back to you. Just for one minute. How about thirty seconds? Ten seconds, then?	꼭 돌려준다고 약속할게. 딱 1분만. 30초는 어때? 그럼 10초만!
+Back then, only a couple of monsters showed up once every decade or so.	그때는 10년에 한 번쯤 몬스터 몇 마리가 나타날 뿐이었지.
+Would you like to go to the first floor of the Amicitia General Lab?	Amicitia General Lab 1층으로 가시겠습니까?
+Yeah! If you call me and don't say anything for a minute, I'll go back into the bag.	응! 나를 불러 놓고 1분 동안 아무 말도 안 하면 가방 속으로 돌아갈 거야.
+But I learned this over the shoulder, and once I do it, my soul gets tired, so I can't give it indefinitely. Although it can take me half an hour to refresh myself.	하지만 어깨너머로 배운 거라서, 한 번 쓰면 영혼이 지쳐 버려서 무한정 줄 수는 없어. 기운을 되찾는 데 30분쯤 걸릴 수도 있지만.
+^0000cdIf your job level is 40 you can change your job to a secondary job^000000, but it is recommended that you change jobs when you reach level 50.	^0000cd잡 레벨이 40이 되면 2차 직업으로 전직할 수 있지만^000000, 50레벨이 되었을 때 전직하는 것을 권장합니다.
+Adoption requires a wedded couple's level to be 70 or higher and the child to be adopted is a Novice or a first class.	입양을 하려면 부부의 레벨이 70 이상이어야 하고, 입양될 아이는 Novice 또는 1차 직업이어야 합니다.
+To make a ^ff0000Shadow King's Armor, you'll need a Special Ninja Suit with a slot and 10 Dark Pieces^000000.	^ff0000Shadow King's Armor^000000를 만들려면 슬롯이 있는 Special Ninja Suit와 Dark Piece 10개가 필요합니다.
+For a ^ff0000Huuma Swirling Petal, you need one Huuma Calm Mind Shuriken and 100 Broken Shurikens^000000.	^ff0000Huuma Swirling Petal^000000을 만들려면 Huuma Calm Mind Shuriken 1개와 Broken Shuriken 100개가 필요합니다.
+Master.... don't you know that we can't install guardians during the War Of Emperium?!!	마스터님.... 공성전 중에는 가디언을 설치할 수 없다는 걸 모르십니까?!!
+Would you to go to our Treasure Room? Only you, the Guild Master, are allowed to enter this room.	저희 보물방으로 가시겠습니까? 길드 마스터이신 당신만 이 방에 들어갈 수 있습니다.
+player requires level %d of skill %s	레벨 %d의 스킬 %s이(가) 필요합니다
+I beat up ^3131FFwooden sticks	^3131FF나무 막대기를 두들기곤 했어요
+I would fight the ^3131FFmonkeys	^3131FF원숭이들과 싸웠을 거예요
+2. When you attack	2. 공격할 때
+4. What is the	4. 다음 중
+5. What is the maximum	5. 최대
+Would you please bring it back to me? ^3355FF'The roughest salt in	그걸 저에게 가져다주시겠어요? ^3355FF'세상에서
+the world'^000000.  It is an essential ingredient for pickling	가장 거친 소금'^000000이요.  절임에 꼭 필요한 재료랍니다
+I'm going to refine ^006400%s^8B4513 up to the +%s level^000000 with ^006400%s^000000.	^006400%s^8B4513을(를) +%s 단계까지^000000 ^006400%s^000000(으)로 제련해 드리겠습니다.
+^426F42I can't relax when a, shall	^426F42마음이 놓이질 않는군, 뭐랄까
+^426F42I didn't check the exact	^426F42정확한
+^3151FFYou examine the floor,	^3151FF바닥을 살펴보니,
+^3151FFYou cover the surface	^3151FF표면을 덮자
+^3355FFWith a mighty heave,	^3355FF힘껏 밀어 보지만,
+^3355FFIf only you had a Solid	^3355FFSolid
+^3355FFThis %s is far	^3355FF이 %s은(는) 훨씬
+was worried about that no one	아무도
+would be able to handle my ^ff0000Butcher^000000	내 ^ff0000Butcher^000000를 다루지 못할까 봐 걱정했지
+Ok, I can give you ^ff0000%s^000000 for ^0066CC5 of your Eden Merit Badge(s)^000000.	좋아요, ^ff0000%s^000000을(를) 드릴게요. 대신 ^0066CCEden Merit Badge 5개^000000가 필요해요.
+some of that legendary Comodo^FFFFFF ^000000 Cheese that ^3355FFToruna^000000 told me about.	전설의 Comodo^FFFFFF ^000000 Cheese 말이야, ^3355FFToruna^000000가 얘기해 준 그거.
+but I used to work at ^3131FFthe Ymir's Heart imitation research department	하지만 예전에는 ^3131FFYmir's Heart 모조품 연구 부서에서
+were introduced to ^3131FF2 Guardians.	^3131FF2기의 Guardian이 배치되었다.
+and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	길드 마스터는 ^006400Treasure Box^000000를 ^0000FF매일 자정^000000에 열 수 있습니다.
+This request is to clear ^0000FF30^000000 ^FF0000Carat^000000 inside of Glastheim castle's first floor.	이번 의뢰는 Glastheim 성 1층에 있는 ^0000FF30^000000마리의 ^FF0000Carat^000000을 처치하는 것입니다.
