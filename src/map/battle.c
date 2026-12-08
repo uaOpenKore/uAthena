@@ -1525,6 +1525,9 @@ static struct Damage battle_calc_weapon_attack(
 					else if (!sd)
 						skillratio += 100; //Max damage for non players.
 					break;
+				case NPC_VAMPIRE_GIFT:	// [npcmorroc] rA: +100% per level, levels 6-10 repeat 1-5
+					skillratio += ((skill_lv-1)%5+1)*100;
+					break;
 				case NPC_RANDOMATTACK:
 					skillratio += rnd()%150-50;
 					break;

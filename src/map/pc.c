@@ -6263,7 +6263,7 @@ int pc_dead(struct map_session_data *sd,struct block_list *src)
 		return 1;
 	}
 
-	if (sd->sc.count && sd->sc.data[SC_KAIZEL].timer != -1)
+	if (sd->sc.count && sd->sc.data[SC_KAIZEL].timer != -1 && sd->sc.data[SC_HELLPOWER].timer == -1)	// [npcmorroc] no Kaizel under Hell Power
 	{
 		j = sd->sc.data[SC_KAIZEL].val1; //Kaizel Lv.
 		pc_setstand(sd);

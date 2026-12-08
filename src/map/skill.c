@@ -450,6 +450,9 @@ const struct skill_name_db skill_names[] = {
  { NPC_WIDESIGHT, "NPC_WIDESIGHT", "Wide Sight" } ,
  { NPC_WIDESILENCE, "NPC_WIDESILENCE", "Wide Silence" } ,
  { NPC_WIDESOULDRAIN, "NPC_WIDESOULDRAIN", "Wide Soul Drain" } ,
+ { NPC_TALK, "NPC_TALK", "Talk" } ,
+ { NPC_HELLPOWER, "NPC_HELLPOWER", "Hell Power" } ,
+ { NPC_WIDEHELLDIGNITY, "NPC_WIDEHELLDIGNITY", "Hell Dignity" } ,
  { NPC_WIDESTONE, "NPC_WIDESTONE", "Wide Petrify" } ,
  { NPC_WIDESTUN, "NPC_WIDESTUN", "Wide Stun" } ,
  { NPC_WINDATTACK, "NPC_WINDATTACK", "Wind Attack" } ,
@@ -3237,6 +3240,22 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		}
 		break;
 
+	case NPC_VAMPIRE_GIFT:	// [npcmorroc] rA: weapon splash around the caster, which heals by the damage dealt
+		if (flag&1) {
+			int dmg = skill_attack(BF_WEAPON, src, src, bl, skillid, skilllv, tick, SD_ANIMATION);
+			if (dmg > 0) {
+				clif_skill_nodamage(src, src, AL_HEAL, dmg > SHRT_MAX ? SHRT_MAX : dmg, 1);
+				status_heal(src, dmg, 0, 0);
+			}
+		} else {
+			clif_skill_nodamage(src, src, skillid, skilllv, 1);
+			map_foreachinrange(skill_area_sub, src,
+				skill_get_splash(skillid, skilllv), BL_CHAR,
+				src, skillid, skilllv, tick, flag|BCT_ENEMY|1,
+				skill_castend_damage_id);
+		}
+		break;
+
 	//Splash attack skills.
 	case NPC_PULSESTRIKE:
 	case NPC_HELLJUDGEMENT:
@@ -3732,6 +3751,10 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		if (!status_isdead(bl))
 			break;
+		if (tsc && tsc->data[SC_HELLPOWER].timer != -1) {	// [npcmorroc] Hell Power: cannot be resurrected
+			if (sd) clif_skill_fail(sd,skillid,0,0);
+			break;
+		}
 		{	
 			int per = 0, sper = 0;
 			if (map[bl->m].flag.pvp && dstsd && dstsd->pvp_point < 0)
@@ -5086,6 +5109,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				case SC_CARTBOOST:   case SC_MELTDOWN:    case SC_SAFETYWALL:
 				case SC_SMA:         case SC_SPEEDUP0:    case SC_NOCHAT:
 				case SC_ANKLE:       case SC_SPIDERWEB:   case SC_JAILED:
+				case SC_HELLPOWER:	// [npcmorroc] rA NoDispell
 					continue;
 				}
 				if(i==SC_BERSERK) tsc->data[i].val2=0; //Mark a dispelled berserk to avoid setting hp to 100 by setting hp penalty to 0.
@@ -5995,8 +6019,31 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 	case NPC_WIDESTONE:
 	case NPC_WIDESTUN:
 	case NPC_SLOWCAST:
+	case NPC_WIDEHELLDIGNITY:	// [npcmorroc] Hell Power on every enemy around (rA)
 		if (flag&1)
 			sc_start(bl,type,100,skilllv,skill_get_time2(skillid,skilllv));
+		else {
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			map_foreachinrange(skill_area_sub, bl,
+				skill_get_splash(skillid, skilllv),BL_CHAR,
+				src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
+				skill_castend_nodamage_id);
+		}
+		break;
+	// [npcmorroc] rAthena NPC skills of Satan Morroc (src/map/skills/npc/*.cpp)
+	case NPC_VAMPIRE_GIFT:	// a self skill: the mob cast lands here, the hit itself is in skill_castend_damage_id (rA)
+		skill_castend_damage_id(src, src, skillid, skilllv, tick, flag);
+		break;
+	case NPC_TALK:	// the line itself is client side (rA mob chat); the cast only shows
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		break;
+	case NPC_HELLPOWER:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,SC_HELLPOWER,skilllv*20,skilllv,skill_get_time2(skillid,skilllv)));
+		break;
+	case NPC_WIDESOULDRAIN:	// every enemy around loses 20/40/60/80/100% SP
+		if (flag&1)
+			status_percent_damage(src,bl,0,((skilllv-1)%5+1)*20);
 		else {
 			clif_skill_nodamage(src,bl,skillid,skilllv,1);
 			map_foreachinrange(skill_area_sub, bl,
