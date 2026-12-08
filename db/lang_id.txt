@@ -127834,3 +127834,504 @@ Exchange a set of wings and ears for a hat	Tukar satu set sayap dan telinga deng
 Nothing needed	Tidak butuh apa-apa
 Change appearance	Ganti penampilan
 Exchange set	Tukar set
+The Weapon Shop is	Toko Senjata
+located in the center of	terletak di tengah
+Geffen Tower	Geffen Tower
+Hula Dance Stage ^3355FF(Dancer Job Change)^000000	Panggung Tari Hula ^3355FF(Tempat Ganti Job Dancer)^000000
+is located in the northern	terletak di bagian utara
+part of this town. It's where	kota ini. Di sinilah tempat kami mendapatkan semua bijih, meskipun monster sering mengganggu para penambang.
+we get all our ores, although monsters get in the miners' way.	kami mendapatkan semua bijih, meskipun monster sering menghalangi para penambang.
+annex of the Factory and	bangunan tambahan Pabrik dan
+is located in the southwest	terletak di barat daya
+sector of Einbroch.	Einbroch.
+Sage Castle (Sage Job Change Place)	Sage Castle (Tempat Change Job Sage)
+( Sage Job Change Place )	( Tempat Change Job Sage )
+knows you went there. It looks	tahu kamu pergi ke sana. Kelihatannya
+like a fair trade, doesn't it?	ini pertukaran yang adil, bukan?
+Did you really think I would	Apakah kamu benar-benar mengira aku akan
+sacred journey, offering	perjalanan suci, mempersembahkan
+prayer for the sake of the	doa demi
+[Maelin]	[Maelin]
+Oh my... You rolled a ^FF000%s^000000,	Wah... Kamu mendapat angka ^FF000%s^000000,
+Peco Peco prepared	Peco Peco menyiapkan
+^4d4dff(MATK)^000000 and your ^4D4DFFdefense against magic attack (MDEF)	^4d4dff(MATK)^000000 dan ^4D4DFFpertahanan terhadap serangan sihir (MDEF)
+Now, to see Basic Skill's	Sekarang, untuk melihat Basic Skill
+Do you wish to learn about a different subject?	Apakah kamu ingin mempelajari topik yang lain?
+for ^4d4dffdisplaying your feelings^000000 and	untuk ^4d4dffmenunjukkan perasaanmu^000000 dan
+However, in Ragnarok,	Namun, di Ragnarok,
+there is a requirement for using	ada syarat untuk menggunakan
+emoticons.	emoticon.
+You must be at least ^4d4dffbasic skill^000000	Kamu harus memiliki setidaknya ^4d4dffbasic skill^000000
+^4d4dfflevel 2 or above^000000 in order to use 	^4d4dfflevel 2 ke atas^000000 untuk menggunakan 
+emoticons	emoticon
+the honest expression of one's	ungkapan perasaan yang jujur
+feelings is essential for a	sangat penting dalam sebuah
+relationship.	hubungan.
+reduces the damage taken, it will	mengurangi damage yang diterima, kamu akan
+be much easier for you to battle	jauh lebih mudah bertarung
+against monsters.	melawan monster.
+beco\tmes different, affected by	menjadi berbeda, dipengaruhi oleh
+remaining HP amount of the	sisa jumlah HP
+monster.	monster.
+Birds of a Feather Flock Together: You can look at a person's friends as an indicator of their character.	Birds of a Feather Flock Together: Kamu bisa menilai watak seseorang dari teman-temannya.
+going through all the	sudah repot-repot mengantarkan semua
+trouble of delivering all	ini. Ini bukan
+of this. This isn't anything	hal yang sepele
+Job Change	Job Change
+Wouldn't it be	Bukankah lebih baik
+Is something the matter?	Ada apa?
+Ah, I see. Well,	Ah, begitu. Nah,
+Try it for	Cobalah selama
+yourself, okay?	diri sendiri, ya?
+Once you learn	Setelah kamu mempelajari
+ Archer Job Change Office  --->  	 Archer Job Change Office  --->  
+^3131Ffincreases Attack Speed	^3131Ffmeningkatkan Attack Speed
+organizations that are secretly active 	organisasi yang aktif secara rahasia 
+may have caused.. 	mungkin telah menyebabkan.. 
+I thought they were separate....	Kupikir mereka terpisah....
+most damage from a Wind	kerusakan terbesar dari senjata
+attribute weapon?	atribut Wind?
+Fire Property	Properti Fire
+Welcome to the Wizard Job Change Arena.	Selamat datang di Wizard Job Change Arena.
+you. Hurry up, get	kamu. Cepatlah, bersiap
+ready, then take	lalu ikuti
+the test.	ujiannya.
+Eh, nice meetin' you, I guess. I'm Markie, and I do work for the Rogue Guild, a philanthro-- *ahem* a ^800000feelanthropist^000000 group, as you can see. So what's your name?	Eh, senang bertemu denganmu, kurasa. Aku Markie, dan aku bekerja untuk Rogue Guild, kelompok filantro-- *ehem* ^800000feelantropis^000000, seperti yang kamu lihat. Jadi, siapa namamu?
+It's time	Sudah waktunya
+for me to make	bagiku untuk
+a speech~ *Ahem*	berpidato~ *Ehem*
+Application fee:	Application fee:
+after you apply.	setelah kamu mendaftar.
+Well then, would	Nah, apakah
+you like to apply	kamu mau mendaftar
+That's how you make it. If you think you have enough, gently pour the mixture into an empty bottle.	Begitulah cara membuatnya. Kalau menurutmu sudah cukup, tuangkan campurannya dengan perlahan ke dalam botol kosong.
+There you go,	Nah, sudah
+it's complete.	selesai.
+once you have spent	setelah kamu menghabiskan
+all of your extra	semua Skill Point tambahanmu,
+have learned all of	dan telah mempelajari semua
+Dancer Job Change.	Dancer Job Change.
+crystals grow for thousands	kristal tumbuh selama ribuan
+and thousand of years?	bahkan puluhan ribu tahun?
+Now, if something's been	Nah, kalau ada yang sudah
+enough money to become	punya cukup uang untuk menjadi
+wealthy and powerful some	kaya dan berkuasa suatu
+day. Don't you understand?	hari nanti. Apa kamu tidak mengerti?
+Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!	Cinta selalu menyenangkan! Bahkan di dunia yang suram ini, cinta mengelilingi kita dengan cahayanya yang hangat. Hargai orang yang istimewa bagimu, dan kembalilah untuk ramalan berikutnya! Treasure
+just head towards the	cukup menuju arah
+7 'o clock direction on	jam 7 di
+your Mini-Map, and look for	Mini-Map kamu, dan carilah
+You must not be from	Sepertinya kamu bukan orang
+around here. Ah, you're	sini. Ah, kamu
+careful about not getting a	hati-hati agar tidak terbakar
+sunborn or a tan, a little sun	matahari atau berkulit gelap, sedikit sinar matahari
+can be really good for you.	bisa sangat baik untukmu.
+beautiful clothing and	pakaian indah dan
+accessory shops. This	toko aksesori. Tempat
+place is heaven to a	ini adalah surga bagi
+are providing this quick and safe	menyediakan layanan transfer yang cepat dan aman
+transfer service for 500 zeny per	ini seharga 500 Zeny per
+person.	orang.
+than the real, honest	daripada yang asli, yang sungguhan
+to goodness thing?	benar-benar nyata?
+Though, you may have a point	Walau begitu, mungkin kamu ada benarnya
+Well I hope that cut down a bit on the monsters and here have these 2 Tokens.	Semoga itu bisa mengurangi sedikit monster, dan terimalah 2 Token ini.
+Well hello there.	Halo, selamat datang.
+Well this is what I need you to do, bring me 50 Decayed Nails - awile back Payon Cave used to be a safe place to go...But now things have gone out of controll and Zombies have invaded the first floor...	Begini yang kuminta darimu, bawakan aku 50 Decayed Nail - dulu Payon Cave adalah tempat yang aman untuk didatangi...Tapi sekarang semuanya sudah di luar kendali dan para Zombie sudah menyerbu lantai pertama...
+^993300- The Sign Reads -^000000	^993300- Tulisan di Papan Berbunyi -^000000
+The elderly version of the Willow	Versi tua dari Willow
+where there is desert. It has a	di mana ada gurun. Warnanya
+beautiful colour, but can be	indah, tapi bisa
+dangerous.	berbahaya.
+^009933Limit^000000, and then learn the ^009933Pushcart^000000	^009933Limit^000000, lalu pelajari ^009933Pushcart^000000
+^6B1312Road^000000, the Magma Dungeon. Nogg Road	^6B1312Road^000000, Magma Dungeon. Nogg Road
+about it, which scares me. It seems	tentang itu, dan itu membuatku takut. Sepertinya
+she's more than willing to	dia rela sekali
+sacrifice anything she owns for a	mengorbankan apa pun yang dia miliki demi
+ You need strength to study! Get stronger! Running is a start! 	 Kamu butuh tenaga untuk belajar! Jadilah lebih kuat! Berlari adalah awalnya! 
+inside the seal-like leather	di dalam pakaian kulit
+clothing.	yang mirip segel.
+It is rumored that the monster	Konon monster
+you can sense the Owl Duke's	kamu bisa merasakan kehadiran Owl Duke
+You gotta bring me your	Kamu harus membawakan aku
+Mercenary. Have you considered	Mercenary. Pernahkah kamu mempertimbangkan
+^0000FF[%s] costs	^0000FF[%s] harganya
+I can exchange your ^0000cd5 %s to 1 %s.	Aku bisa menukar ^0000cd5 %s kamu dengan 1 %s.
+It is also great to make charcoal. Charcoal made out of palm fruit is well known for long lasting and quality fire,	Ini juga sangat bagus untuk membuat Charcoal. Charcoal dari buah palem terkenal dengan apinya yang awet dan berkualitas,
+Where's that old man	Ke mana orang tua itu
+gone off to again?	pergi lagi?
+Have you seen my husband around?	Apakah kamu melihat suamiku?
+Is that mouth-watering	Apakah itu yang menggiurkan
+^006400Satay^000000 for me?	^006400Satay^000000 untukku?
+Yes, want a taste?	Iya, mau mencicipinya?
+[Krakatau Volcano]	[Krakatau Volcano]
+Crunch Toast? It looks	Crunch Toast? Kelihatannya
+Whisper: 'Will you marry me?'	Whisper: 'Maukah kamu menikah denganku?'
+original words	kata-kata asli
+for the song?	untuk lagu itu?
+Monster Research	Monster Research
+^0099FF10 Bloody Edges^000000. Find	^0099FF10 Bloody Edges^000000. Carilah
+those as quickly as you	semuanya secepat
+can and bring them to me.	mungkin dan bawa kepadaku.
+begin the doomed sword	memulai pedang terkutuk
+pentagram. Let me remind you	pentagram. Biar kuingatkan kamu
+which materials to get for me.	bahan apa yang harus kamu bawa untukku.
+baby brother doing? Well,	adik kecilku sedang apa? Yah,
+if he's fine, then make him	kalau dia baik-baik saja, suruh dia
+finish that pentagram. I don't want all my work to go to waste!	menyelesaikan pentagram itu. Aku tidak mau semua kerjaku sia-sia!
+^3355FFThe unactivated portions	^3355FFBagian pentagram yang belum aktif
+of the pentagram ignite,	menyala,
+and the entire pentagram	dan seluruh pentagram
+some text while a storage	beberapa teks, sementara sebuah
+compartment underneath	kompartemen penyimpanan di bawah
+the monitor slides open.^000000	monitor terbuka menggeser.^000000
+and what the heck	dan apa-apaan ini
+do you want? Oh...	kamu mau apa? Oh...
+Sent by Chilias, eh?	Dikirim oleh Chilias, ya?
+fearless adventurer, much	petualang pemberani, seperti
+like yourself. Yes, he	dirimu. Ya, dia
+traveled the world with his	berkelana keliling dunia bersama
+was too powerful and my	terlalu kuat dan
+grandfather was knocked out.	kakekku jatuh pingsan.
+When he came to, his friends	Saat dia sadar, teman-temannya
+time for sentiment. For	waktunya untuk bersentimental. Demi
+sake of my grandfather,	kakekku,
+I must seal the power of	aku harus menyegel kekuatan
+blood, but he's taken	darah, tapi dia sudah
+care of me ever since	merawatku sejak
+I lost my parents. Oh,	aku kehilangan orang tuaku. Oh,
+^3355FFThe secret entrance	^3355FFPintu masuk rahasia
+specially manufactured by	dibuat khusus oleh
+the Rekenber Corporation.^000000	Rekenber Corporation.^000000
+^3355FFThe following words	^3355FFKata-kata berikut
+are written at the	tertulis di
+bottom of the vase.^000000	dasar vas.^000000
+pickled orange.''	jeruk acar.''
+^3355FFYou found a box with	^3355FFKamu menemukan sebuah kotak dengan
+a button for each letter	tombol untuk setiap huruf
+of the alphabet on top of it.^000000	alfabet di atasnya.^000000
+^3355FFAs soon as you enter the	^3355FFBegitu kamu masuk,
+sound, and the box pops	terdengar bunyi, dan kotak itu terbuka
+the ones who can appreciate my line	hanya mereka yang bisa menghargai pekerjaanku
+of work are the only ones worth	yang layak diajak
+talking to.	bicara.
+it. If you would, I'd like you to bring me some food supplies	itu. Kalau kamu mau, tolong bawakan aku persediaan makanan
+that I can use to make lunches	yang bisa kupakai untuk membuat makan siang
+for my friends at the Factory.	bagi teman-temanku di Factory.
+soon. There are my friends	segera. Ada teman-temanku
+to worry about, as well as	yang harus kupikirkan, dan juga
+the sake of my business.	demi kelangsungan bisnisku.
+you would be fortunate	kamu akan beruntung
+enough to stand in the	jika bisa berdiri di
+of monster crying in the corner	monster yang menangis di sudut
+of this prison and make him	penjara ini dan membuatnya
+realize his true nature.	menyadari sifat aslinya.
+What is that	Apa maksudnya
+supposed to mean?	itu?
+Insult him.	Hina dia.
+Professional Cooking Kit that	Professional Cooking Kit yang
+disappearance is related to Sir	hilangnya berhubungan dengan Sir
+Charles's change in mood?	perubahan suasana hati Charles?
+I mean, Sir Charles seems	Maksudku, Sir Charles tampaknya
+important ingredient, and that	bahan yang penting, dan bahwa
+it was possible to make things	ada kemungkinan membuat makanan
+like Fried Monkey Tails delicious. But I can't believe that nonsense!	seperti Fried Monkey Tails jadi lezat. Tapi aku tidak percaya omong kosong itu!
+my business secret with you, you know?	rahasia bisnisku denganmu, tahu?
+Phew...it's done. Well, it was not that difficult to make, but...	Fiuh...selesai. Yah, membuatnya tidak terlalu sulit, tapi...
+Giggle giggle, what is important is that	Hihihi, yang penting adalah
+I can help you to safely hide from your enemies.	Aku bisa membantumu bersembunyi dengan aman dari musuh-musuhmu.
+Bring me ^FF00001 Black Dyestuffs^000000,	Bawakan aku ^FF00001 Black Dyestuff^000000,
+^FF0000100 Slick Paper^000000, ^FF000099 Sticky Mucus^000000,	^FF0000100 Slick Paper^000000, ^FF000099 Sticky Mucus^000000,
+and ^FF0000100,000 zeny^000000.	dan ^FF0000100,000 Zeny^000000.
+Great, you have brought everything	Bagus, kamu sudah membawa semuanya
+to make ^FF0000Feather Beret^000000!	untuk membuat ^FF0000Feather Beret^000000!
+If you do not do what I just said,	Kalau kamu tidak melakukan apa yang baru saja kukatakan,
+^FF0000this hat creation could result in failure!	^FF0000pembuatan topi ini bisa gagal!
+you will lose all the materials,	kamu akan kehilangan semua bahannya,
+and I am not going to take the responsibility for your mistake!^000000	dan aku tidak akan bertanggung jawab atas kesalahanmu!^000000
+The essential of Feather Beret is	Inti dari Feather Beret adalah
+so disappointed, and try again!	jangan terlalu kecewa, dan coba lagi!
+There is no impossibility in the world, so you can do it!	Tidak ada yang mustahil di dunia ini, jadi kamu pasti bisa!
+Now, brace yourself up!	Nah, semangatlah!
+^FF0000Yellow, Green, and Red colors^000000.	^FF0000warna Kuning, Hijau, dan Merah^000000.
+Eh? You don't have the materials	Eh? Kamu belum membawa bahannya
+with you yet?	sekarang?
+To make Drifter, I will need	Untuk membuat Drifter, aku akan membutuhkan
+Come back to me once you have	Kembalilah padaku setelah kamu punya
+everything ready.	semuanya siap.
+If you don't want it anymore,	Kalau kamu sudah tidak menginginkannya,
+Even if I made you the	Meskipun aku membuatkanmu
+Ahh, here's the completed	Ahh, ini dia Drifter
+Drifter for you.	Drifter untukmu.
+'Crimson Bolt'!? I will not fix	'Crimson Bolt'!? Aku tidak akan memperbaiki
+your Butcher for you if you don't	Butcher milikmu kalau kamu tidak
+^3355FFYou give Errende the letter	^3355FFKamu memberikan surat itu kepada Errende
+[Man in Hiding]	[Pria Bersembunyi]
+Change the rudder forward to the	Change the rudder forward to the
+Guardian Stones that have	Guardian Stone yang sudah
+been destroyed can be revived	hancur bisa dihidupkan kembali
+after a certain time, but one of^FFFFFF ^000000 the guild members must give	setelah waktu tertentu, tapi salah satu^FFFFFF ^000000 anggota Guild harus memberikan
+to see the results of this	untuk melihat hasil dari
+investment by tomorrow.	investasi ini besok.
+Investing in our stronghold's	Berinvestasi di benteng kita
+Now if you'll just	Nah, sekarang kalau kamu bisa
+hand over the Book	menyerahkan Book
+of Forbidden Mystery...	of Forbidden Mystery...
+You don't have enough ^00CC00Eden Merit Badges^000000. Let's start over!	Kamu tidak punya cukup ^00CC00Eden Merit Badge^000000. Ayo kita mulai dari awal!
+Do you want to?	Apakah kamu mau?
+I understand, let's see if you'd like something different!	Aku mengerti, mari kita lihat apakah kamu ingin sesuatu yang berbeda!
+according to the ^FF00003 Centrifuge	sesuai dengan ^FF00003 Centrifuge
+Wavelength Theory^000000. Now,	Wavelength Theory^000000. Nah,
+Time to stop Satan Morroc's	Saatnya menghentikan Satan Morroc
+^3355FFBetween the crystals,000000	^3355FFDi antara kristal,000000
+amount of Shrimp to	sejumlah Shrimp untuk
+more Lemons	Lemon lagi
+again, do you?	lagi, ya?
+Give me Lemons, old man!	Berikan aku Lemon, Pak Tua!
+Some of that legendary	Sedikit dari yang legendaris itu
+^3355FFComodo Cheese^000000 that I heard	^3355FFComodo Cheese^000000 yang kudengar
+about from ^3355FFToruna^000000. Sure, it	dari ^3355FFToruna^000000. Pasti ada
+here in Comodo, right? I'm	di sini di Comodo, kan? Aku
+I could have delivered that	Aku bisa saja mengantarkan itu
+Koserahserah personally,	Koserahserah secara langsung,
+but I can't shirk my duties as	tapi aku tidak bisa lalai dari tugasku sebagai
+barbeque without Comodo's	barbeque tanpa Comodo
+strange is this rumor I've	anehnya rumor yang kudengar
+been hearing about. Now, are^FFFFFF ^000000 you familiar with Comodo Cheese?	ini. Nah, apakah kamu tahu tentang Comodo Cheese?^FFFFFF ^000000
+It's this urban legend	Ini adalah legenda urban
+that you can only find in Comodo. Now, not too many people believe	yang hanya bisa ditemukan di Comodo. Nah, tidak banyak orang yang percaya
+Comodo as unique. What's	Comodo sebagai tempat yang unik. Betapa
+delicious it is. All other	lezatnya itu. Semua makanan lain
+foods can never match the	tidak akan pernah bisa menandingi
+quality of Comodo Cheese~	kualitas Comodo Cheese~
+It's more than just a form	Ini lebih dari sekadar bentuk
+of entertainment. It's art,	hiburan. Ini adalah seni,
+it's seduction, it's battle,	ini rayuan, ini pertempuran,
+really careful. When you go in, don't forget to use this poison somewhere the Lord Bai Long	sangat hati-hati. Saat kamu masuk, jangan lupa pakai racun ini di tempat yang tidak terlihat oleh Lord Bai Long
+can ingest it.	bisa menelannya.
+Leave now,	Pergilah sekarang,
+gunpowder to be	bubuk mesiu yang harus
+found during the	ditemukan selama
+inspection process!	proses pemeriksaan!
+sacrifice. Needless to say, there	pengorbanan. Tak perlu dikatakan, ada kemungkinan mantra ini
+is a chance that this spell may	gagal. Aku juga harus punya
+fail. I must also have	ilmu sihir semacam ini
+this kind of sorcery in the	sejak awal karena
+first place because of the	risikonya besar...
+risks involved...	jiwaku demi kesempatan ini.
+GRRRRRRRRR!	Wah. Aku belajar lagu itu
+Oh, my. I learned the song	waktu masih kecil dari
+when I was a young boy from	ayahku. Tapi, versimu sepertinya mengungkap kutukan rahasia
+my father. However, your version seems to reveal the secret curse	Imbullea di Mount Mjolnir
+Imbullea in Mount Mjolnir	terjadi setelah percobaan pengusiran kutukan Jormungand.
+happened after the attempted exorcism of the Jormungand curse.	Tolong beri tahu aku kalau kamu
+Please tell me if you	rasa mereka akan membuat
+their move so soon. Hmm...	gerakan mereka secepat itu. Hmm...
+Give me a moment to think.	Beri aku waktu sebentar untuk berpikir.
+person who used it was an	orang yang memakainya adalah seorang
+assassin from outside of the	assassin dari luar
+Rune-Midgarts Kingdom. Yes,	Kerajaan Rune-Midgarts. Ya,
+her help...We Utans do not want	bantuannya...Kami para Utan tidak mau
+to help evil people.	membantu orang jahat.
+Hmmmm....	Hmmmm....
+this ship also factors when	kapal ini juga berpengaruh saat
+attempting to plow through the	mencoba menerjang
+raging waves.	ombak yang mengamuk.
+performance, with the instrument	pertunjukan, dengan alat musik
+from Whale Island, at the Imperial	dari Whale Island, di Istana
+Palace. Eh? You must have quite the talent!	Kekaisaran. Eh? Kamu pasti sangat berbakat!
+talking at the next table	berbicara di meja sebelah
+ranking official, but we	pejabat tinggi, tapi kami
+were too preoccupied	terlalu sibuk
+with other matters. In fact,	dengan urusan lain. Sebenarnya,
+^3355FFNiren quietly nodded	^3355FFNiren mengangguk pelan
+her head, and then	kepalanya, lalu
+resumed talking.^000000	melanjutkan bicara.^000000
+You're not as strong	Kamu tidak sekuat
+as you were earlier.	tadi.
+You'd better train first	Sebaiknya kamu berlatih dulu
+You? Well, don't take	Kamu? Yah, jangan
+this the wrong way, but	hal ini dengan cara yang salah, tapi
+all your curves? Wrong	semua lekukan tubuhmu? Salah
+lost. Oh, and the bond	hilang. Oh, dan surat utangnya
+of debt is inside... Mm...	ada di dalam... Mm...
+Ugh, it's really soaked...	Ugh, ini basah sekali...
+need to mess around	perlu main-main
+with it any longer.	dengannya lebih lama lagi.
+Don't you dare lay	Jangan berani-berani menaruh
+doesn't sound crazy to	kedengarannya tidak gila bagimu,
+you, does it?	kan?
+Aren't you the least	Bukankah kamu yang paling tidak
+Tell me, what were	Katakan padaku, apa yang
+you planning to do with	kamu rencanakan dengan
+I'm going to sell it.	Aku akan menjualnya.
+renown jewelers while	para perhiasan terkenal selagi
+you were looking for the	kamu mencari
+dimaond. Why don't you ask	dimaond. Kenapa tidak kamu tanya
+time so that he'll know to	waktu supaya dia tahu
+expect your arrival, okay?	kapan kamu akan datang, oke?
+Why don't you visit my	Kenapa tidak kamu kunjungi
+ask you if you'd give me	memintamu untuk memberiku
+some medicine. You see--	obat. Begini--
+Perfect! All the more	Sempurna! Apalagi
+is he? If he's still drinking	dia? Kalau dia masih minum
+the next time I see him,	saat aku bertemu dengannya lagi,
+I'm gonna clobber that guy!	Aku mau menghajar orang itu!
+know that's not really	tahu bahwa itu sebenarnya bukan
+the case here, is it?	masalahnya di sini, kan?
+They must've been using	Pasti mereka menggunakan
+Huh? Z Gang? Treasure?	Hah? Z Gang? Treasure?
+Treasure hunter...?	Treasure hunter...?
+take it. I have no use	ambil saja. Aku tidak butuh
+for it, anyway.	benda itu, kok.
+''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
+^0000FF1 Alcohol^000000, we should	^0000FF1 Alcohol^000000, kita seharusnya
+be totally good to	bisa dengan mudah
+make a Counteragent.	membuat Counteragent.
+^3355FFAn issue of the female	^3355FFSatu edisi majalah hiburan
+entertainment magazine,	wanita,
+''Magnum Break'' catches	''Magnum Break'' menarik
+This box is no longer	Kotak ini sekarang sudah tidak
+useful to you now, but	berguna lagi bagimu, tetapi
+once upon a time, its	dahulu kala, kotak ini
+I know that the	Aku tahu bahwa
+opulence of Uptown	kemewahan Uptown
+seems rather attractive,	tampak cukup menarik,
+to read? Alright, I owe him a	untuk dibaca? Baiklah, aku berutang satu dua
+favor or two, so I oughta...	budi padanya, jadi sebaiknya aku...
+What is he talking about?!	Dia bicara apa sih?!
+too long ago. It's been a	terlalu lama. Sudah
+long time since we hung	sudah lama kita tidak nongkrong
+out and he probably hates	bareng dan dia mungkin membenciku
+and fire and water and stuff	dan api dan air dan semacamnya
+like that? Here I thought it	begitu? Kukira maksudnya, entahlah, bangunan
+meant, I dunno, buildings	maksudnya, entahlah, bangunan
+I'm Sueii Slierre,	Aku Sueii Slierre,
+the personal secretary	sekretaris pribadi
+for the chairman of the	ketua dewan
+I'm the personal	Aku sekretaris
+secretary to the	pribadi
+president of the	presiden
+playing into the enemy's	masuk ke dalam perangkap musuh
+hands this whole time.	selama ini.
+I've... I've got to know	Aku... Aku harus tahu
+even more intel, sticking	lebih banyak informasi lagi, tinggal
+around even longer makes	lebih lama justru membuat
+it easier for us to get caught.	kita lebih mudah tertangkap.
+for us! Alright, let me tell you about your first real job. As	untuk kita! Baiklah, akan kuceritakan pekerjaan nyata pertamamu. Seperti
+always: ^FF0000keep it on the down-low^000000.	biasa: ^FF0000rahasiakan ini^000000.
+the domestic ones, and meet	yang dalam negeri, dan temui
+a man named ^FF0000Lyozien^000000 inside.	seorang pria bernama ^FF0000Lyozien^000000 di dalam.
+to me for another job, okay?	kepadaku untuk pekerjaan lain, ya?
+Talk to ^FF0000Lyozien^000000, our	Bicaralah dengan ^FF0000Lyozien^000000, rekan kita
+and let him know I'm having	dan beri tahu dia bahwa aku
+trouble getting past this	kesulitan melewati ini
+guard. Otherwise, I might	penjaga. Kalau tidak, aku mungkin
+able to get my prescription	bisa mendapatkan resepku
+Red Plant Stem Powder,	Red Plant Stem Powder,
+On the very top paper, a period and a title saying 'Report of the **th Research'	Di kertas paling atas, tertulis titik dan judul 'Laporan Penelitian ke-**'
+were written.	ditulis.
+Good, I must take this with me.	Bagus, aku harus membawa ini.
+^3355FFWhat's this strange	^3355FFPerasaan ngeri apa ini?
+feeling of dread?	perasaan ngeri ini?
+This peculiar chill...	Hawa dingin yang aneh ini...
+was speaking to Thierry	berbicara dengan Thierry
+a little while ago. You	beberapa saat yang lalu. Kamu
+carefully listen to what	dengarkan baik-baik apa yang
+Rapier! Look, it's got	Rapier! Lihat, ini punya
+you be headed to the	kamu menuju ke
+shrine already?	kuil sekarang?
+I'm leaving, I'm leaving!	Aku pergi, aku pergi!
+Jellopy anywhere! I meant,	Jellopy di mana pun! Maksudku,
+thoughts, it might not be	pikiran, mungkin tidak
+the best idea to work for me.	ide terbaik untuk bekerja untukku.
+I mean, I believe in following	Maksudku, aku percaya pada
+whole time?! This is	selama ini?! Ini
+complete lunacy!	benar-benar gila!
+about, you crazy wench?	bicarakan, dasar perempuan gila?
+Ymir's Heart inside	Ymir's Heart di dalam
+the village, either...	desa juga...
+Why don't you just--	Kenapa kamu tidak langsung saja--
+glorious mansion. I've got	rumah megah. Aku punya
+a lot of work to do, so don't	banyak pekerjaan, jadi jangan
+don't distract me, please.	ganggu aku, ya.
+you know man named	kamu kenal pria bernama
+Phobe by any chance?	Phobe, mungkin?
+I heard that he used	Aku dengar dia pernah
+feel? Do you think	rasakan? Menurutmu
+that she'll be happy	apakah dia akan senang
+hearing about this?	mendengar hal ini?
+to go back home just	pulang ke rumah saja
+fine, and let Mister Vincent	saja, dan beri tahu Tuan Vincent
+know that I'm not sorry	bahwa aku tidak menyesal
+know her. You were her	kenal dia. Kamu dulu
+boyfriend, weren't you?	pacarnya, bukan?
+What would she be trying	Apa yang coba dia lakukan
+business! As her father, I have	urusanku! Sebagai ayahnya, aku punya
+the legal right to wring his	hak hukum untuk mencekik
+little neck! At least, I should...	lehernya yang kecil itu! Setidaknya, aku harus...
+happened to her? I get	terjadi padanya? Aku merasa
+the feeling that she	bahwa dia
+caved in to despair.	menyerah pada keputusasaan.
+benefit. We'd kill three birds	keuntungan. Sekali tepuk, tiga lalat kena!
+with one stone! What do you say?	Sekali tepuk, tiga lalat kena! Bagaimana menurutmu?
+Aww, how disappointing.	Aww, kecewa sekali.
+here after you make more	di sini setelah kamu punya lebih banyak
+space available in your	ruang kosong di
+Inventory. Hurry back, and	Inventory kamu. Cepatlah kembali, dan
+I'm sorry, but we're not	Maaf, tapi kita belum
+quite finished with our	selesai dengan
+discussion. Why don't you	pembicaraan kita. Bagaimana kalau kamu
+Volcano near Veins. There	Volcano dekat Veins. Di sana
+be better if we sugar	lebih baik kalau kita memolesnya
+coated it a little bit.	sedikit agar lebih manis.
+She might not be too	Dia mungkin tidak terlalu
+located across from here,	berada di seberang sini,
+but she's always very busy...	tapi dia selalu sangat sibuk...
+There's actually	Sebenarnya ada
+Let's receive an	Mari kita menghadap
+audience with the	paus,
+pope, shall we?	bagaimana?
+in the Dancer Job Change	di Dancer Job Change
+frightened whenever she	ketakutan setiap kali dia
+sees the soldiers in town.	melihat para prajurit di kota.
+I promise to tell my dad	Aku berjanji akan memberi tahu ayahku
+a dragon, you know that? I'll	naga, tahu tidak? Asal kamu tahu,
+have you know that the Rachel	Rachel Army adalah pelanggan tetap~
+Army's a regular customer~	Rachel Army adalah pelanggan tetap~
+for Ms. Ivory were actually	untuk Nona Ivory sebenarnya
+camel feed. I need to have...	pakan unta. Aku harus punya...
+^3355FFSilly camel.^000000	^3355FFUnta bodoh.^000000
+^3355FFOne particular piece	^3355FFSehelai kertas
+of paper catches your	menarik perhatianmu. Kamu
+attention. You pick it	mengambilnya
+they're pretty important.	sepertinya cukup penting.
+Maybe even ^FF0000urgent^000000.	Mungkin bahkan ^FF0000mendesak^000000.
+the temperature. It's	suhunya. Seharusnya
+supposed to go up.	suhunya naik.
+maybe the pryometer	mungkin pryometer-nya
+All these pipes with molten	Semua pipa dengan batuan cair
+rock flowing through them...	yang mengalir di dalamnya...
+I guess their heat is what	Kurasa panasnya itulah yang
+It costs 1,000 zeny to cover	Biayanya 1,000 Zeny untuk menutupi
+her medical expenses and	biaya pengobatannya dan
+food for just one day.	makanan untuk satu hari saja.
+It probably will	Mungkin
+be a good idea to	ada baiknya
+check that machine	memeriksa mesin itu
+etiquette whatsoever. Clearly,	sopan santun sama sekali. Jelas,
+he is a fool and a coward, but now I see that he is sincere.	dia orang bodoh dan pengecut, tapi sekarang aku tahu bahwa dia tulus.
+It might not be possible	Mungkin tidak mungkin
+Tracking Satan Morroc is not or major concern anymore. Our expedition was formed in such hase that so may things can cause problems in this group.	Melacak Satan Morroc bukan lagi perhatian utama kita. Ekspedisi kita dibentuk dengan sangat tergesa-gesa sehingga banyak hal bisa menimbulkan masalah dalam kelompok ini.
+party wishes to steal the	Party ingin mencuri
+Rune Stones from the Airships.	Rune Stone dari Airship.
+Have you noticed the	Apakah kamu sudah memperhatikan
+If it was a color as 	Kalau warnanya sejelas 
+obvious as that,	itu,
+there is no way I wouldn't remember!	tidak mungkin aku tidak ingat!
+Keeping our culture and tradition is very important.	Keeping our culture and tradition is very important.
+player requires level %d of skill %s	pemain membutuhkan level %d dari skill %s
+my soul for the opportunity.	jiwaku demi kesempatan itu.
+^3355FFAs you approached, this	^3355FFSaat kamu mendekat, ini
+let out a deep breath in a vain	menghela napas panjang, sia-sia
+attempt to relieve his tension.^000000	mencoba meredakan ketegangannya.^000000
