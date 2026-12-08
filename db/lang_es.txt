@@ -1325,12 +1325,12 @@ Vote check run again.	Verificación de votos ejecutada de nuevo.
 Hello! Don't forget to make	¡Hola! No olvide hacer
 your voice be heard and make	que su voz sea escuchada y
 sure you vote in the elections	asegúrese de votar en las elecciones
-the Dungeon Teleport Service!	¡el Servicio de Teleport a Calabozos!
+the Dungeon Teleport Service!	¡el Servicio de Teletransporte a Calabozos!
 As you may be aware, we	Como quizá sepa, estamos
 are holding an election to	realizando una elección para el
 Service. How may I help you?	Servicio. ¿En qué puedo ayudarle?
 planning to provide a new	planea ofrecer un nuevo
-Dungeon Teleport Service to	Servicio de Teleport a Calabozos para
+Dungeon Teleport Service to	Servicio de Teletransporte a Calabozos para
 its customers, a service not	sus clientes, un servicio que la
 already provided by the Kafra	Corporación Kafra aún no
 Corporation. However...	ofrece. Sin embargo...
@@ -1340,7 +1340,7 @@ actually also had plans to	también tenía planes de
 provide a similar service.	ofrecer un servicio similar.
 Because of technological	Debido a limitaciones tecnológicas,
 can be chosen as the provider	solo una puede ser elegida como proveedora
-of this Dungeon Teleport Service.	de este Servicio de Teleport a Calabozos.
+of this Dungeon Teleport Service.	de este Servicio de Teletransporte a Calabozos.
 Hence, we will let the customers	Por eso, dejaremos que los clientes
 decide through these elections.	decidan mediante estas elecciones.
 Multiple elections will be	Se realizarán varias elecciones
@@ -1354,10 +1354,10 @@ details, please visit our	de elegibilidad de votantes, visite nuestra
 headquarters in the city of	sede en la ciudad de
 Schwarzwald Republic.	la República de Schwarzwald.
 been planning to provide a	planeando ofrecer un
-Teleport Service to dungeons.	Servicio de Teleport a calabozos.
+Teleport Service to dungeons.	Servicio de Teletransporte a calabozos.
 But due to technological	Pero debido a limitaciones tecnológicas,
 can serve as provider for this	solo una puede ser el proveedor de este
-Dungeon Teleport Service at a	Servicio de Teleport a Calabozos en un
+Dungeon Teleport Service at a	Servicio de Teletransporte a Calabozos en un
 time. There, both companies have	momento dado. Por ello, ambas compañías han
 agreed to hold special elections	acordado realizar elecciones especiales
 Each company has its own	Cada compañía tiene sus propias
@@ -1393,7 +1393,7 @@ elections. Who would you like	elecciones. ¿Por quién le gustaría
 to vote for?	votar?
 It appears that you qualify	Parece que usted califica
 to vote for the Dungeon	para votar en las elecciones del
-Teleport Service elections.	Servicio de Teleport del calabozo.
+Teleport Service elections.	Servicio de Teletransporte del calabozo.
 Who would you like to vote for	¿Por quién le gustaría votar?
 Kafra Corp.	Kafra Corp.
 Thank you for voting for us.	Gracias por votar por nosotros.
@@ -1412,12 +1412,12 @@ much for your input, and	su opinión, y
 we hope that we meet your	esperamos satisfacer sus
 adventuring needs and	necesidades de aventura y
 standards of excellence.	sus estándares de excelencia.
-Dungeon Teleport Service is	El Servicio de Teleport del calabozo
+Dungeon Teleport Service is	El Servicio de Teletransporte del calabozo
 unavailable during elections	no está disponible durante las elecciones
 and will be reactivated after the	y se reactivará después de que se
 election results are announced.	anuncien los resultados de la elección.
 Corp. does not currently offer	Corp. no ofrece actualmente
-the Dungeon Teleport Service	el Servicio de Teleport del calabozo
+the Dungeon Teleport Service	el Servicio de Teletransporte del calabozo
 due to the results of the last	debido a los resultados de la última
 election. Please vote for us	elección. Vote por nosotros
 next time, alright? Good day~	la próxima vez, ¿sí? Buen día~
@@ -4325,7 +4325,7 @@ The Kafra services are	Los servicios Kafra son
 Please, take heed!	¡Por favor, presta atención!
 If you move to a town	Si te mudas a una ciudad
 ^4d4dffYou will be unable to return to the Training Grounds ever again^000000.	^4d4dffNunca más podrás volver al Campo de Entrenamiento^000000.
-Teleport Service	Servicio de Teleport
+Teleport Service	Servicio de Teletransporte
 About Kafra services	Acerca de los servicios Kafra
 I see, you must want to teleport to a town in Rune-Midgard imediately. First, let me briefly inform you about the different towns and cities in Ragnarok.	Ya veo, quieres teletransportarte de inmediato a una ciudad de Rune-Midgard. Primero, permíteme informarte brevemente sobre las diferentes ciudades de Ragnarok.
 Prontera is the capital of the Rune-Midgards kingdom, and its satellite, Izlude, is closeby.	Prontera es la capital del reino de Rune-Midgard, y su satélite, Izlude, está muy cerca.
@@ -4377,9 +4377,9 @@ to use the Storage.	para usar el almacén.
 There are 3 different item sections of the Storage into which items are organized: Consumable, Equipment and Etc.	El almacén tiene 3 secciones de objetos en las que se organizan: Consumibles, Equipo y Otros.
 There are a maximum of 300 Inventory Slots in Kafra Storage, meaning you can have up to 300 different kinds of items in Storage.	Hay un máximo de 300 ranuras de inventario en el almacén Kafra, lo que significa que puedes tener hasta 300 tipos diferentes de objetos guardados.
 Remember though, that in the case of Equipment, each item takes up one Inventory Slot. The maximum number of items that can be placed in Kafra Storage is 30,000.	Pero recuerda que, en el caso del equipo, cada objeto ocupa una ranura de inventario. La cantidad máxima de objetos que se pueden guardar en el almacén Kafra es 30,000.
-provides our valued customers with a convenient Teleport Service which greatly cuts down on your	ofrece a nuestros valiosos clientes un práctico Servicio de Teleport que reduce enormemente tu
+provides our valued customers with a convenient Teleport Service which greatly cuts down on your	ofrece a nuestros valiosos clientes un práctico Servicio de Teletransporte que reduce enormemente tu
 traveling time.	tiempo de viaje.
-Our Teleport Service is safe and comfortable, and will allow you to fully explore the various lands of the Rune-Midgard continent.	Nuestro Servicio de Teleport es seguro y cómodo, y te permitirá explorar a fondo las diversas tierras del continente de Rune-Midgard.
+Our Teleport Service is safe and comfortable, and will allow you to fully explore the various lands of the Rune-Midgard continent.	Nuestro Servicio de Teletransporte es seguro y cómodo, y te permitirá explorar a fondo las diversas tierras del continente de Rune-Midgard.
 We thank our valued customers for their great support and continue to provide them with the best	Agradecemos a nuestros valiosos clientes por su gran apoyo y seguiremos brindándoles lo mejor
 of service.	en servicio.
 provides a Cart Rental Service to Merchants, as well as Blacksmiths and Alchemists.	ofrece un Servicio de alquiler de carros a los Merchant, así como a los Blacksmith y Alchemist.
@@ -6378,7 +6378,7 @@ satellite city of Prontera.	ciudad satélite de Prontera.
 Currently, we offer a Teleport	Actualmente ofrecemos un Servicio de Teleport
 Service to Izlude for 600 zeny.	a Izlude por 600 Zeny.
 Use	Use
-for this Teleport Service.	para este Servicio de Teleport.
+for this Teleport Service.	para este Servicio de Teletransporte.
 Um, is there	Eh, ¿hay
 some special reason	alguna razón especial
 as to why you're here?	por la que estás aquí?
@@ -55944,7 +55944,7 @@ You should sail in the right	Debes navegar en la dirección
 [Father Bamph]	[Padre Bamph]
 ^3355FFYou tried using oridecon,	^3355FFIntentaste usar Oridecon,
 [Tutorial Instructor]	[Instructor del Tutorial]
-Teleport Service. Please	Servicio de Teleport. Por favor,
+Teleport Service. Please	Servicio de Teletransporte. Por favor,
 choose a destination	elija un destino
 within the stronghold.^000000	dentro de la fortaleza.^000000
 ^3355FFYou tried using emveretarcon	^3355FFIntentaste usar Emveretarcon
@@ -56250,7 +56250,7 @@ As you command, Master.	Como ordene, Maestro.
 [Pura]	[Pura]
 Take the request.	Aceptar la solicitud.
 [ Chunghae ]	[ Chunghae ]
-Teleport Service. Would	Servicio de Teleport. ¿Desea
+Teleport Service. Would	Servicio de Teletransporte. ¿Desea
 [Zid]	[Zid]
 [Investigator]	[Investigador]
 [Chief Officer]	[Oficial Jefe]
@@ -87659,7 +87659,7 @@ you and have a nice day~	y que tengas un buen día~
 Therefore, elections will	Por lo tanto, se realizarán elecciones
 be held to determine which	para determinar qué
 company will provide this	empresa proporcionará este
-Dungeon Teleport Service.	Servicio de Teleport a los Calabozos.
+Dungeon Teleport Service.	Servicio de Teletransporte a los Calabozos.
 Please check the eligibility	Por favor revisa los requisitos
 requirements before voting.	de elegibilidad antes de votar.
 We'd like to inform	Queremos informarte
