@@ -1,2 +1,4 @@
 // Internal default is limited to 128 lines.  If you need more, you will need to modify the MOTD_LINE_SIZE definition in pc.c
 Welcome to BornRok! Visit our Forums!
+NPC dialogs speak: English, Ukrainian, Russian, Spanish, Portuguese (Brazil), Italian, Japanese, Korean, Chinese (Taiwan).
+Choose your language at the Sorceress (new_zone01 63,114 or Prontera 139,173). Other than English, Ukrainian and Russian: BornRok client only.
