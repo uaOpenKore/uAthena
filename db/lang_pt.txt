@@ -126630,3 +126630,1414 @@ There is little switch over here	Há um pequeno interruptor aqui
 Would you like to pull the switch down?	Gostaria de puxar o interruptor?
 [Kafra Service]	[Serviço Kafra]
 I am here to serve only ^5533FF%s^000000 members. Please use different Kafra Service. Thank you.	Estou aqui para atender somente os membros de ^5533FF%s^000000. Por favor, use outro Serviço Kafra. Obrigada.
+Invisible: Off	Invisible: Off
+Invisible: On	Invisible: On
+Monster database reloaded.	Monster database reloaded.
+Disguise applied.	Disguise applied.
+Monster/NPC name/ID hasn't been found.	Monster/NPC name/ID hasn't been found.
+Guardian Angel, can you hear my voice? ^^;	Guardian Angel, você consegue ouvir a minha voz? ^^;
+@mobinfo/@monsterinfo/@mi [Mob ID|Part of monster name] - Shows Monster Info (rates, stats, drops, MVP stuff)	@mobinfo/@monsterinfo/@mi [Mob ID|Part of monster name] - Monster Info (rates, stats, drops, MVP stuff)
+@mobsearch [Mob ID|Monster Name] - Shows the location of a certain mob on the current map.	@mobsearch [Mob ID|Monster Name] - Monster: mostra a localização de um certo mob no mapa atual.
+@disguise <monster_name_or_monster_ID> - Change your appearence to other players to a mob.	@disguise <monster_name_or_monster_ID> - Change sua aparência para outros jogadores para a de um mob.
+Please, enter a Monster/NPC name/id (usage: @disguise <monster_name_or_monster_ID>).	Monster/NPC: informe um nome/ID (uso: @disguise <monster_name_or_monster_ID>).
+Please, enter a Monster/NPC name/id (usage: @disguiseall <monster_name_or_monster_ID>).	Monster/NPC: informe um nome/ID (uso: @disguiseall <monster_name_or_monster_ID>).
+Please, enter a Monster/NPC name/id and a player name (usage: @chardisguise <monster_name_or_monster_ID> <char name>).	Monster/NPC: informe um nome/ID e o nome de um jogador (uso: @chardisguise <monster_name_or_monster_ID> <char name>).
+Position: 1-Top 2-Middle 3-Bottom 4-Weapon 5-Shield	Posição: 1-Topo 2-Meio 3-Baixo 4-Arma 5-Shield
+Please, enter a Monster/ID (usage: @mobinfo <monster_name_or_monster_ID>).	Monster/ID: informe um nome/ID (uso: @mobinfo <monster_name_or_monster_ID>).
+MVP Monster: '%s'/'%s'/'%s' (%d)	MVP Monster: '%s'/'%s'/'%s' (%d)
+Monster: '%s'/'%s'/'%s' (%d)	Monster: '%s'/'%s'/'%s' (%d)
+Teleport to Prontera costs ^FF00002,000 Zeny^000000.	Teleport para Prontera custa ^FF00002.000 Zeny^000000.
+You need the Novice's Basic Skill Level 6.	Você precisa da Basic Skill nível 6 de Novice.
+Remember to continue using Kafra services such as Storage and Teleport, to earn more special reserve points.	Lembre-se de continuar usando os serviços Kafra, como Storage e Teleport, para ganhar mais pontos de reserva especiais.
+I'm sorry, but you need the Novice's Basic Skill Level 6 to use the Storage Service.	Sinto muito, mas você precisa da Basic Skill nível 6 de Novice para usar o Serviço de Armazém.
+I am in charge of the Service Guides from the Al De Baran Garrison. Let me guide you	Sou responsável pelos Guias de Serviço da Garrison de Al De Baran. Deixe-me guiar você
+Hula Dance Stage ^3355FF(Dancer Job Change)^000000	Palco da Dança Hula ^3355FF(Dancer Change)^000000
+Kafra Co. Western Branch	Kafra Co. Branch Ocidental
+^3131FFHunter Job Change Place^000000	^3131FFLocal de Hunter Change^000000
+Monster Race Arena	Monster Race Arena
+I also like playing Monster Race games. It is pretty fun, you know?	Eu também gosto de jogar Monster Race. É bem divertido, sabe?
+Sage Castle (Sage Job Change Place)	Sage Castle (Local de mudança de classe de Sage)
+Monster Museum	Monster Museum
+( Sage Job Change Place )	( Local de mudança de classe de Sage )
+^3355FF+^000000 -> Monster Museum	^3355FF+^000000 -> Monster Museum
+The Prontera Sanctuary	The Prontera Sanctuary
+them to make Apple Juice.	eles para fazer Apple Juice.
+Make Apple Juice	Fazer Apple Juice
+[Ice Cream Maker]	[Vendedor de Ice Cream]
+Fresh Ice Cream made with snow from Lutie!	Ice Cream fresquinho feito com a neve de Lutie!
+Just remember, ^FF0000you won't be able to use the Quiver when your carried weight is 90% of your maximum weight limit^000000.	Só lembre-se: ^FF0000você não poderá usar o Quiver quando o peso carregado for 90% do seu limite máximo de peso^000000.
+Orange, please.	Orange, por favor.
+Change Hair Style	Mudar Estilo de Cabelo
+Peco Peco prepared	Peco Peco preparou
+^0000FF100 Zeny^000000 Ice Cream,	Ice Cream de ^0000FF100 Zeny^000000,
+Ice Cream!	Ice Cream!
+Gimme Ice Cream!	Me dá Ice Cream!
+Here you go  %s  Ice Cream for you.	Aqui está  %s  Ice Cream para você.
+so the total weight of the Arrows and Quiver is less than carrying the Arrows alone.	então o peso total das Arrows e do Quiver é menor do que carregar apenas as Arrows.
+It's a miracle of science! One that you can experience for yourself if you bring me at least 500 Arrows and 500 Zeny for each Quiver.	É um milagre da ciência! Um que você pode experimentar pessoalmente se me trouxer pelo menos 500 Arrows e 500 Zeny para cada Quiver.
+I'm Bullet-tooth Tony!	Eu sou o Bullet-tooth Tony!
+I, Bullet-tooth Tony,	Eu, Bullet-tooth Tony,
+I am called Bullet-tooth Tony.	Me chamam de Bullet-tooth Tony.
+^6A6A6A*Sigh...*	^6A6A6A*Suspiro...*
+Increase Basic Skill with it.	Aumente o Basic Skill com isso.
+Now, to see Basic Skill's	Agora, para ver o Basic Skill
+Oh, do you? you're as smart as much	Ah, é mesmo? Você é tão esperto quanto
+as you are cute!	é fofo!
+I, Pitch am very impressed with	Eu, Pitch, estou muito impressionado com
+The 2nd course is for Monster hunting,	O 2º curso é de caça a Monster,
+Basic info on Monster Hunting	Informações básicas sobre caça a Monster
+Change	Change
+Change the subject.	Change the subject.
+Right, you said that you wanna be a Mage? Alright then, please sign the Mage Application.	Certo, você disse que quer ser um Mage? Muito bem, então assine o Application de Mage.
+Payon Solution.	Payon Solution.
+Solvent: Payon Solution.	Solvente: Payon Solution.
+Yellow Gemstone.	Yellow Gemstone.
+Blue Gemstone.	Blue Gemstone.
+Birds of a Feather Flock Together: You can look at a person's friends as an indicator of their character.	Farinha do mesmo saco, Feather: você pode olhar para os amigos de uma pessoa como indicador do caráter dela.
+Wow! You met the Kafra babe in Prontera?! Lucky you~ ...Receipt?	Uau! Você encontrou a Kafra gatinha em Prontera?! Que sorte a sua~ ...Receipt?
+The dyemaker in Morroc. Not bad. Receipt?	O tintureiro de Morroc. Nada mal. Receipt?
+Currently, we offer a Teleport	No momento, oferecemos um Teleport
+Please take care. They should know that you've met me by the time you arrive at the Prontera Sanctuary.	Tome cuidado. Eles já devem saber que você me encontrou quando você chegar ao Prontera Sanctuary.
+Oh...? You must be the one who aspires to become an Acolyte. I've already received news from the Sanctuary that you might be coming.	Ah...? Você deve ser quem aspira a se tornar um Acolyte. Já recebi notícias do Sanctuary de que você poderia vir.
+I believe you've been told much about Acolytes from Friar Mareusis. Plus, there's plenty of helpful people in the Prontera Sanctuary.	Acredito que você já ouviu muito sobre os Acolytes do Friar Mareusis. Além disso, há muita gente prestativa no Prontera Sanctuary.
+Well, I'll send the message telling them that you've come to visit me. So, you may now return to the Prontera Sanctuary.	Bem, vou enviar a mensagem dizendo que você veio me visitar. Então, você já pode voltar ao Prontera Sanctuary.
+Why don't you go back to the Prontera Sanctuary and check again?	Por que você não volta ao Prontera Sanctuary e verifica de novo?
+Have you come into the Deep here for training? Or are you just a Wanderer?	Você veio até o Deep para treinar? Ou é apenas um Wanderer?
+I will send a carrier pigeon to the Prontera Sanctuary. When you return, the Priest there should already have received my message.	Vou enviar um pombo-correio ao Prontera Sanctuary. Quando você voltar, o Priest de lá já deve ter recebido minha mensagem.
+I will send a message to the Sanctuary confirming that you, %s visited me and completed your penance.	Vou enviar uma mensagem ao Sanctuary confirmando que você, %s, me visitou e cumpriu a sua penitência.
+Please return to the Prontera Sanctuary and speak to the Priest in charge.	Por favor, volte ao Prontera Sanctuary e fale com o Sacerdote responsável.
+Perhaps you should return to the Prontera Sanctuary and check the destination for your penance trial once again.	Talvez você deva voltar ao Prontera Sanctuary e verificar mais uma vez o destino da sua provação de penitência.
+Have you any more business with me?! You don't! Go back to the Sanctuary now!	Você tem mais algum assunto comigo?! Não tem! Volte para o Sanctuary agora mesmo!
+Okay. I'll send a message to the Sanctuary that you, %s, came to visit me.	Certo. Vou enviar uma mensagem ao Sanctuary dizendo que você, %s, veio me visitar.
+Job Change	Job Change
+...Scribble... Scribble...	...Rabisca... Rabisca...
+normal water and turns it into Holy Water. This is an important skill, but not considered one of the essentials that all Acolytes	água comum e a transforma em Holy Water. Essa é uma habilidade importante, mas não é considerada uma das essenciais que todos os Acolytes
+I'll change your Save Point so that you will respawn in the convent. Once you've learned Level 3 Heal, you can use a Butterfly Wing to return here.	Vou mudar o seu ponto de retorno para que você renasça no convento. Depois que aprender Level 3 Heal, você poderá usar uma Butterfly Wing para voltar aqui.
+to learn Level 3 Heal?	para aprender Level 3 Heal?
+Skill Window, you'll see that you can also learn ^3131FFDemon Bane^000000 and ^3131FFAngelus^000000, depending on your level of Divine Protection.	janela de habilidades, você verá que também pode aprender ^3131FFDemon Bane^000000 e ^3131FFAngelus^000000, dependendo do seu nível de Divine Protection.
+for Divine Protection.	de Divine Protection.
+be sent to the Prontera Sanctuary!	seja enviado ao Prontera Sanctuary!
+Oh! If you go back to the Prontera Sanctuary, I believe you can learn a secret skill. It couldn't hurt to stop by and check.	Oh! Se você voltar ao Prontera Sanctuary, acho que poderá aprender uma habilidade secreta. Não custa nada passar por lá e conferir.
+ Archer Job Change Office  --->  	 Archer Job Change Office  --->  
+Although the Alchemists have been using Alchemy to summon the Flora again to keep the field running, it's causing a strain on their resources.	Embora os Alchemists venham usando Alchemy para invocar a Flora de novo e manter o campo funcionando, isso está sobrecarregando os recursos deles.
+Owl's Eye, now you oughta be	Owl's Eye, agora você já deve estar
+^3131Ffincreases Attack Speed	^3131Ffaumenta a Velocidade de Ataque
+I haven't talked	Eu não conversava
+like this in so long.	assim há tanto tempo.
+I'm so tired, I think	Estou tão cansado que acho
+the Mage Job Change Place.	o local de mudança de classe de Mage.
+^5D478BOne Handed Sword Mastery^000000 and	^5D478BOne Handed Sword Mastery^000000 e
+^5D478BTwo Handed Sword Mastery^000000. Both	^5D478BTwo Handed Sword Mastery^000000. Ambas
+One Handed Sword Mastery	One Handed Sword Mastery
+increases the damage of Daggers and One Handed Swords while Two Handed Sword Mastery increases the damage of Two Handed Swords.	aumenta o dano de Daggers e Espadas de Uma Mão, enquanto Two Handed Sword Mastery aumenta o dano de Espadas de Duas Mãos.
+Ah, from the way you handle your Sword, I see that you have mastered a Sword Mastery. I'm thoroughly impressed.	Ah, pelo jeito como você maneja sua Sword, vejo que dominou a Sword Mastery. Estou muito impressionado.
+training for the Endure	treinamento para o Endure
+its looks like you haven't learned the Increase HP Recovery Skill at all...!	parece que você não aprendeu a habilidade Increase HP Recovery de jeito nenhum...!
+Suicide...?	Suicide...?
+Fill out Application.	Preencher Application.
+Alberta - Hammer	Alberta - Hammer
+Al De Baran - Hammer	Al De Baran - Hammer
+Receipt? I, uh, have it somewhere.	Receipt? Eu, é... tenho isso em algum lugar.
+We would like to inform that the Hunter Job Change Location	Informamos que o local de mudança de classe de Hunter Job Change Location
+You will find the new Job Change Location at ^ff0000 Hugel 208 222 ^000000.	Você encontrará o novo local de mudança de classe em ^ff0000 Hugel 208 222 ^000000.
+^3355FFThe Escape Warp Portal	^3355FFO Escape Warp Portal
+the Sanctuary.	o Sanctuary.
+Please make yourself at home. On Earth, nowhere is safer than this Sanctuary.	Fique à vontade. Em toda a Terra, nenhum lugar é mais seguro do que este Sanctuary.
+to Prontera Sanctuary?	para o Prontera Sanctuary?
+Please make yourself at home. Nowhere on Earth is safer than the Prontera Sanctuary.	Fique à vontade. Nenhum lugar na Terra é mais seguro do que o Prontera Sanctuary.
+I see. Well, feel free to relax and make yourself at home. Nowhere on earth is safer than the Prontera Sanctuary.	Entendo. Bem, fique à vontade e relaxe. Nenhum lugar na Terra é mais seguro do que o Prontera Sanctuary.
+Make yourself at home. I insist that you recover and take a rest in this Sanctuary. May God bless you...	Fique à vontade. Faço questão de que você se recupere e descanse neste Sanctuary. Que Deus o abençoe...
+Welcome to the Wizard Job Change Arena.	Bem-vindo à Arena de mudança de classe de Wizard.
+First of all, Grimtooth is ...A skill specifically for the Katar. Therefore, it doesn't require any skills related to Dagger weapons.	Antes de tudo, Grimtooth é... uma habilidade específica para a Katar. Portanto, não exige nenhuma habilidade relacionada a armas do tipo Dagger.
+Revenge...!	Revenge...!
+Revenge...?	Revenge...?
+a Counteragent?	um Counteragent?
+a Mixture?	uma Mixture?
+Go ask for help from Professor Lucius. He's in the Monster Museum.	Peça ajuda ao Professor Lucius. Ele está no Monster Museum.
+^CCCCCC- Middle Finger -^000000'	^CCCCCC- Middle Finger -^000000'
+Application fee:	Application fee:
+Rogue Job Change	Rogue Job Change
+If you know any exceptional Merchants, by all means, please refer them to us. Those types of people tend to have a talent for Alchemy and experimentation~	Se você conhecer Mercadores excepcionais, por favor, indique-os para nós. Esse tipo de pessoa costuma ter talento para Alchemy e para experimentos~
+in Alchemy! Now get out of here!	em Alchemy! Agora saia daqui!
+learn Alchemy?	aprender Alchemy?
+wishes to learn Alchemy.	deseja aprender Alchemy.
+I shall plant all of my knowledge of Alchemy directly into your mind...	Vou plantar todo o meu conhecimento de Alchemy diretamente na sua mente...
+Reading science journals and performing experiments. That's what Alchemy is all about. Now, let me get back to work!	Ler revistas científicas e fazer experimentos. É disso que Alchemy se trata. Agora, deixe-me voltar ao trabalho!
+in learning Alchemy?	em aprender Alchemy?
+After being traveling as a Merchant for a long time, you must have developed some scientific curiosity. If you'd like to learn Alchemy, why don't you try joining the Alchemist Union?	Depois de viajar por tanto tempo como Mercador, você deve ter desenvolvido alguma curiosidade científica. Se quiser aprender Alchemy, por que não tenta entrar para a Alchemist Union?
+the basics of Alchemy.	o básico de Alchemy.
+If you can't focus, you'll be confused later when you look at Alchemy charts. My test will judge your ability to do just that.	Se você não conseguir se concentrar, ficará confuso depois ao olhar os gráficos de Alchemy. Meu teste vai avaliar justamente essa sua capacidade.
+There, you'll need to talk to ^551A8BBain^000000 and ^551A8BBajin^000000. Those two are doing Alchemy research with the Sages	Lá, você precisará falar com ^551A8BBain^000000 e ^551A8BBajin^000000. Esses dois estão fazendo pesquisas de Alchemy com os Sábios
+their Alchemy research?	suas pesquisas de Alchemy?
+For your next test, go look for Gabriel Valentine in the Prontera Sanctuary. Well then, I'll see you around.	Para o seu próximo teste, procure Gabriel Valentine no Sanctuary de Prontera. Bem, até a próxima.
+2. If your INT is 30, including INT bonuses from quipment, at level 55, how much HP does Level 5 Heal recover?	2. Se a sua INT for 30, incluindo os bônus de INT dos equipamentos, no nível 55, quanto de HP o Level 5 Heal recupera?
+3. With Level 7 Divine Protection, by how much is your defense against the Undead increased?	3. Com Divine Protection nível 7, quanto aumenta a sua defesa contra os Mortos-Vivos?
+If you seek consultation, go to the Sanctuary in Prontera. This place is for Monks, not for you.	Se você procura aconselhamento, vá ao Sanctuary em Prontera. Este lugar é para Monks, não para você.
+If you seek consultation, go to the Sanctuary in Prontera.	Se você procura aconselhamento, vá ao Sanctuary em Prontera.
+Go to the Job Change Area	Vá até a Área de Job Change
+Dancer Job Change.	Job Change de Dancer.
+ Western Branch	 Western Branch
+that you should always prethink	que você deve sempre pensar antes
+your own actions.	em suas próprias ações.
+I guess it's time for my story...	Acho que chegou a hora da minha história...
+that you will take an	que você participará ativamente de
+active part in bringing	levar
+the light of knowledge	a luz do conhecimento a
+more heroes who are	mais heróis que estejam
+willing to walk the line	dispostos a trilhar a linha
+between order and lawlessness.	entre a ordem e a anarquia.
+[Monster Scholar Vuicokk]	[Monster Scholar Vuicokk]
+remember to train hard to acquire	lembre-se de treinar muito para conseguir
+it!	isso!
+We Merchants can	Nós, Merchants, podemos
+Also, when you mouse over equipment in the Item Window or Vending Window, the name of the item will be followed by the number of its Slots in brackets.	Além disso, quando você passa o mouse sobre um equipamento na Janela de Itens ou na Vending Window, o nome do item será seguido pelo número de Slots entre colchetes.
+About Alchemy in Payon	Sobre a Alchemy em Payon
+Definition of Alchemy	Definição de Alchemy
+Most people don't know that there was an oriental form of Alchemy that developed in Payon.	Poucas pessoas sabem que existiu uma forma oriental de Alchemy que se desenvolveu em Payon.
+These Payon Alchemists were able to create Gold out of different materials. However, Payon Alchemy never advanced as much as the Alchemy in Al De Baran.	Esses Alchemists de Payon eram capazes de criar ouro a partir de diferentes materiais. No entanto, a Alchemy de Payon nunca avançou tanto quanto a Alchemy de Al De Baran.
+Materials for Alchemy in Payon were scarse and interest in that field eventually waned. Now, you can only study Alchemy here in Al De Baran.	Os materiais para a Alchemy em Payon eram escassos e o interesse nessa área acabou diminuindo. Agora, você só pode estudar Alchemy aqui em Al De Baran.
+Still, I can't help but wonder what secrets were lost after the Payon art of Alchemy disappeared from the face of the Earth...	Ainda assim, não consigo deixar de me perguntar quais segredos foram perdidos depois que a arte da Alchemy de Payon desapareceu da face da Terra...
+Sell Kafra Pass	Vender Kafra Pass
+You have 1 Kafra Pass.	Você tem 1 Kafra Pass.
+I was a member of the Kafra Garrison before joining the Kafra Service Team. My specialty was ^990000Magnum Break^000000, so if you know what's good for you, don't mess with me.	Eu era membro da Kafra Garrison antes de entrar para a Equipe do Serviço Kafra. Minha especialidade era ^990000Magnum Break^000000, então, se você sabe o que é bom para você, não mexa comigo.
+Homeland of Alchemy,Aldebaran!	Terra natal da Alchemy, Aldebaran!
+The Key is the Intensiveness of Ancient Alchemy,	A chave é a intensidade da Alchemy antiga,
+Please Do not Scribble or Damage on the Interior.	Por favor, não faça Scribble nem danifique o interior.
+provided here in the Comodo	fornecidos aqui em Comodo
+manager of the Comodo	gerente de Comodo
+humans. But they made too	humanos. Mas eles fizeram barulho demais
+much noise while they were	enquanto
+digging and awoke Ungoliant.	cavavam e acordaram Ungoliant.
+pretty foul and things	bem podre e as coisas
+are only going to get	só vão ficar
+worse. How can we	piores. Como podemos
+^CC6600Royal Jelly^000000!	^CC6600Royal Jelly^000000!
+Nothing can compare to the luscious flavor of Royal Jelly. And I think it's even better for you than ordinary Honey!	Nada se compara ao sabor delicioso de Royal Jelly. E acho que faz até mais bem à saúde do que o Mel comum!
+I went down to the Prontera Sanctuary, and I could have sworn	Fui até o Prontera Sanctuary e poderia jurar
+Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!	O amor é sempre divertido! Mesmo neste mundo sombrio, o amor nos envolve com seu brilho acolhedor. Valorize aquela pessoa especial para você e volte para uma nova leitura! Treasure
+Recent Monster News.	Notícias recentes sobre Monster.
+Well, the Juno Monster Musuem is now open to the public. They have a fascinating exhibit and various monsters are now on display!	Pois bem, o Juno Monster Musuem agora está aberto ao público. Eles têm uma exposição fascinante e vários Monster estão em exibição!
+The Monster Races	The Monster Races
+the Monster Race Arena,	a Monster Race Arena,
+Don't you think Binoculars	Você não acha que Binoculars
+'Sweet Memory of Marriage'!!	'Sweet Memory of Marriage'!!
+'Sweet Memory of Marriage' is 50,000 zeny. But don't seem to have enough money with you right now. Maybe you and your partner could help each other to buy the Sweet Memory of Marriage?	'Sweet Memory of Marriage' custa 50.000 Zeny. Mas parece que você não tem dinheiro suficiente agora. Talvez você e seu parceiro possam se ajudar para comprar Sweet Memory of Marriage?
+drinking this since it's very strong. The Black Russian Double is rumored to be the favorite drink of the Russian mafia.	beber isto, pois é muito forte. Dizem que The Black Russian Double é a bebida favorita da máfia russa.
+really headed for	estão mesmo
+Cloud 9, aren't they?	nas nuvens, não é?
+Girl, you look like	Garota, você parece
+Alcohol certainly is the	Alcohol com certeza é o
+and for all intents	e para todos os efeitos,
+and purposes, is	e para todos os fins, é
+soundly asleep.^000000	dormindo profundamente.^000000
+actual Gladius, does it	Gladius de verdade, será que
+over there. Would you	ali. Gostaria que
+like me to tell you?	eu lhe contasse?
+No, thank's.	Não, obrigado.
+to the Observation Tower. We are	à Observation Tower. Estamos
+tourism office, the Observation	escritório de turismo, a Observation
+are providing this quick and safe	oferecendo este serviço de transporte rápido e seguro
+transfer service for 500 zeny per	por 500 Zeny por
+person.	pessoa.
+kimchi(spicy pickled cabbage)... mmm.. Chocolate kimchi is my	kimchi (repolho em conserva apimentado)... hmm.. O kimchi de Chocolate é o meu
+The Lord of Death always sees everything...	O Lord of Death sempre vê tudo...
+I am a scholar in the Monster Research organization of the Rune Midgarts Kingdom. Do you have any questions about monsters?	Sou um estudioso da organização de Pesquisa de Monstros do Reino de Rune Midgarts. Você tem alguma dúvida sobre monstros?
+ the Monster Research	 a Pesquisa de Monster
+I mean, nobody!	Quero dizer, ninguém!
+Did you ask how we go about	Você perguntou como é
+our training? Well, the Archers of Payon don't have much time to just play around with their Bows.	o nosso treinamento? Bem, os Archers de Payon não têm muito tempo para ficar brincando com seus Bows.
+I guess we go out and	Acho que saímos e
+engage in actual fighting.	entramos em combates de verdade.
+So we just carry out Bows wherever we go, and spend all day looking for monsters to kill. Oh, and after we find some monsters, we	Então levamos nossos Bows aonde quer que vamos e passamos o dia todo procurando monstros para matar. Ah, e depois que encontramos alguns monstros, nós
+kill them of course. That almost goes without saying.	os matamos, é claro. Isso nem precisa dizer.
+An Archer depends	Um Archer depende
+of his Bow!	do seu Bow!
+Bows constructed in Payon	Os Bows fabricados em Payon
+are the greatest on this continent! They are light and stout, made out of high quality tree Trunks from Payon Forest!	são os melhores deste continente! São leves e resistentes, feitos de troncos de alta qualidade da Floresta de Payon!
+The quality of the wood often determines the quality of the Bow. My lil' sweety was made out of a walnut tree, and is strong enough to bear thousands of pounds	A qualidade da madeira muitas vezes determina a qualidade do Bow. Minha queridinha foi feita de nogueira e é forte o bastante para suportar milhares de quilos
+of force.	de força.
+It's a pity because the tree monsters used to be beautiful, majestic trees. But then it's okay if we kill them, so that we can make Bows out of their wood.	É uma pena, porque os monstros-árvore costumavam ser árvores lindas e majestosas. Mas tudo bem se os matarmos, assim podemos fazer Bows com a madeira deles.
+And then we use these Bows to kill even more tree monsters... And then make more wood! Mwahahahaha! It's an endless cycle!	E depois usamos esses Bows para matar ainda mais monstros-árvore... E aí fazemos mais madeira! Mwahahahaha! É um ciclo sem fim!
+Monsters are everywhere,	Há monstros por toda parte,
+why the Archer Village	por que será que a Archer Village
+was built where it is?	foi construída onde está?
+To the West, near Archer Village, you'll see Payon Cave. Inside the cave, an enormous amount of monster endlessly spawn without showing any sign of slowing down.	A oeste, perto da Archer Village, você verá Payon Cave. Dentro da caverna, uma quantidade enorme de monstros surge sem parar, sem dar qualquer sinal de diminuir.
+We Archers are here to protect our territory against them, as ordered by our honorable chief!	Nós, Archers, estamos aqui para proteger nosso território contra eles, por ordem do nosso honrado chefe!
+If you head North	Se você seguir para o norte
+Payon Cave.	Payon Cave.
+Once inside, you'll encounter all sorts lots of ugly monsters. Like those nasty looking Bats, and	Lá dentro, você vai encontrar todo tipo de monstros feios. Como esses Bats de aparência horrível, e
+those Zombies...	aqueles Zombies...
+If we let them out of that place, they'd run all over Payon! So, we gotta get in there and clean that place up of monsters.	Se deixarmos eles saírem de lá, vão correr por toda Payon! Então temos que entrar lá e limpar aquele lugar dos monstros.
+But since these monsters endlessly respawn, sometimes I feel like we're wasting our time and energy for nothing...	Mas como esses monstros ressurgem sem parar, às vezes sinto que estamos perdendo tempo e energia à toa...
+Alright, I think yet my mouth run	Tudo bem, acho que minha boca correu solta de novo
+Our chief? Ah, he's such a swell guy. Then again, he's always scolds me for talking too much.	Nosso chefe? Ah, ele é um cara muito gente boa. Mesmo assim, vive me dando bronca por falar demais.
+He always working to make sure	Ele está sempre trabalhando para garantir
+that Payon is safe from harm. Lately, I've been worried since he hasn't been coming out the Palace lately. That might be a bad sign.	que Payon esteja a salvo de perigos. Ultimamente ando preocupado, porque ele não tem saído do Palace. Isso pode ser mau sinal.
+A bad sign of what, I'm not really sure. There could be problems with Payon, or maybe he's got something he needs to handle on his own. Anyway, there's always guards in his room for some reason.	Mau sinal de quê, eu não sei bem. Pode haver problemas em Payon, ou talvez ele tenha algo para resolver sozinho. Enfim, sempre tem guardas no quarto dele, não sei por quê.
+I'll get in trouble if he knows	Vou me encrencar se ele souber
+I told an outsider know too much about his affairs. Oh well! It's too late. I already told you! There's no use regretting it!	que contei demais a um forasteiro sobre os assuntos dele. Ah, bem! Já é tarde. Já contei! Não adianta se arrepender!
+It's not too late for me to just shut my mouth. Keep it closed. Shutting up now. Quiet as a mouse. Seeya later~!	Ainda não é tarde para eu simplesmente calar a boca. Fechada. Calado agora. Quieto como um rato. Até mais~!
+And you don't?	E você não?
+Though, you may have a point	Embora você possa ter razão
+there. I mean, you should be able to practice without having to suffer serious consequences.	lá. Quer dizer, você deveria poder praticar sem sofrer consequências graves.
+You know, like death.	Sabe como é, tipo a morte.
+endless training!	treinamento sem fim!
+Endless practice!	Prática sem fim!
+Are you tired of me repeating the same thing over and over again?	Você está cansado de me ouvir repetir a mesma coisa vezes sem conta?
+Oh, just bear with me. Think of it as practicing your patience~	Ah, tenha paciência comigo. Pense nisso como um exercício para a sua paciência~
+I guess it's important	Acho que é importante
+to set aside time to rest.	reservar um tempo para descansar.
+But it's also a good idea to set aside time for practicing and training, and practicing and training!	Mas também é uma boa ideia reservar um tempo para praticar e treinar, e praticar e treinar!
+And it's a very bad idea to rest when you should be alert, or well, when you're supposed to be doing something else.	E é uma péssima ideia descansar quando você deveria estar alerta, ou, bem, quando deveria estar fazendo outra coisa.
+That reminds me of the time	Isso me lembra da vez em que
+I set fire to my house during the holidays. It was an accident, of course, but boy, were my folks angry!	eu coloquei fogo na minha casa durante as férias. Foi um acidente, claro, mas nossa, como meus pais ficaram furiosos!
+It all started when I decided to take a bath. Here, in Payon, we use the old style baths, so we need to make a fire to heat the water. Cold baths are just so uncomfortable.	Tudo começou quando decidi tomar um banho. Aqui em Payon, usamos banheiras no estilo antigo, então precisamos fazer fogo para esquentar a água. Banho frio é tão desconfortável.
+But nice, warm baths are veeeery comfortable. That was probably the best bath I had in my life! It was so comfortable, I fell asleep.	Mas um banho quentinho é muuuito confortável. Provavelmente foi o melhor banho da minha vida! Era tão confortável que eu peguei no sono.
+But while I was sleeping,	Mas enquanto eu dormia,
+I guess I didn't notice the fire reach the floor, walls and ceiling! Luckily, I was in a tub full of water, so I was okay.	acho que não percebi o fogo chegar ao chão, às paredes e ao teto! Por sorte, eu estava numa banheira cheia de água, então fiquei bem.
+I just sat in the water for about an hour, completely naked, and yelling 'Help me,' until someone could hear me.	Fiquei sentado na água por cerca de uma hora, completamente pelado, gritando 'Socorro!', até que alguém me ouvisse.
+But, it turned out that no one could hear me. Luckily, our roof caved in and totally demolished our walls so that my screams could finally reach passerby. And it was in that way that I survived.	Mas acontece que ninguém me ouvia. Por sorte, nosso telhado desabou e derrubou as paredes, e assim meus gritos finalmente chegaram a quem passava. Foi desse jeito que eu sobrevivi.
+What's the point of what?	Qual é o sentido de quê?
+Oh, the story!	Ah, a história!
+Well, I just wanted to say that you never know what's going to happen when you're resting.	Bem, eu só queria dizer que você nunca sabe o que vai acontecer quando está descansando.
+See, if I hadn't been resting, my house might not have burned down! But then again, if it hadn't burned down, I wouldn't have known how sturdy our walls were! Hahahaha!	Veja, se eu não estivesse descansando, minha casa talvez não tivesse pegado fogo! Mas, por outro lado, se não tivesse pegado fogo, eu não saberia como nossas paredes eram resistentes! Hahahaha!
+What? You didn't like the story?	O quê? Você não gostou da história?
+I've got plenty more! How about the time I tried to tame a wild boar with a homemade fishing rod?	Eu tenho muitas outras! Que tal a vez em que tentei domar um javali selvagem com uma vara de pescar caseira?
+For now, yes! But don't worry, I'll be here if you ever want to hear more of my adventures!	Por agora, sim! Mas não se preocupe, estarei aqui se você quiser ouvir mais das minhas aventuras!
+Heeeey!	Ei, ei, eiii!
+since I've spoken to	desde que conversei com
+such young people.	pessoas tão jovens.
+Payon is the city of highlanders. As long as our history can relate, our city has been self-sufficient.	Payon é a cidade dos habitantes das montanhas. Desde que nossa história é contada, nossa cidade é autossuficiente.
+You'll find that these Monster Encyclopedias are of great convenience,	Você vai ver que estas Monster Encyclopedias são muito úteis,
+Here in the Eastern branch of the Prontera Library, we provide Monster Encyclopedias in which creatures are organized by their properties. We also have books on Merchant and Blacksmith skills.	Aqui na filial leste da Biblioteca de Prontera, oferecemos Monster Encyclopedias em que as criaturas são organizadas por suas propriedades. Também temos livros sobre as habilidades de Merchant e Blacksmith.
+Before you can learn Blessing, you must first learn ^6666CCLevel 5 Divine Protection^000000.	Antes de aprender Blessing, você precisa aprender ^6666CCDivine Protection nível 5^000000.
+Hey, wait!  Treasure?	Ei, espere! Treasure?
+[Sunglasses Trader]	[Vendedor de Sunglasses]
+[Fashionable Glasses Quest]	[Missão Fashionable Glasses]
+[Wizard Hat Dude]	[Cara do Wizard Hat]
+[Elven Ears Quest]	[Missão Elven Ears]
+[Flower]	[Flower]
+[Elven Ears quest]	[Missão Elven Ears]
+Glasses... I can't see any glasses...	Glasses... Não estou vendo nenhum Glasses...
+You may now take a Treasure Hunting Quest as you see fit.	Agora você pode aceitar uma missão de Treasure Hunting como preferir.
+Ahh welcome fellow Treasure Hunter.	Ahh, seja bem-vindo, colega Treasure Hunter.
+Zombie Attack	Zombie Attack
+^FF0000Zombie Attack^000000	^FF0000Zombie Attack^000000
+Savage Land	Savage Land
+^FF0000Savage Land^000000	^FF0000Savage Land^000000
+^FF0000Apple Juice^000000	^FF0000Apple Juice^000000
+^FF0000Banana Juice^FF0000	^FF0000Banana Juice^FF0000
+Ahh, you must be from the Treasure Hunter Agensy. Do you have my bow??	Ahh, você deve ser da Treasure Hunter Agensy. Está com o meu arco??
+Hi mister person. Can you get me some Banana juice?	Oi, seu moço. Você pode me arrumar uns Banana Juice?
+Ahh, %s! Welcome to the Offical Treasure Hunter's Guild Shop.	Ahh, %s! Bem-vindo à loja oficial da Treasure Hunter's Guild.
+Thank You!	Thank You!
+His flesh tore apart, his bones reshaped, and he transformed into the first Lycan — a ruthless monster combining human intellect and bestial cruelty.	Sua carne se rasgou, seus ossos se remodelaram, e ele se transformou no primeiro Lycan — um monstro implacável que combinava intelecto humano e crueldade bestial.
+Up there on the hill stands a grim, ancient mansion. Go there and speak to the Butler. But bring some **Cursed Water** with you to appease him.	Lá no alto da colina há uma mansão sombria e antiga. Vá até lá e fale com o Mordomo. Mas leve um pouco de **Cursed Water** para acalmá-lo.
+An old Butler runs the place. Take some **Cursed Water** with you as an offering to appease him. If you're lucky, he might speak. Now go away!	Um velho Mordomo cuida do lugar. Leve um pouco de **Cursed Water** como oferenda para acalmá-lo. Se tiver sorte, ele talvez fale. Agora vá embora!
+Find the Butler there. But don't you dare go there empty-handed — bring him some **Cursed Water** to appease him. If he shows mercy, he will shed some light on your questions. Vanish!	O Mordomo está lá. Mas não ouse ir de mãos vazias — leve para ele um pouco de **Cursed Water** para acalmá-lo. Se ele tiver piedade, vai esclarecer suas dúvidas. Suma daqui!
+A grim Butler stands there. Try bringing him some **Cursed Water** to appease his old soul. If you're lucky, he might listen to your chatter. Now get lost!	Um Mordomo sombrio fica lá. Tente levar a ele um pouco de **Cursed Water** para acalmar sua alma antiga. Se tiver sorte, ele talvez ouça sua falação. Agora cai fora!
+The Butler stands in the halls there. Find him and bring him some **Cursed Water** to appease him. Then maybe he will open the veil of secrecy for you. Farewell!	O Mordomo fica nos salões de lá. Encontre-o e leve um pouco de **Cursed Water** para acalmá-lo. Então, talvez ele abra o véu do segredo para você. Adeus!
+Bring me **5 more bottles of Cursed Water**. Then, perhaps, I will remember something and show you the way.	Traga-me **mais 5 frascos de Cursed Water**. Então, quem sabe, eu me lembre de algo e lhe mostre o caminho.
+My throat is still burning. Where are my **5 bottles of Cursed Water**?	Minha garganta ainda está queimando. Onde estão os **5 frascos de Cursed Water**?
+^993300- The Sign Reads -^000000	^993300- The Sign Reads -^000000
+^FF0000[Vending Guide for Dummies]^000000	^FF0000[Vending Guide for Dummies]^000000
+[Gate Keeper]	[Gate Keeper]
+^FF0000[Dungeon Monster Encyclopedia]^000000	^FF0000[Dungeon Monster Encyclopedia]^000000
+^FF0000[Monster Encyclopedia]^000000	^FF0000[Monster Encyclopedia]^000000
+This is a Monster Encyclopedia	Esta é uma Monster Encyclopedia
+Fish Monster with a sharp, long nose	Monster peixe com um nariz longo e pontiagudo
+Monster with hair composed of	Monster com cabelo composto de
+Monster that is the pupal stage of	Monster que é a fase de pupa de
+A spooky, Pumpkin-headed monster	Um monstro assustador, com cabeça de Pumpkin
+^993300- The Sign Post Reads -^000000	^993300- The Sign Post Reads -^000000
+to remove your ^FF0000Pushcart^000000	para remover o seu ^FF0000Pushcart^000000
+Pushcart before proceeding	Pushcart antes de prosseguir
+walks, but it is of the Earth	anda, mas pertence à Terra
+property.	propriedade.
+^FF0000[Vol. 6: Great Wind Monsters]^000000	^FF0000[Vol. 6: Monstros do Grande Vento]^000000
+A Baby Desert Wolf that tires to	Um Baby Desert Wolf que tenta
+The elderly version of the Willow	A versão idosa do Willow
+suffers from his Pharaoh.	sofre por causa do seu Pharaoh.
+An Ant Egg that is also	Um Ant Egg que também é
+suffers for his Pharaoh.	sofre por causa do seu Pharaoh.
+Skeleton Fish having spooky empty	Skeleton Fish com um vazio assustador
+Cart can be sold with the Vending	O carrinho pode ser vendido com a habilidade Vending
+list of Blacksmith weapon creation	lista de habilidades de criação de armas de Blacksmith
+skills.	.
+^0099FFSmith Dagger^000000	^0099FFSmith Dagger^000000
+In this city, you can fint the Sanctuary, where people can change their jobs to Acolyte and Priest.	Nesta cidade, você pode encontrar o Sanctuary, onde as pessoas podem mudar de classe para Acolyte e Priest.
+Monster Museum, Magic Academy	Monster Museum, Magic Academy
+^6B1312Road^000000, the Magma Dungeon. Nogg Road	^6B1312Road^000000, o Calabouço de Magma. Nogg Road
+the Rune-Midgarts Kingdom, is	o Reino de Rune-Midgarts, fica
+located to the South.	ao sul.
+Welcome to Al De Baran, the border	Bem-vindo a Al De Baran, a fronteira
+^555555any promises, and it's not	^555555nenhuma promessa, e não é
+^555555any promises. Hell, your husband	^555555nenhuma promessa. Inferno, seu marido
+ It is a hint saying that a strong hairstyle is the key to turning over the situation. Change your hairstyle! 	 É uma dica dizendo que um penteado forte é a chave para virar o jogo. Change seu penteado! 
+ Treasure the present.. is what the card is saying. 	 Treasure o presente... é o que a carta está dizendo. 
+ Smoking in a mine is an imprudent, life-threatening thing to do. You are wasting your precious life with that kind of behavior. 	 Smoking numa mina é algo imprudente e perigoso para a vida. Você está desperdiçando sua preciosa vida com esse tipo de comportamento. 
+ Sometime in your future, a future like Dracula awaits you. 	 Em algum momento do seu futuro, um futuro como o de Dracula espera por você. 
+ Monster card reading uses the cards of familiar monsters around us to get advice about our future, love, and many other things. 	 A leitura de cartas de Monster usa as cartas de monstros familiares ao nosso redor para obter conselhos sobre nosso futuro, amor e muitas outras coisas. 
+ Love is bending yourself for someone! Service! Sacrifice! 	 Amor é se dobrar por alguém! Serviço! Sacrifice! 
+ You need strength to study! Get stronger! Running is a start! 	 Você precisa de força para estudar! Fique mais forte! Começar com Running é um bom passo! 
+ Being close friends despite differences is true friendship! Shelter each other's differences! 	 Ser grandes amigos apesar das diferenças é a verdadeira amizade! Shelter as diferenças uns dos outros! 
+1 Wedding Dress and pay a fee	1 Wedding Dress e pagar uma taxa
+bring a Tuxedo and pay 1,300,000 zeny to get married.	traga um Tuxedo e pague 1.300.000 Zeny para se casar.
+to have ^3377FF1 Diamond Ring^000000 to be	ter ^3377FF1 Diamond Ring^000000 para ser
+bring the Diamond Ring	traga o Diamond Ring
+Where's your Tuxedo?	Cadê o seu Tuxedo?
+Unlike other turtles on on Turtle	Diferente de outras tartarugas na Turtle
+a Libelluidae, or Dragon Fly. It	uma Libelluidae, ou Dragon Fly. Ela
+you can sense the Owl Duke's	você pode sentir o Owl Duke
+[Mercenary Manager]	[Gerente de Mercenary]
+[Mercenary Goods Merchant]	[Mercador de Itens de Mercenary]
+to hire this Mercenary.	para contratar este Mercenary.
+The Warp Portal	O Warp Portal
+%s Mercenary Guild.	Clã de Mercenary %s.
+Hire Mercenary	Contratar Mercenary
+Mercenary Info	Informações do Mercenary
+%s Mercenary?	Mercenary %s?
+So you want to hire a %s	Então você quer contratar um %s
+Grade %s Mercenary?	Mercenary de grau %s?
+a Mercenary, but please feel	um Mercenary, mas fique à vontade
+with the %s Mercenary	com o Mercenary %s
+hire this Mercenary. Please	contratar este Mercenary. Por favor,
+fee to hire a Mercenary.	taxa para contratar um Mercenary.
+Mercenary contracts can't be	Contratos de Mercenary não podem ser
+and we only allow a 5 Base Level difference between the Mercenary	e só permitimos uma diferença de 5 níveis de base entre o Mercenary
+call a Mercenary to your side.	chamar um Mercenary para o seu lado.
+Mercenary will only remain	Mercenary só permanecerá
+with a 10th Grade Mercenary,	com um Mercenary de 10º Grau,
+to hire a 10th Grade Mercenary.	para contratar um Mercenary de 10º Grau.
+hire a 10th Grade Mercenary.	contratar um Mercenary de 10º Grau.
+Mercenary. Have you considered	Mercenary. Você já pensou em
+hiring a lower grade Mercenary?	contratar um Mercenary de grau inferior?
+Mercenary. You must have	Mercenary. Você deve ter
+with a 10th Grade Mercenary.	com um Mercenary de 10º Grau.
+Grade Mercenary. I wish you	Grau. Desejo a você
+to buy any Mercenary Potions.	para comprar nenhuma Mercenary Potion.
+Turn off Mercenary NPC	Desativar o NPC Mercenary
+Turn on Mercenary NPC	Ativar o NPC Mercenary
+closes the Warp Portal	fecha o Warp Portal
+[Quiver Maker]	[Quiver Maker]
+[Falcon Flute Trader]	[Falcon Flute Trader]
+[Special Vending Machine]	[Special Vending Machine]
+New medicine developed by the joint effort of Alchemy Union of 3 countries. Gives the user supernatural powers for a short period of time.	Novo remédio desenvolvido pelo esforço conjunto da Alchemy Union de 3 países. Concede ao usuário poderes sobrenaturais por um curto período de tempo.
+^0000FF[%s] costs	^0000FF[%s] custa
+Shield / Def 130 / Weight 280 / Required Lv 100 / Socket 1 / for 3rd Swordman Classes	Shield / Def 130 / Peso 280 / Nível necessário 100 / Slot 1 / para classes Swordman de 3ª classe
+Shield / Def 30 / Weight 100 / Required Lv 100 / Socket 1 / for Warlock	Shield / Def 30 / Peso 100 / Nível necessário 100 / Slot 1 / para Warlock
+Shield / Def 20 / Weight 50 / Required Lv 140 / Socket 1 / for Archbishop	Shield / Def 20 / Peso 50 / Nível necessário 140 / Slot 1 / para Archbishop
+Two-Handed Axe / ATK 250 / Weight 190 / Fire Property / Weapon Lv 4 / Required Lv 95 / Socket 1 / for High Swordman/Merchant Classes	Two-Handed Axe / ATK 250 / Peso 190 / Propriedade Fogo / Arma nível 4 / Nível necessário 95 / Slot 1 / para classes High Swordman/Merchant
+Two-Handed Axe / ATK 250 / Weight 190 / Water Property / Weapon Lv 4 / Required Lv 95 / Socket 1 / for High Swordman/Merchant Classes	Two-Handed Axe / ATK 250 / Peso 190 / Propriedade Água / Arma nível 4 / Nível necessário 95 / Slot 1 / para classes High Swordman/Merchant
+Dagger / ATK 160 / Weight 50 / Wind Property / Weapon Lv 4 / Required Lv 110 / Socket 0 / for High Swordman/Merchant/Thief Classes	Dagger / ATK 160 / Peso 50 / Propriedade Vento / Arma Nv 4 / Nv necessário 110 / Slot 0 / para classes High Swordman/Merchant/Thief
+Dagger / ATK 160 / Weight 50 / Fire Property / Weapon Lv 4 / Required Lv 110 / Socket 0 / for High Swordman/Merchant/Thief Classes	Dagger / ATK 160 / Peso 50 / Propriedade Fogo / Arma Nv 4 / Nv necessário 110 / Slot 0 / para classes High Swordman/Merchant/Thief
+3.Change Card into Coin	3.Change Card em Coin
+4.Change Coin into Card	4.Change Coin em Card
+Removal has been completed. Make sure you can move freely now.	Removal concluída. Verifique se você já consegue se mover livremente.
+causing the Bleeding status	causando o status Bleeding
+Snow Flip has special effects on ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.	Snow Flip tem efeitos especiais em ^3131FFBurning, Bleeding, Deep Sleep, Sleep^000000.
+Slapping Herb has special effects on ^3131FFStun, Fear, Chaos, Hallucination^000000	Slapping Herb tem efeitos especiais em ^3131FFStun, Fear, Chaos, Hallucination^000000
+Left-handed Weapon/Shield	Arma/Shield da mão esquerda
+Ring, Shoes, Shawl, Robe, Shield, or Weapon.	Ring, Shoes, Shawl, Robe, Shield ou arma.
+Vending Machine for Novices.	Vending Machine para iniciantes.
+Armor, Hood, Sandals, Main Gauche and Guard for Novice from Criatura Academy can be exchanged into 4 %s.	Armor, Hood, Sandals, Main Gauche e Guard para iniciantes da Criatura Academy podem ser trocados por 4 %s.
+Buy Pet Food.	Comprar Pet Food.
+Ice Cream~	Ice Cream~
+Get 'yer Ice Cream!	Olha o Ice Cream!
+Ice Cream?	Ice Cream?
+what Ice Cream is?	o que é Ice Cream?
+Anyway, get 'yer Ice Cream right here while it's nice and cold.	Enfim, venha pegar o seu Ice Cream aqui, bem geladinho.
+Don't miss your chance to eat the greatest Ice Cream in all the land~!	Não perca a chance de saborear o melhor Ice Cream de toda a região~!
+Normally Palm fruit shell is used for making oil. Palm Oil is a useful ingredient for many dishes.	Normalmente, a casca do fruto da palmeira é usada para fazer óleo. O Palm Oil é um ingrediente útil para muitos pratos.
+Anyways, we refer to the oil that comes from the Palm fruit as Palm oil or Coconut oil, which is well known for it's quality.	Enfim, chamamos o óleo que vem do fruto da palmeira de Palm oil ou Coconut oil, famoso por sua qualidade.
+It is also great to make charcoal. Charcoal made out of palm fruit is well known for long lasting and quality fire,	Também é ótimo para fazer Charcoal. O Charcoal feito de fruto de palmeira é famoso por um fogo duradouro e de qualidade,
+Is that mouth-watering	Esse delicioso
+^006400Satay^000000 for me?	^006400Satay^000000 é para mim?
+[Wanderer]	[Wanderer]
+------------ Monster ------------	------------ Monster ------------
+[Monster Information Retrieval System]	[Monster Information Retrieval System]
+Monster Information Retrieval System	Monster Information Retrieval System
+[ Special Vending Machine ]	[ Special Vending Machine ]
+This is Monster Information Retrieval System. Information of the monsters that appear in this dungeon can be searched. Enter Monster Name, including spaces, when searching.	Este é o Monster Information Retrieval System. É possível pesquisar informações dos monstros que aparecem neste calabouço. Ao pesquisar, digite o nome do monstro, incluindo os espaços.
+Monster search system will now shut down.	O Monster search system será desligado agora.
+<The Queen of ants! Boss Monster Maya! I view it's disgusting - huh? Maya did not get two? Okay I got it. Drop the rock! - Maya love grape explorer>	<A rainha das formigas! A Boss Monster Maya! Acho isso nojento - hã? A Maya não ganhou dois? Tá bom, entendi. Larga a pedra! - Maya ama o explorador Grape>
+Robot Factory is comprised of 2 floors, and monsters that appear here are mostly formless. Constant monster self destructs to repel any invaders, so be cautious.	A Robot Factory é composta por 2 andares, e os monstros que aparecem aqui são, em sua maioria, amorfos. Constant monster se autodestrói para repelir invasores, então tome cuidado.
+<White Lady.. She's.. Beautiful.. She's Kind.. If it wasn't for Green Maidens.. Pfft - Dejected Explorer Grape>	<White Lady.. Ela é.. Linda.. Ela é gentil.. Se não fossem as Green Maidens.. Pfft - Explorador Grape abatido>
+[Monster Tamer YuU]	[Monster Tamer YuU]
+[Monster Tamer Iwado]	[Monster Tamer Iwado]
+[Monster Tamer Shogo]	[Monster Tamer Shogo]
+[Orc Hero]	[Orc Hero]
+^3355FF*Scribble Scribble*^000000	^3355FF*Scribble Scribble*^000000
+Monster Taming is the way in which players can get certain monsters to become their pets.	Monster Taming é a forma pela qual os jogadores podem fazer certos monstros se tornarem seus mascotes.
+Over time, the Executioner	Com o tempo, o Executioner
+These Taming Items are very hard to come by, but Monster Tamer Guild members such as myself can get them to you without any hassle.	Esses Taming Items são muito difíceis de encontrar, mas membros da Monster Tamer Guild como eu podem entregá-los a você sem nenhum problema.
+Treasure will select its owner with its will. Let's see if it recognizes you as the owner or not!	O Treasure escolhe seu dono por vontade própria. Vamos ver se ele reconhece você como dono ou não!
+The same kind of Armor will have the same Defense. However, if an Armor has a slot, you can insert a Monster Card which will add an enhancement to that armor.	Armaduras do mesmo tipo têm a mesma defesa. Porém, se uma armadura tiver slot, você pode inserir uma Monster Card, que acrescentará um bônus a essa armadura.
+Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodies.	Tanto as Monster Cards quanto as armaduras com slot são raramente largadas por monstros e, por isso, são mercadorias valiosas.
+Injustice.	Injustice.
+Whisper: 'Will you marry me?'	Whisper: 'Você quer casar comigo?'
+Monster Research	Monster Research
+What if I could turn ^0000ffFruits^000000 into a ^0000ffJuice^000000... for example...Orange	E se eu pudesse transformar ^0000ffFrutas^000000 em um ^0000ffSuco^000000... por exemplo... Orange
+# Fruit Juice Info #	# Fruit Juice Info #
+-Counteragent	-Counteragent
+-Mixture	-Mixture
+Oh... You said Counteragent... Kekekekekekeke... Let's see.... I'll need some items.......	Ah... Você disse Counteragent... Kekekekekekeke... Vejamos... Vou precisar de alguns itens.......
+I'm sorry but you need 1 Empty Bottle, 1 Alcohol, 1 Detrimindexta, and 3000 Zeny for me to make a Counteragent.	Sinto muito, mas você precisa de 1 Empty Bottle, 1 Alcohol, 1 Detrimindexta e 3.000 Zeny para que eu faça um Counteragent.
+Oh... You said Mixture?... Kekekekekekeke... Let's see... I'll need some items.......	Ah... Você disse Mixture?... Kekekekekekeke... Vejamos... Vou precisar de alguns itens.......
+I'm sorry but you need 1 Empty Bottle, 1 Alcohol, 1 Karvodainirol, and 4000 Zeny for me to make a Mixture.	Sinto muito, mas você precisa de 1 Empty Bottle, 1 Alcohol, 1 Karvodainirol e 4.000 Zeny para que eu faça uma Mixture.
+Loki tricked Baldur's mother	Loki enganou a mãe de Baldur
+into revealing Baldur's secret	para que revelasse o segredo da
+weakness. Now, the gods regularly made a game of throwing objects	fraqueza dele. Então, os deuses passaram a se divertir lançando objetos
+like darts at Baldur since he was immune to everything else.	como dardos em Baldur, já que ele era imune a todo o resto.
+When he learned that	Quando ele soube que
+Mysteltainn could be used	Mysteltainn poderia ser usado
+its twigs and tricked Baldur's	seus galhos e enganou o irmão
+blind brother into throwing it at Baldur in one of their games.	cego de Baldur, fazendo-o lançá-lo contra Baldur em uma das brincadeiras.
+And so...	E assim...
+That's Mysteltainn's story.	Essa é a história de Mysteltainn.
+get the Mysteltainn doomed	fazer com que Mysteltainn condenasse
+the light dissipates, you	a luz se dissipar, você
+can see that you have	poderá ver que
+obtained a %s.^000000	obteve um %s.^000000
+Monster taming has never been more popular than it is now! Why not join in on all of the excitement?....	Domar monstros nunca foi tão popular quanto agora! Por que não participar de toda essa empolgação?....
+These ^5555FF'Cute Pet Accessories'^000000 are very hard to come by, but Monster Tamer Guild members such as myself can get them to you without any hassle.	Estes ^5555FF'Cute Pet Accessories'^000000 são muito difíceis de encontrar, mas membros da Monster Tamer Guild como eu conseguem trazê-los para você sem complicações.
+1st Small Wheel: No Change	1ª Roda Pequena: Sem alteração
+2nd Small Wheel: No Change	2ª Roda Pequena: Sem alteração
+1st Big Wheel: No Change	1ª Roda Grande: Sem alteração
+2nd Big Wheel: No Change	2nd Big Wheel: No Change
+3rd Big Wheel: No Change	3rd Big Wheel: No Change
+Insert Cogwheel	Inserir Cogwheel
+everything. The Tablet	tudo. A Tablet
+*Cute Pet Doof Vending Machine*	*Cute Pet Doof Vending Machine*
+that is superior to the Pet Food	que é superior ao Pet Food
+^3355FFof expensive for Pet Food,	^3355FFcaro demais para Pet Food,
+^3355FFnormal Pet Food!^000000	^3355FFnormal Pet Food!^000000
+of your professional	da sua relação
+relationship with the	profissional com o
+And about Kiehl.	E sobre o Kiehl.
+Allysia's Ring?	Allysia's Ring?
+Please, retrieve Allysia's Ring	Por favor, recupere o Allysia's Ring
+Yay~ Let's burn	Eba~ Vamos queimar
+everything down~	tudo~
+Quick, %s,	Rápido, %s,
+One day, an adventurer discovered a strange, mysterious object. Unable to figure out what it could do, he visited the Monster Organization.	Certo dia, um aventureiro descobriu um objeto estranho e misterioso. Sem conseguir descobrir para que servia, ele visitou a Monster Organization.
+Alright, I shall contact him, right away! Oh, and you can find the Monster Organization west of Juno's central plaza. It shouldn't be hard to find. Good luck!	Certo, vou entrar em contato com ele agora mesmo! Ah, e você pode encontrar a Monster Organization a oeste da praça central de Juno. Não deve ser difícil de achar. Boa sorte!
+Ever since, that boy has been coming to the Sanctuary everyday to pray for her safety, even into adulthood.	Desde então, aquele menino vem ao Sanctuary todos os dias para rezar pela segurança dela, até mesmo depois de adulto.
+Are you a friend of Lowen's? Hm? The man in the Sanctuary? That must be Hermite.	Você é amigo do Lowen? Hm? O homem no Sanctuary? Deve ser o Hermite.
+Aren't you curious about the Freya's Necklace?	Você não está curioso sobre o Freya's Necklace?
+Change variable values	Change variable values
+Me? Yeah, I'm not doing so bad. Keeping busy recruiting future Crusaders.	Eu? É, não estou nada mal. Keeping busy recruiting future Crusaders.
+Giant Band Aid??..	Giant Band Aid??..
+an Indian Headband? Bring ^FF0000Indian Fillet^000000 x1	um Indian Headband? Traga ^FF0000Indian Fillet^000000 x1
+Milk, Cheese,	Milk, Cheese,
+stare at the Milk, Cheese	olhar para o Milk, Cheese
+all of this Milk, Cheese,	tudo isso de Milk, Cheese,
+^4D4DFF50 Cheese^000000,	^4D4DFF50 Cheese^000000,
+the hell happened to Phendark's	diabos aconteceu com o(a) Phendark
+'Fried Grasshopper Legs?'	'Fried Grasshopper Legs?'
+Let's make ''Grape Juice	Vamos fazer ''Grape Juice
+''Honey Grape Juice.''	''Honey Grape Juice.''
+Squid Ink Soup?'' Those	Squid Ink Soup?'' Aqueles
+''Fried Monkey Tails.'' Yes,	''Fried Monkey Tails.'' Sim,
+Afterwards, pour half a bottle of Cooking Oil and fry the legs at	Depois, despeje meia garrafa de Cooking Oil e frite as pernas a
+Fried Grasshopper Legs!	Fried Grasshopper Legs!
+with the Level 1 Cookbook.	com o Level 1 Cookbook.
+the Level 2 Cookbook?	o Level 2 Cookbook?
+Level 4 Cookbook. That's	Level 4 Cookbook. Isso é
+Level 5 Cookbook? Good	Level 5 Cookbook? Boa
+to borrow my Level 2 Cookbook.	para pegar emprestado o meu Level 2 Cookbook.
+Level 3 Cookbook, okay?	Level 3 Cookbook, certo?
+borrow my Level 4 Cookbook.	pegue emprestado o meu Level 4 Cookbook.
+borrow a Level 5 Cookbook.	pegue emprestado um Level 5 Cookbook.
+Egg and Squid Ink soup.	Egg and Squid Ink soup.
+Steamed Crab Nippers.	Steamed Crab Nippers.
+Fried Monkey Tails.	Fried Monkey Tails.
+Professional Cooking Kit that	Professional Cooking Kit que
+^FF0000Yellow, Green, and Red colors^000000.	^FF0000cores amarela, verde e vermelha^000000.
+One of Alberta's other mysteries is the elusive Turtle Island. It seems that one seafarer has found a dependable route to that place and is giving passage to adventurers.	Um dos outros mistérios de Alberta é a misteriosa Turtle Island. Parece que um marinheiro encontrou uma rota segura até lá e está levando aventureiros.
+Still, it seems Turtle Island is not quite safe. Two squads of Alberta Security Knights have already traveled there, but have not yet returned. Verily, this is cause for concern.	Mesmo assim, parece que Turtle Island não é totalmente segura. Dois esquadrões dos Cavaleiros de Segurança de Alberta já foram para lá, mas ainda não voltaram. Na verdade, isso é motivo de preocupação.
+In that journal are details about an ultimate swordsman, and the exploration of Turtle Island. I'm sure that anyone seeking treasure in that place will find exciting adventure.	Nesse diário há detalhes sobre um espadachim supremo e a exploração de Turtle Island. Tenho certeza de que quem buscar tesouros nesse lugar encontrará uma aventura emocionante.
+Provoke the earth.	Provoke a terra.
+If you're looking for monster information, why don't you check the Pronrera Library or the Monster Museum here in Juno?	Se você procura informações sobre monstros, por que não consulta a Biblioteca de Prontera ou o Monster Museum aqui em Juno?
+Provoke the earth,	Provoke a terra,
+Crystal, morning dew	Crystal, orvalho da manhã
+I got bored watching him do the same thing over and over and over again, but I think the Monster Research Organization would like him if I introduced him.	Eu me cansei de vê-lo fazendo a mesma coisa várias e várias vezes, mas acho que a Monster Research Organization gostaria dele se eu o apresentasse.
+[Membership Card]	[Membership Card]
+Ah, welcome to the Prontera Church also known as the Sanctuary.	Ah, bem-vindo à Igreja de Prontera, também conhecida como Sanctuary.
+Alchemy is wondrous...	Alchemy é maravilhosa...
+to be proficient in Alchemy	ser proficiente em Alchemy
+Then I will really really	Então eu vou ensinar você de verdade, por isso
+teach you, so just	apenas
+wait a little~	espere um pouquinho~
+personally of knowledge and	pessoalmente de conhecimento e
+honour, in my opinion.	honra, na minha opinião.
+You may not think the test	Você pode não achar que o teste
+Observation? That is good.	Observation? Isso é bom.
+In order for me to teach you First Aid you need to have at least a^0000ff Job Level of 3^000000.	Para que eu possa ensinar First Aid a você, é preciso ter pelo menos ^0000ffnível de classe 3^000000.
+"Monster Life in	"Monster Life in
+[Mineral Detector]	[Mineral Detector]
+^3355FFYou placed the Red Gemstone.	^3355FFVocê colocou a Red Gemstone.
+^3355FFYou placed the Yellow Gemstone.	^3355FFVocê colocou a Yellow Gemstone.
+^3355FFYou placed the Blue Gemstone.	^3355FFVocê colocou a Blue Gemstone.
+- Just arrived at Mt. Mjolnir. I think I can find the mineral by using the Mineral Detector in the Portable Toolbox. -	- Acabei de chegar em Mt. Mjolnir. Acho que consigo encontrar o mineral usando o Mineral Detector da Portable Toolbox. -
+[The Wanderer]	[The Wanderer]
+[Grandpa Turtle]	[Grandpa Turtle]
+[Man in Hiding]	[Man in Hiding]
+Rent Pushcart	Alugar Pushcart
+[A Wanderer from a strange land]	[A Wanderer from a strange land]
+[Gatekeeper of Krakatau Volcano]	[Gatekeeper of Krakatau Volcano]
+Change the rudder forward to the	Change the rudder forward to the
+Guild Treasure Room?	Guild Treasure Room?
+the Treasure Boxes at the	the Treasure Boxes at the
+Go to Treasure Room	Go to Treasure Room
+the Treasure Room.	the Treasure Room.
+Items in the Treasure Room	Items in the Treasure Room
+I'm sorry, but the Pushcart	Sinto muito, mas o Pushcart
+rented a Pushcart.	alugou um Pushcart.
+The Pushcart rental fee	A taxa de aluguel do Pushcart
+like to rent a Pushcart?	gostaria de alugar um Pushcart?
+Basic Skill Level 6 to	Basic Skill nível 6 para
+[Monster Scholar]	[Monster Scholar]
+Give Spiritual Protection.	Give Spiritual Protection.
+(Whisper)	(Whisper)
+^3355FF*Scribble*	^3355FF*Scribble*
+*Scribble*^000000	*Scribble*^000000
+Red Switch	Red Switch
+Blue Switch	Blue Switch
+Yellow Switch	Yellow Switch
+Green Switch	Green Switch
+(^333333I guess Allen used	(^333333Acho que o Allen usou
+I guess that's why he'd	Acho que é por isso que ele
+Volcano camp without suspicion.	entrou no acampamento de Volcano sem levantar suspeitas.
+piece of me? Bring it on!^000000''	um pedaço de mim? Bring it on!^000000''
+[Thor Volcano Camp Soldier]	[Soldado do Acampamento de Volcano de Thor]
+As I examine this mineral	Quanto mais eu examino
+more and more, it's really	este mineral, mais ele
+different from the one in Jotunheim.	é diferente do de Jotunheim.
+It was blessed by the Holy Water, yes?	Ele foi abençoado com Holy Water, não foi?
+[Wanderer Doram]	[Wanderer Doram]
+and ask them where the ^006400Mercenary Guild Official^000000	e pergunte onde fica o ^006400Oficial da Guilda de Mercenary^000000
+Revenge	Revenge
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom categorized by dungeon, to help our readers find them easily.	A Monster Encyclopedia da nossa biblioteca tem todos os monstros do Reino de Rune-Midgart classificados por calabouço, para que os leitores os encontrem com facilidade.
+The other library across the street also has Monster Encyclopedias.	A outra biblioteca, do outro lado da rua, também tem Monster Encyclopedias.
+Ora Ora!	Ora Ora!
+Spring is coming	Spring está chegando
+- into the Medicine Bowl, -	- na Medicine Bowl, -
+That is the story of the mysterious flower people called the Brasilis Water Flower.	Essa é a história do misterioso povo-flor chamado Brasilis Water Flower.
+''^FF0000Treasure]^000000.''	''^FF0000Treasure]^000000.''
+Monster race properties.	Propriedades de raça de Monster.
+^3131FF5 Holy Water^000000 and	^3131FF5 Holy Water^000000 e
+^3355FFYou reveal the Handcuffs	^3355FFVocê revela as Handcuffs
+Spring? What did exactly	Spring? O que exatamente
+even with a Megaphone.	mesmo com um Megaphone.
+Time to stop Satan Morroc's	Hora de deter o Satan Morroc
+^3355FFIt doesn't seem	^3355FFNão parece que
+like this old man	este velho
+is telling the truth...^000000	esteja dizendo a verdade...^000000
+Sea cucumbers, sea squirts, sea anemones to the right. Seaweed and kelp downstairs. Anchovies and drums to the gathering place. Let the rest stack assortatively in the corner.	Pepinos-do-mar, ascídias e anêmonas-do-mar à direita. Seaweed e algas pardas no andar de baixo. Anchovas e tambores no ponto de encontro. O resto empilhem de forma organizada no canto.
+In time, Samuel brought Seaweed and tuna here.	Com o tempo, Samuel trouxe Seaweed e atum para cá.
+Retrieve three ^FF0000Lost Belongings^000000 from Tiyanak	Recupere três ^FF0000Lost Belongings^000000 de Tiyanak
+Retrieve five ^FF0000Lost Belongings^000000 from Tiyanak	Recupere cinco ^FF0000Lost Belongings^000000 de Tiyanak
+Like ^8B4513Krakatau^000000 Volcano, when you venture into dangerous areas like that, if you display this feather, you can get help from the tribe.	Como no ^8B4513Krakatau^000000 Volcano, quando você se aventurar em áreas perigosas assim, se exibir esta pena, poderá receber ajuda da tribo.
+The third person to deliver the ^006400Satay^000000 to is the ^0000FFGatekeeper of Krakatau Volcano^000000.	A terceira pessoa a quem entregar o ^006400Satay^000000 é o ^0000FFGuardião do Krakatau Volcano^000000.
+In order to employ a Mercenary,	Para contratar um Mercenary,
+go find the ^006400Mercenary Guild^000000	vá procurar a ^006400Mercenary Guild^000000
+a ^006400Mercenary^000000 and come back to me!	um ^006400Mercenary^000000 e volte aqui!
+If a 006400Mercenary^000000 gives you direct effect	Se um 006400Mercenary^000000 lhe der efeito direto
+^3355FFAmong the Turtle Crystals,^000000	^3355FFEntre os Turtle Crystals,^000000
+[Crystal plate]	[Placa de Crystal]
+^3355FFThere are so many Turtle^000000	^3355FFHá tantos Turtle^000000
+^3355FFfound on Turtle island.^000000	^3355FFencontrados na ilha Turtle.^000000
+Cutting it is impossible for even someone with legendary skills. Even if I managed to cut it, all of Turtle Island would collapse upon me.	Cortá-lo é impossível até para alguém com habilidades lendárias. Mesmo que eu conseguisse cortá-lo, toda a Turtle Island desabaria sobre mim.
+^3355FFThis Turtle Pillar^000000	^3355FFEste Turtle Pillar^000000
+[Turtle stone]	[Pedra Turtle]
+^3355FFYou set the blue bead to the	^3355FFVocê coloca a esfera azul no
+^3355FFOn top of the statue	^3355FFNo topo da estátua
+^3355FFThe statue split into	^3355FFA estátua se dividiu em
+^3355FFYou find a small lever	^3355FFVocê encontra uma pequena alavanca
+^3355FFIt is a turtle statue	^3355FFÉ uma estátua de tartaruga
+That's too bad. Change is a very fun thing.	Que pena. Change é uma coisa muito divertida.
+...Change...	...Change...
+a handmade ^3163FFYummiest Red Potion in the whole world^000000 ...but...	uma ^3163FFYummiest Red Potion in the whole world^000000 feita à mão... mas...
+^CE0000Shrimp^000000, ^CE0000Chiles^000000, ^CE0000Lemons^000000...	^CE0000Shrimp^000000, ^CE0000Chiles^000000, ^CE0000Lemons^000000...
+plenty of Shrimp!	muitos Shrimp!
+You're looking for Shrimp,	Você está procurando Shrimp,
+aren't you? How many Shrimp	não está? Quantos Shrimp
+I need Shrimp for Tom Yum Goong.	Preciso de Shrimp para o Tom Yum Goong.
+amount of Shrimp to	quantidade de Shrimp para
+freshest Shrimp in this village! It's time for you to go back and ask Ms. Mali to cook them for you.	Shrimp mais frescos desta vila! Está na hora de você voltar e pedir para a Sra. Mali cozinhá-los para você.
+You might fill your hungry stomach with that many Jellopies but they wouldn't taste as good as my Shrimp!	Você até pode encher a barriga faminta com tantos Jellopies, mas eles não teriam o mesmo gosto dos meus Shrimp!
+The freshest Shrimp you can ever get in this village, and maybe even the world!	Os Shrimp mais frescos que você pode encontrar nesta vila, e talvez até no mundo!
+I've got the best Shrimp caught in the cleanest waters in the world~!	Tenho os melhores Shrimp, pescados nas águas mais limpas do mundo~!
+Alright, if you win	Muito bem, se você vencer
+^3131FF3^000000 out of ^3131FF5^000000 matches,	^3131FF3^000000 de ^3131FF5^000000 partidas,
+As you kids say,	Como vocês, jovens, dizem,
+^990000Let's get eXtreme!^000000	^990000Let's get eXtreme!^000000
+Rock!	Pedra!
+Grab as many as you want!	Pegue quantos quiser!
+^3355FFYou have plucked	^3355FFVocê colheu
+10 Lemons from the tree.^000000	10 Lemons da árvore.^000000
+Looks like you need a lot of them. Oh well, that's fine with me. I had a good time with you.	Parece que você precisa de muitos deles. Bem, por mim tudo bem. Foi muito bom passar um tempo com você.
+Don't forget this though:	Mas não se esqueça disto:
+Don't be selfish, and always share what you have with others. That's one of the most important values for human beings.	Não seja egoísta e sempre divida o que você tem com os outros. Esse é um dos valores mais importantes para os seres humanos.
+Victory is mine!	A vitória é minha!
+Looks like you won't be getting	Parece que você não vai ganhar
+any Lemons for now! But feel free to challenge me anytime!	nenhum Lemon por enquanto! Mas fique à vontade para me desafiar quando quiser!
+Afraid are we?	Está com medo, é?
+ask me for help	me peça ajuda
+any time, okay?	a qualquer hora, tá?
+Hello, there~	Olá, por aí~
+is one of Comodo's claims to	é uma das atrações de Comodo para
+him know that we miss the guy?	ele saber que sentimos falta do cara?
+barbeque without Comodo's	churrasco sem o Comodo's
+Comodo Bar, so you can	Comodo Bar, para que você possa
+is talk about Comodo Cheese,	é falar sobre o Comodo Cheese,
+aside from Comodo Cheese?	além do Comodo Cheese?
+Comodo Cheese doesn't mean	Comodo Cheese não significa
+gambling in Comodo, you	jogar em Comodo, você
+Comodo Cheese...	Comodo Cheese...
+about Comodo Cheese, right?	sobre o Comodo Cheese, né?
+the elusive Comodo Cheese.	o esquivo Comodo Cheese.
+to try that Comodo Cheese~	experimentar esse Comodo Cheese~
+exists... Comodo Cheese!	existe... Comodo Cheese!
+Cheese he keeps talking about.	Cheese de que ele não para de falar.
+lady is one of Comodo's	dama é uma das Comodo's
+Comodo Cheese, alright? Ah,	Comodo Cheese, certo? Ah,
+Um... Comodo Cheese?	Hum... Comodo Cheese?
+Comodo Cheese. If it really	Comodo Cheese. Se ele realmente
+Comodo Cheese does exist,	Comodo Cheese existe,
+like that. However, Comodo	assim. Porém, o Comodo
+Cheese isn't merely food.	Cheese não é apenas comida.
+Those that eat Comodo	Aqueles que comem o Comodo
+Cheese find that their	Cheese descobrem que seu
+Comodo Cheese's true name	O verdadeiro nome do Comodo Cheese
+until you can pass it. Otherwise, eating Comodo Cheese could	até conseguir passar. Caso contrário, comer Comodo Cheese poderia
+Comodo Cheese, or more	Comodo Cheese, ou mais
+eating Comodo Cheese is	comer Comodo Cheese é
+Comodo Cheese. You enjoy	Comodo Cheese. Você aprecia
+Comodo Cheese, you feel	Comodo Cheese, você sente
+quality of Comodo Cheese~	qualidade do Comodo Cheese~
+a brave and daring adventurer.	um aventureiro corajoso e ousado.
+Now hold still as I gauge your	Agora fique parado enquanto avalio as
+body's internal energies and see^FFFFFF ^000000 if it can handle Comodo Cheese...	energias internas do seu corpo e vejo^FFFFFF ^000000 se ele aguenta o Comodo Cheese...
+Alchemy students, one of which	estudantes de Alchemy, um dos quais
+by the power of Alchemy.	pelo poder da Alchemy.
+I learned a lot of things from his books in the Library. Grandfather was interested in Alchemy and Music, and his Library was filled with many mysterious old books.	Aprendi muitas coisas com os livros dele na Biblioteca. Meu avô se interessava por Alchemy e Música, e a Biblioteca dele era cheia de livros antigos e misteriosos.
+It showed some instrument which looked like Ear Muffs that, when worn on the head, could transmit music or whispers to the ears through a thin wire.	Mostrava um instrumento parecido com Ear Muffs que, quando usado na cabeça, podia transmitir música ou sussurros aos ouvidos por meio de um fio fino.
+Moonlight and frost	Moonlight e geada
+as you can.^000000	quanto puder.^000000
+People have been	As pessoas têm
+saying that there's	dizendo que há
+Make Gunpowder.	Make Gunpowder.
+Talk to him about the Vending Machine	Falar com ele sobre a Vending Machine
+Items in the Vending Machine	Itens da Vending Machine
+Oh right! You need to know what kind of items to put into the Vending Machine to get what you want, yes? Go ahead... Ask me~	Ah, certo! Você precisa saber que tipo de itens colocar na Vending Machine para conseguir o que quer, né? Pode perguntar~
+Vending Machine.	Vending Machine.
+Please keep this in mind because this Vending Machine does not provide any returns, refunds or exchanges.	Por favor, tenha isso em mente, pois esta Vending Machine não aceita devoluções, reembolsos nem trocas.
+Our library's Monster Encyclopedia has every monster in the Rune-Midgart Kingdom, categorized by dungeon to help the readers find them easily.	A Monster Encyclopedia da nossa biblioteca tem todos os monstros do Reino de Rune-Midgart, organizados por calabouço para ajudar os leitores a encontrá-los com facilidade.
+^660000You are still inside the library,	^660000Você ainda está dentro da biblioteca,
+(Scribble)	(Scribble)
+...Keeping silent for him.	...Mantendo silêncio por ele. Keeping
+the last time we would see	a última vez que nos veríamos
+each other...	um ao outro...
+This place I was told about...	Este lugar sobre o qual me falaram...
+this kind of sorcery in the	esse tipo de feitiçaria, para
+first place because of the	começo de conversa, por causa dos
+risks involved...	riscos envolvidos...
+When I saw a Pretty Flower blooming in the abandoned Garden, I realized It was my friend which shared my fate.	Quando vi uma Pretty Flower florescendo no Jardim abandonado, percebi que era minha amiga, que compartilhava do meu destino. Flower
+Although it is a Common and Normal Flower to others, she gave me the reason to study again. I could achieve my goals because of her.	Embora seja uma Flor comum e normal para os outros, ela me deu um motivo para voltar a estudar. Consegui alcançar meus objetivos graças a ela. Flower
+copies of those books that	cópias daqueles livros que
+you were supposed to deliver.	você deveria entregar.
+Now hurry, I need to research!	Agora corra, preciso pesquisar!
+Isn't this such	Não é um lugar
+a beautiful place?	lindo?
+It's no wonder that	Não é de admirar que
+Scorpion which endures the	Scorpion que suporta o
+Strawberry jam	Strawberry jam
+you're not from	você não é daqui,
+around here are you?	é? Não é mesmo?
+It's nice to meet you!	Prazer em conhecê-lo!
+Ok so that's the first thing you need for the 'Golden Key' right?	Certo, então essa é a primeira coisa de que você precisa para o 'Golden Key', não é?
+^ff0000You must always wear these boots while gathering the materials for the 'Golden Key'.^000000	^ff0000Você deve sempre usar estas botas enquanto reúne os materiais para o 'Golden Key'.^000000
+A Candle	Um Candle
+Oh, great. I just finished making the 'Golden Key'!	Ah, ótimo. Acabei de terminar o 'Golden Key'!
+Oh, yes, you violent tempered child. I just finished making the 'Golden Key'.	Ah, sim, sua criança de gênio forte. Acabei de terminar o 'Golden Key'.
+- pours the Holy Water in it, -	- despeja a Holy Water nele, -
+So, that is why I helped you out by making the 'Golden Key'.	Foi por isso que ajudei você fazendo o 'Golden Key'.
+Pour Holy Water on him	Despejar Holy Water nele
+Buy a Guarana Candy.	Comprar um Guarana Candy.
+Hey thanks for the Coconut earlier it really helped me cool down.	Ei, obrigado pelo Coconut de antes, ele me ajudou muito a me refrescar.
+^3355FFNiren angrily grabbed the	^3355FFNiren agarrou, furioso, o
+I don't know why I've been	Não sei por que venho
+holding on to this hatred for	guardando este ódio há
+so long. I guess I can finally	tanto tempo. Acho que finalmente posso
+She loves children...	Ela adora crianças...
+She's like a mother to	Ela é como uma mãe para
+Is this wet, tattered	Será que este papel molhado
+piece of paper the bond	e rasgado é o vínculo
+of debt that you need?	da dívida de que você precisa?
+Press a Switch	Pressionar um Switch
+that I was going to let you	que eu ia deixar você
+in on, but if you don't want	participar, mas se você não quer
+to share, then neither do I!	dividir, então eu também não!
+Huh? Z Gang? Treasure?	Hã? Z Gang? Treasure?
+Ask About Treasure	Perguntar sobre o Treasure
+Treasure hunter...?	Caçador de Treasure...?
+''^FF0000Treasure]^000000'' part, right?	''^FF0000Treasure]^000000'', certo?
+can carry the Treasure	pode carregar o Treasure
+^3355FFThat Treasure Hunter in	^3355FFAquele Treasure Hunter em
+This Emerald... It must	Esta Emerald... Deve
+Hey, you were really	Ei, você ajudou muito
+a big help earlier.	mais cedo.
+Can we count on you	Podemos contar com você
+a war comin', but... It	uma guerra vindo, mas... Parece
+seems like a load of huey.	papo furado.
+The Z Gang's captured so	A Z Gang capturou
+^FF00002 scary lookin'	^FF00002 sujeitos de aparência assustadora
+spirit in you,	espírito em você,
+don't you? Heh!	não é mesmo? Hehe!
+I like you style~	Gosto do seu estilo~
+the files, a Red Key	os arquivos, uma Red Key
+with a clink. You decide	com um clique. Você decide
+to keep this ^000000Red Key^3355FF.^000000	ficar com esta ^000000Red Key^3355FF.^000000
+to move, there must be	se mover, deve haver
+something hidden behind it.^000000	algo escondido atrás dela.^000000
+hard to move with just	difícil de mover só com
+brute strength alone.^000000	força bruta.^000000
+and twist it in order to	e girá-lo para
+pry the picture off the wall.^000000	tirar o quadro da parede.^000000
+^3355FFBehind the picture, you	^3355FFAtrás do quadro, você
+find that the following	encontra os seguintes
+numbers are written:^000000	números escritos:^000000
+the picture. Perhaps you	o quadro. Talvez você
+should try something else.^000000	deva tentar outra coisa.^000000
+^3355FFThe following numbers	^3355FFOs seguintes números
+these numbers must have	esses números devem ter
+some kind of importance.^000000	algum tipo de importância.^000000
+^3355FFThere is a picture	^3355FFHá um quadro
+hanging on the wall.^000000	pendurado na parede.^000000
+Look beneath picture.	Olhe embaixo do quadro.
+^3355FFThere are some	^3355FFHá alguns
+picture, but now there is	quadro, mas agora não há
+no need to memorize them.^000000	necessidade de memorizá-los.^000000
+^3355FFThe drawer here	^3355FFA gaveta aqui
+but it's locked and	mas está trancada e
+you can't open it.^000000	você não consegue abri-la.^000000
+^3355FF The drawer here	^3355FF A gaveta aqui
+it's locked. Hopefully, you	está trancada. Com sorte, você
+can figure how to open it.^000000	vai descobrir como abri-la.^000000
+^3355FFYou insert the Red Key	^3355FFVocê insere a Red Key
+drawer. Inside, you find a	gaveta. Dentro, você encontra uma
+^000000Jackknife^3355FF that you decide	^000000Jackknife^3355FF que decide
+to take. After all, it might	levar. Afinal, pode ser
+be handy sometime.^000000	útil algum dia.^000000
+by doing that. You need	fazendo isso. Você precisa
+to try something else.^000000	tentar outra coisa.^000000
+^3355FFThis is the drawer	^3355FFEsta é a gaveta
+in which you found the	na qual você encontrou a
+^000000Jackknife^3355FF. It is now empty	^000000Jackknife^3355FF. Agora ela está vazia
+and devoid of purpose.^000000	e sem utilidade.^000000
+^3355FFYou've found a chest	^3355FFVocê encontrou um baú
+is completely utilitarian	totalmente utilitário
+and isn't suited for battle.^000000	e não adequado para combate.^000000
+^3355FFYou've found a chest,	^3355FFVocê encontrou um baú,
+there is a utility Axe	há um Axe utilitário
+laid on top of it.^000000	deixado em cima dele.^000000
+Take the utility Axe.	Pegar o Axe utilitário.
+^3355FFWithout shame or	^3355FFSem vergonha nem
+an ounce of guilt, you	um pingo de culpa, você
+pick up the utility ^000000Axe^3355FF	pega o ^000000Axe^3355FF utilitário
+and claim it as your own.^000000	e o reivindica como seu.^000000
+^3355FFThis is just a normal	^3355FFEste é apenas um barril
+a utility ^000000Axe^3355FF on top of	comum, com um ^000000Axe^3355FF utilitário em cima de
+constructed barrel.^000000	um barril bem construído.^000000
+you need something to	você precisa de algo para
+smash the barrel open.^000000	abrir o barril na pancada.^000000
+^3355FFAxe in hand, you lift	^3355FFMachado em punho, você levanta
+the barrel. Inside, you find a	o barril. Dentro, você encontra uma
+box topped with a metal plate.^000000	caixa com uma placa de metal no topo.^000000
+^3355FFThe numbers one	^3355FFOs números um
+top of the box you found,	no topo da caixa que você encontrou,
+like some kind of keypad...^000000	como se fosse uma espécie de teclado...^000000
+^3355FFDoing that probably won't	^3355FFFazer isso provavelmente não vai
+break open this keg. You'll	abrir este barril. Você vai
+I'm gonna plaster his	Vou esmagar a cara dele
+face all over the floor.	no chão todo.
+Wha...? I dunno if Digotz	O quê...? Não sei se o Digotz
+been a while, but I know	faz tempo, mas eu sei
+how Digotz talks, man.	como o Digotz fala, cara.
+Man, I need to blow off some	Cara, preciso descarregar um pouco
+^3131FF1 Bouquet^000000. The Holy Water	^3131FF1 Bouquet^000000. A Holy Water
+a way that I can let	um jeito de eu poder lhe contar meus segredos
+you into my confidence	e ganhar sua confiança
+without putting the efforts	sem precisar fazer esforço
+your Membership Card	seu Membership Card
+Membership Card to his	Membership Card dele
+(Whisper) I hope you will become his source of strength.	(Whisper) Espero que você se torne a fonte de força dele.
+Show Membership Card.	Mostrar Membership Card.
+bridge in Grim Reaper's	ponte de Grim Reaper
+for us! Alright, let me tell you about your first real job. As	para nós! Muito bem, vou lhe falar sobre o seu primeiro trabalho de verdade. Como
+able to get my prescription	conseguir minha receita
+refilled, that's all. ^333333*Haaak*	renovada, só isso. ^333333*Haaak*
+*Cough-cough-cooooooough!*^000000	*Tosse-tosse-tossseee!*^000000
+Leave him	Deixe-o
+you'll be alright?	você vai ficar bem?
+^333333*Haaaak* *Reeetch*^000000	^333333*Haaaak* *Reeetch*^000000
+^333333*Reeeeetch*	^333333*Reeeeetch*
+*Hhhh, Hhhhh, Hhhh*	*Hhhh, Hhhhh, Hhhh*
+*Haaaaack* *Retch*^000000	*Haaaaack* *Retch*^000000
+I better call it a day...	Acho melhor encerrar por hoje...
+Please ask my ^333333*Cough*^000000	Por favor, peça à minha ^333333*Tosse*^000000
+wife Siria in my home in	esposa Siria, na minha casa em
+^333333*Reeetch*^000000 Hugel for m-my	^333333*Reeetch*^000000 Hugel, o m-meu
+medicine. Th-thank you...	remédio. O-obrigado...
+^333333*Haaaaack* *Hhh, haaaack*^000000	^333333*Haaaaack* *Hhh, haaaack*^000000
+him medicine from Siria	o remédio da Siria
+^3355FFYou administer the	^3355FFVocê administra o
+who slowly regains	que lentamente recobra
+consciousness.^000000	a consciência.^000000
+^333333*Cough, cough*^000000	^333333*Tosse, tosse*^000000
+As they lost their jobs to guardians, they rose in rebellion called ^FF0000Mercenary Rebellion^000000.	Como perderam seus empregos para os guardiões, eles se rebelaram na chamada ^FF0000Mercenary Rebellion^000000.
+This Mercenary Rebellion was greatly responded to by the public.	Esta Mercenary Rebellion teve grande repercussão entre o público.
+I heard about the Mercenary Rebellion after everything was ended,	Fiquei sabendo da Mercenary Rebellion depois que tudo acabou,
+Mercenary Rebellion was a huge issue back then.	A Mercenary Rebellion foi um grande problema naquela época.
+And our effort has gained a fruitful result; the Imitations of Ymir's Heart Piece.	E o nosso esforço deu um resultado frutífero: as imitações do Ymir's Heart Piece.
+in the Mercenary Rebellion.	na Mercenary Rebellion.
+- You told him what you knew about the Mercenary Rebellion. -	- Você contou a ele o que sabia sobre a Mercenary Rebellion. -
+After we succeeded in creating the imitations of Ymir's Heart Piece,	Depois que conseguimos criar as imitações do Ymir's Heart Piece,
+Hmm...Mercenary Rebellion...?	Hmm... Mercenary Rebellion...?
+Mercenary soldiers lost their jobs	Soldados Mercenary perderam seus empregos
+Do you know any survivor of Mercenary Rebellion?	Você conhece algum sobrevivente da Mercenary Rebellion?
+Mercenary soldier groups in many areas	Grupos de soldados Mercenary em muitas áreas
+Today, we, "Republic Garrison",	Hoje, nós, o "Republic Garrison",
+On the very top paper, a period and a title saying 'Report of the **th Research'	Na folha do topo, um ponto final e um título dizendo 'Relatório da **ª Pesquisa'
+were written.	estavam escritos.
+Good, I must take this with me.	Bom, preciso levar isto comigo.
+^3355FFIt sounds like	^3355FFParece que
+this barrel wants	este barril quer
+Steamed Crab Nippers.^000000	Steamed Crab Nippers.^000000
+happen to be Torpy's	por acaso seja o
+father now, would you?	pai do Torpy agora, não é?
+Oh, you ran into my boy?	Ah, você encontrou meu garoto?
+1 Bundle of Food. Hmmm...	1 Bundle of Food. Hmmm...
+Rapier! Look, it's got	Rapier! Olhe, tem
+Jellopy anywhere! I meant,	Jellopy em lugar nenhum! Quer dizer,
+Spring. Er, he's not willing	Spring. Ah, ele não quer
+mouth! What the heck	boca! Que diabos
+is that supposed to be?	é isso que deveria ser?
+It's the world's	É o mais
+Spring. She's gone from my	Spring. Ela sumiu da minha
+access to the most powerful	acesso aos feitiços mais poderosos
+magic spells in the world,	do mundo,
+must be able to clean this	deve conseguir limpar este
+supposed to get	deveria conseguir
+you out of there?	tirar você daí?
+Fear not. I'm sure	Não tema. Tenho certeza de que
+Lottery Ticket, which also happens to be the minimum donation amount.	Lottery Ticket, que por acaso também é o valor mínimo de doação.
+can gain an audience with her.	pode conseguir uma audiência com ela.
+First, you will need a ^FF0000High	Primeiro, você vai precisar de um ^FF0000High
+Mysterious Building in the Volcano	Prédio Misterioso no Volcano
+Volcano near Veins. There	Volcano perto de Veins. Lá
+that File Folder?	aquele File Folder?
+provide strong and confident	oferecer uma liderança forte e confiante
+leadership to the people	ao povo
+be a good idea to totally	seja uma boa ideia
+expose her to the ugly	expor totalmente ela à feia
+truth. I'll try to be as	verdade. Vou tentar ser o mais
+Great, we can get	Ótimo, podemos
+started and m--	começar e e--
+Liar. You don't even know	Mentiroso. Você nem sabe
+in the Dancer Job Change	na Dancer Job Change
+that Dancer Job Change	que a Dancer Job Change
+Anything I can help	Posso ajudar em
+you with today?	você hoje?
+I'd like another Megaphone.	Gostaria de mais um Megaphone.
+a geological researcher	um pesquisador geológico
+instead of as a soldier.^000000)	em vez de como soldado.^000000)
+We must be ever	Devemos estar sempre
+but you never get to enjoy	mas você nunca chega a aproveitar
+the sensation of stepping	a sensação de pisar
+barefoot through the grass,	descalço na grama,
+lives? Did you already	vidas? Você já
+forget what you did	esqueceu o que fez
+here in Einbech?!	aqui em Einbech?!
+that ore? W-what	aquele minério? O-o que
+is it... Really?	é isso... É mesmo?
+It was	Foi
+Was only possible	Só foi possível
+with-- ^333333*Cough*^000000 --	com... ^333333*Tosse*^000000 ...
+Why, God?	Por quê, Deus?
+^3355FFShinokas's	^3355FFO corpo de Shinokas
+body has grown	está ficando
+cold to the touch.^000000	frio ao toque.^000000
+I'm stuck here doing all the	Estou preso aqui fazendo todo o
+work while the Lab Department Head goes out every freakin' day!	trabalho enquanto o Chefe do Departamento de Laboratório sai todo santo dia!
+While I'm slaving	Enquanto eu me mato
+machine with many cords	máquina com muitos cabos
+and folds of barbed wire.^000000	e dobras de arame farpado.^000000
+This area	Esta área
+You know. Something.	Você sabe. Alguma coisa.
+and you have total ^FF00005^000000.	e você tem um total de ^FF00005^000000.
+the ''Resurrection Kid!''	o "Resurrection Kid!"
+this time and I haven't properly expressed my gratitude. I'm sorry	desta vez e não expressei direito a minha gratidão. Desculpe
+if I've been too absorbed in my own problems. I may be poor, but I need to repay you somehow...	se estive muito absorto nos meus próprios problemas. Posso ser pobre, mas preciso retribuir de alguma forma...
+Why don't you have this	Por que você não fica com isto
+a Tuxedo? Ooh, I hope	um Tuxedo? Ooh, espero
+Calla ^FF00001 Flower^000000 for me.	Calla ^FF00001 Flower^000000 para mim.
+just give her ^FF00001 Flower^000000.	é só dar a ela ^FF00001 Flower^000000.
+daughter's Violin.	Violin da filha.
+But like all ladies, Lady Luck	Mas, como todas as damas, a Lady Luck
+^3355FFIt's a Warp Portal	^3355FFÉ um Warp Portal
+Hi, my name is %s. I'm the assistant of Monster Scholar Rumis Block.	Oi, meu nome é %s. Sou assistente do Monster Scholar Rumis Block.
+One of you must be guilty of ruining my Rune-Midgart Strawberry Cake!!!	Um de vocês é culpado por arruinar o meu Rune-Midgart Strawberry Cake!!!
+Tracking Satan Morroc is not or major concern anymore. Our expedition was formed in such hase that so may things can cause problems in this group.	Rastrear Satan Morroc não é mais a nossa maior preocupação. Nossa expedição foi formada com tanta pressa que muitas coisas podem causar problemas neste grupo.
+But, Rune-Midgart's Strawberry Cake! It's the best.	Mas o Rune-Midgart Strawberry Cake! É o melhor.
+Or... do you have any ^0000ffMystic Horns^000000 with you? Of course, I'm not saying that I want it for free. If you'd give me 5 ^0000ff5 Mystic Horns^000000, I'd give you my Rune-Midgart's Strawberry Cake.	Ou... você tem algum ^0000ffMystic Horns^000000 com você? Claro, não estou dizendo que quero de graça. Se você me der 5 ^0000ff5 Mystic Horns^000000, eu lhe darei o meu Rune-Midgart Strawberry Cake.
+You have Rune-Midgart's Strawberry Cake?	Você tem o Rune-Midgart Strawberry Cake?
+The Midgard Expedition is conducted by a group of explorers from the three countries of Rune Midgard and the Mercenary Association. We're here to explore the Ash-Vacuum.	A Expedição de Midgard é conduzida por um grupo de exploradores dos três países de Rune Midgard e da Mercenary Association. Estamos aqui para explorar o Ash-Vacuum.
+Shut up! It's creepy that you all look alike. Bring it on! I'm not afraid of you!	Cale a boca! É assustador que vocês sejam todos iguais. Bring it on! Não tenho medo de vocês!
+You have found a Dandelion Member who was killed by Rin.	Você encontrou um Dandelion Member que foi morto por Rin.
+Can you bring me a Dragon Egg?	Você pode me trazer um Dragon Egg?
+I heard that the cold side of the field outside of the Expedition Camp has a Unidentified Mineral that can't be found in Rune Midgard.	Ouvi dizer que o lado frio do campo fora do Expedition Camp tem um Unidentified Mineral que não pode ser encontrado em Rune Midgard.
+Ferlock? Also, please	Ferlock? Além disso, por favor,
+make sure that you come	certifique-se de voltar
+back with his reply, alright?	com a resposta dele, certo?
+brother, Captain Ferlock.	irmão, Captain Ferlock.
+enjoyed--he even became a	aproveitou... ele até se tornou
+tenured professor at Juno	professor titular na Juno
+University--Varmunt was never able to finance his own research.	University... Varmunt nunca conseguiu financiar a própria pesquisa.
+Maybe Captain Ferlock might	Talvez o Captain Ferlock possa
+When Captain Ferlock saw me	Quando o Captain Ferlock me viu
+sun. So, when Captain Ferlock	sol. Então, quando o Captain Ferlock
+Bill of Birds but lately they seem	Bill of Birds, mas ultimamente eles parecem
+I need some ^FF0000Bill of Birds^000000 for my, uh, research...	Preciso de ^FF0000Bill of Birds^000000 para a minha, hã, pesquisa...
+I have some Bill of Birds	Eu tenho um pouco de Bill of Birds
+since Spring, Peco Peco	desde a Spring, os Peco Peco
+Revenge on Luen's parents	Revenge dos pais de Luen
+^D96E26Familiar dungeon~full of monsters~and hunger in a maze~^000000	^D96E26Familiar calabouço~cheio de monstros~e fome em um labirinto~^000000
+You need to have ^FF0000Basic Skill level 6^000000 to use the storage service!!	Você precisa ter ^FF0000Basic Skill nível 6^000000 para usar o serviço de armazém!!
+Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and kelp downstairs, and send anchovies and drums to the gathering place. Let the rest stack assortatively in the corner!	Sea cucumbers, sea squirts, sea anemones à direita! Seaweed e kelp lá embaixo, e mandem as anchovas e os tambores para o ponto de encontro. O resto empilhem por tipo no canto!
+Seaweed, Sea cucumbers, sea squirts, sea anemones to the right! Seaweed and glasses downstairs! Send anchovies and drums to the gathering place! Let the rest stack assortatively in the corner!	Seaweed, Sea cucumbers, sea squirts, sea anemones à direita! Seaweed e óculos lá embaixo! Mandem as anchovas e os tambores para o ponto de encontro! O resto empilhem por tipo no canto!
+Seaweed and kiwi downstairs! Anchovies and cod to the gathering place! Let the rest stack assortatively in the corner?	Seaweed e kiwi lá embaixo! Anchovas e bacalhau para o ponto de encontro! O resto empilhamos por tipo no canto?
+You mean the Cleaning Brush!	Você quer dizer o Cleaning Brush!
+Then I will give you our '^0000FFCat Gamers Certificate^000000'.	Então vou lhe dar o nosso '^0000FFCat Gamers Certificate^000000'.
+I shall make a '^0000FFCat Gamers Certificate^000000' right away. Heh~	Vou fazer um '^0000FFCat Gamers Certificate^000000' agora mesmo. Hehe~
+Come back in an hour and I will get you a '^0000FFCat Gamers Certificate^000000'.	Volte em uma hora e eu lhe trarei um '^0000FFCat Gamers Certificate^000000'.
+Heh~ You want to get the '^0000FFCat Gamers Certificate^000000' faster. Heh~ It's not really easy to get such a certificate easily.	Hehe~ Você quer conseguir o '^0000FFCat Gamers Certificate^000000' mais rápido. Hehe~ Não é tão fácil conseguir um certificado assim.
+Heh~ I may be worrying too much... But, please wear this '^0000FFCat Gamers Certificate^000000', and play the game. Heh~	Hehe~ Talvez eu esteja me preocupando demais... Mas, por favor, use este '^0000FFCat Gamers Certificate^000000' e jogue. Hehe~
+Go find the other manager cat who is trying to get the Referee Certificate meow.	Vá procurar o outro gato gerente que está tentando conseguir o Referee Certificate, miau.
+Where is your Cat Gamers Certificate? It seems like nothing, but you can't play this game without it!	Cadê o seu Cat Gamers Certificate? Parece algo sem importância, mas você não pode jogar sem ele!
+Where is your Cat Gamers Certificate meow? It seems like nothing, but you can't play this game without it meow!	Cadê o seu Cat Gamers Certificate, miau? Parece algo sem importância, mas você não pode jogar sem ele, miau!
+But, you don't have the certificate yo~ Certificate helps you save the game record yo~ You must have it! yo~	Mas você não tem o Certificate, yo~ O Certificate ajuda a salvar o registro do jogo, yo~ Você precisa ter um! yo~
+Nyah~ Ong~ Certificate complete!!	Nyah~ Ong~ Certificate completo!!
+If people can stop being afraid by holding on to your old shirt button, then that button is a Spiritual Protection.	Se as pessoas podem deixar de sentir medo segurando o botão da sua camisa velha, então esse botão é uma Spiritual Protection.
+^4d4dffAs Mumbaki said, giving out some items to serve as a Spiritual Protection would be a good idea.	^4d4dffComo disse Mumbaki, distribuir alguns itens para servir como Spiritual Protection seria uma boa ideia.
+What would be adequate as a Spiritual Protection..^000000	O que seria adequado como Spiritual Protection..^000000
+While I'm working on the Spiritual Protection, you can give out the Holy Artifacts.	Enquanto eu trabalho na Spiritual Protection, você pode distribuir os Holy Artifacts.
+I found ways to build Spiritual Protection.	Encontrei maneiras de fazer a Spiritual Protection.
+You want to make a traditional Spiritual Protection?	Você quer fazer uma Spiritual Protection tradicional?
+If you are so enthusiastic about making a Spiritual Protection.	Se você está tão empolgado em fazer uma Spiritual Protection.
+I'll approve you as worthy if you bring all the materials for the Spiritual Protection!	Vou considerar você digno se trouxer todos os materiais para a Spiritual Protection!
+Now I'm going through the holy ritual to make a traditional Spiritual Protection.	Agora estou passando pelo ritual sagrado para fazer uma Spiritual Protection tradicional.
+Of course, you want to see how much better my Spiritual Protection is compared to that cheap Holy Artifact.	Claro, você quer ver o quanto a minha Spiritual Protection é melhor do que aquele Holy Artifact barato.
+Took the Spiritual Protection, despite her ridiculous logic and vigor.	Aceitou a Spiritual Protection, apesar da lógica e do vigor ridículos dela.
+Please wait while I make the Spiritual Protection.	Por favor, aguarde enquanto eu faço a Spiritual Protection.
+Love and Spiritual Protection for all.	Amor e Spiritual Protection para todos.
+Materials for making a Spiritual Protection are	Os materiais para fazer uma Spiritual Protection são
+It's all thanks to %s for changing the atmosphere of the house. It seems like we were saved by the Holy Artifact and Spiritual Protection.	É tudo graças a %s por mudar o clima da casa. Parece que fomos salvos pelo Holy Artifact e pela Spiritual Protection.
+Give Spiritual Protection	Dar Spiritual Protection
+A new Spiritual Protection?	Uma nova Spiritual Protection?
+A new Spiritual Protection.	Uma nova Spiritual Protection.
+This Spiritual Protection will also protect us.	Esta Spiritual Protection também vai nos proteger.
+- Delivered Romel his Spiritual Protection.-	- Entregou a Spiritual Protection a Romel. -
+^4d4dffThere is no Spiritual Protection to give to Talah.^000000	^4d4dffNão há nenhuma Spiritual Protection para entregar a Talah.^000000
+Is this a new Spiritual Protection?	Esta é uma Spiritual Protection nova?
+Talah can sleep well now with the Spiritual Protection.	Talah agora pode dormir bem com a Spiritual Protection.
+- Delivered new Spiritual Protection to Talah.-	- Entregou uma nova Spiritual Protection a Talah. -
+^4d4dffThere is no Spiritual Protection to give to Woeon.^000000	^4d4dffNão há nenhuma Spiritual Protection para entregar a Woeon.^000000
+Phew~ A new Spiritual Protection?	Ufa~ Uma Spiritual Protection nova?
+-Delivered Spiritual Protection to Woeon.-	- Entregou a Spiritual Protection a Woeon. -
+Spiritual Protection?	Spiritual Protection?
+I appreciate you taking care of the expiration dates of my Spiritual Protection.	Agradeço por cuidar das datas de validade das minhas Spiritual Protection.
+^4d4dffThere is no Spiritual Protection to give to Pandoi.^000000	^4d4dffNão há nenhuma Spiritual Protection para entregar a Pandoi.^000000
+Good. A new Spiritual Protection.	Bom. Uma Spiritual Protection nova.
+-Delivered Spiritual Protection to Pandoi.-	- Entregou a Spiritual Protection a Pandoi. -
+The Spiritual Protection you gave me before works fine.	A Spiritual Protection que você me deu antes funciona bem.
+^4d4dffThere is no Spiritual Protection to give to Pedro the Sailor.^000000	^4d4dffNão há nenhuma Spiritual Protection para entregar a Pedro the Sailor.^000000
+A newly made Spiritual Protection.	Uma Spiritual Protection recém-feita.
+-Delivered the Spiritual Protection to Pedro the Sailor.-	- Entregou a Spiritual Protection a Pedro the Sailor. -
+I mean... Miss Diwata... Isn't feeling very well and, even with the Spiritual Protection	Quer dizer... A senhorita Diwata... não está se sentindo muito bem e, mesmo com a Spiritual Protection
+- Familiar souls are approaching Diwata. -	- Almas Familiar estão se aproximando de Diwata. -
+No Offering Bouquet...!!!	Sem Offering Bouquet...!!!
+- The Offering Bouquet... -	- O Offering Bouquet... -
+Give the Bouquet.	Entregar o Bouquet.
+Give Cast-Iron Caldron.	Entregar Cast-Iron Caldron.
+The Spiritual Protection is proof that I've got my cauldron,	A Spiritual Protection é a prova de que eu tenho o meu caldeirão,
+But of course there is a way to stop their pranks. You know about the Inside-out Shirt? You can either wear your top inside-out.	Mas é claro que existe um jeito de acabar com as travessuras deles. Você conhece a Inside-out Shirt? Você pode vestir sua blusa do avesso.
+Treasure?	Treasure?
+retrieve two ^FF0000Lost Belongings^000000 from Tiyanak	recuperar dois ^FF0000Lost Belongings^000000 de Tiyanak
+retrieve two ^FF0000Lost Belongings^000000	recuperar dois ^FF0000Lost Belongings^000000
+Retrieve Seven ^FF0000Lost Belongings^000000 from Tiyanak	Recupere sete ^FF0000Lost Belongings^000000 de Tiyanak
+You are looking for two of his ^FF0000Lost Belongings^000000?	Você está procurando dois dos ^FF0000Lost Belongings^000000 dele?
+This... is our child's ^FF0000Lost Belongings^000000	Isto... são os ^FF0000Lost Belongings^000000 do nosso filho
+seven ^FF0000Lost Belongings^000000	sete ^FF0000Lost Belongings^000000
+Retrieve seven ^FF0000Lost Belongings^000000 from Tiyanak	Recupere sete ^FF0000Lost Belongings^000000 de Tiyanak
+You are looking for seven ^FF0000Lost Belongings^000000	Você está procurando sete ^FF0000Lost Belongings^000000
+These are clearly ^FF0000Lost Belongings^000000	Estes são claramente ^FF0000Lost Belongings^000000
+You are looking for three ^FF0000Lost Belongings^000000	Você está procurando três ^FF0000Lost Belongings^000000
+These are ^FF0000Lost Belongings^000000 of my father.	Estes são os ^FF0000Lost Belongings^000000 do meu pai.
+You are looking for five ^FF0000Lost Belongings^000000 of my child?	Você está procurando cinco ^FF0000Lost Belongings^000000 do meu filho?
+Why do you have five ^FF0000Lost Belongings^000000 of my child?	Por que você tem cinco ^FF0000Lost Belongings^000000 do meu filho?
+Well..... Carrot, is it? Anyway it's being called with that name in your land... I don't really have any expectation. Sorry. I just was talking myself before. Please do prepare 100 of them.	Bem..... Carrot, é isso? De qualquer forma, é assim que chamam na sua terra... Não tenho muitas esperanças. Desculpe. Eu só estava falando sozinho. Por favor, prepare 100 deles.
+It's said that there had been an explosion in the pub. People say it was because of some vegetable named Pumpkin which was being thoroughly roasted on the fire.	Dizem que houve uma explosão na taverna. As pessoas falam que foi por causa de um vegetal chamado Pumpkin, que estava sendo assado no fogo.
+I got you a request named ^990099Dangerous Plant Removal^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.	Consegui para você uma missão chamada ^990099Dangerous Plant Removal^000000. Você pode conferir os detalhes da missão e a quem se reportar abrindo a ^990099Janela de Missões^000000.
+Oh. Monster?	Ah. Monster?
+^0000ffPPL Removal version.^000000	^0000ffPPL Removal version.^000000
+make the ^8B4513Jaty Crown^000000...	fazer a ^8B4513Jaty Crown^000000...
+The ^006400Jaty Crown^000000 has been known to have miraculous power since the time of the ancients.	A ^006400Jaty Crown^000000 é conhecida por ter um poder milagroso desde os tempos dos antigos.
+I am unsure of what is missing but that traveler could be big help in creating the ^006400Jaty Crown^000000.	Não sei ao certo o que está faltando, mas aquele viajante poderia ajudar muito na criação da ^006400Jaty Crown^000000.
+This ^8B4513Cendrawasih Feather^000000 was owned by our first tribe leader when the crown was originally created.	Esta ^8B4513Cendrawasih Feather^000000 pertencia ao nosso primeiro líder da tribo, quando a coroa foi criada originalmente.
+Keeping our culture and tradition is very important.	Manter nossa cultura e tradição é muito importante.
+a ^006400Mercenary^000000 for this	um ^006400Mercenary^000000 para este
+Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.	Ver você com um ^006400Mercenary^000000 definitivamente me faz confiar mais em você.
+About Mercenary and Pets...	Sobre Mercenary e Pets...
+Depending on what you need, ^006400Mercenary^000000 and ^006400Pet^000000 can be used in various ways.	Dependendo do que você precisa, o ^006400Mercenary^000000 e o ^006400Pet^000000 podem ser usados de várias maneiras.
+In order to employ a Mercenary	Para contratar um Mercenary
+Go find the ^006400Mercenary Guild^000000	Procure o ^006400Mercenary Guild^000000
+That aside... you can get a ^006400Mercenary^000000 from the Mercenary Guild and you can get a ^006400Pet^000000 by trading or buying it from another player.	Mudando de assunto... você pode conseguir um ^006400Mercenary^000000 no Mercenary Guild, e um ^006400Pet^000000 você consegue trocando ou comprando de outro jogador.
+Now, do you understand a bit more about using a ^006400Mercenary^000000 and a ^006400Pet^000000? I hope you get a chance to use them in the future.	Então, você entendeu um pouco mais sobre como usar um ^006400Mercenary^000000 e um ^006400Pet^000000? Espero que você tenha a chance de usá-los no futuro.
+Treasure Box daily at midnight	Treasure Box diariamente à meia-noite
+and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	e o líder do clã pode abrir as ^006400Treasure Box^000000 à ^0000FFmeia-noite de cada dia^000000.
+Name, Monster Attributes	Nome, Atributos do Monster
+Banana roll or stripe straw... anything.	Banana roll ou stripe straw... qualquer coisa.
+Greetings young adventurer! I represent the Midgardian Mercenary Mission.	Saudações, jovem aventureiro! Eu represento a Midgardian Mercenary Mission.
+Lots of missions such as a Monster Hunting, Delivery Goods, Finding People.	Muitas missões, como Caça a Monstros, Entrega de Mercadorias e Busca de Pessoas.
+Puppet Master's Agony	Puppet Master's Agony
+-- Puppet Master Woonute --	-- Puppet Master Woonute --
+It is easy to find from monsters at Turtle Island or at Glastheim.	É fácil encontrar nos monstros da Turtle Island ou de Glastheim.
+I thought they are the same because they look the same. Is it only me? I can not distinguish. Hunt 30 of each Green, Orange and Blue ones just to be sure.	Achei que fossem iguais porque são parecidos. Será que só eu penso assim? Não consigo distinguir. Cace 30 de cada um: Green, Orange e Blue, só para ter certeza.
+Orange beard gluey mushroom...	Cogumelo grudento de barba Orange...
+Sanctuary in Rachel is prohibited to normal people from entering. You gotta know that.	O Sanctuary de Rachel é proibido para pessoas comuns. Você precisa saber disso.
+Find and get rid of 30 Dark Incarnation of Morocc.	Encontre e acabe com 30 Dark Incarnation of Morocc.
+This one is weird.. But he is also is an Incarnation of Morocc.	Este é estranho... Mas ele também é um Incarnation of Morocc.
+Please make a story after hunting at least 30 Ghost Incarnation of Morocc!	Por favor, faça um relato depois de caçar pelo menos 30 Ghost Incarnation of Morocc!
+^660066In order to create the essence of lava, you must refine 40 Burning Hearts at the hottest place on the 2nd floor of the Thor's Volcano Dungeon.^000000	^660066Para criar a essência de lava, você deve refinar 40 Burning Hearts no lugar mais quente do 2º andar do Thor's Volcano Dungeon.^000000
+^660066The essence of flame can be refined on stable ground on the 1st floor of the Thor's Volcano Dungeon. 10 Love Coals are necessary to refine the essence.^000000	^660066A essência de chama pode ser refinada em terreno estável no 1º andar do Thor's Volcano Dungeon. São necessários 10 Love Coals para refinar a essência.^000000
+Emotion List	Emotion List
+Shield Type, Defense 45, Slot 1	Shield Type, Defesa 45, Slot 1
+Shield Type, Defense 70, Slot 1	Shield Type, Defesa 70, Slot 1
+Dagger Type, ATK 120, Slot 1	Dagger Type, ATK 120, Slot 1
+Dagger Type, ATK 50, Weapon Lvl. 4 Slot 1	Dagger Type, ATK 50, Nível de arma 4, Slot 1
+Enter Treasure Room	Enter Treasure Room
+Would you to go to our Treasure Room? Only you, the Guild Master, are allowed to enter this room.	Você gostaria de ir à nossa Treasure Room? Somente você, o líder do clã, tem permissão para entrar nesta sala.
+Enter Treasure room.	Enter Treasure room.
+been hearing about. Now, are^FFFFFF ^000000 you familiar with Comodo Cheese?	ouvindo falar. Agora,^FFFFFF ^000000 você conhece o Comodo Cheese?
+^3131FFYou give Captain Ferlock	^3131FFVocê entrega ao Capitão Ferlock
+And you have won ^DE2B21%s^000000 more than ^0000FF%s^000000's ^DE2B21%s^000000 winning streak yo~ New record yo~ Congrats yo~	E você venceu ^DE2B21%s^000000 a mais que a sequência de ^0000FF%s^000000 de ^DE2B21%s^000000 vitórias yo~ Novo recorde yo~ Parabéns yo~
+-Save	-Salvar
+-Use Storage	-Usar Armazém
+-Rent a Cart	-Alugar um Carrinho
+-Guide	-Guia
+-Other Information Check	-Verificar Outras Informações
+-Use Teleport Service	-Usar Serviço de Teleporte
+-Use Guild Storage	-Usar Armazém do Clã
+Byalan, Level 4	Byalan, Nível 4
+Clock Tower, Basement 3	Clock Tower, Subsolo 3
+Glastheim Entrance	Entrada de Glastheim
+Toy Factory, Level 2	Toy Factory, Nível 2
+Clock Tower, Level 3	Clock Tower, Nível 3
+Lava Dungeon, Level 2	Lava Dungeon, Nível 2
+-> Next Page	-> Próxima Página
+<- Back	<- Voltar
+== Cancel ==	== Cancelar ==
+Back/Exit	Voltar/Sair
+Money Changer	Cambista
+I can exchange your coins. What do you need?	Posso trocar suas moedas. O que você precisa?
+You don't have enough coins!	Você não tem moedas suficientes!
+Here is your exchange.	Aqui está a sua troca.
+You are helpless.	Você está indefeso.
+That means that you never regret anything!	Isso significa que você nunca se arrepende de nada!
+to forge a good weapon.	para forjar uma boa arma.
+All the successful men in the history tried their best!	Todos os homens de sucesso da história se esforçaram ao máximo!
+I handed the letter to Captain Ferlock.	Entreguei a carta ao Capitão Ferlock.
+You finished reading the letter?	Você terminou de ler a carta?
+Already finished reading?	Já terminou de ler?
+Give him Tarlock's Letter.	Entregue a ele a Carta de Tarlock.
+Here are the items I've found.	Aqui estão os itens que encontrei.
+Civil Services	Serviços Civis
+Archive Room	Sala de Arquivos
+Situation Room	Sala de Situação
+Residential Zone 1	Zona Residencial 1
+Residential Zone 2	Zona Residencial 2
+Residential Zone 3	Zona Residencial 3
+Pub Burman Flone	Pub Burman Flone
+Battle Station	Posto de Batalha
+Galten Quarters	Alojamentos Galten
+Why don't you go to ^A2314BMalangdo^000000?	Por que você não vai para ^A2314BMalangdo^000000?
+Huh! You are so annoying. Let me send you to ^A2314BMalangdo^000000 for ^0000FF1000 Zeny^000000.	Hunf! Você é muito chato. Deixe-me enviar você para ^A2314BMalangdo^000000 por ^0000FF1000 Zeny^000000.
+You have a little relationship with fleet of cat. I'll give you special discount price ^0000FF999 Zeny^000000 to ^A2314BMalangdo^000000, because you have relationship with fleet.	Você tem um certo vínculo com a frota dos gatos. Vou lhe dar um preço especial de ^0000FF999 Zeny^000000 para ^A2314BMalangdo^000000, porque você tem vínculo com a frota.
+Where is the money? You don't have a sense of honor.	Cadê o dinheiro? Você não tem senso de honra.
+You gave several help to our cat's fleet so let me give you special that with 50% discount price ^0000FF500 Zeny^000000. I'll send you to ^A2314BMalangdo^000000.	Você ajudou bastante a frota dos gatos, então vou lhe dar um preço especial com 50% de desconto: ^0000FF500 Zeny^000000. Vou enviar você para ^A2314BMalangdo^000000.
+You don't have any money for paying 50% discount price? I can't believe it.	Você não tem dinheiro nem para pagar com 50% de desconto? Não acredito.
+Have a nice day in Malangdo.	Tenha um bom dia em Malangdo.
+It is difficult for free.	De graça é difícil.
+Have a full of fortune day in Malangdo...	Tenha um dia cheio de sorte em Malangdo...
+It is difficult even though you have a relationship with the fleet.	É difícil, mesmo você tendo vínculo com a frota.
+Thanks, have a wonderful trip.	Obrigado, tenha uma ótima viagem.
+There are full of fortune and jackpot in Malangdo.	Há muita sorte e jackpots em Malangdo.
+Oh my god. You don't have 500 zeny? It is difficult for free.	Meu Deus. Você não tem 500 zeny? De graça é difícil.
+Have a nice trip and come again.	Tenha uma boa viagem e volte sempre.
+Free for the hero of our fleet!!	De graça para o herói da nossa frota!!
+No one objects to the hero of our fleet staying in Malangdo...	Ninguém se opõe a que o herói da nossa frota fique em Malangdo...
+Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Ho~ Você procura um chapéu muito único, meu amigo. Você tem ótimo discernimento.
+Ho~ You are looking for a very unique headgear, my friend. You have great discernment.	Ho~ Você procura um chapéu muito único, meu amigo. Você tem ótimo discernimento.
+Ho~ You are looking for a very precious weapon, my friend. You have great discernment.	Ho~ Você procura uma arma muito preciosa, meu amigo. Você tem ótimo discernimento.
+Ho~ You are looking for a very rare accessory, my friend. You have great discernment.	Ho~ Você procura um acessório muito raro, meu amigo. Você tem ótimo discernimento.
+I need ^0000ff1000 ^000000Bloody Coins and ^0000ff+9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Do you have enough materials?	Preciso de ^0000ff1000 ^000000Bloody Coins e ^0000ff+9 ou superior Lush Rose^000000 para ^0000ffCeline's Ribbon^000000. Você tem materiais suficientes?
+You should prepare ^0000ff1000 ^000000Bloody Coins and one ^0000ff +9 or greater Lush Rose^000000 for ^0000ffCeline's Ribbon^000000. Don't forget!	Você deve preparar ^0000ff1000 ^000000Bloody Coins e uma ^0000ff +9 ou superior Lush Rose^000000 para ^0000ffCeline's Ribbon^000000. Não esqueça!
+Are you really going to trade them? ^ff0000The refine levels, effects, and card of the item will disappear and you cannot get a refund^000000. Please consider it!	Você realmente vai trocá-los? ^ff0000Os níveis de refinamento, os efeitos e a carta do item vão desaparecer e você não poderá pedir reembolso^000000. Pense bem!
+I need ^0000ff2000 ^000000Bloody Coins and one ^0000ffGrand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Do you have enough materials?	Preciso de ^0000ff2000 ^000000Bloody Coins e uma ^0000ffGrand Cross (slot)^000000 para ^0000ffNoble Cross^000000. Você tem materiais suficientes?
+You should prepare ^0000ff 2000 ^000000Bloody Coins and one ^0000ff Grand Cross (slot)^000000 for ^0000ffNoble Cross^000000. Don't forget!	Você deve preparar ^0000ff 2000 ^000000Bloody Coins e uma ^0000ff Grand Cross (slot)^000000 para ^0000ffNoble Cross^000000. Não esqueça!
+I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?	Preciso de ^0000ff1000 ^000000Bloody Coins e um de cada: ^0000ffHurt Mind, Kind Heart e Red Lantern ^000000para ^0000ffEvilspirit Gloves^000000. Você tem materiais suficientes?
+You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!	Você deve preparar ^0000ff1000 ^000000Bloody Coins e um de cada: ^0000ffHurt Mind, Kind Heart e Red Lantern ^000000para ^0000ffEvilspirit Gloves^000000. Não esqueça!
+Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.	Você realmente vai trocá-los? ^ff0000Os efeitos e a carta do item vão desaparecer e você não poderá pedir reembolso^000000. Além disso, se você tiver itens do mesmo tipo, não sei qual será escolhido. Pense nisso.
+You blow hot and cold, this fickle friend.!	Ora quer, ora não quer, amigo indeciso!
+Wise! The third enchantment is too greedy.	Sábio! O terceiro encantamento é ganância demais.
+Strength	Força
+Intelligence	Inteligência
+Agility	Agilidade
+Dexterity	Destreza
+^999999Armor-[Not equipped]^000000	^999999Armadura-[Não equipada]^000000
+^999999Left Hand-[Not equipped]^000000	^999999Mão Esquerda-[Não equipada]^000000
+^999999Right Hand-[Not equipped]^000000	^999999Mão Direita-[Não equipada]^000000
+^999999Garment-[Not equipped]^000000	^999999Capa-[Não equipada]^000000
+^999999Accessory-[Not equipped]^000000	^999999Acessório-[Não equipado]^000000
+^999999Helm-[Not equipped]^000000	^999999Elmo-[Não equipado]^000000
+Dwell the power of '^F2766EWill of Warrior^000000'	Infundir o poder de '^F2766EWill of Warrior^000000'
+Not enough ^999999'Will of Warrior'^000000	^999999'Will of Warrior'^000000 insuficiente
+Dwell the power of '^952420Thirst for Blood^000000'	Infundir o poder de '^952420Thirst for Blood^000000'
+Not enough ^999999'Thirst for Blood'^000000	^999999'Thirst for Blood'^000000 insuficiente
+Consume the '^88C6F7Chill of the Dead^000000'	Consumir '^88C6F7Chill of the Dead^000000'
+Not enough ^999999'Chill of the Dead'^000000	^999999'Chill of the Dead'^000000 insuficiente
+^999999Not enough 'Chill of the Dead'^000000	^999999'Chill of the Dead' insuficiente^000000
+Remove the power of '^F2766EWill of Warrior^000000'	Remover o poder de '^F2766EWill of Warrior^000000'
+^999999There's no power to remove^000000	^999999Não há poder para remover^000000
+Remove the power of '^952420Thirst for Blood^000000'	Remover o poder de '^952420Thirst for Blood^000000'
+Upper Hat	Chapéu Superior
+Left hand	Mão esquerda
+Right hand	Mão direita
+Socket	Slot
+Alright, let's do it!	Certo, vamos lá!
+I got it. Just do it quickly!	Entendi. Faça logo!
+Explanation	Explicação
+^ff3333Cannot exchange to higher level coin^000000	^ff3333Não é possível trocar por moeda de nível superior^000000
+^aaaaaaExchange to higher level coin (Not enough)^000000	^aaaaaaTrocar por moeda de nível superior (insuficiente)^000000
+^ff3333Cannot exchange to lower level coin^000000	^ff3333Não é possível trocar por moeda de nível inferior^000000
+^aaaaaaExchange to lower level coin (Not enough)^000000	^aaaaaaTrocar por moeda de nível inferior (insuficiente)^000000
+High	Alto
+Low	Baixo
+No, I'll purchase with cans.	Não, vou comprar com latas.
+I don't want to purchase any.	Não quero comprar nada.
+(^2502FDAble to Replicate^000000)	(^2502FDPode ser replicado^000000)
+(^777777Insufficient ingredients^000000)	(^777777Ingredientes insuficientes^000000)
+Exchange my 17 Carat Diamond for zeny...	Trocar meu 17 Carat Diamond por zeny...
+ATK Type	Tipo ATK
+Critical Type	Tipo Crítico
+Evasion Type	Tipo Esquiva
+Healer Type	Tipo Curandeiro
+Spell Ability 1	Habilidade Mágica 1
+Assist Ability 1	Habilidade de Apoio 1
+Assist Ability 2	Habilidade de Apoio 2
+Range Type	Tipo Distância
+Physical Type	Tipo Físico
+Spell Ability 2	Habilidade Mágica 2
+Petrify	Petrificação
+Frozen	Congelamento
+^0000ffNext^000000	^0000ffPróximo^000000
+I want arrows	Quero flechas
+[Shield] [Armor] [Garment]	[Escudo] [Armadura] [Capa]
+[Helmet] [Accessory] [Shoes]	[Elmo] [Acessório] [Calçado]
+[Sword] [Spear] [Axe] [Katar]	[Espada] [Lança] [Machado] [Katar]
+[Mace] [Staff] [Fist] [Book]	[Maça] [Cajado] [Punho] [Livro]
+[Bow] [Gun] [Musical Instrument] [Whip]	[Arco] [Arma de Fogo] [Instrumento Musical] [Chicote]
+Head upper	Cabeça superior
+Accessory 1	Acessório 1
+Accessory 2	Acessório 2
+Head middle	Cabeça central
+Head lower	Cabeça inferior
+- [Empty]	- [Vazio]
+Shadow	Sombrio
+Ghost	Fantasma
+Medium	Médio
+Small	Pequeno
+Big	Grande
+Formless	Amorfo
+Animal	Animal
+Plant	Planta
+Insect	Inseto
+Fish	Peixe
+Demon	Demônio
+Demihuman	Semi-humano
+Angel	Anjo
+Dragon	Dragão
+Stat	Atributos
+Skill	Habilidade
+Grade	Grau
+Default	Padrão
+Entrance to Mora	Entrada de Mora
+Near Eclage	Perto de Eclage
+Near Splendide	Perto de Splendide
+Midgard Allied Forces Post	Posto das Forças Aliadas de Midgard
+Manuk Field	Campo de Manuk
+Near El Dicastes	Perto de El Dicastes
+Increases damage of Rampage Blaster by 15%.	Aumenta o dano de Rampage Blaster em 15%.
+Increases damage of Arrow Storm by 10%.	Aumenta o dano de Arrow Storm em 10%.
+Increases damage of Psychic Wave by 10%.	Aumenta o dano de Psychic Wave em 10%.
+Increases damage of Dragon Breath - Water by 10%.	Aumenta o dano de Dragon Breath - Water em 10%.
+Increases damage of Cart Cannon by 10%.	Aumenta o dano de Cart Cannon em 10%.
+Increases damage of Crimson Rock by 10%.	Aumenta o dano de Crimson Rock em 10%.
+Increases damage of Triangle Shot by 15%.	Aumenta o dano de Triangle Shot em 15%.
+Increases damage of Axe Tornado by 15%.	Aumenta o dano de Axe Tornado em 15%.
+Increases damage of Severe Rainstorm by 15%.	Aumenta o dano de Severe Rainstorm em 15%.
+Increases damage of Adoramus by 15%.	Aumenta o dano de Adoramus em 15%.
+Increases damage of Banishing Point by 15%.	Aumenta o dano de Banishing Point em 15%.
+Increases damage of Rolling Cutter by 15%.	Aumenta o dano de Rolling Cutter em 15%.
+Increases damage of Knuckle Arrow by 15%.	Aumenta o dano de Knuckle Arrow em 15%.
+Increases damage of Diamond Dust by 15%.	Aumenta o dano de Diamond Dust em 15%.
+Increases damage of Fatal Menace by 15%.	Aumenta o dano de Fatal Menace em 15%.
+Increases damage of Eswhoo by 20%.	Aumenta o dano de Eswhoo em 20%.
+Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.	Aumenta o dano de Falling Star, Solar Burst e Full Moon Kick em 20%.
+Increases damage of Swirling Petal by 25%.	Aumenta o dano de Swirling Petal em 25%.
+Increases damage of Flaming Petals by 20%.	Aumenta o dano de Flaming Petals em 20%.
+Increases damage of Hammer of God and Round Trip by 20%.	Aumenta o dano de Hammer of God e Round Trip em 20%.
+Increases damage of Picky Peck and Catnip Meteor by 20%.	Aumenta o dano de Picky Peck e Catnip Meteor em 20%.
+Increases damage of Aimed Bolt by 15%.	Aumenta o dano de Aimed Bolt em 15%.
+Increases damage of Arms Cannon by 15%.	Aumenta o dano de Arms Cannon em 15%.
+Increases damage of Judex by 15%.	Aumenta o dano de Judex em 15%.
+Increases damage of Comet by 15%.	Aumenta o dano de Comet em 15%.
+Increases damage of Ray of Genesis by 15%.	Aumenta o dano de Ray of Genesis em 15%.
+Increases damage of Ignition Break by 15%.	Aumenta o dano de Ignition Break em 15%.
+Increases damage of Crazy Weed by 20%.	Aumenta o dano de Crazy Weed em 20%.
+Increases damage of Reverberation by 15%.	Aumenta o dano de Reverberation em 15%.
+1% chance to absorb 1% physical damage into HP.	1% de chance de absorver 1% do dano físico como HP.
+1% chance to absorb 1% physical damage into SP.	1% de chance de absorver 1% do dano físico como SP.
+Decreases Fixed Casting Time of all skills by 0.5 seconds.	Reduz o tempo de conjuração fixo de todas as habilidades em 0.5 segundos.
+Decreases Fixed Casting Time of all skills by 0.3 seconds.	Reduz o tempo de conjuração fixo de todas as habilidades em 0.3 segundos.
+Enables the use of Level 3 Double Attack.	Permite usar Double Attack de nível 3.
+Increases Critical Damage by 20%.	Aumenta o dano crítico em 20%.
+Decreases Variable Casting Time by 10%.	Reduz o tempo de conjuração variável em 10%.
+Increases Critical Damage by 15%. Enables Double Attack Level 3 if you have learned Katar Mastery Level 10	Aumenta o dano crítico em 15%. Permite Double Attack de nível 3 se você tiver aprendido Katar Mastery de nível 10
+Magic Card Album! Whoaaa!	Álbum de Cartas Mágico! Uau!
+Is this some kind of fraud? Huh?	Isso é algum tipo de fraude? Hein?
+Is this some kind of fraud?	Isso é algum tipo de fraude?
+Brush.	Escova.
+I caught a lot of strange fishes!	Peguei um monte de peixes estranhos!
+I met an Admiral Tomas...	Encontrei um Almirante Tomas...
+You've delivered the message, so let's get away.	Você entregou a mensagem, então vamos embora.
+You didn't deliver the right message, but let's still get away.	Você não entregou a mensagem certa, mas vamos embora mesmo assim.
+Last	Último
+Hmm, we are even. Let's play again.	Hmm, empatamos. Vamos jogar de novo.
+I lost!	Eu perdi!
+So I win!!	Então eu ganhei!!
+Hmm, we are even. Let's play again meow.	Hmm, empatamos. Vamos jogar de novo, miau.
+I lost meow!	Eu perdi, miau!
+So I win meow!!	Então eu ganhei, miau!!
+You waved the flag	Você agitou a bandeira
+You didn't wave the flag	Você não agitou a bandeira
+Not enough Flag Points, could not wave	Pontos de Bandeira insuficientes, não foi possível agitar
+Didn't wave	Não agitou
+Did wave	Agitou
+Enchant Archangel Wing	Encantar Archangel Wing
+^999999You do not have enough zeny!^000000	^999999Você não tem Zeny suficiente!^000000
+^999999You have not equipped the Archangel Wing!^000000	^999999Você não equipou a Archangel Wing!^000000
+Oh, you completed all your requests. Confirmation complete.	Oh, você completou todos os seus pedidos. Confirmação concluída.
+It's done. You can't start any other request till tomorrow, why don't you go to the famous pub and rest?	Pronto. Você não pode começar outro pedido até amanhã. Por que não vai descansar no famoso pub?
+Quantity check finished. Ahhh, you going to rest? Then why don't you visit the famous pub of the Capital? They have no yummy food though....	Verificação de quantidade concluída. Ahhh, vai descansar? Então por que não visita o famoso pub da Capital? Mas a comida lá não é nada gostosa....
+Well received. One less thing to worry about now.	Recebido. Uma preocupação a menos agora.
+Vermillion on the Beach.	Vermillion on the Beach.
+The Knits at the square are interested in Ahat.	Os Knits da praça estão interessados em Ahat.
+I heard from Pioms that most of the Saphas are interested in the minister.	Ouvi dos Pioms que a maioria dos Saphas está interessada no ministro.
+Galtens are interested in the Cat Merchant for their cat ears.	Os Galtens estão interessados no Mercador Gato por causa das orelhas de gato dele.
+Rock Pile	Pilha de Pedras
+Dirt Pile	Monte de Terra
+Split Earth	Terra Rachada
+Try to knock down the rock pile.	Tente derrubar a pilha de pedras.
+Study the pile closely.	Examine bem a pilha.
+Stomp on it with your feet.	Pise nela com os pés.
+Poke around in the dirt pile.	Remexa no monte de terra.
+Bare handed	De mãos nuas
+Midsection punch	Soco no abdômen
+Headbutt	Cabeçada
+Wiggle wiggle	Remexe remexe
+Screw punch	Soco parafuso
+Mumble muble	Resmunga resmunga
+Fruit-Carrying Insects	Insetos Carregadores de Frutas
+Flowery Hunters	Caçadores Floridos
+Small but Ferocious...	Pequenos, mas Ferozes...
+An Unknown Grudge	Um Rancor Desconhecido
+Blondie Ann	Ann Loira
+Material for the Preservative	Material para o Conservante
+A Symbol of Resistance	Um Símbolo de Resistência
+Material for First Aid Kits	Material para Kits de Primeiros Socorros
+Symbols of Courage	Símbolos de Coragem
+Good for Stamina...	Bom para o Vigor...
+The Latest Trend in Talismans	A Última Moda em Talismãs
+Keep Your Valuables Safe	Mantenha Seus Valores em Segurança
+Material for Knee Protectors	Material para Joelheiras
+Poison for Poison...	Veneno contra Veneno...
+Don't Slip and Fall	Não Escorregue e Caia
+As you shake the palm tree...	Enquanto você sacode a palmeira...
+As you give the palm tree a quick kick to its proverbial shin...	Enquanto você dá um chute rápido na canela da palmeira, por assim dizer...
+I asked you to get 20 Iron Ore, and 10 Iron.	Pedi que você trouxesse 20 Iron Ore e 10 Iron.
+I asked you to get 20 Used Iron Plate.	Pedi que você trouxesse 20 Used Iron Plate.
+Ok, you've chosen to raise physical attack.	Ok, você escolheu aumentar o ataque físico.
+Ok, you've chosen to raise magical attack.	Ok, você escolheu aumentar o ataque mágico.
+Brute	Bruto
+Fighting Spirit stats will be given randomly by 3~5 (ATK+HIT) range.	Os atributos de Espírito de Luta serão dados aleatoriamente entre 3~5 (ATK+HIT).
+Magic spell stats will be given randomly by 4~6 (MATK + Reduce change casting time).	Os atributos de Magia serão dados aleatoriamente entre 4~6 (MATK + redução do tempo de conjuração variável).
+Archery stats will be given randomly by 1~3 (Range atack rate).	Os atributos de Arquearia serão dados aleatoriamente entre 1~3 (dano à distância).
+Critical stats will be given randomly by 1~4 (Critical damage + CRI).	Os atributos de Crítico serão dados aleatoriamente entre 1~4 (dano crítico + CRI).
+MHP stats will be given randomly by 1~3 (Increase MHP %).	Os atributos de MHP serão dados aleatoriamente entre 1~3 (aumento de MHP %).
+SP stats will be given randomly by 25~75.	Os atributos de SP serão dados aleatoriamente entre 25~75.
+Atack delay stats will be given randomly by 1~3 (Reduce attack delay %).	Os atributos de atraso de ataque serão dados aleatoriamente entre 1~3 (redução do atraso de ataque %).
+STR stats will be given randomly by 3~5.	Os atributos de STR serão dados aleatoriamente entre 3~5.
+AGI stats will be given randomly by 2~4.	Os atributos de AGI serão dados aleatoriamente entre 2~4.
+VIT stats will be given randomly by 3~5.	Os atributos de VIT serão dados aleatoriamente entre 3~5.
+INT stats will be given randomly by 3~5.	Os atributos de INT serão dados aleatoriamente entre 3~5.
+DEX stats will be given randomly by 3~5.	Os atributos de DEX serão dados aleatoriamente entre 3~5.
+LUK stats will be given randomly by 3~5.	Os atributos de LUK serão dados aleatoriamente entre 3~5.
+The villagers of Morocc are worried by the increasing number of monsters in the Sphinx Dungeon.	Os moradores de Morocc estão preocupados com o aumento de monstros no Sphinx Dungeon.
+- Meidi from Morocc -	- Meidi de Morocc -
+I am very afraid that the monsters from Glast Heim will attack us.	Tenho muito medo de que os monstros de Glast Heim nos ataquem.
+- Ancellia from Geffen -	- Ancellia de Geffen -
+Those who can't fight, like me, find it much more difficult to travel due to the large number of monsters.	Quem não sabe lutar, como eu, acha muito mais difícil viajar por causa da quantidade de monstros.
+- Jeanbai, traveler -	- Jeanbai, viajante -
+I used to love listening to the sweet melody of the Al De Baran Clock Tower but I can't hear anything anymore because of all the noises the monsters are making.	Eu adorava ouvir a doce melodia da Torre do Relógio de Al De Baran, mas agora não ouço mais nada por causa de todo o barulho dos monstros.
+- Rizingsetter, President of the Love Clock community -	- Rizingsetter, presidente da comunidade Love Clock -
+I want to go on an adventure but there are so many things I have to deal with. If I can't, then others can't either!	Quero sair em uma aventura, mas tenho tantas coisas para resolver. Se eu não posso, os outros também não podem!
+- Funfy, who wants to go on an adventure -	- Funfy, que quer sair em uma aventura -
+Give me strength!	Me dê força!
+Isn't there anything good?	Não tem nada de bom?
+How do I take skills and stats?	Como pego habilidades e atributos?
+Tell me how to operate.	Me explique como funciona.
+Anything good?	Algo de bom?
+Check Ingredients.	Verificar ingredientes.
+Check Stats.	Verificar atributos.
+Sir Siracuse sent me to you.	Sir Siracuse me enviou até você.
+I want to try again!	Quero tentar de novo!
+Hello! I'm researching this world and looking for ingredients.	Olá! Estou pesquisando este mundo e procurando ingredientes.
+I haven't thought of a new task. Come back next hour!	Ainda não pensei em uma nova tarefa. Volte daqui a uma hora!
+Great! This is exactly what I need. Here is your coin.	Ótimo! É exatamente o que preciso. Aqui está a sua moeda.
+Hmm, it seems you don't have enough. Back to searching!	Hmm, parece que você não tem o suficiente. Volte a procurar!
+I can't find it (3h penalty)	Não consigo encontrar (penalidade de 3h)
+Still searching	Ainda procurando
+I'll help	Eu ajudo
+I have everything, let's craft the wings!	Tenho tudo, vamos criar as asas!
+Nothing, I'm still collecting	Nada, ainda estou coletando
+Hand in feathers	Entregar penas
+Nothing, just passing by	Nada, só estou de passagem
+Change Lord Kaho's Horns to Helm of Sun God	Trocar Lord Kaho's Horns por Helm of Sun God
+Exchange a set of wings and ears for a hat	Trocar um conjunto de asas e orelhas por um chapéu
+Nothing needed	Não preciso de nada
+Change appearance	Mudar aparência
+Exchange set	Trocar conjunto
