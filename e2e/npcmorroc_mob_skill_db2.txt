@@ -1,0 +1,6 @@
+1917,clear,,,,,,,,,,,,,,,,
+1917,Satan Morroc@NPC_VAMPIRE_GIFT,attack,679,1,2500,0,1500,no,self,always,0,,,,,,
+1917,Satan Morroc@NPC_WIDESOULDRAIN,attack,680,1,2500,0,1500,no,self,always,0,,,,,,
+1917,Satan Morroc@NPC_HELLPOWER,attack,683,5,2500,0,1500,no,target,always,0,,,,,,
+1917,Satan Morroc@NPC_WIDEHELLDIGNITY,attack,684,1,2500,0,1500,no,self,always,0,,,,,,
+1917,Satan Morroc@NPC_TALK,attack,682,1,2500,0,1500,no,self,always,0,,,,,,
