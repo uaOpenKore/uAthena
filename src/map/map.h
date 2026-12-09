@@ -770,6 +770,7 @@ struct map_session_data {
 		int nameid;
 		int rate;
 	} itemhealrate[MAX_PC_BONUS];
+	int itemhealrate2; // bonus bAddItemHealRate,n: +n% from every healing item (S. 2026-12-09)
 	// zeroed structures end here
 	// zeroed vars start here.
 	int arrow_atk,arrow_ele,arrow_cri,arrow_hit;

@@ -2732,6 +2732,10 @@ int pc_bonus(struct map_session_data *sd,int type,int val)
 		if(sd->state.lr_flag != 2)
 			sd->add_heal2_rate += val;
 		break;
+	case SP_ADD_ITEM_HEAL_RATE:	// bonus bAddItemHealRate,n -- +n% from every healing item (Sprint Mail, Vital Tree Shoes,
+		if(sd->state.lr_flag != 2)	// Assaulter Plate set; was "unknown type", S. 2026-12-09)
+			sd->itemhealrate2 += val;
+		break;
 	default:
 		if(battle_config.error_log)
 			ShowWarning("pc_bonus: unknown type %d %d !\n",type,val);
@@ -3460,6 +3464,16 @@ int pc_bonus5(struct map_session_data *sd,int type,int type2,int type3,int type4
 	nullpo_retr(0, sd);
 
 	switch(type){
+	case SP_AUTOSPELL_ONSKILL:	// bonus5 bAutoSpellOnSkill,<src skill>,<cast skill>,<lv>,<rate>,<flag> (Kraken Card, the Glorious
+		// Cure Wand / Destruction Staff / Shuriken; was "unknown type", S. 2026-12-09). flag&1: cast on yourself; else as the
+		// bonus4 form (support / self skills on yourself). flag&2 (a random level) is not supported: no item uses it.
+		if(sd->state.lr_flag != 2)
+		{
+			int target = skill_get_inf(type3);
+			target = (val&1) || target&INF_SUPPORT_SKILL || (target&INF_SELF_SKILL && !(skill_get_inf2(type3)&INF2_NO_TARGET_SELF));
+			pc_bonus_autospell_onskill(sd->autospell3, MAX_PC_BONUS, type2, target?-type3:type3, type4, type5, current_equip_card_id);
+		}
+		break;
 	case SP_AUTOSPELL:
 		if(sd->state.lr_flag != 2)
 			pc_bonus_autospell(sd->autospell, MAX_PC_BONUS, (val&1?type2:-type2), (val&2?-type3:type3), type4, type5, current_equip_card_id);
@@ -6518,6 +6532,9 @@ int pc_itemheal(struct map_session_data *sd,int itemid, int hp,int sp)
 				break;
 			}
 		}
+		//All healing items (bonus bAddItemHealRate,n)
+		if (sd->itemhealrate2)
+			bonus += bonus*sd->itemhealrate2/100;
 		if(bonus!=100)
 			hp = hp * bonus / 100;
 	}
