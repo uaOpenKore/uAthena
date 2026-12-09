@@ -1056,7 +1056,7 @@ int mmo_auth(struct mmo_account* account, int fd)
 
 	jstrescapecpy(t_uid,account->userid);
 
-	{ int archive_tried = 0;
+	{ int archive_tried = 0, auto_created = 0;
 retry_lookup:
 	// retrieve login entry for the specified username
 	sprintf(tmpsql, "SELECT `%s`,`%s`,`lastlogin`,`sex`,`connect_until`,`ban_until`,`state`,`%s`"
@@ -1086,6 +1086,17 @@ retry_lookup:
 				ShowInfo("Invalid password (archived account: %s, ip: %s)" RETCODE, account->userid, ip);
 				return 1; // 1 = Incorrect Password
 			}
+		}
+		// [autoreg] an unknown name creates a male account (S. 2026-12-09: new players typed their name without
+		// _M/_F, got "Unregistered ID" again and again and left). Same rules as _M/_F: name and password of 4+.
+		if (login_config.new_account_flag && !auto_created && account->passwdenc == 0 &&
+		    strlen(account->userid) >= 4 && strlen(account->passwd) >= 4) {
+			int result = mmo_auth_new(account, 'M');
+			if (result)
+				return result; // 3 = the registration limit; 1 = refused (an archived name, a DB error)
+			auto_created = 1;
+			ShowInfo("New account '%s' created by its first login (no _M/_F: male), ip: %s\n", account->userid, ip);
+			goto retry_lookup;
 		}
 		//there's no id.
 		ShowNotice("auth failed: no such account %s\n", account->userid);
