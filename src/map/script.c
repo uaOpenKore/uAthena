@@ -11501,7 +11501,9 @@ BUILDIN_FUNC(stoptimer)	// Added by RoVeRT
 static int buildin_mobcount_sub(struct block_list *bl,va_list ap)	// Added by RoVeRT
 {
 	char *event=(char*)va_arg(ap, intptr_t);
-	if(strcmp(event,((struct mob_data *)bl)->npc_event)==0)
+	// [mobcount] the mob whose death runs this event is still on the map (mob_dead sets its hp to 0 around the
+	// npc_event call): it is not counted, so "mobcount(...) < 1" fires on the last kill (S. 2026-12-09, Moscovia ship).
+	if(((struct mob_data *)bl)->status.hp > 0 && strcmp(event,((struct mob_data *)bl)->npc_event)==0)
 		return 1;
 	return 0;
 }
