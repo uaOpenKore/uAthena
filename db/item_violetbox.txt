@@ -807,3 +807,8 @@
 2,10019,7	//Red Scarf
 2,10020,7	//Grave Keeper's Sword
 2,7020,14	//Mother's Nightmare (S. 2026-12-01: the Kaho Horn quest needs one; Maya drops it at 0.1%)
+2,5181,1	//Helm of Darkness (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
+2,5143,1	//Kabuki Mask (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
+2,5271,1	//Phoenix Crown (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
+2,5211,1	//Ribbon Hat (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
+2,5256,1	//Valkyrie Feather Band (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
