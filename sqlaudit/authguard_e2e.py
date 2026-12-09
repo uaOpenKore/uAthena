@@ -76,7 +76,8 @@ try:
     check("4 the attack log: the lock (10 from 10 addresses, 5 min) and the refusal",
           "acc='agvictim' bruteforce: 10 wrong password(s) from 10 address(es) in 10 min, the account is locked 5 min" in a
           and "acc='agvictim' bruteforce_refused: the account is locked until" in a, a[-600:])
-    unk = login_from("127.0.0.30", "nosuchname9q", "whatever1")
+    # a password under 4 characters: since 2026-12-09 a longer one would create the account (autoreg_e2e.py)
+    unk = login_from("127.0.0.30", "nosuchname9q", "wha")
     check("5 an unknown name gets code 1 like a wrong password", unk.startswith("refused code=1"), unk)
     out = loginout()[log0:]
     check("6 the real password is not logged, the tried one is", PW not in out and "received pass: guess0" in out,
