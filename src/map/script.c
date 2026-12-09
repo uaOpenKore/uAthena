@@ -3679,6 +3679,7 @@ int do_final_script()
  *------------------------------------------*/
 // The fixed, append-only list, 1-based: BornRok net/Protocol.cpp kClientLangs, uOK210 Network/UOKMark.pm and
 // F_ClientLangName (npc/custom/plague/sorceress.txt) use the same order; be bg mk ms fil sw uz have no BornRok UI.
+// S. 2026-12-09: hr added (Croatian, downloads from Croatia; UTF-8, BornRok only).
 // S. 2026-12-03: ms fil sw uz added, written in plain Latin so cp1251 (Filipino n for n-tilde, Uzbek o'/g').
 static const struct { const char* code; bool cp1251; } lang_info[] = {
 	{ NULL, false },
@@ -3688,7 +3689,7 @@ static const struct { const char* code; bool cp1251; } lang_info[] = {
 	{ "nb", false }, { "nl", false }, { "pl", false }, { "pt", false }, { "ro", false }, { "sk", false },
 	{ "sr", true },  { "sv", false }, { "th", false }, { "tr", false }, { "vi", false }, { "zh", false },
 	{ "zh_TW", false }, { "be", true }, { "bg", true }, { "mk", true }, { "ms", true }, { "fil", true },
-	{ "sw", true },  { "uz", true },
+	{ "sw", true },  { "uz", true },  { "hr", false },
 };
 #define LANG_COUNT ((int)(sizeof(lang_info) / sizeof(lang_info[0])))
 #define LANG_EN 1
