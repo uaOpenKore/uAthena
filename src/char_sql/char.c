@@ -3966,8 +3966,6 @@ static void char_load_finish_ok(struct achar_ctx* r)
 	WFIFOL(r->fd,2) = cd->char_id;
 	{
 		const char* cmap = mapindex_id2name(cd->last_point.map);
-		if (cmap && strcmp(cmap, "airplane_01") == 0) cmap = "airplane";
-		else if (cmap && strcmp(cmap, "y_airport") == 0) cmap = "airport";
 		mapindex_getmapname_ext(cmap, (char*)WFIFOP(r->fd,6));
 	}
 	{
