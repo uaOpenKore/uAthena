@@ -2,7 +2,9 @@
 // For more information, see LICENCE in the main folder
 
 #include "../common/sqlid.h"
+#include "../common/sqlarchive.h"
 #include "../common/attacklog.h"
+#include "../common/authguard.h"
 #include "../common/cbasetypes.h"
 #include "../common/mmo.h"
 #include "../common/core.h"
@@ -52,6 +54,9 @@ struct Login_Config {
 	unsigned int dynamic_pass_failure_ban_interval;	// how far to scan the loginlog for password failures
 	unsigned int dynamic_pass_failure_ban_limit;	// number of failures needed to trigger the ipban
 	unsigned int dynamic_pass_failure_ban_duration;	// duration of the ipban
+	bool account_fail_ban;							// [authguard] lock an account after wrong passwords from any addresses
+	struct ag_config account_fail;					// [authguard] its limit/window/lock times (seconds)
+	bool hide_unknown_account;						// [authguard] an unknown name gets "incorrect password" (code 1)
 	bool use_dnsbl;									// dns blacklist blocking ?
 	char dnsbl_servs[1024];							// comma-separated list of dnsbl servers
 
@@ -429,6 +434,143 @@ static void passfail_prune(void)
 		passfail_db->foreach(passfail_db, passfail_prune_sub, time(NULL) - 60 * (time_t)login_config.dynamic_pass_failure_ban_interval);
 }
 
+//-----------------------------------------------------
+// [authguard] Account lock against password guessing from many addresses (S. 2026-11-21, rules in
+// common/authguard.h). Kept in memory: a restart forgets the counts, which only gives a guesser `limit` tries.
+//-----------------------------------------------------
+static DB authguard_db = NULL;
+
+// [playlimit] accounts refused for a while after they kept coming back past their play-limit kick (S. 2026-11-24:
+// 10 kicks -> 1 hour). In memory only, not the ban list: a restart forgets them. account_id -> until (time_t).
+static DB playlimit_block_db = NULL;
+static time_t playlimit_block_shown = 0; // the time the last refusal named (the reply's "prohibited until")
+static time_t playlimit_blocked_until(int account_id)
+{
+	time_t until;
+	if (playlimit_block_db == NULL)
+		return 0;
+	until = (time_t)(intptr_t)idb_get(playlimit_block_db, account_id);
+	if (until != 0 && until <= time(NULL)) {
+		idb_remove(playlimit_block_db, account_id);
+		return 0;
+	}
+	return until;
+}
+#define AUTHGUARD_MAX_ENTRIES 200000 // names tried that have no state yet are not tracked beyond this (a flood of made-up names)
+
+// The entry holds its own key (the name): the db neither copies nor frees keys (DB_OPT_DUP_KEY|RELEASE_KEY freed
+// the caller's buffer on put, see the sprite name table in npc.c), and releasing the entry frees both.
+struct authguard_entry {
+	struct ag_state st; // first: the entry is the state
+	char name[NAME_LENGTH];
+};
+
+static struct ag_state* authguard_get(const char* userid, bool create)
+{
+	struct authguard_entry* e;
+	if (authguard_db == NULL)
+		return NULL;
+	if ((e = (struct authguard_entry*)strdb_get(authguard_db, userid)) == NULL && create
+	 && authguard_db->size(authguard_db) < AUTHGUARD_MAX_ENTRIES) {
+		e = (struct authguard_entry*)aCalloc(1, sizeof(struct authguard_entry));
+		safestrncpy(e->name, userid, sizeof(e->name));
+		strdb_put(authguard_db, e->name, e);
+	}
+	return e ? &e->st : NULL;
+}
+
+// The account's last login address from the DB: the owner gets in even when the server restarted since.
+static bool authguard_last_ip(const char* userid, uint32 ipl)
+{
+	char t_uid[2 * NAME_LENGTH + 1], ip[16];
+	bool same = false;
+	jstrescapecpy(t_uid, userid);
+	sprintf(ip, "%u.%u.%u.%u", CONVIP(ipl));
+	sprintf(tmpsql, "SELECT `last_ip` FROM `%s` WHERE `%s` = %s '%s'", login_db, login_db_userid,
+		login_config.case_sensitive ? "BINARY" : "", t_uid);
+	if (mysql_query(&mysql_handle, tmpsql) == 0 && (sql_res = mysql_store_result(&mysql_handle)) != NULL) {
+		if ((sql_row = mysql_fetch_row(sql_res)) != NULL && sql_row[0])
+			same = strcmp(sql_row[0], ip) == 0;
+		mysql_free_result(sql_res);
+	}
+	return same;
+}
+
+// Before the password is checked: a locked account is refused (code 6, "until <time>") unless the address is one
+// it logged in from. Returns true when refused (the reply is sent).
+static bool authguard_refuse(int fd, const char* userid, uint32 ipl)
+{
+	struct ag_state* st = authguard_get(userid, false);
+	time_t now = time(NULL);
+	char until[24], who[NAME_LENGTH + 8];
+	if (!login_config.account_fail_ban || st == NULL || !ag_locked(st, now))
+		return false;
+	if (ag_trusted(st, &login_config.account_fail, ipl, now) || authguard_last_ip(userid, ipl))
+		return false;
+	strftime(until, 20, login_config.date_format, localtime(&st->lock_until));
+	until[19] = '\0';
+	WFIFOHEAD(fd,23);
+	memset(WFIFOP(fd,0), '\0', 23);
+	WFIFOW(fd,0) = 0x6a;
+	WFIFOB(fd,2) = 6; // 6 = You are prohibited to log in until %s
+	strncpy((char*)WFIFOP(fd,3), until, 20);
+	WFIFOSET(fd,23);
+	snprintf(who, sizeof(who), "acc='%s'", userid);
+	attacklog(ipl, who, "bruteforce_refused: the account is locked until %s (password guessing)", until);
+	return true;
+}
+
+// After the password check: a wrong password (or an unknown name) counts, a success clears.
+static void authguard_result(const char* userid, uint32 ipl, int result)
+{
+	struct ag_state* st;
+	time_t now = time(NULL);
+	if (!login_config.account_fail_ban)
+		return;
+	if (result == -1) {
+		if ((st = authguard_get(userid, true)) != NULL)
+			ag_success(st, ipl, now);
+	} else if (result == 0 || result == 1) {
+		int secs;
+		if ((st = authguard_get(userid, true)) == NULL)
+			return;
+		if ((secs = ag_fail(st, &login_config.account_fail, ipl, now)) > 0) {
+			char who[NAME_LENGTH + 8];
+			snprintf(who, sizeof(who), "acc='%s'", userid);
+			attacklog(ipl, who, "bruteforce: %d wrong password(s) from %d address(es) in %d min, the account is locked %d min (lock %d today)",
+				st->lock_fails, st->lock_ips, login_config.account_fail.window / 60, secs / 60, st->locks);
+			ShowWarning("[AUTHGUARD] account '%s' locked %d min: %d wrong passwords from %d addresses (the last from %u.%u.%u.%u)\n",
+				userid, secs / 60, st->lock_fails, st->lock_ips, CONVIP(ipl));
+		}
+	}
+}
+
+static int authguard_prune_sub(DBKey key, void* data, va_list ap)
+{
+	time_t now = va_arg(ap, time_t);
+	if (ag_idle((struct ag_state*)data, &login_config.account_fail, now))
+		db_remove(authguard_db, key);
+	return 0;
+}
+
+static int authguard_prune(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	authguard_db->foreach(authguard_db, authguard_prune_sub, time(NULL));
+	return 0;
+}
+
+static void authguard_init(void)
+{
+	authguard_db = db_alloc(__FILE__, __LINE__, login_config.case_sensitive ? DB_STRING : DB_ISTRING,
+		DB_OPT_RELEASE_DATA, NAME_LENGTH);
+	add_timer_func_list(authguard_prune, "authguard_prune");
+	add_timer_interval(gettick() + 60*1000, authguard_prune, 0, 0, 60*1000);
+	if (login_config.account_fail_ban)
+		ShowStatus("[AUTHGUARD] an account is locked after %d wrong passwords in %d min (%d..%d min); its own addresses (%d days) still get in.\n",
+			login_config.account_fail.limit, login_config.account_fail.window / 60, login_config.account_fail.base / 60,
+			login_config.account_fail.max / 60, login_config.account_fail.trusted / 86400);
+}
+
 static int waiting_disconnect_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
 	struct online_login_data *p;
@@ -647,6 +789,66 @@ void mmo_db_close(void)
 //-----------------------------------------------------
 // Make new account
 //-----------------------------------------------------
+bool check_password(struct login_session_data* ld, int passwdenc, const char* passwd, const char* refpass);
+
+// [archive] An archived account's login name stays taken (char_archive.c makes arc_<login>).
+static int archive_userid_taken(const char* esc_userid)
+{
+	char q[1024];
+	MYSQL_RES* res;
+	int n = 0;
+	snprintf(q, sizeof(q), "SELECT 1 FROM `arc_%s` WHERE `%s` = '%s' LIMIT 1", login_db, login_db_userid, esc_userid);
+	if (mysql_query(&mysql_handle, q)) // no archive table yet: nothing archived
+		return 0;
+	if ((res = mysql_store_result(&mysql_handle)) != NULL) {
+		n = (int)mysql_num_rows(res);
+		mysql_free_result(res);
+	}
+	return n > 0;
+}
+
+// [archive] A login name that is not in `login`: an archived account with it and this password comes back under a
+// new account id (S. 2026-11-22); the char-server brings its characters back when it reaches the character select.
+// 1 = restored (look the account up again), 0 = no such archived account, -1 = archived, wrong password.
+static int archive_try_restore(int fd, struct mmo_account* account, const char* t_uid)
+{
+	char q[1280], arc[300], pass[256], user_password[256], w[64];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	int arc_no = 0, aid;
+
+	snprintf(arc, sizeof(arc), "arc_%s", login_db);
+	snprintf(q, sizeof(q), "SELECT `arc_no`,`%s` FROM `%s` WHERE `%s` = %s '%s' AND `arc_new_aid` = '0' ORDER BY `arc_no` DESC LIMIT 1",
+		login_db_user_pass, arc, login_db_userid, login_config.case_sensitive ? "BINARY" : "", t_uid);
+	if (mysql_query(&mysql_handle, q)) // no archive table yet
+		return 0;
+	if ((res = mysql_store_result(&mysql_handle)) == NULL)
+		return 0;
+	if ((row = mysql_fetch_row(res)) != NULL) {
+		arc_no = atoi(row[0]);
+		snprintf(pass, sizeof(pass), "%s", row[1] ? row[1] : "");
+	}
+	mysql_free_result(res);
+	if (arc_no <= 0)
+		return 0;
+	if (login_config.use_md5_passwds)
+		MD5_String(account->passwd, user_password);
+	else
+		memcpy(user_password, account->passwd, NAME_LENGTH);
+	if (!check_password(session[fd]->session_data, account->passwdenc, user_password, pass))
+		return -1;
+	snprintf(w, sizeof(w), "`arc_no` = '%d'", arc_no);
+	if (sqlarc_copy(&mysql_handle, login_db, arc, w, NULL, 1) != 1) {
+		ShowError("[ARCHIVE] the archived account '%s' (arc_no %d) could not be restored.\n", account->userid, arc_no);
+		return 0;
+	}
+	aid = (int)mysql_insert_id(&mysql_handle);
+	snprintf(q, sizeof(q), "UPDATE `%s` SET `arc_new_aid` = '%d' WHERE `arc_no` = '%d'", arc, aid, arc_no);
+	sqlarc_query(&mysql_handle, q);
+	ShowInfo("[ARCHIVE] account '%s' restored from the archive (arc_no %d): new account id %d.\n", account->userid, arc_no, aid);
+	return 1;
+}
+
 int mmo_auth_new(struct mmo_account* account, char sex)
 {
 	t_tick tick = gettick();
@@ -682,6 +884,10 @@ int mmo_auth_new(struct mmo_account* account, char sex)
 		return 1; //Already exists, return incorrect user/pass.
 	}
 	mysql_free_result(sql_res); //Only needed for the already-exists check...
+	if (archive_userid_taken(esc_userid)) {
+		ShowNotice("Account registration denied: the name '%s' belongs to an archived account.\n", account->userid);
+		return 1; // [archive] taken: its owner gets it back by logging in
+	}
 
 	sex = TOUPPER(sex);
 
@@ -850,6 +1056,8 @@ int mmo_auth(struct mmo_account* account, int fd)
 
 	jstrescapecpy(t_uid,account->userid);
 
+	{ int archive_tried = 0, auto_created = 0;
+retry_lookup:
 	// retrieve login entry for the specified username
 	sprintf(tmpsql, "SELECT `%s`,`%s`,`lastlogin`,`sex`,`connect_until`,`ban_until`,`state`,`%s`"
 		" FROM `%s` WHERE `%s`= %s '%s'", login_db_account_id, login_db_user_pass, login_db_level, login_db, login_db_userid, login_config.case_sensitive ? "BINARY" : "", t_uid);
@@ -867,10 +1075,33 @@ int mmo_auth(struct mmo_account* account, int fd)
 	}
 	sql_row = mysql_fetch_row(sql_res);
 	if (!sql_row) {
+		int r;
+		mysql_free_result(sql_res);
+		if (!archive_tried) { // [archive] an archived account: the right password brings it back
+			archive_tried = 1;
+			r = archive_try_restore(fd, account, t_uid);
+			if (r > 0)
+				goto retry_lookup;
+			if (r < 0) {
+				ShowInfo("Invalid password (archived account: %s, ip: %s)" RETCODE, account->userid, ip);
+				return 1; // 1 = Incorrect Password
+			}
+		}
+		// [autoreg] an unknown name creates a male account (S. 2026-12-09: new players typed their name without
+		// _M/_F, got "Unregistered ID" again and again and left). Same rules as _M/_F: name and password of 4+.
+		if (login_config.new_account_flag && !auto_created && account->passwdenc == 0 &&
+		    strlen(account->userid) >= 4 && strlen(account->passwd) >= 4) {
+			int result = mmo_auth_new(account, 'M');
+			if (result)
+				return result; // 3 = the registration limit; 1 = refused (an archived name, a DB error)
+			auto_created = 1;
+			ShowInfo("New account '%s' created by its first login (no _M/_F: male), ip: %s\n", account->userid, ip);
+			goto retry_lookup;
+		}
 		//there's no id.
 		ShowNotice("auth failed: no such account %s\n", account->userid);
-		mysql_free_result(sql_res);
 		return 0;
+	}
 	}
 
 	account->account_id = atoi(sql_row[0]);
@@ -905,9 +1136,17 @@ int mmo_auth(struct mmo_account* account, int fd)
 
 	if (!check_password(session[fd]->session_data, account->passwdenc, user_password, password))
 	{
-		ShowInfo("Invalid password (account: %s, pass: %s, received pass: %s, ip: %s)" RETCODE,
-		         account->userid, password, (account->passwdenc) ? "[MD5]" : account->passwd, ip);
+		// [authguard] the account's real password is never logged (S. 2026-11-21: it was, in plain text)
+		ShowInfo("Invalid password (account: %s, received pass: %s, ip: %s)" RETCODE,
+		         account->userid, (account->passwdenc) ? "[MD5]" : account->passwd, ip);
 		return 1; // 1 = Incorrect Password
+	}
+
+	playlimit_block_shown = playlimit_blocked_until(account->account_id);
+	if (playlimit_block_shown != 0) { // [playlimit] kicked again and again for the day's limit
+		ShowInfo("[PLAYLIMIT] login refused for '%s' (aid %d) until %ld (kicked too often for the play limit)\n",
+			account->userid, account->account_id, (long)playlimit_block_shown);
+		return 6;
 	}
 
 	if (ban_until_time != 0) { // if account is banned
@@ -1542,6 +1781,21 @@ int parse_fromchar(int fd)
 			RFIFOSKIP(fd,6);
 		break;
 
+		case 0x2738: // [playlimit] <aid>.L <seconds>.L: refuse the account for a while (in memory)
+			if (RFIFOREST(fd) < 10)
+				return 0;
+		{
+			int aid = RFIFOL(fd,2), secs = RFIFOL(fd,6);
+			RFIFOSKIP(fd,10);
+			if (playlimit_block_db == NULL)
+				playlimit_block_db = db_alloc(__FILE__, __LINE__, DB_INT, DB_OPT_BASE, sizeof(int));
+			if (aid > 0 && secs > 0) {
+				idb_put(playlimit_block_db, aid, (void*)(intptr_t)(time(NULL) + secs));
+				ShowInfo("[PLAYLIMIT] account %d: logins refused for %d min (kicked too often for the play limit)\n", aid, secs / 60);
+			}
+		}
+		break;
+
 		case 0x2737: //Request to set all offline.
 			ShowInfo("Setting accounts from char-server %d offline.\n", id);
 			online_db->foreach(online_db,online_db_setoffline,id);
@@ -1602,6 +1856,8 @@ int parse_login(int fd)
 	char t_uid[100];
 	struct mmo_account account;
 	int result, i;
+	bool guarded = false; // [authguard]
+	char guard_uid[NAME_LENGTH];
 	uint32 ipl = session[fd]->client_addr;
 	char ip[16];
 
@@ -1668,7 +1924,20 @@ int parse_login(int fd)
 			account.passwdenc = (command != 0x01dd) ? 0 : PASSWORDENC;
 			jstrescapecpy(t_uid, account.userid);
 
+			{	// [authguard] a locked account is refused before its password is even looked at (not for "<name>_M/_F" registrations)
+				size_t ul = strlen(account.userid);
+				guarded = !(login_config.new_account_flag && ul > 2 && account.userid[ul - 2] == '_'
+					&& strchr("MFmf", account.userid[ul - 1]) != NULL);
+				safestrncpy(guard_uid, account.userid, sizeof(guard_uid));
+			}
+			if (guarded && authguard_refuse(fd, guard_uid, ipl)) {
+				RFIFOSKIP(fd,packet_len);
+				break;
+			}
+
 			result = mmo_auth(&account, fd);
+			if (guarded)
+				authguard_result(guard_uid, ipl, result);
 			if (result == -1) { // auth success
 				if (login_config.min_level_to_connect > account.level) {
 					WFIFOHEAD(fd,3);
@@ -1762,7 +2031,7 @@ int parse_login(int fd)
 					login_write(tmpsql);
 				}
 
-				if ((result == 1) && login_config.dynamic_pass_failure_ban && login_config.log_login) {	// failed password
+				if ((result == 1 || result == 0) && login_config.dynamic_pass_failure_ban && login_config.log_login) {	// failed password (or [authguard] an unknown name)
 					// [dbasync] counted in memory: loginlog is written by the writer thread, a read-back would miss
 					// the latest failures (and block the loop on the DB)
 					if (passfail_count(ipl) >= login_config.dynamic_pass_failure_ban_limit) {
@@ -1796,10 +2065,14 @@ int parse_login(int fd)
 				WFIFOHEAD(fd,23);
 				memset(WFIFOP(fd,0), '\0', 23);
 				WFIFOW(fd,0) = 0x6a;
-				WFIFOB(fd,2) = (uint8)result;
+				// [authguard] an unknown name gets "incorrect password": guessing cannot tell which names exist
+				WFIFOB(fd,2) = (uint8)(result == 0 && login_config.hide_unknown_account ? 1 : result);
 				if (result == 6) { // 6 = Your are Prohibited to log in until %s
 					char tmpstr[20];
 					time_t ban_until_time = (sql_row) ? atol(sql_row[0]) : 0;
+					if (playlimit_block_shown > ban_until_time) // [playlimit] the in-memory refusal
+						ban_until_time = playlimit_block_shown;
+					playlimit_block_shown = 0;
 					strftime(tmpstr, 20, login_config.date_format, localtime(&ban_until_time)); tmpstr[19] = '\0';
 					strncpy(WFIFOP(fd,3), tmpstr, 20); // ban timestamp goes here
 				}
@@ -2119,6 +2392,20 @@ int login_config_read(const char* cfgName)
 			login_config.dynamic_pass_failure_ban_interval = atoi(w2);
 		else if (!strcmpi(w1, "dynamic_pass_failure_ban_limit"))
 			login_config.dynamic_pass_failure_ban_limit = atoi(w2);
+		else if (!strcmpi(w1, "account_fail_ban"))
+			login_config.account_fail_ban = config_switch(w2);
+		else if (!strcmpi(w1, "account_fail_ban_limit"))
+			login_config.account_fail.limit = atoi(w2);
+		else if (!strcmpi(w1, "account_fail_ban_interval"))
+			login_config.account_fail.window = atoi(w2) * 60;
+		else if (!strcmpi(w1, "account_fail_ban_duration"))
+			login_config.account_fail.base = atoi(w2) * 60;
+		else if (!strcmpi(w1, "account_fail_ban_max"))
+			login_config.account_fail.max = atoi(w2) * 60;
+		else if (!strcmpi(w1, "account_fail_ban_trusted_days"))
+			login_config.account_fail.trusted = atoi(w2) * 86400;
+		else if (!strcmpi(w1, "hide_unknown_account"))
+			login_config.hide_unknown_account = config_switch(w2);
 		else if (!strcmpi(w1, "dynamic_pass_failure_ban_duration"))
 			login_config.dynamic_pass_failure_ban_duration = atoi(w2);
 
@@ -2227,6 +2514,13 @@ void login_set_defaults()
 	login_config.dynamic_pass_failure_ban_interval = 5;
 	login_config.dynamic_pass_failure_ban_limit = 7;
 	login_config.dynamic_pass_failure_ban_duration = 5;
+	login_config.account_fail_ban = true;
+	login_config.account_fail.limit = 10;
+	login_config.account_fail.window = 10 * 60;
+	login_config.account_fail.base = 5 * 60;
+	login_config.account_fail.max = 60 * 60;
+	login_config.account_fail.trusted = 30 * 86400;
+	login_config.hide_unknown_account = true;
 	login_config.ip_sync_interval = 0;
 	login_config.use_dnsbl = false;
 	strcpy(login_config.dnsbl_servs, "");
@@ -2248,6 +2542,9 @@ void do_final(void)
 	ShowStatus("Terminating...\n");
 	mmo_db_close();
 	online_db->destroy(online_db, NULL);
+	if (authguard_db) // [authguard] the lock entries (RELEASE_DATA frees them)
+		authguard_db->destroy(authguard_db, NULL);
+	authguard_db = NULL;
 	if (passfail_db)
 		passfail_db->destroy(passfail_db, NULL);
 	passfail_db = NULL;
@@ -2283,6 +2580,7 @@ int do_init(int argc, char** argv)
 
 	// Online user database init
 	online_db = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
+	authguard_init(); // [authguard]
 	add_timer_func_list(waiting_disconnect_timer, "waiting_disconnect_timer");
 
 	// Auth init

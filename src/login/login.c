@@ -1338,17 +1338,30 @@ int mmo_auth(struct mmo_account* account, int fd)
 
 		login_log("Authentification accepted (account: %s (id: %d), ip: %s)" RETCODE, account->userid, auth_dat[i].account_id, ip);
 	} else {
+		// [autoreg] an unknown name creates a male account (S. 2026-12-09: new players typed their name without _M/_F,
+		// got "Unregistered ID" again and again and left). Same rules as _M/_F: name and password of 4+, the
+		// registration limit.
+		if (!newaccount && new_account_flag && account->passwdenc == 0 && account_id_count <= END_ACCOUNT_NUM &&
+		    strlen(account->userid) >= 4 && strlen(account->passwd) >= 4) {
+			if (DIFF_TICK(gettick(), new_reg_tick) < 0 && num_regs >= allowed_regs) {
+				ShowNotice("Account registration denied (registration limit exceeded) to %s!\n", ip);
+				login_log("Notice: Account registration denied (registration limit exceeded) to %s!", ip);
+				return 3;
+			}
+			newaccount = 2;
+		}
 		if (!newaccount) {
 			login_log("Unknown account (account: %s, received pass: %s, ip: %s)" RETCODE,
 			          account->userid, account->passwd, ip);
 			return 0; // 0 = Unregistered ID
 		} else {
-			int new_id = mmo_auth_new(account, account->userid[len+1], "a@a.com");
+			char sex = (newaccount == 2) ? 'M' : account->userid[len+1];
+			int new_id = mmo_auth_new(account, sex, "a@a.com");
 			t_tick tick = gettick();
 			if (new_id < 0)
 				return 0; // [counters] no account id left: refused like an unregistered id
-			login_log("Account creation and authentification accepted (account %s (id: %d), sex: %c, connection with _F/_M, ip: %s)" RETCODE,
-			          account->userid, new_id, account->userid[len+1], ip); // [authguard] not the new password
+			login_log("Account creation and authentification accepted (account %s (id: %d), sex: %c, %s, ip: %s)" RETCODE,
+			          account->userid, new_id, sex, newaccount == 2 ? "no _F/_M: male" : "connection with _F/_M", ip); // [authguard] not the new password
 			auth_before_save_file = 0; // Creation of an account -> save accounts file immediatly
 
 			if(DIFF_TICK(tick, new_reg_tick) > 0)
