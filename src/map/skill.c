@@ -9522,69 +9522,36 @@ void skill_identify (struct map_session_data *sd, int idx)
  *------------------------------------------*/
 void skill_weaponrefine (struct map_session_data *sd, int idx)
 {
-	int i = 0, ep = 0, per;
+	// [refine20] S. 2026-12-09: the Whitesmith refines like the blacksmith NPC (up to +20, the NPC's chance) with the
+	// skill's job-level bonus and no 1% "-1 level" -- see refine20_skill in script.c
 	int material[5] = { 0, 1010, 1011, 984, 984 };
+	struct item_data *ditem;
 	struct item *item;
 
 	nullpo_retv(sd);
 
-	if (idx >= 0 && idx < MAX_INVENTORY)
-	{
-		struct item_data *ditem = sd->inventory_data[idx];
-		item = &sd->status.inventory[idx];
-
-		if(item->nameid > 0 && ditem->type == 4)
-		{
-			if( item->refine >= sd->menuskill_val
-			||  item->refine >= MAX_REFINE		// if it's no longer refineable
-			||  ditem->flag.no_refine 	// if the item isn't refinable
-			||  (i = pc_search_inventory(sd, material [ditem->wlv])) < 0 )
-			{
-				clif_skill_fail(sd,sd->menuskill_id,0,0);
-				return;
-			}
-
-			per = percentrefinery [ditem->wlv][(int)item->refine];
-			per += (((signed int)sd->status.job_level)-50)/2; //Updated per the new kro descriptions. [Skotlex]
-
-			pc_delitem(sd, i, 1, 0);
-			if (per > rnd() % 100) {
-				item->refine++;
-				if(item->equip) {
-					ep = item->equip;
-					pc_unequipitem(sd,idx,3);
-				}
-				clif_refine(sd->fd,0,idx,item->refine);
-				clif_delitem(sd,idx,1);
-				clif_additem(sd,idx,1,0);
-				if (ep)
-					pc_equipitem(sd,idx,ep);
-				clif_misceffect(&sd->bl,3);
-				if(item->refine == MAX_REFINE &&
-					item->card[0] == CARD0_FORGE &&
-					MakeDWord(item->card[2],item->card[3]) == sd->status.char_id)
-				{ // Fame point system [DracoRPG]
-					switch(ditem->wlv){
-						case 1:
-							pc_addfame(sd,1); // Success to refine to +10 a lv1 weapon you forged = +1 fame point
-							break;
-						case 2:
-							pc_addfame(sd,25); // Success to refine to +10 a lv2 weapon you forged = +25 fame point
-							break;
-						case 3:
-							pc_addfame(sd,1000); // Success to refine to +10 a lv3 weapon you forged = +1000 fame point
-							break;
-					}
-				}
-			} else {
-				item->refine = 0;
-				if(item->equip)
-					pc_unequipitem(sd,idx,3);
-				clif_refine(sd->fd,1,idx,item->refine);
-				pc_delitem(sd,idx,1,0);
-				clif_misceffect(&sd->bl,2);
-				clif_emotion(&sd->bl, 23);
-			}
+	if (idx < 0 || idx >= MAX_INVENTORY) return;
+	ditem = sd->inventory_data[idx];
+	item = &sd->status.inventory[idx];
+	if (item->nameid <= 0 || !ditem || ditem->type != IT_WEAPON || ditem->wlv < 1 || ditem->wlv > 4 ||
+		refine20_skill(sd, idx, material[ditem->wlv]) < 0) {
+		clif_skill_fail(sd,sd->menuskill_id,0,0);
+		return;
+	}
+	if(item->nameid > 0 && item->refine == MAX_REFINE &&
+		item->card[0] == CARD0_FORGE &&
+		MakeDWord(item->card[2],item->card[3]) == sd->status.char_id)
+	{ // Fame point system [DracoRPG]
+		switch(ditem->wlv){
+			case 1:
+				pc_addfame(sd,1); // Success to refine to +10 a lv1 weapon you forged = +1 fame point
+				break;
+			case 2:
+				pc_addfame(sd,25); // Success to refine to +10 a lv2 weapon you forged = +25 fame point
+				break;
+			case 3:
+				pc_addfame(sd,1000); // Success to refine to +10 a lv3 weapon you forged = +1000 fame point
+				break;
 		}
 	}
 }

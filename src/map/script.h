@@ -80,6 +80,7 @@ int run_script_timer(int tid, t_tick tick, intptr_t id, intptr_t data);
 void run_script_main(struct script_state *st);
 
 void script_stop_sleeptimers(int id);
+int refine20_skill(struct map_session_data* sd, int idx, int ore); // [refine20] Whitesmith's Weapon Refine
 struct linkdb_node* script_erase_sleepdb(struct linkdb_node *n);
 void script_free_stack(struct script_stack*);
 void script_free_code(struct script_code* code);

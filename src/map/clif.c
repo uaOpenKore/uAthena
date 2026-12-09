@@ -5876,9 +5876,12 @@ int clif_item_refine_list(struct map_session_data *sd)
 	WFIFOHEAD(fd, MAX_INVENTORY * 13 + 4);
 	WFIFOW(fd,0)=0x221;
 	for(i=c=0;i<MAX_INVENTORY;i++){
-		if(sd->status.inventory[i].nameid > 0 && sd->status.inventory[i].refine < skilllv &&
-			sd->status.inventory[i].identify && (wlv=itemdb_wlv(sd->status.inventory[i].nameid)) >=1 &&
-			refine_item[wlv]!=-1 && !(sd->status.inventory[i].equip&0x0022)){
+		// [refine20] up to +20 like the blacksmith NPC (S. 2026-12-09), not the skill level; worn weapons too
+		// (refine20_skill re-equips them)
+		if(sd->status.inventory[i].nameid > 0 && sd->status.inventory[i].refine < 20 &&
+			sd->status.inventory[i].refine < battle_config.refine_player_max && !sd->status.inventory[i].attribute &&
+			sd->status.inventory[i].identify && (wlv=itemdb_wlv(sd->status.inventory[i].nameid)) >=1 && wlv <= 4 &&
+			refine_item[wlv]!=-1){
 			WFIFOW(fd,c*13+ 4)=i+2;
 			WFIFOW(fd,c*13+ 6)=sd->status.inventory[i].nameid;
 			WFIFOW(fd,c*13+ 8)=0; //TODO: Wonder what are these for? Perhaps ID of weapon's crafter if any?
