@@ -15412,6 +15412,35 @@ BUILDIN_FUNC(refine2_do)
 	return 0;
 }
 
+/// [refine20] The Whitesmith's Weapon Refine (S. 2026-12-09: "he must refine like the NPC", "raise his chance", "no 1%
+/// for the whitesmith"): the blacksmith NPC's chance (refine20 table + the smith's own DEX/LUK) up to +20, plus the
+/// skill's own job-level bonus (JobLv-50)/2 % on the unsafe levels; a failure always breaks the weapon (no 1% -1 level).
+/// Materials: the ore of the weapon level (<ore>), above +10 also 1 Bradium; no zeny fee.
+/// -> 0 success, 4 broken, -1 refused (nothing taken).
+int refine20_skill(struct map_session_data* sd, int idx, int ore)
+{
+	int c, io, ib = -1, cur;
+	if (!sd || !refine2_isok(sd, idx) || sd->inventory_data[idx]->type != IT_WEAPON) return -1;
+	cur = sd->status.inventory[idx].refine;
+	if ((io = pc_search_inventory(sd, ore)) < 0) return -1;
+	if (cur >= 10 && (ib = pc_search_inventory(sd, 6224)) < 0) return -1; // Bradium
+	c = refine2_classic_chance(sd, idx);
+	if (c < 10000) {
+		int jl = sd->status.job_level > 50 ? sd->status.job_level - 50 : 0;
+		c += jl * 50; // +0.5% per job level above 50: JobLv 70 = +10%
+		if (c > 10000) c = 10000;
+	}
+	pc_delitem(sd, io, 1, 0);
+	if (ib >= 0) pc_delitem(sd, ib, 1, 0);
+	if (rnd_value(0, 9999) < c) {
+		refine2_update(sd, idx, cur + 1, 0);
+		return 0;
+	}
+	refine2_destroy(sd, idx);
+	clif_emotion(&sd->bl, 23);
+	return 4;
+}
+
 
 /////////////////////////////////////////////////////////////////////
 // [agit2] War of Emperium SE (S. 2026-11-30: "WoE 2 must be ported"): eAthena trunk's agit2 flag and events, and
