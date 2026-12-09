@@ -1,0 +1,11 @@
+// mobcount_e2e.py: whisper "npc:McProbe" -> two Porings next to the player with an event label; each death prints
+// what mobcount sees inside that event (the test plays in prontera).
+-	script	McProbe	-1,{
+OnWhisperGlobal:
+	getmapxy .@m$, .@x, .@y, 0;
+	monster .@m$, .@x + 2, .@y, "McPoring", 1002, 2, "McProbe::OnMyMobDead";
+	end;
+OnMyMobDead:
+	debugmes "MCPROBE " + mobcount("prontera", "McProbe::OnMyMobDead");
+	end;
+}
