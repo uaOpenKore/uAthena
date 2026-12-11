@@ -11,3 +11,10 @@ bash "$E/srv.sh" stop "$RUN" > /dev/null
 $M -e "UPDATE login SET level=0 WHERE account_id=2000006"
 grep -a 'slow_packet\|slow_loop' "$RUN/map.out" | cut -c1-260
 python3 -I "$E/check_stallmetric.py" "$RUN/map.out"
+# S. 2026-12-11 "пофикси все утечки": every server must stop with no leak (after a @reloadscript, too)
+lk=0
+for f in login char map; do
+	if grep -aq "No memory leaks found" "$RUN/$f.out"; then echo "ok   $f: no memory leaks"
+	else echo "FAIL $f: memory leaks"; cat "$RUN/log/$f-server_sql.leaks" 2>/dev/null; lk=1; fi
+done
+[ $lk = 0 ] && echo "LEAKS: NONE" || echo "LEAKS FOUND"
