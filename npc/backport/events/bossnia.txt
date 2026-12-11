@@ -100,7 +100,9 @@ prontera,132,125,4	script	Bossnia Staff#1	908,{
 			mes "Don't hold a grudge against me.";
 			close2;
 			set Zeny, Zeny - 5000;
-			warp "bossnia_0"+.@i,rand(202,204),rand(202,204);
+			// S. 2026-12-11: land 7 cells south of the exit portal (204,204, touch 203-205): rand(202,204) put 4 of 9
+			// landings on it and LoadEndAck sent the player straight back to Prontera.
+			warp "bossnia_0"+.@i,rand(201,207),rand(195,197);
 			end;
 		} else {
 			mes "[Riss]";
