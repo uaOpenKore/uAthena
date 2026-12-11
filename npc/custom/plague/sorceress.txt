@@ -9,7 +9,7 @@ function	script	F_ClientLangName	{
 		"Finnish", "French", "Hebrew", "Hindi", "Hungarian", "Indonesian", "Italian", "Japanese", "Korean",
 		"Norwegian", "Dutch", "Polish", "Portuguese", "Romanian", "Slovak", "Serbian", "Swedish", "Thai", "Turkish",
 		"Vietnamese", "Chinese (Simplified)", "Chinese (Traditional)", "Belarusian", "Bulgarian", "Macedonian",
-		"Malay", "Filipino", "Swahili", "Uzbek", "Croatian";
+		"Malay", "Filipino", "Swahili", "Uzbek", "Croatian", "Persian (Farsi)";
 	return .@n$[getarg(0)];
 }
 
