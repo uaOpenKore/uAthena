@@ -4,7 +4,7 @@
 Needs the local GeoIP country database (/usr/share/GeoIP/GeoIP.dat, Debian geoip-database).
  1 the US IP logs in and reaches the map; the second IP (another country) only fails ("Unregistered ID")
  2 the failure reasons are counted per country
- 3 new accounts since the loginlog's first day, and how many have no character
+ 3 new accounts since the loginlog's first day (created NULL = old, not new), and how many have no character
  4 six accounts on one IP on the map = a farm IP, not people
  5 the report has no IP unless --show-ips"""
 import os, subprocess, sys, tempfile
@@ -24,6 +24,7 @@ with tempfile.TemporaryDirectory() as d:
     open(ac, "w").write("account_id\tcreated\tlastlogin\tlogincount\tlast_ip\tchars\n"
         "2000001\t2026-12-01 10:01:00\t2026-12-01 10:01:00\t1\t8.8.8.8\t1\n"
         "2000002\t2026-12-01 10:05:00\t2026-12-01 10:05:00\t1\t8.8.8.8\t0\n"
+        "2000004\tNULL\t2026-11-01 10:05:00\t1\t8.8.8.8\t0\n"
         "2000003\t2026-11-01 10:05:00\t2026-11-01 10:05:00\t1\t8.8.8.8\t0\n")
     open(mp, "w").write("[Info]: 'Ana' logged in. (AID/CID: '2000001/1', Packet Ver: '22', IP: '8.8.8.8', Client: 'other').\n" +
         "".join("[Info]: 'F%d' logged in. (AID/CID: '%d/1', Packet Ver: '22', IP: '77.88.8.8', Client: 'other').\n" % (i, 2000100 + i) for i in range(6)))
