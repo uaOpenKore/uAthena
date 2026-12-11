@@ -3280,6 +3280,7 @@ int npc_reload(void)
 	//Remove all npcs/mobs. [Skotlex]
 	map_foreachiddb(npc_cleanup_dbsub);
 	itemdb_reset_shop_caps(); // [shoparb] the shops are read again
+	mob_clear_spawned_at(); // [tkhint] the spawn lines are read again
 	for (m = 0; m < map_num; m++) {
 		if(battle_config.dynamic_mobs) {	//dynamic check by [random]
 			for (i = 0; i < MAX_MOB_LIST_PER_MAP; i++)

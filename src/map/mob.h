@@ -178,6 +178,7 @@ int mob_get_random_id(int type, int flag, int lv);
 void mob_set_spawned(int class_);
 int mob_is_spawned(int class_);
 void mob_set_spawned_at(int class_, unsigned short mapindex, int num); // [tkhint]
+void mob_clear_spawned_at(void); // [tkhint] npc_reload / shutdown
 void mob_mission_hint(struct map_session_data* sd, int class_);
 int mob_class_change(struct mob_data *md,int class_);
 int mob_warpslave(struct block_list *bl, int range);
