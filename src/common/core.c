@@ -13,6 +13,7 @@
 #include <string.h>
 #if defined(__linux__)
 #include <sched.h>  // sched_setaffinity — pin the server off the client's CPU core (Switch, #switch-cpu)
+#include <sys/resource.h>  // getrusage(RUSAGE_THREAD) — [stallmetric] forced context switches, page faults
 #endif
 
 #include "core.h"
@@ -261,8 +262,14 @@ static void apply_cpu_affinity(void)
 
 #ifndef MINICORE
 /// [metrics] LOOPMETRIC: one line a minute about the main loop (rounds, the longest one and what it was spent on,
-/// wake-ups, timers, client sessions and their unsent bytes, memory), and one line at once for a round that
-/// worked over 500 ms (the socket wait does not count: that is idle time).
+/// wake-ups, timers, client sessions and their unsent bytes, memory, the VM's steal time), and one line at once for
+/// a round that worked over LOOPMETRIC_SLOW_MS (the socket wait does not count: that is idle time).
+/// [stallmetric] (S. 2026-12-11: a 236 ms round on prod with nothing to say why) The slow_loop line also says how
+/// much of the round the thread really computed (cpu_ms) and how long it was not running (offcpu_ms: preempted,
+/// a VM pause, a page read from disk - nivcsw / majflt count the forced switches and the disk page faults), and how
+/// long rx_drain took. A slow client packet is named by clif_parse (slow_packet). The lines go out through the
+/// console writer thread (showmsg conasync): the loop only takes the clock readings.
+#define LOOPMETRIC_SLOW_MS 100
 // [trim] Every minute: give the memory freed since (a peak of mobs, players, script reloads) back to the
 // system; the memory manager kept it until the restart (malloc.c memmgr_trim).
 static int memtrim_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
@@ -273,8 +280,46 @@ static int memtrim_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	return 0;
 }
 
+static int64 lm_cpu0;
+static long lm_nivcsw0, lm_majflt0;
+
+static void loopmetric_rusage(long* nivcsw, long* majflt)
+{
+#if defined(__linux__) && defined(RUSAGE_THREAD)
+	struct rusage ru;
+	if (getrusage(RUSAGE_THREAD, &ru) == 0) { *nivcsw = ru.ru_nivcsw; *majflt = ru.ru_majflt; return; }
+#endif
+	*nivcsw = 0; *majflt = 0;
+}
+
+/// [stallmetric] the readings at the start of a round
+static void loopmetric_begin(void)
+{
+	lm_cpu0 = thread_cpu_us();
+	loopmetric_rusage(&lm_nivcsw0, &lm_majflt0);
+}
+
+/// [stallmetric] the host's steal time of all CPUs so far, in ms (/proc/stat; -1 where there is none)
+static long long loopmetric_steal_ms(void)
+{
+#if defined(__linux__)
+	unsigned long long v[8] = { 0 };
+	long hz = sysconf(_SC_CLK_TCK);
+	FILE* f = fopen("/proc/stat", "r");
+	int n;
+	if (f == NULL) return -1;
+	n = fscanf(f, "cpu %llu %llu %llu %llu %llu %llu %llu %llu", &v[0], &v[1], &v[2], &v[3], &v[4], &v[5], &v[6], &v[7]);
+	fclose(f);
+	if (n < 8 || hz <= 0) return -1;
+	return (long long)(v[7] * 1000ULL / (unsigned long long)hz);
+#else
+	return -1;
+#endif
+}
+
 static void loopmetric_round(t_tick t0, t_tick t1, t_tick t2, t_tick t3)
 {
+	static long long steal0 = -2;
 	static t_tick since = 0;
 	static unsigned int loops = 0, run0 = 0;
 	static int max_ms = 0;
@@ -291,12 +336,19 @@ static void loopmetric_round(t_tick t0, t_tick t1, t_tick t2, t_tick t3)
 	if (since == 0) { since = t0; run0 = timer_metric_run; }
 	loops++;
 	if (work > max_ms) { max_ms = work; max_phase = phase; }
-	if (work > 500) {
+	if (work > LOOPMETRIC_SLOW_MS) {
 		char at[16]; // [loopmetric] the wall-clock time, to match the stall with the DB's slow query log (S. 22.11)
 		time_t now = time(NULL);
+		int cpu_ms = (int)((thread_cpu_us() - lm_cpu0) / 1000); // the socket wait uses no CPU
+		int off_ms = work - cpu_ms;
+		long nivcsw, majflt;
+		loopmetric_rusage(&nivcsw, &majflt);
+		if (off_ms < 0) off_ms = 0;
 		strftime(at, sizeof(at), "%H:%M:%S", localtime(&now));
-		ShowWarning("[LOOPMETRIC] slow_loop at=%s ms=%d phase=%s timers=%d send/recv=%d parse=%d top=%s(%dms)\n",
-			at, work, phase, timers_ms, io_ms, parse_ms,
+		ShowWarning("[LOOPMETRIC] slow_loop at=%s ms=%d phase=%s timers=%d send/recv=%d parse=%d drain=%u cpu_ms=%d"
+			" offcpu_ms=%d nivcsw=%ld majflt=%ld top=%s(%dms)\n",
+			at, work, phase, timers_ms, io_ms, parse_ms, socket_last_drain_ms, cpu_ms, off_ms,
+			nivcsw - lm_nivcsw0, majflt - lm_majflt0,
 			timer_metric_slow_func ? search_timer_func_list(timer_metric_slow_func) : "-", (int)timer_metric_slow_ms);
 	}
 
@@ -305,13 +357,15 @@ static void loopmetric_round(t_tick t0, t_tick t1, t_tick t2, t_tick t3)
 		int sessions, max_fd;
 		size_t send_total, send_max;
 		unsigned long up = get_uptime();
+		long long steal = loopmetric_steal_ms(); // [stallmetric] the host took the CPUs from this VM (all CPUs summed)
 		socket_metric_stats(&sessions, &send_total, &send_max, &max_fd);
 		ShowInfo("[LOOPMETRIC] %s up=%lud%02luh loops=%u max_loop_ms=%d (%s) wakes_s=%.1f timers_run=%u timers_live=%d"
-			" sessions=%d send_q_kb=%u send_q_max_kb=%u (fd %d) mem_mb=%u tick=%lld\n",
+			" sessions=%d send_q_kb=%u send_q_max_kb=%u (fd %d) mem_mb=%u steal_ms=%lld tick=%lld\n",
 			SERVER_NAME ? SERVER_NAME : "server", up / 86400, (up % 86400) / 3600, loops, max_ms, max_phase,
 			loops * 1000.0 / elapsed, timer_metric_run - run0, timer_live_count(),
 			sessions, (unsigned int)(send_total / 1024), (unsigned int)(send_max / 1024), max_fd,
-			malloc_usage() / 1024, (long long)t3);
+			malloc_usage() / 1024, steal < 0 || steal0 < 0 ? 0LL : steal - steal0, (long long)t3);
+		steal0 = steal;
 		since = t3; run0 = timer_metric_run; loops = 0; max_ms = 0; max_phase = "-";
 	}
 }
@@ -367,6 +421,8 @@ int main (int argc, char **argv)
 		while (runflag) {
 			t_tick t0 = gettick_nocache(), t1, t2;
 			timer_metric_reset_slow();
+			if (metrics_log)
+				loopmetric_begin();
 			next = do_timer(t0);
 			t1 = gettick_nocache();
 			do_sendrecv(next);

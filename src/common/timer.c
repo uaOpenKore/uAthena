@@ -110,6 +110,16 @@ static int gettick_count;
 static int64 gettick_mono_offset;
 static bool gettick_mono_anchored = false;
 
+int64 thread_cpu_us(void)
+{
+#if defined(CLOCK_THREAD_CPUTIME_ID)
+	struct timespec ts;
+	if (clock_gettime(CLOCK_THREAD_CPUTIME_ID, &ts) == 0)
+		return (int64)ts.tv_sec * 1000000 + ts.tv_nsec / 1000;
+#endif
+	return 0;
+}
+
 t_tick gettick_nocache(void)
 {
 	struct timeval tval;

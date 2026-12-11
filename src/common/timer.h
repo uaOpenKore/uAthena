@@ -81,6 +81,9 @@ extern TimerFunc timer_metric_slow_func;
 int timer_live_count(void);
 void timer_foreach_func(TimerFunc func, void (*cb)(int tid, struct TimerData* td, void* arg), void* arg);
 void timer_metric_reset_slow(void);
+/// [stallmetric] CPU time this thread has used, in microseconds (0 where the OS cannot tell). Wall time minus
+/// this = the time the thread was not running: preempted, a VM pause, waiting for a page from disk.
+int64 thread_cpu_us(void);
 
 void timer_init(void);
 void timer_final(void);

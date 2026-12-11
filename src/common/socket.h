@@ -167,6 +167,7 @@ int WFIFOSET(int fd, int len);
 
 // [metrics] (core.c's LOOPMETRIC)
 extern unsigned int socket_last_wait_ms;
+extern unsigned int socket_last_drain_ms; // [stallmetric] how long the last round's rx_drain took
 void socket_metric_stats(int *sessions, size_t *send_total, size_t *send_max, int *send_max_fd);
 int RFIFOSKIP(int fd, int len);
 
