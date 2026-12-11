@@ -138,14 +138,16 @@ def main():
             ip = ip_str(r.get("last_ip", ""))
             if ip:
                 accs_ip[ip] += 1
-            if since and (r.get("created") or "") >= since and ip:
+            created = r.get("created") or ""
+            if since and created[:1].isdigit() and created >= since and ip:  # NULL = made before the column existed
                 new[C(ip)] += 1
                 if r.get("chars", "0") == "0":
                     nochar[C(ip)] += 1
 
     ips = tried | set(game)
     row = collections.defaultdict(lambda: collections.Counter())
-    fails = collections.defaultdict(collections.Counter)
+    fails = collections.defaultdict(collections.Counter)   # country -> reason -> IPs that never got in
+    allfail = collections.defaultdict(lambda: collections.defaultdict(lambda: [set(), 0]))  # country -> reason -> [IPs, tries]
     for ip in ips:
         c = C(ip); r = row[c]
         farm = len(game.get(ip, ())) > FARM or len(users.get(ip, ())) > FARM
@@ -153,6 +155,8 @@ def main():
         if ip in tried: r["login"] += 1
         if ip in ok: r["ok"] += 1
         if ip in game: r["game"] += 1
+        for reason, n in why.get(ip, {}).items():
+            f = allfail[c][reason]; f[0].add(ip); f[1] += n
         if ip in tried and ip not in ok:
             r["onlyfail"] += 1
             for reason in why[ip]:
@@ -172,6 +176,10 @@ def main():
         w("\n## Why the IPs that never got in failed (IPs per reason)\n\n")
         for c, f in sorted(fails.items(), key=lambda kv: -sum(kv[1].values())):
             w("- %s: %s\n" % (c, ", ".join("%s %d" % kv for kv in f.most_common())))
+    if allfail:
+        w("\n## All failed logins (also of IPs that got in with another try / account): reason IPs/tries\n\n")
+        for c, f in sorted(allfail.items(), key=lambda kv: -sum(len(v[0]) for v in kv[1].values())):
+            w("- %s: %s\n" % (c, ", ".join("%s %d/%d" % (r, len(v[0]), v[1]) for r, v in sorted(f.items(), key=lambda kv: -len(kv[1][0])))))
     need = collections.Counter()
     for c, r in row.items():
         need[COUNTRY_LANG.get(c, "?")] += r["people"]
