@@ -6,7 +6,8 @@ Needs the local GeoIP country database (/usr/share/GeoIP/GeoIP.dat, Debian geoip
  2 the failure reasons are counted per country
  3 new accounts since the loginlog's first day (created NULL = old, not new), and how many have no character
  4 six accounts on one IP on the map = a farm IP, not people
- 5 the report has no IP unless --show-ips"""
+ 5 the report has no IP unless --show-ips
+ 6 Iran: BornRok has a Persian UI since 0.0.212 (fa), so its row says UI yes"""
 import os, subprocess, sys, tempfile
 tool = os.path.join(sys.argv[1], "tools", "ipstat.py")
 ok = True
@@ -27,6 +28,7 @@ with tempfile.TemporaryDirectory() as d:
         "2000004\tNULL\t2026-11-01 10:05:00\t1\t8.8.8.8\t0\n"
         "2000003\t2026-11-01 10:05:00\t2026-11-01 10:05:00\t1\t8.8.8.8\t0\n")
     open(mp, "w").write("[Info]: 'Ana' logged in. (AID/CID: '2000001/1', Packet Ver: '22', IP: '8.8.8.8', Client: 'other').\n" +
+        "[Info]: 'Dara' logged in. (AID/CID: '2000200/1', Packet Ver: '22', IP: '5.160.0.1', Client: 'other').\n" +
         "".join("[Info]: 'F%d' logged in. (AID/CID: '%d/1', Packet Ver: '22', IP: '77.88.8.8', Client: 'other').\n" % (i, 2000100 + i) for i in range(6)))
     run = lambda *x: subprocess.run([sys.executable, "-I", tool, "--loginlog", ll, "--accounts", ac, "--db", d, mp] + list(x),
                                     stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
@@ -43,5 +45,7 @@ with tempfile.TemporaryDirectory() as d:
     check("4 six accounts on one IP = farm IP", len(farm) == 1, out)
     check("5 no IP without --show-ips", not any(ip in out for ip in ("8.8.8.8", "193.0.0.1", "77.88.8.8"))
           and "193.0.0.1" in run("--show-ips").stdout)
+    ir = [l for l in out.splitlines() if l.startswith("| IR |")]
+    check("6 Iran: Persian UI exists", ir and ir[0].endswith("| fa | yes | **no** |"), ir)
 print("ALL PASSED" if ok else "FAILED")
 sys.exit(0 if ok else 1)
