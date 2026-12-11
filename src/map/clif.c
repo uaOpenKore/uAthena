@@ -12565,7 +12565,28 @@ int clif_parse(int fd)
 			|| packet_db[packet_ver][cmd].func == clif_parse_WantToConnection
 			|| packet_db[packet_ver][cmd].func == clif_parse_debug
 		)	//Only execute the function when there's an sd (except for debug/wanttoconnect packets)
+		{
+			// [stallmetric] a packet that holds the main loop over 50 ms is named: which one, whose, how much of it
+			// was CPU work (S. 2026-12-11). Who is read before the call: the handler may free sd (quit, map change).
+			// No IP address in the line.
+			t_tick p0 = metrics_log ? gettick_nocache() : 0;
+			int64 c0 = metrics_log ? thread_cpu_us() : 0;
+			int aid = sd ? sd->status.account_id : 0, cid = sd ? sd->status.char_id : 0;
+			unsigned short mi = sd ? sd->mapindex : 0;
+			char who[NAME_LENGTH];
+			safestrncpy(who, sd ? sd->status.name : "-", sizeof(who));
 			packet_db[packet_ver][cmd].func(fd, sd);
+			if (metrics_log) {
+				int ms = DIFF_TICK32(gettick_nocache(), p0);
+				if (ms > 50) {
+					char at[16];
+					time_t now = time(NULL);
+					strftime(at, sizeof(at), "%H:%M:%S", localtime(&now));
+					ShowWarning("[LOOPMETRIC] slow_packet at=%s cmd=0x%04x ms=%d cpu_ms=%d aid=%d cid=%d name='%s' map=%s\n",
+						at, cmd, ms, (int)((thread_cpu_us() - c0) / 1000), aid, cid, who, mi ? mapindex_id2name(mi) : "-");
+				}
+			}
+		}
 		else // [attack] a game packet on a connection that has not logged in
 			attacklog_packet(fd, "-", "packet_before_login: 0x%04x, ignored", cmd);
 	}

@@ -111,6 +111,7 @@ int socket_send_coalesce_ms = 0;
 // dedicated worker thread (see send_worker.c) instead of inline on the game loop.
 // 0 = inline (default, all servers). Set before accepting connections.
 int socket_async_send = 0;
+unsigned int socket_last_drain_ms = 0; // [stallmetric] the last round's rx_drain (moves the receive thread's packets)
 unsigned int socket_last_wait_ms = 0; // [metrics] how long the last round's epoll_wait took
 
 // [perf] When >0, set SO_SNDBUF (kernel send buffer) to this many bytes on each socket. A larger
@@ -969,7 +970,11 @@ int do_parsepacket(void)
 {
 	int i;
 
-	rx_drain(); // [rx] the receive thread's whole packets into the sessions' rdata, its events applied
+	{
+		t_tick d0 = metrics_log ? gettick_nocache() : 0;
+		rx_drain(); // [rx] the receive thread's whole packets into the sessions' rdata, its events applied
+		socket_last_drain_ms = metrics_log ? (unsigned int)DIFF_TICK32(gettick_nocache(), d0) : 0;
+	}
 
 	if( !recv_parse_shortlist )
 	{	// [perf] fallback / A/B: original brute-scan of every session each tick
