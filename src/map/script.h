@@ -94,8 +94,6 @@ int do_init_script(void);
 // [lang] NPC dialog translation (db/lang_<code>.txt; Ukrainian db/lang_ua.txt)
 void script_lang_load(void);
 const char* script_lang_text(struct map_session_data* sd, const char* text);
-const char* script_lang_code(int l);
-const char* script_lang_chosen_code(struct map_session_data* sd);
 const char* script_lang_menu(struct map_session_data* sd, int npcid, const char* menu, char* out, size_t outlen);
 const char* script_lang_npc(struct map_session_data* sd, int npcid, const char* text, char* out, size_t outlen);
 const char* script_lang_chat(struct map_session_data* sd, const char* text, char* out, size_t outlen);
