@@ -286,6 +286,16 @@ void mob_set_spawned_at(int class_, unsigned short mapindex, int num)
 	mob_where_num++;
 }
 
+/// [tkhint] The spawn lines are read again (npc_reload): their places too - without this every @reloadscript
+/// appended the whole list once more (memory, doubled counts in the hint). Also frees it at shutdown.
+void mob_clear_spawned_at(void)
+{
+	if (mob_where_list)
+		aFree(mob_where_list);
+	mob_where_list = NULL;
+	mob_where_num = mob_where_max = 0;
+}
+
 /// 'Taekwon Mission: <name> -- found on <map> (<n>), ...' to sd: up to 4 maps with the most of class_.
 void mob_mission_hint(struct map_session_data* sd, int class_)
 {
@@ -4284,5 +4294,6 @@ int do_final_mob(void)
 	}
 	ers_destroy(item_drop_ers);
 	ers_destroy(item_drop_list_ers);
+	mob_clear_spawned_at(); // [tkhint]
 	return 0;
 }
