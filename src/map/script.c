@@ -3973,6 +3973,18 @@ static int script_lang_chosen(struct map_session_data* sd)
 	return LANG_EN;
 }
 
+/// [langstat] A language's code from the fixed list ("en", "uk", ...); "-" for 0 (not sent) or out of the list.
+const char* script_lang_code(int l)
+{
+	return (l >= LANG_EN && l < LANG_COUNT) ? lang_info[l].code : "-";
+}
+
+/// [langstat] The code of the NPC dialog language the player chose ("en" when none).
+const char* script_lang_chosen_code(struct map_session_data* sd)
+{
+	return script_lang_code(script_lang_chosen(sd));
+}
+
 /// The language the player reads now: the chosen one if this client can show it, else English.
 static int script_lang_of(struct map_session_data* sd)
 {

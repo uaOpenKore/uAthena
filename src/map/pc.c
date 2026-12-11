@@ -1435,6 +1435,12 @@ int pc_reg_received(struct map_session_data *sd)
 	sd->die_counter = pc_readglobalreg(sd,"PC_DIE_COUNTER");
 	sd->active_title = pc_readglobalreg(sd,"ACH_TITLE"); // [Backport] persisted active title
 
+	// [langstat] S. 2026-12-11: "keep player stats, we need to know which languages to add first". One line per
+	// login, read by tools/langstat.py with the login line's IP (country by a local GeoIP, no IP leaves the server).
+	ShowInfo("[LANGSTAT] aid=%d cid=%d client=%s ui=%s npc=%s\n", sd->status.account_id, sd->status.char_id,
+		sd->state.uok210 ? "uOK210" : sd->state.bornrok ? "BornRok" : "other",
+		script_lang_code(sd->client_lang), script_lang_chosen_code(sd));
+
 	if ((sd->class_&MAPID_BASEMASK)==MAPID_TAEKWON)
 	{	//Better check for class rather than skill to prevent "skill resets" from unsetting this
 		sd->mission_mobid = pc_readglobalreg(sd,"TK_MISSION_ID");
