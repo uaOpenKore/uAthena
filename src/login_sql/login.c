@@ -2548,6 +2548,9 @@ void do_final(void)
 	if (passfail_db)
 		passfail_db->destroy(passfail_db, NULL);
 	passfail_db = NULL;
+	if (playlimit_block_db) // [leak] prod 12.12: the only login db never destroyed
+		playlimit_block_db->destroy(playlimit_block_db, NULL);
+	playlimit_block_db = NULL;
 	if (gm_account_db)
 		aFree(gm_account_db);
 }

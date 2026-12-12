@@ -4155,6 +4155,9 @@ void do_final(void)
 	if (authguard_db) // [authguard] the lock entries (RELEASE_DATA frees them)
 		authguard_db->destroy(authguard_db, NULL);
 	authguard_db = NULL;
+	if (playlimit_block_db) // [leak] prod 12.12: the only login db never destroyed
+		playlimit_block_db->destroy(playlimit_block_db, NULL);
+	playlimit_block_db = NULL;
 
 	if(auth_dat) aFree(auth_dat);
 	if(gm_account_db) aFree(gm_account_db);

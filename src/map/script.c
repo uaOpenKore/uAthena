@@ -3633,6 +3633,8 @@ static int do_final_autobonus_sub (DBKey key,void *data,va_list ap)
  *------------------------------------------*/
 static void script_lang_free(void);
 
+static void script_final_walls(void);
+
 int do_final_script()
 {
 	if(mapreg_dirty>=0)
@@ -3640,6 +3642,7 @@ int do_final_script()
 
 	mapreg_db->destroy(mapreg_db,NULL);
 	mapregstr_db->destroy(mapregstr_db,NULL);
+	script_final_walls(); // [leak] setwall entries
 	mapreg_dirty_db->destroy(mapreg_dirty_db,NULL);
 	scriptlabel_db->destroy(scriptlabel_db,NULL);
 	userfunc_db->destroy(userfunc_db,do_final_userfunc_sub);
@@ -15528,4 +15531,12 @@ BUILDIN_FUNC(delwall)
 		map_setcell(w->m, w->x + dx[w->dir] * i, w->y + dy[w->dir] * i, CELL_CLRNOWALK);
 	strdb_remove(wall_db, (unsigned char*)script_getstr(st,2));
 	return 0;
+}
+
+/// [leak] shutdown: the wall entries (RELEASE_DATA frees them and the copied names)
+static void script_final_walls(void)
+{
+	if (wall_db)
+		wall_db->destroy(wall_db, NULL);
+	wall_db = NULL;
 }

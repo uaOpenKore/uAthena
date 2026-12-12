@@ -3693,6 +3693,7 @@ void do_final(void)
 	do_final_msg();
 	do_final_skill();
 	do_final_unit();
+	do_final_clif(); // [leak] BornRok item-info table
 	do_final_autotrade_db();
 
 	map_getallusers(NULL); //Clear the memory allocated for this array.
