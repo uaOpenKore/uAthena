@@ -8682,6 +8682,9 @@ void do_final_pc(void)
 {
 	if (gm_account)
 		aFree(gm_account);
+	if (playlimit_kicks_db) // [leak] the only db never destroyed: it kept the shared db node pool alive at shutdown
+		playlimit_kicks_db->destroy(playlimit_kicks_db, NULL);
+	playlimit_kicks_db = NULL;
 	return;
 }
 

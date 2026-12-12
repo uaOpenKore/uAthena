@@ -8588,6 +8588,21 @@ static void clif_brk_iteminfo_load(void)
 	ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' entries in '"CL_WHITE"%s"CL_RESET"'.\n", brk_item_count, path);
 }
 
+/// [leak] the table is kept until shutdown (prod 12.12: 218 names + descriptions reported at every stop)
+int do_final_clif(void)
+{
+	int i;
+	for (i = 0; i < brk_item_count; i++) {
+		aFree(brk_items[i].name);
+		aFree(brk_items[i].desc);
+	}
+	if (brk_items)
+		aFree(brk_items);
+	brk_items = NULL;
+	brk_item_count = -1;
+	return 0;
+}
+
 static void clif_brk_iteminfo(struct map_session_data* sd)
 {
 	int fd = sd->fd, i = 0;
