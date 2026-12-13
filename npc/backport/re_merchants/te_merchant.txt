@@ -84,7 +84,7 @@ S_Rent:
 	mes "We have "+ getarg(0) +" ready for you.";
 	mes "Select the desired item.";
 	next;
-	for (set .@i,1; getarg(.@i, "\x7F") != "\x7F"; set .@i,.@i + 2 ) {
+	for (set .@i,1; .@i < getargcount(); set .@i,.@i + 2 ) {  // item ids are numbers: no "\x7F" string sentinel (op_2 C_NE)
 		if (rentalcountitem(getarg(.@i)) > isequippedcnt(getarg(.@i)))// don't count item equipped
 			set .@menu$, .@menu$ + "^4d4dff"+ getarg(.@i+1) +" - Checked out^000000:";
 		else
