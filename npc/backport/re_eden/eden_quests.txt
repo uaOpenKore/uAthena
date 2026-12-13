@@ -3983,7 +3983,7 @@ L_Select:
 	mes "Choose a weapon.";
 	mes getarg(0);
 	mes "Choose from the following.";
-	for (set .@i,1; getarg(.@i, "\x7F") != "\x7F"; set .@i,.@i + 3 ) {
+	for (set .@i,1; .@i < getargcount(); set .@i,.@i + 3 ) {  // item ids are numbers: no "\x7F" string sentinel (op_2 C_NE)
 		set .@menu$, .@menu$ + getarg(.@i+1) + ":";
 		mes getarg(.@i+1)+" : "+ getarg(.@i+2);
 	}
