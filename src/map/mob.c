@@ -36,6 +36,7 @@
 #include <stdlib.h>
 #include <stdarg.h>
 #include <string.h>
+#include <time.h>
 #include <math.h>
 
 
@@ -1539,8 +1540,29 @@ static int mob_pc_near_cached(struct mob_data *md, t_tick tick)
 	return md->pcnear;
 }
 
+// [stallmetric] What one lazy-AI pass did and its slowest single mob action (S. 2026-12-13: a 104 ms mob_ai_lazy
+// pass on 12.12 02:22 with no hint which mob). Filled only with metrics_log on; read by mob_ai_lazy.
+static struct {
+	int walk, skill, warp, slave;	// actions done in this pass
+	int top_ms, top_id, top_class;	// the slowest one
+	short top_m;
+	const char* top_act;
+} lazy_stat;
+
+static void mob_lazy_note(struct mob_data* md, const char* act, t_tick t0)
+{
+	int ms = DIFF_TICK32(gettick_nocache(), t0);
+	switch (act[1]) { case 'a': lazy_stat.walk++; break; case 'k': lazy_stat.skill++; break;
+	                  case 'r': lazy_stat.warp++; break; default: lazy_stat.slave++; }
+	if (ms > lazy_stat.top_ms) {
+		lazy_stat.top_ms = ms; lazy_stat.top_id = md->bl.id; lazy_stat.top_class = md->class_;
+		lazy_stat.top_m = md->bl.m; lazy_stat.top_act = act;
+	}
+}
+
 static int mob_ai_sub_lazy(DBKey key,void * data,va_list ap)
 {
+	t_tick a0;
 	struct mob_data *md = (struct mob_data *)data;
 	t_tick tick;
 	int mode;
@@ -1585,7 +1607,9 @@ static int mob_ai_sub_lazy(DBKey key,void * data,va_list ap)
 
 	// X^[ij
 	if (md->master_id) {
+		a0 = metrics_log ? gettick_nocache() : 0;
 		mob_ai_sub_hard_slavemob (md,tick);
+		if (metrics_log) mob_lazy_note(md, "slave", a0);
 		return 0;
 	}
 
@@ -1597,10 +1621,14 @@ static int mob_ai_sub_lazy(DBKey key,void * data,va_list ap)
 			// Since PC is in the same map, somewhat better negligent processing is carried out.
 
 			// It sometimes moves.
-			if(rnd()%1000<MOB_LAZYMOVEPERC)
+			a0 = metrics_log ? gettick_nocache() : 0;
+			if(rnd()%1000<MOB_LAZYMOVEPERC) {
 				mob_randomwalk(md,tick);
-			else if(rnd()%1000<MOB_LAZYSKILLPERC) //Chance to do a mob's idle skill.
+				if (metrics_log) mob_lazy_note(md, "walk", a0);
+			} else if(rnd()%1000<MOB_LAZYSKILLPERC) { //Chance to do a mob's idle skill.
 				mobskill_use(md, tick, -1);
+				if (metrics_log) mob_lazy_note(md, "skill", a0);
+			}
 			// MOB which is not not the summons MOB but BOSS, either sometimes reboils.
 			// People don't want this, it seems custom, noone can prove it....
 //			else if( rnd()%1000<MOB_LAZYWARPPERC
@@ -1613,8 +1641,11 @@ static int mob_ai_sub_lazy(DBKey key,void * data,va_list ap)
 			// MOB which is not BOSS which is not Summons MOB, either -- a case -- sometimes -- leaping
 			if( rnd()%1000<MOB_LAZYWARPPERC
 				&& (md->spawn && !md->spawn->x && !md->spawn->y)
-				&& !(mode&MD_BOSS))
+				&& !(mode&MD_BOSS)) {
+				a0 = metrics_log ? gettick_nocache() : 0;
 				unit_warp(&md->bl,-1,-1,-1,0);
+				if (metrics_log) mob_lazy_note(md, "warp", a0);
+			}
 		}
 
 		md->next_walktime = tick+rnd()%10000+5000;
@@ -1646,10 +1677,27 @@ static int mob_ai_lazy(int tid, t_tick tick,intptr_t id,intptr_t data)
 	// hard AI, player-less maps run the lazy path rate-limited to 10*MIN_MOBTHINKTIME
 	// (1000ms) by last_thinktime. The lazy cadence is set by that gate, not by this
 	// timer's period, so this once-a-second pass would only be gated out - skip it.
+	t_tick p0;
 	if (battle_config.mob_ai&0x20)
 		return 0;
 	g_mob_ai_sub_lazy_tick = tick;
+	memset(&lazy_stat, 0, sizeof(lazy_stat));
+	p0 = metrics_log ? gettick_nocache() : 0;
 	map_foreachmob(mob_ai_sub_lazy_wrapper,tick);	// mob-only index instead of full id_db scan [perf]
+	if (metrics_log) {
+		// [stallmetric] a pass over 50 ms is named: how many actions of each kind, the slowest mob and its map
+		int ms = DIFF_TICK32(gettick_nocache(), p0);
+		if (ms > 50) {
+			char at[16];
+			time_t now = time(NULL);
+			struct mob_db* db = lazy_stat.top_ms > 0 ? mob_db(lazy_stat.top_class) : NULL;
+			strftime(at, sizeof(at), "%H:%M:%S", localtime(&now));
+			ShowWarning("[LOOPMETRIC] slow_lazy at=%s ms=%d walk=%d skill=%d warp=%d slave=%d top=%s(%dms) mob=%d class=%d '%s' map=%s\n",
+				at, ms, lazy_stat.walk, lazy_stat.skill, lazy_stat.warp, lazy_stat.slave,
+				lazy_stat.top_act ? lazy_stat.top_act : "-", lazy_stat.top_ms, lazy_stat.top_id, lazy_stat.top_class,
+				db ? db->jname : "-", lazy_stat.top_ms > 0 ? map[lazy_stat.top_m].name : "-");
+		}
+	}
 	return 0;
 }
 
