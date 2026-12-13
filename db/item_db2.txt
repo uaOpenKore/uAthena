@@ -1380,19 +1380,19 @@
 13218,Electric_Shock_Bullet,Lightning Bullet,10,5,,1,40,,,,0x01000000,7,2,32768,,99,,3,{ bonus bAtkEle,Ele_Wind; },{},{}
 13219,Magical_Stone_Bullet,Magic Stone Bullet,10,5,,1,40,,,,0x01000000,7,2,32768,,99,,3,{ bonus bAtkEle,Ele_Earth; },{},{}
 13220,Sanctified_Bullet,Purifying Bullet,10,5,,1,40,,,,0x01000000,7,2,32768,,99,,3,{ bonus bAtkEle,Ele_Holy; },{},{}
-13221,Silver_Bullet_,Silver Bullet,10,5,,1,15,,,,0xFFFFFFFF,7,2,,,1,,,{ bonus bAtkEle,Ele_Holy; },{},{}
-13222,Shell_Of_Blood_,Bloody Shell,10,5,,1,30,,,,0xFFFFFFFF,7,2,,,1,,,{ bonus2 bAddEff,Eff_Bleeding,100; },{},{}
+13221,Silver_Bullet_,Silver Bullet,10,5,,1,15,,,,0xFFFFFFFF,7,2,32768,,1,,,{ bonus bAtkEle,Ele_Holy; },{},{}
+13222,Shell_Of_Blood_,Bloody Shell,10,5,,1,30,,,,0xFFFFFFFF,7,2,32768,,1,,,{ bonus2 bAddEff,Eff_Bleeding,100; },{},{}
 13228,Flare_Bullet,Flare Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Fire; },{},{}
 13229,Lighting_Bullet,Lightning Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Wind; },{},{}
 13230,Ice_Bullet,Ice Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Water; },{},{}
 13231,Poison_Bullet,Poison Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Poison; bonus2 bAddEff,Eff_Poison,500; },{},{}
 13232,Blind_Bullet,Blind Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Dark; bonus2 bAddEff,Eff_Blind,500; },{},{}
-13294,Explosive_Kunai,Explosive Kunai,10,100,,1,50,,,,0xFFFFFFFF,7,2,,,99,,,{ bonus bAtkEle,Ele_Neutral; },{},{}
+13294,Explosive_Kunai,Explosive Kunai,10,100,,1,50,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Neutral; },{},{}
 15053,Special_Ninja_Suit,Special Ninja Suit,5,10000,,1200,,70,,,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
-18005,Ice_Cannon_Ball,Ice Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,,,99,,,{ bonus bAtkEle,Ele_Water; },{},{}
-18006,Lightning_Cannon_Ball,Lightning Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,,,99,,,{ bonus bAtkEle,Ele_Wind; },{},{}
-18007,Stone_Cannon_Ball,Stone Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,,,99,,,{ bonus bAtkEle,Ele_Earth; },{},{}
-18008,Flare_Cannon_Ball,Fire Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,,,99,,,{ bonus bAtkEle,Ele_Fire; },{},{}
+18005,Ice_Cannon_Ball,Ice Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Water; },{},{}
+18006,Lightning_Cannon_Ball,Lightning Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Wind; },{},{}
+18007,Stone_Cannon_Ball,Stone Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Earth; },{},{}
+18008,Flare_Cannon_Ball,Fire Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Fire; },{},{}
 22658,BraisedShortRibs,Cow Steamed Ribs,0,20,,100,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
 22659,BraisedSpareribs,Pig Steamed Ribs,0,20,,100,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
 22687,Pieces_Of_Sentiment,Sentimental Fragment,11,0,,1,,,,,0xFFFFFFFF,7,2,,,99,,,{},{},{}
@@ -1430,10 +1430,10 @@
 1000568,SS_Charm_G,SS Charm G,3,30,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 1000569,SS_Charm_L,SS Charm L,3,30,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 1000889,Mixed_Fruits_Juice,Complex Fruit Juice,3,1000,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
-1220001,Kunai,Kunai,10,30,,1,30,,,,0xFFFFFFFF,7,2,,,1,,,{},{},{}
-1220002,Kunai_Of_Nothing,Kunai Of Nothing,10,30,,1,30,,,,0xFFFFFFFF,7,2,,,1,,,{ bonus bAtkEle,Ele_Ghost; },{},{}
-1220003,Kunai_Of_Shadow,Kunai Of Shadow,10,30,,1,30,,,,0xFFFFFFFF,7,2,,,1,,,{ bonus bAtkEle,Ele_Dark; },{},{}
-1220004,Kunai_Of_Hamaya,Kunai Of Hamaya,10,30,,1,30,,,,0xFFFFFFFF,7,2,,,1,,,{ bonus bAtkEle,Ele_Holy; },{},{}
+1220001,Kunai,Kunai,10,30,,1,30,,,,0xFFFFFFFF,7,2,32768,,1,,,{},{},{}
+1220002,Kunai_Of_Nothing,Kunai Of Nothing,10,30,,1,30,,,,0xFFFFFFFF,7,2,32768,,1,,,{ bonus bAtkEle,Ele_Ghost; },{},{}
+1220003,Kunai_Of_Shadow,Kunai Of Shadow,10,30,,1,30,,,,0xFFFFFFFF,7,2,32768,,1,,,{ bonus bAtkEle,Ele_Dark; },{},{}
+1220004,Kunai_Of_Hamaya,Kunai Of Hamaya,10,30,,1,30,,,,0xFFFFFFFF,7,2,32768,,1,,,{ bonus bAtkEle,Ele_Holy; },{},{}
 // ===== end renewal shop-items =====
 // ===== Backport renewal script-items (GENERATED) =====
 1583,P_Dic1,Eden Book I,4,0,,0,135,,1,,0xFFFFFFFF,7,2,2,3,60,,,{},{},{}
