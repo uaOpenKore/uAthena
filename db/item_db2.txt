@@ -1553,3 +1553,18 @@
 13310,P_Huuma_Shuriken1,Eden Huuma Shuriken I,4,0,,0,170,,1,,0xFFFFFFFF,7,2,2,3,60,,22,{},{},{}
 15033,Tutorial_Mattle,Tutorial Armor,5,0,,0,,0,,0,0x00000000,7,2,16,,0,0,0,{},{},{}
 15034,Tutorial_Mattle_,Tutorial Armor,5,0,,0,,0,,1,0x00000000,7,2,16,,0,0,0,{},{},{}
+// quest items + quest coins that Eclage/Rockridge/Illusion/Malaya NPCs hand out, missing from the db (2026-12-14)
+6539,Old_Left_Lapine,Old Left Lapine,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6540,Golden_Leaf,Golden Leaf,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6541,Avant_Research_Data,Avant Research Data,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6542,Star_Shape_Mushroom,Star Shape Mushroom,3,20,,100,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6545,Firm_Hair,Firm Hair,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6546,Younger_Bro_Letter,Younger Bro Letter,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6547,Stained_Research_Book,Stained Research Book,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6548,Piece_Of_Lapine_Wing,Piece Of Lapine Wing,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6552,Mail_Package,Mail Package,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6562,Tiny_Mouse_Tail,Tiny Mouse Tail,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6563,Weeds,Weeds,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+6502,Silver_Cross,The Cross,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+25250,Coin_Of_Rr,Rock Ridge Coin,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+25271,IllusionStone,Illusion Stone,3,10,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
