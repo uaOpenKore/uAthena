@@ -3881,72 +3881,8 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 				close;
 			}
 			mes "[Thorn]";
-			if (BaseJob == Job_Knight || BaseJob == Job_Crusader) {
-				callsub L_Select,"One-handed sword, two-handed sword or spear.",
-					1197,"Eden Group Slayer III","Two-handed Sword, Attack 200",
-					13434,"Eden Group Saber III","One-handed Sword, Attack 185",
-					1434,"Eden Group Spear I","One-handed, Attack 165";
-			}
-			else if (BaseJob == Job_Assassin) {
-				callsub L_Select,"You have your choice of dagger or katar.",
-					13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165",
-					1289,"Eden Group Katar I","Katar, ATK 155";
-			}
-			else if (BaseJob == Job_Rogue || BaseClass == Job_Novice)
-				getitem 13066,1;// P.Dagger III
-			else if (BaseJob == Job_Alchemist || BaseJob == Job_Blacksmith) {
-				callsub L_Select,"Your options are Mace, Saber and Axe.",
-					16014,"Eden Group Mace III","Mace, Attack 172",// P_Mace3
-					13434,"Eden Group Saber III","Sword, Attack 185",//P.Saber III
-					1391,"Eden Group Axe I","Axe, Attack 195"; //P.Two-Handed Axe I
-			}
-			else if (BaseJob == Job_Wizard)
-				getitem 1658,1;// P.Staff III
-			else if (BaseJob == Job_Sage) {
-				callsub L_Select,"",
-					1658,"Eden Group Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
-					1583,"Eden Group Dictionary I","Book, MATK +100, Attack 135"; //P.Book I
-			}
-			else if (BaseJob == Job_Priest) {
-				callsub L_Select,"",
-					1658,"Eden Group Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
-					1583,"Eden Group Dictionary I","Book, MATK +100, Attack 135", //P.Book I
-					16014,"Eden Group Mace III","Mace, Attack 172"; //P.Mace III
-			}
-			else if (BaseJob == Job_Monk) {
-				callsub L_Select,"",
-					1831,"Eden Group Knuckles I","Knuckle, Attack 120", //P.Knuckle I
-					16014,"Eden Group Mace III","Mace, Attack 172"; //P.Mace III
-			}
-			else if (BaseJob == Job_Hunter)
-				getitem 18106,1;// P.Bow III
-			else if (BaseJob == Job_Bard) {
-				callsub L_Select,"",
-					18106,"Eden Group Bow III","Bow, Attack 140", //P.Bow III
-					1931,"Eden Group Guitar I","Guitar, Attack 125"; //P.Guitar I
-			}
-			else if (BaseJob == Job_Dancer) {
-				callsub L_Select,"",
-					18106,"Eden Group Bow III","Bow, Attack 140", //P.Bow III
-					1986,"Eden Group Whip I","Whip, Attack 125"; //P.Tail I
-			}
-			else if (Class == Job_Ninja) {
-				callsub L_Select,"",
-					13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
-					13310,"Eden Group Huuma Shuriken I","Huuma Suriken, MATK +50, ATK 170"; //P.Huuma Suriken I
-			}
-			else if (Class == Job_Star_Gladiator)
-				getitem 1583,1; //P.Book I
-			else if (Class == Job_Soul_Linker) {
-				callsub L_Select,"",
-					13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
-					1658,"Eden Group Staff III","Staff, MATK +170, INT +4, ATK 60"; //P.Staff III
-			}
-			else if (Class == Job_Gunslinger)
-				getitem 13114,1; //P.Revolver III
-			else if (Class == Job_Summoner)
-				getitem 26101,1; //P.Foxtail III
-			else {
+			callsub L_Weapon;
+			if (!@eden_wpn) {
 				mes "Hmm, you are eligible to receive equipment.";
 				mes "Yeah I understand that.";
 				next;
@@ -3954,6 +3890,7 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 				mes "Hmm something went wrong though. I'm not sure what...";
 				close;
 			}
+			set eden70_wpn, 1;
 			set para_2nd02, 2;
 			getitem 18514,1;// Paradise Hat II
 			getitem 2571,1;// Paradise Mantle II
@@ -3962,7 +3899,17 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 			mes "Here's your equipment.";
 			mes "I'll also give you the other gear that comes along with this set.";
 		}
+		else if (para_2nd02 == 2 && !eden70_wpn && (BaseJob == Job_Knight || BaseJob == Job_Crusader || BaseJob == Job_Assassin || BaseJob == Job_Alchemist || BaseJob == Job_Blacksmith || BaseJob == Job_Priest || BaseJob == Job_Monk || BaseJob == Job_Bard || BaseJob == Job_Dancer || Class == Job_Ninja) && !countitem(1197) && !countitem(13434) && !countitem(1434) && !countitem(1289) && !countitem(16014) && !countitem(1391) && !countitem(1658) && !countitem(1583) && !countitem(1831) && !countitem(18106) && !countitem(1931) && !countitem(1986) && !countitem(13066) && !countitem(13310) && !countitem(13114) && !countitem(26101)) {
+			// the classes whose choice had an item missing from the db got the armor but no weapon (fixed 2026-12-14)
+			mes "Oh, I still owe you a weapon.";
+			next;
+			mes "[Thorn]";
+			callsub L_Weapon;
+			if (@eden_wpn) set eden70_wpn, 1;
+			mes "Here it is.";
+		}
 		else if (para_2nd02 == 2) {
+			set eden70_wpn, 1;
 			mes "You can strengthen the equipment that I gave you.";
 			mes "Weapons Expert BK is at Eden Group Headquarters and he can do that for you.";
 			next;
@@ -3979,6 +3926,77 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 		}
 	}
 	close;
+L_Weapon:
+	// the class weapon (a choice for some); @eden_wpn = 0 when the class has none
+	set @eden_wpn, 1;
+	if (BaseJob == Job_Knight || BaseJob == Job_Crusader) {
+		callsub L_Select,"One-handed sword, two-handed sword or spear.",
+			1197,"Eden Group Slayer III","Two-handed Sword, Attack 200",
+			13434,"Eden Group Saber III","One-handed Sword, Attack 185",
+			1434,"Eden Group Spear I","One-handed, Attack 165";
+	}
+	else if (BaseJob == Job_Assassin) {
+		callsub L_Select,"You have your choice of dagger or katar.",
+			13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165",
+			1289,"Eden Group Katar I","Katar, ATK 155";
+	}
+	else if (BaseJob == Job_Rogue || BaseClass == Job_Novice)
+		getitem 13066,1;// P.Dagger III
+	else if (BaseJob == Job_Alchemist || BaseJob == Job_Blacksmith) {
+		callsub L_Select,"Your options are Mace, Saber and Axe.",
+			16014,"Eden Group Mace III","Mace, Attack 172",// P_Mace3
+			13434,"Eden Group Saber III","Sword, Attack 185",//P.Saber III
+			1391,"Eden Group Axe I","Axe, Attack 195"; //P.Two-Handed Axe I
+	}
+	else if (BaseJob == Job_Wizard)
+		getitem 1658,1;// P.Staff III
+	else if (BaseJob == Job_Sage) {
+		callsub L_Select,"",
+			1658,"Eden Group Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
+			1583,"Eden Group Dictionary I","Book, MATK +100, Attack 135"; //P.Book I
+	}
+	else if (BaseJob == Job_Priest) {
+		callsub L_Select,"",
+			1658,"Eden Group Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
+			1583,"Eden Group Dictionary I","Book, MATK +100, Attack 135", //P.Book I
+			16014,"Eden Group Mace III","Mace, Attack 172"; //P.Mace III
+	}
+	else if (BaseJob == Job_Monk) {
+		callsub L_Select,"",
+			1831,"Eden Group Knuckles I","Knuckle, Attack 120", //P.Knuckle I
+			16014,"Eden Group Mace III","Mace, Attack 172"; //P.Mace III
+	}
+	else if (BaseJob == Job_Hunter)
+		getitem 18106,1;// P.Bow III
+	else if (BaseJob == Job_Bard) {
+		callsub L_Select,"",
+			18106,"Eden Group Bow III","Bow, Attack 140", //P.Bow III
+			1931,"Eden Group Guitar I","Guitar, Attack 125"; //P.Guitar I
+	}
+	else if (BaseJob == Job_Dancer) {
+		callsub L_Select,"",
+			18106,"Eden Group Bow III","Bow, Attack 140", //P.Bow III
+			1986,"Eden Group Whip I","Whip, Attack 125"; //P.Tail I
+	}
+	else if (Class == Job_Ninja) {
+		callsub L_Select,"",
+			13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
+			13310,"Eden Group Huuma Shuriken I","Huuma Suriken, MATK +50, ATK 170"; //P.Huuma Suriken I
+	}
+	else if (Class == Job_Star_Gladiator)
+		getitem 1583,1; //P.Book I
+	else if (Class == Job_Soul_Linker) {
+		callsub L_Select,"",
+			13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
+			1658,"Eden Group Staff III","Staff, MATK +170, INT +4, ATK 60"; //P.Staff III
+	}
+	else if (Class == Job_Gunslinger)
+		getitem 13114,1; //P.Revolver III
+	else if (Class == Job_Summoner)
+		getitem 26101,1; //P.Foxtail III
+	else
+		set @eden_wpn, 0;
+	return;
 L_Select:
 	mes "Choose a weapon.";
 	mes getarg(0);
