@@ -911,6 +911,7 @@ enum _skill {
 	SA_ELEMENTGROUND,
 	SA_ELEMENTFIRE,
 	SA_ELEMENTWIND,
+	ECLAGE_RECALL, // 1020: Return To Eclage (Fairy Wing, rAthena id 3035; S. 2026-12-14)
 
 	HLIF_HEAL = 8001,
 	HLIF_AVOID,
