@@ -519,6 +519,7 @@ const struct skill_name_db skill_names[] = {
  { SA_ELEMENTGROUND, "SA_ELEMENTGROUND", "Elemental Change Earth" } ,
  { SA_ELEMENTWATER, "SA_ELEMENTWATER", "Elemental Change Water" } ,
  { SA_ELEMENTWIND, "SA_ELEMENTWIND", "Elemental Change Wind" } ,
+ { ECLAGE_RECALL, "ECLAGE_RECALL", "Return To Eclage" } ,
  { SA_FLAMELAUNCHER, "SA_FLAMELAUNCHER", "Endow Blaze" } ,
  { SA_FORTUNE, "SA_FORTUNE", "Gold Digger" } ,
  { SA_FREECAST, "SA_FREECAST", "Free Cast" } ,
@@ -965,6 +966,7 @@ int skillnotok (int skillid, struct map_session_data *sd)
 
 	switch (skillid) {
 		case AL_WARP:
+		case ECLAGE_RECALL:
 			if(map[m].flag.nowarp) {
 				clif_skill_teleportmessage(sd,0);
 				return 1;
@@ -4851,6 +4853,20 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				clif_skill_fail(sd,skillid,0,0);
 			else // slots = 2 + MC_VENDING level (no-op window on PACKETVER 7)
 				buyingstore_setup(sd, 2+pc_checkskill(sd,MC_VENDING));
+		}
+		break;
+
+	case ECLAGE_RECALL: // Return To Eclage (Fairy Wing): to Eclage, 5 min reuse (rAthena SkillReturnToEclage)
+		if(sd)
+		{
+			unsigned short ecl = mapindex_name2id("ecl_in01");
+			if (!ecl || map[bl->m].flag.nowarp) {
+				clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			skill_blockpc_start(sd, ECLAGE_RECALL, 300000);
+			pc_setpos(sd, ecl, 47, 31, 3);
 		}
 		break;
 

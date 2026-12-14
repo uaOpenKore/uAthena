@@ -1584,3 +1584,4 @@
 23278,HelpmeShorty,Help Me Shorty,2,0,,0,,,,,0xFFFFFFFF,7,2,,,,,,{ if (BaseLevel < 31) { specialeffect2 EF_INCAGILITY; specialeffect2 EF_BLESSING; sc_start SC_INCREASEAGI,240000,10; sc_start SC_BLESSING,240000,10; } else dispbottom "Shorty: you have grown! Now let me go find Salty at the Payon inn."; getitem 23278,1; },{},{}
 1999,Zeds_Staff,Zed's Staff,3,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 1997,Jeramiahs_Jur,Jeramiah's Jur,3,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+2916,Fairy_Wing,Fairy Wing,5,0,,10,,0,,0,0xFFFFFFFF,7,2,136,,90,0,0,{ skill 1020,1; },{},{}
