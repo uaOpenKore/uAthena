@@ -153,7 +153,7 @@ N_QuestStart:
 }
 //2-2;
 in_moc_16.gat,15,30,6	script	Jeramiah	730,{
-	if (two_qset == 2 && countitem(1998) > 0) goto N_QuestComp;
+	if (two_qset == 2 && countitem(1997) > 0) goto N_QuestComp;
 	if (two_qset == 2) goto N_QuestStart;
 	mes "[Jeramiah]";
 	mes "Its so boring when you have to next on people...";
@@ -165,7 +165,7 @@ N_QuestComp:
 	mes "Here have this Treasure Hunter Token.";
 	set two_qset,0;
 	set On_Quest,0;
-	delitem 1998,1;
+	delitem 1997,1;
 	set #Treasure_Token,#Treasure_Token+1;
 	close;
 N_QuestStart:

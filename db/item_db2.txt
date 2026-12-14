@@ -1489,7 +1489,7 @@
 6820,Particles_Of_Energy,Energy Fragment,3,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 11533,Satay,Satay,0,15,,20,,,,,0xFFFFFFFF,7,2,,,,,,{ itemheal rand(17,23),0; },{},{}
 11534,Coco_Juice,Coconut Juice,0,20,,50,,,,,0xFFFFFFFF,7,2,,,,,,{ itemheal rand(17,23),0; },{},{}
-11536,Cat_Hard_Biscuit,Cat Biscuit,0,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
+11536,Cat_Hard_Biscuit,Cat Biscuit,0,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ itemheal rand(70,110),0; callfunc "F_Cat_Hard_Biscuit"; },{},{}
 12621,Egrade_Pocket,E Grade Coin Bag,2,20,,10,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
 12633,Malang_Cat_Can,Malangdo Cat Can,2,20,,50,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
 12636,Malang_Sp_Can,Malangdo Canned Specialties,2,20,,0,,,,,0xFFFFFFFF,7,2,,,,,,{ warp "malangdo",140,114; },{},{}
@@ -1568,3 +1568,19 @@
 6502,Silver_Cross,The Cross,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 25250,Coin_Of_Rr,Rock Ridge Coin,3,0,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 25271,IllusionStone,Illusion Stone,3,10,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+// NPC rewards missing from the db, converted to this engine (S. 2026-12-14)
+18849,Celines_Ribbon,Celine's Ribbon,5,10,,200,,0,,1,0xFFFFFFFF,7,2,256,,1,1,967,{ bonus bDex,3; bonus bMagicHPGainValue,200; bonus bMatk,40+(getrefine()*7); bonus2 bHPLossRate,50,5000; },{},{}
+2499,Temporal_Boots,Temporal Boots,5,400,,600,,5,,0,0xFFFFFFFF,7,2,64,,10,1,0,{ set .@r,getrefine()/3; bonus bMaxHP,300+(.@r*100); bonus bMaxSP,30+(.@r*10); },{},{}
+28387,Bishop_Necklace,Bishop Necklace,5,20,,200,,0,,0,0xFFFFFFFF,7,2,136,,80,0,0,{},{},{}
+2915,Ettlang_Keepsake,Ettlang Keepsake,5,20,,50,,0,,0,0xFFFFFFFF,7,2,136,,99,0,0,{ bonus bMdef,10; },{},{}
+19543,Oliver_Wolf_Hood,Oliver Wolf Hood,5,20,,300,,0,,0,0xFFFFFFFF,7,2,256,,70,0,849,{ bonus bUnbreakableHelm,0; },{},{}
+20267,C_Penguin_Cap,Penguin Cap,5,0,,0,,0,,0,0xFFFFFFFF,7,2,256,,1,0,1325,{},{},{}
+2980,Evilspirit_Gloves,Evil Spirit Gloves,5,10,,100,,0,,1,0xFFFFFFFF,7,2,136,,99,0,0,{ bonus bMaxHP,500; bonus bMaxSP,200; skill 405,1; bonus4 bAutoSpell,366,1,10,BF_MAGIC; bonus4 bAutoSpell,88,10,10,BF_MAGIC; bonus4 bAutoSpell,88,10,20,BF_WEAPON; bonus4 bAutoSpellWhenHit,326,1,50,BF_WEAPON|BF_MAGIC; },{},{}
+12812,Snow_Flip,Snow Flip,2,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ specialeffect2 EF_HEAL2; sc_end SC_SLEEP; sc_end SC_BLEEDING; },{},{}
+12813,Peony_Mommy,Peony Mamy,2,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ specialeffect2 EF_HEAL2; sc_end SC_FREEZE; },{},{}
+12814,Slapping_Herb,Slapping Herb,2,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ specialeffect2 EF_HEAL2; sc_end SC_STUN; sc_end SC_CONFUSION; sc_end SC_HALLUCINATION; },{},{}
+12815,Yggdrasil_Dust,Yggdrasil Dust,2,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ specialeffect2 EF_HEAL2; sc_end SC_STONE; sc_end SC_POISON; sc_end SC_CURSE; sc_end SC_BLIND; sc_end SC_ORCISH; sc_end SC_DECREASEAGI; },{},{}
+11537,Rice_weevil_Bug,Rice Weevil Bug,0,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ itemheal rand(100,150),0; callfunc "F_Rice_Weevil_Bug"; },{},{}
+23278,HelpmeShorty,Help Me Shorty,2,0,,0,,,,,0xFFFFFFFF,7,2,,,,,,{ if (BaseLevel < 31) { specialeffect2 EF_INCAGILITY; specialeffect2 EF_BLESSING; sc_start SC_INCREASEAGI,240000,10; sc_start SC_BLESSING,240000,10; } else dispbottom "Shorty: you have grown! Now let me go find Salty at the Payon inn."; getitem 23278,1; },{},{}
+1999,Zeds_Staff,Zed's Staff,3,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
+1997,Jeramiahs_Jur,Jeramiah's Jur,3,0,,10,,,,,0xFFFFFFFF,,,,,,,,{},{},{}

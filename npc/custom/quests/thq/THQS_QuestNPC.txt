@@ -191,7 +191,7 @@ N_JurJeramiah:
 	mes "Standard delivery quest.";
 	mes " ";
 	mes "Jeramiah ordered a Special Jur from our weapon shop.Your Job is to deliver it to him in the Assasin Temple.";
-	getitem 1998,1; //Jeramiah's_Jur
+	getitem 1997,1; //Jeramiah's_Jur (1998 is the Requiem Blade Whip)
 	set two_qset,2;
 	goto L_QuestGiven;
 
