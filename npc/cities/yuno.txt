@@ -369,7 +369,7 @@ yuno,142,183,5	script	Airship Representative	100,{
 	case 2: callsub S_Warp,"izlude",94,103;
 	case 3: callsub S_Warp,"geffen",120,39;
 	case 4: callsub S_Warp,"morocc",156,46;
-	case 5: callsub S_Warp,"payon",69,100;
+	case 5: callsub S_Warp,"payon",70,100; // 69,100 is a wall in payon.gat (the player was dropped at a random cell)
 	case 6: callsub S_Warp,"alberta",117,56;
 	case 7: callsub S_Warp,"comodo",209,143;
 	case 8: close;
