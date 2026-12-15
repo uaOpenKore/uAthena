@@ -980,7 +980,11 @@ int intif_parse_Registers(int fd)
 	struct global_reg *reg;
 	int *qty;
 
-	if( (sd=map_id2sd_char(RFIFOL(fd,4), RFIFOL(fd,8)))==NULL) // [autotrade] a shop is under its own unit id
+	// [autotrade] A character registry finds a shop too (its own unit id); the account-wide ones go to the
+	// account's unit only: a shop never asks for them, and their char_id is not reliable (the account2 one
+	// comes back from the login-server as char_id - 2, another character's id).
+	sd = RFIFOB(fd,12) == 3 ? map_id2sd_char(RFIFOL(fd,4), RFIFOL(fd,8)) : map_id2sd(RFIFOL(fd,4));
+	if (sd == NULL)
 		return 1;
 
 	if (RFIFOB(fd,12) == 3 && sd->status.char_id != RFIFOL(fd,8))
