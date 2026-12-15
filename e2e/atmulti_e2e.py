@@ -129,6 +129,8 @@ try:
     time.sleep(2)
     check("3c P is still in the game", p.s.map_sock.fileno() >= 0 and not any(pid == 0x81 for pid, _ in p.pk))
     p.quit(); time.sleep(3)
+    na = "CID:%s (not authenticated)" % cid("AtmP")
+    check("3d P got all of its registry (authenticated, not taken by a shop)", na not in open(os.path.join(run, "map.out"), errors="replace").read())
     m1b = Client(U, 0); m1b.pump(3)
     s = look(o)
     check("5 the account logs in M1: M1's shop goes, M2's stays", "Shop One" not in s and "Shop Two" in s, s)

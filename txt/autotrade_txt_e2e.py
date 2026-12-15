@@ -43,7 +43,11 @@ def vlist(c, vid):
 ensure_account("atvt", "atpw1"); time.sleep(11); ensure_account("atbt", "atpw1")
 srv("stop"); srv("start")  # the GM list (conf/GM_account.txt: the first account is GM 99) reaches the map-server at a start
 v = C("atvt", "ATVt"); v.pump(2)
-for t in ("@joblevel 10", "@job 5", "@allskill", "@option 0 0 8", "@item 501 20", "@zeny 1000"):
+for t in ("@jlevel 10", "@job 5", "@allskill", "@option 0 0 8"):
+    v.cmd(t)
+v.quit(); time.sleep(3)  # a new Merchant's cart takes items only after a relog (fresh stand)
+v = C("atvt", "ATVt"); v.pump(2)
+for t in ("@item 501 20", "@zeny 1000"):
     v.cmd(t)
 idx = None
 for pid, p in v.pk:
@@ -57,7 +61,7 @@ b.quit()
 v.cmd("@autotrade"); time.sleep(2)
 f = atfile()
 check("1 @autotrade writes save/autotrade.txt", "TXT potions" in f and "\t501\t20\t100" in f, repr(f))
-aid = int(f.split("\t")[2]) if f.startswith("S\t") else 0
+aid = 2000000000 + int(f.split("\t")[1]) if f.startswith("S\t") else 0  # the shop's unit id AUTOTRADE_ID(cid) (S. 15.12)
 srv("stop")
 # the buyer needs zeny: 10000 in its athena.txt line (<base exp>,<job exp>,<zeny> is the 5th field)
 path = os.path.join(run, "save", "athena.txt"); lines = open(path).read().split("\n")
