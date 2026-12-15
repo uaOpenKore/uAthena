@@ -115,6 +115,8 @@ struct char_session_data{
 	int found_char[MAX_CHARS];
 	char email[40]; // e-mail (default: a@a.com) by [Yor]
 	time_t connect_until_time; // # of seconds 1/1/1970 (timestamp): Validity limit of the account (0 = unlimited)
+	t_tick at_sel_tick;   // [autotrade] when a char select started waiting for its character's shop to leave (0 = none)
+	unsigned at_sel_wait : 1; // [autotrade] a char_select_at_timer is pending for this session
 };
 
 #define AUTH_FIFO_SIZE 256
@@ -379,6 +381,8 @@ void set_char_offline(int char_id, int account_id)
 		}
 	}
 
+	if (IS_AUTOTRADE_ID(account_id))
+		return; // [autotrade] a shop's entry (AUTOTRADE_ID): the login-server never knew it
 	if (login_fd > 0 && !session[login_fd]->eof)
 	{
 		WFIFOHEAD(login_fd,6);
@@ -3169,9 +3173,14 @@ int parse_frommap(int fd)
 			}
 			if (RFIFOB(fd,12))
 			{	//Flag, set character offline. [Skotlex]
-				set_char_offline(RFIFOL(fd,8),RFIFOL(fd,4));
+				// [autotrade] a shop's online entry is under AUTOTRADE_ID(cid), not its account
+				int key = RFIFOL(fd,4), cid = RFIFOL(fd,8);
+				struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
+				if (shop != NULL && shop->char_id == cid && shop->server == id)
+					key = AUTOTRADE_ID(cid);
+				set_char_offline(cid, key);
 				WFIFOW(fd,0) = 0x2b21; //Save ack only needed on final save.
-				WFIFOL(fd,2) = RFIFOL(fd,4);
+				WFIFOL(fd,2) = key; // the map-server finds the character by its unit id
 				WFIFOL(fd,6) = RFIFOL(fd,8);
 				WFIFOSET(fd,10);
 			}
@@ -3475,23 +3484,26 @@ int parse_frommap(int fd)
 				return 0;
 		{
 			int aid = RFIFOL(fd,2), cid = RFIFOL(fd,6), sex = RFIFOB(fd,10);
-			struct online_char_data* character = (struct online_char_data*)idb_get(online_char_db, aid);
+			// S. 2026-12-15: the shop is on the map under its own id (AUTOTRADE_ID), so its account may play
+			// another character meanwhile and keep several shops. Only the character itself in the game (its
+			// owner plays it, or its @autotrade logout is not through yet) or its shop on another map-server
+			// is "busy". A shop left on a map-server that went down (server -2) is free.
+			struct online_char_data* own = (struct online_char_data*)idb_get(online_char_db, aid);
+			struct online_char_data* character = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
 			struct mmo_charstatus* cd = NULL;
 			int busy = 0; // 2 in the reply: the map-server asks again later instead of dropping the shop
 			RFIFOSKIP(fd,11);
-			// Left over from a map-server that went down (S. 2026-11-24: the accounts stayed marked on the dead
-			// server, -2, and the restarted one's restore was refused): nobody is on such an account, so it is free.
-			const bool stale = character != NULL && character->server == -2 && character->fd <= 0;
-			// the account must be free: its owner logged in (or selecting a character) wins over the shop
-			if (character != NULL && !stale && (character->server > -1 || character->char_id != -1 || character->fd > 0)) {
-				ShowInfo("[AUTOTRADE] cid=%d not loaded yet: account %d is in use\n", cid, aid);
+			if (own != NULL && own->char_id == cid && own->server != -1 && own->server != -2) {
+				busy = 1; // the character is in the game (or logging out)
+			} else if (character != NULL && character->server > -1 && character->server != id) {
+				ShowInfo("[AUTOTRADE] cid=%d not loaded yet: its shop is on map-server %d\n", cid, character->server);
 				busy = 1;
 			} else if ((cd = search_character(aid, cid)) == NULL)
 				ShowInfo("[AUTOTRADE] cid=%d not loaded: no such character of account %d\n", cid, aid);
 			if (cd != NULL) {
 				cd->sex = sex;
 				playlimit_stamp(cd); // [playlimit]
-				character = idb_ensure(online_char_db, aid, create_online_char_data);
+				character = idb_ensure(online_char_db, AUTOTRADE_ID(cid), create_online_char_data);
 				character->char_id = cid;
 				character->server = id;
 				character->autotrade = true; // taken, not online: no login-server notice
@@ -3531,7 +3543,7 @@ int parse_frommap(int fd)
 			if (character == NULL || character->char_id != cid)
 				break;
 			character->autotrade = true;
-			if (login_fd > 0 && !session[login_fd]->eof) { // the login-server: the account is not online
+			if (!IS_AUTOTRADE_ID(aid) && login_fd > 0 && !session[login_fd]->eof) { // the login-server: not online
 				WFIFOHEAD(login_fd,6);
 				WFIFOW(login_fd,0) = 0x272c;
 				WFIFOL(login_fd,2) = aid;
@@ -3669,6 +3681,19 @@ int lan_subnetcheck(uint32 ip)
 
 static char map_server_ip_allow[256] = ""; // [s2s] more map-server addresses (char_athena.conf), besides this host
 
+// [autotrade] A char select held while its character's shop leaves the map: parse the session again.
+static int char_select_at_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	int fd = (int)id;
+	struct char_session_data* sd;
+	if (!session_isActive(fd) || (sd = (struct char_session_data*)session[fd]->session_data) == NULL
+		|| sd->account_id != (int)data)
+		return 0;
+	sd->at_sel_wait = 0;
+	session[fd]->func_parse(fd);
+	return 0;
+}
+
 int parse_char(int fd)
 {
 	int i, ch;
@@ -3772,6 +3797,46 @@ int parse_char(int fd)
 
 		case 0x66: // char select
 			FIFOSD_CHECK(3);
+			// [autotrade] The character stands in an autotrade shop (its own unit id, S. 2026-12-15): the shop
+			// goes first, with its last save, and the select (kept unread) waits for it: a timer parses it again
+			// every 250 ms, up to 20 s, so the character is never loaded from before the shop's sales.
+			{
+				int k, slot = RFIFOB(fd,2);
+				for (k = 0; k < MAX_CHARS; k++)
+					if (sd->found_char[k] >= 0 && char_dat[sd->found_char[k]].status.char_num == slot)
+						break;
+				if (k < MAX_CHARS) {
+					int cid = char_dat[sd->found_char[k]].status.char_id;
+					struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
+					if (shop != NULL && shop->server > -1) {
+						t_tick now = gettick();
+						if (sd->at_sel_tick == 0) {
+							sd->at_sel_tick = now;
+							if (server_fd[shop->server] > 0)
+								mapif_disconnectplayer(server_fd[shop->server], AUTOTRADE_ID(cid), cid, 2);
+							ShowInfo("[AUTOTRADE] aid=%d selects cid=%d: its shop is taken off map-server %d first\n",
+								sd->account_id, cid, shop->server);
+						}
+						if (DIFF_TICK(now, sd->at_sel_tick) < 20000) {
+							if (!sd->at_sel_wait) {
+								sd->at_sel_wait = 1;
+								add_timer(now + 250, char_select_at_timer, fd, sd->account_id);
+							}
+							return 0;
+						}
+						ShowWarning("[AUTOTRADE] aid=%d cid=%d: its shop did not leave map-server %d in 20 s, select refused\n",
+							sd->account_id, cid, shop->server);
+						sd->at_sel_tick = 0;
+						RFIFOSKIP(fd,3);
+						WFIFOHEAD(fd,3);
+						WFIFOW(fd,0) = 0x6c;
+						WFIFOB(fd,2) = 0;
+						WFIFOSET(fd,3);
+						break;
+					}
+				}
+				sd->at_sel_tick = 0;
+			}
 		{
 			int char_num = RFIFOB(fd,2);
 			struct mmo_charstatus *cd;
@@ -4712,6 +4777,7 @@ int do_init(int argc, char **argv)
 	set_defaultparse(parse_char);
 
 	add_timer_func_list(check_connect_login_server, "check_connect_login_server");
+	add_timer_func_list(char_select_at_timer, "char_select_at_timer");
 	add_timer_func_list(send_users_tologin, "send_users_tologin");
 	add_timer_func_list(send_accounts_tologin, "send_accounts_tologin");
 	add_timer_func_list(mmo_char_sync_timer, "mmo_char_sync_timer");

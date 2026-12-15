@@ -30,6 +30,12 @@
 #define MAX_INVENTORY 300
 //Max number of characters per account. Note that changing this setting alone is not enough if the client is not hexed to support more characters as well.
 #define MAX_CHARS 9
+// [autotrade] An autotrade shop is on the map under its own unit id, not its account's (S. 2026-12-15): the
+// account can play another character meanwhile and keep several shops. The char-server keeps the shop's
+// online entry under the same id.
+#define AUTOTRADE_ID_BASE 2000000000
+#define AUTOTRADE_ID(char_id) (AUTOTRADE_ID_BASE + (char_id))
+#define IS_AUTOTRADE_ID(id) ((unsigned int)(id) >= (unsigned int)AUTOTRADE_ID_BASE)
 //Number of slots carded equipment can have. Never set to less than 4 as they are also used to keep the data of forged items/equipment. [Skotlex]
 //Note: The client seems unable to receive data for more than 4 slots due to all related packets having a fixed size.
 #define MAX_SLOTS 4

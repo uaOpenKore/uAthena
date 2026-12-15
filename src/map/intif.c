@@ -259,6 +259,9 @@ int intif_regtostr(char* str, struct global_reg *reg, int qty)
 //Request for saving registry values.
 int intif_saveregistry(struct map_session_data *sd, int type)
 {
+	if (sd->state.autotrade && type != 3)
+		return 0; // [autotrade] a shop keeps an old copy of its account's registries: the account plays meanwhile
+
 	struct global_reg *reg;
 	int count;
 
@@ -315,6 +318,13 @@ int intif_request_registry(struct map_session_data *sd, int flag)
 	sd->save_reg.account2_num = -1;
 	sd->save_reg.account_num = -1;
 	sd->save_reg.global_num = -1;
+	if (sd->state.autotrade) {
+		// [autotrade] a shop (its own unit id) needs only its character's registry: the account-wide ones come
+		// back by account, to the character the account plays meanwhile, and a shop never saves them anyway
+		flag &= 4;
+		sd->save_reg.account2_num = 0;
+		sd->save_reg.account_num = 0;
+	}
 
 	if (CheckForCharServer())
 		return 0;
@@ -970,7 +980,11 @@ int intif_parse_Registers(int fd)
 	struct global_reg *reg;
 	int *qty;
 
-	if( (sd=map_id2sd(RFIFOL(fd,4)))==NULL)
+	// [autotrade] A character registry finds a shop too (its own unit id); the account-wide ones go to the
+	// account's unit only: a shop never asks for them, and their char_id is not reliable (the account2 one
+	// comes back from the login-server as char_id - 2, another character's id).
+	sd = RFIFOB(fd,12) == 3 ? map_id2sd_char(RFIFOL(fd,4), RFIFOL(fd,8)) : map_id2sd(RFIFOL(fd,4));
+	if (sd == NULL)
 		return 1;
 
 	if (RFIFOB(fd,12) == 3 && sd->status.char_id != RFIFOL(fd,8))

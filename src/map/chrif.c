@@ -208,7 +208,10 @@ int chrif_save(struct map_session_data *sd, int flag)
 		// cached copies so the next open reloads fresh from the authoritative char-server SQL. The
 		// pending async save already memcpy'd the data into the inter-server FIFO, so eviction is safe.
 		if (flag) {
-			storage_delete(sd->status.account_id);  // per-account cache: only this player uses it
+			// per-account cache: only this player uses it. [autotrade] Not an autotrade shop's save: the shop has
+			// its own unit id and its account may be played meanwhile (another character with the storage open).
+			if (!sd->state.autotrade)
+				storage_delete(sd->status.account_id);
 			// Guild storage cache is SHARED by all guild members on this server. Evict only when THIS
 			// player owned the open storage, or nobody currently has it open -- never yank it out from
 			// under another member mid-session.
@@ -1329,7 +1332,7 @@ int chrif_load_scdata(int fd)
 	aid = RFIFOL(fd,4); //Player Account ID
 	cid = RFIFOL(fd,8); //Player Char ID
 	
-	sd = map_id2sd(aid);
+	sd = map_id2sd_char(aid, cid); // [autotrade] a shop is under its own unit id
 	if (!sd)
 	{
 		ShowError("chrif_load_scdata: Player of AID %d not found!\n", aid);
@@ -1421,7 +1424,7 @@ int chrif_char_offline(struct map_session_data *sd)
 	WFIFOHEAD(char_fd,10);
 	WFIFOW(char_fd,0) = 0x2b17;
 	WFIFOL(char_fd,2) = sd->status.char_id;
-	WFIFOL(char_fd,6) = sd->status.account_id;
+	WFIFOL(char_fd,6) = sd->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
 	WFIFOSET(char_fd,10);
 
 	return 0;
@@ -1699,7 +1702,7 @@ int chrif_autotrade_notonline(struct map_session_data* sd)
 	chrif_check(-1);
 	WFIFOHEAD(char_fd, 10);
 	WFIFOW(char_fd,0) = 0x2b27;
-	WFIFOL(char_fd,2) = sd->status.account_id;
+	WFIFOL(char_fd,2) = sd->bl.id; // AUTOTRADE_ID
 	WFIFOL(char_fd,6) = sd->status.char_id;
 	WFIFOSET(char_fd, 10);
 	return 0;
@@ -1716,7 +1719,7 @@ int send_users_tochar(int tid, t_tick tick, intptr_t id, intptr_t data)
 	WFIFOHEAD(char_fd, 6+8*users);
 	WFIFOW(char_fd,0) = 0x2aff;
 	for (i = 0; i < count; i++) {
-		WFIFOL(char_fd,6+8*users) = all_sd[i]->status.account_id;
+		WFIFOL(char_fd,6+8*users) = all_sd[i]->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
 		WFIFOL(char_fd,6+8*users+4) = all_sd[i]->status.char_id;
 		users++;
 	}

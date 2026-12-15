@@ -67,8 +67,8 @@ static int at_inflight = 0;     // restore requests waiting for their 0x2b26
 #define AT_RESTORE_MS 10        // the restore pipeline is topped up every 10 ms...
 #define AT_WINDOW 20            // ...to this many requests at once (the char-server loads one character per request)
 #define AT_REPLY_MS 15000       // a request without an answer for this long is given up (the shop stays kept)
-#define AT_BUSY_MS 30000        // the account still in use (a map-server that went down): asked again this much later,
-#define AT_BUSY_TRIES 30        // ...this many times (15 minutes); then the shop stays kept for the next start
+#define AT_BUSY_MS 1000         // the character still in use (its @autotrade logout, a map-server that went down):
+#define AT_BUSY_TRIES 900       // asked again this much later, this many times (15 minutes); then kept for the next start
 
 #ifdef TXT_ONLY
 static char autotrade_txt[] = "save/autotrade.txt";
@@ -326,18 +326,24 @@ static void at_from_sd(struct at_shop* s, struct map_session_data* sd)
 //------------------------------------------------------------------------------------------------------------
 // the shop's life
 //------------------------------------------------------------------------------------------------------------
+// @autotrade (S. 2026-12-15): the shop is kept and the character logs out like any other; the shop then comes back
+// at once as a restored one, under its own unit id (AUTOTRADE_ID), so the account is free for its other characters.
 void autotrade_open(struct map_session_data* sd)
 {
 	struct at_shop* s;
 	if (sd->vender_id == 0)
 		return;
-	chrif_autotrade_notonline(sd); // not online, but the char-server keeps the character taken
 	if ((s = at_get(sd->status.char_id)) == NULL) {
 		s = at_new(sd->status.char_id);
 		s->opened = time(NULL);
 	}
 	at_from_sd(s, sd);
 	at_store(s);
+	s->pending = true; // brought back by the restore timer once the logout save is through
+	s->asked = 0;
+	s->loading = false;
+	s->retry_at = 0;
+	s->busy = 0;
 	ShowInfo("[AUTOTRADE] shop of '%s' (cid=%d) kept: %d item(s) on %s %d,%d\n", sd->status.name, sd->status.char_id,
 		s->count, s->map, s->x, s->y);
 }
@@ -355,7 +361,7 @@ void autotrade_sold(struct map_session_data* sd)
 void autotrade_owner_login(struct map_session_data* sd)
 {
 	struct at_shop* s = at_get(sd->status.char_id);
-	if (s != NULL && s->pending && !s->asked)
+	if (s != NULL && s->pending && !s->asked && !s->loading)
 		at_remove(sd->status.char_id, "the owner logged in");
 }
 
@@ -402,8 +408,8 @@ static int at_restore_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	struct at_shop* s;
 	int i;
 	static bool announced = false;
-	if (announced || !chrif_isconnected())
-		return 0;
+	if (!chrif_isconnected())
+		return 0; // runs for good: a new @autotrade shop comes back through it too
 	memset(&r, 0, sizeof(r));
 	r.tick = tick;
 	at_db->foreach(at_db, at_restore_sub, &r);
@@ -411,10 +417,12 @@ static int at_restore_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	for (i = 0; i < r.n && at_inflight < AT_WINDOW; i++) {
 		if ((s = at_get(r.ids[i])) == NULL)
 			continue;
-		if (map_id2sd(s->account_id) != NULL) { // the owner (or another char of the account) is already in
-			at_remove(r.ids[i], "the account is online");
+		if (map_id2sd(AUTOTRADE_ID(s->char_id)) != NULL) {
+			at_remove(r.ids[i], "the shop is already on the map");
 			continue;
 		}
+		if (map_charid2sd(s->char_id) != NULL)
+			continue; // its character is still logging out after @autotrade (an owner login drops the shop itself)
 		s->asked = tick;
 		at_inflight++;
 		chrif_autotrade_load(s->account_id, s->char_id, s->sex);
@@ -447,6 +455,7 @@ void autotrade_restore_ack(int fd)
 	struct at_shop* s = at_get(cid);
 	struct mmo_charstatus st;
 	struct map_session_data* sd;
+	struct map_session_data* osd;
 
 	if (s == NULL || !s->pending || !s->asked)
 		return;
@@ -459,7 +468,8 @@ void autotrade_restore_ack(int fd)
 			return;
 		}
 		s->retry_at = gettick() + AT_BUSY_MS;
-		ShowInfo("[AUTOTRADE] shop of cid=%d: account %d in use, asking again in %d s (try %d)\n", cid, aid,
+		if (s->busy == 1 || s->busy % 60 == 0)
+			ShowInfo("[AUTOTRADE] shop of cid=%d (account %d): the character is still in use, asking again every %d s (try %d)\n", cid, aid,
 			AT_BUSY_MS / 1000, s->busy);
 		return;
 	}
@@ -468,8 +478,17 @@ void autotrade_restore_ack(int fd)
 		at_remove(cid, ok == 1 ? "bad answer" : "the char-server has no such character");
 		return;
 	}
-	if (map_id2sd(aid) != NULL) {
-		at_remove(cid, "the account is online");
+	if (map_id2sd(AUTOTRADE_ID(cid)) != NULL) {
+		at_remove(cid, "the shop is already on the map");
+		return;
+	}
+	if ((osd = map_charid2sd(cid)) != NULL) {
+		if (!osd->state.finalsave) {
+			at_remove(cid, "the owner logged in");
+			return;
+		}
+		s->loading = false; // its @autotrade logout is not through yet: asked again in a moment
+		s->retry_at = gettick() + 500;
 		return;
 	}
 	memcpy(&st, RFIFOP(fd,13), sizeof(st));
@@ -482,6 +501,7 @@ void autotrade_restore_ack(int fd)
 	sd->fd = 0; // the null session, like an @autotrade one
 	sd->packet_ver = clif_default_packet_ver();
 	pc_setnewpc(sd, aid, cid, 0, 0, s->sex, 0);
+	sd->bl.id = AUTOTRADE_ID(cid); // its own unit id: the account stays free for its other characters
 	sd->state.autotrade = 1;
 	sd->state.at_restoring = 1; // the shop opens in autotrade_restore_loaded, once the registries are in
 	if (pc_authok(sd, 0, 0, &st)) {
