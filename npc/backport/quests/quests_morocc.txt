@@ -5232,7 +5232,7 @@ prt_castle,117,163,5	script	Inspector#prince	755,{
 	}
 }
 
-prt_castle,272,375,4	script	Prince	881,{
+prt_castle,137,116,4	script	Prince	881,{
 	if (nk_prince > 6) {
 		mes "-Obssessed with making";
 		mes "lock and key.-";
@@ -5299,7 +5299,7 @@ prt_castle,272,375,4	script	Prince	881,{
 	}
 }
 
-prt_castle,274,372,4	script	Servant#hans	48,{
+prt_castle,139,113,4	script	Servant#hans	48,{
 	if (checkquest(10020) == 2) {
 		mes "[Hans]";
 		mes "Ahh... mmm... I...";
@@ -5383,7 +5383,7 @@ prt_castle,274,372,4	script	Servant#hans	48,{
 	}
 }
 
-prt_castle,339,202,3	script	Prince#urgen	989,{
+prt_castle,49,23,3	script	Prince#urgen	989,{
 	if (nk_prince > 6) {
 		mes "[Urugen]";
 		mes "...It is not beautiful.";
@@ -5486,7 +5486,7 @@ prt_castle,339,202,3	script	Prince#urgen	989,{
 	}
 }
 
-prt_castle,289,201,3	script	Prince#helmut	991,{
+prt_castle,153,24,3	script	Prince#helmut	991,{
 	if (nk_prince > 6) {
 		mes "[Helmut]";
 		mes "Such an idiot. I should have killed him earlier. Now I feel relieved.";
@@ -5667,7 +5667,7 @@ prt_castle,289,201,3	script	Prince#helmut	991,{
 	}
 }
 
-prt_castle,288,208,4	script	Calbern	962,{
+prt_castle,152,31,4	script	Calbern	962,{
 	mes "[Calbern]";
 	mes "How are you doing, sir?";
 	mes "I am the servant of Prince Helmut...";
@@ -5683,7 +5683,7 @@ prt_castle,288,208,4	script	Calbern	962,{
 	close;
 }
 
-prt_castle,391,205,3	script	Prince#poe	993,{
+prt_castle,179,100,3	script	Prince#poe	993,{
 	if (nk_prince > 6) {
 		mes "[Poe]";
 		mes "Whatever the condition is, he is just a loser in the match of life.";
@@ -5907,7 +5907,7 @@ prt_castle,391,205,3	script	Prince#poe	993,{
 	}
 }
 
-prt_castle,364,375,4	script	Prince#peter	987,{
+prt_castle,38,165,4	script	Prince#peter	987,{
 	if (nk_prince > 6) {
 		mes "[Peter]";
 		mes "Appraiser.";
@@ -6104,7 +6104,7 @@ aldebaran,132,184,3	script	Girl#prince	96,{
 	}
 }
 
-prt_castle,314,373,4	script	Prince#eisen	983,{
+prt_castle,30,165,4	script	Prince#eisen	983,{
 	if (nkprince_eisen > 2) {
 		if (nkprince_eisen == 3) {
 			mes "[Ahrum]";
@@ -6229,7 +6229,7 @@ prt_castle,314,373,4	script	Prince#eisen	983,{
 				mes "I am very sorry, but I want to be left alone. Leave me alone, right now!";
 				set nkprince_eisen,9;
 				close2;
-				warp "prt_castle",318,273;
+				warp "prt_castle",100,116;
 				end;
 			case 2:
 				mes "[Ahrum]";
@@ -6241,7 +6241,7 @@ prt_castle,314,373,4	script	Prince#eisen	983,{
 			mes "[Ahrum]";
 			mes "I am very sorry, but I want to be left alone. Leave me alone, right now!";
 			close2;
-			warp "prt_castle",318,273;
+			warp "prt_castle",100,116;
 			end;
 		}
 		else if (nkprince_eisen == 13) {
@@ -6401,7 +6401,7 @@ prt_castle,314,373,4	script	Prince#eisen	983,{
 			donpcevent "Prince#another_ern1::OnDisable";
 			changequest 10024,10025;
 			close2;
-			warp "prt_castle",318,273;
+			warp "prt_castle",100,116;
 			end;
 		}
 	}
@@ -6557,7 +6557,7 @@ prt_castle,314,373,4	script	Prince#eisen	983,{
 	}
 }
 
-prt_castle,368,312,4	script	Prince#ern	985,{
+prt_castle,95,98,4	script	Prince#ern	985,{
 	if (checkquest(10024) == 2) {
 		mes "[Ernst]";
 		mes "...brother, if you want...";
@@ -6750,7 +6750,7 @@ prt_castle,368,312,4	script	Prince#ern	985,{
 	}
 }
 
-prt_castle,163,319,0	script	#twonoble	-1,3,3,{
+prt_castle,62,100,0	script	#twonoble	-1,3,3,{
 //OnTouch2:
 OnTouch:
 	if (nkprince_eisen == 7) {
@@ -6825,7 +6825,7 @@ OnTouch:
 	}
 }
 
-prt_castle,156,325,4	script	Aged Noble 1#valter	86,{
+prt_castle,57,103,4	script	Aged Noble 1#valter	86,{
 	mes "[Aged Noble]";
 	mes "Step aside.";
 	mes "How dare you talk to him.";
@@ -6844,7 +6844,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,157,323,3	script	Aged Noble 2#rihart	880,{
+prt_castle,58,101,3	script	Aged Noble 2#rihart	880,{
 	mes "[Aged Noble]";
 	mes "Hmm-hmm.";
 	mes "What an indecorous person!";
@@ -6863,7 +6863,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,314,371,0	script	Prince#another_ern	985,{
+prt_castle,30,163,0	script	Prince#another_ern	985,{
 	if (nkprince_eisen == 13) {
 		mes "[Ahrum]";
 		mes "I told you that I don't want to be king, and I don't have any intention to change my mind!";
@@ -7012,7 +7012,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,314,372,0	script	Prince#another_ern1	985,{
+prt_castle,30,164,0	script	Prince#another_ern1	985,{
 	if (nkprince_eisen == 14) {
 		mes "[Ernst]";
 		mes "Bbb... Brother?... You... told me you would kill me... You just wanted to be killed by me??... Bbb...brother?...";
@@ -7100,7 +7100,7 @@ prt_castle,314,372,0	script	Prince#another_ern1	985,{
 		donpcevent "Prince#another_ern1::OnDisable";
 		changequest 10024,10025;
 		close2;
-		warp "prt_castle",318,273;
+		warp "prt_castle",100,116;
 		end;
 	}
 
@@ -7117,7 +7117,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,272,372,1	script	Prince#eisen1	983,{
+prt_castle,137,113,1	script	Prince#eisen1	983,{
 	mes "[Ahrum]";
 	mes "Moron. You'll never be a king. All throughout your life... Don't you know it? Such a junk addict!!";
 	next;
@@ -7175,7 +7175,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,336,202,7	script	Prince#eisen2	983,{
+prt_castle,46,23,7	script	Prince#eisen2	983,{
 	mes "[Urugen]";
 	mes "What did you say? Ahrum?";
 	mes "Hey! What did you just say to me? Ahrum?!";
@@ -7233,7 +7233,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,286,201,7	script	Prince#eisen3	983,{
+prt_castle,150,24,7	script	Prince#eisen3	983,{
 	mes "[Ahrum]";
 	mes "Military maniac! Jerk! Do you think power can solve everything? In all situations, do you think people can live peacefully?!";
 	next;
@@ -7288,7 +7288,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,388,205,6	script	Prince#eisen4	983,{
+prt_castle,176,100,6	script	Prince#eisen4	983,{
 	mes "[Ahrum]";
 	mes "You always care about gambling. But, why don't you care about your surrondings first, eh? Young master of Richard?";
 	next;
@@ -7352,7 +7352,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,364,372,1	script	Prince#eisen5	983,{
+prt_castle,38,162,1	script	Prince#eisen5	983,{
 	mes "[Ahrum]";
 	mes "Peter, what will you do if your work doesn't mean anything?";
 	next;
@@ -7416,7 +7416,7 @@ OnDisable:
 	end;
 }
 
-prt_castle,368,310,1	script	Prince#eisen6	983,{
+prt_castle,95,96,1	script	Prince#eisen6	983,{
 	mes "[Ernst]";
 	mes "Bro, tell me again. You just said something?";
 	next;
@@ -7503,12 +7503,12 @@ OnDisable:
 	end;
 }
 
-prt_castle,318,276,0	script	#eisen	45,1,1,{
+prt_castle,100,119,0	script	#eisen	45,1,1,{
 OnTouch:
 	if ((nkprince_eisen == 4) || (nkprince_eisen == 5)) {
 		donpcevent "Prince#another_ern::OnEnable";
 		set nkprince_eisen,5;
-		warp "prt_castle",318,368;
+		warp "prt_castle",34,160;
 	}
 	else if ((nkprince_eisen == 9) || (nkprince_eisen == 10) || (nkprince_eisen == 11) || (nkprince_eisen == 12)) {
 		set .@armkoe,rand(1,4);
@@ -7580,90 +7580,90 @@ OnTouch:
 			mes "......";
 			close2;
 		}
-		warp "prt_castle",318,368;
+		warp "prt_castle",34,160;
 	}
 	else if (nkprince_eisen == 13) {
 		donpcevent "Prince#another_ern::OnEnable";
-		warp "prt_castle",318,368;
+		warp "prt_castle",34,160;
 	}
 	else if (nkprince_eisen == 15) {
-		warp "prt_castle",318,309;
+		warp "prt_castle",38,28;
 	}
 	else {
-		warp "prt_castle",318,368;
+		warp "prt_castle",34,160;
 	}
 	end;
 }
 
-prt_castle,336,276,0	script	#ern	45,1,1,{
+prt_castle,104,119,0	script	#ern	45,1,1,{
 OnTouch:
 	if (checkquest(10023) == 1) {
 		donpcevent "Prince#eisen6::OnEnable";
 	}
-	warp "prt_castle",368,308;
+	warp "prt_castle",95,94;
 	end;
 }
 
-prt_castle,300,276,0	script	#erich	45,1,1,{
+prt_castle,96,119,0	script	#erich	45,1,1,{
 OnTouch:
 	if (checkquest(10020) == 1) {
 		donpcevent "Prince#eisen1::OnEnable";
 	}
-	warp "prt_castle",274,368;
+	warp "prt_castle",139,109;
 	end;
 }
 
-prt_castle,330,271,0	script	#helmut	45,1,1,{
+prt_castle,102,113,0	script	#helmut	45,1,1,{
 OnTouch:
 	if (checkquest(10022) == 1) {
 		donpcevent "Prince#eisen3::OnEnable";
 	}
-	warp "prt_castle",290,208;
+	warp "prt_castle",154,31;
 	end;
 }
 
-prt_castle,348,271,0	script	#poe	45,1,1,{
+prt_castle,106,113,0	script	#poe	45,1,1,{
 OnTouch:
 	if (checkquest(10018) == 1) {
 		donpcevent "Prince#eisen4::OnEnable";
 	}
-	warp "prt_castle",390,208;
+	warp "prt_castle",178,103;
 	end;
 }
 
-prt_castle,354,276,0	script	#peter	45,1,1,{
+prt_castle,108,119,0	script	#peter	45,1,1,{
 OnTouch:;
 	if (checkquest(10019) == 1) {
 		donpcevent "Prince#eisen5::OnEnable";
 	}
-	warp "prt_castle",366,368;
+	warp "prt_castle",40,158;
 	end;
 }
 
-prt_castle,310,271,0	script	#urgen	45,1,1,{
+prt_castle,98,113,0	script	#urgen	45,1,1,{
 OnTouch:
 	if (checkquest(10021) == 1) {
 		donpcevent "Prince#eisen2::OnEnable";
 	}
-	warp "prt_castle",340,208;
+	warp "prt_castle",50,29;
 	end;
 }
 
-prt_castle,317,364,0	warp	#eisen2	1,1,prt_castle,318,273
-prt_castle,317,304,0	warp	eisen22	1,1,prt_castle,318,273
-prt_castle,367,304,0	warp	#ern2	1,1,prt_castle,336,273
-prt_castle,273,364,0	warp	#erich2	1,1,prt_castle,300,273
-prt_castle,289,213,0	warp	#helmut2	1,1,prt_castle,330,274
-prt_castle,389,213,0	warp	#poe2	1,1,prt_castle,348,274
-prt_castle,365,364,0	warp	#peter2	1,1,prt_castle,354,273
-prt_castle,340,213,0	warp	#urgen2	1,1,prt_castle,310,274
-prt_castle,163,312,0	warp	#class2	1,1,prt_castle,221,343
-prt_castle,221,347,0	warp	#class	1,1,prt_castle,163,316
-prt_castle,225,338,0	warp	#room11	1,1,prt_castle,275,283
-prt_castle,273,284,0	warp	#room21	1,1,prt_castle,221,338
-prt_castle,225,318,0	warp	#room12	1,1,prt_castle,276,263
-prt_castle,273,264,0	warp	#room22	1,1,prt_castle,221,318
-prt_castle,221,308,0	warp	#princeout	1,1,prt_castle,176,167
+prt_castle,33,156,0	warp	#eisen2	1,1,prt_castle,100,116
+prt_castle,37,23,0	warp	eisen22	1,1,prt_castle,100,116
+prt_castle,94,90,0	warp	#ern2	1,1,prt_castle,104,116
+prt_castle,138,105,0	warp	#erich2	1,1,prt_castle,96,116
+prt_castle,153,36,0	warp	#helmut2	1,1,prt_castle,102,116
+prt_castle,177,108,0	warp	#poe2	1,1,prt_castle,106,116
+prt_castle,39,154,0	warp	#peter2	1,1,prt_castle,108,116
+prt_castle,50,34,0	warp	#urgen2	1,1,prt_castle,98,116
+prt_castle,55,97,0	warp	#class2	1,1,prt_castle,24,107
+prt_castle,23,110,0	warp	#class	1,1,prt_castle,62,98
+prt_castle,31,108,0	warp	#room11	1,1,prt_castle,97,122
+prt_castle,95,124,0	warp	#room21	1,1,prt_castle,28,108
+prt_castle,31,103,0	warp	#room12	1,1,prt_castle,106,122
+prt_castle,108,124,0	warp	#room22	1,1,prt_castle,28,103
+prt_castle,23,100,0	warp	#princeout	1,1,prt_castle,176,167
 
 prt_castle,176,170,5	script	Guard#princein	105,{
 	if (nk_prince > 4) {
@@ -7673,7 +7673,7 @@ prt_castle,176,170,5	script	Guard#princein	105,{
 		mes "[Guard of a strange place]";
 		mes "Let me open the door.";
 		close2;
-		warp "prt_castle",220,312;
+		warp "prt_castle",26,101;
 		end;
 	}
 	else {
@@ -7704,7 +7704,7 @@ OnTouch:
 	}
 }
 
-prt_castle,316,313,0	script	#arm1	111,3,3,{
+prt_castle,36,32,0	script	#arm1	111,3,3,{
 //OnTouch2:
 OnTouch:
 	if (nkprince_eisen > 14) {
