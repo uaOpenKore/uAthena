@@ -92,7 +92,7 @@ def by_id(vl, nameid): return [x for x in vl if x[0] == nameid]
 def round_(with_cols):
     """open the shop, sell out the apples, restart; the 0x133 list after the restart."""
     stop(); cols(with_cols); stock(); start()
-    v, va = cid("ATVend"), int(aid("ATVend"))
+    v = cid("ATVend"); va = 2000000000 + int(v)  # the shop's unit id (AUTOTRADE_ID, S. 15.12: shops have their own ids)
     vend = Client("atvend", "ATVend"); vend.pump(3)
     items = (struct.pack("<HHI", 0 + 2, 50, 100) + struct.pack("<HHI", 1 + 2, 30, 50) +
              struct.pack("<HHI", 3 + 2, 1, 7000))

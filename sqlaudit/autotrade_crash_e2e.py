@@ -106,7 +106,7 @@ def start_map():
     time.sleep(15)
 try:
     stop(); start(); setup(); stop(); stock(); start()
-    v, va = cid("ATVend"), int(aid("ATVend"))
+    v = cid("ATVend"); va = 2000000000 + int(v)  # the shop's unit id (AUTOTRADE_ID, S. 15.12: shops have their own ids)
     vend = Client("atvend", "ATVend"); vend.pump(3)
     title = b"Crash shop"
     items = struct.pack("<HHI", 2, 50, 100) + struct.pack("<HHI", 3, 30, 50)

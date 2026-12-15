@@ -83,7 +83,7 @@ def shop_rows(v): return sql("SELECT nameid, amount, price FROM autotrade_item W
 
 try:
     stop(); start(); setup(); stop(); stock(); start()
-    v, va = cid("ATVend"), int(aid("ATVend"))
+    v = cid("ATVend"); va = 2000000000 + int(v)  # the shop's unit id (AUTOTRADE_ID, S. 15.12: shops have their own ids)
     vend = Client("atvend", "ATVend"); vend.pump(3)
     # the cart slots: in the order the rows went in (the char-server loads cart_inventory by id)
     slots = {POT: 0, APPLE: 1}
@@ -96,6 +96,10 @@ try:
     rows = sql("SELECT map, x, y, title FROM autotrade_shop WHERE char_id=%s" % v)
     check("1a @autotrade writes the shop row", rows.startswith("prontera\t150\t150\tPotions and apples"), "row=%r" % rows)
     check("1b and its items", shop_rows(v) == "%d\t50\t100\n%d\t30\t50" % (POT, APPLE), "items=%r" % shop_rows(v))
+    # the character logs out normally and the shop comes back under its own id: online 0 after that logout
+    for _ in range(15):
+        if sql("SELECT online FROM `char` WHERE char_id=%s" % v) == "0": break
+        time.sleep(1)
     check("1c the vendor is not online", sql("SELECT online FROM `char` WHERE char_id=%s" % v) == "0")
     stop(); start()
     buy = Client("atbuy", "ATBuy"); buy.pump(5)
