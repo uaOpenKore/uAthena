@@ -82,8 +82,29 @@ new_zone01.gat,63,114,6	script	Sorceress#start	719,{
 // calls this with doevent; it runs once that login script ends.
 -	script	LangFirstLogin	-1,{
 OnLangFirst:
-	if (lang_asked || Class != Job_Novice || BaseLevel > 1) end;
+	if (lang_asked || Class != Job_Novice || BaseLevel > 1) goto L_Offer;
 	set lang_asked, 1;
 	callfunc "F_Sorceress", @client_lang;
 	end;
+// S. 2026-12-15: the client's language differs from the NPC one and the NPCs have it -> offer it, or Cancel.
+// A Cancel is kept per client language (#lang_nooffer), so the same client is not asked at every login.
+L_Offer:
+	set .@cl, @client_lang;
+	if (.@cl < 1 || .@cl == getlang() || .@cl == #lang_nooffer || !langok(.@cl)) end;
+	nolang;
+	set .@name$, callfunc("F_ClientLangName", .@cl);
+	mes "[Sorceress]";
+	mes "Your client is in " + .@name$ + ", the NPCs speak " + callfunc("F_ClientLangName", getlang()) + ".";
+	mes "Shall the NPCs speak " + .@name$ + "?";
+	if (select("Switch to " + .@name$ + ":Cancel") == 1) {
+		setlang .@cl;
+		set #lang_nooffer, 0;
+		next;
+		mes "[Sorceress]";
+		mes "The language is " + .@name$ + " now.";
+		mes "You can change it at the Sorceress in Prontera (139,173).";
+		close;
+	}
+	set #lang_nooffer, .@cl;
+	close;
 }
