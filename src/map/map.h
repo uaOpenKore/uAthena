@@ -1481,6 +1481,7 @@ void map_delchariddb(int charid);
 int map_reqchariddb(struct map_session_data * sd,int charid);
 char * map_charid2nick(int);
 struct map_session_data * map_charid2sd(int);
+struct map_session_data* map_id2sd_char(int account_id, int char_id); // [autotrade] also a shop (its own unit id)
 
 struct map_session_data * map_id2sd(int);
 struct block_list * map_id2bl(int);

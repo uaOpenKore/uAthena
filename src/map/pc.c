@@ -1181,7 +1181,7 @@ int pc_authok(struct map_session_data *sd, int login_id2, int connect_until_time
 		return 1;
 	}
 
-	if( (old_sd=map_id2sd(st->account_id)) != NULL ){
+	if( (old_sd=map_id2sd(sd->bl.id)) != NULL ){ // [autotrade] a shop's unit id is not its account's
 		if (old_sd->state.finalsave || !old_sd->state.auth)
 			; //Previous player is not done loading/quiting, No need to kick.
 		else if (old_sd->fd)
@@ -1277,12 +1277,12 @@ int pc_authok(struct map_session_data *sd, int login_id2, int connect_until_time
 		}
 	}
 
-	// pet
-	if (sd->status.pet_id > 0)
+	// pet ([autotrade] not for a shop: its replies find the account's unit, which may be another character now)
+	if (sd->status.pet_id > 0 && !sd->state.autotrade)
 		intif_request_petdata(sd->status.account_id, sd->status.char_id, sd->status.pet_id);
 
 	// Homunculus [albator]
-	if (sd->status.hom_id > 0)
+	if (sd->status.hom_id > 0 && !sd->state.autotrade)
 		intif_homunculus_requestload(sd->status.account_id, sd->status.hom_id);
 	// Hired Mercenary Soldier [Backport]: requested in pc_reg_received (after state.auth=1) instead —
 	// merc_data_received's map_charid2sd needs state.auth, which isn't set yet here. See pc_reg_received.
@@ -1506,7 +1506,7 @@ int pc_reg_received(struct map_session_data *sd)
 	// (map_getallpc_sub) excludes sessions with !state.auth. pc_authok sends its requests
 	// while state.auth is still 0, so a fast inter-server reply would be dropped and the merc
 	// would never reload on relogin (and the dangling mer_id then blocks re-summon).
-	if (sd->status.mer_id > 0)
+	if (sd->status.mer_id > 0 && !sd->state.autotrade) // [autotrade] a shop has no mercenary out
 		intif_mercenary_request(sd->status.mer_id, sd->status.char_id);
 	// Quest log + achievements, for the same reason as the mercenary: intif_parse_questlog and
 	// intif_parse_achievements find the player with map_charid2sd, which skips sessions without

@@ -1785,7 +1785,7 @@ int map_quit(struct map_session_data *sd)
 	if (sd->state.auth)
 		clif_padmetric_log(sd); // [padmetric] bot fingerprint experiment: one summary line per session
 	if(!sd->state.auth) { //Removing a player that hasn't even finished loading
-		TBL_PC *sd2 = map_id2sd(sd->status.account_id);
+		TBL_PC *sd2 = map_id2sd(sd->bl.id); // [autotrade] a shop's unit id is not its account's
 		// [auth-queue] (ТЗ п.1) Its auth_db node must not outlive it: the fd number and this sd block are
 		// handed to the next connection, and a leftover node would later take that stranger for us.
 		chrif_auth_delete_sd(sd);
@@ -1910,6 +1910,20 @@ char * map_charid2nick(int id)
 	if(p==NULL)
 		return NULL;
 	return p->nick;
+}
+
+// [autotrade] The session of character <char_id> of account <account_id>: the account's unit, or for an
+// autotrade shop (its own unit id, AUTOTRADE_ID), by the character; char_id <= 0: the account's session.
+// Also a session still loading (an inter-server reply for it).
+struct map_session_data* map_id2sd_char(int account_id, int char_id)
+{
+	struct map_session_data* sd = map_id2sd(account_id);
+	struct map_session_data* at;
+	if (sd != NULL && (char_id <= 0 || sd->status.char_id == char_id))
+		return sd;
+	if (char_id > 0 && (at = map_id2sd(AUTOTRADE_ID(char_id))) != NULL && at->status.account_id == account_id)
+		return at;
+	return sd; // (an account-wide reply may carry no character: the account's session, as before)
 }
 
 struct map_session_data * map_charid2sd(int id)

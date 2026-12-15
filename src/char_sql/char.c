@@ -159,6 +159,8 @@ struct char_session_data{
 	unsigned authed : 1;         // [auth-queue] char_auth_ok let this login through (char list sent)
 	unsigned char_load_pending : 1; // a char-select (0x66) load runs on the async lane: this session's next packets
 	                                // wait for it, in order, as with the old synchronous load (parse_char)
+	int at_sel_slot;             // [autotrade] slot+1 of a select held while that character's shop leaves the map (0 = none)
+	t_tick at_sel_tick;          // [autotrade] when that hold started
 };
 
 #define AUTH_FIFO_SIZE 256
@@ -355,6 +357,8 @@ void set_char_offline(int char_id, int account_id)
 		}
 	}
 
+	if (IS_AUTOTRADE_ID(account_id))
+		return; // [autotrade] a shop's entry (AUTOTRADE_ID): the login-server never knew it
 	if (login_fd > 0 && !session[login_fd]->eof)
 	{
 		WFIFOHEAD(login_fd,6);
@@ -3372,6 +3376,10 @@ int parse_frommap(int fd)
 		{
 			int aid = RFIFOL(fd,4), cid = RFIFOL(fd,8), size = RFIFOW(fd,2);
 			struct online_char_data* character;
+			int key = aid; // [autotrade] a shop's online entry is under AUTOTRADE_ID(cid), not its account
+			if ((character = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid))) != NULL &&
+				character->char_id == cid && character->server == id)
+				key = AUTOTRADE_ID(cid);
 			if (size - 13 != sizeof(struct mmo_charstatus))
 			{
 				ShowError("parse_from_map (save-char): Size mismatch! %d != %zu\n", size-13, sizeof(struct mmo_charstatus));
@@ -3380,7 +3388,7 @@ int parse_frommap(int fd)
 			}
 			//Check account only if this ain't final save. Final-save goes through because of the char-map reconnect
 			if (RFIFOB(fd,12) || (
-				(character = idb_get(online_char_db, aid)) != NULL &&
+				(character = idb_get(online_char_db, key)) != NULL &&
 				character->char_id == cid))
 			{
 				// [csave] queued on the save lane; a failure is kept for a retry when the job is done, and a load
@@ -3397,15 +3405,16 @@ int parse_frommap(int fd)
 						character == NULL ? "offline" : character->char_id == -1 ? "charselect" : "other_char",
 						character ? character->char_id : 0, character ? character->server : -1, character ? character->fd : -1);
 				}
-				set_char_online(id, cid, aid);
+				if (!IS_AUTOTRADE_ID(key))
+					set_char_online(id, cid, aid);
 			}
 
 			if (RFIFOB(fd,12))
 			{ //Flag? Set character offline after saving [Skotlex]
-				set_char_offline(cid, aid);
+				set_char_offline(cid, key);
 				WFIFOHEAD(fd,10);
 				WFIFOW(fd,0) = 0x2b21; //Save ack only needed on final save.
-				WFIFOL(fd,2) = aid;
+				WFIFOL(fd,2) = key; // the map-server finds the character by its unit id
 				WFIFOL(fd,6) = cid;
 				WFIFOSET(fd,10);
 			}
@@ -3727,24 +3736,26 @@ int parse_frommap(int fd)
 				return 0;
 		{
 			int aid = RFIFOL(fd,2), cid = RFIFOL(fd,6), sex = RFIFOB(fd,10);
-			struct online_char_data* character = (struct online_char_data*)idb_get(online_char_db, aid);
+			// S. 2026-12-15: the shop is on the map under its own id (AUTOTRADE_ID), so its account may play
+			// another character meanwhile and keep several shops. Only the character itself in the game (its
+			// owner plays it, or its @autotrade logout is not through yet) or its shop on another map-server
+			// is "busy". A shop left on a map-server that went down (server -2) is free.
+			struct online_char_data* own = (struct online_char_data*)idb_get(online_char_db, aid);
+			struct online_char_data* character = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
 			int ok = 0; // 1 loaded, 0 no such character (the map-server drops the shop), 2 busy (it asks again later)
 			RFIFOSKIP(fd,11);
-			// Left over from a map-server that went down (S. 2026-11-24: map1 crashed, the restarted one asked for
-			// its shops 3 s later and was refused "in use" -- the accounts were still marked on the dead server,
-			// server -2): nobody is on such an account, so it is free.
-			const bool stale = character != NULL && character->server == -2 && character->fd <= 0;
-			// the account must be free: its owner logged in (or selecting a character) wins over the shop
-			if (character != NULL && !stale && (character->server > -1 || character->char_id != -1 || character->fd > 0)) {
-				ShowInfo("[AUTOTRADE] cid=%d not loaded yet: account %d is in use\n", cid, aid);
+			if (own != NULL && own->char_id == cid && own->server != -1 && own->server != -2) {
+				ok = 2; // the character is in the game (or logging out)
+			} else if (character != NULL && character->server > -1 && character->server != id) {
+				ShowInfo("[AUTOTRADE] cid=%d not loaded yet: its shop is on map-server %d\n", cid, character->server);
 				ok = 2;
 			} else if (!mmo_char_fromsql(cid, &char_dat, true) || char_dat.account_id != aid)
 				ShowInfo("[AUTOTRADE] cid=%d not loaded: no such character of account %d\n", cid, aid);
 			else
 				ok = 1;
-			if (ok) {
+			if (ok == 1) {
 				char_dat.sex = sex;
-				character = idb_ensure(online_char_db, aid, create_online_char_data);
+				character = idb_ensure(online_char_db, AUTOTRADE_ID(cid), create_online_char_data);
 				character->char_id = cid;
 				character->server = id;
 				character->autotrade = true; // taken, not online: no char.online, no login-server notice
@@ -3800,7 +3811,7 @@ int parse_frommap(int fd)
 			character->autotrade = true;
 			sprintf(tmp_sql, "UPDATE `%s` SET `online`='0' WHERE `char_id`='%d'", char_db, cid);
 			inter_write(tmp_sql); // [csave] queued: a save of this character in progress holds its row
-			if (login_fd > 0 && !session[login_fd]->eof) { // the login-server: the account is not online
+			if (!IS_AUTOTRADE_ID(aid) && login_fd > 0 && !session[login_fd]->eof) { // the login-server: not online
 				WFIFOHEAD(login_fd,6);
 				WFIFOW(login_fd,0) = 0x272c;
 				WFIFOL(login_fd,2) = aid;
@@ -4353,6 +4364,80 @@ static int char_load_wake(int fd)
 	return 0;
 }
 
+static void char_select_go(int fd, struct char_session_data* sd, int slot);
+// [autotrade] A held char select (its character's shop is leaving the map) tries again.
+static int char_select_at_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	int fd = (int)id;
+	struct char_session_data* sd;
+	if (!session_isActive(fd) || (sd = (struct char_session_data*)session[fd]->session_data) == NULL
+		|| sd->account_id != (int)data || sd->at_sel_slot == 0)
+		return 0;
+	char_select_go(fd, sd, sd->at_sel_slot - 1);
+	return 0;
+}
+
+// Char select (0x66) of the character in <slot>.
+static void char_select_go(int fd, struct char_session_data* sd, int slot)
+{
+	// [autotrade] The character stands in an autotrade shop (its own unit id, S. 2026-12-15): the shop goes
+	// first, with its last save, and the select waits for it (polled every 250 ms, up to 20 s), so the
+	// character is never loaded from before the shop's sales.
+	if (slot >= 0 && slot < MAX_CHARS && sd->found_char[slot] > 0) {
+		int cid = sd->found_char[slot];
+		struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
+		if (shop != NULL && shop->server > -1) {
+			t_tick now = gettick();
+			if (sd->at_sel_slot == 0) {
+				sd->at_sel_slot = slot + 1;
+				sd->at_sel_tick = now;
+				if (server_fd[shop->server] > 0)
+					mapif_disconnectplayer(server_fd[shop->server], AUTOTRADE_ID(cid), cid, 2);
+				ShowInfo("[AUTOTRADE] aid=%d selects cid=%d: its shop is taken off map-server %d first\n",
+					sd->account_id, cid, shop->server);
+			}
+			if (DIFF_TICK(now, sd->at_sel_tick) < 20000) {
+				add_timer(now + 250, char_select_at_timer, fd, sd->account_id);
+				return;
+			}
+			ShowWarning("[AUTOTRADE] aid=%d cid=%d: its shop did not leave map-server %d in 20 s, select refused\n",
+				sd->account_id, cid, shop->server);
+			sd->at_sel_slot = 0;
+			WFIFOHEAD(fd,3);
+			WFIFOW(fd,0) = 0x6c;
+			WFIFOB(fd,2) = 0;
+			WFIFOSET(fd,3);
+			return;
+		}
+	}
+	sd->at_sel_slot = 0;
+	{
+		struct achar_ctx* r;
+		// A failed save of this account's characters must reach the DB before one is loaded from it,
+		// else the old data would be played (and saved over the pending one). Still failing: no reply.
+		if (!char_pending_flush_account(sd->account_id)) {
+			ShowError("char select: account %d has a character save that still fails, not loading.\n", sd->account_id);
+			return;
+		}
+		r = (struct achar_ctx*)aCalloc(1, sizeof(struct achar_ctx));
+		r->fd = fd;
+		r->account_id = sd->account_id;
+		r->char_num = slot;
+		r->login_id1 = sd->login_id1;
+		r->login_id2 = sd->login_id2;
+		r->sex = sd->sex;
+		r->connect_until_time = sd->connect_until_time;
+		r->ip = session[fd]->client_addr;
+		sd->char_load_pending = 1; // cleared by char_load_done for this session
+
+		if (!char_load_lane || !acl_submit(char_load_lane, r)) {
+			// synchronous fallback (lane disabled or queue full)
+			r->ok = achar_fetch(&mysql_handle, r);
+			char_load_done(r); // validates, finishes the handoff, frees r
+		}
+	}
+}
+
 int parse_char(int fd)
 {
 	int i, ch = 0;
@@ -4461,38 +4546,10 @@ int parse_char(int fd)
 		case 0x66: // char select
 			FIFOSD_CHECK(3);
 			{
-				// (D1) Character load runs on the async char-load lane: the 8 SELECTs
-				// execute on a worker thread so the game loop is not blocked, and the
-				// handoff (char_db_ cache + 0x71 + auth_fifo + 0x2afd + set_char_online)
-				// finishes on the game thread in char_load_done() after revalidating the
-				// session. If the lane is unavailable or its queue is full we fall back
-				// to a synchronous load on the main connection, so behaviour is never
-				// worse than before. [auth-resilience]
-				struct achar_ctx* r;
-				// A failed save of this account's characters must reach the DB before one is loaded from it,
-				// else the old data would be played (and saved over the pending one). Still failing: no reply.
-				if (!char_pending_flush_account(sd->account_id)) {
-					ShowError("char select: account %d has a character save that still fails, not loading.\n", sd->account_id);
-					RFIFOSKIP(fd, 3);
-					break;
-				}
-				r = (struct achar_ctx*)aCalloc(1, sizeof(struct achar_ctx));
-				r->fd = fd;
-				r->account_id = sd->account_id;
-				r->char_num = RFIFOB(fd, 2);
-				r->login_id1 = sd->login_id1;
-				r->login_id2 = sd->login_id2;
-				r->sex = sd->sex;
-				r->connect_until_time = sd->connect_until_time;
-				r->ip = session[fd]->client_addr;
+				int slot = RFIFOB(fd, 2);
 				RFIFOSKIP(fd, 3);
-				sd->char_load_pending = 1; // cleared by char_load_done for this session
-
-				if (!char_load_lane || !acl_submit(char_load_lane, r)) {
-					// synchronous fallback (lane disabled or queue full)
-					r->ok = achar_fetch(&mysql_handle, r);
-					char_load_done(r); // validates, finishes the handoff, frees r
-				}
+				if (sd->at_sel_slot == 0) // [autotrade] not while a select waits for its shop to leave
+					char_select_go(fd, sd, slot);
 			}
 			break;
 
@@ -5472,6 +5529,7 @@ int do_init(int argc, char **argv)
 	add_timer_func_list(send_accounts_tologin, "send_accounts_tologin");
 	add_timer_func_list(chardb_waiting_disconnect, "chardb_waiting_disconnect");
 	add_timer_func_list(char_auth_wait_timer, "char_auth_wait_timer");
+	add_timer_func_list(char_select_at_timer, "char_select_at_timer");
 
 	add_timer_func_list(online_data_cleanup, "online_data_cleanup");
 	// (B2) Reconcile online flags against reality every 120s (was 600s) so ghost sessions clear

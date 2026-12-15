@@ -7443,8 +7443,8 @@ int atcommand_autotrade(const int fd, struct map_session_data* sd, const char* c
 	if (sd->vender_id) //check if player's vending
 	{
 		pc_playlimit_fold(sd); // [playlimit] no socket in autotrade: its time does not count
-		sd->state.autotrade = 1;
-		autotrade_open(sd); // [autotrade] the shop is kept over a restart; not online any more
+		autotrade_open(sd); // [autotrade] the shop is kept; the character logs out and the shop comes back on its own id
+		sd->canlog_tick = 0; // out at once (no prevent_logout wait): the shop is back in a moment
 		clif_authfail_fd(fd, 15);
 	}
 	else 
