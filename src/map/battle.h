@@ -401,6 +401,8 @@ extern struct Battle_Config {
 	unsigned short socket_async_send; // [perf] 1 = run client send() on a dedicated worker thread (off the game loop). 0=off(default)
 	unsigned short socket_send_pool;  // [perf 5a] 1 = recycle send-worker buffers (default); 0 = plain malloc/free per send
 	unsigned short socket_async_recv; // [rx] 1 = client recv + packet cutting on a receive thread (map-rx). 0=off(default)
+	unsigned short brk_peek; // 0x7b01: show BornRok players what stands beyond a nearby portal
+	unsigned short brk_peek_interval, brk_peek_portal_range, brk_peek_range;
 	unsigned short socket_async_recv_debug; // [rx] 0 off, 1 anomalies (D-marks), 2 per-fd trace
 	unsigned short recv_parse_shortlist; // [perf] 1 = parse only fds that received data this tick (default); 0 = scan all
 	int packet_flood_limit; // [flood] packets a client may send per second (0 = no limit)
