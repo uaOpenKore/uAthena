@@ -8631,6 +8631,125 @@ static void clif_brk_iteminfo(struct map_session_data* sd)
 	}
 }
 
+/// 0x7b01 <len>.W <map>.16B <count>.W { <gid>.L <class>.W <x>.W <y>.W <toX>.W <toY>.W <speed>.W <dir>.B <sex>.B
+///   <type>.B <namelen>.B <hair>.W <haircolor>.W <clothes>.W <weapon>.W <shield>.W <headtop>.W <headmid>.W
+///   <headbottom>.W <option>.L <name> }* (BornRok 0.0.533+)
+/// What stands beyond a portal: every brk_peek_interval ms, for a BornRok player within brk_peek_portal_range cells of
+/// a warp on this map-server, the units within brk_peek_range cells of where it leads. type: 0 PC, 1 NPC, 2 mob,
+/// 3 other. Read-only snapshot; the client draws them on the neighbour map and walks through the portal on a click.
+#define BRK_PEEK_BUILD 533
+#define BRK_PEEK_MAX 128
+#define BRK_PEEK_LEN (22 + BRK_PEEK_MAX * (40 + NAME_LENGTH))
+
+struct brk_peek_ctx { int fd, len, count; };
+
+static int clif_brk_peek_unit(struct block_list* bl, va_list ap)
+{
+	struct brk_peek_ctx* c = va_arg(ap, struct brk_peek_ctx*);
+	struct view_data* vd;
+	struct status_change* sc;
+	struct unit_data* ud;
+	const char* name;
+	unsigned int option;
+	int nl, type, p;
+
+	if (c->count >= BRK_PEEK_MAX || bl->prev == NULL || status_isdead(bl))
+		return 0;
+	vd = status_get_viewdata(bl);
+	if (!vd || vd->class_ == INVISIBLE_CLASS || vd->class_ == WARP_CLASS)
+		return 0;
+	if (bl->type == BL_NPC && (bl->subtype == WARP || ((TBL_NPC*)bl)->cloak))
+		return 0;
+	sc = status_get_sc(bl);
+	option = sc ? sc->option : 0;
+	if (option & (OPTION_HIDE|OPTION_CLOAK|OPTION_CHASEWALK|OPTION_INVISIBLE))
+		return 0;
+	switch (bl->type) {
+	case BL_PC:  type = 0; break;
+	case BL_NPC: type = 1; break;
+	case BL_MOB: type = 2; break;
+	default:     type = 3; break;
+	}
+	name = status_get_name(bl);
+	if (!name) name = "";
+	nl = (int)strnlen(name, NAME_LENGTH);
+	ud = unit_bl2ud(bl);
+	p = c->len;
+	WFIFOL(c->fd,p)    = bl->id;
+	WFIFOW(c->fd,p+4)  = vd->class_;
+	WFIFOW(c->fd,p+6)  = bl->x;
+	WFIFOW(c->fd,p+8)  = bl->y;
+	WFIFOW(c->fd,p+10) = (ud && ud->walktimer != INVALID_TIMER) ? ud->to_x : bl->x;
+	WFIFOW(c->fd,p+12) = (ud && ud->walktimer != INVALID_TIMER) ? ud->to_y : bl->y;
+	WFIFOW(c->fd,p+14) = status_get_speed(bl);
+	WFIFOB(c->fd,p+16) = (unsigned char)unit_getdir(bl);
+	WFIFOB(c->fd,p+17) = (unsigned char)vd->sex;
+	WFIFOB(c->fd,p+18) = (unsigned char)type;
+	WFIFOB(c->fd,p+19) = (unsigned char)nl;
+	WFIFOW(c->fd,p+20) = vd->hair_style;
+	WFIFOW(c->fd,p+22) = vd->hair_color;
+	WFIFOW(c->fd,p+24) = vd->cloth_color;
+	WFIFOW(c->fd,p+26) = vd->weapon;
+	WFIFOW(c->fd,p+28) = vd->shield;
+	WFIFOW(c->fd,p+30) = vd->head_top;
+	WFIFOW(c->fd,p+32) = vd->head_mid;
+	WFIFOW(c->fd,p+34) = vd->head_bottom;
+	WFIFOL(c->fd,p+36) = option;
+	memcpy(WFIFOP(c->fd,p+40), name, nl);
+	c->len += 40 + nl;
+	c->count++;
+	return 1;
+}
+
+// one warp near the player: send its far side once per destination map
+static int clif_brk_peek_warp(struct block_list* bl, va_list ap)
+{
+	struct map_session_data* sd = va_arg(ap, struct map_session_data*);
+	int* sent = va_arg(ap, int*);	// destination map ids already sent this round
+	int* nsent = va_arg(ap, int*);
+	struct npc_data* nd = (struct npc_data*)bl;
+	struct brk_peek_ctx c;
+	int m, i, r = battle_config.brk_peek_range, x, y;
+
+	if (nd->bl.subtype != WARP || *nsent >= 8)
+		return 0;
+	m = map_mapindex2mapid(nd->u.warp.mapindex);
+	if (m < 0 || m == sd->bl.m)
+		return 0;	// on another map-server, or within this map
+	for (i = 0; i < *nsent; i++)
+		if (sent[i] == m) return 0;
+	sent[(*nsent)++] = m;
+	x = nd->u.warp.x, y = nd->u.warp.y;
+	c.fd = sd->fd, c.len = 22, c.count = 0;
+	WFIFOHEAD(c.fd, BRK_PEEK_LEN);
+	WFIFOW(c.fd,0) = 0x7b01;
+	memset(WFIFOP(c.fd,4), 0, 16);
+	safestrncpy((char*)WFIFOP(c.fd,4), map[m].name, 16);
+	map_foreachinarea(clif_brk_peek_unit, m, x - r, y - r, x + r, y + r, BL_PC|BL_MOB|BL_NPC, &c);
+	WFIFOW(c.fd,2) = c.len;
+	WFIFOW(c.fd,20) = c.count;
+	WFIFOSET(c.fd, c.len);
+	return 1;
+}
+
+static int clif_brk_peek_pc(DBKey key, void* data, va_list ap)
+{
+	struct map_session_data* sd = (struct map_session_data*)data;
+	int sent[8], nsent = 0;
+	if (!sd || !sd->state.bornrok || sd->bornrok_build < BRK_PEEK_BUILD || !sd->fd || sd->bl.prev == NULL
+		|| session[sd->fd] == NULL || session[sd->fd]->eof)
+		return 0;
+	map_foreachinrange(clif_brk_peek_warp, &sd->bl, battle_config.brk_peek_portal_range, BL_NPC, sd, sent, &nsent);
+	return 0;
+}
+
+static int clif_brk_peek_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	if (battle_config.brk_peek)
+		map_foreachpc(clif_brk_peek_pc);
+	return 0;
+}
+
 void clif_parse_LoadEndAck(int fd,struct map_session_data *sd)
 {
 	if(sd->bl.prev != NULL)
@@ -13396,5 +13515,8 @@ int do_init_clif(void)
 	add_timer_func_list(clif_clearunit_delayed_sub, "clif_clearunit_delayed_sub");
 	add_timer_func_list(clif_delayquit, "clif_delayquit");
 	add_timer_func_list(clif_initstatus_deferred_timeout, "clif_initstatus_deferred_timeout");
+	add_timer_func_list(clif_brk_peek_timer, "clif_brk_peek_timer");
+	add_timer_interval(gettick() + 1000, clif_brk_peek_timer, 0, 0,
+		battle_config.brk_peek_interval >= 100 ? battle_config.brk_peek_interval : 500);
 	return 0;
 }

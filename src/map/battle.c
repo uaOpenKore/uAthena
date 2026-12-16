@@ -3821,7 +3821,11 @@ static const struct battle_data_short {
 	{ "socket_async_send",                 &battle_config.socket_async_send},
 	{ "socket_send_pool",                  &battle_config.socket_send_pool},	// [perf 5a]
 	{ "socket_async_recv",                 &battle_config.socket_async_recv},	// [rx]
-	{ "socket_async_recv_debug",           &battle_config.socket_async_recv_debug},	// [rx]
+	{ "socket_async_recv_debug",           &battle_config.socket_async_recv_debug},
+	{ "brk_peek",                          &battle_config.brk_peek},
+	{ "brk_peek_interval",                 &battle_config.brk_peek_interval},
+	{ "brk_peek_portal_range",             &battle_config.brk_peek_portal_range},
+	{ "brk_peek_range",                    &battle_config.brk_peek_range},	// [rx]
 	{ "recv_parse_shortlist",              &battle_config.recv_parse_shortlist},	// [perf]
 	{ "hom_setting",                        &battle_config.hom_setting},
 	{ "dynamic_mobs",                      &battle_config.dynamic_mobs},
@@ -4315,6 +4319,10 @@ void battle_set_defaults()
 	battle_config.socket_async_send = 0; // [perf] default off = inline send on the game loop
 	battle_config.socket_send_pool = 1; // [perf 5a] default on = recycle send-worker buffers
 	battle_config.socket_async_recv = 0; // [rx] default off = recv and cutting on the game loop
+	battle_config.brk_peek = 1;
+	battle_config.brk_peek_interval = 500;
+	battle_config.brk_peek_portal_range = 10;
+	battle_config.brk_peek_range = 15;
 	battle_config.socket_async_recv_debug = 0; // [rx] 0 off, 1 anomalies, 2 per-fd trace
 	// [refine99] over-refine (+11..+99) defaults. refine_player_max=99 turns it on for players via
 	// the refiner NPC; set 10 to restore vanilla. Bonus above +10 is curbed to 50% of the per-level
