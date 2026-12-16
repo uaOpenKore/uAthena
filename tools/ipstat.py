@@ -69,6 +69,8 @@ COUNTRY_LANG = {
 UI_LANGS = set("ar cs da de el en es fa fi fr he hi hr hu id it ja ko ms nb nl pl pt ro ru sk sr sv th tr uk vi zh zh_TW".split())
 LOGIN = re.compile(r"' logged in\. \(AID/CID: '(\d+)/\d+', Packet Ver: '\d+', IP: '([\d.]+)'")
 FARM = 5  # an IP with more accounts than this is a farm: shown, but not counted as players
+START = re.compile(r"^ua-start: .*\((\d{4}-\d{2}-\d{2}) ")  # a map log's first line: the day it covers (from 03:00)
+DATE = re.compile(r"(\d{4})(\d{2})(\d{2})-\d{6}")          # else the date in a rotated log's name
 
 def ip_str(v):
     """loginlog.ip is an unsigned int; login.last_ip a dotted string."""
@@ -102,6 +104,8 @@ def main():
     ap.add_argument("--geoip", default="/usr/share/GeoIP/GeoIP.dat")
     ap.add_argument("--db", default="db")
     ap.add_argument("--show-ips", action="store_true")
+    ap.add_argument("--history", help="TSV of people per language per day, kept across runs (S. 2026-12-16: "
+                    "«статистику по языкам веди»); the days of these map logs are (re)counted, the table printed")
     a = ap.parse_args()
     if not os.path.exists(a.geoip):
         sys.exit("no GeoIP database at %s (apt install geoip-database)" % a.geoip)
@@ -126,11 +130,18 @@ def main():
             else:
                 why[ip][re.sub(r"^login failed : ", "", r.get("log", "")) or "rcode " + r.get("rcode", "?")] += 1
     game = collections.defaultdict(set)
+    byday = collections.defaultdict(lambda: collections.defaultdict(set))  # day -> ip -> accounts
     for p in a.maplogs:
+        day = ""
         for line in open(p, errors="replace"):
+            if not day:
+                s = START.search(line)
+                m2 = DATE.search(os.path.basename(p))
+                day = s.group(1) if s else ("%s-%s-%s" % m2.groups() if m2 else "?")
             m = LOGIN.search(line)
             if m:
                 game[m.group(2)].add(m.group(1))
+                byday[day][m.group(2)].add(m.group(1))
     since = a.since or first
     new, nochar, accs_ip = collections.Counter(), collections.Counter(), collections.Counter()
     if a.accounts:
@@ -187,6 +198,33 @@ def main():
     for l, n in need.most_common():
         if n and l != "?":
             w("| %s | %d | %s | %s |\n" % (l, n, "yes" if l in UI_LANGS else "**no**", "yes" if l in have_npc else "**no**"))
+    if a.history:
+        hist = collections.defaultdict(collections.Counter)  # day -> language -> people
+        if os.path.exists(a.history):
+            for r in tsv(a.history):
+                if r.get("day") not in byday:  # the days of these logs are counted again below
+                    hist[r["day"]][r["lang"]] = int(r.get("people", "0"))
+        for day, ipacc in byday.items():
+            hist[day] = collections.Counter()
+            for ip, accs in ipacc.items():
+                if len(accs) <= FARM:
+                    hist[day][COUNTRY_LANG.get(C(ip), "?")] += 1
+        with open(a.history, "w") as f:
+            f.write("day\tlang\tpeople\n")
+            for day in sorted(hist):
+                for l, n in sorted(hist[day].items()):
+                    if n and l != "?":
+                        f.write("%s\t%s\t%d\n" % (day, l, n))
+        days = sorted(d for d in hist if d != "?")[-14:]
+        total = collections.Counter()
+        for day in days:
+            total.update(hist[day])
+        w("\n## Languages by day (people; IPs with more than 5 accounts left out)\n\n| language | %s | UI | NPC |\n|---|%s---|---|\n"
+          % (" | ".join(days), "---|" * len(days)))
+        for l, _ in total.most_common():
+            if l != "?":
+                w("| %s | %s | %s | %s |\n" % (l, " | ".join(str(hist[d][l]) for d in days),
+                                              "yes" if l in UI_LANGS else "**no**", "yes" if l in have_npc else "**no**"))
     if a.show_ips:
         w("\n## IPs that only failed (local use only: do not paste into a chat)\n\n")
         for ip in sorted(tried - ok, key=lambda i: (C(i), i)):
