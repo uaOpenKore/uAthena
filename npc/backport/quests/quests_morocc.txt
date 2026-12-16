@@ -7503,8 +7503,9 @@ OnDisable:
 	end;
 }
 
-prt_castle,100,119,0	script	#eisen	45,1,1,{
+prt_castle,95,122,0	script	#eisen	45,1,1,{
 OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if ((nkprince_eisen == 4) || (nkprince_eisen == 5)) {
 		donpcevent "Prince#another_ern::OnEnable";
 		set nkprince_eisen,5;
@@ -7595,8 +7596,9 @@ OnTouch:
 	end;
 }
 
-prt_castle,104,119,0	script	#ern	45,1,1,{
+prt_castle,98,122,0	script	#ern	45,1,1,{
 OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if (checkquest(10023) == 1) {
 		donpcevent "Prince#eisen6::OnEnable";
 	}
@@ -7604,8 +7606,9 @@ OnTouch:
 	end;
 }
 
-prt_castle,96,119,0	script	#erich	45,1,1,{
+prt_castle,96,125,0	script	#erich	45,1,1,{
 OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if (checkquest(10020) == 1) {
 		donpcevent "Prince#eisen1::OnEnable";
 	}
@@ -7613,8 +7616,9 @@ OnTouch:
 	end;
 }
 
-prt_castle,102,113,0	script	#helmut	45,1,1,{
+prt_castle,105,122,0	script	#helmut	45,1,1,{
 OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if (checkquest(10022) == 1) {
 		donpcevent "Prince#eisen3::OnEnable";
 	}
@@ -7622,8 +7626,9 @@ OnTouch:
 	end;
 }
 
-prt_castle,106,113,0	script	#poe	45,1,1,{
+prt_castle,108,122,0	script	#poe	45,1,1,{
 OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if (checkquest(10018) == 1) {
 		donpcevent "Prince#eisen4::OnEnable";
 	}
@@ -7631,8 +7636,9 @@ OnTouch:
 	end;
 }
 
-prt_castle,108,119,0	script	#peter	45,1,1,{
-OnTouch:;
+prt_castle,107,125,0	script	#peter	45,1,1,{
+OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if (checkquest(10019) == 1) {
 		donpcevent "Prince#eisen5::OnEnable";
 	}
@@ -7640,8 +7646,9 @@ OnTouch:;
 	end;
 }
 
-prt_castle,98,113,0	script	#urgen	45,1,1,{
+prt_castle,95,114,0	script	#urgen	45,1,1,{
 OnTouch:
+	if (nk_prince < 5) end;  // the wing is the quest's (Guard#princein lets in from 5): anyone else walks by
 	if (checkquest(10021) == 1) {
 		donpcevent "Prince#eisen2::OnEnable";
 	}
@@ -7649,23 +7656,10 @@ OnTouch:
 	end;
 }
 
-prt_castle,33,156,0	warp	#eisen2	1,1,prt_castle,100,116
-prt_castle,37,23,0	warp	eisen22	1,1,prt_castle,100,116
-prt_castle,94,90,0	warp	#ern2	1,1,prt_castle,104,116
-prt_castle,138,105,0	warp	#erich2	1,1,prt_castle,96,116
-prt_castle,153,36,0	warp	#helmut2	1,1,prt_castle,102,116
-prt_castle,177,108,0	warp	#poe2	1,1,prt_castle,106,116
-prt_castle,39,154,0	warp	#peter2	1,1,prt_castle,108,116
-prt_castle,50,34,0	warp	#urgen2	1,1,prt_castle,98,116
-prt_castle,55,97,0	warp	#class2	1,1,prt_castle,24,107
-prt_castle,23,110,0	warp	#class	1,1,prt_castle,62,98
-prt_castle,31,108,0	warp	#room11	1,1,prt_castle,97,122
-prt_castle,95,124,0	warp	#room21	1,1,prt_castle,28,108
-prt_castle,31,103,0	warp	#room12	1,1,prt_castle,106,122
-prt_castle,108,124,0	warp	#room22	1,1,prt_castle,28,103
-prt_castle,23,100,0	warp	#princeout	1,1,prt_castle,176,167
+// The wing's walk-through warps are gone (S. 16.12: the portals stood in the passages; duplicates go): on our castle
+// every room of the wing is reached by walking through the castle's own doors, so its 15 passages/exits were duplicates.
 
-prt_castle,176,170,5	script	Guard#princein	105,{
+prt_castle,174,170,5	script	Guard#princein	105,{
 	if (nk_prince > 4) {
 		mes "[Guard of a strange place]";
 		mes "You can go to the room where princes gather, through the hidden door. For security reasons, it is totally guarded and hidden.";
