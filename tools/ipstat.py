@@ -219,12 +219,14 @@ def main():
         total = collections.Counter()
         for day in days:
             total.update(hist[day])
-        w("\n## Languages by day (people; IPs with more than 5 accounts left out)\n\n| language | %s | UI | NPC |\n|---|%s---|---|\n"
-          % (" | ".join(days), "---|" * len(days)))
-        for l, _ in total.most_common():
-            if l != "?":
-                w("| %s | %s | %s | %s |\n" % (l, " | ".join(str(hist[d][l]) for d in days),
-                                              "yes" if l in UI_LANGS else "**no**", "yes" if l in have_npc else "**no**"))
+        # Only the languages the game lacks (UI or NPC), most people first: what to translate next (S. 2026-12-16:
+        # «меня интересуют только языки которых у нас нету, эта статистика нужна для приоритизации переводов»)
+        w("\n## Languages by day, only those the game lacks (people; IPs with more than 5 accounts left out)\n\n"
+          "| language | total | %s | UI | NPC |\n|---|---|%s---|---|\n" % (" | ".join(days), "---|" * len(days)))
+        for l, n in total.most_common():
+            if l != "?" and n and (l not in UI_LANGS or l not in have_npc):
+                w("| %s | %d | %s | %s | %s |\n" % (l, n, " | ".join(str(hist[d][l]) for d in days),
+                                                   "yes" if l in UI_LANGS else "**no**", "yes" if l in have_npc else "**no**"))
     if a.show_ips:
         w("\n## IPs that only failed (local use only: do not paste into a chat)\n\n")
         for ip in sorted(tried - ok, key=lambda i: (C(i), i)):
