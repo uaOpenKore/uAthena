@@ -10,7 +10,8 @@ Needs the local GeoIP country database (/usr/share/GeoIP/GeoIP.dat, Debian geoip
  6 Iran: BornRok has a Persian UI since 0.0.212 (fa), so its row says UI yes
  7 --history (S. 2026-12-16 «статистику по языкам веди»): people per language per day (the day a map log starts),
    kept in a TSV across runs (a day's rows replaced when run again), shown as a language x day table; farms left out,
-   no IPs in the file"""
+   no IPs in the file; the table lists only the languages the game lacks (UI or NPC), most people first, with a
+   total (S. 2026-12-16: «меня интересуют только языки которых у нас нету ... для приоритизации переводов»)"""
 import os, subprocess, sys, tempfile
 tool = os.path.join(sys.argv[1], "tools", "ipstat.py")
 ok = True
@@ -62,9 +63,10 @@ with tempfile.TemporaryDirectory() as d:
     h(d1, d2); p7 = h(d2)
     rows = sorted(l.split("\t") for l in open(hist).read().splitlines()[1:]) if os.path.exists(hist) else []
     want = [["2026-12-14", "en", "1"], ["2026-12-14", "fa", "1"], ["2026-12-15", "en", "2"]]
-    tbl = [l for l in p7.stdout.split("## Languages by day")[-1].splitlines() if l.startswith("| en |")]
+    day = p7.stdout.split("## Languages by day")[-1].splitlines()
+    tbl = [l for l in day if l.startswith("| en |") or l.startswith("| fa |")]
     check("7 language history per day, a rerun replaces the day, farms out, no IPs",
-          rows == want and tbl == ["| en | 1 | 2 | yes | yes |"] and "| 2026-12-14 | 2026-12-15 |" in p7.stdout
+          rows == want and tbl == ["| fa | 1 | 1 | 0 | yes | **no** |"] and "| total | 2026-12-14 | 2026-12-15 |" in p7.stdout
           and not any(ip in open(hist).read() for ip in ("8.8.8.8", "77.88.8.8")), (rows, tbl, p7.stdout[-500:], p7.stderr[-300:]))
 print("ALL PASSED" if ok else "FAILED")
 sys.exit(0 if ok else 1)
