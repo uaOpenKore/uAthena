@@ -3988,7 +3988,7 @@ please choose the	por favor, escolha a
 ^3355FFTraining Grounds Introduction^000000	^3355FFApresentação do Campo de Treinamento^000000
 menu for more information.	menu para mais informações.
 Apply for training.	Inscrever-se no treinamento.
-Direct access to Ragnarok Online.	Acesso direto ao Ragnarok Online.
+Enter the world of UaRO.	Entrar no mundo de UaRO.
 ^3355FFTraining Grounds Introduction.^000000	^3355FFApresentação do Campo de Treinamento.^000000
 I need a moment to think.	Preciso de um momento para pensar.
 Thank you for applying for Novice training. For detailed information of each training course, please inquire the Guides for assistance.	Obrigado por se inscrever no treinamento de iniciante. Para informações detalhadas sobre cada curso de treinamento, por favor peça ajuda aos Guias.
@@ -4007,7 +4007,7 @@ With this battle practice,	Com essa prática de batalha,
 players will be able to gain more experience before they enter the real world.	os jogadores poderão ganhar mais experiência antes de entrar no mundo real.
 At the end of the training, we will provide an introduction to the 1st Job Classes. This will help players decide which job class is best for them.	No fim do treinamento, apresentaremos as classes de 1ª classe. Isso ajudará os jogadores a decidir qual classe é a melhor para eles.
 If you wish to participate in the training grounds, please choose '^3355FFApply for training^000000' in the menu.	Se deseja participar do campo de treinamento, escolha '^3355FFInscrever-se no treinamento^000000' no menu.
-Otherwise, if you want to skip the basic training and immediately enter the world of Ragnarok Online, please choose '^3355FFDirect access to Ragnarok Online^000000.'	Caso contrário, se quiser pular o treinamento básico e entrar imediatamente no mundo de Ragnarok Online, escolha '^3355FFAcesso direto ao Ragnarok Online^000000.'
+Otherwise, if you want to skip the basic training and immediately enter the world of UaRO, please choose '^3355FFEnter the world of UaRO^000000.'	Caso contrário, se quiser pular o treinamento básico e entrar imediatamente no mundo de UaRO, escolha '^3355FFEntrar no mundo de UaRO^000000.'
 Please, take your time.	Fique à vontade, sem pressa.
 Nice to meet you. could you show me your application?	Prazer em conhecê-lo. Poderia me mostrar a sua inscrição?
 Yes, I checked it.	Sim, eu verifiquei.

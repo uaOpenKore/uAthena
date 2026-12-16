@@ -4013,7 +4013,7 @@ please choose the	scegli il menu
 ^3355FFTraining Grounds Introduction^000000	^3355FFIntroduzione al Training Grounds^000000
 menu for more information.	per maggiori informazioni.
 Apply for training.	Richiedi l'addestramento.
-Direct access to Ragnarok Online.	Accesso diretto a Ragnarok Online.
+Enter the world of UaRO.	Entra nel mondo di UaRO.
 ^3355FFTraining Grounds Introduction.^000000	^3355FFIntroduzione ai Campi di Addestramento.^000000
 I need a moment to think.	Ho bisogno di un momento per pensare.
 Thank you for applying for Novice training. For detailed information of each training course, please inquire the Guides for assistance.	Grazie per aver richiesto l'addestramento per Novice. Per informazioni dettagliate su ogni corso di addestramento, rivolgiti alle Guide.
@@ -4032,7 +4032,7 @@ With this battle practice,	Con questa pratica di battaglia,
 players will be able to gain more experience before they enter the real world.	i giocatori potranno guadagnare più esperienza prima di entrare nel mondo reale.
 At the end of the training, we will provide an introduction to the 1st Job Classes. This will help players decide which job class is best for them.	Al termine dell'addestramento, presenteremo le classi di primo livello. Questo aiuterà i giocatori a decidere quale classe sia la migliore per loro.
 If you wish to participate in the training grounds, please choose '^3355FFApply for training^000000' in the menu.	Se desideri partecipare all'addestramento, scegli '^3355FFRichiedi l'addestramento^000000' nel menu.
-Otherwise, if you want to skip the basic training and immediately enter the world of Ragnarok Online, please choose '^3355FFDirect access to Ragnarok Online^000000.'	Altrimenti, se vuoi saltare l'addestramento di base ed entrare subito nel mondo di Ragnarok Online, scegli '^3355FFAccesso diretto a Ragnarok Online^000000.'
+Otherwise, if you want to skip the basic training and immediately enter the world of UaRO, please choose '^3355FFEnter the world of UaRO^000000.'	Altrimenti, se vuoi saltare l'addestramento di base ed entrare subito nel mondo di UaRO, scegli '^3355FFEntra nel mondo di UaRO^000000.'
 Please, take your time.	Prenditi pure il tuo tempo.
 Nice to meet you. could you show me your application?	Piacere di conoscerti. Potresti mostrarmi la tua richiesta?
 Yes, I checked it.	Sì, l'ho controllata.

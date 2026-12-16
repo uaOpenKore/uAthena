@@ -4013,7 +4013,7 @@ please choose the	silakan pilih
 ^3355FFTraining Grounds Introduction^000000	^3355FFPengenalan Training Grounds^000000
 menu for more information.	menu untuk informasi lebih lanjut.
 Apply for training.	Daftar pelatihan.
-Direct access to Ragnarok Online.	Langsung masuk ke Ragnarok Online.
+Enter the world of UaRO.	Masuk ke dunia UaRO.
 ^3355FFTraining Grounds Introduction.^000000	^3355FFPengenalan Training Grounds.^000000
 I need a moment to think.	Aku butuh waktu untuk berpikir.
 Thank you for applying for Novice training. For detailed information of each training course, please inquire the Guides for assistance.	Terima kasih sudah mendaftar pelatihan Novice. Untuk informasi lengkap tentang setiap kursus pelatihan, silakan tanyakan kepada para Pemandu.
@@ -4032,7 +4032,7 @@ With this battle practice,	Dengan latihan bertarung ini,
 players will be able to gain more experience before they enter the real world.	pemain bisa mendapatkan lebih banyak pengalaman sebelum memasuki dunia sebenarnya.
 At the end of the training, we will provide an introduction to the 1st Job Classes. This will help players decide which job class is best for them.	Di akhir pelatihan, kami akan memperkenalkan Job Class tingkat 1. Ini akan membantu pemain menentukan job class yang paling cocok untuknya.
 If you wish to participate in the training grounds, please choose '^3355FFApply for training^000000' in the menu.	Jika kamu ingin mengikuti Training Grounds, silakan pilih '^3355FFDaftar pelatihan^000000' di menu.
-Otherwise, if you want to skip the basic training and immediately enter the world of Ragnarok Online, please choose '^3355FFDirect access to Ragnarok Online^000000.'	Atau, jika kamu ingin melewati pelatihan dasar dan langsung masuk ke dunia Ragnarok Online, silakan pilih '^3355FFLangsung masuk ke Ragnarok Online^000000.'
+Otherwise, if you want to skip the basic training and immediately enter the world of UaRO, please choose '^3355FFEnter the world of UaRO^000000.'	Atau, jika kamu ingin melewati pelatihan dasar dan langsung masuk ke dunia UaRO, silakan pilih '^3355FFMasuk ke dunia UaRO^000000.'
 Please, take your time.	Silakan, jangan terburu-buru.
 Nice to meet you. could you show me your application?	Senang bertemu denganmu. Boleh saya lihat formulir pendaftaranmu?
 Yes, I checked it.	Ya, sudah saya periksa.
