@@ -4,8 +4,13 @@
 the map). S. 15.12: its NPCs placed in the current castle, content unchanged.
  0 the map-server loads quests_morocc.txt without errors
  1 each prince room: a GM warped to its arrival cell sees its princes on their cells
- 2 the passages: standing on each warp leads where the quest means (passage, nobles, corridor, room exits)
- 3 a door of the corridor: at quest step 15 Eisen's door (old 318,276) leads to his 2nd room (old 318,309)"""
+ 2 S. 16.12 («там порталы на проходе - не удобно ходить ... если это дубли, то тогда их убрать совсем»): the wing's 15
+   walk-through warps are gone (every room is reached through the castle's own doors): standing on their old cells
+   moves nobody and no unit stands there
+ 3 a door of the corridor: at quest step 15 Eisen's door (old 318,276) leads to his 2nd room (old 318,309)
+ 4 the 7 prince doors stand in the central room's side alcoves (off the way to the throne) and take only the
+   players on the quest (nk_prince 5+, as Guard#princein); with nk_prince 0 a door moves nobody
+ 5 Guard#princein no longer stands next to NoobKeeper (176,171)"""
 import os, struct, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SCR = "/tmp/claude-0/-root-uaroClient/f1b47459-6a36-42ec-9fb0-528e8a9c2531/scratchpad"
@@ -24,6 +29,8 @@ def check(n, c, d=""):
 L = load_lengths("/root/BornRok/src/net/PacketTable.cpp")
 U, PW = "prcgm", "prcpw1"
 
+DOORS = [("Erich", (96, 125), (139, 109)), ("Urgen", (95, 114), (50, 29)), ("Helmut", (105, 122), (154, 31)),
+         ("Ern", (98, 122), (95, 94)), ("Poe", (108, 122), (178, 103)), ("Peter", (107, 125), (40, 158))]
 # (arrival, {sprite: what}) per room, as placed (old coordinates in the comments)
 ROOMS = [  # arrival, {cell: NPC} of the NPCs shown from the start (the quest shows the rest per step)
     ("Eisen (318,368)", (34, 160), {(30, 165): "Prince#eisen"}),
@@ -34,7 +41,7 @@ ROOMS = [  # arrival, {cell: NPC} of the NPCs shown from the start (the quest sh
     ("Peter (366,368)", (40, 158), {(38, 165): "Prince#peter"}),
     ("Urgen (340,208)", (50, 29), {(49, 23): "Prince#urgen"}),
 ]
-# a warp cell -> where it must lead
+# the removed walk-through warps: (what, cell, where it led)
 WARPS = [
     ("passage: out to the entrance room", (23, 100), (176, 167)),
     ("passage: to the nobles", (23, 110), (62, 98)),
@@ -96,6 +103,7 @@ try:
         "VALUES (%d,0,'PrcGM',0,99,50,9000,9000,900,900,'prt_castle',101,160,'prt_castle',101,160)" % aid)
     cid = sql("SELECT char_id FROM `char` WHERE name='PrcGM'")
     sql("INSERT INTO global_reg_value (char_id, str, value, type, account_id) VALUES (%s, 'nkprince_eisen', '15', 3, 0)" % cid)
+    sql("INSERT INTO global_reg_value (char_id, str, value, type, account_id) VALUES (%s, 'nk_prince', '0', 3, 0)" % cid)
     log0 = os.path.getsize(os.path.join(run, "map.out")) if os.path.exists(os.path.join(run, "map.out")) else 0
     srv("start"); time.sleep(10)
     tail = open(os.path.join(run, "map.out"), errors="replace").read()[log0:]
@@ -111,9 +119,23 @@ try:
     for name, (x, y), dest in WARPS:
         c.warp(x, y); c.pump(1)
         w = c.where()
-        check("2 %s: %d,%d -> %d,%d" % (name, x, y, dest[0], dest[1]), w is not None and w[1:] == dest, w)
-    c.warp(100, 119); w = c.where()
-    check("3 step 15: Eisen's door 100,119 -> his 2nd room 38,28", w is not None and w[1:] == (38, 28), w)
+        check("2 gone: %s %d,%d (led to %d,%d): stays, no unit there" % (name, x, y, dest[0], dest[1]),
+              w is not None and w[1:] == (x, y) and (x, y) not in c.cells(), (w, sorted(c.cells())[:12]))
+    for name, (x, y), dest in DOORS:  # nk_prince 0: not on the quest
+        c.warp(x, y); c.pump(1); w = c.where()
+        check("4 not on the quest: %s's door %d,%d moves nobody" % (name, x, y), w is not None and w[1:] == (x, y), w)
+    c.warp(95, 122); w = c.where()
+    check("4 not on the quest: Eisen's door 95,122 moves nobody", w is not None and w[1:] == (95, 122), w)
+    c.warp(176, 166); c.pump(1); cl = c.cells()
+    check("5 Guard#princein off NoobKeeper: 174,170 and 176,171", (174, 170) in cl and (176, 170) not in cl, sorted(x for x in cl if x[1] > 160))
+    c.s.quit_game(wait=2)
+    sql("UPDATE global_reg_value SET value='5' WHERE char_id=%s AND str='nk_prince'" % cid)
+    c = C(); c.pump(2)
+    for name, (x, y), dest in DOORS:  # nk_prince 5: on the quest
+        c.warp(x, y); c.pump(1); w = c.where()
+        check("4 on the quest: %s's door %d,%d -> %d,%d" % (name, x, y, dest[0], dest[1]), w is not None and w[1:] == dest, w)
+    c.warp(95, 122); w = c.where()
+    check("3 step 15: Eisen's door 95,122 -> his 2nd room 38,28", w is not None and w[1:] == (38, 28), w)
     c.s.quit_game(wait=2)
 finally:
     srv("stop")
