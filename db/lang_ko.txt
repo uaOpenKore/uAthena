@@ -3455,7 +3455,7 @@ please choose the	선택해 주세요.
 ^3355FFTraining Grounds Introduction^000000	^3355FF훈련소 소개^000000
 menu for more information.	메뉴를 선택해 주세요.
 Apply for training.	훈련 신청하기
-Direct access to Ragnarok Online.	Ragnarok Online으로 바로 입장하기
+Enter the world of UaRO.	UaRO의 세계로 들어가기.
 ^3355FFTraining Grounds Introduction.^000000	^3355FF훈련소 소개^000000
 I need a moment to think.	잠깐 생각할 시간이 필요해요.
 Thank you for applying for Novice training. For detailed information of each training course, please inquire the Guides for assistance.	초보자 훈련을 신청해 주셔서 감사합니다. 각 훈련 과정에 대한 자세한 정보는 안내원에게 문의해 주세요.
@@ -3474,7 +3474,7 @@ With this battle practice,	이러한 전투 연습을 통해
 players will be able to gain more experience before they enter the real world.	플레이어들은 실제 세계로 나가기 전에 더 많은 경험을 쌓을 수 있습니다.
 At the end of the training, we will provide an introduction to the 1st Job Classes. This will help players decide which job class is best for them.	훈련이 끝나면 1차 직업에 대한 소개를 해 드립니다. 이는 자신에게 맞는 직업을 정하는 데 도움이 될 것입니다.
 If you wish to participate in the training grounds, please choose '^3355FFApply for training^000000' in the menu.	훈련소에 참가하시려면 메뉴에서 '^3355FF훈련 신청하기^000000'를 선택해 주세요.
-Otherwise, if you want to skip the basic training and immediately enter the world of Ragnarok Online, please choose '^3355FFDirect access to Ragnarok Online^000000.'	그렇지 않고 기초 훈련을 건너뛰고 바로 Ragnarok Online의 세계로 들어가고 싶으시다면, '^3355FFRagnarok Online으로 바로 입장하기^000000'를 선택해 주세요.
+Otherwise, if you want to skip the basic training and immediately enter the world of UaRO, please choose '^3355FFEnter the world of UaRO^000000.'	그렇지 않고 기초 훈련을 건너뛰고 바로 UaRO의 세계로 들어가고 싶으시다면, '^3355FFUaRO의 세계로 들어가기^000000'를 선택해 주세요.
 Please, take your time.	천천히 생각해 보세요.
 Nice to meet you. could you show me your application?	만나서 반갑습니다. 신청서를 보여 주시겠어요?
 Yes, I checked it.	네, 확인했습니다.
