@@ -7,7 +7,10 @@ Needs the local GeoIP country database (/usr/share/GeoIP/GeoIP.dat, Debian geoip
  3 new accounts since the loginlog's first day (created NULL = old, not new), and how many have no character
  4 six accounts on one IP on the map = a farm IP, not people
  5 the report has no IP unless --show-ips
- 6 Iran: BornRok has a Persian UI since 0.0.212 (fa), so its row says UI yes"""
+ 6 Iran: BornRok has a Persian UI since 0.0.212 (fa), so its row says UI yes
+ 7 --history (S. 2026-12-16 «статистику по языкам веди»): people per language per day (the day a map log starts),
+   kept in a TSV across runs (a day's rows replaced when run again), shown as a language x day table; farms left out,
+   no IPs in the file"""
 import os, subprocess, sys, tempfile
 tool = os.path.join(sys.argv[1], "tools", "ipstat.py")
 ok = True
@@ -47,5 +50,21 @@ with tempfile.TemporaryDirectory() as d:
           and "193.0.0.1" in run("--show-ips").stdout)
     ir = [l for l in out.splitlines() if l.startswith("| IR |")]
     check("6 Iran: Persian UI exists", ir and ir[0].endswith("| fa | yes | **no** |"), ir)
+    # 7: two daily map logs; day 2 also run again (its rows replaced, not doubled); the file keeps day 1 from run 1
+    d1, d2, hist = (os.path.join(d, f) for f in ("uAmap1-a.log", "uAmap1-b.log", "langstat.tsv"))
+    start = "ua-start: map#1 launch (cores=all conf=conf) -> /opt/uathena/log/uAmap1.log (%s 03:01:48)\n"
+    li = "[Info]: '%s' logged in. (AID/CID: '%d/1', Packet Ver: '22', IP: '%s', Client: 'other').\n"
+    open(d1, "w").write(start % "2026-12-14" + li % ("Ana", 2000001, "8.8.8.8") + li % ("Dara", 2000200, "5.160.0.1"))
+    open(d2, "w").write(start % "2026-12-15" + li % ("Ana", 2000001, "8.8.8.8") + li % ("Bob", 2000002, "8.8.4.4") +
+                        "".join(li % ("F%d" % i, 2000100 + i, "77.88.8.8") for i in range(6)))
+    h = lambda *logs: subprocess.run([sys.executable, "-I", tool, "--db", d, "--history", hist] + list(logs),
+                                     stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    h(d1, d2); p7 = h(d2)
+    rows = sorted(l.split("\t") for l in open(hist).read().splitlines()[1:]) if os.path.exists(hist) else []
+    want = [["2026-12-14", "en", "1"], ["2026-12-14", "fa", "1"], ["2026-12-15", "en", "2"]]
+    tbl = [l for l in p7.stdout.split("## Languages by day")[-1].splitlines() if l.startswith("| en |")]
+    check("7 language history per day, a rerun replaces the day, farms out, no IPs",
+          rows == want and tbl == ["| en | 1 | 2 | yes | yes |"] and "| 2026-12-14 | 2026-12-15 |" in p7.stdout
+          and not any(ip in open(hist).read() for ip in ("8.8.8.8", "77.88.8.8")), (rows, tbl, p7.stdout[-500:], p7.stderr[-300:]))
 print("ALL PASSED" if ok else "FAILED")
 sys.exit(0 if ok else 1)
