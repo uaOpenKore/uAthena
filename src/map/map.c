@@ -1807,7 +1807,7 @@ int map_quit(struct map_session_data *sd)
 		if (sd2 && sd2 != sd)
 			return 0;
 		idb_remove(id_db,sd->bl.id);
-		idb_remove(pc_db,sd->status.account_id);
+		idb_remove(pc_db,sd->bl.id); // [autotrade] keyed by the unit id: a shop's is AUTOTRADE_ID(cid), not its account's
 		idb_remove(charid_db,sd->status.char_id);
 		return 0;
 	}
@@ -1879,7 +1879,10 @@ int map_quit(struct map_session_data *sd)
 void map_quit_ack(struct map_session_data *sd)
 {
 	if (sd && sd->state.finalsave) {
-		idb_remove(pc_db,sd->status.account_id);
+		// [autotrade] pc_db is keyed by the unit id (map_addiddb): a shop's is AUTOTRADE_ID(cid). Removing by the
+		// account id left the freed shop in pc_db (and dropped the account's own entry): the do_final sweep then
+		// freed it again -> heap corruption, abort at the 17.12 03:01 shutdown (main).
+		idb_remove(pc_db,sd->bl.id);
 		aFree(sd);
 	}
 }

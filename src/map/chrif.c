@@ -341,7 +341,7 @@ int chrif_removemap(int fd)
 int chrif_save_ack(int fd)
 {
 	struct map_session_data *sd;
-	sd = map_id2sd(RFIFOL(fd,2));
+	sd = map_id2sd_char(RFIFOL(fd,2), RFIFOL(fd,6)); // [autotrade] a shop's save ack finds the shop, not the account
 
 	if (sd && sd->status.char_id == RFIFOL(fd,6))
 		map_quit_ack(sd);
