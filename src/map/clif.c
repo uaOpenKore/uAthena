@@ -8638,7 +8638,7 @@ static void clif_brk_iteminfo(struct map_session_data* sd)
 /// a warp on this map-server, the units within brk_peek_range cells of where it leads. type: 0 PC, 1 NPC, 2 mob,
 /// 3 other. Read-only snapshot; the client draws them on the neighbour map and walks through the portal on a click.
 #define BRK_PEEK_BUILD 533
-#define BRK_PEEK_MAX 128
+#define BRK_PEEK_MAX 256
 #define BRK_PEEK_LEN (22 + BRK_PEEK_MAX * (40 + NAME_LENGTH))
 
 struct brk_peek_ctx { int fd, len, count; };
