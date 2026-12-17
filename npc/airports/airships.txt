@@ -29,7 +29,7 @@
 //============================================================
 
 //============================================================
-//= The Airship System (Yuno -> Hugel -> Einbroch -> Lighthalzen -> repeat)
+//= The Airship System (Yuno -> Rachel -> Lighthalzen -> Einbroch -> repeat) (S. 17.12)
 //============================================================
 
 airplane,243,74,4	script	#AirshipWarp-1	45,2,2{
@@ -37,7 +37,7 @@ OnTouch:
 	if($@airplanelocation == 1)warp "einbroch",90,275;
 	if($@airplanelocation == 2)warp "yuno",85,265;
 	if($@airplanelocation == 3)warp "lighthalzen",302,75;
-	if($@airplanelocation == 4)warp "hugel",182,150;
+	if($@airplanelocation == 4)warp "ra_fild12",292,204;
 	end;
 
 OnHide:
@@ -53,7 +53,7 @@ OnTouch:
 	if($@airplanelocation == 1)warp "einbroch",90,275;
 	if($@airplanelocation == 2)warp "yuno",85,265;
 	if($@airplanelocation == 3)warp "lighthalzen",302,75;
-	if($@airplanelocation == 4)warp "hugel",182,150;
+	if($@airplanelocation == 4)warp "ra_fild12",292,204;
 	end;
 
 OnHide:
@@ -75,13 +75,13 @@ while(1)
 	donpcevent "#AirshipWarp-2::OnHide";
 	disablenpc "#AirshipWarp-1";
 	disablenpc "#AirshipWarp-2";
-	mapannounce "airplane","The Airship is leaving the ground. Our next destination is Hugel.",1,0xBA55D3;
+	mapannounce "airplane","The Airship is leaving the ground. Our next destination is Rachel.",1,0xBA55D3;
 	end;
 OnTimer15000:
-	mapannounce "airplane","We are heading to Hugel.",1,0xBA55D3;
+	mapannounce "airplane","We are heading to Rachel.",1,0xBA55D3;
 	end;
 OnTimer30000:
-	mapannounce "airplane","We will arrive in Hugel shortly.",1,0xBA55D3;
+	mapannounce "airplane","We will arrive in Rachel shortly.",1,0xBA55D3;
 	end;
 OnTimer45000:
 	set $@airplanelocation,4;
@@ -89,10 +89,10 @@ OnTimer45000:
 	enablenpc "#AirshipWarp-2";
 	donpcevent "#AirshipWarp-1::OnUnhide";
 	donpcevent "#AirshipWarp-2::OnUnhide";
-	mapannounce "airplane","Welcome to Hugel. Have a safe trip.",1,0xBA55D3;
+	mapannounce "airplane","Welcome to Rachel. Have a safe trip.",1,0xBA55D3;
 	end;
 OnTimer55000:
-	mapannounce "airplane","Currently, we are in Hugel. The Airship will leave shortly.",1,0xBA55D3;
+	mapannounce "airplane","Currently, we are in Rachel. The Airship will leave shortly.",1,0xBA55D3;
 	end;
 OnTimer65000:
 	set $@airplanelocation,0;
@@ -100,40 +100,15 @@ OnTimer65000:
 	donpcevent "#AirshipWarp-2::OnHide";
 	disablenpc "#AirshipWarp-1";
 	disablenpc "#AirshipWarp-2";
-	mapannounce "airplane","The Airship is leaving the ground. Our next destination is Einbroch.",1,0x00FF00;
-	end;
-OnTimer80000:
-	mapannounce "airplane","We are heading to Einbroch.",1,0x00FF00;
-	end;
-OnTimer95000:
-	mapannounce "airplane","We will arrive in Einbroch shortly.",1,0x00FF00;
-	end;
-OnTimer110000:
-	set $@airplanelocation,1;
-	enablenpc "#AirshipWarp-1";
-	enablenpc "#AirshipWarp-2";
-	donpcevent "#AirshipWarp-1::OnUnhide";
-	donpcevent "#AirshipWarp-2::OnUnhide";
-	mapannounce "airplane","Welcome to Einbroch. Have a safe trip.",1,0x00FF00;
-	end;
-OnTimer120000:
-	mapannounce "airplane","Currently, we are in Einbroch. The Airship will take off shortly.",1,0x00FF00;
-	end;
-OnTimer130000:
-	set $@airplanelocation,0;
-	donpcevent "#AirshipWarp-1::OnHide";
-	donpcevent "#AirshipWarp-2::OnHide";
-	disablenpc "#AirshipWarp-1";
-	disablenpc "#AirshipWarp-2";
 	mapannounce "airplane","The Airship is leaving the ground. Our next destination is Lighthalzen.",1,0xFF8600;
 	end;
-OnTimer145000:
+OnTimer80000:
 	mapannounce "airplane","We are heading to Lighthalzen.",1,0xFF8600;
 	end;
-OnTimer160000:
+OnTimer95000:
 	mapannounce "airplane","We will arrive in Lighthalzen shortly.",1,0xFF8600;
 	end;
-OnTimer175000:
+OnTimer110000:
 	set $@airplanelocation,3;
 	enablenpc "#AirshipWarp-1";
 	enablenpc "#AirshipWarp-2";
@@ -141,8 +116,33 @@ OnTimer175000:
 	donpcevent "#AirshipWarp-2::OnUnhide";
 	mapannounce "airplane","Welcome to Lighthalzen. Have a safe trip.",1,0xFF8600;
 	end;
+OnTimer120000:
+	mapannounce "airplane","Currently, we are in Lighthalzen. The Airship will take off shortly.",1,0xFF8600;
+	end;
+OnTimer130000:
+	set $@airplanelocation,0;
+	donpcevent "#AirshipWarp-1::OnHide";
+	donpcevent "#AirshipWarp-2::OnHide";
+	disablenpc "#AirshipWarp-1";
+	disablenpc "#AirshipWarp-2";
+	mapannounce "airplane","The Airship is leaving the ground. Our next destination is Einbroch.",1,0x00FF00;
+	end;
+OnTimer145000:
+	mapannounce "airplane","We are heading to Einbroch.",1,0x00FF00;
+	end;
+OnTimer160000:
+	mapannounce "airplane","We will arrive in Einbroch shortly.",1,0x00FF00;
+	end;
+OnTimer175000:
+	set $@airplanelocation,1;
+	enablenpc "#AirshipWarp-1";
+	enablenpc "#AirshipWarp-2";
+	donpcevent "#AirshipWarp-1::OnUnhide";
+	donpcevent "#AirshipWarp-2::OnUnhide";
+	mapannounce "airplane","Welcome to Einbroch. Have a safe trip.",1,0x00FF00;
+	end;
 OnTimer185000:
-	mapannounce "airplane","Currently, we are in Lighthalzen. The Airship will leave shortly.",1,0xFF8600;
+	mapannounce "airplane","Currently, we are in Einbroch. The Airship will leave shortly.",1,0x00FF00;
 	end;
 OnTimer195000:
 	set $@airplanelocation,0;
@@ -620,14 +620,14 @@ airplane_01,221,158,6	script	Pilot#air-0::Pilot	852,{
 }
 
 //============================================================
-//= The Airship System (Izlude -> Yuno -> Rachel -> Repeat)
+//= The Airship System (Izlude -> Yuno -> Hugel -> Repeat) (S. 17.12)
 //============================================================
 
 airplane_01,243,74,4	script	#AirshipWarp-3	45,2,2{
 OnTouch:
 	if($@airplanelocation2 == 1)warp "izlude",202,56;
 	if($@airplanelocation2 == 2)warp "yuno",20,265;
-	if($@airplanelocation2 == 3)warp "ra_fild12",292,204;
+	if($@airplanelocation2 == 3)warp "hugel",182,150;
 	end;
 
 OnHide:
@@ -642,7 +642,7 @@ airplane_01,243,29,4	script	#AirshipWarp-4	45,2,2{
 OnTouch:
 	if($@airplanelocation2 == 1)warp "izlude",202,56;
 	if($@airplanelocation2 == 2)warp "yuno",20,265;
-	if($@airplanelocation2 == 3)warp "ra_fild12",292,204;
+	if($@airplanelocation2 == 3)warp "hugel",182,150;
 	end;
 
 OnHide:
@@ -720,13 +720,13 @@ OnTimer130000:
 	donpcevent "#AirshipWarp-4::OnHide";
 	disablenpc "#AirshipWarp-3";
 	disablenpc "#AirshipWarp-4";
-	mapannounce "airplane_01","The Airship is leaving the ground. Our next destination is Rachel.",1,0xFF8600;
+	mapannounce "airplane_01","The Airship is leaving the ground. Our next destination is Hugel.",1,0xFF8600;
 	end;
 OnTimer145000:
-	mapannounce "airplane_01","We are heading to Rachel.",1,0xFF8600;
+	mapannounce "airplane_01","We are heading to Hugel.",1,0xFF8600;
 	end;
 OnTimer160000:
-	mapannounce "airplane_01","We will arrive in Rachel shortly.",1,0xFF8600;
+	mapannounce "airplane_01","We will arrive in Hugel shortly.",1,0xFF8600;
 	end;
 OnTimer175000:
 	set $@airplanelocation2,3;
@@ -734,10 +734,10 @@ OnTimer175000:
 	enablenpc "#AirshipWarp-4";
 	donpcevent "#AirshipWarp-3::OnUnhide";
 	donpcevent "#AirshipWarp-4::OnUnhide";
-	mapannounce "airplane_01","Welcome to Rachel. Have a safe trip.",1,0xFF8600;
+	mapannounce "airplane_01","Welcome to Hugel. Have a safe trip.",1,0xFF8600;
 	end;
 OnTimer185000:
-	mapannounce "airplane_01","Currently, we are in Rachel. The Airship will leave shortly.",1,0xFF8600;
+	mapannounce "airplane_01","Currently, we are in Hugel. The Airship will leave shortly.",1,0xFF8600;
 	end;
 OnTimer195000:
 	stopnpctimer;
@@ -877,7 +877,7 @@ izlude,201,54,3	script	Airship Staff#izl	91,{
 hugel,182,150,3	script	Airship Staff#hu	91,{
 
 	mes "[Airship Staff]";
-	mes "Welcome to the Schwarzwald Republic's Airship.";
+	mes "Welcome to the International Airship.";
 	mes "How may I help you?";
 	next;
 	menu "Board the Airship",-,"Cancel",L_Cancel;
@@ -894,12 +894,12 @@ hugel,182,150,3	script	Airship Staff#hu	91,{
 		if(countitem(7311) > 0) goto L_GotTicket;
 		if(Zeny < 1200) goto L_NoZeny;
 			set Zeny, Zeny - 1200;
-			warp "airplane",224,64;
+			warp "airplane_01",224,64;
 			close;
 
 		L_GotTicket:
 			delitem 7311,1;
-			warp "airplane",224,64;
+			warp "airplane_01",224,64;
 			close;
 
 	L_NoZeny:
@@ -921,7 +921,7 @@ hugel,182,150,3	script	Airship Staff#hu	91,{
 ra_fild12,294,206,3	script	Airship Staff#ra	91,{
 
 	mes "[Airship Staff]";
-	mes "Welcome to the International Airship.";
+	mes "Welcome to the Schwarzwald Republic's Airship.";
 	mes "How may I help you?";
 	next;
 	menu "Board the Airship",-,"Cancel",L_Cancel;
@@ -938,12 +938,12 @@ ra_fild12,294,206,3	script	Airship Staff#ra	91,{
 		if(countitem(7311) > 0) goto L_GotTicket;
 		if(Zeny < 1200) goto L_NoZeny;
 			set Zeny, Zeny - 1200;
-			warp "airplane_01",224,64;
+			warp "airplane",224,64;
 			close;
 
 		L_GotTicket:
 			delitem 7311,1;
-			warp "airplane_01",224,64;
+			warp "airplane",224,64;
 			close;
 
 	L_NoZeny:
