@@ -4,7 +4,8 @@ The run dir's db gives Poring Oridecon (984) at 50% (in place of Jellopy) and dr
 missed Oridecon rolls HD Oridecon (6240) at 50%: about 50% Oridecon, 25% HD, 25% nothing.
  1 Oridecon drops about half the time
  2 HD Oridecon drops too, about a quarter
-   (were HD rolled on its own, not only on a miss, it would be about half: check 2 tells them apart)Setup: a run dir (runners/mkrun_main.sh) whose db/mob_db.txt has Poring (1002) 909,7000 -> 984,5000 and
+   (were HD rolled on its own, not only on a miss, it would be about half: check 2 tells them apart)
+Setup: a run dir (runners/mkrun_main.sh) whose db/mob_db.txt has Poring (1002) 909,7000 -> 984,5000 and
 conf/battle/drops.conf hd_ore_drop_div: 1; account e2etesta GM 99."""
 import os, struct, sys, subprocess
 SP = os.path.dirname(os.path.abspath(__file__))
