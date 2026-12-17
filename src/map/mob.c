@@ -1724,6 +1724,15 @@ static int mob_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 	} else
 		clif_foreachclient(mob_ai_sub_foreachclient,tick);
 
+	// [brk_peek B] a spot watched beyond a portal is alive, not asleep (S. 17.12 «соседняя лока должна оживать»):
+	// its mobs run the full AI as if a player stood there (they roam; nobody to aggro). last_thinktime keeps a mob
+	// already handled this tick from running twice.
+	if (battle_config.brk_peek) {
+		int i, m, x, y, r = battle_config.brk_peek_range + 5;
+		for (i = 0; clif_brk_watch_get(i, &m, &x, &y); i++)
+			map_foreachinarea(mob_ai_sub_hard, m, x - r, y - r, x + r, y + r, BL_MOB, tick);
+	}
+
 	return 0;
 }
 

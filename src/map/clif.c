@@ -45,6 +45,9 @@
 #include <stdarg.h>
 #include <time.h>
 
+// [brk_peek B] live events of units beyond a portal for the BornRok players watching that spot (see clif_brk_live)
+static void clif_brk_live(struct block_list* bl, int type, int x, int y, int tx, int ty, int aux);
+
 #define DUMP_UNKNOWN_PACKET	0
 
 // [attack] "acc=<aid> cid=<cid> name='<name>'" of a session, "-" before its login
@@ -850,6 +853,7 @@ int clif_clearunit_area(struct block_list* bl, uint8 type)
 
 	nullpo_retr(0, bl);
 
+	clif_brk_live(bl, 2, bl->x, bl->y, bl->x, bl->y, type); // [brk_peek B] gone (1 = died)
 	WBUFW(buf,0) = 0x80;
 	WBUFL(buf,2) = bl->id;
 	WBUFB(buf,6) = type;
@@ -1986,6 +1990,7 @@ void clif_move(struct unit_data *ud)
 	vd = status_get_viewdata(bl);
 	if (!vd || vd->class_ == INVISIBLE_CLASS)
 		return; //This performance check is needed to keep GM-hidden objects from being notified to bots.
+	clif_brk_live(bl, 0, bl->x, bl->y, ud->to_x, ud->to_y, 0); // [brk_peek B] seen beyond a portal: it walks
 
 	if (ud->state.speed_changed) {
 		// Since we don't know how to update the speed of other objects,
@@ -2165,6 +2170,7 @@ int clif_fixpos(struct block_list *bl)
 	WBUFW(buf,6)=bl->x;
 	WBUFW(buf,8)=bl->y;
 	clif_send(buf, packet_len(0x88), bl, AREA);
+	clif_brk_live(bl, 1, bl->x, bl->y, bl->x, bl->y, 0); // [brk_peek B] stops / is set on a cell
 	if (disguised(bl)) {
 		WBUFL(buf,2)=-bl->id;
 		clif_send(buf, packet_len(0x88), bl, SELF);
@@ -4292,6 +4298,7 @@ int clif_damage(struct block_list* src, struct block_list* dst, t_tick tick, int
 
 	nullpo_retr(0, src);
 	nullpo_retr(0, dst);
+	if (src != dst) clif_brk_live(src, 3, src->x, src->y, dst->x, dst->y, dst->id); // [brk_peek B] swings at dst
 
 	type = clif_calc_delay(type, ddelay); //Type defaults to 0 for normal attacks.
 
@@ -4878,6 +4885,7 @@ int clif_skill_damage(struct block_list *src,struct block_list *dst,
 
 	nullpo_retr(0, src);
 	nullpo_retr(0, dst);
+	if (src != dst) clif_brk_live(src, 3, src->x, src->y, dst->x, dst->y, dst->id); // [brk_peek B] strikes dst
 
 	type = (type>0)?type:skill_get_hit(skill_id);
 	type = clif_calc_delay(type, ddelay);
@@ -8201,6 +8209,7 @@ int clif_slide(struct block_list *bl, int x, int y){
 	WBUFW(buf, 8) = y;
 
 	clif_send(buf, packet_len(0x1ff), bl, AREA);
+	clif_brk_live(bl, 1, x, y, x, y, 0); // [brk_peek B] knocked to a cell
 	return 0;
 }
 
@@ -8643,6 +8652,94 @@ static void clif_brk_iteminfo(struct map_session_data* sd)
 
 struct brk_peek_ctx { int fd, len, count; };
 
+// a unit shown beyond a portal: alive, on the map, drawn, not a warp/cloaked NPC, not hidden
+static bool clif_brk_peek_visible(struct block_list* bl)
+{
+	struct view_data* vd;
+	struct status_change* sc;
+	if (bl->prev == NULL || status_isdead(bl))
+		return false;
+	if (bl->type != BL_PC && bl->type != BL_MOB && bl->type != BL_NPC)
+		return false;
+	vd = status_get_viewdata(bl);
+	if (!vd || vd->class_ == INVISIBLE_CLASS || vd->class_ == WARP_CLASS)
+		return false;
+	if (bl->type == BL_NPC && (bl->subtype == WARP || ((TBL_NPC*)bl)->cloak))
+		return false;
+	sc = status_get_sc(bl);
+	if (sc && (sc->option & (OPTION_HIDE|OPTION_CLOAK|OPTION_CHASEWALK|OPTION_INVISIBLE)))
+		return false;
+	return true;
+}
+
+// [brk_peek B] who watches which spot this round: rebuilt by every snapshot round (brk_peek_interval), so a watch
+// lasts until the next one. brk_map_subs[m] = how many spots on map m are watched (0: an event there costs nothing).
+#define BRK_LIVE_BUILD 556
+#define BRK_SUB_MAX 4096
+struct brk_sub { int uid; short m, x, y; };
+static struct brk_sub brk_subs[BRK_SUB_MAX];
+static int brk_nsubs = 0;
+static unsigned short brk_map_subs[MAX_MAP_PER_SERVER];
+
+/// 0x7b02 <type>.B <dir>.B <gid>.L <x>.W <y>.W <toX>.W <toY>.W <speed>.W <aux>.L (22, BornRok 0.0.556+)
+/// A live event of a unit beyond a portal, between two 0x7b01 snapshots, to the BornRok players watching that spot:
+/// type 0 walks x,y -> toX,toY at speed; 1 stands on / is set on x,y; 2 gone (aux = the 0x80 type, 1 died);
+/// 3 swings or casts at aux (a gid) on toX,toY. Coordinates are its own map's.
+static void clif_brk_live(struct block_list* bl, int type, int x, int y, int tx, int ty, int aux)
+{
+	int i, r = battle_config.brk_peek_range;
+	unsigned char buf[22];
+	bool built = false;
+	if (!battle_config.brk_peek || bl == NULL || bl->m < 0 || bl->m >= MAX_MAP_PER_SERVER || !brk_map_subs[bl->m])
+		return;
+	for (i = 0; i < brk_nsubs; i++) {
+		struct brk_sub* s = &brk_subs[i];
+		struct map_session_data* sd;
+		if (s->m != bl->m || abs(bl->x - s->x) > r || abs(bl->y - s->y) > r)
+			continue;
+		if (!built) {
+			if (type != 2 && !clif_brk_peek_visible(bl))
+				return;
+			WBUFW(buf,0) = 0x7b02;
+			WBUFB(buf,2) = (unsigned char)type;
+			WBUFB(buf,3) = (unsigned char)unit_getdir(bl);
+			WBUFL(buf,4) = bl->id;
+			WBUFW(buf,8) = x;
+			WBUFW(buf,10) = y;
+			WBUFW(buf,12) = tx;
+			WBUFW(buf,14) = ty;
+			WBUFW(buf,16) = status_get_speed(bl);
+			WBUFL(buf,18) = aux;
+			built = true;
+		}
+		sd = map_id2sd(s->uid);
+		if (!sd || !sd->fd || sd->bornrok_build < BRK_LIVE_BUILD || session[sd->fd] == NULL || session[sd->fd]->eof
+			|| &sd->bl == bl)
+			continue;
+		WFIFOHEAD(sd->fd, 22);
+		memcpy(WFIFOP(sd->fd,0), buf, 22);
+		WFIFOSET(sd->fd, 22);
+	}
+}
+
+bool clif_brk_watch_get(int i, int* m, int* x, int* y)
+{
+	int k, n = 0;
+	for (k = 0; k < brk_nsubs; k++) {
+		int j;
+		for (j = 0; j < k; j++) // the same spot watched by several players: once
+			if (brk_subs[j].m == brk_subs[k].m && brk_subs[j].x == brk_subs[k].x && brk_subs[j].y == brk_subs[k].y)
+				break;
+		if (j < k)
+			continue;
+		if (n++ == i) {
+			*m = brk_subs[k].m, *x = brk_subs[k].x, *y = brk_subs[k].y;
+			return true;
+		}
+	}
+	return false;
+}
+
 static int clif_brk_peek_unit(struct block_list* bl, va_list ap)
 {
 	struct brk_peek_ctx* c = va_arg(ap, struct brk_peek_ctx*);
@@ -8653,17 +8750,11 @@ static int clif_brk_peek_unit(struct block_list* bl, va_list ap)
 	unsigned int option;
 	int nl, type, p;
 
-	if (c->count >= BRK_PEEK_MAX || bl->prev == NULL || status_isdead(bl))
+	if (c->count >= BRK_PEEK_MAX || !clif_brk_peek_visible(bl))
 		return 0;
 	vd = status_get_viewdata(bl);
-	if (!vd || vd->class_ == INVISIBLE_CLASS || vd->class_ == WARP_CLASS)
-		return 0;
-	if (bl->type == BL_NPC && (bl->subtype == WARP || ((TBL_NPC*)bl)->cloak))
-		return 0;
 	sc = status_get_sc(bl);
 	option = sc ? sc->option : 0;
-	if (option & (OPTION_HIDE|OPTION_CLOAK|OPTION_CHASEWALK|OPTION_INVISIBLE))
-		return 0;
 	switch (bl->type) {
 	case BL_PC:  type = 0; break;
 	case BL_NPC: type = 1; break;
@@ -8720,6 +8811,14 @@ static int clif_brk_peek_warp(struct block_list* bl, va_list ap)
 		if (sent[i] == m) return 0;
 	sent[(*nsent)++] = m;
 	x = nd->u.warp.x, y = nd->u.warp.y;
+	if (sd->bornrok_build >= BRK_LIVE_BUILD && brk_nsubs < BRK_SUB_MAX) { // [brk_peek B] watch it till the next round
+		brk_subs[brk_nsubs].uid = sd->bl.id;
+		brk_subs[brk_nsubs].m = (short)m;
+		brk_subs[brk_nsubs].x = (short)x;
+		brk_subs[brk_nsubs].y = (short)y;
+		brk_nsubs++;
+		brk_map_subs[m]++;
+	}
 	c.fd = sd->fd, c.len = 22, c.count = 0;
 	WFIFOHEAD(c.fd, BRK_PEEK_LEN);
 	WFIFOW(c.fd,0) = 0x7b01;
@@ -8745,6 +8844,8 @@ static int clif_brk_peek_pc(DBKey key, void* data, va_list ap)
 
 static int clif_brk_peek_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
+	brk_nsubs = 0; // [brk_peek B] this round's watches replace the last round's
+	memset(brk_map_subs, 0, sizeof(brk_map_subs));
 	if (battle_config.brk_peek)
 		map_foreachpc(clif_brk_peek_pc);
 	return 0;
