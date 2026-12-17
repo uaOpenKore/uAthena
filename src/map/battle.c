@@ -4322,7 +4322,7 @@ void battle_set_defaults()
 	battle_config.socket_async_recv = 0; // [rx] default off = recv and cutting on the game loop
 	battle_config.brk_peek = 1;
 	battle_config.brk_peek_interval = 500;
-	battle_config.brk_peek_portal_range = 10;
+	battle_config.brk_peek_portal_range = 15;
 	battle_config.brk_peek_range = 25;
 	battle_config.socket_async_recv_debug = 0; // [rx] 0 off, 1 anomalies, 2 per-fd trace
 	// [refine99] over-refine (+11..+99) defaults. refine_player_max=99 turns it on for players via
