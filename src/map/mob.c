@@ -2010,6 +2010,22 @@ void mob_damage(struct mob_data *md, struct block_list *src, int damage)
  * Signals death of mob.
  * type&1 -> no drops, type&2 -> no exp
  *------------------------------------------*/
+// [hdore] S. 17.12: a missed Oridecon / Elunium drop (a mob's or an MVP prize) rolls again for HD Oridecon /
+// HD Elunium at chance / hd_ore_drop_div (4), no lower than 0.01 %. No db slot is used.
+static int mob_hd_ore(int nameid)
+{
+	if (!battle_config.hd_ore_drop_div)
+		return 0;
+	if (nameid == 984) return 6240; // Oridecon -> HD Oridecon
+	if (nameid == 985) return 6241; // Elunium -> HD Elunium
+	return 0;
+}
+static int mob_hd_ore_rate(int rate)
+{
+	rate /= battle_config.hd_ore_drop_div;
+	return rate < 1 ? 1 : rate;
+}
+
 int mob_dead(struct mob_data *md, struct block_list *src, int type)
 {
 	struct status_data *status;
@@ -2239,7 +2255,7 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 	) {	//item drop
 		struct item_drop_list *dlist = ers_alloc(item_drop_list_ers, struct item_drop_list);
 		struct item_drop *ditem;
-		int drop_rate;
+		int drop_rate, nameid, base_rate, hd;
 		dlist->m = md->bl.m;
 		dlist->x = md->bl.x;
 		dlist->y = md->bl.y;
@@ -2281,10 +2297,20 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 				drop_rate = max(drop_rate, cap_value((int)(0.5+drop_rate*sd->sc.data[SC_ITEMBOOST].val1/100.),0,9000));
 
 			// attempt to drop the item
-			if (rnd() % 10000 >= drop_rate)
-				continue;
+			nameid = md->db->dropitem[i].nameid;
+			base_rate = md->db->dropitem[i].p;
+			if (rnd() % 10000 >= drop_rate) {
+				// [hdore] no Oridecon / Elunium: its HD one gets a roll of its own at a quarter of the chance
+				if ((hd = mob_hd_ore(nameid)) == 0)
+					continue;
+				drop_rate = mob_hd_ore_rate(drop_rate);
+				base_rate = mob_hd_ore_rate(base_rate);
+				if (rnd() % 10000 >= drop_rate)
+					continue;
+				nameid = hd;
+			}
 
-			ditem = mob_setdropitem(md->db->dropitem[i].nameid, 1);
+			ditem = mob_setdropitem(nameid, 1);
 
 			//A Rare Drop Global Announce by Lupus
 			if(drop_rate<=battle_config.rare_drop_announce) {
@@ -2298,7 +2324,7 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 			}
 			// Announce first, or else ditem will be freed. [Lance]
 			// By popular demand, use base drop rate for autoloot code. [Skotlex]
-			mob_item_drop(md, dlist, ditem, 0, md->db->dropitem[i].p);
+			mob_item_drop(md, dlist, ditem, 0, base_rate);
 		}
 
 		// Ore Discovery [Celest]
@@ -2395,6 +2421,7 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 		else
 		for(j=0;j<3;j++)
 		{
+			int prize;
 			i = rnd() % 3;
 
 			if(md->db->mvpitem[i].nameid <= 0)
@@ -2403,11 +2430,20 @@ int mob_dead(struct mob_data *md, struct block_list *src, int type)
 			temp = md->db->mvpitem[i].p;
 			if(temp <= 0 && !battle_config.drop_rate0item)
 				temp = 1;
-			if(temp <= rnd()%10000+1) //if ==0, then it doesn't drop
-				continue;
+			prize = md->db->mvpitem[i].nameid;
+			if(temp <= rnd()%10000+1) { //if ==0, then it doesn't drop
+				// [hdore] an MVP prize Oridecon / Elunium missed: its HD one at a quarter of the chance
+				int hd = mob_hd_ore(prize);
+				if (!hd)
+					continue;
+				temp = mob_hd_ore_rate(temp);
+				if (temp <= rnd()%10000+1)
+					continue;
+				prize = hd;
+			}
 
 			memset(&item,0,sizeof(item));
-			item.nameid=md->db->mvpitem[i].nameid;
+			item.nameid = prize;
 			item.identify= itemdb_isidentified(item.nameid);
 			clif_mvp_item(mvp_sd,item.nameid);
 			log_mvp[0] = item.nameid;
