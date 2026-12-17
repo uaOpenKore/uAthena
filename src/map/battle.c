@@ -1395,7 +1395,7 @@ static struct Damage battle_calc_weapon_attack(
 				if (nk&NK_SPLASHSPLIT){ // Divide ATK among targets
 					if(wflag>0)
 						wd.damage/= wflag;
-					else if(battle_config.error_log)
+					else if(battle_config.error_log && skill_num != AS_SPLASHER) // Splasher's own target takes 100% (flag 0 by design, skill.c)
 						ShowError("0 enemies targeted by %s, divide per 0 avoided!\n", skill_get_name(skill_num));
 				}
 
