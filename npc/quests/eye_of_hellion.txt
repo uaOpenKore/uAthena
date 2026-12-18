@@ -2137,13 +2137,14 @@ s_Insert:
 	end;
 
 s_NoTablet:
+	// S. 18.12: the world map marks the cave as the way into Geffen Dungeon 4 -> it lets everyone in
 	mes "^3151FFAmongst the wild bushes";
 	mes "and overgrown grass, you";
 	mes "see a large rock slab that";
-	mes "resembles a door. But it";
-	mes "seems it is sealed by a";
-	mes "strong force so you're";
-	mes "unable to open it.";
-	close;
+	mes "resembles a door. It slides";
+	mes "open as you come closer.";
+	close2;
+	warp "gef_dun03",140,119;
+	end;
 
 }
