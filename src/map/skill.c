@@ -7115,8 +7115,9 @@ struct skill_unit_group *skill_unitsetting (struct block_list *src, int skillid,
 			limit=1000;
 		val1=skilllv+2;
 		break;
-	case WZ_QUAGMIRE:	//The target changes to "all" if used in a gvg map. [Skotlex]
-	case AM_DEMONSTRATION:
+	// WZ_QUAGMIRE no longer turns to "all" on vs maps: enemies and monsters only, never the caster's own side
+	// (S. 19.12). Bio Cannibalize's Demonstration keeps the old rule.
+	case AM_DEMONSTRATION:	//The target changes to "all" if used in a gvg map. [Skotlex]
 		if (map_flag_vs(src->m) && battle_config.vs_traps_bctall
 			&& (src->type&battle_config.vs_traps_bctall))
 			target = BCT_ALL;
