@@ -1465,6 +1465,12 @@ void chrif_wait_final_saves(int timeout_ms)
 		if (poll(&pfd, 1, 100) > 0) {
 			session[char_fd]->func_recv(char_fd);
 			chrif_parse(char_fd); // 0x2b21 -> chrif_save_ack -> map_quit_ack frees the character
+			// Compact the read buffer as do_sockets does after every parse: without it the buffer only grows
+			// (the char-server also sends auth data for players re-selecting a character meanwhile), and once
+			// full, recv() asks for 0 bytes, gets 0 and that reads as "peer closed" -- the link fell ~30 s
+			// into the 19.12 03:01 shutdown with 1 of 271 final-save acks still unread.
+			if (session[char_fd] != NULL)
+				RFIFOFLUSH(char_fd);
 		}
 		left = 0;
 		map_foreachpc(chrif_count_finalsave_sub, &left);
