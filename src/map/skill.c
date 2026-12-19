@@ -7494,6 +7494,10 @@ int skill_unit_onplace (struct skill_unit *src, struct block_list *bl, t_tick ti
 		break;
 
 	case UNT_QUAGMIRE:
+		// The caster's own Quagmire never bogs the caster, also where it hits all (PvP/GvG, vs_traps_bctall):
+		// Punk Card / Ring of Resonance put it under the wearer's feet when hit (S. 19.12).
+		if (bl == ss)
+			break;
 		if(sc && sc->data[type].timer==-1)
 			sc_start4(bl,type,100,sg->skill_lv,sg->group_id,0,0,sg->limit);
 		break;
