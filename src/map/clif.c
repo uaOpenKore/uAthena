@@ -8117,6 +8117,23 @@ int clif_charnameack (int fd, struct block_list *bl)
 			}
 		}
 		break;
+	case BL_SKILL:	// a ground skill unit (trap, wall, Quagmire...) that hit the player: name it after its caster
+		{
+			struct skill_unit *su = (struct skill_unit *)bl;
+			struct block_list *src = (su->group) ? map_id2bl(su->group->src_id) : NULL;
+			const char *nm = NULL;
+			if (!src) return 0;
+			switch (src->type) {
+			case BL_PC:  nm = ((TBL_PC*)src)->status.name; break;
+			case BL_MOB: nm = ((TBL_MOB*)src)->name; break;
+			case BL_NPC: nm = ((TBL_NPC*)src)->name; break;
+			case BL_PET: nm = ((TBL_PET*)src)->pet.name; break;
+			case BL_HOM: nm = ((TBL_HOM*)src)->homunculus.name; break;
+			default: return 0;
+			}
+			memcpy(WBUFP(buf,6), nm, NAME_LENGTH);
+		}
+		break;
 	case BL_CHAT:	//FIXME: Clients DO request this... what should be done about it? The chat's title may not fit... [Skotlex]
 //		memcpy(WBUFP(buf,6), (struct chat*)->title, NAME_LENGTH);
 //		break;
