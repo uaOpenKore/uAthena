@@ -189,6 +189,8 @@ L_TreasSpawn:
 
 OnTreasureDied:
 	if ($treasure_arug_cas01 > 0) set $treasure_arug_cas01,$treasure_arug_cas01 - 1;
+	// the last one opened: as the old castles say it (S. 19.12)
+	if ($treasure_arug_cas01 <= 0) mapannounce "arug_cas01","All of the treasure boxes have been opened.  You must wait untill the next day for them to appear again.",0;
 	end;
 
 OnAgitInit2:	// the castle data is loaded (OnInit is too early for GetCastleData)
