@@ -6,7 +6,7 @@ Usage: python3 tools/gen_portals.py <uAthena root> <openkore portals.txt> <out p
 The plain warps are this server's own: every `warp` / `warp2` (and their `duplicate`s) in the NPC scripts the map-server
 loads (npc/scripts_main.conf and its imports, `delnpc` honoured). OpenKore's NPC-talk portals (lines with conversation
 steps: Kafra teleports, ship captains) are kept from its table when both maps exist here, as the server has no plain
-data for them; its plain warps are dropped (ours replace them)."""
+data for them; so are its plain ones with no warp of ours within 3 cells (scripts' OnTouch warps); the rest are ours."""
 import os, re, sys
 
 root, okp, out = sys.argv[1:4]
@@ -41,8 +41,8 @@ for line in read('conf/maps_athena.conf').splitlines():
     if m:
         maps.add(m.group(1).lower().removesuffix('.gat'))
 
-WARP = re.compile(r'^([\w@-]+),(\d+),(\d+)(?:,\d+)?\t(warp2?)\t([^\t]+)\t(\d+),(\d+),([\w@-]+),(\d+),(\d+)', re.M)
-DUP = re.compile(r'^([\w@-]+),(\d+),(\d+)(?:,\d+)?\tduplicate\(([^)]*)\)\t([^\t]+)\t(\d+),(\d+)\s*$', re.M)
+WARP = re.compile(r'^([\w@-]+),(\d+),(\d+)(?:,\d+)?\t+(warp2?)\t+([^\t]+)\t+(\d+),(\d+),([\w@-]+),(\d+),(\d+)', re.M)
+DUP = re.compile(r'^([\w@-]+),(\d+),(\d+)(?:,\d+)?\t+duplicate\(([^)]*)\)\t+([^\t]+)\t+(\d+),(\d+)\s*$', re.M)
 warps = {}       # name -> (dest, dx, dy)
 lines = set()
 dups = []
@@ -63,20 +63,31 @@ for sm, x, y, src, name, sx, sy in dups:
         lines.add((sm.lower(), int(x), int(y), dm.lower(), int(dx), int(dy)))
 lines = {l for l in lines if l[0] in maps and l[3] in maps}
 
-npc = []
+npc, kept = [], []
+near = {}
+for l in lines:
+    near.setdefault(l[0], []).append((l[1], l[2]))
 with open(okp, encoding='latin-1') as f:
     for raw in f:
         s = raw.rstrip('\n')
         p = s.split()
-        if len(p) <= 6 or s.startswith('#'):
-            continue  # plain warps: ours instead
-        if p[0].lower() in maps and p[3].lower() in maps:
+        if len(p) < 6 or s.startswith('#') or p[0].lower() not in maps or p[3].lower() not in maps:
+            continue
+        if len(p) > 6:
             npc.append(s)
+            continue
+        # a plain one with no warp of ours within 3 cells: a script's OnTouch warp (airships, castles, towers) the
+        # scan above cannot see -- kept; one by a warp of ours is replaced by ours
+        x, y = int(p[1]), int(p[2])
+        if not any(abs(x - a) <= 3 and abs(y - b) <= 3 for a, b in near.get(p[0].lower(), [])):
+            kept.append(s)
 
 with open(out, 'w', encoding='latin-1', newline='\n') as f:
     f.write('# portals.txt for this server: plain warps from its NPC scripts, NPC-talk portals from OpenKore\n')
     for l in sorted(lines):
         f.write('%s %d %d %s %d %d\n' % l)
+    for s in sorted(set(kept)):
+        f.write(s + '\n')
     for s in sorted(set(npc)):
         f.write(s + '\n')
-print(len(lines), 'warps,', len(npc), 'NPC portals kept from OpenKore,', len(maps), 'maps')
+print(len(lines), 'warps,', len(kept), 'other plain ones and', len(npc), 'NPC portals kept from OpenKore,', len(maps), 'maps')
