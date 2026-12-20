@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""OpenKore tables/portals.txt for this server (S. 2026-12-20: players' bots could not route to some maps).
+
+Usage: python3 tools/gen_portals.py <uAthena root> <openkore portals.txt> <out portals.txt>
+
+The plain warps are this server's own: every `warp` / `warp2` (and their `duplicate`s) in the NPC scripts the map-server
+loads (npc/scripts_main.conf and its imports, `delnpc` honoured). OpenKore's NPC-talk portals (lines with conversation
+steps: Kafra teleports, ship captains) are kept from its table when both maps exist here, as the server has no plain
+data for them; its plain warps are dropped (ours replace them)."""
+import os, re, sys
+
+root, okp, out = sys.argv[1:4]
+
+def read(p):
+    with open(os.path.join(root, p), 'rb') as f:
+        return f.read().decode('cp1251', errors='replace')
+
+loaded, seen = [], set()
+def conf(p):
+    if p in seen or not os.path.exists(os.path.join(root, p)):
+        return
+    seen.add(p)
+    for line in read(p).splitlines():
+        line = line.split('//')[0].strip()
+        m = re.match(r'(npc|import|delnpc)\s*:\s*(\S+)', line)
+        if not m:
+            continue
+        k, v = m.groups()
+        if k == 'import':
+            conf(v)
+        elif k == 'npc' and v not in loaded:
+            loaded.append(v)
+        elif k == 'delnpc' and v in loaded:
+            loaded.remove(v)
+conf('npc/scripts_main.conf')
+
+# maps the server knows
+maps = set()
+for line in read('conf/maps_athena.conf').splitlines():
+    m = re.match(r'\s*map\s*:\s*(\S+)', line)
+    if m:
+        maps.add(m.group(1).lower().removesuffix('.gat'))
+
+WARP = re.compile(r'^([\w@-]+),(\d+),(\d+)(?:,\d+)?\t(warp2?)\t([^\t]+)\t(\d+),(\d+),([\w@-]+),(\d+),(\d+)', re.M)
+DUP = re.compile(r'^([\w@-]+),(\d+),(\d+)(?:,\d+)?\tduplicate\(([^)]*)\)\t([^\t]+)\t(\d+),(\d+)\s*$', re.M)
+warps = {}       # name -> (dest, dx, dy)
+lines = set()
+dups = []
+for p in loaded:
+    if not os.path.exists(os.path.join(root, p)):
+        continue
+    t = read(p)
+    t = re.sub(r'/\*.*?\*/', '', t, flags=re.S)
+    t = re.sub(r'//[^\n]*', '', t)
+    for m in WARP.finditer(t):
+        sm, x, y, _, name, _, _, dm, dx, dy = m.groups()
+        warps[name.strip()] = (dm, dx, dy)
+        lines.add((sm.lower(), int(x), int(y), dm.lower(), int(dx), int(dy)))
+    dups += DUP.findall(t)
+for sm, x, y, src, name, sx, sy in dups:
+    if src.strip() in warps:
+        dm, dx, dy = warps[src.strip()]
+        lines.add((sm.lower(), int(x), int(y), dm.lower(), int(dx), int(dy)))
+lines = {l for l in lines if l[0] in maps and l[3] in maps}
+
+npc = []
+with open(okp, encoding='latin-1') as f:
+    for raw in f:
+        s = raw.rstrip('\n')
+        p = s.split()
+        if len(p) <= 6 or s.startswith('#'):
+            continue  # plain warps: ours instead
+        if p[0].lower() in maps and p[3].lower() in maps:
+            npc.append(s)
+
+with open(out, 'w', encoding='latin-1', newline='\n') as f:
+    f.write('# portals.txt for this server: plain warps from its NPC scripts, NPC-talk portals from OpenKore\n')
+    for l in sorted(lines):
+        f.write('%s %d %d %s %d %d\n' % l)
+    for s in sorted(set(npc)):
+        f.write(s + '\n')
+print(len(lines), 'warps,', len(npc), 'NPC portals kept from OpenKore,', len(maps), 'maps')
