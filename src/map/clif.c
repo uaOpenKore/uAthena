@@ -10941,6 +10941,23 @@ void clif_parse_NpcCloseClicked(int fd,struct map_session_data *sd)
 	npc_scriptcont(sd,RFIFOL(fd,2));
 }
 
+/// [clientinfo] 0x2ff <len>.W <text> (BornRok 0.0.773+, S. 2026-12-20): what the client runs on -- OS, build (x64 /
+/// arm64), GPU, its driver, the renderer -- once a map connection, into the log ("ver=..;os=..;arch=..;gpu=..").
+void clif_parse_BrkClientInfo(int fd, struct map_session_data *sd)
+{
+	char text[401];
+	int len = RFIFOW(fd,2) - 4, i, n = 0;
+	const char* src = (const char*)RFIFOP(fd,4);
+	if (len > 400)
+		len = 400;
+	for (i = 0; i < len && src[i]; i++)
+		if (src[i] >= 0x20 && src[i] < 0x7f) // printable ASCII only: it goes into the log as it is
+			text[n++] = src[i];
+	text[n] = '\0';
+	ShowInfo("[client] '"CL_WHITE"%s"CL_RESET"' (aid %d, cid %d) BornRok 0.0.%d: %s\n", sd->status.name,
+		sd->status.account_id, sd->status.char_id, (int)sd->bornrok_build, text);
+}
+
 /*==========================================
  * ACe
  *------------------------------------------*/
@@ -13046,6 +13063,7 @@ static int packetdb_readdb(void)
 		{clif_parse_NpcAmountInput,"npcamountinput"},
 		{clif_parse_NpcStringInput,"npcstringinput"},
 		{clif_parse_NpcCloseClicked,"npccloseclicked"},
+		{clif_parse_BrkClientInfo,"brkclientinfo"},
 		{clif_parse_ItemIdentify,"itemidentify"},
 		{clif_parse_SelectArrow,"selectarrow"},
 		{clif_parse_AutoSpell,"autospell"},

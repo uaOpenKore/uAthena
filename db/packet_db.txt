@@ -16,6 +16,9 @@ packet_ver: 5
 0x0066,6
 // [uaRO] Mercenary window dismiss (CZ_MER_COMMAND): enabled for the PV7 custom client.
 0x029f,5,mermenu,2
+// [clientinfo] BornRok -> uAthena: OS / build / GPU / driver / renderer for the log (S. 2026-12-20; unused by the
+// original clients, so every version knows it)
+0x02ff,-1,brkclientinfo,0
 0x0067,37
 0x0068,46
 0x0069,-1
