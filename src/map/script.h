@@ -61,6 +61,7 @@ struct script_state {
 		int tick,timer,charid;
 	} sleep;
 	int freeloop; // [rcmds] freeloop(1): the infinite-loop guard allows 100x the commands and jumps
+	int wait_next; // [dialog] stopped at 'next': a CZ_CLOSE_DIALOG now aborts the script (S. 2026-12-20)
 };
 
 enum script_parse_options {
@@ -70,6 +71,9 @@ enum script_parse_options {
 struct script_code* parse_script(const char* src,const char* file,int line,int options);
 void run_script_sub(struct script_code *rootscript,int pos,int rid,int oid, char* file, int lineno);
 void run_script(struct script_code*,int,int,int);
+struct map_session_data;
+// [dialog] CZ_CLOSE_DIALOG at a 'next' or an open menu / input: the script ends on its continuation (S. 2026-12-20)
+void script_dialog_cancel(struct map_session_data* sd, int npcid);
 void script_run_autobonus(const char *autobonus, int id, int pos);
 
 int set_var(struct map_session_data *sd, char *name, void *val);
