@@ -3073,6 +3073,7 @@ void script_dialog_cancel(struct map_session_data* sd, int npcid)
 	if (sd && sd->st && npcid == sd->npc_id && (sd->st->wait_next || sd->state.menu_or_input)) {
 		sd->state.menu_or_input = 0;
 		sd->st->state = END;
+		clif_cutin(sd, "", 255); // the script's own `cutin "",255` won't run now: its portrait would stay (S. 2026-12-20)
 	}
 }
 
