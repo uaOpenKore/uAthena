@@ -10934,6 +10934,10 @@ void clif_parse_NpcCloseClicked(int fd,struct map_session_data *sd)
 {
 	if (!sd->npc_id) //Avoid parsing anything when the script was done with. [Skotlex]
 		return;
+	// [dialog] the client's X / Esc mid-dialog (S. 2026-12-20: Esc in a dialog must cancel it): at a 'next' or an
+	// open menu / input the script ends here, as the menu's cancel does, instead of running on to the next page
+	// (or re-reading a stale menu choice / input). At a 'close' / 'close2' it carries on as before.
+	script_dialog_cancel(sd, RFIFOL(fd,2));
 	npc_scriptcont(sd,RFIFOL(fd,2));
 }
 

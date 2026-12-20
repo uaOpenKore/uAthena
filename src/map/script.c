@@ -3068,6 +3068,14 @@ int run_script_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 /*==========================================
  * XNvgsC
  *------------------------------------------*/
+void script_dialog_cancel(struct map_session_data* sd, int npcid)
+{
+	if (sd && sd->st && npcid == sd->npc_id && (sd->st->wait_next || sd->state.menu_or_input)) {
+		sd->state.menu_or_input = 0;
+		sd->st->state = END;
+	}
+}
+
 void run_script_main(struct script_state *st)
 {
 	int c;
@@ -3091,6 +3099,7 @@ void run_script_main(struct script_state *st)
 		sd->npc_id = st->oid;
 	}
 
+	st->wait_next = 0;
 	if(st->state == RERUNLINE) {
 		st->state = RUN;
 		run_func(st);
@@ -5051,6 +5060,7 @@ BUILDIN_FUNC(next)
 		return 1;
 
 	st->state = STOP;
+	st->wait_next = 1;
 	clif_scriptnext(sd, st->oid);
 	return 0;
 }
