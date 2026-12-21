@@ -5,9 +5,12 @@ Usage: python3 tools/gen_portals.py <uAthena root> <openkore portals.txt> <out p
 
 The plain warps are this server's own: every `warp` / `warp2` (and their `duplicate`s) in the NPC scripts the map-server
 loads (npc/scripts_main.conf and its imports, `delnpc` honoured). OpenKore's NPC-talk portals (lines with conversation
-steps: Kafra teleports, ship captains) are kept from its table when both maps exist here, as the server has no plain
+steps: ship captains, airship staff) are kept from its table when both maps exist here, as the server has no plain
 data for them; so are its plain ones with no warp of ours within 3 cells (scripts' OnTouch warps); the rest are ours."""
 import os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gen_kafra_portals import KAFRA_LINE, kafra_portals
 
 root, okp, out = sys.argv[1:4]
 
@@ -74,7 +77,8 @@ with open(okp, encoding='latin-1') as f:
         if len(p) < 6 or s.startswith('#') or p[0].lower() not in maps or p[3].lower() not in maps:
             continue
         if len(p) > 6:
-            npc.append(s)
+            if not KAFRA_LINE.match(s):  # OpenKore's Kafra rows: ours below instead
+                npc.append(s)
             continue
         # a plain one with no warp of ours within 3 cells: a script's OnTouch warp (airships, castles, towers) the
         # scan above cannot see -- kept; one by a warp of ours is replaced by ours
@@ -82,12 +86,20 @@ with open(okp, encoding='latin-1') as f:
         if not any(abs(x - a) <= 3 and abs(y - b) <= 3 for a, b in near.get(p[0].lower(), [])):
             kept.append(s)
 
+kaf, problems = kafra_portals(root)
+kaf = [k for k in kaf if k.split()[0] in maps and k.split()[3] in maps]
+for pr in problems:
+    print('kafra: ' + pr)
+
 with open(out, 'w', encoding='latin-1', newline='\n') as f:
-    f.write('# portals.txt for this server: plain warps from its NPC scripts, NPC-talk portals from OpenKore\n')
+    f.write('#format: <source coordinate><destination coordinate>[zenny cost][conversation sequence]\n')
     for l in sorted(lines):
         f.write('%s %d %d %s %d %d\n' % l)
     for s in sorted(set(kept)):
         f.write(s + '\n')
     for s in sorted(set(npc)):
         f.write(s + '\n')
-print(len(lines), 'warps,', len(kept), 'other plain ones and', len(npc), 'NPC portals kept from OpenKore,', len(maps), 'maps')
+    for s in sorted(set(kaf)):
+        f.write(s + '\n')
+print(len(lines), 'warps,', len(kept), 'other plain ones and', len(npc), 'NPC portals kept from OpenKore,', len(kaf),
+      'Kafra teleports of ours,', len(maps), 'maps')
