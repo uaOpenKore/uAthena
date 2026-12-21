@@ -1564,8 +1564,7 @@
 1367,Blazer@NPC_EMOTION,idle,197,1,2000,0,5000,yes,self,always,0,9,,,,,
 1367,Blazer@NPC_FIREATTACK,attack,186,3,500,500,5000,no,target,always,0,,,,,,
 1367,Blazer@WZ_SIGHTRASHER,attack,81,5,500,1000,5000,no,target,always,0,,,,,,6
-1368,Geographer@AL_HEAL,attack,28,9,10000,500,5000,yes,friend,friendhpltmaxrate,60,,,,,,
-1368,Geographer@AL_HEAL,idle,28,9,10000,500,5000,yes,friend,friendhpltmaxrate,60,,,,,,
+1368,Geographer@AL_HEAL,any,28,9,10000,500,15000,yes,friend,friendhpltmaxrate,60,,,,,,
 1368,Geographer@NPC_SLEEPATTACK,attack,182,5,500,0,5000,yes,randomtarget,always,0,,,,,,
 1369,Grand Peco@AS_SONICBLOW,attack,136,5,500,800,5000,no,target,always,0,,,,,,6
 1369,Grand Peco@NPC_FIREATTACK,attack,186,3,500,500,5000,no,target,always,0,,,,,,6
@@ -2660,7 +2659,7 @@
 1587,Kraben@NPC_CRITICALSLASH,attack,170,1,500,500,5000,no,target,always,0,,,,,,19
 1587,Kraben@NPC_STUNATTACK,attack,179,1,500,0,5000,no,target,always,0,,,,,,6
 1589,Mandragora@NPC_REVENGE,idle,333,1,10000,0,0,yes,target,masterattacked,,,,,,,
-1590,Geographer@AL_HEAL,idle,28,9,10000,500,5000,yes,friend,friendhpltmaxrate,90,,,,,,
+1590,Geographer@AL_HEAL,idle,28,9,10000,500,15000,yes,friend,friendhpltmaxrate,90,,,,,,
 1590,Geographer@NPC_REVENGE,idle,333,1,10000,0,0,yes,target,masterattacked,,,,,,,
 1609,Dancing Dragon@NPC_AGIUP,loot,350,1,10000,0,10000,yes,self,always,0,,,,,,18
 1609,Dancing Dragon@NPC_AGIUP,idle,350,1,0,0,10000,yes,self,always,0,,,,,,18
