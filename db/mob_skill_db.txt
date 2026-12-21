@@ -4586,8 +4586,7 @@
 1872,Hell Fly@NPC_MENTALBREAKER,attack,159,1,500,800,5000,no,target,always,0,,,,,,
 1872,Hell Fly@NPC_CRITICALWOUND,attack,673,4,500,0,10000,no,target,always,0,,,,,,
 1872,Hell Fly@NPC_WINDATTACK,attack,187,5,2000,0,5000,yes,target,always,0,,,,,,
-1872,Hell Fly@AL_HEAL,idle,28,5,10000,500,5000,yes,friend,friendhpltmaxrate,99,,,,,,3
-1872,Hell Fly@AL_HEAL,attack,28,5,10000,500,10000,yes,friend,friendhpltmaxrate,99,,,,,,3
+1872,Hell Fly@AL_HEAL,any,28,5,10000,500,180000,yes,friend,friendhpltmaxrate,99,,,,,,3
 1873,Beelzebub@NPC_METAMORPHOSIS,idle,193,1,10000,0,0,no,self,myhpltmaxrate,50,1874,,,,,21
 1873,Beelzebub@NPC_METAMORPHOSIS,walk,193,1,10000,0,0,no,self,myhpltmaxrate,50,1874,,,,,21
 1873,Beelzebub@NPC_METAMORPHOSIS,chase,193,1,10000,0,0,no,self,myhpltmaxrate,50,1874,,,,,21
