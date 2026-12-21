@@ -4597,7 +4597,7 @@
 1873,Beelzebub@NPC_CALLSLAVE,idle,352,1,10000,0,30000,no,self,always,0,,,,,,
 1873,Beelzebub@NPC_SUMMONSLAVE,attack,196,7,10000,0,20000,no,self,slavele,5,1872,,,,,
 1873,Beelzebub@NPC_SUMMONSLAVE,idle,196,7,10000,0,20000,no,self,slavele,5,1872,,,,,
-1873,Beelzebub@AL_PNEUMA,idle,25,1,10000,0,1000,yes,self,longrangeattacked,,,,,,,
+1873,Beelzebub@AL_PNEUMA,idle,25,1,10000,0,30000,yes,self,longrangeattacked,,,,,,,
 1873,Beelzebub@AL_INCAGI,chase,29,5,2000,0,240000,yes,self,always,0,,,,,,2
 1873,Beelzebub@NPC_WIDESLEEP,chase,668,5,10000,700,25000,no,self,always,0,,,,,,
 1873,Beelzebub@NPC_WIDESLEEP,attack,668,5,10000,700,25000,no,self,myhpltmaxrate,80,,,,,,
@@ -4619,7 +4619,7 @@
 1874,Beelzebub True@NPC_CALLSLAVE,idle,352,1,10000,0,30000,no,self,always,0,,,,,,
 1874,Beelzebub True@NPC_SUMMONSLAVE,attack,196,7,10000,0,20000,no,self,slavele,5,1872,,,,,
 1874,Beelzebub True@NPC_SUMMONSLAVE,idle,196,7,10000,0,20000,no,self,slavele,5,1872,,,,,
-1874,Beelzebub True@AL_PNEUMA,idle,25,1,10000,0,1000,no,self,longrangeattacked,,,,,,,
+1874,Beelzebub True@AL_PNEUMA,idle,25,1,10000,0,30000,no,self,longrangeattacked,,,,,,,
 1874,Beelzebub True@AL_INCAGI,chase,29,5,2000,0,240000,no,self,always,0,,,,,,2
 1874,Beelzebub True@NPC_MAGICMIRROR,attack,671,1,10000,0,30000,no,self,casttargeted,,,,,,,9
 1874,Beelzebub True@NPC_STONESKIN,attack,675,4,500,0,30000,no,self,myhpltmaxrate,20,,,,,,
