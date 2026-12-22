@@ -5510,6 +5510,13 @@ BUILDIN_FUNC(getarg)
 	else
 	{
 		ShowError("script:getarg: index (idx=%d) out of range (count=%d) and no default value found\n", idx, count);
+		script_reportsrc(st);  // which NPC / player: S. 22.12 got this line alone and nothing to find it by
+		{
+			struct map_session_data* esd = st->rid ? map_id2sd(st->rid) : NULL;
+			if( esd )
+				ShowDebug("Player: %s (cid %d) at %s (%d,%d)\n", esd->status.name, esd->status.char_id,
+				          esd->bl.m >= 0 ? map[esd->bl.m].name : "?", esd->bl.x, esd->bl.y);
+		}
 		st->state = END;
 		return 1;
 	}
