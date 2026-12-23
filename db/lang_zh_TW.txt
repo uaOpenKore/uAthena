@@ -18865,7 +18865,7 @@ it has to be on the Saturday Night.	必須在星期六晚上。
 or else it won't hold true	否則就不會應驗
 Furthermore, the proposal has to be answered	此外，求婚必須得到回應，
 prior to Sunday night after	而且要趕在之後的星期日晚上之前
-If you have a secret admirer...	如果你有暗戀的物件……
+If you have a secret admirer...	如果你有暗戀的對象……
 why not meet under that tree	何不在那棵樹下見面
 and propose?	並求婚呢？
 I bet something good will happen	我敢說會有好事發生
@@ -22964,7 +22964,7 @@ medicinal herbs, so it's good	藥草製成，所以對
 for your health as well	你的健康也有益處。
 Dragon Soup draws out the	龍湯能排出
 unnecessary heat created inside	體內多餘的熱氣，
-the body and circulates the blood.	並促進血液迴圈。
+the body and circulates the blood.	並促進血液循環。
 So it helps optimize the body'	所以能讓身體機能
 functions and promotes longevity.	達到最佳狀態，延年益壽。
 I've eaten Dragon Soup regularly	我從年輕時就
@@ -28065,7 +28065,7 @@ the realization of her dream,	夢境成真，
 she counseled with the gods.	便與眾神商議。
 To protect Baldur, the gods	為了保護 Baldur，眾神
 decided to extract an oath	決定要求立下誓言，
-to never harm Baldur from	永不傷害 Baldur，物件是
+to never harm Baldur from	永不傷害 Baldur，對象是
 every creature, object and	每一種生物、物品和
 natural force. All who were	自然之力。所有被
 asked agreed to make this oath.	詢問的都同意立下這個誓言。
@@ -28079,7 +28079,7 @@ in the universe had sworn	一切都已發誓
 not to harm Baldur, the gods	不會傷害 Baldur，
 made it their new pastime to	便養成了新的消遣：
 throw daggers and knives at	朝著他投擲匕首與刀子，
-the now nigh invincible god.	物件是如今幾近不死的神明。
+the now nigh invincible god.	對象是如今幾近不死的神明。
 However, Loki was determined	然而，Loki 決心
 to kill Baldur and, disguising	殺死 Baldur，於是喬裝
 himself, politely asked Freyja	打扮，客氣地問 Freyja
@@ -74891,7 +74891,7 @@ know much about Wolfchev's	對 Wolfchev 的私生活
 personal life. But then again,	所知不多。話說回來，
 it may be unethical to pry too	過度探究員工的
 much into our employee's lives.	生活或許也不太道德。
-Wolfchev's test subjects?	Wolfchev 的實驗物件？
+Wolfchev's test subjects?	Wolfchev 的實驗對象？
 Well, I know we have a policy	嗯，我知道我們有項規定，
 of using the most humane	要採用最人道的
 methods depending on the	方式，具體視
@@ -79456,7 +79456,7 @@ whooshing sounds and effects.	呼呼的聲響和特效。
 ^3355FFYou've found a small^000000	^3355FF你在地上發現了一本小^000000
 ^804000This small notebook^000000	^804000這本小筆記本^000000
 ^804000contains Burupu's detailed^000000	^804000裡有 Burupu 詳細的^000000
-^804000instructions for milking^000000	^804000擠奶說明，物件是^000000
+^804000instructions for milking^000000	^804000擠奶說明，對象是^000000
 ^804000Booboo the cow. Although^000000	^804000母牛 Booboo。雖然^000000
 [Table of Contents]	[目錄]
 Chapter 1: How to Milk Booboo	第 1 章：如何擠 Booboo 的奶
@@ -128018,7 +128018,7 @@ Withstander medicine	Withstander 藥
 to Allen who guzzles	交給了 Allen，他咕嘟咕嘟
 it down very quickly.^000000	幾口就喝光了。^000000
 Blood... circulating...	血液……在四肢裡……
-through limbs... Clarity...	迴圈起來了……頭腦……
+through limbs... Clarity...	循環起來了……頭腦……
 of thought... returning...	也……清醒了……
 Ah, wh-what a relief. It looks	啊，可、可算鬆了口氣。看來
 like I-I live to see another	我、我又能多活
@@ -128471,7 +128471,7 @@ Is that really true?	那是真的嗎？
 Let's open the door right now!	我們現在就把門開啟吧！
 And if he ignores you, tell him that ^4d4dffShay's special drink will be delivered^000000.	如果他不理你，就告訴他 ^4d4dffShay's special drink will be delivered^000000。
 All the buildings smell like fresh paint, and I hear the sound of hammering everywhere I go. This village is alive!	所有的建築都散發著新油漆的味道，不管走到哪裡都能聽到敲打聲。這個村子充滿了生氣！
-Last person to deliver ^006400Satay^000000 to is the ^0000FFBorobudur Temple Manager^000000 who is on ^8B4513Dewata Island^000000.	最後一個要送 ^006400Satay^000000 的物件，是 ^0000FFBorobudur 神殿管理人^000000，他在 ^8B4513Dewata Island^000000 上。
+Last person to deliver ^006400Satay^000000 to is the ^0000FFBorobudur Temple Manager^000000 who is on ^8B4513Dewata Island^000000.	最後一個要送 ^006400Satay^000000 的對象，是 ^0000FFBorobudur 神殿管理人^000000，他在 ^8B4513Dewata Island^000000 上。
 Our tribe is short on food supplies so we can't give out more of our ^006400Satay^000000, but there's a rumor that the restaurant owner in Dewata Island is making and selling their own ^006400Satay^000000.	我們部族的食物不夠了，所以沒法再分出更多的 ^006400Satay^000000，不過傳聞說 Dewata Island 上的餐館老闆在自己製作並售賣 ^006400Satay^000000。
 ^8B4513Dewata Island^000000 and ^8B4513Jaty tribe^000000.	^8B4513Dewata Island^000000 和 ^8B4513Jaty 部族^000000。
 ^8B4513Dewata Island^000000 has became a tourist attraction and we have lost touch with them.	^8B4513Dewata Island^000000 成了旅遊勝地，我們和他們也失去了聯絡。
