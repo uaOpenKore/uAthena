@@ -8183,6 +8183,15 @@ static void script_add_autobonus(const char *autobonus)
 	}
 }
 
+/// Skill argument of a script command: the number or the name ("AL_HEAL").
+/// script_getnum on a name gave 0, so skill / itemskill / getskilllv with a name did nothing.
+static int script_getskill(struct script_state* st, int n)
+{
+	struct script_data* data = script_getdata(st,n);
+	get_val(st, data);
+	return data_isstring(data) ? skill_name2id(conv_str(st, data)) : conv_num(st, data);
+}
+
 BUILDIN_FUNC(autobonus)
 {
 	unsigned int dur;
@@ -8357,7 +8366,7 @@ BUILDIN_FUNC(skill)
 	if( sd == NULL )
 		return 1;// no player attached, report source
 
-	id    = script_getnum(st,2);
+	id    = script_getskill(st,2);
 	level = script_getnum(st,3);
 	if( script_hasdata(st,4) )
 		flag = script_getnum(st,4);
@@ -8384,7 +8393,7 @@ BUILDIN_FUNC(addtoskill)
 	if( sd == NULL )
 		return 1;// no player attached, report source
 
-	id    = script_getnum(st,2);
+	id    = script_getskill(st,2);
 	level = script_getnum(st,3);
 	if( script_hasdata(st,4) )
 		flag = script_getnum(st,4);
@@ -8407,7 +8416,7 @@ BUILDIN_FUNC(guildskill)
 	if( sd == NULL )
 		return 1;// no player attached, report source
 
-	id    = script_getnum(st,2);
+	id    = script_getskill(st,2);
 	level = script_getnum(st,3);
 	for( i=0; i < level; i++ )
 		guild_skillup(sd, id);
@@ -8427,7 +8436,7 @@ BUILDIN_FUNC(getskilllv)
 	if( sd == NULL )
 		return 1;// no player attached, report source
 
-	id = script_getnum(st,2);
+	id = script_getskill(st,2);
 	script_pushint(st, pc_checkskill(sd,id));
 
 	return 0;
@@ -8443,7 +8452,7 @@ BUILDIN_FUNC(getgdskilllv)
 	struct guild* g;
 
 	guild_id = script_getnum(st,2);
-	skill_id = script_getnum(st,3);
+	skill_id = script_getskill(st,3);
 	g = guild_search(guild_id);
 	if( g == NULL )
 		script_pushint(st, -1);
@@ -8878,7 +8887,7 @@ BUILDIN_FUNC(itemskill)
 	int id,lv;
 	TBL_PC *sd=script_rid2sd(st);
 
-	id=script_getnum(st,2);
+	id=script_getskill(st,2);
 	lv=script_getnum(st,3);
 
 	if(!sd || sd->ud.skilltimer != -1)
@@ -12094,7 +12103,7 @@ BUILDIN_FUNC(skilleffect)
 {
 	TBL_PC *sd;
 
-	int skillid=script_getnum(st,2);
+	int skillid=script_getskill(st,2);
 	int skilllv=script_getnum(st,3);
 	sd=script_rid2sd(st);
 
@@ -12110,7 +12119,7 @@ BUILDIN_FUNC(npcskilleffect)
 {
 	struct block_list *bl= map_id2bl(st->oid);
 
-	int skillid=script_getnum(st,2);
+	int skillid=script_getskill(st,2);
 	int skilllv=script_getnum(st,3);
 	int x=script_getnum(st,4);
 	int y=script_getnum(st,5);
@@ -14179,7 +14188,7 @@ BUILDIN_FUNC(unitskilluseid)
 	struct block_list* bl;
 
 	unit_id  = script_getnum(st,2);
-	skill_id = script_getnum(st,3);
+	skill_id = script_getskill(st,3);
 	skill_lv = script_getnum(st,4);
 	target_id = ( script_hasdata(st,5) ? script_getnum(st,5) : unit_id );
 
@@ -14203,7 +14212,7 @@ BUILDIN_FUNC(unitskillusepos)
 	struct block_list* bl;
 
 	unit_id  = script_getnum(st,2);
-	skill_id = script_getnum(st,3);
+	skill_id = script_getskill(st,3);
 	skill_lv = script_getnum(st,4);
 	skill_x  = script_getnum(st,5);
 	skill_y  = script_getnum(st,6);

@@ -476,6 +476,7 @@ void initChangeTables(void)
 	StatusIconChangeTable[SC_INTRAVISION] = SI_INTRAVISION;
 	StatusIconChangeTable[SC_EXPBOOST] = SI_EXPBOOST;
 	StatusIconChangeTable[SC_ITEMBOOST] = SI_ITEMBOOST;
+	StatusIconChangeTable[SC_JEXPBOOST] = SI_EXPBOOST;
 	//This seems wrong as it sets the same icon to all skills that change your
 	//element, but alas, all of them are mob-target only with the exception of
 	//NPC_CHANGEUNDEAD, so this should be alright. [Skotlex]
@@ -518,6 +519,14 @@ void initChangeTables(void)
 	StatusChangeFlagTable[SC_INCATKRATE] |= SCB_BATK|SCB_WATK;
 	StatusChangeFlagTable[SC_INCMATKRATE] |= SCB_MATK;
 	StatusChangeFlagTable[SC_INCDEFRATE] |= SCB_DEF;
+	StatusChangeFlagTable[SC_INCMDEFRATE] |= SCB_MDEF;
+	StatusChangeFlagTable[SC_INCCRI] |= SCB_CRI;
+	StatusChangeFlagTable[SC_INCFLEE2] |= SCB_FLEE2;
+	StatusChangeFlagTable[SC_ITEMSCRIPT] |= SCB_PC;
+	StatusChangeFlagTable[SC_MANU_ATK] |= SCB_PC;
+	StatusChangeFlagTable[SC_MANU_DEF] |= SCB_PC;
+	StatusChangeFlagTable[SC_SPL_ATK] |= SCB_PC;
+	StatusChangeFlagTable[SC_SPL_DEF] |= SCB_PC;
 	StatusChangeFlagTable[SC_STRFOOD] |= SCB_STR;
 	StatusChangeFlagTable[SC_AGIFOOD] |= SCB_AGI;
 	StatusChangeFlagTable[SC_VITFOOD] |= SCB_VIT;
@@ -2105,6 +2114,24 @@ int status_calc_pc(struct map_session_data* sd,int first)
 					return 1;
 			}
 		}
+	}
+
+	if(sd->sc.count)
+	{	// Bonuses of consumables that last for a while
+		struct status_change_entry *sce = sd->sc.data;
+		struct item_data *scroll;
+		if(sce[SC_ITEMSCRIPT].timer != -1 && (scroll = itemdb_exists(sce[SC_ITEMSCRIPT].val1)) != NULL && scroll->script)
+		{	// Card scrolls: the script of the card in val1
+			current_equip_item_index = -1;
+			current_equip_card_id = 0;
+			run_script(scroll->script,0,sd->bl.id,0);
+			if (!calculating)
+				return 1;
+		}
+		if(sce[SC_MANU_ATK].timer != -1) pc_bonus2(sd,SP_ADDRACE2,RC2_MANUK,sce[SC_MANU_ATK].val1);
+		if(sce[SC_SPL_ATK].timer != -1)  pc_bonus2(sd,SP_ADDRACE2,RC2_SPLENDIDE,sce[SC_SPL_ATK].val1);
+		if(sce[SC_MANU_DEF].timer != -1) pc_bonus2(sd,SP_SUBRACE2,RC2_MANUK,sce[SC_MANU_DEF].val1);
+		if(sce[SC_SPL_DEF].timer != -1)  pc_bonus2(sd,SP_SUBRACE2,RC2_SPLENDIDE,sce[SC_SPL_DEF].val1);
 	}
 
 	if(sd->pd && battle_config.pet_status_support)
@@ -3707,6 +3734,8 @@ static signed short status_calc_critical(struct block_list *bl, struct status_ch
 		critical += sc->data[SC_FORTUNE].val2;
 	if (sc->data[SC_TRUESIGHT].timer!=-1)
 		critical += sc->data[SC_TRUESIGHT].val2;
+	if (sc->data[SC_INCCRI].timer!=-1)
+		critical += 10*sc->data[SC_INCCRI].val1;
 	if(sc->data[SC_CLOAKING].timer!=-1)
 		critical += critical;
 
@@ -3792,6 +3821,8 @@ static signed short status_calc_flee2(struct block_list *bl, struct status_chang
 
 	if(sc->data[SC_WHISTLE].timer!=-1)
 		flee2 += sc->data[SC_WHISTLE].val3*10;
+	if(sc->data[SC_INCFLEE2].timer!=-1)
+		flee2 += 10*sc->data[SC_INCFLEE2].val1;
 
 	return cap_value(flee2,10,SHRT_MAX);
 }
@@ -3890,6 +3921,8 @@ static signed char status_calc_mdef(struct block_list *bl, struct status_change 
 		return 90;
 	if(sc->data[SC_ARMORCHANGE].timer!=-1)
 		mdef += mdef * sc->data[SC_ARMORCHANGE].val3/100;
+	if(sc->data[SC_INCMDEFRATE].timer!=-1)
+		mdef += mdef * sc->data[SC_INCMDEFRATE].val1/100;
 	if(sc->data[SC_STONE].timer!=-1 && sc->opt1 == OPT1_STONE)
 		mdef += 25*mdef/100;
 	if(sc->data[SC_FREEZE].timer!=-1)
@@ -4821,6 +4854,9 @@ int status_get_sc_def(struct block_list *bl, int type, int rate, int tick, int f
 		if(sd && SC_COMMON_MIN<=type && type<=SC_COMMON_MAX
 			&& sd->reseff[type-SC_COMMON_MIN] > 0)
 			rate -= rate*sd->reseff[type-SC_COMMON_MIN]/10000;
+		if(sc && sc->count && SC_COMMON_MIN<=type && type<=SC_COMMON_MAX
+			&& sc->data[SC_COMMONSC_RESIST].timer != -1)
+			rate -= rate*sc->data[SC_COMMONSC_RESIST].val1/100;
 	}
 	if (!(rnd()%10000 < rate))
 		return 0;
@@ -5247,6 +5283,10 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			case SC_MATKPOTION:
 			case SC_ENCHANTARMS:
 			case SC_ARMOR_ELEMENT:
+			case SC_ARMOR_RESIST:
+			case SC_ITEMSCRIPT:	// another card scroll replaces the one in use
+			case SC_S_LIFEPOTION:
+			case SC_L_LIFEPOTION:
 				break;
 			case SC_GOSPEL:
 				 //Must not override a casting gospel char.
@@ -6123,6 +6163,27 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 		case SC_MERC_SPUP:
 			val2 = 5 * val1;
 			break;
+		case SC_S_LIFEPOTION:
+		case SC_L_LIFEPOTION:
+			if (val1 == 0) return 0;
+			if (val2 < 1) val2 = 1;
+			if ((val4 = tick/(val2*1000)) < 1)
+				val4 = 1; // heals left
+			tick = val2*1000;
+			break;
+		case SC_ARMOR_RESIST:
+		case SC_JEXPBOOST:
+		case SC_SPCOST_RATE:
+		case SC_COMMONSC_RESIST:
+		case SC_MANU_ATK:
+		case SC_MANU_DEF:
+		case SC_SPL_ATK:
+		case SC_SPL_DEF:
+		case SC_MANU_MATK:
+		case SC_SPL_MATK:
+		case SC_INCHEALRATE:
+		case SC_ITEMSCRIPT:
+		case SC_LIFEINSURANCE:
 		case SC_ARMOR_ELEMENT:
 			//Place here SCs that have no SCB_* data, no skill associated, no ICON
 			//associated, and yet are not wrong/unknown. [Skotlex]
@@ -6414,6 +6475,7 @@ int status_change_clear(struct block_list *bl,int type)
 		case SC_FOOD_INT_CASH:
 		case SC_FOOD_DEX_CASH:
 		case SC_FOOD_LUK_CASH:
+		case SC_JEXPBOOST:
 		case SC_HELLPOWER:	// [npcmorroc] rA NoRemoveOnDead: it is what blocks the revive
 			continue;
 		}
@@ -7071,6 +7133,17 @@ int status_change_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 		}
 		break;
 
+	case SC_S_LIFEPOTION:
+	case SC_L_LIFEPOTION:
+		if ((--sc->data[type].val4) >= 0) {
+			int heal = sc->data[type].val1 < 0 ? (int)((double)status->max_hp * -sc->data[type].val1 / 100) : sc->data[type].val1;
+			if (status->hp < status->max_hp)
+				status_heal(bl, heal, 0, 2);
+			sc->data[type].timer = add_timer(sc->data[type].val2*1000 + tick, status_change_timer, bl->id, data);
+			return 0;
+		}
+		break;
+
 	case SC_KNOWLEDGE:
 	if (sd) {
 		if(bl->m != sd->feel_map[0].m
@@ -7399,6 +7472,9 @@ int status_change_clear_buffs (struct block_list *bl, int type)
 			case SC_FOOD_INT_CASH:
 			case SC_FOOD_DEX_CASH:
 			case SC_FOOD_LUK_CASH:
+			case SC_JEXPBOOST:
+			case SC_LIFEINSURANCE:
+			case SC_ITEMSCRIPT:
 				continue;
 
 			//Debuffs that can be removed.

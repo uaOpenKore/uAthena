@@ -1,0 +1,187 @@
+// Boxes and scrolls that had no contents list (S. 23.12, contents from rAthena pre-renewal)
+//
+// Structure of Database:
+// GroupID,ItemID,Rate
+
+// MagicCardAlbum
+40,4047,1	//Ghostring Card
+40,4054,1	//Angeling Card
+40,4163,1	//Gryphon Card
+40,4169,1	//Dark Illusion Card
+40,4174,1	//Deviling Card
+40,4179,10	//Dragon Fly Card
+40,4183,10	//Vagabond Wolf Card
+40,4197,10	//Mastering Card
+40,4198,1	//Maya Purple Card
+40,4203,10	//Mutant Dragonoid Card
+40,4207,1	//Mysteltainn Card
+40,4211,1	//Vocal Card
+40,4237,5	//Owl Duke Card
+40,4238,5	//Owl Baron Card
+40,4241,1	//Arc Angeling Card
+40,4250,1	//Executioner Card
+40,4254,1	//Ogretooth Card
+40,4266,10	//Eclipse Card
+40,4284,10	//Chepet Card
+40,4285,10	//Choco Card
+40,4290,5	//Cat O' Nine Tails Card
+40,4291,10	//Kobold Leader Card
+40,4300,10	//Chimera Card
+40,4306,10	//Toad Card
+40,4320,1	//Bloody Knight Card
+40,4336,1	//Ungoliant Card
+40,4354,1	//Gemini-S58 Card
+40,4384,1	//Hydrolancer Card
+40,4395,3	//Maero of Thanatos Card
+40,4396,3	//Odium of Thanatos Card
+40,4397,3	//Despero of Thanatos Card
+
+// Tresure_Box_WoE
+41,603,6	//Old Blue Box
+41,658,6	//Union of Tribe
+41,678,3	//Poison Bottle
+41,732,9	//3carat Diamond
+41,12010,24	//Wind Arrow Quiver
+41,12011,25	//Stone Arrow Quiver
+41,12012,26	//Crystal Arrow Quiver
+41,12105,12	//Taming Gift Set
+41,12107,2	//Wrapped Mask
+41,12108,9	//Scroll Package
+41,12110,9	//First Aid Kit
+41,12111,36	//Bundle of Food
+41,12130,48	//Cookie Bag
+41,12149,27	//Cartridge
+41,12150,27	//Blood Cartridge
+41,12151,27	//Silver Cartridge
+41,12183,7	//Holy Arrow Quiver
+41,12194,6	//Hometown Gift
+41,12260,22	//Cool Summer Outfit
+41,12702,8	//Old Navy Box
+
+// Masquerade_2
+42,5211,1	//Dress Hat
+42,5213,13	//Sheila Hairnet
+42,5289,10	//Vanilmirth Hat
+42,5304,10	//Cap Of Blindness
+
+// Cherish_Box
+43,5454,1	//Puppy Hat
+43,5455,4	//Decorative Geographer
+43,5456,5	//Summer Hat
+
+// Cherish_Box_Ori
+44,2712,3	//Ragnarok Limited Edition
+44,5212,2	//Satellite Hairband
+44,5256,1	//Valkyrie Feather Band
+44,5305,2	//Pirate Dagger
+44,5332,2	//Loki Mask
+
+// Xmas_Gift
+45,559,18	//Hand-made Chocolate
+45,560,18	//Handmade White Chocolate
+45,573,18	//Chocolate Drink
+45,603,24	//Old Blue Box
+45,644,66	//Gift Box
+45,732,12	//3carat Diamond
+45,5136,12	//Antonio's Santa Hat
+45,12016,12	//Speed Potion
+45,12017,12	//Slow Potion
+45,12105,6	//Taming Gift Set
+45,12107,6	//Wrapped Mask
+45,12108,12	//Scroll Package
+45,12110,12	//First Aid Kit
+45,12130,12	//Cookie Bag
+45,12132,6	//Santa's Bag
+45,12354,24	//Buche De Noel
+45,12702,36	//Old Navy Box
+45,14546,6	//I Love You Firecracker
+45,14550,6	//Xmas Firecracker
+
+// Louise_Costume_Box
+46,12132,18	//Santa's Bag
+46,12260,2	//Cool Summer Outfit
+
+// Easter_Scroll
+47,636,110	//No Recipient
+47,637,110	//Old Broom
+47,638,110	//Silver Knife of Chastity
+47,639,110	//Armlet of Obedience
+47,640,110	//Shining Stone
+47,641,110	//Contract in Shadow
+47,642,110	//Book of the Devil
+47,643,205	//Pet Incubator
+47,659,110	//Her Heart
+47,2264,1	//Munak Hat
+47,2274,1	//Ghost Bandana
+47,5046,1	//Bongun Hat
+47,5167,1	//Munak Hat
+47,5168,1	//Bongun Hat
+
+// Pierre_Treasurebox
+48,603,11	//Old Blue Box
+48,604,3	//Dead Branch
+48,617,5	//Old Purple Box
+48,644,3	//Gift Box
+48,975,3	//Scarlet Dyestuffs
+48,976,3	//Lemon Dyestuffs
+48,978,3	//Cobaltblue Dyestuffs
+48,979,3	//Darkgreen Dyestuffs
+48,980,3	//Orange Dyestuffs
+48,981,3	//Violet Dyestuffs
+48,982,3	//White Dyestuffs
+48,983,3	//Black Dyestuffs
+48,7289,3	//Peridot
+48,7290,3	//Phlogopite
+48,7291,3	//Agate
+48,7292,3	//Muscovite
+48,7293,3	//Rose Quartz
+48,7294,3	//Turquoise
+48,7295,3	//Citrin
+48,7296,3	//Pyroxene
+48,7297,3	//Biotite
+48,12018,3	//Firecracker
+48,12075,3	//Steamed Tongue
+48,12085,3	//Immortal Stew
+48,12090,3	//Steamed Desert Scorpions
+48,12095,3	//Hwergelmir's Tonic
+48,12100,3	//Cooked Nine Tail's Tails
+48,12103,1	//Bloody Branch
+
+// RedBox
+49,5099,1	//Neko Mimi
+49,5137,11	//Alice Doll
+49,5138,11	//Magic Eyes
+49,5139,11	//Hibiscus
+49,5140,11	//Charming Ribbon
+49,5142,11	//Crescent Helm
+49,5143,12	//Kabuki Mask
+49,5152,1	//Chinese Crown
+49,5181,11	//Helm of Darkness
+49,5182,1	//Puppy Hat
+49,5183,11	//Bird Nest Hat
+49,5185,11	//Laurel Wreath
+49,5186,11	//Geographer Band
+49,5187,10	//Twin Ribbon
+
+// GreenBox
+50,573,100	//Chocolate Drink
+50,607,99	//Yggdrasil Berry
+50,608,100	//Yggdrasil Seed
+50,5182,1	//Puppy Hat
+50,12018,100	//Firecracker
+50,12075,100	//Steamed Tongue
+50,12080,100	//Dragon Breath Cocktail
+50,12085,100	//Immortal Stew
+50,12090,100	//Steamed Desert Scorpions
+50,12095,100	//Hwergelmir's Tonic
+50,12100,100	//Cooked Nine Tail's Tails
+
+// HomeTownGift
+51,663,1	//Korean Rice Cake
+51,12122,1	//Sesame Pastry
+51,12123,1	//Honey Pastry
+51,12124,1	//Rainbow Cake
+51,12195,1	//Plain Rice Cake
+51,12196,1	//Hearty Rice Cake
+51,12197,1	//Salty Rice Cake
+51,12198,1	//Lucky Rice Cake

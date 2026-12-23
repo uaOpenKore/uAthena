@@ -263,6 +263,15 @@ static int battle_attr_fix_ratio(struct block_list *src, struct block_list *targ
 			if (tsc->data[SC_ARMOR_ELEMENT].val3 == atk_elem)
 				ratio -= tsc->data[SC_ARMOR_ELEMENT].val4;
 		}
+		if(tsc->data[SC_ARMOR_RESIST].timer!=-1)
+		{	// Undead Elemental Scroll: water, earth, fire, wind
+			switch (atk_elem) {
+			case ELE_WATER: ratio -= tsc->data[SC_ARMOR_RESIST].val1; break;
+			case ELE_EARTH: ratio -= tsc->data[SC_ARMOR_RESIST].val2; break;
+			case ELE_FIRE:  ratio -= tsc->data[SC_ARMOR_RESIST].val3; break;
+			case ELE_WIND:  ratio -= tsc->data[SC_ARMOR_RESIST].val4; break;
+			}
+		}
 		if(tsc->data[SC_SPIDERWEB].timer!=-1 && atk_elem == ELE_FIRE)
 		{	// [Celest]
 			damage <<= 1;
@@ -2566,6 +2575,13 @@ struct Damage battle_calc_magic_attack(
 			cardfix=cardfix*(100+sd->magic_addrace[is_boss(target)?RC_BOSS:RC_NONBOSS])/100;
 			if (s_ele >= 0 && s_ele < ELE_MAX)	// bonus2 bMagicAtkEle: by the skill's own element
 				cardfix=cardfix*(100+sd->magic_atk_ele[s_ele])/100;
+			if (sd->sc.count) {
+				int race2 = status_get_race2(target);
+				if (race2 == RC2_MANUK && sd->sc.data[SC_MANU_MATK].timer != -1)
+					cardfix=cardfix*(100+sd->sc.data[SC_MANU_MATK].val1)/100;
+				if (race2 == RC2_SPLENDIDE && sd->sc.data[SC_SPL_MATK].timer != -1)
+					cardfix=cardfix*(100+sd->sc.data[SC_SPL_MATK].val1)/100;
+			}
 			for(i=0;i<sd->add_mdmg_count;i++) {
 				if(sd->add_mdmg[i].class_ == t_class) {
 					cardfix=cardfix*(100+sd->add_mdmg[i].rate)/100;

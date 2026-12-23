@@ -902,6 +902,8 @@ int skill_calc_heal (struct block_list *src, struct block_list *target, int skil
 		heal += heal * skill / 100;
 
 	sc = status_get_sc(target);
+	if (sc && sc->count && sc->data[SC_INCHEALRATE].timer!=-1)
+		heal += heal * sc->data[SC_INCHEALRATE].val1/100;
 	if (sc && sc->count && sc->data[SC_CRITICALWOUND].timer!=-1)
 		heal -= heal * sc->data[SC_CRITICALWOUND].val2/100;
 	return heal;
@@ -8622,6 +8624,8 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 
 	if(sd->dsprate!=100)
 		sp=sp*sd->dsprate/100;
+	if(sd->sc.count && sd->sc.data[SC_SPCOST_RATE].timer != -1)
+		sp -= sp*sd->sc.data[SC_SPCOST_RATE].val1/100;
 	{	// bonus2 bSkillUseSP: flat SP cost cut for one skill
 		int i;
 		for (i = 0; i < ARRAYLENGTH(sd->skillusesp) && sd->skillusesp[i].id; i++)

@@ -300,6 +300,26 @@ enum {
 
 	SC_HELLPOWER,	// [npcmorroc] NPC_HELLPOWER / NPC_WIDEHELLDIGNITY: no resurrection while it lasts
 
+	// Consumables whose scripts named states this server did not have (S. 23.12). Numbers are in const.txt.
+	SC_ARMOR_RESIST,	//272 - val1..4: % less damage from water/earth/fire/wind
+	SC_INCMDEFRATE,	//273 - MDEF +val1%
+	SC_JEXPBOOST,	//274 - job exp +val1%
+	SC_SPCOST_RATE,	//275 - skills cost val1% less SP
+	SC_COMMONSC_RESIST,	//276 - val1% less chance of the common ailments
+	SC_MANU_ATK,	//277 - physical damage to Manuk monsters +val1%
+	SC_MANU_DEF,	//278 - damage from Manuk monsters -val1%
+	SC_SPL_ATK,	//279 - the same for Splendide
+	SC_SPL_DEF,	//280
+	SC_MANU_MATK,	//281 - magic damage to Manuk monsters +val1%
+	SC_SPL_MATK,	//282
+	SC_S_LIFEPOTION,	//283 - val1<0: heal -val1% of max HP every val2 seconds
+	SC_L_LIFEPOTION,	//284
+	SC_INCHEALRATE,	//285 - HP from items and Heal +val1%
+	SC_ITEMSCRIPT,	//286 - bonuses of item val1 (card scrolls)
+	SC_LIFEINSURANCE,	//287 - no exp loss on the next death
+	SC_INCCRI,	//288 - critical +val1
+	SC_INCFLEE2,	//289 - perfect dodge +val1
+
 	SC_MAX, //Automatically updated max, used in for's to check we are within bounds.
 };
 int SkillStatusChangeTable(int skill);

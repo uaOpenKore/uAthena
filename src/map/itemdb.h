@@ -30,7 +30,7 @@ enum item_types {
 //The only item group required by the code to be known. See const.txt for the full list.
 #define IG_FINDINGORE 6
 //The max. item group count (increase this when needed).
-#define MAX_ITEMGROUP 40
+#define MAX_ITEMGROUP 60
 
 #define CARD0_FORGE 0x00FF
 #define CARD0_CREATE 0x00FE
