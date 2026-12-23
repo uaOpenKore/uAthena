@@ -37578,7 +37578,7 @@ Do you know the	Conosci il
 - As she released the grip of a sword, -	- Lasciata la presa della spada, -
 - she hit you with might by the nape of your neck. -	- ti colpì con forza alla nuca. -
 - She whispered to your ears.-	- Ti sussurrò all'orecchio.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham non accumulava mai oggetti di raffinamento.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	Benvenuto alla locanda.
 Wha...what are you! How the hell did you come in here!	Ch...che cosa sei! Come diavolo sei entrato qui!
 Get away, get away from me!	Vattene, stammi lontano!
@@ -45566,10 +45566,10 @@ the Rekenber Corporation.^000000	Rekenber Corporation.^000000
 are written at the	sono scritte
 bottom of the vase.^000000	le seguenti parole.^000000
 [Vase Message]	[Messaggio del vaso]
-''The rabbit often	''Il coniglio spesso
-observes the door	osserva la porta
-The night eats the	La notte divora
-pickled orange.''	l'arancia sott'aceto.''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FFHai trovato una scatola con
 a button for each letter	un pulsante per ogni lettera
 of the alphabet on top of it.^000000	dell'alfabeto sopra di essa.^000000

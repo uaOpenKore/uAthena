@@ -27852,7 +27852,7 @@ Do you know the	你知道
 - As she released the grip of a sword, -	- 當她鬆開劍柄時， -
 - she hit you with might by the nape of your neck. -	- 她用力擊中了你的後頸。 -
 - She whispered to your ears.-	- 她在你耳邊輕聲低語。-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham 從不囤積精煉道具。^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	歡迎光臨旅店。
 Wha...what are you! How the hell did you come in here!	你……你是什麼東西！你到底是怎麼進來這裡的！
 Get away, get away from me!	走開，離我遠一點！
@@ -35493,10 +35493,10 @@ the Rekenber Corporation.^000000	特別製造的。^000000
 are written at the	寫著
 bottom of the vase.^000000	以下的字句。^000000
 [Vase Message]	[花瓶訊息]
-''The rabbit often	「兔子常常
-observes the door	注視著門
-The night eats the	夜晚吃掉了
-pickled orange.''	醃橘子。」
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FF你發現一個箱子，
 a button for each letter	箱子上方有字母表
 of the alphabet on top of it.^000000	每個字母各一個按鈕。^000000

@@ -15872,10 +15872,10 @@ the Rekenber Corporation.^000000	la Rekenber Corporation.^000000
 are written at the	sont écrits au
 bottom of the vase.^000000	fond du vase.^000000
 [Vase Message]	[Message du vase]
-''The rabbit often	''Le lapin observe
-observes the door	souvent la porte
-The night eats the	La nuit mange
-pickled orange.''	l'orange marinée.''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FFVous avez trouvé une boîte avec
 a button for each letter	un bouton pour chaque lettre
 of the alphabet on top of it.^000000	de l'alphabet sur le dessus.^000000
@@ -18018,7 +18018,7 @@ However! I am not in the mood for guiding you to him today!	Cependant ! Je ne su
 - she hit you with might by the nape of your neck. -	- elle vous frappe avec force à la nuque. -
 Okay, I think it's the time to give out a hint to the old dog. But, you got only one chance to listen to me.	Bon, je crois qu'il est temps de donner un indice au vieux roublard. Mais vous n'avez qu'une chance de m'écouter.
 - She whispered to your ears.-	- Elle vous chuchote à l'oreille.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham n'a jamais amassé d'objets d'amélioration.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Bah...since you are here, that means you know why he has hid himself in here.	Bah... puisque vous êtes là, c'est que vous savez pourquoi il s'est caché ici.
 I cannot trust you as I saw you lying.	Je ne peux pas vous faire confiance, je vous ai vu mentir.
 It's the time to go to bed!	Il est temps d'aller au lit !

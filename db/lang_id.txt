@@ -37913,7 +37913,7 @@ Do you know the	Apa kamu tahu
 - As she released the grip of a sword, -	- Saat melepaskan genggaman pedangnya, -
 - she hit you with might by the nape of your neck. -	- dia menghantam tengkukmu dengan kuat. -
 - She whispered to your ears.-	- Dia berbisik di telingamu.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham tidak pernah menimbun item upgrade.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	Selamat datang di penginapan.
 Wha...what are you! How the hell did you come in here!	A...apa kamu! Bagaimana kamu bisa masuk ke sini!
 Get away, get away from me!	Pergi, menjauh dariku!
@@ -45889,9 +45889,9 @@ this vase, even by	vas ini, bahkan dengan
 striking it with all your	memukulnya sekuat tenaga.
 might. It must have been	Pasti vas ini dibuat khusus
 [Vase Message]	''Kelinci sering
-''The rabbit often	mengawasi pintu
-observes the door	Malam memakan
-The night eats the	jeruk asinan.''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
 password, the nearby door	mengeluarkan bunyi denting
 emits a pleasant chiming	yang merdu, dan kotak itu
 found the Toy key^000000	menemukan Toy key^000000
@@ -128006,7 +128006,7 @@ the Rekenber Corporation.^000000	Rekenber Corporation.^000000
 ^3355FFThe following words	^3355FFKata-kata berikut
 are written at the	tertulis di
 bottom of the vase.^000000	dasar vas.^000000
-pickled orange.''	jeruk acar.''
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FFKamu menemukan sebuah kotak dengan
 a button for each letter	tombol untuk setiap huruf
 of the alphabet on top of it.^000000	alfabet di atasnya.^000000

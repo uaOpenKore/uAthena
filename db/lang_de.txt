@@ -15717,10 +15717,10 @@ the Rekenber Corporation.^000000	Rekenber Corporation gefertigt worden sein.^000
 are written at the	stehen am
 bottom of the vase.^000000	Boden der Vase.^000000
 [Vase Message]	[Vasenbotschaft]
-''The rabbit often	„Der Hase beobachtet
-observes the door	oft die Tür.
-The night eats the	Die Nacht frisst die
-pickled orange.''	eingelegte Orange.“
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FFDu hast eine Kiste gefunden, auf
 a button for each letter	der oben ein Knopf für jeden
 of the alphabet on top of it.^000000	Buchstaben des Alphabets ist.^000000
@@ -17868,7 +17868,7 @@ However! I am not in the mood for guiding you to him today!	Aber! Heute habe ich
 - she hit you with might by the nape of your neck. -	- schlug sie dir mit Wucht ins Genick. -
 Okay, I think it's the time to give out a hint to the old dog. But, you got only one chance to listen to me.	Okay, ich denke, es ist Zeit, dem alten Hund einen Hinweis zu geben. Aber du hast nur eine Chance, mir zuzuhören.
 - She whispered to your ears.-	- Sie flüstert dir ins Ohr.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham hat nie Upgrade-Gegenstände gehortet.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Bah...since you are here, that means you know why he has hid himself in here.	Bah ... wenn du hier bist, heißt das, du weißt, warum er sich hier versteckt hat.
 I cannot trust you as I saw you lying.	Ich kann dir nicht trauen, ich habe gesehen, dass du lügst.
 It's the time to go to bed!	Zeit fürs Bett!
