@@ -4603,7 +4603,7 @@
 //1873,Beelzebub@NPC_VAMPIRE_GIFT,attack,679,10,10000,0,30000,no,self,myhpltmaxrate,65,,,,,,6
 1873,Beelzebub@NPC_PULSESTRIKE,attack,661,5,10000,0,15000,no,self,myhpltmaxrate,60,,,,,,
 1873,Beelzebub@NPC_EVILLAND,attack,670,10,2000,1000,30000,no,self,myhpltmaxrate,90,,,,,,
-1873,Beelzebub@NPC_EXPULSION,attack,674,1,1000,1000,10000,no,self,myhpltmaxrate,99,,,,,,
+1873,Beelzebub@NPC_EXPULSION,attack,674,1,100,1000,30000,no,target,always,0,,,,,,
 1873,Beelzebub@NPC_CRITICALWOUND,attack,673,3,2000,0,10000,no,target,always,0,,,,,,
 1873,Beelzebub@LK_SPIRALPIERCE,chase,397,5,2000,0,5000,no,target,always,,,,,,,
 1873,Beelzebub@LK_SPIRALPIERCE,attack,397,5,2000,0,5000,no,target,always,,,,,,,
@@ -4630,7 +4630,7 @@
 //1874,Beelzebub True@NPC_VAMPIRE_GIFT,attack,679,10,10000,0,30000,no,self,myhpltmaxrate,50,,,,,,6
 1874,Beelzebub True@NPC_PULSESTRIKE,attack,661,5,10000,0,15000,no,self,always,,,,,,,
 1874,Beelzebub True@NPC_EVILLAND,attack,670,10,2000,1000,30000,no,self,myhpltmaxrate,90,,,,,,
-1874,Beelzebub True@NPC_EXPULSION,attack,674,1,1000,1000,10000,no,self,myhpltmaxrate,99,,,,,,
+1874,Beelzebub True@NPC_EXPULSION,attack,674,1,50,1000,30000,no,target,always,0,,,,,,
 1874,Beelzebub True@NPC_CRITICALWOUND,attack,673,3,2000,0,10000,no,target,always,0,,,,,,
 1874,Beelzebub True@NPC_ACIDBREATH,chase,657,10,2000,500,5000,no,target,myhpltmaxrate,70,,,,,,
 1874,Beelzebub True@NPC_ACIDBREATH,attack,657,10,2000,500,5000,no,target,myhpltmaxrate,70,,,,,,
