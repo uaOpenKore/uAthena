@@ -1343,6 +1343,11 @@ int chrif_load_scdata(int fd)
 		ShowError("chrif_load_scdata: Receiving data for account %d, char id does not matches (%d != %d)!\n", aid, sd->status.char_id, cid);
 		return -1;
 	}
+	// The character left while its sc_data was on the way (the last login before a shutdown): it is saved and only waits
+	// for the save ack, so status_calc_pc here would allocate its autobonus scripts again and nothing would free them
+	// (map-server_sql.leaks 23.12 03:01, pc.c:2099-2100).
+	if (sd->state.waitingdisconnect || sd->state.finalsave)
+		return 0;
 	count = RFIFOW(fd,12); //sc_count
 	for (i = 0; i < count; i++)
 	{
