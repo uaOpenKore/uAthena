@@ -65749,7 +65749,7 @@ Not like I'd care, but if you	Не то чтобы мне было не всё равно, но если вы
 do happen to see Maku,	вдруг увидите Маку,
 deliver this little message	передайте ему это маленькое сообщение
 for me, sentence by sentence.	от меня, предложение за предложением.
-^FF0000Hopeless bastard!	^FF0000Безнадёжный подонок!
+^FF0000Hopeless bastard!	^FF0000Hopeless bastard!
 ^FF0000You're still a stubborn jerk!	^FF0000You're still a stubborn jerk!
 ^FF0000You owe me at least 3 lunches!	^FF0000You owe me at least 3 lunches!
 ^FF0000Not to mention an apology!	^FF0000Not to mention an apology!
@@ -81109,7 +81109,7 @@ this weird document labeled	этот странный документ с надписью
 to use it at all, though.	хоть как-то его использовать.
 ^3355FFThe torn document	^3355FFПорванный документ
 Why are you hiding here?	Почему ты здесь прячешься?
-''^FF0000Treasure]^000000.''	''^FF0000Клад]^000000.''
+''^FF0000Treasure]^000000.''	''^FF0000Treasure]^000000.''
 Good luck finding that	Удачи найти тот
 Aren't you going to	Разве ты не собираешься
 dig up that treasure?	выкопать тот клад?
