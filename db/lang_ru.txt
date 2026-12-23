@@ -80538,7 +80538,7 @@ Do you know the	Ты знаешь
 - As she released the grip of a sword, -	- Отпустив рукоять меча, -
 - she hit you with might by the nape of your neck. -	- она изо всех сил ударила тебя по затылку. -
 - She whispered to your ears.-	- Она прошептала тебе на ухо.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFАрагам никогда не копил предметы для улучшения.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	Добро пожаловать в гостиницу.
 Wha...what are you! How the hell did you come in here!	Ч...что ты такое! Как ты, чёрт возьми, сюда попал!
 Get away, get away from me!	Прочь, прочь от меня!

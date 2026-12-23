@@ -37137,7 +37137,7 @@ Do you know the	あなたは知っていますか、
 - As she released the grip of a sword, -	- 彼女は剣の柄から手を放すと、 -
 - she hit you with might by the nape of your neck. -	- あなたのうなじに強烈な一撃を叩き込んだ。 -
 - She whispered to your ears.-	- 彼女はあなたの耳元でささやいた。-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAraghamは強化アイテムを決して溜め込まなかった。^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	宿屋へようこそ。
 Wha...what are you! How the hell did you come in here!	な、なんだお前は！ どうやってここに入ってきた！
 Get away, get away from me!	あっちへ行け、私に近寄るな！
@@ -44664,10 +44664,10 @@ the Rekenber Corporation.^000000	Rekenber Corporationによって。^000000
 are written at the	次の言葉が
 bottom of the vase.^000000	書かれている。^000000
 [Vase Message]	[花瓶のメッセージ]
-''The rabbit often	''ウサギはよく
-observes the door	扉を見つめる
-The night eats the	夜は漬けた
-pickled orange.''	オレンジを食べる''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FF上面にアルファベットの
 a button for each letter	ボタンが並んだ
 of the alphabet on top of it.^000000	箱を見つけた。^000000

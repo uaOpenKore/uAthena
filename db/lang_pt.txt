@@ -37483,7 +37483,7 @@ Do you know the	Você conhece o
 - As she released the grip of a sword, -	- Enquanto ela soltava o cabo de uma espada, -
 - she hit you with might by the nape of your neck. -	- ela o atingiu com força na nuca. -
 - She whispered to your ears.-	- Ela sussurrou em seu ouvido.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham nunca acumulou itens de refinamento.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	Bem-vindo à estalagem.
 Wha...what are you! How the hell did you come in here!	O-o que é você! Como diabos você entrou aqui!
 Get away, get away from me!	Afaste-se, afaste-se de mim!
@@ -45460,10 +45460,10 @@ the Rekenber Corporation.^000000	Rekenber Corporation.^000000
 are written at the	estão escritas no
 bottom of the vase.^000000	fundo do vaso.^000000
 [Vase Message]	[Mensagem do vaso]
-''The rabbit often	''O coelho frequentemente
-observes the door	observa a porta
-The night eats the	A noite devora a
-pickled orange.''	laranja em conserva.''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FFVocê encontrou uma caixa com
 a button for each letter	um botão para cada letra
 of the alphabet on top of it.^000000	do alfabeto em cima dela.^000000

@@ -38319,7 +38319,7 @@ Do you know the	¿Conoces el
 - As she released the grip of a sword, -	- Al soltar la empuñadura de una espada, -
 - she hit you with might by the nape of your neck. -	- te golpeó con fuerza en la nuca. -
 - She whispered to your ears.-	- Te susurró al oído.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham nunca acumuló objetos de mejora.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	Bienvenido a la posada.
 Wha...what are you! How the hell did you come in here!	¡Qu...qué eres tú! ¡¿Cómo diablos entraste aquí?!
 Get away, get away from me!	¡Aléjate, aléjate de mí!
@@ -46317,10 +46317,10 @@ the Rekenber Corporation.^000000	la Corporación Rekenber.^000000
 are written at the	están escritas en el
 bottom of the vase.^000000	fondo del jarrón.^000000
 [Vase Message]	[Mensaje del jarrón]
-''The rabbit often	''El conejo a menudo
-observes the door	observa la puerta
-The night eats the	La noche se come la
-pickled orange.''	naranja en conserva.''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FFEncontraste una caja con
 a button for each letter	un botón por cada letra
 of the alphabet on top of it.^000000	del alfabeto encima de ella.^000000

@@ -27267,7 +27267,7 @@ Do you know the	你知道
 - As she released the grip of a sword, -	- 当她松开剑柄时， -
 - she hit you with might by the nape of your neck. -	- 她用力击中了你的后颈。 -
 - She whispered to your ears.-	- 她在你耳边轻声低语。-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham 从不囤积精炼道具。^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	欢迎光临旅店。
 Wha...what are you! How the hell did you come in here!	你……你是什么东西！你到底是怎么进来这里的！
 Get away, get away from me!	走开，离我远一点！
@@ -34867,10 +34867,10 @@ the Rekenber Corporation.^000000	特别制造的。^000000
 are written at the	写着
 bottom of the vase.^000000	以下的字句。^000000
 [Vase Message]	[花瓶消息]
-''The rabbit often	“兔子常常
-observes the door	注视着门
-The night eats the	夜晚吃掉了
-pickled orange.''	腌橘子。”
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FF你发现一个箱子，
 a button for each letter	箱子上方有字母表
 of the alphabet on top of it.^000000	每个字母各一个按钮。^000000

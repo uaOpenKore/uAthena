@@ -33371,7 +33371,7 @@ Do you know the	당신은 아시나요
 - As she released the grip of a sword, -	- 그녀는 검을 쥔 손을 놓으며, -
 - she hit you with might by the nape of your neck. -	- 당신의 목덜미를 힘껏 내리쳤다. -
 - She whispered to your ears.-	- 그녀는 당신의 귓가에 속삭였다.-
-^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham은 강화 아이템을 결코 쌓아 두지 않았다.^000000
+^0000FFAragham never hoarded upgrade items.^000000	^0000FFAragham never hoarded upgrade items.^000000
 Welcome to the inn.	여관에 오신 것을 환영합니다.
 Wha...what are you! How the hell did you come in here!	다...당신은 뭐야! 어떻게 여기에 들어왔어!
 Get away, get away from me!	저리 가, 저리 가란 말이야!
@@ -39362,10 +39362,10 @@ the Rekenber Corporation.^000000	같습니다.^000000
 are written at the	다음과 같은 글이
 bottom of the vase.^000000	적혀 있습니다.^000000
 [Vase Message]	[꽃병 메시지]
-''The rabbit often	''토끼는 종종
-observes the door	문을 지켜본다
-The night eats the	밤은
-pickled orange.''	절인 오렌지를 먹는다.''
+''The rabbit often	''The rabbit often
+observes the door	observes the door
+The night eats the	The night eats the
+pickled orange.''	pickled orange.''
 ^3355FFYou found a box with	^3355FF위에 알파벳 글자마다
 a button for each letter	버튼이 하나씩 달린
 of the alphabet on top of it.^000000	상자를 발견했습니다.^000000
