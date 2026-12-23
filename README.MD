@@ -50,7 +50,7 @@ https://uaro.kiev.ua
 
 1. uAthena aims to simplify the software code:
 
-- Minimizing supported OS to Linux only, therefore, the instructions for setting up the virtual environment for uAthena are provided here: [Doc/uA-OS_prepare.txt](https://github.com/uaOpenKore/uAthena/blob/main/Doc/uA-OS_prepare.txt)
+- Minimizing supported OS to Linux only, therefore, the instructions for setting up the virtual environment for uAthena are provided here: [Doc/install/uA-deb13x64.txt](https://github.com/uaOpenKore/uAthena/blob/main/Doc/install/uA-deb13x64.txt)
 - uAthena may potentially discontinue the TXT version of the database
 
 2. To enhance playability, uAthena aims to implement better software algorithms and utilize all technical capabilities of the OS and hardware
@@ -60,7 +60,7 @@ https://uaro.kiev.ua
 
 # 4. Installation
 
-Installation instructions are provided in the [INSTALLATION.txt](https://github.com/uaOpenKore/uAthena/blob/main/INSTALLATION.txt). Mandatory: before installation, prepare the OS according to the instructions [Doc/uA-OS_prepare.txt](https://github.com/uaOpenKore/uAthena/blob/main/Doc/uA-OS_prepare.txt)  
+Installation instructions are provided in the [INSTALLATION.txt](https://github.com/uaOpenKore/uAthena/blob/main/INSTALLATION.txt). Mandatory: before installation, prepare the OS according to the instructions [Doc/install/uA-deb13x64.txt](https://github.com/uaOpenKore/uAthena/blob/main/Doc/install/uA-deb13x64.txt)  
 
 # 5. Authors
 

@@ -4,30 +4,28 @@
 0.1. Read section Installation: README.MD
 ~ https://github.com/uaOpenKore/uAthena/blob/main/README.MD#4-installation
 
-0.2. Read and prepare VM/OS: Doc/uA-OS_prepare.txt
-~ https://github.com/uaOpenKore/uAthena/blob/main/Doc/uA-OS_prepare.txt
+0.2. Read and prepare VM/OS (Debian 13): Doc/install/uA-deb13x64.txt
+~ https://github.com/uaOpenKore/uAthena/blob/main/Doc/install/uA-deb13x64.txt
 
 
 
-1. get sources code:
+1. get the source code (one of these three commands):
 
 1.1. git clone https://github.com/uaOpenKore/uAthena.git
 
-1.1. git clone git@github.com:uaOpenKore/uAthena.git
+1.2. git clone git@github.com:uaOpenKore/uAthena.git
 
-1.1. git clone gh repo clone uaOpenKore/uAthena
+1.3. gh repo clone uaOpenKore/uAthena
 
 
 
 2. cd uAthena - go to the directory with the source code
 
-2.1. autoconf - well be created configure (not actualy)
+2.1. make - this command compiles the code (the SQL version). There is no autoconf / ./configure step.
+The TXT version (without a database) is in the "txt" branch: git checkout txt, then make txt
 
-2.2. ./configure - well be created Makefile (not actualy)
-
-2.3. make - this command compiles the code.
-
-2.4. make install - this command will install uAthena to the directory /opt/uathena/
+2.2. make install - this command installs uAthena to the directory /opt/uathena/ and the systemd units to /etc/systemd/system/
+**WARNING**: it overwrites /opt/uathena/conf/, see section 5.
 
 
 
@@ -39,11 +37,11 @@
 
 
 
-4. This section of the guide describes the features of the `./dumps/dumps.sh` utility. It is assumed that a MySQL server has already been installed in the OS but has not yet been started!
+4. This section of the guide describes the features of the `./dumps/dumps.sh` utility. It is assumed that a MariaDB (MySQL) server has already been installed in the OS but has not yet been started!
 
 4.1. It’s time to start the database server:
-systemctl start mysqld
-systemctl enable mysqld
+systemctl start mariadb
+systemctl enable mariadb
 
 4.2. To ensure proper operation of the `dumps.sh` script, switch to the following directory:
 cd ./dumps/
@@ -51,7 +49,7 @@ cd ./dumps/
 4.3. If you have reconfigured the MySQL, you’ll need to modify the script! To prepare the MySQL for use with uAthena, execute the commands in the following order:
 ./dumps.sh create - this command will create the database, users, and assign the necessary permissions in the database. **WARNING**: Runs as DB root user.
 ./dumps.sh install - this command will set up all required tables in the database.
-./dumps.sh test - this command will create a test game account with the username "test" and password "test."
+./dumps.sh test - this command will create a test game account with the username "Test" and password "Test". **WARNING**: it is a GM account of level 99, do not create it on a public server.
 ./dumps.sh update - this command applies only new migrations from `./migrations/*.sql` in the order specified in `./migrations/readme.txt`.
 
 
@@ -67,7 +65,11 @@ cd ..
 
 
 
-5. Now is the time to reconfigure Athena. For example, replace the starting weapon in the config /opt/uathena/conf/char_athena.conf : start_weapon: 1208 - this will be the Main Gunch [4]
+5. Now is the time to reconfigure uAthena. For example, the starting weapon in the config /opt/uathena/conf/char_athena.conf : start_weapon: 1208 - this is the Main Gauche [4]
+
+5.1. `make install` overwrites /opt/uathena/conf/. Keep your own copies of the changed files directly in /opt/uathena/ :
+login_athena.conf char_athena.conf map_athena.conf subnet_athena.conf packet_athena.conf discord.conf
+`make update` puts them back to /opt/uathena/conf/.
 
 
 
@@ -80,40 +82,41 @@ systemctl restart uAthena.target
 
 6.2. uAthena.target is subordinate to 3 services: uAlogin.service uAchar.service uAmap.service - These services each manage their own server and have a logical relationship with each other.
 
-6.3. uAthena-txt.target works similarly to SQL-version.
+6.3. uAthena-txt.target works similarly to SQL-version (its units are in the "txt" branch).
+
+6.4. ./start.sh, ./stop.sh and ./restart.sh in the source directory do the same for uAthena.target.
 
 
 
 7. This section of the guide explains the correct procedure for updating uAthena
 
-7.1. make backup - this command will create hot backups of the SQL and TXT versions of the uAthena databases. The files will be placed in /opt/uathena/backup/
+7.1. ./DEPLOY.sh - does the whole update: gets the new commits (git pull), compiles, stops the server, applies the migrations, installs and starts it again. When there are no new commits, nothing is stopped.
+./DEPLOY.sh --check - only reports whether there are new commits.
+./DEPLOY.sh --force - updates even without new commits.
+**WARNING**: it runs `git reset --hard HEAD`: your own changes in the source directory are lost. Keep the configs as described in 5.1.
 
-7.2. make clean - this command cleans the source directories of compilation files.
+7.2. Before an update make a backup of the database (the file is written to ./dumps/backup/):
+cd ./dumps
+./dumps.sh backup
+cd ..
 
-7.3. git clean -fd - this command removes unnecessary files from the source code.
-
-7.4. git reset --hard HEAD - this command restores all files to the state of the last commit.
-
-7.5. git pull - this command downloads new data and updates the source code.
-
-7.6. cd ./npc/ && ./shrink_npc.sh && cd .. - eliminate duplicate mobs in yuaro lists.
-
-7.7. ./configure - this command prepares the source code for compilation.
-
-7.8. make - this command compiles the code.
-
-7.9 make update - this subroutine stops uAthena, creates a cold backup, applies migrations, installs the newly compiled files, and displays instructions for starting uAthena.
-
-7.10. update tables in SQL from migrations:
+7.3. The same by hand:
+git pull
+make clean
+make
+./stop.sh
 cd ./dumps
 ./dumps.sh update
 cd ..
+make install
+make update
+./start.sh
 
 
 
 8. This section of the manual describes the process of removing uAthena:
 
-8.1. make uninstall – this command will delete all service scripts and clean up `/opt/uathena/`, but will leave `/opt/uathena/backup/` intact.
+8.1. make uninstall – this command will delete the systemd units and bin, db, conf, npc in `/opt/uathena/`, but will leave `/opt/uathena/backup/` intact. Stop the server first: ./stop.sh
 
 8.2. make erase – this command will delete the `/opt/uathena/` directory. Run it after `make uninstall`.
 
