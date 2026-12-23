@@ -4632,10 +4632,10 @@
 1874,Beelzebub True@NPC_EVILLAND,attack,670,10,2000,1000,30000,no,self,myhpltmaxrate,90,,,,,,
 1874,Beelzebub True@NPC_EXPULSION,attack,674,1,50,1000,30000,no,target,always,0,,,,,,
 1874,Beelzebub True@NPC_CRITICALWOUND,attack,673,3,2000,0,10000,no,target,always,0,,,,,,
-1874,Beelzebub True@NPC_ACIDBREATH,chase,657,10,2000,500,5000,no,target,myhpltmaxrate,70,,,,,,
-1874,Beelzebub True@NPC_ACIDBREATH,attack,657,10,2000,500,5000,no,target,myhpltmaxrate,70,,,,,,
-1874,Beelzebub True@LK_SPIRALPIERCE,chase,397,5,2000,0,5000,no,target,always,,,,,,,
-1874,Beelzebub True@LK_SPIRALPIERCE,attack,397,5,2000,0,5000,no,target,always,,,,,,,
+1874,Beelzebub True@NPC_ACIDBREATH,chase,657,1,2000,1000,5000,no,target,myhpltmaxrate,70,,,,,,
+1874,Beelzebub True@NPC_ACIDBREATH,attack,657,1,2000,1000,5000,no,target,myhpltmaxrate,70,,,,,,
+1874,Beelzebub True@LK_SPIRALPIERCE,chase,397,1,2000,500,5000,no,target,always,,,,,,,
+1874,Beelzebub True@LK_SPIRALPIERCE,attack,397,1,2000,500,5000,no,target,always,,,,,,,
 1874,Beelzebub True@NPC_SHIELDBRAKE,attack,346,10,2000,0,5000,no,target,always,0,,,,,,
 1874,Beelzebub True@AL_HEAL,idle,28,9,10000,0,15000,no,self,myhpltmaxrate,50,,,,,,0
 1874,Beelzebub True@AL_HEAL,attack,28,9,10000,0,15000,no,self,myhpltmaxrate,50,,,,,,0
