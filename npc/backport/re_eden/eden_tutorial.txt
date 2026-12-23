@@ -116,7 +116,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 		mes "Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.";
 		next;
 		mes "[Tutorial Instructor]";
-		mes "If a 006400Mercenary^000000 gives you direct effect";
+		mes "If a ^006400Mercenary^000000 gives you direct effect";
 		mes "by fighting for you";
 		mes "then a ^006400Pet^000000 helps you indirectly with their";
 		mes "abilities and varied appearances,";
@@ -536,7 +536,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 			mes "Depending on what you need, ^006400Mercenary^000000 and ^006400Pet^000000 can be used in various ways.";
 			next;
 			mes "[Tutorial Instructor]";
-			mes "If a 006400Mercenary^000000 gives you direct effect";
+			mes "If a ^006400Mercenary^000000 gives you direct effect";
 			mes "by fighting for you";
 			mes "then a ^006400Pet^000000 helps you indirectly with their";
 			mes "abilities and varied appearances,";
@@ -1132,7 +1132,7 @@ moc_para01,12,179,6	script	Battleground Master	419,{
 						mes "If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!";
 						next;
 						mes "[Battleground Expert]";
-						mes "Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!";
+						mes "Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!";
 						completequest 4163;
 						setquest 4164;
 						getexp 2000,1000;

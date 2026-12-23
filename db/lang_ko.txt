@@ -2421,7 +2421,7 @@ have a total of ^0000FF%s^000000	^0000FF%s^000000이라는 뜻이고,
 wich beats your ^FF0000%s^000000.	당신의 ^FF0000%s^000000을(를) 이겼습니다.
 this game, %s. Better	이번 게임은 제 승리입니다, %s님. 다음에는
 luck next time.	행운이 따르길 바랍니다.
-Oh my... You rolled a ^FF000%s^000000,	이런... ^FF000%s^000000이(가) 나왔군요,
+Oh my... You rolled a ^FF0000%s^000000,	이런... ^FF0000%s^000000이(가) 나왔군요,
 making your total ^FF0000%s^000000.	합계는 ^FF0000%s^000000입니다.
 That's more then 12, meaning you bust.	12를 넘었으니 터졌습니다.
 game, %s.	게임은 제 승리입니다, %s님.
@@ -4227,7 +4227,7 @@ emoticon on your chat windows such	이모티콘 명령어를
 as ^4d4dff/heh^000000	^4d4dff/heh^000000처럼 입력해서 사용할 수도 있다는 거예요.
 key.	키를 눌러서 할 수 있어요.
 Of course you can type ^4d4dff/gawi^000000,	물론 채팅창에 ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 그리고 ^4d4dff/bo^000000를
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 그리고 ^4d4dff/bo^000000를
 which mean rock, scissors and paper	입력해도 돼요. 이는 한국어로
 in Korean on your chat windows.	각각 바위, 가위, 보를 뜻해요.
 ............HuHu	............후후
@@ -56300,7 +56300,7 @@ In order to employ a Mercenary,	Mercenary를 고용하려면
 go find the ^006400Mercenary Guild^000000	^006400Mercenary Guild^000000를 찾아가게.
 Now... Hurry and employ	자, 어서 가서
 a ^006400Mercenary^000000 and come back to me!	^006400Mercenary^000000를 고용하고 내게 돌아오게!
-If a 006400Mercenary^000000 gives you direct effect	만약 006400Mercenary^000000가 직접적인 효과를 준다면
+If a ^006400Mercenary^000000 gives you direct effect	만약 ^006400Mercenary^000000가 직접적인 효과를 준다면
 by fighting for you	자네를 위해 싸워 줌으로써
 then a ^006400Pet^000000 helps you indirectly with their	^006400Pet^000000은 자신의 능력과 다양한 모습으로
 abilities and varied appearances,	간접적으로 도움을 주지.
@@ -56693,7 +56693,7 @@ Art Museum	Art Museum
 Brasilis Market	Brasilis Market
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Toucan Happy Inn은 이 근처에 있어요. 여기 ^FF0000+^000000 위치예요.
 Want to travel to the Jungle? You can	정글로 여행을 떠나고 싶으신가요?
-go to the Jungle Cable located here ^0xCC6600+^000000.	여기 ^0xCC6600+^000000 위치에 있는 Jungle Cable로 가시면 됩니다.
+go to the Jungle Cable located here ^CC6600+^000000.	여기 ^CC6600+^000000 위치에 있는 Jungle Cable로 가시면 됩니다.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Art Museum은 Brasilis의 자랑이랍니다. 여기 ^00FF00+^000000 위치에 있어요.
 You can buy many items in the Market located here ^00FF00+^000000.	여기 ^00FF00+^000000 위치에 있는 Market에서 다양한 아이템을 살 수 있어요.
 Anyway, take care.	아무튼 조심히 다니세요.
@@ -57136,7 +57136,7 @@ XO / XX date	XO / XX 날짜
 ^3355FFYou use the	^3355FF열쇠 구멍에
 Turtle crystal key	Turtle crystal key를
 in the key hole.^000000	사용합니다.^000000
-^3355FFBetween the crystals,000000	^3355FF수정 사이에,000000
+^3355FFBetween the crystals,^000000	^3355FF수정 사이에,^000000
 ^3355FFa small crystal plate^000000	^3355FF작은 수정판이 있고^000000
 ^3355FFin which a message^000000	^3355FF거기에 메시지가^000000
 ^3355FFin engraved.^000000	^3355FF새겨져 있습니다.^000000
@@ -61403,7 +61403,7 @@ I hear something!	무슨 소리가 들린다!
 A crack in the wall?	벽에 금이 갔나?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FF돌벽으로 뛰어올라 갈라진 틈을 들여다보았다. 사람이 비집고 지나갈 만큼 커 보인다.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FF있는 힘껏 서둘러 틈새를 통과했다.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFLouyang의 영주 Bai Long의 것으로 보이는 술병을 발견했다.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFLouyang의 영주 Bai Long의 것으로 보이는 술병을 발견했다.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FF술병에 맹독을 넣었다.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FF가능한 한 빨리 이곳을 떠나는 것이 좋겠다.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FF술병을 가져가고 Sticky Mucus가 든 병으로 바꿔 놓았다. Bai Long이 눈치채지 못하길 바라자!^000000
@@ -85998,7 +85998,7 @@ I've reported to the commander about your decision to help us.	도와주시겠�
 Please go speak to him.	가서 사령관님께 말씀드려 보세요.
 You've been assinged to the mission officially. Good luck, and I hope you'll come back safely.	정식으로 임무에 배정되셨습니다. 행운을 빌며, 무사히 돌아오시길 바랍니다.
 I've heard the story. Why don't you go speak to the commander first?	이야기는 들었습니다. 먼저 사령관님께 가 보시는 게 어떨까요?
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	어쨌든 보고서의 페이지를 찾으시면 0000FF10장 단위^000000로 가져다주세요. 제가 순서대로 정리해 보겠습니다.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	어쨌든 보고서의 페이지를 찾으시면 ^0000FF10장 단위^000000로 가져다주세요. 제가 순서대로 정리해 보겠습니다.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	어쨌든 보고서의 페이지를 찾으시면 ^0000FF10장 단위^000000로 가져다주세요. 제가 순서대로 정리해 보겠습니다.
 How have you been doing with finding the report's lost pages?	잃어버린 보고서 페이지는 잘 찾고 계신가요?
 Feel free to tell me whenever you're ready.	준비되시면 언제든 말씀해 주세요.
@@ -87081,7 +87081,7 @@ Agoltas Me...	Agoltas Me...
 - Looks like we don't understand each other. This could be troublesome... -	- 서로 말이 통하지 않는 것 같다. 곤란하게 됐다... -
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	매듭지어진 잎이 ^4d4dff남쪽^000000을 가리키고 있다.
 This is a marking Terra left to remember the way back home.	Terra가 집으로 돌아가는 길을 기억하려고 남긴 표식이다.
-A knotted leaf is pointing^4d4ff South^000000.	매듭지어진 잎이 ^4d4ff남쪽^000000을 가리키고 있다.
+A knotted leaf is pointing^4d4dff South^000000.	매듭지어진 잎이 ^4d4dff남쪽^000000을 가리키고 있다.
 A knotted leaf is pointing ^4d4dff East^000000.	매듭지어진 잎이 ^4d4dff동쪽^000000을 가리키고 있다.
 A knotted leaf is pointing ^4d4dff North^000000.	매듭지어진 잎이 ^4d4dff북쪽^000000을 가리키고 있다.
 There are footprints here as well as signs that someone has fallen.	이곳에 발자국과 누군가 넘어진 흔적이 있다.
@@ -101391,7 +101391,7 @@ That's heartless.	너무하시네요.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	새로운 대륙에 대해 알려드리려 했는데, 듣고 싶지 않으시다면 어쩔 수 없죠.
 On second look, you're too weak to go there, anyway.	다시 보니 그곳에 가기엔 너무 약해 보이기도 하네요.
 Alright, go on your way.	좋아요, 갈 길 가세요.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	^4d4dffLevel 100^00000 이상인 친구가 있다면 저에게 이야기하러 오라고 전해 주세요, 알겠죠?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	^4d4dffLevel 100^000000 이상인 친구가 있다면 저에게 이야기하러 오라고 전해 주세요, 알겠죠?
 If you want, I can send you there.	원하신다면 제가 그곳으로 보내드릴 수 있어요.
 Usually, the ship fare is ^4d4dff10,000 Zeny^000000 for a one-way trip,	보통 편도 뱃삯은 ^4d4dff10,000 Zeny^000000이지만,
 but I can waive it for you just this once.	이번 한 번만 면제해 드리죠.
@@ -103744,7 +103744,7 @@ something to tell me...?	제게 할 말이 있으신가요...?
 I never knew such a thing had happened.	그런 일이 있었는지 전혀 몰랐습니다.
 If you had told me in advance, I could have helped at least a little bit.	미리 말씀해 주셨다면 조금이나마 도와드릴 수 있었을 텐데요.
 Still things have gone well with your help.	그래도 당신의 도움으로 일이 잘 풀렸군요.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	아, 얼마 전 부족의 초대를 받았을 때 맛보았던 ^006400Satay^00000로군요.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	아, 얼마 전 부족의 초대를 받았을 때 맛보았던 ^006400Satay^000000로군요.
 Good~~ This is the same taste I remember.	좋군요~~ 기억하던 그 맛 그대로입니다.
 To give my thanks I will pass along a story that may interest you	감사의 표시로 흥미로워하실 만한 이야기를 하나 전해 드리지요.
 Legend tells of a strange bird called ^FF0000Garuda^000000.	전설에는 ^FF0000Garuda^000000라는 신비한 새가 나옵니다.
@@ -104494,7 +104494,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	전투를 마치면 상품을 받게 됩니다. Flavius의 상품은 []입니다.
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	세 문제를 모두 맞혔군요! 아주 똑똑하시네요. ^006400전장^000000에 대해 꽤 잘 알고 계십니다.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	^006400전장^000000에 대해 다시 확인하고 싶은 게 있으면 언제든 편하게 말을 걸어 주세요!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	0000FF던전 전문가^000000를 찾아가 말을 걸어 보세요!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	^0000FF던전 전문가^000000를 찾아가 말을 걸어 보세요!
 But if you want to take it on again, you should.	하지만 다시 도전하고 싶다면 그렇게 하세요.
 Don't disappoint me by giving up. If you change your mind, come find me again.	포기해서 저를 실망시키지 마세요. 마음이 바뀌면 다시 저를 찾아오세요.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	시작도 하기 전에 포기하다니 겁쟁이군요. 마음이 바뀌면 다시 저를 찾아오세요.
@@ -108387,7 +108387,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	마을과 필드를 돌아다니면서 도움이 필요한 사람들을 찾아 도와주면 좋을 거예요. 도움이 필요한 사람은 머리 위에 <!> 표시가 있어서 찾기 더 쉬워요.
 You didn't join the Paradise Club?	Paradise Club에 가입하지 않으셨나요?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	^0000cdParadise^000000에 가 보시겠어요? Paradise에 가면 무기를 준다고 해요.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	어디로 가고 싶으세요? 채팅창에 /place를 입력하고 ^0000cdCtrl+` 키^^000000를 눌러 나타나는 지도와 현재 위치를 비교해 보세요. 가장 가까운 곳은 어디인가요?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	어디로 가고 싶으세요? 채팅창에 /place를 입력하고 ^0000cdCtrl+` 키^000000를 눌러 나타나는 지도와 현재 위치를 비교해 보세요. 가장 가까운 곳은 어디인가요?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cd먼저 Lime Ivenor에게 가서 등록한^000000 다음, 양옆에 있는 Boyana Ur와 Paradise Logistics 직원에게 말을 걸어 보세요.
 After some quests and training, they gave me equipment.	몇 가지 퀘스트와 훈련을 마치자 장비를 주더라고요.
 What are you curious about with status and skills?	스테이터스와 스킬 중에서 무엇이 궁금하세요?
@@ -115300,7 +115300,7 @@ to the Juno Police!  They told	신고했지! 그랬더니
 some ring. I picked it up,	반지 하나가 있었어. 주워서
 hoping to sell it later for	나중에 팔 생각이었지,
 some zeny. I know, I know...	Zeny가 좀 되겠다 싶어서. 알아, 안다고...
-^000oFFYou found a long^000000	^000oFF길쭉한 나무판자를 발견했다.^000000
+^0000FFYou found a long^000000	^0000FF길쭉한 나무판자를 발견했다.^000000
 ^3355FFwooden board carved^000000	^3355FF나무판자에는 'K.H.'라는^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FF머리글자가 새겨져 있다.^000000
 ^3355FFinformation by now,^000000	^3355FF이제쯤이면 정보를 얻었을 테니^000000

@@ -2844,7 +2844,7 @@ have a total of ^0000FF%s^000000	tenho um total de ^0000FF%s^000000
 wich beats your ^FF0000%s^000000.	que vence o seu ^FF0000%s^000000.
 this game, %s. Better	este jogo, %s. Mais
 luck next time.	sorte da próxima vez.
-Oh my... You rolled a ^FF000%s^000000,	Ai, ai... Você tirou ^FF000%s^000000,
+Oh my... You rolled a ^FF0000%s^000000,	Ai, ai... Você tirou ^FF0000%s^000000,
 making your total ^FF0000%s^000000.	fazendo seu total ser ^FF0000%s^000000.
 That's more then 12, meaning you bust.	Isso é mais que 12, ou seja, você estourou.
 game, %s.	jogo, %s.
@@ -4886,7 +4886,7 @@ paper	papel
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	pressionando as teclas ^4d4dffCTRL^000000 e ^4d4dff-^000000, ^4d4dff=^000000 e ^4d4dff\\^000000
 key.	.
 Of course you can type ^4d4dff/gawi^000000,	Claro, você também pode digitar ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 e ^4d4dff/bo^000000
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 e ^4d4dff/bo^000000
 which mean rock, scissors and paper	que significam pedra, tesoura e papel
 in Korean on your chat windows.	em coreano, na janela de chat.
 There are many new emoticons which	Há muitos emoticons novos que
@@ -45426,7 +45426,7 @@ you check that place out?	você não dá uma olhada lá?
 ^3355FFIt's a useless^000000	^3355FFÉ uma inútil^000000
 ^3355FFwooden board^000000	^3355FFtábua de madeira^000000
 ^3355FFin the bushes.^000000	^3355FFno meio dos arbustos.^000000
-^000oFFYou found a long^000000	^000oFFVocê encontrou uma longa^000000
+^0000FFYou found a long^000000	^0000FFVocê encontrou uma longa^000000
 ^3355FFwooden board carved^000000	^3355FFtábua de madeira entalhada^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FFcom as iniciais 'K.H.'^000000
 ^3355FFYou find a portrait of^000000	^3355FFVocê encontra um retrato de^000000
@@ -65384,7 +65384,7 @@ Art Museum	Art Museum
 Brasilis Market	Brasilis Market
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	A Toucan Happy Inn fica aqui perto, está localizada aqui ^FF0000+^000000.
 Want to travel to the Jungle? You can	Quer viajar para a Selva? Você pode
-go to the Jungle Cable located here ^0xCC6600+^000000.	ir ao Jungle Cable, localizado aqui ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	ir ao Jungle Cable, localizado aqui ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	O Art Museum é o orgulho de Brasilis, e fica localizado aqui ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Você pode comprar muitos itens no Mercado localizado aqui ^00FF00+^000000.
 If you want to delete the location	Se quiser remover a localização,
@@ -65876,7 +65876,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFYou use the	^3355FFVocê usa a
 Turtle crystal key	Turtle crystal key
 in the key hole.^000000	no buraco da fechadura.^000000
-^3355FFBetween the crystals,000000	^3355FFEntre os cristais,000000
+^3355FFBetween the crystals,^000000	^3355FFEntre os cristais,^000000
 ^3355FFa small crystal plate^000000	^3355FFhá uma pequena placa de cristal^000000
 ^3355FFin which a message^000000	^3355FFna qual uma mensagem^000000
 ^3355FFin engraved.^000000	^3355FFestá gravada.^000000
@@ -71043,7 +71043,7 @@ I hear something!	Ouvi alguma coisa!
 A crack in the wall?	Uma rachadura na parede?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFVocê pula até o muro de pedra e espia dentro da rachadura. Parece grande o bastante para alguém se espremer por ela.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFVocê atravessa a rachadura o mais rápido que pode.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFVocê encontrou uma garrafa de bebida que possivelmente pertence a Bai Long, o senhor de Louyang.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFVocê encontrou uma garrafa de bebida que possivelmente pertence a Bai Long, o senhor de Louyang.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFVocê colocou o veneno mortal na garrafa.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFSeria inteligente sair deste lugar o mais rápido possível.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFVocê pega a garrafa de bebida e a troca por uma garrafa cheia de Sticky Mucus. Tomara que Bai Long não perceba!^000000
@@ -102696,7 +102696,7 @@ I've reported to the commander about your decision to help us.	Já informei o co
 Please go speak to him.	Por favor, vá falar com ele.
 You've been assinged to the mission officially. Good luck, and I hope you'll come back safely.	Você foi oficialmente designado para a missão. Boa sorte, e espero que volte são e salvo.
 I've heard the story. Why don't you go speak to the commander first?	Já ouvi a história. Por que você não vai falar primeiro com o comandante?
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	De qualquer forma, traga as páginas do relatório em 0000FFlotes de 10^000000 sempre que encontrá-las. Vou tentar colocá-las em ordem.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	De qualquer forma, traga as páginas do relatório em ^0000FFlotes de 10^000000 sempre que encontrá-las. Vou tentar colocá-las em ordem.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	De qualquer forma, traga as páginas do relatório em ^0000FFlotes de 10^000000 sempre que encontrá-las. Vou tentar colocá-las em ordem.
 How have you been doing with finding the report's lost pages?	Como está indo a busca pelas páginas perdidas do relatório?
 Feel free to tell me whenever you're ready.	Fique à vontade para me avisar quando estiver pronto.
@@ -103808,7 +103808,7 @@ Agoltas Me...	Agoltas Me...
 - Looks like we don't understand each other. This could be troublesome... -	- Parece que não nos entendemos. Isso pode ser problemático... -
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Uma folha amarrada aponta para a direção ^4d4dffSul^000000.
 This is a marking Terra left to remember the way back home.	É uma marca que a Terra deixou para lembrar o caminho de volta para casa.
-A knotted leaf is pointing^4d4ff South^000000.	Uma folha amarrada aponta para o ^4d4ff Sul^000000.
+A knotted leaf is pointing^4d4dff South^000000.	Uma folha amarrada aponta para o ^4d4dff Sul^000000.
 A knotted leaf is pointing ^4d4dff East^000000.	Uma folha amarrada aponta para o ^4d4dffLeste^000000.
 A knotted leaf is pointing ^4d4dff North^000000.	Uma folha amarrada aponta para o ^4d4dffNorte^000000.
 There are footprints here as well as signs that someone has fallen.	Há pegadas aqui, além de sinais de que alguém caiu.
@@ -118949,7 +118949,7 @@ That's heartless.	Que frieza.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	Eu ia falar sobre um novo continente, mas se você não quer saber, tudo bem por mim.
 On second look, you're too weak to go there, anyway.	Pensando bem, você é fraco demais para ir até lá, de qualquer forma.
 Alright, go on your way.	Tudo bem, siga o seu caminho.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	Se você tiver amigos que sejam pelo menos ^4d4dffnível 100^00000, diga para virem falar comigo, tudo bem?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	Se você tiver amigos que sejam pelo menos ^4d4dffnível 100^000000, diga para virem falar comigo, tudo bem?
 If you want, I can send you there.	Se quiser, posso enviar você para lá.
 Usually, the ship fare is ^4d4dff10,000 Zeny^000000 for a one-way trip,	Normalmente, a passagem do navio custa ^4d4dff10,000 Zeny^000000 só de ida,
 but I can waive it for you just this once.	mas posso dispensar a taxa para você só desta vez.
@@ -121348,7 +121348,7 @@ something to tell me...?	algo para me contar...?
 I never knew such a thing had happened.	Eu nunca soube que algo assim tinha acontecido.
 If you had told me in advance, I could have helped at least a little bit.	Se você tivesse me avisado antes, eu poderia ter ajudado pelo menos um pouquinho.
 Still things have gone well with your help.	Mesmo assim, as coisas correram bem com a sua ajuda.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	Ah, é o ^006400Satay^00000 que provei quando a tribo me convidou há algum tempo.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	Ah, é o ^006400Satay^000000 que provei quando a tribo me convidou há algum tempo.
 Good~~ This is the same taste I remember.	Que delícia~~ É o mesmo sabor de que me lembro.
 To give my thanks I will pass along a story that may interest you	Para agradecer, vou contar uma história que pode interessar a você.
 Legend tells of a strange bird called ^FF0000Garuda^000000.	Diz a lenda que existe uma ave estranha chamada ^FF0000Garuda^000000.
@@ -122136,7 +122136,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	Ao completar uma batalha, você ganha um prêmio. O prêmio de Flavius se chama [].
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Você acertou as 3! Acho que você tem a cabeça no lugar. Você entende bem de ^006400Battleground^000000s.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Se quiser rever qualquer assunto sobre ^006400Battleground^000000s, fique à vontade para conversar comigo!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Vá em frente e procure o 0000FFMemorial Dungeon Expert^000000!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	Vá em frente e procure o ^0000FFMemorial Dungeon Expert^000000!
 But if you want to take it on again, you should.	Mas se quiser tentar de novo, você deve.
 Don't disappoint me by giving up. If you change your mind, come find me again.	Não me decepcione desistindo. Se mudar de ideia, venha me procurar de novo.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	Você é um covarde se desiste antes mesmo de começar. Se mudar de ideia, venha me procurar de novo.
@@ -126186,7 +126186,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Seria bom percorrer as cidades e os campos para encontrar e ajudar quem precisa. Quem precisa de ajuda fica mais fácil de achar com um sinal de <!> sobre a cabeça.
 You didn't join the Paradise Club?	Você não entrou no Paradise Club?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Você quer ir para ^0000cdParadise^000000? Dizem que, se você for para Paradise, eles dão armas para você.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Para onde você quer ir? Digite /place na janela de chat e compare sua localização atual com o mapa que aparece ao pressionar as ^0000cdteclas Ctrl+`^^000000. Qual é o mais próximo?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	Para onde você quer ir? Digite /place na janela de chat e compare sua localização atual com o mapa que aparece ao pressionar as ^0000cdteclas Ctrl+`^000000. Qual é o mais próximo?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdVá se registrar primeiro com Lime Ivenor^000000 e depois fale com os funcionários de Boyana Ur e da Paradise Logistics de cada lado.
 After some quests and training, they gave me equipment.	Depois de algumas missões e treinamentos, eles me deram equipamentos.
 What are you curious about with status and skills?	O que você tem curiosidade de saber sobre atributos e habilidades?
@@ -127243,7 +127243,7 @@ The third person to deliver the ^006400Satay^000000 to is the ^0000FFGatekeeper 
 In order to employ a Mercenary,	Para contratar um Mercenary,
 go find the ^006400Mercenary Guild^000000	vá procurar a ^006400Mercenary Guild^000000
 a ^006400Mercenary^000000 and come back to me!	um ^006400Mercenary^000000 e volte aqui!
-If a 006400Mercenary^000000 gives you direct effect	Se um 006400Mercenary^000000 lhe der efeito direto
+If a ^006400Mercenary^000000 gives you direct effect	Se um ^006400Mercenary^000000 lhe der efeito direto
 ^3355FFAmong the Turtle Crystals,^000000	^3355FFEntre os Turtle Crystals,^000000
 [Crystal plate]	[Placa de Crystal]
 ^3355FFThere are so many Turtle^000000	^3355FFHá tantos Turtle^000000

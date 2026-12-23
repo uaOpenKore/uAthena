@@ -59,7 +59,7 @@ brasilis,219,97,3	script	Brasilis Guide	478,{
 		case 2:
 			mes "[Brasilis Guide]";
 			mes "Want to travel to the Jungle? You can";
-			mes "go to the Jungle Cable located here ^0xCC6600+^000000.";
+			mes "go to the Jungle Cable located here ^CC6600+^000000.";
 			if (.@compass_check == 1) {
 				viewpoint 1,308,333,3,0xCC6600;
 			}

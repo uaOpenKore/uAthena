@@ -5229,7 +5229,7 @@ registering them on your shortcut	直接エモーティコンを使うことも�
 or you can type a command for an	チャットウィンドウに
 You can play rock, scissors and	じゃんけんは、
 Of course you can type ^4d4dff/gawi^000000,	もちろん、チャットウィンドウに^4d4dff/gawi^000000、
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000、^4d4dff/bo^000000と入力しても使えます。
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000、^4d4dff/bo^000000と入力しても使えます。
 which mean rock, scissors and paper	これは韓国語でグー、チョキ、パーを
 in Korean on your chat windows.	意味します。
 There are many new emoticons which	新しいエモーティコンが
@@ -44632,7 +44632,7 @@ you check that place out?	そこを調べてみたらどうだ？
 ^3355FFIt's a useless^000000	^3355FFこれは使い物に^000000
 ^3355FFwooden board^000000	^3355FFならない木の板だ^000000
 ^3355FFin the bushes.^000000	^3355FF茂みの中にあった。^000000
-^000oFFYou found a long^000000	^000oFF長い木の板を^000000
+^0000FFYou found a long^000000	^0000FF長い木の板を^000000
 ^3355FFwooden board carved^000000	^3355FF見つけた。木の板には^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FF'K.H.'という頭文字が刻まれている^000000
 ^3355FFYou find a portrait of^000000	^3355FF若い男の肖像画を見つけた。^000000
@@ -64273,7 +64273,7 @@ Art Museum	美術館
 Brasilis Market	Brasilis Market
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Toucan Happy Innはこの近く、ここ^FF0000+^000000にあります。
 Want to travel to the Jungle? You can	ジャングルへ行きたいですか？
-go to the Jungle Cable located here ^0xCC6600+^000000.	Jungle Cableはここ^0xCC6600+^000000にあります。
+go to the Jungle Cable located here ^CC6600+^000000.	Jungle Cableはここ^CC6600+^000000にあります。
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	美術館はBrasilisの誇りで、ここ^00FF00+^000000にあります。
 You can buy many items in the Market located here ^00FF00+^000000.	ここ^00FF00+^000000にあるMarketで、たくさんのアイテムが買えますよ。
 If you want to delete the location	位置の表示を消したい場合は、
@@ -64759,7 +64759,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFYou use the	^3355FFTurtle Crystal keyを
 Turtle crystal key	Turtle crystal key
 in the key hole.^000000	鍵穴に差し込んだ。^000000
-^3355FFBetween the crystals,000000	^3355FFクリスタルの間に、000000
+^3355FFBetween the crystals,^000000	^3355FFクリスタルの間に、^000000
 ^3355FFa small crystal plate^000000	^3355FF小さなクリスタルの板があり、^000000
 ^3355FFin which a message^000000	^3355FFメッセージが^000000
 ^3355FFin engraved.^000000	^3355FF刻まれている。^000000
@@ -69716,7 +69716,7 @@ I hear something!	物音がするぞ！
 A crack in the wall?	壁にひびだと？
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFあなたは石の壁に飛びつき、ひびをのぞき込んだ。人がなんとか通り抜けられそうな大きさだ。^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFあなたは全速力でひびをくぐり抜けた。^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFLouyangの領主Bai Longのものと思われる飲み物の瓶を見つけた。^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFLouyangの領主Bai Longのものと思われる飲み物の瓶を見つけた。^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFあなたは瓶に猛毒を入れた。^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFできるだけ早くここから離れたほうがよさそうだ。^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFあなたは飲み物の瓶を持ち去り、代わりにSticky Mucusを詰めた瓶を置いた。Bai Longが気づかないことを願おう！^000000
@@ -99094,7 +99094,7 @@ I've reported to the commander about your decision to help us.	あなたが協�
 Please go speak to him.	司令官に話しかけてください。
 You've been assinged to the mission officially. Good luck, and I hope you'll come back safely.	正式に任務を命じられましたね。幸運を祈ります。無事に戻ってきてください。
 I've heard the story. Why don't you go speak to the commander first?	話は聞きました。まず司令官に話しかけてみてはいかがですか？
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	それと、報告書のページは見つけたら10枚ずつ0000FF持ってきてください^000000。順番に並べておきます。
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	それと、報告書のページは見つけたら10枚ずつ^0000FF持ってきてください^000000。順番に並べておきます。
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	それと、報告書のページは見つけたら^0000FF10枚ずつ^000000持ってきてください。順番に並べておきます。
 How have you been doing with finding the report's lost pages?	報告書の失われたページの捜索は、順調ですか？
 Feel free to tell me whenever you're ready.	準備ができたら、いつでも声をかけてください。
@@ -100204,7 +100204,7 @@ Agoltas Me...	Agoltas Me...
 - Looks like we don't understand each other. This could be troublesome... -	- お互いに言葉が通じないようだ。厄介なことになりそうだ…… -
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	結ばれた葉が^4d4dff南^000000の方角を指している。
 This is a marking Terra left to remember the way back home.	これはTerraが帰り道を忘れないように残した目印だ。
-A knotted leaf is pointing^4d4ff South^000000.	結ばれた葉が^4d4ff南^000000を指している。
+A knotted leaf is pointing^4d4dff South^000000.	結ばれた葉が^4d4dff南^000000を指している。
 A knotted leaf is pointing ^4d4dff East^000000.	結ばれた葉が^4d4dff東^000000を指している。
 A knotted leaf is pointing ^4d4dff North^000000.	結ばれた葉が^4d4dff北^000000を指している。
 There are footprints here as well as signs that someone has fallen.	ここには足跡と、誰かが転んだ形跡がある。
@@ -117598,7 +117598,7 @@ something to tell me...?	私に何か話があるのでは……？
 I never knew such a thing had happened.	そんなことがあったとは知りませんでした。
 If you had told me in advance, I could have helped at least a little bit.	事前に教えてくださっていれば、少しでもお手伝いできたのに。
 Still things have gone well with your help.	それでも、あなたのおかげでうまくいきましたね。
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	ああ、以前部族に招かれたときにいただいた^006400Satay^00000ですね。
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	ああ、以前部族に招かれたときにいただいた^006400Satay^000000ですね。
 Good~~ This is the same taste I remember.	うん～～、記憶にある味と同じです。
 To give my thanks I will pass along a story that may interest you	お礼に、あなたが興味を持ちそうな話をお教えしましょう。
 Legend tells of a strange bird called ^FF0000Garuda^000000.	^FF0000Garuda^000000という不思議な鳥の伝説があります。
@@ -118210,7 +118210,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	戦闘を終えると賞品がもらえる。Flaviusの賞品は[]と呼ばれている。
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	3問すべて正解だ！なかなか頭が切れるようだな。^006400Battleground^000000についてよく知っている。
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	^006400Battleground^000000について確認したいことがあれば、遠慮なく話しかけてくれ！
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	0000FFMemorial Dungeon Expert^000000のところへ行って話しかけるがいい！
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	^0000FFMemorial Dungeon Expert^000000のところへ行って話しかけるがいい！
 But if you want to take it on again, you should.	だが、もう一度挑戦したいなら、そうするといい。
 Don't disappoint me by giving up. If you change your mind, come find me again.	あきらめて私を失望させるな。気が変わったら、また私を訪ねてこい。
 You're a coward if you give up even before starting. If you change your mind, come find me again.	始める前からあきらめるのは臆病者だ。気が変わったら、また私を訪ねてこい。
@@ -122251,7 +122251,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	街やフィールドを回って、困っている人を見つけて助けるのもいいわね。助けが必要な人は、頭の上に<!>マークが出ているから見つけやすいわ。
 You didn't join the Paradise Club?	Paradise Clubに加入しなかったの？
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	^0000cdParadise^000000に行ってみる？ Paradiseに行くと、武器をくれるんだって。
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	どこに行きたい？ チャットウィンドウに/placeと入力して、現在地を^0000cdCtrl+`キー^000000で開くマップと見比べてみて。一番近いのはどこ？
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	どこに行きたい？ チャットウィンドウに/placeと入力して、現在地を^0000cdCtrl+`キー^000000で開くマップと見比べてみて。一番近いのはどこ？
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdまずLime Ivenorのところへ行って登録して^000000から、両脇にいるBoyana UrとParadise Logisticsのスタッフに話しかけてね。
 After some quests and training, they gave me equipment.	いくつかのクエストと訓練を終えたら、装備をくれたの。
 What are you curious about with status and skills?	ステータスとスキルの何が気になる？
@@ -124607,7 +124607,7 @@ The guard need many sharp leaves for a decoration reason. Some other adventurers
 They need pretty many quantity of the leaves so they want 26 sharp leaves from you. I know it's hard. Wish you good luck!	かなりの量の葉が必要なので、君に鋭い葉を26枚持ってきてほしいそうだ。大変なのは分かっている。幸運を祈るぞ！
 I've been gathering exploit certifications of Sapha for a year now to meet Ahat.	Ahatに会うために、もう1年もSaphaの功績証明書を集めているんだ。
 But I'm far from it because it takes a high position and some bribery for a low creature like me to meet him.	だが、俺のような下っ端が会うには高い地位と賄賂が必要で、まだ全然足りない。
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	^4d4dffレベル100^00000以上の友達がいたら、私のところへ話しに来るよう伝えておいてくれ、いいな？
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	^4d4dffレベル100^000000以上の友達がいたら、私のところへ話しに来るよう伝えておいてくれ、いいな？
 confirmed that the testing substances were	試験用の物質が
 You bully the unidentified creature for the second time. It's definitely entertaining.	あなたは正体不明の生き物を二度目にいじめた。間違いなく面白い。
 You bully the unidentified creature for the third time. It's fun, but now it is time to stop.	あなたは正体不明の生き物を三度目にいじめた。楽しいが、もうやめる時間だ。

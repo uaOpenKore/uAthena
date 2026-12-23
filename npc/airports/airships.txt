@@ -1233,7 +1233,7 @@ L_Input:
 	//player bust --Improvised--
 		next;
 		mes "["+getarg(0)+"]";
-		mes "Oh my... You rolled a ^FF000"+@player3+"^000000,";
+		mes "Oh my... You rolled a ^FF0000"+@player3+"^000000,";
 		mes "making your total ^FF0000"+@playersub+"^000000.";
 		mes "That's more then 12, meaning you bust.";
 		mes "Sorry, but you lose this";
