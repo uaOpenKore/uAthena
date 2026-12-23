@@ -37956,8 +37956,8 @@ so I would like for you to find	então gostaria que você o encontrasse
 him and retrieve the report	e recuperasse o relatório
 for me. Not a big deal, right?	para mim. Não é nada demais, certo?
 The title of his report	O título do relatório dele
-should be, "^7151FFMonster Life	deve ser "^7151FFA Vida dos Monstros
-in the Geffen Area^000000", so	na Região de Geffen^000000", então
+should be, "^7151FFMonster Life	deve ser "^7151FFMonster Life
+in the Geffen Area^000000", so	in the Geffen Area^000000", então
 please remember that.	por favor, lembre-se disso.
 Ah, and my student's	Ah, e o nome do meu
 name is Enoz.	aluno é Enoz.
@@ -41050,8 +41050,8 @@ I am not going to forge any weapons.	eu não vou forjar arma nenhuma.
 Even when I was actively forging weapons,	Mesmo quando eu forjava armas ativamente,
 I didn't accept money from my clients.	eu não aceitava dinheiro dos meus clientes.
 You know why?	Sabe por quê?
-It brings me bad luck ^4D4DFFto^000000	Isso me dá azar ^4D4DFFpara^000000
-^4D4DFFforge a good weapon.^000000	^4D4DFFforjar uma boa arma.^000000
+It brings me bad luck ^4D4DFFto^000000	Isso me dá azar, pois o que eu quero é ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
 Therefore I didn't receive money from them.	Por isso eu não recebia dinheiro deles.
 Well, I am not going to do so	Bem, eu não vou fazer isso
 even if you offer me something else other than money	nem se você me oferecer outra coisa além de dinheiro
@@ -41062,8 +41062,8 @@ I hope you stop bothering me	Espero que pare de me incomodar
 and trying your best for your work.	e se esforce ao máximo no seu trabalho.
 Ah...trying best does not always	Ah... Mas se esforçar nem sempre
 result in a success though.	resulta em sucesso.
-However, ^4D4DFFall the successful men^000000	Porém, ^4D4DFFtodos os homens bem-sucedidos^000000
-^4D4DFFin the history tried their best!^000000	^4D4DFFda história se esforçaram ao máximo!^000000
+However, ^4D4DFFall the successful men^000000	Porém, ^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
 I hope you will remember that.	Espero que você se lembre disso.
 I used to tell this to my sons when they were alive.	Eu costumava dizer isso aos meus filhos quando eles estavam vivos.
 Bah, I cannot believe	Bah, não acredito
@@ -42113,8 +42113,8 @@ that tablet piece?	aquele pedaço da tábua?
 Of course, in the	Claro, em prol
 interest of mankind,	da humanidade,
 I shall help you. But first,	eu o ajudarei. Mas primeiro,
-report entitled, "^7151FFMonster Life	o relatório intitulado "^7151FFA Vida dos Monstros
-in the Geffen Area^000000",	na Região de Geffen^000000",
+report entitled, "^7151FFMonster Life	o relatório intitulado "^7151FFMonster Life
+in the Geffen Area^000000",	in the Geffen Area^000000",
 from my student Enoz in	do meu aluno Enoz, na
 the Geffen Tower. Thank	Torre de Geffen. Obrigado,
 you, I appreciate your help.	agradeço a sua ajuda.
@@ -44204,8 +44204,8 @@ Try Green Liquid	Testar o Líquido Verde
 ^3355FFtext written on the paper.^000000	^3355FFtexto escrito no papel.^000000
 ^3355FFIt looks like some^000000	^3355FFParece que é algum^000000
 ^3355FFkind of long poem...^000000	^3355FFtipo de poema longo...^000000
-the snake. I am merely a ^3355FFlittle	a serpente. Sou apenas um ^3355FFpequeno
-lost devil^000000 with four swords and	demônio perdido^000000 com quatro espadas e
+the snake. I am merely a ^3355FFlittle	a serpente. Sou apenas um ^3355FFlittle
+lost devil^000000 with four swords and	lost devil^000000 com quatro espadas e
 ^3355FFThis is a very^000000	^3355FFEste é um poema^000000
 ^3355FFstrange poem. What^000000	^3355FFmuito estranho. O que^000000
 ^3355FFcould it possibly mean?^000000	^3355FFele poderia significar?^000000
@@ -44232,8 +44232,8 @@ No time!	Sem tempo!
 ^3355FFtime! For now, it would^000000	^3355FFacabando! Por enquanto, seria^000000
 ^3355FFbe best for you to seach^000000	^3355FFmelhor você vasculhar^000000
 ^3355FFevery inch of the cottage.^000000	^3355FFcada canto da cabana.^000000
-the snake. I am merely a ^3355FFlittle^000000	a serpente. Sou apenas um ^3355FFpequeno^000000
-^3355FFlost devil^000000 with four swords and	^3355FFdemônio perdido^000000 com quatro espadas e
+the snake. I am merely a ^3355FFlittle^000000	a serpente. Sou apenas um ^3355FFlittle^000000
+^3355FFlost devil^000000 with four swords and	^3355FFlost devil^000000 com quatro espadas e
 ^3355FFsnake sculptures.^000000	^3355FFesculturas de serpente.^000000
 ^3355FFsnake sculptures. Wait!^000000	^3355FFesculturas de serpente. Espere!^000000
 ^3355FFperhaps they're related to^000000	^3355FFtalvez elas tenham relação com^000000
@@ -56098,8 +56098,8 @@ Oh, and tell a friend!^000000	Ah, e conte para um amigo!^000000
 [Researcher]	[Pesquisador]
 so far.	até agora.
 [Billik]	[Billik]
-^FF0000*The great serpent*^000000	^FF0000*A grande serpente*^000000
-^FF0000*swallowed the sea.*^000000	^FF0000*engoliu o mar.*^000000
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
 Why are you here?	Por que você está aqui?
 Water	Água
 Give up.	Desista.
@@ -56249,7 +56249,7 @@ Err...	Err...
 ^3355FFYou gingerly place the items into the snowman's mouth.^000000	^3355FFVocê coloca os itens com cuidado na boca do boneco de neve.^000000
 [A man of Riehart Family]	[Homem da Família Riehart]
 [Mystic Lady]	[Dama Mística]
-^FF0000*The eagle of the rainbow*^000000	^FF0000*A águia do arco-íris*^000000
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
 My name is %s.	Meu nome é %s.
 Me?	Eu?
 The smell gets worse.-	O cheiro piora.-
@@ -56380,12 +56380,12 @@ You should go rest now. Don't worry, we'll take care of everything else here.	Vo
 I... I see...	Eu... entendo...
 [Male]	[Masculino]
 I really appreciate it.	Eu realmente agradeço.
-^FF0000*swallowed the serpent.*^000000	^FF0000*engoliu a serpente.*^000000
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
 Yes, I have.	Sim, eu tenho.
-The great serpent	A grande serpente
-swallowed the sea.	engoliu o mar.
-The eagle of the rainbow	A águia do arco-íris
-swallowed the serpent.	engoliu a serpente.
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
 [Kaanu]	[Kaanu]
 Let me think about it.	Deixe-me pensar a respeito.
 [Wainatan]	[Wainatan]
@@ -59889,10 +59889,10 @@ sound different than the	é diferente daquela que
 ones I had heard. Hmmmm...	eu tinha ouvido. Hmmmm...
 If you don't mind, would you	Se não se importa, poderia
 please tell me your name?	me dizer o seu nome?
-*The great serpent*	*A grande serpente*
-*swallowed the sea.*	*engoliu o mar.*
-*The eagle of the rainbow*	*A águia do arco-íris*
-*swallowed the serpent.*	*engoliu a serpente.*
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
 ^FF0000*Then snake scales grew on*^000000	^FF0000*Então escamas de cobra cresceram*^000000
 ^FF0000*the eagle, and it slowly died.*^000000	^FF0000*na águia, e ela morreu lentamente.*^000000
 ^3355FFRodafrian seemed very	^3355FFRodafrian pareceu muito
@@ -60879,7 +60879,7 @@ of my genius, generates a	meu gênio, gera um
 powerful magnetic field.	poderoso campo magnético.
 The ruby engine's	O campo magnético do
 magnetic field operates	motor de rubi opera
-according to the ^FF00003 Centrifuge	de acordo com a ^FF0000Teoria do Comprimento de Onda da Centrífuga 3
+according to the ^FF00003 Centrifuge	de acordo com a ^FF00003 Centrifuge
 Wavelength Theory^000000. Now,	Wavelength Theory^000000. Agora,
 pearl inset sensors detect	sensores com incrustações de pérolas detectam
 the amount of calibration...	a quantidade de calibragem...
@@ -62758,7 +62758,7 @@ you into a true warrior for	você em um verdadeiro guerreiro de
 Freya! Now follow me!	Freya! Agora me siga!
 doing standing there?	fazendo parado aí?
 Don't slack off! Come!	Não moleze! Vamos!
-Rune-Midgarts Kingdom!^000000	Reino de Rune-Midgarts!^000000
+Rune-Midgarts Kingdom!^000000	Rune-Midgarts Kingdom!^000000
 Focus your energy in	Concentre sua energia
 your yell when you strike!	no grito quando atacar!
 Chop! 10 Times! Do it!	Golpeie! 10 vezes! Vamos!
@@ -81523,8 +81523,8 @@ I suggest meeting one	Sugiro que você encontre
 of the Rogue agents,	uma das agentes Rogue,
 Marybell, in the Rogue	Marybell, na Guilda
 Guild. The password you	dos Rogue. A senha que você
-must give her is ''^0000FFThe	deve dar a ela é ''^0000FFO
-dawn is yet to come^000000.''	amanhecer ainda está por vir^000000.''
+must give her is ''^0000FFThe	deve dar a ela é ''^0000FFThe
+dawn is yet to come^000000.''	dawn is yet to come^000000.''
 That is all I can tell you.	Isso é tudo que posso dizer.
 Please give my regards to	Por favor, mande meus cumprimentos
 Marybell for me, and catch	a Marybell por mim, e pegue
@@ -81540,8 +81540,8 @@ to you without it!	com você sem isso!
 I suggest meeting	Sugiro que você encontre
 Marybell in the Rogue	Marybell na Guilda dos
 Guild, and giving her the	Rogue e dê a ela a
-password, ''^0000FFThe dawn	senha, ''^0000FFO amanhecer
-is yet to come^000000.''	ainda está por vir^000000.''
+password, ''^0000FFThe dawn	senha, ''^0000FFThe dawn
+is yet to come^000000.''	is yet to come^000000.''
 ^666666*Sigh*^000000 It is my greatest	^666666*Suspiro*^000000 O meu maior
 wish that the knight master	desejo é que o mestre dos cavaleiros
 will allow me to rejoin the	me permita voltar à
@@ -97398,23 +97398,23 @@ worship Freya. Our people	adorar Freya. Nosso povo
 will have revenge on them.	terá a sua vingança.
 Mark my word, soldier.	Guarde minhas palavras, soldado.
 Now, repeat after me.	Agora, repita comigo.
-^FF0000as a devoted servant	^FF0000como um servo devoto
-of Goddess Freya	da Deusa Freya
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
 as a devoted servant	como um servo devoto
 of Goddess Freya, the	da Deusa Freya, a
 patron saint of the	santa padroeira do
-^FF0000I pledge my honor to	^FF0000Eu juro por minha honra
-overthrow our mortal enemy	derrubar nosso inimigo mortal
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
 I pledge my honor to	Eu juro por minha honra
 overthrow our mortal enemy,	derrubar nosso inimigo mortal,
 Nothing will stay my hand.^000000	Nada deterá a minha mão.^000000
-^FF0000I shall devote	^FF0000Eu dedicarei
-my entire life^000000	toda a minha vida^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
 I shall devote my	Eu dedicarei toda a minha
 entire life to the	vida à completa
 full recovery of	recuperação da
 Goddess Freya.^000000	Deusa Freya.^000000
-^FF0000Down with the	^FF0000Abaixo o
+^FF0000Down with the	^FF0000Down with the
 Down with the	Abaixo o
 Good. Now you know the	Bom. Agora você sabe a
 kind of attitude that you	atitude que deve
@@ -99039,8 +99039,8 @@ Identify.	Identificar.
 password in 60 seconds.	senha em 60 segundos.
 Failure to do so will result	Caso contrário, haverá
 in lockout. Please wait.	bloqueio. Por favor, aguarde.
-^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCPelo poder do p-po-poi-po-poi-poin-poing
-GOD-POING. I NEVER LOSE!^000000	GOD-POING. EU NUNCA PERCO!^000000
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
 Time over.	Tempo esgotado.
 lockout. Access denied.	bloqueio. Acesso negado.
 override. Access granted.	substituição. Acesso concedido.

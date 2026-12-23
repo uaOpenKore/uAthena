@@ -41151,8 +41151,8 @@ I am not going to forge any weapons.	non forgerò nessuna arma.
 Even when I was actively forging weapons,	Anche quando forgiavo armi di continuo,
 I didn't accept money from my clients.	non accettavo denaro dai miei clienti.
 You know why?	Sai perché?
-It brings me bad luck ^4D4DFFto^000000	Mi porta sfortuna ^4D4DFFnel^000000
-^4D4DFFforge a good weapon.^000000	^4D4DFFforgiare una buona arma.^000000
+It brings me bad luck ^4D4DFFto^000000	Mi porta sfortuna, perché quello che voglio è ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
 Therefore I didn't receive money from them.	Perciò non prendevo denaro da loro.
 Well, I am not going to do so	Beh, non lo farò
 even if you offer me something else other than money	nemmeno se mi offri qualcos'altro al posto del denaro
@@ -41163,8 +41163,8 @@ I hope you stop bothering me	Spero che la smetterai di disturbarmi
 and trying your best for your work.	e che ti impegnerai al meglio nel tuo lavoro.
 Ah...trying best does not always	Ah... impegnarsi al massimo non porta
 result in a success though.	sempre al successo, però.
-However, ^4D4DFFall the successful men^000000	Tuttavia, ^4D4DFFtutti gli uomini di successo^000000
-^4D4DFFin the history tried their best!^000000	^4D4DFFnella storia hanno dato il meglio di sé!^000000
+However, ^4D4DFFall the successful men^000000	Tuttavia, ^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
 I hope you will remember that.	Spero che te lo ricorderai.
 I used to tell this to my sons when they were alive.	Lo dicevo ai miei figli quando erano in vita.
 Bah, I cannot believe	Bah, non riesco a credere
@@ -44305,8 +44305,8 @@ Try Green Liquid	Prova il Liquido Verde
 ^3355FFtext written on the paper.^000000	^3355FFtesto scritto sulla carta.^000000
 ^3355FFIt looks like some^000000	^3355FFSembra una specie^000000
 ^3355FFkind of long poem...^000000	^3355FFdi lungo poema...^000000
-the snake. I am merely a ^3355FFlittle	il serpente. Sono solo un ^3355FFpiccolo
-lost devil^000000 with four swords and	diavolo smarrito^000000 con quattro spade e
+the snake. I am merely a ^3355FFlittle	il serpente. Sono solo un ^3355FFlittle
+lost devil^000000 with four swords and	lost devil^000000 con quattro spade e
 ^3355FFThis is a very^000000	^3355FFQuesto è un poema^000000
 ^3355FFstrange poem. What^000000	^3355FFmolto strano. Che cosa^000000
 ^3355FFcould it possibly mean?^000000	^3355FFpotrebbe mai significare?^000000
@@ -44333,8 +44333,8 @@ No time!	Non c'è tempo!
 ^3355FFtime! For now, it would^000000	^3355FFil tempo! Per ora, sarebbe^000000
 ^3355FFbe best for you to seach^000000	^3355FFmeglio per te cercare^000000
 ^3355FFevery inch of the cottage.^000000	^3355FFin ogni angolo del cottage.^000000
-the snake. I am merely a ^3355FFlittle^000000	il serpente. Sono solo un ^3355FFpiccolo^000000
-^3355FFlost devil^000000 with four swords and	^3355FFdiavolo smarrito^000000 con quattro spade e
+the snake. I am merely a ^3355FFlittle^000000	il serpente. Sono solo un ^3355FFlittle^000000
+^3355FFlost devil^000000 with four swords and	^3355FFlost devil^000000 con quattro spade e
 ^3355FFsnake sculptures.^000000	^3355FFstatue di serpenti.^000000
 ^3355FFsnake sculptures. Wait!^000000	^3355FFstatue di serpenti. Aspetta!^000000
 ^3355FFperhaps they're related to^000000	^3355FFforse sono collegate a^000000
@@ -56366,8 +56366,8 @@ Oh, and tell a friend!^000000	Ah, e dillo a un amico!^000000
 [Researcher]	[Ricercatore]
 so far.	finora.
 [Billik]	[Billik]
-^FF0000*The great serpent*^000000	^FF0000*Il grande serpente*^000000
-^FF0000*swallowed the sea.*^000000	^FF0000*ha inghiottito il mare.*^000000
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
 Why are you here?	Perché sei qui?
 Water	Acqua
 Give up.	Arrenditi.
@@ -56524,7 +56524,7 @@ Err...	Ehm...
 ^3355FFYou gingerly place the items into the snowman's mouth.^000000	^3355FFInfili con cautela gli oggetti nella bocca del pupazzo di neve.^000000
 [A man of Riehart Family]	[Un uomo della Famiglia Riehart]
 [Mystic Lady]	[Dama Misteriosa]
-^FF0000*The eagle of the rainbow*^000000	^FF0000*L'aquila dell'arcobaleno*^000000
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
 My name is %s.	Il mio nome è %s.
 Me?	Io?
 The smell gets worse.-	La puzza peggiora.-
@@ -56658,12 +56658,12 @@ You should go rest now. Don't worry, we'll take care of everything else here.	Or
 I... I see...	Io... Capisco...
 [Male]	[Maschio]
 I really appreciate it.	Lo apprezzo davvero.
-^FF0000*swallowed the serpent.*^000000	^FF0000*ha inghiottito il serpente.*^000000
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
 Yes, I have.	Sì, ce l'ho.
-The great serpent	Il grande serpente
-swallowed the sea.	ha inghiottito il mare.
-The eagle of the rainbow	L'aquila dell'arcobaleno
-swallowed the serpent.	ha inghiottito il serpente.
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
 Let me think about it.	Fammi pensare.
 North, to follow the currents.	A nord, seguendo le correnti.
 Nothing yet... Nothing has changed	Ancora niente... Niente è cambiato
@@ -60224,10 +60224,10 @@ sound different than the	suonano diverse da quelle
 ones I had heard. Hmmmm...	che avevo sentito. Hmmmm...
 If you don't mind, would you	Se non ti dispiace, potresti
 please tell me your name?	dirmi il tuo nome?
-*The great serpent*	*Il grande serpente*
-*swallowed the sea.*	*inghiottì il mare.*
-*The eagle of the rainbow*	*L'aquila dell'arcobaleno*
-*swallowed the serpent.*	*inghiottì il serpente.*
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
 ^FF0000*Then snake scales grew on*^000000	^FF0000*Poi squame di serpente crebbero sull'*^000000
 ^FF0000*the eagle, and it slowly died.*^000000	^FF0000*aquila, ed essa morì lentamente.*^000000
 ^3355FFRodafrian seemed very	^3355FFRodafrian sembrava molto
@@ -61216,8 +61216,8 @@ of my genius, generates a	genera un potente
 powerful magnetic field.	campo magnetico.
 The ruby engine's	Il campo magnetico del
 magnetic field operates	motore di rubino funziona
-according to the ^FF00003 Centrifuge	secondo la ^FF0000Teoria della
-Wavelength Theory^000000. Now,	Lunghezza d'Onda Centrifuga 3^000000. Ora,
+according to the ^FF00003 Centrifuge	secondo la ^FF00003 Centrifuge
+Wavelength Theory^000000. Now,	Wavelength Theory^000000. Ora,
 pearl inset sensors detect	i sensori incastonati di perle rilevano
 the amount of calibration...	il livello di calibrazione...
 Blah-blah--that's just	Bla-bla... in poche parole
@@ -63093,7 +63093,7 @@ you into a true warrior for	in un vero guerriero per
 Freya! Now follow me!	Freya! Ora seguimi!
 doing standing there?	fai lì impalato?
 Don't slack off! Come!	Non battere la fiacca! Forza!
-Rune-Midgarts Kingdom!^000000	del Regno di Rune-Midgarts!^000000
+Rune-Midgarts Kingdom!^000000	Rune-Midgarts Kingdom!^000000
 Focus your energy in	Concentra la tua energia
 your yell when you strike!	nel grido quando colpisci!
 Chop! 10 Times! Do it!	Colpisci! 10 volte! Forza!
@@ -82030,8 +82030,8 @@ I suggest meeting one	Ti consiglio di incontrare uno
 of the Rogue agents,	degli agenti Rogue,
 Marybell, in the Rogue	Marybell, nella Rogue
 Guild. The password you	Guild. La password che
-must give her is ''^0000FFThe	devi dirle è ''^0000FFL'
-dawn is yet to come^000000.''	alba deve ancora venire^000000.''
+must give her is ''^0000FFThe	devi dirle è ''^0000FFThe
+dawn is yet to come^000000.''	dawn is yet to come^000000.''
 That is all I can tell you.	È tutto ciò che posso dirti.
 Please give my regards to	Porta i miei saluti a
 Marybell for me, and catch	Marybell da parte mia, e prendi
@@ -82047,8 +82047,8 @@ to you without it!	con te senza!
 I suggest meeting	Ti consiglio di incontrare
 Marybell in the Rogue	Marybell nella Rogue
 Guild, and giving her the	Guild e di dirle la
-password, ''^0000FFThe dawn	password, ''^0000FFL'alba
-is yet to come^000000.''	deve ancora venire^000000.''
+password, ''^0000FFThe dawn	password, ''^0000FFThe dawn
+is yet to come^000000.''	is yet to come^000000.''
 ^666666*Sigh*^000000 It is my greatest	^666666*Sospiro*^000000 Il mio più grande
 wish that the knight master	desiderio è che il maestro dei cavalieri
 will allow me to rejoin the	mi permetta di rientrare nel
@@ -97980,23 +97980,23 @@ worship Freya. Our people	venerare Freya. Il nostro popolo
 will have revenge on them.	si vendicherà di loro.
 Mark my word, soldier.	Ricorda le mie parole, soldato.
 Now, repeat after me.	Ora, ripeti dopo di me.
-^FF0000as a devoted servant	^FF0000come devoto servitore
-of Goddess Freya	della dea Freya
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
 as a devoted servant	come devoto servitore
 of Goddess Freya, the	della dea Freya, la
 patron saint of the	santa patrona della
-^FF0000I pledge my honor to	^FF0000Giuro sul mio onore di
-overthrow our mortal enemy	rovesciare il nostro nemico mortale
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
 I pledge my honor to	Giuro sul mio onore di
 overthrow our mortal enemy,	rovesciare il nostro nemico mortale,
 Nothing will stay my hand.^000000	Nulla fermerà la mia mano.^000000
-^FF0000I shall devote	^FF0000Devolverò
-my entire life^000000	tutta la mia vita^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
 I shall devote my	Devolverò tutta la
 entire life to the	mia vita alla
 full recovery of	completa guarigione della
 Goddess Freya.^000000	dea Freya.^000000
-^FF0000Down with the	^FF0000Abbasso il
+^FF0000Down with the	^FF0000Down with the
 Down with the	Abbasso il
 Good. Now you know the	Bene. Ora sai che
 kind of attitude that you	atteggiamento devi avere
@@ -99642,8 +99642,8 @@ Identify.	Identificazione.
 password in 60 seconds.	password entro 60 secondi.
 Failure to do so will result	In caso contrario si verificherà
 in lockout. Please wait.	il blocco. Attendere prego.
-^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCper il potere di p-po-poi-po-poi-poin-poing
-GOD-POING. I NEVER LOSE!^000000	GOD-POING. NON PERDO MAI!^000000
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
 Time over.	Tempo scaduto.
 lockout. Access denied.	blocco. Accesso negato.
 override. Access granted.	override. Accesso consentito.

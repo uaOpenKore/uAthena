@@ -31430,8 +31430,8 @@ I am not going to forge any weapons.	我都不會鍛造任何武器。
 Even when I was actively forging weapons,	即使在我積極鍛造武器的時候，
 I didn't accept money from my clients.	我也不收客人的錢。
 You know why?	你知道為什麼嗎？
-It brings me bad luck ^4D4DFFto^000000	因為收錢會讓我 ^4D4DFF在鍛造好武器時^000000
-^4D4DFFforge a good weapon.^000000	^4D4DFF招來厄運。^000000
+It brings me bad luck ^4D4DFFto^000000	收錢會給我帶來厄運，我要的是 ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
 Therefore I didn't receive money from them.	所以我不收他們的錢。
 Well, I am not going to do so	嗯，就算你拿錢以外的東西給我，
 even if you offer me something else other than money	我也不會這麼做
@@ -31442,8 +31442,8 @@ I hope you stop bothering me	希望你別再來煩我了
 and trying your best for your work.	並且為你的工作盡全力。
 Ah...trying best does not always	啊……盡全力並不一定
 result in a success though.	就會成功。
-However, ^4D4DFFall the successful men^000000	不過，^4D4DFF歷史上所有成功的人^000000
-^4D4DFFin the history tried their best!^000000	^4D4DFF都是盡了全力的！^000000
+However, ^4D4DFFall the successful men^000000	不過，^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
 I hope you will remember that.	希望你會記住這一點。
 I used to tell this to my sons when they were alive.	我的兒子們還在世的時候，我常這樣告訴他們。
 Bah, I cannot believe	哼，我真不敢相信
@@ -32190,8 +32190,8 @@ that tablet piece?	那塊石板碎片嗎？
 Of course, in the	當然，為了
 interest of mankind,	人類的利益，
 I shall help you. But first,	我會幫你。但首先，
-report entitled, "^7151FFMonster Life	有一份題為「^7151FFGeffen 地區的
-in the Geffen Area^000000",	怪物生活^000000」的報告，
+report entitled, "^7151FFMonster Life	有一份題為「^7151FFMonster Life
+in the Geffen Area^000000",	in the Geffen Area^000000」的報告，
 from my student Enoz in	是我的學生 Enoz 在
 the Geffen Tower. Thank	Geffen 塔寫的。謝謝
 you, I appreciate your help.	你，感謝你的幫忙。
@@ -34252,8 +34252,8 @@ Try Green Liquid	試試綠色液體
 ^3355FFtext written on the paper.^000000	^3355FF細小的文字。^000000
 ^3355FFIt looks like some^000000	^3355FF看起來像是^000000
 ^3355FFkind of long poem...^000000	^3355FF一首很長的詩……^000000
-the snake. I am merely a ^3355FFlittle	蛇。我只是一個^3355FF迷途的小
-lost devil^000000 with four swords and	惡魔^000000，有四把劍，還有
+the snake. I am merely a ^3355FFlittle	蛇。我只是一個^3355FFlittle
+lost devil^000000 with four swords and	lost devil^000000，有四把劍，還有
 ^3355FFThis is a very^000000	^3355FF這是一首非常^000000
 ^3355FFstrange poem. What^000000	^3355FF奇怪的詩。它^000000
 ^3355FFcould it possibly mean?^000000	^3355FF到底是什麼意思？^000000
@@ -34280,8 +34280,8 @@ No time!	沒時間了！
 ^3355FFtime! For now, it would^000000	^3355FF快不夠了！目前^000000
 ^3355FFbe best for you to seach^000000	^3355FF你最好^000000
 ^3355FFevery inch of the cottage.^000000	^3355FF搜遍小屋的每一個角落。^000000
-the snake. I am merely a ^3355FFlittle^000000	那條蛇。我不過是一個^3355FF小小的^000000
-^3355FFlost devil^000000 with four swords and	^3355FF迷途惡魔^000000，帶著四把劍和
+the snake. I am merely a ^3355FFlittle^000000	那條蛇。我不過是一個^3355FFlittle^000000
+^3355FFlost devil^000000 with four swords and	^3355FFlost devil^000000，帶著四把劍和
 ^3355FFsnake sculptures.^000000	^3355FF蛇的雕像。^000000
 ^3355FFsnake sculptures. Wait!^000000	^3355FF蛇的雕像。等等！^000000
 ^3355FFperhaps they're related to^000000	^3355FF也許它們與^000000
@@ -46262,8 +46262,8 @@ Oh, and tell a friend!^000000	喔，還要告訴朋友喔！^000000
 [Researcher]	[研究員]
 so far.	到目前為止。
 [Billik]	[Billik]
-^FF0000*The great serpent*^000000	^FF0000*巨大的蛇*^000000
-^FF0000*swallowed the sea.*^000000	^FF0000*吞噬了大海。*^000000
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
 Why are you here?	你為什麼在這裡？
 Water	水
 Give up.	放棄吧。
@@ -46432,7 +46432,7 @@ Err...	呃……
 [A man of Riehart Family]	[Riehart 家族的男子]
 [Crayu]	[Crayu]
 [Mystic Lady]	[神秘女士]
-^FF0000*The eagle of the rainbow*^000000	^FF0000*彩虹之鷹*^000000
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
 My name is %s.	我的名字是 %s。
 [Phrenetan]	[Phrenetan]
 Me?	我嗎？
@@ -46578,12 +46578,12 @@ You should go rest now. Don't worry, we'll take care of everything else here.	�
 I... I see...	我……我明白了……
 [Male]	[男性]
 I really appreciate it.	真的非常感謝你。
-^FF0000*swallowed the serpent.*^000000	^FF0000*吞下了巨蛇。*^000000
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
 Yes, I have.	是的，我有。
-The great serpent	巨大的蛇
-swallowed the sea.	吞下了大海。
-The eagle of the rainbow	彩虹之鷹
-swallowed the serpent.	吞下了巨蛇。
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
 Let me think about it.	讓我想一想。
 North, to follow the currents.	往北，順著洋流前進。
 Nothing yet... Nothing has changed	還沒有任何發現……水流
@@ -50058,7 +50058,7 @@ sound different than the	*巨大的蛇*
 ones I had heard. Hmmmm...	*吞下了大海。*
 If you don't mind, would you	*彩虹之鷹*
 please tell me your name?	*吞下了蛇。*
-*swallowed the serpent.*	高興，並開始閱讀
+*swallowed the serpent.*	*swallowed the serpent.*
 happy and began to read	Karlomoff，還狠狠地
 through Karlomoff's report.	數落了他一頓！我想……
 For now, it would be best	我想我讓他認清了自己的身分。
@@ -51006,8 +51006,8 @@ of my genius, generates a	會產生
 powerful magnetic field.	強大的磁場。
 The ruby engine's	紅寶石引擎的
 magnetic field operates	磁場依照
-according to the ^FF00003 Centrifuge	^FF00003 離心
-Wavelength Theory^000000. Now,	波長理論^000000 運作。接著，
+according to the ^FF00003 Centrifuge	^FF00003 Centrifuge
+Wavelength Theory^000000. Now,	Wavelength Theory^000000 運作。接著，
 pearl inset sensors detect	珍珠鑲嵌的感應器會偵測
 the amount of calibration...	校準的程度……
 Blah-blah--that's just	嘰哩呱啦——大概
@@ -52840,7 +52840,7 @@ doing standing there?	站在那裡做什麼？
 Don't slack off! Come!	不要偷懶！過來！
 Odin	Odin
 Thor	Thor
-Rune-Midgarts Kingdom!^000000	Rune-Midgarts 王國！^000000
+Rune-Midgarts Kingdom!^000000	Rune-Midgarts Kingdom!^000000
 Focus your energy in	揮擊的時候，要把力量
 your yell when you strike!	集中在你的吶喊上！
 Chop! 10 Times! Do it!	劈！10 次！開始！
@@ -71340,8 +71340,8 @@ I suggest meeting one	我建議你去見見
 of the Rogue agents,	Rogue 的探員之一，
 Marybell, in the Rogue	Marybell，她在 Rogue
 Guild. The password you	公會。你必須對她說的
-must give her is ''^0000FFThe	暗號是「^0000FF黎明
-dawn is yet to come^000000.''	尚未到來^000000」。
+must give her is ''^0000FFThe	暗號是「^0000FFThe
+dawn is yet to come^000000.''	dawn is yet to come^000000」。
 That is all I can tell you.	我能告訴你的就這些了。
 Please give my regards to	請替我向
 Marybell for me, and catch	Marybell 問好，並抓住
@@ -71357,8 +71357,8 @@ to you without it!	跟你說話！
 I suggest meeting	我建議你去 Rogue
 Marybell in the Rogue	公會見 Marybell，
 Guild, and giving her the	並告訴她
-password, ''^0000FFThe dawn	暗號「^0000FF黎明
-is yet to come^000000.''	尚未到來^000000」。
+password, ''^0000FFThe dawn	暗號「^0000FFThe dawn
+is yet to come^000000.''	is yet to come^000000」。
 ^666666*Sigh*^000000 It is my greatest	^666666*嘆氣*^000000 我最大的
 wish that the knight master	心願，就是騎士團長
 will allow me to rejoin the	能允許我重回
@@ -85891,23 +85891,23 @@ worship Freya. Our people	崇拜 Freya 的自由。我們的族人
 will have revenge on them.	一定會向他們復仇。
 Mark my word, soldier.	士兵，記住我的話。
 Now, repeat after me.	現在，跟著我複誦。
-^FF0000as a devoted servant	^FF0000作為女神 Freya
-of Goddess Freya	的虔誠僕人
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
 as a devoted servant	作為女神 Freya
 of Goddess Freya, the	的虔誠僕人，
 patron saint of the	守護聖者的
-^FF0000I pledge my honor to	^FF0000我以我的榮譽發誓，
-overthrow our mortal enemy	要推翻我們不共戴天的敵人
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
 I pledge my honor to	我以我的榮譽發誓，
 overthrow our mortal enemy,	要推翻我們不共戴天的敵人，
 Nothing will stay my hand.^000000	沒有任何事能阻止我的手。^000000
-^FF0000I shall devote	^FF0000我將奉獻
-my entire life^000000	我的一生^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
 I shall devote my	我將把我的
 entire life to the	一生奉獻給
 full recovery of	讓女神 Freya
 Goddess Freya.^000000	完全康復。^000000
-^FF0000Down with the	^FF0000打倒
+^FF0000Down with the	^FF0000Down with the
 Down with the	打倒
 Good. Now you know the	很好。現在你知道
 kind of attitude that you	身為侍奉 Freya 的
@@ -124934,9 +124934,9 @@ I finally created the ^0000FFpoison	我終於做出了^0000FF毒藥
 he wished to create^000000!	他想要製造的東西^000000！
 Oh, please deliver	喔，請送給
 you to ^FF0000Mr. Karlomoff^000000, who	給^FF0000 Karlomoff 先生^000000，他
-*The great serpent*	*偉大的巨蛇*
-*swallowed the sea.*	*吞噬了大海。*
-*The eagle of the rainbow*	*彩虹之鷹*
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
 ^FF0000*Then snake scales grew on*^000000	^FF0000*然後蛇鱗長滿了*^000000
 ^FF0000*the eagle, and it slowly died.*^000000	^FF0000*那隻鷹，牠慢慢地死去。*^000000
 ^3355FFRodafrian seemed very	^3355FFRodafrian 似乎非常
@@ -126551,8 +126551,8 @@ that old act that way, but	那個老傢伙會那樣，不過
 ^8B0000*Beep Boop*^000000	^8B0000*嗶嗶啵啵*^000000
 password in 60 seconds.	密碼。
 Failure to do so will result	若未照做將會
-^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBC以 p-po-poi-po-poi-poin-poing 之力
-GOD-POING. I NEVER LOSE!^000000	GOD-POING。我從不會輸！^000000
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
 will initiate lockout.	將啟動鎖定。
 You cannot enter.^000000	你不能進入。^000000
 will be refreshed. Here goes!	將會重新整理。開始囉！

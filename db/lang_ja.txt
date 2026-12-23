@@ -40617,8 +40617,8 @@ I am not going to forge any weapons.	わしは武器を鍛える気はない。
 Even when I was actively forging weapons,	現役で武器を鍛えていた頃も、
 I didn't accept money from my clients.	客から金は受け取らなかった。
 You know why?	なぜだかわかるか？
-It brings me bad luck ^4D4DFFto^000000	金を受け取ると、^4D4DFF良い武器を鍛える^000000
-^4D4DFFforge a good weapon.^000000	^4D4DFFための運に見放されるからじゃ。^000000
+It brings me bad luck ^4D4DFFto^000000	金を受け取ると運が逃げるのじゃ。わしの望みは ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
 Therefore I didn't receive money from them.	だから客から金は受け取らなかったのじゃ。
 Well, I am not going to do so	まあ、わしは鍛えるつもりはないぞ。
 even if you offer me something else other than money	金以外のものを差し出されてもな。
@@ -40629,8 +40629,8 @@ I hope you stop bothering me	わしの邪魔をするのはやめて、
 and trying your best for your work.	自分の仕事に精を出すがよい。
 Ah...trying best does not always	ああ……精一杯やっても、
 result in a success though.	必ずしも成功するとは限らんがな。
-However, ^4D4DFFall the successful men^000000	だが、^4D4DFF歴史上の成功者は皆、^000000
-^4D4DFFin the history tried their best!^000000	^4D4DFF精一杯努力したのじゃ！^000000
+However, ^4D4DFFall the successful men^000000	だが、^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
 I hope you will remember that.	それを覚えておいてほしい。
 I used to tell this to my sons when they were alive.	息子たちが生きていた頃、よくこう言い聞かせたものじゃ。
 Bah, I cannot believe	ふん、信じられんな。
@@ -43590,8 +43590,8 @@ Try Green Liquid	緑の液体を試す
 ^3355FFtext written on the paper.^000000	^3355FF文字を浮かび上がらせている。^000000
 ^3355FFIt looks like some^000000	^3355FFどうやら長い詩の^000000
 ^3355FFkind of long poem...^000000	^3355FFようだ……^000000
-the snake. I am merely a ^3355FFlittle	蛇。私はただの^3355FF小さな
-lost devil^000000 with four swords and	迷える悪魔^000000、四本の剣と
+the snake. I am merely a ^3355FFlittle	蛇。私はただの^3355FFlittle
+lost devil^000000 with four swords and	lost devil^000000、四本の剣と
 ^3355FFThis is a very^000000	^3355FFとても^000000
 ^3355FFstrange poem. What^000000	^3355FF奇妙な詩だ。一体^000000
 ^3355FFcould it possibly mean?^000000	^3355FFどういう意味だろう？^000000
@@ -43618,8 +43618,8 @@ No time!	時間がない！
 ^3355FFtime! For now, it would^000000	^3355FFなくなってきた！今は^000000
 ^3355FFbe best for you to seach^000000	^3355FF小屋の隅々まで^000000
 ^3355FFevery inch of the cottage.^000000	^3355FF調べるのが最善だろう。^000000
-the snake. I am merely a ^3355FFlittle^000000	蛇。私はただの^3355FF小さな^000000
-^3355FFlost devil^000000 with four swords and	^3355FF迷える悪魔^000000、四本の剣と
+the snake. I am merely a ^3355FFlittle^000000	蛇。私はただの^3355FFlittle^000000
+^3355FFlost devil^000000 with four swords and	^3355FFlost devil^000000、四本の剣と
 ^3355FFsnake sculptures.^000000	^3355FF蛇の彫刻。^000000
 ^3355FFsnake sculptures. Wait!^000000	^3355FF蛇の彫刻。待てよ！^000000
 ^3355FFperhaps they're related to^000000	^3355FFもしかすると、これは^000000
@@ -55254,8 +55254,8 @@ Oh, and tell a friend!^000000	あ、お友達にも教えてくださいね！^0
 [Researcher]	[研究者]
 so far.	今のところは。
 [Billik]	[Billik]
-^FF0000*The great serpent*^000000	^FF0000*大いなる蛇は*^000000
-^FF0000*swallowed the sea.*^000000	^FF0000*海を呑み込んだ。*^000000
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
 Why are you here?	なぜここにいるのですか？
 Water	水
 Give up.	あきらめる。
@@ -55402,7 +55402,7 @@ Err...	えっと……
 [A man of Riehart Family]	[Riehart家の男]
 [Crayu]	[Crayu]
 [Mystic Lady]	[神秘的な女性]
-^FF0000*The eagle of the rainbow*^000000	^FF0000*虹の鷲*^000000
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
 My name is %s.	私の名前は%sです。
 [Phrenetan]	[Phrenetan]
 Me?	私？
@@ -55540,12 +55540,12 @@ You should go rest now. Don't worry, we'll take care of everything else here.	�
 I... I see...	そ……そうですか……
 [Male]	[男性]
 I really appreciate it.	本当に感謝しています。
-^FF0000*swallowed the serpent.*^000000	^FF0000*蛇を飲み込んだ。*^000000
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
 Yes, I have.	はい、持っています。
-The great serpent	大蛇は
-swallowed the sea.	海を飲み込んだ。
-The eagle of the rainbow	虹の鷲は
-swallowed the serpent.	蛇を飲み込んだ。
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
 [Kaanu]	[Kaanu]
 Let me think about it.	少し考えさせてください。
 [Wainatan]	[Wainatan]
@@ -58998,10 +58998,10 @@ sound different than the	私が聞いたものとは
 ones I had heard. Hmmmm...	違いますね。うーん……
 If you don't mind, would you	よろしければ、お名前を
 please tell me your name?	教えていただけませんか？
-*The great serpent*	*大蛇は*
-*swallowed the sea.*	*海を飲み込んだ。*
-*The eagle of the rainbow*	*虹の鷲は*
-*swallowed the serpent.*	*大蛇を飲み込んだ。*
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
 ^FF0000*Then snake scales grew on*^000000	^FF0000*やがて鷲に蛇の鱗が生え、*^000000
 ^FF0000*the eagle, and it slowly died.*^000000	^FF0000*ゆっくりと死んでいった。*^000000
 ^3355FFRodafrian seemed very	^3355FFRodafrianはとても嬉しそうに
@@ -61826,7 +61826,7 @@ you into a true warrior for	真の戦士に鍛え上げてやる！さあ、つ�
 Freya! Now follow me!	そこで何を
 doing standing there?	している？
 Don't slack off! Come!	サボるな！来い！
-Rune-Midgarts Kingdom!^000000	Rune-Midgarts王国のために！^000000
+Rune-Midgarts Kingdom!^000000	Rune-Midgarts Kingdom!^000000
 Focus your energy in	打ち込むときは
 your yell when you strike!	気合いを込めて叫べ！
 Chop! 10 Times! Do it!	斬れ！10回だ！やれ！
@@ -94212,23 +94212,23 @@ worship Freya. Our people	我らは許さん。同胞は
 will have revenge on them.	奴らに必ず復讐する。
 Mark my word, soldier.	よく覚えておけ、兵士。
 Now, repeat after me.	では、私に続いて復唱しろ。
-^FF0000as a devoted servant	^FF0000忠実なる僕として
-of Goddess Freya	女神Freyaの
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
 as a devoted servant	忠実な僕として、
 of Goddess Freya, the	女神Freyaの
 patron saint of the	守護聖人に
-^FF0000I pledge my honor to	^FF0000我は名誉にかけて誓う
-overthrow our mortal enemy	我らの不倶戴天の敵を
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
 I pledge my honor to	我は名誉にかけて誓う
 overthrow our mortal enemy,	我らの不倶戴天の敵を
 Nothing will stay my hand.^000000	何者も我が手を止めることはできない。^000000
-^FF0000I shall devote	^FF0000我は捧げる
-my entire life^000000	我が生涯のすべてを^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
 I shall devote my	我が生涯のすべてを
 entire life to the	女神Freyaの
 full recovery of	完全なる復活のために
 Goddess Freya.^000000	捧げる。^000000
-^FF0000Down with the	^FF0000打倒せよ
+^FF0000Down with the	^FF0000Down with the
 Down with the	打倒せよ
 Good. Now you know the	よろしい。これで、Freyaに仕える
 kind of attitude that you	聖戦士として持つべき
@@ -95727,8 +95727,8 @@ Identify.	行ってください。
 password in 60 seconds.	60秒以内にパスワードを入力してください。
 Failure to do so will result	入力しない場合は
 in lockout. Please wait.	ロックアウトします。しばらくお待ちください。
-^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCポ、ポ、ポイ、ポイ、ポイント、ポイングの力により
-GOD-POING. I NEVER LOSE!^000000	GOD-POING。俺は絶対に負けない！^000000
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
 Time over.	時間切れです。
 lockout. Access denied.	ロックアウト。アクセスを拒否します。
 override. Access granted.	オーバーライド。アクセスを許可します。
@@ -123647,7 +123647,7 @@ from the Prontera Library	Prontera図書館から
 I borrowed some money	私はお金を借りたんです
 from this loan shark	Albertaにいる
 named ^0000FFBelder^000000 in Alberta.	^0000FFBelder^000000という高利貸しから。
-according to the ^FF00003 Centrifuge	^FF00003 Centrifugeの
+according to the ^FF00003 Centrifuge	^FF00003 Centrifuge
 Wavelength Theory^000000. Now,	Wavelength Theory^000000に従って。さて、
 the joint until you hear	カチッと音がするまで
 a ^0000FFclick^000000. You'll break it	関節を^0000FFひねってください^000000。折れてしまいますよ
