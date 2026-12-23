@@ -58336,9 +58336,9 @@ Can... 'Cans for Kittens'?	¿Pue... 'Latas para Gatitos'?
 Play the game.	Jugar el juego.
 Ask about the game rules.	Preguntar por las reglas del juego.
 I can see that you also need some rest. Feel free to relax for a while. How about taking a walk around the village? I insist~!	Veo que tú también necesitas descansar. Siéntete libre de relajarte un rato. ¿Qué tal si das un paseo por la aldea? ¡¡Insisto~!!
-Oh! And when you meet the cat, make sure to say 'Come back'. That is the password. And don't forget to tell our Director I was with you all the time!!	¡Ah! Y cuando encuentres al gato, asegúrate de decirle 'Vuelve'. Esa es la contraseña. ¡¡Y no olvides decirle a nuestro Director que estuve contigo todo el tiempo!!
+Oh! And when you meet the cat, make sure to say 'Come back'. That is the password. And don't forget to tell our Director I was with you all the time!!	¡Ah! Y cuando encuentres al gato, asegúrate de decirle 'Come back'. Esa es la contraseña. ¡¡Y no olvides decirle a nuestro Director que estuve contigo todo el tiempo!!
 I can see that you also need some rest meow. Feel free to relax for a while meow. How about taking a walk around the village meow? I insist meow~!	Veo que tú también necesitas descansar, miau. Siéntete libre de relajarte un rato, miau. ¿Qué tal si das un paseo por la aldea, miau? ¡Insisto, miau~!
-Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!	¡Ah! Y cuando encuentres al gato, asegúrate de decirle 'Vuelve', miau. Esa es la contraseña, miau. ¡¡Y no olvides decirle a nuestro Director que estuve contigo todo el tiempo, miau!!
+Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!	¡Ah! Y cuando encuentres al gato, asegúrate de decirle 'Come back', miau. Esa es la contraseña, miau. ¡¡Y no olvides decirle a nuestro Director que estuve contigo todo el tiempo, miau!!
 Our Cat Gamers Director asked this. I should make you do this errand.	Nuestro Director de Gatos Gamers pidió esto. Debo hacer que cumplas este encargo.
 Afterwards, you can report to our Cat Gamers Director. Off you go!!	Después, puedes informar a nuestro Director de Gatos Gamers. ¡¡Ve ahora!!
 Cannot proceed because you have too many items in your possession.	No se puede continuar porque llevas demasiados objetos.
@@ -62059,8 +62059,8 @@ keeping the coins concealed.	manteniendo las monedas ocultas.
 The other person, the	La otra persona, quien
 guesser, will then declare	adivina, deberá declarar
 a guess on whether the total	si el valor total de las
-value of the coins is ^0000FFOdd^000000 or	monedas es ^0000FFImpar^000000 o
-^0000FFEven^000000. Afterwards, the coin	^0000FFPar^000000. Después, quien agita
+value of the coins is ^0000FFOdd^000000 or	monedas es ^0000FFOdd^000000 o
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000. Después, quien agita
 shaker reveals the coins...	las monedas las revela...
 If the guesser is right,	Si quien adivina acierta,
 then he wins the round.	gana la ronda.
@@ -62072,7 +62072,7 @@ We each take turns,	Nos turnamos,
 switching roles.	intercambiando los roles.
 If it's your turn to	Si es tu turno de
 guess, remember to	adivinar, recuerda
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	decir ^0000FFImpar^000000 o ^0000FFPar^000000.
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	decir ^0000FFOdd^000000 o ^0000FFEven^000000.
 Lastly, I'm the house,	Por último, yo soy la casa,
 so I'll charge a game	así que cobraré una cuota
 participation fee. It's	de participación. No es
@@ -62081,7 +62081,7 @@ We're only playing for fun,	Solo jugamos por diversión,
 not to break the bank.	no para dejar a nadie en la ruina.
 Okay, you won.	Está bien, ganaste.
 You can only declare	Solo puedes declarar
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	tu respuesta como ^0000FFImpar^000000 o ^0000FFPar^000000.
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	tu respuesta como ^0000FFOdd^000000 o ^0000FFEven^000000.
 Please try entering it again.	Por favor, intenta ingresarla de nuevo.
 Looks like I won!	¡Parece que gané!
 Nice job. I didn't	Buen trabajo. No esperaba
@@ -82944,7 +82944,7 @@ Good, let's get started!	¡Bien, comencemos!
 I'll let you go first~	Te dejaré empezar a ti~
 *Shake Shake*	*Sacude Sacude*
 Odd or Even?	¿Par o impar?
-Well, it's ^0000FFEven^000000.	Bien, es ^0000FFPar^000000.
+Well, it's ^0000FFEven^000000.	Bien, es ^0000FFEven^000000.
 I won.	Yo gané.
 Ah, you win this round.	Ah, tú ganas esta ronda.
 However, the game has	Sin embargo, el juego
@@ -82960,14 +82960,14 @@ time, I'll be the one	vez yo seré quien
 declaring my guess,	diga su predicción,
 and you'll shake the coins.	y tú agitarás las monedas.
 (^666666What should I guess?^000000)	(^666666¿Qué debería adivinar?^000000)
-It's ^0000FFOdd^000000, isn't it?	Es ^0000FFImpar^000000, ¿verdad?
+It's ^0000FFOdd^000000, isn't it?	Es ^0000FFOdd^000000, ¿verdad?
 It's Even, isn't it?	Es Par, ¿verdad?
 I lost?	¿Perdí?
-So it's ^0000FFOdd^000000...	Así que es ^0000FFImpar^000000...
+So it's ^0000FFOdd^000000...	Así que es ^0000FFOdd^000000...
 It's odd, isn't it?	Es impar, ¿verdad?
 I lost, huh?	¿Perdí, eh?
-So it was ^0000ffEven^000000...	Así que era ^0000ffPar^000000...
-It's ^0000FFEven^000000, isn't it?	Es ^0000FFPar^000000, ¿verdad?
+So it was ^0000ffEven^000000...	Así que era ^0000ffEven^000000...
+It's ^0000FFEven^000000, isn't it?	Es ^0000FFEven^000000, ¿verdad?
 Ooh, this is exciting~	Ooh, esto es emocionante~
 We each both won a round:	Cada uno ganó una ronda:
 the next round will decide	¡la siguiente ronda decidirá
@@ -85690,7 +85690,7 @@ has a message for me?!	tiene un mensaje para mí?!
 Oh, I'm soooo honored~	Ohhh, qué honor~
 Tell me what that fink	¡Dime qué tiene que decir
 has to say, line by line!	ese soplón, línea por línea!
-''Hopeless bastard?!''	¿''Bastardo sin remedio''?!
+''Hopeless bastard?!''	¿''Hopeless bastard''?!
 Well, at least he had	Bueno, al menos tuvo
 the stomach to say that.	el valor de decirlo.
 Through somebody else	¡Aunque sea por medio
@@ -115284,7 +115284,7 @@ You found out why did Ketchup left the Cat gamers.	Descubriste por qué Ketchup 
 Let's look for the other cats.	Busquemos a los otros gatos.
 Ketchup gives you an apologetic look and runs away.	Ketchup te mira con aire de disculpa y huye corriendo.
 He probably did something bad already.	Seguramente ya hizo algo malo.
-What is this? What do you mean by 'Come back'...?	¿Qué es esto? ¿Qué quieres decir con 'Regresa'...?
+What is this? What do you mean by 'Come back'...?	¿Qué es esto? ¿Qué quieres decir con 'Come back'...?
 You've delivered the message.	Has entregado el mensaje.
 It seems you need to find Ketchup one more time.	Parece que necesitas encontrar a Ketchup una vez más.
 Ketchup ran away once again.	Ketchup volvió a huir.
@@ -115572,13 +115572,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	Cuando jugamos mucho, hace un calor terrible, yo~ Los gatos enloquecidos dan miedo, yo~ Necesitamos Ice Piece o Ice Cream, yo~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Consíguenos 10 Ice Piece o 10 Ice Cream, y repórtate con nuestro Director de Cat Gamers, yo~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Orden del Director de Cat Gamers, yo~ Encuentra a Eryu, que le tiene miedo al Director, yo~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Eryu y decirle 'Regresa', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Eryu y decirle 'Come back', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Orden del Director de Cat Gamers, yo~ Encuentra a Stew, que le tiene miedo al Director, yo~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Stew y decirle 'Regresa', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Stew y decirle 'Come back', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Orden del Director de Cat Gamers, yo~ Encuentra a Ketchup, que le tiene miedo al Director, yo~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Ketchup y decirle 'Regresa', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Ketchup y decirle 'Come back', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Orden del Director de Cat Gamers, yo~ Encuentra a Eff, que le tiene miedo al Director, yo~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Eff y decirle 'Regresa', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Debes encontrar a Eff y decirle 'Come back', yo~ Repórtate con nuestro Director de Cat Gamers, yo~
 You didn't keep your promise. I have no business with you.	No cumpliste tu promesa. No tengo nada que tratar contigo.
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	No estás calificado. Mmm... No sé cómo conseguiste esto, pero no podemos practicar contigo. Regresa.
 Do not bother me. I am waiting for my practicing partner.	No me molestes. Estoy esperando a mi compañero de práctica.
@@ -115644,10 +115644,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	Lleva 5 Lemon a 
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo es un buen lugar para que viva un gato. Pero se calienta con facilidad.
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	En un día caluroso como este, nos vendrían bien unas Ice Piece o Ice Cream.
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Consigue 10 Ice Piece o 10 Ice Cream. Nuestro Director de Cat Gamers sabrá qué hacer con ellos.
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Eryu de Malangdo y dile 'Regresa' en voz alta y clara.
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Stew de Malangdo y dile 'Regresa' en voz alta y clara.
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Ketchup de Malangdo y dile 'Regresa' en voz alta y clara.
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Eff de Malangdo y dile 'Regresa' en voz alta y clara.
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Eryu de Malangdo y dile 'Come back' en voz alta y clara.
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Stew de Malangdo y dile 'Come back' en voz alta y clara.
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Ketchup de Malangdo y dile 'Come back' en voz alta y clara.
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Encuentra al gato Eff de Malangdo y dile 'Come back' en voz alta y clara.
 You cannot challenge this Flag Game unless you are done with your assigned work.	No puedes participar en este Juego de Banderas hasta terminar el trabajo que se te asignó.
 Not everyone can challenge just because they have the certificate.	No cualquiera puede participar solo por tener el certificado.
 Ok, let's practice until a challenger comes!!	¡Bien, practiquemos hasta que llegue un retador!

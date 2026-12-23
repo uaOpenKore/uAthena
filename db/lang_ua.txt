@@ -65970,7 +65970,7 @@ has a message for me?!	є для мене повідомлення?!
 Oh, I'm soooo honored~	О, яка ве-е-елика честь~
 Tell me what that fink	Кажи, що цей щур
 has to say, line by line!	передав, рядок за рядком!
-''Hopeless bastard?!''	«Безнадійний покидьок?!»
+''Hopeless bastard?!''	«Hopeless bastard»
 Well, at least he had	Що ж, принаймні йому
 the stomach to say that.	вистачило духу це сказати.
 Through somebody else	Хоч і через когось
@@ -66838,7 +66838,7 @@ they still want me to do	вони досі хочуть, щоб я
 something for them. Hmmm...	щось для них зробив. Гм-м...
 I get the feeling that	У мене таке відчуття, що
 all of their suffering	всі їхні страждання
-is tied to the ^FF0000Rekenber	пов'язані з ^FF0000Корпорацією
+is tied to the ^FF0000Rekenber	пов'язані з ^FF0000Rekenber
 Corporation^000000 and that	Rekenber^000000 і тією
 ^FF0000Regenschirm Laboratory^000000.	^FF0000Лабораторією Regenschirm^000000.
 Greetings, and welcome	Вітаємо, ласкаво просимо
@@ -74755,7 +74755,7 @@ Welcome to our pub.	Ласкаво просимо до нашого пабу.
 I'm Alexandre of ^3131FF'Pub Stream'^000000. You can call me 'Sasha'.	Я Олександр із ^3131FF«Пабу Потік»^000000. Можете звати мене «Саша».
 Ask him about Mikhail.	Спитати його про Михайла.
 Order a drink.	Замовити напій.
-Sasha, has a little boy called 'Mikhail' came here?	Сашо, сюди не приходив маленький хлопчик на ім'я «Михайло»?
+Sasha, has a little boy called 'Mikhail' came here?	Сашо, сюди не приходив маленький хлопчик на ім'я «Mikhail»?
 Are you talking about the cute little boy? Yes he has came here.	Ви про того милого хлопчика? Так, він приходив.
 He looked pale and needed a high-strength adhesive .	Він був блідий і шукав дуже міцний клей.
 So what did you say ?	І що ви сказали?
@@ -113886,7 +113886,7 @@ You found out why did Ketchup left the Cat gamers.	Ти з'ясував, чому Ketchup пок
 Let's look for the other cats.	Пошукаймо інших котів.
 Ketchup gives you an apologetic look and runs away.	Ketchup кидає на тебе винуватий погляд і тікає.
 He probably did something bad already.	Мабуть, він уже щось накоїв.
-What is this? What do you mean by 'Come back'...?	Що це? Що означає «Повернися»...?
+What is this? What do you mean by 'Come back'...?	Що це? Що означає «Come back»...?
 You've delivered the message.	Ти передав повідомлення.
 It seems you need to find Ketchup one more time.	Схоже, треба ще раз знайти Ketchup.
 Ketchup ran away once again.	Ketchup знову втік.
@@ -114158,13 +114158,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	Коли ми багато граємо, стає шалено спекотно, йо~ Скажені коти страшні, йо~ Нам потрібні Ice Piece чи Ice Cream, йо~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Дістань нам 10 Ice Piece або 10 Ice Cream і доповідай нашому Директорові котів-гравців, йо~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Наказ Директора котів-гравців, йо~ Знайди Eryu, який боїться Директора, йо~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Eryu й сказати йому «Повернися», йо~ доповідай нашому Директорові котів-гравців, йо~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Eryu й сказати йому «Come back», йо~ доповідай нашому Директорові котів-гравців, йо~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Наказ Директора котів-гравців, йо~ Знайди Stew, який боїться Директора, йо~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Stew і сказати йому «Повернися», йо~ доповідай нашому Директорові котів-гравців, йо~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Stew і сказати йому «Come back», йо~ доповідай нашому Директорові котів-гравців, йо~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Наказ Директора котів-гравців, йо~ Знайди Ketchup, який боїться Директора, йо~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Ketchup і сказати йому «Повернися», йо~ доповідай нашому Директорові котів-гравців, йо~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Ketchup і сказати йому «Come back», йо~ доповідай нашому Директорові котів-гравців, йо~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Наказ Директора котів-гравців, йо~ Знайди Eff, який боїться Директора, йо~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Eff і сказати йому «Повернися», йо~ доповідай нашому Директорові котів-гравців, йо~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Мусиш знайти Eff і сказати йому «Come back», йо~ доповідай нашому Директорові котів-гравців, йо~
 You didn't keep your promise. I have no business with you.	Ти не дотримав обіцянки. Мені нема до тебе діла.
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	У тебе немає права. Хм... Не знаю, як ти це отримав, але тренуватися з тобою ми не можемо. Іди назад.
 Do not bother me. I am waiting for my practicing partner.	Не турбуй мене. Я чекаю на спаринг-партнера.
@@ -114229,10 +114229,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	Віднеси 5 Lemon 
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo — гарне місце для котячого життя. Але тут легко стає спекотно.
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	У такі спекотні дні нам не завадили б Ice Piece чи Ice Cream.
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Дістань 10 Ice Piece або 10 Ice Cream. Наш Директор котів-гравців знатиме, що з ними робити.
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Eryu з Malangdo й гучно й чітко скажи «Повернися».
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Stew з Malangdo й гучно й чітко скажи «Повернися».
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Ketchup з Malangdo й гучно й чітко скажи «Повернися».
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Eff з Malangdo й гучно й чітко скажи «Повернися».
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Eryu з Malangdo й гучно й чітко скажи «Come back».
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Stew з Malangdo й гучно й чітко скажи «Come back».
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Ketchup з Malangdo й гучно й чітко скажи «Come back».
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Знайди кота Eff з Malangdo й гучно й чітко скажи «Come back».
 You cannot challenge this Flag Game unless you are done with your assigned work.	Ти не можеш узяти участь у грі з прапорцями, доки не виконаєш доручену роботу.
 Not everyone can challenge just because they have the certificate.	Не кожен може взяти участь лише тому, що має сертифікат.
 Ok, let's practice until a challenger comes!!	Гаразд, тренуймося, доки не прийде претендент!!

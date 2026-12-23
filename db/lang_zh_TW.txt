@@ -51219,7 +51219,7 @@ We each take turns,	我們輪流進行，
 switching roles.	交換角色。
 If it's your turn to	如果輪到你
 guess, remember to	猜，記得
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	要喊出^0000FF單數^000000或^0000FF雙數^000000。
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	要喊出^0000FFOdd^000000或^0000FFEven^000000。
 Lastly, I'm the house,	最後，我是莊家，
 so I'll charge a game	所以要收取遊戲
 participation fee. It's	參加費。
@@ -51228,7 +51228,7 @@ We're only playing for fun,	我們只是玩玩而已，
 not to break the bank.	不是要傾家蕩產。
 Okay, you won.	好吧，你贏了。
 You can only declare	你只能把你的猜測
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	宣告為^0000FF單數^000000或^0000FF雙數^000000。
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	宣告為^0000FFOdd^000000或^0000FFEven^000000。
 Please try entering it again.	請再輸入一次。
 Looks like I won!	看來我贏了！
 Nice job. I didn't	幹得好。我沒
@@ -71619,7 +71619,7 @@ Good, let's get started!	好，開始吧！
 I'll let you go first~	讓你先來~
 *Shake Shake*	*搖搖搖*
 Odd or Even?	單還是雙？
-Well, it's ^0000FFEven^000000.	嗯，是^0000FF雙^000000。
+Well, it's ^0000FFEven^000000.	嗯，是^0000FFEven^000000。
 I won.	我贏了。
 Ah, you win this round.	啊，這一回合你贏了。
 However, the game has	不過，遊戲才
@@ -71635,14 +71635,14 @@ time, I'll be the one	由我來
 declaring my guess,	猜，
 and you'll shake the coins.	而你來搖硬幣。
 (^666666What should I guess?^000000)	（^666666我該猜什麼呢？^000000）
-It's ^0000FFOdd^000000, isn't it?	是^0000FF單^000000，對吧？
+It's ^0000FFOdd^000000, isn't it?	是^0000FFOdd^000000，對吧？
 It's Even, isn't it?	是雙，對吧？
 I lost?	我輸了？
-So it's ^0000FFOdd^000000...	原來是^0000FF單^000000……
+So it's ^0000FFOdd^000000...	原來是^0000FFOdd^000000……
 It's odd, isn't it?	是單，對吧？
 I lost, huh?	我輸了啊？
-So it was ^0000ffEven^000000...	原來是^0000ff雙^000000……
-It's ^0000FFEven^000000, isn't it?	是^0000FF雙^000000，對吧？
+So it was ^0000ffEven^000000...	原來是^0000ffEven^000000……
+It's ^0000FFEven^000000, isn't it?	是^0000FFEven^000000，對吧？
 Ooh, this is exciting~	喔，真刺激~
 We each both won a round:	我們各贏了一回合：
 the next round will decide	下一回合將決定
@@ -74064,7 +74064,7 @@ has a message for me?!	有訊息要給我？！
 Oh, I'm soooo honored~	喔，我真是太榮幸了~
 Tell me what that fink	告訴我那個叛徒
 has to say, line by line!	說了什麼，一句一句說！
-''Hopeless bastard?!''	「無可救藥的混蛋？！」
+''Hopeless bastard?!''	「Hopeless bastard」
 Well, at least he had	嗯，至少他
 the stomach to say that.	有膽說出這句話。
 Through somebody else	雖然是透過別人！
@@ -102003,7 +102003,7 @@ You found out why did Ketchup left the Cat gamers.	你查出了 Ketchup 離開 C
 Let's look for the other cats.	我們去找其他的貓吧。
 Ketchup gives you an apologetic look and runs away.	Ketchup 帶著歉意看了你一眼，然後跑掉了。
 He probably did something bad already.	他大概已經做了什麼壞事。
-What is this? What do you mean by 'Come back'...?	這是什麼？「回來」是什麼意思……？
+What is this? What do you mean by 'Come back'...?	這是什麼？「Come back」是什麼意思……？
 You've delivered the message.	你已經傳達了訊息。
 It seems you need to find Ketchup one more time.	看來你得再找 Ketchup 一次。
 Ketchup ran away once again.	Ketchup 又跑掉了。
@@ -102291,13 +102291,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	我們玩得很投入的時候，會熱得要命喲~ 發狂的貓很可怕喲~ 我們需要 Ice Piece 或 Ice Cream 喲~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	給我們 10 個 Ice Piece 或 10 個 Ice Cream，然後向我們的 Cat Gamers 主管回報喲~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Cat Gamers 主管的命令喲~ 去找害怕主管的 Eryu 喲~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Eryu，對他說「回來吧」喲~ 然後向我們的 Cat Gamers 主管回報喲~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Eryu，對他說「Come back」喲~ 然後向我們的 Cat Gamers 主管回報喲~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Cat Gamers 主管的命令喲~ 去找害怕主管的 Stew 喲~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Stew，對他說「回來吧」喲~ 然後向我們的 Cat Gamers 主管回報喲~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Stew，對他說「Come back」喲~ 然後向我們的 Cat Gamers 主管回報喲~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Cat Gamers 主管的命令喲~ 去找害怕主管的 Ketchup 喲~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Ketchup，對他說「回來吧」喲~ 然後向我們的 Cat Gamers 主管回報喲~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Ketchup，對他說「Come back」喲~ 然後向我們的 Cat Gamers 主管回報喲~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Cat Gamers 主管的命令喲~ 去找害怕主管的 Eff 喲~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Eff，對他說「回來吧」喲~ 然後向我們的 Cat Gamers 主管回報喲~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	你必須找到 Eff，對他說「Come back」喲~ 然後向我們的 Cat Gamers 主管回報喲~
 You didn't keep your promise. I have no business with you.	你沒有遵守約定。我跟你沒什麼好談的。
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	你沒有資格。嗯……我不知道你是怎麼拿到這個的，但我們不能和你練習。回去吧。
 Do not bother me. I am waiting for my practicing partner.	別來煩我。我在等我的練習對象。
@@ -102363,10 +102363,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	拿 5 個 Lemon 
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo 是很適合貓居住的好地方。但是，那裡很容易變熱。
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	在這樣炎熱的日子裡，來點 Ice Piece 或 Ice Cream 就太好了。
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	拿 10 個 Ice Piece 或 10 個 Ice Cream 來。我們的 Cat Gamers Director 應該知道怎麼處理它們。
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Eryu，然後大聲清楚地對牠說「回來吧」。
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Stew，然後大聲清楚地對牠說「回來吧」。
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Ketchup，然後大聲清楚地對牠說「回來吧」。
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Eff，然後大聲清楚地對牠說「回來吧」。
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Eryu，然後大聲清楚地對牠說「Come back」。
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Stew，然後大聲清楚地對牠說「Come back」。
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Ketchup，然後大聲清楚地對牠說「Come back」。
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	去 Malangdo 找到貓咪 Eff，然後大聲清楚地對牠說「Come back」。
 You cannot challenge this Flag Game unless you are done with your assigned work.	除非你完成了指派的工作，否則無法挑戰這個旗子遊戲。
 Not everyone can challenge just because they have the certificate.	並不是每個人只要有證書就能挑戰。
 Ok, let's practice until a challenger comes!!	好，我們就練習到挑戰者出現為止吧！！
@@ -124967,8 +124967,8 @@ of the working class:	勞動階級的：
 if you tighten it further.	如果再鎖得更緊的話。
 Press the ^0000FFRed^000000 switch	按下^0000FF紅色^000000開關
 if the engine is in 1st	如果引擎處於 1 檔
-value of the coins is ^0000FFOdd^000000 or	硬幣的點數是^0000FF奇數^000000或
-^0000FFEven^000000. Afterwards, the coin	^0000FF偶數^000000。之後，硬幣
+value of the coins is ^0000FFOdd^000000 or	硬幣的點數是^0000FFOdd^000000或
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000。之後，硬幣
 I'll be right here, hahaha~	我就在這裡等你，哈哈哈~
 ^0000FF10 Burning Hearts^000000.	^0000FF10 個 Burning Heart^000000。
 you than a rival treasure	比起一個競爭對手的寶藏，更適合你

@@ -60186,7 +60186,7 @@ hands, and then stopping,	コインを隠したままにして
 keeping the coins concealed.	ラウンドを始める。
 The other person, the	もうひとりの予想役は、
 guesser, will then declare	コインの合計が
-value of the coins is ^0000FFOdd^000000 or	^0000FF偶数^000000かを宣言する。その後、
+value of the coins is ^0000FFOdd^000000 or	^0000FFOdd^000000かを宣言する。その後、
 shaker reveals the coins...	公開するんだ……
 If the guesser is right,	予想が当たれば、
 then he wins the round.	予想役の勝ちだ。
@@ -60198,7 +60198,7 @@ We each take turns,	役は交代で
 switching roles.	入れ替わる。
 If it's your turn to	君が予想役の番になったら、
 guess, remember to	忘れずに
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FF奇数^000000か^0000FF偶数^000000かを宣言してくれ。
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000か^0000FFEven^000000かを宣言してくれ。
 Lastly, I'm the house,	最後に、俺は胴元だから
 so I'll charge a game	参加料をもらうぞ。
 participation fee. It's	大した額じゃない、
@@ -60207,7 +60207,7 @@ We're only playing for fun,	遊びでやるだけだ、
 not to break the bank.	破産させたりはしないさ。
 Okay, you won.	よし、君の勝ちだ。
 You can only declare	予想は
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FF奇数^000000か^0000FF偶数^000000でしか宣言できないぞ。
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000か^0000FFEven^000000でしか宣言できないぞ。
 Please try entering it again.	もう一度入力してくれ。
 Looks like I won!	どうやら俺の勝ちだな！
 Nice job. I didn't	見事だ。まさか
@@ -80007,7 +80007,7 @@ Good, let's get started!	よし、始めようか！
 I'll let you go first~	先手は譲ってやろう～
 *Shake Shake*	*シャカシャカ*
 Odd or Even?	奇数か、偶数か？
-Well, it's ^0000FFEven^000000.	ふむ、^0000FF偶数^000000じゃな。
+Well, it's ^0000FFEven^000000.	ふむ、^0000FFEven^000000じゃな。
 I won.	わしの勝ちじゃ。
 Ah, you win this round.	おお、この回はお前の勝ちじゃ。
 However, the game has	じゃが、勝負は
@@ -80023,14 +80023,14 @@ time, I'll be the one	予想を宣言する番じゃ。
 declaring my guess,	お前さんがコインを
 and you'll shake the coins.	振るのじゃ。
 (^666666What should I guess?^000000)	(^666666どう予想しようか？^000000)
-It's ^0000FFOdd^000000, isn't it?	^0000FF奇数^000000じゃろう？
+It's ^0000FFOdd^000000, isn't it?	^0000FFOdd^000000じゃろう？
 It's Even, isn't it?	偶数じゃろう？
 I lost?	わしが負けたじゃと？
-So it's ^0000FFOdd^000000...	^0000FF奇数^000000だったか……
+So it's ^0000FFOdd^000000...	^0000FFOdd^000000だったか……
 It's odd, isn't it?	奇数じゃろう？
 I lost, huh?	負けてしもうたか。
-So it was ^0000ffEven^000000...	^0000ff偶数^000000だったか……
-It's ^0000FFEven^000000, isn't it?	^0000FF偶数^000000じゃろう？
+So it was ^0000ffEven^000000...	^0000ffEven^000000だったか……
+It's ^0000FFEven^000000, isn't it?	^0000FFEven^000000じゃろう？
 Ooh, this is exciting~	おお、わくわくするのう～
 We each both won a round:	お互い1勝ずつじゃ。
 the next round will decide	次の回で
@@ -82361,7 +82361,7 @@ has a message for me?!	俺に伝言だと！？
 Oh, I'm soooo honored~	へえ、そりゃあ光栄だな～
 Tell me what that fink	あのチクり屋が
 has to say, line by line!	何て言ってたのか、一言ずつ話してみろ！
-''Hopeless bastard?!''	「どうしようもないやつ」だと！？
+''Hopeless bastard?!''	「Hopeless bastard」だと！？
 Well, at least he had	まあ、せめてそれを
 the stomach to say that.	言う度胸はあったってわけか。
 Through somebody else	人づてだけどな！
@@ -110202,7 +110202,7 @@ You found out why did Ketchup left the Cat gamers.	KetchupがCat Gamersを辞め
 Let's look for the other cats.	ほかの猫たちを探そう。
 Ketchup gives you an apologetic look and runs away.	Ketchupは申し訳なさそうな顔であなたを見て、走り去った。
 He probably did something bad already.	きっともう何かやらかしたのだろう。
-What is this? What do you mean by 'Come back'...?	何だこれは？『戻ってこい』ってどういうことだ……？
+What is this? What do you mean by 'Come back'...?	何だこれは？『Come back』ってどういうことだ……？
 You've delivered the message.	伝言を伝えた。
 It seems you need to find Ketchup one more time.	もう一度Ketchupを探す必要があるようだ。
 Ketchup ran away once again.	Ketchupはまた逃げてしまった。
@@ -110490,13 +110490,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	たくさん遊んでいると、おかしくなるほど暑くなるよ～。暴れる猫は怖いよ～。Ice PieceかIce Creamが必要だよ～。
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Ice Pieceを10個かIce Creamを10個持ってきて、Cat Gamers Directorに報告してね～。
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Cat Gamers Directorの命令だよ～。Directorを怖がっているEryuを探してね～。
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Eryuを見つけて「戻っておいで」と伝えてね～。そしてCat Gamers Directorに報告してね～。
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Eryuを見つけて「Come back」と伝えてね～。そしてCat Gamers Directorに報告してね～。
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Cat Gamers Directorの命令だよ～。Directorを怖がっているStewを探してね～。
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Stewを見つけて「戻っておいで」と伝えてね～。そしてCat Gamers Directorに報告してね～。
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Stewを見つけて「Come back」と伝えてね～。そしてCat Gamers Directorに報告してね～。
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Cat Gamers Directorの命令だよ～。Directorを怖がっているKetchupを探してね～。
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Ketchupを見つけて「戻っておいで」と伝えてね～。そしてCat Gamers Directorに報告してね～。
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Ketchupを見つけて「Come back」と伝えてね～。そしてCat Gamers Directorに報告してね～。
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Cat Gamers Directorの命令だよ～。Directorを怖がっているEffを探してね～。
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Effを見つけて「戻っておいで」と伝えてね～。そしてCat Gamers Directorに報告してね～。
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Effを見つけて「Come back」と伝えてね～。そしてCat Gamers Directorに報告してね～。
 You didn't keep your promise. I have no business with you.	約束を守らなかったな。お前に用はない。
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	資格がないな。うーん……どうやって手に入れたのかはわからんが、お前とは練習できない。帰れ。
 Do not bother me. I am waiting for my practicing partner.	邪魔をするな。練習相手を待っているんだ。
@@ -110562,10 +110562,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	Lemonを5個、C
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdoは猫が暮らすにはいい場所だ。だが、すぐに暑くなる。
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	こんな暑い日には、Ice PieceかIce Creamがあるといい。
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Ice Pieceを10個かIce Creamを10個持ってきてくれ。使い方はCat Gamers Directorが知っているはずだ。
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Eryuを探して、「戻っておいで」とはっきり大きな声で言ってくれ。
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Stewを探して、「戻っておいで」とはっきり大きな声で言ってくれ。
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Ketchupを探して、「戻っておいで」とはっきり大きな声で言ってくれ。
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Effを探して、「戻っておいで」とはっきり大きな声で言ってくれ。
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Eryuを探して、「Come back」とはっきり大きな声で言ってくれ。
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Stewを探して、「Come back」とはっきり大きな声で言ってくれ。
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Ketchupを探して、「Come back」とはっきり大きな声で言ってくれ。
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Malangdoの猫Effを探して、「Come back」とはっきり大きな声で言ってくれ。
 You cannot challenge this Flag Game unless you are done with your assigned work.	任された仕事を終えるまでは、このFlag Gameに挑戦できません。
 Not everyone can challenge just because they have the certificate.	証明書を持っているからといって、誰でも挑戦できるわけではありません。
 Ok, let's practice until a challenger comes!!	では、挑戦者が来るまで練習しましょう！！
@@ -123652,7 +123652,7 @@ Wavelength Theory^000000. Now,	Wavelength Theory^000000に従って。さて、
 the joint until you hear	カチッと音がするまで
 a ^0000FFclick^000000. You'll break it	関節を^0000FFひねってください^000000。折れてしまいますよ
 a guess on whether the total	合計が
-^0000FFEven^000000. Afterwards, the coin	^0000FF偶数^000000になるか予想します。その後、コインを
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000になるか予想します。その後、コインを
 ^0000FF1 Matchstick^000000,	^0000FF1 Matchstick^000000、
 ^0000FF2 Alcohol^000000, and	^0000FF2 Alcohol^000000、
 I'll drag you over to the	お前を引きずって
