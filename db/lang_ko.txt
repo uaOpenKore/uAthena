@@ -52850,7 +52850,7 @@ We each take turns,	우리는 번갈아 가며
 switching roles.	역할을 바꾸네.
 If it's your turn to	자네가 맞힐 차례라면
 guess, remember to	잊지 말고
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FF홀수^000000 또는 ^0000FF짝수^000000를 외치게.
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000 또는 ^0000FFEven^000000를 외치게.
 Lastly, I'm the house,	마지막으로, 내가 판을 벌이는
 so I'll charge a game	쪽이니 참가비를 받겠네.
 participation fee. It's	많지는 않아, 딱
@@ -70442,7 +70442,7 @@ Good, let's get started!	좋아, 시작하세!
 I'll let you go first~	먼저 하게나~
 *Shake Shake*	*짤랑짤랑*
 Odd or Even?	홀인가, 짝인가?
-Well, it's ^0000FFEven^000000.	음, ^0000FF짝^000000이군.
+Well, it's ^0000FFEven^000000.	음, ^0000FFEven^000000이군.
 I won.	내가 이겼군.
 Ah, you win this round.	아, 이번 판은 자네가 이겼군.
 However, the game has	하지만 게임은
@@ -70458,14 +70458,14 @@ time, I'll be the one	내가 맞힐 테니
 declaring my guess,	자네가
 and you'll shake the coins.	동전을 흔들게.
 (^666666What should I guess?^000000)	(^666666뭐라고 맞힐까?^000000)
-It's ^0000FFOdd^000000, isn't it?	^0000FF홀^000000이지?
+It's ^0000FFOdd^000000, isn't it?	^0000FFOdd^000000이지?
 It's Even, isn't it?	짝이지?
 I lost?	내가 졌다고?
-So it's ^0000FFOdd^000000...	^0000FF홀^000000이었군...
+So it's ^0000FFOdd^000000...	^0000FFOdd^000000이었군...
 It's odd, isn't it?	홀이지?
 I lost, huh?	내가 졌군?
-So it was ^0000ffEven^000000...	^0000ff짝^000000이었군...
-It's ^0000FFEven^000000, isn't it?	^0000FF짝^000000이지?
+So it was ^0000ffEven^000000...	^0000ffEven^000000이었군...
+It's ^0000FFEven^000000, isn't it?	^0000FFEven^000000이지?
 Ooh, this is exciting~	오오, 흥미진진하군~
 We each both won a round:	서로 한 판씩 이겼으니
 the next round will decide	다음 판이 승패를
@@ -72527,7 +72527,7 @@ has a message for me?!	나한테 할 말이 있다고?!
 Oh, I'm soooo honored~	오, 정말 영광이네~
 Tell me what that fink	그 비열한 놈이
 has to say, line by line!	뭐라고 했는지 한 줄씩 말해 봐!
-''Hopeless bastard?!''	''구제불능 자식?!''
+''Hopeless bastard?!''	''Hopeless bastard''
 Well, at least he had	뭐, 적어도 그 말을 할
 the stomach to say that.	배짱은 있었네.
 Through somebody else	남을 통해서
@@ -96765,7 +96765,7 @@ You found out why did Ketchup left the Cat gamers.	Ketchup이 Cat Gamers를 떠�
 Let's look for the other cats.	다른 고양이들을 찾아보자.
 Ketchup gives you an apologetic look and runs away.	Ketchup은 미안한 표정으로 당신을 바라보고는 달아났습니다.
 He probably did something bad already.	아마 벌써 나쁜 짓을 했을 것입니다.
-What is this? What do you mean by 'Come back'...?	이게 뭐냥? '돌아와'라니 무슨 말이냥...?
+What is this? What do you mean by 'Come back'...?	이게 뭐냥? 'Come back'라니 무슨 말이냥...?
 You've delivered the message.	메시지를 전달했습니다.
 It seems you need to find Ketchup one more time.	Ketchup을 한 번 더 찾아가야 할 것 같습니다.
 Ketchup ran away once again.	Ketchup은 또다시 달아났습니다.
@@ -97044,13 +97044,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	게임을 많이 하면 정말 미치도록 더워진다요~ 미친 고양이들은 무섭다요~ Ice Piece나 Ice Cream이 필요하다요~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Ice Piece 10개나 Ice Cream 10개 중 하나를 가져와서 Cat Gamers 단장님께 보고하라요~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Cat Gamers 단장님의 명령이다요~ 단장님을 무서워하는 Eryu를 찾으라요~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Eryu를 찾아서 '돌아와'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Eryu를 찾아서 'Come back'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Cat Gamers 단장님의 명령이다요~ 단장님을 무서워하는 Stew를 찾으라요~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Stew를 찾아서 '돌아와'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Stew를 찾아서 'Come back'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Cat Gamers 단장님의 명령이다요~ 단장님을 무서워하는 Ketchup을 찾으라요~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Ketchup을 찾아서 '돌아와'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Ketchup을 찾아서 'Come back'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Cat Gamers 단장님의 명령이다요~ 단장님을 무서워하는 Eff를 찾으라요~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Eff를 찾아서 '돌아와'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Eff를 찾아서 'Come back'라고 전하라요~ 그리고 Cat Gamers 단장님께 보고하라요~
 You didn't keep your promise. I have no business with you.	약속을 지키지 않았군. 자네와 할 일은 없네.
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	자격이 없군. 흠... 이걸 어떻게 얻었는지 모르겠지만, 자네와는 연습할 수 없네. 돌아가게.
 Do not bother me. I am waiting for my practicing partner.	방해하지 말게. 연습 상대를 기다리는 중이네.
@@ -97116,10 +97116,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	Lemon 5개를 Ca
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo는 고양이가 살기 좋은 곳이다. 하지만 쉽게 더워진다.
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	이렇게 더운 날에는 Ice Piece나 Ice Cream이 있으면 좋겠다.
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Ice Piece 10개나 Ice Cream 10개 중 하나를 구해 와라. Cat Gamers 단장님이 어떻게 할지 아실 것이다.
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Eryu를 찾아서 '돌아와'라고 크고 또렷하게 말해라.
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Stew를 찾아서 '돌아와'라고 크고 또렷하게 말해라.
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Ketchup을 찾아서 '돌아와'라고 크고 또렷하게 말해라.
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Eff를 찾아서 '돌아와'라고 크고 또렷하게 말해라.
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Eryu를 찾아서 'Come back'라고 크고 또렷하게 말해라.
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Stew를 찾아서 'Come back'라고 크고 또렷하게 말해라.
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Ketchup을 찾아서 'Come back'라고 크고 또렷하게 말해라.
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Malangdo의 고양이 Eff를 찾아서 'Come back'라고 크고 또렷하게 말해라.
 You cannot challenge this Flag Game unless you are done with your assigned work.	맡은 일을 끝내지 않으면 이 Flag Game에 도전할 수 없다.
 Not everyone can challenge just because they have the certificate.	인증서가 있다고 해서 아무나 도전할 수 있는 건 아닙니다.
 Ok, let's practice until a challenger comes!!	좋아, 도전자가 올 때까지 연습하자!!
@@ -117254,15 +117254,15 @@ hands, and then stopping,	손을 펴지 않고 멈춘 채
 keeping the coins concealed.	동전을 감추고 있습니다.
 The other person, the	다른 한 사람인
 guesser, will then declare	맞히는 쪽이 동전의 합이
-value of the coins is ^0000FFOdd^000000 or	추측해서 말하게 됩니다. ^0000FF홀수^000000 또는
-^0000FFEven^000000. Afterwards, the coin	^0000FF짝수^000000입니다. 그 후에 동전을
+value of the coins is ^0000FFOdd^000000 or	추측해서 말하게 됩니다. ^0000FFOdd^000000 또는
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000입니다. 그 후에 동전을
 shaker reveals the coins...	흔든 사람이 동전을 공개합니다...
 If the guesser is right,	맞히는 쪽이 맞히면 그쪽의 승리이고,
 wrong, then it's a victory	틀리면 승리는
 for the coin shaker. 	동전을 흔든 쪽에게 돌아갑니다. 
 [Moohno Ahn]	[Moohno Ahn]
 You can only declare	추측은 오직
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FF홀수^000000 또는 ^0000FF짝수^000000로만 말할 수 있습니다.
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000 또는 ^0000FFEven^000000로만 말할 수 있습니다.
 Once I have the things	필요한 것들만 손에 넣으면
 I need, I should be able	나머지도
 to decrypt the rest of	해독할 수 있을 거야.

@@ -61543,8 +61543,8 @@ keeping the coins concealed.	dengan koin tetap tersembunyi.
 The other person, the	Orang lainnya, yaitu
 guesser, will then declare	penebak, lalu menyatakan
 a guess on whether the total	tebakan apakah total nilai
-value of the coins is ^0000FFOdd^000000 or	koin itu ^0000FFGanjil^000000 atau
-^0000FFEven^000000. Afterwards, the coin	^0000FFGenap^000000. Setelah itu, pengocok
+value of the coins is ^0000FFOdd^000000 or	koin itu ^0000FFOdd^000000 atau
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000. Setelah itu, pengocok
 shaker reveals the coins...	koin membuka koinnya...
 If the guesser is right,	Kalau tebakan penebak benar,
 then he wins the round.	dia memenangkan ronde itu.
@@ -61556,7 +61556,7 @@ We each take turns,	Kita bergantian giliran,
 switching roles.	bertukar peran.
 If it's your turn to	Kalau giliranmu untuk
 guess, remember to	menebak, ingatlah untuk
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	menyebut ^0000FFGanjil^000000 atau ^0000FFGenap^000000.
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	menyebut ^0000FFOdd^000000 atau ^0000FFEven^000000.
 Lastly, I'm the house,	Terakhir, aku bandarnya,
 so I'll charge a game	jadi aku akan menarik biaya
 participation fee. It's	ikut bermain. Tidak
@@ -61565,7 +61565,7 @@ We're only playing for fun,	Kita main cuma untuk senang-senang,
 not to break the bank.	bukan untuk membuat bangkrut.
 Okay, you won.	Oke, kamu menang.
 You can only declare	Kamu hanya bisa menyatakan
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	tebakanmu sebagai ^0000FFGanjil^000000 atau ^0000FFGenap^000000.
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	tebakanmu sebagai ^0000FFOdd^000000 atau ^0000FFEven^000000.
 Please try entering it again.	Silakan coba masukkan lagi.
 Looks like I won!	Sepertinya aku menang!
 Nice job. I didn't	Hebat. Aku tidak
@@ -82360,7 +82360,7 @@ Good, let's get started!	Bagus, ayo mulai!
 I'll let you go first~	Kamu boleh jalan duluan~
 *Shake Shake*	*Kocok Kocok*
 Odd or Even?	Ganjil atau Genap?
-Well, it's ^0000FFEven^000000.	Nah, hasilnya ^0000FFGenap^000000.
+Well, it's ^0000FFEven^000000.	Nah, hasilnya ^0000FFEven^000000.
 I won.	Aku menang.
 Ah, you win this round.	Ah, kamu menang ronde ini.
 However, the game has	Tapi, permainannya
@@ -82376,14 +82376,14 @@ time, I'll be the one	ini, aku yang akan
 declaring my guess,	menebak,
 and you'll shake the coins.	dan kamu yang mengocok koinnya.
 (^666666What should I guess?^000000)	(^666666Apa yang harus kutebak?^000000)
-It's ^0000FFOdd^000000, isn't it?	Pasti ^0000FFGanjil^000000, kan?
+It's ^0000FFOdd^000000, isn't it?	Pasti ^0000FFOdd^000000, kan?
 It's Even, isn't it?	Pasti Genap, kan?
 I lost?	Aku kalah?
-So it's ^0000FFOdd^000000...	Jadi ^0000FFGanjil^000000...
+So it's ^0000FFOdd^000000...	Jadi ^0000FFOdd^000000...
 It's odd, isn't it?	Pasti ganjil, kan?
 I lost, huh?	Aku kalah, ya?
-So it was ^0000ffEven^000000...	Jadi ternyata ^0000ffGenap^000000...
-It's ^0000FFEven^000000, isn't it?	Pasti ^0000FFGenap^000000, kan?
+So it was ^0000ffEven^000000...	Jadi ternyata ^0000ffEven^000000...
+It's ^0000FFEven^000000, isn't it?	Pasti ^0000FFEven^000000, kan?
 Ooh, this is exciting~	Wah, seru sekali~
 We each both won a round:	Kita masing-masing menang satu ronde:
 the next round will decide	ronde berikutnya akan menentukan
@@ -85108,7 +85108,7 @@ has a message for me?!	punya pesan untukku?!
 Oh, I'm soooo honored~	Oh, aku sangat tersanjung~
 Tell me what that fink	Katakan apa yang mau disampaikan
 has to say, line by line!	si pengadu itu, baris demi baris!
-''Hopeless bastard?!''	''Bajingan nggak ada harapan?!''
+''Hopeless bastard?!''	''Hopeless bastard''
 Well, at least he had	Yah, setidaknya dia
 the stomach to say that.	punya nyali buat bilang begitu.
 Through somebody else	Lewat orang lain
@@ -114733,7 +114733,7 @@ You found out why did Ketchup left the Cat gamers.	Kamu sudah tahu mengapa Ketch
 Let's look for the other cats.	Ayo kita cari kucing yang lain.
 Ketchup gives you an apologetic look and runs away.	Ketchup menatapmu dengan penuh penyesalan lalu kabur.
 He probably did something bad already.	Dia mungkin sudah berbuat hal buruk lagi.
-What is this? What do you mean by 'Come back'...?	Apa ini? Maksudmu apa dengan 'Kembalilah'...?
+What is this? What do you mean by 'Come back'...?	Apa ini? Maksudmu apa dengan 'Come back'...?
 You've delivered the message.	Kamu sudah menyampaikan pesannya.
 It seems you need to find Ketchup one more time.	Sepertinya kamu harus menemui Ketchup sekali lagi.
 Ketchup ran away once again.	Ketchup kabur lagi.
@@ -115022,13 +115022,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	Kalau kita main terlalu lama, panasnya gila-gilaan, yo~ Kucing yang kepanasan itu menakutkan, yo~ Kita butuh Ice Piece atau Ice Cream, yo~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Bawakan 10 Ice Piece atau 10 Ice Cream, lalu lapor ke Direktur Cat Gamers kita, yo~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Perintah Direktur Cat Gamers, yo~ Temukan Eryu yang takut pada Direktur, yo~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Eryu dan bilang 'Kembalilah', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Eryu dan bilang 'Come back', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Perintah Direktur Cat Gamers, yo~ Temukan Stew yang takut pada Direktur, yo~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Stew dan bilang 'Kembalilah', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Stew dan bilang 'Come back', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Perintah Direktur Cat Gamers, yo~ Temukan Ketchup yang takut pada Direktur, yo~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Ketchup dan bilang 'Kembalilah', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Ketchup dan bilang 'Come back', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Perintah Direktur Cat Gamers, yo~ Temukan Eff yang takut pada Direktur, yo~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Eff dan bilang 'Kembalilah', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Kamu harus menemukan Eff dan bilang 'Come back', yo~ Lalu lapor ke Direktur Cat Gamers kita, yo~
 You didn't keep your promise. I have no business with you.	Kamu nggak menepati janji. Aku nggak ada urusan lagi denganmu.
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	Kamu nggak memenuhi syarat. Hmm... Entah bagaimana kamu mendapatkannya, tapi kami nggak bisa berlatih denganmu. Pergilah.
 Do not bother me. I am waiting for my practicing partner.	Jangan ganggu aku. Aku lagi menunggu partner latihanku.
@@ -115094,10 +115094,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	Bawakan 5 Lemon 
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo tempat yang bagus buat kucing tinggal. Tapi gampang panas.
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	Di hari yang panas seperti ini, Ice Piece atau Ice Cream pasti berguna.
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Bawakan 10 Ice Piece atau 10 Ice Cream. Direktur Cat Gamers kita pasti tahu mau diapakan.
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Eryu dari Malangdo, lalu katakan 'Kembalilah' dengan keras dan jelas.
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Stew dari Malangdo, lalu katakan 'Kembalilah' dengan keras dan jelas.
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Ketchup dari Malangdo, lalu katakan 'Kembalilah' dengan keras dan jelas.
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Eff dari Malangdo, lalu katakan 'Kembalilah' dengan keras dan jelas.
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Eryu dari Malangdo, lalu katakan 'Come back' dengan keras dan jelas.
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Stew dari Malangdo, lalu katakan 'Come back' dengan keras dan jelas.
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Ketchup dari Malangdo, lalu katakan 'Come back' dengan keras dan jelas.
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Cari kucing Eff dari Malangdo, lalu katakan 'Come back' dengan keras dan jelas.
 You cannot challenge this Flag Game unless you are done with your assigned work.	Kamu nggak bisa menantang Flag Game ini sebelum menyelesaikan tugas yang diberikan.
 Not everyone can challenge just because they have the certificate.	Nggak semua orang bisa menantang hanya karena punya sertifikat.
 Ok, let's practice until a challenger comes!!	Oke, ayo kita latihan sampai ada penantang yang datang!!

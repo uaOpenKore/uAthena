@@ -61420,7 +61420,7 @@ hands, and then stopping,	e poi fermandosi,
 keeping the coins concealed.	tenendo le monete nascoste.
 The other person, the	L'altro, l'indovino,
 guesser, will then declare	dichiarerà poi se il valore
-value of the coins is ^0000FFOdd^000000 or	^0000FFPari^000000. Poi l'agitatore
+value of the coins is ^0000FFOdd^000000 or	^0000FFOdd^000000. Poi l'agitatore
 shaker reveals the coins...	Se l'indovino ha ragione,
 If the guesser is right,	vince il round.
 then he wins the round.	Ma se sbaglia,
@@ -82310,7 +82310,7 @@ Good, let's get started!	Bene, cominciamo!
 I'll let you go first~	Ti lascio iniziare~
 *Shake Shake*	*Shake Shake*
 Odd or Even?	Pari o Dispari?
-Well, it's ^0000FFEven^000000.	Beh, è ^0000FFPari^000000.
+Well, it's ^0000FFEven^000000.	Beh, è ^0000FFEven^000000.
 I won.	Ho vinto.
 Ah, you win this round.	Ah, questo round è tuo.
 However, the game has	Però il gioco è
@@ -82326,14 +82326,14 @@ time, I'll be the one	sarò io a
 declaring my guess,	dichiarare la mia scommessa,
 and you'll shake the coins.	e tu agiterai le monete.
 (^666666What should I guess?^000000)	(^666666Cosa dovrei dire?^000000)
-It's ^0000FFOdd^000000, isn't it?	È ^0000FFDispari^000000, vero?
+It's ^0000FFOdd^000000, isn't it?	È ^0000FFOdd^000000, vero?
 It's Even, isn't it?	È Pari, vero?
 I lost?	Ho perso?
-So it's ^0000FFOdd^000000...	Quindi è ^0000FFDispari^000000...
+So it's ^0000FFOdd^000000...	Quindi è ^0000FFOdd^000000...
 It's odd, isn't it?	È dispari, vero?
 I lost, huh?	Ho perso, eh?
-So it was ^0000ffEven^000000...	Quindi era ^0000ffPari^000000...
-It's ^0000FFEven^000000, isn't it?	È ^0000FFPari^000000, vero?
+So it was ^0000ffEven^000000...	Quindi era ^0000ffEven^000000...
+It's ^0000FFEven^000000, isn't it?	È ^0000FFEven^000000, vero?
 Ooh, this is exciting~	Ooh, che emozione~
 We each both won a round:	Abbiamo vinto un round a testa:
 the next round will decide	il prossimo round deciderà
@@ -85072,7 +85072,7 @@ has a message for me?!	ha un messaggio per me?!
 Oh, I'm soooo honored~	Oh, sono tanto onorato~
 Tell me what that fink	Dimmi cosa ha da dire
 has to say, line by line!	quel verme, riga per riga!
-''Hopeless bastard?!''	''Bastardo senza speranza?!''
+''Hopeless bastard?!''	''Hopeless bastard''
 Well, at least he had	Beh, almeno ha avuto
 the stomach to say that.	il fegato di dirlo.
 Through somebody else	Tramite qualcun altro,
@@ -114660,7 +114660,7 @@ You found out why did Ketchup left the Cat gamers.	Hai scoperto perché Ketchup 
 Let's look for the other cats.	Cerchiamo gli altri gatti.
 Ketchup gives you an apologetic look and runs away.	Ketchup ti rivolge uno sguardo dispiaciuto e scappa via.
 He probably did something bad already.	Probabilmente ha già combinato qualcosa di brutto.
-What is this? What do you mean by 'Come back'...?	Cos'è questo? Che significa 'Torna indietro'...?
+What is this? What do you mean by 'Come back'...?	Cos'è questo? Che significa 'Come back'...?
 You've delivered the message.	Hai consegnato il messaggio.
 It seems you need to find Ketchup one more time.	Sembra che tu debba trovare Ketchup ancora una volta.
 Ketchup ran away once again.	Ketchup è scappato ancora una volta.
@@ -114949,13 +114949,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	Quando giochiamo tanto, fa un caldo pazzesco yo~ I gatti impazziti fanno paura yo~ Ci servono Ice Pieces o Ice Cream yo~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Portaci 10 Ice Pieces o 10 Ice Creams, e riferisci al nostro Direttore dei Cat Gamers yo~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Ordine del Direttore dei Cat Gamers yo~ Trova Eryu, che ha paura del Direttore yo~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Eryu e dirgli 'Torna' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Eryu e dirgli 'Come back' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Ordine del Direttore dei Cat Gamers yo~ Trova Stew, che ha paura del Direttore yo~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Stew e dirgli 'Torna' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Stew e dirgli 'Come back' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Ordine del Direttore dei Cat Gamers yo~ Trova Ketchup, che ha paura del Direttore yo~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Ketchup e dirgli 'Torna' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Ketchup e dirgli 'Come back' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Ordine del Direttore dei Cat Gamers yo~ Trova Eff, che ha paura del Direttore yo~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Eff e dirgli 'Torna' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Devi trovare Eff e dirgli 'Come back' yo~ Poi riferisci al nostro Direttore dei Cat Gamers yo~
 You didn't keep your promise. I have no business with you.	Non hai mantenuto la promessa. Non ho niente da dirti.
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	Non sei qualificato. Hmm... Non so come tu l'abbia ottenuto, ma non possiamo allenarci con te. Torna indietro.
 Do not bother me. I am waiting for my practicing partner.	Non disturbarmi. Sto aspettando il mio compagno di allenamento.
@@ -115021,10 +115021,10 @@ Get 5 Lemons to our Cat Gamers Director. He'll know what to do.	Porta 5 Lemons a
 Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo è un bel posto dove vivere per un gatto. Ma si scalda facilmente.
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	In giornate calde come questa, ci farebbero comodo degli Ice Pieces o dell'Ice Cream.
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Porta 10 Ice Pieces o 10 Ice Creams. Il nostro Direttore dei Cat Gamers saprà cosa farne.
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Eryu di Malangdo e digli 'Torna' forte e chiaro.
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Stew di Malangdo e digli 'Torna' forte e chiaro.
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Ketchup di Malangdo e digli 'Torna' forte e chiaro.
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Eff di Malangdo e digli 'Torna' forte e chiaro.
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Eryu di Malangdo e digli 'Come back' forte e chiaro.
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Stew di Malangdo e digli 'Come back' forte e chiaro.
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Ketchup di Malangdo e digli 'Come back' forte e chiaro.
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Trova il gatto Eff di Malangdo e digli 'Come back' forte e chiaro.
 You cannot challenge this Flag Game unless you are done with your assigned work.	Non puoi sfidare a questo Flag Game finché non hai finito il lavoro assegnato.
 Not everyone can challenge just because they have the certificate.	Non tutti possono sfidare solo perché hanno il certificato.
 Ok, let's practice until a challenger comes!!	Ok, ci alleniamo finché non arriva uno sfidante!!
@@ -127778,11 +127778,11 @@ Kiehl's old robotic body.^000000	vecchio corpo robotico di Kiehl.^000000
 ^3355FFYou give Errende the letter	^3355FFConsegni la lettera a Errende
 been destroyed can be revived	distrutti possono essere riportati in vita
 a guess on whether the total	una previsione sul fatto che il totale
-^0000FFEven^000000. Afterwards, the coin	^0000FFPari^000000. Dopodiché, la moneta
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000. Dopodiché, la moneta
 guess, remember to	previsione, ricordati di
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	dire ^0000FFDispari^000000 o ^0000FFPari^000000.
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	dire ^0000FFOdd^000000 o ^0000FFEven^000000.
 You can only declare	Puoi solo dichiarare
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	la tua previsione come ^0000FFDispari^000000 o ^0000FFPari^000000.
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	la tua previsione come ^0000FFOdd^000000 o ^0000FFEven^000000.
 him know that we miss the guy?	fargli sapere che ci manca?
 He may be busy, but he'll always^FFFFFF ^000000 be our irreplaceable buddy.	Sarà anche impegnato, ma sarà sempre^FFFFFF ^000000 il nostro insostituibile amico.
 Some of that legendary	Un po' di quel leggendario

@@ -52824,8 +52824,8 @@ keeping the coins concealed.	wobei die Münzen verborgen bleiben.
 The other person, the	Der andere, der
 guesser, will then declare	Rater, gibt dann
 a guess on whether the total	einen Tipp ab, ob der Gesamt-
-value of the coins is ^0000FFOdd^000000 or	wert der Münzen ^0000FFUngerade^000000 oder
-^0000FFEven^000000. Afterwards, the coin	^0000FFGerade^000000 ist. Danach deckt der Münz-
+value of the coins is ^0000FFOdd^000000 or	wert der Münzen ^0000FFOdd^000000 oder
+^0000FFEven^000000. Afterwards, the coin	^0000FFEven^000000 ist. Danach deckt der Münz-
 shaker reveals the coins...	schüttler die Münzen auf...
 If the guesser is right,	Wenn der Rater richtig liegt,
 then he wins the round.	gewinnt er die Runde.
@@ -52836,7 +52836,7 @@ We each take turns,	Wir sind abwechselnd dran
 switching roles.	und tauschen die Rollen.
 If it's your turn to	Wenn du mit Raten dran bist,
 guess, remember to	denk daran,
-call out ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFUngerade^000000 oder ^0000FFGerade^000000 zu rufen.
+call out ^0000FFOdd^000000 or ^0000FFEven^000000.	^0000FFOdd^000000 oder ^0000FFEven^000000 zu rufen.
 Lastly, I'm the house,	Zum Schluss: Ich bin die Bank,
 so I'll charge a game	also verlange ich eine
 participation fee. It's	Teilnahmegebühr. Es ist
@@ -52858,7 +52858,7 @@ Odd or Even?	Ungerade oder Gerade?
 Okay, you won.	Okay, du hast gewonnen.
 ^3355FF*Shake Shake*	^3355FF*Schüttel Schüttel*
 Odd or Even?^000000	Ungerade oder Gerade?^000000
-Well, it's ^0000FFEven^000000.	Tja, es ist ^0000FFGerade^000000.
+Well, it's ^0000FFEven^000000.	Tja, es ist ^0000FFEven^000000.
 I won.	Ich habe gewonnen.
 Ah, you win this round.	Ah, diese Runde gewinnst du.
 However, the game has	Aber das Spiel hat
@@ -52869,7 +52869,7 @@ this round. I guess	diese Runde gewonnen. Ich schätze,
 my gambling skills	mein Spielertalent
 haven't left me yet~	hat mich noch nicht verlassen~
 You can only declare	Du kannst deinen Tipp nur
-your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	als ^0000FFUngerade^000000 oder ^0000FFGerade^000000 angeben.
+your guess as ^0000FFOdd^000000 or ^0000FFEven^000000.	als ^0000FFOdd^000000 oder ^0000FFEven^000000 angeben.
 Please try entering it again.	Bitte gib ihn noch einmal ein.
 It's time for the	Zeit für die
 second round. This	zweite Runde. Diesmal
@@ -52879,11 +52879,11 @@ and you'll shake the coins.	und du schüttelst die Münzen.
 (^666666What should I guess?^000000)	(^666666Was soll ich raten?^000000)
 Odd	Odd (Ungerade)
 Even	Even (Gerade)
-It's ^0000FFOdd^000000, isn't it?	Es ist ^0000FFUngerade^000000, oder?
+It's ^0000FFOdd^000000, isn't it?	Es ist ^0000FFOdd^000000, oder?
 Looks like I won!	Sieht aus, als hätte ich gewonnen!
 It's Even, isn't it?	Es ist Gerade, oder?
 I lost?	Ich habe verloren?
-So it's ^0000FFOdd^000000...	Also ist es ^0000FFUngerade^000000...
+So it's ^0000FFOdd^000000...	Also ist es ^0000FFOdd^000000...
 Nice job. I didn't	Gute Arbeit. Ich habe
 expect for you to	nicht erwartet, dass du
 really beat me...	mich wirklich schlägst...
@@ -52891,8 +52891,8 @@ Hahaha! I'm sorry, but	Hahaha! Tut mir leid, aber
 I won. I guess I still got it!	ich habe gewonnen. Ich hab's wohl noch drauf!
 It's odd, isn't it?	Es ist ungerade, oder?
 I lost, huh?	Ich habe verloren, hm?
-So it was ^0000ffEven^000000...	Also war es ^0000ffGerade^000000...
-It's ^0000FFEven^000000, isn't it?	Es ist ^0000FFGerade^000000, oder?
+So it was ^0000ffEven^000000...	Also war es ^0000ffEven^000000...
+It's ^0000FFEven^000000, isn't it?	Es ist ^0000FFEven^000000, oder?
 You really are amazing!	Du bist wirklich erstaunlich!
 It's time that the title of	Es ist Zeit, den Titel
 White Meteor be passed	Weißer Meteor an jemand
@@ -94014,7 +94014,7 @@ You found out why did Ketchup left the Cat gamers.	Du hast herausgefunden, warum
 Let's look for the other cats.	Suchen wir die anderen Katzen.
 Ketchup gives you an apologetic look and runs away.	Ketchup wirft dir einen entschuldigenden Blick zu und rennt weg.
 He probably did something bad already.	Wahrscheinlich hat er schon wieder was angestellt.
-What is this? What do you mean by 'Come back'...?	Was ist das? Was meinst du mit „Komm zurück“...?
+What is this? What do you mean by 'Come back'...?	Was ist das? Was meinst du mit „Come back“...?
 Can... 'Cans for Kittens'?	Do... „Cans for Kittens“?
 Ketchup recognized you and ran away.	Ketchup hat dich erkannt und ist weggerannt.
 You've delivered the message.	Du hast die Nachricht überbracht.
@@ -94180,7 +94180,7 @@ When we are playing a lot, it gets really crazy hot, hard for us to bear. You kn
 Please get us either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Bitte besorg uns entweder 10 Ice Pieces oder 10 Ice Creams. Unser Cat-Gamers-Direktor weiß, was damit zu tun ist.
 I can see that you also need some rest. Feel free to relax for a while. How about taking a walk around the village? I insist~!	Ich sehe, du brauchst auch etwas Ruhe. Entspann dich ruhig eine Weile. Wie wäre es mit einem Spaziergang durchs Dorf? Ich bestehe darauf~!
 But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Eryu?	Aber nur durchs Dorf zu spazieren macht keinen Spaß. Hmm... Genau!! Geh doch und triff eine Katze namens Eryu!
-Oh! And when you meet the cat, make sure to say 'Come back'. That is the password. And don't forget to tell our Director I was with you all the time!!	Oh! Und wenn du die Katze triffst, sag unbedingt „Komm zurück“. Das ist das Passwort. Und vergiss nicht, unserem Direktor zu sagen, dass ich die ganze Zeit bei dir war!!
+Oh! And when you meet the cat, make sure to say 'Come back'. That is the password. And don't forget to tell our Director I was with you all the time!!	Oh! Und wenn du die Katze triffst, sag unbedingt „Come back“. Das ist das Passwort. Und vergiss nicht, unserem Direktor zu sagen, dass ich die ganze Zeit bei dir war!!
 But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Stew?	Aber nur durchs Dorf zu spazieren macht keinen Spaß. Hmm... Genau!! Geh doch und triff eine Katze namens Stew!
 But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Ketchup?	Aber nur durchs Dorf zu spazieren macht keinen Spaß. Hmm... Genau!! Geh doch und triff eine Katze namens Ketchup!
 But, it is no fun to just walk around the village. Hmm... Right!! Why don't you go ahead and meet a cat named Eff?	Aber nur durchs Dorf zu spazieren macht keinen Spaß. Hmm... Genau!! Geh doch und triff eine Katze namens Eff!
@@ -94250,7 +94250,7 @@ When we are playing a lot, it gets really crazy hot, hard for us to bear meow. Y
 Get me either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them meow.	Besorg mir entweder 10 Ice Pieces oder 10 Ice Creams. Unser Cat-Gamers-Direktor weiß, was damit zu tun ist, miau.
 I can see that you also need some rest meow. Feel free to relax for a while meow. How about taking a walk around the village meow? I insist meow~!	Ich sehe, du brauchst auch etwas Ruhe, miau. Entspann dich ruhig eine Weile, miau. Wie wäre es mit einem Spaziergang durchs Dorf, miau? Ich bestehe darauf, miau~!
 But, it is no fun to just walk around the village meow. Hmm... Right meow!! Why don't you go ahead and meet a cat named Eryu meow?	Aber nur durchs Dorf zu spazieren macht keinen Spaß, miau. Hmm... Genau, miau!! Geh doch und triff eine Katze namens Eryu, miau?
-Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!	Oh! Und wenn du die Katze triffst, sag unbedingt „Komm zurück“, miau. Das ist das Passwort, miau. Und vergiss nicht, unserem Direktor zu sagen, dass ich die ganze Zeit bei dir war, miau!!
+Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!	Oh! Und wenn du die Katze triffst, sag unbedingt „Come back“, miau. Das ist das Passwort, miau. Und vergiss nicht, unserem Direktor zu sagen, dass ich die ganze Zeit bei dir war, miau!!
 But, it is no fun to just walk around the village meow. Hmm... Right meow!! Why don't you go ahead and meet a cat named Stew meow?	Aber nur durchs Dorf zu spazieren macht keinen Spaß, miau. Hmm... Genau, miau!! Geh doch und triff eine Katze namens Stew, miau?
 But, it is no fun to just walk around the village meow. Hmm... Right meow!! Why don't you go ahead and meet a cat named Ketchup meow?	Aber nur durchs Dorf zu spazieren macht keinen Spaß, miau. Hmm... Genau, miau!! Geh doch und triff eine Katze namens Ketchup, miau?
 But, it is no fun to just walk around the village meow. Hmm... Right meow!! Why don't you go ahead and meet a cat named Eff meow?	Aber nur durchs Dorf zu spazieren macht keinen Spaß, miau. Hmm... Genau, miau!! Geh doch und triff eine Katze namens Eff, miau?
@@ -94319,13 +94319,13 @@ Malangdo is a good place for a cat to live yo~ But, it gets very hot when we pla
 When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~	Wenn wir viel spielen, wird es unerträglich heiß, yo~ Verrückte Katzen sind gruselig, yo~ Wir brauchen Ice Pieces oder Ice Cream, yo~
 Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~	Besorg uns entweder 10 Ice Pieces oder 10 Ice Creams und melde dich bei unserem Cat-Gamers-Direktor, yo~
 Cat Gamers Director's order yo~ Find Eryu who is afraid of the Director yo~	Befehl vom Cat-Gamers-Direktor, yo~ Finde Eryu, der Angst vor dem Direktor hat, yo~
-You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Eryu finden und ihm „Komm zurück“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
+You must find Eryu, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Eryu finden und ihm „Come back“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
 Cat Gamers Director's order yo~ Find Stew who is afraid of the Director yo~	Befehl vom Cat-Gamers-Direktor, yo~ Finde Stew, der Angst vor dem Direktor hat, yo~
-You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Stew finden und ihm „Komm zurück“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
+You must find Stew, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Stew finden und ihm „Come back“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
 Cat Gamers Director's order yo~ Find Ketchup who is afraid of the Director yo~	Befehl vom Cat-Gamers-Direktor, yo~ Finde Ketchup, der Angst vor dem Direktor hat, yo~
-You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Ketchup finden und ihm „Komm zurück“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
+You must find Ketchup, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Ketchup finden und ihm „Come back“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
 Cat Gamers Director's order yo~ Find Eff who is afraid of the Director yo~	Befehl vom Cat-Gamers-Direktor, yo~ Finde Eff, der Angst vor dem Direktor hat, yo~
-You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Eff finden und ihm „Komm zurück“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
+You must find Eff, and tell him 'Come back' yo~ report to our Cat Gamers Director yo~	Du musst Eff finden und ihm „Come back“ sagen, yo~ melde dich bei unserem Cat-Gamers-Direktor, yo~
 You didn't keep your promise. I have no business with you.	Du hast dein Versprechen nicht gehalten. Ich habe nichts mit dir zu schaffen.
 You are not qualified. Hmm... I am not sure how you got this, but we cannot practice with you. Go back.	Du bist nicht qualifiziert. Hmm... Ich weiß nicht, wie du das bekommen hast, aber mit dir können wir nicht trainieren. Geh zurück.
 Do not bother me. I am waiting for my practicing partner.	Stör mich nicht. Ich warte auf meinen Trainingspartner.
@@ -94401,11 +94401,11 @@ Malangdo is a good place for a cat to live. But, it gets hot easily.	Malangdo is
 On a hot days like this, we could use some Ice Pieces or Ice Cream.	An heißen Tagen wie diesen könnten wir ein paar Ice Pieces oder Ice Cream gebrauchen.
 Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.	Besorg entweder 10 Ice Pieces oder 10 Ice Creams. Unser Cat-Gamers-Direktor weiß, was damit zu tun ist.
 Our Cat Gamers Director asked this. I should make you do this errand.	Darum hat unser Cat-Gamers-Direktor gebeten. Ich soll dich diesen Botengang machen lassen.
-Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Eryu aus Malangdo und sag laut und deutlich „Komm zurück“.
+Find Eryu the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Eryu aus Malangdo und sag laut und deutlich „Come back“.
 Afterwards, you can report to our Cat Gamers Director. Off you go!!	Danach kannst du dich bei unserem Cat-Gamers-Direktor melden. Los mit dir!!
-Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Stew aus Malangdo und sag laut und deutlich „Komm zurück“.
-Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Ketchup aus Malangdo und sag laut und deutlich „Komm zurück“.
-Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Eff aus Malangdo und sag laut und deutlich „Komm zurück“.
+Find Stew the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Stew aus Malangdo und sag laut und deutlich „Come back“.
+Find Ketchup the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Ketchup aus Malangdo und sag laut und deutlich „Come back“.
+Find Eff the cat from Malangdo, and say 'Come back' loud and clear.	Finde die Katze Eff aus Malangdo und sag laut und deutlich „Come back“.
 [Leader]	[Anführer]
 You cannot challenge this Flag Game unless you are done with your assigned work.	Du kannst beim Flaggenspiel erst antreten, wenn du deine Aufgabe erledigt hast.
 Not everyone can challenge just because they have the certificate.	Nicht jeder darf antreten, nur weil er das Zertifikat hat.
