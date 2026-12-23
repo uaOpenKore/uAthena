@@ -1984,6 +1984,17 @@ static int pc_bonus_autospell(struct s_autospell *spell, int max, short id, shor
 	return 1;
 }
 
+// Trigger flag of bonus3 bAddEff / bAddEffWhenHit: an ATF_* mask. No range given = any range, no side given = the target.
+static unsigned char pc_addeff_flag(int flag)
+{
+	flag &= ATF_SELF|ATF_TARGET|ATF_SHORT|ATF_LONG;
+	if (!(flag&(ATF_SHORT|ATF_LONG)))
+		flag |= ATF_SHORT|ATF_LONG;
+	if (!(flag&(ATF_SELF|ATF_TARGET)))
+		flag |= ATF_TARGET;
+	return (unsigned char)flag;
+}
+
 static int pc_bonus_addeff(struct s_addeffect* effect, int max, short id, short rate, short arrow_rate, unsigned char flag)
 {
 	int i;
@@ -3398,7 +3409,7 @@ int pc_bonus3(struct map_session_data *sd,int type,int type2,int type3,int val)
 		}
 		pc_bonus_addeff(sd->addeff, MAX_PC_BONUS, type2,
 			sd->state.lr_flag!=2?type3:0, sd->state.lr_flag==2?type3:0,
-			ATF_SHORT|ATF_LONG|(val?ATF_TARGET:ATF_SELF)|(val==2?ATF_SELF:0));
+			pc_addeff_flag(val));
 		break;
 
 	case SP_ADDEFF_WHENHIT:
@@ -3408,7 +3419,7 @@ int pc_bonus3(struct map_session_data *sd,int type,int type2,int type3,int val)
 		}
 		if(sd->state.lr_flag != 2)
 			pc_bonus_addeff(sd->addeff2, MAX_PC_BONUS, type2, type3, 0,
-				ATF_SHORT|ATF_LONG|(val?ATF_TARGET:ATF_SELF)|(val==2?ATF_SELF:0));
+				pc_addeff_flag(val));
 		break;
 
 	case SP_ADDEFF_ONSKILL:	// bonus3 bAddEffOnSkill,<skill>,<eff>,<rate> -- chance to inflict <eff> on the target when using <skill>
@@ -5237,11 +5248,13 @@ static void pc_calcexp(struct map_session_data *sd, unsigned int *base_exp, unsi
 	if (sd->sc.data[SC_EXPBOOST].timer != -1)
 		bonus += sd->sc.data[SC_EXPBOOST].val1;
 
-	if (!bonus)
-		return;
-
-	*base_exp += (unsigned int) cap_value((double)*base_exp * bonus/100., 1, UINT_MAX);
-	*job_exp += (unsigned int) cap_value((double)*job_exp * bonus/100., 1, UINT_MAX);
+	if (bonus)
+		*base_exp += (unsigned int) cap_value((double)*base_exp * bonus/100., 1, UINT_MAX);
+	// JOB Battle Manual (SC_JEXPBOOST): +val1% job exp only
+	if (sd->sc.data[SC_JEXPBOOST].timer != -1)
+		bonus += sd->sc.data[SC_JEXPBOOST].val1;
+	if (bonus)
+		*job_exp += (unsigned int) cap_value((double)*job_exp * bonus/100., 1, UINT_MAX);
 
 	return;
 }
@@ -6151,6 +6164,14 @@ int pc_dead(struct map_session_data *sd,struct block_list *src)
 	if(battle_config.death_penalty_type && sd->state.snovice_dead_flag != 1
 		&& (sd->class_&MAPID_UPPERMASK) != MAPID_NOVICE	// only novices will receive no penalty
 		&& !map[sd->bl.m].flag.noexppenalty && !map_flag_gvg(sd->bl.m)
+		&& sd->sc.data[SC_BABY].timer == -1
+		&& sd->sc.data[SC_LIFEINSURANCE].timer != -1)
+	{	// Life Insurance pays for this death and is used up
+		status_change_end(&sd->bl,SC_LIFEINSURANCE,-1);
+	}
+	else if(battle_config.death_penalty_type && sd->state.snovice_dead_flag != 1
+		&& (sd->class_&MAPID_UPPERMASK) != MAPID_NOVICE	// only novices will receive no penalty
+		&& !map[sd->bl.m].flag.noexppenalty && !map_flag_gvg(sd->bl.m)
 		&& sd->sc.data[SC_BABY].timer == -1)
 	{
 		unsigned int base_penalty =0;
@@ -6535,6 +6556,8 @@ int pc_itemheal(struct map_session_data *sd,int itemid, int hp,int sp)
 		//All healing items (bonus bAddItemHealRate,n)
 		if (sd->itemhealrate2)
 			bonus += bonus*sd->itemhealrate2/100;
+		if (sd->sc.count && sd->sc.data[SC_INCHEALRATE].timer != -1)
+			bonus += bonus*sd->sc.data[SC_INCHEALRATE].val1/100;
 		if(bonus!=100)
 			hp = hp * bonus / 100;
 	}

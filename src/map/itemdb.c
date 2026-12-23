@@ -725,6 +725,8 @@ static int itemdb_read_sqldb(void)
 					strncpy(id->jname, sql_row[2], ITEM_NAME_LENGTH-1);
 
 					id->type = atoi(sql_row[3]);
+					if (id->type == 18) // rAthena "cash usable" (boxes, packages): the server refused to open all of them
+						id->type = IT_USABLE;
 					if (id->type == IT_DELAYCONSUME)
 					{	//Items that are consumed upon target confirmation
 						//(yggdrasil leaf, spells & pet lures) [Skotlex]
@@ -901,6 +903,8 @@ static int itemdb_readdb(void)
 			strncpy(id->name, str[1], ITEM_NAME_LENGTH-1);
 			strncpy(id->jname, str[2], ITEM_NAME_LENGTH-1);
 			id->type=atoi(str[3]);
+			if (id->type == 18) // rAthena "cash usable" (boxes, packages): the server refused to open all of them
+				id->type = IT_USABLE;
 			if (id->type == IT_DELAYCONSUME)
 			{	//Items that are consumed upon target confirmation
 				//(yggdrasil leaf, spells & pet lures) [Skotlex]

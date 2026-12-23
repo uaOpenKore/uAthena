@@ -225,6 +225,10 @@ enum {
 	RC_MAX
 };
 
+// Groups of db/mob_race2_db.txt the code refers to
+#define RC2_MANUK 7
+#define RC2_SPLENDIDE 8
+
 enum {
 	ELE_NEUTRAL=0,
 	ELE_WATER,

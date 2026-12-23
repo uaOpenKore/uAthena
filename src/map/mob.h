@@ -9,7 +9,7 @@
 #include "map.h" // struct status_data, struct view_data, struct mob_skill
 
 #define MAX_RANDOMMONSTER 4
-#define MAX_MOB_RACE_DB 7	// 6 = Scaraba (Queen Scaraba Card)
+#define MAX_MOB_RACE_DB 10	// 6 = Scaraba (Queen Scaraba Card), 7 = Manuk, 8 = Splendide, 9 = Ninja
 
 // Change this to increase the table size in your mob_db to accomodate a larger mob database.
 // Be sure to note that IDs 4001 to 4048 are reserved for advanced/baby/expanded classes.

@@ -62,7 +62,7 @@
 1598,Snake_Encyclopedia_,Daizenshu Dakatsu,4,60000,,1500,10,0,1,3,0x00010100,7,2,2,4,99,1,15,{},{},{}
 1600,Sinister_Rod,Vicious Mind Rod,4,20,,600,60,0,1,1,0x00818315,7,2,2,4,99,1,10,{},{},{}
 1659,Recovery_Light,Light of Recovery,4,56000,,400,30,0,1,1,0x00000100,7,2,2,4,99,1,10,{},{},{}
-1660,Wand_Of_Affection2,Empowered Wand Of Affection,4,20,,500,30,0,1,1,0x00000100,7,2,2,4,99,1,10,{},{},{}
+1660,Wand_Of_Affection2,Empowered Wand Of Affection,4,20,,500,30,0,1,1,0x00000100,7,2,2,4,99,1,10,{ bonus bMatk,180; bonus bAtkEle,Ele_Holy; bonus bInt,4; bonus bHealPower,20; },{},{}
 1661,Mental_Destroyer,Mental Destroyer,4,20,,1400,100,0,1,0,0x00000200,7,2,2,4,95,1,10,{},{},{}
 1663,Staff_Of_Bordeaux_,Staff Of Bordeaux,4,20,,500,30,0,1,2,0x00010204,7,2,2,4,50,1,10,{},{},{}
 1664,Thorn_Staff_,Thorn Staff of Darkness,4,10,,700,60,0,0,1,0x00018314,7,2,2,4,75,1,8,{},{},{}
@@ -70,7 +70,7 @@
 1669,Thanos_Staff,Thanos Staff,4,10,,1000,100,0,1,1,0x00018300,7,2,2,4,99,1,10,{},{},{}
 1672,Safety_Rod,Safety Rod,4,,,500,10,0,1,1,0x00008110,7,2,2,4,36,1,10,{},{},{}
 1675,Walking_Stick_,Gentleman's Staff,4,20,,500,40,0,1,3,0x00818314,7,2,2,4,50,1,10,{},{},{}
-1676,Baculum_Daemonicum,Baculum Daemonicum,4,20,,1200,60,0,1,2,0x00818315,7,2,2,4,80,1,10,{},{},{}
+1676,Baculum_Daemonicum,Baculum Daemonicum,4,20,,1200,60,0,1,2,0x00818315,7,2,2,4,80,1,10,{ bonus bMatk,150; if (BaseLevel > 99) bonus bMatk,30; bonus bCastrate,-10; if (getrefine() > 8) { bonus2 bAddEffMagic,Eff_Blind,2000; bonus bUseSPrate,-10; } },{},{}
 1682,Shadow_Staff,Shadow Staff,4,,,600,0,0,1,2,0x00000200,7,2,2,4,90,1,10,{},{},{}
 1693,Magical_Y_Foxtail,Magical Yellow Foxtail Staff,4,200000,,700,140,0,1,1,0xFFFFFFFF,7,2,2,4,99,1,10,{},{},{}
 1697,Ex_Y_Model_Foxtail,Exquisite Yellow Foxtail Model,4,200000,,300,270,0,1,1,0xFFFFFFFF,7,2,2,4,99,1,10,{},{},{}
@@ -115,10 +115,10 @@
 1994,Whip_Of_Infinite,Infinity Whip,4,20,,500,150,0,2,1,0x00080000,7,0,2,4,99,1,14,{},{},{}
 1996,Sinister_Wire,Vicious Mind Wire,4,20,,1300,130,0,2,1,0x00080000,7,0,2,4,99,1,14,{},{},{}
 1998,Thanos_Whip_J,Requiem Blade Whip,4,100000,,0,160,0,2,0,0x00080000,7,0,2,4,99,1,14,{},{},{}
-2011,Golden_Rod_Staff2,Empowered Golden Rod Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{},{},{}
-2012,Aqua_Staff2,Empowered Aqua Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{},{},{}
-2013,Crimson_Staff2,Empowered Crimson Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{},{},{}
-2014,Forest_Staff2,Empowered Forest Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{},{},{}
+2011,Golden_Rod_Staff2,Empowered Golden Rod Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{ bonus bMatk,270; bonus bAtkEle,Ele_Wind; bonus bInt,5; bonus2 bSkillAtk,"WZ_JUPITEL",30; },{},{}
+2012,Aqua_Staff2,Empowered Aqua Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{ bonus bMatk,270; bonus bAtkEle,Ele_Water; bonus bInt,5; bonus2 bSkillAtk,"MG_COLDBOLT",30; bonus2 bSkillAtk,"MG_FROSTDIVER",30; },{},{}
+2013,Crimson_Staff2,Empowered Crimson Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{ bonus bMatk,270; bonus bAtkEle,Ele_Fire; bonus bInt,5; bonus2 bSkillAtk,"MG_FIREBOLT",30; bonus2 bSkillAtk,"MG_FIREBALL",30; },{},{}
+2014,Forest_Staff2,Empowered Forest Staff,4,20,,900,30,0,1,1,0x00000200,7,2,2,4,99,1,10,{ bonus bMatk,270; bonus bAtkEle,Ele_Earth; bonus bInt,5; bonus2 bSkillAtk,"WZ_EARTHSPIKE",30; bonus2 bSkillAtk,"WZ_HEAVENDRIVE",30; },{},{}
 2016,Velum_Arc_Wand,Vellum Arc Wand,4,20,,800,110,0,1,0,0x00818314,7,2,2,4,95,1,10,{},{},{}
 2017,Divine_Cross_,Divine Cross,4,20,,1500,120,0,1,1,0x00008100,7,2,2,4,70,1,10,{},{},{}
 2020,Jormungand,Jormungand,4,10,,3000,200,0,1,0,0x00810200,7,2,2,4,90,1,10,{},{},{}
@@ -236,9 +236,9 @@
 16024,Quadrille_,Quadrille,4,10,,900,165,0,0,2,0x00008110,7,2,2,4,40,1,8,{},{},{}
 16028,Thanos_Hammer,Thanos Hammer,4,10,,3000,180,0,1,1,0x0004C580,7,2,2,4,99,1,8,{},{},{}
 16029,Noble_Cross,Noble Cross,4,10,,1500,195,0,0,1,0x00008110,7,2,2,4,40,1,8,{},{},{}
-16030,Pilebuncker_S,Pile Bunker S,4,20,,3000,400,0,1,1,0x00000400,7,2,2,4,99,1,8,{},{},{}
-16031,Pilebuncker_P,Pile Bunker P,4,20,,4000,450,0,1,0,0x00000400,7,2,2,4,99,1,8,{},{},{}
-16032,Pilebuncker_T,Pile Bunker T,4,20,,3500,400,0,1,1,0x00000400,7,2,2,4,99,1,8,{},{},{}
+16030,Pilebuncker_S,Pile Bunker S,4,20,,3000,400,0,1,1,0x00000400,7,2,2,4,99,1,8,{ bonus bAspdRate,getrefine()/2; },{},{}
+16031,Pilebuncker_P,Pile Bunker P,4,20,,4000,450,0,1,0,0x00000400,7,2,2,4,99,1,8,{ bonus bBaseAtk,getrefine()*5; },{},{}
+16032,Pilebuncker_T,Pile Bunker T,4,20,,3500,400,0,1,1,0x00000400,7,2,2,4,99,1,8,{ bonus bUseSPrate,-getrefine(); },{},{}
 16033,Robot's_Arm,Robot's Arm,4,30000,,3000,195,0,1,2,0x0004C580,7,2,2,4,99,1,8,{},{},{}
 16034,Half_Mjolnir,Half Mjolnir,4,20,,6000,350,0,1,0,0x000444A2,7,2,2,4,95,1,8,{},{},{}
 16038,Mace_Of_Infinite,Infinity Mace,4,20,,500,155,0,1,1,0x0004C580,7,2,2,4,99,1,8,{},{},{}
@@ -261,7 +261,7 @@
 16096,Bright_Mace,Bright Pendulum,4,,,1300,210,0,1,2,0x00008000,7,2,2,4,99,1,8,{},{},{}
 16098,Leo_Mace_J,Leo Mace,4,20,,400,10,0,1,1,0x0004C5B3,7,2,2,4,0,1,8,{},{},{}
 16099,Ein_1HHAMMER,Rubber Hammer,4,,,1900,160,0,1,2,0x00000100,7,2,2,4,99,1,8,{},{},{}
-18100,Shooting_Star_C,Shooting Star,4,20,,0,190,0,5,0,0x00080800,7,2,2,4,1,1,11,{},{},{}
+18100,Shooting_Star_C,Shooting Star,4,20,,0,190,0,5,0,0x00080800,7,2,2,4,1,1,11,{ bonus bLongAtkRate,20; },{},{}
 18109,Catapult,Thief Crossbow,4,56000,,1100,150,0,5,2,0x00020000,7,2,2,4,99,1,11,{},{},{}
 18110,Big_CrossBow,Giant Crossbow,4,56000,,900,160,0,5,2,0x00000800,7,2,2,4,99,1,11,{},{},{}
 18113,Velum_Arbalest,Vellum Arbalest,4,20,,1100,50,0,5,0,0x000A0848,7,2,2,4,95,1,11,{},{},{}
@@ -1496,7 +1496,7 @@
 12699,Tikbalang_Belt,Tikbalang Harness,2,20,,50,,,,,0xFFFFFFFF,7,2,,,,,,{ pet 2313; },{},{}
 12700,Insideout_Shirt,Inside-out Shirt,2,20,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ warp "malaya",242,211; },{},{}
 12775,Ancient_Spirit_Agimat,Greater Agimat of Ancient Spirit,2,20,,600,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
-12848,Falcon_Pipe,Falcon Flute,11,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
+12848,Falcon_Pipe,Falcon Flute,11,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{ if (getskilllv("HT_FALCON")) setfalcon !checkfalcon(); },{},{}
 12874,Frost_Giant_Blood,Frost Giant Blood,2,0,,100,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
 12875,Golem_Stone,Golem Stone,2,0,,10,,,,,0xFFFFFFFF,7,2,,,,,,{},{},{}
 13066,P_Dagger3,Eden Dagger III,4,0,,0,165,,1,,0xFFFFFFFF,7,2,2,3,60,,1,{},{},{}
