@@ -3892,7 +3892,7 @@ paper	бумага,
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	нажимая ^4d4dffCTRL^000000 и ^4d4dff-^000000, ^4d4dff=^000000 и ^4d4dff\\^000000
 key.	.
 Of course you can type ^4d4dff/gawi^000000,	Конечно, можно ввести в окне чата ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 и ^4d4dff/bo^000000,
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 и ^4d4dff/bo^000000,
 which mean rock, scissors and paper	что значит камень, ножницы и бумага
 in Korean on your chat windows.	по-корейски.
 There are many new emoticons which	Недавно добавлено много
@@ -41464,7 +41464,7 @@ you check that place out?	вам туда не наведаться?
 ^3355FFIt's a useless^000000	^3355FFЭто бесполезная^000000
 ^3355FFwooden board^000000	^3355FFдеревянная доска^000000
 ^3355FFin the bushes.^000000	^3355FFв кустах.^000000
-^000oFFYou found a long^000000	^000oFFТы нашёл длинную^000000
+^0000FFYou found a long^000000	^0000FFТы нашёл длинную^000000
 ^3355FFwooden board carved^000000	^3355FFдеревянную доску с вырезанными^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FFинициалами «K.H.».^000000
 ^3355FFYou find a portrait of^000000	^3355FFТы находишь портрет^000000
@@ -42818,7 +42818,7 @@ Art Museum	Художественный музей
 Brasilis Market	Рынок Brasilis
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Гостиница «Счастливый тукан» рядом, она вот здесь ^FF0000+^000000.
 Want to travel to the Jungle? You can	Хотите в джунгли? Можно
-go to the Jungle Cable located here ^0xCC6600+^000000.	воспользоваться канатной дорогой, она вот здесь ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	воспользоваться канатной дорогой, она вот здесь ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Художественный музей — гордость Brasilis, он вот здесь ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Много товаров можно купить на рынке, он вот здесь ^00FF00+^000000.
 If you want to delete the location	Чтобы убрать отметку,
@@ -46757,7 +46757,7 @@ If you bring me the pages of the lost report, I'll fill the missing parts and be
 Why don't you go check the site of the accident? You might find some clues of their whereabouts. and...	Почему бы тебе не осмотреть место происшествия? Может, найдёшь какие-то подсказки, где они. и...
 This is my opinion, but otherworldly creatures might have taken an interest in the pages.	Это моё мнение, но страницами могли заинтересоваться существа другого мира.
 I'm thinking this because the report contains information about the ecology of the otherworldly creatures. It's also made of paper and ink, materials from the mainland that might seem interesting to those creatures.	Я так думаю, потому что в отчёте есть сведения об экологии существ другого мира. К тому же он из бумаги и чернил — материалов с материка, которые могут казаться этим существам интересными.
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Как бы то ни было, пожалуйста, приноси страницы отчёта 0000FFпорциями по 10^000000, как только найдёшь. Я попробую их упорядочить.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Как бы то ни было, пожалуйста, приноси страницы отчёта ^0000FFпорциями по 10^000000, как только найдёшь. Я попробую их упорядочить.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Как бы то ни было, пожалуйста, приноси страницы отчёта ^0000FFпорциями по 10^000000, как только найдёшь. Я попробую их упорядочить.
 How have you been doing with finding the report's lost pages?	Как идёт поиск потерянных страниц отчёта?
 Feel free to tell me whenever you're ready.	Говори когда угодно, как будешь готов.
@@ -48030,7 +48030,7 @@ A closer look reveals that there's one knotted stem...	Присмотревшись, видишь од
 It looks like this is Terra's trace that Arc told me about.	Похоже, это след Терры, о котором говорил Арк.
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Завязанный листок указывает на^4d4dff юг^000000.
 This is a marking Terra left to remember the way back home.	Это пометка, которую Терра оставила, чтобы запомнить дорогу домой.
-A knotted leaf is pointing^4d4ff South^000000.	Завязанный листок указывает на^4d4ff юг^000000.
+A knotted leaf is pointing^4d4dff South^000000.	Завязанный листок указывает на^4d4dff юг^000000.
 There's nothing too special about it.	Ничего особенного.
 A knotted leaf is pointing ^4d4dff East^000000.	Завязанный листок указывает на ^4d4dff восток^000000.
 A knotted leaf is pointing ^4d4dff North^000000.	Завязанный листок указывает на ^4d4dff север^000000.
@@ -51128,7 +51128,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFYou use the	^3355FFТы вставляешь
 Turtle crystal key	Ключ Черепашьего Кристалла
 in the key hole.^000000	в замочную скважину.^000000
-^3355FFBetween the crystals,000000	^3355FFМежду кристаллами,000000
+^3355FFBetween the crystals,^000000	^3355FFМежду кристаллами,^000000
 ^3355FFa small crystal plate^000000	^3355FFмаленькая хрустальная пластина,^000000
 ^3355FFin which a message^000000	^3355FFна которой^000000
 ^3355FFin engraved.^000000	^3355FFвыгравировано послание.^000000
@@ -71173,7 +71173,7 @@ I hear something!	Я что-то слышу!
 A crack in the wall?	Трещина в стене?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFТы подпрыгиваешь к каменной стене и заглядываешь в трещину. Она достаточно широкая, чтобы кто-то мог протиснуться.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFТы как можно быстрее пробираешься сквозь трещину.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFТы нашёл бутылку с напитком, которая, возможно, принадлежит Бай Луну, владыке Louyang.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFТы нашёл бутылку с напитком, которая, возможно, принадлежит Бай Луну, владыке Louyang.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFТы вливаешь смертельный яд в бутылку.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFРазумно было бы как можно скорее выбраться отсюда.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFТы берёшь бутылку с напитком и подменяешь её бутылкой со Sticky Mucus. Надеюсь, Бай Лун не заметит!^000000
@@ -76951,7 +76951,7 @@ Since my total is ^0000FF%s^000000,	Поскольку у меня ^0000FF%s^000000,
 have a total of ^0000FF%s^000000	всего у меня ^0000FF%s^000000,
 wich beats your ^FF0000%s^000000.	что бьёт твои ^FF0000%s^000000.
 this game, %s. Better	эту игру, %s. Лучше
-Oh my... You rolled a ^FF000%s^000000,	Ох... Тебе выпало ^FF000%s^000000,
+Oh my... You rolled a ^FF0000%s^000000,	Ох... Тебе выпало ^FF0000%s^000000,
 making your total ^FF0000%s^000000.	всего у тебя ^FF0000%s^000000.
 game, %s.	игру, %s.
 a ^FF0000%s^000000, giving you a total	^FF0000%s^000000, всего у тебя
@@ -99022,7 +99022,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Хорошо бы обойти города и поля, чтобы найти людей, которым нужна помощь, и помочь им. Тех, кому нужна помощь, легче найти по знаку <!> над головой.
 You didn't join the Paradise Club?	Ты не вступил в Paradise Club?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Хочешь пойти в ^0000cdParadise^000000? Говорят, если пойдёшь в Paradise, тебе дадут оружие.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Куда хочешь пойти? Напиши /place в окне чата и сравни своё текущее место с картой, которая открывается клавишами ^0000cdCtrl+`^^000000. Что ближе всего?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	Куда хочешь пойти? Напиши /place в окне чата и сравни своё текущее место с картой, которая открывается клавишами ^0000cdCtrl+`^000000. Что ближе всего?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdСначала пойди и зарегистрируйся у Lime Ivenor^000000, а потом поговори с Boyana Ur и сотрудниками Paradise Logistics с обеих сторон.
 After some quests and training, they gave me equipment.	После нескольких заданий и тренировок мне дали снаряжение.
 What are you curious about with status and skills?	Что тебя интересует насчёт характеристик и умений?
@@ -103569,7 +103569,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	Завершив бой, получаешь приз. Приз из Flavius называется [].
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Все 3 правильные! Думаю, голова у тебя на плечах хорошая. Ты кое-что смыслишь в ^006400Полях сражений^000000.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Если когда-нибудь захочешь что-то повторить о ^006400Полях сражений^000000, приходи поговорить!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Иди найди и поговори со 0000FFЗнатоком подземелий-воспоминаний^000000!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	Иди найди и поговори со ^0000FFЗнатоком подземелий-воспоминаний^000000!
 But if you want to take it on again, you should.	Но если хочешь попробовать ещё раз — стоит.
 Don't disappoint me by giving up. If you change your mind, come find me again.	Не разочаровывай меня, сдаваясь. Если передумаешь, найди меня снова.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	Сдаться ещё до начала — трусость. Если передумаешь, найди меня снова.
@@ -103948,7 +103948,7 @@ something to tell me...?	мне что-то сказать...?
 I never knew such a thing had happened.	Я и не знал, что такое случилось.
 If you had told me in advance, I could have helped at least a little bit.	Если бы ты сказал заранее, я мог бы хоть немного помочь.
 Still things have gone well with your help.	Но всё равно благодаря тебе всё сложилось хорошо.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	А, это ^006400Satay^00000, который я пробовал, когда племя меня как-то пригласило.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	А, это ^006400Satay^000000, который я пробовал, когда племя меня как-то пригласило.
 Good~~ This is the same taste I remember.	Хорошо~~ Тот самый вкус, который я помню.
 To give my thanks I will pass along a story that may interest you	В знак благодарности перескажу историю, которая может тебя заинтересовать
 Legend tells of a strange bird called ^FF0000Garuda^000000.	Легенда рассказывает о странной птице по имени ^FF0000Garuda^000000.
@@ -118165,7 +118165,7 @@ That's heartless.	Это бессердечно.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	Я собирался рассказать тебе о новом континенте, но если не хочешь знать — мне всё равно.
 On second look, you're too weak to go there, anyway.	Если присмотреться, ты всё равно слишком слаб, чтобы туда отправляться.
 Alright, go on your way.	Ладно, иди своей дорогой.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	Если у тебя есть друзья хотя бы ^4d4dffуровня 100^00000, скажи им прийти поговорить со мной, ладно?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	Если у тебя есть друзья хотя бы ^4d4dffуровня 100^000000, скажи им прийти поговорить со мной, ладно?
 If you want, I can send you there.	Если хочешь, могу тебя туда отправить.
 Usually, the ship fare is ^4d4dff10,000 Zeny^000000 for a one-way trip,	Обычно билет на корабль стоит ^4d4dff10,000 Zeny^000000 в одну сторону,
 but I can waive it for you just this once.	но для тебя в этот раз могу не брать.

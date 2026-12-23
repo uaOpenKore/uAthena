@@ -3892,7 +3892,7 @@ paper	папір,
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	натискаючи ^4d4dffCTRL^000000 і ^4d4dff-^000000, ^4d4dff=^000000 та ^4d4dff\\^000000
 key.	.
 Of course you can type ^4d4dff/gawi^000000,	Звісно, можна ввести у вікні чату ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 і ^4d4dff/bo^000000,
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 і ^4d4dff/bo^000000,
 which mean rock, scissors and paper	що означає камінь, ножиці й папір
 in Korean on your chat windows.	корейською.
 There are many new emoticons which	Нещодавно додано багато
@@ -41464,7 +41464,7 @@ you check that place out?	вам туди не навідатися?
 ^3355FFIt's a useless^000000	^3355FFЦе непотрібна^000000
 ^3355FFwooden board^000000	^3355FFдерев'яна дошка^000000
 ^3355FFin the bushes.^000000	^3355FFу кущах.^000000
-^000oFFYou found a long^000000	^000oFFТи знайшов довгу^000000
+^0000FFYou found a long^000000	^0000FFТи знайшов довгу^000000
 ^3355FFwooden board carved^000000	^3355FFдерев'яну дошку з вирізаними^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FFініціалами «K.H.».^000000
 ^3355FFYou find a portrait of^000000	^3355FFТи знаходиш портрет^000000
@@ -42818,7 +42818,7 @@ Art Museum	Художній музей
 Brasilis Market	Ринок Brasilis
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Готель «Щасливий тукан» поруч, він ось тут ^FF0000+^000000.
 Want to travel to the Jungle? You can	Хочете в джунглі? Можна
-go to the Jungle Cable located here ^0xCC6600+^000000.	скористатися канатною дорогою, вона ось тут ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	скористатися канатною дорогою, вона ось тут ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Художній музей — гордість Brasilis, він ось тут ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Багато товарів можна купити на ринку, він ось тут ^00FF00+^000000.
 If you want to delete the location	Щоб прибрати позначку,
@@ -46757,7 +46757,7 @@ If you bring me the pages of the lost report, I'll fill the missing parts and be
 Why don't you go check the site of the accident? You might find some clues of their whereabouts. and...	Чому б тобі не оглянути місце події? Може, знайдеш якісь підказки, де вони. і...
 This is my opinion, but otherworldly creatures might have taken an interest in the pages.	Це моя думка, але сторінками могли зацікавитися створіння іншого світу.
 I'm thinking this because the report contains information about the ecology of the otherworldly creatures. It's also made of paper and ink, materials from the mainland that might seem interesting to those creatures.	Я так думаю, бо у звіті є відомості про екологію створінь іншого світу. До того ж він із паперу й чорнила — матеріалів із материка, які можуть здаватися цим створінням цікавими.
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Хай там як, будь ласка, приноси сторінки звіту 0000FFпорціями по 10^000000, щойно знайдеш. Я спробую їх упорядкувати.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Хай там як, будь ласка, приноси сторінки звіту ^0000FFпорціями по 10^000000, щойно знайдеш. Я спробую їх упорядкувати.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Хай там як, будь ласка, приноси сторінки звіту ^0000FFпорціями по 10^000000, щойно знайдеш. Я спробую їх упорядкувати.
 How have you been doing with finding the report's lost pages?	Як іде пошук загублених сторінок звіту?
 Feel free to tell me whenever you're ready.	Кажи будь-коли, як будеш готовий.
@@ -48030,7 +48030,7 @@ A closer look reveals that there's one knotted stem...	Придивившись, бачиш одне 
 It looks like this is Terra's trace that Arc told me about.	Схоже, це слід Терри, про який казав Арк.
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Зав'язаний листок указує на^4d4dff південь^000000.
 This is a marking Terra left to remember the way back home.	Це позначка, яку Терра залишила, щоб запам'ятати дорогу додому.
-A knotted leaf is pointing^4d4ff South^000000.	Зав'язаний листок указує на^4d4ff південь^000000.
+A knotted leaf is pointing^4d4dff South^000000.	Зав'язаний листок указує на^4d4dff південь^000000.
 There's nothing too special about it.	Нічого особливого.
 A knotted leaf is pointing ^4d4dff East^000000.	Зав'язаний листок указує на ^4d4dff схід^000000.
 A knotted leaf is pointing ^4d4dff North^000000.	Зав'язаний листок указує на ^4d4dff північ^000000.
@@ -51128,7 +51128,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFYou use the	^3355FFТи вставляєш
 Turtle crystal key	Ключ Черепашачого Кристала
 in the key hole.^000000	у замкову щілину.^000000
-^3355FFBetween the crystals,000000	^3355FFМіж кристалами,000000
+^3355FFBetween the crystals,^000000	^3355FFМіж кристалами,^000000
 ^3355FFa small crystal plate^000000	^3355FFмаленька кришталева пластина,^000000
 ^3355FFin which a message^000000	^3355FFна якій^000000
 ^3355FFin engraved.^000000	^3355FFвигравіювано послання.^000000
@@ -71173,7 +71173,7 @@ I hear something!	Я щось чую!
 A crack in the wall?	Тріщина в стіні?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFТи підстрибуєш до кам'яної стіни й зазираєш у тріщину. Вона досить широка, щоб хтось міг протиснутися.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFТи якнайшвидше пробираєшся крізь тріщину.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFТи знайшов пляшку з напоєм, яка, можливо, належить Бай Луну, владиці Louyang.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFТи знайшов пляшку з напоєм, яка, можливо, належить Бай Луну, владиці Louyang.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFТи вливаєш смертельну отруту в пляшку.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFРозумно було б якнайшвидше вибратися звідси.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFТи береш пляшку з напоєм і підміняєш її пляшкою зі Sticky Mucus. Сподіваюся, Бай Лун не помітить!^000000
@@ -76951,7 +76951,7 @@ Since my total is ^0000FF%s^000000,	Оскільки в мене ^0000FF%s^000000,
 have a total of ^0000FF%s^000000	разом маю ^0000FF%s^000000,
 wich beats your ^FF0000%s^000000.	що б'є твої ^FF0000%s^000000.
 this game, %s. Better	цю гру, %s. Краще
-Oh my... You rolled a ^FF000%s^000000,	Ох... Тобі випало ^FF000%s^000000,
+Oh my... You rolled a ^FF0000%s^000000,	Ох... Тобі випало ^FF0000%s^000000,
 making your total ^FF0000%s^000000.	разом у тебе ^FF0000%s^000000.
 game, %s.	гру, %s.
 a ^FF0000%s^000000, giving you a total	^FF0000%s^000000, разом у тебе
@@ -99022,7 +99022,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Добре б обійти міста й поля, щоб знайти людей, яким потрібна допомога, і допомогти їм. Тих, кому потрібна допомога, легше знайти за знаком <!> над головою.
 You didn't join the Paradise Club?	Ти не вступив до Paradise Club?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Хочеш піти в ^0000cdParadise^000000? Кажуть, якщо підеш у Paradise, тобі дадуть зброю.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Куди хочеш піти? Напиши /place у вікні чату й порівняй своє поточне місце з картою, яка відкривається клавішами ^0000cdCtrl+`^^000000. Що найближче?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	Куди хочеш піти? Напиши /place у вікні чату й порівняй своє поточне місце з картою, яка відкривається клавішами ^0000cdCtrl+`^000000. Що найближче?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdСпершу піди й зареєструйся в Lime Ivenor^000000, а тоді поговори з Boyana Ur і працівниками Paradise Logistics з обох боків.
 After some quests and training, they gave me equipment.	Після кількох завдань і тренувань мені дали спорядження.
 What are you curious about with status and skills?	Що тебе цікавить щодо характеристик і вмінь?
@@ -103569,7 +103569,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	Завершивши бій, отримуєш приз. Приз із Flavius називається [].
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Усі 3 правильні! Гадаю, голова в тебе на плечах добра. Ти дещо тямиш у ^006400Полях битв^000000.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Якщо колись захочеш щось повторити про ^006400Поля битв^000000, приходь поговорити!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Іди знайди й поговори зі 0000FFЗнавцем підземель-спогадів^000000!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	Іди знайди й поговори зі ^0000FFЗнавцем підземель-спогадів^000000!
 But if you want to take it on again, you should.	Але якщо хочеш спробувати ще раз — варто.
 Don't disappoint me by giving up. If you change your mind, come find me again.	Не розчаровуй мене, здаючись. Якщо передумаєш, знайди мене знову.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	Здатися ще до початку — боягузтво. Якщо передумаєш, знайди мене знову.
@@ -103948,7 +103948,7 @@ something to tell me...?	мені щось сказати...?
 I never knew such a thing had happened.	Я й не знав, що таке сталося.
 If you had told me in advance, I could have helped at least a little bit.	Якби ти сказав заздалегідь, я міг би хоч трохи допомогти.
 Still things have gone well with your help.	Та все одно завдяки тобі все склалося добре.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	А, це ^006400Satay^00000, який я куштував, коли плем'я мене якось запросило.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	А, це ^006400Satay^000000, який я куштував, коли плем'я мене якось запросило.
 Good~~ This is the same taste I remember.	Добре~~ Той самий смак, що я пам'ятаю.
 To give my thanks I will pass along a story that may interest you	На знак подяки перекажу історію, яка може тебе зацікавити
 Legend tells of a strange bird called ^FF0000Garuda^000000.	Легенда розповідає про дивного птаха на ім'я ^FF0000Garuda^000000.
@@ -118165,7 +118165,7 @@ That's heartless.	Це безсердечно.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	Я збирався розповісти тобі про новий континент, але якщо не хочеш знати — мені все одно.
 On second look, you're too weak to go there, anyway.	Якщо придивитися, ти однаково заслабкий, щоб туди вирушати.
 Alright, go on your way.	Гаразд, іди своєю дорогою.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	Якщо маєш друзів хоча б ^4d4dffрівня 100^00000, скажи їм прийти поговорити зі мною, гаразд?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	Якщо маєш друзів хоча б ^4d4dffрівня 100^000000, скажи їм прийти поговорити зі мною, гаразд?
 If you want, I can send you there.	Якщо хочеш, можу тебе туди відправити.
 Usually, the ship fare is ^4d4dff10,000 Zeny^000000 for a one-way trip,	Зазвичай квиток на корабель коштує ^4d4dff10,000 Zeny^000000 в один бік,
 but I can waive it for you just this once.	але для тебе цього разу можу не брати.

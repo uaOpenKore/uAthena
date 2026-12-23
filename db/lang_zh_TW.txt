@@ -2869,7 +2869,7 @@ have a total of ^0000FF%s^000000	的總和是 ^0000FF%s^000000，
 wich beats your ^FF0000%s^000000.	贏過你的 ^FF0000%s^000000。
 this game, %s. Better	這局，%s。祝你
 luck next time.	下次好運。
-Oh my... You rolled a ^FF000%s^000000,	哎呀……你擲出了 ^FF000%s^000000，
+Oh my... You rolled a ^FF0000%s^000000,	哎呀……你擲出了 ^FF0000%s^000000，
 making your total ^FF0000%s^000000.	總和變成 ^FF0000%s^000000。
 That's more then 12, meaning you bust.	超過 12 了，你爆了。
 game, %s.	這局，%s。
@@ -4910,7 +4910,7 @@ paper	、布
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	按 ^4d4dffCTRL^000000 加 ^4d4dff-^000000、^4d4dff=^000000 和 ^4d4dff\\^000000
 key.	鍵。
 Of course you can type ^4d4dff/gawi^000000,	當然，你也可以在聊天視窗輸入 ^4d4dff/gawi^000000、
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 和 ^4d4dff/bo^000000
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 和 ^4d4dff/bo^000000
 which mean rock, scissors and paper	它們是韓文的石頭、剪刀、布
 in Korean on your chat windows.	。
 There are many new emoticons which	新增了許多
@@ -35470,7 +35470,7 @@ you check that place out?	去那個地方看看？
 ^3355FFIt's a useless^000000	^3355FF那是一塊沒用的^000000
 ^3355FFwooden board^000000	^3355FF木板，^000000
 ^3355FFin the bushes.^000000	^3355FF丟在灌木叢裡。^000000
-^000oFFYou found a long^000000	^000oFF你發現了一塊長長的^000000
+^0000FFYou found a long^000000	^0000FF你發現了一塊長長的^000000
 ^3355FFwooden board carved^000000	^3355FF木板，上面刻著^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FF縮寫「K.H.」^000000
 ^3355FFYou find a portrait of^000000	^3355FF你在舊木板下方的破相框裡^000000
@@ -55476,7 +55476,7 @@ Art Museum	美術館
 Brasilis Market	Brasilis 市場
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Toucan Happy Inn 就在附近，位於這裡 ^FF0000+^000000。
 Want to travel to the Jungle? You can	想去叢林嗎？你可以
-go to the Jungle Cable located here ^0xCC6600+^000000.	到位於這裡 ^0xCC6600+^000000 的 Jungle Cable。
+go to the Jungle Cable located here ^CC6600+^000000.	到位於這裡 ^CC6600+^000000 的 Jungle Cable。
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	美術館是 Brasilis 的驕傲，位於這裡 ^00FF00+^000000。
 You can buy many items in the Market located here ^00FF00+^000000.	你可以在位於這裡 ^00FF00+^000000 的市場買到許多道具。
 If you want to delete the location	如果你想刪除標記的位置，
@@ -61176,7 +61176,7 @@ I hear something!	我聽到什麼聲音了！
 A crack in the wall?	牆上有裂縫？
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FF你跳到石牆邊，往裂縫裡窺看。它看起來夠大，可以讓人擠過去。^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FF你以最快的速度穿過裂縫。^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FF你發現了一個酒瓶，可能是 Louyang 之主 Bai Long 的。^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FF你發現了一個酒瓶，可能是 Louyang 之主 Bai Long 的。^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FF你把劇毒倒進了瓶子裡。^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FF最好盡快離開這個地方。^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FF你拿走酒瓶，換上一個裝滿 Sticky Mucus 的瓶子。希望 Bai Long 不會發現！^000000
@@ -91808,7 +91808,7 @@ Agoltas Me...	Agoltas Me...
 - Looks like we don't understand each other. This could be troublesome... -	- 看來我們無法互相理解。這可能會很麻煩…… -
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	一片打結的葉子指向^4d4dff南方^000000。
 This is a marking Terra left to remember the way back home.	這是 Terra 為了記住回家的路而留下的記號。
-A knotted leaf is pointing^4d4ff South^000000.	一片打結的葉子指向^4d4ff南方^000000。
+A knotted leaf is pointing^4d4dff South^000000.	一片打結的葉子指向^4d4dff南方^000000。
 A knotted leaf is pointing ^4d4dff East^000000.	一片打結的葉子指向 ^4d4dff東方^000000。
 A knotted leaf is pointing ^4d4dff North^000000.	一片打結的葉子指向 ^4d4dff北方^000000。
 There are footprints here as well as signs that someone has fallen.	這裡有腳印，也有有人跌倒過的痕跡。
@@ -106987,7 +106987,7 @@ That's heartless.	真無情。
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	我本來想告訴你一塊新大陸的事，但你不想知道的話，我也無所謂。
 On second look, you're too weak to go there, anyway.	再看一眼，你太弱了，反正去不了那裡。
 Alright, go on your way.	好吧，你走吧。
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	如果你有朋友是 ^4d4dff等級 100^00000 以上，叫他們來找我談談，好嗎？
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	如果你有朋友是 ^4d4dff等級 100^000000 以上，叫他們來找我談談，好嗎？
 If you want, I can send you there.	如果你願意，我可以送你過去。
 Usually, the ship fare is ^4d4dff10,000 Zeny^000000 for a one-way trip,	通常單程船資是 ^4d4dff10,000 Zeny^000000，
 but I can waive it for you just this once.	但這一次我可以幫你免掉。
@@ -109431,7 +109431,7 @@ something to tell me...?	什麼事要告訴我……？
 I never knew such a thing had happened.	我都不知道發生過這樣的事。
 If you had told me in advance, I could have helped at least a little bit.	如果你事先告訴我，我至少可以幫上一點忙。
 Still things have gone well with your help.	不過在你的幫助下，一切都進行得很順利。
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	啊，這是之前部族邀請我時，我品嚐過的 ^006400Satay^00000。
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	啊，這是之前部族邀請我時，我品嚐過的 ^006400Satay^000000。
 Good~~ This is the same taste I remember.	好吃~~ 跟我記憶中的味道一樣。
 To give my thanks I will pass along a story that may interest you	為了表示感謝，我要告訴你一個你可能會有興趣的故事
 Legend tells of a strange bird called ^FF0000Garuda^000000.	傳說中有一種奇特的鳥，名叫 ^FF0000Garuda^000000。
@@ -110030,7 +110030,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	完成一場戰鬥後，你會得到獎品。Flavius 的獎品叫做 []。
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	你 3 題全對！我想你的腦袋相當靈光。你對^006400戰場^000000有一定的了解。
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	如果你還想複習任何關於^006400戰場^000000的事，儘管來找我談談！
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	去找 0000FF紀念地下城專家^000000 談談吧！
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	去找 ^0000FF紀念地下城專家^000000 談談吧！
 But if you want to take it on again, you should.	不過如果你想再挑戰一次，就去吧。
 Don't disappoint me by giving up. If you change your mind, come find me again.	別讓我失望而放棄。如果你改變心意，再來找我。
 You're a coward if you give up even before starting. If you change your mind, come find me again.	還沒開始就放棄，那就是懦夫。如果你改變心意，再來找我。
@@ -114391,7 +114391,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	到城鎮和野外四處走走，找出並幫助需要幫助的人也不錯。需要幫助的人頭上會有 <!> 標誌，會比較容易找到。
 You didn't join the Paradise Club?	你沒有加入 Paradise 俱樂部嗎？
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	你想去 ^0000cdParadise^000000 嗎？聽說去 Paradise 的話，他們會給你武器。
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	你想去哪裡？在聊天視窗輸入 /place，再將你目前的位置與按下 ^0000cdCtrl+` 鍵^^000000 出現的地圖做比對。哪裡最近呢？
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	你想去哪裡？在聊天視窗輸入 /place，再將你目前的位置與按下 ^0000cdCtrl+` 鍵^000000 出現的地圖做比對。哪裡最近呢？
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cd先去 Lime Ivenor 那裡登記^000000，然後再和兩旁的 Boyana Ur 以及 Paradise 後勤人員談談。
 After some quests and training, they gave me equipment.	經過一些任務和訓練之後，他們給了我裝備。
 What are you curious about with status and skills?	關於能力和技能，你想知道什麼？
@@ -125037,7 +125037,7 @@ end of the North sea from	北海的盡頭，從
 ^3355FFYou use the	^3355FF你使用了
 Turtle crystal key	Turtle crystal key
 in the key hole.^000000	插入鑰匙孔。^000000
-^3355FFBetween the crystals,000000	^3355FF在水晶之間，000000
+^3355FFBetween the crystals,^000000	^3355FF在水晶之間，^000000
 ^3355FFin engraved.^000000	^3355FF刻著。^000000
 ^3355AAbut I will succeed...^000000	^3355AA但我會成功的……^000000
 [Crystal plate]	[水晶板]
@@ -126972,7 +126972,7 @@ in this area.	在這個區域。
 keep destroying the precious meters	不斷破壞珍貴的儀表，
 with their ^3131FFHeinous Hoops^000000!	用牠們的 ^3131FFHeinous Hoops^000000！
 of them as possible	盡可能多的
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	總之，每找到 0000FF10 頁^000000 報告，請就帶來給我。我會試著把它們整理好。
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	總之，每找到 ^0000FF10 頁^000000 報告，請就帶來給我。我會試著把它們整理好。
 he is quiet sometimes.	他有時很安靜。
 ^3355FFThat was the last page of the journal. You picked it up so that you can bring it over to ^3131FFTarsha.^000000	^3355FF那是日誌的最後一頁。你把它撿了起來，好帶去給 ^3131FFTarsha^000000。
 passes within the boiler.	在鍋爐內通過。

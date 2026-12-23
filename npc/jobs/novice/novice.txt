@@ -1922,7 +1922,7 @@ L_loop1:
 		next;
 		mes "[Pitch Judas]";
 		mes "Of course you can type ^4d4dff/gawi^000000,";
-		mes "^4d4dffbawi^00000 and ^4d4dff/bo^000000";
+		mes "^4d4dffbawi^000000 and ^4d4dff/bo^000000";
 		mes "which mean rock, scissors and paper";
 		mes "in Korean on your chat windows.";
 		mes "There are many new emoticons which";

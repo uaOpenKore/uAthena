@@ -4903,7 +4903,7 @@ paper	kertas
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	dengan menekan tombol ^4d4dffCTRL^000000 dan ^4d4dff-^000000, ^4d4dff=^000000 dan ^4d4dff\\^000000
 key.	.
 Of course you can type ^4d4dff/gawi^000000,	Tentu saja kamu juga bisa mengetik ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 dan ^4d4dff/bo^000000
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 dan ^4d4dff/bo^000000
 which mean rock, scissors and paper	yang artinya batu, gunting dan kertas
 in Korean on your chat windows.	dalam bahasa Korea di chat window.
 There are many new emoticons which	Ada banyak emoticon baru yang
@@ -45860,7 +45860,7 @@ you check that place out?	kamu periksa tempat itu?
 ^3355FFIt's a useless^000000	^3355FFIni papan yang tidak berguna^000000
 ^3355FFwooden board^000000	^3355FFpapan kayu^000000
 ^3355FFin the bushes.^000000	^3355FFdi semak-semak.^000000
-^000oFFYou found a long^000000	^000oFFKamu menemukan sebuah^000000
+^0000FFYou found a long^000000	^0000FFKamu menemukan sebuah^000000
 ^3355FFwooden board carved^000000	^3355FFpapan kayu panjang yang diukir^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FFdengan inisial 'K.H.'^000000
 ^3355FFYou find a portrait of^000000	^3355FFKamu menemukan potret^000000
@@ -65439,7 +65439,7 @@ In order to employ a Mercenary,	Untuk mempekerjakan Mercenary,
 go find the ^006400Mercenary Guild^000000	carilah ^006400Mercenary Guild^000000
 Now... Hurry and employ	Sekarang... Cepat dan pekerjakan
 a ^006400Mercenary^000000 and come back to me!	^006400Mercenary^000000 lalu kembali kepadaku!
-If a 006400Mercenary^000000 gives you direct effect	Kalau 006400Mercenary^000000 memberimu efek langsung
+If a ^006400Mercenary^000000 gives you direct effect	Kalau ^006400Mercenary^000000 memberimu efek langsung
 by fighting for you	dengan bertarung untukmu,
 then a ^006400Pet^000000 helps you indirectly with their	maka ^006400Pet^000000 membantumu secara tidak langsung dengan
 abilities and varied appearances,	kemampuan dan penampilannya yang beragam,
@@ -65871,7 +65871,7 @@ Art Museum	Art Museum
 Brasilis Market	Brasilis Market
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Toucan Happy Inn ada di dekat sini, letaknya di sini ^FF0000+^000000.
 Want to travel to the Jungle? You can	Mau pergi ke Jungle? Kamu bisa
-go to the Jungle Cable located here ^0xCC6600+^000000.	naik Jungle Cable yang terletak di sini ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	naik Jungle Cable yang terletak di sini ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Art Museum adalah kebanggaan Brasilis, letaknya di sini ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Kamu bisa membeli banyak item di Market yang terletak di sini ^00FF00+^000000.
 If you want to delete the location	Kalau kamu ingin menghapus lokasi,
@@ -71627,7 +71627,7 @@ I hear something!	Aku mendengar sesuatu!
 A crack in the wall?	Ada retakan di dinding?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFKamu melompat ke dinding batu dan mengintip ke dalam retakan. Sepertinya cukup besar untuk dilewati satu orang.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFKamu melewati retakan itu secepat mungkin.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFKamu menemukan botol minum yang mungkin milik Bai Long, penguasa Louyang.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFKamu menemukan botol minum yang mungkin milik Bai Long, penguasa Louyang.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFKamu memasukkan racun mematikan ke dalam botol itu.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFSebaiknya kamu segera pergi dari tempat ini secepat mungkin.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFKamu mengambil botol minum itu dan menggantinya dengan botol berisi Sticky Mucus. Semoga Bai Long tidak menyadarinya!^000000
@@ -103363,7 +103363,7 @@ I've reported to the commander about your decision to help us.	Aku sudah melapor
 Please go speak to him.	Silakan temui dia.
 You've been assinged to the mission officially. Good luck, and I hope you'll come back safely.	Kamu sudah resmi ditugaskan dalam misi ini. Semoga berhasil, dan kuharap kamu kembali dengan selamat.
 I've heard the story. Why don't you go speak to the commander first?	Aku sudah dengar ceritanya. Kenapa kamu tidak menemui komandan dulu?
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Ngomong-ngomong, tolong bawakan halaman laporan dalam 0000FFkelipatan 10^000000 setiap kali kamu menemukannya. Aku akan coba menyusunnya.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Ngomong-ngomong, tolong bawakan halaman laporan dalam ^0000FFkelipatan 10^000000 setiap kali kamu menemukannya. Aku akan coba menyusunnya.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Ngomong-ngomong, tolong bawakan halaman laporan dalam ^0000FFkelipatan 10^000000 setiap kali kamu menemukannya. Aku akan coba menyusunnya.
 How have you been doing with finding the report's lost pages?	Bagaimana pencarianmu akan halaman laporan yang hilang?
 Feel free to tell me whenever you're ready.	Beri tahu aku kapan saja kalau kamu sudah siap.
@@ -104475,7 +104475,7 @@ Agoltas Me...	Agoltas Me...
 - Looks like we don't understand each other. This could be troublesome... -	- Sepertinya kita tidak saling mengerti. Ini bisa merepotkan... -
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Daun yang diikat menunjuk ke arah ^4d4dff Selatan^000000.
 This is a marking Terra left to remember the way back home.	Ini tanda yang ditinggalkan Terra untuk mengingat jalan pulang.
-A knotted leaf is pointing^4d4ff South^000000.	Daun yang diikat menunjuk ke ^4d4ff Selatan^000000.
+A knotted leaf is pointing^4d4dff South^000000.	Daun yang diikat menunjuk ke ^4d4dff Selatan^000000.
 A knotted leaf is pointing ^4d4dff East^000000.	Daun yang diikat menunjuk ke ^4d4dff Timur^000000.
 A knotted leaf is pointing ^4d4dff North^000000.	Daun yang diikat menunjuk ke ^4d4dff Utara^000000.
 There are footprints here as well as signs that someone has fallen.	Ada jejak kaki di sini dan juga tanda bahwa seseorang pernah terjatuh.
@@ -119729,7 +119729,7 @@ That's heartless.	Kejam sekali.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	Aku tadinya mau menceritakan tentang benua baru, tapi kalau kamu tidak mau tahu, ya tidak apa-apa.
 On second look, you're too weak to go there, anyway.	Setelah kulihat lagi, kamu terlalu lemah untuk pergi ke sana.
 Alright, go on your way.	Baiklah, silakan lanjutkan perjalananmu.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	Kalau kamu punya teman yang minimal ^4d4dffLevel 100^00000, suruh mereka bicara denganku, ya?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	Kalau kamu punya teman yang minimal ^4d4dffLevel 100^000000, suruh mereka bicara denganku, ya?
 If you want, I can send you there.	Kalau mau, aku bisa mengirimmu ke sana.
 Usually, the ship fare is ^4d4dff10,000 Zeny^000000 for a one-way trip,	Biasanya, ongkos kapal adalah ^4d4dff10,000 Zeny^000000 untuk sekali jalan,
 but I can waive it for you just this once.	tapi khusus kali ini aku bisa membebaskannya untukmu.
@@ -122196,7 +122196,7 @@ something to tell me...?	sesuatu untuk dikatakan padaku...?
 I never knew such a thing had happened.	Aku tidak tahu kalau hal seperti itu telah terjadi.
 If you had told me in advance, I could have helped at least a little bit.	Kalau kamu memberitahuku lebih awal, setidaknya aku bisa membantu sedikit.
 Still things have gone well with your help.	Tapi semuanya berjalan lancar berkat bantuanmu.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	Ah, ini ^006400Satay^00000 yang pernah kucicipi saat suku itu mengundangku dulu.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	Ah, ini ^006400Satay^000000 yang pernah kucicipi saat suku itu mengundangku dulu.
 Good~~ This is the same taste I remember.	Enak~~ Rasanya sama seperti yang kuingat.
 To give my thanks I will pass along a story that may interest you	Sebagai tanda terima kasih, akan kuceritakan sebuah kisah yang mungkin menarik bagimu.
 Legend tells of a strange bird called ^FF0000Garuda^000000.	Ada legenda tentang burung aneh bernama ^FF0000Garuda^000000.
@@ -122994,7 +122994,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	Setelah menyelesaikan pertempuran, kamu mendapat hadiah. Hadiah dari Flavius disebut [].
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Kamu benar semua 3! Kayaknya kamu cukup pintar. Kamu tahu seluk-beluk ^006400Battleground^000000.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Kalau kamu mau membahas soal ^006400Battleground^000000 lagi, silakan datang bicara denganku!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Ayo cari dan bicaralah dengan 0000FFMemorial Dungeon Expert^000000!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	Ayo cari dan bicaralah dengan ^0000FFMemorial Dungeon Expert^000000!
 But if you want to take it on again, you should.	Tapi kalau kamu mau mencobanya lagi, silakan.
 Don't disappoint me by giving up. If you change your mind, come find me again.	Jangan mengecewakanku dengan menyerah. Kalau kamu berubah pikiran, cari aku lagi.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	Kamu pengecut kalau menyerah sebelum mulai. Kalau kamu berubah pikiran, cari aku lagi.
@@ -127066,7 +127066,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Akan bagus kalau kamu berkeliling kota dan field untuk mencari dan membantu orang yang membutuhkan. Orang yang butuh bantuan lebih mudah ditemukan lewat tanda <!> di atas kepala mereka.
 You didn't join the Paradise Club?	Kamu belum bergabung dengan Paradise Club?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Mau pergi ke ^0000cdParadise^000000? Katanya kalau pergi ke Paradise, kamu akan diberi senjata.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Mau pergi ke mana? Ketik /place di chat window lalu bandingkan lokasimu saat ini dengan peta yang muncul dengan menekan ^0000cdtombol Ctrl+`^000000. Mana yang paling dekat?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	Mau pergi ke mana? Ketik /place di chat window lalu bandingkan lokasimu saat ini dengan peta yang muncul dengan menekan ^0000cdtombol Ctrl+`^000000. Mana yang paling dekat?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdDaftar dulu ke Lime Ivenor^000000, lalu bicaralah dengan Boyana Ur dan staf Paradise Logistics di kedua sisinya.
 After some quests and training, they gave me equipment.	Setelah beberapa quest dan latihan, mereka memberiku perlengkapan.
 What are you curious about with status and skills?	Kamu penasaran soal apa tentang status dan skill?
@@ -127852,7 +127852,7 @@ Did you really think I would	Apakah kamu benar-benar mengira aku akan
 sacred journey, offering	perjalanan suci, mempersembahkan
 prayer for the sake of the	doa demi
 [Maelin]	[Maelin]
-Oh my... You rolled a ^FF000%s^000000,	Wah... Kamu mendapat angka ^FF000%s^000000,
+Oh my... You rolled a ^FF0000%s^000000,	Wah... Kamu mendapat angka ^FF0000%s^000000,
 Peco Peco prepared	Peco Peco menyiapkan
 ^4d4dff(MATK)^000000 and your ^4D4DFFdefense against magic attack (MDEF)	^4d4dff(MATK)^000000 dan ^4D4DFFpertahanan terhadap serangan sihir (MDEF)
 Now, to see Basic Skill's	Sekarang, untuk melihat Basic Skill
@@ -128083,7 +128083,7 @@ I understand, let's see if you'd like something different!	Aku mengerti, mari ki
 according to the ^FF00003 Centrifuge	sesuai dengan ^FF00003 Centrifuge
 Wavelength Theory^000000. Now,	Wavelength Theory^000000. Nah,
 Time to stop Satan Morroc's	Saatnya menghentikan Satan Morroc
-^3355FFBetween the crystals,000000	^3355FFDi antara kristal,000000
+^3355FFBetween the crystals,^000000	^3355FFDi antara kristal,^000000
 amount of Shrimp to	sejumlah Shrimp untuk
 more Lemons	Lemon lagi
 again, do you?	lagi, ya?

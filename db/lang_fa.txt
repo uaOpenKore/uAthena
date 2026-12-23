@@ -9051,7 +9051,7 @@ wich beats your ^FF0000%s^000000.	که از ^FF0000%s^000000 تو بیشتر ا�
 I'm sorry, but you lose	متأسفم، ولی این
 this game, %s. Better	دست را باختی، %s. دفعه‌ی بعد
 luck next time.	خوش‌شانس‌تر باشی.
-Oh my... You rolled a ^FF000%s^000000,	وای... تو ^FF000%s^000000 آوردی،
+Oh my... You rolled a ^FF0000%s^000000,	وای... تو ^FF0000%s^000000 آوردی،
 making your total ^FF0000%s^000000.	که مجموعت ^FF0000%s^000000 شد.
 That's more then 12, meaning you bust.	این از 12 بیشتر است، یعنی سوختی.
 Sorry, but you lose this	ببخشید، ولی این
@@ -15959,7 +15959,7 @@ you check that place out?	آن‌جا را سر نمی‌زنی؟
 ^3355FFIt's a useless^000000	^3355FFیک تخته‌ی چوبی^000000
 ^3355FFwooden board^000000	^3355FFبه‌دردنخور^000000
 ^3355FFin the bushes.^000000	^3355FFلای بوته‌ها.^000000
-^000oFFYou found a long^000000	^000oFFیک تخته‌ی چوبی دراز^000000
+^0000FFYou found a long^000000	^0000FFیک تخته‌ی چوبی دراز^000000
 ^3355FFwooden board carved^000000	^3355FFپیدا کردی که حروف^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FF«K.H.» رویش حک شده^000000
 ^3355FFYou find a portrait of^000000	^3355FFپرتره‌ی یک^000000
@@ -34085,7 +34085,7 @@ Art Museum	موزه‌ی هنر
 Brasilis Market	بازار Brasilis
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	مهمانخانه‌ی Toucan Happy همین نزدیکی است، اینجا قرار دارد ^FF0000+^000000.
 Want to travel to the Jungle? You can	می‌خواهید به جنگل بروید؟ می‌توانید
-go to the Jungle Cable located here ^0xCC6600+^000000.	به Jungle Cable بروید که اینجاست ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	به Jungle Cable بروید که اینجاست ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	موزه‌ی هنر، افتخار Brasilis، اینجا قرار دارد ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	در بازار که اینجاست ^00FF00+^000000 می‌توانید چیزهای زیادی بخرید.
 If you want to delete the location	اگر می‌خواهید نشانه‌ی محل را پاک کنید،
@@ -34632,7 +34632,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFyou find a strange key hole.^000000	^3355FFسوراخ کلید عجیبی پیدا می‌کنی.^000000
 ^3355FFYou use the	^3355FFاستفاده می‌کنی از
 in the key hole.^000000	در سوراخ کلید.^000000
-^3355FFBetween the crystals,000000	^3355FFمیان بلورها،000000
+^3355FFBetween the crystals,^000000	^3355FFمیان بلورها،^000000
 ^3355FFa small crystal plate^000000	^3355FFیک لوح بلورین کوچک^000000
 ^3355FFin which a message^000000	^3355FFکه پیامی^000000
 ^3355FFin engraved.^000000	^3355FFرویش حک شده.^000000
@@ -40731,7 +40731,7 @@ I hear something!	صدایی می‌شنوم!
 A crack in the wall?	شکافی در دیوار؟
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFبه سمت دیوار سنگی می‌پری و داخل شکاف سرک می‌کشی. آن‌قدر بزرگ به نظر می‌رسد که یک نفر بتواند از آن رد شود.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFتا می‌توانی سریع از شکاف رد می‌شوی.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFیک بطری نوشیدنی پیدا کردی که احتمالاً مال Bai Long، ارباب Louyang است.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFیک بطری نوشیدنی پیدا کردی که احتمالاً مال Bai Long، ارباب Louyang است.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFزهر مرگبار را داخل بطری ریختی.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFعاقلانه است که هر چه زودتر از اینجا بیرون بروی.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFبطری نوشیدنی را برمی‌داری و به جایش بطری‌ای پر از Sticky Mucus می‌گذاری. امیدواری Bai Long متوجه نشود!^000000
@@ -78400,7 +78400,7 @@ If you bring me the pages of the lost report, I'll fill the missing parts and be
 Why don't you go check the site of the accident? You might find some clues of their whereabouts. and...	چرا نمی‌روی محل حادثه را بررسی کنی؟ شاید سرنخ‌هایی از جایشان پیدا کنی. و...
 This is my opinion, but otherworldly creatures might have taken an interest in the pages.	این نظر من است، ولی شاید موجودات آن دنیا به صفحه‌ها علاقه پیدا کرده باشند.
 I'm thinking this because the report contains information about the ecology of the otherworldly creatures. It's also made of paper and ink, materials from the mainland that might seem interesting to those creatures.	این فکر را می‌کنم چون گزارش درباره‌ی زیست‌بوم موجودات آن دنیا اطلاعات دارد. تازه از کاغذ و جوهر ساخته شده، موادی از سرزمین اصلی که ممکن است برای آن موجودات جالب باشد.
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	به هر حال، هر وقت صفحه‌های گزارش را پیدا کردی، لطفاً 0000FF در دسته‌های 10^000000 برایم بیاور. سعی می‌کنم مرتبشان کنم.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	به هر حال، هر وقت صفحه‌های گزارش را پیدا کردی، لطفاً ^0000FF در دسته‌های 10^000000 برایم بیاور. سعی می‌کنم مرتبشان کنم.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	به هر حال، هر وقت صفحه‌های گزارش را پیدا کردی، لطفاً ^0000FFدر دسته‌های 10 تایی^000000 برایم بیاور. سعی می‌کنم مرتبشان کنم.
 How have you been doing with finding the report's lost pages?	پیدا کردن صفحه‌های گم‌شده‌ی گزارش چطور پیش می‌رود؟
 Feel free to tell me whenever you're ready.	هر وقت آماده بودی راحت بگو.
@@ -79657,7 +79657,7 @@ A closer look reveals that there's one knotted stem...	با نگاه دقیق‌
 It looks like this is Terra's trace that Arc told me about.	انگار همان رد Terra است که Arc گفته بود.
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	برگ گره‌خورده‌ای به سمت^4d4dff جنوب^000000 اشاره می‌کند.
 This is a marking Terra left to remember the way back home.	این علامتی است که Terra گذاشته تا راه برگشت به خانه را یادش بماند.
-A knotted leaf is pointing^4d4ff South^000000.	برگ گره‌خورده‌ای به ^4d4ffجنوب^000000 اشاره می‌کند.
+A knotted leaf is pointing^4d4dff South^000000.	برگ گره‌خورده‌ای به ^4d4dffجنوب^000000 اشاره می‌کند.
 There's nothing too special about it.	چیز خیلی خاصی ندارد.
 A knotted leaf is pointing ^4d4dff East^000000.	برگ گره‌خورده‌ای به ^4d4dffشرق^000000 اشاره می‌کند.
 A knotted leaf is pointing ^4d4dff North^000000.	برگ گره‌خورده‌ای به ^4d4dffشمال^000000 اشاره می‌کند.
@@ -101001,7 +101001,7 @@ That's heartless.	چقدر بی‌رحمی.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	می‌خواستم از یک قاره‌ی تازه برایت بگویم، ولی اگر نمی‌خواهی بدانی، برای من فرقی ندارد.
 On second look, you're too weak to go there, anyway.	حالا که دوباره نگاهت می‌کنم، به هر حال برای رفتن به آنجا زیادی ضعیفی.
 Alright, go on your way.	باشد، برو پی کارت.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	اگر دوستانی داری که دست‌کم ^4d4dffLevel 100^00000 هستند، بگو بیایند با من حرف بزنند، باشه؟
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	اگر دوستانی داری که دست‌کم ^4d4dffLevel 100^000000 هستند، بگو بیایند با من حرف بزنند، باشه؟
 Have you heard the news about the new continent?	خبر قاره‌ی تازه را شنیده‌ای؟
 My company, Pink Rose, stumbled across it while looking for new markets.	شرکت من، Pink Rose، وقتی دنبال بازارهای تازه می‌گشت به آن برخورد.
 Now there's a city named ^4d4dffRock Ridge^000000,	حالا آنجا شهری هست به اسم ^4d4dffRock Ridge^000000،
@@ -103701,7 +103701,7 @@ something to tell me...?	که به من بگویی...؟
 I never knew such a thing had happened.	اصلاً نمی‌دانستم همچین اتفاقی افتاده.
 If you had told me in advance, I could have helped at least a little bit.	اگر از قبل بهم گفته بودی، می‌توانستم دست‌کم کمی کمک کنم.
 Still things have gone well with your help.	با این حال، کارها با کمک تو خوب پیش رفته.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	آه، این همان ^006400Satay^00000 است که مدتی پیش وقتی قبیله دعوتم کرد چشیدم.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	آه، این همان ^006400Satay^000000 است که مدتی پیش وقتی قبیله دعوتم کرد چشیدم.
 Good~~ This is the same taste I remember.	به‌به~~ همان طعمی است که به یاد دارم.
 To give my thanks I will pass along a story that may interest you	برای تشکر داستانی برایت می‌گویم که شاید خوشت بیاید
 Legend tells of a strange bird called ^FF0000Garuda^000000.	افسانه‌ها از پرنده‌ی عجیبی به اسم ^FF0000Garuda^000000 می‌گویند.
@@ -104204,7 +104204,7 @@ I can't be helped...	چاره‌ای نیست...
 When you're not so busy, come find me again.	وقتی سرت خلوت‌تر شد، دوباره بیا سراغم.
 You haven't gotten a mercenary yet.	هنوز mercenary نگرفته‌ای.
 Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.	دیدنت با یک ^006400Mercenary^000000 بی‌شک باعث می‌شود بیشتر بهت اعتماد کنم.
-If a 006400Mercenary^000000 gives you direct effect	اگر 006400Mercenary^000000 با جنگیدن برایت
+If a ^006400Mercenary^000000 gives you direct effect	اگر ^006400Mercenary^000000 با جنگیدن برایت
 by fighting for you	مستقیم رویت اثر می‌گذارد،
 then a ^006400Pet^000000 helps you indirectly with their	^006400Pet^000000 غیرمستقیم کمکت می‌کند، با
 abilities and varied appearances,	توانایی‌ها و ظاهرهای گوناگونش،
@@ -104587,7 +104587,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	وقتی نبردی را تمام کنی، جایزه می‌گیری. جایزه‌ی Flavius [] نام دارد.
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	هر 3 را درست جواب دادی! به نظرم سرت خوب کار می‌کند. یک چیزهایی درباره‌ی ^006400Battleground^000000ها می‌دانی.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	اگر روزی خواستی چیزی درباره‌ی ^006400Battleground^000000ها مرور کنی، راحت بیا با من حرف بزن!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	برو 0000FFMemorial Dungeon Expert^000000 را پیدا کن و با او حرف بزن!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	برو ^0000FFMemorial Dungeon Expert^000000 را پیدا کن و با او حرف بزن!
 But if you want to take it on again, you should.	ولی اگر می‌خواهی دوباره امتحانش کنی، باید این کار را بکنی.
 Don't disappoint me by giving up. If you change your mind, come find me again.	با جا زدن ناامیدم نکن. اگر نظرت عوض شد، دوباره بیا سراغم.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	اگر حتی پیش از شروع جا بزنی، ترسویی. اگر نظرت عوض شد، دوباره بیا سراغم.
@@ -108961,7 +108961,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	خوب است در شهرها و دشت‌ها بگردی و آدم‌های نیازمند را پیدا و کمک کنی. آن‌هایی که کمک لازم دارند با علامت <!> بالای سرشان راحت‌تر پیدا می‌شوند.
 You didn't join the Paradise Club?	به Paradise Club نپیوسته‌ای؟
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	می‌خواهی به ^0000cdParadise^000000 بروی؟ می‌گویند اگر به Paradise بروی، به تو سلاح می‌دهند.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	کجا می‌خواهی بروی؟ در پنجره‌ی گفت‌وگو /place بنویس و محل فعلی‌ات را با نقشه‌ای که با زدن ^0000cdکلیدهای Ctrl+`^^000000 ظاهر می‌شود مقایسه کن. نزدیک‌ترین کجاست؟
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	کجا می‌خواهی بروی؟ در پنجره‌ی گفت‌وگو /place بنویس و محل فعلی‌ات را با نقشه‌ای که با زدن ^0000cdکلیدهای Ctrl+`^000000 ظاهر می‌شود مقایسه کن. نزدیک‌ترین کجاست؟
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdاول برو و پیش Lime Ivenor ثبت‌نام کن^000000، بعد با Boyana Ur و کارمندان Paradise Logistics در دو طرف حرف بزن.
 After some quests and training, they gave me equipment.	بعد از چند مأموریت و آموزش، به من تجهیزات دادند.
 What are you curious about with status and skills?	درباره‌ی status و مهارت‌ها درباره‌ی چه کنجکاوی؟
@@ -110378,7 +110378,7 @@ paper	بازی کنی
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	با زدن کلیدهای ^4d4dffCTRL^000000 و ^4d4dff-^000000، ^4d4dff=^000000 و ^4d4dff\\^000000
 key.	روی صفحه‌کلید.
 Of course you can type ^4d4dff/gawi^000000,	البته می‌توانی ^4d4dff/gawi^000000،
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 و ^4d4dff/bo^000000 را
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 و ^4d4dff/bo^000000 را
 which mean rock, scissors and paper	که به کره‌ای یعنی قیچی، سنگ و کاغذ
 in Korean on your chat windows.	در پنجره‌ی گفتگو بنویسی.
 There are many new emoticons which	شکلک‌های جدید زیادی

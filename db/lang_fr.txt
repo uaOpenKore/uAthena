@@ -8993,7 +8993,7 @@ wich beats your ^FF0000%s^000000.	qui bat ton ^FF0000%s^000000.
 I'm sorry, but you lose	Désolée, mais tu perds
 this game, %s. Better	cette partie, %s. Tu auras
 luck next time.	plus de chance la prochaine fois.
-Oh my... You rolled a ^FF000%s^000000,	Oh là là... Tu as fait un ^FF000%s^000000,
+Oh my... You rolled a ^FF0000%s^000000,	Oh là là... Tu as fait un ^FF0000%s^000000,
 making your total ^FF0000%s^000000.	ce qui porte ton total à ^FF0000%s^000000.
 That's more then 12, meaning you bust.	C'est plus que 12, donc tu es grillé.
 Sorry, but you lose this	Désolée, mais tu perds cette
@@ -15838,7 +15838,7 @@ you check that place out?	voir cet endroit !
 ^3355FFIt's a useless^000000	^3355FFC'est une planche^000000
 ^3355FFwooden board^000000	^3355FFde bois inutile^000000
 ^3355FFin the bushes.^000000	^3355FFdans les buissons.^000000
-^000oFFYou found a long^000000	^000oFFVous avez trouvé une longue^000000
+^0000FFYou found a long^000000	^0000FFVous avez trouvé une longue^000000
 ^3355FFwooden board carved^000000	^3355FFplanche de bois gravée^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FFaux initiales « K.H. »^000000
 ^3355FFYou find a portrait of^000000	^3355FFVous trouvez le portrait^000000
@@ -33755,7 +33755,7 @@ Art Museum	Musée d'art
 Brasilis Market	Marché de Brasilis
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	La Toucan Happy Inn est tout près d'ici, elle se trouve ici ^FF0000+^000000.
 Want to travel to the Jungle? You can	Envie d'aller dans la jungle ? Vous pouvez
-go to the Jungle Cable located here ^0xCC6600+^000000.	vous rendre au Jungle Cable situé ici ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	vous rendre au Jungle Cable situé ici ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Le musée d'art, fierté de Brasilis, se trouve ici ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Vous pouvez acheter de nombreux objets au marché situé ici ^00FF00+^000000.
 If you want to delete the location	Si vous voulez effacer l'emplacement,
@@ -34274,7 +34274,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFYou use the	^3355FFTu utilises la
 Turtle crystal key	clé de cristal de tortue
 in the key hole.^000000	dans le trou de serrure.^000000
-^3355FFBetween the crystals,000000	^3355FFEntre les cristaux,000000
+^3355FFBetween the crystals,^000000	^3355FFEntre les cristaux,^000000
 ^3355FFa small crystal plate^000000	^3355FFune petite plaque de cristal^000000
 ^3355FFin which a message^000000	^3355FFoù est gravé^000000
 ^3355FFin engraved.^000000	^3355FFun message.^000000
@@ -40273,7 +40273,7 @@ I hear something!	J'entends quelque chose !
 A crack in the wall?	Une fissure dans le mur ?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFVous sautez jusqu'au mur de pierre et jetez un œil dans la fissure. Elle semble assez grande pour qu'on s'y faufile.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFVous franchissez la fissure aussi vite que possible.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFVous avez trouvé une bouteille qui appartient peut-être à Bai Long, le seigneur de Louyang.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFVous avez trouvé une bouteille qui appartient peut-être à Bai Long, le seigneur de Louyang.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFVous versez le poison mortel dans la bouteille.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFIl serait judicieux de quitter cet endroit dès que possible.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFVous prenez la bouteille et la remplacez par une bouteille remplie de Sticky Mucus. Pourvu que Bai Long ne s'en aperçoive pas !^000000
@@ -77691,7 +77691,7 @@ If you bring me the pages of the lost report, I'll fill the missing parts and be
 Why don't you go check the site of the accident? You might find some clues of their whereabouts. and...	Pourquoi n'allez-vous pas examiner le lieu de l'accident ? Vous pourriez trouver des indices sur leur emplacement. Et...
 This is my opinion, but otherworldly creatures might have taken an interest in the pages.	C'est mon avis, mais des créatures de l'autre monde ont peut-être été attirées par les pages.
 I'm thinking this because the report contains information about the ecology of the otherworldly creatures. It's also made of paper and ink, materials from the mainland that might seem interesting to those creatures.	Je dis cela parce que le rapport contient des informations sur l'écologie des créatures de l'autre monde. Il est aussi fait de papier et d'encre, des matériaux du continent qui peuvent les intéresser.
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Bref, apportez-moi les pages du rapport par 0000FFlots de 10^000000 dès que vous les trouvez. J'essaierai de les remettre en ordre.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Bref, apportez-moi les pages du rapport par ^0000FFlots de 10^000000 dès que vous les trouvez. J'essaierai de les remettre en ordre.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Bref, apportez-moi les pages du rapport par ^0000FFlots de 10^000000 dès que vous les trouvez. J'essaierai de les remettre en ordre.
 How have you been doing with finding the report's lost pages?	Où en êtes-vous dans la recherche des pages perdues du rapport ?
 Feel free to tell me whenever you're ready.	Dites-le-moi dès que vous serez prêt.
@@ -78940,7 +78940,7 @@ A closer look reveals that there's one knotted stem...	En regardant de plus prè
 It looks like this is Terra's trace that Arc told me about.	On dirait que c'est la trace de Terra dont Arc m'a parlé.
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Une feuille nouée pointe vers le^4d4dff Sud^000000.
 This is a marking Terra left to remember the way back home.	C'est une marque que Terra a laissée pour se souvenir du chemin du retour.
-A knotted leaf is pointing^4d4ff South^000000.	Une feuille nouée pointe^4d4ff Sud^000000.
+A knotted leaf is pointing^4d4dff South^000000.	Une feuille nouée pointe^4d4dff Sud^000000.
 There's nothing too special about it.	Elle n'a rien de bien particulier.
 A knotted leaf is pointing ^4d4dff East^000000.	Une feuille nouée pointe ^4d4dff Est^000000.
 A knotted leaf is pointing ^4d4dff North^000000.	Une feuille nouée pointe ^4d4dff Nord^000000.
@@ -100110,7 +100110,7 @@ That's heartless.	C'est sans cœur.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	J'allais te parler d'un nouveau continent, mais si tu ne veux pas savoir, ça me va.
 On second look, you're too weak to go there, anyway.	À y regarder de plus près, tu es trop faible pour y aller, de toute façon.
 Alright, go on your way.	Bon, passe ton chemin.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	Si tu as des amis d'au moins ^4d4dffniveau 100^00000, dis-leur de venir me parler, d'accord ?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	Si tu as des amis d'au moins ^4d4dffniveau 100^000000, dis-leur de venir me parler, d'accord ?
 Have you heard the news about the new continent?	Tu as entendu les nouvelles du nouveau continent ?
 My company, Pink Rose, stumbled across it while looking for new markets.	Ma compagnie, Pink Rose, est tombée dessus en cherchant de nouveaux marchés.
 Now there's a city named ^4d4dffRock Ridge^000000,	Il y a maintenant une ville nommée ^4d4dffRock Ridge^000000,
@@ -102802,7 +102802,7 @@ something to tell me...?	quelque chose à me dire... ?
 I never knew such a thing had happened.	Je ne savais pas qu'une telle chose s'était produite.
 If you had told me in advance, I could have helped at least a little bit.	Si vous m'aviez prévenu à l'avance, j'aurais pu aider au moins un peu.
 Still things have gone well with your help.	Malgré tout, les choses se sont bien passées grâce à votre aide.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	Ah, c'est le ^006400Satay^00000 que j'ai goûté quand la tribu m'a invité il y a quelque temps.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	Ah, c'est le ^006400Satay^000000 que j'ai goûté quand la tribu m'a invité il y a quelque temps.
 Good~~ This is the same taste I remember.	Bon~~ C'est le même goût que dans mon souvenir.
 To give my thanks I will pass along a story that may interest you	Pour vous remercier, je vais vous raconter une histoire qui pourrait vous intéresser.
 Legend tells of a strange bird called ^FF0000Garuda^000000.	La légende parle d'un étrange oiseau appelé ^FF0000Garuda^000000.
@@ -103305,7 +103305,7 @@ I can't be helped...	je n'y peux rien...
 When you're not so busy, come find me again.	Quand tu seras moins occupé, reviens me voir.
 You haven't gotten a mercenary yet.	Tu n'as pas encore de mercenaire.
 Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.	Te voir avec un ^006400Mercenary^000000 me donne nettement plus confiance en toi.
-If a 006400Mercenary^000000 gives you direct effect	Si un 006400Mercenary^000000 t'apporte un effet direct
+If a ^006400Mercenary^000000 gives you direct effect	Si un ^006400Mercenary^000000 t'apporte un effet direct
 by fighting for you	en combattant pour toi,
 then a ^006400Pet^000000 helps you indirectly with their	un ^006400Pet^000000 t'aide indirectement avec ses
 abilities and varied appearances,	capacités et ses apparences variées,
@@ -103685,7 +103685,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	Quand tu termines une bataille, tu obtiens un prix. Le prix de Flavius s'appelle [].
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Tu as répondu juste aux 3 ! Je trouve que tu as la tête bien faite. Tu en sais un bout sur les ^006400Battleground^000000s.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Si tu veux revoir quoi que ce soit sur les ^006400Battleground^000000s, n'hésite pas à venir me parler !
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Va trouver l'0000FFexpert des Memorial Dungeons^000000 et parle-lui !
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	Va trouver l'^0000FFexpert des Memorial Dungeons^000000 et parle-lui !
 But if you want to take it on again, you should.	Mais si tu veux retenter le coup, tu devrais.
 Don't disappoint me by giving up. If you change your mind, come find me again.	Ne me déçois pas en abandonnant. Si tu changes d'avis, reviens me voir.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	Tu es un lâche si tu abandonnes avant même de commencer. Si tu changes d'avis, reviens me voir.
@@ -108032,7 +108032,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Ce serait bien de parcourir les villes et les champs pour trouver et aider les gens dans le besoin. Ceux qui ont besoin d'aide sont plus faciles à repérer avec un signe <!> au-dessus de la tête.
 You didn't join the Paradise Club?	Tu n'as pas rejoint le Paradise Club ?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Veux-tu aller à ^0000cdParadise^000000 ? Il paraît que si tu vas à Paradise, on te donne des armes.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Où veux-tu aller ? Écris /place dans la fenêtre de discussion et compare ta position actuelle avec la carte qui apparaît en appuyant sur les ^0000cdtouches Ctrl+` ^^000000. Quel est le plus proche ?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	Où veux-tu aller ? Écris /place dans la fenêtre de discussion et compare ta position actuelle avec la carte qui apparaît en appuyant sur les ^0000cdtouches Ctrl+` ^000000. Quel est le plus proche ?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdVa d'abord t'inscrire auprès de Lime Ivenor^000000, puis parle à Boyana Ur et au personnel de Paradise Logistics de chaque côté.
 After some quests and training, they gave me equipment.	Après quelques quêtes et un entraînement, ils m'ont donné de l'équipement.
 What are you curious about with status and skills?	Qu'est-ce qui t'intrigue sur les statuts et les Skills ?
@@ -109445,7 +109445,7 @@ paper	feuille
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	en appuyant sur ^4d4dffCTRL^000000 et les touches ^4d4dff-^000000, ^4d4dff=^000000 et ^4d4dff\\^000000
 key.	.
 Of course you can type ^4d4dff/gawi^000000,	Bien sûr, tu peux taper ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 et ^4d4dff/bo^000000
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 et ^4d4dff/bo^000000
 which mean rock, scissors and paper	qui veulent dire pierre, ciseaux et feuille
 in Korean on your chat windows.	en coréen dans ta fenêtre de discussion.
 There are many new emoticons which	De nombreuses nouvelles émoticônes ont

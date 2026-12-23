@@ -8871,7 +8871,7 @@ wich beats your ^FF0000%s^000000.	die deine ^FF0000%s^000000 schlägt.
 I'm sorry, but you lose	Tut mir leid, aber du verlierst
 this game, %s. Better	dieses Spiel, %s. Mehr
 luck next time.	Glück beim nächsten Mal.
-Oh my... You rolled a ^FF000%s^000000,	Oh je... Du hast eine ^FF000%s^000000 gewürfelt,
+Oh my... You rolled a ^FF0000%s^000000,	Oh je... Du hast eine ^FF0000%s^000000 gewürfelt,
 making your total ^FF0000%s^000000.	damit ist deine Summe ^FF0000%s^000000.
 That's more then 12, meaning you bust.	Das ist mehr als 12, also hast du überreizt.
 Sorry, but you lose this	Tut mir leid, aber du verlierst dieses
@@ -15683,7 +15683,7 @@ you check that place out?	dir den Ort nicht an?
 ^3355FFIt's a useless^000000	^3355FFEs ist ein nutzloses^000000
 ^3355FFwooden board^000000	^3355FFHolzbrett^000000
 ^3355FFin the bushes.^000000	^3355FFim Gebüsch.^000000
-^000oFFYou found a long^000000	^000oFFDu hast ein langes^000000
+^0000FFYou found a long^000000	^0000FFDu hast ein langes^000000
 ^3355FFwooden board carved^000000	^3355FFHolzbrett gefunden, in das^000000
 ^3355FFwith the initials, 'K.H.'^000000	^3355FFdie Initialen „K.H.“ geschnitzt sind.^000000
 ^3355FFYou find a portrait of^000000	^3355FFDu findest das Porträt^000000
@@ -33582,7 +33582,7 @@ Delete marks on the mini-map.	Markierungen auf der Minimap löschen.
 Art Museum	Kunstmuseum
 The Toucan Happy Inn is near here, it's located here ^FF0000+^000000.	Das Toucan Happy Inn ist in der Nähe, es liegt hier ^FF0000+^000000.
 Want to travel to the Jungle? You can	Willst du in den Dschungel reisen? Du kannst
-go to the Jungle Cable located here ^0xCC6600+^000000.	zur Jungle Cable gehen, die hier liegt ^0xCC6600+^000000.
+go to the Jungle Cable located here ^CC6600+^000000.	zur Jungle Cable gehen, die hier liegt ^CC6600+^000000.
 The Art Museum, is the pride of Brasilis, it is located here ^00FF00+^000000.	Das Kunstmuseum ist der Stolz von Brasilis, es liegt hier ^00FF00+^000000.
 You can buy many items in the Market located here ^00FF00+^000000.	Auf dem Markt hier ^00FF00+^000000 kannst du viele Gegenstände kaufen.
 If you want to delete the location	Wenn du die Ortsmarkierung löschen willst,
@@ -34088,7 +34088,7 @@ However, the technology of this treasure box is very sophisticated, and it won't
 ^3355FFyou find a strange key hole.^000000	^3355FFfindest du ein seltsames Schlüsselloch.^000000
 ^3355FFYou use the	^3355FFDu benutzt den
 in the key hole.^000000	im Schlüsselloch.^000000
-^3355FFBetween the crystals,000000	^3355FFZwischen den Kristallen,000000
+^3355FFBetween the crystals,^000000	^3355FFZwischen den Kristallen,^000000
 ^3355FFa small crystal plate^000000	^3355FFeine kleine Kristallplatte,^000000
 ^3355FFin which a message^000000	^3355FFin die eine Nachricht^000000
 ^3355FFin engraved.^000000	^3355FFeingraviert ist.^000000
@@ -40028,7 +40028,7 @@ I hear something!	Ich höre etwas!
 A crack in the wall?	Ein Riss in der Mauer?
 ^3355FFYou jump to the stone wall and peep into the crack. It looks big enough for someone to squeeze through.^000000	^3355FFDu springst an die Steinmauer und spähst in den Riss. Er scheint groß genug, dass sich jemand hindurchzwängen kann.^000000
 ^3355FFYou move through the crack as quickly as you can.^000000	^3355FFDu schlüpfst so schnell du kannst durch den Riss.^000000
-^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^00000	^3355FFDu hast eine Trinkflasche gefunden, die vermutlich Bai Long, dem Herrn von Louyang, gehört.^00000
+^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Louyang.^000000	^3355FFDu hast eine Trinkflasche gefunden, die vermutlich Bai Long, dem Herrn von Louyang, gehört.^000000
 ^3355FFYou put the deadly poison into the bottle.^000000	^3355FFDu gibst das tödliche Gift in die Flasche.^000000
 ^3355FFIt would be smart to get out of this place as soon as you can.^000000	^3355FFEs wäre klug, so schnell wie möglich von hier zu verschwinden.^000000
 ^3355FFYou take the drink bottle and replace it with a bottle filled with Sticky Mucus. Hopefully Bai Long won't notice!^000000	^3355FFDu nimmst die Trinkflasche und ersetzt sie durch eine Flasche voll Sticky Mucus. Hoffentlich merkt Bai Long es nicht!^000000
@@ -77260,7 +77260,7 @@ If you bring me the pages of the lost report, I'll fill the missing parts and be
 Why don't you go check the site of the accident? You might find some clues of their whereabouts. and...	Sieh dir doch den Ort des Vorfalls an. Vielleicht findest du Hinweise auf ihren Verbleib. Und...
 This is my opinion, but otherworldly creatures might have taken an interest in the pages.	Das ist meine Meinung, aber Wesen aus der anderen Welt haben sich vielleicht für die Seiten interessiert.
 I'm thinking this because the report contains information about the ecology of the otherworldly creatures. It's also made of paper and ink, materials from the mainland that might seem interesting to those creatures.	Ich denke das, weil der Bericht Informationen über die Ökologie der Wesen der anderen Welt enthält. Außerdem besteht er aus Papier und Tinte, Materialien vom Festland, die für diese Wesen interessant wirken könnten.
-Anyways, please bring the pages of the report in 0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Jedenfalls bring mir die Seiten des Berichts bitte immer in 0000FF10er-Schritten^000000, wenn du welche findest. Ich versuche, sie zu ordnen.
+Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Jedenfalls bring mir die Seiten des Berichts bitte immer in ^0000FF10er-Schritten^000000, wenn du welche findest. Ich versuche, sie zu ordnen.
 Anyways, please bring the pages of the report in ^0000FFincrements of 10^000000 whenever you find them. I'll try to put them in order.	Jedenfalls bring mir die Seiten des Berichts bitte immer in ^0000FF10er-Schritten^000000, wenn du welche findest. Ich versuche, sie zu ordnen.
 How have you been doing with finding the report's lost pages?	Wie kommst du mit dem Suchen der verlorenen Seiten des Berichts voran?
 Feel free to tell me whenever you're ready.	Sag mir einfach Bescheid, wenn du so weit bist.
@@ -78497,7 +78497,7 @@ A closer look reveals that there's one knotted stem...	Bei genauerem Hinsehen ze
 It looks like this is Terra's trace that Arc told me about.	Das sieht nach Terras Spur aus, von der Arc mir erzählt hat.
 A knotted leaf is pointing toward the^4d4dff Southern^000000 direction.	Ein verknotetes Blatt zeigt in Richtung^4d4dff Süden^000000.
 This is a marking Terra left to remember the way back home.	Das ist eine Markierung, die Terra hinterlassen hat, um den Heimweg zu finden.
-A knotted leaf is pointing^4d4ff South^000000.	Ein verknotetes Blatt zeigt nach^4d4ff Süden^000000.
+A knotted leaf is pointing^4d4dff South^000000.	Ein verknotetes Blatt zeigt nach^4d4dff Süden^000000.
 There's nothing too special about it.	Daran ist nichts Besonderes.
 A knotted leaf is pointing ^4d4dff East^000000.	Ein verknotetes Blatt zeigt nach ^4d4dff Osten^000000.
 A knotted leaf is pointing ^4d4dff North^000000.	Ein verknotetes Blatt zeigt nach ^4d4dff Norden^000000.
@@ -99560,7 +99560,7 @@ That's heartless.	Das ist herzlos.
 I was going to tell you about a new continent, but if you don't want to know, that's fine by me.	Ich wollte dir von einem neuen Kontinent erzählen, aber wenn du es nicht wissen willst, ist mir das auch recht.
 On second look, you're too weak to go there, anyway.	Wenn ich so hinsehe, bist du sowieso zu schwach für dort.
 Alright, go on your way.	Na gut, geh deines Weges.
-If you have friends who are at least ^4d4dffLevel 100^00000, tell them to come talk to me, alright?	Wenn du Freunde hast, die mindestens ^4d4dffLevel 100^00000 sind, sag ihnen, sie sollen mit mir reden, ja?
+If you have friends who are at least ^4d4dffLevel 100^000000, tell them to come talk to me, alright?	Wenn du Freunde hast, die mindestens ^4d4dffLevel 100^000000 sind, sag ihnen, sie sollen mit mir reden, ja?
 Have you heard the news about the new continent?	Hast du schon von dem neuen Kontinent gehört?
 My company, Pink Rose, stumbled across it while looking for new markets.	Meine Firma, Pink Rose, ist auf ihn gestoßen, als sie nach neuen Märkten suchte.
 Now there's a city named ^4d4dffRock Ridge^000000,	Jetzt gibt es dort eine Stadt namens ^4d4dffRock Ridge^000000,
@@ -102240,7 +102240,7 @@ something to tell me...?	mir etwas zu erzählen...?
 I never knew such a thing had happened.	Ich wusste nicht, dass so etwas passiert ist.
 If you had told me in advance, I could have helped at least a little bit.	Hättest du es mir vorher gesagt, hätte ich zumindest ein bisschen helfen können.
 Still things have gone well with your help.	Trotzdem ist mit deiner Hilfe alles gut gegangen.
-Ah, it is the ^006400Satay^00000 that I sampled when the tribe invited me some time ago.	Ah, das ist das ^006400Satay^00000, das ich probiert habe, als der Stamm mich vor einiger Zeit eingeladen hat.
+Ah, it is the ^006400Satay^000000 that I sampled when the tribe invited me some time ago.	Ah, das ist das ^006400Satay^000000, das ich probiert habe, als der Stamm mich vor einiger Zeit eingeladen hat.
 Good~~ This is the same taste I remember.	Lecker~~ Genau der Geschmack, den ich in Erinnerung habe.
 To give my thanks I will pass along a story that may interest you	Als Dank erzähle ich dir eine Geschichte, die dich vielleicht interessiert.
 Legend tells of a strange bird called ^FF0000Garuda^000000.	Die Legende erzählt von einem seltsamen Vogel namens ^FF0000Garuda^000000.
@@ -102738,7 +102738,7 @@ I can't be helped...	kann man nichts machen...
 When you're not so busy, come find me again.	Wenn du weniger zu tun hast, komm wieder.
 You haven't gotten a mercenary yet.	Du hast noch keinen Söldner.
 Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.	Wenn ich dich mit einem ^006400Söldner^000000 sehe, vertraue ich dir gleich viel mehr.
-If a 006400Mercenary^000000 gives you direct effect	Wenn ein 006400Söldner^000000 dir direkten Nutzen bringt,
+If a ^006400Mercenary^000000 gives you direct effect	Wenn ein ^006400Söldner^000000 dir direkten Nutzen bringt,
 by fighting for you	indem er für dich kämpft,
 then a ^006400Pet^000000 helps you indirectly with their	dann hilft dir ein ^006400Pet^000000 indirekt mit seinen
 abilities and varied appearances,	Fähigkeiten und seinem vielfältigen Aussehen,
@@ -103113,7 +103113,7 @@ For [], you go in 5vs5 with the intention of trying to reduce the number of enem
 When you complete a battle, you get a prize. The prize from Flavius is called [].	Wenn du einen Kampf beendest, bekommst du einen Preis. Der Preis von Flavius heißt [].
 You got all 3 correct! I think you got a pretty good head on your shoulders. You know a thing or two about ^006400Battleground^000000s.	Du hast alle 3 richtig! Ich glaube, du hast ein kluges Köpfchen. Du verstehst was von ^006400Battleground^000000s.
 If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!	Wenn du jemals etwas über ^006400Battleground^000000s wiederholen willst, komm ruhig zu mir!
-Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!	Geh und such den 0000FFExperten für Memorial Dungeons^000000 und sprich mit ihm!
+Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!	Geh und such den ^0000FFExperten für Memorial Dungeons^000000 und sprich mit ihm!
 But if you want to take it on again, you should.	Aber wenn du es noch mal angehen willst, solltest du das.
 Don't disappoint me by giving up. If you change your mind, come find me again.	Enttäusch mich nicht, indem du aufgibst. Wenn du es dir anders überlegst, komm wieder zu mir.
 You're a coward if you give up even before starting. If you change your mind, come find me again.	Du bist ein Feigling, wenn du schon vor dem Start aufgibst. Wenn du es dir anders überlegst, komm wieder zu mir.
@@ -107441,7 +107441,7 @@ Go and register with Lime Ivenor first, then check the bulletin board next to it
 It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.	Es wäre schön, in Städten und auf Feldern Leute in Not zu suchen und ihnen zu helfen. Wer Hilfe braucht, ist leichter zu finden, mit einem <!>-Zeichen über dem Kopf.
 You didn't join the Paradise Club?	Du bist dem Paradise-Club nicht beigetreten?
 Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.	Willst du ins ^0000cdParadise^000000? Es heißt, wenn du ins Paradise gehst, bekommst du Waffen.
-Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?	Wohin willst du? Schreib /place ins Chatfenster und vergleiche deinen Standort mit der Karte, die du mit ^0000cdStrg+` ^^000000 aufrufst. Was ist am nächsten?
+Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?	Wohin willst du? Schreib /place ins Chatfenster und vergleiche deinen Standort mit der Karte, die du mit ^0000cdStrg+` ^000000 aufrufst. Was ist am nächsten?
 ^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.	^0000cdMelde dich zuerst bei Lime Ivenor an^000000 und sprich dann mit Boyana Ur und dem Personal von Paradise Logistics auf beiden Seiten.
 After some quests and training, they gave me equipment.	Nach einigen Quests und Training haben sie mir Ausrüstung gegeben.
 What are you curious about with status and skills?	Was möchtest du über Status und Fertigkeiten wissen?
@@ -108854,7 +108854,7 @@ paper	spielen,
 by pressing ^4d4dffCTRL^000000 and ^4d4dff-^000000, ^4d4dff=^000000 and ^4d4dff\\^000000	indem du ^4d4dffStrg^000000 und die Taste ^4d4dff-^000000, ^4d4dff=^000000 oder ^4d4dff\\^000000
 key.	drückst.
 Of course you can type ^4d4dff/gawi^000000,	Natürlich kannst du auch ^4d4dff/gawi^000000,
-^4d4dffbawi^00000 and ^4d4dff/bo^000000	^4d4dffbawi^00000 und ^4d4dff/bo^000000
+^4d4dffbawi^000000 and ^4d4dff/bo^000000	^4d4dffbawi^000000 und ^4d4dff/bo^000000
 which mean rock, scissors and paper	in dein Chatfenster tippen, was auf
 in Korean on your chat windows.	Koreanisch Schere, Stein und Papier heißt.
 There are many new emoticons which	Es gibt viele neue Emoticons,

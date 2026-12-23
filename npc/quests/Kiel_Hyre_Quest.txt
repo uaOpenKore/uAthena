@@ -6336,7 +6336,7 @@ yuno_fild09,158,217,0	script		Wooden Board	111,{
 			close;
 		}
 
-		mes "^000oFFYou found a long^000000";
+		mes "^0000FFYou found a long^000000";
 		mes "^3355FFwooden board carved^000000";
 		mes "^3355FFwith the initials, 'K.H.'^000000";
 		next;

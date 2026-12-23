@@ -1647,7 +1647,7 @@ tur_dun02,46,125,4	script	A pile of turtle crystal	111,{
 		next;
 		mes "^3355FF*Click! Click!*^000000";
 		next;
-		mes "^3355FFBetween the crystals,000000";
+		mes "^3355FFBetween the crystals,^000000";
 		mes "^3355FFa small crystal plate^000000";
 		mes "^3355FFin which a message^000000";
 		mes "^3355FFin engraved.^000000";
