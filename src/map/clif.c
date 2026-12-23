@@ -10878,6 +10878,12 @@ void clif_parse_NpcSelectMenu(int fd,struct map_session_data *sd)
 	uint8 select;
 
 	select = RFIFOB(fd,6);
+	if (sd->npc_menu <= 0 && select != 0xff) {
+		// No menu is open: a repeated or late answer to one already answered. It is dropped, not kicked: it threw out
+		// new players (S. 23.12). A wrong number for an open menu is still a kick, below.
+		attacklog_packet(fd, clif_attack_who(sd), "late_npc_menu: picked %d, no menu open, ignored", select); // [attack]
+		return;
+	}
 	if((select > sd->npc_menu && select != 0xff) || !select){
 		ShowWarning("Hack on NPC Select Menu: %s (AID: %d)!\n",sd->status.name,sd->bl.id);
 		attacklog_packet(fd, clif_attack_who(sd), "bad_npc_menu: picked %d of a %d-item menu, kicked", select, sd->npc_menu); // [attack]
