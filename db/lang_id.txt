@@ -57049,14 +57049,14 @@ Haaaa, boring, boring! Herding sheep is really boring!	Haaaa, bosan, bosan! Meng
 I wish that I could listen to music all the time.	Andai saja aku bisa mendengarkan musik setiap saat.
 Huuu...	Huuu...
 What are you saying?	Kamu bilang apa?
-'^3131FFMother the door won't open!^000000'	'^3131FFIbu, pintunya tidak mau terbuka!^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFIbu, airnya membanjir!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (Ibu, pintunya tidak mau terbuka!)
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (Ibu, airnya membanjir!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000Kalau bulan menghilang 3 kali, jangan khawatir.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFIbu, kekeringan sudah dimulai!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (Ibu, kekeringan sudah dimulai!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000Jangan khawatir, air terjun akan membantunya.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFIbu, di mana teman-temanku?^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (Ibu, di mana teman-temanku?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000Ketujuh temanmu sedang tidur. Sekarang saatnya membangunkan mereka.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFIbu di mana?^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (Ibu di mana?)
 Seems like you said something wrong.	Sepertinya kamu salah bicara.
 You do nothing.	Kamu tidak melakukan apa-apa.
 [Drunkard]	[Pemabuk]

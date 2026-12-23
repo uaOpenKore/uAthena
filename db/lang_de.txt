@@ -49151,15 +49151,15 @@ But my friends said they saw one and they're not liars.	Aber meine Freunde haben
 Did anyone tell you the magic words?	Hat dir jemand die Zauberworte verraten?
 I heard it in a kind of song.	Ich habe sie in so einer Art Lied gehört.
 the special magic words are...	die besonderen Zauberworte sind...
-'^3131FFMother the door won't open!^000000'	'^3131FFMama, die Tür geht nicht auf!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (Mama, die Tür geht nicht auf!)
 '^FF0000Turn the key as many times as there are colors in the rainbow.^000000'	'^FF0000Dreh den Schlüssel so oft, wie der Regenbogen Farben hat.^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFMama, das Wasser läuft über!^000000'
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (Mama, das Wasser läuft über!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000Wenn der Mond 3-mal verschwindet, keine Sorge.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFMama, die Dürre hat begonnen!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (Mama, die Dürre hat begonnen!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000Keine Sorge, der Wasserfall wird helfen.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFMama, wo sind meine Freunde?^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (Mama, wo sind meine Freunde?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000Deine 7 Freunde schlafen. jetzt ist es Zeit, sie zu wecken.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFWo bist du, Mama?^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (Wo bist du, Mama?)
 Umm it seems like a riddle.	Hmm, das klingt wie ein Rätsel.
 Wanna help me find this ghost?	Hilfst du mir, diesen Geist zu finden?
 You're on your own pal~.	Da musst du allein durch, Kumpel~.

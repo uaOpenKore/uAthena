@@ -57600,14 +57600,14 @@ Haaaa, boring, boring! Herding sheep is really boring!	¡Haaaa, qué aburrido! �
 I wish that I could listen to music all the time.	Ojalá pudiera escuchar música todo el tiempo.
 Huuu...	Huuu...
 What are you saying?	¿Qué estás diciendo?
-'^3131FFMother the door won't open!^000000'	'^3131FF¡Madre, la puerta no se abre!^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FF¡Madre, el agua se está desbordando!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (¡Madre, la puerta no se abre!)
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (¡Madre, el agua se está desbordando!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000Si la luna desaparece 3 veces, no te preocupes.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FF¡Madre, comenzó la sequía!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (¡Madre, comenzó la sequía!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000No te preocupes, la cascada lo ayudará.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFMadre, ¿dónde están mis amigos?^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (Madre, ¿dónde están mis amigos?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000Tus 7 amigos están durmiendo. Ahora es hora de despertarlos.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FF¿Dónde estás, mamá?^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (¿Dónde estás, mamá?)
 Seems like you said something wrong.	Parece que dijiste algo incorrecto.
 You do nothing.	No haces nada.
 [Drunkard]	[Borracho]

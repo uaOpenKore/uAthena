@@ -46808,14 +46808,14 @@ Haaaa, boring, boring! Herding sheep is really boring!	哈啊，好無聊，好�
 I wish that I could listen to music all the time.	真希望我能一直聽音樂。
 Huuu...	呼……
 What are you saying?	你在說什麼？
-'^3131FFMother the door won't open!^000000'	'^3131FF媽媽，門打不開！^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FF媽媽，水淹上來了！^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (媽媽，門打不開！)
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (媽媽，水淹上來了！)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000如果月亮消失 3 次，不用擔心。^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FF媽媽，乾旱開始了！^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (媽媽，乾旱開始了！)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000別擔心，瀑布會幫忙的。^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FF媽媽，我的朋友們在哪裡？^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (媽媽，我的朋友們在哪裡？)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000你的 7 個朋友正在睡覺。現在是叫醒他們的時候了。^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FF媽媽，你在哪裡？^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (媽媽，你在哪裡？)
 Seems like you said something wrong.	看來你說錯了什麼。
 You do nothing.	你什麼都沒做。
 [Drunkard]	[酒鬼]
@@ -61887,7 +61887,7 @@ No problem; why don't you tell me at least a little bit of what you remember?	�
 Hmm... I'm sorry. I've worked at this place for a few decades, but I don't think I've ever seen a book whose name is even close to the words you said.	嗯……抱歉。我在這裡工作了幾十年，但我想我從沒見過書名和你說的字詞有一點接近的書。
 Oh, right! I think I know the book:	喔，對了！我想我知道那本書：
 ^3131FFOliver Hilpert's	^3131FFOliver Hilpert 的
-<The Crow of the Fate>^000000!	《命運之鴉》^000000！
+<The Crow of the Fate>^000000!	<The Crow of the Fate>^000000！
 That's right! That's what I'm looking for!	沒錯！就是我在找的那本！
 Haha... But I have bad news for you.	哈哈……不過我有個壞消息要告訴你。
 The book has become so popular that you can't even find it from Schwaltzvalt, the author's country.	那本書太受歡迎了，連作者的國家 Schwaltzvalt 都找不到。

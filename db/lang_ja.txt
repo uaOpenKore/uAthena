@@ -55784,14 +55784,14 @@ Haaaa, boring, boring! Herding sheep is really boring!	はぁ～、退屈、退�
 I wish that I could listen to music all the time.	いつでも音楽が聴けたらいいのになあ。
 Huuu...	ふぅ……
 What are you saying?	何を言っているんだ？
-'^3131FFMother the door won't open!^000000'	'^3131FFお母さん、扉が開かないの！^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFお母さん、水があふれてきたよ！^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (お母さん、扉が開かないの！)
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (お母さん、水があふれてきたよ！)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000月が3回消えても、心配はいらないよ。^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFお母さん、日照りが始まったよ！^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (お母さん、日照りが始まったよ！)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000心配しないで、滝が助けてくれるよ。^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFお母さん、私の友達はどこ？^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (お母さん、私の友達はどこ？)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF00007人の友達は眠っているよ。さあ、起こしてあげる時間だよ。^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFお母さん、どこにいるの？^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (お母さん、どこにいるの？)
 Seems like you said something wrong.	何か間違ったことを言ったようだ。
 You do nothing.	あなたは何もしなかった。
 [Drunkard]	[酔っ払い]

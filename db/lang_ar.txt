@@ -49997,15 +49997,15 @@ But my friends said they saw one and they're not liars.	لكن أصدقائي ق
 Did anyone tell you the magic words?	هل أخبرك أحد بالكلمات السحرية؟
 I heard it in a kind of song.	سمعتها في ما يشبه الأغنية.
 the special magic words are...	الكلمات السحرية الخاصة هي...
-'^3131FFMother the door won't open!^000000'	'^3131FFأمي، الباب لا ينفتح!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (أمي، الباب لا ينفتح!)
 '^FF0000Turn the key as many times as there are colors in the rainbow.^000000'	'^FF0000أدر المفتاح بعدد ألوان قوس قزح.^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFأمي، الماء يفيض!^000000'
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (أمي، الماء يفيض!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000إن اختفى القمر 3 مرات، فلا تقلق.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFأمي، لقد بدأ الجفاف!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (أمي، لقد بدأ الجفاف!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000لا تقلق، سيساعد الشلال في ذلك.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFأمي، أين أصدقائي؟^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (أمي، أين أصدقائي؟)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000أصدقاؤك الـ 7 نائمون. حان الآن وقت إيقاظهم.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFأين أنت يا أمي؟^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (أين أنت يا أمي؟)
 Umm it seems like a riddle.	أمم، يبدو كأنه لغز.
 Wanna help me find this ghost?	هل تريد أن تساعدني في العثور على هذا الشبح؟
 You're on your own pal~.	دبّر أمرك وحدك يا صاحبي~.
