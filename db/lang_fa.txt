@@ -50024,15 +50024,15 @@ But my friends said they saw one and they're not liars.	ولی دوست‌های
 Did anyone tell you the magic words?	کسی کلمه‌های جادویی را به تو گفته؟
 I heard it in a kind of song.	من آن را مثل یک جور آواز شنیده‌ام.
 the special magic words are...	کلمه‌های جادویی خاص این‌ها هستند...
-'^3131FFMother the door won't open!^000000'	'^3131FFمادر، در باز نمی‌شود!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (مادر، در باز نمی‌شود!)
 '^FF0000Turn the key as many times as there are colors in the rainbow.^000000'	'^FF0000کلید را به تعداد رنگ‌های رنگین‌کمان بچرخان.^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFمادر، آب همه‌جا را گرفته!^000000'
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (مادر، آب همه‌جا را گرفته!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000اگر ماه 3 بار ناپدید شد، نگران نباش.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFمادر، خشکسالی شروع شده!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (مادر، خشکسالی شروع شده!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000نگران نباش، آبشار کمکش می‌کند.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFمادر، دوست‌هایم کجایند؟^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (مادر، دوست‌هایم کجایند؟)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF00007 دوستت خوابیده‌اند. حالا وقت بیدار کردنشان است.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFمامان، کجایی؟^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (مامان، کجایی؟)
 Umm it seems like a riddle.	اِم، انگار معما است.
 Wanna help me find this ghost?	می‌خواهی کمکم کنی این روح را پیدا کنم؟
 You're on your own pal~.	خودت می‌دانی رفیق~.

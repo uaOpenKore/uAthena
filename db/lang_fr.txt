@@ -49479,15 +49479,15 @@ But my friends said they saw one and they're not liars.	Mais mes amis ont dit qu
 Did anyone tell you the magic words?	Quelqu'un t'a dit les mots magiques ?
 I heard it in a kind of song.	Je les ai entendus dans une sorte de chanson.
 the special magic words are...	les mots magiques spéciaux sont...
-'^3131FFMother the door won't open!^000000'	'^3131FFMaman, la porte ne s'ouvre pas !^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (Maman, la porte ne s'ouvre pas !)
 '^FF0000Turn the key as many times as there are colors in the rainbow.^000000'	'^FF0000Tourne la clé autant de fois qu'il y a de couleurs dans l'arc-en-ciel.^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFMaman, l'eau déborde !^000000'
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (Maman, l'eau déborde !)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000Si la lune disparaît 3 fois, ne t'inquiète pas.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFMaman, la sécheresse a commencé !^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (Maman, la sécheresse a commencé !)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000Ne t'inquiète pas, la cascade l'aidera.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFMaman, où sont mes amis ?^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (Maman, où sont mes amis ?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000Tes 7 amis dorment. il est temps maintenant de les réveiller.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFOù es-tu, maman ?^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (Où es-tu, maman ?)
 Umm it seems like a riddle.	Hum, on dirait une énigme.
 Wanna help me find this ghost?	Tu veux m'aider à trouver ce fantôme ?
 You're on your own pal~.	Débrouille-toi tout seul, mon vieux~.

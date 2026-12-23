@@ -49040,15 +49040,15 @@ But my friends said they saw one and they're not liars.	Maar mijn vrienden zeide
 Did anyone tell you the magic words?	Heeft iemand je de toverwoorden verteld?
 I heard it in a kind of song.	Ik heb ze in een soort liedje gehoord.
 the special magic words are...	de speciale toverwoorden zijn...
-'^3131FFMother the door won't open!^000000'	'^3131FFMoeder, de deur gaat niet open!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (Moeder, de deur gaat niet open!)
 '^FF0000Turn the key as many times as there are colors in the rainbow.^000000'	'^FF0000Draai de sleutel zo vaak om als er kleuren in de regenboog zijn.^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FFMoeder, het water stroomt over!^000000'
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (Moeder, het water stroomt over!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000Als de maan 3 keer verdwijnt, maak je geen zorgen.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FFMoeder, de droogte is begonnen!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (Moeder, de droogte is begonnen!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000Maak je geen zorgen, de waterval zal helpen.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FFMoeder, waar zijn mijn vrienden?^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (Moeder, waar zijn mijn vrienden?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000Je 7 vrienden slapen. nu is het tijd om ze wakker te maken.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FFWaar ben je, mam?^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (Waar ben je, mam?)
 Umm it seems like a riddle.	Hmm, het lijkt wel een raadsel.
 Wanna help me find this ghost?	Wil je me helpen dit spook te vinden?
 You're on your own pal~.	Daar sta je alleen voor, maat~.

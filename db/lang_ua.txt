@@ -54151,15 +54151,15 @@ But my friends said they saw one and they're not liars.	Але мої друзі казали, що
 Did anyone tell you the magic words?	Хтось казав тобі чарівні слова?
 I heard it in a kind of song.	Я чув їх у якійсь пісеньці.
 the special magic words are...	особливі чарівні слова — це...
-'^3131FFMother the door won't open!^000000'	«^3131FFМамо, двері не відчиняються!^000000»
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (Мамо, двері не відчиняються!)
 '^FF0000Turn the key as many times as there are colors in the rainbow.^000000'	«^FF0000Поверни ключ стільки разів, скільки кольорів у веселці.^000000»
-'^3131FFMother the water is flooding!^000000'	«^3131FFМамо, вода заливає!^000000»
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (Мамо, вода заливає!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	«^FF0000Якщо місяць зникне 3 рази, не хвилюйся.^000000»
-'^3131FFMother the drought has started!^000000'	«^3131FFМамо, почалася посуха!^000000»
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (Мамо, почалася посуха!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	«^FF0000Не хвилюйся, водоспад допоможе.^000000»
-'^3131FFMother where are my friends?^000000'	«^3131FFМамо, де мої друзі?^000000»
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (Мамо, де мої друзі?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	«^FF0000Твої 7 друзів сплять. Тепер час їх розбудити.^000000»
-'^3131FFWhere are you mom?^000000'	«^3131FFДе ти, мамо?^000000»
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (Де ти, мамо?)
 Umm it seems like a riddle.	Гм, схоже на загадку.
 Wanna help me find this ghost?	Допоможеш мені знайти цього привида?
 You're on your own pal~.	Сам розбирайся, друже~.

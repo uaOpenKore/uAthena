@@ -48944,14 +48944,14 @@ Haaaa, boring, boring! Herding sheep is really boring!	하아, 지루해, 지루
 I wish that I could listen to music all the time.	하루 종일 음악을 들을 수 있으면 좋겠다.
 Huuu...	후우...
 What are you saying?	무슨 소리를 하는 거예요?
-'^3131FFMother the door won't open!^000000'	'^3131FF어머니, 문이 열리지 않아요!^000000'
-'^3131FFMother the water is flooding!^000000'	'^3131FF어머니, 물이 넘쳐요!^000000'
+'^3131FFMother the door won't open!^000000'	'^3131FFMother the door won't open!^000000' (어머니, 문이 열리지 않아요!)
+'^3131FFMother the water is flooding!^000000'	'^3131FFMother the water is flooding!^000000' (어머니, 물이 넘쳐요!)
 '^FF0000If the moon disappears 3 times, don't worry.^000000'	'^FF0000달이 세 번 사라져도 걱정하지 마라.^000000'
-'^3131FFMother the drought has started!^000000'	'^3131FF어머니, 가뭄이 시작되었어요!^000000'
+'^3131FFMother the drought has started!^000000'	'^3131FFMother the drought has started!^000000' (어머니, 가뭄이 시작되었어요!)
 '^FF0000Don't worry, the waterfall will help it.^000000'	'^FF0000걱정하지 마라, 폭포가 도와줄 것이다.^000000'
-'^3131FFMother where are my friends?^000000'	'^3131FF어머니, 제 친구들은 어디 있나요?^000000'
+'^3131FFMother where are my friends?^000000'	'^3131FFMother where are my friends?^000000' (어머니, 제 친구들은 어디 있나요?)
 '^FF0000Your 7 friends are sleeping. now it's time to wake them.^000000'	'^FF0000네 일곱 친구는 잠들어 있단다. 이제 깨울 때가 되었구나.^000000'
-'^3131FFWhere are you mom?^000000'	'^3131FF어머니, 어디 계세요?^000000'
+'^3131FFWhere are you mom?^000000'	'^3131FFWhere are you mom?^000000' (어머니, 어디 계세요?)
 Seems like you said something wrong.	뭔가 잘못 말한 것 같군요.
 You do nothing.	아무것도 하지 않았다.
 [Drunkard]	[주정뱅이]
