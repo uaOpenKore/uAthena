@@ -189,12 +189,12 @@ T_Reset_Quest:
 	if (Zeny < 10000000) {
 		if (#gl_lang == 1) {
 			mes "[Старий Торвальд]";
-			mes "Хе-хе, синку... Прадавня магія розуму вимагає колосальних сил і дуже рідкісних інгредієнтів. У тебе немає **50,000,000 Zeny**.";
+			mes "Хе-хе, синку... Прадавня магія розуму вимагає колосальних сил і дуже рідкісних інгредієнтів. У тебе немає **10,000,000 Zeny**.";
 			mes "Повертайся, коли збереш потрібну суму.";
 			close;
 		} else {
 			mes "[Old Thorvald]";
-			mes "Heh-heh, son... Ancient mind magic requires colossal energy and very rare ingredients. You do not have **50,000,000 Zeny**.";
+			mes "Heh-heh, son... Ancient mind magic requires colossal energy and very rare ingredients. You do not have **10,000,000 Zeny**.";
 			mes "Return when you have the required amount.";
 			close;
 		}
