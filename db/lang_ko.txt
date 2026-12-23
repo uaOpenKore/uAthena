@@ -36208,8 +36208,8 @@ I am not going to forge any weapons.	나는 무기를 만들지 않을 걸세.
 Even when I was actively forging weapons,	한창 무기를 만들던 시절에도
 I didn't accept money from my clients.	의뢰인에게서 돈을 받지 않았지.
 You know why?	왜인지 아는가?
-It brings me bad luck ^4D4DFFto^000000	돈을 받으면 ^4D4DFF좋은^000000
-^4D4DFFforge a good weapon.^000000	^4D4DFF무기를 만드는 데^000000 불운이 따르기 때문이지.
+It brings me bad luck ^4D4DFFto^000000	돈을 받으면 불운이 따른다네. 내가 바라는 건 ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
 Therefore I didn't receive money from them.	그래서 돈을 받지 않았던 걸세.
 Well, I am not going to do so	돈 말고 다른 것을 준다 해도
 even if you offer me something else other than money	나는 만들지 않을 걸세
@@ -36220,8 +36220,8 @@ I hope you stop bothering me	더 이상 나를 귀찮게 하지 말고
 and trying your best for your work.	자네 일에 최선을 다하게나.
 Ah...trying best does not always	아...최선을 다한다고 해서
 result in a success though.	항상 성공하는 것은 아니지만.
-However, ^4D4DFFall the successful men^000000	그래도 ^4D4DFF역사 속의 성공한 사람들은^000000
-^4D4DFFin the history tried their best!^000000	^4D4DFF모두 최선을 다했다네!^000000
+However, ^4D4DFFall the successful men^000000	그래도 ^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
 I hope you will remember that.	그것을 기억해 두게.
 I used to tell this to my sons when they were alive.	아들들이 살아 있을 때 이 말을 자주 해 주었지.
 Bah, I cannot believe	쯧, 믿을 수가 없군.
@@ -38512,8 +38512,8 @@ Try Green Liquid	초록 액체를 써 본다
 ^3355FFtext written on the paper.^000000	^3355FF드러내고 있다.^000000
 ^3355FFIt looks like some^000000	^3355FF꽤 긴 시처럼^000000
 ^3355FFkind of long poem...^000000	^3355FF보인다...^000000
-the snake. I am merely a ^3355FFlittle	뱀. 나는 그저 ^3355FF길을 잃은
-lost devil^000000 with four swords and	작은 악마^000000, 네 자루의 검과
+the snake. I am merely a ^3355FFlittle	뱀. 나는 그저 ^3355FFlittle
+lost devil^000000 with four swords and	lost devil^000000, 네 자루의 검과
 ^3355FFThis is a very^000000	^3355FF정말 이상한^000000
 ^3355FFstrange poem. What^000000	^3355FF시다. 대체^000000
 ^3355FFcould it possibly mean?^000000	^3355FF무슨 뜻일까?^000000
@@ -38534,8 +38534,8 @@ No time!	시간이 없어!
 ^3355FFtime! For now, it would^000000	^3355FF않았다! 지금은^000000
 ^3355FFbe best for you to seach^000000	^3355FF오두막 구석구석을^000000
 ^3355FFevery inch of the cottage.^000000	^3355FF살펴보는 편이 좋겠다.^000000
-the snake. I am merely a ^3355FFlittle^000000	뱀. 나는 그저 ^3355FF길 잃은^000000
-^3355FFlost devil^000000 with four swords and	^3355FF작은 악마^000000, 네 자루의 검과
+the snake. I am merely a ^3355FFlittle^000000	뱀. 나는 그저 ^3355FFlittle^000000
+^3355FFlost devil^000000 with four swords and	^3355FFlost devil^000000, 네 자루의 검과
 ^3355FFsnake sculptures.^000000	^3355FF뱀 조각상.^000000
 ^3355FFsnake sculptures. Wait!^000000	^3355FF뱀 조각상. 잠깐!^000000
 ^3355FFperhaps they're related to^000000	^3355FF어쩌면 이것들이^000000
@@ -48426,8 +48426,8 @@ Oh, and tell a friend!^000000	아, 친구에게도 알려 주세요!^000000
 [Researcher]	[연구원]
 so far.	지금까지요.
 [Billik]	[Billik]
-^FF0000*The great serpent*^000000	^FF0000*거대한 뱀이*^000000
-^FF0000*swallowed the sea.*^000000	^FF0000*바다를 삼켰네.*^000000
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
 Why are you here?	여긴 왜 왔어?
 Water	물
 Give up.	포기해.
@@ -48560,7 +48560,7 @@ Err...	어...
 [A man of Riehart Family]	[Riehart 가문의 남자]
 [Crayu]	[Crayu]
 [Mystic Lady]	[신비한 여인]
-^FF0000*The eagle of the rainbow*^000000	^FF0000*무지개의 독수리*^000000
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
 My name is %s.	제 이름은 %s입니다.
 [Phrenetan]	[Phrenetan]
 Me?	저요?
@@ -48697,12 +48697,12 @@ You should go rest now. Don't worry, we'll take care of everything else here.	�
 I... I see...	그... 그렇군요...
 [Male]	[남성]
 I really appreciate it.	정말 고맙습니다.
-^FF0000*swallowed the serpent.*^000000	^FF0000*뱀을 삼켰다.*^000000
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
 Yes, I have.	네, 있습니다.
-The great serpent	거대한 뱀이
-swallowed the sea.	바다를 삼켰다.
-The eagle of the rainbow	무지개의 독수리가
-swallowed the serpent.	뱀을 삼켰다.
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
 [Kaanu]	[Kaanu]
 Let me think about it.	생각해 볼게요.
 [Wainatan]	[Wainatan]
@@ -51864,10 +51864,10 @@ sound different than the	것과는
 ones I had heard. Hmmmm...	다르네요. 흠...
 If you don't mind, would you	괜찮으시다면
 please tell me your name?	성함을 알려 주시겠어요?
-*The great serpent*	*거대한 뱀이*
-*swallowed the sea.*	*바다를 집어삼켰네.*
-*The eagle of the rainbow*	*무지개의 독수리가*
-*swallowed the serpent.*	*뱀을 집어삼켰네.*
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
 ^FF0000*Then snake scales grew on*^000000	^FF0000*그러자 독수리에게 뱀 비늘이 돋아나*^000000
 ^FF0000*the eagle, and it slowly died.*^000000	^FF0000*서서히 죽어 갔네.*^000000
 For now, it would be best	지금은
@@ -117225,8 +117225,8 @@ Allow me to explain how	제가 설명해 드리겠습니다.
 the Mystic Dryer de Elegance	Mystic Dryer de Elegance는
 The ruby engine's	루비 엔진의
 magnetic field operates	자기장이 작동하는 원리는
-according to the ^FF00003 Centrifuge	^FF00003 원심 분리
-Wavelength Theory^000000. Now,	파장 이론^000000에 따릅니다.
+according to the ^FF00003 Centrifuge	^FF00003 Centrifuge
+Wavelength Theory^000000. Now,	Wavelength Theory^000000에 따릅니다.
 ^0000ffCatfoii^000000 - Pet Cat	^0000ffCatfoii^000000 - 펫 고양이
 These infamous members	악명 높은 Z Gang의
 of the Z Gang are suspected	일원들은 혐의를 받고 있다
@@ -123100,23 +123100,23 @@ to this deserted land.	이 황량한 땅으로 쫓겨났다.
 We cannot forgive how they	그들이 우리에게서
 denied us our freedom to	자유를 빼앗은 것을 용서할 수 없다.
 Now, repeat after me.	자, 나를 따라 말해 보게.
-^FF0000as a devoted servant	^FF0000헌신적인 종으로서
-of Goddess Freya	여신 Freya의
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
 as a devoted servant	헌신적인 종으로서
 of Goddess Freya, the	여신 Freya,
 patron saint of the	수호성인의
-^FF0000I pledge my honor to	^FF0000나의 명예를 걸고 맹세한다,
-overthrow our mortal enemy	우리의 불구대천의 원수를 쓰러뜨리겠다고
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
 I pledge my honor to	나의 명예를 걸고 맹세한다,
 overthrow our mortal enemy,	우리의 불구대천의 원수를 쓰러뜨리겠다고,
 Nothing will stay my hand.^000000	어떤 것도 나의 손을 막지 못할 것이다.^000000
-^FF0000I shall devote	^FF0000나는 나의
-my entire life^000000	모든 삶을 바치겠다^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
 I shall devote my	나는 나의
 entire life to the	모든 삶을 여신
 full recovery of	Freya의 완전한
 Goddess Freya.^000000	회복을 위해 바치겠다.^000000
-^FF0000Down with the	^FF0000타도하라,
+^FF0000Down with the	^FF0000Down with the
 Down with the	타도하라,
 Good. Now you know the	좋다. 이제 Freya를 섬기는
 kind of attitude that you	성스러운 전사가 지녀야 할
@@ -123493,8 +123493,8 @@ of ^3131FFYmir's Heart^333333. I better	^3131FFYmir's Heart^333333의. 서둘러
 tell Shinokas about this.)^000000	Shinokas에게 알려야겠다.)^000000
 And I feel great!	게다가 기분도 최고야!
 in lockout. Please wait.	잠금 상태입니다. 기다려 주십시오.
-^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBC포-포-포이-포-포이-포잉의 힘으로
-GOD-POING. I NEVER LOSE!^000000	갓-포잉. 나는 절대 지지 않아!^000000
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
 check. Access denied.	확인 중. 접근이 거부되었습니다.
 You must use the	다음을 사용해야 합니다.
 security system in order	보안 시스템을 해제하려면

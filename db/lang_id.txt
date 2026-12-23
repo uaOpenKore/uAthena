@@ -41488,8 +41488,8 @@ I am not going to forge any weapons.	aku tidak akan menempa senjata apa pun.
 Even when I was actively forging weapons,	Bahkan saat aku masih aktif menempa senjata,
 I didn't accept money from my clients.	aku tidak menerima uang dari pelangganku.
 You know why?	Tahu kenapa?
-It brings me bad luck ^4D4DFFto^000000	Itu membawa sial bagiku ^4D4DFFuntuk^000000
-^4D4DFFforge a good weapon.^000000	^4D4DFFmenempa senjata yang bagus.^000000
+It brings me bad luck ^4D4DFFto^000000	Itu membawa sial bagiku, sebab tujuanku ^4D4DFFto^000000
+^4D4DFFforge a good weapon.^000000	^4D4DFFforge a good weapon.^000000
 Therefore I didn't receive money from them.	Karena itu aku tidak menerima uang dari mereka.
 Well, I am not going to do so	Nah, aku tidak akan melakukannya
 even if you offer me something else other than money	bahkan jika kamu menawarkan hal lain selain uang
@@ -41500,8 +41500,8 @@ I hope you stop bothering me	Aku harap kamu berhenti menggangguku
 and trying your best for your work.	dan berusaha sebaik mungkin untuk pekerjaanmu.
 Ah...trying best does not always	Ah... berusaha sebaik mungkin tidak selalu
 result in a success though.	berbuah keberhasilan sih.
-However, ^4D4DFFall the successful men^000000	Tapi, ^4D4DFFsemua orang yang sukses^000000
-^4D4DFFin the history tried their best!^000000	^4D4DFFdalam sejarah sudah berusaha sebaik mungkin!^000000
+However, ^4D4DFFall the successful men^000000	Tapi, ^4D4DFFall the successful men^000000
+^4D4DFFin the history tried their best!^000000	^4D4DFFin the history tried their best!^000000
 I hope you will remember that.	Aku harap kamu mengingatnya.
 I used to tell this to my sons when they were alive.	Dulu aku sering mengatakan ini pada putra-putraku saat mereka masih hidup.
 Bah, I cannot believe	Cih, aku tidak percaya
@@ -44633,8 +44633,8 @@ Try Green Liquid	Coba Cairan Hijau
 ^3355FFtext written on the paper.^000000	^3355FFdi atas kertas.^000000
 ^3355FFIt looks like some^000000	^3355FFSepertinya itu^000000
 ^3355FFkind of long poem...^000000	^3355FFsebuah puisi panjang...^000000
-the snake. I am merely a ^3355FFlittle	ular itu. Aku hanyalah ^3355FFsetan kecil
-lost devil^000000 with four swords and	yang tersesat^000000 dengan empat pedang dan
+the snake. I am merely a ^3355FFlittle	ular itu. Aku hanyalah ^3355FFlittle
+lost devil^000000 with four swords and	lost devil^000000 dengan empat pedang dan
 ^3355FFThis is a very^000000	^3355FFIni puisi yang^000000
 ^3355FFstrange poem. What^000000	^3355FFsangat aneh. Apa^000000
 ^3355FFcould it possibly mean?^000000	^3355FFkira-kira artinya?^000000
@@ -44661,8 +44661,8 @@ No time!	Tidak ada waktu!
 ^3355FFtime! For now, it would^000000	^3355FFhabis! Untuk saat ini, sebaiknya^000000
 ^3355FFbe best for you to seach^000000	^3355FFkamu mencari^000000
 ^3355FFevery inch of the cottage.^000000	^3355FFdi setiap sudut pondok.^000000
-the snake. I am merely a ^3355FFlittle^000000	ular itu. Aku hanyalah ^3355FFsetan kecil^000000
-^3355FFlost devil^000000 with four swords and	^3355FFyang tersesat^000000 dengan empat pedang dan
+the snake. I am merely a ^3355FFlittle^000000	ular itu. Aku hanyalah ^3355FFlittle^000000
+^3355FFlost devil^000000 with four swords and	^3355FFlost devil^000000 dengan empat pedang dan
 ^3355FFsnake sculptures.^000000	^3355FFpatung-patung ular.^000000
 ^3355FFsnake sculptures. Wait!^000000	^3355FFpatung-patung ular. Tunggu!^000000
 ^3355FFperhaps they're related to^000000	^3355FFmungkin ini berhubungan dengan^000000
@@ -56505,8 +56505,8 @@ Mmm...?	Mmm...?
 Oh, and tell a friend!^000000	Oh, dan ajak temanmu juga!^000000
 [Researcher]	[Peneliti]
 so far.	sejauh ini.
-^FF0000*The great serpent*^000000	^FF0000*Ular besar*^000000
-^FF0000*swallowed the sea.*^000000	^FF0000*menelan lautan.*^000000
+^FF0000*The great serpent*^000000	^FF0000*The great serpent*^000000
+^FF0000*swallowed the sea.*^000000	^FF0000*swallowed the sea.*^000000
 Why are you here?	Kenapa kamu di sini?
 Water	Air
 Give up.	Menyerahlah.
@@ -56653,7 +56653,7 @@ Err...	Hmm...
 [A man of Riehart Family]	[Pria Keluarga Riehart]
 [Crayu]	[Crayu]
 [Mystic Lady]	[Wanita Misterius]
-^FF0000*The eagle of the rainbow*^000000	^FF0000*Elang pelangi*^000000
+^FF0000*The eagle of the rainbow*^000000	^FF0000*The eagle of the rainbow*^000000
 My name is %s.	Namaku %s.
 [Phrenetan]	[Phrenetan]
 Me?	Aku?
@@ -56797,12 +56797,12 @@ You should go rest now. Don't worry, we'll take care of everything else here.	Se
 I... I see...	A... aku mengerti...
 [Male]	[Pria]
 I really appreciate it.	Aku sangat berterima kasih.
-^FF0000*swallowed the serpent.*^000000	^FF0000*menelan sang ular.*^000000
+^FF0000*swallowed the serpent.*^000000	^FF0000*swallowed the serpent.*^000000
 Yes, I have.	Ya, sudah.
-The great serpent	Ular raksasa
-swallowed the sea.	menelan lautan.
-The eagle of the rainbow	Elang pelangi
-swallowed the serpent.	menelan sang ular.
+The great serpent	The great serpent
+swallowed the sea.	swallowed the sea.
+The eagle of the rainbow	The eagle of the rainbow
+swallowed the serpent.	swallowed the serpent.
 [Kaanu]	[Kaanu]
 Let me think about it.	Biar kupikirkan dulu.
 [Wainatan]	[Wainatan]
@@ -60347,10 +60347,10 @@ sound different than the	terdengar berbeda dari yang
 ones I had heard. Hmmmm...	pernah kudengar. Hmmmm...
 If you don't mind, would you	Kalau kamu tidak keberatan,
 please tell me your name?	boleh tahu namamu?
-*The great serpent*	*Ular besar itu*
-*swallowed the sea.*	*menelan lautan.*
-*The eagle of the rainbow*	*Elang pelangi*
-*swallowed the serpent.*	*menelan ular itu.*
+*The great serpent*	*The great serpent*
+*swallowed the sea.*	*swallowed the sea.*
+*The eagle of the rainbow*	*The eagle of the rainbow*
+*swallowed the serpent.*	*swallowed the serpent.*
 ^FF0000*Then snake scales grew on*^000000	^FF0000*Lalu sisik ular tumbuh di tubuh*^000000
 ^FF0000*the eagle, and it slowly died.*^000000	^FF0000*sang elang, dan ia perlahan mati.*^000000
 ^3355FFRodafrian seemed very	^3355FFRodafrian tampak sangat
@@ -63226,7 +63226,7 @@ doing standing there?	yang kamu lakukan di situ?
 Don't slack off! Come!	Jangan bermalas-malasan! Ayo!
 Odin	Odin
 Thor	Thor
-Rune-Midgarts Kingdom!^000000	Kerajaan Rune-Midgarts!^000000
+Rune-Midgarts Kingdom!^000000	Rune-Midgarts Kingdom!^000000
 Focus your energy in	Fokuskan tenagamu pada
 your yell when you strike!	teriakanmu saat menyerang!
 Chop! 10 Times! Do it!	Tebas! 10 Kali! Lakukan!
@@ -98037,23 +98037,23 @@ worship Freya. Our people	menyembah Freya. Bangsa kita
 will have revenge on them.	akan membalas dendam pada mereka.
 Mark my word, soldier.	Ingat kata-kataku, prajurit.
 Now, repeat after me.	Sekarang, ulangi setelah aku.
-^FF0000as a devoted servant	^FF0000sebagai pelayan setia
-of Goddess Freya	Dewi Freya
+^FF0000as a devoted servant	^FF0000as a devoted servant
+of Goddess Freya	of Goddess Freya
 as a devoted servant	sebagai pelayan setia
 of Goddess Freya, the	Dewi Freya, santa
 patron saint of the	pelindung
-^FF0000I pledge my honor to	^FF0000Aku bersumpah demi kehormatanku untuk
-overthrow our mortal enemy	menggulingkan musuh bebuyutan kami
+^FF0000I pledge my honor to	^FF0000I pledge my honor to
+overthrow our mortal enemy	overthrow our mortal enemy
 I pledge my honor to	Aku bersumpah demi kehormatanku untuk
 overthrow our mortal enemy,	menggulingkan musuh bebuyutan kami,
 Nothing will stay my hand.^000000	Tidak ada yang akan menghentikan tanganku.^000000
-^FF0000I shall devote	^FF0000Aku akan mengabdikan
-my entire life^000000	seluruh hidupku^000000
+^FF0000I shall devote	^FF0000I shall devote
+my entire life^000000	my entire life^000000
 I shall devote my	Aku akan mengabdikan
 entire life to the	seluruh hidupku untuk
 full recovery of	pemulihan penuh
 Goddess Freya.^000000	Dewi Freya.^000000
-^FF0000Down with the	^FF0000Hancurlah
+^FF0000Down with the	^FF0000Down with the
 Down with the	Hancurlah
 Good. Now you know the	Bagus. Sekarang kamu tahu
 kind of attitude that you	sikap yang harus kamu
@@ -99695,8 +99695,8 @@ Identify.	Identifikasi.
 password in 60 seconds.	password dalam 60 detik.
 Failure to do so will result	Jika gagal, sistem
 in lockout. Please wait.	akan terkunci. Mohon tunggu.
-^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCDengan kekuatan p-po-poi-po-poi-poin-poing
-GOD-POING. I NEVER LOSE!^000000	GOD-POING. AKU TIDAK PERNAH KALAH!^000000
+^3CBCBCBy the power of p-po-poi-po-poi-poin-poing	^3CBCBCBy the power of p-po-poi-po-poi-poin-poing
+GOD-POING. I NEVER LOSE!^000000	GOD-POING. I NEVER LOSE!^000000
 Time over.	Waktu habis.
 lockout. Access denied.	terkunci. Akses ditolak.
 override. Access granted.	override. Akses diberikan.

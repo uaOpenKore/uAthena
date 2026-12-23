@@ -83856,8 +83856,8 @@ so I would like for you to find	тож я хотів би, щоб ти знайшов
 him and retrieve the report	його й забрав звіт
 for me. Not a big deal, right?	для мене. Нічого складного, так?
 The title of his report	Його звіт має називатися
-should be, "^7151FFMonster Life	«^7151FFЖиття монстрів
-in the Geffen Area^000000", so	у районі Geffen^000000», тож
+should be, "^7151FFMonster Life	«^7151FFMonster Life
+in the Geffen Area^000000", so	in the Geffen Area^000000», тож
 please remember that.	будь ласка, запам'ятай.
 Ah, and my student's	А, і мого учня
 name is Enoz.	звуть Еноз.
