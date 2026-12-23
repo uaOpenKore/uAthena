@@ -2984,6 +2984,20 @@ struct mob_data *mob_getfriendstatus(struct mob_data *md,int cond1,int cond2)
 }
 
 /*==========================================
+ * Bosses attempt a skill once per boss_skill_interval at most (rAthena: MOB_SKILL_INTERVAL, 1 s, all mobs).
+ * Without it a boss with a 200 ms attack delay rolled its whole skill list five times a second.
+ *------------------------------------------*/
+int mob_skill_ready(struct mob_data *md, t_tick tick)
+{
+	if (!(md->status.mode&MD_BOSS))
+		return 1;
+	if (md->last_skillcheck && DIFF_TICK(tick, md->last_skillcheck) < battle_config.boss_skill_interval)
+		return 0;
+	md->last_skillcheck = tick;
+	return 1;
+}
+
+/*==========================================
  * Skill use judging
  *------------------------------------------*/
 int mobskill_use(struct mob_data *md, t_tick tick, int event)
