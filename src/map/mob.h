@@ -185,6 +185,7 @@ int mob_warpslave(struct block_list *bl, int range);
 int mob_linksearch(struct block_list *bl,va_list ap);
 
 int mobskill_use(struct mob_data *md,t_tick tick,int event);
+int mob_skill_ready(struct mob_data *md,t_tick tick);
 int mobskill_event(struct mob_data *md,struct block_list *src,t_tick tick, int flag);
 int mobskill_castend_id(int tid, t_tick tick, int id,int data );
 int mobskill_castend_pos(int tid, t_tick tick, int id,int data );

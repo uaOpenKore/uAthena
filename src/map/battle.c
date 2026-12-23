@@ -1027,6 +1027,8 @@ static struct Damage battle_calc_weapon_attack(
 	//Initial Values
 	wd.type=0; //Normal attack
 	wd.div_=skill_num?skill_get_num(skill_num,skill_lv):1;
+	if (skill_num == LK_SPIRALPIERCE && src->type == BL_MOB && wd.div_ > 0)
+		wd.div_ *= -1; //Monsters use their full ATK here, not the weapon weight: show the hits, do not multiply by them.
 	wd.amotion=(skill_num && skill_get_inf(skill_num)&INF_GROUND_SKILL)?0:sstatus->amotion; //Amotion should be 0 for ground skills.
 	if(skill_num == KN_AUTOCOUNTER)
 		wd.amotion >>= 1;
@@ -2876,6 +2878,9 @@ struct Damage battle_calc_attack(int attack_type,struct block_list *bl,struct bl
 		memset(&d,0,sizeof(d));
 		break;
 	}
+	if (skill_num && battle_config.boss_skill_max_damage > 0 && bl->type == BL_MOB && target->type != BL_MOB &&
+		status_get_mode(bl)&MD_BOSS && d.damage > battle_config.boss_skill_max_damage)
+		d.damage = battle_config.boss_skill_max_damage;
 	battle_elemark_hit(bl, target, &d); // [elemark] before the zero-damage-is-a-miss rule below
 	if (attack_type == BF_WEAPON)
 		battle_streak_hit(bl, target, skill_num, &d); // [streak]
@@ -3717,6 +3722,8 @@ static const struct battle_data_short {
 	{ "land_skill_limit",                  &battle_config.land_skill_limit		},
 	{ "party_skill_penalty",               &battle_config.party_skill_penalty		},
 	{ "monster_class_change_full_recover", &battle_config.monster_class_change_full_recover },
+	{ "boss_skill_interval", &battle_config.boss_skill_interval },
+	{ "boss_skill_max_damage", &battle_config.boss_skill_max_damage },
 	{ "produce_item_name_input",           &battle_config.produce_item_name_input	},
 	{ "display_skill_fail",                &battle_config.display_skill_fail	},
 	{ "chat_warpportal",                   &battle_config.chat_warpportal			},
@@ -4198,6 +4205,8 @@ void battle_set_defaults()
 	battle_config.land_skill_limit = BL_ALL;
 	battle_config.party_skill_penalty = 1;
 	battle_config.monster_class_change_full_recover = 1;
+	battle_config.boss_skill_interval = 2000;
+	battle_config.boss_skill_max_damage = 15000;
 	battle_config.produce_item_name_input = 0x3;
 	battle_config.display_skill_fail = 0;
 	battle_config.chat_warpportal = 0;

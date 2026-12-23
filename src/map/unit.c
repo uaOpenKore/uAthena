@@ -201,6 +201,7 @@ static int unit_walktoxy_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 		//But avoid triggering on stop-walk calls.
 		if(tid != -1 &&
 			!(ud->walk_count%WALK_SKILL_INTERVAL) &&
+			mob_skill_ready(md, tick) &&
 			mobskill_use(md, tick, -1))
 	  	{
 			if (!(ud->skillid == NPC_SELFDESTRUCTION && ud->skilltimer != -1))
@@ -1433,7 +1434,7 @@ static int unit_attack_timer_sub(struct block_list* src, int tid, t_tick tick)
 		if(ud->walktimer != -1)
 			unit_stop_walking(src,1);
 		if(md) {
-			if (mobskill_use(md,tick,-1))
+			if (mob_skill_ready(md,tick) && mobskill_use(md,tick,-1))
 				return 1;
 			if (sstatus->mode&MD_ASSIST && DIFF_TICK(md->last_linktime, tick) < MIN_MOBLINKTIME)
 			{	// Link monsters nearby [Skotlex]

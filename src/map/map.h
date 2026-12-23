@@ -1065,6 +1065,7 @@ struct mob_data {
 	int target_id,attacked_id;
 	t_tick next_walktime;
 	t_tick last_deadtime,last_spawntime,last_thinktime,last_linktime;
+	t_tick last_skillcheck;	//Bosses: last unconditional skill attempt, see mob_skill_ready().
 	short move_fail_count;
 	short lootitem_count;
 	short min_chase;
