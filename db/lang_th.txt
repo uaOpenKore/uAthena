@@ -125288,3 +125288,1477 @@ Please, enter a player name (usage: #feelreset <charname>).	โปรดใส�
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	ชื่อ: %s | BLvl: %d | อาชีพ: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ รายการไอเทมของ '%s' ------
 ------ Storage items list of '%s' ------	------ รายการไอเทมในคลังเก็บของของ '%s' ------
+[Guide of UaRO]	[ไกด์ UaRO]
+^0000FFMain facts about the server^000000	^0000FFเรื่องสำคัญของเซิร์ฟเวอร์^000000
+What is forbidden?	อะไรห้ามทำ?
+What is allowed?	อะไรทำได้?
+Play time limit	จำกัดเวลาเล่น
+Chat help	ความช่วยเหลือในแชท
+Go back	ย้อนกลับ
+^0000FFWhat is forbidden?^000000	^0000FFอะไรห้ามทำ?^000000
+Remember what can get you muted, kicked or even banned.	จำไว้ว่าอะไรที่ทำให้โดนปิดแชท โดนเตะ หรือแม้แต่โดนแบน
+Insults	การดูหมิ่น
+Segregation and trolling	การกีดกันและการป่วน
+Duping and bugs	การปั๊มของและบั๊ก
+^0000FFInsults^000000	^0000FFการดูหมิ่น^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	ห้ามดูหมิ่นผู้เล่นคนอื่นเด็ดขาด! คำหยาบก็ไม่เป็นที่ต้อนรับเช่นกัน ไม่ว่าจะในแชท ในฉายาหรือชื่อ หรือในข้อความอื่นใดที่คุณเขียน
+^0000FFSegregation and trolling^000000	^0000FFการกีดกันและการป่วน^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	ห้ามกีดกัน เลือกปฏิบัติ และป่วน ไม่ว่าในรูปแบบ หัวข้อ หรือสถานการณ์ใด
+^0000FFDuping and bugs^000000	^0000FFการปั๊มของและบั๊ก^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	ห้ามปั๊มของและใช้ประโยชน์จากบั๊ก ถ้าคุณพบบั๊กในเซิร์ฟเวอร์ ให้แจ้งทีมงานด้วยหนึ่งในสามวิธี:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	ช่อง Bugs ใน Discord: แอดมินและ GM ของเรา Sergio, VitalyMN และ Plague คอยดูอยู่
+Our forum: uaro.kiev.ua/forum/	ฟอรัมของเรา: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFอะไรทำได้?^000000
+If you know what is forbidden on the server, everything else is allowed.	ถ้าคุณรู้ว่าอะไรห้ามในเซิร์ฟเวอร์ ที่เหลือทำได้ทั้งหมด
+Bots	บอท
+^0000FFBots^000000	^0000FFบอท^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	เซิร์ฟเวอร์ของเราอนุญาตให้ใช้บอท ใช้ปุ่ม Bot ใน BornRok ได้เลย หรือดาวน์โหลด uOK210 จาก GitHub ลิงก์อยู่ในเว็บของเรา uaro.kiev.ua และ bornrok.com
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	แต่เรามีเรื่องขอร้องสำคัญ ช่วยดูแลให้บอทของคุณประพฤติตัวดีในเซิร์ฟเวอร์ ไม่อย่างนั้นบอทจะถูกลงโทษ
+^0000FFPlay time limit^000000	^0000FFจำกัดเวลาเล่น^000000
+How it is counted	นับเวลาอย่างไร
+Commands of the time limit	คำสั่งเรื่องเวลา
+^0000FFHow it is counted^000000	^0000FFนับเวลาอย่างไร^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	แต่ละตัวละครเล่นได้วันละ 8 ชั่วโมง ตัวนับเริ่มใหม่ตอนเที่ยงคืนตามเวลาเซิร์ฟเวอร์
+Every character has its own counter: when one runs out of time, play another one.	แต่ละตัวละครนับเวลาแยกกัน เมื่อตัวหนึ่งหมดเวลา ให้เล่นอีกตัว
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	เมื่อหมดเวลา เกมจะตัดการเชื่อมต่อตัวละคร อย่าล็อกอินซ้ำไปเรื่อย ๆ หลังถูกตัด 10 ครั้ง บัญชีจะถูกปิด 1 ชั่วโมง
+A shop in auto-trade mode does not use up the time.	ร้านในโหมด auto-trade ไม่กินเวลา
+^0000FFCommands of the time limit^000000	^0000FFคำสั่งเรื่องเวลา^000000
+@playtime: how much you played today and how much is left.	@playtime: วันนี้เล่นไปเท่าไร และเหลือเท่าไร
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: ขอเวลาคืน 60 นาทีด้วย zeny พิมพ์คำสั่งโดยไม่ใส่ตัวเลขเพื่อดูราคาต่อนาที
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: จ่าย zeny ทันทีทุกนาทีและไม่นับรวมในเวลาจำกัด ปิดเองเมื่อ zeny หมด
+@autopay off: turn it off.	@autopay off: ปิดการใช้งาน
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot เก็บของที่มอนสเตอร์ดรอปใส่กระเป๋าให้คุณ เป็นบริการเสียเงิน ระหว่างที่เปิดอยู่จะหัก zeny ทุกนาที
+@autoloot on: turn it on, it picks up everything.	@autoloot on: เปิดใช้ เก็บทุกอย่าง
+@autoloot off: turn it off.	@autoloot off: ปิดการใช้งาน
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: เก็บเฉพาะไอเทมหายากที่มีโอกาสดรอป 5% หรือน้อยกว่า
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot เฉย ๆ: ดูว่าเปิดอยู่ไหม และราคาต่อนาทีเท่าไร
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	เมื่อ zeny หมด autoloot จะปิด คอยดูน้ำหนักกระเป๋าด้วย!
+^0000FFChat help^000000	^0000FFความช่วยเหลือในแชท^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	พิมพ์ @h3 ในแชทเพื่อดูคำสั่งทั้งหมดของเราพร้อมคำอธิบายในภาษาของคุณ คำสั่งที่มีประโยชน์ที่สุดได้แก่:
+Monsters and items	มอนสเตอร์และไอเทม
+My character	ตัวละครของฉัน
+Household	ชีวิตประจำวัน
+^0000FFMonsters and items^000000	^0000FFมอนสเตอร์และไอเทม^000000
+@whereis name: where a monster lives and what it drops.	@whereis ชื่อ: มอนสเตอร์อยู่ที่ไหนและดรอปอะไร
+@mobinfo name: everything about a monster.	@mobinfo ชื่อ: ทุกอย่างเกี่ยวกับมอนสเตอร์
+@iteminfo item: everything about an item.	@iteminfo ไอเทม: ทุกอย่างเกี่ยวกับไอเทม
+@whodrops item: who drops it.	@whodrops ไอเทม: ใครเป็นตัวดรอป
+@market item: who sells it and for how much.	@market ไอเทม: ใครขายและขายเท่าไร
+^0000FFMy character^000000	^0000FFตัวละครของฉัน^000000
+@quests: the quest journal.	@quests: สมุดบันทึกเควส
+@status: active effects and skill cooldowns.	@status: เอฟเฟกต์ที่ทำงานอยู่และคูลดาวน์ของสกิล
+@achievements and @title: achievements and titles.	@achievements และ @title: ความสำเร็จและฉายา
+@merc: your mercenary.	@merc: ทหารรับจ้างของคุณ
+@showexp: show the experience you gain.	@showexp: แสดงค่าประสบการณ์ที่คุณได้รับ
+@cooking: cooking.	@cooking: ทำอาหาร
+^0000FFHousehold^000000	^0000FFชีวิตประจำวัน^000000
+@storage and @gstorage: the storages.	@storage และ @gstorage: คลังเก็บของ
+@autotrade: your shop works without you.	@autotrade: ร้านของคุณทำงานโดยไม่ต้องมีคุณ
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: ดูหัวข้อด้านบน
+^0000FFWhere do I start?^000000	^0000FFเริ่มจากตรงไหน?^000000
+Novice school	โรงเรียนมือใหม่
+The Eden Group	กลุ่ม Eden
+Choosing a profession	เลือกอาชีพ
+^0000FFNovice school^000000	^0000FFโรงเรียนมือใหม่^000000
+The way there	วิธีไปที่นั่น
+What to do, step by step	ต้องทำอะไร ทีละขั้น
+What you will get	คุณจะได้อะไร
+^0000FFThe way there^000000	^0000FFวิธีไปที่นั่น^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	ตัวละครใหม่จะปรากฏที่จุดเริ่มต้น คุณไม่ต้องไปไหนเลย Shion ยืนอยู่ใกล้ ๆ (new_zone01 53,114)
+Talk to Shion and go over the bridge to the right, to the castle.	คุยกับ Shion แล้วข้ามสะพานทางขวาไปยังปราสาท
+Talk to the guard at the castle (144,116), and he will let you into the school.	คุยกับยามข้างปราสาท (144,116) แล้วยามจะให้คุณเข้าโรงเรียน
+^0000FFWhat to do, step by step^000000	^0000FFต้องทำอะไร ทีละขั้น^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): ลงทะเบียน 50 zeny
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): หน้าต่างต่าง ๆ ของเกม
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): สกิล First Aid
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): ไอเทมและอุปกรณ์
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): คลังเก็บของและเทเลพอร์ต
+Then the training fields (new_zone03): your first monsters.	จากนั้นคือลานฝึก (new_zone03): มอนสเตอร์ตัวแรก ๆ ของคุณ
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): พูดคุยเรื่องอาชีพ
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): แบบทดสอบนิสัยหรือเลือกเอง แล้วเขาจะส่งคุณไปที่กิลด์ของอาชีพในอนาคตทันที
+^0000FFWhat you will get^000000	^0000FFคุณจะได้อะไร^000000
+Novice potions, wings, magnifiers and some zeny.	ยามือใหม่ ปีก แว่นขยาย และ zeny เล็กน้อย
+Novice clothes: a suit, a hood, slippers, a shield.	ชุดมือใหม่: เสื้อ ฮู้ด รองเท้าแตะ โล่
+A weapon for the profession you choose.	อาวุธสำหรับอาชีพที่คุณเลือก
+Free Kafra tickets: storage and teleport.	ตั๋ว Kafra ฟรี: คลังเก็บของและเทเลพอร์ต
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit และค่าประสบการณ์จากบทเรียน
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	ไม่อยากเรียน? Final Instructor จะปล่อยคุณไปโดยไม่ต้องสอบ แต่ของขวัญจะน้อยลง
+^0000FFThe Eden Group^000000	^0000FFกลุ่ม Eden^000000
+What is there	ที่นั่นมีอะไร
+Courses, levels 12-59	คอร์ส เลเวล 12-59
+Courses, levels 60-99	คอร์ส เลเวล 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	หา Eden Teleport Officer มีอยู่แทบทุกเมือง: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189)
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	ที่สำนักงานใหญ่ ไปหา Secretary Lime Evenor (27,35) แล้วเลือก Join the Eden Group
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	คุณจะได้ Eden Group Mark พกติดตัวไว้เสมอ ถ้าไม่มีจะไม่มีใครคุยกับคุณ ต้องมีน้ำหนักว่าง 2000
+^0000FFWhat is there^000000	^0000FFที่นั่นมีอะไร^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): บทเรียนแรก ค่าประสบการณ์ และ Tutorial Armor
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	กระดานงานล่า: เลเวล 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 และ 91-99 รับหลายงานพร้อมกันได้
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): บัฟ
+Clearchus (53,30): mercenaries.	Clearchus (53,30): ทหารรับจ้าง
+Aperture (14,32): portals.	Aperture (14,32): วาร์ป
+^0000FFCourses, levels 12-59^000000	^0000FFคอร์ส เลเวล 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) ให้งานตามเลเวลของคุณ:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: ทะเลทรายใกล้ Morroc 20-25: ท่อระบายน้ำ Prontera รางวัล: หมวก ผ้าคลุม Boots I, Uniform I
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: ถ้ำ Payon 33-39: Ant Hell รางวัล: Boots II, Uniform II และอาวุธ I
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: หมู่บ้านออร์ค 50-59: ถ้ำออร์ค มากกว่า 59: เมืองใต้น้ำ รางวัล: Boots III, Uniform III และอาวุธ II
+Administrator Michael (112,96) gives the reward.	Administrator Michael (112,96) เป็นผู้มอบรางวัล
+^0000FFCourses, levels 60-99^000000	^0000FFคอร์ส เลเวล 60-99^000000
+Instructor Ur (23,35) teaches you further:	Instructor Ur (23,35) จะสอนคุณต่อ:
+60-69: Comodo. 70-79: Glast Heim. 80-89: Einbroch. 90-99: Ice Cave.	60-69: Comodo 70-79: Glast Heim 80-89: Einbroch 90-99: Ice Cave
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	รางวัลจาก Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV และตั้งแต่เลเวล 70 อาวุธ III พร้อมค่าประสบการณ์มากมาย
+^0000FFChoosing a profession^000000	^0000FFเลือกอาชีพ^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	รับอาชีพได้เมื่อเป็น Novice ที่มี Basic Skill 9 เลือกตามใจชอบ: Reset Girl ใน Prontera (150,193) รีเซ็ตสกิลและสเตตัสได้
+Usual professions	อาชีพทั่วไป
+Special professions	อาชีพพิเศษ
+^0000FFUsual professions^000000	^0000FFอาชีพทั่วไป^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	นักสู้ระยะประชิดที่มีพลังชีวิตมากที่สุด ใส่เกราะหนักได้ ผิดพลาดได้บ้าง เหมาะเป็นตัวละครแรก จุดอ่อน: SP น้อยและไม่มีการโจมตีระยะไกล
+Where do I get the quest?	รับเควสที่ไหน?
+Which skills?	สกิลอะไร?
+Which equipment?	อุปกรณ์อะไร?
+Next profession?	อาชีพต่อไป?
+^0000FFWhere do I get the quest?^000000	^0000FFรับเควสที่ไหน?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	ที่ไหน: Izlude กิลด์ Swordman Swordman (izlude_in 74,172)
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	เงื่อนไข: Novice เลเวลอาชีพ 10 ที่มี Basic Skill 9
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	ต้องทำอะไร: สมัครแล้วผ่านด่านสิ่งกีดขวางสามห้องภายใน 10 นาที ถ้าตกหลุมให้ปีนขึ้นมาแล้วเริ่มห้องนั้นใหม่
+^0000FFWhich skills?^000000	^0000FFสกิลอะไร?^000000
+Bash: a strong hit, your main damage.	Bash: การโจมตีหนัก ดาเมจหลักของคุณ
+Magnum Break: a fire hit around you.	Magnum Break: การโจมตีด้วยไฟรอบตัวคุณ
+Provoke: makes a monster angry and lowers its defense.	Provoke: ยั่วมอนสเตอร์ให้โกรธและลดพลังป้องกันของมัน
+Endure: hits do not stop your steps.	Endure: การถูกโจมตีไม่ทำให้คุณหยุดเดิน
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: พลังชีวิตฟื้นเร็วขึ้น
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery และ Two-Handed Sword Mastery: เพิ่มดาเมจของดาบ
+^0000FFWhich equipment?^000000	^0000FFอุปกรณ์อะไร?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	ดาบมือเดียว: Blade [3] แล้ว Scimitar [2] และ Ring Pommel Saber [2] ตั้งแต่เลเวล 14, Haedonggum [1] และ Tsurugi [1] ตั้งแต่เลเวล 27
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	ดาบสองมือ: Katana [3] ตั้งแต่เลเวล 4, Bastard Sword [2] ตั้งแต่เลเวล 18, Two-Handed Sword [1] ตั้งแต่เลเวล 33
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	เกราะ: Padded Armor, Chain Mail, Full Plate ตั้งแต่เลเวล 40; Shield, Helm, Boots, Manteau
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: อาวุธ I ตั้งแต่เลเวล 26, II ตั้งแต่ 40, III ตั้งแต่ 70 (รางวัลจากคอร์สของ Eden)
+^0000FFNext profession?^000000	^0000FFอาชีพต่อไป?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	ความสนุกที่สุดเริ่มที่อาชีพขั้นสอง ต้องมีเลเวลอาชีพ 40 (ฝึกได้ถึง 50) และไม่มีแต้มสกิลเหลือ Crusader: การป้องกัน โล่ และพลังศักดิ์สิทธิ์ Knight: ความเร็ว หอก หรือดาบสองมือ
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	การเกิดใหม่
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	โล่ของกลุ่ม: รับการโจมตีแทนคนอื่น รักษา และโจมตีด้วยพลังศักดิ์สิทธิ์ เก่งเป็นพิเศษกับอันเดดและปีศาจ หลังเกิดใหม่จะเป็น Paladin
+Rebirth, Paladin	การเกิดใหม่, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	ที่ไหน: ปราสาท Prontera, Senior Crusader (prt_castle 45,169)
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	ไอเทม: ของที่ระลึกสี่ชนิด อย่างละ 10 ชิ้น NPC จะบอกว่าอะไรบ้าง (เช่น Rotten Bandage, Skel-Bone, Orc Claw, Manacles)
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	บททดสอบ 1: Man in Anguish ในคุกใต้ปราสาท (prt_castle 164,32) เดินผ่านทางเดินที่เต็มไปด้วยมอนสเตอร์จนสุดทาง
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	บททดสอบ 2: คำถาม 10 ข้อจาก Crusader ในโบสถ์ (prt_church 95,127)
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	บททดสอบ 3: ต่อสู้กับอันเดดที่ Patron Knight (prt_castle 35,151) เขาต้องการ 1 Holy Water
+Reward: 6 White Potion, or 12 at job level 50.	รางวัล: 6 White Potion หรือ 12 ถ้าเลเวลอาชีพ 50
+Guard: the shield blocks hits.	Guard: โล่ป้องกันการโจมตี
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross และ Grand Cross: ดาเมจศักดิ์สิทธิ์ สกิลที่สองโจมตีเป็นวงกว้างและเสียพลังชีวิตของคุณ
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang และ Smite: การโจมตีด้วยโล่
+Shield Reflect: returns damage.	Shield Reflect: สะท้อนดาเมจกลับ
+Sacrifice: takes the damage for an ally.	Sacrifice: รับดาเมจแทนเพื่อน
+Heal, Faith and spear skills.	Heal, Faith และสกิลหอก
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	หอกมือเดียว: Pike [3]; สองมือ: Partizan [1] ตั้งแต่เลเวล 18, Halberd [1] และ Lance ตั้งแต่เลเวล 33
+A shield is a must: Shield. Half of your skills need it.	ต้องมีโล่: Shield สกิลครึ่งหนึ่งของคุณต้องใช้
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; Peco Peco สำหรับขี่
+^0000FFRebirth, Paladin^000000	^0000FFการเกิดใหม่, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	วิธีเกิดใหม่อธิบายไว้ที่เดียว ดูที่ "อาชีพต่อไป?", "การเกิดใหม่"
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: การโจมตีระยะไกล ใช้ดีกับผู้เล่น
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: การโจมตีที่เสียพลังชีวิตของตัวเอง
+Battle Chant: random blessings for the group.	Battle Chant: พรแบบสุ่มสำหรับกลุ่ม
+Shield Chain: five throws of the shield.	Shield Chain: ขว้างโล่ห้าครั้ง
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	ผู้เชี่ยวชาญดาเมจระยะประชิด: ดาบสองมือที่รวดเร็วหรือหอกบนหลัง Peco Peco เก่งกับฝูงมอนสเตอร์ หลังเกิดใหม่จะเป็น Lord Knight
+Rebirth, Lord Knight	การเกิดใหม่, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	ที่ไหน: Prontera กิลด์ Knight Chivalry Captain (prt_in 88,101)
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	ไอเทมสำหรับ Sir Andrew: ของที่ระลึกหกชนิด อย่างละ 5 ชิ้น (เช่น Elder Pixie's Moustache, Orcish Voucher, Moth Dust หรือ Bug Leg, Clam Flesh, Snail's Shell)
+Then: questions of the knights, a fight with monsters and a test of patience.	จากนั้น: คำถามของเหล่าอัศวิน การต่อสู้กับมอนสเตอร์ และบททดสอบความอดทน
+At job level 50 you do not need the items.	ถ้าเลเวลอาชีพ 50 ไม่ต้องใช้ไอเทม
+Reward: 7 Awakening Potion.	รางวัล: 7 Awakening Potion
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: โจมตีเร็วด้วยดาบสองมือ
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: การโจมตีหนักที่ผลักเป้าหมายและทำร้ายตัวที่อยู่ข้าง ๆ
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: สกิลหอก: มอนสเตอร์ยิ่งใหญ่ยิ่งโดนหลายครั้ง
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: โจมตีฝูงมอนสเตอร์จากบนอาน
+Counter Attack: a critical hit in return.	Counter Attack: การโต้กลับแบบคริติคอล
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding และ Cavalier Mastery: การขี่สัตว์
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	ดาบสองมือ: Two-Handed Sword [1] ตั้งแต่เลเวล 33; Sir Gray ในกิลด์ขาย Claymore (74,000 zeny และ 1 Steel)
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	หอก: Partizan [1], Trident [2], Halberd [1], Lance
+^0000FFRebirth, Lord Knight^000000	^0000FFการเกิดใหม่, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: ดาเมจเสริมที่พลังป้องกันลดไม่ได้
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: แทงหอกอันทรงพลังจากระยะไกล
+Concentration: more damage and accuracy, less defense.	Concentration: เพิ่มดาเมจและความแม่นยำ ลดพลังป้องกัน
+Parrying: blocks with a two-handed sword.	Parrying: ป้องกันด้วยดาบสองมือ
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: พลังชีวิตเพิ่มเป็นสามเท่าและโจมตีเร็ว แต่รักษาตัวหรือใช้สกิลไม่ได้
+^0000FFRebirth^000000	^0000FFการเกิดใหม่^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	การเกิดใหม่คือชีวิตใหม่ที่แข็งแกร่งกว่า: แต้มสเตตัสมากขึ้นตั้งแต่ต้น พลังชีวิตและ SP มากขึ้น 25% และมีสกิลใหม่ ที่นี่ไม่มีอาชีพขั้นสาม
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	เงื่อนไข: เลเวลพื้นฐาน 99 และเลเวลอาชีพ 50 ในอาชีพขั้นสอง ไม่มีแต้มสกิลเหลือ กระเป๋าและรถเข็นต้องว่าง เหยี่ยวและสัตว์ขี่ต้องปล่อยไป เก็บทุกอย่างในคลัง ส่วน zeny ยังอยู่กับคุณ
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	ขั้นที่ 1 Juno ห้องสมุด: Metheus Sylphe (yuno_in02 88,164) บริจาค 1,285,000 zeny
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	ขั้นที่ 2 อ่าน Book of Ymir ที่อยู่ข้าง ๆ จนจบ (yuno_in02 93,207)
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	ขั้นที่ 3 หา Heart of Ymir (yuno_in05 49,43) มันจะพาคุณไปวัลฮัลลา
+Further	ต่อไป
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	ขั้นที่ 4 คุยกับวาลคิรี (valkyrie 48,86) คุณจะเป็น High Novice เลเวล 1 และได้ Knife กับ Cotton Shirt
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	ขั้นที่ 5 เรียน Basic Skill 9 แล้วกลับไปที่กิลด์ของอาชีพแรก คุณจะเป็นอาชีพนั้นแบบ High โดยไม่ต้องทดสอบ
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	ขั้นที่ 6 เมื่อเลเวลอาชีพ 40 อ่าน Book of Ymir อีกครั้ง (คราวนี้ฟรี) แล้วคุยกับอาจารย์ในวัลฮัลลา คุณจะได้อาชีพขั้นสองแบบเกิดใหม่ เป็นสายเดิมก่อนเกิดใหม่ เปลี่ยนไม่ได้
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	ผู้รักษาและผู้ช่วย: รักษา ให้พร เปิดวาร์ป กลุ่มไหนก็ต้อนรับ เล่นคนเดียวโตช้ากว่า อันเดดคือศัตรูที่ง่ายที่สุด
+Where: the Prontera church, Cleric (prt_church 184,41).	ที่ไหน: โบสถ์ Prontera, Cleric (prt_church 184,41)
+Conditions: job level 10 and Basic Skill 9.	เงื่อนไข: เลเวลอาชีพ 10 และ Basic Skill 9
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	ต้องทำอะไร: ไปเยี่ยมหนึ่งในสามฤๅษี (Cleric จะบอกว่าคนไหน) แล้วกลับมา:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: ทางตะวันออกเฉียงเหนือของ Prontera (prt_fild03 365,255)
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: ใกล้ Morroc (moc_fild07 41,355)
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: สะพานทางตะวันตกเฉียงเหนือของ Prontera (prt_fild00 208,218)
+Heal: heals, but hurts undead.	Heal: รักษา แต่ทำร้ายอันเดด
+Blessing: strength, intelligence and dexterity.	Blessing: พละกำลัง สติปัญญา และความคล่องมือ
+Increase AGI: faster running and hits.	Increase AGI: วิ่งและโจมตีเร็วขึ้น
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport และ Warp Portal: การเดินทาง วาร์ปพากลุ่มไปด้วยได้
+Pneuma: protection from ranged attacks.	Pneuma: ป้องกันการโจมตีระยะไกล
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: ลบสถานะผิดปกติ ป้องกันกลุ่ม ทำให้อันเดดอ่อนแอ
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	กระบอง: Mace [3] ตั้งแต่เลเวล 2, Smasher [2] และ Chain [2] ตั้งแต่เลเวล 14, Stunner ตั้งแต่เลเวล 27
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	สำหรับรักษา: Rod [3], Staff [2] ตั้งแต่เลเวล 12, Arc Wand [1] ตั้งแต่เลเวล 24
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare หรือ Saint's Robe, Biretta, Buckler, Shoes ทั้งหมดขายในโบสถ์ Prontera
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	ความสนุกที่สุดเริ่มที่อาชีพขั้นสอง ต้องมีเลเวลอาชีพ 40 (ฝึกได้ถึง 50) และไม่มีแต้มสกิลเหลือ Priest: รักษาและสนับสนุน Monk: ต่อสู้ด้วยหมัด
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	ผู้สนับสนุนที่ดีที่สุดในกลุ่ม: รักษา ป้องกัน ชุบชีวิต ต่อสู้กับอันเดดได้ด้วย
+Rebirth, High Priest	การเกิดใหม่, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	ที่ไหน: โบสถ์ Prontera, High Bishop (prt_church 16,41)
+Conditions: job level 40.	เงื่อนไข: เลเวลอาชีพ 40
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	บททดสอบ: จาริกไปหาสามฤๅษี ต่อสู้กับอันเดด สิ่งยั่วยวนของปีศาจ (อย่าตกลงกับพวกมัน!) และคำสาบานต่อ Sister Cecilia
+At job level 50 you do not need the pilgrimage.	ถ้าเลเวลอาชีพ 50 ไม่ต้องจาริก
+Reward: a Bible or a Book.	รางวัล: Bible หรือ Book
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: โล่เวทที่รับการโจมตี
+Magnificat: the group gets SP back faster.	Magnificat: SP ของกลุ่มฟื้นเร็วขึ้น
+Resurrection: brings back to life.	Resurrection: ชุบชีวิต
+Sanctuary: a healing area.	Sanctuary: พื้นที่รักษา
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: การโจมตีเป้าหมายครั้งต่อไปแรงเป็นสองเท่า
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead และ Magnus Exorcismus: ใช้กับอันเดดและปีศาจ
+Staff: Arc Wand [1], then Survivor's Rod.	ไม้เท้า: Arc Wand [1] แล้ว Survivor's Rod
+Mace: Morning Star [1], Stunner.	กระบอง: Morning Star [1], Stunner
+Book: Bible [2] from level 27.	หนังสือ: Bible [2] ตั้งแต่เลเวล 27
+^0000FFRebirth, High Priest^000000	^0000FFการเกิดใหม่, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: เป้าหมายรับดาเมจเพียงครึ่งเดียว
+Basilica: a holy area without fighting.	Basilica: พื้นที่ศักดิ์สิทธิ์ที่ไม่มีการต่อสู้
+Meditatio: more SP and stronger healing.	Meditatio: SP มากขึ้นและรักษาได้แรงขึ้น
+Mana Recharge: skills cost less.	Mana Recharge: สกิลใช้ SP น้อยลง
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	ต่อสู้ด้วยมือเปล่า: คอมโบรวดเร็วและหนึ่งในการโจมตีเดี่ยวที่แรงที่สุดในเกม Asura Strike
+Rebirth, Champion	การเกิดใหม่, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	ที่ไหน: อารามทางตะวันออกเฉียงเหนือของ Prontera (ทางเข้า prt_fild03 371,256), Sensei Moohae (monk_in 99,58)
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	ไอเทม: สามชนิด รายการสุ่ม (เช่น 5 Sticky Mucus, 10 Earthworm Peeling และ 20 Green Herb)
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	บททดสอบ: ท่องคำของอาจารย์และผ่านหนึ่งการทดสอบ: เก็บเห็ดหรือวิ่งแข่ง
+Reward: a Waghnak or a Knuckle Duster.	รางวัล: Waghnak หรือ Knuckle Duster
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: ลูกแก้วพลังสำหรับสกิลอื่น
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow และ Thrust: คอมโบ
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: เป้าหมายยิ่งป้องกันสูง ยิ่งโจมตีแรง
+Asura Strike: all your SP in one hit.	Asura Strike: SP ทั้งหมดของคุณในการโจมตีเดียว
+Fury: many critical hits.	Fury: ติดคริติคอลบ่อย
+Snap: an instant dash.	Snap: พุ่งตัวเร็วดั่งสายฟ้า
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	สนับมือ: Waghnak [3], Studded Knuckles [2] ตั้งแต่เลเวล 12, Finger [1] และ Fist ตั้งแต่เลเวล 24
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	ขายในอาราม (prt_monk 135,263), ใน Einbroch และ Umbala
+For Asura Strike: a staff and items for SP and INT.	สำหรับ Asura Strike: ไม้เท้าและไอเทมเพิ่ม SP กับ INT
+^0000FFRebirth, Champion^000000	^0000FFการเกิดใหม่, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: การโจมตีที่ผลักเป้าหมาย
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist และ Chain Crush Combo: ท่าใหม่ต่อคอมโบ
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: ลูกแก้วพลังห้าลูกในครั้งเดียว
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	ยิงจากระยะไกลและฆ่ามอนสเตอร์ก่อนมันเข้ามาใกล้ โตเร็ว แต่พลังชีวิตน้อยและต้องเตรียมลูกธนู
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	ที่ไหน: Payon กิลด์ Archer Archer Guildsman (payon_in02 64,71)
+What to do: collect wood from Willows and score at least 25 points out of 40.	ต้องทำอะไร: เก็บไม้จาก Willow และได้อย่างน้อย 25 คะแนนจาก 40
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 คะแนน, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1
+Reward: a Bow and arrows (more points, more arrows).	รางวัล: Bow และลูกธนู (คะแนนยิ่งมาก ลูกธนูยิ่งมาก)
+Double Strafe: two arrows at once, your main damage.	Double Strafe: ยิงสองดอกพร้อมกัน ดาเมจหลักของคุณ
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: ยิงธนูเป็นวงกว้าง ผลักเป้าหมาย
+Owl's Eye: more DEX.	Owl's Eye: เพิ่ม DEX
+Vulture's Eye: farther and more accurate.	Vulture's Eye: ไกลขึ้นและแม่นขึ้น
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: เพิ่ม DEX และ AGI ชั่วคราว เผยตัวที่ซ่อนอยู่
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	ธนู: Composite Bow [3] ตั้งแต่เลเวล 4, Great Bow [2] และ Crossbow [2] ตั้งแต่เลเวล 18, Gakkung Bow [1] ตั้งแต่เลเวล 33 ขายใน Payon (payon_in01 15,119)
+Choose arrows by the element of the monster: fire, ice, silver and others.	เลือกลูกธนูตามธาตุของมอนสเตอร์: ไฟ น้ำแข็ง เงิน และอื่น ๆ
+Tights from level 45, Cap, Boots, Muffler.	Tights ตั้งแต่เลเวล 45, Cap, Boots, Muffler
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] ตั้งแต่เลเวล 26, II ตั้งแต่ 40, III ตั้งแต่ 70 (รางวัลจากคอร์สของ Eden)
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	ความสนุกที่สุดเริ่มที่อาชีพขั้นสอง ต้องมีเลเวลอาชีพ 40 (ฝึกได้ถึง 50) และไม่มีแต้มสกิลเหลือ Hunter: เหยี่ยวและกับดัก Bard (ชาย) หรือ Dancer (หญิง): ดนตรีและช่วยเหลือกลุ่ม
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	นักยิงที่มีเหยี่ยวและกับดัก หนึ่งในอาชีพที่ดีที่สุดสำหรับล่าคนเดียว
+Rebirth, Sniper	การเกิดใหม่, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	ที่ไหน: Hugel, the Hunter guild (hu_in01 386,373)
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	ไอเทม: สามชนิด NPC จะบอกว่าอะไรบ้าง (เช่น 3 Bill of Birds, 5 Skel-Bone และ 3 Green Herb)
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	บททดสอบใน Payon: ยิงมอนสเตอร์ที่ถูกต้องท่ามกลางกับดัก กดสวิตช์ แล้วออกทางเหนือ (ทิศ 12 นาฬิกา)
+Reward: a Hunter Bow or a Crossbow.	รางวัล: Hunter Bow หรือ Crossbow
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: เหยี่ยวโจมตี บางครั้งโจมตีเอง
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery และ Steel Crow: เหยี่ยวและความแรงของมัน เช่าเหยี่ยวได้ที่กิลด์
+Ankle Snare: holds a monster in place.	Ankle Snare: ตรึงมอนสเตอร์ไว้กับที่
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap และ Freezing Trap: กับดักที่สร้างดาเมจ
+Beast Bane: more damage to animals and insects.	Beast Bane: เพิ่มดาเมจต่อสัตว์และแมลง
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	ธนู: Gakkung Bow [1], Hunter Bow ตั้งแต่เลเวล 33; ต่อมาธนูธาตุตั้งแต่เลเวล 55 (Burning, Freezing, Earthen, Gale Bow [1] ดรอปจากมอนสเตอร์)
+^0000FFRebirth, Sniper^000000	^0000FFการเกิดใหม่, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: ยิงตรง มักติดคริติคอล
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: การโจมตีอันทรงพลังของเหยี่ยว
+Falcon Eyes: more of every stat.	Falcon Eyes: เพิ่มทุกสเตตัส
+Wind Walker: the group runs faster.	Wind Walker: กลุ่มวิ่งเร็วขึ้น
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	ดนตรี: เพลงและการเต้นทำให้กลุ่มแข็งแกร่งหรือรบกวนศัตรู Bard เป็นชายเท่านั้น Dancer เป็นหญิงเท่านั้น เมื่ออยู่ด้วยกันจะเล่นเพลงคู่ได้
+Rebirth, Clown and Gypsy	การเกิดใหม่, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123) นำดอกไม้มา (ไม่ใช่ดอกอะไรก็ได้ NPC จะบอกใบ้) เรียนเพลง แล้วนำท่อนไม้ชนิดเดียวกัน 60 ท่อนมา ไม้จะกลายเป็นเครื่องดนตรีของคุณ: Violin, Mandolin หรือ Harp
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, โรงละคร, Aile (job_duncer 43,93) 10,000 zeny และไอเทม (เช่น 20 Sticky Mucus, 3 Jellopy, 5 Red Potion และ Shoes) คำถาม และเรียนเต้นกับ Bijou รางวัล: Whip หรือ Rope
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike และ Slinging Arrow: โจมตีด้วยลูกธนู
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	สำหรับ Bard: Magic Strings (ร่ายเร็วขึ้น), Song of Lutie (พลังชีวิตมากขึ้น), Impressive Riff (โจมตีเร็วขึ้น)
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	สำหรับ Dancer: Focus Ballet (ความแม่นยำ), Lady Luck (คริติคอล), Gypsy's Kiss (สกิลใช้ SP น้อยลง)
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	ด้วยกัน: Lullaby, Battle Theme, Classical Pluck และเพลงคู่อื่น ๆ
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFการเกิดใหม่, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: โจมตีรัวด้วยลูกธนู
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: ไพ่แห่งโชคชะตาแบบสุ่ม
+Marionette Control: shares stats with an ally.	Marionette Control: แบ่งสเตตัสให้เพื่อน
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: เคลื่อนไหวและทำอย่างอื่นได้ระหว่างเพลงคู่
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	อาชีพเดียวที่เปิดร้านและลากรถเข็น ซื้อถูกกว่า ขายแพงกว่า หาเงินให้ทั้งบัญชี
+Where: Alberta, the Merchant guild (alberta_in 53,43).	ที่ไหน: Alberta, the Merchant guild (alberta_in 53,43)
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	เงื่อนไข: เลเวลอาชีพ 10, Basic Skill 9 และ 1,000 zeny (แบ่งจ่ายสองครั้ง ครั้งละ 500 ได้)
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	ต้องทำอะไร: รับพัสดุที่โกดังของกิลด์ (alberta_in 28,29) จำหมายเลขไว้ นำไปส่งผู้รับใน Prontera, Geffen, Morroc หรือ Byalan แล้วกลับมาพร้อมใบเสร็จ
+Mammonite: a very strong hit for zeny.	Mammonite: โจมตีแรงมากโดยใช้ zeny
+Vending: your own shop.	Vending: ร้านของคุณเอง
+Pushcart: a cart.	Pushcart: รถเข็น
+Discount and Overcharge: buy cheaper, sell for more.	Discount และ Overcharge: ซื้อถูกลง ขายแพงขึ้น
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: ถือของได้มากขึ้น
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: ใช้รถเข็นโจมตีทั้งฝูง
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	ขวาน: Battle Axe [3] ตั้งแต่เลเวล 3, Hammer [2] ตั้งแต่เลเวล 16, Buster [1] และ Two-Handed Axe [1] ตั้งแต่เลเวล 30 ขายใน Alberta (alberta_in 188,21)
+Swords are fine too: Blade [3], Scimitar [2].	ดาบก็ใช้ได้ดี: Blade [3], Scimitar [2]
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	ความสนุกที่สุดเริ่มที่อาชีพขั้นสอง ต้องมีเลเวลอาชีพ 40 (ฝึกได้ถึง 50) และไม่มีแต้มสกิลเหลือ Blacksmith: ตีอาวุธและต่อสู้หนักหน่วง Alchemist: ยาและ homunculus
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	ตีอาวุธ เสริมพลังกลุ่ม และตัวเองก็โจมตีแรงมาก
+Rebirth, Whitesmith	การเกิดใหม่, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	ที่ไหน: Einbroch, กิลด์ Blacksmith (ein_in01 18,28) เส้นทาง: เรือเหาะจาก Izlude ไป Juno แล้วต่อเที่ยวบินในประเทศ
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	บททดสอบ: คำถามของ Geschupenschte (ein_in01 201,27) และไอเทมสี่อย่าง (เช่น 2 Star Dust, Skel-Bone, Zargon และ Gladius)
+Then carry a finished weapon to a customer in another city and return with the receipt.	จากนั้นนำอาวุธที่เสร็จแล้วไปส่งลูกค้าในอีกเมือง แล้วกลับมาพร้อมใบเสร็จ
+Reward: Steel, the amount depends on how you passed the test.	รางวัล: Steel จำนวนขึ้นอยู่กับผลทดสอบ
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: โจมตีเร็วขึ้นด้วยขวานหรือกระบอง
+Power-Thrust: more damage for the whole group.	Power-Thrust: เพิ่มดาเมจให้ทั้งกลุ่ม
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: ขนาดของมอนสเตอร์ไม่มีผล
+Maximize Power: always the strongest hit.	Maximize Power: โจมตีแรงสุดเสมอ
+Hammer Fall: stuns around you.	Hammer Fall: ทำให้มึนรอบตัวคุณ
+Smith...: forging elemental weapons.	Smith...: ตีอาวุธธาตุ
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	ขวาน: Two-Handed Axe [1], Buster [1] กระบอง: Morning Star [1], Sword Mace
+^0000FFRebirth, Whitesmith^000000	^0000FFการเกิดใหม่, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: ดาเมจรถเข็นมหาศาลโดยใช้ zeny
+Cart Boost: faster running with a cart.	Cart Boost: วิ่งเร็วขึ้นพร้อมรถเข็น
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: ตีบวกอาวุธเอง
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: ดาเมจมากขึ้นอีก
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	ปรุงยา ขว้างกรด และเลี้ยง homunculus ที่สู้อยู่เคียงข้าง
+Rebirth, Creator	การเกิดใหม่, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	ที่ไหน: Aldebaran, the Alchemist guild (alde_alche 27,185)
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	ค่าธรรมเนียม 50,000 zeny และไอเทมหนึ่งชนิด: 7 Berserk Potion หรือ 100 Mini Furnace หรือ 7,500 Fire Arrow ใช้ Old Magicbook และ Hammer of Blacksmith แทนก็ได้
+Trials: arithmetic, making potions and a puzzle in the laboratory.	บททดสอบ: คิดเลข ปรุงยา และปริศนาในห้องทดลอง
+Reward: a recipe book.	รางวัล: หนังสือสูตร
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion และ Potion Research: ปรุงยา
+Acid Terror and Bomb: throwing bottles.	Acid Terror และ Bomb: ขว้างขวด
+Aid Potion: heals by throwing a potion.	Aid Potion: รักษาด้วยการขว้างยา
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus ทำเควส homunculus ก่อนแล้วเรียน Basis of Life
+Summon Flora: helper plants.	Summon Flora: พืชผู้ช่วย
+Protection of equipment from breaking: four skills.	ป้องกันอุปกรณ์ไม่ให้แตก: สี่สกิล
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	ดาบ: Scimitar [2], Haedonggum [1], Tsurugi [1] ขวาน: Two-Handed Axe [1]
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail หรือ Saint's Robe, Buckler, Cap, Boots
+^0000FFRebirth, Creator^000000	^0000FFการเกิดใหม่, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: การโจมตีด้วยขวดที่แรงที่สุด ทำลายอุปกรณ์
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: รักษาเป็นวงกว้างด้วยยา
+Full Protection: protects all the equipment at once.	Full Protection: ป้องกันอุปกรณ์ทั้งหมดพร้อมกัน
+Cultivation: grows mushrooms and herbs.	Cultivation: ปลูกเห็ดและสมุนไพร
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	เร็วและโจมตีโดนยาก ตีสองครั้ง ขโมยไอเทมจากมอนสเตอร์ ซ่อนตัว อยู่ได้ด้วย AGI ยิ่งมากยิ่งโดนน้อย
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	ที่ไหน: พีระมิดใน Morroc, Thief Guide (moc_prydb1 39,129)
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	ต้องทำอะไร: เก็บเห็ดให้ได้ 25 คะแนน: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	ทางเข้าฟาร์มเห็ด: Guide จะบอก 141,125 ใกล้พีระมิด แล้วนำเห็ดไปให้ Comrade (moc_prydb1 42,133)
+Double Attack: sometimes two dagger hits at once.	Double Attack: บางครั้งแทงมีดสั้นสองครั้งพร้อมกัน
+Improve Dodge: you dodge more.	Improve Dodge: หลบได้มากขึ้น
+Steal: steals an item from a monster.	Steal: ขโมยไอเทมจากมอนสเตอร์
+Hiding: hide.	Hiding: ซ่อนตัว
+Envenom: a poison hit.	Envenom: โจมตีด้วยพิษ
+Detoxify: removes poison.	Detoxify: ลบพิษ
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	มีดสั้น: Main Gauche [3] ตั้งแต่เลเวล 1, Stiletto [2] ตั้งแต่เลเวล 12, Gladius [2] และ Damascus [1] ตั้งแต่เลเวล 24
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes หรือ Chain Mail, Guard, Cap, Boots, Manteau
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	ความสนุกที่สุดเริ่มที่อาชีพขั้นสอง ต้องมีเลเวลอาชีพ 40 (ฝึกได้ถึง 50) และไม่มีแต้มสกิลเหลือ Assassin: คาทาร์ พิษ และคริติคอล Rogue: ขโมย ธนู และปลดอุปกรณ์ศัตรู
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	ดาเมจระยะประชิดที่เร็วที่สุด: คาทาร์ มีดสั้นสองเล่ม พิษ และการล่องหน
+Rebirth, Assassin Cross	การเกิดใหม่, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	ที่ไหน: กิลด์ Assassin ในทะเลทรายใกล้ Morroc (ทางเข้า moc_fild16 205,296), Guildsman (in_moc_16 19,33)
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	บททดสอบ: คำถาม ล่ามอนสเตอร์ที่กำหนด และฝ่ากับดักไปหาหัวหน้ากิลด์
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	รางวัล: อาวุธ (คาทาร์หรือมีดสั้น) และ Necklace of Oblivion ที่จะได้ในตอนท้าย
+Katar Mastery: more damage with a katar.	Katar Mastery: เพิ่มดาเมจคาทาร์
+Sonic Blow: eight hits at once.	Sonic Blow: โจมตีแปดครั้งพร้อมกัน
+Righthand and Lefthand Mastery: two weapons.	Righthand และ Lefthand Mastery: ถืออาวุธสองมือ
+Cloaking: walking invisible along the walls.	Cloaking: เดินล่องหนไปตามกำแพง
+Grimtooth: a ranged hit from hiding.	Grimtooth: โจมตีระยะไกลจากที่ซ่อน
+Enchant Poison and Venom Splasher: poison.	Enchant Poison และ Venom Splasher: พิษ
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	คาทาร์: Jur [2] ตั้งแต่เลเวล 18, Katar [1] และ Jamadhar ตั้งแต่เลเวล 33 ขายใน Morroc (morocc_in 141,67)
+Two daggers: Gladius [2], Damascus [1].	มีดสั้นสองเล่ม: Gladius [2], Damascus [1]
+^0000FFRebirth, Assassin Cross^000000	^0000FFการเกิดใหม่, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: โจมตีระยะไกลด้วยพละกำลังและเวทมนตร์พร้อมกัน
+Meteor Assault: hits everyone around.	Meteor Assault: โจมตีทุกตัวรอบข้าง
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: พิษร้ายแรงบนอาวุธ
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: คาทาร์แรงขึ้นอีก
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	เจ้าเล่ห์: ขโมย ลอกสกิลคนอื่น ปลดอุปกรณ์ศัตรู และยิงธนู
+Rebirth, Stalker	การเกิดใหม่, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	ที่ไหน: กิลด์ Rogue ใกล้ประภาคาร Pharos (ทางเข้า cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122)
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	ค่าธรรมเนียม 10,000 zeny และไอเทมสี่ชนิด อย่างละ 10 ชิ้น (เช่น Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth)
+Trials: questions and a walk through fields of monsters to one of the guild members.	บททดสอบ: คำถาม และเดินผ่านทุ่งมอนสเตอร์ไปหาสมาชิกกิลด์คนหนึ่ง
+At job level 50 the reward is better: Gladius [3].	ถ้าเลเวลอาชีพ 50 รางวัลจะดีกว่า: Gladius [3]
+Back Stab: a strong hit in the back.	Back Stab: แทงหนักจากด้านหลัง
+Gank: steals with every hit.	Gank: ขโมยทุกครั้งที่โจมตีโดน
+Mug: steals zeny.	Mug: ขโมย zeny
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: สี่สกิลที่ปลดอาวุธ โล่ เกราะ และหมวก
+Intimidate: copies a skill of the enemy.	Intimidate: ลอกสกิลหนึ่งของศัตรู
+Stalk: walk hidden.	Stalk: เดินขณะซ่อนตัว
+Haggle: discounts in shops.	Haggle: ส่วนลดในร้านค้า
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	มีดสั้น: Gladius [2], Damascus [1] ดาบ: Haedonggum [1] ธนู: Gakkung Bow [1]
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes หรือ Chain Mail, Buckler, Boots, Manteau
+^0000FFRebirth, Stalker^000000	^0000FFการเกิดใหม่, Stalker^000000
+Divest All: takes everything off at once.	Divest All: ปลดทุกอย่างในครั้งเดียว
+Preserve: keeps the copied skill.	Preserve: เก็บสกิลที่ลอกมาไว้
+Counter Instinct: returns magic and hits.	Counter Instinct: สะท้อนเวทมนตร์และการโจมตี
+Stealth: you stay unseen at the cost of SP.	Stealth: มองไม่เห็นตัวคุณโดยใช้ SP
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	ดาเมจเวทมนตร์มหาศาลจากระยะไกล พลังชีวิตน้อย จึงควรรักษาระยะห่างและเลือกธาตุที่มอนสเตอร์แพ้
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	ที่ไหน: Geffen กิลด์ Mage Mage Guildsman (geffen_in 164,124)
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	ต้องทำอะไร: ปรุงสารละลายตามที่ขอใน Mixing Machine (geffen_in 164,112) สูตรอยู่ใน Bookshelf ข้าง ๆ (geffen_in 177,112)
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	คุณต้องมี Jellopy, Fluff, Milk และตัวทำละลายจาก Payon (Dollshoi, pay_arche 122,100) หรือ Morroc (Ponka-Hontas, moc_ruins 91,150) ราคา 50 zeny
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt และ Lightning Bolt: เป้าหมายเดียว สามธาตุ
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: กำแพงไฟกั้นมอนสเตอร์
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: โจมตีเร็วด้วยธาตุวิญญาณ ใช้ดีกับอันเดด
+Frost Diver: freezes.	Frost Diver: แช่แข็ง
+Stone Curse: turns to stone.	Stone Curse: ทำให้กลายเป็นหิน
+Safety Wall: protection from close attacks.	Safety Wall: ป้องกันการโจมตีระยะประชิด
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP ฟื้นเร็วขึ้น
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	ไม้เท้า: Rod [3], Wand [2] และ Staff [2] ตั้งแต่เลเวล 12, Arc Wand [1] ตั้งแต่เลเวล 24 ขายใน Geffen (geffen_in 30,178)
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I ตั้งแต่เลเวล 26 (MATK +125, INT +2), II ตั้งแต่ 40, III ตั้งแต่ 70 (รางวัลจากคอร์สของ Eden)
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	ความสนุกที่สุดเริ่มที่อาชีพขั้นสอง ต้องมีเลเวลอาชีพ 40 (ฝึกได้ถึง 50) และไม่มีแต้มสกิลเหลือ Wizard: เวทวงกว้างที่แรงที่สุด Sage: ใส่ธาตุให้อาวุธและต่อสู้กับนักเวท
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	ร่ายเวทคลุมทั้งหน้าจอ ขาดไม่ได้ในที่ที่มอนสเตอร์เยอะ
+Rebirth, High Wizard	การเกิดใหม่, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	ที่ไหน: หอคอย Geffen, Wizard Guildsman (gef_tower 111,37)
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	ไอเทม: Red, Blue และ Yellow Gemstone อย่างละ 10 ชิ้น หรือ Red Blood, Crystal Blue, Green Live และ Wind of Verdure อย่างละ 5 ชิ้น
+Then: questions about magic and an arena fight with monsters of different elements.	จากนั้น: คำถามเรื่องเวทมนตร์และการต่อสู้ในสนามกับมอนสเตอร์หลายธาตุ
+Reward: 6 Blue Potion.	รางวัล: 6 Blue Potion
+Storm Gust: a blizzard, freezes.	Storm Gust: พายุหิมะ แช่แข็ง
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: สายฟ้าเป็นวงกว้าง
+Meteor Storm: meteors, stun.	Meteor Storm: อุกกาบาต ทำให้มึน
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: โจมตีหนักใส่เป้าหมายเดียว
+Quagmire: a swamp, slows down.	Quagmire: บึงโคลน ทำให้ช้าลง
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall และ Fire Pillar: การป้องกันและกับดัก
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: ธาตุดิน โดนตัวที่ซ่อนอยู่ด้วย
+^0000FFRebirth, High Wizard^000000	^0000FFการเกิดใหม่, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: เวทครั้งต่อไปแรงขึ้น
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: โจมตีธาตุวิญญาณพร้อมคำสาป
+Gravitation: a gravity field.	Gravitation: สนามแรงโน้มถ่วง
+Soul Drain: gives SP back for kills.	Soul Drain: ได้ SP คืนเมื่อฆ่าศัตรู
+Ganbantein: removes the traps and areas of others.	Ganbantein: ลบกับดักและพื้นที่เวทของคนอื่น
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	เวทของนักปราชญ์: ร่ายขณะเดิน ใส่ธาตุให้อาวุธ และทำลายเวทของคนอื่น
+Rebirth, Scholar	การเกิดใหม่, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	ที่ไหน: Juno, สถาบัน (yuno_in03 154,35)
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	ค่าธรรมเนียม 70,000 zeny ฟรีถ้าเลเวลอาชีพ 50; Old Magicbook และ Necklace of Wisdom ช่วยลดราคา
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	บททดสอบ: สอบข้อเขียน ต่อสู้ และเรียงความให้ศาสตราจารย์: Feather of Birds, Animal Skin, Trunk, Squid Ink และ Empty Bottle อย่างละ 1 ชิ้น
+Reward: a Book.	รางวัล: a Book
+Hindsight: casts bolts by itself while you hit.	Hindsight: ร่าย bolt เองขณะที่คุณโจมตี
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: ใส่ธาตุให้อาวุธของเพื่อน
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: พื้นที่ธาตุ
+Free Cast: you can walk while casting.	Free Cast: เดินได้ขณะร่ายเวท
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel และ Spell Break: ลบบัฟ ขัดการร่ายเวท
+Dragonology: stronger against dragons.	Dragonology: แรงขึ้นกับมังกร
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	หนังสือ: Book [3], Bible [2] ตั้งแต่เลเวล 27 ไม้เท้า: Arc Wand [1]
+^0000FFRebirth, Scholar^000000	^0000FFการเกิดใหม่, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: bolt สองครั้ง
+Fiber Lock: wraps the target in a web.	Fiber Lock: พันเป้าหมายด้วยใยแมงมุม
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: แลก SP กับเพื่อน
+Mind Breaker: lowers magic defense.	Mind Breaker: ลดพลังป้องกันเวท
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: หมอกที่รบกวนนักยิง
+^0000FFSpecial professions^000000	^0000FFอาชีพพิเศษ^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	เรียกวิญญาณผู้พิทักษ์: แต่ละวิญญาณเสริมพลังอาชีพหนึ่งของเพื่อน ต่อสู้ด้วยเวท Esma เริ่มจาก Taekwon
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	เป็น Taekwon Kid ก่อน: Payon, Phoenix (payon 157,141) ต้องมีเลเวลอาชีพ 9 และไม่มีแต้มสกิลเหลือ เพิ่มเลเวลพื้นฐานอีกหนึ่งแล้วกลับไปหาเขา
+Then job level 40 and no free skill points.	จากนั้นเลเวลอาชีพ 40 และไม่มีแต้มสกิลเหลือ
+Where: Morroc, Kid (morocc_in 174,30).	ที่ไหน: Morroc, Kid (morocc_in 174,30)
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	ไอเทม: 3carat Diamond, Witherless Rose และ Immortal Heart อย่างละ 1 ชิ้น
+Then talk to the Lost Soul and to Kid once more.	จากนั้นคุยกับ Lost Soul แล้วคุยกับ Kid อีกครั้ง
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: วิญญาณสำหรับแต่ละอาชีพ เปิดความสามารถใหม่ให้อาชีพนั้น
+Kaizel: brings back to life after death.	Kaizel: ชุบชีวิตหลังจากตาย
+Kahai: heals with every hit for SP.	Kahai: รักษาทุกครั้งที่โจมตีโดยใช้ SP
+Kaite: reflects magic.	Kaite: สะท้อนเวทมนตร์
+Estin, Estern and Esma: spirit magic.	Estin, Estern และ Esma: เวทวิญญาณ
+Eska and Esk: make monsters stronger or weaker.	Eska และ Esk: ทำให้มอนสเตอร์แข็งแกร่งขึ้นหรืออ่อนแอลง
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	ไม้เท้า: Staff [2] ตั้งแต่เลเวล 12, Arc Wand [1] ตั้งแต่เลเวล 24
+While you are a Taekwon, fight without a weapon.	ตอนที่ยังเป็น Taekwon ให้สู้โดยไม่ใช้อาวุธ
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	อาชีพนี้ไม่มีอาชีพต่อไปและไม่มีการเกิดใหม่ ฝึกถึงเลเวลพื้นฐาน 99 และสะสมอุปกรณ์
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	ขว้าง shuriken, kunai และ zeny ซ่อนตัวในเงา และร่ายเวทสามธาตุ เล่นสายพละกำลัง ความว่องไว หรือเวทมนตร์ก็ได้
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	ที่ไหน: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65)
+Conditions: a Novice of job level 10 with no free skill points.	เงื่อนไข: Novice เลเวลอาชีพ 10 ที่ไม่มีแต้มสกิลเหลือ
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	ไอเทม: 5 Cyfar และ 1 Phracon สำหรับ Suspicious Guy ใน Einbroch (einbroch 184,194) กลับไปหา Cougar Gai พร้อมคำตอบของเขา
+Reward: Ashura.	รางวัล: Ashura
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken และ Throw Kunai: โจมตีระยะไกล
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: shuriken ใหญ่โจมตีเป็นวงกว้าง
+Throw Zeny: damage for zeny.	Throw Zeny: ดาเมจโดยใช้ zeny
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: ไฟ น้ำแข็ง และลม ใส่เป้าหมายเดียว
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump และ Cast-off Ciceda Shell: กระโดดในเงาและหลบหลีก
+Final Strike: a hit that costs almost all your health.	Final Strike: การโจมตีที่เสียพลังชีวิตเกือบทั้งหมด
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	มีดสั้นนินจา: Ashura [3], Murasame [1], Hakujin Craftsman Kaibara ทำจากวัตถุดิบ (que_ng 72,34)
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	shuriken ใหญ่: Fuuma Shuriken Daisharin [3] ตั้งแต่เลเวล 42
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard ตั้งแต่เลเวล 20, Thief Clothes, Shoes, Muffler เตรียม shuriken และ kunai ไว้ด้วย
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	การต่อสู้แบบ Taekwon ด้วยพลังดวงอาทิตย์ ดวงจันทร์ และดวงดาว โจมตีแรงขึ้นมากในแมพที่เลือกและกับมอนสเตอร์ที่เลือก
+Where: Payon, MooHyun (payon 215,102).	ที่ไหน: Payon, MooHyun (payon 215,102)
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	ไอเทมสำหรับชายใน Comodo (comodo 172,231): Flame Heart, Mystic Frozen, Rough Wind และ Great Nature อย่างละ 1 ชิ้น
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	จากนั้นนักสู้สามคน: ดวงอาทิตย์ ดวงจันทร์ และดวงดาว คนสุดท้ายต้องการ 1 Star Crumb และ 1 Star Dust
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: จดจำสามแมพ
+Hatred: remembers three enemies.	Hatred: จดจำศัตรูสามชนิด
+Warmth: waves of heat around you, hit and push away.	Warmth: คลื่นความร้อนรอบตัวคุณ โจมตีและผลักออก
+Wrath: more damage to the remembered enemies.	Wrath: เพิ่มดาเมจต่อศัตรูที่จดจำไว้
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: โจมตีเร็วมาก
+Blessing: more experience on your maps.	Blessing: ได้ค่าประสบการณ์มากขึ้นในแมพของคุณ
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	หนังสือ: Book [3] ตั้งแต่เลเวล 14, Bible [2], Tablet [1] ตั้งแต่เลเวล 27
+You can go without a weapon too: the kicks still work.	ไม่ใช้อาวุธก็ได้ ท่าเตะยังใช้ได้
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit หรือ Mantle, Guard, Boots, Manteau
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Novice ที่ยังเป็น Novice แต่เรียนสกิลของทุกอาชีพขั้นแรก อ่อนแอตอนต้น แต่รอบด้านที่สุด
+Where: Aldebaran, Tozel (aldeba_in 223,167).	ที่ไหน: Aldebaran, Tozel (aldeba_in 223,167)
+Conditions: base level 45 and job level 10, no free skill points.	เงื่อนไข: เลเวลพื้นฐาน 45 และเลเวลอาชีพ 10 ไม่มีแต้มสกิลเหลือ
+Items: 30 Resin and 30 Sticky Mucus.	ไอเทม: 30 Resin และ 30 Sticky Mucus
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Kafra ใน Aldebaran (aldebaran 54,238) ให้รถเข็นในราคา 1,900 zeny ต้องมีสกิล Pushcart
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	เกือบทุกสกิลของ Swordman, Mage, Archer, Acolyte, Merchant และ Thief
+A good start: Bash, Double Attack, Improve Dodge.	เริ่มต้นที่ดี: Bash, Double Attack, Improve Dodge
+To support yourself: Heal, Blessing, Increase AGI.	สำหรับสนับสนุนตัวเอง: Heal, Blessing, Increase AGI
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	หรือเป็นสายเวท: Fire Bolt, Cold Bolt, Lightning Bolt
+There are not enough points for everything, choose one way.	แต้มไม่พอสำหรับทุกอย่าง เลือกทางเดียว
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	อาวุธสำหรับ Novice เท่านั้น: Cinquedea [1] และ Town Sword [1] ตั้งแต่เลเวล 30 (alberta_in 175,97; aldeba_in 22,47)
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	ตั้งแต่เลเวล 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95)
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	ก่อนเลเวล 45 ใช้มีดสั้น Main Gauche [3], Adventurer's Suit, Guard
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	ยิงด้วยปืนลูกโม่ ปืนไรเฟิล ปืนลูกซอง ปืนแกตลิง และเครื่องยิงระเบิด สะสมเหรียญแล้วใช้กับท่าแรง ๆ
+Where: Master Miller (que_ng 152,167).	ที่ไหน: Master Miller (que_ng 152,167)
+Conditions: a Novice of job level 10 with the basic skills learned.	เงื่อนไข: Novice เลเวลอาชีพ 10 ที่เรียนสกิลพื้นฐานแล้ว
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	นำจดหมายไป Payon ให้ The Wise Bull Horn (payon 184,65)
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	ไอเทมสำหรับเขา: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb แล้ว 1 Milk
+Reward: a Six Shooter or a Branch.	รางวัล: Six Shooter หรือ Branch
+Flip the Coin: a coin for the moves.	Flip the Coin: เหรียญสำหรับท่าต่าง ๆ
+Chain Action: two shots at once, revolver.	Chain Action: ยิงสองนัดพร้อมกัน ปืนลูกโม่
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower และ Desperado: ยิงรัวใส่เป้าหมายและรอบตัวคุณ ปืนลูกโม่
+Tracking and Piercing Shot: accurate rifle shots.	Tracking และ Piercing Shot: ยิงไรเฟิลแม่นยำ
+Full Buster and Spread Attack: shotgun.	Full Buster และ Spread Attack: ปืนลูกซอง
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: ความเร็วยิงของปืนแกตลิง
+Ground Drift: mines from the grenade launcher.	Ground Drift: ทุ่นระเบิดจากเครื่องยิงระเบิด
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	ปืนไรเฟิล: Branch [3] ตั้งแต่เลเวล 1, Cyclone [1] ตั้งแต่เลเวล 24
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	ปืนลูกโม่: Six Shooter, Crimson Bolt [1] ตั้งแต่เลเวล 35
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	ปืนแกตลิง: Rolling Stone [1] ตั้งแต่เลเวล 14, Black Rose [1] ตั้งแต่เลเวล 35
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	ขายใน Alberta (alberta_in 176,81) และ Izlude (izlude_in 72,102) ซื้อกระสุนที่นั่นด้วย
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; ปืนไม่ต้องใช้โล่
+^0000FFTraveler's guide^000000	^0000FFไกด์การเดินทาง^000000
+I will help you get anywhere. Where are we going?	ฉันจะช่วยให้คุณไปได้ทุกที่ เราจะไปไหนกัน?
+Big cities	เมืองใหญ่
+Distant lands	ดินแดนไกล
+By airship	ด้วยเรือเหาะ
+Islands and special places	เกาะและสถานที่พิเศษ
+The New World	โลกใหม่
+^0000FFBig cities^000000	^0000FFเมืองใหญ่^000000
+Near cities, by Kafra	เมืองใกล้ ไปกับ Kafra
+The other cities, faster	เมืองอื่น เร็วกว่า
+On foot	เดินเท้า
+^0000FFNear cities, by Kafra^000000	^0000FFเมืองใกล้ ไปกับ Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra คือวิธีที่เร็วที่สุด เธอยืนอยู่ทุกประตูของ Prontera ราคาจาก Prontera:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: แห่งละ 1,200 zeny
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1,800 zeny ถูกกว่าถ้าไปเรือจาก Izlude: Edgar (izlude 182,195), 250 zeny
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude แล้ว Aldebaran รวม 2,400 zeny
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: ต่ออีกครั้งที่ Aldebaran รวม 3,600 zeny
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: ผ่าน Morroc รวม 3,000 zeny
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: ผ่าน Morroc และ Comodo รวม 4,800 zeny
+^0000FFThe other cities, faster^000000	^0000FFเมืองอื่น เร็วกว่า^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: เรือเหาะไป Juno แล้วต่อเที่ยวบินในประเทศ
+Einbech: the train from Einbroch, 200 zeny.	Einbech: รถไฟจาก Einbroch, 200 zeny
+Rachel: the international airship, then one map on foot.	Rachel: เรือเหาะระหว่างประเทศ แล้วเดินอีกหนึ่งแมพ
+Veins: on foot from Rachel.	Veins: เดินจาก Rachel
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus ใน Aldebaran (168,168) ฟรี
+Niflheim: on foot from Umbala.	Niflheim: เดินจาก Umbala
+^0000FFOn foot^000000	^0000FFเดินเท้า^000000
+^0000FFDistant lands^000000	^0000FFดินแดนไกล^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	เรือจาก Alberta แห่งละ 10,000 zeny ไม่ต้องทำเควส:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103) เฉพาะเลเวลพื้นฐาน 99 และเลเวลอาชีพ 70
+^0000FFBy airship^000000	^0000FFด้วยเรือเหาะ^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	ทุกเที่ยวบิน 1,200 zeny หรือ 1 Free Ticket for Flyship
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	ระหว่างประเทศ: Izlude, Juno, Rachel ขึ้นเรือที่ Izlude (201,54)
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	ในประเทศ: Juno, Einbroch, Lighthalzen, Hugel เลือกเที่ยวบินที่สนามบิน Juno กับ Airport Staff
+^0000FFIslands and special places^000000	^0000FFเกาะและสถานที่พิเศษ^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor ใน Izlude (201,181), 150 zeny
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal ใน Prontera (114,77) หรือ Odgnalam ใน Izlude (182,192) และ Alberta (200,151), 1,000 zeny
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: ถามทาง Grandpa Turtle ก่อน (alberta_in 23,104) แล้ว Sailor ใน Alberta (247,122), 10,000 zeny
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman ใน Hugel (209,109), 800 zeny
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper ใน Izlude (171,185) เฉพาะคู่แต่งงาน 100,000 zeny
+^0000FFThe New World^000000	^0000FFโลกใหม่^000000
+Teleporting cats of mid_camp	แมวเทเลพอร์ตใน mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage และ El Dicastes อยู่หลังรอยแยก ทางลัดตั้งแต่เลเวล 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer ใน Prontera (124,76) จะพาคุณไปสำนักงานใหญ่ Eden
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): ช่วยพ่อค้าและจ่าย 50,000 zeny
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) จะพาคุณไปต่อ
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): เลือก To the other world! แล้วคุณจะถึงค่าย mid_camp
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	ทางไกล: เควส Ash Vacuum เริ่มที่ Recruiter for the Brave ในปราสาท Prontera (prt_castle 83,67)
+^0000FFTeleporting cats of mid_camp^000000	^0000FFแมวเทเลพอร์ตใน mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide หรือ Manuk: แมว No.4 (mid_camp 207,234), 10,000 zeny
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: แมว No.3 (spl_fild02 53,242), 55,000 zeny
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: แมว No.2 (bif_fild02 293,325), 15,000 zeny ที่ประตูให้กรอกเอกสารกับ Immigration Officer (ecl_fild01 111,320)
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: แมว No.5 (man_fild02 135,49), 20,000 zeny ต้องมี Ring of the Ancient Wise King และจดหมายเชิญ
+^0000FFAdventurer's guide^000000	^0000FFไกด์นักผจญภัย^000000
+Looking for a fight and a good loot? Ask me!	มองหาการต่อสู้และของดี ๆ อยู่หรือ? ถามฉันสิ!
+Free entry	เข้าฟรี
+Paid entry	เข้าแบบเสียเงิน
+Entry after a quest	เข้าหลังทำเควส
+Where to get quests	รับเควสที่ไหน
+^0000FFFree entry^000000	^0000FFเข้าฟรี^000000
+Just come. See your coordinates with the /where command.	ไปที่นั่นได้เลย ดูพิกัดของคุณด้วยคำสั่ง /where
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: ทุ่ง Morroc, moc_fild04 219,327 และ moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): เกาะ, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 หรือ mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: หอคอย Geffen, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10 ผ่านหมู่บ้านออร์ค in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304 แล้ว glast_01
+Pyramid: moc_ruins 54,161	พีระมิด: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	สฟิงซ์: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower และ Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 และทุ่งของ Comodo กับ Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07 แล้วถ้ำ jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon ชั้น 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: ช่องที่เปิดอยู่ใน bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFเข้าแบบเสียเงิน^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; หลังทำเควสของ Guide ในหอคอย 3,000 zeny
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10,000 zeny ต้องทำเควสก่อน ดูที่ "เข้าหลังทำเควส"
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198) ฟรี
+^0000FFEntry after a quest^000000	^0000FFเข้าหลังทำเควส^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): เข้าร่วมอาสาสมัคร เริ่ม: Recruiter (prt_in 88,105) ทางเข้า: Culvert Guardian (prt_fild05 270,212)
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: เควส Turtle Island เริ่ม: Grandpa Turtle (alberta_in 23,104) แล้ว Sailor (alberta 247,122)
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: เควส Amatsu และ Feudal Lord Permit ในกระเป๋า เริ่ม: Gate Soldier (amatsu 164,174) ทางเข้า: Soldier (ama_in02 115,177)
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet ในกระเป๋า ทางเข้า: Hidden Cave (gef_fild09 296,59) เควส Eye of Hellion
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: เควส Kiel Hyre เริ่ม: Pub Master (yuno_in01 35,179) ทางเข้า: Grave (yuno_fild08 72,170)
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: สวม Grandpa Beard, Geek Glasses และ Laboratory Permit (เควส lhz_cube) ทางเข้า: Regenschirm Guard (lhz_in01 25,141)
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: เควสวิหาร Rachel เริ่ม: Nemma (ra_temple 116,174) ทางเข้า: ra_temin 28,319
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon ชั้น 2-3: 40 Pestle เลเวล 60+ (เควส Baba Yaga) เริ่ม: Csar Alexsay III (mosk_in 131,92) ทางเข้า: Baba Yaga (mosk_in 215,46)
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island และอาราม: เควส Nameless Island เริ่ม: บนเรือเหาะระหว่างประเทศ (airplane_01) เรือ: ve_fild07 125,128
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	ค่ายใกล้ Thor Volcano: เควส Thor Volcano เริ่ม: High Priest Zhed (ra_temin 277,159)
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: เควส Splendide เริ่ม: Splendide Guard (spl_in01 32,306) ร่องรอย: spl_fild01 375,109
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: สวม Ring of the Ancient Wise King เควส El Dicastes เริ่ม: Soldier (mid_campin 111,120) ทางเข้า: sec_in02 16,43
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes ผ่าน Manuk: Ring of the Ancient Wise King และจดหมายเชิญ เริ่ม: Guard Aello (mid_campin 93,114) ทางเข้า: Entrance Manager (manuk 321,182)
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: ตำนาน Dewata (Shining Cendrawasih Feather) เริ่ม: dew_fild01 57,274 ทางเข้า: Gatekeeper (dewata 235,56)
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: เควสโรงพยาบาล Malaya เริ่ม: Nurse (malaya 55,72) ทางเข้า: Hospital Door (malaya 48,76)
+^0000FFWhere to get quests^000000	^0000FFรับเควสที่ไหน^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	กลุ่ม Eden: กระดานงานตามเลเวล ดูที่ "เริ่มจากตรงไหน?", "กลุ่ม Eden"
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	ล่ามอนสเตอร์: กระดานของ Eden และ NPC ในเมือง ดูความคืบหน้าในหน้าต่างเควส Alt+U
+Boards with a description stand at the entrance to most dungeons.	ที่ทางเข้าถ้ำส่วนใหญ่มีป้ายคำอธิบาย
+^0000FFSpecial quests^000000	^0000FFเควสพิเศษ^000000
+You will not find these stories on any other server!	เรื่องราวเหล่านี้หาไม่ได้ในเซิร์ฟเวอร์อื่น!
+Services	บริการ
+Coins and tasks	เหรียญและงาน
+Hats and weapons	หมวกและอาวุธ
+Essences	แก่นพลัง
+^0000FFServices^000000	^0000FFบริการ^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173) เปลี่ยนภาษาของเกมสำหรับทั้งบัญชี
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing และ Increase AGI เลเวล 10, Magnificat, Gloria และ Assumptio เลเวล 5
+Pets fight together with their master and give bonuses.	สัตว์เลี้ยงต่อสู้ร่วมกับเจ้าของและให้โบนัส
+^0000FFCoins and tasks^000000	^0000FFเหรียญและงาน^000000
+Tasks of the Researcher	งานของนักวิจัย
+Grandpa Panas	ปู่ Panas
+The Shady Dealer	พ่อค้าน่าสงสัย
+^0000FFTasks of the Researcher^000000	^0000FFงานของนักวิจัย^000000
+Start: Researcher (geffen_in 161,38).	เริ่ม: Researcher (geffen_in 161,38)
+You need: the materials the Researcher names.	คุณต้องมี: the materials the Researcher names
+Reward: 1 Bronze Coin for each task, a new task once an hour.	รางวัล: 1 Bronze Coin ต่องาน มีงานใหม่ทุกชั่วโมง
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) แลกเหรียญ: 100 Bronze = 1 Silver, 100 Silver = 1 Gold และแลกกลับได้
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) ค้าขายด้วย Bronze Coin
+^0000FFGrandpa Panas^000000	^0000FFปู่ Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	เริ่ม: Grandpa Panas (prt_in 226,47)
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	คุณต้องมี: 1 Candy และทำเควส Lost Child กับ Rachel Sanctuary เสร็จแล้ว
+Reward: access to the Black Market.	รางวัล: เข้าใช้ Black Market ได้
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	ฟังเรื่องของชายชราแล้วหาทหาร Stepan ข้างสะพาน (gef_fild13 204,253)
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	หาหลุมศพของ Ivan (orcsdun01 74,28) แล้วกลับไปหา Stepan
+Treat little Taras to a candy (rachel 191,57).	ให้ลูกอมแก่หนูน้อย Taras (rachel 191,57)
+Talk to Danylo in the monastery (ra_temin 170,148).	คุยกับ Danylo ในอาราม (ra_temin 170,148)
+Return to Grandpa Panas.	กลับไปหาปู่ Panas
+^0000FFThe Shady Dealer^000000	^0000FFพ่อค้าน่าสงสัย^000000
+Start: Shady Dealer (prt_in 239,102).	เริ่ม: Shady Dealer (prt_in 239,102)
+You need: 1 Silver Coin.	คุณต้องมี: 1 Silver Coin
+Reward: Jewel Box.	รางวัล: Jewel Box
+^0000FFHats and weapons^000000	^0000FFหมวกและอาวุธ^000000
+The Peco Master	ปรมาจารย์ Peco
+The Bloody Branch	Bloody Branch
+The flying angel wings	ปีกนางฟ้าบินได้
+The story of capoeira	เรื่องราวของคาโปเอรา
+The weeping widow	หญิงม่ายผู้ร่ำไห้
+^0000FFThe Peco Master^000000	^0000FFปรมาจารย์ Peco^000000
+Start: Peco Master (aldebaran 177,102).	เริ่ม: Peco Master (aldebaran 177,102)
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	คุณต้องมี: 10,000 Peco Peco Feather, 1 Halo, 1 Gold และ Grand Peco Card ไว้แสดง
+Reward: Pecopeco Hairband.	รางวัล: Pecopeco Hairband
+You can hand the feathers over in parts, the master remembers how many he has taken.	ทยอยนำขนนกมาได้ ปรมาจารย์จำได้ว่ารับไปเท่าไรแล้ว
+He only looks at the Grand Peco Card, the card stays with you.	เขาแค่ดู Grand Peco Card การ์ดยังเป็นของคุณ
+The hairband will bear your name.	ที่คาดผมจะมีชื่อของคุณ
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	เริ่ม: Drunk Boy (aldebaran 112,97)
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	คุณต้องมี: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol และ 100 zeny
+Reward: Bloody Branch.	รางวัล: Bloody Branch
+^0000FFThe flying angel wings^000000	^0000FFปีกนางฟ้าบินได้^000000
+Start: Old Dreamer (prt_in 156,24).	เริ่ม: Old Dreamer (prt_in 156,24)
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	คุณต้องมี: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water
+Reward: Flying Angel, attack and running speed +3%.	รางวัล: Flying Angel ความเร็วโจมตีและวิ่ง +3%
+The old storyteller in Aldebaran (alde_alche 156,25).	นักเล่านิทานชราใน Aldebaran (alde_alche 156,25)
+The monk in Payon (payon_in03 191,4).	พระใน Payon (payon_in03 191,4)
+The son of the blacksmith in Geffen (geffen_in 101,177).	ลูกชายช่างตีเหล็กใน Geffen (geffen_in 101,177)
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	ผีช่างตีเหล็กใน Niflheim (163,101): เขาจะปฏิเสธสามครั้ง ให้ยืนยันต่อไป
+Return to the dreamer with the items.	กลับไปหาคนช่างฝันพร้อมไอเทม
+^0000FFThe story of capoeira^000000	^0000FFเรื่องราวของคาโปเอรา^000000
+Start: Master Rodrigo (umbala 67,144).	เริ่ม: Master Rodrigo (umbala 67,144)
+Reward: Kaiser Knuckle.	รางวัล: Kaiser Knuckle
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	ฟังผู้อาวุโสทั้งสามของ Umbala: (167,232), (167,102), (218,187)
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	เรียนจากสามอาจารย์ใน Comodo: การเคลื่อนไหว (190,162) ดนตรี (160,280) การโจมตี (109,288)
+Return to Rodrigo and defeat the invader in Comodo (79,344).	กลับไปหา Rodrigo และเอาชนะผู้บุกรุกใน Comodo (79,344)
+Take the reward from Rodrigo.	รับรางวัลจาก Rodrigo
+^0000FFThe weeping widow^000000	^0000FFหญิงม่ายผู้ร่ำไห้^000000
+Start: Weeping Widow (louyang 128,150).	เริ่ม: Weeping Widow (louyang 128,150)
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	คุณต้องมี: 500 Fabric, 100 Little Evil Horn, 25 Log
+Reward: Magistrate Hat [1].	รางวัล: Magistrate Hat [1]
+The archivist (lou_in01 118,126).	ผู้ดูแลหอจดหมายเหตุ (lou_in01 118,126)
+The blind monk (lou_fild01 173,247).	พระตาบอด (lou_fild01 173,247)
+The spirit of the lake gives you a thread (gon_fild01 221,224).	วิญญาณแห่งทะเลสาบจะให้ด้ายแก่คุณ (gon_fild01 221,224)
+Master Ten sews the hat (lou_dun03 150,138).	อาจารย์ Ten เย็บหมวก (lou_dun03 150,138)
+^0000FFEssences^000000	^0000FFแก่นพลัง^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	เลือกฝ่ายในสงครามนิรันดร์: ภาคีศักดิ์สิทธิ์ แฟมิเลียร์ หรือไลแคน แก่นพลังจะให้พลังแก่คุณ แต่เลือกได้ครั้งเดียว ถ้าทำวัตถุศักดิ์สิทธิ์หาย แก่นพลังยังอยู่กับคุณ
+The common beginning	จุดเริ่มต้นร่วมกัน
+The Holy Order	ภาคีศักดิ์สิทธิ์
+The Familiars	แฟมิเลียร์
+The Lycans	ไลแคน
+^0000FFThe common beginning^000000	^0000FFจุดเริ่มต้นร่วมกัน^000000
+The beginning is the same for all three:	จุดเริ่มต้นเหมือนกันทั้งสามฝ่าย:
+The library shelves (prt_in 176,66): find an old manuscript.	ชั้นหนังสือในห้องสมุด (prt_in 176,66): หาต้นฉบับโบราณ
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	อัศวินแห่งปราสาท: prt_castle (84,67), (120,67), (173,104)
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): หาเศษชิ้นส่วน 5 ชิ้นบนชั้นหนังสือด้านบนแล้วกลับไปหาเขา
+^0000FFThe Holy Order^000000	^0000FFภาคีศักดิ์สิทธิ์^000000
+Start: Holy Order Captain (prt_gld 160,77).	เริ่ม: Holy Order Captain (prt_gld 160,77)
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	คุณต้องมี: 1500 Wolf Claw และ 1500 Skel-Bone
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	รางวัล: Holy Order Relic: DEX +2, VIT +1 ดาเมจและค่าประสบการณ์ +2% ต่อสัตว์ ไร้รูปร่าง ปีศาจ และอันเดด
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	ยาม (prontera 235,42) จะให้คุณเข้าไปหา Recruiter Conrad
+Sign the contract, listen to the story and bring the trophies.	เซ็นสัญญา ฟังเรื่องราว และนำของที่ระลึกมา
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	สาบานต่อหน้าผู้อาวุโสทั้งห้า: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28)
+Return to Conrad.	กลับไปหา Conrad
+^0000FFThe Familiars^000000	^0000FFแฟมิเลียร์^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	เริ่ม: อีก 5 นาทีหา Eugene อีกครั้ง แล้ว Hermit Ryan (gonryun 46,252)
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	คุณต้องมี: 6 Cursed Water, Sakkat, Coat และ zeny เล็กน้อย
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	รางวัล: Familiar Power: STR +2, LUK +1 ดาเมจและค่าประสบการณ์ +5% ต่อสัตว์และไร้รูปร่าง
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim ตามลำดับนี้: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205)
+The butler (nif_in 31,167): Cursed Water.	พ่อบ้าน (nif_in 31,167): Cursed Water
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	ช่วยญาติของเขา: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89)
+Return to the butler, then go to Dracula (nif_in 104,180).	กลับไปหาพ่อบ้าน แล้วไปหา Dracula (nif_in 104,180)
+^0000FFThe Lycans^000000	^0000FFไลแคน^000000
+You need: 500 Meat and 10 Holy Water.	คุณต้องมี: 500 Meat และ 10 Holy Water
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	รางวัล: Lycan Fury: AGI +2, INT +1 ดาเมจและค่าประสบการณ์ +5% ต่อปีศาจและอันเดด
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132) แล้ว Lucian จ่าฝูง (mjolnir_09 140,90)
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): นำทางผ่าน prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71)
+Return to Lucian.	กลับไปหา Lucian
+^0000FFQuests with rewards^000000	^0000FFเควสที่มีรางวัล^000000
+What would you like to get? Choose the kind, then the page, then the item.	คุณอยากได้อะไร? เลือกชนิด แล้วหน้า แล้วไอเทม
+Hats	หมวก
+Masks and glasses	หน้ากากและแว่น
+Mouth	ปาก
+Armor and the rest	เกราะและอื่น ๆ
+^0000FFHats (1/10)^000000	^0000FFหมวก (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFหมวก (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFหมวก (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFหมวก (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFหมวก (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFหมวก (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFหมวก (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFหมวก (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFหมวก (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFหมวก (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	ที่ไหน: Cherokee, alberta_in (122,53)
+You need: 20 Evil Horn.	คุณต้องมี: 20 Evil Horn
+Where: Han Garam, payon_in03 (139,124).	ที่ไหน: Han Garam, payon_in03 (139,124)
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	คุณต้องมี: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk
+Where: Stylish Merchant, alberta (120,53).	ที่ไหน: Stylish Merchant, alberta (120,53)
+You need: Silk Ribbon, 50 Heroic Emblem.	คุณต้องมี: Silk Ribbon, 50 Heroic Emblem
+Where: Headgear Merchant, xmas_in (35,30).	ที่ไหน: Headgear Merchant, xmas_in (35,30)
+You need: Cap, 500 Yarn.	คุณต้องมี: Cap, 500 Yarn
+Where: NekoNeko, payon (115,131).	ที่ไหน: NekoNeko, payon (115,131)
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	คุณต้องมี: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny
+Where: Traveler, morocc (273,79).	ที่ไหน: นักเดินทาง (Traveler), morocc (273,79)
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	คุณต้องมี: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf
+Where: Hair Ornament Girl, comodo (228,159).	ที่ไหน: สาวทำเครื่องประดับผม (Hair Ornament Girl), comodo (228,159)
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	คุณต้องมี: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin
+Where: Grampa, alberta_in (28,145).	ที่ไหน: ปู่ (Grampa), alberta_in (28,145)
+You need: 10 Tiger's Footskin.	คุณต้องมี: 10 Tiger's Footskin
+You need: Circlet [1], 20 Glass Bead.	คุณต้องมี: Circlet [1], 20 Glass Bead
+Where: Kafra Corp. Rep., alberta (23,232).	ที่ไหน: ตัวแทนบริษัท Kafra (Kafra Corp. Rep.), alberta (23,232)
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	คุณต้องมี: 100 Feather, Four Leaf Clover, Pearl, Kitty Band
+Where: Vending Machine, xmas (115,297).	ที่ไหน: Vending Machine, xmas (115,297)
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	คุณต้องมี: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	คุณต้องมี: Bomb Wick, 50 Matchstick, 100 Royal Jelly
+Where: Kafra, aldeba_in (88,161).	ที่ไหน: Kafra, aldeba_in (88,161)
+You need: Kafra points: 5,000, 7,000 or 10,000.	คุณต้องมี: แต้ม Kafra: 5,000, 7,000 หรือ 10,000
+This is a lottery, the prize is random: you may get another item.	นี่คือการจับสลาก รางวัลเป็นแบบสุ่ม คุณอาจได้ไอเทมอื่น
+Where: Vagrant Cain, xmas (240,297).	ที่ไหน: Cain คนพเนจร (Vagrant Cain), xmas (240,297)
+You need: 1000 Bloody Coin.	คุณต้องมี: 1000 Bloody Coin
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	คุณต้องมี: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	คุณต้องมี: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe
+You need: Heart Hairpin, 10 Steel.	คุณต้องมี: Heart Hairpin, 10 Steel
+You need: Rosary, 500 Destroyed Armor.	คุณต้องมี: Rosary, 500 Destroyed Armor
+Where: Neris, yuno_in03 (20,18).	ที่ไหน: Neris, yuno_in03 (20,18)
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	คุณต้องมี: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	คุณต้องมี: Coronet, Emperium, 3 Gold, 40,000 zeny
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	คุณต้องมี: Golden Bell, Emperium, 3 Gold, 20,000 zeny
+Where: Ipore, geffen (67,87).	ที่ไหน: Ipore, geffen (67,87)
+You need: 300 Mushroom Spore.	คุณต้องมี: 300 Mushroom Spore
+Where: Young man, payon_in01 (56,12).	ที่ไหน: ชายหนุ่ม (Young man), payon_in01 (56,12)
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	คุณต้องมี: 600 Little Evil Horn, 40 Talon of Griffon
+Where: Trader, aldeba_in (152,166).	ที่ไหน: พ่อค้าเร่ (Trader), aldeba_in (152,166)
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	คุณต้องมี: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	คุณต้องมี: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf
+Where: Mystic Lady, payon_in01 (18,10).	ที่ไหน: หญิงลึกลับ (Mystic Lady), payon_in01 (18,10)
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	คุณต้องมี: Cursed Ruby, 200 Feather, Headset, 5,000 zeny
+Where: Irina, moscovia (211,93).	ที่ไหน: Irina, moscovia (211,93)
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	คุณต้องมี: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool
+You need: Jack be Dandy, Scarlet Dyestuff.	คุณต้องมี: Jack be Dandy, Scarlet Dyestuff
+Where: Sakjul, rachel (152,131).	ที่ไหน: Sakjul, rachel (152,131)
+You need: Beret, 100 Soft Feather, White Dyestuff.	คุณต้องมี: Beret, 100 Soft Feather, White Dyestuff
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	ที่ไหน: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119)
+You need: 1500 Siege Guild Coin.	คุณต้องมี: 1500 Siege Guild Coin
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	คุณต้องมี: Romantic Gent, 300 Feather of Birds, 500 zeny
+Where: Black Shadow, mora (114,79).	ที่ไหน: เงาดำ (Black Shadow), mora (114,79)
+You need: Empty Test Tube.	คุณต้องมี: Empty Test Tube
+Only at level 99/70.	เฉพาะเลเวล 99/70
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	คุยกับปลา Fishee ตักน้ำตัวอย่างจากแอ่งที่มันบอก (bif_fild02) แล้วกลับมา
+Where: Arjen, geffen (129,148).	ที่ไหน: Arjen, geffen (129,148)
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	คุณต้องมี: Romantic Flower, 10 Steel, 20,000 zeny
+Where: Brasilis Girl, brasilis (270,145).	ที่ไหน: เด็กสาว Brasilis (Brasilis Girl), brasilis (270,145)
+You need: Lotus.	คุณต้องมี: Lotus
+Where: Old dreamer, prt_in (156,24).	ที่ไหน: นักฝันชรา (Old dreamer), prt_in (156,24)
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	คุณต้องมี: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water
+You need: Alcohol, 500 Rotten Bandage.	คุณต้องมี: Alcohol, 500 Rotten Bandage
+Where: Traveler, comodo (273,137).	ที่ไหน: นักเดินทาง (Traveler), comodo (273,137)
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	คุณต้องมี: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus
+Where: Hat store girl, alberta (136,79).	ที่ไหน: Hat store girl, alberta (136,79)
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	คุณต้องมี: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon
+Where: Eric, geffen_in (30,71).	ที่ไหน: Eric, geffen_in (30,71)
+You need: 40 Steel, Oridecon, Alcohol, Coal.	คุณต้องมี: 40 Steel, Oridecon, Alcohol, Coal
+You need: 1200 Coral Reef.	คุณต้องมี: 1200 Coral Reef
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	คุณต้องมี: Helm [1], Angel Wing, 5 Fang of Garm
+Where: Hero of Orc, in_orcs01 (162,33).	ที่ไหน: Hero of Orc, in_orcs01 (162,33)
+You need: Orc Helm.	คุณต้องมี: Orc Helm
+Where: Zhenbolt, yuno (300,188).	ที่ไหน: Zhenbolt, yuno (300,188)
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	คุณต้องมี: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff
+Where: Merunte, comodo (237,217).	ที่ไหน: Merunte, comodo (237,217)
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	คุณต้องมี: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny
+Where: Tribal Chief Paiko, dew_in01 (15,49).	ที่ไหน: หัวหน้าเผ่า Paiko (Tribal Chief Paiko), dew_in01 (15,49)
+You need: 15 Cendrawasih Feather.	คุณต้องมี: 15 Cendrawasih Feather
+Level 60+.	เลเวล 60+
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	แอบฟังบทสนทนาข้างกระท่อม (dew_fild01 57,274) คุยกับผู้รู้ Kashyapa (dew_in01 22,48) และหัวหน้าเผ่า
+Hand over the feathers and go to Kashyapa.	มอบขนนกแล้วไปหา Kashyapa
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	จากนั้นนำ Satay ไปให้ทีละคน: นักรบ (dew_fild01 78,288) ผู้ดูแลเผ่า (dew_fild01 185,300) ยามของ Krakatau (dewata 235,56) ผู้ดูแลวัด (dewata 78,192)
+Return to the chief after each one.	หลังพบแต่ละคนให้กลับไปหาหัวหน้าเผ่า
+Where: Nine Tail, pay_dun03 (48,84).	ที่ไหน: Nine Tail, pay_dun03 (48,84)
+You need: 999 Nine Tails.	คุณต้องมี: 999 Nine Tails
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	คุณต้องมี: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf
+Where: Master T, yuno_in03 (237,103).	ที่ไหน: Master T, yuno_in03 (237,103)
+You need: Lord Kaho's Horn, 1,000,000 zeny.	คุณต้องมี: Lord Kaho's Horn, 1,000,000 zeny
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	คุณต้องมี: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	คุณต้องมี: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	คุณต้องมี: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1]
+Where: Master Ten, lou_dun03 (150,138).	ที่ไหน: Master Ten, lou_dun03 (150,138)
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	คุณต้องมี: Safety Helmet, Candle, Crystal Mirror, 25 Steel
+Where: Nan Hyang, payon_in03 (8,193).	ที่ไหน: Nan Hyang, payon_in03 (8,193)
+You need: Apple of Archer, Book [3].	คุณต้องมี: Apple of Archer, Book [3]
+Where: Margaret Mary, lhz_in02 (91,38).	ที่ไหน: Margaret Mary, lhz_in02 (91,38)
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	คุณต้องมี: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny
+Where: Du Lian, ecl_in04 (226,231).	ที่ไหน: Du Lian, ecl_in04 (226,231)
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	คุณต้องมี: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn
+Start with the Eclage guard (ecl_fild01 94,322).	เริ่มที่ยามของ Eclage (ecl_fild01 94,322)
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	จากนั้น Yube (eclage 191,200): Yube แลก Dustball เป็นเทียน
+Glaces (283,275): the candles.	Glaces (283,275): เทียน
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	ถามอายุของ Shul (265,166), Tato (137,169) และ Moreng (266,216)
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	ชายชรา (ecl_in01 60,71) นักเดินทาง (ecl_fild01 97,315) คนขายกระเป๋า (ecl_in01 70,88) Moreng อีกครั้ง และ Glaces
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	บ้านของ Yube (ทางเข้า eclage 292,265): Yube, บุรุษไปรษณีย์ (ecl_in01 44,53), Oliver (ลูกโอ๊ก), Du Lian
+Where: Orc Warrior, in_orcs01 (31,93).	ที่ไหน: Orc Warrior, in_orcs01 (31,93)
+You need: any number of Orcish Voucher.	คุณต้องมี: Orcish Voucher กี่ชิ้นก็ได้
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	คุณต้องมี: 150 Fabric, 100 Resin, Cobaltblue Dyestuff
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	คุณต้องมี: Santa Hat, 100 Oil Paper, 100 Slick Paper
+Where: Peco Master, aldebaran (177,102).	ที่ไหน: ปรมาจารย์ Peco (Peco Master), aldebaran (177,102)
+You need: Halo, Gold.	คุณต้องมี: Halo, Gold
+Where: Salty, prt_fild10 (318,191).	ที่ไหน: Salty, prt_fild10 (318,191)
+You need: Help Me Shorty.	คุณต้องมี: Help Me Shorty
+Where: Teacher, prt_in (38,108).	ที่ไหน: ครู (Teacher), prt_in (38,108)
+You need: Illusion Flower, Hinalle, Aloe, Ment.	คุณต้องมี: Illusion Flower, Hinalle, Aloe, Ment
+Where: Granny, payon_in01 (99,72).	ที่ไหน: คุณยาย (Granny), payon_in01 (99,72)
+You need: 4 Skirt of Virgin.	คุณต้องมี: 4 Skirt of Virgin
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	คุณต้องมี: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	คุณต้องมี: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf
+Where: Rich Girl, lighthalzen (182,89).	ที่ไหน: ลูกสาวเศรษฐี (Rich Girl), lighthalzen (182,89)
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	คุณต้องมี: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny
+Where: Netpia, prontera (165,232).	ที่ไหน: Netpia, prontera (165,232)
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	คุณต้องมี: Big Ribbon, Ribbon [1], Silk Ribbon
+Where: Strange Guy, lighthalzen (143,68).	ที่ไหน: ชายประหลาด (Strange Guy), lighthalzen (143,68)
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	คุณต้องมี: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny
+You need: 120 Trunk, 10,000 zeny.	คุณต้องมี: 120 Trunk, 10,000 zeny
+Where: Pretty Lindsay, xmas (183,267).	ที่ไหน: Lindsay คนสวย (Pretty Lindsay), xmas (183,267)
+You need: Raccoon Hat, Smokie Leaf.	คุณต้องมี: Raccoon Hat, Smokie Leaf
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	คุณต้องมี: 600 Raccoon Leaf, Claw of Desert Wolf
+You need: Straw Hat, 50 Cactus Needle, Guitar.	คุณต้องมี: Straw Hat, 50 Cactus Needle, Guitar
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	คุณต้องมี: 850 Poison Spore, 300 Burnt Tree, Tongue
+Where: William, moc_ruins (113,181).	ที่ไหน: William, moc_ruins (113,181)
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	คุณต้องมี: 50 Trunk, Black Dyestuff, 91,100 zeny
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	คุณต้องมี: Sakkat, 300 Tough Vines, 300 Piece of Bamboo
+You need: 1500 Worn-out Prison Uniform.	คุณต้องมี: 1500 Worn-out Prison Uniform
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	คุณต้องมี: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather
+Where: Fuzzy Fuzz, xmas (175,156).	ที่ไหน: Fuzzy Fuzz, xmas (175,156)
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	คุณต้องมี: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin
+Where: Ses, geffen (83,189).	ที่ไหน: Ses, geffen (83,189)
+You need: Mr. Smile, Scarlet Dyestuff.	คุณต้องมี: Mr. Smile, Scarlet Dyestuff
+Where: Ghenirhemin, hugel (147,130).	ที่ไหน: Ghenirhemin, hugel (147,130)
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	คุณต้องมี: การ์ดอย่างละหนึ่งใบ: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny
+First listen to the story and agree.	ฟังเรื่องราวก่อนแล้วตอบตกลง
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	มอบทุกอย่างแล้วกลับมาเรื่อย ๆ โอกาส 1 ใน 10 ต้องสำเร็จสองครั้ง
+Where: Mater, einbech (70,222).	ที่ไหน: Mater, einbech (70,222)
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	คุณต้องมี: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny
+You need: Nutshell, 500 Wing of Dragonfly.	คุณต้องมี: Nutshell, 500 Wing of Dragonfly
+You need: Stellar, 400 Ectoplasm.	คุณต้องมี: Stellar, 400 Ectoplasm
+Where: Zealotus, gl_prison1 (137,138).	ที่ไหน: Zealotus, gl_prison1 (137,138)
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	คุณต้องมี: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll
+^0000FFMasks and glasses (1/2)^000000	^0000FFหน้ากากและแว่น (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFหน้ากากและแว่น (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	ที่ไหน: หนุ่มกล้ามโต (Muscle Man), alde_alche (88,180)
+You need: 3000 Clock Hand, Mr. Scream.	คุณต้องมี: 3000 Clock Hand, Mr. Scream
+Where: Old Blacksmith, yuno (241,52).	ที่ไหน: Old Blacksmith, yuno (241,52)
+You need: Angel Wing, Elven Ears, 20,000 zeny.	คุณต้องมี: Angel Wing, Elven Ears, 20,000 zeny
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	คุณต้องมี: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny
+Where: Alchemist, moc_ruins (118,176).	ที่ไหน: Alchemist, moc_ruins (118,176)
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	คุณต้องมี: Geek Glasses, 100 Steel, 50,000 zeny
+You need: 100 Alice's Apron.	คุณต้องมี: 100 Alice's Apron
+Where: ? (a nameless NPC), rachel (91,273).	ที่ไหน: ? (NPC ไร้ชื่อ), rachel (91,273)
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	คุณต้องมี: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny
+You need: Evil Wing, Elven Ears, 20,000 zeny.	คุณต้องมี: Evil Wing, Elven Ears, 20,000 zeny
+Where: Smile Assistance, alberta (113,53).	ที่ไหน: ผู้ช่วยรอยยิ้ม (Smile Assistance), alberta (113,53)
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	คุณต้องมี: 10 Clover, 10 Jellopy, 10 Fluff
+You need: 20 Iron, Singing Plant, 5,000 zeny.	คุณต้องมี: 20 Iron, Singing Plant, 5,000 zeny
+You need: Opera Masque, 50 Horrendous Hair.	คุณต้องมี: Opera Masque, 50 Horrendous Hair
+Where: Blacksmith, geffen_in (144,166).	ที่ไหน: ช่างตีเหล็ก (Blacksmith), geffen_in (144,166)
+You need: 50 Steel, 2,000 zeny.	คุณต้องมี: 50 Steel, 2,000 zeny
+^0000FFMouth^000000	^0000FFปาก^000000
+Where: Boy, lighthalzen (360,313).	ที่ไหน: เด็กชาย (Boy), lighthalzen (360,313)
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	คุณต้องมี: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier
+Where: Kasis, yuno (222,116).	ที่ไหน: Kasis, yuno (222,116)
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	คุณต้องมี: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake
+Where: Dracula, nif_in (104,180).	ที่ไหน: Dracula, nif_in (104,180)
+You need: 6 Cursed Water, Sakkat, Coat.	คุณต้องมี: 6 Cursed Water, Sakkat, Coat
+This is the Familiars quest, all the steps are in Special quests, Essences.	นี่คือเควสของแฟมิเลียร์ ทุกขั้นตอนอยู่ใน "เควสพิเศษ", "แก่นพลัง"
+Where: Recruiter Conrad, prt_in (116,20).	ที่ไหน: เจ้าหน้าที่รับสมัคร Conrad (Recruiter Conrad), prt_in (116,20)
+You need: any number of Wolf Claw, any number of Skel-Bone.	คุณต้องมี: Wolf Claw กี่ชิ้นก็ได้, Skel-Bone กี่ชิ้นก็ได้
+Where: Pack Leader, mjolnir_09 (140,90).	ที่ไหน: Pack Leader, mjolnir_09 (140,90)
+You need: 500 Meat, 10 Holy Water.	คุณต้องมี: 500 Meat, 10 Holy Water
+This is the Lycans quest, all the steps are in Special quests, Essences.	นี่คือเควสของไลแคน ทุกขั้นตอนอยู่ใน "เควสพิเศษ", "แก่นพลัง"
+Where: Boy, payon_in02 (25,71).	ที่ไหน: เด็กชาย (Boy), payon_in02 (25,71)
+You need: 5 Ora Ora.	คุณต้องมี: 5 Ora Ora
+^0000FFWeapons^000000	^0000FFอาวุธ^000000
+Daggers	มีดสั้น
+Swords	ดาบ
+Spears	หอก
+Axes	ขวาน
+Maces and staves	กระบองและไม้เท้า
+Bows	ธนู
+Knuckles	สนับมือ
+Instruments, whips and books	เครื่องดนตรี แส้ และหนังสือ
+Guns	ปืน
+Shurikens and the rest	shuriken และอื่น ๆ
+^0000FFDaggers (1/3)^000000	^0000FFมีดสั้น (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFมีดสั้น (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFมีดสั้น (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	ที่ไหน: Cougar Gai, que_ng (30,65)
+You need: 5 Cyfar, 1 Phracon.	คุณต้องมี: 5 Cyfar, 1 Phracon
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	รางวัลเมื่อเป็น Ninja ขั้นตอนอยู่ใน "เริ่มจากตรงไหน?", "เลือกอาชีพ"
+Where: Craftsman Kaibara, que_ng (72,34).	ที่ไหน: Craftsman Kaibara, que_ng (72,34)
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	คุณต้องมี: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny
+Where: Waltboughst, niflheim (331,72).	ที่ไหน: Waltboughst, niflheim (331,72)
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Muscovite, Agate, Citrine
+Level 80+.	เลเวล 80+
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	คุยกับ NPC แล้วคุยกับ Bill Thayer (aldebaran 178,239)
+Return and type exactly: All the successful men in the history tried their best!	กลับมาแล้วพิมพ์ให้ตรงทุกตัว: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	มอบไอเทมแล้วไปหา Bill Thayer อีกครั้ง เขาจะบอกว่าต้องใช้หินอะไร
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	เป่ายิ้งฉุบชนะ 2 ใน 3 ครั้ง (ถ้าแพ้ เสียหิน 30 ก้อน)
+You get one of the two: Byeollungum or Combat Knife.	คุณจะได้หนึ่งในสองอย่าง: Byeollungum หรือ Combat Knife
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Pyroxene, Turquoise, Phlogopite
+You get one of the two: Exorciser or Grand Cross.	คุณจะได้หนึ่งในสองอย่าง: Exorciser หรือ Grand Cross
+Where: Rogue Guildsman, in_rogue (363,122).	ที่ไหน: สมาชิก Rogue Guild (Rogue Guildsman), in_rogue (363,122)
+You need: the Rogue profession quest.	คุณต้องมี: เควสอาชีพ Rogue
+Given together with the profession if your job level is 40-49.	ได้พร้อมอาชีพถ้าเลเวลอาชีพของคุณคือ 40-49
+Given together with the profession if you come at job level 50.	ได้พร้อมอาชีพถ้าคุณมาตอนเลเวลอาชีพ 50
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	คุณต้องมี: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny
+Where: Mysterious Man, pay_fild08 (218,283).	ที่ไหน: ชายลึกลับ (Mysterious Man), pay_fild08 (218,283)
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	คุณต้องมี: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium
+Where: Young Man, morocc (248,159).	ที่ไหน: ชายหนุ่ม (Young Man), morocc (248,159)
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	คุณต้องมี: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	คุณต้องมี: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny
+You need: 30 Steel, Old Hilt, 20,000 zeny.	คุณต้องมี: 30 Steel, Old Hilt, 20,000 zeny
+Where: a knife on the ground, gon_fild01 (245,257).	ที่ไหน: มีดบนพื้น, gon_fild01 (245,257)
+You need: nothing.	คุณต้องมี: ไม่ต้องใช้อะไร
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	คุยกับ Han Ran Jiao (gonryun 237,226) แล้วเก็บมีดที่ช่องนี้
+You can keep the knife or give it back and get potions.	คุณเก็บมีดไว้ก็ได้ หรือคืนแล้วรับยา
+Where: Digotz, lhz_in02 (201,210).	ที่ไหน: Digotz, lhz_in02 (201,210)
+Level 50+.	เลเวล 50+
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	คุยกับ Digotz และ Maku (lighthalzen 337,232) เดินไปมาระหว่างสองคนจนพวกเขาส่งคุณไป Juno
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	ที่นั่นมีนักเรียน (yuno_in04 107,14 and 96,106) และหนังสือ (yuno_in04 168,117) ที่มี Friend's Diary
+Take the diary to Maku and return to Digotz.	นำไดอารี่ไปให้ Maku แล้วกลับไปหา Digotz
+Where: Hibilaithan, umbala (163,257).	ที่ไหน: Hibilaithan, umbala (163,257)
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Muscovite
+Level 70+.	เลเวล 70+
+The NPC thinks of a monster.	NPC จะนึกถึงมอนสเตอร์ตัวหนึ่ง
+If you guess it, you get the weapon.	ถ้าทายถูก คุณจะได้อาวุธ
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	ถ้าไม่ถูก เสียหิน 10 ก้อน ลองใหม่ ต้องทำเควสภาษา Umbala (หัวหน้าเผ่า, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds)
+Where: Suspicious Guy, geffen (146,148).	ที่ไหน: ชายน่าสงสัย (Suspicious Guy), geffen (146,148)
+You need: 9,400 zeny.	คุณต้องมี: 9,400 zeny
+The NPC simply sells it.	NPC ขายให้เลย
+Where: Thief Trainer, moc_ruins (66,164).	ที่ไหน: Thief Trainer, moc_ruins (66,164)
+You need: 10 Feather of Birds.	คุณต้องมี: 10 Feather of Birds
+A lesson for Thieves: listen to the trainer and do the tasks.	บทเรียนสำหรับ Thief: ฟังครูฝึกและทำงานที่ได้รับ
+Where: Master Weapon Craftsman, que_ng (23,70).	ที่ไหน: Master Weapon Craftsman, que_ng (23,70)
+You need: Hakujin [1], Opal.	คุณต้องมี: Hakujin [1], Opal
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	คุณต้องมี: 30 Steel, 10 Aquamarine, 48,000 zeny
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Biotite
+^0000FFSwords (1/2)^000000	^0000FFดาบ (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFดาบ (2/2)^000000
+Where: Tabezthan, um_in (156,77).	ที่ไหน: Tabezthan, um_in (156,77)
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Phlogopite
+Where: Sir Gray, prt_in (87,92).	ที่ไหน: ท่าน Gray (Sir Gray), prt_in (87,92)
+You need: Steel.	คุณต้องมี: Steel
+Where: Hein, niflheim (187,280).	ที่ไหน: Hein, niflheim (187,280)
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Citrine, Pyroxene, Phlogopite
+Return and type exactly: to forge a good weapon.	กลับมาแล้วพิมพ์ให้ตรงทุกตัว: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	คุณจะได้หนึ่งในสองอย่าง: Dragon Slayer หรือ Schweizersabel
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Turquoise, Biotite, Rose Quartz
+You get one of the two: Edge or Excalibur.	คุณจะได้หนึ่งในสองอย่าง: Edge หรือ Excalibur
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	คุณต้องมี: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet
+You need: many items at every step.	คุณต้องมี: ไอเทมจำนวนมากในแต่ละขั้น
+The long quest of the Doomed Swords.	เควสยาวเรื่องดาบแห่งวันสิ้นโลก
+Level 26+, job level 21+.	เลเวล 26+ เลเวลอาชีพ 21+
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	ขั้นที่ 1, Comodo: นักท่องเที่ยว (comodo 206,310), หัวหน้าเผ่า (cmd_in02 32,140), นักท่องเที่ยวอีกครั้ง, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris อีกครั้ง
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	ขั้นที่ 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone แล้ว Cobweb
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	ขั้นที่ 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail แล้ว 2 Brigan, Phracon
+The hut (mjolnir_02 170,193).	กระท่อม (mjolnir_02 170,193)
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	ขั้นที่ 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	ชายชรา (payon 248,159): 20 Yellow Potion แล้ว Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	ขั้นที่ 5: ชายหนุ่ม: พอดี 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	รางวัลสุ่ม: Grimtooth 50%, Mysteltainn 30%, Executioner 20%
+Where: Blacksmith, geffen_in (71,112).	ที่ไหน: ช่างตีเหล็ก (Blacksmith), geffen_in (71,112)
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	คุณต้องมี: Green Potion, Yggdrasil Seed, สูงสุด 3 Aloe, สูงสุด 10 Witched Starsand, สูงสุด 5 Burning Heart, สูงสุด 5 Ice Cubic, บางครั้ง Witherless Rose; ตอนท้าย Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal
+Level 51+.	เลเวล 51+
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: หัวหน้า (gon_in 17,93), เจ้าของร้านหญิง (152,35), แขกที่เมาค้าง (165,16, Green Potion), หัวหน้าอีกครั้ง
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	หาร่องรอยใน gon_dun01, gon_dun02 และ gon_dun03 แล้วหาศพ (gon_dun03 62,222)
+Return to the chief, from there to the stranger (gonryun 100,241).	กลับไปหาหัวหน้า จากนั้นไปหาคนต่างถิ่น (gonryun 100,241)
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	ช่างตีเหล็กใน Geffen, หญิงสาว (geffen_in 106,106), ชายหนุ่ม (prontera 275,86), หญิงสาว (yuno 208,164), ประตู (yuno_in01 104,94) และหมอ (yuno_in01 99,101) ผู้ทำ Aloevera
+Take it to the girl in Geffen and return to the blacksmith with the materials.	นำไปให้หญิงสาวใน Geffen แล้วกลับไปหาช่างตีเหล็กพร้อมวัตถุดิบ
+Where: Bazo, umbala (117,285).	ที่ไหน: Bazo, umbala (117,285)
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Citrine
+If you do not, minus 10 stones, try again.	ถ้าไม่ถูก เสียหิน 10 ก้อน ลองใหม่
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	คุณต้องมี: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium
+You need: 100 Heroic Emblem.	คุณต้องมี: 100 Heroic Emblem
+Where: Sushi Master, ama_in01 (162,17).	ที่ไหน: Sushi Master, ama_in01 (162,17)
+You need: 100 Heart of Mermaid.	คุณต้องมี: 100 Heart of Mermaid
+Where: Shurank, izlude_in (82,163).	ที่ไหน: Shurank, izlude_in (82,163)
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	การฝึก Swordman: Bash 10 แล้ว Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	ระหว่างทางคุณจะนำข้อความไปให้อัศวิน Dequ'ee (geffen 154,143)
+You get the sword at the end.	คุณจะได้ดาบในตอนท้าย
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Peridot
+Where: the treasure chest, moc_fild18 (108,116).	ที่ไหน: หีบสมบัติ, moc_fild18 (108,116)
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	คุณต้องมี: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento
+The quest of the treasure of the Nameless Island.	เควสสมบัติของ Nameless Island
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	ชายมอมแมม (morocc 143,63), แก๊ง Z (morocc 102,298), หีบ (moc_fild18 108,116), แก๊ง Z อีกครั้ง, ชายที่ซ่อนตัว (comodo 339,224)
+Come to the chest in a group of 2 or more and type OpenSesame.	ไปที่หีบในปาร์ตี้ 2 คนขึ้นไปแล้วพิมพ์ OpenSesame
+If it does not open, type UnlockTreasure.	ถ้าไม่เปิด ให้พิมพ์ UnlockTreasure
+^0000FFSpears^000000	^0000FFหอก^000000
+Where: Kayron, niflheim (240,193).	ที่ไหน: Kayron, niflheim (240,193)
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Phlogopite, Pyroxene, Rose Quartz
+Return and type exactly: You are helpless.	กลับมาแล้วพิมพ์ให้ตรงทุกตัว: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	คุณจะได้หนึ่งในสองอย่าง: Longinus's Spear หรือ Brionac
+Where: Reyghema, niflheim (99,268).	ที่ไหน: Reyghema, niflheim (99,268)
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Biotite, Agate, Citrine
+Return and type exactly: That means that you never regret anything!	กลับมาแล้วพิมพ์ให้ตรงทุกตัว: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	คุณจะได้หนึ่งในสองอย่าง: Tjungkuletti หรือ Brocca
+^0000FFAxes^000000	^0000FFขวาน^000000
+Where: Guarnien, alberta_in (70,51).	ที่ไหน: Guarnien, alberta_in (70,51)
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	การฝึก Merchant: Enlarge Weight Limit 4 และ Item Appraisal
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Peridot, Turquoise, Agate
+You get one of the two: Great Axe or Guillotine.	คุณจะได้หนึ่งในสองอย่าง: Great Axe หรือ Guillotine
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	คุณต้องมี: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Rose Quartz
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Pyroxene
+Where: Gomer, yuno (179,174).	ที่ไหน: Gomer, yuno (179,174)
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	คุณต้องมี: 200 Steel, 30 Flexible Tube, 1 Brocca
+For Blacksmiths and Whitesmiths.	สำหรับ Blacksmith และ Whitesmith
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	นำทุกอย่างมาแล้วเลือกตัวเลือกสุดท้าย คุณจะได้คืน 150 Steel และได้ Pile Bunker พร้อมกับขวาน
+^0000FFMaces and staves^000000	^0000FFกระบองและไม้เท้า^000000
+Where: Priest Praupin, prt_church (179,15).	ที่ไหน: Priest Praupin, prt_church (179,15)
+You need: Receipt.	คุณต้องมี: Receipt
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	การฝึก Acolyte: รับใบเสร็จจาก Sister Aste (prt_monk 230,106) เธอจะให้ตอนจบบทเรียน
+Give it to Praupin and choose Clubs.	มอบให้ Praupin แล้วเลือก Clubs
+You need: 2000 Bloody Coin.	คุณต้องมี: 2000 Bloody Coin
+You need: 50 Steel, 30 Flexible Tube, Brocca.	คุณต้องมี: 50 Steel, 30 Flexible Tube, Brocca
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Agate
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	คุณต้องมี: ก่อนอื่น 10 Gold, 50 Steel, 10 Emperium; แล้วหิน 30 ก้อน: Turquoise
+Give it to Praupin and choose Maces.	มอบให้ Praupin แล้วเลือก Maces
+Where: New Mage Manager, geffen (67,180).	ที่ไหน: New Mage Manager, geffen (67,180)
+You need: 10 Chrysalis.	คุณต้องมี: 10 Chrysalis
+The Mage training: listen to the lessons and bring 10 Chrysalis.	การฝึก Mage: ฟังบทเรียนและนำ 10 Chrysalis มา
+You get the staff after the last lesson.	คุณจะได้ไม้เท้าหลังบทเรียนสุดท้าย
+^0000FFBows^000000	^0000FFธนู^000000
+Where: Archer Guildsman, payon_in02 (64,71).	ที่ไหน: สมาชิก Archer Guild (Archer Guildsman), payon_in02 (64,71)
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	คุณต้องมี: Fine-grained Trunk กี่ชิ้นก็ได้, Solid Trunk กี่ชิ้นก็ได้, Barren Trunk กี่ชิ้นก็ได้, Trunk กี่ชิ้นก็ได้
+Where: Hunter Guildsman, hu_in01 (386,373).	ที่ไหน: สมาชิก Hunter Guild (Hunter Guildsman), hu_in01 (386,373)
+You need: the Hunter profession quest.	คุณต้องมี: เควสอาชีพ Hunter
+Where: Raiden Karus, pay_arche (103,165).	ที่ไหน: Raiden Karus, pay_arche (103,165)
+You need: 10 Tentacle, 1 Crystal Blue.	คุณต้องมี: 10 Tentacle, 1 Crystal Blue
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	การฝึก Archer เลเวลอาชีพ 5-39: Owl's Eye 3 แล้ว Vulture's Eye และ Double Strafe
+The materials drop in the Byalan dungeon.	วัตถุดิบดรอปในถ้ำ Byalan
+You need: Necklace of Wisdom.	คุณต้องมี: Necklace of Wisdom
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	คุณต้องมี: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, แล้วหินอย่างละ 30 ก้อน: Muscovite, Rose Quartz, Peridot
+You get one of the two: Berserk or Rudra Bow.	คุณจะได้หนึ่งในสองอย่าง: Berserk หรือ Rudra Bow
+^0000FFKnuckles^000000	^0000FFสนับมือ^000000
+Where: Master Rodrigo, umbala (67,144).	ที่ไหน: อาจารย์ Rodrigo (Master Rodrigo), umbala (67,144)
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	นี่คือ "เรื่องราวของคาโปเอรา" ทุกขั้นตอนอยู่ใน "เควสพิเศษ", "หมวกและอาวุธ"
+Where: Sensei Moohae, monk_in (99,58).	ที่ไหน: อาจารย์ Moohae (Sensei Moohae), monk_in (99,58)
+You need: the Monk profession quest.	คุณต้องมี: เควสอาชีพ Monk
+^0000FFInstruments, whips and books^000000	^0000FFเครื่องดนตรี แส้ และหนังสือ^000000
+Where: High Bishop, prt_church (16,41).	ที่ไหน: High Bishop, prt_church (16,41)
+You need: the Priest profession quest.	คุณต้องมี: เควสอาชีพ Priest
+Where: History Professor, yuno_in03 (62,176).	ที่ไหน: History Professor, yuno_in03 (62,176)
+You need: the Sage profession quest.	คุณต้องมี: เควสอาชีพ Sage
+Given during the exam by the history professor.	ศาสตราจารย์ประวัติศาสตร์ให้ระหว่างสอบ
+Where: Biology Professor, yuno_in03 (32,102).	ที่ไหน: Biology Professor, yuno_in03 (32,102)
+Given during the exam by the biology professor.	ศาสตราจารย์ชีววิทยาให้ระหว่างสอบ
+Where: Physics Professor, yuno_in03 (244,31).	ที่ไหน: Physics Professor, yuno_in03 (244,31)
+Given during the exam by the physics professor.	ศาสตราจารย์ฟิสิกส์ให้ระหว่างสอบ
+Where: Bijou, job_duncer (95,93).	ที่ไหน: Bijou, job_duncer (95,93)
+You need: the Dancer profession quest.	คุณต้องมี: เควสอาชีพ Dancer
+Where: Calla, ein_in01 (31,138).	ที่ไหน: Calla, ein_in01 (31,138)
+You need: Flower.	คุณต้องมี: Flower
+^0000FFGuns (1/2)^000000	^0000FFปืน (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFปืน (2/2)^000000
+Where: Lab Director, que_ng (149,178).	ที่ไหน: Lab Director, que_ng (149,178)
+You need: 100,000 zeny.	คุณต้องมี: 100,000 zeny
+Where: F. Harrison, lighthalzen (205,284).	ที่ไหน: F. Harrison, lighthalzen (205,284)
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	คุณต้องมี: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1]
+You need: Butcher in the bag.	คุณต้องมี: Butcher ในกระเป๋า
+Gunslinger, level 68+.	Gunslinger เลเวล 68+
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	แสดง Butcher ให้ดู: NPC จะทำมันพังและให้ Crimson Bolt แทน
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	ถ้าอยากได้ Butcher คืน ให้นำกระสุนชนิดเดียวกัน 30 ลูกไปให้ Lab Director (que_ng 149,178) แล้วไปหา Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal และ Crimson Bolt กระบอกนั้น
+Where: Vanessa, que_ng (185,180).	ที่ไหน: Vanessa, que_ng (185,180)
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	คุณต้องมี: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny
+You need: Finger [1], 5 Oridecon.	คุณต้องมี: Finger [1], 5 Oridecon
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	คุณต้องมี: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny
+Gunslinger, level 55+.	Gunslinger เลเวล 55+
+Ask about the Drifter, bring everything and come once more.	ถามเรื่อง Drifter นำทุกอย่างมา แล้วมาอีกครั้ง
+Where: Garrison, que_ng (182,85).	ที่ไหน: Garrison, que_ng (182,85)
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	คุณต้องมี: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny
+You need: Garrison [1].	คุณต้องมี: Garrison [1]
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	คุณต้องมี: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1]
+Where: Ingrid, que_ng (187,163).	ที่ไหน: Ingrid, que_ng (187,163)
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	คุณต้องมี: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny
+^0000FFShurikens and the rest^000000	^0000FFshuriken และอื่น ๆ^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	คุณต้องมี: Spirit of Kamaitachi [2], 100 Broken Shuriken
+Where: Tetsu, que_ng (22,62).	ที่ไหน: Tetsu, que_ng (22,62)
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	คุณต้องมี: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	คุณต้องมี: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	คุณต้องมี: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	คุณต้องมี: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny
+Where: Gatti, dew_fild01 (127,240).	ที่ไหน: Gatti, dew_fild01 (127,240)
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	คุณต้องมี: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	คุณต้องมี: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt
+You need: Keris [1], 100,000 zeny.	คุณต้องมี: Keris [1], 100,000 zeny
+You need: Murasame [2], Garnet.	คุณต้องมี: Murasame [2], Garnet
+^0000FFArmor and the rest^000000	^0000FFเกราะและอื่น ๆ^000000
+Body armor	ชุดเกราะ
+Shields	โล่
+Garments	ผ้าคลุม
+Footwear	รองเท้า
+Accessories	เครื่องประดับ
+^0000FFBody armor^000000	^0000FFชุดเกราะ^000000
+Where: Master Tailor, mora (105,176).	ที่ไหน: ปรมาจารย์ช่างตัดเสื้อ (Master Tailor), mora (105,176)
+You need: Mora Coin.	คุณต้องมี: Mora Coin
+Where: Master Armor Craftsman, que_ng (21,72).	ที่ไหน: Master Armor Craftsman, que_ng (21,72)
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	คุณต้องมี: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	ส่วนต่อไปของการฝึก Mage: งานของกิลด์ Thief (Eirhan ในพีระมิด Morroc)
+You also get 3,000 zeny.	คุณจะได้ 3,000 zeny ด้วย
+You need: Special Ninja Suit [1], 10 Dark Piece.	คุณต้องมี: Special Ninja Suit [1], 10 Dark Piece
+Where: Tutorial Instructor, moc_para01 (34,178).	ที่ไหน: ผู้สอนแนะนำการเล่น (Tutorial Instructor), moc_para01 (34,178)
+You need: 10 Jellopy.	คุณต้องมี: 10 Jellopy
+You need: Universal Catalog (200 zeny), 10 Jellopy.	คุณต้องมี: Universal Catalog (200 zeny), 10 Jellopy
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	บทเรียนแรกในสำนักงานใหญ่ Eden ดูที่ "เริ่มจากตรงไหน?", "กลุ่ม Eden"
+^0000FFShields^000000	^0000FFโล่^000000
+Where: Boshuu, que_ng (28,50).	ที่ไหน: Boshuu, que_ng (28,50)
+You need: Guard [1], Arm Guard, 10,000 zeny.	คุณต้องมี: Guard [1], Arm Guard, 10,000 zeny
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	คุณต้องมี: Fox Wrist Guard [1], 100 Crystal Fragment
+Where: Basshu, que_ng (28,45).	ที่ไหน: Basshu, que_ng (28,45)
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	คุณต้องมี: Mirror Shield, Arm Guard, 20,000 zeny
+Where: Toshu, que_ng (27,18).	ที่ไหน: Toshu, que_ng (27,18)
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	คุณต้องมี: Improved Arm Guard แบบไม่มีช่องการ์ด, Buckler [1], 40,000 zeny
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	สำหรับ Ninja โอกาส 3 ใน 5 ถ้าพลาดจะเสียวัตถุดิบ
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	พี่น้องของเขา Basshu (que_ng 28,45) ทำโล่แบบไม่มีช่องการ์ด: Arm Guard, Mirror Shield, 20,000 zeny
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	คุณต้องมี: Fox Wrist Guard [1], 10 Blood Of Wolf
+^0000FFGarments^000000	^0000FFผ้าคลุม^000000
+Where: Fallen Angel, mal_in01 (15,16).	ที่ไหน: เทวดาตกสวรรค์ (Fallen Angel), mal_in01 (15,16)
+You need: 1,000,000 zeny.	คุณต้องมี: 1,000,000 zeny
+Where: Inspector Doha, mid_campin (168,170).	ที่ไหน: Inspector Doha, mid_campin (168,170)
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	คุณต้องมี: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone
+Where: Merry Badger, moc_para01 (13,22).	ที่ไหน: Merry Badger, moc_para01 (13,22)
+You need: any number of Eden Merit Badge.	คุณต้องมี: Eden Merit Badge กี่ชิ้นก็ได้
+Where: Dark Luhir, moc_para01 (179,27).	ที่ไหน: Dark Luhir, moc_para01 (179,27)
+You need: 930 zeny.	คุณต้องมี: 930 zeny
+Where: Strife, prontera (216,70).	ที่ไหน: Strife, prontera (216,70)
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	คุยกับ NPC นี้ตอนยังเป็น Novice แล้วบอกว่าอยากแข็งแกร่งขึ้น
+Take a profession and return.	รับอาชีพแล้วกลับมา
+The first lesson of the Swordman training: learn Bash 10 and return.	บทเรียนแรกของการฝึก Swordman: เรียน Bash 10 แล้วกลับมา
+^0000FFFootwear^000000	^0000FFรองเท้า^000000
+Where: The Blacksmith, moscovia (178,127).	ที่ไหน: ช่างตีเหล็ก (The Blacksmith), moscovia (178,127)
+You need: 25 Steel.	คุณต้องมี: 25 Steel
+Where: Chief, gon_in (17,93).	ที่ไหน: หัวหน้าหมู่บ้าน (Chief), gon_in (17,93)
+You need: Haedonggum [1].	คุณต้องมี: Haedonggum [1]
+Where: Hugin's Butler, glast_01 (210,273).	ที่ไหน: พ่อบ้านของ Hugin (Hugin's Butler), glast_01 (210,273)
+You need: Temporal Crystal.	คุณต้องมี: Temporal Crystal
+^0000FFAccessories (1/3)^000000	^0000FFเครื่องประดับ (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFเครื่องประดับ (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFเครื่องประดับ (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	ที่ไหน: เสนาบดี Ahat (Minister Ahat), dic_in01 (300,280)
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	คุณต้องมี: 3 Proof Of Sapha's Honor, Hard Bloodstain, Frozen Piece Of Skin และ Cursed Magical Stone อย่างละ 10 ชิ้น
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), แมว BK (dic_fild01 231,174), รอยแยก, Shay อีกครั้ง
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	รวบรวม 3 Proof มอบให้ Adventurer Clerk (dic_in01 42,264) แล้วขึ้นไปหารัฐมนตรี
+Do the task of his assistant (dic_in01 294,276) and return.	ทำงานของผู้ช่วยเขา (dic_in01 294,276) แล้วกลับมา
+Where: Frede, dic_in01 (165,104).	ที่ไหน: Frede, dic_in01 (165,104)
+You need: 30 Small Bradium.	คุณต้องมี: 30 Small Bradium
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes ต้องมี Ring of the Ancient Wise King
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	ช่วย Frede บนถนน (dicastes01 117,262) แล้วไปเยี่ยมเพื่อน ๆ ของเธอในถ้ำ: Brian, Tyler, John, Rose, Bain, Lash
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	รับ bradium จาก Bouy (dic_in01 349,129) นำไปให้เพื่อน ๆ แล้วกลับมา
+Where: Chief Balrog, morocc (159,113).	ที่ไหน: หัวหน้า Balrog (Chief Balrog), morocc (159,113)
+You need: 30 Live Coal, then 50 Ice Heart.	คุณต้องมี: 30 Live Coal, แล้ว 50 Ice Heart
+Start with the Continental Official (morocc 176,103).	เริ่มที่ Continental Official (morocc 176,103)
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	มอบวัตถุดิบให้ผู้บัญชาการแล้วแสดงเอกสารของเขาให้ยามดู (moc_fild20 354,183)
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	ที่ moc_fild21 (178,239) เอาชนะหมวดแห่งความชั่วร้ายและรับ Piece of Morocc Skin ในรอยแยก
+Return and choose one reward of three. This one: HP +50 and attack speed.	กลับมาแล้วเลือกหนึ่งในสามรางวัล ชิ้นนี้: HP +50 และความเร็วโจมตี
+Return and choose one reward of three. This one: CRI +5.	กลับมาแล้วเลือกหนึ่งในสามรางวัล ชิ้นนี้: CRI +5.
+Where: Fisherman, ayothaya (253,99).	ที่ไหน: ชาวประมง (Fisherman), ayothaya (253,99)
+You need: 1 Monster Food and 50 zeny for each try.	คุณต้องมี: 1 Monster Food และ 50 zeny ต่อครั้ง
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	เริ่มที่ Powerful-Looking Woman (ayothaya 233,105) แล้วไปตกปลา
+The catch is random.	ของที่ตกได้เป็นแบบสุ่ม
+When you catch an Engagement Ring, the fishing is over.	เมื่อตกได้ Engagement Ring การตกปลาก็จบ
+Where: Hiel, ecl_in04 (109,215).	ที่ไหน: Hiel, ecl_in04 (109,215)
+You need: Ettlang Keepsake, 10 Splendide Coin.	คุณต้องมี: Ettlang Keepsake, 10 Splendide Coin
+Where: a hidden spot, ecl_tdun01 (60,56).	ที่ไหน: สถานที่ลับ, ecl_tdun01 (60,56)
+You need: Golden Leaf, Old Left Lapine.	คุณต้องมี: Golden Leaf, Old Left Lapine
+Where: Chief of Staff, ecl_in03 (245,93).	ที่ไหน: เสนาธิการ (Chief of Staff), ecl_in03 (245,93)
+You need: help the people of Eclage.	คุณต้องมี: ช่วยชาวเมือง Eclage
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	คุยกับนักเดินทาง (ecl_in01 32,52) และยาม (ecl_in01 82,70) แล้วคุยกับ Chief of Staff และ Mayor Kardui (ecl_in03 41,90)
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	ทำธุระหนึ่งอย่าง: Roy (ecl_fild01 205,86), Leo (eclage 112,40) หรือยาม (ecl_in01 82,70)
+Return to the mayor, then to the Chief of Staff.	กลับไปหานายกเทศมนตรี แล้วไปหา Chief of Staff
+Where: Cat Gamers Director, mal_in01 (31,210).	ที่ไหน: ผู้อำนวยการแมวเกมเมอร์ (Cat Gamers Director), mal_in01 (31,210)
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	คุยกับผู้อำนวยการ แมวประหลาด (malangdo 127,111) และผู้เล่น: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119)
+Agree to be a training partner and return in an hour.	ตกลงเป็นคู่ซ้อมแล้วกลับมาในอีกหนึ่งชั่วโมง
+Where: Aged Stranger, mosk_fild01 (86,104).	ที่ไหน: ชายชราแปลกหน้า (Aged Stranger), mosk_fild01 (86,104)
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	คุณต้องมี: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, แล้ว 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur
+The whale island quest.	เควสเกาะวาฬ
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), เดินทางด้วยเรือของเขา
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	บนเกาะให้คุยกับคนแปลกหน้า ออกเรืออีกครั้ง นำวัตถุดิบมา และมาเรื่อย ๆ จนกว่าเขาจะทำเสร็จ
+You need: 20 Frost Giant Blood, 20 Golem Stone.	คุณต้องมี: 20 Frost Giant Blood, 20 Golem Stone
+Where: the box in the cube, lhz_cube (248,193).	ที่ไหน: กล่องในลูกบาศก์, lhz_cube (248,193)
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	ค้นห้อง (lhz_cube): เอกสาร ภาพวาด กล่อง ถัง เครื่องปั่นไฟ โต๊ะ เตียง ถ้วยรางวัล ตู้ และขวดทดลอง
+You will find three shapes.	คุณจะพบรูปทรงสามชิ้น
+At the box type Oval, Cube and Polygon, each into its own hole.	ที่กล่อง ให้พิมพ์ Oval, Cube และ Polygon ใส่แต่ละชิ้นในช่องของมัน
+Where: Adventurer Clerk, dic_in01 (42,264).	ที่ไหน: Adventurer Clerk, dic_in01 (42,264)
+You need: Ring of the Ancient Wise King.	คุณต้องมี: Ring of the Ancient Wise King
+First do the expedition quest in the camp (mid_camp).	ทำเควสคณะสำรวจในค่ายก่อน (mid_camp)
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) จะส่งคุณไปหาทูตของ Sapha
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	คุยกับ Vyhannus แล้วคุยกับ Captain Avalanche (man_in01 315,52)
+Get to El Dicastes and register with the clerk.	ไปที่ El Dicastes แล้วลงทะเบียนกับเจ้าหน้าที่
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	ที่ไหน: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37)
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	คุณต้องมี: 6 Proof Of Sapha's Honor, Light Of El Discastes
+Where: Old Scholar Tyus, morocc_in (116,101).	ที่ไหน: Old Scholar Tyus, morocc_in (116,101)
+You need: Complete Tablet.	คุณต้องมี: Complete Tablet
+You need: Complete Tablet, Eye of Hellion.	คุณต้องมี: Complete Tablet, Eye of Hellion
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	ที่ไหน: Schwartzvalt Mechanic, mid_camp (197,237)
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	คุณต้องมี: Red-colored Gem, Blue-colored Gem, Unidentified Mineral
+First join the expedition (Hibba Agip, mid_campin 90,121).	เข้าร่วมคณะสำรวจก่อน (Hibba Agip, mid_campin 90,121)
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	นักภาษาศาสตร์ (mid_campin 168,82), นักเวท (mid_camp 147,256)
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	อัญมณีอยู่ในทุ่ง: สีแดง spl_fild02 (27,218), สีน้ำเงิน man_fild03 (227,109)
+Take them to the mage, return to the linguist and the mechanic.	นำไปให้นักเวท แล้วกลับไปหานักภาษาศาสตร์และช่างเครื่อง
+The mage again: you need an Unidentified Mineral.	นักเวทอีกครั้ง: ต้องมี Unidentified Mineral
+Give the stone to the mechanic and come in an hour.	มอบหินให้ช่างเครื่องแล้วมาอีกครั้งในหนึ่งชั่วโมง
+Return and choose one reward of three. This one: SP +50 and faster casting.	กลับมาแล้วเลือกหนึ่งในสามรางวัล ชิ้นนี้: SP +50 และร่ายเวทเร็วขึ้น
+Where: Bishop, prt_church (100,128).	ที่ไหน: Bishop, prt_church (100,128)
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	คุณต้องมี: เจ้าบ่าว: Tuxedo, 1,300,000 zeny, Diamond Ring; เจ้าสาว: Wedding Dress, 1,200,000 zeny, Diamond Ring
+A wedding: level 45+.	งานแต่งงาน: เลเวล 45+
+Both sign up, make a group of two and come to the bishop.	ทั้งคู่ลงทะเบียน ตั้งปาร์ตี้สองคน แล้วไปหาบิชอป
+^0000FFOur features^000000	^0000FFจุดเด่นของเรา^000000
+Elemental mark	เครื่องหมายธาตุ
+Onslaught	การบุกกระหน่ำ
+Auto-trade	ขายของอัตโนมัติ
+Mercenaries	ทหารรับจ้าง
+Refining	ตีบวก
+Enchanting	ร่ายมนตร์ใส่ไอเทม
+Renting	เช่าไอเทม
+Web bank and web market	ธนาคารเว็บและตลาดเว็บ
+Storages by command	เปิดคลังด้วยคำสั่ง
+^0000FFElemental mark^000000	^0000FFเครื่องหมายธาตุ^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	ตีมอนสเตอร์ด้วยธาตุที่ผิด แล้วการโจมตีครั้งต่อไปที่จุดอ่อนจะแรงเป็นสองเท่า!
+How the mark works	เครื่องหมายทำงานอย่างไร
+Rules of the mark	กฎของเครื่องหมาย
+^0000FFHow the mark works^000000	^0000FFเครื่องหมายทำงานอย่างไร^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	การโจมตีด้วยธาตุที่อ่อนต่อมอนสเตอร์ (ต่ำกว่า 100%) จะติดเครื่องหมาย ! ให้มัน
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	การโจมตีครั้งต่อไปจะลบเครื่องหมาย ถ้าธาตุนั้นแรงต่อมอนสเตอร์ (มากกว่า 100%) ดาเมจจะเพิ่มเป็นสองเท่า: 150% เป็น 300%, 200% เป็น 400%
+Your companion can make the hit too.	เพื่อนร่วมกลุ่มของคุณเป็นคนตีก็ได้
+Example: hit a water monster with fire, then with wind.	ตัวอย่าง: ตีมอนสเตอร์ธาตุน้ำด้วยไฟ แล้วตีด้วยลม
+^0000FFRules of the mark^000000	^0000FFกฎของเครื่องหมาย^000000
+The mark lasts until the next hit.	เครื่องหมายอยู่จนกว่าจะโดนโจมตีครั้งต่อไป
+A miss does not remove it.	การโจมตีพลาดไม่ลบเครื่องหมาย
+Works with magic too.	ใช้กับเวทมนตร์ได้ด้วย
+Only against monsters, not on players and not in castles.	ใช้กับมอนสเตอร์เท่านั้น ไม่ใช้กับผู้เล่นและในปราสาท
+^0000FFOnslaught^000000	^0000FFการบุกกระหน่ำ^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	ตีมอนสเตอร์ตัวเดิมด้วยอาวุธต่อเนื่อง แล้วแต่ละครั้งจะแรงกว่าครั้งก่อน!
+How the onslaught works	การบุกกระหน่ำทำงานอย่างไร
+When the streak is reset	เมื่อไรที่ความต่อเนื่องขาด
+^0000FFHow the onslaught works^000000	^0000FFการบุกกระหน่ำทำงานอย่างไร^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	ทุกครั้งที่ตีโดนเพิ่มพลังโจมตี 15%: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	สูงสุด 200% จะถึงในการโจมตีครั้งที่ 8 ติดต่อกัน
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	สกิลโจมตีด้วยอาวุธจะใช้พลังที่สะสมไว้ แล้วเริ่มนับใหม่ ดังนั้นเร่งเครื่องด้วยการโจมตีธรรมดาแล้วปิดท้ายด้วยสกิลแรง ๆ!
+A miss takes away one step.	โจมตีพลาดลดลงหนึ่งขั้น
+^0000FFWhen the streak is reset^000000	^0000FFเมื่อไรที่ความต่อเนื่องขาด^000000
+You hit another monster.	คุณตีมอนสเตอร์ตัวอื่น
+You used an attack skill with a weapon.	คุณใช้สกิลโจมตีด้วยอาวุธ
+You changed the weapon or the arrows.	คุณเปลี่ยนอาวุธหรือลูกธนู
+You died, teleported or left for another map.	คุณตาย เทเลพอร์ต หรือไปแมพอื่น
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	เวทมนตร์ไม่ใช้พลังที่สะสม ใช้กับมอนสเตอร์เท่านั้นและรวมกับเครื่องหมายธาตุได้
+^0000FFAuto-trade^000000	^0000FFขายของอัตโนมัติ^000000
+Your shop trades while you sleep!	ร้านของคุณขายของขณะคุณหลับ!
+How to turn it on	วิธีเปิดใช้
+What you should know	ควรรู้ไว้
+^0000FFHow to turn it on^000000	^0000FFวิธีเปิดใช้^000000
+You need a Merchant, a cart and the Vending skill.	คุณต้องมี Merchant รถเข็น และสกิล Vending
+Open the shop as usual.	เปิดร้านตามปกติ
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	พิมพ์ @autotrade หรือ @at ในแชท เกมจะปิด แต่ตัวละครยังยืนขายของอยู่
+^0000FFWhat you should know^000000	^0000FFควรรู้ไว้^000000
+Only this character trades. You can play any other character of the same account at the same time.	มีแค่ตัวละครนี้ที่ขายของ คุณเล่นตัวละครอื่นในบัญชีเดียวกันพร้อมกันได้
+The shop stands until everything is sold or until you log in with this character.	ร้านเปิดจนกว่าจะขายหมดหรือจนกว่าคุณจะล็อกอินด้วยตัวละครนี้
+A server restart does no harm to the shop.	เซิร์ฟเวอร์รีสตาร์ตไม่กระทบร้าน
+You get the zeny at once.	คุณได้ zeny ทันที
+The play time limit is not spent.	ไม่กินเวลาเล่นที่จำกัด
+^0000FFMercenaries^000000	^0000FFทหารรับจ้าง^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	จ้างนักสู้ 30 นาที แล้วเขาจะสู้เคียงข้างคุณ!
+Where to hire	จ้างที่ไหน
+Ranks and prices	ระดับและราคา
+Loyalty	ความภักดี
+^0000FFWhere to hire^000000	^0000FFจ้างที่ไหน^000000
+Spearmen: Prontera (41,337).	พลหอก: Prontera (41,337)
+Archers: the archer village near Payon (pay_arche 99,167).	พลธนู: หมู่บ้านนักธนูใกล้ Payon (pay_arche 99,167)
+Swordsmen: Izlude (47,139).	นักดาบ: Izlude (47,139)
+A merchant with potions for mercenaries stands next to each of them.	ข้างแต่ละคนมีพ่อค้าขายยาสำหรับทหารรับจ้าง
+^0000FFRanks and prices^000000	^0000FFระดับและราคา^000000
+Rank 1: from level 15, 7,000 zeny.	ระดับ 1: ตั้งแต่เลเวล 15, 7,000 zeny
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	ระดับ 2: ตั้งแต่ 25, 14,000 ระดับ 3: ตั้งแต่ 35, 21,000
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	ระดับ 4: ตั้งแต่ 45, 28,000 ระดับ 5: ตั้งแต่ 55, 35,000 ระดับ 6: ตั้งแต่ 65, 42,000
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	ระดับ 7: ตั้งแต่ 75, 49,000 และความภักดี 50 ระดับ 8: ตั้งแต่ 85, 56,000 และความภักดี 100
+Rank 9: from 90, 63,000 and loyalty 300.	ระดับ 9: ตั้งแต่ 90, 63,000 และความภักดี 300
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	ระดับ 10: ตั้งแต่ 95 ไม่เสีย zeny แต่ใช้ความภักดี 400 (ต้องมี 500)
+^0000FFLoyalty^000000	^0000FFความภักดี^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	เพิ่มขึ้นเมื่อทหารรับจ้างฆ่ามอนสเตอร์เลเวลเท่ากันหรือสูงกว่า: 66 ตัวได้ 1 แต้ม
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	มอนสเตอร์อ่อน (ต่ำกว่า 10 เลเวลขึ้นไป) ไม่นับ ส่วนตัวแข็งแกร่งนับหลายเท่า
+If the mercenary dies: minus 1 point.	ถ้าทหารรับจ้างตาย: เสีย 1 แต้ม
+Each guild has its own score. See it with the @merc command.	แต่ละกิลด์นับแยกกัน ดูได้ด้วยคำสั่ง @merc
+^0000FFRefining^000000	^0000FFตีบวก^000000
+Weapons and armor can be refined up to +20.	อาวุธและเกราะตีบวกได้ถึง +20
+What you need to refine	ต้องใช้อะไรในการตีบวก
+The safe limit	ขีดปลอดภัย
+HD protection	การป้องกัน HD
+^0000FFWhat you need to refine^000000	^0000FFต้องใช้อะไรในการตีบวก^000000
+Weapon: Oridecon, from +11 Bradium too.	อาวุธ: Oridecon ตั้งแต่ +11 ใช้ Bradium ด้วย
+Armor: Elunium, from +11 Carnium too.	เกราะ: Elunium ตั้งแต่ +11 ใช้ Carnium ด้วย
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	ค่าช่างตีเหล็ก: อาวุธเลเวล 1 50 zeny, เลเวล 2 200, เลเวล 3 5,000, เลเวล 4 20,000, เกราะ 2,000
+^0000FFThe safe limit^000000	^0000FFขีดปลอดภัย^000000
+Armor and level 4 weapons: up to +4.	เกราะและอาวุธเลเวล 4: ถึง +4
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	อาวุธเลเวล 3: ถึง +5, เลเวล 2: ถึง +6, เลเวล 1: ถึง +7
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	หลังจากนั้นโอกาสลดจาก 60% เหลือ 10% (อาวุธเลเวล 1-3: เหลือ 20%)
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX และ LUK เพิ่มโอกาส ช่างตีเหล็กจะแสดงให้ดูก่อนลองเสมอ
+^0000FFHD protection^000000	^0000FFการป้องกัน HD^000000
+A normal refine breaks the item if it fails.	การตีบวกธรรมดาทำให้ไอเทมแตกถ้าล้มเหลว
+With HD materials the item does not break, it loses 3 levels.	ถ้าใช้วัตถุดิบ HD ไอเทมจะไม่แตก แต่ลดลง 3 ขั้น
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	อาวุธ: HD Oridecon และ HD Bradium เกราะ: HD Elunium และ HD Carnium
+^0000FFEnchanting^000000	^0000FFร่ายมนตร์ใส่ไอเทม^000000
+An enchantment adds random bonuses to an item. The item never breaks!	มนตร์ให้โบนัสแบบสุ่มแก่ไอเทม ไอเทมไม่มีวันแตก!
+How enchanting works	มนตร์ทำงานอย่างไร
+The Enchanter, prices	ผู้ร่ายมนตร์และราคา
+Examples of bonuses	ตัวอย่างโบนัส
+The master's apprentice	ลูกศิษย์ของช่าง
+What cannot be enchanted	อะไรที่ร่ายมนตร์ไม่ได้
+^0000FFHow enchanting works^000000	^0000FFมนตร์ทำงานอย่างไร^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	ไอเทมมี 4 ช่อง ช่องที่ไม่ใช่ช่องการ์ดจะซ่อนอยู่ มนตร์จะเข้าไปที่นั่น ไอเทมที่มี 1 ช่องการ์ดได้ 3 โบนัส ที่มี 4 ช่องการ์ดไม่ได้เลย
+The cells are filled in order, the far ones give a stronger bonus.	ช่องถูกเติมตามลำดับ ช่องที่ไกลสุดให้โบนัสแรงกว่า
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	โบนัสเป็นแบบสุ่ม ถ้าไม่ชอบก็เปลี่ยนได้ในราคาเดิม การเปลี่ยนสำเร็จเสมอ
+^0000FFThe Enchanter, prices^000000	^0000FFผู้ร่ายมนตร์และราคา^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter ยืนข้างช่างตีเหล็กใน Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch และ Lighthalzen
+1st cell: 100,000 zeny, always works.	ช่องที่ 1: 100,000 zeny สำเร็จเสมอ
+2nd: 300,000 zeny, chance 70%.	ช่องที่ 2: 300,000 zeny โอกาส 70%
+3rd and 4th: 500,000 zeny each, chance 40%.	ช่องที่ 3 และ 4: ช่องละ 500,000 zeny โอกาส 40%
+If it fails, you lose only the zeny.	ถ้าล้มเหลว คุณเสียแค่ zeny
+^0000FFExamples of bonuses^000000	^0000FFตัวอย่างโบนัส^000000
+Weapon: strength, attack, damage by race, attack speed.	อาวุธ: พละกำลัง พลังโจมตี ดาเมจต่อเผ่า ความเร็วโจมตี
+Shield and armor: health, protection from an element or a race.	โล่และเกราะ: พลังชีวิต ป้องกันธาตุหรือเผ่า
+Shoes: running speed.	รองเท้า: ความเร็ววิ่ง
+^0000FFThe master's apprentice^000000	^0000FFลูกศิษย์ของช่าง^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Apprentice Craftsman ใน Prontera ให้สเตตัสสุ่มตั้งแต่ +1 ถึง +3 แก่เกราะ ราคา 400,000 zeny
+^0000FFWhat cannot be enchanted^000000	^0000FFอะไรที่ร่ายมนตร์ไม่ได้^000000
+Forged and named items.	ไอเทมที่ตีขึ้นและไอเทมที่มีชื่อ
+Rented items.	ไอเทมเช่า
+Items that only MVPs drop.	ไอเทมที่ดรอปจาก MVP เท่านั้น
+^0000FFRenting^000000	^0000FFเช่าไอเทม^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	ไม่มีเงินซื้อไอเทมดี ๆ? เช่าสิ! และปล่อยเช่าของที่ไม่ใช้เพื่อหาเงิน
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker ยืนข้าง Kafra ใน Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen และ Juno รายการไอเทมเหมือนกันทุกที่
+Rent an item	เช่าไอเทม
+Let out your item	ปล่อยเช่าไอเทมของคุณ
+What you cannot do with a rented item	สิ่งที่ทำกับไอเทมเช่าไม่ได้
+^0000FFRent an item^000000	^0000FFเช่าไอเทม^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	เลือกไอเทมและจำนวนวัน จ่ายมัดจำและค่าวันแรกทันที
+After that each day is paid by itself, even when you are not in the game.	หลังจากนั้นแต่ละวันจะจ่ายเอง แม้คุณไม่ได้อยู่ในเกม
+Out of zeny or time: the item goes back to the owner, the deposit to you.	zeny หมดหรือครบกำหนด: ไอเทมกลับไปหาเจ้าของ มัดจำกลับมาหาคุณ
+You can extend with the @rentextend command. Up to 10 items at a time.	ต่อเวลาได้ด้วยคำสั่ง @rentextend พร้อมกันได้สูงสุด 10 ชิ้น
+^0000FFLet out your item^000000	^0000FFปล่อยเช่าไอเทมของคุณ^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	กำหนดราคาต่อวัน มัดจำ (ตั้งแต่ 5,000 zeny) และระยะเวลา 1 ถึง 90 วัน
+Refine and cards are kept. You can put up up to 50 items.	ค่าตีบวกและการ์ดยังอยู่ ลงให้เช่าได้สูงสุด 50 ชิ้น
+Take your income from the Broker, he keeps 2%.	รับรายได้ที่ Broker เขาหักไว้ 2%
+^0000FFWhat you cannot do with a rented item^000000	^0000FFสิ่งที่ทำกับไอเทมเช่าไม่ได้^000000
+Put it into the storage or the cart, sell, trade or drop it.	เก็บในคลังหรือรถเข็น ขาย แลกเปลี่ยน หรือทิ้ง
+Put a card into it.	ใส่การ์ด
+Wear it in a castle during the War of Emperium.	สวมในปราสาทระหว่าง War of Emperium
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	ถ้าแตก: หัก 5,000 zeny ค่าซ่อมจากมัดจำ
+^0000FFWeb bank and web market^000000	^0000FFธนาคารเว็บและตลาดเว็บ^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	ธนาคารเว็บเปิดตลอดที่เว็บของเรา uaro.kiev.ua ฝาก zeny ไว้ที่นั่นและส่งระหว่างตัวละครของคุณได้ คลังเว็บก็อยู่ที่นั่น
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	ตลาดเว็บเปิดตลอดที่เว็บของเรา uaro.kiev.ua ซื้อขายที่นั่นได้โดยไม่มีข้อจำกัดของเกม
+^0000FFStorages by command^000000	^0000FFเปิดคลังด้วยคำสั่ง^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	พิมพ์ @storage แล้วคลังของคุณจะเปิดได้ทุกที่ แม้อยู่ลึกในถ้ำ ราคา 40 zeny ทุกครั้ง เท่ากับที่ Kafra
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	ตั้งคำสั่งไว้ที่ปุ่มจะสะดวก: กด Alt+M เขียน @storage ในบรรทัดไหนก็ได้ แล้วเปิดคลังด้วย Alt กับตัวเลข
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage เปิดคลังกิลด์ด้วยวิธีเดียวกันได้ทุกที่ ราคา 80 zeny ทุกครั้ง
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	คุณต้องอยู่ในกิลด์และมีสิทธิ์ใช้คลังของกิลด์ คำสั่งนี้ตั้งไว้ที่ Alt+M ได้เช่นกัน
+I will tell you everything about our world, so that you never get lost!	ฉันจะเล่าทุกอย่างเกี่ยวกับโลกของเราให้ฟัง คุณจะได้ไม่หลงทางเลย!
+Main facts about the server	เรื่องสำคัญของเซิร์ฟเวอร์
+Where do I start?	เริ่มจากตรงไหน?
+Traveler's guide	ไกด์การเดินทาง
+Adventurer's guide	ไกด์นักผจญภัย
+Special quests	เควสพิเศษ
+Quests with rewards	เควสที่มีรางวัล
+Our features	จุดเด่นของเรา

@@ -125304,3 +125304,1476 @@ Please, enter a player name (usage: #feelreset <charname>).	من فضلك، أد
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	الاسم: %s | المستوى الأساسي: %d | المهنة: %s (المستوى: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ قائمة عناصر '%s' ------
 ------ Storage items list of '%s' ------	------ قائمة عناصر مخزن '%s' ------
+[Guide of UaRO]	[دليل UaRO]
+^0000FFMain facts about the server^000000	^0000FFأهم ما في السيرفر^000000
+What is forbidden?	ما الممنوع؟
+What is allowed?	ما المسموح؟
+Play time limit	حد وقت اللعب
+Chat help	المساعدة في الدردشة
+Go back	رجوع
+^0000FFWhat is forbidden?^000000	^0000FFما الممنوع؟^000000
+Remember what can get you muted, kicked or even banned.	تذكّر ما قد يؤدي إلى إيقاف الدردشة أو الطرد أو حتى الحظر.
+Insults	الإهانات
+Segregation and trolling	المضايقة والاستفزاز
+Duping and bugs	نسخ الأغراض والثغرات
+^0000FFInsults^000000	^0000FFالإهانات^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	إهانة اللاعبين الآخرين ممنوعة منعًا باتًا! والألفاظ البذيئة غير مرحّب بها أيضًا: لا في الدردشة، ولا في لقبك أو اسمك، ولا في أي نص آخر تكتبه.
+^0000FFSegregation and trolling^000000	^0000FFالمضايقة والاستفزاز^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	المضايقة والتمييز والاستفزاز ممنوعة بأي شكل وفي أي موضوع وأي موقف.
+^0000FFDuping and bugs^000000	^0000FFنسخ الأغراض والثغرات^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	نسخ الأغراض واستغلال الثغرات ممنوع. إذا عرفت ثغرة في السيرفر فأخبر الفريق بإحدى ثلاث طرق:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	قناة Bugs في Discord: يتابعها المشرفون وأعضاء GM لدينا Sergio وVitalyMN وPlague.
+Our forum: uaro.kiev.ua/forum/	منتدانا: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFما المسموح؟^000000
+If you know what is forbidden on the server, everything else is allowed.	إذا عرفت ما هو ممنوع في السيرفر، فكل ما عداه مسموح.
+Bots	البوتات
+^0000FFBots^000000	^0000FFالبوتات^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	البوتات مسموحة في سيرفرنا. استخدم زر Bot داخل BornRok أو نزّل uOK210 من GitHub. الروابط في موقعينا uaro.kiev.ua وbornrok.com.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	لكن لدينا طلب مهم. احرص على أن تتصرف بوتاتك بأدب في السيرفر، وإلا فستُعاقَب.
+^0000FFPlay time limit^000000	^0000FFحد وقت اللعب^000000
+How it is counted	كيف يُحسب الوقت
+Commands of the time limit	أوامر الحد
+^0000FFHow it is counted^000000	^0000FFكيف يُحسب الوقت^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	لكل شخصية 8 ساعات لعب في اليوم. يبدأ العداد من جديد عند منتصف الليل بتوقيت السيرفر.
+Every character has its own counter: when one runs out of time, play another one.	لكل شخصية وقتها الخاص. إذا انتهى وقت واحدة فالعب بأخرى.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	عند انتهاء الوقت تفصل اللعبة الشخصية. لا تكرر الدخول مرة بعد مرة: بعد 10 مرات فصل يُغلق الحساب لمدة 1 ساعة.
+A shop in auto-trade mode does not use up the time.	المتجر في وضع auto-trade لا يستهلك الوقت.
+^0000FFCommands of the time limit^000000	^0000FFأوامر الحد^000000
+@playtime: how much you played today and how much is left.	@playtime: كم لعبت اليوم وكم بقي لك.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: استعد 60 دقيقة مقابل zeny. اكتب الأمر بلا رقم لترى سعر الدقيقة.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: كل دقيقة تُدفع فورًا بـ zeny ولا تُحسب من الحد. يتوقف وحده عندما ينفد zeny.
+@autopay off: turn it off.	@autopay off: يوقفه.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot يضع غنائم الوحوش في حقيبتك بدلًا منك. الخدمة مدفوعة: ما دامت تعمل يُخصم zeny كل دقيقة.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: تشغيله، يلتقط كل شيء.
+@autoloot off: turn it off.	@autoloot off: يوقفه.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: الأغراض النادرة فقط، بفرصة سقوط 5% أو أقل.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot وحده: هل يعمل وكم سعر الدقيقة.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	عندما ينفد zeny يتوقف autoloot. راقب وزن الحقيبة!
+^0000FFChat help^000000	^0000FFالمساعدة في الدردشة^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	اكتب @h3 في الدردشة لترى كل أوامرنا مع شرحها بلغتك. أكثرها فائدة:
+Monsters and items	الوحوش والأغراض
+My character	شخصيتي
+Household	الحياة اليومية
+^0000FFMonsters and items^000000	^0000FFالوحوش والأغراض^000000
+@whereis name: where a monster lives and what it drops.	@whereis اسم: أين يعيش الوحش وماذا يُسقط.
+@mobinfo name: everything about a monster.	@mobinfo اسم: كل شيء عن الوحش.
+@iteminfo item: everything about an item.	@iteminfo غرض: كل شيء عن الغرض.
+@whodrops item: who drops it.	@whodrops غرض: من يُسقطه.
+@market item: who sells it and for how much.	@market غرض: من يبيعه وبكم.
+^0000FFMy character^000000	^0000FFشخصيتي^000000
+@quests: the quest journal.	@quests: سجل المهام.
+@status: active effects and skill cooldowns.	@status: التأثيرات الفعالة ووقت انتظار المهارات.
+@achievements and @title: achievements and titles.	@achievements و@title: الإنجازات والألقاب.
+@merc: your mercenary.	@merc: مرتزقك.
+@showexp: show the experience you gain.	@showexp: يعرض نقاط الخبرة التي تحصل عليها.
+@cooking: cooking.	@cooking: الطبخ.
+^0000FFHousehold^000000	^0000FFالحياة اليومية^000000
+@storage and @gstorage: the storages.	@storage و@gstorage: المخازن.
+@autotrade: your shop works without you.	@autotrade: متجرك يعمل من دونك.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: انظر الموضوع أعلاه.
+^0000FFWhere do I start?^000000	^0000FFمن أين أبدأ؟^000000
+Novice school	مدرسة المبتدئين
+The Eden Group	مجموعة Eden
+Choosing a profession	اختيار المهنة
+^0000FFNovice school^000000	^0000FFمدرسة المبتدئين^000000
+The way there	كيف تصل
+What to do, step by step	ماذا تفعل، خطوة بخطوة
+What you will get	على ماذا ستحصل
+^0000FFThe way there^000000	^0000FFكيف تصل^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	تظهر الشخصية الجديدة عند نقطة البداية. لا حاجة للذهاب إلى أي مكان: Shion يقف بالقرب (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	تحدث مع Shion واعبر الجسر على اليمين نحو القلعة.
+Talk to the guard at the castle (144,116), and he will let you into the school.	تحدث مع الحارس قرب القلعة (144,116) وسيسمح لك بدخول المدرسة.
+^0000FFWhat to do, step by step^000000	^0000FFماذا تفعل، خطوة بخطوة^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): التسجيل، 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): نوافذ اللعبة.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): مهارة First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): الأغراض والعتاد.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): المخزن والانتقال.
+Then the training fields (new_zone03): your first monsters.	ثم ساحة التدريب (new_zone03): أول وحوشك.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): الحديث عن المهن.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): اختبار الشخصية أو اختيارك أنت. ومن هناك تُنقل مباشرة إلى نقابة مهنتك القادمة.
+^0000FFWhat you will get^000000	^0000FFعلى ماذا ستحصل^000000
+Novice potions, wings, magnifiers and some zeny.	جرعات المبتدئين وأجنحة وعدسات مكبرة وبعض zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	ملابس المبتدئين: زي وغطاء رأس ونعال ودرع يد.
+A weapon for the profession you choose.	سلاح للمهنة التي تختارها.
+Free Kafra tickets: storage and teleport.	قسائم Kafra مجانية: المخزن والانتقال.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit ونقاط خبرة على الدروس.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	لا رغبة لك في الدراسة؟ Final Instructor سيتركك تذهب بلا امتحان، لكن الهدايا ستكون أقل.
+^0000FFThe Eden Group^000000	^0000FFمجموعة Eden^000000
+What is there	ماذا يوجد هناك
+Courses, levels 12-59	الدورة، المستويات 12-59
+Courses, levels 60-99	الدورة، المستويات 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	ابحث عن Eden Teleport Officer، موجود في كل مدينة تقريبًا: Prontera (124,76)، Izlude (131,148)، Geffen (132,66)، Payon (177,111)، Morroc (161,97)، Alberta (124,67)، Aldebaran (133,119)، Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	في المقر اذهب إلى Secretary Lime Evenor (27,35) واختر Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	ستحصل على Eden Group Mark. احمله معك دائمًا: من دونه لن يتحدث معك أحد. تحتاج إلى 2000 من الوزن الفارغ.
+^0000FFWhat is there^000000	^0000FFماذا يوجد هناك^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): الدروس الأولى ونقاط خبرة وTutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	لوحات مهام الصيد: المستويات 11-25 و26-40 و41-55 و56-70 و71-85 و86-90 و91-99. يمكنك أخذ عدة مهام معًا.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): تعزيزات.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): مرتزقة.
+Aperture (14,32): portals.	Aperture (14,32): بوابات.
+^0000FFCourses, levels 12-59^000000	^0000FFالدورة، المستويات 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) يعطي مهام حسب مستواك:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: الصحراء قرب Morroc. 20-25: مجاري Prontera. المكافأة: قبعة وعباءة وBoots I وUniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: كهف Payon. 33-39: Ant Hell. المكافأة: Boots II وUniform II والسلاح I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: قرية الأورك. 50-59: كهف الأورك، فوق 59: المدينة الغارقة. المكافأة: Boots III وUniform III والسلاح II.
+Administrator Michael (112,96) gives the reward.	المكافآت عند Administrator Michael (112,96).
+^0000FFCourses, levels 60-99^000000	^0000FFالدورة، المستويات 60-99^000000
+Instructor Ur (23,35) teaches you further:	بعد ذلك يعلمك Instructor Ur (23,35):
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	مكافآت Blacksmith Thorn (111,83): Hat II وManteau II وBoots IV وUniform IV، ومن المستوى 70 السلاح III. ومعها الكثير من نقاط الخبرة.
+^0000FFChoosing a profession^000000	^0000FFاختيار المهنة^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	تحصل على المهنة وأنت Novice ومعك Basic Skill 9. اختر ما يميل إليه قلبك: Reset Girl في Prontera (150,193) تعيد ضبط المهارات والإحصاءات.
+Usual professions	المهن العادية
+Special professions	المهن الخاصة
+^0000FFUsual professions^000000	^0000FFالمهن العادية^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	مقاتل قريب المدى بأكبر قدر من الصحة. يلبس الدروع الثقيلة ويتحمل الأخطاء: مناسب لأول شخصية. نقاط الضعف: SP قليل ولا هجوم من بعيد.
+Where do I get the quest?	أين المهمة؟
+Which skills?	أي مهارات؟
+Which equipment?	أي عتاد؟
+Next profession?	المهنة التالية؟
+^0000FFWhere do I get the quest?^000000	^0000FFأين المهمة؟^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	أين: Izlude، نقابة Swordman، Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	الشروط: Novice بمستوى مهنة 10 مع Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	ماذا تفعل: سجّل واعبر مسار عقبات من ثلاث قاعات خلال 10 دقائق. إذا سقطت في حفرة فاصعد وابدأ تلك القاعة من جديد.
+^0000FFWhich skills?^000000	^0000FFأي مهارات؟^000000
+Bash: a strong hit, your main damage.	Bash: ضربة قوية، ضررك الأساسي.
+Magnum Break: a fire hit around you.	Magnum Break: ضربة بالنار من حولك.
+Provoke: makes a monster angry and lowers its defense.	Provoke: يُغضب الوحش ويخفض دفاعه.
+Endure: hits do not stop your steps.	Endure: الضربات لا توقف خطواتك.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: تعود الصحة أسرع.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery وTwo-Handed Sword Mastery: ضرر أكبر بالسيوف.
+^0000FFWhich equipment?^000000	^0000FFأي عتاد؟^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	سيوف بيد واحدة: Blade [3]، ثم من المستوى 14 Scimitar [2] وRing Pommel Saber [2]، ومن المستوى 27 Haedonggum [1] وTsurugi [1].
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	سيوف باليدين: من المستوى 4 Katana [3]، ومن المستوى 18 Bastard Sword [2]، ومن المستوى 33 Two-Handed Sword [1].
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	الدروع: Padded Armor وChain Mail ومن المستوى 40 Full Plate؛ وShield وHelm وBoots وManteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: السلاح I من المستوى 26، وII من 40، وIII من 70 (مكافآت دورات Eden).
+^0000FFNext profession?^000000	^0000FFالمهنة التالية؟^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	أمتع جزء يبدأ مع المهنة الثانية. تحتاج إلى مستوى المهنة 40 (ويمكن التدرب حتى 50) وألا تبقى أي نقاط مهارات. Crusader: الدفاع ودرع اليد والقوة المقدسة. Knight: السرعة، برمح أو بسيف باليدين.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	الولادة الجديدة
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	درع الفريق: يتلقى الضربات بدل غيره ويعالج ويضرب بالقوة المقدسة. ممتاز خاصةً ضد الموتى الأحياء والشياطين. بعد الولادة الجديدة يصبح Paladin.
+Rebirth, Paladin	الولادة الجديدة، Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	أين: قلعة Prontera، Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	الأغراض: أربعة أنواع من الغنائم، 10 من كل نوع؛ الـ NPC سيخبرك أيها (مثل Rotten Bandage وSkel-Bone وOrc Claw وManacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	الاختبار 1: Man in Anguish في سجن القلعة (prt_castle 164,32)، اعبر ممرًا مليئًا بالوحوش حتى نهايته.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	الاختبار 2: 10 أسئلة من Crusader في الكنيسة (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	الاختبار 3: قتال مع الموتى الأحياء عند Patron Knight (prt_castle 35,151)، ويحتاج إلى 1 Holy Water.
+Reward: 6 White Potion, or 12 at job level 50.	المكافأة: 6 White Potion، أو 12 عند مستوى المهنة 50.
+Guard: the shield blocks hits.	Guard: درع اليد يصد الضربات.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross وGrand Cross: ضرر مقدس؛ الثانية تضرب منطقة وتأخذ من صحتك.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang وSmite: ضربات بدرع اليد.
+Shield Reflect: returns damage.	Shield Reflect: يعيد الضرر إلى صاحبه.
+Sacrifice: takes the damage for an ally.	Sacrifice: يتلقى الضرر بدل رفيقه.
+Heal, Faith and spear skills.	Heal وFaith ومهارات الرمح.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	رماح بيد واحدة: Pike [3]؛ باليدين: من المستوى 18 Partizan [1]، ومن المستوى 33 Halberd [1] وLance.
+A shield is a must: Shield. Half of your skills need it.	درع اليد ضروري: Shield. نصف مهاراتك يحتاج إليه.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate وHelm وBoots وManteau؛ وPeco Peco للركوب.
+^0000FFRebirth, Paladin^000000	^0000FFالولادة الجديدة، Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	طريقة الولادة الجديدة مشروحة في مكان واحد. انظر "المهنة التالية؟"، "الولادة الجديدة".
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: هجوم من بعيد، جيد ضد اللاعبين.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: ضربات على حساب صحتك.
+Battle Chant: random blessings for the group.	Battle Chant: بركة عشوائية للفريق.
+Shield Chain: five throws of the shield.	Shield Chain: يرمي درع اليد خمس مرات.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	خبير الضرر القريب: سيف سريع باليدين أو رمح على ظهر Peco Peco. جيد ضد الجموع. بعد الولادة الجديدة يصبح Lord Knight.
+Rebirth, Lord Knight	الولادة الجديدة، Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	أين: Prontera، نقابة Knight، Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	أغراض لـ Sir Andrew: ستة أنواع من الغنائم، 5 من كل نوع (مثل Elder Pixie's Moustache وOrcish Voucher وMoth Dust أو Bug Leg وClam Flesh وSnail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	ثم: أسئلة الفرسان ومعركة مع الوحوش واختبار الصبر.
+At job level 50 you do not need the items.	عند مستوى المهنة 50 لا حاجة إلى الأغراض.
+Reward: 7 Awakening Potion.	المكافأة: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: هجمات سريعة بسيف باليدين.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: ضربة قوية تدفع الهدف وتؤذي من بجانبه.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: مهارة رمح: كلما كبر الوحش زادت الضربات.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: يضرب الجموع من فوق السرج.
+Counter Attack: a critical hit in return.	Counter Attack: رد بضربة حرجة.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding وCavalier Mastery: الركوب.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	سيوف باليدين: من المستوى 33 Two-Handed Sword [1]؛ وSir Gray في النقابة يبيع Claymore (74,000 zeny و1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	رماح: Partizan [1] وTrident [2] وHalberd [1] وLance.
+^0000FFRebirth, Lord Knight^000000	^0000FFالولادة الجديدة، Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: ضرر إضافي لا يخفضه الدفاع.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: ضربة رمح قوية من بعيد.
+Concentration: more damage and accuracy, less defense.	Concentration: ضرر ودقة أكبر، ودفاع أقل.
+Parrying: blocks with a two-handed sword.	Parrying: صد بسيف باليدين.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: صحة ثلاثة أضعاف وهجمات سريعة، لكن بلا علاج وبلا استخدام للمهارات.
+^0000FFRebirth^000000	^0000FFالولادة الجديدة^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	الولادة الجديدة حياة جديدة أقوى: نقاط إحصاءات أكثر منذ البداية، وصحة وSP أكثر بنسبة 25%، ومهارات جديدة. لا توجد هنا مهن ثالثة.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	الشروط: المستوى الأساسي 99 ومستوى المهنة 50 في المهنة الثانية، ولا نقاط مهارات باقية. يجب أن تكون الحقيبة والعربة فارغتين وأن يُطلق الصقر والمركوب: ضع كل شيء في المخزن. أما zeny فيبقى معك.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	الخطوة 1. Juno، المكتبة: Metheus Sylphe (yuno_in02 88,164). تبرع بـ 1,285,000 zeny.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	الخطوة 2. اقرأ Book of Ymir بجانبه حتى النهاية (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	الخطوة 3. ابحث عن Heart of Ymir (yuno_in05 49,43). سينقلك إلى فالهالا.
+Further	التالي
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	الخطوة 4. تحدث مع الفالكيري (valkyrie 48,86). ستصبح High Novice بالمستوى 1 وتحصل على Knife وCotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	الخطوة 5. تعلم Basic Skill 9 وعد إلى نقابة مهنتك الأولى: ستحصل على نسختها High بلا اختبار.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	الخطوة 6. عند مستوى المهنة 40 اقرأ Book of Ymir مرة أخرى (هذه المرة مجانًا) وتحدث مع معلمك في فالهالا. ستحصل على المهنة الثانية بعد الولادة الجديدة. الفرع هو نفسه الذي كان قبلها ولا يمكن تغييره.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	معالج ومساعد: يعالج ويبارك ويفتح البوابات. كل فريق يرحب به. وحيدًا ينمو أبطأ؛ والموتى الأحياء أسهل أعدائه.
+Where: the Prontera church, Cleric (prt_church 184,41).	أين: كنيسة Prontera، Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	الشروط: مستوى المهنة 10 وBasic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	ماذا تفعل: زر أحد النساك الثلاثة (Cleric سيخبرك أيهم) ثم عد:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: شمال شرق Prontera (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: قرب Morroc (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: الجسر شمال غرب Prontera (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: يعالج، لكنه يؤذي الموتى الأحياء.
+Blessing: strength, intelligence and dexterity.	Blessing: القوة والذكاء والبراعة.
+Increase AGI: faster running and hits.	Increase AGI: جري وهجوم أسرع.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport وWarp Portal: التنقل؛ والبوابة تنقل الفريق أيضًا.
+Pneuma: protection from ranged attacks.	Pneuma: حماية من الضربات البعيدة.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: يزيل الحالات ويحمي الفريق ويُضعف الموتى الأحياء.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	الهراوات: من المستوى 2 Mace [3]، ومن المستوى 14 Smasher [2] وChain [2]، ومن المستوى 27 Stunner.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	للعلاج: Rod [3]، ومن المستوى 12 Staff [2]، ومن المستوى 24 Arc Wand [1].
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare أو Saint's Robe وBiretta وBuckler وShoes. كلها تُباع في كنيسة Prontera.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	أمتع جزء يبدأ مع المهنة الثانية. تحتاج إلى مستوى المهنة 40 (ويمكن التدرب حتى 50) وألا تبقى أي نقاط مهارات. Priest: العلاج والدعم. Monk: القتال بالقبضات.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	أفضل دعم في الفريق: يعالج ويحمي ويُحيي. ويستطيع أيضًا قتال الموتى الأحياء.
+Rebirth, High Priest	الولادة الجديدة، High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	أين: كنيسة Prontera، High Bishop (prt_church 16,41).
+Conditions: job level 40.	الشرط: مستوى المهنة 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	الاختبارات: رحلة إلى النساك الثلاثة، وقتال مع الموتى الأحياء، وإغراءات الشياطين (لا توافقهم أبدًا!)، وقسم أمام Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	عند مستوى المهنة 50 لا حاجة إلى الرحلة.
+Reward: a Bible or a Book.	المكافأة: Bible أو Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: درع سحري يمتص الضربات.
+Magnificat: the group gets SP back faster.	Magnificat: يعود SP الفريق أسرع.
+Resurrection: brings back to life.	Resurrection: يُحيي.
+Sanctuary: a healing area.	Sanctuary: منطقة علاج.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: الضربة التالية على الهدف أقوى بمرتين.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead وMagnus Exorcismus: ضد الموتى الأحياء والشياطين.
+Staff: Arc Wand [1], then Survivor's Rod.	العصي: Arc Wand [1]، ثم Survivor's Rod.
+Mace: Morning Star [1], Stunner.	الهراوات: Morning Star [1] وStunner.
+Book: Bible [2] from level 27.	الكتب: من المستوى 27 Bible [2].
+^0000FFRebirth, High Priest^000000	^0000FFالولادة الجديدة، High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: الهدف يتلقى نصف الضرر.
+Basilica: a holy area without fighting.	Basilica: منطقة مقدسة بلا قتال.
+Meditatio: more SP and stronger healing.	Meditatio: SP أكثر وعلاج أقوى.
+Mana Recharge: skills cost less.	Mana Recharge: المهارات تكلف أقل.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	قتال بلا سلاح: سلاسل ضربات سريعة وإحدى أقوى الضربات المفردة في اللعبة، Asura Strike.
+Rebirth, Champion	الولادة الجديدة، Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	أين: الدير شمال شرق Prontera (المدخل prt_fild03 371,256)، Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	الأغراض: ثلاثة أنواع، والقائمة عشوائية (مثل 5 Sticky Mucus و10 Earthworm Peeling و20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	الاختبارات: احفظ كلمات المعلم واجتز اختبارًا واحدًا: جمع الفطر أو الجري.
+Reward: a Waghnak or a Knuckle Duster.	المكافأة: Waghnak أو Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: كرات طاقة للمهارات الأخرى.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow وQuadruple Blow وThrust: سلسلة ضربات.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: كلما زاد دفاع الهدف زادت قوة الضربة.
+Asura Strike: all your SP in one hit.	Asura Strike: كل ما لديك من SP في ضربة واحدة.
+Fury: many critical hits.	Fury: ضربات حرجة كثيرة.
+Snap: an instant dash.	Snap: انقضاض بسرعة البرق.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	القبضات: Waghnak [3]، ومن المستوى 12 Studded Knuckles [2]، ومن المستوى 24 Finger [1] وFist.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	تُباع في الدير (prt_monk 135,263) وفي Einbroch وUmbala.
+For Asura Strike: a staff and items for SP and INT.	من أجل Asura Strike: عصا وأغراض تزيد SP وINT.
+^0000FFRebirth, Champion^000000	^0000FFالولادة الجديدة، Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: ضربة تدفع الهدف.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist وChain Crush Combo: حلقات جديدة في السلسلة.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: خمس كرات طاقة دفعة واحدة.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	يضرب من بعيد ويقتل الوحش قبل أن يصل إليه. ينمو بسرعة، لكن صحته قليلة ويحتاج إلى مخزون من السهام.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	أين: Payon، نقابة Archer، Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	ماذا تفعل: اجمع الخشب من Willow واحصل على 25 نقطة على الأقل من 40.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 نقاط، وSolid Trunk = 3، وBarren Trunk = 2، وTrunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	المكافأة: Bow وسهام (كلما زادت النقاط زادت السهام).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: سهمان معًا، ضررك الأساسي.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: سهام على منطقة، تدفع الأهداف.
+Owl's Eye: more DEX.	Owl's Eye: DEX أكثر.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: أبعد وأدق.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: DEX وAGI أكثر لبعض الوقت، ويكشف المختبئين.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	الأقواس: من المستوى 4 Composite Bow [3]، ومن المستوى 18 Great Bow [2] وCrossbow [2]، ومن المستوى 33 Gakkung Bow [1]. تُباع في Payon (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	اختر السهام حسب عنصر الوحش: نار وجليد وفضة وغيرها.
+Tights from level 45, Cap, Boots, Muffler.	من المستوى 45 Tights، وCap وBoots وMuffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] من المستوى 26، وII من 40، وIII من 70 (مكافآت دورات Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	أمتع جزء يبدأ مع المهنة الثانية. تحتاج إلى مستوى المهنة 40 (ويمكن التدرب حتى 50) وألا تبقى أي نقاط مهارات. Hunter: صقر وفخاخ. Bard (رجل) أو Dancer (امرأة): موسيقى ومساعدة الفريق.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	رامٍ معه صقر وفخاخ. من أفضل المهن للصيد وحيدًا.
+Rebirth, Sniper	الولادة الجديدة، Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	أين: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	الأغراض: ثلاثة أنواع، الـ NPC سيخبرك أيها (مثل 3 Bill of Birds و5 Skel-Bone و3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	الاختبار في Payon: أصب الوحوش الصحيحة بين الفخاخ، واضغط المفتاح، واخرج من الشمال (اتجاه الساعة 12).
+Reward: a Hunter Bow or a Crossbow.	المكافأة: Hunter Bow أو Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: ضربة الصقر، وأحيانًا من تلقاء نفسه.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery وSteel Crow: الصقر وقوته. يُستأجر الصقر من النقابة.
+Ankle Snare: holds a monster in place.	Ankle Snare: يثبّت الوحش في مكانه.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine وBlast Mine وClaymore Trap وFreezing Trap: فخاخ تُلحق الضرر.
+Beast Bane: more damage to animals and insects.	Beast Bane: ضرر أكبر على الحيوانات والحشرات.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	الأقواس: Gakkung Bow [1]، ومن المستوى 33 Hunter Bow؛ ولاحقًا أقواس العناصر من المستوى 55 (Burning وFreezing وEarthen وGale Bow [1]، تسقط من الوحوش).
+^0000FFRebirth, Sniper^000000	^0000FFالولادة الجديدة، Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: رمية مستقيمة، كثيرًا ما تكون حرجة.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: ضربة قوية من الصقر.
+Falcon Eyes: more of every stat.	Falcon Eyes: كل الإحصاءات أعلى.
+Wind Walker: the group runs faster.	Wind Walker: الفريق يجري أسرع.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	الموسيقى: الأغاني والرقصات تقوّي الفريق أو تعيق الأعداء. Bard رجل فقط وDancer امرأة فقط؛ ومعًا يؤديان ثنائيات.
+Rebirth, Clown and Gypsy	الولادة الجديدة، Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo، Wandering Bard (comodo 226,123). أحضر زهرة (ليست أي زهرة، والـ NPC يلمّح)، وتعلم أغنية، ثم أحضر 60 جذعًا من نوع واحد. ستصبح آلتك: Violin أو Mandolin أو Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo، المسرح، Aile (job_duncer 43,93). 10,000 zeny وأغراض (مثل 20 Sticky Mucus و3 Jellopy و5 Red Potion وShoes)، وأسئلة، ودرس رقص مع Bijou. المكافأة: Whip أو Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike وSlinging Arrow: هجوم بالسهم.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	لـ Bard: Magic Strings (تعاويذ أسرع) وSong of Lutie (صحة أكثر) وImpressive Riff (هجمات أسرع).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	لـ Dancer: Focus Ballet (الدقة) وLady Luck (الضربات الحرجة) وGypsy's Kiss (المهارات تكلف أقل).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	معًا: Lullaby وBattle Theme وClassical Pluck وثنائيات أخرى.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFالولادة الجديدة، Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: سلسلة ضربات بالسهم.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: بطاقة قدر عشوائية.
+Marionette Control: shares stats with an ally.	Marionette Control: يشارك رفيقه إحصاءاته.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: يتحرك ويتصرف أثناء الثنائية.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	المهنة الوحيدة التي تفتح متجرًا وتجر عربة. يشتري بأرخص ويبيع بأغلى. يكسب المال للحساب كله.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	أين: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	الشروط: مستوى المهنة 10 وBasic Skill 9 و1,000 zeny (يمكن الدفع على مرتين، 500 كل مرة).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	ماذا تفعل: خذ الطرد من مستودع النقابة (alberta_in 28,29)، وتذكر رقمه، وسلّمه إلى المستلم في Prontera أو Geffen أو Morroc أو Byalan، وعد بالإيصال.
+Mammonite: a very strong hit for zeny.	Mammonite: ضربة شديدة جدًا مقابل zeny.
+Vending: your own shop.	Vending: متجرك الخاص.
+Pushcart: a cart.	Pushcart: العربة.
+Discount and Overcharge: buy cheaper, sell for more.	Discount وOvercharge: اشترِ بأرخص وبع بأغلى.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: يمكنك حمل المزيد.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: يضرب الجموع بالعربة.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	الفؤوس: من المستوى 3 Battle Axe [3]، ومن المستوى 16 Hammer [2]، ومن المستوى 30 Buster [1] وTwo-Handed Axe [1]. تُباع في Alberta (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	السيوف جيدة أيضًا: Blade [3] وScimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	أمتع جزء يبدأ مع المهنة الثانية. تحتاج إلى مستوى المهنة 40 (ويمكن التدرب حتى 50) وألا تبقى أي نقاط مهارات. Blacksmith: الصناعة والقتال العنيف. Alchemist: الجرعات وhomunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	يصنع السلاح ويقوّي الفريق ويضرب هو نفسه بقوة كبيرة.
+Rebirth, Whitesmith	الولادة الجديدة، Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	أين: Einbroch، نقابة Blacksmith (ein_in01 18,28). الطريق: المنطاد من Izlude إلى Juno، ثم الرحلة الداخلية.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	الاختبار: أسئلة Geschupenschte (ein_in01 201,27) وأربعة أغراض (مثل 2 Star Dust وSkel-Bone وZargon وGladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	ثم سلّم السلاح الجاهز إلى زبون في مدينة أخرى وعد بالإيصال.
+Reward: Steel, the amount depends on how you passed the test.	المكافأة: Steel، والعدد حسب الاختبار.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: هجمات أسرع بالفأس أو الهراوة.
+Power-Thrust: more damage for the whole group.	Power-Thrust: ضرر أكبر للفريق كله.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: حجم الوحش لا يهم.
+Maximize Power: always the strongest hit.	Maximize Power: دائمًا أقوى ضربة.
+Hammer Fall: stuns around you.	Hammer Fall: يُدوّخ من حولك.
+Smith...: forging elemental weapons.	Smith...: صناعة أسلحة العناصر.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	الفؤوس: Two-Handed Axe [1] وBuster [1]. الهراوات: Morning Star [1] وSword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFالولادة الجديدة، Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: ضرر هائل بالعربة مقابل zeny.
+Cart Boost: faster running with a cart.	Cart Boost: جري أسرع مع العربة.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: يحسّن السلاح بنفسه.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: ضرر أكبر من ذلك أيضًا.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	يحضّر الجرعات ويرمي الحمض ويربي homunculus يقاتل إلى جانبه.
+Rebirth, Creator	الولادة الجديدة، Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	أين: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	رسوم 50,000 zeny وأغراض من نوع واحد: 7 Berserk Potion، أو 100 Mini Furnace، أو 7,500 Fire Arrow. ويمكن أيضًا Old Magicbook وHammer of Blacksmith.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	الاختبار: حساب وتحضير جرعات وألغاز في المختبر.
+Reward: a recipe book.	المكافأة: كتب وصفات.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion وPotion Research: تحضير الجرعات.
+Acid Terror and Bomb: throwing bottles.	Acid Terror وBomb: رمي القوارير.
+Aid Potion: heals by throwing a potion.	Aid Potion: العلاج برمي الجرعات.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus. أنهِ أولًا مهمة homunculus وتعلم Basis of Life.
+Summon Flora: helper plants.	Summon Flora: نبتة مساعدة.
+Protection of equipment from breaking: four skills.	حماية العتاد من الكسر: أربع مهارات.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	السيوف: Scimitar [2] وHaedonggum [1] وTsurugi [1]. فأس: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail أو Saint's Robe وBuckler وCap وBoots.
+^0000FFRebirth, Creator^000000	^0000FFالولادة الجديدة، Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: أقوى ضربة بالقوارير، تكسر العتاد.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: علاج منطقة بالجرعات.
+Full Protection: protects all the equipment at once.	Full Protection: يحمي كل العتاد دفعة واحدة.
+Cultivation: grows mushrooms and herbs.	Cultivation: يزرع الفطر والأعشاب.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	سريع وصعب الإصابة. يضرب مرتين ويسرق الأغراض من الوحوش ويختبئ. يعيش على AGI: كلما زاد قلّت الضربات التي تصيبه.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	أين: الهرم في Morroc، Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	ماذا تفعل: اجمع فطرًا بقيمة 25 نقطة: Orange Net Mushroom = 3، وOrange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	مدخل مزرعة الفطر: الـ Guide يدلك، 141,125 قرب الهرم. ثم سلّم الفطر إلى Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: أحيانًا طعنتان بالخنجر معًا.
+Improve Dodge: you dodge more.	Improve Dodge: تفادٍ أكثر.
+Steal: steals an item from a monster.	Steal: سرقة الأغراض من الوحوش.
+Hiding: hide.	Hiding: الاختباء.
+Envenom: a poison hit.	Envenom: ضربة سامة.
+Detoxify: removes poison.	Detoxify: يزيل السم.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	الخناجر: من المستوى 1 Main Gauche [3]، ومن المستوى 12 Stiletto [2]، ومن المستوى 24 Gladius [2] وDamascus [1].
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes أو Chain Mail وGuard وCap وBoots وManteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	أمتع جزء يبدأ مع المهنة الثانية. تحتاج إلى مستوى المهنة 40 (ويمكن التدرب حتى 50) وألا تبقى أي نقاط مهارات. Assassin: الكتار والسم والضربات الحرجة. Rogue: السرقة والقوس ونزع عتاد العدو.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	أسرع ضرر قريب: كتار أو خنجران، وسم واختفاء.
+Rebirth, Assassin Cross	الولادة الجديدة، Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	أين: نقابة Assassin في الصحراء قرب Morroc (المدخل moc_fild16 205,296)، Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	الاختبارات: أسئلة، وصيد وحوش محددة، وطريق بين الفخاخ إلى رئيس النقابة.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	المكافأة: سلاح (كتار أو خنجر) وNecklace of Oblivion الذي تحصل عليه في النهاية.
+Katar Mastery: more damage with a katar.	Katar Mastery: ضرر أكبر بالكتار.
+Sonic Blow: eight hits at once.	Sonic Blow: ثماني ضربات دفعة واحدة.
+Righthand and Lefthand Mastery: two weapons.	Righthand وLefthand Mastery: سلاحان.
+Cloaking: walking invisible along the walls.	Cloaking: يمشي مختفيًا بمحاذاة الجدران.
+Grimtooth: a ranged hit from hiding.	Grimtooth: ضربة بعيدة من المخبأ.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison وVenom Splasher: السموم.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	الكتار: من المستوى 18 Jur [2]، ومن المستوى 33 Katar [1] وJamadhar. تُباع في Morroc (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	خنجران: Gladius [2] وDamascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFالولادة الجديدة، Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: ضربة بعيدة بالقوة والسحر معًا.
+Meteor Assault: hits everyone around.	Meteor Assault: يضرب كل من حوله.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: سم قاتل على السلاح.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: الكتار أقوى من ذلك أيضًا.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	ماكر: يسرق ويقلد مهارات غيره وينزع عتاد الأعداء ويرمي بالقوس.
+Rebirth, Stalker	الولادة الجديدة، Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	أين: نقابة Rogue قرب المنارة Pharos (المدخل cmd_fild07 193,117)، Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	رسوم 10,000 zeny وأربعة أنواع من الأغراض، 10 من كل نوع (مثل Blue Herb وSkel-Bone وDecayed Nail وHorrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	الاختبارات: أسئلة وطريق عبر حقل من الوحوش إلى أحد أعضاء النقابة.
+At job level 50 the reward is better: Gladius [3].	عند مستوى المهنة 50 المكافأة أفضل: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: طعنة قوية في الظهر.
+Gank: steals with every hit.	Gank: سرقة مع كل ضربة.
+Mug: steals zeny.	Mug: يسرق zeny.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: أربع مهارات تنزع السلاح ودرع اليد والدرع والخوذة.
+Intimidate: copies a skill of the enemy.	Intimidate: يقلد مهارة واحدة من العدو.
+Stalk: walk hidden.	Stalk: يمشي وهو مختبئ.
+Haggle: discounts in shops.	Haggle: خصم في المتاجر.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	الخناجر: Gladius [2] وDamascus [1]. سيف: Haedonggum [1]. قوس: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes أو Chain Mail وBuckler وBoots وManteau.
+^0000FFRebirth, Stalker^000000	^0000FFالولادة الجديدة، Stalker^000000
+Divest All: takes everything off at once.	Divest All: ينزع كل شيء دفعة واحدة.
+Preserve: keeps the copied skill.	Preserve: يحتفظ بالمهارة المقلدة.
+Counter Instinct: returns magic and hits.	Counter Instinct: يعيد السحر والضربات إلى أصحابها.
+Stealth: you stay unseen at the cost of SP.	Stealth: لا يراك أحد، على حساب SP.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	ضرر سحري هائل من بعيد. صحته قليلة، لذلك حافظ على المسافة واختر العنصر المناسب ضد الوحش.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	أين: Geffen، نقابة Mage، Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	ماذا تفعل: حضّر المحلول المطلوب في Mixing Machine (geffen_in 164,112). الوصفات في Bookshelf بجانبه (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	تحتاج إلى Jellopy وFluff وMilk ومذيب من Payon (Dollshoi، pay_arche 122,100) أو من Morroc (Ponka-Hontas، moc_ruins 91,150). السعر 50 zeny.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt وCold Bolt وLightning Bolt: هدف واحد وثلاثة عناصر.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: جدار نار يوقف الوحوش.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: ضربات سريعة بعنصر الأشباح، جيدة ضد الموتى الأحياء.
+Frost Diver: freezes.	Frost Diver: يجمّد.
+Stone Curse: turns to stone.	Stone Curse: يحوّل إلى حجر.
+Safety Wall: protection from close attacks.	Safety Wall: حماية من الهجمات القريبة.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: يعود SP أسرع.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	العصي: Rod [3]، ومن المستوى 12 Wand [2] وStaff [2]، ومن المستوى 24 Arc Wand [1]. تُباع في Geffen (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I من المستوى 26 (MATK +125, INT +2)، وII من 40، وIII من 70 (مكافآت دورات Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	أمتع جزء يبدأ مع المهنة الثانية. تحتاج إلى مستوى المهنة 40 (ويمكن التدرب حتى 50) وألا تبقى أي نقاط مهارات. Wizard: أقوى سحر على المناطق. Sage: عناصر للأسلحة وقتال ضد السحرة.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	يغطي الشاشة كلها بالتعاويذ. لا غنى عنه حيث تكثر الوحوش.
+Rebirth, High Wizard	الولادة الجديدة، High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	أين: برج Geffen، Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	الأغراض: 10 من كل من Red وBlue وYellow Gemstone، أو 5 من كل من Red Blood وCrystal Blue وGreen Live وWind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	ثم: أسئلة عن السحر ومعارك في الساحة مع وحوش من عناصر مختلفة.
+Reward: 6 Blue Potion.	المكافأة: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: عاصفة ثلجية، تجمّد.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: برق على منطقة.
+Meteor Storm: meteors, stun.	Meteor Storm: نيازك، تُدوّخ.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: ضربة قوية على هدف واحد.
+Quagmire: a swamp, slows down.	Quagmire: مستنقع، يبطئ.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall وFire Pillar: دفاع وفخ.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: عنصر الأرض، يصيب المختبئين أيضًا.
+^0000FFRebirth, High Wizard^000000	^0000FFالولادة الجديدة، High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: التعويذة التالية أقوى.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: ضربة بعنصر الأشباح مع لعنة.
+Gravitation: a gravity field.	Gravitation: حقل جاذبية.
+Soul Drain: gives SP back for kills.	Soul Drain: يعيد SP عند قتل عدو.
+Ganbantein: removes the traps and areas of others.	Ganbantein: يزيل فخاخ الآخرين ومناطقهم.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	سحر العلماء: يلقي التعاويذ وهو يمشي ويعطي الأسلحة عنصرًا ويكسر سحر غيره.
+Rebirth, Scholar	الولادة الجديدة، Scholar
+Where: Juno, the academy (yuno_in03 154,35).	أين: Juno، الأكاديمية (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	الرسوم 70,000 zeny. مجانًا عند مستوى المهنة 50؛ وOld Magicbook وNecklace of Wisdom يخفضان السعر.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	الاختبارات: امتحان كتابي ومعركة ومقال للأستاذ: 1 من كل من Feather of Birds وAnimal Skin وTrunk وSquid Ink وEmpty Bottle.
+Reward: a Book.	المكافأة: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: يلقي bolt وحده أثناء هجومك.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: عنصر لسلاح رفيقك.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: مناطق العناصر.
+Free Cast: you can walk while casting.	Free Cast: يمكنك المشي أثناء إلقاء التعويذة.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel وSpell Break: يزيل التعزيزات ويقطع التعاويذ.
+Dragonology: stronger against dragons.	Dragonology: أقوى ضد التنانين.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	الكتب: Book [3]، ومن المستوى 27 Bible [2]. عصا: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFالولادة الجديدة، Scholar^000000
+Double Casting: a bolt twice.	Double Casting: bolt مرتين.
+Fiber Lock: wraps the target in a web.	Fiber Lock: يقيّد الهدف بشبكة عنكبوت.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: يبادل SP مع رفيقه.
+Mind Breaker: lowers magic defense.	Mind Breaker: يخفض الدفاع السحري.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: ضباب يعيق الرماة.
+^0000FFSpecial professions^000000	^0000FFالمهن الخاصة^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	يستدعي أرواحًا حارسة: كل روح تقوّي مهنة واحدة لدى رفيقه. يقاتل بسحر Esma. يبدأ من Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	كن أولًا Taekwon Kid: Payon، Phoenix (payon 157,141). تحتاج إلى مستوى المهنة 9 وألا تبقى نقاط مهارات؛ ارفع مستواك الأساسي مرة أخرى وعد إليه.
+Then job level 40 and no free skill points.	ثم مستوى المهنة 40 ولا نقاط مهارات باقية.
+Where: Morroc, Kid (morocc_in 174,30).	أين: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	الأغراض: 1 من كل من 3carat Diamond وWitherless Rose وImmortal Heart.
+Then talk to the Lost Soul and to Kid once more.	ثم تحدث مع Lost Soul، ومرة أخرى مع Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: روح لكل مهنة، تفتح لها قدرات جديدة.
+Kaizel: brings back to life after death.	Kaizel: يُحيي بعد الموت.
+Kahai: heals with every hit for SP.	Kahai: علاج مع كل هجوم، على حساب SP.
+Kaite: reflects magic.	Kaite: يعكس السحر.
+Estin, Estern and Esma: spirit magic.	Estin وEstern وEsma: سحر الأرواح.
+Eska and Esk: make monsters stronger or weaker.	Eska وEsk: يقويان الوحش أو يضعفانه.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	العصي: من المستوى 12 Staff [2]، ومن المستوى 24 Arc Wand [1].
+While you are a Taekwon, fight without a weapon.	ما دمت Taekwon فقاتل بلا سلاح.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	ليس لهذه المهنة مهنة تالية ولا ولادة جديدة. ارفع مستواك الأساسي إلى 99 واجمع العتاد.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	يرمي shuriken وkunai وzeny، ويختبئ في الظلال، ويلقي سحرًا بثلاثة عناصر. يمكن بناؤه على القوة أو خفة الحركة أو السحر.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	أين: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	الشروط: Novice بمستوى مهنة 10 ولا نقاط مهارات باقية.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	الأغراض: 5 Cyfar و1 Phracon لـ Suspicious Guy في Einbroch (einbroch 184,194). عد إلى Cougar Gai ومعك جوابه.
+Reward: Ashura.	المكافأة: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken وThrow Kunai: هجوم من بعيد.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: shuriken كبير على منطقة.
+Throw Zeny: damage for zeny.	Throw Zeny: ضرر مقابل zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: نار وجليد وريح على هدف واحد.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump وCast-off Ciceda Shell: قفزة في الظل وتفادٍ.
+Final Strike: a hit that costs almost all your health.	Final Strike: ضربة على حساب كل صحتك تقريبًا.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	خناجر النينجا: Ashura [3] وMurasame [1] وHakujin. يصنعها Craftsman Kaibara من المواد (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	shuriken كبيرة: من المستوى 42 Fuuma Shuriken Daisharin [3].
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	من المستوى 20 Arm Guard، وThief Clothes وShoes وMuffler. احتفظ بمخزون من shuriken وkunai.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	قتال Taekwon بعون الشمس والقمر والنجوم. يضرب أقوى بكثير على الخرائط المختارة والوحوش المختارة.
+Where: Payon, MooHyun (payon 215,102).	أين: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	أغراض للرجل في Comodo (comodo 172,231): 1 من كل من Flame Heart وMystic Frozen وRough Wind وGreat Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	ثم ثلاثة مقاتلين: الشمس والقمر والنجوم. الأخير يحتاج إلى 1 Star Crumb و1 Star Dust.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: يتذكر ثلاث خرائط.
+Hatred: remembers three enemies.	Hatred: يتذكر ثلاثة أعداء.
+Warmth: waves of heat around you, hit and push away.	Warmth: موجة حر من حولك: تضرب وتدفع.
+Wrath: more damage to the remembered enemies.	Wrath: ضرر أكبر على الأعداء المحفوظين.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: هجمات سريعة جدًا.
+Blessing: more experience on your maps.	Blessing: نقاط خبرة أكثر على خرائطك.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	الكتب: من المستوى 14 Book [3]، ومن المستوى 27 Bible [2] وTablet [1].
+You can go without a weapon too: the kicks still work.	ويمكن بلا سلاح: الركلات تبقى تعمل.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit أو Mantle وGuard وBoots وManteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Novice بقي Novice لكنه تعلم مهارات كل المهن الأولى. ضعيف في البداية، لكنه الأكثر تنوعًا.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	أين: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	الشروط: المستوى الأساسي 45 ومستوى المهنة 10، ولا نقاط مهارات باقية.
+Items: 30 Resin and 30 Sticky Mucus.	الأغراض: 30 Resin و30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	العربة عند Kafra في Aldebaran (aldebaran 54,238) مقابل 1,900 zeny؛ وتحتاج إلى مهارة Pushcart.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	كل مهارات Swordman وMage وArcher وAcolyte وMerchant وThief تقريبًا.
+A good start: Bash, Double Attack, Improve Dodge.	بداية جيدة: Bash وDouble Attack وImprove Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	لدعم نفسك: Heal وBlessing وIncrease AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	أو كساحر: Fire Bolt وCold Bolt وLightning Bolt.
+There are not enough points for everything, choose one way.	النقاط لا تكفي لكل شيء: اختر طريقًا واحدًا.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	سلاح لـ Novice فقط: من المستوى 30 Cinquedea [1] وTown Sword [1] (alberta_in 175,97؛ aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	من المستوى 40 Super Novice Hat وNovice Shield [1] وNovice Manteau [1] وNovice Shoes [1] (Lighthalzen، lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	قبل المستوى 45: خنجر Main Gauche [3] وAdventurer's Suit وGuard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	يطلق النار بالمسدسات والبنادق وبنادق الخرطوش والغاتلينغ وقاذفات القنابل. يجمع العملات وينفقها على الحركات القوية.
+Where: Master Miller (que_ng 152,167).	أين: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	الشروط: Novice بمستوى مهنة 10 تعلم المهارات الأساسية.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	احمل الرسالة إلى Payon، إلى The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	أغراض له: 10 Shell و3 Feather و1 Trunk و3 Zargon و3 Green Herb، ثم 1 Milk.
+Reward: a Six Shooter or a Branch.	المكافأة: Six Shooter أو Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: عملات للحركات.
+Chain Action: two shots at once, revolver.	Chain Action: طلقتان معًا، مسدس.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower وDesperado: وابل على الهدف ومن حولك، مسدس.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking وPiercing Shot: طلقات دقيقة بالبندقية.
+Full Buster and Spread Attack: shotgun.	Full Buster وSpread Attack: بندقية الخرطوش.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: سرعة إطلاق الغاتلينغ.
+Ground Drift: mines from the grenade launcher.	Ground Drift: ألغام من قاذفة القنابل.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	البنادق: من المستوى 1 Branch [3]، ومن المستوى 24 Cyclone [1].
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	المسدسات: Six Shooter، ومن المستوى 35 Crimson Bolt [1].
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	الغاتلينغ: من المستوى 14 Rolling Stone [1]، ومن المستوى 35 Black Rose [1].
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	تُباع في Alberta (alberta_in 176,81) وIzlude (izlude_in 72,102). اشترِ الطلقات من هناك أيضًا.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit وBoots وMuffler؛ لا حاجة إلى درع يد مع السلاح الناري.
+^0000FFTraveler's guide^000000	^0000FFدليل السفر^000000
+I will help you get anywhere. Where are we going?	سأساعدك على الوصول إلى أي مكان. إلى أين نذهب؟
+Big cities	المدن الكبيرة
+Distant lands	البلاد البعيدة
+By airship	بالمنطاد
+Islands and special places	الجزر والأماكن الخاصة
+The New World	العالم الجديد
+^0000FFBig cities^000000	^0000FFالمدن الكبيرة^000000
+Near cities, by Kafra	المدن القريبة، مع Kafra
+The other cities, faster	مدن أخرى، أسرع
+On foot	مشيًا
+^0000FFNear cities, by Kafra^000000	^0000FFالمدن القريبة، مع Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra هي أسرع طريق. تقف عند كل بوابة في Prontera. الأسعار من Prontera:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen وPayon وMorroc: 1,200 zeny لكل منها.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1,800 zeny. السفينة من Izlude أرخص: Edgar (izlude 182,195)، 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude ثم Aldebaran، المجموع 2,400 zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: انتقال آخر في Aldebaran، المجموع 3,600 zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: عبر Morroc، المجموع 3,000 zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: عبر Morroc وComodo، المجموع 4,800 zeny.
+^0000FFThe other cities, faster^000000	^0000FFمدن أخرى، أسرع^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch وLighthalzen وHugel: المنطاد إلى Juno، ثم الرحلة الداخلية.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: القطار من Einbroch، 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: المنطاد الدولي، ثم خريطة واحدة مشيًا.
+Veins: on foot from Rachel.	Veins: مشيًا من Rachel.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus في Aldebaran (168,168)، مجانًا.
+Niflheim: on foot from Umbala.	Niflheim: مشيًا من Umbala.
+^0000FFOn foot^000000	^0000FFمشيًا^000000
+^0000FFDistant lands^000000	^0000FFالبلاد البعيدة^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	سفن من Alberta، 10,000 zeny لكل رحلة، بلا مهمة:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103)، فقط عند المستوى الأساسي 99 ومستوى المهنة 70.
+^0000FFBy airship^000000	^0000FFبالمنطاد^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	كل رحلة تكلف 1,200 zeny أو 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	الدولي: Izlude وJuno وRachel. الصعود في Izlude (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	الداخلي: Juno وEinbroch وLighthalzen وHugel. تُختار الرحلة في مطار Juno عند Airport Staff.
+^0000FFIslands and special places^000000	^0000FFالجزر والأماكن الخاصة^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor في Izlude (201,181)، 150 zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal في Prontera (114,77) أو Odgnalam في Izlude (182,192) وAlberta (200,151)، 1,000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: اسأل أولًا Grandpa Turtle عن الطريق (alberta_in 23,104)، ثم Sailor في Alberta (247,122)، 10,000 zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman في Hugel (209,109)، 800 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper في Izlude (171,185)، للمتزوجين فقط، 100,000 zeny.
+^0000FFThe New World^000000	^0000FFالعالم الجديد^000000
+Teleporting cats of mid_camp	قطط الانتقال في mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide وManuk وMora وEclage وEl Dicastes تقع خلف الصدع. طريق مختصر من المستوى 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer في Prontera (124,76) ينقلك إلى مقر Eden.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): ساعد التجار وادفع 50,000 zeny.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) ستنقلك أبعد.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): اختر To the other world! وستكون في مخيم mid_camp.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	الطريق الطويل: مهمة Ash Vacuum، ابدأ عند Recruiter for the Brave في قلعة Prontera (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFقطط الانتقال في mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide أو Manuk: القطة No.4 (mid_camp 207,234)، 10,000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: القطة No.3 (spl_fild02 53,242)، 55,000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: القطة No.2 (bif_fild02 293,325)، 15,000 zeny. عند البوابة املأ الأوراق لدى Immigration Officer (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: القطة No.5 (man_fild02 135,49)، 20,000 zeny. تحتاج إلى Ring of the Ancient Wise King ودعوة.
+^0000FFAdventurer's guide^000000	^0000FFدليل المغامرين^000000
+Looking for a fight and a good loot? Ask me!	تبحث عن معارك وغنائم جيدة؟ اسألني!
+Free entry	دخول مجاني
+Paid entry	دخول مدفوع
+Entry after a quest	الدخول بعد مهمة
+Where to get quests	أين تأخذ المهام
+^0000FFFree entry^000000	^0000FFدخول مجاني^000000
+Just come. See your coordinates with the /where command.	اذهب إلى هناك فحسب. ترى إحداثياتك بالأمر /where.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: حقول Morroc، moc_fild04 219,327 وmoc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): الجزيرة، izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 أو mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: برج Geffen، gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10، عبر قرية الأورك in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304، ثم glast_01
+Pyramid: moc_ruins 54,161	الأهرام: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	أبو الهول: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower وAldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358؛ 25,214؛ 332,175 وحقول Comodo وUmbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07، ثم الكهف jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon، الطابق 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: الفتحة المفتوحة في bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFدخول مدفوع^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163)، 5,000 zeny؛ وبعد مهمة الـ Guide في البرج 3,000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122)، 10,000 zeny. تحتاج إلى مهمة، انظر "الدخول بعد مهمة".
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198)، مجانًا.
+^0000FFEntry after a quest^000000	^0000FFالدخول بعد مهمة^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): انضم إلى المتطوعين. البداية: Recruiter (prt_in 88,105). المدخل: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: مهمة Turtle Island. البداية: Grandpa Turtle (alberta_in 23,104)، ثم Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: مهمة Amatsu وFeudal Lord Permit في الحقيبة. البداية: Gate Soldier (amatsu 164,174). المدخل: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet في الحقيبة. المدخل: Hidden Cave (gef_fild09 296,59)، مهمة Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: مهمة Kiel Hyre. البداية: Pub Master (yuno_in01 35,179). المدخل: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: البس Grandpa Beard وGeek Glasses وLaboratory Permit (مهمة lhz_cube). المدخل: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: مهمة معبد Rachel. البداية: Nemma (ra_temple 116,174). المدخل: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon، الطابقان 2-3: 40 Pestle، المستوى 60+ (مهمة Baba Yaga). البداية: Csar Alexsay III (mosk_in 131,92). المدخل: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island والدير: مهمة Nameless Island. البداية: على المنطاد الدولي (airplane_01). القارب: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	المخيم قرب Thor Volcano: مهمة Thor Volcano. البداية: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: مهمة Splendide. البداية: Splendide Guard (spl_in01 32,306). الأثر: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: البس Ring of the Ancient Wise King، مهمة El Dicastes. البداية: Soldier (mid_campin 111,120). المدخل: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes عبر Manuk: Ring of the Ancient Wise King ودعوة. البداية: Guard Aello (mid_campin 93,114). المدخل: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: أسطورة Dewata (Shining Cendrawasih Feather). البداية: dew_fild01 57,274. المدخل: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: مهمة مستشفى Malaya. البداية: Nurse (malaya 55,72). المدخل: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFأين تأخذ المهام^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	مجموعة Eden: لوحات مهام حسب المستوى. انظر "من أين أبدأ؟"، "مجموعة Eden".
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	الصيد: لوحات Eden وشخصيات NPC في المدن. ترى تقدمك في نافذة المهام، Alt+U.
+Boards with a description stand at the entrance to most dungeons.	عند معظم مداخل الكهوف توجد لافتة فيها شرح.
+^0000FFSpecial quests^000000	^0000FFالمهام الخاصة^000000
+You will not find these stories on any other server!	لن تجد هذه القصص في أي سيرفر آخر!
+Services	الخدمات
+Coins and tasks	العملات والمهام
+Hats and weapons	القبعات والأسلحة
+Essences	الجوهر
+^0000FFServices^000000	^0000FFالخدمات^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173) تغيّر لغة اللعبة للحساب كله.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing وIncrease AGI بالمستوى 10، وMagnificat وGloria وAssumptio بالمستوى 5.
+Pets fight together with their master and give bonuses.	الحيوانات الأليفة تقاتل مع صاحبها وتعطي مكافآت.
+^0000FFCoins and tasks^000000	^0000FFالعملات والمهام^000000
+Tasks of the Researcher	مهام الباحث
+Grandpa Panas	الجد Panas
+The Shady Dealer	التاجر المريب
+^0000FFTasks of the Researcher^000000	^0000FFمهام الباحث^000000
+Start: Researcher (geffen_in 161,38).	البداية: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	تحتاج إلى: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	المكافأة: 1 Bronze Coin لكل مهمة، ومهمة جديدة كل ساعة.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) يبدّل العملات: 100 Bronze = 1 Silver، و100 Silver = 1 Gold، وبالعكس.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) يتعامل بـ Bronze Coin.
+^0000FFGrandpa Panas^000000	^0000FFالجد Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	البداية: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	تحتاج إلى: 1 Candy وإكمال المهمتين Lost Child وRachel Sanctuary.
+Reward: access to the Black Market.	المكافأة: دخول Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	اسمع قصة العجوز وابحث عن الجندي Stepan قرب الجسر (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	ابحث عن قبر Ivan (orcsdun01 74,28) وعد إلى Stepan.
+Treat little Taras to a candy (rachel 191,57).	أعطِ الحلوى للصغير Taras (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	تحدث مع Danylo في الدير (ra_temin 170,148).
+Return to Grandpa Panas.	عد إلى الجد Panas.
+^0000FFThe Shady Dealer^000000	^0000FFالتاجر المريب^000000
+Start: Shady Dealer (prt_in 239,102).	البداية: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	تحتاج إلى: 1 Silver Coin.
+Reward: Jewel Box.	المكافأة: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFالقبعات والأسلحة^000000
+The Peco Master	خبير Peco
+The Bloody Branch	Bloody Branch
+The flying angel wings	أجنحة الملاك الطائر
+The story of capoeira	قصة الكابويرا
+The weeping widow	الأرملة الباكية
+^0000FFThe Peco Master^000000	^0000FFخبير Peco^000000
+Start: Peco Master (aldebaran 177,102).	البداية: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	تحتاج إلى: 10,000 Peco Peco Feather و1 Halo و1 Gold وGrand Peco Card لعرضها.
+Reward: Pecopeco Hairband.	المكافأة: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	يمكنك إحضار الريش على دفعات: الخبير يتذكر كم استلم.
+He only looks at the Grand Peco Card, the card stays with you.	ينظر إلى Grand Peco Card فقط، والبطاقة تبقى معك.
+The hairband will bear your name.	سيحمل رباط الرأس اسمك.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	البداية: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	تحتاج إلى: 100 Dead Branch وSumptuous Feast وBlack Cat Doll وAlcohol و100 zeny.
+Reward: Bloody Branch.	المكافأة: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFأجنحة الملاك الطائر^000000
+Start: Old Dreamer (prt_in 156,24).	البداية: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	تحتاج إلى: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	المكافأة: Flying Angel، سرعة الهجوم والجري +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	الراوي العجوز في Aldebaran (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	الراهب في Payon (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	ابن الحداد في Geffen (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	شبح الحداد في Niflheim (163,101): سيرفض ثلاث مرات، فأصرّ على طلبك.
+Return to the dreamer with the items.	عد إلى الحالم ومعك الأغراض.
+^0000FFThe story of capoeira^000000	^0000FFقصة الكابويرا^000000
+Start: Master Rodrigo (umbala 67,144).	البداية: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	المكافأة: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	استمع إلى شيوخ Umbala الثلاثة: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	تعلم من ثلاثة معلمين في Comodo: الحركة (190,162)، والموسيقى (160,280)، والضربات (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	عد إلى Rodrigo واهزم الدخلاء في Comodo (79,344).
+Take the reward from Rodrigo.	خذ المكافأة من Rodrigo.
+^0000FFThe weeping widow^000000	^0000FFالأرملة الباكية^000000
+Start: Weeping Widow (louyang 128,150).	البداية: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	تحتاج إلى: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	المكافأة: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	أمين الأرشيف (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	الراهب الأعمى (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	روح البحيرة ستعطيك خيطًا (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	المعلم Ten يخيط القبعة (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFالجوهر^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	اختر طرفًا في الحرب الأبدية: النظام المقدس أو الأتباع أو الليكان. الجوهر يمنحك قوة، لكن الاختيار مرة واحدة فقط. وإن ضاع الأثر بقي الجوهر معك.
+The common beginning	البداية المشتركة
+The Holy Order	النظام المقدس
+The Familiars	الأتباع
+The Lycans	الليكان
+^0000FFThe common beginning^000000	^0000FFالبداية المشتركة^000000
+The beginning is the same for all three:	البداية واحدة للثلاثة:
+The library shelves (prt_in 176,66): find an old manuscript.	الخزانة في المكتبة (prt_in 176,66): ابحث عن المخطوطة القديمة.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	فرسان القلعة: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): ابحث عن 5 قطع في الخزائن أعلاه وعد إليه.
+^0000FFThe Holy Order^000000	^0000FFالنظام المقدس^000000
+Start: Holy Order Captain (prt_gld 160,77).	البداية: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	تحتاج إلى: 1500 Wolf Claw و1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	المكافأة: Holy Order Relic: DEX +2 وVIT +1، و+2% ضرر ونقاط خبرة ضد الحيوانات وعديمي الشكل والشياطين والموتى الأحياء.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	الحارس (prontera 235,42) سيسمح لك بالوصول إلى Recruiter Conrad.
+Sign the contract, listen to the story and bring the trophies.	وقّع العقد واسمع القصة وأحضر الغنائم.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	أقسم أمام الشيوخ الخمسة: prt_castle (122,170)، gef_tower (104,34)، glast_01 (199,91)، aldebaran (46,179)، yuno_pre (79,28).
+Return to Conrad.	عد إلى Conrad.
+^0000FFThe Familiars^000000	^0000FFالأتباع^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	البداية: Eugene مرة أخرى بعد 5 دقائق، ثم Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	تحتاج إلى: 6 Cursed Water وSakkat وCoat وبعض zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	المكافأة: Familiar Power: STR +2 وLUK +1، و+5% ضرر ونقاط خبرة ضد الحيوانات وعديمي الشكل.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim، بهذا الترتيب: Helge (123,122)، Einar (178,189)، Griselda (310,57)، Gunther (179,83)، Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	كبير الخدم (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	ساعد أقاربه: Menhel (payon_in02 28,31)، Faust (morocc 249,290)، Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	عد إلى كبير الخدم، ثم إلى Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFالليكان^000000
+You need: 500 Meat and 10 Holy Water.	تحتاج إلى: 500 Meat و10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	المكافأة: Lycan Fury: AGI +2 وINT +1، و+5% ضرر ونقاط خبرة ضد الشياطين والموتى الأحياء.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132)، ثم Lucian زعيم القطيع (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): رافقه عبر prt_maze02 (99,16)، prt_maze01 (98,168), (110,19), (180,71).
+Return to Lucian.	عد إلى Lucian.
+^0000FFQuests with rewards^000000	^0000FFمهام بمكافآت^000000
+What would you like to get? Choose the kind, then the page, then the item.	على ماذا تريد أن تحصل؟ اختر النوع ثم الصفحة ثم الغرض.
+Hats	القبعات
+Masks and glasses	الأقنعة والنظارات
+Mouth	الفم
+Armor and the rest	الدروع وغيرها
+^0000FFHats (1/10)^000000	^0000FFالقبعات (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFالقبعات (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFالقبعات (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFالقبعات (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFالقبعات (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFالقبعات (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFالقبعات (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFالقبعات (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFالقبعات (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFالقبعات (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	أين: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	تحتاج إلى: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	أين: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	تحتاج إلى: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	أين: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	تحتاج إلى: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	أين: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	تحتاج إلى: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	أين: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	تحتاج إلى: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	أين: مسافر (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	تحتاج إلى: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	أين: فتاة زينة الشعر (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	تحتاج إلى: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	أين: الجد (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	تحتاج إلى: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	تحتاج إلى: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	أين: ممثلة شركة Kafra (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	تحتاج إلى: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	أين: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	تحتاج إلى: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	تحتاج إلى: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	أين: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	تحتاج إلى: نقاط Kafra: 5,000 أو 7,000 أو 10,000.
+This is a lottery, the prize is random: you may get another item.	هذه قرعة والجائزة عشوائية: قد تحصل على غرض آخر.
+Where: Vagrant Cain, xmas (240,297).	أين: Vagrant Cain, xmas (240,297).
+You need: 1000 Bloody Coin.	تحتاج إلى: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	تحتاج إلى: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	تحتاج إلى: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	تحتاج إلى: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	تحتاج إلى: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	أين: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	تحتاج إلى: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	تحتاج إلى: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	تحتاج إلى: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	أين: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	تحتاج إلى: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	أين: شاب (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	تحتاج إلى: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	أين: المقايض (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	تحتاج إلى: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	تحتاج إلى: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	أين: سيدة غامضة (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	تحتاج إلى: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	أين: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	تحتاج إلى: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	تحتاج إلى: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	أين: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	تحتاج إلى: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	أين: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	تحتاج إلى: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	تحتاج إلى: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	أين: ظل أسود (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	تحتاج إلى: Empty Test Tube.
+Only at level 99/70.	فقط عند المستوى 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	تحدث مع السمكة Fishee، وخذ عينة ماء من البركة التي تذكرها (bif_fild02) وعد.
+Where: Arjen, geffen (129,148).	أين: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	تحتاج إلى: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	أين: فتاة من Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	تحتاج إلى: Lotus.
+Where: Old dreamer, prt_in (156,24).	أين: حالم عجوز (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	تحتاج إلى: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	تحتاج إلى: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	أين: مسافر (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	تحتاج إلى: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	أين: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	تحتاج إلى: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	أين: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	تحتاج إلى: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	تحتاج إلى: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	تحتاج إلى: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	أين: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	تحتاج إلى: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	أين: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	تحتاج إلى: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	أين: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	تحتاج إلى: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	أين: زعيم القبيلة Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	تحتاج إلى: 15 Cendrawasih Feather.
+Level 60+.	المستوى 60+.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	استرق السمع إلى الحديث قرب الكوخ (dew_fild01 57,274)، وتحدث مع الحكيم Kashyapa (dew_in01 22,48) ومع الزعيم.
+Hand over the feathers and go to Kashyapa.	سلّم الريش واذهب إلى Kashyapa.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	ثم أوصل Satay واحدًا بعد آخر: المحارب (dew_fild01 78,288)، ومدير القبيلة (dew_fild01 185,300)، وحارس Krakatau (dewata 235,56)، ومدير المعبد (dewata 78,192).
+Return to the chief after each one.	بعد كل واحد عد إلى الزعيم.
+Where: Nine Tail, pay_dun03 (48,84).	أين: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	تحتاج إلى: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	تحتاج إلى: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	أين: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	تحتاج إلى: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	تحتاج إلى: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	تحتاج إلى: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	تحتاج إلى: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	أين: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	تحتاج إلى: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	أين: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	تحتاج إلى: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	أين: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	تحتاج إلى: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	أين: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	تحتاج إلى: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	ابدأ عند حارس Eclage (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	ثم Yube (eclage 191,200): Yube يبدّل Dustball بالشموع.
+Glaces (283,275): the candles.	Glaces (283,275): شموع.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	اسأل Shul (265,166) وTato (137,169) وMoreng (266,216) عن أعمارهم.
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	العجوز (ecl_in01 60,71)، والمسافر (ecl_fild01 97,315)، وبائع الحقائب (ecl_in01 70,88)، ومرة أخرى Moreng، وGlaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	بيت Yube (المدخل eclage 292,265): Yube، وساعي البريد (ecl_in01 44,53)، وOliver (بلوط)، وDu Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	أين: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	تحتاج إلى: أي عدد من Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	تحتاج إلى: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	تحتاج إلى: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	أين: خبير Peco (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	تحتاج إلى: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	أين: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	تحتاج إلى: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	أين: معلّم (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	تحتاج إلى: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	أين: الجدة (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	تحتاج إلى: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	تحتاج إلى: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	تحتاج إلى: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	أين: فتاة ثرية (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	تحتاج إلى: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	أين: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	تحتاج إلى: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	أين: رجل غريب (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	تحتاج إلى: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	تحتاج إلى: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	أين: Lindsay الجميلة (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	تحتاج إلى: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	تحتاج إلى: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	تحتاج إلى: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	تحتاج إلى: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	أين: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	تحتاج إلى: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	تحتاج إلى: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	تحتاج إلى: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	تحتاج إلى: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	أين: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	تحتاج إلى: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	أين: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	تحتاج إلى: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	أين: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	تحتاج إلى: بطاقة واحدة من كل من: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	اسمع القصة أولًا ووافق.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	سلّم كل شيء وواصل المجيء: فرصة 1 من 10 يجب أن تنجح مرتين.
+Where: Mater, einbech (70,222).	أين: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	تحتاج إلى: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	تحتاج إلى: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	تحتاج إلى: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	أين: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	تحتاج إلى: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFالأقنعة والنظارات (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFالأقنعة والنظارات (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	أين: رجل العضلات (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	تحتاج إلى: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	أين: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	تحتاج إلى: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	تحتاج إلى: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	أين: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	تحتاج إلى: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	تحتاج إلى: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	أين: ? (NPC بلا اسم), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	تحتاج إلى: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	تحتاج إلى: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	أين: مساعد الابتسامة (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	تحتاج إلى: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	تحتاج إلى: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	تحتاج إلى: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	أين: حدّاد (Blacksmith), geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	تحتاج إلى: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFالفم^000000
+Where: Boy, lighthalzen (360,313).	أين: فتى (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	تحتاج إلى: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	أين: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	تحتاج إلى: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	أين: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	تحتاج إلى: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	هذه مهمة الأتباع. كل الخطوات في "المهام الخاصة"، "الجوهر".
+Where: Recruiter Conrad, prt_in (116,20).	أين: مسؤول التجنيد Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	تحتاج إلى: أي عدد من Wolf Claw, أي عدد من Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	أين: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	تحتاج إلى: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	هذه مهمة الليكان. كل الخطوات في "المهام الخاصة"، "الجوهر".
+Where: Boy, payon_in02 (25,71).	أين: فتى (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	تحتاج إلى: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFالأسلحة^000000
+Daggers	الخناجر
+Swords	السيوف
+Spears	الرماح
+Axes	الفؤوس
+Maces and staves	الهراوات والعصي
+Bows	الأقواس
+Knuckles	القبضات
+Instruments, whips and books	الآلات الموسيقية والسياط والكتب
+Guns	الأسلحة النارية
+Shurikens and the rest	shuriken وغيرها
+^0000FFDaggers (1/3)^000000	^0000FFالخناجر (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFالخناجر (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFالخناجر (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	أين: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	تحتاج إلى: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	مكافأة أن تصبح Ninja. الخطوات في "من أين أبدأ؟"، "اختيار المهنة".
+Where: Craftsman Kaibara, que_ng (72,34).	أين: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	تحتاج إلى: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	أين: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Muscovite, Agate, Citrine.
+Level 80+.	المستوى 80+.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	تحدث مع الـ NPC، ثم مع Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	عد واكتب بالضبط: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	سلّم الأغراض واذهب مرة أخرى إلى Bill Thayer: سيقول أي أحجار تحتاج.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	اربح لعبة حجر ورقة مقص 2 من 3 مرات (عند الخسارة ينقص 30 حجرًا).
+You get one of the two: Byeollungum or Combat Knife.	ستحصل على واحد من اثنين: Byeollungum أو Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	ستحصل على واحد من اثنين: Exorciser أو Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	أين: عضو نقابة Rogue (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	تحتاج إلى: مهمة مهنة Rogue.
+Given together with the profession if your job level is 40-49.	يأتي مع المهنة إذا كان مستوى مهنتك 40-49.
+Given together with the profession if you come at job level 50.	يأتي مع المهنة إذا جئت بمستوى المهنة 50.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	تحتاج إلى: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	أين: رجل غامض (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	تحتاج إلى: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	أين: شاب (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	تحتاج إلى: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	تحتاج إلى: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	تحتاج إلى: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	أين: سكين على الأرض, gon_fild01 (245,257).
+You need: nothing.	تحتاج إلى: لا شيء.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	تحدث مع Han Ran Jiao (gonryun 237,226) والتقط السكين من هذه الخانة.
+You can keep the knife or give it back and get potions.	يمكنك الاحتفاظ بالسكين، أو إعادتها وأخذ جرعات.
+Where: Digotz, lhz_in02 (201,210).	أين: Digotz, lhz_in02 (201,210).
+Level 50+.	المستوى 50+.
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	تحدث مع Digotz وMaku (lighthalzen 337,232) وتنقل بينهما حتى يرسلاك إلى Juno.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	هناك الطلاب (yuno_in04 107,14 and 96,106) والكتب (yuno_in04 168,117) وفيها Friend's Diary.
+Take the diary to Maku and return to Digotz.	احمل المذكرات إلى Maku وعد إلى Digotz.
+Where: Hibilaithan, umbala (163,257).	أين: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Muscovite.
+Level 70+.	المستوى 70+.
+The NPC thinks of a monster.	الـ NPC يفكر في وحش.
+If you guess it, you get the weapon.	إذا خمّنته حصلت على السلاح.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	وإلا نقص 10 أحجار، حاول من جديد. تحتاج إلى مهمة لغة Umbala (الزعيم، um_in 39,122: 10 Oil Paper و5 Slick Paper و1 Squid Ink و1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	أين: رجل مريب (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	تحتاج إلى: 9,400 zeny.
+The NPC simply sells it.	الـ NPC يبيعه ببساطة.
+Where: Thief Trainer, moc_ruins (66,164).	أين: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	تحتاج إلى: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	درس لـ Thief: استمع إلى المدرب ونفّذ المهام.
+Where: Master Weapon Craftsman, que_ng (23,70).	أين: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	تحتاج إلى: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	تحتاج إلى: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFالسيوف (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFالسيوف (2/2)^000000
+Where: Tabezthan, um_in (156,77).	أين: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	أين: السيد Gray (Sir Gray), prt_in (87,92).
+You need: Steel.	تحتاج إلى: Steel.
+Where: Hein, niflheim (187,280).	أين: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	عد واكتب بالضبط: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	ستحصل على واحد من اثنين: Dragon Slayer أو Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	ستحصل على واحد من اثنين: Edge أو Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	تحتاج إلى: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	تحتاج إلى: أغراض كثيرة في كل خطوة.
+The long quest of the Doomed Swords.	مهمة طويلة عن سيف نهاية العالم.
+Level 26+, job level 21+.	المستوى 26+، مستوى المهنة 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	المرحلة 1، Comodo: المصطافون (comodo 206,310)، الزعيم (cmd_in02 32,140)، المصطافون مرة أخرى، Toruna (comodo 88,97)، Rakusa (comodo 164,291)، Kichiri (comodo 169,284)، Magatu (comodo 163,280)، Manzi (cmd_in02 189,99)، Hullaris (comodo 187,153)، Nigirboran (beach_dun3 30,220)، ثم Hullaris مرة أخرى.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	المرحلة 2: Meteurengut (aldebaran 44,53): Sapphire وEmerald وShining Stone وRough Elunium وBlue Gemstone، ثم Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	المرحلة 3، Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf و10 Tooth of Bat وPiece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore و10 Acorn و5 Decayed Nail، ثم 2 Brigan وPhracon.
+The hut (mjolnir_02 170,193).	الكوخ (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	المرحلة 4: Walker (mjolnir_02 186,193): Emperium و3 Tentacle و25 Amulet وCoal وNecklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	العجوز (payon 248,159): 20 Yellow Potion، ثم Coal و3 Trunk و3 Old Hilt و50 Ogre Tooth وFoolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	المرحلة 5: الشاب: بالضبط 9 Ruby و6 Blade of Darkness و9 Bloody Edge و1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	المكافأة عشوائية: Grimtooth 50%، Mysteltainn 30%، Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	أين: حدّاد (Blacksmith), geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	تحتاج إلى: Green Potion, Yggdrasil Seed, حتى 3 Aloe, حتى 10 Witched Starsand, حتى 5 Burning Heart, حتى 5 Ice Cubic, أحيانًا Witherless Rose; في النهاية Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Level 51+.	المستوى 51+.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: الرئيس (gon_in 17,93)، صاحبة المكان (152,35)، الضيف المخمور (165,16، Green Potion)، ثم الرئيس مرة أخرى.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	ابحث عن الآثار في gon_dun01 وgon_dun02 وgon_dun03، ثم عن الجثة (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	عد إلى الرئيس، ومنه إلى الغريب (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	الحداد في Geffen، والفتاة (geffen_in 106,106)، والشاب (prontera 275,86)، والفتاة (yuno 208,164)، والباب (yuno_in01 104,94)، والطبيب (yuno_in01 99,101) الذي يحضّر Aloevera.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	احمله إلى الفتاة في Geffen وعد إلى الحداد ومعك المواد.
+Where: Bazo, umbala (117,285).	أين: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Citrine.
+If you do not, minus 10 stones, try again.	وإلا نقص 10 أحجار، حاول من جديد.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	تحتاج إلى: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	تحتاج إلى: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	أين: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	تحتاج إلى: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	أين: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	تدريب Swordman: Bash 10، ثم Increase HP Recovery وProvoke وEndure وSword Mastery وMagnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	في الطريق ستحمل رسالة إلى الفارس Dequ'ee (geffen 154,143).
+You get the sword at the end.	ستحصل على السيف في النهاية.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	أين: صندوق كنز, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	تحتاج إلى: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	مهمة كنز Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	الرجل الرث (morocc 143,63)، عصابة Z (morocc 102,298)، الصندوق (moc_fild18 108,116)، عصابة Z مرة أخرى، الرجل المختبئ (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	اذهب إلى الصندوق ضمن فريق من 2 أو أكثر واكتب OpenSesame.
+If it does not open, type UnlockTreasure.	إن لم يُفتح فاكتب UnlockTreasure.
+^0000FFSpears^000000	^0000FFالرماح^000000
+Where: Kayron, niflheim (240,193).	أين: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	عد واكتب بالضبط: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	ستحصل على واحد من اثنين: Longinus's Spear أو Brionac.
+Where: Reyghema, niflheim (99,268).	أين: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	عد واكتب بالضبط: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	ستحصل على واحد من اثنين: Tjungkuletti أو Brocca.
+^0000FFAxes^000000	^0000FFالفؤوس^000000
+Where: Guarnien, alberta_in (70,51).	أين: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	تدريب Merchant: Enlarge Weight Limit 4 وItem Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	ستحصل على واحد من اثنين: Great Axe أو Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	تحتاج إلى: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Pyroxene.
+Where: Gomer, yuno (179,174).	أين: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	تحتاج إلى: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	لـ Blacksmith وWhitesmith.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	أحضر كل شيء واختر الخيار الأخير. ستستعيد 150 Steel، ومع الفأس ستحصل على Pile Bunker.
+^0000FFMaces and staves^000000	^0000FFالهراوات والعصي^000000
+Where: Priest Praupin, prt_church (179,15).	أين: الكاهن Praupin (Priest Praupin), prt_church (179,15).
+You need: Receipt.	تحتاج إلى: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	تدريب Acolyte: خذ الإيصال من Sister Aste (prt_monk 230,106)، تعطيه في نهاية الدروس.
+Give it to Praupin and choose Clubs.	سلّمه إلى Praupin واختر Clubs.
+You need: 2000 Bloody Coin.	تحتاج إلى: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	تحتاج إلى: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	تحتاج إلى: أولًا 10 Gold, 50 Steel, 10 Emperium؛ ثم 30 حجرًا: Turquoise.
+Give it to Praupin and choose Maces.	سلّمه إلى Praupin واختر Maces.
+Where: New Mage Manager, geffen (67,180).	أين: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	تحتاج إلى: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	تدريب Mage: استمع إلى الدروس وأحضر 10 Chrysalis.
+You get the staff after the last lesson.	ستحصل على العصا بعد الدرس الأخير.
+^0000FFBows^000000	^0000FFالأقواس^000000
+Where: Archer Guildsman, payon_in02 (64,71).	أين: عضو نقابة Archer (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	تحتاج إلى: أي عدد من Fine-grained Trunk, أي عدد من Solid Trunk, أي عدد من Barren Trunk, أي عدد من Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	أين: عضو نقابة Hunter (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	تحتاج إلى: مهمة مهنة Hunter.
+Where: Raiden Karus, pay_arche (103,165).	أين: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	تحتاج إلى: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	تدريب Archer، مستوى المهنة 5-39: Owl's Eye 3، ثم Vulture's Eye وDouble Strafe.
+The materials drop in the Byalan dungeon.	تسقط المواد في كهف Byalan.
+You need: Necklace of Wisdom.	تحتاج إلى: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	تحتاج إلى: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, ثم 30 حجرًا من كل من: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	ستحصل على واحد من اثنين: Berserk أو Rudra Bow.
+^0000FFKnuckles^000000	^0000FFالقبضات^000000
+Where: Master Rodrigo, umbala (67,144).	أين: المعلّم Rodrigo (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	هذه هي "قصة الكابويرا". كل الخطوات في "المهام الخاصة"، "القبعات والأسلحة".
+Where: Sensei Moohae, monk_in (99,58).	أين: المعلم Moohae (Sensei Moohae), monk_in (99,58).
+You need: the Monk profession quest.	تحتاج إلى: مهمة مهنة Monk.
+^0000FFInstruments, whips and books^000000	^0000FFالآلات الموسيقية والسياط والكتب^000000
+Where: High Bishop, prt_church (16,41).	أين: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	تحتاج إلى: مهمة مهنة Priest.
+Where: History Professor, yuno_in03 (62,176).	أين: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	تحتاج إلى: مهمة مهنة Sage.
+Given during the exam by the history professor.	يعطيها أستاذ التاريخ أثناء الامتحان.
+Where: Biology Professor, yuno_in03 (32,102).	أين: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	يعطيها أستاذ الأحياء أثناء الامتحان.
+Where: Physics Professor, yuno_in03 (244,31).	أين: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	يعطيها أستاذ الفيزياء أثناء الامتحان.
+Where: Bijou, job_duncer (95,93).	أين: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	تحتاج إلى: مهمة مهنة Dancer.
+Where: Calla, ein_in01 (31,138).	أين: Calla, ein_in01 (31,138).
+You need: Flower.	تحتاج إلى: Flower.
+^0000FFGuns (1/2)^000000	^0000FFالأسلحة النارية (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFالأسلحة النارية (2/2)^000000
+Where: Lab Director, que_ng (149,178).	أين: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	تحتاج إلى: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	أين: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	تحتاج إلى: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	تحتاج إلى: Butcher في الحقيبة.
+Gunslinger, level 68+.	Gunslinger، المستوى 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	أرِه Butcher: سيُفسده الـ NPC ويعطيك Crimson Bolt بدلًا منه.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	لاستعادة Butcher احمل 30 كرة من نوع واحد إلى Lab Director (que_ng 149,178)، ثم إلى Harrison: 10 Steel و2 Elunium و1 Oridecon و20 Coal وCrimson Bolt نفسه.
+Where: Vanessa, que_ng (185,180).	أين: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	تحتاج إلى: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	تحتاج إلى: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	تحتاج إلى: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Gunslinger, level 55+.	Gunslinger، المستوى 55+.
+Ask about the Drifter, bring everything and come once more.	اسأل عن Drifter وأحضر كل شيء وعد مرة أخرى.
+Where: Garrison, que_ng (182,85).	أين: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	تحتاج إلى: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	تحتاج إلى: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	تحتاج إلى: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	أين: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	تحتاج إلى: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFshuriken وغيرها^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	تحتاج إلى: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	أين: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	تحتاج إلى: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	تحتاج إلى: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	تحتاج إلى: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	تحتاج إلى: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	أين: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	تحتاج إلى: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	تحتاج إلى: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	تحتاج إلى: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	تحتاج إلى: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFالدروع وغيرها^000000
+Body armor	دروع الجسم
+Shields	دروع اليد
+Garments	العباءات
+Footwear	الأحذية
+Accessories	الحلي
+^0000FFBody armor^000000	^0000FFدروع الجسم^000000
+Where: Master Tailor, mora (105,176).	أين: الخياط البارع (Master Tailor), mora (105,176).
+You need: Mora Coin.	تحتاج إلى: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	أين: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	تحتاج إلى: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	الجزء التالي من تدريب Mage: مهمة نقابة Thief (Eirhan في هرم Morroc).
+You also get 3,000 zeny.	ستحصل أيضًا على 3,000 zeny.
+You need: Special Ninja Suit [1], 10 Dark Piece.	تحتاج إلى: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	أين: مدرّب المبتدئين (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	تحتاج إلى: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	تحتاج إلى: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	الدروس الأولى في مقر Eden. انظر "من أين أبدأ؟"، "مجموعة Eden".
+^0000FFShields^000000	^0000FFدروع اليد^000000
+Where: Boshuu, que_ng (28,50).	أين: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	تحتاج إلى: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	تحتاج إلى: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	أين: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	تحتاج إلى: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	أين: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	تحتاج إلى: Improved Arm Guard بلا فتحة, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	لـ Ninja. الفرصة 3 من 5؛ وعند الفشل تضيع المواد.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	أخوه Basshu (que_ng 28,45) يصنع دروع يد بلا فتحة: Arm Guard وMirror Shield، 20,000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	تحتاج إلى: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFالعباءات^000000
+Where: Fallen Angel, mal_in01 (15,16).	أين: الملاك الساقط (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	تحتاج إلى: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	أين: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	تحتاج إلى: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	أين: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	تحتاج إلى: أي عدد من Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	أين: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	تحتاج إلى: 930 zeny.
+Where: Strife, prontera (216,70).	أين: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	ما دمت Novice فتحدث مع هذا الـ NPC وقل إنك تريد أن تصبح أقوى.
+Take a profession and return.	احصل على مهنة وعد.
+The first lesson of the Swordman training: learn Bash 10 and return.	أول درس في تدريب Swordman: تعلم Bash 10 وعد.
+^0000FFFootwear^000000	^0000FFالأحذية^000000
+Where: The Blacksmith, moscovia (178,127).	أين: الحدّاد (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	تحتاج إلى: 25 Steel.
+Where: Chief, gon_in (17,93).	أين: الزعيم (Chief), gon_in (17,93).
+You need: Haedonggum [1].	تحتاج إلى: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	أين: خادم Hugin (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	تحتاج إلى: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFالحلي (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFالحلي (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFالحلي (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	أين: الوزير Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	تحتاج إلى: 3 Proof Of Sapha's Honor, 10 من كل من Hard Bloodstain وFrozen Piece Of Skin وCursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170)، Shay (dic_in01 245,119)، القطة BK (dic_fild01 231,174)، الصدع، ثم Shay مرة أخرى.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	اجمع 3 Proof وسلّمها إلى Adventurer Clerk (dic_in01 42,264) واصعد إلى الوزير.
+Do the task of his assistant (dic_in01 294,276) and return.	نفّذ مهمة مساعده (dic_in01 294,276) وعد.
+Where: Frede, dic_in01 (165,104).	أين: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	تحتاج إلى: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes، تحتاج إلى Ring of the Ancient Wise King.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	ساعد Frede في الشارع (dicastes01 117,262)، ثم زر أصدقاءها في الكهف: Brian وTyler وJohn وRose وBain وLash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	خذ bradium من Bouy (dic_in01 349,129) وأوصله إلى الأصدقاء وعد.
+Where: Chief Balrog, morocc (159,113).	أين: القائد Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	تحتاج إلى: 30 Live Coal, ثم 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	ابدأ عند Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	سلّم المواد إلى القائد وأرِ ورقته للحارس (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	في moc_fild21 (178,239) اهزم فصيلة الشر واحصل على Piece of Morocc Skin داخل الصدع.
+Return and choose one reward of three. This one: HP +50 and attack speed.	عد واختر واحدة من ثلاث مكافآت. هذه: HP +50 وسرعة الهجوم.
+Return and choose one reward of three. This one: CRI +5.	عد واختر واحدة من ثلاث مكافآت. هذه: CRI +5.
+Where: Fisherman, ayothaya (253,99).	أين: صياد السمك (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	تحتاج إلى: 1 Monster Food و50 zeny لكل محاولة.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	ابدأ عند Powerful-Looking Woman (ayothaya 233,105) واذهب إلى الصيد بالصنارة.
+The catch is random.	ما تصطاده عشوائي.
+When you catch an Engagement Ring, the fishing is over.	عندما تصطاد Engagement Ring ينتهي الصيد.
+Where: Hiel, ecl_in04 (109,215).	أين: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	تحتاج إلى: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	أين: مكان مخفي, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	تحتاج إلى: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	أين: رئيس الديوان (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	تحتاج إلى: مساعدة أهل Eclage.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	تحدث مع المسافرين (ecl_in01 32,52) والحارس (ecl_in01 82,70)، ثم مع Chief of Staff وMayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	نفّذ مهمة واحدة: Roy (ecl_fild01 205,86) أو Leo (eclage 112,40) أو الحارس (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	عد إلى العمدة، ثم إلى Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	أين: مدير لاعبي القطط (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	تحدث مع المدير، ومع القطة الغريبة (malangdo 127,111)، ومع اللاعبين: Eryu (161,197)، Stew (230,197)، Ketchup (244,144)، Eff (181,119).
+Agree to be a training partner and return in an hour.	وافق على أن تكون شريك التدريب وعد بعد ساعة.
+Where: Aged Stranger, mosk_fild01 (86,104).	أين: غريب مسن (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	تحتاج إلى: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, ثم 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	مهمة جزيرة الحوت.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71)، Mr. Ibanoff (moscovia 135,49)، رحلة على سفينته.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	في الجزيرة تحدث مع الغريب، وأبحر مرة أخرى، وأحضر المواد، وواصل المجيء حتى ينتهي.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	تحتاج إلى: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	أين: صندوق في المكعب, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	فتّش الغرف (lhz_cube): أوراق ولوحات وصناديق وبراميل ومولد وطاولات وأسرّة وكؤوس وخزانة وقوارير.
+You will find three shapes.	ستجد ثلاثة أشكال.
+At the box type Oval, Cube and Polygon, each into its own hole.	عند الصندوق اكتب Oval وCube وPolygon، كل واحد في فتحته.
+Where: Adventurer Clerk, dic_in01 (42,264).	أين: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	تحتاج إلى: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	أكمل أولًا مهمة البعثة في المخيم (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) سيرسلك إلى سفير Sapha.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	تحدث مع Vyhannus، ثم مع Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	اذهب إلى El Dicastes وسجّل عند الموظف.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	أين: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	تحتاج إلى: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	أين: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	تحتاج إلى: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	تحتاج إلى: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	أين: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	تحتاج إلى: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	انضم أولًا إلى البعثة (Hibba Agip، mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	عالم اللغات (mid_campin 168,82)، والساحر (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	الجواهر في الحقول: الحمراء spl_fild02 (27,218)، والزرقاء man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	احملها إلى الساحر، ثم عد إلى عالم اللغات والميكانيكي.
+The mage again: you need an Unidentified Mineral.	الساحر مرة أخرى: تحتاج إلى Unidentified Mineral.
+Give the stone to the mechanic and come in an hour.	سلّم الحجر إلى الميكانيكي وعد بعد ساعة.
+Return and choose one reward of three. This one: SP +50 and faster casting.	عد واختر واحدة من ثلاث مكافآت. هذه: SP +50 وتعاويذ أسرع.
+Where: Bishop, prt_church (100,128).	أين: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	تحتاج إلى: العريس: Tuxedo, 1,300,000 zeny, Diamond Ring؛ العروس: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	زفاف: المستوى 45+.
+Both sign up, make a group of two and come to the bishop.	سجّلا أنتما الاثنان، وكوّنا فريقًا من شخصين، واذهبا إلى الأسقف.
+^0000FFOur features^000000	^0000FFمزايانا^000000
+Elemental mark	علامة العنصر
+Onslaught	الاندفاع
+Auto-trade	البيع التلقائي
+Mercenaries	المرتزقة
+Refining	التحسين
+Enchanting	سحر الأغراض
+Renting	استئجار الأغراض
+Web bank and web market	البنك والسوق على الموقع
+Storages by command	المخزن بالأمر
+^0000FFElemental mark^000000	^0000FFعلامة العنصر^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	اضرب الوحش بالعنصر الخطأ، فتصبح الضربة التالية على نقطة ضعفه أقوى بمرتين!
+How the mark works	كيف تعمل العلامة
+Rules of the mark	قواعد العلامة
+^0000FFHow the mark works^000000	^0000FFكيف تعمل العلامة^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	الضربة بعنصر ضعيف ضد الوحش (أقل من 100%) تضع عليه العلامة !
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	الضربة التالية تزيل العلامة. إذا كان عنصرها قويًا ضد الوحش (أكثر من 100%) تضاعف الضرر: 150% تصبح 300%، و200% تصبح 400%.
+Your companion can make the hit too.	يمكن أن تكون الضربة من رفيقك.
+Example: hit a water monster with fire, then with wind.	مثال: اضرب وحشًا مائيًا بالنار، ثم بالريح.
+^0000FFRules of the mark^000000	^0000FFقواعد العلامة^000000
+The mark lasts until the next hit.	تبقى العلامة حتى الضربة التالية.
+A miss does not remove it.	الضربة الضائعة لا تزيل العلامة.
+Works with magic too.	تعمل مع السحر أيضًا.
+Only against monsters, not on players and not in castles.	ضد الوحوش فقط، لا ضد اللاعبين ولا في القلاع.
+^0000FFOnslaught^000000	^0000FFالاندفاع^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	اضرب الوحش نفسه بالسلاح مرة بعد مرة، وستكون كل ضربة أقوى من سابقتها!
+How the onslaught works	كيف يعمل الاندفاع
+When the streak is reset	متى تنقطع السلسلة
+^0000FFHow the onslaught works^000000	^0000FFكيف يعمل الاندفاع^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	كل إصابة تزيد الهجوم 15%: 100%، 115%، 130%، 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	الحد 200%، ويُبلغ في الضربة رقم 8 على التوالي.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	مهارة الهجوم بالسلاح تنفق ما تجمّع، وتبدأ السلسلة من جديد. لذلك اشحن بالضربات العادية وأنهِ بمهارة قوية!
+A miss takes away one step.	الضربة الضائعة تُنقص درجة واحدة.
+^0000FFWhen the streak is reset^000000	^0000FFمتى تنقطع السلسلة^000000
+You hit another monster.	ضربت وحشًا آخر.
+You used an attack skill with a weapon.	استخدمت مهارة هجوم بالسلاح.
+You changed the weapon or the arrows.	غيّرت السلاح أو السهام.
+You died, teleported or left for another map.	مت أو انتقلت أو ذهبت إلى خريطة أخرى.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	السحر لا ينفق السلسلة. تعمل ضد الوحوش فقط وتجتمع مع علامة العنصر.
+^0000FFAuto-trade^000000	^0000FFالبيع التلقائي^000000
+Your shop trades while you sleep!	متجرك يبيع وأنت نائم!
+How to turn it on	كيف تشغّله
+What you should know	من المفيد أن تعرف
+^0000FFHow to turn it on^000000	^0000FFكيف تشغّله^000000
+You need a Merchant, a cart and the Vending skill.	تحتاج إلى Merchant وعربة ومهارة Vending.
+Open the shop as usual.	افتح متجرك كالمعتاد.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	اكتب @autotrade أو @at في الدردشة. ستُغلق اللعبة، لكن الشخصية تبقى واقفة وتبيع.
+^0000FFWhat you should know^000000	^0000FFمن المفيد أن تعرف^000000
+Only this character trades. You can play any other character of the same account at the same time.	هذه الشخصية وحدها تبيع. يمكنك اللعب بشخصية أخرى من الحساب نفسه في الوقت ذاته.
+The shop stands until everything is sold or until you log in with this character.	يبقى المتجر مفتوحًا حتى يُباع كل شيء أو حتى تدخل بهذه الشخصية.
+A server restart does no harm to the shop.	إعادة تشغيل السيرفر لا تُغلق المتجر.
+You get the zeny at once.	تحصل على zeny فورًا.
+The play time limit is not spent.	لا يُستهلك حد وقت اللعب.
+^0000FFMercenaries^000000	^0000FFالمرتزقة^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	استأجر مقاتلًا لمدة 30 دقيقة وسيقاتل إلى جانبك!
+Where to hire	من أين تستأجر
+Ranks and prices	الرتب والأسعار
+Loyalty	الولاء
+^0000FFWhere to hire^000000	^0000FFمن أين تستأجر^000000
+Spearmen: Prontera (41,337).	حامل الرمح: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	الرامي: قرية الرماة قرب Payon (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	المبارز: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	بجانب كل واحد تاجر جرعات للمرتزقة.
+^0000FFRanks and prices^000000	^0000FFالرتب والأسعار^000000
+Rank 1: from level 15, 7,000 zeny.	الرتبة 1: من المستوى 15، 7,000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	الرتبة 2: من 25، 14,000. الرتبة 3: من 35، 21,000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	الرتبة 4: من 45، 28,000. الرتبة 5: من 55، 35,000. الرتبة 6: من 65، 42,000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	الرتبة 7: من 75، 49,000 وولاء 50. الرتبة 8: من 85، 56,000 وولاء 100.
+Rank 9: from 90, 63,000 and loyalty 300.	الرتبة 9: من 90، 63,000 وولاء 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	الرتبة 10: من 95، بلا zeny، لكنها تأخذ 400 ولاء (يجب أن يكون لديك 500).
+^0000FFLoyalty^000000	^0000FFالولاء^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	يزداد عندما يقتل المرتزق وحوشًا بمستواه أو أعلى: 66 منها تعطي 1 نقطة.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	الوحوش الضعيفة (أدنى بـ 10 مستويات أو أكثر) لا تُحسب، والقوية تُحسب بعدة وحوش.
+If the mercenary dies: minus 1 point.	مات المرتزق: ناقص 1 نقطة.
+Each guild has its own score. See it with the @merc command.	لكل نقابة عدادها. تراه بالأمر @merc.
+^0000FFRefining^000000	^0000FFالتحسين^000000
+Weapons and armor can be refined up to +20.	يمكن تحسين الأسلحة والدروع حتى +20.
+What you need to refine	ماذا تحتاج للتحسين
+The safe limit	الحد الآمن
+HD protection	حماية HD
+^0000FFWhat you need to refine^000000	^0000FFماذا تحتاج للتحسين^000000
+Weapon: Oridecon, from +11 Bradium too.	السلاح: Oridecon، ومن +11 أيضًا Bradium.
+Armor: Elunium, from +11 Carnium too.	الدرع: Elunium، ومن +11 أيضًا Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	أجرة الحداد: سلاح بالمستوى 1 50 zeny، والمستوى 2 200، والمستوى 3 5,000، والمستوى 4 20,000، والدرع 2,000.
+^0000FFThe safe limit^000000	^0000FFالحد الآمن^000000
+Armor and level 4 weapons: up to +4.	الدروع والأسلحة بالمستوى 4: حتى +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	الأسلحة بالمستوى 3: حتى +5، والمستوى 2: حتى +6، والمستوى 1: حتى +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	بعد ذلك تنخفض الفرصة من 60% إلى 10% (الأسلحة بالمستويات 1-3: إلى 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX وLUK يزيدان الفرصة. الحداد يعرضها دائمًا قبل المحاولة.
+^0000FFHD protection^000000	^0000FFحماية HD^000000
+A normal refine breaks the item if it fails.	التحسين العادي يكسر الغرض عند الفشل.
+With HD materials the item does not break, it loses 3 levels.	مع مواد HD لا ينكسر الغرض، بل ينخفض 3 درجات.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	السلاح: HD Oridecon وHD Bradium. الدرع: HD Elunium وHD Carnium.
+^0000FFEnchanting^000000	^0000FFسحر الأغراض^000000
+An enchantment adds random bonuses to an item. The item never breaks!	السحر يعطي الغرض مكافآت عشوائية. ولا ينكسر الغرض أبدًا!
+How enchanting works	كيف يعمل السحر
+The Enchanter, prices	السحرة والأسعار
+Examples of bonuses	أمثلة على المكافآت
+The master's apprentice	تلميذ الحرفي
+What cannot be enchanted	ما لا يمكن سحره
+^0000FFHow enchanting works^000000	^0000FFكيف يعمل السحر^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	للغرض 4 خانات. الخانات التي لا تشغلها فتحات البطاقات مخفية، وفيها يوضع السحر. الغرض بفتحة 1 يحصل على 3 مكافآت، وبـ 4 فتحات لا يحصل على شيء.
+The cells are filled in order, the far ones give a stronger bonus.	تُملأ الخانات بالترتيب؛ وأبعد خانة تعطي مكافآت أقوى.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	المكافأة عشوائية. لم تعجبك؟ بدّلها بالسعر نفسه: التبديل ينجح دائمًا.
+^0000FFThe Enchanter, prices^000000	^0000FFالسحرة والأسعار^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter يقف قرب الحدادين في Prontera وGeffen وMorroc وPayon وAlberta وJuno وEinbroch وLighthalzen.
+1st cell: 100,000 zeny, always works.	الخانة 1: 100,000 zeny، تنجح دائمًا.
+2nd: 300,000 zeny, chance 70%.	الخانة 2: 300,000 zeny، الفرصة 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	الخانتان 3 و4: 500,000 zeny لكل منهما، الفرصة 40%.
+If it fails, you lose only the zeny.	عند الفشل لا تخسر إلا zeny.
+^0000FFExamples of bonuses^000000	^0000FFأمثلة على المكافآت^000000
+Weapon: strength, attack, damage by race, attack speed.	السلاح: القوة والهجوم والضرر ضد الأجناس وسرعة الهجوم.
+Shield and armor: health, protection from an element or a race.	درع اليد والدرع: الصحة والحماية من عنصر أو جنس.
+Shoes: running speed.	الحذاء: سرعة الجري.
+^0000FFThe master's apprentice^000000	^0000FFتلميذ الحرفي^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Apprentice Craftsman في Prontera يعطي الدروع إحصاءات عشوائية من +1 إلى +3 مقابل 400,000 zeny.
+^0000FFWhat cannot be enchanted^000000	^0000FFما لا يمكن سحره^000000
+Forged and named items.	الأغراض المصنوعة والتي تحمل اسمًا.
+Rented items.	الأغراض المستأجرة.
+Items that only MVPs drop.	الأغراض التي لا تسقط إلا من MVP.
+^0000FFRenting^000000	^0000FFاستئجار الأغراض^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	لا تملك ثمن غرض جيد؟ استأجره! وأجّر ما لا تحتاجه واكسب.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker يقف قرب Kafra في Prontera وGeffen وPayon وMorroc وAldebaran وEinbroch وLighthalzen وJuno. قائمة الأغراض واحدة في كل مكان.
+Rent an item	استئجار غرض
+Let out your item	تأجير غرضك
+What you cannot do with a rented item	ما لا يمكن فعله بغرض مستأجر
+^0000FFRent an item^000000	^0000FFاستئجار غرض^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	اختر الغرض وعدد الأيام. تدفع التأمين واليوم الأول فورًا.
+After that each day is paid by itself, even when you are not in the game.	بعد ذلك يُدفع كل يوم وحده، حتى وأنت خارج اللعبة.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	نفد zeny أو انتهت المدة: يعود الغرض إلى صاحبه ويعود التأمين إليك.
+You can extend with the @rentextend command. Up to 10 items at a time.	يمكنك التمديد بالأمر @rentextend. حتى 10 أغراض في وقت واحد.
+^0000FFLet out your item^000000	^0000FFتأجير غرضك^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	حدد سعر اليوم، والتأمين (من 5,000 zeny)، والمدة من 1 إلى 90 يومًا.
+Refine and cards are kept. You can put up up to 50 items.	التحسين والبطاقات تبقى. يمكنك عرض حتى 50 غرضًا.
+Take your income from the Broker, he keeps 2%.	خذ أرباحك من Broker، وهو يحتفظ بـ 2%.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFما لا يمكن فعله بغرض مستأجر^000000
+Put it into the storage or the cart, sell, trade or drop it.	وضعه في المخزن أو العربة، أو بيعه، أو مبادلته، أو رميه.
+Put a card into it.	تركيب البطاقات.
+Wear it in a castle during the War of Emperium.	لبسه في القلاع أثناء War of Emperium.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	انكسر: يُخصم 5,000 zeny من التأمين للإصلاح.
+^0000FFWeb bank and web market^000000	^0000FFالبنك والسوق على الموقع^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	البنك على الموقع مفتوح دائمًا في موقعنا uaro.kiev.ua. احفظ zeny فيه وأرسله بين شخصياتك. والمخزن على الموقع هناك أيضًا.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	السوق على الموقع مفتوح دائمًا في موقعنا uaro.kiev.ua. اشترِ وبع هناك بلا قيود اللعبة.
+^0000FFStorages by command^000000	^0000FFالمخزن بالأمر^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	اكتب @storage وسيُفتح مخزنك في أي مكان، حتى في أعماق كهف. يكلف 40 zeny كل مرة، كما عند Kafra.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	من المريح وضع الأمر على زر: اضغط Alt+M، واكتب @storage في أي سطر، وافتح المخزن بـ Alt مع رقم.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage يفتح مخزن النقابة في أي مكان بالطريقة نفسها. يكلف 80 zeny كل مرة.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	يجب أن تكون في نقابة ولك حق استخدام مخزنها. ويمكنك وضع هذا الأمر أيضًا على Alt+M.
+I will tell you everything about our world, so that you never get lost!	سأخبرك بكل شيء عن عالمنا، ولن تضل طريقك أبدًا!
+Main facts about the server	أهم ما في السيرفر
+Where do I start?	من أين أبدأ؟
+Traveler's guide	دليل السفر
+Adventurer's guide	دليل المغامرين
+Special quests	المهام الخاصة
+Quests with rewards	مهام بمكافآت
+Our features	مزايانا

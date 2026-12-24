@@ -127077,3 +127077,1478 @@ You can change it at the Sorceress in Prontera (139,173).	你可以在 Prontera 
   -3: (Memo point 2)  1: morocc   5: izlude         9: yuno     13: niflheim	  -3: (记录点 2)  1: morocc   5: izlude         9: yuno     13: niflheim
   -2: (Memo point 1)  2: geffen   6: aldebaran     10: amatsu   14: louyang	  -2: (记录点 1)  2: geffen   6: aldebaran     10: amatsu   14: louyang
   -1: (Memo point 0)  3: payon    7: xmas (lutie)  11: gonryun  15: start point	  -1: (记录点 0)  3: payon    7: xmas (lutie)  11: gonryun  15: 出生点
+[Guide of UaRO]	[UaRO 向导]
+^0000FFMain facts about the server^000000	^0000FF服务器要点^000000
+What is forbidden?	禁止什么？
+What is allowed?	允许什么？
+Play time limit	游戏时间限制
+Chat help	聊天帮助
+Go back	返回
+^0000FFWhat is forbidden?^000000	^0000FF禁止什么？^000000
+Remember what can get you muted, kicked or even banned.	请记住哪些行为会导致禁言、踢出甚至封号。
+Insults	侮辱他人
+Segregation and trolling	排挤与挑衅
+Duping and bugs	复制物品与漏洞
+^0000FFInsults^000000	^0000FF侮辱他人^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	严禁侮辱其他玩家！脏话同样不受欢迎：聊天、头衔、名字以及你写的任何文字里都不行。
+^0000FFSegregation and trolling^000000	^0000FF排挤与挑衅^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	任何形式、任何话题、任何场合的排挤、歧视和恶意挑衅都被禁止。
+^0000FFDuping and bugs^000000	^0000FF复制物品与漏洞^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	禁止复制物品和利用漏洞。如果你发现服务器上的漏洞，请用以下三种方式之一告诉管理团队：
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Discord 的 Bugs 频道：我们的管理员和 GM Sergio、VitalyMN 和 Plague 会关注。
+Our forum: uaro.kiev.ua/forum/	我们的论坛：uaro.kiev.ua/forum/
+E-mail: admin@uaro.kiev.ua	E-mail：admin@uaro.kiev.ua
+^0000FFWhat is allowed?^000000	^0000FF允许什么？^000000
+If you know what is forbidden on the server, everything else is allowed.	只要知道服务器禁止什么，其余一切都允许。
+Bots	挂机程序
+^0000FFBots^000000	^0000FF挂机程序^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	我们的服务器允许使用挂机程序。直接在 BornRok 里点 Bot 按钮，或从 GitHub 下载 uOK210：链接在我们的网站 uaro.kiev.ua 和 bornrok.com 上。
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	但我们有一个重要请求：请确保你的挂机程序在服务器上守规矩，否则会受到处罚。
+^0000FFPlay time limit^000000	^0000FF游戏时间限制^000000
+How it is counted	如何计算
+Commands of the time limit	时间限制命令
+^0000FFHow it is counted^000000	^0000FF如何计算^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	每个角色每天可以玩 8 小时。服务器时间午夜重新计算。
+Every character has its own counter: when one runs out of time, play another one.	每个角色单独计时：一个角色的时间用完了，就换另一个玩。
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	时间用完后，游戏会断开该角色。不要反复登录它：断开 10 次后，账号会被关闭 1 小时。
+A shop in auto-trade mode does not use up the time.	auto-trade 模式的商店不消耗时间。
+^0000FFCommands of the time limit^000000	^0000FF时间限制命令^000000
+@playtime: how much you played today and how much is left.	@playtime: 今天玩了多久，还剩多少。
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: 花 zeny 取回 60 分钟。输入不带数字的命令可以查看一分钟的价格。
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: 每分钟直接用 zeny 支付，不计入限制。zeny 用完时自动关闭。
+@autopay off: turn it off.	@autopay off: 关闭它。
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot 会替你把怪物掉落的物品放进背包。这是付费服务：开启期间每分钟收取 zeny。
+@autoloot on: turn it on, it picks up everything.	@autoloot on: 开启，拾取所有物品。
+@autoloot off: turn it off.	@autoloot off: 关闭它。
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: 只拾取掉落率 5% 或更低的稀有物品。
+@autoloot with nothing after it: is it on and how much a minute costs.	只输入 @autoloot：查看是否开启以及一分钟的价格。
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	zeny 用完时 autoloot 会关闭。注意背包负重！
+^0000FFChat help^000000	^0000FF聊天帮助^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	在聊天中输入 @h3，可以用你的语言查看我们所有命令的说明。下面是最有用的：
+Monsters and items	怪物与物品
+My character	我的角色
+Household	日常
+^0000FFMonsters and items^000000	^0000FF怪物与物品^000000
+@whereis name: where a monster lives and what it drops.	@whereis 名称：怪物住在哪里，会掉落什么。
+@mobinfo name: everything about a monster.	@mobinfo 名称：关于怪物的一切。
+@iteminfo item: everything about an item.	@iteminfo 物品：关于物品的一切。
+@whodrops item: who drops it.	@whodrops 物品：由谁掉落。
+@market item: who sells it and for how much.	@market 物品：谁在卖，卖多少钱。
+^0000FFMy character^000000	^0000FF我的角色^000000
+@quests: the quest journal.	@quests: 任务日志。
+@status: active effects and skill cooldowns.	@status: 当前效果与技能冷却。
+@achievements and @title: achievements and titles.	@achievements 和 @title：成就与头衔。
+@merc: your mercenary.	@merc: 你的佣兵。
+@showexp: show the experience you gain.	@showexp: 显示获得的经验。
+@cooking: cooking.	@cooking: 烹饪。
+^0000FFHousehold^000000	^0000FF日常^000000
+@storage and @gstorage: the storages.	@storage 和 @gstorage：仓库。
+@autotrade: your shop works without you.	@autotrade: 你不在时商店照常营业。
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: 见上面的主题。
+^0000FFWhere do I start?^000000	^0000FF从哪里开始？^000000
+Novice school	新手学校
+The Eden Group	Eden 团
+Choosing a profession	选择职业
+^0000FFNovice school^000000	^0000FF新手学校^000000
+The way there	怎么去
+What to do, step by step	一步一步做什么
+What you will get	你会得到什么
+^0000FFThe way there^000000	^0000FF怎么去^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	新角色出现在起始地点。你哪儿都不用去：Shion 就站在旁边 (new_zone01 53,114)。
+Talk to Shion and go over the bridge to the right, to the castle.	和 Shion 对话，然后过右边的桥前往城堡。
+Talk to the guard at the castle (144,116), and he will let you into the school.	和城堡旁的守卫对话 (144,116)，他会放你进学校。
+^0000FFWhat to do, step by step^000000	^0000FF一步一步做什么^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): 报名，50 zeny。
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): 游戏窗口。
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): First Aid 技能。
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): 道具与装备。
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): 仓库与传送。
+Then the training fields (new_zone03): your first monsters.	然后是训练场 (new_zone03)：你的第一批怪物。
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): 关于职业的谈话。
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): 性格测试或自己选择。他会直接把你送到未来职业的公会。
+^0000FFWhat you will get^000000	^0000FF你会得到什么^000000
+Novice potions, wings, magnifiers and some zeny.	新手药水、翅膀、放大镜和一些 zeny。
+Novice clothes: a suit, a hood, slippers, a shield.	新手服装：衣服、兜帽、拖鞋、盾牌。
+A weapon for the profession you choose.	适合你所选职业的武器。
+Free Kafra tickets: storage and teleport.	免费的 Kafra 券：仓库和传送。
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit 和课程经验。
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	不想上课？Final Instructor 会让你免试离开，但礼物会少一些。
+^0000FFThe Eden Group^000000	^0000FFEden 团^000000
+What is there	那里有什么
+Courses, levels 12-59	课程，等级 12-59
+Courses, levels 60-99	课程，等级 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	找到 Eden Teleport Officer。几乎每座城市都有：Prontera (124,76)、Izlude (131,148)、Geffen (132,66)、Payon (177,111)、Morroc (161,97)、Alberta (124,67)、Aldebaran (133,119)、Juno (144,189)。
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	在总部找到 Secretary Lime Evenor (27,35)，选择 Join the Eden Group。
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	你会得到 Eden Group Mark。请随身携带：没有它谁也不会理你。需要 2000 的空余负重。
+^0000FFWhat is there^000000	^0000FF那里有什么^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): 第一批课程、经验和 Tutorial Armor。
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	狩猎任务板：等级 11-25、26-40、41-55、56-70、71-85、86-90 和 91-99。可以同时接多个任务。
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): 增益状态。
+Clearchus (53,30): mercenaries.	Clearchus (53,30): 佣兵。
+Aperture (14,32): portals.	Aperture (14,32): 传送门。
+^0000FFCourses, levels 12-59^000000	^0000FF课程，等级 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) 按你的等级布置任务：
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19：Morroc 附近的沙漠。20-25：Prontera 下水道。奖励：帽子、披风、Boots I、Uniform I。
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32：Payon 洞穴。33-39：Ant Hell。奖励：Boots II、Uniform II 和武器 I。
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49：兽人村落。50-59：兽人洞穴，59 以上：海底城市。奖励：Boots III、Uniform III 和武器 II。
+Administrator Michael (112,96) gives the reward.	由 Administrator Michael (112,96) 发放奖励。
+^0000FFCourses, levels 60-99^000000	^0000FF课程，等级 60-99^000000
+Instructor Ur (23,35) teaches you further:	之后由 Instructor Ur (23,35) 教你：
+60-69: Comodo. 70-79: Glast Heim. 80-89: Einbroch. 90-99: Ice Cave.	60-69：Comodo。70-79：Glast Heim。80-89：Einbroch。90-99：Ice Cave。
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Blacksmith Thorn (111,83) 的奖励：Hat II、Manteau II、Boots IV、Uniform IV，70 级起还有武器 III。还有大量经验。
+^0000FFChoosing a profession^000000	^0000FF选择职业^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	以 Novice 身份学会 Basic Skill 9 后就可以选择职业。随心选吧：Prontera 的 Reset Girl (150,193) 可以重置技能和属性。
+Usual professions	普通职业
+Special professions	特殊职业
+^0000FFUsual professions^000000	^0000FF普通职业^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	生命最高的近战职业。能穿重甲，容错率高，适合作为第一个角色。弱点：SP 少，没有远程攻击。
+Where do I get the quest?	在哪里接任务？
+Which skills?	学什么技能？
+Which equipment?	用什么装备？
+Next profession?	下一个职业？
+^0000FFWhere do I get the quest?^000000	^0000FF在哪里接任务？^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	地点：Izlude，Swordman 公会，Swordman (izlude_in 74,172)。
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	条件：Novice，职业等级 10，Basic Skill 9。
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	要做什么：报名，在 10 分钟内通过三个大厅的障碍赛道。掉进坑里就爬上来，从该大厅重新开始。
+^0000FFWhich skills?^000000	^0000FF学什么技能？^000000
+Bash: a strong hit, your main damage.	Bash: 强力一击，你的主要伤害。
+Magnum Break: a fire hit around you.	Magnum Break: 对你周围的火焰打击。
+Provoke: makes a monster angry and lowers its defense.	Provoke: 激怒怪物并降低其防御。
+Endure: hits do not stop your steps.	Endure: 被打时不会停下脚步。
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: 生命恢复更快。
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery 和 Two-Handed Sword Mastery：提高剑的伤害。
+^0000FFWhich equipment?^000000	^0000FF用什么装备？^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	单手剑：Blade [3]，然后 14 级起 Scimitar [2] 和 Ring Pommel Saber [2]，27 级起 Haedonggum [1] 和 Tsurugi [1]。
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	双手剑：4 级起 Katana [3]，18 级起 Bastard Sword [2]，33 级起 Two-Handed Sword [1]。
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	防具：Padded Armor、Chain Mail，40 级起 Full Plate；Shield、Helm、Boots、Manteau。
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden：26 级起武器 I，40 级起 II，70 级起 III（Eden 课程奖励）。
+^0000FFNext profession?^000000	^0000FF下一个职业？^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	最有趣的部分从第二职业开始。需要职业等级 40（可以练到 50），且没有剩余技能点。Crusader：防御、盾牌与神圣力量。Knight：速度、长矛或双手剑。
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	转生
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	队伍的盾牌：替人挡刀、治疗，并用神圣力量攻击。对付不死和恶魔特别强。转生后成为 Paladin。
+Rebirth, Paladin	转生, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	地点：Prontera 城堡，Senior Crusader (prt_castle 45,169)。
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	道具：四种战利品，每种 10 个；NPC 会告诉你是哪些（例如 Rotten Bandage、Skel-Bone、Orc Claw、Manacles）。
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	考验 1：城堡地牢里的 Man in Anguish (prt_castle 164,32)，穿过满是怪物的走廊走到尽头。
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	考验 2：教堂里的 Crusader 提出 10 个问题 (prt_church 95,127)。
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	考验 3：在 Patron Knight 处与不死战斗 (prt_castle 35,151)，他需要 1 Holy Water。
+Reward: 6 White Potion, or 12 at job level 50.	奖励：6 White Potion，职业等级 50 则为 12。
+Guard: the shield blocks hits.	Guard: 用盾牌格挡攻击。
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross 和 Grand Cross：神圣伤害；后者攻击范围并消耗你的生命。
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang 和 Smite：用盾牌攻击。
+Shield Reflect: returns damage.	Shield Reflect: 反弹伤害。
+Sacrifice: takes the damage for an ally.	Sacrifice: 替队友承受伤害。
+Heal, Faith and spear skills.	Heal、Faith 和长矛技能。
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	单手矛：Pike [3]；双手矛：18 级起 Partizan [1]，33 级起 Halberd [1] 和 Lance。
+A shield is a must: Shield. Half of your skills need it.	盾牌必不可少：Shield。你一半的技能都需要它。
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate、Helm、Boots、Manteau；还有可骑乘的 Peco Peco。
+^0000FFRebirth, Paladin^000000	^0000FF转生, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	转生的方法只写在一处，见“下一个职业？”，“转生”。
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: 远程攻击，对玩家很有效。
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: 消耗自身生命的攻击。
+Battle Chant: random blessings for the group.	Battle Chant: 给队伍的随机祝福。
+Shield Chain: five throws of the shield.	Shield Chain: 连续五次投掷盾牌。
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	近战伤害大师：快速的双手剑，或骑着 Peco Peco 用长矛。擅长对付成群怪物。转生后成为 Lord Knight。
+Rebirth, Lord Knight	转生, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	地点：Prontera，Knight 公会，Chivalry Captain (prt_in 88,101)。
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	交给 Sir Andrew 的道具：六种战利品，每种 5 个（例如 Elder Pixie's Moustache、Orcish Voucher、Moth Dust 或 Bug Leg、Clam Flesh、Snail's Shell）。
+Then: questions of the knights, a fight with monsters and a test of patience.	然后：骑士们的提问、与怪物战斗和耐心考验。
+At job level 50 you do not need the items.	职业等级 50 时不需要道具。
+Reward: 7 Awakening Potion.	奖励：7 Awakening Potion。
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: 双手剑的快速攻击。
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: 强力一击，击退目标并伤及旁边的敌人。
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: 长矛技能：怪物越大，命中次数越多。
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: 在坐骑上攻击一群敌人。
+Counter Attack: a critical hit in return.	Counter Attack: 暴击反击。
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding 和 Cavalier Mastery：骑乘。
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	双手剑：33 级起 Two-Handed Sword [1]；公会里的 Sir Gray 出售 Claymore（74,000 zeny 和 1 Steel）。
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	长矛：Partizan [1]、Trident [2]、Halberd [1]、Lance。
+^0000FFRebirth, Lord Knight^000000	^0000FF转生, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: 不受防御削减的额外伤害。
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: 远距离的强力突刺。
+Concentration: more damage and accuracy, less defense.	Concentration: 提高伤害和命中，降低防御。
+Parrying: blocks with a two-handed sword.	Parrying: 用双手剑格挡。
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: 生命变为三倍且攻击迅速，但无法治疗或使用技能。
+^0000FFRebirth^000000	^0000FF转生^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	转生是更强的新生：一开始就有更多属性点，生命和 SP 多 25%，还有新技能。这里没有第三职业。
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	条件：第二职业的基础等级 99 和职业等级 50，没有剩余技能点。背包和手推车必须清空，猎鹰和坐骑要放走：把东西都存进仓库。你的 zeny 会保留。
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	第 1 步。Juno，图书馆：Metheus Sylphe (yuno_in02 88,164)。捐献 1,285,000 zeny。
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	第 2 步。把旁边的 Book of Ymir 读到最后 (yuno_in02 93,207)。
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	第 3 步。找到 Heart of Ymir (yuno_in05 49,43)，它会带你前往英灵殿。
+Further	继续
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	第 4 步。和女武神对话 (valkyrie 48,86)。你会成为 1 级的 High Novice，并得到 Knife 和 Cotton Shirt。
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	第 5 步。学会 Basic Skill 9，回到你第一职业的公会：不用考验就能成为它的 High 版本。
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	第 6 步。职业等级 40 时再读一次 Book of Ymir（这次免费），并和英灵殿的导师对话：你会得到转生后的第二职业。路线与转生前相同，不能更改。
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	治疗者与帮手：治疗、祝福、开传送门。任何队伍都欢迎。独自练级较慢；不死是最容易对付的敌人。
+Where: the Prontera church, Cleric (prt_church 184,41).	地点：Prontera 教堂，Cleric (prt_church 184,41)。
+Conditions: job level 10 and Basic Skill 9.	条件：职业等级 10，Basic Skill 9。
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	要做什么：拜访三位隐士之一（Cleric 会告诉你是哪位），然后回来：
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: Prontera 东北方 (prt_fild03 365,255)。
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: Morroc 附近 (moc_fild07 41,355)。
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: Prontera 西北方的桥 (prt_fild00 208,218)。
+Heal: heals, but hurts undead.	Heal: 治疗，但会伤害不死。
+Blessing: strength, intelligence and dexterity.	Blessing: 力量、智力和灵巧。
+Increase AGI: faster running and hits.	Increase AGI: 跑得更快，打得更快。
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport 和 Warp Portal：旅行；传送门也能带上队伍。
+Pneuma: protection from ranged attacks.	Pneuma: 防御远程攻击。
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: 解除异常状态、保护队伍、削弱不死。
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	钝器：2 级起 Mace [3]，14 级起 Smasher [2] 和 Chain [2]，27 级起 Stunner。
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	用于治疗：Rod [3]，12 级起 Staff [2]，24 级起 Arc Wand [1]。
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare 或 Saint's Robe、Biretta、Buckler、Shoes。都在 Prontera 教堂出售。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	最有趣的部分从第二职业开始。需要职业等级 40（可以练到 50），且没有剩余技能点。Priest：治疗与辅助。Monk：用拳头战斗。
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	队伍里最好的辅助：治疗、保护、复活。也能对付不死。
+Rebirth, High Priest	转生, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	地点：Prontera 教堂，High Bishop (prt_church 16,41)。
+Conditions: job level 40.	条件：职业等级 40。
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	考验：朝拜三位隐士、与不死战斗、恶魔的诱惑（不要答应它们！），以及向 Sister Cecilia 宣誓。
+At job level 50 you do not need the pilgrimage.	职业等级 50 时不需要朝拜。
+Reward: a Bible or a Book.	奖励：Bible 或 Book。
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: 抵挡攻击的护盾。
+Magnificat: the group gets SP back faster.	Magnificat: 队伍的 SP 恢复更快。
+Resurrection: brings back to life.	Resurrection: 复活。
+Sanctuary: a healing area.	Sanctuary: 治疗区域。
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: 对目标的下一击威力加倍。
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead 和 Magnus Exorcismus：对付不死和恶魔。
+Staff: Arc Wand [1], then Survivor's Rod.	法杖：Arc Wand [1]，然后 Survivor's Rod。
+Mace: Morning Star [1], Stunner.	钝器：Morning Star [1]、Stunner。
+Book: Bible [2] from level 27.	书：27 级起 Bible [2]。
+^0000FFRebirth, High Priest^000000	^0000FF转生, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: 目标只受到一半伤害。
+Basilica: a holy area without fighting.	Basilica: 禁止战斗的圣域。
+Meditatio: more SP and stronger healing.	Meditatio: 更多 SP，治疗更强。
+Mana Recharge: skills cost less.	Mana Recharge: 技能消耗更少。
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	赤手空拳的战斗：快速连招，还有游戏中最强的单次攻击之一 Asura Strike。
+Rebirth, Champion	转生, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	地点：Prontera 东北方的修道院（入口 prt_fild03 371,256），Sensei Moohae (monk_in 99,58)。
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	道具：三种，清单随机（例如 5 Sticky Mucus、10 Earthworm Peeling 和 20 Green Herb）。
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	考验：背下师父的话，并通过一项测试：采蘑菇或赛跑。
+Reward: a Waghnak or a Knuckle Duster.	奖励：Waghnak 或 Knuckle Duster。
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: 供其他技能使用的气弹。
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow、Quadruple Blow 和 Thrust：一套连招。
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: 目标防御越高，打得越疼。
+Asura Strike: all your SP in one hit.	Asura Strike: 一击耗尽你全部的 SP。
+Fury: many critical hits.	Fury: 大量暴击。
+Snap: an instant dash.	Snap: 闪电般的突进。
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	拳套：Waghnak [3]，12 级起 Studded Knuckles [2]，24 级起 Finger [1] 和 Fist。
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	在修道院 (prt_monk 135,263)、Einbroch 和 Umbala 出售。
+For Asura Strike: a staff and items for SP and INT.	用于 Asura Strike：法杖以及增加 SP 和 INT 的装备。
+^0000FFRebirth, Champion^000000	^0000FF转生, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: 击退目标的攻击。
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist 和 Chain Crush Combo：连招的新环节。
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: 一次获得五颗气弹。
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	从远处射击，在怪物靠近前就将其击杀。升级快，但生命少，还需要备足箭矢。
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	地点：Payon，Archer 公会，Archer Guildsman (payon_in02 64,71)。
+What to do: collect wood from Willows and score at least 25 points out of 40.	要做什么：从 Willow 身上收集木材，满分 40 分中至少拿到 25 分。
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 分，Solid Trunk = 3，Barren Trunk = 2，Trunk = 1。
+Reward: a Bow and arrows (more points, more arrows).	奖励：Bow 和箭矢（分数越高，箭矢越多）。
+Double Strafe: two arrows at once, your main damage.	Double Strafe: 一次射出两箭，你的主要伤害。
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: 对范围射箭，击退目标。
+Owl's Eye: more DEX.	Owl's Eye: 提高 DEX。
+Vulture's Eye: farther and more accurate.	Vulture's Eye: 射得更远更准。
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: 暂时提高 DEX 和 AGI，并让隐藏者现形。
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	弓：4 级起 Composite Bow [3]，18 级起 Great Bow [2] 和 Crossbow [2]，33 级起 Gakkung Bow [1]。在 Payon 出售 (payon_in01 15,119)。
+Choose arrows by the element of the monster: fire, ice, silver and others.	根据怪物属性选择箭矢：火、冰、银等。
+Tights from level 45, Cap, Boots, Muffler.	45 级起 Tights，还有 Cap、Boots、Muffler。
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden：26 级起Eden Bow I [3]，40 级起 II，70 级起 III（Eden 课程奖励）。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	最有趣的部分从第二职业开始。需要职业等级 40（可以练到 50），且没有剩余技能点。Hunter：猎鹰与陷阱。Bard（男）或 Dancer（女）：音乐与队伍支援。
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	射击配合猎鹰和陷阱。最适合单人狩猎的职业之一。
+Rebirth, Sniper	转生, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	地点：Hugel, the Hunter guild (hu_in01 386,373)。
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	道具：三种，NPC 会告诉你是哪些（例如 3 Bill of Birds、5 Skel-Bone 和 3 Green Herb）。
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Payon 的考验：在陷阱之间射中正确的怪物，按下开关，从北边（12 点方向）离开。
+Reward: a Hunter Bow or a Crossbow.	奖励：Hunter Bow 或 Crossbow。
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: 猎鹰攻击，有时会自动出击。
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery 和 Steel Crow：猎鹰及其力量。猎鹰在公会租用。
+Ankle Snare: holds a monster in place.	Ankle Snare: 把怪物困在原地。
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine、Blast Mine、Claymore Trap 和 Freezing Trap：造成伤害的陷阱。
+Beast Bane: more damage to animals and insects.	Beast Bane: 提高对动物和昆虫的伤害。
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	弓：Gakkung Bow [1]，33 级起 Hunter Bow；之后 55 级起可用属性弓（Burning、Freezing、Earthen、Gale Bow [1]，由怪物掉落）。
+^0000FFRebirth, Sniper^000000	^0000FF转生, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: 直线射击，经常暴击。
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: 猎鹰的强力攻击。
+Falcon Eyes: more of every stat.	Falcon Eyes: 提高所有属性。
+Wind Walker: the group runs faster.	Wind Walker: 队伍跑得更快。
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	音乐：歌曲和舞蹈能强化队伍或干扰敌人。Bard 仅限男性，Dancer 仅限女性；两人可以合奏。
+Rebirth, Clown and Gypsy	转生, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard：Comodo，Wandering Bard (comodo 226,123)。带来一朵花（不是随便哪种都行，NPC 会给提示），学会一首歌，然后带来 60 根同种木材。它们会变成你的乐器：Violin、Mandolin 或 Harp。
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer：Comodo，剧院，Aile (job_duncer 43,93)。10,000 zeny 和道具（例如 20 Sticky Mucus、3 Jellopy、5 Red Potion 和 Shoes），回答问题，并跟 Bijou 上舞蹈课。奖励：Whip 或 Rope。
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike 和 Slinging Arrow：用箭矢攻击。
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Bard：Magic Strings（施法更快）、Song of Lutie（更多生命）、Impressive Riff（攻击更快）。
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Dancer：Focus Ballet（命中）、Lady Luck（暴击）、Gypsy's Kiss（技能消耗更低）。
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	合奏：Lullaby、Battle Theme、Classical Pluck 等。
+^0000FFRebirth, Clown and Gypsy^000000	^0000FF转生, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: 用一支箭连续命中多次。
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: 随机的命运之牌。
+Marionette Control: shares stats with an ally.	Marionette Control: 与队友分享属性。
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: 合奏时可以移动和行动。
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	唯一能开店、能拉手推车的职业。买得便宜，卖得贵。为整个账号赚钱。
+Where: Alberta, the Merchant guild (alberta_in 53,43).	地点：Alberta, the Merchant guild (alberta_in 53,43)。
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	条件：职业等级 10、Basic Skill 9 和 1,000 zeny（可分两次，每次 500）。
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	要做什么：在公会仓库领取包裹 (alberta_in 28,29)，记住编号，送到 Prontera、Geffen、Morroc 或 Byalan 的收件人那里，再带着回执回来。
+Mammonite: a very strong hit for zeny.	Mammonite: 花费 zeny 的超强一击。
+Vending: your own shop.	Vending: 你自己的商店。
+Pushcart: a cart.	Pushcart: 手推车。
+Discount and Overcharge: buy cheaper, sell for more.	Discount 和 Overcharge：买得更便宜，卖得更贵。
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: 能携带更多。
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: 用手推车攻击一群敌人。
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	斧：3 级起 Battle Axe [3]，16 级起 Hammer [2]，30 级起 Buster [1] 和 Two-Handed Axe [1]。在 Alberta 出售 (alberta_in 188,21)。
+Swords are fine too: Blade [3], Scimitar [2].	剑也合适：Blade [3]、Scimitar [2]。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	最有趣的部分从第二职业开始。需要职业等级 40（可以练到 50），且没有剩余技能点。Blacksmith：锻造与强力战斗。Alchemist：药水与 homunculus。
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	锻造武器、强化队伍，自己的攻击也非常猛。
+Rebirth, Whitesmith	转生, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	地点：Einbroch，Blacksmith 公会 (ein_in01 18,28)。路线：从 Izlude 乘飞空艇到 Juno，再换国内航线。
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	考验：Geschupenschte 的提问 (ein_in01 201,27) 和四种道具（例如 2 Star Dust、Skel-Bone、Zargon 和 Gladius）。
+Then carry a finished weapon to a customer in another city and return with the receipt.	然后把做好的武器送给另一座城市的顾客，带着回执回来。
+Reward: Steel, the amount depends on how you passed the test.	奖励：Steel，数量取决于你的测试成绩。
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: 用斧或钝器攻击更快。
+Power-Thrust: more damage for the whole group.	Power-Thrust: 提高全队伤害。
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: 无视怪物体型。
+Maximize Power: always the strongest hit.	Maximize Power: 始终打出最高伤害。
+Hammer Fall: stuns around you.	Hammer Fall: 击晕周围的敌人。
+Smith...: forging elemental weapons.	Smith...: 锻造属性武器。
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	斧：Two-Handed Axe [1]、Buster [1]。钝器：Morning Star [1]、Sword Mace。
+^0000FFRebirth, Whitesmith^000000	^0000FF转生, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: 花费 zeny，用手推车造成巨大伤害。
+Cart Boost: faster running with a cart.	Cart Boost: 拉着手推车跑得更快。
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: 自己精炼武器。
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: 伤害进一步提高。
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	调制药水、投掷酸液，还能培养并肩作战的 homunculus。
+Rebirth, Creator	转生, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	地点：Aldebaran, the Alchemist guild (alde_alche 27,185)。
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	50,000 zeny 费用和一种道具：7 Berserk Potion，或 100 Mini Furnace，或 7,500 Fire Arrow。也可以用 Old Magicbook 和 Hammer of Blacksmith 代替。
+Trials: arithmetic, making potions and a puzzle in the laboratory.	考验：算术、调制药水和实验室里的谜题。
+Reward: a recipe book.	奖励：配方书。
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion 和 Potion Research：调制药水。
+Acid Terror and Bomb: throwing bottles.	Acid Terror 和 Bomb：投掷瓶子。
+Aid Potion: heals by throwing a potion.	Aid Potion: 投掷药水来治疗。
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus。先完成 homunculus 任务并学会 Basis of Life。
+Summon Flora: helper plants.	Summon Flora: 提供帮助的植物。
+Protection of equipment from breaking: four skills.	防止装备损坏：四个技能。
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	剑：Scimitar [2]、Haedonggum [1]、Tsurugi [1]。斧：Two-Handed Axe [1]。
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail 或 Saint's Robe、Buckler、Cap、Boots。
+^0000FFRebirth, Creator^000000	^0000FF转生, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: 最强的瓶子攻击，会破坏装备。
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: 用药水治疗一片区域。
+Full Protection: protects all the equipment at once.	Full Protection: 同时保护所有装备。
+Cultivation: grows mushrooms and herbs.	Cultivation: 种植蘑菇和草药。
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	敏捷且难以命中。能连打两下、偷取怪物的物品、隐藏自己。以 AGI 为生：越高就越少被打中。
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	地点：Morroc 的金字塔，Thief Guide (moc_prydb1 39,129)。
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	要做什么：采集 25 分的蘑菇：Orange Net Mushroom = 3，Orange Gooey Mushroom = 1。
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	蘑菇农场的入口：Guide 会告诉你，金字塔旁的 141,125。然后把蘑菇交给 Comrade (moc_prydb1 42,133)。
+Double Attack: sometimes two dagger hits at once.	Double Attack: 有时一次刺出两刀。
+Improve Dodge: you dodge more.	Improve Dodge: 更容易闪避。
+Steal: steals an item from a monster.	Steal: 从怪物身上偷取物品。
+Hiding: hide.	Hiding: 隐藏自己。
+Envenom: a poison hit.	Envenom: 带毒的攻击。
+Detoxify: removes poison.	Detoxify: 解毒。
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	短剑：1 级起 Main Gauche [3]，12 级起 Stiletto [2]，24 级起 Gladius [2] 和 Damascus [1]。
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes 或 Chain Mail、Guard、Cap、Boots、Manteau。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	最有趣的部分从第二职业开始。需要职业等级 40（可以练到 50），且没有剩余技能点。Assassin：拳刃、毒药和暴击。Rogue：偷窃、弓箭和卸除敌人装备。
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	最快的近战伤害：拳刃、双短剑、毒药和隐身。
+Rebirth, Assassin Cross	转生, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	地点：Morroc 附近沙漠里的 Assassin 公会（入口 moc_fild16 205,296），Guildsman (in_moc_16 19,33)。
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	考验：回答问题、狩猎指定的怪物、穿过陷阱去见会长。
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	奖励：一把武器（拳刃或短剑），以及最后得到的 Necklace of Oblivion。
+Katar Mastery: more damage with a katar.	Katar Mastery: 提高拳刃伤害。
+Sonic Blow: eight hits at once.	Sonic Blow: 一次打出八击。
+Righthand and Lefthand Mastery: two weapons.	Righthand 和 Lefthand Mastery：双持武器。
+Cloaking: walking invisible along the walls.	Cloaking: 贴着墙隐身行走。
+Grimtooth: a ranged hit from hiding.	Grimtooth: 从隐藏中发动远程攻击。
+Enchant Poison and Venom Splasher: poison.	Enchant Poison 和 Venom Splasher：毒药。
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	拳刃：18 级起 Jur [2]，33 级起 Katar [1] 和 Jamadhar。在 Morroc 出售 (morocc_in 141,67)。
+Two daggers: Gladius [2], Damascus [1].	双短剑：Gladius [2]、Damascus [1]。
+^0000FFRebirth, Assassin Cross^000000	^0000FF转生, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: 结合力量与魔法的远程一击。
+Meteor Assault: hits everyone around.	Meteor Assault: 攻击周围所有敌人。
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: 在武器上涂抹致命毒药。
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: 更强的拳刃。
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	诡计多端：偷窃、复制他人技能、卸除敌人装备、还能射箭。
+Rebirth, Stalker	转生, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	地点：Pharos 灯塔附近的 Rogue 公会（入口 cmd_fild07 193,117），Rogue Guildsman (in_rogue 363,122)。
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	10,000 zeny 费用和四种道具，每种 10 个（例如 Blue Herb、Skel-Bone、Decayed Nail、Horrendous Mouth）。
+Trials: questions and a walk through fields of monsters to one of the guild members.	考验：回答问题，并穿过怪物遍布的原野去见一位公会成员。
+At job level 50 the reward is better: Gladius [3].	职业等级 50 时奖励更好：Gladius [3]。
+Back Stab: a strong hit in the back.	Back Stab: 从背后的强力一刺。
+Gank: steals with every hit.	Gank: 每次命中都会偷取物品。
+Mug: steals zeny.	Mug: 偷取 zeny。
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: 四个技能，分别卸除武器、盾牌、铠甲和头盔。
+Intimidate: copies a skill of the enemy.	Intimidate: 复制敌人的一个技能。
+Stalk: walk hidden.	Stalk: 隐藏时行走。
+Haggle: discounts in shops.	Haggle: 商店折扣。
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	短剑：Gladius [2]、Damascus [1]。剑：Haedonggum [1]。弓：Gakkung Bow [1]。
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes 或 Chain Mail、Buckler、Boots、Manteau。
+^0000FFRebirth, Stalker^000000	^0000FF转生, Stalker^000000
+Divest All: takes everything off at once.	Divest All: 一次卸除全部装备。
+Preserve: keeps the copied skill.	Preserve: 保留复制来的技能。
+Counter Instinct: returns magic and hits.	Counter Instinct: 反弹魔法和攻击。
+Stealth: you stay unseen at the cost of SP.	Stealth: 消耗 SP 保持隐身。
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	从远处造成巨大魔法伤害。生命很少，所以要保持距离，并选择怪物弱点的属性。
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	地点：Geffen，Mage 公会，Mage Guildsman (geffen_in 164,124)。
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	要做什么：在 Mixing Machine 中调制要求的溶液 (geffen_in 164,112)。配方在旁边的 Bookshelf (geffen_in 177,112)。
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	你需要 Jellopy、Fluff、Milk，以及 Payon（Dollshoi，pay_arche 122,100）或 Morroc（Ponka-Hontas，moc_ruins 91,150）的溶剂；价格 50 zeny。
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt、Cold Bolt 和 Lightning Bolt：单个目标，三种属性。
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: 用火墙挡住怪物。
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: 快速的念属性攻击，对付不死很好用。
+Frost Diver: freezes.	Frost Diver: 冰冻。
+Stone Curse: turns to stone.	Stone Curse: 石化。
+Safety Wall: protection from close attacks.	Safety Wall: 防御近身攻击。
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP 恢复更快。
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	法杖：Rod [3]，12 级起 Wand [2] 和 Staff [2]，24 级起 Arc Wand [1]。在 Geffen 出售 (geffen_in 30,178)。
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden：26 (MATK +125, INT +2) 级起Eden Staff I，40 级起 II，70 级起 III（Eden 课程奖励）。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	最有趣的部分从第二职业开始。需要职业等级 40（可以练到 50），且没有剩余技能点。Wizard：最强的范围魔法。Sage：为武器附加属性，并克制法师。
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	用魔法覆盖整个屏幕。怪物多的地方不可或缺。
+Rebirth, High Wizard	转生, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	地点：Geffen 塔，Wizard Guildsman (gef_tower 111,37)。
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	道具：Red、Blue 和 Yellow Gemstone 各 10 个，或 Red Blood、Crystal Blue、Green Live 和 Wind of Verdure 各 5 个。
+Then: questions about magic and an arena fight with monsters of different elements.	然后：关于魔法的提问，以及在竞技场与各种属性的怪物战斗。
+Reward: 6 Blue Potion.	奖励：6 Blue Potion。
+Storm Gust: a blizzard, freezes.	Storm Gust: 暴风雪，冰冻敌人。
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: 范围闪电。
+Meteor Storm: meteors, stun.	Meteor Storm: 陨石，击晕敌人。
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: 对单个目标的强力打击。
+Quagmire: a swamp, slows down.	Quagmire: 泥沼，减慢敌人。
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall 和 Fire Pillar：防御与陷阱。
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: 地属性，也能打中隐藏者。
+^0000FFRebirth, High Wizard^000000	^0000FF转生, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: 下一个魔法更强。
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: 带诅咒的念属性攻击。
+Gravitation: a gravity field.	Gravitation: 重力场。
+Soul Drain: gives SP back for kills.	Soul Drain: 击杀敌人时恢复 SP。
+Ganbantein: removes the traps and areas of others.	Ganbantein: 清除他人的陷阱和区域。
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	学者的魔法：边走边施法、为武器附加属性、破解他人的魔法。
+Rebirth, Scholar	转生, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	地点：Juno，学院 (yuno_in03 154,35)。
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	70,000 zeny 费用。职业等级 50 时免费；Old Magicbook 和 Necklace of Wisdom 可以降低费用。
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	考验：笔试、战斗，以及给教授写一篇论文：Feather of Birds、Animal Skin、Trunk、Squid Ink 和 Empty Bottle 各 1 个。
+Reward: a Book.	奖励：a Book。
+Hindsight: casts bolts by itself while you hit.	Hindsight: 攻击时自动施放 bolt。
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: 为队友的武器附加属性。
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: 属性区域。
+Free Cast: you can walk while casting.	Free Cast: 施法时可以行走。
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel 和 Spell Break：清除增益状态，打断施法。
+Dragonology: stronger against dragons.	Dragonology: 对付龙更强。
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	书：Book [3]，27 级起 Bible [2]。法杖：Arc Wand [1]。
+^0000FFRebirth, Scholar^000000	^0000FF转生, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: bolt 连放两次。
+Fiber Lock: wraps the target in a web.	Fiber Lock: 用蛛网困住目标。
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: 与队友交换 SP。
+Mind Breaker: lowers magic defense.	Mind Breaker: 降低魔法防御。
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: 干扰射手的迷雾。
+^0000FFSpecial professions^000000	^0000FF特殊职业^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	召唤守护灵：每个灵魂强化队友的一种职业。用 Esma 魔法战斗。从 Taekwon 开始。
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	先成为 Taekwon Kid：Payon，Phoenix (payon 157,141)。需要职业等级 9 且没有剩余技能点；再升一级基础等级，然后回去找他。
+Then job level 40 and no free skill points.	然后需要职业等级 40 且没有剩余技能点。
+Where: Morroc, Kid (morocc_in 174,30).	地点：Morroc, Kid (morocc_in 174,30)。
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	道具：3carat Diamond、Witherless Rose 和 Immortal Heart 各 1 个。
+Then talk to the Lost Soul and to Kid once more.	然后和 Lost Soul 对话，再和 Kid 对话一次。
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: 每种职业都有对应的灵魂，为其开启新能力。
+Kaizel: brings back to life after death.	Kaizel: 死后复活。
+Kahai: heals with every hit for SP.	Kahai: 每次攻击都会治疗，消耗 SP。
+Kaite: reflects magic.	Kaite: 反弹魔法。
+Estin, Estern and Esma: spirit magic.	Estin、Estern 和 Esma：灵魂魔法。
+Eska and Esk: make monsters stronger or weaker.	Eska 和 Esk：让怪物变强或变弱。
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	法杖：12 级起 Staff [2]，24 级起 Arc Wand [1]。
+While you are a Taekwon, fight without a weapon.	还是 Taekwon 时，请空手战斗。
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	这个职业没有下一个职业，也没有转生。练到基础等级 99，并收集装备。
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	投掷 shuriken、kunai 和 zeny，藏身于暗影，并使用三种属性的魔法。可以专精力量、敏捷或魔法。
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	地点：Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65)。
+Conditions: a Novice of job level 10 with no free skill points.	条件：Novice，职业等级 10，没有剩余技能点。
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	道具：给 Einbroch 的 Suspicious Guy (einbroch 184,194) 带去 5 Cyfar 和 1 Phracon。带着他的答复回到 Cougar Gai。
+Reward: Ashura.	奖励：Ashura。
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken 和 Throw Kunai：远程攻击。
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: 攻击范围的大型 shuriken。
+Throw Zeny: damage for zeny.	Throw Zeny: 花费 zeny 造成伤害。
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: 对单个目标使用火、冰、风。
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump 和 Cast-off Ciceda Shell：暗影跳跃与闪避。
+Final Strike: a hit that costs almost all your health.	Final Strike: 几乎耗尽你全部生命的一击。
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	忍者短剑：Ashura [3]、Murasame [1]、Hakujin。由 Craftsman Kaibara 用材料制作 (que_ng 72,34)。
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	大型 shuriken：42 级起 Fuuma Shuriken Daisharin [3]。
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	20 级起 Arm Guard，还有 Thief Clothes、Shoes、Muffler。备足 shuriken 和 kunai。
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	借助太阳、月亮和星星的 Taekwon 格斗。在选定的地图上、对选定的怪物伤害更高。
+Where: Payon, MooHyun (payon 215,102).	地点：Payon, MooHyun (payon 215,102)。
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	交给 Comodo 那名男子的道具 (comodo 172,231)：Flame Heart、Mystic Frozen、Rough Wind 和 Great Nature 各 1 个。
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	然后是三位角斗士：太阳、月亮和星星。最后一位需要 1 Star Crumb 和 1 Star Dust。
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: 记住三张地图。
+Hatred: remembers three enemies.	Hatred: 记住三种敌人。
+Warmth: waves of heat around you, hit and push away.	Warmth: 你周围的热浪，造成伤害并击退。
+Wrath: more damage to the remembered enemies.	Wrath: 对已记住的敌人伤害更高。
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: 极快的攻击。
+Blessing: more experience on your maps.	Blessing: 在你的地图上获得更多经验。
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	书：14 级起 Book [3]，27 级起 Bible [2]、Tablet [1]。
+You can go without a weapon too: the kicks still work.	不用武器也行：踢技照样有效。
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit 或 Mantle、Guard、Boots、Manteau。
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	一直是 Novice，却学会了所有第一职业的技能。起步弱，但最全能。
+Where: Aldebaran, Tozel (aldeba_in 223,167).	地点：Aldebaran, Tozel (aldeba_in 223,167)。
+Conditions: base level 45 and job level 10, no free skill points.	条件：基础等级 45 和职业等级 10，没有剩余技能点。
+Items: 30 Resin and 30 Sticky Mucus.	道具：30 Resin 和 30 Sticky Mucus。
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	手推车由 Aldebaran 的 Kafra (aldebaran 54,238) 提供，1,900 zeny，需要 Pushcart 技能。
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Swordman、Mage、Archer、Acolyte、Merchant 和 Thief 的几乎所有技能。
+A good start: Bash, Double Attack, Improve Dodge.	不错的开局：Bash、Double Attack、Improve Dodge。
+To support yourself: Heal, Blessing, Increase AGI.	自我辅助：Heal、Blessing、Increase AGI。
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	或走法师路线：Fire Bolt、Cold Bolt、Lightning Bolt。
+There are not enough points for everything, choose one way.	点数不够学会一切，请选择一条路线。
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Novice 专用武器：30 级起 Cinquedea [1] 和 Town Sword [1]（alberta_in 175,97；aldeba_in 22,47）。
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	40 级起 Super Novice Hat、Novice Shield [1]、Novice Manteau [1]、Novice Shoes [1]（Lighthalzen，lhz_in02 286,95）。
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	45 级之前用短剑 Main Gauche [3]、Adventurer's Suit、Guard。
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	使用左轮、步枪、霰弹枪、加特林和榴弹发射器射击。积攒硬币，用来施展强力技能。
+Where: Master Miller (que_ng 152,167).	地点：Master Miller (que_ng 152,167)。
+Conditions: a Novice of job level 10 with the basic skills learned.	条件：Novice，职业等级 10，已学会基本技能。
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	把信送到 Payon，交给 The Wise Bull Horn (payon 184,65)。
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	给他的道具：10 Shell、3 Feather、1 Trunk、3 Zargon、3 Green Herb，然后 1 Milk。
+Reward: a Six Shooter or a Branch.	奖励：Six Shooter 或 Branch。
+Flip the Coin: a coin for the moves.	Flip the Coin: 用于技能的硬币。
+Chain Action: two shots at once, revolver.	Chain Action: 一次射出两发，左轮。
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower 和 Desperado：对目标和周围连射，左轮。
+Tracking and Piercing Shot: accurate rifle shots.	Tracking 和 Piercing Shot：精准的步枪射击。
+Full Buster and Spread Attack: shotgun.	Full Buster 和 Spread Attack：霰弹枪。
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: 加特林的射速。
+Ground Drift: mines from the grenade launcher.	Ground Drift: 用榴弹发射器布置地雷。
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	步枪：1 级起 Branch [3]，24 级起 Cyclone [1]。
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	左轮：Six Shooter，35 级起 Crimson Bolt [1]。
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	加特林：14 级起 Rolling Stone [1]，35 级起 Black Rose [1]。
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	在 Alberta (alberta_in 176,81) 和 Izlude (izlude_in 72,102) 出售。子弹也在那里买。
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit、Boots、Muffler；枪械不需要盾牌。
+^0000FFTraveler's guide^000000	^0000FF旅行指南^000000
+I will help you get anywhere. Where are we going?	我能帮你去任何地方。要去哪里？
+Big cities	大城市
+Distant lands	遥远国度
+By airship	乘飞空艇
+Islands and special places	岛屿与特殊地点
+The New World	新世界
+^0000FFBig cities^000000	^0000FF大城市^000000
+Near cities, by Kafra	附近城市，找 Kafra
+The other cities, faster	其他城市，更快
+On foot	步行
+^0000FFNear cities, by Kafra^000000	^0000FF附近城市，找 Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra 是最快的方式。Prontera 每座城门旁都有她。从 Prontera 出发的价格：
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen、Payon、Morroc：各 1,200 zeny。
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta：1,800 zeny。从 Izlude 坐船更便宜：Edgar (izlude 182,195)，250 zeny。
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran：先到 Izlude，再到 Aldebaran，共 2,400 zeny。
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno：在 Aldebaran 再转一次，共 3,600 zeny。
+Comodo: through Morroc, 3,000 zeny in all.	Comodo：经由 Morroc，共 3,000 zeny。
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala：经由 Morroc 和 Comodo，共 4,800 zeny。
+^0000FFThe other cities, faster^000000	^0000FF其他城市，更快^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch、Lighthalzen、Hugel：乘飞空艇到 Juno，再换国内航线。
+Einbech: the train from Einbroch, 200 zeny.	Einbech：从 Einbroch 乘火车，200 zeny。
+Rachel: the international airship, then one map on foot.	Rachel：国际飞空艇，再步行一张地图。
+Veins: on foot from Rachel.	Veins：从 Rachel 步行。
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie：Aldebaran 的 Mr. Claus (168,168)，免费。
+Niflheim: on foot from Umbala.	Niflheim：从 Umbala 步行。
+^0000FFOn foot^000000	^0000FF步行^000000
+^0000FFDistant lands^000000	^0000FF遥远国度^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	从 Alberta 出发的船，每处 10,000 zeny，不需要任务：
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge：Karam Pucci (240,103)，仅限基础等级 99 和职业等级 70。
+^0000FFBy airship^000000	^0000FF乘飞空艇^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	每次飞行 1,200 zeny 或 1 Free Ticket for Flyship。
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	国际：Izlude、Juno、Rachel。在 Izlude 登船 (201,54)。
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	国内：Juno、Einbroch、Lighthalzen、Hugel。在 Juno 机场找 Airport Staff 选择航线。
+^0000FFIslands and special places^000000	^0000FF岛屿与特殊地点^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan：Izlude 的 Sailor (201,181)，150 zeny。
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo：Prontera 的 Dolangmal (114,77)，或 Izlude (182,192) 和 Alberta (200,151) 的 Odgnalam，1,000 zeny。
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island：先向 Grandpa Turtle 问路 (alberta_in 23,104)，再找 Alberta 的 Sailor (247,122)，10,000 zeny。
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple：Hugel 的 Boatman (209,109)，800 zeny。
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii：Izlude 的 Honeymoon Helper (171,185)，仅限已婚夫妻，100,000 zeny。
+^0000FFThe New World^000000	^0000FF新世界^000000
+Teleporting cats of mid_camp	mid_camp 的传送猫
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide、Manuk、Mora、Eclage 和 El Dicastes 都在裂隙的另一边。捷径，70 级起：
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Prontera 的 Eden Teleport Officer (124,76) 会送你到 Eden 总部。
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): 帮助商人们，并支付 50,000 zeny。
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) 会继续送你前行。
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): 选择 To the other world!，就到了 mid_camp 营地。
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	远路：Ash Vacuum 任务，从 Prontera 城堡的 Recruiter for the Brave 开始 (prt_castle 83,67)。
+^0000FFTeleporting cats of mid_camp^000000	^0000FFmid_camp 的传送猫^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide 或 Manuk：猫 No.4 (mid_camp 207,234)，10,000 zeny。
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: 猫 No.3 (spl_fild02 53,242)，55,000 zeny。
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: 猫 No.2 (bif_fild02 293,325)，15,000 zeny。在城门找 Immigration Officer 填写文件 (ecl_fild01 111,320)。
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: 猫 No.5 (man_fild02 135,49)，20,000 zeny。需要 Ring of the Ancient Wise King 和邀请函。
+^0000FFAdventurer's guide^000000	^0000FF冒险者指南^000000
+Looking for a fight and a good loot? Ask me!	想找战斗和好战利品？问我吧！
+Free entry	自由进入
+Paid entry	付费进入
+Entry after a quest	完成任务后进入
+Where to get quests	在哪里接任务
+^0000FFFree entry^000000	^0000FF自由进入^000000
+Just come. See your coordinates with the /where command.	直接过去就行。用 /where 命令查看你的坐标。
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: Morroc 原野，moc_fild04 219,327 和 moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan（Izlude Dungeon）：岛屿，izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 或 mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: Geffen 塔，gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10，穿过兽人村落 in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304，然后 glast_01
+Pyramid: moc_ruins 54,161	金字塔：moc_ruins 54,161
+Sphinx: moc_fild19 98,99	狮身人面像：moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower 和 Aldebaran Dungeon：aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358；25,214；332,175，以及 Comodo 和 Umbala 的原野
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07，然后是洞穴 jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon，1 层：mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: bra_in01 206,188 处打开的舱门
+^0000FFPaid entry^000000	^0000FF付费进入^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163)，5,000 zeny；完成塔里 Guide 的任务后 3,000 zeny。
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122)，10,000 zeny。需要任务，见“完成任务后进入”。
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198)，免费。
+^0000FFEntry after a quest^000000	^0000FF完成任务后进入^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): 加入志愿者。开始：Recruiter (prt_in 88,105)。入口：Culvert Guardian (prt_fild05 270,212)。
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: Turtle Island 任务。开始：Grandpa Turtle (alberta_in 23,104)，然后 Sailor (alberta 247,122)。
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: Amatsu 任务，背包里要有 Feudal Lord Permit。开始：Gate Soldier (amatsu 164,174)。入口：Soldier (ama_in02 115,177)。
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): 背包里要有 Complete Tablet。入口：Hidden Cave (gef_fild09 296,59)，Eye of Hellion 任务。
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: Kiel Hyre 任务。开始：Pub Master (yuno_in01 35,179)。入口：Grave (yuno_fild08 72,170)。
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: 穿戴 Grandpa Beard、Geek Glasses 和 Laboratory Permit（lhz_cube 任务）。入口：Regenschirm Guard (lhz_in01 25,141)。
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: Rachel 神殿任务。开始：Nemma (ra_temple 116,174)。入口：ra_temin 28,319。
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon，2-3 层：40 Pestle，等级 60+（Baba Yaga 任务）。开始：Csar Alexsay III (mosk_in 131,92)。入口：Baba Yaga (mosk_in 215,46)。
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island 和修道院：Nameless Island 任务。开始：国际飞空艇上（airplane_01）。船：ve_fild07 125,128。
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Thor Volcano 附近的营地：Thor Volcano 任务。开始：High Priest Zhed (ra_temin 277,159)。
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: Splendide 任务。开始：Splendide Guard (spl_in01 32,306)。踪迹：spl_fild01 375,109。
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: 佩戴 Ring of the Ancient Wise King，El Dicastes 任务。开始：Soldier (mid_campin 111,120)。入口：sec_in02 16,43。
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	经由 Manuk 前往 El Dicastes：Ring of the Ancient Wise King 和邀请函。开始：Guard Aello (mid_campin 93,114)。入口：Entrance Manager (manuk 321,182)。
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: Dewata 传说（Shining Cendrawasih Feather）。开始：dew_fild01 57,274。入口：Gatekeeper (dewata 235,56)。
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: Malaya 医院任务。开始：Nurse (malaya 55,72)。入口：Hospital Door (malaya 48,76)。
+^0000FFWhere to get quests^000000	^0000FF在哪里接任务^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Eden 团：按等级划分的任务板，见“从哪里开始？”，“Eden 团”。
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	狩猎：Eden 的任务板和城里的 NPC。进度在任务窗口中查看，Alt+U。
+Boards with a description stand at the entrance to most dungeons.	大多数洞穴入口处都有说明牌。
+^0000FFSpecial quests^000000	^0000FF特别任务^000000
+You will not find these stories on any other server!	这些故事在别的服务器上找不到！
+Services	服务
+Coins and tasks	硬币与任务
+Hats and weapons	帽子与武器
+Essences	精华
+^0000FFServices^000000	^0000FF服务^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress（Prontera 139,173）可以更改整个账号的游戏语言。
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master（Prontera 190,181）：Blessing 和 Increase AGI 等级 10，Magnificat、Gloria 和 Assumptio 等级 5。
+Pets fight together with their master and give bonuses.	宠物会和主人一起战斗，并提供加成。
+^0000FFCoins and tasks^000000	^0000FF硬币与任务^000000
+Tasks of the Researcher	研究员的任务
+Grandpa Panas	Panas 爷爷
+The Shady Dealer	可疑的商人
+^0000FFTasks of the Researcher^000000	^0000FF研究员的任务^000000
+Start: Researcher (geffen_in 161,38).	开始：Researcher (geffen_in 161,38)。
+You need: the materials the Researcher names.	你需要：the materials the Researcher names。
+Reward: 1 Bronze Coin for each task, a new task once an hour.	奖励：每个任务 1 Bronze Coin，每小时一个新任务。
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) 兑换硬币：100 Bronze = 1 Silver，100 Silver = 1 Gold，也可以换回。
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) 以 Bronze Coin 交易。
+^0000FFGrandpa Panas^000000	^0000FFPanas 爷爷^000000
+Start: Grandpa Panas (prt_in 226,47).	开始：Grandpa Panas (prt_in 226,47)。
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	你需要：1 Candy，已完成 Lost Child 和 Rachel Sanctuary 任务。
+Reward: access to the Black Market.	奖励：可以使用 Black Market。
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	听老人讲述，然后在桥边找到士兵 Stepan (gef_fild13 204,253)。
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	找到 Ivan 的坟墓 (orcsdun01 74,28)，然后回到 Stepan 那里。
+Treat little Taras to a candy (rachel 191,57).	请小 Taras 吃糖 (rachel 191,57)。
+Talk to Danylo in the monastery (ra_temin 170,148).	在修道院和 Danylo 对话 (ra_temin 170,148)。
+Return to Grandpa Panas.	回到 Panas 爷爷那里。
+^0000FFThe Shady Dealer^000000	^0000FF可疑的商人^000000
+Start: Shady Dealer (prt_in 239,102).	开始：Shady Dealer (prt_in 239,102)。
+You need: 1 Silver Coin.	你需要：1 Silver Coin。
+Reward: Jewel Box.	奖励：Jewel Box。
+^0000FFHats and weapons^000000	^0000FF帽子与武器^000000
+The Peco Master	Peco 大师
+The Bloody Branch	Bloody Branch
+The flying angel wings	飞翔的天使之翼
+The story of capoeira	卡波耶拉的故事
+The weeping widow	哭泣的寡妇
+^0000FFThe Peco Master^000000	^0000FFPeco 大师^000000
+Start: Peco Master (aldebaran 177,102).	开始：Peco Master (aldebaran 177,102)。
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	你需要：10,000 Peco Peco Feather、1 Halo、1 Gold，以及用来展示的 Grand Peco Card。
+Reward: Pecopeco Hairband.	奖励：Pecopeco Hairband。
+You can hand the feathers over in parts, the master remembers how many he has taken.	羽毛可以分批带来，大师会记住已收到多少。
+He only looks at the Grand Peco Card, the card stays with you.	他只是看看 Grand Peco Card，卡片仍归你。
+The hairband will bear your name.	头带上会写着你的名字。
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	开始：Drunk Boy (aldebaran 112,97)。
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	你需要：100 Dead Branch、Sumptuous Feast、Black Cat Doll、Alcohol 和 100 zeny。
+Reward: Bloody Branch.	奖励：Bloody Branch。
+^0000FFThe flying angel wings^000000	^0000FF飞翔的天使之翼^000000
+Start: Old Dreamer (prt_in 156,24).	开始：Old Dreamer (prt_in 156,24)。
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	你需要：3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water。
+Reward: Flying Angel, attack and running speed +3%.	奖励：Flying Angel，攻击速度和移动速度 +3%。
+The old storyteller in Aldebaran (alde_alche 156,25).	Aldebaran 的老说书人 (alde_alche 156,25)。
+The monk in Payon (payon_in03 191,4).	Payon 的僧人 (payon_in03 191,4)。
+The son of the blacksmith in Geffen (geffen_in 101,177).	Geffen 铁匠的儿子 (geffen_in 101,177)。
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Niflheim 的铁匠幽灵 (163,101)：他会拒绝三次，请坚持。
+Return to the dreamer with the items.	带着道具回到梦想家那里。
+^0000FFThe story of capoeira^000000	^0000FF卡波耶拉的故事^000000
+Start: Master Rodrigo (umbala 67,144).	开始：Master Rodrigo (umbala 67,144)。
+Reward: Kaiser Knuckle.	奖励：Kaiser Knuckle。
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	听 Umbala 三位长老讲述：(167,232), (167,102), (218,187)。
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	向 Comodo 的三位大师学习：动作 (190,162)、音乐 (160,280)、打击 (109,288)。
+Return to Rodrigo and defeat the invader in Comodo (79,344).	回到 Rodrigo 那里，并在 Comodo 击败入侵者 (79,344)。
+Take the reward from Rodrigo.	从 Rodrigo 那里领取奖励。
+^0000FFThe weeping widow^000000	^0000FF哭泣的寡妇^000000
+Start: Weeping Widow (louyang 128,150).	开始：Weeping Widow (louyang 128,150)。
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	你需要：500 Fabric, 100 Little Evil Horn, 25 Log。
+Reward: Magistrate Hat [1].	奖励：Magistrate Hat [1]。
+The archivist (lou_in01 118,126).	档案管理员 (lou_in01 118,126)。
+The blind monk (lou_fild01 173,247).	盲眼僧人 (lou_fild01 173,247)。
+The spirit of the lake gives you a thread (gon_fild01 221,224).	湖之灵会给你一根线 (gon_fild01 221,224)。
+Master Ten sews the hat (lou_dun03 150,138).	Ten 大师缝制帽子 (lou_dun03 150,138)。
+^0000FFEssences^000000	^0000FF精华^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	在永恒的战争中选择阵营：神圣骑士团、眷族或狼人。精华会赐予你力量，但只能选择一次。即使失去圣物，精华也会留在你身上。
+The common beginning	共同的开端
+The Holy Order	神圣骑士团
+The Familiars	眷族
+The Lycans	狼人
+^0000FFThe common beginning^000000	^0000FF共同的开端^000000
+The beginning is the same for all three:	三方的开端都一样：
+The library shelves (prt_in 176,66): find an old manuscript.	图书馆的书架 (prt_in 176,66)：找到古老的手稿。
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	城堡的骑士：prt_castle (84,67), (120,67), (173,104)。
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): 在上述书架找到 5 块碎片，然后回到他那里。
+^0000FFThe Holy Order^000000	^0000FF神圣骑士团^000000
+Start: Holy Order Captain (prt_gld 160,77).	开始：Holy Order Captain (prt_gld 160,77)。
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	你需要：1500 Wolf Claw 和 1500 Skel-Bone。
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	奖励：Holy Order Relic：DEX +2，VIT +1，对动物、无形、恶魔和不死的伤害和经验 +2%。
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	守卫 (prontera 235,42) 会放你去见 Recruiter Conrad。
+Sign the contract, listen to the story and bring the trophies.	签下契约，听完故事，带来战利品。
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	在五位长老面前宣誓：prt_castle (122,170)、gef_tower (104,34)、glast_01 (199,91)、aldebaran (46,179)、yuno_pre (79,28)。
+Return to Conrad.	回到 Conrad 那里。
+^0000FFThe Familiars^000000	^0000FF眷族^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	开始：5 分钟后再找 Eugene，然后找 Hermit Ryan (gonryun 46,252)。
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	你需要：6 Cursed Water、Sakkat、Coat 和一些 zeny。
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	奖励：Familiar Power：STR +2，LUK +1，对动物和无形的伤害和经验 +5%。
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim，按此顺序：Helge (123,122)、Einar (178,189)、Griselda (310,57)、Gunther (179,83)、Kristian (193,205)。
+The butler (nif_in 31,167): Cursed Water.	管家 (nif_in 31,167)：Cursed Water。
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	帮助他的亲属：Menhel (payon_in02 28,31)、Faust (morocc 249,290)、Derek (cmd_in02 187,89)。
+Return to the butler, then go to Dracula (nif_in 104,180).	回到管家那里，然后去见 Dracula (nif_in 104,180)。
+^0000FFThe Lycans^000000	^0000FF狼人^000000
+You need: 500 Meat and 10 Holy Water.	你需要：500 Meat 和 10 Holy Water。
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	奖励：Lycan Fury：AGI +2，INT +1，对恶魔和不死的伤害和经验 +5%。
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132)，然后是狼群首领 Lucian (mjolnir_09 140,90)。
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115)：带他穿过 prt_maze02 (99,16)、prt_maze01 (98,168), (110,19), (180,71)。
+Return to Lucian.	回到 Lucian 那里。
+^0000FFQuests with rewards^000000	^0000FF有奖励的任务^000000
+What would you like to get? Choose the kind, then the page, then the item.	你想得到什么？先选种类，再选页，再选物品。
+Hats	帽子
+Masks and glasses	面具与眼镜
+Mouth	嘴部
+Armor and the rest	防具及其他
+^0000FFHats (1/10)^000000	^0000FF帽子 (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FF帽子 (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FF帽子 (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FF帽子 (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FF帽子 (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FF帽子 (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FF帽子 (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FF帽子 (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FF帽子 (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FF帽子 (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	地点：Cherokee, alberta_in (122,53)。
+You need: 20 Evil Horn.	你需要：20 Evil Horn。
+Where: Han Garam, payon_in03 (139,124).	地点：Han Garam, payon_in03 (139,124)。
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	你需要：300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk。
+Where: Stylish Merchant, alberta (120,53).	地点：Stylish Merchant, alberta (120,53)。
+You need: Silk Ribbon, 50 Heroic Emblem.	你需要：Silk Ribbon, 50 Heroic Emblem。
+Where: Headgear Merchant, xmas_in (35,30).	地点：Headgear Merchant, xmas_in (35,30)。
+You need: Cap, 500 Yarn.	你需要：Cap, 500 Yarn。
+Where: NekoNeko, payon (115,131).	地点：NekoNeko, payon (115,131)。
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	你需要：Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny。
+Where: Traveler, morocc (273,79).	地点：旅行者 (Traveler), morocc (273,79)。
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	你需要：Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf。
+Where: Hair Ornament Girl, comodo (228,159).	地点：发饰女孩 (Hair Ornament Girl), comodo (228,159)。
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	你需要：Bandana, Cobaltblue Dyestuff, 300 Anolian Skin。
+Where: Grampa, alberta_in (28,145).	地点：爷爷 (Grampa), alberta_in (28,145)。
+You need: 10 Tiger's Footskin.	你需要：10 Tiger's Footskin。
+You need: Circlet [1], 20 Glass Bead.	你需要：Circlet [1], 20 Glass Bead。
+Where: Kafra Corp. Rep., alberta (23,232).	地点：Kafra 公司代表 (Kafra Corp. Rep.), alberta (23,232)。
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	你需要：100 Feather, Four Leaf Clover, Pearl, Kitty Band。
+Where: Vending Machine, xmas (115,297).	地点：Vending Machine, xmas (115,297)。
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	你需要：10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel。
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	你需要：Bomb Wick, 50 Matchstick, 100 Royal Jelly。
+Where: Kafra, aldeba_in (88,161).	地点：Kafra, aldeba_in (88,161)。
+You need: Kafra points: 5,000, 7,000 or 10,000.	你需要：Kafra 点数：5,000、7,000 或 10,000。
+This is a lottery, the prize is random: you may get another item.	这是抽奖，奖品随机：你可能得到别的物品。
+Where: Vagrant Cain, xmas (240,297).	地点：流浪者 Cain (Vagrant Cain), xmas (240,297)。
+You need: 1000 Bloody Coin.	你需要：1000 Bloody Coin。
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	你需要：120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale。
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	你需要：Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe。
+You need: Heart Hairpin, 10 Steel.	你需要：Heart Hairpin, 10 Steel。
+You need: Rosary, 500 Destroyed Armor.	你需要：Rosary, 500 Destroyed Armor。
+Where: Neris, yuno_in03 (20,18).	地点：Neris, yuno_in03 (20,18)。
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	你需要：Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny。
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	你需要：Coronet, Emperium, 3 Gold, 40,000 zeny。
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	你需要：Golden Bell, Emperium, 3 Gold, 20,000 zeny。
+Where: Ipore, geffen (67,87).	地点：Ipore, geffen (67,87)。
+You need: 300 Mushroom Spore.	你需要：300 Mushroom Spore。
+Where: Young man, payon_in01 (56,12).	地点：年轻人 (Young man), payon_in01 (56,12)。
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	你需要：600 Little Evil Horn, 40 Talon of Griffon。
+Where: Trader, aldeba_in (152,166).	地点：商人 (Trader), aldeba_in (152,166)。
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	你需要：Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny。
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	你需要：Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf。
+Where: Mystic Lady, payon_in01 (18,10).	地点：神秘女士 (Mystic Lady), payon_in01 (18,10)。
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	你需要：Cursed Ruby, 200 Feather, Headset, 5,000 zeny。
+Where: Irina, moscovia (211,93).	地点：Irina, moscovia (211,93)。
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	你需要：20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool。
+You need: Jack be Dandy, Scarlet Dyestuff.	你需要：Jack be Dandy, Scarlet Dyestuff。
+Where: Sakjul, rachel (152,131).	地点：Sakjul, rachel (152,131)。
+You need: Beret, 100 Soft Feather, White Dyestuff.	你需要：Beret, 100 Soft Feather, White Dyestuff。
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	地点：ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119)。
+You need: 1500 Siege Guild Coin.	你需要：1500 Siege Guild Coin。
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	你需要：Romantic Gent, 300 Feather of Birds, 500 zeny。
+Where: Black Shadow, mora (114,79).	地点：Black Shadow, mora (114,79)。
+You need: Empty Test Tube.	你需要：Empty Test Tube。
+Only at level 99/70.	仅限等级 99/70。
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	和名叫 Fishee 的鱼对话，从它提到的水洼取一份水样（bif_fild02），然后回来。
+Where: Arjen, geffen (129,148).	地点：Arjen, geffen (129,148)。
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	你需要：Romantic Flower, 10 Steel, 20,000 zeny。
+Where: Brasilis Girl, brasilis (270,145).	地点：Brasilis 女孩 (Brasilis Girl), brasilis (270,145)。
+You need: Lotus.	你需要：Lotus。
+Where: Old dreamer, prt_in (156,24).	地点：老梦想家 (Old dreamer), prt_in (156,24)。
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	你需要：3 Angel Wing, 10 Gold, Coronet, 10 Holy Water。
+You need: Alcohol, 500 Rotten Bandage.	你需要：Alcohol, 500 Rotten Bandage。
+Where: Traveler, comodo (273,137).	地点：旅行者 (Traveler), comodo (273,137)。
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	你需要：Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus。
+Where: Hat store girl, alberta (136,79).	地点：Hat store girl, alberta (136,79)。
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	你需要：Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon。
+Where: Eric, geffen_in (30,71).	地点：Eric, geffen_in (30,71)。
+You need: 40 Steel, Oridecon, Alcohol, Coal.	你需要：40 Steel, Oridecon, Alcohol, Coal。
+You need: 1200 Coral Reef.	你需要：1200 Coral Reef。
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	你需要：Helm [1], Angel Wing, 5 Fang of Garm。
+Where: Hero of Orc, in_orcs01 (162,33).	地点：Hero of Orc, in_orcs01 (162,33)。
+You need: Orc Helm.	你需要：Orc Helm。
+Where: Zhenbolt, yuno (300,188).	地点：Zhenbolt, yuno (300,188)。
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	你需要：300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff。
+Where: Merunte, comodo (237,217).	地点：Merunte, comodo (237,217)。
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	你需要：Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny。
+Where: Tribal Chief Paiko, dew_in01 (15,49).	地点：部族酋长 Paiko (Tribal Chief Paiko), dew_in01 (15,49)。
+You need: 15 Cendrawasih Feather.	你需要：15 Cendrawasih Feather。
+Level 60+.	等级 60+。
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	偷听小屋旁的谈话 (dew_fild01 57,274)，和智者 Kashyapa (dew_in01 22,48) 以及酋长对话。
+Hand over the feathers and go to Kashyapa.	交出羽毛，去见 Kashyapa。
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	然后依次把 Satay 送给：战士 (dew_fild01 78,288)、部落管家 (dew_fild01 185,300)、Krakatau 的守卫 (dewata 235,56)、神庙管家 (dewata 78,192)。
+Return to the chief after each one.	每送完一人都要回到酋长那里。
+Where: Nine Tail, pay_dun03 (48,84).	地点：Nine Tail, pay_dun03 (48,84)。
+You need: 999 Nine Tails.	你需要：999 Nine Tails。
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	你需要：1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf。
+Where: Master T, yuno_in03 (237,103).	地点：Master T, yuno_in03 (237,103)。
+You need: Lord Kaho's Horn, 1,000,000 zeny.	你需要：Lord Kaho's Horn, 1,000,000 zeny。
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	你需要：Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder。
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	你需要：Wizard Hat, 450 Ancient Lips, 1200 Solid Shell。
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	你需要：300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1]。
+Where: Master Ten, lou_dun03 (150,138).	地点：Master Ten, lou_dun03 (150,138)。
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	你需要：Safety Helmet, Candle, Crystal Mirror, 25 Steel。
+Where: Nan Hyang, payon_in03 (8,193).	地点：Nan Hyang, payon_in03 (8,193)。
+You need: Apple of Archer, Book [3].	你需要：Apple of Archer, Book [3]。
+Where: Margaret Mary, lhz_in02 (91,38).	地点：Margaret Mary, lhz_in02 (91,38)。
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	你需要：10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny。
+Where: Du Lian, ecl_in04 (226,231).	地点：Du Lian, ecl_in04 (226,231)。
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	你需要：128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn。
+Start with the Eclage guard (ecl_fild01 94,322).	从 Eclage 的守卫开始 (ecl_fild01 94,322)。
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	然后是 Yube (eclage 191,200)：Yube 用蜡烛交换 Dustball。
+Glaces (283,275): the candles.	Glaces (283,275): 蜡烛。
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	询问 Shul (265,166)、Tato (137,169) 和 Moreng (266,216) 的年龄。
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	老人 (ecl_in01 60,71)、旅行者 (ecl_fild01 97,315)、卖包的人 (ecl_in01 70,88)、再找 Moreng 和 Glaces。
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Yube 的家（入口 eclage 292,265）：Yube、邮递员 (ecl_in01 44,53)、Oliver（橡果）、Du Lian。
+Where: Orc Warrior, in_orcs01 (31,93).	地点：Orc Warrior, in_orcs01 (31,93)。
+You need: any number of Orcish Voucher.	你需要：任意数量的 Orcish Voucher。
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	你需要：150 Fabric, 100 Resin, Cobaltblue Dyestuff。
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	你需要：Santa Hat, 100 Oil Paper, 100 Slick Paper。
+Where: Peco Master, aldebaran (177,102).	地点：Peco 大师 (Peco Master), aldebaran (177,102)。
+You need: Halo, Gold.	你需要：Halo, Gold。
+Where: Salty, prt_fild10 (318,191).	地点：Salty, prt_fild10 (318,191)。
+You need: Help Me Shorty.	你需要：Help Me Shorty。
+Where: Teacher, prt_in (38,108).	地点：老师 (Teacher), prt_in (38,108)。
+You need: Illusion Flower, Hinalle, Aloe, Ment.	你需要：Illusion Flower, Hinalle, Aloe, Ment。
+Where: Granny, payon_in01 (99,72).	地点：老奶奶 (Granny), payon_in01 (99,72)。
+You need: 4 Skirt of Virgin.	你需要：4 Skirt of Virgin。
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	你需要：Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur。
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	你需要：Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf。
+Where: Rich Girl, lighthalzen (182,89).	地点：富家女 (Rich Girl), lighthalzen (182,89)。
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	你需要：Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny。
+Where: Netpia, prontera (165,232).	地点：Netpia, prontera (165,232)。
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	你需要：Big Ribbon, Ribbon [1], Silk Ribbon。
+Where: Strange Guy, lighthalzen (143,68).	地点：奇怪的家伙 (Strange Guy), lighthalzen (143,68)。
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	你需要：1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny。
+You need: 120 Trunk, 10,000 zeny.	你需要：120 Trunk, 10,000 zeny。
+Where: Pretty Lindsay, xmas (183,267).	地点：可爱的 Lindsay (Pretty Lindsay), xmas (183,267)。
+You need: Raccoon Hat, Smokie Leaf.	你需要：Raccoon Hat, Smokie Leaf。
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	你需要：600 Raccoon Leaf, Claw of Desert Wolf。
+You need: Straw Hat, 50 Cactus Needle, Guitar.	你需要：Straw Hat, 50 Cactus Needle, Guitar。
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	你需要：850 Poison Spore, 300 Burnt Tree, Tongue。
+Where: William, moc_ruins (113,181).	地点：William, moc_ruins (113,181)。
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	你需要：50 Trunk, Black Dyestuff, 91,100 zeny。
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	你需要：Sakkat, 300 Tough Vines, 300 Piece of Bamboo。
+You need: 1500 Worn-out Prison Uniform.	你需要：1500 Worn-out Prison Uniform。
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	你需要：250 Fabric, Hat [1], Cap [1], 600 Soft Feather。
+Where: Fuzzy Fuzz, xmas (175,156).	地点：Fuzzy Fuzz, xmas (175,156)。
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	你需要：Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin。
+Where: Ses, geffen (83,189).	地点：Ses, geffen (83,189)。
+You need: Mr. Smile, Scarlet Dyestuff.	你需要：Mr. Smile, Scarlet Dyestuff。
+Where: Ghenirhemin, hugel (147,130).	地点：Ghenirhemin, hugel (147,130)。
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	你需要：每种一张卡：Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny。
+First listen to the story and agree.	先听完故事并同意。
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	交出所有东西，然后反复再来：1/10 的概率要成功两次。
+Where: Mater, einbech (70,222).	地点：Mater, einbech (70,222)。
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	你需要：Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny。
+You need: Nutshell, 500 Wing of Dragonfly.	你需要：Nutshell, 500 Wing of Dragonfly。
+You need: Stellar, 400 Ectoplasm.	你需要：Stellar, 400 Ectoplasm。
+Where: Zealotus, gl_prison1 (137,138).	地点：Zealotus, gl_prison1 (137,138)。
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	你需要：Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll。
+^0000FFMasks and glasses (1/2)^000000	^0000FF面具与眼镜 (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FF面具与眼镜 (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	地点：肌肉男 (Muscle Man), alde_alche (88,180)。
+You need: 3000 Clock Hand, Mr. Scream.	你需要：3000 Clock Hand, Mr. Scream。
+Where: Old Blacksmith, yuno (241,52).	地点：Old Blacksmith, yuno (241,52)。
+You need: Angel Wing, Elven Ears, 20,000 zeny.	你需要：Angel Wing, Elven Ears, 20,000 zeny。
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	你需要：Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny。
+Where: Alchemist, moc_ruins (118,176).	地点：Alchemist, moc_ruins (118,176)。
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	你需要：Geek Glasses, 100 Steel, 50,000 zeny。
+You need: 100 Alice's Apron.	你需要：100 Alice's Apron。
+Where: ? (a nameless NPC), rachel (91,273).	地点：? (无名 NPC), rachel (91,273)。
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	你需要：Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny。
+You need: Evil Wing, Elven Ears, 20,000 zeny.	你需要：Evil Wing, Elven Ears, 20,000 zeny。
+Where: Smile Assistance, alberta (113,53).	地点：微笑协助 (Smile Assistance), alberta (113,53)。
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	你需要：10 Clover, 10 Jellopy, 10 Fluff。
+You need: 20 Iron, Singing Plant, 5,000 zeny.	你需要：20 Iron, Singing Plant, 5,000 zeny。
+You need: Opera Masque, 50 Horrendous Hair.	你需要：Opera Masque, 50 Horrendous Hair。
+Where: Blacksmith, geffen_in (144,166).	地点：铁匠 (Blacksmith), geffen_in (144,166)。
+You need: 50 Steel, 2,000 zeny.	你需要：50 Steel, 2,000 zeny。
+^0000FFMouth^000000	^0000FF嘴部^000000
+Where: Boy, lighthalzen (360,313).	地点：男孩 (Boy), lighthalzen (360,313)。
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	你需要：Royal Jelly, Nursing Bottle, Nose Ring, Pacifier。
+Where: Kasis, yuno (222,116).	地点：Kasis, yuno (222,116)。
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	你需要：50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake。
+Where: Dracula, nif_in (104,180).	地点：Dracula, nif_in (104,180)。
+You need: 6 Cursed Water, Sakkat, Coat.	你需要：6 Cursed Water, Sakkat, Coat。
+This is the Familiars quest, all the steps are in Special quests, Essences.	这是眷族的任务，所有步骤见“特别任务”，“精华”。
+Where: Recruiter Conrad, prt_in (116,20).	地点：招募员 Conrad (Recruiter Conrad), prt_in (116,20)。
+You need: any number of Wolf Claw, any number of Skel-Bone.	你需要：任意数量的 Wolf Claw, 任意数量的 Skel-Bone。
+Where: Pack Leader, mjolnir_09 (140,90).	地点：Pack Leader, mjolnir_09 (140,90)。
+You need: 500 Meat, 10 Holy Water.	你需要：500 Meat, 10 Holy Water。
+This is the Lycans quest, all the steps are in Special quests, Essences.	这是狼人的任务，所有步骤见“特别任务”，“精华”。
+Where: Boy, payon_in02 (25,71).	地点：男孩 (Boy), payon_in02 (25,71)。
+You need: 5 Ora Ora.	你需要：5 Ora Ora。
+^0000FFWeapons^000000	^0000FF武器^000000
+Daggers	短剑
+Swords	剑
+Spears	长矛
+Axes	斧
+Maces and staves	钝器与法杖
+Bows	弓
+Knuckles	拳套
+Instruments, whips and books	乐器、鞭与书
+Guns	枪械
+Shurikens and the rest	shuriken 及其他
+^0000FFDaggers (1/3)^000000	^0000FF短剑 (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FF短剑 (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FF短剑 (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	地点：Cougar Gai, que_ng (30,65)。
+You need: 5 Cyfar, 1 Phracon.	你需要：5 Cyfar, 1 Phracon。
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	成为 Ninja 的奖励，步骤见“从哪里开始？”，“选择职业”。
+Where: Craftsman Kaibara, que_ng (72,34).	地点：Craftsman Kaibara, que_ng (72,34)。
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	你需要：25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny。
+Where: Waltboughst, niflheim (331,72).	地点：Waltboughst, niflheim (331,72)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Muscovite, Agate, Citrine。
+Level 80+.	等级 80+。
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	和 NPC 对话，然后和 Bill Thayer 对话 (aldebaran 178,239)。
+Return and type exactly: All the successful men in the history tried their best!	回来并准确输入：All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	交出道具，再去见 Bill Thayer，他会告诉你需要哪些石头。
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	石头剪刀布 3 次中赢 2 次（输了扣 30 块石头）。
+You get one of the two: Byeollungum or Combat Knife.	你会得到两者之一：Byeollungum 或 Combat Knife。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Pyroxene, Turquoise, Phlogopite。
+You get one of the two: Exorciser or Grand Cross.	你会得到两者之一：Exorciser 或 Grand Cross。
+Where: Rogue Guildsman, in_rogue (363,122).	地点：Rogue 公会成员 (Rogue Guildsman), in_rogue (363,122)。
+You need: the Rogue profession quest.	你需要：Rogue 的转职任务。
+Given together with the profession if your job level is 40-49.	职业等级为 40-49 时，转职时一并赠送。
+Given together with the profession if you come at job level 50.	职业等级 50 时前来，转职时一并赠送。
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	你需要：400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny。
+Where: Mysterious Man, pay_fild08 (218,283).	地点：神秘的男子 (Mysterious Man), pay_fild08 (218,283)。
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	你需要：100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium。
+Where: Young Man, morocc (248,159).	地点：年轻男子 (Young Man), morocc (248,159)。
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	你需要：9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers。
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	你需要：500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny。
+You need: 30 Steel, Old Hilt, 20,000 zeny.	你需要：30 Steel, Old Hilt, 20,000 zeny。
+Where: a knife on the ground, gon_fild01 (245,257).	地点：地上的刀, gon_fild01 (245,257)。
+You need: nothing.	你需要：什么都不需要。
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	和 Han Ran Jiao 对话 (gonryun 237,226)，然后在这一格捡起刀。
+You can keep the knife or give it back and get potions.	你可以留下刀，也可以归还并得到药水。
+Where: Digotz, lhz_in02 (201,210).	地点：Digotz, lhz_in02 (201,210)。
+Level 50+.	等级 50+。
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	和 Digotz 与 Maku 对话 (lighthalzen 337,232)，在两人之间来回，直到他们派你去 Juno。
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	那里有学生 (yuno_in04 107,14 and 96,106) 和书 (yuno_in04 168,117)，书里有 Friend's Diary。
+Take the diary to Maku and return to Digotz.	把日记交给 Maku，再回到 Digotz 那里。
+Where: Hibilaithan, umbala (163,257).	地点：Hibilaithan, umbala (163,257)。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Muscovite。
+Level 70+.	等级 70+。
+The NPC thinks of a monster.	NPC 会想一种怪物。
+If you guess it, you get the weapon.	猜中就能得到武器。
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	猜错则扣 10 块石头，再试一次。需要 Umbala 语言任务（酋长，um_in 39,122：10 Oil Paper、5 Slick Paper、1 Squid Ink、1 Feather of Birds）。
+Where: Suspicious Guy, geffen (146,148).	地点：可疑的家伙 (Suspicious Guy), geffen (146,148)。
+You need: 9,400 zeny.	你需要：9,400 zeny。
+The NPC simply sells it.	NPC 直接出售。
+Where: Thief Trainer, moc_ruins (66,164).	地点：Thief Trainer, moc_ruins (66,164)。
+You need: 10 Feather of Birds.	你需要：10 Feather of Birds。
+A lesson for Thieves: listen to the trainer and do the tasks.	Thief 的课程：听教官讲解并完成任务。
+Where: Master Weapon Craftsman, que_ng (23,70).	地点：Master Weapon Craftsman, que_ng (23,70)。
+You need: Hakujin [1], Opal.	你需要：Hakujin [1], Opal。
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	你需要：30 Steel, 10 Aquamarine, 48,000 zeny。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Biotite。
+^0000FFSwords (1/2)^000000	^0000FF剑 (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FF剑 (2/2)^000000
+Where: Tabezthan, um_in (156,77).	地点：Tabezthan, um_in (156,77)。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Phlogopite。
+Where: Sir Gray, prt_in (87,92).	地点：Gray 爵士 (Sir Gray), prt_in (87,92)。
+You need: Steel.	你需要：Steel。
+Where: Hein, niflheim (187,280).	地点：Hein, niflheim (187,280)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Citrine, Pyroxene, Phlogopite。
+Return and type exactly: to forge a good weapon.	回来并准确输入：to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	你会得到两者之一：Dragon Slayer 或 Schweizersabel。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Turquoise, Biotite, Rose Quartz。
+You get one of the two: Edge or Excalibur.	你会得到两者之一：Edge 或 Excalibur。
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	你需要：2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet。
+You need: many items at every step.	你需要：每一步都需要许多物品。
+The long quest of the Doomed Swords.	关于末日之剑的漫长任务。
+Level 26+, job level 21+.	等级 26+，职业等级 21+。
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	第 1 步，Comodo：度假者 (comodo 206,310)、酋长 (cmd_in02 32,140)、再找度假者、Toruna (comodo 88,97)、Rakusa (comodo 164,291)、Kichiri (comodo 169,284)、Magatu (comodo 163,280)、Manzi (cmd_in02 189,99)、Hullaris (comodo 187,153)、Nigirboran (beach_dun3 30,220)、再找 Hullaris。
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	第 2 步：Meteurengut (aldebaran 44,53)：Sapphire、Emerald、Shining Stone、Rough Elunium、Blue Gemstone，然后 Cobweb。
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	第 3 步，Juno：Yklah (yuno 261,99)：3 Claw of Desert Wolf、10 Tooth of Bat、Piece of Egg Shell。
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore、10 Acorn、5 Decayed Nail，然后 2 Brigan、Phracon。
+The hut (mjolnir_02 170,193).	小屋 (mjolnir_02 170,193)。
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	第 4 步：Walker (mjolnir_02 186,193)：Emperium、3 Tentacle、25 Amulet、Coal、Necklace of Oblivion。
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	老人 (payon 248,159)：20 Yellow Potion，然后 Coal、3 Trunk、3 Old Hilt、50 Ogre Tooth、Foolishness of the Blind。
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	第 5 步：年轻人：正好 9 Ruby、6 Blade of Darkness、9 Bloody Edge、1 Loki's Whisper。
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	奖励随机：Grimtooth 50%、Mysteltainn 30%、Executioner 20%。
+Where: Blacksmith, geffen_in (71,112).	地点：铁匠 (Blacksmith), geffen_in (71,112)。
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	你需要：Green Potion, Yggdrasil Seed, 最多 3 个 Aloe, 最多 10 个 Witched Starsand, 最多 5 个 Burning Heart, 最多 5 个 Ice Cubic, 有时 Witherless Rose; 最后 Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal。
+Level 51+.	等级 51+。
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun：首领 (gon_in 17,93)、女主人 (152,35)、宿醉的客人（165,16，Green Potion）、再找首领。
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	在 gon_dun01、gon_dun02 和 gon_dun03 找到踪迹，然后找到尸体 (gon_dun03 62,222)。
+Return to the chief, from there to the stranger (gonryun 100,241).	回到首领那里，再从那里去见异乡人 (gonryun 100,241)。
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Geffen 的铁匠、姑娘 (geffen_in 106,106)、年轻人 (prontera 275,86)、姑娘 (yuno 208,164)、门 (yuno_in01 104,94) 和制作 Aloevera 的医生 (yuno_in01 99,101)。
+Take it to the girl in Geffen and return to the blacksmith with the materials.	把它交给 Geffen 的姑娘，再带着材料回到铁匠那里。
+Where: Bazo, umbala (117,285).	地点：Bazo, umbala (117,285)。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Citrine。
+If you do not, minus 10 stones, try again.	否则扣 10 块石头，再试一次。
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	你需要：Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium。
+You need: 100 Heroic Emblem.	你需要：100 Heroic Emblem。
+Where: Sushi Master, ama_in01 (162,17).	地点：Sushi Master, ama_in01 (162,17)。
+You need: 100 Heart of Mermaid.	你需要：100 Heart of Mermaid。
+Where: Shurank, izlude_in (82,163).	地点：Shurank, izlude_in (82,163)。
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Swordman 训练：Bash 10，然后 Increase HP Recovery、Provoke、Endure、Sword Mastery、Magnum Break。
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	途中你要给骑士 Dequ'ee 带个口信 (geffen 154,143)。
+You get the sword at the end.	最后你会得到这把剑。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Peridot。
+Where: the treasure chest, moc_fild18 (108,116).	地点：宝箱, moc_fild18 (108,116)。
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	你需要：2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento。
+The quest of the treasure of the Nameless Island.	Nameless Island 的宝藏任务。
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	衣衫褴褛的人 (morocc 143,63)、Z 帮 (morocc 102,298)、宝箱 (moc_fild18 108,116)、再找 Z 帮、躲藏的人 (comodo 339,224)。
+Come to the chest in a group of 2 or more and type OpenSesame.	组成 2 人或以上的队伍来到宝箱前，输入 OpenSesame。
+If it does not open, type UnlockTreasure.	如果没有打开，就输入 UnlockTreasure。
+^0000FFSpears^000000	^0000FF长矛^000000
+Where: Kayron, niflheim (240,193).	地点：Kayron, niflheim (240,193)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Phlogopite, Pyroxene, Rose Quartz。
+Return and type exactly: You are helpless.	回来并准确输入：You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	你会得到两者之一：Longinus's Spear 或 Brionac。
+Where: Reyghema, niflheim (99,268).	地点：Reyghema, niflheim (99,268)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Biotite, Agate, Citrine。
+Return and type exactly: That means that you never regret anything!	回来并准确输入：That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	你会得到两者之一：Tjungkuletti 或 Brocca。
+^0000FFAxes^000000	^0000FF斧^000000
+Where: Guarnien, alberta_in (70,51).	地点：Guarnien, alberta_in (70,51)。
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Merchant 训练：Enlarge Weight Limit 4 和 Item Appraisal。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Peridot, Turquoise, Agate。
+You get one of the two: Great Axe or Guillotine.	你会得到两者之一：Great Axe 或 Guillotine。
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	你需要：1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Rose Quartz。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Pyroxene。
+Where: Gomer, yuno (179,174).	地点：Gomer, yuno (179,174)。
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	你需要：200 Steel, 30 Flexible Tube, 1 Brocca。
+For Blacksmiths and Whitesmiths.	给 Blacksmith 和 Whitesmith。
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	带齐所有东西并选择最后一项。会退还 150 Steel，并随斧头附赠 Pile Bunker。
+^0000FFMaces and staves^000000	^0000FF钝器与法杖^000000
+Where: Priest Praupin, prt_church (179,15).	地点：Priest Praupin, prt_church (179,15)。
+You need: Receipt.	你需要：Receipt。
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Acolyte 训练：从 Sister Aste 那里领取收据 (prt_monk 230,106)，她会在课程结束时给你。
+Give it to Praupin and choose Clubs.	把它交给 Praupin，选择 Clubs。
+You need: 2000 Bloody Coin.	你需要：2000 Bloody Coin。
+You need: 50 Steel, 30 Flexible Tube, Brocca.	你需要：50 Steel, 30 Flexible Tube, Brocca。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Agate。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	你需要：先 10 Gold, 50 Steel, 10 Emperium；然后 30 块石头：Turquoise。
+Give it to Praupin and choose Maces.	把它交给 Praupin，选择 Maces。
+Where: New Mage Manager, geffen (67,180).	地点：New Mage Manager, geffen (67,180)。
+You need: 10 Chrysalis.	你需要：10 Chrysalis。
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Mage 训练：听完课程，带来 10 Chrysalis。
+You get the staff after the last lesson.	上完最后一课后你会得到法杖。
+^0000FFBows^000000	^0000FF弓^000000
+Where: Archer Guildsman, payon_in02 (64,71).	地点：弓箭手公会成员 (Archer Guildsman), payon_in02 (64,71)。
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	你需要：任意数量的 Fine-grained Trunk, 任意数量的 Solid Trunk, 任意数量的 Barren Trunk, 任意数量的 Trunk。
+Where: Hunter Guildsman, hu_in01 (386,373).	地点：猎人公会成员 (Hunter Guildsman), hu_in01 (386,373)。
+You need: the Hunter profession quest.	你需要：Hunter 的转职任务。
+Where: Raiden Karus, pay_arche (103,165).	地点：Raiden Karus, pay_arche (103,165)。
+You need: 10 Tentacle, 1 Crystal Blue.	你需要：10 Tentacle, 1 Crystal Blue。
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Archer 训练，职业等级 5-39：Owl's Eye 3，然后 Vulture's Eye 和 Double Strafe。
+The materials drop in the Byalan dungeon.	材料在 Byalan 洞穴中掉落。
+You need: Necklace of Wisdom.	你需要：Necklace of Wisdom。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	你需要：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 然后每种石头 30 块：Muscovite, Rose Quartz, Peridot。
+You get one of the two: Berserk or Rudra Bow.	你会得到两者之一：Berserk 或 Rudra Bow。
+^0000FFKnuckles^000000	^0000FF拳套^000000
+Where: Master Rodrigo, umbala (67,144).	地点：Rodrigo 大师 (Master Rodrigo), umbala (67,144)。
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	这是“卡波耶拉的故事”，所有步骤见“特别任务”，“帽子与武器”。
+Where: Sensei Moohae, monk_in (99,58).	地点：Moohae 师父 (Sensei Moohae), monk_in (99,58)。
+You need: the Monk profession quest.	你需要：Monk 的转职任务。
+^0000FFInstruments, whips and books^000000	^0000FF乐器、鞭与书^000000
+Where: High Bishop, prt_church (16,41).	地点：High Bishop, prt_church (16,41)。
+You need: the Priest profession quest.	你需要：Priest 的转职任务。
+Where: History Professor, yuno_in03 (62,176).	地点：History Professor, yuno_in03 (62,176)。
+You need: the Sage profession quest.	你需要：Sage 的转职任务。
+Given during the exam by the history professor.	考试时由历史教授给予。
+Where: Biology Professor, yuno_in03 (32,102).	地点：Biology Professor, yuno_in03 (32,102)。
+Given during the exam by the biology professor.	考试时由生物教授给予。
+Where: Physics Professor, yuno_in03 (244,31).	地点：Physics Professor, yuno_in03 (244,31)。
+Given during the exam by the physics professor.	考试时由物理教授给予。
+Where: Bijou, job_duncer (95,93).	地点：Bijou, job_duncer (95,93)。
+You need: the Dancer profession quest.	你需要：Dancer 的转职任务。
+Where: Calla, ein_in01 (31,138).	地点：Calla, ein_in01 (31,138)。
+You need: Flower.	你需要：Flower。
+^0000FFGuns (1/2)^000000	^0000FF枪械 (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FF枪械 (2/2)^000000
+Where: Lab Director, que_ng (149,178).	地点：Lab Director, que_ng (149,178)。
+You need: 100,000 zeny.	你需要：100,000 zeny。
+Where: F. Harrison, lighthalzen (205,284).	地点：F. Harrison, lighthalzen (205,284)。
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	你需要：10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1]。
+You need: Butcher in the bag.	你需要：背包里有 Butcher。
+Gunslinger, level 68+.	Gunslinger，等级 68+。
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	出示 Butcher：NPC 会把它弄坏，并给你 Crimson Bolt 作为替代。
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	想拿回 Butcher，把 30 个同种弹丸带给 Lab Director (que_ng 149,178)，然后去找 Harrison：10 Steel、2 Elunium、1 Oridecon、20 Coal 以及那把 Crimson Bolt。
+Where: Vanessa, que_ng (185,180).	地点：Vanessa, que_ng (185,180)。
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	你需要：50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny。
+You need: Finger [1], 5 Oridecon.	你需要：Finger [1], 5 Oridecon。
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	你需要：70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny。
+Gunslinger, level 55+.	Gunslinger，等级 55+。
+Ask about the Drifter, bring everything and come once more.	询问 Drifter 的事，带齐所有东西，再来一次。
+Where: Garrison, que_ng (182,85).	地点：Garrison, que_ng (182,85)。
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	你需要：50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny。
+You need: Garrison [1].	你需要：Garrison [1]。
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	你需要：10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1]。
+Where: Ingrid, que_ng (187,163).	地点：Ingrid, que_ng (187,163)。
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	你需要：100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny。
+^0000FFShurikens and the rest^000000	^0000FFshuriken 及其他^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	你需要：Spirit of Kamaitachi [2], 100 Broken Shuriken。
+Where: Tetsu, que_ng (22,62).	地点：Tetsu, que_ng (22,62)。
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	你需要：50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny。
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	你需要：30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny。
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	你需要：20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny。
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	你需要：50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny。
+Where: Gatti, dew_fild01 (127,240).	地点：Gatti, dew_fild01 (127,240)。
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	你需要：100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt。
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	你需要：70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt。
+You need: Keris [1], 100,000 zeny.	你需要：Keris [1], 100,000 zeny。
+You need: Murasame [2], Garnet.	你需要：Murasame [2], Garnet。
+^0000FFArmor and the rest^000000	^0000FF防具及其他^000000
+Body armor	身体防具
+Shields	盾牌
+Garments	披风
+Footwear	鞋子
+Accessories	饰品
+^0000FFBody armor^000000	^0000FF身体防具^000000
+Where: Master Tailor, mora (105,176).	地点：裁缝大师 (Master Tailor), mora (105,176)。
+You need: Mora Coin.	你需要：Mora Coin。
+Where: Master Armor Craftsman, que_ng (21,72).	地点：Master Armor Craftsman, que_ng (21,72)。
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	你需要：30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale。
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Mage 训练的下一部分：为 Thief 公会跑腿（Morroc 金字塔里的 Eirhan）。
+You also get 3,000 zeny.	你还会得到 3,000 zeny。
+You need: Special Ninja Suit [1], 10 Dark Piece.	你需要：Special Ninja Suit [1], 10 Dark Piece。
+Where: Tutorial Instructor, moc_para01 (34,178).	地点：教学讲师 (Tutorial Instructor), moc_para01 (34,178)。
+You need: 10 Jellopy.	你需要：10 Jellopy。
+You need: Universal Catalog (200 zeny), 10 Jellopy.	你需要：Universal Catalog (200 zeny), 10 Jellopy。
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Eden 总部的第一批课程，见“从哪里开始？”，“Eden 团”。
+^0000FFShields^000000	^0000FF盾牌^000000
+Where: Boshuu, que_ng (28,50).	地点：Boshuu, que_ng (28,50)。
+You need: Guard [1], Arm Guard, 10,000 zeny.	你需要：Guard [1], Arm Guard, 10,000 zeny。
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	你需要：Fox Wrist Guard [1], 100 Crystal Fragment。
+Where: Basshu, que_ng (28,45).	地点：Basshu, que_ng (28,45)。
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	你需要：Mirror Shield, Arm Guard, 20,000 zeny。
+Where: Toshu, que_ng (27,18).	地点：Toshu, que_ng (27,18)。
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	你需要：无插槽的 Improved Arm Guard, Buckler [1], 40,000 zeny。
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	给 Ninja。成功率 3/5，失败会失去材料。
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	他的兄弟 Basshu (que_ng 28,45) 制作无插槽的盾牌：Arm Guard、Mirror Shield、20,000 zeny。
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	你需要：Fox Wrist Guard [1], 10 Blood Of Wolf。
+^0000FFGarments^000000	^0000FF披风^000000
+Where: Fallen Angel, mal_in01 (15,16).	地点：堕落天使 (Fallen Angel), mal_in01 (15,16)。
+You need: 1,000,000 zeny.	你需要：1,000,000 zeny。
+Where: Inspector Doha, mid_campin (168,170).	地点：Inspector Doha, mid_campin (168,170)。
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	你需要：Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone。
+Where: Merry Badger, moc_para01 (13,22).	地点：快乐獾 (Merry Badger), moc_para01 (13,22)。
+You need: any number of Eden Merit Badge.	你需要：任意数量的 Eden Merit Badge。
+Where: Dark Luhir, moc_para01 (179,27).	地点：Dark Luhir, moc_para01 (179,27)。
+You need: 930 zeny.	你需要：930 zeny。
+Where: Strife, prontera (216,70).	地点：Strife, prontera (216,70)。
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	还是 Novice 时和这位 NPC 对话，说你想变强。
+Take a profession and return.	转职后再回来。
+The first lesson of the Swordman training: learn Bash 10 and return.	Swordman 训练的第一课：学会 Bash 10 再回来。
+^0000FFFootwear^000000	^0000FF鞋子^000000
+Where: The Blacksmith, moscovia (178,127).	地点：铁匠 (The Blacksmith), moscovia (178,127)。
+You need: 25 Steel.	你需要：25 Steel。
+Where: Chief, gon_in (17,93).	地点：首领 (Chief), gon_in (17,93)。
+You need: Haedonggum [1].	你需要：Haedonggum [1]。
+Where: Hugin's Butler, glast_01 (210,273).	地点：Hugin 的管家 (Hugin's Butler), glast_01 (210,273)。
+You need: Temporal Crystal.	你需要：Temporal Crystal。
+^0000FFAccessories (1/3)^000000	^0000FF饰品 (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FF饰品 (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FF饰品 (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	地点：大臣 Ahat (Minister Ahat), dic_in01 (300,280)。
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	你需要：3 Proof Of Sapha's Honor, Hard Bloodstain、Frozen Piece Of Skin 和 Cursed Magical Stone 各 10 个。
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170)、Shay (dic_in01 245,119)、猫 BK (dic_fild01 231,174)、裂隙、再找 Shay。
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	收集 3 Proof，交给 Adventurer Clerk (dic_in01 42,264)，然后上楼去见大臣。
+Do the task of his assistant (dic_in01 294,276) and return.	完成他助手的任务 (dic_in01 294,276)，然后回来。
+Where: Frede, dic_in01 (165,104).	地点：Frede, dic_in01 (165,104)。
+You need: 30 Small Bradium.	你需要：30 Small Bradium。
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes，需要 Ring of the Ancient Wise King。
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	帮助街上的 Frede (dicastes01 117,262)，然后拜访她在洞穴里的朋友：Brian、Tyler、John、Rose、Bain、Lash。
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	从 Bouy 那里取得 bradium (dic_in01 349,129)，带给朋友们，然后回来。
+Where: Chief Balrog, morocc (159,113).	地点：Balrog 队长 (Chief Balrog), morocc (159,113)。
+You need: 30 Live Coal, then 50 Ice Heart.	你需要：30 Live Coal, 然后 50 Ice Heart。
+Start with the Continental Official (morocc 176,103).	从 Continental Official 开始 (morocc 176,103)。
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	把材料交给指挥官，把他的文件给守卫看 (moc_fild20 354,183)。
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	在 moc_fild21 (178,239) 击败邪恶小队，并在裂隙中取得 Piece of Morocc Skin。
+Return and choose one reward of three. This one: HP +50 and attack speed.	回来从三个奖励中选一个。本物品：HP +50 和攻击速度。
+Return and choose one reward of three. This one: CRI +5.	回来从三个奖励中选一个。本物品：CRI +5.
+Where: Fisherman, ayothaya (253,99).	地点：渔夫 (Fisherman), ayothaya (253,99)。
+You need: 1 Monster Food and 50 zeny for each try.	你需要：1 Monster Food，每次尝试 50 zeny。
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	从 Powerful-Looking Woman 开始 (ayothaya 233,105)，然后去钓鱼。
+The catch is random.	钓到什么是随机的。
+When you catch an Engagement Ring, the fishing is over.	钓到 Engagement Ring 时，钓鱼就结束了。
+Where: Hiel, ecl_in04 (109,215).	地点：Hiel, ecl_in04 (109,215)。
+You need: Ettlang Keepsake, 10 Splendide Coin.	你需要：Ettlang Keepsake, 10 Splendide Coin。
+Where: a hidden spot, ecl_tdun01 (60,56).	地点：隐藏的地点, ecl_tdun01 (60,56)。
+You need: Golden Leaf, Old Left Lapine.	你需要：Golden Leaf, Old Left Lapine。
+Where: Chief of Staff, ecl_in03 (245,93).	地点：参谋长 (Chief of Staff), ecl_in03 (245,93)。
+You need: help the people of Eclage.	你需要：帮助 Eclage 的居民。
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	和旅行者们 (ecl_in01 32,52) 与守卫 (ecl_in01 82,70) 对话，然后找 Chief of Staff 和 Mayor Kardui (ecl_in03 41,90)。
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	完成其中一件差事：Roy (ecl_fild01 205,86)、Leo (eclage 112,40) 或守卫 (ecl_in01 82,70)。
+Return to the mayor, then to the Chief of Staff.	回到市长那里，然后去找 Chief of Staff。
+Where: Cat Gamers Director, mal_in01 (31,210).	地点：猫咪玩家总监 (Cat Gamers Director), mal_in01 (31,210)。
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	和主管、奇怪的猫 (malangdo 127,111) 以及选手们对话：Eryu (161,197)、Stew (230,197)、Ketchup (244,144)、Eff (181,119)。
+Agree to be a training partner and return in an hour.	答应当陪练，一小时后回来。
+Where: Aged Stranger, mosk_fild01 (86,104).	地点：年长的陌生人 (Aged Stranger), mosk_fild01 (86,104)。
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	你需要：10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, 然后 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur。
+The whale island quest.	鲸鱼岛任务。
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71)、Mr. Ibanoff (moscovia 135,49)，乘他的船出航。
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	在岛上和陌生人对话，再出航一次，带来材料，并反复前来直到他完成。
+You need: 20 Frost Giant Blood, 20 Golem Stone.	你需要：20 Frost Giant Blood, 20 Golem Stone。
+Where: the box in the cube, lhz_cube (248,193).	地点：立方体里的箱子, lhz_cube (248,193)。
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	搜查房间（lhz_cube）：文件、画、箱子、木桶、发电机、桌子、床、奖杯、柜子和烧瓶。
+You will find three shapes.	你会找到三个形状。
+At the box type Oval, Cube and Polygon, each into its own hole.	在箱子旁输入 Oval、Cube 和 Polygon，各放入对应的孔。
+Where: Adventurer Clerk, dic_in01 (42,264).	地点：Adventurer Clerk, dic_in01 (42,264)。
+You need: Ring of the Ancient Wise King.	你需要：Ring of the Ancient Wise King。
+First do the expedition quest in the camp (mid_camp).	先完成营地里的远征任务（mid_camp）。
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) 会派你去见 Sapha 的使者。
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	和 Vyhannus 对话，然后和 Captain Avalanche 对话 (man_in01 315,52)。
+Get to El Dicastes and register with the clerk.	前往 El Dicastes，在官员处登记。
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	地点：Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37)。
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	你需要：6 Proof Of Sapha's Honor, Light Of El Discastes。
+Where: Old Scholar Tyus, morocc_in (116,101).	地点：Old Scholar Tyus, morocc_in (116,101)。
+You need: Complete Tablet.	你需要：Complete Tablet。
+You need: Complete Tablet, Eye of Hellion.	你需要：Complete Tablet, Eye of Hellion。
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	地点：Schwartzvalt Mechanic, mid_camp (197,237)。
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	你需要：Red-colored Gem, Blue-colored Gem, Unidentified Mineral。
+First join the expedition (Hibba Agip, mid_campin 90,121).	先加入远征队（Hibba Agip，mid_campin 90,121）。
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	语言学家 (mid_campin 168,82)、法师 (mid_camp 147,256)。
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	宝石在原野上：红色 spl_fild02 (27,218)，蓝色 man_fild03 (227,109)。
+Take them to the mage, return to the linguist and the mechanic.	把它们交给法师，再回到语言学家和机械师那里。
+The mage again: you need an Unidentified Mineral.	再找法师：需要 Unidentified Mineral。
+Give the stone to the mechanic and come in an hour.	把石头交给机械师，一小时后再来。
+Return and choose one reward of three. This one: SP +50 and faster casting.	回来从三个奖励中选一个。本物品：SP +50，施法更快。
+Where: Bishop, prt_church (100,128).	地点：Bishop, prt_church (100,128)。
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	你需要：新郎：Tuxedo, 1,300,000 zeny, Diamond Ring；新娘：Wedding Dress, 1,200,000 zeny, Diamond Ring。
+A wedding: level 45+.	婚礼：等级 45+。
+Both sign up, make a group of two and come to the bishop.	两人报名，组成二人队伍，一起去见主教。
+^0000FFOur features^000000	^0000FF我们的特色^000000
+Elemental mark	属性印记
+Onslaught	猛攻
+Auto-trade	自动贩售
+Mercenaries	佣兵
+Refining	精炼
+Enchanting	附魔
+Renting	物品出租
+Web bank and web market	网页银行与网页市场
+Storages by command	用命令打开仓库
+^0000FFElemental mark^000000	^0000FF属性印记^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	用错误的属性攻击怪物，下一次打中它的弱点时威力就会加倍！
+How the mark works	印记如何运作
+Rules of the mark	印记规则
+^0000FFHow the mark works^000000	^0000FF印记如何运作^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	用对怪物较弱的属性（低于 100%）命中，会给它加上 ! 印记。
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	下一次命中会消除印记。如果该属性克制怪物（高于 100%），伤害加倍：150% 变成 300%，200% 变成 400%。
+Your companion can make the hit too.	这一击也可以由你的队友打出。
+Example: hit a water monster with fire, then with wind.	例子：先用火攻击水属性怪物，再用风。
+^0000FFRules of the mark^000000	^0000FF印记规则^000000
+The mark lasts until the next hit.	印记会保持到下一次命中。
+A miss does not remove it.	未命中不会消除它。
+Works with magic too.	对魔法同样有效。
+Only against monsters, not on players and not in castles.	只对怪物有效，对玩家无效，在城堡里也无效。
+^0000FFOnslaught^000000	^0000FF猛攻^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	用武器持续攻击同一只怪物，每一击都会比上一击更重！
+How the onslaught works	猛攻如何运作
+When the streak is reset	连击何时中断
+^0000FFHow the onslaught works^000000	^0000FF猛攻如何运作^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	每次命中增加 15% 攻击：100%、115%、130%、145%……
+The limit is 200%, you reach it with the 8th hit in a row.	上限为 200%，连续第 8 击时达到。
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	武器攻击技能会用掉积累的力量，然后连击重新开始。所以先用普通攻击蓄势，再用强力技能收尾！
+A miss takes away one step.	未命中会减少一级。
+^0000FFWhen the streak is reset^000000	^0000FF连击何时中断^000000
+You hit another monster.	你攻击了别的怪物。
+You used an attack skill with a weapon.	你使用了武器攻击技能。
+You changed the weapon or the arrows.	你更换了武器或箭矢。
+You died, teleported or left for another map.	你死亡、传送或去了别的地图。
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	魔法不会消耗连击。只对怪物有效，并可与属性印记叠加。
+^0000FFAuto-trade^000000	^0000FF自动贩售^000000
+Your shop trades while you sleep!	你睡觉时，商店照样做生意！
+How to turn it on	如何开启
+What you should know	须知
+^0000FFHow to turn it on^000000	^0000FF如何开启^000000
+You need a Merchant, a cart and the Vending skill.	你需要 Merchant、手推车和 Vending 技能。
+Open the shop as usual.	像平常一样开店。
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	在聊天中输入 @autotrade 或 @at。游戏会关闭，角色留在原地继续卖东西。
+^0000FFWhat you should know^000000	^0000FF须知^000000
+Only this character trades. You can play any other character of the same account at the same time.	只有这个角色在卖东西。你可以同时用同一账号的任何其他角色玩游戏。
+The shop stands until everything is sold or until you log in with this character.	商店会一直开着，直到全部卖完或你登录这个角色。
+A server restart does no harm to the shop.	服务器重启不会影响商店。
+You get the zeny at once.	zeny 会立即到账。
+The play time limit is not spent.	不消耗游戏时间限制。
+^0000FFMercenaries^000000	^0000FF佣兵^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	雇一名战士 30 分钟，他会在你身边战斗！
+Where to hire	在哪里雇
+Ranks and prices	等级与价格
+Loyalty	忠诚度
+^0000FFWhere to hire^000000	^0000FF在哪里雇^000000
+Spearmen: Prontera (41,337).	枪兵：Prontera (41,337)。
+Archers: the archer village near Payon (pay_arche 99,167).	弓手：Payon 附近的弓手村 (pay_arche 99,167)。
+Swordsmen: Izlude (47,139).	剑士：Izlude (47,139)。
+A merchant with potions for mercenaries stands next to each of them.	每处旁边都有卖佣兵药水的商人。
+^0000FFRanks and prices^000000	^0000FF等级与价格^000000
+Rank 1: from level 15, 7,000 zeny.	1 阶：15 级起，7,000 zeny。
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	2 阶：25 级起，14,000。3 阶：35 级起，21,000。
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	4 阶：45 级起，28,000。5 阶：55 级起，35,000。6 阶：65 级起，42,000。
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	7 阶：75 级起，49,000 和忠诚度 50。8 阶：85 级起，56,000 和忠诚度 100。
+Rank 9: from 90, 63,000 and loyalty 300.	9 阶：90 级起，63,000 和忠诚度 300。
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	10 阶：95 级起，不收 zeny，但消耗 400 忠诚度（需要有 500）。
+^0000FFLoyalty^000000	^0000FF忠诚度^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	佣兵击杀与自身等级相同或更高的怪物时会增长：66 只得 1 点。
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	弱怪（低 10 级或更多）不计算，强怪按多只计算。
+If the mercenary dies: minus 1 point.	佣兵死亡时：扣 1 点。
+Each guild has its own score. See it with the @merc command.	每个公会单独计算。用 @merc 命令查看。
+^0000FFRefining^000000	^0000FF精炼^000000
+Weapons and armor can be refined up to +20.	武器和防具最高可精炼到 +20。
+What you need to refine	精炼需要什么
+The safe limit	安全上限
+HD protection	HD 保护
+^0000FFWhat you need to refine^000000	^0000FF精炼需要什么^000000
+Weapon: Oridecon, from +11 Bradium too.	武器：Oridecon，+11 起还需要 Bradium。
+Armor: Elunium, from +11 Carnium too.	防具：Elunium，+11 起还需要 Carnium。
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	铁匠费用：武器 1 级 50 zeny，2 级 200，3 级 5,000，4 级 20,000，防具 2,000。
+^0000FFThe safe limit^000000	^0000FF安全上限^000000
+Armor and level 4 weapons: up to +4.	防具和 4 级武器：到 +4。
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	3 级武器：到 +5，2 级：到 +6，1 级：到 +7。
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	之后成功率从 60% 降到 10%（1-3 级武器：降到 20%）。
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX 和 LUK 会提高成功率。铁匠总会在尝试前显示它。
+^0000FFHD protection^000000	^0000FFHD 保护^000000
+A normal refine breaks the item if it fails.	普通精炼失败时会毁掉物品。
+With HD materials the item does not break, it loses 3 levels.	使用 HD 材料时物品不会损坏，只会降 3 级。
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	武器：HD Oridecon 和 HD Bradium。防具：HD Elunium 和 HD Carnium。
+^0000FFEnchanting^000000	^0000FF附魔^000000
+An enchantment adds random bonuses to an item. The item never breaks!	附魔会给物品随机加成。物品绝不会损坏！
+How enchanting works	附魔如何运作
+The Enchanter, prices	附魔师与价格
+Examples of bonuses	加成示例
+The master's apprentice	大师的学徒
+What cannot be enchanted	什么不能附魔
+^0000FFHow enchanting works^000000	^0000FF附魔如何运作^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	物品有 4 个格子。没有被卡片插槽占用的格子是隐藏的：附魔就在那里。有 1 个插槽的物品可得 3 个加成，有 4 个插槽的则没有。
+The cells are filled in order, the far ones give a stronger bonus.	格子按顺序填充，越远的格子加成越强。
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	加成是随机的。不喜欢可以用同样的价格更换，更换必定成功。
+^0000FFThe Enchanter, prices^000000	^0000FF附魔师与价格^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter 站在 Prontera、Geffen、Morroc、Payon、Alberta、Juno、Einbroch 和 Lighthalzen 的铁匠旁边。
+1st cell: 100,000 zeny, always works.	第 1 格：100,000 zeny，必定成功。
+2nd: 300,000 zeny, chance 70%.	第 2 格：300,000 zeny，成功率 70%。
+3rd and 4th: 500,000 zeny each, chance 40%.	第 3 和第 4 格：各 500,000 zeny，成功率 40%。
+If it fails, you lose only the zeny.	失败时只会损失 zeny。
+^0000FFExamples of bonuses^000000	^0000FF加成示例^000000
+Weapon: strength, attack, damage by race, attack speed.	武器：力量、攻击、对某种族的伤害、攻击速度。
+Shield and armor: health, protection from an element or a race.	盾牌和铠甲：生命、对某属性或种族的防护。
+Shoes: running speed.	鞋子：移动速度。
+^0000FFThe master's apprentice^000000	^0000FF大师的学徒^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Prontera 的 Apprentice Craftsman 收取 400,000 zeny，为防具附加 +1 到 +3 的随机属性。
+^0000FFWhat cannot be enchanted^000000	^0000FF什么不能附魔^000000
+Forged and named items.	锻造物品和带名字的物品。
+Rented items.	租来的物品。
+Items that only MVPs drop.	仅由 MVP 掉落的物品。
+^0000FFRenting^000000	^0000FF物品出租^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	没钱买好东西？租吧！也可以把用不到的东西租出去赚钱。
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker 站在 Prontera、Geffen、Payon、Morroc、Aldebaran、Einbroch、Lighthalzen 和 Juno 的 Kafra 旁边。各地的物品清单都一样。
+Rent an item	租用物品
+Let out your item	出租你的物品
+What you cannot do with a rented item	租来的物品不能做什么
+^0000FFRent an item^000000	^0000FF租用物品^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	选择物品和天数。押金和第一天的费用立即支付。
+After that each day is paid by itself, even when you are not in the game.	之后每天自动付款，即使你不在游戏中。
+Out of zeny or time: the item goes back to the owner, the deposit to you.	zeny 或时间用完：物品归还主人，押金归还给你。
+You can extend with the @rentextend command. Up to 10 items at a time.	可以用 @rentextend 命令续租。同时最多 10 件物品。
+^0000FFLet out your item^000000	^0000FF出租你的物品^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	设定每天的价格、押金（5,000 zeny 起）以及 1 到 90 天的期限。
+Refine and cards are kept. You can put up up to 50 items.	精炼和卡片会保留。最多可以上架 50 件物品。
+Take your income from the Broker, he keeps 2%.	在 Broker 处领取收入，他抽取 2%。
+^0000FFWhat you cannot do with a rented item^000000	^0000FF租来的物品不能做什么^000000
+Put it into the storage or the cart, sell, trade or drop it.	放进仓库或手推车、出售、交易或丢弃。
+Put a card into it.	插入卡片。
+Wear it in a castle during the War of Emperium.	在 War of Emperium 期间于城堡中穿戴。
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	如果损坏：从押金中扣除 5,000 zeny 修理费。
+^0000FFWeb bank and web market^000000	^0000FF网页银行与网页市场^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	网页银行在我们的网站 uaro.kiev.ua 上随时开放：可以把 zeny 存在那里，并在你的角色之间转账。网页仓库也在那里。
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	网页市场在我们的网站 uaro.kiev.ua 上随时开放：在那里交易不受游戏限制。
+^0000FFStorages by command^000000	^0000FF用命令打开仓库^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	输入 @storage，无论在哪里都能打开你的仓库，哪怕在洞穴深处。每次 40 zeny，和 Kafra 一样。
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	把命令放到快捷键上很方便：按 Alt+M，在任意一行写入 @storage，然后用 Alt 加数字打开仓库。
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage 以同样方式在任何地方打开公会仓库。每次 80 zeny。
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	你必须加入公会并有权使用其仓库。这个命令也可以放到 Alt+M 上。
+I will tell you everything about our world, so that you never get lost!	我会告诉你关于我们世界的一切，让你永远不会迷路！
+Main facts about the server	服务器要点
+Where do I start?	从哪里开始？
+Traveler's guide	旅行指南
+Adventurer's guide	冒险者指南
+Special quests	特别任务
+Quests with rewards	有奖励的任务
+Our features	我们的特色

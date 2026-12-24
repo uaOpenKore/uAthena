@@ -23,7 +23,7 @@ S_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFMain facts about the server^000000";
 	next;
-	set .@m, prompt("What is forbidden?:What is allowed?:Play time limit:Autoloot:Chat help:Back");
+	set .@m, prompt("What is forbidden?:What is allowed?:Play time limit:Autoloot:Chat help:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -38,7 +38,7 @@ S_2:
 	mes "^0000FFWhat is forbidden?^000000";
 	mes "Remember what can get you muted, kicked or even banned.";
 	next;
-	set .@m, prompt("Insults:Segregation and trolling:Duping and bugs:Back");
+	set .@m, prompt("Insults:Segregation and trolling:Duping and bugs:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_3; goto S_2;
@@ -51,7 +51,7 @@ S_3:
 	mes "^0000FFInsults^000000";
 	mes "Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -59,7 +59,7 @@ S_4:
 	mes "^0000FFSegregation and trolling^000000";
 	mes "Segregation, discrimination and trolling are forbidden in any form, topic or context.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_5:
@@ -70,7 +70,7 @@ S_5:
 	mes "Our forum: uaro.kiev.ua/forum/";
 	mes "E-mail: admin@uaro.kiev.ua";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_6:
@@ -78,7 +78,7 @@ S_6:
 	mes "^0000FFWhat is allowed?^000000";
 	mes "If you know what is forbidden on the server, everything else is allowed.";
 	next;
-	set .@m, prompt("Bots:Back");
+	set .@m, prompt("Bots:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_7; goto S_6;
@@ -90,14 +90,14 @@ S_7:
 	mes "Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.";
 	mes "But we have one big request: make sure your bots behave decently on the server, or they will be punished.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_8:
 	mes "[Guide of UaRO]";
 	mes "^0000FFPlay time limit^000000";
 	next;
-	set .@m, prompt("How it is counted:Commands of the time limit:Back");
+	set .@m, prompt("How it is counted:Commands of the time limit:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_9; goto S_8;
@@ -112,7 +112,7 @@ S_9:
 	mes "When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.";
 	mes "A shop in auto-trade mode does not use up the time.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_10:
@@ -123,7 +123,7 @@ S_10:
 	mes "@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.";
 	mes "@autopay off: turn it off.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_11:
@@ -136,7 +136,7 @@ S_11:
 	mes "@autoloot with nothing after it: is it on and how much a minute costs.";
 	mes "When you run out of zeny, autoloot turns off. Watch the weight of your bag!";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_12:
@@ -144,7 +144,7 @@ S_12:
 	mes "^0000FFChat help^000000";
 	mes "Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:";
 	next;
-	set .@m, prompt("Monsters and items:My character:Household:Back");
+	set .@m, prompt("Monsters and items:My character:Household:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_13; goto S_12;
@@ -161,7 +161,7 @@ S_13:
 	mes "@whodrops item: who drops it.";
 	mes "@market item: who sells it and for how much.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_14:
@@ -174,7 +174,7 @@ S_14:
 	mes "@showexp: show the experience you gain.";
 	mes "@cooking: cooking.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_15:
@@ -184,7 +184,7 @@ S_15:
 	mes "@autotrade: your shop works without you.";
 	mes "@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }
@@ -196,7 +196,7 @@ S_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFWhere do I start?^000000";
 	next;
-	set .@m, prompt("Novice school:The Eden Group:Choosing a profession:Back");
+	set .@m, prompt("Novice school:The Eden Group:Choosing a profession:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -208,7 +208,7 @@ S_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFNovice school^000000";
 	next;
-	set .@m, prompt("The way there:What to do, step by step:What you will get:Back");
+	set .@m, prompt("The way there:What to do, step by step:What you will get:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_3; goto S_2;
@@ -223,7 +223,7 @@ S_3:
 	mes "Talk to Shion and go over the bridge to the right, to the castle.";
 	mes "Talk to the guard at the castle (144,116), and he will let you into the school.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -238,7 +238,7 @@ S_4:
 	mes "Novice Instructor (new_zone04 91,22): a talk about professions.";
 	mes "Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_5:
@@ -251,14 +251,14 @@ S_5:
 	mes "Adventurer's Suit and experience for the lessons.";
 	mes "Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_6:
 	mes "[Guide of UaRO]";
 	mes "^0000FFThe Eden Group^000000";
 	next;
-	set .@m, prompt("The way there:What is there:Courses, levels 12-59:Courses, levels 60-99:Back");
+	set .@m, prompt("The way there:What is there:Courses, levels 12-59:Courses, levels 60-99:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_7; goto S_6;
@@ -274,7 +274,7 @@ S_7:
 	mes "At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.";
 	mes "You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_8:
@@ -286,7 +286,7 @@ S_8:
 	mes "Clearchus (53,30): mercenaries.";
 	mes "Aperture (14,32): portals.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_9:
@@ -298,7 +298,7 @@ S_9:
 	mes "40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.";
 	mes "Administrator Michael (112,96) gives the reward.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_10:
@@ -308,7 +308,7 @@ S_10:
 	mes "60-69: Comodo. 70-79: Glast Heim. 80-89: Einbroch. 90-99: Ice Cave.";
 	mes "Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_11:
@@ -316,7 +316,7 @@ S_11:
 	mes "^0000FFChoosing a profession^000000";
 	mes "You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.";
 	next;
-	set .@m, prompt("Usual professions:Special professions:Back");
+	set .@m, prompt("Usual professions:Special professions:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_12; goto S_11;
@@ -327,7 +327,7 @@ S_12:
 	mes "[Guide of UaRO]";
 	mes "^0000FFUsual professions^000000";
 	next;
-	set .@m, prompt("The Swordman:The Acolyte:The Archer:The Merchant:The Thief:The Mage:Back");
+	set .@m, prompt("The Swordman:The Acolyte:The Archer:The Merchant:The Thief:The Mage:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_13; goto S_12;
@@ -343,7 +343,7 @@ S_13:
 	mes "^0000FFThe Swordman^000000";
 	mes "A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_14; goto S_13;
@@ -359,7 +359,7 @@ S_14:
 	mes "Conditions: a Novice of job level 10 who learned Basic Skill 9.";
 	mes "What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_15:
@@ -372,7 +372,7 @@ S_15:
 	mes "Increase HP Recovery: health comes back faster.";
 	mes "Sword Mastery and Two-Handed Sword Mastery: more damage with swords.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_16:
@@ -383,7 +383,7 @@ S_16:
 	mes "Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.";
 	mes "Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_17:
@@ -391,7 +391,7 @@ S_17:
 	mes "^0000FFNext profession?^000000";
 	mes "The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.";
 	next;
-	set .@m, prompt("The Crusader:The Knight:Rebirth:Back");
+	set .@m, prompt("The Crusader:The Knight:Rebirth:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_18; goto S_17;
@@ -404,7 +404,7 @@ S_18:
 	mes "^0000FFThe Crusader^000000";
 	mes "The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Paladin:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Paladin:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_19; goto S_18;
@@ -423,7 +423,7 @@ S_19:
 	mes "Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.";
 	mes "Reward: 6 White Potion, or 12 at job level 50.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_20:
@@ -436,7 +436,7 @@ S_20:
 	mes "Sacrifice: takes the damage for an ally.";
 	mes "Heal, Faith and spear skills.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_21:
@@ -446,7 +446,7 @@ S_21:
 	mes "A shield is a must: Shield. Half of your skills need it.";
 	mes "Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_22:
@@ -458,7 +458,7 @@ S_22:
 	mes "Battle Chant: random blessings for the group.";
 	mes "Shield Chain: five throws of the shield.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_23:
@@ -466,7 +466,7 @@ S_23:
 	mes "^0000FFThe Knight^000000";
 	mes "A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Lord Knight:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Lord Knight:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_24; goto S_23;
@@ -484,7 +484,7 @@ S_24:
 	mes "At job level 50 you do not need the items.";
 	mes "Reward: 7 Awakening Potion.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_25:
@@ -497,7 +497,7 @@ S_25:
 	mes "Counter Attack: a critical hit in return.";
 	mes "Peco Peco Riding and Cavalier Mastery: riding.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_26:
@@ -507,7 +507,7 @@ S_26:
 	mes "Spear: Partizan [1], Trident [2], Halberd [1], Lance.";
 	mes "Full Plate, Helm, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_27:
@@ -520,7 +520,7 @@ S_27:
 	mes "Parrying: blocks with a two-handed sword.";
 	mes "Frenzy: three times more health and fast hits, but you cannot heal or use skills.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_28:
@@ -533,7 +533,7 @@ S_28_1:
 	mes "Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).";
 	mes "Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_28_2;
 	return;
@@ -544,7 +544,7 @@ S_28_2:
 	mes "Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.";
 	mes "Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_28_1;
 	return;
@@ -553,7 +553,7 @@ S_29:
 	mes "^0000FFThe Acolyte^000000";
 	mes "A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_30; goto S_29;
@@ -572,7 +572,7 @@ S_30:
 	mes "Mother Mathilda: near Morroc (moc_fild07 41,355).";
 	mes "Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_31:
@@ -585,7 +585,7 @@ S_31:
 	mes "Pneuma: protection from ranged attacks.";
 	mes "Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_32:
@@ -596,7 +596,7 @@ S_32:
 	mes "Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.";
 	mes "Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_33:
@@ -604,7 +604,7 @@ S_33:
 	mes "^0000FFNext profession?^000000";
 	mes "The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.";
 	next;
-	set .@m, prompt("The Priest:The Monk:Rebirth:Back");
+	set .@m, prompt("The Priest:The Monk:Rebirth:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_34; goto S_33;
@@ -617,7 +617,7 @@ S_34:
 	mes "^0000FFThe Priest^000000";
 	mes "The best support of a group: healing, protection, resurrection. Can fight undead too.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, High Priest:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, High Priest:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_35; goto S_34;
@@ -635,7 +635,7 @@ S_35:
 	mes "At job level 50 you do not need the pilgrimage.";
 	mes "Reward: a Bible or a Book.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_36:
@@ -648,7 +648,7 @@ S_36:
 	mes "Lex Aeterna: the next hit on the target is twice as strong.";
 	mes "Turn Undead and Magnus Exorcismus: against undead and demons.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_37:
@@ -659,7 +659,7 @@ S_37:
 	mes "Book: Bible [2] from level 27.";
 	mes "Saint's Robe, Biretta, Buckler.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_38:
@@ -670,7 +670,7 @@ S_38:
 	mes "Meditatio: more SP and stronger healing.";
 	mes "Mana Recharge: skills cost less.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_39:
@@ -678,7 +678,7 @@ S_39:
 	mes "^0000FFThe Monk^000000";
 	mes "A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Champion:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Champion:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_40; goto S_39;
@@ -695,7 +695,7 @@ S_40:
 	mes "Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.";
 	mes "Reward: a Waghnak or a Knuckle Duster.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_41:
@@ -708,7 +708,7 @@ S_41:
 	mes "Fury: many critical hits.";
 	mes "Snap: an instant dash.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_42:
@@ -718,7 +718,7 @@ S_42:
 	mes "Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.";
 	mes "For Asura Strike: a staff and items for SP and INT.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_43:
@@ -728,7 +728,7 @@ S_43:
 	mes "Glacier Fist and Chain Crush Combo: new links of the combo.";
 	mes "Hyper Spirit Sphere: five spheres at once.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_44:
@@ -741,7 +741,7 @@ S_44_1:
 	mes "Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).";
 	mes "Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_44_2;
 	return;
@@ -752,7 +752,7 @@ S_44_2:
 	mes "Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.";
 	mes "Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_44_1;
 	return;
@@ -761,7 +761,7 @@ S_45:
 	mes "^0000FFThe Archer^000000";
 	mes "Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_46; goto S_45;
@@ -779,7 +779,7 @@ S_46:
 	mes "Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.";
 	mes "Reward: a Bow and arrows (more points, more arrows).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_47:
@@ -791,7 +791,7 @@ S_47:
 	mes "Vulture's Eye: farther and more accurate.";
 	mes "Improve Concentration: more DEX and AGI for a while, reveals the hidden.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_48:
@@ -802,7 +802,7 @@ S_48:
 	mes "Tights from level 45, Cap, Boots, Muffler.";
 	mes "Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_49:
@@ -810,7 +810,7 @@ S_49:
 	mes "^0000FFNext profession?^000000";
 	mes "The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.";
 	next;
-	set .@m, prompt("The Hunter:The Bard and the Dancer:Rebirth:Back");
+	set .@m, prompt("The Hunter:The Bard and the Dancer:Rebirth:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_50; goto S_49;
@@ -823,7 +823,7 @@ S_50:
 	mes "^0000FFThe Hunter^000000";
 	mes "A shooter with a falcon and traps. One of the best for hunting alone.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Sniper:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Sniper:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_51; goto S_50;
@@ -840,7 +840,7 @@ S_51:
 	mes "The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).";
 	mes "Reward: a Hunter Bow or a Crossbow.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_52:
@@ -852,7 +852,7 @@ S_52:
 	mes "Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.";
 	mes "Beast Bane: more damage to animals and insects.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_53:
@@ -861,7 +861,7 @@ S_53:
 	mes "Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).";
 	mes "Tights, Cap, Boots, Muffler.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_54:
@@ -872,7 +872,7 @@ S_54:
 	mes "Falcon Eyes: more of every stat.";
 	mes "Wind Walker: the group runs faster.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_55:
@@ -880,7 +880,7 @@ S_55:
 	mes "^0000FFThe Bard and the Dancer^000000";
 	mes "A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Clown and Gypsy:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Clown and Gypsy:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_56; goto S_55;
@@ -895,7 +895,7 @@ S_56:
 	mes "Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.";
 	mes "Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_57:
@@ -906,7 +906,7 @@ S_57:
 	mes "For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).";
 	mes "Together: Lullaby, Battle Theme, Classical Pluck and other duets.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_58:
@@ -916,7 +916,7 @@ S_58:
 	mes "Dancer: Rope [3], Whip [3], Wire Whip.";
 	mes "Tights, Cap, Buckler, Boots.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_59:
@@ -927,7 +927,7 @@ S_59:
 	mes "Marionette Control: shares stats with an ally.";
 	mes "Longing for Freedom: you can move and act during a duet.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_60:
@@ -940,7 +940,7 @@ S_60_1:
 	mes "Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).";
 	mes "Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_60_2;
 	return;
@@ -951,7 +951,7 @@ S_60_2:
 	mes "Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.";
 	mes "Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_60_1;
 	return;
@@ -960,7 +960,7 @@ S_61:
 	mes "^0000FFThe Merchant^000000";
 	mes "The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_62; goto S_61;
@@ -976,7 +976,7 @@ S_62:
 	mes "Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).";
 	mes "What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_63:
@@ -989,7 +989,7 @@ S_63:
 	mes "Enlarge Weight Limit: you can carry more.";
 	mes "Cart Revolution: hits a crowd with the cart.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_64:
@@ -999,7 +999,7 @@ S_64:
 	mes "Swords are fine too: Blade [3], Scimitar [2].";
 	mes "Chain Mail, Buckler, Cap, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_65:
@@ -1007,7 +1007,7 @@ S_65:
 	mes "^0000FFNext profession?^000000";
 	mes "The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.";
 	next;
-	set .@m, prompt("The Blacksmith:The Alchemist:Rebirth:Back");
+	set .@m, prompt("The Blacksmith:The Alchemist:Rebirth:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_66; goto S_65;
@@ -1020,7 +1020,7 @@ S_66:
 	mes "^0000FFThe Blacksmith^000000";
 	mes "Forges weapons, makes the group stronger and hits very hard himself.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Whitesmith:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Whitesmith:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_67; goto S_66;
@@ -1037,7 +1037,7 @@ S_67:
 	mes "Then carry a finished weapon to a customer in another city and return with the receipt.";
 	mes "Reward: Steel, the amount depends on how you passed the test.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_68:
@@ -1050,7 +1050,7 @@ S_68:
 	mes "Hammer Fall: stuns around you.";
 	mes "Smith...: forging elemental weapons.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_69:
@@ -1059,7 +1059,7 @@ S_69:
 	mes "Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.";
 	mes "Chain Mail, Buckler, Cap, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_70:
@@ -1070,7 +1070,7 @@ S_70:
 	mes "Upgrade Weapon: refines weapons himself.";
 	mes "Maximum Power Thrust: even more damage.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_71:
@@ -1078,7 +1078,7 @@ S_71:
 	mes "^0000FFThe Alchemist^000000";
 	mes "Brews potions, throws acid and raises a homunculus that fights at his side.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Creator:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Creator:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_72; goto S_71;
@@ -1095,7 +1095,7 @@ S_72:
 	mes "Trials: arithmetic, making potions and a puzzle in the laboratory.";
 	mes "Reward: a recipe book.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_73:
@@ -1108,7 +1108,7 @@ S_73:
 	mes "Summon Flora: helper plants.";
 	mes "Protection of equipment from breaking: four skills.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_74:
@@ -1117,7 +1117,7 @@ S_74:
 	mes "Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].";
 	mes "Chain Mail or Saint's Robe, Buckler, Cap, Boots.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_75:
@@ -1128,7 +1128,7 @@ S_75:
 	mes "Full Protection: protects all the equipment at once.";
 	mes "Cultivation: grows mushrooms and herbs.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_76:
@@ -1141,7 +1141,7 @@ S_76_1:
 	mes "Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).";
 	mes "Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_76_2;
 	return;
@@ -1152,7 +1152,7 @@ S_76_2:
 	mes "Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.";
 	mes "Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_76_1;
 	return;
@@ -1161,7 +1161,7 @@ S_77:
 	mes "^0000FFThe Thief^000000";
 	mes "Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_78; goto S_77;
@@ -1177,7 +1177,7 @@ S_78:
 	mes "What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.";
 	mes "The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_79:
@@ -1190,7 +1190,7 @@ S_79:
 	mes "Envenom: a poison hit.";
 	mes "Detoxify: removes poison.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_80:
@@ -1199,7 +1199,7 @@ S_80:
 	mes "Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.";
 	mes "Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_81:
@@ -1207,7 +1207,7 @@ S_81:
 	mes "^0000FFNext profession?^000000";
 	mes "The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.";
 	next;
-	set .@m, prompt("The Assassin:The Rogue:Rebirth:Back");
+	set .@m, prompt("The Assassin:The Rogue:Rebirth:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_82; goto S_81;
@@ -1220,7 +1220,7 @@ S_82:
 	mes "^0000FFThe Assassin^000000";
 	mes "The fastest close damage: katars, two daggers, poison and invisibility.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Assassin Cross:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Assassin Cross:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_83; goto S_82;
@@ -1236,7 +1236,7 @@ S_83:
 	mes "Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.";
 	mes "Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_84:
@@ -1249,7 +1249,7 @@ S_84:
 	mes "Grimtooth: a ranged hit from hiding.";
 	mes "Enchant Poison and Venom Splasher: poison.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_85:
@@ -1259,7 +1259,7 @@ S_85:
 	mes "Two daggers: Gladius [2], Damascus [1].";
 	mes "Thief Clothes, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_86:
@@ -1270,7 +1270,7 @@ S_86:
 	mes "Deadly Poison Enchantment: a deadly poison on the weapon.";
 	mes "Advanced Katar Mastery: an even stronger katar.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_87:
@@ -1278,7 +1278,7 @@ S_87:
 	mes "^0000FFThe Rogue^000000";
 	mes "A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Stalker:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Stalker:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_88; goto S_87;
@@ -1295,7 +1295,7 @@ S_88:
 	mes "Trials: questions and a walk through fields of monsters to one of the guild members.";
 	mes "At job level 50 the reward is better: Gladius [3].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_89:
@@ -1309,7 +1309,7 @@ S_89:
 	mes "Stalk: walk hidden.";
 	mes "Haggle: discounts in shops.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_90:
@@ -1318,7 +1318,7 @@ S_90:
 	mes "Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].";
 	mes "Thief Clothes or Chain Mail, Buckler, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_91:
@@ -1329,7 +1329,7 @@ S_91:
 	mes "Counter Instinct: returns magic and hits.";
 	mes "Stealth: you stay unseen at the cost of SP.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_92:
@@ -1342,7 +1342,7 @@ S_92_1:
 	mes "Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).";
 	mes "Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_92_2;
 	return;
@@ -1353,7 +1353,7 @@ S_92_2:
 	mes "Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.";
 	mes "Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_92_1;
 	return;
@@ -1362,7 +1362,7 @@ S_93:
 	mes "^0000FFThe Mage^000000";
 	mes "Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_94; goto S_93;
@@ -1378,7 +1378,7 @@ S_94:
 	mes "What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).";
 	mes "You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_95:
@@ -1392,7 +1392,7 @@ S_95:
 	mes "Safety Wall: protection from close attacks.";
 	mes "Increase SP Recovery: SP comes back faster.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_96:
@@ -1402,7 +1402,7 @@ S_96:
 	mes "Silver Robe, Circlet, Guard, Shoes, Muffler.";
 	mes "Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_97:
@@ -1410,7 +1410,7 @@ S_97:
 	mes "^0000FFNext profession?^000000";
 	mes "The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.";
 	next;
-	set .@m, prompt("The Wizard:The Sage:Rebirth:Back");
+	set .@m, prompt("The Wizard:The Sage:Rebirth:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_98; goto S_97;
@@ -1423,7 +1423,7 @@ S_98:
 	mes "^0000FFThe Wizard^000000";
 	mes "Covers a whole screen with spells. Needed where there are many monsters.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, High Wizard:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, High Wizard:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_99; goto S_98;
@@ -1441,7 +1441,7 @@ S_99:
 	mes "At job level 50 you do not need the items.";
 	mes "Reward: 6 Blue Potion.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_100:
@@ -1455,7 +1455,7 @@ S_100:
 	mes "Ice Wall and Fire Pillar: a defense and a trap.";
 	mes "Heaven's Drive: earth, hits the hidden too.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_101:
@@ -1464,7 +1464,7 @@ S_101:
 	mes "Staff: Arc Wand [1], then Survivor's Rod.";
 	mes "Silver Robe, Circlet, Guard, Shoes, Muffler.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_102:
@@ -1476,7 +1476,7 @@ S_102:
 	mes "Soul Drain: gives SP back for kills.";
 	mes "Ganbantein: removes the traps and areas of others.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_103:
@@ -1484,7 +1484,7 @@ S_103:
 	mes "^0000FFThe Sage^000000";
 	mes "A learned mage: casts while walking, gives weapons an element and breaks the magic of others.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Scholar:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Rebirth, Scholar:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_104; goto S_103;
@@ -1501,7 +1501,7 @@ S_104:
 	mes "Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.";
 	mes "Reward: a Book.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_105:
@@ -1514,7 +1514,7 @@ S_105:
 	mes "Dispel and Spell Break: removes buffs, interrupts a spell.";
 	mes "Dragonology: stronger against dragons.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_106:
@@ -1523,7 +1523,7 @@ S_106:
 	mes "Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].";
 	mes "Silver Robe, Circlet, Guard, Shoes.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_107:
@@ -1535,7 +1535,7 @@ S_107:
 	mes "Mind Breaker: lowers magic defense.";
 	mes "Blinding Mist: a fog that bothers shooters.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_108:
@@ -1548,7 +1548,7 @@ S_108_1:
 	mes "Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).";
 	mes "Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_108_2;
 	return;
@@ -1559,7 +1559,7 @@ S_108_2:
 	mes "Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.";
 	mes "Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_108_1;
 	return;
@@ -1567,7 +1567,7 @@ S_109:
 	mes "[Guide of UaRO]";
 	mes "^0000FFSpecial professions^000000";
 	next;
-	set .@m, prompt("The Soul Linker:The Ninja:The Star Gladiator:The Super Novice:The Gunslinger:Back");
+	set .@m, prompt("The Soul Linker:The Ninja:The Star Gladiator:The Super Novice:The Gunslinger:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_110; goto S_109;
@@ -1582,7 +1582,7 @@ S_110:
 	mes "^0000FFThe Soul Linker^000000";
 	mes "Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_111; goto S_110;
@@ -1600,7 +1600,7 @@ S_111:
 	mes "Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.";
 	mes "Then talk to the Lost Soul and to Kid once more.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_112:
@@ -1613,7 +1613,7 @@ S_112:
 	mes "Estin, Estern and Esma: spirit magic.";
 	mes "Eska and Esk: make monsters stronger or weaker.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_113:
@@ -1622,7 +1622,7 @@ S_113:
 	mes "Staff: Staff [2] from level 12, Arc Wand [1] from level 24.";
 	mes "While you are a Taekwon, fight without a weapon.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_114:
@@ -1630,7 +1630,7 @@ S_114:
 	mes "^0000FFNext profession?^000000";
 	mes "There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_115:
@@ -1638,7 +1638,7 @@ S_115:
 	mes "^0000FFThe Ninja^000000";
 	mes "Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_116; goto S_115;
@@ -1655,7 +1655,7 @@ S_116:
 	mes "Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.";
 	mes "Reward: Ashura.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_117:
@@ -1668,7 +1668,7 @@ S_117:
 	mes "Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.";
 	mes "Final Strike: a hit that costs almost all your health.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_118:
@@ -1678,7 +1678,7 @@ S_118:
 	mes "Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.";
 	mes "Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_119:
@@ -1686,7 +1686,7 @@ S_119:
 	mes "^0000FFNext profession?^000000";
 	mes "There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_120:
@@ -1694,7 +1694,7 @@ S_120:
 	mes "^0000FFThe Star Gladiator^000000";
 	mes "A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_121; goto S_120;
@@ -1712,7 +1712,7 @@ S_121:
 	mes "Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.";
 	mes "Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_122:
@@ -1725,7 +1725,7 @@ S_122:
 	mes "Demon of the Sun, Moon and Stars: very fast hits.";
 	mes "Blessing: more experience on your maps.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_123:
@@ -1735,7 +1735,7 @@ S_123:
 	mes "You can go without a weapon too: the kicks still work.";
 	mes "Adventurer's Suit or Mantle, Guard, Boots, Manteau.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_124:
@@ -1743,7 +1743,7 @@ S_124:
 	mes "^0000FFNext profession?^000000";
 	mes "There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_125:
@@ -1751,7 +1751,7 @@ S_125:
 	mes "^0000FFThe Super Novice^000000";
 	mes "A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_126; goto S_125;
@@ -1768,7 +1768,7 @@ S_126:
 	mes "Items: 30 Resin and 30 Sticky Mucus.";
 	mes "You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_127:
@@ -1781,7 +1781,7 @@ S_127:
 	mes "Vending: your own shop.";
 	mes "There are not enough points for everything, choose one way.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_128:
@@ -1791,7 +1791,7 @@ S_128:
 	mes "From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).";
 	mes "Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_129:
@@ -1799,7 +1799,7 @@ S_129:
 	mes "^0000FFNext profession?^000000";
 	mes "There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_130:
@@ -1807,7 +1807,7 @@ S_130:
 	mes "^0000FFThe Gunslinger^000000";
 	mes "A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.";
 	next;
-	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Back");
+	set .@m, prompt("Where do I get the quest?:Which skills?:Which equipment?:Next profession?:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_131; goto S_130;
@@ -1825,7 +1825,7 @@ S_131:
 	mes "Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.";
 	mes "Reward: a Six Shooter or a Branch.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_132:
@@ -1839,7 +1839,7 @@ S_132:
 	mes "Gatling Fever: the fire rate of the gatling gun.";
 	mes "Ground Drift: mines from the grenade launcher.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_133:
@@ -1851,7 +1851,7 @@ S_133:
 	mes "Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.";
 	mes "Adventurer's Suit, Boots, Muffler; guns do not need a shield.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_134:
@@ -1859,7 +1859,7 @@ S_134:
 	mes "^0000FFNext profession?^000000";
 	mes "There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }
@@ -1872,7 +1872,7 @@ S_1:
 	mes "^0000FFTraveler's guide^000000";
 	mes "I will help you get anywhere. Where are we going?";
 	next;
-	set .@m, prompt("Big cities:Distant lands:By airship:Islands and special places:The New World:Back");
+	set .@m, prompt("Big cities:Distant lands:By airship:Islands and special places:The New World:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -1886,7 +1886,7 @@ S_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFBig cities^000000";
 	next;
-	set .@m, prompt("Near cities, by Kafra:The other cities, faster:On foot:Back");
+	set .@m, prompt("Near cities, by Kafra:The other cities, faster:On foot:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_3; goto S_2;
@@ -1906,7 +1906,7 @@ S_3:
 	mes "Comodo: through Morroc, 3,000 zeny in all.";
 	mes "Umbala: through Morroc and Comodo, 4,800 zeny in all.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -1919,7 +1919,7 @@ S_4:
 	mes "Lutie: Mr. Claus in Aldebaran (168,168), free.";
 	mes "Niflheim: on foot from Umbala.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_5:
@@ -1931,7 +1931,7 @@ S_5_1:
 	mes "Einbech, aldebaran 140,244 > yuno_fild01 26,246 > yuno_fild12 23,338 > yuno_fild11 28,266 > ein_fild07 191,42 > ein_fild10 24,331 > ein_fild09 71,352 > einbech.";
 	mes "Lighthalzen, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 210,18 > lighthalzen.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_5_2;
 	return;
@@ -1941,7 +1941,7 @@ S_5_2:
 	mes "Hugel, aldebaran 140,244 > yuno_fild01 286,368 > yuno_fild09 220,374 > hu_fild07 80,371 > hu_fild05 353,126 > hu_fild06 200,372 > hugel.";
 	mes "Rachel, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 296,382 > ra_fild06 19,277 > ra_fild05 33,353 > ra_fild04 263,54 > ra_fild08 165,29 > ra_fild12 36,225 > rachel.";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_5_3;
 	if (.@m == 2) goto S_5_1;
@@ -1951,7 +1951,7 @@ S_5_3:
 	mes "^0000FFOn foot^000000";
 	mes "Veins, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 296,382 > ra_fild06 19,277 > ra_fild05 33,353 > ra_fild04 23,176 > ra_fild03 23,294 > ra_fild02 168,36 > ra_fild07 215,27 > ra_fild11 232,26 > ve_fild01 185,19 > ve_fild04 115,49 > ve_fild06 154,219 > veins.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_5_2;
 	return;
@@ -1969,7 +1969,7 @@ S_6_1:
 	mes "Dewata: Dewata Sailor (204,165).";
 	mes "Port Malaya: Optamara Crew (237,71).";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_6_2;
 	return;
@@ -1978,7 +1978,7 @@ S_6_2:
 	mes "^0000FFDistant lands^000000";
 	mes "Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_6_1;
 	return;
@@ -1989,7 +1989,7 @@ S_7:
 	mes "International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).";
 	mes "Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_8:
@@ -2002,14 +2002,14 @@ S_8:
 	mes "Odin Temple: Boatman in Hugel (209,109), 800 zeny.";
 	mes "Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_9:
 	mes "[Guide of UaRO]";
 	mes "^0000FFThe New World^000000";
 	next;
-	set .@m, prompt("The way there:Teleporting cats of mid_camp:Back");
+	set .@m, prompt("The way there:Teleporting cats of mid_camp:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_10; goto S_9;
@@ -2026,7 +2026,7 @@ S_10:
 	mes "Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.";
 	mes "The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_11:
@@ -2037,7 +2037,7 @@ S_11:
 	mes "Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).";
 	mes "El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }
@@ -2050,7 +2050,7 @@ S_1:
 	mes "^0000FFAdventurer's guide^000000";
 	mes "Looking for a fight and a good loot? Ask me!";
 	next;
-	set .@m, prompt("Free entry:Paid entry:Entry after a quest:Where to get quests:Back");
+	set .@m, prompt("Free entry:Paid entry:Entry after a quest:Where to get quests:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -2073,7 +2073,7 @@ S_2_1:
 	mes "Glast Heim: gef_fild06 20,304, then glast_01";
 	mes "Pyramid: moc_ruins 54,161";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_2_2;
 	return;
@@ -2089,7 +2089,7 @@ S_2_2:
 	mes "Umbala Dungeon: umbala 106,286";
 	mes "Gonryun Dungeon: gonryun 159,201";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_2_3;
 	if (.@m == 2) goto S_2_1;
@@ -2106,7 +2106,7 @@ S_2_3:
 	mes "Thor Volcano: ve_fild03 168,241";
 	mes "Abyss Lakes: hu_fild05 196,210";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_2_4;
 	if (.@m == 2) goto S_2_2;
@@ -2121,7 +2121,7 @@ S_2_4:
 	mes "Istana (Dewata Dungeon): dew_fild01 48,65";
 	mes "El Dicastes Dungeon: dic_fild01 24,79";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_2_3;
 	return;
@@ -2134,7 +2134,7 @@ S_3:
 	mes "Bossnia: Bossnia Staff (prontera 132,125), 5,000 zeny.";
 	mes "Gefenia: Geovani (prontera 154,198), free.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -2146,7 +2146,7 @@ S_4_1:
 	mes "Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).";
 	mes "Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_4_2;
 	return;
@@ -2156,7 +2156,7 @@ S_4_2:
 	mes "Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).";
 	mes "Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_4_3;
 	if (.@m == 2) goto S_4_1;
@@ -2170,7 +2170,7 @@ S_4_3:
 	mes "The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).";
 	mes "Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_4_4;
 	if (.@m == 2) goto S_4_2;
@@ -2180,7 +2180,7 @@ S_4_4:
 	mes "^0000FFEntry after a quest^000000";
 	mes "Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_4_5;
 	if (.@m == 2) goto S_4_3;
@@ -2192,7 +2192,7 @@ S_4_5:
 	mes "Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).";
 	mes "Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_4_4;
 	return;
@@ -2204,7 +2204,7 @@ S_5:
 	mes "Treasure Hunter: Juno, Quest Manager (yuno_in01 112,151).";
 	mes "Boards with a description stand at the entrance to most dungeons.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }
@@ -2217,7 +2217,7 @@ S_1:
 	mes "^0000FFSpecial quests^000000";
 	mes "You will not find these stories on any other server!";
 	next;
-	set .@m, prompt("Services:Coins and tasks:Hats and weapons:Essences:Back");
+	set .@m, prompt("Services:Coins and tasks:Hats and weapons:Essences:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -2233,14 +2233,14 @@ S_2:
 	mes "Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.";
 	mes "Pets fight together with their master and give bonuses.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_3:
 	mes "[Guide of UaRO]";
 	mes "^0000FFCoins and tasks^000000";
 	next;
-	set .@m, prompt("Tasks of the Researcher:Grandpa Panas:The Shady Dealer:Back");
+	set .@m, prompt("Tasks of the Researcher:Grandpa Panas:The Shady Dealer:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_4; goto S_3;
@@ -2257,7 +2257,7 @@ S_4:
 	mes "The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.";
 	mes "The Black Market (prt_in 252,20) trades for Bronze Coins.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_5:
@@ -2272,7 +2272,7 @@ S_5:
 	mes "Talk to Danylo in the monastery (ra_temin 170,148).";
 	mes "Return to Grandpa Panas.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_6:
@@ -2282,14 +2282,14 @@ S_6:
 	mes "You need: 1 Silver Coin.";
 	mes "Reward: Jewel Box.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_7:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats and weapons^000000";
 	next;
-	set .@m, prompt("The Peco Master:The Bloody Branch:The flying angel wings:The story of capoeira:The weeping widow:Back");
+	set .@m, prompt("The Peco Master:The Bloody Branch:The flying angel wings:The story of capoeira:The weeping widow:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_8; goto S_7;
@@ -2309,7 +2309,7 @@ S_8:
 	mes "He only looks at the Grand Peco Card, the card stays with you.";
 	mes "The hairband will bear your name.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_9:
@@ -2319,7 +2319,7 @@ S_9:
 	mes "You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.";
 	mes "Reward: Bloody Branch.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_10:
@@ -2334,7 +2334,7 @@ S_10:
 	mes "The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.";
 	mes "Return to the dreamer with the items.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_11:
@@ -2347,7 +2347,7 @@ S_11:
 	mes "Return to Rodrigo and defeat the invader in Comodo (79,344).";
 	mes "Take the reward from Rodrigo.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_12:
@@ -2361,7 +2361,7 @@ S_12:
 	mes "The spirit of the lake gives you a thread (gon_fild01 221,224).";
 	mes "Master Ten sews the hat (lou_dun03 150,138).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_13:
@@ -2369,7 +2369,7 @@ S_13:
 	mes "^0000FFEssences^000000";
 	mes "Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.";
 	next;
-	set .@m, prompt("The common beginning:The Holy Order:The Familiars:The Lycans:Back");
+	set .@m, prompt("The common beginning:The Holy Order:The Familiars:The Lycans:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_14; goto S_13;
@@ -2388,7 +2388,7 @@ S_14:
 	mes "Baldwin (alde_gld 182,164).";
 	mes "Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_15:
@@ -2402,7 +2402,7 @@ S_15:
 	mes "Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).";
 	mes "Return to Conrad.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_16:
@@ -2416,7 +2416,7 @@ S_16:
 	mes "Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).";
 	mes "Return to the butler, then go to Dracula (nif_in 104,180).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_17:
@@ -2433,7 +2433,7 @@ S_17_1:
 	mes "Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).";
 	mes "Ragna (xmas 77,237).";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_17_2;
 	return;
@@ -2442,7 +2442,7 @@ S_17_2:
 	mes "^0000FFThe Lycans^000000";
 	mes "Return to Lucian.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_17_1;
 	return;
@@ -2456,7 +2456,7 @@ S_1:
 	mes "^0000FFQuests with rewards^000000";
 	mes "What would you like to get? Choose the kind, then the page, then the item.";
 	next;
-	set .@m, prompt("Hats:Masks and glasses:Mouth:Weapons:Armor and the rest:Back");
+	set .@m, prompt("Hats:Masks and glasses:Mouth:Weapons:Armor and the rest:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -2471,7 +2471,7 @@ S_2_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (1/10)^000000";
 	next;
-	set .@m, prompt("Antlers:Ayam [1]:Bao Bao:Beanie:Black Cat Ears:Blue Fish:Blue Hairband:Boys Cap:Bulb Band:Further:Back");
+	set .@m, prompt("Antlers:Ayam [1]:Bao Bao:Beanie:Black Cat Ears:Blue Fish:Blue Hairband:Boys Cap:Bulb Band:Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_3; goto S_2_1;
@@ -2490,7 +2490,7 @@ S_2_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (2/10)^000000";
 	next;
-	set .@m, prompt("Bunny Band:Cake Hat:Candle:Cap:Celine's Ribbon [1]:Chef Hat:Cowboy Hat:Cresent Hairpin:Cross Hat:Further:Previous page:Back");
+	set .@m, prompt("Bunny Band:Cake Hat:Candle:Cap:Celine's Ribbon [1]:Chef Hat:Cowboy Hat:Cresent Hairpin:Cross Hat:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_12; goto S_2_2;
@@ -2510,7 +2510,7 @@ S_2_3:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (3/10)^000000";
 	next;
-	set .@m, prompt("Crown of Ancient Queen:Crown of Mistress:Decorative Golden Bell:Decorative Mushroom:Deviruchi Hat:Doctor Band:Drooping Cat:Ear Muffs:Ear Muffs Hat [1]:Further:Previous page:Back");
+	set .@m, prompt("Crown of Ancient Queen:Crown of Mistress:Decorative Golden Bell:Decorative Mushroom:Deviruchi Hat:Doctor Band:Drooping Cat:Ear Muffs:Ear Muffs Hat [1]:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_21; goto S_2_3;
@@ -2530,7 +2530,7 @@ S_2_4:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (4/10)^000000";
 	next;
-	set .@m, prompt("Fashionable Glasses:Feather Beret:Feather Beret [1]:Feather Bonnet:Fish Pin:Flower Hairpin:Flower Lily:Flying Angel:Giant Band Aid:Further:Previous page:Back");
+	set .@m, prompt("Fashionable Glasses:Feather Beret:Feather Beret [1]:Feather Bonnet:Fish Pin:Flower Hairpin:Flower Lily:Flying Angel:Giant Band Aid:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_30; goto S_2_4;
@@ -2550,7 +2550,7 @@ S_2_5:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (5/10)^000000";
 	next;
-	set .@m, prompt("Grief for Greed:Hat of the Sun God:Headset:Heart Hairpin:Helm of Angel:Helmet of Orc Hero:Hot-blooded Headband:Indian Headband:Jaty Crown:Further:Previous page:Back");
+	set .@m, prompt("Grief for Greed:Hat of the Sun God:Headset:Heart Hairpin:Helm of Angel:Helmet of Orc Hero:Hot-blooded Headband:Indian Headband:Jaty Crown:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_39; goto S_2_5;
@@ -2570,7 +2570,7 @@ S_2_6:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (6/10)^000000";
 	next;
-	set .@m, prompt("Kitsune Mask:Lazy Smokie:Lord Kaho's Helm:Mage Hat:Magician Hat:Magistrate Hat [1]:Magistrate Hat [1] (2):Mine Hat:Model Training Hat:Further:Previous page:Back");
+	set .@m, prompt("Kitsune Mask:Lazy Smokie:Lord Kaho's Helm:Mage Hat:Magician Hat:Magistrate Hat [1]:Magistrate Hat [1] (2):Mine Hat:Model Training Hat:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_48; goto S_2_6;
@@ -2590,7 +2590,7 @@ S_2_7:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (7/10)^000000";
 	next;
-	set .@m, prompt("Mystic Rose:Oliver Wolf Hood:Orc Helm:Parcel Hat:Party Hat:Pecopeco Hairband:Penguin Cap:Ph.D Hat:Pretend Murdered:Further:Previous page:Back");
+	set .@m, prompt("Mystic Rose:Oliver Wolf Hood:Orc Helm:Parcel Hat:Party Hat:Pecopeco Hairband:Penguin Cap:Ph.D Hat:Pretend Murdered:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_57; goto S_2_7;
@@ -2610,7 +2610,7 @@ S_2_8:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (8/10)^000000";
 	next;
-	set .@m, prompt("Raccoon Hat:Rainbow Eggshell:Red Bonnet:Red Tailed Ribbon:Renown Detective's Cap [1]:Sakkat:Sea-Otter Hat:Smokie Leaf:Sombrero:Further:Previous page:Back");
+	set .@m, prompt("Raccoon Hat:Rainbow Eggshell:Red Bonnet:Red Tailed Ribbon:Renown Detective's Cap [1]:Sakkat:Sea-Otter Hat:Smokie Leaf:Sombrero:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_66; goto S_2_8;
@@ -2630,7 +2630,7 @@ S_2_9:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (9/10)^000000";
 	next;
-	set .@m, prompt("Spore Hat:Stop Post:Straw Hat:Striped Hairband:Sunday Hat:Teddybear Hat:Tulip Hairpin:Valkyrie Helm [1]:Winter Hat:Further:Previous page:Back");
+	set .@m, prompt("Spore Hat:Stop Post:Straw Hat:Striped Hairband:Sunday Hat:Teddybear Hat:Tulip Hairpin:Valkyrie Helm [1]:Winter Hat:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_75; goto S_2_9;
@@ -2650,7 +2650,7 @@ S_2_10:
 	mes "[Guide of UaRO]";
 	mes "^0000FFHats (10/10)^000000";
 	next;
-	set .@m, prompt("Wonder Nutshell:X Hairpin:Zherlthsh Mask:Previous page:Back");
+	set .@m, prompt("Wonder Nutshell:X Hairpin:Zherlthsh Mask:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_84; goto S_2_10;
@@ -2665,7 +2665,7 @@ S_3:
 	mes "Where: Cherokee, alberta_in (122,53).";
 	mes "You need: 20 Evil Horn.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -2674,7 +2674,7 @@ S_4:
 	mes "Where: Han Garam, payon_in03 (139,124).";
 	mes "You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_5:
@@ -2683,7 +2683,7 @@ S_5:
 	mes "Where: Stylish Merchant, alberta (120,53).";
 	mes "You need: Silk Ribbon, 50 Heroic Emblem.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_6:
@@ -2692,7 +2692,7 @@ S_6:
 	mes "Where: Headgear Merchant, xmas_in (35,30).";
 	mes "You need: Cap, 500 Yarn.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_7:
@@ -2701,7 +2701,7 @@ S_7:
 	mes "Where: NekoNeko, payon (115,131).";
 	mes "You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_8:
@@ -2710,7 +2710,7 @@ S_8:
 	mes "Where: Traveler, morocc (273,79).";
 	mes "You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_9:
@@ -2719,7 +2719,7 @@ S_9:
 	mes "Where: Hair Ornament Girl, comodo (228,159).";
 	mes "You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_10:
@@ -2728,7 +2728,7 @@ S_10:
 	mes "Where: Grampa, alberta_in (28,145).";
 	mes "You need: 10 Tiger's Footskin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_11:
@@ -2737,7 +2737,7 @@ S_11:
 	mes "Where: Hair Ornament Girl, comodo (228,159).";
 	mes "You need: Circlet [1], 20 Glass Bead.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_12:
@@ -2746,7 +2746,7 @@ S_12:
 	mes "Where: Kafra Corp. Rep., alberta (23,232).";
 	mes "You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_13:
@@ -2755,7 +2755,7 @@ S_13:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_14:
@@ -2764,7 +2764,7 @@ S_14:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_15:
@@ -2774,7 +2774,7 @@ S_15:
 	mes "You need: Kafra points: 5,000, 7,000 or 10,000.";
 	mes "This is a lottery, the prize is random: you may get another item.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_16:
@@ -2783,7 +2783,7 @@ S_16:
 	mes "Where: Vagrant Cain, xmas (240,297).";
 	mes "You need: 1000 Bloody Coin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_17:
@@ -2792,7 +2792,7 @@ S_17:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_18:
@@ -2801,7 +2801,7 @@ S_18:
 	mes "Where: Headgear Merchant, xmas_in (35,30).";
 	mes "You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_19:
@@ -2810,7 +2810,7 @@ S_19:
 	mes "Where: Stylish Merchant, alberta (120,53).";
 	mes "You need: Heart Hairpin, 10 Steel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_20:
@@ -2819,7 +2819,7 @@ S_20:
 	mes "Where: Hair Ornament Girl, comodo (228,159).";
 	mes "You need: Rosary, 500 Destroyed Armor.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_21:
@@ -2828,7 +2828,7 @@ S_21:
 	mes "Where: Neris, yuno_in03 (20,18).";
 	mes "You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_22:
@@ -2837,7 +2837,7 @@ S_22:
 	mes "Where: Neris, yuno_in03 (20,18).";
 	mes "You need: Coronet, Emperium, 3 Gold, 40,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_23:
@@ -2846,7 +2846,7 @@ S_23:
 	mes "Where: Neris, yuno_in03 (20,18).";
 	mes "You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_24:
@@ -2855,7 +2855,7 @@ S_24:
 	mes "Where: Ipore, geffen (67,87).";
 	mes "You need: 300 Mushroom Spore.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_25:
@@ -2864,7 +2864,7 @@ S_25:
 	mes "Where: Young man, payon_in01 (56,12).";
 	mes "You need: 600 Little Evil Horn, 40 Talon of Griffon.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_26:
@@ -2873,7 +2873,7 @@ S_26:
 	mes "Where: Trader, aldeba_in (152,166).";
 	mes "You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_27:
@@ -2882,7 +2882,7 @@ S_27:
 	mes "Where: Traveler, morocc (273,79).";
 	mes "You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_28:
@@ -2891,7 +2891,7 @@ S_28:
 	mes "Where: Mystic Lady, payon_in01 (18,10).";
 	mes "You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_29:
@@ -2900,7 +2900,7 @@ S_29:
 	mes "Where: Irina, moscovia (211,93).";
 	mes "You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_30:
@@ -2909,7 +2909,7 @@ S_30:
 	mes "Where: Stylish Merchant, alberta (120,53).";
 	mes "You need: Jack be Dandy, Scarlet Dyestuff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_31:
@@ -2918,7 +2918,7 @@ S_31:
 	mes "Where: Sakjul, rachel (152,131).";
 	mes "You need: Beret, 100 Soft Feather, White Dyestuff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_32:
@@ -2927,7 +2927,7 @@ S_32:
 	mes "Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).";
 	mes "You need: 1500 Siege Guild Coin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_33:
@@ -2936,7 +2936,7 @@ S_33:
 	mes "Where: Trader, aldeba_in (152,166).";
 	mes "You need: Romantic Gent, 300 Feather of Birds, 500 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_34:
@@ -2947,7 +2947,7 @@ S_34:
 	mes "Only at level 99/70.";
 	mes "Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_35:
@@ -2956,7 +2956,7 @@ S_35:
 	mes "Where: Arjen, geffen (129,148).";
 	mes "You need: Romantic Flower, 10 Steel, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_36:
@@ -2965,7 +2965,7 @@ S_36:
 	mes "Where: Brasilis Girl, brasilis (270,145).";
 	mes "You need: Lotus.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_37:
@@ -2974,7 +2974,7 @@ S_37:
 	mes "Where: Old dreamer, prt_in (156,24).";
 	mes "You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_38:
@@ -2983,7 +2983,7 @@ S_38:
 	mes "Where: Arjen, geffen (129,148).";
 	mes "You need: Alcohol, 500 Rotten Bandage.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_39:
@@ -2992,7 +2992,7 @@ S_39:
 	mes "Where: Traveler, comodo (273,137).";
 	mes "You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_40:
@@ -3001,7 +3001,7 @@ S_40:
 	mes "Where: Hat store girl, alberta (136,79).";
 	mes "You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_41:
@@ -3010,7 +3010,7 @@ S_41:
 	mes "Where: Eric, geffen_in (30,71).";
 	mes "You need: 40 Steel, Oridecon, Alcohol, Coal.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_42:
@@ -3019,7 +3019,7 @@ S_42:
 	mes "Where: Stylish Merchant, alberta (120,53).";
 	mes "You need: 1200 Coral Reef.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_43:
@@ -3028,7 +3028,7 @@ S_43:
 	mes "Where: Young man, payon_in01 (56,12).";
 	mes "You need: Helm [1], Angel Wing, 5 Fang of Garm.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_44:
@@ -3037,7 +3037,7 @@ S_44:
 	mes "Where: Hero of Orc, in_orcs01 (162,33).";
 	mes "You need: Orc Helm.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_45:
@@ -3046,7 +3046,7 @@ S_45:
 	mes "Where: Zhenbolt, yuno (300,188).";
 	mes "You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_46:
@@ -3055,7 +3055,7 @@ S_46:
 	mes "Where: Merunte, comodo (237,217).";
 	mes "You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_47:
@@ -3069,7 +3069,7 @@ S_47:
 	mes "Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).";
 	mes "Return to the chief after each one.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_48:
@@ -3078,7 +3078,7 @@ S_48:
 	mes "Where: Nine Tail, pay_dun03 (48,84).";
 	mes "You need: 999 Nine Tails.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_49:
@@ -3087,7 +3087,7 @@ S_49:
 	mes "Where: Traveler, morocc (273,79).";
 	mes "You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_50:
@@ -3096,7 +3096,7 @@ S_50:
 	mes "Where: Master T, yuno_in03 (237,103).";
 	mes "You need: Lord Kaho's Horn, 1,000,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_51:
@@ -3105,7 +3105,7 @@ S_51:
 	mes "Where: Hat store girl, alberta (136,79).";
 	mes "You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_52:
@@ -3114,7 +3114,7 @@ S_52:
 	mes "Where: Hat store girl, alberta (136,79).";
 	mes "You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_53:
@@ -3123,7 +3123,7 @@ S_53:
 	mes "Where: Han Garam, payon_in03 (139,124).";
 	mes "You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_54:
@@ -3132,7 +3132,7 @@ S_54:
 	mes "Where: Master Ten, lou_dun03 (150,138).";
 	mes "You need: 500 Fabric, 100 Little Evil Horn, 25 Log.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_55:
@@ -3141,7 +3141,7 @@ S_55:
 	mes "Where: Traveler, comodo (273,137).";
 	mes "You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_56:
@@ -3150,7 +3150,7 @@ S_56:
 	mes "Where: Nan Hyang, payon_in03 (8,193).";
 	mes "You need: Apple of Archer, Book [3].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_57:
@@ -3159,7 +3159,7 @@ S_57:
 	mes "Where: Margaret Mary, lhz_in02 (91,38).";
 	mes "You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_58:
@@ -3174,7 +3174,7 @@ S_58:
 	mes "The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.";
 	mes "The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_59:
@@ -3183,7 +3183,7 @@ S_59:
 	mes "Where: Orc Warrior, in_orcs01 (31,93).";
 	mes "You need: any number of Orcish Voucher.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_60:
@@ -3192,7 +3192,7 @@ S_60:
 	mes "Where: Traveler, comodo (273,137).";
 	mes "You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_61:
@@ -3201,7 +3201,7 @@ S_61:
 	mes "Where: Headgear Merchant, xmas_in (35,30).";
 	mes "You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_62:
@@ -3210,7 +3210,7 @@ S_62:
 	mes "Where: Peco Master, aldebaran (177,102).";
 	mes "You need: Halo, Gold.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_63:
@@ -3219,7 +3219,7 @@ S_63:
 	mes "Where: Salty, prt_fild10 (318,191).";
 	mes "You need: Help Me Shorty.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_64:
@@ -3228,7 +3228,7 @@ S_64:
 	mes "Where: Teacher, prt_in (38,108).";
 	mes "You need: Illusion Flower, Hinalle, Aloe, Ment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_65:
@@ -3237,7 +3237,7 @@ S_65:
 	mes "Where: Granny, payon_in01 (99,72).";
 	mes "You need: 4 Skirt of Virgin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_66:
@@ -3246,7 +3246,7 @@ S_66:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_67:
@@ -3255,7 +3255,7 @@ S_67:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_68:
@@ -3264,7 +3264,7 @@ S_68:
 	mes "Where: Rich Girl, lighthalzen (182,89).";
 	mes "You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_69:
@@ -3273,7 +3273,7 @@ S_69:
 	mes "Where: Netpia, prontera (165,232).";
 	mes "You need: Big Ribbon, Ribbon [1], Silk Ribbon.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_70:
@@ -3282,7 +3282,7 @@ S_70:
 	mes "Where: Strange Guy, lighthalzen (143,68).";
 	mes "You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_71:
@@ -3291,7 +3291,7 @@ S_71:
 	mes "Where: Trader, aldeba_in (152,166).";
 	mes "You need: 120 Trunk, 10,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_72:
@@ -3300,7 +3300,7 @@ S_72:
 	mes "Where: Pretty Lindsay, xmas (183,267).";
 	mes "You need: Raccoon Hat, Smokie Leaf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_73:
@@ -3309,7 +3309,7 @@ S_73:
 	mes "Where: Traveler, morocc (273,79).";
 	mes "You need: 600 Raccoon Leaf, Claw of Desert Wolf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_74:
@@ -3318,7 +3318,7 @@ S_74:
 	mes "Where: Headgear Merchant, xmas_in (35,30).";
 	mes "You need: Straw Hat, 50 Cactus Needle, Guitar.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_75:
@@ -3327,7 +3327,7 @@ S_75:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: 850 Poison Spore, 300 Burnt Tree, Tongue.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_76:
@@ -3336,7 +3336,7 @@ S_76:
 	mes "Where: William, moc_ruins (113,181).";
 	mes "You need: 50 Trunk, Black Dyestuff, 91,100 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_77:
@@ -3345,7 +3345,7 @@ S_77:
 	mes "Where: Headgear Merchant, xmas_in (35,30).";
 	mes "You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_78:
@@ -3354,7 +3354,7 @@ S_78:
 	mes "Where: Hair Ornament Girl, comodo (228,159).";
 	mes "You need: 1500 Worn-out Prison Uniform.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_79:
@@ -3363,7 +3363,7 @@ S_79:
 	mes "Where: Hat store girl, alberta (136,79).";
 	mes "You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_80:
@@ -3372,7 +3372,7 @@ S_80:
 	mes "Where: Fuzzy Fuzz, xmas (175,156).";
 	mes "You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_81:
@@ -3381,7 +3381,7 @@ S_81:
 	mes "Where: Ses, geffen (83,189).";
 	mes "You need: Mr. Smile, Scarlet Dyestuff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_82:
@@ -3392,7 +3392,7 @@ S_82:
 	mes "First listen to the story and agree.";
 	mes "Hand everything over and come again and again: you must get a chance of 1 in 10 twice.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_83:
@@ -3401,7 +3401,7 @@ S_83:
 	mes "Where: Mater, einbech (70,222).";
 	mes "You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_84:
@@ -3410,7 +3410,7 @@ S_84:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: Nutshell, 500 Wing of Dragonfly.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_85:
@@ -3419,7 +3419,7 @@ S_85:
 	mes "Where: Arjen, geffen (129,148).";
 	mes "You need: Stellar, 400 Ectoplasm.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_86:
@@ -3428,7 +3428,7 @@ S_86:
 	mes "Where: Zealotus, gl_prison1 (137,138).";
 	mes "You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_87:
@@ -3436,7 +3436,7 @@ S_87_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFMasks and glasses (1/2)^000000";
 	next;
-	set .@m, prompt("Alarm Mask:Angel Wing Ears:Australian Flag Hat:Binoculars:Blush:Censor Bar:Evil Wing Ears:Glasses:Mr. Smile:Further:Back");
+	set .@m, prompt("Alarm Mask:Angel Wing Ears:Australian Flag Hat:Binoculars:Blush:Censor Bar:Evil Wing Ears:Glasses:Mr. Smile:Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_88; goto S_87_1;
@@ -3455,7 +3455,7 @@ S_87_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFMasks and glasses (2/2)^000000";
 	next;
-	set .@m, prompt("Opera Masque:Opera Phantom Mask:Sunglasses:Welding Mask:Previous page:Back");
+	set .@m, prompt("Opera Masque:Opera Phantom Mask:Sunglasses:Welding Mask:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_97; goto S_87_2;
@@ -3471,7 +3471,7 @@ S_88:
 	mes "Where: Muscle Man, alde_alche (88,180).";
 	mes "You need: 3000 Clock Hand, Mr. Scream.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_89:
@@ -3480,7 +3480,7 @@ S_89:
 	mes "Where: Old Blacksmith, yuno (241,52).";
 	mes "You need: Angel Wing, Elven Ears, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_90:
@@ -3489,7 +3489,7 @@ S_90:
 	mes "Where: Master T, yuno_in03 (237,103).";
 	mes "You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_91:
@@ -3498,7 +3498,7 @@ S_91:
 	mes "Where: Alchemist, moc_ruins (118,176).";
 	mes "You need: Geek Glasses, 100 Steel, 50,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_92:
@@ -3507,7 +3507,7 @@ S_92:
 	mes "Where: Vending Machine, xmas (115,297).";
 	mes "You need: 100 Alice's Apron.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_93:
@@ -3516,7 +3516,7 @@ S_93:
 	mes "Where: ? (a nameless NPC), rachel (91,273).";
 	mes "You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_94:
@@ -3525,7 +3525,7 @@ S_94:
 	mes "Where: Old Blacksmith, yuno (241,52).";
 	mes "You need: Evil Wing, Elven Ears, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_95:
@@ -3535,7 +3535,7 @@ S_95:
 	mes "You need: Kafra points: 5,000, 7,000 or 10,000.";
 	mes "This is a lottery, the prize is random: you may get another item.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_96:
@@ -3544,7 +3544,7 @@ S_96:
 	mes "Where: Smile Assistance, alberta (113,53).";
 	mes "You need: 10 Clover, 10 Jellopy, 10 Fluff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_97:
@@ -3553,7 +3553,7 @@ S_97:
 	mes "Where: Trader, aldeba_in (152,166).";
 	mes "You need: 20 Iron, Singing Plant, 5,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_98:
@@ -3562,7 +3562,7 @@ S_98:
 	mes "Where: Traveler, comodo (273,137).";
 	mes "You need: Opera Masque, 50 Horrendous Hair.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_99:
@@ -3572,7 +3572,7 @@ S_99:
 	mes "You need: Kafra points: 5,000, 7,000 or 10,000.";
 	mes "This is a lottery, the prize is random: you may get another item.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_100:
@@ -3581,14 +3581,14 @@ S_100:
 	mes "Where: Blacksmith, geffen_in (144,166).";
 	mes "You need: 50 Steel, 2,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_101:
 	mes "[Guide of UaRO]";
 	mes "^0000FFMouth^000000";
 	next;
-	set .@m, prompt("Baby Pacifier:Crunch Toast:Familiar Power:Holy Order Relic:Lycan Fury:Oxygen Mask:Back");
+	set .@m, prompt("Baby Pacifier:Crunch Toast:Familiar Power:Holy Order Relic:Lycan Fury:Oxygen Mask:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_102; goto S_101;
@@ -3605,7 +3605,7 @@ S_102:
 	mes "Where: Boy, lighthalzen (360,313).";
 	mes "You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_103:
@@ -3614,7 +3614,7 @@ S_103:
 	mes "Where: Kasis, yuno (222,116).";
 	mes "You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_104:
@@ -3624,7 +3624,7 @@ S_104:
 	mes "You need: 6 Cursed Water, Sakkat, Coat.";
 	mes "This is the Familiars quest, all the steps are in Special quests, Essences.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_105:
@@ -3633,7 +3633,7 @@ S_105:
 	mes "Where: Recruiter Conrad, prt_in (116,20).";
 	mes "You need: any number of Wolf Claw, any number of Skel-Bone.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_106:
@@ -3643,7 +3643,7 @@ S_106:
 	mes "You need: 500 Meat, 10 Holy Water.";
 	mes "This is the Lycans quest, all the steps are in Special quests, Essences.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_107:
@@ -3652,14 +3652,14 @@ S_107:
 	mes "Where: Boy, payon_in02 (25,71).";
 	mes "You need: 5 Ora Ora.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_108:
 	mes "[Guide of UaRO]";
 	mes "^0000FFWeapons^000000";
 	next;
-	set .@m, prompt("Daggers:Swords:Spears:Axes:Maces and staves:Bows:Knuckles:Instruments, whips and books:Guns:Shurikens and the rest:Back");
+	set .@m, prompt("Daggers:Swords:Spears:Axes:Maces and staves:Bows:Knuckles:Instruments, whips and books:Guns:Shurikens and the rest:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_109; goto S_108;
@@ -3679,7 +3679,7 @@ S_109_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFDaggers (1/3)^000000";
 	next;
-	set .@m, prompt("Ashura [2]:Ashura [3]:Combat Knife:Exorciser:Gladius [2]:Gladius [3]:Gokurin:Grimtooth:Grimtooth (2):Further:Back");
+	set .@m, prompt("Ashura [2]:Ashura [3]:Combat Knife:Exorciser:Gladius [2]:Gladius [3]:Gokurin:Grimtooth:Grimtooth (2):Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_110; goto S_109_1;
@@ -3698,7 +3698,7 @@ S_109_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFDaggers (2/3)^000000";
 	next;
-	set .@m, prompt("Hakujin:Jitte:Knife [3]:Knife [3] (2):Mailbreaker:Main Gauche [3]:Main Gauche [3] (2):Mikacheuki [1]:Murasame [1]:Further:Previous page:Back");
+	set .@m, prompt("Hakujin:Jitte:Knife [3]:Knife [3] (2):Mailbreaker:Main Gauche [3]:Main Gauche [3] (2):Mikacheuki [1]:Murasame [1]:Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_119; goto S_109_2;
@@ -3718,7 +3718,7 @@ S_109_3:
 	mes "[Guide of UaRO]";
 	mes "^0000FFDaggers (3/3)^000000";
 	next;
-	set .@m, prompt("Swordbreaker:Previous page:Back");
+	set .@m, prompt("Swordbreaker:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_128; goto S_109_3;
@@ -3732,7 +3732,7 @@ S_110:
 	mes "You need: 5 Cyfar, 1 Phracon.";
 	mes "The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_111:
@@ -3741,7 +3741,7 @@ S_111:
 	mes "Where: Craftsman Kaibara, que_ng (72,34).";
 	mes "You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_112:
@@ -3756,7 +3756,7 @@ S_112:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Byeollungum or Combat Knife.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_113:
@@ -3771,7 +3771,7 @@ S_113:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Exorciser or Grand Cross.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_114:
@@ -3781,7 +3781,7 @@ S_114:
 	mes "You need: the Rogue profession quest.";
 	mes "Given together with the profession if your job level is 40-49.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_115:
@@ -3791,7 +3791,7 @@ S_115:
 	mes "You need: the Rogue profession quest.";
 	mes "Given together with the profession if you come at job level 50.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_116:
@@ -3800,7 +3800,7 @@ S_116:
 	mes "Where: Craftsman Kaibara, que_ng (72,34).";
 	mes "You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_117:
@@ -3809,7 +3809,7 @@ S_117:
 	mes "Where: Mysterious Man, pay_fild08 (218,283).";
 	mes "You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_118:
@@ -3818,7 +3818,7 @@ S_118:
 	mes "Where: Young Man, morocc (248,159).";
 	mes "You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_119:
@@ -3827,7 +3827,7 @@ S_119:
 	mes "Where: Craftsman Kaibara, que_ng (72,34).";
 	mes "You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_120:
@@ -3836,7 +3836,7 @@ S_120:
 	mes "Where: Craftsman Kaibara, que_ng (72,34).";
 	mes "You need: 30 Steel, Old Hilt, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_121:
@@ -3847,7 +3847,7 @@ S_121:
 	mes "Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.";
 	mes "You can keep the knife or give it back and get potions.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_122:
@@ -3860,7 +3860,7 @@ S_122:
 	mes "There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.";
 	mes "Take the diary to Maku and return to Digotz.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_123:
@@ -3873,7 +3873,7 @@ S_123:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_124:
@@ -3883,7 +3883,7 @@ S_124:
 	mes "You need: 9,400 zeny.";
 	mes "The NPC simply sells it.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_125:
@@ -3893,7 +3893,7 @@ S_125:
 	mes "You need: 10 Feather of Birds.";
 	mes "A lesson for Thieves: listen to the trainer and do the tasks.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_126:
@@ -3902,7 +3902,7 @@ S_126:
 	mes "Where: Master Weapon Craftsman, que_ng (23,70).";
 	mes "You need: Hakujin [1], Opal.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_127:
@@ -3911,7 +3911,7 @@ S_127:
 	mes "Where: Craftsman Kaibara, que_ng (72,34).";
 	mes "You need: 30 Steel, 10 Aquamarine, 48,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_128:
@@ -3924,7 +3924,7 @@ S_128:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_129:
@@ -3932,7 +3932,7 @@ S_129_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFSwords (1/2)^000000";
 	next;
-	set .@m, prompt("Byeollungum:Caesar's Sword:Claymore:Dragon Slayer:Edge:Excalibur:Executioner:Executioner (2):Haedonggum [1]:Further:Back");
+	set .@m, prompt("Byeollungum:Caesar's Sword:Claymore:Dragon Slayer:Edge:Excalibur:Executioner:Executioner (2):Haedonggum [1]:Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_130; goto S_129_1;
@@ -3951,7 +3951,7 @@ S_129_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFSwords (2/2)^000000";
 	next;
-	set .@m, prompt("Immaterial Sword:Mysteltainn:Mysteltainn (2):Orcish Sword:Sashimi:Schweizersabel:Scimitar [2]:Tirfing:Two-Handed Sword [1]:Previous page:Back");
+	set .@m, prompt("Immaterial Sword:Mysteltainn:Mysteltainn (2):Orcish Sword:Sashimi:Schweizersabel:Scimitar [2]:Tirfing:Two-Handed Sword [1]:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_139; goto S_129_2;
@@ -3978,7 +3978,7 @@ S_130:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Byeollungum or Combat Knife.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_131:
@@ -3991,7 +3991,7 @@ S_131:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_132:
@@ -4000,7 +4000,7 @@ S_132:
 	mes "Where: Sir Gray, prt_in (87,92).";
 	mes "You need: Steel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_133:
@@ -4015,7 +4015,7 @@ S_133:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Dragon Slayer or Schweizersabel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_134:
@@ -4030,7 +4030,7 @@ S_134:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Edge or Excalibur.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_135:
@@ -4045,7 +4045,7 @@ S_135:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Edge or Excalibur.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_136:
@@ -4054,7 +4054,7 @@ S_136:
 	mes "Where: Mysterious Man, pay_fild08 (218,283).";
 	mes "You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_137:
@@ -4068,7 +4068,7 @@ S_137_1:
 	mes "Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.";
 	mes "Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_137_2;
 	return;
@@ -4084,7 +4084,7 @@ S_137_2:
 	mes "Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.";
 	mes "The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_137_3;
 	if (.@m == 2) goto S_137_1;
@@ -4095,7 +4095,7 @@ S_137_3:
 	mes "Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.";
 	mes "The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_137_2;
 	return;
@@ -4110,7 +4110,7 @@ S_138_1:
 	mes "Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).";
 	mes "Return to the chief, from there to the stranger (gonryun 100,241).";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_138_2;
 	return;
@@ -4120,7 +4120,7 @@ S_138_2:
 	mes "The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.";
 	mes "Take it to the girl in Geffen and return to the blacksmith with the materials.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_138_1;
 	return;
@@ -4134,7 +4134,7 @@ S_139:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_140:
@@ -4143,7 +4143,7 @@ S_140:
 	mes "Where: Mysterious Man, pay_fild08 (218,283).";
 	mes "You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_141:
@@ -4157,7 +4157,7 @@ S_141_1:
 	mes "Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.";
 	mes "Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.";
 	next;
-	set .@m, prompt("Further:Back");
+	set .@m, prompt("Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_141_2;
 	return;
@@ -4173,7 +4173,7 @@ S_141_2:
 	mes "Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.";
 	mes "The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.";
 	next;
-	set .@m, prompt("Further:Previous page:Back");
+	set .@m, prompt("Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_141_3;
 	if (.@m == 2) goto S_141_1;
@@ -4184,7 +4184,7 @@ S_141_3:
 	mes "Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.";
 	mes "The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.";
 	next;
-	set .@m, prompt("Previous page:Back");
+	set .@m, prompt("Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	if (.@m == 1) goto S_141_2;
 	return;
@@ -4194,7 +4194,7 @@ S_142:
 	mes "Where: Orc Warrior, in_orcs01 (31,93).";
 	mes "You need: 100 Heroic Emblem.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_143:
@@ -4203,7 +4203,7 @@ S_143:
 	mes "Where: Sushi Master, ama_in01 (162,17).";
 	mes "You need: 100 Heart of Mermaid.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_144:
@@ -4218,7 +4218,7 @@ S_144:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Dragon Slayer or Schweizersabel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_145:
@@ -4230,7 +4230,7 @@ S_145:
 	mes "On the way you carry a message to the knight Dequ'ee (geffen 154,143).";
 	mes "You get the sword at the end.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_146:
@@ -4243,7 +4243,7 @@ S_146:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_147:
@@ -4256,14 +4256,14 @@ S_147:
 	mes "Come to the chest in a group of 2 or more and type OpenSesame.";
 	mes "If it does not open, type UnlockTreasure.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_148:
 	mes "[Guide of UaRO]";
 	mes "^0000FFSpears^000000";
 	next;
-	set .@m, prompt("Brionac:Brocca:Longinus's Spear:Tjungkuletti:Back");
+	set .@m, prompt("Brionac:Brocca:Longinus's Spear:Tjungkuletti:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_149; goto S_148;
@@ -4284,7 +4284,7 @@ S_149:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Longinus's Spear or Brionac.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_150:
@@ -4299,7 +4299,7 @@ S_150:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Tjungkuletti or Brocca.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_151:
@@ -4314,7 +4314,7 @@ S_151:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Longinus's Spear or Brionac.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_152:
@@ -4329,14 +4329,14 @@ S_152:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Tjungkuletti or Brocca.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_153:
 	mes "[Guide of UaRO]";
 	mes "^0000FFAxes^000000";
 	next;
-	set .@m, prompt("Battle Axe [3]:Great Axe:Guillotine:Orcish Axe:Sabbath:Slaughter:Two-Handed Axe [1]:Back");
+	set .@m, prompt("Battle Axe [3]:Great Axe:Guillotine:Orcish Axe:Sabbath:Slaughter:Two-Handed Axe [1]:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_154; goto S_153;
@@ -4355,7 +4355,7 @@ S_154:
 	mes "You need: nothing.";
 	mes "The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_155:
@@ -4370,7 +4370,7 @@ S_155:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Great Axe or Guillotine.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_156:
@@ -4385,7 +4385,7 @@ S_156:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Great Axe or Guillotine.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_157:
@@ -4394,7 +4394,7 @@ S_157:
 	mes "Where: Orc Warrior, in_orcs01 (31,93).";
 	mes "You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_158:
@@ -4407,7 +4407,7 @@ S_158:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_159:
@@ -4420,7 +4420,7 @@ S_159:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_160:
@@ -4431,14 +4431,14 @@ S_160:
 	mes "For Blacksmiths and Whitesmiths.";
 	mes "Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_161:
 	mes "[Guide of UaRO]";
 	mes "^0000FFMaces and staves^000000";
 	next;
-	set .@m, prompt("Flail [2]:Grand Cross:Noble Cross [1]:Pile Bunker:Quadrille:Slash:Wand [2]:Wand [2] (2):Back");
+	set .@m, prompt("Flail [2]:Grand Cross:Noble Cross [1]:Pile Bunker:Quadrille:Slash:Wand [2]:Wand [2] (2):Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_162; goto S_161;
@@ -4459,7 +4459,7 @@ S_162:
 	mes "The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.";
 	mes "Give it to Praupin and choose Clubs.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_163:
@@ -4474,7 +4474,7 @@ S_163:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Exorciser or Grand Cross.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_164:
@@ -4483,7 +4483,7 @@ S_164:
 	mes "Where: Vagrant Cain, xmas (240,297).";
 	mes "You need: 2000 Bloody Coin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_165:
@@ -4492,7 +4492,7 @@ S_165:
 	mes "Where: Gomer, yuno (179,174).";
 	mes "You need: 50 Steel, 30 Flexible Tube, Brocca.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_166:
@@ -4505,7 +4505,7 @@ S_166:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_167:
@@ -4518,7 +4518,7 @@ S_167:
 	mes "If you guess it, you get the weapon.";
 	mes "If you do not, minus 10 stones, try again.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_168:
@@ -4529,7 +4529,7 @@ S_168:
 	mes "The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.";
 	mes "Give it to Praupin and choose Maces.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_169:
@@ -4540,14 +4540,14 @@ S_169:
 	mes "The Mage training: listen to the lessons and bring 10 Chrysalis.";
 	mes "You get the staff after the last lesson.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_170:
 	mes "[Guide of UaRO]";
 	mes "^0000FFBows^000000";
 	next;
-	set .@m, prompt("Bow [4]:Crossbow [2]:Great Bow [2]:Hunter Bow:Rudra Bow:Back");
+	set .@m, prompt("Bow [4]:Crossbow [2]:Great Bow [2]:Hunter Bow:Rudra Bow:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_171; goto S_170;
@@ -4563,7 +4563,7 @@ S_171:
 	mes "Where: Archer Guildsman, payon_in02 (64,71).";
 	mes "You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_172:
@@ -4573,7 +4573,7 @@ S_172:
 	mes "You need: the Hunter profession quest.";
 	mes "Given together with the profession if your job level is 40-49.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_173:
@@ -4584,7 +4584,7 @@ S_173:
 	mes "The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.";
 	mes "The materials drop in the Byalan dungeon.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_174:
@@ -4593,7 +4593,7 @@ S_174:
 	mes "Where: Hunter Guildsman, hu_in01 (386,373).";
 	mes "You need: Necklace of Wisdom.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_175:
@@ -4608,14 +4608,14 @@ S_175:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Berserk or Rudra Bow.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_176:
 	mes "[Guide of UaRO]";
 	mes "^0000FFKnuckles^000000";
 	next;
-	set .@m, prompt("Berserk:Kaiser Knuckle:Knuckle Duster [3]:Waghnak [3]:Back");
+	set .@m, prompt("Berserk:Kaiser Knuckle:Knuckle Duster [3]:Waghnak [3]:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_177; goto S_176;
@@ -4636,7 +4636,7 @@ S_177:
 	mes "Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).";
 	mes "You get one of the two: Berserk or Rudra Bow.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_178:
@@ -4646,7 +4646,7 @@ S_178:
 	mes "You need: nothing.";
 	mes "This is The story of capoeira, all the steps are in Special quests, Hats and weapons.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_179:
@@ -4656,7 +4656,7 @@ S_179:
 	mes "You need: the Monk profession quest.";
 	mes "Given together with the profession if you come at job level 50.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_180:
@@ -4666,14 +4666,14 @@ S_180:
 	mes "You need: the Monk profession quest.";
 	mes "Given together with the profession if your job level is 40-49.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_181:
 	mes "[Guide of UaRO]";
 	mes "^0000FFInstruments, whips and books^000000";
 	next;
-	set .@m, prompt("Bible [2]:Book [3]:Book [3] (2):Book [3] (3):Book [3] (4):Rope [3]:Violin [3]:Whip [3]:Back");
+	set .@m, prompt("Bible [2]:Book [3]:Book [3] (2):Book [3] (3):Book [3] (4):Rope [3]:Violin [3]:Whip [3]:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_182; goto S_181;
@@ -4693,7 +4693,7 @@ S_182:
 	mes "You need: the Priest profession quest.";
 	mes "Given together with the profession if you come at job level 50.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_183:
@@ -4703,7 +4703,7 @@ S_183:
 	mes "You need: the Priest profession quest.";
 	mes "Given together with the profession if your job level is 40-49.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_184:
@@ -4713,7 +4713,7 @@ S_184:
 	mes "You need: the Sage profession quest.";
 	mes "Given during the exam by the history professor.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_185:
@@ -4723,7 +4723,7 @@ S_185:
 	mes "You need: the Sage profession quest.";
 	mes "Given during the exam by the biology professor.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_186:
@@ -4733,7 +4733,7 @@ S_186:
 	mes "You need: the Sage profession quest.";
 	mes "Given during the exam by the physics professor.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_187:
@@ -4743,7 +4743,7 @@ S_187:
 	mes "You need: the Dancer profession quest.";
 	mes "Given together with the profession if your job level is 40-49.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_188:
@@ -4752,7 +4752,7 @@ S_188:
 	mes "Where: Calla, ein_in01 (31,138).";
 	mes "You need: Flower.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_189:
@@ -4762,7 +4762,7 @@ S_189:
 	mes "You need: the Dancer profession quest.";
 	mes "Given together with the profession if you come at job level 50.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_190:
@@ -4770,7 +4770,7 @@ S_190_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFGuns (1/2)^000000";
 	next;
-	set .@m, prompt("Butcher:Butcher [1]:Crimson Bolt [1]:Destroyer:Destroyer [1]:Drifter [1]:Garrison [1]:Garrison [2]:Garrison [2] (2):Further:Back");
+	set .@m, prompt("Butcher:Butcher [1]:Crimson Bolt [1]:Destroyer:Destroyer [1]:Drifter [1]:Garrison [1]:Garrison [2]:Garrison [2] (2):Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_191; goto S_190_1;
@@ -4789,7 +4789,7 @@ S_190_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFGuns (2/2)^000000";
 	next;
-	set .@m, prompt("Inferno [1]:Previous page:Back");
+	set .@m, prompt("Inferno [1]:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_200; goto S_190_2;
@@ -4802,7 +4802,7 @@ S_191:
 	mes "Where: Lab Director, que_ng (149,178).";
 	mes "You need: 100,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_192:
@@ -4811,7 +4811,7 @@ S_192:
 	mes "Where: F. Harrison, lighthalzen (205,284).";
 	mes "You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_193:
@@ -4823,7 +4823,7 @@ S_193:
 	mes "Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.";
 	mes "To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_194:
@@ -4832,7 +4832,7 @@ S_194:
 	mes "Where: Vanessa, que_ng (185,180).";
 	mes "You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_195:
@@ -4841,7 +4841,7 @@ S_195:
 	mes "Where: Vanessa, que_ng (185,180).";
 	mes "You need: Finger [1], 5 Oridecon.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_196:
@@ -4852,7 +4852,7 @@ S_196:
 	mes "Gunslinger, level 55+.";
 	mes "Ask about the Drifter, bring everything and come once more.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_197:
@@ -4861,7 +4861,7 @@ S_197:
 	mes "Where: Garrison, que_ng (182,85).";
 	mes "You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_198:
@@ -4870,7 +4870,7 @@ S_198:
 	mes "Where: Garrison, que_ng (182,85).";
 	mes "You need: Garrison [1].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_199:
@@ -4879,7 +4879,7 @@ S_199:
 	mes "Where: Garrison, que_ng (182,85).";
 	mes "You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_200:
@@ -4888,14 +4888,14 @@ S_200:
 	mes "Where: Ingrid, que_ng (187,163).";
 	mes "You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_201:
 	mes "[Guide of UaRO]";
 	mes "^0000FFShurikens and the rest^000000";
 	next;
-	set .@m, prompt("Flower Huuma Shuriken [2]:Fuuma Shuriken Beneki:Fuuma Shuriken Daisharin [3]:Fuuma Shuriken Daisharin [4]:Fuuma Shuriken Rekka:Keris [1]:Keris [1] (2):Keris [1] (3):Nachal Sword [1]:Back");
+	set .@m, prompt("Flower Huuma Shuriken [2]:Fuuma Shuriken Beneki:Fuuma Shuriken Daisharin [3]:Fuuma Shuriken Daisharin [4]:Fuuma Shuriken Rekka:Keris [1]:Keris [1] (2):Keris [1] (3):Nachal Sword [1]:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_202; goto S_201;
@@ -4915,7 +4915,7 @@ S_202:
 	mes "Where: Master Weapon Craftsman, que_ng (23,70).";
 	mes "You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_203:
@@ -4924,7 +4924,7 @@ S_203:
 	mes "Where: Tetsu, que_ng (22,62).";
 	mes "You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_204:
@@ -4933,7 +4933,7 @@ S_204:
 	mes "Where: Tetsu, que_ng (22,62).";
 	mes "You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_205:
@@ -4942,7 +4942,7 @@ S_205:
 	mes "Where: Tetsu, que_ng (22,62).";
 	mes "You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_206:
@@ -4951,7 +4951,7 @@ S_206:
 	mes "Where: Tetsu, que_ng (22,62).";
 	mes "You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_207:
@@ -4960,7 +4960,7 @@ S_207:
 	mes "Where: Gatti, dew_fild01 (127,240).";
 	mes "You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_208:
@@ -4969,7 +4969,7 @@ S_208:
 	mes "Where: Gatti, dew_fild01 (127,240).";
 	mes "You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_209:
@@ -4978,7 +4978,7 @@ S_209:
 	mes "Where: Gatti, dew_fild01 (127,240).";
 	mes "You need: Keris [1], 100,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_210:
@@ -4987,14 +4987,14 @@ S_210:
 	mes "Where: Master Weapon Craftsman, que_ng (23,70).";
 	mes "You need: Murasame [2], Garnet.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_211:
 	mes "[Guide of UaRO]";
 	mes "^0000FFArmor and the rest^000000";
 	next;
-	set .@m, prompt("Body armor:Shields:Garments:Footwear:Accessories:Back");
+	set .@m, prompt("Body armor:Shields:Garments:Footwear:Accessories:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_212; goto S_211;
@@ -5008,7 +5008,7 @@ S_212:
 	mes "[Guide of UaRO]";
 	mes "^0000FFBody armor^000000";
 	next;
-	set .@m, prompt("Army Padding:Mantle:Ninja Scale Armor [1]:Silk Robe:Tenebris Latitantes [1]:Tutorial Armor:Tutorial Armor [1]:Wooden Mail:Back");
+	set .@m, prompt("Army Padding:Mantle:Ninja Scale Armor [1]:Silk Robe:Tenebris Latitantes [1]:Tutorial Armor:Tutorial Armor [1]:Wooden Mail:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_213; goto S_212;
@@ -5027,7 +5027,7 @@ S_213:
 	mes "Where: Master Tailor, mora (105,176).";
 	mes "You need: Mora Coin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_214:
@@ -5037,7 +5037,7 @@ S_214:
 	mes "You need: Kafra points: 5,000, 7,000 or 10,000.";
 	mes "This is a lottery, the prize is random: you may get another item.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_215:
@@ -5046,7 +5046,7 @@ S_215:
 	mes "Where: Master Armor Craftsman, que_ng (21,72).";
 	mes "You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_216:
@@ -5057,7 +5057,7 @@ S_216:
 	mes "The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).";
 	mes "You also get 3,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_217:
@@ -5066,7 +5066,7 @@ S_217:
 	mes "Where: Master Armor Craftsman, que_ng (21,72).";
 	mes "You need: Special Ninja Suit [1], 10 Dark Piece.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_218:
@@ -5075,7 +5075,7 @@ S_218:
 	mes "Where: Tutorial Instructor, moc_para01 (34,178).";
 	mes "You need: 10 Jellopy.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_219:
@@ -5085,7 +5085,7 @@ S_219:
 	mes "You need: Universal Catalog (200 zeny), 10 Jellopy.";
 	mes "The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_220:
@@ -5095,14 +5095,14 @@ S_220:
 	mes "You need: Kafra points: 5,000, 7,000 or 10,000.";
 	mes "This is a lottery, the prize is random: you may get another item.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_221:
 	mes "[Guide of UaRO]";
 	mes "^0000FFShields^000000";
 	next;
-	set .@m, prompt("Arm Guard [1]:Crescent Wrist Guard [1]:Improved Arm Guard:Improved Arm Guard [1]:Wolf Wrist Guard [1]:Back");
+	set .@m, prompt("Arm Guard [1]:Crescent Wrist Guard [1]:Improved Arm Guard:Improved Arm Guard [1]:Wolf Wrist Guard [1]:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_222; goto S_221;
@@ -5118,7 +5118,7 @@ S_222:
 	mes "Where: Boshuu, que_ng (28,50).";
 	mes "You need: Guard [1], Arm Guard, 10,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_223:
@@ -5127,7 +5127,7 @@ S_223:
 	mes "Where: Master Armor Craftsman, que_ng (21,72).";
 	mes "You need: Fox Wrist Guard [1], 100 Crystal Fragment.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_224:
@@ -5136,7 +5136,7 @@ S_224:
 	mes "Where: Basshu, que_ng (28,45).";
 	mes "You need: Mirror Shield, Arm Guard, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_225:
@@ -5147,7 +5147,7 @@ S_225:
 	mes "For a Ninja. The chance is 3 in 5, if it fails you lose the materials.";
 	mes "His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_226:
@@ -5156,14 +5156,14 @@ S_226:
 	mes "Where: Master Armor Craftsman, que_ng (21,72).";
 	mes "You need: Fox Wrist Guard [1], 10 Blood Of Wolf.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_227:
 	mes "[Guide of UaRO]";
 	mes "^0000FFGarments^000000";
 	next;
-	set .@m, prompt("Archangel Wings [1]:Dragon Manteau [1]:Fallen Angel Wing [1]:Fallen Angel Wing [1] (2):Hood:Hood (2):Muffler:Back");
+	set .@m, prompt("Archangel Wings [1]:Dragon Manteau [1]:Fallen Angel Wing [1]:Fallen Angel Wing [1] (2):Hood:Hood (2):Muffler:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_228; goto S_227;
@@ -5181,7 +5181,7 @@ S_228:
 	mes "Where: Fallen Angel, mal_in01 (15,16).";
 	mes "You need: 1,000,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_229:
@@ -5190,7 +5190,7 @@ S_229:
 	mes "Where: Inspector Doha, mid_campin (168,170).";
 	mes "You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_230:
@@ -5199,7 +5199,7 @@ S_230:
 	mes "Where: Merry Badger, moc_para01 (13,22).";
 	mes "You need: any number of Eden Merit Badge.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_231:
@@ -5208,7 +5208,7 @@ S_231:
 	mes "Where: Dark Luhir, moc_para01 (179,27).";
 	mes "You need: 1,000,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_232:
@@ -5218,7 +5218,7 @@ S_232:
 	mes "You need: 930 zeny.";
 	mes "The NPC simply sells it.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_233:
@@ -5229,7 +5229,7 @@ S_233:
 	mes "Talk to this NPC while you are still a Novice and say that you want to become stronger.";
 	mes "Take a profession and return.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_234:
@@ -5239,14 +5239,14 @@ S_234:
 	mes "You need: nothing.";
 	mes "The first lesson of the Swordman training: learn Bash 10 and return.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_235:
 	mes "[Guide of UaRO]";
 	mes "^0000FFFootwear^000000";
 	next;
-	set .@m, prompt("Iron Shoes 01:Shoes:Shoes [1]:Temporal Boots:Back");
+	set .@m, prompt("Iron Shoes 01:Shoes:Shoes [1]:Temporal Boots:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_236; goto S_235;
@@ -5261,7 +5261,7 @@ S_236:
 	mes "Where: The Blacksmith, moscovia (178,127).";
 	mes "You need: 25 Steel.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_237:
@@ -5271,7 +5271,7 @@ S_237:
 	mes "You need: Kafra points: 5,000, 7,000 or 10,000.";
 	mes "This is a lottery, the prize is random: you may get another item.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_238:
@@ -5280,7 +5280,7 @@ S_238:
 	mes "Where: Chief, gon_in (17,93).";
 	mes "You need: Haedonggum [1].";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_239:
@@ -5289,7 +5289,7 @@ S_239:
 	mes "Where: Hugin's Butler, glast_01 (210,273).";
 	mes "You need: Temporal Crystal.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_240:
@@ -5297,7 +5297,7 @@ S_240_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFAccessories (1/3)^000000";
 	next;
-	set .@m, prompt("Bradium Brooch [1]:Bradium Earring [1]:Continental Guard Seal [1]:Death Medalion [1]:Diamond Ring:Ettlang Keepsake:Ettlang Keepsake (2):Evil Spirit Gloves [1]:Fairy Wing:Further:Back");
+	set .@m, prompt("Bradium Brooch [1]:Bradium Earring [1]:Continental Guard Seal [1]:Death Medalion [1]:Diamond Ring:Ettlang Keepsake:Ettlang Keepsake (2):Evil Spirit Gloves [1]:Fairy Wing:Further:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_241; goto S_240_1;
@@ -5316,7 +5316,7 @@ S_240_2:
 	mes "[Guide of UaRO]";
 	mes "^0000FFAccessories (2/3)^000000";
 	next;
-	set .@m, prompt("Flower Ring:G Honor Certificate:GUSLI:Kvasir Ring Blue:Laboratory Permit:Light Of El Discastes:Light Of El Discastes (2):Nile Rose [1]:Nile Rose [1] (2):Further:Previous page:Back");
+	set .@m, prompt("Flower Ring:G Honor Certificate:GUSLI:Kvasir Ring Blue:Laboratory Permit:Light Of El Discastes:Light Of El Discastes (2):Nile Rose [1]:Nile Rose [1] (2):Further:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_250; goto S_240_2;
@@ -5336,7 +5336,7 @@ S_240_3:
 	mes "[Guide of UaRO]";
 	mes "^0000FFAccessories (3/3)^000000";
 	next;
-	set .@m, prompt("Ring of the Ancient Wise King:Rune Charm Stone [1]:Wedding Ring:Previous page:Back");
+	set .@m, prompt("Ring of the Ancient Wise King:Rune Charm Stone [1]:Wedding Ring:Previous page:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_259; goto S_240_3;
@@ -5355,7 +5355,7 @@ S_241:
 	mes "Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.";
 	mes "Do the task of his assistant (dic_in01 294,276) and return.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_242:
@@ -5367,7 +5367,7 @@ S_242:
 	mes "Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.";
 	mes "Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_243:
@@ -5381,7 +5381,7 @@ S_243:
 	mes "On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.";
 	mes "Return and choose one reward of three. This one: HP +50 and attack speed.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_244:
@@ -5395,7 +5395,7 @@ S_244:
 	mes "On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.";
 	mes "Return and choose one reward of three. This one: CRI +5.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_245:
@@ -5407,7 +5407,7 @@ S_245:
 	mes "The catch is random.";
 	mes "When you catch an Engagement Ring, the fishing is over.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_246:
@@ -5416,7 +5416,7 @@ S_246:
 	mes "Where: Hiel, ecl_in04 (109,215).";
 	mes "You need: Ettlang Keepsake, 10 Splendide Coin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_247:
@@ -5425,7 +5425,7 @@ S_247:
 	mes "Where: a hidden spot, ecl_tdun01 (60,56).";
 	mes "You need: Golden Leaf, Old Left Lapine.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_248:
@@ -5434,7 +5434,7 @@ S_248:
 	mes "Where: Vagrant Cain, xmas (240,297).";
 	mes "You need: 1000 Bloody Coin.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_249:
@@ -5446,7 +5446,7 @@ S_249:
 	mes "Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).";
 	mes "Return to the mayor, then to the Chief of Staff.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_250:
@@ -5458,7 +5458,7 @@ S_250:
 	mes "The catch is random.";
 	mes "When you catch an Engagement Ring, the fishing is over.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_251:
@@ -5470,7 +5470,7 @@ S_251:
 	mes "Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).";
 	mes "Agree to be a training partner and return in an hour.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_252:
@@ -5482,7 +5482,7 @@ S_252:
 	mes "Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.";
 	mes "On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_253:
@@ -5491,7 +5491,7 @@ S_253:
 	mes "Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).";
 	mes "You need: 20 Frost Giant Blood, 20 Golem Stone.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_254:
@@ -5503,7 +5503,7 @@ S_254:
 	mes "You will find three shapes.";
 	mes "At the box type Oval, Cube and Polygon, each into its own hole.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_255:
@@ -5516,7 +5516,7 @@ S_255:
 	mes "Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).";
 	mes "Get to El Dicastes and register with the clerk.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_256:
@@ -5525,7 +5525,7 @@ S_256:
 	mes "Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).";
 	mes "You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_257:
@@ -5534,7 +5534,7 @@ S_257:
 	mes "Where: Old Scholar Tyus, morocc_in (116,101).";
 	mes "You need: Complete Tablet.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_258:
@@ -5543,7 +5543,7 @@ S_258:
 	mes "Where: Old Scholar Tyus, morocc_in (116,101).";
 	mes "You need: Complete Tablet, Eye of Hellion.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_259:
@@ -5558,7 +5558,7 @@ S_259:
 	mes "The mage again: you need an Unidentified Mineral.";
 	mes "Give the stone to the mechanic and come in an hour.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_260:
@@ -5572,7 +5572,7 @@ S_260:
 	mes "On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.";
 	mes "Return and choose one reward of three. This one: SP +50 and faster casting.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_261:
@@ -5583,7 +5583,7 @@ S_261:
 	mes "A wedding: level 45+.";
 	mes "Both sign up, make a group of two and come to the bishop.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }
@@ -5595,7 +5595,7 @@ S_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFOur features^000000";
 	next;
-	set .@m, prompt("Elemental mark:Onslaught:Auto-trade:Mercenaries:Refining:Enchanting:Renting:Web bank and web market:Storages by command:Back");
+	set .@m, prompt("Elemental mark:Onslaught:Auto-trade:Mercenaries:Refining:Enchanting:Renting:Web bank and web market:Storages by command:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -5614,7 +5614,7 @@ S_2:
 	mes "^0000FFElemental mark^000000";
 	mes "Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!";
 	next;
-	set .@m, prompt("How the mark works:Rules of the mark:Back");
+	set .@m, prompt("How the mark works:Rules of the mark:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_3; goto S_2;
@@ -5629,7 +5629,7 @@ S_3:
 	mes "Your companion can make the hit too.";
 	mes "Example: hit a water monster with fire, then with wind.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -5640,7 +5640,7 @@ S_4:
 	mes "Works with magic too.";
 	mes "Only against monsters, not on players and not in castles.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_5:
@@ -5648,7 +5648,7 @@ S_5:
 	mes "^0000FFOnslaught^000000";
 	mes "Hit one monster with your weapon, and every hit will be stronger than the last!";
 	next;
-	set .@m, prompt("How the onslaught works:When the streak is reset:Back");
+	set .@m, prompt("How the onslaught works:When the streak is reset:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_6; goto S_5;
@@ -5663,7 +5663,7 @@ S_6:
 	mes "An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!";
 	mes "A miss takes away one step.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_7:
@@ -5675,7 +5675,7 @@ S_7:
 	mes "You died, teleported or left for another map.";
 	mes "Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_8:
@@ -5683,7 +5683,7 @@ S_8:
 	mes "^0000FFAuto-trade^000000";
 	mes "Your shop trades while you sleep!";
 	next;
-	set .@m, prompt("How to turn it on:What you should know:Back");
+	set .@m, prompt("How to turn it on:What you should know:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_9; goto S_8;
@@ -5697,7 +5697,7 @@ S_9:
 	mes "Open the shop as usual.";
 	mes "Type @autotrade or @at in the chat. The game closes, and the character stays to trade.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_10:
@@ -5709,7 +5709,7 @@ S_10:
 	mes "You get the zeny at once.";
 	mes "The play time limit is not spent.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_11:
@@ -5717,7 +5717,7 @@ S_11:
 	mes "^0000FFMercenaries^000000";
 	mes "Hire a fighter for 30 minutes, and he will fight at your side!";
 	next;
-	set .@m, prompt("Where to hire:Ranks and prices:Loyalty:Back");
+	set .@m, prompt("Where to hire:Ranks and prices:Loyalty:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_12; goto S_11;
@@ -5733,7 +5733,7 @@ S_12:
 	mes "Swordsmen: Izlude (47,139).";
 	mes "A merchant with potions for mercenaries stands next to each of them.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_13:
@@ -5746,7 +5746,7 @@ S_13:
 	mes "Rank 9: from 90, 63,000 and loyalty 300.";
 	mes "Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_14:
@@ -5757,7 +5757,7 @@ S_14:
 	mes "If the mercenary dies: minus 1 point.";
 	mes "Each guild has its own score. See it with the @merc command.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_15:
@@ -5765,7 +5765,7 @@ S_15:
 	mes "^0000FFRefining^000000";
 	mes "Weapons and armor can be refined up to +20.";
 	next;
-	set .@m, prompt("What you need to refine:The safe limit:HD protection:Back");
+	set .@m, prompt("What you need to refine:The safe limit:HD protection:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_16; goto S_15;
@@ -5780,7 +5780,7 @@ S_16:
 	mes "Armor: Elunium, from +11 Carnium too.";
 	mes "The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_17:
@@ -5791,7 +5791,7 @@ S_17:
 	mes "After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).";
 	mes "DEX and LUK raise the chance. The blacksmith always shows it before you try.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_18:
@@ -5801,7 +5801,7 @@ S_18:
 	mes "With HD materials the item does not break, it loses 3 levels.";
 	mes "Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_19:
@@ -5809,7 +5809,7 @@ S_19:
 	mes "^0000FFEnchanting^000000";
 	mes "An enchantment adds random bonuses to an item. The item never breaks!";
 	next;
-	set .@m, prompt("How enchanting works:The Enchanter, prices:Examples of bonuses:The master's apprentice:What cannot be enchanted:Back");
+	set .@m, prompt("How enchanting works:The Enchanter, prices:Examples of bonuses:The master's apprentice:What cannot be enchanted:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_20; goto S_19;
@@ -5826,7 +5826,7 @@ S_20:
 	mes "The cells are filled in order, the far ones give a stronger bonus.";
 	mes "The bonus is random. If you do not like it, replace it for the same price, a replacement always works.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_21:
@@ -5838,7 +5838,7 @@ S_21:
 	mes "3rd and 4th: 500,000 zeny each, chance 40%.";
 	mes "If it fails, you lose only the zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_22:
@@ -5848,7 +5848,7 @@ S_22:
 	mes "Shield and armor: health, protection from an element or a race.";
 	mes "Shoes: running speed.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_23:
@@ -5856,7 +5856,7 @@ S_23:
 	mes "^0000FFThe master's apprentice^000000";
 	mes "The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_24:
@@ -5866,7 +5866,7 @@ S_24:
 	mes "Rented items.";
 	mes "Items that only MVPs drop.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_25:
@@ -5875,7 +5875,7 @@ S_25:
 	mes "No money for a good item? Rent it! And let out what you do not need, and earn.";
 	mes "The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.";
 	next;
-	set .@m, prompt("Rent an item:Let out your item:What you cannot do with a rented item:Back");
+	set .@m, prompt("Rent an item:Let out your item:What you cannot do with a rented item:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_26; goto S_25;
@@ -5891,7 +5891,7 @@ S_26:
 	mes "Out of zeny or time: the item goes back to the owner, the deposit to you.";
 	mes "You can extend with the @rentextend command. Up to 10 items at a time.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_27:
@@ -5901,7 +5901,7 @@ S_27:
 	mes "Refine and cards are kept. You can put up up to 50 items.";
 	mes "Take your income from the Broker, he keeps 2%.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_28:
@@ -5912,7 +5912,7 @@ S_28:
 	mes "Wear it in a castle during the War of Emperium.";
 	mes "If it breaks: 5,000 zeny for the repair are taken from the deposit.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_29:
@@ -5921,7 +5921,7 @@ S_29:
 	mes "The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.";
 	mes "The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_30:
@@ -5932,7 +5932,7 @@ S_30:
 	mes "@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.";
 	mes "You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }
@@ -5944,7 +5944,7 @@ S_1:
 	mes "[Guide of UaRO]";
 	mes "^0000FFNovice school^000000";
 	next;
-	set .@m, prompt("The way there:What to do, step by step:What you will get:Back");
+	set .@m, prompt("The way there:What to do, step by step:What you will get:Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	switch (.@m) {
 	case 1: callsub S_2; goto S_1;
@@ -5959,7 +5959,7 @@ S_2:
 	mes "Talk to Shion and go over the bridge to the right, to the castle.";
 	mes "Talk to the guard at the castle (144,116), and he will let you into the school.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_3:
@@ -5974,7 +5974,7 @@ S_3:
 	mes "Novice Instructor (new_zone04 91,22): a talk about professions.";
 	mes "Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 S_4:
@@ -5987,7 +5987,7 @@ S_4:
 	mes "Adventurer's Suit and experience for the lessons.";
 	mes "Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.";
 	next;
-	set .@m, prompt("Back");
+	set .@m, prompt("Go back");
 	if (.@m == 255) callfunc "F_GuideUaroEnd";
 	return;
 }

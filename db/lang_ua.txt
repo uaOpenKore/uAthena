@@ -131357,6 +131357,7 @@ What is allowed?	Що можна?
 Play time limit	Ліміт ігрового часу
 Autoloot	Автолут
 Chat help	Чат-хелп
+Go back	Назад
 ^0000FFWhat is forbidden?^000000	^0000FFЩо не можна?^000000
 Remember what can get you muted, kicked or even banned.	Запам'ятай, за що можна отримати покарання: мут, кік або навіть бан.
 Insults	Образи

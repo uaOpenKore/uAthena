@@ -126002,3 +126002,1476 @@ but I used to work at ^3131FFthe Ymir's Heart imitation research department	하�
 were introduced to ^3131FF2 Guardians.	^3131FF2기의 Guardian이 배치되었다.
 and the Guild Master gets to open ^006400Treasure Box^000000es at ^0000FFMidnight each day^000000.	길드 마스터는 ^006400Treasure Box^000000를 ^0000FF매일 자정^000000에 열 수 있습니다.
 This request is to clear ^0000FF30^000000 ^FF0000Carat^000000 inside of Glastheim castle's first floor.	이번 의뢰는 Glastheim 성 1층에 있는 ^0000FF30^000000마리의 ^FF0000Carat^000000을 처치하는 것입니다.
+[Guide of UaRO]	[UaRO 안내]
+^0000FFMain facts about the server^000000	^0000FF서버의 핵심^000000
+What is forbidden?	무엇이 금지되나요?
+What is allowed?	무엇이 허용되나요?
+Play time limit	플레이 시간 제한
+Chat help	채팅 도움말
+Go back	돌아가기
+^0000FFWhat is forbidden?^000000	^0000FF무엇이 금지되나요?^000000
+Remember what can get you muted, kicked or even banned.	채팅 금지, 추방, 심지어 밴까지 당할 수 있는 행동을 기억해 두세요.
+Insults	모욕
+Segregation and trolling	따돌림과 트롤링
+Duping and bugs	복사와 버그
+^0000FFInsults^000000	^0000FF모욕^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	다른 플레이어를 모욕하는 것은 엄격히 금지됩니다! 욕설도 환영하지 않습니다. 채팅, 칭호나 이름, 그 밖에 쓰는 어떤 글에서도 안 됩니다.
+^0000FFSegregation and trolling^000000	^0000FF따돌림과 트롤링^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	따돌림, 차별, 트롤링은 어떤 형태, 주제, 상황에서도 금지됩니다.
+^0000FFDuping and bugs^000000	^0000FF복사와 버그^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	아이템 복사와 버그 악용은 금지됩니다. 서버의 버그를 알게 되면 세 가지 방법 중 하나로 운영진에게 알려 주세요:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Discord의 Bugs 채널: 우리 관리자이자 GM인 Sergio, VitalyMN, Plague가 지켜봅니다.
+Our forum: uaro.kiev.ua/forum/	우리 포럼: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FF무엇이 허용되나요?^000000
+If you know what is forbidden on the server, everything else is allowed.	서버에서 금지된 것만 알면 나머지는 모두 허용됩니다.
+Bots	봇
+^0000FFBots^000000	^0000FF봇^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	우리 서버에서는 봇이 허용됩니다. BornRok 안의 Bot 버튼을 쓰거나 GitHub에서 uOK210을 내려받으세요. 링크는 우리 사이트 uaro.kiev.ua와 bornrok.com에 있습니다.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	다만 큰 부탁이 하나 있습니다. 봇이 서버에서 예의 바르게 행동하도록 해 주세요. 그러지 않으면 처벌받습니다.
+^0000FFPlay time limit^000000	^0000FF플레이 시간 제한^000000
+How it is counted	계산 방법
+Commands of the time limit	시간 제한 명령어
+^0000FFHow it is counted^000000	^0000FF계산 방법^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	캐릭터마다 하루 8시간 플레이할 수 있습니다. 계산은 서버 시간 자정에 새로 시작됩니다.
+Every character has its own counter: when one runs out of time, play another one.	캐릭터마다 시간이 따로 계산됩니다. 한 캐릭터의 시간이 끝나면 다른 캐릭터로 플레이하세요.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	시간이 끝나면 게임이 캐릭터의 접속을 끊습니다. 계속 다시 접속하지 마세요. 10번 끊기면 계정이 1시간 동안 닫힙니다.
+A shop in auto-trade mode does not use up the time.	auto-trade 상태의 상점은 시간을 쓰지 않습니다.
+^0000FFCommands of the time limit^000000	^0000FF시간 제한 명령어^000000
+@playtime: how much you played today and how much is left.	@playtime: 오늘 플레이한 시간과 남은 시간.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: zeny로 60분을 되찾습니다. 숫자 없이 명령어를 입력하면 1분의 가격을 볼 수 있습니다.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: 1분마다 zeny로 바로 지불하며 제한에 들어가지 않습니다. zeny가 떨어지면 저절로 꺼집니다.
+@autopay off: turn it off.	@autopay off: 끕니다.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot는 몬스터의 전리품을 대신 가방에 넣어 줍니다. 유료 서비스이며, 켜져 있는 동안 1분마다 zeny가 나갑니다.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: 켜고, 모두 줍습니다.
+@autoloot off: turn it off.	@autoloot off: 끕니다.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: 드롭 확률 5% 이하인 희귀 아이템만 줍습니다.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot만 입력: 켜져 있는지와 1분의 가격.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	zeny가 떨어지면 autoloot가 꺼집니다. 가방 무게를 살피세요!
+^0000FFChat help^000000	^0000FF채팅 도움말^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	채팅에 @h3를 입력하면 모든 명령어 설명을 자신의 언어로 볼 수 있습니다. 가장 유용한 것들:
+Monsters and items	몬스터와 아이템
+My character	내 캐릭터
+Household	일상
+^0000FFMonsters and items^000000	^0000FF몬스터와 아이템^000000
+@whereis name: where a monster lives and what it drops.	@whereis 이름: 몬스터가 사는 곳과 떨어뜨리는 것.
+@mobinfo name: everything about a monster.	@mobinfo 이름: 몬스터의 모든 정보.
+@iteminfo item: everything about an item.	@iteminfo 아이템: 아이템의 모든 정보.
+@whodrops item: who drops it.	@whodrops 아이템: 누가 떨어뜨리는지.
+@market item: who sells it and for how much.	@market 아이템: 누가 얼마에 파는지.
+^0000FFMy character^000000	^0000FF내 캐릭터^000000
+@quests: the quest journal.	@quests: 퀘스트 일지.
+@status: active effects and skill cooldowns.	@status: 현재 효과와 스킬 재사용 대기시간.
+@achievements and @title: achievements and titles.	@achievements와 @title: 업적과 칭호.
+@merc: your mercenary.	@merc: 내 용병.
+@showexp: show the experience you gain.	@showexp: 얻는 경험치를 보여 줍니다.
+@cooking: cooking.	@cooking: 요리.
+^0000FFHousehold^000000	^0000FF일상^000000
+@storage and @gstorage: the storages.	@storage와 @gstorage: 창고.
+@autotrade: your shop works without you.	@autotrade: 자리에 없어도 상점이 일합니다.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: 위의 주제를 보세요.
+^0000FFWhere do I start?^000000	^0000FF어디서 시작하나요?^000000
+Novice school	초보자 학교
+The Eden Group	Eden 그룹
+Choosing a profession	직업 선택
+^0000FFNovice school^000000	^0000FF초보자 학교^000000
+The way there	가는 길
+What to do, step by step	할 일, 차례대로
+What you will get	받는 것
+^0000FFThe way there^000000	^0000FF가는 길^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	새 캐릭터는 시작 지점에 나타납니다. 아무 데도 갈 필요가 없습니다. Shion이 바로 옆에 서 있습니다 (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Shion과 대화하고 오른쪽 다리를 건너 성으로 가세요.
+Talk to the guard at the castle (144,116), and he will let you into the school.	성 옆의 경비병과 대화하면 (144,116) 학교에 들여보내 줍니다.
+^0000FFWhat to do, step by step^000000	^0000FF할 일, 차례대로^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): 등록, 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): 게임 창.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): 스킬 First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): 아이템과 장비.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): 창고와 텔레포트.
+Then the training fields (new_zone03): your first monsters.	그다음 훈련장 (new_zone03): 첫 몬스터들.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): 직업에 대한 이야기.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): 성격 테스트 또는 직접 선택. 미래 직업의 길드로 바로 보내 줍니다.
+^0000FFWhat you will get^000000	^0000FF받는 것^000000
+Novice potions, wings, magnifiers and some zeny.	초보자 포션, 날개, 돋보기와 약간의 zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	초보자 옷: 옷, 두건, 슬리퍼, 방패.
+A weapon for the profession you choose.	선택한 직업에 맞는 무기.
+Free Kafra tickets: storage and teleport.	무료 Kafra 쿠폰: 창고와 텔레포트.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit와 수업 경험치.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	공부하기 싫나요? Final Instructor가 시험 없이 보내 주지만 선물은 줄어듭니다.
+^0000FFThe Eden Group^000000	^0000FFEden 그룹^000000
+What is there	이곳에 있는 것
+Courses, levels 12-59	강좌, 레벨 12-59
+Courses, levels 60-99	강좌, 레벨 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Eden Teleport Officer를 찾으세요. 거의 모든 도시에 있습니다: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	본부에서 Secretary Lime Evenor (27,35)에게 가서 Join the Eden Group을 선택하세요.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Eden Group Mark를 받습니다. 항상 지니고 다니세요. 없으면 아무도 말해 주지 않습니다. 여유 무게 2000이 필요합니다.
+^0000FFWhat is there^000000	^0000FF이곳에 있는 것^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): 첫 수업, 경험치와 Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	사냥 의뢰 게시판: 레벨 11-25, 26-40, 41-55, 56-70, 71-85, 86-90, 91-99. 여러 의뢰를 한꺼번에 받을 수 있습니다.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): 버프.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): 용병.
+Aperture (14,32): portals.	Aperture (14,32): 포털.
+^0000FFCourses, levels 12-59^000000	^0000FF강좌, 레벨 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35)가 레벨에 맞는 과제를 줍니다:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: Morroc 근처 사막. 20-25: Prontera 하수도. 보상: 모자, 망토, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: Payon 동굴. 33-39: Ant Hell. 보상: Boots II, Uniform II와 무기 I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: 오크 마을. 50-59: 오크 동굴, 59 초과: 해저 도시. 보상: Boots III, Uniform III와 무기 II.
+Administrator Michael (112,96) gives the reward.	보상은 Administrator Michael (112,96)이 줍니다.
+^0000FFCourses, levels 60-99^000000	^0000FF강좌, 레벨 60-99^000000
+Instructor Ur (23,35) teaches you further:	그다음은 Instructor Ur (23,35)가 가르칩니다:
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Blacksmith Thorn (111,83)의 보상: Hat II, Manteau II, Boots IV, Uniform IV, 레벨 70부터 무기 III. 경험치도 듬뿍 줍니다.
+^0000FFChoosing a profession^000000	^0000FF직업 선택^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	직업은 Basic Skill 9인 Novice일 때 얻습니다. 마음 가는 대로 고르세요. Prontera의 Reset Girl (150,193)이 스킬과 스탯을 초기화해 줍니다.
+Usual professions	일반 직업
+Special professions	특수 직업
+^0000FFUsual professions^000000	^0000FF일반 직업^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	체력이 가장 많은 근접 전투 직업. 무거운 갑옷을 입고 실수해도 버틸 수 있어 첫 캐릭터로 좋습니다. 약점: SP가 적고 원거리 공격이 없습니다.
+Where do I get the quest?	퀘스트는 어디서?
+Which skills?	어떤 스킬?
+Which equipment?	어떤 장비?
+Next profession?	다음 직업은?
+^0000FFWhere do I get the quest?^000000	^0000FF퀘스트는 어디서?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	장소: Izlude, Swordman 길드, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	조건: 잡 레벨 10, Basic Skill 9인 Novice.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	할 일: 신청하고 홀 세 개의 장애물 코스를 10분 안에 통과하세요. 구덩이에 빠지면 올라와서 그 홀을 처음부터 다시 하세요.
+^0000FFWhich skills?^000000	^0000FF어떤 스킬?^000000
+Bash: a strong hit, your main damage.	Bash: 강한 일격, 주된 데미지.
+Magnum Break: a fire hit around you.	Magnum Break: 주변에 불의 일격.
+Provoke: makes a monster angry and lowers its defense.	Provoke: 몬스터를 화나게 하고 방어력을 낮춥니다.
+Endure: hits do not stop your steps.	Endure: 맞아도 걸음이 멈추지 않습니다.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: 체력이 더 빨리 회복됩니다.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery와 Two-Handed Sword Mastery: 검 데미지가 늘어납니다.
+^0000FFWhich equipment?^000000	^0000FF어떤 장비?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	한손검: Blade [3], 그다음 레벨 14부터 Scimitar [2]와 Ring Pommel Saber [2], 레벨 27부터 Haedonggum [1]과 Tsurugi [1].
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	양손검: 레벨 4부터 Katana [3], 레벨 18부터 Bastard Sword [2], 레벨 33부터 Two-Handed Sword [1].
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	방어구: Padded Armor, Chain Mail, 레벨 40부터 Full Plate; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: 레벨 26부터 무기 I, 40부터 II, 70부터 III (Eden 강좌 보상).
+^0000FFNext profession?^000000	^0000FF다음 직업은?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	가장 재미있는 부분은 2차 직업부터입니다. 잡 레벨 40이 필요하고 (50까지 올릴 수 있음) 남은 스킬 포인트가 없어야 합니다. Crusader: 방어, 방패와 신성한 힘. Knight: 속도, 창 또는 양손검.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	환생
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	파티의 방패: 남 대신 맞고, 치료하고, 신성한 힘으로 공격합니다. 언데드와 악마에게 특히 강합니다. 환생하면 Paladin이 됩니다.
+Rebirth, Paladin	환생, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	장소: Prontera 성, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	아이템: 전리품 네 종류, 각 10개; 어떤 것인지는 NPC가 알려 줍니다 (예: Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	시험 1: 성 지하 감옥의 Man in Anguish (prt_castle 164,32), 몬스터로 가득한 복도를 끝까지 지나가세요.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	시험 2: 교회의 Crusader가 내는 질문 10개 (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	시험 3: Patron Knight에게서 언데드와 전투 (prt_castle 35,151), 1 Holy Water가 필요합니다.
+Reward: 6 White Potion, or 12 at job level 50.	보상: 6 White Potion, 잡 레벨 50이면 12.
+Guard: the shield blocks hits.	Guard: 방패로 공격을 막습니다.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross와 Grand Cross: 신성 데미지; 두 번째는 범위 공격이며 자신의 체력을 씁니다.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang과 Smite: 방패 공격.
+Shield Reflect: returns damage.	Shield Reflect: 데미지를 되돌려 줍니다.
+Sacrifice: takes the damage for an ally.	Sacrifice: 동료 대신 데미지를 받습니다.
+Heal, Faith and spear skills.	Heal, Faith와 창 스킬.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	한손창: Pike [3]; 양손창: 레벨 18부터 Partizan [1], 레벨 33부터 Halberd [1]와 Lance.
+A shield is a must: Shield. Half of your skills need it.	방패는 필수입니다: Shield. 스킬의 절반에 필요합니다.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; 탈것 Peco Peco.
+^0000FFRebirth, Paladin^000000	^0000FF환생, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	환생 방법은 한 곳에만 적혀 있습니다. "다음 직업은?", "환생"을 보세요.
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: 원거리 공격, 플레이어 상대로 좋습니다.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: 자신의 체력을 쓰는 공격.
+Battle Chant: random blessings for the group.	Battle Chant: 파티를 위한 무작위 축복.
+Shield Chain: five throws of the shield.	Shield Chain: 방패를 다섯 번 던집니다.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	근접 데미지의 달인: 빠른 양손검 또는 Peco Peco를 탄 창. 무리를 상대로 좋습니다. 환생하면 Lord Knight가 됩니다.
+Rebirth, Lord Knight	환생, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	장소: Prontera, Knight 길드, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Sir Andrew에게 줄 아이템: 전리품 여섯 종류, 각 5개 (예: Elder Pixie's Moustache, Orcish Voucher, Moth Dust 또는 Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	그다음: 기사들의 질문, 몬스터와의 전투, 인내심 시험.
+At job level 50 you do not need the items.	잡 레벨 50이면 아이템이 필요 없습니다.
+Reward: 7 Awakening Potion.	보상: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: 양손검의 빠른 공격.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: 대상을 밀쳐 내고 옆의 적도 다치게 하는 강한 일격.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: 창 스킬: 몬스터가 클수록 더 많이 맞습니다.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: 탈것 위에서 무리를 공격합니다.
+Counter Attack: a critical hit in return.	Counter Attack: 치명적인 반격.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding과 Cavalier Mastery: 기승.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	양손검: 레벨 33부터 Two-Handed Sword [1]; 길드의 Sir Gray가 Claymore를 팝니다 (74,000 zeny와 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	창: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FF환생, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: 방어력으로 줄지 않는 추가 데미지.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: 멀리서 찌르는 강력한 창 공격.
+Concentration: more damage and accuracy, less defense.	Concentration: 데미지와 명중 증가, 방어력 감소.
+Parrying: blocks with a two-handed sword.	Parrying: 양손검으로 막습니다.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: 체력이 세 배가 되고 공격이 빨라지지만, 치료하거나 스킬을 쓸 수 없습니다.
+^0000FFRebirth^000000	^0000FF환생^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	환생은 더 강한 새 삶입니다. 처음부터 스탯 포인트가 더 많고, 체력과 SP가 25% 많으며, 새 스킬이 있습니다. 여기에는 3차 직업이 없습니다.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	조건: 2차 직업에서 베이스 레벨 99와 잡 레벨 50, 남은 스킬 포인트 없음. 가방과 수레는 비어 있어야 하고 매와 탈것은 놓아줘야 합니다. 모두 창고에 넣으세요. zeny는 그대로 남습니다.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	1단계. Juno 도서관: Metheus Sylphe (yuno_in02 88,164). 1,285,000 zeny 기부.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	2단계. 바로 옆의 Book of Ymir를 끝까지 읽으세요 (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	3단계. Heart of Ymir를 찾으세요 (yuno_in05 49,43). 발할라로 데려다줍니다.
+Further	계속
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	4단계. 발키리와 대화하세요 (valkyrie 48,86). 레벨 1 High Novice가 되고 Knife와 Cotton Shirt를 받습니다.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	5단계. Basic Skill 9를 배우고 첫 직업의 길드로 돌아가세요. 시험 없이 그 직업의 High 버전이 됩니다.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	6단계. 잡 레벨 40에 Book of Ymir를 다시 읽고 (이번에는 무료) 발할라의 스승과 대화하세요. 환생한 2차 직업을 얻습니다. 환생 전과 같은 계열이며 바꿀 수 없습니다.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	치료사이자 조력자: 치료하고, 축복하고, 포털을 엽니다. 어떤 파티든 환영합니다. 혼자서는 성장이 느리고, 언데드가 가장 쉬운 적입니다.
+Where: the Prontera church, Cleric (prt_church 184,41).	장소: Prontera 교회, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	조건: 잡 레벨 10과 Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	할 일: 세 은둔자 중 한 명을 찾아갔다가 (누구인지는 Cleric이 말해 줍니다) 돌아오세요:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: Prontera 북동쪽 (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: Morroc 근처 (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: Prontera 북서쪽 다리 (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: 치료하지만 언데드에게는 피해를 줍니다.
+Blessing: strength, intelligence and dexterity.	Blessing: 힘, 지능, 손재주.
+Increase AGI: faster running and hits.	Increase AGI: 더 빨리 달리고 공격합니다.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport와 Warp Portal: 이동; 포털은 파티도 데려갑니다.
+Pneuma: protection from ranged attacks.	Pneuma: 원거리 공격으로부터 보호합니다.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: 상태 이상을 없애고, 파티를 보호하고, 언데드를 약하게 합니다.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	둔기: 레벨 2부터 Mace [3], 레벨 14부터 Smasher [2]와 Chain [2], 레벨 27부터 Stunner.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	치료용: Rod [3], 레벨 12부터 Staff [2], 레벨 24부터 Arc Wand [1].
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare 또는 Saint's Robe, Biretta, Buckler, Shoes. 모두 Prontera 교회에서 팝니다.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	가장 재미있는 부분은 2차 직업부터입니다. 잡 레벨 40이 필요하고 (50까지 올릴 수 있음) 남은 스킬 포인트가 없어야 합니다. Priest: 치료와 지원. Monk: 주먹 전투.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	파티 최고의 지원: 치료, 보호, 부활. 언데드와 싸울 수도 있습니다.
+Rebirth, High Priest	환생, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	장소: Prontera 교회, High Bishop (prt_church 16,41).
+Conditions: job level 40.	조건: 잡 레벨 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	시험: 세 은둔자를 찾는 순례, 언데드와의 전투, 악마의 유혹 (절대 동의하지 마세요!), Sister Cecilia 앞에서의 서약.
+At job level 50 you do not need the pilgrimage.	잡 레벨 50이면 순례가 필요 없습니다.
+Reward: a Bible or a Book.	보상: Bible 또는 Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: 공격을 받아 내는 보호막.
+Magnificat: the group gets SP back faster.	Magnificat: 파티의 SP가 더 빨리 회복됩니다.
+Resurrection: brings back to life.	Resurrection: 부활시킵니다.
+Sanctuary: a healing area.	Sanctuary: 치료 구역.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: 대상에 대한 다음 공격이 두 배로 강해집니다.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead와 Magnus Exorcismus: 언데드와 악마 상대.
+Staff: Arc Wand [1], then Survivor's Rod.	지팡이: Arc Wand [1], 그다음 Survivor's Rod.
+Mace: Morning Star [1], Stunner.	둔기: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	책: 레벨 27부터 Bible [2].
+^0000FFRebirth, High Priest^000000	^0000FF환생, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: 대상이 데미지를 절반만 받습니다.
+Basilica: a holy area without fighting.	Basilica: 전투가 없는 신성한 구역.
+Meditatio: more SP and stronger healing.	Meditatio: SP가 늘고 치료가 강해집니다.
+Mana Recharge: skills cost less.	Mana Recharge: 스킬 소모가 줄어듭니다.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	맨손 전투: 빠른 콤보와 게임에서 가장 강한 단타 중 하나인 Asura Strike.
+Rebirth, Champion	환생, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	장소: Prontera 북동쪽 수도원 (입구 prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	아이템: 세 종류, 목록은 무작위 (예: 5 Sticky Mucus, 10 Earthworm Peeling, 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	시험: 스승의 말을 외우고 한 가지 시험을 통과하세요: 버섯 따기 또는 달리기.
+Reward: a Waghnak or a Knuckle Duster.	보상: Waghnak 또는 Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: 다른 스킬에 쓰는 기탄.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow, Thrust: 콤보.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: 대상의 방어력이 높을수록 더 강한 공격.
+Asura Strike: all your SP in one hit.	Asura Strike: 모든 SP를 담은 한 방.
+Fury: many critical hits.	Fury: 치명타가 많이 나옵니다.
+Snap: an instant dash.	Snap: 번개 같은 돌진.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	너클: Waghnak [3], 레벨 12부터 Studded Knuckles [2], 레벨 24부터 Finger [1]와 Fist.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	수도원 (prt_monk 135,263), Einbroch와 Umbala에서 팝니다.
+For Asura Strike: a staff and items for SP and INT.	Asura Strike용: 지팡이와 SP, INT 아이템.
+^0000FFRebirth, Champion^000000	^0000FF환생, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: 대상을 밀쳐 내는 공격.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist와 Chain Crush Combo: 콤보의 새 연결.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: 기탄 다섯 개를 한꺼번에.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	멀리서 쏘아 몬스터가 다가오기 전에 잡습니다. 빨리 성장하지만 체력이 적고 화살을 준비해야 합니다.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	장소: Payon, Archer 길드, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	할 일: Willow에게서 나무를 모아 40점 중 25점 이상을 받으세요.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5점, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	보상: Bow와 화살 (점수가 높을수록 화살이 많습니다).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: 한 번에 화살 두 발, 주된 데미지.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: 범위에 화살을 쏘아 대상을 밀쳐 냅니다.
+Owl's Eye: more DEX.	Owl's Eye: DEX 증가.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: 더 멀리, 더 정확하게.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: 잠시 DEX와 AGI 증가, 숨은 적을 드러냅니다.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	활: 레벨 4부터 Composite Bow [3], 레벨 18부터 Great Bow [2]와 Crossbow [2], 레벨 33부터 Gakkung Bow [1]. Payon에서 팝니다 (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	몬스터 속성에 맞는 화살을 고르세요: 불, 얼음, 은 등.
+Tights from level 45, Cap, Boots, Muffler.	레벨 45부터 Tights, Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: 레벨 26부터 Eden Bow I [3], 40부터 II, 70부터 III (Eden 강좌 보상).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	가장 재미있는 부분은 2차 직업부터입니다. 잡 레벨 40이 필요하고 (50까지 올릴 수 있음) 남은 스킬 포인트가 없어야 합니다. Hunter: 매와 덫. Bard (남성) 또는 Dancer (여성): 음악과 파티 지원.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	매와 덫을 쓰는 사수. 혼자 사냥하기 가장 좋은 직업 중 하나입니다.
+Rebirth, Sniper	환생, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	장소: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	아이템: 세 종류, 어떤 것인지는 NPC가 알려 줍니다 (예: 3 Bill of Birds, 5 Skel-Bone, 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Payon의 시험: 덫 사이에서 올바른 몬스터를 맞히고, 스위치를 누르고, 북쪽(12시 방향)으로 나가세요.
+Reward: a Hunter Bow or a Crossbow.	보상: Hunter Bow 또는 Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: 매의 공격, 가끔 스스로 공격합니다.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery와 Steel Crow: 매와 그 힘. 매는 길드에서 빌립니다.
+Ankle Snare: holds a monster in place.	Ankle Snare: 몬스터를 제자리에 묶어 둡니다.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap, Freezing Trap: 데미지를 주는 덫.
+Beast Bane: more damage to animals and insects.	Beast Bane: 동물과 곤충에게 데미지 증가.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	활: Gakkung Bow [1], 레벨 33부터 Hunter Bow; 나중에 레벨 55부터 속성 활 (Burning, Freezing, Earthen, Gale Bow [1], 몬스터가 떨어뜨림).
+^0000FFRebirth, Sniper^000000	^0000FF환생, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: 곧게 쏘는 한 발, 자주 치명타가 됩니다.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: 매의 강력한 공격.
+Falcon Eyes: more of every stat.	Falcon Eyes: 모든 스탯 증가.
+Wind Walker: the group runs faster.	Wind Walker: 파티가 더 빨리 달립니다.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	음악: 노래와 춤이 파티를 강하게 하거나 적을 방해합니다. Bard는 남성만, Dancer는 여성만; 둘이 함께 합주합니다.
+Rebirth, Clown and Gypsy	환생, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123). 꽃을 가져가고 (아무 꽃이나 되는 것은 아니며 NPC가 힌트를 줍니다), 노래를 배운 뒤, 같은 종류의 통나무 60개를 가져가세요. 그것이 악기가 됩니다: Violin, Mandolin 또는 Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo 극장, Aile (job_duncer 43,93). 10,000 zeny와 아이템 (예: 20 Sticky Mucus, 3 Jellopy, 5 Red Potion, Shoes), 질문, Bijou의 춤 수업. 보상: Whip 또는 Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike와 Slinging Arrow: 화살 공격.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Bard용: Magic Strings (빠른 시전), Song of Lutie (체력 증가), Impressive Riff (빠른 공격).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Dancer용: Focus Ballet (명중), Lady Luck (치명타), Gypsy's Kiss (스킬 소모 감소).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	함께: Lullaby, Battle Theme, Classical Pluck 등의 합주.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FF환생, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: 화살 하나로 연속 공격.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: 무작위 운명의 카드.
+Marionette Control: shares stats with an ally.	Marionette Control: 동료와 스탯을 나눕니다.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: 합주 중에도 움직이고 행동할 수 있습니다.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	상점을 열고 수레를 끄는 유일한 직업. 더 싸게 사고 더 비싸게 팝니다. 계정 전체를 위해 돈을 법니다.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	장소: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	조건: 잡 레벨 10, Basic Skill 9와 1,000 zeny (500씩 두 번에 나눠 낼 수 있음).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	할 일: 길드 창고에서 꾸러미를 받고 (alberta_in 28,29), 번호를 기억한 뒤, Prontera, Geffen, Morroc 또는 Byalan의 수취인에게 전하고 영수증을 가지고 돌아오세요.
+Mammonite: a very strong hit for zeny.	Mammonite: zeny를 쓰는 아주 강한 일격.
+Vending: your own shop.	Vending: 자신만의 상점.
+Pushcart: a cart.	Pushcart: 수레.
+Discount and Overcharge: buy cheaper, sell for more.	Discount와 Overcharge: 더 싸게 사고 더 비싸게 팝니다.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: 더 많이 들 수 있습니다.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: 수레로 무리를 공격합니다.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	도끼: 레벨 3부터 Battle Axe [3], 레벨 16부터 Hammer [2], 레벨 30부터 Buster [1]와 Two-Handed Axe [1]. Alberta에서 팝니다 (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	검도 좋습니다: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	가장 재미있는 부분은 2차 직업부터입니다. 잡 레벨 40이 필요하고 (50까지 올릴 수 있음) 남은 스킬 포인트가 없어야 합니다. Blacksmith: 제작과 강한 전투. Alchemist: 포션과 homunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	무기를 만들고, 파티를 강하게 하고, 자신도 아주 세게 때립니다.
+Rebirth, Whitesmith	환생, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	장소: Einbroch, Blacksmith 길드 (ein_in01 18,28). 가는 길: Izlude에서 Juno로 비공정, 그다음 국내선.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	시험: Geschupenschte의 질문 (ein_in01 201,27)과 아이템 네 개 (예: 2 Star Dust, Skel-Bone, Zargon, Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	그다음 완성된 무기를 다른 도시의 손님에게 전하고 영수증을 가지고 돌아오세요.
+Reward: Steel, the amount depends on how you passed the test.	보상: Steel, 개수는 시험 결과에 달려 있습니다.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: 도끼나 둔기로 더 빨리 공격합니다.
+Power-Thrust: more damage for the whole group.	Power-Thrust: 파티 전체의 데미지 증가.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: 몬스터 크기의 영향을 받지 않습니다.
+Maximize Power: always the strongest hit.	Maximize Power: 언제나 가장 강한 공격.
+Hammer Fall: stuns around you.	Hammer Fall: 주변 적을 기절시킵니다.
+Smith...: forging elemental weapons.	Smith...: 속성 무기 제작.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	도끼: Two-Handed Axe [1], Buster [1]. 둔기: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FF환생, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: zeny를 쓰는 엄청난 수레 데미지.
+Cart Boost: faster running with a cart.	Cart Boost: 수레를 끌고 더 빨리 달립니다.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: 무기를 직접 제련합니다.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: 데미지가 더욱 늘어납니다.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	포션을 만들고, 산을 던지고, 곁에서 싸우는 homunculus를 키웁니다.
+Rebirth, Creator	환생, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	장소: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	50,000 zeny와 아이템 한 종류: 7 Berserk Potion, 또는 100 Mini Furnace, 또는 7,500 Fire Arrow. Old Magicbook과 Hammer of Blacksmith로 대신할 수도 있습니다.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	시험: 계산, 포션 제조, 실험실의 수수께끼.
+Reward: a recipe book.	보상: 제조법 책.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion과 Potion Research: 포션 제조.
+Acid Terror and Bomb: throwing bottles.	Acid Terror와 Bomb: 병 던지기.
+Aid Potion: heals by throwing a potion.	Aid Potion: 포션을 던져 치료합니다.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus. 먼저 homunculus 퀘스트를 끝내고 Basis of Life를 배우세요.
+Summon Flora: helper plants.	Summon Flora: 도와주는 식물.
+Protection of equipment from breaking: four skills.	장비 파손을 막아 주는 스킬 네 개.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	검: Scimitar [2], Haedonggum [1], Tsurugi [1]. 도끼: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail 또는 Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FF환생, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: 가장 강한 병 공격, 장비를 부숩니다.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: 포션으로 구역을 치료합니다.
+Full Protection: protects all the equipment at once.	Full Protection: 모든 장비를 한꺼번에 보호합니다.
+Cultivation: grows mushrooms and herbs.	Cultivation: 버섯과 약초를 기릅니다.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	빠르고 맞히기 어렵습니다. 두 번 공격하고, 몬스터의 아이템을 훔치고, 숨습니다. AGI로 삽니다: 높을수록 덜 맞습니다.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	장소: Morroc의 피라미드, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	할 일: 25점어치 버섯 모으기: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	버섯 농장 입구: Guide가 알려 줍니다, 피라미드 근처 141,125. 그다음 버섯을 Comrade (moc_prydb1 42,133)에게 주세요.
+Double Attack: sometimes two dagger hits at once.	Double Attack: 가끔 단검으로 한 번에 두 번 찌릅니다.
+Improve Dodge: you dodge more.	Improve Dodge: 더 잘 피합니다.
+Steal: steals an item from a monster.	Steal: 몬스터에게서 아이템을 훔칩니다.
+Hiding: hide.	Hiding: 숨습니다.
+Envenom: a poison hit.	Envenom: 독 공격.
+Detoxify: removes poison.	Detoxify: 독을 없앱니다.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	단검: 레벨 1부터 Main Gauche [3], 레벨 12부터 Stiletto [2], 레벨 24부터 Gladius [2]와 Damascus [1].
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes 또는 Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	가장 재미있는 부분은 2차 직업부터입니다. 잡 레벨 40이 필요하고 (50까지 올릴 수 있음) 남은 스킬 포인트가 없어야 합니다. Assassin: 카타르, 독, 치명타. Rogue: 도둑질, 활, 적의 장비 벗기기.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	가장 빠른 근접 데미지: 카타르, 단검 두 자루, 독과 은신.
+Rebirth, Assassin Cross	환생, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	장소: Morroc 근처 사막의 Assassin 길드 (입구 moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	시험: 질문, 지정된 몬스터 사냥, 덫을 지나 길드장에게 가는 길.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	보상: 무기 (카타르 또는 단검)와 마지막에 받는 Necklace of Oblivion.
+Katar Mastery: more damage with a katar.	Katar Mastery: 카타르 데미지 증가.
+Sonic Blow: eight hits at once.	Sonic Blow: 한 번에 여덟 번 공격.
+Righthand and Lefthand Mastery: two weapons.	Righthand Mastery와 Lefthand Mastery: 무기 두 개.
+Cloaking: walking invisible along the walls.	Cloaking: 벽을 따라 보이지 않게 걷습니다.
+Grimtooth: a ranged hit from hiding.	Grimtooth: 은신 상태의 원거리 공격.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison과 Venom Splasher: 독.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	카타르: 레벨 18부터 Jur [2], 레벨 33부터 Katar [1]와 Jamadhar. Morroc에서 팝니다 (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	단검 두 자루: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FF환생, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: 힘과 마법을 합친 원거리 일격.
+Meteor Assault: hits everyone around.	Meteor Assault: 주변의 모두를 공격합니다.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: 무기에 바르는 치명적인 독.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: 카타르가 더욱 강해집니다.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	재주꾼: 훔치고, 남의 스킬을 베끼고, 적의 장비를 벗기고, 활을 쏩니다.
+Rebirth, Stalker	환생, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	장소: 등대 Pharos 근처 Rogue 길드 (입구 cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	10,000 zeny와 아이템 네 종류, 각 10개 (예: Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	시험: 질문, 그리고 몬스터 들판을 지나 길드원 한 명에게 가는 길.
+At job level 50 the reward is better: Gladius [3].	잡 레벨 50이면 보상이 더 좋습니다: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: 등 뒤에서 강하게 찌릅니다.
+Gank: steals with every hit.	Gank: 맞힐 때마다 훔칩니다.
+Mug: steals zeny.	Mug: zeny를 훔칩니다.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: 무기, 방패, 갑옷, 투구를 벗기는 스킬 네 개.
+Intimidate: copies a skill of the enemy.	Intimidate: 적의 스킬 하나를 베낍니다.
+Stalk: walk hidden.	Stalk: 숨은 채로 걷습니다.
+Haggle: discounts in shops.	Haggle: 상점 할인.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	단검: Gladius [2], Damascus [1]. 검: Haedonggum [1]. 활: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes 또는 Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FF환생, Stalker^000000
+Divest All: takes everything off at once.	Divest All: 모두 한꺼번에 벗깁니다.
+Preserve: keeps the copied skill.	Preserve: 베낀 스킬을 간직합니다.
+Counter Instinct: returns magic and hits.	Counter Instinct: 마법과 공격을 되돌려 줍니다.
+Stealth: you stay unseen at the cost of SP.	Stealth: SP를 쓰며 계속 보이지 않습니다.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	멀리서 주는 엄청난 마법 데미지. 체력이 적으니 거리를 두고 몬스터가 약한 속성을 고르세요.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	장소: Geffen, Mage 길드, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	할 일: Mixing Machine에서 요청받은 용액을 만드세요 (geffen_in 164,112). 제조법은 바로 옆 Bookshelf에 있습니다 (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Jellopy, Fluff, Milk와 Payon (Dollshoi, pay_arche 122,100) 또는 Morroc (Ponka-Hontas, moc_ruins 91,150)의 용매가 필요합니다. 가격은 50 zeny입니다.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt, Lightning Bolt: 대상 하나, 속성 셋.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: 불의 벽이 몬스터를 막습니다.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: 빠른 염 속성 공격, 언데드에게 좋습니다.
+Frost Diver: freezes.	Frost Diver: 얼립니다.
+Stone Curse: turns to stone.	Stone Curse: 돌로 만듭니다.
+Safety Wall: protection from close attacks.	Safety Wall: 근접 공격으로부터 보호합니다.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP가 더 빨리 회복됩니다.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	지팡이: Rod [3], 레벨 12부터 Wand [2]와 Staff [2], 레벨 24부터 Arc Wand [1]. Geffen에서 팝니다 (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: 레벨 26 (MATK +125, INT +2)부터 Eden Staff I, 40부터 II, 70부터 III (Eden 강좌 보상).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	가장 재미있는 부분은 2차 직업부터입니다. 잡 레벨 40이 필요하고 (50까지 올릴 수 있음) 남은 스킬 포인트가 없어야 합니다. Wizard: 가장 강한 범위 마법. Sage: 무기에 속성 부여, 마법사와의 싸움.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	화면 전체를 마법으로 뒤덮습니다. 몬스터가 많은 곳에서 없어서는 안 됩니다.
+Rebirth, High Wizard	환생, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	장소: Geffen 탑, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	아이템: Red, Blue, Yellow Gemstone 각 10개, 또는 Red Blood, Crystal Blue, Green Live, Wind of Verdure 각 5개.
+Then: questions about magic and an arena fight with monsters of different elements.	그다음: 마법에 대한 질문과 여러 속성 몬스터와의 투기장 전투.
+Reward: 6 Blue Potion.	보상: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: 눈보라, 얼립니다.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: 범위 번개.
+Meteor Storm: meteors, stun.	Meteor Storm: 운석, 기절.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: 대상 하나에 강한 공격.
+Quagmire: a swamp, slows down.	Quagmire: 늪, 느리게 합니다.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall과 Fire Pillar: 방어와 덫.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: 땅 속성, 숨은 적도 맞힙니다.
+^0000FFRebirth, High Wizard^000000	^0000FF환생, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: 다음 마법이 더 강해집니다.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: 저주가 담긴 염 속성 공격.
+Gravitation: a gravity field.	Gravitation: 중력장.
+Soul Drain: gives SP back for kills.	Soul Drain: 적을 처치하면 SP를 되찾습니다.
+Ganbantein: removes the traps and areas of others.	Ganbantein: 남의 덫과 구역을 없앱니다.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	학자의 마법: 걸으면서 시전하고, 무기에 속성을 주고, 남의 마법을 깨뜨립니다.
+Rebirth, Scholar	환생, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	장소: Juno 학원 (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	70,000 zeny. 잡 레벨 50이면 무료; Old Magicbook과 Necklace of Wisdom이 가격을 낮춰 줍니다.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	시험: 필기시험, 전투, 교수를 위한 논문: Feather of Birds, Animal Skin, Trunk, Squid Ink, Empty Bottle 각 1개.
+Reward: a Book.	보상: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: 공격하는 동안 bolt를 저절로 시전합니다.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: 동료 무기에 속성 부여.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: 속성 구역.
+Free Cast: you can walk while casting.	Free Cast: 시전하면서 걸을 수 있습니다.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel과 Spell Break: 버프를 없애고 시전을 끊습니다.
+Dragonology: stronger against dragons.	Dragonology: 용에게 더 강합니다.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	책: Book [3], 레벨 27부터 Bible [2]. 지팡이: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FF환생, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: bolt를 두 번.
+Fiber Lock: wraps the target in a web.	Fiber Lock: 대상을 거미줄로 묶습니다.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: 동료와 SP를 바꿉니다.
+Mind Breaker: lowers magic defense.	Mind Breaker: 마법 방어력을 낮춥니다.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: 사수를 방해하는 안개.
+^0000FFSpecial professions^000000	^0000FF특수 직업^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	수호령을 부릅니다. 영혼마다 동료의 직업 하나를 강하게 합니다. Esma 마법으로 싸웁니다. Taekwon으로 시작합니다.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	먼저 Taekwon Kid가 되세요: Payon, Phoenix (payon 157,141). 잡 레벨 9가 필요하고 남은 스킬 포인트가 없어야 합니다. 베이스 레벨을 하나 더 올리고 다시 찾아가세요.
+Then job level 40 and no free skill points.	그다음 잡 레벨 40, 남은 스킬 포인트 없음.
+Where: Morroc, Kid (morocc_in 174,30).	장소: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	아이템: 3carat Diamond, Witherless Rose, Immortal Heart 각 1개.
+Then talk to the Lost Soul and to Kid once more.	그다음 Lost Soul과 대화하고 Kid와 한 번 더 대화하세요.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: 직업마다 하나의 영혼, 그 직업의 새 능력을 열어 줍니다.
+Kaizel: brings back to life after death.	Kaizel: 죽은 뒤에 되살립니다.
+Kahai: heals with every hit for SP.	Kahai: 공격할 때마다 치료, SP 소모.
+Kaite: reflects magic.	Kaite: 마법을 반사합니다.
+Estin, Estern and Esma: spirit magic.	Estin, Estern, Esma: 영혼의 마법.
+Eska and Esk: make monsters stronger or weaker.	Eska와 Esk: 몬스터를 강하게 또는 약하게 합니다.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	지팡이: 레벨 12부터 Staff [2], 레벨 24부터 Arc Wand [1].
+While you are a Taekwon, fight without a weapon.	Taekwon일 때는 무기 없이 싸우세요.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	이 직업에는 다음 직업도 환생도 없습니다. 베이스 레벨 99까지 키우고 장비를 모으세요.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	shuriken, kunai, zeny를 던지고, 그림자에 숨고, 세 가지 속성으로 마법을 씁니다. 힘, 민첩, 마법 중 어느 쪽으로든 키울 수 있습니다.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	장소: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	조건: 잡 레벨 10이고 남은 스킬 포인트가 없는 Novice.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	아이템: Einbroch의 Suspicious Guy에게 5 Cyfar와 1 Phracon (einbroch 184,194). 그 답을 가지고 Cougar Gai에게 돌아가세요.
+Reward: Ashura.	보상: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken과 Throw Kunai: 원거리 공격.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: 범위를 공격하는 큰 shuriken.
+Throw Zeny: damage for zeny.	Throw Zeny: zeny를 쓰는 데미지.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: 대상 하나에 불, 얼음, 바람.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump와 Cast-off Ciceda Shell: 그림자 도약과 회피.
+Final Strike: a hit that costs almost all your health.	Final Strike: 체력을 거의 다 쓰는 일격.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	닌자 단검: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara가 재료로 만들어 줍니다 (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	큰 shuriken: 레벨 42부터 Fuuma Shuriken Daisharin [3].
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	레벨 20부터 Arm Guard, Thief Clothes, Shoes, Muffler. shuriken과 kunai를 넉넉히 준비하세요.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	해와 달과 별의 도움을 받는 Taekwon 격투. 선택한 맵과 선택한 몬스터에게 훨씬 세게 때립니다.
+Where: Payon, MooHyun (payon 215,102).	장소: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Comodo의 남자에게 줄 아이템 (comodo 172,231): Flame Heart, Mystic Frozen, Rough Wind, Great Nature 각 1개.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	그다음 해, 달, 별의 검투사 세 명. 마지막에는 1 Star Crumb와 1 Star Dust가 필요합니다.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: 맵 세 개를 기억합니다.
+Hatred: remembers three enemies.	Hatred: 적 셋을 기억합니다.
+Warmth: waves of heat around you, hit and push away.	Warmth: 주변에 열기의 물결, 때리고 밀쳐 냅니다.
+Wrath: more damage to the remembered enemies.	Wrath: 기억한 적에게 데미지 증가.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: 아주 빠른 공격.
+Blessing: more experience on your maps.	Blessing: 자신의 맵에서 경험치 증가.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	책: 레벨 14부터 Book [3], 레벨 27부터 Bible [2], Tablet [1].
+You can go without a weapon too: the kicks still work.	무기 없이도 됩니다: 발차기는 그대로 쓸 수 있습니다.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit 또는 Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Novice로 남았지만 모든 1차 직업의 스킬을 배운 Novice. 처음에는 약하지만 가장 다재다능합니다.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	장소: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	조건: 베이스 레벨 45와 잡 레벨 10, 남은 스킬 포인트 없음.
+Items: 30 Resin and 30 Sticky Mucus.	아이템: 30 Resin과 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	수레는 Aldebaran의 Kafra (aldebaran 54,238)가 1,900 zeny에 줍니다. 스킬 Pushcart가 필요합니다.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Swordman, Mage, Archer, Acolyte, Merchant, Thief의 거의 모든 스킬.
+A good start: Bash, Double Attack, Improve Dodge.	좋은 시작: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	스스로 지원하려면: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	또는 마법사처럼: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	모두 배우기에는 포인트가 부족하니 한 길을 고르세요.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Novice 전용 무기: 레벨 30부터 Cinquedea [1]와 Town Sword [1] (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	레벨 40부터 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	레벨 45 전에는 단검 Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	리볼버, 라이플, 산탄총, 개틀링, 유탄 발사기로 쏩니다. 동전을 모아 강한 기술에 씁니다.
+Where: Master Miller (que_ng 152,167).	장소: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	조건: 기본 스킬을 배운 잡 레벨 10의 Novice.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	편지를 Payon의 The Wise Bull Horn (payon 184,65)에게 전하세요.
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	그에게 줄 아이템: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, 그다음 1 Milk.
+Reward: a Six Shooter or a Branch.	보상: Six Shooter 또는 Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: 기술에 쓰는 동전.
+Chain Action: two shots at once, revolver.	Chain Action: 한 번에 두 발, 리볼버.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower와 Desperado: 대상과 주변에 연사, 리볼버.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking과 Piercing Shot: 정확한 라이플 사격.
+Full Buster and Spread Attack: shotgun.	Full Buster와 Spread Attack: 산탄총.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: 개틀링의 연사 속도.
+Ground Drift: mines from the grenade launcher.	Ground Drift: 유탄 발사기의 지뢰.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	라이플: 레벨 1부터 Branch [3], 레벨 24부터 Cyclone [1].
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	리볼버: Six Shooter, 레벨 35부터 Crimson Bolt [1].
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	개틀링: 레벨 14부터 Rolling Stone [1], 레벨 35부터 Black Rose [1].
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Alberta (alberta_in 176,81)와 Izlude (izlude_in 72,102)에서 팝니다. 총알도 그곳에서 사세요.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; 총에는 방패가 필요 없습니다.
+^0000FFTraveler's guide^000000	^0000FF여행 안내^000000
+I will help you get anywhere. Where are we going?	어디든 갈 수 있게 도와드릴게요. 어디로 갈까요?
+Big cities	큰 도시
+Distant lands	먼 나라
+By airship	비공정으로
+Islands and special places	섬과 특별한 장소
+The New World	신세계
+^0000FFBig cities^000000	^0000FF큰 도시^000000
+Near cities, by Kafra	가까운 도시, Kafra로
+The other cities, faster	다른 도시, 더 빠르게
+On foot	걸어서
+^0000FFNear cities, by Kafra^000000	^0000FF가까운 도시, Kafra로^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra가 가장 빠릅니다. Prontera의 모든 성문 옆에 있습니다. Prontera 출발 가격:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: 각 1,200 zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1,800 zeny. Izlude에서 배를 타면 더 쌉니다: Edgar (izlude 182,195), 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, 그다음 Aldebaran, 모두 2,400 zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: Aldebaran에서 한 번 더 갈아타고, 모두 3,600 zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: Morroc을 거쳐, 모두 3,000 zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: Morroc과 Comodo를 거쳐, 모두 4,800 zeny.
+^0000FFThe other cities, faster^000000	^0000FF다른 도시, 더 빠르게^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: Juno까지 비공정, 그다음 국내선.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: Einbroch에서 기차, 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: 국제선 비공정, 그다음 맵 하나를 걸어서.
+Veins: on foot from Rachel.	Veins: Rachel에서 걸어서.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Aldebaran의 Mr. Claus (168,168), 무료.
+Niflheim: on foot from Umbala.	Niflheim: Umbala에서 걸어서.
+^0000FFOn foot^000000	^0000FF걸어서^000000
+^0000FFDistant lands^000000	^0000FF먼 나라^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Alberta에서 출발하는 배, 각 10,000 zeny, 퀘스트 필요 없음:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), 베이스 레벨 99와 잡 레벨 70일 때만.
+^0000FFBy airship^000000	^0000FF비공정으로^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	모든 비행은 1,200 zeny 또는 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	국제선: Izlude, Juno, Rachel. Izlude에서 탑승 (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	국내선: Juno, Einbroch, Lighthalzen, Hugel. 항공편은 Juno 공항의 Airport Staff에게서 고릅니다.
+^0000FFIslands and special places^000000	^0000FF섬과 특별한 장소^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Izlude의 Sailor (201,181), 150 zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Prontera의 Dolangmal (114,77) 또는 Izlude (182,192)와 Alberta (200,151)의 Odgnalam, 1,000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: 먼저 Grandpa Turtle에게 길을 묻고 (alberta_in 23,104), 그다음 Alberta의 Sailor (247,122), 10,000 zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Hugel의 Boatman (209,109), 800 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Izlude의 Honeymoon Helper (171,185), 부부만 가능, 100,000 zeny.
+^0000FFThe New World^000000	^0000FF신세계^000000
+Teleporting cats of mid_camp	mid_camp의 텔레포트 고양이
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage, El Dicastes는 균열 너머에 있습니다. 레벨 70부터 쓰는 지름길:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Prontera의 Eden Teleport Officer (124,76)가 Eden 본부로 데려다줍니다.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): 상인들을 돕고 50,000 zeny를 내세요.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197)이 더 멀리 데려다줍니다.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): To the other world!를 고르면 mid_camp 야영지에 도착합니다.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	긴 길: 퀘스트 Ash Vacuum, Prontera 성의 Recruiter for the Brave에게서 시작하세요 (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFmid_camp의 텔레포트 고양이^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide 또는 Manuk: 고양이 No.4 (mid_camp 207,234), 10,000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: 고양이 No.3 (spl_fild02 53,242), 55,000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: 고양이 No.2 (bif_fild02 293,325), 15,000 zeny. 성문에서 Immigration Officer에게 서류를 작성하세요 (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: 고양이 No.5 (man_fild02 135,49), 20,000 zeny. Ring of the Ancient Wise King과 초대장이 필요합니다.
+^0000FFAdventurer's guide^000000	^0000FF모험 안내^000000
+Looking for a fight and a good loot? Ask me!	전투와 좋은 전리품을 찾나요? 저에게 물어보세요!
+Free entry	자유 입장
+Paid entry	유료 입장
+Entry after a quest	퀘스트 후 입장
+Where to get quests	퀘스트를 받는 곳
+^0000FFFree entry^000000	^0000FF자유 입장^000000
+Just come. See your coordinates with the /where command.	그냥 가면 됩니다. 좌표는 /where 명령어로 볼 수 있습니다.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: Morroc 들판, moc_fild04 219,327와 moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): 섬, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 또는 mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: Geffen 탑, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, 오크 마을 in_orcs01을 지나서
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, 그다음 glast_01
+Pyramid: moc_ruins 54,161	피라미드: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	스핑크스: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower와 Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 그리고 Comodo와 Umbala 들판
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, 그다음 동굴 jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, 1층: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: bra_in01 206,188의 열린 해치
+^0000FFPaid entry^000000	^0000FF유료 입장^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; 탑의 Guide 퀘스트 후에는 3,000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10,000 zeny. 퀘스트가 필요합니다. "퀘스트 후 입장"을 보세요.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), 무료.
+^0000FFEntry after a quest^000000	^0000FF퀘스트 후 입장^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): 지원병에 들어가세요. 시작: Recruiter (prt_in 88,105). 입구: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: Turtle Island 퀘스트. 시작: Grandpa Turtle (alberta_in 23,104), 그다음 Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: Amatsu 퀘스트와 가방 속 Feudal Lord Permit. 시작: Gate Soldier (amatsu 164,174). 입구: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): 가방 속 Complete Tablet. 입구: Hidden Cave (gef_fild09 296,59), 퀘스트 Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: 퀘스트 Kiel Hyre. 시작: Pub Master (yuno_in01 35,179). 입구: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: Grandpa Beard, Geek Glasses, Laboratory Permit 착용 (퀘스트 lhz_cube). 입구: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: Rachel 신전 퀘스트. 시작: Nemma (ra_temple 116,174). 입구: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, 2-3층: 40 Pestle, 레벨 60+ (퀘스트 Baba Yaga). 시작: Csar Alexsay III (mosk_in 131,92). 입구: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island와 수도원: Nameless Island 퀘스트. 시작: 국제선 비공정 (airplane_01). 배: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Thor Volcano 근처 야영지: 퀘스트 Thor Volcano. 시작: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: Splendide 퀘스트. 시작: Splendide Guard (spl_in01 32,306). 흔적: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: Ring of the Ancient Wise King 착용, El Dicastes 퀘스트. 시작: Soldier (mid_campin 111,120). 입구: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	Manuk을 거쳐 El Dicastes: Ring of the Ancient Wise King과 초대장. 시작: Guard Aello (mid_campin 93,114). 입구: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: Dewata 전설 (Shining Cendrawasih Feather). 시작: dew_fild01 57,274. 입구: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: Malaya 병원 퀘스트. 시작: Nurse (malaya 55,72). 입구: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FF퀘스트를 받는 곳^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Eden 그룹: 레벨별 의뢰 게시판. "어디서 시작하나요?", "Eden 그룹"을 보세요.
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	사냥: Eden 게시판과 도시의 NPC. 진행 상황은 퀘스트 창에 있습니다, Alt+U.
+Boards with a description stand at the entrance to most dungeons.	대부분의 동굴 입구에는 설명 표지판이 있습니다.
+^0000FFSpecial quests^000000	^0000FF특별한 퀘스트^000000
+You will not find these stories on any other server!	이 이야기들은 다른 어떤 서버에서도 찾을 수 없습니다!
+Services	서비스
+Coins and tasks	동전과 과제
+Hats and weapons	모자와 무기
+Essences	정수
+^0000FFServices^000000	^0000FF서비스^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173)는 계정 전체의 게임 언어를 바꿔 줍니다.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing과 Increase AGI 레벨 10, Magnificat, Gloria, Assumptio 레벨 5.
+Pets fight together with their master and give bonuses.	펫은 주인과 함께 싸우고 보너스를 줍니다.
+^0000FFCoins and tasks^000000	^0000FF동전과 과제^000000
+Tasks of the Researcher	연구원의 과제
+Grandpa Panas	Panas 할아버지
+The Shady Dealer	수상한 상인
+^0000FFTasks of the Researcher^000000	^0000FF연구원의 과제^000000
+Start: Researcher (geffen_in 161,38).	시작: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	필요한 것: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	보상: 과제마다 1 Bronze Coin, 한 시간에 한 번 새 과제.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30)가 동전을 바꿔 줍니다: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, 반대로도 가능.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20)은 Bronze Coin으로 거래합니다.
+^0000FFGrandpa Panas^000000	^0000FFPanas 할아버지^000000
+Start: Grandpa Panas (prt_in 226,47).	시작: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	필요한 것: 1 Candy, 퀘스트 Lost Child와 Rachel Sanctuary 완료.
+Reward: access to the Black Market.	보상: Black Market 이용 가능.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	노인의 이야기를 듣고 다리 옆의 병사 Stepan을 찾으세요 (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Ivan의 무덤을 찾고 (orcsdun01 74,28) Stepan에게 돌아가세요.
+Treat little Taras to a candy (rachel 191,57).	꼬마 Taras에게 사탕을 주세요 (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	수도원에서 Danylo와 대화하세요 (ra_temin 170,148).
+Return to Grandpa Panas.	Panas 할아버지에게 돌아가세요.
+^0000FFThe Shady Dealer^000000	^0000FF수상한 상인^000000
+Start: Shady Dealer (prt_in 239,102).	시작: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	필요한 것: 1 Silver Coin.
+Reward: Jewel Box.	보상: Jewel Box.
+^0000FFHats and weapons^000000	^0000FF모자와 무기^000000
+The Peco Master	Peco 장인
+The Bloody Branch	Bloody Branch
+The flying angel wings	날아다니는 천사의 날개
+The story of capoeira	카포에이라 이야기
+The weeping widow	흐느끼는 미망인
+^0000FFThe Peco Master^000000	^0000FFPeco 장인^000000
+Start: Peco Master (aldebaran 177,102).	시작: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	필요한 것: 10,000 Peco Peco Feather, 1 Halo, 1 Gold와 보여 줄 Grand Peco Card.
+Reward: Pecopeco Hairband.	보상: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	깃털은 나눠서 가져와도 됩니다. 장인이 받은 개수를 기억합니다.
+He only looks at the Grand Peco Card, the card stays with you.	Grand Peco Card는 보기만 하고, 카드는 그대로 남습니다.
+The hairband will bear your name.	머리띠에 자신의 이름이 새겨집니다.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	시작: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	필요한 것: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol과 100 zeny.
+Reward: Bloody Branch.	보상: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FF날아다니는 천사의 날개^000000
+Start: Old Dreamer (prt_in 156,24).	시작: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	필요한 것: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	보상: Flying Angel, 공격 속도와 이동 속도 +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	Aldebaran의 늙은 이야기꾼 (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	Payon의 승려 (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	Geffen 대장장이의 아들 (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Niflheim의 대장장이 유령 (163,101): 세 번 거절하지만 끝까지 부탁하세요.
+Return to the dreamer with the items.	아이템을 가지고 몽상가에게 돌아가세요.
+^0000FFThe story of capoeira^000000	^0000FF카포에이라 이야기^000000
+Start: Master Rodrigo (umbala 67,144).	시작: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	보상: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Umbala의 세 장로 이야기를 들으세요: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Comodo의 세 스승에게 배우세요: 움직임 (190,162), 음악 (160,280), 타격 (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Rodrigo에게 돌아가고 Comodo에서 침입자를 물리치세요 (79,344).
+Take the reward from Rodrigo.	Rodrigo에게서 보상을 받으세요.
+^0000FFThe weeping widow^000000	^0000FF흐느끼는 미망인^000000
+Start: Weeping Widow (louyang 128,150).	시작: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	필요한 것: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	보상: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	기록관 (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	눈먼 승려 (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	호수의 정령이 실을 줍니다 (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Ten 장인이 모자를 꿰맵니다 (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FF정수^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	영원한 전쟁에서 편을 고르세요: 성기사단, 권속 또는 라이칸. 정수는 힘을 주지만 단 한 번만 고를 수 있습니다. 성물을 잃어도 정수는 남습니다.
+The common beginning	공통된 시작
+The Holy Order	성기사단
+The Familiars	권속
+The Lycans	라이칸
+^0000FFThe common beginning^000000	^0000FF공통된 시작^000000
+The beginning is the same for all three:	시작은 셋 모두 같습니다:
+The library shelves (prt_in 176,66): find an old manuscript.	도서관 책장 (prt_in 176,66): 오래된 필사본을 찾으세요.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	성의 기사들: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): 위의 책장에서 조각 5개를 찾아 그에게 돌아가세요.
+^0000FFThe Holy Order^000000	^0000FF성기사단^000000
+Start: Holy Order Captain (prt_gld 160,77).	시작: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	필요한 것: 1500 Wolf Claw와 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	보상: Holy Order Relic: DEX +2, VIT +1, 동물, 무형, 악마, 언데드 상대 데미지와 경험치 +2%.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	경비병 (prontera 235,42)이 Recruiter Conrad에게 들여보내 줍니다.
+Sign the contract, listen to the story and bring the trophies.	계약서에 서명하고, 이야기를 듣고, 전리품을 가져오세요.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	다섯 장로 앞에서 맹세하세요: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Conrad에게 돌아가세요.
+^0000FFThe Familiars^000000	^0000FF권속^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	시작: 5분 뒤 다시 Eugene, 그다음 Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	필요한 것: 6 Cursed Water, Sakkat, Coat와 약간의 zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	보상: Familiar Power: STR +2, LUK +1, 동물과 무형 상대 데미지와 경험치 +5%.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, 이 순서대로: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	집사 (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	그의 친척들을 도우세요: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	집사에게 돌아간 뒤 Dracula에게 가세요 (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FF라이칸^000000
+You need: 500 Meat and 10 Holy Water.	필요한 것: 500 Meat와 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	보상: Lycan Fury: AGI +2, INT +1, 악마와 언데드 상대 데미지와 경험치 +5%.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), 그다음 무리의 우두머리 Lucian (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71)을 지나는 길을 안내하세요.
+Return to Lucian.	Lucian에게 돌아가세요.
+^0000FFQuests with rewards^000000	^0000FF보상이 있는 퀘스트^000000
+What would you like to get? Choose the kind, then the page, then the item.	무엇을 받고 싶나요? 종류, 쪽, 아이템 순서로 고르세요.
+Hats	모자
+Masks and glasses	가면과 안경
+Mouth	입
+Armor and the rest	방어구와 기타
+^0000FFHats (1/10)^000000	^0000FF모자 (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FF모자 (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FF모자 (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FF모자 (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FF모자 (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FF모자 (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FF모자 (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FF모자 (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FF모자 (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FF모자 (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	장소: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	필요한 것: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	장소: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	필요한 것: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	장소: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	필요한 것: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	장소: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	필요한 것: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	장소: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	필요한 것: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	장소: 여행자 (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	필요한 것: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	장소: 머리 장식 소녀 (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	필요한 것: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	장소: 할아버지 (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	필요한 것: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	필요한 것: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	장소: Kafra Corp. 담당자 (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	필요한 것: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	장소: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	필요한 것: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	필요한 것: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	장소: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	필요한 것: Kafra 포인트: 5,000, 7,000 또는 10,000.
+This is a lottery, the prize is random: you may get another item.	이것은 추첨이라 상품이 무작위입니다. 다른 아이템이 나올 수도 있습니다.
+Where: Vagrant Cain, xmas (240,297).	장소: 방랑자 Cain (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	필요한 것: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	필요한 것: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	필요한 것: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	필요한 것: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	필요한 것: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	장소: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	필요한 것: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	필요한 것: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	필요한 것: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	장소: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	필요한 것: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	장소: 청년 (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	필요한 것: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	장소: 무역상 (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	필요한 것: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	필요한 것: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	장소: 신비한 여인 (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	필요한 것: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	장소: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	필요한 것: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	필요한 것: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	장소: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	필요한 것: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	장소: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	필요한 것: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	필요한 것: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	장소: Black Shadow, mora (114,79).
+You need: Empty Test Tube.	필요한 것: Empty Test Tube.
+Only at level 99/70.	레벨 99/70에서만.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	물고기 Fishee와 대화하고, 알려 준 웅덩이에서 물을 떠서 (bif_fild02) 돌아오세요.
+Where: Arjen, geffen (129,148).	장소: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	필요한 것: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	장소: Brasilis 소녀 (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	필요한 것: Lotus.
+Where: Old dreamer, prt_in (156,24).	장소: 늙은 몽상가 (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	필요한 것: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	필요한 것: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	장소: 여행자 (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	필요한 것: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	장소: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	필요한 것: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	장소: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	필요한 것: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	필요한 것: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	필요한 것: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	장소: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	필요한 것: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	장소: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	필요한 것: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	장소: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	필요한 것: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	장소: 부족장 Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	필요한 것: 15 Cendrawasih Feather.
+Level 60+.	레벨 60+.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	오두막 옆의 대화를 엿듣고 (dew_fild01 57,274), 현자 Kashyapa (dew_in01 22,48)와 족장에게 말을 거세요.
+Hand over the feathers and go to Kashyapa.	깃털을 건네고 Kashyapa에게 가세요.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	그다음 차례로 Satay를 전하세요: 전사 (dew_fild01 78,288), 부족 관리인 (dew_fild01 185,300), Krakatau의 경비병 (dewata 235,56), 사원 관리인 (dewata 78,192).
+Return to the chief after each one.	한 명을 만날 때마다 족장에게 돌아가세요.
+Where: Nine Tail, pay_dun03 (48,84).	장소: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	필요한 것: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	필요한 것: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	장소: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	필요한 것: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	필요한 것: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	필요한 것: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	필요한 것: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	장소: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	필요한 것: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	장소: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	필요한 것: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	장소: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	필요한 것: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	장소: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	필요한 것: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Eclage의 경비병에게서 시작하세요 (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	그다음 Yube (eclage 191,200): Yube가 Dustball을 양초로 바꿔 줍니다.
+Glaces (283,275): the candles.	Glaces (283,275): 양초.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Shul (265,166), Tato (137,169), Moreng (266,216)의 나이를 물어보세요.
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	노인 (ecl_in01 60,71), 여행자 (ecl_fild01 97,315), 가방 장수 (ecl_in01 70,88), 다시 Moreng, 그리고 Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Yube의 집 (입구 eclage 292,265): Yube, 우체부 (ecl_in01 44,53), Oliver (도토리), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	장소: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	필요한 것: 원하는 만큼의 Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	필요한 것: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	필요한 것: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	장소: Peco 조련사 (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	필요한 것: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	장소: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	필요한 것: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	장소: 선생님 (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	필요한 것: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	장소: 할머니 (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	필요한 것: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	필요한 것: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	필요한 것: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	장소: 부잣집 아가씨 (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	필요한 것: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	장소: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	필요한 것: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	장소: 수상한 남자 (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	필요한 것: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	필요한 것: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	장소: Pretty Lindsay, xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	필요한 것: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	필요한 것: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	필요한 것: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	필요한 것: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	장소: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	필요한 것: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	필요한 것: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	필요한 것: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	필요한 것: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	장소: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	필요한 것: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	장소: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	필요한 것: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	장소: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	필요한 것: 카드 각 한 장: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	먼저 이야기를 듣고 동의하세요.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	모두 건네고 계속 다시 오세요. 1/10의 확률이 두 번 성공해야 합니다.
+Where: Mater, einbech (70,222).	장소: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	필요한 것: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	필요한 것: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	필요한 것: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	장소: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	필요한 것: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FF가면과 안경 (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FF가면과 안경 (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	장소: 근육질 남자 (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	필요한 것: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	장소: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	필요한 것: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	필요한 것: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	장소: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	필요한 것: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	필요한 것: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	장소: ? (이름 없는 NPC), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	필요한 것: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	필요한 것: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	장소: Smile Assistance, alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	필요한 것: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	필요한 것: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	필요한 것: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	장소: 대장장이 (Blacksmith), geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	필요한 것: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FF입^000000
+Where: Boy, lighthalzen (360,313).	장소: 소년 (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	필요한 것: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	장소: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	필요한 것: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	장소: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	필요한 것: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	이것은 권속의 퀘스트입니다. 모든 단계는 "특별한 퀘스트", "정수"에 있습니다.
+Where: Recruiter Conrad, prt_in (116,20).	장소: 모집관 Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	필요한 것: 원하는 만큼의 Wolf Claw, 원하는 만큼의 Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	장소: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	필요한 것: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	이것은 라이칸의 퀘스트입니다. 모든 단계는 "특별한 퀘스트", "정수"에 있습니다.
+Where: Boy, payon_in02 (25,71).	장소: 소년 (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	필요한 것: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FF무기^000000
+Daggers	단검
+Swords	검
+Spears	창
+Axes	도끼
+Maces and staves	둔기와 지팡이
+Bows	활
+Knuckles	너클
+Instruments, whips and books	악기, 채찍, 책
+Guns	총
+Shurikens and the rest	shuriken과 기타
+^0000FFDaggers (1/3)^000000	^0000FF단검 (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FF단검 (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FF단검 (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	장소: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	필요한 것: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Ninja가 되면 받는 보상입니다. 단계는 "어디서 시작하나요?", "직업 선택"에 있습니다.
+Where: Craftsman Kaibara, que_ng (72,34).	장소: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	필요한 것: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	장소: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Muscovite, Agate, Citrine.
+Level 80+.	레벨 80+.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	NPC와 대화한 뒤 Bill Thayer와 대화하세요 (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	돌아와서 정확히 입력하세요: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	아이템을 건네고 Bill Thayer에게 다시 가면 어떤 돌인지 알려 줍니다.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	가위바위보에서 3번 중 2번 이기세요 (지면 돌 30개 감소).
+You get one of the two: Byeollungum or Combat Knife.	둘 중 하나를 받습니다: Byeollungum 또는 Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	둘 중 하나를 받습니다: Exorciser 또는 Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	장소: Rogue 길드원 (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	필요한 것: Rogue 전직 퀘스트.
+Given together with the profession if your job level is 40-49.	잡 레벨이 40-49이면 전직할 때 함께 줍니다.
+Given together with the profession if you come at job level 50.	잡 레벨 50으로 오면 전직할 때 함께 줍니다.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	필요한 것: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	장소: 수상한 남자 (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	필요한 것: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	장소: 청년 (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	필요한 것: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	필요한 것: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	필요한 것: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	장소: 땅에 놓인 칼, gon_fild01 (245,257).
+You need: nothing.	필요한 것: 없음.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Han Ran Jiao와 대화하고 (gonryun 237,226) 이 칸에서 칼을 주우세요.
+You can keep the knife or give it back and get potions.	칼을 가져도 되고, 돌려주고 포션을 받아도 됩니다.
+Where: Digotz, lhz_in02 (201,210).	장소: Digotz, lhz_in02 (201,210).
+Level 50+.	레벨 50+.
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Digotz와 Maku에게 말을 걸고 (lighthalzen 337,232), Juno로 보낼 때까지 둘 사이를 오가세요.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	그곳에 학생들 (yuno_in04 107,14 and 96,106)과 Friend's Diary가 든 책 (yuno_in04 168,117)이 있습니다.
+Take the diary to Maku and return to Digotz.	일기를 Maku에게 가져다주고 Digotz에게 돌아가세요.
+Where: Hibilaithan, umbala (163,257).	장소: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Muscovite.
+Level 70+.	레벨 70+.
+The NPC thinks of a monster.	NPC가 몬스터 하나를 떠올립니다.
+If you guess it, you get the weapon.	맞히면 무기를 받습니다.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	틀리면 돌 10개 감소, 다시 해 보세요. Umbala 언어 퀘스트가 필요합니다 (족장, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	장소: 수상한 남자 (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	필요한 것: 9,400 zeny.
+The NPC simply sells it.	NPC가 그냥 팝니다.
+Where: Thief Trainer, moc_ruins (66,164).	장소: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	필요한 것: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Thief 수업: 교관의 말을 듣고 과제를 하세요.
+Where: Master Weapon Craftsman, que_ng (23,70).	장소: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	필요한 것: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	필요한 것: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Biotite.
+^0000FFSwords (1/2)^000000	^0000FF검 (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FF검 (2/2)^000000
+Where: Tabezthan, um_in (156,77).	장소: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	장소: Sir Gray, prt_in (87,92).
+You need: Steel.	필요한 것: Steel.
+Where: Hein, niflheim (187,280).	장소: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	돌아와서 정확히 입력하세요: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	둘 중 하나를 받습니다: Dragon Slayer 또는 Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	둘 중 하나를 받습니다: Edge 또는 Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	필요한 것: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	필요한 것: 단계마다 많은 아이템.
+The long quest of the Doomed Swords.	종말의 검에 대한 긴 퀘스트.
+Level 26+, job level 21+.	레벨 26+, 잡 레벨 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	1단계, Comodo: 휴양객들 (comodo 206,310), 족장 (cmd_in02 32,140), 다시 휴양객들, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), 다시 Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	2단계: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, 그다음 Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	3단계, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, 그다음 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	오두막 (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	4단계: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	노인 (payon 248,159): 20 Yellow Potion, 그다음 Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	5단계: 젊은이: 정확히 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	보상은 무작위: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	장소: 대장장이 (Blacksmith), geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	필요한 것: Green Potion, Yggdrasil Seed, 최대 3개의 Aloe, 최대 10개의 Witched Starsand, 최대 5개의 Burning Heart, 최대 5개의 Ice Cubic, 가끔 Witherless Rose; 마지막에 Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Level 51+.	레벨 51+.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: 촌장 (gon_in 17,93), 여주인 (152,35), 숙취에 시달리는 손님 (165,16, Green Potion), 다시 촌장.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	gon_dun01, gon_dun02, gon_dun03에서 흔적을 찾은 뒤 시신을 찾으세요 (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	촌장에게 돌아가고, 거기서 이방인에게 가세요 (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Geffen의 대장장이, 아가씨 (geffen_in 106,106), 젊은이 (prontera 275,86), 아가씨 (yuno 208,164), 문 (yuno_in01 104,94), 그리고 Aloevera를 만드는 의사 (yuno_in01 99,101).
+Take it to the girl in Geffen and return to the blacksmith with the materials.	그것을 Geffen의 아가씨에게 가져다주고 재료를 가지고 대장장이에게 돌아가세요.
+Where: Bazo, umbala (117,285).	장소: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Citrine.
+If you do not, minus 10 stones, try again.	틀리면 돌 10개 감소, 다시 해 보세요.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	필요한 것: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	필요한 것: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	장소: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	필요한 것: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	장소: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Swordman 훈련: Bash 10, 그다음 Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	도중에 기사 Dequ'ee에게 전갈을 전합니다 (geffen 154,143).
+You get the sword at the end.	검은 마지막에 받습니다.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	장소: 보물 상자, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	필요한 것: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	Nameless Island의 보물 퀘스트.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	누더기 차림의 남자 (morocc 143,63), Z단 (morocc 102,298), 상자 (moc_fild18 108,116), 다시 Z단, 숨은 남자 (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	2명 이상 파티로 상자에 가서 OpenSesame를 입력하세요.
+If it does not open, type UnlockTreasure.	열리지 않으면 UnlockTreasure를 입력하세요.
+^0000FFSpears^000000	^0000FF창^000000
+Where: Kayron, niflheim (240,193).	장소: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	돌아와서 정확히 입력하세요: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	둘 중 하나를 받습니다: Longinus's Spear 또는 Brionac.
+Where: Reyghema, niflheim (99,268).	장소: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	돌아와서 정확히 입력하세요: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	둘 중 하나를 받습니다: Tjungkuletti 또는 Brocca.
+^0000FFAxes^000000	^0000FF도끼^000000
+Where: Guarnien, alberta_in (70,51).	장소: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Merchant 훈련: Enlarge Weight Limit 4와 Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	둘 중 하나를 받습니다: Great Axe 또는 Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	필요한 것: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Pyroxene.
+Where: Gomer, yuno (179,174).	장소: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	필요한 것: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Blacksmith와 Whitesmith용.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	모두 가져와서 마지막 항목을 고르세요. 150 Steel을 돌려받고, 도끼와 함께 Pile Bunker도 받습니다.
+^0000FFMaces and staves^000000	^0000FF둔기와 지팡이^000000
+Where: Priest Praupin, prt_church (179,15).	장소: 사제 Praupin (Priest Praupin), prt_church (179,15).
+You need: Receipt.	필요한 것: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Acolyte 훈련: Sister Aste에게서 영수증을 받으세요 (prt_monk 230,106). 수업이 끝날 때 줍니다.
+Give it to Praupin and choose Clubs.	Praupin에게 주고 Clubs를 고르세요.
+You need: 2000 Bloody Coin.	필요한 것: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	필요한 것: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	필요한 것: 먼저 10 Gold, 50 Steel, 10 Emperium; 그다음 돌 30개: Turquoise.
+Give it to Praupin and choose Maces.	Praupin에게 주고 Maces를 고르세요.
+Where: New Mage Manager, geffen (67,180).	장소: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	필요한 것: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Mage 훈련: 수업을 듣고 10 Chrysalis를 가져오세요.
+You get the staff after the last lesson.	지팡이는 마지막 수업 뒤에 받습니다.
+^0000FFBows^000000	^0000FF활^000000
+Where: Archer Guildsman, payon_in02 (64,71).	장소: Archer 길드원 (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	필요한 것: 원하는 만큼의 Fine-grained Trunk, 원하는 만큼의 Solid Trunk, 원하는 만큼의 Barren Trunk, 원하는 만큼의 Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	장소: Hunter 길드원 (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	필요한 것: Hunter 전직 퀘스트.
+Where: Raiden Karus, pay_arche (103,165).	장소: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	필요한 것: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Archer 훈련, 잡 레벨 5-39: Owl's Eye 3, 그다음 Vulture's Eye와 Double Strafe.
+The materials drop in the Byalan dungeon.	재료는 Byalan 동굴에서 떨어집니다.
+You need: Necklace of Wisdom.	필요한 것: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	필요한 것: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, 그다음 돌 각 30개: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	둘 중 하나를 받습니다: Berserk 또는 Rudra Bow.
+^0000FFKnuckles^000000	^0000FF너클^000000
+Where: Master Rodrigo, umbala (67,144).	장소: Rodrigo 사범 (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	이것은 "카포에이라 이야기"입니다. 모든 단계는 "특별한 퀘스트", "모자와 무기"에 있습니다.
+Where: Sensei Moohae, monk_in (99,58).	장소: Sensei Moohae, monk_in (99,58).
+You need: the Monk profession quest.	필요한 것: Monk 전직 퀘스트.
+^0000FFInstruments, whips and books^000000	^0000FF악기, 채찍, 책^000000
+Where: High Bishop, prt_church (16,41).	장소: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	필요한 것: Priest 전직 퀘스트.
+Where: History Professor, yuno_in03 (62,176).	장소: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	필요한 것: Sage 전직 퀘스트.
+Given during the exam by the history professor.	시험 중에 역사 교수가 줍니다.
+Where: Biology Professor, yuno_in03 (32,102).	장소: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	시험 중에 생물학 교수가 줍니다.
+Where: Physics Professor, yuno_in03 (244,31).	장소: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	시험 중에 물리학 교수가 줍니다.
+Where: Bijou, job_duncer (95,93).	장소: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	필요한 것: Dancer 전직 퀘스트.
+Where: Calla, ein_in01 (31,138).	장소: Calla, ein_in01 (31,138).
+You need: Flower.	필요한 것: Flower.
+^0000FFGuns (1/2)^000000	^0000FF총 (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FF총 (2/2)^000000
+Where: Lab Director, que_ng (149,178).	장소: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	필요한 것: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	장소: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	필요한 것: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	필요한 것: 가방 속 Butcher.
+Gunslinger, level 68+.	Gunslinger, 레벨 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Butcher를 보여 주세요. NPC가 망가뜨리고 대신 Crimson Bolt를 줍니다.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Butcher를 되찾으려면 같은 종류의 탄 30개를 Lab Director에게 가져가고 (que_ng 149,178), 그다음 Harrison에게 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal과 그 Crimson Bolt를 가져가세요.
+Where: Vanessa, que_ng (185,180).	장소: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	필요한 것: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	필요한 것: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	필요한 것: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Gunslinger, level 55+.	Gunslinger, 레벨 55+.
+Ask about the Drifter, bring everything and come once more.	Drifter에 대해 묻고, 모두 가져온 뒤, 한 번 더 찾아오세요.
+Where: Garrison, que_ng (182,85).	장소: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	필요한 것: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	필요한 것: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	필요한 것: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	장소: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	필요한 것: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFshuriken과 기타^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	필요한 것: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	장소: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	필요한 것: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	필요한 것: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	필요한 것: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	필요한 것: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	장소: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	필요한 것: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	필요한 것: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	필요한 것: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	필요한 것: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FF방어구와 기타^000000
+Body armor	몸통 방어구
+Shields	방패
+Garments	망토
+Footwear	신발
+Accessories	장신구
+^0000FFBody armor^000000	^0000FF몸통 방어구^000000
+Where: Master Tailor, mora (105,176).	장소: 재봉 장인 (Master Tailor), mora (105,176).
+You need: Mora Coin.	필요한 것: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	장소: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	필요한 것: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Mage 훈련의 다음 부분: Thief 길드의 심부름 (Morroc 피라미드의 Eirhan).
+You also get 3,000 zeny.	3,000 zeny도 받습니다.
+You need: Special Ninja Suit [1], 10 Dark Piece.	필요한 것: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	장소: 튜토리얼 교관 (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	필요한 것: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	필요한 것: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Eden 본부의 첫 수업. "어디서 시작하나요?", "Eden 그룹"을 보세요.
+^0000FFShields^000000	^0000FF방패^000000
+Where: Boshuu, que_ng (28,50).	장소: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	필요한 것: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	필요한 것: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	장소: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	필요한 것: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	장소: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	필요한 것: 슬롯 없는 Improved Arm Guard, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Ninja용. 확률은 3/5이고, 실패하면 재료를 잃습니다.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	그의 형제 Basshu (que_ng 28,45)가 슬롯 없는 방패를 만듭니다: Arm Guard, Mirror Shield, 20,000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	필요한 것: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FF망토^000000
+Where: Fallen Angel, mal_in01 (15,16).	장소: 타락한 천사 (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	필요한 것: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	장소: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	필요한 것: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	장소: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	필요한 것: 원하는 만큼의 Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	장소: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	필요한 것: 930 zeny.
+Where: Strife, prontera (216,70).	장소: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	아직 Novice일 때 이 NPC와 대화하고 강해지고 싶다고 말하세요.
+Take a profession and return.	직업을 얻고 돌아오세요.
+The first lesson of the Swordman training: learn Bash 10 and return.	Swordman 훈련의 첫 수업: Bash 10을 배우고 돌아오세요.
+^0000FFFootwear^000000	^0000FF신발^000000
+Where: The Blacksmith, moscovia (178,127).	장소: 대장장이 (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	필요한 것: 25 Steel.
+Where: Chief, gon_in (17,93).	장소: 촌장 (Chief), gon_in (17,93).
+You need: Haedonggum [1].	필요한 것: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	장소: Hugin의 집사 (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	필요한 것: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FF장신구 (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FF장신구 (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FF장신구 (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	장소: 장관 Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	필요한 것: 3 Proof Of Sapha's Honor, Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone 각 10개.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), 고양이 BK (dic_fild01 231,174), 균열, 다시 Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	3 Proof를 모아 Adventurer Clerk에게 주고 (dic_in01 42,264) 장관에게 올라가세요.
+Do the task of his assistant (dic_in01 294,276) and return.	그의 조수가 주는 과제를 하고 (dic_in01 294,276) 돌아오세요.
+Where: Frede, dic_in01 (165,104).	장소: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	필요한 것: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, Ring of the Ancient Wise King이 필요합니다.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	거리에서 Frede를 돕고 (dicastes01 117,262), 동굴에 있는 친구들을 찾아가세요: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Bouy에게서 bradium을 받아 (dic_in01 349,129) 친구들에게 전하고 돌아오세요.
+Where: Chief Balrog, morocc (159,113).	장소: Chief Balrog, morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	필요한 것: 30 Live Coal, 그다음 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Continental Official에게서 시작하세요 (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	재료를 사령관에게 주고 그의 서류를 경비병에게 보여 주세요 (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	moc_fild21에서 (178,239) 악의 소대를 물리치고 균열에서 Piece of Morocc Skin을 얻으세요.
+Return and choose one reward of three. This one: HP +50 and attack speed.	돌아와서 세 보상 중 하나를 고르세요. 이것은: HP +50과 공격 속도.
+Return and choose one reward of three. This one: CRI +5.	돌아와서 세 보상 중 하나를 고르세요. 이것은: CRI +5.
+Where: Fisherman, ayothaya (253,99).	장소: 어부 (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	필요한 것: 시도마다 1 Monster Food, 50 zeny.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Powerful-Looking Woman에게서 시작하고 (ayothaya 233,105) 낚시하러 가세요.
+The catch is random.	무엇이 낚일지는 무작위입니다.
+When you catch an Engagement Ring, the fishing is over.	Engagement Ring을 낚으면 낚시는 끝납니다.
+Where: Hiel, ecl_in04 (109,215).	장소: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	필요한 것: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	장소: 숨겨진 장소, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	필요한 것: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	장소: 참모장 (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	필요한 것: Eclage 주민 돕기.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	여행자들 (ecl_in01 32,52)과 경비병 (ecl_in01 82,70)에게 말을 건 뒤, Chief of Staff와 Mayor Kardui (ecl_in03 41,90)에게 가세요.
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	심부름 하나를 하세요: Roy (ecl_fild01 205,86), Leo (eclage 112,40) 또는 경비병 (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	시장에게 돌아가고, 그다음 Chief of Staff에게 가세요.
+Where: Cat Gamers Director, mal_in01 (31,210).	장소: Cat Gamers 책임자 (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	책임자, 이상한 고양이 (malangdo 127,111), 선수들과 대화하세요: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	훈련 상대가 되기로 하고 한 시간 뒤에 돌아오세요.
+Where: Aged Stranger, mosk_fild01 (86,104).	장소: 나이 든 낯선 사람 (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	필요한 것: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, 그다음 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	고래 섬 퀘스트.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), 그의 배로 항해.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	섬에서 낯선 사람과 대화하고, 한 번 더 항해하고, 재료를 가져온 뒤, 끝낼 때까지 계속 찾아가세요.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	필요한 것: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	장소: 큐브 속 상자, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	방을 뒤지세요 (lhz_cube): 서류, 그림, 상자, 통, 발전기, 탁자, 침대, 트로피, 장, 플라스크.
+You will find three shapes.	도형 세 개를 찾게 됩니다.
+At the box type Oval, Cube and Polygon, each into its own hole.	상자에서 Oval, Cube, Polygon을 입력해 각각 맞는 구멍에 넣으세요.
+Where: Adventurer Clerk, dic_in01 (42,264).	장소: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	필요한 것: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	먼저 야영지의 원정대 퀘스트를 끝내세요 (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114)가 Sapha의 사절에게 보내 줍니다.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Vyhannus와 대화한 뒤 Captain Avalanche와 대화하세요 (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	El Dicastes로 가서 관리에게 등록하세요.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	장소: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	필요한 것: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	장소: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	필요한 것: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	필요한 것: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	장소: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	필요한 것: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	먼저 원정대에 들어가세요 (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	언어학자 (mid_campin 168,82), 마법사 (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	보석은 들판에 있습니다: 붉은 것은 spl_fild02 (27,218), 푸른 것은 man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	보석을 마법사에게 가져가고, 언어학자와 기계공에게 돌아가세요.
+The mage again: you need an Unidentified Mineral.	다시 마법사: Unidentified Mineral이 필요합니다.
+Give the stone to the mechanic and come in an hour.	돌을 기계공에게 주고 한 시간 뒤에 오세요.
+Return and choose one reward of three. This one: SP +50 and faster casting.	돌아와서 세 보상 중 하나를 고르세요. 이것은: SP +50과 더 빠른 시전.
+Where: Bishop, prt_church (100,128).	장소: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	필요한 것: 신랑: Tuxedo, 1,300,000 zeny, Diamond Ring; 신부: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	결혼식: 레벨 45+.
+Both sign up, make a group of two and come to the bishop.	두 사람 모두 신청하고, 둘이 파티를 맺어 주교에게 가세요.
+^0000FFOur features^000000	^0000FF우리만의 특징^000000
+Elemental mark	속성 표식
+Onslaught	맹공
+Auto-trade	자동 판매
+Mercenaries	용병
+Refining	제련
+Enchanting	인챈트
+Renting	아이템 대여
+Web bank and web market	웹 은행과 웹 시장
+Storages by command	명령어로 여는 창고
+^0000FFElemental mark^000000	^0000FF속성 표식^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	틀린 속성으로 몬스터를 때리면, 약점을 노린 다음 공격이 두 배로 강해집니다!
+How the mark works	표식의 원리
+Rules of the mark	표식의 규칙
+^0000FFHow the mark works^000000	^0000FF표식의 원리^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	몬스터에게 약한 속성(100% 미만)으로 맞히면 ! 표식이 생깁니다.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	다음 공격이 표식을 없앱니다. 그 속성이 몬스터에게 강하면(100% 초과) 데미지가 두 배가 됩니다: 150%는 300%, 200%는 400%.
+Your companion can make the hit too.	동료가 맞혀도 됩니다.
+Example: hit a water monster with fire, then with wind.	예: 물 속성 몬스터를 불로 때린 뒤 바람으로 때리세요.
+^0000FFRules of the mark^000000	^0000FF표식의 규칙^000000
+The mark lasts until the next hit.	표식은 다음에 맞을 때까지 남습니다.
+A miss does not remove it.	빗나간 공격은 표식을 없애지 않습니다.
+Works with magic too.	마법에도 통합니다.
+Only against monsters, not on players and not in castles.	몬스터에게만 통하며, 플레이어와 성 안에서는 안 됩니다.
+^0000FFOnslaught^000000	^0000FF맹공^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	무기로 같은 몬스터를 계속 때리면 한 방 한 방이 더 강해집니다!
+How the onslaught works	맹공의 원리
+When the streak is reset	연속이 끊기는 때
+^0000FFHow the onslaught works^000000	^0000FF맹공의 원리^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	맞힐 때마다 공격력이 15% 늘어납니다: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	한도는 200%이며, 연속 8번째 공격에서 도달합니다.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	무기 공격 스킬은 모은 힘을 쓰고, 연속은 처음부터 다시 시작됩니다. 그러니 일반 공격으로 기세를 올리고 강한 스킬로 마무리하세요!
+A miss takes away one step.	빗나가면 한 단계 내려갑니다.
+^0000FFWhen the streak is reset^000000	^0000FF연속이 끊기는 때^000000
+You hit another monster.	다른 몬스터를 때렸을 때.
+You used an attack skill with a weapon.	무기 공격 스킬을 썼을 때.
+You changed the weapon or the arrows.	무기나 화살을 바꿨을 때.
+You died, teleported or left for another map.	죽거나, 텔레포트하거나, 다른 맵으로 갔을 때.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	마법은 연속을 쓰지 않습니다. 몬스터에게만 통하며 속성 표식과 함께 적용됩니다.
+^0000FFAuto-trade^000000	^0000FF자동 판매^000000
+Your shop trades while you sleep!	잠자는 동안에도 상점이 장사합니다!
+How to turn it on	켜는 방법
+What you should know	알아 두면 좋은 것
+^0000FFHow to turn it on^000000	^0000FF켜는 방법^000000
+You need a Merchant, a cart and the Vending skill.	Merchant, 수레와 스킬 Vending이 필요합니다.
+Open the shop as usual.	평소처럼 상점을 여세요.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	채팅에 @autotrade 또는 @at을 입력하세요. 게임은 닫히고 캐릭터는 남아서 장사합니다.
+^0000FFWhat you should know^000000	^0000FF알아 두면 좋은 것^000000
+Only this character trades. You can play any other character of the same account at the same time.	이 캐릭터만 장사합니다. 같은 계정의 다른 캐릭터로 동시에 플레이할 수 있습니다.
+The shop stands until everything is sold or until you log in with this character.	상점은 모두 팔리거나 이 캐릭터로 접속할 때까지 열려 있습니다.
+A server restart does no harm to the shop.	서버가 재시작되어도 상점은 무사합니다.
+You get the zeny at once.	zeny는 바로 들어옵니다.
+The play time limit is not spent.	플레이 시간 제한은 줄지 않습니다.
+^0000FFMercenaries^000000	^0000FF용병^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	전사를 30분 동안 고용하면 곁에서 싸워 줍니다!
+Where to hire	고용하는 곳
+Ranks and prices	등급과 가격
+Loyalty	충성도
+^0000FFWhere to hire^000000	^0000FF고용하는 곳^000000
+Spearmen: Prontera (41,337).	창병: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	궁수: Payon 근처 궁수 마을 (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	검사: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	각각의 옆에 용병용 포션 상인이 있습니다.
+^0000FFRanks and prices^000000	^0000FF등급과 가격^000000
+Rank 1: from level 15, 7,000 zeny.	등급 1: 레벨 15부터, 7,000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	등급 2: 25부터, 14,000. 등급 3: 35부터, 21,000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	등급 4: 45부터, 28,000. 등급 5: 55부터, 35,000. 등급 6: 65부터, 42,000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	등급 7: 75부터, 49,000과 충성도 50. 등급 8: 85부터, 56,000과 충성도 100.
+Rank 9: from 90, 63,000 and loyalty 300.	등급 9: 90부터, 63,000과 충성도 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	등급 10: 95부터, zeny는 없지만 충성도 400을 씁니다 (500이 있어야 함).
+^0000FFLoyalty^000000	^0000FF충성도^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	용병이 자기 레벨 이상의 몬스터를 잡으면 오릅니다: 66마리에 1점.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	약한 몬스터(10레벨 이상 낮음)는 세지 않고, 강한 몬스터는 여러 마리로 셉니다.
+If the mercenary dies: minus 1 point.	용병이 죽으면 1점 감소.
+Each guild has its own score. See it with the @merc command.	길드마다 따로 셉니다. 명령어 @merc로 보세요.
+^0000FFRefining^000000	^0000FF제련^000000
+Weapons and armor can be refined up to +20.	무기와 방어구는 +20까지 제련할 수 있습니다.
+What you need to refine	제련에 필요한 것
+The safe limit	안전 한도
+HD protection	HD 보호
+^0000FFWhat you need to refine^000000	^0000FF제련에 필요한 것^000000
+Weapon: Oridecon, from +11 Bradium too.	무기: Oridecon, +11부터 Bradium도.
+Armor: Elunium, from +11 Carnium too.	방어구: Elunium, +11부터 Carnium도.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	대장장이 요금: 무기 레벨 1은 50 zeny, 레벨 2는 200, 레벨 3은 5,000, 레벨 4는 20,000, 방어구는 2,000.
+^0000FFThe safe limit^000000	^0000FF안전 한도^000000
+Armor and level 4 weapons: up to +4.	방어구와 레벨 4 무기: +4까지.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	레벨 3 무기: +5까지, 레벨 2: +6까지, 레벨 1: +7까지.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	그 뒤로는 확률이 60%에서 10%까지 떨어집니다 (레벨 1-3 무기는 20%까지).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX와 LUK이 확률을 높입니다. 대장장이는 시도하기 전에 항상 보여 줍니다.
+^0000FFHD protection^000000	^0000FFHD 보호^000000
+A normal refine breaks the item if it fails.	일반 제련은 실패하면 아이템이 부서집니다.
+With HD materials the item does not break, it loses 3 levels.	HD 재료를 쓰면 부서지지 않고 3단계 내려갑니다.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	무기: HD Oridecon과 HD Bradium. 방어구: HD Elunium과 HD Carnium.
+^0000FFEnchanting^000000	^0000FF인챈트^000000
+An enchantment adds random bonuses to an item. The item never breaks!	인챈트는 아이템에 무작위 보너스를 줍니다. 아이템은 절대 부서지지 않습니다!
+How enchanting works	인챈트의 원리
+The Enchanter, prices	인챈터와 가격
+Examples of bonuses	보너스 예시
+The master's apprentice	장인의 제자
+What cannot be enchanted	인챈트할 수 없는 것
+^0000FFHow enchanting works^000000	^0000FF인챈트의 원리^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	아이템에는 칸이 4개 있습니다. 카드 슬롯이 차지하지 않은 칸은 숨겨져 있고, 인챈트는 그곳에 들어갑니다. 슬롯 1개인 아이템은 보너스 3개, 슬롯 4개인 아이템은 없습니다.
+The cells are filled in order, the far ones give a stronger bonus.	칸은 차례대로 채워지며, 가장 먼 칸이 더 강한 보너스를 줍니다.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	보너스는 무작위입니다. 마음에 안 들면 같은 가격에 바꾸세요. 교체는 항상 성공합니다.
+^0000FFThe Enchanter, prices^000000	^0000FF인챈터와 가격^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter는 Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch, Lighthalzen의 대장장이 옆에 있습니다.
+1st cell: 100,000 zeny, always works.	1번째 칸: 100,000 zeny, 항상 성공.
+2nd: 300,000 zeny, chance 70%.	2번째: 300,000 zeny, 확률 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	3번째와 4번째: 각 500,000 zeny, 확률 40%.
+If it fails, you lose only the zeny.	실패해도 zeny만 잃습니다.
+^0000FFExamples of bonuses^000000	^0000FF보너스 예시^000000
+Weapon: strength, attack, damage by race, attack speed.	무기: 힘, 공격력, 종족 상대 데미지, 공격 속도.
+Shield and armor: health, protection from an element or a race.	방패와 갑옷: 체력, 속성이나 종족에 대한 보호.
+Shoes: running speed.	신발: 이동 속도.
+^0000FFThe master's apprentice^000000	^0000FF장인의 제자^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Prontera의 Apprentice Craftsman은 400,000 zeny에 방어구에 +1에서 +3까지 무작위 스탯을 붙여 줍니다.
+^0000FFWhat cannot be enchanted^000000	^0000FF인챈트할 수 없는 것^000000
+Forged and named items.	제작한 아이템과 이름이 새겨진 아이템.
+Rented items.	빌린 아이템.
+Items that only MVPs drop.	MVP만 떨어뜨리는 아이템.
+^0000FFRenting^000000	^0000FF아이템 대여^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	좋은 아이템을 살 돈이 없나요? 빌리세요! 필요 없는 것은 빌려주고 돈을 버세요.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker는 Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen, Juno의 Kafra 옆에 있습니다. 아이템 목록은 어디서나 같습니다.
+Rent an item	아이템 빌리기
+Let out your item	내 아이템 빌려주기
+What you cannot do with a rented item	빌린 아이템으로 할 수 없는 것
+^0000FFRent an item^000000	^0000FF아이템 빌리기^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	아이템과 날짜 수를 고르세요. 보증금과 첫날 요금은 바로 냅니다.
+After that each day is paid by itself, even when you are not in the game.	그 뒤로는 게임에 없어도 매일 저절로 지불됩니다.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	zeny나 기간이 끝나면 아이템은 주인에게, 보증금은 자신에게 돌아옵니다.
+You can extend with the @rentextend command. Up to 10 items at a time.	명령어 @rentextend로 연장할 수 있습니다. 한 번에 최대 10개.
+^0000FFLet out your item^000000	^0000FF내 아이템 빌려주기^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	하루 가격, 보증금(5,000 zeny부터), 1일에서 90일까지의 기간을 정하세요.
+Refine and cards are kept. You can put up up to 50 items.	제련과 카드는 그대로 남습니다. 아이템을 최대 50개까지 내놓을 수 있습니다.
+Take your income from the Broker, he keeps 2%.	수입은 Broker에게서 받으세요. 2%를 가져갑니다.
+^0000FFWhat you cannot do with a rented item^000000	^0000FF빌린 아이템으로 할 수 없는 것^000000
+Put it into the storage or the cart, sell, trade or drop it.	창고나 수레에 넣기, 팔기, 교환하기, 버리기.
+Put a card into it.	카드 꽂기.
+Wear it in a castle during the War of Emperium.	War of Emperium 중에 성에서 착용하기.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	부서지면 수리비 5,000 zeny가 보증금에서 빠집니다.
+^0000FFWeb bank and web market^000000	^0000FF웹 은행과 웹 시장^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	웹 은행은 우리 사이트 uaro.kiev.ua에서 항상 열려 있습니다. zeny를 보관하고 자신의 캐릭터끼리 보낼 수 있습니다. 웹 창고도 그곳에 있습니다.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	웹 시장은 우리 사이트 uaro.kiev.ua에서 항상 열려 있습니다. 게임의 제한 없이 거래할 수 있습니다.
+^0000FFStorages by command^000000	^0000FF명령어로 여는 창고^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	@storage를 입력하면 깊은 동굴 속에서도 어디서나 창고가 열립니다. 매번 40 zeny이며 Kafra와 같습니다.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	명령어를 단축키에 두면 편합니다. Alt+M을 누르고, 아무 줄에나 @storage를 적은 뒤, Alt와 숫자로 창고를 여세요.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage는 같은 방법으로 어디서나 길드 창고를 엽니다. 매번 80 zeny입니다.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	길드에 속해 있고 창고를 쓸 권한이 있어야 합니다. 이 명령어도 Alt+M에 둘 수 있습니다.
+I will tell you everything about our world, so that you never get lost!	우리 세계의 모든 것을 알려 드릴게요. 절대 길을 잃지 않을 거예요!
+Main facts about the server	서버의 핵심
+Where do I start?	어디서 시작하나요?
+Traveler's guide	여행 안내
+Adventurer's guide	모험 안내
+Special quests	특별한 퀘스트
+Quests with rewards	보상이 있는 퀘스트
+Our features	우리만의 특징

@@ -124730,3 +124730,1477 @@ Please, enter a player name (usage: #feelreset <charname>).	कृपया ख�
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	नाम: %s | BLvl: %d | जॉब: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ '%s' के आइटम की सूची ------
 ------ Storage items list of '%s' ------	------ '%s' के स्टोरेज आइटम की सूची ------
+[Guide of UaRO]	[UaRO गाइड]
+^0000FFMain facts about the server^000000	^0000FFसर्वर की मुख्य बातें^000000
+What is forbidden?	क्या मना है?
+What is allowed?	क्या करने की अनुमति है?
+Play time limit	खेलने के समय की सीमा
+Chat help	चैट में मदद
+Go back	वापस जाएँ
+^0000FFWhat is forbidden?^000000	^0000FFक्या मना है?^000000
+Remember what can get you muted, kicked or even banned.	याद रखो कि किन बातों पर चैट बंद, किक या बैन तक हो सकता है।
+Insults	अपमान
+Segregation and trolling	उत्पीड़न और ट्रोलिंग
+Duping and bugs	आइटम डुप्लिकेट करना और बग
+^0000FFInsults^000000	^0000FFअपमान^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	दूसरे खिलाड़ियों का अपमान करना सख़्त मना है! गालियाँ भी पसंद नहीं की जातीं: न चैट में, न उपाधि या नाम में, न तुम्हारे लिखे किसी और पाठ में।
+^0000FFSegregation and trolling^000000	^0000FFउत्पीड़न और ट्रोलिंग^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	उत्पीड़न, भेदभाव और ट्रोलिंग हर रूप, विषय और स्थिति में मना है।
+^0000FFDuping and bugs^000000	^0000FFआइटम डुप्लिकेट करना और बग^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	आइटम डुप्लिकेट करना और बग का फ़ायदा उठाना मना है। अगर तुम्हें सर्वर के किसी बग का पता है, तो तीन में से किसी एक तरीके से टीम को बताओ:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Discord का Bugs चैनल: उस पर हमारे एडमिन और GM Sergio, VitalyMN और Plague नज़र रखते हैं।
+Our forum: uaro.kiev.ua/forum/	हमारा फ़ोरम: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFक्या करने की अनुमति है?^000000
+If you know what is forbidden on the server, everything else is allowed.	अगर तुम जानते हो कि सर्वर पर क्या मना है, तो बाकी सब की अनुमति है।
+Bots	बॉट
+^0000FFBots^000000	^0000FFबॉट^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	हमारे सर्वर पर बॉट की अनुमति है। BornRok में ही Bot बटन इस्तेमाल करो या GitHub से uOK210 डाउनलोड करो। लिंक हमारी साइटों uaro.kiev.ua और bornrok.com पर हैं।
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	पर एक बड़ी विनती है। ध्यान रखो कि तुम्हारे बॉट सर्वर पर शिष्टता से पेश आएँ, वरना उन्हें सज़ा मिलेगी।
+^0000FFPlay time limit^000000	^0000FFखेलने के समय की सीमा^000000
+How it is counted	गिनती कैसे होती है
+Commands of the time limit	सीमा के कमांड
+^0000FFHow it is counted^000000	^0000FFगिनती कैसे होती है^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	हर कैरेक्टर दिन में 8 घंटे खेल सकता है। गिनती सर्वर समय की आधी रात को फिर शुरू होती है।
+Every character has its own counter: when one runs out of time, play another one.	हर कैरेक्टर का समय अलग है। एक का समय ख़त्म हो तो दूसरे से खेलो।
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	समय ख़त्म होने पर गेम कैरेक्टर को डिसकनेक्ट कर देता है। बार-बार लॉग इन मत करो: 10 डिसकनेक्ट के बाद अकाउंट 1 घंटे के लिए बंद हो जाता है।
+A shop in auto-trade mode does not use up the time.	auto-trade वाली दुकान समय खर्च नहीं करती।
+^0000FFCommands of the time limit^000000	^0000FFसीमा के कमांड^000000
+@playtime: how much you played today and how much is left.	@playtime: आज कितना खेला और कितना बाकी है।
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: zeny देकर 60 मिनट वापस लो। एक मिनट की कीमत देखने के लिए कमांड बिना संख्या के लिखो।
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: हर मिनट का भुगतान तुरंत zeny से होता है और वह सीमा में नहीं गिना जाता। zeny ख़त्म होने पर यह अपने आप बंद हो जाता है।
+@autopay off: turn it off.	@autopay off: इसे बंद करता है।
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot मॉन्स्टर का सामान ख़ुद तुम्हारे बैग में डालता है। यह सशुल्क सेवा है: जब तक चालू है, हर मिनट zeny कटते हैं।
+@autoloot on: turn it on, it picks up everything.	@autoloot on: चालू करो, सब कुछ उठाता है।
+@autoloot off: turn it off.	@autoloot off: इसे बंद करता है।
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: सिर्फ़ 5% या उससे कम ड्रॉप संभावना वाले दुर्लभ आइटम।
+@autoloot with nothing after it: is it on and how much a minute costs.	सिर्फ़ @autoloot: चालू है या नहीं और एक मिनट की कीमत।
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	zeny ख़त्म होने पर autoloot बंद हो जाता है। बैग के वज़न पर नज़र रखो!
+^0000FFChat help^000000	^0000FFचैट में मदद^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	हमारे सभी कमांड अपनी भाषा में विवरण के साथ देखने के लिए चैट में @h3 लिखो। सबसे काम के:
+Monsters and items	मॉन्स्टर और आइटम
+My character	मेरा कैरेक्टर
+Household	रोज़मर्रा
+^0000FFMonsters and items^000000	^0000FFमॉन्स्टर और आइटम^000000
+@whereis name: where a monster lives and what it drops.	@whereis नाम: मॉन्स्टर कहाँ रहता है और क्या गिराता है।
+@mobinfo name: everything about a monster.	@mobinfo नाम: मॉन्स्टर के बारे में सब कुछ।
+@iteminfo item: everything about an item.	@iteminfo आइटम: आइटम के बारे में सब कुछ।
+@whodrops item: who drops it.	@whodrops आइटम: कौन गिराता है।
+@market item: who sells it and for how much.	@market आइटम: कौन बेचता है और कितने में।
+^0000FFMy character^000000	^0000FFमेरा कैरेक्टर^000000
+@quests: the quest journal.	@quests: क्वेस्ट की डायरी।
+@status: active effects and skill cooldowns.	@status: चालू प्रभाव और स्किल का कूलडाउन।
+@achievements and @title: achievements and titles.	@achievements और @title: उपलब्धियाँ और उपाधियाँ।
+@merc: your mercenary.	@merc: तुम्हारा भाड़े का सैनिक।
+@showexp: show the experience you gain.	@showexp: मिलने वाले अनुभव अंक दिखाता है।
+@cooking: cooking.	@cooking: खाना बनाना।
+^0000FFHousehold^000000	^0000FFरोज़मर्रा^000000
+@storage and @gstorage: the storages.	@storage और @gstorage: भंडार।
+@autotrade: your shop works without you.	@autotrade: तुम्हारी दुकान तुम्हारे बिना चलती है।
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: ऊपर वाला विषय देखो।
+^0000FFWhere do I start?^000000	^0000FFकहाँ से शुरू करें?^000000
+Novice school	नौसिखियों का स्कूल
+The Eden Group	Eden समूह
+Choosing a profession	पेशा चुनना
+^0000FFNovice school^000000	^0000FFनौसिखियों का स्कूल^000000
+The way there	वहाँ कैसे पहुँचें
+What to do, step by step	क्या करना है, कदम दर कदम
+What you will get	तुम्हें क्या मिलेगा
+^0000FFThe way there^000000	^0000FFवहाँ कैसे पहुँचें^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	नया कैरेक्टर शुरुआती जगह पर आता है। तुम्हें कहीं जाना नहीं है: Shion पास ही खड़ा है (new_zone01 53,114)।
+Talk to Shion and go over the bridge to the right, to the castle.	Shion से बात करो और दाईं ओर के पुल से किले की तरफ़ जाओ।
+Talk to the guard at the castle (144,116), and he will let you into the school.	किले के पास पहरेदार से बात करो (144,116) और वह तुम्हें स्कूल में जाने देगा।
+^0000FFWhat to do, step by step^000000	^0000FFक्या करना है, कदम दर कदम^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): पंजीकरण, 50 zeny।
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): गेम की विंडो।
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): स्किल First Aid।
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): आइटम और उपकरण।
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): भंडार और टेलीपोर्ट।
+Then the training fields (new_zone03): your first monsters.	फिर प्रशिक्षण मैदान (new_zone03): तुम्हारे पहले मॉन्स्टर।
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): पेशों के बारे में बातचीत।
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): स्वभाव का टेस्ट या तुम्हारी अपनी पसंद। वहाँ से तुम्हें सीधे भविष्य के पेशे के गिल्ड में भेजा जाएगा।
+^0000FFWhat you will get^000000	^0000FFतुम्हें क्या मिलेगा^000000
+Novice potions, wings, magnifiers and some zeny.	नौसिखियों की पोशन, पंख, आवर्धक लेंस और थोड़े zeny।
+Novice clothes: a suit, a hood, slippers, a shield.	नौसिखियों के कपड़े: पोशाक, हुड, चप्पल, ढाल।
+A weapon for the profession you choose.	चुने हुए पेशे का हथियार।
+Free Kafra tickets: storage and teleport.	मुफ़्त Kafra कूपन: भंडार और टेलीपोर्ट।
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit और पाठों के लिए अनुभव अंक।
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	पढ़ने का मन नहीं? Final Instructor बिना परीक्षा के जाने देगा, पर उपहार कम मिलेंगे।
+^0000FFThe Eden Group^000000	^0000FFEden समूह^000000
+What is there	वहाँ क्या है
+Courses, levels 12-59	कोर्स, लेवल 12-59
+Courses, levels 60-99	कोर्स, लेवल 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Eden Teleport Officer को ढूँढो, वह लगभग हर शहर में है: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189)।
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	मुख्यालय में Secretary Lime Evenor (27,35) के पास जाओ और Join the Eden Group चुनो।
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	तुम्हें Eden Group Mark मिलेगा। इसे हमेशा पास रखो: इसके बिना कोई तुमसे बात नहीं करेगा। 2000 ख़ाली वज़न चाहिए।
+^0000FFWhat is there^000000	^0000FFवहाँ क्या है^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): पहले पाठ, अनुभव अंक और Tutorial Armor।
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	शिकार के काम वाले बोर्ड: लेवल 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 और 91-99। एक साथ कई काम ले सकते हो।
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): बफ़।
+Clearchus (53,30): mercenaries.	Clearchus (53,30): भाड़े के सैनिक।
+Aperture (14,32): portals.	Aperture (14,32): पोर्टल।
+^0000FFCourses, levels 12-59^000000	^0000FFकोर्स, लेवल 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) तुम्हारे लेवल के हिसाब से काम देता है:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: Morroc के पास रेगिस्तान। 20-25: Prontera के नाले। इनाम: टोपी, लबादा, Boots I, Uniform I।
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: Payon की गुफा। 33-39: Ant Hell। इनाम: Boots II, Uniform II और हथियार I।
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: ऑर्क गाँव। 50-59: ऑर्क गुफा, 59 से ऊपर: पानी के नीचे का शहर। इनाम: Boots III, Uniform III और हथियार II।
+Administrator Michael (112,96) gives the reward.	इनाम Administrator Michael (112,96) देता है।
+^0000FFCourses, levels 60-99^000000	^0000FFकोर्स, लेवल 60-99^000000
+Instructor Ur (23,35) teaches you further:	आगे Instructor Ur (23,35) सिखाता है:
+60-69: Comodo. 70-79: Glast Heim. 80-89: Einbroch. 90-99: Ice Cave.	60-69: Comodo। 70-79: Glast Heim। 80-89: Einbroch। 90-99: Ice Cave।
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Blacksmith Thorn (111,83) के इनाम: Hat II, Manteau II, Boots IV, Uniform IV और लेवल 70 से हथियार III। साथ में ढेर सारे अनुभव अंक।
+^0000FFChoosing a profession^000000	^0000FFपेशा चुनना^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	पेशा तब मिलता है जब तुम Basic Skill 9 वाले Novice हो। दिल की सुनकर चुनो: Prontera की Reset Girl (150,193) स्किल और स्टैट रीसेट कर सकती है।
+Usual professions	साधारण पेशे
+Special professions	विशेष पेशे
+^0000FFUsual professions^000000	^0000FFसाधारण पेशे^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	नज़दीकी लड़ाका जिसके पास सबसे ज़्यादा स्वास्थ्य है। भारी कवच पहनता है और ग़लतियाँ झेल लेता है: पहले कैरेक्टर के लिए अच्छा। कमज़ोरियाँ: कम SP और दूर से हमला नहीं।
+Where do I get the quest?	क्वेस्ट कहाँ?
+Which skills?	कौन-सी स्किल?
+Which equipment?	कौन-सा उपकरण?
+Next profession?	अगला पेशा?
+^0000FFWhere do I get the quest?^000000	^0000FFक्वेस्ट कहाँ?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	कहाँ: Izlude, Swordman का गिल्ड, Swordman (izlude_in 74,172)।
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	शर्तें: जॉब लेवल 10 का Novice, Basic Skill 9 के साथ।
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	क्या करना है: पंजीकरण करो और 10 मिनट में तीन हॉल की बाधा दौड़ पार करो। गड्ढे में गिरो तो ऊपर चढ़ो और वह हॉल फिर से शुरू करो।
+^0000FFWhich skills?^000000	^0000FFकौन-सी स्किल?^000000
+Bash: a strong hit, your main damage.	Bash: ज़ोरदार वार, तुम्हारी मुख्य क्षति।
+Magnum Break: a fire hit around you.	Magnum Break: तुम्हारे चारों ओर आग का वार।
+Provoke: makes a monster angry and lowers its defense.	Provoke: मॉन्स्टर को ग़ुस्सा दिलाता है और उसकी रक्षा घटाता है।
+Endure: hits do not stop your steps.	Endure: वार पड़ने पर भी तुम्हारे कदम नहीं रुकते।
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: स्वास्थ्य तेज़ी से लौटता है।
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery और Two-Handed Sword Mastery: तलवारों से ज़्यादा क्षति।
+^0000FFWhich equipment?^000000	^0000FFकौन-सा उपकरण?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	एक हाथ की तलवारें: Blade [3], फिर लेवल 14 से Scimitar [2] और Ring Pommel Saber [2], लेवल 27 से Haedonggum [1] और Tsurugi [1]।
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	दो हाथ की तलवारें: लेवल 4 से Katana [3], लेवल 18 से Bastard Sword [2], लेवल 33 से Two-Handed Sword [1]।
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	कवच: Padded Armor, Chain Mail, लेवल 40 से Full Plate; Shield, Helm, Boots, Manteau।
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: लेवल 26 से हथियार I, 40 से II, 70 से III (Eden कोर्स के इनाम)।
+^0000FFNext profession?^000000	^0000FFअगला पेशा?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	असली मज़ा दूसरे पेशे से शुरू होता है। जॉब लेवल 40 चाहिए (50 तक बढ़ा सकते हो) और कोई स्किल पॉइंट बाकी न हो। Crusader: रक्षा, ढाल और पवित्र शक्ति। Knight: गति, भाला या दो हाथ की तलवार।
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	पुनर्जन्म
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	पार्टी की ढाल: दूसरों के बदले वार सहता है, इलाज करता है और पवित्र शक्ति से मारता है। अनडेड और राक्षसों के ख़िलाफ़ ख़ास अच्छा। पुनर्जन्म के बाद Paladin बनता है।
+Rebirth, Paladin	पुनर्जन्म, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	कहाँ: Prontera का किला, Senior Crusader (prt_castle 45,169)।
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	आइटम: चार तरह की निशानियाँ, हर एक 10; कौन-सी, यह NPC बताएगा (जैसे Rotten Bandage, Skel-Bone, Orc Claw, Manacles)।
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	परीक्षा 1: किले की कालकोठरी में Man in Anguish (prt_castle 164,32), मॉन्स्टरों से भरे गलियारे को आख़िर तक पार करो।
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	परीक्षा 2: गिरजाघर में Crusader के 10 सवाल (prt_church 95,127)।
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	परीक्षा 3: Patron Knight (prt_castle 35,151) के यहाँ अनडेड से लड़ाई, उसे 1 Holy Water चाहिए।
+Reward: 6 White Potion, or 12 at job level 50.	इनाम: 6 White Potion, या जॉब लेवल 50 पर 12।
+Guard: the shield blocks hits.	Guard: ढाल वार रोकती है।
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross और Grand Cross: पवित्र क्षति; दूसरी पूरे इलाके पर लगती है और तुम्हारा स्वास्थ्य लेती है।
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang और Smite: ढाल से वार।
+Shield Reflect: returns damage.	Shield Reflect: क्षति वापस लौटाता है।
+Sacrifice: takes the damage for an ally.	Sacrifice: साथी के बदले क्षति सहता है।
+Heal, Faith and spear skills.	Heal, Faith और भाले की स्किल।
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	एक हाथ के भाले: Pike [3]; दो हाथ के: लेवल 18 से Partizan [1], लेवल 33 से Halberd [1] और Lance।
+A shield is a must: Shield. Half of your skills need it.	ढाल ज़रूरी है: Shield। तुम्हारी आधी स्किल को इसकी ज़रूरत है।
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; सवारी के लिए Peco Peco।
+^0000FFRebirth, Paladin^000000	^0000FFपुनर्जन्म, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	पुनर्जन्म कैसे लें, यह एक ही जगह लिखा है। देखो "अगला पेशा?", "पुनर्जन्म"।
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: दूर से हमला, खिलाड़ियों के ख़िलाफ़ अच्छा।
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: अपने स्वास्थ्य की कीमत पर वार।
+Battle Chant: random blessings for the group.	Battle Chant: पार्टी के लिए कोई यादृच्छिक आशीर्वाद।
+Shield Chain: five throws of the shield.	Shield Chain: ढाल पाँच बार फेंकता है।
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	नज़दीकी क्षति का उस्ताद: तेज़ दो हाथ की तलवार या Peco Peco पर बैठकर भाला। भीड़ के ख़िलाफ़ अच्छा। पुनर्जन्म के बाद Lord Knight बनता है।
+Rebirth, Lord Knight	पुनर्जन्म, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	कहाँ: Prontera, Knight का गिल्ड, Chivalry Captain (prt_in 88,101)।
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Sir Andrew के लिए आइटम: छह तरह की निशानियाँ, हर एक 5 (जैसे Elder Pixie's Moustache, Orcish Voucher, Moth Dust या Bug Leg, Clam Flesh, Snail's Shell)।
+Then: questions of the knights, a fight with monsters and a test of patience.	फिर: शूरवीरों के सवाल, मॉन्स्टरों से लड़ाई और धैर्य की परीक्षा।
+At job level 50 you do not need the items.	जॉब लेवल 50 पर आइटम नहीं चाहिए।
+Reward: 7 Awakening Potion.	इनाम: 7 Awakening Potion।
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: दो हाथ की तलवार से तेज़ हमले।
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: ज़ोरदार वार जो निशाने को पीछे धकेलता है और पास वालों को भी चोट देता है।
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: भाले की स्किल: मॉन्स्टर जितना बड़ा, उतने ज़्यादा वार।
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: काठी पर बैठे-बैठे भीड़ पर वार।
+Counter Attack: a critical hit in return.	Counter Attack: क्रिटिकल पलटवार।
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding और Cavalier Mastery: सवारी।
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	दो हाथ की तलवारें: लेवल 33 से Two-Handed Sword [1]; गिल्ड में Sir Gray Claymore बेचता है (74,000 zeny और 1 Steel)।
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	भाले: Partizan [1], Trident [2], Halberd [1], Lance।
+^0000FFRebirth, Lord Knight^000000	^0000FFपुनर्जन्म, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: अतिरिक्त क्षति जिसे रक्षा कम नहीं करती।
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: दूर से भाले का शक्तिशाली वार।
+Concentration: more damage and accuracy, less defense.	Concentration: ज़्यादा क्षति और सटीकता, कम रक्षा।
+Parrying: blocks with a two-handed sword.	Parrying: दो हाथ की तलवार से बचाव।
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: तिगुना स्वास्थ्य और तेज़ हमले, पर न इलाज हो सकता है, न स्किल इस्तेमाल हो सकती है।
+^0000FFRebirth^000000	^0000FFपुनर्जन्म^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	पुनर्जन्म एक नया, ज़्यादा ताक़तवर जीवन है: शुरू से ज़्यादा स्टैट पॉइंट, 25% ज़्यादा स्वास्थ्य और SP, और नई स्किल। यहाँ तीसरे पेशे नहीं हैं।
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	शर्तें: दूसरे पेशे में बेस लेवल 99 और जॉब लेवल 50, कोई स्किल पॉइंट बाकी नहीं। बैग और गाड़ी ख़ाली हो, बाज़ और सवारी छोड़ दी गई हो: सब कुछ भंडार में रखो। zeny तुम्हारे पास रहते हैं।
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	कदम 1। Juno, पुस्तकालय: Metheus Sylphe (yuno_in02 88,164)। 1,285,000 zeny दान करो।
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	कदम 2। वहीं पास में Book of Ymir आख़िर तक पढ़ो (yuno_in02 93,207)।
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	कदम 3। Heart of Ymir ढूँढो (yuno_in05 49,43)। वह तुम्हें वल्हाला ले जाएगा।
+Further	आगे
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	कदम 4। वाल्किरी से बात करो (valkyrie 48,86)। तुम लेवल 1 के High Novice बनोगे और Knife व Cotton Shirt पाओगे।
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	कदम 5। Basic Skill 9 सीखो और अपने पहले पेशे के गिल्ड में लौटो: बिना परीक्षा के तुम्हें उसका High रूप मिलेगा।
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	कदम 6। जॉब लेवल 40 पर Book of Ymir फिर पढ़ो (इस बार मुफ़्त) और वल्हाला में अपने गुरु से बात करो। तुम्हें पुनर्जन्म वाला दूसरा पेशा मिलेगा। शाखा वही रहेगी जो पुनर्जन्म से पहले थी, बदल नहीं सकती।
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	इलाज करने वाला और मददगार: इलाज करता है, आशीर्वाद देता है, पोर्टल खोलता है। हर पार्टी में स्वागत है। अकेले बढ़ना धीमा है; अनडेड सबसे आसान दुश्मन हैं।
+Where: the Prontera church, Cleric (prt_church 184,41).	कहाँ: Prontera का गिरजाघर, Cleric (prt_church 184,41)।
+Conditions: job level 10 and Basic Skill 9.	शर्तें: जॉब लेवल 10 और Basic Skill 9।
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	क्या करना है: तीन साधुओं में से किसी एक से मिलो (Cleric बताएगा किससे) और लौटो:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: Prontera के उत्तर-पूर्व में (prt_fild03 365,255)।
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: Morroc के पास (moc_fild07 41,355)।
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: Prontera के उत्तर-पश्चिम का पुल (prt_fild00 208,218)।
+Heal: heals, but hurts undead.	Heal: इलाज करता है, पर अनडेड को चोट पहुँचाता है।
+Blessing: strength, intelligence and dexterity.	Blessing: ताक़त, बुद्धि और निपुणता।
+Increase AGI: faster running and hits.	Increase AGI: तेज़ दौड़ और तेज़ हमला।
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport और Warp Portal: यात्रा; पोर्टल पार्टी को भी ले जाता है।
+Pneuma: protection from ranged attacks.	Pneuma: दूर के वार से बचाव।
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: अवस्थाएँ हटाता है, पार्टी की रक्षा करता है, अनडेड को कमज़ोर करता है।
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	गदाएँ: लेवल 2 से Mace [3], लेवल 14 से Smasher [2] और Chain [2], लेवल 27 से Stunner।
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	इलाज के लिए: Rod [3], लेवल 12 से Staff [2], लेवल 24 से Arc Wand [1]।
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare या Saint's Robe, Biretta, Buckler, Shoes। सब Prontera के गिरजाघर में बिकता है।
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	असली मज़ा दूसरे पेशे से शुरू होता है। जॉब लेवल 40 चाहिए (50 तक बढ़ा सकते हो) और कोई स्किल पॉइंट बाकी न हो। Priest: इलाज और सहारा। Monk: मुक्कों की लड़ाई।
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	पार्टी का सबसे अच्छा सहारा: इलाज करता है, रक्षा करता है, जिलाता है। अनडेड से लड़ भी सकता है।
+Rebirth, High Priest	पुनर्जन्म, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	कहाँ: Prontera का गिरजाघर, High Bishop (prt_church 16,41)।
+Conditions: job level 40.	शर्त: जॉब लेवल 40।
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	परीक्षाएँ: तीन साधुओं की तीर्थयात्रा, अनडेड से लड़ाई, राक्षसों के प्रलोभन (उनकी बात कभी मत मानो!) और Sister Cecilia के सामने शपथ।
+At job level 50 you do not need the pilgrimage.	जॉब लेवल 50 पर तीर्थयात्रा की ज़रूरत नहीं।
+Reward: a Bible or a Book.	इनाम: Bible या Book।
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: वार सोखने वाली ढाल।
+Magnificat: the group gets SP back faster.	Magnificat: पार्टी का SP तेज़ी से लौटता है।
+Resurrection: brings back to life.	Resurrection: जिलाता है।
+Sanctuary: a healing area.	Sanctuary: इलाज का इलाका।
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: निशाने पर अगला वार दोगुना ज़ोरदार होता है।
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead और Magnus Exorcismus: अनडेड और राक्षसों के ख़िलाफ़।
+Staff: Arc Wand [1], then Survivor's Rod.	छड़ियाँ: Arc Wand [1], फिर Survivor's Rod।
+Mace: Morning Star [1], Stunner.	गदाएँ: Morning Star [1], Stunner।
+Book: Bible [2] from level 27.	किताबें: लेवल 27 से Bible [2]।
+^0000FFRebirth, High Priest^000000	^0000FFपुनर्जन्म, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: निशाने को आधी क्षति लगती है।
+Basilica: a holy area without fighting.	Basilica: बिना लड़ाई वाला पवित्र इलाका।
+Meditatio: more SP and stronger healing.	Meditatio: ज़्यादा SP और बेहतर इलाज।
+Mana Recharge: skills cost less.	Mana Recharge: स्किल की लागत कम होती है।
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	बिना हथियार की लड़ाई: तेज़ कॉम्बो और गेम के सबसे ज़ोरदार अकेले वारों में से एक, Asura Strike।
+Rebirth, Champion	पुनर्जन्म, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	कहाँ: Prontera के उत्तर-पूर्व का मठ (प्रवेश prt_fild03 371,256), Sensei Moohae (monk_in 99,58)।
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	आइटम: तीन तरह के, सूची यादृच्छिक (जैसे 5 Sticky Mucus, 10 Earthworm Peeling और 20 Green Herb)।
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	परीक्षाएँ: गुरु के शब्द याद करो और एक परीक्षा पास करो: मशरूम बटोरना या दौड़।
+Reward: a Waghnak or a Knuckle Duster.	इनाम: Waghnak या Knuckle Duster।
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: दूसरी स्किल के लिए ऊर्जा के गोले।
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow और Thrust: कॉम्बो।
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: निशाने की रक्षा जितनी ज़्यादा, वार उतना ज़ोरदार।
+Asura Strike: all your SP in one hit.	Asura Strike: एक ही वार में तुम्हारा सारा SP।
+Fury: many critical hits.	Fury: बार-बार क्रिटिकल वार।
+Snap: an instant dash.	Snap: बिजली जैसी तेज़ छलाँग।
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	मुष्टिकाएँ: Waghnak [3], लेवल 12 से Studded Knuckles [2], लेवल 24 से Finger [1] और Fist।
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	मठ (prt_monk 135,263), Einbroch और Umbala में बिकती हैं।
+For Asura Strike: a staff and items for SP and INT.	Asura Strike के लिए: छड़ी और SP व INT बढ़ाने वाले आइटम।
+^0000FFRebirth, Champion^000000	^0000FFपुनर्जन्म, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: निशाने को पीछे धकेलने वाला वार।
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist और Chain Crush Combo: कॉम्बो की नई कड़ियाँ।
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: पाँच ऊर्जा गोले एक साथ।
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	दूर से मारता है और मॉन्स्टर को पास आने से पहले गिरा देता है। जल्दी बढ़ता है, पर स्वास्थ्य कम है और तीरों का भंडार रखना पड़ता है।
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	कहाँ: Payon, Archer का गिल्ड, Archer Guildsman (payon_in02 64,71)।
+What to do: collect wood from Willows and score at least 25 points out of 40.	क्या करना है: Willow से लकड़ी जमा करो और 40 में से कम से कम 25 अंक पाओ।
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 अंक, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1।
+Reward: a Bow and arrows (more points, more arrows).	इनाम: Bow और तीर (जितने ज़्यादा अंक, उतने ज़्यादा तीर)।
+Double Strafe: two arrows at once, your main damage.	Double Strafe: एक साथ दो तीर, तुम्हारी मुख्य क्षति।
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: इलाके पर तीर, निशानों को पीछे धकेलते हैं।
+Owl's Eye: more DEX.	Owl's Eye: ज़्यादा DEX।
+Vulture's Eye: farther and more accurate.	Vulture's Eye: ज़्यादा दूर और ज़्यादा सटीक।
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: कुछ देर ज़्यादा DEX और AGI, छिपे हुओं को दिखाता है।
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	धनुष: लेवल 4 से Composite Bow [3], लेवल 18 से Great Bow [2] और Crossbow [2], लेवल 33 से Gakkung Bow [1]। Payon में बिकते हैं (payon_in01 15,119)।
+Choose arrows by the element of the monster: fire, ice, silver and others.	मॉन्स्टर के तत्व के हिसाब से तीर चुनो: आग, बर्फ़, चाँदी और दूसरे।
+Tights from level 45, Cap, Boots, Muffler.	लेवल 45 से Tights, Cap, Boots, Muffler।
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: लेवल 26 से Eden Bow I [3], 40 से II, 70 से III (Eden कोर्स के इनाम)।
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	असली मज़ा दूसरे पेशे से शुरू होता है। जॉब लेवल 40 चाहिए (50 तक बढ़ा सकते हो) और कोई स्किल पॉइंट बाकी न हो। Hunter: बाज़ और फंदे। Bard (पुरुष) या Dancer (महिला): संगीत और पार्टी की मदद।
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	बाज़ और फंदों वाला निशानेबाज़। अकेले शिकार के लिए सबसे अच्छे पेशों में से एक।
+Rebirth, Sniper	पुनर्जन्म, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	कहाँ: Hugel, the Hunter guild (hu_in01 386,373)।
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	आइटम: तीन तरह के, कौन-से, यह NPC बताएगा (जैसे 3 Bill of Birds, 5 Skel-Bone और 3 Green Herb)।
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Payon में परीक्षा: फंदों के बीच सही मॉन्स्टरों को मारो, स्विच दबाओ और उत्तर (12 बजे की दिशा) से निकलो।
+Reward: a Hunter Bow or a Crossbow.	इनाम: Hunter Bow या Crossbow।
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: बाज़ वार करता है, कभी-कभी अपने आप।
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery और Steel Crow: बाज़ और उसकी ताक़त। बाज़ गिल्ड से किराए पर मिलता है।
+Ankle Snare: holds a monster in place.	Ankle Snare: मॉन्स्टर को जगह पर रोके रखता है।
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap और Freezing Trap: क्षति वाले फंदे।
+Beast Bane: more damage to animals and insects.	Beast Bane: जानवरों और कीड़ों को ज़्यादा क्षति।
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	धनुष: Gakkung Bow [1], लेवल 33 से Hunter Bow; बाद में लेवल 55 से तत्व वाले धनुष (Burning, Freezing, Earthen, Gale Bow [1], मॉन्स्टर गिराते हैं)।
+^0000FFRebirth, Sniper^000000	^0000FFपुनर्जन्म, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: सीधा तीर, अक्सर क्रिटिकल।
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: बाज़ का शक्तिशाली वार।
+Falcon Eyes: more of every stat.	Falcon Eyes: सभी स्टैट ज़्यादा।
+Wind Walker: the group runs faster.	Wind Walker: पार्टी तेज़ दौड़ती है।
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	संगीत: गाने और नाच पार्टी को मज़बूत करते हैं या दुश्मनों को परेशान करते हैं। Bard सिर्फ़ पुरुष, Dancer सिर्फ़ महिला; साथ में वे युगल गीत बजाते हैं।
+Rebirth, Clown and Gypsy	पुनर्जन्म, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123)। एक फूल लाओ (हर फूल नहीं चलेगा, NPC इशारा देता है), गाना सीखो, फिर एक ही तरह के 60 लट्ठे लाओ। उनसे तुम्हारा वाद्य बनेगा: Violin, Mandolin या Harp।
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, थिएटर, Aile (job_duncer 43,93)। 10,000 zeny और आइटम (जैसे 20 Sticky Mucus, 3 Jellopy, 5 Red Potion और Shoes), सवाल और Bijou से नाच का पाठ। इनाम: Whip या Rope।
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike और Slinging Arrow: तीर से हमला।
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Bard के लिए: Magic Strings (मंत्र तेज़), Song of Lutie (ज़्यादा स्वास्थ्य), Impressive Riff (तेज़ हमले)।
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Dancer के लिए: Focus Ballet (सटीकता), Lady Luck (क्रिटिकल वार), Gypsy's Kiss (स्किल की कम लागत)।
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	साथ में: Lullaby, Battle Theme, Classical Pluck और दूसरे युगल गीत।
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFपुनर्जन्म, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: तीर से वारों की झड़ी।
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: भाग्य का यादृच्छिक कार्ड।
+Marionette Control: shares stats with an ally.	Marionette Control: साथी से स्टैट बाँटता है।
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: युगल गीत के दौरान चलना और काम करना।
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	इकलौता पेशा जो दुकान खोलता है और गाड़ी खींचता है। सस्ता ख़रीदता और महँगा बेचता है। पूरे अकाउंट के लिए कमाता है।
+Where: Alberta, the Merchant guild (alberta_in 53,43).	कहाँ: Alberta, the Merchant guild (alberta_in 53,43)।
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	शर्तें: जॉब लेवल 10, Basic Skill 9 और 1,000 zeny (500 की दो किस्तों में भी दे सकते हो)।
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	क्या करना है: गिल्ड के गोदाम से पार्सल लो (alberta_in 28,29), उसका नंबर याद रखो, Prontera, Geffen, Morroc या Byalan में पाने वाले को पहुँचाओ और रसीद लेकर लौटो।
+Mammonite: a very strong hit for zeny.	Mammonite: zeny से बहुत ज़ोरदार वार।
+Vending: your own shop.	Vending: तुम्हारी अपनी दुकान।
+Pushcart: a cart.	Pushcart: गाड़ी।
+Discount and Overcharge: buy cheaper, sell for more.	Discount और Overcharge: सस्ता ख़रीदो, महँगा बेचो।
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: ज़्यादा सामान उठा सकते हो।
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: गाड़ी से भीड़ पर वार।
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	कुल्हाड़ियाँ: लेवल 3 से Battle Axe [3], लेवल 16 से Hammer [2], लेवल 30 से Buster [1] और Two-Handed Axe [1]। Alberta में बिकती हैं (alberta_in 188,21)।
+Swords are fine too: Blade [3], Scimitar [2].	तलवारें भी अच्छी हैं: Blade [3], Scimitar [2]।
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	असली मज़ा दूसरे पेशे से शुरू होता है। जॉब लेवल 40 चाहिए (50 तक बढ़ा सकते हो) और कोई स्किल पॉइंट बाकी न हो। Blacksmith: हथियार बनाना और ज़ोरदार लड़ाई। Alchemist: पोशन और homunculus।
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	हथियार बनाता है, पार्टी को मज़बूत करता है और ख़ुद बहुत ज़ोर से मारता है।
+Rebirth, Whitesmith	पुनर्जन्म, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	कहाँ: Einbroch, Blacksmith का गिल्ड (ein_in01 18,28)। रास्ता: Izlude से Juno का हवाई जहाज़, फिर घरेलू उड़ान।
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	परीक्षा: Geschupenschte के सवाल (ein_in01 201,27) और चार आइटम (जैसे 2 Star Dust, Skel-Bone, Zargon और Gladius)।
+Then carry a finished weapon to a customer in another city and return with the receipt.	फिर तैयार हथियार दूसरे शहर के ग्राहक को पहुँचाओ और रसीद लेकर लौटो।
+Reward: Steel, the amount depends on how you passed the test.	इनाम: Steel, कितना, यह परीक्षा पर निर्भर है।
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: कुल्हाड़ी या गदा से तेज़ हमले।
+Power-Thrust: more damage for the whole group.	Power-Thrust: पूरी पार्टी को ज़्यादा क्षति।
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: मॉन्स्टर के आकार से फ़र्क नहीं पड़ता।
+Maximize Power: always the strongest hit.	Maximize Power: हमेशा सबसे ज़ोरदार वार।
+Hammer Fall: stuns around you.	Hammer Fall: तुम्हारे आसपास सबको सुन्न करता है।
+Smith...: forging elemental weapons.	Smith...: तत्व वाले हथियार बनाना।
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	कुल्हाड़ियाँ: Two-Handed Axe [1], Buster [1]। गदाएँ: Morning Star [1], Sword Mace।
+^0000FFRebirth, Whitesmith^000000	^0000FFपुनर्जन्म, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: zeny से गाड़ी की विशाल क्षति।
+Cart Boost: faster running with a cart.	Cart Boost: गाड़ी के साथ तेज़ दौड़।
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: हथियार ख़ुद रिफ़ाइन करता है।
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: और भी ज़्यादा क्षति।
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	पोशन बनाता है, तेज़ाब फेंकता है और homunculus पालता है जो उसके साथ लड़ता है।
+Rebirth, Creator	पुनर्जन्म, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	कहाँ: Aldebaran, the Alchemist guild (alde_alche 27,185)।
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	50,000 zeny का शुल्क और एक तरह के आइटम: 7 Berserk Potion, या 100 Mini Furnace, या 7,500 Fire Arrow। Old Magicbook और Hammer of Blacksmith भी चलते हैं।
+Trials: arithmetic, making potions and a puzzle in the laboratory.	परीक्षा: गणित, पोशन बनाना और प्रयोगशाला में पहेलियाँ।
+Reward: a recipe book.	इनाम: नुस्ख़ों की किताब।
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion और Potion Research: पोशन बनाना।
+Acid Terror and Bomb: throwing bottles.	Acid Terror और Bomb: शीशियाँ फेंकना।
+Aid Potion: heals by throwing a potion.	Aid Potion: पोशन फेंककर इलाज।
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus। पहले homunculus वाला क्वेस्ट पूरा करो और Basis of Life सीखो।
+Summon Flora: helper plants.	Summon Flora: मददगार पौधा।
+Protection of equipment from breaking: four skills.	उपकरण को टूटने से बचाना: चार स्किल।
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	तलवारें: Scimitar [2], Haedonggum [1], Tsurugi [1]। कुल्हाड़ी: Two-Handed Axe [1]।
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail या Saint's Robe, Buckler, Cap, Boots।
+^0000FFRebirth, Creator^000000	^0000FFपुनर्जन्म, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: शीशियों का सबसे ज़ोरदार वार, उपकरण तोड़ता है।
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: पोशन से पूरे इलाके का इलाज।
+Full Protection: protects all the equipment at once.	Full Protection: सारे उपकरण को एक साथ बचाता है।
+Cultivation: grows mushrooms and herbs.	Cultivation: मशरूम और जड़ी-बूटियाँ उगाता है।
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	तेज़ और मुश्किल से पकड़ में आने वाला। दो बार मारता है, मॉन्स्टर से आइटम चुराता है, छिपता है। AGI पर जीता है: जितना ज़्यादा, उतने कम वार पड़ते हैं।
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	कहाँ: Morroc का पिरामिड, Thief Guide (moc_prydb1 39,129)।
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	क्या करना है: 25 अंकों के मशरूम जमा करो: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1।
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	मशरूम के खेत का रास्ता Guide बताता है: पिरामिड के पास 141,125। फिर मशरूम Comrade (moc_prydb1 42,133) को दो।
+Double Attack: sometimes two dagger hits at once.	Double Attack: कभी-कभी खंजर से एक साथ दो वार।
+Improve Dodge: you dodge more.	Improve Dodge: ज़्यादा बचाव।
+Steal: steals an item from a monster.	Steal: मॉन्स्टर से आइटम चुराना।
+Hiding: hide.	Hiding: छिपना।
+Envenom: a poison hit.	Envenom: ज़हर का वार।
+Detoxify: removes poison.	Detoxify: ज़हर हटाता है।
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	खंजर: लेवल 1 से Main Gauche [3], लेवल 12 से Stiletto [2], लेवल 24 से Gladius [2] और Damascus [1]।
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes या Chain Mail, Guard, Cap, Boots, Manteau।
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	असली मज़ा दूसरे पेशे से शुरू होता है। जॉब लेवल 40 चाहिए (50 तक बढ़ा सकते हो) और कोई स्किल पॉइंट बाकी न हो। Assassin: कटार, ज़हर और क्रिटिकल वार। Rogue: चोरी, धनुष और दुश्मन का उपकरण उतारना।
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	सबसे तेज़ नज़दीकी क्षति: कटार, दो खंजर, ज़हर और अदृश्यता।
+Rebirth, Assassin Cross	पुनर्जन्म, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	कहाँ: Morroc के पास रेगिस्तान में Assassin का गिल्ड (प्रवेश moc_fild16 205,296), Guildsman (in_moc_16 19,33)।
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	परीक्षाएँ: सवाल, बताए गए मॉन्स्टरों का शिकार, और फंदों के बीच से गिल्ड के मुखिया तक रास्ता।
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	इनाम: एक हथियार (कटार या खंजर) और Necklace of Oblivion जो अंत में मिलता है।
+Katar Mastery: more damage with a katar.	Katar Mastery: कटार से ज़्यादा क्षति।
+Sonic Blow: eight hits at once.	Sonic Blow: एक साथ आठ वार।
+Righthand and Lefthand Mastery: two weapons.	Righthand और Lefthand Mastery: दो हथियार।
+Cloaking: walking invisible along the walls.	Cloaking: दीवारों के साथ अदृश्य चलता है।
+Grimtooth: a ranged hit from hiding.	Grimtooth: छिपकर दूर से वार।
+Enchant Poison and Venom Splasher: poison.	Enchant Poison और Venom Splasher: ज़हर।
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	कटार: लेवल 18 से Jur [2], लेवल 33 से Katar [1] और Jamadhar। Morroc में बिकती हैं (morocc_in 141,67)।
+Two daggers: Gladius [2], Damascus [1].	दो खंजर: Gladius [2], Damascus [1]।
+^0000FFRebirth, Assassin Cross^000000	^0000FFपुनर्जन्म, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: ताक़त और जादू दोनों से दूर का वार।
+Meteor Assault: hits everyone around.	Meteor Assault: आसपास सब पर वार।
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: हथियार पर घातक ज़हर।
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: कटार और भी ज़ोरदार।
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	चालाक: चोरी करता है, दूसरों की स्किल की नकल करता है, दुश्मनों का उपकरण उतारता है और धनुष चलाता है।
+Rebirth, Stalker	पुनर्जन्म, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	कहाँ: Pharos लाइटहाउस के पास Rogue का गिल्ड (प्रवेश cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122)।
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	10,000 zeny का शुल्क और चार तरह के आइटम, हर एक 10 (जैसे Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth)।
+Trials: questions and a walk through fields of monsters to one of the guild members.	परीक्षाएँ: सवाल और मॉन्स्टरों के मैदान से होकर गिल्ड के किसी सदस्य तक रास्ता।
+At job level 50 the reward is better: Gladius [3].	जॉब लेवल 50 पर इनाम बेहतर है: Gladius [3]।
+Back Stab: a strong hit in the back.	Back Stab: पीठ में ज़ोरदार वार।
+Gank: steals with every hit.	Gank: हर वार पर चोरी।
+Mug: steals zeny.	Mug: zeny चुराता है।
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: चार स्किल जो हथियार, ढाल, कवच और हेलमेट उतार देती हैं।
+Intimidate: copies a skill of the enemy.	Intimidate: दुश्मन की एक स्किल की नकल करता है।
+Stalk: walk hidden.	Stalk: छिपे रहकर चलता है।
+Haggle: discounts in shops.	Haggle: दुकानों में छूट।
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	खंजर: Gladius [2], Damascus [1]। तलवार: Haedonggum [1]। धनुष: Gakkung Bow [1]।
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes या Chain Mail, Buckler, Boots, Manteau।
+^0000FFRebirth, Stalker^000000	^0000FFपुनर्जन्म, Stalker^000000
+Divest All: takes everything off at once.	Divest All: सब कुछ एक साथ उतारता है।
+Preserve: keeps the copied skill.	Preserve: नकल की हुई स्किल को सहेजता है।
+Counter Instinct: returns magic and hits.	Counter Instinct: जादू और वार लौटाता है।
+Stealth: you stay unseen at the cost of SP.	Stealth: SP की कीमत पर तुम दिखाई नहीं देते।
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	दूर से जादू की विशाल क्षति। स्वास्थ्य कम है, इसलिए दूरी रखो और मॉन्स्टर के ख़िलाफ़ सही तत्व चुनो।
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	कहाँ: Geffen, Mage का गिल्ड, Mage Guildsman (geffen_in 164,124)।
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	क्या करना है: Mixing Machine में माँगा गया घोल बनाओ (geffen_in 164,112)। नुस्ख़े पास के Bookshelf में हैं (geffen_in 177,112)।
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	तुम्हें Jellopy, Fluff, Milk और Payon (Dollshoi, pay_arche 122,100) या Morroc (Ponka-Hontas, moc_ruins 91,150) का विलायक चाहिए। कीमत 50 zeny है।
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt और Lightning Bolt: एक निशाना, तीन तत्व।
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: आग की दीवार मॉन्स्टरों को रोकती है।
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: प्रेत तत्व के तेज़ वार, अनडेड के ख़िलाफ़ अच्छे।
+Frost Diver: freezes.	Frost Diver: जमा देता है।
+Stone Curse: turns to stone.	Stone Curse: पत्थर बना देता है।
+Safety Wall: protection from close attacks.	Safety Wall: नज़दीकी हमलों से बचाव।
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP तेज़ी से लौटता है।
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	छड़ियाँ: Rod [3], लेवल 12 से Wand [2] और Staff [2], लेवल 24 से Arc Wand [1]। Geffen में बिकती हैं (geffen_in 30,178)।
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: लेवल 26 (MATK +125, INT +2) से Eden Staff I, 40 से II, 70 से III (Eden कोर्स के इनाम)।
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	असली मज़ा दूसरे पेशे से शुरू होता है। जॉब लेवल 40 चाहिए (50 तक बढ़ा सकते हो) और कोई स्किल पॉइंट बाकी न हो। Wizard: इलाके पर सबसे ज़ोरदार जादू। Sage: हथियारों के लिए तत्व और जादूगरों से लड़ाई।
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	पूरी स्क्रीन को मंत्रों से ढक देता है। जहाँ बहुत मॉन्स्टर हों, वहाँ इसका कोई विकल्प नहीं।
+Rebirth, High Wizard	पुनर्जन्म, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	कहाँ: Geffen की मीनार, Wizard Guildsman (gef_tower 111,37)।
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	आइटम: Red, Blue और Yellow Gemstone, हर एक 10, या Red Blood, Crystal Blue, Green Live और Wind of Verdure, हर एक 5।
+Then: questions about magic and an arena fight with monsters of different elements.	फिर: जादू के सवाल और अखाड़े में अलग-अलग तत्व के मॉन्स्टरों से लड़ाई।
+Reward: 6 Blue Potion.	इनाम: 6 Blue Potion।
+Storm Gust: a blizzard, freezes.	Storm Gust: बर्फ़ीला तूफ़ान, जमा देता है।
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: इलाके पर बिजली।
+Meteor Storm: meteors, stun.	Meteor Storm: उल्काएँ, सुन्न करती हैं।
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: एक निशाने पर ज़ोरदार वार।
+Quagmire: a swamp, slows down.	Quagmire: दलदल, धीमा करता है।
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall और Fire Pillar: बचाव और फंदा।
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: धरती तत्व, छिपे हुओं को भी लगता है।
+^0000FFRebirth, High Wizard^000000	^0000FFपुनर्जन्म, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: अगला मंत्र ज़्यादा ज़ोरदार।
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: श्राप के साथ प्रेत तत्व का वार।
+Gravitation: a gravity field.	Gravitation: गुरुत्वाकर्षण का इलाका।
+Soul Drain: gives SP back for kills.	Soul Drain: दुश्मन मारने पर SP लौटाता है।
+Ganbantein: removes the traps and areas of others.	Ganbantein: दूसरों के फंदे और इलाके हटाता है।
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	विद्वान का जादू: चलते-चलते मंत्र पढ़ता है, हथियारों को तत्व देता है और दूसरों का जादू तोड़ता है।
+Rebirth, Scholar	पुनर्जन्म, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	कहाँ: Juno, अकादमी (yuno_in03 154,35)।
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	शुल्क 70,000 zeny। जॉब लेवल 50 पर मुफ़्त; Old Magicbook और Necklace of Wisdom कीमत घटाते हैं।
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	परीक्षाएँ: लिखित परीक्षा, लड़ाई और प्रोफ़ेसर के लिए निबंध: Feather of Birds, Animal Skin, Trunk, Squid Ink और Empty Bottle, हर एक 1।
+Reward: a Book.	इनाम: a Book।
+Hindsight: casts bolts by itself while you hit.	Hindsight: तुम्हारे हमला करते समय bolt अपने आप चलाता है।
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: साथी के हथियार के लिए तत्व।
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: तत्वों के इलाके।
+Free Cast: you can walk while casting.	Free Cast: मंत्र पढ़ते हुए चल सकते हो।
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel और Spell Break: बफ़ हटाता है, मंत्र बीच में रोकता है।
+Dragonology: stronger against dragons.	Dragonology: ड्रैगन के ख़िलाफ़ ज़्यादा ताक़तवर।
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	किताबें: Book [3], लेवल 27 से Bible [2]। छड़ी: Arc Wand [1]।
+^0000FFRebirth, Scholar^000000	^0000FFपुनर्जन्म, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: दो बार bolt।
+Fiber Lock: wraps the target in a web.	Fiber Lock: निशाने को मकड़ी के जाले में बाँधता है।
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: साथी से SP बदलता है।
+Mind Breaker: lowers magic defense.	Mind Breaker: जादुई रक्षा घटाता है।
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: कोहरा जो निशानेबाज़ों को परेशान करता है।
+^0000FFSpecial professions^000000	^0000FFविशेष पेशे^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	रक्षक आत्माएँ बुलाता है: हर आत्मा साथी के एक पेशे को मज़बूत करती है। Esma जादू से लड़ता है। Taekwon से शुरू होता है।
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	पहले Taekwon Kid बनो: Payon, Phoenix (payon 157,141)। जॉब लेवल 9 चाहिए और कोई स्किल पॉइंट बाकी न हो; एक और बेस लेवल पाओ और उसके पास फिर आओ।
+Then job level 40 and no free skill points.	फिर जॉब लेवल 40 और कोई स्किल पॉइंट बाकी नहीं।
+Where: Morroc, Kid (morocc_in 174,30).	कहाँ: Morroc, Kid (morocc_in 174,30)।
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	आइटम: 3carat Diamond, Witherless Rose और Immortal Heart, हर एक 1।
+Then talk to the Lost Soul and to Kid once more.	फिर Lost Soul से बात करो और एक बार फिर Kid से।
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: हर पेशे के लिए एक आत्मा, जो उसकी नई क्षमताएँ खोलती है।
+Kaizel: brings back to life after death.	Kaizel: मौत के बाद जिलाता है।
+Kahai: heals with every hit for SP.	Kahai: हर हमले पर इलाज, SP की कीमत पर।
+Kaite: reflects magic.	Kaite: जादू लौटाता है।
+Estin, Estern and Esma: spirit magic.	Estin, Estern और Esma: आत्माओं का जादू।
+Eska and Esk: make monsters stronger or weaker.	Eska और Esk: मॉन्स्टर को मज़बूत या कमज़ोर करते हैं।
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	छड़ियाँ: लेवल 12 से Staff [2], लेवल 24 से Arc Wand [1]।
+While you are a Taekwon, fight without a weapon.	जब तक तुम Taekwon हो, बिना हथियार लड़ो।
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	इस पेशे का कोई अगला पेशा और कोई पुनर्जन्म नहीं है। बेस लेवल 99 तक बढ़ो और उपकरण जमा करो।
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	shuriken, kunai और zeny फेंकता है, परछाई में छिपता है और तीन तत्वों का जादू चलाता है। ताक़त, फुर्ती या जादू, किसी भी राह पर बढ़ सकता है।
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	कहाँ: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65)।
+Conditions: a Novice of job level 10 with no free skill points.	शर्तें: जॉब लेवल 10 का Novice, कोई स्किल पॉइंट बाकी नहीं।
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	आइटम: Einbroch के Suspicious Guy (einbroch 184,194) के लिए 5 Cyfar और 1 Phracon। उसका जवाब लेकर Cougar Gai के पास लौटो।
+Reward: Ashura.	इनाम: Ashura।
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken और Throw Kunai: दूर से हमला।
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: इलाके पर बड़ा shuriken।
+Throw Zeny: damage for zeny.	Throw Zeny: zeny से क्षति।
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: एक निशाने पर आग, बर्फ़ और हवा।
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump और Cast-off Ciceda Shell: परछाई की छलाँग और बचाव।
+Final Strike: a hit that costs almost all your health.	Final Strike: लगभग सारे स्वास्थ्य की कीमत पर वार।
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	निंजा के खंजर: Ashura [3], Murasame [1], Hakujin। Craftsman Kaibara सामग्री से बनाता है (que_ng 72,34)।
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	बड़े shuriken: लेवल 42 से Fuuma Shuriken Daisharin [3]।
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	लेवल 20 से Arm Guard, Thief Clothes, Shoes, Muffler। shuriken और kunai का भंडार रखो।
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	सूरज, चाँद और तारों की मदद से Taekwon लड़ाई। चुने हुए मैप पर और चुने हुए मॉन्स्टरों को बहुत ज़्यादा ज़ोर से मारता है।
+Where: Payon, MooHyun (payon 215,102).	कहाँ: Payon, MooHyun (payon 215,102)।
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Comodo के आदमी के लिए आइटम (comodo 172,231): Flame Heart, Mystic Frozen, Rough Wind और Great Nature, हर एक 1।
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	फिर तीन योद्धा: सूरज, चाँद और तारे। आख़िरी को 1 Star Crumb और 1 Star Dust चाहिए।
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: तीन मैप याद रखता है।
+Hatred: remembers three enemies.	Hatred: तीन दुश्मन याद रखता है।
+Warmth: waves of heat around you, hit and push away.	Warmth: तुम्हारे चारों ओर गर्मी की लहर: मारती है और पीछे धकेलती है।
+Wrath: more damage to the remembered enemies.	Wrath: याद किए हुए दुश्मनों को ज़्यादा क्षति।
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: बहुत तेज़ हमले।
+Blessing: more experience on your maps.	Blessing: तुम्हारे मैप पर ज़्यादा अनुभव अंक।
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	किताबें: लेवल 14 से Book [3], लेवल 27 से Bible [2], Tablet [1]।
+You can go without a weapon too: the kicks still work.	बिना हथियार के भी चलता है: लातें काम करती रहती हैं।
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit या Mantle, Guard, Boots, Manteau।
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	ऐसा Novice जो Novice ही रहा, पर सभी पहले पेशों की स्किल सीख गया। शुरू में कमज़ोर, पर सबसे बहुमुखी।
+Where: Aldebaran, Tozel (aldeba_in 223,167).	कहाँ: Aldebaran, Tozel (aldeba_in 223,167)।
+Conditions: base level 45 and job level 10, no free skill points.	शर्तें: बेस लेवल 45 और जॉब लेवल 10, कोई स्किल पॉइंट बाकी नहीं।
+Items: 30 Resin and 30 Sticky Mucus.	आइटम: 30 Resin और 30 Sticky Mucus।
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	गाड़ी Aldebaran की Kafra (aldebaran 54,238) 1,900 zeny में देती है; स्किल Pushcart चाहिए।
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Swordman, Mage, Archer, Acolyte, Merchant और Thief की लगभग सभी स्किल।
+A good start: Bash, Double Attack, Improve Dodge.	अच्छी शुरुआत: Bash, Double Attack, Improve Dodge।
+To support yourself: Heal, Blessing, Increase AGI.	अपने सहारे के लिए: Heal, Blessing, Increase AGI।
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	या जादूगर की तरह: Fire Bolt, Cold Bolt, Lightning Bolt।
+There are not enough points for everything, choose one way.	सबके लिए पॉइंट काफ़ी नहीं होंगे: एक राह चुनो।
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	सिर्फ़ Novice के हथियार: लेवल 30 से Cinquedea [1] और Town Sword [1] (alberta_in 175,97; aldeba_in 22,47)।
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	लेवल 40 से Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95)।
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	लेवल 45 से पहले: खंजर Main Gauche [3], Adventurer's Suit, Guard।
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	रिवॉल्वर, राइफ़ल, शॉटगन, गैटलिंग और ग्रेनेड लॉन्चर चलाता है। सिक्के जमा करता है और ज़ोरदार करतबों पर खर्च करता है।
+Where: Master Miller (que_ng 152,167).	कहाँ: Master Miller (que_ng 152,167)।
+Conditions: a Novice of job level 10 with the basic skills learned.	शर्तें: जॉब लेवल 10 का Novice जिसने बुनियादी स्किल सीख ली हो।
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	पत्र Payon में The Wise Bull Horn (payon 184,65) के पास ले जाओ।
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	उसके लिए आइटम: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, फिर 1 Milk।
+Reward: a Six Shooter or a Branch.	इनाम: Six Shooter या Branch।
+Flip the Coin: a coin for the moves.	Flip the Coin: करतबों के लिए सिक्के।
+Chain Action: two shots at once, revolver.	Chain Action: एक साथ दो गोलियाँ, रिवॉल्वर।
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower और Desperado: निशाने पर और तुम्हारे चारों ओर गोलियों की झड़ी, रिवॉल्वर।
+Tracking and Piercing Shot: accurate rifle shots.	Tracking और Piercing Shot: राइफ़ल का सटीक निशाना।
+Full Buster and Spread Attack: shotgun.	Full Buster और Spread Attack: शॉटगन।
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: गैटलिंग की गोली चलाने की गति।
+Ground Drift: mines from the grenade launcher.	Ground Drift: ग्रेनेड लॉन्चर की बारूदी सुरंगें।
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	राइफ़लें: लेवल 1 से Branch [3], लेवल 24 से Cyclone [1]।
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	रिवॉल्वर: Six Shooter, लेवल 35 से Crimson Bolt [1]।
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	गैटलिंग: लेवल 14 से Rolling Stone [1], लेवल 35 से Black Rose [1]।
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Alberta (alberta_in 176,81) और Izlude (izlude_in 72,102) में बिकते हैं। गोलियाँ भी वहीं से लो।
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; बंदूकों के साथ ढाल नहीं चाहिए।
+^0000FFTraveler's guide^000000	^0000FFयात्रा गाइड^000000
+I will help you get anywhere. Where are we going?	मैं तुम्हें कहीं भी पहुँचने में मदद करूँगा। कहाँ चलें?
+Big cities	बड़े शहर
+Distant lands	दूर के देश
+By airship	हवाई जहाज़ से
+Islands and special places	द्वीप और विशेष जगहें
+The New World	नई दुनिया
+^0000FFBig cities^000000	^0000FFबड़े शहर^000000
+Near cities, by Kafra	पास के शहर, Kafra से
+The other cities, faster	दूसरे शहर, तेज़
+On foot	पैदल
+^0000FFNear cities, by Kafra^000000	^0000FFपास के शहर, Kafra से^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra सबसे तेज़ रास्ता है। वह Prontera के हर दरवाज़े के पास खड़ी है। Prontera से कीमतें:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: हर एक 1,200 zeny।
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1,800 zeny। Izlude से जहाज़ सस्ता है: Edgar (izlude 182,195), 250 zeny।
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, फिर Aldebaran, कुल 2,400 zeny।
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: Aldebaran में एक और बदलाव, कुल 3,600 zeny।
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: Morroc से होकर, कुल 3,000 zeny।
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: Morroc और Comodo से होकर, कुल 4,800 zeny।
+^0000FFThe other cities, faster^000000	^0000FFदूसरे शहर, तेज़^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: Juno तक हवाई जहाज़, फिर घरेलू उड़ान।
+Einbech: the train from Einbroch, 200 zeny.	Einbech: Einbroch से ट्रेन, 200 zeny।
+Rachel: the international airship, then one map on foot.	Rachel: अंतरराष्ट्रीय हवाई जहाज़, फिर एक मैप पैदल।
+Veins: on foot from Rachel.	Veins: Rachel से पैदल।
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Aldebaran में Mr. Claus (168,168), मुफ़्त।
+Niflheim: on foot from Umbala.	Niflheim: Umbala से पैदल।
+^0000FFOn foot^000000	^0000FFपैदल^000000
+^0000FFDistant lands^000000	^0000FFदूर के देश^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Alberta से जहाज़, हर एक 10,000 zeny, क्वेस्ट की ज़रूरत नहीं:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), सिर्फ़ बेस लेवल 99 और जॉब लेवल 70 पर।
+^0000FFBy airship^000000	^0000FFहवाई जहाज़ से^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	हर उड़ान 1,200 zeny या 1 Free Ticket for Flyship की है।
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	अंतरराष्ट्रीय: Izlude, Juno, Rachel। Izlude में चढ़ने की जगह (201,54)।
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	घरेलू: Juno, Einbroch, Lighthalzen, Hugel। उड़ान Juno हवाई अड्डे पर Airport Staff से चुनी जाती है।
+^0000FFIslands and special places^000000	^0000FFद्वीप और विशेष जगहें^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Izlude में Sailor (201,181), 150 zeny।
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Prontera में Dolangmal (114,77), या Izlude (182,192) और Alberta (200,151) में Odgnalam, 1,000 zeny।
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: पहले Grandpa Turtle से रास्ता पूछो (alberta_in 23,104), फिर Alberta में Sailor (247,122), 10,000 zeny।
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Hugel में Boatman (209,109), 800 zeny।
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Izlude में Honeymoon Helper (171,185), सिर्फ़ शादीशुदा जोड़े, 100,000 zeny।
+^0000FFThe New World^000000	^0000FFनई दुनिया^000000
+Teleporting cats of mid_camp	mid_camp में टेलीपोर्ट वाली बिल्लियाँ
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage और El Dicastes दरार के उस पार हैं। लेवल 70 से छोटा रास्ता:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Prontera में Eden Teleport Officer (124,76) तुम्हें Eden मुख्यालय ले जाता है।
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): व्यापारियों की मदद करो और 50,000 zeny दो।
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) तुम्हें आगे ले जाएगी।
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): To the other world! चुनो और तुम mid_camp शिविर में होगे।
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	लंबा रास्ता: क्वेस्ट Ash Vacuum, Prontera के किले में Recruiter for the Brave से शुरू करो (prt_castle 83,67)।
+^0000FFTeleporting cats of mid_camp^000000	^0000FFmid_camp में टेलीपोर्ट वाली बिल्लियाँ^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide या Manuk: बिल्ली No.4 (mid_camp 207,234), 10,000 zeny।
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: बिल्ली No.3 (spl_fild02 53,242), 55,000 zeny।
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: बिल्ली No.2 (bif_fild02 293,325), 15,000 zeny। दरवाज़े पर Immigration Officer के पास काग़ज़ भरो (ecl_fild01 111,320)।
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: बिल्ली No.5 (man_fild02 135,49), 20,000 zeny। Ring of the Ancient Wise King और निमंत्रण चाहिए।
+^0000FFAdventurer's guide^000000	^0000FFसाहसी गाइड^000000
+Looking for a fight and a good loot? Ask me!	लड़ाई और अच्छे सामान की तलाश है? मुझसे पूछो!
+Free entry	मुफ़्त प्रवेश
+Paid entry	सशुल्क प्रवेश
+Entry after a quest	क्वेस्ट के बाद प्रवेश
+Where to get quests	क्वेस्ट कहाँ से लें
+^0000FFFree entry^000000	^0000FFमुफ़्त प्रवेश^000000
+Just come. See your coordinates with the /where command.	बस वहाँ चले जाओ। अपने निर्देशांक /where कमांड से देखो।
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: Morroc के मैदान, moc_fild04 219,327 और moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): द्वीप, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 या mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: Geffen की मीनार, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, ऑर्क गाँव in_orcs01 से होकर
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, फिर glast_01
+Pyramid: moc_ruins 54,161	पिरामिड: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	स्फ़िंक्स: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower और Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 और Comodo व Umbala के मैदान
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, फिर गुफा jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, मंज़िल 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: bra_in01 206,188 में खुला ढक्कन
+^0000FFPaid entry^000000	^0000FFसशुल्क प्रवेश^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; मीनार में Guide के क्वेस्ट के बाद 3,000 zeny।
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10,000 zeny। क्वेस्ट चाहिए, देखो "क्वेस्ट के बाद प्रवेश"।
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), मुफ़्त।
+^0000FFEntry after a quest^000000	^0000FFक्वेस्ट के बाद प्रवेश^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): स्वयंसेवकों में शामिल हो जाओ। शुरुआत: Recruiter (prt_in 88,105)। प्रवेश: Culvert Guardian (prt_fild05 270,212)।
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: Turtle Island का क्वेस्ट। शुरुआत: Grandpa Turtle (alberta_in 23,104), फिर Sailor (alberta 247,122)।
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: Amatsu का क्वेस्ट और बैग में Feudal Lord Permit। शुरुआत: Gate Soldier (amatsu 164,174)। प्रवेश: Soldier (ama_in02 115,177)।
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): बैग में Complete Tablet। प्रवेश: Hidden Cave (gef_fild09 296,59), क्वेस्ट Eye of Hellion।
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: क्वेस्ट Kiel Hyre। शुरुआत: Pub Master (yuno_in01 35,179)। प्रवेश: Grave (yuno_fild08 72,170)।
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: Grandpa Beard, Geek Glasses और Laboratory Permit पहनो (क्वेस्ट lhz_cube)। प्रवेश: Regenschirm Guard (lhz_in01 25,141)।
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: Rachel के मंदिर का क्वेस्ट। शुरुआत: Nemma (ra_temple 116,174)। प्रवेश: ra_temin 28,319।
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, मंज़िल 2-3: 40 Pestle, लेवल 60+ (क्वेस्ट Baba Yaga)। शुरुआत: Csar Alexsay III (mosk_in 131,92)। प्रवेश: Baba Yaga (mosk_in 215,46)।
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island और मठ: Nameless Island का क्वेस्ट। शुरुआत: अंतरराष्ट्रीय हवाई जहाज़ पर (airplane_01)। नाव: ve_fild07 125,128।
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Thor Volcano के पास शिविर: क्वेस्ट Thor Volcano। शुरुआत: High Priest Zhed (ra_temin 277,159)।
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: Splendide का क्वेस्ट। शुरुआत: Splendide Guard (spl_in01 32,306)। निशान: spl_fild01 375,109।
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: Ring of the Ancient Wise King पहनो, El Dicastes का क्वेस्ट। शुरुआत: Soldier (mid_campin 111,120)। प्रवेश: sec_in02 16,43।
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	Manuk से होकर El Dicastes: Ring of the Ancient Wise King और निमंत्रण। शुरुआत: Guard Aello (mid_campin 93,114)। प्रवेश: Entrance Manager (manuk 321,182)।
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: Dewata की दंतकथा (Shining Cendrawasih Feather)। शुरुआत: dew_fild01 57,274। प्रवेश: Gatekeeper (dewata 235,56)।
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: Malaya के अस्पताल का क्वेस्ट। शुरुआत: Nurse (malaya 55,72)। प्रवेश: Hospital Door (malaya 48,76)।
+^0000FFWhere to get quests^000000	^0000FFक्वेस्ट कहाँ से लें^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Eden समूह: लेवल के हिसाब से काम के बोर्ड। देखो "कहाँ से शुरू करें?", "Eden समूह"।
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	शिकार: Eden के बोर्ड और शहरों के NPC। प्रगति क्वेस्ट विंडो में है, Alt+U।
+Boards with a description stand at the entrance to most dungeons.	ज़्यादातर गुफाओं के प्रवेश पर विवरण वाला बोर्ड होता है।
+^0000FFSpecial quests^000000	^0000FFविशेष क्वेस्ट^000000
+You will not find these stories on any other server!	ये कहानियाँ तुम्हें किसी और सर्वर पर नहीं मिलेंगी!
+Services	सेवाएँ
+Coins and tasks	सिक्के और काम
+Hats and weapons	टोपियाँ और हथियार
+Essences	सार
+^0000FFServices^000000	^0000FFसेवाएँ^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173) पूरे अकाउंट के लिए गेम की भाषा बदलती है।
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing और Increase AGI लेवल 10, Magnificat, Gloria और Assumptio लेवल 5।
+Pets fight together with their master and give bonuses.	पालतू अपने मालिक के साथ लड़ते हैं और बोनस देते हैं।
+^0000FFCoins and tasks^000000	^0000FFसिक्के और काम^000000
+Tasks of the Researcher	शोधकर्ता के काम
+Grandpa Panas	दादा Panas
+The Shady Dealer	संदिग्ध व्यापारी
+^0000FFTasks of the Researcher^000000	^0000FFशोधकर्ता के काम^000000
+Start: Researcher (geffen_in 161,38).	शुरुआत: Researcher (geffen_in 161,38)।
+You need: the materials the Researcher names.	तुम्हें चाहिए: the materials the Researcher names।
+Reward: 1 Bronze Coin for each task, a new task once an hour.	इनाम: हर काम पर 1 Bronze Coin, हर घंटे एक नया काम।
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) सिक्के बदलता है: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, और उलटा भी।
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) Bronze Coin में कारोबार करता है।
+^0000FFGrandpa Panas^000000	^0000FFदादा Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	शुरुआत: Grandpa Panas (prt_in 226,47)।
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	तुम्हें चाहिए: 1 Candy और पूरे किए हुए क्वेस्ट Lost Child और Rachel Sanctuary।
+Reward: access to the Black Market.	इनाम: Black Market में प्रवेश।
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	बूढ़े आदमी की कहानी सुनो और पुल के पास सैनिक Stepan को ढूँढो (gef_fild13 204,253)।
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Ivan की क़ब्र ढूँढो (orcsdun01 74,28) और Stepan के पास लौटो।
+Treat little Taras to a candy (rachel 191,57).	नन्हे Taras को कैंडी दो (rachel 191,57)।
+Talk to Danylo in the monastery (ra_temin 170,148).	मठ में Danylo से बात करो (ra_temin 170,148)।
+Return to Grandpa Panas.	दादा Panas के पास लौटो।
+^0000FFThe Shady Dealer^000000	^0000FFसंदिग्ध व्यापारी^000000
+Start: Shady Dealer (prt_in 239,102).	शुरुआत: Shady Dealer (prt_in 239,102)।
+You need: 1 Silver Coin.	तुम्हें चाहिए: 1 Silver Coin।
+Reward: Jewel Box.	इनाम: Jewel Box।
+^0000FFHats and weapons^000000	^0000FFटोपियाँ और हथियार^000000
+The Peco Master	Peco उस्ताद
+The Bloody Branch	Bloody Branch
+The flying angel wings	उड़ते फ़रिश्ते के पंख
+The story of capoeira	कैपोईरा की कहानी
+The weeping widow	रोती हुई विधवा
+^0000FFThe Peco Master^000000	^0000FFPeco उस्ताद^000000
+Start: Peco Master (aldebaran 177,102).	शुरुआत: Peco Master (aldebaran 177,102)।
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	तुम्हें चाहिए: 10,000 Peco Peco Feather, 1 Halo, 1 Gold और दिखाने के लिए Grand Peco Card।
+Reward: Pecopeco Hairband.	इनाम: Pecopeco Hairband।
+You can hand the feathers over in parts, the master remembers how many he has taken.	पंख थोड़े-थोड़े करके ला सकते हो: उस्ताद याद रखता है कि कितने मिल चुके हैं।
+He only looks at the Grand Peco Card, the card stays with you.	Grand Peco Card वह सिर्फ़ देखता है, कार्ड तुम्हारे पास रहता है।
+The hairband will bear your name.	हेडबैंड पर तुम्हारा नाम होगा।
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	शुरुआत: Drunk Boy (aldebaran 112,97)।
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	तुम्हें चाहिए: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol और 100 zeny।
+Reward: Bloody Branch.	इनाम: Bloody Branch।
+^0000FFThe flying angel wings^000000	^0000FFउड़ते फ़रिश्ते के पंख^000000
+Start: Old Dreamer (prt_in 156,24).	शुरुआत: Old Dreamer (prt_in 156,24)।
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	तुम्हें चाहिए: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water।
+Reward: Flying Angel, attack and running speed +3%.	इनाम: Flying Angel, हमले और दौड़ की गति +3%।
+The old storyteller in Aldebaran (alde_alche 156,25).	Aldebaran में बूढ़ा कहानीकार (alde_alche 156,25)।
+The monk in Payon (payon_in03 191,4).	Payon में भिक्षु (payon_in03 191,4)।
+The son of the blacksmith in Geffen (geffen_in 101,177).	Geffen में लोहार का बेटा (geffen_in 101,177)।
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Niflheim में लोहार का भूत (163,101): वह तीन बार मना करेगा, अड़े रहो।
+Return to the dreamer with the items.	आइटम लेकर सपने देखने वाले के पास लौटो।
+^0000FFThe story of capoeira^000000	^0000FFकैपोईरा की कहानी^000000
+Start: Master Rodrigo (umbala 67,144).	शुरुआत: Master Rodrigo (umbala 67,144)।
+Reward: Kaiser Knuckle.	इनाम: Kaiser Knuckle।
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Umbala के तीन बुज़ुर्गों की बात सुनो: (167,232), (167,102), (218,187)।
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Comodo में तीन गुरुओं से सीखो: चाल (190,162), संगीत (160,280), वार (109,288)।
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Rodrigo के पास लौटो और Comodo में घुसपैठियों को हराओ (79,344)।
+Take the reward from Rodrigo.	Rodrigo से इनाम लो।
+^0000FFThe weeping widow^000000	^0000FFरोती हुई विधवा^000000
+Start: Weeping Widow (louyang 128,150).	शुरुआत: Weeping Widow (louyang 128,150)।
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	तुम्हें चाहिए: 500 Fabric, 100 Little Evil Horn, 25 Log।
+Reward: Magistrate Hat [1].	इनाम: Magistrate Hat [1]।
+The archivist (lou_in01 118,126).	अभिलेखपाल (lou_in01 118,126)।
+The blind monk (lou_fild01 173,247).	अंधा भिक्षु (lou_fild01 173,247)।
+The spirit of the lake gives you a thread (gon_fild01 221,224).	झील की आत्मा तुम्हें धागा देगी (gon_fild01 221,224)।
+Master Ten sews the hat (lou_dun03 150,138).	उस्ताद Ten टोपी सिलता है (lou_dun03 150,138)।
+^0000FFEssences^000000	^0000FFसार^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	अनंत युद्ध में अपना पक्ष चुनो: पवित्र संघ, फ़ैमिलियर या लाइकन। सार तुम्हें शक्ति देता है, पर सिर्फ़ एक बार चुन सकते हो। अवशेष खो भी जाए तो सार तुम्हारे पास रहता है।
+The common beginning	साझी शुरुआत
+The Holy Order	पवित्र संघ
+The Familiars	फ़ैमिलियर
+The Lycans	लाइकन
+^0000FFThe common beginning^000000	^0000FFसाझी शुरुआत^000000
+The beginning is the same for all three:	शुरुआत तीनों के लिए एक ही है:
+The library shelves (prt_in 176,66): find an old manuscript.	पुस्तकालय की अलमारी (prt_in 176,66): पुरानी पांडुलिपि ढूँढो।
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	किले के शूरवीर: prt_castle (84,67), (120,67), (173,104)।
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): ऊपर की अलमारियों में 5 टुकड़े ढूँढो और उसके पास लौटो।
+^0000FFThe Holy Order^000000	^0000FFपवित्र संघ^000000
+Start: Holy Order Captain (prt_gld 160,77).	शुरुआत: Holy Order Captain (prt_gld 160,77)।
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	तुम्हें चाहिए: 1500 Wolf Claw और 1500 Skel-Bone।
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	इनाम: Holy Order Relic: DEX +2, VIT +1, जानवरों, निराकार, राक्षसों और अनडेड के ख़िलाफ़ +2% क्षति और अनुभव अंक।
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	पहरेदार (prontera 235,42) तुम्हें Recruiter Conrad के पास जाने देगा।
+Sign the contract, listen to the story and bring the trophies.	अनुबंध पर हस्ताक्षर करो, कहानी सुनो और निशानियाँ लाओ।
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	पाँच बुज़ुर्गों के सामने शपथ लो: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28)।
+Return to Conrad.	Conrad के पास लौटो।
+^0000FFThe Familiars^000000	^0000FFफ़ैमिलियर^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	शुरुआत: 5 मिनट बाद फिर Eugene, उसके बाद Hermit Ryan (gonryun 46,252)।
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	तुम्हें चाहिए: 6 Cursed Water, Sakkat, Coat और थोड़े zeny।
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	इनाम: Familiar Power: STR +2, LUK +1, जानवरों और निराकार के ख़िलाफ़ +5% क्षति और अनुभव अंक।
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, इसी क्रम में: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205)।
+The butler (nif_in 31,167): Cursed Water.	बटलर (nif_in 31,167): Cursed Water।
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	उसके रिश्तेदारों की मदद करो: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89)।
+Return to the butler, then go to Dracula (nif_in 104,180).	बटलर के पास लौटो, फिर Dracula के पास जाओ (nif_in 104,180)।
+^0000FFThe Lycans^000000	^0000FFलाइकन^000000
+You need: 500 Meat and 10 Holy Water.	तुम्हें चाहिए: 500 Meat और 10 Holy Water।
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	इनाम: Lycan Fury: AGI +2, INT +1, राक्षसों और अनडेड के ख़िलाफ़ +5% क्षति और अनुभव अंक।
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), फिर Lucian, झुंड का सरदार (mjolnir_09 140,90)।
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): उसे prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71) से होकर ले जाओ।
+Return to Lucian.	Lucian के पास लौटो।
+^0000FFQuests with rewards^000000	^0000FFइनाम वाले क्वेस्ट^000000
+What would you like to get? Choose the kind, then the page, then the item.	तुम क्या पाना चाहते हो? पहले प्रकार चुनो, फिर पन्ना, फिर आइटम।
+Hats	टोपियाँ
+Masks and glasses	मुखौटे और चश्मे
+Mouth	मुँह
+Armor and the rest	कवच और दूसरे
+^0000FFHats (1/10)^000000	^0000FFटोपियाँ (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFटोपियाँ (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFटोपियाँ (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFटोपियाँ (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFटोपियाँ (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFटोपियाँ (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFटोपियाँ (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFटोपियाँ (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFटोपियाँ (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFटोपियाँ (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	कहाँ: Cherokee, alberta_in (122,53)।
+You need: 20 Evil Horn.	तुम्हें चाहिए: 20 Evil Horn।
+Where: Han Garam, payon_in03 (139,124).	कहाँ: Han Garam, payon_in03 (139,124)।
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	तुम्हें चाहिए: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk।
+Where: Stylish Merchant, alberta (120,53).	कहाँ: Stylish Merchant, alberta (120,53)।
+You need: Silk Ribbon, 50 Heroic Emblem.	तुम्हें चाहिए: Silk Ribbon, 50 Heroic Emblem।
+Where: Headgear Merchant, xmas_in (35,30).	कहाँ: Headgear Merchant, xmas_in (35,30)।
+You need: Cap, 500 Yarn.	तुम्हें चाहिए: Cap, 500 Yarn।
+Where: NekoNeko, payon (115,131).	कहाँ: NekoNeko, payon (115,131)।
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	तुम्हें चाहिए: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny।
+Where: Traveler, morocc (273,79).	कहाँ: यात्री (Traveler), morocc (273,79)।
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	तुम्हें चाहिए: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf।
+Where: Hair Ornament Girl, comodo (228,159).	कहाँ: केश-सज्जा वाली लड़की (Hair Ornament Girl), comodo (228,159)।
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	तुम्हें चाहिए: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin।
+Where: Grampa, alberta_in (28,145).	कहाँ: दादाजी (Grampa), alberta_in (28,145)।
+You need: 10 Tiger's Footskin.	तुम्हें चाहिए: 10 Tiger's Footskin।
+You need: Circlet [1], 20 Glass Bead.	तुम्हें चाहिए: Circlet [1], 20 Glass Bead।
+Where: Kafra Corp. Rep., alberta (23,232).	कहाँ: Kafra Corp. प्रतिनिधि (Kafra Corp. Rep.), alberta (23,232)।
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	तुम्हें चाहिए: 100 Feather, Four Leaf Clover, Pearl, Kitty Band।
+Where: Vending Machine, xmas (115,297).	कहाँ: Vending Machine, xmas (115,297)।
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	तुम्हें चाहिए: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel।
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	तुम्हें चाहिए: Bomb Wick, 50 Matchstick, 100 Royal Jelly।
+Where: Kafra, aldeba_in (88,161).	कहाँ: Kafra, aldeba_in (88,161)।
+You need: Kafra points: 5,000, 7,000 or 10,000.	तुम्हें चाहिए: Kafra अंक: 5,000, 7,000 या 10,000।
+This is a lottery, the prize is random: you may get another item.	यह लॉटरी है, इनाम यादृच्छिक है: कोई दूसरा आइटम भी मिल सकता है।
+Where: Vagrant Cain, xmas (240,297).	कहाँ: आवारा Cain (Vagrant Cain), xmas (240,297)।
+You need: 1000 Bloody Coin.	तुम्हें चाहिए: 1000 Bloody Coin।
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	तुम्हें चाहिए: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale।
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	तुम्हें चाहिए: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe।
+You need: Heart Hairpin, 10 Steel.	तुम्हें चाहिए: Heart Hairpin, 10 Steel।
+You need: Rosary, 500 Destroyed Armor.	तुम्हें चाहिए: Rosary, 500 Destroyed Armor।
+Where: Neris, yuno_in03 (20,18).	कहाँ: Neris, yuno_in03 (20,18)।
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	तुम्हें चाहिए: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny।
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	तुम्हें चाहिए: Coronet, Emperium, 3 Gold, 40,000 zeny।
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	तुम्हें चाहिए: Golden Bell, Emperium, 3 Gold, 20,000 zeny।
+Where: Ipore, geffen (67,87).	कहाँ: Ipore, geffen (67,87)।
+You need: 300 Mushroom Spore.	तुम्हें चाहिए: 300 Mushroom Spore।
+Where: Young man, payon_in01 (56,12).	कहाँ: नौजवान (Young man), payon_in01 (56,12)।
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	तुम्हें चाहिए: 600 Little Evil Horn, 40 Talon of Griffon।
+Where: Trader, aldeba_in (152,166).	कहाँ: व्यापारी (Trader), aldeba_in (152,166)।
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	तुम्हें चाहिए: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny।
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	तुम्हें चाहिए: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf।
+Where: Mystic Lady, payon_in01 (18,10).	कहाँ: रहस्यमयी महिला (Mystic Lady), payon_in01 (18,10)।
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	तुम्हें चाहिए: Cursed Ruby, 200 Feather, Headset, 5,000 zeny।
+Where: Irina, moscovia (211,93).	कहाँ: Irina, moscovia (211,93)।
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	तुम्हें चाहिए: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool।
+You need: Jack be Dandy, Scarlet Dyestuff.	तुम्हें चाहिए: Jack be Dandy, Scarlet Dyestuff।
+Where: Sakjul, rachel (152,131).	कहाँ: Sakjul, rachel (152,131)।
+You need: Beret, 100 Soft Feather, White Dyestuff.	तुम्हें चाहिए: Beret, 100 Soft Feather, White Dyestuff।
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	कहाँ: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119)।
+You need: 1500 Siege Guild Coin.	तुम्हें चाहिए: 1500 Siege Guild Coin।
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	तुम्हें चाहिए: Romantic Gent, 300 Feather of Birds, 500 zeny।
+Where: Black Shadow, mora (114,79).	कहाँ: Black Shadow, mora (114,79)।
+You need: Empty Test Tube.	तुम्हें चाहिए: Empty Test Tube।
+Only at level 99/70.	सिर्फ़ लेवल 99/70 पर।
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	मछली Fishee से बात करो, उसके बताए पोखर से पानी का नमूना लो (bif_fild02) और लौटो।
+Where: Arjen, geffen (129,148).	कहाँ: Arjen, geffen (129,148)।
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	तुम्हें चाहिए: Romantic Flower, 10 Steel, 20,000 zeny।
+Where: Brasilis Girl, brasilis (270,145).	कहाँ: Brasilis की लड़की (Brasilis Girl), brasilis (270,145)।
+You need: Lotus.	तुम्हें चाहिए: Lotus।
+Where: Old dreamer, prt_in (156,24).	कहाँ: बूढ़ा सपने देखने वाला (Old dreamer), prt_in (156,24)।
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	तुम्हें चाहिए: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water।
+You need: Alcohol, 500 Rotten Bandage.	तुम्हें चाहिए: Alcohol, 500 Rotten Bandage।
+Where: Traveler, comodo (273,137).	कहाँ: यात्री (Traveler), comodo (273,137)।
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	तुम्हें चाहिए: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus।
+Where: Hat store girl, alberta (136,79).	कहाँ: Hat store girl, alberta (136,79)।
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	तुम्हें चाहिए: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon।
+Where: Eric, geffen_in (30,71).	कहाँ: Eric, geffen_in (30,71)।
+You need: 40 Steel, Oridecon, Alcohol, Coal.	तुम्हें चाहिए: 40 Steel, Oridecon, Alcohol, Coal।
+You need: 1200 Coral Reef.	तुम्हें चाहिए: 1200 Coral Reef।
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	तुम्हें चाहिए: Helm [1], Angel Wing, 5 Fang of Garm।
+Where: Hero of Orc, in_orcs01 (162,33).	कहाँ: Hero of Orc, in_orcs01 (162,33)।
+You need: Orc Helm.	तुम्हें चाहिए: Orc Helm।
+Where: Zhenbolt, yuno (300,188).	कहाँ: Zhenbolt, yuno (300,188)।
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	तुम्हें चाहिए: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff।
+Where: Merunte, comodo (237,217).	कहाँ: Merunte, comodo (237,217)।
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	तुम्हें चाहिए: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny।
+Where: Tribal Chief Paiko, dew_in01 (15,49).	कहाँ: मुखिया Paiko (Tribal Chief Paiko), dew_in01 (15,49)।
+You need: 15 Cendrawasih Feather.	तुम्हें चाहिए: 15 Cendrawasih Feather।
+Level 60+.	लेवल 60+।
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	झोपड़ी के पास की बातचीत चुपके से सुनो (dew_fild01 57,274), ज्ञानी Kashyapa (dew_in01 22,48) और सरदार से बात करो।
+Hand over the feathers and go to Kashyapa.	पंख दे दो और Kashyapa के पास जाओ।
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	फिर एक-एक करके Satay पहुँचाओ: योद्धा (dew_fild01 78,288), क़बीले का प्रबंधक (dew_fild01 185,300), Krakatau का पहरेदार (dewata 235,56), मंदिर का प्रबंधक (dewata 78,192)।
+Return to the chief after each one.	हर एक के बाद सरदार के पास लौटो।
+Where: Nine Tail, pay_dun03 (48,84).	कहाँ: Nine Tail, pay_dun03 (48,84)।
+You need: 999 Nine Tails.	तुम्हें चाहिए: 999 Nine Tails।
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	तुम्हें चाहिए: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf।
+Where: Master T, yuno_in03 (237,103).	कहाँ: Master T, yuno_in03 (237,103)।
+You need: Lord Kaho's Horn, 1,000,000 zeny.	तुम्हें चाहिए: Lord Kaho's Horn, 1,000,000 zeny।
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	तुम्हें चाहिए: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder।
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	तुम्हें चाहिए: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell।
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	तुम्हें चाहिए: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1]।
+Where: Master Ten, lou_dun03 (150,138).	कहाँ: Master Ten, lou_dun03 (150,138)।
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	तुम्हें चाहिए: Safety Helmet, Candle, Crystal Mirror, 25 Steel।
+Where: Nan Hyang, payon_in03 (8,193).	कहाँ: Nan Hyang, payon_in03 (8,193)।
+You need: Apple of Archer, Book [3].	तुम्हें चाहिए: Apple of Archer, Book [3]।
+Where: Margaret Mary, lhz_in02 (91,38).	कहाँ: Margaret Mary, lhz_in02 (91,38)।
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	तुम्हें चाहिए: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny।
+Where: Du Lian, ecl_in04 (226,231).	कहाँ: Du Lian, ecl_in04 (226,231)।
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	तुम्हें चाहिए: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn।
+Start with the Eclage guard (ecl_fild01 94,322).	Eclage के पहरेदार से शुरू करो (ecl_fild01 94,322)।
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	फिर Yube (eclage 191,200): Yube Dustball के बदले मोमबत्तियाँ देता है।
+Glaces (283,275): the candles.	Glaces (283,275): मोमबत्तियाँ।
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Shul (265,166), Tato (137,169) और Moreng (266,216) से उनकी उम्र पूछो।
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	बूढ़ा आदमी (ecl_in01 60,71), यात्री (ecl_fild01 97,315), बैग का व्यापारी (ecl_in01 70,88), फिर से Moreng, और Glaces।
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Yube का घर (प्रवेश eclage 292,265): Yube, डाकिया (ecl_in01 44,53), Oliver (बलूत), Du Lian।
+Where: Orc Warrior, in_orcs01 (31,93).	कहाँ: Orc Warrior, in_orcs01 (31,93)।
+You need: any number of Orcish Voucher.	तुम्हें चाहिए: Orcish Voucher कितने भी।
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	तुम्हें चाहिए: 150 Fabric, 100 Resin, Cobaltblue Dyestuff।
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	तुम्हें चाहिए: Santa Hat, 100 Oil Paper, 100 Slick Paper।
+Where: Peco Master, aldebaran (177,102).	कहाँ: Peco उस्ताद (Peco Master), aldebaran (177,102)।
+You need: Halo, Gold.	तुम्हें चाहिए: Halo, Gold।
+Where: Salty, prt_fild10 (318,191).	कहाँ: Salty, prt_fild10 (318,191)।
+You need: Help Me Shorty.	तुम्हें चाहिए: Help Me Shorty।
+Where: Teacher, prt_in (38,108).	कहाँ: शिक्षिका (Teacher), prt_in (38,108)।
+You need: Illusion Flower, Hinalle, Aloe, Ment.	तुम्हें चाहिए: Illusion Flower, Hinalle, Aloe, Ment।
+Where: Granny, payon_in01 (99,72).	कहाँ: दादी अम्मा (Granny), payon_in01 (99,72)।
+You need: 4 Skirt of Virgin.	तुम्हें चाहिए: 4 Skirt of Virgin।
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	तुम्हें चाहिए: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur।
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	तुम्हें चाहिए: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf।
+Where: Rich Girl, lighthalzen (182,89).	कहाँ: अमीर लड़की (Rich Girl), lighthalzen (182,89)।
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	तुम्हें चाहिए: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny।
+Where: Netpia, prontera (165,232).	कहाँ: Netpia, prontera (165,232)।
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	तुम्हें चाहिए: Big Ribbon, Ribbon [1], Silk Ribbon।
+Where: Strange Guy, lighthalzen (143,68).	कहाँ: अजीब आदमी (Strange Guy), lighthalzen (143,68)।
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	तुम्हें चाहिए: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny।
+You need: 120 Trunk, 10,000 zeny.	तुम्हें चाहिए: 120 Trunk, 10,000 zeny।
+Where: Pretty Lindsay, xmas (183,267).	कहाँ: प्यारी Lindsay (Pretty Lindsay), xmas (183,267)।
+You need: Raccoon Hat, Smokie Leaf.	तुम्हें चाहिए: Raccoon Hat, Smokie Leaf।
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	तुम्हें चाहिए: 600 Raccoon Leaf, Claw of Desert Wolf।
+You need: Straw Hat, 50 Cactus Needle, Guitar.	तुम्हें चाहिए: Straw Hat, 50 Cactus Needle, Guitar।
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	तुम्हें चाहिए: 850 Poison Spore, 300 Burnt Tree, Tongue।
+Where: William, moc_ruins (113,181).	कहाँ: William, moc_ruins (113,181)।
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	तुम्हें चाहिए: 50 Trunk, Black Dyestuff, 91,100 zeny।
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	तुम्हें चाहिए: Sakkat, 300 Tough Vines, 300 Piece of Bamboo।
+You need: 1500 Worn-out Prison Uniform.	तुम्हें चाहिए: 1500 Worn-out Prison Uniform।
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	तुम्हें चाहिए: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather।
+Where: Fuzzy Fuzz, xmas (175,156).	कहाँ: Fuzzy Fuzz, xmas (175,156)।
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	तुम्हें चाहिए: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin।
+Where: Ses, geffen (83,189).	कहाँ: Ses, geffen (83,189)।
+You need: Mr. Smile, Scarlet Dyestuff.	तुम्हें चाहिए: Mr. Smile, Scarlet Dyestuff।
+Where: Ghenirhemin, hugel (147,130).	कहाँ: Ghenirhemin, hugel (147,130)।
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	तुम्हें चाहिए: हर एक का एक कार्ड: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny।
+First listen to the story and agree.	पहले कहानी सुनो और हाँ कहो।
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	सब कुछ दे दो और आते रहो: 10 में से 1 का मौक़ा दो बार सफल होना चाहिए।
+Where: Mater, einbech (70,222).	कहाँ: Mater, einbech (70,222)।
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	तुम्हें चाहिए: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny।
+You need: Nutshell, 500 Wing of Dragonfly.	तुम्हें चाहिए: Nutshell, 500 Wing of Dragonfly।
+You need: Stellar, 400 Ectoplasm.	तुम्हें चाहिए: Stellar, 400 Ectoplasm।
+Where: Zealotus, gl_prison1 (137,138).	कहाँ: Zealotus, gl_prison1 (137,138)।
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	तुम्हें चाहिए: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll।
+^0000FFMasks and glasses (1/2)^000000	^0000FFमुखौटे और चश्मे (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFमुखौटे और चश्मे (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	कहाँ: पहलवान (Muscle Man), alde_alche (88,180)।
+You need: 3000 Clock Hand, Mr. Scream.	तुम्हें चाहिए: 3000 Clock Hand, Mr. Scream।
+Where: Old Blacksmith, yuno (241,52).	कहाँ: Old Blacksmith, yuno (241,52)।
+You need: Angel Wing, Elven Ears, 20,000 zeny.	तुम्हें चाहिए: Angel Wing, Elven Ears, 20,000 zeny।
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	तुम्हें चाहिए: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny।
+Where: Alchemist, moc_ruins (118,176).	कहाँ: Alchemist, moc_ruins (118,176)।
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	तुम्हें चाहिए: Geek Glasses, 100 Steel, 50,000 zeny।
+You need: 100 Alice's Apron.	तुम्हें चाहिए: 100 Alice's Apron।
+Where: ? (a nameless NPC), rachel (91,273).	कहाँ: ? (बिना नाम का NPC), rachel (91,273)।
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	तुम्हें चाहिए: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny।
+You need: Evil Wing, Elven Ears, 20,000 zeny.	तुम्हें चाहिए: Evil Wing, Elven Ears, 20,000 zeny।
+Where: Smile Assistance, alberta (113,53).	कहाँ: Smile सहायक (Smile Assistance), alberta (113,53)।
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	तुम्हें चाहिए: 10 Clover, 10 Jellopy, 10 Fluff।
+You need: 20 Iron, Singing Plant, 5,000 zeny.	तुम्हें चाहिए: 20 Iron, Singing Plant, 5,000 zeny।
+You need: Opera Masque, 50 Horrendous Hair.	तुम्हें चाहिए: Opera Masque, 50 Horrendous Hair।
+Where: Blacksmith, geffen_in (144,166).	कहाँ: Blacksmith, geffen_in (144,166)।
+You need: 50 Steel, 2,000 zeny.	तुम्हें चाहिए: 50 Steel, 2,000 zeny।
+^0000FFMouth^000000	^0000FFमुँह^000000
+Where: Boy, lighthalzen (360,313).	कहाँ: लड़का (Boy), lighthalzen (360,313)।
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	तुम्हें चाहिए: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier।
+Where: Kasis, yuno (222,116).	कहाँ: Kasis, yuno (222,116)।
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	तुम्हें चाहिए: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake।
+Where: Dracula, nif_in (104,180).	कहाँ: Dracula, nif_in (104,180)।
+You need: 6 Cursed Water, Sakkat, Coat.	तुम्हें चाहिए: 6 Cursed Water, Sakkat, Coat।
+This is the Familiars quest, all the steps are in Special quests, Essences.	यह फ़ैमिलियर का क्वेस्ट है। सारे कदम "विशेष क्वेस्ट", "सार" में हैं।
+Where: Recruiter Conrad, prt_in (116,20).	कहाँ: भर्ती अधिकारी Conrad (Recruiter Conrad), prt_in (116,20)।
+You need: any number of Wolf Claw, any number of Skel-Bone.	तुम्हें चाहिए: Wolf Claw कितने भी, Skel-Bone कितने भी।
+Where: Pack Leader, mjolnir_09 (140,90).	कहाँ: Pack Leader, mjolnir_09 (140,90)।
+You need: 500 Meat, 10 Holy Water.	तुम्हें चाहिए: 500 Meat, 10 Holy Water।
+This is the Lycans quest, all the steps are in Special quests, Essences.	यह लाइकन का क्वेस्ट है। सारे कदम "विशेष क्वेस्ट", "सार" में हैं।
+Where: Boy, payon_in02 (25,71).	कहाँ: लड़का (Boy), payon_in02 (25,71)।
+You need: 5 Ora Ora.	तुम्हें चाहिए: 5 Ora Ora।
+^0000FFWeapons^000000	^0000FFहथियार^000000
+Daggers	खंजर
+Swords	तलवारें
+Spears	भाले
+Axes	कुल्हाड़ियाँ
+Maces and staves	गदाएँ और छड़ियाँ
+Bows	धनुष
+Knuckles	मुष्टिकाएँ
+Instruments, whips and books	वाद्य, कोड़े और किताबें
+Guns	बंदूकें
+Shurikens and the rest	shuriken और दूसरे
+^0000FFDaggers (1/3)^000000	^0000FFखंजर (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFखंजर (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFखंजर (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	कहाँ: Cougar Gai, que_ng (30,65)।
+You need: 5 Cyfar, 1 Phracon.	तुम्हें चाहिए: 5 Cyfar, 1 Phracon।
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Ninja बनने का इनाम। कदम "कहाँ से शुरू करें?", "पेशा चुनना" में हैं।
+Where: Craftsman Kaibara, que_ng (72,34).	कहाँ: Craftsman Kaibara, que_ng (72,34)।
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	तुम्हें चाहिए: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny।
+Where: Waltboughst, niflheim (331,72).	कहाँ: Waltboughst, niflheim (331,72)।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Muscovite, Agate, Citrine।
+Level 80+.	लेवल 80+।
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	NPC से बात करो, फिर Bill Thayer से (aldebaran 178,239)।
+Return and type exactly: All the successful men in the history tried their best!	लौटकर बिल्कुल ऐसे ही लिखो: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	आइटम दो और फिर Bill Thayer के पास जाओ: वह बताएगा कि कौन-से पत्थर चाहिए।
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	पत्थर-काग़ज़-कैंची में 3 में से 2 बार जीतो (हारने पर 30 पत्थर कम)।
+You get one of the two: Byeollungum or Combat Knife.	दो में से एक मिलेगा: Byeollungum या Combat Knife।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Pyroxene, Turquoise, Phlogopite।
+You get one of the two: Exorciser or Grand Cross.	दो में से एक मिलेगा: Exorciser या Grand Cross।
+Where: Rogue Guildsman, in_rogue (363,122).	कहाँ: Rogue गिल्ड सदस्य (Rogue Guildsman), in_rogue (363,122)।
+You need: the Rogue profession quest.	तुम्हें चाहिए: Rogue पेशे का क्वेस्ट।
+Given together with the profession if your job level is 40-49.	पेशे के साथ मिलता है, अगर जॉब लेवल 40-49 है।
+Given together with the profession if you come at job level 50.	पेशे के साथ मिलता है, अगर तुम जॉब लेवल 50 पर आओ।
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	तुम्हें चाहिए: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny।
+Where: Mysterious Man, pay_fild08 (218,283).	कहाँ: रहस्यमयी आदमी (Mysterious Man), pay_fild08 (218,283)।
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	तुम्हें चाहिए: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium।
+Where: Young Man, morocc (248,159).	कहाँ: नौजवान (Young Man), morocc (248,159)।
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	तुम्हें चाहिए: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers।
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	तुम्हें चाहिए: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny।
+You need: 30 Steel, Old Hilt, 20,000 zeny.	तुम्हें चाहिए: 30 Steel, Old Hilt, 20,000 zeny।
+Where: a knife on the ground, gon_fild01 (245,257).	कहाँ: ज़मीन पर चाकू, gon_fild01 (245,257)।
+You need: nothing.	तुम्हें चाहिए: कुछ नहीं।
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Han Ran Jiao से बात करो (gonryun 237,226) और इस खाने पर चाकू उठाओ।
+You can keep the knife or give it back and get potions.	चाकू अपने पास रख सकते हो, या लौटाकर पोशन ले सकते हो।
+Where: Digotz, lhz_in02 (201,210).	कहाँ: Digotz, lhz_in02 (201,210)।
+Level 50+.	लेवल 50+।
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Digotz और Maku से बात करो (lighthalzen 337,232), दोनों के बीच आते-जाते रहो जब तक वे तुम्हें Juno न भेज दें।
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	वहाँ छात्र (yuno_in04 107,14 and 96,106) और किताबें (yuno_in04 168,117) हैं, जिनमें Friend's Diary है।
+Take the diary to Maku and return to Digotz.	डायरी Maku के पास ले जाओ और Digotz के पास लौटो।
+Where: Hibilaithan, umbala (163,257).	कहाँ: Hibilaithan, umbala (163,257)।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Muscovite।
+Level 70+.	लेवल 70+।
+The NPC thinks of a monster.	NPC एक मॉन्स्टर सोचता है।
+If you guess it, you get the weapon.	सही अंदाज़ा लगाया तो हथियार मिलेगा।
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	ग़लत हुआ तो 10 पत्थर कम, फिर कोशिश करो। Umbala की भाषा का क्वेस्ट चाहिए (सरदार, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds)।
+Where: Suspicious Guy, geffen (146,148).	कहाँ: संदिग्ध आदमी (Suspicious Guy), geffen (146,148)।
+You need: 9,400 zeny.	तुम्हें चाहिए: 9,400 zeny।
+The NPC simply sells it.	NPC इसे सीधे बेच देता है।
+Where: Thief Trainer, moc_ruins (66,164).	कहाँ: Thief Trainer, moc_ruins (66,164)।
+You need: 10 Feather of Birds.	तुम्हें चाहिए: 10 Feather of Birds।
+A lesson for Thieves: listen to the trainer and do the tasks.	Thief के लिए पाठ: प्रशिक्षक की बात सुनो और काम पूरा करो।
+Where: Master Weapon Craftsman, que_ng (23,70).	कहाँ: Master Weapon Craftsman, que_ng (23,70)।
+You need: Hakujin [1], Opal.	तुम्हें चाहिए: Hakujin [1], Opal।
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	तुम्हें चाहिए: 30 Steel, 10 Aquamarine, 48,000 zeny।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Biotite।
+^0000FFSwords (1/2)^000000	^0000FFतलवारें (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFतलवारें (2/2)^000000
+Where: Tabezthan, um_in (156,77).	कहाँ: Tabezthan, um_in (156,77)।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Phlogopite।
+Where: Sir Gray, prt_in (87,92).	कहाँ: सर Gray (Sir Gray), prt_in (87,92)।
+You need: Steel.	तुम्हें चाहिए: Steel।
+Where: Hein, niflheim (187,280).	कहाँ: Hein, niflheim (187,280)।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Citrine, Pyroxene, Phlogopite।
+Return and type exactly: to forge a good weapon.	लौटकर बिल्कुल ऐसे ही लिखो: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	दो में से एक मिलेगा: Dragon Slayer या Schweizersabel।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Turquoise, Biotite, Rose Quartz।
+You get one of the two: Edge or Excalibur.	दो में से एक मिलेगा: Edge या Excalibur।
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	तुम्हें चाहिए: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet।
+You need: many items at every step.	तुम्हें चाहिए: हर कदम पर बहुत सारे आइटम।
+The long quest of the Doomed Swords.	प्रलय की तलवार के बारे में एक लंबा क्वेस्ट।
+Level 26+, job level 21+.	लेवल 26+, जॉब लेवल 21+।
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	चरण 1, Comodo: छुट्टी मनाने वाले (comodo 206,310), सरदार (cmd_in02 32,140), फिर छुट्टी मनाने वाले, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), फिर Hullaris।
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	चरण 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, फिर Cobweb।
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	चरण 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell।
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, फिर 2 Brigan, Phracon।
+The hut (mjolnir_02 170,193).	झोपड़ी (mjolnir_02 170,193)।
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	चरण 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion।
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	बूढ़ा आदमी (payon 248,159): 20 Yellow Potion, फिर Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind।
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	चरण 5: नौजवान: ठीक 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper।
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	इनाम यादृच्छिक है: Grimtooth 50%, Mysteltainn 30%, Executioner 20%।
+Where: Blacksmith, geffen_in (71,112).	कहाँ: Blacksmith, geffen_in (71,112)।
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	तुम्हें चाहिए: Green Potion, Yggdrasil Seed, ज़्यादा से ज़्यादा 3 Aloe, ज़्यादा से ज़्यादा 10 Witched Starsand, ज़्यादा से ज़्यादा 5 Burning Heart, ज़्यादा से ज़्यादा 5 Ice Cubic, कभी-कभी Witherless Rose; अंत में Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal।
+Level 51+.	लेवल 51+।
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: मुखिया (gon_in 17,93), मालकिन (152,35), ख़ुमारी वाला मेहमान (165,16, Green Potion), फिर मुखिया।
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	gon_dun01, gon_dun02 और gon_dun03 में निशान ढूँढो, फिर शव (gon_dun03 62,222)।
+Return to the chief, from there to the stranger (gonryun 100,241).	मुखिया के पास लौटो, वहाँ से अजनबी के पास जाओ (gonryun 100,241)।
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Geffen में लोहार, लड़की (geffen_in 106,106), नौजवान (prontera 275,86), लड़की (yuno 208,164), दरवाज़ा (yuno_in01 104,94) और डॉक्टर (yuno_in01 99,101) जो Aloevera बनाता है।
+Take it to the girl in Geffen and return to the blacksmith with the materials.	उसे Geffen की लड़की के पास ले जाओ और सामग्री लेकर लोहार के पास लौटो।
+Where: Bazo, umbala (117,285).	कहाँ: Bazo, umbala (117,285)।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Citrine।
+If you do not, minus 10 stones, try again.	ग़लत हुआ तो 10 पत्थर कम, फिर कोशिश करो।
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	तुम्हें चाहिए: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium।
+You need: 100 Heroic Emblem.	तुम्हें चाहिए: 100 Heroic Emblem।
+Where: Sushi Master, ama_in01 (162,17).	कहाँ: Sushi Master, ama_in01 (162,17)।
+You need: 100 Heart of Mermaid.	तुम्हें चाहिए: 100 Heart of Mermaid।
+Where: Shurank, izlude_in (82,163).	कहाँ: Shurank, izlude_in (82,163)।
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Swordman का प्रशिक्षण: Bash 10, फिर Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break।
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	रास्ते में तुम शूरवीर Dequ'ee के पास संदेश ले जाओगे (geffen 154,143)।
+You get the sword at the end.	तलवार अंत में मिलेगी।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Peridot।
+Where: the treasure chest, moc_fild18 (108,116).	कहाँ: ख़ज़ाने का संदूक, moc_fild18 (108,116)।
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	तुम्हें चाहिए: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento।
+The quest of the treasure of the Nameless Island.	Nameless Island का ख़ज़ाने वाला क्वेस्ट।
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	फटेहाल आदमी (morocc 143,63), Z गिरोह (morocc 102,298), संदूक (moc_fild18 108,116), फिर Z गिरोह, छिपा हुआ आदमी (comodo 339,224)।
+Come to the chest in a group of 2 or more and type OpenSesame.	2 या ज़्यादा लोगों की पार्टी में संदूक के पास जाओ और OpenSesame लिखो।
+If it does not open, type UnlockTreasure.	न खुले तो UnlockTreasure लिखो।
+^0000FFSpears^000000	^0000FFभाले^000000
+Where: Kayron, niflheim (240,193).	कहाँ: Kayron, niflheim (240,193)।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Phlogopite, Pyroxene, Rose Quartz।
+Return and type exactly: You are helpless.	लौटकर बिल्कुल ऐसे ही लिखो: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	दो में से एक मिलेगा: Longinus's Spear या Brionac।
+Where: Reyghema, niflheim (99,268).	कहाँ: Reyghema, niflheim (99,268)।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Biotite, Agate, Citrine।
+Return and type exactly: That means that you never regret anything!	लौटकर बिल्कुल ऐसे ही लिखो: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	दो में से एक मिलेगा: Tjungkuletti या Brocca।
+^0000FFAxes^000000	^0000FFकुल्हाड़ियाँ^000000
+Where: Guarnien, alberta_in (70,51).	कहाँ: Guarnien, alberta_in (70,51)।
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Merchant का प्रशिक्षण: Enlarge Weight Limit 4 और Item Appraisal।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Peridot, Turquoise, Agate।
+You get one of the two: Great Axe or Guillotine.	दो में से एक मिलेगा: Great Axe या Guillotine।
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	तुम्हें चाहिए: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Rose Quartz।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Pyroxene।
+Where: Gomer, yuno (179,174).	कहाँ: Gomer, yuno (179,174)।
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	तुम्हें चाहिए: 200 Steel, 30 Flexible Tube, 1 Brocca।
+For Blacksmiths and Whitesmiths.	Blacksmith और Whitesmith के लिए।
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	सब कुछ लाओ और आख़िरी विकल्प चुनो। 150 Steel तुम्हें वापस मिलेंगे, और कुल्हाड़ी के साथ Pile Bunker भी।
+^0000FFMaces and staves^000000	^0000FFगदाएँ और छड़ियाँ^000000
+Where: Priest Praupin, prt_church (179,15).	कहाँ: Priest Praupin, prt_church (179,15)।
+You need: Receipt.	तुम्हें चाहिए: Receipt।
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Acolyte का प्रशिक्षण: Sister Aste से रसीद लो (prt_monk 230,106), वह पाठों के अंत में देती है।
+Give it to Praupin and choose Clubs.	इसे Praupin को दो और Clubs चुनो।
+You need: 2000 Bloody Coin.	तुम्हें चाहिए: 2000 Bloody Coin।
+You need: 50 Steel, 30 Flexible Tube, Brocca.	तुम्हें चाहिए: 50 Steel, 30 Flexible Tube, Brocca।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Agate।
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	तुम्हें चाहिए: पहले 10 Gold, 50 Steel, 10 Emperium; फिर 30 पत्थर: Turquoise।
+Give it to Praupin and choose Maces.	इसे Praupin को दो और Maces चुनो।
+Where: New Mage Manager, geffen (67,180).	कहाँ: New Mage Manager, geffen (67,180)।
+You need: 10 Chrysalis.	तुम्हें चाहिए: 10 Chrysalis।
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Mage का प्रशिक्षण: पाठ सुनो और 10 Chrysalis लाओ।
+You get the staff after the last lesson.	छड़ी आख़िरी पाठ के बाद मिलेगी।
+^0000FFBows^000000	^0000FFधनुष^000000
+Where: Archer Guildsman, payon_in02 (64,71).	कहाँ: Archer गिल्ड सदस्य (Archer Guildsman), payon_in02 (64,71)।
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	तुम्हें चाहिए: Fine-grained Trunk कितने भी, Solid Trunk कितने भी, Barren Trunk कितने भी, Trunk कितने भी।
+Where: Hunter Guildsman, hu_in01 (386,373).	कहाँ: Hunter गिल्ड सदस्य (Hunter Guildsman), hu_in01 (386,373)।
+You need: the Hunter profession quest.	तुम्हें चाहिए: Hunter पेशे का क्वेस्ट।
+Where: Raiden Karus, pay_arche (103,165).	कहाँ: Raiden Karus, pay_arche (103,165)।
+You need: 10 Tentacle, 1 Crystal Blue.	तुम्हें चाहिए: 10 Tentacle, 1 Crystal Blue।
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Archer का प्रशिक्षण, जॉब लेवल 5-39: Owl's Eye 3, फिर Vulture's Eye और Double Strafe।
+The materials drop in the Byalan dungeon.	सामग्री Byalan की गुफा में गिरती है।
+You need: Necklace of Wisdom.	तुम्हें चाहिए: Necklace of Wisdom।
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	तुम्हें चाहिए: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, फिर हर एक 30 पत्थर: Muscovite, Rose Quartz, Peridot।
+You get one of the two: Berserk or Rudra Bow.	दो में से एक मिलेगा: Berserk या Rudra Bow।
+^0000FFKnuckles^000000	^0000FFमुष्टिकाएँ^000000
+Where: Master Rodrigo, umbala (67,144).	कहाँ: Master Rodrigo, umbala (67,144)।
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	यह "कैपोईरा की कहानी" है। सारे कदम "विशेष क्वेस्ट", "टोपियाँ और हथियार" में हैं।
+Where: Sensei Moohae, monk_in (99,58).	कहाँ: गुरु Moohae (Sensei Moohae), monk_in (99,58)।
+You need: the Monk profession quest.	तुम्हें चाहिए: Monk पेशे का क्वेस्ट।
+^0000FFInstruments, whips and books^000000	^0000FFवाद्य, कोड़े और किताबें^000000
+Where: High Bishop, prt_church (16,41).	कहाँ: High Bishop, prt_church (16,41)।
+You need: the Priest profession quest.	तुम्हें चाहिए: Priest पेशे का क्वेस्ट।
+Where: History Professor, yuno_in03 (62,176).	कहाँ: History Professor, yuno_in03 (62,176)।
+You need: the Sage profession quest.	तुम्हें चाहिए: Sage पेशे का क्वेस्ट।
+Given during the exam by the history professor.	इसे परीक्षा के दौरान इतिहास का प्रोफ़ेसर देता है।
+Where: Biology Professor, yuno_in03 (32,102).	कहाँ: Biology Professor, yuno_in03 (32,102)।
+Given during the exam by the biology professor.	इसे परीक्षा के दौरान जीव विज्ञान का प्रोफ़ेसर देता है।
+Where: Physics Professor, yuno_in03 (244,31).	कहाँ: Physics Professor, yuno_in03 (244,31)।
+Given during the exam by the physics professor.	इसे परीक्षा के दौरान भौतिकी का प्रोफ़ेसर देता है।
+Where: Bijou, job_duncer (95,93).	कहाँ: Bijou, job_duncer (95,93)।
+You need: the Dancer profession quest.	तुम्हें चाहिए: Dancer पेशे का क्वेस्ट।
+Where: Calla, ein_in01 (31,138).	कहाँ: Calla, ein_in01 (31,138)।
+You need: Flower.	तुम्हें चाहिए: Flower।
+^0000FFGuns (1/2)^000000	^0000FFबंदूकें (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFबंदूकें (2/2)^000000
+Where: Lab Director, que_ng (149,178).	कहाँ: Lab Director, que_ng (149,178)।
+You need: 100,000 zeny.	तुम्हें चाहिए: 100,000 zeny।
+Where: F. Harrison, lighthalzen (205,284).	कहाँ: F. Harrison, lighthalzen (205,284)।
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	तुम्हें चाहिए: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1]।
+You need: Butcher in the bag.	तुम्हें चाहिए: बैग में Butcher।
+Gunslinger, level 68+.	Gunslinger, लेवल 68+।
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Butcher दिखाओ: NPC उसे बिगाड़ देगा और बदले में Crimson Bolt देगा।
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Butcher वापस पाने के लिए एक ही तरह के 30 गोले Lab Director के पास ले जाओ (que_ng 149,178), फिर Harrison के पास: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal और वही Crimson Bolt।
+Where: Vanessa, que_ng (185,180).	कहाँ: Vanessa, que_ng (185,180)।
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	तुम्हें चाहिए: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny।
+You need: Finger [1], 5 Oridecon.	तुम्हें चाहिए: Finger [1], 5 Oridecon।
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	तुम्हें चाहिए: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny।
+Gunslinger, level 55+.	Gunslinger, लेवल 55+।
+Ask about the Drifter, bring everything and come once more.	Drifter के बारे में पूछो, सब कुछ लाओ और एक बार फिर आओ।
+Where: Garrison, que_ng (182,85).	कहाँ: Garrison, que_ng (182,85)।
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	तुम्हें चाहिए: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny।
+You need: Garrison [1].	तुम्हें चाहिए: Garrison [1]।
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	तुम्हें चाहिए: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1]।
+Where: Ingrid, que_ng (187,163).	कहाँ: Ingrid, que_ng (187,163)।
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	तुम्हें चाहिए: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny।
+^0000FFShurikens and the rest^000000	^0000FFshuriken और दूसरे^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	तुम्हें चाहिए: Spirit of Kamaitachi [2], 100 Broken Shuriken।
+Where: Tetsu, que_ng (22,62).	कहाँ: Tetsu, que_ng (22,62)।
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	तुम्हें चाहिए: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny।
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	तुम्हें चाहिए: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny।
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	तुम्हें चाहिए: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny।
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	तुम्हें चाहिए: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny।
+Where: Gatti, dew_fild01 (127,240).	कहाँ: Gatti, dew_fild01 (127,240)।
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	तुम्हें चाहिए: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt।
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	तुम्हें चाहिए: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt।
+You need: Keris [1], 100,000 zeny.	तुम्हें चाहिए: Keris [1], 100,000 zeny।
+You need: Murasame [2], Garnet.	तुम्हें चाहिए: Murasame [2], Garnet।
+^0000FFArmor and the rest^000000	^0000FFकवच और दूसरे^000000
+Body armor	शरीर का कवच
+Shields	ढालें
+Garments	लबादे
+Footwear	जूते
+Accessories	गहने
+^0000FFBody armor^000000	^0000FFशरीर का कवच^000000
+Where: Master Tailor, mora (105,176).	कहाँ: उस्ताद दर्ज़ी (Master Tailor), mora (105,176)।
+You need: Mora Coin.	तुम्हें चाहिए: Mora Coin।
+Where: Master Armor Craftsman, que_ng (21,72).	कहाँ: Master Armor Craftsman, que_ng (21,72)।
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	तुम्हें चाहिए: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale।
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Mage के प्रशिक्षण का अगला भाग: Thief गिल्ड का काम (Morroc के पिरामिड में Eirhan)।
+You also get 3,000 zeny.	साथ में 3,000 zeny भी मिलेंगे।
+You need: Special Ninja Suit [1], 10 Dark Piece.	तुम्हें चाहिए: Special Ninja Suit [1], 10 Dark Piece।
+Where: Tutorial Instructor, moc_para01 (34,178).	कहाँ: ट्यूटोरियल प्रशिक्षक (Tutorial Instructor), moc_para01 (34,178)।
+You need: 10 Jellopy.	तुम्हें चाहिए: 10 Jellopy।
+You need: Universal Catalog (200 zeny), 10 Jellopy.	तुम्हें चाहिए: Universal Catalog (200 zeny), 10 Jellopy।
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Eden मुख्यालय में पहले पाठ। देखो "कहाँ से शुरू करें?", "Eden समूह"।
+^0000FFShields^000000	^0000FFढालें^000000
+Where: Boshuu, que_ng (28,50).	कहाँ: Boshuu, que_ng (28,50)।
+You need: Guard [1], Arm Guard, 10,000 zeny.	तुम्हें चाहिए: Guard [1], Arm Guard, 10,000 zeny।
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	तुम्हें चाहिए: Fox Wrist Guard [1], 100 Crystal Fragment।
+Where: Basshu, que_ng (28,45).	कहाँ: Basshu, que_ng (28,45)।
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	तुम्हें चाहिए: Mirror Shield, Arm Guard, 20,000 zeny।
+Where: Toshu, que_ng (27,18).	कहाँ: Toshu, que_ng (27,18)।
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	तुम्हें चाहिए: बिना स्लॉट वाला Improved Arm Guard, Buckler [1], 40,000 zeny।
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Ninja के लिए। मौक़ा 5 में से 3 है; असफल होने पर सामग्री चली जाती है।
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	उसका भाई Basshu (que_ng 28,45) बिना स्लॉट वाली ढालें बनाता है: Arm Guard, Mirror Shield, 20,000 zeny।
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	तुम्हें चाहिए: Fox Wrist Guard [1], 10 Blood Of Wolf।
+^0000FFGarments^000000	^0000FFलबादे^000000
+Where: Fallen Angel, mal_in01 (15,16).	कहाँ: पतित फ़रिश्ता (Fallen Angel), mal_in01 (15,16)।
+You need: 1,000,000 zeny.	तुम्हें चाहिए: 1,000,000 zeny।
+Where: Inspector Doha, mid_campin (168,170).	कहाँ: Inspector Doha, mid_campin (168,170)।
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	तुम्हें चाहिए: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone।
+Where: Merry Badger, moc_para01 (13,22).	कहाँ: Merry Badger, moc_para01 (13,22)।
+You need: any number of Eden Merit Badge.	तुम्हें चाहिए: Eden Merit Badge कितने भी।
+Where: Dark Luhir, moc_para01 (179,27).	कहाँ: Dark Luhir, moc_para01 (179,27)।
+You need: 930 zeny.	तुम्हें चाहिए: 930 zeny।
+Where: Strife, prontera (216,70).	कहाँ: Strife, prontera (216,70)।
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	जब तक तुम Novice हो, इस NPC से बात करो और कहो कि तुम ज़्यादा ताक़तवर बनना चाहते हो।
+Take a profession and return.	पेशा लो और लौटो।
+The first lesson of the Swordman training: learn Bash 10 and return.	Swordman के प्रशिक्षण का पहला पाठ: Bash 10 सीखो और लौटो।
+^0000FFFootwear^000000	^0000FFजूते^000000
+Where: The Blacksmith, moscovia (178,127).	कहाँ: लोहार (The Blacksmith), moscovia (178,127)।
+You need: 25 Steel.	तुम्हें चाहिए: 25 Steel।
+Where: Chief, gon_in (17,93).	कहाँ: मुखिया (Chief), gon_in (17,93)।
+You need: Haedonggum [1].	तुम्हें चाहिए: Haedonggum [1]।
+Where: Hugin's Butler, glast_01 (210,273).	कहाँ: Hugin का बटलर (Hugin's Butler), glast_01 (210,273)।
+You need: Temporal Crystal.	तुम्हें चाहिए: Temporal Crystal।
+^0000FFAccessories (1/3)^000000	^0000FFगहने (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFगहने (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFगहने (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	कहाँ: मंत्री Ahat (Minister Ahat), dic_in01 (300,280)।
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	तुम्हें चाहिए: 3 Proof Of Sapha's Honor, Hard Bloodstain, Frozen Piece Of Skin और Cursed Magical Stone, हर एक 10।
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), बिल्ली BK (dic_fild01 231,174), दरार, फिर Shay।
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	3 Proof जमा करो, Adventurer Clerk को दो (dic_in01 42,264) और ऊपर मंत्री के पास जाओ।
+Do the task of his assistant (dic_in01 294,276) and return.	उसके सहायक का काम पूरा करो (dic_in01 294,276) और लौटो।
+Where: Frede, dic_in01 (165,104).	कहाँ: Frede, dic_in01 (165,104)।
+You need: 30 Small Bradium.	तुम्हें चाहिए: 30 Small Bradium।
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, Ring of the Ancient Wise King चाहिए।
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	सड़क पर Frede की मदद करो (dicastes01 117,262), फिर गुफा में उसके दोस्तों से मिलो: Brian, Tyler, John, Rose, Bain, Lash।
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Bouy से bradium लो (dic_in01 349,129), दोस्तों को पहुँचाओ और लौटो।
+Where: Chief Balrog, morocc (159,113).	कहाँ: मुखिया Balrog (Chief Balrog), morocc (159,113)।
+You need: 30 Live Coal, then 50 Ice Heart.	तुम्हें चाहिए: 30 Live Coal, फिर 50 Ice Heart।
+Start with the Continental Official (morocc 176,103).	Continental Official से शुरू करो (morocc 176,103)।
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	सामग्री कमांडर को दो और उसका काग़ज़ पहरेदार को दिखाओ (moc_fild20 354,183)।
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	moc_fild21 (178,239) में बुराई की टुकड़ी को हराओ और दरार में Piece of Morocc Skin पाओ।
+Return and choose one reward of three. This one: HP +50 and attack speed.	लौटकर तीन में से एक इनाम चुनो। यह वाला: HP +50 और हमले की गति।
+Return and choose one reward of three. This one: CRI +5.	लौटकर तीन में से एक इनाम चुनो। यह वाला: CRI +5.
+Where: Fisherman, ayothaya (253,99).	कहाँ: मछुआरा (Fisherman), ayothaya (253,99)।
+You need: 1 Monster Food and 50 zeny for each try.	तुम्हें चाहिए: 1 Monster Food और हर कोशिश पर 50 zeny।
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Powerful-Looking Woman से शुरू करो (ayothaya 233,105) और मछली पकड़ने जाओ।
+The catch is random.	क्या पकड़ में आएगा, यह यादृच्छिक है।
+When you catch an Engagement Ring, the fishing is over.	Engagement Ring मिलते ही मछली पकड़ना ख़त्म।
+Where: Hiel, ecl_in04 (109,215).	कहाँ: Hiel, ecl_in04 (109,215)।
+You need: Ettlang Keepsake, 10 Splendide Coin.	तुम्हें चाहिए: Ettlang Keepsake, 10 Splendide Coin।
+Where: a hidden spot, ecl_tdun01 (60,56).	कहाँ: छिपी हुई जगह, ecl_tdun01 (60,56)।
+You need: Golden Leaf, Old Left Lapine.	तुम्हें चाहिए: Golden Leaf, Old Left Lapine।
+Where: Chief of Staff, ecl_in03 (245,93).	कहाँ: चीफ़ ऑफ़ स्टाफ़ (Chief of Staff), ecl_in03 (245,93)।
+You need: help the people of Eclage.	तुम्हें चाहिए: Eclage के लोगों की मदद।
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	यात्रियों (ecl_in01 32,52) और पहरेदार (ecl_in01 82,70) से बात करो, फिर Chief of Staff और Mayor Kardui (ecl_in03 41,90) से।
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	एक काम करो: Roy (ecl_fild01 205,86), Leo (eclage 112,40) या पहरेदार (ecl_in01 82,70)।
+Return to the mayor, then to the Chief of Staff.	मेयर के पास लौटो, फिर Chief of Staff के पास।
+Where: Cat Gamers Director, mal_in01 (31,210).	कहाँ: Cat Gamers निदेशक (Cat Gamers Director), mal_in01 (31,210)।
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	निदेशक, अजीब बिल्ली (malangdo 127,111) और खिलाड़ियों से बात करो: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119)।
+Agree to be a training partner and return in an hour.	अभ्यास का साथी बनने को राज़ी हो जाओ और एक घंटे बाद लौटो।
+Where: Aged Stranger, mosk_fild01 (86,104).	कहाँ: बूढ़ा अजनबी (Aged Stranger), mosk_fild01 (86,104)।
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	तुम्हें चाहिए: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, फिर 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur।
+The whale island quest.	व्हेल द्वीप का क्वेस्ट।
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), उसके जहाज़ पर सफ़र।
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	द्वीप पर अजनबी से बात करो, एक बार फिर जहाज़ से जाओ, सामग्री लाओ और तब तक आते रहो जब तक वह काम पूरा न कर ले।
+You need: 20 Frost Giant Blood, 20 Golem Stone.	तुम्हें चाहिए: 20 Frost Giant Blood, 20 Golem Stone।
+Where: the box in the cube, lhz_cube (248,193).	कहाँ: घन में डिब्बा, lhz_cube (248,193)।
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	कमरों की तलाशी लो (lhz_cube): काग़ज़, चित्र, डिब्बे, पीपे, जनरेटर, मेज़, बिस्तर, ट्रॉफ़ी, अलमारी और फ़्लास्क।
+You will find three shapes.	तुम्हें तीन आकृतियाँ मिलेंगी।
+At the box type Oval, Cube and Polygon, each into its own hole.	डिब्बे पर Oval, Cube और Polygon लिखो, हर एक को उसके छेद में।
+Where: Adventurer Clerk, dic_in01 (42,264).	कहाँ: Adventurer Clerk, dic_in01 (42,264)।
+You need: Ring of the Ancient Wise King.	तुम्हें चाहिए: Ring of the Ancient Wise King।
+First do the expedition quest in the camp (mid_camp).	पहले शिविर में अभियान दल का क्वेस्ट पूरा करो (mid_camp)।
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) तुम्हें Sapha के दूत के पास भेजेगा।
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Vyhannus से बात करो, फिर Captain Avalanche से (man_in01 315,52)।
+Get to El Dicastes and register with the clerk.	El Dicastes जाओ और अधिकारी के पास पंजीकरण करो।
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	कहाँ: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37)।
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	तुम्हें चाहिए: 6 Proof Of Sapha's Honor, Light Of El Discastes।
+Where: Old Scholar Tyus, morocc_in (116,101).	कहाँ: Old Scholar Tyus, morocc_in (116,101)।
+You need: Complete Tablet.	तुम्हें चाहिए: Complete Tablet।
+You need: Complete Tablet, Eye of Hellion.	तुम्हें चाहिए: Complete Tablet, Eye of Hellion।
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	कहाँ: Schwartzvalt Mechanic, mid_camp (197,237)।
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	तुम्हें चाहिए: Red-colored Gem, Blue-colored Gem, Unidentified Mineral।
+First join the expedition (Hibba Agip, mid_campin 90,121).	पहले अभियान दल में शामिल हो (Hibba Agip, mid_campin 90,121)।
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	भाषाविद् (mid_campin 168,82), जादूगर (mid_camp 147,256)।
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	रत्न मैदान में हैं: लाल spl_fild02 (27,218), नीला man_fild03 (227,109)।
+Take them to the mage, return to the linguist and the mechanic.	उन्हें जादूगर के पास ले जाओ, फिर भाषाविद् और मिस्त्री के पास लौटो।
+The mage again: you need an Unidentified Mineral.	फिर जादूगर: Unidentified Mineral चाहिए।
+Give the stone to the mechanic and come in an hour.	पत्थर मिस्त्री को दो और एक घंटे बाद आओ।
+Return and choose one reward of three. This one: SP +50 and faster casting.	लौटकर तीन में से एक इनाम चुनो। यह वाला: SP +50 और तेज़ मंत्र।
+Where: Bishop, prt_church (100,128).	कहाँ: Bishop, prt_church (100,128)।
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	तुम्हें चाहिए: दूल्हा: Tuxedo, 1,300,000 zeny, Diamond Ring; दुल्हन: Wedding Dress, 1,200,000 zeny, Diamond Ring।
+A wedding: level 45+.	शादी: लेवल 45+।
+Both sign up, make a group of two and come to the bishop.	दोनों पंजीकरण करो, दो लोगों की पार्टी बनाओ और बिशप के पास जाओ।
+^0000FFOur features^000000	^0000FFहमारी ख़ासियतें^000000
+Elemental mark	तत्व का निशान
+Onslaught	धावा
+Auto-trade	स्वचालित बिक्री
+Mercenaries	भाड़े के सैनिक
+Refining	रिफ़ाइन
+Enchanting	आइटम पर मंत्र
+Renting	आइटम किराए पर
+Web bank and web market	वेब बैंक और वेब बाज़ार
+Storages by command	कमांड से भंडार
+^0000FFElemental mark^000000	^0000FFतत्व का निशान^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	मॉन्स्टर को ग़लत तत्व से मारो, और कमज़ोर तत्व वाला अगला वार दोगुना ज़ोरदार होगा!
+How the mark works	निशान कैसे काम करता है
+Rules of the mark	निशान के नियम
+^0000FFHow the mark works^000000	^0000FFनिशान कैसे काम करता है^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	जो तत्व मॉन्स्टर पर कमज़ोर है (100% से कम), उसका वार उस पर ! निशान लगाता है।
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	अगला वार निशान हटा देता है। अगर उसका तत्व मॉन्स्टर पर ज़ोरदार है (100% से ज़्यादा), तो क्षति दोगुनी होती है: 150% से 300%, 200% से 400%।
+Your companion can make the hit too.	वार तुम्हारे साथी का भी हो सकता है।
+Example: hit a water monster with fire, then with wind.	उदाहरण: पानी के मॉन्स्टर को आग से मारो, फिर हवा से।
+^0000FFRules of the mark^000000	^0000FFनिशान के नियम^000000
+The mark lasts until the next hit.	निशान अगले वार तक रहता है।
+A miss does not remove it.	चूका हुआ वार निशान नहीं हटाता।
+Works with magic too.	जादू के साथ भी काम करता है।
+Only against monsters, not on players and not in castles.	सिर्फ़ मॉन्स्टरों के ख़िलाफ़, खिलाड़ियों पर और किलों में नहीं।
+^0000FFOnslaught^000000	^0000FFधावा^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	एक ही मॉन्स्टर को हथियार से लगातार मारो, और हर वार पिछले से ज़ोरदार होगा!
+How the onslaught works	धावा कैसे काम करता है
+When the streak is reset	सिलसिला कब टूटता है
+^0000FFHow the onslaught works^000000	^0000FFधावा कैसे काम करता है^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	हर सफल वार हमले में 15% जोड़ता है: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	सीमा 200% है, लगातार 8वें वार पर पहुँचती है।
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	हथियार से हमले वाली स्किल जमा की हुई ताक़त खर्च कर देती है और सिलसिला फिर शुरू होता है। इसलिए साधारण वारों से ज़ोर पकड़ो और अंत ज़ोरदार स्किल से करो!
+A miss takes away one step.	चूकने पर एक कदम कम होता है।
+^0000FFWhen the streak is reset^000000	^0000FFसिलसिला कब टूटता है^000000
+You hit another monster.	तुमने किसी दूसरे मॉन्स्टर को मारा।
+You used an attack skill with a weapon.	तुमने हथियार से हमले वाली स्किल इस्तेमाल की।
+You changed the weapon or the arrows.	तुमने हथियार या तीर बदले।
+You died, teleported or left for another map.	तुम मर गए, टेलीपोर्ट किया या दूसरे मैप पर गए।
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	जादू सिलसिले को खर्च नहीं करता। सिर्फ़ मॉन्स्टरों के ख़िलाफ़ काम करता है और तत्व के निशान के साथ जुड़ता है।
+^0000FFAuto-trade^000000	^0000FFस्वचालित बिक्री^000000
+Your shop trades while you sleep!	तुम सोते हो और दुकान चलती रहती है!
+How to turn it on	इसे कैसे चालू करें
+What you should know	जानने लायक बातें
+^0000FFHow to turn it on^000000	^0000FFइसे कैसे चालू करें^000000
+You need a Merchant, a cart and the Vending skill.	तुम्हें Merchant, गाड़ी और स्किल Vending चाहिए।
+Open the shop as usual.	दुकान हमेशा की तरह खोलो।
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	चैट में @autotrade या @at लिखो। गेम बंद हो जाएगा, पर कैरेक्टर खड़ा रहकर बेचता रहेगा।
+^0000FFWhat you should know^000000	^0000FFजानने लायक बातें^000000
+Only this character trades. You can play any other character of the same account at the same time.	सिर्फ़ यही कैरेक्टर बेचता है। उसी अकाउंट के दूसरे कैरेक्टर से तुम साथ-साथ खेल सकते हो।
+The shop stands until everything is sold or until you log in with this character.	दुकान तब तक खुली है जब तक सब न बिक जाए या तुम इसी कैरेक्टर से लॉग इन न करो।
+A server restart does no harm to the shop.	सर्वर का रीस्टार्ट दुकान को नहीं रोकता।
+You get the zeny at once.	zeny तुम्हें तुरंत मिलते हैं।
+The play time limit is not spent.	खेलने के समय की सीमा खर्च नहीं होती।
+^0000FFMercenaries^000000	^0000FFभाड़े के सैनिक^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	30 मिनट के लिए योद्धा को काम पर रखो, और वह तुम्हारे साथ लड़ेगा!
+Where to hire	कहाँ से लें
+Ranks and prices	दर्जे और कीमतें
+Loyalty	वफ़ादारी
+^0000FFWhere to hire^000000	^0000FFकहाँ से लें^000000
+Spearmen: Prontera (41,337).	भालाधारी: Prontera (41,337)।
+Archers: the archer village near Payon (pay_arche 99,167).	धनुर्धर: Payon के पास धनुर्धरों का गाँव (pay_arche 99,167)।
+Swordsmen: Izlude (47,139).	तलवारबाज़: Izlude (47,139)।
+A merchant with potions for mercenaries stands next to each of them.	हर एक के पास सैनिकों के लिए पोशन का व्यापारी है।
+^0000FFRanks and prices^000000	^0000FFदर्जे और कीमतें^000000
+Rank 1: from level 15, 7,000 zeny.	दर्जा 1: लेवल 15 से, 7,000 zeny।
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	दर्जा 2: 25 से, 14,000। दर्जा 3: 35 से, 21,000।
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	दर्जा 4: 45 से, 28,000। दर्जा 5: 55 से, 35,000। दर्जा 6: 65 से, 42,000।
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	दर्जा 7: 75 से, 49,000 और वफ़ादारी 50। दर्जा 8: 85 से, 56,000 और वफ़ादारी 100।
+Rank 9: from 90, 63,000 and loyalty 300.	दर्जा 9: 90 से, 63,000 और वफ़ादारी 300।
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	दर्जा 10: 95 से, बिना zeny के, पर 400 वफ़ादारी खर्च होती है (500 होनी चाहिए)।
+^0000FFLoyalty^000000	^0000FFवफ़ादारी^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	तब बढ़ती है जब सैनिक अपने लेवल या उससे ऊपर के मॉन्स्टर मारता है: 66 पर 1 अंक।
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	कमज़ोर मॉन्स्टर (10 या ज़्यादा लेवल नीचे) नहीं गिने जाते, ताक़तवर कई के बराबर गिने जाते हैं।
+If the mercenary dies: minus 1 point.	सैनिक मर गया: 1 अंक कम।
+Each guild has its own score. See it with the @merc command.	हर गिल्ड की गिनती अलग है। इसे @merc कमांड से देखो।
+^0000FFRefining^000000	^0000FFरिफ़ाइन^000000
+Weapons and armor can be refined up to +20.	हथियार और कवच +20 तक रिफ़ाइन किए जा सकते हैं।
+What you need to refine	रिफ़ाइन के लिए क्या चाहिए
+The safe limit	सुरक्षित सीमा
+HD protection	HD सुरक्षा
+^0000FFWhat you need to refine^000000	^0000FFरिफ़ाइन के लिए क्या चाहिए^000000
+Weapon: Oridecon, from +11 Bradium too.	हथियार: Oridecon, +11 से Bradium भी।
+Armor: Elunium, from +11 Carnium too.	कवच: Elunium, +11 से Carnium भी।
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	लोहार की फ़ीस: हथियार लेवल 1 50 zeny, लेवल 2 200, लेवल 3 5,000, लेवल 4 20,000, कवच 2,000।
+^0000FFThe safe limit^000000	^0000FFसुरक्षित सीमा^000000
+Armor and level 4 weapons: up to +4.	कवच और लेवल 4 के हथियार: +4 तक।
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	लेवल 3 के हथियार: +5 तक, लेवल 2: +6 तक, लेवल 1: +7 तक।
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	उसके बाद मौक़ा 60% से घटकर 10% रह जाता है (लेवल 1-3 के हथियार: 20% तक)।
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX और LUK मौक़ा बढ़ाते हैं। लोहार कोशिश से पहले इसे हमेशा दिखाता है।
+^0000FFHD protection^000000	^0000FFHD सुरक्षा^000000
+A normal refine breaks the item if it fails.	साधारण रिफ़ाइन असफल हो तो आइटम टूट जाता है।
+With HD materials the item does not break, it loses 3 levels.	HD सामग्री से आइटम टूटता नहीं, बल्कि 3 कदम नीचे आता है।
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	हथियार: HD Oridecon और HD Bradium। कवच: HD Elunium और HD Carnium।
+^0000FFEnchanting^000000	^0000FFआइटम पर मंत्र^000000
+An enchantment adds random bonuses to an item. The item never breaks!	मंत्र आइटम को यादृच्छिक बोनस देता है। आइटम कभी नहीं टूटता!
+How enchanting works	मंत्र कैसे काम करता है
+The Enchanter, prices	मंत्र लगाने वाले और कीमतें
+Examples of bonuses	बोनस के उदाहरण
+The master's apprentice	कारीगर का शागिर्द
+What cannot be enchanted	किस पर मंत्र नहीं लगता
+^0000FFHow enchanting works^000000	^0000FFमंत्र कैसे काम करता है^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	आइटम में 4 जगहें होती हैं। जो जगहें कार्ड स्लॉट नहीं घेरते, वे छिपी हैं: मंत्र वहीं जाता है। 1 स्लॉट वाला आइटम 3 बोनस पाता है, 4 स्लॉट वाला कोई नहीं।
+The cells are filled in order, the far ones give a stronger bonus.	जगहें क्रम से भरती हैं; सबसे दूर वाली जगह ज़्यादा ज़ोरदार बोनस देती है।
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	बोनस यादृच्छिक है। पसंद न आए तो उसी कीमत पर बदलो: बदलना हमेशा सफल होता है।
+^0000FFThe Enchanter, prices^000000	^0000FFमंत्र लगाने वाले और कीमतें^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch और Lighthalzen में लोहारों के पास खड़ा है।
+1st cell: 100,000 zeny, always works.	जगह 1: 100,000 zeny, हमेशा सफल।
+2nd: 300,000 zeny, chance 70%.	जगह 2: 300,000 zeny, मौक़ा 70%।
+3rd and 4th: 500,000 zeny each, chance 40%.	जगह 3 और 4: हर एक 500,000 zeny, मौक़ा 40%।
+If it fails, you lose only the zeny.	असफल होने पर सिर्फ़ zeny जाते हैं।
+^0000FFExamples of bonuses^000000	^0000FFबोनस के उदाहरण^000000
+Weapon: strength, attack, damage by race, attack speed.	हथियार: ताक़त, हमला, नस्लों के ख़िलाफ़ क्षति, हमले की गति।
+Shield and armor: health, protection from an element or a race.	ढाल और कवच: स्वास्थ्य, किसी तत्व या नस्ल से बचाव।
+Shoes: running speed.	जूते: दौड़ने की गति।
+^0000FFThe master's apprentice^000000	^0000FFकारीगर का शागिर्द^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Prontera का Apprentice Craftsman कवच को +1 से +3 तक यादृच्छिक स्टैट देता है, 400,000 zeny में।
+^0000FFWhat cannot be enchanted^000000	^0000FFकिस पर मंत्र नहीं लगता^000000
+Forged and named items.	बनाए हुए और नाम वाले आइटम।
+Rented items.	किराए के आइटम।
+Items that only MVPs drop.	आइटम जो सिर्फ़ MVP गिराते हैं।
+^0000FFRenting^000000	^0000FFआइटम किराए पर^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	अच्छे आइटम के लिए zeny नहीं हैं? किराए पर लो! और जो काम का नहीं, उसे किराए पर देकर कमाओ।
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen और Juno में Kafra के पास खड़ा है। आइटम की सूची हर जगह एक ही है।
+Rent an item	आइटम किराए पर लेना
+Let out your item	अपना आइटम किराए पर देना
+What you cannot do with a rented item	किराए के आइटम से क्या नहीं कर सकते
+^0000FFRent an item^000000	^0000FFआइटम किराए पर लेना^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	आइटम और दिनों की संख्या चुनो। ज़मानत और पहले दिन का किराया तुरंत देते हो।
+After that each day is paid by itself, even when you are not in the game.	उसके बाद हर दिन का भुगतान अपने आप होता है, चाहे तुम गेम में न हो।
+Out of zeny or time: the item goes back to the owner, the deposit to you.	zeny या अवधि ख़त्म: आइटम मालिक के पास लौटता है और ज़मानत तुम्हारे पास।
+You can extend with the @rentextend command. Up to 10 items at a time.	@rentextend कमांड से अवधि बढ़ा सकते हो। एक साथ ज़्यादा से ज़्यादा 10 आइटम।
+^0000FFLet out your item^000000	^0000FFअपना आइटम किराए पर देना^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	एक दिन की कीमत, ज़मानत (5,000 zeny से) और 1 से 90 दिन की अवधि तय करो।
+Refine and cards are kept. You can put up up to 50 items.	रिफ़ाइन और कार्ड बने रहते हैं। ज़्यादा से ज़्यादा 50 आइटम दे सकते हो।
+Take your income from the Broker, he keeps 2%.	कमाई Broker से लो, वह 2% रखता है।
+^0000FFWhat you cannot do with a rented item^000000	^0000FFकिराए के आइटम से क्या नहीं कर सकते^000000
+Put it into the storage or the cart, sell, trade or drop it.	भंडार या गाड़ी में रखना, बेचना, अदला-बदली करना या फेंकना।
+Put a card into it.	कार्ड लगाना।
+Wear it in a castle during the War of Emperium.	War of Emperium के दौरान किलों में पहनना।
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	टूट जाए तो मरम्मत के लिए ज़मानत से 5,000 zeny कटते हैं।
+^0000FFWeb bank and web market^000000	^0000FFवेब बैंक और वेब बाज़ार^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	वेब बैंक हमारी साइट uaro.kiev.ua पर हमेशा खुला है। वहाँ zeny रखो और अपने कैरेक्टरों के बीच भेजो। वेब भंडार भी वहीं है।
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	वेब बाज़ार हमारी साइट uaro.kiev.ua पर हमेशा खुला है। वहाँ गेम की पाबंदियों के बिना ख़रीदो और बेचो।
+^0000FFStorages by command^000000	^0000FFकमांड से भंडार^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	@storage लिखो और तुम्हारा भंडार कहीं भी खुल जाएगा, गुफा की गहराई में भी। हर बार 40 zeny, जैसे Kafra पर।
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	कमांड को बटन पर रखना आसान है: Alt+M दबाओ, किसी भी लाइन में @storage लिखो और फिर Alt व संख्या से भंडार खोलो।
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage इसी तरह कहीं भी गिल्ड का भंडार खोलता है। हर बार 80 zeny।
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	तुम्हें गिल्ड में होना चाहिए और उसके भंडार का अधिकार होना चाहिए। यह कमांड भी Alt+M पर रख सकते हो।
+I will tell you everything about our world, so that you never get lost!	मैं तुम्हें हमारी दुनिया के बारे में सब कुछ बताऊँगा, और तुम कभी रास्ता नहीं भूलोगे!
+Main facts about the server	सर्वर की मुख्य बातें
+Where do I start?	कहाँ से शुरू करें?
+Traveler's guide	यात्रा गाइड
+Adventurer's guide	साहसी गाइड
+Special quests	विशेष क्वेस्ट
+Quests with rewards	इनाम वाले क्वेस्ट
+Our features	हमारी ख़ासियतें

@@ -129882,3 +129882,1478 @@ Unknown Job	不明な職業
 player requires level %d of skill %s	プレイヤーにはレベル%dのスキル%sが必要です
 MVP Monster: '%s'/'%s'/'%s' (%d)	MVPモンスター：'%s'/'%s'/'%s' (%d)
 Monster: '%s'/'%s'/'%s' (%d)	モンスター：'%s'/'%s'/'%s' (%d)
+[Guide of UaRO]	[UaROの案内]
+^0000FFMain facts about the server^000000	^0000FFサーバーの基本^000000
+What is forbidden?	禁止されていることは？
+What is allowed?	できることは？
+Play time limit	プレイ時間の制限
+Chat help	チャットのヘルプ
+Go back	戻る
+^0000FFWhat is forbidden?^000000	^0000FF禁止されていることは？^000000
+Remember what can get you muted, kicked or even banned.	ミュート、キック、さらにはBANになりうる行為を覚えておいてください。
+Insults	侮辱
+Segregation and trolling	仲間外れと荒らし
+Duping and bugs	複製とバグ
+^0000FFInsults^000000	^0000FF侮辱^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	ほかのプレイヤーを侮辱することは固く禁止されています！汚い言葉もお断りです。チャット、称号や名前、そのほか書き込むどんな文章でもいけません。
+^0000FFSegregation and trolling^000000	^0000FF仲間外れと荒らし^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	仲間外れ、差別、荒らしは、どんな形、話題、状況でも禁止です。
+^0000FFDuping and bugs^000000	^0000FF複製とバグ^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	アイテムの複製とバグの悪用は禁止です。サーバーのバグを見つけたら、次の3つの方法のどれかで運営に知らせてください：
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	DiscordのBugsチャンネル：管理者でGMのSergio、VitalyMN、Plagueが見ています。
+Our forum: uaro.kiev.ua/forum/	フォーラム：uaro.kiev.ua/forum/
+E-mail: admin@uaro.kiev.ua	E-mail：admin@uaro.kiev.ua
+^0000FFWhat is allowed?^000000	^0000FFできることは？^000000
+If you know what is forbidden on the server, everything else is allowed.	サーバーで禁止されていることさえ分かっていれば、ほかはすべて自由です。
+Bots	ボット
+^0000FFBots^000000	^0000FFボット^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	このサーバーではボットを使えます。BornRokの中のBotボタンを使うか、GitHubからuOK210をダウンロードしてください。リンクは公式サイト uaro.kiev.ua と bornrok.com にあります。
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	ただし大事なお願いがあります。ボットがサーバーで行儀よくふるまうようにしてください。そうでないと罰を受けます。
+^0000FFPlay time limit^000000	^0000FFプレイ時間の制限^000000
+How it is counted	数え方
+Commands of the time limit	時間制限のコマンド
+^0000FFHow it is counted^000000	^0000FF数え方^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	どのキャラクターも1日8時間遊べます。サーバー時間の真夜中に数え直しになります。
+Every character has its own counter: when one runs out of time, play another one.	時間はキャラクターごとに別々です。1人の時間が切れたら、別のキャラクターで遊びましょう。
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	時間が切れると、ゲームがそのキャラクターを切断します。何度も入り直さないでください。10回切断されると、アカウントが1時間閉鎖されます。
+A shop in auto-trade mode does not use up the time.	auto-trade中の露店は時間を消費しません。
+^0000FFCommands of the time limit^000000	^0000FF時間制限のコマンド^000000
+@playtime: how much you played today and how much is left.	@playtime: 今日のプレイ時間と残り時間。
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: zenyで60分を取り戻します。数字なしでコマンドを打つと1分の値段が分かります。
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: 1分ごとにzenyですぐに支払い、制限には数えません。zenyがなくなると自動で切れます。
+@autopay off: turn it off.	@autopay off: それを切ります。
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autolootはモンスターの戦利品を自動でかばんに入れます。有料サービスなので、オンの間は1分ごとにzenyがかかります。
+@autoloot on: turn it on, it picks up everything.	@autoloot on: オンにして、すべて拾います。
+@autoloot off: turn it off.	@autoloot off: それを切ります。
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: ドロップ率5%以下のレアアイテムだけを拾います。
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot だけを打つと、オンかどうかと1分の値段が分かります。
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	zenyがなくなるとautolootは切れます。かばんの重さに気をつけて！
+^0000FFChat help^000000	^0000FFチャットのヘルプ^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	チャットに @h3 と打つと、すべてのコマンドの説明が自分の言語で見られます。特に役立つものはこちら：
+Monsters and items	モンスターとアイテム
+My character	自分のキャラクター
+Household	日常
+^0000FFMonsters and items^000000	^0000FFモンスターとアイテム^000000
+@whereis name: where a monster lives and what it drops.	@whereis 名前：モンスターの居場所とドロップ。
+@mobinfo name: everything about a monster.	@mobinfo 名前：モンスターのすべて。
+@iteminfo item: everything about an item.	@iteminfo アイテム：アイテムのすべて。
+@whodrops item: who drops it.	@whodrops アイテム：誰が落とすか。
+@market item: who sells it and for how much.	@market アイテム：誰がいくらで売っているか。
+^0000FFMy character^000000	^0000FF自分のキャラクター^000000
+@quests: the quest journal.	@quests: クエスト日誌。
+@status: active effects and skill cooldowns.	@status: 有効な効果とスキルのクールダウン。
+@achievements and @title: achievements and titles.	@achievements と @title：実績と称号。
+@merc: your mercenary.	@merc: 自分の傭兵。
+@showexp: show the experience you gain.	@showexp: 得た経験値を表示します。
+@cooking: cooking.	@cooking: 料理。
+^0000FFHousehold^000000	^0000FF日常^000000
+@storage and @gstorage: the storages.	@storage と @gstorage：倉庫。
+@autotrade: your shop works without you.	@autotrade: いない間も露店が働きます。
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: 上の項目を見てください。
+^0000FFWhere do I start?^000000	^0000FFどこから始める？^000000
+Novice school	初心者学校
+The Eden Group	Edenグループ
+Choosing a profession	職業を選ぶ
+^0000FFNovice school^000000	^0000FF初心者学校^000000
+The way there	行き方
+What to do, step by step	やることを順番に
+What you will get	もらえるもの
+^0000FFThe way there^000000	^0000FF行き方^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	新しいキャラクターは開始地点に現れます。どこへも行く必要はありません。Shionがすぐ近くに立っています (new_zone01 53,114)。
+Talk to Shion and go over the bridge to the right, to the castle.	Shionと話して、右の橋を渡り城へ向かいます。
+Talk to the guard at the castle (144,116), and he will let you into the school.	城のそばの衛兵と話すと (144,116)、学校に入れてくれます。
+^0000FFWhat to do, step by step^000000	^0000FFやることを順番に^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): 登録、50 zeny。
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): ゲームのウィンドウ。
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): スキル First Aid。
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): アイテムと装備。
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): 倉庫とテレポート。
+Then the training fields (new_zone03): your first monsters.	そのあと訓練場 (new_zone03)：最初のモンスターたち。
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): 職業についての話。
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): 性格テスト、または自分で選択。将来の職業のギルドへ直接送ってくれます。
+^0000FFWhat you will get^000000	^0000FFもらえるもの^000000
+Novice potions, wings, magnifiers and some zeny.	初心者用ポーション、羽、拡大鏡と少しのzeny。
+Novice clothes: a suit, a hood, slippers, a shield.	初心者用の服：服、フード、スリッパ、盾。
+A weapon for the profession you choose.	選んだ職業の武器。
+Free Kafra tickets: storage and teleport.	無料のKafra券：倉庫とテレポート。
+Adventurer's Suit and experience for the lessons.	Adventurer's Suitと授業の経験値。
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	勉強したくない？Final Instructorはテストなしで卒業させてくれますが、贈り物は少なくなります。
+^0000FFThe Eden Group^000000	^0000FFEdenグループ^000000
+What is there	ここにあるもの
+Courses, levels 12-59	講習、レベル12-59
+Courses, levels 60-99	講習、レベル60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Eden Teleport Officerを探しましょう。ほとんどの町にいます：Prontera (124,76)、Izlude (131,148)、Geffen (132,66)、Payon (177,111)、Morroc (161,97)、Alberta (124,67)、Aldebaran (133,119)、Juno (144,189)。
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	本部でSecretary Lime Evenor (27,35) のところへ行き、Join the Eden Group を選びます。
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Eden Group Markがもらえます。いつも持ち歩いてください。これがないと誰も話してくれません。重量の空きが2000必要です。
+^0000FFWhat is there^000000	^0000FFここにあるもの^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): 最初の授業、経験値、Tutorial Armor。
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	討伐依頼の掲示板：レベル11-25、26-40、41-55、56-70、71-85、86-90、91-99。一度にいくつも受けられます。
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): 支援スキル。
+Clearchus (53,30): mercenaries.	Clearchus (53,30): 傭兵。
+Aperture (14,32): portals.	Aperture (14,32): ポータル。
+^0000FFCourses, levels 12-59^000000	^0000FF講習、レベル12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) がレベルに合わせて課題を出します：
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19：Morroc近くの砂漠。20-25：Pronteraの下水道。報酬：帽子、マント、Boots I、Uniform I。
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32：Payonの洞窟。33-39：Ant Hell。報酬：Boots II、Uniform II、武器I。
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49：オークの村。50-59：オークの洞窟、59より上：海底都市。報酬：Boots III、Uniform III、武器II。
+Administrator Michael (112,96) gives the reward.	報酬はAdministrator Michael (112,96) がくれます。
+^0000FFCourses, levels 60-99^000000	^0000FF講習、レベル60-99^000000
+Instructor Ur (23,35) teaches you further:	続きはInstructor Ur (23,35) が教えます：
+60-69: Comodo. 70-79: Glast Heim. 80-89: Einbroch. 90-99: Ice Cave.	60-69：Comodo。70-79：Glast Heim。80-89：Einbroch。90-99：Ice Cave。
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Blacksmith Thorn (111,83) の報酬：Hat II、Manteau II、Boots IV、Uniform IV、レベル70から武器III。経験値もたっぷり。
+^0000FFChoosing a profession^000000	^0000FF職業を選ぶ^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	職業にはBasic Skill 9のNoviceのときに就きます。好きに選びましょう。PronteraのReset Girl (150,193) がスキルとステータスをリセットできます。
+Usual professions	通常の職業
+Special professions	特別な職業
+^0000FFUsual professions^000000	^0000FF通常の職業^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	HPが最も多い近接戦闘職。重い鎧を着られ、失敗しても立て直しやすく、最初のキャラクターに向いています。弱点：SPが少なく、遠距離攻撃がない。
+Where do I get the quest?	クエストはどこで？
+Which skills?	どんなスキル？
+Which equipment?	どんな装備？
+Next profession?	次の職業は？
+^0000FFWhere do I get the quest?^000000	^0000FFクエストはどこで？^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	場所：Izlude、Swordmanのギルド、Swordman (izlude_in 74,172)。
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	条件：Basic Skill 9でジョブレベル10のNovice。
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	やること：申し込んで、3つの広間の障害コースを10分以内に抜けます。穴に落ちたら、はい上がってその広間をやり直します。
+^0000FFWhich skills?^000000	^0000FFどんなスキル？^000000
+Bash: a strong hit, your main damage.	Bash: 強い一撃、メインのダメージ。
+Magnum Break: a fire hit around you.	Magnum Break: 自分の周りに炎の一撃。
+Provoke: makes a monster angry and lowers its defense.	Provoke: モンスターを怒らせて防御を下げます。
+Endure: hits do not stop your steps.	Endure: 攻撃を受けても足が止まりません。
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: HPの回復が早くなります。
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword MasteryとTwo-Handed Sword Mastery：剣のダメージが上がります。
+^0000FFWhich equipment?^000000	^0000FFどんな装備？^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	片手剣：Blade [3]、レベル14からScimitar [2] とRing Pommel Saber [2]、レベル27からHaedonggum [1] とTsurugi [1]。
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	両手剣：レベル4からKatana [3]、レベル18からBastard Sword [2]、レベル33からTwo-Handed Sword [1]。
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	防具：Padded Armor、Chain Mail、レベル40からFull Plate；Shield、Helm、Boots、Manteau。
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden：レベル26から武器I、40からII、70からIII（Edenの講習の報酬）。
+^0000FFNext profession?^000000	^0000FF次の職業は？^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	いちばん面白いのは二次職からです。ジョブレベル40が必要で（50まで上げられます）、スキルポイントを残してはいけません。Crusader：防御、盾、聖なる力。Knight：速さ、槍または両手剣。
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	転生
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	パーティーの盾。仲間の代わりに攻撃を受け、回復し、聖なる力で打ちます。不死と悪魔に特に強い。転生するとPaladinになります。
+Rebirth, Paladin	転生, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	場所：Prontera城、Senior Crusader (prt_castle 45,169)。
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	アイテム：4種類の戦利品を各10個。どれかはNPCが教えてくれます（例：Rotten Bandage、Skel-Bone、Orc Claw、Manacles）。
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	試練1：城の地下牢のMan in Anguish (prt_castle 164,32)、モンスターだらけの廊下を奥まで進みます。
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	試練2：教会のCrusaderから10の質問 (prt_church 95,127)。
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	試練3：Patron Knightのもとで不死と戦います (prt_castle 35,151)。1 Holy Waterが必要です。
+Reward: 6 White Potion, or 12 at job level 50.	報酬：6 White Potion、ジョブレベル50なら12。
+Guard: the shield blocks hits.	Guard: 盾で攻撃を防ぎます。
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy CrossとGrand Cross：聖なるダメージ。後者は範囲攻撃で、自分のHPを使います。
+Shield Boomerang and Smite: shield attacks.	Shield BoomerangとSmite：盾での攻撃。
+Shield Reflect: returns damage.	Shield Reflect: ダメージを跳ね返します。
+Sacrifice: takes the damage for an ally.	Sacrifice: 仲間の代わりにダメージを受けます。
+Heal, Faith and spear skills.	Heal、Faithと槍のスキル。
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	片手槍：Pike [3]；両手槍：レベル18からPartizan [1]、レベル33からHalberd [1] とLance。
+A shield is a must: Shield. Half of your skills need it.	盾は必須：Shield。スキルの半分に必要です。
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate、Helm、Boots、Manteau；騎乗用のPeco Peco。
+^0000FFRebirth, Paladin^000000	^0000FF転生, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	転生の方法は一か所にだけ書いてあります。「次の職業は？」の「転生」を見てください。
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: 遠距離攻撃、プレイヤーに有効。
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: 自分のHPを使う攻撃。
+Battle Chant: random blessings for the group.	Battle Chant: パーティーへのランダムな祝福。
+Shield Chain: five throws of the shield.	Shield Chain: 盾を5回投げます。
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	近接ダメージの達人。素早い両手剣か、Peco Pecoに乗って槍。群れに強い。転生するとLord Knightになります。
+Rebirth, Lord Knight	転生, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	場所：Prontera、Knightのギルド、Chivalry Captain (prt_in 88,101)。
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Sir Andrewに渡すアイテム：6種類の戦利品を各5個（例：Elder Pixie's Moustache、Orcish Voucher、Moth DustまたはBug Leg、Clam Flesh、Snail's Shell）。
+Then: questions of the knights, a fight with monsters and a test of patience.	そのあと：騎士たちの質問、モンスターとの戦い、忍耐の試練。
+At job level 50 you do not need the items.	ジョブレベル50ならアイテムは不要です。
+Reward: 7 Awakening Potion.	報酬：7 Awakening Potion。
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: 両手剣の素早い攻撃。
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: 目標を吹き飛ばし、隣の敵も傷つける強い一撃。
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: 槍のスキル：モンスターが大きいほど多く当たります。
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: 騎乗したまま群れを攻撃します。
+Counter Attack: a critical hit in return.	Counter Attack: クリティカルの反撃。
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco RidingとCavalier Mastery：騎乗。
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	両手剣：レベル33からTwo-Handed Sword [1]；ギルドのSir GrayがClaymoreを売っています（74,000 zenyと1 Steel）。
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	槍：Partizan [1]、Trident [2]、Halberd [1]、Lance。
+^0000FFRebirth, Lord Knight^000000	^0000FF転生, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: 防御で減らない追加ダメージ。
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: 離れたところからの強烈な槍の突き。
+Concentration: more damage and accuracy, less defense.	Concentration: ダメージと命中が上がり、防御が下がります。
+Parrying: blocks with a two-handed sword.	Parrying: 両手剣で攻撃を防ぎます。
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: HPが3倍になり攻撃も速くなりますが、回復もスキルも使えません。
+^0000FFRebirth^000000	^0000FF転生^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	転生はより強い新しい人生です。最初からステータスポイントが多く、HPとSPが25%増え、新しいスキルも使えます。ここに三次職はありません。
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	条件：二次職でベースレベル99とジョブレベル50、スキルポイントの残りなし。かばんとカートは空にし、鷹と騎乗動物は放してください。すべて倉庫へ。zenyは手元に残ります。
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	手順1。Junoの図書館：Metheus Sylphe (yuno_in02 88,164)。1,285,000 zenyの寄付。
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	手順2。すぐそばのBook of Ymirを最後まで読みます (yuno_in02 93,207)。
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	手順3。Heart of Ymirを見つけます (yuno_in05 49,43)。ヴァルハラへ連れて行ってくれます。
+Further	次へ
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	手順4。ワルキューレと話します (valkyrie 48,86)。レベル1のHigh Noviceになり、KnifeとCotton Shirtをもらえます。
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	手順5。Basic Skill 9を覚えて最初の職業のギルドに戻ると、試練なしでそのHigh版になれます。
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	手順6。ジョブレベル40でBook of Ymirをもう一度読み（今回は無料）、ヴァルハラの師と話すと、転生二次職になれます。転生前と同じ系統で、変更はできません。
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	癒やし手で助っ人。回復し、祝福し、ポータルを開きます。どのパーティーでも歓迎されます。1人だと成長は遅めで、不死がいちばん楽な敵です。
+Where: the Prontera church, Cleric (prt_church 184,41).	場所：Pronteraの教会、Cleric (prt_church 184,41)。
+Conditions: job level 10 and Basic Skill 9.	条件：ジョブレベル10とBasic Skill 9。
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	やること：3人の隠者のうち1人を訪ねて（誰かはClericが教えます）戻ります：
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: Pronteraの北東 (prt_fild03 365,255)。
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: Morrocの近く (moc_fild07 41,355)。
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: Pronteraの北西の橋 (prt_fild00 208,218)。
+Heal: heals, but hurts undead.	Heal: 回復しますが、不死にはダメージを与えます。
+Blessing: strength, intelligence and dexterity.	Blessing: 力、知力、器用さ。
+Increase AGI: faster running and hits.	Increase AGI: 走るのも攻撃も速くなります。
+Teleport and Warp Portal: travel; the portal takes the group too.	TeleportとWarp Portal：移動。ポータルはパーティーも運びます。
+Pneuma: protection from ranged attacks.	Pneuma: 遠距離攻撃から守ります。
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: 状態異常を治し、パーティーを守り、不死を弱めます。
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	鈍器：レベル2からMace [3]、レベル14からSmasher [2] とChain [2]、レベル27からStunner。
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	回復用：Rod [3]、レベル12からStaff [2]、レベル24からArc Wand [1]。
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	ScapulareまたはSaint's Robe、Biretta、Buckler、Shoes。すべてPronteraの教会で売っています。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	いちばん面白いのは二次職からです。ジョブレベル40が必要で（50まで上げられます）、スキルポイントを残してはいけません。Priest：回復と支援。Monk：拳での戦い。
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	パーティー最高の支援役：回復、防護、蘇生。不死とも戦えます。
+Rebirth, High Priest	転生, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	場所：Pronteraの教会、High Bishop (prt_church 16,41)。
+Conditions: job level 40.	条件：ジョブレベル40。
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	試練：3人の隠者への巡礼、不死との戦い、悪魔の誘惑（うなずいてはいけません！）、Sister Ceciliaへの誓い。
+At job level 50 you do not need the pilgrimage.	ジョブレベル50なら巡礼は不要です。
+Reward: a Bible or a Book.	報酬：BibleまたはBook。
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: 攻撃を受け止める障壁。
+Magnificat: the group gets SP back faster.	Magnificat: パーティーのSP回復が早くなります。
+Resurrection: brings back to life.	Resurrection: 生き返らせます。
+Sanctuary: a healing area.	Sanctuary: 回復する範囲。
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: 目標への次の攻撃が2倍の強さになります。
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn UndeadとMagnus Exorcismus：不死と悪魔に対して。
+Staff: Arc Wand [1], then Survivor's Rod.	杖：Arc Wand [1]、そのあとSurvivor's Rod。
+Mace: Morning Star [1], Stunner.	鈍器：Morning Star [1]、Stunner。
+Book: Bible [2] from level 27.	本：レベル27からBible [2]。
+^0000FFRebirth, High Priest^000000	^0000FF転生, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: 目標の受けるダメージが半分になります。
+Basilica: a holy area without fighting.	Basilica: 戦えない聖なる範囲。
+Meditatio: more SP and stronger healing.	Meditatio: SPが増え、回復が強くなります。
+Mana Recharge: skills cost less.	Mana Recharge: スキルの消費が減ります。
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	素手の戦い。素早いコンボと、ゲームでも指折りの強烈な一撃 Asura Strike。
+Rebirth, Champion	転生, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	場所：Pronteraの北東の修道院（入口 prt_fild03 371,256）、Sensei Moohae (monk_in 99,58)。
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	アイテム：3種類、内容はランダム（例：5 Sticky Mucus、10 Earthworm Peeling、20 Green Herb）。
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	試練：師の言葉を覚え、きのこ狩りか競走のどちらかに合格します。
+Reward: a Waghnak or a Knuckle Duster.	報酬：WaghnakまたはKnuckle Duster。
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: ほかのスキルに使う気弾。
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow、Quadruple Blow、Thrust：コンボ。
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: 目標の防御が高いほど強い一撃。
+Asura Strike: all your SP in one hit.	Asura Strike: SPをすべて込めた一撃。
+Fury: many critical hits.	Fury: クリティカルがたくさん出ます。
+Snap: an instant dash.	Snap: 稲妻のような突進。
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	ナックル：Waghnak [3]、レベル12からStudded Knuckles [2]、レベル24からFinger [1] とFist。
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	修道院 (prt_monk 135,263)、EinbrochとUmbalaで売っています。
+For Asura Strike: a staff and items for SP and INT.	Asura Strike用：杖と、SPとINTの装備。
+^0000FFRebirth, Champion^000000	^0000FF転生, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: 目標を吹き飛ばす一撃。
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier FistとChain Crush Combo：コンボの新しいつなぎ。
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: 気弾を一度に5つ。
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	遠くから射て、モンスターが近づく前に倒します。成長は早いですが、HPが少なく、矢の用意が必要です。
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	場所：Payon、Archerのギルド、Archer Guildsman (payon_in02 64,71)。
+What to do: collect wood from Willows and score at least 25 points out of 40.	やること：Willowから木材を集め、40点中25点以上を取ります。
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5点、Solid Trunk = 3、Barren Trunk = 2、Trunk = 1。
+Reward: a Bow and arrows (more points, more arrows).	報酬：Bowと矢（点が高いほど矢も多い）。
+Double Strafe: two arrows at once, your main damage.	Double Strafe: 一度に2本の矢、メインのダメージ。
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: 範囲に矢を降らせ、目標を吹き飛ばします。
+Owl's Eye: more DEX.	Owl's Eye: DEXが上がります。
+Vulture's Eye: farther and more accurate.	Vulture's Eye: より遠く、より正確に。
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: しばらくDEXとAGIが上がり、隠れた敵を見つけます。
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	弓：レベル4からComposite Bow [3]、レベル18からGreat Bow [2] とCrossbow [2]、レベル33からGakkung Bow [1]。Payonで売っています (payon_in01 15,119)。
+Choose arrows by the element of the monster: fire, ice, silver and others.	矢はモンスターの属性に合わせて選びます：火、氷、銀など。
+Tights from level 45, Cap, Boots, Muffler.	レベル45からTights、Cap、Boots、Muffler。
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden：レベル26からEden Bow I [3]、40からII、70からIII（Edenの講習の報酬）。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	いちばん面白いのは二次職からです。ジョブレベル40が必要で（50まで上げられます）、スキルポイントを残してはいけません。Hunter：鷹と罠。Bard（男性）またはDancer（女性）：音楽とパーティーの支援。
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	鷹と罠を使う射手。1人での狩りに最も向いた職業の1つです。
+Rebirth, Sniper	転生, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	場所：Hugel, the Hunter guild (hu_in01 386,373)。
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	アイテム：3種類、どれかはNPCが教えます（例：3 Bill of Birds、5 Skel-Bone、3 Green Herb）。
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Payonでの試練：罠の間で正しいモンスターを射て、スイッチを押し、北（12時の方向）から出ます。
+Reward: a Hunter Bow or a Crossbow.	報酬：Hunter BowまたはCrossbow。
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: 鷹の攻撃、ときどき自動でも攻撃します。
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry MasteryとSteel Crow：鷹とその強さ。鷹はギルドで借ります。
+Ankle Snare: holds a monster in place.	Ankle Snare: モンスターをその場に止めます。
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine、Blast Mine、Claymore Trap、Freezing Trap：ダメージを与える罠。
+Beast Bane: more damage to animals and insects.	Beast Bane: 動物と昆虫へのダメージが上がります。
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	弓：Gakkung Bow [1]、レベル33からHunter Bow；その後レベル55から属性の弓（Burning、Freezing、Earthen、Gale Bow [1]、モンスターが落とします）。
+^0000FFRebirth, Sniper^000000	^0000FF転生, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: まっすぐな一射、よくクリティカルになります。
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: 鷹の強烈な一撃。
+Falcon Eyes: more of every stat.	Falcon Eyes: すべてのステータスが上がります。
+Wind Walker: the group runs faster.	Wind Walker: パーティーの足が速くなります。
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	音楽：歌と踊りがパーティーを強くし、敵を妨げます。Bardは男性だけ、Dancerは女性だけ。2人で合奏もできます。
+Rebirth, Clown and Gypsy	転生, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard：Comodo、Wandering Bard (comodo 226,123)。花を持って行き（どれでもよいわけではなく、NPCがヒントをくれます）、歌を覚え、同じ種類の丸太を60本持って行きます。それが楽器になります：Violin、Mandolin、Harp。
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer：Comodoの劇場、Aile (job_duncer 43,93)。10,000 zenyとアイテム（例：20 Sticky Mucus、3 Jellopy、5 Red Potion、Shoes）、質問、Bijouの踊りのレッスン。報酬：WhipまたはRope。
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody StrikeとSlinging Arrow：矢での攻撃。
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Bard用：Magic Strings（詠唱が速い）、Song of Lutie（HPが増える）、Impressive Riff（攻撃が速い）。
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Dancer用：Focus Ballet（命中）、Lady Luck（クリティカル）、Gypsy's Kiss（スキルの消費が減る）。
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	2人で：Lullaby、Battle Theme、Classical Pluckなどの合奏。
+^0000FFRebirth, Clown and Gypsy^000000	^0000FF転生, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: 1本の矢で連続攻撃。
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: ランダムな運命のカード。
+Marionette Control: shares stats with an ally.	Marionette Control: 仲間とステータスを分け合います。
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: 合奏中も動いて行動できます。
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	露店を開き、カートを引く唯一の職業。安く買い、高く売ります。アカウント全体の稼ぎ手です。
+Where: Alberta, the Merchant guild (alberta_in 53,43).	場所：Alberta, the Merchant guild (alberta_in 53,43)。
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	条件：ジョブレベル10、Basic Skill 9、1,000 zeny（500ずつ2回に分けてもよい）。
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	やること：ギルドの倉庫で荷物を受け取り (alberta_in 28,29)、番号を覚え、Prontera、Geffen、Morroc、Byalanのどれかの受取人に届けて、受領証を持って戻ります。
+Mammonite: a very strong hit for zeny.	Mammonite: zenyを使うとても強い一撃。
+Vending: your own shop.	Vending: 自分の露店。
+Pushcart: a cart.	Pushcart: カート。
+Discount and Overcharge: buy cheaper, sell for more.	DiscountとOvercharge：安く買い、高く売ります。
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: 持てる量が増えます。
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: カートで群れを攻撃します。
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	斧：レベル3からBattle Axe [3]、レベル16からHammer [2]、レベル30からBuster [1] とTwo-Handed Axe [1]。Albertaで売っています (alberta_in 188,21)。
+Swords are fine too: Blade [3], Scimitar [2].	剣も使えます：Blade [3]、Scimitar [2]。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	いちばん面白いのは二次職からです。ジョブレベル40が必要で（50まで上げられます）、スキルポイントを残してはいけません。Blacksmith：鍛冶と強い戦い。Alchemist：ポーションとhomunculus。
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	武器を鍛え、パーティーを強くし、自分もとても強く打ちます。
+Rebirth, Whitesmith	転生, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	場所：Einbroch、Blacksmithのギルド (ein_in01 18,28)。行き方：IzludeからJunoへ飛行船、そこから国内線。
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	試練：Geschupenschteの質問 (ein_in01 201,27) と4つのアイテム（例：2 Star Dust、Skel-Bone、Zargon、Gladius）。
+Then carry a finished weapon to a customer in another city and return with the receipt.	そのあと、できあがった武器を別の町の客に届け、受領証を持って戻ります。
+Reward: Steel, the amount depends on how you passed the test.	報酬：Steel、数はテストの結果しだい。
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: 斧や鈍器の攻撃が速くなります。
+Power-Thrust: more damage for the whole group.	Power-Thrust: パーティー全員のダメージが上がります。
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: モンスターの大きさが関係なくなります。
+Maximize Power: always the strongest hit.	Maximize Power: いつも最大の一撃。
+Hammer Fall: stuns around you.	Hammer Fall: 周りの敵を気絶させます。
+Smith...: forging elemental weapons.	Smith...: 属性武器の鍛造。
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	斧：Two-Handed Axe [1]、Buster [1]。鈍器：Morning Star [1]、Sword Mace。
+^0000FFRebirth, Whitesmith^000000	^0000FF転生, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: zenyを使うカートの巨大なダメージ。
+Cart Boost: faster running with a cart.	Cart Boost: カートを引いて速く走ります。
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: 自分で武器を精錬します。
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: さらに大きなダメージ。
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	ポーションを作り、酸を投げ、一緒に戦うhomunculusを育てます。
+Rebirth, Creator	転生, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	場所：Aldebaran, the Alchemist guild (alde_alche 27,185)。
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	50,000 zenyの費用と1種類のアイテム：7 Berserk Potion、100 Mini Furnace、7,500 Fire Arrowのどれか。代わりにOld MagicbookとHammer of Blacksmithでもかまいません。
+Trials: arithmetic, making potions and a puzzle in the laboratory.	試練：計算、ポーション作り、研究室の謎。
+Reward: a recipe book.	報酬：調合の本。
+Prepare Potion and Potion Research: brewing potions.	Prepare PotionとPotion Research：ポーション作り。
+Acid Terror and Bomb: throwing bottles.	Acid TerrorとBomb：瓶を投げます。
+Aid Potion: heals by throwing a potion.	Aid Potion: ポーションを投げて回復します。
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus。まずhomunculusのクエストを終え、Basis of Lifeを覚えます。
+Summon Flora: helper plants.	Summon Flora: 手伝ってくれる植物。
+Protection of equipment from breaking: four skills.	装備の破損を防ぐ4つのスキル。
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	剣：Scimitar [2]、Haedonggum [1]、Tsurugi [1]。斧：Two-Handed Axe [1]。
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain MailまたはSaint's Robe、Buckler、Cap、Boots。
+^0000FFRebirth, Creator^000000	^0000FF転生, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: 最強の瓶攻撃、装備を壊します。
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: ポーションで範囲を回復します。
+Full Protection: protects all the equipment at once.	Full Protection: すべての装備を一度に守ります。
+Cultivation: grows mushrooms and herbs.	Cultivation: きのこや薬草を育てます。
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	素早く、攻撃が当たりにくい。2回攻撃し、モンスターからアイテムを盗み、隠れます。AGIが命：多いほど攻撃を受けません。
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	場所：Morrocのピラミッド、Thief Guide (moc_prydb1 39,129)。
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	やること：きのこを25点分集めます：Orange Net Mushroom = 3、Orange Gooey Mushroom = 1。
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	きのこ農場の入口：Guideが教えてくれます、ピラミッド近くの141,125。そのあときのこをComradeに渡します (moc_prydb1 42,133)。
+Double Attack: sometimes two dagger hits at once.	Double Attack: ときどき短剣で一度に2回突きます。
+Improve Dodge: you dodge more.	Improve Dodge: 回避が上がります。
+Steal: steals an item from a monster.	Steal: モンスターからアイテムを盗みます。
+Hiding: hide.	Hiding: 隠れます。
+Envenom: a poison hit.	Envenom: 毒の一撃。
+Detoxify: removes poison.	Detoxify: 毒を治します。
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	短剣：レベル1からMain Gauche [3]、レベル12からStiletto [2]、レベル24からGladius [2] とDamascus [1]。
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief ClothesまたはChain Mail、Guard、Cap、Boots、Manteau。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	いちばん面白いのは二次職からです。ジョブレベル40が必要で（50まで上げられます）、スキルポイントを残してはいけません。Assassin：カタール、毒、クリティカル。Rogue：盗み、弓、敵の装備はがし。
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	最速の近接ダメージ：カタール、二刀の短剣、毒、透明化。
+Rebirth, Assassin Cross	転生, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	場所：Morroc近くの砂漠にあるAssassinのギルド（入口 moc_fild16 205,296）、Guildsman (in_moc_16 19,33)。
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	試練：質問、指定されたモンスターの狩り、罠を抜けてギルド長のもとへ。
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	報酬：武器（カタールか短剣）と、最後にもらえるNecklace of Oblivion。
+Katar Mastery: more damage with a katar.	Katar Mastery: カタールのダメージが上がります。
+Sonic Blow: eight hits at once.	Sonic Blow: 一度に8回の攻撃。
+Righthand and Lefthand Mastery: two weapons.	Righthand MasteryとLefthand Mastery：二刀流。
+Cloaking: walking invisible along the walls.	Cloaking: 壁沿いに姿を消して歩きます。
+Grimtooth: a ranged hit from hiding.	Grimtooth: 隠れた状態からの遠距離攻撃。
+Enchant Poison and Venom Splasher: poison.	Enchant PoisonとVenom Splasher：毒。
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	カタール：レベル18からJur [2]、レベル33からKatar [1] とJamadhar。Morrocで売っています (morocc_in 141,67)。
+Two daggers: Gladius [2], Damascus [1].	二刀の短剣：Gladius [2]、Damascus [1]。
+^0000FFRebirth, Assassin Cross^000000	^0000FF転生, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: 力と魔法を合わせた遠距離の一撃。
+Meteor Assault: hits everyone around.	Meteor Assault: 周りの敵すべてを攻撃します。
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: 武器に塗る致命的な毒。
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: カタールがさらに強くなります。
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	策略の達人：盗み、他人のスキルをコピーし、敵の装備をはがし、弓を射ます。
+Rebirth, Stalker	転生, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	場所：灯台Pharosの近くのRogueのギルド（入口 cmd_fild07 193,117）、Rogue Guildsman (in_rogue 363,122)。
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	10,000 zenyの費用と4種類のアイテムを各10個（例：Blue Herb、Skel-Bone、Decayed Nail、Horrendous Mouth）。
+Trials: questions and a walk through fields of monsters to one of the guild members.	試練：質問と、モンスターのいる野原を抜けてギルド員の1人に会いに行くこと。
+At job level 50 the reward is better: Gladius [3].	ジョブレベル50なら報酬がよくなります：Gladius [3]。
+Back Stab: a strong hit in the back.	Back Stab: 背後からの強い突き。
+Gank: steals with every hit.	Gank: 攻撃が当たるたびに盗みます。
+Mug: steals zeny.	Mug: zenyを盗みます。
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: 武器、盾、鎧、兜をはがす4つのスキル。
+Intimidate: copies a skill of the enemy.	Intimidate: 敵のスキルを1つコピーします。
+Stalk: walk hidden.	Stalk: 隠れたまま歩きます。
+Haggle: discounts in shops.	Haggle: 店での割引。
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	短剣：Gladius [2]、Damascus [1]。剣：Haedonggum [1]。弓：Gakkung Bow [1]。
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief ClothesまたはChain Mail、Buckler、Boots、Manteau。
+^0000FFRebirth, Stalker^000000	^0000FF転生, Stalker^000000
+Divest All: takes everything off at once.	Divest All: 一度にすべてはがします。
+Preserve: keeps the copied skill.	Preserve: コピーしたスキルを保ちます。
+Counter Instinct: returns magic and hits.	Counter Instinct: 魔法と攻撃を跳ね返します。
+Stealth: you stay unseen at the cost of SP.	Stealth: SPを使って姿を隠し続けます。
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	遠くからの巨大な魔法ダメージ。HPが少ないので距離を取り、モンスターの弱点の属性を選びましょう。
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	場所：Geffen、Mageのギルド、Mage Guildsman (geffen_in 164,124)。
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	やること：Mixing Machineで指定された溶液を作ります (geffen_in 164,112)。作り方はすぐそばのBookshelfにあります (geffen_in 177,112)。
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	必要なのはJellopy、Fluff、Milkと、Payon（Dollshoi、pay_arche 122,100）かMorroc（Ponka-Hontas、moc_ruins 91,150）の溶剤。溶剤は50 zenyです。
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt、Cold Bolt、Lightning Bolt：目標1体、3つの属性。
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: 炎の壁でモンスターを食い止めます。
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: 素早い念の一撃、不死に有効。
+Frost Diver: freezes.	Frost Diver: 凍らせます。
+Stone Curse: turns to stone.	Stone Curse: 石に変えます。
+Safety Wall: protection from close attacks.	Safety Wall: 近接攻撃から守ります。
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SPの回復が早くなります。
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	杖：Rod [3]、レベル12からWand [2] とStaff [2]、レベル24からArc Wand [1]。Geffenで売っています (geffen_in 30,178)。
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden：レベル26 (MATK +125, INT +2)からEden Staff I、40からII、70からIII（Edenの講習の報酬）。
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	いちばん面白いのは二次職からです。ジョブレベル40が必要で（50まで上げられます）、スキルポイントを残してはいけません。Wizard：最強の範囲魔法。Sage：武器への属性付与と、魔法使いとの戦い。
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	画面全体を魔法で覆います。モンスターの多い場所では欠かせません。
+Rebirth, High Wizard	転生, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	場所：Geffenの塔、Wizard Guildsman (gef_tower 111,37)。
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	アイテム：Red、Blue、Yellow Gemstoneを各10個、またはRed Blood、Crystal Blue、Green Live、Wind of Verdureを各5個。
+Then: questions about magic and an arena fight with monsters of different elements.	そのあと：魔法についての質問と、さまざまな属性のモンスターとの闘技場での戦い。
+Reward: 6 Blue Potion.	報酬：6 Blue Potion。
+Storm Gust: a blizzard, freezes.	Storm Gust: 吹雪、凍らせます。
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: 範囲への稲妻。
+Meteor Storm: meteors, stun.	Meteor Storm: 隕石、気絶。
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: 目標1体への強い一撃。
+Quagmire: a swamp, slows down.	Quagmire: 沼、動きを遅くします。
+Ice Wall and Fire Pillar: a defense and a trap.	Ice WallとFire Pillar：守りと罠。
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: 地属性、隠れた敵にも当たります。
+^0000FFRebirth, High Wizard^000000	^0000FF転生, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: 次の魔法が強くなります。
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: 呪いつきの念の一撃。
+Gravitation: a gravity field.	Gravitation: 重力場。
+Soul Drain: gives SP back for kills.	Soul Drain: 敵を倒すとSPが戻ります。
+Ganbantein: removes the traps and areas of others.	Ganbantein: 他人の罠や範囲を消します。
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	学者の魔法：歩きながら詠唱し、武器に属性を与え、他人の魔法を破ります。
+Rebirth, Scholar	転生, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	場所：Junoの学院 (yuno_in03 154,35)。
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	70,000 zenyの費用。ジョブレベル50なら無料。Old MagicbookとNecklace of Wisdomで安くなります。
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	試練：筆記試験、戦い、教授への作文：Feather of Birds、Animal Skin、Trunk、Squid Ink、Empty Bottleを各1個。
+Reward: a Book.	報酬：a Book。
+Hindsight: casts bolts by itself while you hit.	Hindsight: 攻撃中に自動でboltを放ちます。
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: 仲間の武器に属性を付けます。
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: 属性の範囲。
+Free Cast: you can walk while casting.	Free Cast: 詠唱中に歩けます。
+Dispel and Spell Break: removes buffs, interrupts a spell.	DispelとSpell Break：支援効果を消し、詠唱を中断させます。
+Dragonology: stronger against dragons.	Dragonology: 竜に強くなります。
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	本：Book [3]、レベル27からBible [2]。杖：Arc Wand [1]。
+^0000FFRebirth, Scholar^000000	^0000FF転生, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: boltを2回放ちます。
+Fiber Lock: wraps the target in a web.	Fiber Lock: 目標をクモの巣でからめ取ります。
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: 仲間とSPを交換します。
+Mind Breaker: lowers magic defense.	Mind Breaker: 魔法防御を下げます。
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: 射手を妨げる霧。
+^0000FFSpecial professions^000000	^0000FF特別な職業^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	守護霊を呼びます。それぞれの魂が仲間の職業の1つを強くします。Esmaの魔法で戦います。Taekwonから始まります。
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	まずTaekwon Kidになります：Payon、Phoenix (payon 157,141)。ジョブレベル9でスキルポイントの残りなしが条件。ベースレベルをもう1つ上げて、また会いに行きます。
+Then job level 40 and no free skill points.	そのあとジョブレベル40、スキルポイントの残りなし。
+Where: Morroc, Kid (morocc_in 174,30).	場所：Morroc, Kid (morocc_in 174,30)。
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	アイテム：3carat Diamond、Witherless Rose、Immortal Heartを各1個。
+Then talk to the Lost Soul and to Kid once more.	そのあとLost Soulと話し、もう一度Kidと話します。
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: 職業ごとの魂、その職業の新しい力を開きます。
+Kaizel: brings back to life after death.	Kaizel: 死んだあとに生き返らせます。
+Kahai: heals with every hit for SP.	Kahai: 攻撃のたびに回復、SPを使います。
+Kaite: reflects magic.	Kaite: 魔法を跳ね返します。
+Estin, Estern and Esma: spirit magic.	Estin、Estern、Esma：魂の魔法。
+Eska and Esk: make monsters stronger or weaker.	EskaとEsk：モンスターを強くしたり弱くしたりします。
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	杖：レベル12からStaff [2]、レベル24からArc Wand [1]。
+While you are a Taekwon, fight without a weapon.	Taekwonのうちは武器なしで戦いましょう。
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	この職業には次の職業も転生もありません。ベースレベル99まで育てて装備を集めましょう。
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	shuriken、kunai、zenyを投げ、影に隠れ、3つの属性の魔法を使います。力、素早さ、魔法のどれでも育てられます。
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	場所：Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65)。
+Conditions: a Novice of job level 10 with no free skill points.	条件：ジョブレベル10でスキルポイントの残りがないNovice。
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	アイテム：EinbrochのSuspicious Guyに5 Cyfarと1 Phracon (einbroch 184,194)。その返事を持ってCougar Gaiに戻ります。
+Reward: Ashura.	報酬：Ashura。
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw ShurikenとThrow Kunai：遠距離攻撃。
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: 範囲を攻撃する大きなshuriken。
+Throw Zeny: damage for zeny.	Throw Zeny: zenyを使うダメージ。
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: 目標1体への火、氷、風。
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow JumpとCast-off Ciceda Shell：影の跳躍と回避。
+Final Strike: a hit that costs almost all your health.	Final Strike: HPをほとんど使い切る一撃。
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	忍者の短剣：Ashura [3]、Murasame [1]、Hakujin。Craftsman Kaibaraが素材から作ります (que_ng 72,34)。
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	大きなshuriken：レベル42からFuuma Shuriken Daisharin [3]。
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	レベル20からArm Guard、Thief Clothes、Shoes、Muffler。shurikenとkunaiも用意しましょう。
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	太陽と月と星の力を借りるTaekwonの戦い。選んだマップと選んだモンスターにはずっと強く打ちます。
+Where: Payon, MooHyun (payon 215,102).	場所：Payon, MooHyun (payon 215,102)。
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Comodoの男に渡すアイテム (comodo 172,231)：Flame Heart、Mystic Frozen、Rough Wind、Great Natureを各1個。
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	そのあと太陽、月、星の3人の剣闘士。最後の1人には1 Star Crumbと1 Star Dustが必要です。
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: 3つのマップを記憶します。
+Hatred: remembers three enemies.	Hatred: 3種類の敵を記憶します。
+Warmth: waves of heat around you, hit and push away.	Warmth: 周りに熱の波、攻撃して吹き飛ばします。
+Wrath: more damage to the remembered enemies.	Wrath: 記憶した敵へのダメージが上がります。
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: とても速い攻撃。
+Blessing: more experience on your maps.	Blessing: 自分のマップで経験値が増えます。
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	本：レベル14からBook [3]、レベル27からBible [2]、Tablet [1]。
+You can go without a weapon too: the kicks still work.	武器なしでも大丈夫、蹴り技は使えます。
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's SuitまたはMantle、Guard、Boots、Manteau。
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Noviceのままで、すべての一次職のスキルを覚えた者。最初は弱いですが、いちばん多才です。
+Where: Aldebaran, Tozel (aldeba_in 223,167).	場所：Aldebaran, Tozel (aldeba_in 223,167)。
+Conditions: base level 45 and job level 10, no free skill points.	条件：ベースレベル45とジョブレベル10、スキルポイントの残りなし。
+Items: 30 Resin and 30 Sticky Mucus.	アイテム：30 Resinと30 Sticky Mucus。
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	カートはAldebaranのKafra (aldebaran 54,238) が1,900 zenyで渡します。スキルPushcartが必要です。
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Swordman、Mage、Archer、Acolyte、Merchant、Thiefのほとんどのスキル。
+A good start: Bash, Double Attack, Improve Dodge.	よい始め方：Bash、Double Attack、Improve Dodge。
+To support yourself: Heal, Blessing, Increase AGI.	自分の支援に：Heal、Blessing、Increase AGI。
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	または魔法使いとして：Fire Bolt、Cold Bolt、Lightning Bolt。
+There are not enough points for everything, choose one way.	全部覚えるにはポイントが足りません。1つの道を選びましょう。
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Novice専用の武器：レベル30からCinquedea [1] とTown Sword [1]（alberta_in 175,97；aldeba_in 22,47）。
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	レベル40からSuper Novice Hat、Novice Shield [1]、Novice Manteau [1]、Novice Shoes [1]（Lighthalzen、lhz_in02 286,95）。
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	レベル45までは短剣Main Gauche [3]、Adventurer's Suit、Guard。
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	リボルバー、ライフル、ショットガン、ガトリング、グレネードランチャーで撃ちます。コインをためて強い技に使います。
+Where: Master Miller (que_ng 152,167).	場所：Master Miller (que_ng 152,167)。
+Conditions: a Novice of job level 10 with the basic skills learned.	条件：基本スキルを覚えたジョブレベル10のNovice。
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Payonへ手紙を届けます。相手はThe Wise Bull Horn (payon 184,65)。
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	渡すアイテム：10 Shell、3 Feather、1 Trunk、3 Zargon、3 Green Herb、そのあと1 Milk。
+Reward: a Six Shooter or a Branch.	報酬：Six ShooterまたはBranch。
+Flip the Coin: a coin for the moves.	Flip the Coin: 技に使うコイン。
+Chain Action: two shots at once, revolver.	Chain Action: 一度に2発、リボルバー。
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid ShowerとDesperado：目標への連射と周りへの連射、リボルバー。
+Tracking and Piercing Shot: accurate rifle shots.	TrackingとPiercing Shot：ライフルの正確な射撃。
+Full Buster and Spread Attack: shotgun.	Full BusterとSpread Attack：ショットガン。
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: ガトリングの連射速度。
+Ground Drift: mines from the grenade launcher.	Ground Drift: グレネードランチャーの地雷。
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	ライフル：レベル1からBranch [3]、レベル24からCyclone [1]。
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	リボルバー：Six Shooter、レベル35からCrimson Bolt [1]。
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	ガトリング：レベル14からRolling Stone [1]、レベル35からBlack Rose [1]。
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Alberta (alberta_in 176,81) とIzlude (izlude_in 72,102) で売っています。弾もそこで買えます。
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit、Boots、Muffler；銃に盾は要りません。
+^0000FFTraveler's guide^000000	^0000FF旅の案内^000000
+I will help you get anywhere. Where are we going?	どこへでも行けるようお手伝いします。どこへ行きますか？
+Big cities	大きな町
+Distant lands	遠い国
+By airship	飛行船で
+Islands and special places	島と特別な場所
+The New World	新世界
+^0000FFBig cities^000000	^0000FF大きな町^000000
+Near cities, by Kafra	近くの町、Kafraで
+The other cities, faster	ほかの町、もっと速く
+On foot	歩いて
+^0000FFNear cities, by Kafra^000000	^0000FF近くの町、Kafraで^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	いちばん速いのはKafraです。Pronteraのどの門にもいます。Pronteraからの料金：
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen、Payon、Morroc：各1,200 zeny。
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta：1,800 zeny。Izludeからの船ならもっと安い：Edgar (izlude 182,195)、250 zeny。
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran：Izlude経由でAldebaranへ、合計2,400 zeny。
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno：Aldebaranでもう一度乗り換え、合計3,600 zeny。
+Comodo: through Morroc, 3,000 zeny in all.	Comodo：Morroc経由、合計3,000 zeny。
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala：MorrocとComodo経由、合計4,800 zeny。
+^0000FFThe other cities, faster^000000	^0000FFほかの町、もっと速く^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch、Lighthalzen、Hugel：Junoまで飛行船、そこから国内線。
+Einbech: the train from Einbroch, 200 zeny.	Einbech：Einbrochから列車、200 zeny。
+Rachel: the international airship, then one map on foot.	Rachel：国際線の飛行船、そのあと1マップ歩きます。
+Veins: on foot from Rachel.	Veins：Rachelから歩きます。
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie：AldebaranのMr. Claus (168,168)、無料。
+Niflheim: on foot from Umbala.	Niflheim：Umbalaから歩きます。
+^0000FFOn foot^000000	^0000FF歩いて^000000
+^0000FFDistant lands^000000	^0000FF遠い国^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Albertaからの船、各10,000 zeny、クエスト不要：
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge：Karam Pucci (240,103)、ベースレベル99とジョブレベル70のときだけ。
+^0000FFBy airship^000000	^0000FF飛行船で^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	1回の飛行は1,200 zenyまたは1 Free Ticket for Flyship。
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	国際線：Izlude、Juno、Rachel。Izludeで乗ります (201,54)。
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	国内線：Juno、Einbroch、Lighthalzen、Hugel。便はJunoの空港でAirport Staffに話して選びます。
+^0000FFIslands and special places^000000	^0000FF島と特別な場所^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan：IzludeのSailor (201,181)、150 zeny。
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo：PronteraのDolangmal (114,77)、またはIzlude (182,192) とAlberta (200,151) のOdgnalam、1,000 zeny。
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island：先にGrandpa Turtleに道を聞き (alberta_in 23,104)、そのあとAlbertaのSailor (247,122)、10,000 zeny。
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple：HugelのBoatman (209,109)、800 zeny。
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii：IzludeのHoneymoon Helper (171,185)、夫婦だけ、100,000 zeny。
+^0000FFThe New World^000000	^0000FF新世界^000000
+Teleporting cats of mid_camp	mid_campのテレポート猫
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide、Manuk、Mora、Eclage、El Dicastesは裂け目の向こうにあります。レベル70からの近道：
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	PronteraのEden Teleport Officer (124,76) がEden本部へ送ってくれます。
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): 商人たちを手伝い、50,000 zenyを払います。
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) が先へ送ってくれます。
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): To the other world! を選ぶと、mid_campの野営地に着きます。
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	長い道：クエストAsh Vacuum、Prontera城のRecruiter for the Braveから始めます (prt_castle 83,67)。
+^0000FFTeleporting cats of mid_camp^000000	^0000FFmid_campのテレポート猫^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	SplendideまたはManuk：猫 No.4 (mid_camp 207,234)、10,000 zeny。
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: 猫 No.3 (spl_fild02 53,242)、55,000 zeny。
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: 猫 No.2 (bif_fild02 293,325)、15,000 zeny。門でImmigration Officerに書類を出します (ecl_fild01 111,320)。
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: 猫 No.5 (man_fild02 135,49)、20,000 zeny。Ring of the Ancient Wise Kingと招待状が必要です。
+^0000FFAdventurer's guide^000000	^0000FF冒険の案内^000000
+Looking for a fight and a good loot? Ask me!	戦いとよい戦利品をお探し？私に聞いてください！
+Free entry	自由に入れる
+Paid entry	有料で入れる
+Entry after a quest	クエスト後に入れる
+Where to get quests	クエストの受け方
+^0000FFFree entry^000000	^0000FF自由に入れる^000000
+Just come. See your coordinates with the /where command.	そのまま行くだけです。自分の座標は /where コマンドで見られます。
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: Morrocの野原、moc_fild04 219,327 と moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan（Izlude Dungeon）：島、izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 または mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: Geffenの塔、gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10、オークの村 in_orcs01 を通って
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304、そのあと glast_01
+Pyramid: moc_ruins 54,161	ピラミッド：moc_ruins 54,161
+Sphinx: moc_fild19 98,99	スフィンクス：moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock TowerとAldebaran Dungeon：aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358；25,214；332,175 と、ComodoとUmbalaの野原
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07、そのあと洞窟 jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon、1階：mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: bra_in01 206,188 の開いたハッチ
+^0000FFPaid entry^000000	^0000FF有料で入れる^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163)、5,000 zeny；塔のGuideのクエスト後は3,000 zeny。
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122)、10,000 zeny。クエストが必要です。「クエスト後に入れる」を見てください。
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198)、無料。
+^0000FFEntry after a quest^000000	^0000FFクエスト後に入れる^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): 志願兵に加わります。開始：Recruiter (prt_in 88,105)。入口：Culvert Guardian (prt_fild05 270,212)。
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: Turtle Islandのクエスト。開始：Grandpa Turtle (alberta_in 23,104)、そのあとSailor (alberta 247,122)。
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: Amatsuのクエストと、かばんにFeudal Lord Permit。開始：Gate Soldier (amatsu 164,174)。入口：Soldier (ama_in02 115,177)。
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): かばんにComplete Tablet。入口：Hidden Cave (gef_fild09 296,59)、クエストEye of Hellion。
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: クエストKiel Hyre。開始：Pub Master (yuno_in01 35,179)。入口：Grave (yuno_fild08 72,170)。
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: Grandpa Beard、Geek Glasses、Laboratory Permitを装備（クエストlhz_cube）。入口：Regenschirm Guard (lhz_in01 25,141)。
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: Rachelの神殿のクエスト。開始：Nemma (ra_temple 116,174)。入口：ra_temin 28,319。
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon、2-3階：40 Pestle、レベル60+（クエストBaba Yaga）。開始：Csar Alexsay III (mosk_in 131,92)。入口：Baba Yaga (mosk_in 215,46)。
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Islandと修道院：Nameless Islandのクエスト。開始：国際線の飛行船の中（airplane_01）。船：ve_fild07 125,128。
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Thor Volcano近くの野営地：クエストThor Volcano。開始：High Priest Zhed (ra_temin 277,159)。
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: Splendideのクエスト。開始：Splendide Guard (spl_in01 32,306)。手がかり：spl_fild01 375,109。
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: Ring of the Ancient Wise Kingを装備、El Dicastesのクエスト。開始：Soldier (mid_campin 111,120)。入口：sec_in02 16,43。
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	Manuk経由でEl Dicastesへ：Ring of the Ancient Wise Kingと招待状。開始：Guard Aello (mid_campin 93,114)。入口：Entrance Manager (manuk 321,182)。
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: Dewataの伝説（Shining Cendrawasih Feather）。開始：dew_fild01 57,274。入口：Gatekeeper (dewata 235,56)。
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: Malayaの病院のクエスト。開始：Nurse (malaya 55,72)。入口：Hospital Door (malaya 48,76)。
+^0000FFWhere to get quests^000000	^0000FFクエストの受け方^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Edenグループ：レベル別の依頼掲示板。「どこから始める？」の「Edenグループ」を見てください。
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	狩り：Edenの掲示板と町のNPC。進み具合はクエストウィンドウ（Alt+U）で見られます。
+Boards with a description stand at the entrance to most dungeons.	ほとんどの洞窟の入口には説明の立て札があります。
+^0000FFSpecial quests^000000	^0000FF特別なクエスト^000000
+You will not find these stories on any other server!	この物語はほかのどのサーバーにもありません！
+Services	サービス
+Coins and tasks	コインと課題
+Hats and weapons	帽子と武器
+Essences	エッセンス
+^0000FFServices^000000	^0000FFサービス^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress（Prontera 139,173）はアカウント全体のゲームの言語を変えます。
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master（Prontera 190,181）：BlessingとIncrease AGIレベル10、Magnificat、Gloria、Assumptioレベル5。
+Pets fight together with their master and give bonuses.	ペットは飼い主と一緒に戦い、ボーナスをくれます。
+^0000FFCoins and tasks^000000	^0000FFコインと課題^000000
+Tasks of the Researcher	研究者の課題
+Grandpa Panas	Panasおじいさん
+The Shady Dealer	怪しい商人
+^0000FFTasks of the Researcher^000000	^0000FF研究者の課題^000000
+Start: Researcher (geffen_in 161,38).	開始：Researcher (geffen_in 161,38)。
+You need: the materials the Researcher names.	必要なもの：the materials the Researcher names。
+Reward: 1 Bronze Coin for each task, a new task once an hour.	報酬：課題1つにつき1 Bronze Coin、1時間ごとに新しい課題。
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) がコインを両替します：100 Bronze = 1 Silver、100 Silver = 1 Gold、逆も可能。
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) はBronze Coinで取引します。
+^0000FFGrandpa Panas^000000	^0000FFPanasおじいさん^000000
+Start: Grandpa Panas (prt_in 226,47).	開始：Grandpa Panas (prt_in 226,47)。
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	必要なもの：1 Candy、クエストLost ChildとRachel Sanctuaryの完了。
+Reward: access to the Black Market.	報酬：Black Marketを使えるようになります。
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	老人の話を聞き、橋のそばの兵士Stepanを見つけます (gef_fild13 204,253)。
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Ivanの墓を見つけて (orcsdun01 74,28)、Stepanのもとへ戻ります。
+Treat little Taras to a candy (rachel 191,57).	小さなTarasにあめをあげます (rachel 191,57)。
+Talk to Danylo in the monastery (ra_temin 170,148).	修道院でDanyloと話します (ra_temin 170,148)。
+Return to Grandpa Panas.	Panasおじいさんのもとへ戻ります。
+^0000FFThe Shady Dealer^000000	^0000FF怪しい商人^000000
+Start: Shady Dealer (prt_in 239,102).	開始：Shady Dealer (prt_in 239,102)。
+You need: 1 Silver Coin.	必要なもの：1 Silver Coin。
+Reward: Jewel Box.	報酬：Jewel Box。
+^0000FFHats and weapons^000000	^0000FF帽子と武器^000000
+The Peco Master	Pecoの名人
+The Bloody Branch	Bloody Branch
+The flying angel wings	空飛ぶ天使の羽
+The story of capoeira	カポエイラの物語
+The weeping widow	泣く未亡人
+^0000FFThe Peco Master^000000	^0000FFPecoの名人^000000
+Start: Peco Master (aldebaran 177,102).	開始：Peco Master (aldebaran 177,102)。
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	必要なもの：10,000 Peco Peco Feather、1 Halo、1 Goldと、見せるためのGrand Peco Card。
+Reward: Pecopeco Hairband.	報酬：Pecopeco Hairband。
+You can hand the feathers over in parts, the master remembers how many he has taken.	羽は何回かに分けて渡せます。名人が受け取った数を覚えています。
+He only looks at the Grand Peco Card, the card stays with you.	Grand Peco Cardは見せるだけで、カードは手元に残ります。
+The hairband will bear your name.	ヘアバンドには自分の名前が入ります。
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	開始：Drunk Boy (aldebaran 112,97)。
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	必要なもの：100 Dead Branch、Sumptuous Feast、Black Cat Doll、Alcohol、100 zeny。
+Reward: Bloody Branch.	報酬：Bloody Branch。
+^0000FFThe flying angel wings^000000	^0000FF空飛ぶ天使の羽^000000
+Start: Old Dreamer (prt_in 156,24).	開始：Old Dreamer (prt_in 156,24)。
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	必要なもの：3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water。
+Reward: Flying Angel, attack and running speed +3%.	報酬：Flying Angel、攻撃速度と移動速度 +3%。
+The old storyteller in Aldebaran (alde_alche 156,25).	Aldebaranの老いた語り部 (alde_alche 156,25)。
+The monk in Payon (payon_in03 191,4).	Payonの僧 (payon_in03 191,4)。
+The son of the blacksmith in Geffen (geffen_in 101,177).	Geffenの鍛冶屋の息子 (geffen_in 101,177)。
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Niflheimの鍛冶屋の幽霊 (163,101)：3回断られますが、食い下がりましょう。
+Return to the dreamer with the items.	アイテムを持って夢見る人のもとへ戻ります。
+^0000FFThe story of capoeira^000000	^0000FFカポエイラの物語^000000
+Start: Master Rodrigo (umbala 67,144).	開始：Master Rodrigo (umbala 67,144)。
+Reward: Kaiser Knuckle.	報酬：Kaiser Knuckle。
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Umbalaの3人の長老の話を聞きます：(167,232), (167,102), (218,187)。
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Comodoの3人の師に学びます：動き (190,162)、音楽 (160,280)、打撃 (109,288)。
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Rodrigoのもとへ戻り、Comodoで侵入者を倒します (79,344)。
+Take the reward from Rodrigo.	Rodrigoから報酬を受け取ります。
+^0000FFThe weeping widow^000000	^0000FF泣く未亡人^000000
+Start: Weeping Widow (louyang 128,150).	開始：Weeping Widow (louyang 128,150)。
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	必要なもの：500 Fabric, 100 Little Evil Horn, 25 Log。
+Reward: Magistrate Hat [1].	報酬：Magistrate Hat [1]。
+The archivist (lou_in01 118,126).	記録係 (lou_in01 118,126)。
+The blind monk (lou_fild01 173,247).	盲目の僧 (lou_fild01 173,247)。
+The spirit of the lake gives you a thread (gon_fild01 221,224).	湖の精が糸をくれます (gon_fild01 221,224)。
+Master Ten sews the hat (lou_dun03 150,138).	Ten師匠が帽子を縫います (lou_dun03 150,138)。
+^0000FFEssences^000000	^0000FFエッセンス^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	永遠の戦いでどちらにつくか選びましょう：聖騎士団、眷属、ライカン。エッセンスは力をくれますが、選べるのは一度だけ。聖遺物をなくしてもエッセンスは残ります。
+The common beginning	共通の始まり
+The Holy Order	聖騎士団
+The Familiars	眷属
+The Lycans	ライカン
+^0000FFThe common beginning^000000	^0000FF共通の始まり^000000
+The beginning is the same for all three:	始まりは3つとも同じです：
+The library shelves (prt_in 176,66): find an old manuscript.	図書館の本棚 (prt_in 176,66)：古い写本を見つけます。
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	城の騎士たち：prt_castle (84,67), (120,67), (173,104)。
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): 上の本棚で5つの断片を見つけて、戻ります。
+^0000FFThe Holy Order^000000	^0000FF聖騎士団^000000
+Start: Holy Order Captain (prt_gld 160,77).	開始：Holy Order Captain (prt_gld 160,77)。
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	必要なもの：1500 Wolf Clawと1500 Skel-Bone。
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	報酬：Holy Order Relic：DEX +2、VIT +1、動物、無形、悪魔、不死へのダメージと経験値 +2%。
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	衛兵 (prontera 235,42) がRecruiter Conradのもとへ通してくれます。
+Sign the contract, listen to the story and bring the trophies.	契約に署名し、話を聞き、戦利品を持って行きます。
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	5人の長老の前で誓います：prt_castle (122,170)、gef_tower (104,34)、glast_01 (199,91)、aldebaran (46,179)、yuno_pre (79,28)。
+Return to Conrad.	Conradのもとへ戻ります。
+^0000FFThe Familiars^000000	^0000FF眷属^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	開始：5分後にもう一度Eugene、そのあとHermit Ryan (gonryun 46,252)。
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	必要なもの：6 Cursed Water、Sakkat、Coatと少しのzeny。
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	報酬：Familiar Power：STR +2、LUK +1、動物と無形へのダメージと経験値 +5%。
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheimで次の順に：Helge (123,122)、Einar (178,189)、Griselda (310,57)、Gunther (179,83)、Kristian (193,205)。
+The butler (nif_in 31,167): Cursed Water.	執事 (nif_in 31,167)：Cursed Water。
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	その親族を助けます：Menhel (payon_in02 28,31)、Faust (morocc 249,290)、Derek (cmd_in02 187,89)。
+Return to the butler, then go to Dracula (nif_in 104,180).	執事のもとへ戻り、そのあとDraculaに会います (nif_in 104,180)。
+^0000FFThe Lycans^000000	^0000FFライカン^000000
+You need: 500 Meat and 10 Holy Water.	必要なもの：500 Meatと10 Holy Water。
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	報酬：Lycan Fury：AGI +2、INT +1、悪魔と不死へのダメージと経験値 +5%。
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132)、そのあと群れの長Lucian (mjolnir_09 140,90)。
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115)：prt_maze02 (99,16)、prt_maze01 (98,168), (110,19), (180,71) を通る道を案内します。
+Return to Lucian.	Lucianのもとへ戻ります。
+^0000FFQuests with rewards^000000	^0000FF報酬のあるクエスト^000000
+What would you like to get? Choose the kind, then the page, then the item.	何が欲しいですか？種類、ページ、アイテムの順に選んでください。
+Hats	帽子
+Masks and glasses	仮面と眼鏡
+Mouth	口
+Armor and the rest	防具など
+^0000FFHats (1/10)^000000	^0000FF帽子 (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FF帽子 (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FF帽子 (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FF帽子 (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FF帽子 (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FF帽子 (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FF帽子 (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FF帽子 (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FF帽子 (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FF帽子 (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	場所：Cherokee, alberta_in (122,53)。
+You need: 20 Evil Horn.	必要なもの：20 Evil Horn。
+Where: Han Garam, payon_in03 (139,124).	場所：Han Garam, payon_in03 (139,124)。
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	必要なもの：300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk。
+Where: Stylish Merchant, alberta (120,53).	場所：Stylish Merchant, alberta (120,53)。
+You need: Silk Ribbon, 50 Heroic Emblem.	必要なもの：Silk Ribbon, 50 Heroic Emblem。
+Where: Headgear Merchant, xmas_in (35,30).	場所：Headgear Merchant, xmas_in (35,30)。
+You need: Cap, 500 Yarn.	必要なもの：Cap, 500 Yarn。
+Where: NekoNeko, payon (115,131).	場所：NekoNeko, payon (115,131)。
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	必要なもの：Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny。
+Where: Traveler, morocc (273,79).	場所：旅人 (Traveler), morocc (273,79)。
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	必要なもの：Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf。
+Where: Hair Ornament Girl, comodo (228,159).	場所：髪飾りの少女 (Hair Ornament Girl), comodo (228,159)。
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	必要なもの：Bandana, Cobaltblue Dyestuff, 300 Anolian Skin。
+Where: Grampa, alberta_in (28,145).	場所：おじいさん (Grampa), alberta_in (28,145)。
+You need: 10 Tiger's Footskin.	必要なもの：10 Tiger's Footskin。
+You need: Circlet [1], 20 Glass Bead.	必要なもの：Circlet [1], 20 Glass Bead。
+Where: Kafra Corp. Rep., alberta (23,232).	場所：Kafra Corp.職員 (Kafra Corp. Rep.), alberta (23,232)。
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	必要なもの：100 Feather, Four Leaf Clover, Pearl, Kitty Band。
+Where: Vending Machine, xmas (115,297).	場所：Vending Machine, xmas (115,297)。
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	必要なもの：10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel。
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	必要なもの：Bomb Wick, 50 Matchstick, 100 Royal Jelly。
+Where: Kafra, aldeba_in (88,161).	場所：Kafra, aldeba_in (88,161)。
+You need: Kafra points: 5,000, 7,000 or 10,000.	必要なもの：Kafraポイント：5,000、7,000、または10,000。
+This is a lottery, the prize is random: you may get another item.	これは抽選で、賞品はランダムです。別のアイテムが出ることもあります。
+Where: Vagrant Cain, xmas (240,297).	場所：放浪者Cain (Vagrant Cain), xmas (240,297)。
+You need: 1000 Bloody Coin.	必要なもの：1000 Bloody Coin。
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	必要なもの：120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale。
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	必要なもの：Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe。
+You need: Heart Hairpin, 10 Steel.	必要なもの：Heart Hairpin, 10 Steel。
+You need: Rosary, 500 Destroyed Armor.	必要なもの：Rosary, 500 Destroyed Armor。
+Where: Neris, yuno_in03 (20,18).	場所：Neris, yuno_in03 (20,18)。
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	必要なもの：Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny。
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	必要なもの：Coronet, Emperium, 3 Gold, 40,000 zeny。
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	必要なもの：Golden Bell, Emperium, 3 Gold, 20,000 zeny。
+Where: Ipore, geffen (67,87).	場所：Ipore, geffen (67,87)。
+You need: 300 Mushroom Spore.	必要なもの：300 Mushroom Spore。
+Where: Young man, payon_in01 (56,12).	場所：青年 (Young man), payon_in01 (56,12)。
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	必要なもの：600 Little Evil Horn, 40 Talon of Griffon。
+Where: Trader, aldeba_in (152,166).	場所：商人 (Trader), aldeba_in (152,166)。
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	必要なもの：Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny。
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	必要なもの：Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf。
+Where: Mystic Lady, payon_in01 (18,10).	場所：神秘的な女性 (Mystic Lady), payon_in01 (18,10)。
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	必要なもの：Cursed Ruby, 200 Feather, Headset, 5,000 zeny。
+Where: Irina, moscovia (211,93).	場所：Irina, moscovia (211,93)。
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	必要なもの：20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool。
+You need: Jack be Dandy, Scarlet Dyestuff.	必要なもの：Jack be Dandy, Scarlet Dyestuff。
+Where: Sakjul, rachel (152,131).	場所：Sakjul, rachel (152,131)。
+You need: Beret, 100 Soft Feather, White Dyestuff.	必要なもの：Beret, 100 Soft Feather, White Dyestuff。
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	場所：ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119)。
+You need: 1500 Siege Guild Coin.	必要なもの：1500 Siege Guild Coin。
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	必要なもの：Romantic Gent, 300 Feather of Birds, 500 zeny。
+Where: Black Shadow, mora (114,79).	場所：Black Shadow, mora (114,79)。
+You need: Empty Test Tube.	必要なもの：Empty Test Tube。
+Only at level 99/70.	レベル99/70のときだけ。
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	魚のFisheeと話し、教えられた水たまりから水を採って（bif_fild02）戻ります。
+Where: Arjen, geffen (129,148).	場所：Arjen, geffen (129,148)。
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	必要なもの：Romantic Flower, 10 Steel, 20,000 zeny。
+Where: Brasilis Girl, brasilis (270,145).	場所：Brasilisの少女 (Brasilis Girl), brasilis (270,145)。
+You need: Lotus.	必要なもの：Lotus。
+Where: Old dreamer, prt_in (156,24).	場所：老いた夢想家 (Old dreamer), prt_in (156,24)。
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	必要なもの：3 Angel Wing, 10 Gold, Coronet, 10 Holy Water。
+You need: Alcohol, 500 Rotten Bandage.	必要なもの：Alcohol, 500 Rotten Bandage。
+Where: Traveler, comodo (273,137).	場所：旅人 (Traveler), comodo (273,137)。
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	必要なもの：Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus。
+Where: Hat store girl, alberta (136,79).	場所：Hat store girl, alberta (136,79)。
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	必要なもの：Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon。
+Where: Eric, geffen_in (30,71).	場所：Eric, geffen_in (30,71)。
+You need: 40 Steel, Oridecon, Alcohol, Coal.	必要なもの：40 Steel, Oridecon, Alcohol, Coal。
+You need: 1200 Coral Reef.	必要なもの：1200 Coral Reef。
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	必要なもの：Helm [1], Angel Wing, 5 Fang of Garm。
+Where: Hero of Orc, in_orcs01 (162,33).	場所：Hero of Orc, in_orcs01 (162,33)。
+You need: Orc Helm.	必要なもの：Orc Helm。
+Where: Zhenbolt, yuno (300,188).	場所：Zhenbolt, yuno (300,188)。
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	必要なもの：300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff。
+Where: Merunte, comodo (237,217).	場所：Merunte, comodo (237,217)。
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	必要なもの：Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny。
+Where: Tribal Chief Paiko, dew_in01 (15,49).	場所：部族長Paiko (Tribal Chief Paiko), dew_in01 (15,49)。
+You need: 15 Cendrawasih Feather.	必要なもの：15 Cendrawasih Feather。
+Level 60+.	レベル60+。
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	小屋のそばの会話を聞き (dew_fild01 57,274)、賢者Kashyapa (dew_in01 22,48) と族長に話しかけます。
+Hand over the feathers and go to Kashyapa.	羽を渡して、Kashyapaのもとへ行きます。
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	そのあと順番にSatayを届けます：戦士 (dew_fild01 78,288)、部族の管理人 (dew_fild01 185,300)、Krakatauの番人 (dewata 235,56)、寺院の管理人 (dewata 78,192)。
+Return to the chief after each one.	1人ごとに族長のもとへ戻ります。
+Where: Nine Tail, pay_dun03 (48,84).	場所：Nine Tail, pay_dun03 (48,84)。
+You need: 999 Nine Tails.	必要なもの：999 Nine Tails。
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	必要なもの：1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf。
+Where: Master T, yuno_in03 (237,103).	場所：Master T, yuno_in03 (237,103)。
+You need: Lord Kaho's Horn, 1,000,000 zeny.	必要なもの：Lord Kaho's Horn, 1,000,000 zeny。
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	必要なもの：Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder。
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	必要なもの：Wizard Hat, 450 Ancient Lips, 1200 Solid Shell。
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	必要なもの：300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1]。
+Where: Master Ten, lou_dun03 (150,138).	場所：Master Ten, lou_dun03 (150,138)。
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	必要なもの：Safety Helmet, Candle, Crystal Mirror, 25 Steel。
+Where: Nan Hyang, payon_in03 (8,193).	場所：Nan Hyang, payon_in03 (8,193)。
+You need: Apple of Archer, Book [3].	必要なもの：Apple of Archer, Book [3]。
+Where: Margaret Mary, lhz_in02 (91,38).	場所：Margaret Mary, lhz_in02 (91,38)。
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	必要なもの：10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny。
+Where: Du Lian, ecl_in04 (226,231).	場所：Du Lian, ecl_in04 (226,231)。
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	必要なもの：128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn。
+Start with the Eclage guard (ecl_fild01 94,322).	Eclageの衛兵から始めます (ecl_fild01 94,322)。
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	そのあとYube (eclage 191,200)：YubeはDustballをろうそくと交換します。
+Glaces (283,275): the candles.	Glaces (283,275): ろうそく。
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Shul (265,166)、Tato (137,169)、Moreng (266,216) の年齢を聞きます。
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	老人 (ecl_in01 60,71)、旅人 (ecl_fild01 97,315)、かばん売り (ecl_in01 70,88)、もう一度Moreng、Glaces。
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Yubeの家（入口 eclage 292,265）：Yube、郵便配達人 (ecl_in01 44,53)、Oliver（どんぐり）、Du Lian。
+Where: Orc Warrior, in_orcs01 (31,93).	場所：オークウォリアー (Orc Warrior), in_orcs01 (31,93)。
+You need: any number of Orcish Voucher.	必要なもの：好きな数のOrcish Voucher。
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	必要なもの：150 Fabric, 100 Resin, Cobaltblue Dyestuff。
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	必要なもの：Santa Hat, 100 Oil Paper, 100 Slick Paper。
+Where: Peco Master, aldebaran (177,102).	場所：Peco使い (Peco Master), aldebaran (177,102)。
+You need: Halo, Gold.	必要なもの：Halo, Gold。
+Where: Salty, prt_fild10 (318,191).	場所：Salty, prt_fild10 (318,191)。
+You need: Help Me Shorty.	必要なもの：Help Me Shorty。
+Where: Teacher, prt_in (38,108).	場所：先生 (Teacher), prt_in (38,108)。
+You need: Illusion Flower, Hinalle, Aloe, Ment.	必要なもの：Illusion Flower, Hinalle, Aloe, Ment。
+Where: Granny, payon_in01 (99,72).	場所：お婆さん (Granny), payon_in01 (99,72)。
+You need: 4 Skirt of Virgin.	必要なもの：4 Skirt of Virgin。
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	必要なもの：Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur。
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	必要なもの：Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf。
+Where: Rich Girl, lighthalzen (182,89).	場所：お金持ちの少女 (Rich Girl), lighthalzen (182,89)。
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	必要なもの：Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny。
+Where: Netpia, prontera (165,232).	場所：Netpia, prontera (165,232)。
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	必要なもの：Big Ribbon, Ribbon [1], Silk Ribbon。
+Where: Strange Guy, lighthalzen (143,68).	場所：怪しい男 (Strange Guy), lighthalzen (143,68)。
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	必要なもの：1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny。
+You need: 120 Trunk, 10,000 zeny.	必要なもの：120 Trunk, 10,000 zeny。
+Where: Pretty Lindsay, xmas (183,267).	場所：美女Lindsay (Pretty Lindsay), xmas (183,267)。
+You need: Raccoon Hat, Smokie Leaf.	必要なもの：Raccoon Hat, Smokie Leaf。
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	必要なもの：600 Raccoon Leaf, Claw of Desert Wolf。
+You need: Straw Hat, 50 Cactus Needle, Guitar.	必要なもの：Straw Hat, 50 Cactus Needle, Guitar。
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	必要なもの：850 Poison Spore, 300 Burnt Tree, Tongue。
+Where: William, moc_ruins (113,181).	場所：William, moc_ruins (113,181)。
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	必要なもの：50 Trunk, Black Dyestuff, 91,100 zeny。
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	必要なもの：Sakkat, 300 Tough Vines, 300 Piece of Bamboo。
+You need: 1500 Worn-out Prison Uniform.	必要なもの：1500 Worn-out Prison Uniform。
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	必要なもの：250 Fabric, Hat [1], Cap [1], 600 Soft Feather。
+Where: Fuzzy Fuzz, xmas (175,156).	場所：Fuzzy Fuzz, xmas (175,156)。
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	必要なもの：Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin。
+Where: Ses, geffen (83,189).	場所：Ses, geffen (83,189)。
+You need: Mr. Smile, Scarlet Dyestuff.	必要なもの：Mr. Smile, Scarlet Dyestuff。
+Where: Ghenirhemin, hugel (147,130).	場所：Ghenirhemin, hugel (147,130)。
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	必要なもの：各1枚のカード：Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny。
+First listen to the story and agree.	まず話を聞いて引き受けます。
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	全部渡して、何度も通います。10回に1回の確率に2度成功する必要があります。
+Where: Mater, einbech (70,222).	場所：Mater, einbech (70,222)。
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	必要なもの：Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny。
+You need: Nutshell, 500 Wing of Dragonfly.	必要なもの：Nutshell, 500 Wing of Dragonfly。
+You need: Stellar, 400 Ectoplasm.	必要なもの：Stellar, 400 Ectoplasm。
+Where: Zealotus, gl_prison1 (137,138).	場所：Zealotus, gl_prison1 (137,138)。
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	必要なもの：Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll。
+^0000FFMasks and glasses (1/2)^000000	^0000FF仮面と眼鏡 (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FF仮面と眼鏡 (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	場所：マッチョな男 (Muscle Man), alde_alche (88,180)。
+You need: 3000 Clock Hand, Mr. Scream.	必要なもの：3000 Clock Hand, Mr. Scream。
+Where: Old Blacksmith, yuno (241,52).	場所：Old Blacksmith, yuno (241,52)。
+You need: Angel Wing, Elven Ears, 20,000 zeny.	必要なもの：Angel Wing, Elven Ears, 20,000 zeny。
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	必要なもの：Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny。
+Where: Alchemist, moc_ruins (118,176).	場所：Alchemist, moc_ruins (118,176)。
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	必要なもの：Geek Glasses, 100 Steel, 50,000 zeny。
+You need: 100 Alice's Apron.	必要なもの：100 Alice's Apron。
+Where: ? (a nameless NPC), rachel (91,273).	場所：? (名前のないNPC), rachel (91,273)。
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	必要なもの：Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny。
+You need: Evil Wing, Elven Ears, 20,000 zeny.	必要なもの：Evil Wing, Elven Ears, 20,000 zeny。
+Where: Smile Assistance, alberta (113,53).	場所：Smile Assistance, alberta (113,53)。
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	必要なもの：10 Clover, 10 Jellopy, 10 Fluff。
+You need: 20 Iron, Singing Plant, 5,000 zeny.	必要なもの：20 Iron, Singing Plant, 5,000 zeny。
+You need: Opera Masque, 50 Horrendous Hair.	必要なもの：Opera Masque, 50 Horrendous Hair。
+Where: Blacksmith, geffen_in (144,166).	場所：鍛冶屋 (Blacksmith), geffen_in (144,166)。
+You need: 50 Steel, 2,000 zeny.	必要なもの：50 Steel, 2,000 zeny。
+^0000FFMouth^000000	^0000FF口^000000
+Where: Boy, lighthalzen (360,313).	場所：少年 (Boy), lighthalzen (360,313)。
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	必要なもの：Royal Jelly, Nursing Bottle, Nose Ring, Pacifier。
+Where: Kasis, yuno (222,116).	場所：Kasis, yuno (222,116)。
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	必要なもの：50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake。
+Where: Dracula, nif_in (104,180).	場所：Dracula, nif_in (104,180)。
+You need: 6 Cursed Water, Sakkat, Coat.	必要なもの：6 Cursed Water, Sakkat, Coat。
+This is the Familiars quest, all the steps are in Special quests, Essences.	これは眷属のクエストです。手順はすべて「特別なクエスト」の「エッセンス」にあります。
+Where: Recruiter Conrad, prt_in (116,20).	場所：勧誘係Conrad (Recruiter Conrad), prt_in (116,20)。
+You need: any number of Wolf Claw, any number of Skel-Bone.	必要なもの：好きな数のWolf Claw, 好きな数のSkel-Bone。
+Where: Pack Leader, mjolnir_09 (140,90).	場所：Pack Leader, mjolnir_09 (140,90)。
+You need: 500 Meat, 10 Holy Water.	必要なもの：500 Meat, 10 Holy Water。
+This is the Lycans quest, all the steps are in Special quests, Essences.	これはライカンのクエストです。手順はすべて「特別なクエスト」の「エッセンス」にあります。
+Where: Boy, payon_in02 (25,71).	場所：少年 (Boy), payon_in02 (25,71)。
+You need: 5 Ora Ora.	必要なもの：5 Ora Ora。
+^0000FFWeapons^000000	^0000FF武器^000000
+Daggers	短剣
+Swords	剣
+Spears	槍
+Axes	斧
+Maces and staves	鈍器と杖
+Bows	弓
+Knuckles	ナックル
+Instruments, whips and books	楽器、鞭、本
+Guns	銃
+Shurikens and the rest	shurikenなど
+^0000FFDaggers (1/3)^000000	^0000FF短剣 (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FF短剣 (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FF短剣 (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	場所：Cougar Gai, que_ng (30,65)。
+You need: 5 Cyfar, 1 Phracon.	必要なもの：5 Cyfar, 1 Phracon。
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Ninjaになった報酬です。手順は「どこから始める？」の「職業を選ぶ」にあります。
+Where: Craftsman Kaibara, que_ng (72,34).	場所：Craftsman Kaibara, que_ng (72,34)。
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	必要なもの：25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny。
+Where: Waltboughst, niflheim (331,72).	場所：Waltboughst, niflheim (331,72)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Muscovite, Agate, Citrine。
+Level 80+.	レベル80+。
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	NPCと話し、そのあとBill Thayerと話します (aldebaran 178,239)。
+Return and type exactly: All the successful men in the history tried their best!	戻って正確に入力します：All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	アイテムを渡してもう一度Bill Thayerのところへ行くと、どの石か教えてくれます。
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	じゃんけんで3回中2回勝ちます（負けると石が30個減ります）。
+You get one of the two: Byeollungum or Combat Knife.	2つのうち1つがもらえます：Byeollungum または Combat Knife。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Pyroxene, Turquoise, Phlogopite。
+You get one of the two: Exorciser or Grand Cross.	2つのうち1つがもらえます：Exorciser または Grand Cross。
+Where: Rogue Guildsman, in_rogue (363,122).	場所：Rogue Guildsman, in_rogue (363,122)。
+You need: the Rogue profession quest.	必要なもの：Rogueの転職クエスト。
+Given together with the profession if your job level is 40-49.	ジョブレベル40-49のとき、転職と一緒にもらえます。
+Given together with the profession if you come at job level 50.	ジョブレベル50で来ると、転職と一緒にもらえます。
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	必要なもの：400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny。
+Where: Mysterious Man, pay_fild08 (218,283).	場所：謎の男 (Mysterious Man), pay_fild08 (218,283)。
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	必要なもの：100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium。
+Where: Young Man, morocc (248,159).	場所：青年 (Young Man), morocc (248,159)。
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	必要なもの：9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers。
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	必要なもの：500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny。
+You need: 30 Steel, Old Hilt, 20,000 zeny.	必要なもの：30 Steel, Old Hilt, 20,000 zeny。
+Where: a knife on the ground, gon_fild01 (245,257).	場所：地面のナイフ, gon_fild01 (245,257)。
+You need: nothing.	必要なもの：なし。
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Han Ran Jiaoと話し (gonryun 237,226)、そのあとこのマスでナイフを拾います。
+You can keep the knife or give it back and get potions.	ナイフは自分のものにしても、返してポーションをもらってもかまいません。
+Where: Digotz, lhz_in02 (201,210).	場所：Digotz, lhz_in02 (201,210)。
+Level 50+.	レベル50+。
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	DigotzとMakuに話しかけ (lighthalzen 337,232)、Junoへ送られるまで2人の間を行き来します。
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	そこに学生たち (yuno_in04 107,14 and 96,106) と、Friend's Diaryのある本 (yuno_in04 168,117) があります。
+Take the diary to Maku and return to Digotz.	日記をMakuに届け、Digotzのもとへ戻ります。
+Where: Hibilaithan, umbala (163,257).	場所：Hibilaithan, umbala (163,257)。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Muscovite。
+Level 70+.	レベル70+。
+The NPC thinks of a monster.	NPCがモンスターを1つ思い浮かべます。
+If you guess it, you get the weapon.	当てると武器がもらえます。
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	外れると石が10個減り、やり直しです。Umbalaの言葉のクエストが必要です（族長、um_in 39,122：10 Oil Paper、5 Slick Paper、1 Squid Ink、1 Feather of Birds）。
+Where: Suspicious Guy, geffen (146,148).	場所：怪しい男 (Suspicious Guy), geffen (146,148)。
+You need: 9,400 zeny.	必要なもの：9,400 zeny。
+The NPC simply sells it.	NPCが普通に売っています。
+Where: Thief Trainer, moc_ruins (66,164).	場所：Thief Trainer, moc_ruins (66,164)。
+You need: 10 Feather of Birds.	必要なもの：10 Feather of Birds。
+A lesson for Thieves: listen to the trainer and do the tasks.	Thiefの授業：教官の話を聞いて課題をこなします。
+Where: Master Weapon Craftsman, que_ng (23,70).	場所：Master Weapon Craftsman, que_ng (23,70)。
+You need: Hakujin [1], Opal.	必要なもの：Hakujin [1], Opal。
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	必要なもの：30 Steel, 10 Aquamarine, 48,000 zeny。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Biotite。
+^0000FFSwords (1/2)^000000	^0000FF剣 (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FF剣 (2/2)^000000
+Where: Tabezthan, um_in (156,77).	場所：Tabezthan, um_in (156,77)。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Phlogopite。
+Where: Sir Gray, prt_in (87,92).	場所：Sir Gray, prt_in (87,92)。
+You need: Steel.	必要なもの：Steel。
+Where: Hein, niflheim (187,280).	場所：Hein, niflheim (187,280)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Citrine, Pyroxene, Phlogopite。
+Return and type exactly: to forge a good weapon.	戻って正確に入力します：to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	2つのうち1つがもらえます：Dragon Slayer または Schweizersabel。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Turquoise, Biotite, Rose Quartz。
+You get one of the two: Edge or Excalibur.	2つのうち1つがもらえます：Edge または Excalibur。
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	必要なもの：2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet。
+You need: many items at every step.	必要なもの：各段階でたくさんのアイテム。
+The long quest of the Doomed Swords.	終末の剣の長いクエスト。
+Level 26+, job level 21+.	レベル26+、ジョブレベル21+。
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	手順1、Comodo：休暇中の人たち (comodo 206,310)、族長 (cmd_in02 32,140)、もう一度休暇中の人たち、Toruna (comodo 88,97)、Rakusa (comodo 164,291)、Kichiri (comodo 169,284)、Magatu (comodo 163,280)、Manzi (cmd_in02 189,99)、Hullaris (comodo 187,153)、Nigirboran (beach_dun3 30,220)、もう一度Hullaris。
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	手順2：Meteurengut (aldebaran 44,53)：Sapphire、Emerald、Shining Stone、Rough Elunium、Blue Gemstone、そのあとCobweb。
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	手順3、Juno：Yklah (yuno 261,99)：3 Claw of Desert Wolf、10 Tooth of Bat、Piece of Egg Shell。
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore、10 Acorn、5 Decayed Nail、そのあと2 Brigan、Phracon。
+The hut (mjolnir_02 170,193).	小屋 (mjolnir_02 170,193)。
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	手順4：Walker (mjolnir_02 186,193)：Emperium、3 Tentacle、25 Amulet、Coal、Necklace of Oblivion。
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	老人 (payon 248,159)：20 Yellow Potion、そのあとCoal、3 Trunk、3 Old Hilt、50 Ogre Tooth、Foolishness of the Blind。
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	手順5：若者：ちょうど9 Ruby、6 Blade of Darkness、9 Bloody Edge、1 Loki's Whisper。
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	報酬はランダム：Grimtooth 50%、Mysteltainn 30%、Executioner 20%。
+Where: Blacksmith, geffen_in (71,112).	場所：鍛冶屋 (Blacksmith), geffen_in (71,112)。
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	必要なもの：Green Potion, Yggdrasil Seed, 最大3個のAloe, 最大10個のWitched Starsand, 最大5個のBurning Heart, 最大5個のIce Cubic, ときどきWitherless Rose; 最後にAnvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal。
+Level 51+.	レベル51+。
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun：長 (gon_in 17,93)、女主人 (152,35)、二日酔いの客（165,16、Green Potion）、もう一度長。
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	gon_dun01、gon_dun02、gon_dun03で手がかりを、そのあと遺体を見つけます (gon_dun03 62,222)。
+Return to the chief, from there to the stranger (gonryun 100,241).	長のもとへ戻り、そこから異国の人のもとへ (gonryun 100,241)。
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Geffenの鍛冶屋、娘 (geffen_in 106,106)、若者 (prontera 275,86)、娘 (yuno 208,164)、扉 (yuno_in01 104,94)、Aloeveraを作る医者 (yuno_in01 99,101)。
+Take it to the girl in Geffen and return to the blacksmith with the materials.	それをGeffenの娘に届け、材料を持って鍛冶屋のもとへ戻ります。
+Where: Bazo, umbala (117,285).	場所：Bazo, umbala (117,285)。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Citrine。
+If you do not, minus 10 stones, try again.	外れると石が10個減り、やり直しです。
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	必要なもの：Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium。
+You need: 100 Heroic Emblem.	必要なもの：100 Heroic Emblem。
+Where: Sushi Master, ama_in01 (162,17).	場所：Sushi Master, ama_in01 (162,17)。
+You need: 100 Heart of Mermaid.	必要なもの：100 Heart of Mermaid。
+Where: Shurank, izlude_in (82,163).	場所：Shurank, izlude_in (82,163)。
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Swordmanの訓練：Bash 10、そのあとIncrease HP Recovery、Provoke、Endure、Sword Mastery、Magnum Break。
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	途中で騎士Dequ'eeに伝言を届けます (geffen 154,143)。
+You get the sword at the end.	剣は最後にもらえます。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Peridot。
+Where: the treasure chest, moc_fild18 (108,116).	場所：宝箱, moc_fild18 (108,116)。
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	必要なもの：2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento。
+The quest of the treasure of the Nameless Island.	Nameless Islandの宝のクエスト。
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	ぼろを着た男 (morocc 143,63)、Z団 (morocc 102,298)、宝箱 (moc_fild18 108,116)、もう一度Z団、隠れた男 (comodo 339,224)。
+Come to the chest in a group of 2 or more and type OpenSesame.	2人以上のパーティーで宝箱へ行き、OpenSesame と入力します。
+If it does not open, type UnlockTreasure.	開かないときは UnlockTreasure と入力します。
+^0000FFSpears^000000	^0000FF槍^000000
+Where: Kayron, niflheim (240,193).	場所：Kayron, niflheim (240,193)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Phlogopite, Pyroxene, Rose Quartz。
+Return and type exactly: You are helpless.	戻って正確に入力します：You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	2つのうち1つがもらえます：Longinus's Spear または Brionac。
+Where: Reyghema, niflheim (99,268).	場所：Reyghema, niflheim (99,268)。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Biotite, Agate, Citrine。
+Return and type exactly: That means that you never regret anything!	戻って正確に入力します：That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	2つのうち1つがもらえます：Tjungkuletti または Brocca。
+^0000FFAxes^000000	^0000FF斧^000000
+Where: Guarnien, alberta_in (70,51).	場所：Guarnien, alberta_in (70,51)。
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Merchantの訓練：Enlarge Weight Limit 4とItem Appraisal。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Peridot, Turquoise, Agate。
+You get one of the two: Great Axe or Guillotine.	2つのうち1つがもらえます：Great Axe または Guillotine。
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	必要なもの：1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Rose Quartz。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Pyroxene。
+Where: Gomer, yuno (179,174).	場所：Gomer, yuno (179,174)。
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	必要なもの：200 Steel, 30 Flexible Tube, 1 Brocca。
+For Blacksmiths and Whitesmiths.	BlacksmithとWhitesmith用。
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	全部持って行き、最後の選択肢を選びます。150 Steelが戻り、斧と一緒にPile Bunkerももらえます。
+^0000FFMaces and staves^000000	^0000FF鈍器と杖^000000
+Where: Priest Praupin, prt_church (179,15).	場所：プリースト Praupin (Priest Praupin), prt_church (179,15)。
+You need: Receipt.	必要なもの：Receipt。
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Acolyteの訓練：Sister Asteから受領証をもらいます (prt_monk 230,106)。授業の最後にくれます。
+Give it to Praupin and choose Clubs.	Praupinに渡して Clubs を選びます。
+You need: 2000 Bloody Coin.	必要なもの：2000 Bloody Coin。
+You need: 50 Steel, 30 Flexible Tube, Brocca.	必要なもの：50 Steel, 30 Flexible Tube, Brocca。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Agate。
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	必要なもの：まず10 Gold, 50 Steel, 10 Emperium；そのあと石30個：Turquoise。
+Give it to Praupin and choose Maces.	Praupinに渡して Maces を選びます。
+Where: New Mage Manager, geffen (67,180).	場所：New Mage Manager, geffen (67,180)。
+You need: 10 Chrysalis.	必要なもの：10 Chrysalis。
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Mageの訓練：授業を聞いて10 Chrysalisを持って行きます。
+You get the staff after the last lesson.	杖は最後の授業のあとにもらえます。
+^0000FFBows^000000	^0000FF弓^000000
+Where: Archer Guildsman, payon_in02 (64,71).	場所：Archerギルド員 (Archer Guildsman), payon_in02 (64,71)。
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	必要なもの：好きな数のFine-grained Trunk, 好きな数のSolid Trunk, 好きな数のBarren Trunk, 好きな数のTrunk。
+Where: Hunter Guildsman, hu_in01 (386,373).	場所：Hunterギルド員 (Hunter Guildsman), hu_in01 (386,373)。
+You need: the Hunter profession quest.	必要なもの：Hunterの転職クエスト。
+Where: Raiden Karus, pay_arche (103,165).	場所：Raiden Karus, pay_arche (103,165)。
+You need: 10 Tentacle, 1 Crystal Blue.	必要なもの：10 Tentacle, 1 Crystal Blue。
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Archerの訓練、ジョブレベル5-39：Owl's Eye 3、そのあとVulture's EyeとDouble Strafe。
+The materials drop in the Byalan dungeon.	素材はByalanの洞窟で落ちます。
+You need: Necklace of Wisdom.	必要なもの：Necklace of Wisdom。
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	必要なもの：2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, そのあと石を各30個：Muscovite, Rose Quartz, Peridot。
+You get one of the two: Berserk or Rudra Bow.	2つのうち1つがもらえます：Berserk または Rudra Bow。
+^0000FFKnuckles^000000	^0000FFナックル^000000
+Where: Master Rodrigo, umbala (67,144).	場所：師匠Rodrigo (Master Rodrigo), umbala (67,144)。
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	これは「カポエイラの物語」です。手順はすべて「特別なクエスト」の「帽子と武器」にあります。
+Where: Sensei Moohae, monk_in (99,58).	場所：Sensei Moohae, monk_in (99,58)。
+You need: the Monk profession quest.	必要なもの：Monkの転職クエスト。
+^0000FFInstruments, whips and books^000000	^0000FF楽器、鞭、本^000000
+Where: High Bishop, prt_church (16,41).	場所：High Bishop, prt_church (16,41)。
+You need: the Priest profession quest.	必要なもの：Priestの転職クエスト。
+Where: History Professor, yuno_in03 (62,176).	場所：History Professor, yuno_in03 (62,176)。
+You need: the Sage profession quest.	必要なもの：Sageの転職クエスト。
+Given during the exam by the history professor.	試験中に歴史の教授がくれます。
+Where: Biology Professor, yuno_in03 (32,102).	場所：Biology Professor, yuno_in03 (32,102)。
+Given during the exam by the biology professor.	試験中に生物学の教授がくれます。
+Where: Physics Professor, yuno_in03 (244,31).	場所：Physics Professor, yuno_in03 (244,31)。
+Given during the exam by the physics professor.	試験中に物理学の教授がくれます。
+Where: Bijou, job_duncer (95,93).	場所：Bijou, job_duncer (95,93)。
+You need: the Dancer profession quest.	必要なもの：Dancerの転職クエスト。
+Where: Calla, ein_in01 (31,138).	場所：Calla, ein_in01 (31,138)。
+You need: Flower.	必要なもの：Flower。
+^0000FFGuns (1/2)^000000	^0000FF銃 (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FF銃 (2/2)^000000
+Where: Lab Director, que_ng (149,178).	場所：Lab Director, que_ng (149,178)。
+You need: 100,000 zeny.	必要なもの：100,000 zeny。
+Where: F. Harrison, lighthalzen (205,284).	場所：F. Harrison, lighthalzen (205,284)。
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	必要なもの：10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1]。
+You need: Butcher in the bag.	必要なもの：かばんにButcher。
+Gunslinger, level 68+.	Gunslinger、レベル68+。
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Butcherを見せます。NPCが壊してしまい、代わりにCrimson Boltをくれます。
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Butcherを取り戻すには、同じ種類の弾を30個Lab Directorに渡し (que_ng 149,178)、そのあとHarrisonへ：10 Steel、2 Elunium、1 Oridecon、20 CoalとそのCrimson Bolt。
+Where: Vanessa, que_ng (185,180).	場所：Vanessa, que_ng (185,180)。
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	必要なもの：50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny。
+You need: Finger [1], 5 Oridecon.	必要なもの：Finger [1], 5 Oridecon。
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	必要なもの：70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny。
+Gunslinger, level 55+.	Gunslinger、レベル55+。
+Ask about the Drifter, bring everything and come once more.	Drifterについて尋ね、全部持って行き、もう一度訪ねます。
+Where: Garrison, que_ng (182,85).	場所：Garrison, que_ng (182,85)。
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	必要なもの：50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny。
+You need: Garrison [1].	必要なもの：Garrison [1]。
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	必要なもの：10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1]。
+Where: Ingrid, que_ng (187,163).	場所：Ingrid, que_ng (187,163)。
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	必要なもの：100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny。
+^0000FFShurikens and the rest^000000	^0000FFshurikenなど^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	必要なもの：Spirit of Kamaitachi [2], 100 Broken Shuriken。
+Where: Tetsu, que_ng (22,62).	場所：Tetsu, que_ng (22,62)。
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	必要なもの：50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny。
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	必要なもの：30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny。
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	必要なもの：20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny。
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	必要なもの：50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny。
+Where: Gatti, dew_fild01 (127,240).	場所：Gatti, dew_fild01 (127,240)。
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	必要なもの：100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt。
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	必要なもの：70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt。
+You need: Keris [1], 100,000 zeny.	必要なもの：Keris [1], 100,000 zeny。
+You need: Murasame [2], Garnet.	必要なもの：Murasame [2], Garnet。
+^0000FFArmor and the rest^000000	^0000FF防具など^000000
+Body armor	体の防具
+Shields	盾
+Garments	マント
+Footwear	靴
+Accessories	アクセサリー
+^0000FFBody armor^000000	^0000FF体の防具^000000
+Where: Master Tailor, mora (105,176).	場所：マスター仕立屋 (Master Tailor), mora (105,176)。
+You need: Mora Coin.	必要なもの：Mora Coin。
+Where: Master Armor Craftsman, que_ng (21,72).	場所：Master Armor Craftsman, que_ng (21,72)。
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	必要なもの：30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale。
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Mageの訓練の続き：Thiefのギルドの用事（MorrocのピラミッドのEirhan）。
+You also get 3,000 zeny.	3,000 zenyももらえます。
+You need: Special Ninja Suit [1], 10 Dark Piece.	必要なもの：Special Ninja Suit [1], 10 Dark Piece。
+Where: Tutorial Instructor, moc_para01 (34,178).	場所：チュートリアル教官 (Tutorial Instructor), moc_para01 (34,178)。
+You need: 10 Jellopy.	必要なもの：10 Jellopy。
+You need: Universal Catalog (200 zeny), 10 Jellopy.	必要なもの：Universal Catalog (200 zeny), 10 Jellopy。
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Eden本部での最初の授業です。「どこから始める？」の「Edenグループ」を見てください。
+^0000FFShields^000000	^0000FF盾^000000
+Where: Boshuu, que_ng (28,50).	場所：Boshuu, que_ng (28,50)。
+You need: Guard [1], Arm Guard, 10,000 zeny.	必要なもの：Guard [1], Arm Guard, 10,000 zeny。
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	必要なもの：Fox Wrist Guard [1], 100 Crystal Fragment。
+Where: Basshu, que_ng (28,45).	場所：Basshu, que_ng (28,45)。
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	必要なもの：Mirror Shield, Arm Guard, 20,000 zeny。
+Where: Toshu, que_ng (27,18).	場所：Toshu, que_ng (27,18)。
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	必要なもの：スロットなしのImproved Arm Guard, Buckler [1], 40,000 zeny。
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Ninja用。成功率は3/5、失敗すると素材を失います。
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	その兄弟Basshu (que_ng 28,45) がスロットなしの盾を作ります：Arm Guard、Mirror Shield、20,000 zeny。
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	必要なもの：Fox Wrist Guard [1], 10 Blood Of Wolf。
+^0000FFGarments^000000	^0000FFマント^000000
+Where: Fallen Angel, mal_in01 (15,16).	場所：堕天使 (Fallen Angel), mal_in01 (15,16)。
+You need: 1,000,000 zeny.	必要なもの：1,000,000 zeny。
+Where: Inspector Doha, mid_campin (168,170).	場所：Inspector Doha, mid_campin (168,170)。
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	必要なもの：Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone。
+Where: Merry Badger, moc_para01 (13,22).	場所：陽気なアナグマ (Merry Badger), moc_para01 (13,22)。
+You need: any number of Eden Merit Badge.	必要なもの：好きな数のEden Merit Badge。
+Where: Dark Luhir, moc_para01 (179,27).	場所：Dark Luhir, moc_para01 (179,27)。
+You need: 930 zeny.	必要なもの：930 zeny。
+Where: Strife, prontera (216,70).	場所：Strife, prontera (216,70)。
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	まだNoviceのうちにこのNPCと話し、強くなりたいと伝えます。
+Take a profession and return.	職業に就いてから戻ります。
+The first lesson of the Swordman training: learn Bash 10 and return.	Swordmanの訓練の最初の授業：Bash 10を覚えて戻ります。
+^0000FFFootwear^000000	^0000FF靴^000000
+Where: The Blacksmith, moscovia (178,127).	場所：鍛冶屋 (The Blacksmith), moscovia (178,127)。
+You need: 25 Steel.	必要なもの：25 Steel。
+Where: Chief, gon_in (17,93).	場所：長 (Chief), gon_in (17,93)。
+You need: Haedonggum [1].	必要なもの：Haedonggum [1]。
+Where: Hugin's Butler, glast_01 (210,273).	場所：Huginの執事 (Hugin's Butler), glast_01 (210,273)。
+You need: Temporal Crystal.	必要なもの：Temporal Crystal。
+^0000FFAccessories (1/3)^000000	^0000FFアクセサリー (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFアクセサリー (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFアクセサリー (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	場所：大臣Ahat (Minister Ahat), dic_in01 (300,280)。
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	必要なもの：3 Proof Of Sapha's Honor, Hard Bloodstain、Frozen Piece Of Skin、Cursed Magical Stoneを各10個。
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170)、Shay (dic_in01 245,119)、猫のBK (dic_fild01 231,174)、裂け目、もう一度Shay。
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	3 Proofを集めてAdventurer Clerkに渡し (dic_in01 42,264)、大臣のもとへ上がります。
+Do the task of his assistant (dic_in01 294,276) and return.	その助手の課題をこなして (dic_in01 294,276)、戻ります。
+Where: Frede, dic_in01 (165,104).	場所：Frede, dic_in01 (165,104)。
+You need: 30 Small Bradium.	必要なもの：30 Small Bradium。
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes、Ring of the Ancient Wise Kingが必要です。
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	通りのFredeを助け (dicastes01 117,262)、そのあと洞窟にいる友人たちを訪ねます：Brian、Tyler、John、Rose、Bain、Lash。
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Bouyからbradiumを受け取り (dic_in01 349,129)、友人たちに届けて戻ります。
+Where: Chief Balrog, morocc (159,113).	場所：Chief Balrog, morocc (159,113)。
+You need: 30 Live Coal, then 50 Ice Heart.	必要なもの：30 Live Coal, そのあと50 Ice Heart。
+Start with the Continental Official (morocc 176,103).	Continental Officialから始めます (morocc 176,103)。
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	素材を司令官に渡し、その書類を衛兵に見せます (moc_fild20 354,183)。
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	moc_fild21で (178,239) 悪の小隊を倒し、裂け目でPiece of Morocc Skinを手に入れます。
+Return and choose one reward of three. This one: HP +50 and attack speed.	戻って3つの報酬から1つ選びます。これは：HP +50と攻撃速度。
+Return and choose one reward of three. This one: CRI +5.	戻って3つの報酬から1つ選びます。これは：CRI +5.
+Where: Fisherman, ayothaya (253,99).	場所：漁師 (Fisherman), ayothaya (253,99)。
+You need: 1 Monster Food and 50 zeny for each try.	必要なもの：1回につき1 Monster Foodと50 zeny。
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Powerful-Looking Womanから始めて (ayothaya 233,105)、そのあと釣りに行きます。
+The catch is random.	何が釣れるかはランダムです。
+When you catch an Engagement Ring, the fishing is over.	Engagement Ringが釣れたら、釣りは終わりです。
+Where: Hiel, ecl_in04 (109,215).	場所：Hiel, ecl_in04 (109,215)。
+You need: Ettlang Keepsake, 10 Splendide Coin.	必要なもの：Ettlang Keepsake, 10 Splendide Coin。
+Where: a hidden spot, ecl_tdun01 (60,56).	場所：隠れた場所, ecl_tdun01 (60,56)。
+You need: Golden Leaf, Old Left Lapine.	必要なもの：Golden Leaf, Old Left Lapine。
+Where: Chief of Staff, ecl_in03 (245,93).	場所：参謀長 (Chief of Staff), ecl_in03 (245,93)。
+You need: help the people of Eclage.	必要なもの：Eclageの人々を助ける。
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	旅人たち (ecl_in01 32,52) と衛兵 (ecl_in01 82,70) に話しかけ、そのあとChief of StaffとMayor Kardui (ecl_in03 41,90) と話します。
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	用事を1つこなします：Roy (ecl_fild01 205,86)、Leo (eclage 112,40)、または衛兵 (ecl_in01 82,70)。
+Return to the mayor, then to the Chief of Staff.	市長のもとへ戻り、そのあとChief of Staffと話します。
+Where: Cat Gamers Director, mal_in01 (31,210).	場所：Cat Gamers責任者 (Cat Gamers Director), mal_in01 (31,210)。
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	責任者、不思議な猫 (malangdo 127,111)、選手たちと話します：Eryu (161,197)、Stew (230,197)、Ketchup (244,144)、Eff (181,119)。
+Agree to be a training partner and return in an hour.	練習相手を引き受け、1時間後に戻ります。
+Where: Aged Stranger, mosk_fild01 (86,104).	場所：年老いた旅人 (Aged Stranger), mosk_fild01 (86,104)。
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	必要なもの：10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, そのあと30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur。
+The whale island quest.	クジラの島のクエスト。
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71)、Mr. Ibanoff (moscovia 135,49)、その船で出航。
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	島で見知らぬ人と話し、もう一度出航し、素材を持って行き、完成するまで通います。
+You need: 20 Frost Giant Blood, 20 Golem Stone.	必要なもの：20 Frost Giant Blood, 20 Golem Stone。
+Where: the box in the cube, lhz_cube (248,193).	場所：立方体の中の箱, lhz_cube (248,193)。
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	部屋を調べます（lhz_cube）：書類、絵、箱、たる、発電機、机、ベッド、トロフィー、戸棚、フラスコ。
+You will find three shapes.	3つの形が見つかります。
+At the box type Oval, Cube and Polygon, each into its own hole.	箱のところで Oval、Cube、Polygon と入力し、それぞれの穴に入れます。
+Where: Adventurer Clerk, dic_in01 (42,264).	場所：Adventurer Clerk, dic_in01 (42,264)。
+You need: Ring of the Ancient Wise King.	必要なもの：Ring of the Ancient Wise King。
+First do the expedition quest in the camp (mid_camp).	先に野営地の遠征隊のクエストを終えてください（mid_camp）。
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) がSaphaの使者のもとへ送ってくれます。
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Vyhannusと話し、そのあとCaptain Avalancheと話します (man_in01 315,52)。
+Get to El Dicastes and register with the clerk.	El Dicastesへ行き、役人のところで登録します。
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	場所：Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37)。
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	必要なもの：6 Proof Of Sapha's Honor, Light Of El Discastes。
+Where: Old Scholar Tyus, morocc_in (116,101).	場所：Old Scholar Tyus, morocc_in (116,101)。
+You need: Complete Tablet.	必要なもの：Complete Tablet。
+You need: Complete Tablet, Eye of Hellion.	必要なもの：Complete Tablet, Eye of Hellion。
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	場所：Schwartzvalt Mechanic, mid_camp (197,237)。
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	必要なもの：Red-colored Gem, Blue-colored Gem, Unidentified Mineral。
+First join the expedition (Hibba Agip, mid_campin 90,121).	先に遠征隊に加わってください（Hibba Agip、mid_campin 90,121）。
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	言語学者 (mid_campin 168,82)、魔法使い (mid_camp 147,256)。
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	宝石は野原にあります：赤は spl_fild02 (27,218)、青は man_fild03 (227,109)。
+Take them to the mage, return to the linguist and the mechanic.	それを魔法使いに届け、言語学者と技師のもとへ戻ります。
+The mage again: you need an Unidentified Mineral.	もう一度魔法使い：Unidentified Mineralが必要です。
+Give the stone to the mechanic and come in an hour.	石を技師に渡し、1時間後に来ます。
+Return and choose one reward of three. This one: SP +50 and faster casting.	戻って3つの報酬から1つ選びます。これは：SP +50と、詠唱が速くなる効果。
+Where: Bishop, prt_church (100,128).	場所：Bishop, prt_church (100,128)。
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	必要なもの：新郎：Tuxedo, 1,300,000 zeny, Diamond Ring；新婦：Wedding Dress, 1,200,000 zeny, Diamond Ring。
+A wedding: level 45+.	結婚式：レベル45+。
+Both sign up, make a group of two and come to the bishop.	2人とも申し込み、2人でパーティーを組んで司教のもとへ行きます。
+^0000FFOur features^000000	^0000FFこのサーバーの特色^000000
+Elemental mark	属性の印
+Onslaught	猛攻
+Auto-trade	自動販売
+Mercenaries	傭兵
+Refining	精錬
+Enchanting	付与
+Renting	アイテムの貸し借り
+Web bank and web market	ウェブ銀行とウェブ市場
+Storages by command	コマンドで開く倉庫
+^0000FFElemental mark^000000	^0000FF属性の印^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	わざと合わない属性で攻撃すると、次に弱点を突いた一撃が2倍になります！
+How the mark works	印のしくみ
+Rules of the mark	印のルール
+^0000FFHow the mark works^000000	^0000FF印のしくみ^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	モンスターに効きにくい属性（100%未満）で当てると、! の印が付きます。
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	次に当てると印は消えます。その属性がモンスターに有効（100%超）なら、ダメージが2倍：150%は300%に、200%は400%になります。
+Your companion can make the hit too.	当てるのは仲間でもかまいません。
+Example: hit a water monster with fire, then with wind.	例：水のモンスターを火で打ち、次に風で打ちます。
+^0000FFRules of the mark^000000	^0000FF印のルール^000000
+The mark lasts until the next hit.	印は次に攻撃が当たるまで残ります。
+A miss does not remove it.	外れても消えません。
+Works with magic too.	魔法でも使えます。
+Only against monsters, not on players and not in castles.	モンスターだけに有効で、プレイヤーや城の中では使えません。
+^0000FFOnslaught^000000	^0000FF猛攻^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	同じモンスターを武器で打ち続けると、一撃ごとに強くなります！
+How the onslaught works	猛攻のしくみ
+When the streak is reset	連続が途切れるとき
+^0000FFHow the onslaught works^000000	^0000FF猛攻のしくみ^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	当てるたびに攻撃が15%増えます：100%、115%、130%、145%...
+The limit is 200%, you reach it with the 8th hit in a row.	上限は200%で、連続8回目の攻撃で届きます。
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	武器の攻撃スキルはたまった力を使い、連続は最初からになります。通常攻撃で勢いをつけ、強いスキルで決めましょう！
+A miss takes away one step.	外すと1段下がります。
+^0000FFWhen the streak is reset^000000	^0000FF連続が途切れるとき^000000
+You hit another monster.	別のモンスターを攻撃した。
+You used an attack skill with a weapon.	武器の攻撃スキルを使った。
+You changed the weapon or the arrows.	武器か矢を替えた。
+You died, teleported or left for another map.	死んだ、テレポートした、別のマップへ移った。
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	魔法は連続を消費しません。モンスターだけに有効で、属性の印とも重なります。
+^0000FFAuto-trade^000000	^0000FF自動販売^000000
+Your shop trades while you sleep!	寝ている間も露店が商売します！
+How to turn it on	始め方
+What you should know	知っておくこと
+^0000FFHow to turn it on^000000	^0000FF始め方^000000
+You need a Merchant, a cart and the Vending skill.	Merchant、カート、スキルVendingが必要です。
+Open the shop as usual.	いつものように露店を開きます。
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	チャットに @autotrade か @at と打ちます。ゲームは閉じ、キャラクターは残って売り続けます。
+^0000FFWhat you should know^000000	^0000FF知っておくこと^000000
+Only this character trades. You can play any other character of the same account at the same time.	売るのはこのキャラクターだけです。同じアカウントのほかのキャラクターで同時に遊べます。
+The shop stands until everything is sold or until you log in with this character.	露店は、売り切れるか、このキャラクターでログインするまで続きます。
+A server restart does no harm to the shop.	サーバーが再起動しても露店は無事です。
+You get the zeny at once.	zenyはすぐに入ります。
+The play time limit is not spent.	プレイ時間の制限は減りません。
+^0000FFMercenaries^000000	^0000FF傭兵^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	戦士を30分雇うと、そばで戦ってくれます！
+Where to hire	雇える場所
+Ranks and prices	ランクと料金
+Loyalty	忠誠度
+^0000FFWhere to hire^000000	^0000FF雇える場所^000000
+Spearmen: Prontera (41,337).	槍兵：Prontera (41,337)。
+Archers: the archer village near Payon (pay_arche 99,167).	弓兵：Payon近くの弓使いの村 (pay_arche 99,167)。
+Swordsmen: Izlude (47,139).	剣士：Izlude (47,139)。
+A merchant with potions for mercenaries stands next to each of them.	それぞれのそばに、傭兵用ポーションの商人がいます。
+^0000FFRanks and prices^000000	^0000FFランクと料金^000000
+Rank 1: from level 15, 7,000 zeny.	ランク1：レベル15から、7,000 zeny。
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	ランク2：25から、14,000。ランク3：35から、21,000。
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	ランク4：45から、28,000。ランク5：55から、35,000。ランク6：65から、42,000。
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	ランク7：75から、49,000と忠誠度50。ランク8：85から、56,000と忠誠度100。
+Rank 9: from 90, 63,000 and loyalty 300.	ランク9：90から、63,000と忠誠度300。
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	ランク10：95から、zenyは不要ですが忠誠度を400使います（500必要）。
+^0000FFLoyalty^000000	^0000FF忠誠度^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	傭兵が自分と同じかそれ以上のレベルのモンスターを倒すと増えます：66体で1ポイント。
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	弱いモンスター（10レベル以上低い）は数えず、強いものは何体分にも数えます。
+If the mercenary dies: minus 1 point.	傭兵が死ぬと1ポイント減ります。
+Each guild has its own score. See it with the @merc command.	ギルドごとに別々に数えます。コマンド @merc で見られます。
+^0000FFRefining^000000	^0000FF精錬^000000
+Weapons and armor can be refined up to +20.	武器と防具は+20まで精錬できます。
+What you need to refine	精錬に必要なもの
+The safe limit	安全な上限
+HD protection	HDの保護
+^0000FFWhat you need to refine^000000	^0000FF精錬に必要なもの^000000
+Weapon: Oridecon, from +11 Bradium too.	武器：Oridecon、+11からはBradiumも。
+Armor: Elunium, from +11 Carnium too.	防具：Elunium、+11からはCarniumも。
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	鍛冶屋の料金：武器レベル1は50 zeny、レベル2は200、レベル3は5,000、レベル4は20,000、防具は2,000。
+^0000FFThe safe limit^000000	^0000FF安全な上限^000000
+Armor and level 4 weapons: up to +4.	防具とレベル4の武器：+4まで。
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	レベル3の武器：+5まで、レベル2：+6まで、レベル1：+7まで。
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	その先は成功率が60%から10%まで下がります（レベル1-3の武器は20%まで）。
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEXとLUKで成功率が上がります。鍛冶屋は必ず事前に見せてくれます。
+^0000FFHD protection^000000	^0000FFHDの保護^000000
+A normal refine breaks the item if it fails.	普通の精錬は、失敗するとアイテムが壊れます。
+With HD materials the item does not break, it loses 3 levels.	HDの素材ならアイテムは壊れず、3段階下がるだけです。
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	武器：HD OrideconとHD Bradium。防具：HD EluniumとHD Carnium。
+^0000FFEnchanting^000000	^0000FF付与^000000
+An enchantment adds random bonuses to an item. The item never breaks!	付与でアイテムにランダムなボーナスが付きます。アイテムは決して壊れません！
+How enchanting works	付与のしくみ
+The Enchanter, prices	付与師と料金
+Examples of bonuses	ボーナスの例
+The master's apprentice	師匠の弟子
+What cannot be enchanted	付与できないもの
+^0000FFHow enchanting works^000000	^0000FF付与のしくみ^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	アイテムには4つの枠があります。カードスロットが使っていない枠は隠れていて、そこに付与が入ります。スロット1つのアイテムはボーナス3つ、スロット4つなら付きません。
+The cells are filled in order, the far ones give a stronger bonus.	枠は順番に埋まり、奥の枠ほどボーナスが強くなります。
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	ボーナスはランダムです。気に入らなければ同じ料金で付け替えられ、付け替えは必ず成功します。
+^0000FFThe Enchanter, prices^000000	^0000FF付与師と料金^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	EnchanterはProntera、Geffen、Morroc、Payon、Alberta、Juno、Einbroch、Lighthalzenの鍛冶屋のそばにいます。
+1st cell: 100,000 zeny, always works.	1つ目の枠：100,000 zeny、必ず成功。
+2nd: 300,000 zeny, chance 70%.	2つ目：300,000 zeny、成功率70%。
+3rd and 4th: 500,000 zeny each, chance 40%.	3つ目と4つ目：各500,000 zeny、成功率40%。
+If it fails, you lose only the zeny.	失敗してもなくなるのはzenyだけです。
+^0000FFExamples of bonuses^000000	^0000FFボーナスの例^000000
+Weapon: strength, attack, damage by race, attack speed.	武器：力、攻撃、種族へのダメージ、攻撃速度。
+Shield and armor: health, protection from an element or a race.	盾と鎧：HP、属性や種族からの防護。
+Shoes: running speed.	靴：移動速度。
+^0000FFThe master's apprentice^000000	^0000FF師匠の弟子^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	PronteraのApprentice Craftsmanは、400,000 zenyで防具に+1から+3のランダムなステータスを付けます。
+^0000FFWhat cannot be enchanted^000000	^0000FF付与できないもの^000000
+Forged and named items.	鍛造したアイテムと名前入りのアイテム。
+Rented items.	借りたアイテム。
+Items that only MVPs drop.	MVPだけが落とすアイテム。
+^0000FFRenting^000000	^0000FFアイテムの貸し借り^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	よい装備を買うお金がない？借りましょう！使わないものは貸して稼げます。
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental BrokerはProntera、Geffen、Payon、Morroc、Aldebaran、Einbroch、Lighthalzen、JunoのKafraのそばにいます。アイテムの一覧はどこでも同じです。
+Rent an item	アイテムを借りる
+Let out your item	自分のアイテムを貸す
+What you cannot do with a rented item	借りたアイテムでできないこと
+^0000FFRent an item^000000	^0000FFアイテムを借りる^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	アイテムと日数を選びます。保証金と1日目の料金はすぐに払います。
+After that each day is paid by itself, even when you are not in the game.	そのあとは、ゲームにいなくても毎日自動で支払われます。
+Out of zeny or time: the item goes back to the owner, the deposit to you.	zenyか期間が尽きると、アイテムは持ち主へ、保証金は自分に戻ります。
+You can extend with the @rentextend command. Up to 10 items at a time.	コマンド @rentextend で延長できます。同時に10個まで。
+^0000FFLet out your item^000000	^0000FF自分のアイテムを貸す^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	1日の料金、保証金（5,000 zenyから）、1日から90日の期間を決めます。
+Refine and cards are kept. You can put up up to 50 items.	精錬とカードはそのまま残ります。50個まで出せます。
+Take your income from the Broker, he keeps 2%.	収入はBrokerで受け取ります。2%が手数料です。
+^0000FFWhat you cannot do with a rented item^000000	^0000FF借りたアイテムでできないこと^000000
+Put it into the storage or the cart, sell, trade or drop it.	倉庫やカートに入れる、売る、交換する、捨てる。
+Put a card into it.	カードを差す。
+Wear it in a castle during the War of Emperium.	War of Emperium中に城で装備する。
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	壊れたら、修理代の5,000 zenyが保証金から引かれます。
+^0000FFWeb bank and web market^000000	^0000FFウェブ銀行とウェブ市場^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	ウェブ銀行は公式サイト uaro.kiev.ua でいつでも開いています。zenyを預けたり、自分のキャラクターの間で送ったりできます。ウェブ倉庫もあります。
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	ウェブ市場は公式サイト uaro.kiev.ua でいつでも開いています。ゲームの制限なしで取引できます。
+^0000FFStorages by command^000000	^0000FFコマンドで開く倉庫^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	@storage と打つと、洞窟の奥でも、どこでも倉庫が開きます。1回40 zenyで、Kafraと同じです。
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	コマンドはキーに登録すると便利です。Alt+Mを押し、好きな行に @storage と書けば、Altと数字で倉庫が開きます。
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage は同じようにどこでもギルド倉庫を開きます。1回80 zenyです。
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	ギルドに入っていて、倉庫を使う権限が必要です。このコマンドもAlt+Mに登録できます。
+I will tell you everything about our world, so that you never get lost!	この世界のことを全部お話しします。もう迷うことはありません！
+Main facts about the server	サーバーの基本
+Where do I start?	どこから始める？
+Traveler's guide	旅の案内
+Adventurer's guide	冒険の案内
+Special quests	特別なクエスト
+Quests with rewards	報酬のあるクエスト
+Our features	このサーバーの特色
