@@ -29292,7 +29292,7 @@ Oh, you really	喔，你真的
 forgot? Oh dear,	忘了嗎？哎呀，
 let me try to remember.	讓我試著想想。
 I didn't forget too, did I?	我應該沒有也忘記吧？
-Oh next;, I remember now...	喔，接下來；我想起來了……
+Oh wait, I remember now...	喔，等等，我想起來了……
 Oh, I remember you.	喔，我記得你。
 You're the adventurer	你是那位冒險者
 Whatever.	隨便啦。
@@ -36958,7 +36958,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	如果你對 Crusader 有任何疑問，儘管問我。我或許年老體衰，無法戰鬥，但我會盡我所能傳揚我們的理念。
 feel free to ask me.	儘管問我。
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross 是 Crusader 信仰的第一種展現。透過劃出十字聖號，Crusader 能對敵人造成神聖攻擊。
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	對神聖屬性較弱的怪物，尤其是不死系，會被 Holy Cross 的光芒致盲。牠們唯一能做的，就是等待神聖的審判。
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	對神聖屬性較弱的怪物，尤其是不死系，會被 Holy Cross 的光芒致盲。牠們唯一能做的，就是等待神聖的審判。
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	根據我們最新的研究，Holy Cross 在精通之後，能造成普通攻擊 4.5 倍的傷害。
 The righteous fury of God is given form in this destructive skill.	神的正義之怒，在這個毀滅性的技能中化為形體。
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	神賜予我們祂的力量，讓我們能懲罰邪惡的勢力，而人的憤怒則化為一座巨大而充滿力量的十字架。
@@ -39932,7 +39932,7 @@ I've always wanted to make	我一直很想做
 this hat and try it on, even	這頂帽子並戴戴看，哪怕
 if it's just once. But don't	只有一次。不過別擔心，
 worry, I'll give it to you~	我會把它送給你~
-Now please next; a moment...	現在請稍等一下……
+Now please wait a moment...	現在請稍等一下……
 I've got to fold	我得把
 the rose like this...	玫瑰這樣折起來……
 Be careful with the dye...	染料要小心……
@@ -39989,7 +39989,7 @@ red hue from these Witherless	的血紅色澤所需的東西，
 Roses and adorn these flowers	並為這些花朵披上
 with eternal elegance. May I use these items to make a Mystic Rose?	永恆的優雅。我可以用這些道具來製作 Mystic Rose 嗎？
 Thank you. Please	謝謝你。請
-next; a moment while	稍等一下；
+wait a moment while	稍等一下，
 I concentrate in order to	我需要集中精神，
 preserve the natural beauty	來保存
 of these gorgeous flowers...	這些美麗花朵的自然之美……
@@ -71623,7 +71623,7 @@ who wins and loses!	誰勝誰負！
 It's my turn to shake	輪到我搖
 the coins. Let's see	硬幣了。看看
 how you fare this time...	這次你表現如何……
-Well, it's ^0000FF+.@input+^000000.	嗯，是^0000FF+.@input+^000000。
+Well, it's ^0000FF%s^000000.	嗯，是^0000FF%s^000000。
 Looks like I won.	看來我贏了。
 Oh... You won...	喔……你贏了……
 Hm? You don't even	嗯？你連
@@ -71898,7 +71898,7 @@ Let me warn you, though,	不過我得警告你，
 there's something weird	這個咒語，還有寶藏本身，
 about the spell, and the	都有些
 treasure itself.	古怪。
-''^FF0000Seseame]^000000.''	「^FF0000Seseame]^000000。」
+''^FF0000Sesame]^000000.''	「^FF0000Sesame]^000000。」
 I don't understand why they	我不明白他們為什麼
 went through the hassle of	要大費周章
 splitting this spell in two	把這個咒語拆成
@@ -71931,7 +71931,6 @@ the spell to open the	咒語才能打開
 treasure. Here, you can	寶藏。來，你
 take it. I have no use	拿去吧。反正我
 for it, anyway.	也用不到。
-''^FF0000Sesame]^000000.''	「^FF0000Sesame]^000000。」
 Now would you just get	現在你可以
 out of here? If you couldn't	離開這裡了嗎？如果你還沒
 already tell, I'm hiding from	看出來，我正在躲

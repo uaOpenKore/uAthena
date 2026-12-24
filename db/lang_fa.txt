@@ -17789,7 +17789,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	اگر سؤالی درباره‌ی Crusaderها دارید، راحت از من بپرسید. شاید برای جنگیدن زیادی پیر و ضعیف باشم، ولی تا بتوانم پیاممان را پخش می‌کنم.
 feel free to ask me.	راحت از من بپرسید.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross نخستین جلوه‌ی ایمان یک Crusader است. Crusaderها با رسم نشان صلیب می‌توانند حمله‌ای مقدس بر دشمنانشان وارد کنند.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	هیولاهایی که در برابر قداست ضعیف‌اند، به‌ویژه Undeadها، از نور Holy Cross کور می‌شوند. تنها کاری که بعدش از دستشان برمی‌آید انتظار برای داوری مقدس است.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	هیولاهایی که در برابر قداست ضعیف‌اند، به‌ویژه Undeadها، از نور Holy Cross کور می‌شوند. تنها کاری که بعدش از دستشان برمی‌آید انتظار برای داوری مقدس است.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	طبق تازه‌ترین پژوهش ما، Holy Cross وقتی در آن استاد شوید می‌تواند 4.5 برابر یک حمله‌ی معمولی آسیب بزند.
 The righteous fury of God is given form in this destructive skill.	خشم عادلانه‌ی خدا در این مهارت ویرانگر شکل می‌گیرد.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	خدا قدرتش را به ما می‌بخشد تا نیروهای شر را مجازات کنیم، و خشم انسان در صلیب غول‌پیکرِ قدرت تجسم می‌یابد.
@@ -21249,7 +21249,7 @@ I've always wanted to make	همیشه دلم می‌خواست این
 this hat and try it on, even	کلاه را بسازم و امتحانش کنم، حتی اگر
 if it's just once. But don't	فقط یک بار باشد. ولی
 worry, I'll give it to you~	نگران نباش، می‌دهمش به تو~
-Now please next; a moment...	حالا لطفاً یک لحظه...
+Now please wait a moment...	حالا لطفاً یک لحظه...
 I've got to fold	باید رز را
 the rose like this...	این‌طوری تا کنم...
 Be careful with the dye...	مراقب رنگ باش...
@@ -21309,7 +21309,7 @@ red hue from these Witherless	خونینِ این Witherless
 Roses and adorn these flowers	Roseها را بزدایم و این گل‌ها را
 with eternal elegance. May I use these items to make a Mystic Rose?	با شکوهی ابدی بیارایم. اجازه هست با این آیتم‌ها یک Mystic Rose بسازم؟
 Thank you. Please	متشکرم. لطفاً
-next; a moment while	یک لحظه صبر کن تا
+wait a moment while	یک لحظه صبر کن تا
 I concentrate in order to	تمرکز کنم که
 preserve the natural beauty	زیباییِ طبیعیِ
 of these gorgeous flowers...	این گل‌های باشکوه حفظ شود...
@@ -21458,7 +21458,7 @@ Oh, you really	اوه، واقعاً
 forgot? Oh dear,	فراموش کردی؟ ای بابا،
 let me try to remember.	بگذار سعی کنم یادم بیاید.
 I didn't forget too, did I?	من هم که فراموش نکرده‌ام، نه؟
-Oh next;, I remember now...	اوه، حالا یادم آمد...
+Oh wait, I remember now...	اوه، حالا یادم آمد...
 Oh, I remember you.	اوه، تو را یادم می‌آید.
 You're the adventurer	همان ماجراجویی هستی
 who likes my Red Bonnets	که Red Bonnetهایم را
@@ -53848,7 +53848,7 @@ who wins and loses!	کی برنده و کی بازنده است!
 It's my turn to shake	نوبت من است که سکه‌ها را
 the coins. Let's see	تکان بدهم. ببینیم
 how you fare this time...	این بار چه می‌کنی...
-Well, it's ^0000FF+.@input+^000000.	خب، ^0000FF+.@input+^000000 است.
+Well, it's ^0000FF%s^000000.	خب، ^0000FF%s^000000 است.
 Looks like I won.	انگار من بردم.
 Oh... You won...	اوه... تو بردی...
 Hm? You don't even	هوم؟ تو حتی

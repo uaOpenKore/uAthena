@@ -84171,7 +84171,7 @@ Oh, you really	О, ти справді
 forgot? Oh dear,	забув? Ох, лишенько,
 let me try to remember.	дай спробую згадати.
 I didn't forget too, did I?	Я ж теж не забув, правда?
-Oh next;, I remember now...	А, згадав...
+Oh wait, I remember now...	А, згадав...
 Oh, I remember you.	О, я тебе пам'ятаю.
 You're the adventurer	Ти той шукач пригод,
 Whatever.	Байдуже.
@@ -88261,7 +88261,7 @@ who wins and loses!	хто виграє, а хто програє!
 It's my turn to shake	Моя черга трусити
 the coins. Let's see	монети. Подивимося,
 how you fare this time...	як ти впораєшся цього разу...
-Well, it's ^0000FF+.@input+^000000.	Що ж, це ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Що ж, це ^0000FF%s^000000.
 Looks like I won.	Схоже, я виграв.
 Oh... You won...	О... Ти виграв...
 Hm? You don't even	Гм? У тебе немає навіть
@@ -88738,7 +88738,7 @@ Let me warn you, though,	Але попереджаю:
 there's something weird	є щось дивне
 about the spell, and the	в цьому заклятті й у
 treasure itself.	самому скарбі.
-''^FF0000Seseame]^000000.''	«^FF0000Seseame]^000000».
+''^FF0000Sesame]^000000.''	«^FF0000Sesame]^000000».
 I don't understand why they	Не розумію, навіщо вони
 went through the hassle of	морочилися й
 splitting this spell in two	ділили це закляття на дві
@@ -88771,7 +88771,6 @@ the spell to open the	закляття, щоб відкрити
 treasure. Here, you can	скарб. Ось, можеш
 take it. I have no use	узяти. Мені вона все одно
 for it, anyway.	ні до чого.
-''^FF0000Sesame]^000000.''	«^FF0000Sesame]^000000».
 Now would you just get	А тепер ти можеш просто
 out of here? If you couldn't	піти звідси? Якщо ти
 already tell, I'm hiding from	ще не зрозумів, я ховаюся від
@@ -124637,7 +124636,7 @@ I've always wanted to make	Я завжди хотіла зробити
 this hat and try it on, even	цю шапку й приміряти її, хоч
 if it's just once. But don't	раз. Але не
 worry, I'll give it to you~	хвилюйтеся, я віддам її вам~
-Now please next; a moment...	А тепер, будь ласка, хвилинку...
+Now please wait a moment...	А тепер, будь ласка, хвилинку...
 I've got to fold	Треба скласти
 the rose like this...	троянду ось так...
 Be careful with the dye...	Обережно з фарбою...
@@ -124694,7 +124693,7 @@ red hue from these Witherless	відтінок цих Witherless
 Roses and adorn these flowers	Rose й надати цим квітам
 with eternal elegance. May I use these items to make a Mystic Rose?	вічної вишуканості. Можна використати ці предмети, щоб зробити Mystic Rose?
 Thank you. Please	Дякую. Будь ласка,
-next; a moment while	зачекайте хвилинку, поки
+wait a moment while	зачекайте хвилинку, поки
 I concentrate in order to	я зосереджуся, щоб
 preserve the natural beauty	зберегти природну красу
 of these gorgeous flowers...	цих чудових квітів...
@@ -127011,7 +127010,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Якщо маєте питання про Crusader, сміливо питайте. Може, я застарий і заслабкий для бою, але нестиму наше послання, скільки зможу.
 feel free to ask me.	сміливо питайте.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross — перший прояв віри Crusader. Чинячи знак хреста, Crusader можуть завдати ворогам святої атаки.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Монстрів, вразливих до святості, особливо нежить, засліплює світло Holy Cross. Усе, що вони можуть, — чекати святого суду.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Монстрів, вразливих до святості, особливо нежить, засліплює світло Holy Cross. Усе, що вони можуть, — чекати святого суду.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	За нашими останніми дослідженнями, опанований Holy Cross може завдати в 4.5 раза більше шкоди, ніж звичайна атака.
 The righteous fury of God is given form in this destructive skill.	Праведний гнів Бога втілено в цьому руйнівному вмінні.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Бог дає нам свою силу, щоб ми карали сили зла, і гнів утілюється у велетенському могутньому розп'ятті.

@@ -17487,7 +17487,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Als je vragen hebt over Crusaders, vraag ze me gerust. Ik ben misschien te oud en zwak om te vechten, maar ik zal onze boodschap zoveel mogelijk verspreiden.
 feel free to ask me.	vraag het me gerust.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross is de eerste uiting van het geloof van een Crusader. Door het kruisteken te maken kunnen Crusaders een heilige aanval op hun vijanden richten.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Monsters die zwak zijn tegen het heilige, vooral de Undead, worden verblind door het licht van de Holy Cross. Dan kunnen ze alleen nog wachten op het heilige oordeel.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Monsters die zwak zijn tegen het heilige, vooral de Undead, worden verblind door het licht van de Holy Cross. Dan kunnen ze alleen nog wachten op het heilige oordeel.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Volgens ons laatste onderzoek kan de Holy Cross, eenmaal onder de knie, 4,5 keer meer schade aanrichten dan een gewone aanval.
 The righteous fury of God is given form in this destructive skill.	De rechtvaardige toorn van God krijgt vorm in deze vernietigende skill.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	God schenkt ons zijn kracht opdat wij de machten van het kwaad kunnen straffen, en iemands woede wordt belichaamd in een reusachtig kruis van kracht.
@@ -20889,7 +20889,7 @@ I've always wanted to make	Ik heb altijd al deze muts
 this hat and try it on, even	willen maken en opzetten, al is het
 if it's just once. But don't	maar één keertje. Maar maak je
 worry, I'll give it to you~	geen zorgen, je krijgt hem van me~
-Now please next; a moment...	Nu even; een momentje...
+Now please wait a moment...	Wacht nu even een momentje...
 I've got to fold	Ik moet de roos
 the rose like this...	zo vouwen...
 Be careful with the dye...	Voorzichtig met de verf...
@@ -20946,7 +20946,7 @@ red hue from these Witherless	tint uit deze Witherless
 Roses and adorn these flowers	Roses te bleken en deze bloemen
 with eternal elegance. May I use these items to make a Mystic Rose?	te sieren met eeuwige elegantie. Mag ik deze voorwerpen gebruiken om een Mystic Rose te maken?
 Thank you. Please	Dank je. Wacht
-next; a moment while	even; een momentje terwijl
+wait a moment while	wacht even een momentje terwijl
 I concentrate in order to	ik me concentreer om
 preserve the natural beauty	de natuurlijke schoonheid van
 of these gorgeous flowers...	deze prachtige bloemen te bewaren...
@@ -21089,7 +21089,7 @@ Oh, you really	O, ben je het echt
 forgot? Oh dear,	vergeten? O jee,
 let me try to remember.	laat me even proberen het te onthouden.
 I didn't forget too, did I?	Ik ben het toch niet ook vergeten?
-Oh next;, I remember now...	O, even; nu weet ik het weer...
+Oh wait, I remember now...	O, wacht, nu weet ik het weer...
 Oh, I remember you.	O, ik herinner me jou.
 You're the adventurer	Jij bent de avonturier
 who likes my Red Bonnets	die zo dol is op mijn
@@ -52821,7 +52821,7 @@ who wins and loses!	wie er wint en wie verliest!
 It's my turn to shake	Het is mijn beurt om de
 the coins. Let's see	munten te schudden. Eens kijken
 how you fare this time...	hoe het je deze keer vergaat...
-Well, it's ^0000FF+.@input+^000000.	Nou, het is ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Nou, het is ^0000FF%s^000000.
 Looks like I won.	Zo te zien heb ik gewonnen.
 Oh... You won...	O... Jij hebt gewonnen...
 Hm? You don't even	Hm? Heb je niet eens

@@ -38923,7 +38923,7 @@ Oh, you really	Ah, você esqueceu
 forgot? Oh dear,	mesmo? Ai, ai,
 let me try to remember.	deixe-me tentar lembrar.
 I didn't forget too, did I?	Eu não esqueci também, esqueci?
-Oh next;, I remember now...	Ah, próximo; já me lembrei...
+Oh wait, I remember now...	Ah, espere, já me lembrei...
 Oh, I remember you.	Ah, eu me lembro de você.
 You're the adventurer	Você é o aventureiro
 Whatever.	Tanto faz.
@@ -46828,7 +46828,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Se você tiver qualquer dúvida sobre os Crusaders, fique à vontade para perguntar. Posso estar velho e fraco demais para lutar, mas espalharei nossa mensagem o quanto puder.
 feel free to ask me.	fique à vontade para perguntar.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross é a primeira manifestação da fé de um Crusader. Ao fazer o sinal da cruz, os Crusaders podem infligir um ataque sagrado aos inimigos.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Monstros fracos contra o sagrado, especialmente os Mortos-vivos, ficarão cegos pela luz da Holy Cross. Tudo o que podem fazer é aguardar o julgamento sagrado.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Monstros fracos contra o sagrado, especialmente os Mortos-vivos, ficarão cegos pela luz da Holy Cross. Tudo o que podem fazer é aguardar o julgamento sagrado.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Segundo nossas pesquisas mais recentes, a Holy Cross pode causar 4,5 vezes mais dano que um ataque normal quando dominada.
 The righteous fury of God is given form in this destructive skill.	A fúria justa de Deus toma forma nesta habilidade destrutiva.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Deus nos concede seu poder para que possamos punir as forças do mal, e a ira se materializa em um gigantesco crucifixo de poder.
@@ -49790,7 +49790,7 @@ I've always wanted to make	Sempre quis fazer
 this hat and try it on, even	este chapéu e experimentá-lo, nem
 if it's just once. But don't	que seja uma vez. Mas não
 worry, I'll give it to you~	se preocupe, eu dou a você~
-Now please next; a moment...	Agora, por favor, um momento...
+Now please wait a moment...	Agora, por favor, um momento...
 I've got to fold	Preciso dobrar
 the rose like this...	a rosa assim...
 Be careful with the dye...	Cuidado com o corante...
@@ -49847,7 +49847,7 @@ red hue from these Witherless	sangue destas Witherless
 Roses and adorn these flowers	Roses e adornar estas flores
 with eternal elegance. May I use these items to make a Mystic Rose?	com elegância eterna. Posso usar estes itens para fazer uma Mystic Rose?
 Thank you. Please	Obrigado. Por favor,
-next; a moment while	a seguir; um momento enquanto
+wait a moment while	espere um momento enquanto
 I concentrate in order to	me concentro para
 preserve the natural beauty	preservar a beleza natural
 of these gorgeous flowers...	destas lindas flores...
@@ -81834,7 +81834,7 @@ who wins and loses!	quem vence e quem perde!
 It's my turn to shake	É a minha vez de sacudir
 the coins. Let's see	as moedas. Vamos ver
 how you fare this time...	como você se sai desta vez...
-Well, it's ^0000FF+.@input+^000000.	Bem, é ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Bem, é ^0000FF%s^000000.
 Looks like I won.	Parece que eu ganhei.
 Oh... You won...	Oh... Você ganhou...
 Hm? You don't even	Hm? Você nem tem
@@ -82307,7 +82307,7 @@ Let me warn you, though,	Mas vou avisar:
 there's something weird	há algo estranho
 about the spell, and the	no feitiço e
 treasure itself.	no próprio tesouro.
-''^FF0000Seseame]^000000.''	''^FF0000Seseame]^000000.''
+''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 I don't understand why they	Não entendo por que eles
 went through the hassle of	tiveram o trabalho de
 splitting this spell in two	dividir este feitiço em duas
@@ -82338,7 +82338,6 @@ the spell to open the	feitiço para abrir o
 treasure. Here, you can	tesouro. Tome, pode
 take it. I have no use	pegar. Não tenho nenhuma
 for it, anyway.	utilidade para ele, mesmo.
-''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 Now would you just get	Agora, poderia sair
 out of here? If you couldn't	daqui? Se você ainda não
 already tell, I'm hiding from	percebeu, estou me escondendo de

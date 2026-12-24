@@ -39350,7 +39350,7 @@ Oh, you really	Oh, kamu benar-benar
 forgot? Oh dear,	lupa? Aduh,
 let me try to remember.	biar aku coba ingat-ingat.
 I didn't forget too, did I?	Aku tidak lupa juga, kan?
-Oh next;, I remember now...	Oh iya, sekarang aku ingat...
+Oh wait, I remember now...	Oh iya, sekarang aku ingat...
 Oh, I remember you.	Oh, aku ingat kamu.
 You're the adventurer	Kamu petualang
 Whatever.	Terserah.
@@ -47258,7 +47258,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Jika kamu punya pertanyaan tentang Crusader, silakan tanya aku. Aku mungkin terlalu tua dan lemah untuk bertarung, tapi aku akan menyebarkan pesan kami sebisaku.
 feel free to ask me.	silakan tanya aku.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross adalah wujud pertama dari iman seorang Crusader. Dengan membuat tanda salib, Crusader dapat melancarkan serangan suci kepada musuh.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Monster yang lemah terhadap kesucian, terutama Undead, akan dibutakan oleh cahaya Holy Cross. Yang bisa mereka lakukan hanyalah menunggu penghakiman suci.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Monster yang lemah terhadap kesucian, terutama Undead, akan dibutakan oleh cahaya Holy Cross. Yang bisa mereka lakukan hanyalah menunggu penghakiman suci.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Berdasarkan penelitian terbaru kami, Holy Cross dapat memberikan damage 4,5 kali lipat dari serangan biasa jika sudah dikuasai penuh.
 The righteous fury of God is given form in this destructive skill.	Murka suci Tuhan diwujudkan dalam skill yang dahsyat ini.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Tuhan menganugerahkan kekuatan-Nya agar kita dapat menghukum kekuatan jahat, dan amarah itu diwujudkan dalam salib raksasa yang penuh kekuatan.
@@ -50226,7 +50226,7 @@ I've always wanted to make	Aku selalu ingin membuat
 this hat and try it on, even	topi ini dan mencobanya, walau
 if it's just once. But don't	hanya sekali. Tapi jangan
 worry, I'll give it to you~	khawatir, nanti kuberikan padamu~
-Now please next; a moment...	Sekarang tunggu sebentar ya...
+Now please wait a moment...	Sekarang tunggu sebentar ya...
 I've got to fold	Aku harus melipat
 the rose like this...	mawarnya seperti ini...
 Be careful with the dye...	Hati-hati dengan pewarnanya...
@@ -50283,7 +50283,7 @@ red hue from these Witherless	darah dari Witherless Rose ini
 Roses and adorn these flowers	dan menghiasi bunga-bunga ini dengan keanggunan abadi.
 with eternal elegance. May I use these items to make a Mystic Rose?	Bolehkah aku memakai item ini untuk membuat Mystic Rose?
 Thank you. Please	Terima kasih. Silakan
-next; a moment while	berikutnya; tunggu sebentar
+wait a moment while	tunggu sebentar
 I concentrate in order to	selagi aku berkonsentrasi untuk
 preserve the natural beauty	menjaga keindahan alami
 of these gorgeous flowers...	bunga-bunga yang indah ini...
@@ -82391,7 +82391,7 @@ who wins and loses!	siapa yang menang dan kalah!
 It's my turn to shake	Sekarang giliranku mengocok
 the coins. Let's see	koin. Mari kita lihat
 how you fare this time...	bagaimana hasilmu kali ini...
-Well, it's ^0000FF+.@input+^000000.	Nah, hasilnya ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Nah, hasilnya ^0000FF%s^000000.
 Looks like I won.	Sepertinya aku menang.
 Oh... You won...	Oh... Kamu menang...
 Hm? You don't even	Hm? Kamu bahkan tidak
@@ -82867,7 +82867,7 @@ Let me warn you, though,	Tapi kuperingatkan ya,
 there's something weird	ada yang aneh
 about the spell, and the	dengan mantra itu, dan
 treasure itself.	dengan harta karunnya sendiri.
-''^FF0000Seseame]^000000.''	''^FF0000Seseame]^000000.''
+''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 I don't understand why they	Aku tidak mengerti kenapa mereka
 went through the hassle of	repot-repot
 splitting this spell in two	membagi mantra ini jadi dua
@@ -128184,7 +128184,6 @@ Huh? Z Gang? Treasure?	Hah? Z Gang? Treasure?
 Treasure hunter...?	Treasure hunter...?
 take it. I have no use	ambil saja. Aku tidak butuh
 for it, anyway.	benda itu, kok.
-''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 ^0000FF1 Alcohol^000000, we should	^0000FF1 Alcohol^000000, kita seharusnya
 be totally good to	bisa dengan mudah
 make a Counteragent.	membuat Counteragent.

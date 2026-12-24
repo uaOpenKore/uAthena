@@ -17510,7 +17510,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Wenn du Fragen über die Crusader hast, frag mich ruhig. Zum Kämpfen bin ich vielleicht zu alt und schwach, aber unsere Botschaft werde ich verbreiten, so gut ich kann.
 feel free to ask me.	frag mich ruhig.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross ist die erste Manifestation des Glaubens eines Crusaders. Indem sie das Kreuzzeichen machen, können Crusader ihren Feinden einen heiligen Angriff zufügen.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Monster, die schwach gegen Heiliges sind, vor allem Untote, werden vom Licht des Holy Cross geblendet. Ihnen bleibt nur noch, auf das heilige Gericht zu warten.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Monster, die schwach gegen Heiliges sind, vor allem Untote, werden vom Licht des Holy Cross geblendet. Ihnen bleibt nur noch, auf das heilige Gericht zu warten.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Nach unseren neuesten Forschungen kann Holy Cross, wenn es gemeistert ist, 4,5-mal so viel Schaden anrichten wie ein normaler Angriff.
 Grand Cross...!	Grand Cross ...!
 The righteous fury of God is given form in this destructive skill.	Der gerechte Zorn Gottes nimmt in dieser zerstörerischen Fertigkeit Gestalt an.
@@ -20925,7 +20925,7 @@ I've always wanted to make	Ich wollte diese Mütze schon immer
 this hat and try it on, even	machen und anprobieren, und wenn es
 if it's just once. But don't	nur ein einziges Mal ist. Aber keine
 worry, I'll give it to you~	Sorge, du bekommst sie dann~
-Now please next; a moment...	Jetzt bitte, einen Moment ...
+Now please wait a moment...	Jetzt bitte, einen Moment ...
 I've got to fold	Ich muss die Rose
 the rose like this...	so falten ...
 Be careful with the dye...	Vorsicht mit dem Farbstoff ...
@@ -20982,7 +20982,7 @@ red hue from these Witherless	Blutrot aus diesen Witherless
 Roses and adorn these flowers	Roses zu bleichen und diese Blumen
 with eternal elegance. May I use these items to make a Mystic Rose?	mit ewiger Eleganz zu schmücken. Darf ich die Sachen für eine Mystic Rose verwenden?
 Thank you. Please	Ich danke dir. Bitte,
-next; a moment while	einen Moment, während
+wait a moment while	einen Moment, während
 I concentrate in order to	ich mich konzentriere, um
 preserve the natural beauty	die natürliche Schönheit
 of these gorgeous flowers...	dieser herrlichen Blumen zu bewahren ...
@@ -21126,7 +21126,7 @@ Oh, you really	Oh, du hast es wirklich
 forgot? Oh dear,	vergessen? Ojemine,
 let me try to remember.	lass mich überlegen.
 I didn't forget too, did I?	Ich habe es doch nicht auch vergessen, oder?
-Oh next;, I remember now...	Oh, jetzt fällt es mir ein ...
+Oh wait, I remember now...	Oh, jetzt fällt es mir ein ...
 Oh, I remember you.	Oh, ich erinnere mich an dich.
 You're the adventurer	Du bist der Abenteurer,
 who likes my Red Bonnets	dem meine Red Bonnets so
@@ -52941,7 +52941,7 @@ who wins and loses!	wer gewinnt und wer verliert!
 It's my turn to shake	Jetzt bin ich dran mit dem
 the coins. Let's see	Schütteln der Münzen. Mal sehen,
 how you fare this time...	wie du dich diesmal schlägst...
-Well, it's ^0000FF+.@input+^000000.	Also, es ist ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Also, es ist ^0000FF%s^000000.
 Looks like I won.	Sieht aus, als hätte ich gewonnen.
 Oh... You won...	Oh... du hast gewonnen...
 Hm? You don't even	Hm? Du hast nicht mal
@@ -53641,7 +53641,7 @@ about the spell, and the	an dem Spruch und an dem
 treasure itself.	Schatz selbst.
 ^3355FFYou received a torn	^3355FFDu hast ein zerrissenes
 document that reads	Dokument erhalten, auf dem steht:
-''^FF0000Seseame]^000000.''	„^FF0000Seseame]^000000“.
+''^FF0000Sesame]^000000.''	„^FF0000Sesame]^000000“.
 ''^FF0000Treasure]^000000.''	„^FF0000Treasure]^000000“.
 I don't understand why they	Ich verstehe nicht, warum die
 went through the hassle of	sich die Mühe gemacht haben,
@@ -53676,7 +53676,6 @@ the spell to open the	des Zauberspruchs, um den
 treasure. Here, you can	Schatz zu öffnen. Hier, du kannst
 take it. I have no use	sie haben. Ich habe sowieso
 for it, anyway.	keine Verwendung dafür.
-''^FF0000Sesame]^000000.''	„^FF0000Sesame]^000000“.
 Now would you just get	Würdest du jetzt bitte
 out of here? If you couldn't	verschwinden? Falls du es noch nicht
 already tell, I'm hiding from	gemerkt hast, ich verstecke mich vor

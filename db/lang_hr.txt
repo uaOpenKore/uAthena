@@ -17533,7 +17533,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Ako imaš pitanja o Crusader redu, slobodno pitaj. Možda sam prestar i preslab za borbu, ali širit ću našu poruku koliko god mogu.
 feel free to ask me.	slobodno me pitaj.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross je prvo očitovanje Crusader vjere. Činjenjem znaka križa Crusader može zadati sveti udarac neprijateljima.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Čudovišta slaba na svetost, osobito Undead, zasljepljuje svjetlost vještine Holy Cross. Preostaje im samo dalje; čekati sveti sud.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Čudovišta slaba na svetost, osobito Undead, zasljepljuje svjetlost vještine Holy Cross. Preostaje im samo čekati sveti sud.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Prema našim najnovijim istraživanjima, Holy Cross može nanijeti 4.5 puta više štete od običnog napada kad se potpuno svlada.
 The righteous fury of God is given form in this destructive skill.	Pravedni Božji gnjev dobiva oblik u ovoj razornoj vještini.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Bog nam daruje svoju moć da kaznimo sile zla, a bijes pojedinca utjelovljuje se u golemom raspelu moći.
@@ -20930,7 +20930,7 @@ I've always wanted to make	Oduvijek sam željela napraviti
 this hat and try it on, even	ovu kapu i isprobati je, makar
 if it's just once. But don't	samo jednom. Ali ne
 worry, I'll give it to you~	brini, dat ću ti je~
-Now please next; a moment...	Sad, molim te, dalje; trenutak...
+Now please wait a moment...	Sad, molim te, pričekaj trenutak...
 I've got to fold	Moram presaviti
 the rose like this...	ružu ovako...
 Be careful with the dye...	Oprezno s bojom...
@@ -20987,7 +20987,7 @@ red hue from these Witherless	crvenu boju ovih Witherless
 Roses and adorn these flowers	Roses i ukrasim cvjetove
 with eternal elegance. May I use these items to make a Mystic Rose?	vječnom elegancijom. Smijem li upotrijebiti ove predmete za Mystic Rose?
 Thank you. Please	Hvala vam. Molim
-next; a moment while	dalje; trenutak dok
+wait a moment while	pričekaj trenutak dok
 I concentrate in order to	se usredotočim kako bih
 preserve the natural beauty	sačuvala prirodnu ljepotu
 of these gorgeous flowers...	ovih prekrasnih cvjetova...
@@ -21131,7 +21131,7 @@ Oh, you really	Oh, stvarno si
 forgot? Oh dear,	zaboravio? Joj,
 let me try to remember.	daj da se pokušam sjetiti.
 I didn't forget too, did I?	Nisam valjda i ja zaboravila?
-Oh next;, I remember now...	Oh dalje;, sad se sjećam...
+Oh wait, I remember now...	Oh, čekaj, sad se sjećam...
 Oh, I remember you.	Oh, sjećam te se.
 You're the adventurer	Ti si pustolov
 who likes my Red Bonnets	kojem se jako sviđaju moje Red Bonnets.
@@ -52935,7 +52935,7 @@ who wins and loses!	tko pobjeđuje, a tko gubi!
 It's my turn to shake	Moj je red da tresem
 the coins. Let's see	novčiće. Da vidimo
 how you fare this time...	kako ćeš proći ovaj put...
-Well, it's ^0000FF+.@input+^000000.	Pa, ovo je ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Pa, ovo je ^0000FF%s^000000.
 Looks like I won.	Izgleda da sam pobijedio.
 Oh... You won...	O... Pobijedio si...
 Hm? You don't even	Hm? Nemaš ni

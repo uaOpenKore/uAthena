@@ -17385,7 +17385,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Kung may mga tanong ka tungkol sa mga Crusader, huwag kang mahiyang magtanong sa akin. Baka masyado na akong matanda at mahina para lumaban, pero ipakakalat ko ang mensahe namin hangga't kaya ko.
 feel free to ask me.	huwag kang mahiyang magtanong sa akin.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Ang Holy Cross ang unang pagpapakita ng pananampalataya ng isang Crusader. Sa pag-aantanda ng krus, makapagbibigay ang mga Crusader ng banal na atake sa mga kaaway nila.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Ang mga monster na mahina laban sa kabanalan, lalo na ang mga Undead, ay mabubulag ng liwanag ng Holy Cross. Ang magagawa na lang nila ay maghintay sa banal na paghuhukom.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Ang mga monster na mahina laban sa kabanalan, lalo na ang mga Undead, ay mabubulag ng liwanag ng Holy Cross. Ang magagawa na lang nila ay maghintay sa banal na paghuhukom.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Ayon sa pinakabago naming pananaliksik, ang Holy Cross ay makapagdudulot ng 4.5 beses na mas malaking pinsala kaysa normal na atake kapag na-master na ito.
 The righteous fury of God is given form in this destructive skill.	Ang matuwid na galit ng Diyos ay nagkakaanyo sa mapangwasak na skill na ito.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Ipinagkakaloob ng Diyos sa amin ang kapangyarihan niya para maparusahan namin ang mga puwersa ng kasamaan, at ang galit ng isa ay nagiging isang higanteng krus ng kapangyarihan.
@@ -20768,7 +20768,7 @@ I've always wanted to make	Matagal ko nang gustong gawin
 this hat and try it on, even	ang sumbrerong ito at isukat, kahit
 if it's just once. But don't	minsan lang. Pero huwag kang
 worry, I'll give it to you~	mag-alala, ibibigay ko ito sa iyo~
-Now please next; a moment...	Sandali lang muna; hintay lang...
+Now please wait a moment...	Sandali lang, pakihintay...
 I've got to fold	Kailangan kong itupi
 the rose like this...	ang rosas nang ganito...
 Be careful with the dye...	Ingat sa tina...
@@ -20825,7 +20825,7 @@ red hue from these Witherless	parang dugo ng mga Witherless
 Roses and adorn these flowers	Rose na ito at gayakan ang mga bulaklak na ito
 with eternal elegance. May I use these items to make a Mystic Rose?	ng walang hanggang ganda. Puwede ko bang gamitin ang mga item na ito para gumawa ng Mystic Rose?
 Thank you. Please	Salamat. Sandali
-next; a moment while	lang muna; habang
+wait a moment while	maghintay sandali habang
 I concentrate in order to	nagko-concentrate ako para
 preserve the natural beauty	mapanatili ang likas na ganda
 of these gorgeous flowers...	ng mariringal na bulaklak na ito...
@@ -20969,7 +20969,7 @@ Oh, you really	Oh, talagang
 forgot? Oh dear,	nakalimutan mo? Naku,
 let me try to remember.	subukan ko ngang alalahanin.
 I didn't forget too, did I?	Hindi ko rin naman nakalimutan, di ba?
-Oh next;, I remember now...	Oh sandali;, naalala ko na...
+Oh wait, I remember now...	Oh sandali, naalala ko na...
 Oh, I remember you.	Oh, naaalala kita.
 You're the adventurer	Ikaw ang manlalakbay
 who likes my Red Bonnets	na gustong-gusto ang mga Red Bonnet
@@ -52564,7 +52564,7 @@ who wins and loses!	kung sino ang mananalo at matatalo!
 It's my turn to shake	Ako naman ang aalog ng
 the coins. Let's see	mga barya. Tingnan natin
 how you fare this time...	ang gagawin mo ngayon...
-Well, it's ^0000FF+.@input+^000000.	Well, ^0000FF+.@input+^000000 ito.
+Well, it's ^0000FF%s^000000.	Well, ^0000FF%s^000000 ito.
 Looks like I won.	Mukhang panalo ako.
 Oh... You won...	Oh... Panalo ka...
 Hm? You don't even	Hm? Wala ka man lang

@@ -17777,7 +17777,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	ถ้าเจ้ามีคำถามเกี่ยวกับ Crusader ก็ถามข้าได้เลย ข้าอาจจะแก่และอ่อนแอเกินกว่าจะสู้รบ แต่ข้าจะเผยแพร่คำสอนของเราให้มากที่สุดเท่าที่จะทำได้
 feel free to ask me.	ถามข้าได้เลย
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross คือการแสดงออกแรกแห่งศรัทธาของ Crusader ด้วยการทำสัญลักษณ์กางเขน Crusader จะโจมตีศัตรูด้วยพลังศักดิ์สิทธิ์ได้
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	มอนสเตอร์ที่แพ้พลังศักดิ์สิทธิ์ โดยเฉพาะพวกอันเดด จะถูกแสงของ Holy Cross ทำให้ตาบอด สิ่งที่พวกมันทำได้คือรอรับการพิพากษาอันศักดิ์สิทธิ์เท่านั้น
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	มอนสเตอร์ที่แพ้พลังศักดิ์สิทธิ์ โดยเฉพาะพวกอันเดด จะถูกแสงของ Holy Cross ทำให้ตาบอด สิ่งที่พวกมันทำได้คือรอรับการพิพากษาอันศักดิ์สิทธิ์เท่านั้น
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	จากงานวิจัยล่าสุดของเรา เมื่อเชี่ยวชาญแล้ว Holy Cross จะสร้างความเสียหายได้มากกว่าการโจมตีปกติถึง 4.5 เท่า
 The righteous fury of God is given form in this destructive skill.	สกิลทำลายล้างนี้คือพระพิโรธอันชอบธรรมของพระเจ้าที่ปรากฏเป็นรูปร่าง
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	พระเจ้าประทานพลังให้เราเพื่อลงโทษพลังชั่วร้าย และความพิโรธนั้นก็ก่อรูปเป็นกางเขนพลังขนาดยักษ์
@@ -21219,7 +21219,7 @@ I've always wanted to make	ฉันอยากทำหมวกใบนี�
 this hat and try it on, even	แล้วลองใส่ดูมาตลอดเลย แม้จะ
 if it's just once. But don't	แค่ครั้งเดียวก็ยังดี แต่ไม่ต้อง
 worry, I'll give it to you~	ห่วงนะคะ ฉันจะให้มันกับคุณค่ะ~
-Now please next; a moment...	ทีนี้กรุณารอสักครู่นะคะ...
+Now please wait a moment...	ทีนี้กรุณารอสักครู่นะคะ...
 I've got to fold	ต้องพับ
 the rose like this...	กุหลาบแบบนี้...
 Be careful with the dye...	ระวังสีย้อมด้วย...
@@ -21277,7 +21277,7 @@ red hue from these Witherless	ดั่งเลือดออกจาก With
 Roses and adorn these flowers	Roses เหล่านี้ และประดับดอกไม้
 with eternal elegance. May I use these items to make a Mystic Rose?	ด้วยความสง่างามชั่วนิรันดร์ ขอฉันใช้ของพวกนี้ทำ Mystic Rose ได้ไหมคะ?
 Thank you. Please	ขอบคุณค่ะ กรุณา
-next; a moment while	รอสักครู่ ระหว่างที่
+wait a moment while	รอสักครู่ ระหว่างที่
 I concentrate in order to	ฉันตั้งสมาธิเพื่อ
 preserve the natural beauty	รักษาความงามตามธรรมชาติ
 of these gorgeous flowers...	ของดอกไม้อันงดงามเหล่านี้นะคะ...
@@ -21422,7 +21422,7 @@ Oh, you really	อ้าว ลืม
 forgot? Oh dear,	จริงๆ เหรอ? ตายจริง
 let me try to remember.	ขอฉันลองนึกดูก่อน
 I didn't forget too, did I?	ฉันคงไม่ได้ลืมไปด้วยหรอกนะ?
-Oh next;, I remember now...	อ๊ะ เดี๋ยว นึกออกแล้ว...
+Oh wait, I remember now...	อ๊ะ เดี๋ยว นึกออกแล้ว...
 Oh, I remember you.	อ๊ะ ฉันจำคุณได้
 You're the adventurer	คุณคือนักผจญภัย
 who likes my Red Bonnets	ที่ชอบ Red Bonnet ของฉัน
@@ -53750,7 +53750,7 @@ who wins and loses!	ว่าใครชนะใครแพ้!
 It's my turn to shake	ถึงตาข้าเขย่า
 the coins. Let's see	เหรียญแล้ว มาดูกัน
 how you fare this time...	ว่าคราวนี้เจ้าจะเป็นไง...
-Well, it's ^0000FF+.@input+^000000.	อืม มันคือ ^0000FF+.@input+^000000
+Well, it's ^0000FF%s^000000.	อืม มันคือ ^0000FF%s^000000
 Looks like I won.	ดูเหมือนข้าชนะ
 Oh... You won...	โอ้... เจ้าชนะ...
 Hm? You don't even	หืม? เจ้าไม่มีแม้แต่
@@ -54455,7 +54455,7 @@ about the spell, and the	เกี่ยวกับคาถานั่น แ
 treasure itself.	ตัวสมบัติเอง
 ^3355FFYou received a torn	^3355FFเจ้าได้รับเอกสาร
 document that reads	ที่ขาด เขียนว่า
-''^FF0000Seseame]^000000.''	“^FF0000Seseame]^000000”
+''^FF0000Sesame]^000000.''	“^FF0000Sesame]^000000”
 ''^FF0000Treasure]^000000.''	“^FF0000Treasure]^000000”
 I don't understand why they	ข้าไม่เข้าใจว่าทำไมพวกเขา
 went through the hassle of	ถึงยุ่งยากแบ่งคาถานี้
@@ -54490,7 +54490,6 @@ the spell to open the	คาถาเพื่อเปิด
 treasure. Here, you can	สมบัติ เอ้า เจ้า
 take it. I have no use	เอาไปได้เลย ยังไงข้า
 for it, anyway.	ก็ไม่ได้ใช้มันอยู่แล้ว
-''^FF0000Sesame]^000000.''	“^FF0000Sesame]^000000”
 Now would you just get	ทีนี้ช่วยออกไป
 out of here? If you couldn't	จากที่นี่ได้ไหม? เผื่อเจ้ายัง
 already tell, I'm hiding from	ดูไม่ออก ข้ากำลังซ่อนตัวจาก

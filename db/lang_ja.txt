@@ -38543,7 +38543,7 @@ Oh, you really	あら、本当に
 forgot? Oh dear,	忘れちゃったの？困ったわね、
 let me try to remember.	思い出してみるわ。
 I didn't forget too, did I?	私も忘れてないわよね？
-Oh next;, I remember now...	ああ、次は……思い出したわ。
+Oh wait, I remember now...	ああ、待って……思い出したわ。
 Oh, I remember you.	ああ、あなたのこと覚えてるわ。
 You're the adventurer	あなたは冒険者の
 Whatever.	どうでもいいわ。
@@ -46136,7 +46136,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Crusaderについて知りたいことがあれば、遠慮なく聞いてくれ。戦うには老いて衰えたが、我らの教えはできる限り広めるつもりだ。
 feel free to ask me.	遠慮なく聞いてくれ。
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Crossは、Crusaderの信仰が最初に形となったものだ。十字を切ることで、敵に聖なる攻撃を与えられる。
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	聖なる力に弱いモンスター、特にUndeadは、Holy Crossの光で目がくらむ。あとはただ、聖なる裁きを待つのみだ。
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	聖なる力に弱いモンスター、特にUndeadは、Holy Crossの光で目がくらむ。あとはただ、聖なる裁きを待つのみだ。
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	最新の研究によると、Holy Crossは習得を極めれば、通常攻撃の4.5倍のダメージを与えられる。
 The righteous fury of God is given form in this destructive skill.	神の義憤が、この破壊的なスキルとなって形を成すのだ。
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	神は我らに力を授け、悪の勢力を罰せしめる。その怒りは巨大な力の十字架となって現れる。
@@ -49044,7 +49044,7 @@ I've always wanted to make	ずっとこの帽子を作って
 this hat and try it on, even	かぶってみたかったの。一度だけでもね。
 if it's just once. But don't	でも心配しないで、
 worry, I'll give it to you~	あなたにもあげるわ～
-Now please next; a moment...	では、少しお待ちを……
+Now please wait a moment...	では、少しお待ちを……
 I've got to fold	バラをこんなふうに
 the rose like this...	折って……
 Be careful with the dye...	染料に気をつけて……
@@ -49101,7 +49101,7 @@ red hue from these Witherless	花を飾るために必要なものを
 Roses and adorn these flowers	持ってきてくださったのですね。
 with eternal elegance. May I use these items to make a Mystic Rose?	これらの材料を使って、Mystic Roseを作ってもよろしいですか？
 Thank you. Please	ありがとうございます。
-next; a moment while	次に進みますので、
+wait a moment while	少しお待ちください。
 I concentrate in order to	少し集中させてください。
 preserve the natural beauty	この見事な花々の
 of these gorgeous flowers...	自然な美しさを保つために……
@@ -80027,7 +80027,7 @@ who wins and loses!	勝敗が決まるぞ！
 It's my turn to shake	今度はわしがコインを
 the coins. Let's see	振る番じゃ。さて、
 how you fare this time...	今回はどうなるかのう……
-Well, it's ^0000FF+.@input+^000000.	ふむ、^0000FF+.@input+^000000じゃな。
+Well, it's ^0000FF%s^000000.	ふむ、^0000FF%s^000000じゃな。
 Looks like I won.	わしの勝ちのようじゃな。
 Oh... You won...	おお……お前の勝ちか……
 Hm? You don't even	ん？ 勝負をするのに
@@ -127248,7 +127248,7 @@ Let me warn you, though,	ただし言っておくが、
 there's something weird	この呪文と
 about the spell, and the	宝そのものには、
 treasure itself.	何か妙なところがある。
-''^FF0000Seseame]^000000.''	「^FF0000Seseame]^000000」。
+''^FF0000Sesame]^000000.''	「^FF0000Sesame]^000000」。
 I don't understand why they	連中がなぜわざわざ
 went through the hassle of	この呪文を二つに
 splitting this spell in two	分けたのか
@@ -127281,7 +127281,6 @@ the spell to open the	呪文のもう半分が
 treasure. Here, you can	必要なはずだ。ほら、
 take it. I have no use	持っていけ。どうせ俺には
 for it, anyway.	用がない。
-''^FF0000Sesame]^000000.''	「^FF0000Sesame]^000000」。
 Now would you just get	さあ、とっとと
 out of here? If you couldn't	出ていってくれないか？見て
 items: there's no way you	今の状態ではどうやっても

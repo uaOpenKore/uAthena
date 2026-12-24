@@ -84171,7 +84171,7 @@ Oh, you really	О, ты правда
 forgot? Oh dear,	забыл? Ох, батюшки,
 let me try to remember.	дай попробую вспомнить.
 I didn't forget too, did I?	Я ведь тоже не забыл, правда?
-Oh next;, I remember now...	А, вспомнил...
+Oh wait, I remember now...	А, вспомнил...
 Oh, I remember you.	О, я тебя помню.
 You're the adventurer	Ты тот искатель приключений,
 Whatever.	Неважно.
@@ -88261,7 +88261,7 @@ who wins and loses!	кто выиграет, а кто проиграет!
 It's my turn to shake	Моя очередь трясти
 the coins. Let's see	монеты. Посмотрим,
 how you fare this time...	как ты справишься на этот раз...
-Well, it's ^0000FF+.@input+^000000.	Что ж, это ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Что ж, это ^0000FF%s^000000.
 Looks like I won.	Похоже, я выиграл.
 Oh... You won...	О... Ты выиграл...
 Hm? You don't even	Хм? У тебя нет даже
@@ -88738,7 +88738,7 @@ Let me warn you, though,	Но предупреждаю:
 there's something weird	есть что-то странное
 about the spell, and the	в этом заклинании и в
 treasure itself.	самом сокровище.
-''^FF0000Seseame]^000000.''	«^FF0000Seseame]^000000».
+''^FF0000Sesame]^000000.''	«^FF0000Sesame]^000000».
 I don't understand why they	Не понимаю, зачем они
 went through the hassle of	возились и
 splitting this spell in two	делили это заклинание на две
@@ -88771,7 +88771,6 @@ the spell to open the	заклинания, чтобы открыть
 treasure. Here, you can	сокровище. Вот, можешь
 take it. I have no use	взять. Мне оно всё равно
 for it, anyway.	ни к чему.
-''^FF0000Sesame]^000000.''	«^FF0000Sesame]^000000».
 Now would you just get	А теперь ты можешь просто
 out of here? If you couldn't	уйти отсюда? Если ты
 already tell, I'm hiding from	ещё не понял, я прячусь от
@@ -124637,7 +124636,7 @@ I've always wanted to make	Я всегда хотела сделать
 this hat and try it on, even	эту шапку и примерить её, хоть
 if it's just once. But don't	раз. Но не
 worry, I'll give it to you~	волнуйтесь, я отдам её вам~
-Now please next; a moment...	А теперь, пожалуйста, минутку...
+Now please wait a moment...	А теперь, пожалуйста, минутку...
 I've got to fold	Нужно сложить
 the rose like this...	розу вот так...
 Be careful with the dye...	Осторожно с краской...
@@ -124694,7 +124693,7 @@ red hue from these Witherless	оттенок этих Witherless
 Roses and adorn these flowers	Rose и придать этим цветам
 with eternal elegance. May I use these items to make a Mystic Rose?	вечного изящества. Можно использовать эти предметы, чтобы сделать Mystic Rose?
 Thank you. Please	Спасибо. Пожалуйста,
-next; a moment while	подождите минутку, пока
+wait a moment while	подождите минутку, пока
 I concentrate in order to	я сосредоточусь, чтобы
 preserve the natural beauty	сохранить природную красоту
 of these gorgeous flowers...	этих прекрасных цветов...
@@ -127011,7 +127010,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Если у вас есть вопросы о Crusader, смело спрашивайте. Может, я слишком стар и слаб для боя, но буду нести наше послание, сколько смогу.
 feel free to ask me.	смело спрашивайте.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross — первое проявление веры Crusader. Совершая крестное знамение, Crusader могут нанести врагам святую атаку.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Монстров, уязвимых к святости, особенно нежить, ослепляет свет Holy Cross. Всё, что они могут, — ждать святого суда.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Монстров, уязвимых к святости, особенно нежить, ослепляет свет Holy Cross. Всё, что они могут, — ждать святого суда.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	По нашим последним исследованиям, освоенный Holy Cross может нанести в 4.5 раза больше урона, чем обычная атака.
 The righteous fury of God is given form in this destructive skill.	Праведный гнев Бога воплощён в этом разрушительном умении.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Бог даёт нам свою силу, чтобы мы карали силы зла, и гнев воплощается в гигантском могучем распятии.

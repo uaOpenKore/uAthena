@@ -1001,7 +1001,7 @@ einbech,70,222,5	script	Mater#LhzHat	91,{
 			mes "this hat and try it on, even";
 			mes "if it's just once. But don't";
 			mes "worry, I'll give it to you~";
-			mes "Now please next; a moment...";
+			mes "Now please wait a moment...";
 			next;
 			mes "[Mater]";
 			mes "Let's see...";
@@ -1113,7 +1113,7 @@ lhz_in02,91,38,5	script	Margaret Mary#LhzHat	90,{
 			case 1:
 				mes "[Margaret Mary]";
 				mes "Thank you. Please";
-				mes "next; a moment while";
+				mes "wait a moment while";
 				mes "I concentrate in order to";
 				mes "preserve the natural beauty";
 				mes "of these gorgeous flowers...";
@@ -1416,7 +1416,7 @@ lighthalzen,182,89,0	script	Rich Girl#LhzHat	91,{
 			mes "forgot? Oh dear,";
 			mes "let me try to remember.";
 			mes "I didn't forget too, did I?";
-			mes "Oh next;, I remember now...";
+			mes "Oh wait, I remember now...";
 			next;
 			mes "[Achiha]";
 			mes "^0000FF1 Green Lace^000000,";
@@ -1491,7 +1491,7 @@ lighthalzen,182,89,0	script	Rich Girl#LhzHat	91,{
 			mes "forgot? Oh dear,";
 			mes "let me try to remember.";
 			mes "I didn't forget too, did I?";
-			mes "Oh next;, I remember now...";
+			mes "Oh wait, I remember now...";
 			next;
 			mes "[Achiha]";
 			mes "^0000FF1 Green Lace^000000,";

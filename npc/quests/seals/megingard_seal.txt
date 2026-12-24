@@ -108,7 +108,7 @@ if(God1 < 1)
 			if (#gl_lang == 1) {
 				mes "Монстри, слабкі проти святості, зокрема нежить, будуть засліплені світлом Holy Cross. Все, що вони зможуть — це чекати на святий суд.";
 			} else {
-				mes "Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.";
+				mes "Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.";
 			}
 			next;
 			mes "[Rebarev Doug]";

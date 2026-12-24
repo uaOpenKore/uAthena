@@ -17642,7 +17642,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Nếu bạn có câu hỏi gì về Crusader, cứ hỏi tôi. Có thể tôi đã quá già yếu để chiến đấu, nhưng tôi sẽ cố hết sức truyền bá thông điệp của chúng tôi.
 feel free to ask me.	cứ thoải mái hỏi tôi.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross là biểu hiện đầu tiên cho đức tin của một Crusader. Bằng cách làm dấu thánh giá, Crusader có thể giáng một đòn tấn công thần thánh lên kẻ thù.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Những quái vật yếu trước sự thần thánh, nhất là Undead, sẽ bị ánh sáng của Holy Cross làm mù mắt. Sau đó chúng chỉ còn biết chờ thánh phán.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Những quái vật yếu trước sự thần thánh, nhất là Undead, sẽ bị ánh sáng của Holy Cross làm mù mắt. Sau đó chúng chỉ còn biết chờ thánh phán.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Theo nghiên cứu mới nhất của chúng tôi, Holy Cross có thể gây sát thương gấp 4.5 lần đòn đánh thường khi đã học đến cấp tối đa.
 The righteous fury of God is given form in this destructive skill.	Cơn thịnh nộ chính nghĩa của Chúa hiện hình trong kỹ năng hủy diệt này.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Chúa ban cho chúng tôi sức mạnh của Người để trừng phạt thế lực tà ác, và cơn giận hiện thân thành một cây thánh giá khổng lồ đầy uy lực.
@@ -21049,7 +21049,7 @@ I've always wanted to make	Tôi luôn muốn làm
 this hat and try it on, even	chiếc mũ này rồi đội thử, dù
 if it's just once. But don't	chỉ một lần thôi. Nhưng đừng
 worry, I'll give it to you~	lo, tôi sẽ tặng nó cho bạn~
-Now please next; a moment...	Giờ xin chờ một chút nhé...
+Now please wait a moment...	Giờ xin chờ một chút nhé...
 I've got to fold	Tôi phải gấp
 the rose like this...	bông hồng thế này...
 Be careful with the dye...	Cẩn thận với thuốc nhuộm...
@@ -21107,7 +21107,7 @@ red hue from these Witherless	đỏ như máu của những Witherless
 Roses and adorn these flowers	Rose này và tô điểm cho chúng
 with eternal elegance. May I use these items to make a Mystic Rose?	vẻ thanh lịch vĩnh cửu. Tôi dùng những vật phẩm này để làm Mystic Rose nhé?
 Thank you. Please	Cảm ơn bạn. Xin hãy
-next; a moment while	chờ một lát để
+wait a moment while	chờ một lát để
 I concentrate in order to	tôi tập trung
 preserve the natural beauty	gìn giữ vẻ đẹp tự nhiên
 of these gorgeous flowers...	của những bông hoa lộng lẫy này...
@@ -21253,7 +21253,7 @@ Oh, you really	Ồ, bạn quên
 forgot? Oh dear,	thật à? Ôi trời,
 let me try to remember.	để tôi cố nhớ lại xem.
 I didn't forget too, did I?	Không phải tôi cũng quên rồi chứ?
-Oh next;, I remember now...	À khoan, giờ tôi nhớ rồi...
+Oh wait, I remember now...	À khoan, giờ tôi nhớ rồi...
 Oh, I remember you.	Ồ, tôi nhớ bạn mà.
 You're the adventurer	Bạn là nhà thám hiểm
 who likes my Red Bonnets	rất thích Red Bonnet
@@ -53395,7 +53395,7 @@ who wins and loses!	ai thắng ai thua!
 It's my turn to shake	Đến lượt ta lắc
 the coins. Let's see	xu. Để xem lần này
 how you fare this time...	cháu xoay xở ra sao...
-Well, it's ^0000FF+.@input+^000000.	Ồ, là ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Ồ, là ^0000FF%s^000000.
 Looks like I won.	Có vẻ ta thắng rồi.
 Oh... You won...	Ồ... Cháu thắng rồi...
 Hm? You don't even	Hửm? Cháu không có nổi
@@ -54100,7 +54100,7 @@ about the spell, and the	ở câu thần chú, và cả
 treasure itself.	bản thân kho báu nữa.
 ^3355FFYou received a torn	^3355FFBạn nhận được một
 document that reads	tài liệu bị rách có ghi
-''^FF0000Seseame]^000000.''	“^FF0000Seseame]^000000”.
+''^FF0000Sesame]^000000.''	“^FF0000Sesame]^000000”.
 ''^FF0000Treasure]^000000.''	“^FF0000Treasure]^000000”.
 I don't understand why they	Tôi không hiểu vì sao họ
 went through the hassle of	lại mất công
@@ -54135,7 +54135,6 @@ the spell to open the	câu thần chú để mở
 treasure. Here, you can	kho báu. Đây, bạn cứ
 take it. I have no use	lấy đi. Đằng nào tôi cũng
 for it, anyway.	chẳng dùng đến nó.
-''^FF0000Sesame]^000000.''	“^FF0000Sesame]^000000”.
 Now would you just get	Giờ bạn làm ơn rời
 out of here? If you couldn't	khỏi đây được không? Nếu bạn vẫn
 already tell, I'm hiding from	chưa nhận ra, tôi đang trốn
