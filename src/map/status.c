@@ -5495,7 +5495,7 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			if (sd) { //Store walk speed change in lower part of val3
 				val3 = 500-40*pc_checkskill(sd,(sd->status.sex?BA_MUSICALLESSON:DC_DANCINGLESSON));
 				if (sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_BARDDANCER)
-				val3 -= 40; //TODO: Figure out real bonus rate.
+					val3 = 0; // Soul Linked: walks at the normal speed while performing (S. 24.12; it was about 62%)
 			}
 			val3|= ((tick/1000)<<16)&0xFFFF0000; //Store tick in upper part of val3
 			tick = 1000;
