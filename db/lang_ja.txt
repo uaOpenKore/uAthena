@@ -1219,6 +1219,14 @@ Invalid dish number. Use @cooking to list.	料理の番号が正しくありま�
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - 実績と達成状況を表示
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - 獲得した称号の設定/解除
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - 雇用中の傭兵の状態(HP/SP/忠誠度/スキル)を表示
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - 戦利品が直接所持品に入る(有料、zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - 今日のプレイ時間と1日の上限までの残り
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <分> / @autopay on|off - zenyを払ってプレイ時間を追加
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - 自分の倉庫/ギルド倉庫をどこでも開く(有料、zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - ログアウト後も開いている露店が販売を続ける
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <モンスター> / @iteminfo <アイテム> - モンスター/アイテムの情報
+@whodrops <item> - which monsters drop an item	@whodrops <アイテム> - アイテムを落とすモンスター
+@showexp - show or hide the exp you gain	@showexp - 獲得経験値の表示/非表示
 Close the window you have open first.	先に開いているウィンドウを閉じてください。
 The Rental Exchange is closed.	レンタル交換所は閉鎖されています。
 Title cleared.	称号を解除しました。

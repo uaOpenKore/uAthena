@@ -839,6 +839,14 @@ Invalid dish number. Use @cooking to list.	料理編號無效。請用 @cooking 
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - 你的成就與進度
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - 設定或清除已獲得的稱號
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - 你所僱用傭兵的狀態（HP/SP/忠誠度/技能）
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - 戰利品直接進入背包（收取 zeny）
+@playtime - time played today and what is left of the daily limit	@playtime - 今天已玩的時間和每日上限的剩餘時間
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <分鐘> / @autopay on|off - 支付 zeny 換取更多遊戲時間
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - 隨處打開你的倉庫／公會倉庫（收取 zeny）
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - 你下線後，已開的商店會繼續販售
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <怪物> / @iteminfo <物品> - 怪物／物品的資訊
+@whodrops <item> - which monsters drop an item	@whodrops <物品> - 哪些怪物會掉落該物品
+@showexp - show or hide the exp you gain	@showexp - 顯示或隱藏獲得的經驗值
 Close the window you have open first.	請先關閉你開著的視窗。
 The Rental Exchange is closed.	租借交易所已關閉。
 Title cleared.	稱號已清除。

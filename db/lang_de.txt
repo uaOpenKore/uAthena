@@ -123406,6 +123406,14 @@ Invalid dish number. Use @cooking to list.	Ungültige Gerichtnummer. Liste mit @
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - deine Erfolge + Fortschritt
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - einen verdienten Titel setzen oder entfernen
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - Status deines angeheuerten Söldners (HP/SP/Loyalität/Skills)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - Beute geht direkt ins Inventar (kostet Zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - heute gespielte Zeit und Rest des Tageslimits
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <Minuten> / @autopay on|off - mehr Spielzeit gegen Zeny
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - dein Lager / das Gildenlager überall öffnen (kostet Zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - dein offener Laden verkauft weiter, wenn du ausgeloggt bist
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <Monster> / @iteminfo <Item> - Infos über ein Monster / ein Item
+@whodrops <item> - which monsters drop an item	@whodrops <Item> - welche Monster ein Item fallen lassen
+@showexp - show or hide the exp you gain	@showexp - erhaltene EXP anzeigen oder ausblenden
 Close the window you have open first.	Schließ zuerst das offene Fenster.
 The Rental Exchange is closed.	Die Verleihbörse ist geschlossen.
 Title cleared.	Titel entfernt.

@@ -123467,6 +123467,14 @@ Invalid dish number. Use @cooking to list.	Nevažeći broj jela. Upiši @cooking
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - tvoja postignuća + napredak
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - postavi ili ukloni zasluženu titulu
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - stanje tvog unajmljenog plaćenika (HP/SP/odanost/vještine)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - plijen ide ravno u inventar (plaća se zenyjem)
+@playtime - time played today and what is left of the daily limit	@playtime - vrijeme odigrano danas i koliko je ostalo od dnevnog ograničenja
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <minute> / @autopay on|off - plati zenyjem za više vremena igranja
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - otvori svoje / cehovsko skladište bilo gdje (plaća se zenyjem)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - tvoja otvorena trgovina prodaje i nakon što se odjaviš
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <čudovište> / @iteminfo <predmet> - podaci o čudovištu / predmetu
+@whodrops <item> - which monsters drop an item	@whodrops <predmet> - koja čudovišta ispuštaju predmet
+@showexp - show or hide the exp you gain	@showexp - prikaži ili sakrij dobiveni exp
 Close the window you have open first.	Prvo zatvori otvoreni prozor.
 The Rental Exchange is closed.	Burza najma je zatvorena.
 Title cleared.	Titula uklonjena.

@@ -124532,6 +124532,14 @@ Invalid dish number. Use @cooking to list.	Số món ăn không hợp lệ. Dùn
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - thành tựu + tiến độ của bạn
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - đặt hoặc bỏ danh hiệu đã đạt được
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - trạng thái lính đánh thuê bạn đã thuê (HP/SP/độ trung thành/kỹ năng)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - đồ rơi vào thẳng túi đồ (tốn zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - thời gian đã chơi hôm nay và phần còn lại của giới hạn ngày
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <phút> / @autopay on|off - trả zeny để có thêm thời gian chơi
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - mở kho của bạn / kho guild ở bất cứ đâu (tốn zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - cửa hàng đang mở của bạn vẫn bán sau khi bạn thoát game
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <quái vật> / @iteminfo <vật phẩm> - thông tin về quái vật / vật phẩm
+@whodrops <item> - which monsters drop an item	@whodrops <vật phẩm> - quái vật nào rơi ra vật phẩm
+@showexp - show or hide the exp you gain	@showexp - hiện hoặc ẩn exp nhận được
 Close the window you have open first.	Trước hết hãy đóng cửa sổ bạn đang mở.
 The Rental Exchange is closed.	Sàn cho thuê đang đóng cửa.
 Title cleared.	Đã bỏ danh hiệu.

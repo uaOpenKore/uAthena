@@ -850,6 +850,14 @@ Invalid dish number. Use @cooking to list.	잘못된 요리 번호입니다. @co
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - 업적 및 진행 상황
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - 획득한 칭호 설정 또는 해제
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - 고용한 용병의 상태 (HP/SP/충성도/스킬)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - 전리품이 바로 인벤토리로 들어옴 (zeny 유료)
+@playtime - time played today and what is left of the daily limit	@playtime - 오늘 플레이한 시간과 일일 제한의 남은 시간
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <분> / @autopay on|off - zeny를 내고 플레이 시간 추가
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - 어디서나 내 창고 / 길드 창고 열기 (zeny 유료)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - 로그아웃한 뒤에도 열어 둔 상점이 계속 판매
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <몬스터> / @iteminfo <아이템> - 몬스터 / 아이템 정보
+@whodrops <item> - which monsters drop an item	@whodrops <아이템> - 아이템을 떨어뜨리는 몬스터
+@showexp - show or hide the exp you gain	@showexp - 획득한 경험치 표시 또는 숨기기
 Close the window you have open first.	먼저 열려 있는 창을 닫아 주세요.
 The Rental Exchange is closed.	대여 교환소는 닫혀 있습니다.
 Title cleared.	칭호가 해제되었습니다.

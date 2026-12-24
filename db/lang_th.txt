@@ -125112,6 +125112,14 @@ Invalid dish number. Use @cooking to list.	หมายเลขอาหาร�
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - ความสำเร็จของคุณ + ความคืบหน้า
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - ตั้งหรือล้างฉายาที่ได้รับ
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - สถานะทหารรับจ้างที่คุณจ้าง (HP/SP/ความภักดี/สกิล)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - ของดรอปเข้าช่องเก็บของทันที (เสีย zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - เวลาที่เล่นวันนี้และเวลาที่เหลือของขีดจำกัดรายวัน
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <นาที> / @autopay on|off - จ่าย zeny เพื่อเพิ่มเวลาเล่น
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - เปิดคลังของคุณ / คลังกิลด์ได้ทุกที่ (เสีย zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - ร้านที่คุณเปิดไว้ยังขายต่อหลังจากคุณออกจากเกม
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <มอนสเตอร์> / @iteminfo <ไอเทม> - ข้อมูลของมอนสเตอร์ / ไอเทม
+@whodrops <item> - which monsters drop an item	@whodrops <ไอเทม> - มอนสเตอร์ตัวใดดรอปไอเทมนี้
+@showexp - show or hide the exp you gain	@showexp - แสดงหรือซ่อน exp ที่ได้รับ
 Close the window you have open first.	ปิดหน้าต่างที่คุณเปิดอยู่ก่อน
 The Rental Exchange is closed.	ตลาดเช่าอุปกรณ์ปิดอยู่
 Title cleared.	ล้างฉายาแล้ว
