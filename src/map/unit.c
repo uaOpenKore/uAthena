@@ -476,6 +476,7 @@ int unit_movepos(struct block_list *bl,int dst_x,int dst_y, int easy, int checkp
 	struct unit_data        *ud = NULL;
 	struct map_session_data *sd = NULL;
 	struct walkpath_data wpd;
+	int on_map;
 
 	nullpo_retr(0, bl);
 	if( BL_CAST( BL_PC,  bl, sd ) ) {
@@ -485,7 +486,12 @@ int unit_movepos(struct block_list *bl,int dst_x,int dst_y, int easy, int checkp
 	
 	if( ud == NULL) return 0;
 
+	on_map = (bl->prev != NULL);
 	unit_stop_walking(bl,1);
+	// Stopping can finish the last step, and that step can be onto a portal: the unit is then on its way to
+	// another map, and dst_x,dst_y are a place of the old one (S. 24.12: players inside the rocks).
+	if (on_map && bl->prev == NULL)
+		return 0;
 	unit_stop_attack(bl);
 
 	if(checkpath && (map_getcell(bl->m,dst_x,dst_y, CELL_CHKNOPASS) || path_search_real(&wpd,bl->m,bl->x,bl->y,dst_x,dst_y,easy, CELL_CHKNOREACH)))
