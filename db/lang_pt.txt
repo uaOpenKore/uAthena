@@ -830,6 +830,14 @@ Invalid dish number. Use @cooking to list.	Número de prato inválido. Use @cook
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - suas conquistas + progresso
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - define ou remove um título conquistado
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - status do seu mercenário contratado (HP/SP/lealdade/habilidades)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - o loot vai direto para o inventário (custa zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - tempo jogado hoje e o que resta do limite diário
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <minutos> / @autopay on|off - pagar zeny por mais tempo de jogo
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - abrir seu armazém / o do clã em qualquer lugar (custa zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - sua loja aberta continua vendendo depois que você sai do jogo
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <monstro> / @iteminfo <item> - informações sobre um monstro / um item
+@whodrops <item> - which monsters drop an item	@whodrops <item> - quais monstros dropam um item
+@showexp - show or hide the exp you gain	@showexp - mostrar ou ocultar a exp recebida
 Close the window you have open first.	Feche primeiro a janela que você está com aberta.
 The Rental Exchange is closed.	A Casa de Trocas de Aluguel está fechada.
 Title cleared.	Título removido.

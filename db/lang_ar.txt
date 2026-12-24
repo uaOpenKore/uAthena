@@ -125127,6 +125127,14 @@ Invalid dish number. Use @cooking to list.	رقم طبق غير صالح. است
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - إنجازاتك + التقدم
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - تعيين لقب مكتسب أو إزالته
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - حالة المرتزق الذي استأجرته (HP/SP/الولاء/المهارات)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - تذهب الغنائم مباشرة إلى حقيبتك (مقابل zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - وقت اللعب اليوم وما تبقى من الحد اليومي
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <دقائق> / @autopay on|off - ادفع zeny مقابل وقت لعب إضافي
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - افتح مخزنك / مخزن النقابة في أي مكان (مقابل zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - يستمر متجرك المفتوح في البيع بعد خروجك من اللعبة
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <وحش> / @iteminfo <غرض> - معلومات عن وحش / غرض
+@whodrops <item> - which monsters drop an item	@whodrops <غرض> - الوحوش التي تُسقط الغرض
+@showexp - show or hide the exp you gain	@showexp - إظهار أو إخفاء الخبرة المكتسبة
 Close the window you have open first.	أغلق أولًا النافذة المفتوحة لديك.
 The Rental Exchange is closed.	بورصة التأجير مغلقة.
 Title cleared.	تمت إزالة اللقب.

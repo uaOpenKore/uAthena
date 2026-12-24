@@ -124558,6 +124558,14 @@ Invalid dish number. Use @cooking to list.	अमान्य पकवान �
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - तुम्हारी उपलब्धियाँ + प्रगति
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - कमाया हुआ खिताब लगाना या हटाना
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - तुम्हारे भाड़े के सैनिक की स्थिति (HP/SP/loyalty/skills)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - लूट सीधे इन्वेंटरी में जाती है (zeny लगते हैं)
+@playtime - time played today and what is left of the daily limit	@playtime - आज खेला गया समय और दैनिक सीमा में बचा समय
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <मिनट> / @autopay on|off - ज़्यादा खेलने के समय के लिए zeny दो
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - कहीं से भी अपना भंडार / गिल्ड का भंडार खोलो (zeny लगते हैं)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - लॉग आउट के बाद भी तुम्हारी खुली दुकान बेचती रहती है
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <राक्षस> / @iteminfo <वस्तु> - राक्षस / वस्तु की जानकारी
+@whodrops <item> - which monsters drop an item	@whodrops <वस्तु> - कौन से राक्षस वस्तु गिराते हैं
+@showexp - show or hide the exp you gain	@showexp - मिला हुआ exp दिखाओ या छिपाओ
 Close the window you have open first.	पहले खुली हुई खिड़की बंद करो।
 The Rental Exchange is closed.	Rental Exchange बंद है।
 Title cleared.	खिताब हटा दिया गया।

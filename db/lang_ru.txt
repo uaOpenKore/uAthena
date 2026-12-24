@@ -19060,6 +19060,14 @@ Invalid dish number. Use @cooking to list.	Ќеверный номер блюда. —писок: @cookin
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - твои достижени€ + прогресс
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - установить или сн€ть полученный титул
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - состо€ние твоего наЄмника (HP/SP/верность/навыки)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - добыча сразу попадает в инвентарь (платно, зени)
+@playtime - time played today and what is left of the daily limit	@playtime - сколько сыграно сегодн€ и сколько осталось от дневного лимита
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <минуты> / @autopay on|off - доплатить зени за игровое врем€
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - открыть свой склад / склад гильдии в любом месте (платно, зени)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - тво€ открыта€ лавка торгует и после выхода из игры
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <монстр> / @iteminfo <предмет> - сведени€ о монстре / предмете
+@whodrops <item> - which monsters drop an item	@whodrops <предмет> - с каких монстров падает предмет
+@showexp - show or hide the exp you gain	@showexp - показывать или скрывать полученный опыт
 Title cleared.	“итул сн€т.
 Title set.	“итул установлен.
 You don't have that title. Use @title to list.	” теб€ нет этого титула. —писок: @title.

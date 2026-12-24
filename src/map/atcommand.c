@@ -9272,6 +9272,14 @@ int atcommand_h3(const int fd, struct map_session_data* sd, const char* command,
 	clif_displaymessage(fd, "@achievements (@ach) - your achievements + progress");
 	clif_displaymessage(fd, "@title <N> / @title off - set or clear an earned title");
 	clif_displaymessage(fd, "@merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)");
+	clif_displaymessage(fd, "@autoloot on|off - loot goes straight to your inventory (paid in zeny)");
+	clif_displaymessage(fd, "@playtime - time played today and what is left of the daily limit");
+	clif_displaymessage(fd, "@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time");
+	clif_displaymessage(fd, "@storage / @gstorage - open your / the guild storage anywhere (costs zeny)");
+	clif_displaymessage(fd, "@autotrade (@at) - your open shop keeps selling after you log out");
+	clif_displaymessage(fd, "@mobinfo <mob> / @iteminfo <item> - information about a monster / an item");
+	clif_displaymessage(fd, "@whodrops <item> - which monsters drop an item");
+	clif_displaymessage(fd, "@showexp - show or hide the exp you gain");
 	return 0;
 }
 

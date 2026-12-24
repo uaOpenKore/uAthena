@@ -124088,6 +124088,14 @@ Invalid dish number. Use @cooking to list.	Numéro de plat non valide. Utilisez 
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - vos succès + progression
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - afficher ou retirer un titre gagné
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - état de votre mercenaire engagé (HP/SP/loyauté/compétences)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - le butin va directement dans l'inventaire (payant en zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - temps joué aujourd'hui et reste de la limite quotidienne
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <minutes> / @autopay on|off - payer des zeny pour plus de temps de jeu
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - ouvrir votre stockage / celui de la guilde partout (payant en zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - votre boutique ouverte continue de vendre après la déconnexion
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <monstre> / @iteminfo <objet> - informations sur un monstre / un objet
+@whodrops <item> - which monsters drop an item	@whodrops <objet> - quels monstres lâchent un objet
+@showexp - show or hide the exp you gain	@showexp - afficher ou masquer l'exp gagnée
 Close the window you have open first.	Fermez d'abord la fenêtre que vous avez ouverte.
 The Rental Exchange is closed.	La Bourse de location est fermée.
 Title cleared.	Titre retiré.

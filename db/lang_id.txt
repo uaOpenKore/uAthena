@@ -844,6 +844,14 @@ Invalid dish number. Use @cooking to list.	Nomor hidangan tidak valid. Gunakan @
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - achievement dan progress kamu
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - pasang atau hapus title yang didapat
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - status mercenary yang kamu sewa (HP/SP/loyalty/skill)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - loot langsung masuk ke inventory (bayar zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - waktu main hari ini dan sisa batas harian
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <menit> / @autopay on|off - bayar zeny untuk tambahan waktu main
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - buka storage kamu / storage guild di mana saja (bayar zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - toko kamu yang terbuka tetap berjualan setelah kamu logout
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <monster> / @iteminfo <item> - informasi tentang monster / item
+@whodrops <item> - which monsters drop an item	@whodrops <item> - monster mana yang menjatuhkan item
+@showexp - show or hide the exp you gain	@showexp - tampilkan atau sembunyikan exp yang didapat
 Close the window you have open first.	Tutup dulu jendela yang sedang kamu buka.
 The Rental Exchange is closed.	Rental Exchange sedang tutup.
 Title cleared.	Title dihapus.

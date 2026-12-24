@@ -122666,6 +122666,14 @@ Invalid dish number. Use @cooking to list.	Hindi wastong numero ng putahe. Gamit
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - mga achievement mo + progreso
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - itinatakda o inaalis ang isang nakuhang titulo
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - ang status ng inupahan mong mercenary (HP/SP/katapatan/mga skill)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - diretso sa inventory ang loot (may bayad na zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - oras na nalaro ngayong araw at ang natitira sa limitasyon
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <minuto> / @autopay on|off - magbayad ng zeny para sa dagdag na oras ng laro
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - buksan ang storage mo / ng guild kahit saan (may bayad na zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - patuloy na nagbebenta ang bukas mong tindahan kahit naka-logout ka
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <monster> / @iteminfo <item> - impormasyon tungkol sa monster / item
+@whodrops <item> - which monsters drop an item	@whodrops <item> - aling mga monster ang naghuhulog ng item
+@showexp - show or hide the exp you gain	@showexp - ipakita o itago ang nakukuhang exp
 Close the window you have open first.	Isara mo muna ang window na bukas mo.
 The Rental Exchange is closed.	Sarado ang Rental Exchange.
 Title cleared.	Inalis na ang titulo.

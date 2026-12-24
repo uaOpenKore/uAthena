@@ -125223,6 +125223,14 @@ Invalid dish number. Use @cooking to list.	شماره‌ی غذا نامعتبر
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - دستاوردها + پیشرفت تو
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - یک عنوان به‌دست‌آمده را تنظیم یا پاک کن
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - وضعیت مزدور استخدامی‌ات (HP/SP/وفاداری/مهارت‌ها)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - غنیمت مستقیم به کوله‌پشتی می‌رود (با پرداخت zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - زمان بازی امروز و باقی‌مانده سقف روزانه
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <دقیقه> / @autopay on|off - پرداخت zeny برای زمان بازی بیشتر
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - باز کردن انبار خودت / انبار گیلد در هر جا (با پرداخت zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - فروشگاه بازت پس از خروج از بازی هم می‌فروشد
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <هیولا> / @iteminfo <آیتم> - اطلاعات هیولا / آیتم
+@whodrops <item> - which monsters drop an item	@whodrops <آیتم> - کدام هیولاها آیتم را می‌اندازند
+@showexp - show or hide the exp you gain	@showexp - نمایش یا پنهان کردن exp دریافتی
 Close the window you have open first.	اول پنجره‌ای را که باز کرده‌ای ببند.
 The Rental Exchange is closed.	صرافی اجاره بسته است.
 Title cleared.	عنوان پاک شد.

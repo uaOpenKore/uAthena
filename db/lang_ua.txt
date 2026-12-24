@@ -19060,6 +19060,14 @@ Invalid dish number. Use @cooking to list.	Неправильний номер страви. Список: @c
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - твої досягнення + прогрес
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - встановити чи зняти здобутий титул
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - стан твого найманця (HP/SP/вірність/навички)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - здобич одразу потрапляє в інвентар (платно, зені)
+@playtime - time played today and what is left of the daily limit	@playtime - скільки зіграно сьогодні і скільки лишилося від денного ліміту
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <хвилини> / @autopay on|off - доплатити зені за ігровий час
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - відкрити свій склад / склад гільдії будь-де (платно, зені)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - твоя відкрита крамниця торгує і після виходу з гри
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <монстр> / @iteminfo <предмет> - відомості про монстра / предмет
+@whodrops <item> - which monsters drop an item	@whodrops <предмет> - з яких монстрів падає предмет
+@showexp - show or hide the exp you gain	@showexp - показувати або приховувати отриманий досвід
 Title cleared.	Титул знято.
 Title set.	Титул встановлено.
 You don't have that title. Use @title to list.	У тебе немає цього титулу. Список: @title.

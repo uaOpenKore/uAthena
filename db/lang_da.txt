@@ -123173,6 +123173,14 @@ Invalid dish number. Use @cooking to list.	Ugyldigt retnummer. Brug @cooking for
 @achievements (@ach) - your achievements + progress	@achievements (@ach) - dine præstationer + fremskridt
 @title <N> / @title off - set or clear an earned title	@title <N> / @title off - sæt eller fjern en optjent titel
 @merc (@mercenary) - your hired mercenary's status (HP/SP/loyalty/skills)	@merc (@mercenary) - status for din hyrede lejesoldat (HP/SP/loyalitet/færdigheder)
+@autoloot on|off - loot goes straight to your inventory (paid in zeny)	@autoloot on|off - bytte ryger direkte i din taske (koster zeny)
+@playtime - time played today and what is left of the daily limit	@playtime - spilletid i dag og hvad der er tilbage af dagens grænse
+@buyplaytime <minutes> / @autopay on|off - pay zeny for more play time	@buyplaytime <minutter> / @autopay on|off - betal zeny for mere spilletid
+@storage / @gstorage - open your / the guild storage anywhere (costs zeny)	@storage / @gstorage - åbn dit lager / guildens lager overalt (koster zeny)
+@autotrade (@at) - your open shop keeps selling after you log out	@autotrade (@at) - din åbne butik sælger videre, når du er logget ud
+@mobinfo <mob> / @iteminfo <item> - information about a monster / an item	@mobinfo <monster> / @iteminfo <genstand> - oplysninger om et monster / en genstand
+@whodrops <item> - which monsters drop an item	@whodrops <genstand> - hvilke monstre der taber en genstand
+@showexp - show or hide the exp you gain	@showexp - vis eller skjul den exp, du får
 Close the window you have open first.	Luk først det vindue, du har åbent.
 The Rental Exchange is closed.	Udlejningsbørsen er lukket.
 Title cleared.	Titlen er fjernet.
