@@ -2001,8 +2001,11 @@ int skill_blown(struct block_list* src, struct block_list* target, int count, in
 	nx = ret>>16;
 	ny = ret&0xffff;
 
-	if (!su)
+	if (!su) {
 		unit_stop_walking(target,0);
+		if (target->prev == NULL) // the last step led onto a portal: nx,ny are a place of the old map
+			return 0;
+	}
 
 	dx = nx - target->x;
 	dy = ny - target->y;
@@ -6656,8 +6659,8 @@ int skill_castend_pos2 (struct block_list *src, int x, int y, int skillid, int s
 	{
 		if (!map_flag_gvg(src->m))
 		{	//You don't move on GVG grounds.
-			unit_movepos(src, x, y, 1, 0);
-			clif_slide(src,x,y);
+			if (unit_movepos(src, x, y, 1, 0))
+				clif_slide(src,x,y);
 		}
 		if (sc && sc->data[SC_HIDING].timer != -1)
 			status_change_end(src, SC_HIDING, -1);
@@ -7784,8 +7787,10 @@ int skill_unit_onplace_timer (struct skill_unit *src, struct block_list *bl, t_t
 				{
 					struct TimerData* td = get_timer(tsc->data[type].timer);
 					if (td) sec = DIFF_TICK32(td->tick, tick);
-					map_moveblock(bl, src->bl.x, src->bl.y, tick);
-					clif_fixpos(bl);
+					if (bl->prev != NULL) { // NULL: the last step led onto a portal
+						map_moveblock(bl, src->bl.x, src->bl.y, tick);
+						clif_fixpos(bl);
+					}
 					sg->val2=bl->id;
 				} else
 					sec = 3000; //Couldn't trap it?
