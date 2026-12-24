@@ -31,7 +31,7 @@ yuno,179,174,4	script	Gomer	851,{
 		mes "So how's that Pilebuncker working out for you?";
 		close;
 	}
-	if (Class != Job_Mechanic && Class != Job_Mechanic_T && Class != Job_Baby_Mechanic) {
+	if (BaseJob != Job_Blacksmith) {	// uaRO: no Mechanic class here; Blacksmith, Whitesmith and Baby Blacksmith
 		mes "[Gomer]";
 		mes "I'm a retired Mechanic and I don't think I have any business with you.";
 		close;
