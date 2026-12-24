@@ -131350,3 +131350,1511 @@ Exchange a set of wings and ears for a hat	Обменять набор крыльев и ушей на шляп
 Nothing needed	Ничего не нужно
 Change appearance	Сменить внешний вид
 Exchange set	Обменять набор
+[Guide of UaRO]	[Гид UaRO]
+^0000FFMain facts about the server^000000	^0000FFГлавное о сервере^000000
+What is forbidden?	Что нельзя?
+What is allowed?	Что можно?
+Play time limit	Лимит игрового времени
+Autoloot	Автолут
+Chat help	Чат-хелп
+^0000FFWhat is forbidden?^000000	^0000FFЧто нельзя?^000000
+Remember what can get you muted, kicked or even banned.	Запомни за что ты можешь получить наказание в виде мута, кика или даже бана.
+Insults	Оскорбления
+Segregation and trolling	Сегрегация и троллинг
+Duping and bugs	Дюпинг и баги
+^0000FFInsults^000000	^0000FFОскорбления^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	Строго запрещается оскорблять других игроков! Ненормативная лексика также не приветствуется ни в чате, ни в названиях, ни в именах, ни в каких-либо формах ввода текста.
+^0000FFSegregation and trolling^000000	^0000FFСегрегация и троллинг^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	Сегрегация, дискриминация и троллинг – запрещены в любых формах, темах и контекстах.
+^0000FFDuping and bugs^000000	^0000FFДюпинг и баги^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	«Запрещено использовать дюпинг и баги. Если тебе стало известно о какой-либо ошибке на сервере – сообщи об этом администрации любым из трёх способов:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Discord канал Bugs, за ним следят наши администраторы и ГМы Sergio, VitalyMN и Plague
+Our forum: uaro.kiev.ua/forum/	Наш форум: uaro.kiev.ua/forum/
+E-mail: admin@uaro.kiev.ua	Можно отправить e-mail: admin@uaro.kiev.ua»
+^0000FFWhat is allowed?^000000	^0000FFЧто можно?^000000
+If you know what is forbidden on the server, everything else is allowed.	Если ты ознакомился с запретами на сервере, то остальное всё разрешено.
+Bots	Ботоводство
+^0000FFBots^000000	^0000FFБотоводство^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	«На нашем сервере разрешены боты. Ты можешь использовать бота по кнопке «Бот» прямо в BornRok. Или можешь скачать uOK210 с GitHub – ссылки есть на нашем сайте и форуме: uaro.kiev.ua и bornrok.com.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	Только мы имеем огромную просьбу – следи, чтобы твои боты вели себя адекватно на сервере, иначе к ним будут применяться наказания»
+^0000FFPlay time limit^000000	^0000FFЛимит игрового времени^000000
+How it is counted	Принцип
+Commands of the time limit	Команды
+^0000FFHow it is counted^000000	^0000FFПринцип^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	Каждый персонаж может играть 8 часов в сутки. Счётчик обнуляется в полночь по времени сервера.
+Every character has its own counter: when one runs out of time, play another one.	У каждого персонажа свой счёт: закончилось время у одного, играй другим.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	Когда время вышло, игра отключит персонажа. Не заходи им снова и снова: после 10 отключений вход на аккаунт закроется на 1 час.
+A shop in auto-trade mode does not use up the time.	Лавка в авто-торговле время не тратит.
+^0000FFCommands of the time limit^000000	^0000FFКоманды^000000
+@playtime: how much you played today and how much is left.	@playtime: сколько сыграно сегодня и сколько осталось.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: вернуть 60 минут за зени. Напиши команду без числа, и она покажет цену минуты.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: каждая минута сразу оплачивается зени и не идёт в лимит. Кончились зени, и она выключится сама.
+@autopay off: turn it off.	@autopay off: выключить.
+^0000FFAutoloot^000000	^0000FFАвтолут^000000
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Автолут сам кладёт добычу с монстров в твою сумку. Он платный: зени списываются каждую минуту, пока он включён.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: включить, подбирает всё.
+@autoloot off: turn it off.	@autoloot off: выключить.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: подбирать только вещи с шансом выпадения 5% и ниже, то есть редкие.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot без ничего: включён ли он и сколько стоит минута.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	Кончились зени, автолут выключится. Следи за весом сумки!
+^0000FFChat help^000000	^0000FFЧат-хелп^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	Напиши в чат @h3, и увидишь все наши команды с пояснениями на твоём языке. Вот самые полезные:
+Monsters and items	Монстры и вещи
+My character	Мой персонаж
+Household	Хозяйство
+^0000FFMonsters and items^000000	^0000FFМонстры и вещи^000000
+@whereis name: where a monster lives and what it drops.	@whereis имя: где живёт монстр и что с него падает.
+@mobinfo name: everything about a monster.	@mobinfo имя: всё о монстре.
+@iteminfo item: everything about an item.	@iteminfo вещь: всё о предмете.
+@whodrops item: who drops it.	@whodrops вещь: с кого она падает.
+@market item: who sells it and for how much.	@market вещь: у кого она продаётся и почём.
+^0000FFMy character^000000	^0000FFМой персонаж^000000
+@quests: the quest journal.	@quests: журнал квестов.
+@status: active effects and skill cooldowns.	@status: действующие эффекты и перезарядка навыков.
+@achievements and @title: achievements and titles.	@achievements и @title: достижения и звания.
+@merc: your mercenary.	@merc: твой наёмник.
+@showexp: show the experience you gain.	@showexp: показывать полученный опыт.
+@cooking: cooking.	@cooking: кулинария.
+^0000FFHousehold^000000	^0000FFХозяйство^000000
+@storage and @gstorage: the storages.	@storage и @gstorage: склад.
+@autotrade: your shop works without you.	@autotrade: лавка без тебя.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: см. пункты выше.
+^0000FFWhere do I start?^000000	^0000FFС чего начать?^000000
+Novice school	Школа новичков
+The Eden Group	Группа Эдэм
+Choosing a profession	Выбор профессии
+^0000FFNovice school^000000	^0000FFШкола новичков^000000
+The way there	Как попасть?
+What to do, step by step	Что делать по шагам
+What you will get	Что получишь
+^0000FFThe way there^000000	^0000FFКак попасть?^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	Новый персонаж появляется на стартовой локации. Идти никуда не нужно: рядом стоит Shion (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Поговори с Shion и иди по мосту направо к замку.
+Talk to the guard at the castle (144,116), and he will let you into the school.	У замка поговори со стражей (144,116), тебя пустят в школу.
+^0000FFWhat to do, step by step^000000	^0000FFЧто делать по шагам^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): запись, 50 зени.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): окна игры.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): навык First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): вещи и снаряжение.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): склад и телепорт.
+Then the training fields (new_zone03): your first monsters.	Потом поля для тренировки (new_zone03): первые монстры.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): рассказ о профессиях.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): тест характера или свой выбор. Он отправит прямо в гильдию будущей профессии.
+^0000FFWhat you will get^000000	^0000FFЧто получишь^000000
+Novice potions, wings, magnifiers and some zeny.	Зелья новичка, крылья, лупы и немного зени.
+Novice clothes: a suit, a hood, slippers, a shield.	Одежду новичка: костюм, капюшон, тапки, щит.
+A weapon for the profession you choose.	Оружие под выбранную профессию.
+Free Kafra tickets: storage and teleport.	Бесплатные билеты Кафры: склад и телепорт.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit и опыт за уроки.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	Не хочешь учиться? Final Instructor отпустит и без теста, но подарков будет меньше.
+^0000FFThe Eden Group^000000	^0000FFГруппа Эдэм^000000
+What is there	Что там есть
+Courses, levels 12-59	Курсы, 12-59 уровень
+Courses, levels 60-99	Курсы, 60-99 уровень
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Найди Eden Teleport Officer. Он есть почти в каждом городе: Пронтера (124,76), Излюд (131,148), Геффен (132,66), Пайон (177,111), Морок (161,97), Альберта (124,67), Альдебаран (133,119), Юно (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	В штабе подойди к Secretary Lime Evenor (27,35) и выбери Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Получишь Eden Group Mark. Держи его при себе: без него с тобой не станут говорить. Нужно 2000 свободного веса.
+^0000FFWhat is there^000000	^0000FFЧто там есть^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): первые уроки, опыт и Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	Доски миссий на охоту: 11–25, 26–40, 41–55, 56–70, 71–85, 86–90 и 91–99 уровни. Можно взять несколько сразу.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): усиления.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): наёмники.
+Aperture (14,32): portals.	Aperture (14,32): порталы.
+^0000FFCourses, levels 12-59^000000	^0000FFКурсы, 12-59 уровень^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) отправит на задание по твоему уровню:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12–19: пустыня у Морока. 20–25: канализация Пронтеры. Награда: шапка, плащ, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26–32: пещера Пайона. 33–39: муравейник. Награда: Boots II, Uniform II и оружие I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40–49: деревня орков. 50–59: подземелье орков, выше 59: подводный город. Награда: Boots III, Uniform III и оружие II.
+Administrator Michael (112,96) gives the reward.	Награду выдаёт Administrator Michael (112,96).
+^0000FFCourses, levels 60-99^000000	^0000FFКурсы, 60-99 уровень^000000
+Instructor Ur (23,35) teaches you further:	Instructor Ur (23,35):
+60-69: Comodo. 70-79: Glast Heim. 80-89: Einbroch. 90-99: Ice Cave.	60–69: Комодо. 70–79: Гласт Хейм. 80–89: Эйнброх. 90–99: ледяная пещера.
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Награда у Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, с 70 уровня оружие III. И много опыта.
+^0000FFChoosing a profession^000000	^0000FFВыбор профессии^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	Профессию берут новичком: нужен Basic Skill 9. Выбирай сердцем, навыки и характеристики можно сбросить у Reset Girl в Пронтере (150,193).
+Usual professions	Обычные профессии
+Special professions	Особые профессии
+^0000FFUsual professions^000000	^0000FFОбычные профессии^000000
+The Swordman	Мечник
+The Acolyte	Послушник
+The Archer	Лучник
+The Merchant	Торговец
+The Thief	Вор
+The Mage	Маг
+^0000FFThe Swordman^000000	^0000FFМечник^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	Боец ближнего боя с самым большим запасом здоровья. Носит тяжёлую броню, прощает ошибки и хорош для первого персонажа. Слабое место: мало SP и нет атак издалека.
+Where do I get the quest?	Где взять квест?
+Which skills?	Какие навыки?
+Which equipment?	Какое снаряжение?
+Next profession?	Следующая профессия?
+^0000FFWhere do I get the quest?^000000	^0000FFГде взять квест?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	Где: Излюд, гильдия мечников, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	Условия: новичок с 10 джоб-уровнем и выученным Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	Что делать: подать заявку и пройти полосу препятствий из трёх залов за 10 минут. Упал в яму: выбирайся и начинай зал снова.
+^0000FFWhich skills?^000000	^0000FFКакие навыки?^000000
+Bash: a strong hit, your main damage.	Bash: сильный удар, основа урона.
+Magnum Break: a fire hit around you.	Magnum Break: огненный удар вокруг себя.
+Provoke: makes a monster angry and lowers its defense.	Provoke: злит монстра и снижает его защиту.
+Endure: hits do not stop your steps.	Endure: удары не сбивают с шага.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: здоровье восстанавливается быстрее.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery и Two-Handed Sword Mastery: больше урона мечами.
+^0000FFWhich equipment?^000000	^0000FFКакое снаряжение?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	Одноручные мечи: Blade [3], потом Scimitar [2] и Ring Pommel Saber [2] с 14 ур., Haedonggum [1] и Tsurugi [1] с 27 ур.
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	Двуручные: Katana [3] с 4 ур., Bastard Sword [2] с 18 ур., Two-Handed Sword [1] с 33 ур.
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	Броня: Padded Armor, Chain Mail, с 40 ур. Full Plate; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Эдэм: оружие I с 26 уровня, II с 40, III с 70 (наградой за учебные курсы).
+^0000FFNext profession?^000000	^0000FFСледующая профессия?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	Со второй профессии начинается самое интересное. Нужен 40 джоб-уровень (можно качаться до 50) и ноль свободных очков навыков. Крестоносец: защита, щит и святая сила. Рыцарь: скорость, копьё или двуручный меч.
+The Crusader	Крестоносец
+The Knight	Рыцарь
+Rebirth	Перерождение
+^0000FFThe Crusader^000000	^0000FFКрестоносец^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	Щит группы: принимает удары за других, лечит и бьёт святой силой. Особенно хорош против нежити и демонов. После перерождения становится Паладином.
+Rebirth, Paladin	Перерождение, Паладин
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	Где: замок Пронтеры, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	Предметы: четыре вида трофеев по 10 штук, список называет NPC (например, Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	Испытание 1: Man in Anguish в подземелье замка (prt_castle 164,32), пройти коридор с монстрами до конца.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	Испытание 2: 10 вопросов у Crusader в соборе (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	Испытание 3: бой с нежитью у Patron Knight (prt_castle 35,151), ему нужна 1 Holy Water.
+Reward: 6 White Potion, or 12 at job level 50.	Награда: White Potion, 6 штук, а с 50 джоб-уровнем 12.
+Guard: the shield blocks hits.	Guard: щит блокирует удары.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross и Grand Cross: святой урон, второй по площади за своё здоровье.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang и Smite: атаки щитом.
+Shield Reflect: returns damage.	Shield Reflect: возвращает урон.
+Sacrifice: takes the damage for an ally.	Sacrifice: принимает урон за союзника.
+Heal, Faith and spear skills.	Heal, Faith и копейные навыки.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	Одноручное копьё: Pike [3]; двуручное: Partizan [1] с 18 ур., Halberd [1] и Lance с 33 ур.
+A shield is a must: Shield. Half of your skills need it.	Обязательно щит: Shield, на щите держится половина навыков.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; ездовой Peco Peco.
+^0000FFRebirth, Paladin^000000	^0000FFПерерождение, Паладин^000000
+How to be reborn is described once, see Next profession?, Rebirth.	Как переродиться, описано один раз, см. «Следующая профессия?», «Перерождение».
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: дальняя атака, хороша против игроков.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: удары ценой своего здоровья.
+Battle Chant: random blessings for the group.	Battle Chant: случайные благословения группе.
+Shield Chain: five throws of the shield.	Shield Chain: пять бросков щитом.
+^0000FFThe Knight^000000	^0000FFРыцарь^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	Мастер урона вблизи: быстрый двуручный меч или копьё верхом на Peco Peco. Хорошо бьёт толпы. После перерождения становится Лордом рыцарей.
+Rebirth, Lord Knight	Перерождение, Лорд рыцарей
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	Где: Пронтера, гильдия рыцарей, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Предметы для Sir Andrew: шесть видов трофеев по 5 штук (например, Elder Pixie's Moustache, Orcish Voucher, Moth Dust или Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	Дальше: вопросы рыцарей, бой с монстрами и проверка выдержки.
+At job level 50 you do not need the items.	На 50 джоб-уровне предметы не нужны.
+Reward: 7 Awakening Potion.	Награда: Awakening Potion, 7 штук.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: быстрые удары двуручным мечом.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: сильный удар, отбрасывает и задевает соседей.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: копьём, чем крупнее монстр, тем больше ударов.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: удар по толпе верхом.
+Counter Attack: a critical hit in return.	Counter Attack: ответный критический удар.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding и Cavalier Mastery: езда.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	Двуручный меч: Two-Handed Sword [1] с 33 ур., Claymore продаёт Sir Gray в гильдии (74 000 зени и 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	Копьё: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFПерерождение, Лорд рыцарей^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: добавочный урон, который не режет защита.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: мощный удар копьём издалека.
+Concentration: more damage and accuracy, less defense.	Concentration: больше урона и точности, меньше защиты.
+Parrying: blocks with a two-handed sword.	Parrying: блок двуручным мечом.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: втрое больше здоровья и быстрые удары, но нельзя лечиться и использовать навыки.
+^0000FFRebirth^000000	^0000FFПерерождение^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	Перерождение: жизнь заново, но сильнее. Больше очков характеристик в начале, на 25% больше здоровья и SP, новые навыки. Третьих профессий у нас нет.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	Условия: 99 базовый и 50 джоб-уровень второй профессии, ноль свободных очков навыков. Сумка и тележка должны быть пустыми, сокол и ездовое животное отпущены: сдай всё на склад. Зени остаются с тобой.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	Шаг 1. Юно, библиотека: Metheus Sylphe (yuno_in02 88,164). Пожертвование 1 285 000 зени.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	Шаг 2. Рядом прочитай Book of Ymir до конца (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	Шаг 3. Найди Heart of Ymir (yuno_in05 49,43), он перенесёт в Вальгаллу.
+Further	Дальше
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	Шаг 4. Поговори с Валькирией (valkyrie 48,86). Ты станешь High Novice 1 уровня и получишь Knife и Cotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	Шаг 5. Выучи Basic Skill 9 и вернись в гильдию своей первой профессии: без испытаний получишь её High-версию.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	Шаг 6. На 40 джоб-уровне прочитай Book of Ymir ещё раз (уже бесплатно) и в Вальгалле поговори с наставником: получишь перерождённую вторую профессию. Ветка та же, что была до перерождения, сменить её нельзя.
+^0000FFThe Acolyte^000000	^0000FFПослушник^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	Лекарь и помощник: лечит, благословляет, открывает порталы. Его рады видеть в любой группе. В одиночку растёт медленнее, легче всего ему против нежити.
+Where: the Prontera church, Cleric (prt_church 184,41).	Где: собор Пронтеры, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	Условия: 10 джоб-уровень и выученный Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	Что делать: навестить одного из трёх отшельников (кого, скажет Cleric) и вернуться:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: северо-восток от Пронтеры (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: возле Морока (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: мост к северо-западу от Пронтеры (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: лечит, а нежить ранит.
+Blessing: strength, intelligence and dexterity.	Blessing: сила, интеллект и ловкость рук.
+Increase AGI: faster running and hits.	Increase AGI: быстрее бег и удары.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport и Warp Portal: перемещение, портал открывает путь и группе.
+Pneuma: protection from ranged attacks.	Pneuma: защита от дальних атак.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: снятие эффектов, защита группы, ослабление нежити.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	Булавы: Mace [3] с 2 ур., Smasher [2] и Chain [2] с 14 ур., Stunner с 27 ур.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	Для лечения: Rod [3], Staff [2] с 12 ур., Arc Wand [1] с 24 ур.
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare или Saint's Robe, Biretta, Buckler, Shoes. Всё это продают в соборе Пронтеры.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	Со второй профессии начинается самое интересное. Нужен 40 джоб-уровень (можно качаться до 50) и ноль свободных очков навыков. Священник: лечение и поддержка. Монах: кулачный боец.
+The Priest	Священник
+The Monk	Монах
+^0000FFThe Priest^000000	^0000FFСвященник^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	Лучшая поддержка группы: лечение, защита, воскрешение. Может и сам сражаться с нежитью.
+Rebirth, High Priest	Перерождение, Верховный священник
+Where: the Prontera church, High Bishop (prt_church 16,41).	Где: собор Пронтеры, High Bishop (prt_church 16,41).
+Conditions: job level 40.	Условия: 40 джоб-уровень.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	Испытания: паломничество к трём отшельникам, бой с нежитью, искушения демонов (не соглашайся с ними!) и клятва у Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	На 50 джоб-уровне паломничество не нужно.
+Reward: a Bible or a Book.	Награда: Bible или Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: щит, который принимает удары.
+Magnificat: the group gets SP back faster.	Magnificat: быстрее восстанавливается SP группы.
+Resurrection: brings back to life.	Resurrection: воскрешает.
+Sanctuary: a healing area.	Sanctuary: лечащая площадка.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: следующий удар по цели вдвое сильнее.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead и Magnus Exorcismus: против нежити и демонов.
+Staff: Arc Wand [1], then Survivor's Rod.	Посох: Arc Wand [1], потом Survivor's Rod.
+Mace: Morning Star [1], Stunner.	Булава: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	Книга: Bible [2] с 27 ур.
+^0000FFRebirth, High Priest^000000	^0000FFПерерождение, Верховный священник^000000
+Assumptio: the target takes half the damage.	Assumptio: вдвое меньше урона по цели.
+Basilica: a holy area without fighting.	Basilica: святая площадка без боя.
+Meditatio: more SP and stronger healing.	Meditatio: больше SP и сильнее лечение.
+Mana Recharge: skills cost less.	Mana Recharge: навыки стоят дешевле.
+^0000FFThe Monk^000000	^0000FFМонах^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	Боец-рукопашник: быстрые серии ударов и один из сильнейших одиночных ударов в игре, Asura Strike.
+Rebirth, Champion	Перерождение, Чемпион
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	Где: монастырь к северо-востоку от Пронтеры (вход prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	Предметы: три вида, список выпадает случайно (например, 5 Sticky Mucus, 10 Earthworm Peeling и 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	Испытания: выучить слова учителя и пройти проверку: сбор грибов или забег.
+Reward: a Waghnak or a Knuckle Duster.	Награда: Waghnak или Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: сферы духа для других навыков.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow и Thrust: серия ударов.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: чем крепче защита цели, тем сильнее удар.
+Asura Strike: all your SP in one hit.	Asura Strike: весь запас SP в один удар.
+Fury: many critical hits.	Fury: много критических ударов.
+Snap: an instant dash.	Snap: мгновенный рывок.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	Кастеты: Waghnak [3], Studded Knuckles [2] с 12 ур., Finger [1] и Fist с 24 ур.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	Продают в монастыре (prt_monk 135,263), Эйнброхе и Умбале.
+For Asura Strike: a staff and items for SP and INT.	Для Asura Strike: посох и вещи на SP и INT.
+^0000FFRebirth, Champion^000000	^0000FFПерерождение, Чемпион^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: удар, отбрасывающий цель.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist и Chain Crush Combo: новые звенья серии.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: сразу пять сфер.
+^0000FFThe Archer^000000	^0000FFЛучник^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	Стреляет издалека и убивает раньше, чем монстр подойдёт. Быстро растёт, но здоровья мало, и нужен запас стрел.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	Где: Пайон, гильдия лучников, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	Что делать: собрать древесину с Willow и набрать не меньше 25 очков из 40.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 очков, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	Награда: Bow и стрелы (чем больше очков, тем больше).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: две стрелы сразу, основа урона.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: стрелы по площади, отбрасывают.
+Owl's Eye: more DEX.	Owl's Eye: больше DEX.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: дальше и точнее.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: временно больше DEX и AGI, видит скрытых.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	Луки: Composite Bow [3] с 4 ур., Great Bow [2] и Crossbow [2] с 18 ур., Gakkung Bow [1] с 33 ур. Продают в Пайоне (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	Стрелы подбирай по стихии монстра: огненные, ледяные, серебряные и другие.
+Tights from level 45, Cap, Boots, Muffler.	Tights с 45 ур., Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Эдэм: Eden Bow I [3] с 26 ур., II с 40, III с 70 ().
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	Со второй профессии начинается самое интересное. Нужен 40 джоб-уровень (можно качаться до 50) и ноль свободных очков навыков. Охотник: сокол и ловушки. Бард (мужчина) или Танцовщица (женщина): музыка и помощь группе.
+The Hunter	Охотник
+The Bard and the Dancer	Бард и Танцовщица
+^0000FFThe Hunter^000000	^0000FFОхотник^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	Стрелок с соколом и ловушками. Один из самых удобных для охоты в одиночку.
+Rebirth, Sniper	Перерождение, Снайпер
+Where: Hugel, the Hunter guild (hu_in01 386,373).	Где: Хьюгел, гильдия охотников (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	Предметы: три вида, список называет NPC (например, 3 Bill of Birds, 5 Skel-Bone и 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Испытание в Пайоне: застрелить нужных монстров среди ловушек, нажать выключатель и выйти на север (12 часов).
+Reward: a Hunter Bow or a Crossbow.	Награда: Hunter Bow или Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: атака соколом, иногда бьёт сам.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery и Steel Crow: сокол и его сила. Сокола нанимают в гильдии.
+Ankle Snare: holds a monster in place.	Ankle Snare: держит монстра на месте.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap и Freezing Trap: ловушки с уроном.
+Beast Bane: more damage to animals and insects.	Beast Bane: больше урона по животным и насекомым.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	Лук: Gakkung Bow [1], Hunter Bow с 33 ур.; позже лук стихии с 55 ур. (Burning, Freezing, Earthen, Gale Bow [1], выпадают с монстров).
+^0000FFRebirth, Sniper^000000	^0000FFПерерождение, Снайпер^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: выстрел по прямой, часто критический.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: мощный удар сокола.
+Falcon Eyes: more of every stat.	Falcon Eyes: больше всех характеристик.
+Wind Walker: the group runs faster.	Wind Walker: группа бегает быстрее.
+^0000FFThe Bard and the Dancer^000000	^0000FFБард и Танцовщица^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	Музыкант: песни и танцы усиливают группу или мешают врагам. Барды только мужчины, танцовщицы только женщины; дуэтом у них есть общие песни.
+Rebirth, Clown and Gypsy	Перерождение, Менестрель и Цыганка
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Бард: Комодо, Wandering Bard (comodo 226,123). Принеси цветок (подойдут не все, NPC подскажет), выучи песню, потом 60 одинаковых стволов дерева. Из них сделают инструмент: Violin, Mandolin или Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Танцовщица: Комодо, театр, Aile (job_duncer 43,93). 10 000 зени и предметы (например, 20 Sticky Mucus, 3 Jellopy, 5 Red Potion и Shoes), вопросы и урок танца у Bijou. Награда: Whip или Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike и Slinging Arrow: атака со стрелой.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Барду: Magic Strings (быстрее заклинания), Song of Lutie (больше здоровья), Impressive Riff (быстрее атака).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Танцовщице: Focus Ballet (точность), Lady Luck (критические удары), Gypsy's Kiss (дешевле навыки).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	Вместе: Lullaby, Battle Theme, Classical Pluck и другие дуэты.
+Bard: Violin [3], Mandolin, Lute, Guitar.	Бард: Violin [3], Mandolin, Lute, Guitar.
+Dancer: Rope [3], Whip [3], Wire Whip.	Танцовщица: Rope [3], Whip [3], Wire Whip.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFПерерождение, Менестрель и Цыганка^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: очередь ударов со стрелой.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: случайная карта судьбы.
+Marionette Control: shares stats with an ally.	Marionette Control: делится характеристиками с союзником.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: можно двигаться и действовать в дуэте.
+^0000FFThe Merchant^000000	^0000FFТорговец^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	Единственный, кто открывает свою лавку и возит тележку. Покупает дешевле, продаёт дороже. Зарабатывает на весь аккаунт.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	Где: Альберта, гильдия торговцев (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	Условия: 10 джоб-уровень, выученный Basic Skill 9 и 1 000 зени (можно двумя частями по 500).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	Что делать: взять посылку на складе гильдии (alberta_in 28,29), запомнить номер, отвезти получателю в Пронтеру, Геффен, Морок или на Бьялан и вернуться с квитанцией.
+Mammonite: a very strong hit for zeny.	Mammonite: очень сильный удар за зени.
+Vending: your own shop.	Vending: своя лавка.
+Pushcart: a cart.	Pushcart: тележка.
+Discount and Overcharge: buy cheaper, sell for more.	Discount и Overcharge: дешевле покупать, дороже продавать.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: можно нести больше.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: удар тележкой по толпе.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	Топоры: Battle Axe [3] с 3 ур., Hammer [2] с 16 ур., Buster [1] и Two-Handed Axe [1] с 30 ур. Продают в Альберте (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	Подойдут и мечи: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	Со второй профессии начинается самое интересное. Нужен 40 джоб-уровень (можно качаться до 50) и ноль свободных очков навыков. Кузнец: ковка и сильный бой. Алхимик: зелья и гомункул.
+The Blacksmith	Кузнец
+The Alchemist	Алхимик
+^0000FFThe Blacksmith^000000	^0000FFКузнец^000000
+Forges weapons, makes the group stronger and hits very hard himself.	Куёт оружие, усиливает группу и сам бьёт очень больно.
+Rebirth, Whitesmith	Перерождение, Мастер-кузнец
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	Где: Эйнброх, гильдия кузнецов (ein_in01 18,28). Добраться: дирижабль из Излюда до Юно, там внутренний рейс.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	Испытания: вопросы у Geschupenschte (ein_in01 201,27) и четыре предмета (например, 2 Star Dust, Skel-Bone, Zargon и Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	Потом отнести готовое оружие заказчику в другом городе и вернуться с квитанцией.
+Reward: Steel, the amount depends on how you passed the test.	Награда: Steel, количество зависит от того, как прошёл тест.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: быстрее удары топором и булавой.
+Power-Thrust: more damage for the whole group.	Power-Thrust: больше урона всей группе.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: размер монстра не мешает.
+Maximize Power: always the strongest hit.	Maximize Power: всегда самый сильный удар.
+Hammer Fall: stuns around you.	Hammer Fall: оглушает вокруг.
+Smith...: forging elemental weapons.	Smith...: ковка оружия стихий.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	Топор: Two-Handed Axe [1], Buster [1]. Булава: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFПерерождение, Мастер-кузнец^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: огромный урон тележкой за зени.
+Cart Boost: faster running with a cart.	Cart Boost: быстрее бег с тележкой.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: точит оружие сам.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: ещё больше урона.
+^0000FFThe Alchemist^000000	^0000FFАлхимик^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	Варит зелья, бросает кислоту и растит гомункула, который сражается вместе с ним.
+Rebirth, Creator	Перерождение, Биохимик
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	Где: Альдебаран, гильдия алхимиков (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	Взнос 50 000 зени и один вид предметов: 7 Berserk Potion, или 100 Mini Furnace, или 7 500 Fire Arrow. Вместо этого подойдут Old Magicbook и Hammer of Blacksmith.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	Испытания: примеры на счёт, приготовление зелий и головоломка в лаборатории.
+Reward: a recipe book.	Награда: книга рецептов.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion и Potion Research: варка зелий.
+Acid Terror and Bomb: throwing bottles.	Acid Terror и Bomb: броски бутылок.
+Aid Potion: heals by throwing a potion.	Aid Potion: лечит броском зелья.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: гомункул. Сначала пройди квест гомункула и выучи Basis of Life.
+Summon Flora: helper plants.	Summon Flora: растения-помощники.
+Protection of equipment from breaking: four skills.	Защита снаряжения от поломки: четыре навыка.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	Меч: Scimitar [2], Haedonggum [1], Tsurugi [1]. Топор: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail или Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FFПерерождение, Биохимик^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: сильнейшая атака бутылками, ломает снаряжение.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: лечит зельями по площади.
+Full Protection: protects all the equipment at once.	Full Protection: защищает всё снаряжение разом.
+Cultivation: grows mushrooms and herbs.	Cultivation: растит грибы и травы.
+^0000FFThe Thief^000000	^0000FFВор^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	Быстрый и увёртливый. Бьёт дважды, крадёт предметы у монстров, прячется. Держится на AGI: чем её больше, тем реже попадают.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	Где: пирамида Морока, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	Что делать: собрать грибы на 25 очков: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	Вход на грибную ферму: по подсказке Guide, координаты 141,125 рядом с пирамидой. Потом отдать грибы Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: иногда два удара кинжалом сразу.
+Improve Dodge: you dodge more.	Improve Dodge: больше уклонения.
+Steal: steals an item from a monster.	Steal: крадёт предмет у монстра.
+Hiding: hide.	Hiding: спрятаться.
+Envenom: a poison hit.	Envenom: ядовитый удар.
+Detoxify: removes poison.	Detoxify: снимает яд.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	Кинжалы: Main Gauche [3] с 1 ур., Stiletto [2] с 12 ур., Gladius [2] и Damascus [1] с 24 ур.
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes или Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	Со второй профессии начинается самое интересное. Нужен 40 джоб-уровень (можно качаться до 50) и ноль свободных очков навыков. Убийца: катары, яды и криты. Разбойник: кража, лук и раздевание врагов.
+The Assassin	Убийца
+The Rogue	Разбойник
+^0000FFThe Assassin^000000	^0000FFУбийца^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	Самый быстрый урон вблизи: катары, два кинжала, яд и невидимость.
+Rebirth, Assassin Cross	Перерождение, Ассасин креста
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	Где: гильдия убийц в пустыне у Морока (вход moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	Испытания: вопросы, охота на указанных монстров и дорога к главе гильдии мимо ловушек.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	Награда: оружие (катар или кинжал) и Necklace of Oblivion, его отдают в конце.
+Katar Mastery: more damage with a katar.	Katar Mastery: больше урона катаром.
+Sonic Blow: eight hits at once.	Sonic Blow: восемь ударов сразу.
+Righthand and Lefthand Mastery: two weapons.	Righthand и Lefthand Mastery: два оружия.
+Cloaking: walking invisible along the walls.	Cloaking: ходьба невидимым вдоль стен.
+Grimtooth: a ranged hit from hiding.	Grimtooth: удар из невидимости на расстоянии.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison и Venom Splasher: яд.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	Катар: Jur [2] с 18 ур., Katar [1] и Jamadhar с 33 ур. Продают в Мороке (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	Два кинжала: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFПерерождение, Ассасин креста^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: дальний удар силой и магией вместе.
+Meteor Assault: hits everyone around.	Meteor Assault: удар по всем вокруг.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: смертельный яд на оружие.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: катар ещё сильнее.
+^0000FFThe Rogue^000000	^0000FFРазбойник^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	Хитрец: ворует, копирует чужие навыки, раздевает врага и стреляет из лука.
+Rebirth, Stalker	Перерождение, Сталкер
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	Где: гильдия разбойников у маяка Фарос (вход cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	Взнос 10 000 зени и четыре вида предметов по 10 штук (например, Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	Испытания: вопросы и поход через поля с монстрами к одному из членов гильдии.
+At job level 50 the reward is better: Gladius [3].	На 50 джоб-уровне награда лучше: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: сильный удар в спину.
+Gank: steals with every hit.	Gank: крадёт при каждом ударе.
+Mug: steals zeny.	Mug: крадёт зени.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: четыре навыка, снимающие оружие, щит, броню и шлем.
+Intimidate: copies a skill of the enemy.	Intimidate: копирует навык врага.
+Stalk: walk hidden.	Stalk: ходить скрытым.
+Haggle: discounts in shops.	Haggle: скидки в магазинах.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	Кинжал: Gladius [2], Damascus [1]. Меч: Haedonggum [1]. Лук: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes или Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFПерерождение, Сталкер^000000
+Divest All: takes everything off at once.	Divest All: снимает всё разом.
+Preserve: keeps the copied skill.	Preserve: сохраняет скопированный навык.
+Counter Instinct: returns magic and hits.	Counter Instinct: возвращает магию и удары.
+Stealth: you stay unseen at the cost of SP.	Stealth: незаметность ценой SP.
+^0000FFThe Mage^000000	^0000FFМаг^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	Огромный урон заклинаниями издалека. Здоровья мало, поэтому держи дистанцию и подбирай стихию под слабость монстра.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	Где: Геффен, гильдия магов, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	Что делать: сварить нужный раствор в Mixing Machine (geffen_in 164,112). Рецепт на полке Bookshelf рядом (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Понадобятся Jellopy, Fluff, Milk и раствор: из Пайона (Dollshoi, pay_arche 122,100) или Морока (Ponka-Hontas, moc_ruins 91,150), он стоит 50 зени.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt и Lightning Bolt: по одной цели, три стихии.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: стена огня держит монстров.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: быстрый удар духом, хорош против нежити.
+Frost Diver: freezes.	Frost Diver: замораживает.
+Stone Curse: turns to stone.	Stone Curse: окаменение.
+Safety Wall: protection from close attacks.	Safety Wall: защита от ближних атак.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: быстрее SP.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	Посохи: Rod [3], Wand [2] и Staff [2] с 12 ур., Arc Wand [1] с 24 ур. Продают в Геффене (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Эдэм: Eden Staff I с 26 ур. (MATK +125, INT +2), II с 40, III с 70 ().
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	Со второй профессии начинается самое интересное. Нужен 40 джоб-уровень (можно качаться до 50) и ноль свободных очков навыков. Волшебник: самая мощная магия по площади. Мудрец: стихии на оружие и борьба с магами.
+The Wizard	Волшебник
+The Sage	Мудрец
+^0000FFThe Wizard^000000	^0000FFВолшебник^000000
+Covers a whole screen with spells. Needed where there are many monsters.	Заливает заклинаниями целый экран. Нужен там, где много монстров.
+Rebirth, High Wizard	Перерождение, Верховный волшебник
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	Где: башня Геффена, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	Предметы: по 10 Red, Blue и Yellow Gemstone, либо по 5 Red Blood, Crystal Blue, Green Live и Wind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	Дальше: вопросы о магии и бой на арене с монстрами разных стихий.
+Reward: 6 Blue Potion.	Награда: Blue Potion, 6 штук.
+Storm Gust: a blizzard, freezes.	Storm Gust: метель, замораживает.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: молнии по площади.
+Meteor Storm: meteors, stun.	Meteor Storm: метеоры, оглушают.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: сильный удар по одной цели.
+Quagmire: a swamp, slows down.	Quagmire: болото, замедляет.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall и Fire Pillar: защита и ловушка.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: земля, бьёт и скрытых.
+^0000FFRebirth, High Wizard^000000	^0000FFПерерождение, Верховный волшебник^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: следующее заклинание сильнее.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: удар духом с проклятием.
+Gravitation: a gravity field.	Gravitation: гравитационное поле.
+Soul Drain: gives SP back for kills.	Soul Drain: возвращает SP за убийства.
+Ganbantein: removes the traps and areas of others.	Ganbantein: убирает чужие ловушки и площадки.
+^0000FFThe Sage^000000	^0000FFМудрец^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	Учёный маг: читает заклинания на ходу, даёт оружию стихию и ломает чужую магию.
+Rebirth, Scholar	Перерождение, Профессор
+Where: Juno, the academy (yuno_in03 154,35).	Где: Юно, академия (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	Взнос 70 000 зени. На 50 джоб-уровне бесплатно, а Old Magicbook и Necklace of Wisdom уменьшают плату.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	Испытания: письменный экзамен, бой и сочинение для профессора: Feather of Birds, Animal Skin, Trunk, Squid Ink и Empty Bottle, по 1.
+Reward: a Book.	Награда: Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: сам читает болты при ударах.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: стихия на оружие союзника.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: площадки стихий.
+Free Cast: you can walk while casting.	Free Cast: можно ходить во время заклинания.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel и Spell Break: снимает усиления, сбивает заклинание.
+Dragonology: stronger against dragons.	Dragonology: сильнее против драконов.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	Книга: Book [3], Bible [2] с 27 ур. Посох: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFПерерождение, Профессор^000000
+Double Casting: a bolt twice.	Double Casting: болт дважды.
+Fiber Lock: wraps the target in a web.	Fiber Lock: опутывает паутиной.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: обмен SP с союзником.
+Mind Breaker: lowers magic defense.	Mind Breaker: снижает магическую защиту.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: туман мешает стрелкам.
+^0000FFSpecial professions^000000	^0000FFОсобые профессии^000000
+The Soul Linker	Соул линкер
+The Ninja	Ниндзя
+The Star Gladiator	Стар гладиатор
+The Super Novice	Супер Новис
+The Gunslinger	Ганслингер
+^0000FFThe Soul Linker^000000	^0000FFСоул линкер^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	Призывает духов-покровителей: каждый дух усиливает одну профессию союзника. Сам воюет магией Esma. Начинает как Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	Сначала стань Тхэквондо-бойцом: Пайон, Phoenix (payon 157,141). Нужен 9 джоб-уровень и ноль свободных очков навыков; получи ещё один базовый уровень и вернись к нему.
+Then job level 40 and no free skill points.	Потом 40 джоб-уровень и ноль свободных очков навыков.
+Where: Morroc, Kid (morocc_in 174,30).	Где: Морок, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	Предметы: 3carat Diamond, Witherless Rose и Immortal Heart, по 1.
+Then talk to the Lost Soul and to Kid once more.	Дальше поговорить с Lost Soul и ещё раз с Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: дух для каждой профессии, открывает ей новые возможности.
+Kaizel: brings back to life after death.	Kaizel: воскрешает того, кого убили.
+Kahai: heals with every hit for SP.	Kahai: лечит при каждом ударе за SP.
+Kaite: reflects magic.	Kaite: отражает магию.
+Estin, Estern and Esma: spirit magic.	Estin, Estern и Esma: магия духов.
+Eska and Esk: make monsters stronger or weaker.	Eska и Esk: усиление и слабость монстров.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	Посох: Staff [2] с 12 ур., Arc Wand [1] с 24 ур.
+While you are a Taekwon, fight without a weapon.	Пока ты Тхэквондо-боец, бейся без оружия.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	Дальше профессии нет, перерождения для неё тоже нет. Качайся до 99 базового уровня и собирай снаряжение.
+^0000FFThe Ninja^000000	^0000FFНиндзя^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	Метает сюрикены, кунаи и зени, прячется в тенях и колдует три стихии. Можно собрать под силу, ловкость рук или магию.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	Где: Альберта, Akagi (alberta 30,65). Он отвезёт к Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	Условия: новичок с 10 джоб-уровнем и нулём свободных очков навыков.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	Предметы: 5 Cyfar и 1 Phracon для Suspicious Guy в Эйнброхе (einbroch 184,194). Вернись с ответом к Cougar Gai.
+Reward: Ashura.	Награда: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken и Throw Kunai: дальние атаки.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: большой сюрикен по площади.
+Throw Zeny: damage for zeny.	Throw Zeny: урон за зени.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: огонь, лёд и ветер по одной цели.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump и Cast-off Ciceda Shell: рывок в тени и уход от удара.
+Final Strike: a hit that costs almost all your health.	Final Strike: удар ценой почти всего здоровья.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	Кинжалы ниндзя: Ashura [3], Murasame [1], Hakujin. Делает Craftsman Kaibara (que_ng 72,34) из материалов.
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	Большой сюрикен: Fuuma Shuriken Daisharin [3] с 42 ур.
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard с 20 ур., Thief Clothes, Shoes, Muffler. Запас сюрикенов и кунаев.
+^0000FFThe Star Gladiator^000000	^0000FFСтар гладиатор^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	Боец Тхэквондо, которому помогают Солнце, Луна и Звёзды. На «своих» картах и по «своим» монстрам бьёт намного сильнее.
+Where: Payon, MooHyun (payon 215,102).	Где: Пайон, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Предметы для человека в Комодо (comodo 172,231): Flame Heart, Mystic Frozen, Rough Wind и Great Nature, по 1.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	Дальше три гладиатора: Солнца, Луны и Звёзд. Последнему нужны 1 Star Crumb и 1 Star Dust.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: запоминает три карты.
+Hatred: remembers three enemies.	Hatred: запоминает трёх врагов.
+Warmth: waves of heat around you, hit and push away.	Warmth: волны тепла вокруг, бьют и отбрасывают.
+Wrath: more damage to the remembered enemies.	Wrath: больше урона по запомненным врагам.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: очень быстрые удары.
+Blessing: more experience on your maps.	Blessing: больше опыта на своих картах.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	Книга: Book [3] с 14 ур., Bible [2], Tablet [1] с 27 ур.
+You can go without a weapon too: the kicks still work.	Без оружия тоже можно, удары ногами остаются.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit или Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFСупер Новис^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Новичок, который остался новичком, но выучил навыки всех первых профессий. Слабый в начале, но самый разносторонний.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	Где: Альдебаран, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	Условия: 45 базовый и 10 джоб-уровень, ноль свободных очков навыков.
+Items: 30 Resin and 30 Sticky Mucus.	Предметы: 30 Resin и 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Тележку берут у Кафры в Альдебаране (aldebaran 54,238) за 1 900 зени, нужен навык Pushcart.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Почти все навыки мечника, мага, лучника, послушника, торговца и вора.
+A good start: Bash, Double Attack, Improve Dodge.	Хорошее начало: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	Поддержка себя: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	Или маг: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	Очков на всё не хватит, выбери один путь.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Оружие только для новичков: Cinquedea [1] и Town Sword [1] с 30 ур. (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	С 40 ур. Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Лайтхальцен, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	До 45 ур. кинжал Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFГанслингер^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	Стрелок с револьверами, винтовкой, дробовиком, пулемётом и гранатомётом. Монеты копит и тратит на сильные приёмы.
+Where: Master Miller (que_ng 152,167).	Где: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	Условия: новичок с 10 джоб-уровнем и выученными базовыми навыками.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Отнести письмо в Пайон, The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	Предметы для него: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, потом 1 Milk.
+Reward: a Six Shooter or a Branch.	Награда: Six Shooter или Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: монета для приёмов.
+Chain Action: two shots at once, revolver.	Chain Action: два выстрела сразу, револьвер.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower и Desperado: очередь по цели и вокруг себя, револьвер.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking и Piercing Shot: точные выстрелы винтовки.
+Full Buster and Spread Attack: shotgun.	Full Buster и Spread Attack: дробовик.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: скорострельность пулемёта.
+Ground Drift: mines from the grenade launcher.	Ground Drift: мины из гранатомёта.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	Винтовка: Branch [3] с 1 ур., Cyclone [1] с 24 ур.
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	Револьвер: Six Shooter, Crimson Bolt [1] с 35 ур.
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	Пулемёт: Rolling Stone [1] с 14 ур., Black Rose [1] с 35 ур.
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Продают в Альберте (alberta_in 176,81) и Излюде (izlude_in 72,102). Пули покупай там же.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; щит с огнестрелом не нужен.
+^0000FFTraveler's guide^000000	^0000FFГайд путешественника^000000
+I will help you get anywhere. Where are we going?	Помогу добраться куда угодно. Куда идём?
+Big cities	Большие города
+Distant lands	Дальние страны
+By airship	Дирижабль
+Islands and special places	Острова и особые места
+The New World	Новый мир
+^0000FFBig cities^000000	^0000FFБольшие города^000000
+Near cities, by Kafra	Ближние города, через Кафру
+The other cities, faster	Остальные города, быстрее
+On foot	Пешком
+^0000FFNear cities, by Kafra^000000	^0000FFБлижние города, через Кафру^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Быстрее всего Кафрой. Она стоит у каждых ворот Пронтеры. Цены из Пронтеры:
+Izlude: 600 zeny.	Излюд: 600 зени.
+Geffen, Payon, Morroc: 1,200 zeny each.	Геффен, Пайон, Морок: по 1 200 зени.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Альберта: 1 800 зени. Дешевле кораблём из Излюда: Edgar (izlude 182,195), 250 зени.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Альдебаран: Излюд, потом Альдебаран, всего 2 400 зени.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Юно: ещё одна пересадка в Альдебаране, всего 3 600 зени.
+Comodo: through Morroc, 3,000 zeny in all.	Комодо: через Морок, всего 3 000 зени.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Умбала: через Морок и Комодо, всего 4 800 зени.
+^0000FFThe other cities, faster^000000	^0000FFОстальные города, быстрее^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Эйнброх, Лайтхальцен, Хьюгел: дирижабль до Юно, там внутренний рейс.
+Einbech: the train from Einbroch, 200 zeny.	Эйнбех: поезд из Эйнброха, 200 зени.
+Rachel: the international airship, then one map on foot.	Рахель: международный дирижабль, потом одна карта пешком.
+Veins: on foot from Rachel.	Вейнс: из Рахели пешком.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Лютие: Mr. Claus в Альдебаране (168,168), бесплатно.
+Niflheim: on foot from Umbala.	Нифльхейм: из Умбалы пешком.
+^0000FFOn foot^000000	^0000FFПешком^000000
+Niflheim, umbala 106,286 > um_dun01 150,198 > um_dun02 125,163 > yggdrasil01 249,262 > nif_fild01 345,323 > nif_fild02 379,235 > niflheim.	Нифльхейм, umbala 106,286 > um_dun01 150,198 > um_dun02 125,163 > yggdrasil01 249,262 > nif_fild01 345,323 > nif_fild02 379,235 > niflheim.
+Einbroch, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 184,26 > einbroch.	Эйнброх, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 184,26 > einbroch.
+Einbech, aldebaran 140,244 > yuno_fild01 26,246 > yuno_fild12 23,338 > yuno_fild11 28,266 > ein_fild07 191,42 > ein_fild10 24,331 > ein_fild09 71,352 > einbech.	Эйнбех, aldebaran 140,244 > yuno_fild01 26,246 > yuno_fild12 23,338 > yuno_fild11 28,266 > ein_fild07 191,42 > ein_fild10 24,331 > ein_fild09 71,352 > einbech.
+Lighthalzen, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 210,18 > lighthalzen.	Лайтхальцен, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 210,18 > lighthalzen.
+Hugel, aldebaran 140,244 > yuno_fild01 286,368 > yuno_fild09 220,374 > hu_fild07 80,371 > hu_fild05 353,126 > hu_fild06 200,372 > hugel.	Хьюгел, aldebaran 140,244 > yuno_fild01 286,368 > yuno_fild09 220,374 > hu_fild07 80,371 > hu_fild05 353,126 > hu_fild06 200,372 > hugel.
+Rachel, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 296,382 > ra_fild06 19,277 > ra_fild05 33,353 > ra_fild04 263,54 > ra_fild08 165,29 > ra_fild12 36,225 > rachel.	Рахель, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 296,382 > ra_fild06 19,277 > ra_fild05 33,353 > ra_fild04 263,54 > ra_fild08 165,29 > ra_fild12 36,225 > rachel.
+Veins, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 296,382 > ra_fild06 19,277 > ra_fild05 33,353 > ra_fild04 23,176 > ra_fild03 23,294 > ra_fild02 168,36 > ra_fild07 215,27 > ra_fild11 232,26 > ve_fild01 185,19 > ve_fild04 115,49 > ve_fild06 154,219 > veins.	Вейнс, yuno 158,15 > yuno_fild04 33,279 > ein_fild02 170,29 > ein_fild05 76,294 > ein_fild04 14,205 > ein_fild03 142,32 > lhz_fild02 29,219 > lhz_fild01 296,382 > ra_fild06 19,277 > ra_fild05 33,353 > ra_fild04 23,176 > ra_fild03 23,294 > ra_fild02 168,36 > ra_fild07 215,27 > ra_fild11 232,26 > ve_fild01 185,19 > ve_fild04 115,49 > ve_fild06 154,219 > veins.
+^0000FFDistant lands^000000	^0000FFДальние страны^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Корабли из Альберты, по 10 000 зени, квесты не нужны:
+Amatsu: Sea Captain (245,93).	Аматсу: Sea Captain (245,93).
+Gonryun: Public Relations (245,69).	Гонрюн: Public Relations (245,69).
+Louyang: Girl (245,45).	Лоян: Girl (245,45).
+Ayothaya: Aibakthing (247,42).	Аюттхая: Aibakthing (247,42).
+Moscovia: Moscovia P.R. Officer (245,66).	Московия: Moscovia P.R. Officer (245,66).
+Brasilis: Crewman (247,115).	Бразилис: Crewman (247,115).
+Dewata: Dewata Sailor (204,165).	Дьюата: Dewata Sailor (204,165).
+Port Malaya: Optamara Crew (237,71).	Порт Малайя: Optamara Crew (237,71).
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Рок Ридж: Karam Pucci (240,103), только с 99 базовым и 70 джоб-уровнем.
+^0000FFBy airship^000000	^0000FFДирижабль^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	Любой рейс стоит 1 200 зени или 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	Международный: Излюд, Юно, Рахель. Посадка в Излюде (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	Внутренний: Юно, Эйнброх, Лайтхальцен, Хьюгел. Рейс выбирают в аэропорту Юно у Airport Staff.
+^0000FFIslands and special places^000000	^0000FFОстрова и особые места^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Бьялан: Sailor в Излюде (201,181), 150 зени.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Малангдо: Dolangmal в Пронтере (114,77) или Odgnalam в Излюде (182,192) и Альберте (200,151), 1 000 зени.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Черепаший остров: сначала спроси дорогу у Grandpa Turtle (alberta_in 23,104), потом Sailor в Альберте (247,122), 10 000 зени.
+Nameless Island: Desert Coast Man (ve_fild07 128,131), 10,000 zeny.	Безымянный остров: Desert Coast Man (ve_fild07 128,131), 10 000 зени.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Храм Одина: Boatman в Хьюгеле (209,109), 800 зени.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Джавай: Honeymoon Helper в Излюде (171,185), только женатым, 100 000 зени.
+^0000FFThe New World^000000	^0000FFНовый мир^000000
+Teleporting cats of mid_camp	Коты-телепортёры из mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage и El Dicastes лежат за Разломом. Короткий путь, с 70 уровня:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer в Пронтере (124,76) отведёт в штаб Эдэма.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): помоги торговцам и заплати 50 000 зени.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) перенесёт дальше.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): выбери To the other world!, и ты в лагере mid_camp.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	Длинный путь: квест Ash Vacuum, начни у Recruiter for the Brave в замке Пронтеры (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFКоты-телепортёры из mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide или Manuk: кот №4 (mid_camp 207,234), 10 000 зени.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: кот №3 (spl_fild02 53,242), 55 000 зени.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: кот №2 (bif_fild02 293,325), 15 000 зени. У ворот заполни бумаги у Immigration Officer (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: кот №5 (man_fild02 135,49), 20 000 зени. Нужны Ring of the Ancient Wise King и приглашение.
+^0000FFAdventurer's guide^000000	^0000FFГайд приключенца^000000
+Looking for a fight and a good loot? Ask me!	Ищешь, где подраться и что получить? Спрашивай!
+Free entry	Свободный вход
+Paid entry	Вход за деньги
+Entry after a quest	Вход после квеста
+Where to get quests	Где брать квесты
+^0000FFFree entry^000000	^0000FFСвободный вход^000000
+Just come. See your coordinates with the /where command.	Просто приходи. Свои координаты смотри командой /where.
+Payon Cave: Payon, Archer Village, pay_arche 36,131	Payon Cave: Пайон, деревня лучников, pay_arche 36,131
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: поля Морока, moc_fild04 219,327 и moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Биалан (Izlude Dungeon): остров, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 или mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: башня Геффена, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, через деревню орков in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, потом glast_01
+Pyramid: moc_ruins 54,161	Пирамида: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	Сфинкс: moc_fild19 98,99
+Sunken Ship: Alberta, alb2trea 88,111	Sunken Ship: Альберта, alb2trea 88,111
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower и Aldebaran Dungeon: aldebaran 139,135
+Toy Factory: Lutie, xmas 143,313	Toy Factory: Лютие, xmas 143,313
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175, а также поля Комодо и Умбалы
+Einbroch Mine: Einbech, einbech 138,252	Einbroch Mine: Эйнбех, einbech 138,252
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, потом пещера jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, 1-й этаж: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: открытый люк в bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFВход за деньги^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5 000 зени; после квеста у Guide в башне 3 000 зени.
+Odin Temple: Boatman (hugel 209,109), 800 zeny.	Odin Temple: Boatman (hugel 209,109), 800 зени.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10 000 зени. Нужен квест, см. «Вход после квеста».
+Bossnia: Bossnia Staff (prontera 132,125), 5,000 zeny.	Bossnia: Bossnia Staff (prontera 132,125), 5 000 зени.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), бесплатно.
+^0000FFEntry after a quest^000000	^0000FFВход после квеста^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): вступи в добровольцы. Начало: Recruiter (prt_in 88,105). Вход: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: квест Turtle Island. Начало: Grandpa Turtle (alberta_in 23,104), потом Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: квест Amatsu и Feudal Lord Permit в сумке. Начало: Gate Soldier (amatsu 164,174). Вход: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet в сумке. Вход: Hidden Cave (gef_fild09 296,59), квест Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: квест Kiel Hyre. Начало: Pub Master (yuno_in01 35,179). Вход: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: надень Grandpa Beard, Geek Glasses и Laboratory Permit (квест куба lhz_cube). Вход: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: квест храма Рахели. Начало: Nemma (ra_temple 116,174). Вход: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, этажи 2-3: 40 Pestle, уровень 60+ (квест Baba Yaga). Начало: Csar Alexsay III (mosk_in 131,92). Вход: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Безымянный остров и монастырь: квест Nameless Island. Начало: на международном дирижабле (airplane_01). Лодка: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Лагерь Thor Volcano: квест Thor Volcano. Начало: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: квест Splendide. Начало: Splendide Guard (spl_in01 32,306). След: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: надень Ring of the Ancient Wise King, квест El Dicastes. Начало: Soldier (mid_campin 111,120). Вход: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes через Manuk: Ring of the Ancient Wise King и приглашение. Начало: Guard Aello (mid_campin 93,114). Вход: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: легенда Dewata (Shining Cendrawasih Feather). Начало: dew_fild01 57,274. Вход: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: квест больницы Malaya. Начало: Nurse (malaya 55,72). Вход: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFГде брать квесты^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Группа Эдэм: доски миссий по уровням, см. «С чего начать?», «Группа Эдэм».
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	Охота: доски Эдэма и NPC в городах. Прогресс виден в окне квестов, Alt+U.
+Treasure Hunter: Juno, Quest Manager (yuno_in01 112,151).	Treasure Hunter: Юно, Quest Manager (yuno_in01 112,151).
+Boards with a description stand at the entrance to most dungeons.	У входа в большинство подземелий стоят доски с описанием.
+^0000FFSpecial quests^000000	^0000FFОсобые квесты^000000
+You will not find these stories on any other server!	Этих историй нет ни на одном другом сервере!
+Services	Услуги
+Coins and tasks	Монеты и задания
+Hats and weapons	Шапки и оружие
+Essences	Сущности
+^0000FFServices^000000	^0000FFУслуги^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Колдунья (Пронтера 139,173): сменит язык игры для всего аккаунта.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Пронтера 190,181): Blessing и Increase AGI 10 уровня, Magnificat, Gloria и Assumptio 5 уровня.
+Pets fight together with their master and give bonuses.	Питомцы сражаются вместе с хозяином и дают ему бонусы.
+^0000FFCoins and tasks^000000	^0000FFМонеты и задания^000000
+Tasks of the Researcher	Задания Исследователя
+Grandpa Panas	Дед Панас
+The Shady Dealer	Подозрительный тип
+^0000FFTasks of the Researcher^000000	^0000FFЗадания Исследователя^000000
+Start: Researcher (geffen_in 161,38).	Начало: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	Нужно: ресурсы, которые назовёт Researcher.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	Награда: 1 Bronze Coin за каждое задание, новое задание раз в час.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Монеты меняет Exchanger (prt_in 232,30): 100 Bronze = 1 Silver, 100 Silver = 1 Gold, и обратно.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	За Bronze Coin торгует Black Market (prt_in 252,20).
+^0000FFGrandpa Panas^000000	^0000FFДед Панас^000000
+Start: Grandpa Panas (prt_in 226,47).	Начало: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	Нужно: 1 Candy, пройденные квесты Lost Child и Rachel Sanctuary.
+Reward: access to the Black Market.	Награда: доступ к Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	Выслушай деда и найди солдата Степана у моста (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Найди могилу Ивана (orcsdun01 74,28) и вернись к Степану.
+Treat little Taras to a candy (rachel 191,57).	Угости маленького Тараса конфетой (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	Поговори с Данилой в монастыре (ra_temin 170,148).
+Return to Grandpa Panas.	Вернись к деду Панасу.
+^0000FFThe Shady Dealer^000000	^0000FFПодозрительный тип^000000
+Start: Shady Dealer (prt_in 239,102).	Начало: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	Нужно: 1 Silver Coin.
+Reward: Jewel Box.	Награда: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFШапки и оружие^000000
+The Peco Master	Мастер Пеко
+The Bloody Branch	Кровавая ветка
+The flying angel wings	Летающие крылья ангела
+The story of capoeira	История капоэйры
+The weeping widow	Плачущая вдова
+^0000FFThe Peco Master^000000	^0000FFМастер Пеко^000000
+Start: Peco Master (aldebaran 177,102).	Начало: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	Нужно: 10 000 Peco Peco Feather, 1 Halo, 1 Gold и показать Grand Peco Card.
+Reward: Pecopeco Hairband.	Награда: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	Перья можно сдавать частями, мастер помнит, сколько уже принято.
+He only looks at the Grand Peco Card, the card stays with you.	Grand Peco Card он только посмотрит, карта останется у тебя.
+The hairband will bear your name.	На повязке будет твоё имя.
+^0000FFThe Bloody Branch^000000	^0000FFКровавая ветка^000000
+Start: Drunk Boy (aldebaran 112,97).	Начало: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	Нужно: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol и 100 зени.
+Reward: Bloody Branch.	Награда: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFЛетающие крылья ангела^000000
+Start: Old Dreamer (prt_in 156,24).	Начало: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	Нужно: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	Награда: Flying Angel, скорость атаки и бега +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	Старый сказочник в Альдебаране (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	Монах в Пайоне (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	Сын кузнеца в Геффене (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Призрак кузнеца в Нифльхейме (163,101): он откажет трижды, настаивай.
+Return to the dreamer with the items.	Вернись к мечтателю с предметами.
+^0000FFThe story of capoeira^000000	^0000FFИстория капоэйры^000000
+Start: Master Rodrigo (umbala 67,144).	Начало: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	Награда: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Выслушай трёх старейшин Умбалы: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Поучись у трёх мастеров Комодо: движение (190,162), музыка (160,280), удары (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Вернись к Родриго и победи захватчика в Комодо (79,344).
+Take the reward from Rodrigo.	Забери награду у Родриго.
+^0000FFThe weeping widow^000000	^0000FFПлачущая вдова^000000
+Start: Weeping Widow (louyang 128,150).	Начало: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	Нужно: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	Награда: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	Архивариус (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	Слепой монах (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	Дух озера даст нить (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Master Ten сошьёт шляпу (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFСущности^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	Выбери сторону в вечной войне: Святой орден, Фамильяры или Ликаны. Сущность даёт силу, но выбор делают один раз. Потеряешь реликвию, сущность останется с тобой.
+The common beginning	Общее начало
+The Holy Order	Святой орден
+The Familiars	Фамильяры
+The Lycans	Ликаны
+^0000FFThe common beginning^000000	^0000FFОбщее начало^000000
+The beginning is the same for all three:	Начало общее для всех трёх:
+The library shelves (prt_in 176,66): find an old manuscript.	Полки библиотеки (prt_in 176,66): найди старый манускрипт.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	Рыцари в замке: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): найди 5 отрывков на полках выше и вернись к нему.
+^0000FFThe Holy Order^000000	^0000FFСвятой орден^000000
+Start: Holy Order Captain (prt_gld 160,77).	Начало: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	Нужно: 1500 Wolf Claw и 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	Награда: Holy Order Relic: DEX +2, VIT +1, урон и опыт +2% по животным, бесформенным, демонам и нежити.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	Охранник (prontera 235,42) пропустит к Recruiter Conrad.
+Sign the contract, listen to the story and bring the trophies.	Подпиши договор, выслушай историю и принеси трофеи.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	Дай клятву пяти старейшинам: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Вернись к Конраду.
+^0000FFThe Familiars^000000	^0000FFФамильяры^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	Начало: через 5 минут снова Eugene, потом Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	Нужно: 6 Cursed Water, Sakkat, Coat и немного зени.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	Награда: Familiar Power: STR +2, LUK +1, урон и опыт +5% по животным и бесформенным.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Нифльхейм по очереди: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	Дворецкий (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	Помоги его родне: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	Вернись к дворецкому, потом к Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFЛиканы^000000
+You need: 500 Meat and 10 Holy Water.	Нужно: 500 Meat и 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	Награда: Lycan Fury: AGI +2, INT +1, урон и опыт +5% по демонам и нежити.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Шерлок (umbala 113,132), потом вожак стаи Люциан (mjolnir_09 140,90).
+Fenrir (pay_fild09 148,299): 500 Meat.	Фенрир (pay_fild09 148,299): 500 Meat.
+Romulus (moc_fild18 58,346): 10 Holy Water.	Ромулус (moc_fild18 58,346): 10 Holy Water.
+Bjorn (ayothaya 102,233).	Бьорн (ayothaya 102,233).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Балто (prt_maze02 158,115): покажи дорогу через prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).
+Ragna (xmas 77,237).	Рагна (xmas 77,237).
+Return to Lucian.	Вернись к Люциану.
+^0000FFQuests with rewards^000000	^0000FFКвесты с наградами^000000
+What would you like to get? Choose the kind, then the page, then the item.	Что хочешь получить? Выбери вид, потом страницу, потом вещь.
+Hats	Шапки
+Masks and glasses	Маски и очки
+Mouth	В рот
+Armor and the rest	Броня и прочее
+^0000FFHats (1/10)^000000	^0000FFШапки (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFШапки (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFШапки (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFШапки (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFШапки (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFШапки (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFШапки (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFШапки (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFШапки (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFШапки (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	Где: Чероки (Cherokee), alberta_in (122,53).
+You need: 20 Evil Horn.	Нужно: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	Где: Хан Гарам (Han Garam), payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	Нужно: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	Где: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	Нужно: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	Где: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	Нужно: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	Где: НекоНеко (NekoNeko), payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	Нужно: Kitty Band, Black Dyestuff, 200 Fluff, 10 000 зени.
+Where: Traveler, morocc (273,79).	Где: Путешественник (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	Нужно: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	Где: Девушка с украшениями для волос (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	Нужно: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	Где: Дедушка (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	Нужно: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	Нужно: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	Где: Представитель Kafra Corp. (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	Нужно: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	Где: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	Нужно: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	Нужно: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	Где: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	Нужно: очки Кафры: 5 000, 7 000 или 10 000.
+This is a lottery, the prize is random: you may get another item.	Это лотерея, приз случайный: может выпасть и другая вещь.
+Where: Vagrant Cain, xmas (240,297).	Где: Бродяга Каин (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	Нужно: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	Нужно: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	Нужно: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	Нужно: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	Нужно: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	Где: Нерис (Neris), yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	Нужно: Queen's Hair Ornament, Emperium, 3 Gold, 20 000 зени.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	Нужно: Coronet, Emperium, 3 Gold, 40 000 зени.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	Нужно: Golden Bell, Emperium, 3 Gold, 20 000 зени.
+Where: Ipore, geffen (67,87).	Где: Ипоре (Ipore), geffen (67,87).
+You need: 300 Mushroom Spore.	Нужно: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	Где: Юноша (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	Нужно: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	Где: Торговец (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	Нужно: Red Bandana, 50 Iron, Cracked Diamond, 3 500 зени.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	Нужно: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	Где: Мистическая дама (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	Нужно: Cursed Ruby, 200 Feather, Headset, 5 000 зени.
+Where: Irina, moscovia (211,93).	Где: Ирина (Irina), moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	Нужно: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	Нужно: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	Где: Сакджул (Sakjul), rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	Нужно: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	Где: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	Нужно: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	Нужно: Romantic Gent, 300 Feather of Birds, 500 зени.
+Where: Black Shadow, mora (114,79).	Где: Чёрная тень (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	Нужно: Empty Test Tube.
+Only at level 99/70.	Только на уровне 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	Поговори с рыбой Fishee, возьми пробу воды в луже, которую она назовёт (bif_fild02), и вернись.
+Where: Arjen, geffen (129,148).	Где: Арьен (Arjen), geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	Нужно: Romantic Flower, 10 Steel, 20 000 зени.
+Where: Brasilis Girl, brasilis (270,145).	Где: Девочка из Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	Нужно: Lotus.
+Where: Old dreamer, prt_in (156,24).	Где: Старый мечтатель (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	Нужно: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	Нужно: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	Где: Путешественник (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	Нужно: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	Где: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	Нужно: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	Где: Эрик (Eric), geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	Нужно: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	Нужно: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	Нужно: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	Где: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	Нужно: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	Где: Женбольт (Zhenbolt), yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	Нужно: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	Где: Меронте (Merunte), comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	Нужно: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10 000 зени.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	Где: Вождь племени Пайко (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	Нужно: 15 Cendrawasih Feather.
+Level 60+.	Уровень 60+.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	Подслушай разговор у хижины (dew_fild01 57,274), поговори с мудрецом Касьяпой (dew_in01 22,48) и с вождём.
+Hand over the feathers and go to Kashyapa.	Отдай перья и сходи к Касьяпе.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	Потом отнеси Satay по очереди: воин (dew_fild01 78,288), управляющий племени (dew_fild01 185,300), страж Кракатау (dewata 235,56), управляющий храма (dewata 78,192).
+Return to the chief after each one.	После каждого возвращайся к вождю.
+Where: Nine Tail, pay_dun03 (48,84).	Где: Девятихвостая (Nine Tail), pay_dun03 (48,84).
+You need: 999 Nine Tails.	Нужно: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	Нужно: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	Где: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	Нужно: Lord Kaho's Horn, 1 000 000 зени.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	Нужно: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	Нужно: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	Нужно: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	Где: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	Нужно: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	Где: Нан Хян (Nan Hyang), payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	Нужно: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	Где: Маргарет Мэри (Margaret Mary), lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	Нужно: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50 000 зени.
+Where: Du Lian, ecl_in04 (226,231).	Где: Ду Лянь (Du Lian), ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	Нужно: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Начни у стражника Эклажа (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	Дальше Yube (eclage 191,200): меняет Dustball на свечи.
+Glaces (283,275): the candles.	Glaces (283,275): свечи.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Спроси о возрасте Shul (265,166), Tato (137,169) и Moreng (266,216).
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	Старик (ecl_in01 60,71), путник (ecl_fild01 97,315), торговец мешками (ecl_in01 70,88), снова Moreng и Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Дом Yube (вход eclage 292,265): Yube, почтальон (ecl_in01 44,53), Оливер (жёлуди), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	Где: Орк-воин (Orc Warrior), in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	Нужно: любое количество Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	Нужно: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	Нужно: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	Где: Мастер Peco (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	Нужно: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	Где: Солёный (Salty), prt_fild10 (318,191).
+You need: Help Me Shorty.	Нужно: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	Где: Учитель (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	Нужно: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	Где: Бабушка (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	Нужно: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	Нужно: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	Нужно: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	Где: Богатая девушка (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	Нужно: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50 000 зени.
+Where: Netpia, prontera (165,232).	Где: Нетпия (Netpia), prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	Нужно: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	Где: Странный парень (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	Нужно: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1 887 зени.
+You need: 120 Trunk, 10,000 zeny.	Нужно: 120 Trunk, 10 000 зени.
+Where: Pretty Lindsay, xmas (183,267).	Где: Красотка Линдси (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	Нужно: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	Нужно: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	Нужно: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	Нужно: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	Где: Уильям (William), moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	Нужно: 50 Trunk, Black Dyestuff, 91 100 зени.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	Нужно: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	Нужно: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	Нужно: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	Где: Пушистик (Fuzzy Fuzz), xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	Нужно: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	Где: Сес (Ses), geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	Нужно: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	Где: Генирхемин (Ghenirhemin), hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	Нужно: по одной карте Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1 000 Darkness Rune, 1 000 Bloody Rune, 10 000 000 зени.
+First listen to the story and agree.	Сначала выслушай историю и согласись.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	Отдай всё и заходи снова и снова: два раза нужно дождаться удачи 1 к 10.
+Where: Mater, einbech (70,222).	Где: Матер (Mater), einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	Нужно: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50 000 зени.
+You need: Nutshell, 500 Wing of Dragonfly.	Нужно: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	Нужно: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	Где: Зелот (Zealotus), gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	Нужно: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFМаски и очки (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFМаски и очки (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	Где: Силач (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	Нужно: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	Где: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	Нужно: Angel Wing, Elven Ears, 20 000 зени.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	Нужно: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1 000 000 зени.
+Where: Alchemist, moc_ruins (118,176).	Где: Алхимик (Alchemist), moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	Нужно: Geek Glasses, 100 Steel, 50 000 зени.
+You need: 100 Alice's Apron.	Нужно: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	Где: ? (безымянный NPC), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	Нужно: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100 000 зени.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	Нужно: Evil Wing, Elven Ears, 20 000 зени.
+Where: Smile Assistance, alberta (113,53).	Где: Помощник Улыбка (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	Нужно: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	Нужно: 20 Iron, Singing Plant, 5 000 зени.
+You need: Opera Masque, 50 Horrendous Hair.	Нужно: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	Где: Кузнец (Blacksmith), geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	Нужно: 50 Steel, 2 000 зени.
+^0000FFMouth^000000	^0000FFВ рот^000000
+Where: Boy, lighthalzen (360,313).	Где: Мальчик (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	Нужно: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	Где: Касис (Kasis), yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	Нужно: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	Где: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	Нужно: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	Это квест фамильяров, все шаги в «Особые квесты», «Сущности».
+Where: Recruiter Conrad, prt_in (116,20).	Где: Вербовщик Конрад (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	Нужно: любое количество Wolf Claw, любое количество Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	Где: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	Нужно: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	Это квест ликанов, все шаги в «Особые квесты», «Сущности».
+Where: Boy, payon_in02 (25,71).	Где: Мальчик (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	Нужно: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFОружие^000000
+Daggers	Кинжалы
+Swords	Мечи
+Spears	Копья
+Axes	Топоры
+Maces and staves	Булавы и посохи
+Bows	Луки
+Knuckles	Кастеты
+Instruments, whips and books	Инструменты, кнуты и книги
+Guns	Огнестрел
+Shurikens and the rest	Сюрикены и прочее
+^0000FFDaggers (1/3)^000000	^0000FFКинжалы (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFКинжалы (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFКинжалы (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	Где: Кугуар Гай (Cougar Gai), que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	Нужно: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Награда за получение профессии Ниндзя, шаги в «С чего начать?», «Выбор профессии».
+Where: Craftsman Kaibara, que_ng (72,34).	Где: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	Нужно: 25 Steel, 5 Worn-out Magic Scroll, 32 000 зени.
+Where: Waltboughst, niflheim (331,72).	Где: Вальтбоугст (Waltboughst), niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Muscovite, Agate, Citrine.
+Level 80+.	Уровень 80+.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	Поговори с NPC, потом с Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	Вернись и впиши точно: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	Отдай предметы и снова сходи к Bill Thayer, он назовёт камни.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	Выиграй в камень-ножницы-бумагу 2 раза из 3 (проигрыш: минус 30 камней).
+You get one of the two: Byeollungum or Combat Knife.	Выпадет одно из двух: Byeollungum или Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	Выпадет одно из двух: Exorciser или Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	Где: Член Гильдии Rogue (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	Нужно: квест на профессию Разбойник.
+Given together with the profession if your job level is 40-49.	Дают вместе с профессией, если джоб-уровень 40-49.
+Given together with the profession if you come at job level 50.	Дают вместе с профессией, если джоб-уровень 50.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	Нужно: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200 000 зени.
+Where: Mysterious Man, pay_fild08 (218,283).	Где: Таинственный мужчина (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	Нужно: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	Где: Юноша (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	Нужно: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	Нужно: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120 000 зени.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	Нужно: 30 Steel, Old Hilt, 20 000 зени.
+Where: a knife on the ground, gon_fild01 (245,257).	Где: нож на земле, gon_fild01 (245,257).
+You need: nothing.	Нужно: ничего.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Поговори с Han Ran Jiao (gonryun 237,226), потом подними нож на этой клетке.
+You can keep the knife or give it back and get potions.	Нож можно оставить себе или вернуть и получить зелья.
+Where: Digotz, lhz_in02 (201,210).	Где: Дигоц (Digotz), lhz_in02 (201,210).
+Level 50+.	Уровень 50+.
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Поговори с Digotz и с Maku (lighthalzen 337,232), ходи между ними, пока не отправят в Юно.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	Там студенты (yuno_in04 107,14 и 96,106) и книга (yuno_in04 168,117) с Friend's Diary.
+Take the diary to Maku and return to Digotz.	Отнеси дневник Maku и вернись к Digotz.
+Where: Hibilaithan, umbala (163,257).	Где: Хибилайтан (Hibilaithan), umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Muscovite.
+Level 70+.	Уровень 70+.
+The NPC thinks of a monster.	NPC загадает монстра.
+If you guess it, you get the weapon.	Угадаешь: получишь оружие.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	Не угадаешь: минус 10 камней, пробуй ещё. Нужен квест языка Умбалы (вождь, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	Где: Подозрительный тип (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	Нужно: 9 400 зени.
+The NPC simply sells it.	NPC просто продаёт эту вещь.
+Where: Thief Trainer, moc_ruins (66,164).	Где: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	Нужно: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Урок для Воров: слушай тренера и выполняй его задания.
+Where: Master Weapon Craftsman, que_ng (23,70).	Где: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	Нужно: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	Нужно: 30 Steel, 10 Aquamarine, 48 000 зени.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFМечи (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFМечи (2/2)^000000
+Where: Tabezthan, um_in (156,77).	Где: Табезтан (Tabezthan), um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	Где: Сэр Грей (Sir Gray), prt_in (87,92).
+You need: Steel.	Нужно: Steel.
+Where: Hein, niflheim (187,280).	Где: Хейн (Hein), niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	Вернись и впиши точно: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	Выпадет одно из двух: Dragon Slayer или Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	Выпадет одно из двух: Edge или Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	Нужно: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	Нужно: много предметов на каждом шаге.
+The long quest of the Doomed Swords.	Длинный квест Проклятых мечей.
+Level 26+, job level 21+.	Уровень 26+, джоб-уровень 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	Шаг 1, Комодо: отдыхающие (comodo 206,310), вождь (cmd_in02 32,140), снова отдыхающие, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), снова Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	Шаг 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, потом Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	Шаг 3, Юно: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, потом 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	Хижина (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	Шаг 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	Старик (payon 248,159): 20 Yellow Potion, потом Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	Шаг 5: юноша: ровно 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	Награда случайная: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	Где: Кузнец (Blacksmith), geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	Нужно: Green Potion, Yggdrasil Seed, до 3 Aloe, до 10 Witched Starsand, до 5 Burning Heart, до 5 Ice Cubic, иногда Witherless Rose; в конце Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Level 51+.	Уровень 51+.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Гонрюн: вождь (gon_in 17,93), хозяйка (152,35), гость с похмелья (165,16, Green Potion), снова вождь.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	Найди следы в gon_dun01, gon_dun02 и gon_dun03, потом тело (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	Вернись к вождю, оттуда к незнакомцу (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Кузнец в Геффене, девочка (geffen_in 106,106), юноша (prontera 275,86), девочка (yuno 208,164), дверь (yuno_in01 104,94) и доктор (yuno_in01 99,101), который сделает Aloevera.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	Отнеси её девочке в Геффен и вернись к кузнецу с материалами.
+Where: Bazo, umbala (117,285).	Где: Базо (Bazo), umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Citrine.
+If you do not, minus 10 stones, try again.	Не угадаешь: минус 10 камней, пробуй ещё.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	Нужно: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	Нужно: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	Где: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	Нужно: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	Где: Шуранк (Shurank), izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Обучение мечников: Bash 10, потом Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	По пути отнесёшь послание рыцарю Dequ'ee (geffen 154,143).
+You get the sword at the end.	Меч дают в конце.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	Где: сундук с сокровищем, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	Нужно: 2 400 зени, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	Квест сокровища Безымянного острова.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	Оборванец (morocc 143,63), банда Z (morocc 102,298), сундук (moc_fild18 108,116), снова банда Z, прячущийся (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	Приходи к сундуку группой от 2 человек и впиши OpenSesame.
+If it does not open, type UnlockTreasure.	Не открылся: впиши UnlockTreasure.
+^0000FFSpears^000000	^0000FFКопья^000000
+Where: Kayron, niflheim (240,193).	Где: Кайрон (Kayron), niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	Вернись и впиши точно: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	Выпадет одно из двух: Longinus's Spear или Brionac.
+Where: Reyghema, niflheim (99,268).	Где: Рейгема (Reyghema), niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	Вернись и впиши точно: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	Выпадет одно из двух: Tjungkuletti или Brocca.
+^0000FFAxes^000000	^0000FFТопоры^000000
+Where: Guarnien, alberta_in (70,51).	Где: Гуарньен (Guarnien), alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Обучение Торговцев: Enlarge Weight Limit 4 и Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	Выпадет одно из двух: Great Axe или Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	Нужно: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Pyroxene.
+Where: Gomer, yuno (179,174).	Где: Гомер (Gomer), yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	Нужно: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Для Кузнеца и Мастера-кузнеца (Whitesmith).
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	Принеси всё и выбери последний пункт. 150 Steel вернут, вместе с топором дадут Pile Bunker.
+^0000FFMaces and staves^000000	^0000FFБулавы и посохи^000000
+Where: Priest Praupin, prt_church (179,15).	Где: Священник Праупин (Priest Praupin), prt_church (179,15).
+You need: Receipt.	Нужно: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Обучение Послушников: возьми чек у сестры Асте (prt_monk 230,106), она даст его в конце уроков.
+Give it to Praupin and choose Clubs.	Отдай Праупину и выбери Clubs.
+You need: 2000 Bloody Coin.	Нужно: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	Нужно: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	Нужно: сначала 10 Gold, 50 Steel, 10 Emperium; потом 30 камней: Turquoise.
+Give it to Praupin and choose Maces.	Отдай Праупину и выбери Maces.
+Where: New Mage Manager, geffen (67,180).	Где: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	Нужно: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Обучение Магов: слушай уроки и принеси 10 Chrysalis.
+You get the staff after the last lesson.	Посох дают после последнего урока.
+^0000FFBows^000000	^0000FFЛуки^000000
+Where: Archer Guildsman, payon_in02 (64,71).	Где: Член гильдии лучников (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	Нужно: любое количество Fine-grained Trunk, любое количество Solid Trunk, любое количество Barren Trunk, любое количество Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	Где: Член Гильдии охотников (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	Нужно: квест на профессию Охотник.
+Where: Raiden Karus, pay_arche (103,165).	Где: Райден Карус (Raiden Karus), pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	Нужно: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Обучение лучников, джоб-уровень 5-39: Owl's Eye 3, потом Vulture's Eye и Double Strafe.
+The materials drop in the Byalan dungeon.	Материалы падают в подземелье Биалан.
+You need: Necklace of Wisdom.	Нужно: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	Нужно: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, потом по 30 камней: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	Выпадет одно из двух: Berserk или Rudra Bow.
+^0000FFKnuckles^000000	^0000FFКастеты^000000
+Where: Master Rodrigo, umbala (67,144).	Где: Мастер Родриго (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	Это «История капоэйры», все шаги в «Особые квесты», «Шапки и оружие».
+Where: Sensei Moohae, monk_in (99,58).	Где: Сенсей Мухэ (Sensei Moohae), monk_in (99,58).
+You need: the Monk profession quest.	Нужно: квест на профессию Монах.
+^0000FFInstruments, whips and books^000000	^0000FFИнструменты, кнуты и книги^000000
+Where: High Bishop, prt_church (16,41).	Где: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	Нужно: квест на профессию Священник.
+Where: History Professor, yuno_in03 (62,176).	Где: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	Нужно: квест на профессию Мудрец.
+Given during the exam by the history professor.	Даёт по ходу экзамена профессор истории.
+Where: Biology Professor, yuno_in03 (32,102).	Где: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	Даёт по ходу экзамена профессор биологии.
+Where: Physics Professor, yuno_in03 (244,31).	Где: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	Даёт по ходу экзамена профессор физики.
+Where: Bijou, job_duncer (95,93).	Где: Бижу (Bijou), job_duncer (95,93).
+You need: the Dancer profession quest.	Нужно: квест на профессию Танцовщица.
+Where: Calla, ein_in01 (31,138).	Где: Калла (Calla), ein_in01 (31,138).
+You need: Flower.	Нужно: Flower.
+^0000FFGuns (1/2)^000000	^0000FFОгнестрел (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFОгнестрел (2/2)^000000
+Where: Lab Director, que_ng (149,178).	Где: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	Нужно: 100 000 зени.
+Where: F. Harrison, lighthalzen (205,284).	Где: Ф. Харрисон (F. Harrison), lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	Нужно: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	Нужно: Butcher в сумке.
+Gunslinger, level 68+.	Ганслингер, уровень 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Покажи Butcher: NPC сломает его и взамен даст Crimson Bolt.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Чтобы вернуть Butcher, отнеси 30 сфер одного вида к Lab Director (que_ng 149,178), потом Харрисону: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal и сам Crimson Bolt.
+Where: Vanessa, que_ng (185,180).	Где: Ванесса (Vanessa), que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	Нужно: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100 000 зени.
+You need: Finger [1], 5 Oridecon.	Нужно: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	Нужно: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50 000 зени.
+Gunslinger, level 55+.	Ганслингер, уровень 55+.
+Ask about the Drifter, bring everything and come once more.	Спроси про Drifter, принеси всё и зайди ещё раз.
+Where: Garrison, que_ng (182,85).	Где: Гарнизон (Garrison), que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	Нужно: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30 000 зени.
+You need: Garrison [1].	Нужно: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	Нужно: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	Где: Ингрид (Ingrid), que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	Нужно: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200 000 зени.
+^0000FFShurikens and the rest^000000	^0000FFСюрикены и прочее^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	Нужно: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	Где: Тецу (Tetsu), que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	Нужно: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90 000 зени.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	Нужно: 30 Steel, 100 Tassel, 2 Oridecon, 40 000 зени.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	Нужно: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40 000 зени.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	Нужно: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78 000 зени.
+Where: Gatti, dew_fild01 (127,240).	Где: Гатти (Gatti), dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Нужно: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Нужно: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	Нужно: Keris [1], 100 000 зени.
+You need: Murasame [2], Garnet.	Нужно: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFБроня и прочее^000000
+Body armor	Броня
+Shields	Щиты
+Garments	Плащи
+Footwear	Обувь
+Accessories	Аксессуары
+^0000FFBody armor^000000	^0000FFБроня^000000
+Where: Master Tailor, mora (105,176).	Где: Мастер-портной (Master Tailor), mora (105,176).
+You need: Mora Coin.	Нужно: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	Где: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	Нужно: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Продолжение обучения Магов: поручение гильдии воров (Eirhan в пирамиде Морока).
+You also get 3,000 zeny.	Ещё дадут 3 000 зени.
+You need: Special Ninja Suit [1], 10 Dark Piece.	Нужно: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	Где: Tutorial Instructor, moc_para01 (34,178).
+You need: 10 Jellopy.	Нужно: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	Нужно: Universal Catalog (200 зени), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Первые уроки в штабе Эдэма, см. «С чего начать?», «Группа Эдэм».
+^0000FFShields^000000	^0000FFЩиты^000000
+Where: Boshuu, que_ng (28,50).	Где: Бошуу (Boshuu), que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	Нужно: Guard [1], Arm Guard, 10 000 зени.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	Нужно: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	Где: Басшу (Basshu), que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	Нужно: Mirror Shield, Arm Guard, 20 000 зени.
+Where: Toshu, que_ng (27,18).	Где: Тошу (Toshu), que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	Нужно: Improved Arm Guard без слота, Buckler [1], 40 000 зени.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Для Ниндзя. Удача 3 из 5, при неудаче материалы пропадут.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	Щит без слота делает его брат Basshu (que_ng 28,45): Arm Guard, Mirror Shield, 20 000 зени.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	Нужно: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFПлащи^000000
+Where: Fallen Angel, mal_in01 (15,16).	Где: Падший ангел (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	Нужно: 1 000 000 зени.
+Where: Inspector Doha, mid_campin (168,170).	Где: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	Нужно: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	Где: Весёлый барсук (Merry Badger), moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	Нужно: любое количество Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	Где: Тёмный Лухир (Dark Luhir), moc_para01 (179,27).
+You need: 930 zeny.	Нужно: 930 зени.
+Where: Strife, prontera (216,70).	Где: Страйф (Strife), prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	Поговори с NPC ещё новичком и скажи, что хочешь стать сильнее.
+Take a profession and return.	Возьми профессию и вернись.
+The first lesson of the Swordman training: learn Bash 10 and return.	Первый урок обучения Мечников: выучи Bash 10 и вернись.
+^0000FFFootwear^000000	^0000FFОбувь^000000
+Where: The Blacksmith, moscovia (178,127).	Где: Кузнец (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	Нужно: 25 Steel.
+Where: Chief, gon_in (17,93).	Где: Вождь (Chief), gon_in (17,93).
+You need: Haedonggum [1].	Нужно: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	Где: Дворецкий Hugin (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	Нужно: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFАксессуары (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFАксессуары (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFАксессуары (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	Где: Министр Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	Нужно: 3 Proof Of Sapha's Honor, по 10 Hard Bloodstain, Frozen Piece Of Skin и Cursed Magical Stone.
+El Dicastes.	Эль Дикастес.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Инспектор Doha (mid_campin 168,170), Shay (dic_in01 245,119), кот BK (dic_fild01 231,174), разлом, снова Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	Собери 3 Proof, отдай их Adventurer Clerk (dic_in01 42,264) и поднимись к министру.
+Do the task of his assistant (dic_in01 294,276) and return.	Выполни задание его помощника (dic_in01 294,276) и вернись.
+Where: Frede, dic_in01 (165,104).	Где: Фреде (Frede), dic_in01 (165,104).
+You need: 30 Small Bradium.	Нужно: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	Эль Дикастес, нужен Ring of the Ancient Wise King.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	Помоги Фреде на улице (dicastes01 117,262), потом навести в подземелье её друзей: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Возьми брадиум у Bouy (dic_in01 349,129), отнеси друзьям и вернись.
+Where: Chief Balrog, morocc (159,113).	Где: Командир Балрог (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	Нужно: 30 Live Coal, потом 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Начни у Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	Отдай материалы командиру и покажи его бумагу стражу (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	На moc_fild21 (178,239) победи отряд зла и возьми в разломе Piece of Morocc Skin.
+Return and choose one reward of three. This one: HP +50 and attack speed.	Вернись и выбери одну награду из трёх. Эта: HP +50 и скорость атаки.
+Return and choose one reward of three. This one: CRI +5.	Вернись и выбери одну награду из трёх. Эта: CRI +5.
+Where: Fisherman, ayothaya (253,99).	Где: Рыбак (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	Нужно: 1 Monster Food и 50 зени за каждую попытку.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Начни у Powerful-Looking Woman (ayothaya 233,105), потом лови рыбу.
+The catch is random.	Улов случайный.
+When you catch an Engagement Ring, the fishing is over.	Поймаешь Engagement Ring: рыбалка окончена.
+Where: Hiel, ecl_in04 (109,215).	Где: Хиэль (Hiel), ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	Нужно: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	Где: скрытое место, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	Нужно: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	Где: Начальник штаба (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	Нужно: помощь жителям Эклажа.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	Поговори с путниками (ecl_in01 32,52) и со стражником (ecl_in01 82,70), потом с начальником штаба и мэром Кардуи (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	Выполни одно из поручений: Roy (ecl_fild01 205,86), Leo (eclage 112,40) или стражник (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	Вернись к мэру, потом к начальнику штаба.
+Where: Cat Gamers Director, mal_in01 (31,210).	Где: Директор Cat Gamers (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	Поговори с директором, со странным котом (malangdo 127,111) и с игроками: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	Согласись стать партнёром для тренировок и вернись через час.
+Where: Aged Stranger, mosk_fild01 (86,104).	Где: Пожилой незнакомец (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	Нужно: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, потом 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	Квест острова-кита.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), господин Ибанов (moscovia 135,49), плавание на его корабле.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	На острове поговори с незнакомцем, сплавай ещё раз, принеси материалы и заходи, пока он не закончит.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	Нужно: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	Где: коробка в кубе, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	Осмотри комнату (lhz_cube): бумаги, картину, ящик, бочку, генератор, стол, кровать, кубок, шкаф и колбу.
+You will find three shapes.	Найдёшь три фигуры.
+At the box type Oval, Cube and Polygon, each into its own hole.	Впиши у коробки Oval, Cube и Polygon, каждую в своё отверстие.
+Where: Adventurer Clerk, dic_in01 (42,264).	Где: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	Нужно: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	Сначала пройди квест экспедиции в лагере (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Страж Aello (mid_campin 93,114) отправит к послам Сафа.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Поговори с Vyhannus, потом с капитаном Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	Дойди до Эль Дикастеса и отметься у служащего.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	Где: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	Нужно: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	Где: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	Нужно: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	Нужно: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	Где: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	Нужно: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	Сначала вступи в экспедицию (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	Лингвист (mid_campin 168,82), маг (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	Камни лежат на полях: красный spl_fild02 (27,218), синий man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	Отнеси их магу, вернись к лингвисту и механику.
+The mage again: you need an Unidentified Mineral.	Снова маг: нужен Unidentified Mineral.
+Give the stone to the mechanic and come in an hour.	Отдай камень механику и зайди через час.
+Return and choose one reward of three. This one: SP +50 and faster casting.	Вернись и выбери одну награду из трёх. Эта: SP +50 и быстрее чтение.
+Where: Bishop, prt_church (100,128).	Где: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	Нужно: жених: Tuxedo, 1 300 000 зени, Diamond Ring; невеста: Wedding Dress, 1 200 000 зени, Diamond Ring.
+A wedding: level 45+.	Свадьба: уровень 45+.
+Both sign up, make a group of two and come to the bishop.	Запишитесь оба, вступите в группу вдвоём и подойдите к епископу.
+^0000FFOur features^000000	^0000FFНаши особенности^000000
+Elemental mark	Элементальная метка
+Onslaught	Натиск
+Auto-trade	Авто-торговля
+Mercenaries	Наёмники
+Refining	Заточка
+Enchanting	Зачарование
+Renting	Аренда
+Web bank and web market	Веб-банк и веб-рынок
+Storages by command	Склады командой
+^0000FFElemental mark^000000	^0000FFЭлементальная метка^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	Ударь монстра «неправильной» стихией, и следующий удар по его слабости будет вдвое сильнее!
+How the mark works	Как это работает
+Rules of the mark	Правила
+^0000FFHow the mark works^000000	^0000FFКак это работает^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	Удар стихией, которая слаба против монстра (меньше 100%), ставит метку «!».
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	Следующий удар снимает метку. Если его стихия сильна против монстра (больше 100%), урон удваивается: 150% станет 300%, 200% станет 400%.
+Your companion can make the hit too.	Ударить может и твой товарищ.
+Example: hit a water monster with fire, then with wind.	Пример: водяного монстра ударь огнём, а потом ветром.
+^0000FFRules of the mark^000000	^0000FFПравила^000000
+The mark lasts until the next hit.	Метка держится до следующего удара.
+A miss does not remove it.	Промах её не снимает.
+Works with magic too.	Работает и с магией.
+Only against monsters, not on players and not in castles.	Только против монстров, не на игроках и не в замках.
+^0000FFOnslaught^000000	^0000FFНатиск^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	Бей одного монстра оружием, и каждый удар будет сильнее прошлого!
+How the onslaught works	Как это работает
+When the streak is reset	Когда серия сбрасывается
+^0000FFHow the onslaught works^000000	^0000FFКак это работает^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	Каждый попавший удар прибавляет 15% к атаке: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	Потолок 200%, его даёт 8-й удар подряд.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	Атакующее умение оружием забирает накопленную силу себе, и серия начинается заново. Поэтому разгонись обычными ударами и добей сильным умением!
+A miss takes away one step.	Промах отнимает один шаг.
+^0000FFWhen the streak is reset^000000	^0000FFКогда серия сбрасывается^000000
+You hit another monster.	Удар по другому монстру.
+You used an attack skill with a weapon.	Атакующее умение оружием.
+You changed the weapon or the arrows.	Смена оружия или стрел.
+You died, teleported or left for another map.	Смерть, телепорт или переход на другую карту.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	Магия серию не тратит. Работает только против монстров и складывается с элементальной меткой.
+^0000FFAuto-trade^000000	^0000FFАвто-торговля^000000
+Your shop trades while you sleep!	Твоя лавка торгует, пока ты спишь!
+How to turn it on	Как включить
+What you should know	Что важно знать
+^0000FFHow to turn it on^000000	^0000FFКак включить^000000
+You need a Merchant, a cart and the Vending skill.	Нужны торговец, тележка и навык Vending.
+Open the shop as usual.	Открой лавку как обычно.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	Напиши в чат @autotrade или @at. Игра закроется, а персонаж останется торговать.
+^0000FFWhat you should know^000000	^0000FFЧто важно знать^000000
+Only this character trades. You can play any other character of the same account at the same time.	Торгует только этот персонаж. Любым другим персонажем того же аккаунта можно играть одновременно.
+The shop stands until everything is sold or until you log in with this character.	Лавка стоит, пока всё не распродано или пока ты не зайдёшь этим же персонажем.
+A server restart does no harm to the shop.	Перезапуск сервера лавке не страшен.
+You get the zeny at once.	Зени от продаж приходят сразу.
+The play time limit is not spent.	Лимит игрового времени не тратится.
+^0000FFMercenaries^000000	^0000FFНаёмники^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	Найми бойца на 30 минут, он будет сражаться рядом с тобой!
+Where to hire	Где нанять
+Ranks and prices	Ранги и цены
+Loyalty	Верность
+^0000FFWhere to hire^000000	^0000FFГде нанять^000000
+Spearmen: Prontera (41,337).	Копейщики: Пронтера (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	Лучники: деревня лучников у Пайона (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	Мечники: Излюд (47,139).
+A merchant with potions for mercenaries stands next to each of them.	Рядом с каждым стоит торговец с зельями для наёмников.
+^0000FFRanks and prices^000000	^0000FFРанги и цены^000000
+Rank 1: from level 15, 7,000 zeny.	1 ранг: с 15 уровня, 7 000 зени.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	2 ранг: с 25, 14 000. 3 ранг: с 35, 21 000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	4 ранг: с 45, 28 000. 5 ранг: с 55, 35 000. 6 ранг: с 65, 42 000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	7 ранг: с 75, 49 000 и верность 50. 8 ранг: с 85, 56 000 и верность 100.
+Rank 9: from 90, 63,000 and loyalty 300.	9 ранг: с 90, 63 000 и верность 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	10 ранг: с 95, без зени, но спишется 400 верности (нужно 500).
+^0000FFLoyalty^000000	^0000FFВерность^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	Растёт, когда наёмник убивает монстров своего уровня и выше: 66 таких убийств дают 1 очко.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	Слабые монстры (на 10 и больше уровней ниже) не считаются, сильные считаются за несколько.
+If the mercenary dies: minus 1 point.	Погиб наёмник: минус 1 очко.
+Each guild has its own score. See it with the @merc command.	У каждой гильдии свой счёт. Смотри командой @merc.
+^0000FFRefining^000000	^0000FFЗаточка^000000
+Weapons and armor can be refined up to +20.	Оружие и броню можно заточить до +20.
+What you need to refine	Что нужно
+The safe limit	Безопасный предел
+HD protection	HD-защита
+^0000FFWhat you need to refine^000000	^0000FFЧто нужно^000000
+Weapon: Oridecon, from +11 Bradium too.	Оружие: Oridecon, с +11 ещё и Bradium.
+Armor: Elunium, from +11 Carnium too.	Броня: Elunium, с +11 ещё и Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	Плата кузнецу: оружие 1 уровня 50 зени, 2 уровня 200, 3 уровня 5 000, 4 уровня 20 000, броня 2 000.
+^0000FFThe safe limit^000000	^0000FFБезопасный предел^000000
+Armor and level 4 weapons: up to +4.	Броня и оружие 4 уровня: до +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	Оружие 3 уровня: до +5, 2 уровня: до +6, 1 уровня: до +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	Дальше шанс падает с 60% до 10% (оружие 1–3 уровня до 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX и LUK повышают шанс. Кузнец всегда показывает его до попытки.
+^0000FFHD protection^000000	^0000FFHD-защита^000000
+A normal refine breaks the item if it fails.	Обычная заточка при неудаче ломает вещь.
+With HD materials the item does not break, it loses 3 levels.	С HD-материалами вещь не ломается, а теряет 3 уровня.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	Оружие: HD Oridecon и HD Bradium. Броня: HD Elunium и HD Carnium.
+^0000FFEnchanting^000000	^0000FFЗачарование^000000
+An enchantment adds random bonuses to an item. The item never breaks!	Зачарование добавляет вещи случайные бонусы. Вещь при этом никогда не ломается!
+How enchanting works	Как это работает
+The Enchanter, prices	Зачарователь, цены
+Examples of bonuses	Примеры бонусов
+The master's apprentice	Ученик мастера
+What cannot be enchanted	Что нельзя зачаровать
+^0000FFHow enchanting works^000000	^0000FFКак это работает^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	У вещи 4 ячейки. Те, что не заняты слотами для карт, скрытые: в них ложится зачарование. Вещь с 1 слотом получит 3 бонуса, с 4 слотами ни одного.
+The cells are filled in order, the far ones give a stronger bonus.	Ячейки заполняются по порядку, дальние дают бонус сильнее.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	Бонус случайный. Не понравился: заменишь его за ту же цену, замена удаётся всегда.
+^0000FFThe Enchanter, prices^000000	^0000FFЗачарователь, цены^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter стоит рядом с кузнецами в Пронтере, Геффене, Мороке, Пайоне, Альберте, Юно, Эйнброхе и Лайтхальцене.
+1st cell: 100,000 zeny, always works.	1-я ячейка: 100 000 зени, всегда удачно.
+2nd: 300,000 zeny, chance 70%.	2-я: 300 000 зени, шанс 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	3-я и 4-я: по 500 000 зени, шанс 40%.
+If it fails, you lose only the zeny.	При неудаче пропадают только зени.
+^0000FFExamples of bonuses^000000	^0000FFПримеры бонусов^000000
+Weapon: strength, attack, damage by race, attack speed.	Оружие: сила, атака, урон по расе, скорость атаки.
+Shield and armor: health, protection from an element or a race.	Щит и броня: здоровье, защита от стихии или расы.
+Shoes: running speed.	Обувь: скорость бега.
+^0000FFThe master's apprentice^000000	^0000FFУченик мастера^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Apprentice Craftsman в Пронтере за 400 000 зени даёт броне случайную характеристику от +1 до +3.
+^0000FFWhat cannot be enchanted^000000	^0000FFЧто нельзя зачаровать^000000
+Forged and named items.	Кованые и именные вещи.
+Rented items.	Арендованные вещи.
+Items that only MVPs drop.	Вещи, которые падают только с MVP.
+^0000FFRenting^000000	^0000FFАренда^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	Нет денег на хорошую вещь? Возьми её в аренду! А свою лишнюю сдай и зарабатывай.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker стоит рядом с Кафрой в Пронтере, Геффене, Пайоне, Мороке, Альдебаране, Эйнброхе, Лайтхальцене и Юно. Список вещей везде общий.
+Rent an item	Взять в аренду
+Let out your item	Сдать свою вещь
+What you cannot do with a rented item	Чего нельзя с арендованной вещью
+^0000FFRent an item^000000	^0000FFВзять в аренду^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	Выбери вещь и число дней. Сразу платишь залог и первый день.
+After that each day is paid by itself, even when you are not in the game.	Дальше день оплачивается сам, даже когда ты не в игре.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	Кончились зени или срок: вещь вернётся владельцу, залог тебе.
+You can extend with the @rentextend command. Up to 10 items at a time.	Продлить можно командой @rentextend. Одновременно до 10 вещей.
+^0000FFLet out your item^000000	^0000FFСдать свою вещь^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	Назначь цену за день, залог (от 5 000 зени) и срок от 1 до 90 дней.
+Refine and cards are kept. You can put up up to 50 items.	Заточка и карты сохраняются. Можно выставить до 50 вещей.
+Take your income from the Broker, he keeps 2%.	Доход забирай у Rental Broker, он берёт 2%.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFЧего нельзя с арендованной вещью^000000
+Put it into the storage or the cart, sell, trade or drop it.	Положить на склад или в тележку, продать, передать, выбросить.
+Put a card into it.	Вставить в неё карту.
+Wear it in a castle during the War of Emperium.	Носить в замке во время войны за замки.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	Сломалась: ремонт 5 000 зени возьмут из залога.
+^0000FFWeb bank and web market^000000	^0000FFВеб-банк и веб-рынок^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	На нашем сайте uaro.kiev.ua всегда доступен веб-банк, ты можешь здесь хранить и проводить зени-трансферы между своими чарами. Также здесь доступен веб-склад
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	На нашем сайте uaro.kiev.ua всегда доступен веб-рынок, можно проводить сделки без игровых лимитов
+^0000FFStorages by command^000000	^0000FFСклады командой^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	Напиши @storage, и твой склад откроется где угодно, даже посреди подземелья. Стоит 40 зени за раз, как у Кафры.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	Удобнее всего повесить команду на клавишу: нажми Alt+M, впиши @storage в любую строку и открывай склад сочетанием Alt и цифры.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage открывает склад гильдии так же, где угодно. Стоит 80 зени за раз.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	Нужно состоять в гильдии и иметь право на её склад. Эту команду тоже можно повесить на Alt+M.
+I will tell you everything about our world, so that you never get lost!	Я расскажу тебе всё о нашем мире, чтобы ты не заблудился!
+Main facts about the server	Главное о сервере
+Where do I start?	С чего начать?
+Traveler's guide	Гайд путешественника
+Adventurer's guide	Гайд приключенца
+Special quests	Особые квесты
+Quests with rewards	Квесты с наградами
+Our features	Наши особенности
+~f::I will tell you everything about our world, so that you never get lost!	Я расскажу тебе всё о нашем мире, чтобы ты не заблудилась!
