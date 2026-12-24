@@ -8,6 +8,9 @@ OnPCLoginEvent:
 	atcommand "/noctrl";
 	charcommand "/nc";
 	callfunc "F_PlatRestore"; // platinum (quest) skills lost by a skill reset come back (npc/custom/platinum_keep.txt)
+	// [S. 2026-12-24] the Fate Master is removed. Characters reborn by that NPC have the old class in lastJob but no
+	// ADVJOB, and the guilds and Valhalla only serve ADVJOB: set it, so they can finish the way
+	if (Upper == 1 && Class < Job_Lord_Knight && ADVJOB == 0 && lastJob != 0) set ADVJOB, lastJob + Job_Novice_High;
 	doevent "LangFirstLogin::OnLangFirst"; // [lang] the first-login language question (npc/custom/plague/sorceress.txt)
 
 	goto L_FixAppearance;
