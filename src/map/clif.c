@@ -929,6 +929,10 @@ void clif_get_weapon_view(struct map_session_data* sd, unsigned short *rhand, un
 /*==========================================
  *
  *------------------------------------------*/
+// [mercmark] A hired mercenary may look like a monster (Disguise, Alice, Baby Desert Wolf): the "karma" byte of its
+// spawn packets, which means something for players only, tells our client's bot that it is somebody's mercenary.
+#define MERC_SPAWN_MARK 100
+
 static int clif_set0078(struct block_list* bl, unsigned char* buf)
 {
 	struct status_change* sc;
@@ -1086,7 +1090,8 @@ static int clif_set0078(struct block_list* bl, unsigned char* buf)
 	WBUFL(buf,34)=guild_id;
 	WBUFW(buf,38)=emblem_id;
 	//40W: Manner
-	//44B: Karma
+	if (bl->type == BL_MER)
+		WBUFB(buf,44)=MERC_SPAWN_MARK; //44B: Karma
 	//45B: Sex
 	WBUFPOS(buf,46,bl->x,bl->y,dir);
 	//49B: ???
@@ -1252,7 +1257,8 @@ static int clif_set007b(struct block_list *bl, struct view_data *vd, struct unit
 	WBUFL(buf,40)=guild_id;
 	WBUFW(buf,44)=emblem_id;
 	//46W: Manner
-	//52B: Karma
+	if (bl->type == BL_MER)
+		WBUFB(buf,52)=MERC_SPAWN_MARK; //52B: Karma
 	//53B: Sex
 	WBUFPOS2(buf,54,bl->x,bl->y,ud->to_x,ud->to_y,8,8);
 	//60B: ???
@@ -1286,7 +1292,8 @@ static int clif_set007b(struct block_list *bl, struct view_data *vd, struct unit
 	WBUFW(buf,42)=emblem_id;
 	//44W: Manner
 	//46W: Opt3
-	//48B: Karma
+	if (bl->type == BL_MER)
+		WBUFB(buf,48)=MERC_SPAWN_MARK; //48B: Karma
 	//49B: Sex
 	WBUFPOS2(buf,50,bl->x,bl->y,ud->to_x,ud->to_y,8,8);
 	WBUFB(buf,56)=5;
@@ -1561,7 +1568,8 @@ int clif_spawn(struct block_list *bl)
 		//28W: Hair color
 		//30W: Cloth color
 		//32W: Head dir
-		//34B: karma
+		if (bl->type == BL_MER)
+			WBUFB(buf,34)=MERC_SPAWN_MARK; //34B: karma
 		//35B: Sex
 		WBUFPOS(buf,36,bl->x,bl->y,unit_getdir(bl));
 		//39B: ???
