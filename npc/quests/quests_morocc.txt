@@ -4594,7 +4594,7 @@ que_job01,79,15,1	script	R	880,{
 		cutin "mocseal_dan01.bmp",0;
 		mes "[R. Moore]";
 		mes "...Very well.";
-		mes "Then I shall next;";
+		mes "Then I shall wait";
 		mes "until you return.";
 		close2;
 	}

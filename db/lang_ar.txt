@@ -17766,7 +17766,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	إن كانت لديك أي أسئلة عن الـ Crusader، فلا تتردد في سؤالي. قد أكون أكبر وأضعف من أن أقاتل، لكنني سأنشر رسالتنا قدر استطاعتي.
 feel free to ask me.	فلا تتردد في سؤالي.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross هي أول تجلٍّ لإيمان الـ Crusader. برسم إشارة الصليب، يستطيع الـ Crusader أن يشنّ هجومًا مقدسًا على أعدائه.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	الوحوش الضعيفة أمام القداسة، وخصوصًا الموتى الأحياء، سيعميها ضوء Holy Cross. وكل ما يمكنها فعله بعد ذلك هو انتظار الحكم المقدس.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	الوحوش الضعيفة أمام القداسة، وخصوصًا الموتى الأحياء، سيعميها ضوء Holy Cross. وكل ما يمكنها فعله بعد ذلك هو انتظار الحكم المقدس.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	بحسب أحدث أبحاثنا، يمكن لـ Holy Cross أن تُلحق ضررًا يزيد 4.5 مرات على الهجوم العادي عند إتقانها.
 The righteous fury of God is given form in this destructive skill.	غضب الإله العادل يتجسد في هذه المهارة المدمّرة.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	يمنحنا الإله قوته لكي نعاقب قوى الشر، ويتجسد غضب المرء في صليب عملاق من القوة.
@@ -21237,7 +21237,7 @@ I've always wanted to make	لطالما أردت أن أصنع
 this hat and try it on, even	هذه القبعة وأجربها، ولو
 if it's just once. But don't	لمرة واحدة فقط. لكن لا
 worry, I'll give it to you~	تقلق، سأعطيك إياها~
-Now please next; a moment...	والآن انتظر لحظة من فضلك...
+Now please wait a moment...	والآن انتظر لحظة من فضلك...
 I've got to fold	عليّ أن أطوي
 the rose like this...	الوردة هكذا...
 Be careful with the dye...	بحذر مع الصبغة...
@@ -21297,7 +21297,7 @@ red hue from these Witherless	الدموي من Witherless
 Roses and adorn these flowers	Rose هذه وتزيين هذه الزهور
 with eternal elegance. May I use these items to make a Mystic Rose?	بأناقة أبدية. هل يمكنني استخدام هذه العناصر لصنع Mystic Rose؟
 Thank you. Please	شكرًا لك. انتظر
-next; a moment while	لحظة من فضلك بينما
+wait a moment while	لحظة من فضلك بينما
 I concentrate in order to	أركّز حتى
 preserve the natural beauty	أحافظ على الجمال الطبيعي
 of these gorgeous flowers...	لهذه الزهور الفاتنة...
@@ -21446,7 +21446,7 @@ Oh, you really	أوه، هل نسيت
 forgot? Oh dear,	حقًا؟ يا إلهي،
 let me try to remember.	دعني أحاول أن أتذكر.
 I didn't forget too, did I?	لم أنسَ أنا أيضًا، أليس كذلك؟
-Oh next;, I remember now...	أوه لحظة، تذكرت الآن...
+Oh wait, I remember now...	أوه لحظة، تذكرت الآن...
 Oh, I remember you.	أوه، أنا أتذكرك.
 You're the adventurer	أنت المغامر
 who likes my Red Bonnets	الذي تعجبه Red Bonnet خاصتي
@@ -53817,7 +53817,7 @@ who wins and loses!	من يفوز ومن يخسر!
 It's my turn to shake	حان دوري لأهز
 the coins. Let's see	العملات. لنرَ كيف
 how you fare this time...	سيكون أداؤك هذه المرة...
-Well, it's ^0000FF+.@input+^000000.	حسنًا، إنه ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	حسنًا، إنه ^0000FF%s^000000.
 Looks like I won.	يبدو أنني فزت.
 Oh... You won...	أوه... لقد فزت أنت...
 Hm? You don't even	همم؟ ليس لديك حتى

@@ -34633,7 +34633,7 @@ Oh, you really	어머, 정말
 forgot? Oh dear,	잊으셨어요? 이런,
 let me try to remember.	제가 기억해 볼게요.
 I didn't forget too, did I?	저도 잊어버린 건 아니겠죠?
-Oh next;, I remember now...	아, 다음은... 이제 기억났어요...
+Oh wait, I remember now...	아, 잠깐만요, 이제 기억났어요...
 Oh, I remember you.	아, 기억나요.
 You're the adventurer	당신은 그 모험가군요
 Whatever.	어쨌든.
@@ -40653,7 +40653,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Crusader에 대해 궁금한 점이 있다면 편하게 물어보게. 싸우기에는 너무 늙고 약해졌지만, 우리의 뜻을 최대한 널리 알리겠네.
 feel free to ask me.	편하게 물어보게.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross는 Crusader의 신앙이 처음으로 나타나는 모습일세. 십자가 표식을 그어 적에게 신성한 공격을 가할 수 있지.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	신성에 약한 몬스터, 특히 Undead는 Holy Cross의 빛에 눈이 멀게 되네. 그들이 할 수 있는 일은 신성한 심판을 기다리는 것뿐이지.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	신성에 약한 몬스터, 특히 Undead는 Holy Cross의 빛에 눈이 멀게 되네. 그들이 할 수 있는 일은 신성한 심판을 기다리는 것뿐이지.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	최근 연구에 따르면 Holy Cross는 숙련되면 일반 공격보다 4.5배 많은 피해를 줄 수 있다네.
 The righteous fury of God is given form in this destructive skill.	신의 의로운 분노가 이 파괴적인 스킬에 형상을 얻은 것일세.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	신께서는 악의 무리를 벌할 수 있도록 우리에게 힘을 주시고, 그 분노는 거대한 힘의 십자가로 구현되지.
@@ -43325,7 +43325,7 @@ Don't give her the items.	그녀에게 아이템을 주지 않는다.
 I've always wanted to make	이 모자를 늘 만들어서
 this hat and try it on, even	한 번이라도 써 보고 싶었어요.
 if it's just once. But don't	걱정 마세요, 아저씨께도 드릴게요~
-Now please next; a moment...	자, 이제 잠시만요...
+Now please wait a moment...	자, 이제 잠시만요...
 I've got to fold	장미를 이렇게
 the rose like this...	접어야 해...
 Be careful with the dye...	염료는 조심해서...
@@ -43367,7 +43367,7 @@ red hue from these Witherless	장식하는 데 필요한 것들을
 Roses and adorn these flowers	가져오셨군요.
 with eternal elegance. May I use these items to make a Mystic Rose?	이 재료들로 Mystic Rose를 만들어도 될까요?
 Thank you. Please	감사합니다. 이제
-next; a moment while	잠시 집중할 테니
+wait a moment while	잠시 집중할 테니
 I concentrate in order to	잠깐만 기다려 주세요.
 preserve the natural beauty	이 아름다운 꽃들의 자연스러운 아름다움을
 of these gorgeous flowers...	보존하려면요...
@@ -70473,7 +70473,7 @@ who wins and loses!	가르겠군!
 It's my turn to shake	이번엔 내가 동전을
 the coins. Let's see	흔들 차례일세. 이번엔
 how you fare this time...	어떻게 하는지 보겠네...
-Well, it's ^0000FF+.@input+^000000.	음, ^0000FF+.@input+^000000이군.
+Well, it's ^0000FF%s^000000.	음, ^0000FF%s^000000이군.
 Looks like I won.	내가 이긴 것 같군.
 Oh... You won...	오... 자네가 이겼군...
 Hm? You don't even	음? 게임을 할
@@ -70864,7 +70864,7 @@ Let me warn you, though,	하지만 경고해 두겠네.
 there's something weird	그 주문과 보물 자체에는
 about the spell, and the	뭔가 이상한
 treasure itself.	점이 있어.
-''^FF0000Seseame]^000000.''	''^FF0000Seseame]^000000.''
+''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 I don't understand why they	왜 그들이 굳이 이 주문을
 went through the hassle of	둘로 나누는 수고를
 splitting this spell in two	했는지 모르겠어. 분명
@@ -70888,7 +70888,6 @@ the spell to open the	나머지 절반이
 treasure. Here, you can	필요할 거야. 자, 받아.
 take it. I have no use	나는 어차피 쓸
 for it, anyway.	데도 없으니까.
-''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 Now would you just get	이제 그만 여기서
 out of here? If you couldn't	나가 주겠어? 눈치챘겠지만
 already tell, I'm hiding from	난 몇몇 사람들을 피해

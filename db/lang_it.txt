@@ -39024,7 +39024,7 @@ Oh, you really	Oh, hai davvero
 forgot? Oh dear,	dimenticato? Oh cielo,
 let me try to remember.	fammi provare a ricordare.
 I didn't forget too, did I?	Non ho dimenticato anche questo, vero?
-Oh next;, I remember now...	Oh, poi; ora ricordo...
+Oh wait, I remember now...	Oh, aspetta, ora ricordo...
 Oh, I remember you.	Oh, mi ricordo di te.
 You're the adventurer	Tu sei l'avventuriero
 Whatever.	Come vuoi.
@@ -47027,7 +47027,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Se hai domande sui Crusader, chiedi pure. Forse sono troppo vecchio e debole per combattere, ma diffonderò il nostro messaggio quanto posso.
 feel free to ask me.	chiedi pure.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross è la prima manifestazione della fede di un Crusader. Facendo il segno della croce, i Crusader possono infliggere un attacco sacro ai nemici.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	I mostri deboli contro il sacro, in particolare i non morti, saranno accecati dalla luce di Holy Cross. Non possono che attendere il giudizio sacro.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	I mostri deboli contro il sacro, in particolare i non morti, saranno accecati dalla luce di Holy Cross. Non possono che attendere il giudizio sacro.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Secondo le nostre ultime ricerche, una volta padroneggiata, Holy Cross può infliggere 4,5 volte più danni di un attacco normale.
 The righteous fury of God is given form in this destructive skill.	L'ira giusta di Dio prende forma in questa abilità distruttiva.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Dio ci concede il suo potere per punire le forze del male, e la sua ira si incarna in un gigantesco crocifisso di potere.
@@ -49998,7 +49998,7 @@ I've always wanted to make	Ho sempre voluto fare
 this hat and try it on, even	questo cappello e provarlo, anche
 if it's just once. But don't	solo una volta. Ma non
 worry, I'll give it to you~	preoccuparti, lo darò a te~
-Now please next; a moment...	Ora, per favore, un attimo...
+Now please wait a moment...	Ora, per favore, un attimo...
 I've got to fold	Devo piegare
 the rose like this...	la rosa così...
 Be careful with the dye...	Attenta con la tintura...
@@ -50055,7 +50055,7 @@ red hue from these Witherless	da queste Witherless
 Roses and adorn these flowers	Roses e adornare questi fiori
 with eternal elegance. May I use these items to make a Mystic Rose?	di eterna eleganza. Posso usare questi oggetti per creare una Mystic Rose?
 Thank you. Please	Grazie. Ti prego,
-next; a moment while	poi; un attimo mentre
+wait a moment while	attendi un attimo mentre
 I concentrate in order to	mi concentro per
 preserve the natural beauty	preservare la bellezza naturale
 of these gorgeous flowers...	di questi splendidi fiori...
@@ -82341,7 +82341,7 @@ who wins and loses!	chi vince e chi perde!
 It's my turn to shake	Tocca a me agitare
 the coins. Let's see	le monete. Vediamo
 how you fare this time...	come te la cavi stavolta...
-Well, it's ^0000FF+.@input+^000000.	Bene, è ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Bene, è ^0000FF%s^000000.
 Looks like I won.	Mi sa che ho vinto io.
 Oh... You won...	Oh... Hai vinto tu...
 Hm? You don't even	Hm? Non hai nemmeno
@@ -82818,7 +82818,7 @@ Let me warn you, though,	Ma ti avverto,
 there's something weird	c'è qualcosa di strano
 about the spell, and the	nell'incantesimo e
 treasure itself.	nel tesoro stesso.
-''^FF0000Seseame]^000000.''	''^FF0000Seseame]^000000.''
+''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 I don't understand why they	Non capisco perché si siano
 went through the hassle of	presi la briga di
 splitting this spell in two	dividere questo incantesimo in due
@@ -82851,7 +82851,6 @@ the spell to open the	dell'incantesimo per aprire il
 treasure. Here, you can	tesoro. Tieni,
 take it. I have no use	prendila. Tanto a me
 for it, anyway.	non serve.
-''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000.''
 Now would you just get	Ora vuoi andartene
 out of here? If you couldn't	via di qui? Se non l'avevi
 already tell, I'm hiding from	già capito, mi sto nascondendo da

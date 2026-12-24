@@ -17658,7 +17658,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Si vous avez des questions sur les Crusader, n'hésitez pas. Je suis peut-être trop vieux et faible pour combattre, mais je répandrai notre message autant que je le pourrai.
 feel free to ask me.	n'hésitez pas à me demander.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross est la première manifestation de la foi d'un Crusader. En traçant le signe de croix, les Crusader peuvent infliger une attaque sacrée à leurs ennemis.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Les monstres faibles face au sacré, en particulier les Undead, seront aveuglés par la lumière du Holy Cross. Il ne leur reste ensuite qu'à attendre le jugement sacré.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Les monstres faibles face au sacré, en particulier les Undead, seront aveuglés par la lumière du Holy Cross. Il ne leur reste ensuite qu'à attendre le jugement sacré.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	D'après nos dernières recherches, Holy Cross peut infliger 4.5 fois plus de dégâts qu'une attaque normale une fois maîtrisé.
 Grand Cross...!	Grand Cross... !
 The righteous fury of God is given form in this destructive skill.	La juste fureur de Dieu prend forme dans cette compétence dévastatrice.
@@ -21080,7 +21080,7 @@ I've always wanted to make	J'ai toujours voulu fabriquer
 this hat and try it on, even	ce chapeau et l'essayer, même
 if it's just once. But don't	si ce n'est qu'une fois. Mais ne
 worry, I'll give it to you~	t'inquiète pas, je te le donnerai~
-Now please next; a moment...	Patiente encore un instant...
+Now please wait a moment...	Patiente encore un instant...
 I've got to fold	Je dois plier
 the rose like this...	la rose comme ça...
 Be careful with the dye...	Attention à la teinture...
@@ -21137,7 +21137,7 @@ red hue from these Witherless	sang de ces Witherless
 Roses and adorn these flowers	Roses et parer ces fleurs
 with eternal elegance. May I use these items to make a Mystic Rose?	d'une élégance éternelle. Puis-je utiliser ces objets pour créer une Mystic Rose ?
 Thank you. Please	Merci. Patiente
-next; a moment while	un instant pendant
+wait a moment while	un instant pendant
 I concentrate in order to	que je me concentre afin de
 preserve the natural beauty	préserver la beauté naturelle
 of these gorgeous flowers...	de ces fleurs splendides...
@@ -21281,7 +21281,7 @@ Oh, you really	Oh, tu as vraiment
 forgot? Oh dear,	oublié ? Oh là là,
 let me try to remember.	laisse-moi essayer de me souvenir.
 I didn't forget too, did I?	Je n'ai pas oublié moi aussi, si ?
-Oh next;, I remember now...	Oh, attends, je me souviens maintenant...
+Oh wait, I remember now...	Oh, attends, je me souviens maintenant...
 Oh, I remember you.	Oh, je me souviens de toi.
 You're the adventurer	Tu es l'aventurier
 who likes my Red Bonnets	qui aime tant mes
@@ -53273,7 +53273,7 @@ who wins and loses!	qui gagne et qui perd !
 It's my turn to shake	C'est à moi de secouer
 the coins. Let's see	les pièces. Voyons
 how you fare this time...	comment tu t'en tires cette fois...
-Well, it's ^0000FF+.@input+^000000.	Eh bien, c'est ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Eh bien, c'est ^0000FF%s^000000.
 Looks like I won.	On dirait que j'ai gagné.
 Oh... You won...	Oh... Tu as gagné...
 Hm? You don't even	Hm ? Tu n'as même pas
@@ -53973,7 +53973,7 @@ about the spell, and the	à propos du sort, et du
 treasure itself.	trésor lui-même.
 ^3355FFYou received a torn	^3355FFVous avez reçu un document
 document that reads	déchiré sur lequel on lit
-''^FF0000Seseame]^000000.''	« ^FF0000Seseame]^000000. »
+''^FF0000Sesame]^000000.''	« ^FF0000Sesame]^000000. »
 ''^FF0000Treasure]^000000.''	« ^FF0000Treasure]^000000. »
 I don't understand why they	Je ne comprends pas pourquoi ils
 went through the hassle of	se sont donné la peine de
@@ -54008,7 +54008,6 @@ the spell to open the	sort pour ouvrir le
 treasure. Here, you can	trésor. Tiens, tu peux
 take it. I have no use	la prendre. Elle ne me sert
 for it, anyway.	à rien, de toute façon.
-''^FF0000Sesame]^000000.''	« ^FF0000Sesame]^000000. »
 Now would you just get	Et maintenant, tu veux bien
 out of here? If you couldn't	filer d'ici ? Si tu ne l'avais
 already tell, I'm hiding from	pas compris, je me cache de

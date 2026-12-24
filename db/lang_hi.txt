@@ -17822,7 +17822,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Crusaders के बारे में कोई सवाल हो तो बेझिझक पूछो। मैं लड़ने के लिए भले बहुत बूढ़ा और कमज़ोर हूँ, पर अपना संदेश जितना हो सके फैलाऊँगा।
 feel free to ask me.	बेझिझक मुझसे पूछो।
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross एक Crusader की आस्था का पहला रूप है। क्रॉस का चिह्न बनाकर Crusaders अपने दुश्मनों पर पवित्र हमला कर सकते हैं।
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	पवित्रता के आगे कमज़ोर राक्षस, ख़ासकर Undead, Holy Cross की रोशनी से अंधे हो जाएँगे। फिर वे बस पवित्र न्याय का इंतज़ार ही कर सकते हैं।
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	पवित्रता के आगे कमज़ोर राक्षस, ख़ासकर Undead, Holy Cross की रोशनी से अंधे हो जाएँगे। फिर वे बस पवित्र न्याय का इंतज़ार ही कर सकते हैं।
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	हमारी ताज़ा रिसर्च के मुताबिक़, पूरी महारत होने पर Holy Cross आम हमले से 4.5 गुना ज़्यादा नुक़सान कर सकता है।
 The righteous fury of God is given form in this destructive skill.	इस विनाशकारी स्किल में भगवान का धर्मी क्रोध साकार होता है।
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	भगवान हमें अपनी शक्ति देता है ताकि हम बुराई की ताक़तों को सज़ा दें, और इंसान का ग़ुस्सा शक्ति के एक विशाल क्रूस में ढल जाता है।
@@ -21270,7 +21270,7 @@ I've always wanted to make	मैं हमेशा से यह टोपी 
 this hat and try it on, even	पहनकर देखना चाहती थी, भले ही
 if it's just once. But don't	बस एक बार। पर फ़िक्र
 worry, I'll give it to you~	मत करो, मैं इसे तुम्हें दे दूँगी~
-Now please next; a moment...	अब ज़रा; एक पल...
+Now please wait a moment...	अब ज़रा एक पल रुको...
 I've got to fold	गुलाब को ऐसे
 the rose like this...	मोड़ना है...
 Be careful with the dye...	रंग के साथ सावधानी...
@@ -21328,7 +21328,7 @@ red hue from these Witherless	लाल रंग उड़ाने और इ�
 Roses and adorn these flowers	अमर शान से सजाने के लिए
 with eternal elegance. May I use these items to make a Mystic Rose?	मुझे चाहिए। क्या इन आइटम से एक Mystic Rose बना दूँ?
 Thank you. Please	शुक्रिया। ज़रा
-next; a moment while	एक पल रुको, जब तक मैं
+wait a moment while	एक पल रुको, जब तक मैं
 I concentrate in order to	इन शानदार फूलों की
 preserve the natural beauty	कुदरती सुंदरता बचाए रखने के लिए
 of these gorgeous flowers...	ध्यान लगाती हूँ...
@@ -21472,7 +21472,7 @@ Oh, you really	अरे, सच में
 forgot? Oh dear,	भूल गए? हाय राम,
 let me try to remember.	याद करने की कोशिश करती हूँ।
 I didn't forget too, did I?	कहीं मैं भी तो नहीं भूल गई?
-Oh next;, I remember now...	अरे; अब याद आया...
+Oh wait, I remember now...	अरे रुको, अब याद आया...
 Oh, I remember you.	अरे, तुम याद हो।
 You're the adventurer	तुम वही साहसी हो
 who likes my Red Bonnets	जिसे मेरी Red Bonnets
@@ -53617,7 +53617,7 @@ who wins and loses!	कि कौन जीता और कौन हारा!
 It's my turn to shake	अब सिक्के हिलाने की
 the coins. Let's see	बारी मेरी। देखें
 how you fare this time...	इस बार कैसा खेलते हो...
-Well, it's ^0000FF+.@input+^000000.	तो यह ^0000FF+.@input+^000000 है।
+Well, it's ^0000FF%s^000000.	तो यह ^0000FF%s^000000 है।
 Looks like I won.	लगता है मैं जीता।
 Oh... You won...	ओह... तुम जीते...
 Hm? You don't even	हम्म? खेलने के लिए
@@ -54320,7 +54320,7 @@ about the spell, and the	कुछ अजीब
 treasure itself.	बात है।
 ^3355FFYou received a torn	^3355FFतुम्हें एक फटा
 document that reads	दस्तावेज़ मिला जिस पर लिखा है
-''^FF0000Seseame]^000000.''	''^FF0000Seseame]^000000।''
+''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000।''
 ''^FF0000Treasure]^000000.''	''^FF0000Treasure]^000000।''
 I don't understand why they	समझ नहीं आता कि उन्होंने
 went through the hassle of	इस मंत्र को दो हिस्सों में
@@ -54355,7 +54355,6 @@ the spell to open the	दूसरा आधा हिस्सा
 treasure. Here, you can	चाहिए। लो, यह ले
 take it. I have no use	सकते हो। वैसे भी मेरे
 for it, anyway.	किसी काम का नहीं।
-''^FF0000Sesame]^000000.''	''^FF0000Sesame]^000000।''
 Now would you just get	अब ज़रा यहाँ से निकलोगे?
 out of here? If you couldn't	अगर अब तक समझ न आया हो,
 already tell, I'm hiding from	तो मैं कुछ लोगों से छिप

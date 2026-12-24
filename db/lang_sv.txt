@@ -17532,7 +17532,7 @@ As we our forefathers have done a thousand years ago, we shall vanquish the hord
 If you have any questions about Crusaders, feel free to ask me. I may be too old and weak for fighting, but I will spread our message as much as I can.	Om du har några frågor om Crusaders, fråga mig gärna. Jag är kanske för gammal och svag för att strida, men jag sprider vårt budskap så gott jag kan.
 feel free to ask me.	fråga mig gärna.
 Holy Cross is the first manifestation of a Crusader's faith. By making the sign of the cross, Crusader's can inflict a holy attack on their enemies.	Holy Cross är det första uttrycket för en Crusaders tro. Genom att göra korstecknet kan en Crusader utföra en helig attack mot sina fiender.
-Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is next; for holy judgment.	Monster som är svaga mot det heliga, särskilt de odöda, blir bländade av ljuset från Holy Cross. Sedan återstår dem bara den heliga domen.
+Monsters that are weak against holiness, particularly the Undead, will be blinded by the light of the Holy Cross. All they can do is wait for holy judgment.	Monster som är svaga mot det heliga, särskilt de odöda, blir bländade av ljuset från Holy Cross. Sedan återstår dem bara den heliga domen.
 Based on our latest research, the Holy Cross can inflict 4.5 times more damage than a normal attack once it is mastered.	Enligt vår senaste forskning kan Holy Cross göra 4.5 gånger mer skada än en vanlig attack när man behärskar den fullt ut.
 The righteous fury of God is given form in this destructive skill.	Guds rättfärdiga vrede tar form i den här förödande färdigheten.
 God grants us his power so that we may punish the forces of evil, and one's rage is embodied in a giant crucifix of power.	Gud skänker oss sin kraft så att vi kan straffa ondskans makter, och vår vrede förkroppsligas i ett jättelikt krucifix av kraft.
@@ -20923,7 +20923,7 @@ I've always wanted to make	Jag har alltid velat göra
 this hat and try it on, even	den här hatten och prova den, även
 if it's just once. But don't	om det bara är en enda gång. Men oroa
 worry, I'll give it to you~	dig inte, jag ger den till dig~
-Now please next; a moment...	Vänta nu ett ögonblick...
+Now please wait a moment...	Vänta nu ett ögonblick...
 I've got to fold	Jag måste vika
 the rose like this...	rosen så här...
 Be careful with the dye...	Försiktigt med färgen...
@@ -20980,7 +20980,7 @@ red hue from these Witherless	röda färgen från dessa Witherless
 Roses and adorn these flowers	Roses och smycka blommorna
 with eternal elegance. May I use these items to make a Mystic Rose?	med evig elegans. Får jag använda de här föremålen till att göra en Mystic Rose?
 Thank you. Please	Tack. Vänta
-next; a moment while	ett ögonblick medan
+wait a moment while	ett ögonblick medan
 I concentrate in order to	jag koncentrerar mig för att
 preserve the natural beauty	bevara den naturliga skönheten
 of these gorgeous flowers...	hos dessa underbara blommor...
@@ -21124,7 +21124,7 @@ Oh, you really	Åh, har du verkligen
 forgot? Oh dear,	glömt? Kära nån,
 let me try to remember.	låt mig försöka minnas.
 I didn't forget too, did I?	Jag har väl inte också glömt?
-Oh next;, I remember now...	Åh, vänta, nu minns jag...
+Oh wait, I remember now...	Åh, vänta, nu minns jag...
 Oh, I remember you.	Åh, jag minns dig.
 You're the adventurer	Du är äventyraren
 who likes my Red Bonnets	som gillar mina Red Bonnets
@@ -52941,7 +52941,7 @@ who wins and loses!	vem som vinner och förlorar!
 It's my turn to shake	Det är min tur att skaka
 the coins. Let's see	mynten. Få se
 how you fare this time...	hur det går för dig den här gången...
-Well, it's ^0000FF+.@input+^000000.	Nå, det är ^0000FF+.@input+^000000.
+Well, it's ^0000FF%s^000000.	Nå, det är ^0000FF%s^000000.
 Looks like I won.	Det ser ut som om jag vann.
 Oh... You won...	Åh... Du vann...
 Hm? You don't even	Hm? Du har inte ens
