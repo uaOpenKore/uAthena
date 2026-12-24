@@ -122829,3 +122829,1469 @@ Please, enter a player name (usage: #feelreset <charname>).	Maglagay ng pangalan
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	Pangalan: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ Listahan ng mga item ni '%s' ------
 ------ Storage items list of '%s' ------	------ Listahan ng mga item sa storage ni '%s' ------
+[Guide of UaRO]	[Gabay ng UaRO]
+^0000FFMain facts about the server^000000	^0000FFMahahalagang bagay tungkol sa server^000000
+What is forbidden?	Ano ang bawal?
+What is allowed?	Ano ang pwede?
+Play time limit	Limitasyon ng oras ng laro
+Chat help	Tulong sa chat
+Go back	Bumalik
+^0000FFWhat is forbidden?^000000	^0000FFAno ang bawal?^000000
+Remember what can get you muted, kicked or even banned.	Tandaan kung ano ang pwedeng magdulot sa iyo ng mute, kick, o kahit ban.
+Insults	Pang-iinsulto
+Segregation and trolling	Pagbubukod at trolling
+Duping and bugs	Duping at mga bug
+^0000FFInsults^000000	^0000FFPang-iinsulto^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	Mahigpit na ipinagbabawal ang pang-iinsulto sa ibang manlalaro! Ayaw din namin ng mga bastos na salita: hindi sa chat, hindi sa mga titulo o pangalan, hindi sa anumang ibang tekstong isinusulat mo.
+^0000FFSegregation and trolling^000000	^0000FFPagbubukod at trolling^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	Bawal ang pagbubukod, diskriminasyon, at trolling sa anumang anyo, paksa, at sitwasyon.
+^0000FFDuping and bugs^000000	^0000FFDuping at mga bug^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	Bawal ang duping at ang pagsasamantala sa mga bug. Kung may malaman kang bug sa server, sabihin sa administrasyon sa isa sa tatlong paraan:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Ang channel na Bugs sa Discord: binabantayan ito ng mga admin at GM naming sina Sergio, VitalyMN, at Plague.
+Our forum: uaro.kiev.ua/forum/	Ang forum namin: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFAno ang pwede?^000000
+If you know what is forbidden on the server, everything else is allowed.	Kung alam mo na ang bawal sa server, pwede ang lahat ng iba pa.
+Bots	Mga bot
+^0000FFBots^000000	^0000FFMga bot^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	Pwede ang mga bot sa server namin. Gamitin ang Bot button mismo sa BornRok o i-download ang uOK210 mula sa GitHub: nasa mga site namin na uaro.kiev.ua at bornrok.com ang mga link.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	Pero may isa kaming malaking pakiusap: siguraduhing maayos ang asal ng mga bot mo sa server, kung hindi ay mapaparusahan sila.
+^0000FFPlay time limit^000000	^0000FFLimitasyon ng oras ng laro^000000
+How it is counted	Paano ito binibilang
+Commands of the time limit	Mga command para sa limitasyon
+^0000FFHow it is counted^000000	^0000FFPaano ito binibilang^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	Bawat karakter ay pwedeng maglaro nang 8 oras bawat araw. Nagsisimula ulit ang bilang sa hatinggabi, oras ng server.
+Every character has its own counter: when one runs out of time, play another one.	May sariling bilang ang bawat karakter: kapag naubos ang oras ng isa, gamitin ang iba.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	Kapag ubos na ang oras, ididiskonekta ng laro ang karakter. Huwag paulit-ulit na mag-log in gamit ito: pagkatapos ng 10 diskoneksyon, isasara ang account nang 1 oras.
+A shop in auto-trade mode does not use up the time.	Hindi kumakain ng oras ang tindahang naka-auto-trade.
+^0000FFCommands of the time limit^000000	^0000FFMga command para sa limitasyon^000000
+@playtime: how much you played today and how much is left.	@playtime: gaano ka na katagal naglaro ngayon at ilan pa ang natitira.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: ibalik ang 60 minuto kapalit ng zeny. I-type ang command nang walang numero para makita ang presyo ng isang minuto.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: agad na binabayaran ng zeny ang bawat minuto at hindi ito binibilang sa limitasyon. Kusang namamatay kapag naubos ang zeny mo.
+@autopay off: turn it off.	@autopay off: patayin ito.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Inilalagay ng autoloot sa bag mo ang nahuhulog ng mga monster. May bayad ang serbisyong ito: habang naka-on, kumukuha ito ng zeny bawat minuto.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: buksan, pulutin ang lahat.
+@autoloot off: turn it off.	@autoloot off: patayin ito.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: pulutin lang ang mga item na may drop chance na 5% o mas mababa, ang mga bihira.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot na walang kasunod: kung naka-on ito at magkano ang isang minuto.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	Kapag naubos ang zeny mo, namamatay ang autoloot. Bantayan ang bigat ng bag mo!
+^0000FFChat help^000000	^0000FFTulong sa chat^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	I-type ang @h3 sa chat para makita ang lahat ng command namin na may paliwanag sa wika mo. Ito ang mga pinakakapaki-pakinabang:
+Monsters and items	Mga monster at item
+My character	Ang karakter ko
+Household	Pang-araw-araw
+^0000FFMonsters and items^000000	^0000FFMga monster at item^000000
+@whereis name: where a monster lives and what it drops.	@whereis pangalan: saan nakatira ang monster at ano ang nahuhulog mula rito.
+@mobinfo name: everything about a monster.	@mobinfo pangalan: lahat tungkol sa isang monster.
+@iteminfo item: everything about an item.	@iteminfo item: lahat tungkol sa isang item.
+@whodrops item: who drops it.	@whodrops item: kanino ito nahuhulog.
+@market item: who sells it and for how much.	@market item: sino ang nagbebenta nito at magkano.
+^0000FFMy character^000000	^0000FFAng karakter ko^000000
+@quests: the quest journal.	@quests: ang talaan ng quest.
+@status: active effects and skill cooldowns.	@status: mga aktibong epekto at cooldown ng mga skill.
+@achievements and @title: achievements and titles.	@achievements at @title: mga tagumpay at titulo.
+@merc: your mercenary.	@merc: ang mersenaryo mo.
+@showexp: show the experience you gain.	@showexp: ipinapakita ang nakukuha mong karanasan.
+@cooking: cooking.	@cooking: pagluluto.
+^0000FFHousehold^000000	^0000FFPang-araw-araw^000000
+@storage and @gstorage: the storages.	@storage at @gstorage: ang mga imbakan.
+@autotrade: your shop works without you.	@autotrade: gumagana ang tindahan mo kahit wala ka.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: tingnan ang mga paksa sa itaas.
+^0000FFWhere do I start?^000000	^0000FFSaan ako magsisimula?^000000
+Novice school	Paaralan ng baguhan
+The Eden Group	Ang grupong Eden
+Choosing a profession	Pagpili ng job
+^0000FFNovice school^000000	^0000FFPaaralan ng baguhan^000000
+The way there	Ang daan papunta roon
+What to do, step by step	Ano ang gagawin, sunod-sunod
+What you will get	Ano ang makukuha mo
+^0000FFThe way there^000000	^0000FFAng daan papunta roon^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	Lumilitaw ang bagong karakter sa panimulang lugar. Hindi mo na kailangang pumunta kahit saan: nasa malapit lang si Shion (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Kausapin si Shion at tumawid sa tulay sa kanan, papunta sa kastilyo.
+Talk to the guard at the castle (144,116), and he will let you into the school.	Kausapin ang bantay sa tabi ng kastilyo (144,116), papapasukin ka niya sa paaralan.
+^0000FFWhat to do, step by step^000000	^0000FFAno ang gagawin, sunod-sunod^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): pagpaparehistro, 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): ang mga window ng laro.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): ang skill na First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): mga item at kagamitan.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): imbakan at teleport.
+Then the training fields (new_zone03): your first monsters.	Pagkatapos, ang mga bukid ng pagsasanay (new_zone03): ang mga una mong monster.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): usapan tungkol sa mga job.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): pagsusulit sa ugali o sarili mong pagpili. Ipapadala ka niya agad sa guild ng magiging job mo.
+^0000FFWhat you will get^000000	^0000FFAno ang makukuha mo^000000
+Novice potions, wings, magnifiers and some zeny.	Mga potion ng baguhan, pakpak, magnifier, at kaunting zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	Damit ng baguhan: kasuotan, talukbong, tsinelas, kalasag.
+A weapon for the profession you choose.	Sandata para sa job na pipiliin mo.
+Free Kafra tickets: storage and teleport.	Libreng ticket ng Kafra: imbakan at teleport.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit at karanasan mula sa mga aralin.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	Ayaw mong mag-aral? Papaalisin ka ni Final Instructor nang walang pagsusulit, pero mas kaunti ang mga regalo.
+^0000FFThe Eden Group^000000	^0000FFAng grupong Eden^000000
+What is there	Ano ang mayroon doon
+Courses, levels 12-59	Mga kurso, level 12-59
+Courses, levels 60-99	Mga kurso, level 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Hanapin ang Eden Teleport Officer. Mayroon nito sa halos bawat lungsod: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	Sa punong-himpilan, lapitan si Secretary Lime Evenor (27,35) at piliin ang Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Makakatanggap ka ng Eden Group Mark. Lagi itong dalhin: kung wala ito, walang kakausap sa iyo. Kailangan mo ng 2000 na bakanteng bigat.
+^0000FFWhat is there^000000	^0000FFAno ang mayroon doon^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): ang mga unang aralin, karanasan, at Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	Mga pisara ng gawaing pangangaso: level 11-25, 26-40, 41-55, 56-70, 71-85, 86-90, at 91-99. Pwede kang kumuha ng ilang gawain nang sabay.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): mga buff.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): mga mersenaryo.
+Aperture (14,32): portals.	Aperture (14,32): mga portal.
+^0000FFCourses, levels 12-59^000000	^0000FFMga kurso, level 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Si Instructor Boya (25,35) ay nagbibigay ng gawain ayon sa level mo:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: ang disyerto malapit sa Morroc. 20-25: ang mga kanal ng Prontera. Gantimpala: sombrero, balabal, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: ang kuweba ng Payon. 33-39: Ant Hell. Gantimpala: Boots II, Uniform II, at sandata I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: ang nayon ng mga orc. 50-59: ang kuweba ng mga orc, lampas 59: ang lungsod sa ilalim ng dagat. Gantimpala: Boots III, Uniform III, at sandata II.
+Administrator Michael (112,96) gives the reward.	Si Administrator Michael (112,96) ang nagbibigay ng gantimpala.
+^0000FFCourses, levels 60-99^000000	^0000FFMga kurso, level 60-99^000000
+Instructor Ur (23,35) teaches you further:	Si Instructor Ur (23,35) ang magtuturo sa iyo pagkatapos:
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Gantimpala mula kay Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, at mula level 70, sandata III. At maraming karanasan.
+^0000FFChoosing a profession^000000	^0000FFPagpili ng job^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	Kumuha ng job bilang Novice na may Basic Skill 9. Sundin ang puso mo: kayang i-reset ni Reset Girl sa Prontera (150,193) ang mga skill at stat.
+Usual professions	Mga karaniwang job
+Special professions	Mga espesyal na job
+^0000FFUsual professions^000000	^0000FFMga karaniwang job^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	Malapitang labanan na may pinakamaraming HP. Nagsusuot ng mabigat na armor, mapagpatawad sa mali, at bagay bilang unang karakter. Kahinaan: kaunting SP at walang pag-atake mula sa malayo.
+Where do I get the quest?	Saan makukuha ang quest?
+Which skills?	Anong mga skill?
+Which equipment?	Anong kagamitan?
+Next profession?	Susunod na job?
+^0000FFWhere do I get the quest?^000000	^0000FFSaan makukuha ang quest?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	Saan: Izlude, guild ng Swordman, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	Mga kondisyon: Novice na may Job Level 10 at Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	Ano ang gagawin: magparehistro at tapusin ang obstacle course na may tatlong bulwagan sa loob ng 10 minuto. Kung mahulog ka sa hukay, umakyat ulit at simulan muli ang bulwagan.
+^0000FFWhich skills?^000000	^0000FFAnong mga skill?^000000
+Bash: a strong hit, your main damage.	Bash: malakas na hampas, ang pangunahing damage mo.
+Magnum Break: a fire hit around you.	Magnum Break: hampas ng apoy sa paligid mo.
+Provoke: makes a monster angry and lowers its defense.	Provoke: ginagalit ang monster at pinapababa ang depensa nito.
+Endure: hits do not stop your steps.	Endure: hindi pinapahinto ng mga hampas ang lakad mo.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: mas mabilis bumalik ang HP.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery at Two-Handed Sword Mastery: mas maraming damage gamit ang espada.
+^0000FFWhich equipment?^000000	^0000FFAnong kagamitan?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	Espadang pang-isang kamay: Blade [3], tapos Scimitar [2] at Ring Pommel Saber [2] mula level 14, Haedonggum [1] at Tsurugi [1] mula level 27.
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	Pandalawang kamay: Katana [3] mula level 4, Bastard Sword [2] mula level 18, Two-Handed Sword [1] mula level 33.
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	Armor: Padded Armor, Chain Mail, Full Plate mula level 40; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: sandata I mula level 26, II mula 40, III mula 70 (gantimpala sa mga kurso ng Eden).
+^0000FFNext profession?^000000	^0000FFSusunod na job?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	Nagsisimula ang pinakamasaya sa ikalawang job. Kailangan mo ng Job Level 40 (pwede kang magsanay hanggang 50) at walang natitirang skill point. Crusader: depensa, kalasag, at banal na kapangyarihan. Knight: bilis, sibat, o espadang pandalawang kamay.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	Muling pagsilang
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	Ang kalasag ng grupo: sinasalo ang mga hampas para sa iba, nagpapagaling, at humahampas gamit ang banal na kapangyarihan. Lalong mahusay laban sa undead at mga demonyo. Nagiging Paladin pagkatapos ng muling pagsilang.
+Rebirth, Paladin	Muling pagsilang, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	Saan: kastilyo ng Prontera, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	Mga item: apat na uri ng tropeo, tig-10; sasabihin ng NPC kung alin (halimbawa, Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	Pagsubok 1: Man in Anguish sa bartolina ng kastilyo (prt_castle 164,32), daanan ang pasilyong puno ng mga monster hanggang dulo.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	Pagsubok 2: 10 tanong mula kay Crusader sa simbahan (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	Pagsubok 3: laban sa undead kay Patron Knight (prt_castle 35,151), kailangan niya ng 1 Holy Water.
+Reward: 6 White Potion, or 12 at job level 50.	Gantimpala: 6 White Potion, o 12 kung Job Level 50.
+Guard: the shield blocks hits.	Guard: hinaharang ng kalasag ang mga hampas.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross at Grand Cross: banal na damage; tumatama sa isang lugar ang ikalawa at binabawasan ang HP mo.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang at Smite: mga pag-atake gamit ang kalasag.
+Shield Reflect: returns damage.	Shield Reflect: ibinabalik ang damage.
+Sacrifice: takes the damage for an ally.	Sacrifice: sinasalo ang damage para sa kakampi.
+Heal, Faith and spear skills.	Heal, Faith, at mga skill ng sibat.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	Sibat na pang-isang kamay: Pike [3]; pandalawang kamay: Partizan [1] mula level 18, Halberd [1] at Lance mula level 33.
+A shield is a must: Shield. Half of your skills need it.	Kailangan talaga ang kalasag: Shield. Kailangan ito ng kalahati ng mga skill mo.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; Peco Peco na sasakyan.
+^0000FFRebirth, Paladin^000000	^0000FFMuling pagsilang, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	Isang beses lang inilarawan kung paano isilang muli, tingnan ang Susunod na job?, Muling pagsilang.
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: pag-atake mula sa malayo, mahusay laban sa mga manlalaro.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: mga hampas na kumakain ng sarili mong HP.
+Battle Chant: random blessings for the group.	Battle Chant: random na mga biyaya para sa grupo.
+Shield Chain: five throws of the shield.	Shield Chain: limang hagis ng kalasag.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	Dalubhasa sa malapitang damage: mabilis na espadang pandalawang kamay o sibat habang nakasakay sa Peco Peco. Mahusay laban sa marami. Nagiging Lord Knight pagkatapos ng muling pagsilang.
+Rebirth, Lord Knight	Muling pagsilang, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	Saan: Prontera, guild ng Knight, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Mga item para kay Sir Andrew: anim na uri ng tropeo, tig-5 (halimbawa, Elder Pixie's Moustache, Orcish Voucher, Moth Dust o Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	Pagkatapos: mga tanong ng mga kabalyero, laban sa mga monster, at pagsubok sa pasensya.
+At job level 50 you do not need the items.	Kung Job Level 50, hindi mo na kailangan ang mga item.
+Reward: 7 Awakening Potion.	Gantimpala: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: mabibilis na hampas gamit ang espadang pandalawang kamay.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: malakas na hampas na nagtutulak sa target at nakakasakit sa mga katabi nito.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: skill ng sibat: mas malaki ang monster, mas maraming tama.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: tumatama sa marami habang nakasakay.
+Counter Attack: a critical hit in return.	Counter Attack: kritikal na ganting-hampas.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding at Cavalier Mastery: pagsakay.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	Espadang pandalawang kamay: Two-Handed Sword [1] mula level 33; nagbebenta si Sir Gray sa guild ng Claymore (74,000 zeny at 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	Sibat: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFMuling pagsilang, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: dagdag na damage na hindi nababawasan ng depensa.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: napakalakas na saksak ng sibat mula sa malayo.
+Concentration: more damage and accuracy, less defense.	Concentration: mas maraming damage at katumpakan, mas kaunting depensa.
+Parrying: blocks with a two-handed sword.	Parrying: humaharang gamit ang espadang pandalawang kamay.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: tatlong beses na HP at mabibilis na hampas, pero hindi ka makakapagpagaling o makakagamit ng mga skill.
+^0000FFRebirth^000000	^0000FFMuling pagsilang^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	Ang muling pagsilang ay bago ngunit mas malakas na buhay: mas maraming stat point sa simula, 25% dagdag na HP at SP, mga bagong skill. Walang ikatlong job dito.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	Mga kondisyon: Base Level 99 at Job Level 50 sa ikalawang job, walang natitirang skill point. Dapat walang laman ang bag at kariton, at nakawala ang falcon at sasakyang hayop: ilagay ang lahat sa imbakan. Mananatili sa iyo ang zeny mo.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	Hakbang 1. Juno, ang aklatan: Metheus Sylphe (yuno_in02 88,164). Donasyong 1,285,000 zeny.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	Hakbang 2. Basahin hanggang dulo ang Book of Ymir sa tabi (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	Hakbang 3. Hanapin ang Heart of Ymir (yuno_in05 49,43), dadalhin ka nito sa Valhalla.
+Further	Magpatuloy
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	Hakbang 4. Kausapin ang Valkyrie (valkyrie 48,86). Magiging High Novice ka sa level 1 at makakakuha ng Knife at Cotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	Hakbang 5. Matutunan ang Basic Skill 9 at bumalik sa guild ng una mong job: magiging High na bersyon ka nito nang walang pagsubok.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	Hakbang 6. Sa Job Level 40, basahin ulit ang Book of Ymir (libre na ngayon) at kausapin ang guro mo sa Valhalla: makukuha mo ang ikalawang job na isinilang muli. Pareho ito sa linya mo bago ang muling pagsilang, hindi ito mababago.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	Manggagamot at katulong: nagpapagaling, nagbibiyaya, nagbubukas ng mga portal. Tinatanggap sa bawat grupo. Mas mabagal lumakas kapag mag-isa; undead ang pinakamadaling kalaban nito.
+Where: the Prontera church, Cleric (prt_church 184,41).	Saan: simbahan ng Prontera, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	Mga kondisyon: Job Level 10 at Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	Ano ang gagawin: bisitahin ang isa sa tatlong ermitanyo (sasabihin ni Cleric kung alin) at bumalik:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: hilagang-silangan ng Prontera (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: malapit sa Morroc (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: ang tulay sa hilagang-kanluran ng Prontera (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: nagpapagaling, pero nakakasakit sa undead.
+Blessing: strength, intelligence and dexterity.	Blessing: lakas, talino, at liksi ng kamay.
+Increase AGI: faster running and hits.	Increase AGI: mas mabilis tumakbo at humampas.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport at Warp Portal: paglalakbay; isinasama rin ng portal ang grupo.
+Pneuma: protection from ranged attacks.	Pneuma: proteksyon laban sa mga pag-atake mula sa malayo.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: nag-aalis ng masasamang epekto, pinoprotektahan ang grupo, pinapahina ang undead.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	Mga pamalo: Mace [3] mula level 2, Smasher [2] at Chain [2] mula level 14, Stunner mula level 27.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	Para sa pagpapagaling: Rod [3], Staff [2] mula level 12, Arc Wand [1] mula level 24.
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare o Saint's Robe, Biretta, Buckler, Shoes. Ibinebenta lahat sa simbahan ng Prontera.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	Nagsisimula ang pinakamasaya sa ikalawang job. Kailangan mo ng Job Level 40 (pwede kang magsanay hanggang 50) at walang natitirang skill point. Priest: pagpapagaling at suporta. Monk: labanan gamit ang mga kamao.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	Ang pinakamahusay na suporta sa grupo: pagpapagaling, proteksyon, pagbuhay. Kaya ring lumaban sa undead.
+Rebirth, High Priest	Muling pagsilang, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	Saan: simbahan ng Prontera, High Bishop (prt_church 16,41).
+Conditions: job level 40.	Mga kondisyon: Job Level 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	Mga pagsubok: peregrinasyon sa tatlong ermitanyo, laban sa undead, mga tukso ng demonyo (huwag kang papayag sa kanila!), at panunumpa kay Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	Kung Job Level 50, hindi kailangan ang peregrinasyon.
+Reward: a Bible or a Book.	Gantimpala: Bible o Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: kalasag na sumasalo ng mga hampas.
+Magnificat: the group gets SP back faster.	Magnificat: mas mabilis bumalik ang SP ng grupo.
+Resurrection: brings back to life.	Resurrection: binubuhay muli.
+Sanctuary: a healing area.	Sanctuary: lugar na nagpapagaling.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: dalawang beses na mas malakas ang susunod na hampas sa target.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead at Magnus Exorcismus: laban sa undead at mga demonyo.
+Staff: Arc Wand [1], then Survivor's Rod.	Tungkod: Arc Wand [1], tapos Survivor's Rod.
+Mace: Morning Star [1], Stunner.	Pamalo: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	Aklat: Bible [2] mula level 27.
+^0000FFRebirth, High Priest^000000	^0000FFMuling pagsilang, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: kalahati lang ng damage ang natatanggap ng target.
+Basilica: a holy area without fighting.	Basilica: banal na lugar na walang labanan.
+Meditatio: more SP and stronger healing.	Meditatio: mas maraming SP at mas malakas na pagpapagaling.
+Mana Recharge: skills cost less.	Mana Recharge: mas mura ang mga skill.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	Labanang walang sandata: mabibilis na combo at isa sa pinakamalakas na iisang hampas sa laro, ang Asura Strike.
+Rebirth, Champion	Muling pagsilang, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	Saan: ang monasteryo sa hilagang-silangan ng Prontera (pasukan prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	Mga item: tatlong uri, random ang listahan (halimbawa, 5 Sticky Mucus, 10 Earthworm Peeling, at 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	Mga pagsubok: kabisaduhin ang mga salita ng guro at ipasa ang isang pagsusulit: pamimitas ng kabute o karera.
+Reward: a Waghnak or a Knuckle Duster.	Gantimpala: Waghnak o Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: mga bola ng espiritu para sa ibang skill.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow, at Thrust: isang combo.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: mas matigas ang depensa ng target, mas malakas ang hampas.
+Asura Strike: all your SP in one hit.	Asura Strike: lahat ng SP mo sa iisang hampas.
+Fury: many critical hits.	Fury: maraming kritikal na tama.
+Snap: an instant dash.	Snap: kasimbilis ng kidlat na pagsugod.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	Mga knuckle: Waghnak [3], Studded Knuckles [2] mula level 12, Finger [1] at Fist mula level 24.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	Ibinebenta sa monasteryo (prt_monk 135,263), sa Einbroch at Umbala.
+For Asura Strike: a staff and items for SP and INT.	Para sa Asura Strike: tungkod at mga item para sa SP at INT.
+^0000FFRebirth, Champion^000000	^0000FFMuling pagsilang, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: hampas na nagtutulak sa target.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist at Chain Crush Combo: mga bagong karugtong ng combo.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: limang bola nang sabay.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	Pumapana mula sa malayo at napapatay ang monster bago ito makalapit. Mabilis lumakas, pero kaunti ang HP at kailangan ng baong palaso.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	Saan: Payon, guild ng Archer, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	Ano ang gagawin: mangolekta ng kahoy mula sa mga Willow at makakuha ng hindi bababa sa 25 puntos sa 40.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 puntos, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	Gantimpala: Bow at mga palaso (mas maraming puntos, mas maraming palaso).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: dalawang palaso nang sabay, ang pangunahing damage mo.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: mga palaso sa isang lugar, itinutulak ang mga target.
+Owl's Eye: more DEX.	Owl's Eye: mas mataas na DEX.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: mas malayo at mas tumpak.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: mas mataas na DEX at AGI pansamantala, inilalantad ang mga nakatago.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	Mga pana: Composite Bow [3] mula level 4, Great Bow [2] at Crossbow [2] mula level 18, Gakkung Bow [1] mula level 33. Ibinebenta sa Payon (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	Pumili ng palaso ayon sa elemento ng monster: apoy, yelo, pilak, at iba pa.
+Tights from level 45, Cap, Boots, Muffler.	Tights mula level 45, Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] mula level 26, II mula 40, III mula 70 (gantimpala sa mga kurso ng Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	Nagsisimula ang pinakamasaya sa ikalawang job. Kailangan mo ng Job Level 40 (pwede kang magsanay hanggang 50) at walang natitirang skill point. Hunter: falcon at mga bitag. Bard (lalaki) o Dancer (babae): musika at tulong sa grupo.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	Pamamana na may falcon at mga bitag. Isa sa pinakamahusay na job para sa mag-isang pangangaso.
+Rebirth, Sniper	Muling pagsilang, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	Saan: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	Mga item: tatlong uri, sasabihin ng NPC kung alin (halimbawa, 3 Bill of Birds, 5 Skel-Bone, at 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Ang pagsubok sa Payon: panain ang mga tamang monster sa pagitan ng mga bitag, pindutin ang switch, at lumabas sa hilaga (alas-12).
+Reward: a Hunter Bow or a Crossbow.	Gantimpala: Hunter Bow o Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: pag-atake ng falcon, minsan ay kusa itong sumusugod.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery at Steel Crow: ang falcon at ang lakas nito. Inuupahan ang falcon sa guild.
+Ankle Snare: holds a monster in place.	Ankle Snare: pinipigil ang monster sa puwesto nito.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap, at Freezing Trap: mga bitag na nakakapinsala.
+Beast Bane: more damage to animals and insects.	Beast Bane: mas maraming damage sa mga hayop at insekto.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	Pana: Gakkung Bow [1], Hunter Bow mula level 33; sa huli, panang may elemento mula level 55 (Burning, Freezing, Earthen, Gale Bow [1], nahuhulog mula sa mga monster).
+^0000FFRebirth, Sniper^000000	^0000FFMuling pagsilang, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: tuwid na tira, madalas kritikal.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: napakalakas na pag-atake ng falcon.
+Falcon Eyes: more of every stat.	Falcon Eyes: mas mataas ang bawat stat.
+Wind Walker: the group runs faster.	Wind Walker: mas mabilis tumakbo ang grupo.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	Musika: pinapalakas ng mga awit at sayaw ang grupo o ginugulo ang mga kalaban. Lalaki lang ang Bard, babae lang ang Dancer; magkasama silang tumutugtog ng mga duet.
+Rebirth, Clown and Gypsy	Muling pagsilang, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123). Magdala ng bulaklak (hindi kahit alin, magbibigay ng palatandaan ang NPC), matuto ng awit, tapos magdala ng 60 troso ng iisang uri. Magiging instrumento mo ang mga ito: Violin, Mandolin, o Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, ang teatro, Aile (job_duncer 43,93). 10,000 zeny at mga item (halimbawa, 20 Sticky Mucus, 3 Jellopy, 5 Red Potion, at Shoes), mga tanong, at aralin sa sayaw kay Bijou. Gantimpala: Whip o Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike at Slinging Arrow: pag-atake gamit ang palaso.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Para sa Bard: Magic Strings (mas mabilis na pag-cast), Song of Lutie (mas maraming HP), Impressive Riff (mas mabilis na pag-atake).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Para sa Dancer: Focus Ballet (katumpakan), Lady Luck (kritikal), Gypsy's Kiss (mas murang mga skill).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	Magkasama: Lullaby, Battle Theme, Classical Pluck, at iba pang duet.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFMuling pagsilang, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: sunod-sunod na tama gamit ang isang palaso.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: random na baraha ng kapalaran.
+Marionette Control: shares stats with an ally.	Marionette Control: ibinabahagi ang mga stat sa kakampi.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: pwede kang gumalaw at kumilos habang may duet.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	Ang tanging job na nagbubukas ng tindahan at may kariton. Mas mura bumili, mas mahal magbenta. Kumikita para sa buong account.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	Saan: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	Mga kondisyon: Job Level 10, Basic Skill 9, at 1,000 zeny (pwedeng bayaran nang dalawang beses na tig-500).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	Ano ang gagawin: kunin ang pakete sa bodega ng guild (alberta_in 28,29), tandaan ang numero nito, dalhin sa tatanggap sa Prontera, Geffen, Morroc, o Byalan, at bumalik na may resibo.
+Mammonite: a very strong hit for zeny.	Mammonite: napakalakas na hampas kapalit ng zeny.
+Vending: your own shop.	Vending: sarili mong tindahan.
+Pushcart: a cart.	Pushcart: isang kariton.
+Discount and Overcharge: buy cheaper, sell for more.	Discount at Overcharge: bumili nang mas mura, magbenta nang mas mahal.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: mas marami kang madadala.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: humahampas sa marami gamit ang kariton.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	Mga palakol: Battle Axe [3] mula level 3, Hammer [2] mula level 16, Buster [1] at Two-Handed Axe [1] mula level 30. Ibinebenta sa Alberta (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	Bagay rin ang mga espada: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	Nagsisimula ang pinakamasaya sa ikalawang job. Kailangan mo ng Job Level 40 (pwede kang magsanay hanggang 50) at walang natitirang skill point. Blacksmith: pagpapanday at matinding labanan. Alchemist: mga potion at homunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	Nagpapanday ng mga sandata, nagpapalakas sa grupo, at napakalakas din humampas.
+Rebirth, Whitesmith	Muling pagsilang, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	Saan: Einbroch, ang guild ng Blacksmith (ein_in01 18,28). Ang daan: airship mula Izlude papuntang Juno, tapos ang lokal na biyahe.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	Mga pagsubok: mga tanong ni Geschupenschte (ein_in01 201,27) at apat na item (halimbawa, 2 Star Dust, Skel-Bone, Zargon, at Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	Pagkatapos, dalhin ang tapos na sandata sa kustomer sa ibang lungsod at bumalik na may resibo.
+Reward: Steel, the amount depends on how you passed the test.	Gantimpala: Steel, nakadepende ang dami sa resulta ng pagsusulit mo.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: mas mabilis na hampas gamit ang palakol o pamalo.
+Power-Thrust: more damage for the whole group.	Power-Thrust: mas maraming damage para sa buong grupo.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: walang epekto ang laki ng monster.
+Maximize Power: always the strongest hit.	Maximize Power: laging ang pinakamalakas na hampas.
+Hammer Fall: stuns around you.	Hammer Fall: nakakatulala sa paligid mo.
+Smith...: forging elemental weapons.	Smith...: pagpapanday ng mga sandatang may elemento.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	Palakol: Two-Handed Axe [1], Buster [1]. Pamalo: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFMuling pagsilang, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: napakalaking damage ng kariton kapalit ng zeny.
+Cart Boost: faster running with a cart.	Cart Boost: mas mabilis tumakbo nang may kariton.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: siya mismo ang nag-i-refine ng mga sandata.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: mas marami pang damage.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	Gumagawa ng mga potion, naghahagis ng asido, at nag-aalaga ng homunculus na lumalaban sa tabi niya.
+Rebirth, Creator	Muling pagsilang, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	Saan: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	Bayad na 50,000 zeny at isang uri ng item: 7 Berserk Potion, o 100 Mini Furnace, o 7,500 Fire Arrow. Pwede ring kapalit ang Old Magicbook at Hammer of Blacksmith.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	Mga pagsubok: pagkukuwenta, paggawa ng potion, at bugtong sa laboratoryo.
+Reward: a recipe book.	Gantimpala: aklat ng mga resipe.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion at Potion Research: paggawa ng mga potion.
+Acid Terror and Bomb: throwing bottles.	Acid Terror at Bomb: paghahagis ng mga bote.
+Aid Potion: heals by throwing a potion.	Aid Potion: nagpapagaling sa pamamagitan ng paghahagis ng potion.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: isang homunculus. Tapusin muna ang homunculus quest at matutunan ang Basis of Life.
+Summon Flora: helper plants.	Summon Flora: mga halamang tumutulong.
+Protection of equipment from breaking: four skills.	Proteksyon ng kagamitan laban sa pagkasira: apat na skill.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	Espada: Scimitar [2], Haedonggum [1], Tsurugi [1]. Palakol: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail o Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FFMuling pagsilang, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: ang pinakamalakas na pag-atake gamit ang bote, sumisira ng kagamitan.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: nagpapagaling sa isang lugar gamit ang mga potion.
+Full Protection: protects all the equipment at once.	Full Protection: pinoprotektahan ang lahat ng kagamitan nang sabay.
+Cultivation: grows mushrooms and herbs.	Cultivation: nagtatanim ng mga kabute at halamang-gamot.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	Mabilis at mahirap tamaan. Dalawang beses humampas, nagnanakaw ng mga item sa mga monster, nagtatago. Nabubuhay sa AGI: mas mataas ito, mas madalang kang tamaan.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	Saan: ang piramide sa Morroc, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	Ano ang gagawin: mamitas ng kabute para sa 25 puntos: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	Ang pasukan sa taniman ng kabute: sasabihin ni Guide, 141,125 malapit sa piramide. Pagkatapos, ibigay ang mga kabute kay Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: minsan dalawang saksak ng punyal nang sabay.
+Improve Dodge: you dodge more.	Improve Dodge: mas madalas kang umiilag.
+Steal: steals an item from a monster.	Steal: nagnanakaw ng item sa monster.
+Hiding: hide.	Hiding: magtago.
+Envenom: a poison hit.	Envenom: hampas na may lason.
+Detoxify: removes poison.	Detoxify: nag-aalis ng lason.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	Mga punyal: Main Gauche [3] mula level 1, Stiletto [2] mula level 12, Gladius [2] at Damascus [1] mula level 24.
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes o Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	Nagsisimula ang pinakamasaya sa ikalawang job. Kailangan mo ng Job Level 40 (pwede kang magsanay hanggang 50) at walang natitirang skill point. Assassin: mga katar, lason, at kritikal. Rogue: pagnanakaw, pana, at paghuhubad sa mga kalaban.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	Ang pinakamabilis na malapitang damage: mga katar, dalawang punyal, lason, at pagiging di-nakikita.
+Rebirth, Assassin Cross	Muling pagsilang, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	Saan: ang guild ng Assassin sa disyerto malapit sa Morroc (pasukan moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	Mga pagsubok: mga tanong, pangangaso ng mga pinangalanang monster, at ang daan sa gitna ng mga bitag papunta sa pinuno ng guild.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	Gantimpala: sandata (katar o punyal) at Necklace of Oblivion, na makukuha mo sa dulo.
+Katar Mastery: more damage with a katar.	Katar Mastery: mas maraming damage gamit ang katar.
+Sonic Blow: eight hits at once.	Sonic Blow: walong hampas nang sabay.
+Righthand and Lefthand Mastery: two weapons.	Righthand at Lefthand Mastery: dalawang sandata.
+Cloaking: walking invisible along the walls.	Cloaking: lumakad nang di-nakikita sa tabi ng mga pader.
+Grimtooth: a ranged hit from hiding.	Grimtooth: pag-atake mula sa malayo habang nakatago.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison at Venom Splasher: lason.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	Katar: Jur [2] mula level 18, Katar [1] at Jamadhar mula level 33. Ibinebenta sa Morroc (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	Dalawang punyal: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFMuling pagsilang, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: hampas mula sa malayo gamit ang lakas at mahika.
+Meteor Assault: hits everyone around.	Meteor Assault: tumatama sa lahat ng nasa paligid.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: nakamamatay na lason sa sandata.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: mas malakas pang katar.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	Puno ng panlilinlang: nagnanakaw, ginagaya ang mga skill ng iba, hinuhubaran ang kalaban, at namamana.
+Rebirth, Stalker	Muling pagsilang, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	Saan: ang guild ng Rogue malapit sa parolang Pharos (pasukan cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	Bayad na 10,000 zeny at apat na uri ng item, tig-10 (halimbawa, Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	Mga pagsubok: mga tanong at paglalakbay sa mga bukid ng monster papunta sa isa sa mga kasapi ng guild.
+At job level 50 the reward is better: Gladius [3].	Kung Job Level 50, mas maganda ang gantimpala: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: malakas na saksak sa likod.
+Gank: steals with every hit.	Gank: nagnanakaw sa bawat tama.
+Mug: steals zeny.	Mug: nagnanakaw ng zeny.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: apat na skill na nag-aalis ng sandata, kalasag, armor, at helmet.
+Intimidate: copies a skill of the enemy.	Intimidate: ginagaya ang isang skill ng kalaban.
+Stalk: walk hidden.	Stalk: lumakad habang nakatago.
+Haggle: discounts in shops.	Haggle: mga diskuwento sa tindahan.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	Punyal: Gladius [2], Damascus [1]. Espada: Haedonggum [1]. Pana: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes o Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFMuling pagsilang, Stalker^000000
+Divest All: takes everything off at once.	Divest All: inaalis ang lahat nang sabay.
+Preserve: keeps the copied skill.	Preserve: pinapanatili ang ginayang skill.
+Counter Instinct: returns magic and hits.	Counter Instinct: ibinabalik ang mahika at mga hampas.
+Stealth: you stay unseen at the cost of SP.	Stealth: nananatili kang di-nakikita kapalit ng SP.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	Napakalaking damage ng mahika mula sa malayo. Kaunti ang HP, kaya lumayo at piliin ang elementong kahinaan ng monster.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	Saan: Geffen, guild ng Mage, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	Ano ang gagawin: gawin ang hinihinging timpla sa Mixing Machine (geffen_in 164,112). Nasa Bookshelf sa tabi ang resipe (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Kailangan mo ng Jellopy, Fluff, Milk, at pantunaw mula sa Payon (Dollshoi, pay_arche 122,100) o Morroc (Ponka-Hontas, moc_ruins 91,150); 50 zeny ang halaga nito.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt, at Lightning Bolt: isang target, tatlong elemento.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: pinipigilan ng pader ng apoy ang mga monster.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: mabilis na hampas ng multo, mahusay laban sa undead.
+Frost Diver: freezes.	Frost Diver: nagpapayelo.
+Stone Curse: turns to stone.	Stone Curse: ginagawang bato.
+Safety Wall: protection from close attacks.	Safety Wall: proteksyon laban sa malapitang pag-atake.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: mas mabilis bumalik ang SP.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	Mga tungkod: Rod [3], Wand [2] at Staff [2] mula level 12, Arc Wand [1] mula level 24. Ibinebenta sa Geffen (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I mula level 26 (MATK +125, INT +2), II mula 40, III mula 70 (gantimpala sa mga kurso ng Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	Nagsisimula ang pinakamasaya sa ikalawang job. Kailangan mo ng Job Level 40 (pwede kang magsanay hanggang 50) at walang natitirang skill point. Wizard: ang pinakamalakas na mahikang pang-lugar. Sage: mga elemento para sa sandata at paglaban sa mga salamangkero.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	Tinatakpan ng mga spell ang buong screen. Hindi mapapalitan kung saan maraming monster.
+Rebirth, High Wizard	Muling pagsilang, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	Saan: ang tore ng Geffen, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	Mga item: tig-10 Red, Blue, at Yellow Gemstone, o tig-5 Red Blood, Crystal Blue, Green Live, at Wind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	Pagkatapos: mga tanong tungkol sa mahika at laban sa arena kontra mga monster ng iba't ibang elemento.
+Reward: 6 Blue Potion.	Gantimpala: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: bagyo ng niyebe, nagpapayelo.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: kidlat sa isang lugar.
+Meteor Storm: meteors, stun.	Meteor Storm: mga bulalakaw, nakakatulala.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: malakas na hampas sa isang target.
+Quagmire: a swamp, slows down.	Quagmire: putikan, nagpapabagal.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall at Fire Pillar: depensa at bitag.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: lupa, tumatama rin sa mga nakatago.
+^0000FFRebirth, High Wizard^000000	^0000FFMuling pagsilang, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: mas malakas ang susunod na spell.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: hampas ng multo na may sumpa.
+Gravitation: a gravity field.	Gravitation: larangan ng grabidad.
+Soul Drain: gives SP back for kills.	Soul Drain: ibinabalik ang SP para sa mga napatay na kalaban.
+Ganbantein: removes the traps and areas of others.	Ganbantein: inaalis ang mga bitag at lugar ng iba.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	Mahika ng iskolar: nagka-cast habang naglalakad, nagbibigay ng elemento sa mga sandata, at sinisira ang mahika ng iba.
+Rebirth, Scholar	Muling pagsilang, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	Saan: Juno, ang akademya (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	Bayad na 70,000 zeny. Libre kung Job Level 50; pinapababa ng Old Magicbook at Necklace of Wisdom ang presyo.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	Mga pagsubok: nakasulat na eksamen, laban, at sanaysay para sa isang propesor: tig-1 Feather of Birds, Animal Skin, Trunk, Squid Ink, at Empty Bottle.
+Reward: a Book.	Gantimpala: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: kusang nagka-cast ng mga bolt habang humahampas ka.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: elemento para sa sandata ng kakampi.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: mga lugar na may elemento.
+Free Cast: you can walk while casting.	Free Cast: pwede kang maglakad habang nagka-cast.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel at Spell Break: nag-aalis ng mga buff, pinuputol ang spell.
+Dragonology: stronger against dragons.	Dragonology: mas malakas laban sa mga dragon.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	Aklat: Book [3], Bible [2] mula level 27. Tungkod: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFMuling pagsilang, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: dalawang beses na bolt.
+Fiber Lock: wraps the target in a web.	Fiber Lock: binabalot sa sapot ang target.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: nakikipagpalit ng SP sa kakampi.
+Mind Breaker: lowers magic defense.	Mind Breaker: pinapababa ang depensa laban sa mahika.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: hamog na gumugulo sa mga tumitira.
+^0000FFSpecial professions^000000	^0000FFMga espesyal na job^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	Tumatawag ng mga espiritung tagapagtanggol: pinapalakas ng bawat espiritu ang isa sa mga job ng kakampi. Lumalaban gamit ang mahikang Esma. Nagsisimula bilang Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	Maging Taekwon Kid muna: Payon, Phoenix (payon 157,141). Kailangan mo ng Job Level 9 at walang natitirang skill point; tumaas pa ng isang Base Level at bumalik sa kanya.
+Then job level 40 and no free skill points.	Pagkatapos, Job Level 40 at walang natitirang skill point.
+Where: Morroc, Kid (morocc_in 174,30).	Saan: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	Mga item: tig-1 3carat Diamond, Witherless Rose, at Immortal Heart.
+Then talk to the Lost Soul and to Kid once more.	Pagkatapos, kausapin si Lost Soul at muli si Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: isang espiritu para sa bawat job, nagbubukas ng mga bagong kakayahan nito.
+Kaizel: brings back to life after death.	Kaizel: binubuhay muli pagkatapos mamatay.
+Kahai: heals with every hit for SP.	Kahai: nagpapagaling sa bawat hampas kapalit ng SP.
+Kaite: reflects magic.	Kaite: ibinabalik ang mahika.
+Estin, Estern and Esma: spirit magic.	Estin, Estern, at Esma: mahika ng espiritu.
+Eska and Esk: make monsters stronger or weaker.	Eska at Esk: pinapalakas o pinapahina ang mga monster.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	Tungkod: Staff [2] mula level 12, Arc Wand [1] mula level 24.
+While you are a Taekwon, fight without a weapon.	Habang Taekwon ka pa, lumaban nang walang sandata.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	Walang susunod na job at walang muling pagsilang ang job na ito. Magsanay hanggang Base Level 99 at mangolekta ng kagamitan.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	Naghahagis ng shuriken, kunai, at zeny, nagtatago sa mga anino, at nagka-cast ng tatlong elemento. Pwedeng tumutok sa lakas, liksi, o mahika.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	Saan: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	Mga kondisyon: Novice na may Job Level 10 at walang natitirang skill point.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	Mga item: 5 Cyfar at 1 Phracon para kay Suspicious Guy sa Einbroch (einbroch 184,194). Bumalik kay Cougar Gai dala ang sagot niya.
+Reward: Ashura.	Gantimpala: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken at Throw Kunai: mga pag-atake mula sa malayo.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: malaking shuriken sa isang lugar.
+Throw Zeny: damage for zeny.	Throw Zeny: damage kapalit ng zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: apoy, yelo, at hangin sa isang target.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump at Cast-off Ciceda Shell: lundag sa anino at pag-ilag.
+Final Strike: a hit that costs almost all your health.	Final Strike: hampas na kumakain ng halos lahat ng HP mo.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	Mga punyal ng ninja: Ashura [3], Murasame [1], Hakujin. Ginagawa ni Craftsman Kaibara ang mga ito mula sa mga materyales (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	Malaking shuriken: Fuuma Shuriken Daisharin [3] mula level 42.
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard mula level 20, Thief Clothes, Shoes, Muffler. Baong mga shuriken at kunai.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	Labanang Taekwon sa tulong ng araw, buwan, at mga bituin. Mas malakas humampas sa mga piniling mapa at laban sa mga piniling monster.
+Where: Payon, MooHyun (payon 215,102).	Saan: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Mga item para sa lalaki sa Comodo (comodo 172,231): tig-1 Flame Heart, Mystic Frozen, Rough Wind, at Great Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	Pagkatapos, ang tatlong gladyador: ng araw, ng buwan, at ng mga bituin. Kailangan ng huli ng 1 Star Crumb at 1 Star Dust.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: natatandaan ang tatlong mapa.
+Hatred: remembers three enemies.	Hatred: natatandaan ang tatlong kalaban.
+Warmth: waves of heat around you, hit and push away.	Warmth: mga alon ng init sa paligid mo, tumatama at nagtutulak.
+Wrath: more damage to the remembered enemies.	Wrath: mas maraming damage sa mga natatandaang kalaban.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: napakabibilis na hampas.
+Blessing: more experience on your maps.	Blessing: mas maraming karanasan sa mga mapa mo.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	Aklat: Book [3] mula level 14, Bible [2], Tablet [1] mula level 27.
+You can go without a weapon too: the kicks still work.	Pwede rin nang walang sandata: gumagana pa rin ang mga sipa.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit o Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Isang Novice na nanatiling Novice, pero natutunan ang mga skill ng lahat ng unang job. Mahina sa simula, pero pinakamaraming kaya.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	Saan: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	Mga kondisyon: Base Level 45 at Job Level 10, walang natitirang skill point.
+Items: 30 Resin and 30 Sticky Mucus.	Mga item: 30 Resin at 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Ang Kafra sa Aldebaran (aldebaran 54,238) ang nagbibigay ng kariton sa halagang 1,900 zeny, kailangan mo ng skill na Pushcart.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Halos lahat ng skill ng Swordman, Mage, Archer, Acolyte, Merchant, at Thief.
+A good start: Bash, Double Attack, Improve Dodge.	Magandang simula: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	Para suportahan ang sarili: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	O bilang salamangkero: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	Hindi sapat ang mga puntos para sa lahat, pumili ng isang landas.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Mga sandatang para lang sa Novice: Cinquedea [1] at Town Sword [1] mula level 30 (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	Mula level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	Bago mag-level 45, ang punyal na Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	Bumabaril gamit ang revolver, riple, shotgun, gatling, at grenade launcher. Nag-iipon ng mga barya at ginagastos sa malalakas na teknik.
+Where: Master Miller (que_ng 152,167).	Saan: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	Mga kondisyon: Novice na may Job Level 10 na natutunan na ang mga pangunahing skill.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Dalhin ang liham sa Payon, kay The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	Mga item para sa kanya: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, tapos 1 Milk.
+Reward: a Six Shooter or a Branch.	Gantimpala: Six Shooter o Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: barya para sa mga teknik.
+Chain Action: two shots at once, revolver.	Chain Action: dalawang putok nang sabay, revolver.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower at Desperado: sunod-sunod na putok sa target at sa paligid mo, revolver.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking at Piercing Shot: tumpak na putok ng riple.
+Full Buster and Spread Attack: shotgun.	Full Buster at Spread Attack: shotgun.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: bilis ng pagputok ng gatling.
+Ground Drift: mines from the grenade launcher.	Ground Drift: mga mina mula sa grenade launcher.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	Riple: Branch [3] mula level 1, Cyclone [1] mula level 24.
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	Revolver: Six Shooter, Crimson Bolt [1] mula level 35.
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	Gatling: Rolling Stone [1] mula level 14, Black Rose [1] mula level 35.
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Ibinebenta sa Alberta (alberta_in 176,81) at Izlude (izlude_in 72,102). Bumili rin ng mga bala roon.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; hindi kailangan ng kalasag ang mga baril.
+^0000FFTraveler's guide^000000	^0000FFGabay sa paglalakbay^000000
+I will help you get anywhere. Where are we going?	Tutulungan kitang makarating kahit saan. Saan tayo pupunta?
+Big cities	Malalaking lungsod
+Distant lands	Malalayong lupain
+By airship	Sakay ng airship
+Islands and special places	Mga isla at espesyal na lugar
+The New World	Ang Bagong Mundo
+^0000FFBig cities^000000	^0000FFMalalaking lungsod^000000
+Near cities, by Kafra	Malalapit na lungsod, sa Kafra
+The other cities, faster	Ang ibang lungsod, mas mabilis
+On foot	Lakad
+^0000FFNear cities, by Kafra^000000	^0000FFMalalapit na lungsod, sa Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Ang Kafra ang pinakamabilis na paraan. Nakatayo siya sa bawat tarangkahan ng Prontera. Mga presyo mula sa Prontera:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: tig-1,200 zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1,800 zeny. Mas mura sa barko mula Izlude: Edgar (izlude 182,195), 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, tapos Aldebaran, 2,400 zeny lahat-lahat.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: isa pang lipat sa Aldebaran, 3,600 zeny lahat-lahat.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: daan sa Morroc, 3,000 zeny lahat-lahat.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: daan sa Morroc at Comodo, 4,800 zeny lahat-lahat.
+^0000FFThe other cities, faster^000000	^0000FFAng ibang lungsod, mas mabilis^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: airship papuntang Juno, tapos ang lokal na biyahe.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: tren mula Einbroch, 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: ang internasyonal na airship, tapos isang mapang lakad.
+Veins: on foot from Rachel.	Veins: lakad mula Rachel.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus sa Aldebaran (168,168), libre.
+Niflheim: on foot from Umbala.	Niflheim: lakad mula Umbala.
+^0000FFOn foot^000000	^0000FFLakad^000000
+^0000FFDistant lands^000000	^0000FFMalalayong lupain^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Mga barko mula Alberta, tig-10,000 zeny, walang kailangang quest:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), sa Base Level 99 at Job Level 70 lang.
+^0000FFBy airship^000000	^0000FFSakay ng airship^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	Bawat lipad ay 1,200 zeny o 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	Internasyonal: Izlude, Juno, Rachel. Sumakay sa Izlude (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	Lokal: Juno, Einbroch, Lighthalzen, Hugel. Pinipili ang biyahe sa paliparan ng Juno kay Airport Staff.
+^0000FFIslands and special places^000000	^0000FFMga isla at espesyal na lugar^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor sa Izlude (201,181), 150 zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal sa Prontera (114,77) o Odgnalam sa Izlude (182,192) at Alberta (200,151), 1,000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: itanong muna ang daan kay Grandpa Turtle (alberta_in 23,104), tapos Sailor sa Alberta (247,122), 10,000 zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman sa Hugel (209,109), 800 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper sa Izlude (171,185), para lang sa mga mag-asawa, 100,000 zeny.
+^0000FFThe New World^000000	^0000FFAng Bagong Mundo^000000
+Teleporting cats of mid_camp	Mga pusang pang-teleport sa mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Nasa kabila ng Bitak ang Splendide, Manuk, Mora, Eclage, at El Dicastes. Ang maikling daan, mula level 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Dadalhin ka ni Eden Teleport Officer sa Prontera (124,76) sa punong-himpilan ng Eden.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): tulungan ang mga mangangalakal at magbayad ng 50,000 zeny.
+Cat (moc_fild20 368,197) takes you further.	Dadalhin ka pa ni Cat (moc_fild20 368,197).
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): piliin ang To the other world!, at nasa kampong mid_camp ka na.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	Ang mahabang daan: ang quest na Ash Vacuum, magsimula kay Recruiter for the Brave sa kastilyo ng Prontera (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFMga pusang pang-teleport sa mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide o Manuk: pusang No.4 (mid_camp 207,234), 10,000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: pusang No.3 (spl_fild02 53,242), 55,000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: pusang No.2 (bif_fild02 293,325), 15,000 zeny. Sa tarangkahan, sagutan ang mga papeles kay Immigration Officer (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: pusang No.5 (man_fild02 135,49), 20,000 zeny. Kailangan mo ng Ring of the Ancient Wise King at imbitasyon.
+^0000FFAdventurer's guide^000000	^0000FFGabay ng manlalakbay^000000
+Looking for a fight and a good loot? Ask me!	Naghahanap ka ba ng labanan at magandang samsam? Tanungin mo ako!
+Free entry	Libreng pasok
+Paid entry	Pasok na may bayad
+Entry after a quest	Pasok pagkatapos ng quest
+Where to get quests	Saan kukuha ng mga quest
+^0000FFFree entry^000000	^0000FFLibreng pasok^000000
+Just come. See your coordinates with the /where command.	Pumunta ka lang doon. Tingnan ang mga koordinado mo gamit ang command na /where.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: mga bukid ng Morroc, moc_fild04 219,327 at moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): ang isla, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 o mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: ang tore ng Geffen, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, daan sa nayon ng mga orc in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, tapos glast_01
+Pyramid: moc_ruins 54,161	Ang Piramide: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	Ang Sphinx: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower at Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 at ang mga bukid ng Comodo at Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, tapos ang kuwebang jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, palapag 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: ang bukas na lagusan sa bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFPasok na may bayad^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; pagkatapos ng quest ni Guide sa tore, 3,000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10,000 zeny. Kailangan mo ang quest, tingnan ang Pasok pagkatapos ng quest.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), libre.
+^0000FFEntry after a quest^000000	^0000FFPasok pagkatapos ng quest^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): sumali sa mga boluntaryo. Simula: Recruiter (prt_in 88,105). Pasukan: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: ang quest ng Turtle Island. Simula: Grandpa Turtle (alberta_in 23,104), tapos Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: ang quest ng Amatsu at Feudal Lord Permit sa bag. Simula: Gate Soldier (amatsu 164,174). Pasukan: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet sa bag. Pasukan: Hidden Cave (gef_fild09 296,59), ang quest na Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: ang quest na Kiel Hyre. Simula: Pub Master (yuno_in01 35,179). Pasukan: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: isuot ang Grandpa Beard, Geek Glasses, at Laboratory Permit (ang quest na lhz_cube). Pasukan: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: ang quest ng templo sa Rachel. Simula: Nemma (ra_temple 116,174). Pasukan: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, palapag 2-3: 40 Pestle, level 60+ (ang quest na Baba Yaga). Simula: Csar Alexsay III (mosk_in 131,92). Pasukan: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island at ang monasteryo: ang quest ng Nameless Island. Simula: sa internasyonal na airship (airplane_01). Ang bangka: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Ang kampo malapit sa Thor Volcano: ang quest na Thor Volcano. Simula: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: ang quest ng Splendide. Simula: Splendide Guard (spl_in01 32,306). Ang bakas: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: isuot ang Ring of the Ancient Wise King, ang quest ng El Dicastes. Simula: Soldier (mid_campin 111,120). Pasukan: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes daan sa Manuk: Ring of the Ancient Wise King at imbitasyon. Simula: Guard Aello (mid_campin 93,114). Pasukan: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: ang alamat ng Dewata (Shining Cendrawasih Feather). Simula: dew_fild01 57,274. Pasukan: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: ang quest ng ospital sa Malaya. Simula: Nurse (malaya 55,72). Pasukan: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFSaan kukuha ng mga quest^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Ang grupong Eden: mga pisara ng gawain ayon sa level, tingnan ang Saan ako magsisimula?, Ang grupong Eden.
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	Pangangaso: ang mga pisara ng Eden at mga NPC sa mga lungsod. Nasa quest window ang progreso mo, Alt+U.
+Boards with a description stand at the entrance to most dungeons.	Sa pasukan ng karamihan ng mga kuweba ay may mga pisarang may paglalarawan.
+^0000FFSpecial quests^000000	^0000FFMga espesyal na quest^000000
+You will not find these stories on any other server!	Hindi mo makikita ang mga kuwentong ito sa ibang server!
+Services	Mga serbisyo
+Coins and tasks	Mga barya at gawain
+Hats and weapons	Mga sombrero at sandata
+Essences	Mga esensya
+^0000FFServices^000000	^0000FFMga serbisyo^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Pinapalitan ni Sorceress (Prontera 139,173) ang wika ng laro para sa buong account.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing at Increase AGI level 10, Magnificat, Gloria, at Assumptio level 5.
+Pets fight together with their master and give bonuses.	Lumalaban ang mga alaga kasama ng may-ari nila at nagbibigay ng mga bonus.
+^0000FFCoins and tasks^000000	^0000FFMga barya at gawain^000000
+Tasks of the Researcher	Mga gawain ng mananaliksik
+Grandpa Panas	Lolo Panas
+The Shady Dealer	Ang kahina-hinalang tindero
+^0000FFTasks of the Researcher^000000	^0000FFMga gawain ng mananaliksik^000000
+Start: Researcher (geffen_in 161,38).	Simula: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	Kailangan mo: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	Gantimpala: 1 Bronze Coin sa bawat gawain, bagong gawain bawat oras.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Nagpapalit ng barya si Exchanger (prt_in 232,30): 100 Bronze = 1 Silver, 100 Silver = 1 Gold, at pabalik.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Bronze Coin ang tinatanggap ng Black Market (prt_in 252,20).
+^0000FFGrandpa Panas^000000	^0000FFLolo Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	Simula: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	Kailangan mo: 1 Candy, tapos na ang mga quest na Lost Child at Rachel Sanctuary.
+Reward: access to the Black Market.	Gantimpala: pasok sa Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	Makinig sa matanda at hanapin ang sundalong si Stepan sa tabi ng tulay (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Hanapin ang puntod ni Ivan (orcsdun01 74,28) at bumalik kay Stepan.
+Treat little Taras to a candy (rachel 191,57).	Bigyan ng kendi ang batang si Taras (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	Kausapin si Danylo sa monasteryo (ra_temin 170,148).
+Return to Grandpa Panas.	Bumalik kay Lolo Panas.
+^0000FFThe Shady Dealer^000000	^0000FFAng kahina-hinalang tindero^000000
+Start: Shady Dealer (prt_in 239,102).	Simula: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	Kailangan mo: 1 Silver Coin.
+Reward: Jewel Box.	Gantimpala: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFMga sombrero at sandata^000000
+The Peco Master	Ang dalubhasa sa Peco
+The Bloody Branch	Bloody Branch
+The flying angel wings	Ang lumilipad na pakpak ng anghel
+The story of capoeira	Ang kuwento ng capoeira
+The weeping widow	Ang umiiyak na balo
+^0000FFThe Peco Master^000000	^0000FFAng dalubhasa sa Peco^000000
+Start: Peco Master (aldebaran 177,102).	Simula: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	Kailangan mo: 10,000 Peco Peco Feather, 1 Halo, 1 Gold, at Grand Peco Card na ipapakita.
+Reward: Pecopeco Hairband.	Gantimpala: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	Pwede mong dalhin nang paunti-unti ang mga balahibo, natatandaan ng dalubhasa kung ilan na ang natanggap niya.
+He only looks at the Grand Peco Card, the card stays with you.	Titingnan lang niya ang Grand Peco Card, sa iyo pa rin ang card.
+The hairband will bear your name.	Makikita ang pangalan mo sa headband.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	Simula: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	Kailangan mo: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol, at 100 zeny.
+Reward: Bloody Branch.	Gantimpala: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFAng lumilipad na pakpak ng anghel^000000
+Start: Old Dreamer (prt_in 156,24).	Simula: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	Kailangan mo: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	Gantimpala: Flying Angel, bilis ng pag-atake at pagtakbo +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	Ang matandang kuwentista sa Aldebaran (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	Ang monghe sa Payon (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	Ang anak ng panday sa Geffen (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Ang multo ng panday sa Niflheim (163,101): tatanggi siya nang tatlong beses, magpumilit ka.
+Return to the dreamer with the items.	Bumalik sa nangangarap dala ang mga item.
+^0000FFThe story of capoeira^000000	^0000FFAng kuwento ng capoeira^000000
+Start: Master Rodrigo (umbala 67,144).	Simula: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	Gantimpala: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Makinig sa tatlong nakatatanda ng Umbala: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Matuto mula sa tatlong guro sa Comodo: galaw (190,162), musika (160,280), hampas (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Bumalik kay Rodrigo at talunin ang nanghimasok sa Comodo (79,344).
+Take the reward from Rodrigo.	Kunin ang gantimpala kay Rodrigo.
+^0000FFThe weeping widow^000000	^0000FFAng umiiyak na balo^000000
+Start: Weeping Widow (louyang 128,150).	Simula: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	Kailangan mo: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	Gantimpala: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	Ang tagapag-ingat ng mga kasulatan (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	Ang bulag na monghe (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	Bibigyan ka ng sinulid ng espiritu ng lawa (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Tatahiin ni Gurong Ten ang sombrero (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFMga esensya^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	Pumili ng panig sa walang-hanggang digmaan: ang Banal na Orden, ang mga Familiar, o ang mga Lycan. Nagbibigay ng lakas ang esensya, pero isang beses ka lang pipili. Kung mawala ang relikya, mananatili sa iyo ang esensya.
+The common beginning	Ang magkaparehong simula
+The Holy Order	Ang Banal na Orden
+The Familiars	Ang mga Familiar
+The Lycans	Ang mga Lycan
+^0000FFThe common beginning^000000	^0000FFAng magkaparehong simula^000000
+The beginning is the same for all three:	Pareho ang simula para sa tatlo:
+The library shelves (prt_in 176,66): find an old manuscript.	Ang mga estante ng aklatan (prt_in 176,66): hanapin ang lumang manuskrito.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	Ang mga kabalyero ng kastilyo: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): hanapin ang 5 piraso sa mga estante sa itaas at bumalik sa kanya.
+^0000FFThe Holy Order^000000	^0000FFAng Banal na Orden^000000
+Start: Holy Order Captain (prt_gld 160,77).	Simula: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	Kailangan mo: 1500 Wolf Claw at 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	Gantimpala: Holy Order Relic: DEX +2, VIT +1, damage at karanasan +2% laban sa mga hayop, walang-anyo, demonyo, at undead.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	Papapasukin ka ng bantay (prontera 235,42) kay Recruiter Conrad.
+Sign the contract, listen to the story and bring the trophies.	Lagdaan ang kontrata, pakinggan ang kuwento, at dalhin ang mga tropeo.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	Sumumpa sa harap ng limang nakatatanda: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Bumalik kay Conrad.
+^0000FFThe Familiars^000000	^0000FFAng mga Familiar^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	Simula: pagkaraan ng 5 minuto si Eugene ulit, tapos si Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	Kailangan mo: 6 Cursed Water, Sakkat, Coat, at kaunting zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	Gantimpala: Familiar Power: STR +2, LUK +1, damage at karanasan +5% laban sa mga hayop at walang-anyo.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, sa ganitong pagkakasunod: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	Ang mayordomo (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	Tulungan ang mga kamag-anak niya: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	Bumalik sa mayordomo, tapos pumunta kay Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFAng mga Lycan^000000
+You need: 500 Meat and 10 Holy Water.	Kailangan mo: 500 Meat at 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	Gantimpala: Lycan Fury: AGI +2, INT +1, damage at karanasan +5% laban sa mga demonyo at undead.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), tapos si Lucian, ang pinuno ng kawan (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): ituro ang daan sa prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).
+Return to Lucian.	Bumalik kay Lucian.
+^0000FFQuests with rewards^000000	^0000FFMga quest na may gantimpala^000000
+What would you like to get? Choose the kind, then the page, then the item.	Ano ang gusto mong makuha? Piliin ang uri, tapos ang pahina, tapos ang item.
+Hats	Mga sombrero
+Masks and glasses	Mga maskara at salamin
+Mouth	Bibig
+Armor and the rest	Armor at iba pa
+^0000FFHats (1/10)^000000	^0000FFMga sombrero (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFMga sombrero (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFMga sombrero (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFMga sombrero (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFMga sombrero (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFMga sombrero (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFMga sombrero (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFMga sombrero (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFMga sombrero (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFMga sombrero (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	Saan: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	Kailangan mo: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	Saan: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	Kailangan mo: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	Saan: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	Kailangan mo: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	Saan: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	Kailangan mo: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	Saan: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	Kailangan mo: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	Saan: Biyahero (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	Kailangan mo: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	Saan: Babae ng mga Palamuti sa Buhok (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	Kailangan mo: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	Saan: Lolo (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	Kailangan mo: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	Kailangan mo: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	Saan: Kinatawan ng Kafra Corp. (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	Kailangan mo: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	Saan: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	Kailangan mo: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	Kailangan mo: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	Saan: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	Kailangan mo: Mga puntos ng Kafra: 5,000, 7,000, o 10,000.
+This is a lottery, the prize is random: you may get another item.	Palabunutan ito, random ang premyo: pwede kang makakuha ng ibang item.
+Where: Vagrant Cain, xmas (240,297).	Saan: Vagrant Cain, xmas (240,297).
+You need: 1000 Bloody Coin.	Kailangan mo: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	Kailangan mo: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	Kailangan mo: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	Kailangan mo: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	Kailangan mo: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	Saan: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	Kailangan mo: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	Kailangan mo: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	Kailangan mo: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	Saan: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	Kailangan mo: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	Saan: Binata (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	Kailangan mo: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	Saan: Mangangalakal (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	Kailangan mo: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	Kailangan mo: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	Saan: Mahiwagang Ginang (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	Kailangan mo: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	Saan: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	Kailangan mo: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	Kailangan mo: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	Saan: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	Kailangan mo: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	Saan: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	Kailangan mo: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	Kailangan mo: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	Saan: Itim na Anino (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	Kailangan mo: Empty Test Tube.
+Only at level 99/70.	Sa level 99/70 lang.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	Kausapin ang isdang si Fishee, kumuha ng sampol ng tubig sa lusak na sasabihin nito (bif_fild02), at bumalik.
+Where: Arjen, geffen (129,148).	Saan: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	Kailangan mo: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	Saan: Batang Babae ng Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	Kailangan mo: Lotus.
+Where: Old dreamer, prt_in (156,24).	Saan: Matandang Mapangarapin (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	Kailangan mo: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	Kailangan mo: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	Saan: Biyahero (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	Kailangan mo: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	Saan: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	Kailangan mo: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	Saan: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	Kailangan mo: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	Kailangan mo: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	Kailangan mo: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	Saan: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	Kailangan mo: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	Saan: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	Kailangan mo: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	Saan: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	Kailangan mo: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	Saan: Pinuno ng Tribo Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	Kailangan mo: 15 Cendrawasih Feather.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	Pakinggan ang usapan sa tabi ng kubo (dew_fild01 57,274), kausapin ang matalinong si Kashyapa (dew_in01 22,48) at ang pinuno.
+Hand over the feathers and go to Kashyapa.	Ibigay ang mga balahibo at pumunta kay Kashyapa.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	Pagkatapos, isa-isang dalhan ng Satay: ang mandirigma (dew_fild01 78,288), ang tagapangasiwa ng tribo (dew_fild01 185,300), ang bantay ng Krakatau (dewata 235,56), ang tagapangasiwa ng templo (dewata 78,192).
+Return to the chief after each one.	Pagkatapos ng bawat isa, bumalik sa pinuno.
+Where: Nine Tail, pay_dun03 (48,84).	Saan: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	Kailangan mo: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	Kailangan mo: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	Saan: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	Kailangan mo: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	Kailangan mo: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	Kailangan mo: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	Kailangan mo: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	Saan: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	Kailangan mo: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	Saan: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	Kailangan mo: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	Saan: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	Kailangan mo: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	Saan: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	Kailangan mo: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Magsimula sa bantay ng Eclage (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	Pagkatapos si Yube (eclage 191,200): ipinagpapalit ni Yube ang Dustball sa mga kandila.
+Glaces (283,275): the candles.	Glaces (283,275): ang mga kandila.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Itanong kung ilang taon na sina Shul (265,166), Tato (137,169), at Moreng (266,216).
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	Ang matanda (ecl_in01 60,71), ang manlalakbay (ecl_fild01 97,315), ang nagtitinda ng bag (ecl_in01 70,88), si Moreng ulit, at si Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Ang bahay ni Yube (pasukan eclage 292,265): Yube, ang kartero (ecl_in01 44,53), Oliver (mga acorn), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	Saan: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	Kailangan mo: kahit ilang Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	Kailangan mo: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	Kailangan mo: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	Saan: Peco Master, aldebaran (177,102).
+You need: Halo, Gold.	Kailangan mo: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	Saan: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	Kailangan mo: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	Saan: Guro (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	Kailangan mo: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	Saan: Lola (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	Kailangan mo: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	Kailangan mo: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	Kailangan mo: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	Saan: Mayamang Dalaga (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	Kailangan mo: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	Saan: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	Kailangan mo: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	Saan: Kakaibang Lalaki (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	Kailangan mo: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	Kailangan mo: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	Saan: Magandang Lindsay (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	Kailangan mo: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	Kailangan mo: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	Kailangan mo: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	Kailangan mo: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	Saan: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	Kailangan mo: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	Kailangan mo: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	Kailangan mo: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	Kailangan mo: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	Saan: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	Kailangan mo: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	Saan: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	Kailangan mo: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	Saan: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	Kailangan mo: tig-isang card: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	Pakinggan muna ang kuwento at pumayag.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	Ibigay ang lahat at bumalik nang paulit-ulit: dapat magtagumpay nang dalawang beses ang tsansang 1 sa 10.
+Where: Mater, einbech (70,222).	Saan: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	Kailangan mo: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	Kailangan mo: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	Kailangan mo: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	Saan: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	Kailangan mo: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFMga maskara at salamin (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFMga maskara at salamin (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	Saan: Lalaking Maskulado (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	Kailangan mo: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	Saan: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	Kailangan mo: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	Kailangan mo: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	Saan: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	Kailangan mo: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	Kailangan mo: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	Saan: ? (NPC na walang pangalan), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	Kailangan mo: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	Kailangan mo: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	Saan: Smile Assistance, alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	Kailangan mo: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	Kailangan mo: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	Kailangan mo: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	Saan: Blacksmith, geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	Kailangan mo: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFBibig^000000
+Where: Boy, lighthalzen (360,313).	Saan: Batang Lalaki (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	Kailangan mo: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	Saan: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	Kailangan mo: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	Saan: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	Kailangan mo: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	Ito ang quest ng mga Familiar, nasa Mga espesyal na quest, Mga esensya ang lahat ng hakbang.
+Where: Recruiter Conrad, prt_in (116,20).	Saan: Tagapangalap na si Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	Kailangan mo: kahit ilang Wolf Claw, kahit ilang Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	Saan: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	Kailangan mo: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	Ito ang quest ng mga Lycan, nasa Mga espesyal na quest, Mga esensya ang lahat ng hakbang.
+Where: Boy, payon_in02 (25,71).	Saan: Batang Lalaki (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	Kailangan mo: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFMga sandata^000000
+Daggers	Mga punyal
+Swords	Mga espada
+Spears	Mga sibat
+Axes	Mga palakol
+Maces and staves	Mga pamalo at tungkod
+Bows	Mga pana
+Knuckles	Mga knuckle
+Instruments, whips and books	Mga instrumento, latigo, at aklat
+Guns	Mga baril
+Shurikens and the rest	Mga shuriken at iba pa
+^0000FFDaggers (1/3)^000000	^0000FFMga punyal (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFMga punyal (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFMga punyal (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	Saan: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	Kailangan mo: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Ang gantimpala sa pagiging Ninja, nasa Saan ako magsisimula?, Pagpili ng job ang mga hakbang.
+Where: Craftsman Kaibara, que_ng (72,34).	Saan: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	Kailangan mo: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	Saan: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Muscovite, Agate, Citrine.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	Kausapin ang NPC, tapos si Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	Bumalik at i-type nang eksakto: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	Ibigay ang mga item at pumunta ulit kay Bill Thayer, sasabihin niya kung aling mga bato.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	Manalo sa bato, gunting, papel nang 2 beses sa 3 (kapag natalo, bawas 30 bato).
+You get one of the two: Byeollungum or Combat Knife.	Makukuha mo ang isa sa dalawa: Byeollungum o Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	Makukuha mo ang isa sa dalawa: Exorciser o Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	Saan: Miyembro ng Rogue Guild (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	Kailangan mo: ang job quest ng Rogue.
+Given together with the profession if your job level is 40-49.	Ibinibigay kasama ng job kung Job Level 40-49 ka.
+Given together with the profession if you come at job level 50.	Ibinibigay kasama ng job kung dumating ka nang Job Level 50.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	Kailangan mo: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	Saan: Misteryosong Lalaki (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	Kailangan mo: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	Saan: Binata (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	Kailangan mo: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	Kailangan mo: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	Kailangan mo: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	Saan: kutsilyo sa lupa, gon_fild01 (245,257).
+You need: nothing.	Kailangan mo: wala.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Kausapin si Han Ran Jiao (gonryun 237,226), tapos pulutin ang kutsilyo sa cell na ito.
+You can keep the knife or give it back and get potions.	Pwede mong itago ang kutsilyo o isauli ito at makakuha ng mga potion.
+Where: Digotz, lhz_in02 (201,210).	Saan: Digotz, lhz_in02 (201,210).
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Kausapin sina Digotz at Maku (lighthalzen 337,232), magpabalik-balik sa kanila hanggang ipadala ka nila sa Juno.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	Naroon ang mga estudyante (yuno_in04 107,14 and 96,106) at ang aklat (yuno_in04 168,117) na may Friend's Diary.
+Take the diary to Maku and return to Digotz.	Dalhin ang talaarawan kay Maku at bumalik kay Digotz.
+Where: Hibilaithan, umbala (163,257).	Saan: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Muscovite.
+The NPC thinks of a monster.	May iniisip na monster ang NPC.
+If you guess it, you get the weapon.	Kapag nahulaan mo, sa iyo ang sandata.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	Kung hindi, bawas 10 bato, subukan ulit. Kailangan mo ang quest ng wika ng Umbala (ang pinuno, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	Saan: Kahina-hinalang Lalaki (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	Kailangan mo: 9,400 zeny.
+The NPC simply sells it.	Ibinebenta lang ito ng NPC.
+Where: Thief Trainer, moc_ruins (66,164).	Saan: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	Kailangan mo: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Aralin para sa Thief: makinig sa tagapagsanay at gawin ang mga gawain.
+Where: Master Weapon Craftsman, que_ng (23,70).	Saan: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	Kailangan mo: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	Kailangan mo: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFMga espada (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFMga espada (2/2)^000000
+Where: Tabezthan, um_in (156,77).	Saan: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	Saan: Sir Gray, prt_in (87,92).
+You need: Steel.	Kailangan mo: Steel.
+Where: Hein, niflheim (187,280).	Saan: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	Bumalik at i-type nang eksakto: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	Makukuha mo ang isa sa dalawa: Dragon Slayer o Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	Makukuha mo ang isa sa dalawa: Edge o Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	Kailangan mo: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	Kailangan mo: maraming item sa bawat hakbang.
+The long quest of the Doomed Swords.	Ang mahabang quest ng mga Espada ng Katapusan.
+Level 26+, job level 21+.	Level 26+, Job Level 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	Hakbang 1, Comodo: ang mga bakasyunista (comodo 206,310), ang pinuno (cmd_in02 32,140), ang mga bakasyunista ulit, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris ulit.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	Hakbang 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, tapos Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	Hakbang 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, tapos 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	Ang kubo (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	Hakbang 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	Ang matanda (payon 248,159): 20 Yellow Potion, tapos Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	Hakbang 5: ang binata: eksaktong 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	Random ang gantimpala: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	Saan: Blacksmith, geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	Kailangan mo: Green Potion, Yggdrasil Seed, hanggang 3 Aloe, hanggang 10 Witched Starsand, hanggang 5 Burning Heart, hanggang 5 Ice Cubic, minsan Witherless Rose; sa dulo Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: ang pinuno (gon_in 17,93), ang may-ari ng bahay-tuluyan (152,35), ang panauhing may hangover (165,16, Green Potion), ang pinuno ulit.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	Hanapin ang mga bakas sa gon_dun01, gon_dun02, at gon_dun03, tapos ang bangkay (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	Bumalik sa pinuno, mula roon ay sa dayuhan (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Ang panday sa Geffen, ang dalaga (geffen_in 106,106), ang binata (prontera 275,86), ang dalaga (yuno 208,164), ang pinto (yuno_in01 104,94), at ang doktor (yuno_in01 99,101) na gumagawa ng Aloevera.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	Dalhin ito sa dalaga sa Geffen at bumalik sa panday dala ang mga materyales.
+Where: Bazo, umbala (117,285).	Saan: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Citrine.
+If you do not, minus 10 stones, try again.	Kung hindi, bawas 10 bato, subukan ulit.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	Kailangan mo: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	Kailangan mo: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	Saan: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	Kailangan mo: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	Saan: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Ang pagsasanay ng Swordman: Bash 10, tapos Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	Sa daan, maghahatid ka ng mensahe sa kabalyerong si Dequ'ee (geffen 154,143).
+You get the sword at the end.	Makukuha mo ang espada sa dulo.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	Saan: ang baul ng kayamanan, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	Kailangan mo: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	Ang quest ng kayamanan ng Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	Ang lalaking gula-gulanit (morocc 143,63), ang gang Z (morocc 102,298), ang baul (moc_fild18 108,116), ang gang Z ulit, ang nagtatagong lalaki (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	Pumunta sa baul nang nasa party na 2 o higit pa at i-type ang OpenSesame.
+If it does not open, type UnlockTreasure.	Kung hindi bumukas, i-type ang UnlockTreasure.
+^0000FFSpears^000000	^0000FFMga sibat^000000
+Where: Kayron, niflheim (240,193).	Saan: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	Bumalik at i-type nang eksakto: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	Makukuha mo ang isa sa dalawa: Longinus's Spear o Brionac.
+Where: Reyghema, niflheim (99,268).	Saan: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	Bumalik at i-type nang eksakto: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	Makukuha mo ang isa sa dalawa: Tjungkuletti o Brocca.
+^0000FFAxes^000000	^0000FFMga palakol^000000
+Where: Guarnien, alberta_in (70,51).	Saan: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Ang pagsasanay ng Merchant: Enlarge Weight Limit 4 at Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	Makukuha mo ang isa sa dalawa: Great Axe o Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	Kailangan mo: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Pyroxene.
+Where: Gomer, yuno (179,174).	Saan: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	Kailangan mo: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Para sa Blacksmith at Whitesmith.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	Dalhin ang lahat at piliin ang huling opsyon. Maibabalik sa iyo ang 150 Steel, at may Pile Bunker kasama ng palakol.
+^0000FFMaces and staves^000000	^0000FFMga pamalo at tungkod^000000
+Where: Priest Praupin, prt_church (179,15).	Saan: Priest Praupin, prt_church (179,15).
+You need: Receipt.	Kailangan mo: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Ang pagsasanay ng Acolyte: kunin ang resibo kay Sister Aste (prt_monk 230,106), ibinibigay niya ito sa dulo ng mga aralin.
+Give it to Praupin and choose Clubs.	Ibigay ito kay Praupin at piliin ang Clubs.
+You need: 2000 Bloody Coin.	Kailangan mo: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	Kailangan mo: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	Kailangan mo: una 10 Gold, 50 Steel, 10 Emperium; tapos 30 bato: Turquoise.
+Give it to Praupin and choose Maces.	Ibigay ito kay Praupin at piliin ang Maces.
+Where: New Mage Manager, geffen (67,180).	Saan: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	Kailangan mo: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Ang pagsasanay ng Mage: makinig sa mga aralin at magdala ng 10 Chrysalis.
+You get the staff after the last lesson.	Makukuha mo ang tungkod pagkatapos ng huling aralin.
+^0000FFBows^000000	^0000FFMga pana^000000
+Where: Archer Guildsman, payon_in02 (64,71).	Saan: Miyembro ng Archer Guild (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	Kailangan mo: kahit ilang Fine-grained Trunk, kahit ilang Solid Trunk, kahit ilang Barren Trunk, kahit ilang Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	Saan: Miyembro ng Hunter Guild (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	Kailangan mo: ang job quest ng Hunter.
+Where: Raiden Karus, pay_arche (103,165).	Saan: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	Kailangan mo: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Ang pagsasanay ng Archer, Job Level 5-39: Owl's Eye 3, tapos Vulture's Eye at Double Strafe.
+The materials drop in the Byalan dungeon.	Nahuhulog ang mga materyales sa kuweba ng Byalan.
+You need: Necklace of Wisdom.	Kailangan mo: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	Kailangan mo: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, tapos tig-30 ng bawat bato: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	Makukuha mo ang isa sa dalawa: Berserk o Rudra Bow.
+^0000FFKnuckles^000000	^0000FFMga knuckle^000000
+Where: Master Rodrigo, umbala (67,144).	Saan: Master Rodrigo, umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	Ito Ang kuwento ng capoeira, nasa Mga espesyal na quest, Mga sombrero at sandata ang lahat ng hakbang.
+Where: Sensei Moohae, monk_in (99,58).	Saan: Sensei Moohae, monk_in (99,58).
+You need: the Monk profession quest.	Kailangan mo: ang job quest ng Monk.
+^0000FFInstruments, whips and books^000000	^0000FFMga instrumento, latigo, at aklat^000000
+Where: High Bishop, prt_church (16,41).	Saan: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	Kailangan mo: ang job quest ng Priest.
+Where: History Professor, yuno_in03 (62,176).	Saan: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	Kailangan mo: ang job quest ng Sage.
+Given during the exam by the history professor.	Ibinibigay ng propesor ng kasaysayan habang nasa eksamen.
+Where: Biology Professor, yuno_in03 (32,102).	Saan: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	Ibinibigay ng propesor ng biyolohiya habang nasa eksamen.
+Where: Physics Professor, yuno_in03 (244,31).	Saan: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	Ibinibigay ng propesor ng pisika habang nasa eksamen.
+Where: Bijou, job_duncer (95,93).	Saan: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	Kailangan mo: ang job quest ng Dancer.
+Where: Calla, ein_in01 (31,138).	Saan: Calla, ein_in01 (31,138).
+You need: Flower.	Kailangan mo: Flower.
+^0000FFGuns (1/2)^000000	^0000FFMga baril (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFMga baril (2/2)^000000
+Where: Lab Director, que_ng (149,178).	Saan: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	Kailangan mo: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	Saan: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	Kailangan mo: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	Kailangan mo: Butcher sa bag.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Ipakita ang Butcher: sisirain ito ng NPC at bibigyan ka ng Crimson Bolt bilang kapalit.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Para maibalik ang Butcher, magdala ng 30 bola ng iisang uri kay Lab Director (que_ng 149,178), tapos kay Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal, at ang mismong Crimson Bolt.
+Where: Vanessa, que_ng (185,180).	Saan: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	Kailangan mo: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	Kailangan mo: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	Kailangan mo: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Ask about the Drifter, bring everything and come once more.	Magtanong tungkol sa Drifter, dalhin ang lahat, at bumalik nang isa pang beses.
+Where: Garrison, que_ng (182,85).	Saan: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	Kailangan mo: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	Kailangan mo: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	Kailangan mo: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	Saan: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	Kailangan mo: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFMga shuriken at iba pa^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	Kailangan mo: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	Saan: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	Kailangan mo: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	Kailangan mo: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	Kailangan mo: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	Kailangan mo: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	Saan: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Kailangan mo: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Kailangan mo: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	Kailangan mo: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	Kailangan mo: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFArmor at iba pa^000000
+Body armor	Armor ng katawan
+Shields	Mga kalasag
+Garments	Mga balabal
+Footwear	Mga sapatos
+Accessories	Mga aksesorya
+^0000FFBody armor^000000	^0000FFArmor ng katawan^000000
+Where: Master Tailor, mora (105,176).	Saan: Dalubhasang Sastre (Master Tailor), mora (105,176).
+You need: Mora Coin.	Kailangan mo: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	Saan: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	Kailangan mo: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Ang susunod na bahagi ng pagsasanay ng Mage: utos para sa guild ng Thief (Eirhan sa piramide ng Morroc).
+You also get 3,000 zeny.	Makakakuha ka rin ng 3,000 zeny.
+You need: Special Ninja Suit [1], 10 Dark Piece.	Kailangan mo: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	Saan: Tagapagturo ng Tutorial (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	Kailangan mo: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	Kailangan mo: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Ang mga unang aralin sa punong-himpilan ng Eden, tingnan ang Saan ako magsisimula?, Ang grupong Eden.
+^0000FFShields^000000	^0000FFMga kalasag^000000
+Where: Boshuu, que_ng (28,50).	Saan: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	Kailangan mo: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	Kailangan mo: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	Saan: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	Kailangan mo: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	Saan: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	Kailangan mo: Improved Arm Guard na walang slot, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Para sa Ninja. 3 sa 5 ang tsansa, kapag pumalya ay mawawala ang mga materyales.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	Ang kapatid niyang si Basshu (que_ng 28,45) ay gumagawa ng kalasag na walang slot: Arm Guard, Mirror Shield, 20,000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	Kailangan mo: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFMga balabal^000000
+Where: Fallen Angel, mal_in01 (15,16).	Saan: Fallen Angel, mal_in01 (15,16).
+You need: 1,000,000 zeny.	Kailangan mo: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	Saan: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	Kailangan mo: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	Saan: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	Kailangan mo: kahit ilang Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	Saan: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	Kailangan mo: 930 zeny.
+Where: Strife, prontera (216,70).	Saan: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	Kausapin ang NPC na ito habang Novice ka pa at sabihing gusto mong lumakas.
+Take a profession and return.	Kumuha ng job at bumalik.
+The first lesson of the Swordman training: learn Bash 10 and return.	Ang unang aralin sa pagsasanay ng Swordman: matutunan ang Bash 10 at bumalik.
+^0000FFFootwear^000000	^0000FFMga sapatos^000000
+Where: The Blacksmith, moscovia (178,127).	Saan: Ang Panday (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	Kailangan mo: 25 Steel.
+Where: Chief, gon_in (17,93).	Saan: Pinuno (Chief), gon_in (17,93).
+You need: Haedonggum [1].	Kailangan mo: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	Saan: Mayordomo ni Hugin (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	Kailangan mo: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFMga aksesorya (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFMga aksesorya (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFMga aksesorya (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	Saan: Ministro Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	Kailangan mo: 3 Proof Of Sapha's Honor, tig-10 Hard Bloodstain, Frozen Piece Of Skin, at Cursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), ang pusang BK (dic_fild01 231,174), ang bitak, si Shay ulit.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	Mangolekta ng 3 Proof, ibigay kay Adventurer Clerk (dic_in01 42,264), at umakyat sa ministro.
+Do the task of his assistant (dic_in01 294,276) and return.	Gawin ang gawain ng katuwang niya (dic_in01 294,276) at bumalik.
+Where: Frede, dic_in01 (165,104).	Saan: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	Kailangan mo: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, kailangan mo ng Ring of the Ancient Wise King.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	Tulungan si Frede sa kalye (dicastes01 117,262), tapos bisitahin ang mga kaibigan niya sa kuweba: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Kunin ang bradium kay Bouy (dic_in01 349,129), dalhin sa mga kaibigan, at bumalik.
+Where: Chief Balrog, morocc (159,113).	Saan: Hepe Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	Kailangan mo: 30 Live Coal, tapos 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Magsimula kay Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	Ibigay ang mga materyales sa komandante at ipakita ang papel niya sa bantay (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	Sa moc_fild21 (178,239), talunin ang pangkat ng kasamaan at kumuha ng Piece of Morocc Skin sa bitak.
+Return and choose one reward of three. This one: HP +50 and attack speed.	Bumalik at pumili ng isang gantimpala sa tatlo. Ito: HP +50 at bilis ng pag-atake.
+Return and choose one reward of three. This one: CRI +5.	Bumalik at pumili ng isang gantimpala sa tatlo. Ito: CRI +5.
+Where: Fisherman, ayothaya (253,99).	Saan: Mangingisda (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	Kailangan mo: 1 Monster Food at 50 zeny bawat subok.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Magsimula kay Powerful-Looking Woman (ayothaya 233,105), tapos mangisda.
+The catch is random.	Random ang huli.
+When you catch an Engagement Ring, the fishing is over.	Kapag nakahuli ka ng Engagement Ring, tapos na ang pangingisda.
+Where: Hiel, ecl_in04 (109,215).	Saan: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	Kailangan mo: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	Saan: isang tagong lugar, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	Kailangan mo: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	Saan: Chief of Staff, ecl_in03 (245,93).
+You need: help the people of Eclage.	Kailangan mo: tulungan ang mga taga-Eclage.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	Kausapin ang mga manlalakbay (ecl_in01 32,52) at ang bantay (ecl_in01 82,70), tapos sina Chief of Staff at Mayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	Gawin ang isa sa mga utos: Roy (ecl_fild01 205,86), Leo (eclage 112,40), o ang bantay (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	Bumalik sa alkalde, tapos kay Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	Saan: Direktor ng Cat Gamers (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	Kausapin ang direktor, ang kakaibang pusa (malangdo 127,111), at ang mga manlalaro: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	Pumayag na maging kasama sa ensayo at bumalik pagkaraan ng isang oras.
+Where: Aged Stranger, mosk_fild01 (86,104).	Saan: Matandang Estranghero (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	Kailangan mo: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, tapos 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	Ang quest ng isla ng balyena.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), biyahe sa barko niya.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	Sa isla, kausapin ang estranghero, maglayag nang isa pang beses, dalhin ang mga materyales, at bumalik nang bumalik hanggang matapos siya.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	Kailangan mo: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	Saan: ang kahon sa kubo, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	Halughugin ang silid (lhz_cube): mga papel, larawan, kahon, bariles, generator, mesa, kama, tropeo, aparador, at prasko.
+You will find three shapes.	Makakakita ka ng tatlong hugis.
+At the box type Oval, Cube and Polygon, each into its own hole.	Sa tabi ng kahon, i-type ang Oval, Cube, at Polygon, bawat isa sa sarili nitong butas.
+Where: Adventurer Clerk, dic_in01 (42,264).	Saan: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	Kailangan mo: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	Tapusin muna ang quest ng ekspedisyon sa kampo (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Ipapadala ka ni Guard Aello (mid_campin 93,114) sa mga sugo ng Sapha.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Kausapin si Vyhannus, tapos si Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	Pumunta sa El Dicastes at magparehistro sa opisyal.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	Saan: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	Kailangan mo: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	Saan: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	Kailangan mo: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	Kailangan mo: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	Saan: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	Kailangan mo: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	Sumali muna sa ekspedisyon (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	Ang dalubwika (mid_campin 168,82), ang salamangkero (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	Nasa mga bukid ang mga hiyas: ang pula sa spl_fild02 (27,218), ang asul sa man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	Dalhin ang mga ito sa salamangkero, bumalik sa dalubwika at sa mekaniko.
+The mage again: you need an Unidentified Mineral.	Ang salamangkero ulit: kailangan mo ng Unidentified Mineral.
+Give the stone to the mechanic and come in an hour.	Ibigay ang bato sa mekaniko at bumalik pagkaraan ng isang oras.
+Return and choose one reward of three. This one: SP +50 and faster casting.	Bumalik at pumili ng isang gantimpala sa tatlo. Ito: SP +50 at mas mabilis na pag-cast.
+Where: Bishop, prt_church (100,128).	Saan: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	Kailangan mo: ang lalaking ikakasal: Tuxedo, 1,300,000 zeny, Diamond Ring; ang babaeng ikakasal: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	Kasal: level 45+.
+Both sign up, make a group of two and come to the bishop.	Magpaparehistro ang dalawa, bubuo ng party na dalawa, at pupunta sa obispo.
+^0000FFOur features^000000	^0000FFAng natatangi sa amin^000000
+Elemental mark	Marka ng elemento
+Onslaught	Pagsugod
+Auto-trade	Awtomatikong kalakalan
+Mercenaries	Mga mersenaryo
+Refining	Pag-refine
+Enchanting	Engkanto
+Renting	Pagpapaupa
+Web bank and web market	Web bank at web market
+Storages by command	Imbakan gamit ang command
+^0000FFElemental mark^000000	^0000FFMarka ng elemento^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	Hampasin ang monster ng maling elemento, at dodoble ang lakas ng susunod na hampas sa kahinaan nito!
+How the mark works	Paano gumagana ang marka
+Rules of the mark	Mga patakaran ng marka
+^0000FFHow the mark works^000000	^0000FFPaano gumagana ang marka^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	Ang tama ng elementong mahina laban sa monster (mababa sa 100%) ay naglalagay rito ng markang !.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	Inaalis ng susunod na tama ang marka. Kung malakas ang elemento nito laban sa monster (higit sa 100%), dodoble ang damage: ang 150% ay nagiging 300%, ang 200% ay nagiging 400%.
+Your companion can make the hit too.	Pwede ring kakampi mo ang tumama.
+Example: hit a water monster with fire, then with wind.	Halimbawa: hampasin ang monster ng tubig gamit ang apoy, tapos gamit ang hangin.
+^0000FFRules of the mark^000000	^0000FFMga patakaran ng marka^000000
+The mark lasts until the next hit.	Nananatili ang marka hanggang sa susunod na tama.
+A miss does not remove it.	Hindi ito inaalis ng mintis.
+Works with magic too.	Gumagana rin sa mahika.
+Only against monsters, not on players and not in castles.	Laban lang sa mga monster, hindi sa mga manlalaro at hindi sa mga kastilyo.
+^0000FFOnslaught^000000	^0000FFPagsugod^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	Patuloy na hampasin ang iisang monster gamit ang sandata mo, at lalong lumalakas ang bawat hampas!
+How the onslaught works	Paano gumagana ang pagsugod
+When the streak is reset	Kailan napuputol ang serye
+^0000FFHow the onslaught works^000000	^0000FFPaano gumagana ang pagsugod^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	Bawat hampas na tumama ay nagdaragdag ng 15% sa pag-atake: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	200% ang limitasyon, maaabot mo ito sa ika-8 sunod-sunod na hampas.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	Kinukuha ng skill na pang-atake gamit ang sandata ang naipong lakas, at nagsisimula ulit ang serye. Kaya bumuwelo sa karaniwang mga hampas at tapusin sa malakas na skill!
+A miss takes away one step.	Binabawasan ng mintis ang isang hakbang.
+^0000FFWhen the streak is reset^000000	^0000FFKailan napuputol ang serye^000000
+You hit another monster.	Humampas ka ng ibang monster.
+You used an attack skill with a weapon.	Gumamit ka ng skill na pang-atake gamit ang sandata.
+You changed the weapon or the arrows.	Nagpalit ka ng sandata o palaso.
+You died, teleported or left for another map.	Namatay ka, nag-teleport, o lumipat ng mapa.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	Hindi inuubos ng mahika ang serye. Gumagana lang laban sa mga monster at idinaragdag sa marka ng elemento.
+^0000FFAuto-trade^000000	^0000FFAwtomatikong kalakalan^000000
+Your shop trades while you sleep!	Nagbebenta ang tindahan mo habang natutulog ka!
+How to turn it on	Paano ito buksan
+What you should know	Mabuting malaman
+^0000FFHow to turn it on^000000	^0000FFPaano ito buksan^000000
+You need a Merchant, a cart and the Vending skill.	Kailangan mo ng Merchant, kariton, at skill na Vending.
+Open the shop as usual.	Buksan ang tindahan gaya ng dati.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	I-type ang @autotrade o @at sa chat. Magsasara ang laro, at mananatiling nakatayo at nagbebenta ang karakter.
+^0000FFWhat you should know^000000	^0000FFMabuting malaman^000000
+Only this character trades. You can play any other character of the same account at the same time.	Ang karakter lang na ito ang nagbebenta. Pwede mong gamitin nang sabay ang kahit anong ibang karakter sa parehong account.
+The shop stands until everything is sold or until you log in with this character.	Nakabukas ang tindahan hanggang maubos ang lahat o hanggang mag-log in ka gamit ang karakter na ito.
+A server restart does no harm to the shop.	Hindi naaapektuhan ng restart ng server ang tindahan.
+You get the zeny at once.	Agad mong natatanggap ang zeny.
+The play time limit is not spent.	Hindi nababawasan ang limitasyon ng oras ng laro.
+^0000FFMercenaries^000000	^0000FFMga mersenaryo^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	Umupa ng mandirigma nang 30 minuto, at lalaban siya sa tabi mo!
+Where to hire	Saan uupa
+Ranks and prices	Mga ranggo at presyo
+Loyalty	Katapatan
+^0000FFWhere to hire^000000	^0000FFSaan uupa^000000
+Spearmen: Prontera (41,337).	Mga sibatero: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	Mga mamamana: ang nayon ng mga mamamana malapit sa Payon (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	Mga eskrimador: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	May nagtitinda ng potion para sa mga mersenaryo sa tabi ng bawat isa.
+^0000FFRanks and prices^000000	^0000FFMga ranggo at presyo^000000
+Rank 1: from level 15, 7,000 zeny.	Ranggo 1: mula level 15, 7,000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	Ranggo 2: mula 25, 14,000. Ranggo 3: mula 35, 21,000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	Ranggo 4: mula 45, 28,000. Ranggo 5: mula 55, 35,000. Ranggo 6: mula 65, 42,000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	Ranggo 7: mula 75, 49,000 at katapatan 50. Ranggo 8: mula 85, 56,000 at katapatan 100.
+Rank 9: from 90, 63,000 and loyalty 300.	Ranggo 9: mula 90, 63,000 at katapatan 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	Ranggo 10: mula 95, walang zeny, pero 400 katapatan ang bayad (kailangan mo ng 500).
+^0000FFLoyalty^000000	^0000FFKatapatan^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	Tumataas ito kapag pumapatay ang mersenaryo ng mga monster na kapantay o mas mataas ang level: 1 puntos sa bawat 66.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	Hindi binibilang ang mahihinang monster (10 o higit pang level na mas mababa), at ilang beses binibilang ang malalakas.
+If the mercenary dies: minus 1 point.	Kapag namatay ang mersenaryo: bawas 1 puntos.
+Each guild has its own score. See it with the @merc command.	May sariling bilang ang bawat guild. Tingnan gamit ang command na @merc.
+^0000FFRefining^000000	^0000FFPag-refine^000000
+Weapons and armor can be refined up to +20.	Pwedeng i-refine ang mga sandata at armor hanggang +20.
+What you need to refine	Ano ang kailangan sa pag-refine
+The safe limit	Ang ligtas na hangganan
+HD protection	Proteksyong HD
+^0000FFWhat you need to refine^000000	^0000FFAno ang kailangan sa pag-refine^000000
+Weapon: Oridecon, from +11 Bradium too.	Sandata: Oridecon, mula +11 pati Bradium.
+Armor: Elunium, from +11 Carnium too.	Armor: Elunium, mula +11 pati Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	Bayad sa panday: sandatang level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.
+^0000FFThe safe limit^000000	^0000FFAng ligtas na hangganan^000000
+Armor and level 4 weapons: up to +4.	Armor at sandatang level 4: hanggang +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	Sandatang level 3: hanggang +5, level 2: hanggang +6, level 1: hanggang +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	Pagkatapos niyon, bumababa ang tsansa mula 60% hanggang 10% (sandatang level 1-3: hanggang 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	Pinapataas ng DEX at LUK ang tsansa. Lagi itong ipinapakita ng panday bago ka sumubok.
+^0000FFHD protection^000000	^0000FFProteksyong HD^000000
+A normal refine breaks the item if it fails.	Sinisira ng karaniwang pag-refine ang item kapag pumalya.
+With HD materials the item does not break, it loses 3 levels.	Sa mga materyales na HD, hindi nasisira ang item, bumababa lang ito nang 3 level.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	Sandata: HD Oridecon at HD Bradium. Armor: HD Elunium at HD Carnium.
+^0000FFEnchanting^000000	^0000FFEngkanto^000000
+An enchantment adds random bonuses to an item. The item never breaks!	Nagbibigay ng random na bonus ang engkanto sa item. Hindi kailanman nasisira ang item!
+How enchanting works	Paano gumagana ang engkanto
+The Enchanter, prices	Ang tagapag-engkanto, mga presyo
+Examples of bonuses	Mga halimbawa ng bonus
+The master's apprentice	Ang aprentis ng dalubhasa
+What cannot be enchanted	Ano ang hindi pwedeng engkantuhin
+^0000FFHow enchanting works^000000	^0000FFPaano gumagana ang engkanto^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	May 4 na cell ang item. Nakatago ang mga hindi okupado ng slot ng card: doon napupunta ang engkanto. 3 bonus ang makukuha ng item na may 1 slot, wala ang may 4 na slot.
+The cells are filled in order, the far ones give a stronger bonus.	Sunod-sunod na pinupuno ang mga cell, mas malakas ang bonus ng mga pinakamalayo.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	Random ang bonus. Kung ayaw mo, palitan ito sa parehong presyo, laging nagtatagumpay ang pagpapalit.
+^0000FFThe Enchanter, prices^000000	^0000FFAng tagapag-engkanto, mga presyo^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Nasa tabi ng mga panday si Enchanter sa Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch, at Lighthalzen.
+1st cell: 100,000 zeny, always works.	Ika-1 cell: 100,000 zeny, laging nagtatagumpay.
+2nd: 300,000 zeny, chance 70%.	Ika-2: 300,000 zeny, tsansang 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	Ika-3 at ika-4: tig-500,000 zeny, tsansang 40%.
+If it fails, you lose only the zeny.	Kapag pumalya, zeny lang ang mawawala sa iyo.
+^0000FFExamples of bonuses^000000	^0000FFMga halimbawa ng bonus^000000
+Weapon: strength, attack, damage by race, attack speed.	Sandata: lakas, pag-atake, damage laban sa isang lahi, bilis ng pag-atake.
+Shield and armor: health, protection from an element or a race.	Kalasag at armor: HP, proteksyon laban sa isang elemento o lahi.
+Shoes: running speed.	Sapatos: bilis ng pagtakbo.
+^0000FFThe master's apprentice^000000	^0000FFAng aprentis ng dalubhasa^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Nagbibigay si Apprentice Craftsman sa Prontera ng random na stat mula +1 hanggang +3 sa armor sa halagang 400,000 zeny.
+^0000FFWhat cannot be enchanted^000000	^0000FFAno ang hindi pwedeng engkantuhin^000000
+Forged and named items.	Mga item na pinanday at may pangalan.
+Rented items.	Mga inuupahang item.
+Items that only MVPs drop.	Mga item na sa MVP lang nahuhulog.
+^0000FFRenting^000000	^0000FFPagpapaupa^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	Walang pera para sa magandang item? Umupa! At ipaupa ang hindi mo kailangan at kumita rito.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Nasa tabi ng Kafra si Rental Broker sa Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen, at Juno. Pareho ang listahan ng mga item kahit saan.
+Rent an item	Umupa ng item
+Let out your item	Ipaupa ang item mo
+What you cannot do with a rented item	Ano ang hindi pwede sa inupahang item
+^0000FFRent an item^000000	^0000FFUmupa ng item^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	Pumili ng item at bilang ng araw. Agad binabayaran ang deposito at ang unang araw.
+After that each day is paid by itself, even when you are not in the game.	Pagkatapos, kusang binabayaran ang bawat araw, kahit wala ka sa laro.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	Naubos ang zeny o oras: babalik ang item sa may-ari, at ang deposito sa iyo.
+You can extend with the @rentextend command. Up to 10 items at a time.	Pwede kang magpalawig gamit ang command na @rentextend. Hanggang 10 item nang sabay.
+^0000FFLet out your item^000000	^0000FFIpaupa ang item mo^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	Itakda ang presyo bawat araw, ang deposito (mula 5,000 zeny), at ang tagal mula 1 hanggang 90 araw.
+Refine and cards are kept. You can put up up to 50 items.	Mananatili ang refine at mga card. Pwede kang mag-alok ng hanggang 50 item.
+Take your income from the Broker, he keeps 2%.	Kunin ang kita mo kay Broker, 2% ang sa kanya.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFAno ang hindi pwede sa inupahang item^000000
+Put it into the storage or the cart, sell, trade or drop it.	Ilagay ito sa imbakan o kariton, ibenta, ipagpalit, o itapon.
+Put a card into it.	Lagyan ito ng card.
+Wear it in a castle during the War of Emperium.	Isuot ito sa kastilyo habang may War of Emperium.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	Kapag nasira: 5,000 zeny para sa pagkumpuni ang ibabawas sa deposito.
+^0000FFWeb bank and web market^000000	^0000FFWeb bank at web market^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	Laging bukas ang web bank sa site naming uaro.kiev.ua: itago roon ang zeny mo at ipadala sa pagitan ng mga karakter mo. Naroon din ang web storage.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	Laging bukas ang web market sa site naming uaro.kiev.ua: doon ka pwedeng makipagkalakalan nang walang mga limitasyon ng laro.
+^0000FFStorages by command^000000	^0000FFImbakan gamit ang command^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	I-type ang @storage, at magbubukas ang imbakan mo kahit saan, kahit sa kailaliman ng kuweba. 40 zeny bawat bukas, gaya ng sa Kafra.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	Maginhawang ilagay ang command sa isang key: pindutin ang Alt+M, isulat ang @storage sa kahit aling linya, at buksan ang imbakan gamit ang Alt at ang numero.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	Binubuksan ng @gstorage ang imbakan ng guild sa parehong paraan, kahit saan. 80 zeny bawat bukas.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	Dapat kasapi ka ng guild at may karapatang gumamit ng imbakan nito. Pwede mo ring ilagay ang command na ito sa Alt+M.
+I will tell you everything about our world, so that you never get lost!	Ikukuwento ko sa iyo ang lahat tungkol sa mundo namin para hindi ka kailanman maligaw!
+Main facts about the server	Mahahalagang bagay tungkol sa server
+Where do I start?	Saan ako magsisimula?
+Traveler's guide	Gabay sa paglalakbay
+Adventurer's guide	Gabay ng manlalakbay
+Special quests	Mga espesyal na quest
+Quests with rewards	Mga quest na may gantimpala
+Our features	Ang natatangi sa amin

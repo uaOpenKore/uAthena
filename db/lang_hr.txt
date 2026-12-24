@@ -123639,3 +123639,1476 @@ Please, enter a player name (usage: #feelreset <charname>).	Molim, unesi ime igr
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	Ime: %s | OsnRaz: %d | Klasa: %s (Raz: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ Popis predmeta za '%s' ------
 ------ Storage items list of '%s' ------	------ Popis predmeta u skladištu za '%s' ------
+[Guide of UaRO]	[Vodič UaRO]
+^0000FFMain facts about the server^000000	^0000FFGlavno o serveru^000000
+What is forbidden?	Što je zabranjeno?
+What is allowed?	Što je dopušteno?
+Play time limit	Ograničenje igranja
+Chat help	Pomoć u chatu
+Go back	Natrag
+^0000FFWhat is forbidden?^000000	^0000FFŠto je zabranjeno?^000000
+Remember what can get you muted, kicked or even banned.	Zapamti za što možeš dobiti mute, kick ili čak ban.
+Insults	Vrijeđanje
+Segregation and trolling	Isključivanje i trolanje
+Duping and bugs	Dupanje i bugovi
+^0000FFInsults^000000	^0000FFVrijeđanje^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	Strogo je zabranjeno vrijeđati druge igrače! Ni psovke nisu dobrodošle: ni u chatu, ni u titulama ili imenima, ni u bilo kojem drugom tekstu koji pišeš.
+^0000FFSegregation and trolling^000000	^0000FFIsključivanje i trolanje^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	Isključivanje, diskriminacija i trolanje zabranjeni su u bilo kojem obliku, temi i situaciji.
+^0000FFDuping and bugs^000000	^0000FFDupanje i bugovi^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	Zabranjeno je dupanje i iskorištavanje bugova. Ako saznaš za bug na serveru, javi administraciji na jedan od tri načina:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Kanal Bugs na Discordu: prate ga naši admini i GM-ovi Sergio, VitalyMN i Plague.
+Our forum: uaro.kiev.ua/forum/	Naš forum: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFŠto je dopušteno?^000000
+If you know what is forbidden on the server, everything else is allowed.	Ako znaš što je na serveru zabranjeno, sve ostalo je dopušteno.
+Bots	Botovi
+^0000FFBots^000000	^0000FFBotovi^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	Botovi su dopušteni na našem serveru. Koristi gumb Bot izravno u BornRoku ili preuzmi uOK210 s GitHuba: poveznice su na našim stranicama uaro.kiev.ua i bornrok.com.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	Ali imamo veliku molbu: pobrini se da se tvoji botovi na serveru ponašaju pristojno, inače će biti kažnjeni.
+^0000FFPlay time limit^000000	^0000FFOgraničenje igranja^000000
+How it is counted	Kako se računa
+Commands of the time limit	Naredbe za ograničenje
+^0000FFHow it is counted^000000	^0000FFKako se računa^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	Svaki lik može igrati 8 sati dnevno. Brojač kreće ispočetka u ponoć po vremenu servera.
+Every character has its own counter: when one runs out of time, play another one.	Svaki lik ima svoj brojač: kad jednom istekne vrijeme, igraj drugim.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	Kad vrijeme istekne, igra odspaja lika. Nemoj se stalno iznova prijavljivati njime: nakon 10 odspajanja račun se zatvara na 1 sat.
+A shop in auto-trade mode does not use up the time.	Trgovina u načinu auto-trade ne troši vrijeme.
+^0000FFCommands of the time limit^000000	^0000FFNaredbe za ograničenje^000000
+@playtime: how much you played today and how much is left.	@playtime: koliko je danas odigrano i koliko je ostalo.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: vrati 60 minuta za zeny. Upiši naredbu bez broja da vidiš cijenu minute.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: svaka minuta odmah se plaća u zeny i ne ulazi u ograničenje. Gasi se samo kad ti ponestane zeny.
+@autopay off: turn it off.	@autopay off: isključi to.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot umjesto tebe stavlja plijen čudovišta u torbu. To je plaćena usluga: dok je uključen, svake minute uzima zeny.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: uključi, skuplja sve.
+@autoloot off: turn it off.	@autoloot off: isključi to.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: skupljaj samo predmete sa šansom ispadanja 5% ili manjom, one rijetke.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot bez ičega: je li uključen i koliko stoji minuta.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	Kad ti ponestane zeny, autoloot se gasi. Pazi na težinu torbe!
+^0000FFChat help^000000	^0000FFPomoć u chatu^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	Upiši @h3 u chat da vidiš sve naše naredbe s objašnjenjima na svom jeziku. Evo najkorisnijih:
+Monsters and items	Čudovišta i predmeti
+My character	Moj lik
+Household	Svakodnevica
+^0000FFMonsters and items^000000	^0000FFČudovišta i predmeti^000000
+@whereis name: where a monster lives and what it drops.	@whereis ime: gdje čudovište živi i što iz njega ispada.
+@mobinfo name: everything about a monster.	@mobinfo ime: sve o čudovištu.
+@iteminfo item: everything about an item.	@iteminfo predmet: sve o predmetu.
+@whodrops item: who drops it.	@whodrops predmet: iz koga ispada.
+@market item: who sells it and for how much.	@market predmet: tko ga prodaje i za koliko.
+^0000FFMy character^000000	^0000FFMoj lik^000000
+@quests: the quest journal.	@quests: dnevnik zadataka.
+@status: active effects and skill cooldowns.	@status: aktivni učinci i hlađenje vještina.
+@achievements and @title: achievements and titles.	@achievements i @title: postignuća i titule.
+@merc: your mercenary.	@merc: tvoj plaćenik.
+@showexp: show the experience you gain.	@showexp: prikazuje iskustvo koje dobivaš.
+@cooking: cooking.	@cooking: kuhanje.
+^0000FFHousehold^000000	^0000FFSvakodnevica^000000
+@storage and @gstorage: the storages.	@storage i @gstorage: skladišta.
+@autotrade: your shop works without you.	@autotrade: tvoja trgovina radi bez tebe.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: pogledaj teme iznad.
+^0000FFWhere do I start?^000000	^0000FFOdakle početi?^000000
+Novice school	Škola za početnike
+The Eden Group	Grupa Eden
+Choosing a profession	Odabir zanimanja
+^0000FFNovice school^000000	^0000FFŠkola za početnike^000000
+The way there	Put do tamo
+What to do, step by step	Što napraviti, korak po korak
+What you will get	Što dobivaš
+^0000FFThe way there^000000	^0000FFPut do tamo^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	Novi lik pojavljuje se na početnoj lokaciji. Ne moraš nikamo ići: Shion stoji odmah pokraj tebe (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Porazgovaraj s Shion i prijeđi most desno, prema dvorcu.
+Talk to the guard at the castle (144,116), and he will let you into the school.	Porazgovaraj sa stražarom kod dvorca (144,116), pustit će te u školu.
+^0000FFWhat to do, step by step^000000	^0000FFŠto napraviti, korak po korak^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): prijava, 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): prozori igre.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): vještina First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): predmeti i oprema.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): skladište i teleport.
+Then the training fields (new_zone03): your first monsters.	Zatim polja za vježbu (new_zone03): tvoja prva čudovišta.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): razgovor o zanimanjima.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): test osobnosti ili vlastiti izbor. Odmah te šalje u ceh tvog budućeg zanimanja.
+^0000FFWhat you will get^000000	^0000FFŠto dobivaš^000000
+Novice potions, wings, magnifiers and some zeny.	Početnički napitci, krila, povećala i nešto zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	Početnička odjeća: odijelo, kapuljača, papuče, štit.
+A weapon for the profession you choose.	Oružje za zanimanje koje odabereš.
+Free Kafra tickets: storage and teleport.	Besplatne Kafra karte: skladište i teleport.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit i iskustvo za lekcije.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	Ne želiš učiti? Final Instructor pustit će te bez testa, ali darova će biti manje.
+^0000FFThe Eden Group^000000	^0000FFGrupa Eden^000000
+What is there	Što se tamo nalazi
+Courses, levels 12-59	Tečajevi, razina 12-59
+Courses, levels 60-99	Tečajevi, razina 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Pronađi Eden Teleport Officer. Nalazi se u gotovo svakom gradu: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	U sjedištu priđi Secretary Lime Evenor (27,35) i odaberi Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Dobit ćeš Eden Group Mark. Uvijek ga nosi sa sobom: bez njega nitko neće razgovarati s tobom. Treba ti 2000 slobodne težine.
+^0000FFWhat is there^000000	^0000FFŠto se tamo nalazi^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): prve lekcije, iskustvo i Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	Ploče s lovačkim zadacima: razine 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 i 91-99. Možeš uzeti više zadataka odjednom.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): buffovi.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): plaćenici.
+Aperture (14,32): portals.	Aperture (14,32): portali.
+^0000FFCourses, levels 12-59^000000	^0000FFTečajevi, razina 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) daje zadatak prema tvojoj razini:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: pustinja kod Morroca. 20-25: kanalizacija Prontere. Nagrada: šešir, plašt, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: špilja u Payonu. 33-39: Ant Hell. Nagrada: Boots II, Uniform II i oružje I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: selo orkova. 50-59: špilja orkova, iznad 59: podvodni grad. Nagrada: Boots III, Uniform III i oružje II.
+Administrator Michael (112,96) gives the reward.	Nagradu daje Administrator Michael (112,96).
+^0000FFCourses, levels 60-99^000000	^0000FFTečajevi, razina 60-99^000000
+Instructor Ur (23,35) teaches you further:	Dalje te uči Instructor Ur (23,35):
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Nagrada od Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV i od razine 70 oružje III. I mnogo iskustva.
+^0000FFChoosing a profession^000000	^0000FFOdabir zanimanja^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	Zanimanje uzimaš kao Novice s Basic Skill 9. Biraj srcem: Reset Girl u Pronteri (150,193) može poništiti vještine i statove.
+Usual professions	Obična zanimanja
+Special professions	Posebna zanimanja
+^0000FFUsual professions^000000	^0000FFObična zanimanja^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	Borba izbliza s najviše zdravlja. Nosi teški oklop, oprašta pogreške i dobar je kao prvi lik. Slabost: malo SP i nema napada na daljinu.
+Where do I get the quest?	Gdje uzeti zadatak?
+Which skills?	Koje vještine?
+Which equipment?	Koja oprema?
+Next profession?	Sljedeće zanimanje?
+^0000FFWhere do I get the quest?^000000	^0000FFGdje uzeti zadatak?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	Gdje: Izlude, ceh Swordman, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	Uvjeti: Novice s razinom zanimanja 10 i Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	Što napraviti: prijavi se i prođi stazu s preprekama od tri dvorane za 10 minuta. Ako upadneš u jamu, popni se i počni dvoranu ispočetka.
+^0000FFWhich skills?^000000	^0000FFKoje vještine?^000000
+Bash: a strong hit, your main damage.	Bash: snažan udarac, tvoja glavna šteta.
+Magnum Break: a fire hit around you.	Magnum Break: vatreni udarac oko tebe.
+Provoke: makes a monster angry and lowers its defense.	Provoke: razbjesni čudovište i smanjuje mu obranu.
+Endure: hits do not stop your steps.	Endure: udarci ti ne zaustavljaju korak.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: zdravlje se brže vraća.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery i Two-Handed Sword Mastery: više štete mačevima.
+^0000FFWhich equipment?^000000	^0000FFKoja oprema?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	Jednoručni mačevi: Blade [3], zatim Scimitar [2] i Ring Pommel Saber [2] od razine 14, Haedonggum [1] i Tsurugi [1] od razine 27.
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	Dvoručni: Katana [3] od razine 4, Bastard Sword [2] od razine 18, Two-Handed Sword [1] od razine 33.
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	Oklop: Padded Armor, Chain Mail, Full Plate od razine 40; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: oružje I od razine 26, II od 40, III od 70 (nagrada za tečajeve Edena).
+^0000FFNext profession?^000000	^0000FFSljedeće zanimanje?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	Najzanimljivije počinje s drugim zanimanjem. Treba ti razina zanimanja 40 (možeš vježbati do 50) i nijedan slobodan bod vještina. Crusader: obrana, štit i sveta snaga. Knight: brzina, koplje ili dvoručni mač.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	Ponovno rođenje
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	Štit grupe: prima udarce za druge, liječi i udara svetom snagom. Posebno dobar protiv nemrtvih i demona. Nakon ponovnog rođenja postaje Paladin.
+Rebirth, Paladin	Ponovno rođenje, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	Gdje: dvorac Prontere, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	Predmeti: četiri vrste trofeja, po 10 svake; NPC će reći koji (na primjer Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	Ispit 1: Man in Anguish u tamnici dvorca (prt_castle 164,32), prođi hodnik pun čudovišta do kraja.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	Ispit 2: 10 pitanja od Crusader u crkvi (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	Ispit 3: borba s nemrtvima kod Patron Knight (prt_castle 35,151), treba mu 1 Holy Water.
+Reward: 6 White Potion, or 12 at job level 50.	Nagrada: 6 White Potion, ili 12 na razini zanimanja 50.
+Guard: the shield blocks hits.	Guard: štit blokira udarce.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross i Grand Cross: sveta šteta; drugi pogađa područje i troši ti zdravlje.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang i Smite: napadi štitom.
+Shield Reflect: returns damage.	Shield Reflect: vraća štetu.
+Sacrifice: takes the damage for an ally.	Sacrifice: prima štetu umjesto saveznika.
+Heal, Faith and spear skills.	Heal, Faith i vještine koplja.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	Jednoručno koplje: Pike [3]; dvoručna: Partizan [1] od razine 18, Halberd [1] i Lance od razine 33.
+A shield is a must: Shield. Half of your skills need it.	Štit je obavezan: Shield. Pola tvojih vještina ga traži.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; Peco Peco za jahanje.
+^0000FFRebirth, Paladin^000000	^0000FFPonovno rođenje, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	Kako se ponovno roditi opisano je samo na jednom mjestu, vidi Sljedeće zanimanje?, Ponovno rođenje.
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: napad na daljinu, dobar protiv igrača.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: udarci na račun vlastitog zdravlja.
+Battle Chant: random blessings for the group.	Battle Chant: nasumični blagoslovi za grupu.
+Shield Chain: five throws of the shield.	Shield Chain: pet bacanja štita.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	Majstor štete izbliza: brzi dvoručni mač ili koplje na Peco Peco. Dobar protiv gomile. Nakon ponovnog rođenja postaje Lord Knight.
+Rebirth, Lord Knight	Ponovno rođenje, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	Gdje: Prontera, ceh Knight, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Predmeti za Sir Andrew: šest vrsta trofeja, po 5 svake (na primjer Elder Pixie's Moustache, Orcish Voucher, Moth Dust ili Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	Zatim: pitanja vitezova, borba s čudovištima i ispit strpljenja.
+At job level 50 you do not need the items.	Na razini zanimanja 50 predmeti ti ne trebaju.
+Reward: 7 Awakening Potion.	Nagrada: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: brzi udarci dvoručnim mačem.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: snažan udarac koji odguruje metu i ranjava one do nje.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: vještina koplja: što je čudovište veće, to je više pogodaka.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: pogađa gomilu iz sedla.
+Counter Attack: a critical hit in return.	Counter Attack: kritični protuudarac.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding i Cavalier Mastery: jahanje.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	Dvoručni mač: Two-Handed Sword [1] od razine 33; Sir Gray u cehu prodaje Claymore (74.000 zeny i 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	Koplje: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFPonovno rođenje, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: dodatna šteta koju obrana ne smanjuje.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: silovit ubod kopljem izdaleka.
+Concentration: more damage and accuracy, less defense.	Concentration: više štete i preciznosti, manje obrane.
+Parrying: blocks with a two-handed sword.	Parrying: blokira dvoručnim mačem.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: triput više zdravlja i brzi udarci, ali ne možeš se liječiti ni koristiti vještine.
+^0000FFRebirth^000000	^0000FFPonovno rođenje^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	Ponovno rođenje je novi, ali snažniji život: više bodova statova od početka, 25% više zdravlja i SP, nove vještine. Trećih zanimanja ovdje nema.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	Uvjeti: osnovna razina 99 i razina zanimanja 50 u drugom zanimanju, nijedan slobodan bod vještina. Torba i kolica moraju biti prazni, sokol i jahaća životinja pušteni: stavi sve u skladište. Zeny ostaju kod tebe.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	Korak 1. Juno, knjižnica: Metheus Sylphe (yuno_in02 88,164). Donacija od 1.285.000 zeny.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	Korak 2. Pročitaj Book of Ymir odmah pokraj do kraja (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	Korak 3. Pronađi Heart of Ymir (yuno_in05 49,43), odvest će te u Valhalu.
+Further	Dalje
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	Korak 4. Porazgovaraj s valkirom (valkyrie 48,86). Postaješ High Novice razine 1 i dobivaš Knife i Cotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	Korak 5. Nauči Basic Skill 9 i vrati se u ceh svog prvog zanimanja: postaješ njegova High verzija bez ikakvih ispita.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	Korak 6. Na razini zanimanja 40 ponovno pročitaj Book of Ymir (ovaj put besplatno) i porazgovaraj sa svojim mentorom u Valhali: dobivaš ponovno rođeno drugo zanimanje. To je ista linija kao prije ponovnog rođenja, ne može se promijeniti.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	Iscjelitelj i pomagač: liječi, blagoslivlja, otvara portale. Dobrodošao u svakoj grupi. Sam napreduje sporije; nemrtvi su mu najlakši neprijatelji.
+Where: the Prontera church, Cleric (prt_church 184,41).	Gdje: crkva u Pronteri, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	Uvjeti: razina zanimanja 10 i Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	Što napraviti: posjeti jednog od tri pustinjaka (Cleric kaže kojeg) i vrati se:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: sjeveroistočno od Prontere (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: kod Morroca (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: most sjeverozapadno od Prontere (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: liječi, ali ranjava nemrtve.
+Blessing: strength, intelligence and dexterity.	Blessing: snaga, inteligencija i spretnost.
+Increase AGI: faster running and hits.	Increase AGI: brže trči i udara.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport i Warp Portal: putovanja; portal vodi i grupu.
+Pneuma: protection from ranged attacks.	Pneuma: zaštita od napada na daljinu.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: uklanja bolesti, štiti grupu, slabi nemrtve.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	Buzdovani: Mace [3] od razine 2, Smasher [2] i Chain [2] od razine 14, Stunner od razine 27.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	Za liječenje: Rod [3], Staff [2] od razine 12, Arc Wand [1] od razine 24.
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare ili Saint's Robe, Biretta, Buckler, Shoes. Sve se prodaje u crkvi u Pronteri.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	Najzanimljivije počinje s drugim zanimanjem. Treba ti razina zanimanja 40 (možeš vježbati do 50) i nijedan slobodan bod vještina. Priest: liječenje i podrška. Monk: borba šakama.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	Najbolja podrška u grupi: liječenje, zaštita, oživljavanje. Može se i boriti protiv nemrtvih.
+Rebirth, High Priest	Ponovno rođenje, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	Gdje: crkva u Pronteri, High Bishop (prt_church 16,41).
+Conditions: job level 40.	Uvjeti: razina zanimanja 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	Ispiti: hodočašće trojici pustinjaka, borba s nemrtvima, iskušenja demona (ne pristaj na njih!) i zakletva pred Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	Na razini zanimanja 50 hodočašće nije potrebno.
+Reward: a Bible or a Book.	Nagrada: Bible ili Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: štit koji prima udarce.
+Magnificat: the group gets SP back faster.	Magnificat: grupi se brže vraća SP.
+Resurrection: brings back to life.	Resurrection: vraća u život.
+Sanctuary: a healing area.	Sanctuary: područje liječenja.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: sljedeći udarac po meti dvostruko je jači.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead i Magnus Exorcismus: protiv nemrtvih i demona.
+Staff: Arc Wand [1], then Survivor's Rod.	Štap: Arc Wand [1], zatim Survivor's Rod.
+Mace: Morning Star [1], Stunner.	Buzdovan: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	Knjiga: Bible [2] od razine 27.
+^0000FFRebirth, High Priest^000000	^0000FFPonovno rođenje, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: meta prima samo pola štete.
+Basilica: a holy area without fighting.	Basilica: sveto područje bez borbe.
+Meditatio: more SP and stronger healing.	Meditatio: više SP i jače liječenje.
+Mana Recharge: skills cost less.	Mana Recharge: vještine stoje manje.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	Borba golim rukama: brze kombinacije i jedan od najjačih pojedinačnih udaraca u igri, Asura Strike.
+Rebirth, Champion	Ponovno rođenje, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	Gdje: samostan sjeveroistočno od Prontere (ulaz prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	Predmeti: tri vrste, popis je nasumičan (na primjer 5 Sticky Mucus, 10 Earthworm Peeling i 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	Ispiti: nauči učiteljeve riječi i prođi jedan test: branje gljiva ili utrka.
+Reward: a Waghnak or a Knuckle Duster.	Nagrada: Waghnak ili Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: kugle duha za druge vještine.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow i Thrust: kombinacija.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: što je obrana mete tvrđa, to je udarac jači.
+Asura Strike: all your SP in one hit.	Asura Strike: sav tvoj SP u jednom udarcu.
+Fury: many critical hits.	Fury: mnogo kritičnih pogodaka.
+Snap: an instant dash.	Snap: munjevit juriš.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	Bokseri: Waghnak [3], Studded Knuckles [2] od razine 12, Finger [1] i Fist od razine 24.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	Prodaju se u samostanu (prt_monk 135,263), u Einbrochu i Umbali.
+For Asura Strike: a staff and items for SP and INT.	Za Asura Strike: štap i predmeti za SP i INT.
+^0000FFRebirth, Champion^000000	^0000FFPonovno rođenje, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: udarac koji odguruje metu.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist i Chain Crush Combo: novi dijelovi kombinacije.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: pet kugli odjednom.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	Puca izdaleka i ubija čudovište prije nego što priđe. Brzo napreduje, ali ima malo zdravlja i treba zalihu strijela.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	Gdje: Payon, ceh Archer, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	Što napraviti: skupi drvo s Willowa i osvoji barem 25 bodova od 40.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 bodova, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	Nagrada: Bow i strijele (više bodova, više strijela).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: dvije strijele odjednom, tvoja glavna šteta.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: strijele po području, odguruju mete.
+Owl's Eye: more DEX.	Owl's Eye: više DEX.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: dalje i preciznije.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: više DEX i AGI na neko vrijeme, otkriva skrivene.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	Lukovi: Composite Bow [3] od razine 4, Great Bow [2] i Crossbow [2] od razine 18, Gakkung Bow [1] od razine 33. Prodaju se u Payonu (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	Biraj strijele prema elementu čudovišta: vatra, led, srebro i druge.
+Tights from level 45, Cap, Boots, Muffler.	Tights od razine 45, Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] od razine 26, II od 40, III od 70 (nagrada za tečajeve Edena).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	Najzanimljivije počinje s drugim zanimanjem. Treba ti razina zanimanja 40 (možeš vježbati do 50) i nijedan slobodan bod vještina. Hunter: sokol i zamke. Bard (muškarci) ili Dancer (žene): glazba i pomoć grupi.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	Streljaštvo sa sokolom i zamkama. Jedno od najboljih zanimanja za samostalan lov.
+Rebirth, Sniper	Ponovno rođenje, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	Gdje: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	Predmeti: tri vrste, NPC će reći koje (na primjer 3 Bill of Birds, 5 Skel-Bone i 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Ispit u Payonu: pogodi prava čudovišta među zamkama, pritisni prekidač i izađi na sjever (12 sati).
+Reward: a Hunter Bow or a Crossbow.	Nagrada: Hunter Bow ili Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: napad sokola, ponekad napada i sam.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery i Steel Crow: sokol i njegova snaga. Sokol se unajmljuje u cehu.
+Ankle Snare: holds a monster in place.	Ankle Snare: drži čudovište na mjestu.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap i Freezing Trap: zamke koje nanose štetu.
+Beast Bane: more damage to animals and insects.	Beast Bane: više štete životinjama i kukcima.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	Luk: Gakkung Bow [1], Hunter Bow od razine 33; kasnije elementarni luk od razine 55 (Burning, Freezing, Earthen, Gale Bow [1], ispadaju iz čudovišta).
+^0000FFRebirth, Sniper^000000	^0000FFPonovno rođenje, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: ravan hitac, često kritičan.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: silovit napad sokola.
+Falcon Eyes: more of every stat.	Falcon Eyes: više svakog stata.
+Wind Walker: the group runs faster.	Wind Walker: grupa brže trči.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	Glazba: pjesme i plesovi jačaju grupu ili smetaju neprijateljima. Bard su samo muškarci, Dancer samo žene; zajedno izvode duete.
+Rebirth, Clown and Gypsy	Ponovno rođenje, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123). Donesi cvijet (ne bilo koji, NPC daje naputak), nauči pjesmu, zatim donesi 60 debala iste vrste. Od njih će nastati tvoj instrument: Violin, Mandolin ili Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, kazalište, Aile (job_duncer 43,93). 10.000 zeny i predmeti (na primjer 20 Sticky Mucus, 3 Jellopy, 5 Red Potion i Shoes), pitanja i sat plesa s Bijou. Nagrada: Whip ili Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike i Slinging Arrow: napad strijelom.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Za Bard: Magic Strings (brže čaranje), Song of Lutie (više zdravlja), Impressive Riff (brži napad).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Za Dancer: Focus Ballet (preciznost), Lady Luck (kritični pogoci), Gypsy's Kiss (jeftinije vještine).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	Zajedno: Lullaby, Battle Theme, Classical Pluck i drugi dueti.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFPonovno rođenje, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: rafal pogodaka jednom strijelom.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: nasumična karta sudbine.
+Marionette Control: shares stats with an ally.	Marionette Control: dijeli statove sa saveznikom.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: možeš se kretati i djelovati tijekom dueta.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	Jedino zanimanje koje otvara trgovinu i vuče kolica. Kupuje jeftinije, prodaje skuplje. Zarađuje za cijeli račun.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	Gdje: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	Uvjeti: razina zanimanja 10, Basic Skill 9 i 1.000 zeny (može u dva dijela po 500).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	Što napraviti: uzmi paket u skladištu ceha (alberta_in 28,29), zapamti njegov broj, odnesi ga primatelju u Pronteri, Geffenu, Morrocu ili na Byalanu i vrati se s potvrdom.
+Mammonite: a very strong hit for zeny.	Mammonite: vrlo snažan udarac za zeny.
+Vending: your own shop.	Vending: tvoja vlastita trgovina.
+Pushcart: a cart.	Pushcart: kolica.
+Discount and Overcharge: buy cheaper, sell for more.	Discount i Overcharge: kupuj jeftinije, prodaj skuplje.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: možeš nositi više.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: udara gomilu kolicima.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	Sjekire: Battle Axe [3] od razine 3, Hammer [2] od razine 16, Buster [1] i Two-Handed Axe [1] od razine 30. Prodaju se u Alberti (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	I mačevi su dobri: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	Najzanimljivije počinje s drugim zanimanjem. Treba ti razina zanimanja 40 (možeš vježbati do 50) i nijedan slobodan bod vještina. Blacksmith: kovanje i snažna borba. Alchemist: napitci i homunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	Kuje oružje, jača grupu i sam udara vrlo snažno.
+Rebirth, Whitesmith	Ponovno rođenje, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	Gdje: Einbroch, ceh Blacksmith (ein_in01 18,28). Put: zračni brod iz Izludea u Juno, zatim domaći let.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	Ispiti: pitanja koja postavlja Geschupenschte (ein_in01 201,27) i četiri predmeta (na primjer 2 Star Dust, Skel-Bone, Zargon i Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	Zatim odnesi gotovo oružje kupcu u drugi grad i vrati se s potvrdom.
+Reward: Steel, the amount depends on how you passed the test.	Nagrada: Steel, količina ovisi o rezultatu testa.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: brži udarci sjekirom ili buzdovanom.
+Power-Thrust: more damage for the whole group.	Power-Thrust: više štete za cijelu grupu.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: veličina čudovišta nije važna.
+Maximize Power: always the strongest hit.	Maximize Power: uvijek najjači udarac.
+Hammer Fall: stuns around you.	Hammer Fall: omamljuje oko tebe.
+Smith...: forging elemental weapons.	Smith...: kovanje elementarnog oružja.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	Sjekira: Two-Handed Axe [1], Buster [1]. Buzdovan: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFPonovno rođenje, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: golema šteta kolicima za zeny.
+Cart Boost: faster running with a cart.	Cart Boost: brže trčanje s kolicima.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: sam rafinira oružje.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: još više štete.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	Kuha napitke, baca kiselinu i uzgaja homunculusa koji se bori uz njega.
+Rebirth, Creator	Ponovno rođenje, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	Gdje: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	Naknada od 50.000 zeny i jedna vrsta predmeta: 7 Berserk Potion, ili 100 Mini Furnace, ili 7.500 Fire Arrow. Umjesto toga mogu i Old Magicbook i Hammer of Blacksmith.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	Ispiti: računanje, kuhanje napitaka i zagonetka u laboratoriju.
+Reward: a recipe book.	Nagrada: knjiga recepata.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion i Potion Research: kuhanje napitaka.
+Acid Terror and Bomb: throwing bottles.	Acid Terror i Bomb: bacanje boca.
+Aid Potion: heals by throwing a potion.	Aid Potion: liječi bacanjem napitka.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus. Prvo riješi zadatak o homunculusu i nauči Basis of Life.
+Summon Flora: helper plants.	Summon Flora: biljke pomoćnice.
+Protection of equipment from breaking: four skills.	Zaštita opreme od lomljenja: četiri vještine.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	Mač: Scimitar [2], Haedonggum [1], Tsurugi [1]. Sjekira: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail ili Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FFPonovno rođenje, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: najjači napad bocama, uništava opremu.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: liječi područje napitcima.
+Full Protection: protects all the equipment at once.	Full Protection: štiti svu opremu odjednom.
+Cultivation: grows mushrooms and herbs.	Cultivation: uzgaja gljive i bilje.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	Brz je i teško ga je pogoditi. Udara dvaput, krade predmete čudovištima, skriva se. Živi od AGI: što ga je više, to te rjeđe pogađaju.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	Gdje: piramida u Morrocu, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	Što napraviti: naberi gljiva za 25 bodova: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	Ulaz u uzgajalište gljiva: reći će Guide, 141,125 kod piramide. Zatim daj gljive Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: ponekad dva uboda bodežom odjednom.
+Improve Dodge: you dodge more.	Improve Dodge: češće izbjegavaš udarce.
+Steal: steals an item from a monster.	Steal: krade predmet čudovištu.
+Hiding: hide.	Hiding: sakrij se.
+Envenom: a poison hit.	Envenom: otrovan udarac.
+Detoxify: removes poison.	Detoxify: uklanja otrov.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	Bodeži: Main Gauche [3] od razine 1, Stiletto [2] od razine 12, Gladius [2] i Damascus [1] od razine 24.
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes ili Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	Najzanimljivije počinje s drugim zanimanjem. Treba ti razina zanimanja 40 (možeš vježbati do 50) i nijedan slobodan bod vještina. Assassin: katari, otrovi i kritični pogoci. Rogue: krađa, luk i skidanje opreme neprijateljima.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	Najbrža šteta izbliza: katari, dva bodeža, otrov i nevidljivost.
+Rebirth, Assassin Cross	Ponovno rođenje, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	Gdje: ceh Assassin u pustinji kod Morroca (ulaz moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	Ispiti: pitanja, lov na navedena čudovišta i put kraj zamki do vođe ceha.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	Nagrada: oružje (katar ili bodež) i Necklace of Oblivion, koju dobivaš na kraju.
+Katar Mastery: more damage with a katar.	Katar Mastery: više štete katarom.
+Sonic Blow: eight hits at once.	Sonic Blow: osam udaraca odjednom.
+Righthand and Lefthand Mastery: two weapons.	Righthand i Lefthand Mastery: dva oružja.
+Cloaking: walking invisible along the walls.	Cloaking: hodaj nevidljivo uz zidove.
+Grimtooth: a ranged hit from hiding.	Grimtooth: napad na daljinu iz skrovišta.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison i Venom Splasher: otrov.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	Katar: Jur [2] od razine 18, Katar [1] i Jamadhar od razine 33. Prodaju se u Morrocu (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	Dva bodeža: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFPonovno rođenje, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: udarac na daljinu snagom i magijom zajedno.
+Meteor Assault: hits everyone around.	Meteor Assault: pogađa sve uokolo.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: smrtonosan otrov na oružju.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: još jači katar.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	Pun trikova: krade, kopira tuđe vještine, skida opremu neprijatelju i puca iz luka.
+Rebirth, Stalker	Ponovno rođenje, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	Gdje: ceh Rogue kod svjetionika Pharos (ulaz cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	Naknada od 10.000 zeny i četiri vrste predmeta, po 10 svake (na primjer Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	Ispiti: pitanja i put kroz polja s čudovištima do jednog od članova ceha.
+At job level 50 the reward is better: Gladius [3].	Na razini zanimanja 50 nagrada je bolja: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: snažan ubod u leđa.
+Gank: steals with every hit.	Gank: krade pri svakom pogotku.
+Mug: steals zeny.	Mug: krade zeny.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: četiri vještine koje skidaju oružje, štit, oklop i kacigu.
+Intimidate: copies a skill of the enemy.	Intimidate: kopira jednu vještinu neprijatelja.
+Stalk: walk hidden.	Stalk: hodaj skriveno.
+Haggle: discounts in shops.	Haggle: popusti u trgovinama.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	Bodež: Gladius [2], Damascus [1]. Mač: Haedonggum [1]. Luk: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes ili Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFPonovno rođenje, Stalker^000000
+Divest All: takes everything off at once.	Divest All: skida sve odjednom.
+Preserve: keeps the copied skill.	Preserve: zadržava kopiranu vještinu.
+Counter Instinct: returns magic and hits.	Counter Instinct: vraća magiju i udarce.
+Stealth: you stay unseen at the cost of SP.	Stealth: ostaješ izvan pogleda na račun SP.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	Golema čarobna šteta izdaleka. Malo zdravlja, zato drži razmak i biraj element na koji je čudovište slabo.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	Gdje: Geffen, ceh Mage, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	Što napraviti: skuhaj traženu otopinu u Mixing Machine (geffen_in 164,112). Recept je na Bookshelf odmah pokraj (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Trebaju ti Jellopy, Fluff, Milk i otapalo iz Payona (Dollshoi, pay_arche 122,100) ili Morroca (Ponka-Hontas, moc_ruins 91,150); stoji 50 zeny.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt i Lightning Bolt: jedna meta, tri elementa.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: vatreni zid zadržava čudovišta.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: brz udarac duha, dobar protiv nemrtvih.
+Frost Diver: freezes.	Frost Diver: zamrzava.
+Stone Curse: turns to stone.	Stone Curse: pretvara u kamen.
+Safety Wall: protection from close attacks.	Safety Wall: zaštita od napada izbliza.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP se brže vraća.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	Štapovi: Rod [3], Wand [2] i Staff [2] od razine 12, Arc Wand [1] od razine 24. Prodaju se u Geffenu (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I od razine 26 (MATK +125, INT +2), II od 40, III od 70 (nagrada za tečajeve Edena).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	Najzanimljivije počinje s drugim zanimanjem. Treba ti razina zanimanja 40 (možeš vježbati do 50) i nijedan slobodan bod vještina. Wizard: najjača magija po području. Sage: elementi za oružje i borba protiv čarobnjaka.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	Prekriva cijeli zaslon čarolijama. Nezamjenjiv ondje gdje je mnogo čudovišta.
+Rebirth, High Wizard	Ponovno rođenje, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	Gdje: toranj u Geffenu, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	Predmeti: po 10 Red, Blue i Yellow Gemstone, ili po 5 Red Blood, Crystal Blue, Green Live i Wind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	Zatim: pitanja o magiji i borba u areni protiv čudovišta raznih elemenata.
+Reward: 6 Blue Potion.	Nagrada: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: mećava, zamrzava.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: munje po području.
+Meteor Storm: meteors, stun.	Meteor Storm: meteori, omamljivanje.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: snažan udarac po jednoj meti.
+Quagmire: a swamp, slows down.	Quagmire: močvara, usporava.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall i Fire Pillar: obrana i zamka.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: zemlja, pogađa i skrivene.
+^0000FFRebirth, High Wizard^000000	^0000FFPonovno rođenje, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: sljedeća čarolija je jača.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: udarac duha s kletvom.
+Gravitation: a gravity field.	Gravitation: gravitacijsko polje.
+Soul Drain: gives SP back for kills.	Soul Drain: vraća SP za ubijene neprijatelje.
+Ganbantein: removes the traps and areas of others.	Ganbantein: uklanja tuđe zamke i područja.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	Učena magija: čara u hodu, daje oružju element i lomi tuđu magiju.
+Rebirth, Scholar	Ponovno rođenje, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	Gdje: Juno, akademija (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	Naknada od 70.000 zeny. Besplatno na razini zanimanja 50; Old Magicbook i Necklace of Wisdom snižavaju cijenu.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	Ispiti: pismeni ispit, borba i sastavak za profesora: po 1 Feather of Birds, Animal Skin, Trunk, Squid Ink i Empty Bottle.
+Reward: a Book.	Nagrada: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: sam čara boltove dok udaraš.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: element za oružje saveznika.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: elementarna područja.
+Free Cast: you can walk while casting.	Free Cast: možeš hodati dok čaraš.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel i Spell Break: uklanja buffove, prekida čaroliju.
+Dragonology: stronger against dragons.	Dragonology: jači protiv zmajeva.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	Knjiga: Book [3], Bible [2] od razine 27. Štap: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFPonovno rođenje, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: bolt dvaput.
+Fiber Lock: wraps the target in a web.	Fiber Lock: zapliće metu u mrežu.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: razmjenjuje SP sa saveznikom.
+Mind Breaker: lowers magic defense.	Mind Breaker: smanjuje čarobnu obranu.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: magla koja smeta strijelcima.
+^0000FFSpecial professions^000000	^0000FFPosebna zanimanja^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	Priziva duhove zaštitnike: svaki duh jača jedno od zanimanja saveznika. Bori se magijom Esma. Počinje kao Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	Prvo postani Taekwon Kid: Payon, Phoenix (payon 157,141). Treba ti razina zanimanja 9 i nijedan slobodan bod vještina; podigni još jednu osnovnu razinu i vrati mu se.
+Then job level 40 and no free skill points.	Zatim razina zanimanja 40 i nijedan slobodan bod vještina.
+Where: Morroc, Kid (morocc_in 174,30).	Gdje: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	Predmeti: po 1 3carat Diamond, Witherless Rose i Immortal Heart.
+Then talk to the Lost Soul and to Kid once more.	Zatim porazgovaraj s Lost Soul i još jednom s Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: duh za svako zanimanje, otvara mu nove mogućnosti.
+Kaizel: brings back to life after death.	Kaizel: vraća u život nakon smrti.
+Kahai: heals with every hit for SP.	Kahai: liječi svakim udarcem na račun SP.
+Kaite: reflects magic.	Kaite: odbija magiju.
+Estin, Estern and Esma: spirit magic.	Estin, Estern i Esma: magija duhova.
+Eska and Esk: make monsters stronger or weaker.	Eska i Esk: čine čudovišta jačima ili slabijima.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	Štap: Staff [2] od razine 12, Arc Wand [1] od razine 24.
+While you are a Taekwon, fight without a weapon.	Dok si Taekwon, bori se bez oružja.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	Ovo zanimanje nema sljedećeg zanimanja ni ponovnog rođenja. Vježbaj do osnovne razine 99 i skupljaj opremu.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	Baca shurikene, kunaije i zeny, skriva se u sjeni i čara trima elementima. Može se osloniti na snagu, okretnost ili magiju.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	Gdje: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	Uvjeti: Novice s razinom zanimanja 10 bez slobodnih bodova vještina.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	Predmeti: 5 Cyfar i 1 Phracon za Suspicious Guy u Einbrochu (einbroch 184,194). Vrati se kod Cougar Gai s njegovim odgovorom.
+Reward: Ashura.	Nagrada: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken i Throw Kunai: napadi na daljinu.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: veliki shuriken po području.
+Throw Zeny: damage for zeny.	Throw Zeny: šteta za zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: vatra, led i vjetar na jednu metu.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump i Cast-off Ciceda Shell: skok u sjeni i izbjegavanje.
+Final Strike: a hit that costs almost all your health.	Final Strike: udarac koji troši gotovo svo tvoje zdravlje.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	Ninja bodeži: Ashura [3], Murasame [1], Hakujin. Izrađuje ih Craftsman Kaibara od materijala (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	Veliki shuriken: Fuuma Shuriken Daisharin [3] od razine 42.
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard od razine 20, Thief Clothes, Shoes, Muffler. Zaliha shurikena i kunaija.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	Taekwon borba uz pomoć sunca, mjeseca i zvijezda. Mnogo jače udara na odabranim mapama i po odabranim čudovištima.
+Where: Payon, MooHyun (payon 215,102).	Gdje: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Predmeti za čovjeka u Comodu (comodo 172,231): po 1 Flame Heart, Mystic Frozen, Rough Wind i Great Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	Zatim tri gladijatora: sunca, mjeseca i zvijezda. Posljednjem treba 1 Star Crumb i 1 Star Dust.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: pamti tri mape.
+Hatred: remembers three enemies.	Hatred: pamti tri neprijatelja.
+Warmth: waves of heat around you, hit and push away.	Warmth: valovi topline oko tebe, udaraju i odguruju.
+Wrath: more damage to the remembered enemies.	Wrath: više štete zapamćenim neprijateljima.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: vrlo brzi udarci.
+Blessing: more experience on your maps.	Blessing: više iskustva na tvojim mapama.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	Knjiga: Book [3] od razine 14, Bible [2], Tablet [1] od razine 27.
+You can go without a weapon too: the kicks still work.	Može i bez oružja: udarci nogom i dalje rade.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit ili Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Novice koji je ostao Novice, ali je naučio vještine svih prvih zanimanja. Slab na početku, ali najsvestraniji.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	Gdje: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	Uvjeti: osnovna razina 45 i razina zanimanja 10, nijedan slobodan bod vještina.
+Items: 30 Resin and 30 Sticky Mucus.	Predmeti: 30 Resin i 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Kolica daje Kafra u Aldebaranu (aldebaran 54,238) za 1.900 zeny, treba ti vještina Pushcart.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Gotovo sve vještine zanimanja Swordman, Mage, Archer, Acolyte, Merchant i Thief.
+A good start: Bash, Double Attack, Improve Dodge.	Dobar početak: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	Za vlastitu podršku: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	Ili kao čarobnjak: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	Bodova nema dovoljno za sve, odaberi jedan put.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Oružje samo za Novice: Cinquedea [1] i Town Sword [1] od razine 30 (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	Od razine 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	Prije razine 45 bodež Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	Puca iz revolvera, puške, sačmarice, gatlinga i bacača granata. Skuplja novčiće i troši ih na snažne tehnike.
+Where: Master Miller (que_ng 152,167).	Gdje: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	Uvjeti: Novice s razinom zanimanja 10 s naučenim osnovnim vještinama.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Odnesi pismo u Payon, primatelj je The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	Predmeti za njega: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, zatim 1 Milk.
+Reward: a Six Shooter or a Branch.	Nagrada: Six Shooter ili Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: novčić za tehnike.
+Chain Action: two shots at once, revolver.	Chain Action: dva hica odjednom, revolver.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower i Desperado: rafal po meti i oko tebe, revolver.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking i Piercing Shot: precizni hici iz puške.
+Full Buster and Spread Attack: shotgun.	Full Buster i Spread Attack: sačmarica.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: brzina paljbe gatlinga.
+Ground Drift: mines from the grenade launcher.	Ground Drift: mine iz bacača granata.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	Puška: Branch [3] od razine 1, Cyclone [1] od razine 24.
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	Revolver: Six Shooter, Crimson Bolt [1] od razine 35.
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	Gatling: Rolling Stone [1] od razine 14, Black Rose [1] od razine 35.
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Prodaju se u Alberti (alberta_in 176,81) i Izludeu (izlude_in 72,102). Ondje kupi i metke.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; vatreno oružje ne treba štit.
+^0000FFTraveler's guide^000000	^0000FFVodič za putovanja^000000
+I will help you get anywhere. Where are we going?	Pomoći ću ti stići bilo kamo. Kamo idemo?
+Big cities	Veliki gradovi
+Distant lands	Daleke zemlje
+By airship	Zračnim brodom
+Islands and special places	Otoci i posebna mjesta
+The New World	Novi svijet
+^0000FFBig cities^000000	^0000FFVeliki gradovi^000000
+Near cities, by Kafra	Obližnji gradovi, s Kafrom
+The other cities, faster	Ostali gradovi, brže
+On foot	Pješice
+^0000FFNear cities, by Kafra^000000	^0000FFObližnji gradovi, s Kafrom^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra je najbrži način. Stoji kod svakih vrata Prontere. Cijene iz Prontere:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: po 1.200 zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1.800 zeny. Jeftinije brodom iz Izludea: Edgar (izlude 182,195), 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, zatim Aldebaran, ukupno 2.400 zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: još jedno presjedanje u Aldebaranu, ukupno 3.600 zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: preko Morroca, ukupno 3.000 zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: preko Morroca i Comoda, ukupno 4.800 zeny.
+^0000FFThe other cities, faster^000000	^0000FFOstali gradovi, brže^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: zračni brod do Juna, zatim domaći let.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: vlak iz Einbrocha, 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: međunarodni zračni brod, zatim jedna mapa pješice.
+Veins: on foot from Rachel.	Veins: pješice iz Rachela.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus u Aldebaranu (168,168), besplatno.
+Niflheim: on foot from Umbala.	Niflheim: pješice iz Umbale.
+^0000FFOn foot^000000	^0000FFPješice^000000
+^0000FFDistant lands^000000	^0000FFDaleke zemlje^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Brodovi iz Alberte, po 10.000 zeny, bez zadataka:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), samo na osnovnoj razini 99 i razini zanimanja 70.
+^0000FFBy airship^000000	^0000FFZračnim brodom^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	Svaki let stoji 1.200 zeny ili 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	Međunarodni: Izlude, Juno, Rachel. Ukrcaj u Izludeu (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	Domaći: Juno, Einbroch, Lighthalzen, Hugel. Let se bira u zračnoj luci u Junu kod Airport Staff.
+^0000FFIslands and special places^000000	^0000FFOtoci i posebna mjesta^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor u Izludeu (201,181), 150 zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal u Pronteri (114,77) ili Odgnalam u Izludeu (182,192) i Alberti (200,151), 1.000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: prvo pitaj za put Grandpa Turtle (alberta_in 23,104), zatim Sailor u Alberti (247,122), 10.000 zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman u Hugelu (209,109), 800 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper u Izludeu (171,185), samo za bračne parove, 100.000 zeny.
+^0000FFThe New World^000000	^0000FFNovi svijet^000000
+Teleporting cats of mid_camp	Teleport-mačke u mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage i El Dicastes nalaze se iza Pukotine. Kratak put, od razine 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer u Pronteri (124,76) odvest će te u sjedište Edena.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): pomozi trgovcima i plati 50.000 zeny.
+Cat (moc_fild20 368,197) takes you further.	Dalje te vodi Cat (moc_fild20 368,197).
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): odaberi To the other world!, i stižeš u kamp mid_camp.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	Dugi put: zadatak Ash Vacuum, počni kod Recruiter for the Brave u dvorcu Prontere (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFTeleport-mačke u mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide ili Manuk: mačka No.4 (mid_camp 207,234), 10.000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: mačka No.3 (spl_fild02 53,242), 55.000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: mačka No.2 (bif_fild02 293,325), 15.000 zeny. Kod vrata ispuni papire kod Immigration Officer (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: mačka No.5 (man_fild02 135,49), 20.000 zeny. Treba ti Ring of the Ancient Wise King i pozivnica.
+^0000FFAdventurer's guide^000000	^0000FFVodič za pustolove^000000
+Looking for a fight and a good loot? Ask me!	Tražiš borbu i dobar plijen? Pitaj mene!
+Free entry	Slobodan ulaz
+Paid entry	Ulaz uz plaćanje
+Entry after a quest	Ulaz nakon zadatka
+Where to get quests	Gdje uzeti zadatke
+^0000FFFree entry^000000	^0000FFSlobodan ulaz^000000
+Just come. See your coordinates with the /where command.	Samo dođi onamo. Svoje koordinate vidiš naredbom /where.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: polja Morroca, moc_fild04 219,327 i moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): otok, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 ili mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: toranj u Geffenu, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, kroz selo orkova in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, zatim glast_01
+Pyramid: moc_ruins 54,161	Piramida: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	Sfinga: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower i Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 te polja kod gradova Comodo i Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, zatim špilja jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, kat 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: otvoreni otvor u bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFUlaz uz plaćanje^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5.000 zeny; nakon zadatka koji daje Guide u tornju 3.000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10.000 zeny. Treba ti zadatak, vidi Ulaz nakon zadatka.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), besplatno.
+^0000FFEntry after a quest^000000	^0000FFUlaz nakon zadatka^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): pridruži se dobrovoljcima. Početak: Recruiter (prt_in 88,105). Ulaz: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: zadatak o Turtle Island. Početak: Grandpa Turtle (alberta_in 23,104), zatim Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: zadatak u Amatsu i Feudal Lord Permit u torbi. Početak: Gate Soldier (amatsu 164,174). Ulaz: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet u torbi. Ulaz: Hidden Cave (gef_fild09 296,59), zadatak Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: zadatak Kiel Hyre. Početak: Pub Master (yuno_in01 35,179). Ulaz: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: nosi Grandpa Beard, Geek Glasses i Laboratory Permit (zadatak lhz_cube). Ulaz: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: zadatak o hramu u Rachelu. Početak: Nemma (ra_temple 116,174). Ulaz: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, katovi 2-3: 40 Pestle, razina 60+ (zadatak Baba Yaga). Početak: Csar Alexsay III (mosk_in 131,92). Ulaz: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island i samostan: zadatak o Nameless Island. Početak: na međunarodnom zračnom brodu (airplane_01). Čamac: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Kamp kod Thor Volcano: zadatak Thor Volcano. Početak: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: zadatak u Splendide. Početak: Splendide Guard (spl_in01 32,306). Trag: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: nosi Ring of the Ancient Wise King, zadatak u El Dicastes. Početak: Soldier (mid_campin 111,120). Ulaz: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes preko Manuka: Ring of the Ancient Wise King i pozivnica. Početak: Guard Aello (mid_campin 93,114). Ulaz: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: legenda otoka Dewata (Shining Cendrawasih Feather). Početak: dew_fild01 57,274. Ulaz: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: bolnički zadatak u gradu Malaya. Početak: Nurse (malaya 55,72). Ulaz: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFGdje uzeti zadatke^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Grupa Eden: ploče sa zadacima prema razini, vidi Odakle početi?, Grupa Eden.
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	Lov: ploče Edena i NPC-ovi u gradovima. Napredak je u prozoru zadataka, Alt+U.
+Boards with a description stand at the entrance to most dungeons.	Na ulazu u većinu špilja stoje ploče s opisom.
+^0000FFSpecial quests^000000	^0000FFPosebni zadaci^000000
+You will not find these stories on any other server!	Ove priče nećeš naći ni na jednom drugom serveru!
+Services	Usluge
+Coins and tasks	Novčići i zadaci
+Hats and weapons	Šeširi i oružje
+Essences	Esencije
+^0000FFServices^000000	^0000FFUsluge^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173) mijenja jezik igre za cijeli račun.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing i Increase AGI razine 10, Magnificat, Gloria i Assumptio razine 5.
+Pets fight together with their master and give bonuses.	Ljubimci se bore uz svog vlasnika i daju bonuse.
+^0000FFCoins and tasks^000000	^0000FFNovčići i zadaci^000000
+Tasks of the Researcher	Istraživačevi zadaci
+Grandpa Panas	Djed Panas
+The Shady Dealer	Sumnjivi trgovac
+^0000FFTasks of the Researcher^000000	^0000FFIstraživačevi zadaci^000000
+Start: Researcher (geffen_in 161,38).	Početak: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	Treba ti: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	Nagrada: 1 Bronze Coin za svaki zadatak, novi zadatak svakog sata.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) mijenja novčiće: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, i natrag.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) trguje za Bronze Coin.
+^0000FFGrandpa Panas^000000	^0000FFDjed Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	Početak: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	Treba ti: 1 Candy, dovršeni zadaci Lost Child i Rachel Sanctuary.
+Reward: access to the Black Market.	Nagrada: pristup u Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	Poslušaj starca i pronađi vojnika Stepana kod mosta (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Pronađi Ivanov grob (orcsdun01 74,28) i vrati se Stepanu.
+Treat little Taras to a candy (rachel 191,57).	Počasti malog Tarasa bombonom (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	Porazgovaraj s Danylom u samostanu (ra_temin 170,148).
+Return to Grandpa Panas.	Vrati se djedu Panasu.
+^0000FFThe Shady Dealer^000000	^0000FFSumnjivi trgovac^000000
+Start: Shady Dealer (prt_in 239,102).	Početak: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	Treba ti: 1 Silver Coin.
+Reward: Jewel Box.	Nagrada: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFŠeširi i oružje^000000
+The Peco Master	Peco majstor
+The Bloody Branch	Bloody Branch
+The flying angel wings	Leteća anđeoska krila
+The story of capoeira	Priča o capoeiri
+The weeping widow	Uplakana udovica
+^0000FFThe Peco Master^000000	^0000FFPeco majstor^000000
+Start: Peco Master (aldebaran 177,102).	Početak: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	Treba ti: 10.000 Peco Peco Feather, 1 Halo, 1 Gold i Grand Peco Card za pokazati.
+Reward: Pecopeco Hairband.	Nagrada: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	Perje možeš donositi u dijelovima, majstor pamti koliko je primio.
+He only looks at the Grand Peco Card, the card stays with you.	Grand Peco Card samo pogleda, karta ostaje kod tebe.
+The hairband will bear your name.	Na traci za glavu pisat će tvoje ime.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	Početak: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	Treba ti: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol i 100 zeny.
+Reward: Bloody Branch.	Nagrada: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFLeteća anđeoska krila^000000
+Start: Old Dreamer (prt_in 156,24).	Početak: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	Treba ti: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	Nagrada: Flying Angel, brzina napada i trčanja +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	Stari pripovjedač u Aldebaranu (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	Redovnik u Payonu (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	Kovačev sin u Geffenu (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Duh kovača u Niflheimu (163,101): odbit će triput, ne odustaj.
+Return to the dreamer with the items.	Vrati se sanjaru s predmetima.
+^0000FFThe story of capoeira^000000	^0000FFPriča o capoeiri^000000
+Start: Master Rodrigo (umbala 67,144).	Početak: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	Nagrada: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Poslušaj tri starješine Umbale: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Uči od tri majstora u Comodu: pokret (190,162), glazba (160,280), udarac (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Vrati se Rodrigu i pobijedi uljeza u Comodu (79,344).
+Take the reward from Rodrigo.	Uzmi nagradu kod Rodriga.
+^0000FFThe weeping widow^000000	^0000FFUplakana udovica^000000
+Start: Weeping Widow (louyang 128,150).	Početak: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	Treba ti: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	Nagrada: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	Arhivar (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	Slijepi redovnik (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	Duh jezera daje ti nit (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Majstor Ten šije šešir (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFEsencije^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	Odaberi stranu u vječnom ratu: Sveti red, Familijari ili Likani. Esencija daje snagu, ali biraš samo jednom. Ako izgubiš relikviju, esencija ostaje kod tebe.
+The common beginning	Zajednički početak
+The Holy Order	Sveti red
+The Familiars	Familijari
+The Lycans	Likani
+^0000FFThe common beginning^000000	^0000FFZajednički početak^000000
+The beginning is the same for all three:	Početak je isti za sve tri strane:
+The library shelves (prt_in 176,66): find an old manuscript.	Police knjižnice (prt_in 176,66): pronađi stari rukopis.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	Vitezovi dvorca: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): pronađi 5 ulomaka na policama iznad i vrati mu se.
+^0000FFThe Holy Order^000000	^0000FFSveti red^000000
+Start: Holy Order Captain (prt_gld 160,77).	Početak: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	Treba ti: 1500 Wolf Claw i 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	Nagrada: Holy Order Relic: DEX +2, VIT +1, šteta i iskustvo +2% protiv životinja, bezobličnih, demona i nemrtvih.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	Stražar (prontera 235,42) pušta te do Recruiter Conrad.
+Sign the contract, listen to the story and bring the trophies.	Potpiši ugovor, poslušaj priču i donesi trofeje.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	Položi zakletvu pred pet starješina: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Vrati se Conradu.
+^0000FFThe Familiars^000000	^0000FFFamilijari^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	Početak: za 5 minuta opet Eugene, zatim Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	Treba ti: 6 Cursed Water, Sakkat, Coat i nešto zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	Nagrada: Familiar Power: STR +2, LUK +1, šteta i iskustvo +5% protiv životinja i bezobličnih.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, ovim redom: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	Batler (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	Pomozi njegovoj rodbini: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	Vrati se batleru, zatim te čeka Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFLikani^000000
+You need: 500 Meat and 10 Holy Water.	Treba ti: 500 Meat i 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	Nagrada: Lycan Fury: AGI +2, INT +1, šteta i iskustvo +5% protiv demona i nemrtvih.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), zatim Lucian, vođa čopora (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): pokaži mu put kroz prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).
+Return to Lucian.	Vrati se Lucianu.
+^0000FFQuests with rewards^000000	^0000FFZadaci s nagradama^000000
+What would you like to get? Choose the kind, then the page, then the item.	Što želiš dobiti? Odaberi vrstu, zatim stranicu, zatim predmet.
+Hats	Šeširi
+Masks and glasses	Maske i naočale
+Mouth	Usta
+Armor and the rest	Oklop i ostalo
+^0000FFHats (1/10)^000000	^0000FFŠeširi (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFŠeširi (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFŠeširi (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFŠeširi (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFŠeširi (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFŠeširi (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFŠeširi (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFŠeširi (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFŠeširi (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFŠeširi (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	Gdje: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	Treba ti: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	Gdje: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	Treba ti: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	Gdje: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	Treba ti: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	Gdje: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	Treba ti: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	Gdje: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	Treba ti: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	Gdje: Putnik (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	Treba ti: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	Gdje: Djevojka s ukrasima za kosu (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	Treba ti: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	Gdje: Djed (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	Treba ti: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	Treba ti: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	Gdje: Predstavnik Kafra Corp. (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	Treba ti: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	Gdje: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	Treba ti: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	Treba ti: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	Gdje: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	Treba ti: Kafra bodovi: 5.000, 7.000 ili 10.000.
+This is a lottery, the prize is random: you may get another item.	Ovo je lutrija, nagrada je nasumična: možeš dobiti drugi predmet.
+Where: Vagrant Cain, xmas (240,297).	Gdje: Skitnica Cain (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	Treba ti: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	Treba ti: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	Treba ti: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	Treba ti: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	Treba ti: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	Gdje: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	Treba ti: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	Treba ti: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	Treba ti: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	Gdje: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	Treba ti: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	Gdje: Mladić (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	Treba ti: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	Gdje: Trgovac (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	Treba ti: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	Treba ti: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	Gdje: Tajanstvena dama (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	Treba ti: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	Gdje: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	Treba ti: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	Treba ti: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	Gdje: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	Treba ti: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	Gdje: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	Treba ti: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	Treba ti: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	Gdje: Crna sjena (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	Treba ti: Empty Test Tube.
+Only at level 99/70.	Samo na razini 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	Porazgovaraj s ribom Fishee, uzmi uzorak vode iz lokve koju spomene (bif_fild02) i vrati se.
+Where: Arjen, geffen (129,148).	Gdje: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	Treba ti: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	Gdje: Djevojka iz Brasilisa (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	Treba ti: Lotus.
+Where: Old dreamer, prt_in (156,24).	Gdje: Stari sanjar (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	Treba ti: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	Treba ti: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	Gdje: Putnik (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	Treba ti: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	Gdje: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	Treba ti: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	Gdje: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	Treba ti: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	Treba ti: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	Treba ti: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	Gdje: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	Treba ti: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	Gdje: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	Treba ti: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	Gdje: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	Treba ti: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	Gdje: Plemenski poglavica Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	Treba ti: 15 Cendrawasih Feather.
+Level 60+.	Razina 60+.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	Poslušaj razgovor kod kolibe (dew_fild01 57,274), porazgovaraj s mudracem Kashyapa (dew_in01 22,48) i s poglavicom.
+Hand over the feathers and go to Kashyapa.	Predaj perje i idi kod Kashyapa.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	Zatim redom odnesi Satay: ratniku (dew_fild01 78,288), upravitelju plemena (dew_fild01 185,300), stražaru Krakataua (dewata 235,56), upravitelju hrama (dewata 78,192).
+Return to the chief after each one.	Nakon svakoga se vrati poglavici.
+Where: Nine Tail, pay_dun03 (48,84).	Gdje: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	Treba ti: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	Treba ti: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	Gdje: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	Treba ti: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	Treba ti: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	Treba ti: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	Treba ti: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	Gdje: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	Treba ti: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	Gdje: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	Treba ti: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	Gdje: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	Treba ti: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	Gdje: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	Treba ti: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Počni kod stražara Eclagea (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	Zatim Yube (eclage 191,200): Yube mijenja Dustball za svijeće.
+Glaces (283,275): the candles.	Glaces (283,275): svijeće.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Pitaj koliko godina imaju Shul (265,166), Tato (137,169) i Moreng (266,216).
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	Starac (ecl_in01 60,71), putnik (ecl_fild01 97,315), prodavač torbi (ecl_in01 70,88), opet Moreng i Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Kuća Yube (ulaz eclage 292,265): Yube, poštar (ecl_in01 44,53), Oliver (žirevi), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	Gdje: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	Treba ti: bilo koliko Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	Treba ti: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	Treba ti: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	Gdje: Majstor Peco (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	Treba ti: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	Gdje: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	Treba ti: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	Gdje: Učitelj (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	Treba ti: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	Gdje: Baka (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	Treba ti: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	Treba ti: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	Treba ti: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	Gdje: Bogata djevojka (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	Treba ti: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	Gdje: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	Treba ti: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	Gdje: Čudan tip (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	Treba ti: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	Treba ti: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	Gdje: Lijepa Lindsay (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	Treba ti: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	Treba ti: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	Treba ti: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	Treba ti: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	Gdje: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	Treba ti: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	Treba ti: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	Treba ti: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	Treba ti: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	Gdje: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	Treba ti: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	Gdje: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	Treba ti: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	Gdje: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	Treba ti: po jedna karta: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	Prvo poslušaj priču i pristani.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	Predaj sve i dolazi iznova: šansa 1 od 10 mora uspjeti dvaput.
+Where: Mater, einbech (70,222).	Gdje: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	Treba ti: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	Treba ti: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	Treba ti: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	Gdje: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	Treba ti: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFMaske i naočale (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFMaske i naočale (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	Gdje: Mišićavac (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	Treba ti: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	Gdje: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	Treba ti: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	Treba ti: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	Gdje: Alkemičar (Alchemist), moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	Treba ti: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	Treba ti: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	Gdje: ? (bezimeni NPC), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	Treba ti: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	Treba ti: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	Gdje: Smile pomoćnik (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	Treba ti: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	Treba ti: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	Treba ti: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	Gdje: Kovač (Blacksmith), geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	Treba ti: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFUsta^000000
+Where: Boy, lighthalzen (360,313).	Gdje: Dječak (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	Treba ti: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	Gdje: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	Treba ti: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	Gdje: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	Treba ti: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	Ovo je zadatak Familijara, svi koraci su u Posebni zadaci, Esencije.
+Where: Recruiter Conrad, prt_in (116,20).	Gdje: Regruter Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	Treba ti: bilo koliko Wolf Claw, bilo koliko Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	Gdje: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	Treba ti: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	Ovo je zadatak Likana, svi koraci su u Posebni zadaci, Esencije.
+Where: Boy, payon_in02 (25,71).	Gdje: Dječak (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	Treba ti: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFOružje^000000
+Daggers	Bodeži
+Swords	Mačevi
+Spears	Koplja
+Axes	Sjekire
+Maces and staves	Buzdovani i štapovi
+Bows	Lukovi
+Knuckles	Bokseri
+Instruments, whips and books	Instrumenti, bičevi i knjige
+Guns	Vatreno oružje
+Shurikens and the rest	Shurikeni i ostalo
+^0000FFDaggers (1/3)^000000	^0000FFBodeži (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFBodeži (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFBodeži (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	Gdje: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	Treba ti: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Nagrada za to što postaneš Ninja, koraci su u Odakle početi?, Odabir zanimanja.
+Where: Craftsman Kaibara, que_ng (72,34).	Gdje: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	Treba ti: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	Gdje: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Muscovite, Agate, Citrine.
+Level 80+.	Razina 80+.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	Porazgovaraj s NPC-om, zatim Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	Vrati se i upiši točno: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	Predaj predmete i opet idi kod Bill Thayer, reći će koje kamenje.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	Pobijedi u kamen, škare, papir 2 puta od 3 (ako izgubiš, minus 30 kamenja).
+You get one of the two: Byeollungum or Combat Knife.	Dobit ćeš jedno od dvoje: Byeollungum ili Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	Dobit ćeš jedno od dvoje: Exorciser ili Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	Gdje: Član guilda Rogue (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	Treba ti: zadatak za zanimanje Rogue.
+Given together with the profession if your job level is 40-49.	Daje se uz zanimanje ako ti je razina zanimanja 40-49.
+Given together with the profession if you come at job level 50.	Daje se uz zanimanje ako dođeš na razini zanimanja 50.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	Treba ti: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	Gdje: Tajanstveni muškarac (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	Treba ti: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	Gdje: Mladić (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	Treba ti: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	Treba ti: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	Treba ti: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	Gdje: nož na tlu, gon_fild01 (245,257).
+You need: nothing.	Treba ti: ništa.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Porazgovaraj s Han Ran Jiao (gonryun 237,226), zatim podigni nož na ovom polju.
+You can keep the knife or give it back and get potions.	Nož možeš zadržati ili ga vratiti i dobiti napitke.
+Where: Digotz, lhz_in02 (201,210).	Gdje: Digotz, lhz_in02 (201,210).
+Level 50+.	Razina 50+.
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Porazgovaraj s Digotz i Maku (lighthalzen 337,232), hodaj od jednog do drugog dok te ne pošalju u Juno.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	Ondje su studenti (yuno_in04 107,14 and 96,106) i knjiga (yuno_in04 168,117) s Friend's Diary.
+Take the diary to Maku and return to Digotz.	Odnesi dnevnik kod Maku i vrati se kod Digotz.
+Where: Hibilaithan, umbala (163,257).	Gdje: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Muscovite.
+Level 70+.	Razina 70+.
+The NPC thinks of a monster.	NPC zamisli čudovište.
+If you guess it, you get the weapon.	Ako pogodiš, dobivaš oružje.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	Ako ne, minus 10 kamenja, pokušaj ponovno. Treba ti zadatak o jeziku Umbale (poglavica, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	Gdje: Sumnjivac (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	Treba ti: 9,400 zeny.
+The NPC simply sells it.	NPC ga jednostavno prodaje.
+Where: Thief Trainer, moc_ruins (66,164).	Gdje: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	Treba ti: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Lekcija za Thief: poslušaj trenera i riješi zadatke.
+Where: Master Weapon Craftsman, que_ng (23,70).	Gdje: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	Treba ti: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	Treba ti: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFMačevi (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFMačevi (2/2)^000000
+Where: Tabezthan, um_in (156,77).	Gdje: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	Gdje: Sir Gray, prt_in (87,92).
+You need: Steel.	Treba ti: Steel.
+Where: Hein, niflheim (187,280).	Gdje: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	Vrati se i upiši točno: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	Dobit ćeš jedno od dvoje: Dragon Slayer ili Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	Dobit ćeš jedno od dvoje: Edge ili Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	Treba ti: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	Treba ti: mnogo predmeta u svakom koraku.
+The long quest of the Doomed Swords.	Dugi zadatak o Mačevima Sudnjeg dana.
+Level 26+, job level 21+.	Razina 26+, razina zanimanja 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	Korak 1, Comodo: turisti (comodo 206,310), poglavica (cmd_in02 32,140), opet turisti, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), opet Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	Korak 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, zatim Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	Korak 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, zatim 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	Koliba (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	Korak 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	Starac (payon 248,159): 20 Yellow Potion, zatim Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	Korak 5: mladić: točno 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	Nagrada je nasumična: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	Gdje: Kovač (Blacksmith), geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	Treba ti: Green Potion, Yggdrasil Seed, do 3 Aloe, do 10 Witched Starsand, do 5 Burning Heart, do 5 Ice Cubic, ponekad Witherless Rose; na kraju Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Level 51+.	Razina 51+.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: poglavar (gon_in 17,93), gazdarica (152,35), mamuran gost (165,16, Green Potion), opet poglavar.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	Pronađi tragove u gon_dun01, gon_dun02 i gon_dun03, zatim tijelo (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	Vrati se poglavaru, od njega strancu (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Kovač u Geffenu, djevojka (geffen_in 106,106), mladić (prontera 275,86), djevojka (yuno 208,164), vrata (yuno_in01 104,94) i liječnik (yuno_in01 99,101), koji izrađuje Aloevera.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	Odnesi ga djevojci u Geffenu i vrati se kovaču s materijalima.
+Where: Bazo, umbala (117,285).	Gdje: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Citrine.
+If you do not, minus 10 stones, try again.	Ako ne, minus 10 kamenja, pokušaj ponovno.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	Treba ti: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	Treba ti: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	Gdje: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	Treba ti: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	Gdje: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Obuka za Swordman: Bash 10, zatim Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	Usput nosiš poruku vitezu, on je Dequ'ee (geffen 154,143).
+You get the sword at the end.	Mač dobivaš na kraju.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	Gdje: škrinja s blagom, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	Treba ti: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	Zadatak o blagu na Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	Odrpanac (morocc 143,63), banda Z (morocc 102,298), škrinja (moc_fild18 108,116), opet banda Z, skriveni čovjek (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	Dođi do škrinje u grupi od 2 ili više i upiši OpenSesame.
+If it does not open, type UnlockTreasure.	Ako se ne otvori, upiši UnlockTreasure.
+^0000FFSpears^000000	^0000FFKoplja^000000
+Where: Kayron, niflheim (240,193).	Gdje: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	Vrati se i upiši točno: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	Dobit ćeš jedno od dvoje: Longinus's Spear ili Brionac.
+Where: Reyghema, niflheim (99,268).	Gdje: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	Vrati se i upiši točno: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	Dobit ćeš jedno od dvoje: Tjungkuletti ili Brocca.
+^0000FFAxes^000000	^0000FFSjekire^000000
+Where: Guarnien, alberta_in (70,51).	Gdje: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Obuka za Merchant: Enlarge Weight Limit 4 i Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	Dobit ćeš jedno od dvoje: Great Axe ili Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	Treba ti: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Pyroxene.
+Where: Gomer, yuno (179,174).	Gdje: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	Treba ti: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Za Blacksmith i Whitesmith.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	Donesi sve i odaberi zadnju mogućnost. Vratit će ti 150 Steel, a uz sjekiru dobivaš i Pile Bunker.
+^0000FFMaces and staves^000000	^0000FFBuzdovani i štapovi^000000
+Where: Priest Praupin, prt_church (179,15).	Gdje: Priest Praupin, prt_church (179,15).
+You need: Receipt.	Treba ti: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Obuka za Acolyte: potvrdu daje Sister Aste (prt_monk 230,106) na kraju lekcija.
+Give it to Praupin and choose Clubs.	Daj je Praupin i odaberi Clubs.
+You need: 2000 Bloody Coin.	Treba ti: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	Treba ti: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	Treba ti: prvo 10 Gold, 50 Steel, 10 Emperium; zatim 30 kamenja: Turquoise.
+Give it to Praupin and choose Maces.	Daj je Praupin i odaberi Maces.
+Where: New Mage Manager, geffen (67,180).	Gdje: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	Treba ti: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Obuka za Mage: poslušaj lekcije i donesi 10 Chrysalis.
+You get the staff after the last lesson.	Štap dobivaš nakon zadnje lekcije.
+^0000FFBows^000000	^0000FFLukovi^000000
+Where: Archer Guildsman, payon_in02 (64,71).	Gdje: Član guilda Archera (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	Treba ti: bilo koliko Fine-grained Trunk, bilo koliko Solid Trunk, bilo koliko Barren Trunk, bilo koliko Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	Gdje: Član guilda Hunter (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	Treba ti: zadatak za zanimanje Hunter.
+Where: Raiden Karus, pay_arche (103,165).	Gdje: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	Treba ti: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Obuka za Archer, razina zanimanja 5-39: Owl's Eye 3, zatim Vulture's Eye i Double Strafe.
+The materials drop in the Byalan dungeon.	Materijali ispadaju u špilji na Byalanu.
+You need: Necklace of Wisdom.	Treba ti: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	Treba ti: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, zatim po 30 svakog kamena: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	Dobit ćeš jedno od dvoje: Berserk ili Rudra Bow.
+^0000FFKnuckles^000000	^0000FFBokseri^000000
+Where: Master Rodrigo, umbala (67,144).	Gdje: Majstor Rodrigo (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	Ovo je Priča o capoeiri, svi koraci su u Posebni zadaci, Šeširi i oružje.
+Where: Sensei Moohae, monk_in (99,58).	Gdje: Sensei Moohae, monk_in (99,58).
+You need: the Monk profession quest.	Treba ti: zadatak za zanimanje Monk.
+^0000FFInstruments, whips and books^000000	^0000FFInstrumenti, bičevi i knjige^000000
+Where: High Bishop, prt_church (16,41).	Gdje: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	Treba ti: zadatak za zanimanje Priest.
+Where: History Professor, yuno_in03 (62,176).	Gdje: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	Treba ti: zadatak za zanimanje Sage.
+Given during the exam by the history professor.	Daje ga profesor povijesti tijekom ispita.
+Where: Biology Professor, yuno_in03 (32,102).	Gdje: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	Daje ga profesor biologije tijekom ispita.
+Where: Physics Professor, yuno_in03 (244,31).	Gdje: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	Daje ga profesor fizike tijekom ispita.
+Where: Bijou, job_duncer (95,93).	Gdje: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	Treba ti: zadatak za zanimanje Dancer.
+Where: Calla, ein_in01 (31,138).	Gdje: Calla, ein_in01 (31,138).
+You need: Flower.	Treba ti: Flower.
+^0000FFGuns (1/2)^000000	^0000FFVatreno oružje (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFVatreno oružje (2/2)^000000
+Where: Lab Director, que_ng (149,178).	Gdje: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	Treba ti: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	Gdje: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	Treba ti: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	Treba ti: Butcher u torbi.
+Gunslinger, level 68+.	Gunslinger, razina 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Pokaži Butcher: NPC će ga slomiti i umjesto njega dati Crimson Bolt.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Da vratiš Butcher, donesi 30 kugli iste vrste kod Lab Director (que_ng 149,178), zatim kod Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal i sam Crimson Bolt.
+Where: Vanessa, que_ng (185,180).	Gdje: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	Treba ti: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	Treba ti: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	Treba ti: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Gunslinger, level 55+.	Gunslinger, razina 55+.
+Ask about the Drifter, bring everything and come once more.	Pitaj za Drifter, donesi sve i dođi još jednom.
+Where: Garrison, que_ng (182,85).	Gdje: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	Treba ti: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	Treba ti: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	Treba ti: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	Gdje: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	Treba ti: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFShurikeni i ostalo^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	Treba ti: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	Gdje: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	Treba ti: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	Treba ti: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	Treba ti: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	Treba ti: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	Gdje: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Treba ti: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Treba ti: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	Treba ti: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	Treba ti: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFOklop i ostalo^000000
+Body armor	Oklop za tijelo
+Shields	Štitovi
+Garments	Plaštevi
+Footwear	Obuća
+Accessories	Dodaci
+^0000FFBody armor^000000	^0000FFOklop za tijelo^000000
+Where: Master Tailor, mora (105,176).	Gdje: Majstor krojač (Master Tailor), mora (105,176).
+You need: Mora Coin.	Treba ti: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	Gdje: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	Treba ti: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Sljedeći dio obuke za Mage: posao za ceh Thief (Eirhan u piramidi u Morrocu).
+You also get 3,000 zeny.	Dobit ćeš i 3.000 zeny.
+You need: Special Ninja Suit [1], 10 Dark Piece.	Treba ti: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	Gdje: Instruktor vodiča (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	Treba ti: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	Treba ti: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Prve lekcije u sjedištu Edena, vidi Odakle početi?, Grupa Eden.
+^0000FFShields^000000	^0000FFŠtitovi^000000
+Where: Boshuu, que_ng (28,50).	Gdje: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	Treba ti: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	Treba ti: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	Gdje: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	Treba ti: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	Gdje: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	Treba ti: Improved Arm Guard bez utora, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Za Ninja. Šansa je 3 od 5, ako ne uspije, gubiš materijale.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	Njegov brat Basshu (que_ng 28,45) izrađuje štit bez utora: Arm Guard, Mirror Shield, 20.000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	Treba ti: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFPlaštevi^000000
+Where: Fallen Angel, mal_in01 (15,16).	Gdje: Pali anđeo (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	Treba ti: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	Gdje: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	Treba ti: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	Gdje: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	Treba ti: bilo koliko Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	Gdje: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	Treba ti: 930 zeny.
+Where: Strife, prontera (216,70).	Gdje: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	Porazgovaraj s ovim NPC-om dok si još Novice i reci da želiš više snage.
+Take a profession and return.	Uzmi zanimanje i vrati se.
+The first lesson of the Swordman training: learn Bash 10 and return.	Prva lekcija obuke za Swordman: nauči Bash 10 i vrati se.
+^0000FFFootwear^000000	^0000FFObuća^000000
+Where: The Blacksmith, moscovia (178,127).	Gdje: Kovač (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	Treba ti: 25 Steel.
+Where: Chief, gon_in (17,93).	Gdje: Poglavica (Chief), gon_in (17,93).
+You need: Haedonggum [1].	Treba ti: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	Gdje: Huginov batler (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	Treba ti: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFDodaci (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFDodaci (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFDodaci (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	Gdje: Ministar Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	Treba ti: 3 Proof Of Sapha's Honor, po 10 Hard Bloodstain, Frozen Piece Of Skin i Cursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), mačka BK (dic_fild01 231,174), pukotina, opet Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	Skupi 3 Proof, preuzima ih Adventurer Clerk (dic_in01 42,264), i popni se ministru.
+Do the task of his assistant (dic_in01 294,276) and return.	Riješi zadatak njegova pomoćnika (dic_in01 294,276) i vrati se.
+Where: Frede, dic_in01 (165,104).	Gdje: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	Treba ti: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, treba ti Ring of the Ancient Wise King.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	Pomozi Frede na ulici (dicastes01 117,262), zatim posjeti njezine prijatelje u špilji: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Bradium daje Bouy (dic_in01 349,129), odnesi ga prijateljima i vrati se.
+Where: Chief Balrog, morocc (159,113).	Gdje: Poglavica Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	Treba ti: 30 Live Coal, zatim 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Počni kod Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	Daj materijale zapovjedniku i pokaži njegov papir stražaru (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	Na moc_fild21 (178,239) pobijedi vod zla i uzmi Piece of Morocc Skin u pukotini.
+Return and choose one reward of three. This one: HP +50 and attack speed.	Vrati se i odaberi jednu nagradu od tri. Ova: HP +50 i brzina napada.
+Return and choose one reward of three. This one: CRI +5.	Vrati se i odaberi jednu nagradu od tri. Ova: CRI +5.
+Where: Fisherman, ayothaya (253,99).	Gdje: Ribar (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	Treba ti: 1 Monster Food i 50 zeny po pokušaju.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Počni kod Powerful-Looking Woman (ayothaya 233,105), zatim idi u ribolov.
+The catch is random.	Ulov je nasumičan.
+When you catch an Engagement Ring, the fishing is over.	Kad upecaš Engagement Ring, ribolov je gotov.
+Where: Hiel, ecl_in04 (109,215).	Gdje: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	Treba ti: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	Gdje: skriveno mjesto, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	Treba ti: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	Gdje: Načelnik stožera (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	Treba ti: pomozi stanovnicima Eclagea.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	Porazgovaraj s putnicima (ecl_in01 32,52) i stražarom (ecl_in01 82,70), zatim s Chief of Staff i Mayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	Obavi jedan od poslova: Roy (ecl_fild01 205,86), Leo (eclage 112,40) ili stražar (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	Vrati se gradonačelniku, zatim kod Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	Gdje: Ravnatelj Cat Gamers (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	Porazgovaraj s direktorom, čudnom mačkom (malangdo 127,111) i igračima: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	Pristani biti partner za vježbu i vrati se za sat vremena.
+Where: Aged Stranger, mosk_fild01 (86,104).	Gdje: Stari stranac (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	Treba ti: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, zatim 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	Zadatak o otoku kitu.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), putovanje njegovim brodom.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	Na otoku porazgovaraj sa strancem, isplovi još jednom, donesi materijale i dolazi dok ne završi.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	Treba ti: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	Gdje: kutija u kocki, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	Pretraži sobu (lhz_cube): papiri, slika, kutija, bačva, generator, stol, krevet, trofej, ormar i tikvica.
+You will find three shapes.	Naći ćeš tri oblika.
+At the box type Oval, Cube and Polygon, each into its own hole.	Kod kutije upiši Oval, Cube i Polygon, svaki u svoj otvor.
+Where: Adventurer Clerk, dic_in01 (42,264).	Gdje: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	Treba ti: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	Prvo riješi zadatak ekspedicije u kampu (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) šalje te izaslanicima naroda Sapha.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Porazgovaraj s Vyhannus, zatim s Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	Stigni u El Dicastes i prijavi se kod službenika.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	Gdje: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	Treba ti: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	Gdje: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	Treba ti: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	Treba ti: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	Gdje: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	Treba ti: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	Prvo se pridruži ekspediciji (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	Jezikoslovac (mid_campin 168,82), čarobnjak (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	Drago kamenje leži u poljima: crveno spl_fild02 (27,218), plavo man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	Odnesi ga čarobnjaku, vrati se jezikoslovcu i mehaničaru.
+The mage again: you need an Unidentified Mineral.	Opet čarobnjak: treba ti Unidentified Mineral.
+Give the stone to the mechanic and come in an hour.	Daj kamen mehaničaru i dođi za sat vremena.
+Return and choose one reward of three. This one: SP +50 and faster casting.	Vrati se i odaberi jednu nagradu od tri. Ova: SP +50 i brže čaranje.
+Where: Bishop, prt_church (100,128).	Gdje: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	Treba ti: mladoženja: Tuxedo, 1,300,000 zeny, Diamond Ring; mladenka: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	Vjenčanje: razina 45+.
+Both sign up, make a group of two and come to the bishop.	Oboje se prijavljuju, čine grupu od dvoje i dolaze biskupu.
+^0000FFOur features^000000	^0000FFNaše posebnosti^000000
+Elemental mark	Elementarna oznaka
+Onslaught	Nalet
+Auto-trade	Automatska trgovina
+Mercenaries	Plaćenici
+Refining	Rafiniranje
+Enchanting	Začaravanje
+Renting	Najam predmeta
+Web bank and web market	Web-banka i web-tržnica
+Storages by command	Skladišta naredbom
+^0000FFElemental mark^000000	^0000FFElementarna oznaka^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	Udari čudovište pogrešnim elementom, i sljedeći udarac u njegovu slabost bit će dvostruko jači!
+How the mark works	Kako oznaka radi
+Rules of the mark	Pravila oznake
+^0000FFHow the mark works^000000	^0000FFKako oznaka radi^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	Pogodak elementom koji je slab protiv čudovišta (manje od 100%) stavlja na njega oznaku !.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	Sljedeći pogodak skida oznaku. Ako je njegov element jak protiv čudovišta (više od 100%), šteta se udvostručuje: 150% postaje 300%, 200% postaje 400%.
+Your companion can make the hit too.	Pogoditi može i tvoj saveznik.
+Example: hit a water monster with fire, then with wind.	Primjer: udari vodeno čudovište vatrom, zatim vjetrom.
+^0000FFRules of the mark^000000	^0000FFPravila oznake^000000
+The mark lasts until the next hit.	Oznaka traje do sljedećeg pogotka.
+A miss does not remove it.	Promašaj je ne skida.
+Works with magic too.	Radi i s magijom.
+Only against monsters, not on players and not in castles.	Samo protiv čudovišta, ne na igračima i ne u dvorcima.
+^0000FFOnslaught^000000	^0000FFNalet^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	Udaraj isto čudovište svojim oružjem, i svaki će udarac biti jači od prethodnog!
+How the onslaught works	Kako nalet radi
+When the streak is reset	Kada se niz prekida
+^0000FFHow the onslaught works^000000	^0000FFKako nalet radi^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	Svaki udarac koji pogodi dodaje 15% napada: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	Granica je 200%, dosežeš je 8. udarcem zaredom.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	Napadačka vještina oružjem uzima skupljenu snagu, i niz počinje ispočetka. Zato se zaleti običnim udarcima i završi snažnom vještinom!
+A miss takes away one step.	Promašaj oduzima jedan korak.
+^0000FFWhen the streak is reset^000000	^0000FFKada se niz prekida^000000
+You hit another monster.	Udarac je pogodio drugo čudovište.
+You used an attack skill with a weapon.	Koristiš napadačku vještinu oružjem.
+You changed the weapon or the arrows.	Mijenjaš oružje ili strijele.
+You died, teleported or left for another map.	Umireš, teleportiraš se ili prelaziš na drugu mapu.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	Magija ne troši niz. Radi samo protiv čudovišta i zbraja se s elementarnom oznakom.
+^0000FFAuto-trade^000000	^0000FFAutomatska trgovina^000000
+Your shop trades while you sleep!	Tvoja trgovina radi dok spavaš!
+How to turn it on	Kako je uključiti
+What you should know	Dobro je znati
+^0000FFHow to turn it on^000000	^0000FFKako je uključiti^000000
+You need a Merchant, a cart and the Vending skill.	Trebaju ti Merchant, kolica i vještina Vending.
+Open the shop as usual.	Otvori trgovinu kao i obično.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	Upiši @autotrade ili @at u chat. Igra se zatvara, a lik ostaje stajati i trgovati.
+^0000FFWhat you should know^000000	^0000FFDobro je znati^000000
+Only this character trades. You can play any other character of the same account at the same time.	Trguje samo ovaj lik. Istodobno možeš igrati bilo kojim drugim likom na istom računu.
+The shop stands until everything is sold or until you log in with this character.	Trgovina stoji dok se sve ne proda ili dok se ne prijaviš ovim likom.
+A server restart does no harm to the shop.	Ponovno pokretanje servera ne šteti trgovini.
+You get the zeny at once.	Zeny dobivaš odmah.
+The play time limit is not spent.	Ograničenje igranja se ne troši.
+^0000FFMercenaries^000000	^0000FFPlaćenici^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	Unajmi borca na 30 minuta, i borit će se uz tebe!
+Where to hire	Gdje unajmiti
+Ranks and prices	Rangovi i cijene
+Loyalty	Odanost
+^0000FFWhere to hire^000000	^0000FFGdje unajmiti^000000
+Spearmen: Prontera (41,337).	Kopljanici: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	Strijelci: selo strijelaca kod Payona (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	Mačevaoci: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	Pokraj svakoga stoji trgovac napitcima za plaćenike.
+^0000FFRanks and prices^000000	^0000FFRangovi i cijene^000000
+Rank 1: from level 15, 7,000 zeny.	Rang 1: od razine 15, 7.000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	Rang 2: od 25, 14.000. Rang 3: od 35, 21.000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	Rang 4: od 45, 28.000. Rang 5: od 55, 35.000. Rang 6: od 65, 42.000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	Rang 7: od 75, 49.000 i odanost 50. Rang 8: od 85, 56.000 i odanost 100.
+Rank 9: from 90, 63,000 and loyalty 300.	Rang 9: od 90, 63.000 i odanost 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	Rang 10: od 95, bez zeny, ali troši 400 odanosti (treba ti 500).
+^0000FFLoyalty^000000	^0000FFOdanost^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	Raste kad plaćenik ubija čudovišta svoje razine i više: 66 takvih daje 1 bod.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	Slaba čudovišta (10 ili više razina niže) ne računaju se, jaka se računaju višestruko.
+If the mercenary dies: minus 1 point.	Ako plaćenik pogine: minus 1 bod.
+Each guild has its own score. See it with the @merc command.	Svaki ceh ima svoj račun. Pogledaj ga naredbom @merc.
+^0000FFRefining^000000	^0000FFRafiniranje^000000
+Weapons and armor can be refined up to +20.	Oružje i oklop mogu se rafinirati do +20.
+What you need to refine	Što treba za rafiniranje
+The safe limit	Sigurna granica
+HD protection	HD zaštita
+^0000FFWhat you need to refine^000000	^0000FFŠto treba za rafiniranje^000000
+Weapon: Oridecon, from +11 Bradium too.	Oružje: Oridecon, od +11 i Bradium.
+Armor: Elunium, from +11 Carnium too.	Oklop: Elunium, od +11 i Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	Kovačeva naknada: oružje razine 1 50 zeny, razine 2 200, razine 3 5.000, razine 4 20.000, oklop 2.000.
+^0000FFThe safe limit^000000	^0000FFSigurna granica^000000
+Armor and level 4 weapons: up to +4.	Oklop i oružje razine 4: do +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	Oružje razine 3: do +5, razine 2: do +6, razine 1: do +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	Nakon toga šansa pada sa 60% na 10% (oružje razine 1-3: na 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX i LUK povećavaju šansu. Kovač je uvijek pokaže prije pokušaja.
+^0000FFHD protection^000000	^0000FFHD zaštita^000000
+A normal refine breaks the item if it fails.	Obično rafiniranje uništava predmet ako ne uspije.
+With HD materials the item does not break, it loses 3 levels.	S HD materijalima predmet se ne lomi, gubi 3 razine.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	Oružje: HD Oridecon i HD Bradium. Oklop: HD Elunium i HD Carnium.
+^0000FFEnchanting^000000	^0000FFZačaravanje^000000
+An enchantment adds random bonuses to an item. The item never breaks!	Čarolija daje predmetu nasumične bonuse. Predmet se nikad ne lomi!
+How enchanting works	Kako začaravanje radi
+The Enchanter, prices	Začaratelj, cijene
+Examples of bonuses	Primjeri bonusa
+The master's apprentice	Majstorov šegrt
+What cannot be enchanted	Što se ne može začarati
+^0000FFHow enchanting works^000000	^0000FFKako začaravanje radi^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	Predmet ima 4 polja. Ona koja ne zauzimaju utori za karte su skrivena: ondje ide čarolija. Predmet s 1 utorom dobiva 3 bonusa, s 4 utora nijedan.
+The cells are filled in order, the far ones give a stronger bonus.	Polja se pune redom, najdalja daju jači bonus.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	Bonus je nasumičan. Ako ti se ne sviđa, zamijeni ga za istu cijenu, zamjena uvijek uspijeva.
+^0000FFThe Enchanter, prices^000000	^0000FFZačaratelj, cijene^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter stoji pokraj kovača u gradovima Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch i Lighthalzen.
+1st cell: 100,000 zeny, always works.	1. polje: 100.000 zeny, uvijek uspijeva.
+2nd: 300,000 zeny, chance 70%.	2.: 300.000 zeny, šansa 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	3. i 4.: po 500.000 zeny, šansa 40%.
+If it fails, you lose only the zeny.	Ako ne uspije, gubiš samo zeny.
+^0000FFExamples of bonuses^000000	^0000FFPrimjeri bonusa^000000
+Weapon: strength, attack, damage by race, attack speed.	Oružje: snaga, napad, šteta protiv rase, brzina napada.
+Shield and armor: health, protection from an element or a race.	Štit i oklop: zdravlje, zaštita od elementa ili rase.
+Shoes: running speed.	Obuća: brzina trčanja.
+^0000FFThe master's apprentice^000000	^0000FFMajstorov šegrt^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Apprentice Craftsman u Pronteri daje oklopu nasumičan stat od +1 do +3 za 400.000 zeny.
+^0000FFWhat cannot be enchanted^000000	^0000FFŠto se ne može začarati^000000
+Forged and named items.	Kovani i imenovani predmeti.
+Rented items.	Unajmljeni predmeti.
+Items that only MVPs drop.	Predmeti koji ispadaju samo iz MVP-ova.
+^0000FFRenting^000000	^0000FFNajam predmeta^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	Nemaš novca za dobar predmet? Unajmi ga! A ono što ti ne treba daj u najam i zaradi.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker stoji pokraj Kafre u gradovima Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen i Juno. Popis predmeta svugdje je isti.
+Rent an item	Unajmi predmet
+Let out your item	Daj svoj predmet u najam
+What you cannot do with a rented item	Što ne možeš s unajmljenim predmetom
+^0000FFRent an item^000000	^0000FFUnajmi predmet^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	Odaberi predmet i broj dana. Polog i prvi dan plaćaš odmah.
+After that each day is paid by itself, even when you are not in the game.	Zatim se svaki dan plaća sam, i kad nisi u igri.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	Ponestane li zeny ili vremena: predmet se vraća vlasniku, polog tebi.
+You can extend with the @rentextend command. Up to 10 items at a time.	Možeš produžiti naredbom @rentextend. Do 10 predmeta odjednom.
+^0000FFLet out your item^000000	^0000FFDaj svoj predmet u najam^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	Odredi cijenu po danu, polog (od 5.000 zeny) i rok od 1 do 90 dana.
+Refine and cards are kept. You can put up up to 50 items.	Rafiniranje i karte ostaju. Možeš ponuditi do 50 predmeta.
+Take your income from the Broker, he keeps 2%.	Zaradu preuzmi kod Broker, on zadržava 2%.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFŠto ne možeš s unajmljenim predmetom^000000
+Put it into the storage or the cart, sell, trade or drop it.	Staviti ga u skladište ili kolica, prodati, razmijeniti ili baciti.
+Put a card into it.	Umetnuti u njega kartu.
+Wear it in a castle during the War of Emperium.	Nositi ga u dvorcu tijekom War of Emperium.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	Ako se slomi: 5.000 zeny za popravak oduzima se od pologa.
+^0000FFWeb bank and web market^000000	^0000FFWeb-banka i web-tržnica^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	Web-banka je uvijek otvorena na našoj stranici uaro.kiev.ua: ondje čuvaj svoje zeny i šalji ih između svojih likova. Ondje je i web-skladište.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	Web-tržnica je uvijek otvorena na našoj stranici uaro.kiev.ua: ondje možeš trgovati bez ograničenja igre.
+^0000FFStorages by command^000000	^0000FFSkladišta naredbom^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	Upiši @storage, i tvoje skladište otvara se bilo gdje, čak i duboko u špilji. Stoji 40 zeny svaki put, kao kod Kafre.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	Naredbu je zgodno staviti na tipku: pritisni Alt+M, upiši @storage u bilo koji redak i otvaraj skladište s Alt i brojem.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage na isti način otvara skladište ceha, bilo gdje. Stoji 80 zeny svaki put.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	Moraš biti u cehu i imati pravo koristiti njegovo skladište. I ovu naredbu možeš staviti na Alt+M.
+I will tell you everything about our world, so that you never get lost!	Ispričat ću ti sve o našem svijetu da se nikad ne izgubiš!
+Main facts about the server	Glavno o serveru
+Where do I start?	Odakle početi?
+Traveler's guide	Vodič za putovanja
+Adventurer's guide	Vodič za pustolove
+Special quests	Posebni zadaci
+Quests with rewards	Zadaci s nagradama
+Our features	Naše posebnosti

@@ -123565,3 +123565,1463 @@ Please, enter a player name (usage: @charchangesex <name>).	Bitte gib einen Spie
 Please, enter a player name (usage: #feelreset <charname>).	Bitte gib einen Spielernamen an (Verwendung: #feelreset <Charaktername>).
 ------ Items list of '%s' ------	------ Itemliste von '%s' ------
 ------ Storage items list of '%s' ------	------ Lager-Itemliste von '%s' ------
+[Guide of UaRO]	[Guide von UaRO]
+^0000FFMain facts about the server^000000	^0000FFDas Wichtigste zum Server^000000
+What is forbidden?	Was ist verboten?
+What is allowed?	Was ist erlaubt?
+Play time limit	Spielzeitlimit
+Chat help	Chat-Hilfe
+Go back	Zurück
+^0000FFWhat is forbidden?^000000	^0000FFWas ist verboten?^000000
+Remember what can get you muted, kicked or even banned.	Merk dir, wofür du stummgeschaltet, gekickt oder sogar gebannt werden kannst.
+Insults	Beleidigungen
+Segregation and trolling	Ausgrenzung und Trolling
+Duping and bugs	Duping und Bugs
+^0000FFInsults^000000	^0000FFBeleidigungen^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	Andere Spieler zu beleidigen ist streng verboten! Auch Schimpfwörter sind nicht erwünscht: weder im Chat noch in Titeln oder Namen noch in anderen Texten, die du eingibst.
+^0000FFSegregation and trolling^000000	^0000FFAusgrenzung und Trolling^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	Ausgrenzung, Diskriminierung und Trolling sind in jeder Form, zu jedem Thema und in jedem Zusammenhang verboten.
+^0000FFDuping and bugs^000000	^0000FFDuping und Bugs^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	Duping und das Ausnutzen von Bugs sind verboten. Wenn du von einem Bug auf dem Server erfährst, melde ihn der Administration auf einem von drei Wegen:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Der Kanal Bugs auf Discord: Unsere Admins und GMs Sergio, VitalyMN und Plague lesen dort mit.
+Our forum: uaro.kiev.ua/forum/	Unser Forum: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFWas ist erlaubt?^000000
+If you know what is forbidden on the server, everything else is allowed.	Wenn du weißt, was auf dem Server verboten ist: Alles andere ist erlaubt.
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	Bots sind auf unserem Server erlaubt. Nutze den Bot-Knopf direkt in BornRok oder lade uOK210 von GitHub herunter: Die Links stehen auf unseren Seiten uaro.kiev.ua und bornrok.com.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	Aber wir haben eine große Bitte: Sorge dafür, dass sich deine Bots auf dem Server anständig benehmen, sonst werden sie bestraft.
+^0000FFPlay time limit^000000	^0000FFSpielzeitlimit^000000
+How it is counted	Wie gezählt wird
+Commands of the time limit	Befehle zum Zeitlimit
+^0000FFHow it is counted^000000	^0000FFWie gezählt wird^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	Jeder Charakter kann 8 Stunden am Tag spielen. Der Zähler wird um Mitternacht Serverzeit zurückgesetzt.
+Every character has its own counter: when one runs out of time, play another one.	Jeder Charakter hat seinen eigenen Zähler: Ist die Zeit des einen um, spiel mit einem anderen.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	Ist die Zeit um, trennt das Spiel den Charakter. Logge dich nicht immer wieder mit ihm ein: Nach 10 Trennungen wird der Account für 1 Stunde gesperrt.
+A shop in auto-trade mode does not use up the time.	Ein Shop im Auto-Trade-Modus verbraucht keine Zeit.
+^0000FFCommands of the time limit^000000	^0000FFBefehle zum Zeitlimit^000000
+@playtime: how much you played today and how much is left.	@playtime: wie lange du heute gespielt hast und wie viel noch übrig ist.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: 60 Minuten für Zeny zurückholen. Gib den Befehl ohne Zahl ein, um den Preis einer Minute zu sehen.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: jede Minute wird sofort mit Zeny bezahlt und zählt nicht zum Limit. Schaltet sich von selbst ab, wenn deine Zeny alle sind.
+@autopay off: turn it off.	@autopay off: ausschalten.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot legt dir die Beute der Monster in die Tasche. Der Dienst kostet etwas: Solange er an ist, nimmt er jede Minute Zeny.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: einschalten, sammelt alles auf.
+@autoloot off: turn it off.	@autoloot off: ausschalten.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: nur Items mit einer Dropchance von 5% oder weniger aufsammeln, also die seltenen.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot ohne etwas dahinter: ob es an ist und wie viel eine Minute kostet.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	Sind deine Zeny alle, schaltet sich Autoloot ab. Achte auf das Gewicht deiner Tasche!
+^0000FFChat help^000000	^0000FFChat-Hilfe^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	Gib @h3 im Chat ein, dann siehst du alle unsere Befehle in deiner Sprache erklärt. Hier sind die nützlichsten:
+Monsters and items	Monster und Items
+My character	Mein Charakter
+Household	Alltägliches
+^0000FFMonsters and items^000000	^0000FFMonster und Items^000000
+@whereis name: where a monster lives and what it drops.	@whereis Name: wo ein Monster lebt und was es droppt.
+@mobinfo name: everything about a monster.	@mobinfo Name: alles über ein Monster.
+@iteminfo item: everything about an item.	@iteminfo Item: alles über ein Item.
+@whodrops item: who drops it.	@whodrops Item: wer es droppt.
+@market item: who sells it and for how much.	@market Item: wer es verkauft und für wie viel.
+^0000FFMy character^000000	^0000FFMein Charakter^000000
+@quests: the quest journal.	@quests: das Questbuch.
+@status: active effects and skill cooldowns.	@status: aktive Effekte und Abklingzeiten der Skills.
+@achievements and @title: achievements and titles.	@achievements und @title: Erfolge und Titel.
+@merc: your mercenary.	@merc: dein Söldner.
+@showexp: show the experience you gain.	@showexp: zeigt die Erfahrung, die du bekommst.
+@cooking: cooking.	@cooking: Kochen.
+^0000FFHousehold^000000	^0000FFAlltägliches^000000
+@storage and @gstorage: the storages.	@storage und @gstorage: die Lager.
+@autotrade: your shop works without you.	@autotrade: dein Shop arbeitet ohne dich.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: siehe die Themen oben.
+^0000FFWhere do I start?^000000	^0000FFWo fange ich an?^000000
+Novice school	Schule für Novices
+The Eden Group	Die Eden-Gruppe
+Choosing a profession	Einen Beruf wählen
+^0000FFNovice school^000000	^0000FFSchule für Novices^000000
+The way there	Der Weg dorthin
+What to do, step by step	Was zu tun ist, Schritt für Schritt
+What you will get	Was du bekommst
+^0000FFThe way there^000000	^0000FFDer Weg dorthin^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	Ein neuer Charakter erscheint am Startort. Du musst nirgendwohin laufen: Shion steht gleich in der Nähe (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Sprich mit Shion und geh über die Brücke nach rechts zum Schloss.
+Talk to the guard at the castle (144,116), and he will let you into the school.	Sprich mit der Wache am Schloss (144,116), sie lässt dich in die Schule.
+^0000FFWhat to do, step by step^000000	^0000FFWas zu tun ist, Schritt für Schritt^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): Anmeldung, 50 Zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): die Fenster des Spiels.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): der Skill First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): Items und Ausrüstung.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): Lager und Teleport.
+Then the training fields (new_zone03): your first monsters.	Dann die Übungsfelder (new_zone03): deine ersten Monster.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): ein Gespräch über die Berufe.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): ein Persönlichkeitstest oder deine eigene Wahl. Er schickt dich direkt zur Gilde deines künftigen Berufs.
+^0000FFWhat you will get^000000	^0000FFWas du bekommst^000000
+Novice potions, wings, magnifiers and some zeny.	Novice-Tränke, Flügel, Lupen und etwas Zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	Novice-Kleidung: ein Anzug, eine Kapuze, Schlappen, ein Schild.
+A weapon for the profession you choose.	Eine Waffe für den Beruf, den du wählst.
+Free Kafra tickets: storage and teleport.	Kostenlose Kafra-Tickets: Lager und Teleport.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit und Erfahrung für die Lektionen.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	Keine Lust zu lernen? Final Instructor lässt dich ohne Test gehen, aber du bekommst weniger Geschenke.
+^0000FFThe Eden Group^000000	^0000FFDie Eden-Gruppe^000000
+What is there	Was es dort gibt
+Courses, levels 12-59	Kurse, Level 12-59
+Courses, levels 60-99	Kurse, Level 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Finde einen Eden Teleport Officer. In fast jeder Stadt steht einer: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	Geh im Hauptquartier zu Secretary Lime Evenor (27,35) und wähle Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Du bekommst ein Eden Group Mark. Trag es bei dir: Ohne es redet niemand mit dir. Du brauchst 2000 freies Gewicht.
+^0000FFWhat is there^000000	^0000FFWas es dort gibt^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): die ersten Lektionen, Erfahrung und Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	Bretter mit Jagdaufträgen: Level 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 und 91-99. Du kannst mehrere Aufträge auf einmal annehmen.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): Buffs.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): Söldner.
+Aperture (14,32): portals.	Aperture (14,32): Portale.
+^0000FFCourses, levels 12-59^000000	^0000FFKurse, Level 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) gibt dir eine Aufgabe nach deinem Level:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: die Wüste bei Morroc. 20-25: die Kanalisation von Prontera. Belohnung: ein Hut, ein Umhang, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: die Höhle von Payon. 33-39: Ant Hell. Belohnung: Boots II, Uniform II und Waffe I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: das Orkdorf. 50-59: das Ork-Verlies, über 59: die Unterwasserstadt. Belohnung: Boots III, Uniform III und Waffe II.
+Administrator Michael (112,96) gives the reward.	Administrator Michael (112,96) gibt die Belohnung.
+^0000FFCourses, levels 60-99^000000	^0000FFKurse, Level 60-99^000000
+Instructor Ur (23,35) teaches you further:	Instructor Ur (23,35) unterrichtet dich weiter:
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Belohnung von Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV und ab Level 70 Waffe III. Und jede Menge Erfahrung.
+^0000FFChoosing a profession^000000	^0000FFEinen Beruf wählen^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	Einen Beruf nimmst du als Novice mit Basic Skill 9 an. Wähle nach Gefühl: Reset Girl in Prontera (150,193) kann Skills und Stats zurücksetzen.
+Usual professions	Gewöhnliche Berufe
+Special professions	Besondere Berufe
+^0000FFUsual professions^000000	^0000FFGewöhnliche Berufe^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	Nahkampf mit den meisten Lebenspunkten. Trägt schwere Rüstung, verzeiht Fehler und eignet sich gut als erster Charakter. Schwäche: wenig SP und keine Fernangriffe.
+Where do I get the quest?	Wo bekomme ich die Quest?
+Which skills?	Welche Skills?
+Which equipment?	Welche Ausrüstung?
+Next profession?	Nächster Beruf?
+^0000FFWhere do I get the quest?^000000	^0000FFWo bekomme ich die Quest?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	Wo: Izlude, die Gilde der Swordman, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	Bedingungen: ein Novice mit Job-Level 10 und Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	Was zu tun ist: anmelden und in 10 Minuten einen Hindernislauf durch drei Säle schaffen. Fällst du in eine Grube, klettere heraus und beginne den Saal von vorn.
+^0000FFWhich skills?^000000	^0000FFWelche Skills?^000000
+Bash: a strong hit, your main damage.	Bash: ein starker Schlag, dein Hauptschaden.
+Magnum Break: a fire hit around you.	Magnum Break: ein Feuerschlag um dich herum.
+Provoke: makes a monster angry and lowers its defense.	Provoke: macht ein Monster wütend und senkt seine Verteidigung.
+Endure: hits do not stop your steps.	Endure: Treffer halten deine Schritte nicht auf.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: die Lebenspunkte kommen schneller zurück.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery und Two-Handed Sword Mastery: mehr Schaden mit Schwertern.
+^0000FFWhich equipment?^000000	^0000FFWelche Ausrüstung?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	Einhandschwerter: Blade [3], dann Scimitar [2] und Ring Pommel Saber [2] ab Level 14, Haedonggum [1] und Tsurugi [1] ab Level 27.
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	Zweihänder: Katana [3] ab Level 4, Bastard Sword [2] ab Level 18, Two-Handed Sword [1] ab Level 33.
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	Rüstung: Padded Armor, Chain Mail, Full Plate ab Level 40; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Waffe I ab Level 26, II ab 40, III ab 70 (Belohnung für die Eden-Kurse).
+^0000FFNext profession?^000000	^0000FFNächster Beruf?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	Am spannendsten wird es mit dem zweiten Beruf. Du brauchst Job-Level 40 (du kannst bis 50 weitermachen) und keine freien Skillpunkte. Crusader: Verteidigung, Schild und heilige Kraft. Knight: Tempo, Speer oder Zweihandschwert.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	Wiedergeburt
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	Der Schild der Gruppe: fängt Schläge für andere ab, heilt und schlägt mit heiliger Kraft zu. Besonders gut gegen Untote und Dämonen. Wird nach der Wiedergeburt zum Paladin.
+Rebirth, Paladin	Wiedergeburt, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	Wo: Schloss Prontera, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	Items: vier Arten von Trophäen, je 10; der NPC nennt sie (zum Beispiel Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	Prüfung 1: Man in Anguish im Schlossverlies (prt_castle 164,32), geh einen Gang voller Monster bis zum Ende.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	Prüfung 2: 10 Fragen des Crusader in der Kirche (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	Prüfung 3: ein Kampf mit Untoten bei Patron Knight (prt_castle 35,151), er braucht 1 Holy Water.
+Reward: 6 White Potion, or 12 at job level 50.	Belohnung: 6 White Potion, bei Job-Level 50 sogar 12.
+Guard: the shield blocks hits.	Guard: der Schild blockt Schläge.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross und Grand Cross: heiliger Schaden; der zweite trifft eine Fläche und kostet dich Lebenspunkte.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang und Smite: Angriffe mit dem Schild.
+Shield Reflect: returns damage.	Shield Reflect: wirft Schaden zurück.
+Sacrifice: takes the damage for an ally.	Sacrifice: nimmt den Schaden für einen Verbündeten auf sich.
+Heal, Faith and spear skills.	Heal, Faith und Speer-Skills.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	Einhandspeer: Pike [3]; zweihändig: Partizan [1] ab Level 18, Halberd [1] und Lance ab Level 33.
+A shield is a must: Shield. Half of your skills need it.	Ein Schild muss sein: Shield. Die Hälfte deiner Skills braucht ihn.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; ein Peco Peco zum Reiten.
+^0000FFRebirth, Paladin^000000	^0000FFWiedergeburt, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	Die Wiedergeburt ist nur einmal beschrieben, siehe Nächster Beruf?, Wiedergeburt.
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: ein Fernangriff, gut gegen Spieler.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: Schläge, die dich eigene Lebenspunkte kosten.
+Battle Chant: random blessings for the group.	Battle Chant: zufällige Segen für die Gruppe.
+Shield Chain: five throws of the shield.	Shield Chain: fünf Würfe mit dem Schild.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	Ein Meister des Nahkampfs: ein schneller Zweihänder oder ein Speer auf dem Peco Peco. Gut gegen Gruppen. Wird nach der Wiedergeburt zum Lord Knight.
+Rebirth, Lord Knight	Wiedergeburt, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	Wo: Prontera, die Gilde der Knight, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Items für Sir Andrew: sechs Arten von Trophäen, je 5 (zum Beispiel Elder Pixie's Moustache, Orcish Voucher, Moth Dust oder Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	Danach: Fragen der Ritter, ein Kampf mit Monstern und eine Geduldsprobe.
+At job level 50 you do not need the items.	Bei Job-Level 50 brauchst du die Items nicht.
+Reward: 7 Awakening Potion.	Belohnung: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: schnelle Schläge mit dem Zweihandschwert.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: ein starker Schlag, der das Ziel wegstößt und seine Nachbarn verletzt.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: ein Speer-Skill: je größer das Monster, desto mehr Treffer.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: trifft eine Gruppe aus dem Sattel.
+Counter Attack: a critical hit in return.	Counter Attack: ein kritischer Gegenschlag.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding und Cavalier Mastery: Reiten.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	Zweihandschwert: Two-Handed Sword [1] ab Level 33; Sir Gray in der Gilde verkauft eine Claymore (74.000 Zeny und 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	Speer: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFWiedergeburt, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: Zusatzschaden, den die Verteidigung nicht senkt.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: ein mächtiger Speerstoß aus der Ferne.
+Concentration: more damage and accuracy, less defense.	Concentration: mehr Schaden und Genauigkeit, weniger Verteidigung.
+Parrying: blocks with a two-handed sword.	Parrying: blockt mit dem Zweihandschwert.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: dreimal so viele Lebenspunkte und schnelle Schläge, aber kein Heilen und keine Skills.
+^0000FFRebirth^000000	^0000FFWiedergeburt^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	Die Wiedergeburt ist ein neues, aber stärkeres Leben: mehr Statuspunkte am Anfang, 25% mehr Lebenspunkte und SP, neue Skills. Dritte Berufe gibt es hier nicht.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	Bedingungen: Base-Level 99 und Job-Level 50 im zweiten Beruf, keine freien Skillpunkte. Tasche und Wagen müssen leer sein, Falke und Reittier entlassen: Leg alles ins Lager. Deine Zeny bleiben bei dir.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	Schritt 1. Juno, die Bibliothek: Metheus Sylphe (yuno_in02 88,164). Eine Spende von 1.285.000 Zeny.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	Schritt 2. Lies gleich daneben das Book of Ymir bis zum Ende (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	Schritt 3. Finde das Heart of Ymir (yuno_in05 49,43), es bringt dich nach Walhalla.
+Further	Weiter
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	Schritt 4. Sprich mit der Walküre (valkyrie 48,86). Du wirst High Novice auf Level 1 und bekommst ein Knife und ein Cotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	Schritt 5. Lerne Basic Skill 9 und geh zurück zur Gilde deines ersten Berufs: Du wirst ohne jede Prüfung zu seiner High-Version.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	Schritt 6. Lies bei Job-Level 40 noch einmal das Book of Ymir (diesmal kostenlos) und sprich in Walhalla mit deinem Mentor: Du bekommst den wiedergeborenen zweiten Beruf. Es ist derselbe Weg wie vor der Wiedergeburt, er lässt sich nicht ändern.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	Heilen und helfen: heilt, segnet, öffnet Portale. In jeder Gruppe willkommen. Wächst allein langsamer; Untote sind die leichtesten Gegner.
+Where: the Prontera church, Cleric (prt_church 184,41).	Wo: die Kirche von Prontera, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	Bedingungen: Job-Level 10 und Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	Was zu tun ist: Besuche einen der drei Einsiedler (der Cleric sagt, welchen) und komm zurück:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: nordöstlich von Prontera (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: bei Morroc (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: die Brücke nordwestlich von Prontera (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: heilt, verletzt aber Untote.
+Blessing: strength, intelligence and dexterity.	Blessing: Stärke, Intelligenz und Geschicklichkeit.
+Increase AGI: faster running and hits.	Increase AGI: schneller laufen und zuschlagen.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport und Warp Portal: Reisen; das Portal nimmt auch die Gruppe mit.
+Pneuma: protection from ranged attacks.	Pneuma: Schutz vor Fernangriffen.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: heben Leiden auf, schützen die Gruppe, schwächen Untote.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	Keulen: Mace [3] ab Level 2, Smasher [2] und Chain [2] ab Level 14, Stunner ab Level 27.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	Zum Heilen: Rod [3], Staff [2] ab Level 12, Arc Wand [1] ab Level 24.
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare oder Saint's Robe, Biretta, Buckler, Shoes. Alles davon gibt es in der Kirche von Prontera zu kaufen.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	Am spannendsten wird es mit dem zweiten Beruf. Du brauchst Job-Level 40 (du kannst bis 50 weitermachen) und keine freien Skillpunkte. Priest: Heilung und Unterstützung. Monk: Kampf mit den Fäusten.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	Die beste Unterstützung einer Gruppe: Heilung, Schutz, Wiederbelebung. Kann auch gegen Untote kämpfen.
+Rebirth, High Priest	Wiedergeburt, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	Wo: die Kirche von Prontera, High Bishop (prt_church 16,41).
+Conditions: job level 40.	Bedingungen: Job-Level 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	Prüfungen: eine Pilgerreise zu den drei Einsiedlern, ein Kampf mit Untoten, die Versuchungen der Dämonen (geh nicht darauf ein!) und ein Eid vor Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	Bei Job-Level 50 brauchst du die Pilgerreise nicht.
+Reward: a Bible or a Book.	Belohnung: eine Bible oder ein Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: ein Schild, der Schläge abfängt.
+Magnificat: the group gets SP back faster.	Magnificat: die Gruppe bekommt SP schneller zurück.
+Resurrection: brings back to life.	Resurrection: holt ins Leben zurück.
+Sanctuary: a healing area.	Sanctuary: eine heilende Fläche.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: der nächste Schlag auf das Ziel ist doppelt so stark.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead und Magnus Exorcismus: gegen Untote und Dämonen.
+Staff: Arc Wand [1], then Survivor's Rod.	Stab: Arc Wand [1], dann Survivor's Rod.
+Mace: Morning Star [1], Stunner.	Keule: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	Buch: Bible [2] ab Level 27.
+^0000FFRebirth, High Priest^000000	^0000FFWiedergeburt, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: das Ziel nimmt nur halb so viel Schaden.
+Basilica: a holy area without fighting.	Basilica: eine heilige Fläche ohne Kampf.
+Meditatio: more SP and stronger healing.	Meditatio: mehr SP und stärkere Heilung.
+Mana Recharge: skills cost less.	Mana Recharge: Skills kosten weniger.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	Kampf mit bloßen Händen: schnelle Kombos und einer der stärksten Einzelschläge im Spiel, Asura Strike.
+Rebirth, Champion	Wiedergeburt, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	Wo: die Abtei nordöstlich von Prontera (Eingang prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	Items: drei Arten, die Liste ist zufällig (zum Beispiel 5 Sticky Mucus, 10 Earthworm Peeling und 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	Prüfungen: Lerne die Worte des Lehrers und bestehe einen Test: Pilze sammeln oder einen Lauf.
+Reward: a Waghnak or a Knuckle Duster.	Belohnung: ein Waghnak oder ein Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: Geistkugeln für andere Skills.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow und Thrust: eine Kombo.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: je härter die Verteidigung des Ziels, desto stärker der Schlag.
+Asura Strike: all your SP in one hit.	Asura Strike: alle deine SP in einem Schlag.
+Fury: many critical hits.	Fury: viele kritische Treffer.
+Snap: an instant dash.	Snap: ein blitzschneller Sprung nach vorn.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	Schlagringe: Waghnak [3], Studded Knuckles [2] ab Level 12, Finger [1] und Fist ab Level 24.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	Zu kaufen in der Abtei (prt_monk 135,263), in Einbroch und Umbala.
+For Asura Strike: a staff and items for SP and INT.	Für Asura Strike: ein Stab und Items für SP und INT.
+^0000FFRebirth, Champion^000000	^0000FFWiedergeburt, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: ein Schlag, der das Ziel wegstößt.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist und Chain Crush Combo: neue Glieder der Kombo.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: fünf Kugeln auf einmal.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	Schießt aus der Ferne und tötet ein Monster, bevor es herankommt. Wächst schnell, hat aber wenig Lebenspunkte und braucht einen Vorrat an Pfeilen.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	Wo: Payon, die Gilde der Archer, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	Was zu tun ist: Sammle Holz von Willows und hol mindestens 25 von 40 Punkten.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 Punkte, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	Belohnung: ein Bow und Pfeile (mehr Punkte, mehr Pfeile).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: zwei Pfeile auf einmal, dein Hauptschaden.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: Pfeile auf eine Fläche, stoßen die Ziele weg.
+Owl's Eye: more DEX.	Owl's Eye: mehr DEX.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: weiter und genauer.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: eine Zeit lang mehr DEX und AGI, deckt Verborgene auf.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	Bögen: Composite Bow [3] ab Level 4, Great Bow [2] und Crossbow [2] ab Level 18, Gakkung Bow [1] ab Level 33. Zu kaufen in Payon (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	Wähle die Pfeile nach dem Element des Monsters: Feuer, Eis, Silber und andere.
+Tights from level 45, Cap, Boots, Muffler.	Tights ab Level 45, Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] ab Level 26, II ab 40, III ab 70 (Belohnung für die Eden-Kurse).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	Am spannendsten wird es mit dem zweiten Beruf. Du brauchst Job-Level 40 (du kannst bis 50 weitermachen) und keine freien Skillpunkte. Hunter: ein Falke und Fallen. Bard (Männer) oder Dancer (Frauen): Musik und Hilfe für die Gruppe.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	Schießt mit Falke und Fallen an der Seite. Einer der besten Berufe für die Jagd allein.
+Rebirth, Sniper	Wiedergeburt, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	Wo: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	Items: drei Arten, der NPC nennt sie (zum Beispiel 3 Bill of Birds, 5 Skel-Bone und 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Die Prüfung in Payon: Erlege zwischen den Fallen die richtigen Monster, drück den Schalter und geh nach Norden hinaus (12 Uhr).
+Reward: a Hunter Bow or a Crossbow.	Belohnung: ein Hunter Bow oder eine Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: ein Angriff des Falken, manchmal schlägt er von selbst zu.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery und Steel Crow: der Falke und seine Stärke. Den Falken mietest du in der Gilde.
+Ankle Snare: holds a monster in place.	Ankle Snare: hält ein Monster an der Stelle fest.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap und Freezing Trap: Fallen, die Schaden machen.
+Beast Bane: more damage to animals and insects.	Beast Bane: mehr Schaden an Tieren und Insekten.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	Bogen: Gakkung Bow [1], Hunter Bow ab Level 33; später ein Elementbogen ab Level 55 (Burning, Freezing, Earthen, Gale Bow [1], droppen von Monstern).
+^0000FFRebirth, Sniper^000000	^0000FFWiedergeburt, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: ein gerader Schuss, oft kritisch.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: ein mächtiger Schlag des Falken.
+Falcon Eyes: more of every stat.	Falcon Eyes: mehr von jedem Statuswert.
+Wind Walker: the group runs faster.	Wind Walker: die Gruppe läuft schneller.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	Musik: Lieder und Tänze stärken die Gruppe oder stören die Gegner. Bards sind nur Männer, Dancer nur Frauen; zusammen spielen sie Duette.
+Rebirth, Clown and Gypsy	Wiedergeburt, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123). Bring eine Blume (nicht jede passt, der NPC gibt einen Hinweis), lerne ein Lied und bring dann 60 Baumstämme einer Art. Daraus wird dein Instrument: eine Violin, eine Mandolin oder eine Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, das Theater, Aile (job_duncer 43,93). 10.000 Zeny und Items (zum Beispiel 20 Sticky Mucus, 3 Jellopy, 5 Red Potion und Shoes), Fragen und eine Tanzstunde bei Bijou. Belohnung: eine Whip oder ein Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike und Slinging Arrow: ein Angriff mit einem Pfeil.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Für Bards: Magic Strings (schnellere Zauber), Song of Lutie (mehr Lebenspunkte), Impressive Riff (schnellerer Angriff).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Für Dancer: Focus Ballet (Genauigkeit), Lady Luck (kritische Treffer), Gypsy's Kiss (billigere Skills).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	Zusammen: Lullaby, Battle Theme, Classical Pluck und andere Duette.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFWiedergeburt, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: eine Salve von Treffern mit einem Pfeil.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: eine zufällige Schicksalskarte.
+Marionette Control: shares stats with an ally.	Marionette Control: teilt Statuswerte mit einem Verbündeten.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: du kannst dich während eines Duetts bewegen und handeln.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	Der einzige Beruf mit eigenem Shop und Wagen. Kauft billiger, verkauft teurer. Verdient für den ganzen Account.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	Wo: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	Bedingungen: Job-Level 10, Basic Skill 9 und 1.000 Zeny (auch in zwei Raten zu 500 zahlbar).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	Was zu tun ist: Hol im Lager der Gilde (alberta_in 28,29) ein Paket, merk dir seine Nummer, bring es dem Empfänger in Prontera, Geffen, Morroc oder auf Byalan und komm mit der Quittung zurück.
+Mammonite: a very strong hit for zeny.	Mammonite: ein sehr starker Schlag für Zeny.
+Vending: your own shop.	Vending: dein eigener Shop.
+Pushcart: a cart.	Pushcart: ein Wagen.
+Discount and Overcharge: buy cheaper, sell for more.	Discount und Overcharge: billiger kaufen, teurer verkaufen.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: du kannst mehr tragen.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: trifft eine Gruppe mit dem Wagen.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	Äxte: Battle Axe [3] ab Level 3, Hammer [2] ab Level 16, Buster [1] und Two-Handed Axe [1] ab Level 30. Zu kaufen in Alberta (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	Auch Schwerter sind in Ordnung: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	Am spannendsten wird es mit dem zweiten Beruf. Du brauchst Job-Level 40 (du kannst bis 50 weitermachen) und keine freien Skillpunkte. Blacksmith: Schmieden und starker Kampf. Alchemist: Tränke und ein Homunkulus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	Schmiedet Waffen, stärkt die Gruppe und schlägt selbst sehr hart zu.
+Rebirth, Whitesmith	Wiedergeburt, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	Wo: Einbroch, die Gilde der Blacksmiths (ein_in01 18,28). Der Weg: mit dem Luftschiff von Izlude nach Juno, dann mit dem Inlandsflug.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	Prüfungen: die Fragen von Geschupenschte (ein_in01 201,27) und vier Items (zum Beispiel 2 Star Dust, Skel-Bone, Zargon und Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	Bring danach eine fertige Waffe zu einem Kunden in einer anderen Stadt und komm mit der Quittung zurück.
+Reward: Steel, the amount depends on how you passed the test.	Belohnung: Steel, die Menge hängt davon ab, wie gut du den Test bestanden hast.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: schnellere Schläge mit Axt oder Keule.
+Power-Thrust: more damage for the whole group.	Power-Thrust: mehr Schaden für die ganze Gruppe.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: die Größe des Monsters spielt keine Rolle.
+Maximize Power: always the strongest hit.	Maximize Power: immer der stärkste Schlag.
+Hammer Fall: stuns around you.	Hammer Fall: betäubt um dich herum.
+Smith...: forging elemental weapons.	Smith...: Elementwaffen schmieden.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	Axt: Two-Handed Axe [1], Buster [1]. Keule: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFWiedergeburt, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: riesiger Wagenschaden für Zeny.
+Cart Boost: faster running with a cart.	Cart Boost: schneller laufen mit dem Wagen.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: veredelt Waffen selbst.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: noch mehr Schaden.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	Braut Tränke, wirft Säure und zieht einen Homunkulus auf, der an der Seite mitkämpft.
+Rebirth, Creator	Wiedergeburt, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	Wo: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	Eine Gebühr von 50.000 Zeny und eine Sorte Items: 7 Berserk Potion oder 100 Mini Furnace oder 7.500 Fire Arrow. Stattdessen gehen auch Old Magicbook und Hammer of Blacksmith.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	Prüfungen: Rechnen, Tränke brauen und ein Rätsel im Labor.
+Reward: a recipe book.	Belohnung: ein Rezeptbuch.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion und Potion Research: Tränke brauen.
+Acid Terror and Bomb: throwing bottles.	Acid Terror und Bomb: Flaschen werfen.
+Aid Potion: heals by throwing a potion.	Aid Potion: heilt durch den Wurf eines Tranks.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: ein Homunkulus. Mach zuerst die Homunkulus-Quest und lerne Basis of Life.
+Summon Flora: helper plants.	Summon Flora: helfende Pflanzen.
+Protection of equipment from breaking: four skills.	Schutz der Ausrüstung vor dem Zerbrechen: vier Skills.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	Schwert: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axt: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail oder Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FFWiedergeburt, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: der stärkste Flaschenangriff, zerbricht Ausrüstung.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: heilt eine Fläche mit Tränken.
+Full Protection: protects all the equipment at once.	Full Protection: schützt die ganze Ausrüstung auf einmal.
+Cultivation: grows mushrooms and herbs.	Cultivation: züchtet Pilze und Kräuter.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	Schnell und schwer zu treffen. Schlägt zweimal zu, stiehlt Monstern Items, versteckt sich. Lebt von AGI: je mehr davon, desto seltener wirst du getroffen.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	Wo: die Pyramide von Morroc, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	Was zu tun ist: Sammle Pilze für 25 Punkte: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	Der Eingang zur Pilzfarm: Der Guide nennt ihn dir, 141,125 bei der Pyramide. Gib die Pilze dann Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: manchmal zwei Dolchstöße auf einmal.
+Improve Dodge: you dodge more.	Improve Dodge: du weichst öfter aus.
+Steal: steals an item from a monster.	Steal: stiehlt einem Monster ein Item.
+Hiding: hide.	Hiding: verstecken.
+Envenom: a poison hit.	Envenom: ein Giftschlag.
+Detoxify: removes poison.	Detoxify: hebt Gift auf.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	Dolche: Main Gauche [3] ab Level 1, Stiletto [2] ab Level 12, Gladius [2] und Damascus [1] ab Level 24.
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes oder Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	Am spannendsten wird es mit dem zweiten Beruf. Du brauchst Job-Level 40 (du kannst bis 50 weitermachen) und keine freien Skillpunkte. Assassin: Katare, Gifte und kritische Treffer. Rogue: Diebstahl, Bogen und das Ausziehen von Gegnern.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	Der schnellste Nahkampfschaden: Katare, zwei Dolche, Gift und Unsichtbarkeit.
+Rebirth, Assassin Cross	Wiedergeburt, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	Wo: die Gilde der Assassins in der Wüste bei Morroc (Eingang moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	Prüfungen: Fragen, die Jagd auf genannte Monster und der Weg an Fallen vorbei zum Gildenmeister.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	Belohnung: eine Waffe (Katar oder Dolch) und ein Necklace of Oblivion, das du am Ende bekommst.
+Katar Mastery: more damage with a katar.	Katar Mastery: mehr Schaden mit dem Katar.
+Sonic Blow: eight hits at once.	Sonic Blow: acht Schläge auf einmal.
+Righthand and Lefthand Mastery: two weapons.	Righthand und Lefthand Mastery: zwei Waffen.
+Cloaking: walking invisible along the walls.	Cloaking: unsichtbar an Wänden entlanggehen.
+Grimtooth: a ranged hit from hiding.	Grimtooth: ein Fernangriff aus dem Versteck.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison und Venom Splasher: Gift.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	Katar: Jur [2] ab Level 18, Katar [1] und Jamadhar ab Level 33. Zu kaufen in Morroc (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	Zwei Dolche: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFWiedergeburt, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: ein Fernangriff mit Stärke und Magie zugleich.
+Meteor Assault: hits everyone around.	Meteor Assault: trifft alle ringsum.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: ein tödliches Gift auf der Waffe.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: ein noch stärkerer Katar.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	Voller Tricks: stiehlt, kopiert fremde Skills, zieht den Gegner aus und schießt mit dem Bogen.
+Rebirth, Stalker	Wiedergeburt, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	Wo: die Gilde der Rogues beim Leuchtturm Pharos (Eingang cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	Eine Gebühr von 10.000 Zeny und vier Arten von Items, je 10 (zum Beispiel Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	Prüfungen: Fragen und ein Marsch durch Monsterfelder zu einem der Gildenmitglieder.
+At job level 50 the reward is better: Gladius [3].	Bei Job-Level 50 ist die Belohnung besser: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: ein starker Stich in den Rücken.
+Gank: steals with every hit.	Gank: stiehlt mit jedem Treffer.
+Mug: steals zeny.	Mug: stiehlt Zeny.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: vier Skills, die Waffe, Schild, Rüstung und Helm ausziehen.
+Intimidate: copies a skill of the enemy.	Intimidate: kopiert einen Skill des Gegners.
+Stalk: walk hidden.	Stalk: im Verborgenen gehen.
+Haggle: discounts in shops.	Haggle: Rabatte in Shops.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	Dolch: Gladius [2], Damascus [1]. Schwert: Haedonggum [1]. Bogen: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes oder Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFWiedergeburt, Stalker^000000
+Divest All: takes everything off at once.	Divest All: zieht alles auf einmal aus.
+Preserve: keeps the copied skill.	Preserve: behält den kopierten Skill.
+Counter Instinct: returns magic and hits.	Counter Instinct: wirft Magie und Schläge zurück.
+Stealth: you stay unseen at the cost of SP.	Stealth: du bleibst auf Kosten von SP unsichtbar.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	Riesiger Zauberschaden aus der Ferne. Wenig Lebenspunkte: Halte Abstand und wähle das Element, gegen das das Monster schwach ist.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	Wo: Geffen, die Gilde der Mage, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	Was zu tun ist: Braue in der Mixing Machine (geffen_in 164,112) die gewünschte Lösung. Das Rezept steht gleich daneben im Bookshelf (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Du brauchst Jellopy, Fluff, Milk und ein Lösungsmittel aus Payon (Dollshoi, pay_arche 122,100) oder Morroc (Ponka-Hontas, moc_ruins 91,150); es kostet 50 Zeny.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt und Lightning Bolt: ein Ziel, drei Elemente.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: eine Feuerwand hält Monster zurück.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: ein schneller Geisterschlag, gut gegen Untote.
+Frost Diver: freezes.	Frost Diver: friert ein.
+Stone Curse: turns to stone.	Stone Curse: verwandelt in Stein.
+Safety Wall: protection from close attacks.	Safety Wall: Schutz vor Nahkampfangriffen.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP kommen schneller zurück.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	Stäbe: Rod [3], Wand [2] und Staff [2] ab Level 12, Arc Wand [1] ab Level 24. Zu kaufen in Geffen (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I ab Level 26 (MATK +125, INT +2), II ab 40, III ab 70 (Belohnung für die Eden-Kurse).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	Am spannendsten wird es mit dem zweiten Beruf. Du brauchst Job-Level 40 (du kannst bis 50 weitermachen) und keine freien Skillpunkte. Wizard: die stärkste Flächenmagie. Sage: Elemente für Waffen und der Kampf gegen Magier.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	Überzieht den ganzen Bildschirm mit Zaubern. Gefragt, wo es viele Monster gibt.
+Rebirth, High Wizard	Wiedergeburt, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	Wo: der Turm von Geffen, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	Items: je 10 Red, Blue und Yellow Gemstone oder je 5 Red Blood, Crystal Blue, Green Live und Wind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	Danach: Fragen zur Magie und ein Arenakampf mit Monstern verschiedener Elemente.
+Reward: 6 Blue Potion.	Belohnung: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: ein Schneesturm, friert ein.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: Blitze auf eine Fläche.
+Meteor Storm: meteors, stun.	Meteor Storm: Meteore, Betäubung.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: ein starker Schlag auf ein Ziel.
+Quagmire: a swamp, slows down.	Quagmire: ein Sumpf, bremst.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall und Fire Pillar: Schutz und Falle.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: Erde, trifft auch Verborgene.
+^0000FFRebirth, High Wizard^000000	^0000FFWiedergeburt, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: der nächste Zauber ist stärker.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: ein Geisterschlag mit Fluch.
+Gravitation: a gravity field.	Gravitation: ein Schwerkraftfeld.
+Soul Drain: gives SP back for kills.	Soul Drain: gibt SP für getötete Gegner zurück.
+Ganbantein: removes the traps and areas of others.	Ganbantein: entfernt fremde Fallen und Flächen.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	Gelehrte Magie: zaubert im Gehen, gibt Waffen ein Element und bricht fremde Magie.
+Rebirth, Scholar	Wiedergeburt, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	Wo: Juno, die Akademie (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	Eine Gebühr von 70.000 Zeny. Bei Job-Level 50 kostenlos; ein Old Magicbook und ein Necklace of Wisdom senken den Preis.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	Prüfungen: eine schriftliche Prüfung, ein Kampf und ein Aufsatz für einen Professor: je 1 Feather of Birds, Animal Skin, Trunk, Squid Ink und Empty Bottle.
+Reward: a Book.	Belohnung: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: wirkt Bolts von selbst, während du zuschlägst.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: ein Element für die Waffe eines Verbündeten.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: Elementflächen.
+Free Cast: you can walk while casting.	Free Cast: du kannst beim Zaubern gehen.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel und Spell Break: entfernt Buffs, unterbricht einen Zauber.
+Dragonology: stronger against dragons.	Dragonology: stärker gegen Drachen.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	Buch: Book [3], Bible [2] ab Level 27. Stab: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFWiedergeburt, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: ein Bolt gleich zweimal.
+Fiber Lock: wraps the target in a web.	Fiber Lock: wickelt das Ziel in ein Netz.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: tauscht SP mit einem Verbündeten.
+Mind Breaker: lowers magic defense.	Mind Breaker: senkt die magische Verteidigung.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: ein Nebel, der Schützen stört.
+^0000FFSpecial professions^000000	^0000FFBesondere Berufe^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	Ruft Schutzgeister: Jeder Geist stärkt einen Beruf eines Verbündeten. Kämpft mit Esma-Magie. Beginnt als Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	Werde zuerst Taekwon Kid: Payon, Phoenix (payon 157,141). Du brauchst Job-Level 9 und keine freien Skillpunkte; steig noch ein Base-Level auf und komm wieder zu ihm.
+Then job level 40 and no free skill points.	Danach Job-Level 40 und keine freien Skillpunkte.
+Where: Morroc, Kid (morocc_in 174,30).	Wo: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	Items: je 1 3carat Diamond, Witherless Rose und Immortal Heart.
+Then talk to the Lost Soul and to Kid once more.	Sprich danach mit Lost Soul und noch einmal mit Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: ein Geist für jeden Beruf, eröffnet ihm neue Fähigkeiten.
+Kaizel: brings back to life after death.	Kaizel: holt nach dem Tod ins Leben zurück.
+Kahai: heals with every hit for SP.	Kahai: heilt mit jedem Treffer auf Kosten von SP.
+Kaite: reflects magic.	Kaite: wirft Magie zurück.
+Estin, Estern and Esma: spirit magic.	Estin, Estern und Esma: Geistermagie.
+Eska and Esk: make monsters stronger or weaker.	Eska und Esk: machen Monster stärker oder schwächer.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	Stab: Staff [2] ab Level 12, Arc Wand [1] ab Level 24.
+While you are a Taekwon, fight without a weapon.	Solange du Taekwon bist, kämpfe ohne Waffe.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	Dieser Beruf hat keinen nächsten Beruf und keine Wiedergeburt. Steig bis Base-Level 99 auf und sammle Ausrüstung.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	Wirft Shuriken, Kunai und Zeny, versteckt sich in Schatten und zaubert mit drei Elementen. Lässt sich auf Stärke, Geschicklichkeit oder Magie ausbauen.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	Wo: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	Bedingungen: ein Novice mit Job-Level 10 ohne freie Skillpunkte.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	Items: 5 Cyfar und 1 Phracon für Suspicious Guy in Einbroch (einbroch 184,194). Kehr mit seiner Antwort zu Cougar Gai zurück.
+Reward: Ashura.	Belohnung: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken und Throw Kunai: Fernangriffe.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: ein großer Shuriken auf eine Fläche.
+Throw Zeny: damage for zeny.	Throw Zeny: Schaden für Zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: Feuer, Eis und Wind auf ein Ziel.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump und Cast-off Ciceda Shell: ein Sprung im Schatten und ein Ausweichen.
+Final Strike: a hit that costs almost all your health.	Final Strike: ein Schlag, der fast alle deine Lebenspunkte kostet.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	Ninja-Dolche: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara fertigt sie aus Materialien (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	Großer Shuriken: Fuuma Shuriken Daisharin [3] ab Level 42.
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard ab Level 20, Thief Clothes, Shoes, Muffler. Ein Vorrat an Shuriken und Kunai.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	Taekwon-Kampf mit Hilfe von Sonne, Mond und Sternen. Schlägt auf den gewählten Karten und gegen die gewählten Monster viel härter zu.
+Where: Payon, MooHyun (payon 215,102).	Wo: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Items für den Mann in Comodo (comodo 172,231): je 1 Flame Heart, Mystic Frozen, Rough Wind und Great Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	Danach die drei Gladiatoren: von Sonne, Mond und Sternen. Der letzte braucht 1 Star Crumb und 1 Star Dust.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: merkt sich drei Karten.
+Hatred: remembers three enemies.	Hatred: merkt sich drei Gegner.
+Warmth: waves of heat around you, hit and push away.	Warmth: Hitzewellen um dich herum, treffen und stoßen weg.
+Wrath: more damage to the remembered enemies.	Wrath: mehr Schaden an den gemerkten Gegnern.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: sehr schnelle Schläge.
+Blessing: more experience on your maps.	Blessing: mehr Erfahrung auf deinen Karten.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	Buch: Book [3] ab Level 14, Bible [2], Tablet [1] ab Level 27.
+You can go without a weapon too: the kicks still work.	Es geht auch ohne Waffe: Die Tritte wirken trotzdem.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit oder Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Ein Novice, der Novice geblieben ist, aber die Skills aller ersten Berufe gelernt hat. Am Anfang schwach, aber am vielseitigsten.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	Wo: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	Bedingungen: Base-Level 45 und Job-Level 10, keine freien Skillpunkte.
+Items: 30 Resin and 30 Sticky Mucus.	Items: 30 Resin und 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Einen Wagen bekommst du bei der Kafra in Aldebaran (aldebaran 54,238) für 1.900 Zeny, du brauchst den Skill Pushcart.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Fast alle Skills von Swordman, Mage, Archer, Acolyte, Merchant und Thief.
+A good start: Bash, Double Attack, Improve Dodge.	Ein guter Anfang: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	Zur eigenen Unterstützung: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	Oder magisch: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	Für alles reichen die Punkte nicht, wähle einen Weg.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Waffen nur für Novices: Cinquedea [1] und Town Sword [1] ab Level 30 (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	Ab Level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	Vor Level 45 der Dolch Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	Schießt mit Revolver, Gewehr, Schrotflinte, Gatling und Granatwerfer. Sammelt Münzen und gibt sie für starke Techniken aus.
+Where: Master Miller (que_ng 152,167).	Wo: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	Bedingungen: ein Novice mit Job-Level 10 und gelernten Grundskills.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Bring einen Brief nach Payon zu The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	Items für ihn: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, dann 1 Milk.
+Reward: a Six Shooter or a Branch.	Belohnung: ein Six Shooter oder ein Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: eine Münze für die Techniken.
+Chain Action: two shots at once, revolver.	Chain Action: zwei Schüsse auf einmal, Revolver.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower und Desperado: eine Salve auf das Ziel und um dich herum, Revolver.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking und Piercing Shot: genaue Gewehrschüsse.
+Full Buster and Spread Attack: shotgun.	Full Buster und Spread Attack: Schrotflinte.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: die Feuerrate der Gatling.
+Ground Drift: mines from the grenade launcher.	Ground Drift: Minen aus dem Granatwerfer.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	Gewehr: Branch [3] ab Level 1, Cyclone [1] ab Level 24.
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	Revolver: Six Shooter, Crimson Bolt [1] ab Level 35.
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	Gatling: Rolling Stone [1] ab Level 14, Black Rose [1] ab Level 35.
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Zu kaufen in Alberta (alberta_in 176,81) und Izlude (izlude_in 72,102). Kauf dort auch gleich Kugeln.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; Schusswaffen brauchen keinen Schild.
+^0000FFTraveler's guide^000000	^0000FFReiseführer^000000
+I will help you get anywhere. Where are we going?	Ich helfe dir, überall hinzukommen. Wohin geht es?
+Big cities	Große Städte
+Distant lands	Ferne Länder
+By airship	Mit dem Luftschiff
+Islands and special places	Inseln und besondere Orte
+The New World	Die Neue Welt
+^0000FFBig cities^000000	^0000FFGroße Städte^000000
+Near cities, by Kafra	Nahe Städte, mit Kafra
+The other cities, faster	Die anderen Städte, am schnellsten
+On foot	Zu Fuß
+^0000FFNear cities, by Kafra^000000	^0000FFNahe Städte, mit Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra ist der schnellste Weg. Sie steht an jedem Tor von Prontera. Preise ab Prontera:
+Izlude: 600 zeny.	Izlude: 600 Zeny.
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: je 1.200 Zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1.800 Zeny. Billiger mit dem Schiff ab Izlude: Edgar (izlude 182,195), 250 Zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, dann Aldebaran, zusammen 2.400 Zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: noch einmal umsteigen in Aldebaran, zusammen 3.600 Zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: über Morroc, zusammen 3.000 Zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: über Morroc und Comodo, zusammen 4.800 Zeny.
+^0000FFThe other cities, faster^000000	^0000FFDie anderen Städte, am schnellsten^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: mit dem Luftschiff nach Juno, dann mit dem Inlandsflug.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: mit dem Zug ab Einbroch, 200 Zeny.
+Rachel: the international airship, then one map on foot.	Rachel: mit dem internationalen Luftschiff, dann eine Karte zu Fuß.
+Veins: on foot from Rachel.	Veins: zu Fuß ab Rachel.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus in Aldebaran (168,168), kostenlos.
+Niflheim: on foot from Umbala.	Niflheim: zu Fuß ab Umbala.
+^0000FFOn foot^000000	^0000FFZu Fuß^000000
+^0000FFDistant lands^000000	^0000FFFerne Länder^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Schiffe ab Alberta, je 10.000 Zeny, keine Quests nötig:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), nur mit Base-Level 99 und Job-Level 70.
+^0000FFBy airship^000000	^0000FFMit dem Luftschiff^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	Jeder Flug kostet 1.200 Zeny oder 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	International: Izlude, Juno, Rachel. Einstieg in Izlude (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	Inland: Juno, Einbroch, Lighthalzen, Hugel. Den Flug wählst du im Flughafen von Juno beim Airport Staff.
+^0000FFIslands and special places^000000	^0000FFInseln und besondere Orte^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor in Izlude (201,181), 150 Zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal in Prontera (114,77) oder Odgnalam in Izlude (182,192) und Alberta (200,151), 1.000 Zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: Frag zuerst Grandpa Turtle nach dem Weg (alberta_in 23,104), dann Sailor in Alberta (247,122), 10.000 Zeny.
+Nameless Island: Desert Coast Man (ve_fild07 128,131), 10,000 zeny.	Nameless Island: Desert Coast Man (ve_fild07 128,131), 10.000 Zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman in Hugel (209,109), 800 Zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper in Izlude (171,185), nur für Ehepaare, 100.000 Zeny.
+^0000FFThe New World^000000	^0000FFDie Neue Welt^000000
+Teleporting cats of mid_camp	Teleport-Katzen im mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage und El Dicastes liegen hinter dem Riss. Der kurze Weg, ab Level 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer in Prontera (124,76) bringt dich ins Eden-Hauptquartier.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): hilf den Händlern und zahl 50.000 Zeny.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) bringt dich weiter.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): wähle To the other world!, und schon bist du im Lager mid_camp.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	Der lange Weg: die Quest Ash Vacuum, beginne bei Recruiter for the Brave im Schloss Prontera (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFTeleport-Katzen im mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide oder Manuk: Katze No.4 (mid_camp 207,234), 10.000 Zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: Katze No.3 (spl_fild02 53,242), 55.000 Zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: Katze No.2 (bif_fild02 293,325), 15.000 Zeny. Füll am Tor die Papiere bei Immigration Officer aus (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: Katze No.5 (man_fild02 135,49), 20.000 Zeny. Du brauchst den Ring of the Ancient Wise King und eine Einladung.
+^0000FFAdventurer's guide^000000	^0000FFAbenteuerführer^000000
+Looking for a fight and a good loot? Ask me!	Suchst du Kampf und gute Beute? Frag mich!
+Free entry	Freier Eintritt
+Paid entry	Eintritt gegen Zeny
+Entry after a quest	Eintritt nach einer Quest
+Where to get quests	Wo es Quests gibt
+^0000FFFree entry^000000	^0000FFFreier Eintritt^000000
+Just come. See your coordinates with the /where command.	Komm einfach hin. Deine Koordinaten zeigt der Befehl /where.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: die Felder von Morroc, moc_fild04 219,327 und moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): die Insel, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 oder mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: der Turm von Geffen, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, durch das Orkdorf in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, dann glast_01
+Pyramid: moc_ruins 54,161	Pyramide: moc_ruins 54,161
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower und Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 und die Felder von Comodo und Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, dann die Höhle jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, Ebene 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: die offene Luke in bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFEintritt gegen Zeny^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5.000 Zeny; nach der Quest vom Guide im Turm 3.000 Zeny.
+Odin Temple: Boatman (hugel 209,109), 800 zeny.	Odin Temple: Boatman (hugel 209,109), 800 Zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10.000 Zeny. Du brauchst die Quest, siehe Eintritt nach einer Quest.
+Bossnia: Bossnia Staff (prontera 132,125), 5,000 zeny.	Bossnia: Bossnia Staff (prontera 132,125), 5.000 Zeny.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), kostenlos.
+^0000FFEntry after a quest^000000	^0000FFEintritt nach einer Quest^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): schließ dich den Freiwilligen an. Start: Recruiter (prt_in 88,105). Eingang: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: die Quest von Turtle Island. Start: Grandpa Turtle (alberta_in 23,104), dann Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: die Quest von Amatsu und ein Feudal Lord Permit in der Tasche. Start: Gate Soldier (amatsu 164,174). Eingang: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): ein Complete Tablet in der Tasche. Eingang: Hidden Cave (gef_fild09 296,59), die Quest Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: die Quest Kiel Hyre. Start: Pub Master (yuno_in01 35,179). Eingang: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: trag Grandpa Beard, Geek Glasses und Laboratory Permit (die Quest lhz_cube). Eingang: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: die Quest des Tempels von Rachel. Start: Nemma (ra_temple 116,174). Eingang: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, Ebenen 2-3: 40 Pestle, Level 60+ (die Quest Baba Yaga). Start: Csar Alexsay III (mosk_in 131,92). Eingang: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island und das Kloster: die Quest von Nameless Island. Start: im internationalen Luftschiff (airplane_01). Das Boot: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Das Lager am Thor Volcano: die Quest Thor Volcano. Start: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: die Quest von Splendide. Start: Splendide Guard (spl_in01 32,306). Die Spur: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: trag den Ring of the Ancient Wise King, die Quest von El Dicastes. Start: Soldier (mid_campin 111,120). Eingang: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes über Manuk: der Ring of the Ancient Wise King und eine Einladung. Start: Guard Aello (mid_campin 93,114). Eingang: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: die Legende von Dewata (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Eingang: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: die Quest des Krankenhauses von Malaya. Start: Nurse (malaya 55,72). Eingang: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFWo es Quests gibt^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Die Eden-Gruppe: Auftragsbretter nach Level, siehe Wo fange ich an?, Die Eden-Gruppe.
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	Jagd: die Eden-Bretter und die NPCs in den Städten. Deinen Fortschritt zeigt das Questfenster, Alt+U.
+Boards with a description stand at the entrance to most dungeons.	Tafeln mit einer Beschreibung stehen am Eingang der meisten Dungeons.
+^0000FFSpecial quests^000000	^0000FFBesondere Quests^000000
+You will not find these stories on any other server!	Diese Geschichten findest du auf keinem anderen Server!
+Services	Dienste
+Coins and tasks	Münzen und Aufgaben
+Hats and weapons	Hüte und Waffen
+Essences	Essenzen
+^0000FFServices^000000	^0000FFDienste^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Die Sorceress (Prontera 139,173) ändert die Sprache des Spiels für den ganzen Account.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing und Increase AGI auf Level 10, Magnificat, Gloria und Assumptio auf Level 5.
+Pets fight together with their master and give bonuses.	Haustiere kämpfen an der Seite ihres Besitzers mit und geben Boni.
+^0000FFCoins and tasks^000000	^0000FFMünzen und Aufgaben^000000
+Tasks of the Researcher	Aufgaben des Forschers
+Grandpa Panas	Opa Panas
+The Shady Dealer	Der zwielichtige Händler
+^0000FFTasks of the Researcher^000000	^0000FFAufgaben des Forschers^000000
+You need: the materials the Researcher names.	Du brauchst: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	Belohnung: 1 Bronze Coin pro Aufgabe, jede Stunde eine neue Aufgabe.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Der Exchanger (prt_in 232,30) wechselt Münzen: 100 Bronze = 1 Silver, 100 Silver = 1 Gold und zurück.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Der Black Market (prt_in 252,20) handelt für Bronze Coins.
+^0000FFGrandpa Panas^000000	^0000FFOpa Panas^000000
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	Du brauchst: 1 Candy, die erledigten Quests Lost Child und Rachel Sanctuary.
+Reward: access to the Black Market.	Belohnung: Zugang zum Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	Hör dem alten Mann zu und finde den Soldaten Stepan an der Brücke (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Finde das Grab von Ivan (orcsdun01 74,28) und kehr zu Stepan zurück.
+Treat little Taras to a candy (rachel 191,57).	Schenk dem kleinen Taras ein Bonbon (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	Sprich mit Danylo im Kloster (ra_temin 170,148).
+Return to Grandpa Panas.	Kehr zu Opa Panas zurück.
+^0000FFThe Shady Dealer^000000	^0000FFDer zwielichtige Händler^000000
+You need: 1 Silver Coin.	Du brauchst: 1 Silver Coin.
+Reward: Jewel Box.	Belohnung: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFHüte und Waffen^000000
+The Peco Master	Der Peco-Meister
+The Bloody Branch	Bloody Branch
+The flying angel wings	Die fliegenden Engelsflügel
+The story of capoeira	Die Geschichte des Capoeira
+The weeping widow	Die weinende Witwe
+^0000FFThe Peco Master^000000	^0000FFDer Peco-Meister^000000
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	Du brauchst: 10.000 Peco Peco Feather, 1 Halo, 1 Gold und eine Grand Peco Card zum Vorzeigen.
+Reward: Pecopeco Hairband.	Belohnung: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	Du kannst die Federn in Teilen abgeben, der Meister merkt sich, wie viele er schon hat.
+He only looks at the Grand Peco Card, the card stays with you.	Er schaut sich die Grand Peco Card nur an, die Karte bleibt bei dir.
+The hairband will bear your name.	Das Haarband trägt dann deinen Namen.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	Du brauchst: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol und 100 Zeny.
+Reward: Bloody Branch.	Belohnung: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFDie fliegenden Engelsflügel^000000
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	Du brauchst: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	Belohnung: Flying Angel, Angriffs- und Lauftempo +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	Der alte Geschichtenerzähler in Aldebaran (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	Der Mönch in Payon (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	Der Sohn des Schmieds in Geffen (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Der Geist des Schmieds in Niflheim (163,101): Er lehnt dreimal ab, bleib hartnäckig.
+Return to the dreamer with the items.	Kehr mit den Items zum Träumer zurück.
+^0000FFThe story of capoeira^000000	^0000FFDie Geschichte des Capoeira^000000
+Reward: Kaiser Knuckle.	Belohnung: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Hör den drei Ältesten von Umbala zu: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Lerne bei den drei Meistern von Comodo: Bewegung (190,162), Musik (160,280), Schläge (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Kehr zu Rodrigo zurück und besiege den Eindringling in Comodo (79,344).
+Take the reward from Rodrigo.	Hol dir die Belohnung bei Rodrigo ab.
+^0000FFThe weeping widow^000000	^0000FFDie weinende Witwe^000000
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	Du brauchst: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	Belohnung: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	Der Archivar (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	Der blinde Mönch (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	Der Geist des Sees gibt dir einen Faden (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Meister Ten näht den Hut (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFEssenzen^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	Wähle deine Seite im ewigen Krieg: den Heiligen Orden, die Vertrauten oder die Lykaner. Eine Essenz gibt dir Kraft, aber du wählst nur einmal. Verlierst du das Relikt, bleibt die Essenz bei dir.
+The common beginning	Der gemeinsame Anfang
+The Holy Order	Der Heilige Orden
+The Familiars	Die Vertrauten
+The Lycans	Die Lykaner
+^0000FFThe common beginning^000000	^0000FFDer gemeinsame Anfang^000000
+The beginning is the same for all three:	Der Anfang ist für alle drei gleich:
+The library shelves (prt_in 176,66): find an old manuscript.	Die Regale der Bibliothek (prt_in 176,66): Finde ein altes Manuskript.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	Die Ritter im Schloss: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): finde 5 Fragmente in den Regalen oben und kehr zu ihm zurück.
+^0000FFThe Holy Order^000000	^0000FFDer Heilige Orden^000000
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	Du brauchst: 1500 Wolf Claw und 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	Belohnung: Holy Order Relic: DEX +2, VIT +1, Schaden und Erfahrung +2% gegen Tiere, Formlose, Dämonen und Untote.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	Die Wache (prontera 235,42) lässt dich zu Recruiter Conrad durch.
+Sign the contract, listen to the story and bring the trophies.	Unterschreib den Vertrag, hör dir die Geschichte an und bring die Trophäen.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	Leg vor den fünf Ältesten den Eid ab: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Kehr zu Conrad zurück.
+^0000FFThe Familiars^000000	^0000FFDie Vertrauten^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	Start: nach 5 Minuten noch einmal Eugene, dann Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	Du brauchst: 6 Cursed Water, Sakkat, Coat und etwas Zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	Belohnung: Familiar Power: STR +2, LUK +1, Schaden und Erfahrung +5% gegen Tiere und Formlose.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, in dieser Reihenfolge: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	Der Butler (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	Hilf seinen Verwandten: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	Kehr zum Butler zurück, dann geh zu Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFDie Lykaner^000000
+You need: 500 Meat and 10 Holy Water.	Du brauchst: 500 Meat und 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	Belohnung: Lycan Fury: AGI +2, INT +1, Schaden und Erfahrung +5% gegen Dämonen und Untote.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), dann Lucian, der Anführer des Rudels (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): Zeig ihm den Weg durch prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).
+Return to Lucian.	Kehr zu Lucian zurück.
+^0000FFQuests with rewards^000000	^0000FFQuests mit Belohnungen^000000
+What would you like to get? Choose the kind, then the page, then the item.	Was möchtest du bekommen? Wähle die Art, dann die Seite, dann das Item.
+Hats	Hüte
+Masks and glasses	Masken und Brillen
+Mouth	Mund
+Armor and the rest	Rüstung und der Rest
+^0000FFHats (1/10)^000000	^0000FFHüte (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFHüte (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFHüte (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFHüte (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFHüte (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFHüte (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFHüte (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFHüte (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFHüte (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFHüte (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	Wo: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	Du brauchst: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	Wo: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	Du brauchst: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	Wo: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	Du brauchst: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	Wo: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	Du brauchst: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	Wo: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	Du brauchst: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	Wo: Reisender (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	Du brauchst: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	Wo: Mädchen mit Haarschmuck (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	Du brauchst: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	Wo: Opa (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	Du brauchst: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	Du brauchst: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	Wo: Kafra Corp. Vertreterin (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	Du brauchst: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	Wo: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	Du brauchst: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	Du brauchst: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	Wo: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	Du brauchst: Kafra-Punkte: 5.000, 7.000 oder 10.000.
+This is a lottery, the prize is random: you may get another item.	Das ist eine Lotterie, der Gewinn ist zufällig: Du kannst ein anderes Item bekommen.
+Where: Vagrant Cain, xmas (240,297).	Wo: Landstreicher Cain (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	Du brauchst: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	Du brauchst: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	Du brauchst: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	Du brauchst: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	Du brauchst: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	Wo: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	Du brauchst: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	Du brauchst: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	Du brauchst: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	Wo: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	Du brauchst: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	Wo: Junger Mann (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	Du brauchst: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	Wo: Händler (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	Du brauchst: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	Du brauchst: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	Wo: Geheimnisvolle Dame (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	Du brauchst: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	Wo: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	Du brauchst: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	Du brauchst: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	Wo: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	Du brauchst: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	Wo: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	Du brauchst: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	Du brauchst: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	Wo: Schwarzer Schatten (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	Du brauchst: Empty Test Tube.
+Only at level 99/70.	Nur auf Level 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	Sprich mit dem Fisch Fishee, nimm eine Wasserprobe aus der Pfütze, die er nennt (bif_fild02), und kehr zurück.
+Where: Arjen, geffen (129,148).	Wo: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	Du brauchst: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	Wo: Mädchen aus Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	Du brauchst: Lotus.
+Where: Old dreamer, prt_in (156,24).	Wo: Alter Träumer (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	Du brauchst: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	Du brauchst: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	Wo: Reisender (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	Du brauchst: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	Wo: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	Du brauchst: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	Wo: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	Du brauchst: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	Du brauchst: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	Du brauchst: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	Wo: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	Du brauchst: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	Wo: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	Du brauchst: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	Wo: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	Du brauchst: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	Wo: Stammeshäuptling Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	Du brauchst: 15 Cendrawasih Feather.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	Belausche das Gespräch bei der Hütte (dew_fild01 57,274), sprich mit dem Weisen Kashyapa (dew_in01 22,48) und mit dem Häuptling.
+Hand over the feathers and go to Kashyapa.	Gib die Federn ab und geh zu Kashyapa.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	Bring dann nacheinander Satay zu: dem Krieger (dew_fild01 78,288), dem Stammesverwalter (dew_fild01 185,300), der Wache von Krakatau (dewata 235,56), dem Tempelverwalter (dewata 78,192).
+Return to the chief after each one.	Kehr nach jedem zum Häuptling zurück.
+Where: Nine Tail, pay_dun03 (48,84).	Wo: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	Du brauchst: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	Du brauchst: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	Wo: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	Du brauchst: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	Du brauchst: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	Du brauchst: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	Du brauchst: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	Wo: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	Du brauchst: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	Wo: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	Du brauchst: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	Wo: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	Du brauchst: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	Wo: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	Du brauchst: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Beginne bei der Wache von Eclage (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	Dann Yube (eclage 191,200): Yube tauscht Dustball gegen Kerzen.
+Glaces (283,275): the candles.	Glaces (283,275): die Kerzen.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Frag nach dem Alter von Shul (265,166), Tato (137,169) und Moreng (266,216).
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	Der alte Mann (ecl_in01 60,71), der Reisende (ecl_fild01 97,315), der Taschenhändler (ecl_in01 70,88), noch einmal Moreng und Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Das Haus von Yube (Eingang eclage 292,265): Yube, der Postbote (ecl_in01 44,53), Oliver (Eicheln), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	Wo: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	Du brauchst: beliebig viele Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	Du brauchst: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	Du brauchst: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	Wo: Peco-Meister (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	Du brauchst: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	Wo: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	Du brauchst: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	Wo: Lehrer (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	Du brauchst: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	Wo: Omi (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	Du brauchst: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	Du brauchst: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	Du brauchst: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	Wo: Reiches Mädchen (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	Du brauchst: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	Wo: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	Du brauchst: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	Wo: Seltsamer Typ (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	Du brauchst: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	Du brauchst: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	Wo: Pretty Lindsay, xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	Du brauchst: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	Du brauchst: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	Du brauchst: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	Du brauchst: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	Wo: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	Du brauchst: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	Du brauchst: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	Du brauchst: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	Du brauchst: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	Wo: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	Du brauchst: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	Wo: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	Du brauchst: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	Wo: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	Du brauchst: je eine Karte von Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	Hör dir zuerst die Geschichte an und stimm zu.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	Gib alles ab und komm immer wieder: Die Chance von 1 zu 10 muss zweimal klappen.
+Where: Mater, einbech (70,222).	Wo: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	Du brauchst: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	Du brauchst: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	Du brauchst: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	Wo: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	Du brauchst: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFMasken und Brillen (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFMasken und Brillen (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	Wo: Muskelmann (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	Du brauchst: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	Wo: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	Du brauchst: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	Du brauchst: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	Wo: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	Du brauchst: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	Du brauchst: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	Wo: ? (ein namenloser NPC), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	Du brauchst: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	Du brauchst: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	Wo: Smile-Assistentin (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	Du brauchst: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	Du brauchst: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	Du brauchst: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	Wo: Schmied (Blacksmith), geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	Du brauchst: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFMund^000000
+Where: Boy, lighthalzen (360,313).	Wo: Junge (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	Du brauchst: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	Wo: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	Du brauchst: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	Wo: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	Du brauchst: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	Das ist die Quest der Vertrauten, alle Schritte stehen unter Besondere Quests, Essenzen.
+Where: Recruiter Conrad, prt_in (116,20).	Wo: Anwerber Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	Du brauchst: beliebig viele Wolf Claw, beliebig viele Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	Wo: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	Du brauchst: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	Das ist die Quest der Lykaner, alle Schritte stehen unter Besondere Quests, Essenzen.
+Where: Boy, payon_in02 (25,71).	Wo: Junge (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	Du brauchst: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFWaffen^000000
+Daggers	Dolche
+Swords	Schwerter
+Spears	Speere
+Axes	Äxte
+Maces and staves	Keulen und Stäbe
+Bows	Bögen
+Knuckles	Schlagringe
+Instruments, whips and books	Instrumente, Peitschen und Bücher
+Guns	Schusswaffen
+Shurikens and the rest	Shuriken und der Rest
+^0000FFDaggers (1/3)^000000	^0000FFDolche (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFDolche (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFDolche (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	Wo: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	Du brauchst: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Die Belohnung dafür, dass du Ninja wirst, die Schritte stehen unter Wo fange ich an?, Einen Beruf wählen.
+Where: Craftsman Kaibara, que_ng (72,34).	Wo: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	Du brauchst: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	Wo: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Muscovite, Agate, Citrine.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	Sprich mit dem NPC, dann mit Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	Kehr zurück und gib genau das ein: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	Gib die Items ab und geh wieder zu Bill Thayer, er nennt die Steine.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	Gewinne 2 von 3 Mal bei Schere, Stein, Papier (verlierst du: minus 30 Steine).
+You get one of the two: Byeollungum or Combat Knife.	Du bekommst eines von beiden: Byeollungum oder Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	Du bekommst eines von beiden: Exorciser oder Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	Wo: Rogue-Gildenmitglied (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	Du brauchst: die Berufsquest für Rogue.
+Given together with the profession if your job level is 40-49.	Gibt es zusammen mit dem Beruf, wenn dein Job-Level 40-49 ist.
+Given together with the profession if you come at job level 50.	Gibt es zusammen mit dem Beruf, wenn du mit Job-Level 50 kommst.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	Du brauchst: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	Wo: Geheimnisvoller Mann (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	Du brauchst: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	Wo: Junger Mann (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	Du brauchst: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	Du brauchst: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	Du brauchst: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	Wo: ein Messer am Boden, gon_fild01 (245,257).
+You need: nothing.	Du brauchst: nichts.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Sprich mit Han Ran Jiao (gonryun 237,226), dann heb das Messer auf diesem Feld auf.
+You can keep the knife or give it back and get potions.	Du kannst das Messer behalten oder zurückgeben und Tränke bekommen.
+Where: Digotz, lhz_in02 (201,210).	Wo: Digotz, lhz_in02 (201,210).
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Sprich mit Digotz und Maku (lighthalzen 337,232), geh zwischen beiden hin und her, bis sie dich nach Juno schicken.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	Dort sind Studenten (yuno_in04 107,14 and 96,106) und das Buch (yuno_in04 168,117) mit dem Friend's Diary.
+Take the diary to Maku and return to Digotz.	Bring Maku das Tagebuch und kehr zu Digotz zurück.
+Where: Hibilaithan, umbala (163,257).	Wo: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Muscovite.
+The NPC thinks of a monster.	Der NPC denkt sich ein Monster aus.
+If you guess it, you get the weapon.	Errätst du es, bekommst du die Waffe.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	Wenn nicht, minus 10 Steine, versuch es noch einmal. Du brauchst die Quest zur Sprache von Umbala (der Häuptling, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	Wo: Verdächtiger Typ (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	Du brauchst: 9,400 zeny.
+The NPC simply sells it.	Der NPC verkauft es einfach.
+Where: Thief Trainer, moc_ruins (66,164).	Wo: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	Du brauchst: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Eine Lektion für Thieves: Hör dem Trainer zu und erledige die Aufgaben.
+Where: Master Weapon Craftsman, que_ng (23,70).	Wo: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	Du brauchst: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	Du brauchst: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFSchwerter (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFSchwerter (2/2)^000000
+Where: Tabezthan, um_in (156,77).	Wo: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	Wo: Sir Gray, prt_in (87,92).
+You need: Steel.	Du brauchst: Steel.
+Where: Hein, niflheim (187,280).	Wo: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	Kehr zurück und gib genau das ein: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	Du bekommst eines von beiden: Dragon Slayer oder Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	Du bekommst eines von beiden: Edge oder Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	Du brauchst: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	Du brauchst: viele Items bei jedem Schritt.
+The long quest of the Doomed Swords.	Die lange Quest der Schicksalsschwerter.
+Level 26+, job level 21+.	Level 26+, Job-Level 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	Schritt 1, Comodo: die Urlauber (comodo 206,310), der Häuptling (cmd_in02 32,140), wieder die Urlauber, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), wieder Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	Schritt 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, dann Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	Schritt 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, dann 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	Die Hütte (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	Schritt 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	Der alte Mann (payon 248,159): 20 Yellow Potion, dann Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	Schritt 5: der junge Mann: genau 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	Die Belohnung ist zufällig: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	Wo: Schmied (Blacksmith), geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	Du brauchst: Green Potion, Yggdrasil Seed, bis zu 3 Aloe, bis zu 10 Witched Starsand, bis zu 5 Burning Heart, bis zu 5 Ice Cubic, manchmal Witherless Rose; am Ende Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: der Häuptling (gon_in 17,93), die Wirtin (152,35), der Gast mit dem Kater (165,16, Green Potion), wieder der Häuptling.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	Finde die Spuren in gon_dun01, gon_dun02 und gon_dun03, dann die Leiche (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	Kehr zum Häuptling zurück, von dort zum Fremden (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Der Schmied in Geffen, das Mädchen (geffen_in 106,106), der junge Mann (prontera 275,86), das Mädchen (yuno 208,164), die Tür (yuno_in01 104,94) und der Arzt (yuno_in01 99,101), der Aloevera herstellt.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	Bring sie dem Mädchen in Geffen und kehr mit den Materialien zum Schmied zurück.
+Where: Bazo, umbala (117,285).	Wo: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Citrine.
+If you do not, minus 10 stones, try again.	Wenn nicht, minus 10 Steine, versuch es noch einmal.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	Du brauchst: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	Du brauchst: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	Wo: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	Du brauchst: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	Wo: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Das Training der Swordman-Klasse: Bash 10, dann Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	Unterwegs bringst du dem Ritter Dequ'ee (geffen 154,143) eine Nachricht.
+You get the sword at the end.	Das Schwert bekommst du am Ende.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	Wo: die Schatztruhe, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	Du brauchst: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	Die Quest um den Schatz von Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	Der zerlumpte Mann (morocc 143,63), die Bande Z (morocc 102,298), die Truhe (moc_fild18 108,116), wieder die Bande Z, der versteckte Mann (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	Komm in einer Gruppe von mindestens 2 zur Truhe und gib OpenSesame ein.
+If it does not open, type UnlockTreasure.	Öffnet sie sich nicht, gib UnlockTreasure ein.
+^0000FFSpears^000000	^0000FFSpeere^000000
+Where: Kayron, niflheim (240,193).	Wo: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	Kehr zurück und gib genau das ein: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	Du bekommst eines von beiden: Longinus's Spear oder Brionac.
+Where: Reyghema, niflheim (99,268).	Wo: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	Kehr zurück und gib genau das ein: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	Du bekommst eines von beiden: Tjungkuletti oder Brocca.
+^0000FFAxes^000000	^0000FFÄxte^000000
+Where: Guarnien, alberta_in (70,51).	Wo: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Das Training der Merchants: Enlarge Weight Limit 4 und Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	Du bekommst eines von beiden: Great Axe oder Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	Du brauchst: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Pyroxene.
+Where: Gomer, yuno (179,174).	Wo: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	Du brauchst: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Für Blacksmiths und Whitesmiths.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	Bring alles und wähle die letzte Option. Du bekommst 150 Steel zurück und zur Axt noch einen Pile Bunker dazu.
+^0000FFMaces and staves^000000	^0000FFKeulen und Stäbe^000000
+Where: Priest Praupin, prt_church (179,15).	Wo: Priester Praupin (Priest Praupin), prt_church (179,15).
+You need: Receipt.	Du brauchst: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Das Training der Acolytes: Hol dir die Quittung bei Sister Aste (prt_monk 230,106), sie gibt sie dir am Ende der Lektionen.
+Give it to Praupin and choose Clubs.	Gib sie Praupin und wähle Clubs.
+You need: 2000 Bloody Coin.	Du brauchst: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	Du brauchst: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	Du brauchst: zuerst 10 Gold, 50 Steel, 10 Emperium; dann 30 Steine: Turquoise.
+Give it to Praupin and choose Maces.	Gib sie Praupin und wähle Maces.
+Where: New Mage Manager, geffen (67,180).	Wo: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	Du brauchst: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Das Training der Mages: Hör dir die Lektionen an und bring 10 Chrysalis.
+You get the staff after the last lesson.	Den Stab bekommst du nach der letzten Lektion.
+^0000FFBows^000000	^0000FFBögen^000000
+Where: Archer Guildsman, payon_in02 (64,71).	Wo: Mitglied der Archer Guild (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	Du brauchst: beliebig viele Fine-grained Trunk, beliebig viele Solid Trunk, beliebig viele Barren Trunk, beliebig viele Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	Wo: Hunter-Gildenmitglied (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	Du brauchst: die Berufsquest für Hunter.
+Where: Raiden Karus, pay_arche (103,165).	Wo: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	Du brauchst: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Das Training der Archers, Job-Level 5-39: Owl's Eye 3, dann Vulture's Eye und Double Strafe.
+The materials drop in the Byalan dungeon.	Die Materialien droppen im Dungeon von Byalan.
+You need: Necklace of Wisdom.	Du brauchst: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	Du brauchst: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dann je 30 von jedem Stein: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	Du bekommst eines von beiden: Berserk oder Rudra Bow.
+^0000FFKnuckles^000000	^0000FFSchlagringe^000000
+Where: Master Rodrigo, umbala (67,144).	Wo: Meister Rodrigo (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	Das ist Die Geschichte des Capoeira, alle Schritte stehen unter Besondere Quests, Hüte und Waffen.
+Where: Sensei Moohae, monk_in (99,58).	Wo: Sensei Moohae, monk_in (99,58).
+You need: the Monk profession quest.	Du brauchst: die Berufsquest für Monk.
+^0000FFInstruments, whips and books^000000	^0000FFInstrumente, Peitschen und Bücher^000000
+Where: High Bishop, prt_church (16,41).	Wo: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	Du brauchst: die Berufsquest für Priest.
+Where: History Professor, yuno_in03 (62,176).	Wo: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	Du brauchst: die Berufsquest für Sage.
+Given during the exam by the history professor.	Gibt es in der Prüfung vom Geschichtsprofessor.
+Where: Biology Professor, yuno_in03 (32,102).	Wo: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	Gibt es in der Prüfung vom Biologieprofessor.
+Where: Physics Professor, yuno_in03 (244,31).	Wo: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	Gibt es in der Prüfung vom Physikprofessor.
+Where: Bijou, job_duncer (95,93).	Wo: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	Du brauchst: die Berufsquest für Dancer.
+Where: Calla, ein_in01 (31,138).	Wo: Calla, ein_in01 (31,138).
+You need: Flower.	Du brauchst: Flower.
+^0000FFGuns (1/2)^000000	^0000FFSchusswaffen (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFSchusswaffen (2/2)^000000
+Where: Lab Director, que_ng (149,178).	Wo: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	Du brauchst: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	Wo: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	Du brauchst: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	Du brauchst: Butcher in der Tasche.
+Gunslinger, level 68+.	Gunslinger, Level 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Zeig den Butcher: Der NPC zerbricht ihn und gibt dir dafür einen Crimson Bolt.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Um den Butcher zurückzubekommen, bring 30 Kugeln einer Art zum Lab Director (que_ng 149,178), dann zu Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal und den Crimson Bolt selbst.
+Where: Vanessa, que_ng (185,180).	Wo: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	Du brauchst: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	Du brauchst: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	Du brauchst: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Gunslinger, level 55+.	Gunslinger, Level 55+.
+Ask about the Drifter, bring everything and come once more.	Frag nach dem Drifter, bring alles und komm noch einmal.
+Where: Garrison, que_ng (182,85).	Wo: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	Du brauchst: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	Du brauchst: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	Du brauchst: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	Wo: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	Du brauchst: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFShuriken und der Rest^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	Du brauchst: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	Wo: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	Du brauchst: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	Du brauchst: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	Du brauchst: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	Du brauchst: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	Wo: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Du brauchst: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Du brauchst: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	Du brauchst: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	Du brauchst: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFRüstung und der Rest^000000
+Body armor	Körperrüstung
+Shields	Schilde
+Garments	Umhänge
+Footwear	Schuhe
+Accessories	Zubehör
+^0000FFBody armor^000000	^0000FFKörperrüstung^000000
+Where: Master Tailor, mora (105,176).	Wo: Schneidermeister (Master Tailor), mora (105,176).
+You need: Mora Coin.	Du brauchst: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	Wo: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	Du brauchst: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Der nächste Teil des Trainings der Mages: ein Auftrag der Gilde der Thieves (Eirhan in der Pyramide von Morroc).
+You also get 3,000 zeny.	Du bekommst außerdem 3.000 Zeny.
+You need: Special Ninja Suit [1], 10 Dark Piece.	Du brauchst: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	Wo: Tutorial-Ausbilder (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	Du brauchst: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	Du brauchst: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Die ersten Lektionen im Eden-Hauptquartier, siehe Wo fange ich an?, Die Eden-Gruppe.
+^0000FFShields^000000	^0000FFSchilde^000000
+Where: Boshuu, que_ng (28,50).	Wo: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	Du brauchst: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	Du brauchst: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	Wo: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	Du brauchst: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	Wo: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	Du brauchst: Improved Arm Guard ohne Slot, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Für Ninjas. Die Chance ist 3 zu 5, bei einem Fehlschlag sind die Materialien weg.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	Sein Bruder Basshu (que_ng 28,45) macht den Schild ohne Slot: Arm Guard, Mirror Shield, 20.000 Zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	Du brauchst: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFUmhänge^000000
+Where: Fallen Angel, mal_in01 (15,16).	Wo: Gefallener Engel (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	Du brauchst: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	Wo: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	Du brauchst: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	Wo: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	Du brauchst: beliebig viele Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	Wo: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	Du brauchst: 930 zeny.
+Where: Strife, prontera (216,70).	Wo: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	Sprich mit diesem NPC, solange du noch Novice bist, und sag, dass du stärker werden willst.
+Take a profession and return.	Nimm einen Beruf an und kehr zurück.
+The first lesson of the Swordman training: learn Bash 10 and return.	Die erste Lektion des Trainings der Swordman-Klasse: Lerne Bash 10 und kehr zurück.
+^0000FFFootwear^000000	^0000FFSchuhe^000000
+Where: The Blacksmith, moscovia (178,127).	Wo: Der Schmied (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	Du brauchst: 25 Steel.
+Where: Chief, gon_in (17,93).	Wo: Häuptling (Chief), gon_in (17,93).
+You need: Haedonggum [1].	Du brauchst: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	Wo: Hugins Butler (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	Du brauchst: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFZubehör (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFZubehör (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFZubehör (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	Wo: Minister Ahat, dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	Du brauchst: 3 Proof Of Sapha's Honor, je 10 Hard Bloodstain, Frozen Piece Of Skin und Cursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), die Katze BK (dic_fild01 231,174), der Riss, wieder Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	Sammle 3 Proof, gib sie dem Adventurer Clerk (dic_in01 42,264) und geh zum Minister hinauf.
+Do the task of his assistant (dic_in01 294,276) and return.	Erledige die Aufgabe seines Assistenten (dic_in01 294,276) und kehr zurück.
+Where: Frede, dic_in01 (165,104).	Wo: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	Du brauchst: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, du brauchst den Ring of the Ancient Wise King.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	Hilf Frede auf der Straße (dicastes01 117,262), dann besuche ihre Freunde im Dungeon: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Hol Bradium bei Bouy (dic_in01 349,129), bring es den Freunden und kehr zurück.
+Where: Chief Balrog, morocc (159,113).	Wo: Kommandant Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	Du brauchst: 30 Live Coal, dann 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Beginne bei Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	Gib dem Kommandanten die Materialien und zeig der Wache sein Schreiben (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	Besiege auf moc_fild21 (178,239) den Trupp des Bösen und nimm im Riss ein Piece of Morocc Skin.
+Return and choose one reward of three. This one: HP +50 and attack speed.	Kehr zurück und wähle eine von drei Belohnungen. Diese hier: HP +50 und Angriffstempo.
+Return and choose one reward of three. This one: CRI +5.	Kehr zurück und wähle eine von drei Belohnungen. Diese hier: CRI +5.
+Where: Fisherman, ayothaya (253,99).	Wo: Fischer (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	Du brauchst: 1 Monster Food und 50 Zeny pro Versuch.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Beginne bei Powerful-Looking Woman (ayothaya 233,105), dann geh angeln.
+The catch is random.	Der Fang ist zufällig.
+When you catch an Engagement Ring, the fishing is over.	Wenn du einen Engagement Ring angelst, ist das Angeln vorbei.
+Where: Hiel, ecl_in04 (109,215).	Wo: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	Du brauchst: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	Wo: eine versteckte Stelle, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	Du brauchst: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	Wo: Stabschef (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	Du brauchst: hilf den Bewohnern von Eclage.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	Sprich mit den Reisenden (ecl_in01 32,52) und der Wache (ecl_in01 82,70), dann mit Chief of Staff und Mayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	Erledige einen der Aufträge: Roy (ecl_fild01 205,86), Leo (eclage 112,40) oder die Wache (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	Kehr zum Bürgermeister zurück, dann zu Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	Wo: Cat-Gamers-Direktor (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	Sprich mit dem Direktor, der seltsamen Katze (malangdo 127,111) und den Spielern: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	Sag als Trainingspartner zu und kehr nach einer Stunde zurück.
+Where: Aged Stranger, mosk_fild01 (86,104).	Wo: Alter Fremder (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	Du brauchst: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, dann 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	Die Quest der Walinsel.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), eine Fahrt auf seinem Schiff.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	Sprich auf der Insel mit dem Fremden, fahr noch einmal hinaus, bring die Materialien und komm wieder, bis er fertig ist.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	Du brauchst: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	Wo: die Kiste im Würfel, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	Durchsuche den Raum (lhz_cube): Papiere, Bild, Kiste, Fass, Generator, Tisch, Bett, Trophäe, Schrank und Kolben.
+You will find three shapes.	Du findest drei Formen.
+At the box type Oval, Cube and Polygon, each into its own hole.	Gib an der Kiste Oval, Cube und Polygon ein, jede in ihre eigene Öffnung.
+Where: Adventurer Clerk, dic_in01 (42,264).	Wo: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	Du brauchst: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	Mach zuerst die Expeditions-Quest im Lager (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) schickt dich zu den Gesandten der Sapha.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Sprich mit Vyhannus, dann mit Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	Reise nach El Dicastes und melde dich beim Beamten an.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	Wo: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	Du brauchst: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	Wo: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	Du brauchst: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	Du brauchst: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	Wo: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	Du brauchst: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	Schließ dich zuerst der Expedition an (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	Der Sprachforscher (mid_campin 168,82), der Magier (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	Die Edelsteine liegen auf den Feldern: der rote spl_fild02 (27,218), der blaue man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	Bring sie zum Magier, kehr zum Sprachforscher und zum Mechaniker zurück.
+The mage again: you need an Unidentified Mineral.	Noch einmal der Magier: Du brauchst ein Unidentified Mineral.
+Give the stone to the mechanic and come in an hour.	Gib dem Mechaniker den Stein und komm nach einer Stunde wieder.
+Return and choose one reward of three. This one: SP +50 and faster casting.	Kehr zurück und wähle eine von drei Belohnungen. Diese hier: SP +50 und schnelleres Zaubern.
+Where: Bishop, prt_church (100,128).	Wo: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	Du brauchst: der Bräutigam: Tuxedo, 1,300,000 zeny, Diamond Ring; die Braut: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	Eine Hochzeit: Level 45+.
+Both sign up, make a group of two and come to the bishop.	Beide melden sich an, bilden eine Zweiergruppe und kommen zum Bischof.
+^0000FFOur features^000000	^0000FFUnsere Besonderheiten^000000
+Elemental mark	Elementmal
+Onslaught	Ansturm
+Auto-trade	Automatischer Handel
+Mercenaries	Söldner
+Refining	Veredeln
+Enchanting	Verzaubern
+Renting	Verleih
+Web bank and web market	Web-Bank und Web-Markt
+Storages by command	Lager per Befehl
+^0000FFElemental mark^000000	^0000FFElementmal^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	Triff ein Monster mit dem falschen Element, und der nächste Schlag auf seine Schwäche ist doppelt so stark!
+How the mark works	Wie das Mal wirkt
+Rules of the mark	Regeln des Mals
+^0000FFHow the mark works^000000	^0000FFWie das Mal wirkt^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	Ein Treffer mit einem Element, das gegen das Monster schwach ist (weniger als 100%), gibt ihm ein !-Mal.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	Der nächste Treffer nimmt das Mal weg. Ist sein Element stark gegen das Monster (mehr als 100%), verdoppelt sich der Schaden: Aus 150% werden 300%, aus 200% werden 400%.
+Your companion can make the hit too.	Auch deine Mitspieler können den Treffer landen.
+Example: hit a water monster with fire, then with wind.	Beispiel: Triff ein Wassermonster mit Feuer, dann mit Wind.
+^0000FFRules of the mark^000000	^0000FFRegeln des Mals^000000
+The mark lasts until the next hit.	Das Mal hält bis zum nächsten Treffer.
+A miss does not remove it.	Ein Fehlschlag nimmt es nicht weg.
+Works with magic too.	Wirkt auch mit Magie.
+Only against monsters, not on players and not in castles.	Nur gegen Monster, nicht gegen Spieler und nicht in Burgen.
+^0000FFOnslaught^000000	^0000FFAnsturm^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	Schlag mit deiner Waffe auf ein und dasselbe Monster, und jeder Treffer wird stärker als der letzte!
+How the onslaught works	Wie der Ansturm wirkt
+When the streak is reset	Wann die Serie endet
+^0000FFHow the onslaught works^000000	^0000FFWie der Ansturm wirkt^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	Jeder Treffer erhöht den Angriff um 15%: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	Die Grenze liegt bei 200%, du erreichst sie mit dem 8. Treffer in Folge.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	Ein Angriffs-Skill mit der Waffe nimmt die gesammelte Kraft mit, und die Serie beginnt von vorn. Also: mit normalen Schlägen Fahrt aufnehmen und mit einem starken Skill abschließen!
+A miss takes away one step.	Ein Fehlschlag nimmt eine Stufe weg.
+^0000FFWhen the streak is reset^000000	^0000FFWann die Serie endet^000000
+You hit another monster.	Du hast ein anderes Monster getroffen.
+You used an attack skill with a weapon.	Du hast einen Angriffs-Skill mit der Waffe benutzt.
+You changed the weapon or the arrows.	Du hast die Waffe oder die Pfeile gewechselt.
+You died, teleported or left for another map.	Du bist gestorben, hast dich teleportiert oder bist auf eine andere Karte gegangen.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	Magie verbraucht die Serie nicht. Wirkt nur gegen Monster und addiert sich mit dem Elementmal.
+^0000FFAuto-trade^000000	^0000FFAutomatischer Handel^000000
+Your shop trades while you sleep!	Dein Shop handelt, während du schläfst!
+How to turn it on	Wie man ihn einschaltet
+What you should know	Was du wissen solltest
+^0000FFHow to turn it on^000000	^0000FFWie man ihn einschaltet^000000
+You need a Merchant, a cart and the Vending skill.	Du brauchst einen Merchant, einen Wagen und den Skill Vending.
+Open the shop as usual.	Öffne den Shop wie gewohnt.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	Gib @autotrade oder @at im Chat ein. Das Spiel schließt sich, und der Charakter bleibt zum Handeln da.
+^0000FFWhat you should know^000000	^0000FFWas du wissen solltest^000000
+Only this character trades. You can play any other character of the same account at the same time.	Nur dieser Charakter handelt. Mit jedem anderen Charakter desselben Accounts kannst du gleichzeitig spielen.
+The shop stands until everything is sold or until you log in with this character.	Der Shop steht, bis alles verkauft ist oder du dich mit diesem Charakter einloggst.
+A server restart does no harm to the shop.	Ein Neustart des Servers schadet dem Shop nicht.
+You get the zeny at once.	Die Zeny bekommst du sofort.
+The play time limit is not spent.	Das Spielzeitlimit wird nicht verbraucht.
+^0000FFMercenaries^000000	^0000FFSöldner^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	Heuere für 30 Minuten einen Kämpfer an, und er kämpft an deiner Seite!
+Where to hire	Wo man anheuert
+Ranks and prices	Ränge und Preise
+Loyalty	Loyalität
+^0000FFWhere to hire^000000	^0000FFWo man anheuert^000000
+Spearmen: Prontera (41,337).	Speerkämpfer: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	Bogenschützen: das Schützendorf bei Payon (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	Schwertkämpfer: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	Neben jedem steht ein Händler mit Tränken für Söldner.
+^0000FFRanks and prices^000000	^0000FFRänge und Preise^000000
+Rank 1: from level 15, 7,000 zeny.	Rang 1: ab Level 15, 7.000 Zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	Rang 2: ab 25, 14.000. Rang 3: ab 35, 21.000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	Rang 4: ab 45, 28.000. Rang 5: ab 55, 35.000. Rang 6: ab 65, 42.000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	Rang 7: ab 75, 49.000 und Loyalität 50. Rang 8: ab 85, 56.000 und Loyalität 100.
+Rank 9: from 90, 63,000 and loyalty 300.	Rang 9: ab 90, 63.000 und Loyalität 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	Rang 10: ab 95, ohne Zeny, kostet aber 400 Loyalität (du brauchst 500).
+^0000FFLoyalty^000000	^0000FFLoyalität^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	Sie wächst, wenn der Söldner Monster seines Levels und darüber tötet: 66 solche Siege geben 1 Punkt.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	Schwache Monster (10 oder mehr Level darunter) zählen nicht, starke zählen mehrfach.
+If the mercenary dies: minus 1 point.	Stirbt der Söldner: minus 1 Punkt.
+Each guild has its own score. See it with the @merc command.	Jede Gilde zählt für sich. Den Stand zeigt der Befehl @merc.
+^0000FFRefining^000000	^0000FFVeredeln^000000
+Weapons and armor can be refined up to +20.	Waffen und Rüstung lassen sich bis +20 veredeln.
+What you need to refine	Was du zum Veredeln brauchst
+The safe limit	Die sichere Grenze
+HD protection	HD-Schutz
+^0000FFWhat you need to refine^000000	^0000FFWas du zum Veredeln brauchst^000000
+Weapon: Oridecon, from +11 Bradium too.	Waffe: Oridecon, ab +11 auch Bradium.
+Armor: Elunium, from +11 Carnium too.	Rüstung: Elunium, ab +11 auch Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	Die Gebühr des Schmieds: Waffe Level 1 50 Zeny, Level 2 200, Level 3 5.000, Level 4 20.000, Rüstung 2.000.
+^0000FFThe safe limit^000000	^0000FFDie sichere Grenze^000000
+Armor and level 4 weapons: up to +4.	Rüstung und Waffen Level 4: bis +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	Waffen Level 3: bis +5, Level 2: bis +6, Level 1: bis +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	Danach fällt die Chance von 60% auf 10% (Waffen Level 1-3: auf 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX und LUK erhöhen die Chance. Der Schmied zeigt sie immer vor dem Versuch.
+^0000FFHD protection^000000	^0000FFHD-Schutz^000000
+A normal refine breaks the item if it fails.	Beim normalen Veredeln zerbricht das Item, wenn es misslingt.
+With HD materials the item does not break, it loses 3 levels.	Mit HD-Materialien zerbricht das Item nicht, es verliert 3 Stufen.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	Waffe: HD Oridecon und HD Bradium. Rüstung: HD Elunium und HD Carnium.
+^0000FFEnchanting^000000	^0000FFVerzaubern^000000
+An enchantment adds random bonuses to an item. The item never breaks!	Eine Verzauberung gibt einem Item zufällige Boni. Das Item zerbricht nie!
+How enchanting works	Wie das Verzaubern geht
+The Enchanter, prices	Der Verzauberer, die Preise
+Examples of bonuses	Beispiele für Boni
+The master's apprentice	Der Lehrling des Meisters
+What cannot be enchanted	Was sich nicht verzaubern lässt
+^0000FFHow enchanting works^000000	^0000FFWie das Verzaubern geht^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	Ein Item hat 4 Plätze. Die nicht von Karten-Slots belegten sind verborgen: Dorthin kommt die Verzauberung. Ein Item mit 1 Slot bekommt 3 Boni, mit 4 Slots keinen.
+The cells are filled in order, the far ones give a stronger bonus.	Die Plätze werden der Reihe nach gefüllt, die hinteren geben einen stärkeren Bonus.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	Der Bonus ist zufällig. Gefällt er dir nicht, ersetze ihn zum selben Preis, das Ersetzen klappt immer.
+^0000FFThe Enchanter, prices^000000	^0000FFDer Verzauberer, die Preise^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Der Enchanter steht neben den Schmieden in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch und Lighthalzen.
+1st cell: 100,000 zeny, always works.	Platz 1: 100.000 Zeny, klappt immer.
+2nd: 300,000 zeny, chance 70%.	Platz 2: 300.000 Zeny, Chance 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	Platz 3 und 4: je 500.000 Zeny, Chance 40%.
+If it fails, you lose only the zeny.	Misslingt es, verlierst du nur die Zeny.
+^0000FFExamples of bonuses^000000	^0000FFBeispiele für Boni^000000
+Weapon: strength, attack, damage by race, attack speed.	Waffe: Stärke, Angriff, Schaden nach Rasse, Angriffstempo.
+Shield and armor: health, protection from an element or a race.	Schild und Rüstung: Lebenspunkte, Schutz vor einem Element oder einer Rasse.
+Shoes: running speed.	Schuhe: Lauftempo.
+^0000FFThe master's apprentice^000000	^0000FFDer Lehrling des Meisters^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Der Apprentice Craftsman in Prontera gibt Rüstung für 400.000 Zeny einen zufälligen Statuswert von +1 bis +3.
+^0000FFWhat cannot be enchanted^000000	^0000FFWas sich nicht verzaubern lässt^000000
+Forged and named items.	Geschmiedete und signierte Items.
+Rented items.	Geliehene Items.
+Items that only MVPs drop.	Items, die nur MVPs droppen.
+^0000FFRenting^000000	^0000FFVerleih^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	Kein Geld für ein gutes Item? Leih es dir! Und verleih, was du nicht brauchst, und verdiene daran.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Der Rental Broker steht neben der Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen und Juno. Die Liste der Items ist überall gleich.
+Rent an item	Ein Item leihen
+Let out your item	Dein Item verleihen
+What you cannot do with a rented item	Was mit einem geliehenen Item nicht geht
+^0000FFRent an item^000000	^0000FFEin Item leihen^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	Wähle ein Item und die Zahl der Tage. Kaution und den ersten Tag zahlst du sofort.
+After that each day is paid by itself, even when you are not in the game.	Danach wird jeder Tag von selbst bezahlt, auch wenn du nicht im Spiel bist.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	Zeny alle oder Zeit um: Das Item geht an den Besitzer zurück, die Kaution an dich.
+You can extend with the @rentextend command. Up to 10 items at a time.	Verlängern kannst du mit dem Befehl @rentextend. Bis zu 10 Items gleichzeitig.
+^0000FFLet out your item^000000	^0000FFDein Item verleihen^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	Leg den Preis pro Tag, die Kaution (ab 5.000 Zeny) und die Dauer von 1 bis 90 Tagen fest.
+Refine and cards are kept. You can put up up to 50 items.	Veredelung und Karten bleiben erhalten. Du kannst bis zu 50 Items anbieten.
+Take your income from the Broker, he keeps 2%.	Deine Einnahmen holst du beim Broker ab, er behält 2%.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFWas mit einem geliehenen Item nicht geht^000000
+Put it into the storage or the cart, sell, trade or drop it.	Es ins Lager oder in den Wagen legen, verkaufen, tauschen oder wegwerfen.
+Put a card into it.	Eine Karte einsetzen.
+Wear it in a castle during the War of Emperium.	Es im War of Emperium in einer Burg tragen.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	Zerbricht es: 5.000 Zeny für die Reparatur werden von der Kaution abgezogen.
+^0000FFWeb bank and web market^000000	^0000FFWeb-Bank und Web-Markt^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	Die Web-Bank ist auf unserer Seite uaro.kiev.ua immer offen: Bewahr deine Zeny dort auf und schick sie zwischen deinen Charakteren hin und her. Auch das Web-Lager ist dort.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	Der Web-Markt ist auf unserer Seite uaro.kiev.ua immer offen: Dort kannst du ohne die Grenzen des Spiels handeln.
+^0000FFStorages by command^000000	^0000FFLager per Befehl^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	Gib @storage ein, und dein Lager öffnet sich überall, sogar tief im Dungeon. Das kostet jedes Mal 40 Zeny, wie bei der Kafra.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	Praktisch ist der Befehl auf einer Taste: Drück Alt+M, schreib @storage in eine beliebige Zeile und öffne das Lager mit Alt und der Ziffer.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage öffnet genauso das Gildenlager, überall. Das kostet jedes Mal 80 Zeny.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	Du musst in einer Gilde sein und das Recht haben, ihr Lager zu benutzen. Auch dieser Befehl lässt sich auf Alt+M legen.
+I will tell you everything about our world, so that you never get lost!	Ich erzähle dir alles über unsere Welt, damit du dich nie verläufst!
+Main facts about the server	Das Wichtigste zum Server
+Where do I start?	Wo fange ich an?
+Traveler's guide	Reiseführer
+Adventurer's guide	Abenteuerführer
+Special quests	Besondere Quests
+Quests with rewards	Quests mit Belohnungen
+Our features	Unsere Besonderheiten

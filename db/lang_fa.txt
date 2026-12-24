@@ -125397,3 +125397,1476 @@ Please, enter a player name (usage: #feelreset <charname>).	لطفاً نام ی
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	نام: %s | BLvl: %d | شغل: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ فهرست آیتم‌های «%s» ------
 ------ Storage items list of '%s' ------	------ فهرست آیتم‌های انبار «%s» ------
+[Guide of UaRO]	[راهنمای UaRO]
+^0000FFMain facts about the server^000000	^0000FFنکات اصلی سرور^000000
+What is forbidden?	چه چیزی ممنوع است؟
+What is allowed?	چه چیزی مجاز است؟
+Play time limit	محدودیت زمان بازی
+Chat help	راهنما در چت
+Go back	بازگشت
+^0000FFWhat is forbidden?^000000	^0000FFچه چیزی ممنوع است؟^000000
+Remember what can get you muted, kicked or even banned.	یادت باشد چه کارهایی باعث بسته شدن چت، اخراج یا حتی بن می‌شود.
+Insults	توهین
+Segregation and trolling	آزار و ترول کردن
+Duping and bugs	کپی آیتم و باگ‌ها
+^0000FFInsults^000000	^0000FFتوهین^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	توهین به بازیکنان دیگر اکیداً ممنوع است! فحش هم پسندیده نیست: نه در چت، نه در لقب یا نامت، نه در هیچ متن دیگری که می‌نویسی.
+^0000FFSegregation and trolling^000000	^0000FFآزار و ترول کردن^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	آزار، تبعیض و ترول کردن در هر شکل، موضوع و موقعیتی ممنوع است.
+^0000FFDuping and bugs^000000	^0000FFکپی آیتم و باگ‌ها^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	کپی آیتم و سوءاستفاده از باگ ممنوع است. اگر باگی در سرور می‌شناسی، به یکی از این سه راه به تیم خبر بده:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	کانال Bugs در Discord: ادمین‌ها و GMهای ما Sergio، VitalyMN و Plague آن را دنبال می‌کنند.
+Our forum: uaro.kiev.ua/forum/	انجمن ما: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFچه چیزی مجاز است؟^000000
+If you know what is forbidden on the server, everything else is allowed.	اگر بدانی در سرور چه چیزی ممنوع است، بقیه‌اش مجاز است.
+Bots	بات‌ها
+^0000FFBots^000000	^0000FFبات‌ها^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	بات در سرور ما مجاز است. از دکمه Bot داخل BornRok استفاده کن یا uOK210 را از GitHub بگیر. لینک‌ها در سایت‌های ما uaro.kiev.ua و bornrok.com هستند.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	اما یک خواهش مهم داریم. مراقب باش بات‌هایت در سرور مؤدب رفتار کنند، وگرنه مجازات می‌شوند.
+^0000FFPlay time limit^000000	^0000FFمحدودیت زمان بازی^000000
+How it is counted	زمان چطور حساب می‌شود
+Commands of the time limit	دستورهای محدودیت
+^0000FFHow it is counted^000000	^0000FFزمان چطور حساب می‌شود^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	هر کاراکتر روزی 8 ساعت زمان بازی دارد. شمارش نیمه‌شب به وقت سرور از نو شروع می‌شود.
+Every character has its own counter: when one runs out of time, play another one.	هر کاراکتر زمان خودش را دارد. اگر زمان یکی تمام شد، با دیگری بازی کن.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	وقتی زمان تمام شود، بازی کاراکتر را قطع می‌کند. پشت سر هم وارد نشو: بعد از 10 قطع شدن، اکانت 1 ساعت بسته می‌شود.
+A shop in auto-trade mode does not use up the time.	مغازه در حالت auto-trade زمان مصرف نمی‌کند.
+^0000FFCommands of the time limit^000000	^0000FFدستورهای محدودیت^000000
+@playtime: how much you played today and how much is left.	@playtime: امروز چقدر بازی کرده‌ای و چقدر مانده.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: 60 دقیقه را با zeny پس بگیر. دستور را بدون عدد بنویس تا قیمت یک دقیقه را ببینی.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: هر دقیقه همان لحظه با zeny پرداخت می‌شود و در محدودیت حساب نمی‌شود. وقتی zeny تمام شود خودش خاموش می‌شود.
+@autopay off: turn it off.	@autopay off: آن را خاموش می‌کند.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot غنیمت هیولاها را به جای تو در کیفت می‌گذارد. سرویس پولی است: تا وقتی روشن است، هر دقیقه zeny کم می‌شود.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: روشن کردن، همه چیز را برمی‌دارد.
+@autoloot off: turn it off.	@autoloot off: آن را خاموش می‌کند.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: فقط آیتم‌های کمیاب با شانس افتادن 5% یا کمتر.
+@autoloot with nothing after it: is it on and how much a minute costs.	خود @autoloot: روشن است یا نه و قیمت یک دقیقه.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	وقتی zeny تمام شود autoloot خاموش می‌شود. حواست به وزن کیف باشد!
+^0000FFChat help^000000	^0000FFراهنما در چت^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	در چت @h3 بنویس تا همه دستورهای ما را با توضیح به زبان خودت ببینی. به‌دردبخورترین‌ها:
+Monsters and items	هیولاها و آیتم‌ها
+My character	کاراکتر من
+Household	روزمره
+^0000FFMonsters and items^000000	^0000FFهیولاها و آیتم‌ها^000000
+@whereis name: where a monster lives and what it drops.	@whereis نام: هیولا کجا زندگی می‌کند و چه می‌اندازد.
+@mobinfo name: everything about a monster.	@mobinfo نام: همه چیز درباره هیولا.
+@iteminfo item: everything about an item.	@iteminfo آیتم: همه چیز درباره آیتم.
+@whodrops item: who drops it.	@whodrops آیتم: چه کسی آن را می‌اندازد.
+@market item: who sells it and for how much.	@market آیتم: چه کسی می‌فروشد و چند.
+^0000FFMy character^000000	^0000FFکاراکتر من^000000
+@quests: the quest journal.	@quests: دفتر کوئست.
+@status: active effects and skill cooldowns.	@status: افکت‌های فعال و زمان انتظار مهارت‌ها.
+@achievements and @title: achievements and titles.	@achievements و @title: دستاوردها و لقب‌ها.
+@merc: your mercenary.	@merc: مزدور تو.
+@showexp: show the experience you gain.	@showexp: نقاط تجربه‌ای را که می‌گیری نشان می‌دهد.
+@cooking: cooking.	@cooking: آشپزی.
+^0000FFHousehold^000000	^0000FFروزمره^000000
+@storage and @gstorage: the storages.	@storage و @gstorage: انبارها.
+@autotrade: your shop works without you.	@autotrade: مغازه‌ات بدون تو کار می‌کند.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: موضوع بالا را ببین.
+^0000FFWhere do I start?^000000	^0000FFاز کجا شروع کنم؟^000000
+Novice school	مدرسه تازه‌کارها
+The Eden Group	گروه Eden
+Choosing a profession	انتخاب شغل
+^0000FFNovice school^000000	^0000FFمدرسه تازه‌کارها^000000
+The way there	چطور به آنجا برسی
+What to do, step by step	چه باید کرد، قدم به قدم
+What you will get	چه می‌گیری
+^0000FFThe way there^000000	^0000FFچطور به آنجا برسی^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	کاراکتر تازه در نقطه شروع ظاهر می‌شود. لازم نیست جایی بروی: Shion همان نزدیکی ایستاده است (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	با Shion حرف بزن و از پل سمت راست به طرف قلعه برو.
+Talk to the guard at the castle (144,116), and he will let you into the school.	با نگهبان کنار قلعه حرف بزن (144,116) تا تو را به مدرسه راه بدهد.
+^0000FFWhat to do, step by step^000000	^0000FFچه باید کرد، قدم به قدم^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): ثبت‌نام، 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): پنجره‌های بازی.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): مهارت First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): آیتم‌ها و تجهیزات.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): انبار و تلپورت.
+Then the training fields (new_zone03): your first monsters.	بعد میدان تمرین (new_zone03): اولین هیولاهای تو.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): گفت‌وگو درباره شغل‌ها.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): تست شخصیت یا انتخاب خودت. از آنجا یک‌راست به گیلد شغل آینده‌ات فرستاده می‌شوی.
+^0000FFWhat you will get^000000	^0000FFچه می‌گیری^000000
+Novice potions, wings, magnifiers and some zeny.	معجون تازه‌کارها، بال، ذره‌بین و کمی zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	لباس تازه‌کارها: لباس، کلاه‌پوش، دمپایی، سپر.
+A weapon for the profession you choose.	سلاح برای شغلی که انتخاب می‌کنی.
+Free Kafra tickets: storage and teleport.	کوپن رایگان Kafra: انبار و تلپورت.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit و نقاط تجربه برای درس‌ها.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	حوصله درس نداری؟ Final Instructor بدون امتحان می‌گذارد بروی، اما هدیه‌ها کمتر می‌شود.
+^0000FFThe Eden Group^000000	^0000FFگروه Eden^000000
+What is there	آنجا چه هست
+Courses, levels 12-59	دوره، سطح 12-59
+Courses, levels 60-99	دوره، سطح 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Eden Teleport Officer را پیدا کن، تقریباً در هر شهری هست: Prontera (124,76)، Izlude (131,148)، Geffen (132,66)، Payon (177,111)، Morroc (161,97)، Alberta (124,67)، Aldebaran (133,119)، Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	در مقر پیش Secretary Lime Evenor (27,35) برو و Join the Eden Group را انتخاب کن.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Eden Group Mark می‌گیری. همیشه همراهت باشد: بدون آن کسی با تو حرف نمی‌زند. 2000 وزن خالی لازم داری.
+^0000FFWhat is there^000000	^0000FFآنجا چه هست^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): درس‌های اول، نقاط تجربه و Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	تابلوهای شکار: سطح 11-25، 26-40، 41-55، 56-70، 71-85، 86-90 و 91-99. می‌توانی چند کار را با هم بگیری.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): باف‌ها.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): مزدورها.
+Aperture (14,32): portals.	Aperture (14,32): پورتال‌ها.
+^0000FFCourses, levels 12-59^000000	^0000FFدوره، سطح 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) متناسب با سطحت کار می‌دهد:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: بیابان نزدیک Morroc. 20-25: فاضلاب Prontera. پاداش: کلاه، شنل، Boots I، Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: غار Payon. 33-39: Ant Hell. پاداش: Boots II، Uniform II و سلاح I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: دهکده اورک‌ها. 50-59: غار اورک‌ها، بالای 59: شهر زیر آب. پاداش: Boots III، Uniform III و سلاح II.
+Administrator Michael (112,96) gives the reward.	پاداش‌ها را Administrator Michael (112,96) می‌دهد.
+^0000FFCourses, levels 60-99^000000	^0000FFدوره، سطح 60-99^000000
+Instructor Ur (23,35) teaches you further:	بعد Instructor Ur (23,35) به تو یاد می‌دهد:
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	پاداش‌های Blacksmith Thorn (111,83): Hat II، Manteau II، Boots IV، Uniform IV و از سطح 70 سلاح III. به‌علاوه کلی نقاط تجربه.
+^0000FFChoosing a profession^000000	^0000FFانتخاب شغل^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	شغل را وقتی می‌گیری که Novice با Basic Skill 9 باشی. به دلت گوش کن: Reset Girl در Prontera (150,193) می‌تواند مهارت‌ها و استت‌ها را ریست کند.
+Usual professions	شغل‌های معمولی
+Special professions	شغل‌های ویژه
+^0000FFUsual professions^000000	^0000FFشغل‌های معمولی^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	مبارز نزدیک با بیشترین جان. زره سنگین می‌پوشد و اشتباه را تحمل می‌کند: برای کاراکتر اول خوب است. نقاط ضعف: SP کم و بدون حمله از دور.
+Where do I get the quest?	کوئست کجاست؟
+Which skills?	کدام مهارت‌ها؟
+Which equipment?	کدام تجهیزات؟
+Next profession?	شغل بعدی؟
+^0000FFWhere do I get the quest?^000000	^0000FFکوئست کجاست؟^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	کجا: Izlude، گیلد Swordman، Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	شرایط: Novice با سطح شغل 10 و Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	چه باید کرد: ثبت‌نام کن و مسیر مانع سه تالار را در 10 دقیقه بگذران. اگر در گودال افتادی، بالا بیا و آن تالار را از نو شروع کن.
+^0000FFWhich skills?^000000	^0000FFکدام مهارت‌ها؟^000000
+Bash: a strong hit, your main damage.	Bash: ضربه سنگین، دمیج اصلی تو.
+Magnum Break: a fire hit around you.	Magnum Break: ضربه آتشین دور تو.
+Provoke: makes a monster angry and lowers its defense.	Provoke: هیولا را عصبانی می‌کند و دفاعش را پایین می‌آورد.
+Endure: hits do not stop your steps.	Endure: ضربه‌ها جلوی قدم‌هایت را نمی‌گیرند.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: جان سریع‌تر برمی‌گردد.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery و Two-Handed Sword Mastery: دمیج بیشتر با شمشیر.
+^0000FFWhich equipment?^000000	^0000FFکدام تجهیزات؟^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	شمشیرهای یک‌دستی: Blade [3]، بعد از سطح 14 Scimitar [2] و Ring Pommel Saber [2]، از سطح 27 Haedonggum [1] و Tsurugi [1].
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	شمشیرهای دودستی: از سطح 4 Katana [3]، از سطح 18 Bastard Sword [2]، از سطح 33 Two-Handed Sword [1].
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	زره: Padded Armor، Chain Mail، از سطح 40 Full Plate؛ Shield، Helm، Boots، Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: سلاح I از سطح 26، II از 40، III از 70 (پاداش دوره‌های Eden).
+^0000FFNext profession?^000000	^0000FFشغل بعدی؟^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	جالب‌ترین بخش از شغل دوم شروع می‌شود. سطح شغل 40 لازم داری (می‌توانی تا 50 تمرین کنی) و هیچ امتیاز مهارتی نباید مانده باشد. Crusader: دفاع، سپر و نیروی مقدس. Knight: سرعت، نیزه یا شمشیر دودستی.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	تولد دوباره
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	سپر پارتی: به جای دیگران ضربه می‌خورد، درمان می‌کند و با نیروی مقدس می‌زند. به‌ویژه در برابر نامرده‌ها و شیاطین خوب است. بعد از تولد دوباره Paladin می‌شود.
+Rebirth, Paladin	تولد دوباره، Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	کجا: قلعه Prontera، Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	آیتم‌ها: چهار نوع غنیمت، از هر کدام 10؛ NPC می‌گوید کدام‌ها (مثلاً Rotten Bandage، Skel-Bone، Orc Claw، Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	آزمون 1: Man in Anguish در سیاه‌چال قلعه (prt_castle 164,32)، راهروی پر از هیولا را تا آخر برو.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	آزمون 2: 10 سؤال از Crusader در کلیسا (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	آزمون 3: نبرد با نامرده‌ها پیش Patron Knight (prt_castle 35,151)، او 1 Holy Water لازم دارد.
+Reward: 6 White Potion, or 12 at job level 50.	پاداش: 6 White Potion، یا 12 تا اگر سطح شغل 50 باشد.
+Guard: the shield blocks hits.	Guard: سپر جلوی ضربه‌ها را می‌گیرد.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross و Grand Cross: دمیج مقدس؛ دومی به یک منطقه می‌زند و از جان خودت کم می‌کند.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang و Smite: ضربه با سپر.
+Shield Reflect: returns damage.	Shield Reflect: دمیج را برمی‌گرداند.
+Sacrifice: takes the damage for an ally.	Sacrifice: به جای همراهش دمیج می‌گیرد.
+Heal, Faith and spear skills.	Heal، Faith و مهارت‌های نیزه.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	نیزه‌های یک‌دستی: Pike [3]؛ دودستی: از سطح 18 Partizan [1]، از سطح 33 Halberd [1] و Lance.
+A shield is a must: Shield. Half of your skills need it.	سپر واجب است: Shield. نصف مهارت‌هایت به آن نیاز دارد.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate، Helm، Boots، Manteau؛ Peco Peco برای سواری.
+^0000FFRebirth, Paladin^000000	^0000FFتولد دوباره، Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	راه تولد دوباره فقط یک جا توضیح داده شده. نگاه کن به "شغل بعدی؟"، "تولد دوباره".
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: حمله از دور، در برابر بازیکنان خوب است.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: ضربه به قیمت جان خودت.
+Battle Chant: random blessings for the group.	Battle Chant: یک برکت تصادفی برای پارتی.
+Shield Chain: five throws of the shield.	Shield Chain: سپر را پنج بار پرتاب می‌کند.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	استاد دمیج نزدیک: شمشیر دودستی سریع یا نیزه روی Peco Peco. در برابر گله‌ها خوب است. بعد از تولد دوباره Lord Knight می‌شود.
+Rebirth, Lord Knight	تولد دوباره، Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	کجا: Prontera، گیلد Knight، Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	آیتم‌ها برای Sir Andrew: شش نوع غنیمت، از هر کدام 5 (مثلاً Elder Pixie's Moustache، Orcish Voucher، Moth Dust یا Bug Leg، Clam Flesh، Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	بعد: سؤال‌های شوالیه‌ها، نبرد با هیولاها و آزمون صبر.
+At job level 50 you do not need the items.	با سطح شغل 50 آیتم لازم نیست.
+Reward: 7 Awakening Potion.	پاداش: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: حمله‌های سریع با شمشیر دودستی.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: ضربه سنگینی که هدف را هل می‌دهد و به کناری‌ها هم آسیب می‌زند.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: مهارت نیزه: هیولا هر چه بزرگ‌تر، ضربه بیشتر.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: از روی زین به گله‌ها می‌زند.
+Counter Attack: a critical hit in return.	Counter Attack: پاسخ با ضربه بحرانی.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding و Cavalier Mastery: سواری.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	شمشیرهای دودستی: از سطح 33 Two-Handed Sword [1]؛ Sir Gray در گیلد Claymore می‌فروشد (74,000 zeny و 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	نیزه‌ها: Partizan [1]، Trident [2]، Halberd [1]، Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFتولد دوباره، Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: دمیج اضافه‌ای که دفاع کمش نمی‌کند.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: ضربه قدرتمند نیزه از دور.
+Concentration: more damage and accuracy, less defense.	Concentration: دمیج و دقت بیشتر، دفاع کمتر.
+Parrying: blocks with a two-handed sword.	Parrying: دفع ضربه با شمشیر دودستی.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: جان سه برابر و حمله‌های سریع، اما نه درمان می‌شوی و نه می‌توانی مهارت بزنی.
+^0000FFRebirth^000000	^0000FFتولد دوباره^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	تولد دوباره یک زندگی تازه و قوی‌تر است: از همان اول امتیاز استت بیشتر، 25% جان و SP بیشتر، و مهارت‌های تازه. اینجا شغل سوم وجود ندارد.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	شرایط: سطح پایه 99 و سطح شغل 50 در شغل دوم، بدون امتیاز مهارت مانده. کیف و گاری باید خالی باشند و شاهین و مرکب رها شده باشند: همه را در انبار بگذار. zeny پیش خودت می‌ماند.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	قدم 1. Juno، کتابخانه: Metheus Sylphe (yuno_in02 88,164). 1,285,000 zeny اهدا کن.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	قدم 2. همان کنار، Book of Ymir را تا آخر بخوان (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	قدم 3. Heart of Ymir را پیدا کن (yuno_in05 49,43). تو را به والهالا می‌برد.
+Further	بعدی
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	قدم 4. با والکیری حرف بزن (valkyrie 48,86). High Novice سطح 1 می‌شوی و Knife و Cotton Shirt می‌گیری.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	قدم 5. Basic Skill 9 را یاد بگیر و به گیلد شغل اولت برگرد: بدون آزمون نسخه High آن را می‌گیری.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	قدم 6. در سطح شغل 40 دوباره Book of Ymir را بخوان (این بار رایگان) و با استادت در والهالا حرف بزن. شغل دوم بعد از تولد دوباره را می‌گیری. شاخه همان است که قبلاً داشتی و عوض نمی‌شود.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	درمانگر و یاور: درمان می‌کند، برکت می‌دهد، پورتال باز می‌کند. همه پارتی‌ها از او استقبال می‌کنند. تنها، کندتر رشد می‌کند؛ نامرده‌ها آسان‌ترین دشمن او هستند.
+Where: the Prontera church, Cleric (prt_church 184,41).	کجا: کلیسای Prontera، Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	شرایط: سطح شغل 10 و Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	چه باید کرد: به یکی از سه زاهد سر بزن (Cleric می‌گوید کدام) و برگرد:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: شمال شرقی Prontera (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: نزدیک Morroc (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: پل شمال غربی Prontera (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: درمان می‌کند، اما به نامرده‌ها آسیب می‌زند.
+Blessing: strength, intelligence and dexterity.	Blessing: قدرت، هوش و چابک‌دستی.
+Increase AGI: faster running and hits.	Increase AGI: دویدن و حمله سریع‌تر.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport و Warp Portal: سفر؛ پورتال پارتی را هم می‌برد.
+Pneuma: protection from ranged attacks.	Pneuma: محافظت در برابر ضربه‌های دور.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: وضعیت‌های بد را برمی‌دارد، از پارتی محافظت می‌کند، نامرده‌ها را ضعیف می‌کند.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	گرزها: از سطح 2 Mace [3]، از سطح 14 Smasher [2] و Chain [2]، از سطح 27 Stunner.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	برای درمان: Rod [3]، از سطح 12 Staff [2]، از سطح 24 Arc Wand [1].
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare یا Saint's Robe، Biretta، Buckler، Shoes. همه در کلیسای Prontera فروخته می‌شود.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	جالب‌ترین بخش از شغل دوم شروع می‌شود. سطح شغل 40 لازم داری (می‌توانی تا 50 تمرین کنی) و هیچ امتیاز مهارتی نباید مانده باشد. Priest: درمان و پشتیبانی. Monk: مبارزه با مشت.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	بهترین پشتیبان پارتی: درمان می‌کند، محافظت می‌کند، زنده می‌کند. با نامرده‌ها هم می‌تواند بجنگد.
+Rebirth, High Priest	تولد دوباره، High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	کجا: کلیسای Prontera، High Bishop (prt_church 16,41).
+Conditions: job level 40.	شرط: سطح شغل 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	آزمون‌ها: زیارت سه زاهد، نبرد با نامرده‌ها، وسوسه‌های شیاطین (هرگز قبول نکن!) و سوگند پیش Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	با سطح شغل 50 زیارت لازم نیست.
+Reward: a Bible or a Book.	پاداش: Bible یا Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: سپر جادویی که ضربه‌ها را می‌گیرد.
+Magnificat: the group gets SP back faster.	Magnificat: SP پارتی سریع‌تر برمی‌گردد.
+Resurrection: brings back to life.	Resurrection: زنده می‌کند.
+Sanctuary: a healing area.	Sanctuary: منطقه درمان.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: ضربه بعدی به هدف دو برابر قوی‌تر است.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead و Magnus Exorcismus: در برابر نامرده‌ها و شیاطین.
+Staff: Arc Wand [1], then Survivor's Rod.	عصاها: Arc Wand [1]، بعد Survivor's Rod.
+Mace: Morning Star [1], Stunner.	گرزها: Morning Star [1]، Stunner.
+Book: Bible [2] from level 27.	کتاب‌ها: از سطح 27 Bible [2].
+^0000FFRebirth, High Priest^000000	^0000FFتولد دوباره، High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: هدف نصف دمیج را می‌گیرد.
+Basilica: a holy area without fighting.	Basilica: منطقه مقدس بدون نبرد.
+Meditatio: more SP and stronger healing.	Meditatio: SP بیشتر و درمان قوی‌تر.
+Mana Recharge: skills cost less.	Mana Recharge: مهارت‌ها کمتر خرج برمی‌دارند.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	مبارزه بدون سلاح: کمبوهای سریع و یکی از قوی‌ترین تک‌ضربه‌های بازی، Asura Strike.
+Rebirth, Champion	تولد دوباره، Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	کجا: صومعه شمال شرقی Prontera (ورودی prt_fild03 371,256)، Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	آیتم‌ها: سه نوع، فهرست تصادفی است (مثلاً 5 Sticky Mucus، 10 Earthworm Peeling و 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	آزمون‌ها: حرف‌های استاد را حفظ کن و یک آزمون را بگذران: جمع کردن قارچ یا دویدن.
+Reward: a Waghnak or a Knuckle Duster.	پاداش: Waghnak یا Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: گوی‌های انرژی برای مهارت‌های دیگر.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow، Quadruple Blow و Thrust: کمبو.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: دفاع هدف هر چه بیشتر، ضربه قوی‌تر.
+Asura Strike: all your SP in one hit.	Asura Strike: همه SP تو در یک ضربه.
+Fury: many critical hits.	Fury: ضربه‌های بحرانی پشت سر هم.
+Snap: an instant dash.	Snap: جهش برق‌آسا.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	پنجه‌بوکس‌ها: Waghnak [3]، از سطح 12 Studded Knuckles [2]، از سطح 24 Finger [1] و Fist.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	در صومعه (prt_monk 135,263)، در Einbroch و Umbala فروخته می‌شود.
+For Asura Strike: a staff and items for SP and INT.	برای Asura Strike: عصا و آیتم‌هایی برای SP و INT.
+^0000FFRebirth, Champion^000000	^0000FFتولد دوباره، Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: ضربه‌ای که هدف را هل می‌دهد.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist و Chain Crush Combo: حلقه‌های تازه کمبو.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: پنج گوی انرژی یک‌جا.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	از دور می‌زند و هیولا را پیش از نزدیک شدن می‌کشد. سریع رشد می‌کند، اما جان کمی دارد و باید تیر ذخیره کند.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	کجا: Payon، گیلد Archer، Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	چه باید کرد: از Willow چوب جمع کن و دست‌کم 25 امتیاز از 40 بگیر.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 امتیاز، Solid Trunk = 3، Barren Trunk = 2، Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	پاداش: Bow و تیر (امتیاز بیشتر، تیر بیشتر).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: دو تیر با هم، دمیج اصلی تو.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: تیر روی یک منطقه، هدف‌ها را هل می‌دهد.
+Owl's Eye: more DEX.	Owl's Eye: DEX بیشتر.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: دورتر و دقیق‌تر.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: برای مدتی DEX و AGI بیشتر، پنهان‌شده‌ها را نشان می‌دهد.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	کمان‌ها: از سطح 4 Composite Bow [3]، از سطح 18 Great Bow [2] و Crossbow [2]، از سطح 33 Gakkung Bow [1]. در Payon فروخته می‌شود (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	تیر را بر اساس عنصر هیولا انتخاب کن: آتش، یخ، نقره و غیره.
+Tights from level 45, Cap, Boots, Muffler.	از سطح 45 Tights، Cap، Boots، Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] از سطح 26، II از 40، III از 70 (پاداش دوره‌های Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	جالب‌ترین بخش از شغل دوم شروع می‌شود. سطح شغل 40 لازم داری (می‌توانی تا 50 تمرین کنی) و هیچ امتیاز مهارتی نباید مانده باشد. Hunter: شاهین و تله. Bard (مرد) یا Dancer (زن): موسیقی و کمک به پارتی.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	تیرانداز با شاهین و تله. یکی از بهترین شغل‌ها برای شکار تنهایی.
+Rebirth, Sniper	تولد دوباره، Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	کجا: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	آیتم‌ها: سه نوع، NPC می‌گوید کدام‌ها (مثلاً 3 Bill of Birds، 5 Skel-Bone و 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	آزمون در Payon: بین تله‌ها هیولاهای درست را بزن، کلید را فشار بده و از شمال (جهت ساعت 12) بیرون برو.
+Reward: a Hunter Bow or a Crossbow.	پاداش: Hunter Bow یا Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: شاهین می‌زند، گاهی خودش.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery و Steel Crow: شاهین و قدرتش. شاهین را از گیلد کرایه می‌کنی.
+Ankle Snare: holds a monster in place.	Ankle Snare: هیولا را سر جایش نگه می‌دارد.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine، Blast Mine، Claymore Trap و Freezing Trap: تله‌های دمیج‌زن.
+Beast Bane: more damage to animals and insects.	Beast Bane: دمیج بیشتر به حیوانات و حشرات.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	کمان‌ها: Gakkung Bow [1]، از سطح 33 Hunter Bow؛ بعدها کمان‌های عنصری از سطح 55 (Burning، Freezing، Earthen، Gale Bow [1]، از هیولاها می‌افتد).
+^0000FFRebirth, Sniper^000000	^0000FFتولد دوباره، Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: شلیک مستقیم، بیشتر وقت‌ها بحرانی.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: ضربه قدرتمند شاهین.
+Falcon Eyes: more of every stat.	Falcon Eyes: همه استت‌ها بیشتر.
+Wind Walker: the group runs faster.	Wind Walker: پارتی سریع‌تر می‌دود.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	موسیقی: آهنگ و رقص پارتی را قوی می‌کند یا مزاحم دشمن می‌شود. Bard فقط مرد و Dancer فقط زن است؛ با هم دونوازی می‌کنند.
+Rebirth, Clown and Gypsy	تولد دوباره، Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo، Wandering Bard (comodo 226,123). یک گل بیاور (هر گلی نه، NPC سرنخ می‌دهد)، یک آهنگ یاد بگیر، بعد 60 تنه درخت از یک نوع بیاور. ساز تو می‌شود: Violin، Mandolin یا Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo، تئاتر، Aile (job_duncer 43,93). 10,000 zeny و آیتم (مثلاً 20 Sticky Mucus، 3 Jellopy، 5 Red Potion و Shoes)، سؤال‌ها و کلاس رقص با Bijou. پاداش: Whip یا Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike و Slinging Arrow: حمله با تیر.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	برای Bard: Magic Strings (ورد سریع‌تر)، Song of Lutie (جان بیشتر)، Impressive Riff (حمله سریع‌تر).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	برای Dancer: Focus Ballet (دقت)، Lady Luck (ضربه بحرانی)، Gypsy's Kiss (مهارت‌ها کم‌خرج‌تر).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	با هم: Lullaby، Battle Theme، Classical Pluck و دونوازی‌های دیگر.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFتولد دوباره، Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: رگبار ضربه با تیر.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: کارت سرنوشت تصادفی.
+Marionette Control: shares stats with an ally.	Marionette Control: استت‌هایش را با همراهش شریک می‌شود.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: حرکت و کار در حین دونوازی.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	تنها شغلی که مغازه باز می‌کند و گاری می‌کشد. ارزان‌تر می‌خرد و گران‌تر می‌فروشد. برای کل اکانت پول درمی‌آورد.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	کجا: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	شرایط: سطح شغل 10، Basic Skill 9 و 1,000 zeny (می‌توانی در دو بار بدهی، هر بار 500).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	چه باید کرد: بسته را از انبار گیلد بگیر (alberta_in 28,29)، شماره‌اش را به خاطر بسپار، به گیرنده در Prontera، Geffen، Morroc یا Byalan برسان و با رسید برگرد.
+Mammonite: a very strong hit for zeny.	Mammonite: ضربه خیلی قوی با zeny.
+Vending: your own shop.	Vending: مغازه خودت.
+Pushcart: a cart.	Pushcart: گاری.
+Discount and Overcharge: buy cheaper, sell for more.	Discount و Overcharge: ارزان‌تر بخر، گران‌تر بفروش.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: می‌توانی بار بیشتری ببری.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: با گاری به گله‌ها می‌زند.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	تبرها: از سطح 3 Battle Axe [3]، از سطح 16 Hammer [2]، از سطح 30 Buster [1] و Two-Handed Axe [1]. در Alberta فروخته می‌شود (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	شمشیر هم خوب است: Blade [3]، Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	جالب‌ترین بخش از شغل دوم شروع می‌شود. سطح شغل 40 لازم داری (می‌توانی تا 50 تمرین کنی) و هیچ امتیاز مهارتی نباید مانده باشد. Blacksmith: ساخت سلاح و نبرد سنگین. Alchemist: معجون و homunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	سلاح می‌سازد، پارتی را قوی می‌کند و خودش هم خیلی محکم می‌زند.
+Rebirth, Whitesmith	تولد دوباره، Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	کجا: Einbroch، گیلد Blacksmith (ein_in01 18,28). راه: کشتی هوایی از Izlude به Juno، بعد پرواز داخلی.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	آزمون: سؤال‌های Geschupenschte (ein_in01 201,27) و چهار آیتم (مثلاً 2 Star Dust، Skel-Bone، Zargon و Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	بعد سلاح آماده را به مشتری در شهر دیگری برسان و با رسید برگرد.
+Reward: Steel, the amount depends on how you passed the test.	پاداش: Steel، تعدادش به آزمون بستگی دارد.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: حمله سریع‌تر با تبر یا گرز.
+Power-Thrust: more damage for the whole group.	Power-Thrust: دمیج بیشتر برای کل پارتی.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: اندازه هیولا مهم نیست.
+Maximize Power: always the strongest hit.	Maximize Power: همیشه قوی‌ترین ضربه.
+Hammer Fall: stuns around you.	Hammer Fall: دور و برت را گیج می‌کند.
+Smith...: forging elemental weapons.	Smith...: ساخت سلاح عنصری.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	تبرها: Two-Handed Axe [1]، Buster [1]. گرزها: Morning Star [1]، Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFتولد دوباره، Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: دمیج عظیم گاری با zeny.
+Cart Boost: faster running with a cart.	Cart Boost: دویدن سریع‌تر با گاری.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: خودش سلاح را refine می‌کند.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: باز هم دمیج بیشتر.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	معجون می‌سازد، اسید پرتاب می‌کند و homunculus بزرگ می‌کند که کنارش می‌جنگد.
+Rebirth, Creator	تولد دوباره، Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	کجا: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	هزینه 50,000 zeny و آیتم از یک نوع: 7 Berserk Potion، یا 100 Mini Furnace، یا 7,500 Fire Arrow. Old Magicbook و Hammer of Blacksmith هم قبول است.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	آزمون: حساب، ساخت معجون و معما در آزمایشگاه.
+Reward: a recipe book.	پاداش: کتاب‌های دستور ساخت.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion و Potion Research: ساخت معجون.
+Acid Terror and Bomb: throwing bottles.	Acid Terror و Bomb: پرتاب بطری.
+Aid Potion: heals by throwing a potion.	Aid Potion: درمان با پرتاب معجون.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus. اول کوئست homunculus را تمام کن و Basis of Life را یاد بگیر.
+Summon Flora: helper plants.	Summon Flora: گیاه کمکی.
+Protection of equipment from breaking: four skills.	محافظت تجهیزات از شکستن: چهار مهارت.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	شمشیرها: Scimitar [2]، Haedonggum [1]، Tsurugi [1]. تبر: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail یا Saint's Robe، Buckler، Cap، Boots.
+^0000FFRebirth, Creator^000000	^0000FFتولد دوباره، Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: قوی‌ترین ضربه با بطری، تجهیزات را می‌شکند.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: درمان یک منطقه با معجون.
+Full Protection: protects all the equipment at once.	Full Protection: از همه تجهیزات یک‌جا محافظت می‌کند.
+Cultivation: grows mushrooms and herbs.	Cultivation: قارچ و گیاه پرورش می‌دهد.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	سریع و سخت برای زدن. دو بار می‌زند، از هیولاها آیتم می‌دزدد، پنهان می‌شود. با AGI زنده است: هر چه بیشتر، ضربه کمتر می‌خوری.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	کجا: هرم Morroc، Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	چه باید کرد: به اندازه 25 امتیاز قارچ جمع کن: Orange Net Mushroom = 3، Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	ورودی مزرعه قارچ: Guide راه را می‌گوید، 141,125 نزدیک هرم. بعد قارچ‌ها را به Comrade (moc_prydb1 42,133) بده.
+Double Attack: sometimes two dagger hits at once.	Double Attack: گاهی دو ضربه خنجر با هم.
+Improve Dodge: you dodge more.	Improve Dodge: جاخالی بیشتر.
+Steal: steals an item from a monster.	Steal: دزدیدن آیتم از هیولاها.
+Hiding: hide.	Hiding: پنهان شدن.
+Envenom: a poison hit.	Envenom: ضربه سمی.
+Detoxify: removes poison.	Detoxify: سم را برمی‌دارد.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	خنجرها: از سطح 1 Main Gauche [3]، از سطح 12 Stiletto [2]، از سطح 24 Gladius [2] و Damascus [1].
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes یا Chain Mail، Guard، Cap، Boots، Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	جالب‌ترین بخش از شغل دوم شروع می‌شود. سطح شغل 40 لازم داری (می‌توانی تا 50 تمرین کنی) و هیچ امتیاز مهارتی نباید مانده باشد. Assassin: کتار، سم و ضربه بحرانی. Rogue: دزدی، کمان و درآوردن تجهیزات دشمن.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	سریع‌ترین دمیج نزدیک: کتار یا دو خنجر، سم و نامرئی شدن.
+Rebirth, Assassin Cross	تولد دوباره، Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	کجا: گیلد Assassin در بیابان نزدیک Morroc (ورودی moc_fild16 205,296)، Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	آزمون‌ها: سؤال‌ها، شکار هیولاهای مشخص، و راهی از میان تله‌ها تا رئیس گیلد.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	پاداش: یک سلاح (کتار یا خنجر) و Necklace of Oblivion که آخر کار می‌گیری.
+Katar Mastery: more damage with a katar.	Katar Mastery: دمیج بیشتر با کتار.
+Sonic Blow: eight hits at once.	Sonic Blow: هشت ضربه یک‌جا.
+Righthand and Lefthand Mastery: two weapons.	Righthand و Lefthand Mastery: دو سلاح.
+Cloaking: walking invisible along the walls.	Cloaking: نامرئی کنار دیوارها راه می‌رود.
+Grimtooth: a ranged hit from hiding.	Grimtooth: ضربه دور از مخفیگاه.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison و Venom Splasher: سم‌ها.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	کتارها: از سطح 18 Jur [2]، از سطح 33 Katar [1] و Jamadhar. در Morroc فروخته می‌شود (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	دو خنجر: Gladius [2]، Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFتولد دوباره، Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: ضربه دور با قدرت و جادو با هم.
+Meteor Assault: hits everyone around.	Meteor Assault: به همه دور و برش می‌زند.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: سم مرگبار روی سلاح.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: کتار باز هم قوی‌تر.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	حیله‌گر: می‌دزدد، مهارت دیگران را کپی می‌کند، تجهیزات دشمن را درمی‌آورد و کمان می‌زند.
+Rebirth, Stalker	تولد دوباره، Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	کجا: گیلد Rogue نزدیک فانوس دریایی Pharos (ورودی cmd_fild07 193,117)، Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	هزینه 10,000 zeny و چهار نوع آیتم، از هر کدام 10 (مثلاً Blue Herb، Skel-Bone، Decayed Nail، Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	آزمون‌ها: سؤال‌ها و راهی از میان میدان هیولاها تا یکی از اعضای گیلد.
+At job level 50 the reward is better: Gladius [3].	با سطح شغل 50 پاداش بهتر است: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: ضربه سنگین از پشت.
+Gank: steals with every hit.	Gank: دزدی با هر ضربه.
+Mug: steals zeny.	Mug: zeny می‌دزدد.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: چهار مهارت که سلاح، سپر، زره و کلاه‌خود را درمی‌آورند.
+Intimidate: copies a skill of the enemy.	Intimidate: یک مهارت دشمن را کپی می‌کند.
+Stalk: walk hidden.	Stalk: پنهان راه می‌رود.
+Haggle: discounts in shops.	Haggle: تخفیف در مغازه‌ها.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	خنجرها: Gladius [2]، Damascus [1]. شمشیر: Haedonggum [1]. کمان: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes یا Chain Mail، Buckler، Boots، Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFتولد دوباره، Stalker^000000
+Divest All: takes everything off at once.	Divest All: همه چیز را یک‌جا درمی‌آورد.
+Preserve: keeps the copied skill.	Preserve: مهارت کپی‌شده را نگه می‌دارد.
+Counter Instinct: returns magic and hits.	Counter Instinct: جادو و ضربه را برمی‌گرداند.
+Stealth: you stay unseen at the cost of SP.	Stealth: به قیمت SP دیده نمی‌شوی.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	دمیج جادویی عظیم از دور. جان کمی دارد، پس فاصله بگیر و عنصر مناسب هیولا را انتخاب کن.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	کجا: Geffen، گیلد Mage، Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	چه باید کرد: محلول خواسته‌شده را در Mixing Machine بساز (geffen_in 164,112). دستورها در Bookshelf کنارش هستند (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Jellopy، Fluff، Milk و حلال از Payon (Dollshoi، pay_arche 122,100) یا Morroc (Ponka-Hontas، moc_ruins 91,150) لازم داری. قیمت 50 zeny است.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt، Cold Bolt و Lightning Bolt: یک هدف، سه عنصر.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: دیوار آتش جلوی هیولاها را می‌گیرد.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: ضربه‌های سریع با عنصر روح، در برابر نامرده‌ها خوب است.
+Frost Diver: freezes.	Frost Diver: یخ می‌زند.
+Stone Curse: turns to stone.	Stone Curse: سنگ می‌کند.
+Safety Wall: protection from close attacks.	Safety Wall: محافظت در برابر حمله‌های نزدیک.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP سریع‌تر برمی‌گردد.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	عصاها: Rod [3]، از سطح 12 Wand [2] و Staff [2]، از سطح 24 Arc Wand [1]. در Geffen فروخته می‌شود (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I از سطح 26 (MATK +125, INT +2)، II از 40، III از 70 (پاداش دوره‌های Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	جالب‌ترین بخش از شغل دوم شروع می‌شود. سطح شغل 40 لازم داری (می‌توانی تا 50 تمرین کنی) و هیچ امتیاز مهارتی نباید مانده باشد. Wizard: قوی‌ترین جادوی منطقه‌ای. Sage: عنصر برای سلاح و مبارزه با جادوگرها.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	کل صفحه را با ورد می‌پوشاند. جایی که هیولا زیاد است جایگزین ندارد.
+Rebirth, High Wizard	تولد دوباره، High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	کجا: برج Geffen، Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	آیتم‌ها: از هر کدام از Red، Blue و Yellow Gemstone 10 تا، یا از هر کدام از Red Blood، Crystal Blue، Green Live و Wind of Verdure 5 تا.
+Then: questions about magic and an arena fight with monsters of different elements.	بعد: سؤال درباره جادو و نبرد در میدان با هیولاهای عنصرهای مختلف.
+Reward: 6 Blue Potion.	پاداش: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: کولاک، یخ می‌زند.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: صاعقه روی یک منطقه.
+Meteor Storm: meteors, stun.	Meteor Storm: شهاب‌سنگ، گیج می‌کند.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: ضربه قوی به یک هدف.
+Quagmire: a swamp, slows down.	Quagmire: باتلاق، کند می‌کند.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall و Fire Pillar: دفاع و تله.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: عنصر زمین، به پنهان‌شده‌ها هم می‌خورد.
+^0000FFRebirth, High Wizard^000000	^0000FFتولد دوباره، High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: ورد بعدی قوی‌تر.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: ضربه عنصر روح همراه نفرین.
+Gravitation: a gravity field.	Gravitation: میدان گرانش.
+Soul Drain: gives SP back for kills.	Soul Drain: با کشتن دشمن SP برمی‌گردد.
+Ganbantein: removes the traps and areas of others.	Ganbantein: تله‌ها و منطقه‌های دیگران را برمی‌دارد.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	جادوی دانشمندان: در حال راه رفتن ورد می‌خواند، به سلاح عنصر می‌دهد و جادوی دیگران را می‌شکند.
+Rebirth, Scholar	تولد دوباره، Scholar
+Where: Juno, the academy (yuno_in03 154,35).	کجا: Juno، آکادمی (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	هزینه 70,000 zeny. با سطح شغل 50 رایگان؛ Old Magicbook و Necklace of Wisdom قیمت را پایین می‌آورند.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	آزمون‌ها: امتحان کتبی، نبرد و مقاله برای پروفسور: از هر کدام 1: Feather of Birds، Animal Skin، Trunk، Squid Ink و Empty Bottle.
+Reward: a Book.	پاداش: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: وقتی حمله می‌کنی خودش bolt می‌زند.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: عنصر برای سلاح همراهت.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: منطقه‌های عنصری.
+Free Cast: you can walk while casting.	Free Cast: هنگام ورد خواندن می‌توانی راه بروی.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel و Spell Break: باف‌ها را برمی‌دارد، ورد را قطع می‌کند.
+Dragonology: stronger against dragons.	Dragonology: در برابر اژدها قوی‌تر.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	کتاب‌ها: Book [3]، از سطح 27 Bible [2]. عصا: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFتولد دوباره، Scholar^000000
+Double Casting: a bolt twice.	Double Casting: دو بار bolt.
+Fiber Lock: wraps the target in a web.	Fiber Lock: هدف را با تار عنکبوت می‌بندد.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: SP را با همراهش عوض می‌کند.
+Mind Breaker: lowers magic defense.	Mind Breaker: دفاع جادویی را پایین می‌آورد.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: مهی که مزاحم تیراندازها می‌شود.
+^0000FFSpecial professions^000000	^0000FFشغل‌های ویژه^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	روح‌های نگهبان را فرا می‌خواند: هر روح یک شغل همراهانش را قوی می‌کند. با جادوی Esma می‌جنگد. از Taekwon شروع می‌شود.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	اول Taekwon Kid شو: Payon، Phoenix (payon 157,141). سطح شغل 9 لازم داری و نباید امتیاز مهارت مانده باشد؛ یک سطح پایه دیگر بگیر و دوباره پیشش برو.
+Then job level 40 and no free skill points.	بعد سطح شغل 40 و بدون امتیاز مهارت مانده.
+Where: Morroc, Kid (morocc_in 174,30).	کجا: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	آیتم‌ها: از هر کدام 1: 3carat Diamond، Witherless Rose و Immortal Heart.
+Then talk to the Lost Soul and to Kid once more.	بعد با Lost Soul حرف بزن و یک بار دیگر با Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: یک روح برای هر شغل که توانایی‌های تازه‌اش را باز می‌کند.
+Kaizel: brings back to life after death.	Kaizel: بعد از مرگ زنده می‌کند.
+Kahai: heals with every hit for SP.	Kahai: درمان با هر حمله، به قیمت SP.
+Kaite: reflects magic.	Kaite: جادو را برمی‌گرداند.
+Estin, Estern and Esma: spirit magic.	Estin، Estern و Esma: جادوی روح.
+Eska and Esk: make monsters stronger or weaker.	Eska و Esk: هیولا را قوی یا ضعیف می‌کنند.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	عصاها: از سطح 12 Staff [2]، از سطح 24 Arc Wand [1].
+While you are a Taekwon, fight without a weapon.	تا وقتی Taekwon هستی بدون سلاح بجنگ.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	این شغل نه شغل بعدی دارد و نه تولد دوباره. تا سطح پایه 99 بالا برو و تجهیزات جمع کن.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	shuriken، kunai و zeny پرتاب می‌کند، در سایه پنهان می‌شود و با سه عنصر جادو می‌زند. می‌تواند روی قدرت، چابکی یا جادو ساخته شود.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	کجا: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	شرایط: Novice با سطح شغل 10 و بدون امتیاز مهارت مانده.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	آیتم‌ها: 5 Cyfar و 1 Phracon برای Suspicious Guy در Einbroch (einbroch 184,194). با جواب او پیش Cougar Gai برگرد.
+Reward: Ashura.	پاداش: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken و Throw Kunai: حمله از دور.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: shuriken بزرگ روی یک منطقه.
+Throw Zeny: damage for zeny.	Throw Zeny: دمیج با zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: آتش، یخ و باد روی یک هدف.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump و Cast-off Ciceda Shell: پرش در سایه و جاخالی.
+Final Strike: a hit that costs almost all your health.	Final Strike: ضربه‌ای به قیمت تقریباً همه جانت.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	خنجرهای نینجا: Ashura [3]، Murasame [1]، Hakujin. Craftsman Kaibara از مواد می‌سازد (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	shuriken بزرگ: از سطح 42 Fuuma Shuriken Daisharin [3].
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	از سطح 20 Arm Guard، Thief Clothes، Shoes، Muffler. shuriken و kunai ذخیره داشته باش.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	مبارزه Taekwon با کمک خورشید، ماه و ستاره‌ها. روی نقشه‌های انتخابی و به هیولاهای انتخابی خیلی محکم‌تر می‌زند.
+Where: Payon, MooHyun (payon 215,102).	کجا: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	آیتم‌ها برای مرد در Comodo (comodo 172,231): از هر کدام 1: Flame Heart، Mystic Frozen، Rough Wind و Great Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	بعد سه مبارز: خورشید، ماه و ستاره‌ها. آخری 1 Star Crumb و 1 Star Dust لازم دارد.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: سه نقشه را به خاطر می‌سپارد.
+Hatred: remembers three enemies.	Hatred: سه دشمن را به خاطر می‌سپارد.
+Warmth: waves of heat around you, hit and push away.	Warmth: موج گرما دور تو: می‌زند و هل می‌دهد.
+Wrath: more damage to the remembered enemies.	Wrath: دمیج بیشتر به دشمنانی که به خاطر سپرده.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: حمله‌های خیلی سریع.
+Blessing: more experience on your maps.	Blessing: نقاط تجربه بیشتر روی نقشه‌های خودت.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	کتاب‌ها: از سطح 14 Book [3]، از سطح 27 Bible [2]، Tablet [1].
+You can go without a weapon too: the kicks still work.	بدون سلاح هم می‌شود: لگدها همچنان کار می‌کنند.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit یا Mantle، Guard، Boots، Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Noviceی که Novice مانده اما مهارت همه شغل‌های اول را یاد گرفته. اولش ضعیف است، اما از همه همه‌کاره‌تر.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	کجا: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	شرایط: سطح پایه 45 و سطح شغل 10، بدون امتیاز مهارت مانده.
+Items: 30 Resin and 30 Sticky Mucus.	آیتم‌ها: 30 Resin و 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	گاری را Kafra در Aldebaran (aldebaran 54,238) به قیمت 1,900 zeny می‌دهد؛ مهارت Pushcart لازم است.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	تقریباً همه مهارت‌های Swordman، Mage، Archer، Acolyte، Merchant و Thief.
+A good start: Bash, Double Attack, Improve Dodge.	شروع خوب: Bash، Double Attack، Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	برای پشتیبانی از خودت: Heal، Blessing، Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	یا مثل جادوگر: Fire Bolt، Cold Bolt، Lightning Bolt.
+There are not enough points for everything, choose one way.	امتیاز برای همه چیز کافی نیست: یک راه را انتخاب کن.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	سلاح فقط برای Novice: از سطح 30 Cinquedea [1] و Town Sword [1] (alberta_in 175,97؛ aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	از سطح 40 Super Novice Hat، Novice Shield [1]، Novice Manteau [1]، Novice Shoes [1] (Lighthalzen، lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	پیش از سطح 45: خنجر Main Gauche [3]، Adventurer's Suit، Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	با رولور، تفنگ، شاتگان، گاتلینگ و نارنجک‌انداز شلیک می‌کند. سکه جمع می‌کند و خرج فن‌های قوی می‌کند.
+Where: Master Miller (que_ng 152,167).	کجا: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	شرایط: Novice با سطح شغل 10 که مهارت‌های پایه را یاد گرفته.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	نامه را به Payon، به The Wise Bull Horn (payon 184,65) ببر.
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	آیتم‌ها برای او: 10 Shell، 3 Feather، 1 Trunk، 3 Zargon، 3 Green Herb، بعد 1 Milk.
+Reward: a Six Shooter or a Branch.	پاداش: Six Shooter یا Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: سکه برای فن‌ها.
+Chain Action: two shots at once, revolver.	Chain Action: دو گلوله با هم، رولور.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower و Desperado: رگبار به هدف و دور تو، رولور.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking و Piercing Shot: شلیک دقیق تفنگ.
+Full Buster and Spread Attack: shotgun.	Full Buster و Spread Attack: شاتگان.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: سرعت شلیک گاتلینگ.
+Ground Drift: mines from the grenade launcher.	Ground Drift: مین از نارنجک‌انداز.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	تفنگ‌ها: از سطح 1 Branch [3]، از سطح 24 Cyclone [1].
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	رولورها: Six Shooter، از سطح 35 Crimson Bolt [1].
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	گاتلینگ‌ها: از سطح 14 Rolling Stone [1]، از سطح 35 Black Rose [1].
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	در Alberta (alberta_in 176,81) و Izlude (izlude_in 72,102) فروخته می‌شود. گلوله را هم همان‌جا بخر.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit، Boots، Muffler؛ با اسلحه گرم سپر لازم نیست.
+^0000FFTraveler's guide^000000	^0000FFراهنمای سفر^000000
+I will help you get anywhere. Where are we going?	کمکت می‌کنم به هر جایی برسی. کجا برویم؟
+Big cities	شهرهای بزرگ
+Distant lands	سرزمین‌های دور
+By airship	با کشتی هوایی
+Islands and special places	جزیره‌ها و جاهای ویژه
+The New World	دنیای تازه
+^0000FFBig cities^000000	^0000FFشهرهای بزرگ^000000
+Near cities, by Kafra	شهرهای نزدیک، با Kafra
+The other cities, faster	شهرهای دیگر، سریع‌تر
+On foot	پیاده
+^0000FFNear cities, by Kafra^000000	^0000FFشهرهای نزدیک، با Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra سریع‌ترین راه است. کنار هر دروازه Prontera ایستاده. قیمت‌ها از Prontera:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen، Payon، Morroc: هر کدام 1,200 zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1,800 zeny. با کشتی از Izlude ارزان‌تر است: Edgar (izlude 182,195)، 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude، بعد Aldebaran، در مجموع 2,400 zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: یک جابه‌جایی دیگر در Aldebaran، در مجموع 3,600 zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: از راه Morroc، در مجموع 3,000 zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: از راه Morroc و Comodo، در مجموع 4,800 zeny.
+^0000FFThe other cities, faster^000000	^0000FFشهرهای دیگر، سریع‌تر^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch، Lighthalzen، Hugel: کشتی هوایی به Juno، بعد پرواز داخلی.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: قطار از Einbroch، 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: کشتی هوایی بین‌المللی، بعد یک نقشه پیاده.
+Veins: on foot from Rachel.	Veins: پیاده از Rachel.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus در Aldebaran (168,168)، رایگان.
+Niflheim: on foot from Umbala.	Niflheim: پیاده از Umbala.
+^0000FFOn foot^000000	^0000FFپیاده^000000
+^0000FFDistant lands^000000	^0000FFسرزمین‌های دور^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	کشتی از Alberta، هر کدام 10,000 zeny، بدون کوئست:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103)، فقط با سطح پایه 99 و سطح شغل 70.
+^0000FFBy airship^000000	^0000FFبا کشتی هوایی^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	هر پرواز 1,200 zeny یا 1 Free Ticket for Flyship است.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	بین‌المللی: Izlude، Juno، Rachel. سوار شدن در Izlude (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	داخلی: Juno، Einbroch، Lighthalzen، Hugel. پرواز را در فرودگاه Juno پیش Airport Staff انتخاب می‌کنی.
+^0000FFIslands and special places^000000	^0000FFجزیره‌ها و جاهای ویژه^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor در Izlude (201,181)، 150 zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal در Prontera (114,77) یا Odgnalam در Izlude (182,192) و Alberta (200,151)، 1,000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: اول راه را از Grandpa Turtle بپرس (alberta_in 23,104)، بعد Sailor در Alberta (247,122)، 10,000 zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman در Hugel (209,109)، 800 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper در Izlude (171,185)، فقط زوج‌های متأهل، 100,000 zeny.
+^0000FFThe New World^000000	^0000FFدنیای تازه^000000
+Teleporting cats of mid_camp	گربه‌های تلپورت در mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide، Manuk، Mora، Eclage و El Dicastes آن سوی شکاف هستند. راه کوتاه از سطح 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer در Prontera (124,76) تو را به مقر Eden می‌برد.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): به بازرگان‌ها کمک کن و 50,000 zeny بده.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) تو را جلوتر می‌برد.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): To the other world! را انتخاب کن تا به اردوگاه mid_camp برسی.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	راه دراز: کوئست Ash Vacuum، از Recruiter for the Brave در قلعه Prontera شروع کن (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFگربه‌های تلپورت در mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide یا Manuk: گربه No.4 (mid_camp 207,234)، 10,000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: گربه No.3 (spl_fild02 53,242)، 55,000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: گربه No.2 (bif_fild02 293,325)، 15,000 zeny. کنار دروازه کاغذها را پیش Immigration Officer پر کن (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: گربه No.5 (man_fild02 135,49)، 20,000 zeny. Ring of the Ancient Wise King و دعوت‌نامه لازم داری.
+^0000FFAdventurer's guide^000000	^0000FFراهنمای ماجراجوها^000000
+Looking for a fight and a good loot? Ask me!	دنبال نبرد و غنیمت خوب هستی؟ از من بپرس!
+Free entry	ورود رایگان
+Paid entry	ورود پولی
+Entry after a quest	ورود بعد از کوئست
+Where to get quests	کوئست را از کجا بگیرم
+^0000FFFree entry^000000	^0000FFورود رایگان^000000
+Just come. See your coordinates with the /where command.	فقط برو آنجا. مختصاتت را با دستور /where می‌بینی.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: دشت‌های Morroc، moc_fild04 219,327 و moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): جزیره، izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 یا mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: برج Geffen، gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10، از راه دهکده اورک‌ها in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304، بعد glast_01
+Pyramid: moc_ruins 54,161	اهرام: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	ابوالهول: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower و Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358؛ 25,214؛ 332,175 و دشت‌های Comodo و Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07، بعد غار jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon، طبقه 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: دریچه باز در bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFورود پولی^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163)، 5,000 zeny؛ بعد از کوئست Guide در برج 3,000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122)، 10,000 zeny. کوئست لازم است، نگاه کن به "ورود بعد از کوئست".
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198)، رایگان.
+^0000FFEntry after a quest^000000	^0000FFورود بعد از کوئست^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): به داوطلبان بپیوند. شروع: Recruiter (prt_in 88,105). ورودی: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: کوئست Turtle Island. شروع: Grandpa Turtle (alberta_in 23,104)، بعد Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: کوئست Amatsu و Feudal Lord Permit در کیف. شروع: Gate Soldier (amatsu 164,174). ورودی: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet در کیف. ورودی: Hidden Cave (gef_fild09 296,59)، کوئست Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: کوئست Kiel Hyre. شروع: Pub Master (yuno_in01 35,179). ورودی: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: Grandpa Beard، Geek Glasses و Laboratory Permit را بپوش (کوئست lhz_cube). ورودی: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: کوئست معبد Rachel. شروع: Nemma (ra_temple 116,174). ورودی: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon، طبقه 2-3: 40 Pestle، سطح 60+ (کوئست Baba Yaga). شروع: Csar Alexsay III (mosk_in 131,92). ورودی: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island و صومعه: کوئست Nameless Island. شروع: در کشتی هوایی بین‌المللی (airplane_01). قایق: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	اردوگاه نزدیک Thor Volcano: کوئست Thor Volcano. شروع: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: کوئست Splendide. شروع: Splendide Guard (spl_in01 32,306). رد: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: Ring of the Ancient Wise King را بپوش، کوئست El Dicastes. شروع: Soldier (mid_campin 111,120). ورودی: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes از راه Manuk: Ring of the Ancient Wise King و دعوت‌نامه. شروع: Guard Aello (mid_campin 93,114). ورودی: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: افسانه Dewata (Shining Cendrawasih Feather). شروع: dew_fild01 57,274. ورودی: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: کوئست بیمارستان Malaya. شروع: Nurse (malaya 55,72). ورودی: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFکوئست را از کجا بگیرم^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	گروه Eden: تابلوهای کار بر اساس سطح. نگاه کن به "از کجا شروع کنم؟"، "گروه Eden".
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	شکار: تابلوهای Eden و NPCهای شهرها. پیشرفتت در پنجره کوئست است، Alt+U.
+Boards with a description stand at the entrance to most dungeons.	کنار ورودی بیشتر غارها تابلویی با توضیح هست.
+^0000FFSpecial quests^000000	^0000FFکوئست‌های ویژه^000000
+You will not find these stories on any other server!	این داستان‌ها را در هیچ سرور دیگری پیدا نمی‌کنی!
+Services	سرویس‌ها
+Coins and tasks	سکه‌ها و کارها
+Hats and weapons	کلاه‌ها و سلاح‌ها
+Essences	جوهرها
+^0000FFServices^000000	^0000FFسرویس‌ها^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173) زبان بازی را برای کل اکانت عوض می‌کند.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing و Increase AGI سطح 10، Magnificat، Gloria و Assumptio سطح 5.
+Pets fight together with their master and give bonuses.	حیوان‌های خانگی کنار صاحبشان می‌جنگند و بونوس می‌دهند.
+^0000FFCoins and tasks^000000	^0000FFسکه‌ها و کارها^000000
+Tasks of the Researcher	کارهای پژوهشگر
+Grandpa Panas	بابابزرگ Panas
+The Shady Dealer	بازرگان مشکوک
+^0000FFTasks of the Researcher^000000	^0000FFکارهای پژوهشگر^000000
+Start: Researcher (geffen_in 161,38).	شروع: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	لازم داری: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	پاداش: 1 Bronze Coin برای هر کار، هر ساعت یک کار تازه.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) سکه‌ها را عوض می‌کند: 100 Bronze = 1 Silver، 100 Silver = 1 Gold، و برعکس.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) با Bronze Coin معامله می‌کند.
+^0000FFGrandpa Panas^000000	^0000FFبابابزرگ Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	شروع: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	لازم داری: 1 Candy و تمام کردن کوئست‌های Lost Child و Rachel Sanctuary.
+Reward: access to the Black Market.	پاداش: ورود به Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	داستان پیرمرد را بشنو و سرباز Stepan را کنار پل پیدا کن (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	قبر Ivan را پیدا کن (orcsdun01 74,28) و پیش Stepan برگرد.
+Treat little Taras to a candy (rachel 191,57).	آب‌نبات را به Taras کوچولو بده (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	با Danylo در صومعه حرف بزن (ra_temin 170,148).
+Return to Grandpa Panas.	پیش بابابزرگ Panas برگرد.
+^0000FFThe Shady Dealer^000000	^0000FFبازرگان مشکوک^000000
+Start: Shady Dealer (prt_in 239,102).	شروع: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	لازم داری: 1 Silver Coin.
+Reward: Jewel Box.	پاداش: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFکلاه‌ها و سلاح‌ها^000000
+The Peco Master	استاد Peco
+The Bloody Branch	Bloody Branch
+The flying angel wings	بال‌های فرشته پرنده
+The story of capoeira	داستان کاپوئرا
+The weeping widow	بیوه گریان
+^0000FFThe Peco Master^000000	^0000FFاستاد Peco^000000
+Start: Peco Master (aldebaran 177,102).	شروع: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	لازم داری: 10,000 Peco Peco Feather، 1 Halo، 1 Gold و Grand Peco Card برای نشان دادن.
+Reward: Pecopeco Hairband.	پاداش: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	پرها را می‌توانی کم‌کم بیاوری: استاد یادش می‌ماند چند تا گرفته.
+He only looks at the Grand Peco Card, the card stays with you.	او Grand Peco Card را فقط نگاه می‌کند، کارت پیش خودت می‌ماند.
+The hairband will bear your name.	سربند نام تو را خواهد داشت.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	شروع: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	لازم داری: 100 Dead Branch، Sumptuous Feast، Black Cat Doll، Alcohol و 100 zeny.
+Reward: Bloody Branch.	پاداش: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFبال‌های فرشته پرنده^000000
+Start: Old Dreamer (prt_in 156,24).	شروع: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	لازم داری: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	پاداش: Flying Angel، سرعت حمله و دویدن +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	قصه‌گوی پیر در Aldebaran (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	راهب در Payon (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	پسر آهنگر در Geffen (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	روح آهنگر در Niflheim (163,101): سه بار نه می‌گوید، پافشاری کن.
+Return to the dreamer with the items.	با آیتم‌ها پیش خیال‌باف برگرد.
+^0000FFThe story of capoeira^000000	^0000FFداستان کاپوئرا^000000
+Start: Master Rodrigo (umbala 67,144).	شروع: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	پاداش: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	به سه بزرگ Umbala گوش بده: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	در Comodo از سه استاد یاد بگیر: حرکت (190,162)، موسیقی (160,280)، ضربه (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	پیش Rodrigo برگرد و مهاجمان را در Comodo شکست بده (79,344).
+Take the reward from Rodrigo.	پاداش را از Rodrigo بگیر.
+^0000FFThe weeping widow^000000	^0000FFبیوه گریان^000000
+Start: Weeping Widow (louyang 128,150).	شروع: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	لازم داری: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	پاداش: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	بایگان (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	راهب نابینا (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	روح دریاچه به تو نخ می‌دهد (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	استاد Ten کلاه را می‌دوزد (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFجوهرها^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	در جنگ ابدی یک طرف را انتخاب کن: فرقه مقدس، فمیلیارها یا لایکن‌ها. جوهر به تو نیرو می‌دهد، اما فقط یک بار می‌توانی انتخاب کنی. اگر یادگار گم شود، جوهر با تو می‌ماند.
+The common beginning	شروع مشترک
+The Holy Order	فرقه مقدس
+The Familiars	فمیلیارها
+The Lycans	لایکن‌ها
+^0000FFThe common beginning^000000	^0000FFشروع مشترک^000000
+The beginning is the same for all three:	شروع برای هر سه یکی است:
+The library shelves (prt_in 176,66): find an old manuscript.	قفسه کتابخانه (prt_in 176,66): دست‌نوشته قدیمی را پیدا کن.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	شوالیه‌های قلعه: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): 5 تکه را در قفسه‌های بالا پیدا کن و پیشش برگرد.
+^0000FFThe Holy Order^000000	^0000FFفرقه مقدس^000000
+Start: Holy Order Captain (prt_gld 160,77).	شروع: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	لازم داری: 1500 Wolf Claw و 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	پاداش: Holy Order Relic: DEX +2، VIT +1، +2% دمیج و نقاط تجربه در برابر حیوانات، بی‌شکل‌ها، شیاطین و نامرده‌ها.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	نگهبان (prontera 235,42) تو را پیش Recruiter Conrad راه می‌دهد.
+Sign the contract, listen to the story and bring the trophies.	قرارداد را امضا کن، داستان را بشنو و غنیمت‌ها را بیاور.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	پیش پنج بزرگ سوگند بخور: prt_castle (122,170)، gef_tower (104,34)، glast_01 (199,91)، aldebaran (46,179)، yuno_pre (79,28).
+Return to Conrad.	پیش Conrad برگرد.
+^0000FFThe Familiars^000000	^0000FFفمیلیارها^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	شروع: 5 دقیقه بعد دوباره Eugene، بعد Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	لازم داری: 6 Cursed Water، Sakkat، Coat و کمی zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	پاداش: Familiar Power: STR +2، LUK +1، +5% دمیج و نقاط تجربه در برابر حیوانات و بی‌شکل‌ها.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim، به همین ترتیب: Helge (123,122)، Einar (178,189)، Griselda (310,57)، Gunther (179,83)، Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	پیشخدمت (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	به خویشانش کمک کن: Menhel (payon_in02 28,31)، Faust (morocc 249,290)، Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	پیش پیشخدمت برگرد، بعد پیش Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFلایکن‌ها^000000
+You need: 500 Meat and 10 Holy Water.	لازم داری: 500 Meat و 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	پاداش: Lycan Fury: AGI +2، INT +1، +5% دمیج و نقاط تجربه در برابر شیاطین و نامرده‌ها.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132)، بعد Lucian، سردسته گله (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): او را از prt_maze02 (99,16)، prt_maze01 (98,168), (110,19), (180,71) عبور بده.
+Return to Lucian.	پیش Lucian برگرد.
+^0000FFQuests with rewards^000000	^0000FFکوئست‌های جایزه‌دار^000000
+What would you like to get? Choose the kind, then the page, then the item.	چه می‌خواهی بگیری؟ اول نوع، بعد صفحه، بعد آیتم را انتخاب کن.
+Hats	کلاه‌ها
+Masks and glasses	ماسک و عینک
+Mouth	دهان
+Armor and the rest	زره و غیره
+^0000FFHats (1/10)^000000	^0000FFکلاه‌ها (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFکلاه‌ها (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFکلاه‌ها (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFکلاه‌ها (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFکلاه‌ها (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFکلاه‌ها (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFکلاه‌ها (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFکلاه‌ها (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFکلاه‌ها (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFکلاه‌ها (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	کجا: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	لازم داری: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	کجا: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	لازم داری: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	کجا: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	لازم داری: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	کجا: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	لازم داری: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	کجا: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	لازم داری: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	کجا: مسافر (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	لازم داری: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	کجا: دخترِ زیور مو (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	لازم داری: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	کجا: بابابزرگ (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	لازم داری: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	لازم داری: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	کجا: نماینده‌ی Kafra Corp. (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	لازم داری: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	کجا: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	لازم داری: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	لازم داری: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	کجا: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	لازم داری: امتیاز Kafra: 5,000، 7,000 یا 10,000.
+This is a lottery, the prize is random: you may get another item.	این قرعه‌کشی است و جایزه تصادفی: شاید آیتم دیگری بگیری.
+Where: Vagrant Cain, xmas (240,297).	کجا: Cain خانه‌به‌دوش (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	لازم داری: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	لازم داری: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	لازم داری: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	لازم داری: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	لازم داری: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	کجا: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	لازم داری: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	لازم داری: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	لازم داری: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	کجا: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	لازم داری: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	کجا: مرد جوان (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	لازم داری: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	کجا: تاجر (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	لازم داری: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	لازم داری: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	کجا: بانوی اسرارآمیز (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	لازم داری: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	کجا: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	لازم داری: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	لازم داری: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	کجا: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	لازم داری: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	کجا: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	لازم داری: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	لازم داری: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	کجا: سایه‌ی سیاه (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	لازم داری: Empty Test Tube.
+Only at level 99/70.	فقط با سطح 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	با ماهی Fishee حرف بزن، از برکه‌ای که می‌گوید نمونه آب بردار (bif_fild02) و برگرد.
+Where: Arjen, geffen (129,148).	کجا: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	لازم داری: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	کجا: دختربچه‌ی Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	لازم داری: Lotus.
+Where: Old dreamer, prt_in (156,24).	کجا: پیرمرد رؤیاپرداز (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	لازم داری: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	لازم داری: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	کجا: مسافر (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	لازم داری: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	کجا: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	لازم داری: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	کجا: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	لازم داری: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	لازم داری: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	لازم داری: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	کجا: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	لازم داری: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	کجا: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	لازم داری: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	کجا: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	لازم داری: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	کجا: رئیس قبیله Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	لازم داری: 15 Cendrawasih Feather.
+Level 60+.	سطح 60+.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	حرف‌های کنار کلبه را یواشکی گوش کن (dew_fild01 57,274)، با Kashyapa دانا (dew_in01 22,48) و با رئیس حرف بزن.
+Hand over the feathers and go to Kashyapa.	پر را بده و پیش Kashyapa برو.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	بعد یکی یکی Satay ببر: جنگجو (dew_fild01 78,288)، مدیر قبیله (dew_fild01 185,300)، نگهبان Krakatau (dewata 235,56)، مدیر معبد (dewata 78,192).
+Return to the chief after each one.	بعد از هر کدام پیش رئیس برگرد.
+Where: Nine Tail, pay_dun03 (48,84).	کجا: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	لازم داری: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	لازم داری: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	کجا: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	لازم داری: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	لازم داری: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	لازم داری: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	لازم داری: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	کجا: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	لازم داری: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	کجا: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	لازم داری: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	کجا: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	لازم داری: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	کجا: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	لازم داری: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	از نگهبان Eclage شروع کن (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	بعد Yube (eclage 191,200): Yube در برابر Dustball شمع می‌دهد.
+Glaces (283,275): the candles.	Glaces (283,275): شمع‌ها.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	سن Shul (265,166)، Tato (137,169) و Moreng (266,216) را بپرس.
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	پیرمرد (ecl_in01 60,71)، مسافر (ecl_fild01 97,315)، کیف‌فروش (ecl_in01 70,88)، دوباره Moreng، و Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	خانه Yube (ورودی eclage 292,265): Yube، پستچی (ecl_in01 44,53)، Oliver (بلوط)، Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	کجا: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	لازم داری: هر تعداد Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	لازم داری: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	لازم داری: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	کجا: استاد Peco (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	لازم داری: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	کجا: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	لازم داری: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	کجا: معلم (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	لازم داری: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	کجا: مادربزرگ (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	لازم داری: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	لازم داری: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	لازم داری: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	کجا: دختر پولدار (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	لازم داری: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	کجا: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	لازم داری: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	کجا: مرد غریبه (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	لازم داری: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	لازم داری: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	کجا: Lindsay خوشگله (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	لازم داری: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	لازم داری: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	لازم داری: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	لازم داری: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	کجا: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	لازم داری: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	لازم داری: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	لازم داری: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	لازم داری: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	کجا: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	لازم داری: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	کجا: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	لازم داری: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	کجا: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	لازم داری: از هر کدام یک کارت: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	اول داستان را بشنو و قبول کن.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	همه چیز را بده و باز هم بیا: شانس 1 از 10 باید دو بار جواب بدهد.
+Where: Mater, einbech (70,222).	کجا: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	لازم داری: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	لازم داری: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	لازم داری: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	کجا: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	لازم داری: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFماسک و عینک (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFماسک و عینک (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	کجا: مرد عضلانی (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	لازم داری: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	کجا: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	لازم داری: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	لازم داری: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	کجا: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	لازم داری: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	لازم داری: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	کجا: ? (NPC بی‌نام), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	لازم داری: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	لازم داری: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	کجا: دستیار Smile (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	لازم داری: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	لازم داری: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	لازم داری: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	کجا: Blacksmith, geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	لازم داری: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFدهان^000000
+Where: Boy, lighthalzen (360,313).	کجا: پسر (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	لازم داری: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	کجا: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	لازم داری: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	کجا: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	لازم داری: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	این کوئست فمیلیارها است. همه قدم‌ها در "کوئست‌های ویژه"، "جوهرها" هست.
+Where: Recruiter Conrad, prt_in (116,20).	کجا: مسئول جذب Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	لازم داری: هر تعداد Wolf Claw, هر تعداد Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	کجا: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	لازم داری: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	این کوئست لایکن‌ها است. همه قدم‌ها در "کوئست‌های ویژه"، "جوهرها" هست.
+Where: Boy, payon_in02 (25,71).	کجا: پسر (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	لازم داری: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFسلاح‌ها^000000
+Daggers	خنجرها
+Swords	شمشیرها
+Spears	نیزه‌ها
+Axes	تبرها
+Maces and staves	گرزها و عصاها
+Bows	کمان‌ها
+Knuckles	پنجه‌بوکس‌ها
+Instruments, whips and books	سازها، شلاق‌ها و کتاب‌ها
+Guns	اسلحه گرم
+Shurikens and the rest	shuriken و غیره
+^0000FFDaggers (1/3)^000000	^0000FFخنجرها (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFخنجرها (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFخنجرها (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	کجا: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	لازم داری: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	پاداش Ninja شدن. قدم‌ها در "از کجا شروع کنم؟"، "انتخاب شغل" هست.
+Where: Craftsman Kaibara, que_ng (72,34).	کجا: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	لازم داری: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	کجا: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Muscovite, Agate, Citrine.
+Level 80+.	سطح 80+.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	با NPC حرف بزن، بعد با Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	برگرد و دقیقاً بنویس: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	آیتم‌ها را بده و دوباره پیش Bill Thayer برو: می‌گوید چه سنگ‌هایی لازم است.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	در سنگ، کاغذ، قیچی 2 بار از 3 بار ببر (اگر ببازی 30 سنگ کم می‌شود).
+You get one of the two: Byeollungum or Combat Knife.	یکی از دو تا را می‌گیری: Byeollungum یا Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	یکی از دو تا را می‌گیری: Exorciser یا Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	کجا: عضو Rogue Guild (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	لازم داری: کوئست شغل Rogue.
+Given together with the profession if your job level is 40-49.	همراه شغل می‌آید اگر سطح شغلت 40-49 باشد.
+Given together with the profession if you come at job level 50.	همراه شغل می‌آید اگر با سطح شغل 50 بیایی.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	لازم داری: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	کجا: مرد مرموز (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	لازم داری: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	کجا: مرد جوان (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	لازم داری: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	لازم داری: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	لازم داری: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	کجا: چاقو روی زمین, gon_fild01 (245,257).
+You need: nothing.	لازم داری: هیچ چیز.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	با Han Ran Jiao حرف بزن (gonryun 237,226) و چاقو را از این خانه بردار.
+You can keep the knife or give it back and get potions.	می‌توانی چاقو را نگه داری، یا پس بدهی و معجون بگیری.
+Where: Digotz, lhz_in02 (201,210).	کجا: Digotz, lhz_in02 (201,210).
+Level 50+.	سطح 50+.
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	با Digotz و Maku حرف بزن (lighthalzen 337,232)، بین آن دو برو و بیا تا تو را به Juno بفرستند.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	آنجا دانشجوها (yuno_in04 107,14 and 96,106) و کتاب‌ها (yuno_in04 168,117) با Friend's Diary هستند.
+Take the diary to Maku and return to Digotz.	دفترچه را برای Maku ببر و پیش Digotz برگرد.
+Where: Hibilaithan, umbala (163,257).	کجا: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Muscovite.
+Level 70+.	سطح 70+.
+The NPC thinks of a monster.	NPC به یک هیولا فکر می‌کند.
+If you guess it, you get the weapon.	اگر درست حدس بزنی سلاح را می‌گیری.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	اگر نه، 10 سنگ کم می‌شود، دوباره امتحان کن. کوئست زبان Umbala لازم است (رئیس، um_in 39,122: 10 Oil Paper، 5 Slick Paper، 1 Squid Ink، 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	کجا: مرد مشکوک (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	لازم داری: 9,400 zeny.
+The NPC simply sells it.	NPC آن را راحت می‌فروشد.
+Where: Thief Trainer, moc_ruins (66,164).	کجا: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	لازم داری: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	درس برای Thief: به مربی گوش بده و کارها را انجام بده.
+Where: Master Weapon Craftsman, que_ng (23,70).	کجا: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	لازم داری: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	لازم داری: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFشمشیرها (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFشمشیرها (2/2)^000000
+Where: Tabezthan, um_in (156,77).	کجا: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	کجا: Sir Gray, prt_in (87,92).
+You need: Steel.	لازم داری: Steel.
+Where: Hein, niflheim (187,280).	کجا: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	برگرد و دقیقاً بنویس: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	یکی از دو تا را می‌گیری: Dragon Slayer یا Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	یکی از دو تا را می‌گیری: Edge یا Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	لازم داری: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	لازم داری: آیتم‌های زیاد در هر قدم.
+The long quest of the Doomed Swords.	کوئستی طولانی درباره شمشیر آخرالزمان.
+Level 26+, job level 21+.	سطح 26+، سطح شغل 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	مرحله 1، Comodo: گردشگرها (comodo 206,310)، رئیس (cmd_in02 32,140)، دوباره گردشگرها، Toruna (comodo 88,97)، Rakusa (comodo 164,291)، Kichiri (comodo 169,284)، Magatu (comodo 163,280)، Manzi (cmd_in02 189,99)، Hullaris (comodo 187,153)، Nigirboran (beach_dun3 30,220)، دوباره Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	مرحله 2: Meteurengut (aldebaran 44,53): Sapphire، Emerald، Shining Stone، Rough Elunium، Blue Gemstone، بعد Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	مرحله 3، Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf، 10 Tooth of Bat، Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore، 10 Acorn، 5 Decayed Nail، بعد 2 Brigan، Phracon.
+The hut (mjolnir_02 170,193).	کلبه (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	مرحله 4: Walker (mjolnir_02 186,193): Emperium، 3 Tentacle، 25 Amulet، Coal، Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	پیرمرد (payon 248,159): 20 Yellow Potion، بعد Coal، 3 Trunk، 3 Old Hilt، 50 Ogre Tooth، Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	مرحله 5: مرد جوان: دقیقاً 9 Ruby، 6 Blade of Darkness، 9 Bloody Edge، 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	پاداش تصادفی است: Grimtooth 50%، Mysteltainn 30%، Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	کجا: Blacksmith, geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	لازم داری: Green Potion, Yggdrasil Seed, تا 3 Aloe, تا 10 Witched Starsand, تا 5 Burning Heart, تا 5 Ice Cubic, گاهی Witherless Rose; آخر کار Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Level 51+.	سطح 51+.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: کدخدا (gon_in 17,93)، خانم صاحب‌خانه (152,35)، مهمان خمار (165,16، Green Potion)، دوباره کدخدا.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	ردها را در gon_dun01، gon_dun02 و gon_dun03 پیدا کن، بعد جسد را (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	پیش کدخدا برگرد و از آنجا پیش غریبه برو (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	آهنگر در Geffen، دختر (geffen_in 106,106)، مرد جوان (prontera 275,86)، دختر (yuno 208,164)، در (yuno_in01 104,94) و دکتر (yuno_in01 99,101) که Aloevera می‌سازد.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	آن را برای دختر در Geffen ببر و با مواد پیش آهنگر برگرد.
+Where: Bazo, umbala (117,285).	کجا: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Citrine.
+If you do not, minus 10 stones, try again.	اگر نه، 10 سنگ کم می‌شود، دوباره امتحان کن.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	لازم داری: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	لازم داری: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	کجا: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	لازم داری: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	کجا: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	آموزش Swordman: Bash 10، بعد Increase HP Recovery، Provoke، Endure، Sword Mastery، Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	سر راه پیامی برای شوالیه Dequ'ee می‌بری (geffen 154,143).
+You get the sword at the end.	شمشیر را آخر کار می‌گیری.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	کجا: صندوق گنج, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	لازم داری: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	کوئست گنج Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	مرد ژنده‌پوش (morocc 143,63)، باند Z (morocc 102,298)، صندوق (moc_fild18 108,116)، دوباره باند Z، مرد پنهان (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	با پارتی 2 نفره یا بیشتر پیش صندوق برو و OpenSesame بنویس.
+If it does not open, type UnlockTreasure.	اگر باز نشد UnlockTreasure بنویس.
+^0000FFSpears^000000	^0000FFنیزه‌ها^000000
+Where: Kayron, niflheim (240,193).	کجا: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	برگرد و دقیقاً بنویس: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	یکی از دو تا را می‌گیری: Longinus's Spear یا Brionac.
+Where: Reyghema, niflheim (99,268).	کجا: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	برگرد و دقیقاً بنویس: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	یکی از دو تا را می‌گیری: Tjungkuletti یا Brocca.
+^0000FFAxes^000000	^0000FFتبرها^000000
+Where: Guarnien, alberta_in (70,51).	کجا: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	آموزش Merchant: Enlarge Weight Limit 4 و Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	یکی از دو تا را می‌گیری: Great Axe یا Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	لازم داری: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Pyroxene.
+Where: Gomer, yuno (179,174).	کجا: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	لازم داری: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	برای Blacksmith و Whitesmith.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	همه چیز را بیاور و گزینه آخر را انتخاب کن. 150 Steel پس می‌گیری و همراه تبر Pile Bunker هم می‌گیری.
+^0000FFMaces and staves^000000	^0000FFگرزها و عصاها^000000
+Where: Priest Praupin, prt_church (179,15).	کجا: کشیش Praupin (Priest Praupin), prt_church (179,15).
+You need: Receipt.	لازم داری: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	آموزش Acolyte: رسید را از Sister Aste بگیر (prt_monk 230,106)، آخر درس‌ها می‌دهد.
+Give it to Praupin and choose Clubs.	آن را به Praupin بده و Clubs را انتخاب کن.
+You need: 2000 Bloody Coin.	لازم داری: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	لازم داری: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	لازم داری: اول 10 Gold, 50 Steel, 10 Emperium؛ بعد 30 سنگ: Turquoise.
+Give it to Praupin and choose Maces.	آن را به Praupin بده و Maces را انتخاب کن.
+Where: New Mage Manager, geffen (67,180).	کجا: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	لازم داری: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	آموزش Mage: به درس‌ها گوش بده و 10 Chrysalis بیاور.
+You get the staff after the last lesson.	عصا را بعد از درس آخر می‌گیری.
+^0000FFBows^000000	^0000FFکمان‌ها^000000
+Where: Archer Guildsman, payon_in02 (64,71).	کجا: عضو Archer Guild (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	لازم داری: هر تعداد Fine-grained Trunk, هر تعداد Solid Trunk, هر تعداد Barren Trunk, هر تعداد Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	کجا: عضو Hunter Guild (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	لازم داری: کوئست شغل Hunter.
+Where: Raiden Karus, pay_arche (103,165).	کجا: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	لازم داری: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	آموزش Archer، سطح شغل 5-39: Owl's Eye 3، بعد Vulture's Eye و Double Strafe.
+The materials drop in the Byalan dungeon.	مواد در غار Byalan می‌افتند.
+You need: Necklace of Wisdom.	لازم داری: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	لازم داری: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, بعد از هر کدام 30 سنگ: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	یکی از دو تا را می‌گیری: Berserk یا Rudra Bow.
+^0000FFKnuckles^000000	^0000FFپنجه‌بوکس‌ها^000000
+Where: Master Rodrigo, umbala (67,144).	کجا: استاد Rodrigo (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	این همان "داستان کاپوئرا" است. همه قدم‌ها در "کوئست‌های ویژه"، "کلاه‌ها و سلاح‌ها" هست.
+Where: Sensei Moohae, monk_in (99,58).	کجا: استاد Moohae (Sensei Moohae), monk_in (99,58).
+You need: the Monk profession quest.	لازم داری: کوئست شغل Monk.
+^0000FFInstruments, whips and books^000000	^0000FFسازها، شلاق‌ها و کتاب‌ها^000000
+Where: High Bishop, prt_church (16,41).	کجا: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	لازم داری: کوئست شغل Priest.
+Where: History Professor, yuno_in03 (62,176).	کجا: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	لازم داری: کوئست شغل Sage.
+Given during the exam by the history professor.	پروفسور تاریخ هنگام امتحان می‌دهد.
+Where: Biology Professor, yuno_in03 (32,102).	کجا: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	پروفسور زیست‌شناسی هنگام امتحان می‌دهد.
+Where: Physics Professor, yuno_in03 (244,31).	کجا: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	پروفسور فیزیک هنگام امتحان می‌دهد.
+Where: Bijou, job_duncer (95,93).	کجا: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	لازم داری: کوئست شغل Dancer.
+Where: Calla, ein_in01 (31,138).	کجا: Calla, ein_in01 (31,138).
+You need: Flower.	لازم داری: Flower.
+^0000FFGuns (1/2)^000000	^0000FFاسلحه گرم (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFاسلحه گرم (2/2)^000000
+Where: Lab Director, que_ng (149,178).	کجا: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	لازم داری: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	کجا: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	لازم داری: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	لازم داری: Butcher در کیف.
+Gunslinger, level 68+.	Gunslinger، سطح 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Butcher را نشان بده: NPC خرابش می‌کند و به جایش Crimson Bolt می‌دهد.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	برای پس گرفتن Butcher، 30 گوی از یک نوع را پیش Lab Director ببر (que_ng 149,178)، بعد پیش Harrison: 10 Steel، 2 Elunium، 1 Oridecon، 20 Coal و همان Crimson Bolt.
+Where: Vanessa, que_ng (185,180).	کجا: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	لازم داری: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	لازم داری: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	لازم داری: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Gunslinger, level 55+.	Gunslinger، سطح 55+.
+Ask about the Drifter, bring everything and come once more.	درباره Drifter بپرس، همه چیز را بیاور و یک بار دیگر بیا.
+Where: Garrison, que_ng (182,85).	کجا: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	لازم داری: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	لازم داری: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	لازم داری: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	کجا: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	لازم داری: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFshuriken و غیره^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	لازم داری: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	کجا: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	لازم داری: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	لازم داری: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	لازم داری: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	لازم داری: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	کجا: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	لازم داری: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	لازم داری: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	لازم داری: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	لازم داری: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFزره و غیره^000000
+Body armor	زره تن
+Shields	سپرها
+Garments	شنل‌ها
+Footwear	کفش‌ها
+Accessories	زیورها
+^0000FFBody armor^000000	^0000FFزره تن^000000
+Where: Master Tailor, mora (105,176).	کجا: استاد خیاط (Master Tailor), mora (105,176).
+You need: Mora Coin.	لازم داری: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	کجا: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	لازم داری: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	بخش بعدی آموزش Mage: مأموریت گیلد Thief (Eirhan در هرم Morroc).
+You also get 3,000 zeny.	3,000 zeny هم می‌گیری.
+You need: Special Ninja Suit [1], 10 Dark Piece.	لازم داری: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	کجا: مربی آموزشی (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	لازم داری: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	لازم داری: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	درس‌های اول در مقر Eden. نگاه کن به "از کجا شروع کنم؟"، "گروه Eden".
+^0000FFShields^000000	^0000FFسپرها^000000
+Where: Boshuu, que_ng (28,50).	کجا: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	لازم داری: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	لازم داری: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	کجا: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	لازم داری: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	کجا: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	لازم داری: Improved Arm Guard بدون اسلات, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	برای Ninja. شانس 3 از 5؛ اگر نشود مواد از دست می‌رود.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	برادرش Basshu (que_ng 28,45) سپر بدون اسلات می‌سازد: Arm Guard، Mirror Shield، 20,000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	لازم داری: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFشنل‌ها^000000
+Where: Fallen Angel, mal_in01 (15,16).	کجا: فرشته‌ی سقوط‌کرده (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	لازم داری: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	کجا: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	لازم داری: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	کجا: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	لازم داری: هر تعداد Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	کجا: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	لازم داری: 930 zeny.
+Where: Strife, prontera (216,70).	کجا: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	تا وقتی Novice هستی با این NPC حرف بزن و بگو می‌خواهی قوی‌تر شوی.
+Take a profession and return.	شغل بگیر و برگرد.
+The first lesson of the Swordman training: learn Bash 10 and return.	درس اول آموزش Swordman: Bash 10 را یاد بگیر و برگرد.
+^0000FFFootwear^000000	^0000FFکفش‌ها^000000
+Where: The Blacksmith, moscovia (178,127).	کجا: آهنگر (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	لازم داری: 25 Steel.
+Where: Chief, gon_in (17,93).	کجا: رئیس (Chief), gon_in (17,93).
+You need: Haedonggum [1].	لازم داری: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	کجا: خدمتکار Hugin (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	لازم داری: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFزیورها (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFزیورها (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFزیورها (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	کجا: وزیر Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	لازم داری: 3 Proof Of Sapha's Honor, از هر کدام 10: Hard Bloodstain، Frozen Piece Of Skin و Cursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170)، Shay (dic_in01 245,119)، گربه BK (dic_fild01 231,174)، شکاف، دوباره Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	3 Proof جمع کن، به Adventurer Clerk بده (dic_in01 42,264) و بالا پیش وزیر برو.
+Do the task of his assistant (dic_in01 294,276) and return.	کار دستیارش را انجام بده (dic_in01 294,276) و برگرد.
+Where: Frede, dic_in01 (165,104).	کجا: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	لازم داری: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes، Ring of the Ancient Wise King لازم است.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	در خیابان به Frede کمک کن (dicastes01 117,262)، بعد به دوستانش در غار سر بزن: Brian، Tyler، John، Rose، Bain، Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	bradium را از Bouy بگیر (dic_in01 349,129)، به دوستان برسان و برگرد.
+Where: Chief Balrog, morocc (159,113).	کجا: رئیس Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	لازم داری: 30 Live Coal, بعد 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	از Continental Official شروع کن (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	مواد را به فرمانده بده و کاغذش را به نگهبان نشان بده (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	در moc_fild21 (178,239) جوخه شر را شکست بده و در شکاف Piece of Morocc Skin بگیر.
+Return and choose one reward of three. This one: HP +50 and attack speed.	برگرد و یکی از سه پاداش را انتخاب کن. این یکی: HP +50 و سرعت حمله.
+Return and choose one reward of three. This one: CRI +5.	برگرد و یکی از سه پاداش را انتخاب کن. این یکی: CRI +5.
+Where: Fisherman, ayothaya (253,99).	کجا: ماهیگیر (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	لازم داری: 1 Monster Food و 50 zeny برای هر تلاش.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	از Powerful-Looking Woman شروع کن (ayothaya 233,105) و به ماهیگیری برو.
+The catch is random.	چیزی که صید می‌شود تصادفی است.
+When you catch an Engagement Ring, the fishing is over.	وقتی Engagement Ring را بگیری ماهیگیری تمام است.
+Where: Hiel, ecl_in04 (109,215).	کجا: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	لازم داری: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	کجا: جای پنهان, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	لازم داری: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	کجا: رئیس ستاد (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	لازم داری: کمک به ساکنان Eclage.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	با مسافرها (ecl_in01 32,52) و نگهبان (ecl_in01 82,70) حرف بزن، بعد با Chief of Staff و Mayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	یک کار انجام بده: Roy (ecl_fild01 205,86)، Leo (eclage 112,40) یا نگهبان (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	پیش شهردار برگرد، بعد پیش Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	کجا: مدیر Cat Gamers (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	با مدیر، گربه عجیب (malangdo 127,111) و بازیکن‌ها حرف بزن: Eryu (161,197)، Stew (230,197)، Ketchup (244,144)، Eff (181,119).
+Agree to be a training partner and return in an hour.	قبول کن حریف تمرینی باشی و یک ساعت بعد برگرد.
+Where: Aged Stranger, mosk_fild01 (86,104).	کجا: غریبه‌ی سالخورده (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	لازم داری: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, بعد 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	کوئست جزیره نهنگ.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71)، Mr. Ibanoff (moscovia 135,49)، سفر با کشتی او.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	در جزیره با غریبه حرف بزن، یک بار دیگر سفر کن، مواد را بیاور و آن‌قدر بیا تا کارش تمام شود.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	لازم داری: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	کجا: جعبه در مکعب, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	اتاق‌ها را بگرد (lhz_cube): کاغذها، تابلوها، جعبه‌ها، بشکه‌ها، ژنراتور، میزها، تخت‌ها، جام‌ها، کمد و فلاسک‌ها.
+You will find three shapes.	سه شکل پیدا می‌کنی.
+At the box type Oval, Cube and Polygon, each into its own hole.	کنار جعبه Oval، Cube و Polygon را بنویس، هر کدام در سوراخ خودش.
+Where: Adventurer Clerk, dic_in01 (42,264).	کجا: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	لازم داری: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	اول کوئست گروه اعزامی را در اردوگاه تمام کن (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) تو را پیش فرستاده Sapha می‌فرستد.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	با Vyhannus حرف بزن، بعد با Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	به El Dicastes برو و پیش مأمور ثبت‌نام کن.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	کجا: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	لازم داری: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	کجا: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	لازم داری: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	لازم داری: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	کجا: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	لازم داری: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	اول به گروه اعزامی بپیوند (Hibba Agip، mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	زبان‌شناس (mid_campin 168,82)، جادوگر (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	گوهرها در دشت‌ها هستند: قرمز spl_fild02 (27,218)، آبی man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	آن‌ها را برای جادوگر ببر، بعد پیش زبان‌شناس و مکانیک برگرد.
+The mage again: you need an Unidentified Mineral.	دوباره جادوگر: Unidentified Mineral لازم است.
+Give the stone to the mechanic and come in an hour.	سنگ را به مکانیک بده و یک ساعت بعد بیا.
+Return and choose one reward of three. This one: SP +50 and faster casting.	برگرد و یکی از سه پاداش را انتخاب کن. این یکی: SP +50 و ورد سریع‌تر.
+Where: Bishop, prt_church (100,128).	کجا: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	لازم داری: داماد: Tuxedo, 1,300,000 zeny, Diamond Ring؛ عروس: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	عروسی: سطح 45+.
+Both sign up, make a group of two and come to the bishop.	هر دو ثبت‌نام کنید، پارتی دونفره بسازید و پیش اسقف بروید.
+^0000FFOur features^000000	^0000FFویژگی‌های ما^000000
+Elemental mark	نشان عنصر
+Onslaught	یورش
+Auto-trade	فروش خودکار
+Mercenaries	مزدورها
+Refining	Refine
+Enchanting	افسون آیتم
+Renting	کرایه آیتم
+Web bank and web market	بانک و بازار وب
+Storages by command	انبار با دستور
+^0000FFElemental mark^000000	^0000FFنشان عنصر^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	هیولا را با عنصر اشتباه بزن، آن‌وقت ضربه بعدی به نقطه ضعفش دو برابر قوی‌تر است!
+How the mark works	نشان چطور کار می‌کند
+Rules of the mark	قانون‌های نشان
+^0000FFHow the mark works^000000	^0000FFنشان چطور کار می‌کند^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	ضربه با عنصری که در برابر هیولا ضعیف است (کمتر از 100%) نشان ! را رویش می‌گذارد.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	ضربه بعدی نشان را برمی‌دارد. اگر عنصرش در برابر هیولا قوی باشد (بیشتر از 100%)، دمیج دو برابر می‌شود: 150% می‌شود 300%، 200% می‌شود 400%.
+Your companion can make the hit too.	ضربه می‌تواند از همراه تو باشد.
+Example: hit a water monster with fire, then with wind.	مثال: هیولای آبی را با آتش بزن، بعد با باد.
+^0000FFRules of the mark^000000	^0000FFقانون‌های نشان^000000
+The mark lasts until the next hit.	نشان تا ضربه بعدی می‌ماند.
+A miss does not remove it.	ضربه خطا نشان را برنمی‌دارد.
+Works with magic too.	با جادو هم کار می‌کند.
+Only against monsters, not on players and not in castles.	فقط در برابر هیولاها، نه در برابر بازیکنان و نه در قلعه‌ها.
+^0000FFOnslaught^000000	^0000FFیورش^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	یک هیولا را پشت سر هم با سلاح بزن تا هر ضربه از قبلی قوی‌تر باشد!
+How the onslaught works	یورش چطور کار می‌کند
+When the streak is reset	زنجیره کی پاره می‌شود
+^0000FFHow the onslaught works^000000	^0000FFیورش چطور کار می‌کند^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	هر ضربه موفق 15% به حمله اضافه می‌کند: 100%، 115%، 130%، 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	سقف 200% است و در ضربه 8 پشت سر هم به آن می‌رسی.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	مهارت حمله با سلاح هر چه جمع شده خرج می‌کند و زنجیره از نو شروع می‌شود. پس با ضربه‌های معمولی گرم شو و با یک مهارت قوی تمام کن!
+A miss takes away one step.	ضربه خطا یک پله کم می‌کند.
+^0000FFWhen the streak is reset^000000	^0000FFزنجیره کی پاره می‌شود^000000
+You hit another monster.	هیولای دیگری را زدی.
+You used an attack skill with a weapon.	مهارت حمله با سلاح زدی.
+You changed the weapon or the arrows.	سلاح یا تیر را عوض کردی.
+You died, teleported or left for another map.	مردی، تلپورت کردی یا به نقشه دیگری رفتی.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	جادو زنجیره را خرج نمی‌کند. فقط در برابر هیولاها کار می‌کند و با نشان عنصر جمع می‌شود.
+^0000FFAuto-trade^000000	^0000FFفروش خودکار^000000
+Your shop trades while you sleep!	مغازه‌ات وقتی خوابی هم می‌فروشد!
+How to turn it on	چطور روشنش کنم
+What you should know	خوب است بدانی
+^0000FFHow to turn it on^000000	^0000FFچطور روشنش کنم^000000
+You need a Merchant, a cart and the Vending skill.	Merchant، گاری و مهارت Vending لازم داری.
+Open the shop as usual.	مغازه را مثل همیشه باز کن.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	در چت @autotrade یا @at بنویس. بازی بسته می‌شود، اما کاراکتر می‌ماند و می‌فروشد.
+^0000FFWhat you should know^000000	^0000FFخوب است بدانی^000000
+Only this character trades. You can play any other character of the same account at the same time.	فقط همین کاراکتر می‌فروشد. می‌توانی هم‌زمان با کاراکتر دیگری از همان اکانت بازی کنی.
+The shop stands until everything is sold or until you log in with this character.	مغازه تا وقتی همه چیز فروخته شود یا با این کاراکتر وارد شوی باز است.
+A server restart does no harm to the shop.	ری‌استارت سرور مغازه را نمی‌بندد.
+You get the zeny at once.	zeny را همان لحظه می‌گیری.
+The play time limit is not spent.	محدودیت زمان بازی مصرف نمی‌شود.
+^0000FFMercenaries^000000	^0000FFمزدورها^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	یک مبارز را 30 دقیقه استخدام کن تا کنارت بجنگد!
+Where to hire	از کجا استخدام کنم
+Ranks and prices	رتبه‌ها و قیمت‌ها
+Loyalty	وفاداری
+^0000FFWhere to hire^000000	^0000FFاز کجا استخدام کنم^000000
+Spearmen: Prontera (41,337).	نیزه‌دار: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	کماندار: دهکده کماندارها نزدیک Payon (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	شمشیرزن: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	کنار هر کدام یک معجون‌فروش برای مزدورها هست.
+^0000FFRanks and prices^000000	^0000FFرتبه‌ها و قیمت‌ها^000000
+Rank 1: from level 15, 7,000 zeny.	رتبه 1: از سطح 15، 7,000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	رتبه 2: از 25، 14,000. رتبه 3: از 35، 21,000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	رتبه 4: از 45، 28,000. رتبه 5: از 55، 35,000. رتبه 6: از 65، 42,000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	رتبه 7: از 75، 49,000 و وفاداری 50. رتبه 8: از 85، 56,000 و وفاداری 100.
+Rank 9: from 90, 63,000 and loyalty 300.	رتبه 9: از 90، 63,000 و وفاداری 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	رتبه 10: از 95، بدون zeny، اما 400 وفاداری کم می‌کند (باید 500 داشته باشی).
+^0000FFLoyalty^000000	^0000FFوفاداری^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	وقتی مزدور هیولای هم‌سطح یا بالاتر از خودش را بکشد زیاد می‌شود: 66 تا 1 امتیاز می‌دهد.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	هیولاهای ضعیف (10 سطح یا بیشتر پایین‌تر) حساب نمی‌شوند، قوی‌ها به جای چند تا حساب می‌شوند.
+If the mercenary dies: minus 1 point.	مزدور مرد: 1 امتیاز کم می‌شود.
+Each guild has its own score. See it with the @merc command.	هر گیلد شمارش خودش را دارد. با دستور @merc ببین.
+^0000FFRefining^000000	^0000FFRefine^000000
+Weapons and armor can be refined up to +20.	سلاح و زره را می‌شود تا +20 به‌کمک refine بالا برد.
+What you need to refine	برای refine چه لازم است
+The safe limit	سقف امن
+HD protection	محافظت HD
+^0000FFWhat you need to refine^000000	^0000FFبرای refine چه لازم است^000000
+Weapon: Oridecon, from +11 Bradium too.	سلاح: Oridecon، از +11 به بعد Bradium هم.
+Armor: Elunium, from +11 Carnium too.	زره: Elunium، از +11 به بعد Carnium هم.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	دستمزد آهنگر: سلاح سطح 1 50 zeny، سطح 2 200، سطح 3 5,000، سطح 4 20,000، زره 2,000.
+^0000FFThe safe limit^000000	^0000FFسقف امن^000000
+Armor and level 4 weapons: up to +4.	زره و سلاح سطح 4: تا +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	سلاح سطح 3: تا +5، سطح 2: تا +6، سطح 1: تا +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	بعد از آن شانس از 60% تا 10% پایین می‌آید (سلاح سطح 1-3: تا 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX و LUK شانس را بالا می‌برند. آهنگر همیشه پیش از تلاش نشانش می‌دهد.
+^0000FFHD protection^000000	^0000FFمحافظت HD^000000
+A normal refine breaks the item if it fails.	در refine معمولی، اگر نشود آیتم می‌شکند.
+With HD materials the item does not break, it loses 3 levels.	با مواد HD آیتم نمی‌شکند، بلکه 3 پله پایین می‌آید.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	سلاح: HD Oridecon و HD Bradium. زره: HD Elunium و HD Carnium.
+^0000FFEnchanting^000000	^0000FFافسون آیتم^000000
+An enchantment adds random bonuses to an item. The item never breaks!	افسون به آیتم بونوس تصادفی می‌دهد. آیتم هیچ‌وقت نمی‌شکند!
+How enchanting works	افسون چطور کار می‌کند
+The Enchanter, prices	افسونگرها و قیمت‌ها
+Examples of bonuses	نمونه بونوس‌ها
+The master's apprentice	شاگرد استادکار
+What cannot be enchanted	چه چیزی افسون نمی‌شود
+^0000FFHow enchanting works^000000	^0000FFافسون چطور کار می‌کند^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	آیتم 4 خانه دارد. خانه‌هایی که اسلات کارت نگرفته پنهان است: افسون آنجا می‌رود. آیتم با 1 اسلات 3 بونوس می‌گیرد، با 4 اسلات هیچ.
+The cells are filled in order, the far ones give a stronger bonus.	خانه‌ها به ترتیب پر می‌شوند؛ دورترین خانه بونوس قوی‌تری می‌دهد.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	بونوس تصادفی است. خوشت نیامد؟ با همان قیمت عوضش کن: عوض کردن همیشه موفق است.
+^0000FFThe Enchanter, prices^000000	^0000FFافسونگرها و قیمت‌ها^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter کنار آهنگرهای Prontera، Geffen، Morroc، Payon، Alberta، Juno، Einbroch و Lighthalzen ایستاده.
+1st cell: 100,000 zeny, always works.	خانه 1: 100,000 zeny، همیشه موفق.
+2nd: 300,000 zeny, chance 70%.	خانه 2: 300,000 zeny، شانس 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	خانه 3 و 4: هر کدام 500,000 zeny، شانس 40%.
+If it fails, you lose only the zeny.	اگر نشود فقط zeny از دست می‌رود.
+^0000FFExamples of bonuses^000000	^0000FFنمونه بونوس‌ها^000000
+Weapon: strength, attack, damage by race, attack speed.	سلاح: قدرت، حمله، دمیج در برابر نژادها، سرعت حمله.
+Shield and armor: health, protection from an element or a race.	سپر و زره: جان، محافظت در برابر یک عنصر یا نژاد.
+Shoes: running speed.	کفش: سرعت دویدن.
+^0000FFThe master's apprentice^000000	^0000FFشاگرد استادکار^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Apprentice Craftsman در Prontera با 400,000 zeny به زره استت تصادفی از +1 تا +3 می‌دهد.
+^0000FFWhat cannot be enchanted^000000	^0000FFچه چیزی افسون نمی‌شود^000000
+Forged and named items.	آیتم‌های ساخته‌شده و نام‌دار.
+Rented items.	آیتم‌های کرایه‌ای.
+Items that only MVPs drop.	آیتم‌هایی که فقط از MVP می‌افتند.
+^0000FFRenting^000000	^0000FFکرایه آیتم^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	پول آیتم خوب نداری؟ کرایه کن! و چیزی را که لازم نداری کرایه بده و پول دربیاور.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker کنار Kafra در Prontera، Geffen، Payon، Morroc، Aldebaran، Einbroch، Lighthalzen و Juno ایستاده. فهرست آیتم‌ها همه جا یکی است.
+Rent an item	کرایه کردن آیتم
+Let out your item	کرایه دادن آیتم خودت
+What you cannot do with a rented item	با آیتم کرایه‌ای چه نمی‌شود کرد
+^0000FFRent an item^000000	^0000FFکرایه کردن آیتم^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	آیتم و تعداد روز را انتخاب کن. ودیعه و روز اول را همان لحظه می‌دهی.
+After that each day is paid by itself, even when you are not in the game.	بعد هر روز خودش پرداخت می‌شود، حتی وقتی در بازی نیستی.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	zeny یا مهلت تمام شد: آیتم به صاحبش و ودیعه به تو برمی‌گردد.
+You can extend with the @rentextend command. Up to 10 items at a time.	با دستور @rentextend می‌توانی تمدید کنی. حداکثر 10 آیتم هم‌زمان.
+^0000FFLet out your item^000000	^0000FFکرایه دادن آیتم خودت^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	قیمت یک روز، ودیعه (از 5,000 zeny) و مهلت 1 تا 90 روز را تعیین کن.
+Refine and cards are kept. You can put up up to 50 items.	refine و کارت‌ها می‌مانند. تا 50 آیتم می‌توانی بگذاری.
+Take your income from the Broker, he keeps 2%.	درآمدت را از Broker بگیر، او 2% برمی‌دارد.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFبا آیتم کرایه‌ای چه نمی‌شود کرد^000000
+Put it into the storage or the cart, sell, trade or drop it.	گذاشتن در انبار یا گاری، فروختن، معاوضه یا انداختن.
+Put a card into it.	گذاشتن کارت.
+Wear it in a castle during the War of Emperium.	پوشیدن در قلعه‌ها هنگام War of Emperium.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	شکست: 5,000 zeny برای تعمیر از ودیعه کم می‌شود.
+^0000FFWeb bank and web market^000000	^0000FFبانک و بازار وب^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	بانک وب همیشه در سایت ما uaro.kiev.ua باز است. zeny را آنجا نگه دار و بین کاراکترهایت بفرست. انبار وب هم همان‌جاست.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	بازار وب همیشه در سایت ما uaro.kiev.ua باز است. آنجا بدون محدودیت‌های بازی بخر و بفروش.
+^0000FFStorages by command^000000	^0000FFانبار با دستور^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	@storage بنویس تا انبارت هر جا باز شود، حتی ته یک غار. هر بار 40 zeny، مثل Kafra.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	راحت است که دستور را روی دکمه بگذاری: Alt+M را بزن، در هر خطی @storage بنویس و انبار را با Alt و عدد باز کن.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage به همین شکل انبار گیلد را هر جا باز می‌کند. هر بار 80 zeny.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	باید در گیلد باشی و اجازه استفاده از انبارش را داشته باشی. این دستور را هم می‌توانی روی Alt+M بگذاری.
+I will tell you everything about our world, so that you never get lost!	همه چیز را درباره دنیایمان به تو می‌گویم و هیچ‌وقت گم نمی‌شوی!
+Main facts about the server	نکات اصلی سرور
+Where do I start?	از کجا شروع کنم؟
+Traveler's guide	راهنمای سفر
+Adventurer's guide	راهنمای ماجراجوها
+Special quests	کوئست‌های ویژه
+Quests with rewards	کوئست‌های جایزه‌دار
+Our features	ویژگی‌های ما

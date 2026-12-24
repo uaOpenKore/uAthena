@@ -124711,3 +124711,1476 @@ Please, enter a player name (usage: #feelreset <charname>).	Hãy nhập tên ng�
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	Tên: %s | Cấp cơ bản: %d | Nghề: %s (Cấp: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ Danh sách vật phẩm của '%s' ------
 ------ Storage items list of '%s' ------	------ Danh sách vật phẩm trong kho đồ của '%s' ------
+[Guide of UaRO]	[Hướng dẫn viên UaRO]
+^0000FFMain facts about the server^000000	^0000FFĐiều chính về máy chủ^000000
+What is forbidden?	Điều gì bị cấm?
+What is allowed?	Điều gì được phép?
+Play time limit	Giới hạn thời gian chơi
+Chat help	Trợ giúp trong chat
+Go back	Quay lại
+^0000FFWhat is forbidden?^000000	^0000FFĐiều gì bị cấm?^000000
+Remember what can get you muted, kicked or even banned.	Hãy nhớ những điều có thể khiến bạn bị mute, kick hoặc thậm chí bị ban.
+Insults	Xúc phạm
+Segregation and trolling	Cô lập và trêu chọc
+Duping and bugs	Nhân bản đồ và lỗi game
+^0000FFInsults^000000	^0000FFXúc phạm^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	Nghiêm cấm xúc phạm người chơi khác! Lời lẽ tục tĩu cũng không được hoan nghênh: trong chat, trong danh hiệu hay tên, hoặc trong bất kỳ văn bản nào bạn viết.
+^0000FFSegregation and trolling^000000	^0000FFCô lập và trêu chọc^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	Cô lập, phân biệt đối xử và trêu chọc ác ý bị cấm dưới mọi hình thức, chủ đề và hoàn cảnh.
+^0000FFDuping and bugs^000000	^0000FFNhân bản đồ và lỗi game^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	Cấm nhân bản đồ và lợi dụng lỗi. Nếu bạn biết về một lỗi trên máy chủ, hãy báo cho ban quản trị bằng một trong ba cách:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Kênh Bugs trên Discord: các admin và GM của chúng tôi là Sergio, VitalyMN và Plague theo dõi kênh này.
+Our forum: uaro.kiev.ua/forum/	Diễn đàn của chúng tôi: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFĐiều gì được phép?^000000
+If you know what is forbidden on the server, everything else is allowed.	Nếu bạn biết điều gì bị cấm trên máy chủ thì mọi thứ còn lại đều được phép.
+Bots	Bot
+^0000FFBots^000000	^0000FFBot^000000
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	Bot được phép trên máy chủ của chúng tôi. Hãy dùng nút Bot ngay trong BornRok hoặc tải uOK210 từ GitHub: liên kết có trên các trang của chúng tôi uaro.kiev.ua và bornrok.com.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	Nhưng chúng tôi có một yêu cầu lớn: hãy đảm bảo bot của bạn cư xử đúng mực trên máy chủ, nếu không chúng sẽ bị phạt.
+^0000FFPlay time limit^000000	^0000FFGiới hạn thời gian chơi^000000
+How it is counted	Cách tính
+Commands of the time limit	Lệnh về giới hạn
+^0000FFHow it is counted^000000	^0000FFCách tính^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	Mỗi nhân vật được chơi 8 giờ mỗi ngày. Bộ đếm bắt đầu lại lúc nửa đêm theo giờ máy chủ.
+Every character has its own counter: when one runs out of time, play another one.	Mỗi nhân vật có bộ đếm riêng: khi một nhân vật hết giờ, hãy chơi nhân vật khác.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	Khi hết giờ, game ngắt kết nối nhân vật. Đừng đăng nhập lại liên tục: sau 10 lần bị ngắt, tài khoản sẽ bị đóng trong 1 giờ.
+A shop in auto-trade mode does not use up the time.	Cửa hàng ở chế độ auto-trade không tốn thời gian.
+^0000FFCommands of the time limit^000000	^0000FFLệnh về giới hạn^000000
+@playtime: how much you played today and how much is left.	@playtime: hôm nay bạn đã chơi bao lâu và còn lại bao nhiêu.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: lấy lại 60 phút bằng zeny. Gõ lệnh không kèm số để xem giá một phút.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: mỗi phút được trả ngay bằng zeny và không tính vào giới hạn. Tự tắt khi bạn hết zeny.
+@autopay off: turn it off.	@autopay off: tắt đi.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot tự bỏ đồ rơi từ quái vật vào túi của bạn. Đây là dịch vụ trả phí: khi bật, nó lấy zeny mỗi phút.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: bật, nhặt tất cả.
+@autoloot off: turn it off.	@autoloot off: tắt đi.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: chỉ nhặt đồ có tỉ lệ rơi 5% trở xuống, tức đồ hiếm.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot không kèm gì: có đang bật không và một phút giá bao nhiêu.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	Khi bạn hết zeny, autoloot sẽ tắt. Hãy để ý trọng lượng túi!
+^0000FFChat help^000000	^0000FFTrợ giúp trong chat^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	Gõ @h3 trong chat để xem mọi lệnh của chúng tôi kèm giải thích bằng ngôn ngữ của bạn. Đây là những lệnh hữu ích nhất:
+Monsters and items	Quái vật và vật phẩm
+My character	Nhân vật của tôi
+Household	Hằng ngày
+^0000FFMonsters and items^000000	^0000FFQuái vật và vật phẩm^000000
+@whereis name: where a monster lives and what it drops.	@whereis tên: quái vật sống ở đâu và rơi ra gì.
+@mobinfo name: everything about a monster.	@mobinfo tên: mọi thứ về một quái vật.
+@iteminfo item: everything about an item.	@iteminfo vật phẩm: mọi thứ về một vật phẩm.
+@whodrops item: who drops it.	@whodrops vật phẩm: rơi ra từ ai.
+@market item: who sells it and for how much.	@market vật phẩm: ai đang bán và giá bao nhiêu.
+^0000FFMy character^000000	^0000FFNhân vật của tôi^000000
+@quests: the quest journal.	@quests: nhật ký nhiệm vụ.
+@status: active effects and skill cooldowns.	@status: hiệu ứng đang có và thời gian hồi kỹ năng.
+@achievements and @title: achievements and titles.	@achievements và @title: thành tựu và danh hiệu.
+@merc: your mercenary.	@merc: lính đánh thuê của bạn.
+@showexp: show the experience you gain.	@showexp: hiện kinh nghiệm bạn nhận được.
+@cooking: cooking.	@cooking: nấu ăn.
+^0000FFHousehold^000000	^0000FFHằng ngày^000000
+@storage and @gstorage: the storages.	@storage và @gstorage: các kho đồ.
+@autotrade: your shop works without you.	@autotrade: cửa hàng của bạn hoạt động khi bạn vắng mặt.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: xem các mục ở trên.
+^0000FFWhere do I start?^000000	^0000FFBắt đầu từ đâu?^000000
+Novice school	Trường tân thủ
+The Eden Group	Nhóm Eden
+Choosing a profession	Chọn nghề
+^0000FFNovice school^000000	^0000FFTrường tân thủ^000000
+The way there	Đường đến đó
+What to do, step by step	Làm gì, từng bước một
+What you will get	Bạn nhận được gì
+^0000FFThe way there^000000	^0000FFĐường đến đó^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	Nhân vật mới xuất hiện ở nơi khởi đầu. Bạn không cần đi đâu cả: Shion đứng ngay bên cạnh (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Nói chuyện với Shion rồi qua cầu bên phải, đến lâu đài.
+Talk to the guard at the castle (144,116), and he will let you into the school.	Nói chuyện với lính gác bên lâu đài (144,116), người đó sẽ cho bạn vào trường.
+^0000FFWhat to do, step by step^000000	^0000FFLàm gì, từng bước một^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): ghi danh, 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): các cửa sổ của game.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): kỹ năng First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): vật phẩm và trang bị.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): kho đồ và dịch chuyển.
+Then the training fields (new_zone03): your first monsters.	Tiếp theo là bãi tập (new_zone03): những quái vật đầu tiên của bạn.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): trò chuyện về các nghề.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): bài trắc nghiệm tính cách hoặc lựa chọn của riêng bạn. Người này đưa bạn thẳng đến hội của nghề tương lai.
+^0000FFWhat you will get^000000	^0000FFBạn nhận được gì^000000
+Novice potions, wings, magnifiers and some zeny.	Bình thuốc tân thủ, cánh, kính lúp và một ít zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	Đồ tân thủ: áo, mũ trùm, dép, khiên.
+A weapon for the profession you choose.	Vũ khí cho nghề bạn chọn.
+Free Kafra tickets: storage and teleport.	Vé Kafra miễn phí: kho đồ và dịch chuyển.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit và kinh nghiệm từ các bài học.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	Không muốn học? Final Instructor sẽ cho bạn đi mà không cần kiểm tra, nhưng quà sẽ ít hơn.
+^0000FFThe Eden Group^000000	^0000FFNhóm Eden^000000
+What is there	Ở đó có gì
+Courses, levels 12-59	Khóa học, cấp 12-59
+Courses, levels 60-99	Khóa học, cấp 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Tìm Eden Teleport Officer. Hầu như thành phố nào cũng có: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	Tại trụ sở, đến gặp Secretary Lime Evenor (27,35) và chọn Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Bạn sẽ nhận Eden Group Mark. Luôn mang theo nó: không có nó thì chẳng ai nói chuyện với bạn. Bạn cần còn trống 2000 trọng lượng.
+^0000FFWhat is there^000000	^0000FFỞ đó có gì^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): những bài học đầu tiên, kinh nghiệm và Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	Bảng nhiệm vụ săn: cấp 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 và 91-99. Bạn có thể nhận nhiều nhiệm vụ cùng lúc.
+Primo d'Buffer (26,15): buffs.	Primo d'Buffer (26,15): buff.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): lính đánh thuê.
+Aperture (14,32): portals.	Aperture (14,32): cổng dịch chuyển.
+^0000FFCourses, levels 12-59^000000	^0000FFKhóa học, cấp 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) giao nhiệm vụ theo cấp của bạn:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: sa mạc gần Morroc. 20-25: cống ngầm Prontera. Phần thưởng: mũ, áo choàng, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: hang Payon. 33-39: Ant Hell. Phần thưởng: Boots II, Uniform II và vũ khí I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: làng orc. 50-59: hang orc, trên 59: thành phố dưới nước. Phần thưởng: Boots III, Uniform III và vũ khí II.
+Administrator Michael (112,96) gives the reward.	Administrator Michael (112,96) trao phần thưởng.
+^0000FFCourses, levels 60-99^000000	^0000FFKhóa học, cấp 60-99^000000
+Instructor Ur (23,35) teaches you further:	Instructor Ur (23,35) dạy bạn tiếp:
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Phần thưởng từ Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV và từ cấp 70 vũ khí III. Cùng rất nhiều kinh nghiệm.
+^0000FFChoosing a profession^000000	^0000FFChọn nghề^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	Bạn nhận nghề khi là Novice có Basic Skill 9. Hãy chọn theo sở thích: Reset Girl ở Prontera (150,193) có thể đặt lại kỹ năng và chỉ số.
+Usual professions	Nghề thường
+Special professions	Nghề đặc biệt
+^0000FFUsual professions^000000	^0000FFNghề thường^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	Cận chiến với nhiều máu nhất. Mặc giáp nặng, dễ tha thứ sai lầm và hợp làm nhân vật đầu tiên. Điểm yếu: ít SP và không có đòn đánh xa.
+Where do I get the quest?	Nhận nhiệm vụ ở đâu?
+Which skills?	Kỹ năng nào?
+Which equipment?	Trang bị nào?
+Next profession?	Nghề tiếp theo?
+^0000FFWhere do I get the quest?^000000	^0000FFNhận nhiệm vụ ở đâu?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	Ở đâu: Izlude, hội Swordman, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	Điều kiện: Novice cấp nghề 10 có Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	Cần làm: ghi danh và vượt đường chướng ngại gồm ba sảnh trong 10 phút. Nếu rơi xuống hố, hãy leo lên và bắt đầu lại sảnh đó.
+^0000FFWhich skills?^000000	^0000FFKỹ năng nào?^000000
+Bash: a strong hit, your main damage.	Bash: đòn mạnh, sát thương chính của bạn.
+Magnum Break: a fire hit around you.	Magnum Break: đòn lửa quanh bạn.
+Provoke: makes a monster angry and lowers its defense.	Provoke: chọc giận quái vật và giảm phòng thủ của nó.
+Endure: hits do not stop your steps.	Endure: đòn đánh không làm bạn khựng lại.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: máu hồi nhanh hơn.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery và Two-Handed Sword Mastery: thêm sát thương với kiếm.
+^0000FFWhich equipment?^000000	^0000FFTrang bị nào?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	Kiếm một tay: Blade [3], rồi Scimitar [2] và Ring Pommel Saber [2] từ cấp 14, Haedonggum [1] và Tsurugi [1] từ cấp 27.
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	Hai tay: Katana [3] từ cấp 4, Bastard Sword [2] từ cấp 18, Two-Handed Sword [1] từ cấp 33.
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	Giáp: Padded Armor, Chain Mail, Full Plate từ cấp 40; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: vũ khí I từ cấp 26, II từ 40, III từ 70 (phần thưởng của các khóa học Eden).
+^0000FFNext profession?^000000	^0000FFNghề tiếp theo?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	Phần thú vị nhất bắt đầu từ nghề thứ hai. Bạn cần cấp nghề 40 (có thể luyện đến 50) và không còn điểm kỹ năng dư. Crusader: phòng thủ, khiên và sức mạnh thần thánh. Knight: tốc độ, giáo hoặc kiếm hai tay.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	Tái sinh
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	Lá chắn của nhóm: đỡ đòn cho người khác, hồi máu và đánh bằng sức mạnh thần thánh. Đặc biệt giỏi trước undead và quỷ. Sau tái sinh thành Paladin.
+Rebirth, Paladin	Tái sinh, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	Ở đâu: lâu đài Prontera, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	Vật phẩm: bốn loại chiến lợi phẩm, mỗi loại 10; NPC sẽ nói loại nào (ví dụ Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	Thử thách 1: Man in Anguish trong ngục lâu đài (prt_castle 164,32), đi hết hành lang đầy quái vật.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	Thử thách 2: 10 câu hỏi của Crusader trong nhà thờ (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	Thử thách 3: đấu với undead chỗ Patron Knight (prt_castle 35,151), người này cần 1 Holy Water.
+Reward: 6 White Potion, or 12 at job level 50.	Phần thưởng: 6 White Potion, hoặc 12 nếu cấp nghề 50.
+Guard: the shield blocks hits.	Guard: khiên chặn đòn.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross và Grand Cross: sát thương thần thánh; kỹ năng thứ hai đánh cả vùng và tốn máu của bạn.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang và Smite: đòn đánh bằng khiên.
+Shield Reflect: returns damage.	Shield Reflect: phản lại sát thương.
+Sacrifice: takes the damage for an ally.	Sacrifice: nhận sát thương thay đồng đội.
+Heal, Faith and spear skills.	Heal, Faith và các kỹ năng giáo.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	Giáo một tay: Pike [3]; hai tay: Partizan [1] từ cấp 18, Halberd [1] và Lance từ cấp 33.
+A shield is a must: Shield. Half of your skills need it.	Bắt buộc có khiên: Shield. Một nửa kỹ năng của bạn cần nó.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; Peco Peco để cưỡi.
+^0000FFRebirth, Paladin^000000	^0000FFTái sinh, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	Cách tái sinh chỉ được mô tả ở một chỗ, xem Nghề tiếp theo?, Tái sinh.
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: đòn đánh xa, tốt khi đấu người chơi.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: đòn đánh tốn máu của chính bạn.
+Battle Chant: random blessings for the group.	Battle Chant: phước lành ngẫu nhiên cho nhóm.
+Shield Chain: five throws of the shield.	Shield Chain: năm lần ném khiên.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	Bậc thầy sát thương cận chiến: kiếm hai tay nhanh hoặc giáo khi cưỡi Peco Peco. Giỏi đánh đám đông. Sau tái sinh thành Lord Knight.
+Rebirth, Lord Knight	Tái sinh, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	Ở đâu: Prontera, hội Knight, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Vật phẩm cho Sir Andrew: sáu loại chiến lợi phẩm, mỗi loại 5 (ví dụ Elder Pixie's Moustache, Orcish Voucher, Moth Dust hoặc Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	Sau đó: câu hỏi của các hiệp sĩ, trận đấu với quái vật và bài thử lòng kiên nhẫn.
+At job level 50 you do not need the items.	Nếu cấp nghề 50 thì bạn không cần vật phẩm.
+Reward: 7 Awakening Potion.	Phần thưởng: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: đòn nhanh bằng kiếm hai tay.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: đòn mạnh đẩy lùi mục tiêu và làm bị thương những kẻ bên cạnh.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: kỹ năng giáo: quái vật càng to thì trúng càng nhiều lần.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: đánh cả đám từ trên yên.
+Counter Attack: a critical hit in return.	Counter Attack: đòn phản công chí mạng.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding và Cavalier Mastery: cưỡi thú.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	Kiếm hai tay: Two-Handed Sword [1] từ cấp 33; Sir Gray trong hội bán Claymore (74.000 zeny và 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	Giáo: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFTái sinh, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: sát thương cộng thêm không bị phòng thủ làm giảm.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: cú đâm giáo cực mạnh từ xa.
+Concentration: more damage and accuracy, less defense.	Concentration: thêm sát thương và chính xác, bớt phòng thủ.
+Parrying: blocks with a two-handed sword.	Parrying: đỡ đòn bằng kiếm hai tay.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: gấp ba máu và đánh nhanh, nhưng bạn không thể hồi máu hay dùng kỹ năng.
+^0000FFRebirth^000000	^0000FFTái sinh^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	Tái sinh là một cuộc đời mới nhưng mạnh hơn: nhiều điểm chỉ số hơn ngay từ đầu, thêm 25% máu và SP, kỹ năng mới. Ở đây không có nghề thứ ba.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	Điều kiện: cấp cơ bản 99 và cấp nghề 50 ở nghề thứ hai, không còn điểm kỹ năng dư. Túi và xe đẩy phải trống, chim ưng và thú cưỡi phải được thả: hãy cất hết vào kho. Zeny vẫn ở lại với bạn.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	Bước 1. Juno, thư viện: Metheus Sylphe (yuno_in02 88,164). Quyên góp 1.285.000 zeny.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	Bước 2. Đọc hết Book of Ymir ngay bên cạnh (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	Bước 3. Tìm Heart of Ymir (yuno_in05 49,43), nó sẽ đưa bạn đến Valhalla.
+Further	Tiếp
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	Bước 4. Nói chuyện với Valkyrie (valkyrie 48,86). Bạn thành High Novice cấp 1 và nhận Knife cùng Cotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	Bước 5. Học Basic Skill 9 và trở lại hội của nghề đầu tiên: bạn thành phiên bản High của nghề đó mà không cần thử thách.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	Bước 6. Khi cấp nghề 40, đọc lại Book of Ymir (lần này miễn phí) và nói chuyện với người thầy ở Valhalla: bạn nhận nghề thứ hai đã tái sinh. Vẫn là nhánh nghề trước khi tái sinh, không thể đổi.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	Người chữa lành và trợ giúp: hồi máu, ban phước, mở cổng dịch chuyển. Nhóm nào cũng chào đón. Đi một mình thì lên cấp chậm hơn; undead là kẻ địch dễ nhất.
+Where: the Prontera church, Cleric (prt_church 184,41).	Ở đâu: nhà thờ Prontera, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	Điều kiện: cấp nghề 10 và Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	Cần làm: thăm một trong ba ẩn sĩ (Cleric sẽ nói là ai) rồi quay lại:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: phía đông bắc Prontera (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: gần Morroc (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: cây cầu phía tây bắc Prontera (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: hồi máu, nhưng làm undead bị thương.
+Blessing: strength, intelligence and dexterity.	Blessing: sức mạnh, trí tuệ và khéo léo.
+Increase AGI: faster running and hits.	Increase AGI: chạy và đánh nhanh hơn.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport và Warp Portal: di chuyển; cổng dịch chuyển đưa cả nhóm đi.
+Pneuma: protection from ranged attacks.	Pneuma: chống các đòn đánh xa.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: xóa trạng thái xấu, bảo vệ nhóm, làm undead yếu đi.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	Chùy: Mace [3] từ cấp 2, Smasher [2] và Chain [2] từ cấp 14, Stunner từ cấp 27.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	Để hồi máu: Rod [3], Staff [2] từ cấp 12, Arc Wand [1] từ cấp 24.
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare hoặc Saint's Robe, Biretta, Buckler, Shoes. Tất cả đều bán ở nhà thờ Prontera.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	Phần thú vị nhất bắt đầu từ nghề thứ hai. Bạn cần cấp nghề 40 (có thể luyện đến 50) và không còn điểm kỹ năng dư. Priest: hồi máu và hỗ trợ. Monk: chiến đấu bằng nắm đấm.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	Hỗ trợ tốt nhất trong nhóm: hồi máu, bảo vệ, hồi sinh. Cũng có thể đánh undead.
+Rebirth, High Priest	Tái sinh, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	Ở đâu: nhà thờ Prontera, High Bishop (prt_church 16,41).
+Conditions: job level 40.	Điều kiện: cấp nghề 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	Thử thách: hành hương đến ba ẩn sĩ, đấu với undead, cám dỗ của quỷ (đừng đồng ý với chúng!) và lời thề trước Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	Nếu cấp nghề 50 thì không cần hành hương.
+Reward: a Bible or a Book.	Phần thưởng: Bible hoặc Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: lá chắn đỡ đòn.
+Magnificat: the group gets SP back faster.	Magnificat: SP của nhóm hồi nhanh hơn.
+Resurrection: brings back to life.	Resurrection: hồi sinh.
+Sanctuary: a healing area.	Sanctuary: vùng hồi máu.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: đòn tiếp theo vào mục tiêu mạnh gấp đôi.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead và Magnus Exorcismus: chống undead và quỷ.
+Staff: Arc Wand [1], then Survivor's Rod.	Gậy: Arc Wand [1], rồi Survivor's Rod.
+Mace: Morning Star [1], Stunner.	Chùy: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	Sách: Bible [2] từ cấp 27.
+^0000FFRebirth, High Priest^000000	^0000FFTái sinh, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: mục tiêu chỉ nhận một nửa sát thương.
+Basilica: a holy area without fighting.	Basilica: vùng thánh không có giao tranh.
+Meditatio: more SP and stronger healing.	Meditatio: nhiều SP hơn và hồi máu mạnh hơn.
+Mana Recharge: skills cost less.	Mana Recharge: kỹ năng tốn ít hơn.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	Chiến đấu tay không: combo nhanh và một trong những đòn đơn mạnh nhất game, Asura Strike.
+Rebirth, Champion	Tái sinh, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	Ở đâu: tu viện phía đông bắc Prontera (lối vào prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	Vật phẩm: ba loại, danh sách ngẫu nhiên (ví dụ 5 Sticky Mucus, 10 Earthworm Peeling và 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	Thử thách: học thuộc lời thầy và vượt một bài kiểm tra: hái nấm hoặc chạy đua.
+Reward: a Waghnak or a Knuckle Duster.	Phần thưởng: Waghnak hoặc Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: quả cầu khí cho các kỹ năng khác.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow và Thrust: một combo.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: mục tiêu phòng thủ càng cao thì đòn càng mạnh.
+Asura Strike: all your SP in one hit.	Asura Strike: toàn bộ SP của bạn trong một đòn.
+Fury: many critical hits.	Fury: nhiều đòn chí mạng.
+Snap: an instant dash.	Snap: lao tới nhanh như chớp.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	Vuốt đấm: Waghnak [3], Studded Knuckles [2] từ cấp 12, Finger [1] và Fist từ cấp 24.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	Bán ở tu viện (prt_monk 135,263), ở Einbroch và Umbala.
+For Asura Strike: a staff and items for SP and INT.	Cho Asura Strike: gậy và đồ tăng SP và INT.
+^0000FFRebirth, Champion^000000	^0000FFTái sinh, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: đòn đẩy lùi mục tiêu.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist và Chain Crush Combo: các mắt xích mới của combo.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: năm quả cầu cùng lúc.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	Bắn từ xa và hạ quái vật trước khi nó đến gần. Lên cấp nhanh, nhưng ít máu và cần mang sẵn tên.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	Ở đâu: Payon, hội Archer, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	Cần làm: gom gỗ từ các Willow và đạt ít nhất 25 điểm trên 40.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 điểm, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	Phần thưởng: Bow và tên (nhiều điểm hơn thì nhiều tên hơn).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: hai mũi tên cùng lúc, sát thương chính của bạn.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: mưa tên vào một vùng, đẩy lùi mục tiêu.
+Owl's Eye: more DEX.	Owl's Eye: thêm DEX.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: xa hơn và chính xác hơn.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: thêm DEX và AGI trong một lúc, phát hiện kẻ ẩn nấp.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	Cung: Composite Bow [3] từ cấp 4, Great Bow [2] và Crossbow [2] từ cấp 18, Gakkung Bow [1] từ cấp 33. Bán ở Payon (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	Chọn tên theo thuộc tính của quái vật: lửa, băng, bạc và loại khác.
+Tights from level 45, Cap, Boots, Muffler.	Tights từ cấp 45, Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] từ cấp 26, II từ 40, III từ 70 (phần thưởng của các khóa học Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	Phần thú vị nhất bắt đầu từ nghề thứ hai. Bạn cần cấp nghề 40 (có thể luyện đến 50) và không còn điểm kỹ năng dư. Hunter: chim ưng và bẫy. Bard (nam) hoặc Dancer (nữ): âm nhạc và trợ giúp nhóm.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	Bắn cung cùng chim ưng và bẫy. Một trong những nghề săn một mình tốt nhất.
+Rebirth, Sniper	Tái sinh, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	Ở đâu: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	Vật phẩm: ba loại, NPC sẽ nói loại nào (ví dụ 3 Bill of Birds, 5 Skel-Bone và 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	Thử thách ở Payon: bắn đúng quái vật giữa các bẫy, nhấn công tắc và ra ở phía bắc (hướng 12 giờ).
+Reward: a Hunter Bow or a Crossbow.	Phần thưởng: Hunter Bow hoặc Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: đòn của chim ưng, đôi khi nó tự tấn công.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery và Steel Crow: chim ưng và sức mạnh của nó. Chim ưng thuê ở hội.
+Ankle Snare: holds a monster in place.	Ankle Snare: giữ quái vật tại chỗ.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap và Freezing Trap: bẫy gây sát thương.
+Beast Bane: more damage to animals and insects.	Beast Bane: thêm sát thương lên thú và côn trùng.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	Cung: Gakkung Bow [1], Hunter Bow từ cấp 33; sau đó là cung thuộc tính từ cấp 55 (Burning, Freezing, Earthen, Gale Bow [1], rơi từ quái vật).
+^0000FFRebirth, Sniper^000000	^0000FFTái sinh, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: phát bắn thẳng, thường chí mạng.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: đòn cực mạnh của chim ưng.
+Falcon Eyes: more of every stat.	Falcon Eyes: tăng mọi chỉ số.
+Wind Walker: the group runs faster.	Wind Walker: nhóm chạy nhanh hơn.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	Âm nhạc: bài hát và điệu múa tăng sức mạnh cho nhóm hoặc quấy rối kẻ địch. Bard chỉ là nam, Dancer chỉ là nữ; cùng nhau họ biểu diễn song ca.
+Rebirth, Clown and Gypsy	Tái sinh, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123). Mang một bông hoa (không phải hoa nào cũng được, NPC sẽ gợi ý), học một bài hát, rồi mang 60 khúc gỗ cùng loại. Chúng sẽ thành nhạc cụ của bạn: Violin, Mandolin hoặc Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, nhà hát, Aile (job_duncer 43,93). 10.000 zeny và vật phẩm (ví dụ 20 Sticky Mucus, 3 Jellopy, 5 Red Potion và Shoes), câu hỏi và buổi học múa với Bijou. Phần thưởng: Whip hoặc Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike và Slinging Arrow: tấn công bằng tên.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Cho Bard: Magic Strings (niệm phép nhanh hơn), Song of Lutie (thêm máu), Impressive Riff (đánh nhanh hơn).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Cho Dancer: Focus Ballet (chính xác), Lady Luck (chí mạng), Gypsy's Kiss (kỹ năng rẻ hơn).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	Cùng nhau: Lullaby, Battle Theme, Classical Pluck và các bài song ca khác.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFTái sinh, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: loạt đòn liên tiếp với một mũi tên.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: lá bài định mệnh ngẫu nhiên.
+Marionette Control: shares stats with an ally.	Marionette Control: chia sẻ chỉ số với đồng đội.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: bạn có thể di chuyển và hành động khi song ca.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	Nghề duy nhất mở cửa hàng và kéo xe đẩy. Mua rẻ hơn, bán đắt hơn. Kiếm tiền cho cả tài khoản.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	Ở đâu: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	Điều kiện: cấp nghề 10, Basic Skill 9 và 1.000 zeny (có thể trả hai lần, mỗi lần 500).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	Cần làm: nhận gói hàng ở kho của hội (alberta_in 28,29), nhớ số của nó, giao cho người nhận ở Prontera, Geffen, Morroc hoặc Byalan rồi mang biên nhận về.
+Mammonite: a very strong hit for zeny.	Mammonite: đòn cực mạnh đổi bằng zeny.
+Vending: your own shop.	Vending: cửa hàng của riêng bạn.
+Pushcart: a cart.	Pushcart: xe đẩy.
+Discount and Overcharge: buy cheaper, sell for more.	Discount và Overcharge: mua rẻ hơn, bán đắt hơn.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: bạn mang được nhiều hơn.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: đánh cả đám bằng xe đẩy.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	Rìu: Battle Axe [3] từ cấp 3, Hammer [2] từ cấp 16, Buster [1] và Two-Handed Axe [1] từ cấp 30. Bán ở Alberta (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	Kiếm cũng hợp: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	Phần thú vị nhất bắt đầu từ nghề thứ hai. Bạn cần cấp nghề 40 (có thể luyện đến 50) và không còn điểm kỹ năng dư. Blacksmith: rèn đồ và chiến đấu mạnh. Alchemist: bình thuốc và homunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	Rèn vũ khí, tăng sức mạnh cho nhóm và bản thân cũng đánh rất mạnh.
+Rebirth, Whitesmith	Tái sinh, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	Ở đâu: Einbroch, hội Blacksmith (ein_in01 18,28). Đường đi: phi thuyền từ Izlude đến Juno, rồi chuyến nội địa.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	Thử thách: câu hỏi của Geschupenschte (ein_in01 201,27) và bốn vật phẩm (ví dụ 2 Star Dust, Skel-Bone, Zargon và Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	Rồi giao vũ khí đã làm xong cho khách ở thành phố khác và mang biên nhận về.
+Reward: Steel, the amount depends on how you passed the test.	Phần thưởng: Steel, số lượng tùy kết quả bài kiểm tra.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: đánh nhanh hơn bằng rìu hoặc chùy.
+Power-Thrust: more damage for the whole group.	Power-Thrust: thêm sát thương cho cả nhóm.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: kích cỡ quái vật không còn quan trọng.
+Maximize Power: always the strongest hit.	Maximize Power: luôn là đòn mạnh nhất.
+Hammer Fall: stuns around you.	Hammer Fall: gây choáng quanh bạn.
+Smith...: forging elemental weapons.	Smith...: rèn vũ khí thuộc tính.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	Rìu: Two-Handed Axe [1], Buster [1]. Chùy: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFTái sinh, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: sát thương xe đẩy khổng lồ đổi bằng zeny.
+Cart Boost: faster running with a cart.	Cart Boost: chạy nhanh hơn khi kéo xe.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: tự tinh luyện vũ khí.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: còn nhiều sát thương hơn nữa.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	Pha chế thuốc, ném axit và nuôi homunculus chiến đấu bên cạnh.
+Rebirth, Creator	Tái sinh, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	Ở đâu: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	Phí 50.000 zeny và một loại vật phẩm: 7 Berserk Potion, hoặc 100 Mini Furnace, hoặc 7.500 Fire Arrow. Old Magicbook và Hammer of Blacksmith cũng được chấp nhận thay thế.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	Thử thách: tính toán, pha chế thuốc và câu đố trong phòng thí nghiệm.
+Reward: a recipe book.	Phần thưởng: sách công thức.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion và Potion Research: pha chế thuốc.
+Acid Terror and Bomb: throwing bottles.	Acid Terror và Bomb: ném chai.
+Aid Potion: heals by throwing a potion.	Aid Potion: hồi máu bằng cách ném bình thuốc.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: homunculus. Trước tiên hãy làm nhiệm vụ homunculus và học Basis of Life.
+Summon Flora: helper plants.	Summon Flora: cây trợ giúp.
+Protection of equipment from breaking: four skills.	Bảo vệ trang bị khỏi hư hỏng: bốn kỹ năng.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	Kiếm: Scimitar [2], Haedonggum [1], Tsurugi [1]. Rìu: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail hoặc Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FFTái sinh, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: đòn ném chai mạnh nhất, phá hỏng trang bị.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: hồi máu một vùng bằng bình thuốc.
+Full Protection: protects all the equipment at once.	Full Protection: bảo vệ mọi trang bị cùng lúc.
+Cultivation: grows mushrooms and herbs.	Cultivation: trồng nấm và thảo dược.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	Nhanh và khó bị đánh trúng. Đánh hai lần, trộm đồ của quái vật, ẩn nấp. Sống nhờ AGI: càng nhiều thì càng ít bị trúng.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	Ở đâu: kim tự tháp ở Morroc, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	Cần làm: hái nấm đủ 25 điểm: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	Lối vào trại nấm: Guide sẽ chỉ, 141,125 gần kim tự tháp. Rồi đưa nấm cho Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: đôi khi đâm hai nhát dao cùng lúc.
+Improve Dodge: you dodge more.	Improve Dodge: bạn né tốt hơn.
+Steal: steals an item from a monster.	Steal: trộm một món đồ của quái vật.
+Hiding: hide.	Hiding: ẩn nấp.
+Envenom: a poison hit.	Envenom: đòn đánh có độc.
+Detoxify: removes poison.	Detoxify: giải độc.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	Dao găm: Main Gauche [3] từ cấp 1, Stiletto [2] từ cấp 12, Gladius [2] và Damascus [1] từ cấp 24.
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes hoặc Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	Phần thú vị nhất bắt đầu từ nghề thứ hai. Bạn cần cấp nghề 40 (có thể luyện đến 50) và không còn điểm kỹ năng dư. Assassin: katar, chất độc và chí mạng. Rogue: trộm cắp, cung và lột đồ kẻ địch.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	Sát thương cận chiến nhanh nhất: katar, hai dao găm, chất độc và tàng hình.
+Rebirth, Assassin Cross	Tái sinh, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	Ở đâu: hội Assassin trong sa mạc gần Morroc (lối vào moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	Thử thách: câu hỏi, săn những quái vật được chỉ định và vượt bẫy đến gặp hội trưởng.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	Phần thưởng: vũ khí (katar hoặc dao găm) và Necklace of Oblivion, bạn nhận được ở cuối.
+Katar Mastery: more damage with a katar.	Katar Mastery: thêm sát thương với katar.
+Sonic Blow: eight hits at once.	Sonic Blow: tám đòn cùng lúc.
+Righthand and Lefthand Mastery: two weapons.	Righthand và Lefthand Mastery: hai vũ khí.
+Cloaking: walking invisible along the walls.	Cloaking: đi tàng hình dọc theo tường.
+Grimtooth: a ranged hit from hiding.	Grimtooth: đòn đánh xa từ chỗ ẩn nấp.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison và Venom Splasher: chất độc.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	Katar: Jur [2] từ cấp 18, Katar [1] và Jamadhar từ cấp 33. Bán ở Morroc (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	Hai dao găm: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFTái sinh, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: đòn đánh xa kết hợp sức mạnh và phép thuật.
+Meteor Assault: hits everyone around.	Meteor Assault: đánh trúng tất cả xung quanh.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: chất độc chết người trên vũ khí.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: katar còn mạnh hơn.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	Đầy mưu mẹo: trộm cắp, sao chép kỹ năng người khác, lột đồ kẻ địch và bắn cung.
+Rebirth, Stalker	Tái sinh, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	Ở đâu: hội Rogue gần hải đăng Pharos (lối vào cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	Phí 10.000 zeny và bốn loại vật phẩm, mỗi loại 10 (ví dụ Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	Thử thách: câu hỏi và chuyến đi qua cánh đồng quái vật đến gặp một thành viên của hội.
+At job level 50 the reward is better: Gladius [3].	Nếu cấp nghề 50 thì phần thưởng tốt hơn: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: cú đâm mạnh từ sau lưng.
+Gank: steals with every hit.	Gank: trộm đồ mỗi lần đánh trúng.
+Mug: steals zeny.	Mug: trộm zeny.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: bốn kỹ năng lột vũ khí, khiên, giáp và mũ.
+Intimidate: copies a skill of the enemy.	Intimidate: sao chép một kỹ năng của kẻ địch.
+Stalk: walk hidden.	Stalk: di chuyển khi ẩn nấp.
+Haggle: discounts in shops.	Haggle: giảm giá trong cửa hàng.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	Dao găm: Gladius [2], Damascus [1]. Kiếm: Haedonggum [1]. Cung: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes hoặc Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFTái sinh, Stalker^000000
+Divest All: takes everything off at once.	Divest All: lột tất cả cùng lúc.
+Preserve: keeps the copied skill.	Preserve: giữ lại kỹ năng đã sao chép.
+Counter Instinct: returns magic and hits.	Counter Instinct: phản lại phép thuật và đòn đánh.
+Stealth: you stay unseen at the cost of SP.	Stealth: bạn không bị nhìn thấy nhưng tốn SP.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	Sát thương phép khổng lồ từ xa. Ít máu, nên hãy giữ khoảng cách và chọn thuộc tính mà quái vật yếu.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	Ở đâu: Geffen, hội Mage, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	Cần làm: pha dung dịch được yêu cầu trong Mixing Machine (geffen_in 164,112). Công thức nằm trên Bookshelf ngay bên cạnh (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Bạn cần Jellopy, Fluff, Milk và dung môi từ Payon (Dollshoi, pay_arche 122,100) hoặc Morroc (Ponka-Hontas, moc_ruins 91,150); giá 50 zeny.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt và Lightning Bolt: một mục tiêu, ba thuộc tính.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: tường lửa chặn quái vật.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: đòn ma nhanh, tốt trước undead.
+Frost Diver: freezes.	Frost Diver: đóng băng.
+Stone Curse: turns to stone.	Stone Curse: hóa đá.
+Safety Wall: protection from close attacks.	Safety Wall: chống các đòn cận chiến.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP hồi nhanh hơn.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	Gậy: Rod [3], Wand [2] và Staff [2] từ cấp 12, Arc Wand [1] từ cấp 24. Bán ở Geffen (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I từ cấp 26 (MATK +125, INT +2), II từ 40, III từ 70 (phần thưởng của các khóa học Eden).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	Phần thú vị nhất bắt đầu từ nghề thứ hai. Bạn cần cấp nghề 40 (có thể luyện đến 50) và không còn điểm kỹ năng dư. Wizard: phép diện rộng mạnh nhất. Sage: thuộc tính cho vũ khí và chống pháp sư.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	Phủ phép thuật kín màn hình. Không thể thiếu ở nơi đông quái vật.
+Rebirth, High Wizard	Tái sinh, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	Ở đâu: tháp Geffen, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	Vật phẩm: mỗi loại 10 Red, Blue và Yellow Gemstone, hoặc mỗi loại 5 Red Blood, Crystal Blue, Green Live và Wind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	Sau đó: câu hỏi về phép thuật và trận đấu trường với quái vật nhiều thuộc tính.
+Reward: 6 Blue Potion.	Phần thưởng: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: bão tuyết, đóng băng.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: sét đánh một vùng.
+Meteor Storm: meteors, stun.	Meteor Storm: thiên thạch, gây choáng.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: đòn mạnh vào một mục tiêu.
+Quagmire: a swamp, slows down.	Quagmire: đầm lầy, làm chậm.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall và Fire Pillar: phòng thủ và bẫy.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: đất, đánh trúng cả kẻ ẩn nấp.
+^0000FFRebirth, High Wizard^000000	^0000FFTái sinh, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: phép tiếp theo mạnh hơn.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: đòn ma kèm lời nguyền.
+Gravitation: a gravity field.	Gravitation: trường trọng lực.
+Soul Drain: gives SP back for kills.	Soul Drain: hồi SP khi hạ kẻ địch.
+Ganbantein: removes the traps and areas of others.	Ganbantein: xóa bẫy và vùng phép của người khác.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	Phép thuật của học giả: vừa đi vừa niệm, cho vũ khí thuộc tính và phá phép của người khác.
+Rebirth, Scholar	Tái sinh, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	Ở đâu: Juno, học viện (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	Phí 70.000 zeny. Miễn phí nếu cấp nghề 50; Old Magicbook và Necklace of Wisdom giúp giảm giá.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	Thử thách: bài thi viết, trận đấu và bài luận cho một giáo sư: mỗi loại 1 Feather of Birds, Animal Skin, Trunk, Squid Ink và Empty Bottle.
+Reward: a Book.	Phần thưởng: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: tự niệm bolt khi bạn đánh.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: thuộc tính cho vũ khí đồng đội.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: vùng thuộc tính.
+Free Cast: you can walk while casting.	Free Cast: bạn có thể đi khi niệm phép.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel và Spell Break: xóa buff, ngắt phép.
+Dragonology: stronger against dragons.	Dragonology: mạnh hơn trước rồng.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	Sách: Book [3], Bible [2] từ cấp 27. Gậy: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFTái sinh, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: bolt hai lần.
+Fiber Lock: wraps the target in a web.	Fiber Lock: trói mục tiêu bằng mạng nhện.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: đổi SP với đồng đội.
+Mind Breaker: lowers magic defense.	Mind Breaker: giảm phòng thủ phép.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: màn sương quấy rối xạ thủ.
+^0000FFSpecial professions^000000	^0000FFNghề đặc biệt^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	Gọi các linh hồn hộ mệnh: mỗi linh hồn tăng sức mạnh cho một nghề của đồng đội. Chiến đấu bằng phép Esma. Khởi đầu là Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	Trước hết hãy thành Taekwon Kid: Payon, Phoenix (payon 157,141). Bạn cần cấp nghề 9 và không còn điểm kỹ năng dư; lên thêm một cấp cơ bản rồi quay lại gặp người đó.
+Then job level 40 and no free skill points.	Sau đó cấp nghề 40 và không còn điểm kỹ năng dư.
+Where: Morroc, Kid (morocc_in 174,30).	Ở đâu: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	Vật phẩm: mỗi loại 1 3carat Diamond, Witherless Rose và Immortal Heart.
+Then talk to the Lost Soul and to Kid once more.	Rồi nói chuyện với Lost Soul và một lần nữa với Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: một linh hồn cho mỗi nghề, mở ra khả năng mới cho nghề đó.
+Kaizel: brings back to life after death.	Kaizel: hồi sinh sau khi chết.
+Kahai: heals with every hit for SP.	Kahai: hồi máu theo mỗi đòn đánh, tốn SP.
+Kaite: reflects magic.	Kaite: phản lại phép thuật.
+Estin, Estern and Esma: spirit magic.	Estin, Estern và Esma: phép linh hồn.
+Eska and Esk: make monsters stronger or weaker.	Eska và Esk: làm quái vật mạnh lên hoặc yếu đi.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	Gậy: Staff [2] từ cấp 12, Arc Wand [1] từ cấp 24.
+While you are a Taekwon, fight without a weapon.	Khi còn là Taekwon, hãy chiến đấu không vũ khí.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	Nghề này không có nghề tiếp theo và không có tái sinh. Hãy luyện đến cấp cơ bản 99 và gom trang bị.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	Ném shuriken, kunai và zeny, ẩn trong bóng tối và dùng phép ba thuộc tính. Có thể theo hướng sức mạnh, nhanh nhẹn hoặc phép thuật.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	Ở đâu: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	Điều kiện: Novice cấp nghề 10 không còn điểm kỹ năng dư.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	Vật phẩm: 5 Cyfar và 1 Phracon cho Suspicious Guy ở Einbroch (einbroch 184,194). Mang câu trả lời của người đó về cho Cougar Gai.
+Reward: Ashura.	Phần thưởng: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken và Throw Kunai: các đòn đánh xa.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: shuriken lớn đánh một vùng.
+Throw Zeny: damage for zeny.	Throw Zeny: sát thương đổi bằng zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: lửa, băng và gió vào một mục tiêu.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump và Cast-off Ciceda Shell: nhảy trong bóng tối và né đòn.
+Final Strike: a hit that costs almost all your health.	Final Strike: đòn đánh tốn gần hết máu của bạn.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	Dao găm ninja: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara làm chúng từ nguyên liệu (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	Shuriken lớn: Fuuma Shuriken Daisharin [3] từ cấp 42.
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard từ cấp 20, Thief Clothes, Shoes, Muffler. Mang sẵn shuriken và kunai.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	Võ Taekwon với sự trợ giúp của mặt trời, mặt trăng và các vì sao. Đánh mạnh hơn nhiều trên bản đồ đã chọn và vào quái vật đã chọn.
+Where: Payon, MooHyun (payon 215,102).	Ở đâu: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Vật phẩm cho người đàn ông ở Comodo (comodo 172,231): mỗi loại 1 Flame Heart, Mystic Frozen, Rough Wind và Great Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	Sau đó là ba đấu sĩ: mặt trời, mặt trăng và các vì sao. Người cuối cần 1 Star Crumb và 1 Star Dust.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: ghi nhớ ba bản đồ.
+Hatred: remembers three enemies.	Hatred: ghi nhớ ba kẻ địch.
+Warmth: waves of heat around you, hit and push away.	Warmth: sóng nhiệt quanh bạn, gây sát thương và đẩy lùi.
+Wrath: more damage to the remembered enemies.	Wrath: thêm sát thương lên kẻ địch đã ghi nhớ.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: đánh rất nhanh.
+Blessing: more experience on your maps.	Blessing: thêm kinh nghiệm trên bản đồ của bạn.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	Sách: Book [3] từ cấp 14, Bible [2], Tablet [1] từ cấp 27.
+You can go without a weapon too: the kicks still work.	Không vũ khí cũng được: các cú đá vẫn hoạt động.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit hoặc Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Một Novice vẫn mãi là Novice nhưng học được kỹ năng của mọi nghề đầu tiên. Yếu lúc đầu, nhưng đa năng nhất.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	Ở đâu: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	Điều kiện: cấp cơ bản 45 và cấp nghề 10, không còn điểm kỹ năng dư.
+Items: 30 Resin and 30 Sticky Mucus.	Vật phẩm: 30 Resin và 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Kafra ở Aldebaran (aldebaran 54,238) cho xe đẩy với giá 1.900 zeny, bạn cần kỹ năng Pushcart.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Gần như mọi kỹ năng của Swordman, Mage, Archer, Acolyte, Merchant và Thief.
+A good start: Bash, Double Attack, Improve Dodge.	Khởi đầu tốt: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	Để tự hỗ trợ: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	Hoặc theo hướng pháp sư: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	Không đủ điểm cho tất cả, hãy chọn một hướng.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Vũ khí chỉ dành cho Novice: Cinquedea [1] và Town Sword [1] từ cấp 30 (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	Từ cấp 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	Trước cấp 45 dùng dao găm Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	Bắn bằng súng lục, súng trường, súng săn, gatling và súng phóng lựu. Gom đồng xu và dùng chúng cho các chiêu mạnh.
+Where: Master Miller (que_ng 152,167).	Ở đâu: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	Điều kiện: Novice cấp nghề 10 đã học các kỹ năng cơ bản.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Mang thư đến Payon, cho The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	Vật phẩm cho người đó: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, rồi 1 Milk.
+Reward: a Six Shooter or a Branch.	Phần thưởng: Six Shooter hoặc Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: đồng xu cho các chiêu.
+Chain Action: two shots at once, revolver.	Chain Action: hai phát cùng lúc, súng lục.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower và Desperado: loạt đạn vào mục tiêu và quanh bạn, súng lục.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking và Piercing Shot: phát súng trường chính xác.
+Full Buster and Spread Attack: shotgun.	Full Buster và Spread Attack: súng săn.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: tốc độ bắn của gatling.
+Ground Drift: mines from the grenade launcher.	Ground Drift: mìn từ súng phóng lựu.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	Súng trường: Branch [3] từ cấp 1, Cyclone [1] từ cấp 24.
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	Súng lục: Six Shooter, Crimson Bolt [1] từ cấp 35.
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	Gatling: Rolling Stone [1] từ cấp 14, Black Rose [1] từ cấp 35.
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Bán ở Alberta (alberta_in 176,81) và Izlude (izlude_in 72,102). Mua cả đạn ở đó.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; súng không cần khiên.
+^0000FFTraveler's guide^000000	^0000FFHướng dẫn du hành^000000
+I will help you get anywhere. Where are we going?	Mình sẽ giúp bạn đến bất cứ đâu. Chúng ta đi đâu?
+Big cities	Thành phố lớn
+Distant lands	Vùng đất xa
+By airship	Bằng phi thuyền
+Islands and special places	Đảo và nơi đặc biệt
+The New World	Thế giới mới
+^0000FFBig cities^000000	^0000FFThành phố lớn^000000
+Near cities, by Kafra	Thành phố gần, qua Kafra
+The other cities, faster	Thành phố khác, nhanh hơn
+On foot	Đi bộ
+^0000FFNear cities, by Kafra^000000	^0000FFThành phố gần, qua Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra là cách nhanh nhất. Cô ấy đứng ở mỗi cổng Prontera. Giá từ Prontera:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: mỗi nơi 1.200 zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1.800 zeny. Rẻ hơn nếu đi tàu từ Izlude: Edgar (izlude 182,195), 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, rồi Aldebaran, tổng cộng 2.400 zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: thêm một lần chuyển ở Aldebaran, tổng cộng 3.600 zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: qua Morroc, tổng cộng 3.000 zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: qua Morroc và Comodo, tổng cộng 4.800 zeny.
+^0000FFThe other cities, faster^000000	^0000FFThành phố khác, nhanh hơn^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: phi thuyền đến Juno, rồi chuyến nội địa.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: tàu hỏa từ Einbroch, 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: phi thuyền quốc tế, rồi đi bộ một bản đồ.
+Veins: on foot from Rachel.	Veins: đi bộ từ Rachel.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus ở Aldebaran (168,168), miễn phí.
+Niflheim: on foot from Umbala.	Niflheim: đi bộ từ Umbala.
+^0000FFOn foot^000000	^0000FFĐi bộ^000000
+^0000FFDistant lands^000000	^0000FFVùng đất xa^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Tàu từ Alberta, mỗi nơi 10.000 zeny, không cần nhiệm vụ:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), chỉ khi cấp cơ bản 99 và cấp nghề 70.
+^0000FFBy airship^000000	^0000FFBằng phi thuyền^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	Mỗi chuyến bay giá 1.200 zeny hoặc 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	Quốc tế: Izlude, Juno, Rachel. Lên tàu ở Izlude (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	Nội địa: Juno, Einbroch, Lighthalzen, Hugel. Chọn chuyến ở sân bay Juno chỗ Airport Staff.
+^0000FFIslands and special places^000000	^0000FFĐảo và nơi đặc biệt^000000
+Byalan: Sailor in Izlude (201,181), 150 zeny.	Byalan: Sailor ở Izlude (201,181), 150 zeny.
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal ở Prontera (114,77) hoặc Odgnalam ở Izlude (182,192) và Alberta (200,151), 1.000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: trước tiên hỏi đường Grandpa Turtle (alberta_in 23,104), rồi Sailor ở Alberta (247,122), 10.000 zeny.
+Odin Temple: Boatman in Hugel (209,109), 800 zeny.	Odin Temple: Boatman ở Hugel (209,109), 800 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper ở Izlude (171,185), chỉ cho các cặp đã cưới, 100.000 zeny.
+^0000FFThe New World^000000	^0000FFThế giới mới^000000
+Teleporting cats of mid_camp	Mèo dịch chuyển ở mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage và El Dicastes nằm sau Khe nứt. Đường ngắn, từ cấp 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer ở Prontera (124,76) sẽ đưa bạn đến trụ sở Eden.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): giúp các thương nhân và trả 50.000 zeny.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) sẽ đưa bạn đi tiếp.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): chọn To the other world!, và bạn đến trại mid_camp.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	Đường dài: nhiệm vụ Ash Vacuum, bắt đầu từ Recruiter for the Brave trong lâu đài Prontera (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFMèo dịch chuyển ở mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide hoặc Manuk: mèo No.4 (mid_camp 207,234), 10.000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: mèo No.3 (spl_fild02 53,242), 55.000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: mèo No.2 (bif_fild02 293,325), 15.000 zeny. Ở cổng, điền giấy tờ chỗ Immigration Officer (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: mèo No.5 (man_fild02 135,49), 20.000 zeny. Bạn cần Ring of the Ancient Wise King và thư mời.
+^0000FFAdventurer's guide^000000	^0000FFHướng dẫn phiêu lưu^000000
+Looking for a fight and a good loot? Ask me!	Tìm trận đánh và chiến lợi phẩm tốt? Hãy hỏi mình!
+Free entry	Vào tự do
+Paid entry	Vào có trả phí
+Entry after a quest	Vào sau nhiệm vụ
+Where to get quests	Nhận nhiệm vụ ở đâu
+^0000FFFree entry^000000	^0000FFVào tự do^000000
+Just come. See your coordinates with the /where command.	Cứ đến đó. Xem tọa độ của bạn bằng lệnh /where.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: cánh đồng Morroc, moc_fild04 219,327 và moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): hòn đảo, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 hoặc mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: tháp Geffen, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, qua làng orc in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, rồi glast_01
+Pyramid: moc_ruins 54,161	Kim tự tháp: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	Nhân sư: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower và Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 và cánh đồng Comodo, Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, rồi hang jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, tầng 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: cửa hầm mở ở bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFVào có trả phí^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5.000 zeny; sau nhiệm vụ của Guide trong tháp là 3.000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10.000 zeny. Bạn cần nhiệm vụ, xem Vào sau nhiệm vụ.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), miễn phí.
+^0000FFEntry after a quest^000000	^0000FFVào sau nhiệm vụ^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): gia nhập đội tình nguyện. Bắt đầu: Recruiter (prt_in 88,105). Lối vào: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: nhiệm vụ Turtle Island. Bắt đầu: Grandpa Turtle (alberta_in 23,104), rồi Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: nhiệm vụ Amatsu và Feudal Lord Permit trong túi. Bắt đầu: Gate Soldier (amatsu 164,174). Lối vào: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): Complete Tablet trong túi. Lối vào: Hidden Cave (gef_fild09 296,59), nhiệm vụ Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: nhiệm vụ Kiel Hyre. Bắt đầu: Pub Master (yuno_in01 35,179). Lối vào: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: đeo Grandpa Beard, Geek Glasses và Laboratory Permit (nhiệm vụ lhz_cube). Lối vào: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: nhiệm vụ đền Rachel. Bắt đầu: Nemma (ra_temple 116,174). Lối vào: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, tầng 2-3: 40 Pestle, cấp 60+ (nhiệm vụ Baba Yaga). Bắt đầu: Csar Alexsay III (mosk_in 131,92). Lối vào: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island và tu viện: nhiệm vụ Nameless Island. Bắt đầu: trên phi thuyền quốc tế (airplane_01). Thuyền: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Trại gần Thor Volcano: nhiệm vụ Thor Volcano. Bắt đầu: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: nhiệm vụ Splendide. Bắt đầu: Splendide Guard (spl_in01 32,306). Dấu vết: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: đeo Ring of the Ancient Wise King, nhiệm vụ El Dicastes. Bắt đầu: Soldier (mid_campin 111,120). Lối vào: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes qua Manuk: Ring of the Ancient Wise King và thư mời. Bắt đầu: Guard Aello (mid_campin 93,114). Lối vào: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: truyền thuyết Dewata (Shining Cendrawasih Feather). Bắt đầu: dew_fild01 57,274. Lối vào: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: nhiệm vụ bệnh viện Malaya. Bắt đầu: Nurse (malaya 55,72). Lối vào: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFNhận nhiệm vụ ở đâu^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	Nhóm Eden: bảng nhiệm vụ theo cấp, xem Bắt đầu từ đâu?, Nhóm Eden.
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	Săn quái: bảng của Eden và các NPC trong thành phố. Tiến độ nằm trong cửa sổ nhiệm vụ, Alt+U.
+Boards with a description stand at the entrance to most dungeons.	Ở lối vào hầu hết các hang có bảng mô tả.
+^0000FFSpecial quests^000000	^0000FFNhiệm vụ đặc biệt^000000
+You will not find these stories on any other server!	Bạn sẽ không tìm thấy những câu chuyện này ở máy chủ nào khác!
+Services	Dịch vụ
+Coins and tasks	Đồng xu và nhiệm vụ
+Hats and weapons	Mũ và vũ khí
+Essences	Tinh chất
+^0000FFServices^000000	^0000FFDịch vụ^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	Sorceress (Prontera 139,173) đổi ngôn ngữ game cho cả tài khoản.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing và Increase AGI cấp 10, Magnificat, Gloria và Assumptio cấp 5.
+Pets fight together with their master and give bonuses.	Thú cưng chiến đấu cùng chủ và cho phần thưởng thêm.
+^0000FFCoins and tasks^000000	^0000FFĐồng xu và nhiệm vụ^000000
+Tasks of the Researcher	Nhiệm vụ của nhà nghiên cứu
+Grandpa Panas	Ông Panas
+The Shady Dealer	Người bán hàng đáng ngờ
+^0000FFTasks of the Researcher^000000	^0000FFNhiệm vụ của nhà nghiên cứu^000000
+Start: Researcher (geffen_in 161,38).	Bắt đầu: Researcher (geffen_in 161,38).
+You need: the materials the Researcher names.	Bạn cần: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	Phần thưởng: 1 Bronze Coin cho mỗi nhiệm vụ, mỗi giờ có nhiệm vụ mới.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	Exchanger (prt_in 232,30) đổi đồng xu: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, và ngược lại.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	Black Market (prt_in 252,20) bán hàng lấy Bronze Coin.
+^0000FFGrandpa Panas^000000	^0000FFÔng Panas^000000
+Start: Grandpa Panas (prt_in 226,47).	Bắt đầu: Grandpa Panas (prt_in 226,47).
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	Bạn cần: 1 Candy, đã xong nhiệm vụ Lost Child và Rachel Sanctuary.
+Reward: access to the Black Market.	Phần thưởng: được vào Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	Nghe ông lão kể và tìm người lính Stepan bên cầu (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Tìm mộ của Ivan (orcsdun01 74,28) rồi quay lại gặp Stepan.
+Treat little Taras to a candy (rachel 191,57).	Cho cậu bé Taras kẹo (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	Nói chuyện với Danylo ở tu viện (ra_temin 170,148).
+Return to Grandpa Panas.	Quay lại gặp ông Panas.
+^0000FFThe Shady Dealer^000000	^0000FFNgười bán hàng đáng ngờ^000000
+Start: Shady Dealer (prt_in 239,102).	Bắt đầu: Shady Dealer (prt_in 239,102).
+You need: 1 Silver Coin.	Bạn cần: 1 Silver Coin.
+Reward: Jewel Box.	Phần thưởng: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFMũ và vũ khí^000000
+The Peco Master	Bậc thầy Peco
+The Bloody Branch	Bloody Branch
+The flying angel wings	Đôi cánh thiên thần bay
+The story of capoeira	Câu chuyện capoeira
+The weeping widow	Góa phụ khóc than
+^0000FFThe Peco Master^000000	^0000FFBậc thầy Peco^000000
+Start: Peco Master (aldebaran 177,102).	Bắt đầu: Peco Master (aldebaran 177,102).
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	Bạn cần: 10.000 Peco Peco Feather, 1 Halo, 1 Gold và một Grand Peco Card để cho xem.
+Reward: Pecopeco Hairband.	Phần thưởng: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	Bạn có thể mang lông vũ từng phần, bậc thầy nhớ đã nhận bao nhiêu.
+He only looks at the Grand Peco Card, the card stays with you.	Người đó chỉ xem Grand Peco Card, thẻ vẫn là của bạn.
+The hairband will bear your name.	Băng đô sẽ mang tên bạn.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+Start: Drunk Boy (aldebaran 112,97).	Bắt đầu: Drunk Boy (aldebaran 112,97).
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	Bạn cần: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol và 100 zeny.
+Reward: Bloody Branch.	Phần thưởng: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFĐôi cánh thiên thần bay^000000
+Start: Old Dreamer (prt_in 156,24).	Bắt đầu: Old Dreamer (prt_in 156,24).
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	Bạn cần: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	Phần thưởng: Flying Angel, tốc độ đánh và chạy +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	Người kể chuyện già ở Aldebaran (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	Nhà sư ở Payon (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	Con trai thợ rèn ở Geffen (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	Hồn ma thợ rèn ở Niflheim (163,101): ông ta sẽ từ chối ba lần, hãy kiên trì.
+Return to the dreamer with the items.	Mang vật phẩm về cho người mơ mộng.
+^0000FFThe story of capoeira^000000	^0000FFCâu chuyện capoeira^000000
+Start: Master Rodrigo (umbala 67,144).	Bắt đầu: Master Rodrigo (umbala 67,144).
+Reward: Kaiser Knuckle.	Phần thưởng: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Nghe ba trưởng lão Umbala: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Học từ ba bậc thầy ở Comodo: di chuyển (190,162), âm nhạc (160,280), đòn đánh (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Quay lại gặp Rodrigo và đánh bại kẻ xâm nhập ở Comodo (79,344).
+Take the reward from Rodrigo.	Nhận phần thưởng từ Rodrigo.
+^0000FFThe weeping widow^000000	^0000FFGóa phụ khóc than^000000
+Start: Weeping Widow (louyang 128,150).	Bắt đầu: Weeping Widow (louyang 128,150).
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	Bạn cần: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	Phần thưởng: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	Người giữ văn khố (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	Nhà sư mù (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	Linh hồn của hồ cho bạn sợi chỉ (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Bậc thầy Ten may chiếc mũ (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFTinh chất^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	Hãy chọn phe trong cuộc chiến vĩnh cửu: Thánh Đoàn, Familiar hoặc Lycan. Tinh chất cho bạn sức mạnh, nhưng bạn chỉ được chọn một lần. Nếu mất thánh tích, tinh chất vẫn ở lại với bạn.
+The common beginning	Phần mở đầu chung
+The Holy Order	Thánh Đoàn
+The Familiars	Familiar
+The Lycans	Lycan
+^0000FFThe common beginning^000000	^0000FFPhần mở đầu chung^000000
+The beginning is the same for all three:	Phần mở đầu giống nhau cho cả ba:
+The library shelves (prt_in 176,66): find an old manuscript.	Kệ sách thư viện (prt_in 176,66): tìm bản thảo cổ.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	Các hiệp sĩ của lâu đài: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): tìm 5 mảnh trên các kệ ở trên rồi quay lại gặp người đó.
+^0000FFThe Holy Order^000000	^0000FFThánh Đoàn^000000
+Start: Holy Order Captain (prt_gld 160,77).	Bắt đầu: Holy Order Captain (prt_gld 160,77).
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	Bạn cần: 1500 Wolf Claw và 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	Phần thưởng: Holy Order Relic: DEX +2, VIT +1, sát thương và kinh nghiệm +2% với thú, vô dạng, quỷ và undead.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	Lính gác (prontera 235,42) cho bạn vào gặp Recruiter Conrad.
+Sign the contract, listen to the story and bring the trophies.	Ký hợp đồng, nghe câu chuyện và mang chiến lợi phẩm đến.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	Tuyên thệ trước năm trưởng lão: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Quay lại gặp Conrad.
+^0000FFThe Familiars^000000	^0000FFFamiliar^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	Bắt đầu: sau 5 phút lại gặp Eugene, rồi Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	Bạn cần: 6 Cursed Water, Sakkat, Coat và một ít zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	Phần thưởng: Familiar Power: STR +2, LUK +1, sát thương và kinh nghiệm +5% với thú và vô dạng.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, theo thứ tự này: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	Quản gia (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	Giúp họ hàng của ông ta: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	Quay lại gặp quản gia, rồi đến gặp Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFLycan^000000
+You need: 500 Meat and 10 Holy Water.	Bạn cần: 500 Meat và 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	Phần thưởng: Lycan Fury: AGI +2, INT +1, sát thương và kinh nghiệm +5% với quỷ và undead.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), rồi Lucian, thủ lĩnh bầy sói (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): chỉ đường qua prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).
+Return to Lucian.	Quay lại gặp Lucian.
+^0000FFQuests with rewards^000000	^0000FFNhiệm vụ có thưởng^000000
+What would you like to get? Choose the kind, then the page, then the item.	Bạn muốn nhận gì? Chọn loại, rồi trang, rồi vật phẩm.
+Hats	Mũ
+Masks and glasses	Mặt nạ và kính
+Mouth	Miệng
+Armor and the rest	Giáp và đồ khác
+^0000FFHats (1/10)^000000	^0000FFMũ (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFMũ (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFMũ (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFMũ (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFMũ (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFMũ (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFMũ (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFMũ (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFMũ (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFMũ (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	Ở đâu: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	Bạn cần: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	Ở đâu: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	Bạn cần: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	Ở đâu: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	Bạn cần: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	Ở đâu: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	Bạn cần: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	Ở đâu: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	Bạn cần: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	Ở đâu: Lữ khách (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	Bạn cần: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	Ở đâu: Cô gái bán đồ cài tóc (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	Bạn cần: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	Ở đâu: Ông (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	Bạn cần: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	Bạn cần: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	Ở đâu: Đại diện Kafra Corp. (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	Bạn cần: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	Ở đâu: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	Bạn cần: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	Bạn cần: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	Ở đâu: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	Bạn cần: Điểm Kafra: 5.000, 7.000 hoặc 10.000.
+This is a lottery, the prize is random: you may get another item.	Đây là xổ số, phần thưởng ngẫu nhiên: bạn có thể nhận vật phẩm khác.
+Where: Vagrant Cain, xmas (240,297).	Ở đâu: Cain lang bạt (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	Bạn cần: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	Bạn cần: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	Bạn cần: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	Bạn cần: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	Bạn cần: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	Ở đâu: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	Bạn cần: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	Bạn cần: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	Bạn cần: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	Ở đâu: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	Bạn cần: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	Ở đâu: Chàng trai (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	Bạn cần: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	Ở đâu: Thương nhân (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	Bạn cần: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	Bạn cần: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	Ở đâu: Quý cô huyền bí (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	Bạn cần: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	Ở đâu: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	Bạn cần: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	Bạn cần: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	Ở đâu: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	Bạn cần: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	Ở đâu: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	Bạn cần: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	Bạn cần: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	Ở đâu: Bóng đen (Black Shadow), mora (114,79).
+You need: Empty Test Tube.	Bạn cần: Empty Test Tube.
+Only at level 99/70.	Chỉ khi cấp 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	Nói chuyện với cá Fishee, lấy mẫu nước từ vũng nước nó nhắc đến (bif_fild02) rồi quay lại.
+Where: Arjen, geffen (129,148).	Ở đâu: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	Bạn cần: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	Ở đâu: Cô gái Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	Bạn cần: Lotus.
+Where: Old dreamer, prt_in (156,24).	Ở đâu: Người mộng mơ già (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	Bạn cần: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	Bạn cần: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	Ở đâu: Lữ khách (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	Bạn cần: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	Ở đâu: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	Bạn cần: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	Ở đâu: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	Bạn cần: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	Bạn cần: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	Bạn cần: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	Ở đâu: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	Bạn cần: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	Ở đâu: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	Bạn cần: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	Ở đâu: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	Bạn cần: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	Ở đâu: Tộc trưởng Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	Bạn cần: 15 Cendrawasih Feather.
+Level 60+.	Cấp 60+.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	Nghe cuộc trò chuyện bên túp lều (dew_fild01 57,274), nói chuyện với nhà thông thái Kashyapa (dew_in01 22,48) và với tộc trưởng.
+Hand over the feathers and go to Kashyapa.	Nộp lông vũ và đến gặp Kashyapa.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	Rồi lần lượt mang Satay đến: chiến binh (dew_fild01 78,288), quản lý bộ tộc (dew_fild01 185,300), lính gác Krakatau (dewata 235,56), quản lý đền (dewata 78,192).
+Return to the chief after each one.	Sau mỗi người, hãy quay lại gặp tộc trưởng.
+Where: Nine Tail, pay_dun03 (48,84).	Ở đâu: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	Bạn cần: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	Bạn cần: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	Ở đâu: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	Bạn cần: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	Bạn cần: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	Bạn cần: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	Bạn cần: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	Ở đâu: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	Bạn cần: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	Ở đâu: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	Bạn cần: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	Ở đâu: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	Bạn cần: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	Ở đâu: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	Bạn cần: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Bắt đầu từ lính gác Eclage (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	Rồi Yube (eclage 191,200): Yube đổi Dustball lấy nến.
+Glaces (283,275): the candles.	Glaces (283,275): nến.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Hỏi tuổi của Shul (265,166), Tato (137,169) và Moreng (266,216).
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	Ông lão (ecl_in01 60,71), lữ khách (ecl_fild01 97,315), người bán túi (ecl_in01 70,88), lại Moreng và Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Nhà của Yube (lối vào eclage 292,265): Yube, người đưa thư (ecl_in01 44,53), Oliver (quả sồi), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	Ở đâu: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	Bạn cần: số lượng tùy ý Orcish Voucher.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	Bạn cần: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	Bạn cần: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	Ở đâu: Bậc thầy Peco (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	Bạn cần: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	Ở đâu: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	Bạn cần: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	Ở đâu: Giáo viên (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	Bạn cần: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	Ở đâu: Bà (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	Bạn cần: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	Bạn cần: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	Bạn cần: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	Ở đâu: Cô gái nhà giàu (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	Bạn cần: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	Ở đâu: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	Bạn cần: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	Ở đâu: Gã kỳ lạ (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	Bạn cần: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	Bạn cần: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	Ở đâu: Lindsay xinh đẹp (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	Bạn cần: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	Bạn cần: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	Bạn cần: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	Bạn cần: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	Ở đâu: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	Bạn cần: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	Bạn cần: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	Bạn cần: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	Bạn cần: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	Ở đâu: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	Bạn cần: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	Ở đâu: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	Bạn cần: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	Ở đâu: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	Bạn cần: mỗi loại một thẻ: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	Trước tiên hãy nghe câu chuyện và đồng ý.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	Nộp tất cả và quay lại nhiều lần: cơ hội 1 trên 10 phải thành công hai lần.
+Where: Mater, einbech (70,222).	Ở đâu: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	Bạn cần: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	Bạn cần: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	Bạn cần: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	Ở đâu: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	Bạn cần: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFMặt nạ và kính (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFMặt nạ và kính (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	Ở đâu: Gã cơ bắp (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	Bạn cần: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	Ở đâu: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	Bạn cần: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	Bạn cần: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	Ở đâu: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	Bạn cần: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	Bạn cần: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	Ở đâu: ? (NPC không tên), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	Bạn cần: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	Bạn cần: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	Ở đâu: Trợ lý Nụ Cười (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	Bạn cần: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	Bạn cần: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	Bạn cần: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	Ở đâu: Thợ rèn (Blacksmith), geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	Bạn cần: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFMiệng^000000
+Where: Boy, lighthalzen (360,313).	Ở đâu: Cậu bé (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	Bạn cần: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	Ở đâu: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	Bạn cần: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	Ở đâu: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	Bạn cần: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	Đây là nhiệm vụ của Familiar, mọi bước nằm ở Nhiệm vụ đặc biệt, Tinh chất.
+Where: Recruiter Conrad, prt_in (116,20).	Ở đâu: Người tuyển mộ Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	Bạn cần: số lượng tùy ý Wolf Claw, số lượng tùy ý Skel-Bone.
+Where: Pack Leader, mjolnir_09 (140,90).	Ở đâu: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	Bạn cần: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	Đây là nhiệm vụ của Lycan, mọi bước nằm ở Nhiệm vụ đặc biệt, Tinh chất.
+Where: Boy, payon_in02 (25,71).	Ở đâu: Cậu bé (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	Bạn cần: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFVũ khí^000000
+Daggers	Dao găm
+Swords	Kiếm
+Spears	Giáo
+Axes	Rìu
+Maces and staves	Chùy và gậy
+Bows	Cung
+Knuckles	Vuốt đấm
+Instruments, whips and books	Nhạc cụ, roi và sách
+Guns	Súng
+Shurikens and the rest	Shuriken và đồ khác
+^0000FFDaggers (1/3)^000000	^0000FFDao găm (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFDao găm (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFDao găm (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	Ở đâu: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	Bạn cần: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	Phần thưởng khi thành Ninja, các bước nằm ở Bắt đầu từ đâu?, Chọn nghề.
+Where: Craftsman Kaibara, que_ng (72,34).	Ở đâu: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	Bạn cần: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	Ở đâu: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Muscovite, Agate, Citrine.
+Level 80+.	Cấp 80+.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	Nói chuyện với NPC, rồi với Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	Quay lại và gõ chính xác: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	Nộp vật phẩm và lại đến gặp Bill Thayer, người đó sẽ nói loại đá nào.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	Thắng oẳn tù tì 2 trên 3 lần (thua thì trừ 30 viên đá).
+You get one of the two: Byeollungum or Combat Knife.	Bạn sẽ nhận một trong hai: Byeollungum hoặc Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	Bạn sẽ nhận một trong hai: Exorciser hoặc Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	Ở đâu: Thành viên bang Rogue (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	Bạn cần: nhiệm vụ nghề Rogue.
+Given together with the profession if your job level is 40-49.	Được trao cùng nghề nếu cấp nghề của bạn là 40-49.
+Given together with the profession if you come at job level 50.	Được trao cùng nghề nếu bạn đến khi cấp nghề 50.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	Bạn cần: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	Ở đâu: Người đàn ông bí ẩn (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	Bạn cần: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	Ở đâu: Chàng trai (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	Bạn cần: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	Bạn cần: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	Bạn cần: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	Ở đâu: con dao trên mặt đất, gon_fild01 (245,257).
+You need: nothing.	Bạn cần: không gì cả.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Nói chuyện với Han Ran Jiao (gonryun 237,226), rồi nhặt con dao ở ô này.
+You can keep the knife or give it back and get potions.	Bạn có thể giữ con dao hoặc trả lại và nhận bình thuốc.
+Where: Digotz, lhz_in02 (201,210).	Ở đâu: Digotz, lhz_in02 (201,210).
+Level 50+.	Cấp 50+.
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Nói chuyện với Digotz và Maku (lighthalzen 337,232), đi qua lại giữa họ cho đến khi họ gửi bạn đến Juno.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	Ở đó có các sinh viên (yuno_in04 107,14 and 96,106) và quyển sách (yuno_in04 168,117) với Friend's Diary.
+Take the diary to Maku and return to Digotz.	Mang nhật ký đến cho Maku rồi quay lại gặp Digotz.
+Where: Hibilaithan, umbala (163,257).	Ở đâu: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Muscovite.
+Level 70+.	Cấp 70+.
+The NPC thinks of a monster.	NPC nghĩ đến một quái vật.
+If you guess it, you get the weapon.	Nếu đoán đúng, bạn nhận vũ khí.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	Nếu không, trừ 10 viên đá, hãy thử lại. Bạn cần nhiệm vụ ngôn ngữ Umbala (tộc trưởng, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	Ở đâu: Gã khả nghi (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	Bạn cần: 9,400 zeny.
+The NPC simply sells it.	NPC đơn giản là bán nó.
+Where: Thief Trainer, moc_ruins (66,164).	Ở đâu: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	Bạn cần: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Bài học cho Thief: nghe người huấn luyện và làm các bài tập.
+Where: Master Weapon Craftsman, que_ng (23,70).	Ở đâu: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	Bạn cần: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	Bạn cần: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFKiếm (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFKiếm (2/2)^000000
+Where: Tabezthan, um_in (156,77).	Ở đâu: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	Ở đâu: Ngài Gray (Sir Gray), prt_in (87,92).
+You need: Steel.	Bạn cần: Steel.
+Where: Hein, niflheim (187,280).	Ở đâu: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	Quay lại và gõ chính xác: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	Bạn sẽ nhận một trong hai: Dragon Slayer hoặc Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	Bạn sẽ nhận một trong hai: Edge hoặc Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	Bạn cần: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	Bạn cần: nhiều vật phẩm ở mỗi bước.
+The long quest of the Doomed Swords.	Nhiệm vụ dài về những Thanh kiếm Tận thế.
+Level 26+, job level 21+.	Cấp 26+, cấp nghề 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	Bước 1, Comodo: nhóm du khách (comodo 206,310), tộc trưởng (cmd_in02 32,140), lại nhóm du khách, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), lại Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	Bước 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, rồi Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	Bước 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, rồi 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	Túp lều (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	Bước 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	Ông lão (payon 248,159): 20 Yellow Potion, rồi Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	Bước 5: chàng trai: đúng 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	Phần thưởng ngẫu nhiên: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	Ở đâu: Thợ rèn (Blacksmith), geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	Bạn cần: Green Potion, Yggdrasil Seed, tối đa 3 Aloe, tối đa 10 Witched Starsand, tối đa 5 Burning Heart, tối đa 5 Ice Cubic, đôi khi Witherless Rose; ở cuối Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Level 51+.	Cấp 51+.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: trưởng làng (gon_in 17,93), bà chủ (152,35), vị khách say rượu (165,16, Green Potion), lại trưởng làng.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	Tìm dấu vết ở gon_dun01, gon_dun02 và gon_dun03, rồi thi thể (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	Quay lại gặp trưởng làng, từ đó đến người lạ (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	Thợ rèn ở Geffen, cô gái (geffen_in 106,106), chàng trai (prontera 275,86), cô gái (yuno 208,164), cánh cửa (yuno_in01 104,94) và bác sĩ (yuno_in01 99,101), người làm Aloevera.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	Mang nó đến cho cô gái ở Geffen rồi quay lại gặp thợ rèn cùng nguyên liệu.
+Where: Bazo, umbala (117,285).	Ở đâu: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Citrine.
+If you do not, minus 10 stones, try again.	Nếu không, trừ 10 viên đá, hãy thử lại.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	Bạn cần: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	Bạn cần: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	Ở đâu: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	Bạn cần: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	Ở đâu: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	Khóa huấn luyện Swordman: Bash 10, rồi Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	Trên đường, bạn chuyển lời nhắn cho hiệp sĩ Dequ'ee (geffen 154,143).
+You get the sword at the end.	Bạn nhận thanh kiếm ở cuối.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	Ở đâu: rương kho báu, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	Bạn cần: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	Nhiệm vụ kho báu Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	Người rách rưới (morocc 143,63), băng Z (morocc 102,298), chiếc rương (moc_fild18 108,116), lại băng Z, người ẩn nấp (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	Đến chiếc rương trong nhóm từ 2 người và gõ OpenSesame.
+If it does not open, type UnlockTreasure.	Nếu không mở, hãy gõ UnlockTreasure.
+^0000FFSpears^000000	^0000FFGiáo^000000
+Where: Kayron, niflheim (240,193).	Ở đâu: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	Quay lại và gõ chính xác: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	Bạn sẽ nhận một trong hai: Longinus's Spear hoặc Brionac.
+Where: Reyghema, niflheim (99,268).	Ở đâu: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	Quay lại và gõ chính xác: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	Bạn sẽ nhận một trong hai: Tjungkuletti hoặc Brocca.
+^0000FFAxes^000000	^0000FFRìu^000000
+Where: Guarnien, alberta_in (70,51).	Ở đâu: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	Khóa huấn luyện Merchant: Enlarge Weight Limit 4 và Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	Bạn sẽ nhận một trong hai: Great Axe hoặc Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	Bạn cần: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Pyroxene.
+Where: Gomer, yuno (179,174).	Ở đâu: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	Bạn cần: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Cho Blacksmith và Whitesmith.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	Mang đủ mọi thứ và chọn mục cuối. Bạn sẽ được trả lại 150 Steel, và nhận Pile Bunker cùng chiếc rìu.
+^0000FFMaces and staves^000000	^0000FFChùy và gậy^000000
+Where: Priest Praupin, prt_church (179,15).	Ở đâu: Tư tế Praupin (Priest Praupin), prt_church (179,15).
+You need: Receipt.	Bạn cần: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	Khóa huấn luyện Acolyte: lấy biên nhận từ Sister Aste (prt_monk 230,106), cô ấy đưa nó khi kết thúc các bài học.
+Give it to Praupin and choose Clubs.	Đưa nó cho Praupin và chọn Clubs.
+You need: 2000 Bloody Coin.	Bạn cần: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	Bạn cần: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	Bạn cần: trước tiên 10 Gold, 50 Steel, 10 Emperium; rồi 30 viên đá: Turquoise.
+Give it to Praupin and choose Maces.	Đưa nó cho Praupin và chọn Maces.
+Where: New Mage Manager, geffen (67,180).	Ở đâu: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	Bạn cần: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	Khóa huấn luyện Mage: nghe các bài học và mang 10 Chrysalis.
+You get the staff after the last lesson.	Bạn nhận cây gậy sau bài học cuối.
+^0000FFBows^000000	^0000FFCung^000000
+Where: Archer Guildsman, payon_in02 (64,71).	Ở đâu: Thành viên bang Archer (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	Bạn cần: số lượng tùy ý Fine-grained Trunk, số lượng tùy ý Solid Trunk, số lượng tùy ý Barren Trunk, số lượng tùy ý Trunk.
+Where: Hunter Guildsman, hu_in01 (386,373).	Ở đâu: Thành viên bang Hunter (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	Bạn cần: nhiệm vụ nghề Hunter.
+Where: Raiden Karus, pay_arche (103,165).	Ở đâu: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	Bạn cần: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	Khóa huấn luyện Archer, cấp nghề 5-39: Owl's Eye 3, rồi Vulture's Eye và Double Strafe.
+The materials drop in the Byalan dungeon.	Nguyên liệu rơi trong hang Byalan.
+You need: Necklace of Wisdom.	Bạn cần: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	Bạn cần: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, rồi mỗi loại đá 30 viên: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	Bạn sẽ nhận một trong hai: Berserk hoặc Rudra Bow.
+^0000FFKnuckles^000000	^0000FFVuốt đấm^000000
+Where: Master Rodrigo, umbala (67,144).	Ở đâu: Sư phụ Rodrigo (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	Đây là Câu chuyện capoeira, mọi bước nằm ở Nhiệm vụ đặc biệt, Mũ và vũ khí.
+Where: Sensei Moohae, monk_in (99,58).	Ở đâu: Sư phụ Moohae (Sensei Moohae), monk_in (99,58).
+You need: the Monk profession quest.	Bạn cần: nhiệm vụ nghề Monk.
+^0000FFInstruments, whips and books^000000	^0000FFNhạc cụ, roi và sách^000000
+Where: High Bishop, prt_church (16,41).	Ở đâu: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	Bạn cần: nhiệm vụ nghề Priest.
+Where: History Professor, yuno_in03 (62,176).	Ở đâu: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	Bạn cần: nhiệm vụ nghề Sage.
+Given during the exam by the history professor.	Giáo sư lịch sử đưa trong kỳ thi.
+Where: Biology Professor, yuno_in03 (32,102).	Ở đâu: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	Giáo sư sinh học đưa trong kỳ thi.
+Where: Physics Professor, yuno_in03 (244,31).	Ở đâu: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	Giáo sư vật lý đưa trong kỳ thi.
+Where: Bijou, job_duncer (95,93).	Ở đâu: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	Bạn cần: nhiệm vụ nghề Dancer.
+Where: Calla, ein_in01 (31,138).	Ở đâu: Calla, ein_in01 (31,138).
+You need: Flower.	Bạn cần: Flower.
+^0000FFGuns (1/2)^000000	^0000FFSúng (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFSúng (2/2)^000000
+Where: Lab Director, que_ng (149,178).	Ở đâu: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	Bạn cần: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	Ở đâu: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	Bạn cần: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	Bạn cần: Butcher trong túi.
+Gunslinger, level 68+.	Gunslinger, cấp 68+.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Cho xem Butcher: NPC sẽ làm hỏng nó và đưa bạn Crimson Bolt thay thế.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Để lấy lại Butcher, mang 30 quả cầu cùng loại đến Lab Director (que_ng 149,178), rồi đến Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal và chính cây Crimson Bolt.
+Where: Vanessa, que_ng (185,180).	Ở đâu: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	Bạn cần: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	Bạn cần: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	Bạn cần: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Gunslinger, level 55+.	Gunslinger, cấp 55+.
+Ask about the Drifter, bring everything and come once more.	Hỏi về Drifter, mang đủ mọi thứ và đến thêm một lần nữa.
+Where: Garrison, que_ng (182,85).	Ở đâu: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	Bạn cần: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	Bạn cần: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	Bạn cần: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	Ở đâu: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	Bạn cần: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFShuriken và đồ khác^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	Bạn cần: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	Ở đâu: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	Bạn cần: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	Bạn cần: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	Bạn cần: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	Bạn cần: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	Ở đâu: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Bạn cần: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Bạn cần: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	Bạn cần: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	Bạn cần: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFGiáp và đồ khác^000000
+Body armor	Áo giáp
+Shields	Khiên
+Garments	Áo choàng
+Footwear	Giày
+Accessories	Phụ kiện
+^0000FFBody armor^000000	^0000FFÁo giáp^000000
+Where: Master Tailor, mora (105,176).	Ở đâu: Thợ may bậc thầy (Master Tailor), mora (105,176).
+You need: Mora Coin.	Bạn cần: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	Ở đâu: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	Bạn cần: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Phần tiếp theo của khóa huấn luyện Mage: việc cho hội Thief (Eirhan trong kim tự tháp Morroc).
+You also get 3,000 zeny.	Bạn cũng nhận 3.000 zeny.
+You need: Special Ninja Suit [1], 10 Dark Piece.	Bạn cần: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	Ở đâu: Người hướng dẫn tân thủ (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	Bạn cần: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	Bạn cần: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	Những bài học đầu tiên ở trụ sở Eden, xem Bắt đầu từ đâu?, Nhóm Eden.
+^0000FFShields^000000	^0000FFKhiên^000000
+Where: Boshuu, que_ng (28,50).	Ở đâu: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	Bạn cần: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	Bạn cần: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	Ở đâu: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	Bạn cần: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	Ở đâu: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	Bạn cần: Improved Arm Guard không có ô thẻ, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Cho Ninja. Cơ hội là 3 trên 5, thất bại thì mất nguyên liệu.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	Anh em của người đó là Basshu (que_ng 28,45) làm khiên không có ô thẻ: Arm Guard, Mirror Shield, 20.000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	Bạn cần: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFÁo choàng^000000
+Where: Fallen Angel, mal_in01 (15,16).	Ở đâu: Thiên thần sa ngã (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	Bạn cần: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	Ở đâu: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	Bạn cần: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	Ở đâu: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	Bạn cần: số lượng tùy ý Eden Merit Badge.
+Where: Dark Luhir, moc_para01 (179,27).	Ở đâu: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	Bạn cần: 930 zeny.
+Where: Strife, prontera (216,70).	Ở đâu: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	Nói chuyện với NPC này khi bạn còn là Novice và nói rằng bạn muốn mạnh hơn.
+Take a profession and return.	Nhận nghề rồi quay lại.
+The first lesson of the Swordman training: learn Bash 10 and return.	Bài đầu tiên của khóa huấn luyện Swordman: học Bash 10 rồi quay lại.
+^0000FFFootwear^000000	^0000FFGiày^000000
+Where: The Blacksmith, moscovia (178,127).	Ở đâu: Thợ rèn (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	Bạn cần: 25 Steel.
+Where: Chief, gon_in (17,93).	Ở đâu: Trưởng làng (Chief), gon_in (17,93).
+You need: Haedonggum [1].	Bạn cần: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	Ở đâu: Quản gia của Hugin (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	Bạn cần: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFPhụ kiện (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFPhụ kiện (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFPhụ kiện (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	Ở đâu: Bộ trưởng Ahat (Minister Ahat), dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	Bạn cần: 3 Proof Of Sapha's Honor, mỗi loại 10 Hard Bloodstain, Frozen Piece Of Skin và Cursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), mèo BK (dic_fild01 231,174), khe nứt, lại Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	Gom 3 Proof, đưa cho Adventurer Clerk (dic_in01 42,264) rồi lên gặp bộ trưởng.
+Do the task of his assistant (dic_in01 294,276) and return.	Làm nhiệm vụ của trợ lý bộ trưởng (dic_in01 294,276) rồi quay lại.
+Where: Frede, dic_in01 (165,104).	Ở đâu: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	Bạn cần: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, bạn cần Ring of the Ancient Wise King.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	Giúp Frede trên phố (dicastes01 117,262), rồi thăm bạn bè của cô ấy trong hang: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Lấy bradium từ Bouy (dic_in01 349,129), mang cho bạn bè rồi quay lại.
+Where: Chief Balrog, morocc (159,113).	Ở đâu: Chỉ huy Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	Bạn cần: 30 Live Coal, rồi 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Bắt đầu từ Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	Đưa nguyên liệu cho chỉ huy và cho lính gác xem giấy của người đó (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	Ở moc_fild21 (178,239), đánh bại trung đội tà ác và lấy Piece of Morocc Skin trong khe nứt.
+Return and choose one reward of three. This one: HP +50 and attack speed.	Quay lại và chọn một trong ba phần thưởng. Món này: HP +50 và tốc độ đánh.
+Return and choose one reward of three. This one: CRI +5.	Quay lại và chọn một trong ba phần thưởng. Món này: CRI +5.
+Where: Fisherman, ayothaya (253,99).	Ở đâu: Ngư dân (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	Bạn cần: 1 Monster Food và 50 zeny mỗi lần thử.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Bắt đầu từ Powerful-Looking Woman (ayothaya 233,105), rồi đi câu cá.
+The catch is random.	Câu được gì là ngẫu nhiên.
+When you catch an Engagement Ring, the fishing is over.	Khi bạn câu được Engagement Ring thì việc câu cá kết thúc.
+Where: Hiel, ecl_in04 (109,215).	Ở đâu: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	Bạn cần: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	Ở đâu: nơi ẩn giấu, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	Bạn cần: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	Ở đâu: Tham mưu trưởng (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	Bạn cần: giúp cư dân Eclage.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	Nói chuyện với các lữ khách (ecl_in01 32,52) và lính gác (ecl_in01 82,70), rồi với Chief of Staff và Mayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	Làm một trong các việc: Roy (ecl_fild01 205,86), Leo (eclage 112,40) hoặc lính gác (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	Quay lại gặp thị trưởng, rồi Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	Ở đâu: Giám đốc Cat Gamers (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	Nói chuyện với giám đốc, con mèo lạ (malangdo 127,111) và các tuyển thủ: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	Đồng ý làm bạn tập và quay lại sau một giờ.
+Where: Aged Stranger, mosk_fild01 (86,104).	Ở đâu: Ông lão lạ mặt (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	Bạn cần: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, rồi 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	Nhiệm vụ hòn đảo cá voi.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), chuyến đi trên tàu của ông ấy.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	Trên đảo, nói chuyện với người lạ, ra khơi thêm một lần, mang nguyên liệu đến và ghé lại cho đến khi người đó làm xong.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	Bạn cần: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	Ở đâu: chiếc hộp trong khối lập phương, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	Lục soát căn phòng (lhz_cube): giấy tờ, bức tranh, hộp, thùng, máy phát điện, bàn, giường, cúp, tủ và bình thí nghiệm.
+You will find three shapes.	Bạn sẽ tìm thấy ba hình khối.
+At the box type Oval, Cube and Polygon, each into its own hole.	Ở chiếc hộp, gõ Oval, Cube và Polygon, mỗi hình vào đúng lỗ của nó.
+Where: Adventurer Clerk, dic_in01 (42,264).	Ở đâu: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	Bạn cần: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	Trước tiên hãy làm nhiệm vụ viễn chinh ở trại (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) gửi bạn đến các sứ giả Sapha.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Nói chuyện với Vyhannus, rồi với Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	Đến El Dicastes và đăng ký với viên chức.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	Ở đâu: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	Bạn cần: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	Ở đâu: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	Bạn cần: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	Bạn cần: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	Ở đâu: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	Bạn cần: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	Trước tiên hãy gia nhập đoàn viễn chinh (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	Nhà ngôn ngữ (mid_campin 168,82), pháp sư (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	Đá quý nằm trên cánh đồng: viên đỏ spl_fild02 (27,218), viên xanh man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	Mang chúng đến pháp sư, quay lại gặp nhà ngôn ngữ và thợ máy.
+The mage again: you need an Unidentified Mineral.	Lại pháp sư: bạn cần Unidentified Mineral.
+Give the stone to the mechanic and come in an hour.	Đưa viên đá cho thợ máy và đến lại sau một giờ.
+Return and choose one reward of three. This one: SP +50 and faster casting.	Quay lại và chọn một trong ba phần thưởng. Món này: SP +50 và niệm phép nhanh hơn.
+Where: Bishop, prt_church (100,128).	Ở đâu: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	Bạn cần: chú rể: Tuxedo, 1,300,000 zeny, Diamond Ring; cô dâu: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	Đám cưới: cấp 45+.
+Both sign up, make a group of two and come to the bishop.	Cả hai đăng ký, lập nhóm hai người và đến gặp giám mục.
+^0000FFOur features^000000	^0000FFNét riêng của chúng tôi^000000
+Elemental mark	Dấu ấn thuộc tính
+Onslaught	Dồn dập
+Auto-trade	Buôn bán tự động
+Mercenaries	Lính đánh thuê
+Refining	Tinh luyện
+Enchanting	Phù phép
+Renting	Cho thuê đồ
+Web bank and web market	Ngân hàng web và chợ web
+Storages by command	Kho đồ bằng lệnh
+^0000FFElemental mark^000000	^0000FFDấu ấn thuộc tính^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	Đánh quái vật bằng thuộc tính sai, và đòn tiếp theo vào điểm yếu của nó sẽ mạnh gấp đôi!
+How the mark works	Dấu ấn hoạt động thế nào
+Rules of the mark	Quy tắc của dấu ấn
+^0000FFHow the mark works^000000	^0000FFDấu ấn hoạt động thế nào^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	Đòn trúng bằng thuộc tính yếu với quái vật (dưới 100%) sẽ đặt lên nó dấu !.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	Đòn trúng tiếp theo xóa dấu ấn. Nếu thuộc tính của nó mạnh với quái vật (trên 100%), sát thương tăng gấp đôi: 150% thành 300%, 200% thành 400%.
+Your companion can make the hit too.	Đồng đội của bạn cũng có thể đánh đòn đó.
+Example: hit a water monster with fire, then with wind.	Ví dụ: đánh quái vật nước bằng lửa, rồi bằng gió.
+^0000FFRules of the mark^000000	^0000FFQuy tắc của dấu ấn^000000
+The mark lasts until the next hit.	Dấu ấn giữ đến đòn trúng tiếp theo.
+A miss does not remove it.	Đánh hụt không xóa nó.
+Works with magic too.	Cũng hoạt động với phép thuật.
+Only against monsters, not on players and not in castles.	Chỉ với quái vật, không với người chơi và không trong lâu đài.
+^0000FFOnslaught^000000	^0000FFDồn dập^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	Đánh liên tục một quái vật bằng vũ khí, và mỗi đòn sẽ mạnh hơn đòn trước!
+How the onslaught works	Dồn dập hoạt động thế nào
+When the streak is reset	Khi nào chuỗi bị ngắt
+^0000FFHow the onslaught works^000000	^0000FFDồn dập hoạt động thế nào^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	Mỗi đòn trúng cộng thêm 15% tấn công: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	Giới hạn là 200%, bạn đạt được ở đòn thứ 8 liên tiếp.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	Kỹ năng tấn công bằng vũ khí dùng hết sức mạnh đã tích, và chuỗi bắt đầu lại. Vậy hãy lấy đà bằng đòn thường rồi kết thúc bằng kỹ năng mạnh!
+A miss takes away one step.	Đánh hụt mất một bậc.
+^0000FFWhen the streak is reset^000000	^0000FFKhi nào chuỗi bị ngắt^000000
+You hit another monster.	Bạn đánh quái vật khác.
+You used an attack skill with a weapon.	Bạn dùng kỹ năng tấn công bằng vũ khí.
+You changed the weapon or the arrows.	Bạn đổi vũ khí hoặc tên.
+You died, teleported or left for another map.	Bạn chết, dịch chuyển hoặc sang bản đồ khác.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	Phép thuật không tiêu chuỗi. Chỉ hoạt động với quái vật và cộng dồn với dấu ấn thuộc tính.
+^0000FFAuto-trade^000000	^0000FFBuôn bán tự động^000000
+Your shop trades while you sleep!	Cửa hàng của bạn bán hàng khi bạn ngủ!
+How to turn it on	Cách bật
+What you should know	Nên biết
+^0000FFHow to turn it on^000000	^0000FFCách bật^000000
+You need a Merchant, a cart and the Vending skill.	Bạn cần Merchant, xe đẩy và kỹ năng Vending.
+Open the shop as usual.	Mở cửa hàng như bình thường.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	Gõ @autotrade hoặc @at trong chat. Game sẽ đóng, còn nhân vật vẫn đứng đó bán hàng.
+^0000FFWhat you should know^000000	^0000FFNên biết^000000
+Only this character trades. You can play any other character of the same account at the same time.	Chỉ nhân vật này bán hàng. Bạn có thể chơi bất kỳ nhân vật nào khác trên cùng tài khoản cùng lúc.
+The shop stands until everything is sold or until you log in with this character.	Cửa hàng mở cho đến khi bán hết hoặc khi bạn đăng nhập nhân vật này.
+A server restart does no harm to the shop.	Khởi động lại máy chủ không ảnh hưởng cửa hàng.
+You get the zeny at once.	Bạn nhận zeny ngay lập tức.
+The play time limit is not spent.	Không tốn giới hạn thời gian chơi.
+^0000FFMercenaries^000000	^0000FFLính đánh thuê^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	Thuê một chiến binh trong 30 phút, người đó sẽ chiến đấu bên bạn!
+Where to hire	Thuê ở đâu
+Ranks and prices	Hạng và giá
+Loyalty	Lòng trung thành
+^0000FFWhere to hire^000000	^0000FFThuê ở đâu^000000
+Spearmen: Prontera (41,337).	Lính giáo: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	Cung thủ: làng cung thủ gần Payon (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	Kiếm sĩ: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	Bên cạnh mỗi nơi có người bán thuốc cho lính đánh thuê.
+^0000FFRanks and prices^000000	^0000FFHạng và giá^000000
+Rank 1: from level 15, 7,000 zeny.	Hạng 1: từ cấp 15, 7.000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	Hạng 2: từ 25, 14.000. Hạng 3: từ 35, 21.000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	Hạng 4: từ 45, 28.000. Hạng 5: từ 55, 35.000. Hạng 6: từ 65, 42.000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	Hạng 7: từ 75, 49.000 và trung thành 50. Hạng 8: từ 85, 56.000 và trung thành 100.
+Rank 9: from 90, 63,000 and loyalty 300.	Hạng 9: từ 90, 63.000 và trung thành 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	Hạng 10: từ 95, không tốn zeny, nhưng tốn 400 trung thành (bạn cần 500).
+^0000FFLoyalty^000000	^0000FFLòng trung thành^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	Tăng khi lính đánh thuê hạ quái vật ngang cấp hoặc cao hơn: 66 con cho 1 điểm.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	Quái vật yếu (thấp hơn từ 10 cấp) không được tính, quái mạnh được tính nhiều lần.
+If the mercenary dies: minus 1 point.	Nếu lính đánh thuê chết: trừ 1 điểm.
+Each guild has its own score. See it with the @merc command.	Mỗi hội có sổ riêng. Xem bằng lệnh @merc.
+^0000FFRefining^000000	^0000FFTinh luyện^000000
+Weapons and armor can be refined up to +20.	Vũ khí và giáp có thể tinh luyện đến +20.
+What you need to refine	Cần gì để tinh luyện
+The safe limit	Giới hạn an toàn
+HD protection	Bảo vệ HD
+^0000FFWhat you need to refine^000000	^0000FFCần gì để tinh luyện^000000
+Weapon: Oridecon, from +11 Bradium too.	Vũ khí: Oridecon, từ +11 thêm Bradium.
+Armor: Elunium, from +11 Carnium too.	Giáp: Elunium, từ +11 thêm Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	Phí thợ rèn: vũ khí cấp 1 50 zeny, cấp 2 200, cấp 3 5.000, cấp 4 20.000, giáp 2.000.
+^0000FFThe safe limit^000000	^0000FFGiới hạn an toàn^000000
+Armor and level 4 weapons: up to +4.	Giáp và vũ khí cấp 4: đến +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	Vũ khí cấp 3: đến +5, cấp 2: đến +6, cấp 1: đến +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	Sau đó cơ hội giảm từ 60% xuống 10% (vũ khí cấp 1-3: xuống 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX và LUK tăng cơ hội. Thợ rèn luôn cho xem trước khi bạn thử.
+^0000FFHD protection^000000	^0000FFBảo vệ HD^000000
+A normal refine breaks the item if it fails.	Tinh luyện thường sẽ phá hủy vật phẩm nếu thất bại.
+With HD materials the item does not break, it loses 3 levels.	Với nguyên liệu HD, vật phẩm không vỡ mà tụt 3 bậc.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	Vũ khí: HD Oridecon và HD Bradium. Giáp: HD Elunium và HD Carnium.
+^0000FFEnchanting^000000	^0000FFPhù phép^000000
+An enchantment adds random bonuses to an item. The item never breaks!	Phù phép cho vật phẩm các thuộc tính thưởng ngẫu nhiên. Vật phẩm không bao giờ vỡ!
+How enchanting works	Phù phép hoạt động thế nào
+The Enchanter, prices	Người phù phép, giá
+Examples of bonuses	Ví dụ về thưởng
+The master's apprentice	Học trò của bậc thầy
+What cannot be enchanted	Cái gì không thể phù phép
+^0000FFHow enchanting works^000000	^0000FFPhù phép hoạt động thế nào^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	Vật phẩm có 4 ô. Những ô không dành cho thẻ bài thì bị ẩn: phù phép nằm ở đó. Vật phẩm có 1 ô thẻ nhận 3 thưởng, có 4 ô thẻ thì không có.
+The cells are filled in order, the far ones give a stronger bonus.	Các ô được lấp theo thứ tự, ô càng xa cho thưởng càng mạnh.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	Thưởng là ngẫu nhiên. Nếu không thích, hãy thay với cùng giá, thay luôn thành công.
+^0000FFThe Enchanter, prices^000000	^0000FFNgười phù phép, giá^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	Enchanter đứng cạnh thợ rèn ở Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch và Lighthalzen.
+1st cell: 100,000 zeny, always works.	Ô thứ 1: 100.000 zeny, luôn thành công.
+2nd: 300,000 zeny, chance 70%.	Ô thứ 2: 300.000 zeny, cơ hội 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	Ô thứ 3 và 4: mỗi ô 500.000 zeny, cơ hội 40%.
+If it fails, you lose only the zeny.	Nếu thất bại, bạn chỉ mất zeny.
+^0000FFExamples of bonuses^000000	^0000FFVí dụ về thưởng^000000
+Weapon: strength, attack, damage by race, attack speed.	Vũ khí: sức mạnh, tấn công, sát thương lên một chủng tộc, tốc độ đánh.
+Shield and armor: health, protection from an element or a race.	Khiên và giáp: máu, chống một thuộc tính hoặc chủng tộc.
+Shoes: running speed.	Giày: tốc độ chạy.
+^0000FFThe master's apprentice^000000	^0000FFHọc trò của bậc thầy^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	Apprentice Craftsman ở Prontera cho giáp một chỉ số ngẫu nhiên từ +1 đến +3 với giá 400.000 zeny.
+^0000FFWhat cannot be enchanted^000000	^0000FFCái gì không thể phù phép^000000
+Forged and named items.	Vật phẩm rèn và vật phẩm mang tên.
+Rented items.	Vật phẩm thuê.
+Items that only MVPs drop.	Vật phẩm chỉ rơi từ MVP.
+^0000FFRenting^000000	^0000FFCho thuê đồ^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	Không có tiền mua đồ tốt? Hãy thuê! Và cho thuê đồ bạn không cần để kiếm tiền.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	Rental Broker đứng cạnh Kafra ở Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen và Juno. Danh sách vật phẩm ở đâu cũng giống nhau.
+Rent an item	Thuê vật phẩm
+Let out your item	Cho thuê vật phẩm của bạn
+What you cannot do with a rented item	Không được làm gì với đồ thuê
+^0000FFRent an item^000000	^0000FFThuê vật phẩm^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	Chọn vật phẩm và số ngày. Tiền cọc và ngày đầu tiên trả ngay.
+After that each day is paid by itself, even when you are not in the game.	Sau đó mỗi ngày được tự động trả, kể cả khi bạn không trong game.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	Hết zeny hoặc hết hạn: vật phẩm trở về chủ, tiền cọc trở về bạn.
+You can extend with the @rentextend command. Up to 10 items at a time.	Bạn có thể gia hạn bằng lệnh @rentextend. Tối đa 10 vật phẩm cùng lúc.
+^0000FFLet out your item^000000	^0000FFCho thuê vật phẩm của bạn^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	Đặt giá mỗi ngày, tiền cọc (từ 5.000 zeny) và thời hạn từ 1 đến 90 ngày.
+Refine and cards are kept. You can put up up to 50 items.	Tinh luyện và thẻ bài được giữ nguyên. Bạn có thể đăng tối đa 50 vật phẩm.
+Take your income from the Broker, he keeps 2%.	Nhận thu nhập ở chỗ Broker, người đó giữ lại 2%.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFKhông được làm gì với đồ thuê^000000
+Put it into the storage or the cart, sell, trade or drop it.	Bỏ vào kho hoặc xe đẩy, bán, trao đổi hoặc vứt bỏ.
+Put a card into it.	Gắn thẻ bài vào.
+Wear it in a castle during the War of Emperium.	Mặc nó trong lâu đài khi có War of Emperium.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	Nếu nó hỏng: 5.000 zeny tiền sửa được trừ vào tiền cọc.
+^0000FFWeb bank and web market^000000	^0000FFNgân hàng web và chợ web^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	Ngân hàng web luôn mở trên trang uaro.kiev.ua: hãy giữ zeny ở đó và chuyển giữa các nhân vật của bạn. Kho web cũng ở đó.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	Chợ web luôn mở trên trang uaro.kiev.ua: ở đó bạn có thể buôn bán không bị giới hạn của game.
+^0000FFStorages by command^000000	^0000FFKho đồ bằng lệnh^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	Gõ @storage, và kho đồ của bạn mở ở bất cứ đâu, kể cả sâu trong hang. Mỗi lần tốn 40 zeny, giống như ở chỗ Kafra.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	Nên gán lệnh vào phím cho tiện: nhấn Alt+M, viết @storage vào dòng bất kỳ và mở kho bằng Alt cùng số đó.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage mở kho của hội theo cách tương tự, ở bất cứ đâu. Mỗi lần tốn 80 zeny.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	Bạn phải ở trong hội và có quyền dùng kho của hội. Lệnh này cũng có thể gán vào Alt+M.
+I will tell you everything about our world, so that you never get lost!	Mình sẽ kể cho bạn mọi thứ về thế giới của chúng tôi để bạn không bao giờ lạc đường!
+Main facts about the server	Điều chính về máy chủ
+Where do I start?	Bắt đầu từ đâu?
+Traveler's guide	Hướng dẫn du hành
+Adventurer's guide	Hướng dẫn phiêu lưu
+Special quests	Nhiệm vụ đặc biệt
+Quests with rewards	Nhiệm vụ có thưởng
+Our features	Nét riêng của chúng tôi

@@ -123398,3 +123398,1455 @@ Please, enter a player name (usage: #feelreset <charname>).	Voer een spelersnaam
 Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	Naam: %s | BLvl: %d | Beroep: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d
 ------ Items list of '%s' ------	------ Voorwerpenlijst van '%s' ------
 ------ Storage items list of '%s' ------	------ Lijst van opslagvoorwerpen van '%s' ------
+[Guide of UaRO]	[Gids van UaRO]
+^0000FFMain facts about the server^000000	^0000FFHet belangrijkste over de server^000000
+What is forbidden?	Wat is verboden?
+What is allowed?	Wat is toegestaan?
+Play time limit	Speeltijdlimiet
+Chat help	Chathulp
+Go back	Terug
+^0000FFWhat is forbidden?^000000	^0000FFWat is verboden?^000000
+Remember what can get you muted, kicked or even banned.	Onthoud waarvoor je gedempt, gekickt of zelfs verbannen kunt worden.
+Insults	Beledigingen
+Segregation and trolling	Uitsluiting en trollen
+Duping and bugs	Dupen en bugs
+^0000FFInsults^000000	^0000FFBeledigingen^000000
+Insulting other players is strictly forbidden! Foul language is not welcome either: not in the chat, not in titles or names, not in any other text you type.	Andere spelers beledigen is streng verboden! Schelden is ook niet welkom: niet in de chat, niet in titels of namen, niet in andere tekst die je typt.
+^0000FFSegregation and trolling^000000	^0000FFUitsluiting en trollen^000000
+Segregation, discrimination and trolling are forbidden in any form, topic or context.	Uitsluiting, discriminatie en trollen zijn verboden in elke vorm, over elk onderwerp en in elke context.
+^0000FFDuping and bugs^000000	^0000FFDupen en bugs^000000
+Duping and abusing bugs is forbidden. If you learn about a bug on the server, tell the administration in one of three ways:	Dupen en bugs misbruiken is verboden. Ontdek je een bug op de server, meld het dan bij de administratie op een van drie manieren:
+The Bugs channel on Discord: our admins and GMs Sergio, VitalyMN and Plague watch it.	Het kanaal Bugs op Discord: onze admins en GM's Sergio, VitalyMN en Plague houden het in de gaten.
+Our forum: uaro.kiev.ua/forum/	Ons forum: uaro.kiev.ua/forum/
+^0000FFWhat is allowed?^000000	^0000FFWat is toegestaan?^000000
+If you know what is forbidden on the server, everything else is allowed.	Als je weet wat op de server verboden is, is al het andere toegestaan.
+Bots are allowed on our server. Use the Bot button right in BornRok, or download uOK210 from GitHub: the links are on our sites uaro.kiev.ua and bornrok.com.	Bots zijn op onze server toegestaan. Gebruik de Bot-knop in BornRok of download uOK210 van GitHub: de links staan op onze sites uaro.kiev.ua en bornrok.com.
+But we have one big request: make sure your bots behave decently on the server, or they will be punished.	Maar we hebben een groot verzoek: zorg dat je bots zich netjes gedragen op de server, anders worden ze gestraft.
+^0000FFPlay time limit^000000	^0000FFSpeeltijdlimiet^000000
+How it is counted	Hoe er geteld wordt
+Commands of the time limit	Commando's van de tijdlimiet
+^0000FFHow it is counted^000000	^0000FFHoe er geteld wordt^000000
+Each character can play 8 hours a day. The counter is reset at midnight, server time.	Elk personage kan 8 uur per dag spelen. De teller begint om middernacht servertijd opnieuw.
+Every character has its own counter: when one runs out of time, play another one.	Elk personage heeft een eigen teller: is de tijd van de een op, speel dan met een ander.
+When the time is up, the game disconnects the character. Do not log in with it again and again: after 10 disconnects the account is closed for 1 hour.	Als de tijd om is, verbreekt het spel de verbinding van het personage. Log er niet steeds opnieuw mee in: na 10 verbroken verbindingen is het account 1 uur gesloten.
+A shop in auto-trade mode does not use up the time.	Een winkel in auto-trade-modus verbruikt geen tijd.
+^0000FFCommands of the time limit^000000	^0000FFCommando's van de tijdlimiet^000000
+@playtime: how much you played today and how much is left.	@playtime: hoeveel je vandaag hebt gespeeld en hoeveel er over is.
+@buyplaytime 60: get 60 minutes back for zeny. Type the command without a number to see the price of a minute.	@buyplaytime 60: koop 60 minuten terug voor zeny. Typ het commando zonder getal om de prijs van een minuut te zien.
+@autopay on: every minute is paid with zeny at once and does not count towards the limit. It turns itself off when you run out of zeny.	@autopay on: elke minuut wordt meteen met zeny betaald en telt niet mee voor de limiet. Gaat vanzelf uit als je zeny op zijn.
+@autopay off: turn it off.	@autopay off: uitzetten.
+Autoloot puts the loot of the monsters into your bag for you. It is a paid service: it takes zeny every minute while it is on.	Autoloot stopt de buit van monsters voor je in je tas. Het is een betaalde dienst: zolang het aan staat, kost het elke minuut zeny.
+@autoloot on: turn it on, it picks up everything.	@autoloot on: aanzetten, raapt alles op.
+@autoloot off: turn it off.	@autoloot off: uitzetten.
+@autoloot 5: pick up only the items with a drop chance of 5% or less, the rare ones.	@autoloot 5: alleen items oprapen met een dropkans van 5% of minder, de zeldzame.
+@autoloot with nothing after it: is it on and how much a minute costs.	@autoloot met niets erachter: of het aan staat en hoeveel een minuut kost.
+When you run out of zeny, autoloot turns off. Watch the weight of your bag!	Als je zeny op zijn, gaat autoloot uit. Let op het gewicht van je tas!
+^0000FFChat help^000000	^0000FFChathulp^000000
+Type @h3 in the chat to see all our commands explained in your language. Here are the most useful ones:	Typ @h3 in de chat om al onze commando's uitgelegd in jouw taal te zien. Dit zijn de handigste:
+Monsters and items	Monsters en items
+My character	Mijn personage
+Household	Dagelijkse dingen
+^0000FFMonsters and items^000000	^0000FFMonsters en items^000000
+@whereis name: where a monster lives and what it drops.	@whereis naam: waar een monster leeft en wat het laat vallen.
+@mobinfo name: everything about a monster.	@mobinfo naam: alles over een monster.
+@iteminfo item: everything about an item.	@iteminfo item: alles over een item.
+@whodrops item: who drops it.	@whodrops item: wie het laat vallen.
+@market item: who sells it and for how much.	@market item: wie het verkoopt en voor hoeveel.
+^0000FFMy character^000000	^0000FFMijn personage^000000
+@quests: the quest journal.	@quests: het questlogboek.
+@status: active effects and skill cooldowns.	@status: actieve effecten en afkoeltijden van skills.
+@achievements and @title: achievements and titles.	@achievements en @title: prestaties en titels.
+@merc: your mercenary.	@merc: je huurling.
+@showexp: show the experience you gain.	@showexp: toont de ervaring die je krijgt.
+@cooking: cooking.	@cooking: koken.
+^0000FFHousehold^000000	^0000FFDagelijkse dingen^000000
+@storage and @gstorage: the storages.	@storage en @gstorage: de opslag.
+@autotrade: your shop works without you.	@autotrade: je winkel werkt zonder jou.
+@autoloot, @playtime, @buyplaytime, @autopay: see the topics above.	@autoloot, @playtime, @buyplaytime, @autopay: zie de onderwerpen hierboven.
+^0000FFWhere do I start?^000000	^0000FFWaar begin ik?^000000
+Novice school	Novice-school
+The Eden Group	De Eden-groep
+Choosing a profession	Een beroep kiezen
+^0000FFNovice school^000000	^0000FFNovice-school^000000
+The way there	De weg erheen
+What to do, step by step	Wat te doen, stap voor stap
+What you will get	Wat je krijgt
+^0000FFThe way there^000000	^0000FFDe weg erheen^000000
+A new character appears at the start location. You do not have to go anywhere: Shion stands nearby (new_zone01 53,114).	Een nieuw personage verschijnt op de startplek. Je hoeft nergens heen: Shion staat vlakbij (new_zone01 53,114).
+Talk to Shion and go over the bridge to the right, to the castle.	Praat met Shion en ga over de brug naar rechts, naar het kasteel.
+Talk to the guard at the castle (144,116), and he will let you into the school.	Praat met de wachter bij het kasteel (144,116), die laat je de school in.
+^0000FFWhat to do, step by step^000000	^0000FFWat te doen, stap voor stap^000000
+Receptionist (new_zone02 100,29): registration, 50 zeny.	Receptionist (new_zone02 100,29): inschrijving, 50 zeny.
+Interfaces Instructor (99,105): the windows of the game.	Interfaces Instructor (99,105): de vensters van het spel.
+Skill Instructor (83,111): the First Aid skill.	Skill Instructor (83,111): de skill First Aid.
+Item Instructor (115,111): items and equipment.	Item Instructor (115,111): items en uitrusting.
+Kafra Employee (118,108): storage and teleport.	Kafra Employee (118,108): opslag en teleport.
+Then the training fields (new_zone03): your first monsters.	Daarna de oefenvelden (new_zone03): je eerste monsters.
+Novice Instructor (new_zone04 91,22): a talk about professions.	Novice Instructor (new_zone04 91,22): een gesprek over beroepen.
+Final Instructor (100,29): a personality test or your own choice. He sends you right to the guild of your future profession.	Final Instructor (100,29): een persoonlijkheidstest of je eigen keuze. Hij stuurt je direct naar het gilde van je toekomstige beroep.
+^0000FFWhat you will get^000000	^0000FFWat je krijgt^000000
+Novice potions, wings, magnifiers and some zeny.	Novice-drankjes, vleugels, vergrootglazen en wat zeny.
+Novice clothes: a suit, a hood, slippers, a shield.	Novice-kleding: een pak, een kap, slippers, een schild.
+A weapon for the profession you choose.	Een wapen voor het beroep dat je kiest.
+Free Kafra tickets: storage and teleport.	Gratis Kafra-tickets: opslag en teleport.
+Adventurer's Suit and experience for the lessons.	Adventurer's Suit en ervaring voor de lessen.
+Do not want to study? Final Instructor lets you go without the test, but you get fewer gifts.	Geen zin om te leren? Final Instructor laat je zonder test gaan, maar je krijgt minder cadeaus.
+^0000FFThe Eden Group^000000	^0000FFDe Eden-groep^000000
+What is there	Wat er te vinden is
+Courses, levels 12-59	Cursussen, level 12-59
+Courses, levels 60-99	Cursussen, level 60-99
+Find an Eden Teleport Officer. There is one in almost every city: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).	Zoek een Eden Teleport Officer. In bijna elke stad staat er een: Prontera (124,76), Izlude (131,148), Geffen (132,66), Payon (177,111), Morroc (161,97), Alberta (124,67), Aldebaran (133,119), Juno (144,189).
+At the headquarters go to Secretary Lime Evenor (27,35) and choose Join the Eden Group.	Ga in het hoofdkwartier naar Secretary Lime Evenor (27,35) en kies Join the Eden Group.
+You get an Eden Group Mark. Keep it with you: nobody will talk to you without it. You need 2000 free weight.	Je krijgt een Eden Group Mark. Houd het bij je: zonder praat niemand met je. Je hebt 2000 vrij gewicht nodig.
+^0000FFWhat is there^000000	^0000FFWat er te vinden is^000000
+Tutorial Instructor (34,178): the first lessons, experience and Tutorial Armor.	Tutorial Instructor (34,178): de eerste lessen, ervaring en Tutorial Armor.
+Hunting mission boards: levels 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 and 91-99. You can take several missions at once.	Borden met jachtopdrachten: level 11-25, 26-40, 41-55, 56-70, 71-85, 86-90 en 91-99. Je kunt meerdere opdrachten tegelijk aannemen.
+Clearchus (53,30): mercenaries.	Clearchus (53,30): huurlingen.
+Aperture (14,32): portals.	Aperture (14,32): portalen.
+^0000FFCourses, levels 12-59^000000	^0000FFCursussen, level 12-59^000000
+Instructor Boya (25,35) gives you a task for your level:	Instructor Boya (25,35) geeft je een taak naar je level:
+12-19: the desert near Morroc. 20-25: the Prontera sewers. Reward: a hat, a manteau, Boots I, Uniform I.	12-19: de woestijn bij Morroc. 20-25: de riolen van Prontera. Beloning: een hoed, een mantel, Boots I, Uniform I.
+26-32: Payon Cave. 33-39: Ant Hell. Reward: Boots II, Uniform II and weapon I.	26-32: de grot van Payon. 33-39: Ant Hell. Beloning: Boots II, Uniform II en wapen I.
+40-49: the orc village. 50-59: the orc dungeon, above 59: the undersea city. Reward: Boots III, Uniform III and weapon II.	40-49: het orkendorp. 50-59: de orkenkerker, boven 59: de onderwaterstad. Beloning: Boots III, Uniform III en wapen II.
+Administrator Michael (112,96) gives the reward.	Administrator Michael (112,96) geeft de beloning.
+^0000FFCourses, levels 60-99^000000	^0000FFCursussen, level 60-99^000000
+Instructor Ur (23,35) teaches you further:	Instructor Ur (23,35) leert je verder:
+Reward from Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV, and weapon III from level 70. And a lot of experience.	Beloning van Blacksmith Thorn (111,83): Hat II, Manteau II, Boots IV, Uniform IV en vanaf level 70 wapen III. En heel veel ervaring.
+^0000FFChoosing a profession^000000	^0000FFEen beroep kiezen^000000
+You take a profession as a Novice with Basic Skill 9. Choose with your heart: Reset Girl in Prontera (150,193) can reset skills and stats.	Een beroep neem je als Novice met Basic Skill 9. Kies met je hart: Reset Girl in Prontera (150,193) kan skills en stats resetten.
+Usual professions	Gewone beroepen
+Special professions	Speciale beroepen
+^0000FFUsual professions^000000	^0000FFGewone beroepen^000000
+The Swordman	Swordman
+The Acolyte	Acolyte
+The Archer	Archer
+The Merchant	Merchant
+The Thief	Thief
+The Mage	Mage
+^0000FFThe Swordman^000000	^0000FFSwordman^000000
+A close combat fighter with the most health. Wears heavy armor, forgives mistakes and is good for a first character. Weak side: little SP and no ranged attacks.	Gevecht van dichtbij met de meeste gezondheid. Draagt zware bepantsering, vergeeft fouten en is goed als eerste personage. Zwak punt: weinig SP en geen aanvallen op afstand.
+Where do I get the quest?	Waar krijg ik de quest?
+Which skills?	Welke skills?
+Which equipment?	Welke uitrusting?
+Next profession?	Volgend beroep?
+^0000FFWhere do I get the quest?^000000	^0000FFWaar krijg ik de quest?^000000
+Where: Izlude, the Swordman guild, Swordman (izlude_in 74,172).	Waar: Izlude, het gilde van de Swordman, Swordman (izlude_in 74,172).
+Conditions: a Novice of job level 10 who learned Basic Skill 9.	Voorwaarden: een Novice met job-level 10 en Basic Skill 9.
+What to do: apply and pass an obstacle course of three halls in 10 minutes. If you fall into a pit, climb out and start the hall again.	Wat te doen: meld je aan en voltooi in 10 minuten een hindernisbaan van drie zalen. Val je in een kuil, klim eruit en begin de zaal opnieuw.
+^0000FFWhich skills?^000000	^0000FFWelke skills?^000000
+Bash: a strong hit, your main damage.	Bash: een harde klap, je belangrijkste schade.
+Magnum Break: a fire hit around you.	Magnum Break: een vuurklap om je heen.
+Provoke: makes a monster angry and lowers its defense.	Provoke: maakt een monster boos en verlaagt zijn verdediging.
+Endure: hits do not stop your steps.	Endure: klappen houden je stappen niet tegen.
+Increase HP Recovery: health comes back faster.	Increase HP Recovery: gezondheid komt sneller terug.
+Sword Mastery and Two-Handed Sword Mastery: more damage with swords.	Sword Mastery en Two-Handed Sword Mastery: meer schade met zwaarden.
+^0000FFWhich equipment?^000000	^0000FFWelke uitrusting?^000000
+One-handed swords: Blade [3], then Scimitar [2] and Ring Pommel Saber [2] from level 14, Haedonggum [1] and Tsurugi [1] from level 27.	Eenhandige zwaarden: Blade [3], dan Scimitar [2] en Ring Pommel Saber [2] vanaf level 14, Haedonggum [1] en Tsurugi [1] vanaf level 27.
+Two-handed: Katana [3] from level 4, Bastard Sword [2] from level 18, Two-Handed Sword [1] from level 33.	Tweehandig: Katana [3] vanaf level 4, Bastard Sword [2] vanaf level 18, Two-Handed Sword [1] vanaf level 33.
+Armor: Padded Armor, Chain Mail, Full Plate from level 40; Shield, Helm, Boots, Manteau.	Bepantsering: Padded Armor, Chain Mail, Full Plate vanaf level 40; Shield, Helm, Boots, Manteau.
+Eden: weapon I from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: wapen I vanaf level 26, II vanaf 40, III vanaf 70 (beloning voor de Eden-cursussen).
+^0000FFNext profession?^000000	^0000FFVolgend beroep?^000000
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Crusader: defense, a shield and holy power. Knight: speed, a spear or a two-handed sword.	Het leukste begint bij het tweede beroep. Je hebt job-level 40 nodig (je kunt doortrainen tot 50) en geen vrije skillpunten. Crusader: verdediging, schild en heilige kracht. Knight: snelheid, speer of tweehandig zwaard.
+The Crusader	Crusader
+The Knight	Knight
+Rebirth	Wedergeboorte
+^0000FFThe Crusader^000000	^0000FFCrusader^000000
+The shield of the group: takes hits for others, heals and strikes with holy power. Especially good against undead and demons. Becomes a Paladin after rebirth.	Het schild van de groep: vangt klappen op voor anderen, geneest en slaat met heilige kracht. Vooral goed tegen ondoden en demonen. Wordt na de wedergeboorte Paladin.
+Rebirth, Paladin	Wedergeboorte, Paladin
+Where: Prontera castle, Senior Crusader (prt_castle 45,169).	Waar: kasteel van Prontera, Senior Crusader (prt_castle 45,169).
+Items: four kinds of trophies, 10 of each; the NPC names them (for example Rotten Bandage, Skel-Bone, Orc Claw, Manacles).	Items: vier soorten trofeeën, van elk 10; de NPC noemt ze (bijvoorbeeld Rotten Bandage, Skel-Bone, Orc Claw, Manacles).
+Trial 1: Man in Anguish in the castle dungeon (prt_castle 164,32), walk a corridor full of monsters to the end.	Proef 1: Man in Anguish in de kerker van het kasteel (prt_castle 164,32), loop een gang vol monsters tot het einde.
+Trial 2: 10 questions from the Crusader in the church (prt_church 95,127).	Proef 2: 10 vragen van de Crusader in de kerk (prt_church 95,127).
+Trial 3: a fight with undead at Patron Knight (prt_castle 35,151), he needs 1 Holy Water.	Proef 3: een gevecht met ondoden bij Patron Knight (prt_castle 35,151), hij heeft 1 Holy Water nodig.
+Reward: 6 White Potion, or 12 at job level 50.	Beloning: 6 White Potion, of 12 bij job-level 50.
+Guard: the shield blocks hits.	Guard: het schild blokkeert klappen.
+Holy Cross and Grand Cross: holy damage; the second one hits an area and costs you health.	Holy Cross en Grand Cross: heilige schade; de tweede raakt een gebied en kost je gezondheid.
+Shield Boomerang and Smite: shield attacks.	Shield Boomerang en Smite: aanvallen met het schild.
+Shield Reflect: returns damage.	Shield Reflect: kaatst schade terug.
+Sacrifice: takes the damage for an ally.	Sacrifice: neemt de schade op zich voor een bondgenoot.
+Heal, Faith and spear skills.	Heal, Faith en speerskills.
+One-handed spear: Pike [3]; two-handed: Partizan [1] from level 18, Halberd [1] and Lance from level 33.	Eenhandige speer: Pike [3]; tweehandig: Partizan [1] vanaf level 18, Halberd [1] en Lance vanaf level 33.
+A shield is a must: Shield. Half of your skills need it.	Een schild is een must: Shield. De helft van je skills heeft het nodig.
+Full Plate, Helm, Boots, Manteau; a Peco Peco to ride.	Full Plate, Helm, Boots, Manteau; een Peco Peco om op te rijden.
+^0000FFRebirth, Paladin^000000	^0000FFWedergeboorte, Paladin^000000
+How to be reborn is described once, see Next profession?, Rebirth.	Hoe je herboren wordt staat maar één keer beschreven, zie Volgend beroep?, Wedergeboorte.
+Gloria Domini: a ranged attack, good against players.	Gloria Domini: een aanval op afstand, goed tegen spelers.
+Martyr's Reckoning: hits that cost your own health.	Martyr's Reckoning: klappen die je eigen gezondheid kosten.
+Battle Chant: random blessings for the group.	Battle Chant: willekeurige zegeningen voor de groep.
+Shield Chain: five throws of the shield.	Shield Chain: vijf worpen met het schild.
+^0000FFThe Knight^000000	^0000FFKnight^000000
+A master of close damage: a fast two-handed sword or a spear on a Peco Peco. Good against crowds. Becomes a Lord Knight after rebirth.	Meesterschap in schade van dichtbij: een snel tweehandig zwaard of een speer op een Peco Peco. Goed tegen groepen. Wordt na de wedergeboorte Lord Knight.
+Rebirth, Lord Knight	Wedergeboorte, Lord Knight
+Where: Prontera, the Knight guild, Chivalry Captain (prt_in 88,101).	Waar: Prontera, het gilde van de Knight, Chivalry Captain (prt_in 88,101).
+Items for Sir Andrew: six kinds of trophies, 5 of each (for example Elder Pixie's Moustache, Orcish Voucher, Moth Dust or Bug Leg, Clam Flesh, Snail's Shell).	Items voor Sir Andrew: zes soorten trofeeën, van elk 5 (bijvoorbeeld Elder Pixie's Moustache, Orcish Voucher, Moth Dust of Bug Leg, Clam Flesh, Snail's Shell).
+Then: questions of the knights, a fight with monsters and a test of patience.	Daarna: vragen van de ridders, een gevecht met monsters en een geduldproef.
+At job level 50 you do not need the items.	Bij job-level 50 heb je de items niet nodig.
+Reward: 7 Awakening Potion.	Beloning: 7 Awakening Potion.
+Twohand Quicken: fast hits with a two-handed sword.	Twohand Quicken: snelle slagen met een tweehandig zwaard.
+Bowling Bash: a strong hit that pushes the target and hurts its neighbours.	Bowling Bash: een harde klap die het doel wegduwt en zijn buren verwondt.
+Pierce: a spear skill, the bigger the monster, the more hits.	Pierce: een speerskill: hoe groter het monster, hoe meer treffers.
+Brandish Spear: hits a crowd from the saddle.	Brandish Spear: raakt een groep vanuit het zadel.
+Counter Attack: a critical hit in return.	Counter Attack: een kritieke klap terug.
+Peco Peco Riding and Cavalier Mastery: riding.	Peco Peco Riding en Cavalier Mastery: rijden.
+Two-handed sword: Two-Handed Sword [1] from level 33; Sir Gray in the guild sells a Claymore (74,000 zeny and 1 Steel).	Tweehandig zwaard: Two-Handed Sword [1] vanaf level 33; Sir Gray in het gilde verkoopt een Claymore (74.000 zeny en 1 Steel).
+Spear: Partizan [1], Trident [2], Halberd [1], Lance.	Speer: Partizan [1], Trident [2], Halberd [1], Lance.
+^0000FFRebirth, Lord Knight^000000	^0000FFWedergeboorte, Lord Knight^000000
+Aura Blade: extra damage that defense does not reduce.	Aura Blade: extra schade die verdediging niet vermindert.
+Spiral Pierce: a mighty spear hit from a distance.	Spiral Pierce: een machtige speerstoot van een afstand.
+Concentration: more damage and accuracy, less defense.	Concentration: meer schade en trefzekerheid, minder verdediging.
+Parrying: blocks with a two-handed sword.	Parrying: blokkeert met een tweehandig zwaard.
+Frenzy: three times more health and fast hits, but you cannot heal or use skills.	Frenzy: drie keer zoveel gezondheid en snelle slagen, maar je kunt niet genezen of skills gebruiken.
+^0000FFRebirth^000000	^0000FFWedergeboorte^000000
+Rebirth is a new life, but a stronger one: more stat points at the start, 25% more health and SP, new skills. There are no third professions here.	De wedergeboorte is een nieuw, maar sterker leven: meer statpunten aan het begin, 25% meer gezondheid en SP, nieuwe skills. Derde beroepen zijn er hier niet.
+Conditions: base level 99 and job level 50 of a second profession, no free skill points. The bag and the cart must be empty, the falcon and the riding animal released: put everything into the storage. Your zeny stay with you.	Voorwaarden: base-level 99 en job-level 50 in een tweede beroep, geen vrije skillpunten. Tas en kar moeten leeg zijn, valk en rijdier weggestuurd: leg alles in de opslag. Je zeny blijven bij je.
+Step 1. Juno, the library: Metheus Sylphe (yuno_in02 88,164). A donation of 1,285,000 zeny.	Stap 1. Juno, de bibliotheek: Metheus Sylphe (yuno_in02 88,164). Een gift van 1.285.000 zeny.
+Step 2. Read the Book of Ymir nearby to the end (yuno_in02 93,207).	Stap 2. Lees vlakbij het Book of Ymir tot het einde (yuno_in02 93,207).
+Step 3. Find the Heart of Ymir (yuno_in05 49,43), it takes you to Valhalla.	Stap 3. Zoek het Heart of Ymir (yuno_in05 49,43), het brengt je naar het Walhalla.
+Further	Verder
+Step 4. Talk to the Valkyrie (valkyrie 48,86). You become a High Novice of level 1 and get a Knife and a Cotton Shirt.	Stap 4. Praat met de Walkure (valkyrie 48,86). Je wordt High Novice op level 1 en krijgt een Knife en een Cotton Shirt.
+Step 5. Learn Basic Skill 9 and return to the guild of your first profession: you become its High version without any trials.	Stap 5. Leer Basic Skill 9 en ga terug naar het gilde van je eerste beroep: je wordt er zonder proeven de High-versie van.
+Step 6. At job level 40 read the Book of Ymir again (free this time) and talk to your mentor in Valhalla: you get the reborn second profession. It is the same line you had before the rebirth, it cannot be changed.	Stap 6. Lees bij job-level 40 opnieuw het Book of Ymir (dit keer gratis) en praat met je mentor in het Walhalla: je krijgt het herboren tweede beroep. Het is dezelfde lijn als voor de wedergeboorte, die kun je niet veranderen.
+^0000FFThe Acolyte^000000	^0000FFAcolyte^000000
+A healer and a helper: heals, blesses, opens portals. Welcome in any group. Grows more slowly alone; undead are the easiest enemies.	Genezen en helpen: geneest, zegent, opent portalen. Welkom in elke groep. Groeit alleen langzamer; ondoden zijn de makkelijkste vijanden.
+Where: the Prontera church, Cleric (prt_church 184,41).	Waar: de kerk van Prontera, Cleric (prt_church 184,41).
+Conditions: job level 10 and Basic Skill 9.	Voorwaarden: job-level 10 en Basic Skill 9.
+What to do: visit one of the three hermits (the Cleric says which one) and come back:	Wat te doen: bezoek een van de drie kluizenaars (de Cleric zegt welke) en kom terug:
+Father Rubalkabara: north-east of Prontera (prt_fild03 365,255).	Father Rubalkabara: ten noordoosten van Prontera (prt_fild03 365,255).
+Mother Mathilda: near Morroc (moc_fild07 41,355).	Mother Mathilda: bij Morroc (moc_fild07 41,355).
+Father Yosuke: the bridge north-west of Prontera (prt_fild00 208,218).	Father Yosuke: de brug ten noordwesten van Prontera (prt_fild00 208,218).
+Heal: heals, but hurts undead.	Heal: geneest, maar verwondt ondoden.
+Blessing: strength, intelligence and dexterity.	Blessing: kracht, intelligentie en behendigheid.
+Increase AGI: faster running and hits.	Increase AGI: sneller rennen en slaan.
+Teleport and Warp Portal: travel; the portal takes the group too.	Teleport en Warp Portal: reizen; het portaal neemt ook de groep mee.
+Pneuma: protection from ranged attacks.	Pneuma: bescherming tegen aanvallen op afstand.
+Cure, Angelus, Signum Crusis: remove ailments, protect the group, weaken undead.	Cure, Angelus, Signum Crusis: nemen kwalen weg, beschermen de groep, verzwakken ondoden.
+Maces: Mace [3] from level 2, Smasher [2] and Chain [2] from level 14, Stunner from level 27.	Knotsen: Mace [3] vanaf level 2, Smasher [2] en Chain [2] vanaf level 14, Stunner vanaf level 27.
+For healing: Rod [3], Staff [2] from level 12, Arc Wand [1] from level 24.	Om te genezen: Rod [3], Staff [2] vanaf level 12, Arc Wand [1] vanaf level 24.
+Scapulare or Saint's Robe, Biretta, Buckler, Shoes. All of it is sold in the Prontera church.	Scapulare of Saint's Robe, Biretta, Buckler, Shoes. Alles is te koop in de kerk van Prontera.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Priest: healing and support. Monk: a fist fighter.	Het leukste begint bij het tweede beroep. Je hebt job-level 40 nodig (je kunt doortrainen tot 50) en geen vrije skillpunten. Priest: genezing en steun. Monk: vechten met de vuisten.
+The Priest	Priest
+The Monk	Monk
+^0000FFThe Priest^000000	^0000FFPriest^000000
+The best support of a group: healing, protection, resurrection. Can fight undead too.	De beste steun voor een groep: genezing, bescherming, wederopstanding. Kan ook tegen ondoden vechten.
+Rebirth, High Priest	Wedergeboorte, High Priest
+Where: the Prontera church, High Bishop (prt_church 16,41).	Waar: de kerk van Prontera, High Bishop (prt_church 16,41).
+Conditions: job level 40.	Voorwaarden: job-level 40.
+Trials: a pilgrimage to the three hermits, a fight with undead, the temptations of demons (do not agree with them!) and an oath to Sister Cecilia.	Proeven: een pelgrimstocht langs de drie kluizenaars, een gevecht met ondoden, de verleidingen van demonen (ga er niet op in!) en een eed aan Sister Cecilia.
+At job level 50 you do not need the pilgrimage.	Bij job-level 50 is de pelgrimstocht niet nodig.
+Reward: a Bible or a Book.	Beloning: een Bible of een Book.
+Kyrie Eleison: a shield that takes hits.	Kyrie Eleison: een schild dat klappen opvangt.
+Magnificat: the group gets SP back faster.	Magnificat: de groep krijgt sneller SP terug.
+Resurrection: brings back to life.	Resurrection: brengt weer tot leven.
+Sanctuary: a healing area.	Sanctuary: een genezend gebied.
+Lex Aeterna: the next hit on the target is twice as strong.	Lex Aeterna: de volgende klap op het doel is twee keer zo hard.
+Turn Undead and Magnus Exorcismus: against undead and demons.	Turn Undead en Magnus Exorcismus: tegen ondoden en demonen.
+Staff: Arc Wand [1], then Survivor's Rod.	Staf: Arc Wand [1], dan Survivor's Rod.
+Mace: Morning Star [1], Stunner.	Knots: Morning Star [1], Stunner.
+Book: Bible [2] from level 27.	Boek: Bible [2] vanaf level 27.
+^0000FFRebirth, High Priest^000000	^0000FFWedergeboorte, High Priest^000000
+Assumptio: the target takes half the damage.	Assumptio: het doel krijgt maar de helft van de schade.
+Basilica: a holy area without fighting.	Basilica: een heilig gebied zonder gevechten.
+Meditatio: more SP and stronger healing.	Meditatio: meer SP en sterkere genezing.
+Mana Recharge: skills cost less.	Mana Recharge: skills kosten minder.
+^0000FFThe Monk^000000	^0000FFMonk^000000
+A hand-to-hand fighter: fast combos and one of the strongest single hits in the game, Asura Strike.	Vechten met blote handen: snelle combo's en een van de hardste losse klappen in het spel, Asura Strike.
+Rebirth, Champion	Wedergeboorte, Champion
+Where: the abbey north-east of Prontera (entrance prt_fild03 371,256), Sensei Moohae (monk_in 99,58).	Waar: de abdij ten noordoosten van Prontera (ingang prt_fild03 371,256), Sensei Moohae (monk_in 99,58).
+Items: three kinds, the list is random (for example 5 Sticky Mucus, 10 Earthworm Peeling and 20 Green Herb).	Items: drie soorten, de lijst is willekeurig (bijvoorbeeld 5 Sticky Mucus, 10 Earthworm Peeling en 20 Green Herb).
+Trials: learn the words of the teacher and pass a test: picking mushrooms or a run.	Proeven: leer de woorden van de leraar en doorsta een test: paddenstoelen plukken of een loop.
+Reward: a Waghnak or a Knuckle Duster.	Beloning: een Waghnak of een Knuckle Duster.
+Summon Spirit Sphere: spirit spheres for other skills.	Summon Spirit Sphere: geestbollen voor andere skills.
+Raging Triple Blow, Quadruple Blow and Thrust: a combo.	Raging Triple Blow, Quadruple Blow en Thrust: een combo.
+Occult Impact: the harder the defense of the target, the stronger the hit.	Occult Impact: hoe harder de verdediging van het doel, hoe harder de klap.
+Asura Strike: all your SP in one hit.	Asura Strike: al je SP in één klap.
+Fury: many critical hits.	Fury: veel kritieke treffers.
+Snap: an instant dash.	Snap: een flitsende uitval.
+Knuckles: Waghnak [3], Studded Knuckles [2] from level 12, Finger [1] and Fist from level 24.	Boksbeugels: Waghnak [3], Studded Knuckles [2] vanaf level 12, Finger [1] en Fist vanaf level 24.
+Sold in the abbey (prt_monk 135,263), Einbroch and Umbala.	Te koop in de abdij (prt_monk 135,263), in Einbroch en Umbala.
+For Asura Strike: a staff and items for SP and INT.	Voor Asura Strike: een staf en items voor SP en INT.
+^0000FFRebirth, Champion^000000	^0000FFWedergeboorte, Champion^000000
+Raging Palm Strike: a hit that pushes the target away.	Raging Palm Strike: een klap die het doel wegduwt.
+Glacier Fist and Chain Crush Combo: new links of the combo.	Glacier Fist en Chain Crush Combo: nieuwe schakels van de combo.
+Hyper Spirit Sphere: five spheres at once.	Hyper Spirit Sphere: vijf bollen tegelijk.
+^0000FFThe Archer^000000	^0000FFArcher^000000
+Shoots from afar and kills a monster before it comes close. Grows fast, but has little health and needs a stock of arrows.	Schiet van ver en doodt een monster voordat het dichtbij komt. Groeit snel, maar heeft weinig gezondheid en een voorraad pijlen nodig.
+Where: Payon, the Archer guild, Archer Guildsman (payon_in02 64,71).	Waar: Payon, het gilde van de Archer, Archer Guildsman (payon_in02 64,71).
+What to do: collect wood from Willows and score at least 25 points out of 40.	Wat te doen: verzamel hout van Willows en haal minstens 25 van de 40 punten.
+Fine-grained Trunk = 5 points, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.	Fine-grained Trunk = 5 punten, Solid Trunk = 3, Barren Trunk = 2, Trunk = 1.
+Reward: a Bow and arrows (more points, more arrows).	Beloning: een Bow en pijlen (meer punten, meer pijlen).
+Double Strafe: two arrows at once, your main damage.	Double Strafe: twee pijlen tegelijk, je belangrijkste schade.
+Arrow Shower: arrows over an area, push the targets away.	Arrow Shower: pijlen over een gebied, duwen de doelen weg.
+Owl's Eye: more DEX.	Owl's Eye: meer DEX.
+Vulture's Eye: farther and more accurate.	Vulture's Eye: verder en nauwkeuriger.
+Improve Concentration: more DEX and AGI for a while, reveals the hidden.	Improve Concentration: een tijdje meer DEX en AGI, onthult wat verborgen is.
+Bows: Composite Bow [3] from level 4, Great Bow [2] and Crossbow [2] from level 18, Gakkung Bow [1] from level 33. Sold in Payon (payon_in01 15,119).	Bogen: Composite Bow [3] vanaf level 4, Great Bow [2] en Crossbow [2] vanaf level 18, Gakkung Bow [1] vanaf level 33. Te koop in Payon (payon_in01 15,119).
+Choose arrows by the element of the monster: fire, ice, silver and others.	Kies pijlen naar het element van het monster: vuur, ijs, zilver en andere.
+Tights from level 45, Cap, Boots, Muffler.	Tights vanaf level 45, Cap, Boots, Muffler.
+Eden: Eden Bow I [3] from level 26, II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Bow I [3] vanaf level 26, II vanaf 40, III vanaf 70 (beloning voor de Eden-cursussen).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Hunter: a falcon and traps. Bard (men) or Dancer (women): music and help for the group.	Het leukste begint bij het tweede beroep. Je hebt job-level 40 nodig (je kunt doortrainen tot 50) en geen vrije skillpunten. Hunter: een valk en vallen. Bard (mannen) of Dancer (vrouwen): muziek en hulp voor de groep.
+The Hunter	Hunter
+The Bard and the Dancer	Bard / Dancer
+^0000FFThe Hunter^000000	^0000FFHunter^000000
+A shooter with a falcon and traps. One of the best for hunting alone.	Schieten met een valk en vallen. Een van de beste om alleen te jagen.
+Rebirth, Sniper	Wedergeboorte, Sniper
+Where: Hugel, the Hunter guild (hu_in01 386,373).	Waar: Hugel, the Hunter guild (hu_in01 386,373).
+Items: three kinds, the NPC names them (for example 3 Bill of Birds, 5 Skel-Bone and 3 Green Herb).	Items: drie soorten, de NPC noemt ze (bijvoorbeeld 3 Bill of Birds, 5 Skel-Bone en 3 Green Herb).
+The trial in Payon: shoot the right monsters among the traps, press the switch and leave through the north (12 o'clock).	De proef in Payon: schiet tussen de vallen de juiste monsters neer, druk op de schakelaar en ga er aan de noordkant uit (12 uur).
+Reward: a Hunter Bow or a Crossbow.	Beloning: een Hunter Bow of een Crossbow.
+Blitz Beat: an attack of the falcon, sometimes it strikes by itself.	Blitz Beat: een aanval van de valk, soms slaat hij vanzelf toe.
+Falconry Mastery and Steel Crow: the falcon and its strength. You hire the falcon in the guild.	Falconry Mastery en Steel Crow: de valk en zijn kracht. De valk huur je in het gilde.
+Ankle Snare: holds a monster in place.	Ankle Snare: houdt een monster op zijn plek.
+Land Mine, Blast Mine, Claymore Trap and Freezing Trap: traps that deal damage.	Land Mine, Blast Mine, Claymore Trap en Freezing Trap: vallen die schade doen.
+Beast Bane: more damage to animals and insects.	Beast Bane: meer schade aan dieren en insecten.
+Bow: Gakkung Bow [1], Hunter Bow from level 33; later an elemental bow from level 55 (Burning, Freezing, Earthen, Gale Bow [1], dropped by monsters).	Boog: Gakkung Bow [1], Hunter Bow vanaf level 33; later een elementboog vanaf level 55 (Burning, Freezing, Earthen, Gale Bow [1], laten monsters vallen).
+^0000FFRebirth, Sniper^000000	^0000FFWedergeboorte, Sniper^000000
+Focused Arrow Strike: a straight shot, often critical.	Focused Arrow Strike: een recht schot, vaak kritiek.
+Falcon Assault: a mighty hit of the falcon.	Falcon Assault: een machtige klap van de valk.
+Falcon Eyes: more of every stat.	Falcon Eyes: meer van elke stat.
+Wind Walker: the group runs faster.	Wind Walker: de groep rent sneller.
+^0000FFThe Bard and the Dancer^000000	^0000FFBard / Dancer^000000
+A musician: songs and dances make the group stronger or bother the enemies. Bards are only men, dancers are only women; together they play duets.	Muziek: liederen en dansen maken de groep sterker of hinderen de vijand. Bards zijn alleen mannen, Dancers alleen vrouwen; samen spelen ze duetten.
+Rebirth, Clown and Gypsy	Wedergeboorte, Clown / Gypsy
+Bard: Comodo, Wandering Bard (comodo 226,123). Bring a flower (not every one will do, the NPC gives a hint), learn a song, then bring 60 tree trunks of one kind. They become your instrument: a Violin, a Mandolin or a Harp.	Bard: Comodo, Wandering Bard (comodo 226,123). Breng een bloem (niet elke is goed, de NPC geeft een hint), leer een lied en breng dan 60 boomstammen van één soort. Die worden je instrument: een Violin, een Mandolin of een Harp.
+Dancer: Comodo, the theatre, Aile (job_duncer 43,93). 10,000 zeny and items (for example 20 Sticky Mucus, 3 Jellopy, 5 Red Potion and Shoes), questions and a dance lesson with Bijou. Reward: a Whip or a Rope.	Dancer: Comodo, het theater, Aile (job_duncer 43,93). 10.000 zeny en items (bijvoorbeeld 20 Sticky Mucus, 3 Jellopy, 5 Red Potion en Shoes), vragen en een dansles bij Bijou. Beloning: een Whip of een Rope.
+Melody Strike and Slinging Arrow: an attack with an arrow.	Melody Strike en Slinging Arrow: een aanval met een pijl.
+For a Bard: Magic Strings (faster spells), Song of Lutie (more health), Impressive Riff (faster attack).	Voor Bards: Magic Strings (snellere spreuken), Song of Lutie (meer gezondheid), Impressive Riff (snellere aanval).
+For a Dancer: Focus Ballet (accuracy), Lady Luck (critical hits), Gypsy's Kiss (cheaper skills).	Voor Dancers: Focus Ballet (trefzekerheid), Lady Luck (kritieke treffers), Gypsy's Kiss (goedkopere skills).
+Together: Lullaby, Battle Theme, Classical Pluck and other duets.	Samen: Lullaby, Battle Theme, Classical Pluck en andere duetten.
+^0000FFRebirth, Clown and Gypsy^000000	^0000FFWedergeboorte, Clown / Gypsy^000000
+Vulcan Arrow: a burst of hits with an arrow.	Vulcan Arrow: een salvo van treffers met een pijl.
+Tarot Card of Fate: a random card of fate.	Tarot Card of Fate: een willekeurige lotskaart.
+Marionette Control: shares stats with an ally.	Marionette Control: deelt stats met een bondgenoot.
+Longing for Freedom: you can move and act during a duet.	Longing for Freedom: je kunt tijdens een duet bewegen en handelen.
+^0000FFThe Merchant^000000	^0000FFMerchant^000000
+The only one who opens a shop and pulls a cart. Buys cheaper, sells for more. Earns for the whole account.	Het enige beroep met een eigen winkel en een kar. Koopt goedkoper, verkoopt duurder. Verdient voor het hele account.
+Where: Alberta, the Merchant guild (alberta_in 53,43).	Waar: Alberta, the Merchant guild (alberta_in 53,43).
+Conditions: job level 10, Basic Skill 9 and 1,000 zeny (you can pay in two parts of 500).	Voorwaarden: job-level 10, Basic Skill 9 en 1.000 zeny (mag in twee delen van 500).
+What to do: take a package at the guild storehouse (alberta_in 28,29), remember its number, carry it to the receiver in Prontera, Geffen, Morroc or on Byalan and return with the receipt.	Wat te doen: haal een pakket in het magazijn van het gilde (alberta_in 28,29), onthoud het nummer, breng het naar de ontvanger in Prontera, Geffen, Morroc of op Byalan en kom terug met het ontvangstbewijs.
+Mammonite: a very strong hit for zeny.	Mammonite: een heel harde klap voor zeny.
+Vending: your own shop.	Vending: je eigen winkel.
+Pushcart: a cart.	Pushcart: een kar.
+Discount and Overcharge: buy cheaper, sell for more.	Discount en Overcharge: goedkoper kopen, duurder verkopen.
+Enlarge Weight Limit: you can carry more.	Enlarge Weight Limit: je kunt meer dragen.
+Cart Revolution: hits a crowd with the cart.	Cart Revolution: raakt een groep met de kar.
+Axes: Battle Axe [3] from level 3, Hammer [2] from level 16, Buster [1] and Two-Handed Axe [1] from level 30. Sold in Alberta (alberta_in 188,21).	Bijlen: Battle Axe [3] vanaf level 3, Hammer [2] vanaf level 16, Buster [1] en Two-Handed Axe [1] vanaf level 30. Te koop in Alberta (alberta_in 188,21).
+Swords are fine too: Blade [3], Scimitar [2].	Zwaarden zijn ook goed: Blade [3], Scimitar [2].
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Blacksmith: forging and strong fighting. Alchemist: potions and a homunculus.	Het leukste begint bij het tweede beroep. Je hebt job-level 40 nodig (je kunt doortrainen tot 50) en geen vrije skillpunten. Blacksmith: smeden en hard vechten. Alchemist: drankjes en een homunculus.
+The Blacksmith	Blacksmith
+The Alchemist	Alchemist
+^0000FFThe Blacksmith^000000	^0000FFBlacksmith^000000
+Forges weapons, makes the group stronger and hits very hard himself.	Smeedt wapens, maakt de groep sterker en slaat zelf heel hard.
+Rebirth, Whitesmith	Wedergeboorte, Whitesmith
+Where: Einbroch, the Blacksmith guild (ein_in01 18,28). The way: an airship from Izlude to Juno, then the domestic flight.	Waar: Einbroch, het gilde van de Blacksmiths (ein_in01 18,28). De weg: een luchtschip van Izlude naar Juno, dan de binnenlandse vlucht.
+Trials: the questions of Geschupenschte (ein_in01 201,27) and four items (for example 2 Star Dust, Skel-Bone, Zargon and Gladius).	Proeven: de vragen van Geschupenschte (ein_in01 201,27) en vier items (bijvoorbeeld 2 Star Dust, Skel-Bone, Zargon en Gladius).
+Then carry a finished weapon to a customer in another city and return with the receipt.	Breng daarna een afgewerkt wapen naar een klant in een andere stad en kom terug met het ontvangstbewijs.
+Reward: Steel, the amount depends on how you passed the test.	Beloning: Steel, hoeveel hangt af van je resultaat bij de test.
+Adrenaline Rush: faster hits with an axe or a mace.	Adrenaline Rush: snellere slagen met een bijl of een knots.
+Power-Thrust: more damage for the whole group.	Power-Thrust: meer schade voor de hele groep.
+Weapon Perfection: the size of a monster does not matter.	Weapon Perfection: de grootte van een monster maakt niet uit.
+Maximize Power: always the strongest hit.	Maximize Power: altijd de hardste klap.
+Hammer Fall: stuns around you.	Hammer Fall: verdooft om je heen.
+Smith...: forging elemental weapons.	Smith...: elementwapens smeden.
+Axe: Two-Handed Axe [1], Buster [1]. Mace: Morning Star [1], Sword Mace.	Bijl: Two-Handed Axe [1], Buster [1]. Knots: Morning Star [1], Sword Mace.
+^0000FFRebirth, Whitesmith^000000	^0000FFWedergeboorte, Whitesmith^000000
+Cart Termination: huge cart damage for zeny.	Cart Termination: enorme karschade voor zeny.
+Cart Boost: faster running with a cart.	Cart Boost: sneller rennen met de kar.
+Upgrade Weapon: refines weapons himself.	Upgrade Weapon: verfijnt zelf wapens.
+Maximum Power Thrust: even more damage.	Maximum Power Thrust: nog meer schade.
+^0000FFThe Alchemist^000000	^0000FFAlchemist^000000
+Brews potions, throws acid and raises a homunculus that fights at his side.	Brouwt drankjes, gooit zuur en voedt een homunculus op die meevecht.
+Rebirth, Creator	Wedergeboorte, Creator
+Where: Aldebaran, the Alchemist guild (alde_alche 27,185).	Waar: Aldebaran, the Alchemist guild (alde_alche 27,185).
+A fee of 50,000 zeny and one kind of items: 7 Berserk Potion, or 100 Mini Furnace, or 7,500 Fire Arrow. Old Magicbook and Hammer of Blacksmith will do instead.	Een bijdrage van 50.000 zeny en één soort items: 7 Berserk Potion, of 100 Mini Furnace, of 7.500 Fire Arrow. In plaats daarvan mogen ook Old Magicbook en Hammer of Blacksmith.
+Trials: arithmetic, making potions and a puzzle in the laboratory.	Proeven: rekenen, drankjes maken en een puzzel in het laboratorium.
+Reward: a recipe book.	Beloning: een receptenboek.
+Prepare Potion and Potion Research: brewing potions.	Prepare Potion en Potion Research: drankjes brouwen.
+Acid Terror and Bomb: throwing bottles.	Acid Terror en Bomb: flessen gooien.
+Aid Potion: heals by throwing a potion.	Aid Potion: geneest door een drankje te gooien.
+Call Homunculus: a homunculus. First pass the homunculus quest and learn Basis of Life.	Call Homunculus: een homunculus. Doe eerst de homunculus-quest en leer Basis of Life.
+Summon Flora: helper plants.	Summon Flora: helpende planten.
+Protection of equipment from breaking: four skills.	Bescherming van uitrusting tegen breken: vier skills.
+Sword: Scimitar [2], Haedonggum [1], Tsurugi [1]. Axe: Two-Handed Axe [1].	Zwaard: Scimitar [2], Haedonggum [1], Tsurugi [1]. Bijl: Two-Handed Axe [1].
+Chain Mail or Saint's Robe, Buckler, Cap, Boots.	Chain Mail of Saint's Robe, Buckler, Cap, Boots.
+^0000FFRebirth, Creator^000000	^0000FFWedergeboorte, Creator^000000
+Acid Demonstration: the strongest bottle attack, breaks equipment.	Acid Demonstration: de sterkste flesaanval, breekt uitrusting.
+Aid Condensed Potion: heals an area with potions.	Aid Condensed Potion: geneest een gebied met drankjes.
+Full Protection: protects all the equipment at once.	Full Protection: beschermt alle uitrusting tegelijk.
+Cultivation: grows mushrooms and herbs.	Cultivation: kweekt paddenstoelen en kruiden.
+^0000FFThe Thief^000000	^0000FFThief^000000
+Fast and hard to hit. Strikes twice, steals items from monsters, hides. Lives on AGI: the more of it, the less you get hit.	Snel en moeilijk te raken. Slaat twee keer, steelt items van monsters, verstopt zich. Leeft van AGI: hoe meer, hoe minder je geraakt wordt.
+Where: the Morroc pyramid, Thief Guide (moc_prydb1 39,129).	Waar: de piramide van Morroc, Thief Guide (moc_prydb1 39,129).
+What to do: pick mushrooms for 25 points: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.	Wat te doen: pluk paddenstoelen voor 25 punten: Orange Net Mushroom = 3, Orange Gooey Mushroom = 1.
+The entrance to the mushroom farm: the Guide tells you, 141,125 near the pyramid. Then give the mushrooms to Comrade (moc_prydb1 42,133).	De ingang van de paddenstoelenkwekerij: de Guide vertelt het, 141,125 bij de piramide. Geef de paddenstoelen dan aan Comrade (moc_prydb1 42,133).
+Double Attack: sometimes two dagger hits at once.	Double Attack: soms twee dolksteken tegelijk.
+Improve Dodge: you dodge more.	Improve Dodge: je ontwijkt meer.
+Steal: steals an item from a monster.	Steal: steelt een item van een monster.
+Hiding: hide.	Hiding: verstoppen.
+Envenom: a poison hit.	Envenom: een giftige klap.
+Detoxify: removes poison.	Detoxify: haalt gif weg.
+Daggers: Main Gauche [3] from level 1, Stiletto [2] from level 12, Gladius [2] and Damascus [1] from level 24.	Dolken: Main Gauche [3] vanaf level 1, Stiletto [2] vanaf level 12, Gladius [2] en Damascus [1] vanaf level 24.
+Thief Clothes or Chain Mail, Guard, Cap, Boots, Manteau.	Thief Clothes of Chain Mail, Guard, Cap, Boots, Manteau.
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Assassin: katars, poisons and critical hits. Rogue: theft, a bow and undressing enemies.	Het leukste begint bij het tweede beroep. Je hebt job-level 40 nodig (je kunt doortrainen tot 50) en geen vrije skillpunten. Assassin: katars, gif en kritieke treffers. Rogue: diefstal, een boog en vijanden uitkleden.
+The Assassin	Assassin
+The Rogue	Rogue
+^0000FFThe Assassin^000000	^0000FFAssassin^000000
+The fastest close damage: katars, two daggers, poison and invisibility.	De snelste schade van dichtbij: katars, twee dolken, gif en onzichtbaarheid.
+Rebirth, Assassin Cross	Wedergeboorte, Assassin Cross
+Where: the Assassin guild in the desert near Morroc (entrance moc_fild16 205,296), Guildsman (in_moc_16 19,33).	Waar: het gilde van de Assassins in de woestijn bij Morroc (ingang moc_fild16 205,296), Guildsman (in_moc_16 19,33).
+Trials: questions, a hunt for the named monsters and the way to the guild master past the traps.	Proeven: vragen, jacht op de genoemde monsters en de weg langs vallen naar de gildemeester.
+Reward: a weapon (a katar or a dagger) and a Necklace of Oblivion, given at the end.	Beloning: een wapen (een katar of een dolk) en een Necklace of Oblivion, die je aan het eind krijgt.
+Katar Mastery: more damage with a katar.	Katar Mastery: meer schade met een katar.
+Sonic Blow: eight hits at once.	Sonic Blow: acht klappen tegelijk.
+Righthand and Lefthand Mastery: two weapons.	Righthand en Lefthand Mastery: twee wapens.
+Cloaking: walking invisible along the walls.	Cloaking: onzichtbaar langs muren lopen.
+Grimtooth: a ranged hit from hiding.	Grimtooth: een aanval op afstand vanuit je schuilplek.
+Enchant Poison and Venom Splasher: poison.	Enchant Poison en Venom Splasher: gif.
+Katar: Jur [2] from level 18, Katar [1] and Jamadhar from level 33. Sold in Morroc (morocc_in 141,67).	Katar: Jur [2] vanaf level 18, Katar [1] en Jamadhar vanaf level 33. Te koop in Morroc (morocc_in 141,67).
+Two daggers: Gladius [2], Damascus [1].	Twee dolken: Gladius [2], Damascus [1].
+^0000FFRebirth, Assassin Cross^000000	^0000FFWedergeboorte, Assassin Cross^000000
+Soul Destroyer: a ranged hit with strength and magic together.	Soul Destroyer: een klap op afstand met kracht en magie samen.
+Meteor Assault: hits everyone around.	Meteor Assault: raakt iedereen rondom.
+Deadly Poison Enchantment: a deadly poison on the weapon.	Deadly Poison Enchantment: een dodelijk gif op het wapen.
+Advanced Katar Mastery: an even stronger katar.	Advanced Katar Mastery: een nog sterkere katar.
+^0000FFThe Rogue^000000	^0000FFRogue^000000
+A trickster: steals, copies the skills of others, undresses the enemy and shoots a bow.	Vol trucs: steelt, kopieert skills van anderen, kleedt de vijand uit en schiet met een boog.
+Rebirth, Stalker	Wedergeboorte, Stalker
+Where: the Rogue guild near the Pharos lighthouse (entrance cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).	Waar: het gilde van de Rogues bij de vuurtoren Pharos (ingang cmd_fild07 193,117), Rogue Guildsman (in_rogue 363,122).
+A fee of 10,000 zeny and four kinds of items, 10 of each (for example Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).	Een bijdrage van 10.000 zeny en vier soorten items, van elk 10 (bijvoorbeeld Blue Herb, Skel-Bone, Decayed Nail, Horrendous Mouth).
+Trials: questions and a walk through fields of monsters to one of the guild members.	Proeven: vragen en een tocht door velden vol monsters naar een van de gildeleden.
+At job level 50 the reward is better: Gladius [3].	Bij job-level 50 is de beloning beter: Gladius [3].
+Back Stab: a strong hit in the back.	Back Stab: een harde steek in de rug.
+Gank: steals with every hit.	Gank: steelt bij elke treffer.
+Mug: steals zeny.	Mug: steelt zeny.
+Divest: four skills that take off the weapon, the shield, the armor and the helm.	Divest: vier skills die wapen, schild, bepantsering en helm afnemen.
+Intimidate: copies a skill of the enemy.	Intimidate: kopieert een skill van de vijand.
+Stalk: walk hidden.	Stalk: verborgen lopen.
+Haggle: discounts in shops.	Haggle: korting in winkels.
+Dagger: Gladius [2], Damascus [1]. Sword: Haedonggum [1]. Bow: Gakkung Bow [1].	Dolk: Gladius [2], Damascus [1]. Zwaard: Haedonggum [1]. Boog: Gakkung Bow [1].
+Thief Clothes or Chain Mail, Buckler, Boots, Manteau.	Thief Clothes of Chain Mail, Buckler, Boots, Manteau.
+^0000FFRebirth, Stalker^000000	^0000FFWedergeboorte, Stalker^000000
+Divest All: takes everything off at once.	Divest All: neemt alles in één keer af.
+Preserve: keeps the copied skill.	Preserve: houdt de gekopieerde skill.
+Counter Instinct: returns magic and hits.	Counter Instinct: kaatst magie en klappen terug.
+Stealth: you stay unseen at the cost of SP.	Stealth: je blijft ongezien ten koste van SP.
+^0000FFThe Mage^000000	^0000FFMage^000000
+Huge spell damage from afar. Little health, so keep your distance and choose the element the monster is weak to.	Enorme spreukschade van ver. Weinig gezondheid, dus houd afstand en kies het element waar het monster zwak voor is.
+Where: Geffen, the Mage guild, Mage Guildsman (geffen_in 164,124).	Waar: Geffen, het gilde van de Mage, Mage Guildsman (geffen_in 164,124).
+What to do: brew the needed solution in the Mixing Machine (geffen_in 164,112). The recipe is on the Bookshelf nearby (geffen_in 177,112).	Wat te doen: brouw de gevraagde oplossing in de Mixing Machine (geffen_in 164,112). Het recept staat vlakbij in de Bookshelf (geffen_in 177,112).
+You need Jellopy, Fluff, Milk and a solvent from Payon (Dollshoi, pay_arche 122,100) or Morroc (Ponka-Hontas, moc_ruins 91,150); it costs 50 zeny.	Je hebt Jellopy, Fluff, Milk nodig en een oplosmiddel uit Payon (Dollshoi, pay_arche 122,100) of Morroc (Ponka-Hontas, moc_ruins 91,150); het kost 50 zeny.
+Fire Bolt, Cold Bolt and Lightning Bolt: one target, three elements.	Fire Bolt, Cold Bolt en Lightning Bolt: één doel, drie elementen.
+Fire Wall: a wall of fire holds monsters back.	Fire Wall: een vuurmuur houdt monsters tegen.
+Soul Strike: a fast ghost hit, good against undead.	Soul Strike: een snelle spookklap, goed tegen ondoden.
+Frost Diver: freezes.	Frost Diver: bevriest.
+Stone Curse: turns to stone.	Stone Curse: verandert in steen.
+Safety Wall: protection from close attacks.	Safety Wall: bescherming tegen aanvallen van dichtbij.
+Increase SP Recovery: SP comes back faster.	Increase SP Recovery: SP komt sneller terug.
+Staves: Rod [3], Wand [2] and Staff [2] from level 12, Arc Wand [1] from level 24. Sold in Geffen (geffen_in 30,178).	Staven: Rod [3], Wand [2] en Staff [2] vanaf level 12, Arc Wand [1] vanaf level 24. Te koop in Geffen (geffen_in 30,178).
+Eden: Eden Staff I from level 26 (MATK +125, INT +2), II from 40, III from 70 (a reward for the Eden courses).	Eden: Eden Staff I vanaf level 26 (MATK +125, INT +2), II vanaf 40, III vanaf 70 (beloning voor de Eden-cursussen).
+The most interesting part starts with the second profession. You need job level 40 (you can train up to 50) and no free skill points. Wizard: the strongest area magic. Sage: elements for weapons and the fight against mages.	Het leukste begint bij het tweede beroep. Je hebt job-level 40 nodig (je kunt doortrainen tot 50) en geen vrije skillpunten. Wizard: de sterkste gebiedsmagie. Sage: elementen voor wapens en de strijd tegen magiërs.
+The Wizard	Wizard
+The Sage	Sage
+^0000FFThe Wizard^000000	^0000FFWizard^000000
+Covers a whole screen with spells. Needed where there are many monsters.	Bedekt het hele scherm met spreuken. Nodig waar veel monsters zijn.
+Rebirth, High Wizard	Wedergeboorte, High Wizard
+Where: the Geffen tower, Wizard Guildsman (gef_tower 111,37).	Waar: de toren van Geffen, Wizard Guildsman (gef_tower 111,37).
+Items: 10 of each Red, Blue and Yellow Gemstone, or 5 of each Red Blood, Crystal Blue, Green Live and Wind of Verdure.	Items: van elk 10 Red, Blue en Yellow Gemstone, of van elk 5 Red Blood, Crystal Blue, Green Live en Wind of Verdure.
+Then: questions about magic and an arena fight with monsters of different elements.	Daarna: vragen over magie en een arenagevecht met monsters van verschillende elementen.
+Reward: 6 Blue Potion.	Beloning: 6 Blue Potion.
+Storm Gust: a blizzard, freezes.	Storm Gust: een sneeuwstorm, bevriest.
+Lord of Vermilion: lightning over an area.	Lord of Vermilion: bliksem over een gebied.
+Meteor Storm: meteors, stun.	Meteor Storm: meteoren, verdoving.
+Jupiter Thunder: a strong hit on one target.	Jupiter Thunder: een harde klap op één doel.
+Quagmire: a swamp, slows down.	Quagmire: een moeras, vertraagt.
+Ice Wall and Fire Pillar: a defense and a trap.	Ice Wall en Fire Pillar: een verdediging en een val.
+Heaven's Drive: earth, hits the hidden too.	Heaven's Drive: aarde, raakt ook wie verborgen is.
+^0000FFRebirth, High Wizard^000000	^0000FFWedergeboorte, High Wizard^000000
+Mystical Amplification: the next spell is stronger.	Mystical Amplification: de volgende spreuk is sterker.
+Napalm Vulcan: a ghost hit with a curse.	Napalm Vulcan: een spookklap met een vloek.
+Gravitation: a gravity field.	Gravitation: een zwaartekrachtveld.
+Soul Drain: gives SP back for kills.	Soul Drain: geeft SP terug voor gedode vijanden.
+Ganbantein: removes the traps and areas of others.	Ganbantein: verwijdert vallen en gebieden van anderen.
+^0000FFThe Sage^000000	^0000FFSage^000000
+A learned mage: casts while walking, gives weapons an element and breaks the magic of others.	Geleerde magie: spreekt spreuken uit tijdens het lopen, geeft wapens een element en breekt de magie van anderen.
+Rebirth, Scholar	Wedergeboorte, Scholar
+Where: Juno, the academy (yuno_in03 154,35).	Waar: Juno, de academie (yuno_in03 154,35).
+A fee of 70,000 zeny. Free at job level 50; an Old Magicbook and a Necklace of Wisdom lower the price.	Een bijdrage van 70.000 zeny. Gratis bij job-level 50; een Old Magicbook en een Necklace of Wisdom verlagen de prijs.
+Trials: a written exam, a fight and an essay for a professor: 1 of each Feather of Birds, Animal Skin, Trunk, Squid Ink and Empty Bottle.	Proeven: een schriftelijk examen, een gevecht en een opstel voor een professor: van elk 1 Feather of Birds, Animal Skin, Trunk, Squid Ink en Empty Bottle.
+Reward: a Book.	Beloning: a Book.
+Hindsight: casts bolts by itself while you hit.	Hindsight: spreekt vanzelf bolts uit terwijl je slaat.
+Endow Blaze, Tsunami, Tornado, Quake: an element for the weapon of an ally.	Endow Blaze, Tsunami, Tornado, Quake: een element voor het wapen van een bondgenoot.
+Volcano, Deluge, Whirlwind: elemental areas.	Volcano, Deluge, Whirlwind: elementgebieden.
+Free Cast: you can walk while casting.	Free Cast: je kunt lopen terwijl je een spreuk uitspreekt.
+Dispel and Spell Break: removes buffs, interrupts a spell.	Dispel en Spell Break: haalt buffs weg, onderbreekt een spreuk.
+Dragonology: stronger against dragons.	Dragonology: sterker tegen draken.
+Book: Book [3], Bible [2] from level 27. Staff: Arc Wand [1].	Boek: Book [3], Bible [2] vanaf level 27. Staf: Arc Wand [1].
+^0000FFRebirth, Scholar^000000	^0000FFWedergeboorte, Scholar^000000
+Double Casting: a bolt twice.	Double Casting: een bolt twee keer.
+Fiber Lock: wraps the target in a web.	Fiber Lock: wikkelt het doel in een web.
+Soul Exhale: exchanges SP with an ally.	Soul Exhale: wisselt SP met een bondgenoot.
+Mind Breaker: lowers magic defense.	Mind Breaker: verlaagt de magische verdediging.
+Blinding Mist: a fog that bothers shooters.	Blinding Mist: een mist die schutters hindert.
+^0000FFSpecial professions^000000	^0000FFSpeciale beroepen^000000
+The Soul Linker	Soul Linker
+The Ninja	Ninja
+The Star Gladiator	Star Gladiator
+The Super Novice	Super Novice
+The Gunslinger	Gunslinger
+^0000FFThe Soul Linker^000000	^0000FFSoul Linker^000000
+Calls guardian spirits: each spirit makes one profession of an ally stronger. Fights with Esma magic. Starts as a Taekwon.	Roept beschermgeesten op: elke geest maakt één beroep van een bondgenoot sterker. Vecht met Esma-magie. Begint als Taekwon.
+First become a Taekwon Kid: Payon, Phoenix (payon 157,141). You need job level 9 and no free skill points; gain one more base level and come back to him.	Word eerst Taekwon Kid: Payon, Phoenix (payon 157,141). Je hebt job-level 9 nodig en geen vrije skillpunten; haal nog één base-level en kom bij hem terug.
+Then job level 40 and no free skill points.	Daarna job-level 40 en geen vrije skillpunten.
+Where: Morroc, Kid (morocc_in 174,30).	Waar: Morroc, Kid (morocc_in 174,30).
+Items: 1 of each 3carat Diamond, Witherless Rose and Immortal Heart.	Items: van elk 1 3carat Diamond, Witherless Rose en Immortal Heart.
+Then talk to the Lost Soul and to Kid once more.	Praat dan met Lost Soul en nog een keer met Kid.
+Spirit of ...: a spirit for each profession, opens new abilities for it.	Spirit of ...: een geest voor elk beroep, opent er nieuwe mogelijkheden voor.
+Kaizel: brings back to life after death.	Kaizel: brengt na de dood weer tot leven.
+Kahai: heals with every hit for SP.	Kahai: geneest met elke klap voor SP.
+Kaite: reflects magic.	Kaite: kaatst magie terug.
+Estin, Estern and Esma: spirit magic.	Estin, Estern en Esma: geestmagie.
+Eska and Esk: make monsters stronger or weaker.	Eska en Esk: maken monsters sterker of zwakker.
+Staff: Staff [2] from level 12, Arc Wand [1] from level 24.	Staf: Staff [2] vanaf level 12, Arc Wand [1] vanaf level 24.
+While you are a Taekwon, fight without a weapon.	Zolang je Taekwon bent, vecht je zonder wapen.
+There is no next profession and no rebirth for this one. Train up to base level 99 and collect equipment.	Dit beroep heeft geen volgend beroep en geen wedergeboorte. Train door tot base-level 99 en verzamel uitrusting.
+^0000FFThe Ninja^000000	^0000FFNinja^000000
+Throws shurikens, kunais and zeny, hides in shadows and casts three elements. Can be built for strength, dexterity or magic.	Gooit shurikens, kunais en zeny, verstopt zich in schaduwen en gebruikt drie elementen. Kan gaan voor kracht, behendigheid of magie.
+Where: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).	Waar: Alberta, Akagi (alberta 30,65). He takes you to Cougar Gai (que_ng 30,65).
+Conditions: a Novice of job level 10 with no free skill points.	Voorwaarden: een Novice met job-level 10 zonder vrije skillpunten.
+Items: 5 Cyfar and 1 Phracon for the Suspicious Guy in Einbroch (einbroch 184,194). Return to Cougar Gai with his answer.	Items: 5 Cyfar en 1 Phracon voor Suspicious Guy in Einbroch (einbroch 184,194). Ga met zijn antwoord terug naar Cougar Gai.
+Reward: Ashura.	Beloning: Ashura.
+Throw Shuriken and Throw Kunai: ranged attacks.	Throw Shuriken en Throw Kunai: aanvallen op afstand.
+Throw Fuuma Shuriken: a big shuriken over an area.	Throw Fuuma Shuriken: een grote shuriken over een gebied.
+Throw Zeny: damage for zeny.	Throw Zeny: schade voor zeny.
+Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: fire, ice and wind at one target.	Crimson Fire Blossom, Lightning Spear of Ice, Wind Blade: vuur, ijs en wind op één doel.
+Shadow Jump and Cast-off Ciceda Shell: a dash in the shadow and a dodge.	Shadow Jump en Cast-off Ciceda Shell: een sprong in de schaduw en een ontwijking.
+Final Strike: a hit that costs almost all your health.	Final Strike: een klap die bijna al je gezondheid kost.
+Ninja daggers: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara makes them from materials (que_ng 72,34).	Ninjadolken: Ashura [3], Murasame [1], Hakujin. Craftsman Kaibara maakt ze van materialen (que_ng 72,34).
+Big shuriken: Fuuma Shuriken Daisharin [3] from level 42.	Grote shuriken: Fuuma Shuriken Daisharin [3] vanaf level 42.
+Arm Guard from level 20, Thief Clothes, Shoes, Muffler. A stock of shurikens and kunais.	Arm Guard vanaf level 20, Thief Clothes, Shoes, Muffler. Een voorraad shurikens en kunais.
+^0000FFThe Star Gladiator^000000	^0000FFStar Gladiator^000000
+A Taekwon fighter helped by the Sun, the Moon and the Stars. On the chosen maps and against the chosen monsters hits much harder.	Taekwon-gevecht met hulp van de Zon, de Maan en de Sterren. Slaat op de gekozen kaarten en tegen de gekozen monsters veel harder.
+Where: Payon, MooHyun (payon 215,102).	Waar: Payon, MooHyun (payon 215,102).
+Items for the man in Comodo (comodo 172,231): 1 of each Flame Heart, Mystic Frozen, Rough Wind and Great Nature.	Items voor de man in Comodo (comodo 172,231): van elk 1 Flame Heart, Mystic Frozen, Rough Wind en Great Nature.
+Then the three gladiators: of the Sun, the Moon and the Stars. The last one needs 1 Star Crumb and 1 Star Dust.	Daarna de drie gladiatoren: van de Zon, de Maan en de Sterren. De laatste heeft 1 Star Crumb en 1 Star Dust nodig.
+Feeling of the Sun, Moon and Stars: remembers three maps.	Feeling of the Sun, Moon and Stars: onthoudt drie kaarten.
+Hatred: remembers three enemies.	Hatred: onthoudt drie vijanden.
+Warmth: waves of heat around you, hit and push away.	Warmth: hittegolven om je heen, raken en duwen weg.
+Wrath: more damage to the remembered enemies.	Wrath: meer schade aan de onthouden vijanden.
+Demon of the Sun, Moon and Stars: very fast hits.	Demon of the Sun, Moon and Stars: heel snelle klappen.
+Blessing: more experience on your maps.	Blessing: meer ervaring op jouw kaarten.
+Book: Book [3] from level 14, Bible [2], Tablet [1] from level 27.	Boek: Book [3] vanaf level 14, Bible [2], Tablet [1] vanaf level 27.
+You can go without a weapon too: the kicks still work.	Zonder wapen kan ook: de trappen werken gewoon.
+Adventurer's Suit or Mantle, Guard, Boots, Manteau.	Adventurer's Suit of Mantle, Guard, Boots, Manteau.
+^0000FFThe Super Novice^000000	^0000FFSuper Novice^000000
+A Novice who stayed a Novice but learned the skills of all first professions. Weak at the start, but the most versatile.	Een Novice die Novice is gebleven, maar de skills van alle eerste beroepen heeft geleerd. Zwak aan het begin, maar het veelzijdigst.
+Where: Aldebaran, Tozel (aldeba_in 223,167).	Waar: Aldebaran, Tozel (aldeba_in 223,167).
+Conditions: base level 45 and job level 10, no free skill points.	Voorwaarden: base-level 45 en job-level 10, geen vrije skillpunten.
+Items: 30 Resin and 30 Sticky Mucus.	Items: 30 Resin en 30 Sticky Mucus.
+You get a cart from the Kafra in Aldebaran (aldebaran 54,238) for 1,900 zeny, you need the Pushcart skill.	Een kar krijg je bij de Kafra in Aldebaran (aldebaran 54,238) voor 1.900 zeny, je hebt de skill Pushcart nodig.
+Almost all the skills of the Swordman, Mage, Archer, Acolyte, Merchant and Thief.	Bijna alle skills van Swordman, Mage, Archer, Acolyte, Merchant en Thief.
+A good start: Bash, Double Attack, Improve Dodge.	Een goed begin: Bash, Double Attack, Improve Dodge.
+To support yourself: Heal, Blessing, Increase AGI.	Om jezelf te steunen: Heal, Blessing, Increase AGI.
+Or a mage: Fire Bolt, Cold Bolt, Lightning Bolt.	Of als magiër: Fire Bolt, Cold Bolt, Lightning Bolt.
+There are not enough points for everything, choose one way.	Er zijn niet genoeg punten voor alles, kies één weg.
+Weapons only for Novices: Cinquedea [1] and Town Sword [1] from level 30 (alberta_in 175,97; aldeba_in 22,47).	Wapens alleen voor Novices: Cinquedea [1] en Town Sword [1] vanaf level 30 (alberta_in 175,97; aldeba_in 22,47).
+From level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).	Vanaf level 40 Super Novice Hat, Novice Shield [1], Novice Manteau [1], Novice Shoes [1] (Lighthalzen, lhz_in02 286,95).
+Before level 45 a Main Gauche [3] dagger, Adventurer's Suit, Guard.	Voor level 45 de dolk Main Gauche [3], Adventurer's Suit, Guard.
+^0000FFThe Gunslinger^000000	^0000FFGunslinger^000000
+A shooter with revolvers, a rifle, a shotgun, a gatling gun and a grenade launcher. Saves coins and spends them on strong moves.	Schiet met revolvers, een geweer, een hagelgeweer, een gatling en een granaatwerper. Spaart munten en geeft ze uit aan sterke technieken.
+Where: Master Miller (que_ng 152,167).	Waar: Master Miller (que_ng 152,167).
+Conditions: a Novice of job level 10 with the basic skills learned.	Voorwaarden: een Novice met job-level 10 die de basisskills heeft geleerd.
+Carry a letter to Payon, to The Wise Bull Horn (payon 184,65).	Breng een brief naar Payon, naar The Wise Bull Horn (payon 184,65).
+Items for him: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, then 1 Milk.	Items voor hem: 10 Shell, 3 Feather, 1 Trunk, 3 Zargon, 3 Green Herb, dan 1 Milk.
+Reward: a Six Shooter or a Branch.	Beloning: een Six Shooter of een Branch.
+Flip the Coin: a coin for the moves.	Flip the Coin: een munt voor de technieken.
+Chain Action: two shots at once, revolver.	Chain Action: twee schoten tegelijk, revolver.
+Rapid Shower and Desperado: a burst at the target and around you, revolver.	Rapid Shower en Desperado: een salvo op het doel en om je heen, revolver.
+Tracking and Piercing Shot: accurate rifle shots.	Tracking en Piercing Shot: nauwkeurige geweerschoten.
+Full Buster and Spread Attack: shotgun.	Full Buster en Spread Attack: hagelgeweer.
+Gatling Fever: the fire rate of the gatling gun.	Gatling Fever: de vuursnelheid van de gatling.
+Ground Drift: mines from the grenade launcher.	Ground Drift: mijnen uit de granaatwerper.
+Rifle: Branch [3] from level 1, Cyclone [1] from level 24.	Geweer: Branch [3] vanaf level 1, Cyclone [1] vanaf level 24.
+Revolver: Six Shooter, Crimson Bolt [1] from level 35.	Revolver: Six Shooter, Crimson Bolt [1] vanaf level 35.
+Gatling gun: Rolling Stone [1] from level 14, Black Rose [1] from level 35.	Gatling: Rolling Stone [1] vanaf level 14, Black Rose [1] vanaf level 35.
+Sold in Alberta (alberta_in 176,81) and Izlude (izlude_in 72,102). Buy bullets there too.	Te koop in Alberta (alberta_in 176,81) en Izlude (izlude_in 72,102). Koop daar ook kogels.
+Adventurer's Suit, Boots, Muffler; guns do not need a shield.	Adventurer's Suit, Boots, Muffler; vuurwapens hebben geen schild nodig.
+^0000FFTraveler's guide^000000	^0000FFGids voor de reiziger^000000
+I will help you get anywhere. Where are we going?	Ik help je overal te komen. Waar gaan we heen?
+Big cities	Grote steden
+Distant lands	Verre landen
+By airship	Met het luchtschip
+Islands and special places	Eilanden en bijzondere plekken
+The New World	De Nieuwe Wereld
+^0000FFBig cities^000000	^0000FFGrote steden^000000
+Near cities, by Kafra	Nabije steden, met Kafra
+The other cities, faster	De andere steden, sneller
+On foot	Te voet
+^0000FFNear cities, by Kafra^000000	^0000FFNabije steden, met Kafra^000000
+Kafra is the fastest way. She stands at every gate of Prontera. Prices from Prontera:	Kafra is de snelste manier. Ze staat bij elke poort van Prontera. Prijzen vanaf Prontera:
+Geffen, Payon, Morroc: 1,200 zeny each.	Geffen, Payon, Morroc: elk 1.200 zeny.
+Alberta: 1,800 zeny. Cheaper by ship from Izlude: Edgar (izlude 182,195), 250 zeny.	Alberta: 1.800 zeny. Goedkoper per schip vanaf Izlude: Edgar (izlude 182,195), 250 zeny.
+Aldebaran: Izlude, then Aldebaran, 2,400 zeny in all.	Aldebaran: Izlude, dan Aldebaran, samen 2.400 zeny.
+Juno: one more change in Aldebaran, 3,600 zeny in all.	Juno: nog een overstap in Aldebaran, samen 3.600 zeny.
+Comodo: through Morroc, 3,000 zeny in all.	Comodo: via Morroc, samen 3.000 zeny.
+Umbala: through Morroc and Comodo, 4,800 zeny in all.	Umbala: via Morroc en Comodo, samen 4.800 zeny.
+^0000FFThe other cities, faster^000000	^0000FFDe andere steden, sneller^000000
+Einbroch, Lighthalzen, Hugel: an airship to Juno, then the domestic flight.	Einbroch, Lighthalzen, Hugel: een luchtschip naar Juno, dan de binnenlandse vlucht.
+Einbech: the train from Einbroch, 200 zeny.	Einbech: de trein vanaf Einbroch, 200 zeny.
+Rachel: the international airship, then one map on foot.	Rachel: het internationale luchtschip, dan één kaart te voet.
+Veins: on foot from Rachel.	Veins: te voet vanaf Rachel.
+Lutie: Mr. Claus in Aldebaran (168,168), free.	Lutie: Mr. Claus in Aldebaran (168,168), gratis.
+Niflheim: on foot from Umbala.	Niflheim: te voet vanaf Umbala.
+^0000FFOn foot^000000	^0000FFTe voet^000000
+^0000FFDistant lands^000000	^0000FFVerre landen^000000
+Ships from Alberta, 10,000 zeny each, no quests needed:	Schepen vanaf Alberta, elk 10.000 zeny, geen quests nodig:
+Rock Ridge: Karam Pucci (240,103), only at base level 99 and job level 70.	Rock Ridge: Karam Pucci (240,103), alleen met base-level 99 en job-level 70.
+^0000FFBy airship^000000	^0000FFMet het luchtschip^000000
+Any flight costs 1,200 zeny or 1 Free Ticket for Flyship.	Elke vlucht kost 1.200 zeny of 1 Free Ticket for Flyship.
+International: Izlude, Juno, Rachel. Boarding in Izlude (201,54).	Internationaal: Izlude, Juno, Rachel. Instappen in Izlude (201,54).
+Domestic: Juno, Einbroch, Lighthalzen, Hugel. You choose the flight in the Juno airport from the Airport Staff.	Binnenlands: Juno, Einbroch, Lighthalzen, Hugel. De vlucht kies je op het vliegveld van Juno bij het Airport Staff.
+^0000FFIslands and special places^000000	^0000FFEilanden en bijzondere plekken^000000
+Malangdo: Dolangmal in Prontera (114,77) or Odgnalam in Izlude (182,192) and Alberta (200,151), 1,000 zeny.	Malangdo: Dolangmal in Prontera (114,77) of Odgnalam in Izlude (182,192) en Alberta (200,151), 1.000 zeny.
+Turtle Island: first ask Grandpa Turtle for the way (alberta_in 23,104), then Sailor in Alberta (247,122), 10,000 zeny.	Turtle Island: vraag eerst Grandpa Turtle de weg (alberta_in 23,104), dan Sailor in Alberta (247,122), 10.000 zeny.
+Jawaii: Honeymoon Helper in Izlude (171,185), only for married couples, 100,000 zeny.	Jawaii: Honeymoon Helper in Izlude (171,185), alleen voor getrouwde stellen, 100.000 zeny.
+^0000FFThe New World^000000	^0000FFDe Nieuwe Wereld^000000
+Teleporting cats of mid_camp	Teleportkatten van mid_camp
+Splendide, Manuk, Mora, Eclage and El Dicastes lie beyond the Rift. The short way, from level 70:	Splendide, Manuk, Mora, Eclage en El Dicastes liggen voorbij de Scheur. De korte weg, vanaf level 70:
+Eden Teleport Officer in Prontera (124,76) takes you to the Eden headquarters.	Eden Teleport Officer in Prontera (124,76) brengt je naar het Eden-hoofdkwartier.
+Cat Paw Agent (moc_para01 44,19): help the merchants and pay 50,000 zeny.	Cat Paw Agent (moc_para01 44,19): help de handelaren en betaal 50.000 zeny.
+Cat (moc_fild20 368,197) takes you further.	Cat (moc_fild20 368,197) brengt je verder.
+Cat Paw Agent (moc_fild22b 182,179): choose To the other world!, and you are in the mid_camp camp.	Cat Paw Agent (moc_fild22b 182,179): kies To the other world! en je bent in het kamp mid_camp.
+The long way: the Ash Vacuum quest, start with the Recruiter for the Brave in Prontera castle (prt_castle 83,67).	De lange weg: de quest Ash Vacuum, begin bij Recruiter for the Brave in het kasteel van Prontera (prt_castle 83,67).
+^0000FFTeleporting cats of mid_camp^000000	^0000FFTeleportkatten van mid_camp^000000
+Splendide or Manuk: cat No.4 (mid_camp 207,234), 10,000 zeny.	Splendide of Manuk: kat No.4 (mid_camp 207,234), 10.000 zeny.
+Mora: cat No.3 (spl_fild02 53,242), 55,000 zeny.	Mora: kat No.3 (spl_fild02 53,242), 55.000 zeny.
+Eclage: cat No.2 (bif_fild02 293,325), 15,000 zeny. At the gate fill in the papers with the Immigration Officer (ecl_fild01 111,320).	Eclage: kat No.2 (bif_fild02 293,325), 15.000 zeny. Vul bij de poort de papieren in bij Immigration Officer (ecl_fild01 111,320).
+El Dicastes: cat No.5 (man_fild02 135,49), 20,000 zeny. You need the Ring of the Ancient Wise King and an invitation.	El Dicastes: kat No.5 (man_fild02 135,49), 20.000 zeny. Je hebt de Ring of the Ancient Wise King en een uitnodiging nodig.
+^0000FFAdventurer's guide^000000	^0000FFGids voor de avonturier^000000
+Looking for a fight and a good loot? Ask me!	Zoek je strijd en goede buit? Vraag het mij!
+Free entry	Vrije toegang
+Paid entry	Betaalde toegang
+Entry after a quest	Toegang na een quest
+Where to get quests	Waar je quests krijgt
+^0000FFFree entry^000000	^0000FFVrije toegang^000000
+Just come. See your coordinates with the /where command.	Ga er gewoon heen. Je coördinaten zie je met het commando /where.
+Ant Hell: the fields of Morroc, moc_fild04 219,327 and moc_fild15 258,253	Ant Hell: de velden van Morroc, moc_fild04 219,327 en moc_fild15 258,253
+Byalan (Izlude Dungeon): the island, izlu2dun 108,83	Byalan (Izlude Dungeon): het eiland, izlu2dun 108,83
+Prontera Labyrinth: prt_fild01 136,373 or mjolnir_12 44,17	Prontera Labyrinth: prt_fild01 136,373 of mjolnir_12 44,17
+Geffen Dungeon: the Geffen tower, gef_tower 153,28	Geffen Dungeon: de toren van Geffen, gef_tower 153,28
+Orc Dungeon: gef_fild10, through the orc village in_orcs01	Orc Dungeon: gef_fild10, door het orkendorp in_orcs01
+Glast Heim: gef_fild06 20,304, then glast_01	Glast Heim: gef_fild06 20,304, dan glast_01
+Pyramid: moc_ruins 54,161	Piramide: moc_ruins 54,161
+Sphinx: moc_fild19 98,99	Sfinx: moc_fild19 98,99
+Clock Tower and Aldebaran Dungeon: aldebaran 139,135	Clock Tower en Aldebaran Dungeon: aldebaran 139,135
+Comodo Caves: comodo 176,358; 25,214; 332,175, and the fields of Comodo and Umbala	Comodo Caves: comodo 176,358; 25,214; 332,175 en de velden van Comodo en Umbala
+Juperos: yuno_fild07, then the cave jupe_cave	Juperos: yuno_fild07, dan de grot jupe_cave
+Moscovia Dungeon, floor 1: mosk_fild02 190,257	Moscovia Dungeon, verdieping 1: mosk_fild02 190,257
+Brasilis Dungeon: the open hatch in bra_in01 206,188	Brasilis Dungeon: het open luik in bra_in01 206,188
+^0000FFPaid entry^000000	^0000FFBetaalde toegang^000000
+Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5,000 zeny; after the quest from the Guide in the tower 3,000 zeny.	Thanatos Tower: Tower Keeper (hu_fild01 140,163), 5.000 zeny; na de quest van de Guide in de toren 3.000 zeny.
+Turtle Island: Sailor (alberta 247,122), 10,000 zeny. You need the quest, see Entry after a quest.	Turtle Island: Sailor (alberta 247,122), 10.000 zeny. Je hebt de quest nodig, zie Toegang na een quest.
+Gefenia: Geovani (prontera 154,198), free.	Gefenia: Geovani (prontera 154,198), gratis.
+^0000FFEntry after a quest^000000	^0000FFToegang na een quest^000000
+Culvert (Prontera Sewers): join the volunteers. Start: Recruiter (prt_in 88,105). Entrance: Culvert Guardian (prt_fild05 270,212).	Culvert (Prontera Sewers): sluit je aan bij de vrijwilligers. Start: Recruiter (prt_in 88,105). Ingang: Culvert Guardian (prt_fild05 270,212).
+Turtle Island: the Turtle Island quest. Start: Grandpa Turtle (alberta_in 23,104), then Sailor (alberta 247,122).	Turtle Island: de quest van Turtle Island. Start: Grandpa Turtle (alberta_in 23,104), dan Sailor (alberta 247,122).
+Amatsu Dungeon: the Amatsu quest and a Feudal Lord Permit in the bag. Start: Gate Soldier (amatsu 164,174). Entrance: Soldier (ama_in02 115,177).	Amatsu Dungeon: de quest van Amatsu en een Feudal Lord Permit in je tas. Start: Gate Soldier (amatsu 164,174). Ingang: Soldier (ama_in02 115,177).
+Hidden Temple (Hellion, gef_dun03): a Complete Tablet in the bag. Entrance: Hidden Cave (gef_fild09 296,59), the Eye of Hellion quest.	Hidden Temple (Hellion, gef_dun03): een Complete Tablet in je tas. Ingang: Hidden Cave (gef_fild09 296,59), de quest Eye of Hellion.
+Kiel Hyre Factory: the Kiel Hyre quest. Start: Pub Master (yuno_in01 35,179). Entrance: Grave (yuno_fild08 72,170).	Kiel Hyre Factory: de quest Kiel Hyre. Start: Pub Master (yuno_in01 35,179). Ingang: Grave (yuno_fild08 72,170).
+Bio Lab: wear Grandpa Beard, Geek Glasses and Laboratory Permit (the lhz_cube quest). Entrance: Regenschirm Guard (lhz_in01 25,141).	Bio Lab: draag Grandpa Beard, Geek Glasses en Laboratory Permit (de quest lhz_cube). Ingang: Regenschirm Guard (lhz_in01 25,141).
+Rachel Sanctuary: the Rachel temple quest. Start: Nemma (ra_temple 116,174). Entrance: ra_temin 28,319.	Rachel Sanctuary: de quest van de tempel van Rachel. Start: Nemma (ra_temple 116,174). Ingang: ra_temin 28,319.
+Moscovia Dungeon, floors 2-3: 40 Pestle, level 60+ (the Baba Yaga quest). Start: Csar Alexsay III (mosk_in 131,92). Entrance: Baba Yaga (mosk_in 215,46).	Moscovia Dungeon, verdieping 2-3: 40 Pestle, level 60+ (de quest Baba Yaga). Start: Csar Alexsay III (mosk_in 131,92). Ingang: Baba Yaga (mosk_in 215,46).
+Nameless Island and the Monastery: the Nameless Island quest. Start: on the international airship (airplane_01). The boat: ve_fild07 125,128.	Nameless Island en het klooster: de quest van Nameless Island. Start: op het internationale luchtschip (airplane_01). De boot: ve_fild07 125,128.
+The Thor Volcano camp: the Thor Volcano quest. Start: High Priest Zhed (ra_temin 277,159).	Het kamp bij Thor Volcano: de quest Thor Volcano. Start: High Priest Zhed (ra_temin 277,159).
+Nidhoggur's Nest: the Splendide quest. Start: Splendide Guard (spl_in01 32,306). The trace: spl_fild01 375,109.	Nidhoggur's Nest: de quest van Splendide. Start: Splendide Guard (spl_in01 32,306). Het spoor: spl_fild01 375,109.
+Scaraba Hole: wear the Ring of the Ancient Wise King, the El Dicastes quest. Start: Soldier (mid_campin 111,120). Entrance: sec_in02 16,43.	Scaraba Hole: draag de Ring of the Ancient Wise King, de quest van El Dicastes. Start: Soldier (mid_campin 111,120). Ingang: sec_in02 16,43.
+El Dicastes through Manuk: the Ring of the Ancient Wise King and an invitation. Start: Guard Aello (mid_campin 93,114). Entrance: Entrance Manager (manuk 321,182).	El Dicastes via Manuk: de Ring of the Ancient Wise King en een uitnodiging. Start: Guard Aello (mid_campin 93,114). Ingang: Entrance Manager (manuk 321,182).
+Krakatau Volcano: the Dewata legend (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Entrance: Gatekeeper (dewata 235,56).	Krakatau Volcano: de legende van Dewata (Shining Cendrawasih Feather). Start: dew_fild01 57,274. Ingang: Gatekeeper (dewata 235,56).
+Bangungot Hospital: the Malaya hospital quest. Start: Nurse (malaya 55,72). Entrance: Hospital Door (malaya 48,76).	Bangungot Hospital: de quest van het ziekenhuis van Malaya. Start: Nurse (malaya 55,72). Ingang: Hospital Door (malaya 48,76).
+^0000FFWhere to get quests^000000	^0000FFWaar je quests krijgt^000000
+The Eden Group: mission boards by level, see Where do I start?, The Eden Group.	De Eden-groep: opdrachtborden per level, zie Waar begin ik?, De Eden-groep.
+Hunting: the Eden boards and NPCs in the cities. Your progress is in the quest window, Alt+U.	Jacht: de Eden-borden en NPC's in de steden. Je voortgang staat in het questvenster, Alt+U.
+Boards with a description stand at the entrance to most dungeons.	Bij de ingang van de meeste kerkers staan borden met een beschrijving.
+^0000FFSpecial quests^000000	^0000FFBijzondere quests^000000
+You will not find these stories on any other server!	Deze verhalen vind je op geen enkele andere server!
+Services	Diensten
+Coins and tasks	Munten en taken
+Hats and weapons	Hoeden en wapens
+Essences	Essenties
+^0000FFServices^000000	^0000FFDiensten^000000
+The Sorceress (Prontera 139,173) changes the language of the game for the whole account.	De Sorceress (Prontera 139,173) verandert de taal van het spel voor het hele account.
+Blessing Master (Prontera 190,181): Blessing and Increase AGI of level 10, Magnificat, Gloria and Assumptio of level 5.	Blessing Master (Prontera 190,181): Blessing en Increase AGI van level 10, Magnificat, Gloria en Assumptio van level 5.
+Pets fight together with their master and give bonuses.	Huisdieren vechten samen met hun baasje en geven bonussen.
+^0000FFCoins and tasks^000000	^0000FFMunten en taken^000000
+Tasks of the Researcher	Taken van de onderzoeker
+Grandpa Panas	Opa Panas
+The Shady Dealer	De louche handelaar
+^0000FFTasks of the Researcher^000000	^0000FFTaken van de onderzoeker^000000
+You need: the materials the Researcher names.	Je hebt nodig: the materials the Researcher names.
+Reward: 1 Bronze Coin for each task, a new task once an hour.	Beloning: 1 Bronze Coin per taak, elk uur een nieuwe taak.
+The Exchanger (prt_in 232,30) changes coins: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, and back.	De Exchanger (prt_in 232,30) wisselt munten: 100 Bronze = 1 Silver, 100 Silver = 1 Gold, en terug.
+The Black Market (prt_in 252,20) trades for Bronze Coins.	De Black Market (prt_in 252,20) handelt voor Bronze Coins.
+^0000FFGrandpa Panas^000000	^0000FFOpa Panas^000000
+You need: 1 Candy, the Lost Child and Rachel Sanctuary quests done.	Je hebt nodig: 1 Candy, de quests Lost Child en Rachel Sanctuary voltooid.
+Reward: access to the Black Market.	Beloning: toegang tot de Black Market.
+Listen to the old man and find the soldier Stepan at the bridge (gef_fild13 204,253).	Luister naar de oude man en zoek soldaat Stepan bij de brug (gef_fild13 204,253).
+Find the grave of Ivan (orcsdun01 74,28) and return to Stepan.	Zoek het graf van Ivan (orcsdun01 74,28) en ga terug naar Stepan.
+Treat little Taras to a candy (rachel 191,57).	Trakteer kleine Taras op een snoepje (rachel 191,57).
+Talk to Danylo in the monastery (ra_temin 170,148).	Praat met Danylo in het klooster (ra_temin 170,148).
+Return to Grandpa Panas.	Ga terug naar opa Panas.
+^0000FFThe Shady Dealer^000000	^0000FFDe louche handelaar^000000
+You need: 1 Silver Coin.	Je hebt nodig: 1 Silver Coin.
+Reward: Jewel Box.	Beloning: Jewel Box.
+^0000FFHats and weapons^000000	^0000FFHoeden en wapens^000000
+The Peco Master	De Peco-meester
+The Bloody Branch	Bloody Branch
+The flying angel wings	De vliegende engelenvleugels
+The story of capoeira	Het verhaal van de capoeira
+The weeping widow	De huilende weduwe
+^0000FFThe Peco Master^000000	^0000FFDe Peco-meester^000000
+You need: 10,000 Peco Peco Feather, 1 Halo, 1 Gold and a Grand Peco Card to show.	Je hebt nodig: 10.000 Peco Peco Feather, 1 Halo, 1 Gold en een Grand Peco Card om te laten zien.
+Reward: Pecopeco Hairband.	Beloning: Pecopeco Hairband.
+You can hand the feathers over in parts, the master remembers how many he has taken.	Je kunt de veren in delen inleveren, de meester onthoudt hoeveel hij er al heeft.
+He only looks at the Grand Peco Card, the card stays with you.	Hij bekijkt de Grand Peco Card alleen, de kaart blijft van jou.
+The hairband will bear your name.	De haarband krijgt jouw naam.
+^0000FFThe Bloody Branch^000000	^0000FFBloody Branch^000000
+You need: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol and 100 zeny.	Je hebt nodig: 100 Dead Branch, Sumptuous Feast, Black Cat Doll, Alcohol en 100 zeny.
+Reward: Bloody Branch.	Beloning: Bloody Branch.
+^0000FFThe flying angel wings^000000	^0000FFDe vliegende engelenvleugels^000000
+You need: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.	Je hebt nodig: 3 Angel Wing, 10 Gold, 1 Coronet, 10 Holy Water.
+Reward: Flying Angel, attack and running speed +3%.	Beloning: Flying Angel, aanvals- en loopsnelheid +3%.
+The old storyteller in Aldebaran (alde_alche 156,25).	De oude verteller in Aldebaran (alde_alche 156,25).
+The monk in Payon (payon_in03 191,4).	De monnik in Payon (payon_in03 191,4).
+The son of the blacksmith in Geffen (geffen_in 101,177).	De zoon van de smid in Geffen (geffen_in 101,177).
+The ghost of the blacksmith in Niflheim (163,101): he refuses three times, insist.	De geest van de smid in Niflheim (163,101): hij weigert drie keer, houd vol.
+Return to the dreamer with the items.	Ga met de items terug naar de dromer.
+^0000FFThe story of capoeira^000000	^0000FFHet verhaal van de capoeira^000000
+Reward: Kaiser Knuckle.	Beloning: Kaiser Knuckle.
+Listen to the three elders of Umbala: (167,232), (167,102), (218,187).	Luister naar de drie oudsten van Umbala: (167,232), (167,102), (218,187).
+Learn from the three masters of Comodo: movement (190,162), music (160,280), strikes (109,288).	Leer van de drie meesters van Comodo: beweging (190,162), muziek (160,280), slagen (109,288).
+Return to Rodrigo and defeat the invader in Comodo (79,344).	Ga terug naar Rodrigo en versla de indringer in Comodo (79,344).
+Take the reward from Rodrigo.	Haal de beloning op bij Rodrigo.
+^0000FFThe weeping widow^000000	^0000FFDe huilende weduwe^000000
+You need: 500 Fabric, 100 Little Evil Horn, 25 Log.	Je hebt nodig: 500 Fabric, 100 Little Evil Horn, 25 Log.
+Reward: Magistrate Hat [1].	Beloning: Magistrate Hat [1].
+The archivist (lou_in01 118,126).	De archivaris (lou_in01 118,126).
+The blind monk (lou_fild01 173,247).	De blinde monnik (lou_fild01 173,247).
+The spirit of the lake gives you a thread (gon_fild01 221,224).	De geest van het meer geeft je een draad (gon_fild01 221,224).
+Master Ten sews the hat (lou_dun03 150,138).	Meester Ten naait de hoed (lou_dun03 150,138).
+^0000FFEssences^000000	^0000FFEssenties^000000
+Choose your side in the eternal war: the Holy Order, the Familiars or the Lycans. An essence gives you power, but you choose only once. If you lose the relic, the essence stays with you.	Kies je kant in de eeuwige oorlog: de Heilige Orde, de Familiars of de Lycans. Een essentie geeft je kracht, maar je kiest maar één keer. Verlies je het relikwie, dan blijft de essentie bij je.
+The common beginning	Het gezamenlijke begin
+The Holy Order	De Heilige Orde
+The Familiars	De Familiars
+The Lycans	De Lycans
+^0000FFThe common beginning^000000	^0000FFHet gezamenlijke begin^000000
+The beginning is the same for all three:	Het begin is voor alle drie hetzelfde:
+The library shelves (prt_in 176,66): find an old manuscript.	De planken van de bibliotheek (prt_in 176,66): zoek een oud manuscript.
+The knights in the castle: prt_castle (84,67), (120,67), (173,104).	De ridders in het kasteel: prt_castle (84,67), (120,67), (173,104).
+Archivist Eugene (yuno_in02 106,164): find 5 fragments on the shelves above and return to him.	Archivist Eugene (yuno_in02 106,164): vind 5 fragmenten op de planken hierboven en ga terug naar hem.
+^0000FFThe Holy Order^000000	^0000FFDe Heilige Orde^000000
+You need: 1500 Wolf Claw and 1500 Skel-Bone.	Je hebt nodig: 1500 Wolf Claw en 1500 Skel-Bone.
+Reward: Holy Order Relic: DEX +2, VIT +1, damage and experience +2% against animals, formless, demons and undead.	Beloning: Holy Order Relic: DEX +2, VIT +1, schade en ervaring +2% tegen dieren, vormlozen, demonen en ondoden.
+The guard (prontera 235,42) lets you through to Recruiter Conrad.	De wachter (prontera 235,42) laat je door naar Recruiter Conrad.
+Sign the contract, listen to the story and bring the trophies.	Teken het contract, luister naar het verhaal en breng de trofeeën.
+Take the oath before the five elders: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).	Leg de eed af voor de vijf oudsten: prt_castle (122,170), gef_tower (104,34), glast_01 (199,91), aldebaran (46,179), yuno_pre (79,28).
+Return to Conrad.	Ga terug naar Conrad.
+^0000FFThe Familiars^000000	^0000FFDe Familiars^000000
+Start: in 5 minutes Eugene again, then Hermit Ryan (gonryun 46,252).	Start: na 5 minuten weer Eugene, dan Hermit Ryan (gonryun 46,252).
+You need: 6 Cursed Water, Sakkat, Coat and some zeny.	Je hebt nodig: 6 Cursed Water, Sakkat, Coat en wat zeny.
+Reward: Familiar Power: STR +2, LUK +1, damage and experience +5% against animals and formless.	Beloning: Familiar Power: STR +2, LUK +1, schade en ervaring +5% tegen dieren en vormlozen.
+Niflheim, in this order: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).	Niflheim, in deze volgorde: Helge (123,122), Einar (178,189), Griselda (310,57), Gunther (179,83), Kristian (193,205).
+The butler (nif_in 31,167): Cursed Water.	De butler (nif_in 31,167): Cursed Water.
+Help his kin: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).	Help zijn verwanten: Menhel (payon_in02 28,31), Faust (morocc 249,290), Derek (cmd_in02 187,89).
+Return to the butler, then go to Dracula (nif_in 104,180).	Ga terug naar de butler en dan naar Dracula (nif_in 104,180).
+^0000FFThe Lycans^000000	^0000FFDe Lycans^000000
+You need: 500 Meat and 10 Holy Water.	Je hebt nodig: 500 Meat en 10 Holy Water.
+Reward: Lycan Fury: AGI +2, INT +1, damage and experience +5% against demons and undead.	Beloning: Lycan Fury: AGI +2, INT +1, schade en ervaring +5% tegen demonen en ondoden.
+Sherlock (umbala 113,132), then Lucian, the leader of the pack (mjolnir_09 140,90).	Sherlock (umbala 113,132), dan Lucian, de leider van de roedel (mjolnir_09 140,90).
+Balto (prt_maze02 158,115): show the way through prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).	Balto (prt_maze02 158,115): wijs de weg door prt_maze02 (99,16), prt_maze01 (98,168), (110,19), (180,71).
+Return to Lucian.	Ga terug naar Lucian.
+^0000FFQuests with rewards^000000	^0000FFQuests met beloningen^000000
+What would you like to get? Choose the kind, then the page, then the item.	Wat zou je willen krijgen? Kies de soort, dan de pagina, dan het item.
+Hats	Hoeden
+Masks and glasses	Maskers en brillen
+Mouth	Mond
+Armor and the rest	Bepantsering en de rest
+^0000FFHats (1/10)^000000	^0000FFHoeden (1/10)^000000
+^0000FFHats (2/10)^000000	^0000FFHoeden (2/10)^000000
+^0000FFHats (3/10)^000000	^0000FFHoeden (3/10)^000000
+^0000FFHats (4/10)^000000	^0000FFHoeden (4/10)^000000
+^0000FFHats (5/10)^000000	^0000FFHoeden (5/10)^000000
+^0000FFHats (6/10)^000000	^0000FFHoeden (6/10)^000000
+^0000FFHats (7/10)^000000	^0000FFHoeden (7/10)^000000
+^0000FFHats (8/10)^000000	^0000FFHoeden (8/10)^000000
+^0000FFHats (9/10)^000000	^0000FFHoeden (9/10)^000000
+^0000FFHats (10/10)^000000	^0000FFHoeden (10/10)^000000
+Where: Cherokee, alberta_in (122,53).	Waar: Cherokee, alberta_in (122,53).
+You need: 20 Evil Horn.	Je hebt nodig: 20 Evil Horn.
+Where: Han Garam, payon_in03 (139,124).	Waar: Han Garam, payon_in03 (139,124).
+You need: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.	Je hebt nodig: 300 Shining Scale, 5 Cracked Diamond, Scarlet Dyestuff, 50 Soft Silk.
+Where: Stylish Merchant, alberta (120,53).	Waar: Stylish Merchant, alberta (120,53).
+You need: Silk Ribbon, 50 Heroic Emblem.	Je hebt nodig: Silk Ribbon, 50 Heroic Emblem.
+Where: Headgear Merchant, xmas_in (35,30).	Waar: Headgear Merchant, xmas_in (35,30).
+You need: Cap, 500 Yarn.	Je hebt nodig: Cap, 500 Yarn.
+Where: NekoNeko, payon (115,131).	Waar: NekoNeko, payon (115,131).
+You need: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.	Je hebt nodig: Kitty Band, Black Dyestuff, 200 Fluff, 10,000 zeny.
+Where: Traveler, morocc (273,79).	Waar: Reiziger (Traveler), morocc (273,79).
+You need: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.	Je hebt nodig: Rotten Fish, 300 Stinky Scale, 50 Raw Fish, Fish Tail, 100 Sticky Mucus, Claw of Desert Wolf.
+Where: Hair Ornament Girl, comodo (228,159).	Waar: Haarversieringsmeisje (Hair Ornament Girl), comodo (228,159).
+You need: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.	Je hebt nodig: Bandana, Cobaltblue Dyestuff, 300 Anolian Skin.
+Where: Grampa, alberta_in (28,145).	Waar: Opa (Grampa), alberta_in (28,145).
+You need: 10 Tiger's Footskin.	Je hebt nodig: 10 Tiger's Footskin.
+You need: Circlet [1], 20 Glass Bead.	Je hebt nodig: Circlet [1], 20 Glass Bead.
+Where: Kafra Corp. Rep., alberta (23,232).	Waar: Vertegenwoordiger van Kafra Corp. (Kafra Corp. Rep.), alberta (23,232).
+You need: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.	Je hebt nodig: 100 Feather, Four Leaf Clover, Pearl, Kitty Band.
+Where: Vending Machine, xmas (115,297).	Waar: Vending Machine, xmas (115,297).
+You need: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.	Je hebt nodig: 10 Candy, 5 Candy Cane, 15 Well-baked Cookie, 20 Piece of Cake, 10 Steel.
+You need: Bomb Wick, 50 Matchstick, 100 Royal Jelly.	Je hebt nodig: Bomb Wick, 50 Matchstick, 100 Royal Jelly.
+Where: Kafra, aldeba_in (88,161).	Waar: Kafra, aldeba_in (88,161).
+You need: Kafra points: 5,000, 7,000 or 10,000.	Je hebt nodig: Kafra-punten: 5.000, 7.000 of 10.000.
+This is a lottery, the prize is random: you may get another item.	Dit is een loterij, de prijs is willekeurig: je kunt een ander item krijgen.
+Where: Vagrant Cain, xmas (240,297).	Waar: Zwerver Cain (Vagrant Cain), xmas (240,297).
+You need: 1000 Bloody Coin.	Je hebt nodig: 1000 Bloody Coin.
+You need: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.	Je hebt nodig: 120 Piece of Cake, White Dyestuff, 330 Feather, 450 Dragon Scale.
+You need: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.	Je hebt nodig: Western Grace, 108 Claw of Desert Wolf, 108 Soft Blade of Grass, 4 Burning Horseshoe.
+You need: Heart Hairpin, 10 Steel.	Je hebt nodig: Heart Hairpin, 10 Steel.
+You need: Rosary, 500 Destroyed Armor.	Je hebt nodig: Rosary, 500 Destroyed Armor.
+Where: Neris, yuno_in03 (20,18).	Waar: Neris, yuno_in03 (20,18).
+You need: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.	Je hebt nodig: Queen's Hair Ornament, Emperium, 3 Gold, 20,000 zeny.
+You need: Coronet, Emperium, 3 Gold, 40,000 zeny.	Je hebt nodig: Coronet, Emperium, 3 Gold, 40,000 zeny.
+You need: Golden Bell, Emperium, 3 Gold, 20,000 zeny.	Je hebt nodig: Golden Bell, Emperium, 3 Gold, 20,000 zeny.
+Where: Ipore, geffen (67,87).	Waar: Ipore, geffen (67,87).
+You need: 300 Mushroom Spore.	Je hebt nodig: 300 Mushroom Spore.
+Where: Young man, payon_in01 (56,12).	Waar: Jongeman (Young man), payon_in01 (56,12).
+You need: 600 Little Evil Horn, 40 Talon of Griffon.	Je hebt nodig: 600 Little Evil Horn, 40 Talon of Griffon.
+Where: Trader, aldeba_in (152,166).	Waar: Handelaar (Trader), aldeba_in (152,166).
+You need: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.	Je hebt nodig: Red Bandana, 50 Iron, Cracked Diamond, 3,500 zeny.
+You need: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.	Je hebt nodig: Circlet [1], Black Dyestuff, 300 Black Cat Doll, Claw of Desert Wolf.
+Where: Mystic Lady, payon_in01 (18,10).	Waar: Mystieke dame (Mystic Lady), payon_in01 (18,10).
+You need: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.	Je hebt nodig: Cursed Ruby, 200 Feather, Headset, 5,000 zeny.
+Where: Irina, moscovia (211,93).	Waar: Irina, moscovia (211,93).
+You need: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.	Je hebt nodig: 20 Nine Tails, 10 Yarn, 10 Soft Silk, 20 Sea-Otter Fur, Spool.
+You need: Jack be Dandy, Scarlet Dyestuff.	Je hebt nodig: Jack be Dandy, Scarlet Dyestuff.
+Where: Sakjul, rachel (152,131).	Waar: Sakjul, rachel (152,131).
+You need: Beret, 100 Soft Feather, White Dyestuff.	Je hebt nodig: Beret, 100 Soft Feather, White Dyestuff.
+Where: ClickClick MeowMeow-GX, alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).	Waar: KlikKlik MiauwMiauw-GX (ClickClick MeowMeow-GX), alde_gld (180,163); pay_gld (196,176); gef_fild13 (198,246); sch_gld (266,119).
+You need: 1500 Siege Guild Coin.	Je hebt nodig: 1500 Siege Guild Coin.
+You need: Romantic Gent, 300 Feather of Birds, 500 zeny.	Je hebt nodig: Romantic Gent, 300 Feather of Birds, 500 zeny.
+Where: Black Shadow, mora (114,79).	Waar: Black Shadow, mora (114,79).
+You need: Empty Test Tube.	Je hebt nodig: Empty Test Tube.
+Only at level 99/70.	Alleen op level 99/70.
+Talk to the fish Fishee, take a water sample from the puddle it names (bif_fild02) and return.	Praat met de vis Fishee, neem een watermonster uit de plas die hij noemt (bif_fild02) en ga terug.
+Where: Arjen, geffen (129,148).	Waar: Arjen, geffen (129,148).
+You need: Romantic Flower, 10 Steel, 20,000 zeny.	Je hebt nodig: Romantic Flower, 10 Steel, 20,000 zeny.
+Where: Brasilis Girl, brasilis (270,145).	Waar: Meisje uit Brasilis (Brasilis Girl), brasilis (270,145).
+You need: Lotus.	Je hebt nodig: Lotus.
+Where: Old dreamer, prt_in (156,24).	Waar: Oude dromer (Old dreamer), prt_in (156,24).
+You need: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.	Je hebt nodig: 3 Angel Wing, 10 Gold, Coronet, 10 Holy Water.
+You need: Alcohol, 500 Rotten Bandage.	Je hebt nodig: Alcohol, 500 Rotten Bandage.
+Where: Traveler, comodo (273,137).	Waar: Reiziger (Traveler), comodo (273,137).
+You need: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.	Je hebt nodig: Circlet [1], Gold, 80 Feather, 20 Steel, 800 Sticky Mucus.
+Where: Hat store girl, alberta (136,79).	Waar: Hat store girl, alberta (136,79).
+You need: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.	Je hebt nodig: Emblem of the Sun God, 10 Gold, 40 Steel, 50 Coal, 2 Oridecon.
+Where: Eric, geffen_in (30,71).	Waar: Eric, geffen_in (30,71).
+You need: 40 Steel, Oridecon, Alcohol, Coal.	Je hebt nodig: 40 Steel, Oridecon, Alcohol, Coal.
+You need: 1200 Coral Reef.	Je hebt nodig: 1200 Coral Reef.
+You need: Helm [1], Angel Wing, 5 Fang of Garm.	Je hebt nodig: Helm [1], Angel Wing, 5 Fang of Garm.
+Where: Hero of Orc, in_orcs01 (162,33).	Waar: Hero of Orc, in_orcs01 (162,33).
+You need: Orc Helm.	Je hebt nodig: Orc Helm.
+Where: Zhenbolt, yuno (300,188).	Waar: Zhenbolt, yuno (300,188).
+You need: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.	Je hebt nodig: 300 Red Muffler, 300 Burning Heart, Bandana, White Dyestuff.
+Where: Merunte, comodo (237,217).	Waar: Merunte, comodo (237,217).
+You need: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.	Je hebt nodig: Indian Fillet, Striped Hairband, 10 Peco Peco Feather, 10,000 zeny.
+Where: Tribal Chief Paiko, dew_in01 (15,49).	Waar: Stamhoofd Paiko (Tribal Chief Paiko), dew_in01 (15,49).
+You need: 15 Cendrawasih Feather.	Je hebt nodig: 15 Cendrawasih Feather.
+Overhear the talk at the hut (dew_fild01 57,274), speak with the sage Kashyapa (dew_in01 22,48) and with the chief.	Luister het gesprek bij de hut af (dew_fild01 57,274), praat met de wijze Kashyapa (dew_in01 22,48) en met het stamhoofd.
+Hand over the feathers and go to Kashyapa.	Lever de veren in en ga naar Kashyapa.
+Then carry Satay in turn to: the warrior (dew_fild01 78,288), the tribe manager (dew_fild01 185,300), the Krakatau guard (dewata 235,56), the temple manager (dewata 78,192).	Breng daarna om de beurt Satay naar: de krijger (dew_fild01 78,288), de stambeheerder (dew_fild01 185,300), de wachter van Krakatau (dewata 235,56), de tempelbeheerder (dewata 78,192).
+Return to the chief after each one.	Ga na ieder van hen terug naar het stamhoofd.
+Where: Nine Tail, pay_dun03 (48,84).	Waar: Nine Tail, pay_dun03 (48,84).
+You need: 999 Nine Tails.	Je hebt nodig: 999 Nine Tails.
+You need: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.	Je hebt nodig: 1000 Acorn, 100 Sea-Otter Fur, 10 Raccoon Leaf, Claw of Desert Wolf.
+Where: Master T, yuno_in03 (237,103).	Waar: Master T, yuno_in03 (237,103).
+You need: Lord Kaho's Horn, 1,000,000 zeny.	Je hebt nodig: Lord Kaho's Horn, 1,000,000 zeny.
+You need: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.	Je hebt nodig: Wizard Hat, 400 Dragon Scale, Elder Willow Card, 50 Mould Powder.
+You need: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.	Je hebt nodig: Wizard Hat, 450 Ancient Lips, 1200 Solid Shell.
+You need: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].	Je hebt nodig: 300 Shining Scale, 5 Cracked Diamond, Black Dyestuff, Hat [1].
+Where: Master Ten, lou_dun03 (150,138).	Waar: Master Ten, lou_dun03 (150,138).
+You need: Safety Helmet, Candle, Crystal Mirror, 25 Steel.	Je hebt nodig: Safety Helmet, Candle, Crystal Mirror, 25 Steel.
+Where: Nan Hyang, payon_in03 (8,193).	Waar: Nan Hyang, payon_in03 (8,193).
+You need: Apple of Archer, Book [3].	Je hebt nodig: Apple of Archer, Book [3].
+Where: Margaret Mary, lhz_in02 (91,38).	Waar: Margaret Mary, lhz_in02 (91,38).
+You need: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.	Je hebt nodig: 10 2carat Diamond, 2 Witherless Rose, White Dyestuff, 50,000 zeny.
+Where: Du Lian, ecl_in04 (226,231).	Waar: Du Lian, ecl_in04 (226,231).
+You need: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.	Je hebt nodig: 128 Dustball, 128 Birthday Candle, 1 Pile Of Acorn.
+Start with the Eclage guard (ecl_fild01 94,322).	Begin bij de wachter van Eclage (ecl_fild01 94,322).
+Then Yube (eclage 191,200): Yube changes Dustball for candles.	Dan Yube (eclage 191,200): Yube ruilt Dustball voor kaarsen.
+Glaces (283,275): the candles.	Glaces (283,275): de kaarsen.
+Ask about the age of Shul (265,166), Tato (137,169) and Moreng (266,216).	Vraag naar de leeftijd van Shul (265,166), Tato (137,169) en Moreng (266,216).
+The old man (ecl_in01 60,71), the traveler (ecl_fild01 97,315), the bag merchant (ecl_in01 70,88), Moreng and Glaces again.	De oude man (ecl_in01 60,71), de reiziger (ecl_fild01 97,315), de tassenverkoper (ecl_in01 70,88), weer Moreng en Glaces.
+The house of Yube (entrance eclage 292,265): Yube, the postman (ecl_in01 44,53), Oliver (acorns), Du Lian.	Het huis van Yube (ingang eclage 292,265): Yube, de postbode (ecl_in01 44,53), Oliver (eikels), Du Lian.
+Where: Orc Warrior, in_orcs01 (31,93).	Waar: Orc Warrior, in_orcs01 (31,93).
+You need: any number of Orcish Voucher.	Je hebt nodig: zoveel Orcish Voucher als je wilt.
+You need: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.	Je hebt nodig: 150 Fabric, 100 Resin, Cobaltblue Dyestuff.
+You need: Santa Hat, 100 Oil Paper, 100 Slick Paper.	Je hebt nodig: Santa Hat, 100 Oil Paper, 100 Slick Paper.
+Where: Peco Master, aldebaran (177,102).	Waar: Peco-meester (Peco Master), aldebaran (177,102).
+You need: Halo, Gold.	Je hebt nodig: Halo, Gold.
+Where: Salty, prt_fild10 (318,191).	Waar: Salty, prt_fild10 (318,191).
+You need: Help Me Shorty.	Je hebt nodig: Help Me Shorty.
+Where: Teacher, prt_in (38,108).	Waar: Leraar (Teacher), prt_in (38,108).
+You need: Illusion Flower, Hinalle, Aloe, Ment.	Je hebt nodig: Illusion Flower, Hinalle, Aloe, Ment.
+Where: Granny, payon_in01 (99,72).	Waar: Oma (Granny), payon_in01 (99,72).
+You need: 4 Skirt of Virgin.	Je hebt nodig: 4 Skirt of Virgin.
+You need: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.	Je hebt nodig: Kitty Band, 20 Dragon Scale, 200 Tough Scalelike Stem, 300 Sea-Otter Fur.
+You need: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.	Je hebt nodig: Egg Shell, Cobaltblue Dyestuff, 50 Claw of Desert Wolf.
+Where: Rich Girl, lighthalzen (182,89).	Waar: Rijk meisje (Rich Girl), lighthalzen (182,89).
+You need: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.	Je hebt nodig: Green Lace, Silk Ribbon, Scarlet Dyestuff, Sunday Hat, 50,000 zeny.
+Where: Netpia, prontera (165,232).	Waar: Netpia, prontera (165,232).
+You need: Big Ribbon, Ribbon [1], Silk Ribbon.	Je hebt nodig: Big Ribbon, Ribbon [1], Silk Ribbon.
+Where: Strange Guy, lighthalzen (143,68).	Waar: Vreemde man (Strange Guy), lighthalzen (143,68).
+You need: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.	Je hebt nodig: 1887 Tassel, Bucket Hat [1], 10 Magnifier, 1,887 zeny.
+You need: 120 Trunk, 10,000 zeny.	Je hebt nodig: 120 Trunk, 10,000 zeny.
+Where: Pretty Lindsay, xmas (183,267).	Waar: Mooie Lindsay (Pretty Lindsay), xmas (183,267).
+You need: Raccoon Hat, Smokie Leaf.	Je hebt nodig: Raccoon Hat, Smokie Leaf.
+You need: 600 Raccoon Leaf, Claw of Desert Wolf.	Je hebt nodig: 600 Raccoon Leaf, Claw of Desert Wolf.
+You need: Straw Hat, 50 Cactus Needle, Guitar.	Je hebt nodig: Straw Hat, 50 Cactus Needle, Guitar.
+You need: 850 Poison Spore, 300 Burnt Tree, Tongue.	Je hebt nodig: 850 Poison Spore, 300 Burnt Tree, Tongue.
+Where: William, moc_ruins (113,181).	Waar: William, moc_ruins (113,181).
+You need: 50 Trunk, Black Dyestuff, 91,100 zeny.	Je hebt nodig: 50 Trunk, Black Dyestuff, 91,100 zeny.
+You need: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.	Je hebt nodig: Sakkat, 300 Tough Vines, 300 Piece of Bamboo.
+You need: 1500 Worn-out Prison Uniform.	Je hebt nodig: 1500 Worn-out Prison Uniform.
+You need: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.	Je hebt nodig: 250 Fabric, Hat [1], Cap [1], 600 Soft Feather.
+Where: Fuzzy Fuzz, xmas (175,156).	Waar: Fuzzy Fuzz, xmas (175,156).
+You need: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.	Je hebt nodig: Panda Hat, 100 Needle Packet, 100 Spool, 300 Black Bear Skin.
+Where: Ses, geffen (83,189).	Waar: Ses, geffen (83,189).
+You need: Mr. Smile, Scarlet Dyestuff.	Je hebt nodig: Mr. Smile, Scarlet Dyestuff.
+Where: Ghenirhemin, hugel (147,130).	Waar: Ghenirhemin, hugel (147,130).
+You need: one card each of Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.	Je hebt nodig: van elk één kaart: Sage Worm, Argiope, Dryad, Wooden Golem, Bongun, Pirate Skeleton, Marduk, Hode, Elder, Nightmare Terror; 1,000 Darkness Rune, 1,000 Bloody Rune, 10,000,000 zeny.
+First listen to the story and agree.	Luister eerst naar het verhaal en stem toe.
+Hand everything over and come again and again: you must get a chance of 1 in 10 twice.	Lever alles in en kom steeds terug: een kans van 1 op 10 moet twee keer lukken.
+Where: Mater, einbech (70,222).	Waar: Mater, einbech (70,222).
+You need: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.	Je hebt nodig: Black Dyestuff, 999 Tiger Panty, Frozen Rose, 50,000 zeny.
+You need: Nutshell, 500 Wing of Dragonfly.	Je hebt nodig: Nutshell, 500 Wing of Dragonfly.
+You need: Stellar, 400 Ectoplasm.	Je hebt nodig: Stellar, 400 Ectoplasm.
+Where: Zealotus, gl_prison1 (137,138).	Waar: Zealotus, gl_prison1 (137,138).
+You need: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.	Je hebt nodig: Cat's Eye, Forbidden Red Candle, 30 Worn-out Magic Scroll.
+^0000FFMasks and glasses (1/2)^000000	^0000FFMaskers en brillen (1/2)^000000
+^0000FFMasks and glasses (2/2)^000000	^0000FFMaskers en brillen (2/2)^000000
+Where: Muscle Man, alde_alche (88,180).	Waar: Gespierde man (Muscle Man), alde_alche (88,180).
+You need: 3000 Clock Hand, Mr. Scream.	Je hebt nodig: 3000 Clock Hand, Mr. Scream.
+Where: Old Blacksmith, yuno (241,52).	Waar: Old Blacksmith, yuno (241,52).
+You need: Angel Wing, Elven Ears, 20,000 zeny.	Je hebt nodig: Angel Wing, Elven Ears, 20,000 zeny.
+You need: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.	Je hebt nodig: Angel Wing, Evil Wing, Elven Ears, Evil Wing Ears, Angel Wing Ears, 1,000,000 zeny.
+Where: Alchemist, moc_ruins (118,176).	Waar: Alchemist, moc_ruins (118,176).
+You need: Geek Glasses, 100 Steel, 50,000 zeny.	Je hebt nodig: Geek Glasses, 100 Steel, 50,000 zeny.
+You need: 100 Alice's Apron.	Je hebt nodig: 100 Alice's Apron.
+Where: ? (a nameless NPC), rachel (91,273).	Waar: ? (een naamloze NPC), rachel (91,273).
+You need: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.	Je hebt nodig: Black Dyestuff, 100 Slick Paper, 99 Sticky Mucus, 100,000 zeny.
+You need: Evil Wing, Elven Ears, 20,000 zeny.	Je hebt nodig: Evil Wing, Elven Ears, 20,000 zeny.
+Where: Smile Assistance, alberta (113,53).	Waar: Smile-assistent (Smile Assistance), alberta (113,53).
+You need: 10 Clover, 10 Jellopy, 10 Fluff.	Je hebt nodig: 10 Clover, 10 Jellopy, 10 Fluff.
+You need: 20 Iron, Singing Plant, 5,000 zeny.	Je hebt nodig: 20 Iron, Singing Plant, 5,000 zeny.
+You need: Opera Masque, 50 Horrendous Hair.	Je hebt nodig: Opera Masque, 50 Horrendous Hair.
+Where: Blacksmith, geffen_in (144,166).	Waar: Blacksmith, geffen_in (144,166).
+You need: 50 Steel, 2,000 zeny.	Je hebt nodig: 50 Steel, 2,000 zeny.
+^0000FFMouth^000000	^0000FFMond^000000
+Where: Boy, lighthalzen (360,313).	Waar: Jongen (Boy), lighthalzen (360,313).
+You need: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.	Je hebt nodig: Royal Jelly, Nursing Bottle, Nose Ring, Pacifier.
+Where: Kasis, yuno (222,116).	Waar: Kasis, yuno (222,116).
+You need: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.	Je hebt nodig: 50 Milk, 50 Old Frying Pan, 50 Cheese, 50 Piece of Cake.
+Where: Dracula, nif_in (104,180).	Waar: Dracula, nif_in (104,180).
+You need: 6 Cursed Water, Sakkat, Coat.	Je hebt nodig: 6 Cursed Water, Sakkat, Coat.
+This is the Familiars quest, all the steps are in Special quests, Essences.	Dit is de quest van de Familiars, alle stappen staan bij Bijzondere quests, Essenties.
+Where: Recruiter Conrad, prt_in (116,20).	Waar: Rekruteerder Conrad (Recruiter Conrad), prt_in (116,20).
+You need: any number of Wolf Claw, any number of Skel-Bone.	Je hebt nodig: zoveel Wolf Claw als je wilt, zoveel Skel-Bone als je wilt.
+Where: Pack Leader, mjolnir_09 (140,90).	Waar: Pack Leader, mjolnir_09 (140,90).
+You need: 500 Meat, 10 Holy Water.	Je hebt nodig: 500 Meat, 10 Holy Water.
+This is the Lycans quest, all the steps are in Special quests, Essences.	Dit is de quest van de Lycans, alle stappen staan bij Bijzondere quests, Essenties.
+Where: Boy, payon_in02 (25,71).	Waar: Jongen (Boy), payon_in02 (25,71).
+You need: 5 Ora Ora.	Je hebt nodig: 5 Ora Ora.
+^0000FFWeapons^000000	^0000FFWapens^000000
+Daggers	Dolken
+Swords	Zwaarden
+Spears	Speren
+Axes	Bijlen
+Maces and staves	Knotsen en staven
+Bows	Bogen
+Knuckles	Boksbeugels
+Instruments, whips and books	Instrumenten, zwepen en boeken
+Guns	Vuurwapens
+Shurikens and the rest	Shurikens en de rest
+^0000FFDaggers (1/3)^000000	^0000FFDolken (1/3)^000000
+^0000FFDaggers (2/3)^000000	^0000FFDolken (2/3)^000000
+^0000FFDaggers (3/3)^000000	^0000FFDolken (3/3)^000000
+Where: Cougar Gai, que_ng (30,65).	Waar: Cougar Gai, que_ng (30,65).
+You need: 5 Cyfar, 1 Phracon.	Je hebt nodig: 5 Cyfar, 1 Phracon.
+The reward for becoming a Ninja, the steps are in Where do I start?, Choosing a profession.	De beloning als je Ninja wordt, de stappen staan bij Waar begin ik?, Een beroep kiezen.
+Where: Craftsman Kaibara, que_ng (72,34).	Waar: Craftsman Kaibara, que_ng (72,34).
+You need: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.	Je hebt nodig: 25 Steel, 5 Worn-out Magic Scroll, 32,000 zeny.
+Where: Waltboughst, niflheim (331,72).	Waar: Waltboughst, niflheim (331,72).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Agate, Citrine.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Muscovite, Agate, Citrine.
+Talk to the NPC, then to Bill Thayer (aldebaran 178,239).	Praat met de NPC, dan met Bill Thayer (aldebaran 178,239).
+Return and type exactly: All the successful men in the history tried their best!	Ga terug en typ precies: All the successful men in the history tried their best!
+Hand over the items and go to Bill Thayer again, he names the stones.	Lever de items in en ga weer naar Bill Thayer, hij noemt de stenen.
+Win rock-paper-scissors 2 times out of 3 (if you lose: minus 30 stones).	Win steen, papier, schaar 2 van de 3 keer (verlies je: min 30 stenen).
+You get one of the two: Byeollungum or Combat Knife.	Je krijgt een van de twee: Byeollungum of Combat Knife.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Pyroxene, Turquoise, Phlogopite.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Pyroxene, Turquoise, Phlogopite.
+You get one of the two: Exorciser or Grand Cross.	Je krijgt een van de twee: Exorciser of Grand Cross.
+Where: Rogue Guildsman, in_rogue (363,122).	Waar: Rogue-gildelid (Rogue Guildsman), in_rogue (363,122).
+You need: the Rogue profession quest.	Je hebt nodig: de beroepsquest van Rogue.
+Given together with the profession if your job level is 40-49.	Krijg je samen met het beroep als je job-level 40-49 is.
+Given together with the profession if you come at job level 50.	Krijg je samen met het beroep als je met job-level 50 komt.
+You need: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.	Je hebt nodig: 400 Dragon Scale, 5 Oridecon, 30 Dragon Skin, 200,000 zeny.
+Where: Mysterious Man, pay_fild08 (218,283).	Waar: Mysterieuze man (Mysterious Man), pay_fild08 (218,283).
+You need: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.	Je hebt nodig: 100 Ogre Tooth, 5 Cursed Ruby, 10 Blade of Darkness, Old Hilt, Emperium.
+Where: Young Man, morocc (248,159).	Waar: Jongeman (Young Man), morocc (248,159).
+You need: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.	Je hebt nodig: 9 Bloody Edge, 6 Blade of Darkness, 9 Ruby, Loki's Whispers.
+You need: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.	Je hebt nodig: 500 Skel-Bone, 10 Level 3 Heal, 5 Pearl, 120,000 zeny.
+You need: 30 Steel, Old Hilt, 20,000 zeny.	Je hebt nodig: 30 Steel, Old Hilt, 20,000 zeny.
+Where: a knife on the ground, gon_fild01 (245,257).	Waar: een mes op de grond, gon_fild01 (245,257).
+You need: nothing.	Je hebt nodig: niets.
+Talk to Han Ran Jiao (gonryun 237,226), then pick up the knife on this cell.	Praat met Han Ran Jiao (gonryun 237,226) en raap dan het mes op deze cel op.
+You can keep the knife or give it back and get potions.	Je kunt het mes houden of teruggeven en drankjes krijgen.
+Where: Digotz, lhz_in02 (201,210).	Waar: Digotz, lhz_in02 (201,210).
+Talk to Digotz and Maku (lighthalzen 337,232), walk between them until they send you to Juno.	Praat met Digotz en Maku (lighthalzen 337,232), loop heen en weer tot ze je naar Juno sturen.
+There are students (yuno_in04 107,14 and 96,106) and the book (yuno_in04 168,117) with Friend's Diary.	Daar zijn studenten (yuno_in04 107,14 and 96,106) en het boek (yuno_in04 168,117) met Friend's Diary.
+Take the diary to Maku and return to Digotz.	Breng het dagboek naar Maku en ga terug naar Digotz.
+Where: Hibilaithan, umbala (163,257).	Waar: Hibilaithan, umbala (163,257).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Muscovite.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Muscovite.
+The NPC thinks of a monster.	De NPC neemt een monster in gedachten.
+If you guess it, you get the weapon.	Raad je het, dan krijg je het wapen.
+If you do not, minus 10 stones, try again. You need the Umbala language quest (the chief, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).	Zo niet, min 10 stenen, probeer opnieuw. Je hebt de quest van de taal van Umbala nodig (het stamhoofd, um_in 39,122: 10 Oil Paper, 5 Slick Paper, 1 Squid Ink, 1 Feather of Birds).
+Where: Suspicious Guy, geffen (146,148).	Waar: Verdachte vent (Suspicious Guy), geffen (146,148).
+You need: 9,400 zeny.	Je hebt nodig: 9,400 zeny.
+The NPC simply sells it.	De NPC verkoopt het gewoon.
+Where: Thief Trainer, moc_ruins (66,164).	Waar: Thief Trainer, moc_ruins (66,164).
+You need: 10 Feather of Birds.	Je hebt nodig: 10 Feather of Birds.
+A lesson for Thieves: listen to the trainer and do the tasks.	Een les voor Thieves: luister naar de trainer en doe de taken.
+Where: Master Weapon Craftsman, que_ng (23,70).	Waar: Master Weapon Craftsman, que_ng (23,70).
+You need: Hakujin [1], Opal.	Je hebt nodig: Hakujin [1], Opal.
+You need: 30 Steel, 10 Aquamarine, 48,000 zeny.	Je hebt nodig: 30 Steel, 10 Aquamarine, 48,000 zeny.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Biotite.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Biotite.
+^0000FFSwords (1/2)^000000	^0000FFZwaarden (1/2)^000000
+^0000FFSwords (2/2)^000000	^0000FFZwaarden (2/2)^000000
+Where: Tabezthan, um_in (156,77).	Waar: Tabezthan, um_in (156,77).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Phlogopite.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Phlogopite.
+Where: Sir Gray, prt_in (87,92).	Waar: Sir Gray, prt_in (87,92).
+You need: Steel.	Je hebt nodig: Steel.
+Where: Hein, niflheim (187,280).	Waar: Hein, niflheim (187,280).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Citrine, Pyroxene, Phlogopite.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Citrine, Pyroxene, Phlogopite.
+Return and type exactly: to forge a good weapon.	Ga terug en typ precies: to forge a good weapon.
+You get one of the two: Dragon Slayer or Schweizersabel.	Je krijgt een van de twee: Dragon Slayer of Schweizersabel.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Turquoise, Biotite, Rose Quartz.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Turquoise, Biotite, Rose Quartz.
+You get one of the two: Edge or Excalibur.	Je krijgt een van de twee: Edge of Excalibur.
+You need: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.	Je hebt nodig: 2 Executioner's Mitten, 10 Bloody Edge, 3 Necklace of Oblivion, 50 Amulet.
+You need: many items at every step.	Je hebt nodig: veel items bij elke stap.
+The long quest of the Doomed Swords.	De lange quest van de Doemzwaarden.
+Level 26+, job level 21+.	Level 26+, job-level 21+.
+Step 1, Comodo: the vacationers (comodo 206,310), the chief (cmd_in02 32,140), the vacationers again, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), Hullaris again.	Stap 1, Comodo: de vakantiegangers (comodo 206,310), het stamhoofd (cmd_in02 32,140), weer de vakantiegangers, Toruna (comodo 88,97), Rakusa (comodo 164,291), Kichiri (comodo 169,284), Magatu (comodo 163,280), Manzi (cmd_in02 189,99), Hullaris (comodo 187,153), Nigirboran (beach_dun3 30,220), weer Hullaris.
+Step 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, then Cobweb.	Stap 2: Meteurengut (aldebaran 44,53): Sapphire, Emerald, Shining Stone, Rough Elunium, Blue Gemstone, dan Cobweb.
+Step 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.	Stap 3, Juno: Yklah (yuno 261,99): 3 Claw of Desert Wolf, 10 Tooth of Bat, Piece of Egg Shell.
+Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, then 2 Brigan, Phracon.	Esklah (213,298): 2 Iron Ore, 10 Acorn, 5 Decayed Nail, dan 2 Brigan, Phracon.
+The hut (mjolnir_02 170,193).	De hut (mjolnir_02 170,193).
+Step 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.	Stap 4: Walker (mjolnir_02 186,193): Emperium, 3 Tentacle, 25 Amulet, Coal, Necklace of Oblivion.
+The old man (payon 248,159): 20 Yellow Potion, then Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.	De oude man (payon 248,159): 20 Yellow Potion, dan Coal, 3 Trunk, 3 Old Hilt, 50 Ogre Tooth, Foolishness of the Blind.
+Step 5: the young man: exactly 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.	Stap 5: de jongeman: precies 9 Ruby, 6 Blade of Darkness, 9 Bloody Edge, 1 Loki's Whisper.
+The reward is random: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.	De beloning is willekeurig: Grimtooth 50%, Mysteltainn 30%, Executioner 20%.
+Where: Blacksmith, geffen_in (71,112).	Waar: Blacksmith, geffen_in (71,112).
+You need: Green Potion, Yggdrasil Seed, up to 3 Aloe, up to 10 Witched Starsand, up to 5 Burning Heart, up to 5 Ice Cubic, sometimes Witherless Rose; at the end Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.	Je hebt nodig: Green Potion, Yggdrasil Seed, tot 3 Aloe, tot 10 Witched Starsand, tot 5 Burning Heart, tot 5 Ice Cubic, soms Witherless Rose; aan het eind Anvil, 2 Rough Oridecon, 5 Broken Sword, 2 Steel, Hammer of Blacksmith, 2 Star Crumb, 5 Live Coal.
+Gonryun: the chief (gon_in 17,93), the hostess (152,35), the guest with a hangover (165,16, Green Potion), the chief again.	Gonryun: het hoofd (gon_in 17,93), de gastvrouw (152,35), de gast met een kater (165,16, Green Potion), weer het hoofd.
+Find the traces in gon_dun01, gon_dun02 and gon_dun03, then the body (gon_dun03 62,222).	Vind de sporen in gon_dun01, gon_dun02 en gon_dun03, dan het lichaam (gon_dun03 62,222).
+Return to the chief, from there to the stranger (gonryun 100,241).	Ga terug naar het hoofd, en vandaar naar de vreemdeling (gonryun 100,241).
+The blacksmith in Geffen, the girl (geffen_in 106,106), the young man (prontera 275,86), the girl (yuno 208,164), the door (yuno_in01 104,94) and the doctor (yuno_in01 99,101), who makes Aloevera.	De smid in Geffen, het meisje (geffen_in 106,106), de jongeman (prontera 275,86), het meisje (yuno 208,164), de deur (yuno_in01 104,94) en de dokter (yuno_in01 99,101), die Aloevera maakt.
+Take it to the girl in Geffen and return to the blacksmith with the materials.	Breng het naar het meisje in Geffen en ga met de materialen terug naar de smid.
+Where: Bazo, umbala (117,285).	Waar: Bazo, umbala (117,285).
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Citrine.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Citrine.
+If you do not, minus 10 stones, try again.	Zo niet, min 10 stenen, probeer opnieuw.
+You need: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.	Je hebt nodig: Young Twig, Loki's Whispers, Mother's Nightmare, Foolishness of the Blind, Emperium.
+You need: 100 Heroic Emblem.	Je hebt nodig: 100 Heroic Emblem.
+Where: Sushi Master, ama_in01 (162,17).	Waar: Sushi Master, ama_in01 (162,17).
+You need: 100 Heart of Mermaid.	Je hebt nodig: 100 Heart of Mermaid.
+Where: Shurank, izlude_in (82,163).	Waar: Shurank, izlude_in (82,163).
+The Swordman training: Bash 10, then Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.	De Swordman-training: Bash 10, dan Increase HP Recovery, Provoke, Endure, Sword Mastery, Magnum Break.
+On the way you carry a message to the knight Dequ'ee (geffen 154,143).	Onderweg breng je een bericht naar ridder Dequ'ee (geffen 154,143).
+You get the sword at the end.	Je krijgt het zwaard aan het eind.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Peridot.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Peridot.
+Where: the treasure chest, moc_fild18 (108,116).	Waar: de schatkist, moc_fild18 (108,116).
+You need: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.	Je hebt nodig: 2,400 zeny, 2 Pearl, 2 Zargon, 20 Memento.
+The quest of the treasure of the Nameless Island.	De quest van de schat van Nameless Island.
+The ragged man (morocc 143,63), gang Z (morocc 102,298), the chest (moc_fild18 108,116), gang Z again, the hiding man (comodo 339,224).	De haveloze man (morocc 143,63), bende Z (morocc 102,298), de kist (moc_fild18 108,116), weer bende Z, de verstopte man (comodo 339,224).
+Come to the chest in a group of 2 or more and type OpenSesame.	Kom in een groep van 2 of meer naar de kist en typ OpenSesame.
+If it does not open, type UnlockTreasure.	Gaat hij niet open, typ dan UnlockTreasure.
+^0000FFSpears^000000	^0000FFSperen^000000
+Where: Kayron, niflheim (240,193).	Waar: Kayron, niflheim (240,193).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Phlogopite, Pyroxene, Rose Quartz.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Phlogopite, Pyroxene, Rose Quartz.
+Return and type exactly: You are helpless.	Ga terug en typ precies: You are helpless.
+You get one of the two: Longinus's Spear or Brionac.	Je krijgt een van de twee: Longinus's Spear of Brionac.
+Where: Reyghema, niflheim (99,268).	Waar: Reyghema, niflheim (99,268).
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Biotite, Agate, Citrine.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Biotite, Agate, Citrine.
+Return and type exactly: That means that you never regret anything!	Ga terug en typ precies: That means that you never regret anything!
+You get one of the two: Tjungkuletti or Brocca.	Je krijgt een van de twee: Tjungkuletti of Brocca.
+^0000FFAxes^000000	^0000FFBijlen^000000
+Where: Guarnien, alberta_in (70,51).	Waar: Guarnien, alberta_in (70,51).
+The Merchant training: Enlarge Weight Limit 4 and Item Appraisal.	De Merchant-training: Enlarge Weight Limit 4 en Item Appraisal.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Peridot, Turquoise, Agate.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Peridot, Turquoise, Agate.
+You get one of the two: Great Axe or Guillotine.	Je krijgt een van de twee: Great Axe of Guillotine.
+You need: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.	Je hebt nodig: 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy, 1000 Jellopy.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Rose Quartz.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Rose Quartz.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Pyroxene.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Pyroxene.
+Where: Gomer, yuno (179,174).	Waar: Gomer, yuno (179,174).
+You need: 200 Steel, 30 Flexible Tube, 1 Brocca.	Je hebt nodig: 200 Steel, 30 Flexible Tube, 1 Brocca.
+For Blacksmiths and Whitesmiths.	Voor Blacksmiths en Whitesmiths.
+Bring everything and choose the last option. You get 150 Steel back, and a Pile Bunker together with the axe.	Breng alles en kies de laatste optie. Je krijgt 150 Steel terug, en bij de bijl ook een Pile Bunker.
+^0000FFMaces and staves^000000	^0000FFKnotsen en staven^000000
+Where: Priest Praupin, prt_church (179,15).	Waar: Priest Praupin, prt_church (179,15).
+You need: Receipt.	Je hebt nodig: Receipt.
+The Acolyte training: take the receipt from Sister Aste (prt_monk 230,106), she gives it at the end of the lessons.	De Acolyte-training: haal het ontvangstbewijs bij Sister Aste (prt_monk 230,106), ze geeft het aan het eind van de lessen.
+Give it to Praupin and choose Clubs.	Geef het aan Praupin en kies Clubs.
+You need: 2000 Bloody Coin.	Je hebt nodig: 2000 Bloody Coin.
+You need: 50 Steel, 30 Flexible Tube, Brocca.	Je hebt nodig: 50 Steel, 30 Flexible Tube, Brocca.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Agate.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Agate.
+You need: first 10 Gold, 50 Steel, 10 Emperium; then 30 stones: Turquoise.	Je hebt nodig: eerst 10 Gold, 50 Steel, 10 Emperium; dan 30 stenen: Turquoise.
+Give it to Praupin and choose Maces.	Geef het aan Praupin en kies Maces.
+Where: New Mage Manager, geffen (67,180).	Waar: New Mage Manager, geffen (67,180).
+You need: 10 Chrysalis.	Je hebt nodig: 10 Chrysalis.
+The Mage training: listen to the lessons and bring 10 Chrysalis.	De Mage-training: luister naar de lessen en breng 10 Chrysalis.
+You get the staff after the last lesson.	Je krijgt de staf na de laatste les.
+^0000FFBows^000000	^0000FFBogen^000000
+Where: Archer Guildsman, payon_in02 (64,71).	Waar: Gildelid Archers (Archer Guildsman), payon_in02 (64,71).
+You need: any number of Fine-grained Trunk, any number of Solid Trunk, any number of Barren Trunk, any number of Trunk.	Je hebt nodig: zoveel Fine-grained Trunk als je wilt, zoveel Solid Trunk als je wilt, zoveel Barren Trunk als je wilt, zoveel Trunk als je wilt.
+Where: Hunter Guildsman, hu_in01 (386,373).	Waar: Hunter-gildelid (Hunter Guildsman), hu_in01 (386,373).
+You need: the Hunter profession quest.	Je hebt nodig: de beroepsquest van Hunter.
+Where: Raiden Karus, pay_arche (103,165).	Waar: Raiden Karus, pay_arche (103,165).
+You need: 10 Tentacle, 1 Crystal Blue.	Je hebt nodig: 10 Tentacle, 1 Crystal Blue.
+The Archer training, job level 5-39: Owl's Eye 3, then Vulture's Eye and Double Strafe.	De Archer-training, job-level 5-39: Owl's Eye 3, dan Vulture's Eye en Double Strafe.
+The materials drop in the Byalan dungeon.	De materialen vallen in de kerker van Byalan.
+You need: Necklace of Wisdom.	Je hebt nodig: Necklace of Wisdom.
+You need: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, then 30 of each stone: Muscovite, Rose Quartz, Peridot.	Je hebt nodig: 2 Hammer of Blacksmith, 1 Emperium Anvil, 1 Illusion Flower, 20 Gold, dan van elke steen 30: Muscovite, Rose Quartz, Peridot.
+You get one of the two: Berserk or Rudra Bow.	Je krijgt een van de twee: Berserk of Rudra Bow.
+^0000FFKnuckles^000000	^0000FFBoksbeugels^000000
+Where: Master Rodrigo, umbala (67,144).	Waar: Meester Rodrigo (Master Rodrigo), umbala (67,144).
+This is The story of capoeira, all the steps are in Special quests, Hats and weapons.	Dit is Het verhaal van de capoeira, alle stappen staan bij Bijzondere quests, Hoeden en wapens.
+Where: Sensei Moohae, monk_in (99,58).	Waar: Sensei Moohae, monk_in (99,58).
+You need: the Monk profession quest.	Je hebt nodig: de beroepsquest van Monk.
+^0000FFInstruments, whips and books^000000	^0000FFInstrumenten, zwepen en boeken^000000
+Where: High Bishop, prt_church (16,41).	Waar: High Bishop, prt_church (16,41).
+You need: the Priest profession quest.	Je hebt nodig: de beroepsquest van Priest.
+Where: History Professor, yuno_in03 (62,176).	Waar: History Professor, yuno_in03 (62,176).
+You need: the Sage profession quest.	Je hebt nodig: de beroepsquest van Sage.
+Given during the exam by the history professor.	Krijg je tijdens het examen van de geschiedenisprofessor.
+Where: Biology Professor, yuno_in03 (32,102).	Waar: Biology Professor, yuno_in03 (32,102).
+Given during the exam by the biology professor.	Krijg je tijdens het examen van de biologieprofessor.
+Where: Physics Professor, yuno_in03 (244,31).	Waar: Physics Professor, yuno_in03 (244,31).
+Given during the exam by the physics professor.	Krijg je tijdens het examen van de natuurkundeprofessor.
+Where: Bijou, job_duncer (95,93).	Waar: Bijou, job_duncer (95,93).
+You need: the Dancer profession quest.	Je hebt nodig: de beroepsquest van Dancer.
+Where: Calla, ein_in01 (31,138).	Waar: Calla, ein_in01 (31,138).
+You need: Flower.	Je hebt nodig: Flower.
+^0000FFGuns (1/2)^000000	^0000FFVuurwapens (1/2)^000000
+^0000FFGuns (2/2)^000000	^0000FFVuurwapens (2/2)^000000
+Where: Lab Director, que_ng (149,178).	Waar: Lab Director, que_ng (149,178).
+You need: 100,000 zeny.	Je hebt nodig: 100,000 zeny.
+Where: F. Harrison, lighthalzen (205,284).	Waar: F. Harrison, lighthalzen (205,284).
+You need: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].	Je hebt nodig: 10 Steel, 2 Elunium, Oridecon, 20 Coal, Crimson Bolt [1].
+You need: Butcher in the bag.	Je hebt nodig: Butcher in de tas.
+Show the Butcher: the NPC breaks it and gives you a Crimson Bolt instead.	Laat de Butcher zien: de NPC breekt hem en geeft je in ruil een Crimson Bolt.
+To get the Butcher back, take 30 spheres of one kind to the Lab Director (que_ng 149,178), then to Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal and the Crimson Bolt itself.	Om de Butcher terug te krijgen, breng je 30 bollen van één soort naar Lab Director (que_ng 149,178) en dan naar Harrison: 10 Steel, 2 Elunium, 1 Oridecon, 20 Coal en de Crimson Bolt zelf.
+Where: Vanessa, que_ng (185,180).	Waar: Vanessa, que_ng (185,180).
+You need: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.	Je hebt nodig: 50 Used Iron Plate, 5 Oridecon, 70 Rusty Screw, 100,000 zeny.
+You need: Finger [1], 5 Oridecon.	Je hebt nodig: Finger [1], 5 Oridecon.
+You need: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.	Je hebt nodig: 70 Steel, 5 Elunium, 3 Oridecon, 70 Coal, 50 Rusty Screw, 50,000 zeny.
+Ask about the Drifter, bring everything and come once more.	Vraag naar de Drifter, breng alles en kom nog een keer.
+Where: Garrison, que_ng (182,85).	Waar: Garrison, que_ng (182,85).
+You need: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.	Je hebt nodig: 50 Steel, Oridecon, 20 Rusty Screw, 3 Elunium, 50 Coal, 30,000 zeny.
+You need: Garrison [1].	Je hebt nodig: Garrison [1].
+You need: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].	Je hebt nodig: 10 Steel, 10 Emveretarcon, 10 Rusty Screw, Elunium, 30 Coal, Garrison [1].
+Where: Ingrid, que_ng (187,163).	Waar: Ingrid, que_ng (187,163).
+You need: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.	Je hebt nodig: 100 Used Iron Plate, 10 Oridecon, 50 Rusty Screw, 100 Burning Heart, 200,000 zeny.
+^0000FFShurikens and the rest^000000	^0000FFShurikens en de rest^000000
+You need: Spirit of Kamaitachi [2], 100 Broken Shuriken.	Je hebt nodig: Spirit of Kamaitachi [2], 100 Broken Shuriken.
+Where: Tetsu, que_ng (22,62).	Waar: Tetsu, que_ng (22,62).
+You need: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.	Je hebt nodig: 50 Steel, 20 Harpy Feather, 5 Oridecon, 90,000 zeny.
+You need: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.	Je hebt nodig: 30 Steel, 100 Tassel, 2 Oridecon, 40,000 zeny.
+You need: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.	Je hebt nodig: 20 Cracked Diamond, 3 Oridecon, Fuuma Shuriken Daisharin [3], 40,000 zeny.
+You need: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.	Je hebt nodig: 50 Steel, 100 Live Coal, 100 Burning Heart, 50 Burning Stone, 78,000 zeny.
+Where: Gatti, dew_fild01 (127,240).	Waar: Gatti, dew_fild01 (127,240).
+You need: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Je hebt nodig: 100 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.	Je hebt nodig: 70 Comodo Leather, 20 Steel, 10 Oridecon, Keris Hilt.
+You need: Keris [1], 100,000 zeny.	Je hebt nodig: Keris [1], 100,000 zeny.
+You need: Murasame [2], Garnet.	Je hebt nodig: Murasame [2], Garnet.
+^0000FFArmor and the rest^000000	^0000FFBepantsering en de rest^000000
+Body armor	Lichaamsbepantsering
+Shields	Schilden
+Garments	Mantels
+Footwear	Schoeisel
+Accessories	Accessoires
+^0000FFBody armor^000000	^0000FFLichaamsbepantsering^000000
+Where: Master Tailor, mora (105,176).	Waar: Meesterkleermaker (Master Tailor), mora (105,176).
+You need: Mora Coin.	Je hebt nodig: Mora Coin.
+Where: Master Armor Craftsman, que_ng (21,72).	Waar: Master Armor Craftsman, que_ng (21,72).
+You need: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.	Je hebt nodig: 30 Fire Dragon Scale, 30 Ice Scale, 30 Dark Red Scale.
+The next part of the Mage training: an errand of the Thief guild (Eirhan in the Morroc pyramid).	Het volgende deel van de Mage-training: een klus voor het gilde van de Thieves (Eirhan in de piramide van Morroc).
+You also get 3,000 zeny.	Je krijgt ook 3.000 zeny.
+You need: Special Ninja Suit [1], 10 Dark Piece.	Je hebt nodig: Special Ninja Suit [1], 10 Dark Piece.
+Where: Tutorial Instructor, moc_para01 (34,178).	Waar: Tutorial-instructeur (Tutorial Instructor), moc_para01 (34,178).
+You need: 10 Jellopy.	Je hebt nodig: 10 Jellopy.
+You need: Universal Catalog (200 zeny), 10 Jellopy.	Je hebt nodig: Universal Catalog (200 zeny), 10 Jellopy.
+The first lessons at the Eden headquarters, see Where do I start?, The Eden Group.	De eerste lessen in het Eden-hoofdkwartier, zie Waar begin ik?, De Eden-groep.
+^0000FFShields^000000	^0000FFSchilden^000000
+Where: Boshuu, que_ng (28,50).	Waar: Boshuu, que_ng (28,50).
+You need: Guard [1], Arm Guard, 10,000 zeny.	Je hebt nodig: Guard [1], Arm Guard, 10,000 zeny.
+You need: Fox Wrist Guard [1], 100 Crystal Fragment.	Je hebt nodig: Fox Wrist Guard [1], 100 Crystal Fragment.
+Where: Basshu, que_ng (28,45).	Waar: Basshu, que_ng (28,45).
+You need: Mirror Shield, Arm Guard, 20,000 zeny.	Je hebt nodig: Mirror Shield, Arm Guard, 20,000 zeny.
+Where: Toshu, que_ng (27,18).	Waar: Toshu, que_ng (27,18).
+You need: Improved Arm Guard without a slot, Buckler [1], 40,000 zeny.	Je hebt nodig: Improved Arm Guard zonder slot, Buckler [1], 40,000 zeny.
+For a Ninja. The chance is 3 in 5, if it fails you lose the materials.	Voor Ninja's. De kans is 3 op 5; mislukt het, dan ben je de materialen kwijt.
+His brother Basshu (que_ng 28,45) makes the shield without a slot: Arm Guard, Mirror Shield, 20,000 zeny.	Zijn broer Basshu (que_ng 28,45) maakt het schild zonder slot: Arm Guard, Mirror Shield, 20.000 zeny.
+You need: Fox Wrist Guard [1], 10 Blood Of Wolf.	Je hebt nodig: Fox Wrist Guard [1], 10 Blood Of Wolf.
+^0000FFGarments^000000	^0000FFMantels^000000
+Where: Fallen Angel, mal_in01 (15,16).	Waar: Gevallen engel (Fallen Angel), mal_in01 (15,16).
+You need: 1,000,000 zeny.	Je hebt nodig: 1,000,000 zeny.
+Where: Inspector Doha, mid_campin (168,170).	Waar: Inspector Doha, mid_campin (168,170).
+You need: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.	Je hebt nodig: Hard Bloodstain, Frozen Piece Of Skin, Cursed Magical Stone.
+Where: Merry Badger, moc_para01 (13,22).	Waar: Merry Badger, moc_para01 (13,22).
+You need: any number of Eden Merit Badge.	Je hebt nodig: zoveel Eden Merit Badge als je wilt.
+Where: Dark Luhir, moc_para01 (179,27).	Waar: Dark Luhir, moc_para01 (179,27).
+You need: 930 zeny.	Je hebt nodig: 930 zeny.
+Where: Strife, prontera (216,70).	Waar: Strife, prontera (216,70).
+Talk to this NPC while you are still a Novice and say that you want to become stronger.	Praat met deze NPC zolang je nog Novice bent en zeg dat je sterker wilt worden.
+Take a profession and return.	Neem een beroep en ga terug.
+The first lesson of the Swordman training: learn Bash 10 and return.	De eerste les van de Swordman-training: leer Bash 10 en ga terug.
+^0000FFFootwear^000000	^0000FFSchoeisel^000000
+Where: The Blacksmith, moscovia (178,127).	Waar: De smid (The Blacksmith), moscovia (178,127).
+You need: 25 Steel.	Je hebt nodig: 25 Steel.
+Where: Chief, gon_in (17,93).	Waar: Opperhoofd (Chief), gon_in (17,93).
+You need: Haedonggum [1].	Je hebt nodig: Haedonggum [1].
+Where: Hugin's Butler, glast_01 (210,273).	Waar: Butler van Hugin (Hugin's Butler), glast_01 (210,273).
+You need: Temporal Crystal.	Je hebt nodig: Temporal Crystal.
+^0000FFAccessories (1/3)^000000	^0000FFAccessoires (1/3)^000000
+^0000FFAccessories (2/3)^000000	^0000FFAccessoires (2/3)^000000
+^0000FFAccessories (3/3)^000000	^0000FFAccessoires (3/3)^000000
+Where: Minister Ahat, dic_in01 (300,280).	Waar: Minister Ahat, dic_in01 (300,280).
+You need: 3 Proof Of Sapha's Honor, 10 of each Hard Bloodstain, Frozen Piece Of Skin and Cursed Magical Stone.	Je hebt nodig: 3 Proof Of Sapha's Honor, van elk 10 Hard Bloodstain, Frozen Piece Of Skin en Cursed Magical Stone.
+Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), the cat BK (dic_fild01 231,174), the rift, Shay again.	Inspector Doha (mid_campin 168,170), Shay (dic_in01 245,119), de kat BK (dic_fild01 231,174), de scheur, weer Shay.
+Collect 3 Proof, give them to the Adventurer Clerk (dic_in01 42,264) and go up to the minister.	Verzamel 3 Proof, geef ze aan Adventurer Clerk (dic_in01 42,264) en ga naar boven naar de minister.
+Do the task of his assistant (dic_in01 294,276) and return.	Doe de taak van zijn assistent (dic_in01 294,276) en ga terug.
+Where: Frede, dic_in01 (165,104).	Waar: Frede, dic_in01 (165,104).
+You need: 30 Small Bradium.	Je hebt nodig: 30 Small Bradium.
+El Dicastes, you need the Ring of the Ancient Wise King.	El Dicastes, je hebt de Ring of the Ancient Wise King nodig.
+Help Frede in the street (dicastes01 117,262), then visit her friends in the dungeon: Brian, Tyler, John, Rose, Bain, Lash.	Help Frede op straat (dicastes01 117,262), bezoek dan haar vrienden in de kerker: Brian, Tyler, John, Rose, Bain, Lash.
+Take bradium from Bouy (dic_in01 349,129), carry it to the friends and return.	Haal bradium bij Bouy (dic_in01 349,129), breng het naar de vrienden en ga terug.
+Where: Chief Balrog, morocc (159,113).	Waar: Commandant Balrog (Chief Balrog), morocc (159,113).
+You need: 30 Live Coal, then 50 Ice Heart.	Je hebt nodig: 30 Live Coal, dan 50 Ice Heart.
+Start with the Continental Official (morocc 176,103).	Begin bij Continental Official (morocc 176,103).
+Hand the materials to the commander and show his paper to the guard (moc_fild20 354,183).	Geef de materialen aan de commandant en laat zijn papier zien aan de wachter (moc_fild20 354,183).
+On moc_fild21 (178,239) defeat the squad of evil and take a Piece of Morocc Skin in the rift.	Versla op moc_fild21 (178,239) de eenheid van het kwaad en pak in de scheur een Piece of Morocc Skin.
+Return and choose one reward of three. This one: HP +50 and attack speed.	Ga terug en kies één van drie beloningen. Deze: HP +50 en aanvalssnelheid.
+Return and choose one reward of three. This one: CRI +5.	Ga terug en kies één van drie beloningen. Deze: CRI +5.
+Where: Fisherman, ayothaya (253,99).	Waar: Visser (Fisherman), ayothaya (253,99).
+You need: 1 Monster Food and 50 zeny for each try.	Je hebt nodig: 1 Monster Food en 50 zeny per poging.
+Start with the Powerful-Looking Woman (ayothaya 233,105), then go fishing.	Begin bij Powerful-Looking Woman (ayothaya 233,105) en ga dan vissen.
+The catch is random.	De vangst is willekeurig.
+When you catch an Engagement Ring, the fishing is over.	Vang je een Engagement Ring, dan is het vissen klaar.
+Where: Hiel, ecl_in04 (109,215).	Waar: Hiel, ecl_in04 (109,215).
+You need: Ettlang Keepsake, 10 Splendide Coin.	Je hebt nodig: Ettlang Keepsake, 10 Splendide Coin.
+Where: a hidden spot, ecl_tdun01 (60,56).	Waar: een verborgen plek, ecl_tdun01 (60,56).
+You need: Golden Leaf, Old Left Lapine.	Je hebt nodig: Golden Leaf, Old Left Lapine.
+Where: Chief of Staff, ecl_in03 (245,93).	Waar: Stafchef (Chief of Staff), ecl_in03 (245,93).
+You need: help the people of Eclage.	Je hebt nodig: help de inwoners van Eclage.
+Talk to the travelers (ecl_in01 32,52) and the guard (ecl_in01 82,70), then to the Chief of Staff and Mayor Kardui (ecl_in03 41,90).	Praat met de reizigers (ecl_in01 32,52) en de wachter (ecl_in01 82,70), dan met Chief of Staff en Mayor Kardui (ecl_in03 41,90).
+Do one of the errands: Roy (ecl_fild01 205,86), Leo (eclage 112,40) or the guard (ecl_in01 82,70).	Doe een van de klussen: Roy (ecl_fild01 205,86), Leo (eclage 112,40) of de wachter (ecl_in01 82,70).
+Return to the mayor, then to the Chief of Staff.	Ga terug naar de burgemeester, dan naar Chief of Staff.
+Where: Cat Gamers Director, mal_in01 (31,210).	Waar: Directeur Cat Gamers (Cat Gamers Director), mal_in01 (31,210).
+Talk to the director, the strange cat (malangdo 127,111) and the players: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).	Praat met de directeur, de vreemde kat (malangdo 127,111) en de spelers: Eryu (161,197), Stew (230,197), Ketchup (244,144), Eff (181,119).
+Agree to be a training partner and return in an hour.	Zeg ja als trainingspartner en kom over een uur terug.
+Where: Aged Stranger, mosk_fild01 (86,104).	Waar: Oude vreemdeling (Aged Stranger), mosk_fild01 (86,104).
+You need: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, then 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.	Je hebt nodig: 10 Strange Steel Piece, 10 Rusty Screw, 5 Flexible Tube, 10 Jubilee, dan 30 Log, 20 Tough Vines, 20 Antelope Horn, 10 Sea-Otter Fur.
+The whale island quest.	De quest van het walviseiland.
+Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), a voyage on his ship.	Berbayeff (moscovia 171,71), Mr. Ibanoff (moscovia 135,49), een reis op zijn schip.
+On the island talk to the stranger, sail once more, bring the materials and keep coming until he finishes.	Praat op het eiland met de vreemdeling, vaar nog een keer uit, breng de materialen en blijf komen tot hij klaar is.
+You need: 20 Frost Giant Blood, 20 Golem Stone.	Je hebt nodig: 20 Frost Giant Blood, 20 Golem Stone.
+Where: the box in the cube, lhz_cube (248,193).	Waar: de doos in de kubus, lhz_cube (248,193).
+Search the room (lhz_cube): papers, picture, box, barrel, generator, table, bed, trophy, cabinet and flask.	Doorzoek de kamer (lhz_cube): papieren, schilderij, doos, vat, generator, tafel, bed, trofee, kast en kolf.
+You will find three shapes.	Je vindt drie vormen.
+At the box type Oval, Cube and Polygon, each into its own hole.	Typ bij de doos Oval, Cube en Polygon, elk in zijn eigen gat.
+Where: Adventurer Clerk, dic_in01 (42,264).	Waar: Adventurer Clerk, dic_in01 (42,264).
+You need: Ring of the Ancient Wise King.	Je hebt nodig: Ring of the Ancient Wise King.
+First do the expedition quest in the camp (mid_camp).	Doe eerst de expeditiequest in het kamp (mid_camp).
+Guard Aello (mid_campin 93,114) sends you to the Sapha envoys.	Guard Aello (mid_campin 93,114) stuurt je naar de gezanten van de Sapha.
+Talk to Vyhannus, then to Captain Avalanche (man_in01 315,52).	Praat met Vyhannus, dan met Captain Avalanche (man_in01 315,52).
+Get to El Dicastes and register with the clerk.	Reis naar El Dicastes en meld je bij de klerk.
+Where: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).	Waar: Jalapeno, dic_fild01 (240,198); dic_fild01 (251,183); dic_fild01 (259,172); dic_in01 (353,37).
+You need: 6 Proof Of Sapha's Honor, Light Of El Discastes.	Je hebt nodig: 6 Proof Of Sapha's Honor, Light Of El Discastes.
+Where: Old Scholar Tyus, morocc_in (116,101).	Waar: Old Scholar Tyus, morocc_in (116,101).
+You need: Complete Tablet.	Je hebt nodig: Complete Tablet.
+You need: Complete Tablet, Eye of Hellion.	Je hebt nodig: Complete Tablet, Eye of Hellion.
+Where: Schwartzvalt Mechanic, mid_camp (197,237).	Waar: Schwartzvalt Mechanic, mid_camp (197,237).
+You need: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.	Je hebt nodig: Red-colored Gem, Blue-colored Gem, Unidentified Mineral.
+First join the expedition (Hibba Agip, mid_campin 90,121).	Sluit je eerst aan bij de expeditie (Hibba Agip, mid_campin 90,121).
+The linguist (mid_campin 168,82), the mage (mid_camp 147,256).	De taalkundige (mid_campin 168,82), de magiër (mid_camp 147,256).
+The gems lie in the fields: the red one spl_fild02 (27,218), the blue one man_fild03 (227,109).	De edelstenen liggen in de velden: de rode spl_fild02 (27,218), de blauwe man_fild03 (227,109).
+Take them to the mage, return to the linguist and the mechanic.	Breng ze naar de magiër, ga terug naar de taalkundige en de monteur.
+The mage again: you need an Unidentified Mineral.	Weer de magiër: je hebt een Unidentified Mineral nodig.
+Give the stone to the mechanic and come in an hour.	Geef de steen aan de monteur en kom over een uur terug.
+Return and choose one reward of three. This one: SP +50 and faster casting.	Ga terug en kies één van drie beloningen. Deze: SP +50 en sneller spreuken uitspreken.
+Where: Bishop, prt_church (100,128).	Waar: Bishop, prt_church (100,128).
+You need: the groom: Tuxedo, 1,300,000 zeny, Diamond Ring; the bride: Wedding Dress, 1,200,000 zeny, Diamond Ring.	Je hebt nodig: de bruidegom: Tuxedo, 1,300,000 zeny, Diamond Ring; de bruid: Wedding Dress, 1,200,000 zeny, Diamond Ring.
+A wedding: level 45+.	Een bruiloft: level 45+.
+Both sign up, make a group of two and come to the bishop.	Beiden schrijven zich in, vormen een groep van twee en gaan naar de bisschop.
+^0000FFOur features^000000	^0000FFWat ons bijzonder maakt^000000
+Elemental mark	Elementmerk
+Onslaught	Stormloop
+Auto-trade	Automatisch handelen
+Mercenaries	Huurlingen
+Refining	Verfijnen
+Enchanting	Betoveren
+Renting	Verhuur
+Web bank and web market	Webbank en webmarkt
+Storages by command	Opslag met een commando
+^0000FFElemental mark^000000	^0000FFElementmerk^000000
+Hit a monster with the wrong element, and the next hit at its weakness will be twice as strong!	Raak een monster met het verkeerde element, en de volgende klap op zijn zwakke plek is twee keer zo hard!
+How the mark works	Hoe het merk werkt
+Rules of the mark	Regels van het merk
+^0000FFHow the mark works^000000	^0000FFHoe het merk werkt^000000
+A hit with an element that is weak against the monster (less than 100%) puts a ! mark on it.	Een treffer met een element dat zwak is tegen het monster (minder dan 100%) geeft het een !-merk.
+The next hit removes the mark. If its element is strong against the monster (more than 100%), the damage doubles: 150% becomes 300%, 200% becomes 400%.	De volgende treffer haalt het merk weg. Is dat element sterk tegen het monster (meer dan 100%), dan verdubbelt de schade: 150% wordt 300%, 200% wordt 400%.
+Your companion can make the hit too.	Ook een medespeler kan die treffer geven.
+Example: hit a water monster with fire, then with wind.	Voorbeeld: raak een watermonster met vuur, dan met wind.
+^0000FFRules of the mark^000000	^0000FFRegels van het merk^000000
+The mark lasts until the next hit.	Het merk blijft tot de volgende treffer.
+A miss does not remove it.	Een misser haalt het niet weg.
+Works with magic too.	Werkt ook met magie.
+Only against monsters, not on players and not in castles.	Alleen tegen monsters, niet op spelers en niet in kastelen.
+^0000FFOnslaught^000000	^0000FFStormloop^000000
+Hit one monster with your weapon, and every hit will be stronger than the last!	Sla met je wapen op één monster, en elke klap wordt harder dan de vorige!
+How the onslaught works	Hoe de stormloop werkt
+When the streak is reset	Wanneer de reeks stopt
+^0000FFHow the onslaught works^000000	^0000FFHoe de stormloop werkt^000000
+Every hit that lands adds 15% to the attack: 100%, 115%, 130%, 145%...	Elke klap die raak is, geeft 15% extra aanval: 100%, 115%, 130%, 145%...
+The limit is 200%, you reach it with the 8th hit in a row.	De limiet is 200%, die bereik je bij de 8e klap op rij.
+An attack skill with a weapon takes the gathered power, and the streak starts anew. So speed up with normal hits and finish with a strong skill!	Een aanvalsskill met een wapen neemt de opgebouwde kracht mee, en de reeks begint opnieuw. Dus: bouw vaart op met gewone klappen en sluit af met een sterke skill!
+A miss takes away one step.	Een misser kost één trede.
+^0000FFWhen the streak is reset^000000	^0000FFWanneer de reeks stopt^000000
+You hit another monster.	Je hebt een ander monster geraakt.
+You used an attack skill with a weapon.	Je hebt een aanvalsskill met een wapen gebruikt.
+You changed the weapon or the arrows.	Je hebt van wapen of pijlen gewisseld.
+You died, teleported or left for another map.	Je bent doodgegaan, geteleporteerd of naar een andere kaart gegaan.
+Magic does not spend the streak. Works only against monsters and adds up with the elemental mark.	Magie verbruikt de reeks niet. Werkt alleen tegen monsters en telt op bij het elementmerk.
+^0000FFAuto-trade^000000	^0000FFAutomatisch handelen^000000
+Your shop trades while you sleep!	Je winkel verkoopt terwijl je slaapt!
+How to turn it on	Hoe je het aanzet
+What you should know	Wat je moet weten
+^0000FFHow to turn it on^000000	^0000FFHoe je het aanzet^000000
+You need a Merchant, a cart and the Vending skill.	Je hebt een Merchant, een kar en de skill Vending nodig.
+Open the shop as usual.	Open de winkel zoals altijd.
+Type @autotrade or @at in the chat. The game closes, and the character stays to trade.	Typ @autotrade of @at in de chat. Het spel sluit, en het personage blijft staan verkopen.
+^0000FFWhat you should know^000000	^0000FFWat je moet weten^000000
+Only this character trades. You can play any other character of the same account at the same time.	Alleen dit personage verkoopt. Met elk ander personage van hetzelfde account kun je tegelijk spelen.
+The shop stands until everything is sold or until you log in with this character.	De winkel blijft staan tot alles verkocht is of tot je met dit personage inlogt.
+A server restart does no harm to the shop.	Een herstart van de server doet de winkel geen kwaad.
+You get the zeny at once.	Je krijgt de zeny meteen.
+The play time limit is not spent.	De speeltijdlimiet wordt niet verbruikt.
+^0000FFMercenaries^000000	^0000FFHuurlingen^000000
+Hire a fighter for 30 minutes, and he will fight at your side!	Huur een vechter voor 30 minuten in, en hij vecht aan je zijde!
+Where to hire	Waar je huurt
+Ranks and prices	Rangen en prijzen
+Loyalty	Loyaliteit
+^0000FFWhere to hire^000000	^0000FFWaar je huurt^000000
+Spearmen: Prontera (41,337).	Speervechters: Prontera (41,337).
+Archers: the archer village near Payon (pay_arche 99,167).	Boogschutters: het schuttersdorp bij Payon (pay_arche 99,167).
+Swordsmen: Izlude (47,139).	Zwaardvechters: Izlude (47,139).
+A merchant with potions for mercenaries stands next to each of them.	Naast elk van hen staat een verkoper met drankjes voor huurlingen.
+^0000FFRanks and prices^000000	^0000FFRangen en prijzen^000000
+Rank 1: from level 15, 7,000 zeny.	Rang 1: vanaf level 15, 7.000 zeny.
+Rank 2: from 25, 14,000. Rank 3: from 35, 21,000.	Rang 2: vanaf 25, 14.000. Rang 3: vanaf 35, 21.000.
+Rank 4: from 45, 28,000. Rank 5: from 55, 35,000. Rank 6: from 65, 42,000.	Rang 4: vanaf 45, 28.000. Rang 5: vanaf 55, 35.000. Rang 6: vanaf 65, 42.000.
+Rank 7: from 75, 49,000 and loyalty 50. Rank 8: from 85, 56,000 and loyalty 100.	Rang 7: vanaf 75, 49.000 en loyaliteit 50. Rang 8: vanaf 85, 56.000 en loyaliteit 100.
+Rank 9: from 90, 63,000 and loyalty 300.	Rang 9: vanaf 90, 63.000 en loyaliteit 300.
+Rank 10: from 95, no zeny, but it takes 400 loyalty (you need 500).	Rang 10: vanaf 95, zonder zeny, maar het kost 400 loyaliteit (je hebt 500 nodig).
+^0000FFLoyalty^000000	^0000FFLoyaliteit^000000
+It grows when the mercenary kills monsters of its own level and above: 66 such kills give 1 point.	Die groeit als de huurling monsters van zijn eigen level en hoger doodt: 66 zulke overwinningen geven 1 punt.
+Weak monsters (10 or more levels below) do not count, strong ones count as several.	Zwakke monsters (10 of meer levels lager) tellen niet, sterke tellen voor meerdere.
+If the mercenary dies: minus 1 point.	Gaat de huurling dood: min 1 punt.
+Each guild has its own score. See it with the @merc command.	Elk gilde heeft een eigen telling. Je ziet die met het commando @merc.
+^0000FFRefining^000000	^0000FFVerfijnen^000000
+Weapons and armor can be refined up to +20.	Wapens en bepantsering kun je verfijnen tot +20.
+What you need to refine	Wat je nodig hebt om te verfijnen
+The safe limit	De veilige grens
+HD protection	HD-bescherming
+^0000FFWhat you need to refine^000000	^0000FFWat je nodig hebt om te verfijnen^000000
+Weapon: Oridecon, from +11 Bradium too.	Wapen: Oridecon, vanaf +11 ook Bradium.
+Armor: Elunium, from +11 Carnium too.	Bepantsering: Elunium, vanaf +11 ook Carnium.
+The fee of the blacksmith: weapon level 1 50 zeny, level 2 200, level 3 5,000, level 4 20,000, armor 2,000.	De prijs van de smid: wapen level 1 50 zeny, level 2 200, level 3 5.000, level 4 20.000, bepantsering 2.000.
+^0000FFThe safe limit^000000	^0000FFDe veilige grens^000000
+Armor and level 4 weapons: up to +4.	Bepantsering en wapens van level 4: tot +4.
+Level 3 weapons: up to +5, level 2: up to +6, level 1: up to +7.	Wapens van level 3: tot +5, level 2: tot +6, level 1: tot +7.
+After that the chance falls from 60% to 10% (level 1-3 weapons to 20%).	Daarna zakt de kans van 60% naar 10% (wapens van level 1-3: naar 20%).
+DEX and LUK raise the chance. The blacksmith always shows it before you try.	DEX en LUK verhogen de kans. De smid laat die altijd zien voordat je het probeert.
+^0000FFHD protection^000000	^0000FFHD-bescherming^000000
+A normal refine breaks the item if it fails.	Gewoon verfijnen breekt het item als het mislukt.
+With HD materials the item does not break, it loses 3 levels.	Met HD-materialen breekt het item niet, het verliest 3 levels.
+Weapon: HD Oridecon and HD Bradium. Armor: HD Elunium and HD Carnium.	Wapen: HD Oridecon en HD Bradium. Bepantsering: HD Elunium en HD Carnium.
+^0000FFEnchanting^000000	^0000FFBetoveren^000000
+An enchantment adds random bonuses to an item. The item never breaks!	Een betovering geeft een item willekeurige bonussen. Het item breekt nooit!
+How enchanting works	Hoe betoveren werkt
+The Enchanter, prices	De betoveraar, prijzen
+Examples of bonuses	Voorbeelden van bonussen
+The master's apprentice	De leerling van de meester
+What cannot be enchanted	Wat je niet kunt betoveren
+^0000FFHow enchanting works^000000	^0000FFHoe betoveren werkt^000000
+An item has 4 cells. Those not taken by card slots are hidden: the enchantment goes there. An item with 1 slot gets 3 bonuses, with 4 slots none.	Een item heeft 4 vakjes. De vakjes zonder kaartslot zijn verborgen: daar komt de betovering. Een item met 1 slot krijgt 3 bonussen, met 4 slots geen.
+The cells are filled in order, the far ones give a stronger bonus.	De vakjes worden op volgorde gevuld, de verste geven een sterkere bonus.
+The bonus is random. If you do not like it, replace it for the same price, a replacement always works.	De bonus is willekeurig. Bevalt hij niet, vervang hem voor dezelfde prijs, vervangen lukt altijd.
+^0000FFThe Enchanter, prices^000000	^0000FFDe betoveraar, prijzen^000000
+The Enchanter stands next to the blacksmiths in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch and Lighthalzen.	De Enchanter staat naast de smeden in Prontera, Geffen, Morroc, Payon, Alberta, Juno, Einbroch en Lighthalzen.
+1st cell: 100,000 zeny, always works.	1e vakje: 100.000 zeny, lukt altijd.
+2nd: 300,000 zeny, chance 70%.	2e: 300.000 zeny, kans 70%.
+3rd and 4th: 500,000 zeny each, chance 40%.	3e en 4e: elk 500.000 zeny, kans 40%.
+If it fails, you lose only the zeny.	Mislukt het, dan verlies je alleen de zeny.
+^0000FFExamples of bonuses^000000	^0000FFVoorbeelden van bonussen^000000
+Weapon: strength, attack, damage by race, attack speed.	Wapen: kracht, aanval, schade per ras, aanvalssnelheid.
+Shield and armor: health, protection from an element or a race.	Schild en bepantsering: gezondheid, bescherming tegen een element of een ras.
+Shoes: running speed.	Schoeisel: loopsnelheid.
+^0000FFThe master's apprentice^000000	^0000FFDe leerling van de meester^000000
+The Apprentice Craftsman in Prontera gives armor a random stat from +1 to +3 for 400,000 zeny.	De Apprentice Craftsman in Prontera geeft bepantsering voor 400.000 zeny een willekeurige stat van +1 tot +3.
+^0000FFWhat cannot be enchanted^000000	^0000FFWat je niet kunt betoveren^000000
+Forged and named items.	Gesmede items en items met een naam erop.
+Rented items.	Gehuurde items.
+Items that only MVPs drop.	Items die alleen MVP's laten vallen.
+^0000FFRenting^000000	^0000FFVerhuur^000000
+No money for a good item? Rent it! And let out what you do not need, and earn.	Geen geld voor een goed item? Huur het! En verhuur wat je niet nodig hebt en verdien eraan.
+The Rental Broker stands next to the Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen and Juno. The list of items is the same everywhere.	De Rental Broker staat naast de Kafra in Prontera, Geffen, Payon, Morroc, Aldebaran, Einbroch, Lighthalzen en Juno. De lijst met items is overal hetzelfde.
+Rent an item	Een item huren
+Let out your item	Je item verhuren
+What you cannot do with a rented item	Wat je met een gehuurd item niet kunt
+^0000FFRent an item^000000	^0000FFEen item huren^000000
+Choose an item and the number of days. You pay the deposit and the first day at once.	Kies een item en het aantal dagen. De borg en de eerste dag betaal je meteen.
+After that each day is paid by itself, even when you are not in the game.	Daarna wordt elke dag vanzelf betaald, ook als je niet in het spel bent.
+Out of zeny or time: the item goes back to the owner, the deposit to you.	Zeny op of tijd om: het item gaat terug naar de eigenaar, de borg naar jou.
+You can extend with the @rentextend command. Up to 10 items at a time.	Verlengen kan met het commando @rentextend. Tot 10 items tegelijk.
+^0000FFLet out your item^000000	^0000FFJe item verhuren^000000
+Set the price per day, the deposit (from 5,000 zeny) and the term from 1 to 90 days.	Stel de prijs per dag in, de borg (vanaf 5.000 zeny) en de duur van 1 tot 90 dagen.
+Refine and cards are kept. You can put up up to 50 items.	Verfijning en kaarten blijven behouden. Je kunt tot 50 items aanbieden.
+Take your income from the Broker, he keeps 2%.	Haal je inkomsten op bij de Broker, hij houdt 2%.
+^0000FFWhat you cannot do with a rented item^000000	^0000FFWat je met een gehuurd item niet kunt^000000
+Put it into the storage or the cart, sell, trade or drop it.	Het in de opslag of de kar leggen, verkopen, ruilen of weggooien.
+Put a card into it.	Er een kaart in zetten.
+Wear it in a castle during the War of Emperium.	Het in een kasteel dragen tijdens de War of Emperium.
+If it breaks: 5,000 zeny for the repair are taken from the deposit.	Breekt het: 5.000 zeny voor de reparatie gaan van de borg af.
+^0000FFWeb bank and web market^000000	^0000FFWebbank en webmarkt^000000
+The web bank is always open on our site uaro.kiev.ua: keep your zeny there and send them between your characters. The web storage is there too.	De webbank is altijd open op onze site uaro.kiev.ua: bewaar je zeny daar en stuur ze tussen je personages heen en weer. De webopslag is daar ook.
+The web market is always open on our site uaro.kiev.ua: you can make deals there without the limits of the game.	De webmarkt is altijd open op onze site uaro.kiev.ua: daar kun je handelen zonder de grenzen van het spel.
+^0000FFStorages by command^000000	^0000FFOpslag met een commando^000000
+Type @storage, and your storage opens anywhere, even deep in a dungeon. It costs 40 zeny each time, like at the Kafra.	Typ @storage, en je opslag gaat overal open, zelfs diep in een kerker. Het kost elke keer 40 zeny, net als bij de Kafra.
+It is handy to put the command on a key: press Alt+M, type @storage into any line and open the storage with Alt and the digit.	Het is handig om het commando onder een toets te zetten: druk op Alt+M, typ @storage in een regel en open de opslag met Alt en het cijfer.
+@gstorage opens the guild storage in the same way, anywhere. It costs 80 zeny each time.	@gstorage opent op dezelfde manier de gildeopslag, overal. Het kost elke keer 80 zeny.
+You must be in a guild and have the right to use its storage. You can put this command on Alt+M too.	Je moet in een gilde zitten en het recht hebben de opslag te gebruiken. Ook dit commando kun je onder Alt+M zetten.
+I will tell you everything about our world, so that you never get lost!	Ik vertel je alles over onze wereld, zodat je nooit verdwaalt!
+Main facts about the server	Het belangrijkste over de server
+Where do I start?	Waar begin ik?
+Traveler's guide	Gids voor de reiziger
+Adventurer's guide	Gids voor de avonturier
+Special quests	Bijzondere quests
+Quests with rewards	Quests met beloningen
+Our features	Wat ons bijzonder maakt
