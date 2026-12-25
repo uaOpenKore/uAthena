@@ -12,6 +12,7 @@
 #include "../common/malloc.h"
 #include "../common/lock.h"
 #include "../common/showmsg.h"
+#include "../common/regparse.h"
 
 #include "char.h"
 #include "inter.h"
@@ -575,7 +576,10 @@ int mapif_parse_WisReply(int fd) {
 int mapif_parse_WisToGM(int fd) {
 	unsigned char buf[2048]; // 0x3003/0x3803 <packet_len>.w <wispname>.24B <min_gm_level>.w <message>.?B
 
-	ShowDebug("Sent packet back!\n");
+	if (RFIFOW(fd,2) > sizeof(buf)) {
+		ShowWarning("inter: a whisper to the GMs is too long (%d), dropped.\n", RFIFOW(fd,2));
+		return 0;
+	}
 	memcpy(WBUFP(buf,0), RFIFOP(fd,0), RFIFOW(fd,2));
 	WBUFW(buf, 0) = 0x3803;
 	mapif_sendall(buf, RFIFOW(fd,2));
@@ -592,7 +596,7 @@ static void* create_accreg(DBKey key, va_list args) {
 
 // AJEgv
 int mapif_parse_Registry(int fd) {
-	int j, p, len;
+	int j, p;
 	struct accreg *reg;
 	RFIFOHEAD(fd);
 
@@ -608,14 +612,8 @@ int mapif_parse_Registry(int fd) {
 	}
 	reg = idb_ensure(accreg_db, RFIFOL(fd,4), create_accreg);
 
-	for(j=0,p=13;j<ACCOUNT_REG_NUM && p<RFIFOW(fd,2);j++){
-		sscanf(RFIFOP(fd,p), "%31c%n",reg->reg[j].str,&len);
-		reg->reg[j].str[len]='\0';
-		p +=len+1; //+1 to skip the '\0' between strings.
-		sscanf(RFIFOP(fd,p), "%255c%n",reg->reg[j].value,&len);
-		reg->reg[j].value[len]='\0';
-		p +=len+1;
-	}
+	for (j = 0, p = 13; j < ACCOUNT_REG_NUM && regparse_next((const char*)RFIFOP(fd,0), RFIFOW(fd,2), &p,
+		reg->reg[j].str, sizeof(reg->reg[j].str), reg->reg[j].value, sizeof(reg->reg[j].value)); j++);
 	reg->reg_num=j;
 	mapif_account_reg(fd, RFIFOP(fd,0));	// MAPT[o[M
 

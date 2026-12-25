@@ -10,6 +10,7 @@
 #include "../common/socket.h"
 #include "../common/strlib.h"
 #include "../common/showmsg.h"
+#include "../common/regparse.h"
 #include "../common/timer.h"
 #include "../common/version.h"
 #include "../common/playlimit.h"
@@ -2046,11 +2047,12 @@ int char_divorce(struct mmo_charstatus *cs)
 			if (char_dat[i].status.char_id == cs->partner_id && char_dat[i].status.partner_id == cs->char_id) {
 				cs->partner_id = 0;
 				char_dat[i].status.partner_id = 0;
-				for(j = 0; j < MAX_INVENTORY; j++)
+				for(j = 0; j < MAX_INVENTORY; j++) { // the braces were missing: the second ring stayed and memory past the inventory was touched
 					if (char_dat[i].status.inventory[j].nameid == WEDDING_RING_M || char_dat[i].status.inventory[j].nameid == WEDDING_RING_F)
 						memset(&char_dat[i].status.inventory[j], 0, sizeof(char_dat[i].status.inventory[0]));
 					if (cs->inventory[j].nameid == WEDDING_RING_M || cs->inventory[j].nameid == WEDDING_RING_F)
 						memset(&cs->inventory[j], 0, sizeof(cs->inventory[0]));
+				}
 				return 0;
 			}
 		}
@@ -2185,8 +2187,9 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 	if (max_connect_user && count_users() >= max_connect_user &&
 		isGM(sd->account_id) < gm_allow_level) {
 		// refuse connection (over populated)
+		WFIFOHEAD(fd,3);
 		WFIFOW(fd,0) = 0x6c;
-		WFIFOW(fd,2) = 0;
+		WFIFOB(fd,2) = 0;
 		WFIFOSET(fd,3);
 		return;
 	}
@@ -2229,6 +2232,7 @@ int send_accounts_tologin(int tid, t_tick tick, intptr_t id, intptr_t data);
 
 int parse_char(int fd);
 
+static void save_accreg2_flush(void);
 int parse_fromlogin(int fd)
 {
 	int i;
@@ -2266,6 +2270,7 @@ int parse_fromlogin(int fd)
 				//exit(1); //fixed for server shutdown.
 			} else {
 				ShowStatus("Connected to login-server (connection #%d).\n", fd);
+				save_accreg2_flush();
 
 				//Send online accounts to login server.
 				send_accounts_tologin(-1, gettick(), 0, 0);
@@ -2777,38 +2782,68 @@ int request_accreg2(int account_id, int char_id)
 	return 0;
 }
 
+// The newest ## variables of an account that could not be handed to the login-server (it was restarting):
+// account_id -> the packet. They were dropped, and the map-server had marked them saved.
+static struct dbt* accreg2_pending = NULL;
+
+static void send_accreg2(const unsigned char* packet)
+{
+	int len = WBUFW(packet,2);
+	WFIFOHEAD(login_fd,len);
+	memcpy(WFIFOP(login_fd,0), packet, len);
+	WFIFOSET(login_fd,len);
+}
+
 //Send packet forward to login-server for account saving
 int save_accreg2(unsigned char* buf, int len)
 {
-	if (login_fd > 0) {
-		WFIFOHEAD(login_fd,len+4);
-		memcpy(WFIFOP(login_fd,4), buf, len);
-		WFIFOW(login_fd,0) = 0x2728;
-		WFIFOW(login_fd,2) = len+4;
-		WFIFOSET(login_fd,len+4);
+	unsigned char* packet;
+	if (len < 9 || len > 0xffff - 4)
+		return 0;
+	packet = (unsigned char*)aMalloc(len+4);
+	WBUFW(packet,0) = 0x2728;
+	WBUFW(packet,2) = len+4;
+	memcpy(WBUFP(packet,4), buf, len);
+	if (login_fd > 0 && session[login_fd] && !session[login_fd]->eof) {
+		send_accreg2(packet);
+		aFree(packet);
 		return 1;
 	}
+	if (accreg2_pending == NULL)
+		accreg2_pending = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
+	ShowWarning("save_accreg2: no login-server, the ## variables of account %d are kept until it is back.\n", WBUFL(buf,0));
+	idb_put(accreg2_pending, WBUFL(buf,0), packet); // a whole list: it replaces an older one
 	return 0;
+}
+
+static int save_accreg2_flush_sub(DBKey key, void* data, va_list ap)
+{
+	send_accreg2((const unsigned char*)data);
+	return 0;
+}
+
+// The login-server is back: first what is waiting for it (before it answers any request for these variables).
+static void save_accreg2_flush(void)
+{
+	if (accreg2_pending == NULL || accreg2_pending->size(accreg2_pending) == 0)
+		return;
+	ShowInfo("save_accreg2: sending the kept ## variables of %d account(s) to the login-server.\n", accreg2_pending->size(accreg2_pending));
+	accreg2_pending->foreach(accreg2_pending, save_accreg2_flush_sub);
+	accreg2_pending->clear(accreg2_pending, NULL);
 }
 
 //Receive Registry information for a character.
 int char_parse_Registry(int account_id, int char_id, unsigned char *buf, int buf_len)
 {
-	int i,j,p,len;
+	int i,j,p;
 	for (i = 0; i < char_num; i++) {
 		if (char_dat[i].status.account_id == account_id && char_dat[i].status.char_id == char_id)
 			break;
 	}
 	if(i >= char_num) //Character not found?
 		return 1;
-	for(j=0,p=0;j<GLOBAL_REG_NUM && p<buf_len;j++){
-		sscanf(WBUFP(buf,p), "%31c%n",char_dat[i].global[j].str,&len);
-		char_dat[i].global[j].str[len]='\0';
-		p +=len+1; //+1 to skip the '\0' between strings.
-		sscanf(WBUFP(buf,p), "%255c%n",char_dat[i].global[j].value,&len);
-		char_dat[i].global[j].value[len]='\0';
-		p +=len+1;
-	}
+	for (j = 0, p = 0; j < GLOBAL_REG_NUM && regparse_next((const char*)buf, buf_len, &p,
+		char_dat[i].global[j].str, sizeof(char_dat[i].global[j].str), char_dat[i].global[j].value, sizeof(char_dat[i].global[j].value)); j++);
 	char_dat[i].global_num = j;
 	return 0;
 }
@@ -3486,7 +3521,7 @@ int parse_frommap(int fd)
 		break;
 
 		case 0x2b16: // Receive rates [Wizputer]
-			if (RFIFOREST(fd) < 6 || RFIFOREST(fd) < RFIFOW(fd,8))
+			if (RFIFOREST(fd) < 10 || RFIFOREST(fd) < RFIFOW(fd,8))
 				return 0;
 			// Txt doesn't need this packet, so just skip it
 			RFIFOSKIP(fd,RFIFOW(fd,8));
@@ -3566,7 +3601,7 @@ int parse_frommap(int fd)
 		break;
 
 		case 0x2b17: // Character disconnected set online 0 [Wizputer]
-			if (RFIFOREST(fd) < 6)
+			if (RFIFOREST(fd) < 10)
 				return 0;
 			set_char_offline(RFIFOL(fd,2),RFIFOL(fd,6));
 			RFIFOSKIP(fd,10);
@@ -3578,7 +3613,7 @@ int parse_frommap(int fd)
 		break;
 
 		case 0x2b19: // Character set online [Wizputer]
-			if (RFIFOREST(fd) < 6)
+			if (RFIFOREST(fd) < 10)
 				return 0;
 			set_char_online(id, RFIFOL(fd,2),RFIFOL(fd,6));
 			RFIFOSKIP(fd,10);
@@ -3655,7 +3690,7 @@ int search_mapserver(unsigned short map, uint32 ip, uint16 port)
 		&& (ip == (uint32)-1 || server[i].ip == ip)
 		&& (port == (uint16)-1 || server[i].port == port))
 		{
-			for (j = 0; server[i].map[j]; j++)
+			for (j = 0; j < MAX_MAP_PER_SERVER && server[i].map[j]; j++)
 				if (server[i].map[j] == map)
 					return i;
 		}
@@ -4032,6 +4067,7 @@ int parse_char(int fd)
 			struct mmo_charstatus* cs = NULL;
 			ShowInfo(CL_RED"Request Char Deletion: "CL_GREEN"%d (%d)"CL_RESET"\n", sd->account_id, cid);
 			memcpy(email, RFIFOP(fd,6), 40);
+			email[sizeof(email)-1] = '\0'; // the packet field need not end in a NUL
 			RFIFOSKIP(fd,RFIFOREST(fd)); // hack to make the other deletion packet work
 
 			if (e_mail_check(email) == 0)
@@ -4097,6 +4133,21 @@ int parse_char(int fd)
 				break;
 			}
 
+			{	// [autotrade] It stands in its shop: the shop would go on with a character that is gone (and its saves
+				// would write the items back). The shop is taken off the map, the deletion works once it has left.
+				struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
+				if (shop != NULL && shop->server > -1) {
+					ShowInfo("[AUTOTRADE] aid=%d deletes cid=%d: refused, its shop is on map-server %d (taken off now)\n",
+						sd->account_id, cid, shop->server);
+					if (server_fd[shop->server] > 0)
+						mapif_disconnectplayer(server_fd[shop->server], AUTOTRADE_ID(cid), cid, 2);
+					WFIFOHEAD(fd,3);
+					WFIFOW(fd,0) = 0x70;
+					WFIFOB(fd,2) = 0;
+					WFIFOSET(fd,3);
+					break;
+				}
+			}
 			// deletion process
 			cs = &char_dat[sd->found_char[i]].status;
 			char_delete(cs);
@@ -4686,6 +4737,11 @@ void do_final(void)
 	online_char_db->clear(online_char_db, NULL); //clean the db...
 	create_online_files();
 	online_char_db->destroy(online_char_db, NULL); //dispose the db...
+	if (accreg2_pending) {
+		if (accreg2_pending->size(accreg2_pending) > 0)
+			ShowError("save_accreg2: the ## variables of %d account(s) were not saved: the login-server did not come back.\n", accreg2_pending->size(accreg2_pending));
+		accreg2_pending->destroy(accreg2_pending, NULL);
+	}
 
 	mmo_char_sync();
 	inter_save();

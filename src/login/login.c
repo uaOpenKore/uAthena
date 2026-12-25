@@ -11,6 +11,7 @@
 #include "../common/strlib.h"
 #include "../common/mmo.h"
 #include "../common/showmsg.h"
+#include "../common/regparse.h"
 #include "../common/version.h"
 #include "../common/attacklog.h"
 #include "../common/authguard.h"
@@ -1245,8 +1246,8 @@ int mmo_auth(struct mmo_account* account, int fd)
 
 	if (i != auth_num) {
 		if (newaccount) {
-			login_log("Attempt of creation of an already existant account (account: %s_%c, received pass: %s, ip: %s)" RETCODE,
-			          account->userid, account->userid[len+1], account->passwd, ip); // [authguard] not the real password
+			login_log("Attempt of creation of an already existant account (account: %s_%c, ip: %s)" RETCODE,
+			          account->userid, account->userid[len+1], ip); // passwords are never logged
 			return 1; // 1 = Incorrect Password
 		}
 
@@ -1257,8 +1258,7 @@ int mmo_auth(struct mmo_account* account, int fd)
 
 		if (!check_password(session[fd]->session_data, account->passwdenc, user_password, auth_dat[i].pass))
 		{
-			login_log("Invalid password (account: %s, received pass: %s, ip: %s)" RETCODE, // [authguard] not the real one
-			          account->userid, (account->passwdenc) ? "[MD5]" : account->passwd, ip);
+			login_log("Invalid password (account: %s, ip: %s)" RETCODE, account->userid, ip); // nor the typed one: mostly the real one with a typo
 			return 1; // 1 = Incorrect Password
 		}
 
@@ -1351,8 +1351,7 @@ int mmo_auth(struct mmo_account* account, int fd)
 			newaccount = 2;
 		}
 		if (!newaccount) {
-			login_log("Unknown account (account: %s, received pass: %s, ip: %s)" RETCODE,
-			          account->userid, account->passwd, ip);
+			login_log("Unknown account (account: %s, ip: %s)" RETCODE, account->userid, ip);
 			return 0; // 0 = Unregistered ID
 		} else {
 			char sex = (newaccount == 2) ? 'M' : account->userid[len+1];
@@ -1835,17 +1834,12 @@ int parse_fromchar(int fd)
 					if (auth_dat[i].account_id == acc) {
 						//unsigned char buf[rfifow(fd,2)+1];
 						unsigned char *buf;
-						int len;
 						buf = (unsigned char*)aCalloc(RFIFOW(fd,2)+1, sizeof(unsigned char));
 						login_log("char-server '%s': receiving (from the char-server) of account_reg2 (account: %d, ip: %s)." RETCODE,
 						          server[id].name, acc, ip);
-						for(j=0,p=13;j<ACCOUNT_REG2_NUM && p<RFIFOW(fd,2);j++){
-							sscanf((char*)RFIFOP(fd,p), "%31c%n",auth_dat[i].account_reg2[j].str,&len);
-							auth_dat[i].account_reg2[j].str[len]='\0';
-							p +=len+1; //+1 to skip the '\0' between strings.
-							sscanf((char*)RFIFOP(fd,p), "%255c%n",auth_dat[i].account_reg2[j].value,&len);
-							auth_dat[i].account_reg2[j].value[len]='\0';
-							p +=len+1;
+						for (j = 0, p = 13; j < ACCOUNT_REG2_NUM && regparse_next((const char*)RFIFOP(fd,0), RFIFOW(fd,2), &p,
+							auth_dat[i].account_reg2[j].str, sizeof(auth_dat[i].account_reg2[j].str),
+							auth_dat[i].account_reg2[j].value, sizeof(auth_dat[i].account_reg2[j].value)); j++) {
 							remove_control_chars(auth_dat[i].account_reg2[j].str);
 							remove_control_chars(auth_dat[i].account_reg2[j].value);
 						}
@@ -2043,7 +2037,7 @@ int parse_fromchar(int fd)
 		} // switch
 	} // while
 
-	RFIFOSKIP(fd,RFIFOREST(fd));
+	RFIFOFLUSH(fd); // one byte of the next packet can be here already: it stays (skipped, it put the stream out of step)
 	return 0;
 }
 
@@ -2169,18 +2163,18 @@ int parse_admin(int fd)
 					login_log("'ladmin': Attempt to create an invalid account (account or pass is too short, ip: %s)" RETCODE,
 					          ip);
 				} else if (ma.sex != 'F' && ma.sex != 'M') {
-					login_log("'ladmin': Attempt to create an invalid account (account: %s, received pass: %s, invalid sex, ip: %s)" RETCODE,
-					          ma.userid, ma.passwd, ip);
+					login_log("'ladmin': Attempt to create an invalid account (account: %s, invalid sex, ip: %s)" RETCODE,
+					          ma.userid, ip);
 				} else if (account_id_count > END_ACCOUNT_NUM) {
-					login_log("'ladmin': Attempt to create an account, but there is no more available id number (account: %s, pass: %s, sex: %c, ip: %s)" RETCODE,
-					          ma.userid, ma.passwd, ma.sex, ip);
+					login_log("'ladmin': Attempt to create an account, but there is no more available id number (account: %s, sex: %c, ip: %s)" RETCODE,
+					          ma.userid, ma.sex, ip);
 				} else {
 					remove_control_chars(ma.userid);
 					remove_control_chars(ma.passwd);
 					for(i = 0; i < auth_num; i++) {
 						if (strncmp(auth_dat[i].userid, ma.userid, 24) == 0) {
-							login_log("'ladmin': Attempt to create an already existing account (account: %s, pass: %s, received pass: %s, ip: %s)" RETCODE,
-							          auth_dat[i].userid, auth_dat[i].pass, ma.passwd, ip);
+							login_log("'ladmin': Attempt to create an already existing account (account: %s, ip: %s)" RETCODE,
+							          auth_dat[i].userid, ip);
 							break;
 						}
 					}
@@ -2191,8 +2185,8 @@ int parse_admin(int fd)
 						email[39] = '\0';
 						remove_control_chars(email);
 						new_id = mmo_auth_new(&ma, ma.sex, email);
-						login_log("'ladmin': Account creation (account: %s (id: %d), pass: %s, sex: %c, email: %s, ip: %s)" RETCODE,
-						          ma.userid, new_id, ma.passwd, ma.sex, auth_dat[i].email, ip);
+						login_log("'ladmin': Account creation (account: %s (id: %d), sex: %c, email: %s, ip: %s)" RETCODE,
+						          ma.userid, new_id, ma.sex, auth_dat[i].email, ip);
 						WFIFOL(fd,2) = new_id;
 						mmo_auth_sync();
 					}
@@ -2253,8 +2247,8 @@ int parse_admin(int fd)
 				auth_dat[i].pass[23] = '\0';
 				remove_control_chars(auth_dat[i].pass);
 				WFIFOL(fd,2) = auth_dat[i].account_id;
-				login_log("'ladmin': Modification of a password (account: %s, new password: %s, ip: %s)" RETCODE,
-				          auth_dat[i].userid, auth_dat[i].pass, ip);
+				login_log("'ladmin': Modification of a password (account: %s, ip: %s)" RETCODE,
+				          auth_dat[i].userid, ip);
 				mmo_auth_sync();
 			} else {
 				memcpy(WFIFOP(fd,6), account_name, 24);
@@ -2362,11 +2356,11 @@ int parse_admin(int fd)
 				remove_control_chars(pass);
 				if (strcmp(auth_dat[i].pass, pass) == 0) {
 					WFIFOL(fd,2) = auth_dat[i].account_id;
-					login_log("'ladmin': Check of password OK (account: %s, password: %s, ip: %s)" RETCODE,
-					          auth_dat[i].userid, auth_dat[i].pass, ip);
+					login_log("'ladmin': Check of password OK (account: %s, ip: %s)" RETCODE,
+					          auth_dat[i].userid, ip);
 				} else {
-					login_log("'ladmin': Failure of password check (account: %s, proposed pass: %s, ip: %s)" RETCODE,
-					          auth_dat[i].userid, pass, ip);
+					login_log("'ladmin': Failure of password check (account: %s, ip: %s)" RETCODE,
+					          auth_dat[i].userid, ip);
 				}
 			} else {
 				memcpy(WFIFOP(fd,6), account_name, 24);
@@ -3013,7 +3007,7 @@ int parse_admin(int fd)
 			return 0;
 		}
 	}
-	RFIFOSKIP(fd,RFIFOREST(fd));
+	RFIFOFLUSH(fd); // one byte of the next packet can be here already: it stays (skipped, it put the stream out of step)
 	return 0;
 }
 
@@ -3400,8 +3394,8 @@ int parse_login(int fd)
 				} else
 					result = mmo_auth(&account, fd);
 				if (result == -1 && account.sex == 2 && account.account_id < MAX_SERVERS && server_fd[account.account_id] == -1) {
-					login_log("Connection of the char-server '%s' accepted (account: %s, pass: %s, ip: %s)" RETCODE,
-					          server_name, account.userid, account.passwd, ip);
+					login_log("Connection of the char-server '%s' accepted (account: %s, ip: %s)" RETCODE,
+					          server_name, account.userid, ip);
 					ShowStatus("Connection of the char-server '%s' accepted.\n", server_name);
 					memset(&server[account.account_id], 0, sizeof(struct mmo_char_server));
 					server[account.account_id].ip = ntohl(RFIFOL(fd,54));
@@ -3422,15 +3416,15 @@ int parse_login(int fd)
 
 					send_GM_accounts(fd); // send GM account to char-server
 				} else {
-					if (server_fd[account.account_id] != -1) {
-						ShowNotice("Connection of the char-server '%s' REFUSED - already connected (account: %ld-%s, pass: %s, ip: %s)\n",
-					        server_name, account.account_id, account.userid, account.passwd, ip);
-						login_log("Connexion of the char-server '%s' REFUSED - already connected (account: %ld-%s, pass: %s, ip: %s)" RETCODE,
-					          server_name, account.account_id, account.userid, account.passwd, ip);
+					if (account.account_id >= 0 && account.account_id < MAX_SERVERS && server_fd[account.account_id] != -1) { // a player account read past the array
+						ShowNotice("Connection of the char-server '%s' REFUSED - already connected (account: %ld-%s, ip: %s)\n",
+					        server_name, account.account_id, account.userid, ip);
+						login_log("Connexion of the char-server '%s' REFUSED - already connected (account: %ld-%s, ip: %s)" RETCODE,
+					          server_name, account.account_id, account.userid, ip);
 					} else {
-						ShowNotice("Connection of the char-server '%s' REFUSED (account: %s, pass: %s, ip: %s).\n", server_name, account.userid, account.passwd, ip);
-						login_log("Connexion of the char-server '%s' REFUSED (account: %s, pass: %s, ip: %s)" RETCODE,
-					          	server_name, account.userid, account.passwd, ip);
+						ShowNotice("Connection of the char-server '%s' REFUSED (account: %s, ip: %s).\n", server_name, account.userid, ip);
+						login_log("Connexion of the char-server '%s' REFUSED (account: %s, ip: %s)" RETCODE,
+					          	server_name, account.userid, ip);
 					}
 					WFIFOHEAD(fd,3);
 					WFIFOW(fd,0) = 0x2711;
@@ -3480,14 +3474,14 @@ int parse_login(int fd)
 					remove_control_chars(password);
 					// If remote administration is enabled and password sent by client matches password read from login server configuration file
 					if ((admin_state == 1) && (strcmp(password, admin_pass) == 0)) {
-						login_log("'ladmin'-login: Connection in administration mode accepted (non encrypted password: %s, ip: %s)" RETCODE, password, ip);
+						login_log("'ladmin'-login: Connection in administration mode accepted (non encrypted password, ip: %s)" RETCODE, ip);
 						ShowNotice("Connection of a remote administration accepted (non encrypted password).\n");
 						WFIFOB(fd,2) = 0;
 						session[fd]->func_parse = parse_admin;
 					} else if (admin_state != 1)
-						login_log("'ladmin'-login: Connection in administration mode REFUSED - remote administration is disabled (non encrypted password: %s, ip: %s)" RETCODE, password, ip);
+						login_log("'ladmin'-login: Connection in administration mode REFUSED - remote administration is disabled (non encrypted password, ip: %s)" RETCODE, ip);
 					else
-						login_log("'ladmin'-login: Connection in administration mode REFUSED - invalid password (non encrypted password: %s, ip: %s)" RETCODE, password, ip);
+						login_log("'ladmin'-login: Connection in administration mode REFUSED - invalid password (non encrypted password, ip: %s)" RETCODE, ip);
 				} else {	// encrypted password
 					if (!ld)
 						ShowError("'ladmin'-login: error! MD5 key not created/requested for an administration login.\n");
@@ -3565,7 +3559,7 @@ int parse_login(int fd)
 		}
 	}
 
-	RFIFOSKIP(fd,RFIFOREST(fd));
+	RFIFOFLUSH(fd); // one byte of the next packet can be here already: it stays (skipped, it put the stream out of step)
 	return 0;
 }
 

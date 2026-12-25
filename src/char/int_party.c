@@ -663,7 +663,7 @@ int mapif_parse_PartyChangeMap(int fd, int party_id, int account_id, int char_id
 int mapif_parse_BreakParty(int fd, int party_id) {
 
 	idb_remove(party_db, party_id);
-	mapif_party_broken(fd, party_id);
+	mapif_party_broken(party_id, 0);
 
 	return 0;
 }
@@ -685,6 +685,10 @@ int mapif_parse_PartyLeaderChange(int fd,int party_id,int account_id,int char_id
 	p = idb_get(party_db, party_id);
 	if (p == NULL)
 		return 0;
+
+	for (i = 0; i < MAX_PARTY && !(p->party.member[i].account_id == account_id && p->party.member[i].char_id == char_id); i++);
+	if (i == MAX_PARTY)
+		return 0; // not in the party (any more): the leader stays
 
 	for (i = 0; i < MAX_PARTY; i++)
 	{
