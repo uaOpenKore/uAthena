@@ -1728,69 +1728,14 @@ int status_refine_chance(int wlv, int refine)
 	}
 }
 
-int status_calc_pc(struct map_session_data* sd,int first)
+/*==========================================
+ * The parts of status_calc_pc, in the order they run. All of them work on base_status (`status`).
+ *------------------------------------------*/
+static int calc_pc_depth = 0; //Check for recursive call preemption. [Skotlex]
+
+// Everything the equipment, cards and skills will add up again
+static void calc_pc_clear(struct map_session_data *sd, struct status_data *status)
 {
-	static int calculating = 0; //Check for recursive call preemption. [Skotlex]
-	struct status_data b_status, *status;
-	struct weapon_atk b_lhw;
-	struct skill b_skill[MAX_SKILL];
-
-	int b_weight,b_max_weight;
-	int i,index;
-	int skill,refinedef=0;
-	int eqdef = 0, def_over = 0; // [defcap] armor def summed in int: status->def is a signed char (max 127)
-
-	if(!sd->state.auth && !(first&1)) //Shouldn't invoke yet until player is done loading.
-		return -1;
-
-	if (++calculating > 10) //Too many recursive calls!
-		return -1;
-
-	// [perf 7] a full recompute supersedes any pending deferred equip-swap recompute.
-	// (When called from the deferred timer/flush, calc_pc_timer is already -1, so this
-	// only cancels a still-armed timer when a synchronous recompute beats it to it.)
-	if( sd->calc_pc_timer != -1 ) {
-		delete_timer(sd->calc_pc_timer, status_calc_pc_timer_cb);
-		sd->calc_pc_timer = -1;
-	}
-
-	memcpy(&b_status, &sd->battle_status, sizeof(struct status_data));
-	memcpy(&b_lhw, &sd->battle_lhw, sizeof(struct weapon_atk));
-	b_status.lhw = &b_lhw;
-
-	memcpy(b_skill,&sd->status.skill,sizeof(b_skill));
-	b_weight = sd->weight;
-	b_max_weight = sd->max_weight;
-
-	pc_calc_skilltree(sd);	// XLc?vZ
-
-	sd->max_weight = max_weight_base[sd->status.class_]+sd->status.str*300;
-
-	if(first&1) {
-		//Load Hp/SP from char-received data.
-		sd->battle_status.hp = sd->status.hp;
-		sd->battle_status.sp = sd->status.sp;
-		sd->battle_status.lhw = &sd->battle_lhw;
-		sd->base_status.lhw = &sd->base_lhw;
-		sd->regen.sregen = &sd->sregen;
-		sd->regen.ssregen = &sd->ssregen;
-		sd->weight=0;
-		for(i=0;i<MAX_INVENTORY;i++){
-			if(sd->status.inventory[i].nameid==0 || sd->inventory_data[i] == NULL)
-				continue;
-			sd->weight += sd->inventory_data[i]->weight*sd->status.inventory[i].amount;
-		}
-		sd->cart_weight=0;
-		sd->cart_num=0;
-		for(i=0;i<MAX_CART;i++){
-			if(sd->status.cart[i].nameid==0)
-				continue;
-			sd->cart_weight+=itemdb_weight(sd->status.cart[i].nameid)*sd->status.cart[i].amount;
-			sd->cart_num++;
-		}
-	}
-
-	status = &sd->base_status;
 	// these are not zeroed. [zzo]
 	sd->hprate=100;
 	sd->sprate=100;
@@ -1949,11 +1894,13 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		+ sizeof(sd->add_dmg_count)
 		+ sizeof(sd->add_mdmg_count)
 		);
+}
 
-	// Autobonus
-	pc_delautobonus(sd,sd->autobonus,ARRAYLENGTH(sd->autobonus),true);
-	pc_delautobonus(sd,sd->autobonus2,ARRAYLENGTH(sd->autobonus2),true);
-	pc_delautobonus(sd,sd->autobonus3,ARRAYLENGTH(sd->autobonus3),true);
+// The items worn: attack, defense, refine, forged weapons and the item scripts (not the cards); 1 = a script
+// calculated everything anew, this calculation has to stop
+static int calc_pc_equipment(struct map_session_data *sd, struct status_data *status, int first, int *eqdef, int *refinedef)
+{
+	int i,index;
 
 	// Parse equipment.
 	for(i=0;i<EQI_MAX-1;i++) {
@@ -1969,12 +1916,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		if(!sd->inventory_data[index])
 			continue;
 
-		eqdef += sd->inventory_data[index]->def; // [defcap] added with the refine bonus below, without wrapping
+		*eqdef += sd->inventory_data[index]->def; // [defcap] added with the refine bonus below, without wrapping
 
 		if(first&1 && sd->inventory_data[index]->equip_script)
 	  	{	//Execute equip-script on login
 			run_script(sd->inventory_data[index]->equip_script,0,sd->bl.id,0);
-			if (!calculating)
+			if (!calc_pc_depth)
 				return 1;
 		}
 
@@ -2011,7 +1958,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 					sd->state.lr_flag = 0;
 				} else
 					run_script(sd->inventory_data[index]->script,0,sd->bl.id,0);
-				if (!calculating) //Abort, run_script retriggered this. [Skotlex]
+				if (!calc_pc_depth) //Abort, run_script retriggered this. [Skotlex]
 					return 1;
 			}
 
@@ -2027,10 +1974,10 @@ int status_calc_pc(struct map_session_data* sd,int first)
 			}
 		}
 		else if(sd->inventory_data[index]->type == IT_ARMOR) {
-			refinedef += status_refine_bonus(refinebonus[0][0], sd->status.inventory[index].refine);	// [refine99] curbed above +10
+			*refinedef += status_refine_bonus(refinebonus[0][0], sd->status.inventory[index].refine);	// [refine99] curbed above +10
 			if(sd->inventory_data[index]->script) {
 				run_script(sd->inventory_data[index]->script,0,sd->bl.id,0);
-				if (!calculating) //Abort, run_script retriggered this. [Skotlex]
+				if (!calc_pc_depth) //Abort, run_script retriggered this. [Skotlex]
 					return 1;
 			}
 		}
@@ -2043,21 +1990,18 @@ int status_calc_pc(struct map_session_data* sd,int first)
 			sd->state.lr_flag = 2;
 			run_script(sd->inventory_data[index]->script,0,sd->bl.id,0);
 			sd->state.lr_flag = 0;
-			if (!calculating) //Abort, run_script retriggered status_calc_pc. [Skotlex]
+			if (!calc_pc_depth) //Abort, run_script retriggered status_calc_pc. [Skotlex]
 				return 1;
 		}
 	}
 
-	//Store equipment script bonuses
-	memcpy(sd->param_equip,sd->param_bonus,sizeof(sd->param_equip));
-	memset(sd->param_bonus, 0, sizeof(sd->param_bonus));
+	return 0;
+}
 
-	// [defcap] (S. 2026-12-01) The armor's def + the refine bonus can pass 127 with +99 refines (5 pieces at +99 =
-	// ~190): added to the signed char it wrapped negative, and a negative def makes a hit do MORE damage. Summed in
-	// an int and capped at 127; what is above 127 still turns into soft def below, like the part above max_def.
-	i = status->def + eqdef + (refinedef+50)/100;
-	if (i > CHAR_MAX) { def_over = i - CHAR_MAX; i = CHAR_MAX; }
-	status->def = cap_value(i, CHAR_MIN, CHAR_MAX);
+// The cards and enchant stones in the items worn; 1 = as in calc_pc_equipment
+static int calc_pc_cards(struct map_session_data *sd, int first)
+{
+	int i,index;
 
 	//Parse Cards
 	for(i=0;i<EQI_MAX-1;i++) {
@@ -2090,7 +2034,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 				if(first&1 && data->equip_script)
 			  	{	//Execute equip-script on login
 					run_script(data->equip_script,0,sd->bl.id,0);
-					if (!calculating)
+					if (!calc_pc_depth)
 						return 1;
 				}
 				if(!data->script)
@@ -2110,12 +2054,18 @@ int status_calc_pc(struct map_session_data* sd,int first)
 					sd->state.lr_flag = 0;
 				} else
 					run_script(data->script,0,sd->bl.id,0);
-				if (!calculating) //Abort, run_script his function. [Skotlex]
+				if (!calc_pc_depth) //Abort, run_script his function. [Skotlex]
 					return 1;
 			}
 		}
 	}
 
+	return 0;
+}
+
+// Bonuses of consumables that last for a while; 1 = as in calc_pc_equipment
+static int calc_pc_item_statuses(struct map_session_data *sd)
+{
 	if(sd->sc.count)
 	{	// Bonuses of consumables that last for a while
 		struct status_change_entry *sce = sd->sc.data;
@@ -2125,7 +2075,7 @@ int status_calc_pc(struct map_session_data* sd,int first)
 			current_equip_item_index = -1;
 			current_equip_card_id = 0;
 			run_script(scroll->script,0,sd->bl.id,0);
-			if (!calculating)
+			if (!calc_pc_depth)
 				return 1;
 		}
 		if(sce[SC_MANU_ATK].timer != -1) pc_bonus2(sd,SP_ADDRACE2,RC2_MANUK,sce[SC_MANU_ATK].val1);
@@ -2134,16 +2084,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		if(sce[SC_SPL_DEF].timer != -1)  pc_bonus2(sd,SP_SUBRACE2,RC2_SPLENDIDE,sce[SC_SPL_DEF].val1);
 	}
 
-	if(sd->pd && battle_config.pet_status_support)
-	{ // Pet
-		struct pet_data *pd=sd->pd;
-		if(pd && pd->pet.intimate > 0 &&
-			(!battle_config.pet_equip_required || pd->pet.equip > 0) &&
-			pd->state.skillbonus == 1 && pd->bonus) //Skotlex: Readjusted for pets
-			pc_bonus(sd,pd->bonus->type, pd->bonus->val);
-	}
-	//param_bonus now holds card bonuses.
+	return 0;
+}
 
+// Range, damage by the size of the target, masteries: what depends on the weapon type
+static void calc_pc_weapon(struct map_session_data *sd, struct status_data *status)
+{
 	if(status->rhw.range < 1) status->rhw.range = 1;
 	if(status->lhw->range < 1) status->lhw->range = 1;
 	if(status->rhw.range < status->lhw->range)
@@ -2176,8 +2122,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		sd->right_weapon.atkmods[1] = sd->right_weapon.atkmods[2];
 		sd->left_weapon.atkmods[1] = sd->left_weapon.atkmods[2];
 	}
+}
 
-// ----- STATS CALCULATION -----
+// STR, AGI, VIT, INT, DEX, LUK
+static void calc_pc_params(struct map_session_data *sd, struct status_data *status)
+{
+	int i,skill;
 
 	// Job bonuses
 	for(i=0;i<(int)sd->status.job_level && i<MAX_LEVEL;i++){
@@ -2224,8 +2174,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	status->dex = cap_value(i,0,USHRT_MAX);
 	i = status->luk + sd->status.luk + sd->param_bonus[5] + sd->param_equip[5];
 	status->luk = cap_value(i,0,USHRT_MAX);
+}
 
-// ------ BASE ATTACK CALCULATION ------
+// Base attack that does not come from the stats
+static void calc_pc_base_attack(struct map_session_data *sd, struct status_data *status)
+{
+	int skill;
 
 	// Base batk value is set on status_calc_misc
 	// weapon-type bonus (FIXME: Why is the weapon_atk bonus applied to base attack?)
@@ -2234,6 +2188,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	// Absolute modifiers from passive skills
 	if((skill=pc_checkskill(sd,BS_HILTBINDING))>0)
 		status->batk += 4;
+}
+
+// Max HP and SP, and how much of them a respawn gives
+static void calc_pc_max_hp_sp(struct map_session_data *sd, struct status_data *status)
+{
+	int skill;
 
 // ----- HP MAX CALCULATION -----
 
@@ -2304,8 +2264,13 @@ int status_calc_pc(struct map_session_data* sd,int first)
 
 		status->sp = status->max_sp * battle_config.restart_sp_rate /100;
 	}
+}
 
-// ----- MISC CALCULATION -----
+// MATK, hit, flee, critical, perfect dodge
+static void calc_pc_hit_flee_matk(struct map_session_data *sd, struct status_data *status)
+{
+	int skill;
+
 	status_calc_misc(&sd->bl, status, sd->status.base_level);
 
 	//Equipment modifiers for misc settings
@@ -2377,6 +2342,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		status->flee += skill*(sd->class_&JOBL_2 && (sd->class_&MAPID_BASEMASK) == MAPID_THIEF? 4 : 3);
 	if((skill=pc_checkskill(sd,MO_DODGE))>0)
 		status->flee += (skill*3)>>1;
+}
+
+// DEF and MDEF; what is above the maximum turns into soft defense
+static void calc_pc_defense(struct map_session_data *sd, struct status_data *status, int def_over)
+{
+	int i;
 
 // ----- EQUIPMENT-DEF CALCULATION -----
 
@@ -2409,6 +2380,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		status->mdef2 += battle_config.over_def_bonus*(status->mdef -battle_config.max_def);
 		status->mdef = (signed char)battle_config.max_def;
 	}
+}
+
+// Walking speed, attack speed, the stagger when hit
+static void calc_pc_speed(struct map_session_data *sd, struct status_data *status)
+{
+	int i,skill;
 
 // ----- WALKING SPEED CALCULATION -----
 
@@ -2455,8 +2432,12 @@ int status_calc_pc(struct map_session_data* sd,int first)
 	status->dmotion = cap_value(i, 400, 800);
 	if(battle_config.pc_damage_delay_rate != 100)
 		status->dmotion = status->dmotion*battle_config.pc_damage_delay_rate/100;
+}
 
-// ----- MISC CALCULATIONS -----
+// Weight, skill costs, resistances from passive skills and statuses
+static void calc_pc_misc(struct map_session_data *sd)
+{
+	int skill;
 
 	// Weight
 	if((skill=pc_checkskill(sd,MC_INCCARRY))>0)
@@ -2531,15 +2512,16 @@ int status_calc_pc(struct map_session_data* sd,int first)
 			sd->subrace[RC_DEMON] += sd->sc.data[SC_PROVIDENCE].val2;
 		}
 	}
+}
 
-	status_cpy(&sd->battle_status, status);
-	status_calc_bl(&sd->bl, SCB_ALL); //Status related changes.
-	status = &sd->battle_status; //Need to compare versus this.
+// Tells the client what changed; b_ = the values before
+static void calc_pc_refresh(struct map_session_data *sd, const struct status_data *before, const struct skill *b_skill, int b_weight, int b_max_weight)
+{
+	struct status_data *status = &sd->battle_status;
 
-// ----- CLIENT-SIDE REFRESH -----
 	if(memcmp(b_skill,sd->status.skill,sizeof(sd->status.skill)))
 		clif_skillinfoblock(sd);
-	if(b_status.speed != status->speed)
+	if(before->speed != status->speed)
 		clif_updatestatus(sd,SP_SPEED);
 	if(b_weight != sd->weight)
 		clif_updatestatus(sd,SP_WEIGHT);
@@ -2547,59 +2529,172 @@ int status_calc_pc(struct map_session_data* sd,int first)
 		clif_updatestatus(sd,SP_MAXWEIGHT);
 		pc_updateweightstatus(sd);
 	}
-	if(b_status.str != status->str)
+	if(before->str != status->str)
 		clif_updatestatus(sd,SP_STR);
-	if(b_status.agi != status->agi)
+	if(before->agi != status->agi)
 		clif_updatestatus(sd,SP_AGI);
-	if(b_status.vit != status->vit)
+	if(before->vit != status->vit)
 		clif_updatestatus(sd,SP_VIT);
-	if(b_status.int_ != status->int_)
+	if(before->int_ != status->int_)
 		clif_updatestatus(sd,SP_INT);
-	if(b_status.dex != status->dex)
+	if(before->dex != status->dex)
 		clif_updatestatus(sd,SP_DEX);
-	if(b_status.luk != status->luk)
+	if(before->luk != status->luk)
 		clif_updatestatus(sd,SP_LUK);
-	if(b_status.hit != status->hit)
+	if(before->hit != status->hit)
 		clif_updatestatus(sd,SP_HIT);
-	if(b_status.flee != status->flee)
+	if(before->flee != status->flee)
 		clif_updatestatus(sd,SP_FLEE1);
-	if(b_status.amotion != status->amotion)
+	if(before->amotion != status->amotion)
 		clif_updatestatus(sd,SP_ASPD);
-	if(b_status.rhw.atk != status->rhw.atk ||
-		b_status.lhw->atk != status->lhw->atk ||
-		b_status.batk != status->batk)
+	if(before->rhw.atk != status->rhw.atk ||
+		before->lhw->atk != status->lhw->atk ||
+		before->batk != status->batk)
 		clif_updatestatus(sd,SP_ATK1);
-	if(b_status.def != status->def)
+	if(before->def != status->def)
 		clif_updatestatus(sd,SP_DEF1);
-	if(b_status.rhw.atk2 != status->rhw.atk2 ||
-		b_status.lhw->atk2 != status->lhw->atk2)
+	if(before->rhw.atk2 != status->rhw.atk2 ||
+		before->lhw->atk2 != status->lhw->atk2)
 		clif_updatestatus(sd,SP_ATK2);
-	if(b_status.def2 != status->def2)
+	if(before->def2 != status->def2)
 		clif_updatestatus(sd,SP_DEF2);
-	if(b_status.flee2 != status->flee2)
+	if(before->flee2 != status->flee2)
 		clif_updatestatus(sd,SP_FLEE2);
-	if(b_status.cri != status->cri)
+	if(before->cri != status->cri)
 		clif_updatestatus(sd,SP_CRITICAL);
-	if(b_status.matk_max != status->matk_max)
+	if(before->matk_max != status->matk_max)
 		clif_updatestatus(sd,SP_MATK1);
-	if(b_status.matk_min != status->matk_min)
+	if(before->matk_min != status->matk_min)
 		clif_updatestatus(sd,SP_MATK2);
-	if(b_status.mdef != status->mdef)
+	if(before->mdef != status->mdef)
 		clif_updatestatus(sd,SP_MDEF1);
-	if(b_status.mdef2 != status->mdef2)
+	if(before->mdef2 != status->mdef2)
 		clif_updatestatus(sd,SP_MDEF2);
-	if(b_status.rhw.range != status->rhw.range)
+	if(before->rhw.range != status->rhw.range)
 		clif_updatestatus(sd,SP_ATTACKRANGE);
-	if(b_status.max_hp != status->max_hp)
+	if(before->max_hp != status->max_hp)
 		clif_updatestatus(sd,SP_MAXHP);
-	if(b_status.max_sp != status->max_sp)
+	if(before->max_sp != status->max_sp)
 		clif_updatestatus(sd,SP_MAXSP);
-	if(b_status.hp != status->hp)
+	if(before->hp != status->hp)
 		clif_updatestatus(sd,SP_HP);
-	if(b_status.sp != status->sp)
+	if(before->sp != status->sp)
 		clif_updatestatus(sd,SP_SP);
+}
 
-	calculating = 0;
+int status_calc_pc(struct map_session_data* sd,int first)
+{
+	struct status_data b_status, *status;
+	struct weapon_atk b_lhw;
+	struct skill b_skill[MAX_SKILL];
+
+	int b_weight,b_max_weight;
+	int i,refinedef=0;
+	int eqdef = 0, def_over = 0; // [defcap] armor def summed in int: status->def is a signed char (max 127)
+
+	if(!sd->state.auth && !(first&1)) //Shouldn't invoke yet until player is done loading.
+		return -1;
+
+	if (++calc_pc_depth > 10) //Too many recursive calls!
+		return -1;
+
+	// [perf 7] a full recompute supersedes any pending deferred equip-swap recompute.
+	// (When called from the deferred timer/flush, calc_pc_timer is already -1, so this
+	// only cancels a still-armed timer when a synchronous recompute beats it to it.)
+	if( sd->calc_pc_timer != -1 ) {
+		delete_timer(sd->calc_pc_timer, status_calc_pc_timer_cb);
+		sd->calc_pc_timer = -1;
+	}
+
+	memcpy(&b_status, &sd->battle_status, sizeof(struct status_data));
+	memcpy(&b_lhw, &sd->battle_lhw, sizeof(struct weapon_atk));
+	b_status.lhw = &b_lhw;
+
+	memcpy(b_skill,&sd->status.skill,sizeof(b_skill));
+	b_weight = sd->weight;
+	b_max_weight = sd->max_weight;
+
+	pc_calc_skilltree(sd);	// XLc?vZ
+
+	sd->max_weight = max_weight_base[sd->status.class_]+sd->status.str*300;
+
+	if(first&1) {
+		//Load Hp/SP from char-received data.
+		sd->battle_status.hp = sd->status.hp;
+		sd->battle_status.sp = sd->status.sp;
+		sd->battle_status.lhw = &sd->battle_lhw;
+		sd->base_status.lhw = &sd->base_lhw;
+		sd->regen.sregen = &sd->sregen;
+		sd->regen.ssregen = &sd->ssregen;
+		sd->weight=0;
+		for(i=0;i<MAX_INVENTORY;i++){
+			if(sd->status.inventory[i].nameid==0 || sd->inventory_data[i] == NULL)
+				continue;
+			sd->weight += sd->inventory_data[i]->weight*sd->status.inventory[i].amount;
+		}
+		sd->cart_weight=0;
+		sd->cart_num=0;
+		for(i=0;i<MAX_CART;i++){
+			if(sd->status.cart[i].nameid==0)
+				continue;
+			sd->cart_weight+=itemdb_weight(sd->status.cart[i].nameid)*sd->status.cart[i].amount;
+			sd->cart_num++;
+		}
+	}
+
+	status = &sd->base_status;
+	calc_pc_clear(sd, status);
+
+	// Autobonus
+	pc_delautobonus(sd,sd->autobonus,ARRAYLENGTH(sd->autobonus),true);
+	pc_delautobonus(sd,sd->autobonus2,ARRAYLENGTH(sd->autobonus2),true);
+	pc_delautobonus(sd,sd->autobonus3,ARRAYLENGTH(sd->autobonus3),true);
+
+	if (calc_pc_equipment(sd, status, first, &eqdef, &refinedef))
+		return 1;
+
+	//Store equipment script bonuses
+	memcpy(sd->param_equip,sd->param_bonus,sizeof(sd->param_equip));
+	memset(sd->param_bonus, 0, sizeof(sd->param_bonus));
+
+	// [defcap] (S. 2026-12-01) The armor's def + the refine bonus can pass 127 with +99 refines (5 pieces at +99 =
+	// ~190): added to the signed char it wrapped negative, and a negative def makes a hit do MORE damage. Summed in
+	// an int and capped at 127; what is above 127 still turns into soft def below, like the part above max_def.
+	i = status->def + eqdef + (refinedef+50)/100;
+	if (i > CHAR_MAX) { def_over = i - CHAR_MAX; i = CHAR_MAX; }
+	status->def = cap_value(i, CHAR_MIN, CHAR_MAX);
+
+	if (calc_pc_cards(sd, first))
+		return 1;
+	if (calc_pc_item_statuses(sd))
+		return 1;
+
+	if(sd->pd && battle_config.pet_status_support)
+	{ // Pet
+		struct pet_data *pd=sd->pd;
+		if(pd && pd->pet.intimate > 0 &&
+			(!battle_config.pet_equip_required || pd->pet.equip > 0) &&
+			pd->state.skillbonus == 1 && pd->bonus) //Skotlex: Readjusted for pets
+			pc_bonus(sd,pd->bonus->type, pd->bonus->val);
+	}
+	//param_bonus now holds card bonuses.
+
+	calc_pc_weapon(sd, status);
+	calc_pc_params(sd, status);
+	calc_pc_base_attack(sd, status);
+	calc_pc_max_hp_sp(sd, status);
+	calc_pc_hit_flee_matk(sd, status);
+	calc_pc_defense(sd, status, def_over);
+	calc_pc_speed(sd, status);
+	calc_pc_misc(sd);
+
+	status_cpy(&sd->battle_status, status);
+	status_calc_bl(&sd->bl, SCB_ALL); //Status related changes.
+	status = &sd->battle_status; //Need to compare versus this.
+
+	calc_pc_refresh(sd, &b_status, b_skill, b_weight, b_max_weight);
+
+	calc_pc_depth = 0;
 	return 0;
 }
 
