@@ -8867,45 +8867,32 @@ int skill_isammotype (struct map_session_data *sd, int skill)
 }
 
 /*==========================================
- * Checks that you have the requirements for casting a skill.
- * Flag:
- * &1: finished casting the skill (invoke hp/sp/item consumption)
- * &2: picked menu entry (Warp Portal, Teleport and other menu based skills)
+ * The parts of skill_check_condition, in the order they run. A part that answers anything but SKILL_COST_GOES_ON
+ * ends it: 0 = the skill cannot be cast, 1 = it can and nothing more is to be checked or taken.
  *------------------------------------------*/
-int skill_check_condition (struct map_session_data *sd, int skill, int lv, int type)
-{
+struct skill_cost {
+	struct map_session_data *sd;
 	struct status_data *status;
 	struct status_change *sc;
-	int i,j,hp,sp,hp_rate,sp_rate,zeny,weapon,ammo,ammo_qty,state,spiritball,mhp;
-	int index[10],itemid[10],amount[10];
-	int delitem_flag = 1, checkitem_flag = 1;
+	int skill;
+	int lv;
+	int type;
+	int hp, sp, zeny, spiritball;
+	int weapon, ammo, ammo_qty, state; // looked at when the cast begins (type 0), 0 = nothing needed
+	int index[10], itemid[10], amount[10];
+	int delitem_flag, checkitem_flag; // 0 = the items are taken elsewhere / not looked at
+};
 
-	nullpo_retr(0, sd);
+enum { SKILL_COST_GOES_ON = -1 };
 
-	if (lv <= 0 || sd->chatID) return 0;
-
-	if( battle_config.gm_skilluncond &&
-		pc_isGM(sd)>= battle_config.gm_skilluncond &&
-		sd->skillitem != skill)
-	{	//GMs don't override the skillItem check, otherwise they can use items without them being consumed! [Skotlex]
-		sd->skillitem = sd->skillitemlv = 0;
-		//Need to do arrow state check.
-		sd->state.arrow_atk = skill_get_ammotype(skill)?1:0;
-		//Need to do Spiritball check.
-		sd->spiritball_old = sd->spiritball;
-		return 1;
-	}
-
-	status = &sd->battle_status;
-	sc = &sd->sc;
-	if (!sc->count)
-		sc = NULL;
-
-	if(pc_is90overweight(sd)) {
-		clif_skill_fail(sd,skill,9,0);
-		sd->skillitem = sd->skillitemlv = 0;
-		return 0;
-	}
+// A cast that asks for nothing: by Abracadabra or from an item (the item goes here)
+static int skill_cost_free(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_change *sc = cost->sc;
+	int skill = cost->skill;
+	int type = cost->type;
+	int i;
 
 	if (sd->state.abra_flag)
 	{
@@ -8956,6 +8943,19 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 			sd->skillitem = sd->skillitemlv = 0;
 		return 1;
 	}
+	return SKILL_COST_GOES_ON;
+}
+
+// The costs skill_require_db names for this level
+static int skill_cost_from_db(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_data *status = cost->status;
+	int skill = cost->skill;
+	int lv = cost->lv;
+	int type = cost->type;
+	int i,j,hp_rate,sp_rate,mhp;
+
 	// for the guild skills [celest]
 	if (skill >= GD_SKILLBASE)
 		j = GD_SKILLRANGEMIN + skill - GD_SKILLBASE;
@@ -8966,31 +8966,31 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 	else
 		j = skill;
 	if (j < 0 || j >= MAX_SKILL_DB)
-  		return 0;
+	  		return 0;
 	//Code speedup, rather than using skill_get_* over and over again.
 	if (lv < 1 || lv > MAX_SKILL_LEVEL)
 		return 0;
-	hp = skill_db[j].hp[lv-1];
-	sp = skill_db[j].sp[lv-1];
+	cost->hp = skill_db[j].hp[lv-1];
+	cost->sp = skill_db[j].sp[lv-1];
 	if((sd->skillid_old == BD_ENCORE) && skill == sd->skillid_dance)
-		sp=sp/2;
+		cost->sp=cost->sp/2;
 	hp_rate = skill_db[j].hp_rate[lv-1];
 	sp_rate = skill_db[j].sp_rate[lv-1];
-	zeny = skill_db[j].zeny[lv-1];
+	cost->zeny = skill_db[j].zeny[lv-1];
 
 	if (!type) { //These should only be checked on begin casting.
-		weapon = skill_db[j].weapon;
-		ammo = skill_db[j].ammo;
-		ammo_qty = skill_db[j].ammo_qty[lv-1];
-		state = skill_db[j].state;
+		cost->weapon = skill_db[j].weapon;
+		cost->ammo = skill_db[j].ammo;
+		cost->ammo_qty = skill_db[j].ammo_qty[lv-1];
+		cost->state = skill_db[j].state;
 	} else
-		weapon = ammo = ammo_qty = state = 0;
+		cost->weapon = cost->ammo = cost->ammo_qty = cost->state = 0;
 
-	spiritball = skill_db[j].spiritball[lv-1];
+	cost->spiritball = skill_db[j].spiritball[lv-1];
 	mhp = skill_db[j].mhp[lv-1];
 	for(i = 0; i < 10; i++) {
-		itemid[i] = skill_db[j].itemid[i];
-		amount[i] = skill_db[j].amount[i];
+		cost->itemid[i] = skill_db[j].itemid[i];
+		cost->amount[i] = skill_db[j].amount[i];
 	}
 	if(mhp > 0 && 100 * status->hp / status->max_hp > (unsigned int) mhp) {
 		//mhp is the max-hp-requirement, that is,
@@ -8999,31 +8999,40 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		return 0;
 	}
 	if(hp_rate > 0)
-		hp += (status->hp * hp_rate)/100;
+		cost->hp += (status->hp * hp_rate)/100;
 	else
-		hp += (status->max_hp * (-hp_rate))/100;
+		cost->hp += (status->max_hp * (-hp_rate))/100;
 	if(sp_rate > 0)
-		sp += (status->sp * sp_rate)/100;
+		cost->sp += (status->sp * sp_rate)/100;
 	else
-		sp += (status->max_sp * (-sp_rate))/100;
+		cost->sp += (status->max_sp * (-sp_rate))/100;
 
-	if (weapon && !ammo && skill && skill_isammotype(sd, skill))
+	if (cost->weapon && !cost->ammo && skill && skill_isammotype(sd, skill))
 	{	//Assume this skill is using the weapon, therefore it requires arrows.
-		ammo = 0xFFFFFFFF; //Enable use on all ammo types.
-		ammo_qty = 1;
+		cost->ammo = 0xFFFFFFFF; //Enable use on all ammo types.
+		cost->ammo_qty = 1;
 	}
 
 	//Can only update state when weapon/arrow info is checked.
-	if (weapon) sd->state.arrow_atk = ammo?1:0;
+	if (cost->weapon) sd->state.arrow_atk = cost->ammo?1:0;
+	return SKILL_COST_GOES_ON;
+}
+
+// Cheaper (or dearer) by passive skills, statuses and equipment
+static void skill_cost_reduce(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_change *sc = cost->sc;
+	int skill = cost->skill;
 
 	switch(skill) { // Check for cost reductions due to skills & SCs
 		case MC_MAMMONITE:
 			if(pc_checkskill(sd,BS_UNFAIRLYTRICK)>0)
-				zeny -= zeny*10/100;
+				cost->zeny -= cost->zeny*10/100;
 			break;
 		case AL_HOLYLIGHT:
 			if(sc && sc->data[SC_SPIRIT].timer!=-1 && sc->data[SC_SPIRIT].val2 == SL_PRIEST)
-				sp *= 5;
+				cost->sp *= 5;
 			break;
 		case SL_SMA:
 		case SL_STUN:
@@ -9034,11 +9043,11 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 			if(kaina_lv==0 || sd->status.base_level<70)
 				break;
 			if(sd->status.base_level>=90)
-				sp -= sp*7*kaina_lv/100;
+				cost->sp -= cost->sp*7*kaina_lv/100;
 			else if(sd->status.base_level>=80)
-				sp -= sp*5*kaina_lv/100;
+				cost->sp -= cost->sp*5*kaina_lv/100;
 			else if(sd->status.base_level>=70)
-				sp -= sp*3*kaina_lv/100;
+				cost->sp -= cost->sp*3*kaina_lv/100;
 		}
 			break;
 		case MO_TRIPLEATTACK:
@@ -9047,23 +9056,35 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		case CH_TIGERFIST:
 		case CH_CHAINCRUSH:
 			if(sc && sc->data[SC_SPIRIT].timer!=-1 && sc->data[SC_SPIRIT].val2 == SL_MONK)
-				sp -= sp*25/100; //FIXME: Need real data. this is a custom value.
+				cost->sp -= cost->sp*25/100; //FIXME: Need real data. this is a custom value.
 			break;
 	}
 
 	if(sd->dsprate!=100)
-		sp=sp*sd->dsprate/100;
+		cost->sp=cost->sp*sd->dsprate/100;
 	if(sd->sc.count && sd->sc.data[SC_SPCOST_RATE].timer != -1)
-		sp -= sp*sd->sc.data[SC_SPCOST_RATE].val1/100;
+		cost->sp -= cost->sp*sd->sc.data[SC_SPCOST_RATE].val1/100;
 	{	// bonus2 bSkillUseSP: flat SP cost cut for one skill
 		int i;
 		for (i = 0; i < ARRAYLENGTH(sd->skillusesp) && sd->skillusesp[i].id; i++)
 			if (sd->skillusesp[i].id == skill) {
-				sp -= sd->skillusesp[i].val;
-				if (sp < 0) sp = 0;
+				cost->sp -= sd->skillusesp[i].val;
+				if (cost->sp < 0) cost->sp = 0;
 				break;
 			}
 	}
+}
+
+// What a skill asks for beyond the table: a combo, a partner, a free place, a Soul Link...
+static int skill_cost_special(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_data *status = cost->status;
+	struct status_change *sc = cost->sc;
+	int skill = cost->skill;
+	int lv = cost->lv;
+	int type = cost->type;
+	int i;
 
 	switch(skill) {
 	case SA_CASTCANCEL:
@@ -9091,7 +9112,7 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 
 	case AL_WARP:
 		if(!(type&2)) //Delete the item when the portal has been selected (type&2). [Skotlex]
-			delitem_flag = 0;
+			cost->delitem_flag = 0;
 		if(!battle_config.duel_allow_teleport && sd->duel_group) { // duel restriction [LuzZza]
 			clif_displaymessage(sd->fd, "Duel: Can't use warp in duel.");
 			return 0;
@@ -9105,15 +9126,15 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		break;
 	case MO_FINGEROFFENSIVE:				//
 	case GS_FLING:
-		if (sd->spiritball > 0 && sd->spiritball < spiritball) {
-			spiritball = sd->spiritball;
+		if (sd->spiritball > 0 && sd->spiritball < cost->spiritball) {
+			cost->spiritball = sd->spiritball;
 			sd->spiritball_old = sd->spiritball;
 		}
-		else sd->spiritball_old = spiritball;
+		else sd->spiritball_old = cost->spiritball;
 		break;
 	case MO_BODYRELOCATION:
 		if (sc && sc->data[SC_EXPLOSIONSPIRITS].timer!=-1)
-			spiritball = 0;
+			cost->spiritball = 0;
 		break;
 	case MO_CHAINCOMBO:
 		if(!sc)
@@ -9138,20 +9159,20 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 			return 0;
 		break;
 	case MO_EXTREMITYFIST:
-//		if(sc && sc->data[SC_EXTREMITYFIST].timer != -1) //To disable Asura during the 5 min skill block uncomment this...
-//			return 0;
+	//		if(sc && sc->data[SC_EXTREMITYFIST].timer != -1) //To disable Asura during the 5 min skill block uncomment this...
+	//			return 0;
 		if(sc && sc->data[SC_BLADESTOP].timer!=-1)
-			spiritball--;
+			cost->spiritball--;
 		else if (sc && sc->data[SC_COMBO].timer != -1) {
 			switch(sc->data[SC_COMBO].val1) {
 				case MO_COMBOFINISH:
-					spiritball = 4;
+					cost->spiritball = 4;
 					break;
 				case CH_TIGERFIST:
-					spiritball = 3;
+					cost->spiritball = 3;
 					break;
 				case CH_CHAINCRUSH:	//It should consume whatever is left as long as it's at least 1.
-					spiritball = sd->spiritball?sd->spiritball:1;
+					cost->spiritball = sd->spiritball?sd->spiritball:1;
 					break;
 				default:
 					return 0;
@@ -9169,7 +9190,7 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 			return 0;
 		}
 		break;
-		
+	
 	case TK_READYCOUNTER:
 	case TK_READYDOWN:
 	case TK_READYSTORM:
@@ -9262,7 +9283,7 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		break;
 	case WZ_FIREPILLAR: // celest
 		if (lv <= 5)	// no gems required at level 1-5
-			itemid[0] = 0;
+			cost->itemid[0] = 0;
 		break;
 	case SL_SMA:
 		if(type) break; //Only do the combo check when the target is selected (type == 0)
@@ -9283,7 +9304,7 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 	case SA_FROSTWEAPON:
 	case SA_LIGHTNINGLOADER:
 	case SA_SEISMICWEAPON:
-		delitem_flag = 0;
+		cost->delitem_flag = 0;
 		break;
 	case SA_DELUGE:
 	case SA_VOLCANO:
@@ -9297,7 +9318,7 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 			sg->skill_id == SA_VIOLENTGALE
 		)) {
 			if (sg->limit - DIFF_TICK(gettick(), sg->tick) > 0)
-				checkitem_flag = delitem_flag = 0;
+				cost->checkitem_flag = cost->delitem_flag = 0;
 			else
 				sg->limit = 0; //Disable it.
 		}
@@ -9373,12 +9394,12 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		if (sc && sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_STAR)
 			break;
 		//Auron insists we should implement SP consumption when you are not Soul Linked. [Skotlex]
-		if(sp>0 && type&1)
+		if(cost->sp>0 && type&1)
 		{
-			if (status->sp < (unsigned int)sp)
+			if (status->sp < (unsigned int)cost->sp)
 				clif_skill_fail(sd,skill,1,0);
 			else
-				status_zap(&sd->bl, 0, sp);
+				status_zap(&sd->bl, 0, cost->sp);
 		}
 		return 0;
 	case GD_BATTLEORDER:
@@ -9414,11 +9435,11 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		break;
 
 	case NJ_ZENYNAGE:
-		if(sd->status.zeny < zeny) {
+		if(sd->status.zeny < cost->zeny) {
 			clif_skill_fail(sd,skill,5,0);
 			return 0;
 		}
-		zeny = 0; //Zeny is reduced on skill_attack.
+		cost->zeny = 0; //Zeny is reduced on skill_attack.
 		break;
 	case PF_HPCONVERSION:
 		if (status->sp == status->max_sp)
@@ -9430,7 +9451,7 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 			return 0;
 		}
 		if (sd->status.hom_id) //Don't delete items when hom is already out.
-			checkitem_flag = delitem_flag = 0;
+			cost->checkitem_flag = cost->delitem_flag = 0;
 		break;
 	case AM_REST: //Can't vapo homun if you don't have an active homunc or it's hp is < 80%
 		if (!merc_is_hom_active(sd->hd) || sd->hd->battle_status.hp < (sd->hd->battle_status.max_hp*80/100))
@@ -9440,48 +9461,65 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		}
 		break;
 	}
+	return SKILL_COST_GOES_ON;
+}
 
-	if(!(type&2)){
-		if( hp>0 && status->hp <= (unsigned int)hp) {				/* HP */
-			clif_skill_fail(sd,skill,2,0);		/* HP */
-			return 0;
-		}
-		if( sp>0 && status->sp < (unsigned int)sp) {				/* SP */
-			clif_skill_fail(sd,skill,1,0);		/* SP */
-			return 0;
-		}
-		if(zeny>0 && sd->status.zeny < zeny) {
-			clif_skill_fail(sd,skill,5,0);
-			return 0;
-		}
+// HP, SP, zeny, weapon, ammunition, spirit spheres
+static int skill_cost_resources(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_data *status = cost->status;
+	int skill = cost->skill;
+	int i;
 
-		if(weapon && !pc_check_weapontype(sd,weapon)) {
-			clif_skill_fail(sd,skill,6,0);
+	if( cost->hp>0 && status->hp <= (unsigned int)cost->hp) {				/* HP */
+		clif_skill_fail(sd,skill,2,0);		/* HP */
+		return 0;
+	}
+	if( cost->sp>0 && status->sp < (unsigned int)cost->sp) {				/* SP */
+		clif_skill_fail(sd,skill,1,0);		/* SP */
+		return 0;
+	}
+	if(cost->zeny>0 && sd->status.zeny < cost->zeny) {
+		clif_skill_fail(sd,skill,5,0);
+		return 0;
+	}
+
+	if(cost->weapon && !pc_check_weapontype(sd,cost->weapon)) {
+		clif_skill_fail(sd,skill,6,0);
+		return 0;
+	}
+	if(cost->ammo) { //Skill requires stuff equipped in the arrow slot.
+		if((i=sd->equip_index[EQI_AMMO]) < 0 ||
+			!sd->inventory_data[i] ||
+			sd->status.inventory[i].amount < cost->ammo_qty
+		) {
+			clif_arrow_fail(sd,0);
 			return 0;
 		}
-		if(ammo) { //Skill requires stuff equipped in the arrow slot.
-			if((i=sd->equip_index[EQI_AMMO]) < 0 ||
-				!sd->inventory_data[i] ||
-				sd->status.inventory[i].amount < ammo_qty
-			) {
-				clif_arrow_fail(sd,0);
-				return 0;
-			}
-			if (!(ammo&1<<sd->inventory_data[i]->look))
-			{	//Ammo type check. Send the "wrong weapon type" message
-				//which is the closest we have to wrong ammo type. [Skotlex]
-				clif_arrow_fail(sd,0); //Haplo suggested we just send the equip-arrows message instead. [Skotlex]
-				//clif_skill_fail(sd,skill,6,0);
-				return 0;
-			}
-		}
-		if( spiritball > 0 && sd->spiritball < spiritball) {
-			clif_skill_fail(sd,skill,0,0);
+		if (!(cost->ammo&1<<sd->inventory_data[i]->look))
+		{	//Ammo type check. Send the "wrong weapon type" message
+			//which is the closest we have to wrong ammo type. [Skotlex]
+			clif_arrow_fail(sd,0); //Haplo suggested we just send the equip-arrows message instead. [Skotlex]
+			//clif_skill_fail(sd,skill,6,0);
 			return 0;
 		}
 	}
+	if( cost->spiritball > 0 && sd->spiritball < cost->spiritball) {
+		clif_skill_fail(sd,skill,0,0);
+		return 0;
+	}
+	return SKILL_COST_GOES_ON;
+}
 
-	switch(state) {
+// The state the skill needs: hidden, riding, with a cart, in water...
+static int skill_cost_state(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_change *sc = cost->sc;
+	int skill = cost->skill;
+
+	switch(cost->state) {
 	case ST_HIDING:
 		if(!(sc && sc->option&OPTION_HIDE)) {
 			clif_skill_fail(sd,skill,0,0);
@@ -9565,64 +9603,142 @@ int skill_check_condition (struct map_session_data *sd, int skill, int lv, int t
 		clif_skill_fail(sd,skill,0,0);
 		return 0;
 	}
+	return SKILL_COST_GOES_ON;
+}
 
-	if (checkitem_flag) {
-		for(i=0;i<10;i++) {
-			int x = lv%11 - 1;
-			index[i] = -1;
-			if(itemid[i] <= 0)
-				continue;
-			if(itemid[i] >= 715 && itemid[i] <= 717 && skill != HW_GANBANTEIN)
-			{
-				if (sd->special_state.no_gemstone)
-				{	//Make it substract 1 gem rather than skipping the cost.
-					if (--amount[i] < 1)
-						continue;
-				}
-				if(sc && sc->data[SC_INTOABYSS].timer != -1)
+// The items: are they there? index[] = what to take when the cast ends, -1 = nothing
+static int skill_cost_items(struct skill_cost *cost)
+{
+	struct map_session_data *sd = cost->sd;
+	struct status_change *sc = cost->sc;
+	int skill = cost->skill;
+	int lv = cost->lv;
+	int i;
+
+	for(i=0;i<10;i++) {
+		int x = lv%11 - 1;
+		cost->index[i] = -1;
+		if(cost->itemid[i] <= 0)
+			continue;
+		if(cost->itemid[i] >= 715 && cost->itemid[i] <= 717 && skill != HW_GANBANTEIN)
+		{
+			if (sd->special_state.no_gemstone)
+			{	//Make it substract 1 gem rather than skipping the cost.
+				if (--cost->amount[i] < 1)
 					continue;
-			} else
-			if(itemid[i] == 1065 && sc && sc->data[SC_INTOABYSS].timer != -1)
-				continue;
-
-			if((skill == AM_POTIONPITCHER ||
-				skill == CR_SLIMPITCHER ||
-				skill == CR_CULTIVATION) && i != x)
-				continue;
-
-			index[i] = pc_search_inventory(sd,itemid[i]);
-			if(index[i] < 0 || sd->status.inventory[index[i]].amount < amount[i]) {
-				if(itemid[i] == 716 || itemid[i] == 717)
-					clif_skill_fail(sd,skill,(7+(itemid[i]-716)),0);
-				else
-					clif_skill_fail(sd,skill,0,0);
-				return 0;
 			}
-			if(itemid[i] >= 715 && itemid[i] <= 717 && skill != HW_GANBANTEIN &&
-				sc && sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_WIZARD)
-				index[i] = -1; //Gemstones are checked, but not substracted from inventory.
+			if(sc && sc->data[SC_INTOABYSS].timer != -1)
+				continue;
+		} else
+		if(cost->itemid[i] == 1065 && sc && sc->data[SC_INTOABYSS].timer != -1)
+			continue;
+
+		if((skill == AM_POTIONPITCHER ||
+			skill == CR_SLIMPITCHER ||
+			skill == CR_CULTIVATION) && i != x)
+			continue;
+
+		cost->index[i] = pc_search_inventory(sd,cost->itemid[i]);
+		if(cost->index[i] < 0 || sd->status.inventory[cost->index[i]].amount < cost->amount[i]) {
+			if(cost->itemid[i] == 716 || cost->itemid[i] == 717)
+				clif_skill_fail(sd,skill,(7+(cost->itemid[i]-716)),0);
+			else
+				clif_skill_fail(sd,skill,0,0);
+			return 0;
 		}
+		if(cost->itemid[i] >= 715 && cost->itemid[i] <= 717 && skill != HW_GANBANTEIN &&
+			sc && sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_WIZARD)
+			cost->index[i] = -1; //Gemstones are checked, but not substracted from inventory.
+	}
+	return SKILL_COST_GOES_ON;
+}
+
+/*==========================================
+ * Checks that you have the requirements for casting a skill.
+ * Flag:
+ * &1: finished casting the skill (invoke hp/sp/item consumption)
+ * &2: picked menu entry (Warp Portal, Teleport and other menu based skills)
+ *------------------------------------------*/
+int skill_check_condition (struct map_session_data *sd, int skill, int lv, int type)
+{
+	struct status_data *status;
+	struct status_change *sc;
+	struct skill_cost cost;
+	int i,ret;
+
+	nullpo_retr(0, sd);
+
+	if (lv <= 0 || sd->chatID) return 0;
+
+	if( battle_config.gm_skilluncond &&
+		pc_isGM(sd)>= battle_config.gm_skilluncond &&
+		sd->skillitem != skill)
+	{	//GMs don't override the skillItem check, otherwise they can use items without them being consumed! [Skotlex]
+		sd->skillitem = sd->skillitemlv = 0;
+		//Need to do arrow state check.
+		sd->state.arrow_atk = skill_get_ammotype(skill)?1:0;
+		//Need to do Spiritball check.
+		sd->spiritball_old = sd->spiritball;
+		return 1;
+	}
+
+	status = &sd->battle_status;
+	sc = &sd->sc;
+	if (!sc->count)
+		sc = NULL;
+
+	if(pc_is90overweight(sd)) {
+		clif_skill_fail(sd,skill,9,0);
+		sd->skillitem = sd->skillitemlv = 0;
+		return 0;
+	}
+
+	memset(&cost, 0, sizeof(cost));
+	cost.sd = sd;
+	cost.status = status;
+	cost.sc = sc;
+	cost.skill = skill;
+	cost.lv = lv;
+	cost.type = type;
+	cost.delitem_flag = cost.checkitem_flag = 1;
+
+	if ((ret = skill_cost_free(&cost)) != SKILL_COST_GOES_ON)
+		return ret;
+	if ((ret = skill_cost_from_db(&cost)) != SKILL_COST_GOES_ON)
+		return ret;
+	skill_cost_reduce(&cost);
+	if ((ret = skill_cost_special(&cost)) != SKILL_COST_GOES_ON)
+		return ret;
+	if(!(type&2)) {
+		if ((ret = skill_cost_resources(&cost)) != SKILL_COST_GOES_ON)
+			return ret;
+	}
+	if ((ret = skill_cost_state(&cost)) != SKILL_COST_GOES_ON)
+		return ret;
+	if (cost.checkitem_flag) {
+		if ((ret = skill_cost_items(&cost)) != SKILL_COST_GOES_ON)
+			return ret;
 	}
 
 	if(!(type&1))
 		return 1;
 
-	if(delitem_flag) {
+	if(cost.delitem_flag) {
 		for(i=0;i<10;i++) {
-			if(index[i] >= 0)
-				pc_delitem(sd,index[i],amount[i],0);
+			if(cost.index[i] >= 0)
+				pc_delitem(sd,cost.index[i],cost.amount[i],0);
 		}
 	}
 
 	if(type&2)
 		return 1;
 
-	if(sp || hp)
-		status_zap(&sd->bl, hp, sp);
-	if(zeny > 0)					// Zeny
-		pc_payzeny(sd,zeny);
-	if(spiritball > 0)
-		pc_delspiritball(sd,spiritball,0);
+	if(cost.sp || cost.hp)
+		status_zap(&sd->bl, cost.hp, cost.sp);
+	if(cost.zeny > 0)					// Zeny
+		pc_payzeny(sd,cost.zeny);
+	if(cost.spiritball > 0)
+		pc_delspiritball(sd,cost.spiritball,0);
 
 	return 1;
 }
