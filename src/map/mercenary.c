@@ -178,7 +178,7 @@ int merc_hom_checkskill(struct homun_data *hd,int skill_id)
 int merc_skill_tree_get_max(int id, int b_class){
 	int i, skillid;
 	b_class -= HM_CLASS_BASE;
-	for(i=0;(skillid=hskill_tree[b_class][i].id)>0;i++)
+	for(i=0;i < MAX_SKILL_TREE && (skillid=hskill_tree[b_class][i].id)>0;i++)
 		if (id == skillid)
 			return hskill_tree[b_class][i].max;
 	return skill_get_max(id);
