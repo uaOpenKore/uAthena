@@ -2,6 +2,7 @@
 // For more information, see LICENCE in the main folder
 
 #include "../common/showmsg.h"
+#include "../common/regparse.h"
 #include "../common/socket.h"
 #include "../common/timer.h"
 #include "../common/nullpo.h"
@@ -975,7 +976,7 @@ int mapif_parse_WisToGM(int fd)
 // AJEgm
 int intif_parse_Registers(int fd)
 {
-	int j,p,len,max, flag;
+	int j,p,max, flag;
 	struct map_session_data *sd;
 	struct global_reg *reg;
 	int *qty;
@@ -1013,14 +1014,8 @@ int intif_parse_Registers(int fd)
 				ShowError("intif_parse_Registers: Unrecognized type %d\n",RFIFOB(fd,12));
 			return 0;
 	}
-	for(j=0,p=13;j<max && p<RFIFOW(fd,2);j++){
-		sscanf((char*)RFIFOP(fd,p), "%31c%n", reg[j].str,&len);
-		reg[j].str[len]='\0';
-		p += len+1; //+1 to skip the '\0' between strings.
-		sscanf((char*)RFIFOP(fd,p), "%255c%n", reg[j].value,&len);
-		reg[j].value[len]='\0';
-		p += len+1;
-	}
+	for (j = 0, p = 13; j < max && regparse_next((const char*)RFIFOP(fd,0), RFIFOW(fd,2), &p,
+		reg[j].str, sizeof(reg[j].str), reg[j].value, sizeof(reg[j].value)); j++);
 	*qty = j;
 
 	if (flag && sd->save_reg.global_num > -1 && sd->save_reg.account_num > -1 && sd->save_reg.account2_num > -1)
