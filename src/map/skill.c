@@ -2953,47 +2953,30 @@ int skill_onskillusage(struct map_session_data *sd, struct block_list *bl, int s
 }
 
 /*==========================================
- *
- *
+ * The parts of skill_castend_damage_id, each a switch over its own skills; 0 = not a skill of this part.
  *------------------------------------------*/
-int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int skillid, int skilllv, t_tick tick, int flag)
+struct damage_cast {
+	struct block_list *src; // caster
+	struct block_list *bl; // target
+	struct map_session_data *sd; // caster, if a player
+	struct status_data *tstatus; // of the target
+	struct status_change *sc; // statuses of the caster, NULL = none
+	int skillid;
+	int skilllv;
+	t_tick tick;
+	int flag; // &1 = the splash part; a part may change it
+};
+
+// Weapon skills with one target, and the normal attack (0)
+static int skill_damage_weapon(struct damage_cast *dc)
 {
-	struct map_session_data *sd = NULL, *tsd = NULL;
-	struct status_data *tstatus;
-	struct status_change *sc;
-
-	if (skillid > 0 && skilllv <= 0) return 0;
-
-	nullpo_retr(1, src);
-	nullpo_retr(1, bl);	
-
-	if (src->m != bl->m)
-		return 1;
-
-	if (bl->prev == NULL)
-		return 1;
-	
-	if (src->type == BL_PC)
-		sd = (struct map_session_data *)src;
-	if (bl->type == BL_PC)
-		tsd = (struct map_session_data *)bl;
-
-	if (status_isdead(bl))
-		return 1;
-
-	if (skillid && skill_get_type(skillid) == BF_MAGIC && status_isimmune(bl) == 100)
-	{	//GTB makes all targetted magic fail silently.
-		if (sd) clif_skill_fail(sd,skillid,0,0);
-		return 1;
-	}
-
-	sc = status_get_sc(src);
-	if (sc && !sc->count)
-		sc = NULL; //Unneeded
-
-	tstatus = status_get_status_data(bl);
-
-	map_freeblock_lock();
+	struct block_list *src = dc->src;
+	struct block_list *bl = dc->bl;
+	struct map_session_data *sd = dc->sd;
+	struct status_change *sc = dc->sc;
+	int skillid = dc->skillid;
+	int skilllv = dc->skilllv;
+	t_tick tick = dc->tick;
 
 	switch(skillid)
 	{
@@ -3082,81 +3065,51 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case HFLI_SBR44:	//[orn]
 	case NPC_BLEEDING:
 	case NPC_CRITICALWOUND:
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case LK_JOINTBEAT: // decide the ailment first (affects attack damage and effect)
 		switch( rnd()%6 ){
-		case 0: flag |= BREAK_ANKLE; break;
-		case 1: flag |= BREAK_WRIST; break;
-		case 2: flag |= BREAK_KNEE; break;
-		case 3: flag |= BREAK_SHOULDER; break;
-		case 4: flag |= BREAK_WAIST; break;
-		case 5: flag |= BREAK_NECK; break;
+		case 0: dc->flag |= BREAK_ANKLE; break;
+		case 1: dc->flag |= BREAK_WRIST; break;
+		case 2: dc->flag |= BREAK_KNEE; break;
+		case 3: dc->flag |= BREAK_SHOULDER; break;
+		case 4: dc->flag |= BREAK_WAIST; break;
+		case 5: dc->flag |= BREAK_NECK; break;
 		}
 		//Seems a little ugly, but we have done this or worse with other skills like Storm Gust. [Skotlex]
 		//val3 holds the status that it should start when it connects.
 		sc = status_get_sc(bl);
-		if (sc) sc->data[SkillStatusChangeTable(skillid)].val4 = flag;
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		if (sc) sc->data[SkillStatusChangeTable(skillid)].val4 = dc->flag;
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case MO_COMBOFINISH:
-		if (!(flag&1) && sc && sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_MONK)
+		if (!(dc->flag&1) && sc && sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_MONK)
 		{	//Becomes a splash attack when Soul Linked.
 			map_foreachinrange(skill_area_sub, bl,
 				skill_get_splash(skillid, skilllv),BL_CHAR,
-				src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
+				src,skillid,skilllv,tick, dc->flag|BCT_ENEMY|1,
 				skill_castend_damage_id);
 		} else
-			skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
-		break;
-
-	case TK_STORMKICK: // Taekwon kicks [Dralnu]
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		skill_area_temp[1] = 0;
-		map_foreachinrange(skill_attack_area, src,
-			skill_get_splash(skillid, skilllv), BL_CHAR,
-			BF_WEAPON, src, src, skillid, skilllv, tick, flag, BCT_ENEMY);
+			skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case KN_CHARGEATK:
-		flag = distance_bl(src, bl);
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		dc->flag = distance_bl(src, bl);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		if (unit_movepos(src, bl->x, bl->y, 1, 1))
 			clif_slide(src,bl->x,bl->y);
 		break;
 
 	case TK_JUMPKICK:
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		if (unit_movepos(src, bl->x, bl->y, 0, 0))
 			clif_slide(src,bl->x,bl->y);
 		break;
 
-	case SN_SHARPSHOOTING:
-	case MA_SHARPSHOOTING: // [Backport] merc
-	case NJ_KAMAITACHI:
-		//It won't shoot through walls since on castend there has to be a direct
-		//line of sight between caster and target.
-		skill_area_temp[1] = bl->id;
-		map_foreachinpath (skill_attack_area,src->m,src->x,src->y,bl->x,bl->y,
-			skill_get_splash(skillid, skilllv),BL_CHAR,
-			skill_get_type(skillid),src,src,skillid,skilllv,tick,flag,BCT_ENEMY);
-		break;
-
-	case NPC_ACIDBREATH:
-	case NPC_DARKNESSBREATH:
-	case NPC_FIREBREATH:
-	case NPC_ICEBREATH:
-	case NPC_THUNDERBREATH:
-		skill_area_temp[1] = bl->id;
-		map_foreachinpath(skill_attack_area,src->m,src->x,src->y,bl->x,bl->y,
-			skill_get_splash(skillid, skilllv),BL_CHAR,
-			skill_get_type(skillid),src,src,skillid,skilllv,tick,flag,BCT_ENEMY);
-		break;
-
 	case MO_INVESTIGATE:
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		if (sc && sc->data[SC_BLADESTOP].timer != -1)
 			status_change_end(src,SC_BLADESTOP,-1);
 		break;
@@ -3167,7 +3120,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 			if ((!check_distance_bl(src, bl, 0) && !map_check_dir(dir, t_dir)) || bl->type == BL_SKILL) {
 				if (sc && sc->data[SC_HIDING].timer != -1)
 					status_change_end(src, SC_HIDING, -1);
-				skill_attack(BF_WEAPON, src, src, bl, skillid, skilllv, tick, flag);
+				skill_attack(BF_WEAPON, src, src, bl, skillid, skilllv, tick, dc->flag);
 				dir = dir < 4 ? dir+4 : dir-4; // change direction [Celest]
 				unit_setdir(bl,dir);
 			}
@@ -3177,18 +3130,18 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		break;
 
 	case MO_FINGEROFFENSIVE:
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		if (battle_config.finger_offensive_type && sd) {
 			int i;
 			for (i = 1; i < sd->spiritball_old; i++)
-				skill_addtimerskill(src, tick + i * 200, bl->id, 0, 0, skillid, skilllv, BF_WEAPON, flag);
+				skill_addtimerskill(src, tick + i * 200, bl->id, 0, 0, skillid, skilllv, BF_WEAPON, dc->flag);
 		}
 		if (sc && sc->data[SC_BLADESTOP].timer != -1)
 			status_change_end(src,SC_BLADESTOP,-1);
 		break;
 
 	case MO_CHAINCOMBO:
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 		if (sc && sc->data[SC_BLADESTOP].timer != -1)
 			status_change_end(src,SC_BLADESTOP,-1);
 		break;
@@ -3230,7 +3183,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 				dy = src->y + dy;
 			}
 
-			skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
+			skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
 
 			if(unit_walktoxy(src, dx, dy, 2) && ud) {
 				//Increase can't walk delay to not alter your walk path
@@ -3247,8 +3200,99 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		}
 		break;
 
+	case CH_PALMSTRIKE: //	Palm Strike takes effect 1sec after casting. [Skotlex]
+	//	clif_skill_nodamage(src,bl,skillid,skilllv,0); //Can't make this one display the correct attack animation delay :/
+		clif_damage(src,bl,tick,status_get_amotion(src),0,-1,1,4,0); //Display an absorbed damage attack.
+		skill_addtimerskill(src, tick + 1000, bl->id, 0, 0, skillid, skilllv, BF_WEAPON, dc->flag);
+		break;
+
+	case GS_BULLSEYE:
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
+		break;
+
+	case NJ_KASUMIKIRI:
+		if (skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag) > 0)
+			sc_start(src,SC_HIDING,100,skilllv,skill_get_time(skillid,skilllv));
+		break;
+
+	case NJ_KIRIKAGE:
+		if (!map_flag_gvg(src->m))
+		{	//You don't move on GVG grounds.
+			short x, y;
+			map_search_freecell(bl, 0, &x, &y, 1, 1, 0);
+			if (unit_movepos(src, x, y, 0, 0))
+				clif_slide(src,src->x,src->y);
+		}
+		if (sc && sc->data[SC_HIDING].timer != -1)
+			status_change_end(src, SC_HIDING, -1);
+		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag);
+		break;
+
+	case 0:
+		if(sd) {
+			if (dc->flag & 3){
+				if (bl->id != skill_area_temp[1])
+					skill_attack(BF_WEAPON, src, src, bl, skillid, skilllv, tick, SD_ANIMATION|dc->flag);
+			} else {
+				skill_area_temp[1] = bl->id;
+				map_foreachinrange(skill_area_sub, bl,
+					sd->splash_range, BL_CHAR,
+					src, skillid, skilllv, tick, dc->flag | BCT_ENEMY | 1,
+					skill_castend_damage_id);
+				dc->flag|=1; //Set flag to 1 so ammo is not double-consumed. [Skotlex]
+			}
+		}
+		break;
+	default:
+		return 0;
+	}
+	return 1;
+}
+
+// Weapon and splash skills that hit everyone in an area or a line
+static int skill_damage_area(struct damage_cast *dc)
+{
+	struct block_list *src = dc->src;
+	struct block_list *bl = dc->bl;
+	struct map_session_data *sd = dc->sd;
+	int skillid = dc->skillid;
+	int skilllv = dc->skilllv;
+	t_tick tick = dc->tick;
+
+	switch(skillid)
+	{
+	case TK_STORMKICK: // Taekwon kicks [Dralnu]
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		skill_area_temp[1] = 0;
+		map_foreachinrange(skill_attack_area, src,
+			skill_get_splash(skillid, skilllv), BL_CHAR,
+			BF_WEAPON, src, src, skillid, skilllv, tick, dc->flag, BCT_ENEMY);
+		break;
+
+	case SN_SHARPSHOOTING:
+	case MA_SHARPSHOOTING: // [Backport] merc
+	case NJ_KAMAITACHI:
+		//It won't shoot through walls since on castend there has to be a direct
+		//line of sight between caster and target.
+		skill_area_temp[1] = bl->id;
+		map_foreachinpath (skill_attack_area,src->m,src->x,src->y,bl->x,bl->y,
+			skill_get_splash(skillid, skilllv),BL_CHAR,
+			skill_get_type(skillid),src,src,skillid,skilllv,tick,dc->flag,BCT_ENEMY);
+		break;
+
+	case NPC_ACIDBREATH:
+	case NPC_DARKNESSBREATH:
+	case NPC_FIREBREATH:
+	case NPC_ICEBREATH:
+	case NPC_THUNDERBREATH:
+		skill_area_temp[1] = bl->id;
+		map_foreachinpath(skill_attack_area,src->m,src->x,src->y,bl->x,bl->y,
+			skill_get_splash(skillid, skilllv),BL_CHAR,
+			skill_get_type(skillid),src,src,skillid,skilllv,tick,dc->flag,BCT_ENEMY);
+		break;
+
 	case NPC_VAMPIRE_GIFT:	// [npcmorroc] rA: weapon splash around the caster, which heals by the damage dealt
-		if (flag&1) {
+		if (dc->flag&1) {
 			int dmg = skill_attack(BF_WEAPON, src, src, bl, skillid, skilllv, tick, SD_ANIMATION);
 			if (dmg > 0) {
 				clif_skill_nodamage(src, src, AL_HEAL, dmg > SHRT_MAX ? SHRT_MAX : dmg, 1);
@@ -3258,7 +3302,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 			clif_skill_nodamage(src, src, skillid, skilllv, 1);
 			map_foreachinrange(skill_area_sub, src,
 				skill_get_splash(skillid, skilllv), BL_CHAR,
-				src, skillid, skilllv, tick, flag|BCT_ENEMY|1,
+				src, skillid, skilllv, tick, dc->flag|BCT_ENEMY|1,
 				skill_castend_damage_id);
 		}
 		break;
@@ -3267,7 +3311,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case NPC_PULSESTRIKE:
 	case NPC_HELLJUDGEMENT:
 		skill_attack(skill_get_type(skillid), src, src, bl,
-			skillid, skilllv, tick, skill_area_temp[0]|(flag&SD_LEVEL));
+			skillid, skilllv, tick, skill_area_temp[0]|(dc->flag&SD_LEVEL));
 		break;
 
 	case AS_SPLASHER:
@@ -3289,11 +3333,11 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case GS_DESPERADO:
 	case GS_SPREADATTACK:
 	case NPC_EARTHQUAKE:
-		if (flag&1)
+		if (dc->flag&1)
 		{	//Invoked from map_foreachinarea, skill_area_temp[0] holds number of targets to divide damage by.
 			if (skill_area_temp[1] != bl->id)
 				skill_attack(skill_get_type(skillid), src, src, bl,
-					skillid, skilllv, tick, skill_area_temp[0]|SD_ANIMATION|(flag&SD_LEVEL));
+					skillid, skilllv, tick, skill_area_temp[0]|SD_ANIMATION|(dc->flag&SD_LEVEL));
 			break;
 		}
 		if ( skillid == NJ_BAKUENRYU )
@@ -3301,7 +3345,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		skill_area_temp[0] = 0;
 		skill_area_temp[1] = bl->id;
 		//SD_LEVEL -> Forced splash damage for Auto Blitz-Beat
-		if (flag&SD_LEVEL || skill_get_nk(skillid)&NK_SPLASHSPLIT)
+		if (dc->flag&SD_LEVEL || skill_get_nk(skillid)&NK_SPLASHSPLIT)
 			map_foreachinrange(skill_area_sub, bl,
 				skill_get_splash(skillid, skilllv), BL_CHAR,
 				src, skillid, skilllv, tick, BCT_ENEMY, skill_area_sub_count);
@@ -3310,12 +3354,12 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 
 		map_foreachinrange(skill_area_sub, bl,
 			skill_get_splash(skillid, skilllv), BL_CHAR,
-			src, skillid, skilllv, tick, flag|BCT_ENEMY|1,
+			src, skillid, skilllv, tick, dc->flag|BCT_ENEMY|1,
 			skill_castend_damage_id);
 
 		//Splasher Should do 100% damage on targetted character.
 		skill_attack(skill_get_type(skillid), src, src, bl, skillid, skilllv,
-			tick, (skillid == AS_SPLASHER?0:skill_area_temp[0])|(flag&SD_LEVEL));
+			tick, (skillid == AS_SPLASHER?0:skill_area_temp[0])|(dc->flag&SD_LEVEL));
 
 		if (skillid == SM_MAGNUM || skillid == MS_MAGNUM) { // [Backport] merc magnum gets the fire-element buff too
 			//Initiate 10% of your damage becomes fire element.
@@ -3329,15 +3373,15 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		//Coded apart for it needs the flag passed to the damage calculation.
 		if (skill_area_temp[1] != bl->id)
 			skill_attack(skill_get_type(skillid), src, src, bl,
-				skillid, skilllv, tick, flag|SD_ANIMATION);
+				skillid, skilllv, tick, dc->flag|SD_ANIMATION);
 		else
 			skill_attack(skill_get_type(skillid), src, src, bl,
-				skillid, skilllv, tick, flag);
+				skillid, skilllv, tick, dc->flag);
 		break;
 
 	case KN_BOWLINGBASH:
 	case MS_BOWLINGBASH: // [Backport] merc
-		if(flag&1){
+		if(dc->flag&1){
 			if(bl->id==skill_area_temp[1])
 				break;
 			//two hits for 500%
@@ -3352,14 +3396,14 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 					break; //Can't knockback
 				skill_area_temp[0]=0;
 				map_foreachinrange(skill_area_sub, bl, skill_get_splash(skillid, skilllv), BL_CHAR,
-					src, skillid, skilllv, tick, flag|BCT_ENEMY, skill_area_sub_count);
+					src, skillid, skilllv, tick, dc->flag|BCT_ENEMY, skill_area_sub_count);
 				if(skill_area_temp[0]>1) break; // collision
 			}
 			clif_blown(bl); //Update target pos.
 			if (i!=c) { //Splash
 				skill_area_temp[1]=bl->id;
 				map_foreachinrange(skill_area_sub, bl, skill_get_splash(skillid, skilllv), BL_CHAR,
-					src, skillid, skilllv, tick, flag|BCT_ENEMY|1, skill_castend_damage_id);
+					src, skillid, skilllv, tick, dc->flag|BCT_ENEMY|1, skill_castend_damage_id);
 			}
 			//Weirdo dual-hit property, two attacks for 500%
 			skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,0);
@@ -3368,7 +3412,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		break;
 
 	case KN_SPEARSTAB:
-		if(flag&1) {
+		if(dc->flag&1) {
 			if (bl->id==skill_area_temp[1])
 				break;
 			if (skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,SD_ANIMATION))
@@ -3383,7 +3427,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 				skill_blown(src,bl,skill_area_temp[2],-1,0);
 			for (i=0;i<4;i++) {
 				map_foreachincell(skill_area_sub,bl->m,x,y,BL_CHAR,
-					src,skillid,skilllv,tick,flag|BCT_ENEMY|1,skill_castend_damage_id);
+					src,skillid,skilllv,tick,dc->flag|BCT_ENEMY|1,skill_castend_damage_id);
 				x += dirx[dir];
 				y += diry[dir];
 			}
@@ -3394,24 +3438,38 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case MO_BALKYOUNG: //Active part of the attack. Skill-attack [Skotlex]
 	{
 		skill_area_temp[1] = bl->id; //NOTE: This is used in skill_castend_nodamage_id to avoid affecting the target.
-		if (skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag))
+		if (skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,dc->flag))
 			map_foreachinrange(skill_area_sub,bl,
 				skill_get_splash(skillid, skilllv),BL_CHAR,
-				src,skillid,skilllv,tick,flag|BCT_ENEMY|1,
+				src,skillid,skilllv,tick,dc->flag|BCT_ENEMY|1,
 				skill_castend_nodamage_id);
 	}
 		break;
-	case CH_PALMSTRIKE: //	Palm Strike takes effect 1sec after casting. [Skotlex]
-	//	clif_skill_nodamage(src,bl,skillid,skilllv,0); //Can't make this one display the correct attack animation delay :/
-		clif_damage(src,bl,tick,status_get_amotion(src),0,-1,1,4,0); //Display an absorbed damage attack.
-		skill_addtimerskill(src, tick + 1000, bl->id, 0, 0, skillid, skilllv, BF_WEAPON, flag);
-		break;
+	default:
+		return 0;
+	}
+	return 1;
+}
 
+// Magic and misc attacks
+static int skill_damage_magic(struct damage_cast *dc)
+{
+	struct block_list *src = dc->src;
+	struct block_list *bl = dc->bl;
+	struct map_session_data *sd = dc->sd;
+	struct status_data *tstatus = dc->tstatus;
+	struct status_change *sc = dc->sc;
+	int skillid = dc->skillid;
+	int skilllv = dc->skilllv;
+	t_tick tick = dc->tick;
+
+	switch(skillid)
+	{
 	case PR_TURNUNDEAD:
 	case ALL_RESURRECTION:
 		if (!battle_check_undead(tstatus->race, tstatus->def_ele))
 			break;
-		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case MG_SOULSTRIKE:
@@ -3431,11 +3489,11 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case NJ_KOUENKA:
 	case NJ_HYOUSENSOU:
 	case NJ_HUUJIN:
-		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case NPC_MAGICALATTACK:
-		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		sc_start(src,SkillStatusChangeTable(skillid),100,skilllv,skill_get_time(skillid,skilllv));
 		break;
 
@@ -3450,11 +3508,12 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 			case 2: sid=MG_LIGHTNINGBOLT; break;
 			case 3: sid=WZ_EARTHSPIKE; break;
 			}
-			skill_attack(BF_MAGIC,src,src,bl,sid,skilllv,tick,flag|SD_LEVEL);
+			skill_attack(BF_MAGIC,src,src,bl,sid,skilllv,tick,dc->flag|SD_LEVEL);
 		}
 		break;
+
 	case WZ_WATERBALL:			/*  */
-		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		if (skilllv>1) {
 			int range = skilllv/2;
 			int cnt;
@@ -3467,7 +3526,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 			cnt--;
 			if (cnt > 0)
 				skill_addtimerskill(src,tick+125,bl->id,0,0,
-					skillid,skilllv,cnt,flag);
+					skillid,skilllv,cnt,dc->flag);
 		} else if (sd) //Eat up deluge tiles.
 			skill_count_water(src,0);
 
@@ -3476,7 +3535,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case PR_BENEDICTIO:
 		//Should attack undead and demons. [Skotlex]
 		if (battle_check_undead(tstatus->race, tstatus->def_ele) || tstatus->race == RC_DEMON)
-			skill_attack(BF_MAGIC, src, src, bl, skillid, skilllv, tick, flag);
+			skill_attack(BF_MAGIC, src, src, bl, skillid, skilllv, tick, dc->flag);
 	break;
 
 	case SL_SMA:
@@ -3489,7 +3548,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 			clif_skill_fail(sd,skillid,0,0);
 			break;
 		}
-		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case NPC_DARKBREATH:
@@ -3501,13 +3560,13 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case NPC_SMOKING:
 	case GS_FLING:
 	case NJ_ZENYNAGE:
-		skill_attack(BF_MISC,src,src,bl,skillid,skilllv,tick,flag);
+		skill_attack(BF_MISC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	case HVAN_EXPLOSION:
 	case NPC_SELFDESTRUCTION:
 		if (src != bl)
-			skill_attack(BF_MISC,src,src,bl,skillid,skilllv,tick,flag);
+			skill_attack(BF_MISC,src,src,bl,skillid,skilllv,tick,dc->flag);
 		break;
 
 	// Celest
@@ -3515,12 +3574,12 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 		if (rnd()%100 < (skilllv < 5 ? 30 + skilllv * 10 : 70)) {
 			clif_skill_nodamage(src,bl,skillid,skilllv,1);
 			if (skilllv == 5)
-				skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,flag);
+				skill_attack(BF_MAGIC,src,src,bl,skillid,skilllv,tick,dc->flag);
 			status_percent_damage(src, bl, 0, 100);
 		} else {
 			clif_skill_nodamage(src,src,skillid,skilllv,1);
 			if (skilllv == 5)
-				skill_attack(BF_MAGIC,src,src,src,skillid,skilllv,tick,flag);
+				skill_attack(BF_MAGIC,src,src,src,skillid,skilllv,tick,dc->flag);
 			status_percent_damage(src, src, 0, 100);
 		}
 		if (sd) skill_blockpc_start (sd, skillid, (skilllv < 5 ? 10000: 15000));
@@ -3530,51 +3589,73 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 	case NPC_ENERGYDRAIN:
 		{
 			int heal = skill_attack( (skillid == NPC_BLOODDRAIN) ? BF_WEAPON : BF_MAGIC,
-					src, src, bl, skillid, skilllv, tick, flag);
+					src, src, bl, skillid, skilllv, tick, dc->flag);
 			if (heal > 0){
 				clif_skill_nodamage(NULL, src, AL_HEAL, heal, 1);
 				status_heal(src, heal, 0, 0);
 			}
 		}
 		break;
-
-	case GS_BULLSEYE:
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
-		break;
-
-	case NJ_KASUMIKIRI:
-		if (skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag) > 0)
-			sc_start(src,SC_HIDING,100,skilllv,skill_get_time(skillid,skilllv));
-		break;
-	case NJ_KIRIKAGE:
-		if (!map_flag_gvg(src->m))
-		{	//You don't move on GVG grounds.
-			short x, y;
-			map_search_freecell(bl, 0, &x, &y, 1, 1, 0);
-			if (unit_movepos(src, x, y, 0, 0))
-				clif_slide(src,src->x,src->y);
-		}
-		if (sc && sc->data[SC_HIDING].timer != -1)
-			status_change_end(src, SC_HIDING, -1);
-		skill_attack(BF_WEAPON,src,src,bl,skillid,skilllv,tick,flag);
-		break;
-	case 0:
-		if(sd) {
-			if (flag & 3){
-				if (bl->id != skill_area_temp[1])
-					skill_attack(BF_WEAPON, src, src, bl, skillid, skilllv, tick, SD_ANIMATION|flag);
-			} else {
-				skill_area_temp[1] = bl->id;
-				map_foreachinrange(skill_area_sub, bl,
-					sd->splash_range, BL_CHAR,
-					src, skillid, skilllv, tick, flag | BCT_ENEMY | 1,
-					skill_castend_damage_id);
-				flag|=1; //Set flag to 1 so ammo is not double-consumed. [Skotlex]
-			}
-		}
-		break;
-
 	default:
+		return 0;
+	}
+	return 1;
+}
+
+/*==========================================
+ *
+ *
+ *------------------------------------------*/
+int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int skillid, int skilllv, t_tick tick, int flag)
+{
+	struct map_session_data *sd = NULL, *tsd = NULL;
+	struct status_data *tstatus;
+	struct status_change *sc;
+	struct damage_cast dc;
+
+	if (skillid > 0 && skilllv <= 0) return 0;
+
+	nullpo_retr(1, src);
+	nullpo_retr(1, bl);	
+
+	if (src->m != bl->m)
+		return 1;
+
+	if (bl->prev == NULL)
+		return 1;
+	
+	if (src->type == BL_PC)
+		sd = (struct map_session_data *)src;
+	if (bl->type == BL_PC)
+		tsd = (struct map_session_data *)bl;
+
+	if (status_isdead(bl))
+		return 1;
+
+	if (skillid && skill_get_type(skillid) == BF_MAGIC && status_isimmune(bl) == 100)
+	{	//GTB makes all targetted magic fail silently.
+		if (sd) clif_skill_fail(sd,skillid,0,0);
+		return 1;
+	}
+
+	sc = status_get_sc(src);
+	if (sc && !sc->count)
+		sc = NULL; //Unneeded
+
+	tstatus = status_get_status_data(bl);
+
+	dc.src = src;
+	dc.bl = bl;
+	dc.sd = sd;
+	dc.tstatus = tstatus;
+	dc.sc = sc;
+	dc.skillid = skillid;
+	dc.skilllv = skilllv;
+	dc.tick = tick;
+	dc.flag = flag;
+
+	map_freeblock_lock();
+	if (!skill_damage_weapon(&dc) && !skill_damage_area(&dc) && !skill_damage_magic(&dc)) {
 		ShowWarning("skill_castend_damage_id: Unknown skill used:%d\n",skillid);
 		clif_skill_damage(src, bl, tick, status_get_amotion(src), tstatus->dmotion,
 			0, abs(skill_get_num(skillid, skilllv)),
@@ -3585,7 +3666,7 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 
 	map_freeblock_unlock();	
 
-	if (sd && !(flag&1) && sd->state.arrow_atk) //Consume arrow on last invocation to this skill.
+	if (sd && !(dc.flag&1) && sd->state.arrow_atk) //Consume arrow on last invocation to this skill.
 		battle_consume_ammo(sd, skillid, skilllv);
 	return 0;
 }
