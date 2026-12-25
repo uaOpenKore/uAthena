@@ -125,17 +125,20 @@ struct ws_req {
 };
 enum { OP_MOVE, OP_ADD, OP_REMOVE };
 
-static void ws_finish(const struct ws_req* r, int status, const char* result)
+// Writes the answer into the request. 1 = written; a finished request that is still at status 0 would run again.
+static int ws_finish(const struct ws_req* r, int status, const char* result)
 {
 	char q[768], esc[520];
 	mysql_real_escape_string(&mysql_handle, esc, result, (unsigned long)strnlen(result, 255));
 	snprintf(q, sizeof(q), "UPDATE `web_storage_request` SET `status` = '%d', `result` = '%s', `done_at` = NOW() WHERE `id` = '%d' AND `status` = '0'",
 		status, esc, r->id);
-	sqlarc_query(&mysql_handle, q);
+	if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1)
+		return 0;
 	ShowInfo("[WEBSTORAGE] req=%d %s aid=%d cid=%d %s->%s item=%d x%d refine=%d cards=%d,%d,%d,%d: %s%s\n", r->id,
 		r->op == OP_MOVE ? "move" : r->op == OP_ADD ? "add" : "remove", r->account_id, r->char_id,
 		r->src >= 0 ? cont_names[r->src] : "-", r->dst >= 0 ? cont_names[r->dst] : "-", r->nameid, r->amount, r->refine,
 		r->card[0], r->card[1], r->card[2], r->card[3], status == 1 ? "done" : "REFUSED ", status == 1 ? "" : result);
+	return 1;
 }
 
 static bool ws_stackable(int nameid)
@@ -185,10 +188,10 @@ static int ws_put(const struct ws_req* r, int c, const char* owner_col_val_sql, 
 	char q[1536];
 	int i;
 	if (stack) {
+		long long id;
 		snprintf(q, sizeof(q), "SELECT `id` FROM `%s` WHERE %s AND %s%s ORDER BY `id` LIMIT 1", cont_table(c), owner, match, c == C_INV ? " AND `equip` = 0" : "");
-		i = (int)ws_ll(q, 0);
-		if (i > 0) {
-			snprintf(q, sizeof(q), "UPDATE `%s` SET `amount` = `amount` + %d WHERE `id` = '%d'", cont_table(c), r->amount, i);
+		if ((id = ws_ll(q, 0)) > 0) { // the id columns are INT UNSIGNED: past 2^31 on prod
+			snprintf(q, sizeof(q), "UPDATE `%s` SET `amount` = `amount` + %d WHERE `id` = '%lld'", cont_table(c), r->amount, id);
 			return sqlarc_query(&mysql_handle, q);
 		}
 	}
@@ -318,7 +321,8 @@ static int ws_run(struct ws_req* r)
 		ws_owner(owner_dst, sizeof(owner_dst), r->dst, r->char_id, r->account_id, guild);
 		if (!ws_fits(r, r->dst, owner_dst, match, stack, why, sizeof(why))) { ws_finish(r, 2, why); return 1; }
 	}
-	sqlarc_query(&mysql_handle, "START TRANSACTION");
+	if (!sqlarc_query(&mysql_handle, "START TRANSACTION"))
+		return 0; // tried again on the next run
 	if (r->src >= 0 && !ws_take(r, r->src, owner_src, match, why, sizeof(why))) {
 		sqlarc_query(&mysql_handle, "ROLLBACK");
 		ws_finish(r, 2, why);
@@ -334,8 +338,12 @@ static int ws_run(struct ws_req* r)
 			return 1;
 		}
 	}
-	sqlarc_query(&mysql_handle, "COMMIT");
-	ws_finish(r, 1, "done");
+	// the answer belongs to the same transaction: items moved with the request still open would be moved again
+	if (!ws_finish(r, 1, "done") || !sqlarc_query(&mysql_handle, "COMMIT")) {
+		sqlarc_query(&mysql_handle, "ROLLBACK");
+		ShowError("[WEBSTORAGE] req=%d: not committed, nothing was moved; tried again later.\n", r->id);
+		return 0;
+	}
 	return 1;
 busy:
 	if (r->age >= ws_wait)

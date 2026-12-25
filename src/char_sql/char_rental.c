@@ -41,13 +41,15 @@ int char_rental_config(const char* w1, const char* w2)
 	return 1;
 }
 
+// One number; def when there is no row, RM_DBERROR when the query failed.
+#define RM_DBERROR (-2)
 static long long rm_ll(const char* q, long long def)
 {
 	MYSQL_RES* res;
 	MYSQL_ROW row;
 	long long v = def;
 	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
-		return def;
+		return RM_DBERROR;
 	if ((row = mysql_fetch_row(res)) != NULL && row[0])
 		v = strtoll(row[0], NULL, 10);
 	mysql_free_result(res);
@@ -81,15 +83,18 @@ static int rm_due(const struct rm_row* r)
 	if (!char_rental_char_free(r->renter_acc, r->renter))
 		return 0; // in game: the map-server does it when the copy expires there
 	zeny = rm_ll((snprintf(q, sizeof(q), "SELECT `zeny` FROM `%s` WHERE `char_id` = '%d'", char_db, r->renter), q), -1);
+	if (zeny == RM_DBERROR)
+		return 0; // not "the renter is gone": that would keep the deposit
 	snprintf(q, sizeof(q), "SELECT `id`, `attribute` FROM `%s` WHERE `char_id` = '%d' AND `nameid` = '%d' AND `expire_time` = '%u' LIMIT 1",
 		inventory_db, r->renter, r->nameid, r->tag);
-	if (sqlarc_query(&mysql_handle, q) && (res = mysql_store_result(&mysql_handle)) != NULL) {
-		if ((row = mysql_fetch_row(res)) != NULL) { inv_id = strtoull(row[0], NULL, 10); broken = atoi(row[1]) ? 1 : 0; }
-		mysql_free_result(res);
-	}
+	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
+		return 0; // not "no copy left": that would end the rental and leave the copy
+	if ((row = mysql_fetch_row(res)) != NULL) { inv_id = strtoull(row[0], NULL, 10); broken = atoi(row[1]) ? 1 : 0; }
+	mysql_free_result(res);
 	if (zeny >= 0 && inv_id && r->booked > r->tag && zeny >= r->price) {
 		unsigned int nt = rm_free_tag(r->tag + 86400);
-		sqlarc_query(&mysql_handle, "START TRANSACTION");
+		if (!sqlarc_query(&mysql_handle, "START TRANSACTION"))
+			return 0;
 		snprintf(q, sizeof(q), "UPDATE `rental_listing` SET `tag` = '%u', `paid_until` = '%u' WHERE `id` = '%d' AND `tag` = '%u' AND `status` = 1",
 			nt, nt, r->id, r->tag);
 		if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1) { sqlarc_query(&mysql_handle, "ROLLBACK"); return 1; }
@@ -100,12 +105,14 @@ static int rm_due(const struct rm_row* r)
 		snprintf(q, sizeof(q), "INSERT INTO `rental_payout` (`char_id`, `zeny`) VALUES ('%d', '%d') ON DUPLICATE KEY UPDATE `zeny` = `zeny` + VALUES(`zeny`)",
 			r->owner, r->price - r->price * RENTAL_FEE_PERCENT / 100);
 		if (!sqlarc_query(&mysql_handle, q)) { sqlarc_query(&mysql_handle, "ROLLBACK"); return 0; }
-		sqlarc_query(&mysql_handle, "COMMIT");
+		if (!sqlarc_query(&mysql_handle, "COMMIT"))
+			return 0;
 		ShowInfo("[RENTAL] listing %d: char %d paid %d zeny offline, the copy lasts until %u.\n", r->id, r->renter, r->price, nt);
 		return 1;
 	}
 	// the end: free the listing, drop the copy, give the deposit back (minus the repair of a broken copy)
-	sqlarc_query(&mysql_handle, "START TRANSACTION");
+	if (!sqlarc_query(&mysql_handle, "START TRANSACTION"))
+		return 0;
 	snprintf(q, sizeof(q), "UPDATE `rental_listing` SET `status` = 0, `renter_char_id` = 0, `renter_account_id` = 0, `tag` = 0,"
 		" `rent_start` = 0, `paid_until` = 0, `booked_until` = 0 WHERE `id` = '%d' AND `tag` = '%u' AND `status` = 1", r->id, r->tag);
 	if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1) { sqlarc_query(&mysql_handle, "ROLLBACK"); return 1; }
@@ -118,7 +125,8 @@ static int rm_due(const struct rm_row* r)
 			char_db, r->deposit - (broken ? RENTAL_REPAIR_PRICE : 0), MAX_ZENY, r->renter);
 		if (!sqlarc_query(&mysql_handle, q)) { sqlarc_query(&mysql_handle, "ROLLBACK"); return 0; }
 	}
-	sqlarc_query(&mysql_handle, "COMMIT");
+	if (!sqlarc_query(&mysql_handle, "COMMIT"))
+		return 0;
 	ShowInfo("[RENTAL] listing %d: the rental of char %d ended offline (%s).\n", r->id, r->renter,
 		zeny < 0 ? "the renter is gone" : !inv_id ? "no copy left" : r->booked > r->tag ? "not enough zeny" : "booking over");
 	return 1;
@@ -142,16 +150,21 @@ static void rm_orphans(void)
 		if (char_archive_account_busy(accs[i]))
 			continue;
 		snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `%s` WHERE `account_id` = '%d'", storage_db, accs[i]);
-		if (rm_ll(q, MAX_STORAGE) >= MAX_STORAGE)
-			continue;
-		sqlarc_query(&mysql_handle, "START TRANSACTION");
+		{
+			long long have = rm_ll(q, MAX_STORAGE);
+			if (have < 0 || have >= MAX_STORAGE)
+				continue;
+		}
+		if (!sqlarc_query(&mysql_handle, "START TRANSACTION"))
+			return;
 		snprintf(q, sizeof(q), "INSERT INTO `%s` (`account_id`, `nameid`, `amount`, `identify`, `refine`, `attribute`, `card0`, `card1`, `card2`, `card3`)"
 			" SELECT `owner_account_id`, `nameid`, 1, 1, `refine`, 0, `card0`, `card1`, `card2`, `card3` FROM `rental_listing` WHERE `id` = '%d' AND `status` = 0",
 			storage_db, ids[i]);
 		if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1) { sqlarc_query(&mysql_handle, "ROLLBACK"); continue; }
 		snprintf(q, sizeof(q), "DELETE FROM `rental_listing` WHERE `id` = '%d' AND `status` = 0", ids[i]);
 		if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1) { sqlarc_query(&mysql_handle, "ROLLBACK"); continue; }
-		sqlarc_query(&mysql_handle, "COMMIT");
+		if (!sqlarc_query(&mysql_handle, "COMMIT"))
+			return;
 		ShowInfo("[RENTAL] listing %d: its owner is gone, the item went to the Kafra storage of account %d.\n", ids[i], accs[i]);
 	}
 }

@@ -23,6 +23,7 @@
 #include "../common/mmo.h"
 #include "../common/timer.h"
 #include "../common/showmsg.h"
+#include "../common/malloc.h"
 #include "../common/strlib.h"
 #include "../common/sqlarchive.h"
 #include "char.h"
@@ -252,17 +253,18 @@ static int archive_copy(int arc_no, int account_id, const char* ids)
 }
 
 // Take one character out of the live tables (after its copy): what delete_char_sql does, without the pets and the
-// homunculus going for good (they are in the archive). Returns its fame (> 0: the rankings are read again).
+// homunculus going for good (they are in the archive). Returns its fame (> 0: the rankings are read again), -1 = a
+// DB error: the char row is still there and the account is finished on a later run.
 static int archive_remove_char(int account_id, int char_id)
 {
 	char q[512], w[64];
 	MYSQL_RES* res;
 	MYSQL_ROW row;
-	int party_id = 0, guild_id = 0, partner_id = 0, hom_id = 0, fame = 0, i;
+	int party_id = 0, guild_id = 0, partner_id = 0, hom_id = 0, fame = 0, i, ok = 1;
 
 	snprintf(q, sizeof(q), "SELECT `party_id`,`guild_id`,`partner_id`,`homun_id`,`fame` FROM `%s` WHERE `char_id` = '%d'", char_db, char_id);
 	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
-		return 0;
+		return -1;
 	if ((row = mysql_fetch_row(res)) != NULL) {
 		party_id = atoi(row[0]); guild_id = atoi(row[1]); partner_id = atoi(row[2]); hom_id = atoi(row[3]); fame = atoi(row[4]);
 	}
@@ -298,11 +300,13 @@ static int archive_remove_char(int account_id, int char_id)
 	snprintf(w, sizeof(w), "`friend_id` = '%d'", char_id); // other players' friend lists
 	sqlarc_delete(&mysql_handle, friend_db, w);
 	snprintf(w, sizeof(w), "`char_id` = '%d'", char_id);
-	sqlarc_delete(&mysql_handle, pet_db, w);
-	sqlarc_delete(&mysql_handle, scdata_db, w);
-	sqlarc_delete(&mysql_handle, reg_db, w);
-	for (i = N_CHAR_TABLES - 1; i >= 0; i--) // the char row (index 0) last
-		sqlarc_delete(&mysql_handle, char_tables[i], w);
+	ok &= sqlarc_delete(&mysql_handle, pet_db, w);
+	ok &= sqlarc_delete(&mysql_handle, scdata_db, w);
+	ok &= sqlarc_delete(&mysql_handle, reg_db, w);
+	for (i = N_CHAR_TABLES - 1; i > 0; i--)
+		ok &= sqlarc_delete(&mysql_handle, char_tables[i], w);
+	if (!ok || !sqlarc_delete(&mysql_handle, char_tables[0], w)) // the char row last, and only when the rest is gone
+		return -1;
 	char_archive_forget_char(char_id);
 	return fame;
 }
@@ -320,6 +324,14 @@ static int archive_account(int account_id, const char* userid, const char* lastl
 	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `autotrade_shop` WHERE `account_id` = '%d'", account_id);
 	if (sqlarc_table_exists(&mysql_handle, "autotrade_shop") && q_int(&mysql_handle, q, 1) != 0)
 		return 0; // an autotrade shop is open (S.: offline players only)
+	// its things in the rental market are not archived: the account waits until they are back
+	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `rental_listing` WHERE `owner_account_id` = '%d' OR `renter_account_id` = '%d'", account_id, account_id);
+	if (sqlarc_table_exists(&mysql_handle, "rental_listing") && q_int(&mysql_handle, q, 1) != 0)
+		return 0;
+	// logged in since the list was read
+	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `%s` WHERE `account_id` = '%d' AND `lastlogin` = '%s'", login_db, account_id, lastlogin);
+	if (q_int(LH, q, 0) != 1)
+		return 0;
 
 	snprintf(q, sizeof(q), "SELECT `arc_no`,`state` FROM `arc_index` WHERE `account_id` = '%d' AND `state` IN (0,1) ORDER BY `arc_no` DESC LIMIT 1", account_id);
 	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
@@ -355,7 +367,12 @@ static int archive_account(int account_id, const char* userid, const char* lastl
 		char* p = ids;
 		while (*p) {
 			int cid = atoi(p);
-			fame += archive_remove_char(account_id, cid);
+			int f = archive_remove_char(account_id, cid);
+			if (f < 0) {
+				ShowError("[ARCHIVE] aid=%d: character %d could not be removed, finished on a later run (arc_no=%d).\n", account_id, cid, arc_no);
+				return 0;
+			}
+			fame += f;
 			while (*p && *p != ',') p++;
 			if (*p == ',') p++;
 		}
@@ -440,42 +457,49 @@ struct arc_map { int old_id, new_id; };
 // Rewrite the maker (card0 0x00FF/0x00FE, card2|card3<<16) and pet egg (card0 0xFF00, card1|card2<<16) ids of the
 // restored items in `table` WHERE <owner>, by row id (one pass over the original values: an old id can equal
 // another restored row's new id).
-static void restore_card_ids(const char* table, const char* owner, const struct arc_map* chars, int nc, const struct arc_map* pets, int np)
+static int restore_card_ids(const char* table, const char* owner, const struct arc_map* chars, int nc, const struct arc_map* pets, int np)
 {
 	char q[512];
 	MYSQL_RES* res;
 	MYSQL_ROW row;
-	int ids[2048], c0[2048], c1[2048], c2[2048], c3[2048], n = 0, i, k;
+	struct card_row { unsigned long long id; int c0, c1, c2, c3; } *rows; // id: INT UNSIGNED, past 2^31 on prod
+	int n = 0, max, i, k, ok = 1;
 
 	if (nc == 0 && np == 0)
-		return;
+		return 1;
 	snprintf(q, sizeof(q), "SELECT `id`,`card0`,`card1`,`card2`,`card3` FROM `%s` WHERE %s AND `card0` IN (255,254,-256)", table, owner);
 	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
-		return;
-	while ((row = mysql_fetch_row(res)) != NULL && n < 2048) {
-		ids[n] = atoi(row[0]); c0[n] = atoi(row[1]); c1[n] = atoi(row[2]); c2[n] = atoi(row[3]); c3[n] = atoi(row[4]);
+		return 0;
+	max = (int)mysql_num_rows(res);
+	rows = (struct card_row*)aMalloc(sizeof(*rows) * (max + 1));
+	while ((row = mysql_fetch_row(res)) != NULL && n < max) {
+		rows[n].id = strtoull(row[0], NULL, 10);
+		rows[n].c0 = atoi(row[1]); rows[n].c1 = atoi(row[2]); rows[n].c2 = atoi(row[3]); rows[n].c3 = atoi(row[4]);
 		n++;
 	}
 	mysql_free_result(res);
 	for (i = 0; i < n; i++) {
 		int lo, hi;
-		if (c0[i] == -256) { // pet egg
-			int pid = (c1[i] & 0xFFFF) | ((c2[i] & 0xFFFF) << 16);
+		if (rows[i].c0 == -256) { // pet egg
+			int pid = (rows[i].c1 & 0xFFFF) | ((rows[i].c2 & 0xFFFF) << 16);
 			for (k = 0; k < np && pets[k].old_id != pid; k++)
 				;
 			if (k == np) continue;
 			sqlarc_split_id(pets[k].new_id, &lo, &hi);
-			snprintf(q, sizeof(q), "UPDATE `%s` SET `card1` = '%d', `card2` = '%d' WHERE `id` = '%d'", table, lo, hi, ids[i]);
+			snprintf(q, sizeof(q), "UPDATE `%s` SET `card1` = '%d', `card2` = '%d' WHERE `id` = '%llu'", table, lo, hi, rows[i].id);
 		} else { // forged / brewed: the maker
-			int cid = (c2[i] & 0xFFFF) | ((c3[i] & 0xFFFF) << 16);
+			int cid = (rows[i].c2 & 0xFFFF) | ((rows[i].c3 & 0xFFFF) << 16);
 			for (k = 0; k < nc && chars[k].old_id != cid; k++)
 				;
 			if (k == nc) continue;
 			sqlarc_split_id(chars[k].new_id, &lo, &hi);
-			snprintf(q, sizeof(q), "UPDATE `%s` SET `card2` = '%d', `card3` = '%d' WHERE `id` = '%d'", table, lo, hi, ids[i]);
+			snprintf(q, sizeof(q), "UPDATE `%s` SET `card2` = '%d', `card3` = '%d' WHERE `id` = '%llu'", table, lo, hi, rows[i].id);
 		}
-		sqlarc_query(&mysql_handle, q);
+		if (!sqlarc_query(&mysql_handle, q))
+			ok = 0;
 	}
+	aFree(rows);
+	return ok;
 }
 
 // A free character name for a restored character whose name was taken meanwhile (a GM rename, the web site).
@@ -499,8 +523,8 @@ void char_archive_restore(int account_id)
 	char q[1024], t[300], w[256], ov_cid[16], ov_aid[16], ov_name[NAME_LENGTH*2+3], ov_no[16];
 	MYSQL_RES* res;
 	MYSQL_ROW row;
-	int arc_no = 0, nc = 0, np = 0, i;
-	struct arc_map chars[MAX_CHARS], homs[MAX_CHARS], pets[64];
+	int arc_no = 0, nc = 0, np = 0, maxpets, i, failed = 0;
+	struct arc_map chars[MAX_CHARS], homs[MAX_CHARS], *pets;
 	int char_pet[MAX_CHARS], char_hom[MAX_CHARS];
 	char cnames[MAX_CHARS][NAME_LENGTH];
 	int nh = 0;
@@ -516,9 +540,6 @@ void char_archive_restore(int account_id)
 		ShowError("[ARCHIVE] aid=%d: arc_no=%d is not in the archived state (a restore broke off?): not restored again, see arc_index.\n", account_id, arc_no);
 		return;
 	}
-	snprintf(q, sizeof(q), "UPDATE `arc_index` SET `state` = '3', `new_aid` = '%d' WHERE `arc_no` = '%d'", account_id, arc_no);
-	if (!sqlarc_query(&mysql_handle, q))
-		return;
 	snprintf(ov_aid, sizeof(ov_aid), "'%d'", account_id);
 	snprintf(ov_no, sizeof(ov_no), "%d", arc_no);
 
@@ -533,6 +554,13 @@ void char_archive_restore(int account_id)
 		nc++;
 	}
 	mysql_free_result(res);
+	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `arc_%s` WHERE `arc_no` = '%d'", pet_db, arc_no);
+	if ((maxpets = q_int(&mysql_handle, q, -1)) < 0)
+		return;
+	snprintf(q, sizeof(q), "UPDATE `arc_index` SET `state` = '3', `new_aid` = '%d' WHERE `arc_no` = '%d'", account_id, arc_no);
+	if (!sqlarc_query(&mysql_handle, q))
+		return;
+	pets = (struct arc_map*)aMalloc(sizeof(*pets) * (maxpets + 1));
 
 	for (i = 0; i < nc; i++) {
 		char name[NAME_LENGTH], esc[NAME_LENGTH*2+1], more[96];
@@ -551,31 +579,36 @@ void char_archive_restore(int account_id)
 		if (sqlarc_copy(&mysql_handle, char_db, t, w, over_char, 1) != 1) {
 			ShowError("[ARCHIVE] aid=%d: character %d (%s) could not be restored.\n", account_id, chars[i].old_id, cnames[i]);
 			chars[i].new_id = 0;
+			failed++;
 			continue;
 		}
 		cid = chars[i].new_id = (int)mysql_insert_id(&mysql_handle);
 		snprintf(ov_cid, sizeof(ov_cid), "'%d'", cid);
 		for (k = 1; k < N_CHAR_TABLES; k++) { // items (new row ids), skills, memo points, hotkeys, friends, quests, achievements
 			snprintf(t, sizeof(t), "arc_%s", char_tables[k]);
-			sqlarc_copy(&mysql_handle, char_tables[k], t, w, over_cid, 1);
+			if (sqlarc_copy(&mysql_handle, char_tables[k], t, w, over_cid, 1) < 0) failed++;
 		}
 		snprintf(more, sizeof(more), "`char_id` = '%d' AND `char_id` <> 0", chars[i].old_id);
 		arc_where(w, sizeof(w), arc_no, more);
 		snprintf(t, sizeof(t), "arc_%s", reg_db);
-		sqlarc_copy(&mysql_handle, reg_db, t, w, over_reg, 0);
+		if (sqlarc_copy(&mysql_handle, reg_db, t, w, over_reg, 0) < 0) failed++;
 		// pets (each gets a new id), the hatched one goes back to the character
 		snprintf(q, sizeof(q), "SELECT `pet_id` FROM `arc_%s` WHERE `arc_no` = '%d' AND `char_id` = '%d'", pet_db, arc_no, chars[i].old_id);
-		if (sqlarc_query(&mysql_handle, q) && (res = mysql_store_result(&mysql_handle)) != NULL) {
-			int olds[64], no = 0, j;
-			while ((row = mysql_fetch_row(res)) != NULL && no < 64)
+		if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
+			failed++;
+		else {
+			int *olds = (int*)aMalloc(sizeof(int) * (maxpets + 1)), no = 0, j;
+			while ((row = mysql_fetch_row(res)) != NULL && no < maxpets)
 				olds[no++] = atoi(row[0]);
 			mysql_free_result(res);
-			for (j = 0; j < no && np < 64; j++) {
+			for (j = 0; j < no && np < maxpets; j++) {
 				snprintf(more, sizeof(more), "`pet_id` = '%d'", olds[j]);
 				arc_where(w, sizeof(w), arc_no, more);
 				snprintf(t, sizeof(t), "arc_%s", pet_db);
-				if (sqlarc_copy(&mysql_handle, pet_db, t, w, over_pet, 1) != 1)
+				if (sqlarc_copy(&mysql_handle, pet_db, t, w, over_pet, 1) != 1) {
+					failed++;
 					continue;
+				}
 				pets[np].old_id = olds[j];
 				pets[np].new_id = (int)mysql_insert_id(&mysql_handle);
 				if (char_pet[i] == olds[j]) {
@@ -584,18 +617,22 @@ void char_archive_restore(int account_id)
 				}
 				np++;
 			}
+			aFree(olds);
 		}
 		// the homunculus and its skills
 		if (char_hom[i] > 0 && nh < MAX_CHARS) {
 			snprintf(more, sizeof(more), "`homun_id` = '%d'", char_hom[i]);
 			arc_where(w, sizeof(w), arc_no, more);
-			if (sqlarc_copy(&mysql_handle, "homunculus", "arc_homunculus", w, over_cid, 1) == 1) {
+			long hc = sqlarc_copy(&mysql_handle, "homunculus", "arc_homunculus", w, over_cid, 1);
+			if (hc < 0)
+				failed++;
+			else if (hc == 1) {
 				char ov_hom[16];
 				const char* over_hom[] = { "homun_id", ov_hom, NULL };
 				homs[nh].old_id = char_hom[i];
 				homs[nh].new_id = (int)mysql_insert_id(&mysql_handle);
 				snprintf(ov_hom, sizeof(ov_hom), "'%d'", homs[nh].new_id);
-				sqlarc_copy(&mysql_handle, "skill_homunculus", "arc_skill_homunculus", w, over_hom, 0);
+				if (sqlarc_copy(&mysql_handle, "skill_homunculus", "arc_skill_homunculus", w, over_hom, 0) < 0) failed++;
 				snprintf(q, sizeof(q), "UPDATE `%s` SET `homun_id` = '%d' WHERE `char_id` = '%d'", char_db, homs[nh].new_id, cid);
 				sqlarc_query(&mysql_handle, q);
 				nh++;
@@ -609,10 +646,10 @@ void char_archive_restore(int account_id)
 		const char* over_aid[] = { "account_id", ov_aid, NULL };
 		arc_where(w, sizeof(w), arc_no, NULL);
 		snprintf(t, sizeof(t), "arc_%s", storage_db);
-		sqlarc_copy(&mysql_handle, storage_db, t, w, over_aid, 1);
+		if (sqlarc_copy(&mysql_handle, storage_db, t, w, over_aid, 1) < 0) failed++;
 		arc_where(w, sizeof(w), arc_no, "`char_id` = 0");
 		snprintf(t, sizeof(t), "arc_%s", reg_db);
-		sqlarc_copy(&mysql_handle, reg_db, t, w, over_aid, 0);
+		if (sqlarc_copy(&mysql_handle, reg_db, t, w, over_aid, 0) < 0) failed++;
 	}
 	// maker and pet ids in the restored items
 	{
@@ -623,11 +660,16 @@ void char_archive_restore(int account_id)
 				p += snprintf(owner + p, sizeof(owner) - p, "%s%d", p ? "," : "`char_id` IN (", chars[i].new_id);
 		if (p) {
 			snprintf(owner + p, sizeof(owner) - p, ")");
-			restore_card_ids(inventory_db, owner, chars, nc, pets, np);
-			restore_card_ids(cart_db, owner, chars, nc, pets, np);
+			failed += !restore_card_ids(inventory_db, owner, chars, nc, pets, np);
+			failed += !restore_card_ids(cart_db, owner, chars, nc, pets, np);
 		}
 		snprintf(owner, sizeof(owner), "`account_id` = '%d'", account_id);
-		restore_card_ids(storage_db, owner, chars, nc, pets, np);
+		failed += !restore_card_ids(storage_db, owner, chars, nc, pets, np);
+	}
+	aFree(pets);
+	if (failed) { // the archive rows are the only copy of what is missing: they stay, for an admin
+		ShowError("[ARCHIVE] aid=%d arc_no=%d: restored with %d errors (see the SQL errors above); the archive rows are kept, state 3.\n", account_id, arc_no, failed);
+		return;
 	}
 	archive_drop_rows(arc_no);
 	snprintf(q, sizeof(q), "UPDATE `arc_index` SET `state` = '2', `restored_at` = NOW() WHERE `arc_no` = '%d'", arc_no);
@@ -642,5 +684,5 @@ int char_archive_name_taken(const char* esc_name)
 	if (!archive_ready)
 		return 0;
 	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `arc_%s` WHERE `name` = '%s'", char_db, esc_name);
-	return q_int(&mysql_handle, q, 0) > 0;
+	return q_int(&mysql_handle, q, 1) > 0; // a DB error: taken
 }

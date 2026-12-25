@@ -16,6 +16,7 @@
 //
 // Header-only (like sqlid.h): each server includes it in one .c file.
 #include <mysql.h>
+#include <mysqld_error.h>
 #include <stdio.h>
 #include <string.h>
 #include "../common/showmsg.h"
@@ -39,7 +40,7 @@ static int sqlarc_query(MYSQL* h, const char* q)
 	return 1;
 }
 
-// Columns of `table`; 0 when it does not exist (or the query failed).
+// Columns of `table`; 0 when it does not exist, -1 when the query failed.
 static int sqlarc_get_cols(MYSQL* h, const char* table, struct sqlarc_cols* c)
 {
 	char q[256];
@@ -48,10 +49,14 @@ static int sqlarc_get_cols(MYSQL* h, const char* table, struct sqlarc_cols* c)
 	c->n = 0;
 	c->autoinc[0] = '\0';
 	snprintf(q, sizeof(q), "SHOW COLUMNS FROM `%s`", table);
-	if (mysql_query(h, q)) // a missing table is normal here (an optional table): no error output
-		return 0;
+	if (mysql_query(h, q)) {
+		if (mysql_errno(h) == ER_NO_SUCH_TABLE)
+			return 0; // normal here (an optional table): no error output
+		ShowSQL("DB error - %s\n", mysql_error(h));
+		return -1;
+	}
 	if ((res = mysql_store_result(h)) == NULL)
-		return 0;
+		return -1;
 	while ((row = mysql_fetch_row(res)) != NULL && c->n < SQLARC_MAX_COLS) {
 		snprintf(c->name[c->n], SQLARC_COL_LEN, "%s", row[0]);
 		if (row[5] && strstr(row[5], "auto_increment"))
@@ -93,7 +98,7 @@ static int sqlarc_ensure(MYSQL* h, const char* table)
 	if (sqlarc_get_cols(h, arc, &c) > 0)
 		return sqlarc_has_col(&c, "arc_no");
 	snprintf(q, sizeof(q), "CREATE TABLE `%s` LIKE `%s`", arc, table);
-	if (!sqlarc_query(h, q) || !sqlarc_get_cols(h, arc, &c))
+	if (!sqlarc_query(h, q) || sqlarc_get_cols(h, arc, &c) <= 0)
 		return 0;
 	if (c.autoinc[0]) { // keep the column, lose AUTO_INCREMENT (it needs a key, and the keys go below)
 		snprintf(q, sizeof(q), "SHOW COLUMNS FROM `%s` WHERE `Field` = '%s'", arc, c.autoinc);
@@ -143,8 +148,11 @@ static long sqlarc_copy(MYSQL* h, const char* dst, const char* src, const char* 
 	static char cols[6144], vals[8192];
 	int i, j, first = 1;
 
-	if (!sqlarc_get_cols(h, dst, &d) || !sqlarc_get_cols(h, src, &s))
-		return 0; // an optional table that is not there: nothing to copy
+	i = sqlarc_get_cols(h, src, &s);
+	if (i <= 0)
+		return i; // 0: an optional table that is not there, nothing to copy
+	if (sqlarc_get_cols(h, dst, &d) <= 0)
+		return -1; // rows with nowhere to go: the caller must not delete them
 	pc = cols; pv = vals;
 	*pc = *pv = '\0';
 	for (i = 0; i < d.n; i++) {
@@ -173,8 +181,10 @@ static long sqlarc_copy(MYSQL* h, const char* dst, const char* src, const char* 
 static int sqlarc_delete(MYSQL* h, const char* table, const char* where)
 {
 	char q[1024];
-	if (!sqlarc_table_exists(h, table))
-		return 1;
+	struct sqlarc_cols c;
+	int n = sqlarc_get_cols(h, table, &c);
+	if (n <= 0)
+		return n == 0;
 	snprintf(q, sizeof(q), "DELETE FROM `%s` WHERE %s", table, where);
 	return sqlarc_query(h, q);
 }

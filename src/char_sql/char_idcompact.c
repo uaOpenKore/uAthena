@@ -54,14 +54,17 @@ struct idkind {
 	int base;             // first number (accounts: ids below it are not moved)
 	bool keep_below;      // accounts: the server accounts below base keep their ids
 	bool in_login_db;     // the table is in the login database
-	const char* refs[8];  // the column names that hold this kind's ids anywhere ("" = only table.pk)
+	const char* refs[12]; // the column names that hold this kind's ids anywhere ("" = only table.pk)
 	int cards;
 	// filled in:
-	int total, moved, max_old, max_new;
+	int total, moved;
+	unsigned int max_old, max_new;
 };
 static struct idkind kinds[] = {
-	{ "acc", NULL /*login*/, "account_id", START_ACCOUNT_NUM, true, true, { "account_id", "friend_account", "leader_id", "arc_new_aid", "new_aid" }, CARDS_NONE },
-	{ "chr", NULL /*char*/, "char_id", START_CHAR_NUM, false, false, { "char_id", "partner_id", "father", "mother", "child", "friend_id", "leader_char" }, CARDS_MAKER },
+	{ "acc", NULL /*login*/, "account_id", START_ACCOUNT_NUM, true, true, { "account_id", "friend_account", "leader_id", "arc_new_aid", "new_aid",
+		"owner_account_id", "renter_account_id" /*rental_listing*/, "to_account_id", "from_account_id" /*mail*/ }, CARDS_NONE },
+	{ "chr", NULL /*char*/, "char_id", START_CHAR_NUM, false, false, { "char_id", "partner_id", "father", "mother", "child", "friend_id", "leader_char",
+		"owner_char_id", "renter_char_id" /*rental_listing*/ }, CARDS_MAKER },
 	{ "gld", "guild", "guild_id", 1, false, false, { "guild_id", "alliance_id" }, CARDS_NONE },
 	{ "pty", "party", "party_id", 1, false, false, { "party_id" }, CARDS_NONE },
 	{ "pet", "pet", "pet_id", 1, false, false, { "pet_id" }, CARDS_EGG },
@@ -79,7 +82,8 @@ static struct idkind kinds[] = {
 // "table.column" (or ".column": any table) whose dangling ids are set to 0 instead of deleting the row.
 static const char* zero_refs[] = { ".partner_id", ".father", ".mother", ".child", ".leader_id", ".leader_char",
 	"guild.char_id", "char.guild_id", "char.party_id", "char.pet_id", "char.homun_id", "guild_castle.guild_id",
-	"pet.account_id", "pet.char_id", "mercenary_owner.merc_id", ".arc_new_aid", ".new_aid", NULL };
+	"pet.account_id", "pet.char_id", "mercenary_owner.merc_id", ".arc_new_aid", ".new_aid",
+	".owner_account_id", ".renter_account_id", ".owner_char_id", ".renter_char_id", ".from_account_id", NULL };
 // tables whose rows are never deleted for a dangling id: a dangling id there stops the whole compaction
 static const char* keep_tables[] = { "login", "char", "guild", "party", NULL };
 
@@ -136,16 +140,17 @@ static bool skip_table(const char* t)
 	return !strcmp(t, "mapreg") || !strcmp(t, "ragsrvinfo") || !strcmp(t, "sstatus") || !strcmp(t, "ipbanlist");
 }
 
-// Find the id columns of one database.
-static void scan_db(MYSQL* h, bool login_db, bool both_same)
+// Find the id columns of one database. false = not all of them are known: nothing may be renumbered then.
+static bool scan_db(MYSQL* h, bool login_db, bool both_same)
 {
 	char q[512];
 	MYSQL_RES* res;
 	MYSQL_ROW row;
 	int k, r;
 	snprintf(q, sizeof(q), "SELECT `table_name`, `column_name` FROM information_schema.columns WHERE `table_schema` = DATABASE() ORDER BY `table_name`, `ordinal_position`");
+	bool ok = true;
 	if (!sqlarc_query(h, q) || (res = mysql_store_result(h)) == NULL)
-		return;
+		return false;
 	while ((row = mysql_fetch_row(res)) != NULL) {
 		const char* t = row[0];
 		const char* c = row[1];
@@ -157,7 +162,9 @@ static void scan_db(MYSQL* h, bool login_db, bool both_same)
 			int i;
 			for (i = 0; i < ncardtabs && strcmp(cardtabs[i].table, t); i++)
 				;
-			if (i == ncardtabs && ncardtabs < 32) {
+			if (i == ncardtabs && ncardtabs >= 32)
+				ok = false;
+			else if (i == ncardtabs) {
 				snprintf(cardtabs[ncardtabs].table, sizeof(cardtabs[0].table), "%s", t);
 				cardtabs[ncardtabs++].login_db = login_db;
 			}
@@ -167,13 +174,17 @@ static void scan_db(MYSQL* h, bool login_db, bool both_same)
 			bool match = false;
 			if (!strcmp(t, kinds[k].table) && !strcmp(c, kinds[k].pk))
 				match = true;
-			for (r = 0; !match && r < 8 && kinds[k].refs[r]; r++)
+			for (r = 0; !match && r < 12 && kinds[k].refs[r]; r++)
 				match = kinds[k].refs[r][0] && !strcmp(kinds[k].refs[r], c);
-			if (!match || ncols >= 256)
+			if (!match)
 				continue;
 			// the login database (when it is another one) only has the account map
 			if (login_db && (both_same || k != 0))
 				continue;
+			if (ncols >= 256) {
+				ok = false;
+				break;
+			}
 			snprintf(cols[ncols].table, sizeof(cols[0].table), "%s", t);
 			snprintf(cols[ncols].col, sizeof(cols[0].col), "%s", c);
 			cols[ncols].kind = k;
@@ -185,6 +196,7 @@ static void scan_db(MYSQL* h, bool login_db, bool both_same)
 		}
 	}
 	mysql_free_result(res);
+	return ok;
 }
 
 // Build idc_<kind> (o -> n) in database h from the ids in `ids`.
@@ -260,8 +272,8 @@ static bool build_kind(MYSQL* lh, bool same, struct idkind* k)
 			k->moved++;
 	}
 	k->total = n;
-	k->max_old = n ? (int)ids[n-1] : 0;
-	k->max_new = n ? (int)news[n-1] : 0;
+	k->max_old = n ? ids[n-1] : 0;
+	k->max_new = n ? news[n-1] : 0;
 	if (!write_map(&mysql_handle, k, ids, news, n) || (!same && k->in_login_db && !write_map(lh, k, ids, news, n))) {
 		aFree(ids); aFree(news);
 		return false;
@@ -347,9 +359,11 @@ void char_idcompact_run(void)
 			drop_maps(lh, same);
 			return;
 		}
-	scan_db(&mysql_handle, false, same);
-	if (!same)
-		scan_db(lh, true, same);
+	if (!scan_db(&mysql_handle, false, same) || (!same && !scan_db(lh, true, same))) {
+		ShowError("[IDCOMPACT] the id columns could not all be read: nothing changed.\n");
+		drop_maps(lh, same);
+		return;
+	}
 
 	// how many rows each column would change / points at missing ids
 	for (i = 0; i < ncols; i++) {
@@ -358,12 +372,14 @@ void char_idcompact_run(void)
 		const char* kn = kinds[c->kind].name;
 		bool own = !strcmp(c->table, kinds[c->kind].table) && !strcmp(c->col, kinds[c->kind].pk);
 		snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `%s` WHERE `%s` IN (SELECT `o` FROM `idc_%s` WHERE `n` <> `o`)", c->table, c->col, kn);
-		c->moved = q_ll(h, q, 0);
+		if ((c->moved = q_ll(h, q, -1)) < 0)
+			break;
 		moved_rows += c->moved;
 		if (own)
 			continue;
 		snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `%s` WHERE `%s` <> 0 AND `%s` NOT IN (SELECT `o` FROM `idc_%s`)", c->table, c->col, c->col, kn);
-		c->orphans = q_ll(h, q, 0);
+		if ((c->orphans = q_ll(h, q, -1)) < 0)
+			break;
 		if (c->orphans > 0) {
 			ShowInfo("[IDCOMPACT] %s.%s: %lld rows point at %s ids that do not exist -> %s.\n", c->table, c->col, c->orphans, kn,
 				c->zero ? "set to 0" : is_keep_table(c->table) ? "STOP (never deleted here)" : "deleted");
@@ -376,9 +392,14 @@ void char_idcompact_run(void)
 			}
 		}
 	}
+	if (i < ncols) { // an uncounted column would keep its old ids
+		ShowError("[IDCOMPACT] %s.%s could not be read: nothing changed.\n", cols[i].table, cols[i].col);
+		drop_maps(lh, same);
+		return;
+	}
 	for (k = 0; k < N_KINDS; k++)
 		if (kinds[k].total)
-			ShowInfo("[IDCOMPACT] %s (%s.%s): %d ids, %d to move, max %d -> %d.\n", kinds[k].name, kinds[k].table, kinds[k].pk,
+			ShowInfo("[IDCOMPACT] %s (%s.%s): %d ids, %d to move, max %u -> %u.\n", kinds[k].name, kinds[k].table, kinds[k].pk,
 				kinds[k].total, kinds[k].moved, kinds[k].max_old, kinds[k].max_new);
 	ShowInfo("[IDCOMPACT] %d id columns, %d item tables; %lld rows to rewrite, %lld rows with missing ids to delete.\n",
 		ncols, ncardtabs, moved_rows, orphans);
@@ -398,9 +419,11 @@ void char_idcompact_run(void)
 	// rolls all of it back. AUTO_INCREMENT (an ALTER, which commits) comes after.
 	{
 	int failed = 0;
-	sqlarc_query(&mysql_handle, "START TRANSACTION");
-	if (!same)
-		sqlarc_query(lh, "START TRANSACTION");
+	if (!sqlarc_query(&mysql_handle, "START TRANSACTION") || (!same && !sqlarc_query(lh, "START TRANSACTION"))) {
+		sqlarc_query(&mysql_handle, "ROLLBACK");
+		drop_maps(lh, same);
+		return;
+	}
 	// 1. dangling ids: 0 or the row goes
 	for (i = 0; i < ncols; i++) {
 		struct idcol* c = &cols[i];
@@ -454,9 +477,15 @@ void char_idcompact_run(void)
 		ShowError("[IDCOMPACT] %d statements failed: everything rolled back (on InnoDB tables), the ids stay as they were.\n", failed);
 		return;
 	}
-	sqlarc_query(&mysql_handle, "COMMIT");
-	if (!same)
-		sqlarc_query(lh, "COMMIT");
+	if (!sqlarc_query(&mysql_handle, "COMMIT")) {
+		if (!same)
+			sqlarc_query(lh, "ROLLBACK");
+		drop_maps(lh, same);
+		ShowError("[IDCOMPACT] the changes were not committed: the ids stay as they were.\n");
+		return;
+	}
+	if (!same && !sqlarc_query(lh, "COMMIT"))
+		ShowError("[IDCOMPACT] the login database did not commit: its account ids are the OLD ones, restore both databases from the dump.\n");
 	}
 	// 4. AUTO_INCREMENT = MAX+1 in every table that has one
 	drop_maps(lh, same);
