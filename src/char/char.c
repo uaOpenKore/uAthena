@@ -14,6 +14,7 @@
 #include "../common/version.h"
 #include "../common/playlimit.h"
 #include "../common/attacklog.h"
+#include "../common/loginask.h"
 
 #include "inter.h"
 #include "int_guild.h"
@@ -116,6 +117,7 @@ struct char_session_data{
 	char email[40]; // e-mail (default: a@a.com) by [Yor]
 	time_t connect_until_time; // # of seconds 1/1/1970 (timestamp): Validity limit of the account (0 = unlimited)
 	t_tick at_sel_tick;   // [autotrade] when a char select started waiting for its character's shop to leave (0 = none)
+	unsigned authed : 1; // char_auth_ok let this login through (char list sent)
 	unsigned at_sel_wait : 1; // [autotrade] a char_select_at_timer is pending for this session
 };
 
@@ -128,6 +130,7 @@ struct {
 	time_t connect_until_time; // # of seconds 1/1/1970 (timestamp): Validity limit of the account (0 = unlimited)
 } auth_fifo[AUTH_FIFO_SIZE];
 int auth_fifo_pos = 0;
+static struct loginask_queue login_asked; // [loginask] 0x2712 sent, 0x2713 not here yet
 
 int char_id_count = START_CHAR_NUM;
 struct character_data *char_dat;
@@ -2210,6 +2213,7 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 		}
 		character->fd = fd;
 	}
+	sd->authed = 1;
 	if (login_fd > 0) {
 		// request to login-server to obtain e-mail/time limit
 		WFIFOHEAD(login_fd,6);
@@ -2222,6 +2226,8 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 }
 
 int send_accounts_tologin(int tid, t_tick tick, intptr_t id, intptr_t data);
+
+int parse_char(int fd);
 
 int parse_fromlogin(int fd)
 {
@@ -2236,6 +2242,7 @@ int parse_fromlogin(int fd)
 		if (fd == login_fd) {
 			ShowWarning("Connection to login-server lost (connection #%d).\n", fd);
 			login_fd = -1;
+			loginask_clear(&login_asked);
 		}
 		do_close(fd);
 		return 0;
@@ -2277,13 +2284,19 @@ int parse_fromlogin(int fd)
 			if (RFIFOREST(fd) < 51)
 				return 0;
 
-			for(i = 0; i < fd_max && !(
-				session[i] &&
-				(sd = (struct char_session_data*)session[i]->session_data) &&
-				sd->account_id == RFIFOL(fd,2))
-				; i++);
+			// [loginask] To the connection that asked, if it is still there: another connection that named the same
+			// account must not get the confirmation (it was "the first one of the account that is not in yet").
+			sd = NULL;
+			{
+				struct loginask ask;
+				i = loginask_pop(&login_asked, RFIFOL(fd,2), &ask) ? ask.fd : -1;
+				if (i >= 0 && session_isActive(i) && session[i]->func_parse == parse_char &&
+					(sd = (struct char_session_data*)session[i]->session_data) != NULL &&
+					(sd->authed || sd->account_id != ask.account_id || sd->login_id1 != ask.login_id1 || sd->login_id2 != ask.login_id2))
+					sd = NULL;
+			}
 
-			if (i < fd_max) {
+			if (sd != NULL) {
 				if (RFIFOB(fd,6) != 0) {
 					WFIFOHEAD(i,3);
 					WFIFOW(i,0) = 0x6c;
@@ -2306,7 +2319,7 @@ int parse_fromlogin(int fd)
 				return 0;
 			for(i = 0; i < fd_max; i++) {
 				if (session[i] && (sd = (struct char_session_data*)session[i]->session_data)) {
-					if (sd->account_id == RFIFOL(fd,2)) {
+					if (sd->authed && sd->account_id == RFIFOL(fd,2)) {
 						memcpy(sd->email, RFIFOP(fd,6), 40);
 						if (e_mail_check(sd->email) == 0)
 							strncpy(sd->email, "a@a.com", 40); // default e-mail
@@ -2696,7 +2709,7 @@ int parse_fromlogin(int fd)
 					struct char_session_data *tsd;
 					int i;
 					for(i = 0; i < fd_max; i++) {
-						if (session[i] && (tsd = (struct char_session_data*)session[i]->session_data) && tsd->account_id == aid)
+						if (session[i] && (tsd = (struct char_session_data*)session[i]->session_data) && tsd->authed && tsd->account_id == aid)
 						{
 							WFIFOHEAD(i,3);
 							WFIFOW(i,0) = 0x81;
@@ -3713,7 +3726,7 @@ int parse_char(int fd)
 		if (sd != NULL)
 		{
 			struct online_char_data* data = idb_get(online_char_db, sd->account_id);
-			if (!data || data->server== -1) //If it is not in any server, send it offline. [Skotlex]
+			if (sd->authed && (!data || data->server== -1)) //If it is not in any server, send it offline. [Skotlex]
 				set_char_offline(99,sd->account_id);
 			if (data && data->fd == fd)
 				data->fd = -1;
@@ -3725,7 +3738,8 @@ int parse_char(int fd)
 	while(RFIFOREST(fd) >= 2)
 	{
 		//For use in packets that depend on an sd being present [Skotlex]
-		#define FIFOSD_CHECK(rest) { if(RFIFOREST(fd) < rest) return 0; if (sd==NULL) { RFIFOSKIP(fd,rest); return 0; } }
+		// ...and let in: the session data exists from 0x65 on, before the login-server confirmed the login ids
+		#define FIFOSD_CHECK(rest) { if(RFIFOREST(fd) < rest) return 0; if (sd==NULL || !sd->authed) { RFIFOSKIP(fd,rest); return 0; } }
 
 		cmd = RFIFOW(fd,0);
 		switch(cmd)
@@ -3774,7 +3788,7 @@ int parse_char(int fd)
 				auth_fifo[i].delflag = 1;
 				char_auth_ok(fd, sd);
 			} else { // authentication not found
-				if (login_fd > 0) { // don't send request if no login-server
+				if (login_fd > 0 && loginask_push(&login_asked, fd, sd->account_id, sd->login_id1, sd->login_id2)) { // don't send request if no login-server
 					WFIFOHEAD(login_fd,19);
 					WFIFOW(login_fd,0) = 0x2712; // ask login-server to authentify an account
 					WFIFOL(login_fd,2) = sd->account_id;
