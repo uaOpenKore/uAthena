@@ -980,23 +980,27 @@ struct Damage battle_calc_misc_attack(struct block_list *src,struct block_list *
 //For quick div adjustment.
 #define damage_div_fix(dmg, div) { if (div > 1) (dmg)*=div; else if (div < 0) (div)*=-1; }
 /*==========================================
- * battle_calc_weapon_attack (by Skotlex)
+ * The parts of battle_calc_weapon_attack, in the order they run. Each reads the hit from struct weapon_attack
+ * and changes wd (the result) and flag.
  *------------------------------------------*/
-static struct Damage battle_calc_weapon_attack(
-	struct block_list *src,struct block_list *target,int skill_num,int skill_lv,int wflag)
-{
-	unsigned short skillratio = 100;	//Skill dmg modifiers.
-	short skill=0;
-	short s_ele, s_ele_, t_class;
-	short i, nk;
-	int streak_steps; // [streak] «Натиск» steps this hit gets
-
-	struct map_session_data *sd, *tsd;
-	struct Damage wd;
-	struct status_change *sc = status_get_sc(src);
-	struct status_change *tsc = status_get_sc(target);
-	struct status_data *sstatus = status_get_status_data(src);
-	struct status_data *tstatus = status_get_status_data(target);
+struct weapon_attack {
+	struct block_list *src;
+	struct block_list *target;
+	struct map_session_data *sd;
+	struct map_session_data *tsd;
+	struct status_change *sc;
+	struct status_change *tsc;
+	struct status_data *sstatus;
+	struct status_data *tstatus;
+	int skill_num;
+	int skill_lv;
+	int wflag;
+	short nk;
+	short s_ele;
+	short s_ele_;
+	short t_class;
+	int streak_steps;
+	struct Damage wd; // the result
 	struct {
 		unsigned hit : 1; //the attack Hit? (not a miss)
 		unsigned cri : 1;		//Critical hit
@@ -1010,87 +1014,59 @@ static struct Damage battle_calc_weapon_attack(
 		unsigned lh : 1;		//Attack considers left hand (wd.damage2)
 		unsigned weapon : 1; //It's a weapon attack (consider VVS, and all that)
 	}	flag;
+};
 
-	memset(&wd,0,sizeof(wd));
-	memset(&flag,0,sizeof(flag));
+//Assuming that 99% of the cases we will not need to check for the wa->flag.rh... we don't.
+//ATK_RATE scales the damage. 100 = no change. 50 is halved, 200 is doubled, etc
+#define ATK_RATE( a ) { wa->wd.damage= wa->wd.damage*(a)/100 ; if(wa->flag.lh) wa->wd.damage2= wa->wd.damage2*(a)/100; }
+#define ATK_RATE2( a , b ) { wa->wd.damage= wa->wd.damage*(a)/100 ; if(wa->flag.lh) wa->wd.damage2= wa->wd.damage2*(b)/100; }
+//Adds dmg%. 100 = +100% (double) damage. 10 = +10% damage
+#define ATK_ADDRATE( a ) { wa->wd.damage+= wa->wd.damage*(a)/100 ; if(wa->flag.lh) wa->wd.damage2+= wa->wd.damage2*(a)/100; }
+#define ATK_ADDRATE2( a , b ) { wa->wd.damage+= wa->wd.damage*(a)/100 ; if(wa->flag.lh) wa->wd.damage2+= wa->wd.damage2*(b)/100; }
+//Adds an absolute value to damage. 100 = +100 damage
+#define ATK_ADD( a ) { wa->wd.damage+= a; if (wa->flag.lh) wa->wd.damage2+= a; }
+#define ATK_ADD2( a , b ) { wa->wd.damage+= a; if (wa->flag.lh) wa->wd.damage2+= b; }
 
-	if(src==NULL || target==NULL)
-	{
-		nullpo_info(NLP_MARK);
-		return wd;
-	}
-	//Initial flag
-	flag.rh=1;
-	flag.weapon=1;
-	flag.infdef=(tstatus->mode&MD_PLANT?1:0);
-
-	//Initial Values
-	wd.type=0; //Normal attack
-	wd.div_=skill_num?skill_get_num(skill_num,skill_lv):1;
-	if (skill_num == LK_SPIRALPIERCE && src->type == BL_MOB && wd.div_ > 0)
-		wd.div_ *= -1; //Monsters use their full ATK here, not the weapon weight: show the hits, do not multiply by them.
-	wd.amotion=(skill_num && skill_get_inf(skill_num)&INF_GROUND_SKILL)?0:sstatus->amotion; //Amotion should be 0 for ground skills.
-	if(skill_num == KN_AUTOCOUNTER)
-		wd.amotion >>= 1;
-	wd.dmotion=tstatus->dmotion;
-	wd.blewcount=skill_get_blewcount(skill_num,skill_lv);
-	wd.flag = BF_WEAPON; //Initial Flag
-	wd.flag|= skill_num?BF_SKILL:BF_NORMAL;
-	wd.dmg_lv=ATK_DEF;	//This assumption simplifies the assignation later
-	nk = skill_get_nk(skill_num);
-	flag.hit	= nk&NK_IGNORE_FLEE?1:0;
-	flag.idef = flag.idef2 = nk&NK_IGNORE_DEF?1:0;
-
-	if (sc && !sc->count)
-		sc = NULL; //Skip checking as there are no status changes active.
-	if (tsc && !tsc->count)
-		tsc = NULL; //Skip checking as there are no status changes active.
-
-	BL_CAST(BL_PC, src, sd);
-	BL_CAST(BL_PC, target, tsd);
-
-	streak_steps = battle_streak_steps(src, target, skill_num); // [streak] decided for hits and misses alike
-
-	if(sd)
-		wd.blewcount += battle_blewcount_bonus(sd, skill_num);
-
-	//Set miscellaneous data that needs be filled regardless of hit/miss
-	if(
-		(sd && sd->state.arrow_atk) ||
-		(!sd && ((skill_num && skill_get_ammotype(skill_num)) || sstatus->rhw.range>3))
-	)
-		flag.arrow = 1;
+// What the skill itself changes: range, number of hits, knockback, arrow, always critical
+static void weapon_attack_skill_flags(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
 
 	if(skill_num){
-		wd.flag |= battle_range_type(src, target, skill_num, skill_lv);
+		wa->wd.flag |= battle_range_type(src, target, skill_num, skill_lv);
 		switch(skill_num)
 		{
 			case MO_FINGEROFFENSIVE:
 				if(sd) {
 					if (battle_config.finger_offensive_type)
-						wd.div_ = 1;
+						wa->wd.div_ = 1;
 					else
-						wd.div_ = sd->spiritball_old;
+						wa->wd.div_ = sd->spiritball_old;
 				}
 				break;
 			case HT_PHANTASMIC:
 				//Since these do not consume ammo, they need to be explicitly set as arrow attacks.
-				flag.arrow = 1;
+				wa->flag.arrow = 1;
 				break;
 
 			case CR_SHIELDBOOMERANG:
 			case PA_SHIELDCHAIN:
-				flag.weapon = 0;
+				wa->flag.weapon = 0;
 				break;
 
 			case KN_PIERCE:
 			case ML_PIERCE: // [Backport] merc
-				wd.div_= (wd.div_>0?tstatus->size+1:-(tstatus->size+1));
+				wa->wd.div_= (wa->wd.div_>0?tstatus->size+1:-(tstatus->size+1));
 				break;
 
 			case TF_DOUBLE: //For NPC used skill.
 			case GS_CHAINACTION:
-				wd.type = 0x08;
+				wa->wd.type = 0x08;
 				break;
 
 			case GS_GROUNDDRIFT:
@@ -1099,54 +1075,61 @@ static struct Damage battle_calc_weapon_attack(
 			case MS_BOWLINGBASH: // [Backport] merc
 			case MO_BALKYOUNG:
 			case TK_TURNKICK:
-				wd.blewcount=0;
+				wa->wd.blewcount=0;
 				break;
 
 			case KN_AUTOCOUNTER:
-				wd.flag=(wd.flag&~BF_SKILLMASK)|BF_NORMAL;
+				wa->wd.flag=(wa->wd.flag&~BF_SKILLMASK)|BF_NORMAL;
 				break;
 
 			case NPC_CRITICALSLASH:
-				flag.cri = 1; //Always critical skill.
+				wa->flag.cri = 1; //Always critical skill.
 				break;
 		}
 	} else //Range for normal attacks.
-		wd.flag |= flag.arrow?BF_LONG:BF_SHORT;
+		wa->wd.flag |= wa->flag.arrow?BF_LONG:BF_SHORT;
+}
 
-	if (!skill_num && tstatus->flee2 && rnd()%1000 < tstatus->flee2)
-	{	//Check for Lucky Dodge
-		wd.type=0x0b;
-		wd.dmg_lv=ATK_LUCKY;
-		if (wd.div_ < 0) wd.div_*=-1;
-		return wd;
-	}
+// Element of the hit: s_ele is the right hand's, s_ele_ the left hand's
+static void weapon_attack_element(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	struct status_data *sstatus = wa->sstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
+	int wflag = wa->wflag;
 
-	t_class = status_get_class(target);
-	s_ele = s_ele_ = skill_get_pl(skill_num, skill_lv);
-	if (!skill_num || s_ele == -1) { //Take weapon's element
-		s_ele = sstatus->rhw.ele;
-		s_ele_ = sstatus->lhw?sstatus->lhw->ele:0;
-		if (flag.arrow && sd && sd->arrow_ele)
-			s_ele = sd->arrow_ele;
-	} else if (s_ele == -2) { //Use enchantment's element
-		s_ele = s_ele_ = status_get_attack_sc_element(src,sc);
+	wa->t_class = status_get_class(target);
+	wa->s_ele = wa->s_ele_ = skill_get_pl(skill_num, skill_lv);
+	if (!skill_num || wa->s_ele == -1) { //Take weapon's element
+		wa->s_ele = sstatus->rhw.ele;
+		wa->s_ele_ = sstatus->lhw?sstatus->lhw->ele:0;
+		if (wa->flag.arrow && sd && sd->arrow_ele)
+			wa->s_ele = sd->arrow_ele;
+	} else if (wa->s_ele == -2) { //Use enchantment's element
+		wa->s_ele = wa->s_ele_ = status_get_attack_sc_element(src,sc);
 	}
 	if (skill_num == GS_GROUNDDRIFT)
-		s_ele = s_ele_ = wflag; //element comes in flag.
+		wa->s_ele = wa->s_ele_ = wflag; //element comes in flag.
+}
 
-	if(!skill_num)
-	{	//Skills ALWAYS use ONLY your right-hand weapon (tested on Aegis 10.2)
-		if (sd && sd->weapontype1 == 0 && sd->weapontype2 > 0)
-		{
-			flag.rh=0;
-			flag.lh=1;
-		}
-		if (sstatus->lhw && sstatus->lhw->atk)
-			flag.lh=1;
-	}
+// Critical hit roll
+static void weapon_attack_critical(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct map_session_data *sd = wa->sd;
+	struct map_session_data *tsd = wa->tsd;
+	struct status_change *tsc = wa->tsc;
+	struct status_data *sstatus = wa->sstatus;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
 
 	//Check for critical
-	if(!flag.cri && sstatus->cri &&
+	if(!wa->flag.cri && sstatus->cri &&
 		(!skill_num ||
 		skill_num == KN_AUTOCOUNTER ||
 		skill_num == SN_SHARPSHOOTING ||
@@ -1157,7 +1140,7 @@ static struct Damage battle_calc_weapon_attack(
 		if (sd)
 		{
 			cri+= sd->critaddrace[tstatus->race];
-			if(flag.arrow)
+			if(wa->flag.arrow)
 				cri += sd->arrow_cri;
 			if(sd->status.weapon == W_KATAR)
 				cri <<=1;
@@ -1165,7 +1148,7 @@ static struct Damage battle_calc_weapon_attack(
 		//The official equation is *2, but that only applies when sd's do critical.
 		//Therefore, we use the old value 3 on cases when an sd gets attacked by a mob
 		cri -= tstatus->luk*(!sd&&tsd?3:2);
-		
+	
 		if(tsc)
 		{
 			if (tsc->data[SC_SLEEP].timer!=-1 )
@@ -1176,7 +1159,7 @@ static struct Damage battle_calc_weapon_attack(
 			case KN_AUTOCOUNTER:
 				if(battle_config.auto_counter_type &&
 					(battle_config.auto_counter_type&src->type))
-					flag.cri = 1;
+					wa->flag.cri = 1;
 				else
 					cri <<= 1;
 				break;
@@ -1191,42 +1174,66 @@ static struct Damage battle_calc_weapon_attack(
 		if(tsd && tsd->critical_def)
 			cri = cri*(100-tsd->critical_def)/100;
 		if (rnd()%1000 < cri)
-			flag.cri= 1;
+			wa->flag.cri= 1;
 	}
-	if (flag.cri)
+}
+
+// Hits that cannot miss: criticals, Perfect Hit, some skills and statuses
+static void weapon_attack_sure_hit(struct weapon_attack *wa)
+{
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	struct status_change *tsc = wa->tsc;
+	int skill_num = wa->skill_num;
+	int wflag = wa->wflag;
+
+	if (wa->flag.cri)
 	{
-		wd.type = 0x0a;
-		flag.idef = flag.idef2 = flag.hit = 1;
+		wa->wd.type = 0x0a;
+		wa->flag.idef = wa->flag.idef2 = wa->flag.hit = 1;
 	} else {	//Check for Perfect Hit
 		if(sd && sd->perfect_hit > 0 && rnd()%100 < sd->perfect_hit)
-			flag.hit = 1;
+			wa->flag.hit = 1;
 		if (sc && sc->data[SC_FUSION].timer != -1) {
-			flag.hit = 1; //SG_FUSION always hit [Komurka]
-			flag.idef = flag.idef2 = 1; //def ignore [Komurka]
+			wa->flag.hit = 1; //SG_FUSION always hit [Komurka]
+			wa->flag.idef = wa->flag.idef2 = 1; //def ignore [Komurka]
 		}
-		if (skill_num && !flag.hit)
+		if (skill_num && !wa->flag.hit)
 			switch(skill_num)
 			{
 				case AS_SPLASHER:
 					if (wflag) // Always hits the one exploding.
 						break;
-					flag.hit = 1;
+					wa->flag.hit = 1;
 					break;
 				case CR_SHIELDBOOMERANG:
 					if (sc && sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_CRUSADER)
-						flag.hit = 1;
+						wa->flag.hit = 1;
 					break;
 				case 0:
 					//If flag, this is splash damage from Baphomet Card and it always hits.
 					if (wflag)
-						flag.hit = 1;
+						wa->flag.hit = 1;
 					break;
 			}
-		if (tsc && !flag.hit && tsc->opt1 && tsc->opt1 != OPT1_STONEWAIT)
-			flag.hit = 1;
+		if (tsc && !wa->flag.hit && tsc->opt1 && tsc->opt1 != OPT1_STONEWAIT)
+			wa->flag.hit = 1;
 	}
+}
 
-	if (!flag.hit)
+// Hit or miss from HIT and FLEE
+static void weapon_attack_hit_roll(struct weapon_attack *wa)
+{
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *tsc = wa->tsc;
+	struct status_data *sstatus = wa->sstatus;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
+	short skill;
+
+	if (!wa->flag.hit)
 	{	//Hit/Flee calculation
 		short
 			flee = tstatus->flee,
@@ -1249,11 +1256,11 @@ static struct Damage battle_calc_weapon_attack(
 
 		hitrate+= sstatus->hit - flee;
 
-		if(wd.flag&BF_LONG && !skill_num && //Fogwall's hit penalty is only for normal ranged attacks.
+		if(wa->wd.flag&BF_LONG && !skill_num && //Fogwall's hit penalty is only for normal ranged attacks.
 			tsc && tsc->data[SC_FOGWALL].timer!=-1)
 			hitrate -= 50;
 
-		if(sd && flag.arrow)
+		if(sd && wa->flag.arrow)
 			hitrate += sd->arrow_hit;
 		if(skill_num)
 			switch(skill_num)
@@ -1298,734 +1305,803 @@ static struct Damage battle_calc_weapon_attack(
 		hitrate = cap_value(hitrate, battle_config.min_hitrate, battle_config.max_hitrate);
 
 		if(rnd()%100 >= hitrate)
-			wd.dmg_lv = ATK_FLEE;
+			wa->wd.dmg_lv = ATK_FLEE;
 		else
-			flag.hit = 1;
+			wa->flag.hit = 1;
 	}	//End hit/miss calculation
+}
 
-	if (flag.hit && !flag.infdef) //No need to do the math for plants
-	{	//Hitting attack
+// Base attack: the weapon, or what the skill uses instead of it
+static void weapon_attack_base_damage(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	struct status_data *sstatus = wa->sstatus;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
+	int wflag = wa->wflag;
+	short nk = wa->nk;
+	short skill;
+	short i;
 
-//Assuming that 99% of the cases we will not need to check for the flag.rh... we don't.
-//ATK_RATE scales the damage. 100 = no change. 50 is halved, 200 is doubled, etc
-#define ATK_RATE( a ) { wd.damage= wd.damage*(a)/100 ; if(flag.lh) wd.damage2= wd.damage2*(a)/100; }
-#define ATK_RATE2( a , b ) { wd.damage= wd.damage*(a)/100 ; if(flag.lh) wd.damage2= wd.damage2*(b)/100; }
-//Adds dmg%. 100 = +100% (double) damage. 10 = +10% damage
-#define ATK_ADDRATE( a ) { wd.damage+= wd.damage*(a)/100 ; if(flag.lh) wd.damage2+= wd.damage2*(a)/100; }
-#define ATK_ADDRATE2( a , b ) { wd.damage+= wd.damage*(a)/100 ; if(flag.lh) wd.damage2+= wd.damage2*(b)/100; }
-//Adds an absolute value to damage. 100 = +100 damage
-#define ATK_ADD( a ) { wd.damage+= a; if (flag.lh) wd.damage2+= a; }
-#define ATK_ADD2( a , b ) { wd.damage+= a; if (flag.lh) wd.damage2+= b; }
+	switch (skill_num)
+	{	//Calc base damage according to skill
+		case NJ_ISSEN:
+			wa->wd.damage = 40*sstatus->str +skill_lv*(sstatus->hp/10 + 35);
+			wa->wd.damage2 = 0;
+			status_set_hp(src, 1, 0);
+			break;
+		case PA_SACRIFICE:
+			wa->wd.damage = sstatus->max_hp* 9/100;
+			status_zap(src, wa->wd.damage, 0);//Damage to self is always 9%
+			wa->wd.damage2 = 0;
 
-		switch (skill_num)
-		{	//Calc base damage according to skill
-			case NJ_ISSEN:
-				wd.damage = 40*sstatus->str +skill_lv*(sstatus->hp/10 + 35);
-				wd.damage2 = 0;
-				status_set_hp(src, 1, 0);
+			if (sc && sc->data[SC_SACRIFICE].timer != -1)
+			{
+				if (--sc->data[SC_SACRIFICE].val2 <= 0)
+					status_change_end(src, SC_SACRIFICE,-1);
+			}
+			break;
+		case LK_SPIRALPIERCE:
+		case ML_SPIRALPIERCE: // [Backport] merc — non-player uses atk2 (else branch)
+			if (sd) {
+				short index = sd->equip_index[EQI_HAND_R];
+
+				if (index >= 0 &&
+					sd->inventory_data[index] &&
+					sd->inventory_data[index]->type == IT_WEAPON)
+					wa->wd.damage = sd->inventory_data[index]->weight*8/100; //80% of weight
+			} else
+				wa->wd.damage = sstatus->rhw.atk2*8/10; //Else use Atk2
+
+			ATK_ADDRATE(50*skill_lv); //Skill modifier applies to weight only.
+			i = sstatus->str/10;
+			i*=i;
+			ATK_ADD(i); //Add str bonus.
+			switch (tstatus->size) { //Size-fix. Is this modified by weapon perfection?
+				case 0: //Small: 125%
+					ATK_RATE(125);
+					break;
+				//case 1: //Medium: 100%
+				case 2: //Large: 75%
+					ATK_RATE(75);
+					break;
+			}
+			break;
+		case CR_SHIELDBOOMERANG:
+		case PA_SHIELDCHAIN:
+			wa->wd.damage = sstatus->batk;
+			if (sd) {
+				short index = sd->equip_index[EQI_HAND_L];
+
+				if (index >= 0 &&
+					sd->inventory_data[index] &&
+					sd->inventory_data[index]->type == IT_ARMOR)
+					ATK_ADD(sd->inventory_data[index]->weight/10);
+				break;
+			} else
+				ATK_ADD(sstatus->rhw.atk2); //Else use Atk2
+			break;
+		case HFLI_SBR44:	//[orn]
+			if(src->type == BL_HOM) {
+				wa->wd.damage = ((TBL_HOM*)src)->homunculus.intimacy ;
+				break;
+			}
+		default:
+		{
+			i = (wa->flag.cri?1:0)|
+				(wa->flag.arrow?2:0)|
+				(skill_num == HW_MAGICCRASHER?4:0)|
+				(!skill_num && sc && sc->data[SC_CHANGE].timer!=-1?4:0)|
+				(skill_num == MO_EXTREMITYFIST?8:0)|
+				(sc && sc->data[SC_WEAPONPERFECTION].timer!=-1?8:0);
+			if (wa->flag.arrow && sd)
+			switch(sd->status.weapon) {
+				case W_BOW:
+				case W_REVOLVER:
+				case W_SHOTGUN:
+				case W_GATLING:
+				case W_GRENADE:
+					break;
+				default:
+					i |= 16; // for ex. shuriken must not be influenced by DEX
+			}
+			wa->wd.damage = battle_calc_base_damage(sstatus, &sstatus->rhw, sc, tstatus->size, sd, i);
+			if (wa->flag.lh)
+				wa->wd.damage2 = battle_calc_base_damage(sstatus, sstatus->lhw, sc, tstatus->size, sd, i);
+
+			if (nk&NK_SPLASHSPLIT){ // Divide ATK among targets
+				if(wflag>0)
+					wa->wd.damage/= wflag;
+				else if(battle_config.error_log && skill_num != AS_SPLASHER) // Splasher's own target takes 100% (flag 0 by design, skill.c)
+					ShowError("0 enemies targeted by %s, divide per 0 avoided!\n", skill_get_name(skill_num));
+			}
+
+			//Add any bonuses that modify the base baseatk+watk (pre-skills)
+			if(sd)
+			{
+				if (sd->atk_rate != 100)
+					ATK_RATE(sd->atk_rate);
+
+				if(wa->flag.cri && sd->crit_atk_rate)
+					ATK_ADDRATE(sd->crit_atk_rate);
+
+				if(sd->status.party_id && (skill=pc_checkskill(sd,TK_POWER)) > 0){
+					i = party_foreachsamemap(party_sub_count, sd, 0);
+					ATK_ADDRATE(2*skill*i);
+				}
+			}
+			break;
+		}	//End default case
+	} //End switch(skill_num)
+}
+
+// Damage % of the skill (the switch to edit when a skill's power changes), then its flat additions
+static void weapon_attack_skill_ratio(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	struct status_data *sstatus = wa->sstatus;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
+	int wflag = wa->wflag;
+	unsigned short skillratio = 100; // Skill dmg modifiers.
+	short i;
+
+	//Skill damage modifiers that stack linearly
+	if(sc && skill_num != PA_SACRIFICE)
+	{
+		if(sc->data[SC_OVERTHRUST].timer != -1)
+			skillratio += 5*sc->data[SC_OVERTHRUST].val1;
+		if(sc->data[SC_MAXOVERTHRUST].timer != -1)
+			skillratio += 20*sc->data[SC_MAXOVERTHRUST].val1;
+		if(sc->data[SC_BERSERK].timer != -1)
+			skillratio += 100;
+	}
+	if (!skill_num)
+	{
+		// Random chance to deal multiplied damage - Consider it as part of skill-based-damage
+		if(sd &&
+			sd->random_attack_increase_add > 0 &&
+			sd->random_attack_increase_per &&
+			rnd()%100 < sd->random_attack_increase_per
+			)
+			skillratio += sd->random_attack_increase_add;
+
+		ATK_RATE(skillratio);
+	} else {	//Skills
+		switch( skill_num )
+		{
+			case SM_BASH:
+			case MS_BASH: // [Backport] merc
+				skillratio += 30*skill_lv;
+				break;
+			case SM_MAGNUM:
+			case MS_MAGNUM: // [Backport] merc
+				skillratio += 20*skill_lv;
+				break;
+			case MC_MAMMONITE:
+				skillratio += 50*skill_lv;
+				break;
+			case HT_POWER:	// STR-based Beast Strafing; corrected formula (eAthena bugreport:4675), more dmg at STR>=17
+				skillratio += -50+8*sstatus->str;
+				break;
+			case AC_DOUBLE:
+			case MA_DOUBLE: // [Backport] merc
+				skillratio += 10*(skill_lv-1);
+				break;
+			case AC_SHOWER:
+			case MA_SHOWER: // [Backport] merc
+				skillratio += 5*skill_lv-25;
+				break;
+			case AC_CHARGEARROW:
+			case MA_CHARGEARROW: // [Backport] merc
+				skillratio += 50;
+				break;
+			case HT_FREEZINGTRAP:
+				skillratio += -50+10*skill_lv;
+				break;
+			case KN_PIERCE:
+			case ML_PIERCE: // [Backport] merc
+				skillratio += 10*skill_lv;
+				break;
+			case MER_CRASH: // [Backport] merc — standalone +10*lv
+				skillratio += 10*skill_lv;
+				break;
+			case KN_SPEARSTAB:
+				skillratio += 15*skill_lv;
+				break;
+			case KN_SPEARBOOMERANG:
+				skillratio += 50*skill_lv;
+				break;
+			case KN_BRANDISHSPEAR:
+			case ML_BRANDISH: // [Backport] merc
+			{
+				int ratio = 100+20*skill_lv;
+				skillratio += ratio-100;
+				if(skill_lv>3 && wflag==1) skillratio += ratio/2;
+				if(skill_lv>6 && wflag==1) skillratio += ratio/4;
+				if(skill_lv>9 && wflag==1) skillratio += ratio/8;
+				if(skill_lv>6 && wflag==2) skillratio += ratio/2;
+				if(skill_lv>9 && wflag==2) skillratio += ratio/4;
+				if(skill_lv>9 && wflag==3) skillratio += ratio/2;
+				break;
+			}
+			case KN_BOWLINGBASH:
+			case MS_BOWLINGBASH: // [Backport] merc
+				skillratio+= 40*skill_lv;
+				break;
+			case AS_GRIMTOOTH:
+				skillratio += 20*skill_lv;
+				break;
+			case AS_POISONREACT:
+				skillratio += 30*skill_lv;
+				break;
+			case AS_SONICBLOW:
+				skillratio += -50+5*skill_lv;
+				break;
+			case TF_SPRINKLESAND:
+				skillratio += 30;
+				break;
+			case MC_CARTREVOLUTION:
+				skillratio += 50;
+				if(sd && sd->cart_weight)
+					skillratio += 100*sd->cart_weight/battle_config.max_cart_weight; // +1% every 1% weight
+				else if (!sd)
+					skillratio += 100; //Max damage for non players.
+				break;
+			case NPC_VAMPIRE_GIFT:	// [npcmorroc] rA: +100% per level, levels 6-10 repeat 1-5
+				skillratio += ((skill_lv-1)%5+1)*100;
+				break;
+			case NPC_RANDOMATTACK:
+				skillratio += rnd()%150-50;
+				break;
+			case NPC_WATERATTACK:
+			case NPC_GROUNDATTACK:
+			case NPC_FIREATTACK:
+			case NPC_WINDATTACK:
+			case NPC_POISONATTACK:
+			case NPC_HOLYATTACK:
+			case NPC_DARKNESSATTACK:
+			case NPC_UNDEADATTACK:
+			case NPC_TELEKINESISATTACK:
+			case NPC_BLOODDRAIN:
+			case NPC_ACIDBREATH:
+			case NPC_DARKNESSBREATH:
+			case NPC_FIREBREATH:
+			case NPC_ICEBREATH:
+			case NPC_THUNDERBREATH:
+			case NPC_HELLJUDGEMENT:
+			case NPC_PULSESTRIKE:
+				skillratio += 100*(skill_lv-1);
+				break;
+			case RG_BACKSTAP:
+				if(sd && sd->status.weapon == W_BOW && battle_config.backstab_bow_penalty)
+					skillratio += (200+40*skill_lv)/2;
+				else
+					skillratio += 200+40*skill_lv;
+				break;
+			case RG_RAID:
+				skillratio += 40*skill_lv;
+				break;
+			case RG_INTIMIDATE:
+				skillratio += 30*skill_lv;
+				break;
+			case CR_SHIELDCHARGE:
+				skillratio += 20*skill_lv;
+				break;
+			case CR_SHIELDBOOMERANG:
+				skillratio += 30*skill_lv;
+				break;
+			case NPC_DARKCROSS:
+			case CR_HOLYCROSS:
+				skillratio += 35*skill_lv;
+				break;
+			case AM_DEMONSTRATION:
+				skillratio += 20*skill_lv;
+				break;
+			case AM_ACIDTERROR:
+				skillratio += 40*skill_lv;
+				break;
+			case MO_FINGEROFFENSIVE:
+				skillratio+= 50 * skill_lv;
+				break;
+			case MO_INVESTIGATE:
+				skillratio += 75*skill_lv;
+				wa->flag.pdef = wa->flag.pdef2 = 2;
+				break;
+			case MO_EXTREMITYFIST:
+				{	//Overflow check. [Skotlex]
+					unsigned int ratio = skillratio + 100*(8 + sstatus->sp/10);
+					//You'd need something like 6K SP to reach this max, so should be fine for most purposes.
+					if (ratio > 60000) ratio = 60000; //We leave some room here in case skillratio gets further increased.
+					skillratio = (unsigned short)ratio;
+					status_set_sp(src, 0, 0);
+				}
+				break;
+			case MO_TRIPLEATTACK:
+				skillratio += 20*skill_lv;
+				break;
+			case MO_CHAINCOMBO:
+				skillratio += 50+50*skill_lv;
+				break;
+			case MO_COMBOFINISH:
+				skillratio += 140+60*skill_lv;
+				break;
+			case BA_MUSICALSTRIKE:
+			case DC_THROWARROW:
+				skillratio += 25+25*skill_lv;
+				break;
+			case CH_TIGERFIST:
+				skillratio += 100*skill_lv-60;
+				break;
+			case CH_CHAINCRUSH:
+				skillratio += 300+100*skill_lv;
+				break;
+			case CH_PALMSTRIKE:
+				skillratio += 100+100*skill_lv;
+				break;
+			case LK_HEADCRUSH:
+				skillratio += 40*skill_lv;
+				break;
+			case LK_JOINTBEAT:
+				i = 10*skill_lv-50;
+				// Although not clear, it's being assumed that the 2x damage is only for the break neck ailment.
+				if (wflag&BREAK_NECK) i*=2;
+				skillratio += i;
+				break;
+			case ASC_METEORASSAULT:
+				skillratio += 40*skill_lv-60;
+				break;
+			case SN_SHARPSHOOTING:
+			case MA_SHARPSHOOTING: // [Backport] merc (inherits uAthena's player formula)
+				skillratio += 50*skill_lv;
+				break;
+			case CG_ARROWVULCAN:
+				skillratio += 100+100*skill_lv;
+				break;
+			case AS_SPLASHER:
+				i = 400+50*skill_lv;
+				if (wflag>1) i /= 4; // FIXME: Should be 25% of damage inflicted to target, not 25% of skillratio bonus
+				skillratio += i;
+				break;
+			case ASC_BREAKER:
+				skillratio += 100*skill_lv-100;
 				break;
 			case PA_SACRIFICE:
-				wd.damage = sstatus->max_hp* 9/100;
-				status_zap(src, wd.damage, 0);//Damage to self is always 9%
-				wd.damage2 = 0;
-
-				if (sc && sc->data[SC_SACRIFICE].timer != -1)
-				{
-					if (--sc->data[SC_SACRIFICE].val2 <= 0)
-						status_change_end(src, SC_SACRIFICE,-1);
-				}
+				skillratio += 10*skill_lv-10;
 				break;
-			case LK_SPIRALPIERCE:
-			case ML_SPIRALPIERCE: // [Backport] merc — non-player uses atk2 (else branch)
-				if (sd) {
-					short index = sd->equip_index[EQI_HAND_R];
-
-					if (index >= 0 &&
-						sd->inventory_data[index] &&
-						sd->inventory_data[index]->type == IT_WEAPON)
-						wd.damage = sd->inventory_data[index]->weight*8/100; //80% of weight
-				} else
-					wd.damage = sstatus->rhw.atk2*8/10; //Else use Atk2
-
-				ATK_ADDRATE(50*skill_lv); //Skill modifier applies to weight only.
-				i = sstatus->str/10;
-				i*=i;
-				ATK_ADD(i); //Add str bonus.
-				switch (tstatus->size) { //Size-fix. Is this modified by weapon perfection?
-					case 0: //Small: 125%
-						ATK_RATE(125);
-						break;
-					//case 1: //Medium: 100%
-					case 2: //Large: 75%
-						ATK_RATE(75);
-						break;
-				}
-				break;
-			case CR_SHIELDBOOMERANG:
 			case PA_SHIELDCHAIN:
-				wd.damage = sstatus->batk;
-				if (sd) {
-					short index = sd->equip_index[EQI_HAND_L];
-
-					if (index >= 0 &&
-						sd->inventory_data[index] &&
-						sd->inventory_data[index]->type == IT_ARMOR)
-						ATK_ADD(sd->inventory_data[index]->weight/10);
-					break;
-				} else
-					ATK_ADD(sstatus->rhw.atk2); //Else use Atk2
+				skillratio += 30*skill_lv;
+				break;
+			case WS_CARTTERMINATION:
+				i = 10 * (16 - skill_lv);
+				if (i < 1) i = 1;
+				//Preserve damage ratio when max cart weight is changed.
+				if(sd && sd->cart_weight)
+					skillratio += sd->cart_weight/i * 80000/battle_config.max_cart_weight - 100;
+				else if (!sd)
+					skillratio += 80000 / i - 100;
+				break;
+			case TK_DOWNKICK:
+				skillratio += 60 + 20*skill_lv;
+				break;
+			case TK_STORMKICK:
+				skillratio += 60 + 20*skill_lv;
+				break;
+			case TK_TURNKICK:
+				skillratio += 90 + 30*skill_lv;
+				break;
+			case TK_COUNTER:
+				skillratio += 90 + 30*skill_lv;
+				break;
+			case TK_JUMPKICK:
+				skillratio += -70 + 10*skill_lv;
+				if (sc && sc->data[SC_COMBO].timer != -1 && sc->data[SC_COMBO].val1 == skill_num)
+					skillratio += 10*status_get_lv(src)/3;
+				break;
+			case GS_TRIPLEACTION:
+				skillratio += 50*skill_lv;
+				break;
+			case GS_BULLSEYE:
+				//Only works well against brute/demihumans non bosses.
+				if((tstatus->race == RC_BRUTE || tstatus->race == RC_DEMIHUMAN)
+					&& !(tstatus->mode&MD_BOSS))
+					skillratio += 400;
+				break;
+			case GS_TRACKING:
+				skillratio += 100 *(skill_lv+1);
+				break;
+			case GS_PIERCINGSHOT:
+				skillratio += 20*skill_lv;
+				break;
+			case GS_RAPIDSHOWER:
+				skillratio += 10*skill_lv;
+				break;
+			case GS_DESPERADO:
+				skillratio += 50*(skill_lv-1);
+				break;
+			case GS_DUST:
+				skillratio += 50*skill_lv;
+				break;
+			case GS_FULLBUSTER:
+				skillratio += 100*(skill_lv+2);
+				break;
+			case GS_SPREADATTACK:
+				skillratio += 20*(skill_lv-1);
+				break;
+			case NJ_HUUMA:
+				skillratio += 50 + 150*skill_lv;
+				break;
+			case NJ_TATAMIGAESHI:
+				skillratio += 10*skill_lv;
+				break;
+			case NJ_KASUMIKIRI:
+				skillratio += 10*skill_lv;
+				break;
+			case NJ_KIRIKAGE:
+				skillratio += 100*(skill_lv-1);
+				break;
+			case KN_CHARGEATK:
+				skillratio += 100*((wflag-1)/3); //+100% every 3 cells.of distance
+				break;
+			case HT_PHANTASMIC:
+				skillratio += 50;
+				break;
+			case MO_BALKYOUNG:
+				skillratio += 200;
+				break;
+			case HFLI_MOON:	//[orn]
+				skillratio += 10+110*skill_lv;
 				break;
 			case HFLI_SBR44:	//[orn]
-				if(src->type == BL_HOM) {
-					wd.damage = ((TBL_HOM*)src)->homunculus.intimacy ;
-					break;
-				}
-			default:
-			{
-				i = (flag.cri?1:0)|
-					(flag.arrow?2:0)|
-					(skill_num == HW_MAGICCRASHER?4:0)|
-					(!skill_num && sc && sc->data[SC_CHANGE].timer!=-1?4:0)|
-					(skill_num == MO_EXTREMITYFIST?8:0)|
-					(sc && sc->data[SC_WEAPONPERFECTION].timer!=-1?8:0);
-				if (flag.arrow && sd)
-				switch(sd->status.weapon) {
-					case W_BOW:
-					case W_REVOLVER:
-					case W_SHOTGUN:
-					case W_GATLING:
-					case W_GRENADE:
-						break;
-					default:
-						i |= 16; // for ex. shuriken must not be influenced by DEX
-				}
-				wd.damage = battle_calc_base_damage(sstatus, &sstatus->rhw, sc, tstatus->size, sd, i);
-				if (flag.lh)
-					wd.damage2 = battle_calc_base_damage(sstatus, sstatus->lhw, sc, tstatus->size, sd, i);
-
-				if (nk&NK_SPLASHSPLIT){ // Divide ATK among targets
-					if(wflag>0)
-						wd.damage/= wflag;
-					else if(battle_config.error_log && skill_num != AS_SPLASHER) // Splasher's own target takes 100% (flag 0 by design, skill.c)
-						ShowError("0 enemies targeted by %s, divide per 0 avoided!\n", skill_get_name(skill_num));
-				}
-
-				//Add any bonuses that modify the base baseatk+watk (pre-skills)
-				if(sd)
-				{
-					if (sd->atk_rate != 100)
-						ATK_RATE(sd->atk_rate);
-
-					if(flag.cri && sd->crit_atk_rate)
-						ATK_ADDRATE(sd->crit_atk_rate);
-
-					if(sd->status.party_id && (skill=pc_checkskill(sd,TK_POWER)) > 0){
-						i = party_foreachsamemap(party_sub_count, sd, 0);
-						ATK_ADDRATE(2*skill*i);
-					}
-				}
+				skillratio += 100 *(skill_lv-1);
 				break;
-			}	//End default case
-		} //End switch(skill_num)
-
-		// [streak] «Натиск» raises the base attack (S.: "прибавка идёт в базовую атаку"); the skill ratio, crit,
-		// cards and element below all build on it. Defense and refine stay apart, so the final numbers grow a bit
-		// slower than the base.
-		if (streak_steps)
-			ATK_RATE(streak_rate(streak_steps, battle_config.weapon_streak_step, battle_config.weapon_streak_max));
-
-		//Skill damage modifiers that stack linearly
-		if(sc && skill_num != PA_SACRIFICE)
-		{
-			if(sc->data[SC_OVERTHRUST].timer != -1)
-				skillratio += 5*sc->data[SC_OVERTHRUST].val1;
-			if(sc->data[SC_MAXOVERTHRUST].timer != -1)
-				skillratio += 20*sc->data[SC_MAXOVERTHRUST].val1;
-			if(sc->data[SC_BERSERK].timer != -1)
-				skillratio += 100;
-		}
-		if (!skill_num)
-		{
-			// Random chance to deal multiplied damage - Consider it as part of skill-based-damage
-			if(sd &&
-				sd->random_attack_increase_add > 0 &&
-				sd->random_attack_increase_per &&
-				rnd()%100 < sd->random_attack_increase_per
-				)
-				skillratio += sd->random_attack_increase_add;
-		
-			ATK_RATE(skillratio);
-		} else {	//Skills
-			switch( skill_num )
-			{
-				case SM_BASH:
-				case MS_BASH: // [Backport] merc
-					skillratio += 30*skill_lv;
-					break;
-				case SM_MAGNUM:
-				case MS_MAGNUM: // [Backport] merc
-					skillratio += 20*skill_lv;
-					break;
-				case MC_MAMMONITE:
-					skillratio += 50*skill_lv;
-					break;
-				case HT_POWER:	// STR-based Beast Strafing; corrected formula (eAthena bugreport:4675), more dmg at STR>=17
-					skillratio += -50+8*sstatus->str;
-					break;
-				case AC_DOUBLE:
-				case MA_DOUBLE: // [Backport] merc
-					skillratio += 10*(skill_lv-1);
-					break;
-				case AC_SHOWER:
-				case MA_SHOWER: // [Backport] merc
-					skillratio += 5*skill_lv-25;
-					break;
-				case AC_CHARGEARROW:
-				case MA_CHARGEARROW: // [Backport] merc
-					skillratio += 50;
-					break;
-				case HT_FREEZINGTRAP:
-					skillratio += -50+10*skill_lv;
-					break;
-				case KN_PIERCE:
-				case ML_PIERCE: // [Backport] merc
-					skillratio += 10*skill_lv;
-					break;
-				case MER_CRASH: // [Backport] merc — standalone +10*lv
-					skillratio += 10*skill_lv;
-					break;
-				case KN_SPEARSTAB:
-					skillratio += 15*skill_lv;
-					break;
-				case KN_SPEARBOOMERANG:
-					skillratio += 50*skill_lv;
-					break;
-				case KN_BRANDISHSPEAR:
-				case ML_BRANDISH: // [Backport] merc
-				{
-					int ratio = 100+20*skill_lv;
-					skillratio += ratio-100;
-					if(skill_lv>3 && wflag==1) skillratio += ratio/2;
-					if(skill_lv>6 && wflag==1) skillratio += ratio/4;
-					if(skill_lv>9 && wflag==1) skillratio += ratio/8;
-					if(skill_lv>6 && wflag==2) skillratio += ratio/2;
-					if(skill_lv>9 && wflag==2) skillratio += ratio/4;
-					if(skill_lv>9 && wflag==3) skillratio += ratio/2;
-					break;
-				}
-				case KN_BOWLINGBASH:
-				case MS_BOWLINGBASH: // [Backport] merc
-					skillratio+= 40*skill_lv;
-					break;
-				case AS_GRIMTOOTH:
-					skillratio += 20*skill_lv;
-					break;
-				case AS_POISONREACT:
-					skillratio += 30*skill_lv;
-					break;
-				case AS_SONICBLOW:
-					skillratio += -50+5*skill_lv;
-					break;
-				case TF_SPRINKLESAND:
-					skillratio += 30;
-					break;
-				case MC_CARTREVOLUTION:
-					skillratio += 50;
-					if(sd && sd->cart_weight)
-						skillratio += 100*sd->cart_weight/battle_config.max_cart_weight; // +1% every 1% weight
-					else if (!sd)
-						skillratio += 100; //Max damage for non players.
-					break;
-				case NPC_VAMPIRE_GIFT:	// [npcmorroc] rA: +100% per level, levels 6-10 repeat 1-5
-					skillratio += ((skill_lv-1)%5+1)*100;
-					break;
-				case NPC_RANDOMATTACK:
-					skillratio += rnd()%150-50;
-					break;
-				case NPC_WATERATTACK:
-				case NPC_GROUNDATTACK:
-				case NPC_FIREATTACK:
-				case NPC_WINDATTACK:
-				case NPC_POISONATTACK:
-				case NPC_HOLYATTACK:
-				case NPC_DARKNESSATTACK:
-				case NPC_UNDEADATTACK:
-				case NPC_TELEKINESISATTACK:
-				case NPC_BLOODDRAIN:
-				case NPC_ACIDBREATH:
-				case NPC_DARKNESSBREATH:
-				case NPC_FIREBREATH:
-				case NPC_ICEBREATH:
-				case NPC_THUNDERBREATH:
-				case NPC_HELLJUDGEMENT:
-				case NPC_PULSESTRIKE:
-					skillratio += 100*(skill_lv-1);
-					break;
-				case RG_BACKSTAP:
-					if(sd && sd->status.weapon == W_BOW && battle_config.backstab_bow_penalty)
-						skillratio += (200+40*skill_lv)/2;
-					else
-						skillratio += 200+40*skill_lv;
-					break;
-				case RG_RAID:
-					skillratio += 40*skill_lv;
-					break;
-				case RG_INTIMIDATE:
-					skillratio += 30*skill_lv;
-					break;
-				case CR_SHIELDCHARGE:
-					skillratio += 20*skill_lv;
-					break;
-				case CR_SHIELDBOOMERANG:
-					skillratio += 30*skill_lv;
-					break;
-				case NPC_DARKCROSS:
-				case CR_HOLYCROSS:
-					skillratio += 35*skill_lv;
-					break;
-				case AM_DEMONSTRATION:
-					skillratio += 20*skill_lv;
-					break;
-				case AM_ACIDTERROR:
-					skillratio += 40*skill_lv;
-					break;
-				case MO_FINGEROFFENSIVE:
-					skillratio+= 50 * skill_lv;
-					break;
-				case MO_INVESTIGATE:
-					skillratio += 75*skill_lv;
-					flag.pdef = flag.pdef2 = 2;
-					break;
-				case MO_EXTREMITYFIST:
-					{	//Overflow check. [Skotlex]
-						unsigned int ratio = skillratio + 100*(8 + sstatus->sp/10);
-						//You'd need something like 6K SP to reach this max, so should be fine for most purposes.
-						if (ratio > 60000) ratio = 60000; //We leave some room here in case skillratio gets further increased.
-						skillratio = (unsigned short)ratio;
-						status_set_sp(src, 0, 0);
-					}
-					break;
-				case MO_TRIPLEATTACK:
-					skillratio += 20*skill_lv;
-					break;
-				case MO_CHAINCOMBO:
-					skillratio += 50+50*skill_lv;
-					break;
-				case MO_COMBOFINISH:
-					skillratio += 140+60*skill_lv;
-					break;
-				case BA_MUSICALSTRIKE:
-				case DC_THROWARROW:
-					skillratio += 25+25*skill_lv;
-					break;
-				case CH_TIGERFIST:
-					skillratio += 100*skill_lv-60;
-					break;
-				case CH_CHAINCRUSH:
-					skillratio += 300+100*skill_lv;
-					break;
-				case CH_PALMSTRIKE:
-					skillratio += 100+100*skill_lv;
-					break;
-				case LK_HEADCRUSH:
-					skillratio += 40*skill_lv;
-					break;
-				case LK_JOINTBEAT:
-					i = 10*skill_lv-50;
-					// Although not clear, it's being assumed that the 2x damage is only for the break neck ailment.
-					if (wflag&BREAK_NECK) i*=2;
-					skillratio += i;
-					break;
-				case ASC_METEORASSAULT:
-					skillratio += 40*skill_lv-60;
-					break;
-				case SN_SHARPSHOOTING:
-				case MA_SHARPSHOOTING: // [Backport] merc (inherits uAthena's player formula)
-					skillratio += 50*skill_lv;
-					break;
-				case CG_ARROWVULCAN:
-					skillratio += 100+100*skill_lv;
-					break;
-				case AS_SPLASHER:
-					i = 400+50*skill_lv;
-					if (wflag>1) i /= 4; // FIXME: Should be 25% of damage inflicted to target, not 25% of skillratio bonus
-					skillratio += i;
-					break;
-				case ASC_BREAKER:
-					skillratio += 100*skill_lv-100;
-					break;
-				case PA_SACRIFICE:
-					skillratio += 10*skill_lv-10;
-					break;
-				case PA_SHIELDCHAIN:
-					skillratio += 30*skill_lv;
-					break;
-				case WS_CARTTERMINATION:
-					i = 10 * (16 - skill_lv);
-					if (i < 1) i = 1;
-					//Preserve damage ratio when max cart weight is changed.
-					if(sd && sd->cart_weight)
-						skillratio += sd->cart_weight/i * 80000/battle_config.max_cart_weight - 100;
-					else if (!sd)
-						skillratio += 80000 / i - 100;
-					break;
-				case TK_DOWNKICK:
-					skillratio += 60 + 20*skill_lv;
-					break;
-				case TK_STORMKICK:
-					skillratio += 60 + 20*skill_lv;
-					break;
-				case TK_TURNKICK:
-					skillratio += 90 + 30*skill_lv;
-					break;
-				case TK_COUNTER:
-					skillratio += 90 + 30*skill_lv;
-					break;
-				case TK_JUMPKICK:
-					skillratio += -70 + 10*skill_lv;
-					if (sc && sc->data[SC_COMBO].timer != -1 && sc->data[SC_COMBO].val1 == skill_num)
-						skillratio += 10*status_get_lv(src)/3;
-					break;
-				case GS_TRIPLEACTION:
-					skillratio += 50*skill_lv;
-					break;
-				case GS_BULLSEYE:
-					//Only works well against brute/demihumans non bosses.
-					if((tstatus->race == RC_BRUTE || tstatus->race == RC_DEMIHUMAN)
-						&& !(tstatus->mode&MD_BOSS))
-						skillratio += 400;
-					break;
-				case GS_TRACKING:
-					skillratio += 100 *(skill_lv+1);
-					break;
-				case GS_PIERCINGSHOT:
-					skillratio += 20*skill_lv;
-					break;
-				case GS_RAPIDSHOWER:
-					skillratio += 10*skill_lv;
-					break;
-				case GS_DESPERADO:
-					skillratio += 50*(skill_lv-1);
-					break;
-				case GS_DUST:
-					skillratio += 50*skill_lv;
-					break;
-				case GS_FULLBUSTER:
-					skillratio += 100*(skill_lv+2);
-					break;
-				case GS_SPREADATTACK:
-					skillratio += 20*(skill_lv-1);
-					break;
-				case NJ_HUUMA:
-					skillratio += 50 + 150*skill_lv;
-					break;
-				case NJ_TATAMIGAESHI:
-					skillratio += 10*skill_lv;
-					break;
-				case NJ_KASUMIKIRI:
-					skillratio += 10*skill_lv;
-					break;
-				case NJ_KIRIKAGE:
-					skillratio += 100*(skill_lv-1);
-					break;
-				case KN_CHARGEATK:
-					skillratio += 100*((wflag-1)/3); //+100% every 3 cells.of distance
-					break;
-				case HT_PHANTASMIC:
-					skillratio += 50;
-					break;
-				case MO_BALKYOUNG:
-					skillratio += 200;
-					break;
-				case HFLI_MOON:	//[orn]
-					skillratio += 10+110*skill_lv;
-					break;
-				case HFLI_SBR44:	//[orn]
-					skillratio += 100 *(skill_lv-1);
-					break;
-			}
-
-			ATK_RATE(skillratio);
-
-			//Constant/misc additions from skills
-			switch (skill_num) {
-				case MO_EXTREMITYFIST:
-					ATK_ADD(250 + 150*skill_lv);
-					break;
-				case TK_DOWNKICK:
-				case TK_STORMKICK:
-				case TK_TURNKICK:
-				case TK_COUNTER:
-				case TK_JUMPKICK:
-					//TK_RUN kick damage bonus.
-					if(sd && sd->weapontype1 == W_FIST && sd->weapontype2 == W_FIST)
-						ATK_ADD(10*pc_checkskill(sd, TK_RUN));
-					break;
-				case GS_MAGICALBULLET:
-					if(sstatus->matk_max>sstatus->matk_min) {
-						ATK_ADD(sstatus->matk_min+rnd()%(sstatus->matk_max-sstatus->matk_min));
-					} else {
-						ATK_ADD(sstatus->matk_min);
-					}
-					break;
-				case NJ_SYURIKEN:
-					ATK_ADD(4*skill_lv);
-					break;
-			}
-		}
-		//Div fix.
-		damage_div_fix(wd.damage, wd.div_);
-
-		//The following are applied on top of current damage and are stackable.
-		if (sc) {
-			if(sc->data[SC_TRUESIGHT].timer != -1)
-				ATK_ADDRATE(2*sc->data[SC_TRUESIGHT].val1);
-
-			if(sc->data[SC_EDP].timer != -1 &&
-				skill_num != ASC_BREAKER &&
-				skill_num != ASC_METEORASSAULT &&
-				skill_num != AS_SPLASHER &&
-				skill_num != AS_VENOMKNIFE)
-				ATK_ADDRATE(sc->data[SC_EDP].val3);
 		}
 
+		ATK_RATE(skillratio);
+
+		//Constant/misc additions from skills
 		switch (skill_num) {
-			case AS_SONICBLOW:
-				if (sc && sc->data[SC_SPIRIT].timer != -1 &&
-					sc->data[SC_SPIRIT].val2 == SL_ASSASIN)
-					ATK_ADDRATE(map_flag_gvg(src->m)?25:100); //+25% dmg on woe/+100% dmg on nonwoe
-
-				if(sd && pc_checkskill(sd,AS_SONICACCEL)>0)
-					ATK_ADDRATE(10);
-			break;
-			case CR_SHIELDBOOMERANG:
-				if(sc && sc->data[SC_SPIRIT].timer != -1 &&
-					sc->data[SC_SPIRIT].val2 == SL_CRUSADER)
-					ATK_ADDRATE(100);
+			case MO_EXTREMITYFIST:
+				ATK_ADD(250 + 150*skill_lv);
+				break;
+			case TK_DOWNKICK:
+			case TK_STORMKICK:
+			case TK_TURNKICK:
+			case TK_COUNTER:
+			case TK_JUMPKICK:
+				//TK_RUN kick damage bonus.
+				if(sd && sd->weapontype1 == W_FIST && sd->weapontype2 == W_FIST)
+					ATK_ADD(10*pc_checkskill(sd, TK_RUN));
+				break;
+			case GS_MAGICALBULLET:
+				if(sstatus->matk_max>sstatus->matk_min) {
+					ATK_ADD(sstatus->matk_min+rnd()%(sstatus->matk_max-sstatus->matk_min));
+				} else {
+					ATK_ADD(sstatus->matk_min);
+				}
+				break;
+			case NJ_SYURIKEN:
+				ATK_ADD(4*skill_lv);
 				break;
 		}
+	}
+}
 
-		if(sd)
-		{
-			if (skill_num && (i = pc_skillatk_bonus(sd, skill_num)))
-				ATK_ADDRATE(i);
+// Statuses and Soul Links that raise the damage after the skill's own %
+static void weapon_attack_rate_bonus(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	int skill_num = wa->skill_num;
 
-			if(skill_num != PA_SACRIFICE && skill_num != MO_INVESTIGATE &&
-				skill_num != CR_GRANDCROSS && skill_num != NPC_GRANDDARKNESS &&
-				skill_num != PA_SHIELDCHAIN
-				&& !flag.cri)
-			{	//Elemental/Racial adjustments
-				if(sd->right_weapon.def_ratio_atk_ele & (1<<tstatus->def_ele) ||
-					sd->right_weapon.def_ratio_atk_race & (1<<tstatus->race) ||
-					sd->right_weapon.def_ratio_atk_race & (1<<(is_boss(target)?RC_BOSS:RC_NONBOSS))
-				)
-					flag.pdef = 1;
+	//The following are applied on top of current damage and are stackable.
+	if (sc) {
+		if(sc->data[SC_TRUESIGHT].timer != -1)
+			ATK_ADDRATE(2*sc->data[SC_TRUESIGHT].val1);
 
-				if(sd->left_weapon.def_ratio_atk_ele & (1<<tstatus->def_ele) ||
-					sd->left_weapon.def_ratio_atk_race & (1<<tstatus->race) ||
-					sd->left_weapon.def_ratio_atk_race & (1<<(is_boss(target)?RC_BOSS:RC_NONBOSS))
-				) {	//Pass effect onto right hand if configured so. [Skotlex]
-					if (battle_config.left_cardfix_to_right && flag.rh)
-						flag.pdef = 1;
+		if(sc->data[SC_EDP].timer != -1 &&
+			skill_num != ASC_BREAKER &&
+			skill_num != ASC_METEORASSAULT &&
+			skill_num != AS_SPLASHER &&
+			skill_num != AS_VENOMKNIFE)
+			ATK_ADDRATE(sc->data[SC_EDP].val3);
+	}
+
+	switch (skill_num) {
+		case AS_SONICBLOW:
+			if (sc && sc->data[SC_SPIRIT].timer != -1 &&
+				sc->data[SC_SPIRIT].val2 == SL_ASSASIN)
+				ATK_ADDRATE(map_flag_gvg(src->m)?25:100); //+25% dmg on woe/+100% dmg on nonwoe
+
+			if(sd && pc_checkskill(sd,AS_SONICACCEL)>0)
+				ATK_ADDRATE(10);
+		break;
+		case CR_SHIELDBOOMERANG:
+			if(sc && sc->data[SC_SPIRIT].timer != -1 &&
+				sc->data[SC_SPIRIT].val2 == SL_CRUSADER)
+				ATK_ADDRATE(100);
+			break;
+	}
+}
+
+// A player's bonuses: damage of this skill, piercing and ignoring defense
+static void weapon_attack_player_bonus(struct weapon_attack *wa)
+{
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	short i;
+
+	if(sd)
+	{
+		if (skill_num && (i = pc_skillatk_bonus(sd, skill_num)))
+			ATK_ADDRATE(i);
+
+		if(skill_num != PA_SACRIFICE && skill_num != MO_INVESTIGATE &&
+			skill_num != CR_GRANDCROSS && skill_num != NPC_GRANDDARKNESS &&
+			skill_num != PA_SHIELDCHAIN
+			&& !wa->flag.cri)
+		{	//Elemental/Racial adjustments
+			if(sd->right_weapon.def_ratio_atk_ele & (1<<tstatus->def_ele) ||
+				sd->right_weapon.def_ratio_atk_race & (1<<tstatus->race) ||
+				sd->right_weapon.def_ratio_atk_race & (1<<(is_boss(target)?RC_BOSS:RC_NONBOSS))
+			)
+				wa->flag.pdef = 1;
+
+			if(sd->left_weapon.def_ratio_atk_ele & (1<<tstatus->def_ele) ||
+				sd->left_weapon.def_ratio_atk_race & (1<<tstatus->race) ||
+				sd->left_weapon.def_ratio_atk_race & (1<<(is_boss(target)?RC_BOSS:RC_NONBOSS))
+			) {	//Pass effect onto right hand if configured so. [Skotlex]
+				if (battle_config.left_cardfix_to_right && wa->flag.rh)
+					wa->flag.pdef = 1;
+				else
+					wa->flag.pdef2 = 1;
+			}
+		}
+
+		if (skill_num != CR_GRANDCROSS && skill_num != NPC_GRANDDARKNESS)
+		{	//Ignore Defense?
+			if (!wa->flag.idef && (
+				sd->right_weapon.ignore_def_ele & (1<<tstatus->def_ele) ||
+				sd->right_weapon.ignore_def_race & (1<<tstatus->race) ||
+				sd->right_weapon.ignore_def_race & (is_boss(target)?1<<RC_BOSS:1<<RC_NONBOSS)
+			))
+				wa->flag.idef = 1;
+
+			if (!wa->flag.idef2 && (
+				sd->left_weapon.ignore_def_ele & (1<<tstatus->def_ele) ||
+				sd->left_weapon.ignore_def_race & (1<<tstatus->race) ||
+				sd->left_weapon.ignore_def_race & (is_boss(target)?1<<RC_BOSS:1<<RC_NONBOSS)
+			)) {
+					if(battle_config.left_cardfix_to_right && wa->flag.rh) //Move effect to right hand. [Skotlex]
+						wa->flag.idef = 1;
 					else
-						flag.pdef2 = 1;
+						wa->flag.idef2 = 1;
+			}
+		}
+	}
+}
+
+// Reduction by the target's DEF and VIT
+static void weapon_attack_defense(struct weapon_attack *wa)
+{
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct map_session_data *tsd = wa->tsd;
+	struct status_data *sstatus = wa->sstatus;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	short skill;
+
+	if (!wa->flag.idef || !wa->flag.idef2)
+	{	//Defense reduction
+		short vit_def;
+		signed char def1 = (signed char)status_get_def(target); //Don't use tstatus->def1 due to skill timer reductions.
+		short def2 = (short)tstatus->def2;
+		if(sd) {	// bIgnoreDefRate: ignore a % of the target's physical DEF (sum boss/nonboss + race, cap 100%)
+			int ig = sd->ignore_def[is_boss(target)?RC_BOSS:RC_NONBOSS] + sd->ignore_def[tstatus->race];
+			if(ig) {
+				if(ig > 100) ig = 100;
+				def1 -= def1 * ig/100;
+				def2 -= def2 * ig/100;
+			}
+		}
+		if(battle_config.vit_penalty_type &&
+			battle_config.vit_penalty_target&target->type)
+		{
+			unsigned char target_count; //256 max targets should be a sane max
+			target_count = unit_counttargeted(target,battle_config.vit_penalty_count_lv);
+			if(target_count >= battle_config.vit_penalty_count) {
+				if(battle_config.vit_penalty_type == 1) {
+					def1 = (def1 * (100 - (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num))/100;
+					def2 = (def2 * (100 - (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num))/100;
+				} else { //Assume type 2
+					def1 -= (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num;
+					def2 -= (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num;
 				}
 			}
+			if(def1 < 0 || skill_num == AM_ACIDTERROR) def1 = 0; //Acid Terror ignores only armor defense. [Skotlex]
+			if(def2 < 1) def2 = 1;
+		}
+		//Vitality reduction from rodatazone: http://rodatazone.simgaming.net/mechanics/substats.php#def	
+		if (tsd)	//Sd vit-eq
+		{	//[VIT*0.5] + rnd([VIT*0.3], max([VIT*0.3],[VIT^2/150]-1))
+			vit_def = def2*(def2-15)/150;
+			vit_def = def2/2 + (vit_def>0?rnd()%vit_def:0);
+		
+			if((battle_check_undead(sstatus->race,sstatus->def_ele) || sstatus->race==RC_DEMON) &&
+				(skill=pc_checkskill(tsd,AL_DP)) >0)
+				vit_def += skill*(int)(3 +(tsd->status.base_level+1)*0.04);   // submitted by orn
+		} else { //Mob-Pet vit-eq
+			//VIT + rnd(0,[VIT/20]^2-1)
+			vit_def = (def2/20)*(def2/20);
+			vit_def = def2 + (vit_def>0?rnd()%vit_def:0);
+		}
+	
+		if (battle_config.weapon_defense_type) {
+			vit_def += def1*battle_config.weapon_defense_type;
+			def1 = 0;
+		}
+		if (def1 > 100) def1 = 100;
+		ATK_RATE2(
+			wa->flag.idef ?100:
+			(wa->flag.pdef ?wa->flag.pdef *(def1 + vit_def):
+			100-def1),
+		  	wa->flag.idef2?100:
+			(wa->flag.pdef2?wa->flag.pdef2*(def1 + vit_def):
+			100-def1)
+		);
+		ATK_ADD2(
+			wa->flag.idef ||wa->flag.pdef ?0:-vit_def,
+			wa->flag.idef2||wa->flag.pdef2?0:-vit_def
+		);
+	}
+}
 
-			if (skill_num != CR_GRANDCROSS && skill_num != NPC_GRANDDARKNESS)
-			{	//Ignore Defense?
-				if (!flag.idef && (
-					sd->right_weapon.ignore_def_ele & (1<<tstatus->def_ele) ||
-					sd->right_weapon.ignore_def_race & (1<<tstatus->race) ||
-					sd->right_weapon.ignore_def_race & (is_boss(target)?1<<RC_BOSS:1<<RC_NONBOSS)
-				))
-					flag.idef = 1;
+// What defense does not reduce: Aura Blade, refine, weapon masteries, Star Gladiator's anger
+static void weapon_attack_mastery(struct weapon_attack *wa)
+{
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	struct status_data *sstatus = wa->sstatus;
+	int skill_num = wa->skill_num;
+	short t_class = wa->t_class;
+	unsigned short skillratio;
+	short skill;
 
-				if (!flag.idef2 && (
-					sd->left_weapon.ignore_def_ele & (1<<tstatus->def_ele) ||
-					sd->left_weapon.ignore_def_race & (1<<tstatus->race) ||
-					sd->left_weapon.ignore_def_race & (is_boss(target)?1<<RC_BOSS:1<<RC_NONBOSS)
-				)) {
-						if(battle_config.left_cardfix_to_right && flag.rh) //Move effect to right hand. [Skotlex]
-							flag.idef = 1;
-						else
-							flag.idef2 = 1;
-				}
-			}
+	//Post skill/vit reduction damage increases
+	if (sc && skill_num != LK_SPIRALPIERCE && skill_num != ML_SPIRALPIERCE) // [Backport] merc
+	{	//SC skill damages
+		if(sc->data[SC_AURABLADE].timer!=-1) 
+			ATK_ADD(20*sc->data[SC_AURABLADE].val1);
+	}
+
+	//Refine bonus
+	if (sd && wa->flag.weapon && skill_num != MO_INVESTIGATE && skill_num != MO_EXTREMITYFIST) {
+		if (skill_num == MO_FINGEROFFENSIVE) //Counts refine bonus multiple times
+		{
+			ATK_ADD2(wa->wd.div_*sstatus->rhw.atk2, wa->wd.div_*sstatus->lhw->atk2);
+		} else {
+			ATK_ADD2(sstatus->rhw.atk2, sstatus->lhw->atk2);
+		}
+	}
+
+	//Set to min of 1
+	if (wa->flag.rh && wa->wd.damage < 1) wa->wd.damage = 1;
+	if (wa->flag.lh && wa->wd.damage2 < 1) wa->wd.damage2 = 1;
+
+	if (sd && wa->flag.weapon &&
+		skill_num != MO_INVESTIGATE &&
+	  	skill_num != MO_EXTREMITYFIST &&
+	  	skill_num != CR_GRANDCROSS)
+	{	//Add mastery damage
+		if(skill_num != ASC_BREAKER && sd->status.weapon == W_KATAR &&
+			(skill=pc_checkskill(sd,ASC_KATAR)) > 0)
+	  	{	//Adv Katar Mastery is does not applies to ASC_BREAKER,
+			// but other masteries DO apply >_>
+			ATK_ADDRATE(10+ 2*skill);
 		}
 
-		if (!flag.idef || !flag.idef2)
-		{	//Defense reduction
-			short vit_def;
-			signed char def1 = (signed char)status_get_def(target); //Don't use tstatus->def1 due to skill timer reductions.
-			short def2 = (short)tstatus->def2;
-			if(sd) {	// bIgnoreDefRate: ignore a % of the target's physical DEF (sum boss/nonboss + race, cap 100%)
-				int ig = sd->ignore_def[is_boss(target)?RC_BOSS:RC_NONBOSS] + sd->ignore_def[tstatus->race];
-				if(ig) {
-					if(ig > 100) ig = 100;
-					def1 -= def1 * ig/100;
-					def2 -= def2 * ig/100;
-				}
-			}
-			if(battle_config.vit_penalty_type &&
-				battle_config.vit_penalty_target&target->type)
-			{
-				unsigned char target_count; //256 max targets should be a sane max
-				target_count = unit_counttargeted(target,battle_config.vit_penalty_count_lv);
-				if(target_count >= battle_config.vit_penalty_count) {
-					if(battle_config.vit_penalty_type == 1) {
-						def1 = (def1 * (100 - (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num))/100;
-						def2 = (def2 * (100 - (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num))/100;
-					} else { //Assume type 2
-						def1 -= (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num;
-						def2 -= (target_count - (battle_config.vit_penalty_count - 1))*battle_config.vit_penalty_num;
-					}
-				}
-				if(def1 < 0 || skill_num == AM_ACIDTERROR) def1 = 0; //Acid Terror ignores only armor defense. [Skotlex]
-				if(def2 < 1) def2 = 1;
-			}
-			//Vitality reduction from rodatazone: http://rodatazone.simgaming.net/mechanics/substats.php#def	
-			if (tsd)	//Sd vit-eq
-			{	//[VIT*0.5] + rnd([VIT*0.3], max([VIT*0.3],[VIT^2/150]-1))
-				vit_def = def2*(def2-15)/150;
-				vit_def = def2/2 + (vit_def>0?rnd()%vit_def:0);
-				
-				if((battle_check_undead(sstatus->race,sstatus->def_ele) || sstatus->race==RC_DEMON) &&
-					(skill=pc_checkskill(tsd,AL_DP)) >0)
-					vit_def += skill*(int)(3 +(tsd->status.base_level+1)*0.04);   // submitted by orn
-			} else { //Mob-Pet vit-eq
-				//VIT + rnd(0,[VIT/20]^2-1)
-				vit_def = (def2/20)*(def2/20);
-				vit_def = def2 + (vit_def>0?rnd()%vit_def:0);
-			}
-			
-			if (battle_config.weapon_defense_type) {
-				vit_def += def1*battle_config.weapon_defense_type;
-				def1 = 0;
-			}
-			if (def1 > 100) def1 = 100;
-			ATK_RATE2(
-				flag.idef ?100:
-				(flag.pdef ?flag.pdef *(def1 + vit_def):
-				100-def1),
-			  	flag.idef2?100:
-				(flag.pdef2?flag.pdef2*(def1 + vit_def):
-				100-def1)
-			);
-			ATK_ADD2(
-				flag.idef ||flag.pdef ?0:-vit_def,
-				flag.idef2||flag.pdef2?0:-vit_def
-			);
+		wa->wd.damage = battle_addmastery(sd,target,wa->wd.damage,0);
+		if (wa->flag.lh)
+			wa->wd.damage2 = battle_addmastery(sd,target,wa->wd.damage2,1);
+
+		if((skill=pc_checkskill(sd,SG_STAR_ANGER)) >0 && (t_class == sd->hate_mob[2] ||
+			(sc && sc->data[SC_MIRACLE].timer!=-1)))
+		{
+			skillratio = sd->status.base_level + sstatus->str + sstatus->dex + sstatus->luk;
+			if (skill<4)
+				skillratio /= 12-3*skill;
+			ATK_ADDRATE(skillratio);
+		} else
+		if(
+			((skill=pc_checkskill(sd,SG_SUN_ANGER)) >0 && t_class == sd->hate_mob[0]) ||
+			((skill=pc_checkskill(sd,SG_MOON_ANGER)) >0 && t_class == sd->hate_mob[1])
+		) {
+			skillratio = sd->status.base_level + sstatus->dex+ sstatus->luk;
+			if (skill<4)
+				skillratio /= 12-3*skill;
+			ATK_ADDRATE(skillratio);
 		}
+		if (skill_num == NJ_SYURIKEN && (skill = pc_checkskill(sd,NJ_TOBIDOUGU)) > 0)
+			ATK_ADD(3*skill);
+		if (skill_num == NJ_KUNAI)
+			ATK_ADD(60);
+	}
+}
 
-		//Post skill/vit reduction damage increases
-		if (sc && skill_num != LK_SPIRALPIERCE && skill_num != ML_SPIRALPIERCE) // [Backport] merc
-		{	//SC skill damages
-			if(sc->data[SC_AURABLADE].timer!=-1) 
-				ATK_ADD(20*sc->data[SC_AURABLADE].val1);
-		}
-
-		//Refine bonus
-		if (sd && flag.weapon && skill_num != MO_INVESTIGATE && skill_num != MO_EXTREMITYFIST) {
-			if (skill_num == MO_FINGEROFFENSIVE) //Counts refine bonus multiple times
-			{
-				ATK_ADD2(wd.div_*sstatus->rhw.atk2, wd.div_*sstatus->lhw->atk2);
-			} else {
-				ATK_ADD2(sstatus->rhw.atk2, sstatus->lhw->atk2);
-			}
-		}
-
-		//Set to min of 1
-		if (flag.rh && wd.damage < 1) wd.damage = 1;
-		if (flag.lh && wd.damage2 < 1) wd.damage2 = 1;
-
-		if (sd && flag.weapon &&
-			skill_num != MO_INVESTIGATE &&
-		  	skill_num != MO_EXTREMITYFIST &&
-		  	skill_num != CR_GRANDCROSS)
-		{	//Add mastery damage
-			if(skill_num != ASC_BREAKER && sd->status.weapon == W_KATAR &&
-				(skill=pc_checkskill(sd,ASC_KATAR)) > 0)
-		  	{	//Adv Katar Mastery is does not applies to ASC_BREAKER,
-				// but other masteries DO apply >_>
-				ATK_ADDRATE(10+ 2*skill);
-			}
-
-			wd.damage = battle_addmastery(sd,target,wd.damage,0);
-			if (flag.lh)
-				wd.damage2 = battle_addmastery(sd,target,wd.damage2,1);
-
-			if((skill=pc_checkskill(sd,SG_STAR_ANGER)) >0 && (t_class == sd->hate_mob[2] ||
-				(sc && sc->data[SC_MIRACLE].timer!=-1)))
-			{
-				skillratio = sd->status.base_level + sstatus->str + sstatus->dex + sstatus->luk;
-				if (skill<4)
-					skillratio /= 12-3*skill;
-				ATK_ADDRATE(skillratio);
-			} else
-			if(
-				((skill=pc_checkskill(sd,SG_SUN_ANGER)) >0 && t_class == sd->hate_mob[0]) ||
-				((skill=pc_checkskill(sd,SG_MOON_ANGER)) >0 && t_class == sd->hate_mob[1])
-			) {
-				skillratio = sd->status.base_level + sstatus->dex+ sstatus->luk;
-				if (skill<4)
-					skillratio /= 12-3*skill;
-				ATK_ADDRATE(skillratio);
-			}
-			if (skill_num == NJ_SYURIKEN && (skill = pc_checkskill(sd,NJ_TOBIDOUGU)) > 0)
-				ATK_ADD(3*skill);
-			if (skill_num == NJ_KUNAI)
-				ATK_ADD(60);
-		}
-	} //Here ends flag.hit section, the rest of the function applies to both hitting and missing attacks
-	else if(wd.div_ < 0) //Since the attack missed...
-		wd.div_ *= -1; 
-
-	if(skill_num == CR_GRANDCROSS || skill_num == NPC_GRANDDARKNESS)
-		return wd; //Enough, rest is not needed.
-
-	if(sd && (skill=pc_checkskill(sd,BS_WEAPONRESEARCH)) > 0)
-		ATK_ADD(skill*2);
-
-	if(skill_num==TF_POISON)
-		ATK_ADD(15*skill_lv);
+// Element of the hit against the element of the target
+static void weapon_attack_attr_fix(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	struct status_data *sstatus = wa->sstatus;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
+	short nk = wa->nk;
+	short s_ele = wa->s_ele;
+	short s_ele_ = wa->s_ele_;
 
 	if(!(nk&NK_NO_ELEFIX || (s_ele == ELE_NEUTRAL &&
 		battle_config.attack_attr_none&src->type)))
 	{	//Elemental attribute fix
-		if (wd.damage > 0)
+		if (wa->wd.damage > 0)
 		{
 			int ratio;
-			wd.damage=battle_attr_fix_ratio(src,target,wd.damage,s_ele,tstatus->def_ele, tstatus->ele_lv, &ratio);
-			wd.ele_weak = ratio < 100; // [elemark]
+			wa->wd.damage=battle_attr_fix_ratio(src,target,wa->wd.damage,s_ele,tstatus->def_ele, tstatus->ele_lv, &ratio);
+			wa->wd.ele_weak = ratio < 100; // [elemark]
 			if(skill_num==MC_CARTREVOLUTION) //Cart Revolution applies the element fix once more with neutral element
-				wd.damage = battle_attr_fix(src,target,wd.damage,ELE_NEUTRAL,tstatus->def_ele, tstatus->ele_lv);
+				wa->wd.damage = battle_attr_fix(src,target,wa->wd.damage,ELE_NEUTRAL,tstatus->def_ele, tstatus->ele_lv);
 			if(skill_num== GS_GROUNDDRIFT) //Additional 50*lv Neutral damage.
-				wd.damage+= battle_attr_fix(src,target,50*skill_lv,ELE_NEUTRAL,tstatus->def_ele, tstatus->ele_lv);
+				wa->wd.damage+= battle_attr_fix(src,target,50*skill_lv,ELE_NEUTRAL,tstatus->def_ele, tstatus->ele_lv);
 		}
-		if (flag.lh && wd.damage2 > 0)
-			wd.damage2 = battle_attr_fix(src,target,wd.damage2,s_ele_,tstatus->def_ele, tstatus->ele_lv);
+		if (wa->flag.lh && wa->wd.damage2 > 0)
+			wa->wd.damage2 = battle_attr_fix(src,target,wa->wd.damage2,s_ele_,tstatus->def_ele, tstatus->ele_lv);
 		if(sc && sc->data[SC_WATK_ELEMENT].timer != -1)
 		{	//Descriptions indicate this means adding a percent of a normal attack in another element. [Skotlex]
-			int damage= battle_calc_base_damage(sstatus, &sstatus->rhw, sc, tstatus->size, sd, (flag.arrow?2:0));
+			int damage= battle_calc_base_damage(sstatus, &sstatus->rhw, sc, tstatus->size, sd, (wa->flag.arrow?2:0));
 			damage = damage*sc->data[SC_WATK_ELEMENT].val2/100;
 			damage = battle_attr_fix(src,target,damage,sc->data[SC_WATK_ELEMENT].val1,tstatus->def_ele, tstatus->ele_lv);
 			ATK_ADD(damage);
 		}
 	}
+}
+
+// Cards and equipment of the attacker (a player); star crumbs, spirit spheres
+static void weapon_attack_attacker_cards(struct weapon_attack *wa)
+{
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_data *tstatus = wa->tstatus;
+	int skill_num = wa->skill_num;
+	short nk = wa->nk;
+	short t_class = wa->t_class;
+	short i;
 
 	if (sd)
 	{
 		if (skill_num != CR_SHIELDBOOMERANG) //Only Shield boomerang doesn't takes the Star Crumbs bonus.
-			ATK_ADD2(wd.div_*sd->right_weapon.star, wd.div_*sd->left_weapon.star);
+			ATK_ADD2(wa->wd.div_*sd->right_weapon.star, wa->wd.div_*sd->left_weapon.star);
 		if (skill_num==MO_FINGEROFFENSIVE) { //The finger offensive spheres on moment of attack do count. [Skotlex]
-			ATK_ADD(wd.div_*sd->spiritball_old*3);
+			ATK_ADD(wa->wd.div_*sd->spiritball_old*3);
 		} else {
-			ATK_ADD(wd.div_*sd->spiritball*3);
+			ATK_ADD(wa->wd.div_*sd->spiritball*3);
 		}
 
 		//Card Fix, sd side
-		if ((wd.damage || wd.damage2) && !(nk&NK_NO_CARDFIX_ATK))
+		if ((wa->wd.damage || wa->wd.damage2) && !(nk&NK_NO_CARDFIX_ATK))
 		{
 			short cardfix = 1000, cardfix_ = 1000;
 			short t_race2 = status_get_race2(target);
@@ -2047,7 +2123,7 @@ static struct Damage battle_calc_weapon_attack(
 					cardfix=cardfix*(100+sd->right_weapon.addrace2[t_race2])/100;
 					cardfix=cardfix*(100+sd->right_weapon.addrace[is_boss(target)?RC_BOSS:RC_NONBOSS])/100;
 
-					if (flag.lh)
+					if (wa->flag.lh)
 					{
 						cardfix_=cardfix_*(100+sd->left_weapon.addrace[tstatus->race])/100;
 						if (!(nk&NK_NO_ELEFIX))
@@ -2072,7 +2148,7 @@ static struct Damage battle_calc_weapon_attack(
 				}
 			}
 
-			if (flag.lh)
+			if (wa->flag.lh)
 			{
 				for(i=0;i<sd->left_weapon.add_damage_class_count;i++) {
 					if(sd->left_weapon.add_damage_classid[i] == t_class) {
@@ -2082,7 +2158,7 @@ static struct Damage battle_calc_weapon_attack(
 				}
 			}
 
-			if(wd.flag&BF_LONG)
+			if(wa->wd.flag&BF_LONG)
 				cardfix=cardfix*(100+sd->long_attack_atk_rate)/100;
 
 			if (cardfix != 1000 || cardfix_ != 1000)
@@ -2097,6 +2173,18 @@ static struct Damage battle_calc_weapon_attack(
 				ATK_ADD(10*sd->status.inventory[index].refine);
 		}
 	} //if (sd)
+}
+
+// Cards and equipment of the target (a player)
+static void weapon_attack_target_cards(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct map_session_data *tsd = wa->tsd;
+	struct status_data *sstatus = wa->sstatus;
+	short nk = wa->nk;
+	short s_ele = wa->s_ele;
+	short s_ele_ = wa->s_ele_;
+	short i;
 
 	//Card Fix, tsd sid
 	if (tsd && !(nk&NK_NO_CARDFIX_DEF))
@@ -2110,7 +2198,7 @@ static struct Damage battle_calc_weapon_attack(
 		if (!(nk&NK_NO_ELEFIX))
 		{
 			cardfix=cardfix*(100-tsd->subele[s_ele])/100;
-			if (flag.lh && s_ele_ != s_ele)
+			if (wa->flag.lh && s_ele_ != s_ele)
 				cardfix=cardfix*(100-tsd->subele[s_ele_])/100;
 		}
 		cardfix=cardfix*(100-tsd->subsize[sstatus->size])/100;
@@ -2125,7 +2213,7 @@ static struct Damage battle_calc_weapon_attack(
 			}
 		}
 
-		if(wd.flag&BF_SHORT)
+		if(wa->wd.flag&BF_SHORT)
 			cardfix=cardfix*(100-tsd->near_attack_def_rate)/100;
 		else	// BF_LONG (there's no other choice)
 			cardfix=cardfix*(100-tsd->long_attack_def_rate)/100;
@@ -2133,108 +2221,119 @@ static struct Damage battle_calc_weapon_attack(
 		if (cardfix != 1000)
 			ATK_RATE(cardfix/10);
 	}
+}
 
-	if(flag.infdef)
-	{ //Plants receive 1 damage when hit
-		if (flag.rh && (flag.hit || wd.damage>0))
-			wd.damage = 1;
-		if (flag.lh && (flag.hit || wd.damage2>0))
-			wd.damage2 = 1;
-		if (!(battle_config.skill_min_damage&1)) 
-			//Do not return if you are supposed to deal greater damage to plants than 1. [Skotlex]
-			return wd;
-	}
+// Double Attack and Chain Action of a normal hit
+static void weapon_attack_double_attack(struct weapon_attack *wa)
+{
+	struct map_session_data *sd = wa->sd;
+	int skill_num = wa->skill_num;
 
-	if(sd && !skill_num && !flag.cri)
+	if(sd && !skill_num && !wa->flag.cri)
 	{	//Check for double attack.
-		if(((skill_lv = pc_checkskill(sd,TF_DOUBLE)) > 0 && sd->weapontype1 == W_DAGGER) || sd->double_rate > 0)
+		if(((wa->skill_lv = pc_checkskill(sd,TF_DOUBLE)) > 0 && sd->weapontype1 == W_DAGGER) || sd->double_rate > 0)
 		{	//Success chance is not added, the higher one is used [Skotlex]
-			if (rnd()%100 < (5*skill_lv>sd->double_rate?5*skill_lv:sd->double_rate))
+			if (rnd()%100 < (5*wa->skill_lv>sd->double_rate?5*wa->skill_lv:sd->double_rate))
 			{
-				wd.div_=skill_get_num(TF_DOUBLE,skill_lv?skill_lv:1);
-				damage_div_fix(wd.damage, wd.div_);
-				wd.type = 0x08;
+				wa->wd.div_=skill_get_num(TF_DOUBLE,wa->skill_lv?wa->skill_lv:1);
+				damage_div_fix(wa->wd.damage, wa->wd.div_);
+				wa->wd.type = 0x08;
 			}
 		} else
 		if (sd->weapontype1 == W_REVOLVER &&
-			(skill_lv = pc_checkskill(sd,GS_CHAINACTION)) > 0 &&
-			(rnd()%100 < 5*skill_lv)
+			(wa->skill_lv = pc_checkskill(sd,GS_CHAINACTION)) > 0 &&
+			(rnd()%100 < 5*wa->skill_lv)
 			)
 		{
-			wd.div_=skill_get_num(GS_CHAINACTION,skill_lv);
-			damage_div_fix(wd.damage, wd.div_);
-			wd.type = 0x08;
+			wa->wd.div_=skill_get_num(GS_CHAINACTION,wa->skill_lv);
+			damage_div_fix(wa->wd.damage, wa->wd.div_);
+			wa->wd.type = 0x08;
 		}
 	}
+}
+
+// Two weapons, or a katar: the share of each hand
+static void weapon_attack_hands(struct weapon_attack *wa)
+{
+	struct map_session_data *sd = wa->sd;
+	int skill_num = wa->skill_num;
+	short skill;
 
 	if (sd)
 	{
-		if (!flag.rh && flag.lh)
+		if (!wa->flag.rh && wa->flag.lh)
 		{	//Move lh damage to the rh
-			wd.damage = wd.damage2;
-			wd.damage2 = 0;
-			flag.rh=1;
-			flag.lh=0;
-		} else if(flag.rh && flag.lh)
+			wa->wd.damage = wa->wd.damage2;
+			wa->wd.damage2 = 0;
+			wa->flag.rh=1;
+			wa->flag.lh=0;
+		} else if(wa->flag.rh && wa->flag.lh)
 		{	//Dual-wield
-			if (wd.damage)
+			if (wa->wd.damage)
 			{
 				skill = pc_checkskill(sd,AS_RIGHT);
-				wd.damage = wd.damage * (50 + (skill * 10))/100;
-				if(wd.damage < 1) wd.damage = 1;
+				wa->wd.damage = wa->wd.damage * (50 + (skill * 10))/100;
+				if(wa->wd.damage < 1) wa->wd.damage = 1;
 			}
-			if (wd.damage2)
+			if (wa->wd.damage2)
 			{
 				skill = pc_checkskill(sd,AS_LEFT);
-				wd.damage2 = wd.damage2 * (30 + (skill * 10))/100;
-				if(wd.damage2 < 1) wd.damage2 = 1;
+				wa->wd.damage2 = wa->wd.damage2 * (30 + (skill * 10))/100;
+				if(wa->wd.damage2 < 1) wa->wd.damage2 = 1;
 			}
 		} else if(sd->status.weapon == W_KATAR && !skill_num)
 		{ //Katars (offhand damage only applies to normal attacks, tested on Aegis 10.2)
 			skill = pc_checkskill(sd,TF_DOUBLE);
-			wd.damage2 = wd.damage * (1 + (skill * 2))/100;
+			wa->wd.damage2 = wa->wd.damage * (1 + (skill * 2))/100;
 
-			if(wd.damage && !wd.damage2) wd.damage2 = 1;
-			flag.lh = 1;
+			if(wa->wd.damage && !wa->wd.damage2) wa->wd.damage2 = 1;
+			wa->flag.lh = 1;
 		}
 	}
+}
 
-	if(!flag.rh && wd.damage)
-		wd.damage=0;
+// Reductions of the target's statuses, map (WoE) and so on
+static void weapon_attack_final_damage(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct block_list *target = wa->target;
+	int skill_num = wa->skill_num;
+	int skill_lv = wa->skill_lv;
 
-	if(!flag.lh && wd.damage2)
-		wd.damage2=0;
-
-	if(wd.damage + wd.damage2)
+	if(wa->wd.damage + wa->wd.damage2)
 	{	//There is a total damage value
-		if(!wd.damage2) {
-			wd.damage=battle_calc_damage(src,target,wd.damage,wd.div_,skill_num,skill_lv,wd.flag);
+		if(!wa->wd.damage2) {
+			wa->wd.damage=battle_calc_damage(src,target,wa->wd.damage,wa->wd.div_,skill_num,skill_lv,wa->wd.flag);
 			if (map_flag_gvg2(target->m))
-				wd.damage=battle_calc_gvg_damage(src,target,wd.damage,wd.div_,skill_num,skill_lv,wd.flag);
+				wa->wd.damage=battle_calc_gvg_damage(src,target,wa->wd.damage,wa->wd.div_,skill_num,skill_lv,wa->wd.flag);
 		} else
-		if(!wd.damage) {
-			wd.damage2=battle_calc_damage(src,target,wd.damage2,wd.div_,skill_num,skill_lv,wd.flag);
+		if(!wa->wd.damage) {
+			wa->wd.damage2=battle_calc_damage(src,target,wa->wd.damage2,wa->wd.div_,skill_num,skill_lv,wa->wd.flag);
 			if (map_flag_gvg2(target->m))
-				wd.damage2=battle_calc_gvg_damage(src,target,wd.damage2,wd.div_,skill_num,skill_lv,wd.flag);
+				wa->wd.damage2=battle_calc_gvg_damage(src,target,wa->wd.damage2,wa->wd.div_,skill_num,skill_lv,wa->wd.flag);
 		} else
 		{
-			int d1=wd.damage+wd.damage2,d2=wd.damage2;
-			wd.damage=battle_calc_damage(src,target,d1,wd.div_,skill_num,skill_lv,wd.flag);
+			int d1=wa->wd.damage+wa->wd.damage2,d2=wa->wd.damage2;
+			wa->wd.damage=battle_calc_damage(src,target,d1,wa->wd.div_,skill_num,skill_lv,wa->wd.flag);
 			if (map_flag_gvg2(target->m))
-				wd.damage=battle_calc_gvg_damage(src,target,wd.damage,wd.div_,skill_num,skill_lv,wd.flag);
-			wd.damage2=(d2*100/d1)*wd.damage/100;
-			if(wd.damage > 1 && wd.damage2 < 1) wd.damage2=1;
-			wd.damage-=wd.damage2;
+				wa->wd.damage=battle_calc_gvg_damage(src,target,wa->wd.damage,wa->wd.div_,skill_num,skill_lv,wa->wd.flag);
+			wa->wd.damage2=(d2*100/d1)*wa->wd.damage/100;
+			if(wa->wd.damage > 1 && wa->wd.damage2 < 1) wa->wd.damage2=1;
+			wa->wd.damage-=wa->wd.damage2;
 		}
 	}
+}
 
-	if(skill_num==ASC_BREAKER)
-	{	//Breaker's int-based damage (a misc attack?)
-		struct Damage md = battle_calc_misc_attack(src, target, skill_num, skill_lv, wflag);
-		wd.damage += md.damage;
-	}
+// Weapons and armor that this hit may break
+static void weapon_attack_break_equip(struct weapon_attack *wa)
+{
+	struct block_list *src = wa->src;
+	struct block_list *target = wa->target;
+	struct map_session_data *sd = wa->sd;
+	struct status_change *sc = wa->sc;
+	int skill_num = wa->skill_num;
 
-	if (wd.damage || wd.damage2) {
+	if (wa->wd.damage || wa->wd.damage2) {
 		if (sd && battle_config.equip_self_break_rate)
 		{	// Self weapon breaking
 			int breakrate = battle_config.equip_natural_break_rate;
@@ -2267,6 +2366,179 @@ static struct Damage battle_calc_weapon_attack(
 				skill_break_equip(target, EQP_ARMOR, breakrate[1], BCT_ENEMY);
 		}
 	}
+}
+
+/*==========================================
+ * battle_calc_weapon_attack (by Skotlex)
+ *------------------------------------------*/
+static struct Damage battle_calc_weapon_attack(
+	struct block_list *src,struct block_list *target,int skill_num,int skill_lv,int wflag)
+{
+	struct weapon_attack hit, *wa = &hit;
+	struct map_session_data *sd, *tsd;
+	struct status_change *sc = status_get_sc(src);
+	struct status_change *tsc = status_get_sc(target);
+	struct status_data *sstatus = status_get_status_data(src);
+	struct status_data *tstatus = status_get_status_data(target);
+	short skill, nk;
+
+	memset(wa,0,sizeof(*wa));
+
+	if(src==NULL || target==NULL)
+	{
+		nullpo_info(NLP_MARK);
+		return wa->wd;
+	}
+	//Initial flag
+	wa->flag.rh=1;
+	wa->flag.weapon=1;
+	wa->flag.infdef=(tstatus->mode&MD_PLANT?1:0);
+
+	//Initial Values
+	wa->wd.type=0; //Normal attack
+	wa->wd.div_=skill_num?skill_get_num(skill_num,skill_lv):1;
+	if (skill_num == LK_SPIRALPIERCE && src->type == BL_MOB && wa->wd.div_ > 0)
+		wa->wd.div_ *= -1; //Monsters use their full ATK here, not the weapon weight: show the hits, do not multiply by them.
+	wa->wd.amotion=(skill_num && skill_get_inf(skill_num)&INF_GROUND_SKILL)?0:sstatus->amotion; //Amotion should be 0 for ground skills.
+	if(skill_num == KN_AUTOCOUNTER)
+		wa->wd.amotion >>= 1;
+	wa->wd.dmotion=tstatus->dmotion;
+	wa->wd.blewcount=skill_get_blewcount(skill_num,skill_lv);
+	wa->wd.flag = BF_WEAPON; //Initial Flag
+	wa->wd.flag|= skill_num?BF_SKILL:BF_NORMAL;
+	wa->wd.dmg_lv=ATK_DEF;	//This assumption simplifies the assignation later
+	nk = skill_get_nk(skill_num);
+	wa->flag.hit	= nk&NK_IGNORE_FLEE?1:0;
+	wa->flag.idef = wa->flag.idef2 = nk&NK_IGNORE_DEF?1:0;
+
+	if (sc && !sc->count)
+		sc = NULL; //Skip checking as there are no status changes active.
+	if (tsc && !tsc->count)
+		tsc = NULL; //Skip checking as there are no status changes active.
+
+	BL_CAST(BL_PC, src, sd);
+	BL_CAST(BL_PC, target, tsd);
+
+	wa->streak_steps = battle_streak_steps(src, target, skill_num); // [streak] decided for hits and misses alike
+
+	if(sd)
+		wa->wd.blewcount += battle_blewcount_bonus(sd, skill_num);
+
+	//Set miscellaneous data that needs be filled regardless of hit/miss
+	if(
+		(sd && sd->state.arrow_atk) ||
+		(!sd && ((skill_num && skill_get_ammotype(skill_num)) || sstatus->rhw.range>3))
+	)
+		wa->flag.arrow = 1;
+
+	// what the parts read; only wd and flag (and skill_lv in double_attack) change from here on
+	wa->src = src;
+	wa->target = target;
+	wa->sd = sd;
+	wa->tsd = tsd;
+	wa->sc = sc;
+	wa->tsc = tsc;
+	wa->sstatus = sstatus;
+	wa->tstatus = tstatus;
+	wa->skill_num = skill_num;
+	wa->skill_lv = skill_lv;
+	wa->wflag = wflag;
+	wa->nk = nk;
+
+	weapon_attack_skill_flags(wa);
+
+	if (!skill_num && tstatus->flee2 && rnd()%1000 < tstatus->flee2)
+	{	//Check for Lucky Dodge
+		wa->wd.type=0x0b;
+		wa->wd.dmg_lv=ATK_LUCKY;
+		if (wa->wd.div_ < 0) wa->wd.div_*=-1;
+		return wa->wd;
+	}
+
+	weapon_attack_element(wa);
+
+	if(!skill_num)
+	{	//Skills ALWAYS use ONLY your right-hand weapon (tested on Aegis 10.2)
+		if (sd && sd->weapontype1 == 0 && sd->weapontype2 > 0)
+		{
+			wa->flag.rh=0;
+			wa->flag.lh=1;
+		}
+		if (sstatus->lhw && sstatus->lhw->atk)
+			wa->flag.lh=1;
+	}
+
+	weapon_attack_critical(wa);
+	weapon_attack_sure_hit(wa);
+	if (!wa->flag.hit)
+		weapon_attack_hit_roll(wa);
+
+	if (wa->flag.hit && !wa->flag.infdef) //No need to do the math for plants
+	{	//Hitting attack
+
+		weapon_attack_base_damage(wa);
+
+		// [streak] «Натиск» raises the base attack (S.: "прибавка идёт в базовую атаку"); the skill ratio, crit,
+		// cards and element below all build on it. Defense and refine stay apart, so the final numbers grow a bit
+		// slower than the base.
+		if (wa->streak_steps)
+			ATK_RATE(streak_rate(wa->streak_steps, battle_config.weapon_streak_step, battle_config.weapon_streak_max));
+
+		weapon_attack_skill_ratio(wa);
+		//Div fix.
+		damage_div_fix(wa->wd.damage, wa->wd.div_);
+
+		weapon_attack_rate_bonus(wa);
+		weapon_attack_player_bonus(wa);
+		if (!wa->flag.idef || !wa->flag.idef2)
+			weapon_attack_defense(wa);
+		weapon_attack_mastery(wa);
+	} //Here ends flag.hit section, the rest of the function applies to both hitting and missing attacks
+	else if(wa->wd.div_ < 0) //Since the attack missed...
+		wa->wd.div_ *= -1; 
+
+	if(skill_num == CR_GRANDCROSS || skill_num == NPC_GRANDDARKNESS)
+		return wa->wd; //Enough, rest is not needed.
+
+	if(sd && (skill=pc_checkskill(sd,BS_WEAPONRESEARCH)) > 0)
+		ATK_ADD(skill*2);
+
+	if(skill_num==TF_POISON)
+		ATK_ADD(15*skill_lv);
+
+	weapon_attack_attr_fix(wa);
+	weapon_attack_attacker_cards(wa);
+	weapon_attack_target_cards(wa);
+
+	if(wa->flag.infdef)
+	{ //Plants receive 1 damage when hit
+		if (wa->flag.rh && (wa->flag.hit || wa->wd.damage>0))
+			wa->wd.damage = 1;
+		if (wa->flag.lh && (wa->flag.hit || wa->wd.damage2>0))
+			wa->wd.damage2 = 1;
+		if (!(battle_config.skill_min_damage&1)) 
+			//Do not return if you are supposed to deal greater damage to plants than 1. [Skotlex]
+			return wa->wd;
+	}
+
+	weapon_attack_double_attack(wa);
+	weapon_attack_hands(wa);
+
+	if(!wa->flag.rh && wa->wd.damage)
+		wa->wd.damage=0;
+
+	if(!wa->flag.lh && wa->wd.damage2)
+		wa->wd.damage2=0;
+
+	weapon_attack_final_damage(wa);
+
+	if(skill_num==ASC_BREAKER)
+	{	//Breaker's int-based damage (a misc attack?)
+		struct Damage md = battle_calc_misc_attack(src, target, skill_num, skill_lv, wflag);
+		wa->wd.damage += md.damage;
+	}
+
+	weapon_attack_break_equip(wa);
 
 	//SG_FUSION hp penalty [Komurka]
 	if (sc && sc->data[SC_FUSION].timer!=-1)
@@ -2281,7 +2553,7 @@ static struct Damage battle_calc_weapon_attack(
 		status_zap(src, hp, 0);
 	}
 
-	return wd;
+	return wa->wd;
 }
 
 /*==========================================
