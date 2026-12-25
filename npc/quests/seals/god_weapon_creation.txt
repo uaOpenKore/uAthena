@@ -2098,13 +2098,11 @@ OnRun:
 	end;
 
 OnTimer10000:
-	if (#gl_lang == 1) { mapannounce "que_god01.gat","Пам'ятай, що у тебе є лише 10 хвилин на це! Поспішай!",0; }
-	else { mapannounce "que_god01.gat","Remember that you only have 10 minutes for this! Hurry up!",0; }
+	mapannounce "que_god01.gat","Remember that you only have 10 minutes for this! Hurry up!",0;
 	end;
 
 OnTimer610000:
-	if (#gl_lang == 1) { mapannounce "que_god01.gat","Ти занадто повільний! Я віддам цей шанс іншому! Наступний!",0; }
-	else { mapannounce "que_god01.gat","You are too slow! I am going to give the chance to the other! Next!",0; }
+	mapannounce "que_god01.gat","You are too slow! I am going to give the chance to the other! Next!",0;
 	end;
 
 OnTimer612000:
