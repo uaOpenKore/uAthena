@@ -6407,18 +6407,15 @@ OnSold2On:
 	end;
 
 OnTimer420000:
-	if (#gl_lang == 1) mapannounce "que_god02.gat","Дух Ловен починає слабшати...",0,0x70DBDB;
-	else mapannounce "que_god02.gat","Lowen's spirit is beginning to weaken...",0,0x70DBDB;
+	mapannounce "que_god02.gat","Lowen's spirit is beginning to weaken...",0,0x70DBDB;
 	end;
 
 OnTimer480000:
-	if (#gl_lang == 1) mapannounce "que_god02.gat","Ваша присутність у її минулому не може тривати довго...",0,0x70DBDB;
-	else mapannounce "que_god02.gat","Your presense in her past can't be maintained for much longer...",0,0x70DBDB;
+	mapannounce "que_god02.gat","Your presense in her past can't be maintained for much longer...",0,0x70DBDB;
 	end;
 
 OnTimer540000:
-	if (#gl_lang == 1) mapannounce "que_god02.gat","Дух Ловен більше не може утримувати вас у минулому.",0,0x70DBDB;
-	else mapannounce "que_god02.gat","Lowen's spirit can't keep you in the past any longer.",0,0x70DBDB;
+	mapannounce "que_god02.gat","Lowen's spirit can't keep you in the past any longer.",0,0x70DBDB;
 	end;
 
 OnTimer542000:
@@ -8713,22 +8710,19 @@ OnTouch:
 }
 
 OnTimer1000:
-	if (#gl_lang == 1) mapannounce "mjo_dun02.gat","Грер: Поспішай і доведи, що я можу тобі довіряти!",0,0x70DBDB;
-	else mapannounce "mjo_dun02.gat","Grer: Hurry and show that I can trust you!",0,0x70DBDB;
+	mapannounce "mjo_dun02.gat","Grer: Hurry and show that I can trust you!",0,0x70DBDB;
 	end;
 
 OnTimer240000:
-	if (#gl_lang == 1) mapannounce "mjo_dun02.gat","Грер: Гррр, я не буду чекати набагато довше!",0,0x70DBDB;
-	else mapannounce "mjo_dun02.gat","Grer: Grrr, I won't wait much longer!",0,0x70DBDB;
+	mapannounce "mjo_dun02.gat","Grer: Grrr, I won't wait much longer!",0,0x70DBDB;
 	end;
 
 OnTimer298000:
-	if (#gl_lang == 1) mapannounce "mjo_dun02.gat","Грер: Прощавай, людино!",0,0x70DBDB;
-	else mapannounce "mjo_dun02.gat","Grer: Farewell, human!",0,0x70DBDB;
+	mapannounce "mjo_dun02.gat","Grer: Farewell, human!",0,0x70DBDB;
 	end;
 
 OnTimer300000:
-	warp "mjo_dun02.gat",118,56;
+	areawarp "mjo_dun02.gat",123,33,129,39,"mjo_dun02.gat",118,56; // the timer has no player attached
 	disablenpc "Grer#1";
 	end;
 
