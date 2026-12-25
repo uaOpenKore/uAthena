@@ -137,7 +137,7 @@ is_charcommand_sub(const int fd, struct map_session_data* sd, const char* str, i
 		if (map[sd->bl.m].nocommand &&
 			gmlvl < map[sd->bl.m].nocommand)
 		{	//Command not allowed on this map.
-			sprintf(output, msg_txt(143));
+			sprintf(output, "%s", msg_txt(143));
 			clif_displaymessage(fd, output);
 			return AtCommand_None;
 		}
@@ -739,7 +739,7 @@ charcommand_itemlist(
 	struct map_session_data *pl_sd;
 	struct item_data *item_data, *item_temp;
 	int i, j, equip, count, counter, counter2;
-	char character[NAME_LENGTH], output[200], equipstr[100], outputtmp[200];
+	char character[NAME_LENGTH], output[200], equipstr[256], outputtmp[200];
 	struct item *i_item; //Current inventory item.
 	nullpo_retr(-1, sd);
 

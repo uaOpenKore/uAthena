@@ -9386,7 +9386,7 @@ void check_fake_id(int fd, struct map_session_data *sd, int target_id)
 			socket_set_disconnect_reason(sd->fd, SDC_HACK_CHECK); // [dc-log] (ТЗ п.11)
 			clif_setwaitclose(sd->fd); // forced to disconnect because of the hack
 			// message about the ban
-			sprintf(message_to_gm, msg_txt(540)); //  This player has been definitivly blocked.
+			sprintf(message_to_gm, "%s", msg_txt(540)); //  This player has been definitivly blocked.
 		// if we ban people
 		} else if (battle_config.ban_bot > 0) {
 			chrif_char_ask_name(-1, sd->status.name, 2, 0, 0, 0, 0, battle_config.ban_bot, 0); // type: 2 - ban (year, month, day, hour, minute, second)
@@ -9396,7 +9396,7 @@ void check_fake_id(int fd, struct map_session_data *sd, int target_id)
 			sprintf(message_to_gm, msg_txt(507), battle_config.ban_bot); //  This player has been banned for %d minute(s).
 		} else { // impossible to display: we don't send fake player if battle_config.ban_bot is == 0
 			// message about the ban
-			sprintf(message_to_gm, msg_txt(508)); //  This player hasn't been banned (Ban option is disabled).
+			sprintf(message_to_gm, "%s", msg_txt(508)); //  This player hasn't been banned (Ban option is disabled).
 		}
 		intif_wis_message_to_gm(wisp_server_name, battle_config.hack_info_GM_level, message_to_gm);
 		// send this info cause the bot ask until get an answer, damn spam
@@ -9429,7 +9429,7 @@ void check_fake_id(int fd, struct map_session_data *sd, int target_id)
 			socket_set_disconnect_reason(sd->fd, SDC_HACK_CHECK); // [dc-log] (ТЗ п.11)
 			clif_setwaitclose(sd->fd); // forced to disconnect because of the hack
 			// message about the ban
-			sprintf(message_to_gm, msg_txt(540)); //  This player has been definitivly blocked.
+			sprintf(message_to_gm, "%s", msg_txt(540)); //  This player has been definitivly blocked.
 		// if we ban people
 		} else if (battle_config.ban_bot > 0) {
 			chrif_char_ask_name(-1, sd->status.name, 2, 0, 0, 0, 0, battle_config.ban_bot, 0); // type: 2 - ban (year, month, day, hour, minute, second)
@@ -9439,7 +9439,7 @@ void check_fake_id(int fd, struct map_session_data *sd, int target_id)
 			sprintf(message_to_gm, msg_txt(507), battle_config.ban_bot); //  This player has been banned for %d minute(s).
 		} else { // impossible to display: we don't send fake player if battle_config.ban_bot is == 0
 			// message about the ban
-			sprintf(message_to_gm, msg_txt(508)); //  This player hasn't been banned (Ban option is disabled).
+			sprintf(message_to_gm, "%s", msg_txt(508)); //  This player hasn't been banned (Ban option is disabled).
 		}
 		intif_wis_message_to_gm(wisp_server_name, battle_config.hack_info_GM_level, message_to_gm);
 		// send this info cause the bot ask until get an answer, damn spam
@@ -9476,7 +9476,7 @@ void clif_parse_GetCharNameRequest(int fd, struct map_session_data *sd)
 
 	account_id = RFIFOL(fd,packet_db[sd->packet_ver][RFIFOW(fd,0)].pos[0]);
 
-	if(account_id<0 && -account_id == sd->bl.id) // for disguises [Valaris]
+	if(account_id<0 && account_id == -sd->bl.id) // for disguises [Valaris]
 		account_id= sd->bl.id;
 	//Is this possible? Lagged clients could request names of already gone mobs/players. [Skotlex]
 	if ((bl = map_id2bl(account_id)) != NULL)	
@@ -9753,7 +9753,7 @@ void clif_parse_ActionRequest_sub(struct map_session_data *sd, int action_type, 
 	pc_stop_walking(sd, 1);
 	pc_stop_attack(sd);
 
-	if(target_id<0 && -target_id == sd->bl.id) // for disguises [Valaris]
+	if(target_id<0 && target_id == -sd->bl.id) // for disguises [Valaris]
 		target_id = sd->bl.id;
 
 	switch(action_type)
@@ -10638,7 +10638,7 @@ void clif_parse_UseSkillToId(int fd, struct map_session_data *sd)
 	if(sd->sc.option&(OPTION_WEDDING|OPTION_XMAS))
 		return;
 
-	if(target_id<0 && -target_id == sd->bl.id) // for disguises [Valaris]
+	if(target_id<0 && target_id == -sd->bl.id) // for disguises [Valaris]
 		target_id = sd->bl.id;
 
 	if(sd->menuskill_id)
@@ -12855,9 +12855,9 @@ int clif_parse(int fd)
 		{
 			// [stallmetric] a packet that holds the main loop over 50 ms is named: which one, whose, how much of it
 			// was CPU work (S. 2026-12-11). Who is read before the call: the handler may free sd (quit, map change).
-			// No IP address in the line.
+			// No IP address in the line. cpu_ms counts from the start of the round: a reading per packet was a
+			// system call each, 2% of the whole server (perf 23.12.2026).
 			t_tick p0 = metrics_log ? gettick_nocache() : 0;
-			int64 c0 = metrics_log ? thread_cpu_us() : 0;
 			int aid = sd ? sd->status.account_id : 0, cid = sd ? sd->status.char_id : 0;
 			unsigned short mi = sd ? sd->mapindex : 0;
 			char who[NAME_LENGTH];
@@ -12870,7 +12870,7 @@ int clif_parse(int fd)
 					time_t now = time(NULL);
 					strftime(at, sizeof(at), "%H:%M:%S", localtime(&now));
 					ShowWarning("[LOOPMETRIC] slow_packet at=%s cmd=0x%04x ms=%d cpu_ms=%d aid=%d cid=%d name='%s' map=%s\n",
-						at, cmd, ms, (int)((thread_cpu_us() - c0) / 1000), aid, cid, who, mi ? mapindex_id2name(mi) : "-");
+						at, cmd, ms, (int)min(ms, (thread_cpu_us() - lm_cpu0) / 1000), aid, cid, who, mi ? mapindex_id2name(mi) : "-");
 				}
 			}
 		}

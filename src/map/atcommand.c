@@ -777,7 +777,7 @@ AtCommandType is_atcommand_sub(const int fd, struct map_session_data* sd, const 
 		if (map[sd->bl.m].nocommand &&
 			gmlvl < map[sd->bl.m].nocommand)
 		{	//Command not allowed on this map.
-			sprintf(atcmd_output, msg_txt(143)); 
+			sprintf(atcmd_output, "%s", msg_txt(143)); 
 			clif_displaymessage(fd, atcmd_output);
 			return AtCommand_None;
 		}
@@ -3716,7 +3716,7 @@ int atcommand_produce(const int fd, struct map_session_data* sd, const char* com
 	if ((item_data = itemdb_searchname(item_name)) == NULL &&
 	    (item_data = itemdb_exists(atoi(item_name))) == NULL)
 	{
-		sprintf(atcmd_output, msg_txt(170)); // This item is not an equipment.
+		sprintf(atcmd_output, "%s", msg_txt(170)); // This item is not an equipment.
 		clif_displaymessage(fd, atcmd_output);
 		return -1;
 	}

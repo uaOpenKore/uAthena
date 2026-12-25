@@ -38,6 +38,8 @@ OPT += -ffast-math
 OPT += -march=native -mtune=native
 
 OPT += -Wall
+# each of these found a real mistake (25.12.2026); the tree builds without a single one, keep it so
+OPT += -Wformat-security -Wabsolute-value
 OPT += -Wno-sign-compare
 OPT += -Wno-unused-parameter -Wno-pointer-sign -Wno-switch -DHAVE_SETRLIMIT -Wno-unused -Wno-parentheses -fstack-protector
 

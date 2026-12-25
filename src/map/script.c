@@ -14507,7 +14507,7 @@ BUILDIN_FUNC(getnpcid)
 		return 0;
 	}
 	if( script_getnum(st,2) != 0 ) {
-		ShowError("buildin_getnpcid: invalid parameter (%d).\n", script_getnum(st,2));
+		ShowError("buildin_getnpcid: invalid parameter (%d).\n", (int)script_getnum(st,2));
 		script_pushint(st, 0);
 		return 1;
 	}
@@ -14669,7 +14669,7 @@ static int buildin_cloak_common(struct script_state* st, bool cloak, bool self)
 	}
 	if (script_hasdata(st,3)) {
 		if ((sd = map_charid2sd(script_getnum(st,3))) == NULL) {
-			ShowError("buildin_cloak: NPC '%s' on a character %d that is not online.\n", nd->exname, script_getnum(st,3));
+			ShowError("buildin_cloak: NPC '%s' on a character %d that is not online.\n", nd->exname, (int)script_getnum(st,3));
 			return 0;
 		}
 	} else if (self) {

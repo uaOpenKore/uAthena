@@ -203,7 +203,7 @@ int impossible_trade_check(struct map_session_data *sd)
 				socket_set_disconnect_reason(sd->fd, SDC_HACK_CHECK); // [dc-log] (ТЗ п.11)
 				clif_setwaitclose(sd->fd); // forced to disconnect because of the hack
 				// message about the ban
-				sprintf(message_to_gm, msg_txt(540)); //  This player has been definitivly blocked.
+				sprintf(message_to_gm, "%s", msg_txt(540)); //  This player has been definitivly blocked.
 			// if we ban people
 			} else if (battle_config.ban_hack_trade > 0) {
 				chrif_char_ask_name(-1, sd->status.name, 2, 0, 0, 0, 0, battle_config.ban_hack_trade, 0); // type: 2 - ban (year, month, day, hour, minute, second)
@@ -213,7 +213,7 @@ int impossible_trade_check(struct map_session_data *sd)
 				sprintf(message_to_gm, msg_txt(507), battle_config.ban_hack_trade); //  This player has been banned for %d minute(s).
 			} else
 				// message about the ban
-				sprintf(message_to_gm, msg_txt(508)); //  This player hasn't been banned (Ban option is disabled).
+				sprintf(message_to_gm, "%s", msg_txt(508)); //  This player hasn't been banned (Ban option is disabled).
 			
 			intif_wis_message_to_gm(wisp_server_name, battle_config.hack_info_GM_level, message_to_gm);
 			return 1;
