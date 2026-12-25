@@ -7202,7 +7202,7 @@ int atcommand_skilltree(const int fd, struct map_session_data* sd, const char* c
 	tbl, pc_checkskill(pl_sd, 1));
 	clif_displaymessage(fd, atcmd_output);
 
-	for (j = 0; skill_tree[c][j].id != 0; j++) {
+	for (j = 0; j < MAX_SKILL_TREE && skill_tree[c][j].id != 0; j++) {
 		if (skill_tree[c][j].id == skillnum) {
 			skillidx = j;
 			break;

@@ -788,7 +788,7 @@ const char*	skill_get_desc( int id ){
 int skill_tree_get_max(int id, int b_class)
 {
 	int i, skillid;
-	for(i=0;(skillid=skill_tree[b_class][i].id)>0;i++)
+	for(i=0;i < MAX_SKILL_TREE && (skillid=skill_tree[b_class][i].id)>0;i++)
 		if (id == skillid) return skill_tree[b_class][i].max;
 	return skill_get_max (id);
 }
