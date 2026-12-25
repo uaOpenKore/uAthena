@@ -4878,57 +4878,36 @@ int status_get_sc_def(struct block_list *bl, int type, int rate, int tick, int f
 }
 
 /*==========================================
- * Starts a status change.
- * type = type, val1~4 depend on the type.
- * rate = base success rate. 10000 = 100%
- * Tick is base duration
- * flag:
- * &1: Cannot be avoided (it has to start)
- * &2: Tick should not be reduced (by vit, luk, lv, etc)
- * &4: sc_data loaded, no value has to be altered.
- * &8: rate should not be reduced
+ * The parts of status_change_start, in the order they run. A part that answers anything but SC_START_GOES_ON
+ * ends it: the answer is the return value (0 = the status did not start).
  *------------------------------------------*/
-int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,intptr_t val2,intptr_t val3,intptr_t val4,int tick,int flag)
-{
-	struct map_session_data *sd = NULL;
-	struct status_change* sc;
+struct sc_start {
+	struct block_list *bl;
+	struct map_session_data *sd;
+	struct status_change *sc;
 	struct status_data *status;
 	struct view_data *vd;
-	int opt_flag, calc_flag, undead_flag;
+	int type;
+	int flag;
+	int undead_flag;
+	intptr_t val1, val2, val3, val4;
+	int tick;
+	int calc_flag; // SCB_*: what has to be calculated again
+};
 
-	nullpo_retr(0, bl);
-	sc=status_get_sc(bl);
-	status = status_get_status_data(bl);
+enum { SC_START_GOES_ON = -1, SC_START_NOT_MINE = -2 };
 
-	if (!sc || status_isdead(bl))
-		return 0;
-	
-	switch (bl->type)
-	{
-		case BL_PC:
-			sd=(struct map_session_data *)bl;
-			break;
-		case BL_MOB:
-			if (((struct mob_data*)bl)->class_ == MOBID_EMPERIUM && type != SC_SAFETYWALL)
-				return 0; //Emperium can't be afflicted by status changes.
-			break;
-	}
+// Immunities and other reasons for the status not to start; the strip skills take the item off here
+static int sc_start_immune(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct map_session_data *sd = st->sd;
+	struct status_change *sc = st->sc;
+	struct status_data *status = st->status;
+	int type = st->type;
+	int flag = st->flag;
+	int undead_flag = st->undead_flag;
 
-	if(type < 0 || type >= SC_MAX) {
-		if(battle_config.error_log)
-			ShowError("status_change_start: invalid status change (%d)!\n", type);
-		return 0;
-	}
-
-	//Check resistance.
-	if (!(flag&(1|4))) {
-		tick = status_get_sc_def(bl, type, rate, tick, flag);
-		if (!tick) return 0;
-	}
-
-	undead_flag=battle_check_undead(status->race,status->def_ele);
-
-	//Check for inmunities / sc fails
 	switch (type) {
 	case SC_FREEZE:
 	case SC_STONE:
@@ -5018,13 +4997,13 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 		if (!bstatus) return 0;
 		if (sc->data[type].timer != -1)
 		{	//Pile up with previous values.
-			if(!val2) val2 = sc->data[type].val2;
-			val3 |= sc->data[type].val3;
-			val4 |= sc->data[type].val4;
+			if(!st->val2) st->val2 = sc->data[type].val2;
+			st->val3 |= sc->data[type].val3;
+			st->val4 |= sc->data[type].val4;
 		}
-		mode = val2?val2:bstatus->mode; //Base mode
-		if (val4) mode&=~val4; //Del mode
-		if (val3) mode|= val3; //Add mode
+		mode = st->val2?st->val2:bstatus->mode; //Base mode
+		if (st->val4) mode&=~st->val4; //Del mode
+		if (st->val3) mode|= st->val3; //Add mode
 		if (mode == bstatus->mode) { //No change.
 			if (sc->data[type].timer != -1) //Abort previous status
 				return status_change_end(bl, type, -1);
@@ -5036,14 +5015,14 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 	case SC_STRIPWEAPON:
 		if (sd) {
 			int i;
-			opt_flag = 0; //Reuse to check success condition.
+			int found = 0; // which hands held a weapon
 			if(sd->unstripable_equip&EQP_WEAPON)
 				return 0;
 			i = sd->equip_index[EQI_HAND_L];
 			if (i>=0 && sd->inventory_data[i] &&
 				sd->inventory_data[i]->type == IT_WEAPON)
 			{
-				opt_flag|=1;
+				found|=1;
 				pc_unequipitem(sd,i,3); //L-hand weapon
 			}
 
@@ -5051,10 +5030,10 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			if (i>=0 && sd->inventory_data[i] &&
 				sd->inventory_data[i]->type == IT_WEAPON)
 			{
-				opt_flag|=2;
+				found|=2;
 				pc_unequipitem(sd,i,3);
 			}
-			if (!opt_flag) return 0;
+			if (!found) return 0;
 		}
 		break;
 	case SC_STRIPSHIELD:
@@ -5092,30 +5071,47 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 		}
 		break;
 	}
+	return SC_START_GOES_ON;
+}
 
-	//Check for BOSS resistances
-	if(status->mode&MD_BOSS && !(flag&1)) {
-		 if (type>=SC_COMMON_MIN && type <= SC_COMMON_MAX)
-			 return 0;
-		 switch (type) {
-			case SC_BLESSING:
-			  if (!undead_flag && status->race != RC_DEMON)
-				  break;
-			case SC_DECREASEAGI:
-			case SC_SIGNUMCRUCIS:
-			case SC_PROVOKE:
-			case SC_ROKISWEIL:
-			case SC_COMA:
-			case SC_GRAVITATION:
-			case SC_SUITON:
-			case SC_STRIPWEAPON:
-			case SC_STRIPSHIELD:
-			case SC_STRIPARMOR:
-			case SC_STRIPHELM:
-				return 0;
-		}
+// What a boss cannot get
+static int sc_start_boss_resist(struct sc_start *st)
+{
+	struct status_data *status = st->status;
+	int type = st->type;
+	int undead_flag = st->undead_flag;
+
+	 if (type>=SC_COMMON_MIN && type <= SC_COMMON_MAX)
+		 return 0;
+	 switch (type) {
+		case SC_BLESSING:
+		  if (!undead_flag && status->race != RC_DEMON)
+			  break;
+		case SC_DECREASEAGI:
+		case SC_SIGNUMCRUCIS:
+		case SC_PROVOKE:
+		case SC_ROKISWEIL:
+		case SC_COMA:
+		case SC_GRAVITATION:
+		case SC_SUITON:
+		case SC_STRIPWEAPON:
+		case SC_STRIPSHIELD:
+		case SC_STRIPARMOR:
+		case SC_STRIPHELM:
+			return 0;
 	}
-	//Before overlapping fail, one must check for status cured.
+	return SC_START_GOES_ON;
+}
+
+// Statuses that the new one ends
+static int sc_start_cancel_others(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct status_change *sc = st->sc;
+	struct status_data *status = st->status;
+	int type = st->type;
+	int undead_flag = st->undead_flag;
+
 	switch (type) {
 	case SC_BLESSING:
 		if ((!undead_flag && status->race!=RC_DEMON) || bl->type == BL_PC) {
@@ -5247,304 +5243,156 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			return 0;
 		break;
 	}
-	//Check for overlapping fails
-	if(sc->data[type].timer != -1){
-		switch (type) {
-			case SC_ADRENALINE:
-			case SC_ADRENALINE2:
-			case SC_WEAPONPERFECTION:
-			case SC_OVERTHRUST:
-				if (sc->data[type].val2 > val2)
-					return 0;
-			break;
-			case SC_STUN:
-			case SC_SLEEP:
-			case SC_POISON:
-			case SC_CURSE:
-			case SC_SILENCE:
-			case SC_CONFUSION:
-			case SC_BLIND:
-			case SC_BLEEDING:
-			case SC_DPOISON:
-			case SC_CLOSECONFINE2: //Can't be re-closed in.
-			case SC_MARIONETTE:
-			case SC_MARIONETTE2:
-			case SC_NOCHAT:
-			case SC_CHANGE: //Otherwise your Hp/Sp would get refilled while still within effect of the last invocation.
+	return SC_START_GOES_ON;
+}
+
+// The target has this status already: keep the old one or replace it
+static int sc_start_overlap(struct sc_start *st)
+{
+	struct status_change *sc = st->sc;
+	int type = st->type;
+
+	switch (type) {
+		case SC_ADRENALINE:
+		case SC_ADRENALINE2:
+		case SC_WEAPONPERFECTION:
+		case SC_OVERTHRUST:
+			if (sc->data[type].val2 > st->val2)
 				return 0;
-			case SC_COMBO:
-			case SC_DANCING:
-			case SC_DEVOTION:
-			case SC_ASPDPOTION0:
-			case SC_ASPDPOTION1:
-			case SC_ASPDPOTION2:
-			case SC_ASPDPOTION3:
-			case SC_ATKPOTION:
-			case SC_MATKPOTION:
-			case SC_ENCHANTARMS:
-			case SC_ARMOR_ELEMENT:
-			case SC_ARMOR_RESIST:
-			case SC_ITEMSCRIPT:	// another card scroll replaces the one in use
-			case SC_S_LIFEPOTION:
-			case SC_L_LIFEPOTION:
-				break;
-			case SC_GOSPEL:
-				 //Must not override a casting gospel char.
-				if(sc->data[type].val4 == BCT_SELF)
-					return 0;
-				if(sc->data[type].val1 > val1)
-					return 1;
-				break;
-			case SC_ENDURE:
-				if(sc->data[type].val4 && !val4)
-					return 1; //Don't let you override infinite endure.
-				if(sc->data[type].val1 > val1)
-					return 1;
-				break;
-			case SC_KAAHI:
-				if(sc->data[type].val1 > val1)
-					return 1;
-				//Delete timer if it exists.
-				if (sc->data[type].val4 != -1) {
-					delete_timer(sc->data[type].val4,kaahi_heal_timer);
-					sc->data[type].val4=-1;
-				}
-				break;
-			case SC_JAILED:
-				//When a player is already jailed, do not edit the jail data.
-				val2 = sc->data[type].val2;
-				val3 = sc->data[type].val3;
-				val4 = sc->data[type].val4;
-				break;
-			default:
-				if(sc->data[type].val1 > val1)
-					return 1; //Return true to not mess up skill animations. [Skotlex
-			}
-		(sc->count)--;
-		delete_timer(sc->data[type].timer, status_change_timer);
-		sc->data[type].timer = -1;
-	}
-
-	vd = status_get_viewdata(bl);
-	calc_flag = StatusChangeFlagTable[type];
-	if(!(flag&4)) //Do not parse val settings when loading SCs
-	switch(type){
-		case SC_DECREASEAGI:
-		case SC_INCREASEAGI:
-			val2 = 2 + val1; //Agi change
-			break;
-		case SC_ENDURE:
-			val2 = 7; // Hit-count [Celest]
-			if (!(flag&1) && sd && !map_flag_gvg(bl->m))
-			{
-				struct map_session_data *tsd;
-				int i;
-				for (i = 0; i < 5; i++)
-				{	//See if there are devoted characters, and pass the status to them. [Skotlex]
-					if (sd->devotion[i] && (tsd = map_id2sd(sd->devotion[i])))
-						status_change_start(&tsd->bl,type,10000,val1,val2,val3,val4,tick,1);
-				}
-			}
-			break;
-		case SC_AUTOBERSERK:
-			if (status->hp < status->max_hp>>2 &&
-				(sc->data[SC_PROVOKE].timer==-1 || sc->data[SC_PROVOKE].val2==0))
-					sc_start4(bl,SC_PROVOKE,100,10,1,0,0,60000);
-			break;
-
-		case SC_SIGNUMCRUCIS:
-			val2 = 10 + 4*val1; //Def reduction
-			clif_emotion(bl,4);
-			break;
-		case SC_MAXIMIZEPOWER:
-			val2 = tick>0?tick:60000;
-			break;
-		case SC_EDP:	// [Celest]
-			val2 = val1 + 2; //Chance to Poison enemies.
-			val3 = 50*(val1+1); //Damage increase (+50 +50*lv%)
-			break;
-		case SC_POISONREACT:
-			val2=(val1+1)/2 + val1/10; // Number of counters [Skotlex]
-			val3=50; // + 5*val1; //Chance to counter. [Skotlex]
-			break;
-		case SC_MAGICROD:
-			val2 = val1*20; //SP gained
-			break;
-		case SC_KYRIE:
-			val2 = status->max_hp * (val1 * 2 + 10) / 100; //%Max HP to absorb
-			val3 = (val1 / 2 + 5); //Hits
-			break;
-		case SC_MAGICPOWER:
-			//val1: Skill lv
-			val2 = 1; //Lasts 1 invocation
-			//val3 will store matk_min (needed in case you use ground-spells)
-			//val4 will store matk_max
-			break;
-		case SC_SACRIFICE:
-			val2 = 5; //Lasts 5 hits
-			break;
-		case SC_ENCPOISON:
-			val2= 250+50*val1;	//Poisoning Chance (2.5+0.5%) in 1/10000 rate
-		case SC_ASPERSIO:
-		case SC_FIREWEAPON:
-		case SC_WATERWEAPON:
-		case SC_WINDWEAPON:
-		case SC_EARTHWEAPON:
-		case SC_SHADOWWEAPON:
-		case SC_GHOSTWEAPON:
-			skill_enchant_elemental_end(bl,type);
-			break;
-		case SC_ELEMENTALCHANGE:
-			//Val1 is elemental change level, val2 is element to use.
-			if (!val2) //Val 3 holds the element, when not given, a random one is picked.
-				val2 = rnd()%ELE_MAX;
-			//Elemental Lv is always a random value between  1 and 4.
-			if (val1 == 1)
-				val1 =1+rnd()%4;
-			else if (val1 > 4)
-				val1 = 4;
-			break;
-		case SC_PROVIDENCE:
-			val2=val1*5; //Race/Ele resist
-			break;
-		case SC_REFLECTSHIELD:
-			val2=10+val1*3; //% Dmg reflected
-			if (sd && !(flag&1))
-			{	//Pass it to devoted chars.
-				struct map_session_data *tsd;
-				int i;
-				for (i = 0; i < 5; i++)
-				{	//Pass the status to the other affected chars. [Skotlex]
-					if (sd->devotion[i] && (tsd = map_id2sd(sd->devotion[i])))
-						status_change_start(&tsd->bl,type,10000,val1,val2,0,0,tick,1);
-				}
-			}
-			break;
-		case SC_STRIPWEAPON:
-			if (!sd) //Watk reduction
-				val2 = 5*val1;
-			break;
-		case SC_STRIPSHIELD:
-			if (!sd) //Def reduction
-				val2 = 3*val1;
-			break;
-		case SC_STRIPARMOR:
-			if (!sd) //Vit reduction
-				val2 = 8*val1;
-			break;
-		case SC_STRIPHELM:
-			if (!sd) //Int reduction
-				val2 = 8*val1;
-			break;
-		case SC_AUTOSPELL:
-			//Val1 Skill LV of Autospell
-			//Val2 Skill ID to cast
-			//Val3 Max Lv to cast
-			val4 = 5 + val1*2; //Chance of casting
-			break;
-		case SC_VOLCANO:
-			if (status->def_ele == ELE_FIRE)
-				val2 = val1*10; //Watk increase
-			else
-				val2 = 0;
-			break;
-		case SC_VIOLENTGALE:
-			if (status->def_ele == ELE_WIND)
-				val2 = val1*3; //Flee increase
-			else
-				val2 = 0;
-			break;
-		case SC_DELUGE:
-			if(status->def_ele == ELE_WATER)
-				val2 = deluge_eff[val1-1]; //HP increase
-			else
-				val2 = 0;
-			break;
-		case SC_SUITON:
-			if (!val2 || (sd && (sd->class_&MAPID_UPPERMASK) == MAPID_NINJA)) {
-				//No penalties.
-				val2 = 0; //Agi penalty
-				val3 = 0; //Walk speed penalty
-				break;
-			}
-			val3 = 50;
-			val2 = 3*((val1+1)/3);
-			if (val1 > 4) val2--;
-			break;
-		case SC_ONEHAND:
-		case SC_TWOHANDQUICKEN:
-			val2 = 300;
-			if (val1 > 10) //For boss casted skills [Skotlex]
-				val2 += 20*(val1-10);
-			break;
-		case SC_MERC_QUICKEN: // [Backport] merc Two-Hand Quicken (flat +300 aspd)
-			val2 = 300;
-			break;
-		case SC_SPEARQUICKEN:
-			val2 = 200+10*val1;
-			break;
+		break;
+		case SC_STUN:
+		case SC_SLEEP:
+		case SC_POISON:
+		case SC_CURSE:
+		case SC_SILENCE:
+		case SC_CONFUSION:
+		case SC_BLIND:
+		case SC_BLEEDING:
+		case SC_DPOISON:
+		case SC_CLOSECONFINE2: //Can't be re-closed in.
+		case SC_MARIONETTE:
+		case SC_MARIONETTE2:
+		case SC_NOCHAT:
+		case SC_CHANGE: //Otherwise your Hp/Sp would get refilled while still within effect of the last invocation.
+			return 0;
+		case SC_COMBO:
 		case SC_DANCING:
-			//val1 : Skill ID + LV
-			//val2 : Skill Group of the Dance.
-			//val3 : Brings the skilllv (merged into val1 here)
-			//val4 : Partner
-			if (val1 == CG_MOONLIT)
-				clif_status_change(bl,SI_MOONLIT,1);
-			val1|= (val3<<16);
-			val3 = 0; //Tick duration/Speed penalty.
-			if (sd) { //Store walk speed change in lower part of val3
-				val3 = 500-40*pc_checkskill(sd,(sd->status.sex?BA_MUSICALLESSON:DC_DANCINGLESSON));
-				if (sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_BARDDANCER)
-					val3 = 0; // Soul Linked: walks at the normal speed while performing (S. 24.12; it was about 62%)
-			}
-			val3|= ((tick/1000)<<16)&0xFFFF0000; //Store tick in upper part of val3
-			tick = 1000;
-			break;
-		case SC_LONGING:
-			val2 = 500-100*val1; //Aspd penalty.
-			val3 = 50+10*val1; //Walk speed adjustment.
-			break;
-		case SC_EXPLOSIONSPIRITS:
-			val2 = 75 + 25*val1; //Cri bonus
-			break;
+		case SC_DEVOTION:
 		case SC_ASPDPOTION0:
 		case SC_ASPDPOTION1:
 		case SC_ASPDPOTION2:
 		case SC_ASPDPOTION3:
-			val2 = 50*(2+type-SC_ASPDPOTION0);
+		case SC_ATKPOTION:
+		case SC_MATKPOTION:
+		case SC_ENCHANTARMS:
+		case SC_ARMOR_ELEMENT:
+		case SC_ARMOR_RESIST:
+		case SC_ITEMSCRIPT:	// another card scroll replaces the one in use
+		case SC_S_LIFEPOTION:
+		case SC_L_LIFEPOTION:
 			break;
+		case SC_GOSPEL:
+			 //Must not override a casting gospel char.
+			if(sc->data[type].val4 == BCT_SELF)
+				return 0;
+			if(sc->data[type].val1 > st->val1)
+				return 1;
+			break;
+		case SC_ENDURE:
+			if(sc->data[type].val4 && !st->val4)
+				return 1; //Don't let you override infinite endure.
+			if(sc->data[type].val1 > st->val1)
+				return 1;
+			break;
+		case SC_KAAHI:
+			if(sc->data[type].val1 > st->val1)
+				return 1;
+			//Delete timer if it exists.
+			if (sc->data[type].val4 != -1) {
+				delete_timer(sc->data[type].val4,kaahi_heal_timer);
+				sc->data[type].val4=-1;
+			}
+			break;
+		case SC_JAILED:
+			//When a player is already jailed, do not edit the jail data.
+			st->val2 = sc->data[type].val2;
+			st->val3 = sc->data[type].val3;
+			st->val4 = sc->data[type].val4;
+			break;
+		default:
+			if(sc->data[type].val1 > st->val1)
+				return 1; //Return true to not mess up skill animations. [Skotlex
+		}
+	(sc->count)--;
+	delete_timer(sc->data[type].timer, status_change_timer);
+	sc->data[type].timer = -1;
+	return SC_START_GOES_ON;
+}
 
-		case SC_WEDDING:
-		case SC_XMAS:
-			if (!vd) return 0;
-			//Store previous values as they could be removed.
-			val1 = vd->class_;
-			val2 = vd->weapon;
-			val3 = vd->shield;
-			val4 = vd->cloth_color;
-			unit_stop_attack(bl);
-			clif_changelook(bl,LOOK_WEAPON,0);
-			clif_changelook(bl,LOOK_SHIELD,0);
-			clif_changelook(bl,LOOK_BASE,type==SC_WEDDING?JOB_WEDDING:JOB_XMAS);
-			clif_changelook(bl,LOOK_CLOTHES_COLOR,vd->cloth_color);
+// Ailments and other things that harm the target
+static int sc_start_values_ailment(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct map_session_data *sd = st->sd;
+	struct status_change *sc = st->sc;
+	struct status_data *status = st->status;
+	int type = st->type;
+
+	switch(type){
+		case SC_DECREASEAGI:
+		case SC_INCREASEAGI:
+			st->val2 = 2 + st->val1; //Agi change
+			break;
+		case SC_SIGNUMCRUCIS:
+			st->val2 = 10 + 4*st->val1; //Def reduction
+			clif_emotion(bl,4);
+			break;
+		case SC_STRIPWEAPON:
+			if (!sd) //Watk reduction
+				st->val2 = 5*st->val1;
+			break;
+		case SC_STRIPSHIELD:
+			if (!sd) //Def reduction
+				st->val2 = 3*st->val1;
+			break;
+		case SC_STRIPARMOR:
+			if (!sd) //Vit reduction
+				st->val2 = 8*st->val1;
+			break;
+		case SC_STRIPHELM:
+			if (!sd) //Int reduction
+				st->val2 = 8*st->val1;
+			break;
+		case SC_SUITON:
+			if (!st->val2 || (sd && (sd->class_&MAPID_UPPERMASK) == MAPID_NINJA)) {
+				//No penalties.
+				st->val2 = 0; //Agi penalty
+				st->val3 = 0; //Walk speed penalty
+				break;
+			}
+			st->val3 = 50;
+			st->val2 = 3*((st->val1+1)/3);
+			if (st->val1 > 4) st->val2--;
+			break;
+		case SC_LONGING:
+			st->val2 = 500-100*st->val1; //Aspd penalty.
+			st->val3 = 50+10*st->val1; //Walk speed adjustment.
 			break;
 		case SC_NOCHAT:
-			tick = 60000;
-			val1 = battle_config.manner_system; //Mute filters.
+			st->tick = 60000;
+			st->val1 = battle_config.manner_system; //Mute filters.
 			if (sd) clif_updatestatus(sd,SP_MANNER);
 			break;
-
 		case SC_STONE:
-			val2 = status->max_hp/100; //Petrified damage per second: 1%
-			if (!val2) val2 = 1;
-			val3 = tick/1000; //Petrified HP-damage iterations.
-			if(val3 < 1) val3 = 1;
-			tick = val4; //Petrifying time.
-			if (tick < 1000)
-				tick = 1000; //Min time
-			calc_flag = 0; //Actual status changes take effect on petrified state.
+			st->val2 = status->max_hp/100; //Petrified damage per second: 1%
+			if (!st->val2) st->val2 = 1;
+			st->val3 = st->tick/1000; //Petrified HP-damage iterations.
+			if(st->val3 < 1) st->val3 = 1;
+			st->tick = st->val4; //Petrifying time.
+			if (st->tick < 1000)
+				st->tick = 1000; //Min time
+			st->calc_flag = 0; //Actual status changes take effect on petrified state.
 			break;
-
 		case SC_DPOISON:
 		//Lose 10/15% of your life as long as it doesn't brings life below 25%
 		if (status->hp > status->max_hp>>2)
@@ -5556,263 +5404,280 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 		}
 		// fall through
 		case SC_POISON:				/*  */
-		val3 = tick/1000; //Damage iterations
-		if(val3 < 1) val3 = 1;
-		tick = 1000;
+		st->val3 = st->tick/1000; //Damage iterations
+		if(st->val3 < 1) st->val3 = 1;
+		st->tick = 1000;
 		//val4: HP damage
 		if (bl->type == BL_PC)
-			val4 = (type == SC_DPOISON) ? 3 + status->max_hp/50 : 3 + status->max_hp*3/200;
+			st->val4 = (type == SC_DPOISON) ? 3 + status->max_hp/50 : 3 + status->max_hp*3/200;
 		else
-			val4 = (type == SC_DPOISON) ? 3 + status->max_hp/100 : 3 + status->max_hp/200;
-		
+			st->val4 = (type == SC_DPOISON) ? 3 + status->max_hp/100 : 3 + status->max_hp/200;
+	
 		break;
 		case SC_CONFUSION:
 			clif_emotion(bl,1);
 			break;
 		case SC_BLEEDING:
-			val4 = tick/10000;
-			if (!val4) val4 = 1;
-			tick = 10000;
+			st->val4 = st->tick/10000;
+			if (!st->val4) st->val4 = 1;
+			st->tick = 10000;
 			break;
-
-		case SC_HIDING:
-			val2 = tick/1000;
-			tick = 1000;
- 			//Store speed penalty on val3.
-			if(sd && (val3 = pc_checkskill(sd,RG_TUNNELDRIVE))>0)
-				val3 = 20 + 6*val3;
-			val4 = val1+3; //Seconds before SP substraction happen.
+		case SC_JOINTBEAT:
+			if( st->val2&BREAK_NECK )
+				sc_start(bl,SC_BLEEDING,100,st->val1,skill_get_time2(StatusSkillChangeTable[type],st->val1));
+			st->val2 |= sc->data[SC_JOINTBEAT].val2; // stackable ailments
 			break;
-		case SC_CHASEWALK:
-			val2 = tick>0?tick:10000; //Interval at which SP is drained.
-			val3 = 65+val1*5; //Speed adjustment.
-			if (sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_ROGUE)
-				val3 += 60;
-			val4 = 10+val1*2; //SP cost.
-			if (map_flag_gvg(bl->m)) val4 *= 5;
+		case SC_COMA: //Coma. Sends a char to 1HP. If val2, do not zap sp
+			status_zap(bl, status->hp-1, st->val2?0:status->sp);
+			return 1;
+		case SC_QUAGMIRE:
+			st->val2 = (sd?5:10)*st->val1; //Agi/Dex decrease.
 			break;
-		case SC_CLOAKING:
-			if (!sd) //Monsters should be able to walk with no penalties. [Skotlex]
-				val1 = 10;
-			val2 = tick>0?tick:60000; //SP consumption rate.
-			val3 = 0;
-			if (sd && (sd->class_&MAPID_UPPERMASK) == MAPID_ASSASSIN &&
-				(val3=pc_checkskill(sd,TF_MISS))>0)
-				val3 *= -1; //Substract the Dodge speed bonus.
-			val3+= 70+val1*3; //Speed adjustment without a wall.
-			//With a wall, it is val3 +25.
-			//val4&1 signals the presence of a wall.
-			//val4&2 makes cloak not end on normal attacks [Skotlex]
-			//val4&4 makes cloak not end on using skills
-			if (bl->type == BL_PC)	//Standard cloaking.
-				val4 |= battle_config.pc_cloak_check_type&7;
+		case SC_FLING:
+			if (bl->type == BL_PC)
+				st->val2 = 0; //No armor reduction to players.
 			else
-				val4 |= battle_config.monster_cloak_check_type&7;
+				st->val2 = 5*st->val1; //Def reduction
+			st->val3 = 5*st->val1; //Def2 reduction
 			break;
-		case SC_SIGHT:			/* TCg/At */
-		case SC_RUWACH:
-		case SC_SIGHTBLASTER:
-			val3 = skill_get_splash(val2, val1); //Val2 should bring the skill-id.
-			val2 = tick/250;
-			tick = 10;
+		case SC_MINDBREAKER:
+			st->val2 = 20*st->val1; //matk increase.
+			st->val3 = 12*st->val1; //mdef2 reduction.
 			break;
+		case SC_JAILED:
+			//Val1 is duration in minutes. Use INT_MAX to specify 'unlimited' time.
+			st->tick = st->val1>0?1000:250;
+			if (sd)
+			{
+				if (sd->mapindex != st->val2)
+				{
+					int pos =  (bl->x&0xFFFF)|(bl->y<<16), //Current Coordinates
+					map =  sd->mapindex; //Current Map
+					//1. Place in Jail (val2 -> Jail Map, val3 -> x, val4 -> y
+					pc_setpos(sd,(unsigned short)st->val2,st->val3,st->val4, 3);
+					//2. Set restore point (val3 -> return map, val4 return coords
+					st->val3 = map;
+					st->val4 = pos;
+				} else if (!st->val3 || st->val3 == sd->mapindex) { //Use save point.
+					st->val3 = sd->status.save_point.map;
+					st->val4 = (sd->status.save_point.x&0xFFFF)
+						|(sd->status.save_point.y<<16);
+				}
+			}
+			break;
+		case SC_SPIDERWEB:
+			if (bl->type == BL_PC)
+				st->tick /=2;
+			break;
+		case SC_CRITICALWOUND:
+			st->val2 = 10*st->val1; //Heal effectiveness decrease
+			break;
+		case SC_MAGICMIRROR:
+		case SC_SLOWCAST:
+			st->val2 = 20*st->val1; //Magic reflection/cast rate
+			break;
+		default:
+			return SC_START_NOT_MINE;
+	}
+	return SC_START_GOES_ON;
+}
 
-		//Permanent effects.
-		case SC_MODECHANGE:
-		case SC_WEIGHT50:
-		case SC_WEIGHT90:
-		case SC_BROKENWEAPON:
-		case SC_BROKENARMOR:
-		case SC_READYSTORM: // Taekwon stances SCs [Dralnu]
-		case SC_READYDOWN:
-		case SC_READYCOUNTER:
-		case SC_READYTURN:
-		case SC_DODGE:
-			tick = 600*1000;
-			break;
+// Statuses that tie two characters together, or that Devotion passes on
+static int sc_start_values_shared(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct map_session_data *sd = st->sd;
+	struct status_change *sc = st->sc;
+	int type = st->type;
+	int flag = st->flag;
 
+	switch(type){
+		case SC_ENDURE:
+			st->val2 = 7; // Hit-count [Celest]
+			if (!(flag&1) && sd && !map_flag_gvg(bl->m))
+			{
+				struct map_session_data *tsd;
+				int i;
+				for (i = 0; i < 5; i++)
+				{	//See if there are devoted characters, and pass the status to them. [Skotlex]
+					if (sd->devotion[i] && (tsd = map_id2sd(sd->devotion[i])))
+						status_change_start(&tsd->bl,type,10000,st->val1,st->val2,st->val3,st->val4,st->tick,1);
+				}
+			}
+			break;
+		case SC_REFLECTSHIELD:
+			st->val2=10+st->val1*3; //% Dmg reflected
+			if (sd && !(flag&1))
+			{	//Pass it to devoted chars.
+				struct map_session_data *tsd;
+				int i;
+				for (i = 0; i < 5; i++)
+				{	//Pass the status to the other affected chars. [Skotlex]
+					if (sd->devotion[i] && (tsd = map_id2sd(sd->devotion[i])))
+						status_change_start(&tsd->bl,type,10000,st->val1,st->val2,0,0,st->tick,1);
+				}
+			}
+			break;
+		case SC_DANCING:
+			//val1 : Skill ID + LV
+			//val2 : Skill Group of the Dance.
+			//val3 : Brings the skilllv (merged into val1 here)
+			//val4 : Partner
+			if (st->val1 == CG_MOONLIT)
+				clif_status_change(bl,SI_MOONLIT,1);
+			st->val1|= (st->val3<<16);
+			st->val3 = 0; //Tick duration/Speed penalty.
+			if (sd) { //Store walk speed change in lower part of val3
+				st->val3 = 500-40*pc_checkskill(sd,(sd->status.sex?BA_MUSICALLESSON:DC_DANCINGLESSON));
+				if (sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_BARDDANCER)
+					st->val3 = 0; // Soul Linked: walks at the normal speed while performing (S. 24.12; it was about 62%)
+			}
+			st->val3|= ((st->tick/1000)<<16)&0xFFFF0000; //Store tick in upper part of val3
+			st->tick = 1000;
+			break;
 		case SC_AUTOGUARD:
 			if (!(flag&1))
 			{
 				struct map_session_data *tsd;
 				int i,t;
-				for(i=val2=0;i<val1;i++) {
+				for(i=st->val2=0;i<st->val1;i++) {
 					t = 5-(i>>1);
-					val2 += (t < 0)? 1:t;
+					st->val2 += (t < 0)? 1:t;
 				}
 				if (sd)
 				for (i = 0; i < 5; i++)
 				{	//Pass the status to the other affected chars. [Skotlex]
 					if (sd->devotion[i] && (tsd = map_id2sd(sd->devotion[i])))
-						status_change_start(&tsd->bl,type,10000,val1,val2,0,0,tick,1);
+						status_change_start(&tsd->bl,type,10000,st->val1,st->val2,0,0,st->tick,1);
 				}
 			}
 			break;
-
 		case SC_DEFENDER:
 			if (!(flag&1))
 			{
 				struct map_session_data *tsd;
 				int i;
-				val2 = 5 + 15*val1; //Damage reduction
-				val3 = 65 + 5*val1; //Speed adjustment
-				val4 = 250 - 50*val1; //Aspd adjustment 
+				st->val2 = 5 + 15*st->val1; //Damage reduction
+				st->val3 = 65 + 5*st->val1; //Speed adjustment
+				st->val4 = 250 - 50*st->val1; //Aspd adjustment 
 
 				if (sd)
 				for (i = 0; i < 5; i++)
 				{	//See if there are devoted characters, and pass the status to them. [Skotlex]
 					if (sd->devotion[i] && (tsd = map_id2sd(sd->devotion[i])))
-						status_change_start(&tsd->bl,type,10000,val1,5+val1*5,val3,val4,tick,1);
+						status_change_start(&tsd->bl,type,10000,st->val1,5+st->val1*5,st->val3,st->val4,st->tick,1);
 				}
 			}
 			break;
-
-		case SC_TENSIONRELAX:
-			if (sd) {
-				pc_setsit(sd);
-				clif_sitting(&sd->bl);
-			}
-			val2 = 12; //SP cost
-			val4 = 10000; //Decrease at 10secs intervals.
-			val3 = tick/val4;
-			tick = val4;
-			break;
-		case SC_PARRYING:
-		    val2 = 20 + val1*3; //Block Chance
-			break;
-
-		case SC_WINDWALK:
-			val2 = (val1+1)/2; // Flee bonus is 1/1/2/2/3/3/4/4/5/5
-			val3 = 4*val2;	//movement speed % increase is 4 times that
-			break;
-
-		case SC_JOINTBEAT:
-			if( val2&BREAK_NECK )
-				sc_start(bl,SC_BLEEDING,100,val1,skill_get_time2(StatusSkillChangeTable[type],val1));
-			val2 |= sc->data[SC_JOINTBEAT].val2; // stackable ailments
-			break;
-
-		case SC_BERSERK:
-			if (sc->data[SC_ENDURE].timer == -1 || !sc->data[SC_ENDURE].val4)
-				sc_start4(bl, SC_ENDURE, 100,10,0,0,1, tick);
-			//HP healing is performing after the calc_status call.
-			//Val2 holds HP penalty
-			if (!val4) val4 = skill_get_time2(StatusSkillChangeTable[type],val1);
-			if (!val4) val4 = 10000; //Val4 holds damage interval
-			val3 = tick/val4; //val3 holds skill duration
-			tick = val4;
-			break;
-
 		case SC_GOSPEL:
-			if(val4 == BCT_SELF) {	// self effect
-				val2 = tick/10000;
-				tick = 10000;
+			if(st->val4 == BCT_SELF) {	// self effect
+				st->val2 = st->tick/10000;
+				st->tick = 10000;
 				status_change_clear_buffs(bl,3); //Remove buffs/debuffs
 			}
 			break;
-
 		case SC_MARIONETTE:
 			if (sd) {
-				val3 = 0;
-				val2 = sd->status.str>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val3|=val2<<16;
+				st->val3 = 0;
+				st->val2 = sd->status.str>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val3|=st->val2<<16;
 
-				val2 = sd->status.agi>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val3|=val2<<8;
+				st->val2 = sd->status.agi>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val3|=st->val2<<8;
 
-				val2 = sd->status.vit>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val3|=val2;
+				st->val2 = sd->status.vit>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val3|=st->val2;
 
-				val4 = 0;
-				val2 = sd->status.int_>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val4|=val2<<16;
+				st->val4 = 0;
+				st->val2 = sd->status.int_>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val4|=st->val2<<16;
 
-				val2 = sd->status.dex>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val4|=val2<<8;
+				st->val2 = sd->status.dex>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val4|=st->val2<<8;
 
-				val2 = sd->status.luk>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val4|=val2;
+				st->val2 = sd->status.luk>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val4|=st->val2;
 			} else {
 				struct status_data *b_status = status_get_base_status(bl);
 				if (!b_status)
 					return 0;
 
-				val3 = 0;
-				val2 = b_status->str>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val3|=val2<<16;
+				st->val3 = 0;
+				st->val2 = b_status->str>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val3|=st->val2<<16;
 
-				val2 = b_status->agi>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val3|=val2<<8;
+				st->val2 = b_status->agi>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val3|=st->val2<<8;
 
-				val2 = b_status->vit>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val3|=val2;
+				st->val2 = b_status->vit>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val3|=st->val2;
 
-				val4 = 0;
-				val2 = b_status->int_>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val4|=val2<<16;
+				st->val4 = 0;
+				st->val2 = b_status->int_>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val4|=st->val2<<16;
 
-				val2 = b_status->dex>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val4|=val2<<8;
+				st->val2 = b_status->dex>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val4|=st->val2<<8;
 
-				val2 = b_status->luk>>1;
-				if (val2 > 0xFF) val2 = 0xFF;
-				val4|=val2;
+				st->val2 = b_status->luk>>1;
+				if (st->val2 > 0xFF) st->val2 = 0xFF;
+				st->val4|=st->val2;
 			}
-			val2 = tick/1000;
-			tick = 1000;
+			st->val2 = st->tick/1000;
+			st->tick = 1000;
 			break;
 		case SC_MARIONETTE2:
 		{
-			struct block_list *pbl = map_id2bl(val1);
+			struct block_list *pbl = map_id2bl(st->val1);
 			struct status_change *psc = pbl?status_get_sc(pbl):NULL;
 			int stat,max;
 			if (!psc || psc->data[SC_MARIONETTE].timer == -1)
 				return 0;
-			val2 = tick /1000;
-			val3 = val4 = 0;
+			st->val2 = st->tick /1000;
+			st->val3 = st->val4 = 0;
 			if (sd) {
 				max = pc_maxparameter(sd); //Cap to max parameter. [Skotlex]
 				//Str
 				stat = (psc->data[SC_MARIONETTE].val3>>16)&0xFF;
 				if (sd->status.str+stat > max)
 					stat =max-sd->status.str;
-				val3 |= stat<<16;
+				st->val3 |= stat<<16;
 				//Agi
 				stat = (psc->data[SC_MARIONETTE].val3>>8)&0xFF;
 				if (sd->status.agi+stat > max)
 					stat =max-sd->status.agi;
-				val3 |= stat<<8;
+				st->val3 |= stat<<8;
 				//Vit
 				stat = psc->data[SC_MARIONETTE].val3&0xFF;
 				if (sd->status.vit+stat > max)
 					stat =max-sd->status.vit;
-				val3 |= stat;
+				st->val3 |= stat;
 				//Int
 				stat = (psc->data[SC_MARIONETTE].val4>>16)&0xFF;
 				if (sd->status.int_+stat > max)
 					stat =max-sd->status.int_;
-				val4 |= stat<<16;
+				st->val4 |= stat<<16;
 				//Dex
 				stat = (psc->data[SC_MARIONETTE].val4>>8)&0xFF;
 				if (sd->status.dex+stat > max)
 					stat =max-sd->status.dex;
-				val4 |= stat<<8;
+				st->val4 |= stat<<8;
 				//Luk
 				stat = psc->data[SC_MARIONETTE].val4&0xFF;
 				if (sd->status.luk+stat > max)
 					stat =max-sd->status.luk;
-				val4 |= stat;
+				st->val4 |= stat;
 			} else {
 				struct status_data *b_status = status_get_base_status(bl);
 				if (!b_status) return 0;
@@ -5821,66 +5686,46 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 				stat = (psc->data[SC_MARIONETTE].val3>>16)&0xFF;
 				if (b_status->str+stat > max)
 					stat = max - b_status->str;
-				val3 |= stat<<16;
+				st->val3 |= stat<<16;
 				//Agi
 				stat = (psc->data[SC_MARIONETTE].val3>>8)&0xFF;
 				if (b_status->agi+stat > max)
 					stat = max - b_status->agi;
-				val3 |= stat<<8;
+				st->val3 |= stat<<8;
 				//Vit
 				stat = psc->data[SC_MARIONETTE].val3&0xFF;
 				if (b_status->vit+stat > max)
 					stat = max - b_status->vit;
-				val3 |= stat;
+				st->val3 |= stat;
 				//Int
 				stat = (psc->data[SC_MARIONETTE].val4>>16)&0xFF;
 				if (b_status->int_+stat > max)
 					stat = max - b_status->int_;
-				val4 |= stat<<16;
+				st->val4 |= stat<<16;
 				//Dex
 				stat = (psc->data[SC_MARIONETTE].val4>>8)&0xFF;
 				if (b_status->dex+stat > max)
 					stat = max - b_status->dex;
-				val4 |= stat<<8;
+				st->val4 |= stat<<8;
 				//Luk
 				stat = psc->data[SC_MARIONETTE].val4&0xFF;
 				if (b_status->luk+stat > max)
 					stat = max - b_status->luk;
-				val4 |= stat;
+				st->val4 |= stat;
 			}
-			tick = 1000;
+			st->tick = 1000;
 			break;
 		}
-		case SC_REJECTSWORD:
-			val2 = 15*val1; //Reflect chance
-			val3 = 3; //Reflections
-			break;
-
-		case SC_MEMORIZE:
-			val2 = 5; //Memorized casts.
-			break;
-
 		case SC_GRAVITATION:
-			val2 = 50*val1; //aspd reduction
+			st->val2 = 50*st->val1; //aspd reduction
 			break;
-
 		case SC_HERMODE:
 			status_change_clear_buffs(bl,1);
 			break;
-
-		case SC_REGENERATION:
-			if (val1 == 1)
-				val2 = 2;
-			else
-				val2 = val1; //HP Regerenation rate: 200% 200% 300%
-			val3 = val1; //SP Regeneration Rate: 100% 200% 300%
-			//if val4 comes set, this blocks regen rather than increase it.
-			break;
-
 		case SC_DEVOTION:
 		{
 			struct map_session_data *src;
-			if ((src = map_id2sd(val1)) && src->sc.count)
+			if ((src = map_id2sd(st->val1)) && src->sc.count)
 			{	//Try to inherit the status from the Crusader [Skotlex]
 			//Ideally, we should calculate the remaining time and use that, but we'll trust that
 			//once the Crusader's status changes, it will reflect on the others.
@@ -5897,46 +5742,284 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			}
 			break;
 		}
-
-		case SC_COMA: //Coma. Sends a char to 1HP. If val2, do not zap sp
-			status_zap(bl, status->hp-1, val2?0:status->sp);
-			return 1;
-
 		case SC_CLOSECONFINE2:
 		{
-			struct block_list *src = val2?map_id2bl(val2):NULL;
+			struct block_list *src = st->val2?map_id2bl(st->val2):NULL;
 			struct status_change *sc2 = src?status_get_sc(src):NULL;
 			if (src && sc2) {
 				if (sc2->data[SC_CLOSECONFINE].timer == -1) //Start lock on caster.
-					sc_start4(src,SC_CLOSECONFINE,100,sc->data[type].val1,1,0,0,tick+1000);
+					sc_start4(src,SC_CLOSECONFINE,100,sc->data[type].val1,1,0,0,st->tick+1000);
 				else { //Increase count of locked enemies and refresh time.
 					sc2->data[SC_CLOSECONFINE].val2++;
 					delete_timer(sc2->data[SC_CLOSECONFINE].timer, status_change_timer);
-					sc2->data[SC_CLOSECONFINE].timer = add_timer(gettick()+tick+1000, status_change_timer, src->id, SC_CLOSECONFINE);
+					sc2->data[SC_CLOSECONFINE].timer = add_timer(gettick()+st->tick+1000, status_change_timer, src->id, SC_CLOSECONFINE);
 				}
 			} else //Status failed.
 				return 0;
 		}
 			break;
+		default:
+			return SC_START_NOT_MINE;
+	}
+	return SC_START_GOES_ON;
+}
+
+// Hiding, cloaking and the skills that find the hidden
+static int sc_start_values_hidden(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct map_session_data *sd = st->sd;
+	struct status_change *sc = st->sc;
+	int type = st->type;
+
+	switch(type){
+		case SC_HIDING:
+			st->val2 = st->tick/1000;
+			st->tick = 1000;
+	 			//Store speed penalty on val3.
+			if(sd && (st->val3 = pc_checkskill(sd,RG_TUNNELDRIVE))>0)
+				st->val3 = 20 + 6*st->val3;
+			st->val4 = st->val1+3; //Seconds before SP substraction happen.
+			break;
+		case SC_CHASEWALK:
+			st->val2 = st->tick>0?st->tick:10000; //Interval at which SP is drained.
+			st->val3 = 65+st->val1*5; //Speed adjustment.
+			if (sc->data[SC_SPIRIT].timer != -1 && sc->data[SC_SPIRIT].val2 == SL_ROGUE)
+				st->val3 += 60;
+			st->val4 = 10+st->val1*2; //SP cost.
+			if (map_flag_gvg(bl->m)) st->val4 *= 5;
+			break;
+		case SC_CLOAKING:
+			if (!sd) //Monsters should be able to walk with no penalties. [Skotlex]
+				st->val1 = 10;
+			st->val2 = st->tick>0?st->tick:60000; //SP consumption rate.
+			st->val3 = 0;
+			if (sd && (sd->class_&MAPID_UPPERMASK) == MAPID_ASSASSIN &&
+				(st->val3=pc_checkskill(sd,TF_MISS))>0)
+				st->val3 *= -1; //Substract the Dodge speed bonus.
+			st->val3+= 70+st->val1*3; //Speed adjustment without a wall.
+			//With a wall, it is val3 +25.
+			//val4&1 signals the presence of a wall.
+			//val4&2 makes cloak not end on normal attacks [Skotlex]
+			//val4&4 makes cloak not end on using skills
+			if (bl->type == BL_PC)	//Standard cloaking.
+				st->val4 |= battle_config.pc_cloak_check_type&7;
+			else
+				st->val4 |= battle_config.monster_cloak_check_type&7;
+			break;
+		case SC_SIGHT:			/* TCg/At */
+		case SC_RUWACH:
+		case SC_SIGHTBLASTER:
+			st->val3 = skill_get_splash(st->val2, st->val1); //Val2 should bring the skill-id.
+			st->val2 = st->tick/250;
+			st->tick = 10;
+			break;
+		default:
+			return SC_START_NOT_MINE;
+	}
+	return SC_START_GOES_ON;
+}
+
+// All other statuses; a status that needs no value goes into the list at the end
+static int sc_start_values_other(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct map_session_data *sd = st->sd;
+	struct status_change *sc = st->sc;
+	struct status_data *status = st->status;
+	struct view_data *vd = st->vd;
+	int type = st->type;
+	int undead_flag = st->undead_flag;
+
+	switch(type){
+		case SC_AUTOBERSERK:
+			if (status->hp < status->max_hp>>2 &&
+				(sc->data[SC_PROVOKE].timer==-1 || sc->data[SC_PROVOKE].val2==0))
+					sc_start4(bl,SC_PROVOKE,100,10,1,0,0,60000);
+			break;
+		case SC_MAXIMIZEPOWER:
+			st->val2 = st->tick>0?st->tick:60000;
+			break;
+		case SC_EDP:	// [Celest]
+			st->val2 = st->val1 + 2; //Chance to Poison enemies.
+			st->val3 = 50*(st->val1+1); //Damage increase (+50 +50*lv%)
+			break;
+		case SC_POISONREACT:
+			st->val2=(st->val1+1)/2 + st->val1/10; // Number of counters [Skotlex]
+			st->val3=50; // + 5*val1; //Chance to counter. [Skotlex]
+			break;
+		case SC_MAGICROD:
+			st->val2 = st->val1*20; //SP gained
+			break;
+		case SC_KYRIE:
+			st->val2 = status->max_hp * (st->val1 * 2 + 10) / 100; //%Max HP to absorb
+			st->val3 = (st->val1 / 2 + 5); //Hits
+			break;
+		case SC_MAGICPOWER:
+			//val1: Skill lv
+			st->val2 = 1; //Lasts 1 invocation
+			//val3 will store matk_min (needed in case you use ground-spells)
+			//val4 will store matk_max
+			break;
+		case SC_SACRIFICE:
+			st->val2 = 5; //Lasts 5 hits
+			break;
+		case SC_ENCPOISON:
+			st->val2= 250+50*st->val1;	//Poisoning Chance (2.5+0.5%) in 1/10000 rate
+		case SC_ASPERSIO:
+		case SC_FIREWEAPON:
+		case SC_WATERWEAPON:
+		case SC_WINDWEAPON:
+		case SC_EARTHWEAPON:
+		case SC_SHADOWWEAPON:
+		case SC_GHOSTWEAPON:
+			skill_enchant_elemental_end(bl,type);
+			break;
+		case SC_ELEMENTALCHANGE:
+			//Val1 is elemental change level, val2 is element to use.
+			if (!st->val2) //Val 3 holds the element, when not given, a random one is picked.
+				st->val2 = rnd()%ELE_MAX;
+			//Elemental Lv is always a random value between  1 and 4.
+			if (st->val1 == 1)
+				st->val1 =1+rnd()%4;
+			else if (st->val1 > 4)
+				st->val1 = 4;
+			break;
+		case SC_PROVIDENCE:
+			st->val2=st->val1*5; //Race/Ele resist
+			break;
+		case SC_AUTOSPELL:
+			//Val1 Skill LV of Autospell
+			//Val2 Skill ID to cast
+			//Val3 Max Lv to cast
+			st->val4 = 5 + st->val1*2; //Chance of casting
+			break;
+		case SC_VOLCANO:
+			if (status->def_ele == ELE_FIRE)
+				st->val2 = st->val1*10; //Watk increase
+			else
+				st->val2 = 0;
+			break;
+		case SC_VIOLENTGALE:
+			if (status->def_ele == ELE_WIND)
+				st->val2 = st->val1*3; //Flee increase
+			else
+				st->val2 = 0;
+			break;
+		case SC_DELUGE:
+			if(status->def_ele == ELE_WATER)
+				st->val2 = deluge_eff[st->val1-1]; //HP increase
+			else
+				st->val2 = 0;
+			break;
+		case SC_ONEHAND:
+		case SC_TWOHANDQUICKEN:
+			st->val2 = 300;
+			if (st->val1 > 10) //For boss casted skills [Skotlex]
+				st->val2 += 20*(st->val1-10);
+			break;
+		case SC_MERC_QUICKEN: // [Backport] merc Two-Hand Quicken (flat +300 aspd)
+			st->val2 = 300;
+			break;
+		case SC_SPEARQUICKEN:
+			st->val2 = 200+10*st->val1;
+			break;
+		case SC_EXPLOSIONSPIRITS:
+			st->val2 = 75 + 25*st->val1; //Cri bonus
+			break;
+		case SC_ASPDPOTION0:
+		case SC_ASPDPOTION1:
+		case SC_ASPDPOTION2:
+		case SC_ASPDPOTION3:
+			st->val2 = 50*(2+type-SC_ASPDPOTION0);
+			break;
+		case SC_WEDDING:
+		case SC_XMAS:
+			if (!vd) return 0;
+			//Store previous values as they could be removed.
+			st->val1 = vd->class_;
+			st->val2 = vd->weapon;
+			st->val3 = vd->shield;
+			st->val4 = vd->cloth_color;
+			unit_stop_attack(bl);
+			clif_changelook(bl,LOOK_WEAPON,0);
+			clif_changelook(bl,LOOK_SHIELD,0);
+			clif_changelook(bl,LOOK_BASE,type==SC_WEDDING?JOB_WEDDING:JOB_XMAS);
+			clif_changelook(bl,LOOK_CLOTHES_COLOR,vd->cloth_color);
+			break;
+		//Permanent effects.
+		case SC_MODECHANGE:
+		case SC_WEIGHT50:
+		case SC_WEIGHT90:
+		case SC_BROKENWEAPON:
+		case SC_BROKENARMOR:
+		case SC_READYSTORM: // Taekwon stances SCs [Dralnu]
+		case SC_READYDOWN:
+		case SC_READYCOUNTER:
+		case SC_READYTURN:
+		case SC_DODGE:
+			st->tick = 600*1000;
+			break;
+		case SC_TENSIONRELAX:
+			if (sd) {
+				pc_setsit(sd);
+				clif_sitting(&sd->bl);
+			}
+			st->val2 = 12; //SP cost
+			st->val4 = 10000; //Decrease at 10secs intervals.
+			st->val3 = st->tick/st->val4;
+			st->tick = st->val4;
+			break;
+		case SC_PARRYING:
+		    st->val2 = 20 + st->val1*3; //Block Chance
+			break;
+		case SC_WINDWALK:
+			st->val2 = (st->val1+1)/2; // Flee bonus is 1/1/2/2/3/3/4/4/5/5
+			st->val3 = 4*st->val2;	//movement speed % increase is 4 times that
+			break;
+		case SC_BERSERK:
+			if (sc->data[SC_ENDURE].timer == -1 || !sc->data[SC_ENDURE].val4)
+				sc_start4(bl, SC_ENDURE, 100,10,0,0,1, st->tick);
+			//HP healing is performing after the calc_status call.
+			//Val2 holds HP penalty
+			if (!st->val4) st->val4 = skill_get_time2(StatusSkillChangeTable[type],st->val1);
+			if (!st->val4) st->val4 = 10000; //Val4 holds damage interval
+			st->val3 = st->tick/st->val4; //val3 holds skill duration
+			st->tick = st->val4;
+			break;
+		case SC_REJECTSWORD:
+			st->val2 = 15*st->val1; //Reflect chance
+			st->val3 = 3; //Reflections
+			break;
+		case SC_MEMORIZE:
+			st->val2 = 5; //Memorized casts.
+			break;
+		case SC_REGENERATION:
+			if (st->val1 == 1)
+				st->val2 = 2;
+			else
+				st->val2 = st->val1; //HP Regerenation rate: 200% 200% 300%
+			st->val3 = st->val1; //SP Regeneration Rate: 100% 200% 300%
+			//if val4 comes set, this blocks regen rather than increase it.
+			break;
 		case SC_KAITE:
-			val2 = 1+val1/5; //Number of bounces: 1 + skilllv/5
+			st->val2 = 1+st->val1/5; //Number of bounces: 1 + skilllv/5
 			break;
 		case SC_KAUPE:
-			switch (val1) {
+			switch (st->val1) {
 				case 3: //33*3 + 1 -> 100%
-					val2++;
+					st->val2++;
 				case 1:
 				case 2: //33, 66%
-					val2 += 33*val1;
-					val3 = 1; //Dodge 1 attack total.
+					st->val2 += 33*st->val1;
+					st->val3 = 1; //Dodge 1 attack total.
 					break;
 				default: //Custom. For high level mob usage, higher level means more blocks. [Skotlex]
-					val2 = 100;
-					val3 = val1-2;
+					st->val2 = 100;
+					st->val3 = st->val1-2;
 					break;
 			}
 			break;
-
 		case SC_COMBO:
 		{
 			//val1: Skill ID
@@ -5944,7 +6027,7 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			//val3: When set, this combo time should NOT delay attack/movement
 			//val4: Combo time
 			struct unit_data *ud = unit_bl2ud(bl);
-			switch (val1) {
+			switch (st->val1) {
 				case TK_STORMKICK:
 					clif_skill_nodamage(bl,bl,TK_READYSTORM,1,1);
 					break;
@@ -5958,218 +6041,169 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 					clif_skill_nodamage(bl,bl,TK_READYCOUNTER,1,1);
 					break;
 			}
-			if (ud && !val3)
+			if (ud && !st->val3)
 			{
-				ud->attackabletime = gettick()+tick;
-				unit_set_walkdelay(bl, gettick(), tick, 1);
+				ud->attackabletime = gettick()+st->tick;
+				unit_set_walkdelay(bl, gettick(), st->tick, 1);
 			}
-			val4 = tick; //Store combo-time in val4.
+			st->val4 = st->tick; //Store combo-time in val4.
 		}
 			break;
 		case SC_TKREST:
-			val2 = 11-val1; //Chance to consume: 11-skilllv%
+			st->val2 = 11-st->val1; //Chance to consume: 11-skilllv%
 			break;
 		case SC_RUN:
-			val4 = gettick(); //Store time at which you started running.
+			st->val4 = gettick(); //Store time at which you started running.
 			break;
 		case SC_KAAHI:
-			val2 = 200*val1; //HP heal
-			val3 = 5*val1; //SP cost
-			val4 = -1;	//Kaahi Timer.
+			st->val2 = 200*st->val1; //HP heal
+			st->val3 = 5*st->val1; //SP cost
+			st->val4 = -1;	//Kaahi Timer.
 			break;
 		case SC_BLESSING:
 			if ((!undead_flag && status->race!=RC_DEMON) || bl->type == BL_PC)
-				val2 = val1;
+				st->val2 = st->val1;
 			else
-				val2 = 0; //0 -> Half stat.
+				st->val2 = 0; //0 -> Half stat.
 			break;
 		case SC_TRICKDEAD:
 			if (vd) vd->dead_sit = 1;
 			break;
 		case SC_CONCENTRATE:
-			val2 = 2 + val1;
+			st->val2 = 2 + st->val1;
 			if (sd) { //Store the card-bonus data that should not count in the %
-				val3 = sd->param_bonus[1]; //Agi
-				val4 = sd->param_bonus[4]; //Dex
+				st->val3 = sd->param_bonus[1]; //Agi
+				st->val4 = sd->param_bonus[4]; //Dex
 			} else {
-				val3 = val4 = 0;
+				st->val3 = st->val4 = 0;
 			}
 			break;
 		case SC_ADRENALINE2:
 		case SC_ADRENALINE:
-			val3 = (val2) ? 300 : 200; // aspd increase
+			st->val3 = (st->val2) ? 300 : 200; // aspd increase
 		case SC_WEAPONPERFECTION:
 		case SC_OVERTHRUST:
 			if(sd && pc_checkskill(sd,BS_HILTBINDING)>0)
-				tick += tick / 10;
+				st->tick += st->tick / 10;
 			break;
 		case SC_CONCENTRATION:
-			val2 = 5*val1; //Batk/Watk Increase
-			val3 = 10*val1; //Hit Increase
-			val4 = 5*val1; //Def reduction
+			st->val2 = 5*st->val1; //Batk/Watk Increase
+			st->val3 = 10*st->val1; //Hit Increase
+			st->val4 = 5*st->val1; //Def reduction
 			break;
 		case SC_ANGELUS:
-			val2 = 5*val1; //def increase
+			st->val2 = 5*st->val1; //def increase
 			break;
 		case SC_IMPOSITIO:
-			val2 = 5*val1; //watk increase
+			st->val2 = 5*st->val1; //watk increase
 			break;
 		case SC_MELTDOWN:
-			val2 = 100*val1; //Chance to break weapon
-			val3 = 70*val1; //Change to break armor
+			st->val2 = 100*st->val1; //Chance to break weapon
+			st->val3 = 70*st->val1; //Change to break armor
 			break;
 		case SC_TRUESIGHT:
-			val2 = 10*val1; //Critical increase
-			val3 = 3*val1; //Hit increase
+			st->val2 = 10*st->val1; //Critical increase
+			st->val3 = 3*st->val1; //Hit increase
 			break;
 		case SC_SUN_COMFORT:
-			val2 = (status_get_lv(bl) + status->dex + status->luk)/2; //def increase
+			st->val2 = (status_get_lv(bl) + status->dex + status->luk)/2; //def increase
 			break;
 		case SC_MOON_COMFORT:
-			val2 = (status_get_lv(bl) + status->dex + status->luk)/10; //flee increase
+			st->val2 = (status_get_lv(bl) + status->dex + status->luk)/10; //flee increase
 			break;
 		case SC_STAR_COMFORT:
-			val2 = (status_get_lv(bl) + status->dex + status->luk); //Aspd increase
+			st->val2 = (status_get_lv(bl) + status->dex + status->luk); //Aspd increase
 			break;
-		case SC_QUAGMIRE:
-			val2 = (sd?5:10)*val1; //Agi/Dex decrease.
-			break;
-
 		// gs_something1 [Vicious]
 		case SC_GATLINGFEVER:
-			val2 = 20*val1; //Aspd increase
-			val3 = 20+10*val1; //Batk increase
-			val4 = 5*val1; //Flee decrease
-			break;
-
-		case SC_FLING:
-			if (bl->type == BL_PC)
-				val2 = 0; //No armor reduction to players.
-			else
-				val2 = 5*val1; //Def reduction
-			val3 = 5*val1; //Def2 reduction
+			st->val2 = 20*st->val1; //Aspd increase
+			st->val3 = 20+10*st->val1; //Batk increase
+			st->val4 = 5*st->val1; //Flee decrease
 			break;
 		case SC_PROVOKE:
 			//val2 signals autoprovoke.
-			val3 = 2+3*val1; //Atk increase
-			val4 = 5+5*val1; //Def reduction.
+			st->val3 = 2+3*st->val1; //Atk increase
+			st->val4 = 5+5*st->val1; //Def reduction.
 			break;
 		case SC_AVOID:
-			val2 = 10*val1; //Speed change rate.
+			st->val2 = 10*st->val1; //Speed change rate.
 			break;
 		case SC_DEFENCE:
-			val2 = 2*val1; //Def bonus
+			st->val2 = 2*st->val1; //Def bonus
 			break;
 		case SC_BLOODLUST:
-			val2 = 20+10*val1; //Atk rate change.
-			val3 = 3*val1; //Leech chance
-			val4 = 20; //Leech percent
+			st->val2 = 20+10*st->val1; //Atk rate change.
+			st->val3 = 3*st->val1; //Leech chance
+			st->val4 = 20; //Leech percent
 			break;
 		case SC_FLEET:
-			val2 = 30*val1; //Aspd change
-			val3 = 5+5*val1; //bAtk/wAtk rate change
-			break;
-		case SC_MINDBREAKER:
-			val2 = 20*val1; //matk increase.
-			val3 = 12*val1; //mdef2 reduction.
+			st->val2 = 30*st->val1; //Aspd change
+			st->val3 = 5+5*st->val1; //bAtk/wAtk rate change
 			break;
 		case SC_SKA:  
-			val2 = tick/1000;  
-			val3 = rnd()%100; //Def changes randomly every second...  
-			tick = 1000;
-			break;
-		case SC_JAILED:
-			//Val1 is duration in minutes. Use INT_MAX to specify 'unlimited' time.
-			tick = val1>0?1000:250;
-			if (sd)
-			{
-				if (sd->mapindex != val2)
-				{
-					int pos =  (bl->x&0xFFFF)|(bl->y<<16), //Current Coordinates
-					map =  sd->mapindex; //Current Map
-					//1. Place in Jail (val2 -> Jail Map, val3 -> x, val4 -> y
-					pc_setpos(sd,(unsigned short)val2,val3,val4, 3);
-					//2. Set restore point (val3 -> return map, val4 return coords
-					val3 = map;
-					val4 = pos;
-				} else if (!val3 || val3 == sd->mapindex) { //Use save point.
-					val3 = sd->status.save_point.map;
-					val4 = (sd->status.save_point.x&0xFFFF)
-						|(sd->status.save_point.y<<16);
-				}
-			}
+			st->val2 = st->tick/1000;  
+			st->val3 = rnd()%100; //Def changes randomly every second...  
+			st->tick = 1000;
 			break;
 		case SC_UTSUSEMI:
-			val2=(val1+1)/2; // number of hits blocked
-			val3=skill_get_blewcount(NJ_UTSUSEMI, val1); //knockback value.
+			st->val2=(st->val1+1)/2; // number of hits blocked
+			st->val3=skill_get_blewcount(NJ_UTSUSEMI, st->val1); //knockback value.
 			break;
 		case SC_BUNSINJYUTSU:
-			val2=(val1+1)/2; // number of hits blocked
+			st->val2=(st->val1+1)/2; // number of hits blocked
 			break;
 		case SC_CHANGE:
-			val2= 30*val1; //Vit increase
-			val3= 20*val1; //Int increase
+			st->val2= 30*st->val1; //Vit increase
+			st->val3= 20*st->val1; //Int increase
 			break;
 		case SC_SWOO:
 			if(status->mode&MD_BOSS)
-				tick /= 5; //TODO: Reduce skill's duration. But for how long?
-			break;
-		case SC_SPIDERWEB:
-			if (bl->type == BL_PC)
-				tick /=2;
+				st->tick /= 5; //TODO: Reduce skill's duration. But for how long?
 			break;
 		case SC_ARMOR:
 			//NPC_DEFENDER:
-			val2 = 80; //Damage reduction
+			st->val2 = 80; //Damage reduction
 			//Attack requirements to be blocked:
-			val3 = BF_LONG; //Range
-			val4 = BF_WEAPON|BF_MISC; //Type
+			st->val3 = BF_LONG; //Range
+			st->val4 = BF_WEAPON|BF_MISC; //Type
 			break;
 		case SC_ENCHANTARMS:
 			//end previous enchants
 			skill_enchant_elemental_end(bl,type);
 			//Make sure the received element is valid.
-			if (val2 >= ELE_MAX)
-				val2 = val2%ELE_MAX;
-			else if (val2 < 0)
-				val2 = rnd()%ELE_MAX;
+			if (st->val2 >= ELE_MAX)
+				st->val2 = st->val2%ELE_MAX;
+			else if (st->val2 < 0)
+				st->val2 = rnd()%ELE_MAX;
 			break;
-		case SC_CRITICALWOUND:
-			val2 = 10*val1; //Heal effectiveness decrease
-			break;
-		case SC_MAGICMIRROR:
-		case SC_SLOWCAST:
-			val2 = 20*val1; //Magic reflection/cast rate
-			break;
-
 		case SC_ARMORCHANGE:
-			if (val2 == NPC_ANTIMAGIC)
+			if (st->val2 == NPC_ANTIMAGIC)
 			{	//Boost mdef
-				val2 =-20;
-				val3 = 20;
+				st->val2 =-20;
+				st->val3 = 20;
 			} else { //Boost def
-				val2 = 20;
-				val3 =-20;
+				st->val2 = 20;
+				st->val3 =-20;
 			}
-			val2*=val1; //20% per level
-			val3*=val1;
+			st->val2*=st->val1; //20% per level
+			st->val3*=st->val1;
 			break;
 		case SC_MERC_FLEEUP: // [Backport] merc kill-bonus: val1 = bonus tier (0-4)
 		case SC_MERC_ATKUP:
 		case SC_MERC_HITUP:
-			val2 = 15 * val1;
+			st->val2 = 15 * st->val1;
 			break;
 		case SC_MERC_HPUP:
 		case SC_MERC_SPUP:
-			val2 = 5 * val1;
+			st->val2 = 5 * st->val1;
 			break;
 		case SC_S_LIFEPOTION:
 		case SC_L_LIFEPOTION:
-			if (val1 == 0) return 0;
-			if (val2 < 1) val2 = 1;
-			if ((val4 = tick/(val2*1000)) < 1)
-				val4 = 1; // heals left
-			tick = val2*1000;
+			if (st->val1 == 0) return 0;
+			if (st->val2 < 1) st->val2 = 1;
+			if ((st->val4 = st->tick/(st->val2*1000)) < 1)
+				st->val4 = 1; // heals left
+			st->tick = st->val2*1000;
 			break;
 		case SC_ARMOR_RESIST:
 		case SC_JEXPBOOST:
@@ -6189,7 +6223,7 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			//associated, and yet are not wrong/unknown. [Skotlex]
 			break;
 		default:
-			if (calc_flag == SCB_NONE &&
+			if (st->calc_flag == SCB_NONE &&
 				StatusSkillChangeTable[type]==0 &&
 				StatusIconChangeTable[type]==0)
 			{	//Status change with no calc, no icon, and no skill associated...?
@@ -6198,17 +6232,35 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 				return 0;
 			}
 	}
-	else //Special considerations when loading SC data.
+	return SC_START_GOES_ON;
+}
+
+// val1..val4, duration: what they mean for each status
+static int sc_start_values(struct sc_start *st)
+{
+	int ret = sc_start_values_ailment(st);
+	if (ret == SC_START_NOT_MINE) ret = sc_start_values_shared(st);
+	if (ret == SC_START_NOT_MINE) ret = sc_start_values_hidden(st);
+	if (ret == SC_START_NOT_MINE) ret = sc_start_values_other(st);
+	return ret;
+}
+
+// A status loaded with the character: its values are ready, only a few need care
+static int sc_start_loaded(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	int type = st->type;
+
 	switch (type) {
 		case SC_WEDDING:
 		case SC_XMAS:
 			clif_changelook(bl,LOOK_WEAPON,0);
 			clif_changelook(bl,LOOK_SHIELD,0);
 			clif_changelook(bl,LOOK_BASE,type==SC_WEDDING?JOB_WEDDING:JOB_XMAS);
-			clif_changelook(bl,LOOK_CLOTHES_COLOR,val4);
+			clif_changelook(bl,LOOK_CLOTHES_COLOR,st->val4);
 			break;
 		case SC_KAAHI:
-			val4 = -1;
+			st->val4 = -1;
 			break;
 		//In case the speed reduction comes loaded incorrectly,
 		//prevent division by 0.
@@ -6218,7 +6270,7 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 		case SC_HIDING:
 		case SC_CHASEWALK:
 		case SC_DEFENDER:
-			if (!val3)
+			if (!st->val3)
 				return 0;
 			break;
 		case SC_GUILDAURA:
@@ -6226,7 +6278,16 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 			//(older saved SC versions would load up with huge bonuses)
 			return 0;
 	}
-	//Those that make you stop attacking/walking....
+	return SC_START_GOES_ON;
+}
+
+// Those that make you stop attacking/walking....
+static void sc_start_stop_actions(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct map_session_data *sd = st->sd;
+	int type = st->type;
+
 	switch (type) {
 		case SC_FREEZE:
 		case SC_STUN:
@@ -6258,9 +6319,16 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 				unit_skillcastcancel(bl, 0);
 		break;
 	}
+}
 
-	// Set option as needed.
-	opt_flag = 1;
+// Sets the body, health and effect state the clients see; 1 = they have to be told
+static int sc_start_set_option(struct sc_start *st)
+{
+	struct block_list *bl = st->bl;
+	struct status_change *sc = st->sc;
+	int type = st->type;
+	int opt_flag = 1;
+
 	switch(type){
 		//OPT1
 		case SC_STONE:
@@ -6376,20 +6444,108 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 		default:
 			opt_flag = 0;
 	}
+	return opt_flag;
+}
+
+/*==========================================
+ * Starts a status change.
+ * type = type, val1~4 depend on the type.
+ * rate = base success rate. 10000 = 100%
+ * Tick is base duration
+ * flag:
+ * &1: Cannot be avoided (it has to start)
+ * &2: Tick should not be reduced (by vit, luk, lv, etc)
+ * &4: sc_data loaded, no value has to be altered.
+ * &8: rate should not be reduced
+ *------------------------------------------*/
+int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,intptr_t val2,intptr_t val3,intptr_t val4,int tick,int flag)
+{
+	struct map_session_data *sd = NULL;
+	struct status_change* sc;
+	struct status_data *status;
+	struct view_data *vd;
+	int ret;
+	struct sc_start st;
+
+	nullpo_retr(0, bl);
+	sc=status_get_sc(bl);
+	status = status_get_status_data(bl);
+
+	if (!sc || status_isdead(bl))
+		return 0;
+	
+	switch (bl->type)
+	{
+		case BL_PC:
+			sd=(struct map_session_data *)bl;
+			break;
+		case BL_MOB:
+			if (((struct mob_data*)bl)->class_ == MOBID_EMPERIUM && type != SC_SAFETYWALL)
+				return 0; //Emperium can't be afflicted by status changes.
+			break;
+	}
+
+	if(type < 0 || type >= SC_MAX) {
+		if(battle_config.error_log)
+			ShowError("status_change_start: invalid status change (%d)!\n", type);
+		return 0;
+	}
+
+	//Check resistance.
+	if (!(flag&(1|4))) {
+		tick = status_get_sc_def(bl, type, rate, tick, flag);
+		if (!tick) return 0;
+	}
+
+	st.undead_flag=battle_check_undead(status->race,status->def_ele);
+	st.bl = bl;
+	st.sd = sd;
+	st.sc = sc;
+	st.status = status;
+	st.type = type;
+	st.flag = flag;
+	st.val1 = val1;
+	st.val2 = val2;
+	st.val3 = val3;
+	st.val4 = val4;
+	st.tick = tick;
+
+	if ((ret = sc_start_immune(&st)) != SC_START_GOES_ON)
+		return ret;
+	if(status->mode&MD_BOSS && !(flag&1)) {
+		if ((ret = sc_start_boss_resist(&st)) != SC_START_GOES_ON)
+			return ret;
+	}
+	//Before overlapping fail, one must check for status cured.
+	if ((ret = sc_start_cancel_others(&st)) != SC_START_GOES_ON)
+		return ret;
+	if(sc->data[type].timer != -1) {
+		if ((ret = sc_start_overlap(&st)) != SC_START_GOES_ON)
+			return ret;
+	}
+
+	st.vd = vd = status_get_viewdata(bl);
+	st.calc_flag = StatusChangeFlagTable[type];
+	//Do not parse val settings when loading SCs
+	ret = flag&4 ? sc_start_loaded(&st) : sc_start_values(&st);
+	if (ret != SC_START_GOES_ON)
+		return ret;
+
+	sc_start_stop_actions(&st);
 
 	//On Aegis, when turning on a status change, first goes the option packet,
 	// then the sc packet.
-	if(opt_flag)
+	if(sc_start_set_option(&st))
 		clif_changeoption(bl);
 
-	if (calc_flag&SCB_DYE)
+	if (st.calc_flag&SCB_DYE)
 	{	//Reset DYE color
 		if (vd && vd->cloth_color)
 		{
-			val4 = vd->cloth_color;
+			st.val4 = vd->cloth_color;
 			clif_changelook(bl,LOOK_CLOTHES_COLOR,0);
 		}
-		calc_flag&=~SCB_DYE;
+		st.calc_flag&=~SCB_DYE;
 	}
 
 	if (vd && pcdb_checkid(vd->class_)) //Only for players sprites, client crashes if they receive this for a mob o.O [Skotlex]
@@ -6399,16 +6555,16 @@ int status_change_start(struct block_list *bl,int type,int rate,intptr_t val1,in
 
 	(sc->count)++;
 
-	sc->data[type].val1 = val1;
-	sc->data[type].val2 = val2;
-	sc->data[type].val3 = val3;
-	sc->data[type].val4 = val4;
+	sc->data[type].val1 = st.val1;
+	sc->data[type].val2 = st.val2;
+	sc->data[type].val3 = st.val3;
+	sc->data[type].val4 = st.val4;
 
 	sc->data[type].timer = add_timer(
-		gettick() + tick, status_change_timer, bl->id, type);
+		gettick() + st.tick, status_change_timer, bl->id, type);
 
-	if (calc_flag)
-		status_calc_bl(bl,calc_flag);
+	if (st.calc_flag)
+		status_calc_bl(bl,st.calc_flag);
 	
 	if(sd && sd->pd)
 		pet_sc_check(sd, type); //Skotlex: Pet Status Effect Healing
