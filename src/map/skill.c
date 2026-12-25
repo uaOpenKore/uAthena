@@ -1066,134 +1066,120 @@ struct skill_unit_layout *skill_get_unit_layout (int skillid, int skilllv, struc
 }
 
 /*==========================================
- *
+ * The parts of skill_additional_effect, in the order they run.
  *------------------------------------------*/
-int skill_additional_effect (struct block_list* src, struct block_list *bl, int skillid, int skilllv, int attack_type, t_tick tick)
-{
-	struct map_session_data *sd=NULL, *dstsd=NULL;
-	struct mob_data *md=NULL, *dstmd=NULL;
-	struct status_data *sstatus, *tstatus;
-	struct status_change *sc, *tsc;
+struct skill_effect {
+	struct block_list *src;
+	struct block_list *bl;
+	struct map_session_data *sd;
+	struct map_session_data *dstsd;
+	struct mob_data *dstmd;
+	struct mob_data *md;
+	struct status_data *sstatus;
+	struct status_data *tstatus;
+	struct status_change *sc;
+	struct status_change *tsc;
+	int skillid;
+	int skilllv;
+	int attack_type;
+	t_tick tick;
+};
 
+// A normal attack: Blitz Beat, Gank, comas, elemental and other statuses of the attacker
+static void skill_effect_normal_attack(const struct skill_effect *fx)
+{
+	struct block_list *src = fx->src;
+	struct block_list *bl = fx->bl;
+	struct map_session_data *sd = fx->sd;
+	struct mob_data *dstmd = fx->dstmd;
+	struct status_data *sstatus = fx->sstatus;
+	struct status_data *tstatus = fx->tstatus;
+	struct status_change *sc = fx->sc;
+	t_tick tick = fx->tick;
 	int skill;
 	int rate;
 
-	nullpo_retr(0, src);
-	nullpo_retr(0, bl);
+	if(sd) {
+		// Automatic trigger of Blitz Beat
+		if (pc_isfalcon(sd) && sd->status.weapon == W_BOW && (skill=pc_checkskill(sd,HT_BLITZBEAT))>0 &&
+			rnd()%1000 <= sstatus->luk*10/3+1 ) {
+			rate=(sd->status.job_level+9)/10;
+			skill_castend_damage_id(src,bl,HT_BLITZBEAT,(skill<rate)?skill:rate,tick,SD_LEVEL);
+		}
+		// Gank
+		if(dstmd && sd->status.weapon != W_BOW &&
+			(skill=pc_checkskill(sd,RG_SNATCHER)) > 0 &&
+			(skill*15 + 55) + pc_checkskill(sd,TF_STEAL)*10 > rnd()%1000) {
+			if(pc_steal_item(sd,bl,pc_checkskill(sd,TF_STEAL)))
+				clif_skill_nodamage(src,bl,TF_STEAL,skill,1);
+			else
+				clif_skill_fail(sd,RG_SNATCHER,0,0);
+		}
+		// Chance to trigger Taekwon kicks [Dralnu]
+		if(sc && sc->data[SC_COMBO].timer == -1) {
+			if(sc->data[SC_READYSTORM].timer != -1 &&
+				sc_start(src,SC_COMBO, 15, TK_STORMKICK,
+					(2000 - 4*sstatus->agi - 2*sstatus->dex)))
+				; //Stance triggered
+			else if(sc->data[SC_READYDOWN].timer != -1 &&
+				sc_start(src,SC_COMBO, 15, TK_DOWNKICK,
+					(2000 - 4*sstatus->agi - 2*sstatus->dex)))
+				; //Stance triggered
+			else if(sc->data[SC_READYTURN].timer != -1 &&
+				sc_start(src,SC_COMBO, 15, TK_TURNKICK,
+					(2000 - 4*sstatus->agi - 2*sstatus->dex)))
+				; //Stance triggered
+			else if(sc->data[SC_READYCOUNTER].timer != -1)
+			{	//additional chance from SG_FRIEND [Komurka]
+				rate = 20;
+				if (sc->data[SC_SKILLRATE_UP].timer != -1 && sc->data[SC_SKILLRATE_UP].val1 == TK_COUNTER) {
+					rate += rate*sc->data[SC_SKILLRATE_UP].val2/100;
+					status_change_end(src,SC_SKILLRATE_UP,-1);
+				}
+				sc_start4(src,SC_COMBO, rate, TK_COUNTER, bl->id,0,0,
+					(2000 - 4*sstatus->agi - 2*sstatus->dex));
+			}
+		}
 
-	if(skillid < 0) 
-	{	// remove the debug print when this case is finished
-		ShowDebug("skill_additional_effect: skillid=%i\ncall: %p %p %i %i %i %lld",skillid,
-						src, bl,skillid,skilllv,attack_type,(long long)tick);
-		return 0;
-	}
-	if(skillid > 0 && skilllv <= 0) return 0;	// don't forget auto attacks! - celest
-
-	switch (src->type) {
-	case BL_PC:
-		sd = (struct map_session_data *)src;
-		break;
-	case BL_MOB:
-		md = (struct mob_data *)src;
-		break;
+		if (sd->special_state.bonus_coma) {
+			rate  = sd->weapon_coma_ele[tstatus->def_ele];
+			rate += sd->weapon_coma_race[tstatus->race];
+			rate += sd->weapon_coma_race[tstatus->mode&MD_BOSS?RC_BOSS:RC_NONBOSS];
+			if (rate)
+				status_change_start(bl, SC_COMA, rate, 0, 0, 0, 0, 0, 0);
+		}
 	}
 
-	switch (bl->type) {
-	case BL_PC:
-		dstsd=(struct map_session_data *)bl;
-		break;
-	case BL_MOB:
-		dstmd=(struct mob_data *)bl;
-		break;
+	if (sc) {
+	// Enchant Poison gives a chance to poison attacked enemies
+		if(sc->data[SC_ENCPOISON].timer != -1) //Don't use sc_start since chance comes in 1/10000 rate.
+			status_change_start(bl,SC_POISON,sc->data[SC_ENCPOISON].val2,
+				sc->data[SC_ENCPOISON].val1,0,0,0,
+				skill_get_time2(AS_ENCHANTPOISON,sc->data[SC_ENCPOISON].val1),0);
+		// Enchant Deadly Poison gives a chance to deadly poison attacked enemies
+		if(sc->data[SC_EDP].timer != -1)
+			sc_start4(bl,SC_DPOISON,sc->data[SC_EDP].val2,
+				sc->data[SC_EDP].val1,0,0,0,skill_get_time2(ASC_EDP,sc->data[SC_EDP].val1));
 	}
-	sc = status_get_sc(src);
-	tsc = status_get_sc(bl);
-	sstatus = status_get_status_data(src);
-	tstatus = status_get_status_data(bl);
-	if (!tsc) //skill additional effect is about adding effects to the target...
-		//So if the target can't be inflicted with statuses, this is pointless.
-		return 0;
-	if (sc && !sc->count)
-		sc = NULL;
+}
 
-	// Magic-kill HP/SP leech (bMagicHPGainValue / bMagicSPGainValue) -- eAthena: on the magic killing blow.
-	// Note: uAthena's general hp/sp_gain_value (weapon leech) is applied unconditionally in mob_dead, so a
-	// magic kill may grant both; harmless since magic gear rarely also carries weapon-leech.
-	if( sd && status_isdead(bl) && attack_type&BF_MAGIC )
-	{
-		int hp = sd->magic_hp_gain_value, sp = sd->magic_sp_gain_value;
-		if( hp || sp )
-			status_heal(src, hp, sp, battle_config.show_hp_sp_gain?2:0);
-	}
+// The status or effect that belongs to the skill itself
+static void skill_effect_of_skill(const struct skill_effect *fx)
+{
+	struct block_list *src = fx->src;
+	struct block_list *bl = fx->bl;
+	struct map_session_data *sd = fx->sd;
+	struct map_session_data *dstsd = fx->dstsd;
+	struct status_data *sstatus = fx->sstatus;
+	struct status_data *tstatus = fx->tstatus;
+	struct status_change *tsc = fx->tsc;
+	int skillid = fx->skillid;
+	int skilllv = fx->skilllv;
+	int attack_type = fx->attack_type;
+	int skill;
+	int rate;
 
 	switch(skillid){
-	case 0: // Normal attacks (no skill used)
-	{
-		if(sd) {
-			// Automatic trigger of Blitz Beat
-			if (pc_isfalcon(sd) && sd->status.weapon == W_BOW && (skill=pc_checkskill(sd,HT_BLITZBEAT))>0 &&
-				rnd()%1000 <= sstatus->luk*10/3+1 ) {
-				rate=(sd->status.job_level+9)/10;
-				skill_castend_damage_id(src,bl,HT_BLITZBEAT,(skill<rate)?skill:rate,tick,SD_LEVEL);
-			}
-			// Gank
-			if(dstmd && sd->status.weapon != W_BOW &&
-				(skill=pc_checkskill(sd,RG_SNATCHER)) > 0 &&
-				(skill*15 + 55) + pc_checkskill(sd,TF_STEAL)*10 > rnd()%1000) {
-				if(pc_steal_item(sd,bl,pc_checkskill(sd,TF_STEAL)))
-					clif_skill_nodamage(src,bl,TF_STEAL,skill,1);
-				else
-					clif_skill_fail(sd,RG_SNATCHER,0,0);
-			}
-			// Chance to trigger Taekwon kicks [Dralnu]
-			if(sc && sc->data[SC_COMBO].timer == -1) {
-				if(sc->data[SC_READYSTORM].timer != -1 &&
-					sc_start(src,SC_COMBO, 15, TK_STORMKICK,
-						(2000 - 4*sstatus->agi - 2*sstatus->dex)))
-					; //Stance triggered
-				else if(sc->data[SC_READYDOWN].timer != -1 &&
-					sc_start(src,SC_COMBO, 15, TK_DOWNKICK,
-						(2000 - 4*sstatus->agi - 2*sstatus->dex)))
-					; //Stance triggered
-				else if(sc->data[SC_READYTURN].timer != -1 &&
-					sc_start(src,SC_COMBO, 15, TK_TURNKICK,
-						(2000 - 4*sstatus->agi - 2*sstatus->dex)))
-					; //Stance triggered
-				else if(sc->data[SC_READYCOUNTER].timer != -1)
-				{	//additional chance from SG_FRIEND [Komurka]
-					rate = 20;
-					if (sc->data[SC_SKILLRATE_UP].timer != -1 && sc->data[SC_SKILLRATE_UP].val1 == TK_COUNTER) {
-						rate += rate*sc->data[SC_SKILLRATE_UP].val2/100;
-						status_change_end(src,SC_SKILLRATE_UP,-1);
-					}
-					sc_start4(src,SC_COMBO, rate, TK_COUNTER, bl->id,0,0,
-						(2000 - 4*sstatus->agi - 2*sstatus->dex));
-				}
-			}
-
-			if (sd->special_state.bonus_coma) {
-				rate  = sd->weapon_coma_ele[tstatus->def_ele];
-				rate += sd->weapon_coma_race[tstatus->race];
-				rate += sd->weapon_coma_race[tstatus->mode&MD_BOSS?RC_BOSS:RC_NONBOSS];
-				if (rate)
-					status_change_start(bl, SC_COMA, rate, 0, 0, 0, 0, 0, 0);
-			}
-		}
-
-		if (sc) {
-		// Enchant Poison gives a chance to poison attacked enemies
-			if(sc->data[SC_ENCPOISON].timer != -1) //Don't use sc_start since chance comes in 1/10000 rate.
-				status_change_start(bl,SC_POISON,sc->data[SC_ENCPOISON].val2,
-					sc->data[SC_ENCPOISON].val1,0,0,0,
-					skill_get_time2(AS_ENCHANTPOISON,sc->data[SC_ENCPOISON].val1),0);
-			// Enchant Deadly Poison gives a chance to deadly poison attacked enemies
-			if(sc->data[SC_EDP].timer != -1)
-				sc_start4(bl,SC_DPOISON,sc->data[SC_EDP].val2,
-					sc->data[SC_EDP].val1,0,0,0,skill_get_time2(ASC_EDP,sc->data[SC_EDP].val1));
-		}
-	}
-	break;
-
 	case SM_BASH:
 		if( sd && skilllv > 5 && pc_checkskill(sd,SM_FATALBLOW)>0 ){
 			//TODO: How much % per base level it actually is?
@@ -1492,6 +1478,18 @@ int skill_additional_effect (struct block_list* src, struct block_list *bl, int 
 		sc_start(bl,SC_CRITICALWOUND,100,skilllv,skill_get_time2(skillid,skilllv));
 		break;
 	}
+}
+
+// Statuses from cards and equipment (bAddEff...), on the target or on the attacker
+static void skill_effect_bonus_status(const struct skill_effect *fx)
+{
+	struct block_list *src = fx->src;
+	struct block_list *bl = fx->bl;
+	struct map_session_data *sd = fx->sd;
+	int skillid = fx->skillid;
+	int attack_type = fx->attack_type;
+	int skill;
+	int rate;
 
 	if(sd && attack_type&BF_MAGIC)
 	{	// bonus2 bAddEffMagic: status on the target of a damaging magic hit
@@ -1551,12 +1549,18 @@ int skill_additional_effect (struct block_list* src, struct block_list *bl, int 
 			}
 		}
 	}
+}
 
-	if (md && battle_config.summons_trigger_autospells && md->master_id && md->special_state.ai)
-	{	//Pass heritage to Master for status causing effects. [Skotlex]
-		sd = map_id2sd(md->master_id);
-		src = sd?&sd->bl:src;
-	}
+// Skills and bonuses that an attack sets off (bAutoSpell, bonus_script)
+static void skill_effect_bonus_autospell(const struct skill_effect *fx)
+{
+	struct block_list *src = fx->src;
+	struct block_list *bl = fx->bl;
+	struct map_session_data *sd = fx->sd;
+	int attack_type = fx->attack_type;
+	t_tick tick = fx->tick;
+	int skill;
+	int rate;
 
 	// Autospell when attacking
 	if(sd && !status_isdead(bl) && src != bl && sd->autospell[0].id) {
@@ -1627,6 +1631,17 @@ int skill_additional_effect (struct block_list* src, struct block_list *bl, int 
 			pc_exeautobonus(sd,&sd->autobonus[i]);
 		}
 	}
+}
+
+// bClassChange
+static void skill_effect_polymorph(const struct skill_effect *fx)
+{
+	struct map_session_data *sd = fx->sd;
+	struct mob_data *dstmd = fx->dstmd;
+	struct status_data *tstatus = fx->tstatus;
+	int attack_type = fx->attack_type;
+	int skill;
+	int rate;
 
 	//Polymorph
 	if(sd && sd->classchange && attack_type&BF_WEAPON &&
@@ -1649,7 +1664,98 @@ int skill_additional_effect (struct block_list* src, struct block_list *bl, int 
 		if (skill < 2000)
 			mob_class_change(dstmd,class_);
 	}
+}
 
+/*==========================================
+ *
+ *------------------------------------------*/
+int skill_additional_effect (struct block_list* src, struct block_list *bl, int skillid, int skilllv, int attack_type, t_tick tick)
+{
+	struct map_session_data *sd=NULL, *dstsd=NULL;
+	struct mob_data *md=NULL, *dstmd=NULL;
+	struct status_data *sstatus, *tstatus;
+	struct status_change *sc, *tsc;
+	struct skill_effect fx;
+
+	nullpo_retr(0, src);
+	nullpo_retr(0, bl);
+
+	if(skillid < 0) 
+	{	// remove the debug print when this case is finished
+		ShowDebug("skill_additional_effect: skillid=%i\ncall: %p %p %i %i %i %lld",skillid,
+						src, bl,skillid,skilllv,attack_type,(long long)tick);
+		return 0;
+	}
+	if(skillid > 0 && skilllv <= 0) return 0;	// don't forget auto attacks! - celest
+
+	switch (src->type) {
+	case BL_PC:
+		sd = (struct map_session_data *)src;
+		break;
+	case BL_MOB:
+		md = (struct mob_data *)src;
+		break;
+	}
+
+	switch (bl->type) {
+	case BL_PC:
+		dstsd=(struct map_session_data *)bl;
+		break;
+	case BL_MOB:
+		dstmd=(struct mob_data *)bl;
+		break;
+	}
+	sc = status_get_sc(src);
+	tsc = status_get_sc(bl);
+	sstatus = status_get_status_data(src);
+	tstatus = status_get_status_data(bl);
+	if (!tsc) //skill additional effect is about adding effects to the target...
+		//So if the target can't be inflicted with statuses, this is pointless.
+		return 0;
+	if (sc && !sc->count)
+		sc = NULL;
+
+	// Magic-kill HP/SP leech (bMagicHPGainValue / bMagicSPGainValue) -- eAthena: on the magic killing blow.
+	// Note: uAthena's general hp/sp_gain_value (weapon leech) is applied unconditionally in mob_dead, so a
+	// magic kill may grant both; harmless since magic gear rarely also carries weapon-leech.
+	if( sd && status_isdead(bl) && attack_type&BF_MAGIC )
+	{
+		int hp = sd->magic_hp_gain_value, sp = sd->magic_sp_gain_value;
+		if( hp || sp )
+			status_heal(src, hp, sp, battle_config.show_hp_sp_gain?2:0);
+	}
+
+	fx.src = src;
+	fx.bl = bl;
+	fx.sd = sd;
+	fx.dstsd = dstsd;
+	fx.dstmd = dstmd;
+	fx.md = md;
+	fx.sstatus = sstatus;
+	fx.tstatus = tstatus;
+	fx.sc = sc;
+	fx.tsc = tsc;
+	fx.skillid = skillid;
+	fx.skilllv = skilllv;
+	fx.attack_type = attack_type;
+	fx.tick = tick;
+
+	if (skillid)
+		skill_effect_of_skill(&fx);
+	else
+		skill_effect_normal_attack(&fx);
+	skill_effect_bonus_status(&fx);
+
+	if (md && battle_config.summons_trigger_autospells && md->master_id && md->special_state.ai)
+	{	//Pass heritage to Master for status causing effects. [Skotlex]
+		sd = map_id2sd(md->master_id);
+		src = sd?&sd->bl:src;
+		fx.sd = sd;
+		fx.src = src;
+	}
+
+	skill_effect_bonus_autospell(&fx);
+	skill_effect_polymorph(&fx);
 	return 0;
 }
 
