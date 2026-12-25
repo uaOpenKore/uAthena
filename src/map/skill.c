@@ -3591,88 +3591,239 @@ int skill_castend_damage_id (struct block_list* src, struct block_list *bl, int 
 }
 
 /*==========================================
- *
+ * The parts of skill_castend_nodamage_id: one function per family of skills, each a switch over its own skills.
+ * A new skill goes into the part of its class; nothing else has to be told about it.
  *------------------------------------------*/
-int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, int skillid, int skilllv, t_tick tick, int flag)
+struct nodamage_cast {
+	struct block_list *src;
+	struct block_list *bl; // target
+	struct map_session_data *sd; // caster, if a player
+	struct homun_data *hd; // caster, if a homunculus
+	struct mob_data *md; // caster, if a monster
+	struct mercenary_data *mer; // caster, if a hired mercenary (MAGNIFICAT/DEVOTION/SCAPEGOAT/ESTIMATION)
+	struct map_session_data *dstsd; // target, if a player
+	struct mob_data *dstmd; // target, if a monster
+	struct status_data *sstatus;
+	struct status_data *tstatus;
+	struct status_change *tsc; // statuses of the target
+	int skillid;
+	int skilllv;
+	int type; // the status this skill starts, -1 = none
+	t_tick tick;
+	int flag;
+};
+
+// What a part answers; 0 and 1 are the return value of skill_castend_nodamage_id itself (the part ended the cast).
+enum { NODAMAGE_DONE = 2, NODAMAGE_NOT_MINE };
+
+// Buffs and other skills that only start a status, shared by many classes
+static int skill_nodamage_buff(struct nodamage_cast *nd)
 {
-	struct map_session_data *sd = NULL;
-	struct homun_data *hd = NULL;
-	struct map_session_data *dstsd = NULL;
-	struct status_data *sstatus, *tstatus;
-	struct status_change *tsc;
-	struct mob_data *md = NULL;
-	struct mob_data *dstmd = NULL;
-	struct mercenary_data *mer = NULL;	// [Backport] hired merc as caster (MAGNIFICAT/DEVOTION/SCAPEGOAT/ESTIMATION)
-	int i,type=-1;
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
 
-	if(skillid > 0 && skilllv <= 0) return 0;	// celest
+	switch(skillid)
+	{
+	case AL_INCAGI:
+	case AL_BLESSING:
+	case MER_INCAGI:       // [Backport] merc
+	case MER_BLESSING:     // [Backport] merc
+	case MS_BERSERK:       // [Backport] merc (shares LK_BERSERK body)
+	case MER_QUICKEN:      // [Backport] merc (shares KN_TWOHANDQUICKEN body)
+	case MS_REFLECTSHIELD: // [Backport] merc (shares CR_REFLECTSHIELD body)
+	case MS_PARRYING:      // [Backport] merc (shares LK_PARRYING body)
+	case PR_SLOWPOISON:
+	case PR_IMPOSITIO:
+	case PR_LEXAETERNA:
+	case PR_SUFFRAGIUM:
+	case PR_BENEDICTIO:
+	case LK_BERSERK:
+	case KN_AUTOCOUNTER:
+	case KN_TWOHANDQUICKEN:
+	case KN_ONEHAND:
+	case CR_SPEARQUICKEN:
+	case CR_REFLECTSHIELD:
+	case AS_POISONREACT:
+	case MC_LOUD:
+	case MG_ENERGYCOAT:
+	case MO_EXPLOSIONSPIRITS:
+	case MO_STEELBODY:
+	case MO_BLADESTOP:
+	case LK_AURABLADE:
+	case LK_PARRYING:	
+	case LK_CONCENTRATION:
+	case WS_CARTBOOST:
+	case SN_SIGHT:
+	case WS_MELTDOWN:
+	case WS_OVERTHRUSTMAX:
+	case ST_REJECTSWORD:
+	case HW_MAGICPOWER:
+	case PF_MEMORIZE:
+	case PA_SACRIFICE:
+	case ASC_EDP:
+	case NPC_STOP:
+	case PF_DOUBLECASTING:
+	case SG_SUN_COMFORT:
+	case SG_MOON_COMFORT:
+	case SG_STAR_COMFORT:
+	case NPC_HALLUCINATION:
+	case HP_ASSUMPTIO:
+	case GS_MADNESSCANCEL:
+	case GS_ADJUSTMENT:
+	case GS_INCREASING:
+	case NJ_KASUMIKIRI:
+	case NJ_UTSUSEMI:
+	case NJ_NEN:
+	case NPC_DEFENDER:
+	case NPC_MAGICMIRROR:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		break;
 
-	nullpo_retr(1, src);
-	nullpo_retr(1, bl);
+	case MG_SIGHT:
+	case MER_SIGHT: // [Backport] merc
+	case AL_RUWACH:
+	case WZ_SIGHTBLASTER:
+	case NPC_WIDESIGHT:
+	case NPC_STONESKIN:
+	case NPC_ANTIMAGIC:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start2(bl,type,100,skilllv,skillid,skill_get_time(skillid,skilllv)));
+		break;
 
-	if (src->m != bl->m)
-		return 1;
+	case AL_ANGELUS:
+	case PR_MAGNIFICAT:
+	case PR_GLORIA:
+	case SN_WINDWALK:
+		if (sd == NULL || sd->status.party_id == 0 || (flag & 1)) {
+			clif_skill_nodamage(bl,bl,skillid,skilllv,
+				sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		} else if (sd) {
+			party_foreachsamemap (skill_area_sub,
+				sd,skill_get_splash(skillid, skilllv),
+				src,skillid,skilllv,tick, flag|BCT_PARTY|1,
+				skill_castend_nodamage_id);
+		}
+		break;
 
-	if (src->type == BL_PC) {
-		sd = (struct map_session_data *)src;
-	} else if (src->type == BL_HOM) {	//[orn]
-		hd = (struct homun_data *)src;
-	} else if (src->type == BL_MOB) {
-		md = (struct mob_data *)src;
-	} else if (src->type == BL_MER) {	// [Backport] hired mercenary soldier
-		mer = (struct mercenary_data *)src;
+	case BS_MAXIMIZE:
+	case NV_TRICKDEAD:
+	case CR_DEFENDER:
+	case ML_DEFENDER:  // [Backport] merc
+	case CR_AUTOGUARD:
+	case ML_AUTOGUARD: // [Backport] merc
+	case TK_READYSTORM:
+	case TK_READYDOWN:
+	case TK_READYTURN:
+	case TK_READYCOUNTER:
+	case TK_DODGE:
+	case CR_SHRINK:
+	case ST_PRESERVE:
+	case SG_FUSION:
+	case GS_GATLINGFEVER:
+		if (tsc && tsc->data[type].timer != -1)
+			i = status_change_end(bl, type, -1);
+		else
+			i = sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+		clif_skill_nodamage(src,bl,skillid,skilllv,i);
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
 	}
+	return NODAMAGE_DONE;
+}
 
-	if (bl->type == BL_PC){
-		dstsd = (struct map_session_data *)bl;
-	} else if (bl->type == BL_MOB){
-		dstmd = (struct mob_data *)bl;
+// Self-cast area attacks: skill_castend_damage_id on everyone around
+static int skill_nodamage_area(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct mob_data *md = nd->md;
+	struct status_data *sstatus = nd->sstatus;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+	case NPC_EARTHQUAKE:
+	case ASC_METEORASSAULT:
+	case GS_SPREADATTACK:
+		skill_area_temp[0] = 0;
+		if (skill_get_nk(skillid)&NK_SPLASHSPLIT)
+			map_foreachinrange(skill_area_sub, bl,
+				skill_get_splash(skillid, skilllv), BL_CHAR,
+				src, skillid, skilllv, tick, BCT_ENEMY, skill_area_sub_count);
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+	case NPC_HELLJUDGEMENT:
+	case NPC_PULSESTRIKE:
+		skill_area_temp[1] = bl->id;
+		//Mob casted skills should also hit skills.
+		map_foreachinrange(skill_area_sub, bl,
+			skill_get_splash(skillid, skilllv), md?BL_CHAR|BL_SKILL:BL_CHAR,
+			src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
+			skill_castend_damage_id);
+		break;
+
+	case NJ_HYOUSYOURAKU:
+	case NJ_RAIGEKISAI:
+	case WZ_FROSTNOVA:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		skill_area_temp[1] = 0;
+		map_foreachinrange(skill_attack_area, src,
+			skill_get_splash(skillid, skilllv), BL_CHAR,
+			BF_MAGIC, src, src, skillid, skilllv, tick, flag, BCT_ENEMY);
+		break;
+
+	case HVAN_EXPLOSION:	//[orn]
+	case NPC_SELFDESTRUCTION:
+		//Self Destruction hits everyone in range (allies+enemies)
+		//Except for Summoned Marine spheres on non-versus maps, where it's just enemy.
+		i = ((!md || md->special_state.ai == 2) && !map_flag_vs(src->m))?
+			BCT_ENEMY:BCT_ALL;
+		clif_skill_nodamage(src, src, skillid, -1, 1);
+		map_delblock(src); //Required to prevent chain-self-destructions hitting back.
+		map_foreachinrange(skill_area_sub, bl,
+			skill_get_splash(skillid, skilllv), BL_CHAR,
+			src, skillid, skilllv, tick, flag|i,
+			skill_castend_damage_id);
+		map_addblock(src);
+		status_damage(src, src, sstatus->max_hp,0,0,1);
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
 	}
+	return NODAMAGE_DONE;
+}
 
-	if(bl->prev == NULL)
-		return 1;
-	if(status_isdead(src))
-		return 1;
-	if(src!=bl && status_isdead(bl) && skillid != ALL_RESURRECTION && skillid != PR_REDEMPTIO)
-		return 1;
+// Acolyte, Priest: prayers and healing
+static int skill_nodamage_priest(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct mob_data *dstmd = nd->dstmd;
+	struct status_data *sstatus = nd->sstatus;
+	struct status_data *tstatus = nd->tstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
 
-	tstatus = status_get_status_data(bl);
-	sstatus = status_get_status_data(src);
-
-	//Check for undead skills that convert a no-damage skill into a damage one. [Skotlex]
-	switch (skillid) {
-		case HLIF_HEAL:	//[orn]
-			if (bl->type != BL_HOM) {
-				if (sd) clif_skill_fail(sd,skillid,0,0) ;
-	        break ;
-			}
-		case AL_HEAL:
-		case ALL_RESURRECTION:
-		case PR_ASPERSIO:
-			//Apparently only player casted skills can be offensive like this.
-			if (sd && battle_check_undead(tstatus->race,tstatus->def_ele)) {
-				if (battle_check_target(src, bl, BCT_ENEMY) < 1) {
-				  	//Offensive heal does not works on non-enemies. [Skotlex]
-					clif_skill_fail(sd,skillid,0,0);
-					return 0;
-				}
-				return skill_castend_damage_id (src, bl, skillid, skilllv, tick, flag);
-			}
-			break;
-		case NPC_SMOKING: //Since it is a self skill, this one ends here rather than in damage_id. [Skotlex]
-			return skill_castend_damage_id (src, bl, skillid, skilllv, tick, flag);
-		default:
-			//Skill is actually ground placed.
-			if (src == bl && skill_get_unit_id(skillid,0))
-				return skill_castend_pos2(src,bl->x,bl->y,skillid,skilllv,tick,0);
-	}
-
-	if (skillid > 0)
-		type = SkillStatusChangeTable(skillid);
-
-	tsc = status_get_sc(bl);
-
-	map_freeblock_lock();
 	switch(skillid)
 	{
 	case HLIF_HEAL:	//[orn]
@@ -3746,7 +3897,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			break;
 		} else if (status_isdead(bl) && flag&1) { //Revive
 			skill_area_temp[0]++; //Count it in, then fall-through to the Resurrection code.
-			skilllv = 3; //Resurrection level 3 is used
+			skilllv = nd->skilllv = 3; //Resurrection level 3 is used
 		} else //Invalid target, skip resurrection.
 			break;
 		
@@ -3828,6 +3979,121 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
 		break;
 
+	case PR_ASPERSIO:
+		if (sd && dstmd) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,0);
+			break;
+		}
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		break;
+
+	case PR_KYRIE:
+		clif_skill_nodamage(bl,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		break;
+
+	case AL_CURE:
+		if(status_isimmune(bl)) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,0);
+			break;
+		}
+		status_change_end(bl, SC_SILENCE	, -1 );
+		status_change_end(bl, SC_BLIND	, -1 );
+		status_change_end(bl, SC_CONFUSION, -1 );
+		//Confusion on undead won't trigger on undead players.
+		if(!dstsd && battle_check_undead(tstatus->race,tstatus->def_ele))
+			sc_start(bl, SC_CONFUSION,100,1,skill_get_time2(skillid, skilllv));
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		break;
+
+	case PR_STRECOVERY:
+		if(status_isimmune(bl)) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,0);
+			break;
+		}
+		if (tsc && tsc->opt1) {
+			status_change_end(bl, SC_FREEZE, -1 );
+			status_change_end(bl, SC_STONE, -1 );
+			status_change_end(bl, SC_SLEEP, -1 );
+			status_change_end(bl, SC_STUN, -1 );
+		}
+		//Is this equation really right? It looks so... special.
+		if(battle_check_undead(tstatus->race,tstatus->def_ele) )
+		{
+			status_change_start(bl, SC_BLIND,
+				100*(100-(tstatus->int_/2+tstatus->vit/3+tstatus->luk/10)),
+				1,0,0,0,
+				skill_get_time2(skillid, skilllv) * (100-(tstatus->int_+tstatus->vit)/2)/100,10);
+		}
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		if(dstmd)
+			mob_unlocktarget(dstmd,tick);
+		break;
+
+	case AL_TELEPORT:
+		if(sd)
+		{
+			if (map[bl->m].flag.noteleport) {
+				clif_skill_teleportmessage(sd,0);
+				break;
+			}
+			if(!battle_config.duel_allow_teleport && sd->duel_group) { // duel restriction [LuzZza]
+				clif_displaymessage(sd->fd, "Duel: Can't use teleport in duel.");
+				break;
+			}
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			if(skilllv == 1) {
+				// possibility to skip menu [LuzZza]
+				if(!battle_config.skip_teleport_lv1_menu && sd->skillitem != AL_TELEPORT)
+					clif_skill_warppoint(sd,skillid,skilllv, -1,0,0,0);
+				else
+					pc_randomwarp(sd,3);
+			} else {
+				if (sd->skillitem != AL_TELEPORT)
+					clif_skill_warppoint(sd,skillid,skilllv, -1,sd->status.save_point.map,0,0);
+				else //Autocasted Teleport level 2??
+					pc_setpos(sd,sd->status.save_point.map,sd->status.save_point.x,sd->status.save_point.y,3);
+			}
+		} else
+			unit_warp(bl,-1,-1,-1,3);
+		break;
+
+	case AL_HOLYWATER:
+		if(sd) {
+			if (skill_produce_mix(sd, skillid, 523, 0, 0, 0, 1))
+				clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			else
+				clif_skill_fail(sd,skillid,0,0);
+		}
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Mage, Wizard, Sage
+static int skill_nodamage_mage(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct mercenary_data *mer = nd->mer;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct mob_data *dstmd = nd->dstmd;
+	struct status_data *sstatus = nd->sstatus;
+	struct status_data *tstatus = nd->tstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
 	case SA_ABRACADABRA:
 		{
 			int abra_skillid = 0, abra_skilllv;
@@ -3886,28 +4152,34 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start(bl,type,100,skilllv,skill_get_time2(skillid,skilllv)));
 		break;
+
 	case SA_FULLRECOVERY:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		if (status_isimmune(bl))
 			break;
 		status_percent_heal(bl, 100, 100);
 		break;
+
 	case SA_SUMMONMONSTER:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		if (sd) mob_once_spawn(sd,map[src->m].name,src->x,src->y,"--ja--",-1,1,"");
 		break;
+
 	case SA_LEVELUP:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		if (sd && pc_nextbaseexp(sd)) pc_gainexp(sd, NULL, pc_nextbaseexp(sd) * 10 / 100, 0);
 		break;
+
 	case SA_INSTANTDEATH:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		status_set_hp(bl,1,0);
 		break;
+
 	case SA_QUESTION:
 	case SA_GRAVITY:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		break;
+
 	case SA_CLASSCHANGE:
 		{
 			static int changeclass[]={1038,1039,1046,1059,1086,1087,1112,1115
@@ -3917,6 +4189,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			if(dstmd) mob_class_change(dstmd,class_);
 		}
 		break;
+
 	case SA_MONOCELL:
 		{
 			static int poringclass[]={1002};
@@ -3925,18 +4198,22 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			if(dstmd) mob_class_change(dstmd,class_);
 		}
 		break;
+
 	case SA_DEATH:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		status_kill(bl);
 		break;
+
 	case SA_REVERSEORCISH:
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start(bl,type,100,skilllv,skill_get_time(skillid, skilllv)));
 		break;
+
 	case SA_FORTUNE:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		if(sd) pc_getzeny(sd,status_get_lv(bl)*100);
 		break;
+
 	case SA_TAMINGMONSTER:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		if (sd && dstmd) {
@@ -3949,48 +4226,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		break;
 
-	case CR_PROVIDENCE:
-		if(sd && dstsd){ //Check they are not another crusader [Skotlex]
-			if ((dstsd->class_&MAPID_UPPERMASK) == MAPID_CRUSADER) {
-				clif_skill_fail(sd,skillid,0,0);
-				map_freeblock_unlock();
-				return 1;
-			}
-		}
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		break;
-		
-	case CG_MARIONETTE:
-		{
-			struct status_change *sc= status_get_sc(src);
-			int type2 = SC_MARIONETTE2;
-
-			if(sc && tsc){
-				if (sc->data[type].timer == -1 && tsc->data[type2].timer == -1) {
-					sc_start(src,type,100,bl->id,skill_get_time(skillid,skilllv));
-					sc_start(bl,type2,100,src->id,skill_get_time(skillid,skilllv));
-					clif_marionette(src, bl);
-					clif_skill_nodamage(src,bl,skillid,skilllv,1);
-				}
-				else if (sc->data[type].timer != -1 && tsc->data[type2].timer != -1 &&
-					sc->data[type].val1 == bl->id && tsc->data[type2].val1 == src->id) {
-					status_change_end(src, type, -1);
-					status_change_end(bl, type2, -1);
-				}
-				else {
-					if (sd) clif_skill_fail(sd,skillid,0,0);
-					map_freeblock_unlock();
-					return 1;
-				}
-			}
-		}
-		break;
-
-	case RG_CLOSECONFINE:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start4(bl,type,100,skilllv,src->id,0,0,skill_get_time(skillid,skilllv)));
-		break;
 	case SA_FLAMELAUNCHER:	// added failure chance and chance to break weapon if turned on [Valaris]
 	case SA_FROSTWEAPON:
 	case SA_LIGHTNINGLOADER:
@@ -4030,39 +4265,355 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		break;
 
-	case PR_ASPERSIO:
-		if (sd && dstmd) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,0);
-			break;
-		}
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		break;
-
 	case ITEM_ENCHANTARMS:
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start2(bl,type,100,skilllv,
 				skill_get_pl(skillid,skilllv), skill_get_time(skillid,skilllv)));
 		break;
 
-	case TK_SEVENWIND:
-		switch(skill_get_pl(skillid,skilllv)) {
-			case ELE_EARTH : type = SC_EARTHWEAPON;  break;
-			case ELE_WIND  : type = SC_WINDWEAPON;   break;
-			case ELE_WATER : type = SC_WATERWEAPON;  break;
-			case ELE_FIRE  : type = SC_FIREWEAPON;   break;
-			case ELE_GHOST : type = SC_GHOSTWEAPON;  break;
-			case ELE_DARK  : type = SC_SHADOWWEAPON; break;
-			case ELE_HOLY  : type = SC_ASPERSIO;     break;
+	case SA_CREATECON:
+		if(sd) {
+			clif_skill_produce_mix_list(sd,23);
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		}
+		break;
+
+	
+	case WZ_SIGHTRASHER:
+		//Passive side of the attack.
+		status_change_end(src,SC_SIGHT,-1);
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		map_foreachinrange(skill_area_sub,src,
+			skill_get_splash(skillid, skilllv),BL_CHAR,
+			src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
+			skill_castend_damage_id);
+		break;
+
+	case MG_STONECURSE:
+		{
+			if (tstatus->mode&MD_BOSS) {
+				if (sd) clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			if(status_isimmune(bl) || !tsc)
+				break;
+			if (dstmd)
+				mob_target(dstmd,src,skill_get_range2(src,skillid,skilllv));
+			
+			if (tsc->data[SC_STONE].timer != -1) {
+				status_change_end(bl,SC_STONE,-1);
+				if (sd) clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			if (sc_start4(bl,SC_STONE,(skilllv*4+20),
+				skilllv, 0, 0, skill_get_time(skillid, skilllv),
+				skill_get_time2(skillid,skilllv)))
+					clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			else if(sd) {
+				clif_skill_fail(sd,skillid,0,0);
+				// Level 6-10 doesn't consume a red gem if it fails [celest]
+				if (skilllv > 5) break;
+			}
+			if (sd) {
+				if (sd->sc.data[SC_SPIRIT].timer != -1 && sd->sc.data[SC_SPIRIT].val2 == SL_WIZARD)
+					break; //Do not delete the gemstone.
+				if ((i=pc_search_inventory(sd, skill_db[skillid].itemid[0])) >= 0 )
+					pc_delitem(sd, i, skill_db[skillid].amount[0], 0);
+			}
+		}
+		break;
+
+	case MER_ESTIMATION:	// [Backport] merc casts -> show the estimation window to its master
+		if( !mer )
+			break;
+		sd = nd->sd = mer->master;
+	case WZ_ESTIMATION:
+		if(sd) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			clif_skill_estimation(sd,bl);	// was (TBL_PC*)src — use sd so a merc's MASTER gets the window
+		}
+		break;
+
+	case SA_DISPELL:
+		if (flag&1 || (i = skill_get_splash(skillid, skilllv)) < 1)
+		{
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			i = tstatus->mdef;
+			if (i >= 100 ||
+				(dstsd && (dstsd->class_&MAPID_UPPERMASK) == MAPID_SOUL_LINKER) ||
+				tsc == NULL || (tsc->data[SC_SPIRIT].timer != -1 && tsc->data[SC_SPIRIT].val2 == SL_ROGUE) || //Rogue's spirit defends againt dispel.
+			//Fixed & changed to use a proportionnal reduction (no info, but seems far more logical) [DracoRPG]
+				rnd()%100 >= (100-i)*(50+10*skilllv)/100)
+			{
+				if (sd)
+					clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			if(status_isimmune(bl) || !tsc->count)
+				break;
+			for(i=0;i<SC_MAX;i++){
+				if (tsc->data[i].timer == -1)
+					continue;
+				switch (i) {
+				case SC_WEIGHT50:    case SC_WEIGHT90:    case SC_HALLUCINATION:
+				case SC_STRIPWEAPON: case SC_STRIPSHIELD: case SC_STRIPARMOR:
+				case SC_STRIPHELM:   case SC_CP_WEAPON:   case SC_CP_SHIELD:
+				case SC_CP_ARMOR:    case SC_CP_HELM:     case SC_COMBO:
+				case SC_STRFOOD:     case SC_AGIFOOD:     case SC_VITFOOD:
+				case SC_INTFOOD:     case SC_DEXFOOD:     case SC_LUKFOOD:
+				case SC_HITFOOD:     case SC_FLEEFOOD:    case SC_BATKFOOD:
+				case SC_WATKFOOD:    case SC_MATKFOOD:    case SC_DANCING:
+				case SC_GUILDAURA:   case SC_EDP:         case SC_AUTOBERSERK:
+				case SC_CARTBOOST:   case SC_MELTDOWN:    case SC_SAFETYWALL:
+				case SC_SMA:         case SC_SPEEDUP0:    case SC_NOCHAT:
+				case SC_ANKLE:       case SC_SPIDERWEB:   case SC_JAILED:
+				case SC_HELLPOWER:	// [npcmorroc] rA NoDispell
+					continue;
+				}
+				if(i==SC_BERSERK) tsc->data[i].val2=0; //Mark a dispelled berserk to avoid setting hp to 100 by setting hp penalty to 0.
+				status_change_end(bl,i,-1);
+			}
+			break;
+		}
+		//Affect all targets on splash area.
+		map_foreachinrange(skill_area_sub, bl, i, BL_CHAR,
+			src, skillid, skilllv, tick, flag|1,
+			skill_castend_damage_id);
+		break;
+
+	case SA_CASTCANCEL:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		unit_skillcastcancel(src,1);
+		if(sd) {
+			int sp = skill_get_sp(sd->skillid_old,sd->skilllv_old);
+			sp = sp * (90 - (skilllv-1)*20) / 100;
+			if(sp < 0) sp = 0;
+			status_zap(src, 0, sp);
+		}
+		break;
+
+	case SA_SPELLBREAKER:
+		{
+			int sp;
+			if(tsc && tsc->data[SC_MAGICROD].timer != -1) {
+				sp = skill_get_sp(skillid,skilllv);
+				sp = sp * tsc->data[SC_MAGICROD].val2 / 100;
+				if(sp < 1) sp = 1;
+				status_heal(bl,0,sp,2);
+				clif_skill_nodamage(bl,bl,SA_MAGICROD,tsc->data[SC_MAGICROD].val1,1);
+				status_percent_damage(bl, src, 0, -20); //20% max SP damage.
+			} else {
+				struct unit_data *ud = unit_bl2ud(bl);
+				int bl_skillid=0,bl_skilllv=0,hp = 0;
+				if (!ud || ud->skilltimer == -1) break; //Nothing to cancel.
+				bl_skillid = ud->skillid;
+				bl_skilllv = ud->skilllv;
+				if (tstatus->mode & MD_BOSS)
+				{	//Only 10% success chance against bosses. [Skotlex]
+					if (rnd()%100 < 90)
+					{
+						if (sd) clif_skill_fail(sd,skillid,0,0);
+						break;
+					}
+				} else if (!dstsd || map_flag_vs(bl->m)) //HP damage only on pvp-maps when against players.
+					hp = tstatus->max_hp/50; //Recover 2% HP [Skotlex]
+				
+				clif_skill_nodamage(src,bl,skillid,skilllv,1);
+				unit_skillcastcancel(bl,0);
+				sp = skill_get_sp(bl_skillid,bl_skilllv);
+				status_zap(bl, hp, sp);
+
+				if (hp && skilllv >= 5)
+					hp>>=1;	//Recover half damaged HP at level 5 [Skotlex]
+				else
+					hp = 0;
+
+				if (sp) //Recover some of the SP used
+					sp = sp*(25*(skilllv-1))/100;
+
+				if(hp || sp)
+					status_heal(src, hp, sp, 2);
+			}
+		}
+		break;
+
+	case SA_MAGICROD:
+		//It activates silently, no use animation.
+		sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+		break;
+
+	case SA_AUTOSPELL:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		if(sd)
+			clif_autospell(sd,skilllv);
+		else {
+			int maxlv=1,spellid=0;
+			static const int spellarray[3] = { MG_COLDBOLT,MG_FIREBOLT,MG_LIGHTNINGBOLT };
+			if(skilllv >= 10) {
+				spellid = MG_FROSTDIVER;
+//				if (tsc && tsc->data[SC_SPIRIT].timer != -1 && tsc->data[SC_SPIRIT].val2 == SA_SAGE)
+//					maxlv = 10;
+//				else
+					maxlv = skilllv - 9;
+			}
+			else if(skilllv >=8) {
+				spellid = MG_FIREBALL;
+				maxlv = skilllv - 7;
+			}
+			else if(skilllv >=5) {
+				spellid = MG_SOULSTRIKE;
+				maxlv = skilllv - 4;
+			}
+			else if(skilllv >=2) {
+				int i = rnd()%3;
+				spellid = spellarray[i];
+				maxlv = skilllv - 1;
+			}
+			else if(skilllv > 0) {
+				spellid = MG_NAPALMBEAT;
+				maxlv = 3;
+			}
+			if(spellid > 0)
+				sc_start4(src,SC_AUTOSPELL,100,skilllv,spellid,maxlv,0,
+					skill_get_time(SA_AUTOSPELL,skilllv));
+		}
+		break;
+
+	case SA_ELEMENTWATER:
+	case SA_ELEMENTFIRE:
+	case SA_ELEMENTGROUND:
+	case SA_ELEMENTWIND:
+		if(sd && !dstmd) //Only works on monsters.
+			break;
+		if(tstatus->mode&MD_BOSS)
+			break;
+	case NPC_ATTRICHANGE:
+	case NPC_CHANGEWATER:
+	case NPC_CHANGEGROUND:
+	case NPC_CHANGEFIRE:
+	case NPC_CHANGEWIND:
+	case NPC_CHANGEPOISON:
+	case NPC_CHANGEHOLY:
+	case NPC_CHANGEDARKNESS:
+	case NPC_CHANGETELEKINESIS:
+	case NPC_CHANGEUNDEAD:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start2(bl, type, 100, skilllv, skill_get_pl(skillid,skilllv),
+				skill_get_time(skillid, skilllv)));
+		break;
+
+	case PF_HPCONVERSION:
+		{
+			int hp, sp;
+			hp = sstatus->max_hp/10;
+			sp = hp * 10 * skilllv / 100;
+			if (!status_charge(src,hp,0)) {
+				if (sd) clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			clif_skill_nodamage(src, bl, skillid, skilllv, 1);
+			status_heal(bl,0,sp,2);
+		}
+		break;
+
+	case PF_MINDBREAKER:
+		{
+			if(tstatus->mode&MD_BOSS || battle_check_undead(tstatus->race,tstatus->def_ele))
+			{
+				map_freeblock_unlock();
+				return 1;
+			}
+	
+			if (tsc && tsc->data[type].timer != -1)
+			{	//HelloKitty2 (?) explained that this silently fails when target is
+				//already inflicted. [Skotlex]
+				map_freeblock_unlock();
+				return 1;
+			}
+
+			//Has a 55% + skilllv*5% success chance.
+			if (!clif_skill_nodamage(src,bl,skillid,skilllv,
+				sc_start(bl,type,55+5*skilllv,skilllv,skill_get_time(skillid,skilllv))))
+			{	
+				if (sd) clif_skill_fail(sd,skillid,0,0);
+				map_freeblock_unlock();
+				return 0;
+			}
+
+			unit_skillcastcancel(bl,0);
+
+			if(tsc && tsc->count){
+				if(tsc->data[SC_FREEZE].timer!=-1)
+					status_change_end(bl,SC_FREEZE,-1);
+				if(tsc->data[SC_STONE].timer!=-1 && tsc->data[SC_STONE].val2==0)
+					status_change_end(bl,SC_STONE,-1);
+				if(tsc->data[SC_SLEEP].timer!=-1)
+					status_change_end(bl,SC_SLEEP,-1);
+			}
+
+			if(dstmd)
+				mob_target(dstmd,src,skill_get_range2(src,skillid,skilllv));
+		}
+		break;
+
+	case PF_SOULCHANGE:
+		{
+			unsigned int sp1 = 0, sp2 = 0;
+			if (dstmd) {
+				if (dstmd->state.soul_change_flag) {
+					if(sd) clif_skill_fail(sd,skillid,0,0);
+					break;
+				}
+				dstmd->state.soul_change_flag = 1;
+				sp2 = sstatus->max_sp * 3 /100;
+				status_heal(src, 0, sp2, 2);
+				clif_skill_nodamage(src,bl,skillid,skilllv,1);
+				break;
+			}
+			sp1 = sstatus->sp;
+			sp2 = tstatus->sp;
+			status_set_sp(src, sp2, 3);
+			status_set_sp(bl, sp1, 3);
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		}
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Swordman, Knight, Crusader, Monk
+static int skill_nodamage_fighter(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct mob_data *dstmd = nd->dstmd;
+	struct status_data *tstatus = nd->tstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+	case CR_PROVIDENCE:
+		if(sd && dstsd){ //Check they are not another crusader [Skotlex]
+			if ((dstsd->class_&MAPID_UPPERMASK) == MAPID_CRUSADER) {
+				clif_skill_fail(sd,skillid,0,0);
+				map_freeblock_unlock();
+				return 1;
+			}
 		}
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
 		break;
 
-	case PR_KYRIE:
-		clif_skill_nodamage(bl,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		break;
 	//Passive Magnum, should had been casted on yourself.
 	case SM_MAGNUM:
 		skill_area_temp[1] = 0;
@@ -4074,99 +4625,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		if (sd) skill_blockpc_start (sd, skillid, skill_get_time(skillid, skilllv));
 		break;
 
-	case AL_INCAGI:
-	case AL_BLESSING:
-	case MER_INCAGI:       // [Backport] merc
-	case MER_BLESSING:     // [Backport] merc
-	case MS_BERSERK:       // [Backport] merc (shares LK_BERSERK body)
-	case MER_QUICKEN:      // [Backport] merc (shares KN_TWOHANDQUICKEN body)
-	case MS_REFLECTSHIELD: // [Backport] merc (shares CR_REFLECTSHIELD body)
-	case MS_PARRYING:      // [Backport] merc (shares LK_PARRYING body)
-	case PR_SLOWPOISON:
-	case PR_IMPOSITIO:
-	case PR_LEXAETERNA:
-	case PR_SUFFRAGIUM:
-	case PR_BENEDICTIO:
-	case LK_BERSERK:
-	case KN_AUTOCOUNTER:
-	case KN_TWOHANDQUICKEN:
-	case KN_ONEHAND:
-	case CR_SPEARQUICKEN:
-	case CR_REFLECTSHIELD:
-	case AS_POISONREACT:
-	case MC_LOUD:
-	case MG_ENERGYCOAT:
-	case MO_EXPLOSIONSPIRITS:
-	case MO_STEELBODY:
-	case MO_BLADESTOP:
-	case LK_AURABLADE:
-	case LK_PARRYING:	
-	case LK_CONCENTRATION:
-	case WS_CARTBOOST:
-	case SN_SIGHT:
-	case WS_MELTDOWN:
-	case WS_OVERTHRUSTMAX:
-	case ST_REJECTSWORD:
-	case HW_MAGICPOWER:
-	case PF_MEMORIZE:
-	case PA_SACRIFICE:
-	case ASC_EDP:
-	case NPC_STOP:
-	case PF_DOUBLECASTING:
-	case SG_SUN_COMFORT:
-	case SG_MOON_COMFORT:
-	case SG_STAR_COMFORT:
-	case NPC_HALLUCINATION:
-	case HP_ASSUMPTIO:
-	case GS_MADNESSCANCEL:
-	case GS_ADJUSTMENT:
-	case GS_INCREASING:
-	case NJ_KASUMIKIRI:
-	case NJ_UTSUSEMI:
-	case NJ_NEN:
-	case NPC_DEFENDER:
-	case NPC_MAGICMIRROR:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		break;
-	case MG_SIGHT:
-	case MER_SIGHT: // [Backport] merc
-	case AL_RUWACH:
-	case WZ_SIGHTBLASTER:
-	case NPC_WIDESIGHT:
-	case NPC_STONESKIN:
-	case NPC_ANTIMAGIC:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start2(bl,type,100,skilllv,skillid,skill_get_time(skillid,skilllv)));
-		break;
-	case HLIF_AVOID:
-		if (hd)
-			skill_blockmerc_start(hd, skillid, skill_get_time2(skillid,skilllv));
-	case HAMI_DEFENCE:
-		i = skill_get_time(skillid,skilllv);
-		clif_skill_nodamage(bl,bl,skillid,skilllv,sc_start(bl,type,100,skilllv,i)); // Master
-		clif_skill_nodamage(src,src,skillid,skilllv,sc_start(src,type,100,skilllv,i)); // Homunc
-		break;
-	case NJ_BUNSINJYUTSU:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		if (tsc && tsc->data[SC_NEN].timer != -1)
-			status_change_end(bl,SC_NEN,-1);
-		break;
-/* Was modified to only affect targetted char.	[Skotlex]
-	case HP_ASSUMPTIO:
-		if (flag&1)
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
-		else
-		{
-			map_foreachinrange(skill_area_sub, bl,
-				skill_get_splash(skillid, skilllv), BL_PC,
-				src, skillid, skilllv, tick, flag|BCT_ALL|1,
-				skill_castend_nodamage_id);
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-*/
 	case SM_ENDURE:
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
@@ -4174,84 +4632,10 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			skill_blockpc_start (sd, skillid, skill_get_time2(skillid,skilllv));
 		break;
 
-	case AS_ENCHANTPOISON: // Prevent spamming [Valaris]
-		if (sd && dstsd && dstsd->sc.count) {
-			if (dstsd->sc.data[SC_FIREWEAPON].timer != -1 ||
-				dstsd->sc.data[SC_WATERWEAPON].timer != -1 ||
-				dstsd->sc.data[SC_WINDWEAPON].timer != -1 ||
-				dstsd->sc.data[SC_EARTHWEAPON].timer != -1 ||
-				dstsd->sc.data[SC_SHADOWWEAPON].timer != -1 ||
-				dstsd->sc.data[SC_GHOSTWEAPON].timer != -1
-			//	dstsd->sc.data[SC_ENCPOISON].timer != -1 //People say you should be able to recast to lengthen the timer. [Skotlex]
-			) {
-					clif_skill_nodamage(src,bl,skillid,skilllv,0);
-					clif_skill_fail(sd,skillid,0,0);
-					break;
-			}
-		}
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		break;
-
 	case LK_TENSIONRELAX:
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start4(bl,type,100,skilllv,0,0,skill_get_time2(skillid,skilllv),
 				skill_get_time(skillid,skilllv)));
-		break;
-
-	case MC_CHANGECART:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		if (sd) {
-			// CYCLE the pushcart design (S.: "цикл для смены карта"), bounded by the tiers the
-			// base level unlocks (1/2/3/4/5 at 1/40/65/80/90). Persist the choice in a char reg so
-			// it survives relog -- the OPTION_CART bits alone reset on relog. pc_setcart applies
-			// OPTION_CART<N> + resends the option (0x229) and the cart list.
-			int maxtier = (sd->status.base_level >= 90) ? 5 :
-			              (sd->status.base_level >= 80) ? 4 :
-			              (sd->status.base_level >= 65) ? 3 :
-			              (sd->status.base_level >= 40) ? 2 : 1;
-			int cur = pc_readglobalreg(sd, "MC_CART_TIER");
-			if (cur < 1 || cur > maxtier) cur = 0;   // out of range for this level -> restart cycle
-			cur = (cur % maxtier) + 1;               // 1..maxtier
-			pc_setcart(sd, cur);
-			pc_setglobalreg(sd, "MC_CART_TIER", cur);
-		}
-		break;
-
-	case TK_MISSION:
-		if (sd) {
-			int id;
-			// [tkmission] a target that spawns nowhere (a backported renewal monster) can never be finished: such a
-			// mission is replaced right away instead of locking the player in (S. 2026-11-18)
-			if (sd->mission_mobid && mob_is_spawned(sd->mission_mobid) &&
-				(sd->mission_count || rnd()%100)) { //Cannot change target when already have one
-				clif_mission_info(sd, sd->mission_mobid, sd->mission_count);
-				mob_mission_hint(sd, sd->mission_mobid); // [tkhint]
-				clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-			id = mob_get_random_id(0,0x1C, sd->status.base_level); // [tkmission] 0x10: spawns somewhere
-			if (!id) {
-				clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-			sd->mission_mobid = id;
-			sd->mission_count = 0;
-			pc_setglobalreg(sd,"TK_MISSION_ID", id);
-			clif_mission_info(sd, id, 0);
-			mob_mission_hint(sd, id); // [tkhint]
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-
-	case AC_CONCENTRATION:
-		{
-			clif_skill_nodamage(src,bl,skillid,skilllv,
-				sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-			map_foreachinrange( status_change_timer_sub, src,
-				skill_get_splash(skillid, skilllv), BL_CHAR,
-				src,status_get_sc(src),type,tick);
-		}
 		break;
 
 	case SM_PROVOKE:
@@ -4286,16 +4670,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		if(dstmd) {
 			dstmd->state.provoke_flag = src->id;
 			mob_target(dstmd,src,skill_get_range2(src,skillid,skilllv));
-		}
-		break;
-
-	case ML_DEVOTION:	// [Backport] a hired merc devotes ONLY its own master (SC_DEVOTION redirects
-				// the master's damage to the merc; cleared via mer->devotion_flag in merc_delete)
-		if( mer && dstsd && mer->master == dstsd )
-		{
-			clif_skill_nodamage(src, bl, skillid, skilllv,
-				sc_start4(bl, type, 100, src->id, 0, skill_get_range2(src,skillid,skilllv), skill_get_time2(skillid,skilllv), 1000));
-			mer->devotion_flag = 1;
 		}
 		break;
 
@@ -4350,14 +4724,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		break;
 
-	case TK_TURNKICK:
-	case MO_BALKYOUNG: //Passive part of the attack. Splash knock-back+stun. [Skotlex]
-		if (skill_area_temp[1] != bl->id) {
-			skill_blown(src,bl,skill_get_blewcount(skillid,skilllv),-1,0);
-			skill_additional_effect(src,bl,skillid,skilllv,BF_MISC,tick); //Use Misc rather than weapon to signal passive pushback
-		}
-		break;
-
 	case MO_ABSORBSPIRITS:
 		i = 0;
 		if (dstsd && dstsd->spiritball && (sd == dstsd || map_flag_vs(src->m)) && (dstsd->class_&MAPID_BASEMASK)!=MAPID_GUNSLINGER)
@@ -4371,60 +4737,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		if (i) status_heal(src, 0, i, 3);
 		clif_skill_nodamage(src,bl,skillid,skilllv,i?1:0);
-		break;
-
-	case AC_MAKINGARROW:
-		if(sd) {
-			clif_arrow_create_list(sd);
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-
-	case AM_PHARMACY:
-		if(sd) {
-			clif_skill_produce_mix_list(sd,22);
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-
-	case SA_CREATECON:
-		if(sd) {
-			clif_skill_produce_mix_list(sd,23);
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-
-	case BS_HAMMERFALL:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,SC_STUN,(20 + 10 * skilllv),skilllv,skill_get_time2(skillid,skilllv)));
-		break;
-	case RG_RAID:
-		skill_area_temp[1] = 0;
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		map_foreachinrange(skill_area_sub, bl,
-			skill_get_splash(skillid, skilllv), BL_CHAR,
-			src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
-			skill_castend_damage_id);
-		status_change_end(src, SC_HIDING, -1);
-		break;
-
-	case NPC_EARTHQUAKE:
-	case ASC_METEORASSAULT:
-	case GS_SPREADATTACK:
-		skill_area_temp[0] = 0;
-		if (skill_get_nk(skillid)&NK_SPLASHSPLIT)
-			map_foreachinrange(skill_area_sub, bl,
-				skill_get_splash(skillid, skilllv), BL_CHAR,
-				src, skillid, skilllv, tick, BCT_ENEMY, skill_area_sub_count);
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-	case NPC_HELLJUDGEMENT:
-	case NPC_PULSESTRIKE:
-		skill_area_temp[1] = bl->id;
-		//Mob casted skills should also hit skills.
-		map_foreachinrange(skill_area_sub, bl,
-			skill_get_splash(skillid, skilllv), md?BL_CHAR|BL_SKILL:BL_CHAR,
-			src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
-			skill_castend_damage_id);
 		break;
 
 	case KN_BRANDISHSPEAR:
@@ -4474,67 +4786,68 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			}
 		}
 		break;
-	
-	case WZ_SIGHTRASHER:
-		//Passive side of the attack.
-		status_change_end(src,SC_SIGHT,-1);
+
+	case SM_AUTOBERSERK:	// Celest
+	case MER_AUTOBERSERK: // [Backport] merc
+		if (tsc && tsc->data[type].timer != -1)
+			i = status_change_end(bl, type, -1);				
+		else
+			i = sc_start(bl,type,100,skilllv,60000);
+		clif_skill_nodamage(src,bl,skillid,skilllv,i);
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Merchant, Blacksmith, Alchemist
+static int skill_nodamage_merchant(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct status_data *tstatus = nd->tstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+	case MC_CHANGECART:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		map_foreachinrange(skill_area_sub,src,
-			skill_get_splash(skillid, skilllv),BL_CHAR,
-			src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
-			skill_castend_damage_id);
-		break;
-
-	case NJ_HYOUSYOURAKU:
-	case NJ_RAIGEKISAI:
-	case WZ_FROSTNOVA:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		skill_area_temp[1] = 0;
-		map_foreachinrange(skill_attack_area, src,
-			skill_get_splash(skillid, skilllv), BL_CHAR,
-			BF_MAGIC, src, src, skillid, skilllv, tick, flag, BCT_ENEMY);
-		break;
-
-	case HVAN_EXPLOSION:	//[orn]
-	case NPC_SELFDESTRUCTION:
-		//Self Destruction hits everyone in range (allies+enemies)
-		//Except for Summoned Marine spheres on non-versus maps, where it's just enemy.
-		i = ((!md || md->special_state.ai == 2) && !map_flag_vs(src->m))?
-			BCT_ENEMY:BCT_ALL;
-		clif_skill_nodamage(src, src, skillid, -1, 1);
-		map_delblock(src); //Required to prevent chain-self-destructions hitting back.
-		map_foreachinrange(skill_area_sub, bl,
-			skill_get_splash(skillid, skilllv), BL_CHAR,
-			src, skillid, skilllv, tick, flag|i,
-			skill_castend_damage_id);
-		map_addblock(src);
-		status_damage(src, src, sstatus->max_hp,0,0,1);
-		break;
-
-	case AL_ANGELUS:
-	case PR_MAGNIFICAT:
-	case PR_GLORIA:
-	case SN_WINDWALK:
-		if (sd == NULL || sd->status.party_id == 0 || (flag & 1)) {
-			clif_skill_nodamage(bl,bl,skillid,skilllv,
-				sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-		} else if (sd) {
-			party_foreachsamemap (skill_area_sub,
-				sd,skill_get_splash(skillid, skilllv),
-				src,skillid,skilllv,tick, flag|BCT_PARTY|1,
-				skill_castend_nodamage_id);
+		if (sd) {
+			// CYCLE the pushcart design (S.: "цикл для смены карта"), bounded by the tiers the
+			// base level unlocks (1/2/3/4/5 at 1/40/65/80/90). Persist the choice in a char reg so
+			// it survives relog -- the OPTION_CART bits alone reset on relog. pc_setcart applies
+			// OPTION_CART<N> + resends the option (0x229) and the cart list.
+			int maxtier = (sd->status.base_level >= 90) ? 5 :
+			              (sd->status.base_level >= 80) ? 4 :
+			              (sd->status.base_level >= 65) ? 3 :
+			              (sd->status.base_level >= 40) ? 2 : 1;
+			int cur = pc_readglobalreg(sd, "MC_CART_TIER");
+			if (cur < 1 || cur > maxtier) cur = 0;   // out of range for this level -> restart cycle
+			cur = (cur % maxtier) + 1;               // 1..maxtier
+			pc_setcart(sd, cur);
+			pc_setglobalreg(sd, "MC_CART_TIER", cur);
 		}
 		break;
 
-	case MER_MAGNIFICAT:	// [Backport] merc self-buff, shared to the master's party (or the master)
-		if( mer != NULL )
-		{
-			clif_skill_nodamage(bl, bl, skillid, skilllv, sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
-			if( mer->master && mer->master->status.party_id != 0 && !(flag&1) )
-				party_foreachsamemap(skill_area_sub, mer->master, skill_get_splash(skillid, skilllv), src, skillid, skilllv, tick, flag|BCT_PARTY|1, skill_castend_nodamage_id);
-			else if( mer->master && !(flag&1) )
-				clif_skill_nodamage(src, &mer->master->bl, skillid, skilllv, sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+	case AM_PHARMACY:
+		if(sd) {
+			clif_skill_produce_mix_list(sd,22);
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		}
+		break;
+
+	case BS_HAMMERFALL:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,SC_STUN,(20 + 10 * skilllv),skilllv,skill_get_time2(skillid,skilllv)));
 		break;
 
 	case BS_ADRENALINE:
@@ -4549,277 +4862,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				sd,skill_get_splash(skillid, skilllv),
 				src,skillid,skilllv,tick, flag|BCT_PARTY|1,
 				skill_castend_nodamage_id);
-		}
-		break;
-
-	case BS_MAXIMIZE:
-	case NV_TRICKDEAD:
-	case CR_DEFENDER:
-	case ML_DEFENDER:  // [Backport] merc
-	case CR_AUTOGUARD:
-	case ML_AUTOGUARD: // [Backport] merc
-	case TK_READYSTORM:
-	case TK_READYDOWN:
-	case TK_READYTURN:
-	case TK_READYCOUNTER:
-	case TK_DODGE:
-	case CR_SHRINK:
-	case ST_PRESERVE:
-	case SG_FUSION:
-	case GS_GATLINGFEVER:
-		if (tsc && tsc->data[type].timer != -1)
-			i = status_change_end(bl, type, -1);
-		else
-			i = sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
-		clif_skill_nodamage(src,bl,skillid,skilllv,i);
-		break;
-	case SL_KAITE:
-	case SL_KAAHI:
-	case SL_KAIZEL:
-	case SL_KAUPE:
-		if (sd) {
-			if (!dstsd || !(
-				(sd->sc.data[SC_SPIRIT].timer != -1 && sd->sc.data[SC_SPIRIT].val2 == SL_SOULLINKER) ||
-				(dstsd->class_&MAPID_UPPERMASK) == MAPID_SOUL_LINKER ||
-				dstsd->status.char_id == sd->status.char_id ||
-				dstsd->status.char_id == sd->status.partner_id ||
-				dstsd->status.char_id == sd->status.child
-			)) {
-				status_change_start(src,SC_STUN,10000,skilllv,0,0,0,500,8);
-				clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-		}
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,skilllv,skill_get_time(skillid, skilllv)));
-		break;
-	case SM_AUTOBERSERK:	// Celest
-	case MER_AUTOBERSERK: // [Backport] merc
-		if (tsc && tsc->data[type].timer != -1)
-			i = status_change_end(bl, type, -1);				
-		else
-			i = sc_start(bl,type,100,skilllv,60000);
-		clif_skill_nodamage(src,bl,skillid,skilllv,i);
-		break;
-	case TF_HIDING:
-	case ST_CHASEWALK:
-		if (tsc && tsc->data[type].timer != -1)
-			i = status_change_end(bl, type, -1);
-		else
-			i = sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
-		clif_skill_nodamage(src,bl,skillid,-1,i); //Hide skill-scream animation.
-		break;
-	case TK_RUN:
-			if (tsc && tsc->data[type].timer != -1)
-				clif_skill_nodamage(src,bl,skillid,skilllv,
-					status_change_end(bl, type, -1));
-			else {
-				clif_skill_nodamage(src,bl,skillid,skilllv,
-					sc_start4(bl,type,100,skilllv,unit_getdir(bl),0,0,0));
-//				If the client receives a skill-use packet inmediately before
-//				a walkok packet, it will discard the walk packet! [Skotlex]
-//				So aegis has to resend the walk ok.
-				if (sd) clif_walkok(sd);
-			}
-		break;
-	case AS_CLOAKING:
-		if(tsc && tsc->data[type].timer!=-1 )
-			i = status_change_end(bl, type, -1);
-		else
-			i = sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
-		clif_skill_nodamage(src,bl,skillid,-1,i);
-		if (!i && sd)
-			clif_skill_fail(sd,skillid,0,0);
-		break;
-
-	case BD_ADAPTATION:
-		if(tsc && tsc->data[SC_DANCING].timer!=-1){
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			skill_stop_dancing(bl);
-		}
-		break;
-
-	case BA_FROSTJOKE:
-	case DC_SCREAM:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		skill_addtimerskill(src,tick+2000,bl->id,src->x,src->y,skillid,skilllv,0,flag);
-		if (md) {
-			char temp[128];
-			if (strlen(md->name) + strlen(skill_db[skillid].desc) > 120)
-				break; //Message won't fit on buffer. [Skotlex]
-			sprintf(temp,"%s : %s !!",md->name,skill_db[skillid].desc);
-			clif_message(&md->bl,temp);
-		}
-		break;
-
-
-	case BA_PANGVOICE:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,SC_CONFUSION,50,7,skill_get_time(skillid,skilllv)));
-		break;
-
-	case DC_WINKCHARM:
-		if(dstsd){
-			clif_skill_nodamage(src,bl,skillid,skilllv,
-				sc_start(bl,SC_CONFUSION,30,7,skill_get_time2(skillid,skilllv)));
-		}else if(dstmd)
-		{
-			if(status_get_lv(src)>status_get_lv(bl) && (tstatus->race == RC_DEMON || tstatus->race == RC_DEMIHUMAN || tstatus->race == RC_ANGEL)) {
-				clif_skill_nodamage(src,bl,skillid,skilllv,
-					sc_start(bl,type,70,skilllv,skill_get_time(skillid,skilllv)));
-			} else{
-				clif_skill_nodamage(src,bl,skillid,skilllv,0);
-				if(sd) clif_skill_fail(sd,skillid,0,0);
-			}
-		}
-		break;
-
-	case TF_STEAL:
-		if(sd) {
-			if(pc_steal_item(sd,bl,skilllv))
-				clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			else
-				clif_skill_fail(sd,skillid,0x0a,0);
-		}
-		break;
-
-	case RG_STEALCOIN:
-		if(sd) {
-			if(pc_steal_coin(sd,bl))
-				clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			else
-				clif_skill_fail(sd,skillid,0,0);
-		}
-		break;
-
-	case MG_STONECURSE:
-		{
-			if (tstatus->mode&MD_BOSS) {
-				if (sd) clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-			if(status_isimmune(bl) || !tsc)
-				break;
-			if (dstmd)
-				mob_target(dstmd,src,skill_get_range2(src,skillid,skilllv));
-			
-			if (tsc->data[SC_STONE].timer != -1) {
-				status_change_end(bl,SC_STONE,-1);
-				if (sd) clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-			if (sc_start4(bl,SC_STONE,(skilllv*4+20),
-				skilllv, 0, 0, skill_get_time(skillid, skilllv),
-				skill_get_time2(skillid,skilllv)))
-					clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			else if(sd) {
-				clif_skill_fail(sd,skillid,0,0);
-				// Level 6-10 doesn't consume a red gem if it fails [celest]
-				if (skilllv > 5) break;
-			}
-			if (sd) {
-				if (sd->sc.data[SC_SPIRIT].timer != -1 && sd->sc.data[SC_SPIRIT].val2 == SL_WIZARD)
-					break; //Do not delete the gemstone.
-				if ((i=pc_search_inventory(sd, skill_db[skillid].itemid[0])) >= 0 )
-					pc_delitem(sd, i, skill_db[skillid].amount[0], 0);
-			}
-		}
-		break;
-
-	case NV_FIRSTAID:
-		clif_skill_nodamage(src,bl,skillid,5,1);
-		status_heal(bl,5,0,0);
-		break;
-
-	case AL_CURE:
-		if(status_isimmune(bl)) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,0);
-			break;
-		}
-		status_change_end(bl, SC_SILENCE	, -1 );
-		status_change_end(bl, SC_BLIND	, -1 );
-		status_change_end(bl, SC_CONFUSION, -1 );
-		//Confusion on undead won't trigger on undead players.
-		if(!dstsd && battle_check_undead(tstatus->race,tstatus->def_ele))
-			sc_start(bl, SC_CONFUSION,100,1,skill_get_time2(skillid, skilllv));
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		break;
-
-	case TF_DETOXIFY:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_POISON	, -1 );
-		status_change_end(bl, SC_DPOISON	, -1 );
-		break;
-
-	// [Backport] hired mercenary cures (standalone; each clears specific status effects on the target)
-	case MER_REGAIN:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_SLEEP, -1);
-		status_change_end(bl, SC_STUN, -1);
-		break;
-	case MER_TENDER:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_FREEZE, -1);
-		status_change_end(bl, SC_STONE, -1);
-		break;
-	case MER_BENEDICTION:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_CURSE, -1);
-		status_change_end(bl, SC_BLIND, -1);
-		break;
-	case MER_RECUPERATE:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_POISON, -1);
-		status_change_end(bl, SC_SILENCE, -1);
-		break;
-	case MER_MENTALCURE:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_CONFUSION, -1);
-		break;
-	case MER_COMPRESS:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_change_end(bl, SC_BLEEDING, -1);
-		break;
-	case MER_SCAPEGOAT:	// [Backport] sacrifice the merc to fully heal its master
-		if( mer && mer->master )
-		{
-			status_heal(&mer->master->bl, mer->battle_status.hp, 0, 2);
-			status_damage(src, src, mer->battle_status.max_hp, 0, 0, 1);
-		}
-		break;
-
-	case PR_STRECOVERY:
-		if(status_isimmune(bl)) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,0);
-			break;
-		}
-		if (tsc && tsc->opt1) {
-			status_change_end(bl, SC_FREEZE, -1 );
-			status_change_end(bl, SC_STONE, -1 );
-			status_change_end(bl, SC_SLEEP, -1 );
-			status_change_end(bl, SC_STUN, -1 );
-		}
-		//Is this equation really right? It looks so... special.
-		if(battle_check_undead(tstatus->race,tstatus->def_ele) )
-		{
-			status_change_start(bl, SC_BLIND,
-				100*(100-(tstatus->int_/2+tstatus->vit/3+tstatus->luk/10)),
-				1,0,0,0,
-				skill_get_time2(skillid, skilllv) * (100-(tstatus->int_+tstatus->vit)/2)/100,10);
-		}
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		if(dstmd)
-			mob_unlocktarget(dstmd,tick);
-		break;
-
-	case MER_ESTIMATION:	// [Backport] merc casts -> show the estimation window to its master
-		if( !mer )
-			break;
-		sd = mer->master;
-	case WZ_ESTIMATION:
-		if(sd) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			clif_skill_estimation(sd,bl);	// was (TBL_PC*)src — use sd so a merc's MASTER gets the window
 		}
 		break;
 
@@ -4859,119 +4901,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			else // slots = 2 + MC_VENDING level (no-op window on PACKETVER 7)
 				buyingstore_setup(sd, 2+pc_checkskill(sd,MC_VENDING));
 		}
-		break;
-
-	case ECLAGE_RECALL: // Return To Eclage (Fairy Wing): to Eclage, 5 min reuse (rAthena SkillReturnToEclage)
-		if(sd)
-		{
-			unsigned short ecl = mapindex_name2id("ecl_in01");
-			if (!ecl || map[bl->m].flag.nowarp) {
-				clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			skill_blockpc_start(sd, ECLAGE_RECALL, 300000);
-			pc_setpos(sd, ecl, 47, 31, 3);
-		}
-		break;
-
-	case AL_TELEPORT:
-		if(sd)
-		{
-			if (map[bl->m].flag.noteleport) {
-				clif_skill_teleportmessage(sd,0);
-				break;
-			}
-			if(!battle_config.duel_allow_teleport && sd->duel_group) { // duel restriction [LuzZza]
-				clif_displaymessage(sd->fd, "Duel: Can't use teleport in duel.");
-				break;
-			}
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			if(skilllv == 1) {
-				// possibility to skip menu [LuzZza]
-				if(!battle_config.skip_teleport_lv1_menu && sd->skillitem != AL_TELEPORT)
-					clif_skill_warppoint(sd,skillid,skilllv, -1,0,0,0);
-				else
-					pc_randomwarp(sd,3);
-			} else {
-				if (sd->skillitem != AL_TELEPORT)
-					clif_skill_warppoint(sd,skillid,skilllv, -1,sd->status.save_point.map,0,0);
-				else //Autocasted Teleport level 2??
-					pc_setpos(sd,sd->status.save_point.map,sd->status.save_point.x,sd->status.save_point.y,3);
-			}
-		} else
-			unit_warp(bl,-1,-1,-1,3);
-		break;
-
-	case NPC_EXPULSION:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		unit_warp(bl,-1,-1,-1,3);
-		break;
-
-	case AL_HOLYWATER:
-		if(sd) {
-			if (skill_produce_mix(sd, skillid, 523, 0, 0, 0, 1))
-				clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			else
-				clif_skill_fail(sd,skillid,0,0);
-		}
-		break;
-		
-	case TF_PICKSTONE:
-		if(sd) {
-			int eflag;
-			struct item item_tmp;
-			struct block_list tbl;
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			memset(&item_tmp,0,sizeof(item_tmp));
-			memset(&tbl,0,sizeof(tbl)); // [MouseJstr]
-			item_tmp.nameid = 7049;
-			item_tmp.identify = 1;
-			tbl.id = 0;
-			clif_takeitem(&sd->bl,&tbl);
-			eflag = pc_additem(sd,&item_tmp,1);
-			if(eflag) {
-				clif_additem(sd,0,0,eflag);
-				map_addflooritem(&item_tmp,1,sd->bl.m,sd->bl.x,sd->bl.y,NULL,NULL,NULL,0);
-			}
-		}
-		break;
-	case ASC_CDP:
-     	if(sd) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			skill_produce_mix(sd, skillid, 678, 0, 0, 0, 1); //Produce a Deadly Poison Bottle.
-		}
-		break;
-
-	case RG_STRIPWEAPON:
-	case RG_STRIPSHIELD:
-	case RG_STRIPARMOR:
-	case RG_STRIPHELM:
-	case ST_FULLSTRIP:
-		i = 5+2*skilllv;
-		if (sstatus->dex > tstatus->dex)
-			i += (sstatus->dex - tstatus->dex)/5;
-		switch (skillid) {
-		case RG_STRIPWEAPON:
-			type = EQP_WEAPON;
-			break;
-		case RG_STRIPSHIELD:
-			type = EQP_SHIELD;
-			break;
-		case RG_STRIPARMOR:
-			type = EQP_ARMOR;
-			break;
-		case RG_STRIPHELM:
-			type = EQP_HELM;
-			break;
-		case ST_FULLSTRIP:
-			type = EQP_WEAPON|EQP_SHIELD|EQP_ARMOR|EQP_HELM;
-			break;
-		}
-		if (!clif_skill_nodamage(src,bl,skillid,skilllv,
-				skill_strip_equip(bl, type, i, skilllv, skill_get_time(skillid,skilllv)))
-			&& sd)
-			clif_skill_fail(sd,skillid,0,0); //Nothing stripped.
 		break;
 
 	case AM_BERSERKPITCHER:
@@ -5053,6 +4982,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			status_heal(bl,hp,sp,0);
 		}
 		break;
+
 	case AM_CP_WEAPON:
 	case AM_CP_SHIELD:
 	case AM_CP_ARMOR:
@@ -5065,6 +4995,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
 		}
 		break;
+
 	case AM_TWILIGHT1:
 		if (sd) {
 			clif_skill_nodamage(src,bl,skillid,skilllv,1);
@@ -5073,6 +5004,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				clif_skill_fail(sd,skillid,0,0);
 		}
 		break;
+
 	case AM_TWILIGHT2:
 		if (sd) {
 			clif_skill_nodamage(src,bl,skillid,skilllv,1);
@@ -5081,6 +5013,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				clif_skill_fail(sd,skillid,0,0);
 		}
 		break;
+
 	case AM_TWILIGHT3:
 		if (sd) {
 			//check if you can produce all three, if not, then fail:
@@ -5097,175 +5030,6 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			skill_produce_mix(sd, skillid, 7135, 0, 0, 0, 50);
 		}
 		break;
-	case SA_DISPELL:
-		if (flag&1 || (i = skill_get_splash(skillid, skilllv)) < 1)
-		{
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			i = tstatus->mdef;
-			if (i >= 100 ||
-				(dstsd && (dstsd->class_&MAPID_UPPERMASK) == MAPID_SOUL_LINKER) ||
-				tsc == NULL || (tsc->data[SC_SPIRIT].timer != -1 && tsc->data[SC_SPIRIT].val2 == SL_ROGUE) || //Rogue's spirit defends againt dispel.
-			//Fixed & changed to use a proportionnal reduction (no info, but seems far more logical) [DracoRPG]
-				rnd()%100 >= (100-i)*(50+10*skilllv)/100)
-			{
-				if (sd)
-					clif_skill_fail(sd,skillid,0,0);
-				break;
-			}
-			if(status_isimmune(bl) || !tsc->count)
-				break;
-			for(i=0;i<SC_MAX;i++){
-				if (tsc->data[i].timer == -1)
-					continue;
-				switch (i) {
-				case SC_WEIGHT50:    case SC_WEIGHT90:    case SC_HALLUCINATION:
-				case SC_STRIPWEAPON: case SC_STRIPSHIELD: case SC_STRIPARMOR:
-				case SC_STRIPHELM:   case SC_CP_WEAPON:   case SC_CP_SHIELD:
-				case SC_CP_ARMOR:    case SC_CP_HELM:     case SC_COMBO:
-				case SC_STRFOOD:     case SC_AGIFOOD:     case SC_VITFOOD:
-				case SC_INTFOOD:     case SC_DEXFOOD:     case SC_LUKFOOD:
-				case SC_HITFOOD:     case SC_FLEEFOOD:    case SC_BATKFOOD:
-				case SC_WATKFOOD:    case SC_MATKFOOD:    case SC_DANCING:
-				case SC_GUILDAURA:   case SC_EDP:         case SC_AUTOBERSERK:
-				case SC_CARTBOOST:   case SC_MELTDOWN:    case SC_SAFETYWALL:
-				case SC_SMA:         case SC_SPEEDUP0:    case SC_NOCHAT:
-				case SC_ANKLE:       case SC_SPIDERWEB:   case SC_JAILED:
-				case SC_HELLPOWER:	// [npcmorroc] rA NoDispell
-					continue;
-				}
-				if(i==SC_BERSERK) tsc->data[i].val2=0; //Mark a dispelled berserk to avoid setting hp to 100 by setting hp penalty to 0.
-				status_change_end(bl,i,-1);
-			}
-			break;
-		}
-		//Affect all targets on splash area.
-		map_foreachinrange(skill_area_sub, bl, i, BL_CHAR,
-			src, skillid, skilllv, tick, flag|1,
-			skill_castend_damage_id);
-		break;
-
-	case TF_BACKSLIDING: //This is the correct implementation as per packet logging information. [Skotlex]
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		skill_blown(src,bl,skill_get_blewcount(skillid,skilllv),unit_getdir(bl),0);
-		break;
-
-	case TK_HIGHJUMP:
-		{
-			int x,y, dir = unit_getdir(src);
-
-			//Fails on noteleport maps, except for vs maps [Skotlex]
-			if(map[src->m].flag.noteleport &&
-				!(map_flag_vs(src->m) || map_flag_gvg2(src->m))
-			) {
-				x = src->x;
-				y = src->y;
-			} else {
-				x = src->x + dirx[dir]*skilllv*2;
-				y = src->y + diry[dir]*skilllv*2;
-			}
-
-			clif_skill_nodamage(src,bl,TK_HIGHJUMP,skilllv,1);
-			if(map_getcell(src->m,x,y,CELL_CHKPASS)) {
-				clif_slide(src,x,y);
-				unit_movepos(src, x, y, 1, 0);
-			}
-		}
-		break;
-
-	case SA_CASTCANCEL:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		unit_skillcastcancel(src,1);
-		if(sd) {
-			int sp = skill_get_sp(sd->skillid_old,sd->skilllv_old);
-			sp = sp * (90 - (skilllv-1)*20) / 100;
-			if(sp < 0) sp = 0;
-			status_zap(src, 0, sp);
-		}
-		break;
-	case SA_SPELLBREAKER:
-		{
-			int sp;
-			if(tsc && tsc->data[SC_MAGICROD].timer != -1) {
-				sp = skill_get_sp(skillid,skilllv);
-				sp = sp * tsc->data[SC_MAGICROD].val2 / 100;
-				if(sp < 1) sp = 1;
-				status_heal(bl,0,sp,2);
-				clif_skill_nodamage(bl,bl,SA_MAGICROD,tsc->data[SC_MAGICROD].val1,1);
-				status_percent_damage(bl, src, 0, -20); //20% max SP damage.
-			} else {
-				struct unit_data *ud = unit_bl2ud(bl);
-				int bl_skillid=0,bl_skilllv=0,hp = 0;
-				if (!ud || ud->skilltimer == -1) break; //Nothing to cancel.
-				bl_skillid = ud->skillid;
-				bl_skilllv = ud->skilllv;
-				if (tstatus->mode & MD_BOSS)
-				{	//Only 10% success chance against bosses. [Skotlex]
-					if (rnd()%100 < 90)
-					{
-						if (sd) clif_skill_fail(sd,skillid,0,0);
-						break;
-					}
-				} else if (!dstsd || map_flag_vs(bl->m)) //HP damage only on pvp-maps when against players.
-					hp = tstatus->max_hp/50; //Recover 2% HP [Skotlex]
-				
-				clif_skill_nodamage(src,bl,skillid,skilllv,1);
-				unit_skillcastcancel(bl,0);
-				sp = skill_get_sp(bl_skillid,bl_skilllv);
-				status_zap(bl, hp, sp);
-
-				if (hp && skilllv >= 5)
-					hp>>=1;	//Recover half damaged HP at level 5 [Skotlex]
-				else
-					hp = 0;
-
-				if (sp) //Recover some of the SP used
-					sp = sp*(25*(skilllv-1))/100;
-
-				if(hp || sp)
-					status_heal(src, hp, sp, 2);
-			}
-		}
-		break;
-	case SA_MAGICROD:
-		//It activates silently, no use animation.
-		sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
-		break;
-	case SA_AUTOSPELL:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		if(sd)
-			clif_autospell(sd,skilllv);
-		else {
-			int maxlv=1,spellid=0;
-			static const int spellarray[3] = { MG_COLDBOLT,MG_FIREBOLT,MG_LIGHTNINGBOLT };
-			if(skilllv >= 10) {
-				spellid = MG_FROSTDIVER;
-//				if (tsc && tsc->data[SC_SPIRIT].timer != -1 && tsc->data[SC_SPIRIT].val2 == SA_SAGE)
-//					maxlv = 10;
-//				else
-					maxlv = skilllv - 9;
-			}
-			else if(skilllv >=8) {
-				spellid = MG_FIREBALL;
-				maxlv = skilllv - 7;
-			}
-			else if(skilllv >=5) {
-				spellid = MG_SOULSTRIKE;
-				maxlv = skilllv - 4;
-			}
-			else if(skilllv >=2) {
-				int i = rnd()%3;
-				spellid = spellarray[i];
-				maxlv = skilllv - 1;
-			}
-			else if(skilllv > 0) {
-				spellid = MG_NAPALMBEAT;
-				maxlv = 3;
-			}
-			if(spellid > 0)
-				sc_start4(src,SC_AUTOSPELL,100,skilllv,spellid,maxlv,0,
-					skill_get_time(SA_AUTOSPELL,skilllv));
-		}
-		break;
 
 	case BS_GREED:
 		if(sd){
@@ -5275,221 +5039,353 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		break;
 
-	case SA_ELEMENTWATER:
-	case SA_ELEMENTFIRE:
-	case SA_ELEMENTGROUND:
-	case SA_ELEMENTWIND:
-		if(sd && !dstmd) //Only works on monsters.
-			break;
-		if(tstatus->mode&MD_BOSS)
-			break;
-	case NPC_ATTRICHANGE:
-	case NPC_CHANGEWATER:
-	case NPC_CHANGEGROUND:
-	case NPC_CHANGEFIRE:
-	case NPC_CHANGEWIND:
-	case NPC_CHANGEPOISON:
-	case NPC_CHANGEHOLY:
-	case NPC_CHANGEDARKNESS:
-	case NPC_CHANGETELEKINESIS:
-	case NPC_CHANGEUNDEAD:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start2(bl, type, 100, skilllv, skill_get_pl(skillid,skilllv),
-				skill_get_time(skillid, skilllv)));
-		break;
+	// Slim Pitcher
+	case CR_SLIMPITCHER:
+		if (potion_hp || potion_sp) {
+			int hp = potion_hp, sp = potion_sp;
+			hp = hp * (100 + (tstatus->vit<<1))/100;
+			sp = sp * (100 + (tstatus->int_<<1))/100;
 
-	case NPC_PROVOCATION:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		if (md) mob_unlocktarget(md, tick);
-		break;
-
-	case NPC_KEEPING:
-	case NPC_BARRIER:
-		{
-			int skill_time = skill_get_time(skillid,skilllv);
-			struct unit_data *ud = unit_bl2ud(bl);
-			if (clif_skill_nodamage(src,bl,skillid,skilllv,
-					sc_start(bl,type,100,skilllv,skill_time))
-			&& ud) {	//Disable attacking/acting/moving for skill's duration.
-				ud->attackabletime = 
-				ud->canact_tick =
-				ud->canmove_tick = tick + skill_time;
+			if (dstsd) {
+				if (hp)
+					hp = hp * (100 + pc_checkskill(dstsd,SM_RECOVERY)*10)/100;
+				if (sp)
+					sp = sp * (100 + pc_checkskill(dstsd,MG_SRECOVERY)*10)/100;
 			}
+			if (tsc && tsc->count && tsc->data[SC_CRITICALWOUND].timer!=-1)
+			{
+				hp -= hp * tsc->data[SC_CRITICALWOUND].val2 / 100;
+				sp -= sp * tsc->data[SC_CRITICALWOUND].val2 / 100;
+			}
+			if(hp > 0)
+				clif_skill_nodamage(NULL,bl,AL_HEAL,hp,1);
+			if(sp > 0)
+				clif_skill_nodamage(NULL,bl,MG_SRECOVERY,sp,1);
+			status_heal(bl,hp,sp,0);
 		}
 		break;
 
-	case NPC_REBIRTH:
-		//New rebirth System uses Kaizel [Skotlex]
-		sc_start(bl,type,100,skilllv,skill_get_time(SL_KAIZEL,skilllv));
-		break;
-
-	case NPC_DARKBLESSING:
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start2(bl,type,(50+skilllv*5),skilllv,skilllv,skill_get_time2(skillid,skilllv)));
-		break;
-
-	case NPC_LICK:
-		status_zap(bl, 0, 100);
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,(skilllv*5),skilllv,skill_get_time2(skillid,skilllv)));
-		break;
-
-	case NPC_SUICIDE:
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		status_kill(src); //When suiciding, neither exp nor drops is given.
-		break;
-
-	case NPC_SUMMONSLAVE:
-	case NPC_SUMMONMONSTER:
-		if(md && md->skillidx >= 0)
-			mob_summonslave(md,md->db->skill[md->skillidx].val,skilllv,skillid);
-		break;
-
-	case NPC_CALLSLAVE:
-		mob_warpslave(src,MOB_SLAVEDISTANCE);
-		break;
-
-	case NPC_RANDOMMOVE:
-		if (md) {
-			md->next_walktime = tick - 1;
-			mob_randomwalk(md,tick);
-		}
-		break;
-	
-	case NPC_SPEEDUP:
+	// Full Chemical Protection
+	case CR_FULLPROTECTION:
 		{
-			// or does it increase casting rate? just a guess xD
-			int i = SC_ASPDPOTION0 + skilllv - 1;
-			if (i > SC_ASPDPOTION3)
-				i = SC_ASPDPOTION3;
-			clif_skill_nodamage(src,bl,skillid,skilllv,
-				sc_start(bl,i,100,skilllv,skilllv * 60000));
-		}
-		break;
-
-	case NPC_REVENGE:
-		// not really needed... but adding here anyway ^^
-		if (md && md->master_id > 0) {
-			struct block_list *mbl, *tbl;
-			if ((mbl = map_id2bl(md->master_id)) == NULL ||
-				(tbl = battle_gettargeted(mbl)) == NULL)
+			int i, skilltime;
+			skilltime = skill_get_time(skillid,skilllv);
+			if (!tsc) {
+				clif_skill_nodamage(src,bl,skillid,skilllv,0);
 				break;
-			md->state.provoke_flag = tbl->id;
-			mob_target(md, tbl, sstatus->rhw.range);
+			}
+			for (i=0; i<4; i++) {
+				if(tsc->data[SC_STRIPWEAPON + i].timer != -1)
+					status_change_end(bl, SC_STRIPWEAPON + i, -1 );
+				sc_start(bl,SC_CP_WEAPON + i,100,skilllv,skilltime);
+			}
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		}
 		break;
 
-	case NPC_RUN:
+	case AM_CALLHOMUN:	//[orn]
+		if (sd && !merc_call_homunculus(sd))
+			clif_skill_fail(sd,skillid,0,0);
+		break;
+
+	case AM_REST:
+		if (sd)
 		{
-			const int mask[8][2] = {{0,-1},{1,-1},{1,0},{1,1},{0,1},{-1,1},{-1,0},{-1,-1}};
-			int dir = (bl == src)?unit_getdir(src):map_calc_dir(src,bl->x,bl->y); //If cast on self, run forward, else run away.
-			unit_stop_attack(src);
-			//Run skillv tiles overriding the can-move check.
-			if (unit_walktoxy(src, src->x + skilllv * mask[dir][0], src->y + skilllv * mask[dir][1], 2) && md)
-				md->state.skillstate = MSS_WALK; //Otherwise it isn't updated in the ai.
-		}
-		break;
-
-	case NPC_TRANSFORMATION:
-	case NPC_METAMORPHOSIS:
-		if(md && md->skillidx >= 0) {
-			int class_ = mob_random_class (md->db->skill[md->skillidx].val,0);
-			if (skilllv > 1) //Multiply the rest of mobs. [Skotlex]
-				mob_summonslave(md,md->db->skill[md->skillidx].val,skilllv-1,skillid);
-			if (class_) mob_class_change(md, class_);
-		}
-		break;
-
-	case NPC_EMOTION_ON:
-	case NPC_EMOTION:
-		//va[0] is the emotion to use.
-		//NPC_EMOTION & NPC_EMOTION_ON can change a mob's mode 'permanently' [Skotlex]
-		//val[1] 'sets' the mode
-		//val[2] adds to the current mode
-		//val[3] removes from the current mode
-		//val[4] if set, asks to delete the previous mode change.
-		if(md && md->skillidx >= 0 && tsc)
-		{
-			clif_emotion(bl, md->db->skill[md->skillidx].val[0]);
-			if(md->db->skill[md->skillidx].val[4] && tsc->data[type].timer != -1)
-				status_change_end(bl, type, -1);
-
-			if(md->db->skill[md->skillidx].val[1] || md->db->skill[md->skillidx].val[2])
-				sc_start4(src, type, 100, skilllv,
-					md->db->skill[md->skillidx].val[1],
-					md->db->skill[md->skillidx].val[2],
-					md->db->skill[md->skillidx].val[3],
-					skill_get_time(skillid, skilllv));
-		}
-		break;
-
-	case NPC_POWERUP:
-		sc_start(bl,SC_INCATKRATE,100,40*skilllv,skill_get_time(skillid, skilllv));
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,40*skilllv,skill_get_time(skillid, skilllv)));
-		break;
-		
-	case NPC_AGIUP:
-		sc_start(bl,SC_SPEEDUP1,100,skilllv,skill_get_time(skillid, skilllv));
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start(bl,type,100,100,skill_get_time(skillid, skilllv)));
-		break;
-
-	case NPC_INVISIBLE:
-		//Have val4 passed as 6 is for "infinite cloak" (do not end on attack/skill use).
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start4(bl,type,100,skilllv,0,0,6,skill_get_time(skillid,skilllv)));
-		break;
-
-	case NPC_SIEGEMODE:
-		// not sure what it does
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		break;
-
-	case WE_MALE:
-		{
-			int hp_rate=(skilllv <= 0)? 0:skill_db[skillid].hp_rate[skilllv-1];
-			int gain_hp= tstatus->max_hp*abs(hp_rate)/100; // The earned is the same % of the target HP than it costed the caster. [Skotlex]
-			clif_skill_nodamage(src,bl,skillid,status_heal(bl, gain_hp, 0, 0),1);
-		}
-		break;
-	case WE_FEMALE:
-		{
-			int sp_rate=(skilllv <= 0)? 0:skill_db[skillid].sp_rate[skilllv-1];
-			int gain_sp=tstatus->max_sp*abs(sp_rate)/100;// The earned is the same % of the target SP than it costed the caster. [Skotlex]
-			clif_skill_nodamage(src,bl,skillid,status_heal(bl, 0, gain_sp, 0),1);
-		}
-		break;
-
-	// parent-baby skills
-	case WE_BABY:
-		if(sd){
-			struct map_session_data *f_sd = pc_get_father(sd);
-			struct map_session_data *m_sd = pc_get_mother(sd);
-			// if neither was found
-			if(!f_sd && !m_sd){
+			if (merc_hom_vaporize(sd,1))
+				clif_skill_nodamage(src, bl, skillid, skilllv, 1);
+			else
 				clif_skill_fail(sd,skillid,0,0);
-				map_freeblock_unlock();
-				return 0;
+		}
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Thief, Assassin, Rogue
+static int skill_nodamage_thief(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct status_data *sstatus = nd->sstatus;
+	struct status_data *tstatus = nd->tstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+	case RG_CLOSECONFINE:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start4(bl,type,100,skilllv,src->id,0,0,skill_get_time(skillid,skilllv)));
+		break;
+
+	case AS_ENCHANTPOISON: // Prevent spamming [Valaris]
+		if (sd && dstsd && dstsd->sc.count) {
+			if (dstsd->sc.data[SC_FIREWEAPON].timer != -1 ||
+				dstsd->sc.data[SC_WATERWEAPON].timer != -1 ||
+				dstsd->sc.data[SC_WINDWEAPON].timer != -1 ||
+				dstsd->sc.data[SC_EARTHWEAPON].timer != -1 ||
+				dstsd->sc.data[SC_SHADOWWEAPON].timer != -1 ||
+				dstsd->sc.data[SC_GHOSTWEAPON].timer != -1
+			//	dstsd->sc.data[SC_ENCPOISON].timer != -1 //People say you should be able to recast to lengthen the timer. [Skotlex]
+			) {
+					clif_skill_nodamage(src,bl,skillid,skilllv,0);
+					clif_skill_fail(sd,skillid,0,0);
+					break;
 			}
-			clif_skill_nodamage(src,bl,skillid,skilllv,1); // the client shows the skill (EF_BABY)
-			status_change_start(bl,SC_STUN,10000,skilllv,0,0,0,skill_get_time2(skillid,skilllv),8);
-			if (f_sd) sc_start(&f_sd->bl,type,100,skilllv,skill_get_time(skillid,skilllv));
-			if (m_sd) sc_start(&m_sd->bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+		}
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		break;
+
+	case RG_RAID:
+		skill_area_temp[1] = 0;
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		map_foreachinrange(skill_area_sub, bl,
+			skill_get_splash(skillid, skilllv), BL_CHAR,
+			src,skillid,skilllv,tick, flag|BCT_ENEMY|1,
+			skill_castend_damage_id);
+		status_change_end(src, SC_HIDING, -1);
+		break;
+
+	case TF_HIDING:
+	case ST_CHASEWALK:
+		if (tsc && tsc->data[type].timer != -1)
+			i = status_change_end(bl, type, -1);
+		else
+			i = sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+		clif_skill_nodamage(src,bl,skillid,-1,i); //Hide skill-scream animation.
+		break;
+
+	case AS_CLOAKING:
+		if(tsc && tsc->data[type].timer!=-1 )
+			i = status_change_end(bl, type, -1);
+		else
+			i = sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+		clif_skill_nodamage(src,bl,skillid,-1,i);
+		if (!i && sd)
+			clif_skill_fail(sd,skillid,0,0);
+		break;
+
+	case TF_STEAL:
+		if(sd) {
+			if(pc_steal_item(sd,bl,skilllv))
+				clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			else
+				clif_skill_fail(sd,skillid,0x0a,0);
 		}
 		break;
 
-	case PF_HPCONVERSION:
-		{
-			int hp, sp;
-			hp = sstatus->max_hp/10;
-			sp = hp * 10 * skilllv / 100;
-			if (!status_charge(src,hp,0)) {
-				if (sd) clif_skill_fail(sd,skillid,0,0);
-				break;
+	case RG_STEALCOIN:
+		if(sd) {
+			if(pc_steal_coin(sd,bl))
+				clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			else
+				clif_skill_fail(sd,skillid,0,0);
+		}
+		break;
+
+	case TF_DETOXIFY:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_POISON	, -1 );
+		status_change_end(bl, SC_DPOISON	, -1 );
+		break;
+
+		
+	case TF_PICKSTONE:
+		if(sd) {
+			int eflag;
+			struct item item_tmp;
+			struct block_list tbl;
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			memset(&item_tmp,0,sizeof(item_tmp));
+			memset(&tbl,0,sizeof(tbl)); // [MouseJstr]
+			item_tmp.nameid = 7049;
+			item_tmp.identify = 1;
+			tbl.id = 0;
+			clif_takeitem(&sd->bl,&tbl);
+			eflag = pc_additem(sd,&item_tmp,1);
+			if(eflag) {
+				clif_additem(sd,0,0,eflag);
+				map_addflooritem(&item_tmp,1,sd->bl.m,sd->bl.x,sd->bl.y,NULL,NULL,NULL,0);
 			}
-			clif_skill_nodamage(src, bl, skillid, skilllv, 1);
-			status_heal(bl,0,sp,2);
+		}
+		break;
+
+	case ASC_CDP:
+     	if(sd) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			skill_produce_mix(sd, skillid, 678, 0, 0, 0, 1); //Produce a Deadly Poison Bottle.
+		}
+		break;
+
+	case RG_STRIPWEAPON:
+	case RG_STRIPSHIELD:
+	case RG_STRIPARMOR:
+	case RG_STRIPHELM:
+	case ST_FULLSTRIP:
+		i = 5+2*skilllv;
+		if (sstatus->dex > tstatus->dex)
+			i += (sstatus->dex - tstatus->dex)/5;
+		switch (skillid) {
+		case RG_STRIPWEAPON:
+			type = EQP_WEAPON;
+			break;
+		case RG_STRIPSHIELD:
+			type = EQP_SHIELD;
+			break;
+		case RG_STRIPARMOR:
+			type = EQP_ARMOR;
+			break;
+		case RG_STRIPHELM:
+			type = EQP_HELM;
+			break;
+		case ST_FULLSTRIP:
+			type = EQP_WEAPON|EQP_SHIELD|EQP_ARMOR|EQP_HELM;
+			break;
+		}
+		if (!clif_skill_nodamage(src,bl,skillid,skilllv,
+				skill_strip_equip(bl, type, i, skilllv, skill_get_time(skillid,skilllv)))
+			&& sd)
+			clif_skill_fail(sd,skillid,0,0); //Nothing stripped.
+		break;
+
+	case TF_BACKSLIDING: //This is the correct implementation as per packet logging information. [Skotlex]
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		skill_blown(src,bl,skill_get_blewcount(skillid,skilllv),unit_getdir(bl),0);
+		break;
+
+	case AS_SPLASHER:
+		if(tstatus->mode&MD_BOSS || tstatus-> hp > tstatus->max_hp*3/4) {
+			if (sd) clif_skill_fail(sd,skillid,0,0);
+			map_freeblock_unlock();
+			return 1;
+		}
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start4(bl,type,100,
+				skilllv,skillid,src->id,skill_get_time(skillid,skilllv),1000));
+		if (sd) skill_blockpc_start (sd, skillid, skill_get_time(skillid, skilllv)+3000); // [Backport] cooldown-parity: Venom Splasher reuse delay
+		break;
+
+	case RG_CLEANER:	//AppleGirl
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Archer, Hunter, Bard, Dancer
+static int skill_nodamage_archer(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct mob_data *md = nd->md;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct mob_data *dstmd = nd->dstmd;
+	struct status_data *tstatus = nd->tstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+		
+	case CG_MARIONETTE:
+		{
+			struct status_change *sc= status_get_sc(src);
+			int type2 = SC_MARIONETTE2;
+
+			if(sc && tsc){
+				if (sc->data[type].timer == -1 && tsc->data[type2].timer == -1) {
+					sc_start(src,type,100,bl->id,skill_get_time(skillid,skilllv));
+					sc_start(bl,type2,100,src->id,skill_get_time(skillid,skilllv));
+					clif_marionette(src, bl);
+					clif_skill_nodamage(src,bl,skillid,skilllv,1);
+				}
+				else if (sc->data[type].timer != -1 && tsc->data[type2].timer != -1 &&
+					sc->data[type].val1 == bl->id && tsc->data[type2].val1 == src->id) {
+					status_change_end(src, type, -1);
+					status_change_end(bl, type2, -1);
+				}
+				else {
+					if (sd) clif_skill_fail(sd,skillid,0,0);
+					map_freeblock_unlock();
+					return 1;
+				}
+			}
+		}
+		break;
+
+	case AC_CONCENTRATION:
+		{
+			clif_skill_nodamage(src,bl,skillid,skilllv,
+				sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+			map_foreachinrange( status_change_timer_sub, src,
+				skill_get_splash(skillid, skilllv), BL_CHAR,
+				src,status_get_sc(src),type,tick);
+		}
+		break;
+
+	case AC_MAKINGARROW:
+		if(sd) {
+			clif_arrow_create_list(sd);
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		}
+		break;
+
+	case BD_ADAPTATION:
+		if(tsc && tsc->data[SC_DANCING].timer!=-1){
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			skill_stop_dancing(bl);
+		}
+		break;
+
+	case BA_FROSTJOKE:
+	case DC_SCREAM:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		skill_addtimerskill(src,tick+2000,bl->id,src->x,src->y,skillid,skilllv,0,flag);
+		if (md) {
+			char temp[128];
+			if (strlen(md->name) + strlen(skill_db[skillid].desc) > 120)
+				break; //Message won't fit on buffer. [Skotlex]
+			sprintf(temp,"%s : %s !!",md->name,skill_db[skillid].desc);
+			clif_message(&md->bl,temp);
+		}
+		break;
+
+	case BA_PANGVOICE:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,SC_CONFUSION,50,7,skill_get_time(skillid,skilllv)));
+		break;
+
+	case DC_WINKCHARM:
+		if(dstsd){
+			clif_skill_nodamage(src,bl,skillid,skilllv,
+				sc_start(bl,SC_CONFUSION,30,7,skill_get_time2(skillid,skilllv)));
+		}else if(dstmd)
+		{
+			if(status_get_lv(src)>status_get_lv(bl) && (tstatus->race == RC_DEMON || tstatus->race == RC_DEMIHUMAN || tstatus->race == RC_ANGEL)) {
+				clif_skill_nodamage(src,bl,skillid,skilllv,
+					sc_start(bl,type,70,skilllv,skill_get_time(skillid,skilllv)));
+			} else{
+				clif_skill_nodamage(src,bl,skillid,skilllv,0);
+				if(sd) clif_skill_fail(sd,skillid,0,0);
+			}
 		}
 		break;
 
@@ -5533,6 +5429,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			}
 		}
 		break;
+
 	case HT_SPRINGTRAP:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		{
@@ -5562,131 +5459,11 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			}
 		}
 		break;
+
 	case BD_ENCORE:
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		if(sd)
 			unit_skilluse_id(src,src->id,sd->skillid_dance,sd->skilllv_dance);
-		break;
-
-	case AS_SPLASHER:
-		if(tstatus->mode&MD_BOSS || tstatus-> hp > tstatus->max_hp*3/4) {
-			if (sd) clif_skill_fail(sd,skillid,0,0);
-			map_freeblock_unlock();
-			return 1;
-		}
-		clif_skill_nodamage(src,bl,skillid,skilllv,
-			sc_start4(bl,type,100,
-				skilllv,skillid,src->id,skill_get_time(skillid,skilllv),1000));
-		if (sd) skill_blockpc_start (sd, skillid, skill_get_time(skillid, skilllv)+3000); // [Backport] cooldown-parity: Venom Splasher reuse delay
-		break;
-
-	case PF_MINDBREAKER:
-		{
-			if(tstatus->mode&MD_BOSS || battle_check_undead(tstatus->race,tstatus->def_ele))
-			{
-				map_freeblock_unlock();
-				return 1;
-			}
-	
-			if (tsc && tsc->data[type].timer != -1)
-			{	//HelloKitty2 (?) explained that this silently fails when target is
-				//already inflicted. [Skotlex]
-				map_freeblock_unlock();
-				return 1;
-			}
-
-			//Has a 55% + skilllv*5% success chance.
-			if (!clif_skill_nodamage(src,bl,skillid,skilllv,
-				sc_start(bl,type,55+5*skilllv,skilllv,skill_get_time(skillid,skilllv))))
-			{	
-				if (sd) clif_skill_fail(sd,skillid,0,0);
-				map_freeblock_unlock();
-				return 0;
-			}
-
-			unit_skillcastcancel(bl,0);
-
-			if(tsc && tsc->count){
-				if(tsc->data[SC_FREEZE].timer!=-1)
-					status_change_end(bl,SC_FREEZE,-1);
-				if(tsc->data[SC_STONE].timer!=-1 && tsc->data[SC_STONE].val2==0)
-					status_change_end(bl,SC_STONE,-1);
-				if(tsc->data[SC_SLEEP].timer!=-1)
-					status_change_end(bl,SC_SLEEP,-1);
-			}
-
-			if(dstmd)
-				mob_target(dstmd,src,skill_get_range2(src,skillid,skilllv));
-		}
-		break;
-
-	case PF_SOULCHANGE:
-		{
-			unsigned int sp1 = 0, sp2 = 0;
-			if (dstmd) {
-				if (dstmd->state.soul_change_flag) {
-					if(sd) clif_skill_fail(sd,skillid,0,0);
-					break;
-				}
-				dstmd->state.soul_change_flag = 1;
-				sp2 = sstatus->max_sp * 3 /100;
-				status_heal(src, 0, sp2, 2);
-				clif_skill_nodamage(src,bl,skillid,skilllv,1);
-				break;
-			}
-			sp1 = sstatus->sp;
-			sp2 = tstatus->sp;
-			status_set_sp(src, sp2, 3);
-			status_set_sp(bl, sp1, 3);
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-
-	// Slim Pitcher
-	case CR_SLIMPITCHER:
-		if (potion_hp || potion_sp) {
-			int hp = potion_hp, sp = potion_sp;
-			hp = hp * (100 + (tstatus->vit<<1))/100;
-			sp = sp * (100 + (tstatus->int_<<1))/100;
-
-			if (dstsd) {
-				if (hp)
-					hp = hp * (100 + pc_checkskill(dstsd,SM_RECOVERY)*10)/100;
-				if (sp)
-					sp = sp * (100 + pc_checkskill(dstsd,MG_SRECOVERY)*10)/100;
-			}
-			if (tsc && tsc->count && tsc->data[SC_CRITICALWOUND].timer!=-1)
-			{
-				hp -= hp * tsc->data[SC_CRITICALWOUND].val2 / 100;
-				sp -= sp * tsc->data[SC_CRITICALWOUND].val2 / 100;
-			}
-			if(hp > 0)
-				clif_skill_nodamage(NULL,bl,AL_HEAL,hp,1);
-			if(sp > 0)
-				clif_skill_nodamage(NULL,bl,MG_SRECOVERY,sp,1);
-			status_heal(bl,hp,sp,0);
-		}
-		break;
-	// Full Chemical Protection
-	case CR_FULLPROTECTION:
-		{
-			int i, skilltime;
-			skilltime = skill_get_time(skillid,skilllv);
-			if (!tsc) {
-				clif_skill_nodamage(src,bl,skillid,skilllv,0);
-				break;
-			}
-			for (i=0; i<4; i++) {
-				if(tsc->data[SC_STRIPWEAPON + i].timer != -1)
-					status_change_end(bl, SC_STRIPWEAPON + i, -1 );
-				sc_start(bl,SC_CP_WEAPON + i,100,skilllv,skilltime);
-			}
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-		}
-		break;
-
-	case RG_CLEANER:	//AppleGirl
-		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		break;
 
 	case CG_LONGINGFREEDOM:
@@ -5785,6 +5562,132 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		}
 		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Taekwon, Star Gladiator, Soul Linker
+static int skill_nodamage_taekwon(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+
+	switch(skillid)
+	{
+	case TK_SEVENWIND:
+		switch(skill_get_pl(skillid,skilllv)) {
+			case ELE_EARTH : type = SC_EARTHWEAPON;  break;
+			case ELE_WIND  : type = SC_WINDWEAPON;   break;
+			case ELE_WATER : type = SC_WATERWEAPON;  break;
+			case ELE_FIRE  : type = SC_FIREWEAPON;   break;
+			case ELE_GHOST : type = SC_GHOSTWEAPON;  break;
+			case ELE_DARK  : type = SC_SHADOWWEAPON; break;
+			case ELE_HOLY  : type = SC_ASPERSIO;     break;
+		}
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		break;
+
+	case TK_MISSION:
+		if (sd) {
+			int id;
+			// [tkmission] a target that spawns nowhere (a backported renewal monster) can never be finished: such a
+			// mission is replaced right away instead of locking the player in (S. 2026-11-18)
+			if (sd->mission_mobid && mob_is_spawned(sd->mission_mobid) &&
+				(sd->mission_count || rnd()%100)) { //Cannot change target when already have one
+				clif_mission_info(sd, sd->mission_mobid, sd->mission_count);
+				mob_mission_hint(sd, sd->mission_mobid); // [tkhint]
+				clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			id = mob_get_random_id(0,0x1C, sd->status.base_level); // [tkmission] 0x10: spawns somewhere
+			if (!id) {
+				clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			sd->mission_mobid = id;
+			sd->mission_count = 0;
+			pc_setglobalreg(sd,"TK_MISSION_ID", id);
+			clif_mission_info(sd, id, 0);
+			mob_mission_hint(sd, id); // [tkhint]
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		}
+		break;
+
+	case TK_TURNKICK:
+	case MO_BALKYOUNG: //Passive part of the attack. Splash knock-back+stun. [Skotlex]
+		if (skill_area_temp[1] != bl->id) {
+			skill_blown(src,bl,skill_get_blewcount(skillid,skilllv),-1,0);
+			skill_additional_effect(src,bl,skillid,skilllv,BF_MISC,tick); //Use Misc rather than weapon to signal passive pushback
+		}
+		break;
+
+	case SL_KAITE:
+	case SL_KAAHI:
+	case SL_KAIZEL:
+	case SL_KAUPE:
+		if (sd) {
+			if (!dstsd || !(
+				(sd->sc.data[SC_SPIRIT].timer != -1 && sd->sc.data[SC_SPIRIT].val2 == SL_SOULLINKER) ||
+				(dstsd->class_&MAPID_UPPERMASK) == MAPID_SOUL_LINKER ||
+				dstsd->status.char_id == sd->status.char_id ||
+				dstsd->status.char_id == sd->status.partner_id ||
+				dstsd->status.char_id == sd->status.child
+			)) {
+				status_change_start(src,SC_STUN,10000,skilllv,0,0,0,500,8);
+				clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+		}
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid, skilllv)));
+		break;
+
+	case TK_RUN:
+			if (tsc && tsc->data[type].timer != -1)
+				clif_skill_nodamage(src,bl,skillid,skilllv,
+					status_change_end(bl, type, -1));
+			else {
+				clif_skill_nodamage(src,bl,skillid,skilllv,
+					sc_start4(bl,type,100,skilllv,unit_getdir(bl),0,0,0));
+//				If the client receives a skill-use packet inmediately before
+//				a walkok packet, it will discard the walk packet! [Skotlex]
+//				So aegis has to resend the walk ok.
+				if (sd) clif_walkok(sd);
+			}
+		break;
+
+	case TK_HIGHJUMP:
+		{
+			int x,y, dir = unit_getdir(src);
+
+			//Fails on noteleport maps, except for vs maps [Skotlex]
+			if(map[src->m].flag.noteleport &&
+				!(map_flag_vs(src->m) || map_flag_gvg2(src->m))
+			) {
+				x = src->x;
+				y = src->y;
+			} else {
+				x = src->x + dirx[dir]*skilllv*2;
+				y = src->y + diry[dir]*skilllv*2;
+			}
+
+			clif_skill_nodamage(src,bl,TK_HIGHJUMP,skilllv,1);
+			if(map_getcell(src->m,x,y,CELL_CHKPASS)) {
+				clif_slide(src,x,y);
+				unit_movepos(src, x, y, 1, 0);
+			}
+		}
+		break;
 
 	case SL_ALCHEMIST:
 	case SL_ASSASIN:
@@ -5809,6 +5712,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			sc_start4(bl,SC_SPIRIT,100,skilllv,skillid,0,0,skill_get_time(skillid,skilllv)));
 		sc_start(src,SC_SMA,100,skilllv,skill_get_time(SL_SMA,skilllv));
 		break;
+
 	case SL_HIGH:
 		if (sd && !(dstsd && (dstsd->class_&JOBL_UPPER) && !(dstsd->class_&JOBL_2) && dstsd->status.base_level < 70)) {
 			clif_skill_fail(sd,skillid,0,0);
@@ -5837,6 +5741,149 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 			sc_start(src,SC_SMA,100,skilllv,skill_get_time(SL_SMA,skilllv));
 
 		break;
+
+	case SG_FEEL:
+		//AuronX reported you CAN memorize the same map as all three. [Skotlex]
+		if (sd) {
+			if(!sd->feel_map[skilllv-1].index)
+				clif_parse_ReqFeel(sd->fd,sd, skilllv);
+			else
+				clif_feel_info(sd, skilllv-1, 1);
+		}
+		break;
+
+	case SG_HATE:
+		if (sd) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			if (!pc_set_hate_mob(sd, skilllv-1, bl))
+				clif_skill_fail(sd,skillid,0,0);
+		}
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Gunslinger, Ninja
+static int skill_nodamage_gunninja(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	int i;
+
+	switch(skillid)
+	{
+	case NJ_BUNSINJYUTSU:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		if (tsc && tsc->data[SC_NEN].timer != -1)
+			status_change_end(bl,SC_NEN,-1);
+		break;
+
+	case GS_GLITTERING:
+		if(sd) {
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			if(rnd()%100 < (20+10*skilllv))
+				pc_addspiritball(sd,skill_get_time(skillid,skilllv),10);
+			else if(sd->spiritball > 0)
+				pc_delspiritball(sd,1,0);
+		}
+		break;
+
+	case GS_CRACKER:
+		if (!dstsd)	// according to latest patch, should not work on players [Reddozen]
+		{
+			i =65 -5*distance_bl(src,bl); //Base rate
+			if (i < 30) i = 30;
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			sc_start(bl,SC_STUN, i,skilllv,skill_get_time2(skillid,skilllv));
+		}
+		else if (sd)
+			clif_skill_fail(sd,skillid,0,0);
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Novice, marriage, guild and quest skills
+static int skill_nodamage_common(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct map_session_data *dstsd = nd->dstsd;
+	struct status_data *tstatus = nd->tstatus;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+	case NV_FIRSTAID:
+		clif_skill_nodamage(src,bl,skillid,5,1);
+		status_heal(bl,5,0,0);
+		break;
+
+	case ECLAGE_RECALL: // Return To Eclage (Fairy Wing): to Eclage, 5 min reuse (rAthena SkillReturnToEclage)
+		if(sd)
+		{
+			unsigned short ecl = mapindex_name2id("ecl_in01");
+			if (!ecl || map[bl->m].flag.nowarp) {
+				clif_skill_fail(sd,skillid,0,0);
+				break;
+			}
+			clif_skill_nodamage(src,bl,skillid,skilllv,1);
+			skill_blockpc_start(sd, ECLAGE_RECALL, 300000);
+			pc_setpos(sd, ecl, 47, 31, 3);
+		}
+		break;
+
+	case WE_MALE:
+		{
+			int hp_rate=(skilllv <= 0)? 0:skill_db[skillid].hp_rate[skilllv-1];
+			int gain_hp= tstatus->max_hp*abs(hp_rate)/100; // The earned is the same % of the target HP than it costed the caster. [Skotlex]
+			clif_skill_nodamage(src,bl,skillid,status_heal(bl, gain_hp, 0, 0),1);
+		}
+		break;
+
+	case WE_FEMALE:
+		{
+			int sp_rate=(skilllv <= 0)? 0:skill_db[skillid].sp_rate[skilllv-1];
+			int gain_sp=tstatus->max_sp*abs(sp_rate)/100;// The earned is the same % of the target SP than it costed the caster. [Skotlex]
+			clif_skill_nodamage(src,bl,skillid,status_heal(bl, 0, gain_sp, 0),1);
+		}
+		break;
+
+	// parent-baby skills
+	case WE_BABY:
+		if(sd){
+			struct map_session_data *f_sd = pc_get_father(sd);
+			struct map_session_data *m_sd = pc_get_mother(sd);
+			// if neither was found
+			if(!f_sd && !m_sd){
+				clif_skill_fail(sd,skillid,0,0);
+				map_freeblock_unlock();
+				return 0;
+			}
+			clif_skill_nodamage(src,bl,skillid,skilllv,1); // the client shows the skill (EF_BABY)
+			status_change_start(bl,SC_STUN,10000,skilllv,0,0,0,skill_get_time2(skillid,skilllv),8);
+			if (f_sd) sc_start(&f_sd->bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+			if (m_sd) sc_start(&m_sd->bl,type,100,skilllv,skill_get_time(skillid,skilllv));
+		}
+		break;
+
 		
 	// New guild skills [Celest]
 	case GD_BATTLEORDER:
@@ -5853,6 +5900,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				guild_block_skill(sd,skill_get_time2(skillid,skilllv));
 		}
 		break;
+
 	case GD_REGENERATION:
 		if(flag&1) {
 			if (status_get_guild_id(src) == status_get_guild_id(bl))
@@ -5867,6 +5915,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				guild_block_skill(sd,skill_get_time2(skillid,skilllv));
 		}
 		break;
+
 	case GD_RESTORE:
 		if(flag&1) {
 			if (status_get_guild_id(src) == status_get_guild_id(bl))
@@ -5881,6 +5930,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				guild_block_skill(sd,skill_get_time2(skillid,skilllv));
 		}
 		break;
+
 	case GD_EMERGENCYCALL:
 		{
 			int dx[9]={-1, 1, 0, 0,-1, 1,-1, 1, 0};
@@ -5906,60 +5956,33 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				guild_block_skill(sd,skill_get_time2(skillid,skilllv));
 		}
 		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
 
-	case SG_FEEL:
-		//AuronX reported you CAN memorize the same map as all three. [Skotlex]
-		if (sd) {
-			if(!sd->feel_map[skilllv-1].index)
-				clif_parse_ReqFeel(sd->fd,sd, skilllv);
-			else
-				clif_feel_info(sd, skilllv-1, 1);
-		}
-		break;
+// Homunculus
+static int skill_nodamage_homun(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct map_session_data *sd = nd->sd;
+	struct homun_data *hd = nd->hd;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	int i;
 
-	case SG_HATE:
-		if (sd) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			if (!pc_set_hate_mob(sd, skilllv-1, bl))
-				clif_skill_fail(sd,skillid,0,0);
-		}
-		break;
-
-	case GS_GLITTERING:
-		if(sd) {
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			if(rnd()%100 < (20+10*skilllv))
-				pc_addspiritball(sd,skill_get_time(skillid,skilllv),10);
-			else if(sd->spiritball > 0)
-				pc_delspiritball(sd,1,0);
-		}
-		break;
-
-	case GS_CRACKER:
-		if (!dstsd)	// according to latest patch, should not work on players [Reddozen]
-		{
-			i =65 -5*distance_bl(src,bl); //Base rate
-			if (i < 30) i = 30;
-			clif_skill_nodamage(src,bl,skillid,skilllv,1);
-			sc_start(bl,SC_STUN, i,skilllv,skill_get_time2(skillid,skilllv));
-		}
-		else if (sd)
-			clif_skill_fail(sd,skillid,0,0);
-		break;
-
-	case AM_CALLHOMUN:	//[orn]
-		if (sd && !merc_call_homunculus(sd))
-			clif_skill_fail(sd,skillid,0,0);
-		break;
-
-	case AM_REST:
-		if (sd)
-		{
-			if (merc_hom_vaporize(sd,1))
-				clif_skill_nodamage(src, bl, skillid, skilllv, 1);
-			else
-				clif_skill_fail(sd,skillid,0,0);
-		}
+	switch(skillid)
+	{
+	case HLIF_AVOID:
+		if (hd)
+			skill_blockmerc_start(hd, skillid, skill_get_time2(skillid,skilllv));
+	case HAMI_DEFENCE:
+		i = skill_get_time(skillid,skilllv);
+		clif_skill_nodamage(bl,bl,skillid,skilllv,sc_start(bl,type,100,skilllv,i)); // Master
+		clif_skill_nodamage(src,src,skillid,skilllv,sc_start(src,type,100,skilllv,i)); // Homunc
 		break;
 
 	case HAMI_CASTLE:	//[orn]
@@ -5991,6 +6014,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		else if (sd)
 			clif_skill_fail(sd, skillid, 0, 0);
 		break;
+
 	case HVAN_CHAOTIC:	//[orn]
 		{
 			static const int per[10][2]={{20,50},{50,60},{25,75},{60,64},{34,67},
@@ -6015,6 +6039,7 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				skill_blockmerc_start(hd, skillid, skill_get_time2(skillid,skilllv)) ;
 		}
 		break;
+
 	//Homun single-target support skills [orn]
 	case HAMI_BLOODLUST:
 	case HFLI_FLEET:
@@ -6025,6 +6050,268 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		if (hd)
 			skill_blockmerc_start(hd, skillid, skill_get_time2(skillid,skilllv));
 		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Mercenary
+static int skill_nodamage_mercenary(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct mercenary_data *mer = nd->mer;
+	struct map_session_data *dstsd = nd->dstsd;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+
+	switch(skillid)
+	{
+	case ML_DEVOTION:	// [Backport] a hired merc devotes ONLY its own master (SC_DEVOTION redirects
+				// the master's damage to the merc; cleared via mer->devotion_flag in merc_delete)
+		if( mer && dstsd && mer->master == dstsd )
+		{
+			clif_skill_nodamage(src, bl, skillid, skilllv,
+				sc_start4(bl, type, 100, src->id, 0, skill_get_range2(src,skillid,skilllv), skill_get_time2(skillid,skilllv), 1000));
+			mer->devotion_flag = 1;
+		}
+		break;
+
+	case MER_MAGNIFICAT:	// [Backport] merc self-buff, shared to the master's party (or the master)
+		if( mer != NULL )
+		{
+			clif_skill_nodamage(bl, bl, skillid, skilllv, sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+			if( mer->master && mer->master->status.party_id != 0 && !(flag&1) )
+				party_foreachsamemap(skill_area_sub, mer->master, skill_get_splash(skillid, skilllv), src, skillid, skilllv, tick, flag|BCT_PARTY|1, skill_castend_nodamage_id);
+			else if( mer->master && !(flag&1) )
+				clif_skill_nodamage(src, &mer->master->bl, skillid, skilllv, sc_start(bl,type,100,skilllv,skill_get_time(skillid,skilllv)));
+		}
+		break;
+
+	// [Backport] hired mercenary cures (standalone; each clears specific status effects on the target)
+	case MER_REGAIN:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_SLEEP, -1);
+		status_change_end(bl, SC_STUN, -1);
+		break;
+
+	case MER_TENDER:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_FREEZE, -1);
+		status_change_end(bl, SC_STONE, -1);
+		break;
+
+	case MER_BENEDICTION:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_CURSE, -1);
+		status_change_end(bl, SC_BLIND, -1);
+		break;
+
+	case MER_RECUPERATE:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_POISON, -1);
+		status_change_end(bl, SC_SILENCE, -1);
+		break;
+
+	case MER_MENTALCURE:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_CONFUSION, -1);
+		break;
+
+	case MER_COMPRESS:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_change_end(bl, SC_BLEEDING, -1);
+		break;
+
+	case MER_SCAPEGOAT:	// [Backport] sacrifice the merc to fully heal its master
+		if( mer && mer->master )
+		{
+			status_heal(&mer->master->bl, mer->battle_status.hp, 0, 2);
+			status_damage(src, src, mer->battle_status.max_hp, 0, 0, 1);
+		}
+		break;
+	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+// Monster skills
+static int skill_nodamage_npc(struct nodamage_cast *nd)
+{
+	struct block_list *src = nd->src;
+	struct block_list *bl = nd->bl;
+	struct mob_data *md = nd->md;
+	struct status_data *sstatus = nd->sstatus;
+	struct status_change *tsc = nd->tsc;
+	int skillid = nd->skillid;
+	int skilllv = nd->skilllv;
+	int type = nd->type;
+	t_tick tick = nd->tick;
+	int flag = nd->flag;
+	int i;
+
+	switch(skillid)
+	{
+	case NPC_EXPULSION:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		unit_warp(bl,-1,-1,-1,3);
+		break;
+
+	case NPC_PROVOCATION:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		if (md) mob_unlocktarget(md, tick);
+		break;
+
+	case NPC_KEEPING:
+	case NPC_BARRIER:
+		{
+			int skill_time = skill_get_time(skillid,skilllv);
+			struct unit_data *ud = unit_bl2ud(bl);
+			if (clif_skill_nodamage(src,bl,skillid,skilllv,
+					sc_start(bl,type,100,skilllv,skill_time))
+			&& ud) {	//Disable attacking/acting/moving for skill's duration.
+				ud->attackabletime = 
+				ud->canact_tick =
+				ud->canmove_tick = tick + skill_time;
+			}
+		}
+		break;
+
+	case NPC_REBIRTH:
+		//New rebirth System uses Kaizel [Skotlex]
+		sc_start(bl,type,100,skilllv,skill_get_time(SL_KAIZEL,skilllv));
+		break;
+
+	case NPC_DARKBLESSING:
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start2(bl,type,(50+skilllv*5),skilllv,skilllv,skill_get_time2(skillid,skilllv)));
+		break;
+
+	case NPC_LICK:
+		status_zap(bl, 0, 100);
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,(skilllv*5),skilllv,skill_get_time2(skillid,skilllv)));
+		break;
+
+	case NPC_SUICIDE:
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		status_kill(src); //When suiciding, neither exp nor drops is given.
+		break;
+
+	case NPC_SUMMONSLAVE:
+	case NPC_SUMMONMONSTER:
+		if(md && md->skillidx >= 0)
+			mob_summonslave(md,md->db->skill[md->skillidx].val,skilllv,skillid);
+		break;
+
+	case NPC_CALLSLAVE:
+		mob_warpslave(src,MOB_SLAVEDISTANCE);
+		break;
+
+	case NPC_RANDOMMOVE:
+		if (md) {
+			md->next_walktime = tick - 1;
+			mob_randomwalk(md,tick);
+		}
+		break;
+
+	
+	case NPC_SPEEDUP:
+		{
+			// or does it increase casting rate? just a guess xD
+			int i = SC_ASPDPOTION0 + skilllv - 1;
+			if (i > SC_ASPDPOTION3)
+				i = SC_ASPDPOTION3;
+			clif_skill_nodamage(src,bl,skillid,skilllv,
+				sc_start(bl,i,100,skilllv,skilllv * 60000));
+		}
+		break;
+
+	case NPC_REVENGE:
+		// not really needed... but adding here anyway ^^
+		if (md && md->master_id > 0) {
+			struct block_list *mbl, *tbl;
+			if ((mbl = map_id2bl(md->master_id)) == NULL ||
+				(tbl = battle_gettargeted(mbl)) == NULL)
+				break;
+			md->state.provoke_flag = tbl->id;
+			mob_target(md, tbl, sstatus->rhw.range);
+		}
+		break;
+
+	case NPC_RUN:
+		{
+			const int mask[8][2] = {{0,-1},{1,-1},{1,0},{1,1},{0,1},{-1,1},{-1,0},{-1,-1}};
+			int dir = (bl == src)?unit_getdir(src):map_calc_dir(src,bl->x,bl->y); //If cast on self, run forward, else run away.
+			unit_stop_attack(src);
+			//Run skillv tiles overriding the can-move check.
+			if (unit_walktoxy(src, src->x + skilllv * mask[dir][0], src->y + skilllv * mask[dir][1], 2) && md)
+				md->state.skillstate = MSS_WALK; //Otherwise it isn't updated in the ai.
+		}
+		break;
+
+	case NPC_TRANSFORMATION:
+	case NPC_METAMORPHOSIS:
+		if(md && md->skillidx >= 0) {
+			int class_ = mob_random_class (md->db->skill[md->skillidx].val,0);
+			if (skilllv > 1) //Multiply the rest of mobs. [Skotlex]
+				mob_summonslave(md,md->db->skill[md->skillidx].val,skilllv-1,skillid);
+			if (class_) mob_class_change(md, class_);
+		}
+		break;
+
+	case NPC_EMOTION_ON:
+	case NPC_EMOTION:
+		//va[0] is the emotion to use.
+		//NPC_EMOTION & NPC_EMOTION_ON can change a mob's mode 'permanently' [Skotlex]
+		//val[1] 'sets' the mode
+		//val[2] adds to the current mode
+		//val[3] removes from the current mode
+		//val[4] if set, asks to delete the previous mode change.
+		if(md && md->skillidx >= 0 && tsc)
+		{
+			clif_emotion(bl, md->db->skill[md->skillidx].val[0]);
+			if(md->db->skill[md->skillidx].val[4] && tsc->data[type].timer != -1)
+				status_change_end(bl, type, -1);
+
+			if(md->db->skill[md->skillidx].val[1] || md->db->skill[md->skillidx].val[2])
+				sc_start4(src, type, 100, skilllv,
+					md->db->skill[md->skillidx].val[1],
+					md->db->skill[md->skillidx].val[2],
+					md->db->skill[md->skillidx].val[3],
+					skill_get_time(skillid, skilllv));
+		}
+		break;
+
+	case NPC_POWERUP:
+		sc_start(bl,SC_INCATKRATE,100,40*skilllv,skill_get_time(skillid, skilllv));
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,40*skilllv,skill_get_time(skillid, skilllv)));
+		break;
+
+		
+	case NPC_AGIUP:
+		sc_start(bl,SC_SPEEDUP1,100,skilllv,skill_get_time(skillid, skilllv));
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start(bl,type,100,100,skill_get_time(skillid, skilllv)));
+		break;
+
+	case NPC_INVISIBLE:
+		//Have val4 passed as 6 is for "infinite cloak" (do not end on attack/skill use).
+		clif_skill_nodamage(src,bl,skillid,skilllv,
+			sc_start4(bl,type,100,skilllv,0,0,6,skill_get_time(skillid,skilllv)));
+		break;
+
+	case NPC_SIEGEMODE:
+		// not sure what it does
+		clif_skill_nodamage(src,bl,skillid,skilllv,1);
+		break;
+
 	case NPC_DRAGONFEAR:
 		if (flag&1) {
 			const int sc[] = { SC_STUN, SC_CURSE, SC_SILENCE, SC_BLEEDING };
@@ -6052,17 +6339,21 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 				skill_castend_nodamage_id);
 		}
 		break;
+
 	// [npcmorroc] rAthena NPC skills of Satan Morroc (src/map/skills/npc/*.cpp)
 	case NPC_VAMPIRE_GIFT:	// a self skill: the mob cast lands here, the hit itself is in skill_castend_damage_id (rA)
 		skill_castend_damage_id(src, src, skillid, skilllv, tick, flag);
 		break;
+
 	case NPC_TALK:	// the line itself is client side (rA mob chat); the cast only shows
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		break;
+
 	case NPC_HELLPOWER:
 		clif_skill_nodamage(src,bl,skillid,skilllv,
 			sc_start(bl,SC_HELLPOWER,skilllv*20,skilllv,skill_get_time2(skillid,skilllv)));
 		break;
+
 	case NPC_WIDESOULDRAIN:	// every enemy around loses 20/40/60/80/100% SP
 		if (flag&1)
 			status_percent_damage(src,bl,0,((skilllv-1)%5+1)*20);
@@ -6075,11 +6366,144 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, in
 		}
 		break;
 	default:
+		return NODAMAGE_NOT_MINE;
+	}
+	return NODAMAGE_DONE;
+}
+
+static int (*const skill_nodamage_part[])(struct nodamage_cast *nd) = {
+	skill_nodamage_buff,
+	skill_nodamage_area,
+	skill_nodamage_priest,
+	skill_nodamage_mage,
+	skill_nodamage_fighter,
+	skill_nodamage_merchant,
+	skill_nodamage_thief,
+	skill_nodamage_archer,
+	skill_nodamage_taekwon,
+	skill_nodamage_gunninja,
+	skill_nodamage_common,
+	skill_nodamage_homun,
+	skill_nodamage_mercenary,
+	skill_nodamage_npc,
+};
+
+/*==========================================
+ *
+ *------------------------------------------*/
+int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, int skillid, int skilllv, t_tick tick, int flag)
+{
+	struct map_session_data *sd = NULL;
+	struct homun_data *hd = NULL;
+	struct map_session_data *dstsd = NULL;
+	struct status_data *sstatus, *tstatus;
+	struct status_change *tsc;
+	struct mob_data *md = NULL;
+	struct mob_data *dstmd = NULL;
+	struct mercenary_data *mer = NULL;	// [Backport] hired merc as caster (MAGNIFICAT/DEVOTION/SCAPEGOAT/ESTIMATION)
+	struct nodamage_cast nd;
+	int i,result=NODAMAGE_NOT_MINE,type=-1;
+
+	if(skillid > 0 && skilllv <= 0) return 0;	// celest
+
+	nullpo_retr(1, src);
+	nullpo_retr(1, bl);
+
+	if (src->m != bl->m)
+		return 1;
+
+	if (src->type == BL_PC) {
+		sd = (struct map_session_data *)src;
+	} else if (src->type == BL_HOM) {	//[orn]
+		hd = (struct homun_data *)src;
+	} else if (src->type == BL_MOB) {
+		md = (struct mob_data *)src;
+	} else if (src->type == BL_MER) {	// [Backport] hired mercenary soldier
+		mer = (struct mercenary_data *)src;
+	}
+
+	if (bl->type == BL_PC){
+		dstsd = (struct map_session_data *)bl;
+	} else if (bl->type == BL_MOB){
+		dstmd = (struct mob_data *)bl;
+	}
+
+	if(bl->prev == NULL)
+		return 1;
+	if(status_isdead(src))
+		return 1;
+	if(src!=bl && status_isdead(bl) && skillid != ALL_RESURRECTION && skillid != PR_REDEMPTIO)
+		return 1;
+
+	tstatus = status_get_status_data(bl);
+	sstatus = status_get_status_data(src);
+
+	//Check for undead skills that convert a no-damage skill into a damage one. [Skotlex]
+	switch (skillid) {
+		case HLIF_HEAL:	//[orn]
+			if (bl->type != BL_HOM) {
+				if (sd) clif_skill_fail(sd,skillid,0,0) ;
+	        break ;
+			}
+		case AL_HEAL:
+		case ALL_RESURRECTION:
+		case PR_ASPERSIO:
+			//Apparently only player casted skills can be offensive like this.
+			if (sd && battle_check_undead(tstatus->race,tstatus->def_ele)) {
+				if (battle_check_target(src, bl, BCT_ENEMY) < 1) {
+				  	//Offensive heal does not works on non-enemies. [Skotlex]
+					clif_skill_fail(sd,skillid,0,0);
+					return 0;
+				}
+				return skill_castend_damage_id (src, bl, skillid, skilllv, tick, flag);
+			}
+			break;
+		case NPC_SMOKING: //Since it is a self skill, this one ends here rather than in damage_id. [Skotlex]
+			return skill_castend_damage_id (src, bl, skillid, skilllv, tick, flag);
+		default:
+			//Skill is actually ground placed.
+			if (src == bl && skill_get_unit_id(skillid,0))
+				return skill_castend_pos2(src,bl->x,bl->y,skillid,skilllv,tick,0);
+	}
+
+	if (skillid > 0)
+		type = SkillStatusChangeTable(skillid);
+
+	tsc = status_get_sc(bl);
+
+	memset(&nd, 0, sizeof(nd));
+	nd.src = src;
+	nd.bl = bl;
+	nd.sd = sd;
+	nd.hd = hd;
+	nd.md = md;
+	nd.mer = mer;
+	nd.dstsd = dstsd;
+	nd.dstmd = dstmd;
+	nd.sstatus = sstatus;
+	nd.tstatus = tstatus;
+	nd.tsc = tsc;
+	nd.skillid = skillid;
+	nd.skilllv = skilllv;
+	nd.type = type;
+	nd.tick = tick;
+	nd.flag = flag;
+
+	map_freeblock_lock();
+	for (i = 0; i < ARRAYLENGTH(skill_nodamage_part) && result == NODAMAGE_NOT_MINE; i++)
+		result = skill_nodamage_part[i](&nd);
+	if (result == NODAMAGE_NOT_MINE) {
 		ShowWarning("skill_castend_nodamage_id: Unknown skill used:%d\n",skillid);
 		clif_skill_nodamage(src,bl,skillid,skilllv,1);
 		map_freeblock_unlock();
 		return 1;
 	}
+	if (result != NODAMAGE_DONE)
+		return result;
+
+	// a part may have changed these: Resurrection by splash is level 3, Estimation by a mercenary is the master's
+	sd = nd.sd;
+	skilllv = nd.skilllv;
 
 	if (dstmd) { //Mob skill event for no damage skills (damage ones are handled in battle_calc_damage) [Skotlex]
 		mob_log_damage(dstmd, src, 0); //Log interaction (counts as 'attacker' for the exp bonus)
