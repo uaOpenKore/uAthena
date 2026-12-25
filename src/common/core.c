@@ -280,7 +280,7 @@ static int memtrim_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	return 0;
 }
 
-static int64 lm_cpu0;
+int64 lm_cpu0; // CPU time of the main thread at the start of the round (also read by clif_parse)
 static long lm_nivcsw0, lm_majflt0;
 
 static void loopmetric_rusage(long* nivcsw, long* majflt)

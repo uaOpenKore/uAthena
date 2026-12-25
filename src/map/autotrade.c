@@ -63,6 +63,7 @@ static struct dbt* at_db = NULL;     // char_id -> struct at_shop
 static bool at_on = false;      // the storage is there (SQL: the tables exist)
 static bool at_itemcols = false; // [SQL] autotrade_item has refine/attribute/card0-3 (upgrade_2026-11-21_autotrade_cards.sql)
 static bool at_final = false;   // shutting down: leaving autotraders keep their shop
+static bool at_waiting = true;  // some kept shop is not back yet: only then does the restore timer walk at_db (16381 buckets)
 static int at_inflight = 0;     // restore requests waiting for their 0x2b26
 #define AT_RESTORE_MS 10        // the restore pipeline is topped up every 10 ms...
 #define AT_WINDOW 20            // ...to this many requests at once (the char-server loads one character per request)
@@ -340,6 +341,7 @@ void autotrade_open(struct map_session_data* sd)
 	at_from_sd(s, sd);
 	at_store(s);
 	s->pending = true; // brought back by the restore timer once the logout save is through
+	at_waiting = true;
 	s->asked = 0;
 	s->loading = false;
 	s->retry_at = 0;
@@ -376,13 +378,16 @@ void autotrade_quit(struct map_session_data* sd)
 //------------------------------------------------------------------------------------------------------------
 // restore
 //------------------------------------------------------------------------------------------------------------
-struct at_restore_round { t_tick tick; int asked, inflight, pending, timed_out; int ids[AT_WINDOW]; int n; };
+struct at_restore_round { t_tick tick; int waiting, asked, inflight, pending, timed_out; int ids[AT_WINDOW]; int n; };
 
 static int at_restore_sub(DBKey key, void* data, va_list ap)
 {
 	struct at_shop* s = (struct at_shop*)data;
 	struct at_restore_round* r = va_arg(ap, struct at_restore_round*);
-	if (!s->pending || s->loading)
+	if (!s->pending)
+		return 0;
+	r->waiting++;
+	if (s->loading)
 		return 0;
 	if (s->asked) {
 		if (DIFF_TICK(r->tick, s->asked) < AT_REPLY_MS) {
@@ -408,12 +413,13 @@ static int at_restore_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	struct at_shop* s;
 	int i;
 	static bool announced = false;
-	if (!chrif_isconnected())
+	if (!at_waiting || !chrif_isconnected())
 		return 0; // runs for good: a new @autotrade shop comes back through it too
 	memset(&r, 0, sizeof(r));
 	r.tick = tick;
 	at_db->foreach(at_db, at_restore_sub, &r);
 	at_inflight = r.inflight;
+	at_waiting = r.waiting > 0;
 	for (i = 0; i < r.n && at_inflight < AT_WINDOW; i++) {
 		if ((s = at_get(r.ids[i])) == NULL)
 			continue;

@@ -84,6 +84,7 @@ void timer_metric_reset_slow(void);
 /// [stallmetric] CPU time this thread has used, in microseconds (0 where the OS cannot tell). Wall time minus
 /// this = the time the thread was not running: preempted, a VM pause, waiting for a page from disk.
 int64 thread_cpu_us(void);
+extern int64 lm_cpu0; // core.c: thread_cpu_us() at the start of the main loop round
 
 void timer_init(void);
 void timer_final(void);
