@@ -7,6 +7,7 @@
 #include "../common/nullpo.h"
 #include "../common/malloc.h"
 #include "../common/showmsg.h"
+#include "../common/strlib.h"
 #include "../common/ers.h"
 #include "../common/db.h"
 #include "map.h"
@@ -1337,8 +1338,10 @@ int npc_scriptcont(struct map_session_data* sd, int id)
 	nullpo_retr(1, sd);
 
 	if( id != sd->npc_id ){
-		TBL_NPC* nd_sd=(TBL_NPC*)map_id2bl(sd->npc_id);
-		TBL_NPC* nd=(TBL_NPC*)map_id2bl(id);
+		// the id comes from the client: it may be a mob, a dropped item, a player - none of them has an NPC name
+		struct block_list *bl_sd = map_id2bl(sd->npc_id), *bl = map_id2bl(id);
+		TBL_NPC* nd_sd = bl_sd && bl_sd->type == BL_NPC ? (TBL_NPC*)bl_sd : NULL;
+		TBL_NPC* nd = bl && bl->type == BL_NPC ? (TBL_NPC*)bl : NULL;
 		ShowDebug("npc_scriptcont: %s (sd->npc_id=%d) is not %s (id=%d).\n",
 			nd_sd?(char*)nd_sd->name:"'Unknown NPC'", (int)sd->npc_id,
 			nd?(char*)nd->name:"'Unknown NPC'", (int)id);
@@ -2522,7 +2525,7 @@ static int npc_parse_function(char* w1, char* w2, char* w3, char* w4, char* firs
 	}
 
 	p = (char *) aMallocA (50*sizeof(char));
-	strncpy(p, w3, 50);
+	safestrncpy(p, w3, 50);
 
 	user_db = script_get_userfunc_db();
 	if(strdb_get(user_db, p) != NULL) {
