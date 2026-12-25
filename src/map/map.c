@@ -3035,7 +3035,7 @@ int map_readallmaps (void)
 			printf("\r");
 			ShowStatus("Progress: [");
 			for (k=0; k < j; k++) progress[k] = '#';
-			printf(progress);
+			printf("%s", progress);
 			last_time = (int)time(0);
 			switch(last_time % 4) {
 				case 0: c='\\'; break;

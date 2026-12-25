@@ -835,7 +835,7 @@ int mapif_parse_WisRequest(int fd)
 	} else {
 		// to be sure of the correct name, rewrite it
 		memset(name, 0, NAME_LENGTH);
-		strncpy(name, sql_row[0], NAME_LENGTH);
+		strncpy(name, sql_row[0], NAME_LENGTH - 1);
 		// if source is destination, don't ask other servers.
 		if (strcmp((char*)RFIFOP(fd,4),name) == 0) {
 			unsigned char buf[27];

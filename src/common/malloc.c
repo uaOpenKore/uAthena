@@ -632,7 +632,7 @@ static void memmgr_log (char *buf)
 		if (!log_fp) log_fp = stdout;
 		fprintf(log_fp, "Memory manager: Memory leaks found (Revision %s).\n", get_svn_revision());
 	}
-	fprintf(log_fp, buf);
+	fputs(buf, log_fp);
 	return;
 }
 #endif

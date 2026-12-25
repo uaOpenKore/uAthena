@@ -3257,13 +3257,13 @@ int mob_clone_spawn(struct map_session_data *sd, int m, int x, int y, const char
 			break;
 	}
 
-	if(class_>MOB_CLONE_END)
+	if(class_>=MOB_CLONE_END) // no free slot
 		return 0;
 
 	mob_db_data[class_]=(struct mob_db*)aCalloc(1, sizeof(struct mob_db));
-	sprintf(mob_db_data[class_]->sprite,sd->status.name);
-	sprintf(mob_db_data[class_]->name,sd->status.name);
-	sprintf(mob_db_data[class_]->jname,sd->status.name);
+	safestrncpy(mob_db_data[class_]->sprite, sd->status.name, sizeof(mob_db_data[class_]->sprite)); // a name may hold a %
+	safestrncpy(mob_db_data[class_]->name, sd->status.name, sizeof(mob_db_data[class_]->name));
+	safestrncpy(mob_db_data[class_]->jname, sd->status.name, sizeof(mob_db_data[class_]->jname));
 	mob_db_data[class_]->lv=status_get_lv(&sd->bl);
 	memcpy(&mob_db_data[class_]->status, &sd->base_status, sizeof(struct status_data));
 	mob_db_data[class_]->status.lhw = NULL; //Prevent dangling pointer if player quits.

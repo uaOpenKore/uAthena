@@ -3505,7 +3505,7 @@ int battle_check_target( struct block_list *src, struct block_list *target,int f
 				sd->status.base_level < battle_config.pk_min_level ||
 				sd2->status.base_level < battle_config.pk_min_level ||
 				(battle_config.pk_level_range &&
-					abs(sd->status.base_level - sd2->status.base_level)
+					abs((int)sd->status.base_level - (int)sd2->status.base_level)
 					> battle_config.pk_level_range)
 			)
 				state&=~BCT_ENEMY;
