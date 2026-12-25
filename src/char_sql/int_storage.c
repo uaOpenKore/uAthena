@@ -12,6 +12,7 @@
 #include "itemdb.h"
 #include "../common/malloc.h"
 #include "../common/showmsg.h"
+#include "char_save.h"	// [csave]
 
 #define STORAGE_MEMINC	16
 
@@ -27,29 +28,37 @@ extern int guild_storage_lock;
 static struct dbt *guild_storage_lock_db = NULL;
 
 #endif //TXT_SQL_CONVERT
+// The items of a storage as rows for memitemdata_core. Game thread only (item db). Returns how many.
+static int storage_rows(const struct item* list, int max, struct itemtmp* mapitem)
+{
+	int i, j, count = 0;
+	for (i = 0; i < max; i++) {
+		if (list[i].nameid <= 0)
+			continue;
+		mapitem[count].flag = 0;
+		mapitem[count].id = list[i].id;
+		mapitem[count].nameid = list[i].nameid;
+		mapitem[count].amount = list[i].amount;
+		mapitem[count].equip = list[i].equip;
+		mapitem[count].identify = list[i].identify;
+		mapitem[count].refine = list[i].refine;
+		mapitem[count].attribute = list[i].attribute;
+		mapitem[count].expire_time = list[i].expire_time; // [Backport] rental
+		for (j = 0; j < MAX_SLOTS; j++)
+			mapitem[count].card[j] = list[i].card[j];
+#ifndef TXT_SQL_CONVERT
+		mapitem[count].isequip = itemdb_isequip(list[i].nameid) ? 1 : 0;
+#endif
+		count++;
+	}
+	return count;
+}
+
 // storage data -> DB conversion. One transaction; returns -1 when it failed and was rolled back.
 int storage_tosql(int account_id,struct storage *p){
-	int i,j,tx;
-//	int eqcount=1;
-//	int noteqcount=1;
-	int count=0;
+	int tx, count;
 	struct itemtmp mapitem[MAX_STORAGE];
-	for(i=0;i<MAX_STORAGE;i++){
-		if(p->storage_[i].nameid>0){
-			mapitem[count].flag=0;
-			mapitem[count].id = p->storage_[i].id;
-			mapitem[count].nameid=p->storage_[i].nameid;
-			mapitem[count].amount = p->storage_[i].amount;
-			mapitem[count].equip = p->storage_[i].equip;
-			mapitem[count].identify = p->storage_[i].identify;
-			mapitem[count].refine = p->storage_[i].refine;
-			mapitem[count].attribute = p->storage_[i].attribute;
-			mapitem[count].expire_time = p->storage_[i].expire_time; // [Backport] rental
-			for(j=0; j<MAX_SLOTS; j++)
-				mapitem[count].card[j] = p->storage_[i].card[j];
-			count++;
-		}
-	}
+	count = storage_rows(p->storage_, MAX_STORAGE, mapitem);
 
 	tx = sql_tx_begin();
 	if (!sql_tx_end(tx && !memitemdata_to_sql(mapitem, count, account_id,TABLE_STORAGE))) {
@@ -57,7 +66,6 @@ int storage_tosql(int account_id,struct storage *p){
 		return -1;
 	}
 
-	//printf ("storage dump to DB - id: %d (total: %d)\n", account_id, j);
 	return 0;
 }
 #ifndef TXT_SQL_CONVERT
@@ -123,27 +131,9 @@ int storage_fromsql(int account_id, struct storage *p){
 #endif //TXT_SQL_CONVERT
 // Save guild_storage data to sql. One transaction; returns -1 when it failed and was rolled back.
 int guild_storage_tosql(int guild_id, struct guild_storage *p){
-	int i,j,tx;
-//	int eqcount=1;
-//	int noteqcount=1;
-	int count=0;
+	int tx, count;
 	struct itemtmp mapitem[MAX_GUILD_STORAGE];
-	for(i=0;i<MAX_GUILD_STORAGE;i++){
-		if(p->storage_[i].nameid>0){
-			mapitem[count].flag=0;
-			mapitem[count].id = p->storage_[i].id;
-			mapitem[count].nameid=p->storage_[i].nameid;
-			mapitem[count].amount = p->storage_[i].amount;
-			mapitem[count].equip = p->storage_[i].equip;
-			mapitem[count].identify = p->storage_[i].identify;
-			mapitem[count].refine = p->storage_[i].refine;
-			mapitem[count].attribute = p->storage_[i].attribute;
-			mapitem[count].expire_time = p->storage_[i].expire_time; // [Backport] rental
-			for (j=0; j<MAX_SLOTS; j++)
-				mapitem[count].card[j] = p->storage_[i].card[j];
-			count++;
-		}
-	}
+	count = storage_rows(p->storage_, MAX_GUILD_STORAGE, mapitem);
 
 	tx = sql_tx_begin();
 	if (!sql_tx_end(tx && !memitemdata_to_sql(mapitem, count, guild_id,TABLE_GUILD_STORAGE))) {
@@ -151,7 +141,7 @@ int guild_storage_tosql(int guild_id, struct guild_storage *p){
 		return -1;
 	}
 
-	ShowInfo ("guild storage save to DB - id: %d (total: %d)\n", guild_id,i);
+	ShowInfo ("guild storage save to DB - id: %d (total: %d)\n", guild_id,count);
 	return 0;
 }
 #ifndef TXT_SQL_CONVERT
@@ -238,11 +228,70 @@ static void storage_pending_drop(struct dbt* db, int key)
 		aFree(copy);
 }
 
+// [csave] The saves the map-servers send run on the save lane: a full guild storage (2338 rows compared with 2338
+// items) held the whole char-server for 150-180 ms (S. 2026-12-25). A queued save is always newer than a pending
+// (failed) one, which is dropped when the job is submitted, so there is never a pending one next to a queued one.
+struct csave_storage {
+	struct csave_job job;
+	struct dbt* db;		// where the data is kept when the save fails
+	int table;
+	void* data;		// struct storage / struct guild_storage
+	size_t size;
+	int count;
+	struct itemtmp rows[1];	// count of them
+};
+
+static int csave_storage_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_storage* j = (struct csave_storage*)job;
+	int tx = csql_tx_begin(c);
+	return csql_tx_end(c, tx, tx && !memitemdata_core(c, j->rows, j->count, j->job.key, j->table)) ? 0 : 1;
+}
+
+static void csave_storage_done(struct csave_job* job, int latest)
+{
+	struct csave_storage* j = (struct csave_storage*)job;
+	const char* what = j->table == TABLE_STORAGE ? "account" : "guild";
+	if (!job->ok) {
+		ShowError("inter_storage: saving the storage of %s %d failed and was rolled back: %s\n", what, job->key, job->err);
+		if (latest) // written again by the timer (an older one has a newer save behind it)
+			storage_pending_keep(j->db, job->key, j->data, j->size);
+	} else if (j->table == TABLE_GUILD_STORAGE)
+		ShowInfo("guild storage save to DB - id: %d (total: %d)\n", job->key, j->count);
+	aFree(j->data);
+	aFree(j);
+}
+
+static void storage_save_async(int table, int key, const void* data)
+{
+	int guild = (table == TABLE_GUILD_STORAGE);
+	int max = guild ? MAX_GUILD_STORAGE : MAX_STORAGE;
+	struct csave_storage* j = (struct csave_storage*)aCalloc(1, sizeof(struct csave_storage) + sizeof(struct itemtmp) * max);
+	j->table = table;
+	j->db = guild ? guild_storage_pending_db : storage_pending_db;
+	j->size = guild ? sizeof(struct guild_storage) : sizeof(struct storage);
+	j->data = aMalloc(j->size);
+	memcpy(j->data, data, j->size);
+	j->count = storage_rows(guild ? ((const struct guild_storage*)data)->storage_ : ((const struct storage*)data)->storage_, max, j->rows);
+	j->job.account_id = guild ? 0 : key; // a login of the account waits for it
+	j->job.key_kind = guild ? CSAVE_KEY_GSTORAGE : CSAVE_KEY_STORAGE;
+	j->job.key = key;
+	j->job.work = csave_storage_work;
+	j->job.done = csave_storage_done;
+	storage_pending_drop(j->db, key); // this newer save supersedes a failed older one
+	csave_submit(&j->job);
+}
+
 // 1 when nothing is pending for this storage or it has been written now.
 static int storage_pending_flush(struct dbt* db, int key)
 {
-	void* copy = idb_get(db, key);
+	int kind = db == storage_pending_db ? CSAVE_KEY_STORAGE : CSAVE_KEY_GSTORAGE;
+	void* copy;
 	int failed;
+	csave_wait_key(kind, key); // [csave] a queued save first; if it fails it is pending now
+	if (csave_pending_key(kind, key)) // still not written: the DB does not answer
+		return 0;
+	copy = idb_get(db, key);
 	if (copy == NULL)
 		return 1;
 	if (db == storage_pending_db)
@@ -295,6 +344,7 @@ int inter_storage_sql_init(void){
 // storage data finalize
 void inter_storage_sql_final(void)
 {
+	csave_wait_all(); // [csave] the queued ones first: one that fails becomes pending
 	// a last try for storage saves that failed (each failure is logged)
 	storage_pending_db->foreach(storage_pending_db, storage_pending_flush_sub, storage_pending_db, 1);
 	guild_storage_pending_db->foreach(guild_storage_pending_db, storage_pending_flush_sub, guild_storage_pending_db, 1);
@@ -308,6 +358,7 @@ void inter_storage_sql_final(void)
 // q?f[^?
 int inter_storage_delete(int account_id)
 {
+	csave_wait_key(CSAVE_KEY_STORAGE, account_id); // [csave] its queued save must not come after the DELETE
 	storage_pending_drop(storage_pending_db, account_id); // a failed save must not bring the items back
 		sprintf(tmp_sql, "DELETE FROM `%s` WHERE `account_id`='%d'",storage_db, account_id);
 	if(mysql_query(&mysql_handle, tmp_sql) ) {
@@ -335,6 +386,9 @@ int inter_storage_ready(int account_id)
 
 int inter_guild_storage_delete(int guild_id)
 {
+	csave_wait_key(CSAVE_KEY_GSTORAGE, guild_id); // [csave] its queued save must not come after the DELETE
+	if (guild_storage_lock_db)
+		idb_remove(guild_storage_lock_db, guild_id);
 	storage_pending_drop(guild_storage_pending_db, guild_id); // the guild is gone: so is its failed save
 	sprintf(tmp_sql, "DELETE FROM `%s` WHERE `guild_id`='%d'",guild_storage_db, guild_id);
 	if(mysql_query(&mysql_handle, tmp_sql) ) {
@@ -441,11 +495,7 @@ int mapif_parse_SaveStorage(int fd){
 	if(sizeof(struct storage)!=len-8){
 		ShowError("inter storage: data size error %zu %d\n",sizeof(struct storage),len-8);
 	}else{
-		memcpy(&storage_pt[0],RFIFOP(fd,8),sizeof(struct storage));
-		if (storage_tosql(account_id, storage_pt) < 0)
-			storage_pending_keep(storage_pending_db, account_id, storage_pt, sizeof(struct storage)); // written again by the timer
-		else
-			storage_pending_drop(storage_pending_db, account_id); // this newer save supersedes a failed older one
+		storage_save_async(TABLE_STORAGE, account_id, RFIFOP(fd,8));
 		mapif_save_storage_ack(fd,account_id);
 	}
 	return 0;
@@ -512,7 +562,6 @@ void inter_storage_guildlock_release(int fd)
 
 int mapif_parse_SaveGuildStorage(int fd)
 {
-	int guild_exist=1;
 	int guild_id;
 	int len;
 	RFIFOHEAD(fd);
@@ -522,34 +571,8 @@ int mapif_parse_SaveGuildStorage(int fd)
 		ShowError("inter storage: data size error %zu %d\n",sizeof(struct guild_storage),len-12);
 	}
 	else {
-#if 0	// Again, innodb key checks make the check pointless
-		// Check if guild exists, I may write a function for this later, coz I use it several times.
-		//printf("- Check if guild %d exists\n",g->guild_id);
-		sprintf(tmp_sql, "SELECT count(*) FROM `%s` WHERE `guild_id`='%d'",guild_db, guild_id);
-		if(mysql_query(&mysql_handle, tmp_sql) ) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
-		sql_res = mysql_store_result(&mysql_handle) ;
-		if (sql_res!=NULL && mysql_num_rows(sql_res)>0) {
-			sql_row = mysql_fetch_row(sql_res);
-			guild_exist =  atoi (sql_row[0]);
-			//printf("- Check if guild %d exists : %s\n",g->guild_id,((guild_exist==0)?"No":"Yes"));
-		}
-		mysql_free_result(sql_res) ; //resource free
-#endif
-		if(guild_exist==1) {
-			int failed;
-			memcpy(guild_storage_pt,RFIFOP(fd,12),sizeof(struct guild_storage));
-			failed = guild_storage_tosql(guild_id,guild_storage_pt) < 0;
-			if (failed) // written again by the timer
-				storage_pending_keep(guild_storage_pending_db, guild_id, guild_storage_pt, sizeof(struct guild_storage));
-			else // this newer save supersedes a failed older one
-				storage_pending_drop(guild_storage_pending_db, guild_id);
-			mapif_save_guild_storage_ack(fd,RFIFOL(fd,4),guild_id,failed);
-		}
-		else
-			mapif_save_guild_storage_ack(fd,RFIFOL(fd,4),guild_id,1);
+		storage_save_async(TABLE_GUILD_STORAGE, guild_id, RFIFOP(fd,12));
+		mapif_save_guild_storage_ack(fd,RFIFOL(fd,4),guild_id,0); // the char-server has it: a failed write is repeated here
 	}
 	return 0;
 }

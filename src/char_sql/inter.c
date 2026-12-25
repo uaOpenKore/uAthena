@@ -9,6 +9,7 @@
 #include "../common/malloc.h"
 #include "../common/strlib.h"
 #include "../common/showmsg.h"
+#include "../common/regparse.h"
 #include "../common/async_db.h"
 #include "char_idcompact.h"
 #include "inter.h"
@@ -871,10 +872,10 @@ int mapif_parse_WisRequest(int fd)
 		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 	}
-	sql_res = mysql_store_result(&mysql_handle);
+	sql_res = mysql_store_result(&mysql_handle); // NULL after a DB error: answered as "not logged in"
 
 	// search if character exists before to ask all map-servers
-	if (!(sql_row = mysql_fetch_row(sql_res))) {
+	if (sql_res == NULL || !(sql_row = mysql_fetch_row(sql_res))) {
 		unsigned char buf[27];
 		WBUFW(buf, 0) = 0x3802;
 		memcpy(WBUFP(buf, 2), RFIFOP(fd, 4), NAME_LENGTH);
@@ -945,7 +946,10 @@ int mapif_parse_WisToGM(int fd)
 {
 	unsigned char buf[2048]; // 0x3003/0x3803 <packet_len>.w <wispname>.24B <min_gm_level>.w <message>.?B
 
-	ShowDebug("Sent packet back!\n");
+	if (RFIFOW(fd,2) > sizeof(buf)) {
+		ShowWarning("inter: a whisper to the GMs is too long (%d), dropped.\n", RFIFOW(fd,2));
+		return 0;
+	}
 	memcpy(WBUFP(buf,0), RFIFOP(fd,0), RFIFOW(fd,2));
 	WBUFW(buf, 0) = 0x3803;
 	mapif_sendall(buf, RFIFOW(fd,2));
@@ -956,7 +960,7 @@ int mapif_parse_WisToGM(int fd)
 // Save account_reg into sql (type=2)
 int mapif_parse_Registry(int fd)
 {
-	int j,p,len=0, max;
+	int j,p, max;
 	struct accreg *reg=accreg_pt;
 
 	memset(accreg_pt,0,sizeof(struct accreg));
@@ -972,14 +976,8 @@ int mapif_parse_Registry(int fd)
 	default:
 		return 1;
 	}
-	for(j=0,p=13;j<max && p<RFIFOW(fd,2);j++){
-		sscanf(RFIFOP(fd,p), "%31c%n",reg->reg[j].str,&len);
-		reg->reg[j].str[len]='\0';
-		p +=len+1; //+1 to skip the '\0' between strings.
-		sscanf(RFIFOP(fd,p), "%255c%n",reg->reg[j].value,&len);
-		reg->reg[j].value[len]='\0';
-		p +=len+1;
-	}
+	for (j = 0, p = 13; j < max && regparse_next((const char*)RFIFOP(fd,0), RFIFOW(fd,2), &p,
+		reg->reg[j].str, sizeof(reg->reg[j].str), reg->reg[j].value, sizeof(reg->reg[j].value)); j++);
 	reg->reg_num=j;
 
 	// [csave] on the save lane; a read of these variables waits for it (mapif_account_reg_reply)

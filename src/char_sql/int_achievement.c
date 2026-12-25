@@ -97,8 +97,9 @@ int mapif_parse_achievement_save(int fd)
 	RFIFOHEAD(fd);
 	memset(ad_new, 0, sizeof(ad_new));
 	memset(ad_old, 0, sizeof(ad_old));
+	new_n = cap_value(new_n, 0, MAX_ACHIEVEMENT);
 	if( new_n )
-		memcpy(&ad_new, RFIFOP(fd,8), RFIFOW(fd,2)-8);
+		memcpy(&ad_new, RFIFOP(fd,8), new_n*sizeof(struct achievement));
 	old_n = mapif_achievements_fromsql(char_id, ad_old);
 	if( old_n < 0 )
 	{ // the stored log can't be read: change nothing (diffing against "no entries" would add them all again)

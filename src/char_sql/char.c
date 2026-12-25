@@ -151,7 +151,8 @@ int subnet_count = 0;
 
 struct char_session_data{
 	int account_id, login_id1, login_id2, sex;
-	int found_char[MAX_CHARS];
+	int found_char[MAX_CHARS]; // the characters of the account, in no order
+	int slot_char[MAX_CHARS];  // char_id by slot, 0 = empty
 	char email[40]; // e-mail (default: a@a.com) by [Yor]
 	int connect_until_time; // # of seconds 1/1/1970 (timestamp): Validity limit of the account (0 = unlimited)
 	t_tick save_wait_tick; // [csave] when char_auth_ok started holding this login for the account's queued saves (0 = not held)
@@ -492,25 +493,21 @@ void read_gm_account(void)
 	if(!char_gm_read)
 		return;
 
+	sprintf(tmp_sql, "SELECT `%s`,`%s` FROM `%s` WHERE `%s`>='%d'",login_db_account_id,login_db_level,login_db,login_db_level,lowest_gm_level);
+	if (mysql_query(&lmysql_handle, tmp_sql) || (lsql_res = mysql_store_result(&lmysql_handle)) == NULL) {
+		ShowSQL("DB error - %s\n",mysql_error(&lmysql_handle));
+		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		return; // the list read before stays (it was freed here and then used)
+	}
 	if (gm_account != NULL)
 		aFree(gm_account);
 	GM_num = 0;
-
-	sprintf(tmp_sql, "SELECT `%s`,`%s` FROM `%s` WHERE `%s`>='%d'",login_db_account_id,login_db_level,login_db,login_db_level,lowest_gm_level);
-	if (mysql_query(&lmysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&lmysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	gm_account = (struct gm_account*)aCalloc(sizeof(struct gm_account) * ((size_t)mysql_num_rows(lsql_res) + 1), 1);
+	while ((lsql_row = mysql_fetch_row(lsql_res)) && GM_num < 4000) { // 4000: what one packet to the map-servers takes
+		gm_account[GM_num].account_id = atoi(lsql_row[0]);
+		gm_account[GM_num].level = atoi(lsql_row[1]);
+		GM_num++;
 	}
-	lsql_res = mysql_store_result(&lmysql_handle);
-	if (lsql_res) {
-		gm_account = (struct gm_account*)aCalloc(sizeof(struct gm_account) * (size_t)mysql_num_rows(lsql_res), 1);
-		while ((lsql_row = mysql_fetch_row(lsql_res))) {
-			gm_account[GM_num].account_id = atoi(lsql_row[0]);
-			gm_account[GM_num].level = atoi(lsql_row[1]);
-			GM_num++;
-		}
-	}
-
 	mysql_free_result(lsql_res);
 	mapif_send_gmaccounts();
 }
@@ -546,7 +543,7 @@ static void* create_charstatus(DBKey key, va_list args)
 // [csave] The SQL of one character save, one transaction. Runs on the save lane (char_save.h) against the
 // baseline the lane keeps for the character (cp: what the DB holds), on its own connection c. p may be changed
 // (skill ids). save_status gets the sections written. 0 = stored, 1 = rolled back (c->err says why).
-static int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch);
+int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch);
 static int char_save_core(struct csql* c, int char_id, struct mmo_charstatus *p, struct mmo_charstatus *cp,
 	const unsigned char* eq_inv, const unsigned char* eq_cart, char* save_status)
 {
@@ -1261,7 +1258,7 @@ void item_cache_mark_split(struct mmo_charstatus* cp, const struct mmo_charstatu
 
 // [csave] The item rows of one container: runs on the save lane (character saves) or the game thread (storage).
 // mapitem[].isequip must be filled in (itemdb_isequip is not for the worker thread).
-static int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch)
+int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch)
 {
 	MYSQL_RES* res;
 	MYSQL_ROW row;
@@ -1411,18 +1408,14 @@ int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id, int tab
 
 #ifndef TXT_SQL_CONVERT
 //=====================================================================================================
+static int mmo_char_fromsql_full(int char_id, struct mmo_charstatus* p);
 int mmo_char_fromsql(int char_id, struct mmo_charstatus* p, bool load_everything)
 {
-	int i,j, n;
-	char t_msg[128] = "";
-	char* str_p = tmp_sql;
-	struct mmo_charstatus* cp;
-
-	// [csave] its queued saves first: a load must not overtake them
 	if (load_everything)
-		char_pending_flush(char_id);
-	else
-		csave_wait_char(char_id);
+		return mmo_char_fromsql_full(char_id, p);
+
+	// The row of `char` alone, for the character list.
+	csave_wait_char(char_id); // [csave] its queued saves first: a load must not overtake them
 
 	memset(p, 0, sizeof(struct mmo_charstatus));
 
@@ -1509,169 +1502,31 @@ int mmo_char_fromsql(int char_id, struct mmo_charstatus* p, bool load_everything
 
 	//free mysql result.
 	mysql_free_result(sql_res);
-	strcat (t_msg, " status");
+	return 1;
+}
 
-	if (!load_everything) // For quick selection of data when displaying the char menu
-		return 1;
+static int achar_fetch_char(MYSQL* conn, struct mmo_charstatus* cs, int char_id, char* err, size_t err_size);
+// A whole character on the game thread, by the loader of the char-select lane. 0 = no such character or a query
+// failed: *p is then zeroed. (This was a second copy of that loader. It went on after a failed query, so a
+// character could come without its items and the next save deleted the stored ones.)
+static int mmo_char_fromsql_full(int char_id, struct mmo_charstatus* p)
+{
+	char err[256] = "";
+	struct mmo_charstatus* cp;
 
-	//read memo data
-	//`memo` (`memo_id`,`char_id`,`map`,`x`,`y`)
-	sprintf(tmp_sql, "SELECT `map`,`x`,`y` FROM `%s` WHERE `char_id`='%d' ORDER by `memo_id`",memo_db, char_id); // TBR
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	if (!char_pending_flush(char_id)) { // [csave] its queued saves first: a load must not overtake them
+		ShowError("Load char failed (%d): it has a save that is not written yet.\n", char_id);
+		memset(p, 0, sizeof(struct mmo_charstatus));
+		return 0;
 	}
-	sql_res = mysql_store_result(&mysql_handle);
-
-	if (sql_res) {
-		for(i=0;(sql_row = mysql_fetch_row(sql_res));i++){
-			p->memo_point[i].map = mapindex_name2id(sql_row[0]);
-			p->memo_point[i].x=atoi(sql_row[1]);
-			p->memo_point[i].y=atoi(sql_row[2]);
-		}
-		mysql_free_result(sql_res);
-		strcat (t_msg, " memo");
+	if (save_log) ShowInfo("Char load request (%d)\n", char_id);
+	if (!achar_fetch_char(&mysql_handle, p, char_id, err, sizeof(err))) {
+		ShowError("Load char failed (%d): %s\n", char_id, err[0] ? err : "no such character");
+		memset(p, 0, sizeof(struct mmo_charstatus));
+		return 0;
 	}
-
-	//read inventory
-	//`inventory` (`id`,`char_id`, `nameid`, `amount`, `equip`, `identify`, `refine`, `attribute`, `card0`, `card1`, `card2`, `card3`)
-	str_p += sprintf(str_p, "SELECT `id`, `nameid`, `amount`, `equip`, `identify`, `refine`, `attribute`");
-
-	for (j=0; j<MAX_SLOTS; j++)
-		str_p += sprintf(str_p, ", `card%d`", j);
-
-	str_p += sprintf(str_p, ", `expire_time`"); // [Backport] rental
-
-	str_p += sprintf(str_p, " FROM `%s` WHERE `char_id`='%d'", inventory_db, char_id);
-
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res) {
-		struct item_excess ex = { 0 };
-		for(i=0;(sql_row = mysql_fetch_row(sql_res));i++){
-			p->inventory[i].id = atoi(sql_row[0]);
-			p->inventory[i].nameid = atoi(sql_row[1]);
-			p->inventory[i].amount = item_amount_load(sql_row[2], i, &ex);
-			p->inventory[i].equip = atoi(sql_row[3]);
-			p->inventory[i].identify = atoi(sql_row[4]);
-			p->inventory[i].refine = atoi(sql_row[5]);
-			p->inventory[i].attribute = atoi(sql_row[6]);
-			for (j=0; j<MAX_SLOTS; j++)
-				p->inventory[i].card[j] = atoi(sql_row[7+j]);
-			p->inventory[i].expire_time = (unsigned int)strtoul(sql_row[7+MAX_SLOTS],NULL,10); // [Backport] rental
-		}
-		item_excess_split(p->inventory, i, MAX_INVENTORY, &ex, "inventory of char", char_id);
-		mysql_free_result(sql_res);
-		strcat (t_msg, " inventory");
-	}
-
-	//read cart
-	//`cart_inventory` (`id`,`char_id`, `nameid`, `amount`, `equip`, `identify`, `refine`, `attribute`, `card0`, `card1`, `card2`, `card3`)
-	str_p = tmp_sql;
-	str_p += sprintf(str_p, "SELECT `id`, `nameid`, `amount`, `equip`, `identify`, `refine`, `attribute`");
-	for (j = 0; j < MAX_SLOTS; j++) str_p += sprintf(str_p, ", `card%d`", j);
-	str_p += sprintf(str_p, ", `expire_time`"); // [Backport] rental
-	str_p += sprintf(str_p, " FROM `%s` WHERE `char_id`='%d'", cart_db, char_id);
-
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res) {
-		struct item_excess ex = { 0 };
-		for(i=0;(sql_row = mysql_fetch_row(sql_res));i++){
-			p->cart[i].id = atoi(sql_row[0]);
-			p->cart[i].nameid = atoi(sql_row[1]);
-			p->cart[i].amount = item_amount_load(sql_row[2], i, &ex);
-			p->cart[i].equip = atoi(sql_row[3]);
-			p->cart[i].identify = atoi(sql_row[4]);
-			p->cart[i].refine = atoi(sql_row[5]);
-			p->cart[i].attribute = atoi(sql_row[6]);
-			for(j=0; j<MAX_SLOTS; j++)
-				p->cart[i].card[j] = atoi(sql_row[7+j]);
-			p->cart[i].expire_time = (unsigned int)strtoul(sql_row[7+MAX_SLOTS],NULL,10); // [Backport] rental
-		}
-		item_excess_split(p->cart, i, MAX_CART, &ex, "cart of char", char_id);
-		mysql_free_result(sql_res);
-		strcat (t_msg, " cart");
-	}
-
-	//read skill
-	//`skill` (`char_id`, `id`, `lv`)
-	sprintf(tmp_sql, "SELECT `id`, `lv` FROM `%s` WHERE `char_id`='%d'",skill_db, char_id); // TBR
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res) {
-		for(i=0;(sql_row = mysql_fetch_row(sql_res));i++){
-			n = atoi(sql_row[0]);
-			p->skill[n].id = n; //memory!? shit!.
-			p->skill[n].lv = atoi(sql_row[1]);
-		}
-		mysql_free_result(sql_res);
-		strcat (t_msg, " skills");
-	}
-
-	//Friend list
-	//Shamelessly stolen from its_sparky (ie: thanks) and then assimilated by [Skotlex]
-	sprintf(tmp_sql, "SELECT f.friend_account, f.friend_id, c.name FROM `%s` f LEFT JOIN `%s` c ON f.friend_account=c.account_id AND f.friend_id=c.char_id WHERE f.char_id='%d'", friend_db, char_db, char_id);
-
-	if(mysql_query(&mysql_handle, tmp_sql)){
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-
-	sql_res = mysql_store_result(&mysql_handle);
-	if(sql_res)
-	{
-		for(i = 0; (sql_row = mysql_fetch_row(sql_res)) && i<MAX_FRIENDS; i++)
-		{
-			if(sql_row) { //need to check if we have sql_row before we check if we have sql_row[2] because we don't want a segfault
-				if(sql_row[2]) {
-					p->friends[i].account_id = atoi(sql_row[0]);
-					p->friends[i].char_id = atoi(sql_row[1]);
-					strncpy(p->friends[i].name, sql_row[2], NAME_LENGTH-1); //The -1 is to avoid losing the ending \0 [Skotlex]
-				}
-			}
-		}
-		mysql_free_result(sql_res);
-		strcat (t_msg, " friends");
-	}
-
-#ifdef HOTKEY_SAVING
-	//Hotkeys
-	sprintf(tmp_sql, "SELECT `hotkey`, `type`, `itemskill_id`, `skill_lvl` FROM `%s` WHERE `char_id`='%d'", hotkey_db, char_id);
-	if(mysql_query(&mysql_handle, tmp_sql)){
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-
-	if (sql_res) {
-		while ((sql_row = mysql_fetch_row(sql_res))) {
-			n = atoi(sql_row[0]);
-			if( n < 0 || n >= HOTKEY_SAVING)
-				continue;
-			p->hotkeys[n].type = atoi(sql_row[1]);
-			p->hotkeys[n].id = atoi(sql_row[2]);
-			p->hotkeys[n].lv = atoi(sql_row[3]);
-		}
-		mysql_free_result(sql_res);
-		strcat (t_msg, " hotkeys");
-	}
-#endif
-
-	// [Backport] hired mercenary soldier owner data (mer_id, loyalty, calls)
-	mercenary_owner_fromsql(char_id, p);
-	strcat(t_msg, " mercenary");
-
-	if (save_log) ShowInfo("Loaded char (%d - %s): %s\n", char_id, p->name, t_msg);	//ok. all data load successfuly!
+	playlimit_stamp(p);
+	if (save_log) ShowInfo("Loaded char (%d - %s)\n", char_id, p->name);
 
 	cp = idb_ensure(char_db_, char_id, create_charstatus);
 	memcpy(cp, p, sizeof(struct mmo_charstatus));
@@ -1883,7 +1738,9 @@ int make_new_char_sql(int fd, unsigned char *dat)
 			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 		}
 		sql_res = mysql_store_result(&mysql_handle);
-		if(sql_res){
+		if (sql_res == NULL)
+			return -2; // not known how many there are
+		{
 			//ok
 			temp = (int)mysql_num_rows(sql_res);
 			if(temp >= char_per_account){
@@ -1989,7 +1846,9 @@ int make_new_char_sql(int fd, unsigned char *dat)
 	}
 	sql_res = mysql_store_result(&mysql_handle);
 
-	if(sql_res){
+	if (sql_res == NULL)
+		return -2; // not known whether the slot is free
+	{
 		temp = (int)mysql_num_rows(sql_res);
 		mysql_free_result(sql_res);
 		if (temp > 0) {
@@ -2268,7 +2127,7 @@ int delete_char_sql(int char_id, int partner_id)
 				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 			}
-			return -1;			
+			return 0; // the character is deleted already
 		} else {
 			int rows = (int)mysql_num_rows(sql_res);
 			mysql_free_result(sql_res);
@@ -2357,26 +2216,30 @@ int mmo_char_send006b(int fd, struct char_session_data* sd)
 
 	set_char_online(-1, 99, sd->account_id);
 
-	//search char.
-	sprintf(tmp_sql, "SELECT `char_id` FROM `%s` WHERE `account_id` = '%d' AND `char_num` < '%d'",char_db, sd->account_id, MAX_CHARS);
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res) {
-		found_num = (int)mysql_num_rows(sql_res);
-//		ShowInfo("number of chars: %d\n", found_num);
-		i = 0;
-		while((sql_row = mysql_fetch_row(sql_res))) {
-			sd->found_char[i] = atoi(sql_row[0]);
-			i++;
-		}
-		mysql_free_result(sql_res);
+	for (i = 0; i < MAX_CHARS; i++) {
+		sd->found_char[i] = -1;
+		sd->slot_char[i] = 0;
 	}
 
-	for(i = found_num; i < MAX_CHARS; i++)
-		sd->found_char[i] = -1;
+	//search char.
+	sprintf(tmp_sql, "SELECT `char_id`,`char_num` FROM `%s` WHERE `account_id` = '%d' AND `char_num` < '%d' ORDER BY `char_num`",char_db, sd->account_id, MAX_CHARS);
+	if (mysql_query(&mysql_handle, tmp_sql) || (sql_res = mysql_store_result(&mysql_handle)) == NULL) {
+		// Refused, not an empty list: the player would think the characters are gone.
+		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
+		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		WFIFOHEAD(fd,3);
+		WFIFOW(fd,0) = 0x6c;
+		WFIFOB(fd,2) = 0;
+		WFIFOSET(fd,3);
+		return 0;
+	}
+	while ((sql_row = mysql_fetch_row(sql_res)) && found_num < MAX_CHARS) {
+		int slot = atoi(sql_row[1]);
+		sd->found_char[found_num++] = atoi(sql_row[0]);
+		if (slot >= 0)
+			sd->slot_char[slot] = atoi(sql_row[0]);
+	}
+	mysql_free_result(sql_res);
 
 	if (save_log)
 		ShowInfo("Loading Char Data ("CL_BOLD"%d"CL_RESET")\n",sd->account_id);
@@ -2388,7 +2251,8 @@ int mmo_char_send006b(int fd, struct char_session_data* sd)
 	memset(WFIFOP(fd,4), 0, 20); // unknown bytes
 	for(i = 0; i < found_num; i++)
 	{
-		mmo_char_fromsql(sd->found_char[i], &char_dat, false);
+		if (!mmo_char_fromsql(sd->found_char[i], &char_dat, false))
+			continue; // a failed read: this one is left out of the list
 		j += mmo_char_tobuf(WFIFOP(fd,j), &char_dat);
 	}
 	WFIFOW(fd,2) = j; // packet len
@@ -2434,8 +2298,9 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 		// [DCMETRIC] ТЗ Причина 3: char-select refused because the server is at max_connect_user.
 		ShowWarning("[DCMETRIC] charsel_overpop: aid=%d refused (users=%d >= max=%d) -> 0x6c\n",
 			sd->account_id, count_users(), max_connect_user);
+		WFIFOHEAD(fd,3);
 		WFIFOW(fd,0) = 0x6c;
-		WFIFOW(fd,2) = 0;
+		WFIFOB(fd,2) = 0;
 		WFIFOSET(fd,3);
 		return;
 	}
@@ -2533,6 +2398,7 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 int send_accounts_tologin(int tid, t_tick tick, intptr_t id, intptr_t data);
 
 int parse_char(int fd);
+static void save_accreg2_flush(void);
 
 int parse_fromlogin(int fd)
 {
@@ -2573,6 +2439,7 @@ int parse_fromlogin(int fd)
 				//exit(1); //fixed for server shutdown.
 			}else {
 				ShowStatus("Connected to login-server (connection #%d).\n", fd);
+				save_accreg2_flush();
 				
 				//Send online accounts to login server.
 				send_accounts_tologin(-1, gettick(), 0, 0);
@@ -2847,9 +2714,8 @@ int parse_fromlogin(int fd)
 				memcpy(buf, RFIFOP(fd,0), RFIFOW(fd,2));
 				WBUFW(buf,0) = 0x2b15;
 				mapif_sendall(buf, RFIFOW(fd,2));
-
-				RFIFOSKIP(fd,RFIFOW(fd,2));
 			}
+			RFIFOSKIP(fd,RFIFOW(fd,2)); // also when it is not used: left unread it was parsed again without end
 		break;
 
 		// Receive GM accounts [Freya login server packet by Yor]
@@ -2981,18 +2847,54 @@ int request_accreg2(int account_id, int char_id)
 	return 0;
 }
 
+// The newest ## variables of an account that could not be handed to the login-server (it was restarting):
+// account_id -> the packet. They were dropped, and the map-server had marked them saved.
+static struct dbt* accreg2_pending = NULL;
+
+static void send_accreg2(const unsigned char* packet)
+{
+	int len = WBUFW(packet,2);
+	WFIFOHEAD(login_fd,len);
+	memcpy(WFIFOP(login_fd,0), packet, len);
+	WFIFOSET(login_fd,len);
+}
+
 //Send packet forward to login-server for account saving
 int save_accreg2(unsigned char* buf, int len)
 {
-	if (login_fd > 0) {
-		WFIFOHEAD(login_fd,len+4);
-		memcpy(WFIFOP(login_fd,4), buf, len);
-		WFIFOW(login_fd,0) = 0x2728;
-		WFIFOW(login_fd,2) = len+4;
-		WFIFOSET(login_fd,len+4);
+	unsigned char* packet;
+	if (len < 9 || len > 0xffff - 4)
+		return 0;
+	packet = (unsigned char*)aMalloc(len+4);
+	WBUFW(packet,0) = 0x2728;
+	WBUFW(packet,2) = len+4;
+	memcpy(WBUFP(packet,4), buf, len);
+	if (login_fd > 0 && session[login_fd] && !session[login_fd]->eof) {
+		send_accreg2(packet);
+		aFree(packet);
 		return 1;
 	}
+	if (accreg2_pending == NULL)
+		accreg2_pending = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
+	ShowWarning("save_accreg2: no login-server, the ## variables of account %d are kept until it is back.\n", WBUFL(buf,0));
+	idb_put(accreg2_pending, WBUFL(buf,0), packet); // a whole list: it replaces an older one
 	return 0;
+}
+
+static int save_accreg2_flush_sub(DBKey key, void* data, va_list ap)
+{
+	send_accreg2((const unsigned char*)data);
+	return 0;
+}
+
+// The login-server is back: first what is waiting for it (before it answers any request for these variables).
+static void save_accreg2_flush(void)
+{
+	if (accreg2_pending == NULL || accreg2_pending->size(accreg2_pending) == 0)
+		return;
+	ShowInfo("save_accreg2: sending the kept ## variables of %d account(s) to the login-server.\n", accreg2_pending->size(accreg2_pending));
+	accreg2_pending->foreach(accreg2_pending, save_accreg2_flush_sub);
+	accreg2_pending->clear(accreg2_pending, NULL);
 }
 
 void char_read_fame_list(void)
@@ -3128,9 +3030,9 @@ int char_loadName(int char_id, char* name)
 	sql_row = sql_res?mysql_fetch_row(sql_res):NULL;
 
 	if (sql_row)
-		memcpy(name, sql_row[0], NAME_LENGTH);
+		safestrncpy(name, sql_row[0], NAME_LENGTH);
 	else
-		memcpy(name, unknown_char_name, NAME_LENGTH);
+		safestrncpy(name, unknown_char_name, NAME_LENGTH);
 	if (sql_res) mysql_free_result(sql_res);
 
 	return (sql_row) ? 1 : 0;
@@ -3471,8 +3373,8 @@ int parse_frommap(int fd)
 				char_data = uidb_get(char_db_,RFIFOL(fd,14));
 			if (char_data == NULL)
 			{	//Really shouldn't happen.
-				mmo_char_fromsql(RFIFOL(fd,14), &char_dat, true);
-				char_data = &char_dat;
+				if (mmo_char_fromsql(RFIFOL(fd,14), &char_dat, true)) // else refused below, not sent an empty character
+					char_data = &char_dat;
 			}
 			//Tell the new map server about this player using Kevin's new auth packet. [Skotlex]
 			if (map_fd >= 0 && session[map_fd] && char_data)
@@ -3576,7 +3478,7 @@ int parse_frommap(int fd)
 			if (sql_res) {
 				if (mysql_num_rows(sql_res)) {
 					sql_row = mysql_fetch_row(sql_res);
-					memcpy(WFIFOP(fd,6), sql_row[1], NAME_LENGTH); // put correct name if found
+					safestrncpy((char*)WFIFOP(fd,6), sql_row[1], NAME_LENGTH); // put correct name if found
 					WFIFOW(fd,32) = 0; // answer: 0-login-server request done, 1-player not found, 2-gm level too low, 3-login-server offline
 					switch(RFIFOW(fd, 30)) {
 					case 1: // block
@@ -3720,7 +3622,7 @@ int parse_frommap(int fd)
 		break;
 
 		case 0x2b16: // Receive rates [Wizputer]
-			if (RFIFOREST(fd) < 6 || RFIFOREST(fd) < RFIFOW(fd,8))
+			if (RFIFOREST(fd) < 10 || RFIFOREST(fd) < RFIFOW(fd,8))
 				return 0;
 		{
 			char motd[256], t_name[2*sizeof(char)*sizeof(server_name)+1], t_motd[512]; //Required for jstrescapecpy [Skotlex]
@@ -3829,7 +3731,7 @@ int parse_frommap(int fd)
 		break;
 
 		case 0x2b17: // Character disconnected set online 0 [Wizputer]
-			if (RFIFOREST(fd) < 6)
+			if (RFIFOREST(fd) < 10)
 				return 0;
 			set_char_offline(RFIFOL(fd,2),RFIFOL(fd,6));
 			RFIFOSKIP(fd,10);
@@ -3841,7 +3743,7 @@ int parse_frommap(int fd)
 		break;
 
 		case 0x2b19: // Character set online [Wizputer]
-			if (RFIFOREST(fd) < 6)
+			if (RFIFOREST(fd) < 10)
 				return 0;
 			set_char_online(id, RFIFOL(fd,2),RFIFOL(fd,6));
 			RFIFOSKIP(fd,10);
@@ -3944,7 +3846,7 @@ int search_mapserver(unsigned short map, uint32 ip, uint16 port)
 		&& (ip == (uint32)-1 || server[i].ip == ip)
 		&& (port == (uint16)-1 || server[i].port == port))
 		{
-			for (j = 0; server[i].map[j]; j++)
+			for (j = 0; j < MAX_MAP_PER_SERVER && server[i].map[j]; j++)
 				if (server[i].map[j] == map)
 					return i;
 		}
@@ -4006,41 +3908,27 @@ struct achar_ctx {
 // WORKER thread: note a failed query; the whole load then fails. A character sent with a section it could
 // not read left empty would have the stored rows deleted by its next save (skills at once, items at the
 // first change), so no character at all is the better outcome.
-static int achar_fail(MYSQL* conn, struct achar_ctx* r, const char* what)
+static int achar_fail(MYSQL* conn, char* err, size_t err_size, const char* what)
 {
-	snprintf(r->err, sizeof(r->err), "%s: %s", what, conn ? mysql_error(conn) : "no DB connection");
+	snprintf(err, err_size, "%s: %s", what, conn ? mysql_error(conn) : "no DB connection");
 	return 0;
 }
 
-// Thread-safe full character load: runs on the WORKER thread with its own
-// connection and LOCAL buffers only. Fills r->cs; writes NO shared game state
-// (the char_db_ cache write stays on the game thread in char_load_finish_ok).
-// Mirrors mmo_char_fromsql(load_everything=true) - keep the two in sync.
-static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
+// Thread-safe full character load: runs on the WORKER thread with its own connection and LOCAL buffers only
+// (and on the game thread for mmo_char_fromsql_full). Writes NO shared game state: the char_db_ cache write
+// stays on the game thread. 0 = failed (err) or no such character (err empty).
+static int achar_fetch_char(MYSQL* conn, struct mmo_charstatus* cs, int char_id, char* err, size_t err_size)
 {
 	char q[4096];
 	char* p;
 	MYSQL_RES* res;
 	MYSQL_ROW row;
-	struct mmo_charstatus* cs = &r->cs;
-	int i, j, n, char_id;
-
-	if (conn == NULL)
-		return achar_fail(conn, r, "connect");
-
-	// 1. resolve char_id from account_id + char_num
-	snprintf(q, sizeof(q), "SELECT `char_id` FROM `%s` WHERE `account_id`='%d' AND `char_num`='%d'",
-		char_db, r->account_id, r->char_num);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "char_id");
-	row = mysql_fetch_row(res);
-	if (!row) { mysql_free_result(res); return 0; } // no character in that slot
-	char_id = atoi(row[0]);
-	mysql_free_result(res);
+	int i, j, n;
 
 	memset(cs, 0, sizeof(*cs));
 	cs->char_id = char_id;
 
-	// 2. char row
+	// 1. char row
 	snprintf(q, sizeof(q), "SELECT "
 		"`char_id`,`account_id`,`char_num`,`name`,`class`,`base_level`,`job_level`,`base_exp`,`job_exp`,`zeny`,"
 		"`str`,`agi`,`vit`,`int`,`dex`,`luk`,`max_hp`,`hp`,`max_sp`,`sp`,"
@@ -4048,7 +3936,7 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 		"`hair_color`,`clothes_color`,`weapon`,`shield`,`head_top`,`head_mid`,`head_bottom`,`last_map`,`last_x`,`last_y`,"
 		"`save_map`,`save_x`,`save_y`,`partner_id`,`father`,`mother`,`child`,`fame`%s"
 		" FROM `%s` WHERE `char_id` = '%d'", playlimit_on ? ",`play_minutes`,`play_date`" : "", char_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "char");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "char");
 	row = mysql_fetch_row(res);
 	if (!row) { mysql_free_result(res); return 0; }
 	cs->char_id = char_id;
@@ -4101,9 +3989,9 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 	}
 	mysql_free_result(res);
 
-	// 3. memo
+	// 2. memo
 	snprintf(q, sizeof(q), "SELECT `map`,`x`,`y` FROM `%s` WHERE `char_id`='%d' ORDER by `memo_id`", memo_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "memo");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "memo");
 	{
 		for (i = 0; (row = mysql_fetch_row(res)) && i < MAX_MEMOPOINTS; i++) {
 			cs->memo_point[i].map = mapindex_name2id(row[0]);
@@ -4113,13 +4001,13 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 		mysql_free_result(res);
 	}
 
-	// 4. inventory
+	// 3. inventory
 	p = q;
 	p += sprintf(p, "SELECT `id`, `nameid`, `amount`, `equip`, `identify`, `refine`, `attribute`");
 	for (j = 0; j < MAX_SLOTS; j++) p += sprintf(p, ", `card%d`", j);
 	p += sprintf(p, ", `expire_time`");
 	p += sprintf(p, " FROM `%s` WHERE `char_id`='%d'", inventory_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "inventory");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "inventory");
 	{
 		struct item_excess ex = { 0 };
 		for (i = 0; (row = mysql_fetch_row(res)) && i < MAX_INVENTORY; i++) {
@@ -4137,13 +4025,13 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 		mysql_free_result(res);
 	}
 
-	// 5. cart
+	// 4. cart
 	p = q;
 	p += sprintf(p, "SELECT `id`, `nameid`, `amount`, `equip`, `identify`, `refine`, `attribute`");
 	for (j = 0; j < MAX_SLOTS; j++) p += sprintf(p, ", `card%d`", j);
 	p += sprintf(p, ", `expire_time`");
 	p += sprintf(p, " FROM `%s` WHERE `char_id`='%d'", cart_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "cart");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "cart");
 	{
 		struct item_excess ex = { 0 };
 		for (i = 0; (row = mysql_fetch_row(res)) && i < MAX_CART; i++) {
@@ -4161,9 +4049,9 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 		mysql_free_result(res);
 	}
 
-	// 6. skills
+	// 5. skills
 	snprintf(q, sizeof(q), "SELECT `id`, `lv` FROM `%s` WHERE `char_id`='%d'", skill_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "skill");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "skill");
 	{
 		while ((row = mysql_fetch_row(res))) {
 			n = atoi(row[0]);
@@ -4172,10 +4060,10 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 		mysql_free_result(res);
 	}
 
-	// 7. friends
+	// 6. friends
 	snprintf(q, sizeof(q), "SELECT f.friend_account, f.friend_id, c.name FROM `%s` f LEFT JOIN `%s` c ON f.friend_account=c.account_id AND f.friend_id=c.char_id WHERE f.char_id='%d'",
 		friend_db, char_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "friends");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "friends");
 	{
 		for (i = 0; (row = mysql_fetch_row(res)) && i < MAX_FRIENDS; i++) {
 			if (row[2]) {
@@ -4188,9 +4076,9 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 	}
 
 #ifdef HOTKEY_SAVING
-	// 8. hotkeys
+	// 7. hotkeys
 	snprintf(q, sizeof(q), "SELECT `hotkey`, `type`, `itemskill_id`, `skill_lvl` FROM `%s` WHERE `char_id`='%d'", hotkey_db, char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "hotkey");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "hotkey");
 	{
 		while ((row = mysql_fetch_row(res))) {
 			n = atoi(row[0]);
@@ -4203,9 +4091,9 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 	}
 #endif
 
-	// 9. hired mercenary owner data
+	// 8. hired mercenary owner data
 	snprintf(q, sizeof(q), "SELECT `merc_id`, `arch_calls`, `arch_faith`, `spear_calls`, `spear_faith`, `sword_calls`, `sword_faith` FROM `mercenary_owner` WHERE `char_id` = '%d'", char_id);
-	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r, "mercenary_owner");
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, err, err_size, "mercenary_owner");
 	{
 		if ((row = mysql_fetch_row(res))) {
 			cs->mer_id      = atoi(row[0]);
@@ -4220,6 +4108,26 @@ static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
 	}
 
 	return 1;
+}
+
+// WORKER thread: the character in the account's slot.
+static int achar_fetch(MYSQL* conn, struct achar_ctx* r)
+{
+	char q[512];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	int char_id;
+
+	if (conn == NULL)
+		return achar_fail(conn, r->err, sizeof(r->err), "connect");
+	snprintf(q, sizeof(q), "SELECT `char_id` FROM `%s` WHERE `account_id`='%d' AND `char_num`='%d'",
+		char_db, r->account_id, r->char_num);
+	if (mysql_query(conn, q) || !(res = mysql_store_result(conn))) return achar_fail(conn, r->err, sizeof(r->err), "char_id");
+	row = mysql_fetch_row(res);
+	if (!row) { mysql_free_result(res); return 0; } // no character in that slot
+	char_id = atoi(row[0]);
+	mysql_free_result(res);
+	return achar_fetch_char(conn, &r->cs, char_id, r->err, sizeof(r->err));
 }
 
 // WORKER thread: run the load into the ctx. No game state touched here.
@@ -4391,8 +4299,8 @@ static void char_select_go(int fd, struct char_session_data* sd, int slot)
 	// [autotrade] The character stands in an autotrade shop (its own unit id, S. 2026-12-15): the shop goes
 	// first, with its last save, and the select waits for it (polled every 250 ms, up to 20 s), so the
 	// character is never loaded from before the shop's sales.
-	if (slot >= 0 && slot < MAX_CHARS && sd->found_char[slot] > 0) {
-		int cid = sd->found_char[slot];
+	if (slot >= 0 && slot < MAX_CHARS && sd->slot_char[slot] > 0) {
+		int cid = sd->slot_char[slot];
 		struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
 		if (shop != NULL && shop->server > -1) {
 			t_tick now = gettick();
@@ -4588,13 +4496,20 @@ int parse_char(int fd)
 			int len;
 			WFIFOHEAD(fd,110);
 			WFIFOW(fd,0) = 0x6d;
-			mmo_char_fromsql(i, &char_dat, false); //Only the short data is needed.
+			if (!mmo_char_fromsql(i, &char_dat, false)) { //Only the short data is needed.
+				WFIFOW(fd,0) = 0x6e; // it is there, but could not be read back: the player sees it after a relogin
+				WFIFOB(fd,2) = 0x02;
+				WFIFOSET(fd,3);
+				RFIFOSKIP(fd,37);
+				break;
+			}
+			if (char_dat.char_num < MAX_CHARS)
+				sd->slot_char[char_dat.char_num] = char_dat.char_id;
 			len = 2 + mmo_char_tobuf(WFIFOP(fd,2), &char_dat);
 			WFIFOSET(fd,len);
 
 			RFIFOSKIP(fd,37);
 		}
-			//to do
 			for(ch = 0; ch < MAX_CHARS; ch++) {
 				if (sd->found_char[ch] == -1) {
 					sd->found_char[ch] = char_dat.char_id;
@@ -4628,14 +4543,7 @@ int parse_char(int fd)
 				break;
 			}
 
-			for(i = 0; i < MAX_CHARS; i++) {
-				if (sd->found_char[i] == cid) {
-					for(ch = i; ch < MAX_CHARS-1; ch++)
-						sd->found_char[ch] = sd->found_char[ch+1];
-					sd->found_char[MAX_CHARS-1] = -1;
-					break;
-				}
-			}
+			for (i = 0; i < MAX_CHARS && sd->found_char[i] != cid; i++);
 			if (i == MAX_CHARS) { // Such a character does not exist in the account
 				WFIFOHEAD(fd,3);
 				WFIFOW(fd,0) = 0x70;
@@ -4643,30 +4551,36 @@ int parse_char(int fd)
 				WFIFOSET(fd,3);
 				break;
 			}
-
-			/* Grab the partner id */ 
-			sprintf(tmp_sql, "SELECT `partner_id` FROM `%s` WHERE `char_id`='%d'",char_db, cid);
-	
-			if (mysql_query(&mysql_handle, tmp_sql)) {
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+			{	// [autotrade] It stands in its shop: the shop would go on with a character that is gone (and its saves
+				// would write the items back). The shop is taken off the map, the deletion works once it has left.
+				struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
+				if (shop != NULL && shop->server > -1) {
+					ShowInfo("[AUTOTRADE] aid=%d deletes cid=%d: refused, its shop is on map-server %d (taken off now)\n",
+						sd->account_id, cid, shop->server);
+					if (server_fd[shop->server] > 0)
+						mapif_disconnectplayer(server_fd[shop->server], AUTOTRADE_ID(cid), cid, 2);
+					WFIFOHEAD(fd,3);
+					WFIFOW(fd,0) = 0x70;
+					WFIFOB(fd,2) = 0;
+					WFIFOSET(fd,3);
+					break;
+				}
 			}
-	
-			sql_res = mysql_store_result(&mysql_handle);
-			
-			if(sql_res)
 			{
-				int char_pid=0;
-				sql_row = mysql_fetch_row(sql_res);
-				if (sql_row)
-					char_pid = atoi(sql_row[0]);
-				mysql_free_result(sql_res);
-
-				/* Delete character and partner (if any) */
-				if(delete_char_sql(cid, char_pid)<0){
-					//can't delete the char
-					//either SQL error or can't delete by some CONFIG conditions
-					//del fail
+				int char_pid = 0, ok = 0;
+				/* Grab the partner id */
+				sprintf(tmp_sql, "SELECT `partner_id` FROM `%s` WHERE `char_id`='%d'",char_db, cid);
+				if (mysql_query(&mysql_handle, tmp_sql) || (sql_res = mysql_store_result(&mysql_handle)) == NULL) {
+					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
+					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+				} else {
+					if ((sql_row = mysql_fetch_row(sql_res)) != NULL)
+						char_pid = atoi(sql_row[0]);
+					mysql_free_result(sql_res);
+					/* Delete character and partner (if any) */
+					ok = delete_char_sql(cid, char_pid) >= 0;
+				}
+				if (!ok) { // an SQL error, or some CONFIG condition: the character stays (this used to say "deleted" on a DB error)
 					WFIFOHEAD(fd,3);
 					WFIFOW(fd,0) = 0x70;
 					WFIFOB(fd,2) = 0;
@@ -4681,6 +4595,12 @@ int parse_char(int fd)
 					mapif_sendall(buf,10);
 				}
 			}
+			for (ch = i; ch < MAX_CHARS-1; ch++)
+				sd->found_char[ch] = sd->found_char[ch+1];
+			sd->found_char[MAX_CHARS-1] = -1;
+			for (ch = 0; ch < MAX_CHARS; ch++)
+				if (sd->slot_char[ch] == cid)
+					sd->slot_char[ch] = 0;
 			/* Char successfully deleted.*/
 			WFIFOHEAD(fd,2);
 			WFIFOW(fd,0) = 0x6f;
@@ -5347,6 +5267,11 @@ void do_final(void)
 		do_close(char_fd);
 	char_db_->destroy(char_db_, NULL);
 	online_char_db->destroy(online_char_db, NULL);
+	if (accreg2_pending) {
+		if (accreg2_pending->size(accreg2_pending) > 0)
+			ShowError("save_accreg2: the ## variables of %d account(s) were not saved: the login-server did not come back.\n", accreg2_pending->size(accreg2_pending));
+		accreg2_pending->destroy(accreg2_pending, NULL);
+	}
 	if (relog_db)
 		relog_db->destroy(relog_db, NULL);
 

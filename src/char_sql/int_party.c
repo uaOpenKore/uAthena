@@ -338,8 +338,8 @@ void inter_party_sql_final(void)
 	return;
 }
 
-// Search for the party according to its name
-struct party_data* search_partyname(char *str)
+// Search for the party according to its name. NULL: there is none, or (failed = 1) it is not known.
+struct party_data* search_partyname(char *str, int* failed)
 {
 	char t_name[NAME_LENGTH*2];
 	int party_id;
@@ -350,6 +350,7 @@ struct party_data* search_partyname(char *str)
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 	}
 	sql_res = mysql_store_result(&mysql_handle) ;
+	*failed = (sql_res == NULL);
 	if (sql_res==NULL || mysql_num_rows(sql_res)<=0)
 	{
 		if (sql_res) mysql_free_result(sql_res);
@@ -530,13 +531,13 @@ int mapif_party_message(int party_id,int account_id,char *mes,int len, int sfd)
 int mapif_parse_CreateParty(int fd, char *name, int item, int item2, struct party_member *leader)
 {
 	struct party_data *p;
-	int i;
+	int i, failed = 0;
 	char pname[NAME_LENGTH];
 	// The 24-byte name comes from the client's packet and need not end in a NUL: everything below (the escaping
 	// into 48-byte buffers above all) reads up to one, so cut it to 23 characters here.
 	safestrncpy(pname, name, NAME_LENGTH);
 	name = pname;
-	if( (p=search_partyname(name))!=NULL){
+	if( (p=search_partyname(name, &failed))!=NULL || failed){
 		mapif_party_created(fd,leader->account_id,leader->char_id,NULL);
 		return 0;
 	}
@@ -770,7 +771,7 @@ int mapif_parse_BreakParty(int fd,int party_id)
 	if(!p)
 		return 0;
 	inter_party_tosql(&p->party,PS_BREAK,0);
-	mapif_party_broken(fd,party_id);
+	mapif_party_broken(party_id,0);
 	return 0;
 }
 // p[eBbZ[WM
@@ -793,6 +794,10 @@ int mapif_parse_PartyLeaderChange(int fd,int party_id,int account_id,int char_id
 
 	if(!p)
 		return 0;
+
+	for (i = 0; i < MAX_PARTY && !(p->party.member[i].account_id == account_id && p->party.member[i].char_id == char_id); i++);
+	if (i == MAX_PARTY)
+		return 0; // not in the party (any more): the leader stays
 
 	for (i = 0; i < MAX_PARTY; i++)
 	{
@@ -917,8 +922,10 @@ int inter_party_CharOffline(int char_id, int party_id) {
 	for(i=0; i< MAX_PARTY; i++) {
 		if(p->party.member[i].char_id == char_id)
 		{
-			p->party.member[i].online = 0;
-			p->party.count--;
+			if (p->party.member[i].online) { // counted once: a second notice took the count below the members online
+				p->party.member[i].online = 0;
+				p->party.count--;
+			}
 			if(p->party.member[i].lv == p->min_lv ||
 				p->party.member[i].lv == p->max_lv)
 				int_party_check_lv(p);

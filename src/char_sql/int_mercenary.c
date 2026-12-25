@@ -21,47 +21,6 @@
 #include <stdlib.h>
 
 // Loaded as part of the character: mer_id + per-guild loyalty/calls.
-bool mercenary_owner_fromsql(int char_id, struct mmo_charstatus *status)
-{
-	sprintf(tmp_sql, "SELECT `merc_id`, `arch_calls`, `arch_faith`, `spear_calls`, `spear_faith`, `sword_calls`, `sword_faith` FROM `mercenary_owner` WHERE `char_id` = '%d'", char_id);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-		return false;
-	}
-
-	sql_res = mysql_store_result(&mysql_handle);
-	if( sql_res && (sql_row = mysql_fetch_row(sql_res)) )
-	{
-		status->mer_id      = atoi(sql_row[0]);
-		status->arch_calls  = atoi(sql_row[1]);
-		status->arch_faith  = atoi(sql_row[2]);
-		status->spear_calls = atoi(sql_row[3]);
-		status->spear_faith = atoi(sql_row[4]);
-		status->sword_calls = atoi(sql_row[5]);
-		status->sword_faith = atoi(sql_row[6]);
-	}
-	if( sql_res )
-		mysql_free_result(sql_res);
-
-	return true;
-}
-
-bool mercenary_owner_tosql(int char_id, struct mmo_charstatus *status)
-{
-	sprintf(tmp_sql, "REPLACE INTO `mercenary_owner` (`char_id`, `merc_id`, `arch_calls`, `arch_faith`, `spear_calls`, `spear_faith`, `sword_calls`, `sword_faith`) VALUES ('%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d')",
-		char_id, status->mer_id, status->arch_calls, status->arch_faith, status->spear_calls, status->spear_faith, status->sword_calls, status->sword_faith);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-		return false;
-	}
-
-	return true;
-}
-
 bool mercenary_owner_delete(int char_id)
 {
 	sprintf(tmp_sql, "DELETE FROM `mercenary_owner` WHERE `char_id` = '%d'", char_id);

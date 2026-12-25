@@ -131,7 +131,8 @@ int mapif_save_homunculus(int fd, int account_id, struct s_homunculus *hd)
 	}
 	else
 	{
-		flag = mapif_save_homunculus_skills(hd);
+		if (flag) // else the failed save would be reported as good
+			flag = mapif_save_homunculus_skills(hd);
 		mapif_saved_homunculus(fd, account_id, flag);
 	}
 	return flag;
@@ -153,12 +154,14 @@ int mapif_load_homunculus(int fd){
 		return 0;
 	}
 	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res!=NULL && mysql_num_rows(sql_res)>0) {
+	if (sql_res == NULL)
+		return 0; // DB error: no answer, the homunculus just does not come (an empty one was sent)
+	if (mysql_num_rows(sql_res)>0) {
 		sql_row = mysql_fetch_row(sql_res);
 
 		homun_pt->hom_id = RFIFOL(fd,6) ; //RFIFOL(fd,2);
 		homun_pt->class_ = atoi(sql_row[2]);
-		strncpy(homun_pt->name, sql_row[3], NAME_LENGTH);
+		safestrncpy(homun_pt->name, sql_row[3], NAME_LENGTH);
 		homun_pt->char_id = atoi(sql_row[1]);
 		homun_pt->level = atoi(sql_row[4]);
 		homun_pt->exp = atoi(sql_row[5]);
@@ -197,14 +200,14 @@ int mapif_load_homunculus(int fd){
 		return 0;
 	}
 	sql_res = mysql_store_result(&mysql_handle);
-         if(sql_res){
-	while((sql_row = mysql_fetch_row(sql_res))){
-						i = (atoi(sql_row[0])-HM_SKILLBASE-1);
-						if (i < 0 || i >= MAX_HOMUNSKILL) continue; //skip corrupt/out-of-range skill ids
-						homun_pt->hskill[i].id = atoi(sql_row[0]);
-                        homun_pt->hskill[i].lv = atoi(sql_row[1]);
-                 }
-         }
+	if (sql_res == NULL)
+		return 0; // without its skills it would be saved without them
+	while ((sql_row = mysql_fetch_row(sql_res))) {
+		i = (atoi(sql_row[0])-HM_SKILLBASE-1);
+		if (i < 0 || i >= MAX_HOMUNSKILL) continue; //skip corrupt/out-of-range skill ids
+		homun_pt->hskill[i].id = atoi(sql_row[0]);
+		homun_pt->hskill[i].lv = atoi(sql_row[1]);
+	}
 
 	mysql_free_result(sql_res);
 
@@ -289,7 +292,7 @@ int inter_homunculus_parse_frommap(int fd){
 	switch(RFIFOW(fd, 0)){
 	case 0x3090: mapif_parse_CreateHomunculus(fd); break;
 	case 0x3091: mapif_load_homunculus(fd); break;
-	case 0x3092: mapif_save_homunculus(fd, RFIFOW(fd,4), (struct s_homunculus*) RFIFOP(fd, 8)); break;
+	case 0x3092: mapif_save_homunculus(fd, RFIFOL(fd,4), (struct s_homunculus*) RFIFOP(fd, 8)); break;
 	case 0x3093: mapif_delete_homunculus(fd); break;  // doesn't need to be parse, very simple packet...
 	case 0x3094: mapif_rename_homun(fd, RFIFOL(fd, 2), RFIFOL(fd, 6), RFIFOP(fd, 10)); break;
 	default:

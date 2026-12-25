@@ -104,8 +104,9 @@ int mapif_parse_quest_save(int fd)
 	RFIFOHEAD(fd);
 	memset(qd_new, 0, sizeof(qd_new));
 	memset(qd_old, 0, sizeof(qd_old));
+	new_n = cap_value(new_n, 0, MAX_PC_QUESTS);
 	if( new_n )
-		memcpy(&qd_new, RFIFOP(fd,8), RFIFOW(fd,2)-8);
+		memcpy(&qd_new, RFIFOP(fd,8), new_n*sizeof(struct quest));
 	old_n = mapif_quests_fromsql(char_id, qd_old);
 	if( old_n < 0 )
 	{ // the stored log can't be read: change nothing (diffing against "no entries" would add them all again)

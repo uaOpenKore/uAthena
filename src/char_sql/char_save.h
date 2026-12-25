@@ -3,7 +3,7 @@
 
 // [csave] Character-server saves off the main loop (S. 2026-12-07).
 //
-// The saves the map-servers send (character 0x2b01, variables 0x3004, pet 0x3082) used to run their SQL on the
+// The saves the map-servers send (character 0x2b01, variables 0x3004, pet 0x3082, since 2026-12-25 storage 0x3011 and guild storage 0x3019) used to run their SQL on the
 // game thread: when the shared MariaDB was slow (prod 6.12 14-21 h: 93 saves of 0.2-0.6 s) the whole char-server
 // waited, and with it every login and map change. Now each save is a job on one "save lane": a worker thread with
 // its own DB connection runs the jobs strictly in the order they were submitted (FIFO).
@@ -50,7 +50,8 @@ struct csave_job;
 typedef int  (*csave_work_fn)(struct csql* c, struct csave_job* j);	// 0 = ok
 typedef void (*csave_done_fn)(struct csave_job* j, int latest);	// must aFree(j) (and its data)
 
-enum { CSAVE_KEY_CHAR = 1, CSAVE_KEY_CHARREG, CSAVE_KEY_ACCREG, CSAVE_KEY_PET };
+enum { CSAVE_KEY_CHAR = 1, CSAVE_KEY_CHARREG, CSAVE_KEY_ACCREG, CSAVE_KEY_PET, CSAVE_KEY_STORAGE, CSAVE_KEY_GSTORAGE,
+	CSAVE_KEY_LAST = CSAVE_KEY_GSTORAGE };
 
 struct csave_job {
 	int account_id, char_id;	// what csave_wait_account / csave_wait_char wait for (0 = none)

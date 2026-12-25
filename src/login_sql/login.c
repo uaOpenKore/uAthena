@@ -14,6 +14,7 @@
 #include "../common/malloc.h"
 #include "../common/strlib.h"
 #include "../common/showmsg.h"
+#include "../common/regparse.h"
 #include "../common/version.h"
 #include "../common/random.h"
 #include "../common/md5calc.h"
@@ -870,14 +871,14 @@ int mmo_auth_new(struct mmo_account* account, char sex)
 	if(mysql_query(&mysql_handle, tmpsql)){
 		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		return 1; //Return Incorrect user/pass?
+		return 3; // the DB, not the password: 1 would count as a wrong password and could ban the address
 	}
 
 	sql_res = mysql_store_result(&mysql_handle);
 	if(sql_res == NULL){
 		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		return 1;
+		return 3;
 	}
 	if(mysql_num_rows(sql_res) > 0){
 		mysql_free_result(sql_res);
@@ -896,15 +897,15 @@ int mmo_auth_new(struct mmo_account* account, char sex)
 	else
 		strcpy(user_password, esc_passwd);
 
-	ShowInfo("New account: user: %s with passwd: %s sex: %c\n", account->userid, user_password, sex);
+	ShowInfo("New account: user: %s sex: %c\n", account->userid, sex); // the password is never logged
 
 	sprintf(tmpsql, "INSERT INTO `%s` (`%s`, `%s`, `sex`, `email`) VALUES ('%s', '%s', '%c', '%s')", login_db, login_db_userid, login_db_user_pass, esc_userid, user_password, sex, "a@a.com");
 
 	if(mysql_query(&mysql_handle, tmpsql)){
 		//Failed to insert new acc :/
 		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-		return 1;
+		ShowError("The account '%s' could not be created.\n", account->userid); // not the query: it holds the password
+		return 3;
 	}
 
 	// [counters] an account id is also the player's id on the map: it must stay below END_ACCOUNT_NUM (1,000M; the
@@ -1019,14 +1020,16 @@ int mmo_auth(struct mmo_account* account, int fd)
 		char r_ip[16];
 		char ip_dnsbl[256];
 		char *dnsbl_serv;
+		char servs[sizeof(login_config.dnsbl_servs)]; // strtok cuts the list: with the config itself only the first login was checked against all servers
 		bool matched = false;
 
 		sprintf(r_ip, "%d.%d.%d.%d", sin_addr[0], sin_addr[1], sin_addr[2], sin_addr[3]);
 
-		for (dnsbl_serv = strtok(login_config.dnsbl_servs,","); dnsbl_serv != NULL; dnsbl_serv = strtok(NULL,","))
+		safestrncpy(servs, login_config.dnsbl_servs, sizeof(servs));
+		for (dnsbl_serv = strtok(servs,","); dnsbl_serv != NULL; dnsbl_serv = strtok(NULL,","))
 		{
 			if (!matched) {
-				sprintf(ip_dnsbl, "%s.%s", r_ip, dnsbl_serv);
+				snprintf(ip_dnsbl, sizeof(ip_dnsbl), "%s.%s", r_ip, dnsbl_serv);
 				if(host2ip(ip_dnsbl))
 					matched = true;
 			}
@@ -1071,7 +1074,7 @@ retry_lookup:
 	sql_res = mysql_store_result(&mysql_handle) ;
 	if (!sql_res) {
 		ShowError("mmo_auth DB result error ! \n");
-		return 0;
+		return 3; // refused; 0 (no such account) counted as a failed password
 	}
 	sql_row = mysql_fetch_row(sql_res);
 	if (!sql_row) {
@@ -1137,8 +1140,8 @@ retry_lookup:
 	if (!check_password(session[fd]->session_data, account->passwdenc, user_password, password))
 	{
 		// [authguard] the account's real password is never logged (S. 2026-11-21: it was, in plain text)
-		ShowInfo("Invalid password (account: %s, received pass: %s, ip: %s)" RETCODE,
-		         account->userid, (account->passwdenc) ? "[MD5]" : account->passwd, ip);
+		// nor the one typed: it is mostly the real one with a typo, or the player's password from another place
+		ShowInfo("Invalid password (account: %s, ip: %s)" RETCODE, account->userid, ip);
 		return 1; // 1 = Incorrect Password
 	}
 
@@ -1160,6 +1163,8 @@ retry_lookup:
 			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
 		}
+		if (state == 7)
+			state = 0; // the ban is over: this login goes on (it was refused once more)
 	}
 
 	if (state)
@@ -1348,6 +1353,7 @@ int parse_fromchar(int fd)
 				WFIFOSET(fd,51);
 			} else {
 				WFIFOHEAD(fd,51);
+				memset(WFIFOP(fd,0), 0, 51);
 				WFIFOW(fd,0) = 0x2713;
 				WFIFOL(fd,2) = account_id;
 				WFIFOB(fd,6) = 1;
@@ -1370,10 +1376,7 @@ int parse_fromchar(int fd)
 				server[id].users = RFIFOL(fd,2);
 				sprintf(tmpsql,"UPDATE `sstatus` SET `user` = '%d' WHERE `index` = '%d'", server[id].users, id);
 				// query
-				if (mysql_query(&mysql_handle, tmpsql)) {
-					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				}
+				login_write(tmpsql);
 			}
 			// send some answer
 			WFIFOHEAD(fd,6);
@@ -1628,7 +1631,7 @@ int parse_fromchar(int fd)
 			if (RFIFOREST(fd) < 4 || RFIFOREST(fd) < RFIFOW(fd,2))
 				return 0;
 			if (RFIFOL(fd,4) > 0) {
-				int acc,p,j,len;
+				int acc,p,j,ok;
 				char str[32];
 				char temp_str[64]; //Needs twice as much space as the original string.
 				char temp_str2[512];
@@ -1636,26 +1639,28 @@ int parse_fromchar(int fd)
 				unsigned char *buf;
 				acc = RFIFOL(fd,4);
 				buf = (unsigned char*)aCalloc(RFIFOW(fd,2)+1, sizeof(unsigned char));
-				//Delete all global account variables....
-				sprintf(tmpsql,"DELETE FROM `%s` WHERE `type`='1' AND `account_id`='%d';",reg_db,acc);
-				if(mysql_query(&mysql_handle, tmpsql)) {
+				// The old list goes and the new one comes in one transaction: a DB error in between left the account without its variables.
+				ok = !mysql_query(&mysql_handle, "START TRANSACTION");
+				if (ok) {
+					sprintf(tmpsql,"DELETE FROM `%s` WHERE `type`='1' AND `account_id`='%d';",reg_db,acc);
+					ok = !mysql_query(&mysql_handle, tmpsql);
+				}
+				for (j = 0, p = 13; ok && j < ACCOUNT_REG2_NUM && regparse_next((const char*)RFIFOP(fd,0), RFIFOW(fd,2), &p,
+					str, sizeof(str), value, sizeof(value)); j++) {
+					sprintf(tmpsql,"INSERT INTO `%s` (`type`, `account_id`, `str`, `value`) VALUES ( 1 , '%d' , '%s' , '%s');",  reg_db, acc, jstrescapecpy(temp_str,str), jstrescapecpy(temp_str2,value));
+					ok = !mysql_query(&mysql_handle, tmpsql);
+					if (!ok && mysql_errno(&mysql_handle) == 1062) { // the name is taken by a variable of another type: only this one is left out
+						ShowWarning("The ## variable '%s' of account %d is not saved: %s\n", str, acc, mysql_error(&mysql_handle));
+						ok = 1;
+					}
+				}
+				if (ok)
+					ok = !mysql_query(&mysql_handle, "COMMIT");
+				if (!ok) {
 					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				}
-				//Proceed to insert them....
-				for(j=0,p=13;j<ACCOUNT_REG2_NUM && p<RFIFOW(fd,2);j++){
-					sscanf(RFIFOP(fd,p), "%31c%n",str,&len);
-					str[len]='\0';
-					p +=len+1; //+1 to skip the '\0' between strings.
-					sscanf(RFIFOP(fd,p), "%255c%n",value,&len);
-					value[len]='\0';
-					p +=len+1;
-
-					sprintf(tmpsql,"INSERT INTO `%s` (`type`, `account_id`, `str`, `value`) VALUES ( 1 , '%d' , '%s' , '%s');",  reg_db, acc, jstrescapecpy(temp_str,str), jstrescapecpy(temp_str2,value));
-					if(mysql_query(&mysql_handle, tmpsql)) {
-						ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-						ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-					}
+					ShowError("The ## variables of account %d were not saved, the stored ones stay.\n", acc);
+					mysql_query(&mysql_handle, "ROLLBACK");
 				}
 
 				// Send to char
@@ -1810,7 +1815,7 @@ int parse_fromchar(int fd)
 		} // switch
 	} // while
 
-	RFIFOSKIP(fd,RFIFOREST(fd));
+	RFIFOFLUSH(fd); // one byte of the next packet can be here already: it stays (skipped, it put the stream out of step)
 	return 0;
 }
 
@@ -1897,6 +1902,7 @@ int parse_login(int fd)
 			if (login_config.ipban && login_ip_ban_check(ipl))
 			{
 				WFIFOHEAD(fd,23);
+				memset(WFIFOP(fd,0), 0, 23);
 				WFIFOW(fd,0) = 0x6a;
 				WFIFOB(fd,2) = 3; // 3 = Rejected from Server
 				WFIFOSET(fd,23);
@@ -1976,7 +1982,7 @@ int parse_login(int fd)
 						WFIFOL(fd,8) = account.account_id;
 						WFIFOL(fd,12) = account.login_id2;
 						WFIFOL(fd,16) = 0; // in old version, that was for ip (not more used)
-						//memcpy(WFIFOP(fd,20), account.lastlogin, 24); // in old version, that was for name (not more used)
+						memset(WFIFOP(fd,20), 0, 26); // lastlogin.24B and 2 more, not used
 						WFIFOB(fd,46) = account.sex;
 						WFIFOSET(fd,47+32*server_num);
 						if (auth_fifo_pos >= AUTH_FIFO_SIZE)
@@ -2053,14 +2059,6 @@ int parse_login(int fd)
 					//result = 5;
 				}
 
-				sprintf(tmpsql,"SELECT `ban_until` FROM `%s` WHERE `%s` = %s '%s'",login_db, login_db_userid, login_config.case_sensitive ? "BINARY" : "", t_uid);
-				if(mysql_query(&mysql_handle, tmpsql)) {
-					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				}
-				sql_res = mysql_store_result(&mysql_handle) ;
-				sql_row = sql_res?mysql_fetch_row(sql_res):NULL;
-
 				//cannot connect login failed
 				WFIFOHEAD(fd,23);
 				memset(WFIFOP(fd,0), '\0', 23);
@@ -2069,7 +2067,16 @@ int parse_login(int fd)
 				WFIFOB(fd,2) = (uint8)(result == 0 && login_config.hide_unknown_account ? 1 : result);
 				if (result == 6) { // 6 = Your are Prohibited to log in until %s
 					char tmpstr[20];
-					time_t ban_until_time = (sql_row) ? atol(sql_row[0]) : 0;
+					time_t ban_until_time = 0;
+					sprintf(tmpsql,"SELECT `ban_until` FROM `%s` WHERE `%s` = %s '%s'",login_db, login_db_userid, login_config.case_sensitive ? "BINARY" : "", t_uid);
+					if (mysql_query(&mysql_handle, tmpsql) || (sql_res = mysql_store_result(&mysql_handle)) == NULL) {
+						ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
+						ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
+					} else {
+						if ((sql_row = mysql_fetch_row(sql_res)) != NULL)
+							ban_until_time = atol(sql_row[0]);
+						mysql_free_result(sql_res);
+					}
 					if (playlimit_block_shown > ban_until_time) // [playlimit] the in-memory refusal
 						ban_until_time = playlimit_block_shown;
 					playlimit_block_shown = 0;
@@ -2077,8 +2084,6 @@ int parse_login(int fd)
 					strncpy(WFIFOP(fd,3), tmpstr, 20); // ban timestamp goes here
 				}
 				WFIFOSET(fd,23);
-
-				if (sql_res) mysql_free_result(sql_res);
 			}
 
 			RFIFOSKIP(fd,packet_len);
@@ -2226,7 +2231,7 @@ int parse_login(int fd)
 		}
 	}
 
-	RFIFOSKIP(fd,RFIFOREST(fd));
+	RFIFOFLUSH(fd); // one byte of the next packet can be here already: it stays (skipped, it put the stream out of step)
 	return 0;
 }
 

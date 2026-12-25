@@ -45,6 +45,8 @@ enum {
 };
 
 int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id,int tableswitch);
+struct csql;
+int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch);
 
 // Loading item rows: a stack above MAX_AMOUNT is split (see char.c).
 struct item_excess { int n; int idx[32]; int rest[32]; };

@@ -15,6 +15,7 @@
 #include "../common/socket.h"
 #include "inter.h"
 #include "int_guild.h"
+#include "int_storage.h"
 #include "char.h"
 
 #define GS_MEMBER_UNMODIFIED 0x00
@@ -498,6 +499,12 @@ struct guild * inter_guild_fromsql(int guild_id)
 	strncpy(g->mes2,sql_row[10],119);
 	g->emblem_len=atoi(sql_row[11]);
 	g->emblem_id=atoi(sql_row[12]);
+	{	// as many bytes as fit and are really there
+		int have = sql_row[13] ? (int)strlen(sql_row[13]) / 2 : 0;
+		g->emblem_len = cap_value(g->emblem_len, 0, (int)sizeof(g->emblem_data));
+		if (g->emblem_len > have)
+			g->emblem_len = have;
+	}
 	for(i=0,pstr=sql_row[13],pEmblemData=g->emblem_data; i < g->emblem_len; i++,pstr+=2){
 		int c1=pstr[0],c2=pstr[1],x1=0,x2=0;
 		if(c1>='0' && c1<='9')
@@ -548,7 +555,7 @@ struct guild * inter_guild_fromsql(int guild_id)
 			m->exp_payper=atoi(sql_row[9]);
 			m->online=atoi(sql_row[10]);
 			m->position = atoi(sql_row[11]);
-			if (m->position >= MAX_GUILDPOSITION) // Fix reduction of MAX_GUILDPOSITION [PoW]
+			if (m->position < 0 || m->position >= MAX_GUILDPOSITION) // Fix reduction of MAX_GUILDPOSITION [PoW]
 				m->position = MAX_GUILDPOSITION - 1;
 
 			strncpy(m->name,sql_row[14],NAME_LENGTH-1);
@@ -577,7 +584,10 @@ struct guild * inter_guild_fromsql(int guild_id)
 	if (sql_res) {
 		for(i=0;((sql_row = mysql_fetch_row(sql_res))&&i<MAX_GUILDPOSITION);i++){
 			int position = atoi(sql_row[1]);
-			struct guild_position *p = &g->position[position];
+			struct guild_position *p;
+			if (position < 0 || position >= MAX_GUILDPOSITION)
+				continue;
+			p = &g->position[position];
 			strncpy(p->name,sql_row[2],NAME_LENGTH-1);
 			p->mode=atoi(sql_row[3]);
 			p->exp_mode=atoi(sql_row[4]);
@@ -723,7 +733,7 @@ int inter_guildcastle_fromsql(int castle_id,struct guild_castle *gc)
 {
 	static int castles_init=0;
 	if (gc==NULL) return 0;
-	if (castle_id==-1) return 0;
+	if (castle_id < 0 || castle_id >= MAX_GUILDCASTLE) return 0;
 
 	if(!castles_init)
 	{
@@ -752,7 +762,12 @@ int inter_guildcastle_fromsql(int castle_id,struct guild_castle *gc)
 	// ARU: This needs to be set even if there are no SQL results
 	gc->castle_id=castle_id;
 	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res!=NULL && mysql_num_rows(sql_res)>0) {
+	if (sql_res == NULL) { // not an empty castle: that one would be cached and saved over the real one
+		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
+		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+		return 0;
+	}
+	if (mysql_num_rows(sql_res)>0) {
 		sql_row = mysql_fetch_row(sql_res);
 		if (sql_row==NULL){
 			mysql_free_result(sql_res);
@@ -963,10 +978,10 @@ int search_guildname(char *str)
 	}
 
 	sql_res = mysql_store_result(&mysql_handle) ;
-	if(sql_res)
-		sql_row = mysql_fetch_row(sql_res);
-
-	guild_id = (sql_row&&sql_res&&sql_row[0])?atoi(sql_row[0]):0;
+	if (sql_res == NULL)
+		return -1; // not known: the row of an older query was read here
+	sql_row = mysql_fetch_row(sql_res);
+	guild_id = (sql_row&&sql_row[0])?atoi(sql_row[0]):0;
 	mysql_free_result(sql_res);
 	return guild_id;
 }
@@ -1635,7 +1650,8 @@ int mapif_parse_GuildChangeMemberInfoShort(int fd,int guild_id,
 int mapif_parse_BreakGuild(int fd,int guild_id)
 {
 	struct guild * g;
-	
+	int i;
+
 	g = inter_guild_fromsql(guild_id);
 	if(g==NULL)
 		return 0;
@@ -1660,11 +1676,11 @@ int mapif_parse_BreakGuild(int fd,int guild_id)
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 	}
 
-	sprintf(tmp_sql,"DELETE FROM `%s` WHERE `guild_id` = '%d'", guild_storage_db, guild_id);
-	if (guild_sql(tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
+	for (i = 0; i < MAX_GUILDCASTLE; i++)
+		if (castles[i].guild_id == guild_id)
+			castles[i].castle_id = -1; // read again: the cached castle still belonged to the broken guild
+
+	inter_guild_storage_delete(guild_id); // with a save of it that is queued or failed (it would write the items back)
 
 	sprintf(tmp_sql,"DELETE FROM `%s` WHERE `guild_id` = '%d' OR `alliance_id` = '%d'", guild_alliance_db, guild_id, guild_id);
 	if (guild_sql(tmp_sql)) {

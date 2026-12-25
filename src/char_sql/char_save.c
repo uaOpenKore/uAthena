@@ -24,7 +24,7 @@
 static ACharLane* lane = NULL;
 static struct dbt* pend_char = NULL;	// char_id -> jobs in flight
 static struct dbt* pend_acc = NULL;	// account_id -> jobs in flight
-static struct dbt* last_seq[CSAVE_KEY_PET + 1];	// key -> seq of the newest job with that key
+static struct dbt* last_seq[CSAVE_KEY_LAST + 1];	// key -> seq of the newest job with that key
 static unsigned int seq_counter = 0;
 static int pend_total = 0;
 static unsigned int m_submitted = 0, m_failed = 0, m_waits = 0;
@@ -125,7 +125,7 @@ static void csave_finish(struct csave_job* j)
 	pend_add(pend_char, j->char_id, -1);
 	pend_add(pend_acc, j->account_id, -1);
 	pend_total--;
-	if (j->key_kind > 0 && j->key_kind <= CSAVE_KEY_PET && last_seq[j->key_kind]) {
+	if (j->key_kind > 0 && j->key_kind <= CSAVE_KEY_LAST && last_seq[j->key_kind]) {
 		unsigned int last = (unsigned int)(uintptr_t)idb_get(last_seq[j->key_kind], j->key);
 		latest = (last == j->seq);
 		if (latest)
@@ -196,7 +196,7 @@ static void csave_dbs(void)
 		return;
 	pend_char = db_alloc(__FILE__, __LINE__, DB_INT, DB_OPT_BASE, sizeof(int));
 	pend_acc = db_alloc(__FILE__, __LINE__, DB_INT, DB_OPT_BASE, sizeof(int));
-	for (k = 1; k <= CSAVE_KEY_PET; k++)
+	for (k = 1; k <= CSAVE_KEY_LAST; k++)
 		last_seq[k] = db_alloc(__FILE__, __LINE__, DB_INT, DB_OPT_BASE, sizeof(int));
 }
 
@@ -211,7 +211,7 @@ void csave_submit(struct csave_job* j)
 	pend_add(pend_acc, j->account_id, 1);
 	pend_total++;
 	m_submitted++;
-	if (j->key_kind > 0 && j->key_kind <= CSAVE_KEY_PET && last_seq[j->key_kind])
+	if (j->key_kind > 0 && j->key_kind <= CSAVE_KEY_LAST && last_seq[j->key_kind])
 		idb_put(last_seq[j->key_kind], j->key, (void*)(uintptr_t)j->seq);
 	if (lane && acl_submit(lane, j))
 		return;
@@ -258,7 +258,7 @@ static int cond_key(int kind, int key) { return csave_pending_key(kind, key); }
 
 int csave_pending_key(int kind, int key)
 {
-	if (kind <= 0 || kind > CSAVE_KEY_PET || last_seq[kind] == NULL)
+	if (kind <= 0 || kind > CSAVE_KEY_LAST || last_seq[kind] == NULL)
 		return 0;
 	return idb_get(last_seq[kind], key) != NULL;
 }
@@ -286,7 +286,7 @@ void csave_init(const char* ip, const char* user, const char* pw, const char* db
 	add_timer_func_list(csave_poll_timer, "csave_poll_timer");
 	if (socket_watch_fd(acl_wake_fd(lane), csave_lane_wake) != 0)
 		add_timer_interval(gettick() + 20, csave_poll_timer, 0, 0, 20);
-	ShowStatus("csave: character, variable and pet saves run on their own DB connection.\n");
+	ShowStatus("csave: character, variable, pet and storage saves run on their own DB connection.\n");
 }
 
 void csave_final(void)
@@ -302,6 +302,6 @@ void csave_final(void)
 	}
 	if (pend_char) { pend_char->destroy(pend_char, NULL); pend_char = NULL; }
 	if (pend_acc) { pend_acc->destroy(pend_acc, NULL); pend_acc = NULL; }
-	for (k = 1; k <= CSAVE_KEY_PET; k++)
+	for (k = 1; k <= CSAVE_KEY_LAST; k++)
 		if (last_seq[k]) { last_seq[k]->destroy(last_seq[k], NULL); last_seq[k] = NULL; }
 }
