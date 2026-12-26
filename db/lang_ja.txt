@@ -131356,3 +131356,21 @@ Adventurer's guide	冒険の案内
 Special quests	特別なクエスト
 Quests with rewards	報酬のあるクエスト
 Our features	このサーバーの特色
+I change what others see on you. The item itself and its bonuses stay the same.	私は他人から見えるあなたの姿を変えます。アイテム自体とボーナスはそのままです。
+What shall we change?	何を変えましょうか？
+Headgear	頭装備
+Glasses and masks	メガネと仮面
+The artifact in your mouth	口のアーティファクト
+You wear nothing on your head. Put on any headgear and come back.	頭に何も装備していませんね。何か頭装備をつけてから戻ってきてください。
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	目に何も装備していませんね。メガネか仮面をつけてから戻ってきてください。
+Search by name	名前で検索
+Choose by the first letter	頭文字で選ぶ
+Show all	すべて表示
+Write a part of the item name in English, for example: hat	アイテム名の一部を英語で入力してください。例: hat
+Done. You look the way you did before you met me.	できました。私に会う前の見た目に戻りました。
+I know nothing with such a name.	そのような名前のものは知りません。
+Look at yourself. Do you like it?	ご自分の姿を見てください。気に入りましたか？
+Show me others	他のものを見せて
+Leave everything as it was	すべて元のままにする
+It is yours. The look stays even if you put on something else there. Come back to change it.	これはあなたのものです。そこに別のものを装備しても見た目は残ります。変えたくなったらまた来てください。
+As you wish. Nothing has changed.	お望みどおりに。何も変わっていません。

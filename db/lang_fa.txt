@@ -126869,3 +126869,21 @@ Adventurer's guide	راهنمای ماجراجوها
 Special quests	کوئست‌های ویژه
 Quests with rewards	کوئست‌های جایزه‌دار
 Our features	ویژگی‌های ما
+I change what others see on you. The item itself and its bonuses stay the same.	من چیزی را که دیگران روی تو می‌بینند تغییر می‌دهم. خود آیتم و پاداش‌هایش همان می‌ماند.
+What shall we change?	چه چیزی را تغییر دهیم؟
+Headgear	کلاه
+Glasses and masks	عینک‌ها و نقاب‌ها
+The artifact in your mouth	شیء جادویی در دهانت
+You wear nothing on your head. Put on any headgear and come back.	چیزی روی سرت نیست. هر کلاهی که داری بپوش و برگرد.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	چیزی روی چشم‌هایت نیست. یک عینک یا نقاب بزن و برگرد.
+Search by name	جستجو با نام
+Choose by the first letter	انتخاب با حرف اول
+Show all	نمایش همه
+Write a part of the item name in English, for example: hat	بخشی از نام آیتم را به انگلیسی بنویس، برای مثال: hat
+Done. You look the way you did before you met me.	تمام شد. ظاهرت همان است که پیش از دیدن من بود.
+I know nothing with such a name.	چیزی با این نام نمی‌شناسم.
+Look at yourself. Do you like it?	به خودت نگاه کن. می‌پسندی؟
+Show me others	بقیه را نشانم بده
+Leave everything as it was	همه چیز همان‌طور که بود بماند
+It is yours. The look stays even if you put on something else there. Come back to change it.	مال توست. حتی اگر چیز دیگری آنجا بپوشی، این ظاهر می‌ماند. برای تغییرش برگرد.
+As you wish. Nothing has changed.	هر طور میل توست. چیزی تغییر نکرد.

@@ -132858,3 +132858,21 @@ Special quests	Особливі квести
 Quests with rewards	Квести з нагородами
 Our features	Наші особливості
 ~f::I will tell you everything about our world, so that you never get lost!	Я розповім тобі все про наш світ, щоб ти не заблукала!
+I change what others see on you. The item itself and its bonuses stay the same.	Я змінюю те, що бачать на тобі інші. Сам предмет і його бонуси лишаються ті самі.
+What shall we change?	Що змінимо?
+Headgear	Головний убір
+Glasses and masks	Окуляри й маски
+The artifact in your mouth	Артефакт у роті
+You wear nothing on your head. Put on any headgear and come back.	У тебе нічого немає на голові. Надінь будь-який головний убір і повертайся.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	У тебе нічого немає на очах. Надінь будь-які окуляри чи маску й повертайся.
+Search by name	Пошук за назвою
+Choose by the first letter	Вибрати за першою літерою
+Show all	Показати все
+Write a part of the item name in English, for example: hat	Напиши частину назви предмета англійською, наприклад: hat
+Done. You look the way you did before you met me.	Готово. Твій вигляд знову такий, як до нашої зустрічі.
+I know nothing with such a name.	Я не знаю нічого з такою назвою.
+Look at yourself. Do you like it?	Поглянь на себе. Подобається?
+Show me others	Покажи інші
+Leave everything as it was	Залишити все як було
+It is yours. The look stays even if you put on something else there. Come back to change it.	Тепер це твоє. Вигляд збережеться, навіть якщо надіти туди щось інше. Повертайся, щоб змінити його.
+As you wish. Nothing has changed.	Як забажаєш. Нічого не змінилося.

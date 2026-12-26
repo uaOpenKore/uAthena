@@ -130346,3 +130346,21 @@ Adventurer's guide	冒險者指南
 Special quests	特別任務
 Quests with rewards	有獎勵的任務
 Our features	我們的特色
+I change what others see on you. The item itself and its bonuses stay the same.	我能改變別人看到的你的樣子。道具本身和它的加成保持不變。
+What shall we change?	我們要改變什麼？
+Headgear	頭飾
+Glasses and masks	眼鏡和面具
+The artifact in your mouth	你嘴裡的神器
+You wear nothing on your head. Put on any headgear and come back.	你頭上什麼也沒戴。隨便戴一件頭飾再來吧。
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	你眼睛上什麼也沒戴。隨便戴一副眼鏡或面具再來吧。
+Search by name	依名稱搜尋
+Choose by the first letter	依首字母選擇
+Show all	顯示全部
+Write a part of the item name in English, for example: hat	用英文寫出道具名稱的一部分，例如：hat
+Done. You look the way you did before you met me.	好了。你的外觀恢復到遇見我之前的樣子了。
+I know nothing with such a name.	我不知道有這個名稱的東西。
+Look at yourself. Do you like it?	看看你自己。喜歡嗎？
+Show me others	給我看看別的
+Leave everything as it was	保持原樣
+It is yours. The look stays even if you put on something else there. Come back to change it.	它是你的了。即使你在那裡換上別的裝備，這個外觀也會保留。想改變就再來找我。
+As you wish. Nothing has changed.	隨你。什麼都沒有改變。

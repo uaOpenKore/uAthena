@@ -7419,6 +7419,15 @@ static void pc_streak_equipchange(struct map_session_data *sd, int n, int pos)
 // ?
 //
 /*==========================================
+ * [headlook] The look the Entity Stylist gave to what is worn there, or its own one.
+ *------------------------------------------*/
+static int pc_headlook(struct map_session_data* sd, const char* reg, int look)
+{
+	int v = pc_readglobalreg(sd, reg);
+	return v > 0 ? v : look;
+}
+
+/*==========================================
  * ACe?
  *------------------------------------------*/
 /// [rentmarket] Rented items can't be worn in a castle during the War of Emperium (forum tid=253).
@@ -7554,14 +7563,14 @@ int pc_equipitem(struct map_session_data *sd,int n,int req_pos)
 	}
 	if(pos & EQP_HEAD_TOP) {
 		if(id)
-			sd->status.head_top = id->look;
+			sd->status.head_top = pc_headlook(sd, "look_top", id->look);
 		else
 			sd->status.head_top = 0;
 		clif_changelook(&sd->bl,LOOK_HEAD_TOP,sd->status.head_top);
 	}
 	if(pos & EQP_HEAD_MID) {
 		if(id && !(pos&EQP_HEAD_TOP))
-			sd->status.head_mid = id->look;
+			sd->status.head_mid = pc_headlook(sd, "look_mid", id->look);
 		else
 			sd->status.head_mid = 0;
 		clif_changelook(&sd->bl,LOOK_HEAD_MID,sd->status.head_mid);

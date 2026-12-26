@@ -127474,3 +127474,21 @@ Adventurer's guide	모험 안내
 Special quests	특별한 퀘스트
 Quests with rewards	보상이 있는 퀘스트
 Our features	우리만의 특징
+I change what others see on you. The item itself and its bonuses stay the same.	나는 다른 사람들에게 보이는 네 모습을 바꾼다. 아이템 자체와 보너스는 그대로다.
+What shall we change?	무엇을 바꿀까?
+Headgear	투구
+Glasses and masks	안경과 가면
+The artifact in your mouth	입에 문 아티팩트
+You wear nothing on your head. Put on any headgear and come back.	머리에 아무것도 쓰지 않았군. 아무 투구나 쓰고 다시 와라.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	눈에 아무것도 쓰지 않았군. 안경이나 가면을 쓰고 다시 와라.
+Search by name	이름으로 검색
+Choose by the first letter	첫 글자로 선택
+Show all	모두 보기
+Write a part of the item name in English, for example: hat	아이템 이름의 일부를 영어로 써라. 예: hat
+Done. You look the way you did before you met me.	끝났다. 나를 만나기 전의 모습으로 돌아왔다.
+I know nothing with such a name.	그런 이름의 물건은 모른다.
+Look at yourself. Do you like it?	네 모습을 봐라. 마음에 드나?
+Show me others	다른 것을 보여 줘
+Leave everything as it was	모두 원래대로 두기
+It is yours. The look stays even if you put on something else there. Come back to change it.	이제 네 것이다. 그 자리에 다른 것을 착용해도 모습은 유지된다. 바꾸고 싶으면 다시 와라.
+As you wish. Nothing has changed.	원하는 대로. 아무것도 바뀌지 않았다.
