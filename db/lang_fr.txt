@@ -121972,7 +121972,6 @@ Knuckle's	Poings américains
 Mace's	Masses
 Whips	Fouets
 Wands	Baguettes
-This is what we have to offer. All Cards are 300T	Voilà ce que nous avons à offrir. Toutes les cartes sont à 300T
 [Wizard Hat Dude]	[Type au Wizard Hat]
 Huh! What do you want?	Hein ! Qu'est-ce que tu veux ?
 Ohh, I see, you want me to make you something.	Ohh, je vois, tu veux que je te fabrique quelque chose.

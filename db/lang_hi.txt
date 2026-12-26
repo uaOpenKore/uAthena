@@ -122473,7 +122473,6 @@ Katar's	Katar
 Knuckle's	Knuckle
 Mace's	गदाएँ
 Whips	चाबुक
-This is what we have to offer. All Cards are 300T	हमारे पास देने को यह है। सारे Cards 300T के हैं
 [Wizard Hat Dude]	[Wizard Hat वाला भाई]
 Huh! What do you want?	हूँ! क्या चाहिए?
 Ohh, I see, you want me to make you something.	ओह, समझा, तुम चाहते हो कि मैं तुम्हारे लिए कुछ बनाऊँ।

@@ -121078,7 +121078,6 @@ Katar's	Katarer
 Knuckle's	Knoer
 Mace's	Køller
 Whips	Piske
-This is what we have to offer. All Cards are 300T	Det er, hvad vi har at byde på. Alle Cards koster 300T
 [Wizard Hat Dude]	[Troldmandshat-fyren]
 Huh! What do you want?	Hva! Hvad vil du?
 Ohh, I see, you want me to make you something.	Åh, jeg forstår, du vil have mig til at lave noget til dig.

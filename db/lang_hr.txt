@@ -121369,7 +121369,6 @@ Knuckle's	Boksevi
 Mace's	Buzdovani
 Whips	Bičevi
 Wands	Štapići
-This is what we have to offer. All Cards are 300T	Ovo je ono što nudimo. Sve karte su 300T
 [Wizard Hat Dude]	[Frajer s čarobnjačkim šeširom]
 Huh! What do you want?	Ha! Što hoćeš?
 Ohh, I see, you want me to make you something.	Ohh, vidim, hoćeš da ti nešto napravim.

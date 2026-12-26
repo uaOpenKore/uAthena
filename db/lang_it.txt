@@ -26361,7 +26361,6 @@ Knuckle's	Artigli
 Mace's	Mazze
 Whips	Fruste
 Wands	Bacchette
-This is what we have to offer. All Cards are 300T	Ecco cosa abbiamo da offrire. Tutte le carte costano 300T.
 Huh! What do you want?	Eh! Cosa vuoi?
 Ohh, I see, you want me to make you something.	Ah, capisco, vuoi che ti faccia qualcosa.
 Well if you want this Wizard Hat here is a list of the items I need you to go out and get them for me:	Se vuoi questo Wizard Hat, ecco la lista degli oggetti che devi procurarmi:

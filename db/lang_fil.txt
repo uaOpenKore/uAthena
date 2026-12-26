@@ -120563,7 +120563,6 @@ Knuckle's	Mga Knuckle
 Mace's	Mga Mace
 Whips	Mga Whip
 Wands	Mga Wand
-This is what we have to offer. All Cards are 300T	Ito ang maiaalok namin. Ang lahat ng Card ay 300T
 [Wizard Hat Dude]	[Lalaki ng Wizard Hat]
 Huh! What do you want?	Ha! Ano ang gusto mo?
 Ohh, I see, you want me to make you something.	Ohh, ganoon pala, gusto mong may gawin ako para sa iyo.
