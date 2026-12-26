@@ -2593,9 +2593,10 @@ OnThanaDead:
 	end;
 }
 
+// Floors 7 and up: the reborn second classes, and the Taekwon line, which has no rebirth (S. 26.12)
 tha_t06,119,120,0	script	thana6-7	45,1,1,{
 
-	if((Class == Job_Lord_Knight) || (Class == Job_High_Priest) || (Class == Job_High_Wizard) || (Class == Job_Whitesmith) || (Class == Job_Sniper) || (Class == Job_Assassin_Cross) || (Class == Job_High_Wizard) || (Class == Job_Lord_Knight2) || (Class == Job_Paladin) || (Class == Job_Champion) || (Class == Job_Professor) || (Class == Job_Stalker) || (Class == Job_Creator) || (Class == Job_Clown) || (Class == Job_Gypsy) || (Class == Job_Paladin2)) warp "thana_step",69,369;
+	if((Class == Job_Lord_Knight) || (Class == Job_High_Priest) || (Class == Job_High_Wizard) || (Class == Job_Whitesmith) || (Class == Job_Sniper) || (Class == Job_Assassin_Cross) || (Class == Job_High_Wizard) || (Class == Job_Lord_Knight2) || (Class == Job_Paladin) || (Class == Job_Champion) || (Class == Job_Professor) || (Class == Job_Stalker) || (Class == Job_Creator) || (Class == Job_Clown) || (Class == Job_Gypsy) || (Class == Job_Paladin2) || (Class == Job_Taekwon) || (Class == Job_Star_Gladiator) || (Class == Job_Star_Gladiator2) || (Class == Job_Soul_Linker)) warp "thana_step",69,369;
 	else
 	{
 		mes "^3355FFAn overwhelming force";
