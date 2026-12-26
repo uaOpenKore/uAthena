@@ -9150,13 +9150,13 @@ OnTouch:
 		mes "Here,";
 		mes "Come this way.";
 		close2;
-		enablenpc "Mysterious Woman";
+		enablenpc "MysteriousWomanLhz";
 		warp "lhz_fild01",64,223;
 		end;
 	}
 }
 
-lhz_fild01,66,219,4	script	Mysterious Woman	859,{
+lhz_fild01,66,219,4	script	Mysterious Woman::MysteriousWomanLhz	859,{
 
 	if(lhz_boss == 26)
 	{
@@ -9209,7 +9209,7 @@ lhz_fild01,66,219,4	script	Mysterious Woman	859,{
 		mes "them get suspicious of you!";
 		set lhz_boss,27;
 		close2;
-		disablenpc "Mysterious Woman";
+		disablenpc "MysteriousWomanLhz";
 		end;
 	}
 	else if(lhz_boss == 27)
@@ -9247,7 +9247,7 @@ lhz_fild01,66,219,4	script	Mysterious Woman	859,{
 		mes "intel needs to be confirmed...";
 		set lhz_boss,37;
 		close2;
-		disablenpc "Mysterious Woman";
+		disablenpc "MysteriousWomanLhz";
 		end;
 	}
 	else if(lhz_boss < 38)
@@ -9275,7 +9275,7 @@ lhz_fild01,66,219,4	script	Mysterious Woman	859,{
 		set lhz_boss,39;
 		getitem 7343,1;
 		close2;
-		disablenpc "Mysterious Woman";
+		disablenpc "MysteriousWomanLhz";
 		end;
 	}
 	else if(lhz_boss == 39)
@@ -9353,7 +9353,7 @@ lhz_fild01,66,219,4	script	Mysterious Woman	859,{
 		mes "goodbye. Take care...";
 		set lhz_boss,41;
 		close2;
-		disablenpc "Mysterious Woman";
+		disablenpc "MysteriousWomanLhz";
 		end;
 	}
 	else
@@ -9366,7 +9366,7 @@ lhz_fild01,66,219,4	script	Mysterious Woman	859,{
 	}
 
 OnInit:
-	disablenpc "Mysterious Woman";
+	disablenpc "MysteriousWomanLhz";
 	end;
 }
 

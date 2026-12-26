@@ -5643,7 +5643,7 @@ L_StartDialog:
 	}
 
 OnTouch:
-	if (KielHyreQuest <= 50) {
+	if (KielHyreQuest == 50) {
 		goto L_StartDialog;
 	}
 	end;
