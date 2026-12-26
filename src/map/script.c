@@ -42,6 +42,7 @@
 #include "pet.h"
 #include "script.h"
 #include "rental_market.h"
+#include "langdict.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -3710,7 +3711,8 @@ static const struct { const char* code; bool cp1251; } lang_info[] = {
 #define LANG_UK 2
 #define LANG_RU 3
 #define LANG_UTF8_MARK "\xEF\xBB\xBF"	// starts every translation of a UTF-8 dictionary (see script_lang_load)
-static struct dbt* lang_db[LANG_COUNT];	// [l] the dictionary of language l (none for English)
+static struct langdict_keys lang_keys;	// the English texts of all dictionaries, each once (langdict.h)
+static struct langdict lang_dict[LANG_COUNT];	// [l] the dictionary of language l (none for English)
 static int lang_entries[LANG_COUNT];
 // [lang] Entries for one NPC or one gender (S. 2026-12-04: Ukrainian/Russian verbs agree with the player's gender, a
 // line can mean something else to another NPC): "<NPC unique name>::<text>", "~f::<text>" (female player), and both
@@ -3718,9 +3720,8 @@ static int lang_entries[LANG_COUNT];
 static int lang_overrides[LANG_COUNT];
 // [lang] The server's own chat lines are often printf output ("Base Level: 5 ..."): a dictionary entry whose English
 // text has printf specifiers is also a template, matched against such a line, its values put into the translation
-// in the same order. The pointers are the dictionary's own strings.
-struct lang_tmpl { const char* en; const char* tr; };
-static struct lang_tmpl* lang_tmpl[LANG_COUNT];
+// in the same order. Kept: the numbers of these English texts (langdict_key).
+static int* lang_tmpl[LANG_COUNT];
 static int lang_ntmpl[LANG_COUNT], lang_maxtmpl[LANG_COUNT];
 #define LANG_TMPL_ARGS 16
 
@@ -3873,44 +3874,29 @@ static void lang_unescape(char* s)
 	*w = '\0';
 }
 
-static int lang_db_final(DBKey key, void* data, va_list ap)
-{
-	aFree((char*)key.str);
-	aFree(data);
-	return 0;
-}
-
-/// Frees the dictionaries at shutdown (a reload clears them in script_lang_load).
+/// Frees the dictionaries: at shutdown, and before they are read again.
 static void script_lang_free(void)
 {
 	int l;
-	for( l = LANG_EN + 1; l < LANG_COUNT; l++ )
+	langdict_free(&lang_keys, lang_dict, LANG_COUNT);
+	for( l = 0; l < LANG_COUNT; l++ )
 	{
-		if( lang_db[l] != NULL )
-			lang_db[l]->destroy(lang_db[l], lang_db_final);
-		lang_db[l] = NULL;
 		if( lang_tmpl[l] != NULL )
 			aFree(lang_tmpl[l]);
 		lang_tmpl[l] = NULL;
-		lang_ntmpl[l] = lang_maxtmpl[l] = lang_entries[l] = 0;
+		lang_ntmpl[l] = lang_maxtmpl[l] = lang_entries[l] = lang_overrides[l] = 0;
 	}
 }
 
 void script_lang_load(void)
 {
 	int l;
+	script_lang_free();
 	for( l = LANG_EN + 1; l < LANG_COUNT; l++ )
 	{
 		char line[8192], file[64];
 		FILE* fp;
 		int n = 0;
-		if( lang_db[l] == NULL )
-			lang_db[l] = db_alloc(__FILE__, __LINE__, DB_STRING, DB_OPT_BASE, 0);
-		else
-			lang_db[l]->clear(lang_db[l], lang_db_final);
-		lang_entries[l] = 0;
-		lang_ntmpl[l] = 0;	// its pointers were into the dictionary just cleared
-		lang_overrides[l] = 0;
 		snprintf(file, sizeof(file), "db/lang_%s.txt", l == LANG_UK ? "ua" : lang_info[l].code);
 		if( (fp = fopen(file, "r")) == NULL )
 			continue;
@@ -3923,41 +3909,34 @@ void script_lang_load(void)
 			*tab = '\0';
 			lang_unescape(line);
 			lang_unescape(tab + 1);
-			if( line[0] == '\0' || tab[1] == '\0' || strdb_get(lang_db[l], line) )
-				continue;	// the first entry for a text wins
+			if( line[0] == '\0' || tab[1] == '\0' )
+				continue;
 			{
-				char *en = aStrdup(line), *tr;
-				if( lang_info[l].cp1251 )
-					tr = aStrdup(tab + 1);
-				else
-				{	// a UTF-8 translation starts with the UTF-8 BOM: BornRok reads the text it is in as UTF-8 (other
-					// server text is cp1251, and "\xEF\xBB\xBF" = "п»ї" never occurs in it), menus have one per option
-					size_t tl = strlen(tab + 1);
-					tr = (char*)aMalloc(tl + 4);
-					memcpy(tr, LANG_UTF8_MARK, 3);
-					memcpy(tr + 3, tab + 1, tl + 1);
-				}
-				strdb_put(lang_db[l], en, tr);
-				if( strstr(en, "::") != NULL )
+				// a UTF-8 translation starts with the UTF-8 BOM: BornRok reads the text it is in as UTF-8 (other
+				// server text is cp1251, and "\xEF\xBB\xBF" = "п»ї" never occurs in it), menus have one per option
+				int en = langdict_add(&lang_keys, &lang_dict[l], line, lang_info[l].cp1251 ? "" : LANG_UTF8_MARK, tab + 1);
+				if( en < 0 )
+					continue;	// the first entry for a text wins
+				if( strstr(line, "::") != NULL )
 					lang_overrides[l]++;	// an NPC / gender entry: looked up by its key only, never a template
-				else if( lang_is_template(en) )
+				else if( lang_is_template(line) )
 				{
 					if( lang_ntmpl[l] == lang_maxtmpl[l] )
 					{
 						lang_maxtmpl[l] = lang_maxtmpl[l] ? lang_maxtmpl[l] * 2 : 64;
-						RECREATE(lang_tmpl[l], struct lang_tmpl, lang_maxtmpl[l]);
+						RECREATE(lang_tmpl[l], int, lang_maxtmpl[l]);
 					}
-					lang_tmpl[l][lang_ntmpl[l]].en = en;
-					lang_tmpl[l][lang_ntmpl[l]].tr = tr;
-					lang_ntmpl[l]++;
+					lang_tmpl[l][lang_ntmpl[l]++] = en;
 				}
 			}
 			n++;
 		}
 		fclose(fp);
+		langdict_seal(&lang_keys, &lang_dict[l]);
 		lang_entries[l] = n;
 		ShowStatus("Done reading '"CL_WHITE"%d"CL_RESET"' translations in '"CL_WHITE"%s"CL_RESET"'.\n", n, file);
 	}
+	langdict_trim(&lang_keys);
 }
 
 /// Can this player's client show language l? English and the cp1251 ones: every client; the others: a BornRok
@@ -4002,9 +3981,9 @@ const char* script_lang_text(struct map_session_data* sd, const char* text)
 {
 	int l = script_lang_of(sd);
 	const char* t;
-	if( l == LANG_EN || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+	if( l == LANG_EN || lang_entries[l] == 0 || text == NULL || text[0] == '\0' )
 		return text;
-	t = (const char*)strdb_get(lang_db[l], text);
+	t = langdict_get(&lang_keys, &lang_dict[l], text);
 	return t ? t : text;
 }
 
@@ -4014,18 +3993,18 @@ const char* script_lang_chat(struct map_session_data* sd, const char* text, char
 {
 	int l = script_lang_of(sd), i;
 	const char* t;
-	if( l == LANG_EN || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+	if( l == LANG_EN || lang_entries[l] == 0 || text == NULL || text[0] == '\0' )
 		return text;
-	if( (t = (const char*)strdb_get(lang_db[l], text)) != NULL )
+	if( (t = langdict_get(&lang_keys, &lang_dict[l], text)) != NULL )
 		return t;
 	for( i = 0; i < lang_ntmpl[l]; i++ )
 	{
-		const struct lang_tmpl* m = &lang_tmpl[l][i];
+		const char *en = langdict_key(&lang_keys, lang_tmpl[l][i]), *tr = lang_dict[l].text + lang_dict[l].at[lang_tmpl[l][i]];
 		const char* as[LANG_TMPL_ARGS];
 		int al[LANG_TMPL_ARGS], nargs = 0;
-		if( m->en[0] != '%' && m->en[0] != text[0] )
+		if( en[0] != '%' && en[0] != text[0] )
 			continue;	// cheap first-character filter
-		if( lang_match(m->en, text, as, al, 0, &nargs) && lang_fill(m->tr, as, al, nargs, out, outlen) )
+		if( lang_match(en, text, as, al, 0, &nargs) && lang_fill(tr, as, al, nargs, out, outlen) )
 			return out;
 	}
 	return text;
@@ -4036,7 +4015,7 @@ const char* script_lang_chat(struct map_session_data* sd, const char* text, char
 const char* script_lang_npc(struct map_session_data* sd, int npcid, const char* text, char* out, size_t outlen)
 {
 	int l = script_lang_of(sd);
-	if( l == LANG_EN || lang_db[l] == NULL || text == NULL || text[0] == '\0' )
+	if( l == LANG_EN || lang_entries[l] == 0 || text == NULL || text[0] == '\0' )
 		return text;
 	if( lang_overrides[l] > 0 )
 	{
@@ -4046,13 +4025,13 @@ const char* script_lang_npc(struct map_session_data* sd, int npcid, const char* 
 		char key[4200];
 		const char* t;
 		if( npc && female && snprintf(key, sizeof(key), "%s::~f::%s", npc, text) < (int)sizeof(key) &&
-			(t = (const char*)strdb_get(lang_db[l], key)) != NULL )
+			(t = langdict_get(&lang_keys, &lang_dict[l], key)) != NULL )
 			return t;
 		if( npc && snprintf(key, sizeof(key), "%s::%s", npc, text) < (int)sizeof(key) &&
-			(t = (const char*)strdb_get(lang_db[l], key)) != NULL )
+			(t = langdict_get(&lang_keys, &lang_dict[l], key)) != NULL )
 			return t;
 		if( female && snprintf(key, sizeof(key), "~f::%s", text) < (int)sizeof(key) &&
-			(t = (const char*)strdb_get(lang_db[l], key)) != NULL )
+			(t = langdict_get(&lang_keys, &lang_dict[l], key)) != NULL )
 			return t;
 	}
 	return script_lang_chat(sd, text, out, outlen);
