@@ -121129,7 +121129,6 @@ Knuckle's	Knuckles
 Mace's	Knotsen
 Whips	Zwepen
 Wands	Toverstokjes
-This is what we have to offer. All Cards are 300T	Dit is wat we te bieden hebben. Alle kaarten kosten 300T
 [Wizard Hat Dude]	[Kerel met Wizard Hat]
 Huh! What do you want?	Huh! Wat moet je?
 Ohh, I see, you want me to make you something.	Ohh, ik snap het, je wilt dat ik iets voor je maak.

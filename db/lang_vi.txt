@@ -122380,7 +122380,6 @@ Knuckle's	Quyền thủ
 Mace's	Chùy
 Whips	Roi
 Wands	Gậy phép
-This is what we have to offer. All Cards are 300T	Đây là những gì chúng tôi có. Mọi thẻ đều có giá 300T
 [Wizard Hat Dude]	[Gã làm Wizard Hat]
 Huh! What do you want?	Hả! Bạn muốn gì?
 Ohh, I see, you want me to make you something.	Ồ, hiểu rồi, bạn muốn tôi làm cho một thứ.

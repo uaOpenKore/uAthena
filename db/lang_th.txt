@@ -122988,7 +122988,6 @@ Knuckle's	สนับมือ
 Mace's	กระบอง
 Whips	แส้
 Wands	ไม้เท้า
-This is what we have to offer. All Cards are 300T	นี่คือสินค้าที่เรามี การ์ดทุกใบราคา 300T
 [Wizard Hat Dude]	[หนุ่ม Wizard Hat]
 Huh! What do you want?	หา! เจ้าต้องการอะไร?
 Ohh, I see, you want me to make you something.	อ๋อ เข้าใจละ เจ้าอยากให้ข้าทำของให้สินะ

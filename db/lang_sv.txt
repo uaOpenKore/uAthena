@@ -121457,7 +121457,6 @@ Knuckle's	Knogjärn
 Mace's	Klubbor
 Whips	Piskor
 Wands	Trollstavar
-This is what we have to offer. All Cards are 300T	Det här är vad vi har att erbjuda. Alla kort kostar 300T
 [Wizard Hat Dude]	[Killen med Wizard Hat]
 Huh! What do you want?	Hä! Vad vill du?
 Ohh, I see, you want me to make you something.	Ohh, jag förstår, du vill att jag ska tillverka något åt dig.

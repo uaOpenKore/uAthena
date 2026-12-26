@@ -123094,7 +123094,6 @@ Knuckle's	Knuckleها
 Mace's	گرزها
 Whips	شلاق‌ها
 Wands	چوب‌دستی‌ها
-This is what we have to offer. All Cards are 300T	این‌ها چیزهایی است که داریم. همه‌ی کارت‌ها 300T هستند
 [Wizard Hat Dude]	[آقای Wizard Hat]
 Huh! What do you want?	ها! چه می‌خواهی؟
 Ohh, I see, you want me to make you something.	اوه، که این‌طور، می‌خواهی چیزی برایت درست کنم.

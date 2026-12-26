@@ -123019,7 +123019,6 @@ Knuckle's	القبضات
 Mace's	الهراوات
 Whips	السياط
 Wands	الصولجانات السحرية
-This is what we have to offer. All Cards are 300T	هذا ما لدينا لنقدمه. كل البطاقات بسعر 300T
 [Wizard Hat Dude]	[صاحب الـ Wizard Hat]
 Huh! What do you want?	هاه! ماذا تريد؟
 Ohh, I see, you want me to make you something.	أوه، فهمت، تريدني أن أصنع لك شيئًا.

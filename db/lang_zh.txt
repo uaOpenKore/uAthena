@@ -25663,7 +25663,6 @@ Knuckle's	拳套类
 Mace's	钝器类
 Whips	鞭类
 Wands	法杖类
-This is what we have to offer. All Cards are 300T	这些就是我们提供的商品。所有卡片一律 300T
 Huh! What do you want?	哼！你想要什么？
 Ohh, I see, you want me to make you something.	哦哦，我懂了，你想要我帮你做东西。
 Well if you want this Wizard Hat here is a list of the items I need you to go out and get them for me:	嗯，如果你想要这顶 Wizard Hat，这是我需要你去帮我收集的道具清单：

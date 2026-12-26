@@ -26190,54 +26190,53 @@ Knuckle's	Soqueiras
 Mace's	Maças
 Whips	Chicotes
 Wands	Varinhas
-Sabbath - 320	Sabbath - 320
-Slaughter - 320T	Slaughter - 320T
-Tomahawk - 360T	Tomahawk - 360T
-Great Axe - 400T	Great Axe - 400T
-Guillotine - 400T	Guillotine - 400T
-Edge - 260T	Edge - 260T
-Solar Sword - 300T	Solar Sword - 300T
-Caesar's Sword - 340T	Caesar's Sword - 340T
-Nagan - 360T	Nagan - 360T
-Immaterial Sword - 400T	Immaterial Sword - 400T
-Excalibur - 600T	Excalibur - 600T
-Byeollungum - 480T	Byeollungum - 480T
-Talefing - 640T	Talefing - 640T
-Dragon Slayer - 280T	Dragon Slayer - 280T
-Schweizersabel - 400T	Schweizersabel - 400T
-Katzbalger - 600T	Katzbalger - 600T
-Muramasa - 600T	Muramasa - 600T
-Masamune - 800T	Masamune - 800T
-Balmung - 4000T	Balmung - 4000T
-Book of the Burning Sun - 160T	Book of the Burning Sun - 160T
-Book of the Rough Seas - 160T	Book of the Rough Seas - 160T
-Book of the Dry Winds - 160T	Book of the Dry Winds - 160T
-Book of the Ripe Earth - 160T	Book of the Ripe Earth - 160T
-Book of the Revelations - 160T	Book of the Revelations - 160T
-Bible - 200T	Bible - 200T
-Tablet - 240T	Tablet - 240T
-Rudra's Bow - 500T	Rudra's Bow - 500T
-Roguemaster's Bow - 300T	Roguemaster's Bow - 300T
-Katar of the Blazing Rage - 200T	Katar of the Blazing Rage - 200T
-Katar of the Cold Icicle - 200T	Katar of the Cold Icicle - 200T
-Katar of the Piercing Wind - 400T	Katar of the Piercing Wind - 400T
-Katar of the Dusty Thornbush - 200T	Katar of the Dusty Thornbush - 200T
-Sharpened Legbone of Ghoul - 250T	Sharpened Legbone of Ghoul - 250T
-Infiltrator - 500T	Infiltrator - 500T
-Kaiser Knuckle - 250T	Kaiser Knuckle - 250T
-Berserk - 250T	Berserk - 250T
-Spike - 130T	Spike - 130T
-Slash - 180T	Slash - 180T
-Grand Cross - 400T	Grand Cross - 400T
-Quadrille - 250T	Quadrille - 250T
-Mjolnir - 2000T	Mjolnir - 2000T
-Rapture Rose - 100T	Rapture Rose - 100T
-Chemeti - 130T	Chemeti - 130T
-Mighty Staff - 180T	Mighty Staff - 180T
-Wizardry Staff - 300T	Wizardry Staff - 300T
-Bone Wand - 220T	Bone Wand - 220T
-Staff of Soul - 240T	Staff of Soul - 240T
-This is what we have to offer. All Cards are 300T	Isto é o que temos a oferecer. Todas as Cartas custam 300T
+Sabbath - 160T	Sabbath - 160T
+Slaughter - 160T	Slaughter - 160T
+Tomahawk - 180T	Tomahawk - 180T
+Great Axe - 200T	Great Axe - 200T
+Guillotine - 200T	Guillotine - 200T
+Edge - 130T	Edge - 130T
+Solar Sword - 150T	Solar Sword - 150T
+Caesar's Sword - 170T	Caesar's Sword - 170T
+Nagan - 180T	Nagan - 180T
+Immaterial Sword - 200T	Immaterial Sword - 200T
+Excalibur - 200T	Excalibur - 200T
+Byeollungum - 240T	Byeollungum - 240T
+Talefing - 320T	Talefing - 320T
+Dragon Slayer - 140T	Dragon Slayer - 140T
+Schweizersabel - 200T	Schweizersabel - 200T
+Katzbalger - 300T	Katzbalger - 300T
+Muramasa - 300T	Muramasa - 300T
+Masamune - 400T	Masamune - 400T
+Balmung - 2000T	Balmung - 2000T
+Book of the Burning Sun - 80T	Book of the Burning Sun - 80T
+Book of the Rough Seas - 80T	Book of the Rough Seas - 80T
+Book of the Dry Winds - 80T	Book of the Dry Winds - 80T
+Book of the Ripe Earth - 80T	Book of the Ripe Earth - 80T
+Book of the Revelations - 80T	Book of the Revelations - 80T
+Bible - 90T	Bible - 90T
+Tablet - 120T	Tablet - 120T
+Rudra's Bow - 150T	Rudra's Bow - 150T
+Roguemaster's Bow - 150T	Roguemaster's Bow - 150T
+Katar of the Blazing Rage - 70T	Katar of the Blazing Rage - 70T
+Katar of the Cold Icicle - 70T	Katar of the Cold Icicle - 70T
+Katar of the Piercing Wind - 70T	Katar of the Piercing Wind - 70T
+Katar of the Dusty Thornbush - 70T	Katar of the Dusty Thornbush - 70T
+Sharpened Legbone of Ghoul - 125T	Sharpened Legbone of Ghoul - 125T
+Infiltrator - 150T	Infiltrator - 150T
+Kaiser Knuckle - 75T	Kaiser Knuckle - 75T
+Berserk - 75T	Berserk - 75T
+Spike - 65T	Spike - 65T
+Slash - 90T	Slash - 90T
+Grand Cross - 100T	Grand Cross - 100T
+Quadrille - 110T	Quadrille - 110T
+Mjolnir - 1000T	Mjolnir - 1000T
+Rapture Rose - 50T	Rapture Rose - 50T
+Chemeti - 65T	Chemeti - 65T
+Mighty Staff - 90T	Mighty Staff - 90T
+Wizardry Staff - 150T	Wizardry Staff - 150T
+Bone Wand - 110T	Bone Wand - 110T
+Staff of Soul - 120T	Staff of Soul - 120T
 Huh! What do you want?	Hunf! O que você quer?
 Ohh, I see, you want me to make you something.	Ohh, entendi, você quer que eu faça algo para você.
 Well if you want this Wizard Hat here is a list of the items I need you to go out and get them for me:	Bem, se você quer este Wizard Hat, aqui está a lista de itens que preciso que você vá buscar para mim:

@@ -121305,7 +121305,6 @@ Knuckle's	Knuckles
 Mace's	Streitkolben
 Whips	Peitschen
 Wands	Zauberstäbe
-This is what we have to offer. All Cards are 300T	Das haben wir anzubieten. Alle Karten kosten 300T
 [Wizard Hat Dude]	[Typ mit dem Wizard Hat]
 Huh! What do you want?	Hä! Was willst du?
 Ohh, I see, you want me to make you something.	Ohh, verstehe, ich soll dir etwas herstellen.
