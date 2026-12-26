@@ -15,6 +15,128 @@ prontera,146,139,5	script	Entity Stylist	759,{
 		}
 	}
 
+	// [headlook] (S. 2026-12-27) the look of the headgear and of the glasses too. The lines below are English only,
+	// their translations are in db/lang_*.txt. look_top / look_mid keep the choice, the server uses them whenever
+	// something is put on there. The list comes from item_db: a new headgear appears here by itself.
+	// Looks the client has no sprite for, they are not offered:
+	set @hl_skip$, ",382,489,494,496,522,1325,";
+	mes "[Entity Stylist]";
+	mes "I change what others see on you. The item itself and its bonuses stay the same.";
+	mes "What shall we change?";
+	next;
+	switch(prompt("Headgear:Glasses and masks:The artifact in your mouth:Cancel")) {
+	case 1:
+		set @hl_mid, 0; set @hl_slot, 1; set @hl_type, 4;
+		break;
+	case 2:
+		set @hl_mid, 1; set @hl_slot, 9; set @hl_type, 5;
+		break;
+	case 3:
+		goto L_Mouth;
+	default:
+		close;
+	}
+	set @hl_item, getequipid(@hl_slot);
+	if (@hl_item > 0 && @hl_mid && (getiteminfo(@hl_item,5) & 256)) set @hl_item, 0; // a helm over the whole face
+	if (@hl_item < 1) {
+		mes "[Entity Stylist]";
+		if (@hl_mid == 0) mes "You wear nothing on your head. Put on any headgear and come back.";
+		else mes "You wear nothing on your eyes. Put on any glasses or a mask and come back.";
+		close;
+	}
+	set @hl_old, getlook(@hl_type);
+
+L_HeadMenu:
+	set @hl_first, 0;
+	switch(prompt("Search by name:Choose by the first letter:Show all:Restore default look:Cancel")) {
+	case 1:
+		mes "[Entity Stylist]";
+		mes "Write a part of the item name in English, for example: hat";
+		next;
+		input @hl_text$;
+		if (@hl_text$ == "") goto L_HeadMenu;
+		set @hl_any, 1;
+		goto L_HeadList;
+	case 2:
+		set @hl_menu$, "";
+		set @hl_found$, "";
+		for (set @hl_i, 0; @hl_i < 26; set @hl_i, @hl_i + 1) {
+			set @hl_text$, substr("ABCDEFGHIJKLMNOPQRSTUVWXYZ", @hl_i, @hl_i);
+			if (headlooks(@hl_mid, 0, @hl_text$, @hl_skip$, 0) > 0) {
+				if (@hl_menu$ != "") set @hl_menu$, @hl_menu$ + ":";
+				set @hl_menu$, @hl_menu$ + @hl_text$;
+				set @hl_found$, @hl_found$ + @hl_text$;
+			}
+		}
+		set @hl_i, prompt(@hl_menu$);
+		if (@hl_i == 255) goto L_HeadMenu;
+		set @hl_text$, substr(@hl_found$, @hl_i - 1, @hl_i - 1);
+		set @hl_any, 0;
+		goto L_HeadList;
+	case 3:
+		set @hl_text$, "";
+		set @hl_any, 1;
+		goto L_HeadList;
+	case 4:
+		if (@hl_mid == 0) set look_top, 0;
+		else set look_mid, 0;
+		setlook @hl_type, getiteminfo(@hl_item,11);
+		mes "[Entity Stylist]";
+		mes "Done. You look the way you did before you met me.";
+		close;
+	default:
+		close;
+	}
+
+L_HeadList:
+	set @hl_total, headlooks(@hl_mid, @hl_any, @hl_text$, @hl_skip$, @hl_first);
+	if (@hl_total < 1) {
+		mes "[Entity Stylist]";
+		mes "I know nothing with such a name.";
+		next;
+		goto L_HeadMenu;
+	}
+	for (set @hl_n, 0; @hl_n < 4; set @hl_n, @hl_n + 1) set @hl_m$[@hl_n], ""; // a variable holds 255 characters
+	set @hl_last$, "";
+	for (set @hl_n, 0; @hl_n < 20 && @hl_first + @hl_n < @hl_total; set @hl_n, @hl_n + 1) {
+		set @hl_text2$, getitemname(@headlook_id[@hl_n]);
+		set @hl_i, @hl_n / 5;
+		set @hl_m$[@hl_i], @hl_m$[@hl_i] + @hl_text2$ + (@hl_text2$ == @hl_last$ ? " (2):" : ":"); // (2) = another look of the same name
+		set @hl_last$, @hl_text2$;
+	}
+	set @hl_more, @hl_first + 20 < @hl_total;
+	if (@hl_more) set @hl_i, prompt(@hl_m$[0] + @hl_m$[1] + @hl_m$[2] + @hl_m$[3] + ">>> Next Page:Back");
+	else set @hl_i, prompt(@hl_m$[0] + @hl_m$[1] + @hl_m$[2] + @hl_m$[3] + "Back");
+	if (@hl_i > @hl_n) {
+		if (@hl_more && @hl_i == @hl_n + 1) set @hl_first, @hl_first + 20;
+		else if (@hl_i == 255 || @hl_first == 0) goto L_HeadMenu;
+		else set @hl_first, @hl_first - 20;
+		goto L_HeadList;
+	}
+	set @hl_i, @headlook_id[@hl_i - 1];
+	setlook @hl_type, getiteminfo(@hl_i,11);
+	mes "[Entity Stylist]";
+	mes "^00FF00" + getitemname(@hl_i) + "^000000";
+	mes "Look at yourself. Do you like it?";
+	next;
+	switch(prompt("Keep it:Show me others:Leave everything as it was")) {
+	case 1:
+		if (@hl_mid == 0) set look_top, getiteminfo(@hl_i,11);
+		else set look_mid, getiteminfo(@hl_i,11);
+		mes "[Entity Stylist]";
+		mes "It is yours. The look stays even if you put on something else there. Come back to change it.";
+		close;
+	case 2:
+		setlook @hl_type, @hl_old;
+		goto L_HeadList;
+	default:
+		setlook @hl_type, @hl_old;
+		mes "[Entity Stylist]";
+		mes "As you wish. Nothing has changed.";
+		close;
+	}
+
+L_Mouth:
 	// якщо перев≥рку пройдено, вмикаЇмо стандартне ≥м'€ NPC
 	if (#gl_lang == 1) { mes "[—тил≥ст —утностей]"; }
 	if (#gl_lang < 1) { mes "[Entity Stylist]"; }

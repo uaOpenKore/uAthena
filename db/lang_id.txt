@@ -129806,3 +129806,21 @@ Adventurer's guide	Panduan petualang
 Special quests	Quest khusus
 Quests with rewards	Quest berhadiah
 Our features	Keistimewaan kami
+I change what others see on you. The item itself and its bonuses stay the same.	Aku mengubah apa yang dilihat orang lain padamu. Item itu sendiri dan bonusnya tetap sama.
+What shall we change?	Apa yang akan kita ubah?
+Headgear	Penutup kepala
+Glasses and masks	Kacamata dan topeng
+The artifact in your mouth	Artefak di mulutmu
+You wear nothing on your head. Put on any headgear and come back.	Kamu tidak memakai apa pun di kepala. Pakai penutup kepala apa saja lalu kembali.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Kamu tidak memakai apa pun di mata. Pakai kacamata atau topeng apa saja lalu kembali.
+Search by name	Cari berdasarkan nama
+Choose by the first letter	Pilih berdasarkan huruf pertama
+Show all	Tampilkan semua
+Write a part of the item name in English, for example: hat	Tulis sebagian nama item dalam bahasa Inggris, misalnya: hat
+Done. You look the way you did before you met me.	Selesai. Penampilanmu kembali seperti sebelum bertemu denganku.
+I know nothing with such a name.	Aku tidak tahu apa pun dengan nama itu.
+Look at yourself. Do you like it?	Lihat dirimu. Kamu suka?
+Show me others	Tunjukkan yang lain
+Leave everything as it was	Biarkan semua seperti semula
+It is yours. The look stays even if you put on something else there. Come back to change it.	Ini milikmu. Penampilannya tetap ada meski kamu memakai benda lain di sana. Kembalilah untuk mengubahnya.
+As you wish. Nothing has changed.	Terserah kamu. Tidak ada yang berubah.

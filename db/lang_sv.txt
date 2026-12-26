@@ -125208,3 +125208,21 @@ Adventurer's guide	Äventyrarens guide
 Special quests	Särskilda uppdrag
 Quests with rewards	Uppdrag med belöningar
 Our features	Det speciella hos oss
+I change what others see on you. The item itself and its bonuses stay the same.	Jag ändrar det andra ser på dig. Själva föremålet och dess bonusar förblir desamma.
+What shall we change?	Vad ska vi ändra?
+Headgear	Huvudbonad
+Glasses and masks	Glasögon och masker
+The artifact in your mouth	Artefakten i din mun
+You wear nothing on your head. Put on any headgear and come back.	Du bär inget på huvudet. Ta på dig valfri huvudbonad och kom tillbaka.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Du bär inget för ögonen. Ta på dig glasögon eller en mask och kom tillbaka.
+Search by name	Sök på namn
+Choose by the first letter	Välj efter första bokstaven
+Show all	Visa alla
+Write a part of the item name in English, for example: hat	Skriv en del av föremålets namn på engelska, till exempel: hat
+Done. You look the way you did before you met me.	Klart. Du ser ut som du gjorde innan du träffade mig.
+I know nothing with such a name.	Jag känner inte till något med det namnet.
+Look at yourself. Do you like it?	Titta på dig själv. Gillar du det?
+Show me others	Visa mig andra
+Leave everything as it was	Lämna allt som det var
+It is yours. The look stays even if you put on something else there. Come back to change it.	Det är ditt. Utseendet finns kvar även om du tar på dig något annat där. Kom tillbaka för att ändra det.
+As you wish. Nothing has changed.	Som du vill. Inget har ändrats.

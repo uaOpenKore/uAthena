@@ -126761,3 +126761,21 @@ Adventurer's guide	ไกด์นักผจญภัย
 Special quests	เควสพิเศษ
 Quests with rewards	เควสที่มีรางวัล
 Our features	จุดเด่นของเรา
+I change what others see on you. The item itself and its bonuses stay the same.	ข้าเปลี่ยนสิ่งที่ผู้อื่นมองเห็นบนตัวเจ้า ส่วนตัวไอเทมและโบนัสของมันยังคงเดิม
+What shall we change?	เราจะเปลี่ยนอะไรดี?
+Headgear	เครื่องสวมศีรษะ
+Glasses and masks	แว่นตาและหน้ากาก
+The artifact in your mouth	อาร์ติแฟกต์ในปากของเจ้า
+You wear nothing on your head. Put on any headgear and come back.	เจ้าไม่ได้สวมอะไรบนศีรษะเลย สวมเครื่องสวมศีรษะอะไรก็ได้แล้วกลับมา
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	เจ้าไม่ได้สวมอะไรที่ดวงตาเลย สวมแว่นตาหรือหน้ากากอะไรก็ได้แล้วกลับมา
+Search by name	ค้นหาด้วยชื่อ
+Choose by the first letter	เลือกตามอักษรตัวแรก
+Show all	แสดงทั้งหมด
+Write a part of the item name in English, for example: hat	พิมพ์ส่วนหนึ่งของชื่อไอเทมเป็นภาษาอังกฤษ เช่น: hat
+Done. You look the way you did before you met me.	เรียบร้อย เจ้าดูเหมือนก่อนที่จะพบข้าแล้ว
+I know nothing with such a name.	ข้าไม่รู้จักสิ่งใดที่มีชื่อแบบนั้น
+Look at yourself. Do you like it?	มองดูตัวเองสิ ชอบไหม?
+Show me others	ขอดูแบบอื่น
+Leave everything as it was	ปล่อยทุกอย่างไว้ตามเดิม
+It is yours. The look stays even if you put on something else there. Come back to change it.	มันเป็นของเจ้าแล้ว รูปลักษณ์นี้จะคงอยู่แม้เจ้าจะสวมสิ่งอื่นตรงนั้น กลับมาหาข้าได้หากอยากเปลี่ยน
+As you wish. Nothing has changed.	ตามใจเจ้า ไม่มีอะไรเปลี่ยนแปลง

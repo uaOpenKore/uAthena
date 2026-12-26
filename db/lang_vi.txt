@@ -126183,3 +126183,21 @@ Adventurer's guide	Hướng dẫn phiêu lưu
 Special quests	Nhiệm vụ đặc biệt
 Quests with rewards	Nhiệm vụ có thưởng
 Our features	Nét riêng của chúng tôi
+I change what others see on you. The item itself and its bonuses stay the same.	Ta thay đổi thứ người khác nhìn thấy trên người bạn. Bản thân vật phẩm và các chỉ số cộng thêm vẫn giữ nguyên.
+What shall we change?	Chúng ta sẽ đổi gì đây?
+Headgear	Mũ đội đầu
+Glasses and masks	Kính và mặt nạ
+The artifact in your mouth	Cổ vật trong miệng bạn
+You wear nothing on your head. Put on any headgear and come back.	Bạn không đội gì trên đầu. Hãy đội một chiếc mũ bất kỳ rồi quay lại.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Bạn không đeo gì trên mắt. Hãy đeo kính hoặc mặt nạ bất kỳ rồi quay lại.
+Search by name	Tìm theo tên
+Choose by the first letter	Chọn theo chữ cái đầu
+Show all	Hiện tất cả
+Write a part of the item name in English, for example: hat	Hãy viết một phần tên vật phẩm bằng tiếng Anh, ví dụ: hat
+Done. You look the way you did before you met me.	Xong. Bạn trông như trước khi gặp ta.
+I know nothing with such a name.	Ta không biết thứ gì có tên như vậy.
+Look at yourself. Do you like it?	Hãy nhìn lại mình đi. Bạn có thích không?
+Show me others	Cho tôi xem cái khác
+Leave everything as it was	Để mọi thứ như cũ
+It is yours. The look stays even if you put on something else there. Come back to change it.	Nó là của bạn. Vẻ ngoài vẫn giữ nguyên dù bạn đeo thứ khác vào đó. Hãy quay lại nếu muốn đổi.
+As you wish. Nothing has changed.	Tùy bạn. Không có gì thay đổi.

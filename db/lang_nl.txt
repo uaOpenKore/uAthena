@@ -124849,3 +124849,21 @@ Adventurer's guide	Gids voor de avonturier
 Special quests	Bijzondere quests
 Quests with rewards	Quests met beloningen
 Our features	Wat ons bijzonder maakt
+I change what others see on you. The item itself and its bonuses stay the same.	Ik verander wat anderen aan je zien. Het item zelf en de bonussen blijven hetzelfde.
+What shall we change?	Wat zullen we veranderen?
+Headgear	Hoofddeksel
+Glasses and masks	Brillen en maskers
+The artifact in your mouth	Het artefact in je mond
+You wear nothing on your head. Put on any headgear and come back.	Je draagt niets op je hoofd. Zet een hoofddeksel op en kom terug.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Je draagt niets voor je ogen. Zet een bril of masker op en kom terug.
+Search by name	Zoeken op naam
+Choose by the first letter	Kiezen op beginletter
+Show all	Alles tonen
+Write a part of the item name in English, for example: hat	Schrijf een deel van de itemnaam in het Engels, bijvoorbeeld: hat
+Done. You look the way you did before you met me.	Klaar. Je ziet er weer uit zoals voordat je mij ontmoette.
+I know nothing with such a name.	Ik ken niets met zo'n naam.
+Look at yourself. Do you like it?	Bekijk jezelf. Bevalt het?
+Show me others	Laat me andere zien
+Leave everything as it was	Alles laten zoals het was
+It is yours. The look stays even if you put on something else there. Come back to change it.	Het is van jou. Het uiterlijk blijft, ook als je daar iets anders draagt. Kom terug om het te veranderen.
+As you wish. Nothing has changed.	Zoals je wilt. Er is niets veranderd.

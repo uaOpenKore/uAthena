@@ -125111,3 +125111,21 @@ Adventurer's guide	Vodič za pustolove
 Special quests	Posebni zadaci
 Quests with rewards	Zadaci s nagradama
 Our features	Naše posebnosti
+I change what others see on you. The item itself and its bonuses stay the same.	Mijenjam ono što drugi vide na tebi. Sam predmet i njegovi bonusi ostaju isti.
+What shall we change?	Što ćemo promijeniti?
+Headgear	Pokrivalo za glavu
+Glasses and masks	Naočale i maske
+The artifact in your mouth	Artefakt u tvojim ustima
+You wear nothing on your head. Put on any headgear and come back.	Ne nosiš ništa na glavi. Stavi bilo koje pokrivalo i vrati se.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Ne nosiš ništa na očima. Stavi bilo koje naočale ili masku i vrati se.
+Search by name	Traži po nazivu
+Choose by the first letter	Odaberi po prvom slovu
+Show all	Prikaži sve
+Write a part of the item name in English, for example: hat	Napiši dio naziva predmeta na engleskom, na primjer: hat
+Done. You look the way you did before you met me.	Gotovo. Izgledaš kao prije našeg susreta.
+I know nothing with such a name.	Ne znam ništa s takvim nazivom.
+Look at yourself. Do you like it?	Pogledaj se. Sviđa li ti se?
+Show me others	Pokaži mi druge
+Leave everything as it was	Ostavi sve kako je bilo
+It is yours. The look stays even if you put on something else there. Come back to change it.	Tvoje je. Izgled ostaje čak i ako tamo staviš nešto drugo. Vrati se da ga promijeniš.
+As you wish. Nothing has changed.	Kako želiš. Ništa se nije promijenilo.

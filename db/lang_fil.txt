@@ -124294,3 +124294,21 @@ Adventurer's guide	Gabay ng manlalakbay
 Special quests	Mga espesyal na quest
 Quests with rewards	Mga quest na may gantimpala
 Our features	Ang natatangi sa amin
+I change what others see on you. The item itself and its bonuses stay the same.	Binabago ko ang nakikita ng iba sa iyo. Ang item mismo at ang mga bonus nito ay hindi nagbabago.
+What shall we change?	Ano ang babaguhin natin?
+Headgear	Pansuot sa ulo
+Glasses and masks	Mga salamin at maskara
+The artifact in your mouth	Ang artifact sa bibig mo
+You wear nothing on your head. Put on any headgear and come back.	Wala kang suot sa ulo. Magsuot ng kahit anong pansuot sa ulo at bumalik ka.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Wala kang suot sa mata. Magsuot ng kahit anong salamin o maskara at bumalik ka.
+Search by name	Maghanap ayon sa pangalan
+Choose by the first letter	Pumili ayon sa unang titik
+Show all	Ipakita lahat
+Write a part of the item name in English, for example: hat	Isulat ang bahagi ng pangalan ng item sa Ingles, halimbawa: hat
+Done. You look the way you did before you met me.	Tapos na. Ganito na ulit ang itsura mo gaya ng bago tayo nagkita.
+I know nothing with such a name.	Wala akong alam na may ganyang pangalan.
+Look at yourself. Do you like it?	Tingnan mo ang sarili mo. Gusto mo ba?
+Show me others	Ipakita mo ang iba
+Leave everything as it was	Iwan ang lahat gaya ng dati
+It is yours. The look stays even if you put on something else there. Come back to change it.	Sa iyo na ito. Mananatili ang itsura kahit iba ang isuot mo roon. Bumalik ka para baguhin ito.
+As you wish. Nothing has changed.	Ikaw ang bahala. Walang nagbago.

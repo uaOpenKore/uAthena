@@ -124802,3 +124802,21 @@ Adventurer's guide	Eventyrerens guide
 Special quests	Særlige quests
 Quests with rewards	Quests med belønninger
 Our features	Det særlige hos os
+I change what others see on you. The item itself and its bonuses stay the same.	Jeg ændrer det, andre ser på dig. Selve genstanden og dens bonusser forbliver de samme.
+What shall we change?	Hvad skal vi ændre?
+Headgear	Hovedbeklædning
+Glasses and masks	Briller og masker
+The artifact in your mouth	Artefaktet i din mund
+You wear nothing on your head. Put on any headgear and come back.	Du har ikke noget på hovedet. Tag en hovedbeklædning på, og kom tilbage.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Du har ikke noget for øjnene. Tag briller eller en maske på, og kom tilbage.
+Search by name	Søg efter navn
+Choose by the first letter	Vælg efter første bogstav
+Show all	Vis alle
+Write a part of the item name in English, for example: hat	Skriv en del af genstandens navn på engelsk, for eksempel: hat
+Done. You look the way you did before you met me.	Færdig. Du ser ud, som du gjorde, før du mødte mig.
+I know nothing with such a name.	Jeg kender intet med det navn.
+Look at yourself. Do you like it?	Se på dig selv. Kan du lide det?
+Show me others	Vis mig andre
+Leave everything as it was	Lad alt være, som det var
+It is yours. The look stays even if you put on something else there. Come back to change it.	Det er dit. Udseendet bliver, selv om du tager noget andet på der. Kom tilbage for at ændre det.
+As you wish. Nothing has changed.	Som du ønsker. Intet er ændret.

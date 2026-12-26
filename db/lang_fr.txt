@@ -125745,3 +125745,21 @@ Adventurer's guide	Guide de l'aventurier
 Special quests	Quêtes spéciales
 Quests with rewards	Quêtes avec récompenses
 Our features	Nos particularités
+I change what others see on you. The item itself and its bonuses stay the same.	Je change ce que les autres voient sur toi. L'objet et ses bonus restent les mêmes.
+What shall we change?	Que veux-tu changer ?
+Headgear	Couvre-chef
+Glasses and masks	Lunettes et masques
+The artifact in your mouth	L'artefact dans ta bouche
+You wear nothing on your head. Put on any headgear and come back.	Tu ne portes rien sur la tête. Mets n'importe quel couvre-chef et reviens.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	Tu ne portes rien sur les yeux. Mets des lunettes ou un masque et reviens.
+Search by name	Rechercher par nom
+Choose by the first letter	Choisir par la première lettre
+Show all	Tout afficher
+Write a part of the item name in English, for example: hat	Écris une partie du nom de l'objet en anglais, par exemple : hat
+Done. You look the way you did before you met me.	C'est fait. Tu as la même apparence qu'avant notre rencontre.
+I know nothing with such a name.	Je ne connais rien qui porte ce nom.
+Look at yourself. Do you like it?	Regarde-toi. Ça te plaît ?
+Show me others	Montre-m'en d'autres
+Leave everything as it was	Tout laisser comme avant
+It is yours. The look stays even if you put on something else there. Come back to change it.	C'est à toi. L'apparence reste même si tu mets autre chose à cet endroit. Reviens pour la changer.
+As you wish. Nothing has changed.	Comme tu veux. Rien n'a changé.

@@ -94,6 +94,7 @@ struct item_group {
 struct item_data* itemdb_searchname(const char *name);
 int itemdb_searchname_array(struct item_data** data, int size, const char *str);
 struct item_data* itemdb_load(int nameid);
+int itemdb_headlooks(int mid, int contains, const char* text, const char* skip, int first, struct item_data** out, int max); // [headlook]
 struct item_data* itemdb_search(int nameid);
 void itemdb_reset_shop_caps(void); // [shoparb] before the shops are (re)read
 void itemdb_report_shop_caps(void); // [shoparb] after: log the capped items

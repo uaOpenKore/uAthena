@@ -1079,8 +1079,74 @@ static int itemdb_final_sub (DBKey key,void *data,va_list ap)
 	return 0;
 }
 
+/*==========================================
+ * [headlook] The looks a headgear can have, for the Entity Stylist: one item (the lowest id) for each look of the
+ * items worn on the top of the head or, with mid, on the eyes. By name. Made on the first use and after a reload.
+ *------------------------------------------*/
+#define MAX_HEADLOOK 2048
+static struct item_data* headlook_db[2][MAX_HEADLOOK];
+static int headlook_num[2] = { -1, -1 };
+
+static int itemdb_headlooks_sub(DBKey key, void* data, va_list ap)
+{
+	struct item_data* id = (struct item_data*)data;
+	int mid, i;
+
+	if (id == NULL || id == &dummy_item || id->type != IT_ARMOR || id->look <= 0 || !(id->equip & (EQP_HEAD_TOP|EQP_HEAD_MID)))
+		return 0;
+	mid = (id->equip & EQP_HEAD_TOP) ? 0 : 1; // what covers both is drawn on the top
+	for (i = 0; i < headlook_num[mid]; i++)
+		if (headlook_db[mid][i]->look == id->look) {
+			if (id->nameid < headlook_db[mid][i]->nameid)
+				headlook_db[mid][i] = id;
+			return 0;
+		}
+	if (headlook_num[mid] < MAX_HEADLOOK)
+		headlook_db[mid][headlook_num[mid]++] = id;
+	return 0;
+}
+
+static int itemdb_headlooks_cmp(const void* a, const void* b)
+{
+	const struct item_data* x = *(struct item_data* const*)a;
+	const struct item_data* y = *(struct item_data* const*)b;
+	int d = strcmpi(x->jname, y->jname);
+	return d ? d : x->nameid - y->nameid;
+}
+
+/// The looks whose item name begins with text (or contains it), the numbers in skip (",382,489,") left out.
+/// Puts up to max of them into out, beginning with the one number first; returns how many there are in all.
+int itemdb_headlooks(int mid, int contains, const char* text, const char* skip, int first, struct item_data** out, int max)
+{
+	int i, n = 0;
+	size_t len = strlen(text);
+
+	mid = mid ? 1 : 0;
+	if (headlook_num[mid] < 0) {
+		headlook_num[0] = headlook_num[1] = 0;
+		item_db->foreach(item_db, itemdb_headlooks_sub);
+		for (i = 0; i < 2; i++)
+			qsort(headlook_db[i], headlook_num[i], sizeof(headlook_db[i][0]), itemdb_headlooks_cmp);
+	}
+	for (i = 0; i < headlook_num[mid]; i++) {
+		struct item_data* id = headlook_db[mid][i];
+		char no[16];
+
+		if (len && (contains ? stristr(id->jname, text) == NULL : strncasecmp(id->jname, text, len) != 0))
+			continue;
+		sprintf(no, ",%d,", id->look);
+		if (strstr(skip, no) != NULL)
+			continue;
+		if (n >= first && n - first < max)
+			out[n - first] = id;
+		n++;
+	}
+	return n;
+}
+
 void itemdb_reload(void)
 {
+	headlook_num[0] = headlook_num[1] = -1; // [headlook]
 	//Just read, the function takes care of freeing scripts.
 	itemdb_read();
 }

@@ -126203,3 +126203,21 @@ Adventurer's guide	साहसी गाइड
 Special quests	विशेष क्वेस्ट
 Quests with rewards	इनाम वाले क्वेस्ट
 Our features	हमारी ख़ासियतें
+I change what others see on you. The item itself and its bonuses stay the same.	मैं वह बदलता हूँ जो दूसरे तुम पर देखते हैं। आइटम और उसके बोनस वैसे ही रहते हैं।
+What shall we change?	हम क्या बदलें?
+Headgear	सिर का पहनावा
+Glasses and masks	चश्मे और मुखौटे
+The artifact in your mouth	तुम्हारे मुँह का आर्टिफ़ैक्ट
+You wear nothing on your head. Put on any headgear and come back.	तुमने सिर पर कुछ नहीं पहना है। सिर पर कुछ भी पहनो और वापस आओ।
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	तुमने आँखों पर कुछ नहीं पहना है। कोई चश्मा या मुखौटा पहनो और वापस आओ।
+Search by name	नाम से खोजें
+Choose by the first letter	पहले अक्षर से चुनें
+Show all	सब दिखाएँ
+Write a part of the item name in English, for example: hat	आइटम के नाम का एक हिस्सा अंग्रेज़ी में लिखो, जैसे: hat
+Done. You look the way you did before you met me.	हो गया। अब तुम वैसे ही दिखते हो जैसे मुझसे मिलने से पहले थे।
+I know nothing with such a name.	मैं ऐसे नाम की कोई चीज़ नहीं जानता।
+Look at yourself. Do you like it?	खुद को देखो। पसंद आया?
+Show me others	मुझे दूसरे दिखाओ
+Leave everything as it was	सब कुछ पहले जैसा रहने दो
+It is yours. The look stays even if you put on something else there. Come back to change it.	यह तुम्हारा है। वहाँ कुछ और पहनने पर भी यह रूप बना रहेगा। इसे बदलने के लिए वापस आना।
+As you wish. Nothing has changed.	जैसी तुम्हारी इच्छा। कुछ नहीं बदला।

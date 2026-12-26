@@ -126776,3 +126776,21 @@ Adventurer's guide	دليل المغامرين
 Special quests	المهام الخاصة
 Quests with rewards	مهام بمكافآت
 Our features	مزايانا
+I change what others see on you. The item itself and its bonuses stay the same.	أغيّر ما يراه الآخرون عليك. أما الغرض نفسه ومكافآته فتبقى كما هي.
+What shall we change?	ماذا سنغيّر؟
+Headgear	غطاء الرأس
+Glasses and masks	النظارات والأقنعة
+The artifact in your mouth	الأداة السحرية في فمك
+You wear nothing on your head. Put on any headgear and come back.	لا ترتدي شيئًا على رأسك. ارتدِ أي غطاء رأس ثم عد إليّ.
+You wear nothing on your eyes. Put on any glasses or a mask and come back.	لا ترتدي شيئًا على عينيك. ارتدِ أي نظارات أو قناع ثم عد إليّ.
+Search by name	البحث بالاسم
+Choose by the first letter	الاختيار حسب الحرف الأول
+Show all	عرض الكل
+Write a part of the item name in English, for example: hat	اكتب جزءًا من اسم الغرض بالإنجليزية، مثلًا: hat
+Done. You look the way you did before you met me.	تم. عاد مظهرك كما كان قبل أن تلتقي بي.
+I know nothing with such a name.	لا أعرف شيئًا بهذا الاسم.
+Look at yourself. Do you like it?	انظر إلى نفسك. هل يعجبك؟
+Show me others	أرني غيرها
+Leave everything as it was	اترك كل شيء كما كان
+It is yours. The look stays even if you put on something else there. Come back to change it.	إنه لك. سيبقى هذا المظهر حتى لو ارتديت شيئًا آخر هناك. عد إليّ إن أردت تغييره.
+As you wish. Nothing has changed.	كما تشاء. لم يتغيّر شيء.

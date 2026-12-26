@@ -4282,6 +4282,7 @@ BUILDIN_FUNC(movenpc); // [MouseJstr]
 BUILDIN_FUNC(message); // [MouseJstr]
 BUILDIN_FUNC(npctalk); // [Valaris]
 BUILDIN_FUNC(getlook);	//Lorky [Lupus]
+BUILDIN_FUNC(headlooks); // [headlook]
 BUILDIN_FUNC(getsavepoint);	//Lorky [Lupus]
 BUILDIN_FUNC(npcspeed); // [Valaris]
 BUILDIN_FUNC(npcwalkto); // [Valaris]
@@ -4689,6 +4690,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(npctalk,"*"), // [Valaris]
 	BUILDIN_DEF(mobcount,"ss"),
 	BUILDIN_DEF(getlook,"i"),
+	BUILDIN_DEF(headlooks,"iissi"), // [headlook]
 	BUILDIN_DEF(getsavepoint,"i"),
 	BUILDIN_DEF(npcspeed,"i"), // [Valaris]
 	BUILDIN_DEF(npcwalkto,"ii"), // [Valaris]
@@ -12507,6 +12509,30 @@ BUILDIN_FUNC(npcstop)
 	return 0;
 }
 
+
+/*==========================================
+ * [headlook] headlooks(<mid>, <contains>, "<text>", "<looks to leave out>", <first>) -> how many there are
+ * The looks of the headgears (mid 0) or of the glasses (mid 1) whose name begins with the text (contains 0) or has
+ * it anywhere (contains 1); "" = all. @headlook_id[0..19] = an item with the look, 0 after the last one.
+ *------------------------------------------*/
+BUILDIN_FUNC(headlooks)
+{
+	struct item_data* list[20];
+	TBL_PC* sd = script_rid2sd(st);
+	int i, n, first = script_getnum(st,6);
+
+	if (sd == NULL) {
+		script_pushint(st, 0);
+		return 0;
+	}
+	if (first < 0)
+		first = 0;
+	n = itemdb_headlooks(script_getnum(st,2), script_getnum(st,3), script_getstr(st,4), script_getstr(st,5), first, list, 20);
+	for (i = 0; i < 20; i++)
+		pc_setreg(sd, add_str("@headlook_id")+(i<<24), first + i < n ? list[i]->nameid : 0);
+	script_pushint(st, n);
+	return 0;
+}
 
 /*==========================================
  * getlook char info. getlook(arg)
