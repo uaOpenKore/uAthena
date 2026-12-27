@@ -11,7 +11,9 @@
 int inter_init_sql(const char *file);
 void inter_final(void);
 void inter_write(const char* sql);	// [dbasync] queued write (charlog, guild tables)
-void inter_write_sync(void);	// [dbasync] wait until the queued writes are in the DB
+void inter_write_sync(void);
+int inter_write_sync_any(int timeout_sec); // [cread] from any thread: 1 = everything queued by now is in the DB
+int inter_write_threaded(void); // 0: inter_write_sync_any is not to be used	// [dbasync] wait until the queued writes are in the DB
 int inter_parse_frommap(int fd);
 int inter_mapif_init(int fd);
 int mapif_send_gmaccounts(void);

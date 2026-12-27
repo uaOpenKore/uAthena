@@ -162,6 +162,8 @@ struct char_session_data{
 	unsigned authed : 1;         // [auth-queue] char_auth_ok let this login through (char list sent)
 	unsigned char_load_pending : 1; // a char-select (0x66) load runs on the async lane: this session's next packets
 	                                // wait for it, in order, as with the old synchronous load (parse_char)
+	int save_sel_slot;           // [csave] slot+1 of a select held until the account's queued saves are written (0 = none)
+	t_tick save_sel_tick;        // when that began
 	int at_sel_slot;             // [autotrade] slot+1 of a select held while that character's shop leaves the map (0 = none)
 	t_tick at_sel_tick;          // [autotrade] when that hold started
 };
@@ -278,6 +280,17 @@ static int chardb_waiting_disconnect(int tid, t_tick tick, intptr_t id, intptr_t
 //-------------------------------------------------
 // Set Character online/offline [Wizputer]
 //-------------------------------------------------
+
+static int char_is_online_sub(DBKey key, void* data, va_list ap)
+{
+	struct online_char_data* c = (struct online_char_data*)data;
+	return c->char_id == va_arg(ap, int) && c->server > -1;
+}
+
+int char_is_online(int char_id)
+{
+	return online_char_db->foreach(online_char_db, char_is_online_sub, char_id) > 0;
+}
 
 void set_char_online(int map_id, int char_id, int account_id)
 {
@@ -1168,6 +1181,14 @@ static int char_pending_flush_account(int account_id)
 	if (!csave_wait_account(account_id))
 		failed++;
 	return failed == 0;
+}
+
+// The failed saves of the account's characters go to the save lane again; does not wait for them.
+static void char_pending_submit_account(int account_id)
+{
+	int ids[64], n = char_pending_ids(account_id, ids, 64), i;
+	for (i = 0; i < n; i++)
+		char_pending_flush_ex(ids[i], 0);
 }
 
 // [webstorage] 1 when no failed save of the account's characters is left (written now if it can be).
@@ -4284,6 +4305,30 @@ static int char_load_wake(int fd)
 }
 
 static void char_select_go(int fd, struct char_session_data* sd, int slot);
+static void char_select_load(int fd, struct char_session_data* sd, int slot);
+
+// [csave] A select held for the account's queued saves (S. 2026-12-27; the main loop waited for them, up to 60 s).
+static int char_select_save_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	int fd = (int)id, slot;
+	unsigned int ms;
+	struct char_session_data* sd;
+	if (!session_isActive(fd) || (sd = (struct char_session_data*)session[fd]->session_data) == NULL
+		|| sd->account_id != (int)data || sd->save_sel_slot == 0)
+		return 0;
+	ms = (unsigned int)DIFF_TICK(gettick(), sd->save_sel_tick);
+	if (csave_pending_account(sd->account_id) > 0 && ms < 60000) {
+		add_timer(gettick() + 20, char_select_save_timer, fd, sd->account_id);
+		return 0;
+	}
+	slot = sd->save_sel_slot - 1;
+	sd->save_sel_slot = 0;
+	sd->char_load_pending = 0;
+	if (ms >= 100)
+		ShowInfo("csave: char select of account %d held %u ms for its queued saves.\n", sd->account_id, ms);
+	char_select_load(fd, sd, slot);
+	return 0;
+}
 // [autotrade] A held char select (its character's shop is leaving the map) tries again.
 static int char_select_at_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
@@ -4330,11 +4375,26 @@ static void char_select_go(int fd, struct char_session_data* sd, int slot)
 		}
 	}
 	sd->at_sel_slot = 0;
+	// A failed save of this account's characters must reach the DB before one is loaded from it, else the old
+	// data would be played (and saved over the pending one): it goes to the save lane again, once, and the
+	// select waits for it as for the saves that are queued anyway.
+	char_pending_submit_account(sd->account_id);
+	if (csave_pending_account(sd->account_id) > 0) {
+		sd->save_sel_slot = slot + 1;
+		sd->save_sel_tick = gettick();
+		sd->char_load_pending = 1; // the packets after the select wait
+		add_timer(gettick() + 20, char_select_save_timer, fd, sd->account_id);
+		return;
+	}
+	char_select_load(fd, sd, slot);
+}
+
+static void char_select_load(int fd, struct char_session_data* sd, int slot)
+{
 	{
 		struct achar_ctx* r;
-		// A failed save of this account's characters must reach the DB before one is loaded from it,
-		// else the old data would be played (and saved over the pending one). Still failing: no reply.
-		if (!char_pending_flush_account(sd->account_id)) {
+		int id;
+		if (csave_pending_account(sd->account_id) > 0 || char_pending_ids(sd->account_id, &id, 1) > 0) { // no reply
 			ShowError("char select: account %d has a character save that still fails, not loading.\n", sd->account_id);
 			return;
 		}
@@ -5470,6 +5530,7 @@ int do_init(int argc, char **argv)
 	add_timer_func_list(chardb_waiting_disconnect, "chardb_waiting_disconnect");
 	add_timer_func_list(char_auth_wait_timer, "char_auth_wait_timer");
 	add_timer_func_list(char_select_at_timer, "char_select_at_timer");
+	add_timer_func_list(char_select_save_timer, "char_select_save_timer");
 
 	add_timer_func_list(online_data_cleanup, "online_data_cleanup");
 	// (B2) Reconcile online flags against reality every 120s (was 600s) so ghost sessions clear

@@ -366,6 +366,11 @@ int async_db_submit(AsyncDB* h, const char* sql)
 	return adb_enqueue(h, sql);
 }
 
+int async_db_threaded(const AsyncDB* h)
+{
+	return h != NULL && h->running;
+}
+
 int async_db_sync(AsyncDB* h, int timeout_sec)
 {
 	unsigned long target;

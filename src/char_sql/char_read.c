@@ -80,7 +80,7 @@ static void cread_answer(struct cread_job* j, const void* data)
 {
 	int i;
 	for (i = 0; i < j->w_num; i++)
-		if (session_isActive(j->w[i].fd))
+		if ((j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
 			kinds[j->kind].d.reply(j->w[i].fd, j->w[i].a, j->w[i].b, j->kind, data);
 	j->w_num = 0;
 }
@@ -139,7 +139,7 @@ static void cread_lane_done(void* ctx)
 		}
 		ShowError("char_read: reading the %s of %d failed %d times, no answer: %s\n", k->d.name, j->key, j->tries, j->err);
 		for (i = 0; k->d.failed && i < j->w_num; i++)
-			if (session_isActive(j->w[i].fd))
+			if ((j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
 				k->d.failed(j->w[i].fd, j->w[i].a, j->w[i].b, j->kind, j->key);
 		cread_drop(j);
 		return;
@@ -177,7 +177,7 @@ int cread_request(int kind, int key, int fd, int a, int b)
 	const void* newest;
 	int i;
 
-	if (lane == NULL)
+	if (lane == NULL || k->d.work == NULL)
 		return 0;
 	m_req++;
 	if ((newest = k->d.newest(kind, key)) != NULL) {

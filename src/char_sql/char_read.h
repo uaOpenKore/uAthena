@@ -3,7 +3,7 @@
 
 // [cread] Character-server reads off the main loop (S. 2026-12-27).
 //
-// What a map-server asks for (variables 0x3005, storage 0x3010, guild storage 0x3018) used to be read from the DB on the game
+// What a map-server asks for (variables 0x3005, storage 0x3010, guild storage 0x3018, guild 0x3031) used to be read from the DB on the game
 // thread: while the DB hung, the whole char-server waited. Now one worker thread with its own DB connection reads;
 // the game thread goes on and answers when the result is there.
 //
@@ -28,7 +28,7 @@
 
 #include "char_save.h" // struct csql
 
-enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_LAST = CREAD_GSTORAGE };
+enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_GUILD, CREAD_LAST = CREAD_GUILD };
 
 // WORKER thread: read the key's data into data (zeroed), through c only. 0 = ok.
 typedef int (*cread_work_fn)(struct csql* c, int kind, int key, void* data);
@@ -58,6 +58,7 @@ void cread_register(int kind, const struct cread_def* def);
 void cread_init(const char* ip, const char* user, const char* pw, const char* db, int port, const char* codepage);
 void cread_final(void);	// before what the newest functions use goes away
 
+#define CREAD_NO_FD (-1)	// the request of the char-server itself: it has no connection that can go away
 // 1 = answered or will be, 0 = no read thread: the caller reads and answers itself.
 int cread_request(int kind, int key, int fd, int a, int b);
 void cread_touch(int kind, int key);

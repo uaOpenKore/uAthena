@@ -14,6 +14,8 @@
 #include "../common/malloc.h"
 #include "../common/socket.h"
 #include "inter.h"
+#include "char_save.h"
+#include "char_read.h"
 #include "int_guild.h"
 #include "int_storage.h"
 #include "char.h"
@@ -47,6 +49,7 @@ int mapif_guild_basicinfochanged(int guild_id,int type,const void *data,int len)
 int mapif_guild_info(int fd,struct guild *g);
 int guild_break_sub(int key,void *data,va_list ap);
 int inter_guild_tosql(struct guild *g,int flag);
+static void guild_read_register(void);
 
 static int guild_save(DBKey key, void *data, va_list ap) {
 	struct guild *g = (struct guild*) data;
@@ -70,6 +73,7 @@ static int guild_save(DBKey key, void *data, va_list ap) {
 		if (save_log)
 			ShowInfo("Guild Unloaded (%d - %s)\n", g->guild_id, g->name);
 		db_remove(guild_db_, key);
+		cread_touch(CREAD_GUILD, key.i); // [cread] a read on its way is from before its saves
    }
 	return 0;
 }
@@ -429,54 +433,47 @@ int inter_guild_tosql(struct guild *g,int flag)
 // members' guild_id, drops the membership of a guild that is still there).
 static int guild_load_failed = 0;
 
-struct guild * inter_guild_fromsql(int guild_id)
+static MYSQL_RES* guild_result(struct csql* c)
+{
+	MYSQL_RES* r = mysql_store_result(c->h);
+	if (r == NULL) {
+		if (c->capture)
+			snprintf(c->err, sizeof(c->err), "%s (at %s - %.300s)", mysql_error(c->h), __FILE__, c->buf);
+		else
+			ShowSQL("DB error - %s\n", mysql_error(c->h));
+	}
+	return r;
+}
+
+// The guild's rows into *g (zeroed by the caller), over the connection c: the read thread or the game thread.
+// 1 = loaded, 0 = no such guild, -1 = a query failed: a part-loaded guild must not be used, its next save would write
+// it back. capacity: the stored max_member when it is over MAX_GUILD. Everything queued at the writer (inter_write)
+// must be in the DB before.
+static int guild_load_core(struct csql* c, int guild_id, struct guild* g, int* capacity)
 {
 	int i;
 	char * pstr, * pEmblemData;
-	struct guild *g;
+	MYSQL_RES* sql_res;
+	MYSQL_ROW sql_row;
 
-	guild_load_failed = 0;
-	if (guild_id<=0) return NULL;
-
-	g = idb_get(guild_db_,guild_id);
-	if (g) return g;
-
-	g = (struct guild*)aCalloc(sizeof(struct guild), 1);
-
-#ifdef NOISY
-	ShowInfo("Guild load request (%d)...\n", guild_id);
-#endif
-	
-	sprintf(tmp_sql,"SELECT `name`,`master`,`guild_lv`,`connect_member`,`max_member`,`average_lv`,`exp`,`next_exp`,`skill_point`,`mes1`,`mes2`,`emblem_len`,`emblem_id`,`emblem_data` "
+	sprintf(c->buf,"SELECT `name`,`master`,`guild_lv`,`connect_member`,`max_member`,`average_lv`,`exp`,`next_exp`,`skill_point`,`mes1`,`mes2`,`emblem_len`,`emblem_id`,`emblem_data` "
 		"FROM `%s` WHERE `guild_id`='%d'",guild_db, guild_id);
-	//printf("  %s\n",tmp_sql);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	//printf("  %s\n",c->buf);
+	if (CSQL_QUERY(c))
+		return -1;
 
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res==NULL) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	if ((sql_res = guild_result(c)) == NULL)
+		return -1;
 	if (mysql_num_rows(sql_res)<1) {
 		//Guild does not exists.
 		mysql_free_result(sql_res);
-		aFree(g);
-		return NULL;
+		return 0;
 	}
 	
 	sql_row = mysql_fetch_row(sql_res);
 	if (sql_row==NULL) {
 		mysql_free_result(sql_res);
-		aFree(g);
-		return NULL;
+		return 0;
 	}
 
 	g->guild_id=guild_id;
@@ -487,7 +484,7 @@ struct guild * inter_guild_fromsql(int guild_id)
 	g->max_member = atoi(sql_row[4]);
 	if (g->max_member > MAX_GUILD)
 	{	// Fix reduction of MAX_GUILD [PoW]
-		ShowWarning("Guild %d:%s specifies higher capacity (%d) than MAX_GUILD (%d)\n", guild_id, g->name, g->max_member, MAX_GUILD);
+		*capacity = g->max_member;
 		g->max_member = MAX_GUILD;
 	}
 	g->average_lv=atoi(sql_row[5]);
@@ -524,23 +521,13 @@ struct guild * inter_guild_fromsql(int guild_id)
 	mysql_free_result(sql_res);
 
 	//printf("- Read guild_member %d from sql \n",guild_id);
-	sprintf(tmp_sql,"SELECT `guild_id`,`account_id`,`char_id`,`hair`,`hair_color`,`gender`,`class`,`lv`,`exp`,`exp_payper`,`online`,`position`,`rsv1`,`rsv2`,`name` "
+	sprintf(c->buf,"SELECT `guild_id`,`account_id`,`char_id`,`hair`,`hair_color`,`gender`,`class`,`lv`,`exp`,`exp_payper`,`online`,`position`,`rsv1`,`rsv2`,`name` "
 		"FROM `%s` WHERE `guild_id`='%d'  ORDER BY `position`", guild_member_db, guild_id);
-	//printf("  %s\n",tmp_sql);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) { // a part-loaded guild must not be cached (its next save would write it back)
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	//printf("  %s\n",c->buf);
+	if (CSQL_QUERY(c))
+		return -1;
+	if ((sql_res = guild_result(c)) == NULL)
+		return -1;
 	if (sql_res) {
 		for(i=0;((sql_row = mysql_fetch_row(sql_res))&&i<g->max_member);i++){
 			struct guild_member *m = &g->member[i];
@@ -565,22 +552,12 @@ struct guild * inter_guild_fromsql(int guild_id)
 	}
 
 	//printf("- Read guild_position %d from sql \n",guild_id);
-	sprintf(tmp_sql,"SELECT `guild_id`,`position`,`name`,`mode`,`exp_mode` FROM `%s` WHERE `guild_id`='%d'",guild_position_db, guild_id);
-	//printf("  %s\n",tmp_sql);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) { // a part-loaded guild must not be cached (its next save would write it back)
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	sprintf(c->buf,"SELECT `guild_id`,`position`,`name`,`mode`,`exp_mode` FROM `%s` WHERE `guild_id`='%d'",guild_position_db, guild_id);
+	//printf("  %s\n",c->buf);
+	if (CSQL_QUERY(c))
+		return -1;
+	if ((sql_res = guild_result(c)) == NULL)
+		return -1;
 	if (sql_res) {
 		for(i=0;((sql_row = mysql_fetch_row(sql_res))&&i<MAX_GUILDPOSITION);i++){
 			int position = atoi(sql_row[1]);
@@ -597,21 +574,11 @@ struct guild * inter_guild_fromsql(int guild_id)
 	}
 
 	//printf("- Read guild_alliance %d from sql \n",guild_id);
-	sprintf(tmp_sql,"SELECT `guild_id`,`opposition`,`alliance_id`,`name` FROM `%s` WHERE `guild_id`='%d'",guild_alliance_db, guild_id);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) { // a part-loaded guild must not be cached (its next save would write it back)
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	sprintf(c->buf,"SELECT `guild_id`,`opposition`,`alliance_id`,`name` FROM `%s` WHERE `guild_id`='%d'",guild_alliance_db, guild_id);
+	if (CSQL_QUERY(c))
+		return -1;
+	if ((sql_res = guild_result(c)) == NULL)
+		return -1;
 	if (sql_res) {
 		for(i=0;((sql_row = mysql_fetch_row(sql_res))&&i<MAX_GUILDALLIANCE);i++){
 			struct guild_alliance *a = &g->alliance[i];
@@ -623,21 +590,11 @@ struct guild * inter_guild_fromsql(int guild_id)
 	}
 
 	//printf("- Read guild_expulsion %d from sql \n",guild_id);
-	sprintf(tmp_sql,"SELECT `guild_id`,`name`,`mes`,`acc`,`account_id`,`rsv1`,`rsv2`,`rsv3` FROM `%s` WHERE `guild_id`='%d'",guild_expulsion_db, guild_id);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) { // a part-loaded guild must not be cached (its next save would write it back)
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	sprintf(c->buf,"SELECT `guild_id`,`name`,`mes`,`acc`,`account_id`,`rsv1`,`rsv2`,`rsv3` FROM `%s` WHERE `guild_id`='%d'",guild_expulsion_db, guild_id);
+	if (CSQL_QUERY(c))
+		return -1;
+	if ((sql_res = guild_result(c)) == NULL)
+		return -1;
 	if (sql_res) {
 		for(i=0;((sql_row = mysql_fetch_row(sql_res))&&i<MAX_GUILDEXPULSION);i++){
 			struct guild_expulsion *e = &g->expulsion[i];
@@ -655,27 +612,17 @@ struct guild * inter_guild_fromsql(int guild_id)
 	}
 
 	//printf("- Read guild_skill %d from sql \n",guild_id);
-	sprintf(tmp_sql,"SELECT `guild_id`,`id`,`lv` FROM `%s` WHERE `guild_id`='%d' ORDER BY `id`",guild_skill_db, guild_id);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	sprintf(c->buf,"SELECT `guild_id`,`id`,`lv` FROM `%s` WHERE `guild_id`='%d' ORDER BY `id`",guild_skill_db, guild_id);
+	if (CSQL_QUERY(c))
+		return -1;
 	
 	for(i = 0; i < MAX_GUILDSKILL; i++)
 	{	//Skill IDs must always be initialized. [Skotlex]
 		g->skill[i].id = i + GD_SKILLBASE;
 	}
 
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) { // a part-loaded guild must not be cached (its next save would write it back)
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		aFree(g);
-		guild_load_failed = 1;
-		return NULL;
-	}
+	if ((sql_res = guild_result(c)) == NULL)
+		return -1;
 	if (sql_res) {
 		while ((sql_row = mysql_fetch_row(sql_res))){
 			int id = atoi(sql_row[1])-GD_SKILLBASE;
@@ -686,13 +633,71 @@ struct guild * inter_guild_fromsql(int guild_id)
 		mysql_free_result(sql_res);
 	}
 
+	return 1;
+}
+
+// A loaded guild goes to the cache.
+static struct guild* guild_install(int guild_id, struct guild* g, int capacity)
+{
+	if (capacity)
+		ShowWarning("Guild %d:%s specifies higher capacity (%d) than MAX_GUILD (%d)\n", guild_id, g->name, capacity, MAX_GUILD);
 	idb_put(guild_db_, guild_id, g); //Add to cache
 	g->save_flag |= GS_REMOVE; //But set it to be removed, in case it is not needed for long.
-	
 	if (save_log)
 		ShowInfo("Guild loaded (%d - %s)\n", guild_id, g->name);
-
 	return g;
+}
+
+struct guild * inter_guild_fromsql(int guild_id)
+{
+	struct guild *g;
+	int r, capacity = 0;
+
+	guild_load_failed = 0;
+	if (guild_id<=0) return NULL;
+
+	g = idb_get(guild_db_,guild_id);
+	if (g) return g;
+
+	g = (struct guild*)aCalloc(sizeof(struct guild), 1);
+	inter_write_sync(); // [dbasync] the guild's queued writes first
+	r = guild_load_core(csql_main(), guild_id, g, &capacity);
+	if (r <= 0) {
+		aFree(g);
+		guild_load_failed = (r < 0);
+		return NULL;
+	}
+	return guild_install(guild_id, g, capacity);
+}
+
+// [cread] A guild that is not in memory yet, read on the read thread (S. 2026-12-27). Once it is in guild_db_ that is the
+// guild, whoever loaded it: an answer never uses the read rows when the guild is there.
+struct cread_guild { struct guild g; int found, capacity; };
+
+static int guild_read_work(struct csql* c, int kind, int guild_id, void* data)
+{
+	struct cread_guild* r = (struct cread_guild*)data;
+	if (!inter_write_sync_any(30)) {
+		snprintf(c->err, sizeof(c->err), "the queued guild writes did not reach the DB within 30 s");
+		return 1;
+	}
+	r->found = guild_load_core(c, guild_id, &r->g, &r->capacity);
+	return r->found < 0;
+}
+
+static const void* guild_newest(int kind, int guild_id)
+{
+	return idb_get(guild_db_, guild_id);
+}
+
+static void guild_read_loaded(int kind, int guild_id, void* data)
+{
+	struct cread_guild* r = (struct cread_guild*)data;
+	if (r->found) {
+		struct guild* g = (struct guild*)aMalloc(sizeof(struct guild));
+		memcpy(g, &r->g, sizeof(struct guild));
+		guild_install(guild_id, g, r->capacity);
+	}
 }
 
 #endif //TXT_SQL_CONVERT
@@ -839,37 +844,9 @@ int inter_guild_ReadEXP(void)
 }
 
 
-int inter_guild_CharOnline(int char_id, int guild_id) {
-   
-   struct guild *g;
-   int i;
-   
-	if (guild_id == -1) {
-		//Get guild_id from the database
-		sprintf (tmp_sql , "SELECT guild_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
-		if(guild_sql(tmp_sql) ) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			return 0;
-		}
-
-		sql_res = mysql_store_result(&mysql_handle) ;
-		if(sql_res == NULL)
-			return 0; //Eh? No guild?
-		
-		sql_row = mysql_fetch_row(sql_res);
-		guild_id = sql_row?atoi(sql_row[0]):0;
-		mysql_free_result(sql_res);
-	}
-	if (guild_id == 0)
-		return 0; //No guild...
-	
-	g = inter_guild_fromsql(guild_id);
-	if(!g) {
-		ShowError("Character %d's guild %d not found!\n", char_id, guild_id);
-		return 0;
-	}
-
+static void guild_char_online(struct guild* g, int char_id)
+{
+	int i;
 	//Member has logged in before saving, tell saver not to delete
 	if(g->save_flag & GS_REMOVE)
 		g->save_flag &= ~GS_REMOVE;
@@ -882,13 +859,12 @@ int inter_guild_CharOnline(int char_id, int guild_id) {
 			break;
 		}
 	}
-	return 1;
 }
 
-int inter_guild_CharOffline(int char_id, int guild_id) {
-	struct guild *g=NULL;
-	int online_count=0, i;
-
+int inter_guild_CharOnline(int char_id, int guild_id) {
+   
+   struct guild *g;
+   
 	if (guild_id == -1) {
 		//Get guild_id from the database
 		sprintf (tmp_sql , "SELECT guild_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
@@ -909,11 +885,20 @@ int inter_guild_CharOffline(int char_id, int guild_id) {
 	if (guild_id == 0)
 		return 0; //No guild...
 	
-	//Character has a guild, set character offline and check if they were the only member online
+	if (guild_id > 0 && cread_request(CREAD_GUILD, guild_id, CREAD_NO_FD, char_id, 0))
+		return 1; // [cread] guild_char_online now (in memory) or when it has been read
 	g = inter_guild_fromsql(guild_id);
-	if (g == NULL) //Guild not found?
+	if(!g) {
+		ShowError("Character %d's guild %d not found!\n", char_id, guild_id);
 		return 0;
+	}
+	guild_char_online(g, char_id);
+	return 1;
+}
 
+static void guild_char_offline(struct guild* g, int char_id)
+{
+	int online_count=0, i;
 	//Set member offline
 	for(i=0; i<g->max_member; i++) {
 		if(g->member[i].char_id == char_id)
@@ -928,7 +913,38 @@ int inter_guild_CharOffline(int char_id, int guild_id) {
 	// Remove guild from memory if no players online
 	if(online_count == 0)
 		g->save_flag |= GS_REMOVE;
+}
 
+int inter_guild_CharOffline(int char_id, int guild_id) {
+	struct guild *g=NULL;
+
+	if (guild_id == -1) {
+		//Get guild_id from the database
+		sprintf (tmp_sql , "SELECT guild_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
+		if(guild_sql(tmp_sql) ) {
+			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
+			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+			return 0;
+		}
+
+		sql_res = mysql_store_result(&mysql_handle) ;
+		if(sql_res == NULL)
+			return 0; //Eh? No guild?
+		
+		sql_row = mysql_fetch_row(sql_res);
+		guild_id = sql_row?atoi(sql_row[0]):0;
+		mysql_free_result(sql_res);
+	}
+	if (guild_id == 0)
+		return 0; //No guild...
+	
+	if (guild_id > 0 && idb_get(guild_db_, guild_id) == NULL && cread_request(CREAD_GUILD, guild_id, CREAD_NO_FD, char_id, 1))
+		return 1; // [cread] guild_char_offline when it has been read
+	//Character has a guild, set character offline and check if they were the only member online
+	g = inter_guild_fromsql(guild_id);
+	if (g == NULL) //Guild not found?
+		return 0;
+	guild_char_offline(g, char_id);
 	return 1;
 }
 
@@ -938,6 +954,7 @@ int inter_guild_sql_init(void)
 	//Initialize the guild cache
    guild_db_= db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
 
+	guild_read_register(); // [cread]
    //Read exp file
 	inter_guild_ReadEXP();
    
@@ -1474,10 +1491,39 @@ int mapif_parse_CreateGuild(int fd,int account_id,char *name,struct guild_member
 	return 0;
 }
 
+// [cread] fd: the map-server that asked for the guild (0x3031); CREAD_NO_FD: the character a came (b 0) or went (b 1).
+static void guild_read_reply(int fd, int a, int b, int kind, const void* data)
+{
+	const struct cread_guild* r = (const struct cread_guild*)data; // first member: the guild, from memory or as read
+	int guild_id = r->g.guild_id;
+	struct guild* g = guild_id > 0 ? (struct guild*)idb_get(guild_db_, guild_id) : NULL;
+	if (fd == CREAD_NO_FD) {
+		if (g == NULL)
+			ShowError("Character %d's guild not found!\n", a);
+		else if (char_is_online(a)) // as it is now: it may have come or left while the guild was read
+			guild_char_online(g, a);
+		else
+			guild_char_offline(g, a);
+	} else if (g == NULL)
+		mapif_guild_noinfo(fd, b);
+	else if (!guild_calcinfo(g))
+		mapif_guild_info(fd, g);
+}
+
+static void guild_read_register(void)
+{
+	struct cread_def d = { "guild", sizeof(struct cread_guild), 30, guild_read_work, guild_newest, guild_read_reply, guild_read_loaded, NULL };
+	if (inter_write_threaded())
+		cread_register(CREAD_GUILD, &d);
+}
+
 // Return guild info to client
 int mapif_parse_GuildInfo(int fd,int guild_id)
 {
-	struct guild * g = inter_guild_fromsql(guild_id); //We use this because on start-up the info of castle-owned guilds is requied. [Skotlex]
+	struct guild * g;
+	if (guild_id > 0 && cread_request(CREAD_GUILD, guild_id, fd, 0, guild_id))
+		return 0; // [cread] guild_read_reply
+	g = inter_guild_fromsql(guild_id); //We use this because on start-up the info of castle-owned guilds is requied. [Skotlex]
 	if(g)
 	{
 		if (!guild_calcinfo(g))
@@ -1720,6 +1766,7 @@ int mapif_parse_BreakGuild(int fd,int guild_id)
 
 	//Remove the guild from memory. [Skotlex]
 	idb_remove(guild_db_, guild_id);
+	cread_touch(CREAD_GUILD, guild_id); // [cread]
 	return 0;
 }
 

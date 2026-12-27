@@ -44,6 +44,7 @@ enum {
 	TABLE_GUILD_STORAGE,
 };
 
+int char_is_online(int char_id); // on a map-server (or its autotrade shop is)
 int memitemdata_to_sql(struct itemtmp mapitem[], int count, int char_id,int tableswitch);
 struct csql;
 int memitemdata_core(struct csql* c, struct itemtmp mapitem[], int count, int char_id, int tableswitch);

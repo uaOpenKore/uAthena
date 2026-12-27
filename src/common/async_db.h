@@ -40,6 +40,9 @@ int async_db_submit(AsyncDB* h, const char* sql);
 // For a caller that reads back what it just wrote. Game thread only.
 int async_db_sync(AsyncDB* h, int timeout_sec);
 
+// 1 when the queue has a writer thread of its own (then async_db_sync may be called from any thread).
+int async_db_threaded(const AsyncDB* h);
+
 // Drain the queue, stop and join the worker, free the engine. NULL-safe.
 void async_db_destroy(AsyncDB* h);
 

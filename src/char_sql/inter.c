@@ -581,6 +581,16 @@ void inter_write_sync(void)
 	if (inter_adb && !async_db_sync(inter_adb, 30))
 		ShowWarning("[dbasync] the queued writes did not reach the DB within 30 s, going on without them.\n");
 }
+
+int inter_write_threaded(void)
+{
+	return inter_adb == NULL || async_db_threaded(inter_adb);
+}
+
+int inter_write_sync_any(int timeout_sec)
+{
+	return inter_adb == NULL || async_db_sync(inter_adb, timeout_sec);
+}
 #endif
 
 // initialize
