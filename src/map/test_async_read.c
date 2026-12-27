@@ -46,7 +46,7 @@ static void reset_capture(void){ cb_calls=0; cb_err=-1; cb_nrows=cb_nfields=-1; 
 
 int main(void)
 {
-	AsyncRead* h = async_read_create("test", "", "", "", "", 0, "");
+	AsyncRead* h = async_read_create("test", "", "", "", "", 0, "", 1);
 	CHECK(h != NULL, "async_read_create returns an engine");
 
 	// 1. A 2x2 result set is snapshotted and delivered to the callback verbatim.
@@ -121,6 +121,21 @@ int main(void)
 	}
 
 	async_read_destroy(h);
+
+	// 6. Four threads: the reads of one table take two of them at most, the oldest others go past the waiting ones.
+	{
+		const char* q[8];
+		int n;
+		h = async_read_create("test4", "", "", "", "", 0, "", 4);
+		async_read_submit(h, "SELECT a FROM `slow` WHERE x=1", on_result, NULL);
+		async_read_submit(h, "SELECT b\nfrom slow", on_result, NULL);
+		async_read_submit(h, "SELECT c FROM slow,other", on_result, NULL);
+		async_read_submit(h, "SELECT `from_x` FROM `char` WHERE name='a FROM slow'", on_result, NULL);
+		async_read_submit(h, "SELECT 1", on_result, NULL);
+		n = async_read__take_all(h, q, 8);
+		CHECK(n == 4 && q[1][7] == 'b' && q[2][7] == '`' && q[3][7] == '1', "a table has half of the threads, others go on");
+		CHECK(async_read_busy_max(h) == 4, "four at work");
+	}
 	printf(failures ? "\n%d FAILURE(S)\n" : "\nALL TESTS PASSED\n", failures);
 	return failures ? 1 : 0;
 }

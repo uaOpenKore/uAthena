@@ -48,11 +48,13 @@ typedef struct AsyncReadResult {
 // passed to submit(); res is owned by the engine and freed right after return.
 typedef void (*async_read_cb)(void* ctx, const AsyncReadResult* res);
 
-// Create and start a reader with its own connection. Returns NULL on failure
+// Create and start the reader: that many threads, each with its own connection. Reads may finish in another order than they
+// were submitted; the reads of one table never take more than half of the threads (rounded up). Returns NULL on failure
 // (callers should then fall back to a synchronous query).
+#define ASYNC_READ_MAX_THREADS 16
 AsyncRead* async_read_create(const char* name, const char* ip, const char* user,
                              const char* pw, const char* db, int port,
-                             const char* codepage);
+                             const char* codepage, int threads);
 
 // Enqueue one SELECT (text copied). cb is required. Returns 1 if queued, 0 if
 // dropped (NULL engine/cb or queue full). Call from the game thread only.
@@ -64,6 +66,8 @@ int async_read_poll(AsyncRead* h);
 
 // Number of requests still in flight (queued or running). For metrics.
 unsigned int async_read_pending(AsyncRead* h);
+// The most threads that worked at the same time since the last call. For metrics.
+int async_read_busy_max(AsyncRead* h);
 
 // Stop and join the worker, discard anything in flight (pending callbacks are
 // NOT invoked), free the engine. NULL-safe.
@@ -76,6 +80,7 @@ void     async_read_test_set_rows(int nrows, int nfields, const char* const* cel
 void     async_read_test_fail_servergone(int n); // next n execs report conn-lost
 unsigned async_read_test_submitted(void);
 void     async_read__run_worker_once(AsyncRead* h); // process one queued req synchronously
+int      async_read__take_all(AsyncRead* h, const char** sql, int max);
 #endif
 
 #endif /* _MAP_ASYNC_READ_H_ */

@@ -17,6 +17,7 @@
 #define DBREAD_METRIC_MS 600000
 
 int map_read_thread = 1;
+int map_read_threads = 4;
 
 struct dbread_req {
 	async_read_cb cb;
@@ -96,9 +97,10 @@ int dbread_submit(const char* sql, async_read_cb cb, int ctx)
 static int dbread_metric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
 	unsigned int waiting = async_read_pending(lane);
+	int busy = async_read_busy_max(lane);
 	if (metrics_log && (m_read || waiting))
-		ShowInfo("[DBREADMETRIC] read=%u failed=%u avg_ms=%u max_ms=%u waiting=%u\n",
-			m_read, m_failed, m_read ? m_sum_ms / m_read : 0, m_max_ms, waiting);
+		ShowInfo("[DBREADMETRIC] read=%u failed=%u avg_ms=%u max_ms=%u waiting=%u parallel=%d/%d\n",
+			m_read, m_failed, m_read ? m_sum_ms / m_read : 0, m_max_ms, waiting, busy, map_read_threads);
 	m_read = m_failed = m_sum_ms = m_max_ms = 0;
 	return 0;
 }
@@ -107,7 +109,7 @@ void dbread_init(const char* ip, const char* user, const char* pw, const char* d
 {
 	if (!map_read_thread)
 		return;
-	lane = async_read_create("map_read", ip, user, pw, db, port, codepage);
+	lane = async_read_create("map_read", ip, user, pw, db, port, codepage, map_read_threads);
 	if (lane == NULL)
 		return; // every read stays on the main loop
 	add_timer_func_list(dbread_poll_timer, "dbread_poll_timer");

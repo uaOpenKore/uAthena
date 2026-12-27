@@ -3304,6 +3304,8 @@ int map_config_read(char *cfgName)
 				enable_spy = config_switch(w2);
 			} else if (strcmpi(w1, "map_read_thread") == 0) {
 				map_read_thread = config_switch(w2); // [dbread]
+			} else if (strcmpi(w1, "map_read_threads") == 0) {
+				map_read_threads = cap_value(atoi(w2), 1, 16);
 			} else if (strcmpi(w1, "metrics_log") == 0) {
 				metrics_log = atoi(w2); // [metrics] LOOPMETRIC/MOBMETRIC: 0 off, 1 summaries, 2 + events
 			} else if (strcmpi(w1, "mobmetric_interval") == 0) {
