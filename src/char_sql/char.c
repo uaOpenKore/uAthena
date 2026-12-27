@@ -27,6 +27,7 @@
 #include "char_rental.h"
 #include "char.h"
 #include "char_async_load.h"	// async character-load lane (auth-resilience)
+#include "char_read.h"
 #include "char_save.h"	// [csave] saves on their own DB connection
 
 #include <sys/types.h>
@@ -2068,6 +2069,7 @@ int delete_char_sql(int char_id, int partner_id)
 		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 	}
+	cread_touch(CREAD_CHARREG, char_id);
 	
 	/* delete skills */
 	sprintf(tmp_sql,"DELETE FROM `%s` WHERE `char_id`='%d'",skill_db, char_id);
@@ -3081,6 +3083,7 @@ int parse_frommap(int fd)
 			server_fd[id] = -1;
 			online_char_db->foreach(online_char_db,char_db_setoffline,id); //Tag relevant chars as 'in disconnected' server.
 			inter_storage_guildlock_release(fd); //free any guild-storage locks this map-server held
+			cread_fd_closed(fd); // [cread] nobody waits for its reads any more
 		}
 		do_close(fd);
 		return 0;
@@ -5203,6 +5206,8 @@ int char_config_read(const char* cfgName)
 			safestrncpy(map_server_ip_allow, w2, sizeof(map_server_ip_allow));
 		} else if (strcmpi(w1, "savemetric_interval") == 0) {
 			savemetric_interval = max(10, atoi(w2));
+		} else if (strcmpi(w1, "char_read_thread") == 0) {
+			char_read_thread = config_switch(w2); // [cread]
 		} else if (strcmpi(w1, "relogmetric_interval") == 0) {
 			relogmetric_interval = max(10, atoi(w2));
 		} else if (char_archive_config(w1, w2)) {
@@ -5230,6 +5235,7 @@ void do_final(void)
 	socket_unwatch_fd(acl_wake_fd(char_load_lane)); // [wakeup] before acl_destroy closes it
 	acl_destroy(char_load_lane); // stop the async char-load worker + join
 	char_load_lane = NULL;
+	cread_final();
 	// a last try for character saves that failed (each failure is logged); needs the item db, so before it goes
 	char_pending_final(); // [csave] through the save lane, waiting for it
 	char_pending_db->destroy(char_pending_db, NULL);
@@ -5494,6 +5500,8 @@ int do_init(int argc, char **argv)
 	// the fallback when there is no eventfd.
 	// [csave] the saves get their own lane (char_save.h)
 	csave_init(char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port, default_codepage);
+	// [cread] and so do the reads the map-servers ask for (char_read.h)
+	cread_init(char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port, default_codepage);
 
 	char_load_lane = acl_create("char_load", char_server_ip, char_server_id, char_server_pw,
 		char_server_db, char_server_port, default_codepage, char_load_work, char_load_done);

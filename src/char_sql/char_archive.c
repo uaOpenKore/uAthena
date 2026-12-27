@@ -28,6 +28,7 @@
 #include "../common/sqlarchive.h"
 #include "char.h"
 #include "inter.h"
+#include "char_read.h"
 #include "char_save.h"
 #include "int_guild.h"
 #include "int_party.h"
@@ -386,6 +387,7 @@ static int archive_account(int account_id, const char* userid, const char* lastl
 		char_read_fame_list();
 		char_send_fame_list(-1);
 	}
+	cread_touch_all(); // [cread] nobody plays it, but a read may be on its way
 	ShowInfo("[ARCHIVE] archived aid=%d userid='%s' lastlogin=%s chars=%d [%s] arc_no=%d\n", account_id, userid, lastlogin, nchars, names, arc_no);
 	return 1;
 }

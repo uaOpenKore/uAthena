@@ -13,6 +13,7 @@
 #include "../common/async_db.h"
 #include "char_idcompact.h"
 #include "inter.h"
+#include "char_read.h"
 #include "char_save.h"	// [csave]
 #include "int_party.h"
 #include "int_guild.h"
@@ -227,17 +228,32 @@ static int accreg_pending_flush(int type, int key)
 	return 1;
 }
 
-static int accreg_pending_flush_sub(DBKey key, void* data, va_list ap)
+static void inter_accreg_save_async(int account_id, int char_id, const struct accreg* reg, int type);
+
+static int accreg_pending_ids_sub(DBKey key, void* data, va_list ap)
 {
-	int type = va_arg(ap, int);
-	accreg_pending_flush(type, key.i);
+	int* ids = va_arg(ap, int*);
+	int* n = va_arg(ap, int*);
+	int max = va_arg(ap, int);
+	if (*n < max)
+		ids[(*n)++] = key.i;
 	return 0;
 }
 
+// The failed saves go to the save lane again: the main loop does not wait for the DB.
 static int accreg_pending_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
-	accreg_pending_db[0]->foreach(accreg_pending_db[0], accreg_pending_flush_sub, 2);
-	accreg_pending_db[1]->foreach(accreg_pending_db[1], accreg_pending_flush_sub, 3);
+	static struct accreg copy; // the submit frees the pending one
+	int ids[256], n, i, type;
+	for (type = 2; type <= 3; type++) {
+		n = 0;
+		accreg_pending(type)->foreach(accreg_pending(type), accreg_pending_ids_sub, ids, &n, 256);
+		for (i = 0; i < n; i++) {
+			memcpy(&copy, idb_get(accreg_pending(type), ids[i]), sizeof(copy));
+			ShowInfo("inter_accreg: the failed save of the %s variables of %d is written again.\n", type == 3 ? "character" : "account", ids[i]);
+			inter_accreg_save_async(copy.account_id, copy.char_id, &copy, type);
+		}
+	}
 	return 0;
 }
 
@@ -256,6 +272,17 @@ static int accreg_pending_final_sub(DBKey key, void* data, va_list ap)
 // [csave] A variable save on the save lane (char_save.h); a failed one is kept for accreg_pending_timer.
 struct csave_reg { struct csave_job job; int type; struct accreg reg; };
 
+// [cread] The newest save at the lane, per key: what the variables are until it is in the DB.
+static struct dbt* accreg_queued_db[2] = { NULL, NULL };
+static struct dbt* accreg_queued(int type) { return accreg_queued_db[type == 3 ? 1 : 0]; }
+
+static const void* accreg_newest(int kind, int key)
+{
+	int type = kind == CREAD_CHARREG ? 3 : 2;
+	struct csave_reg* j = (struct csave_reg*)idb_get(accreg_queued(type), key);
+	return j ? &j->reg : (struct accreg*)idb_get(accreg_pending(type), key);
+}
+
 static int csave_reg_work(struct csql* c, struct csave_job* job)
 {
 	struct csave_reg* j = (struct csave_reg*)job;
@@ -265,6 +292,8 @@ static int csave_reg_work(struct csql* c, struct csave_job* job)
 static void csave_reg_done(struct csave_job* job, int latest)
 {
 	struct csave_reg* j = (struct csave_reg*)job;
+	if (idb_get(accreg_queued(j->type), job->key) == j)
+		idb_remove(accreg_queued(j->type), job->key);
 	if (!job->ok) {
 		ShowError("inter_accreg: saving the %s variables of %d failed and was rolled back: %s\n",
 			j->type == 3 ? "character" : "account", job->key, job->err);
@@ -291,14 +320,20 @@ static void inter_accreg_save_async(int account_id, int char_id, const struct ac
 	j->job.work = csave_reg_work;
 	j->job.done = csave_reg_done;
 	accreg_pending_drop(type, j->job.key); // this save carries all of them: it supersedes a failed older one
+	idb_put(accreg_queued(type), j->job.key, j);
+	cread_touch(type == 3 ? CREAD_CHARREG : CREAD_ACCREG, j->job.key);
 	csave_submit(&j->job);
 }
 
-// Load account_reg from sql (type=2)
-int inter_accreg_fromsql(int account_id,int char_id, struct accreg *reg, int type)
+// Load the character (type 3) or account (type 2) variables over the connection c (the read thread or the game
+// thread). A read that fails returns 0, never an empty list: the map-server's next save of an empty list would
+// delete every stored variable of that type.
+static int accreg_load_core(struct csql* c, int account_id, int char_id, struct accreg* reg, int type)
 {
-	int j=0;
-	if (reg==NULL) return 0;
+	int j;
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+
 	memset(reg, 0, sizeof(struct accreg));
 	reg->account_id=account_id;
 	reg->char_id=char_id;
@@ -306,36 +341,50 @@ int inter_accreg_fromsql(int account_id,int char_id, struct accreg *reg, int typ
 	//`global_reg_value` (`type`, `account_id`, `char_id`, `str`, `value`)
 	switch (type) {
 	case 3: //char reg
-		sprintf (tmp_sql, "SELECT `str`, `value` FROM `%s` WHERE `type`=3 AND `char_id`='%d'",reg_db, reg->char_id);
+		sprintf(c->buf, "SELECT `str`, `value` FROM `%s` WHERE `type`=3 AND `char_id`='%d'",reg_db, char_id);
 	break;
 	case 2: //account reg
-		sprintf (tmp_sql, "SELECT `str`, `value` FROM `%s` WHERE `type`=2 AND `account_id`='%d'",reg_db, reg->account_id);
+		sprintf(c->buf, "SELECT `str`, `value` FROM `%s` WHERE `type`=2 AND `account_id`='%d'",reg_db, account_id);
 	break;
-	case 1: //account2 reg
-		ShowError("inter_accreg_fromsql: Char server shouldn't handle type 1 registry values (##). That is the login server's work!\n");
+	default: // type 1 (##) is the login server's work
 		return 0;
 	}
-	// A read that fails returns 0, never an empty list: the map-server's next save of an empty list would
-	// delete every stored variable of that type.
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	if (CSQL_QUERY(c))
 		return 0;
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res == NULL) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	res = mysql_store_result(c->h);
+	if (res == NULL) {
+		if (c->capture)
+			snprintf(c->err, sizeof(c->err), "%s (at %s:%d - %s)", mysql_error(c->h), __FILE__, __LINE__, c->buf);
+		else
+			ShowSQL("DB error - %s\n",mysql_error(c->h));
 		return 0;
 	}
 
-	for(j=0; j < MAX_REG_NUM && (sql_row = mysql_fetch_row(sql_res)); j++){
-		safestrncpy(reg->reg[j].str, sql_row[0], sizeof(reg->reg[j].str));
-		safestrncpy(reg->reg[j].value, sql_row[1], sizeof(reg->reg[j].value));
+	for(j=0; j < MAX_REG_NUM && (row = mysql_fetch_row(res)); j++){
+		safestrncpy(reg->reg[j].str, row[0], sizeof(reg->reg[j].str));
+		safestrncpy(reg->reg[j].value, row[1], sizeof(reg->reg[j].value));
 	}
-	mysql_free_result(sql_res);
+	mysql_free_result(res);
 	reg->reg_num=j;
 	return 1;
+}
+
+int inter_accreg_fromsql(int account_id,int char_id, struct accreg *reg, int type)
+{
+	return reg != NULL && accreg_load_core(csql_main(), account_id, char_id, reg, type);
+}
+
+// [cread] on the read thread
+static int accreg_read_work(struct csql* c, int kind, int key, void* data)
+{
+	int type = kind == CREAD_CHARREG ? 3 : 2;
+	return accreg_load_core(c, type == 2 ? key : 0, type == 3 ? key : 0, (struct accreg*)data, type) ? 0 : 1;
+}
+
+static void mapif_account_reg_send(int fd, int account_id, int char_id, int type, const struct accreg* reg);
+static void accreg_read_reply(int fd, int account_id, int char_id, int kind, const void* data)
+{
+	mapif_account_reg_send(fd, account_id, char_id, kind == CREAD_CHARREG ? 3 : 2, (const struct accreg*)data);
 }
 
 // Initialize
@@ -344,6 +393,10 @@ int inter_accreg_sql_init(void)
 	CREATE(accreg_pt, struct accreg, 1);
 	accreg_pending_db[0] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
 	accreg_pending_db[1] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
+	accreg_queued_db[0] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
+	accreg_queued_db[1] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
+	cread_register(CREAD_CHARREG, "character variables", sizeof(struct accreg), accreg_read_work, accreg_newest, accreg_read_reply);
+	cread_register(CREAD_ACCREG, "account variables", sizeof(struct accreg), accreg_read_work, accreg_newest, accreg_read_reply);
 	add_timer_func_list(accreg_pending_timer, "accreg_pending_timer");
 	add_timer_interval(gettick() + 10*1000, accreg_pending_timer, 0, 0, 10*1000);
 	return 0;
@@ -645,6 +698,8 @@ void inter_final(void)
 	accreg_pending_db[1]->foreach(accreg_pending_db[1], accreg_pending_final_sub, 3);
 	accreg_pending_db[0]->destroy(accreg_pending_db[0], NULL);
 	accreg_pending_db[1]->destroy(accreg_pending_db[1], NULL);
+	accreg_queued_db[0]->destroy(accreg_queued_db[0], NULL);
+	accreg_queued_db[1]->destroy(accreg_queued_db[1], NULL);
 
 	inter_guild_sql_final();
 	inter_storage_sql_final();
@@ -723,36 +778,39 @@ int mapif_account_reg(int fd,unsigned char *src)
 	return 0;
 }
 
-// Send the requested account_reg
-int mapif_account_reg_reply(int fd,int account_id,int char_id, int type)
+static void mapif_account_reg_send(int fd, int account_id, int char_id, int type, const struct accreg* reg)
 {
-	struct accreg *reg=accreg_pt;
+	int i, p = 13;
 	// Room for every variable (at most 13 + 96*288 bytes): the reply used to stop at 5000 bytes, and the
 	// map-server's next save then deleted the variables it never got.
 	WFIFOHEAD(fd, 13 + MAX_REG_NUM*(sizeof(reg->reg[0].str)+sizeof(reg->reg[0].value)));
-	if ((type == 2 || type == 3) && !csave_wait_account(account_id)) // [csave] their queued saves first
-		return 0;
-	if (type == 2 || type == 3) // a failed save of these variables must reach the DB before they are read
-		if (!accreg_pending_flush(type, type == 3 ? char_id : account_id))
-			return 0; // still failing: no reply, as for a read error
-	if (!inter_accreg_fromsql(account_id,char_id,reg,type))
-		return 0; // DB error: no reply, so the map-server keeps refusing changes instead of saving over the stored ones
-
 	WFIFOW(fd,0)=0x3804;
 	WFIFOL(fd,4)=account_id;
 	WFIFOL(fd,8)=char_id;
 	WFIFOB(fd,12)=type;
-	if(reg->reg_num==0){
-		WFIFOW(fd,2)=13;
-	}else{
-		int i,p;
-		for (p=13,i = 0; i < reg->reg_num; i++) {
-			p+= sprintf(WFIFOP(fd,p), "%s", reg->reg[i].str)+1; //We add 1 to consider the '\0' in place.
-			p+= sprintf(WFIFOP(fd,p), "%s", reg->reg[i].value)+1;
-		}
-		WFIFOW(fd,2)=p;
+	for (i = 0; i < reg->reg_num; i++) {
+		p+= sprintf((char*)WFIFOP(fd,p), "%s", reg->reg[i].str)+1; //We add 1 to consider the '\0' in place.
+		p+= sprintf((char*)WFIFOP(fd,p), "%s", reg->reg[i].value)+1;
 	}
+	WFIFOW(fd,2)=p;
 	WFIFOSET(fd,WFIFOW(fd,2));
+}
+
+// Send the requested account_reg
+int mapif_account_reg_reply(int fd,int account_id,int char_id, int type)
+{
+	struct accreg *reg=accreg_pt;
+	if (type != 2 && type != 3)
+		return 0;
+	if (cread_request(type == 3 ? CREAD_CHARREG : CREAD_ACCREG, type == 3 ? char_id : account_id, fd, account_id, char_id))
+		return 0; // [cread] answered from the read thread
+	if (!csave_wait_account(account_id)) // [csave] their queued saves first
+		return 0;
+	if (!accreg_pending_flush(type, type == 3 ? char_id : account_id)) // a failed save of these variables must reach the DB before they are read
+		return 0; // still failing: no reply, as for a read error
+	if (!inter_accreg_fromsql(account_id,char_id,reg,type))
+		return 0; // DB error: no reply, so the map-server keeps refusing changes instead of saving over the stored ones
+	mapif_account_reg_send(fd, account_id, char_id, type, reg);
 	return 0;
 }
 
