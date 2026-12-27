@@ -14,6 +14,9 @@
 #include "../common/showmsg.h"
 
 #include "char.h"
+#ifndef TXT_SQL_CONVERT
+#include "char_save.h"	// [csave]
+#endif
 
 #ifndef TXT_SQL_CONVERT
 struct party_data {
@@ -100,6 +103,50 @@ static void int_party_calc_state(struct party_data *p)
 	return;
 }
 #endif //TXT_SQL_CONVERT
+#ifndef TXT_SQL_CONVERT
+// [csave] The changes of a party are written on the save lane (char_save.h), in order with the character saves, which
+// write the same char.party_id: a select of the member's account waits for them like for its saves. The party in memory
+// (party_db_) is the truth meanwhile. Only creating one stays on the main loop: it needs the id the DB gives.
+struct csave_party {
+	struct csave_job job;
+	char name[NAME_LENGTH];
+	char q[2][512];
+};
+
+static int csave_party_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_party* j = (struct csave_party*)job;
+	int i, errors = 0;
+	for (i = 0; i < 2; i++)
+		if (j->q[i][0] && csql_query_str(c, j->q[i], __FILE__, __LINE__))
+			errors++;
+	return errors;
+}
+
+static void csave_party_done(struct csave_job* job, int latest)
+{
+	struct csave_party* j = (struct csave_party*)job;
+	if (!job->ok)
+		ShowError("inter_party: a change of party %d was not saved: %s\n", job->key, job->err);
+	else if (save_log && j->name[0])
+		ShowInfo("Party Saved (%d - %s)\n", job->key, j->name);
+	aFree(j);
+}
+
+static struct csave_party* party_write(int party_id, int account_id, int char_id, const char* name)
+{
+	struct csave_party* j = (struct csave_party*)aCalloc(1, sizeof(struct csave_party));
+	j->job.account_id = account_id; // a character select of the account waits for it
+	j->job.char_id = char_id;
+	j->job.key_kind = CSAVE_KEY_PARTY;
+	j->job.key = party_id;
+	j->job.work = csave_party_work;
+	j->job.done = csave_party_done;
+	if (name)
+		safestrncpy(j->name, name, sizeof(j->name));
+	return j;
+}
+#endif
 // Save party to mysql
 int inter_party_tosql(struct party *p, int flag, int index)
 {
@@ -118,16 +165,10 @@ int inter_party_tosql(struct party *p, int flag, int index)
 #ifndef TXT_SQL_CONVERT
 	if (flag&PS_BREAK) { //Break the party
 		// we'll skip name-checking and just reset everyone with the same party id [celest]
-		sprintf (tmp_sql, "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
-		sprintf(tmp_sql, "DELETE FROM `%s` WHERE `party_id`='%d'", party_db, party_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		struct csave_party* j = party_write(party_id, 0, 0, NULL);
+		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
+		snprintf(j->q[1], sizeof(j->q[1]), "DELETE FROM `%s` WHERE `party_id`='%d'", party_db, party_id);
+		csave_submit(&j->job);
 		//Remove from memory
 		idb_remove(party_db_, party_id);
 		return 1;
@@ -172,46 +213,40 @@ int inter_party_tosql(struct party *p, int flag, int index)
 #ifndef TXT_SQL_CONVERT
 	if (flag&PS_BASIC) {
 		//Update party info.
-		sprintf(tmp_sql, "UPDATE `%s` SET `name`='%s', `exp`='%d', `item`='%d' WHERE `party_id`='%d'",
+		struct csave_party* j = party_write(party_id, 0, 0, p->name);
+		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s` SET `name`='%s', `exp`='%d', `item`='%d' WHERE `party_id`='%d'",
 			party_db, t_name, p->exp, p->item, party_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		csave_submit(&j->job);
 	}
 
 	if (flag&PS_LEADER) {
 		//Update leader
-		sprintf(tmp_sql, "UPDATE `%s`  SET `leader_id`='%d', `leader_char`='%d' WHERE `party_id`='%d'",
+		struct csave_party* j = party_write(party_id, 0, 0, p->name);
+		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s`  SET `leader_id`='%d', `leader_char`='%d' WHERE `party_id`='%d'",
 			party_db, p->member[index].account_id, p->member[index].char_id, party_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		csave_submit(&j->job);
 	}
-	
+
 	if (flag&PS_ADDMEMBER) {
 		//Add one party member.
-		sprintf (tmp_sql, "UPDATE `%s` SET `party_id`='%d' WHERE `account_id`='%d' AND `char_id`='%d'",
+		struct csave_party* j = party_write(party_id, p->member[index].account_id, p->member[index].char_id, p->name);
+		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s` SET `party_id`='%d' WHERE `account_id`='%d' AND `char_id`='%d'",
 			char_db, party_id, p->member[index].account_id, p->member[index].char_id);
-		if (mysql_query (&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		csave_submit(&j->job);
 	}
 
 	if (flag&PS_DELMEMBER) {
 		//Remove one party member.
-		sprintf (tmp_sql, "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d' AND `account_id`='%d' AND `char_id`='%d'",
+		struct csave_party* j = party_write(party_id, p->member[index].account_id, p->member[index].char_id, p->name);
+		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d' AND `account_id`='%d' AND `char_id`='%d'",
 			char_db, party_id, p->member[index].account_id, p->member[index].char_id);
-		if (mysql_query (&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		csave_submit(&j->job);
 	}
 #endif //TXT_SQL_CONVERT
+#ifdef TXT_SQL_CONVERT
 	if (save_log)
 		ShowInfo("Party Saved (%d - %s)\n", party_id, p->name);
+#endif
 	return 1;
 }
 #ifndef TXT_SQL_CONVERT
@@ -234,7 +269,10 @@ struct party_data *inter_party_fromsql(int party_id)
 	//Load from memory
 	if ((p = idb_get(party_db_, party_id)) != NULL)
 		return p;
-	
+	// [csave] Not in memory but with a write under way: it was broken just now, its rows only wait to be deleted.
+	if (csave_pending_key(CSAVE_KEY_PARTY, party_id))
+		return NULL;
+
 	p = party_pt;
 	memset(p, 0, sizeof(struct party_data));
 
@@ -659,11 +697,9 @@ int mapif_parse_PartyLeave(int fd, int party_id, int account_id, int char_id)
 	if (!p && party_load_failed)
 		return 0; // a DB error, not a missing party: don't take every member out of it
 	if (!p) { //Party does not exists?
-		sprintf(tmp_sql, "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		}
+		struct csave_party* w = party_write(party_id, account_id, char_id, NULL);
+		snprintf(w->q[0], sizeof(w->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
+		csave_submit(&w->job);
 		return 0;
 	}
 

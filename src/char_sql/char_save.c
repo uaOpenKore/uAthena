@@ -286,7 +286,7 @@ void csave_init(const char* ip, const char* user, const char* pw, const char* db
 	add_timer_func_list(csave_poll_timer, "csave_poll_timer");
 	if (socket_watch_fd(acl_wake_fd(lane), csave_lane_wake) != 0)
 		add_timer_interval(gettick() + 20, csave_poll_timer, 0, 0, 20);
-	ShowStatus("csave: character, variable, pet and storage saves run on their own DB connection.\n");
+	ShowStatus("csave: character, variable, pet, storage and party saves run on their own DB connection.\n");
 }
 
 void csave_final(void)
