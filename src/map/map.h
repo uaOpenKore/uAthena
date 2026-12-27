@@ -870,6 +870,7 @@ struct map_session_data {
 	int party_invite,party_invite_account;
 
 	int guild_invite,guild_invite_account;
+	int friend_req[8];	// char ids this player has asked to be friends and that have not answered yet, newest first
 	int guild_emblem_id,guild_alliance,guild_alliance_account;
 	short guild_x,guild_y; // For guildmate position display. [Skotlex] should be short [zzo]
 	int guildspy; // [Syrus22]

@@ -7462,6 +7462,14 @@ int pc_equipitem(struct map_session_data *sd,int n,int req_pos)
 	id = sd->inventory_data[n];
 	pos = pc_equippoint(sd,n); //With a few exceptions, item should go in all specified slots.
 
+	if(sd->status.inventory[n].equip) { // worn already: a second slot would point at it too and count its bonus twice
+		if(sd->status.inventory[n].equip == EQP_AMMO)
+			clif_arrowequip(sd,n);
+		else
+			clif_equipitemack(sd,n,0,0);	// fail
+		return 0;
+	}
+
 	if(battle_config.battle_log)
 		ShowInfo("equip %d(%d) %x:%x\n",sd->status.inventory[n].nameid,n,id->equip,req_pos);
 	if(!pc_isequip(sd,n) || !(pos&req_pos) || sd->status.inventory[n].attribute==1 ) { // [Valaris]

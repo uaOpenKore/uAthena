@@ -1224,7 +1224,7 @@ int guild_skillup(TBL_PC* sd, int skill_num)
 	if( g->skill_point > 0 &&
 			g->skill[idx].id != 0 &&
 			g->skill[idx].lv < guild_skill_get_max(skill_num) )
-		intif_guild_skillup(g->guild_id, skill_num, sd->status.account_id);
+		intif_guild_skillup(g->guild_id, skill_num, sd->status.account_id, guild_skill_get_max(skill_num));
 
 	return 0;
 }
