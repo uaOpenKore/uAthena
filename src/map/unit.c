@@ -1850,6 +1850,7 @@ int unit_free(struct block_list *bl, int clrtype)
 		guild_send_memberinfoshort(sd,0);
 		guild_forget_sd(sd); // [partysd]
 		pc_cleareventtimer(sd);
+		pc_inventory_rental_clear(sd); // else it fires for the same account's next session
 		pc_delspiritball(sd,sd->spiritball,1);
 		// Free the autobonus scripts (aStrdup'd in pc_addautobonus). These were only ever cleared
 		// by status_calc_pc with restore=true, which keeps active ones -- so a logout leaked every
