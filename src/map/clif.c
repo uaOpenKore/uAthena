@@ -10838,6 +10838,10 @@ void clif_parse_ProduceMix(int fd,struct map_session_data *sd)
 		sd->menuskill_val = sd->menuskill_id = 0;
 		return;
 	}
+	if (!skill_can_produce_mix(sd, RFIFOW(fd,2), sd->menuskill_val, 1)) { // 0 = cancelled, else not in the window that was open
+		sd->menuskill_val = sd->menuskill_id = 0;
+		return;
+	}
 	skill_produce_mix(sd,0,RFIFOW(fd,2),RFIFOW(fd,4),RFIFOW(fd,6),RFIFOW(fd,8), 1);
 	sd->menuskill_val = sd->menuskill_id = 0;
 }
@@ -12245,6 +12249,18 @@ void clif_friendslist_reqack(struct map_session_data *sd, struct map_session_dat
 	WFIFOSET(fd, packet_len(0x209));
 }
 
+// Drops the friend request of sd to char_id. Returns 1 if there was one.
+static int clif_friend_req_take(struct map_session_data *sd, int char_id)
+{
+	int i;
+	for (i = 0; i < ARRAYLENGTH(sd->friend_req); i++)
+		if (sd->friend_req[i] == char_id) {
+			sd->friend_req[i] = 0;
+			return 1;
+		}
+	return 0;
+}
+
 void clif_parse_FriendsListAdd(int fd, struct map_session_data *sd)
 {
 	struct map_session_data *f_sd;
@@ -12278,6 +12294,10 @@ void clif_parse_FriendsListAdd(int fd, struct map_session_data *sd)
 		return;
 	}
 
+	clif_friend_req_take(sd, f_sd->status.char_id);
+	memmove(sd->friend_req + 1, sd->friend_req, sizeof(sd->friend_req) - sizeof(sd->friend_req[0]));
+	sd->friend_req[0] = f_sd->status.char_id;
+
 	f_fd = f_sd->fd;
 	WFIFOHEAD(f_fd,packet_len(0x207));
 	WFIFOW(f_fd,0) = 0x207;
@@ -12304,7 +12324,9 @@ void clif_parse_FriendsListReply(int fd, struct map_session_data *sd)
 	f_sd = map_id2sd(account_id); //The account id is the same as the bl.id of players.
 	if (f_sd == NULL)
 		return;
-		
+	if (!clif_friend_req_take(f_sd, sd->status.char_id))
+		return; // that player has not asked this one
+
 	if (reply == 0)
 		clif_friendslist_reqack(f_sd, sd, 1);
 	else {
