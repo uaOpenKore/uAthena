@@ -19,7 +19,7 @@ LOGIN_ALL_H = $(wildcard *.h) $(wildcard ../common/*.h) $(wildcard ../../Makefil
 %.o: %.c $(LOGIN_ALL_H)
 	$(COMPILE.c) $(OUTPUT_OPTION) $<
 
-../../login-server_sql: login.o async_db.o $(COMMON_OBJ)
+../../login-server_sql: login.o async_db.o char_async_load.o $(COMMON_OBJ)
 	$(CC) -o $@ $^ $(LIB_S)
 
 clean:
@@ -31,4 +31,8 @@ clean:
 async_db.o: ../common/async_db.c ../common/async_db.h ../common/showmsg.h $(wildcard ../../Makefile.cache)
 	$(COMPILE.c) $(OUTPUT_OPTION) $<
 
-login.o: login.c login.h $(COMMON_H)
+# [loginread] the pool of reader threads, the same as the char-server's
+char_async_load.o: ../char_sql/char_async_load.c ../char_sql/char_async_load.h ../common/showmsg.h $(wildcard ../../Makefile.cache)
+	$(COMPILE.c) $(OUTPUT_OPTION) $<
+
+login.o: login.c login.h ../char_sql/char_async_load.h $(COMMON_H)

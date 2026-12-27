@@ -19,6 +19,7 @@
 #include "../common/random.h"
 #include "../common/md5calc.h"
 #include "../common/async_db.h"
+#include "../char_sql/char_async_load.h" // the pool of reader threads
 #include "login.h"
 
 #include <stdio.h>
@@ -190,6 +191,8 @@ void remove_online_user(int account_id)
 #define IPBAN_REFRESH_SEC 60		// the refresher re-reads ipbanlist this often (rows the web site adds or removes)
 #define PASSFAIL_MAX 64				// failures kept per address (dynamic_pass_failure_ban_limit is capped by it)
 static AsyncDB* login_adb = NULL;
+static void login_read_init(void);	// [loginread]
+static void login_read_final(void);
 
 // A write whose result the login-server does not need: queued, or run here if the writer could not start.
 static void login_write(const char* sql)
@@ -480,33 +483,18 @@ static struct ag_state* authguard_get(const char* userid, bool create)
 	return e ? &e->st : NULL;
 }
 
-// The account's last login address from the DB: the owner gets in even when the server restarted since.
-static bool authguard_last_ip(const char* userid, uint32 ipl)
-{
-	char t_uid[2 * NAME_LENGTH + 1], ip[16];
-	bool same = false;
-	jstrescapecpy(t_uid, userid);
-	sprintf(ip, "%u.%u.%u.%u", CONVIP(ipl));
-	sprintf(tmpsql, "SELECT `last_ip` FROM `%s` WHERE `%s` = %s '%s'", login_db, login_db_userid,
-		login_config.case_sensitive ? "BINARY" : "", t_uid);
-	if (mysql_query(&mysql_handle, tmpsql) == 0 && (sql_res = mysql_store_result(&mysql_handle)) != NULL) {
-		if ((sql_row = mysql_fetch_row(sql_res)) != NULL && sql_row[0])
-			same = strcmp(sql_row[0], ip) == 0;
-		mysql_free_result(sql_res);
-	}
-	return same;
-}
-
 // Before the password is checked: a locked account is refused (code 6, "until <time>") unless the address is one
-// it logged in from. Returns true when refused (the reply is sent).
-static bool authguard_refuse(int fd, const char* userid, uint32 ipl)
+// it logged in from. Returns true when refused (the reply is sent). last_ip: the last login address in the DB, so the
+// owner gets in even when the server restarted since.
+static bool authguard_refuse(int fd, const char* userid, uint32 ipl, const char* last_ip)
 {
 	struct ag_state* st = authguard_get(userid, false);
 	time_t now = time(NULL);
-	char until[24], who[NAME_LENGTH + 8];
+	char until[24], who[NAME_LENGTH + 8], ip[16];
 	if (!login_config.account_fail_ban || st == NULL || !ag_locked(st, now))
 		return false;
-	if (ag_trusted(st, &login_config.account_fail, ipl, now) || authguard_last_ip(userid, ipl))
+	sprintf(ip, "%u.%u.%u.%u", CONVIP(ipl));
+	if (ag_trusted(st, &login_config.account_fail, ipl, now) || strcmp(last_ip, ip) == 0)
 		return false;
 	strftime(until, 20, login_config.date_format, localtime(&st->lock_until));
 	until[19] = '\0';
@@ -746,6 +734,7 @@ int mmo_auth_sqldb_init(void)
 	}
 
 	sql_ping_init();
+	login_read_init();
 
 	return 0;
 }
@@ -778,6 +767,7 @@ void mmo_db_close(void)
 			do_close(fd);
 		}
 	}
+	login_read_final();
 	ipban_final();
 	async_db_destroy(login_adb); // [dbasync] writes the queued logs and ban rows, joins the writer
 	login_adb = NULL;
@@ -785,6 +775,405 @@ void mmo_db_close(void)
 	ShowStatus("close DB connect....\n");
 	if (login_fd > 0)
 		do_close(login_fd);
+}
+
+//-----------------------------------------------------
+// [loginread] The reads of a login and of the char-servers' questions go to a pool of threads, each with its own DB
+// connection (S. 2026-12-27, Doc/login_read_threads.md): a DB that hangs does not stop the login-server.
+// The threads only fill the job; every check, reply and write stays on the main loop. A row that this server changed
+// while it was read (a ban, an unban, the ## variables) is read again: an answer is never older than its own writes.
+//-----------------------------------------------------
+enum { LRC_LOGIN, LRC_REG }; // the tables, see acl_submit_job
+static int login_read_threads = 4; // login_athena.conf: 0 = on the main loop, as before
+static ACharLane* login_lane = NULL;
+static unsigned int login_seq = 0;		// this server changed a row of `login` that a login looks at
+static unsigned int accreg_seq[256];	// the same for the ## variables, by account id
+static unsigned int lr_read, lr_failed, lr_reread, lr_sum_ms, lr_max_ms; // [LOGINREADMETRIC]
+
+struct lr_job { struct lr_job *prev, *next; }; // first in every job: what is still on its way is freed at the end
+static struct lr_job lr_jobs = { &lr_jobs, &lr_jobs };
+
+static void* lr_new(size_t size)
+{
+	struct lr_job* j = (struct lr_job*)aCalloc(1, size);
+	j->next = &lr_jobs;
+	j->prev = lr_jobs.prev;
+	j->prev->next = lr_jobs.prev = j;
+	return j;
+}
+
+static void lr_free(void* job)
+{
+	struct lr_job* j = (struct lr_job*)job;
+	j->prev->next = j->next;
+	j->next->prev = j->prev;
+	aFree(j);
+}
+
+static void login_read_count(t_tick asked, bool ok)
+{
+	unsigned int ms = (unsigned int)DIFF_TICK(gettick_nocache(), asked);
+	lr_read++;
+	if (!ok)
+		lr_failed++;
+	lr_sum_ms += ms;
+	if (ms > lr_max_ms)
+		lr_max_ms = ms;
+}
+
+// ---- the account of a login
+enum { LR_FAILED, LR_NONE, LR_FOUND };
+struct login_row {
+	int state;
+	int account_id, status, level;
+	char sex;
+	long connect_until, ban_until;
+	char pass[256], lastlogin[24], last_ip[16];
+	char err[256];
+};
+
+// Any thread, its own connection. h NULL: no connection.
+static void login_row_read(MYSQL* h, const char* esc_uid, struct login_row* r)
+{
+	char q[2048];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	memset(r, 0, sizeof(*r)); // LR_FAILED
+	snprintf(q, sizeof(q), "SELECT `%s`,`%s`,`lastlogin`,`sex`,`connect_until`,`ban_until`,`state`,`%s`,`last_ip`"
+		" FROM `%s` WHERE `%s`= %s '%s'", login_db_account_id, login_db_user_pass, login_db_level, login_db, login_db_userid,
+		login_config.case_sensitive ? "BINARY" : "", esc_uid);
+	if (h == NULL || mysql_query(h, q) || (res = mysql_store_result(h)) == NULL) {
+		snprintf(r->err, sizeof(r->err), "%s", h ? mysql_error(h) : "no DB connection");
+		return;
+	}
+	if ((row = mysql_fetch_row(res)) == NULL)
+		r->state = LR_NONE;
+	else {
+		r->state = LR_FOUND;
+		r->account_id = atoi(row[0]);
+		snprintf(r->pass, sizeof(r->pass), "%s", row[1] ? row[1] : "");
+		snprintf(r->lastlogin, sizeof(r->lastlogin), "%s", row[2] ? row[2] : "");
+		r->sex = row[3] ? row[3][0] : 'M';
+		r->connect_until = row[4] ? atol(row[4]) : 0;
+		r->ban_until = row[5] ? atol(row[5]) : 0;
+		r->status = row[6] ? atoi(row[6]) : 0;
+		r->level = row[7] ? atoi(row[7]) : 0;
+		snprintf(r->last_ip, sizeof(r->last_ip), "%s", row[8] ? row[8] : "");
+	}
+	mysql_free_result(res);
+}
+
+struct login_ask {
+	struct lr_job job;
+	int fd;			// -1: nobody waits for it any more
+	int at_lane;	// a thread has it: row is not to be touched
+	unsigned int seq;
+	t_tick asked;
+	char uid[NAME_LENGTH], esc_uid[NAME_LENGTH * 2 + 1];
+	struct login_row row;
+};
+static struct dbt* login_asks = NULL; // fd -> the read its login packet waits for (the packet stays in the buffer)
+
+static void login_ask_done(void* ctx);
+int parse_login(int fd);
+
+static void login_ask_work(MYSQL* conn, void* ctx)
+{
+	struct login_ask* a = (struct login_ask*)ctx;
+	login_row_read(conn, a->esc_uid, &a->row);
+}
+
+static bool login_ask_submit(struct login_ask* a)
+{
+	a->seq = login_seq;
+	a->at_lane = 1;
+	if (acl_submit_job(login_lane, a, LRC_LOGIN, login_ask_work, login_ask_done))
+		return true;
+	a->at_lane = 0;
+	return false;
+}
+
+static void login_ask_done(void* ctx)
+{
+	struct login_ask* a = (struct login_ask*)ctx;
+	int fd = a->fd;
+	a->at_lane = 0;
+	if (fd >= 0 && a->seq != login_seq) {
+		lr_reread++;
+		if (login_ask_submit(a))
+			return;
+		login_row_read(&mysql_handle, a->esc_uid, &a->row);
+	}
+	login_read_count(a->asked, a->row.state != LR_FAILED);
+	if (fd >= 0) {
+		if (session_isActive(fd) && session[fd]->func_parse == parse_login)
+			parse_login(fd); // the packet again: login_ask_row has the row now
+		if (idb_get(login_asks, fd) == a) // not used: another packet, or the player is gone
+			idb_remove(login_asks, fd);
+	}
+	lr_free(a);
+}
+
+// The account the login packet of fd names. false: it is being read, the packet waits.
+static bool login_ask_row(int fd, const char* uid, const char* esc_uid, struct login_row* r)
+{
+	struct login_ask* a;
+	if (login_lane == NULL) {
+		login_row_read(&mysql_handle, esc_uid, r);
+		return true;
+	}
+	if ((a = (struct login_ask*)idb_get(login_asks, fd)) != NULL) {
+		if (strcmp(a->uid, uid) == 0) {
+			if (a->at_lane)
+				return false;
+			*r = a->row;
+			idb_remove(login_asks, fd); // login_ask_done frees it
+			return true;
+		}
+		a->fd = -1; // of a player who left; the number of the connection is in use again
+		idb_remove(login_asks, fd);
+	}
+	a = (struct login_ask*)lr_new(sizeof(*a));
+	a->fd = fd;
+	a->asked = gettick_nocache();
+	safestrncpy(a->uid, uid, sizeof(a->uid));
+	safestrncpy(a->esc_uid, esc_uid, sizeof(a->esc_uid));
+	if (!login_ask_submit(a)) {
+		lr_free(a);
+		login_row_read(&mysql_handle, esc_uid, r);
+		return true;
+	}
+	idb_put(login_asks, fd, a);
+	return false;
+}
+
+// ---- what a char-server asks about an account
+static unsigned int server_gen[MAX_SERVERS]; // the connection of the slot: an answer for an older one is dropped
+struct acc_ask {
+	struct lr_job job;
+	int cmd;		// 0x2712, 0x2716, 0x272e
+	int id;			// the char-server
+	unsigned int gen;
+	int account_id, char_id;
+	bool refused;	// 0x2712: the ids are wrong, nothing to read
+	bool ready;
+	unsigned int *seq_of, seq;
+	t_tick asked;
+	bool ok;		// below: filled by the thread
+	char email[40], err[256];
+	long connect_until;
+	int len;		// 0x272e: the pairs
+	bool cut;
+	char reg[10000];
+	struct acc_ask* next;
+};
+static struct acc_ask *ack_head = NULL, *ack_tail = NULL; // the 0x2712 questions, in the order they came
+
+static void acc_ask_work(MYSQL* conn, void* ctx)
+{
+	struct acc_ask* a = (struct acc_ask*)ctx;
+	char q[1024];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	a->ok = false;
+	a->email[0] = '\0';
+	a->connect_until = 0;
+	a->len = 0;
+	a->cut = false;
+	if (a->cmd == 0x272e)
+		snprintf(q, sizeof(q), "SELECT `str`,`value` FROM `%s` WHERE `type`='1' AND `account_id`='%d'", reg_db, a->account_id);
+	else
+		snprintf(q, sizeof(q), "SELECT `email`,`connect_until` FROM `%s` WHERE `%s`='%d'", login_db, login_db_account_id, a->account_id);
+	if (conn == NULL || mysql_query(conn, q) || (res = mysql_store_result(conn)) == NULL) {
+		snprintf(a->err, sizeof(a->err), "%s", conn ? mysql_error(conn) : "no DB connection");
+		return;
+	}
+	a->ok = true;
+	if (a->cmd == 0x272e) {
+		while ((row = mysql_fetch_row(res)) != NULL) {
+			if (!row[0] || !row[0][0])
+				continue;
+			if (a->len >= 9000 - 13) {
+				a->cut = true;
+				break;
+			}
+			a->len += snprintf(a->reg + a->len, 256, "%s", row[0]) + 1;
+			a->len += snprintf(a->reg + a->len, 512, "%s", row[1] ? row[1] : "") + 1;
+		}
+	} else if ((row = mysql_fetch_row(res)) != NULL) {
+		snprintf(a->email, sizeof(a->email), "%s", row[0] ? row[0] : "");
+		a->connect_until = row[1] ? atol(row[1]) : 0;
+	}
+	mysql_free_result(res);
+}
+
+static void acc_ask_reply(struct acc_ask* a)
+{
+	int fd = server_fd[a->id];
+	if (fd < 0 || server_gen[a->id] != a->gen || !session_isActive(fd))
+		return;
+	switch (a->cmd) {
+	case 0x2712:
+		WFIFOHEAD(fd,51);
+		memset(WFIFOP(fd,0), 0, 51);
+		WFIFOW(fd,0) = 0x2713;
+		WFIFOL(fd,2) = a->account_id;
+		WFIFOB(fd,6) = a->refused ? 1 : 0;
+		memcpy(WFIFOP(fd,7), a->email, 40);
+		WFIFOL(fd,47) = (unsigned int)a->connect_until;
+		WFIFOSET(fd,51);
+		break;
+	case 0x2716:
+		WFIFOHEAD(fd,50);
+		WFIFOW(fd,0) = 0x2717;
+		WFIFOL(fd,2) = a->account_id;
+		memcpy(WFIFOP(fd,6), a->email, 40);
+		WFIFOL(fd,46) = (unsigned int)a->connect_until;
+		WFIFOSET(fd,50);
+		break;
+	case 0x272e:
+		// No answer on an error: an empty one would make the map-server's next save delete the account's ## variables.
+		if (!a->ok)
+			break;
+		if (a->cut)
+			ShowWarning("Too many account2 registries for AID %d. Some registries were not sent.\n", a->account_id);
+		WFIFOHEAD(fd,13 + a->len);
+		WFIFOW(fd,0) = 0x2729;
+		WFIFOW(fd,2) = 13 + a->len;
+		WFIFOL(fd,4) = a->account_id;
+		WFIFOL(fd,8) = a->char_id;
+		WFIFOB(fd,12) = 1; //Type 1 for Account2 registry
+		memcpy(WFIFOP(fd,13), a->reg, a->len);
+		WFIFOSET(fd,WFIFOW(fd,2));
+		break;
+	}
+}
+
+// The char-server gives the answer to the oldest connection that asked for the account, so the answers of one account
+// keep the order of the questions: a refusal that needs no read waits for the question before it.
+static void acc_ack_send(void)
+{
+	struct acc_ask **pp = &ack_head, *a, *e, *last = NULL;
+	while ((a = *pp) != NULL) {
+		for (e = ack_head; e != a && !(e->id == a->id && e->account_id == a->account_id); e = e->next)
+			;
+		if (a->ready && e == a) {
+			*pp = a->next;
+			acc_ask_reply(a);
+			lr_free(a);
+		} else {
+			last = a;
+			pp = &a->next;
+		}
+	}
+	ack_tail = last;
+}
+
+static void acc_ask_done(void* ctx)
+{
+	struct acc_ask* a = (struct acc_ask*)ctx;
+	if (a->seq != *a->seq_of && server_gen[a->id] == a->gen) {
+		lr_reread++;
+		a->seq = *a->seq_of;
+		if (acl_submit_job(login_lane, a, a->cmd == 0x272e ? LRC_REG : LRC_LOGIN, acc_ask_work, acc_ask_done))
+			return;
+		acc_ask_work(&mysql_handle, a);
+	}
+	login_read_count(a->asked, a->ok);
+	if (!a->ok)
+		ShowSQL("DB error - %s (account %d, request 0x%04x of a char-server)\n", a->err, a->account_id, a->cmd);
+	a->ready = true;
+	if (a->cmd == 0x2712)
+		acc_ack_send();
+	else {
+		acc_ask_reply(a);
+		lr_free(a);
+	}
+}
+
+static void acc_ask(int cmd, int id, int account_id, int char_id, bool refused)
+{
+	struct acc_ask* a;
+	a = (struct acc_ask*)lr_new(sizeof(*a));
+	a->cmd = cmd;
+	a->id = id;
+	a->gen = server_gen[id];
+	a->account_id = account_id;
+	a->char_id = char_id;
+	a->refused = refused;
+	a->asked = gettick_nocache();
+	a->seq_of = cmd == 0x272e ? &accreg_seq[account_id & 255] : &login_seq;
+	a->seq = *a->seq_of;
+	if (cmd == 0x2712) {
+		if (ack_tail) ack_tail->next = a;
+		else          ack_head = a;
+		ack_tail = a;
+		if (refused) {
+			a->ready = true;
+			acc_ack_send();
+			return;
+		}
+	}
+	if (login_lane && acl_submit_job(login_lane, a, cmd == 0x272e ? LRC_REG : LRC_LOGIN, acc_ask_work, acc_ask_done))
+		return;
+	acc_ask_work(&mysql_handle, a);
+	acc_ask_done(a);
+}
+
+static int login_read_wake(int fd)
+{
+	acl_wake_drain(login_lane);
+	acl_poll(login_lane);
+	return 0;
+}
+
+static int login_read_poll_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	acl_poll(login_lane);
+	return 0;
+}
+
+static int login_read_metric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	unsigned int waiting = acl_pending(login_lane);
+	int busy = acl_busy_max(login_lane);
+	if (metrics_log && (lr_read || waiting))
+		ShowInfo("[LOGINREADMETRIC] read=%u failed=%u reread=%u avg_ms=%u max_ms=%u waiting=%u parallel=%d/%d\n",
+			lr_read, lr_failed, lr_reread, lr_read ? lr_sum_ms / lr_read : 0, lr_max_ms, waiting, busy, login_read_threads);
+	lr_read = lr_failed = lr_reread = lr_sum_ms = lr_max_ms = 0;
+	return 0;
+}
+
+static void login_read_init(void)
+{
+	if (login_read_threads <= 0)
+		return;
+	if (login_read_threads > ACL_MAX_THREADS)
+		login_read_threads = ACL_MAX_THREADS;
+	login_lane = acl_create_pool("login_read", login_server_ip, login_server_id, login_server_pw, login_server_db,
+		login_server_port, default_codepage, login_ask_work, login_ask_done, login_read_threads);
+	if (login_lane == NULL)
+		return; // the reads run on the main loop
+	login_asks = db_alloc(__FILE__, __LINE__, DB_INT, DB_OPT_BASE, sizeof(int));
+	if (socket_watch_fd(acl_wake_fd(login_lane), login_read_wake) != 0) {
+		add_timer_func_list(login_read_poll_timer, "login_read_poll_timer");
+		add_timer_interval(gettick() + 10, login_read_poll_timer, 0, 0, 10);
+	}
+	add_timer_func_list(login_read_metric_timer, "login_read_metric_timer");
+	add_timer_interval(gettick() + 600 * 1000, login_read_metric_timer, 0, 0, 600 * 1000);
+}
+
+static void login_read_final(void)
+{
+	if (login_lane == NULL)
+		return;
+	socket_unwatch_fd(acl_wake_fd(login_lane)); // before acl_destroy closes it
+	acl_destroy(login_lane); // what is still being read is dropped: its player gets no answer from a stopped server
+	login_lane = NULL;
+	while (lr_jobs.next != &lr_jobs)
+		lr_free(lr_jobs.next);
+	login_asks->destroy(login_asks, NULL);
+	login_asks = NULL;
 }
 
 //-----------------------------------------------------
@@ -1001,11 +1390,15 @@ bool check_password(struct login_session_data* ld, int passwdenc, const char* pa
 //-----------------------------------------------------
 // Check/authentication of a connection
 //-----------------------------------------------------
-int mmo_auth(struct mmo_account* account, int fd)
+static time_t auth_ban_until = 0; // the ban of the account of the last mmo_auth (the reply's "prohibited until")
+
+// pre: the account's row, read by login_ask_row; NULL = read it here
+int mmo_auth(struct mmo_account* account, int fd, const struct login_row* pre)
 {
+	struct login_row r;
 	time_t ban_until_time;
 	char t_uid[256];
-	char user_password[256], password[256];
+	char user_password[256];
 	long connect_until;
 	int state;
 
@@ -1013,6 +1406,7 @@ int mmo_auth(struct mmo_account* account, int fd)
 	uint32 ipl = session[fd]->client_addr;
 	uint8* sin_addr = (uint8*)&ipl;
 	sprintf(ip, "%d.%d.%d.%d", sin_addr[3], sin_addr[2], sin_addr[1], sin_addr[0]);
+	auth_ban_until = 0;
 
 	// DNS Blacklist check
 	if(login_config.use_dnsbl)
@@ -1060,32 +1454,28 @@ int mmo_auth(struct mmo_account* account, int fd)
 	jstrescapecpy(t_uid,account->userid);
 
 	{ int archive_tried = 0, auto_created = 0;
-retry_lookup:
-	// retrieve login entry for the specified username
-	sprintf(tmpsql, "SELECT `%s`,`%s`,`lastlogin`,`sex`,`connect_until`,`ban_until`,`state`,`%s`"
-		" FROM `%s` WHERE `%s`= %s '%s'", login_db_account_id, login_db_user_pass, login_db_level, login_db, login_db_userid, login_config.case_sensitive ? "BINARY" : "", t_uid);
-	//login {0-account_id/1-user_pass/2-lastlogin/3-sex/4-connect_untl/5-ban_until/6-state/7-level}
-
-	// query
-	if (mysql_query(&mysql_handle, tmpsql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
+	if (pre != NULL && pre->state != LR_NONE) {
+		r = *pre;
+		goto have_row;
 	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (!sql_res) {
+	// A name that is not there (it may have come since pre was read), an archived or a new account: rare, all of it is done
+	// in one go here.
+retry_lookup:
+	login_row_read(&mysql_handle, t_uid, &r);
+have_row:
+	if (r.state == LR_FAILED) {
+		ShowSQL("DB error - %s\n", r.err);
 		ShowError("mmo_auth DB result error ! \n");
 		return 3; // refused; 0 (no such account) counted as a failed password
 	}
-	sql_row = mysql_fetch_row(sql_res);
-	if (!sql_row) {
-		int r;
-		mysql_free_result(sql_res);
+	if (r.state == LR_NONE) {
+		int res;
 		if (!archive_tried) { // [archive] an archived account: the right password brings it back
 			archive_tried = 1;
-			r = archive_try_restore(fd, account, t_uid);
-			if (r > 0)
+			res = archive_try_restore(fd, account, t_uid);
+			if (res > 0)
 				goto retry_lookup;
-			if (r < 0) {
+			if (res < 0) {
 				ShowInfo("Invalid password (archived account: %s, ip: %s)" RETCODE, account->userid, ip);
 				return 1; // 1 = Incorrect Password
 			}
@@ -1107,19 +1497,14 @@ retry_lookup:
 	}
 	}
 
-	account->account_id = atoi(sql_row[0]);
-	strncpy(password, sql_row[1], sizeof(password)-1);
-	strncpy(account->lastlogin, sql_row[2], 24);
-	account->sex = sql_row[3][0] == 'S' ? 2 : sql_row[3][0]=='M' ? 1 : 0;
-	connect_until = atol(sql_row[4]);
-	ban_until_time = atol(sql_row[5]);
-	state = atoi(sql_row[6]);
-	account->level = atoi(sql_row[7]);
+	account->account_id = r.account_id;
+	memcpy(account->lastlogin, r.lastlogin, sizeof(account->lastlogin));
+	account->sex = r.sex == 'S' ? 2 : r.sex == 'M' ? 1 : 0;
+	connect_until = r.connect_until;
+	auth_ban_until = ban_until_time = r.ban_until;
+	state = r.status;
+	account->level = r.level;
 	if (account->level > 99) account->level = 99;
-
-	//This function has too many leaks because this is only free'd on the end.
-	//Better avoid that and free it as soon as possible. [Skotlex]
-	mysql_free_result(sql_res);
 
 	//Client Version check
 	if(login_config.check_client_version && account->version != 0 &&
@@ -1137,7 +1522,7 @@ retry_lookup:
 	else
 		memcpy(user_password, account->passwd, NAME_LENGTH);
 
-	if (!check_password(session[fd]->session_data, account->passwdenc, user_password, password))
+	if (!check_password(session[fd]->session_data, account->passwdenc, user_password, r.pass))
 	{
 		// [authguard] the account's real password is never logged (S. 2026-11-21: it was, in plain text)
 		// nor the one typed: it is mostly the real one with a typo, or the player's password from another place
@@ -1277,6 +1662,7 @@ int parse_fromchar(int fd)
 	if(session[fd]->eof) {
 		ShowStatus("Char-server '%s' has disconnected.\n", server[id].name);
 		server_fd[id] = -1;
+		server_gen[id]++; // [loginread] answers on their way are not for the next one
 		memset(&server[id], 0, sizeof(struct mmo_char_server));
 		online_db->foreach(online_db,online_db_setoffline,id); //Set all chars from this char server to offline.
 		sprintf(tmpsql, "DELETE FROM `sstatus` WHERE `index`='%d'", id);
@@ -1326,39 +1712,7 @@ int parse_fromchar(int fd)
 				}
 			}
 
-			if (i != AUTH_FIFO_SIZE && account_id > 0) { // send ack 
-				time_t connect_until_time = 0;
-				char email[40] = "";
-				account_id=RFIFOL(fd,2);
-				sprintf(tmpsql, "SELECT `email`,`connect_until` FROM `%s` WHERE `%s`='%d'", login_db, login_db_account_id, account_id);
-				if (mysql_query(&mysql_handle, tmpsql)) {
-					ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-					ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				}
-				sql_res = mysql_store_result(&mysql_handle) ;
-				if (sql_res) {
-					sql_row = mysql_fetch_row(sql_res);
-					if (sql_row) {
-						connect_until_time = atol(sql_row[1]);
-						strncpy(email, sql_row[0], 40); email[39] = 0;
-					}
-					mysql_free_result(sql_res);
-				}
-				WFIFOHEAD(fd,51);
-				WFIFOW(fd,0) = 0x2713;
-				WFIFOL(fd,2) = account_id;
-				WFIFOB(fd,6) = 0;
-				memcpy(WFIFOP(fd, 7), email, 40);
-				WFIFOL(fd,47) = (unsigned long) connect_until_time;
-				WFIFOSET(fd,51);
-			} else {
-				WFIFOHEAD(fd,51);
-				memset(WFIFOP(fd,0), 0, 51);
-				WFIFOW(fd,0) = 0x2713;
-				WFIFOL(fd,2) = account_id;
-				WFIFOB(fd,6) = 1;
-				WFIFOSET(fd,51);
-			}
+			acc_ask(0x2712, id, account_id, 0, !(i != AUTH_FIFO_SIZE && account_id > 0)); // [loginread]
 
 			RFIFOSKIP(fd,19);
 		}
@@ -1390,33 +1744,9 @@ int parse_fromchar(int fd)
 			if (RFIFOREST(fd) < 6)
 				return 0;
 		{
-			int account_id;
-			time_t connect_until_time = 0;
-			char email[40] = "";
-			account_id = RFIFOL(fd,2);
-			sprintf(tmpsql,"SELECT `email`,`connect_until` FROM `%s` WHERE `%s`='%d'",login_db, login_db_account_id, account_id);
-			if(mysql_query(&mysql_handle, tmpsql)) {
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-			}
-			sql_res = mysql_store_result(&mysql_handle) ;
-			if (sql_res) {
-				sql_row = mysql_fetch_row(sql_res);
-				if (sql_row) {
-					connect_until_time = atol(sql_row[1]);
-					strncpy(email, sql_row[0], 40); email[39] = 0;
-				}
-			}
-			mysql_free_result(sql_res);
-			//printf("parse_fromchar: E-mail/limited time request from '%s' server (concerned account: %d)\n", server[id].name, RFIFOL(fd,2));
-			WFIFOHEAD(fd,50);
-			WFIFOW(fd,0) = 0x2717;
-			WFIFOL(fd,2) = RFIFOL(fd,2);
-			memcpy(WFIFOP(fd, 6), email, 40);
-			WFIFOL(fd,46) = (unsigned long) connect_until_time;
-			WFIFOSET(fd,50);
-
+			int account_id = RFIFOL(fd,2);
 			RFIFOSKIP(fd,6);
+			acc_ask(0x2716, id, account_id, 0, false); // [loginread]
 		}
 		break;
 
@@ -1471,6 +1801,7 @@ int parse_fromchar(int fd)
 
 					if (sql_row && strcmpi(sql_row[1], actual_email) == 0) {
 						mysql_real_escape_string(&mysql_handle, esc_email, new_email, (unsigned long)strlen(new_email));
+						login_seq++; // [loginread]
 						sprintf(tmpsql, "UPDATE `%s` SET `email` = '%s' WHERE `%s` = '%d'", login_db, esc_email, login_db_account_id, acc);
 						// query
 						if (mysql_query(&mysql_handle, tmpsql)) {
@@ -1513,6 +1844,7 @@ int parse_fromchar(int fd)
 			}
 			if (sql_res)
 				mysql_free_result(sql_res);
+			login_seq++; // [loginread]
 			sprintf(tmpsql,"UPDATE `%s` SET `state` = '%d' WHERE `%s` = '%d'", login_db, statut,login_db_account_id,acc);
 			//query
 			if(mysql_query(&mysql_handle, tmpsql)) {
@@ -1567,6 +1899,7 @@ int parse_fromchar(int fd)
 						charif_sendallwos(-1, buf, 11);
 					}
 					ShowNotice("Account: %d Banned until: %ld\n", acc, timestamp);
+					login_seq++; // [loginread]
 					sprintf(tmpsql, "UPDATE `%s` SET `ban_until` = '%ld' WHERE `%s` = '%d'", login_db, (unsigned long)timestamp, login_db_account_id, acc);
 					// query
 					if (mysql_query(&mysql_handle, tmpsql)) {
@@ -1612,6 +1945,7 @@ int parse_fromchar(int fd)
 			else
 				sex = 1; //Change to make
 			mysql_free_result(sql_res);
+			login_seq++; // [loginread]
 			sprintf(tmpsql,"UPDATE `%s` SET `sex` = '%c' WHERE `%s` = '%d'", login_db, (sex?'M':'F'), login_db_account_id, acc);
 			//query
 			if(mysql_query(&mysql_handle, tmpsql)) {
@@ -1662,6 +1996,7 @@ int parse_fromchar(int fd)
 					ShowError("The ## variables of account %d were not saved, the stored ones stay.\n", acc);
 					mysql_query(&mysql_handle, "ROLLBACK");
 				}
+				accreg_seq[acc & 255]++; // [loginread]
 
 				// Send to char
 				memcpy(WBUFP(buf,0),RFIFOP(fd,0),RFIFOW(fd,2));
@@ -1685,6 +2020,7 @@ int parse_fromchar(int fd)
 			}
 			sql_res = mysql_store_result(&mysql_handle) ;
 			if (sql_res && mysql_num_rows(sql_res) > 0) { //Found a match
+				login_seq++; // [loginread]
 				sprintf(tmpsql,"UPDATE `%s` SET `ban_until` = '0' WHERE `%s` = '%d'", login_db,login_db_account_id,acc);
 				//query
 				if(mysql_query(&mysql_handle, tmpsql)) {
@@ -1740,41 +2076,8 @@ int parse_fromchar(int fd)
 		{
 			int account_id = RFIFOL(fd, 2);
 			int char_id = RFIFOL(fd, 6);
-			int p;
-			sprintf(tmpsql, "SELECT `str`,`value` FROM `%s` WHERE `type`='1' AND `account_id`='%d'",reg_db, account_id);
-			// On an error drop the request without an answer: left in the buffer it is parsed again forever, and an
-			// empty answer would make the map-server's next save delete the account's ## variables.
-			if (mysql_query(&mysql_handle, tmpsql)) {
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-				RFIFOSKIP(fd,10);
-				break;
-			}
-			sql_res = mysql_store_result(&mysql_handle) ;
-			if (!sql_res) {
-				ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-				RFIFOSKIP(fd,10);
-				break;
-			}
-			WFIFOHEAD(fd,10000);
-			WFIFOW(fd,0) = 0x2729;
-			WFIFOL(fd,4) = account_id;
-			WFIFOL(fd,8) = char_id;
-			WFIFOB(fd,12) = 1; //Type 1 for Account2 registry
-			p = 13;
-			while ((sql_row = mysql_fetch_row(sql_res)) && p < 9000) {
-				if (sql_row[0][0]) {
-					p+= sprintf(WFIFOP(fd,p), "%s", sql_row[0])+1; //We add 1 to consider the '\0' in place.
-					p+= sprintf(WFIFOP(fd,p), "%s", sql_row[1])+1;
-				}
-			}
-			mysql_free_result(sql_res);
-			if (p >= 9000)
-				ShowWarning("Too many account2 registries for AID %d. Some registries were not sent.\n", account_id);
-			WFIFOW(fd,2) = p;
-			WFIFOSET(fd,WFIFOW(fd,2));
-
 			RFIFOSKIP(fd,10);
+			acc_ask(0x272e, id, account_id, char_id, false); // [loginread]
 		}
 		break;
 
@@ -1860,6 +2163,7 @@ int parse_login(int fd)
 {
 	char t_uid[100];
 	struct mmo_account account;
+	struct login_row row; // [loginread]
 	int result, i;
 	bool guarded = false; // [authguard]
 	char guard_uid[NAME_LENGTH];
@@ -1936,12 +2240,15 @@ int parse_login(int fd)
 					&& strchr("MFmf", account.userid[ul - 1]) != NULL);
 				safestrncpy(guard_uid, account.userid, sizeof(guard_uid));
 			}
-			if (guarded && authguard_refuse(fd, guard_uid, ipl)) {
+			// [loginread] the account is read by a thread: the packet stays here and is parsed again when the row has come
+			if (guarded && !login_ask_row(fd, account.userid, t_uid, &row))
+				return 0;
+			if (guarded && authguard_refuse(fd, guard_uid, ipl, row.last_ip)) {
 				RFIFOSKIP(fd,packet_len);
 				break;
 			}
 
-			result = mmo_auth(&account, fd);
+			result = mmo_auth(&account, fd, guarded ? &row : NULL);
 			if (guarded)
 				authguard_result(guard_uid, ipl, result);
 			if (result == -1) { // auth success
@@ -2067,16 +2374,7 @@ int parse_login(int fd)
 				WFIFOB(fd,2) = (uint8)(result == 0 && login_config.hide_unknown_account ? 1 : result);
 				if (result == 6) { // 6 = Your are Prohibited to log in until %s
 					char tmpstr[20];
-					time_t ban_until_time = 0;
-					sprintf(tmpsql,"SELECT `ban_until` FROM `%s` WHERE `%s` = %s '%s'",login_db, login_db_userid, login_config.case_sensitive ? "BINARY" : "", t_uid);
-					if (mysql_query(&mysql_handle, tmpsql) || (sql_res = mysql_store_result(&mysql_handle)) == NULL) {
-						ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-						ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmpsql);
-					} else {
-						if ((sql_row = mysql_fetch_row(sql_res)) != NULL)
-							ban_until_time = atol(sql_row[0]);
-						mysql_free_result(sql_res);
-					}
+					time_t ban_until_time = auth_ban_until;
 					if (playlimit_block_shown > ban_until_time) // [playlimit] the in-memory refusal
 						ban_until_time = playlimit_block_shown;
 					playlimit_block_shown = 0;
@@ -2155,7 +2453,7 @@ int parse_login(int fd)
 				attacklog(ipl, "-", "s2s_login_refused: char-server login (0x2710) from an address not allowed"); // [attack]
 				result = 0;
 			} else
-				result = mmo_auth(&account, fd);
+				result = mmo_auth(&account, fd, NULL);
 			if (result == -1 && account.sex == 2 && account.account_id < MAX_SERVERS && server_fd[account.account_id] == -1) {
 				ShowStatus("Connection of the char-server '%s' accepted.\n", server_name);
 				memset(&server[account.account_id], 0, sizeof(struct mmo_char_server));
@@ -2444,6 +2742,8 @@ int login_config_read(const char* cfgName)
 			login_config.ip_sync_interval = 1000*60*atoi(w2); //w2 comes in minutes.
 		else if (!strcmpi(w1, "char_server_ip_allow"))
 			safestrncpy(char_server_ip_allow, w2, sizeof(char_server_ip_allow));
+		else if (!strcmpi(w1, "login_read_threads"))
+			login_read_threads = atoi(w2);
 		else if (!strcmpi(w1, "metrics_log"))
 			metrics_log = atoi(w2); // [metrics] LOOPMETRIC: 0 off, 1 summaries, 2 + events
 		else if (!strcmpi(w1, "import"))
