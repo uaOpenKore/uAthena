@@ -4,7 +4,7 @@
 // Asynchronous character-load lane. See char_async_load.h for the contract.
 //
 // Same producer/consumer shape as the map server's async_db/async_read: a
-// mutex/cond-guarded request queue drained by one worker thread that owns its
+// mutex/cond-guarded request queue drained by one worker thread (or a pool of them), each with its own
 // MySQL connection, plus a completion queue the game thread drains in poll().
 // The difference from async_read is that a job carries a caller work_fn/done_fn
 // pair instead of a single SQL string, so one job can run the whole multi-query
@@ -31,6 +31,20 @@
 struct acl_node {
 	struct acl_node* next;
 	void* ctx;
+	int cls;
+	unsigned long long seq;
+	acl_work_fn work_fn;
+	acl_done_fn done_fn;
+};
+
+// One thread with its own DB connection.
+struct acl_worker {
+	ACharLane* h;
+	pthread_t tid;
+	int connected;
+#ifndef CHAR_ASYNC_LOAD_TEST
+	MYSQL mysql;
+#endif
 };
 
 struct ACharLane {
@@ -40,8 +54,14 @@ struct ACharLane {
 	acl_work_fn work_fn;
 	acl_done_fn done_fn;
 
-	struct acl_node* q_head;
-	struct acl_node* q_tail;
+	// A queue per class. The oldest job goes first, but a class never has more than class_max of the threads: a table
+	// that hangs must not hold them all while other questions wait. (One thread: one FIFO.)
+	struct acl_node* q_head[ACL_CLASSES];
+	struct acl_node* q_tail[ACL_CLASSES];
+	int cls_busy[ACL_CLASSES];
+	int class_max;
+	int busy, busy_max;
+	unsigned long long q_seq;
 	unsigned int q_len;
 	unsigned int q_dropped;
 	struct acl_node* done_head;
@@ -52,13 +72,8 @@ struct ACharLane {
 	int q_shutdown;
 	pthread_mutex_t mutex;
 	pthread_cond_t  cond;
-	pthread_t       tid;
-	int             running;
-	int             connected;
-
-#ifndef CHAR_ASYNC_LOAD_TEST
-	MYSQL mysql;
-#endif
+	struct acl_worker* w;
+	int             threads; // started
 };
 
 /*==========================================
@@ -69,25 +84,26 @@ struct ACharLane {
 static void acl_thread_setup(void)    { mysql_thread_init(); }
 static void acl_thread_teardown(void) { mysql_thread_end(); }
 
-static int acl_connect(ACharLane* h)
+static int acl_connect(struct acl_worker* w)
 {
-	mysql_init(&h->mysql);
-	if (!mysql_real_connect(&h->mysql, h->ip, h->user, h->pw, h->db, h->port, NULL, 0)) {
-		ShowSQL("char_async_load[%s]: connect to %s:%d failed - %s\n", h->name, h->ip, h->port, mysql_error(&h->mysql));
-		mysql_close(&h->mysql);
+	ACharLane* h = w->h;
+	mysql_init(&w->mysql);
+	if (!mysql_real_connect(&w->mysql, h->ip, h->user, h->pw, h->db, h->port, NULL, 0)) {
+		ShowSQL("char_async_load[%s]: connect to %s:%d failed - %s\n", h->name, h->ip, h->port, mysql_error(&w->mysql));
+		mysql_close(&w->mysql);
 		return 0;
 	}
 	if (h->codepage[0] != '\0') {
 		char buf[64];
 		snprintf(buf, sizeof(buf), "SET NAMES %s", h->codepage);
-		if (mysql_query(&h->mysql, buf))
-			ShowSQL("char_async_load[%s]: %s failed - %s\n", h->name, buf, mysql_error(&h->mysql));
+		if (mysql_query(&w->mysql, buf))
+			ShowSQL("char_async_load[%s]: %s failed - %s\n", h->name, buf, mysql_error(&w->mysql));
 	}
 	return 1;
 }
-static int  acl_ping(ACharLane* h)  { return mysql_ping(&h->mysql); } // 0 = alive
-static void acl_close(ACharLane* h) { mysql_close(&h->mysql); }
-static MYSQL* acl_conn(ACharLane* h){ return &h->mysql; }
+static int  acl_ping(struct acl_worker* h)  { return mysql_ping(&h->mysql); } // 0 = alive
+static void acl_close(struct acl_worker* h) { mysql_close(&h->mysql); }
+static MYSQL* acl_conn(struct acl_worker* h){ return &h->mysql; }
 
 #else /* CHAR_ASYNC_LOAD_TEST */
 
@@ -97,72 +113,91 @@ static MYSQL* acl_conn(ACharLane* h){ return &h->mysql; }
 static unsigned acl_submitted = 0;
 static void acl_thread_setup(void)    { }
 static void acl_thread_teardown(void) { }
-static int  acl_connect(ACharLane* h) { (void)h; return 1; }
-static int  acl_ping(ACharLane* h)    { (void)h; return 0; }
-static void acl_close(ACharLane* h)   { (void)h; }
-static MYSQL* acl_conn(ACharLane* h)  { (void)h; return (MYSQL*)0; }
+static int  acl_connect(struct acl_worker* h) { (void)h; return 1; }
+static int  acl_ping(struct acl_worker* h)    { (void)h; return 0; }
+static void acl_close(struct acl_worker* h)   { (void)h; }
+static MYSQL* acl_conn(struct acl_worker* h)  { (void)h; return (MYSQL*)0; }
 
 #endif
 
 /*==========================================
  * Worker
  *------------------------------------------*/
-static void acl_process(ACharLane* h, struct acl_node* node)
+static void acl_process(struct acl_worker* w, struct acl_node* node)
 {
-	if (!h->connected)
-		h->connected = acl_connect(h);
-	else if (acl_ping(h)) {
-		acl_close(h);
-		h->connected = acl_connect(h);
+	ACharLane* h = w->h;
+	if (!w->connected)
+		w->connected = acl_connect(w);
+	else if (acl_ping(w)) {
+		acl_close(w);
+		w->connected = acl_connect(w);
 	}
 
 	// Run the caller's work even if the connection is down: work_fn is expected
 	// to detect a NULL/failed query via its own error path and mark ctx as
 	// failed, so done_fn can fall back gracefully. A connection that could not be
 	// (re)opened is passed as NULL: the handle is closed and must not be queried.
-	h->work_fn(h->connected ? acl_conn(h) : NULL, node->ctx);
+	node->work_fn(w->connected ? acl_conn(w) : NULL, node->ctx);
 
 	pthread_mutex_lock(&h->mutex);
+	h->busy--;
+	h->cls_busy[node->cls]--;
 	node->next = NULL;
 	if (h->done_tail) h->done_tail->next = node;
 	else              h->done_head = node;
 	h->done_tail = node;
+	if (h->threads > 1) // a job of this class may go now; at the end, the others may stop
+		pthread_cond_broadcast(&h->cond);
 	pthread_mutex_unlock(&h->mutex);
 
 	// [wakeup] After the job is queued, so the game loop that wakes on this always finds it.
 	if (h->wake_fd >= 0) {
 		uint64_t one = 1;
-		ssize_t w = write(h->wake_fd, &one, sizeof(one));
-		(void)w; // only fails when the counter is about to overflow: the fd is readable then anyway
+		ssize_t r = write(h->wake_fd, &one, sizeof(one));
+		(void)r; // only fails when the counter is about to overflow: the fd is readable then anyway
 	}
 }
 
-static void* acl_worker(void* arg)
+// The oldest job of a class that may have one more thread, taken off its queue; NULL if there is none. Under the mutex.
+static struct acl_node* acl_take(ACharLane* h)
 {
-	ACharLane* h = (ACharLane*)arg;
+	struct acl_node* node;
+	int c, best = -1;
+	for (c = 0; c < ACL_CLASSES; c++)
+		if (h->q_head[c] != NULL && h->cls_busy[c] < h->class_max && (best < 0 || h->q_head[c]->seq < h->q_head[best]->seq))
+			best = c;
+	if (best < 0)
+		return NULL;
+	node = h->q_head[best];
+	h->q_head[best] = node->next;
+	if (h->q_head[best] == NULL) h->q_tail[best] = NULL;
+	h->q_len--;
+	h->cls_busy[best]++;
+	if (++h->busy > h->busy_max)
+		h->busy_max = h->busy;
+	node->next = NULL;
+	return node;
+}
+
+static void* acl_thread(void* arg)
+{
+	struct acl_worker* w = (struct acl_worker*)arg;
+	ACharLane* h = w->h;
 	acl_thread_setup();
-	h->connected = acl_connect(h);
+	w->connected = acl_connect(w);
 
 	for (;;) {
 		struct acl_node* node;
 		pthread_mutex_lock(&h->mutex);
-		while (!h->q_shutdown && h->q_head == NULL)
+		while ((node = acl_take(h)) == NULL && !(h->q_shutdown && h->q_len == 0))
 			pthread_cond_wait(&h->cond, &h->mutex);
-		if (h->q_shutdown && h->q_head == NULL) {
-			pthread_mutex_unlock(&h->mutex);
-			break;
-		}
-		node = h->q_head;
-		h->q_head = node->next;
-		if (h->q_head == NULL) h->q_tail = NULL;
-		h->q_len--;
 		pthread_mutex_unlock(&h->mutex);
-
-		node->next = NULL;
-		acl_process(h, node);
+		if (node == NULL)
+			break;
+		acl_process(w, node);
 	}
 
-	if (h->connected) acl_close(h);
+	if (w->connected) acl_close(w);
 	acl_thread_teardown();
 	return NULL;
 }
@@ -181,12 +216,32 @@ ACharLane* acl_create(const char* name, const char* ip, const char* user,
                       const char* pw, const char* db, int port, const char* codepage,
                       acl_work_fn work_fn, acl_done_fn done_fn)
 {
+	return acl_create_pool(name, ip, user, pw, db, port, codepage, work_fn, done_fn, 1);
+}
+
+ACharLane* acl_create_pool(const char* name, const char* ip, const char* user,
+                      const char* pw, const char* db, int port, const char* codepage,
+                      acl_work_fn work_fn, acl_done_fn done_fn, int threads)
+{
 	ACharLane* h;
+	int i;
 	if (work_fn == NULL || done_fn == NULL)
 		return NULL;
+	if (threads < 1)
+		threads = 1;
+	if (threads > ACL_MAX_THREADS)
+		threads = ACL_MAX_THREADS;
 	h = (ACharLane*)calloc(1, sizeof(ACharLane));
 	if (h == NULL)
 		return NULL;
+	h->w = (struct acl_worker*)calloc(threads, sizeof(struct acl_worker));
+	if (h->w == NULL) {
+		free(h);
+		return NULL;
+	}
+	for (i = 0; i < threads; i++)
+		h->w[i].h = h;
+	h->class_max = (threads + 1) / 2;
 
 	acl_copy(h->name, name ? name : "char_load", sizeof(h->name));
 	acl_copy(h->ip, ip, sizeof(h->ip));
@@ -203,30 +258,47 @@ ACharLane* acl_create(const char* name, const char* ip, const char* user,
 	pthread_cond_init(&h->cond, NULL);
 
 #ifndef CHAR_ASYNC_LOAD_TEST
-	if (pthread_create(&h->tid, NULL, acl_worker, h) != 0) {
-		ShowWarning("char_async_load[%s]: pthread_create failed.\n", h->name);
+	pthread_mutex_lock(&h->mutex); // the threads read h->threads: they start working when it is right
+	for (i = 0; i < threads; i++) {
+		if (pthread_create(&h->w[i].tid, NULL, acl_thread, &h->w[i]) != 0) {
+			ShowWarning("char_async_load[%s]: pthread_create failed.\n", h->name);
+			break;
+		}
+		h->threads++;
+	}
+	h->class_max = (h->threads + 1) / 2;
+	pthread_mutex_unlock(&h->mutex);
+	if (h->threads == 0) {
 		if (h->wake_fd >= 0) close(h->wake_fd);
 		pthread_mutex_destroy(&h->mutex);
 		pthread_cond_destroy(&h->cond);
+		free(h->w);
 		free(h);
 		return NULL;
 	}
-	h->running = 1;
-	ShowStatus("char_async_load[%s]: worker started.\n", h->name);
+	ShowStatus("char_async_load[%s]: %d worker%s started.\n", h->name, h->threads, h->threads == 1 ? "" : "s");
 #endif
 	return h;
 }
 
 int acl_submit(ACharLane* h, void* ctx)
 {
+	return h ? acl_submit_job(h, ctx, 0, h->work_fn, h->done_fn) : 0;
+}
+
+int acl_submit_job(ACharLane* h, void* ctx, int cls, acl_work_fn work_fn, acl_done_fn done_fn)
+{
 	struct acl_node* node;
-	if (h == NULL || ctx == NULL)
+	if (h == NULL || ctx == NULL || cls < 0 || cls >= ACL_CLASSES)
 		return 0;
 	node = (struct acl_node*)malloc(sizeof(struct acl_node));
 	if (node == NULL)
 		return 0;
 	node->ctx = ctx;
 	node->next = NULL;
+	node->cls = cls;
+	node->work_fn = work_fn;
+	node->done_fn = done_fn;
 
 	pthread_mutex_lock(&h->mutex);
 	if (h->q_len >= ACL_MAX_QUEUE) {
@@ -235,9 +307,10 @@ int acl_submit(ACharLane* h, void* ctx)
 		free(node);
 		return 0;
 	}
-	if (h->q_tail) h->q_tail->next = node;
-	else           h->q_head = node;
-	h->q_tail = node;
+	node->seq = h->q_seq++;
+	if (h->q_tail[cls]) h->q_tail[cls]->next = node;
+	else                h->q_head[cls] = node;
+	h->q_tail[cls] = node;
 	h->q_len++;
 	h->inflight++;
 #ifdef CHAR_ASYNC_LOAD_TEST
@@ -262,7 +335,7 @@ int acl_poll(ACharLane* h)
 
 	while (done) {
 		struct acl_node* next = done->next;
-		h->done_fn(done->ctx); // game thread: frees ctx, touches game state, sends
+		done->done_fn(done->ctx); // game thread: frees ctx, touches game state, sends
 		free(done);
 		dispatched++;
 		done = next;
@@ -299,27 +372,41 @@ unsigned int acl_pending(ACharLane* h)
 	return n;
 }
 
+int acl_busy_max(ACharLane* h)
+{
+	int n;
+	if (h == NULL) return 0;
+	pthread_mutex_lock(&h->mutex);
+	n = h->busy_max;
+	h->busy_max = h->busy;
+	pthread_mutex_unlock(&h->mutex);
+	return n;
+}
+
 void acl_destroy(ACharLane* h)
 {
 	struct acl_node* n;
+	int i;
 	if (h == NULL) return;
 
-	if (h->running) {
+	if (h->threads > 0) {
 		pthread_mutex_lock(&h->mutex);
 		h->q_shutdown = 1;
-		pthread_cond_signal(&h->cond);
+		pthread_cond_broadcast(&h->cond);
 		pthread_mutex_unlock(&h->mutex);
-		pthread_join(h->tid, NULL);
-		h->running = 0;
-	} else if (h->connected) {
-		acl_close(h);
+		for (i = 0; i < h->threads; i++)
+			pthread_join(h->w[i].tid, NULL);
+	} else if (h->w[0].connected) {
+		acl_close(&h->w[0]);
 	}
 
 	// Discard in-flight ctx WITHOUT done_fn: on shutdown the game state is going
 	// away anyway. Note this leaks whatever done_fn would have freed, but only at
 	// process exit, which is acceptable.
-	n = h->q_head;
-	while (n) { struct acl_node* nx = n->next; free(n); n = nx; }
+	for (i = 0; i < ACL_CLASSES; i++) {
+		n = h->q_head[i];
+		while (n) { struct acl_node* nx = n->next; free(n); n = nx; }
+	}
 	n = h->done_head;
 	while (n) { struct acl_node* nx = n->next; free(n); n = nx; }
 
@@ -327,6 +414,7 @@ void acl_destroy(ACharLane* h)
 		close(h->wake_fd);
 	pthread_mutex_destroy(&h->mutex);
 	pthread_cond_destroy(&h->cond);
+	free(h->w);
 	free(h);
 }
 
@@ -336,10 +424,9 @@ void acl_test_run_worker_once(ACharLane* h)
 	struct acl_node* node;
 	if (h == NULL) return;
 	pthread_mutex_lock(&h->mutex);
-	node = h->q_head;
-	if (node) { h->q_head = node->next; if (h->q_head == NULL) h->q_tail = NULL; h->q_len--; }
+	node = acl_take(h);
 	pthread_mutex_unlock(&h->mutex);
-	if (node) { node->next = NULL; acl_process(h, node); }
+	if (node) acl_process(&h->w[0], node);
 }
 unsigned acl_test_submitted(void) { return acl_submitted; }
 #endif

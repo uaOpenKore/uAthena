@@ -982,6 +982,7 @@ static int csave_char_work(struct csql* c, struct csave_job* job)
 static void csave_char_done(struct csave_job* job, int latest)
 {
 	struct csave_char* j = (struct csave_char*)job;
+	cread_touch(CREAD_SHOPCHAR, j->p.char_id); // [cread]
 	if (j->kind == CSAVE_CHAR_SAVE) {
 		if (job->ok) {
 			if (j->status[0] != '\0' && save_log)
@@ -1014,6 +1015,7 @@ static struct csave_char* csave_char_new(int kind, const struct mmo_charstatus* 
 	j->job.key = p->char_id;
 	j->job.work = csave_char_work;
 	j->job.done = csave_char_done;
+	cread_touch(CREAD_SHOPCHAR, p->char_id); // and again when it is written: a read on its way is not used
 	return j;
 }
 
@@ -1522,13 +1524,24 @@ int mmo_char_fromsql(int char_id, struct mmo_charstatus* p, bool load_everything
 }
 
 static int achar_fetch_char(MYSQL* conn, struct mmo_charstatus* cs, int char_id, char* err, size_t err_size);
+// GAME thread: a whole character came from the DB, by whichever way.
+static void char_loaded(struct mmo_charstatus* p)
+{
+	struct mmo_charstatus* cp;
+	playlimit_stamp(p);
+	if (save_log) ShowInfo("Loaded char (%d - %s)\n", p->char_id, p->name);
+	cp = idb_ensure(char_db_, p->char_id, create_charstatus);
+	memcpy(cp, p, sizeof(struct mmo_charstatus));
+	item_cache_mark_split(cp, p);
+	csave_char_baseline(cp); // [csave] what the next save of it is diffed against
+}
+
 // A whole character on the game thread, by the loader of the char-select lane. 0 = no such character or a query
 // failed: *p is then zeroed. (This was a second copy of that loader. It went on after a failed query, so a
 // character could come without its items and the next save deleted the stored ones.)
 static int mmo_char_fromsql_full(int char_id, struct mmo_charstatus* p)
 {
 	char err[256] = "";
-	struct mmo_charstatus* cp;
 
 	if (!char_pending_flush(char_id)) { // [csave] its queued saves first: a load must not overtake them
 		ShowError("Load char failed (%d): it has a save that is not written yet.\n", char_id);
@@ -1541,13 +1554,7 @@ static int mmo_char_fromsql_full(int char_id, struct mmo_charstatus* p)
 		memset(p, 0, sizeof(struct mmo_charstatus));
 		return 0;
 	}
-	playlimit_stamp(p);
-	if (save_log) ShowInfo("Loaded char (%d - %s)\n", char_id, p->name);
-
-	cp = idb_ensure(char_db_, char_id, create_charstatus);
-	memcpy(cp, p, sizeof(struct mmo_charstatus));
-	item_cache_mark_split(cp, p);
-	csave_char_baseline(cp); // [csave] what the next save of it is diffed against
+	char_loaded(p);
 	return 1;
 }
 
@@ -3184,6 +3191,105 @@ int char_loadName(int char_id, char* name)
 
 int search_mapserver(unsigned short map, uint32 ip, uint16 port);
 
+// [autotrade] 0x2b25: a kept shop's character, without a login (map-server restart). Read on the pool (CREAD_SHOPCHAR).
+struct shopchar { struct mmo_charstatus cs; int found; };
+
+// 0x2b26. ok: 1 loaded, 0 no such character (the map-server drops the shop), 2 busy (it asks again later)
+static void shopchar_send(int fd, int aid, int cid, int ok, const struct mmo_charstatus* cs)
+{
+	WFIFOHEAD(fd, 13 + sizeof(struct mmo_charstatus));
+	WFIFOW(fd,0) = 0x2b26;
+	WFIFOW(fd,2) = 13 + (ok == 1 ? sizeof(struct mmo_charstatus) : 0);
+	WFIFOL(fd,4) = aid;
+	WFIFOL(fd,8) = cid;
+	WFIFOB(fd,12) = ok;
+	if (ok == 1)
+		memcpy(WFIFOP(fd,13), cs, sizeof(struct mmo_charstatus));
+	WFIFOSET(fd, WFIFOW(fd,2));
+}
+
+// S. 2026-12-15: the shop is on the map under its own id (AUTOTRADE_ID), so its account may play another character
+// meanwhile and keep several shops. Only the character itself in the game (its owner plays it, or its @autotrade logout
+// is not through yet) or its shop on another map-server is "busy". A shop left on a map-server that went down (server
+// -2) is free. So is a save that is not in the DB yet: the character would be read from before it.
+static int shopchar_busy(int id, int aid, int cid)
+{
+	struct online_char_data* own = (struct online_char_data*)idb_get(online_char_db, aid);
+	struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
+	if (own != NULL && own->char_id == cid && own->server != -1 && own->server != -2)
+		return 1; // the character is in the game (or logging out)
+	if (shop != NULL && shop->server > -1 && shop->server != id) {
+		ShowInfo("[AUTOTRADE] cid=%d not loaded yet: its shop is on map-server %d\n", cid, shop->server);
+		return 1;
+	}
+	return csave_pending_char(cid) > 0 || char_pending_get(cid) != NULL;
+}
+
+static void shopchar_ask(int fd, int id, int aid, int cid)
+{
+	if (char_pending_get(cid) != NULL)
+		char_pending_flush_ex(cid, 0); // a save that failed: once more, without waiting for it
+	if (shopchar_busy(id, aid, cid))
+		shopchar_send(fd, aid, cid, 2, NULL);
+	else
+		cread_load(CREAD_SHOPCHAR, cid, fd, aid, cid); // shopchar_reply
+}
+
+static int shopchar_work(struct csql* c, int kind, int cid, void* data)
+{
+	struct shopchar* r = (struct shopchar*)data;
+	char err[256] = "";
+	r->found = achar_fetch_char(c->h, &r->cs, cid, err, sizeof(err));
+	if (err[0])
+		safestrncpy(c->err, err, sizeof(c->err));
+	return err[0] != 0;
+}
+
+static const void* shopchar_newest(int kind, int cid)
+{
+	return NULL; // while there is a save on its way, the answer is "busy"
+}
+
+static void shopchar_reply(int fd, int aid, int cid, int kind, const void* data)
+{
+	const struct shopchar* r = (const struct shopchar*)data;
+	struct online_char_data* shop;
+	int id;
+
+	ARR_FIND(0, MAX_MAP_SERVERS, id, server_fd[id] == fd);
+	if (id == MAX_MAP_SERVERS)
+		return;
+	if (shopchar_busy(id, aid, cid)) { // its owner took it, or it was saved, while it was read
+		shopchar_send(fd, aid, cid, 2, NULL);
+		return;
+	}
+	if (!r->found || r->cs.account_id != aid) {
+		ShowInfo("[AUTOTRADE] cid=%d not loaded: no such character of account %d\n", cid, aid);
+		shopchar_send(fd, aid, cid, 0, NULL);
+		return;
+	}
+	memcpy(&char_dat, &r->cs, sizeof(struct mmo_charstatus));
+	char_loaded(&char_dat);
+	shop = idb_ensure(online_char_db, AUTOTRADE_ID(cid), create_online_char_data);
+	shop->char_id = cid;
+	shop->server = id;
+	shop->autotrade = true; // taken, not online: no char.online, no login-server notice
+	shop->confirm_tick = gettick();
+	shopchar_send(fd, aid, cid, 1, &char_dat);
+}
+
+// The DB does not answer: the map-server asks again. (This used to count as "no such character", and the shop was dropped.)
+static void shopchar_failed(int fd, int aid, int cid, int kind, int key)
+{
+	shopchar_send(fd, aid, cid, 2, NULL);
+}
+
+static void shopchar_register(void)
+{
+	struct cread_def d = { "autotrade character", sizeof(struct shopchar), 5, shopchar_work, shopchar_newest, shopchar_reply, NULL, shopchar_failed };
+	cread_register(CREAD_SHOPCHAR, &d);
+}
+
 int parse_frommap(int fd)
 {
 	int i = 0, j = 0;
@@ -3736,43 +3842,8 @@ int parse_frommap(int fd)
 		case 0x2b25: // [autotrade] load a kept autotrade shop's character without a login (map-server restart)
 			if (RFIFOREST(fd) < 11)
 				return 0;
-		{
-			int aid = RFIFOL(fd,2), cid = RFIFOL(fd,6), sex = RFIFOB(fd,10);
-			// S. 2026-12-15: the shop is on the map under its own id (AUTOTRADE_ID), so its account may play
-			// another character meanwhile and keep several shops. Only the character itself in the game (its
-			// owner plays it, or its @autotrade logout is not through yet) or its shop on another map-server
-			// is "busy". A shop left on a map-server that went down (server -2) is free.
-			struct online_char_data* own = (struct online_char_data*)idb_get(online_char_db, aid);
-			struct online_char_data* character = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(cid));
-			int ok = 0; // 1 loaded, 0 no such character (the map-server drops the shop), 2 busy (it asks again later)
+			shopchar_ask(fd, id, RFIFOL(fd,2), RFIFOL(fd,6)); // <sex>.B is not needed: the map-server has it with the shop
 			RFIFOSKIP(fd,11);
-			if (own != NULL && own->char_id == cid && own->server != -1 && own->server != -2) {
-				ok = 2; // the character is in the game (or logging out)
-			} else if (character != NULL && character->server > -1 && character->server != id) {
-				ShowInfo("[AUTOTRADE] cid=%d not loaded yet: its shop is on map-server %d\n", cid, character->server);
-				ok = 2;
-			} else if (!mmo_char_fromsql(cid, &char_dat, true) || char_dat.account_id != aid)
-				ShowInfo("[AUTOTRADE] cid=%d not loaded: no such character of account %d\n", cid, aid);
-			else
-				ok = 1;
-			if (ok == 1) {
-				char_dat.sex = sex;
-				character = idb_ensure(online_char_db, AUTOTRADE_ID(cid), create_online_char_data);
-				character->char_id = cid;
-				character->server = id;
-				character->autotrade = true; // taken, not online: no char.online, no login-server notice
-				character->confirm_tick = gettick();
-			}
-			WFIFOHEAD(fd, 13 + sizeof(struct mmo_charstatus));
-			WFIFOW(fd,0) = 0x2b26;
-			WFIFOW(fd,2) = 13 + (ok == 1 ? sizeof(struct mmo_charstatus) : 0);
-			WFIFOL(fd,4) = aid;
-			WFIFOL(fd,8) = cid;
-			WFIFOB(fd,12) = ok;
-			if (ok == 1)
-				memcpy(WFIFOP(fd,13), &char_dat, sizeof(struct mmo_charstatus));
-			WFIFOSET(fd, WFIFOW(fd,2));
-		}
 		break;
 
 		case 0x2b28: // [onlinestat] <aid>.L <cid>.L <minutes>.L <kind>.B: minutes paid (0 @buyplaytime, 1 @autopay)
@@ -4258,6 +4329,7 @@ static void char_load_finish_ok(struct achar_ctx* r)
 	auth_fifo_pos++;
 }
 
+static void char_select_go(int fd, struct char_session_data* sd, int slot);
 // GAME thread (via acl_poll): revalidate the session, then finish or drop. Frees ctx.
 static void char_load_done(void* ctx)
 {
@@ -4278,8 +4350,16 @@ static void char_load_done(void* ctx)
 	}
 	sd->char_load_pending = 0; // its next packets are parsed again
 
-	if (r->ok)
+	if (r->ok) {
+		struct online_char_data* shop = (struct online_char_data*)idb_get(online_char_db, AUTOTRADE_ID(r->cs.char_id));
+		if (shop != NULL && shop->server > -1) { // its autotrade shop came back on a map meanwhile: it goes first
+			int fd = r->fd, slot = r->char_num;
+			aFree(r);
+			char_select_go(fd, sd, slot);
+			return;
+		}
 		char_load_finish_ok(r);
+	}
 	else if (r->err[0])
 		ShowError("char_load_done: account %d slot %d not loaded, the DB read failed (%s).\n", r->account_id, r->char_num, r->err);
 	// else: character not found / load error -> mirror old behaviour (no reply)
@@ -4302,7 +4382,6 @@ static int char_load_wake(int fd)
 	return 0;
 }
 
-static void char_select_go(int fd, struct char_session_data* sd, int slot);
 static void char_select_load(int fd, struct char_session_data* sd, int slot);
 
 // [csave] A select held for the account's queued saves (S. 2026-12-27; the main loop waited for them, up to 60 s).
@@ -4407,7 +4486,7 @@ static void char_select_load(int fd, struct char_session_data* sd, int slot)
 		r->ip = session[fd]->client_addr;
 		sd->char_load_pending = 1; // cleared by char_load_done for this session
 
-		if (!char_load_lane || !acl_submit(char_load_lane, r)) {
+		if (!acl_submit_job(cread_pool() ? cread_pool() : char_load_lane, r, 0, char_load_work, char_load_done)) {
 			// synchronous fallback (lane disabled or queue full)
 			r->ok = achar_fetch(&mysql_handle, r);
 			char_load_done(r); // validates, finishes the handoff, frees r
@@ -5266,6 +5345,8 @@ int char_config_read(const char* cfgName)
 			savemetric_interval = max(10, atoi(w2));
 		} else if (strcmpi(w1, "char_read_thread") == 0) {
 			char_read_thread = config_switch(w2); // [cread]
+		} else if (strcmpi(w1, "char_read_threads") == 0) {
+			char_read_threads = atoi(w2);
 		} else if (strcmpi(w1, "relogmetric_interval") == 0) {
 			relogmetric_interval = max(10, atoi(w2));
 		} else if (char_archive_config(w1, w2)) {
@@ -5290,9 +5371,11 @@ void do_final(void)
 {
 	ShowInfo("Doing final stage...\n");
 	onlinestat_final(); // [onlinestat] the last minutes to the spool file (and Mongo when it answers)
-	socket_unwatch_fd(acl_wake_fd(char_load_lane)); // [wakeup] before acl_destroy closes it
-	acl_destroy(char_load_lane); // stop the async char-load worker + join
-	char_load_lane = NULL;
+	if (char_load_lane) {
+		socket_unwatch_fd(acl_wake_fd(char_load_lane)); // [wakeup] before acl_destroy closes it
+		acl_destroy(char_load_lane); // stop the async char-load worker + join
+		char_load_lane = NULL;
+	}
 	cread_final();
 	// a last try for character saves that failed (each failure is logged); needs the item db, so before it goes
 	char_pending_final(); // [csave] through the save lane, waiting for it
@@ -5561,11 +5644,13 @@ int do_init(int argc, char **argv)
 	// the fallback when there is no eventfd.
 	// [csave] the saves get their own lane (char_save.h)
 	char_reads_register();
+	shopchar_register();
 	csave_init(char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port, default_codepage);
 	// [cread] and so do the reads the map-servers ask for (char_read.h)
 	cread_init(char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port, default_codepage);
 
-	char_load_lane = acl_create("char_load", char_server_ip, char_server_id, char_server_pw,
+	if (!cread_pool()) // else the pool loads the characters too
+		char_load_lane = acl_create("char_load", char_server_ip, char_server_id, char_server_pw,
 		char_server_db, char_server_port, default_codepage, char_load_work, char_load_done);
 	if (char_load_lane) {
 		add_timer_func_list(char_load_poll_timer, "char_load_poll_timer");
@@ -5573,7 +5658,7 @@ int do_init(int argc, char **argv)
 			ShowWarning("char_async_load: no wake fd - finished loads are polled every 20 ms.\n");
 			add_timer_interval(gettick() + 20, char_load_poll_timer, 0, 0, 20);
 		}
-	} else
+	} else if (!cread_pool())
 		ShowWarning("Async char-load lane unavailable - char-select will load synchronously.\n");
 
 	char_read_fame_list(); //Read fame lists.

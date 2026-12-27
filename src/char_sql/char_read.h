@@ -5,10 +5,14 @@
 //
 // What a map-server asks for (variables 0x3005, storage 0x3010, guild storage 0x3018, guild 0x3031, party 0x302x, quests 0x3060,
 // achievements 0x3062, mercenary 0x3071, pet 0x3081, homunculus 0x3091, status changes 0x2afc) and the character list of a login
-// used to be read from the DB on the game thread: while the DB hung, the whole char-server waited. Now one worker thread with its own DB connection reads;
-// the game thread goes on and answers when the result is there.
+// used to be read from the DB on the game thread: while the DB hung, the whole char-server waited. Now a pool of
+// threads (char_read_threads, each with its own DB connection) reads; the game thread goes on and answers when the result is
+// there. The character loads (char select, autotrade shops after a restart) run on the same pool.
 //
-// The worker ONLY reads, into the buffer of its job. Everything else is the game thread's: which jobs there are, who
+// A question goes to the first free thread. One kind of data never takes more than half of them: a table that hangs does not
+// stop the reads of the others.
+//
+// A worker ONLY reads, into the buffer of its job. Everything else is the game thread's: which jobs there are, who
 // waits for them and which data is the newest. The rules:
 //   * Memory is newer than the DB. Each kind has a newest() that returns the data whose save has not reached the DB
 //     yet (queued at the save lane, or failed and kept for a retry). While there is some, it is the answer and the DB
@@ -30,7 +34,8 @@
 #include "char_save.h" // struct csql
 
 enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_GUILD, CREAD_QUEST, CREAD_ACHIEVEMENT,
-	CREAD_PET, CREAD_HOMUN, CREAD_MERCENARY, CREAD_SCDATA, CREAD_PARTY, CREAD_CHARLIST, CREAD_LAST = CREAD_CHARLIST };
+	CREAD_PET, CREAD_HOMUN, CREAD_MERCENARY, CREAD_SCDATA, CREAD_PARTY, CREAD_CHARLIST, CREAD_SHOPCHAR,
+	CREAD_LAST = CREAD_SHOPCHAR };
 
 // WORKER thread: read the key's data into data (zeroed), through c only. 0 = ok.
 typedef int (*cread_work_fn)(struct csql* c, int kind, int key, void* data);
@@ -54,7 +59,8 @@ struct cread_def {
 	cread_failed_fn failed;
 };
 
-extern int char_read_thread;	// char_athena.conf
+extern int char_read_thread, char_read_threads;	// char_athena.conf
+struct ACharLane* cread_pool(void);	// for the character loads (class 0); NULL = there is none
 
 void cread_register(int kind, const struct cread_def* def);
 void cread_init(const char* ip, const char* user, const char* pw, const char* db, int port, const char* codepage);

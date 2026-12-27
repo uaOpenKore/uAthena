@@ -46,6 +46,19 @@ ACharLane* acl_create(const char* name, const char* ip, const char* user,
                       const char* pw, const char* db, int port, const char* codepage,
                       acl_work_fn work_fn, acl_done_fn done_fn);
 
+// The same with several threads, each with its own connection: a job goes to the first free one, so jobs may finish in
+// another order than they were submitted.
+#define ACL_MAX_THREADS 16
+#define ACL_CLASSES 32
+ACharLane* acl_create_pool(const char* name, const char* ip, const char* user,
+                      const char* pw, const char* db, int port, const char* codepage,
+                      acl_work_fn work_fn, acl_done_fn done_fn, int threads);
+// Enqueue a job with its own work and done. cls (0 .. ACL_CLASSES-1): the jobs of one class never take more than half of the
+// threads (rounded up), so that a table that hangs leaves some to the others. Otherwise like acl_submit.
+int acl_submit_job(ACharLane* h, void* ctx, int cls, acl_work_fn work_fn, acl_done_fn done_fn);
+// The most threads that worked at the same time since the last call. For metrics.
+int acl_busy_max(ACharLane* h);
+
 // Enqueue one job. ctx is owned by the caller until done_fn frees it. Returns 1
 // if queued, 0 if dropped (NULL lane/ctx or queue full). Game thread only.
 int acl_submit(ACharLane* h, void* ctx);

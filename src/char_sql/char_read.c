@@ -21,6 +21,7 @@
 #define CREAD_METRIC_MS 60000
 
 int char_read_thread = 1;
+int char_read_threads = 4;
 
 struct cread_waiter { int fd, a, b; };
 
@@ -50,11 +51,10 @@ static unsigned int m_sum_ms, m_max_ms;
 /*==========================================
  * Worker thread
  *------------------------------------------*/
-static char worker_buf[65535]; // used by the single worker thread only
-
 static void cread_lane_work(MYSQL* conn, void* ctx)
 {
 	struct cread_job* j = (struct cread_job*)ctx;
+	static __thread char worker_buf[65535]; // each thread has its own
 	struct csql c;
 	c.h = conn;
 	c.buf = worker_buf;
@@ -87,6 +87,8 @@ static void cread_answer(struct cread_job* j, const void* data)
 
 static int cread_retry_timer(int tid, t_tick tick, intptr_t id, intptr_t data);
 
+static void cread_lane_done(void* ctx);
+
 static void cread_order(struct cread_job* j)
 {
 	memset(j->data, 0, kinds[j->kind].d.size);
@@ -95,7 +97,7 @@ static void cread_order(struct cread_job* j)
 	j->stale = 0;
 	j->at_lane = 1;
 	m_read++;
-	if (!acl_submit(lane, j)) { // 65536 reads are queued
+	if (!acl_submit_job(lane, j, j->kind, cread_lane_work, cread_lane_done)) { // 65536 reads are queued
 		j->at_lane = 0;
 		add_timer(gettick() + CREAD_RETRY_MS, cread_retry_timer, j->key, j->kind);
 	}
@@ -307,8 +309,8 @@ static void cread_metric(void)
 {
 	unsigned int done = m_req - m_mem - m_joined;
 	if (metrics_log && m_req > 0)
-		ShowInfo("[READMETRIC] asked=%u memory=%u joined=%u read=%u reread=%u failed=%u avg_ms=%u max_ms=%u queued=%u\n",
-			m_req, m_mem, m_joined, m_read, m_reread, m_failed, done ? m_sum_ms / done : 0, m_max_ms, acl_pending(lane));
+		ShowInfo("[READMETRIC] asked=%u memory=%u joined=%u read=%u reread=%u failed=%u avg_ms=%u max_ms=%u queued=%u parallel=%d/%d\n",
+			m_req, m_mem, m_joined, m_read, m_reread, m_failed, done ? m_sum_ms / done : 0, m_max_ms, acl_pending(lane), acl_busy_max(lane), char_read_threads);
 	m_req = m_mem = m_joined = m_read = m_reread = m_failed = m_sum_ms = m_max_ms = 0;
 }
 
@@ -333,6 +335,11 @@ static int cread_poll_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	return 0;
 }
 
+struct ACharLane* cread_pool(void)
+{
+	return lane;
+}
+
 void cread_register(int kind, const struct cread_def* def)
 {
 	kinds[kind].d = *def;
@@ -347,7 +354,8 @@ void cread_init(const char* ip, const char* user, const char* pw, const char* db
 	}
 	for (k = 1; k <= CREAD_LAST; k++)
 		kinds[k].jobs = db_alloc(__FILE__, __LINE__, DB_INT, DB_OPT_BASE, sizeof(int));
-	lane = acl_create("char_read", ip, user, pw, db, port, codepage, cread_lane_work, cread_lane_done);
+	char_read_threads = max(1, min(char_read_threads, ACL_MAX_THREADS));
+	lane = acl_create_pool("char_read", ip, user, pw, db, port, codepage, cread_lane_work, cread_lane_done, char_read_threads);
 	if (lane == NULL) {
 		ShowWarning("char_read: the read thread is unavailable - the reads run on the main loop.\n");
 		for (k = 1; k <= CREAD_LAST; k++) {
@@ -364,7 +372,7 @@ void cread_init(const char* ip, const char* user, const char* pw, const char* db
 	add_timer_interval(gettick() + CREAD_METRIC_MS, cread_metric_timer, 0, 0, CREAD_METRIC_MS);
 	if (socket_watch_fd(acl_wake_fd(lane), cread_lane_wake) != 0)
 		add_timer_interval(gettick() + 20, cread_poll_timer, 0, 0, 20);
-	ShowStatus("char_read: what the map-servers and the logins ask for is read on its own DB connection.\n");
+	ShowStatus("char_read: what the map-servers and the logins ask for is read by %d threads.\n", char_read_threads);
 }
 
 static int cread_final_sub(DBKey key, void* data, va_list ap)
@@ -380,7 +388,7 @@ void cread_final(void)
 		return;
 	cread_metric();
 	socket_unwatch_fd(acl_wake_fd(lane));
-	acl_destroy(lane); // waits for the read that runs; the jobs are freed below
+	acl_destroy(lane); // waits for the reads that run; the jobs are freed below
 	lane = NULL;
 	for (k = 1; k <= CREAD_LAST; k++) {
 		kinds[k].jobs->foreach(kinds[k].jobs, cread_final_sub);
