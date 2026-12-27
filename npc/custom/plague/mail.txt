@@ -27,7 +27,7 @@ L_Send:
 	}
 	
 	set @exist,0;
-	query_sql "SELECT COUNT(*) FROM `char` WHERE `name`='"+@target$+"'",@exist;
+	query_sql "SELECT COUNT(*) FROM `char` WHERE `name`='"+escape_sql(@target$)+"'",@exist;
 	if (@exist == 0) { 
 		mes (#gl_lang == 1 ? "Гравця не знайдено!" : "Player not found!"); close; 
 	}
@@ -152,7 +152,7 @@ L_FinalConf:
 
 	if (zeny < @sz) { mes (#gl_lang == 1 ? "Не вистачає грошей!" : "Not enough Zeny!"); close; }
 
-	query_sql "INSERT INTO custom_mail (sn, dn, z) VALUES ('"+strcharinfo(0)+"','"+@target$+"',"+@sz+")";
+	query_sql "INSERT INTO custom_mail (sn, dn, z) VALUES ('"+escape_sql(strcharinfo(0))+"','"+escape_sql(@target$)+"',"+@sz+")";
 	query_sql "SELECT LAST_INSERT_ID()", @mid;
 	set zeny, zeny - @sz;
 
@@ -167,7 +167,7 @@ L_FinalConf:
 
 L_Read:
 	setarray @mids[0], 0,0,0,0,0;
-	query_sql "SELECT id, sn FROM custom_mail WHERE dn='"+strcharinfo(0)+"' LIMIT 5", @mids, @fs$;
+	query_sql "SELECT id, sn FROM custom_mail WHERE dn='"+escape_sql(strcharinfo(0))+"' LIMIT 5", @mids, @fs$;
 	if (@mids[0] == 0) { 
 		mes (#gl_lang == 1 ? "Порожньо." : "Empty."); close; 
 	}
