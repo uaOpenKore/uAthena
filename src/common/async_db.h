@@ -40,6 +40,9 @@ int async_db_submit(AsyncDB* h, const char* sql);
 // For a caller that reads back what it just wrote. Game thread only.
 int async_db_sync(AsyncDB* h, int timeout_sec);
 
+// Write the queue now instead of at the next flush, without waiting for it. Game thread only.
+void async_db_wake(AsyncDB* h);
+
 // 1 when the queue has a writer thread of its own (then async_db_sync may be called from any thread).
 int async_db_threaded(const AsyncDB* h);
 

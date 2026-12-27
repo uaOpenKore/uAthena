@@ -42,6 +42,7 @@
 
 #include "log.h"
 #include "../common/async_db.h"
+#include "db_read.h"
 #include "livemob.h"	// [perf] flat-array live-mob index (replaces livemob_db DBMap)
 #include "mobgrid.h"	// [perf] per-map player-presence grid
 #if BLOCK_SIZE != MOBGRID_BLOCK
@@ -3301,6 +3302,8 @@ int map_config_read(char *cfgName)
 					ShowNotice("Console Commands are enabled.\n");
 			} else if (strcmpi(w1, "enable_spy") == 0) {
 				enable_spy = config_switch(w2);
+			} else if (strcmpi(w1, "map_read_thread") == 0) {
+				map_read_thread = config_switch(w2); // [dbread]
 			} else if (strcmpi(w1, "metrics_log") == 0) {
 				metrics_log = atoi(w2); // [metrics] LOOPMETRIC/MOBMETRIC: 0 off, 1 summaries, 2 + events
 			} else if (strcmpi(w1, "mobmetric_interval") == 0) {
@@ -3722,6 +3725,7 @@ void do_final(void)
 	livemob_final();	// non-owning index: mobs themselves are freed via id_db cleanup [perf]
 	charid_db->destroy(charid_db, NULL);
 
+	dbread_final(); // [dbread]
 	async_db_destroy(map_async_db); // drain buffered game-DB writes, join the worker
 	map_async_db = NULL;
 	async_db_destroy(mail_async_db); // drain buffered mail writes, join the worker
@@ -3954,6 +3958,7 @@ int do_init(int argc, char *argv[])
 	}
 
 	sql_ping_init();
+	dbread_init(map_server_ip, map_server_id, map_server_pw, map_server_db, map_server_port, default_codepage);
 
 	npc_event_do_oninit();	// npcOnInitCxg?s
 

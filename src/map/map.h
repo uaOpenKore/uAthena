@@ -685,6 +685,8 @@ struct map_session_data {
 
 	int invincible_timer;
 	int rental_timer; // [Backport] rental-item expiry timer
+	int rental_ask; // [dbread] the running read about an ended market rental (0 = none)
+	t_tick rental_ask_after; // no new one before this
 	int calc_pc_timer; // [perf 7] pending deferred status_calc_pc (equip-swap coalescing); -1 = none
 	int autopay_paid; // [playlimit] zeny @autopay took since its last zenylog line
 	t_tick autopay_log_tick; // [playlimit] when that zenylog line was written

@@ -366,6 +366,16 @@ int async_db_submit(AsyncDB* h, const char* sql)
 	return adb_enqueue(h, sql);
 }
 
+void async_db_wake(AsyncDB* h)
+{
+	if (h == NULL || !h->running)
+		return;
+	pthread_mutex_lock(&h->mutex);
+	h->q_flush_request = 1;
+	pthread_cond_signal(&h->cond);
+	pthread_mutex_unlock(&h->mutex);
+}
+
 int async_db_threaded(const AsyncDB* h)
 {
 	return h != NULL && h->running;

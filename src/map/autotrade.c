@@ -91,6 +91,15 @@ static bool at_query(const char* q)
 	return true;
 }
 
+// A change of the kept shops, in their order: by the writer thread, so a sale does not wait for the DB.
+static void at_write(const char* q)
+{
+	if (map_async_db)
+		async_db_submit(map_async_db, q);
+	else
+		at_query(q);
+}
+
 static bool at_table_exists(const char* name)
 {
 	MYSQL_RES* res;
@@ -111,9 +120,9 @@ static void at_write_rows(struct at_shop* s)
 	sprintf(tmp_sql, "REPLACE INTO `autotrade_shop` (`char_id`,`account_id`,`sex`,`map`,`x`,`y`,`dir`,`title`,`opened`) "
 		"VALUES ('%d','%d','%d','%s','%d','%d','%d','%s',FROM_UNIXTIME(%ld))",
 		s->char_id, s->account_id, s->sex, s->map, s->x, s->y, s->dir, title, (long)s->opened);
-	at_query(tmp_sql);
+	at_write(tmp_sql);
 	sprintf(tmp_sql, "DELETE FROM `autotrade_item` WHERE `char_id`='%d'", s->char_id);
-	at_query(tmp_sql);
+	at_write(tmp_sql);
 	if (s->count <= 0)
 		return;
 	p = tmp_sql + sprintf(tmp_sql, "INSERT INTO `autotrade_item` (`char_id`,`cart_slot`,`nameid`,`amount`,`price`%s) VALUES ",
@@ -125,7 +134,7 @@ static void at_write_rows(struct at_shop* s)
 			p += sprintf(p, ",'%u','%d','%d','%d','%d','%d'", it->refine, it->attribute, it->card[0], it->card[1], it->card[2], it->card[3]);
 		p += sprintf(p, ")");
 	}
-	at_query(tmp_sql);
+	at_write(tmp_sql);
 }
 #else
 static int at_write_file_sub(DBKey key, void* data, va_list ap)
@@ -170,6 +179,7 @@ static void at_store(struct at_shop* s)
 		return;
 #ifndef TXT_ONLY
 	at_write_rows(s);
+	async_db_wake(map_async_db); // not at the next flush: the char-server and the web site look at these rows
 #else
 	at_write_file();
 #endif
@@ -187,9 +197,10 @@ static void at_remove(int char_id, const char* why)
 		return;
 #ifndef TXT_ONLY
 	sprintf(tmp_sql, "DELETE FROM `autotrade_item` WHERE `char_id`='%d'", char_id);
-	at_query(tmp_sql);
+	at_write(tmp_sql);
 	sprintf(tmp_sql, "DELETE FROM `autotrade_shop` WHERE `char_id`='%d'", char_id);
-	at_query(tmp_sql);
+	at_write(tmp_sql);
+	async_db_wake(map_async_db);
 #else
 	at_write_file();
 #endif
@@ -662,8 +673,8 @@ void do_final_autotrade(void)
 	if (at_on) {
 		map_foreachpc(at_refresh_sub);
 #ifndef TXT_ONLY
-		at_query("DELETE FROM `autotrade_item`");
-		at_query("DELETE FROM `autotrade_shop`");
+		at_write("DELETE FROM `autotrade_item`");
+		at_write("DELETE FROM `autotrade_shop`");
 #endif
 		at_db->foreach(at_db, at_count_sub, &shops, &items);
 #ifdef TXT_ONLY

@@ -168,6 +168,7 @@ int pc_delitem(struct map_session_data*,int,int,int);
 
 // [Backport] rental items
 void pc_inventory_rentals(struct map_session_data *sd);
+void pc_inventory_rental_remove(struct map_session_data *sd, int i);
 int pc_inventory_rental_clear(struct map_session_data *sd);
 void pc_inventory_rental_add(struct map_session_data *sd, int seconds);
 

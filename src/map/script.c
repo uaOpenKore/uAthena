@@ -42,6 +42,7 @@
 #include "pet.h"
 #include "script.h"
 #include "rental_market.h"
+#include "db_read.h"
 #include "langdict.h"
 
 #include <stdio.h>
@@ -2971,6 +2972,7 @@ int run_func(struct script_state *st)
  * XNvgs
  *------------------------------------------*/
 void run_script_main(struct script_state *st);
+static void script_sql_forget(void);
 
 void run_script(struct script_code *rootscript,int pos,int rid,int oid)
 {
@@ -3101,6 +3103,7 @@ void run_script_main(struct script_state *st)
 		sd->npc_id = st->oid;
 	}
 
+	st->nested = bk_st != NULL;
 	st->wait_next = 0;
 	if(st->state == RERUNLINE) {
 		st->state = RUN;
@@ -4003,6 +4006,7 @@ int script_reload()
 {
 	int reload_mapreg = 1;
 
+	script_sql_forget(); // [dbread]
 	if(mapreg_dirty>=0)
 		script_save_mapreg();
 	// script_save_mapreg() only queues the writes for the async writer, which flushes every 20 s. Wait until they
@@ -13372,77 +13376,136 @@ BUILDIN_FUNC(setd)
 	return 0;
 }
 
+// [dbread] A plain SELECT of a player's NPC dialog is read on the read thread (db_read.c): the script stops at the
+// query as it does at a menu, stays attached to the player and is run again from there when the rows are here. All
+// other queries stay on the main loop, so what a script does between a write and its item or zeny stays in one piece.
+static int sql_wait_seq = 0;   // the last read asked
+static int sql_wait_stale = 0;  // reads asked up to this one belong to scripts freed by a reload
+static const AsyncReadResult* sql_rows = NULL; // the rows for the script that is resumed right now
+
+// @reloadscript: the scripts that wait for rows are freed with their NPCs.
+static void script_sql_forget(void)
+{
+	sql_wait_stale = sql_wait_seq;
+}
+
+int script_waits_sql(struct map_session_data* sd)
+{
+	return sd != NULL && sd->st != NULL && sd->st->sql_wait != 0;
+}
+
+static int query_sql_find_sub(DBKey key, void* data, va_list ap)
+{
+	struct map_session_data* sd = (struct map_session_data*)data;
+	int seq = va_arg(ap, int);
+	struct map_session_data** found = va_arg(ap, struct map_session_data**);
+	if (sd->st != NULL && sd->st->sql_wait == seq)
+		*found = sd;
+	return 0;
+}
+
+static void query_sql_done(void* ctx, const AsyncReadResult* res)
+{
+	int seq = (int)(intptr_t)ctx;
+	struct map_session_data* sd = NULL;
+	struct block_list* bl;
+
+	map_foreachpc(query_sql_find_sub, seq, &sd);
+	if (sd == NULL)
+		return; // the player is gone, and the script with them
+	bl = map_id2bl(sd->st->oid);
+	if (seq <= sql_wait_stale || bl == NULL || bl->type != BL_NPC || sd->npc_id != sd->st->oid) {
+		npc_event_dequeue(sd); // the NPC was reloaded or removed meanwhile: its code is freed
+		return;
+	}
+	sql_rows = res;
+	run_script_main(sd->st);
+	sql_rows = NULL;
+}
+
+static int query_sql_ask(struct script_state* st, TBL_PC* sd, const char* query)
+{
+	if (sd == NULL || sd->st != st || st->nested || st->oid == 0 || sd->npc_id != st->oid || st->oid == fake_nd->bl.id
+	 || !dbread_is_plain(query) || !dbread_submit(query, query_sql_done, sql_wait_seq + 1))
+		return 0;
+	st->sql_wait = ++sql_wait_seq;
+	st->state = RERUNLINE;
+	return 1;
+}
+
 BUILDIN_FUNC(query_sql)
 {
-	char *name = NULL;
 	const char *query;
-	int num, i = 0,j, nb_rows;
+	int i = 0, j, nfields = 0;
 	struct { char * dst_var_name; char type; } row[32];
 	TBL_PC *sd = (st->rid)? script_rid2sd(st) : NULL;
+	const AsyncReadResult* ar = NULL;
+	MYSQL_RES* res = NULL;
+	MYSQL_ROW cells = NULL;
 
-	query = script_getstr(st,2);
-	strcpy(tmp_sql, query);
-	if(mysql_query(&mmysql_handle,tmp_sql)){
-		ShowSQL("DB error - %s\n",mysql_error(&mmysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	if (st->sql_wait) { // run again with the rows
+		st->sql_wait = 0;
+		ar = sql_rows;
+		sql_rows = NULL; // a query further on in this script asks anew
+		if (ar == NULL || ar->err) {
+			script_pushint(st,0);
+			return 1;
+		}
+		nfields = ar->nfields;
+	} else {
+		query = script_getstr(st,2);
+		if (query_sql_ask(st, sd, query))
+			return 0;
+		if(mysql_query(&mmysql_handle,query)){
+			ShowSQL("DB error - %s\n",mysql_error(&mmysql_handle));
+			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,query);
+			script_pushint(st,0);
+			return 1;
+		}
+		if ((res = mysql_store_result(&mmysql_handle)) != NULL)
+			nfields = mysql_num_fields(res);
+	}
+
+	// Can't store more fields than variables
+	if (nfields > st->end - (st->start+3))
+		nfields = st->end - (st->start+3);
+	if (nfields > 32)
+	{
+		ShowWarning("buildin_query_sql: too many fields!\n");
+		if (res) mysql_free_result(res);
 		script_pushint(st,0);
 		return 1;
 	}
 
-	// If some data was returned
-	if((sql_res = mysql_store_result(&mmysql_handle))){
-		// Count the number of rows to store
-		nb_rows = mysql_num_fields(sql_res);
-
-		// Can't store more row than variable
-		if (nb_rows > st->end - (st->start+3))
-			nb_rows = st->end - (st->start+3);
-
-		if (!nb_rows)
-		{
+	memset(row, 0, sizeof(row));
+	// Verify argument types
+	for(j=0; j < nfields; j++)
+	{
+		int num;
+		if(!data_isreference(script_getdata(st, 3+j))){
+			ShowWarning("buildin_query_sql: Parameter %d is not a variable!\n", j);
+			if (res) mysql_free_result(res);
 			script_pushint(st,0);
-			return 0; // Nothing to store
+			return 0;
 		}
-
-		if (nb_rows > 32)
-		{
-			ShowWarning("buildin_query_sql: too many rows!\n");
-			script_pushint(st,0);
-			return 1;
-		}
-
-		memset(row, 0, sizeof(row));
-		// Verify argument types
-		for(j=0; j < nb_rows; j++)
-		{
-			if(!data_isreference(script_getdata(st, 3+j))){
-				ShowWarning("buildin_query_sql: Parameter %d is not a variable!\n", j);
-				script_pushint(st,0);
-				return 0;
-			} else {
-				// Store type of variable (string = 0/int = 1)
-				num=st->stack->stack_data[st->start+3+j].u.num;
-				name=(char *)(str_buf+str_data[num&0x00ffffff].str);
-				if(name[strlen(name)-1] != '$') {
-					row[j].type = 1;
-				}
-				row[j].dst_var_name = name;
-			}
-		}
-		// Store data
-		while(i<128 && (sql_row = mysql_fetch_row(sql_res))){
-			for(j=0; j < nb_rows; j++)
-			{
-				if (row[j].type == 1)
-					setd_sub(st,sd, row[j].dst_var_name, i, (void *)atoi(sql_row[j]),script_getref(st,3+j));
-				else
-					setd_sub(st,sd, row[j].dst_var_name, i, (void *)sql_row[j],script_getref(st,3+j));
-			}
-			i++;
-		}
-		// Free data
-		mysql_free_result(sql_res);
+		// Store type of variable (string = 0/int = 1)
+		num=st->stack->stack_data[st->start+3+j].u.num;
+		row[j].dst_var_name = (char *)(str_buf+str_data[num&0x00ffffff].str);
+		row[j].type = row[j].dst_var_name[strlen(row[j].dst_var_name)-1] != '$';
 	}
+	// Store data
+	while (nfields > 0 && i < 128 && (ar ? i < ar->nrows : (cells = mysql_fetch_row(res)) != NULL)) {
+		for(j=0; j < nfields; j++)
+		{
+			const char* v = ar ? ar->cell[i * ar->nfields + j] : cells[j];
+			if (v == NULL) // SQL NULL
+				v = "";
+			setd_sub(st,sd, row[j].dst_var_name, i, row[j].type ? (void *)(intptr_t)atoi(v) : (void *)v, script_getref(st,3+j));
+		}
+		i++;
+	}
+	if (res)
+		mysql_free_result(res);
 	script_pushint(st,i);
 	return 0;
 }

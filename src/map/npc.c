@@ -1359,6 +1359,8 @@ int npc_scriptcont(struct map_session_data* sd, int id)
 			return 1;
 		}
 	}
+	if (script_waits_sql(sd))
+		return 0; // [dbread] the rows resume it, not a click
 	run_script_main(sd->st);
 
 	return 0;

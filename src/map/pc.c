@@ -1087,6 +1087,13 @@ int pc_inventory_rental_clear(struct map_session_data *sd)
 	return 1;
 }
 
+/// A rental item whose time is over leaves the inventory.
+void pc_inventory_rental_remove(struct map_session_data *sd, int i)
+{
+	clif_rental_expired(sd->fd, i, sd->status.inventory[i].nameid);
+	pc_delitem(sd, i, sd->status.inventory[i].amount, 1);
+}
+
 void pc_inventory_rentals(struct map_session_data *sd)
 {
 	int i, c = 0;
@@ -1107,7 +1114,14 @@ void pc_inventory_rentals(struct map_session_data *sd)
 		}
 		if( sd->status.inventory[i].expire_time <= (unsigned int)time(NULL) )
 		{
-			if( rental_market_expire(sd, i) )
+			int r = rental_market_expire(sd, i);
+			if( r < 0 )
+			{ // [dbread] its listing is being read: the answer settles it, this timer is for a failed read
+				next_tick = min(3000, next_tick);
+				c++;
+				continue;
+			}
+			if( r > 0 )
 			{ // [rentmarket] another day paid: the copy lives on
 				expire_tick = (unsigned int)(sd->status.inventory[i].expire_time - time(NULL)) * 1000;
 				clif_rental_time(sd->fd, sd->status.inventory[i].nameid, (int)(expire_tick / 1000));
@@ -1115,8 +1129,7 @@ void pc_inventory_rentals(struct map_session_data *sd)
 				c++;
 				continue;
 			}
-			clif_rental_expired(sd->fd, i, sd->status.inventory[i].nameid);
-			pc_delitem(sd, i, sd->status.inventory[i].amount, 1);
+			pc_inventory_rental_remove(sd, i);
 		}
 		else
 		{

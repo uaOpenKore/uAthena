@@ -8,10 +8,12 @@
 #include "../common/cbasetypes.h"
 #include "../common/showmsg.h"
 #include "../common/strlib.h"
+#include "../common/timer.h"
 #include "map.h"
 #include "clif.h"
 #include "itemdb.h"
 #include "pc.h"
+#include "db_read.h"
 #include "rental_market.h"
 
 #include <stdio.h>
@@ -54,29 +56,28 @@ unsigned int rental_market_free_tag(unsigned int t)
 	return t;
 }
 
-/// The copy at inventory index i has reached its expire time. 1 = another day was paid and the copy lives on;
-/// 0 = not a market rental, or the rental ended now (the caller removes the copy).
-int rental_market_expire(struct map_session_data* sd, int i)
+#define RENTAL_AGAIN_MS 3000 // a read that failed, or a listing that changed meanwhile: looked at again this much later
+
+static int rental_market_again(struct map_session_data* sd)
+{
+	sd->rental_ask_after = gettick() + RENTAL_AGAIN_MS;
+	return -1;
+}
+
+/// The copy at inventory index i has reached its expire time and `row` is its listing (NULL: it has none). Returns as
+/// rental_market_expire. Both writes hold only for the listing as it was read, and each stays together with its zeny.
+static int rental_market_settle(struct map_session_data* sd, int i, char** row)
 {
 	char q[512], name[ITEM_NAME_LENGTH + 32], msg[256];
-	MYSQL_RES* res;
-	MYSQL_ROW row;
 	struct item* it = &sd->status.inventory[i];
 	struct item_data* id = itemdb_exists(it->nameid);
 	int lid, price, deposit, owner;
 	unsigned int tag = it->expire_time, booked;
 
-	snprintf(q, sizeof(q), "SELECT `id`, `price_day`, `deposit`, `booked_until`, `owner_char_id` FROM `rental_listing`"
-		" WHERE `status` = 1 AND `renter_char_id` = '%d' AND `tag` = '%u'", sd->status.char_id, tag);
-	if (!rm_query(q) || (res = mysql_store_result(&mmysql_handle)) == NULL)
-		return 0;
-	if ((row = mysql_fetch_row(res)) == NULL) {
-		mysql_free_result(res);
+	if (row == NULL)
 		return 0; // an ordinary rental (a box item), or no longer this rental: it just ends
-	}
 	lid = atoi(row[0]); price = atoi(row[1]); deposit = atoi(row[2]); booked = (unsigned int)strtoul(row[3], NULL, 10);
 	owner = atoi(row[4]);
-	mysql_free_result(res);
 	if (it->refine) snprintf(name, sizeof(name), "+%d %s", it->refine, id ? id->jname : "?");
 	else safestrncpy(name, id ? id->jname : "?", sizeof(name));
 
@@ -95,12 +96,15 @@ int rental_market_expire(struct map_session_data* sd, int i)
 			clif_disp_onlyself(sd, msg, strlen(msg));
 			return 1;
 		}
-		return 0;
+		return rental_market_again(sd);
 	}
 	// the end: free the listing (only if it is still this rental), give the deposit back
 	snprintf(q, sizeof(q), "UPDATE `rental_listing` SET `status` = 0, `renter_char_id` = 0, `renter_account_id` = 0, `tag` = 0,"
-		" `rent_start` = 0, `paid_until` = 0, `booked_until` = 0 WHERE `id` = '%d' AND `tag` = '%u' AND `status` = 1", lid, tag);
-	if (rm_query(q) && mysql_affected_rows(&mmysql_handle) == 1) {
+		" `rent_start` = 0, `paid_until` = 0, `booked_until` = 0 WHERE `id` = '%d' AND `tag` = '%u' AND `status` = 1"
+		" AND `booked_until` = '%u'", lid, tag, booked);
+	if (!rm_query(q) || mysql_affected_rows(&mmysql_handle) != 1)
+		return rental_market_again(sd); // e.g. the booking was extended meanwhile
+	{
 		int back = deposit - (it->attribute ? RENTAL_REPAIR_PRICE : 0);
 		ShowInfo("[RENTAL] listing %d: the rental of char %d ended in game (%s), deposit back %d.\n", lid, sd->status.char_id,
 			booked > tag ? "not enough zeny" : "booking over", back > 0 ? back : 0);
@@ -113,4 +117,76 @@ int rental_market_expire(struct map_session_data* sd, int i)
 		clif_disp_onlyself(sd, msg, strlen(msg));
 	}
 	return 0;
+}
+
+static int rental_ask_seq = 0;
+
+static int rental_ask_find_sub(DBKey key, void* data, va_list ap)
+{
+	struct map_session_data* sd = (struct map_session_data*)data;
+	int seq = va_arg(ap, int);
+	struct map_session_data** found = va_arg(ap, struct map_session_data**);
+	if (sd->rental_ask == seq)
+		*found = sd;
+	return 0;
+}
+
+// The first column is the tag that was asked for, so the row says which copy it is about; a copy without a listing gives
+// one row of NULLs behind the tag (LEFT JOIN).
+static void rental_market_read(void* ctx, const AsyncReadResult* res)
+{
+	struct map_session_data* sd = NULL;
+	unsigned int tag;
+	int i, r;
+
+	map_foreachpc(rental_ask_find_sub, (int)(intptr_t)ctx, &sd);
+	if (sd == NULL)
+		return; // gone: the char-server settles the rentals of who is offline
+	sd->rental_ask = 0;
+	if (res->err || res->nrows < 1 || res->nfields < 6 || res->cell[0] == NULL || sd->bl.prev == NULL) {
+		rental_market_again(sd); // the rental timer asks again
+		return;
+	}
+	tag = (unsigned int)strtoul(res->cell[0], NULL, 10);
+	for (i = 0; i < MAX_INVENTORY; i++)
+		if (sd->status.inventory[i].nameid > 0 && sd->status.inventory[i].expire_time == tag)
+			break;
+	if (i == MAX_INVENTORY)
+		return; // given back meanwhile
+	r = rental_market_settle(sd, i, res->cell[1] ? &res->cell[1] : NULL);
+	if (r == 0)
+		pc_inventory_rental_remove(sd, i);
+	if (r >= 0) { // the other copies, and the timer for the next one
+		pc_inventory_rental_clear(sd);
+		pc_inventory_rentals(sd);
+	}
+}
+
+/// The copy at inventory index i has reached its expire time. 1 = another day was paid and the copy lives on;
+/// 0 = not a market rental, or the rental ended now (the caller removes the copy); -1 = not known yet: the listing is
+/// being read (db_read.c) and the copy is settled when it is here, or it is asked again a little later.
+int rental_market_expire(struct map_session_data* sd, int i)
+{
+	char q[768];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	int r;
+	unsigned int tag = sd->status.inventory[i].expire_time;
+
+	if (sd->rental_ask || (sd->rental_ask_after && DIFF_TICK(sd->rental_ask_after, gettick()) > 0))
+		return -1;
+	snprintf(q, sizeof(q), "SELECT t.`tag`, l.`id`, l.`price_day`, l.`deposit`, l.`booked_until`, l.`owner_char_id` FROM (SELECT %u AS `tag`) t"
+		" LEFT JOIN `rental_listing` l ON l.`status` = 1 AND l.`renter_char_id` = '%d' AND l.`tag` = t.`tag`", tag, sd->status.char_id);
+	if (++rental_ask_seq <= 0)
+		rental_ask_seq = 1;
+	if (dbread_submit(q, rental_market_read, rental_ask_seq)) {
+		sd->rental_ask = rental_ask_seq;
+		return -1;
+	}
+	if (!rm_query(q) || (res = mysql_store_result(&mmysql_handle)) == NULL)
+		return rental_market_again(sd);
+	row = mysql_fetch_row(res);
+	r = rental_market_settle(sd, i, row && row[1] ? row + 1 : NULL);
+	mysql_free_result(res);
+	return r;
 }

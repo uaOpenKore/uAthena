@@ -61,6 +61,8 @@ struct script_state {
 		int tick,timer,charid;
 	} sleep;
 	int freeloop; // [rcmds] freeloop(1): the infinite-loop guard allows 100x the commands and jumps
+	int sql_wait; // [dbread] waiting for this query_sql read (0 = none): only its rows resume the script
+	int nested; // runs over another script of the player: it must not stop halfway
 	int wait_next; // [dialog] stopped at 'next': a CZ_CLOSE_DIALOG now aborts the script (S. 2026-12-20)
 };
 
@@ -82,6 +84,7 @@ const char* conv_str(struct script_state *st,struct script_data *data);
 
 int run_script_timer(int tid, t_tick tick, intptr_t id, intptr_t data);
 void run_script_main(struct script_state *st);
+int script_waits_sql(struct map_session_data* sd); // [dbread] the player's dialog waits for rows from the DB
 
 void script_stop_sleeptimers(int id);
 int refine20_skill(struct map_session_data* sd, int idx, int ore); // [refine20] Whitesmith's Weapon Refine
