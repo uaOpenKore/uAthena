@@ -4,7 +4,7 @@
 // [csave] Character-server saves off the main loop (S. 2026-12-07).
 //
 // The saves the map-servers send (character 0x2b01, variables 0x3004, pet 0x3082, since 2026-12-25 storage 0x3011 and guild storage 0x3019,
-// since 2026-12-27 the party changes) used to run their SQL on the
+// since 2026-12-27 the party changes, quests, achievements, homunculus, mercenary and status changes) used to run their SQL on the
 // game thread: when the shared MariaDB was slow (prod 6.12 14-21 h: 93 saves of 0.2-0.6 s) the whole char-server
 // waited, and with it every login and map change. Now each save is a job on one "save lane": a worker thread with
 // its own DB connection runs the jobs strictly in the order they were submitted (FIFO).
@@ -41,6 +41,9 @@ int csql_query(struct csql* c, const char* file, int line);
 #define CSQL_QUERY(c) csql_query((c), __FILE__, __LINE__)
 // The same with another text (not c->buf).
 int csql_query_str(struct csql* c, const char* q, const char* file, int line);
+// The same for a SELECT in c->buf: its rows (mysql_free_result them), NULL = error.
+MYSQL_RES* csql_select(struct csql* c, const char* file, int line);
+#define CSQL_SELECT(c) csql_select((c), __FILE__, __LINE__)
 // One save = one transaction; csql_tx_end commits when ok and the connection was not re-opened in between.
 int csql_tx_begin(struct csql* c);
 int csql_tx_end(struct csql* c, int tx, int ok);
@@ -52,7 +55,8 @@ typedef int  (*csave_work_fn)(struct csql* c, struct csave_job* j);	// 0 = ok
 typedef void (*csave_done_fn)(struct csave_job* j, int latest);	// must aFree(j) (and its data)
 
 enum { CSAVE_KEY_CHAR = 1, CSAVE_KEY_CHARREG, CSAVE_KEY_ACCREG, CSAVE_KEY_PET, CSAVE_KEY_STORAGE, CSAVE_KEY_GSTORAGE,
-	CSAVE_KEY_PARTY, CSAVE_KEY_LAST = CSAVE_KEY_PARTY };
+	CSAVE_KEY_PARTY, CSAVE_KEY_QUEST, CSAVE_KEY_ACHIEVEMENT, CSAVE_KEY_HOMUN, CSAVE_KEY_MERCENARY, CSAVE_KEY_SCDATA,
+	CSAVE_KEY_LAST = CSAVE_KEY_SCDATA };
 
 struct csave_job {
 	int account_id, char_id;	// what csave_wait_account / csave_wait_char wait for (0 = none)

@@ -15,6 +15,7 @@
 
 #include "char.h"
 #ifndef TXT_SQL_CONVERT
+#include "char_read.h"	// [cread]
 #include "char_save.h"	// [csave]
 #endif
 
@@ -26,7 +27,6 @@ struct party_data {
 	unsigned char size; //Total size of party.
 };
 
-static struct party_data *party_pt;
 static struct dbt *party_db_;
 
 int mapif_party_broken(int party_id,int flag);
@@ -57,8 +57,8 @@ static int int_party_check_lv(struct party_data *p) {
 	}
 	return 1;
 }
-//Calculates the state of a party.
-static void int_party_calc_state(struct party_data *p)
+//Calculates the state of a party. family: the child's char_id as char_family gives it, -1 = ask the DB.
+static void int_party_calc_state(struct party_data *p, int family)
 {
 	int i;
 	unsigned int lv;
@@ -75,7 +75,9 @@ static void int_party_calc_state(struct party_data *p)
 		if(p->party.member[i].online)
 			p->party.count++;
 	}
-	if(p->size == 3) {
+	if(p->size == 3 && family >= 0)
+		p->family = family;
+	else if(p->size == 3) {
 		//Check Family State.
 		p->family = char_family(
 			p->party.member[0].char_id,
@@ -171,6 +173,7 @@ int inter_party_tosql(struct party *p, int flag, int index)
 		csave_submit(&j->job);
 		//Remove from memory
 		idb_remove(party_db_, party_id);
+		cread_touch(CREAD_PARTY, party_id);
 		return 1;
 	}
 #endif //TXT_SQL_CONVERT
@@ -255,10 +258,80 @@ int inter_party_tosql(struct party *p, int flag, int index)
 // callers must then not act as if the party did not exist (that drops the members' party_id).
 static int party_load_failed = 0;
 
+// [cread] What a read of a party gives: found 0 = there is none.
+struct cread_party { struct party_data p; int found, family; };
+
+// Read thread, or the game thread for inter_party_fromsql.
+static int party_read_work(struct csql* c, int kind, int party_id, void* data)
+{
+	struct cread_party* r = (struct cread_party*)data;
+	struct party_data* p = &r->p;
+	int leader_id, leader_char, i;
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+
+	sprintf(c->buf, "SELECT `party_id`, `name`,`exp`,`item`, `leader_id`, `leader_char` FROM `%s` WHERE `party_id`='%d'",
+		party_db, party_id); // TBR
+	if ((res = CSQL_SELECT(c)) == NULL)
+		return 1;
+	if ((row = mysql_fetch_row(res)) == NULL) {
+		mysql_free_result(res);
+		return 0;
+	}
+	p->party.party_id = party_id;
+	safestrncpy(p->party.name, row[1], NAME_LENGTH);
+	p->party.exp = atoi(row[2])?1:0;
+	p->party.item = atoi(row[3]);
+	leader_id = atoi(row[4]);
+	leader_char = atoi(row[5]);
+	mysql_free_result(res);
+
+	// Load members (a party without its members must not be cached)
+	sprintf(c->buf,"SELECT `account_id`,`char_id`,`name`,`base_level`,`last_map`,`online`,`class` FROM `%s` WHERE `party_id`='%d'",
+		char_db, party_id); // TBR
+	if ((res = CSQL_SELECT(c)) == NULL)
+		return 1;
+	for (i = 0; i<MAX_PARTY && (row = mysql_fetch_row(res)); i++) {
+		struct party_member *m = &p->party.member[i];
+		m->account_id = atoi(row[0]);
+		m->char_id = atoi(row[1]);
+		m->leader = (m->account_id == leader_id && m->char_id == leader_char)?1:0;
+		safestrncpy(m->name, row[2], NAME_LENGTH);
+		m->lv = atoi(row[3]);
+		m->map = mapindex_name2id(row[4]);
+		m->online = atoi(row[5])?1:0;
+		m->class_ = atoi(row[6]);
+	}
+	mysql_free_result(res);
+	if (i == 3)
+		r->family = char_family_core(c, p->party.member[0].char_id, p->party.member[1].char_id, p->party.member[2].char_id);
+	r->found = 1;
+	return 0;
+}
+
+static void party_read_loaded(int kind, int party_id, void* data)
+{
+	struct cread_party* r = (struct cread_party*)data;
+	struct party_data* p;
+	if (!r->found)
+		return;
+	if (save_log)
+		ShowInfo("Party loaded (%d - %s).\n",party_id, r->p.party.name);
+	//Add party to memory.
+	p = (struct party_data*)aCalloc(1, sizeof(struct party_data));
+	memcpy(p, &r->p, sizeof(struct party_data));
+	//init state
+	int_party_calc_state(p, r->family);
+	idb_put(party_db_, party_id, p);
+}
+
+// While the packets that waited for a party run: the read said there is none (or failed), so it is not read again.
+static int party_absent_id = 0, party_absent_failed = 0;
+
 struct party_data *inter_party_fromsql(int party_id)
 {
-	int leader_id = 0, leader_char = 0;
 	struct party_data *p;
+	struct cread_party* r;
 #ifdef NOISY
 	ShowInfo("Load party request ("CL_BOLD"%d"CL_RESET")\n", party_id);
 #endif
@@ -272,89 +345,77 @@ struct party_data *inter_party_fromsql(int party_id)
 	// [csave] Not in memory but with a write under way: it was broken just now, its rows only wait to be deleted.
 	if (csave_pending_key(CSAVE_KEY_PARTY, party_id))
 		return NULL;
+	if (party_id == party_absent_id) {
+		party_load_failed = party_absent_failed;
+		return NULL;
+	}
 
-	p = party_pt;
-	memset(p, 0, sizeof(struct party_data));
-
-	sprintf(tmp_sql, "SELECT `party_id`, `name`,`exp`,`item`, `leader_id`, `leader_char` FROM `%s` WHERE `party_id`='%d'",
-		party_db, party_id); // TBR
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
+	r = (struct cread_party*)aCalloc(1, sizeof(struct cread_party));
+	if (party_read_work(csql_main(), CREAD_PARTY, party_id, r))
 		party_load_failed = 1;
-		return NULL;
-	}
+	else
+		party_read_loaded(CREAD_PARTY, party_id, r);
+	aFree(r);
+	return (struct party_data*)idb_get(party_db_, party_id);
+}
 
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (!sql_res) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		party_load_failed = 1;
-		return NULL;
-	}
-	sql_row = mysql_fetch_row(sql_res);
-	if (!sql_row) {
-		mysql_free_result(sql_res);
-		return NULL;
-	}
-	p->party.party_id = party_id;
-	safestrncpy(p->party.name, sql_row[1], NAME_LENGTH);
-	p->party.exp = atoi(sql_row[2])?1:0;
-	p->party.item = atoi(sql_row[3]);
-	leader_id = atoi(sql_row[4]);
-	leader_char = atoi(sql_row[5]);
-	mysql_free_result(sql_res);
+/*==========================================
+ * [cread] A packet for a party that is not in memory waits until the read thread has it (S. 2026-12-27), then runs
+ * as if it came now. The packets of one party keep their order.
+ *------------------------------------------*/
+struct party_packet { int fd; unsigned char p[1]; };
+static struct dbt* party_packets = NULL;	// number -> struct party_packet
+static int party_packet_no = 0;
+static void inter_party_run(int fd, const unsigned char* p);
 
-	// Load members
-	sprintf(tmp_sql,"SELECT `account_id`,`char_id`,`name`,`base_level`,`last_map`,`online`,`class` FROM `%s` WHERE `party_id`='%d'",
-		char_db, party_id); // TBR
-	if (mysql_query(&mysql_handle, tmp_sql)) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		party_load_failed = 1;
-		return NULL;
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res == NULL) { // a party without its members must not be cached
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		party_load_failed = 1;
-		return NULL;
-	}
-	if (sql_res) {
-		int i;
-		for (i = 0; i<MAX_PARTY && (sql_row = mysql_fetch_row(sql_res)); i++) {
-			struct party_member *m = &p->party.member[i];
-			m->account_id = atoi(sql_row[0]);
-			m->char_id = atoi(sql_row[1]);
-			m->leader = (m->account_id == leader_id && m->char_id == leader_char)?1:0;
-			safestrncpy(m->name, sql_row[2], NAME_LENGTH);
-			m->lv = atoi(sql_row[3]);
-			m->map = mapindex_name2id(sql_row[4]);
-			m->online = atoi(sql_row[5])?1:0;
-			m->class_ = atoi(sql_row[6]);
-		}
-		mysql_free_result(sql_res);
-	}
-
-	if (save_log)
-		ShowInfo("Party loaded (%d - %s).\n",party_id, p->party.name);
-	//Add party to memory.
-	p = aCalloc(1, sizeof(struct party_data));
-	memcpy(p, party_pt, sizeof(struct party_data));
-	//init state
-	int_party_calc_state(p);
-	idb_put(party_db_, party_id, p);
+static const void* party_newest(int kind, int party_id)
+{
+	static struct cread_party none;
+	const void* p = idb_get(party_db_, party_id);
+	if (p == NULL && csave_pending_key(CSAVE_KEY_PARTY, party_id))
+		return &none; // broken just now
 	return p;
+}
+
+static void party_packet_run(int no, int party_id, int failed)
+{
+	struct party_packet* w = (struct party_packet*)idb_get(party_packets, no);
+	if (w == NULL)
+		return;
+	party_absent_id = party_id;
+	party_absent_failed = failed;
+	inter_party_run(w->fd, w->p);
+	party_absent_id = 0;
+	idb_remove(party_packets, no); // frees it
+}
+
+static void party_read_reply(int fd, int no, int party_id, int kind, const void* data)
+{	// data is not used: a packet before this one may have broken the party
+	party_packet_run(no, party_id, 0);
+}
+
+static void party_read_failed(int fd, int no, int party_id, int kind, int key)
+{
+	party_packet_run(no, party_id, 1);
+}
+
+static void party_packet_wait(int fd, int party_id, int len)
+{
+	struct party_packet* w = (struct party_packet*)aMalloc(sizeof(struct party_packet) + len);
+	int no = ++party_packet_no;
+	w->fd = fd;
+	memcpy(w->p, RFIFOP(fd,0), len);
+	idb_put(party_packets, no, w);
+	cread_load(CREAD_PARTY, party_id, CREAD_NO_FD, no, party_id);
 }
 
 int inter_party_sql_init(void)
 {
 	//memory alloc
+	struct cread_def d = { "party", sizeof(struct cread_party), 30, party_read_work, party_newest, party_read_reply, party_read_loaded, party_read_failed };
 	party_db_ = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
-	party_pt = (struct party_data*)aCalloc(sizeof(struct party_data), 1);
-	if (!party_pt) {
-		ShowFatalError("inter_party_sql_init: Out of Memory!\n");
-		exit(1);
-	}
+	party_packets = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
+	cread_register(CREAD_PARTY, &d);
 
 	/* Uncomment the following if you want to do a party_db cleanup (remove parties with no members) on startup.[Skotlex]
 	ShowStatus("cleaning party table...\n");
@@ -372,7 +433,7 @@ int inter_party_sql_init(void)
 void inter_party_sql_final(void)
 {
 	party_db_->destroy(party_db_, NULL);
-	aFree(party_pt);
+	party_packets->destroy(party_packets, NULL);
 	return;
 }
 
@@ -607,7 +668,7 @@ int mapif_parse_CreateParty(int fd, char *name, int item, int item2, struct part
 	p->party.party_id=-1;//New party.
 	if (inter_party_tosql(&p->party,PS_CREATE|PS_ADDMEMBER,0)) {
 		//Add party to db
-		int_party_calc_state(p);
+		int_party_calc_state(p, -1);
 		idb_put(party_db_, p->party.party_id, p);
 		mapif_party_created(fd,leader->account_id,leader->char_id,&p->party);
 		mapif_party_info(fd,&p->party);
@@ -651,7 +712,7 @@ int mapif_parse_PartyAddMember(int fd, int party_id, struct party_member *member
 		if (p->party.member[i].online) p->party.count++;
 		p->size++;
 		if (p->size == 3) //Check family state.
-			int_party_calc_state(p);
+			int_party_calc_state(p, -1);
 		else //Check even share range.
 		if (member->lv < p->min_lv || member->lv > p->max_lv || p->family) {
 			if (p->family) p->family = 0; //Family state broken.
@@ -854,23 +915,41 @@ int mapif_parse_PartyLeaderChange(int fd,int party_id,int account_id,int char_id
 // EpPbgf[^inter.cZbg
 // EpPbg`FbNARFIFOSKIPoss
 // EG[0(false)A1(true)
+static void inter_party_run(int fd, const unsigned char* p)
+{
+	switch(RBUFW(p,0)) {
+	case 0x3021: mapif_parse_PartyInfo(fd, RBUFL(p,2)); break;
+	case 0x3022: mapif_parse_PartyAddMember(fd, RBUFL(p,4), (struct party_member*)RBUFP(p,8)); break;
+	case 0x3023: mapif_parse_PartyChangeOption(fd, RBUFL(p,2), RBUFL(p,6), RBUFW(p,10), RBUFW(p,12)); break;
+	case 0x3024: mapif_parse_PartyLeave(fd, RBUFL(p,2), RBUFL(p,6), RBUFL(p,10)); break;
+	case 0x3025: mapif_parse_PartyChangeMap(fd, RBUFL(p,2), RBUFL(p,6), RBUFL(p,10), RBUFW(p,14), RBUFB(p,16), RBUFW(p,17)); break;
+	case 0x3026: mapif_parse_BreakParty(fd, RBUFL(p,2)); break;
+	case 0x3029: mapif_parse_PartyLeaderChange(fd, RBUFL(p,2), RBUFL(p,6), RBUFL(p,10)); break;
+	}
+}
+
 int inter_party_parse_frommap(int fd)
 {
+	int party_id, len;
 	RFIFOHEAD(fd);
 	switch(RFIFOW(fd,0)) {
-	case 0x3020: mapif_parse_CreateParty(fd, (char*)RFIFOP(fd,4), RFIFOB(fd,28), RFIFOB(fd,29), (struct party_member*)RFIFOP(fd,30)); break;
-	case 0x3021: mapif_parse_PartyInfo(fd, RFIFOL(fd,2)); break;
-	case 0x3022: mapif_parse_PartyAddMember(fd, RFIFOL(fd,4), (struct party_member*)RFIFOP(fd,8)); break;
-	case 0x3023: mapif_parse_PartyChangeOption(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOW(fd,10), RFIFOW(fd,12)); break;
-	case 0x3024: mapif_parse_PartyLeave(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10)); break;
-	case 0x3025: mapif_parse_PartyChangeMap(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10), RFIFOW(fd,14), RFIFOB(fd,16), RFIFOW(fd,17)); break;
-	case 0x3026: mapif_parse_BreakParty(fd, RFIFOL(fd,2)); break;
-	case 0x3027: mapif_parse_PartyMessage(fd, RFIFOL(fd,4), RFIFOL(fd,8), (char*)RFIFOP(fd,12), RFIFOW(fd,2)-12); break;
-	case 0x3028: mapif_parse_PartyCheck(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10)); break;
-	case 0x3029: mapif_parse_PartyLeaderChange(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10)); break;
+	case 0x3020: mapif_parse_CreateParty(fd, (char*)RFIFOP(fd,4), RFIFOB(fd,28), RFIFOB(fd,29), (struct party_member*)RFIFOP(fd,30)); return 1;
+	case 0x3027: mapif_parse_PartyMessage(fd, RFIFOL(fd,4), RFIFOL(fd,8), (char*)RFIFOP(fd,12), RFIFOW(fd,2)-12); return 1;
+	case 0x3028: mapif_parse_PartyCheck(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10)); return 1;
+	case 0x3021: party_id = RFIFOL(fd,2); len = 6; break;
+	case 0x3022: party_id = RFIFOL(fd,4); len = 8 + sizeof(struct party_member); break;
+	case 0x3023:
+	case 0x3024:
+	case 0x3029: party_id = RFIFOL(fd,2); len = 14; break;
+	case 0x3025: party_id = RFIFOL(fd,2); len = 19; break;
+	case 0x3026: party_id = RFIFOL(fd,2); len = 6; break;
 	default:
 		return 0;
 	}
+	if (party_id <= 0 || idb_get(party_db_, party_id) != NULL)
+		inter_party_run(fd, RFIFOP(fd,0));
+	else
+		party_packet_wait(fd, party_id, len);
 	return 1;
 }
 
@@ -880,98 +959,4 @@ int inter_party_leave(int party_id,int account_id, int char_id)
 	return mapif_parse_PartyLeave(-1,party_id,account_id, char_id);
 }
 
-int inter_party_CharOnline(int char_id, int party_id) {
-   struct party_data *p;
-   int i;
-   
-	if (party_id == -1) {
-		//Get party_id from the database
-		sprintf (tmp_sql , "SELECT party_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
-		if(mysql_query(&mysql_handle, tmp_sql) ) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			return 0;
-		}
-
-		sql_res = mysql_store_result(&mysql_handle) ;
-		if(sql_res == NULL)
-			return 0; //Eh? No party?
-		
-		sql_row = mysql_fetch_row(sql_res);
-		party_id = sql_row?atoi(sql_row[0]):0;
-		mysql_free_result(sql_res);
-	}
-	if (party_id == 0)
-		return 0; //No party...
-	
-	p = inter_party_fromsql(party_id);
-	if(!p) {
-		ShowError("Character %d's party %d not found!\n", char_id, party_id);
-		return 0;
-	}
-
-	//Set member online
-	for(i=0; i<MAX_PARTY; i++) {
-		if (p->party.member[i].char_id == char_id) {
-			if (!p->party.member[i].online) {
-				p->party.member[i].online = 1;
-				p->party.count++;
-				if (p->party.member[i].lv < p->min_lv ||
-					p->party.member[i].lv > p->max_lv)
-					int_party_check_lv(p);
-			}
-			break;
-		}
-	}
-	return 1;
-}
-
-int inter_party_CharOffline(int char_id, int party_id) {
-	struct party_data *p=NULL;
-	int i;
-
-	if (party_id == -1) {
-		//Get guild_id from the database
-		sprintf (tmp_sql , "SELECT party_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
-		if(mysql_query(&mysql_handle, tmp_sql) ) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			return 0;
-		}
-
-		sql_res = mysql_store_result(&mysql_handle) ;
-		if(sql_res == NULL)
-			return 0; //Eh? No party?
-		
-		sql_row = mysql_fetch_row(sql_res);
-		party_id = sql_row?atoi(sql_row[0]):0;
-		mysql_free_result(sql_res);
-	}
-	if (party_id == 0)
-		return 0; //No party...
-	
-	//Character has a party, set character offline and check if they were the only member online
-	if ((p = inter_party_fromsql(party_id)) == NULL)
-		return 0;
-
-	//Set member offline
-	for(i=0; i< MAX_PARTY; i++) {
-		if(p->party.member[i].char_id == char_id)
-		{
-			if (p->party.member[i].online) { // counted once: a second notice took the count below the members online
-				p->party.member[i].online = 0;
-				p->party.count--;
-			}
-			if(p->party.member[i].lv == p->min_lv ||
-				p->party.member[i].lv == p->max_lv)
-				int_party_check_lv(p);
-			break;
-		}
-	}
-
-	if(!p->party.count)
-		//Parties don't have any data that needs be saved at this point... so just remove it from memory.
-		idb_remove(party_db_, party_id);
-	return 1;
-}
 #endif //TXT_SQL_CONVERT

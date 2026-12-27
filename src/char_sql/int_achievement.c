@@ -1,5 +1,5 @@
 // Achievement storage. Mirrors int_quest.c using uAthena's char_sql raw-mysql
-// API (mysql_handle / tmp_sql / sql_res / sql_row). uAthena SP.
+// API: loads on the read thread, saves on the save lane. uAthena SP.
 
 #include "../common/mmo.h"
 #include "../common/db.h"
@@ -11,161 +11,146 @@
 #include "char.h"
 #include "inter.h"
 #include "int_achievement.h"
+#include "char_snap.h"
 
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
 
-// Load all achievements for a character. Returns the count read, -1 on a DB error.
-int mapif_achievements_fromsql(int char_id, struct achievement log[])
+// What is read, saved and kept until it is in the DB (char_snap.h).
+struct char_achievements { int num; struct achievement a[MAX_ACHIEVEMENT]; };
+
+// Load all achievements for a character (read thread / save lane). Returns the count read, -1 on a DB error.
+static int achievements_fromsql(struct csql* c, int char_id, struct achievement log[])
 {
 	int i = 0;
+	MYSQL_RES* res;
+	MYSQL_ROW row;
 
-	sprintf(tmp_sql, "SELECT `achievement_id`, `count`, `completed`, `rewarded` FROM `achievement` WHERE `char_id`='%d' LIMIT %d", char_id, MAX_ACHIEVEMENT);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
+	sprintf(c->buf, "SELECT `achievement_id`, `count`, `completed`, `rewarded` FROM `achievement` WHERE `char_id`='%d' LIMIT %d", char_id, MAX_ACHIEVEMENT);
+	if( (res = CSQL_SELECT(c)) == NULL )
 		return -1;
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if( sql_res == NULL )
+	while( i < MAX_ACHIEVEMENT && (row = mysql_fetch_row(res)) )
 	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		return -1;
+		memset(&log[i], 0, sizeof(struct achievement));
+		log[i].achievement_id = atoi(row[0]);
+		log[i].count          = atoi(row[1]);
+		log[i].completed      = (unsigned int)strtoul(row[2], NULL, 10);
+		log[i].rewarded       = atoi(row[3]);
+		i++;
 	}
-	if( sql_res )
-	{
-		while( i < MAX_ACHIEVEMENT && (sql_row = mysql_fetch_row(sql_res)) )
-		{
-			memset(&log[i], 0, sizeof(struct achievement));
-			log[i].achievement_id = atoi(sql_row[0]);
-			log[i].count          = atoi(sql_row[1]);
-			log[i].completed      = (unsigned int)strtoul(sql_row[2], NULL, 10);
-			log[i].rewarded       = atoi(sql_row[3]);
-			i++;
-		}
-		mysql_free_result(sql_res);
-	}
+	mysql_free_result(res);
 	return i;
 }
 
-bool mapif_achievement_delete(int char_id, int achievement_id)
+static int achievement_read_work(struct csql* c, int kind, int char_id, void* data)
 {
-	sprintf(tmp_sql, "DELETE FROM `achievement` WHERE `achievement_id`='%d' AND `char_id`='%d'", achievement_id, char_id);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-		return false;
-	}
-	return true;
+	struct char_achievements* r = (struct char_achievements*)data;
+	r->num = achievements_fromsql(c, char_id, r->a);
+	return r->num < 0;
 }
 
-bool mapif_achievement_add(int char_id, struct achievement ad)
+// These three: 0 = ok
+static int achievement_delete(struct csql* c, int char_id, int achievement_id)
 {
-	sprintf(tmp_sql, "INSERT INTO `achievement`(`achievement_id`, `char_id`, `count`, `completed`, `rewarded`) VALUES ('%d', '%d', '%d', '%u', '%d')", ad.achievement_id, char_id, ad.count, ad.completed, ad.rewarded);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-		return false;
-	}
-	return true;
+	sprintf(c->buf, "DELETE FROM `achievement` WHERE `achievement_id`='%d' AND `char_id`='%d'", achievement_id, char_id);
+	return CSQL_QUERY(c);
 }
 
-bool mapif_achievement_update(int char_id, struct achievement ad)
+static int achievement_add(struct csql* c, int char_id, const struct achievement* ad)
 {
-	sprintf(tmp_sql, "UPDATE `achievement` SET `count`='%d', `completed`='%u', `rewarded`='%d' WHERE `achievement_id`='%d' AND `char_id`='%d'", ad.count, ad.completed, ad.rewarded, ad.achievement_id, char_id);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-		return false;
-	}
-	return true;
+	sprintf(c->buf, "INSERT INTO `achievement`(`achievement_id`, `char_id`, `count`, `completed`, `rewarded`) VALUES ('%d', '%d', '%d', '%u', '%d')", ad->achievement_id, char_id, ad->count, ad->completed, ad->rewarded);
+	return CSQL_QUERY(c);
 }
 
-// Save achievements: diff the map's log against the DB (idempotent by char_id+achievement_id).
-int mapif_parse_achievement_save(int fd)
+static int achievement_update(struct csql* c, int char_id, const struct achievement* ad)
 {
-	int i, j, old_n, new_n = (RFIFOW(fd,2)-8)/sizeof(struct achievement);
-	int char_id = RFIFOL(fd,4);
-	struct achievement ad_new[MAX_ACHIEVEMENT], ad_old[MAX_ACHIEVEMENT];
-	bool success = true;
+	sprintf(c->buf, "UPDATE `achievement` SET `count`='%d', `completed`='%u', `rewarded`='%d' WHERE `achievement_id`='%d' AND `char_id`='%d'", ad->count, ad->completed, ad->rewarded, ad->achievement_id, char_id);
+	return CSQL_QUERY(c);
+}
 
-	RFIFOHEAD(fd);
-	memset(ad_new, 0, sizeof(ad_new));
-	memset(ad_old, 0, sizeof(ad_old));
-	new_n = cap_value(new_n, 0, MAX_ACHIEVEMENT);
-	if( new_n )
-		memcpy(&ad_new, RFIFOP(fd,8), new_n*sizeof(struct achievement));
-	old_n = mapif_achievements_fromsql(char_id, ad_old);
+// Save achievements (save lane): diff the map's log against the DB (idempotent by char_id+achievement_id).
+static int achievement_write(struct csql* c, int char_id, const void* data)
+{
+	static const struct char_achievements none; // data NULL: all of them go
+	const struct char_achievements* s = data ? (const struct char_achievements*)data : &none;
+	struct achievement ad_old[MAX_ACHIEVEMENT];
+	int i, j, tx, errors = 0;
+	int old_n = achievements_fromsql(c, char_id, ad_old);
 	if( old_n < 0 )
-	{ // the stored log can't be read: change nothing (diffing against "no entries" would add them all again)
-		success = false;
-		new_n = old_n = 0;
-	}
+		return 1; // the stored log can't be read: change nothing (diffing against "no entries" would add them all again)
 
-	for( i = 0; i < new_n; i++ )
+	tx = csql_tx_begin(c);
+	for( i = 0; i < s->num; i++ )
 	{
-		ARR_FIND( 0, old_n, j, ad_new[i].achievement_id == ad_old[j].achievement_id );
+		const struct achievement* ad = &s->a[i];
+		ARR_FIND( 0, old_n, j, ad->achievement_id == ad_old[j].achievement_id );
 		if( j < old_n ) // update existing
 		{
-			if( ad_new[i].count != ad_old[j].count || ad_new[i].completed != ad_old[j].completed || ad_new[i].rewarded != ad_old[j].rewarded )
-				success &= mapif_achievement_update(char_id, ad_new[i]);
+			if( ad->count != ad_old[j].count || ad->completed != ad_old[j].completed || ad->rewarded != ad_old[j].rewarded )
+				errors += achievement_update(c, char_id, ad);
 
 			if( j < (--old_n) ) // drop matched row from ad_old
-			{
 				memmove(&ad_old[j], &ad_old[j+1], sizeof(struct achievement)*(old_n-j));
-				memset(&ad_old[old_n], 0, sizeof(struct achievement));
-			}
 		}
 		else // add new
-			success &= mapif_achievement_add(char_id, ad_new[i]);
+			errors += achievement_add(c, char_id, ad);
 	}
 
 	for( i = 0; i < old_n; i++ ) // rows still in ad_old were removed on the map -> delete
-		success &= mapif_achievement_delete(char_id, ad_old[i].achievement_id);
+		errors += achievement_delete(c, char_id, ad_old[i].achievement_id);
 
+	return !csql_tx_end(c, tx, errors == 0);
+}
+
+static int mapif_parse_achievement_save(int fd)
+{
+	int char_id = RFIFOL(fd,4), n = (RFIFOW(fd,2)-8)/sizeof(struct achievement);
+	struct char_achievements* s = (struct char_achievements*)aCalloc(1, sizeof(struct char_achievements));
+
+	s->num = cap_value(n, 0, MAX_ACHIEVEMENT);
+	if( s->num )
+		memcpy(s->a, RFIFOP(fd,8), s->num*sizeof(struct achievement));
+	csnap_save(CREAD_ACHIEVEMENT, char_id, 0, char_id, s);
+	aFree(s);
+
+	// saved as far as the map-server goes: it is kept here until it is in the DB
 	WFIFOHEAD(fd,7);
 	WFIFOW(fd,0) = 0x3863;
 	WFIFOL(fd,2) = char_id;
-	WFIFOB(fd,6) = success ? 1 : 0;
+	WFIFOB(fd,6) = 1;
 	WFIFOSET(fd,7);
 
 	return 0;
 }
 
 // Send the achievement log to the map server.
-int mapif_parse_achievement_load(int fd)
+// (a DB error: no reply - an empty log would be completed (rewards paid) and saved over the stored one)
+static void achievement_read_reply(int fd, int char_id, int b, int kind, const void* data)
 {
-	int char_id = RFIFOL(fd,2);
-	struct achievement tmp_log[MAX_ACHIEVEMENT];
-	int n;
+	const struct char_achievements* r = (const struct char_achievements*)data;
 
-	RFIFOHEAD(fd);
-	memset(tmp_log, 0, sizeof(tmp_log));
-	n = mapif_achievements_fromsql(char_id, tmp_log);
-	if( n < 0 )
-		return 0; // DB error: no reply - an empty log would be completed (rewards paid) and saved over the stored one
-
-	WFIFOHEAD(fd, n*sizeof(struct achievement)+8);
+	WFIFOHEAD(fd, r->num*sizeof(struct achievement)+8);
 	WFIFOW(fd,0) = 0x3862;
-	WFIFOW(fd,2) = n*sizeof(struct achievement)+8;
+	WFIFOW(fd,2) = r->num*sizeof(struct achievement)+8;
 	WFIFOL(fd,4) = char_id;
-	if( n )
-		memcpy(WFIFOP(fd,8), tmp_log, n*sizeof(struct achievement));
-	WFIFOSET(fd, n*sizeof(struct achievement)+8);
+	if( r->num )
+		memcpy(WFIFOP(fd,8), r->a, r->num*sizeof(struct achievement));
+	WFIFOSET(fd, r->num*sizeof(struct achievement)+8);
+}
 
-	return 0;
+void inter_achievement_sql_init(void)
+{
+	struct csnap_def s = { CSAVE_KEY_ACHIEVEMENT, sizeof(struct char_achievements), 1, achievement_write };
+	struct cread_def r = { "achievements", 0, 30, achievement_read_work, NULL, achievement_read_reply, NULL, NULL };
+	csnap_register(CREAD_ACHIEVEMENT, &s, &r);
 }
 
 int inter_achievement_parse_frommap(int fd)
 {
 	switch(RFIFOW(fd,0))
 	{
-		case 0x3062: mapif_parse_achievement_load(fd); break;
+		case 0x3062: cread_load(CREAD_ACHIEVEMENT, RFIFOL(fd,2), fd, RFIFOL(fd,2), 0); break;
 		case 0x3063: mapif_parse_achievement_save(fd); break;
 		default:
 			return 0;

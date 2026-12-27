@@ -57,6 +57,20 @@ int csql_query(struct csql* c, const char* file, int line)
 	return csql_query_str(c, c->buf, file, line);
 }
 
+MYSQL_RES* csql_select(struct csql* c, const char* file, int line)
+{
+	MYSQL_RES* res;
+	if (csql_query(c, file, line))
+		return NULL;
+	if ((res = mysql_store_result(c->h)) == NULL) {
+		if (!c->capture)
+			ShowSQL("DB error - %s\n", mysql_error(c->h));
+		else if (c->err[0] == '\0')
+			snprintf(c->err, sizeof(c->err), "%s (at %s:%d - %.300s)", mysql_error(c->h), file, line, c->buf);
+	}
+	return res;
+}
+
 // The transaction is tied to the connection it began on (thread id): a connection re-opened in between (the
 // game connection reconnects by itself) continues in autocommit mode, a partial save, so it counts as failed.
 int csql_tx_begin(struct csql* c)

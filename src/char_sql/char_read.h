@@ -3,8 +3,9 @@
 
 // [cread] Character-server reads off the main loop (S. 2026-12-27).
 //
-// What a map-server asks for (variables 0x3005, storage 0x3010, guild storage 0x3018, guild 0x3031) used to be read from the DB on the game
-// thread: while the DB hung, the whole char-server waited. Now one worker thread with its own DB connection reads;
+// What a map-server asks for (variables 0x3005, storage 0x3010, guild storage 0x3018, guild 0x3031, party 0x302x, quests 0x3060,
+// achievements 0x3062, mercenary 0x3071, pet 0x3081, homunculus 0x3091, status changes 0x2afc) and the character list of a login
+// used to be read from the DB on the game thread: while the DB hung, the whole char-server waited. Now one worker thread with its own DB connection reads;
 // the game thread goes on and answers when the result is there.
 //
 // The worker ONLY reads, into the buffer of its job. Everything else is the game thread's: which jobs there are, who
@@ -28,7 +29,8 @@
 
 #include "char_save.h" // struct csql
 
-enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_GUILD, CREAD_LAST = CREAD_GUILD };
+enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_GUILD, CREAD_QUEST, CREAD_ACHIEVEMENT,
+	CREAD_PET, CREAD_HOMUN, CREAD_MERCENARY, CREAD_SCDATA, CREAD_PARTY, CREAD_CHARLIST, CREAD_LAST = CREAD_CHARLIST };
 
 // WORKER thread: read the key's data into data (zeroed), through c only. 0 = ok.
 typedef int (*cread_work_fn)(struct csql* c, int kind, int key, void* data);
@@ -61,6 +63,8 @@ void cread_final(void);	// before what the newest functions use goes away
 #define CREAD_NO_FD (-1)	// the request of the char-server itself: it has no connection that can go away
 // 1 = answered or will be, 0 = no read thread: the caller reads and answers itself.
 int cread_request(int kind, int key, int fd, int a, int b);
+// The same, and without the thread it reads and answers right here.
+void cread_load(int kind, int key, int fd, int a, int b);
 void cread_touch(int kind, int key);
 void cread_touch_all(void);
 // The map-server connection fd is gone: its questions are dropped (the next connection may get the same fd).

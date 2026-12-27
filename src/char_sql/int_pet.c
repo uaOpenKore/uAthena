@@ -11,7 +11,7 @@
 #include "../common/strlib.h"
 #include "../common/showmsg.h"
 #include "inter.h"
-#include "char_save.h"	// [csave]
+#include "char_snap.h"	// [cread] [csnap]
 
 struct s_pet *pet_pt;
 
@@ -66,78 +66,46 @@ int inter_pet_tosql(int pet_id, struct s_pet *p) {
 	return 1;
 }
 #ifndef TXT_SQL_CONVERT
-int inter_pet_fromsql(int pet_id, struct s_pet *p){
-
-#ifdef NOISY
-	ShowInfo("Loading pet (%d)...\n",pet_id);
-#endif
-	memset(p, 0, sizeof(struct s_pet));
+// [cread] read thread. No such pet: it stays zeroed.
+static int pet_read_work(struct csql* c, int kind, int pet_id, void* data)
+{
+	struct s_pet* p = (struct s_pet*)data;
+	MYSQL_RES* res;
+	MYSQL_ROW row;
 
 	//`pet` (`pet_id`, `class`,`name`,`account_id`,`char_id`,`level`,`egg_id`,`equip`,`intimate`,`hungry`,`rename_flag`,`incuvate`)
-
-	sprintf(tmp_sql,"SELECT `pet_id`, `class`,`name`,`account_id`,`char_id`,`level`,`egg_id`,`equip`,`intimate`,`hungry`,`rename_flag`,`incuvate` FROM `%s` WHERE `pet_id`='%d'",pet_db, pet_id);
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		return -1;
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		return -1;
-	}
-	if (mysql_num_rows(sql_res)>0) {
-		sql_row = mysql_fetch_row(sql_res);
-
+	sprintf(c->buf,"SELECT `pet_id`, `class`,`name`,`account_id`,`char_id`,`level`,`egg_id`,`equip`,`intimate`,`hungry`,`rename_flag`,`incuvate` FROM `%s` WHERE `pet_id`='%d'",pet_db, pet_id);
+	if ((res = CSQL_SELECT(c)) == NULL)
+		return 1;
+	if ((row = mysql_fetch_row(res)) != NULL) {
 		p->pet_id = pet_id;
-		p->class_ = atoi(sql_row[1]);
-		safestrncpy(p->name, sql_row[2], NAME_LENGTH);
-		p->account_id = atoi(sql_row[3]);
-		p->char_id = atoi(sql_row[4]);
-		p->level = atoi(sql_row[5]);
-		p->egg_id = atoi(sql_row[6]);
-		p->equip = atoi(sql_row[7]);
-		p->intimate = atoi(sql_row[8]);
-		p->hungry = atoi(sql_row[9]);
-		p->rename_flag = atoi(sql_row[10]);
-		p->incuvate = atoi(sql_row[11]);
+		p->class_ = atoi(row[1]);
+		safestrncpy(p->name, row[2], NAME_LENGTH);
+		p->account_id = atoi(row[3]);
+		p->char_id = atoi(row[4]);
+		p->level = atoi(row[5]);
+		p->egg_id = atoi(row[6]);
+		p->equip = atoi(row[7]);
+		p->intimate = atoi(row[8]);
+		p->hungry = atoi(row[9]);
+		p->rename_flag = atoi(row[10]);
+		p->incuvate = atoi(row[11]);
 	}
-	if(p->hungry < 0)
-		p->hungry = 0;
-	else if(p->hungry > 100)
-		p->hungry = 100;
-	if(p->intimate < 0)
-		p->intimate = 0;
-	else if(p->intimate > 1000)
-		p->intimate = 1000;
-
-	mysql_free_result(sql_res);
-
-	if (save_log)
-		ShowInfo("Pet loaded (%d - %s).\n", pet_id, p->name);
-	return p->pet_id ? 1 : 0;
+	mysql_free_result(res);
+	return 0;
 }
+static void pet_register(void);
 //----------------------------------------------
 
 int inter_pet_sql_init(void){
 	//memory alloc
 	pet_pt = (struct s_pet*)aCalloc(sizeof(struct s_pet), 1);
+	pet_register();
 	return 0;
 }
 void inter_pet_sql_final(void){
 	if (pet_pt) aFree(pet_pt);
 	return;
-}
-//----------------------------------
-int inter_pet_delete(int pet_id){
-	ShowInfo("delete pet request: %d...\n",pet_id);
-
-	sprintf(tmp_sql,"DELETE FROM `%s` WHERE `pet_id`='%d'",pet_db, pet_id);
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	return 0;
 }
 //------------------------------------------------------
 int mapif_pet_created(int fd, int account_id, struct s_pet *p)
@@ -239,55 +207,50 @@ int mapif_create_pet(int fd, int account_id, int char_id, short pet_class, short
 	return 0;
 }
 
-int mapif_load_pet(int fd, int account_id, int char_id, int pet_id){
-	memset(pet_pt, 0, sizeof(struct s_pet));
-	csave_wait_key(CSAVE_KEY_PET, pet_id); // [csave] its queued save first
-
-	// A DB error is answered with nothing: "not your pet" would make the map-server drop the character's pet.
-	if (inter_pet_fromsql(pet_id, pet_pt) < 0)
-		return 0;
-
-	if(pet_pt!=NULL) {
-		if(pet_pt->incuvate == 1) {
-			pet_pt->account_id = pet_pt->char_id = 0;
-			mapif_pet_info(fd, account_id, pet_pt);
-		}
-		else if(account_id == pet_pt->account_id && char_id == pet_pt->char_id)
-			mapif_pet_info(fd, account_id, pet_pt);
-		else
-			mapif_pet_noinfo(fd, account_id);
+// [cread] Asked by the character (account_id, char_id): its own pet, or the egg of any.
+// A DB error is answered with nothing: "not your pet" would make the map-server drop the character's pet.
+static void pet_read_reply(int fd, int account_id, int char_id, int kind, const void* data)
+{
+	memcpy(pet_pt, data, sizeof(struct s_pet));
+	pet_pt->hungry = cap_value(pet_pt->hungry, 0, 100);
+	pet_pt->intimate = cap_value(pet_pt->intimate, 0, 1000);
+	if (save_log)
+		ShowInfo("Pet loaded (%d - %s).\n", pet_pt->pet_id, pet_pt->name);
+	if (pet_pt->pet_id == 0)
+		mapif_pet_noinfo(fd, account_id);
+	else if (pet_pt->incuvate == 1) {
+		pet_pt->account_id = pet_pt->char_id = 0;
+		mapif_pet_info(fd, account_id, pet_pt);
 	}
+	else if (account_id == pet_pt->account_id && char_id == pet_pt->char_id)
+		mapif_pet_info(fd, account_id, pet_pt);
 	else
 		mapif_pet_noinfo(fd, account_id);
-
-	return 0;
 }
 
-// [csave] A pet save (an UPDATE of its row) on the save lane; a load / delete of the pet waits for it.
-struct csave_pet { struct csave_job job; struct s_pet p; };
-
-static int csave_pet_work(struct csql* c, struct csave_job* job)
+// [csnap] A pet save (an UPDATE of its row) or its deletion (data NULL) on the save lane.
+static int pet_write(struct csql* c, int pet_id, const void* data)
 {
-	struct csave_pet* j = (struct csave_pet*)job;
-	struct s_pet* p = &j->p;
+	const struct s_pet* p = (const struct s_pet*)data;
 	char t_name[NAME_LENGTH*2];
 	char name[NAME_LENGTH];
+	if (p == NULL) {
+		sprintf(c->buf, "DELETE FROM `%s` WHERE `pet_id`='%d'", pet_db, pet_id);
+		return CSQL_QUERY(c);
+	}
 	safestrncpy(name, p->name, NAME_LENGTH); // a renamed pet's name can fill all 24 bytes without a NUL
 	jstrescapecpy(t_name, name);
 	sprintf(c->buf, "UPDATE `%s` SET `class`='%d',`name`='%s',`account_id`='%d',`char_id`='%d',`level`='%d',`egg_id`='%d',`equip`='%d',`intimate`='%d',`hungry`='%d',`rename_flag`='%d',`incuvate`='%d' WHERE `pet_id`='%d'",
 		pet_db, p->class_, t_name, p->account_id, p->char_id, p->level, p->egg_id,
-		p->equip, p->intimate, p->hungry, p->rename_flag, p->incuvate, p->pet_id);
+		p->equip, p->intimate, p->hungry, p->rename_flag, p->incuvate, pet_id);
 	return CSQL_QUERY(c);
 }
 
-static void csave_pet_done(struct csave_job* job, int latest)
+static void pet_register(void)
 {
-	struct csave_pet* j = (struct csave_pet*)job;
-	if (!job->ok)
-		ShowError("inter_pet: saving pet %d - %s failed: %s\n", j->p.pet_id, j->p.name, job->err);
-	else if (save_log)
-		ShowInfo("Pet saved %d - %s.\n", j->p.pet_id, j->p.name);
-	aFree(j);
+	struct csnap_def s = { CSAVE_KEY_PET, sizeof(struct s_pet), 0, pet_write };
+	struct cread_def r = { "pet", 0, 30, pet_read_work, NULL, pet_read_reply, NULL, NULL };
+	csnap_register(CREAD_PET, &s, &r);
 }
 
 int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
@@ -308,15 +271,10 @@ int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
 			data->intimate = 0;
 		else if(data->intimate > 1000)
 			data->intimate = 1000;
-		if (data->pet_id > 0) { // [csave] an existing pet: on the save lane
-			struct csave_pet* j = (struct csave_pet*)aCalloc(1, sizeof(struct csave_pet));
-			memcpy(&j->p, data, sizeof(struct s_pet));
-			j->job.account_id = account_id;
-			j->job.key_kind = CSAVE_KEY_PET;
-			j->job.key = data->pet_id;
-			j->job.work = csave_pet_work;
-			j->job.done = csave_pet_done;
-			csave_submit(&j->job);
+		if (data->pet_id > 0) { // an existing pet: on the save lane
+			csnap_save(CREAD_PET, data->pet_id, account_id, 0, data);
+			if (save_log)
+				ShowInfo("Pet saved %d - %s.\n", data->pet_id, data->name);
 		} else
 			inter_pet_tosql(data->pet_id,data);
 		mapif_save_pet_ack(fd, account_id, 0);
@@ -326,8 +284,9 @@ int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
 }
 
 int mapif_delete_pet(int fd, int pet_id){
-	csave_wait_key(CSAVE_KEY_PET, pet_id); // [csave] its queued save first
-	mapif_delete_pet_ack(fd, inter_pet_delete(pet_id));
+	ShowInfo("delete pet request: %d...\n",pet_id);
+	csnap_save(CREAD_PET, pet_id, 0, 0, NULL); // after its queued save
+	mapif_delete_pet_ack(fd, 0);
 
 	return 0;
 }
@@ -336,12 +295,6 @@ int mapif_parse_CreatePet(int fd){
 	RFIFOHEAD(fd);
 	mapif_create_pet(fd, RFIFOL(fd, 2), RFIFOL(fd, 6), RFIFOW(fd, 10), RFIFOW(fd, 12), RFIFOW(fd, 14), RFIFOW(fd, 16), RFIFOW(fd, 18),
 		RFIFOW(fd, 20), RFIFOB(fd, 22), RFIFOB(fd, 23), (char*)RFIFOP(fd, 24));
-	return 0;
-}
-
-int mapif_parse_LoadPet(int fd){
-	RFIFOHEAD(fd);
-	mapif_load_pet(fd, RFIFOL(fd, 2), RFIFOL(fd, 6), RFIFOL(fd, 10));
 	return 0;
 }
 
@@ -361,7 +314,7 @@ int inter_pet_parse_frommap(int fd){
 	RFIFOHEAD(fd);
 	switch(RFIFOW(fd, 0)){
 	case 0x3080: mapif_parse_CreatePet(fd); break;
-	case 0x3081: mapif_parse_LoadPet(fd); break;
+	case 0x3081: cread_load(CREAD_PET, RFIFOL(fd,10), fd, RFIFOL(fd,2), RFIFOL(fd,6)); break;
 	case 0x3082: mapif_parse_SavePet(fd); break;
 	case 0x3083: mapif_parse_DeletePet(fd); break;
 	default:

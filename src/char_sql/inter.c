@@ -658,6 +658,8 @@ int inter_init_sql(const char *file)
 	inter_pet_sql_init();
 	inter_homunculus_sql_init(); // albator
 	inter_mercenary_sql_init();	// [Backport] hired mercenary soldier
+	inter_quest_sql_init();
+	inter_achievement_sql_init();
 	inter_accreg_sql_init();
 
 	sql_ping_init();

@@ -78,11 +78,11 @@ static void cread_free(struct cread_job* j)
 
 static void cread_answer(struct cread_job* j, const void* data)
 {
-	int i;
-	for (i = 0; i < j->w_num; i++)
+	int i, n = j->w_num;
+	j->w_num = 0; // first: a reply may save the key (the status changes are cleared), which comes here again
+	for (i = 0; i < n; i++)
 		if ((j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
 			kinds[j->kind].d.reply(j->w[i].fd, j->w[i].a, j->w[i].b, j->kind, data);
-	j->w_num = 0;
 }
 
 static int cread_retry_timer(int tid, t_tick tick, intptr_t id, intptr_t data);
@@ -209,6 +209,27 @@ int cread_request(int kind, int key, int fd, int a, int b)
 	j->w[j->w_num].b = b;
 	j->w_num++;
 	return 1;
+}
+
+void cread_load(int kind, int key, int fd, int a, int b)
+{
+	struct cread_def* d = &kinds[kind].d;
+	const void* newest;
+	void* data;
+	if (cread_request(kind, key, fd, a, b))
+		return;
+	if ((newest = d->newest(kind, key)) != NULL) {
+		d->reply(fd, a, b, kind, newest);
+		return;
+	}
+	data = aCalloc(1, d->size);
+	if (d->work(csql_main(), kind, key, data) == 0) {
+		if (d->loaded)
+			d->loaded(kind, key, data);
+		d->reply(fd, a, b, kind, data);
+	} else if (d->failed)
+		d->failed(fd, a, b, kind, key);
+	aFree(data);
 }
 
 static void cread_touch_job(struct cread_job* j)
@@ -343,7 +364,7 @@ void cread_init(const char* ip, const char* user, const char* pw, const char* db
 	add_timer_interval(gettick() + CREAD_METRIC_MS, cread_metric_timer, 0, 0, CREAD_METRIC_MS);
 	if (socket_watch_fd(acl_wake_fd(lane), cread_lane_wake) != 0)
 		add_timer_interval(gettick() + 20, cread_poll_timer, 0, 0, 20);
-	ShowStatus("char_read: the variables and storages are read on their own DB connection.\n");
+	ShowStatus("char_read: what the map-servers and the logins ask for is read on its own DB connection.\n");
 }
 
 static int cread_final_sub(DBKey key, void* data, va_list ap)

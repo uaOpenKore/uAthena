@@ -7,6 +7,7 @@
 /*questlog system*/
 struct quest;
 
+void inter_quest_sql_init(void);
 int inter_quest_parse_frommap(int fd);
 
 #endif
