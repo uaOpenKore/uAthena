@@ -395,8 +395,12 @@ int inter_accreg_sql_init(void)
 	accreg_pending_db[1] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
 	accreg_queued_db[0] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
 	accreg_queued_db[1] = db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
-	cread_register(CREAD_CHARREG, "character variables", sizeof(struct accreg), accreg_read_work, accreg_newest, accreg_read_reply);
-	cread_register(CREAD_ACCREG, "account variables", sizeof(struct accreg), accreg_read_work, accreg_newest, accreg_read_reply);
+	{
+		struct cread_def d = { "character variables", sizeof(struct accreg), 30, accreg_read_work, accreg_newest, accreg_read_reply, NULL, NULL };
+		cread_register(CREAD_CHARREG, &d);
+		d.name = "account variables";
+		cread_register(CREAD_ACCREG, &d);
+	}
 	add_timer_func_list(accreg_pending_timer, "accreg_pending_timer");
 	add_timer_interval(gettick() + 10*1000, accreg_pending_timer, 0, 0, 10*1000);
 	return 0;

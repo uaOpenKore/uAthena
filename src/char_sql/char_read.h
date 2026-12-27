@@ -3,7 +3,7 @@
 
 // [cread] Character-server reads off the main loop (S. 2026-12-27).
 //
-// What a map-server asks for (the character / account variables, 0x3005) used to be read from the DB on the game
+// What a map-server asks for (variables 0x3005, storage 0x3010, guild storage 0x3018) used to be read from the DB on the game
 // thread: while the DB hung, the whole char-server waited. Now one worker thread with its own DB connection reads;
 // the game thread goes on and answers when the result is there.
 //
@@ -28,7 +28,7 @@
 
 #include "char_save.h" // struct csql
 
-enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_LAST = CREAD_ACCREG };
+enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_LAST = CREAD_GSTORAGE };
 
 // WORKER thread: read the key's data into data (zeroed), through c only. 0 = ok.
 typedef int (*cread_work_fn)(struct csql* c, int kind, int key, void* data);
@@ -36,10 +36,25 @@ typedef int (*cread_work_fn)(struct csql* c, int kind, int key, void* data);
 typedef const void* (*cread_newest_fn)(int kind, int key);
 // Game thread: answer the map-server connection fd; a and b are what it asked with.
 typedef void (*cread_reply_fn)(int fd, int a, int b, int kind, const void* data);
+// Game thread, optional: the data has been read and is about to be the answer (it may be corrected here).
+typedef void (*cread_loaded_fn)(int kind, int key, void* data);
+// Game thread, optional: the reads were given up, this one gets no data.
+typedef void (*cread_failed_fn)(int fd, int a, int b, int kind, int key);
+
+struct cread_def {
+	const char* name;
+	size_t size;	// of the data
+	int tries;	// a read that fails is repeated once a second, this often in all
+	cread_work_fn work;
+	cread_newest_fn newest;
+	cread_reply_fn reply;
+	cread_loaded_fn loaded;
+	cread_failed_fn failed;
+};
 
 extern int char_read_thread;	// char_athena.conf
 
-void cread_register(int kind, const char* name, size_t size, cread_work_fn work, cread_newest_fn newest, cread_reply_fn reply);
+void cread_register(int kind, const struct cread_def* def);
 void cread_init(const char* ip, const char* user, const char* pw, const char* db, int port, const char* codepage);
 void cread_final(void);	// before what the newest functions use goes away
 

@@ -1024,6 +1024,13 @@ int intif_parse_Registers(int fd)
 }
 
 // qf[^M
+// A storage the char-server sends may come late (a slow DB): it opens only if the player could open it now.
+// Not npc_id: the Kafra's dialog may still be open.
+static int intif_storage_too_late(struct map_session_data *sd)
+{
+	return sd->state.trading || sd->trade_partner || sd->vender_id || sd->buyer_id || sd->state.storage_flag;
+}
+
 int intif_parse_LoadStorage(int fd)
 {
 	struct storage *stor;
@@ -1051,6 +1058,8 @@ int intif_parse_LoadStorage(int fd)
 			ShowWarning("intif_parse_LoadStorage: received storage for an already modified non-saved storage! (User %d:%d)\n", sd->status.account_id, sd->status.char_id);
 		return 1;
 	}
+	if (intif_storage_too_late(sd))
+		return 1;
 	if (RFIFOW(fd,2)-8 != sizeof(struct storage)) {
 		if (battle_config.error_log)
 			ShowError("intif_parse_LoadStorage: data size error %d %zu\n", RFIFOW(fd,2)-8, sizeof(struct storage));
@@ -1107,6 +1116,10 @@ int intif_parse_LoadGuildStorage(int fd)
 	if (gstor->dirty) { // Already have storage, and it has been modified and not saved yet! Exploit! [Skotlex]
 		if (battle_config.error_log)
 			ShowWarning("intif_parse_LoadGuildStorage: received storage for an already modified non-saved storage! (User %d:%d)\n", sd->status.account_id, sd->status.char_id);
+		return 1;
+	}
+	if (sd->state.finalsave || sd->status.guild_id != guild_id || intif_storage_too_late(sd)) {
+		intif_guild_storage_unlock(guild_id); // leaving, no longer in that guild, or busy: nobody has it open here
 		return 1;
 	}
 	if( RFIFOW(fd,2)-12 != sizeof(struct guild_storage) ){

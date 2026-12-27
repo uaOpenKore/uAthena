@@ -24,6 +24,7 @@
 #include "inter.h"
 #include "itemdb.h"
 #include "int_storage.h"
+#include "char_read.h"
 #include "char_webstorage.h"
 
 #include <stdio.h>
@@ -344,6 +345,10 @@ static int ws_run(struct ws_req* r)
 		ShowError("[WEBSTORAGE] req=%d: not committed, nothing was moved; tried again later.\n", r->id);
 		return 0;
 	}
+	if (touch_stor)
+		cread_touch(CREAD_STORAGE, r->account_id); // [cread] a read on its way is from before this
+	if (touch_guild)
+		cread_touch(CREAD_GSTORAGE, guild);
 	return 1;
 busy:
 	if (r->age >= ws_wait)

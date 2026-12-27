@@ -56,11 +56,13 @@ async_db.o: ../common/async_db.c ../common/async_db.h ../common/showmsg.h $(wild
 char.o: char.c char.h char_async_load.h char_read.h char_save.h ../common/strlib.h itemdb.h ../common/showmsg.h
 char_async_load.o: char_async_load.c char_async_load.h ../common/showmsg.h
 char_save.o: char_save.c char_save.h char_async_load.h inter.h ../common/showmsg.h
+char_webstorage.o: char_webstorage.c char_webstorage.h char_read.h char_save.h char.h itemdb.h ../common/mmo.h
+char_rental.o: char_rental.c char_rental.h char_read.h char_save.h char.h ../common/mmo.h
 char_read.o: char_read.c char_read.h char_save.h char_async_load.h ../common/showmsg.h
 inter.o: inter.c inter.h char_read.h char_save.h char_async_load.h int_party.h int_guild.h int_storage.h int_pet.h int_homun.h ../common/mmo.h char.h ../common/socket.h ../common/showmsg.h
 int_party.o: int_party.c int_party.h inter.h ../common/mmo.h char.h ../common/socket.h ../common/timer.h ../common/db.h ../common/showmsg.h
 int_guild.o: int_guild.c int_guild.h inter.h ../common/mmo.h char.h ../common/socket.h ../common/db.h ../common/showmsg.h
-int_storage.o: int_storage.c int_storage.h char.h itemdb.h ../common/showmsg.h
+int_storage.o: int_storage.c int_storage.h char.h itemdb.h ../common/showmsg.h char_read.h char_save.h
 int_pet.o: int_pet.c int_pet.h inter.h char.h ../common/mmo.h ../common/socket.h ../common/db.h ../common/showmsg.h
 int_homun.o: int_homun.c int_homun.h inter.h char.h ../common/mmo.h ../common/socket.h ../common/db.h ../common/showmsg.h
 int_quest.o: int_quest.c int_quest.h inter.h char.h ../common/mmo.h ../common/socket.h ../common/db.h ../common/showmsg.h

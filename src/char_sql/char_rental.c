@@ -13,6 +13,7 @@
 #include "../common/strlib.h"
 #include "../common/sqlarchive.h"
 #include "char.h"
+#include "char_read.h"
 #include "char_rental.h"
 
 #include <stdio.h>
@@ -165,6 +166,7 @@ static void rm_orphans(void)
 		if (!sqlarc_query(&mysql_handle, q) || mysql_affected_rows(&mysql_handle) != 1) { sqlarc_query(&mysql_handle, "ROLLBACK"); continue; }
 		if (!sqlarc_query(&mysql_handle, "COMMIT"))
 			return;
+		cread_touch(CREAD_STORAGE, accs[i]); // [cread]
 		ShowInfo("[RENTAL] listing %d: its owner is gone, the item went to the Kafra storage of account %d.\n", ids[i], accs[i]);
 	}
 }
