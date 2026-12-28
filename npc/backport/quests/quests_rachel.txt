@@ -7505,7 +7505,7 @@ OnTouch:
 	
 }
 
-que_san04,119,115,0	script	imir1#rachel	-1,2,2,{
+ra_san04,119,115,0	script	imir1#rachel	-1,2,2,{
 OnTouch:
 	if (ra_tem_q == 21) {
 		mes "^3355FFThis large area looks";
@@ -7522,7 +7522,7 @@ OnTouch:
 	end;
 }
 
-que_san04,119,133,0	script	imir2#rachel	-1,20,5,{
+ra_san04,119,133,0	script	imir2#rachel	-1,20,5,{
 OnTouch:
 	if (ra_tem_q == 21) {
 		mes "^3355FFThere's something here";
@@ -7533,7 +7533,7 @@ OnTouch:
 	end;
 }
 
-que_san04,119,203,0	script	imir3#rachel	-1,7,7,{
+ra_san04,119,203,0	script	imir3#rachel	-1,7,7,{
 	OnTouch:
 		if (ra_tem_q == 21) {
 			mes "^3355FFNo wonder this object";
@@ -7603,7 +7603,7 @@ que_san04,119,203,0	script	imir3#rachel	-1,7,7,{
 		end;
 }
 
-que_san04,122,200,4	script	High Priestess Niren#r2	915,{
+ra_san04,122,200,4	script	High Priestess Niren#r2	915,{
 	end;
 
 OnInit:
