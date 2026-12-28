@@ -316,6 +316,8 @@ typedef struct AtCommandInfo {
 } AtCommandInfo;
 
 AtCommandType is_atcommand(const int fd, struct map_session_data* sd, const char* message);
+/// [multicore] The command runs in the next general pause.
+void command_pause(struct map_session_data* sd, int (*proc)(const int fd, struct map_session_data* sd, const char* command, const char* message), const char* command, const char* params);
 AtCommandType is_atcommand_sub(const int fd, struct map_session_data* sd, const char* str, int gmlvl);
 AtCommandType atcommand(struct map_session_data *sd, const int level, const char* message, AtCommandInfo* info);
 int get_atcommand_level(const AtCommandType type);

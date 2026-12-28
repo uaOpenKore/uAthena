@@ -121,6 +121,8 @@ int get_charcommand_level(const CharCommandType type)
 	return 100; // 100: command can not be used
 }
 
+static bool charcommand_typed; // [multicore] see command_typed in atcommand.c
+
 CharCommandType
 is_charcommand_sub(const int fd, struct map_session_data* sd, const char* str, int gmlvl) {
 	CharCommandInfo info;
@@ -155,7 +157,10 @@ is_charcommand_sub(const int fd, struct map_session_data* sd, const char* str, i
 		if (type == CharCommand_Unknown || info.proc == NULL) {
 			snprintf(output, sizeof(output),msg_txt(153), command); // %s is Unknown Command.
 			clif_displaymessage(fd, output);
+		} else if (charcommand_typed && !world_all_mine()) {
+			command_pause(sd, info.proc, command, p); // [multicore] all of them are about somebody else
 		} else {
+			charcommand_typed = false;
 			if (info.proc(fd, sd, command, p) != 0) {
 				// Command can not be executed
 				snprintf(output, sizeof(output), msg_txt(154), command); // %s failed.
@@ -177,6 +182,7 @@ CharCommandType
 is_charcommand(const int fd, struct map_session_data* sd, const char* message) {
 	const char* str = message;
 	int s_flag = 0;
+	CharCommandType type;
 
 	nullpo_retr(CharCommand_None, sd);
 
@@ -199,7 +205,10 @@ is_charcommand(const int fd, struct map_session_data* sd, const char* message) {
 	if(str[0] == '|' && strlen(str) >= 4 && str[3] == charcommand_symbol)
 		str += 3; // skip 10/11-langtype's codepage indicator, if detected
 
-	return is_charcommand_sub(fd,sd,str,pc_isGM(sd));
+	charcommand_typed = true;
+	type = is_charcommand_sub(fd,sd,str,pc_isGM(sd));
+	charcommand_typed = false;
+	return type;
 }
 
 /*==========================================

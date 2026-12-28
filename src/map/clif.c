@@ -9868,6 +9868,48 @@ void clif_parse_Restart(int fd, struct map_session_data *sd)
 	}
 }
 
+// [multicore] A whisper is a message to the map of the receiver, the answer is one back to the sender's.
+struct wis_answer { int result; char name[NAME_LENGTH]; char away[256]; };
+
+static void wis_answered(struct map_session_data* sd, void* data)
+{
+	struct wis_answer* a = (struct wis_answer*)data;
+	if (sd == NULL || !sd->fd)
+		return;
+	clif_wis_end(sd->fd, a->result);
+	if (a->away[0])
+		clif_wis_message(sd->fd, a->name, a->away, strlen(a->away) + 1);
+}
+
+struct wis_mail { int from, gm; char name[NAME_LENGTH]; unsigned int len; char msg[1]; };
+
+static void wis_receive(struct map_session_data* dstsd, void* data)
+{
+	struct wis_mail* w = (struct wis_mail*)data;
+	struct wis_answer* a = (struct wis_answer*)aCalloc(1, sizeof(*a));
+	int i;
+
+	if (dstsd == NULL || dstsd->state.waitingdisconnect)
+		a->result = 1; // 1: target character is not loged in
+	else if (dstsd->state.ignoreAll)
+		a->result = dstsd->sc.option & OPTION_INVISIBLE && w->gm < pc_isGM(dstsd) ? 1 : 3; // 3: everyone ignored by target
+	else {
+		// if player ignore the source character
+		for (i = 0; i < MAX_IGNORE_LIST && dstsd->ignore[i].name[0] != '\0' && strcmp(dstsd->ignore[i].name, w->name) != 0; i++);
+		if (i < MAX_IGNORE_LIST && dstsd->ignore[i].name[0] != '\0')
+			a->result = 2; // 2: ignored by target
+		else if (dstsd->away_message[0] != '\0') { // Send away automessage [LuzZza]
+			char output[CHATBOX_SIZE + 256];
+			snprintf(output, sizeof(output), "%s %s", w->msg, msg_txt(543)); // (Automessage has been sent)
+			clif_wis_message(dstsd->fd, w->name, output, strlen(output) + 1);
+			safestrncpy(a->name, dstsd->status.name, NAME_LENGTH);
+			snprintf(a->away, sizeof(a->away), msg_txt(dstsd->state.autotrade ? 544 : 545), dstsd->away_message); // "Away [AT] - \"%s\"", "Away - \"%s\""
+		} else
+			clif_wis_message(dstsd->fd, w->name, w->msg, w->len);
+	}
+	world_send_char(w->from, wis_answered, a);
+}
+
 /*==========================================
  * Transmission of a wisp (S 0096 <len>.w <nick>.24B <message>.?B)
  *------------------------------------------*/
@@ -10004,49 +10046,17 @@ void clif_parse_Wis(int fd, struct map_session_data *sd)
 		aFree(command);
 		return;
 	}
-	// otherwise, send message and answer immediately
-	if (dstsd->state.ignoreAll) {
-		if (dstsd->sc.option & OPTION_INVISIBLE && pc_isGM(sd) < pc_isGM(dstsd))
-			clif_wis_end(fd, 1); // 1: target character is not loged in
-		else
-			clif_wis_end(fd, 3); // 3: everyone ignored by target
-		aFree(command);
-		return;
+	// otherwise, send message; the answer comes from there
+	{
+		struct wis_mail* w = (struct wis_mail*)aCalloc(1, sizeof(*w) + len);
+		w->from = sd->status.char_id;
+		w->gm = pc_isGM(sd);
+		safestrncpy(w->name, sd->status.name, NAME_LENGTH);
+		w->len = len;
+		memcpy(w->msg, msg, len);
+		world_send(dstsd, wis_receive, w);
 	}
-	// if player ignore the source character
-	for(i = 0; i < MAX_IGNORE_LIST &&
-		dstsd->ignore[i].name[0] != '\0' &&
-		strcmp(dstsd->ignore[i].name, sd->status.name) != 0
-		; i++);
-
-	if(i < MAX_IGNORE_LIST && dstsd->ignore[i].name[0] != '\0')
-	{	//Ignored
-		clif_wis_end(fd, 2);	// 2: ignored by target
-		aFree(command);
-		return;
-	}
-
-	// if source player not found in ignore list
-	if(dstsd->away_message[0] != '\0') { // Send away automessage [LuzZza]
-		//(Automessage has been sent)
-		sprintf(output, "%s %s", msg, msg_txt(543));
-		clif_wis_message(dstsd->fd, sd->status.name, output, strlen(output) + 1);
-		clif_wis_end(fd, 0); // 0: success to send wisper
-		if(dstsd->state.autotrade)
-			//"Away [AT] - \"%s\""
-			sprintf(output, msg_txt(544), dstsd->away_message);
-		else
-			//"Away - \"%s\""
-			sprintf(output, msg_txt(545), dstsd->away_message);
-		aFree(command);
-		clif_wis_message(fd, dstsd->status.name, output, strlen(output) + 1);
-		return;
-	}
-	// Normal message
-	clif_wis_message(dstsd->fd, sd->status.name, msg, len);
-	clif_wis_end(fd, 0); // 0: success to send wisper
 	aFree(command);
-	return;
 }
 
 /*==========================================

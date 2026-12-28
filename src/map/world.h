@@ -25,6 +25,19 @@ void world_leave(struct map_session_data* sd);
 void world_settle_sd(struct map_session_data* sd);
 void world_settle(void);
 
+/// What a map wants of a player that may be on another one. f runs in the world that owns the player then: at once if
+/// that is the current one, else from the queue of the player's map, behind the player if it is on its way there.
+/// sd = NULL when the player has logged out meanwhile. data (aMalloc'ed or NULL) belongs to the message.
+typedef void (*WorldMsg)(struct map_session_data* sd, void* data);
+void world_send(struct map_session_data* to, WorldMsg f, void* data);
+void world_send_char(int char_id, WorldMsg f, void* data);
+
+/// The general pause: f runs between two rounds, when no map works and nobody is on the way; it may touch every map.
+/// For what is rare: GM commands on others, the start of a siege. sd = the player it came from, NULL if gone.
+void world_pause(struct map_session_data* sd, WorldMsg f, void* data);
+/// True if what runs now may touch every map (the pause, the server itself while there is one core).
+bool world_all_mine(void);
+
 
 void world_init(void);   // once the maps are known, before any npc runs
 void world_final(void);

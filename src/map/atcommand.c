@@ -762,6 +762,67 @@ int get_atcommand_level(const AtCommandType type)
 	return 100; // 100: command can not be used
 }
 
+// [multicore] Commands that touch players, NPCs or tables beyond the map of who types them. They wait for the general
+// pause (world.h): a few milliseconds. A command that starts to reach another map belongs in here; one that is
+// missing shows up in [WORLDMETRIC].
+typedef int (*CommandProc)(const int fd, struct map_session_data* sd, const char* command, const char* message);
+static const CommandProc cross_commands[] = {
+	atcommand_where, atcommand_jumpto, atcommand_who3, atcommand_who2, atcommand_who, atcommand_whomap3,
+	atcommand_whomap2, atcommand_whomap, atcommand_whogm, atcommand_whozeny, atcommand_charspeed, atcommand_kill,
+	atcommand_pvpon, atcommand_pvpoff, atcommand_gvgon, atcommand_gvgoff, atcommand_recall, atcommand_revive,
+	atcommand_doom, atcommand_doommap, atcommand_raise, atcommand_raisemap, atcommand_kick, atcommand_kickall,
+	atcommand_mapexit, atcommand_recallall, atcommand_guildrecall, atcommand_partyrecall, atcommand_reloaditemdb,
+	atcommand_reloadmobdb, atcommand_reloadskilldb, atcommand_reloadbattleconf, atcommand_reloadscript,
+	atcommand_reloadgmdb, atcommand_reloadatcommand, atcommand_reloadstatusdb, atcommand_reloadpcdb,
+	atcommand_reloadmotd, atcommand_mapinfo, atcommand_char_mount_peco, atcommand_nuke, atcommand_chardelitem,
+	atcommand_jail, atcommand_unjail, atcommand_jailfor, atcommand_charjailtime, atcommand_disguiseall,
+	atcommand_undisguiseall, atcommand_chardisguise, atcommand_charundisguise, atcommand_character_cart_list,
+	atcommand_charkillable, atcommand_follow, atcommand_chardropall, atcommand_charstoreall, atcommand_useskill,
+	atcommand_skilltree, atcommand_marry, atcommand_divorce, atcommand_grind, atcommand_changegm,
+	atcommand_changeleader, atcommand_partyoption, atcommand_adjgmlvl, atcommand_trade, atcommand_unmute,
+	atcommand_mute, atcommand_jumptoid2, atcommand_recallid2, atcommand_kickid2, atcommand_reviveid2, atcommand_killid2,
+	atcommand_whobot, atcommand_homshuffle, atcommand_adopt, atcommand_invite, atcommand_duel, atcommand_leave,
+	atcommand_accept, atcommand_reject, atcommand_clone, atcommand_agitstart, atcommand_agitend, atcommand_agitstart2,
+	atcommand_agitend2, atcommand_shownpc, atcommand_hidenpc, atcommand_loadnpc, atcommand_unloadnpc, atcommand_npcmove,
+	atcommand_addwarp, atcommand_npctalk, atcommand_tonpc
+};
+
+struct pause_command { CommandProc proc; char command[100]; char params[1]; };
+
+static void command_in_pause(struct map_session_data* sd, void* data)
+{
+	struct pause_command* pc = (struct pause_command*)data;
+
+	if (sd == NULL || sd->state.waitingdisconnect)
+		return;
+	memset(atcmd_output, '\0', sizeof(atcmd_output));
+	if (pc->proc(sd->fd, sd, pc->command, pc->params) != 0) {
+		char output[200];
+		snprintf(output, sizeof(output), msg_txt(154), pc->command); // %s failed.
+		clif_displaymessage(sd->fd, output);
+	}
+}
+
+void command_pause(struct map_session_data* sd, CommandProc proc, const char* command, const char* params)
+{
+	struct pause_command* pc = (struct pause_command*)aMalloc(sizeof(*pc) + strlen(params));
+	pc->proc = proc;
+	safestrncpy(pc->command, command, sizeof(pc->command));
+	strcpy(pc->params, params);
+	world_pause(sd, command_in_pause, pc);
+}
+
+static bool command_crosses(CommandProc proc)
+{
+	int i;
+	for (i = 0; i < ARRAYLENGTH(cross_commands); i++)
+		if (cross_commands[i] == proc)
+			return true;
+	return false;
+}
+
+static bool command_typed; // by the player, not run by a script: a script goes on at once and expects it done
+
 AtCommandType is_atcommand_sub(const int fd, struct map_session_data* sd, const char* str, int gmlvl)
 {
 	AtCommandInfo info;
@@ -795,7 +856,10 @@ AtCommandType is_atcommand_sub(const int fd, struct map_session_data* sd, const 
 		if (type == AtCommand_Unknown || info.proc == NULL) {
 			sprintf(atcmd_output, msg_txt(153), command); // %s is Unknown Command.
 			clif_displaymessage(fd, atcmd_output);
+		} else if (command_typed && !world_all_mine() && command_crosses(info.proc)) {
+			command_pause(sd, info.proc, command, p);
 		} else {
+			command_typed = false; // what the command itself runs is not typed
 			if (info.proc(fd, sd, command, p) != 0) {
 				// Command can not be executed
 				sprintf(atcmd_output, msg_txt(154), command); // %s failed.
@@ -816,6 +880,7 @@ AtCommandType is_atcommand(const int fd, struct map_session_data* sd, const char
 {
 	const char* str = message;
 	int s_flag = 0;
+	AtCommandType type;
 
 	nullpo_retr(AtCommand_None, sd);
 
@@ -839,7 +904,10 @@ AtCommandType is_atcommand(const int fd, struct map_session_data* sd, const char
 	if(str[0] == '|' && strlen(str) >= 4 && str[3] == atcommand_symbol)
 		str += 3; // skip 10/11-langtype's codepage indicator, if detected
 
-	return is_atcommand_sub(fd,sd,str,pc_isGM(sd));
+	command_typed = true;
+	type = is_atcommand_sub(fd,sd,str,pc_isGM(sd));
+	command_typed = false;
+	return type;
 }
 
 /*==========================================
