@@ -64,6 +64,7 @@
  * @encoding US-ASCII
  * @see #db.h
 \*****************************************************************************/
+#include "cores.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -188,6 +189,7 @@ typedef struct db {
 	uint32 item_count;
 	unsigned short maxlen;
 	unsigned global_lock : 1;
+	pthread_rwlock_t lock; // [multicore] while several cores run: many read, one changes
 } *DB_impl;
 
 #ifdef DB_ENABLE_STATS
@@ -1125,6 +1127,7 @@ static void *db_obj_get(DB self, DBKey key)
 	DBNode node;
 	int c;
 	void *data = NULL;
+	bool shared = cores_on;
 
 #ifdef DB_ENABLE_STATS
 	COUNT(db_get);
@@ -1135,10 +1138,13 @@ static void *db_obj_get(DB self, DBKey key)
 		return NULL; // nullpo candidate
 	}
 
-	if (db->cache && db->cmp(key, db->cache->key, db->maxlen) == 0)
+	if (!shared && db->cache && db->cmp(key, db->cache->key, db->maxlen) == 0)
 		return db->cache->data; // cache hit
 
-	db_free_lock(db);
+	if (shared)
+		pthread_rwlock_rdlock(&db->lock);
+	else
+		db_free_lock(db);
 	node = db->ht[db->hash(key, db->maxlen)%HASH_SIZE];
 	while (node) {
 		c = db->cmp(key, node->key, db->maxlen);
@@ -1151,8 +1157,12 @@ static void *db_obj_get(DB self, DBKey key)
 		else
 			node = node->right;
 	}
-	db->cache = node;
-	db_free_unlock(db);
+	if (shared)
+		pthread_rwlock_unlock(&db->lock);
+	else {
+		db->cache = node;
+		db_free_unlock(db);
+	}
 	return data;
 }
 
@@ -1186,6 +1196,7 @@ static unsigned int db_obj_vgetall(DB self, void **buf, unsigned int max, DBMatc
 	if (db == NULL) return 0; // nullpo candidate
 	if (match == NULL) return 0; // nullpo candidate
 
+	cores_alone(); // [multicore] a walk over all of it: nobody else may change it meanwhile
 	db_free_lock(db);
 	for (i = 0; i < HASH_SIZE; i++) {
 		// Match in the order: current node, left tree, right tree
@@ -1298,7 +1309,11 @@ static void *db_obj_vensure(DB self, DBKey key, DBCreateData create, va_list arg
 		return NULL; // nullpo candidate
 	}
 
-	if (db->cache && db->cmp(key, db->cache->key, db->maxlen) == 0)
+	if (cores_on) {
+		if ((data = db_obj_get(self, key)) != NULL)
+			return data; // the usual case: it is there
+		pthread_rwlock_wrlock(&db->lock);
+	} else if (db->cache && db->cmp(key, db->cache->key, db->maxlen) == 0)
 		return db->cache->data; // cache hit
 
 	db_free_lock(db);
@@ -1321,7 +1336,9 @@ static void *db_obj_vensure(DB self, DBKey key, DBCreateData create, va_list arg
 			ShowError("db_vensure: item_count overflow, aborting item insertion.\n"
 					"Database allocated at %s:%d",
 					db->alloc_file, db->alloc_line);
-				return NULL;
+			db_free_unlock(db);
+			if (cores_on) pthread_rwlock_unlock(&db->lock);
+			return NULL;
 		}
 #ifdef DB_ENABLE_STATS
 		COUNT(db_node_alloc);
@@ -1360,6 +1377,7 @@ static void *db_obj_vensure(DB self, DBKey key, DBCreateData create, va_list arg
 	data = node->data;
 	db->cache = node;
 	db_free_unlock(db);
+	if (cores_on) pthread_rwlock_unlock(&db->lock);
 	return data;
 }
 
@@ -1433,10 +1451,12 @@ static void *db_obj_put(DB self, DBKey key, void *data)
 		return NULL; // nullpo candidate
 	}
 
+	if (cores_on) pthread_rwlock_wrlock(&db->lock);
 	if (db->item_count == UINT32_MAX) {
 		ShowError("db_put: item_count overflow, aborting item insertion.\n"
 				"Database allocated at %s:%d",
 				db->alloc_file, db->alloc_line);
+		if (cores_on) pthread_rwlock_unlock(&db->lock);
 		return NULL;
 	}
 	// search for an equal node
@@ -1498,6 +1518,7 @@ static void *db_obj_put(DB self, DBKey key, void *data)
 	node->data = data;
 	db->cache = node;
 	db_free_unlock(db);
+	if (cores_on) pthread_rwlock_unlock(&db->lock);
 	return old_data;
 }
 
@@ -1535,6 +1556,7 @@ static void *db_obj_remove(DB self, DBKey key)
 		return NULL; // nullpo candidate
 	}
 
+	if (cores_on) pthread_rwlock_wrlock(&db->lock);
 	db_free_lock(db);
 	hash = db->hash(key, db->maxlen)%HASH_SIZE;
 	for(node = db->ht[hash]; node; ){
@@ -1555,6 +1577,7 @@ static void *db_obj_remove(DB self, DBKey key)
 			node = node->right;
 	}
 	db_free_unlock(db);
+	if (cores_on) pthread_rwlock_unlock(&db->lock);
 	return data;
 }
 
@@ -1585,6 +1608,7 @@ static int db_obj_vforeach(DB self, DBApply func, va_list args)
 		return 0; // nullpo candidate
 	}
 
+	cores_alone(); // [multicore] a walk over all of it: nobody else may change it meanwhile
 	db_free_lock(db);
 	for (i = 0; i < HASH_SIZE; i++) {
 		// Apply func in the order: current node, left node, right node
@@ -1668,6 +1692,7 @@ static int db_obj_vclear(DB self, DBApply func, va_list args)
 #endif /* DB_ENABLE_STATS */
 	if (db == NULL) return 0; // nullpo candidate
 
+	cores_alone(); // [multicore] a walk over all of it: nobody else may change it meanwhile
 	db_free_lock(db);
 	db->cache = NULL;
 	for (i = 0; i < HASH_SIZE; i++) {
@@ -1785,6 +1810,7 @@ static int db_obj_vdestroy(DB self, DBApply func, va_list args)
 		case DB_ISTRING: COUNT(db_istring_destroy); break;
 	}
 #endif /* DB_ENABLE_STATS */
+	cores_alone(); // [multicore] a walk over all of it: nobody else may change it meanwhile
 	db_free_lock(db);
 	db->global_lock = 1;
 	sum = self->vclear(self, func, args);
@@ -1793,6 +1819,7 @@ static int db_obj_vdestroy(DB self, DBApply func, va_list args)
 	db->free_max = 0;
 	ers_destroy(db->nodes);
 	db_free_unlock(db);
+	pthread_rwlock_destroy(&db->lock);
 	aFree(db);
 	return sum;
 }
@@ -2136,6 +2163,7 @@ DB db_alloc(const char *file, int line, DBType type, DBOptions options, unsigned
 	db->item_count = 0;
 	db->maxlen = maxlen;
 	db->global_lock = 0;
+	pthread_rwlock_init(&db->lock, NULL);
 
 	return &db->vtable;
 }

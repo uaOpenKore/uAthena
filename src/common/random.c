@@ -2,9 +2,8 @@
 // For more information, see LICENCE in the main folder
 //
 // Central PRNG - see random.h. xoshiro256** (Blackman & Vigna, 2018) seeded
-// from the kernel CSPRNG. Single global state, used from the game thread only
-// (do not call rnd*() from worker threads - give them their own state if ever
-// needed). rnd_secure_fill() is the separate, real-entropy path for secrets.
+// from the kernel CSPRNG. One state per thread: a thread that calls rnd*()
+// calls rnd_init() first. rnd_secure_fill() is the separate, real-entropy path for secrets.
 
 #include "random.h"
 
@@ -16,7 +15,7 @@
 #include <sys/random.h> // getrandom
 #endif
 
-static uint64 s[4]; // generator state
+static WORLD_LOCAL uint64 s[4]; // generator state: every core its own (rnd_init in each)
 
 static uint64 rotl(const uint64 x, int k)
 {

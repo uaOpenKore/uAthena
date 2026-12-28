@@ -1,6 +1,7 @@
 // Copyright (c) Athena Dev Teams - Licensed under GNU GPL
 // For more information, see LICENCE in the main folder
 
+#include "cores.h"
 #include <sys/types.h>
 
 #include "../common/cbasetypes.h"
@@ -51,6 +52,7 @@ static struct timer_world* worlds = &world0;
 static t_tick world_next0 = TIMER_NEVER;
 static t_tick* world_next = &world_next0;
 static int worlds_num = 1;
+static pthread_mutex_t timer_lock = PTHREAD_MUTEX_INITIALIZER; // [multicore] the ids and the heap of world 0
 static int timer_total = 0;                // timers in all heaps
 WORLD_LOCAL int timer_cur_world = 0;                   // the world whose code runs now
 WORLD_LOCAL TimerFunc timer_cur_func = NULL;            // the callback that runs now, NULL outside of do_timer
@@ -112,8 +114,8 @@ char* search_timer_func_list(TimerFunc func)
 /*----------------------------
  * 	Get tick time
  *----------------------------*/
-static t_tick gettick_cache;
-static int gettick_count;
+static WORLD_LOCAL t_tick gettick_cache;
+static WORLD_LOCAL int gettick_count;
 
 // [clock] The tick is a MONOTONIC millisecond clock, so a wall-clock step -- an NTP step, a VM clock catching
 // up after a pause, a manual date change -- does not move it. A forward step used to make every pending timer
@@ -219,7 +221,7 @@ static void push_timer_heap(int tid)
 	}
 	w->heap[w->num] = tid;
 	heap_sift_up(w, w->num++);
-	timer_total++;
+	__atomic_add_fetch(&timer_total, 1, __ATOMIC_RELAXED);
 	world_next_update(wi);
 }
 
@@ -237,7 +239,7 @@ static int heap_remove(int wi, int pos)
 		else
 			heap_sift_down(w, pos);
 	}
-	timer_total--;
+	__atomic_sub_fetch(&timer_total, 1, __ATOMIC_RELAXED);
 	world_next_update(wi);
 	return tid;
 }
@@ -327,8 +329,12 @@ static int acquire_timer(void)
 {
 	int tid;
 
-	if (free_timer_list_pos)
-		return free_timer_list[--free_timer_list_pos];
+	CORES_LOCK(&timer_lock);
+	if (free_timer_list_pos) {
+		tid = free_timer_list[--free_timer_list_pos];
+		CORES_UNLOCK(&timer_lock);
+		return tid;
+	}
 	tid = timer_data_num;
 	if (tid >= TIMER_CHUNK_MAX * TIMER_CHUNK) {
 		ShowFatalError("acquire_timer: %d timers in use, something adds them without end.\n", tid);
@@ -336,7 +342,8 @@ static int acquire_timer(void)
 	}
 	if (timer_chunk[tid>>TIMER_CHUNK_BITS] == NULL)
 		CREATE(timer_chunk[tid>>TIMER_CHUNK_BITS], struct TimerData, TIMER_CHUNK);
-	timer_data_num++;
+	__atomic_store_n(&timer_data_num, timer_data_num + 1, __ATOMIC_RELAXED);
+	CORES_UNLOCK(&timer_lock);
 	return tid;
 }
 
@@ -353,7 +360,12 @@ static int timer_put(t_tick tick, TimerFunc func, intptr_t id, intptr_t data, in
 	td->type = type;
 	td->interval = interval;
 	td->world = world >= 0 && world < worlds_num ? world : 0;
-	push_timer_heap(tid);
+	if (cores_on && td->world != timer_cur_world) { // the server's own heap: any core may add to it, none runs it now
+		pthread_mutex_lock(&timer_lock);
+		push_timer_heap(tid);
+		pthread_mutex_unlock(&timer_lock);
+	} else
+		push_timer_heap(tid);
 	return tid;
 }
 
@@ -374,7 +386,7 @@ int add_timer_interval(t_tick tick, TimerFunc func, intptr_t id, intptr_t data, 
 
 int delete_timer(int id, TimerFunc func)
 {
-	if (id <= 0 || id >= timer_data_num) {
+	if (id <= 0 || id >= __atomic_load_n(&timer_data_num, __ATOMIC_RELAXED)) {
 		ShowError("delete_timer error : no such timer %d (%p(%s))\n", id, (void*)func, search_timer_func_list(func));
 		return -1;
 	}
@@ -457,7 +469,7 @@ static void do_timer_world(int wi, t_tick tick)
 			f(i, diff < -1000 ? tick : td->tick, td->id, td->data);
 			if (timer_after_hook)
 				timer_after_hook();
-			timer_metric_run++;
+			__atomic_add_fetch(&timer_metric_run, 1, __ATOMIC_RELAXED);
 			if (metrics_log) {
 				t_tick took = DIFF_TICK(gettick_nocache(), t0);
 				if (took > timer_metric_slow_ms) { timer_metric_slow_ms = took; timer_metric_slow_func = f; }
@@ -467,11 +479,13 @@ static void do_timer_world(int wi, t_tick tick)
 			switch(td->type & ~TIMER_REMOVE_HEAP) {
 			case TIMER_ONCE_AUTODEL:
 				td->type = 0;
+				CORES_LOCK(&timer_lock);
 				if (free_timer_list_pos >= free_timer_list_max) {
 					free_timer_list_max += 256;
 					RECREATE(free_timer_list,int,free_timer_list_max);
 				}
 				free_timer_list[free_timer_list_pos++] = i;
+				CORES_UNLOCK(&timer_lock);
 				break;
 			case TIMER_INTERVAL:
 				if (DIFF_TICK(td->tick , tick) < -1000) {

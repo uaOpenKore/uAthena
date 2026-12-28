@@ -38,6 +38,7 @@
  * @encoding US-ASCII                                                        *
  * @see common#ers.h                                                         *
 \*****************************************************************************/
+#include "cores.h"
 #include <stdlib.h>
 
 #include "ers.h"
@@ -138,6 +139,8 @@ typedef struct ers_impl {
 	 */
 	size_t size;
 
+	pthread_mutex_t lock; // [multicore]
+
 } *ERS_impl;
 
 /**
@@ -185,6 +188,7 @@ static void *ers_obj_alloc_entry(ERS self)
 		return NULL;
 	}
 
+	CORES_LOCK(&obj->lock);
 	if (obj->reuse) { // Reusable entry
 		ret = obj->reuse;
 		obj->reuse = obj->reuse->next;
@@ -206,6 +210,7 @@ static void *ers_obj_alloc_entry(ERS self)
 		ret = &obj->blocks[obj->num][obj->free*obj->size];
 		obj->num++;
 	}
+	CORES_UNLOCK(&obj->lock);
 	return ret;
 }
 
@@ -233,8 +238,10 @@ static void ers_obj_free_entry(ERS self, void *entry)
 	}
 
 	reuse = (ERLinkedList)entry;
+	CORES_LOCK(&obj->lock);
 	reuse->next = obj->reuse;
 	obj->reuse = reuse;
+	CORES_UNLOCK(&obj->lock);
 }
 
 /**
@@ -392,6 +399,7 @@ ERS ers_new(uint32 size)
 	obj->num     = 0;
 	obj->max     = 0;
 	obj->destroy = 1;
+	pthread_mutex_init(&obj->lock, NULL);
 	// Properties
 	obj->size = size;
 	ers_root[ers_num++] = obj;
