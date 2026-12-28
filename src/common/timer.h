@@ -51,7 +51,16 @@ struct TimerData {
 	int type;
 	int interval;
 	int heap_pos;
+	int world; // [multicore] whose heap it is in
 };
+
+// [multicore] worlds: 0 = the server itself, m+1 = map m (see timer.c)
+typedef int (*TimerWorldHook)(TimerFunc func, intptr_t id);
+extern TimerWorldHook timer_world_hook;
+extern int timer_cur_world;
+void timer_set_worlds(int n);
+int timer_move(int from, int to, bool (*want)(struct TimerData* td, void* arg), void* arg);
+
 
 // Function prototype declaration
 
@@ -80,6 +89,7 @@ extern t_tick timer_metric_slow_ms;
 extern TimerFunc timer_metric_slow_func;
 int timer_live_count(void);
 void timer_foreach_func(TimerFunc func, void (*cb)(int tid, struct TimerData* td, void* arg), void* arg);
+void timer_foreach_any(void (*cb)(int tid, struct TimerData* td, void* arg), void* arg);
 void timer_metric_reset_slow(void);
 /// [stallmetric] CPU time this thread has used, in microseconds (0 where the OS cannot tell). Wall time minus
 /// this = the time the thread was not running: preempted, a VM pause, waiting for a page from disk.

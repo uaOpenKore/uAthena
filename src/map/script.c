@@ -253,7 +253,10 @@ extern struct script_function {
 	const char *arg;
 } buildin_func[];
 
-static struct linkdb_node *sleep_db;
+// [multicore] the sleeping scripts, one list (by npc id) per world: a script sleeps where its timer is
+static struct linkdb_node **sleep_lists;
+static int sleep_lists_num;
+#define sleep_list(st) (&sleep_lists[(st)->sleep.world])
 #define not_server_variable(prefix) ( (prefix) != '$' && (prefix) != '.')
 #define not_array_variable(prefix) ( (prefix) != '$' && (prefix) != '@' && (prefix) != '.' )
 #define is_string_variable(name) ( (name)[strlen(name) - 1] == '$' )
@@ -3008,29 +3011,50 @@ void run_script(struct script_code *rootscript,int pos,int rid,int oid)
 void script_stop_sleeptimers(int id)
 {
 	struct script_state* st;
-	for(;;)
+	int w;
+	for( w = 0; w < sleep_lists_num; w++ )
 	{
-		st = (struct script_state*)linkdb_erase(&sleep_db,(void*)id);
-		if( st == NULL )
-			break; // no more sleep timers
-		if( st->sleep.timer != INVALID_TIMER )
-			delete_timer(st->sleep.timer, run_script_timer);
-		script_free_stack(st->stack);
-		aFree(st);
+		while( (st = (struct script_state*)linkdb_erase(&sleep_lists[w],(void*)(intptr_t)id)) != NULL )
+		{
+			if( st->sleep.timer != INVALID_TIMER )
+				delete_timer(st->sleep.timer, run_script_timer);
+			script_free_stack(st->stack);
+			aFree(st);
+		}
+	}
+}
+
+/// Frees every sleeping script (reload, shutdown).
+static void script_free_sleepers(void)
+{
+	int w;
+	for( w = 0; w < sleep_lists_num; w++ )
+	{
+		struct linkdb_node *n;
+		for( n = sleep_lists[w]; n != NULL; n = n->next )
+		{
+			struct script_state *st = (struct script_state *)n->data;
+			if( st->sleep.timer != INVALID_TIMER )
+				delete_timer(st->sleep.timer, run_script_timer);
+			script_free_stack(st->stack);
+			aFree(st);
+		}
+		if( sleep_lists[w] )
+			linkdb_final(&sleep_lists[w]);
 	}
 }
 
 /*==========================================
  * wm[hsleep_db
  *------------------------------------------*/
-struct linkdb_node* script_erase_sleepdb(struct linkdb_node *n)
+struct linkdb_node* script_erase_sleepdb(struct linkdb_node **list, struct linkdb_node *n)
 {
 	struct linkdb_node *retnode;
 
 	if( n == NULL)
 		return NULL;
 	if( n->prev == NULL )
-		sleep_db = n->next;
+		*list = n->next;
 	else
 		n->prev->next = n->next;
 	if( n->next )
@@ -3046,7 +3070,7 @@ struct linkdb_node* script_erase_sleepdb(struct linkdb_node *n)
 int run_script_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
 	struct script_state *st     = (struct script_state *)data;
-	struct linkdb_node *node    = (struct linkdb_node *)sleep_db;
+	struct linkdb_node *node    = *sleep_list(st);
 	TBL_PC *sd = map_id2sd(st->rid);
 
 	if((sd && sd->status.char_id != id) || (st->rid && !sd))
@@ -3056,7 +3080,7 @@ int run_script_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	}
 	while( node && st->sleep.timer != -1 ) {
 		if( (intptr_t)node->key == st->oid && ((struct script_state *)node->data)->sleep.timer == st->sleep.timer ) {
-			script_erase_sleepdb(node);
+			script_erase_sleepdb(sleep_list(st), node);
 			st->sleep.timer = -1;
 			break;
 		}
@@ -3208,7 +3232,8 @@ void run_script_main(struct script_state *st)
 		st->sleep.charid = sd?sd->status.char_id:0;
 		st->sleep.timer  = add_timer(gettick()+st->sleep.tick,
 			run_script_timer, st->sleep.charid, (intptr_t)st);
-		linkdb_insert(&sleep_db, (void*)st->oid, st);
+		st->sleep.world = get_timer(st->sleep.timer)->world;
+		linkdb_insert(sleep_list(st), (void*)(intptr_t)st->oid, st);
 		//Restore previous script
 		if (sd) {
 			sd->st = bk_st;
@@ -3575,16 +3600,10 @@ int do_final_script()
 	scriptlabel_db->destroy(scriptlabel_db,NULL);
 	userfunc_db->destroy(userfunc_db,do_final_userfunc_sub);
 	autobonus_db->destroy(autobonus_db,do_final_autobonus_sub);
-	if(sleep_db) {
-		struct linkdb_node *n = (struct linkdb_node *)sleep_db;
-		while(n) {
-			struct script_state *st = (struct script_state *)n->data;
-			script_free_stack(st->stack);
-			aFree(st);
-			n = n->next;
-		}
-		linkdb_final(&sleep_db);
-	}
+	script_free_sleepers();
+	aFree(sleep_lists);
+	sleep_lists = NULL;
+	sleep_lists_num = 0;
 
 	script_lang_free(); // the NPC dialog dictionaries (they made the whole 46 MB map-server_sql.leaks)
 
@@ -3985,6 +4004,9 @@ const char* script_lang_menu(struct map_session_data* sd, int npcid, const char*
 
 int do_init_script()
 {
+	add_timer_func_list(run_script_timer, "run_script_timer");
+	sleep_lists_num = map_num + 1; // the maps are known by now
+	sleep_lists = (struct linkdb_node**)aCalloc(sleep_lists_num, sizeof(*sleep_lists));
 	mapreg_db= db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
 	mapregstr_db=db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_RELEASE_DATA,sizeof(int));
 	mapreg_dirty_db=db_alloc(__FILE__,__LINE__,DB_INT,DB_OPT_BASE,sizeof(int));
@@ -4020,18 +4042,7 @@ int script_reload()
 	userfunc_db->clear(userfunc_db,do_final_userfunc_sub);
 	scriptlabel_db->clear(scriptlabel_db, NULL);
 
-	if(sleep_db) {
-		struct linkdb_node *n = (struct linkdb_node *)sleep_db;
-		while(n) {
-			struct script_state *st = (struct script_state *)n->data;
-			if( st->sleep.timer != INVALID_TIMER )
-				delete_timer(st->sleep.timer, run_script_timer);
-			script_free_stack(st->stack);
-			aFree(st);
-			n = n->next;
-		}
-		linkdb_final(&sleep_db);
-	}
+	script_free_sleepers();
 
 	if(reload_mapreg)
 		script_load_mapreg(); // replaces the registers only if the table could be read
@@ -14358,24 +14369,26 @@ BUILDIN_FUNC(sleep2)
 BUILDIN_FUNC(awake)
 {
 	struct npc_data* nd;
-	struct linkdb_node *node = (struct linkdb_node *)sleep_db;
+	int w;
 
 	nd = npc_name2id(script_getstr(st, 2));
 	if( nd == NULL )
 		return 0;
 
-	while( node )
+	for( w = 0; w < sleep_lists_num; w++ )
 	{
-		if( (intptr_t)node->key == nd->bl.id )
-		{// sleep timer for the npc
+		struct linkdb_node *node = sleep_lists[w];
+		while( node )
+		{
 			struct script_state* tst = (struct script_state*)node->data;
-			TBL_PC* sd = map_id2sd(tst->rid);
+			TBL_PC* sd;
 
-			if( tst->sleep.timer == -1 )
-			{// already awake ???
+			if( (intptr_t)node->key != nd->bl.id || tst->sleep.timer == -1 )
+			{// another npc's, or already awake ???
 				node = node->next;
 				continue;
 			}
+			sd = map_id2sd(tst->rid);
 			if( (sd && sd->status.char_id != tst->sleep.charid) || (tst->rid && !sd))
 			{// char not online anymore / another char of the same account is online - Cancel execution
 				tst->state = END;
@@ -14383,14 +14396,10 @@ BUILDIN_FUNC(awake)
 			}
 
 			delete_timer(tst->sleep.timer, run_script_timer);
-			node = script_erase_sleepdb(node);
+			node = script_erase_sleepdb(&sleep_lists[w], node);
 			tst->sleep.timer = -1;
 			tst->sleep.tick = 0;
 			run_script_main(tst);
-		}
-		else
-		{
-			node = node->next;
 		}
 	}
 	return 0;

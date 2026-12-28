@@ -924,6 +924,7 @@ int do_init_mercenary(void)
 	read_mercenarydb();
 	read_mercenary_skilldb();
 
+	add_timer_func_list(merc_contract_end,"merc_contract_end");
 	add_timer_func_list(merc_ai_hard, "merc_ai_hard");
 	add_timer_interval(gettick()+MIN_MERCTHINKTIME, merc_ai_hard, 0, 0, MIN_MERCTHINKTIME);
 

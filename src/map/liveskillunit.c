@@ -23,83 +23,29 @@ extern int map_freeblock_unlock(void);
 
 #include "liveskillunit.h"
 
-#define LIVESKILLUNIT_MIN_CAP 256
-
-// Live skill units, contiguous. Each unit caches its own slot in
-// skill_unit.liveskillunit_idx so removal is O(1) (swap with the last).
-static struct block_list **lsu_arr = NULL;
-static int lsu_count = 0;
-static int lsu_cap   = 0;
-
-// Reusable snapshot buffer for liveskillunit_foreach (grown, never shrunk).
-static struct block_list **lsu_snap = NULL;
-static int lsu_snap_cap = 0;
+#include "livelist.h"
 
 #define LSUIDX(bl) (((struct skill_unit*)(bl))->liveskillunit_idx)
 
-void liveskillunit_init(void)
-{
-	if (lsu_arr == NULL) {
-		lsu_cap = LIVESKILLUNIT_MIN_CAP;
-		lsu_arr = (struct block_list**)aMalloc(lsu_cap * sizeof(*lsu_arr));
-	}
-	lsu_count = 0;
-}
+static int* unit_idx(struct block_list* bl) { return &((struct skill_unit*)bl)->liveskillunit_idx; }
+static int* unit_in(struct block_list* bl) { return &((struct skill_unit*)bl)->liveskillunit_in; }
+static struct livelist units = { NULL, 0, 0, NULL, 0, unit_idx, unit_in };
 
-void liveskillunit_final(void)
-{
-	if (lsu_arr)  { aFree(lsu_arr);  lsu_arr  = NULL; }
-	if (lsu_snap) { aFree(lsu_snap); lsu_snap = NULL; }
-	lsu_count = lsu_cap = lsu_snap_cap = 0;
-}
-
-void liveskillunit_add(struct block_list *bl)
-{
-	if (bl == NULL)
-		return;
-	if (lsu_count >= lsu_cap) {
-		lsu_cap = lsu_cap ? lsu_cap * 2 : LIVESKILLUNIT_MIN_CAP;
-		lsu_arr = (struct block_list**)aRealloc(lsu_arr, lsu_cap * sizeof(*lsu_arr));
-	}
-	LSUIDX(bl) = lsu_count;
-	lsu_arr[lsu_count++] = bl;
-}
-
-void liveskillunit_remove(struct block_list *bl)
-{
-	int i;
-	if (bl == NULL)
-		return;
-	i = LSUIDX(bl);
-	// Ignore units that were never indexed (idx still 0 from calloc but not us,
-	// or already removed) — exactly like livemob_remove.
-	if (i < 0 || i >= lsu_count || lsu_arr[i] != bl)
-		return;
-	lsu_count--;
-	if (i != lsu_count) {               // move the last element into the gap
-		lsu_arr[i] = lsu_arr[lsu_count];
-		LSUIDX(lsu_arr[i]) = i;
-	}
-	lsu_arr[lsu_count] = NULL;
-	LSUIDX(bl) = -1;                    // mark removed
-}
+void liveskillunit_init(void) {}
+void liveskillunit_final(void) { livelist_final(&units); }
+void liveskillunit_add(struct block_list *bl) { if (bl) livelist_add(&units, bl, bl->m); }
+void liveskillunit_remove(struct block_list *bl) { if (bl) livelist_remove(&units, bl); }
 
 void liveskillunit_foreach(int (*func)(struct block_list*, va_list), ...)
 {
-	int i, n = lsu_count;
+	int i, n;
+	struct block_list **lsu_snap;
 	va_list ap;
 
-	if (n <= 0 || func == NULL)
+	if (func == NULL || (n = livelist_snapshot(&units)) == 0)
 		return;
-
+	lsu_snap = units.snap;
 	va_start(ap, func);
-
-	// Snapshot the current live set so add/remove during the pass is safe.
-	if (lsu_snap_cap < n) {
-		lsu_snap_cap = lsu_cap;
-		lsu_snap = (struct block_list**)aRealloc(lsu_snap, lsu_snap_cap * sizeof(*lsu_snap));
-	}
-	memcpy(lsu_snap, lsu_arr, (size_t)n * sizeof(*lsu_snap));
 
 	// Defer skill-unit/group frees triggered by the callback (group->unit is
 	// freed via the deferred map_freeblock) so snapshot pointers stay valid.

@@ -4430,7 +4430,7 @@ int pc_steal_coin(struct map_session_data *sd,struct block_list *target)
  *------------------------------------------*/
 int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,int clrtype)
 {
-	int m;
+	int m, old_m;
 
 	nullpo_retr(0, sd);
 	battle_streak_reset(sd); // [streak] teleport or map change resets «Натиск»
@@ -4553,6 +4553,7 @@ int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,in
 		//Tag player for rewarping after map-loading is done. [Skotlex]
 		sd->state.rewarp = 1;
 	
+	old_m = sd->bl.m; // [multicore]
 	sd->mapindex =  mapindex;
 	sd->bl.m = m;
 	sd->bl.x = sd->ud.to_x = x;
@@ -4585,6 +4586,12 @@ int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,in
 		sd->md->bl.y = sd->md->ud.to_y = y;
 		sd->md->ud.dir = sd->ud.dir;
 	}
+
+	// [multicore] their timers go to the new map with them
+	world_unit_moved(&sd->bl, old_m);
+	if (sd->pd) world_unit_moved(&sd->pd->bl, old_m);
+	if (sd->hd) world_unit_moved(&sd->hd->bl, old_m);
+	if (sd->md) world_unit_moved(&sd->md->bl, old_m);
 
 	return 0;
 }
@@ -8746,6 +8753,7 @@ int do_init_pc(void)
 	pc_readdb();
 	pc_read_motd(); // Read MOTD [Valaris]
 
+	add_timer_func_list(pc_online_reward_timer,"pc_online_reward_timer");
 	add_timer_func_list(pc_invincible_timer, "pc_invincible_timer");
 	add_timer_func_list(pc_eventtimer, "pc_eventtimer");
 	add_timer_func_list(pc_calc_pvprank_timer, "pc_calc_pvprank_timer");

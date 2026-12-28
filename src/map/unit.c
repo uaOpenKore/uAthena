@@ -578,6 +578,7 @@ int unit_getdir(struct block_list *bl)
 //it respects the no warp flags, so it is safe to call this without doing nowarpto/nowarp checks.
 int unit_warp(struct block_list *bl,int m,short x,short y,int type)
 {
+	int old_m;
 	struct unit_data *ud;
 	nullpo_retr(0, bl);
 	ud = unit_bl2ud(bl);
@@ -638,7 +639,9 @@ int unit_warp(struct block_list *bl,int m,short x,short y,int type)
 
 	bl->x=ud->to_x=x;
 	bl->y=ud->to_y=y;
+	old_m=bl->m;
 	bl->m=m;
+	world_unit_moved(bl, old_m); // [multicore] its timers go along
 
 	map_addblock(bl);
 	clif_spawn(bl);

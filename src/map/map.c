@@ -14,7 +14,9 @@
 #include "../common/nullpo.h"
 #include "../common/strlib.h"
 
+#define WORLD_C // the functions map.h wraps for [WORLDMETRIC] are defined here
 #include "map.h"
+#include "world.h"
 #include "chrif.h"
 #include "clif.h"
 #include "intif.h"
@@ -376,6 +378,7 @@ int map_addblock_sub (struct block_list *bl, int flag)
 	
 	pos = x/BLOCK_SIZE+(y/BLOCK_SIZE)*map[m].bxs;
 	if (bl->type == BL_MOB) {
+		livemob_moved(bl); // [multicore] it may come from another map
 		bl->next = map[m].block_mob[pos];
 		bl->prev = &bl_head;
 		if (bl->next) bl->next->prev = bl;
@@ -3683,6 +3686,7 @@ void do_final(void)
 	do_final_atcommand();
 	do_final_battle();
 	do_final_chrif();
+	world_final(); // [multicore] the last [WORLDMETRIC]
 	do_final_npc();
 	do_final_script();
 	do_final_itemdb();
@@ -3949,6 +3953,7 @@ int do_init(int argc, char *argv[])
 	add_timer_func_list(map_removemobs_timer, "map_removemobs_timer");
 	add_timer_interval(gettick()+1000, map_freeblock_timer, 0, 0, 60*1000);
 
+	world_init(); // [multicore] before anything that adds a map's timer
 	do_init_atcommand();
 	do_init_battle();
 	attacklog_init("map"); // [attack] log/attack-mapN.log (N = UA_MAP_INSTANCE)

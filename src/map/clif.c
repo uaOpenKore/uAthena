@@ -12884,7 +12884,9 @@ int clif_parse(int fd)
 			unsigned short mi = sd ? sd->mapindex : 0;
 			char who[NAME_LENGTH];
 			safestrncpy(who, sd ? sd->status.name : "-", sizeof(who));
+			timer_cur_world = sd ? sd->bl.m + 1 : 0; // [multicore] the packet is the business of the player's map
 			packet_db[packet_ver][cmd].func(fd, sd);
+			timer_cur_world = 0;
 			if (metrics_log) {
 				int ms = DIFF_TICK32(gettick_nocache(), p0);
 				if (ms > 50) {

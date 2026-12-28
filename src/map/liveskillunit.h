@@ -17,8 +17,8 @@
 #ifdef LIVESKILLUNIT_TEST
 // Minimal stand-ins so the index logic can be unit-tested without the whole
 // world. Layout mirrors the real structs for the (skill_unit*)bl cast + idx.
-struct block_list { struct block_list *prev, *next; int id, type; };
-struct skill_unit { struct block_list bl; int liveskillunit_idx; };
+struct block_list { struct block_list *prev, *next; int id, type, m; };
+struct skill_unit { struct block_list bl; int liveskillunit_idx, liveskillunit_in; };
 #else
 struct block_list;
 #endif

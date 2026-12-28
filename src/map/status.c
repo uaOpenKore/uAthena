@@ -7762,7 +7762,6 @@ int status_change_clear_buffs (struct block_list *bl, int type)
 }
 
 //Natural regen related stuff.
-static t_tick natural_heal_prev_tick;
 static int natural_heal_diff_tick;
 static int status_natural_heal(DBKey key,void * data,va_list ap)
 {
@@ -7959,6 +7958,10 @@ static int status_natural_heal(DBKey key,void * data,va_list ap)
 static int status_natural_heal_pc(DBKey key,void * data,va_list ap)
 {
 	struct map_session_data *sd = (struct map_session_data*)data; // bl is the first member, data == &sd->bl
+	t_tick tick = va_arg(ap, t_tick);
+	// [multicore] each player's own clock: a player on a map that changes cores neither heals twice nor misses a turn
+	natural_heal_diff_tick = sd->heal_tick ? DIFF_TICK32(tick, sd->heal_tick) : NATURAL_HEAL_INTERVAL;
+	sd->heal_tick = tick;
 	status_natural_heal(key, data, ap);              // the player (status_natural_heal ignores key/ap)
 	if (sd->hd)
 		status_natural_heal(key, &sd->hd->bl, ap);   // his homunculus, if summoned (vaporized -> no-op via regen block)
@@ -7968,9 +7971,7 @@ static int status_natural_heal_pc(DBKey key,void * data,va_list ap)
 //Natural heal main timer.
 static int status_natural_heal_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	natural_heal_diff_tick = DIFF_TICK32(tick,natural_heal_prev_tick);
-	map_foreachpc(status_natural_heal_pc);
-	natural_heal_prev_tick = tick;
+	map_foreachpc(status_natural_heal_pc, tick);
 	return 0;
 }
 
@@ -8121,12 +8122,12 @@ int do_init_status(void)
 {
 	add_timer_func_list(status_change_timer,"status_change_timer");
 	add_timer_func_list(kaahi_heal_timer,"kaahi_heal_timer");
+	add_timer_func_list(status_calc_pc_timer_cb,"status_calc_pc_timer_cb");
 	add_timer_func_list(status_natural_heal_timer,"status_natural_heal_timer");
 	initChangeTables();
 	initDummyData();
 	status_readdb();
 	status_calc_sigma();
-	natural_heal_prev_tick = gettick();
-	add_timer_interval(natural_heal_prev_tick + NATURAL_HEAL_INTERVAL, status_natural_heal_timer, 0, 0, NATURAL_HEAL_INTERVAL);
+	add_timer_interval(gettick() + NATURAL_HEAL_INTERVAL, status_natural_heal_timer, 0, 0, NATURAL_HEAL_INTERVAL);
 	return 0;
 }

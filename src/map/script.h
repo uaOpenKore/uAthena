@@ -58,7 +58,7 @@ struct script_state {
 	int rid,oid;
 	struct script_code *script, *scriptroot;
 	struct sleep_data {
-		int tick,timer,charid;
+		int tick,timer,charid,world;
 	} sleep;
 	int freeloop; // [rcmds] freeloop(1): the infinite-loop guard allows 100x the commands and jumps
 	int sql_wait; // [dbread] waiting for this query_sql read (0 = none): only its rows resume the script
@@ -88,7 +88,7 @@ int script_waits_sql(struct map_session_data* sd); // [dbread] the player's dial
 
 void script_stop_sleeptimers(int id);
 int refine20_skill(struct map_session_data* sd, int idx, int ore); // [refine20] Whitesmith's Weapon Refine
-struct linkdb_node* script_erase_sleepdb(struct linkdb_node *n);
+struct linkdb_node* script_erase_sleepdb(struct linkdb_node **list, struct linkdb_node *n);
 void script_free_stack(struct script_stack*);
 void script_free_code(struct script_code* code);
 void script_free_vars(struct linkdb_node **node);

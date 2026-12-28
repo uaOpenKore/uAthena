@@ -17,8 +17,8 @@
 // world. The field layout mirrors the real structs for the (mob_data*)bl cast
 // and the prev/id/livemob_idx accesses the index relies on.
 typedef union dbkey { int i; unsigned int ui; const char *str; } DBKey;
-struct block_list { struct block_list *prev, *next; int id, type; };
-struct mob_data { struct block_list bl; int livemob_idx; };
+struct block_list { struct block_list *prev, *next; int id, type, m; };
+struct mob_data { struct block_list bl; int livemob_idx, livemob_in; };
 #else
 #include "../common/db.h"   // DBKey
 struct block_list;
@@ -27,6 +27,7 @@ struct block_list;
 void livemob_init(void);
 void livemob_final(void);
 void livemob_add(struct block_list *bl);     // call when a mob is registered in id_db
+void livemob_moved(struct block_list *bl);   // [multicore] call when a mob is put on a map (it may be another one)
 void livemob_remove(struct block_list *bl);  // call when a mob leaves id_db
 // Apply func to every live mob. Safe against add/remove of any mob (including
 // the current one) from inside the callback.

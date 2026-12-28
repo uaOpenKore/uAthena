@@ -290,6 +290,7 @@ struct skill_unit {
 	int val1,val2;
 	short alive,range;
 	int liveskillunit_idx;	// [perf] slot in the live skill-unit index (-1 = not indexed); see liveskillunit.c
+	int liveskillunit_in;	// [multicore] whose list it is in: 0 none, m+1 map m
 };
 
 struct skill_unit_group {
@@ -547,6 +548,7 @@ struct map_session_data {
 	struct status_change sc;
 	struct regen_data regen;
 	struct regen_data_sub sregen, ssregen;
+	t_tick heal_tick; // [multicore] when HP/SP last recovered: the player's own clock, not one for the server
 	//NOTE: When deciding to add a flag to state or special_state, take into consideration that state is preserved in
 	//status_calc_pc, while special_state is recalculated in each call. [Skotlex]
 	struct {
@@ -1025,6 +1027,7 @@ struct spawn_data {
 struct mob_data {
 	struct block_list bl;
 	int livemob_idx;	// slot in the flat live-mob index (livemob.c); -1 if not indexed [perf]
+	int livemob_in;	// [multicore] whose list it is in: 0 none, m+1 map m
 	t_tick pcnear_tick;	// [perf] last tick the "PC in view" probe was refreshed (0=never)
 	unsigned char pcnear;		// [perf] cached result of that probe (mob_ai_hard_skip_noplayer)
 	struct unit_data  ud;
@@ -1603,5 +1606,35 @@ typedef struct mercenary_data   TBL_MER;	// [Backport]
 
 extern int lowest_gm_level;
 extern char main_chat_nick[16];
+
+// [multicore] [WORLDMETRIC] Code that runs for one map and gets hold of a unit or a part of another is counted under
+// the function it stands in (world.c). Only map.c and world.c, which define these, use the bare functions.
+#ifndef WORLD_C
+#include "../common/timer.h" // timer_cur_world
+#include "world.h"
+static inline struct block_list* world_bl(struct block_list* bl, const char* who, const char* what)
+{
+	if (bl && timer_cur_world && bl->m + 1 != timer_cur_world)
+		world_touch(bl->m, who, what);
+	return bl;
+}
+static inline void world_m(int m, const char* who, const char* what)
+{
+	if (timer_cur_world && m + 1 != timer_cur_world)
+		world_touch(m, who, what);
+}
+#define map_id2bl(id) world_bl(map_id2bl(id), __func__, "map_id2bl")
+#define map_id2sd(id) ((struct map_session_data*)world_bl((struct block_list*)map_id2sd(id), __func__, "map_id2sd"))
+#define map_charid2sd(id) ((struct map_session_data*)world_bl((struct block_list*)map_charid2sd(id), __func__, "map_charid2sd"))
+#define map_nick2sd(nick) ((struct map_session_data*)world_bl((struct block_list*)map_nick2sd(nick), __func__, "map_nick2sd"))
+#define map_foreachinarea(func, m, ...) (world_m(m, __func__, "map_foreachinarea"), map_foreachinarea(func, m, __VA_ARGS__))
+#define map_foreachinareaPC(func, m, ...) (world_m(m, __func__, "map_foreachinareaPC"), map_foreachinareaPC(func, m, __VA_ARGS__))
+#define map_foreachinmap(func, m, ...) (world_m(m, __func__, "map_foreachinmap"), map_foreachinmap(func, m, __VA_ARGS__))
+#define map_foreachinrange(func, center, ...) (world_m((center)->m, __func__, "map_foreachinrange"), map_foreachinrange(func, center, __VA_ARGS__))
+#undef map_addblock
+#undef map_delblock
+#define map_addblock(bl) (world_m((bl)->m, __func__, "map_addblock"), map_addblock_sub(bl,1))
+#define map_delblock(bl) (world_m((bl)->m, __func__, "map_delblock"), map_delblock_sub(bl,1))
+#endif
 
 #endif /* _MAP_H_ */

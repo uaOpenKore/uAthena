@@ -24,10 +24,14 @@
 
 #define TIMER_MIN_INTERVAL 50
 
-// timers
-static struct TimerData* timer_data	= NULL;
-static int timer_data_max	= 0;
-static int timer_data_num	= 0;
+// timers. [multicore] The table grows by chunks and never moves, so a timer keeps its id and its address for life:
+// a player changing maps takes its timers along (timer_unit_moved) without one field holding a timer id changing.
+#define TIMER_CHUNK_BITS 10
+#define TIMER_CHUNK (1<<TIMER_CHUNK_BITS)
+#define TIMER_CHUNK_MAX 16384 // 16M timers
+static struct TimerData* timer_chunk[TIMER_CHUNK_MAX];
+#define TD(tid) (timer_chunk[(tid)>>TIMER_CHUNK_BITS][(tid)&(TIMER_CHUNK-1)])
+static int timer_data_num	= 0; // ids given out so far (a new one is taken only when the free list is empty)
 
 // free timers
 static int* free_timer_list		= NULL;
@@ -35,18 +39,27 @@ static int free_timer_list_max	= 0;
 static int free_timer_list_pos	= 0;
 
 // timer min-heap: timer_heap[] holds tid's ordered so the soonest-to-expire
-// sits at the root (index 0). timer_data[tid].heap_pos is the back-reference to
+// sits at the root (index 0). heap_pos is the back-reference to
 // each tid's slot, so settick/delete can relocate a timer in O(log n).
 // Replaces the old O(n) insertion-sorted array (the [FlavioJS] TODO).
-static int timer_heap_num = 0;
+// [multicore] One heap per world. A world is what one core works on at a time: 0 = the server itself, m+1 = map m.
+// Login and char servers have world 0 only. world_next[] keeps the root's tick side by side for do_timer's scan.
+struct timer_world { int* heap; int num, max; };
+#define TIMER_NEVER INT64_MAX
+static struct timer_world world0;
+static struct timer_world* worlds = &world0;
+static t_tick world_next0 = TIMER_NEVER;
+static t_tick* world_next = &world_next0;
+static int worlds_num = 1;
+static int timer_total = 0;                // timers in all heaps
+int timer_cur_world = 0;                   // the world whose code runs now
+TimerWorldHook timer_world_hook = NULL;    // map-server: which world a new timer belongs to
 
 // [metrics] LOOPMETRIC (core.c): 0 off, 1 summaries, 2 summaries + events. Set from the server's main conf.
 int metrics_log = 2;
 unsigned int timer_metric_run = 0;        // timer callbacks run
 t_tick timer_metric_slow_ms = 0;           // slowest callback since timer_metric_reset_slow()
 TimerFunc timer_metric_slow_func = NULL;
-static int timer_heap_max = 0;
-static int* timer_heap = NULL;
 
 // for debug
 struct timer_func_list {
@@ -151,77 +164,125 @@ t_tick gettick(void)
 /*======================================
  * 	CORE : Timer min-heap
  *--------------------------------------*/
-/// Moves the timer at heap position pos up toward the root until the heap
-/// property holds, updating heap_pos for every timer it shifts.
-static void heap_sift_up(int pos)
+#define SOONER(a,b) (DIFF_TICK(TD(a).tick, TD(b).tick) < 0)
+#define PLACE(w,pos,tid) do { (w)->heap[pos] = (tid); TD(tid).heap_pos = (pos); } while(0)
+
+/// Moves the timer at heap position pos up toward the root until the heap property holds.
+static void heap_sift_up(struct timer_world* w, int pos)
 {
-	int tid = timer_heap[pos];
+	int tid = w->heap[pos];
 	while (pos > 0) {
 		int parent = (pos - 1) / 2;
-		if (DIFF_TICK(timer_data[tid].tick, timer_data[timer_heap[parent]].tick) >= 0)
+		if (!SOONER(tid, w->heap[parent]))
 			break; // parent already expires no later -> heap ok
-		timer_heap[pos] = timer_heap[parent];
-		timer_data[timer_heap[pos]].heap_pos = pos;
+		PLACE(w, pos, w->heap[parent]);
 		pos = parent;
 	}
-	timer_heap[pos] = tid;
-	timer_data[tid].heap_pos = pos;
+	PLACE(w, pos, tid);
 }
 
-/// Moves the timer at heap position pos down toward the leaves until the heap
-/// property holds, updating heap_pos for every timer it shifts.
-static void heap_sift_down(int pos)
+/// Moves the timer at heap position pos down toward the leaves until the heap property holds.
+static void heap_sift_down(struct timer_world* w, int pos)
 {
-	int tid = timer_heap[pos];
-	int half = timer_heap_num / 2; // first leaf index
+	int tid = w->heap[pos];
+	int half = w->num / 2; // first leaf index
 	while (pos < half) {
 		int child = 2 * pos + 1; // left child
-		if (child + 1 < timer_heap_num &&
-			DIFF_TICK(timer_data[timer_heap[child+1]].tick, timer_data[timer_heap[child]].tick) < 0)
+		if (child + 1 < w->num && SOONER(w->heap[child+1], w->heap[child]))
 			child++; // right child expires sooner
-		if (DIFF_TICK(timer_data[timer_heap[child]].tick, timer_data[tid].tick) >= 0)
+		if (!SOONER(w->heap[child], tid))
 			break; // soonest child expires no sooner -> heap ok
-		timer_heap[pos] = timer_heap[child];
-		timer_data[timer_heap[pos]].heap_pos = pos;
+		PLACE(w, pos, w->heap[child]);
 		pos = child;
 	}
-	timer_heap[pos] = tid;
-	timer_data[tid].heap_pos = pos;
+	PLACE(w, pos, tid);
 }
 
-/// Adds a timer to the heap. O(log n).
+static void world_next_update(int wi)
+{
+	world_next[wi] = worlds[wi].num ? TD(worlds[wi].heap[0]).tick : TIMER_NEVER;
+}
+
+/// Adds a timer to the heap of its world. O(log n).
 static void push_timer_heap(int tid)
 {
-	// check number of element
-	if (timer_heap_num >= timer_heap_max) {
-		if (timer_heap_max == 0) {
-			timer_heap_max = 256;
-			CREATE(timer_heap, int, 256);
-		} else {
-			timer_heap_max += 256;
-			RECREATE(timer_heap, int, timer_heap_max);
-			memset(timer_heap + (timer_heap_max - 256), 0, sizeof(int) * 256);
-		}
-	}
+	int wi = TD(tid).world;
+	struct timer_world* w = &worlds[wi];
 
-	timer_heap[timer_heap_num] = tid;
-	timer_data[tid].heap_pos = timer_heap_num;
-	timer_heap_num++;
-	heap_sift_up(timer_heap_num - 1);
+	if (w->num >= w->max) {
+		w->max = w->max ? w->max * 2 : 16;
+		RECREATE(w->heap, int, w->max);
+	}
+	w->heap[w->num] = tid;
+	heap_sift_up(w, w->num++);
+	timer_total++;
+	world_next_update(wi);
 }
 
-/// Removes and returns the soonest-to-expire timer id (the heap root). O(log n).
-static int pop_timer_heap(void)
+/// Takes the timer at position pos out of the heap of world wi. O(log n).
+static int heap_remove(int wi, int pos)
 {
-	int tid = timer_heap[0];
-	timer_data[tid].heap_pos = -1;
-	timer_heap_num--;
-	if (timer_heap_num > 0) {
-		timer_heap[0] = timer_heap[timer_heap_num];
-		timer_data[timer_heap[0]].heap_pos = 0;
-		heap_sift_down(0);
+	struct timer_world* w = &worlds[wi];
+	int tid = w->heap[pos], last = w->heap[--w->num];
+
+	TD(tid).heap_pos = -1;
+	if (pos < w->num) {
+		PLACE(w, pos, last);
+		if (pos > 0 && SOONER(last, w->heap[(pos-1)/2]))
+			heap_sift_up(w, pos);
+		else
+			heap_sift_down(w, pos);
 	}
+	timer_total--;
+	world_next_update(wi);
 	return tid;
+}
+
+/// Makes room for worlds 0..n-1. The timers already there stay where they are.
+void timer_set_worlds(int n)
+{
+	struct timer_world* w;
+	t_tick* next;
+	int i;
+
+	if (n <= worlds_num)
+		return;
+	CREATE(w, struct timer_world, n);
+	CREATE(next, t_tick, n);
+	memcpy(w, worlds, worlds_num * sizeof(*w));
+	memcpy(next, world_next, worlds_num * sizeof(*next));
+	for (i = worlds_num; i < n; i++)
+		next[i] = TIMER_NEVER;
+	if (worlds != &world0) {
+		aFree(worlds);
+		aFree(world_next);
+	}
+	worlds = w;
+	world_next = next;
+	worlds_num = n;
+}
+
+/// Moves the pending timers that want() accepts from one world to another; returns how many. Ids do not change.
+int timer_move(int from, int to, bool (*want)(struct TimerData* td, void* arg), void* arg)
+{
+	struct timer_world* w;
+	int i, n = 0, *list;
+
+	if (from == to || from < 0 || to < 0 || from >= worlds_num || to >= worlds_num || worlds[from].num == 0)
+		return 0;
+	w = &worlds[from];
+	// collected first: taking one out reorders the heap
+	CREATE(list, int, w->num);
+	for (i = 0; i < w->num; i++)
+		if (TD(w->heap[i]).func != NULL && want(&TD(w->heap[i]), arg))
+			list[n++] = w->heap[i];
+	for (i = 0; i < n; i++) {
+		heap_remove(from, TD(list[i]).heap_pos);
+		TD(list[i]).world = to;
+		push_timer_heap(list[i]);
+	}
+	aFree(list);
+	return n;
 }
 
 /*==========================
@@ -233,70 +294,49 @@ static int acquire_timer(void)
 {
 	int tid;
 
-	if (free_timer_list_pos) {
-		do {
-			tid = free_timer_list[--free_timer_list_pos];
-		} while(tid >= timer_data_num && free_timer_list_pos > 0);
-	} else
-		tid = timer_data_num;
-
-	if (tid >= timer_data_num)
-		for (tid = timer_data_num; tid < timer_data_max && timer_data[tid].type; tid++);
-	if (tid >= timer_data_num && tid >= timer_data_max)
-	{// expand timer array
-		if (timer_data_max == 0)
-		{// create timer data (1st time)
-			timer_data_max = 256;
-			CREATE(timer_data, struct TimerData, timer_data_max);
-		} else
-		{// add more timers
-			timer_data_max += 256;
-			RECREATE(timer_data, struct TimerData, timer_data_max);
-			memset(timer_data + (timer_data_max - 256), 0, sizeof(struct TimerData) * 256);
-		}
+	if (free_timer_list_pos)
+		return free_timer_list[--free_timer_list_pos];
+	tid = timer_data_num;
+	if (tid >= TIMER_CHUNK_MAX * TIMER_CHUNK) {
+		ShowFatalError("acquire_timer: %d timers in use, something adds them without end.\n", tid);
+		exit(EXIT_FAILURE);
 	}
+	if (timer_chunk[tid>>TIMER_CHUNK_BITS] == NULL)
+		CREATE(timer_chunk[tid>>TIMER_CHUNK_BITS], struct TimerData, TIMER_CHUNK);
+	timer_data_num++;
+	return tid;
+}
 
-	if (tid >= timer_data_num)
-		timer_data_num = tid + 1;
+static int timer_put(t_tick tick, TimerFunc func, intptr_t id, intptr_t data, int type, int interval)
+{
+	int tid = acquire_timer();
+	int world = timer_world_hook ? timer_world_hook(func, id) : timer_cur_world;
+	struct TimerData* td = &TD(tid);
 
+	td->tick = tick;
+	td->func = func;
+	td->id = id;
+	td->data = data;
+	td->type = type;
+	td->interval = interval;
+	td->world = world >= 0 && world < worlds_num ? world : 0;
+	push_timer_heap(tid);
 	return tid;
 }
 
 int add_timer(t_tick tick,TimerFunc func, intptr_t id, intptr_t data)
 {
-	int tid = acquire_timer();
-
-	timer_data[tid].tick	= tick;
-	timer_data[tid].func	= func;
-	timer_data[tid].id		= id;
-	timer_data[tid].data	= data;
-	timer_data[tid].type	= TIMER_ONCE_AUTODEL;
-	timer_data[tid].interval = 1000;
-	push_timer_heap(tid);
-
-	return tid;
+	return timer_put(tick, func, id, data, TIMER_ONCE_AUTODEL, 1000);
 }
 
 int add_timer_interval(t_tick tick, TimerFunc func, intptr_t id, intptr_t data, int interval)
 {
-	int tid;
-
 	if (interval < 1) {
 		ShowError("add_timer_interval : function %p(%s) has invalid interval %d!\n",
 			 (void*)func, search_timer_func_list(func), interval);
 		return -1;
 	}
-	
-	tid = acquire_timer();
-	timer_data[tid].tick	= tick;
-	timer_data[tid].func	= func;
-	timer_data[tid].id		= id;
-	timer_data[tid].data	= data;
-	timer_data[tid].type	= TIMER_INTERVAL;
-	timer_data[tid].interval = interval;
-	push_timer_heap(tid);
-
-	return tid;
+	return timer_put(tick, func, id, data, TIMER_INTERVAL, interval);
 }
 
 int delete_timer(int id, TimerFunc func)
@@ -305,15 +345,15 @@ int delete_timer(int id, TimerFunc func)
 		ShowError("delete_timer error : no such timer %d (%p(%s))\n", id, (void*)func, search_timer_func_list(func));
 		return -1;
 	}
-	if (timer_data[id].func != func) {
+	if (TD(id).func != func) {
 		ShowError("delete_timer error : function mismatch %p(%s) != %p(%s)\n",
-			 (void*)timer_data[id].func, search_timer_func_list(timer_data[id].func),
+			 (void*)TD(id).func, search_timer_func_list(TD(id).func),
 			 (void*)func, search_timer_func_list(func));
 		return -2;
 	}
-	// 
-	timer_data[id].func = NULL;
-	timer_data[id].type = TIMER_ONCE_AUTODEL;
+	// it stays in the heap without a function and is freed when its time comes
+	TD(id).func = NULL;
+	TD(id).type = TIMER_ONCE_AUTODEL;
 
 	return 0;
 }
@@ -321,8 +361,7 @@ int delete_timer(int id, TimerFunc func)
 t_tick addtick_timer(int tid, t_tick tick)
 {
 	// Doesn't adjust the timer position. Might be the root of the FIXME in settick_timer. [FlavioJS]
-	//return timer_data[tid].tick += tick;
-	return settick_timer(tid, timer_data[tid].tick+tick);
+	return settick_timer(tid, TD(tid).tick+tick);
 }
 
 //Sets the tick at which the timer triggers directly (a replacement of delete_timer + add_timer) [Skotlex]
@@ -331,87 +370,108 @@ t_tick addtick_timer(int tid, t_tick tick)
 //version was buggy - it did not reorganize the heap correctly.)
 t_tick settick_timer(int tid, t_tick tick)
 {
+	struct timer_world* w;
 	int pos;
 
-	if( timer_data[tid].tick == tick )
+	if( TD(tid).tick == tick )
 		return tick;
 
-	pos = timer_data[tid].heap_pos;
-	if( pos < 0 || pos >= timer_heap_num || timer_heap[pos] != tid )
+	w = &worlds[TD(tid).world];
+	pos = TD(tid).heap_pos;
+	if( pos < 0 || pos >= w->num || w->heap[pos] != tid )
 	{
-		ShowError("settick_timer: no such timer %d (%p(%s))\n", tid, (void*)timer_data[tid].func, search_timer_func_list(timer_data[tid].func));
+		ShowError("settick_timer: no such timer %d (%p(%s))\n", tid, (void*)TD(tid).func, search_timer_func_list(TD(tid).func));
 		return -1;
 	}
 
-	timer_data[tid].tick = tick;
+	TD(tid).tick = tick;
 	// If the new tick is sooner than the parent's, the timer rises toward the
 	// root; otherwise it may sink toward the leaves (sift_down is a no-op if it
 	// is already correctly placed).
-	if( pos > 0 && DIFF_TICK(tick, timer_data[timer_heap[(pos-1)/2]].tick) < 0 )
-		heap_sift_up(pos);
+	if( pos > 0 && SOONER(tid, w->heap[(pos-1)/2]) )
+		heap_sift_up(w, pos);
 	else
-		heap_sift_down(pos);
+		heap_sift_down(w, pos);
+	world_next_update(TD(tid).world);
 	return tick;
 }
 
 struct TimerData* get_timer(int tid)
 {
-	return &timer_data[tid];
+	return &TD(tid);
 }
 
-int do_timer(t_tick tick)
+/// Runs what is due in one world.
+static void do_timer_world(int wi, t_tick tick)
 {
-	t_tick diff = 1000; // ms to the next timer (the socket wait is cut to 1 s anyway: stallguard.h)
-	int nextmin;
+	while (world_next[wi] <= tick) {
+		int i = worlds[wi].heap[0]; // soonest-to-expire (heap root)
+		struct TimerData* td = &TD(i);
+		t_tick diff = DIFF_TICK(td->tick, tick);
 
-	while(timer_heap_num) {
-		int i = timer_heap[0]; // soonest-to-expire (heap root)
-		if ((diff = DIFF_TICK(timer_data[i].tick, tick)) > 0)
-			break;
-
-		pop_timer_heap(); // remove it from the heap
-		timer_data[i].type |= TIMER_REMOVE_HEAP;
-		if (timer_data[i].func) {
-			TimerFunc f = timer_data[i].func;
+		heap_remove(wi, 0);
+		td->type |= TIMER_REMOVE_HEAP;
+		if (td->func) {
+			TimerFunc f = td->func;
 			t_tick t0 = metrics_log ? gettick_nocache() : 0;
-			if (diff < -1000) {
-				// fired far too late: pass the current tick rather than the
-				// (long past) scheduled one, so the callback doesn't over-rewind
-				timer_data[i].func(i, tick, timer_data[i].id, timer_data[i].data);
-			} else {
-				timer_data[i].func(i, timer_data[i].tick, timer_data[i].id, timer_data[i].data);
-			}
+			timer_cur_world = wi;
+			// fired far too late: pass the current tick rather than the
+			// (long past) scheduled one, so the callback doesn't over-rewind
+			f(i, diff < -1000 ? tick : td->tick, td->id, td->data);
 			timer_metric_run++;
 			if (metrics_log) {
 				t_tick took = DIFF_TICK(gettick_nocache(), t0);
 				if (took > timer_metric_slow_ms) { timer_metric_slow_ms = took; timer_metric_slow_func = f; }
 			}
 		}
-		if (timer_data[i].type & TIMER_REMOVE_HEAP) {
-			switch(timer_data[i].type & ~TIMER_REMOVE_HEAP) {
+		if (td->type & TIMER_REMOVE_HEAP) {
+			switch(td->type & ~TIMER_REMOVE_HEAP) {
 			case TIMER_ONCE_AUTODEL:
-				timer_data[i].type = 0;
+				td->type = 0;
 				if (free_timer_list_pos >= free_timer_list_max) {
 					free_timer_list_max += 256;
 					RECREATE(free_timer_list,int,free_timer_list_max);
-					memset(free_timer_list + (free_timer_list_max - 256), 0, 256 * sizeof(int));
 				}
 				free_timer_list[free_timer_list_pos++] = i;
 				break;
 			case TIMER_INTERVAL:
-				if (DIFF_TICK(timer_data[i].tick , tick) < -1000) {
-					timer_data[i].tick = tick + timer_data[i].interval;
+				if (DIFF_TICK(td->tick , tick) < -1000) {
+					td->tick = tick + td->interval;
 				} else {
-					timer_data[i].tick += timer_data[i].interval;
+					td->tick += td->interval;
 				}
-				timer_data[i].type &= ~TIMER_REMOVE_HEAP;
+				td->type &= ~TIMER_REMOVE_HEAP;
 				push_timer_heap(i);
 				break;
 			}
 		}
 	}
+}
 
-	nextmin = diff > 1000 ? 1000 : (int)diff;
+int do_timer(t_tick tick)
+{
+	t_tick next;
+	int wi, nextmin;
+
+	// a callback may add a timer that is due already to a world that has had its turn: go round until nothing is due
+	for (;;) {
+		next = TIMER_NEVER;
+		for (wi = 0; wi < worlds_num; wi++) {
+			if (world_next[wi] <= tick)
+				do_timer_world(wi, tick);
+			if (world_next[wi] < next)
+				next = world_next[wi];
+		}
+		timer_cur_world = 0;
+		for (wi = 0; wi < worlds_num && world_next[wi] > tick; wi++)
+			if (world_next[wi] < next)
+				next = world_next[wi];
+		if (wi == worlds_num)
+			break;
+	}
+
+	// ms to the next timer (the socket wait is cut to 1 s anyway: stallguard.h)
+	nextmin = next == TIMER_NEVER || DIFF_TICK(next, tick) > 1000 ? 1000 : (int)DIFF_TICK(next, tick);
 	if (nextmin < TIMER_MIN_INTERVAL)
 		nextmin = TIMER_MIN_INTERVAL;
 	return nextmin;
@@ -420,17 +480,27 @@ int do_timer(t_tick tick)
 /// [metrics] Call cb for every pending timer of func (MOBMETRIC: respawn timers).
 void timer_foreach_func(TimerFunc func, void (*cb)(int tid, struct TimerData* td, void* arg), void* arg)
 {
-	int k;
-	for (k = 0; k < timer_heap_num; k++) {
-		int tid = timer_heap[k];
-		if (timer_data[tid].func == func)
-			cb(tid, &timer_data[tid], arg);
-	}
+	int k, wi;
+	for (wi = 0; wi < worlds_num; wi++)
+		for (k = 0; k < worlds[wi].num; k++) {
+			int tid = worlds[wi].heap[k];
+			if (TD(tid).func == func)
+				cb(tid, &TD(tid), arg);
+		}
+}
+
+/// Call cb for every pending timer.
+void timer_foreach_any(void (*cb)(int tid, struct TimerData* td, void* arg), void* arg)
+{
+	int k, wi;
+	for (wi = 0; wi < worlds_num; wi++)
+		for (k = 0; k < worlds[wi].num; k++)
+			cb(worlds[wi].heap[k], &TD(worlds[wi].heap[k]), arg);
 }
 
 int timer_live_count(void)
 {
-	return timer_heap_num;
+	return timer_total;
 }
 
 void timer_metric_reset_slow(void)
@@ -453,6 +523,7 @@ void timer_final(void)
 {
 	struct timer_func_list *tfl;
 	struct timer_func_list *next;
+	int i;
 
 	for( tfl=tfl_root; tfl != NULL; tfl = next ) {
 		next = tfl->next;	// copy next pointer
@@ -460,7 +531,15 @@ void timer_final(void)
 		aFree(tfl);
 	}
 
-	if (timer_data) aFree(timer_data);
-	if (timer_heap) aFree(timer_heap);
+	for (i = 0; i < TIMER_CHUNK_MAX && timer_chunk[i]; i++) {
+		aFree(timer_chunk[i]);
+		timer_chunk[i] = NULL;
+	}
+	for (i = 0; i < worlds_num; i++)
+		if (worlds[i].heap) aFree(worlds[i].heap);
+	if (worlds != &world0) {
+		aFree(worlds);
+		aFree(world_next);
+	}
 	if (free_timer_list) aFree(free_timer_list);
 }

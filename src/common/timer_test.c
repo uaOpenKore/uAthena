@@ -43,6 +43,12 @@ static int failures = 0;
 // fire everything by pushing the clock far ahead, in one sweep
 #define BIG 0x40000000u
 
+static bool want_low(struct TimerData* td, void* arg) { return td->id < (intptr_t)arg; }
+static bool want_odd(struct TimerData* td, void* arg) { return td->id & 1; }
+static int hook_low(TimerFunc f, intptr_t id) { return id == 999 ? 1 : 5; }
+static int soak_now, soak_n, soak_early;
+static int soak_func(int tid, t_tick tick, intptr_t id, intptr_t data) { soak_n++; if (get_timer(tid)->tick > soak_now) soak_early++; return 0; }
+
 int main(void) {
 	timer_init();
 
@@ -194,6 +200,73 @@ int main(void) {
 		CHECK(fire_n == 1 && fire_id[0] == 30, "test10: it fires 30 days later");
 		CHECK(TICK32(((t_tick)1 << 32) + 5) == 5u, "test10: TICK32 keeps the low 32 bits for the client");
 		printf("test10 (far apart): %s\n", failures==f10?"ok":"see above");
+	}
+
+	{	// test11 [multicore]: worlds - each has its heap, order holds inside one, moving keeps ids and nothing is lost
+		int f11 = failures, i, k, tids[600], n0;
+		reset();
+		timer_set_worlds(6);
+		for (i = 0; i < 600; i++) {
+			timer_cur_world = i % 6;
+			tids[i] = add_timer(1000 + (i * 7919) % 5000, rec_func, i, 0);
+		}
+		timer_cur_world = 0;
+		CHECK(timer_live_count() == 600, "test11: 600 pending");
+		n0 = timer_move(2, 4, want_low, (void*)300); // ids below 300 of world 2
+		CHECK(n0 == 50, "test11: the 50 wanted ones moved");
+		CHECK(timer_move(2, 4, want_low, (void*)300) == 0, "test11: none of them left behind");
+		for (i = k = 0; i < 600; i++) {
+			struct TimerData* td = get_timer(tids[i]);
+			int w = i % 6 == 2 && i < 300 ? 4 : i % 6;
+			if (td->id != i || td->world != w) k++;
+		}
+		CHECK(k == 0, "test11: ids and worlds are right after the move");
+		settick_timer(tids[2], 10); // a moved one, now the soonest
+		do_timer(500);
+		CHECK(fire_n == 1 && fire_id[0] == 2, "test11: settick finds a moved timer");
+		delete_timer(tids[8], rec_func);
+		do_timer(BIG);
+		CHECK(fire_n == 599, "test11: all others fired once, the deleted one not");
+		CHECK(timer_live_count() == 0, "test11: nothing pending");
+		printf("test11 (worlds): %s\n", failures==f11?"ok":"see above");
+	}
+
+	{	// test12 [multicore]: a timer added for a world whose turn has passed, due already, still fires in this call
+		int f12 = failures;
+		reset(); chain_added = 0;
+		timer_world_hook = hook_low;  // the follow-up (id 999) goes to world 1, its scheduler is in world 5
+		add_timer(100, rec_chain, 8, 150);
+		CHECK(do_timer(200) == 1000 && fire_n == 2, "test12: both fired in one call");
+		timer_world_hook = NULL;
+		printf("test12 (due in an earlier world): %s\n", failures==f12?"ok":"see above");
+	}
+
+	{	// test13 [multicore]: random adds, deletes, moves, setticks against a plain list
+		int f13 = failures, i, r, now = 1000, live[4000], ln = 0, fired = 0, dead = 0, added = 0;
+		unsigned seed = 7;
+		reset();
+		for (r = 0; r < 20000; r++) {
+			int x = rand_r(&seed) % 100;
+			if (x < 45 && ln < 4000) {
+				timer_cur_world = rand_r(&seed) % 6;
+				live[ln++] = add_timer(now + 1 + rand_r(&seed) % 3000, soak_func, added++, 0);
+				timer_cur_world = 0;
+			} else if (x < 55 && ln) {
+				i = rand_r(&seed) % ln;
+				if (get_timer(live[i])->func == soak_func) settick_timer(live[i], now + 1 + rand_r(&seed) % 3000);
+			} else if (x < 60 && ln) {
+				i = rand_r(&seed) % ln;
+				if (get_timer(live[i])->type && get_timer(live[i])->func == soak_func) { delete_timer(live[i], soak_func); dead++; }
+				live[i] = live[--ln];
+			} else if (x < 80)
+				timer_move(rand_r(&seed) % 6, rand_r(&seed) % 6, want_odd, NULL);
+			else { now += rand_r(&seed) % 200; soak_now = now; do_timer(now); for (i = 0; i < ln; ) if (!get_timer(live[i])->type) live[i] = live[--ln]; else i++; }
+		}
+		soak_now = now + 5000; do_timer(now + 5000); fired = soak_n;
+		CHECK(fired + dead == added, "test13: every timer either fired once or was deleted");
+		CHECK(soak_early == 0, "test13: none fired before its time");
+		CHECK(timer_live_count() == 0, "test13: nothing left");
+		printf("test13 (soak: %d added, %d fired, %d deleted): %s\n", added, fired, dead, failures==f13?"ok":"see above");
 	}
 
 	timer_final();
