@@ -2023,9 +2023,8 @@ int guild_idisallied(int guild_id, int guild_id2)
 		return 1;
 
 	g = guild_search(guild_id);
-
-	nullpo_retr(0, g);
-
+	if (g == NULL)
+		return 0; // its data is still on the way from the char-server: a siege asks this thousands of times a second
 
 	for(i=0;i<MAX_GUILDALLIANCE;i++)
 		if(g->alliance[i].guild_id == guild_id2) {

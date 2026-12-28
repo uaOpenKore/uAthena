@@ -3,6 +3,7 @@
 //
 //   gcc -O1 -g -fsanitize=thread   -I. -o /tmp/tsw_tsan test_send_worker.c send_worker.c -lpthread && /tmp/tsw_tsan
 //   gcc -O1 -g -fsanitize=address  -I. -o /tmp/tsw_asan test_send_worker.c send_worker.c -lpthread && /tmp/tsw_asan
+#include <pthread.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -265,6 +266,61 @@ static void t_cap(void)
 	free(buf);
 }
 
+// Test: the number of threads changes while packets flow - nothing lost, nothing reordered, no fd left behind
+static volatile int t_flip_stop;
+static void *t_flipper_reader(void *arg)
+{
+	int *fds = arg, i, bad = 0, left = 32; unsigned want[32] = {0}; static unsigned char part[32][4]; int np[32] = {0};
+	while( left > 0 && !bad )
+		for( i = 0; i < 32; i++ ) {
+			unsigned char b[8192]; ssize_t n, k;
+			if( fds[i] < 0 ) continue;
+			n = recv(fds[i], b, sizeof b, MSG_DONTWAIT);
+			if( n == 0 ) { fds[i] = -1; left--; continue; }
+			for( k = 0; k < n; k++ ) {
+				part[i][np[i]++] = b[k];
+				if( np[i] == 4 ) { unsigned v; memcpy(&v, part[i], 4); np[i] = 0; if( v != want[i]++ ) bad = 1; }
+			}
+		}
+	for( i = 0; i < 32; i++ ) if( want[i] != 20000 ) bad = 1;
+	return (void*)(long)bad;
+}
+static void t_flip(void)
+{
+	int sv[32][2], rd[32], i; unsigned n; pthread_t t; void *bad;
+	for( i = 0; i < 32; i++ ) { socketpair(AF_UNIX, SOCK_STREAM, 0, sv[i]); set_nonblock(sv[i][0]); sendworker_reset(sv[i][0]); rd[i] = sv[i][1]; }
+	pthread_create(&t, NULL, t_flipper_reader, rd);
+	for( n = 0; n < 20000; n++ ) {
+		if( n % 100 == 0 ) sendworker_set_threads(1 + (n / 100 * 7) % 5);
+		for( i = 0; i < 32; i++ ) sendworker_send(sv[i][0], (unsigned char*)&n, 4);
+	}
+	for( i = 0; i < 32; i++ ) {
+		int w; for( w = 0; w < 5000 && sendworker_qbytes(sv[i][0]); w++ ) usleep(1000);
+		sendworker_release(sv[i][0]); shutdown(sv[i][0], SHUT_WR);
+	}
+	pthread_join(t, &bad);
+	for( i = 0; i < 32; i++ ) { close(sv[i][0]); close(sv[i][1]); sendworker_reset(sv[i][0]); }
+	if( bad ) fails++;
+	printf("8. 1-5 threads, changing 200 times      : %s\n", bad ? "FAIL" : "ok");
+}
+
+static void t_decide(void)
+{
+	int hi = 0, lo = 0, n = 1, i, ok = 1;
+#define STEP(load, sec) for( i = 0; i < (sec); i++ ) n = sendworker_decide(n, 4, load, &hi, &lo)
+	STEP(79, 100); ok &= n == 1;
+	STEP(85, 2); STEP(50, 1); STEP(85, 2); ok &= n == 1;  // not 3 s in a row
+	STEP(85, 1); ok &= n == 2;
+	STEP(42, 300); ok &= n == 2;                          // what 85 % became on two threads: stays
+	STEP(38, 300); ok &= n == 2;                          // one thread would get 76 %
+	STEP(34, 59); ok &= n == 2; STEP(34, 1); ok &= n == 1;
+	STEP(95, 3); ok &= n == 2; STEP(95, 3); ok &= n == 3; STEP(95, 30); ok &= n == 4; // max
+	STEP(40, 60); ok &= n == 3; STEP(0, 1000); ok &= n == 1;
+	n = 3; hi = lo = 0; for( i = 0; i < 5; i++ ) n = sendworker_decide(n, 1, 95, &hi, &lo); ok &= n == 1; // max lowered
+	if( !ok ) fails++;
+	printf("9. when a thread is added or removed    : %s\n", ok ? "ok" : "FAIL");
+}
+
 int main(void)
 {
 	signal(SIGPIPE, SIG_IGN);  // a closed peer must not kill us (the server ignores it too)
@@ -298,6 +354,15 @@ int main(void)
 	sendworker_set_pool(0); t_pool_mix("pool off");
 	sendworker_set_pool(1); t_order(); sendworker_set_pool(0); t_many();
 	sendworker_set_pool(1); t_pool_mix("toggled");
+
+	printf("--- threads ---\n");
+	t_decide();
+	for( pass = 0; pass < 2; pass++ ) {
+		sendworker_set_coalesce(win[pass]);
+		t_flip();
+		sendworker_set_threads(4); t_order(); t_backpressure(); t_release(); t_many(); t_cap();
+	}
+	t_window();
 
 	sendworker_final();
 	printf(fails ? "\nFAILED\n" : "\nALL PASSED\n");

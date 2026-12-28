@@ -3789,6 +3789,25 @@ void set_server_type(void)
 	SERVER_TYPE = ATHENA_SERVER_MAP;
 }
 
+/// [perf] Send threads follow the load (S. 2026-12-28); once a minute a line with how busy they were.
+static int map_send_threads_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	static int threads = 1, sec = 0, sum = 0, peak = 0;
+	int load, n = sendworker_balance(battle_config.socket_send_threads_max, &load);
+	if (n != threads)
+		ShowInfo("[SENDMETRIC] send threads: %d -> %d (they were %d%% busy)\n", threads, n, load);
+	threads = n;
+	sum += load;
+	if (load > peak)
+		peak = load;
+	if (++sec >= 60) {
+		if (metrics_log)
+			ShowInfo("[SENDMETRIC] threads=%d busy_avg=%d%% busy_max=%d%%\n", threads, sum / sec, peak);
+		sec = sum = peak = 0;
+	}
+	return 0;
+}
+
 int do_init(int argc, char *argv[])
 {
 	int i;
@@ -3886,6 +3905,8 @@ int do_init(int argc, char *argv[])
 		sendworker_init();
 		sendworker_set_pool(battle_config.socket_send_pool);	// [perf 5a] recycle send buffers (default on)
 		ShowStatus("Async send worker enabled (client send() off the game loop).\n");
+		add_timer_func_list(map_send_threads_timer, "map_send_threads_timer");
+		add_timer_interval(gettick() + 1000, map_send_threads_timer, 0, 0, 1000);
 	}
 
 	// [perf] Optional larger kernel send buffer per socket (SO_SNDBUF, applied in setsocketopts);

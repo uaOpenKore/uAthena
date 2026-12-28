@@ -4114,6 +4114,7 @@ static const struct battle_data_short {
 	{ "mob_ai_active_maps_only",           &battle_config.mob_ai_active_maps_only},
 	{ "mob_active_range",                  &battle_config.mob_active_range},
 	{ "socket_async_send",                 &battle_config.socket_async_send},
+	{ "socket_send_threads_max",           &battle_config.socket_send_threads_max},
 	{ "socket_send_pool",                  &battle_config.socket_send_pool},	// [perf 5a]
 	{ "socket_async_recv",                 &battle_config.socket_async_recv},	// [rx]
 	{ "socket_async_recv_debug",           &battle_config.socket_async_recv_debug},
@@ -4615,6 +4616,7 @@ void battle_set_defaults()
 	battle_config.mob_ai_active_maps_only = 1; // [perf] default on: under 0x20, iterate mobs only on maps with players
 	battle_config.mob_active_range = 0; // 0 = legacy activation radius (AREA_SIZE*2 around a PC / range2 for the 0x20 gate)
 	battle_config.socket_async_send = 0; // [perf] default off = inline send on the game loop
+	battle_config.socket_send_threads_max = 4; // [perf] send threads, added and removed by load
 	battle_config.socket_send_pool = 1; // [perf 5a] default on = recycle send-worker buffers
 	battle_config.socket_async_recv = 0; // [rx] default off = recv and cutting on the game loop
 	battle_config.brk_peek = 1;

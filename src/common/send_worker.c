@@ -1,7 +1,10 @@
 // [perf] Off-thread socket send worker. See send_worker.h for the contract.
 //
 // Producer = game thread (sendworker_send copies bytes into an owned chunk and
-// queues it). Consumer = this thread (drains each fd's chunk FIFO via send()).
+// queues it). Consumers = 1..SW_THREADS_MAX threads that share one queue: each takes an fd,
+// drains its chunk FIFO via send() and takes the next. An fd belongs to one thread at a time
+// (in_use), so its bytes keep their order whatever the number of threads. sendworker_balance()
+// adds a thread when the running ones are busy and removes one when they are not.
 // All shared state is under g_mtx; the send() syscalls run OUTSIDE the lock so
 // the game thread is never blocked behind the kernel TCP stack. Per-fd state is
 // a stable fd-indexed array, decoupled from the session lifetime. Chunks use raw
@@ -15,7 +18,11 @@
 // (the bug the old game-loop timer coalescing caused). The window only delays when
 // to START draining freshly-queued small data; it never throttles an in-progress
 // drain.
+#ifndef _GNU_SOURCE
+#define _GNU_SOURCE // pthread_setname_np
+#endif
 #include <pthread.h>
+#include <stdint.h>
 #include <stdlib.h>
 #include <string.h>
 #include <errno.h>
@@ -136,10 +143,17 @@ static int g_ready[SW_MAX];   int g_ready_n = 0;   // fds with work to do now
 static int g_defer[SW_MAX];   int g_defer_n = 0;   // fds awaiting a deadline (coalesce / EAGAIN)
 
 static pthread_mutex_t g_mtx     = PTHREAD_MUTEX_INITIALIZER;
-static pthread_cond_t  g_work_cv = PTHREAD_COND_INITIALIZER;  // worker wakes on new work
+static pthread_cond_t  g_work_cv = PTHREAD_COND_INITIALIZER;  // idle threads: work, or a deadline to watch
+static pthread_cond_t  g_timer_cv= PTHREAD_COND_INITIALIZER;  // the timekeeper: the one thread that waits for the earliest deadline
 static pthread_cond_t  g_close_cv= PTHREAD_COND_INITIALIZER;  // close() waits for in_use to clear
-static pthread_t       g_thread;
+static pthread_t       g_thread[SW_THREADS_MAX];
+static int             g_threads = 0;       // threads running (changed by the game thread only)
+static int             g_want = 0;          // threads with a number >= this end (under g_mtx)
+static int             g_idle = 0;          // threads waiting on g_work_cv
+static int             g_timekeeper = 0;    // a thread waits on g_timer_cv, until g_timer_due
+static struct timespec g_timer_due;
 static int             g_running = 0;
+static int64_t         sw_cpu_ms[SW_THREADS_MAX]; // CPU time of each thread at the last sendworker_balance
 static int             sw_coalesce_ms = 0;  // [perf] 0/neg = off; >0 = flush window in ms (under g_mtx)
 
 void sendworker_set_coalesce(int ms)
@@ -149,7 +163,7 @@ void sendworker_set_coalesce(int ms)
 	pthread_mutex_unlock(&g_mtx);
 }
 
-// --- small time helpers (CLOCK_MONOTONIC, the clock g_work_cv waits on) -----
+// --- small time helpers (CLOCK_MONOTONIC, the clock g_timer_cv waits on) -----
 // The wall clock (CLOCK_REALTIME) can step - NTP, a VM resumed from a pause: a step back between computing a
 // deadline and waiting for it kept every deferred client packet for the size of the step.
 static struct timespec now_plus_ms(int ms)
@@ -168,6 +182,22 @@ static int ts_ge(struct timespec a, struct timespec b)  // a >= b ?
 static int ts_lt(struct timespec a, struct timespec b)  // a < b ?
 {
 	return a.tv_sec != b.tv_sec ? a.tv_sec < b.tv_sec : a.tv_nsec < b.tv_nsec;
+}
+
+// caller holds g_mtx; g_ready got work: wake one thread, if any sleeps
+static void wake_ready(void)
+{
+	if( g_idle > 0 )       pthread_cond_signal(&g_work_cv);
+	else if( g_timekeeper ) pthread_cond_signal(&g_timer_cv);
+}
+
+// caller holds g_mtx; a deadline was added: somebody must watch it, and not sleep past it
+static void wake_defer(struct timespec due)
+{
+	if( g_timekeeper ) {
+		if( ts_lt(due, g_timer_due) ) pthread_cond_signal(&g_timer_cv);
+	} else if( g_idle > 0 )
+		pthread_cond_signal(&g_work_cv);
 }
 
 // caller holds g_mtx
@@ -214,12 +244,13 @@ static void sched_fd(int fd)
 {
 	if( sw_coalesce_ms <= 0 || qbytes_of(fd) >= SW_COALESCE_BYTES ) {
 		ready_push(fd);
+		wake_ready();
 	} else {
 		sw[fd].defer_backlog = 0;
 		sw[fd].due = now_plus_ms(sw_coalesce_ms);
 		defer_add(fd);
+		wake_defer(sw[fd].due);
 	}
-	pthread_cond_signal(&g_work_cv);
 }
 
 static void free_chain(struct sw_chunk *c)
@@ -227,23 +258,28 @@ static void free_chain(struct sw_chunk *c)
 	while( c ) { struct sw_chunk *d = c; c = c->next; chunk_free(d); }
 }
 
-static void *sw_main(void *unused)
+static void *sw_main(void *arg)
 {
-	(void)unused;
+	int me = (int)(intptr_t)arg;
 	pthread_mutex_lock(&g_mtx);
 	while( 1 )
 	{
-		while( g_running && g_ready_n == 0 )
+		while( g_running && me < g_want && g_ready_n == 0 )
 		{
-			if( g_defer_n > 0 ) {
+			if( g_defer_n > 0 && !g_timekeeper ) {
 				// sleep until the earliest deferred deadline (no busy-spin), then
 				// promote every fd whose coalesce window / EAGAIN retry has elapsed.
-				struct timespec ts = sw[g_defer[0]].due, now;
+				struct timespec now;
 				int k, r, w = 0;
+				g_timer_due = sw[g_defer[0]].due;
 				for( k = 1; k < g_defer_n; k++ )
-					if( ts_lt(sw[g_defer[k]].due, ts) ) ts = sw[g_defer[k]].due;
-				pthread_cond_timedwait(&g_work_cv, &g_mtx, &ts);
+					if( ts_lt(sw[g_defer[k]].due, g_timer_due) ) g_timer_due = sw[g_defer[k]].due;
+				g_timekeeper = 1;
+				pthread_cond_timedwait(&g_timer_cv, &g_mtx, &g_timer_due);
+				g_timekeeper = 0;
 				clock_gettime(CLOCK_MONOTONIC, &now);
+				if( ts_lt(now, g_timer_due) )
+					continue; // woken for something else: ready work, an earlier deadline, the end
 				for( r = 0; r < g_defer_n; r++ ) {
 					int dfd = g_defer[r];
 					if( ts_ge(now, sw[dfd].due) ) {
@@ -256,10 +292,17 @@ static void *sw_main(void *unused)
 				}
 				g_defer_n = w;
 			} else {
+				g_idle++;
 				pthread_cond_wait(&g_work_cv, &g_mtx);
+				g_idle--;
 			}
 		}
-		if( !g_running && g_ready_n == 0 )
+		// what this thread leaves behind (more ready fds, a deadline nobody watches) goes to a sleeping one
+		if( g_ready_n > (me < g_want ? 1 : 0) )
+			wake_ready();
+		else if( g_idle > 0 && g_defer_n > 0 && !g_timekeeper )
+			pthread_cond_signal(&g_work_cv);
+		if( g_running ? me >= g_want : g_ready_n == 0 )
 			break;
 
 		{
@@ -268,8 +311,8 @@ static void *sw_main(void *unused)
 			int eagain = 0, dead = 0, coalesce;
 			size_t taken = 0, left = 0;
 			sw[fd].in_ready = 0;
-			if( sw[fd].closing || sw[fd].head == NULL )
-				continue;
+			if( sw[fd].closing || sw[fd].head == NULL || sw[fd].in_use )
+				continue; // in_use: the thread that sends it looks at the queue again when it is done
 
 			// check out the whole queue and send it outside the lock
 			list = sw[fd].head;
@@ -335,6 +378,7 @@ static void *sw_main(void *unused)
 				sw[fd].defer_backlog = 1;
 				sw[fd].due = now_plus_ms(SW_RETRY_MS);
 				defer_add(fd);
+				wake_defer(sw[fd].due);
 			} else {
 				if( rem )
 					free_chain(rem);
@@ -390,7 +434,7 @@ int sendworker_send(int fd, const unsigned char *buf, size_t len)
 		if( !sw[fd].defer_backlog && qbytes_of(fd) >= SW_COALESCE_BYTES ) {
 			defer_remove(fd);
 			ready_push(fd);
-			pthread_cond_signal(&g_work_cv);
+			wake_ready();
 		}
 	} else {
 		sched_fd(fd);
@@ -458,20 +502,98 @@ void sendworker_init(void)
 	pthread_condattr_t ca;
 	pthread_mutex_lock(&g_mtx);
 	if( g_running ) { pthread_mutex_unlock(&g_mtx); return; }
-	// the deadlines are CLOCK_MONOTONIC: so must be the clock the worker's timed wait uses (the default is
-	// CLOCK_REALTIME). Nothing waits on g_work_cv yet.
+	// the deadlines are CLOCK_MONOTONIC: so must be the clock the timed wait uses (the default is
+	// CLOCK_REALTIME). Nothing waits on g_timer_cv yet.
 	pthread_condattr_init(&ca);
 	pthread_condattr_setclock(&ca, CLOCK_MONOTONIC);
-	pthread_cond_destroy(&g_work_cv);
-	pthread_cond_init(&g_work_cv, &ca);
+	pthread_cond_destroy(&g_timer_cv);
+	pthread_cond_init(&g_timer_cv, &ca);
 	pthread_condattr_destroy(&ca);
 	g_running = 1;
+	g_want = 0;
 	pthread_mutex_unlock(&g_mtx);
-	if( pthread_create(&g_thread, NULL, sw_main, NULL) != 0 ) {
+	if( !sendworker_set_threads(1) ) {
 		pthread_mutex_lock(&g_mtx);
 		g_running = 0;
 		pthread_mutex_unlock(&g_mtx);
 	}
+}
+
+int sendworker_set_threads(int n)
+{
+	if( n < 1 ) n = 1;
+	if( n > SW_THREADS_MAX ) n = SW_THREADS_MAX;
+	if( !g_running )
+		return 0;
+	while( g_threads < n ) {
+		pthread_mutex_lock(&g_mtx);
+		g_want = g_threads + 1;
+		pthread_mutex_unlock(&g_mtx);
+		if( pthread_create(&g_thread[g_threads], NULL, sw_main, (void*)(intptr_t)g_threads) != 0 ) {
+			pthread_mutex_lock(&g_mtx);
+			g_want = g_threads;
+			pthread_mutex_unlock(&g_mtx);
+			break;
+		}
+#ifdef __linux__
+		pthread_setname_np(g_thread[g_threads], "map-send");
+#endif
+		sw_cpu_ms[g_threads++] = 0;
+	}
+	if( g_threads > n ) {
+		pthread_mutex_lock(&g_mtx);
+		g_want = n;
+		pthread_cond_broadcast(&g_work_cv);
+		pthread_cond_broadcast(&g_timer_cv);
+		pthread_mutex_unlock(&g_mtx);
+		while( g_threads > n ) // it finishes the fd it is at, no more
+			pthread_join(g_thread[--g_threads], NULL);
+	}
+	return g_threads;
+}
+
+int sendworker_decide(int n, int max, int load, int *hi, int *lo)
+{
+	int low = SW_LOAD_AFTER * (n - 1) / n; // what one thread less would have to carry stays under SW_LOAD_AFTER
+	if( low > SW_LOAD_LOW ) low = SW_LOAD_LOW;
+	*hi = load >= SW_LOAD_HIGH ? *hi + 1 : 0;
+	*lo = load <= low ? *lo + 1 : 0;
+	if( n > max || (n > 1 && *lo >= SW_LOW_SEC) ) { *hi = *lo = 0; return n - 1; }
+	if( n < max && *hi >= SW_HIGH_SEC )           { *hi = *lo = 0; return n + 1; }
+	return n;
+}
+
+int sendworker_balance(int max, int *load)
+{
+	static int64_t last = 0;
+	static int hi = 0, lo = 0;
+	struct timespec ts;
+	int64_t now, cpu = 0;
+	int i, n = g_threads;
+	*load = 0;
+	if( n == 0 )
+		return 0;
+	if( max < 1 ) max = 1;
+	if( max > SW_THREADS_MAX ) max = SW_THREADS_MAX;
+	clock_gettime(CLOCK_MONOTONIC, &ts);
+	now = (int64_t)ts.tv_sec * 1000 + ts.tv_nsec / 1000000;
+	for( i = 0; i < n; i++ ) {
+		clockid_t id;
+		int64_t c;
+		if( pthread_getcpuclockid(g_thread[i], &id) != 0 || clock_gettime(id, &ts) != 0 )
+			continue;
+		c = (int64_t)ts.tv_sec * 1000 + ts.tv_nsec / 1000000;
+		cpu += c - sw_cpu_ms[i];
+		sw_cpu_ms[i] = c;
+	}
+	if( last != 0 && now > last ) {
+		*load = (int)(cpu * 100 / (now - last) / n);
+		i = sendworker_decide(n, max, *load, &hi, &lo);
+		if( i != n )
+			sendworker_set_threads(i);
+	}
+	last = now;
+	return g_threads;
 }
 
 void sendworker_final(void)
@@ -481,8 +603,10 @@ void sendworker_final(void)
 	if( !g_running ) { pthread_mutex_unlock(&g_mtx); return; }
 	g_running = 0;
 	pthread_cond_broadcast(&g_work_cv);
+	pthread_cond_broadcast(&g_timer_cv);
 	pthread_mutex_unlock(&g_mtx);
-	pthread_join(g_thread, NULL);
+	while( g_threads > 0 )
+		pthread_join(g_thread[--g_threads], NULL);
 	for( i = 0; i < SW_MAX; i++ ) {
 		free_chain(sw[i].head);
 		sw[i].head = sw[i].tail = NULL;
@@ -490,5 +614,5 @@ void sendworker_final(void)
 	}
 	g_ready_n = 0;
 	g_defer_n = 0;
-	pool_drain();   // [perf 5a] worker is joined; release recycled buffers
+	pool_drain();   // [perf 5a] the threads are joined; release recycled buffers
 }
