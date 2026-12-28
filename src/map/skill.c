@@ -2511,9 +2511,9 @@ int skill_attack (int attack_type, struct block_list* src, struct block_list *ds
  *  ffff=Rgp\
  *  0	=\?B0
  *------------------------------------------*/
-static int skill_area_temp[8];
-static int skill_unit_temp[64];	/* For storing skill_unit ids as players move in/out of them. [Skotlex] */
-static int skill_unit_index=0;	//Well, yeah... am too lazy to pass pointers around :X
+static WORLD_LOCAL int skill_area_temp[8];
+static WORLD_LOCAL int skill_unit_temp[64];	/* For storing skill_unit ids as players move in/out of them. [Skotlex] */
+static WORLD_LOCAL int skill_unit_index=0;	//Well, yeah... am too lazy to pass pointers around :X
 typedef int (*SkillFunc)(struct block_list *, struct block_list *, int, int, t_tick, int);
 int skill_area_sub (struct block_list *bl, va_list ap)
 {
@@ -7615,7 +7615,7 @@ int skill_dance_overlap(struct skill_unit *unit, int flag)
 #define skill_dance_switch(unit, group, flag) (((group)->state.song_dance&0x1 && (unit)->val2&UF_ENSEMBLE)?skill_dance_switch_sub(unit, group, flag):0)
 static int skill_dance_switch_sub(struct skill_unit *unit, struct skill_unit_group *group, int flag)
 {
-	static struct skill_unit_group original, dissonance, uglydance, *group2;
+	static WORLD_LOCAL struct skill_unit_group original, dissonance, uglydance, *group2;
 
 	if (flag&2) { //initialize
 		memset(&dissonance, 0, sizeof(dissonance));
@@ -8970,8 +8970,8 @@ static int skill_check_condition_char_sub (struct block_list *bl, va_list ap)
  *------------------------------------------*/
 int skill_check_pc_partner (struct map_session_data *sd, int skill_id, int* skill_lv, int range, int cast_flag)
 {
-	static int c=0;
-	static int p_sd[2] = { 0, 0 };
+	static WORLD_LOCAL int c=0;
+	static WORLD_LOCAL int p_sd[2] = { 0, 0 };
 	int i;
 
 	if (!battle_config.player_skill_partner_check ||

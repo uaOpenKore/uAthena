@@ -29,8 +29,8 @@ struct tmp_path { short x,y,dist,before,cost,flag; unsigned int gen;}; // [perf]
 // (add_path / the start cell reset it on first touch). The single-threaded map loop makes a static
 // safe (path_search_real never re-enters). Behaviour-identical to the memset version; the full
 // memset only runs once when the 32-bit generation counter wraps.
-static struct tmp_path path_tp[MAX_WALKPATH*MAX_WALKPATH];
-static unsigned int path_gen = 0;
+static WORLD_LOCAL struct tmp_path path_tp[MAX_WALKPATH*MAX_WALKPATH];
+static WORLD_LOCAL unsigned int path_gen = 0;
 
 const char walk_choices [3][3] =
 {

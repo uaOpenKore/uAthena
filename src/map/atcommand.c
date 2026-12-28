@@ -675,9 +675,9 @@ static AtCommandInfo atcommand_info[] = {
 /*=========================================
  * Generic variables
  *-----------------------------------------*/
-char atcmd_output[200];
-char atcmd_player_name[100];
-char atcmd_temp[100];
+WORLD_LOCAL char atcmd_output[200];
+WORLD_LOCAL char atcmd_player_name[100];
+WORLD_LOCAL char atcmd_temp[100];
 
 /*==========================================
  * estr_lower (replace strlwr, non ANSI function that doesn't exist in all C compilator)
@@ -821,7 +821,7 @@ static bool command_crosses(CommandProc proc)
 	return false;
 }
 
-static bool command_typed; // by the player, not run by a script: a script goes on at once and expects it done
+static WORLD_LOCAL bool command_typed; // by the player, not run by a script: a script goes on at once and expects it done
 
 AtCommandType is_atcommand_sub(const int fd, struct map_session_data* sd, const char* str, int gmlvl)
 {
@@ -5959,7 +5959,7 @@ char* txt_time(unsigned int duration)
 {
 	int days, hours, minutes, seconds;
 	char temp[256];
-	static char temp1[256];
+	static WORLD_LOCAL char temp1[256];
 
 	memset(temp, '\0', sizeof(temp));
 	memset(temp1, '\0', sizeof(temp1));

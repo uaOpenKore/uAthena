@@ -497,8 +497,8 @@ enum {
 #define BREAK_NECK     0x20 // current attack does 2x damage, inflicts 'bleeding' for 30 seconds
 #define BREAK_FLAGS    ( BREAK_ANKLE | BREAK_WRIST | BREAK_KNEE | BREAK_SHOULDER | BREAK_WAIST | BREAK_NECK )
 
-extern int current_equip_item_index;
-extern int current_equip_card_id;
+extern WORLD_LOCAL int current_equip_item_index;
+extern WORLD_LOCAL int current_equip_card_id;
 
 extern int percentrefinery[5][MAX_REFINE+1]; //The last slot always has a 0% success chance [Skotlex]
 

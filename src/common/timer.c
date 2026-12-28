@@ -52,9 +52,9 @@ static t_tick world_next0 = TIMER_NEVER;
 static t_tick* world_next = &world_next0;
 static int worlds_num = 1;
 static int timer_total = 0;                // timers in all heaps
-int timer_cur_world = 0;                   // the world whose code runs now
-TimerFunc timer_cur_func = NULL;            // the callback that runs now, NULL outside of do_timer
-void (*timer_after_hook)(void) = NULL;     // set only while there is something to do after a callback
+WORLD_LOCAL int timer_cur_world = 0;                   // the world whose code runs now
+WORLD_LOCAL TimerFunc timer_cur_func = NULL;            // the callback that runs now, NULL outside of do_timer
+WORLD_LOCAL void (*timer_after_hook)(void) = NULL;     // set only while there is something to do after a callback
 bool (*timer_round_hook)(void) = NULL;
 TimerWorldHook timer_world_hook = NULL;    // map-server: which world a new timer belongs to
 

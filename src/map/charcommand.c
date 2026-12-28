@@ -121,7 +121,7 @@ int get_charcommand_level(const CharCommandType type)
 	return 100; // 100: command can not be used
 }
 
-static bool charcommand_typed; // [multicore] see command_typed in atcommand.c
+static WORLD_LOCAL bool charcommand_typed; // [multicore] see command_typed in atcommand.c
 
 CharCommandType
 is_charcommand_sub(const int fd, struct map_session_data* sd, const char* str, int gmlvl) {

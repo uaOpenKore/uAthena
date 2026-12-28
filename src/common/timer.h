@@ -57,15 +57,15 @@ struct TimerData {
 // [multicore] worlds: 0 = the server itself, m+1 = map m (see timer.c)
 typedef int (*TimerWorldHook)(TimerFunc func, intptr_t id);
 extern TimerWorldHook timer_world_hook;
-extern int timer_cur_world;
-extern TimerFunc timer_cur_func;
+extern WORLD_LOCAL int timer_cur_world;
+extern WORLD_LOCAL TimerFunc timer_cur_func;
 void timer_set_worlds(int n);
 int timer_move(int from, int to, bool (*want)(struct TimerData* td, void* arg), void* arg);
 // The two halves of a move. Between them the timers are in no heap: they do not run, may be deleted or set anew.
 int* timer_take(int from, int* count, bool (*want)(struct TimerData* td, void* arg), void* arg); // aFree the list
 void timer_give(int to, const int* tids, int count);
 // after a callback, and before every round of the worlds (map-server: players on their way between maps)
-extern void (*timer_after_hook)(void);
+extern WORLD_LOCAL void (*timer_after_hook)(void);
 extern bool (*timer_round_hook)(void); // true = it did something, look at the heaps again
 
 

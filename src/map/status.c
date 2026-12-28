@@ -57,8 +57,8 @@ static int atkmods[3][MAX_WEAPON_TYPE];	// ATKTCYC(size_fix.txt)
 static char job_bonus[MAX_PC_CLASS][MAX_LEVEL];
 
 static struct status_data dummy_status;
-int current_equip_item_index; //Contains inventory index of an equipped item. To pass it into the EQUP_SCRIPT [Lupus]
-int current_equip_card_id; //To prevent card-stacking (from jA) [Skotlex]
+WORLD_LOCAL int current_equip_item_index; //Contains inventory index of an equipped item. To pass it into the EQUP_SCRIPT [Lupus]
+WORLD_LOCAL int current_equip_card_id; //To prevent card-stacking (from jA) [Skotlex]
 //we need it for new cards 15 Feb 2005, to check if the combo cards are insrerted into the CURRENT weapon only
 //to avoid cards exploits
 
@@ -1731,7 +1731,7 @@ int status_refine_chance(int wlv, int refine)
 /*==========================================
  * The parts of status_calc_pc, in the order they run. All of them work on base_status (`status`).
  *------------------------------------------*/
-static int calc_pc_depth = 0; //Check for recursive call preemption. [Skotlex]
+static WORLD_LOCAL int calc_pc_depth = 0; //Check for recursive call preemption. [Skotlex]
 
 // Everything the equipment, cards and skills will add up again
 static void calc_pc_clear(struct map_session_data *sd, struct status_data *status)

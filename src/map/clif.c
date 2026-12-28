@@ -53,7 +53,7 @@ static void clif_brk_live(struct block_list* bl, int type, int x, int y, int tx,
 // [attack] "acc=<aid> cid=<cid> name='<name>'" of a session, "-" before its login
 static const char* clif_attack_who(struct map_session_data* sd)
 {
-	static char who[96];
+	static WORLD_LOCAL char who[96];
 	if (sd == NULL)
 		return "-";
 	snprintf(who, sizeof(who), "acc=%d cid=%d name='%s'", sd->status.account_id, sd->status.char_id, sd->status.name);

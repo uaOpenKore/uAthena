@@ -1569,7 +1569,9 @@ extern char *map_server_dns;
 
 #include <mysql.h>
 
-extern char tmp_sql[65535];
+extern WORLD_LOCAL char tmp_sql[65535];
+void map_thread_init(void);
+void map_thread_final(void);
 
 extern int db_use_sqldbs;
 extern MYSQL mmysql_handle;

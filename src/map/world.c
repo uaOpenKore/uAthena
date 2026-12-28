@@ -151,8 +151,8 @@ void world_unit_moved(struct block_list* bl, int old_m)
  * A player between two maps (world.h)
  *------------------------------------------*/
 // Players the world that runs now has sent away, until its callback is over.
-static struct mail* leaving;
-static int leaving_num, leaving_max;
+static WORLD_LOCAL struct mail* leaving;
+static WORLD_LOCAL int leaving_num, leaving_max;
 
 // The queue of every world. A second core will put a lock around each.
 // An entry is a player that comes (f = NULL) or a message for one that should be there.
@@ -610,8 +610,8 @@ int world_strays(struct block_list* bl)
 #define TOUCH_MAX 512
 static struct touch { const char *who, *what; TimerFunc in; unsigned int n; } touches[TOUCH_MAX];
 static unsigned int touch_lost;
-static unsigned int touch_run; // timer_metric_run at the last one
-static TimerFunc touch_func;
+static WORLD_LOCAL unsigned int touch_run; // timer_metric_run at the last one
+static WORLD_LOCAL TimerFunc touch_func;
 
 void world_packet_over(void)
 {

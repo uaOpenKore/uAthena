@@ -64,7 +64,7 @@
 #include "autotrade.h"
 #include "../common/attacklog.h"
 
-char tmp_sql[65535]="";
+WORLD_LOCAL char tmp_sql[65535]="";
 char default_codepage[32] = "";
 
 int map_server_port = 3306;
@@ -142,12 +142,28 @@ static struct block_list *objects[MAX_FLOORITEM];
 static int first_free_object_id=0,last_object_id=0;
 
 #define block_free_max 1048576
-struct block_list *block_free[block_free_max];
-static int block_free_count = 0, block_free_lock = 0;
+static WORLD_LOCAL struct block_list **block_free; // map_thread_init
+static WORLD_LOCAL int block_free_count = 0, block_free_lock = 0;
 
 #define BL_LIST_MAX 1048576
-static struct block_list *bl_list[BL_LIST_MAX];
-static int bl_list_count = 0;
+static WORLD_LOCAL struct block_list **bl_list;
+static WORLD_LOCAL int bl_list_count = 0;
+
+/// Every thread that runs maps calls it first. The lists are too big for thread storage, which counts as stack.
+void map_thread_init(void)
+{
+	if (bl_list)
+		return;
+	CREATE(block_free, struct block_list*, block_free_max);
+	CREATE(bl_list, struct block_list*, BL_LIST_MAX);
+}
+
+void map_thread_final(void)
+{
+	if (block_free) aFree(block_free);
+	if (bl_list) aFree(bl_list);
+	block_free = bl_list = NULL;
+}
 
 struct map_data map[MAX_MAP_PER_SERVER];
 int map_num = 0;
@@ -2023,8 +2039,8 @@ static int map_getallpc_sub(DBKey key,void * data,va_list ap)
  *------------------------------------------*/
 struct map_session_data** map_getallusers(int *users)
 {
-	static struct map_session_data **all_sd=NULL;
-	static unsigned int all_count = 0;
+	static WORLD_LOCAL struct map_session_data **all_sd=NULL;
+	static WORLD_LOCAL unsigned int all_count = 0;
 
 	if (users == NULL)
 	{	//Free up data
@@ -3744,6 +3760,7 @@ void do_final(void)
 
     map_sql_close();
 	rx_final(); // [rx] S10: the sessions are closed; before socket_final (K9)
+	map_thread_final();
 	ShowStatus("Successfully terminated.\n");
 }
 
@@ -3824,6 +3841,7 @@ int do_init(int argc, char *argv[])
 	GC_enable_incremental();
 #endif
 
+	map_thread_init();
 	INTER_CONF_NAME="conf/inter_athena.conf";
 	LOG_CONF_NAME="conf/log_athena.conf";
 	MAP_CONF_NAME = "conf/map_athena.conf";

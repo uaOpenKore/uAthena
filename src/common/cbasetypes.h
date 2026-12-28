@@ -257,4 +257,7 @@ typedef char bool;
 // length of a static array
 #define ARRAYLENGTH(A) ( sizeof(A)/sizeof((A)[0]) )
 
+// [multicore] Scratch of the code that runs now (a buffer, a depth, a list being gone over): every core its own.
+#define WORLD_LOCAL __thread
+
 #endif /* _CBASETYPES_H_ */

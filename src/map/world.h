@@ -11,9 +11,6 @@
 struct block_list;
 struct map_session_data;
 
-// A variable that belongs to the code of the map that runs now, not to the server.
-#define WORLD_LOCAL __thread
-
 // How a player changes maps. pc_setpos sets the new place at once (the script or the skill that did it reads it),
 // takes the player off the old map and calls world_leave. The old map still owns the player until the callback or the
 // packet that runs now is over; then it packs the timers and the sleeping scripts and puts the player into the queue

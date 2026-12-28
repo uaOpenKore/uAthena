@@ -567,7 +567,7 @@ int pc_autoloot_paid(struct map_session_data* sd, const char* arg, char* out, si
 // " See @playtime, buy more with @buyplaytime <minutes> (N zeny a minute)." for the warnings, "" when buying is off
 static const char* pc_playlimit_hint(struct map_session_data* sd, bool see)
 {
-	static char hint[224];
+	static WORLD_LOCAL char hint[224];
 	int price = pc_playlimit_price(sd);
 	if (price <= 0)
 		return see ? " See @playtime." : "";

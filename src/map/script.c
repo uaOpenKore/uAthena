@@ -228,10 +228,10 @@ const char* parse_syntax_close_sub(const char *p,int *flag);
 const char* parse_syntax(const char *p);
 static int parse_syntax_for_flag = 0;
 
-extern int current_equip_item_index; //for New CARS Scripts. It contains Inventory Index of the EQUIP_SCRIPT caller item. [Lupus]
-int potion_flag=0; //For use on Alchemist improved potions/Potion Pitcher. [Skotlex]
-int potion_hp=0, potion_per_hp=0, potion_sp=0, potion_per_sp=0;
-int potion_target=0;
+extern WORLD_LOCAL int current_equip_item_index; //for New CARS Scripts. It contains Inventory Index of the EQUIP_SCRIPT caller item. [Lupus]
+WORLD_LOCAL int potion_flag=0; //For use on Alchemist improved potions/Potion Pitcher. [Skotlex]
+WORLD_LOCAL int potion_hp=0, potion_per_hp=0, potion_sp=0, potion_per_sp=0;
+WORLD_LOCAL int potion_target=0;
 
 #if !defined(TXT_ONLY) && defined(MAPREGSQL)
 // [zBuffer] SQL Mapreg Saving/Loading Database Declaration
