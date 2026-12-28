@@ -387,31 +387,27 @@ int guild_payexp_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	return 0;
 }
 
-//Taken from party_send_xy_timer_sub. [Skotlex]
-int guild_send_xy_timer_sub(DBKey key,void *data,va_list ap)
+// [multicore] every map shows the moves of its own guild members (party_send_xy_map)
+static void guild_send_xy_map(struct map_session_data* unused, void* data)
 {
-	struct guild *g=(struct guild *)data;
-	int i;
+	int i, n;
+	struct map_session_data** pl = world_people(&n);
 
-	nullpo_retr(0, g);
-
-	for(i=0;i<g->max_member;i++){
-		struct map_session_data *sd;
-		if((sd=g->member[i].sd)!=NULL){
-			if(sd->guild_x!=sd->bl.x || sd->guild_y!=sd->bl.y){
-				clif_guild_xy(sd);
-				sd->guild_x=sd->bl.x;
-				sd->guild_y=sd->bl.y;
-			}
+	for (i = 0; i < n; i++) {
+		struct map_session_data* sd = pl[i];
+		if (!sd->status.guild_id || !sd->state.auth || sd->state.waitingdisconnect || guild_search(sd->status.guild_id) == NULL)
+			continue;
+		if (sd->guild_x != sd->bl.x || sd->guild_y != sd->bl.y) {
+			clif_guild_xy(sd);
+			sd->guild_x = sd->bl.x;
+			sd->guild_y = sd->bl.y;
 		}
 	}
-	return 0;
 }
 
-//Code from party_send_xy_timer [Skotlex]
 static int guild_send_xy_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	guild_db->foreach(guild_db,guild_send_xy_timer_sub,tick);
+	world_send_all(guild_send_xy_map, "", 1);
 	return 0;
 }
 

@@ -433,6 +433,80 @@ int clif_send_sub(struct block_list *bl, va_list ap)
 /*==========================================
  *
  *------------------------------------------*/
+// [multicore] A packet for a client of another map goes there first: only the map a player is on writes to it.
+struct sent { int len; uint8 buf[1]; };
+
+static void clif_send_arrived(struct map_session_data* sd, void* data)
+{
+	struct sent* p = (struct sent*)data;
+	int fd;
+
+	if (sd == NULL || (fd = sd->fd) <= 0 || session[fd] == NULL || packet_db[sd->packet_ver][RBUFW(p->buf,0)].len == 0)
+		return; // the packet must exist for the client version
+	WFIFOHEAD(fd,p->len);
+	memcpy(WFIFOP(fd,0), p->buf, p->len); clif_chat_utf8fix(fd);
+	WFIFOSET(fd,p->len);
+}
+
+static void clif_send_to(struct map_session_data* sd, const uint8* buf, int len)
+{
+	struct sent* p;
+
+	if (sd->fd <= 0)
+		return;
+	p = (struct sent*)aMalloc(sizeof(*p) + len);
+	p->len = len;
+	memcpy(p->buf, buf, len);
+	world_send(sd, clif_send_arrived, p);
+}
+
+/// To the players of the whole server (or of one map) that a rule picks; every map looks at its own.
+struct sent_all { enum send_target type; int value, skip_id, len; uint8 buf[1]; };
+enum { SENT_PARTYSPY = -1, SENT_GUILDSPY = -2 };
+
+static void clif_send_people(struct map_session_data* unused, void* data)
+{
+	struct sent_all* p = (struct sent_all*)data;
+	int i, n, fd;
+	struct map_session_data** pl = world_people(&n);
+
+	for (i = 0; i < n; i++) {
+		struct map_session_data* sd = pl[i];
+		if ((fd = sd->fd) <= 0 || session[fd] == NULL || !sd->state.auth || sd->bl.id == p->skip_id)
+			continue;
+		if (packet_db[sd->packet_ver][RBUFW(p->buf,0)].len == 0)
+			continue; // packet must exist for the client version
+		switch ((int)p->type) {
+		case CHAT_MAINCHAT: if (!sd->state.mainchat) continue; break;
+		case DUEL: if (sd->duel_group != p->value) continue; break;
+		case SENT_PARTYSPY: if (sd->partyspy != p->value) continue; break;
+		case SENT_GUILDSPY: if (sd->guildspy != p->value) continue; break;
+		default: break;
+		}
+		WFIFOHEAD(fd,p->len);
+		memcpy(WFIFOP(fd,0), p->buf, p->len); clif_chat_utf8fix(fd);
+		WFIFOSET(fd,p->len);
+	}
+}
+
+/// m = -1: the whole server
+static void clif_send_all(const uint8* buf, int len, int type, int m, int value, int skip_id)
+{
+	size_t size = sizeof(struct sent_all) + len;
+	struct sent_all* p = (struct sent_all*)aMalloc(size);
+
+	p->type = (enum send_target)type;
+	p->value = value;
+	p->skip_id = skip_id;
+	p->len = len;
+	memcpy(p->buf, buf, len);
+	if (m < 0)
+		world_send_all(clif_send_people, p, size);
+	else
+		world_send_map(m, clif_send_people, p, size);
+	aFree(p);
+}
+
 int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target type)
 {
 	int i;
@@ -451,30 +525,10 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 
 	switch(type) {
 	case ALL_CLIENT: //All player clients.
-		for (i = 0; i < fd_max; i++) {
-			if (session[i] && session[i]->func_parse == clif_parse &&
-				(sd = (struct map_session_data *)session[i]->session_data) != NULL&&
-				sd->state.auth) {
-				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-					WFIFOHEAD(i, len);
-					memcpy(WFIFOP(i,0), buf, len); clif_chat_utf8fix(i);
-					WFIFOSET(i,len);
-				}
-			}
-		}
+		clif_send_all(buf, len, type, -1, 0, 0);
 		break;
 	case ALL_SAMEMAP: //All players on the same map
-		for(i = 0; i < fd_max; i++) {
-			if (session[i] && session[i]->func_parse == clif_parse &&
-				(sd = (struct map_session_data*)session[i]->session_data) != NULL &&
-				sd->state.auth && sd->bl.m == bl->m) {
-				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-					WFIFOHEAD(i,len);
-					memcpy(WFIFOP(i,0), buf, len); clif_chat_utf8fix(i);
-					WFIFOSET(i,len);
-				}
-			}
-		}
+		clif_send_all(buf, len, type, bl->m, 0, 0);
 		break;
 	case AREA:
 	case AREA_WOSC:
@@ -523,16 +577,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 		}
 		break;
 	case CHAT_MAINCHAT: //[LuzZza]
-		for(i=1; i<fd_max; i++) {
-			if (session[i] && session[i]->func_parse == clif_parse &&
-				(sd = (struct map_session_data*)session[i]->session_data) != NULL &&
-				sd->state.mainchat && (fd=sd->fd))
-			{
-				WFIFOHEAD(fd,len);
-				memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
-				WFIFOSET(fd, len);
-			}
-		}
+		clif_send_all(buf, len, type, -1, 0, 0);
 		break;
 	case PARTY_AREA:
 	case PARTY_AREA_WOS:
@@ -565,47 +610,18 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 					(sd->bl.x < x0 || sd->bl.y < y0 || sd->bl.x > x1 || sd->bl.y > y1))
 					continue;
 
-				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-					WFIFOHEAD(fd,len);
-					memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
-					WFIFOSET(fd,len);
-				}
+				clif_send_to(sd, buf, len);
 			}
 			if (!enable_spy) //Skip unnecessary parsing. [Skotlex]
 				break;
-			for (i = 1; i < fd_max; i++){ // partyspy [Syrus22]
-
-				if (session[i] && session[i]->func_parse == clif_parse &&
-					(sd = (struct map_session_data*)session[i]->session_data) != NULL &&
-					sd->state.auth && (fd=sd->fd) && sd->partyspy == p->party.party_id)
-				{
-					if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
-						WFIFOSET(fd,len);
-					}
-				}
-			}
+			clif_send_all(buf, len, SENT_PARTYSPY, -1, p->party.party_id, 0); // partyspy [Syrus22]
 		}
 		break;
 	case DUEL:
 	case DUEL_WOS:
 		if (!sd || !sd->duel_group) break; //Invalid usage.
 
-		x0 = sd->duel_group; //Here we use x0 to store the duel group. [Skotlex]
-		for (i = 0; i < fd_max; i++) {
-			if (session[i] && session[i]->func_parse == clif_parse &&
-				(sd = (struct map_session_data *)session[i]->session_data) != NULL &&
-				sd->state.auth && sd->duel_group == x0) {
-				if (type == DUEL_WOS && bl->id == sd->bl.id)
-					continue;
-				if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { 
-					WFIFOHEAD(i, len);
-					memcpy(WFIFOP(i,0), buf, len); clif_chat_utf8fix(i);
-					WFIFOSET(i,len);
-				}
-			}
-		}
+		clif_send_all(buf, len, DUEL, -1, sd->duel_group, type == DUEL_WOS ? bl->id : 0);
 		break;
 	case SELF:
 		if (sd && (fd=sd->fd) && packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
@@ -646,26 +662,12 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 						(sd->bl.x < x0 || sd->bl.y < y0 || sd->bl.x > x1 || sd->bl.y > y1))
 						continue;
 
-					if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
-						WFIFOSET(fd,len);
-					}
+					clif_send_to(sd, buf, len);
 				}
 			}
 			if (!enable_spy) //Skip unnecessary parsing. [Skotlex]
 				break;
-			for (i = 1; i < fd_max; i++){ // guildspy [Syrus22]
-				if (session[i] && session[i]->func_parse == clif_parse &&
-					(sd = (struct map_session_data*)session[i]->session_data) != NULL &&
-					sd->state.auth && (fd=sd->fd) && sd->guildspy == g->guild_id) {
-					if (packet_db[sd->packet_ver][RBUFW(buf,0)].len) { // packet must exist for the client version
-						WFIFOHEAD(fd,len);
-						memcpy(WFIFOP(fd,0), buf, len); clif_chat_utf8fix(fd);
-						WFIFOSET(fd,len);
-					}
-				}
-			}
+			clif_send_all(buf, len, SENT_GUILDSPY, -1, g->guild_id, 0); // guildspy [Syrus22]
 		}
 		break;
 
@@ -12721,6 +12723,39 @@ void clif_parse_debug(int fd,struct map_session_data *sd)
 /*==========================================
  * Main client packet processing function
  *------------------------------------------*/
+// [multicore] Packets about a player who may be on another map, or about a whole party or guild: they wait in the
+// buffer of the client for the next general pause. All rare: somebody clicked something.
+static bool packet_crosses(void (*func)(int fd, struct map_session_data* sd))
+{
+	static void (*const list[])(int fd, struct map_session_data* sd) = {
+		clif_parse_PartyInvite, clif_parse_PartyInvite2, clif_parse_ReplyPartyInvite, clif_parse_ReplyPartyInvite2,
+		clif_parse_RemovePartyMember, clif_parse_LeaveParty, clif_parse_PartyChangeOption, clif_parse_CreateParty, clif_parse_CreateParty2,
+		clif_parse_FriendsListAdd, clif_parse_FriendsListReply, clif_parse_FriendsListRemove,
+		clif_parse_CreateGuild, clif_parse_GuildInvite, clif_parse_GuildReplyInvite, clif_parse_GuildLeave, clif_parse_GuildExpulsion,
+		clif_parse_GuildRequestAlliance, clif_parse_GuildReplyAlliance, clif_parse_GuildDelAlliance, clif_parse_GuildOpposition,
+		clif_parse_GuildBreak, clif_parse_ReqAdopt, clif_parse_ReqMarriage, clif_parse_GMKick, clif_parse_Shift, clif_parse_Recall,
+		clif_parse_GMReqNoChat, clif_parse_GMReqNoChatCount
+	};
+	int i;
+	for (i = 0; i < ARRAYLENGTH(list); i++)
+		if (list[i] == func)
+			return true;
+	return false;
+}
+
+static void packet_in_pause(struct map_session_data* sd, void* data)
+{
+	if (sd == NULL)
+		return;
+	sd->packet_waits = false;
+	if (sd->fd > 0 && session[sd->fd] && session[sd->fd]->session_data == sd) {
+		int fd = sd->fd;
+		clif_parse(fd); // this one packet
+		if (session[fd])
+			socket_parse_mark(fd); // the rest in the usual round
+	}
+}
+
 int clif_parse(int fd)
 {
 	int cmd, packet_ver, packet_len, err;
@@ -12730,6 +12765,8 @@ int clif_parse(int fd)
 	{ // begin main client packet processing loop
 
 	sd = (TBL_PC *)session[fd]->session_data;
+	if (sd && sd->packet_waits && !session[fd]->eof)
+		return 0; // [multicore] packet_in_pause
 	if (sd && sd->transit)
 		return 0; // [multicore] between two maps: the new one reads on (world_arrive marks the session)
 	if (session[fd]->eof) {
@@ -12895,6 +12932,11 @@ int clif_parse(int fd)
 			// was CPU work (S. 2026-12-11). Who is read before the call: the handler may free sd (quit, map change).
 			// No IP address in the line. cpu_ms counts from the start of the round: a reading per packet was a
 			// system call each, 2% of the whole server (perf 23.12.2026).
+			if (sd && !world_in_pause() && packet_crosses(packet_db[packet_ver][cmd].func)) { // [multicore]
+				sd->packet_waits = true;
+				world_pause(sd, packet_in_pause, NULL);
+				return 0;
+			}
 			t_tick p0 = metrics_log ? gettick_nocache() : 0;
 			int aid = sd ? sd->status.account_id : 0, cid = sd ? sd->status.char_id : 0;
 			unsigned short mi = sd ? sd->mapindex : 0;
@@ -12973,6 +13015,8 @@ int clif_parse(int fd)
 	}*/
 
 	RFIFOSKIP(fd, packet_len);
+	if (world_in_pause())
+		return 0; // [multicore] one packet, everybody waits
 
 	}; // main loop end
 

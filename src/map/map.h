@@ -517,8 +517,6 @@ struct regen_data {
 
 struct party_member_data {
 	struct map_session_data *sd;
-	unsigned int hp; //For HP,x,y refreshing.
-	unsigned short x, y;
 };
 
 struct party_data {
@@ -553,6 +551,9 @@ struct map_session_data {
 	unsigned char transit; // enum world_transit
 	bool load_on_arrival; // LoadEndAck came (or was called) on the way
 	int *carried, carried_num; // its timers on the way
+	int people_world, people_pos; // its place in the list of its map (world.c)
+	bool packet_waits; // its next packet is for the general pause
+	unsigned short party_x, party_y; unsigned int party_hp; // what the party has been shown last
 	t_tick heal_tick; // [multicore] when HP/SP last recovered: the player's own clock, not one for the server
 	//NOTE: When deciding to add a flag to state or special_state, take into consideration that state is preserved in
 	//status_calc_pc, while special_state is recalculated in each call. [Skotlex]

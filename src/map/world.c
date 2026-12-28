@@ -11,6 +11,7 @@
 #define WORLD_C // no counting wrappers in here (map.h)
 #include "map.h"
 #include "world.h"
+#include "../common/core.h" // runflag
 #include "../common/socket.h"
 #include "clif.h"
 #include "mercenary.h"
@@ -156,6 +157,10 @@ struct inbox { struct mail* v; int num, max; };
 static struct inbox* inbox;
 static int inbox_waiting; // entries in all queues
 
+// Who is on every map (or loads it), sd->people_pos = the place in the list.
+struct people { struct map_session_data** v; int num, max; };
+static struct people* people;
+
 static struct mail* pauses; // what waits for the next general pause
 static int pauses_num, pauses_max;
 static bool in_pause;
@@ -220,6 +225,43 @@ static bool is_sleeper(const struct TimerData* td)
 	return td->func == run_script_timer;
 }
 
+static void people_leave(struct map_session_data* sd)
+{
+	struct people* p = &people[sd->people_world];
+	if (sd->people_pos <= 0)
+		return;
+	p->v[sd->people_pos - 1] = p->v[--p->num];
+	p->v[sd->people_pos - 1]->people_pos = sd->people_pos;
+	sd->people_pos = 0;
+}
+
+static void people_join(struct map_session_data* sd, int w)
+{
+	struct people* p = &people[w];
+	if (sd->people_pos != 0) // there already, or gone for good (-1)
+		return;
+	if (p->num >= p->max) {
+		p->max = p->max ? p->max * 2 : 16;
+		RECREATE(p->v, struct map_session_data*, p->max);
+	}
+	p->v[p->num++] = sd;
+	sd->people_pos = p->num;
+	sd->people_world = w;
+}
+
+void world_gone(struct map_session_data* sd)
+{
+	if (people)
+		people_leave(sd);
+	sd->people_pos = -1;
+}
+
+struct map_session_data** world_people(int* num)
+{
+	*num = people ? people[timer_cur_world].num : 0;
+	return people ? people[timer_cur_world].v : NULL;
+}
+
 /// The old world packs the player and puts it into the queue of the new one: its last touch.
 static void world_hand_over(struct map_session_data* sd)
 {
@@ -229,6 +271,7 @@ static void world_hand_over(struct map_session_data* sd)
 		sd->transit = WT_HOME;
 		return;
 	}
+	people_leave(sd);
 	sd->carried = timer_take(sd->world, &sd->carried_num, timer_of_player, sd);
 	for (i = 0; i < sd->carried_num; i++)
 		if (is_sleeper(get_timer(sd->carried[i])))
@@ -264,6 +307,7 @@ static void world_arrive(struct map_session_data* sd)
 	sd->carried = NULL;
 	sd->carried_num = 0;
 	sd->transit = WT_HOME;
+	people_join(sd, w);
 	wm.arrived++;
 	world_check(&sd->bl);
 	if (sd->pd) world_check(&sd->pd->bl);
@@ -281,7 +325,7 @@ static void world_arrive(struct map_session_data* sd)
 /// A message at the head of the queue of world w: runs, or goes after its player.
 static void world_message(int w, struct mail m)
 {
-	struct map_session_data* sd = map_charid2sd(m.char_id);
+	struct map_session_data* sd = m.char_id ? map_charid2sd(m.char_id) : NULL;
 	int cur = timer_cur_world;
 
 	if (sd && (sd->world != w || sd->transit != WT_HOME)) {
@@ -289,7 +333,7 @@ static void world_message(int w, struct mail m)
 		inbox_push(sd->world, m);
 		return;
 	}
-	if (sd == NULL)
+	if (sd == NULL && m.char_id)
 		wm.lost++;
 	timer_cur_world = w;
 	m.f(sd, m.data);
@@ -324,6 +368,38 @@ void world_send_char(int char_id, WorldMsg f, void* data)
 		aFree(data);
 }
 
+static void send_world(int w, WorldMsg f, const void* data, size_t len)
+{
+	struct mail m = { NULL, f, NULL, 0 };
+	int cur = timer_cur_world;
+
+	if (people == NULL || people[w].num == 0)
+		return;
+	m.data = aMalloc(len);
+	memcpy(m.data, data, len);
+	if (in_pause || w == cur || !runflag) {
+		timer_cur_world = w;
+		f(NULL, m.data);
+		timer_cur_world = cur;
+		aFree(m.data);
+		return;
+	}
+	wm.sent++;
+	inbox_push(w, m);
+}
+
+void world_send_map(int m, WorldMsg f, const void* data, size_t len)
+{
+	send_world(m + 1, f, data, len);
+}
+
+void world_send_all(WorldMsg f, const void* data, size_t len)
+{
+	int w;
+	for (w = 1; w <= map_num; w++)
+		send_world(w, f, data, len);
+}
+
 void world_pause(struct map_session_data* sd, WorldMsg f, void* data)
 {
 	struct mail m = { NULL, f, data, sd ? sd->status.char_id : 0 };
@@ -333,6 +409,11 @@ void world_pause(struct map_session_data* sd, WorldMsg f, void* data)
 bool world_all_mine(void)
 {
 	return in_pause || timer_cur_world == 0;
+}
+
+bool world_in_pause(void)
+{
+	return in_pause;
 }
 
 static void world_run_pause(void)
@@ -490,7 +571,7 @@ void world_touch(int m, const char* who, const char* what)
 {
 	unsigned int i, n;
 
-	if (timer_cur_world == 0 || m < 0 || m + 1 == timer_cur_world)
+	if (timer_cur_world == 0 || in_pause || m < 0 || m + 1 == timer_cur_world)
 		return;
 	i = (unsigned int)(((uintptr_t)who ^ ((uintptr_t)what << 3) ^ (uintptr_t)timer_cur_func) * 2654435761u >> 7) % TOUCH_MAX;
 	for (n = 0; n < TOUCH_MAX; n++, i = (i + 1) % TOUCH_MAX) {
@@ -547,6 +628,7 @@ void world_init(void)
 	timer_set_worlds(map_num + 1);
 	timer_world_hook = world_of_timer;
 	CREATE(inbox, struct inbox, map_num + 1);
+	CREATE(people, struct people, map_num + 1);
 	timer_round_hook = world_round;
 	add_timer_func_list(world_metric_timer, "world_metric_timer");
 	add_timer_interval(gettick() + METRIC_MS, world_metric_timer, 0, 0, METRIC_MS);
@@ -567,6 +649,11 @@ void world_final(void)
 			aFree(inbox[w].v);
 		}
 	if (inbox) aFree(inbox);
+	for (w = 0; w <= map_num && people; w++)
+		if (people[w].v)
+			aFree(people[w].v);
+	if (people) aFree(people);
+	people = NULL;
 	if (leaving) aFree(leaving);
 	for (i = 0; i < pauses_num; i++)
 		if (pauses[i].data)

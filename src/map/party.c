@@ -665,51 +665,31 @@ int party_skill_check(struct map_session_data *sd, int party_id, int skillid, in
 	return 0;
 }
 
-int party_send_xy_timer_sub(DBKey key,void *data,va_list ap)
+// [multicore] Every map shows the moves and the HP of its own party members: only those on the same map see them.
+static void party_send_xy_map(struct map_session_data* unused, void* data)
 {
-	struct party_data *p=(struct party_data *)data;
-	struct map_session_data *sd;
-	int i;
+	int i, n;
+	struct map_session_data** pl = world_people(&n);
 
-	nullpo_retr(0, p);
-
-	for(i=0;i<MAX_PARTY;i++){
-		if(!p->data[i].sd) continue;
-		sd = p->data[i].sd;
-		if (p->data[i].x != sd->bl.x || p->data[i].y != sd->bl.y)
-		{
+	for (i = 0; i < n; i++) {
+		struct map_session_data* sd = pl[i];
+		if (!sd->status.party_id || !sd->state.auth || sd->state.waitingdisconnect || party_search(sd->status.party_id) == NULL)
+			continue;
+		if (sd->party_x != sd->bl.x || sd->party_y != sd->bl.y) {
 			clif_party_xy(sd);
-			p->data[i].x = sd->bl.x;
-			p->data[i].y = sd->bl.y;
+			sd->party_x = sd->bl.x;
+			sd->party_y = sd->bl.y;
 		}
-		if (battle_config.party_hp_mode &&
-			p->data[i].hp != sd->battle_status.hp)
-		{
+		if (battle_config.party_hp_mode && sd->party_hp != sd->battle_status.hp) {
 			clif_party_hp(sd);
-			p->data[i].hp = sd->battle_status.hp;
+			sd->party_hp = sd->battle_status.hp;
 		}
 	}
-	return 0;
 }
 
 int party_send_xy_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	party_db->foreach(party_db,party_send_xy_timer_sub,tick);
-	return 0;
-}
-
-int party_send_xy_clear(struct party_data *p)
-{
-	int i;
-
-	nullpo_retr(0, p);
-
-	for(i=0;i<MAX_PARTY;i++){
-		if(!p->data[i].sd) continue;
-		p->data[i].hp = 0;
-		p->data[i].x = 0;
-		p->data[i].y = 0;
-	}
+	world_send_all(party_send_xy_map, "", 1);
 	return 0;
 }
 

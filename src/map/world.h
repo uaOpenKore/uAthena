@@ -32,11 +32,21 @@ typedef void (*WorldMsg)(struct map_session_data* sd, void* data);
 void world_send(struct map_session_data* to, WorldMsg f, void* data);
 void world_send_char(int char_id, WorldMsg f, void* data);
 
+/// To every map that has players: f(NULL, copy of data) runs in each and looks at its people with world_people.
+void world_send_all(WorldMsg f, const void* data, size_t len);
+/// To one map, if it has players.
+void world_send_map(int m, WorldMsg f, const void* data, size_t len);
+/// The players of the world that runs now, those still loading the map included.
+struct map_session_data** world_people(int* num);
+/// The player leaves the server: no map's any more.
+void world_gone(struct map_session_data* sd);
+
 /// The general pause: f runs between two rounds, when no map works and nobody is on the way; it may touch every map.
 /// For what is rare: GM commands on others, the start of a siege. sd = the player it came from, NULL if gone.
 void world_pause(struct map_session_data* sd, WorldMsg f, void* data);
 /// True if what runs now may touch every map (the pause, the server itself while there is one core).
 bool world_all_mine(void);
+bool world_in_pause(void);
 
 
 void world_init(void);   // once the maps are known, before any npc runs
