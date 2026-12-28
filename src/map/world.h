@@ -59,7 +59,7 @@ bool world_in_pause(void);
 void world_init(void);   // once the maps are known, before any npc runs
 void world_final(void);
 void world_thread_final(void); // each core at its end
-extern int map_cores;         // conf/map_athena.conf
+extern int map_cores, map_cores_balance, map_cores_shuffle; // conf/map_athena.conf
 void world_cores_start(void); // everything is loaded: from now on the maps run on map_cores cores
 /// The unit went from map old_m to bl->m: its timers go along.
 void world_unit_moved(struct block_list* bl, int old_m);

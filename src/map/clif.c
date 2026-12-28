@@ -4204,14 +4204,17 @@ void clif_getareachar_unit(struct map_session_data* sd,struct block_list *bl)
 		return;
 
 	// [npcsprite] an NPC with a renewal sprite is shown to a client without them as a look-alike classic one: the
-	// view data is shared by every NPC of that class, so its class is swapped only while this packet is built
+	// view data is shared by every NPC of that class, on the maps of other cores too, so this one gets a copy of its own
+	// while the packet is built
 	if (!sd->state.renewal_npc && clif_npclook_split(bl, vd->class_)) {
-		int real = vd->class_;
-		vd->class_ = clif_class_for_oldclient(bl, real);
+		struct view_data look = *vd;
+		struct view_data** own = bl->type == BL_NPC ? &((TBL_NPC*)bl)->vd : &((TBL_MOB*)bl)->vd; // the only two that are split
+		look.class_ = clif_class_for_oldclient(bl, vd->class_);
+		*own = &look;
 		sd->state.renewal_npc = 1; // the recursion below must not swap again
 		clif_getareachar_unit(sd, bl);
 		sd->state.renewal_npc = 0;
-		vd->class_ = real;
+		*own = vd;
 		return;
 	}
 
@@ -12959,12 +12962,14 @@ int clif_parse(int fd)
 			unsigned short mi = sd ? sd->mapindex : 0;
 			char who[NAME_LENGTH];
 			safestrncpy(who, sd ? sd->status.name : "-", sizeof(who));
-			timer_cur_world = sd ? sd->world : 0; // [multicore] the packet is the business of the player's map
+			int64 c0 = cores_clock();
+			int cw = timer_cur_world = sd ? sd->world : 0; // [multicore] the packet is the business of the player's map
 			packet_db[packet_ver][cmd].func(fd, sd);
 			if (timer_after_hook)
 				timer_after_hook(); // [multicore] whoever left goes to the new map now
 			world_packet_over();
 			timer_cur_world = 0;
+			CORES_SPENT(cw, c0);
 			cores_point();
 			if (metrics_log) {
 				int ms = DIFF_TICK32(gettick_nocache(), p0);

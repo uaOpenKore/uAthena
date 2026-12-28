@@ -11,6 +11,7 @@
 
 #include "cbasetypes.h"
 #include <pthread.h>
+#include <time.h>
 
 #define CORES_MAX 16
 
@@ -30,6 +31,17 @@ int cores_num(void);
 
 /// Which core works on a world (timer.h); the server itself is always the main thread's. NULL = all on core 0.
 extern unsigned char* cores_of_world;
+/// What each world has cost so far, in ns: only its core adds to it. NULL = nobody asks.
+extern int64* cores_world_ns;
+static inline int64 cores_clock(void)
+{
+	struct timespec t;
+	if (cores_world_ns == NULL)
+		return 0;
+	clock_gettime(CLOCK_MONOTONIC, &t);
+	return (int64)t.tv_sec * 1000000000 + t.tv_nsec;
+}
+#define CORES_SPENT(w, since) do { if (cores_world_ns) cores_world_ns[w] += cores_clock() - (since); } while (0)
 #define CORE_OF(w) (cores_of_world && (w) > 0 ? cores_of_world[w] : 0)
 
 /// work(core) on every core at once; returns when the last one is done.

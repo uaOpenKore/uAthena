@@ -59,27 +59,36 @@ static const struct { const char* name; enum timer_kind kind; } kind_names[] = {
 #define KIND_SLOTS 512
 static struct { TimerFunc func; enum timer_kind kind; } kinds[KIND_SLOTS];
 
+static pthread_mutex_t kinds_lock = PTHREAD_MUTEX_INITIALIZER;
+
 static enum timer_kind timer_kind_of(TimerFunc func)
 {
-	unsigned int i = (unsigned int)(((uintptr_t)func >> 4) * 2654435761u) % KIND_SLOTS, k, n = 0;
+	unsigned int first = (unsigned int)(((uintptr_t)func >> 4) * 2654435761u) % KIND_SLOTS, i, k, n;
+	enum timer_kind kind = K_SERVER;
+	TimerFunc f;
 
-	while (kinds[i].func != func) {
-		if (kinds[i].func == NULL) {
-			const char* name = search_timer_func_list(func);
-			kinds[i].kind = K_SERVER;
-			for (k = 0; k < ARRAYLENGTH(kind_names); k++)
-				if (strcmp(kind_names[k].name, name) == 0)
-					kinds[i].kind = kind_names[k].kind;
-			if (strcmp(name, "unknown timer function") == 0)
-				ShowWarning("[WORLDMETRIC] timer function %p has no name (add_timer_func_list), its timers run in world 0.\n", (void*)func);
-			kinds[i].func = func;
-			break;
-		}
-		if (++n >= KIND_SLOTS)
-			return K_SERVER; // more timer functions than slots: cannot happen, there are about 70
+	// a slot is filled once: the kind first, then the function
+	for (i = first, n = 0; n < KIND_SLOTS && (f = __atomic_load_n(&kinds[i].func, __ATOMIC_ACQUIRE)) != NULL; n++, i = (i + 1) % KIND_SLOTS)
+		if (f == func)
+			return kinds[i].kind;
+
+	CORES_LOCK(&kinds_lock);
+	for (i = first, n = 0; n < KIND_SLOTS && kinds[i].func != NULL && kinds[i].func != func; n++)
 		i = (i + 1) % KIND_SLOTS;
+	if (n < KIND_SLOTS && kinds[i].func == func)
+		kind = kinds[i].kind; // another core was faster
+	else if (n < KIND_SLOTS) { // there are about 70 timer functions, so there is always room
+		const char* name = search_timer_func_list(func);
+		for (k = 0; k < ARRAYLENGTH(kind_names); k++)
+			if (strcmp(kind_names[k].name, name) == 0)
+				kind = kind_names[k].kind;
+		if (strcmp(name, "unknown timer function") == 0)
+			ShowWarning("[WORLDMETRIC] timer function %p has no name (add_timer_func_list), its timers run in world 0.\n", (void*)func);
+		kinds[i].kind = kind;
+		__atomic_store_n(&kinds[i].func, func, __ATOMIC_RELEASE);
 	}
-	return kinds[i].kind;
+	CORES_UNLOCK(&kinds_lock);
+	return kind;
 }
 
 int world_of(struct block_list* bl)
@@ -316,11 +325,13 @@ static struct { void (*f)(t_tick tick); int (*num)(int m); t_tick tick; } each;
 
 static void each_map(int m)
 {
+	int64 c0 = cores_clock();
 	timer_cur_world = m + 1;
 	each.f(each.tick);
 	if (timer_after_hook)
 		timer_after_hook();
 	world_packet_over();
+	CORES_SPENT(m + 1, c0);
 	cores_point();
 }
 
@@ -768,6 +779,22 @@ static int touch_cmp(const void* a, const void* b)
 	return x < y ? 1 : x > y ? -1 : 0;
 }
 
+int map_cores = 1;
+int map_cores_balance = 0; // hands a map to another core when their loads differ by so many percent of a core, 0 = never
+int map_cores_shuffle = 0; // test: hands some map with players to another core every so many seconds, 0 = never
+
+/*==========================================
+ * Which core has which map. All a map owns (timers, queue, people) is kept by the map, so giving it to another core
+ * is one number, written by a timer of the server: no core runs a map then.
+ *------------------------------------------*/
+#define BALANCE_MS 10000         // how often the loads are looked at
+#define BALANCE_MOVES 8          // maps that may move at one look
+#define BALANCE_REST_MS 600000   // a map that was moved stays for so long
+#define BALANCE_TARGET 60        // percent: a core this busy gets no more maps
+static struct core_map { int64 ns; int load; t_tick moved; } *core_map; // by world: spent at the last look, 1/100 % of a core
+static t_tick balance_at;
+static unsigned int moves_balance, moves_shuffle; // [WORLDMETRIC]
+
 static void world_metric(void)
 {
 	static struct touch t[TOUCH_MAX];
@@ -789,6 +816,13 @@ static void world_metric(void)
 		wm.stops, timer_metric_world_ms[0], timer_metric_world_ms[1]);
 	if (cores_num() > 1) {
 		unsigned int times, us;
+		int c, load[CORES_MAX] = { 0 };
+		for (c = 1; c <= map_num && core_map; c++)
+			load[cores_of_world[c]] += core_map[c].load;
+		for (c = 0; c < cores_num(); c++)
+			ShowInfo("[WORLDMETRIC] core %d: the maps take %d.%d%% now\n", c, load[c] / 100, load[c] / 10 % 10);
+		ShowInfo("[WORLDMETRIC] maps handed to another core: %u by load, %u by the shuffle\n", moves_balance, moves_shuffle);
+		moves_balance = moves_shuffle = 0;
 		cores_metric(&times, &us);
 		ShowInfo("[WORLDMETRIC] %d cores; one had to be alone %u times, waited %u us for it on average\n", cores_num(), times, times ? us / times : 0);
 	}
@@ -832,7 +866,85 @@ static int core_of_session(int fd)
 	return sd == NULL || session[fd]->eof || sd->world == 0 || !sd->state.auth ? -1 : CORE_OF(sd->world);
 }
 
-int map_cores = 1;
+static void map_to_core(int w, int to, const char* why, const int* load)
+{
+	ShowInfo("[CORES] %s: map %s (%d players, %d.%02d%%) from core %d (%d%%) to core %d (%d%%)\n", why, map[w-1].name, people[w].num,
+		core_map[w].load / 100, core_map[w].load % 100, cores_of_world[w], load[cores_of_world[w]] / 100, to, load[to] / 100);
+	cores_of_world[w] = (unsigned char)to;
+	core_map[w].moved = gettick();
+}
+
+/// The load of every map and core since the last look.
+static void cores_load(t_tick now, int* load)
+{
+	int w, ms = max(1, DIFF_TICK32(now, balance_at));
+
+	memset(load, 0, CORES_MAX * sizeof(*load));
+	for (w = 1; w <= map_num; w++) {
+		int part = (int)((cores_world_ns[w] - core_map[w].ns) / 100 / ms);
+		core_map[w].ns = cores_world_ns[w];
+		core_map[w].load = (core_map[w].load + part) / 2; // one busy moment is no reason to move
+		load[cores_of_world[w]] += core_map[w].load;
+	}
+	balance_at = now;
+}
+
+/// Gives the least busy core one map of the busiest one: the map that brings the two closest to each other.
+static bool cores_balance_one(t_tick now, int* load)
+{
+	int c, w, best = 0, from = 0, to = 0, gap;
+
+	for (c = 1; c < cores_num(); c++) {
+		if (load[c] > load[from]) from = c;
+		if (load[c] < load[to]) to = c;
+	}
+	gap = load[from] - load[to];
+	if (gap < map_cores_balance * 100)
+		return false;
+	for (w = 1; w <= map_num; w++)
+		if (cores_of_world[w] == from && core_map[w].load > 0 && core_map[w].load < gap && load[to] + core_map[w].load < BALANCE_TARGET * 100
+			&& (core_map[w].moved == 0 || DIFF_TICK(now, core_map[w].moved) > BALANCE_REST_MS)
+			&& (best == 0 || abs(gap - 2 * core_map[w].load) < abs(gap - 2 * core_map[best].load)))
+			best = w;
+	if (best == 0 || core_map[best].load < 10) // nothing that would make a difference
+		return false;
+	map_to_core(best, to, "balance", load);
+	load[from] -= core_map[best].load;
+	load[to] += core_map[best].load;
+	moves_balance++;
+	return true;
+}
+
+static int cores_balance_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	int load[CORES_MAX], i;
+	t_tick now = gettick_nocache();
+
+	cores_load(now, load);
+	if (map_cores_balance > 0)
+		for (i = 0; i < BALANCE_MOVES && cores_balance_one(now, load); i++)
+			;
+	return 0;
+}
+
+static int cores_shuffle_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	int load[CORES_MAX] = { 0 }, w, n = 0, pick = 0, to;
+
+	for (w = 1; w <= map_num; w++) {
+		load[cores_of_world[w]] += core_map[w].load;
+		if (people[w].num > 0 && rnd() % ++n == 0)
+			pick = w;
+	}
+	if (pick) {
+		to = rnd() % (cores_num() - 1);
+		if (to >= cores_of_world[pick])
+			to++;
+		map_to_core(pick, to, "shuffle", load);
+		moves_shuffle++;
+	}
+	return 0;
+}
 
 void world_cores_start(void)
 {
@@ -844,6 +956,17 @@ void world_cores_start(void)
 	CREATE(cores_of_world, unsigned char, map_num + 1);
 	for (w = 1; w <= map_num; w++)
 		cores_of_world[w] = (unsigned char)((w - 1) % n);
+	if (n > 1) {
+		CREATE(cores_world_ns, int64, map_num + 1);
+		CREATE(core_map, struct core_map, map_num + 1);
+		balance_at = gettick_nocache();
+		add_timer_func_list(cores_balance_timer, "cores_balance_timer");
+		add_timer_interval(balance_at + BALANCE_MS, cores_balance_timer, 0, 0, BALANCE_MS);
+		if (map_cores_shuffle > 0) {
+			add_timer_func_list(cores_shuffle_timer, "cores_shuffle_timer");
+			add_timer_interval(balance_at + map_cores_shuffle * 1000, cores_shuffle_timer, 0, 0, map_cores_shuffle * 1000);
+		}
+	}
 	cores_alone_hook = side_flush;
 	cores_end_hook = round_over;
 	socket_core_hook = core_of_session;
@@ -878,6 +1001,10 @@ void world_final(void)
 	cores_final();
 	if (cores_of_world) aFree(cores_of_world);
 	cores_of_world = NULL;
+	if (cores_world_ns) aFree(cores_world_ns);
+	cores_world_ns = NULL;
+	if (core_map) aFree(core_map);
+	core_map = NULL;
 	timer_world_hook = NULL;
 	timer_round_hook = NULL;
 	timer_after_hook = NULL;

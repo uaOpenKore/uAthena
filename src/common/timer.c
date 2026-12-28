@@ -528,13 +528,16 @@ static t_tick run_tick; // the tick of the round the cores work on
 static void do_timer_timed(int wi, t_tick tick)
 {
 	struct timespec a, b;
+	int64 c0 = cores_clock();
 
 	if (!metrics_log) {
 		do_timer_world(wi, tick);
+		CORES_SPENT(wi, c0);
 		return;
 	}
 	clock_gettime(CLOCK_MONOTONIC, &a);
 	do_timer_world(wi, tick);
+	CORES_SPENT(wi, c0);
 	clock_gettime(CLOCK_MONOTONIC, &b);
 	CORES_LOCK(&timer_lock);
 	timer_metric_world_ms[wi != 0] += (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;

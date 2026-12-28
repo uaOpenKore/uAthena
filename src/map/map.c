@@ -3362,6 +3362,10 @@ int map_config_read(char *cfgName)
 				map_read_threads = cap_value(atoi(w2), 1, 16);
 			} else if (strcmpi(w1, "map_cores") == 0) {
 				map_cores = cap_value(atoi(w2), 1, CORES_MAX); // [multicore]
+			} else if (strcmpi(w1, "map_cores_balance") == 0) {
+				map_cores_balance = cap_value(atoi(w2), 0, 100);
+			} else if (strcmpi(w1, "map_cores_shuffle") == 0) {
+				map_cores_shuffle = cap_value(atoi(w2), 0, 86400);
 			} else if (strcmpi(w1, "metrics_log") == 0) {
 				metrics_log = atoi(w2); // [metrics] LOOPMETRIC/MOBMETRIC: 0 off, 1 summaries, 2 + events
 			} else if (strcmpi(w1, "mobmetric_interval") == 0) {

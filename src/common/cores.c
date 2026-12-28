@@ -14,6 +14,7 @@ bool cores_on = false;
 bool cores_active = false;
 WORLD_LOCAL int core_id = 0;
 unsigned char* cores_of_world = NULL;
+int64* cores_world_ns = NULL;
 void (*cores_alone_hook)(bool begin) = NULL;
 void (*cores_end_hook)(void) = NULL;
 
