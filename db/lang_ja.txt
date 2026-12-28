@@ -33238,6 +33238,9 @@ Purified Bradium to Carnium.	Purified BradiumからCarniumへ。
 Refining with Refined Bradium	Refined Bradiumでの精錬
 can be a little expensive.	少し高くつくかもしれません。
 I can exchange it for some Carnium.	Carniumと交換することもできますよ。
+Bradium to HD Bradium.	BradiumからHD Bradiumへ。
+Carnium to HD Carnium.	CarniumからHD Carniumへ。
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	HD鉱石1個につき、Bradium 3個またはCarnium 3個と250,000zが必要です。
 Ok! Here's your %s.	はい！こちらが%sです。
 Take it and use it well.	大切に使ってくださいね。
 You better not be trying	お金が足りないのに

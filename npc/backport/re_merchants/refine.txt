@@ -363,7 +363,8 @@
 	mes "Bradium or Carnium.";
 	mes "Just give me 50,000z.";
 	next;
-	switch(select("Oridecon to Bradium.:Elunium to Carnium.:Purified Bradium to Carnium.:No thanks.")) {
+	set .@fee, 50000;
+	switch(select("Oridecon to Bradium.:Elunium to Carnium.:Purified Bradium to Carnium.:Bradium to HD Bradium.:Carnium to HD Carnium.:No thanks.")) {
 	case 1:
 		setarray .@i[0],984,3,6224;  //Oridecon -> Bradium
 		break;
@@ -374,13 +375,23 @@
 		setarray .@i[0],6090,1,6223; //Purified_Bradium -> Carnium
 		break;
 	case 4:
+	case 5:
+		// [hdore] the HD ore of the blacksmith's HD protection (S. 2026-12-28)
+		if (@menu == 4) setarray .@i[0],6224,3,6226;  //Bradium -> HD Bradium
+		else setarray .@i[0],6223,3,6225;  //Carnium -> HD Carnium
+		set .@fee, 250000;
+		mes "[Austri]";
+		mes "For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.";
+		next;
+		if (select("Exchange.:No thanks.") == 1) break;
+	case 6:
 		mes "[Austri]";
 		mes "Hmm...";
 		close;
 	}
-	if (countitem(.@i[0]) >= .@i[1] && Zeny >= 50000) {
+	if (countitem(.@i[0]) >= .@i[1] && Zeny >= .@fee) {
 		delitem .@i[0],.@i[1];
-		set Zeny, Zeny - 50000;
+		set Zeny, Zeny - .@fee;
 		getitem .@i[2],1;
 		mes "[Austri]";
 		if (.@i[0] == 6090) {

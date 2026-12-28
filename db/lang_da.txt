@@ -84366,6 +84366,9 @@ Purified Bradium to Carnium.	Purified Bradium til Carnium.
 Refining with Refined Bradium	Opgradering med Refined Bradium
 can be a little expensive.	kan blive lidt dyrt.
 I can exchange it for some Carnium.	Jeg kan bytte det til noget Carnium.
+Bradium to HD Bradium.	Bradium til HD Bradium.
+Carnium to HD Carnium.	Carnium til HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	For 1 HD-malm skal jeg bruge 3 Bradium eller 3 Carnium og 250.000z.
 Ok! Here's your %s.	Ok! Her er din %s.
 Take it and use it well.	Tag den og brug den godt.
 You better not be trying	Du skal ikke prøve

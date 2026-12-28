@@ -85225,6 +85225,9 @@ Purified Bradium to Carnium.	Purified Bradium sang Carnium.
 Refining with Refined Bradium	Tinh luyện bằng Refined Bradium
 can be a little expensive.	có thể hơi tốn kém.
 I can exchange it for some Carnium.	Tôi có thể đổi nó lấy Carnium.
+Bradium to HD Bradium.	Bradium sang HD Bradium.
+Carnium to HD Carnium.	Carnium sang HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Để đổi 1 quặng HD, tôi cần 3 Bradium hoặc 3 Carnium và 250,000z.
 Ok! Here's your %s.	Được! %s của bạn đây.
 Take it and use it well.	Cầm lấy và dùng cho tốt nhé.
 You better not be trying	Tốt nhất bạn đừng có

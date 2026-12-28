@@ -84083,6 +84083,9 @@ Purified Bradium to Carnium.	Purified Bradium sa Carnium.
 Refining with Refined Bradium	Ang pag-refine gamit ang Refined Bradium
 can be a little expensive.	ay medyo may kamahalan.
 I can exchange it for some Carnium.	Maipagpapalit ko ito sa ilang Carnium.
+Bradium to HD Bradium.	Bradium sa HD Bradium.
+Carnium to HD Carnium.	Carnium sa HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Para sa 1 HD ore, kailangan ko ng 3 Bradium o 3 Carnium at 250,000z.
 Ok! Here's your %s.	Ok! Heto ang %s mo.
 Take it and use it well.	Kunin mo at gamitin nang mabuti.
 You better not be trying	Huwag mong subukang

@@ -84549,6 +84549,9 @@ Purified Bradium to Carnium.	Purified Bradium gegen Carnium.
 Refining with Refined Bradium	Veredeln mit Refined Bradium
 can be a little expensive.	kann etwas teuer sein.
 I can exchange it for some Carnium.	Ich kann es gegen etwas Carnium tauschen.
+Bradium to HD Bradium.	Bradium gegen HD Bradium.
+Carnium to HD Carnium.	Carnium gegen HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Für 1 HD-Erz brauche ich 3 Bradium oder 3 Carnium und 250.000z.
 Ok! Here's your %s.	Okay! Hier ist dein %s.
 Take it and use it well.	Nimm es und nutze es gut.
 You better not be trying	Du versuchst hoffentlich nicht,

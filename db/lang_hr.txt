@@ -84552,6 +84552,9 @@ Purified Bradium to Carnium.	Purified Bradium u Carnium.
 Refining with Refined Bradium	Rafiniranje s Refined Bradium
 can be a little expensive.	može biti malo skupo.
 I can exchange it for some Carnium.	Mogu ga zamijeniti za nešto Carnium.
+Bradium to HD Bradium.	Bradium u HD Bradium.
+Carnium to HD Carnium.	Carnium u HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Za 1 HD rudu trebam 3 Bradium ili 3 Carnium i 250,000z.
 Ok! Here's your %s.	Dobro! Izvoli, tvoj %s.
 Take it and use it well.	Uzmi i dobro ga iskoristi.
 You better not be trying	Bolje da me ne pokušavaš

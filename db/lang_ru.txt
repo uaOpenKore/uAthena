@@ -28867,6 +28867,9 @@ Purified Bradium to Carnium.	Purified Bradium на Carnium.
 Refining with Refined Bradium	Заточка с Refined Bradium
 can be a little expensive.	может быть немного дорогой.
 I can exchange it for some Carnium.	Я могу обменять его на Carnium.
+Bradium to HD Bradium.	Bradium на HD Bradium.
+Carnium to HD Carnium.	Carnium на HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	За 1 HD-руду мне нужно 3 Bradium или 3 Carnium и 250,000z.
 Take it and use it well.	Берите и пользуйтесь на здоровье.
 You better not be trying	Лучше не пытайтесь
 to cheat me because you	меня обмануть, потому что у вас

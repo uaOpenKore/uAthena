@@ -29754,6 +29754,9 @@ Purified Bradium to Carnium.	Purified Bradium을 Carnium으로.
 Refining with Refined Bradium	Refined Bradium으로 제련하면
 can be a little expensive.	비용이 조금 많이 들 수 있습니다.
 I can exchange it for some Carnium.	Carnium으로 교환해 드릴 수 있습니다.
+Bradium to HD Bradium.	Bradium을 HD Bradium으로.
+Carnium to HD Carnium.	Carnium을 HD Carnium으로.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	HD 광석 1개에는 Bradium 3개 또는 Carnium 3개와 250,000z가 필요합니다.
 Ok! Here's your %s.	좋아요! 여기 %s입니다.
 Take it and use it well.	받아서 잘 사용하세요.
 You better not be trying	저를 속이려고 하지 마세요.

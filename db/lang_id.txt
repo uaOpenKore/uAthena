@@ -34184,6 +34184,9 @@ Purified Bradium to Carnium.	Purified Bradium menjadi Carnium.
 Refining with Refined Bradium	Refine dengan Refined Bradium
 can be a little expensive.	bisa jadi agak mahal.
 I can exchange it for some Carnium.	Aku bisa menukarnya dengan Carnium.
+Bradium to HD Bradium.	Bradium menjadi HD Bradium.
+Carnium to HD Carnium.	Carnium menjadi HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Untuk 1 bijih HD, aku butuh 3 Bradium atau 3 Carnium dan 250,000z.
 Ok! Here's your %s.	Oke! Ini %s untukmu.
 Take it and use it well.	Ambil dan gunakan dengan baik.
 You better not be trying	Sebaiknya kamu jangan coba-coba
