@@ -31,5 +31,8 @@ void liveskillunit_remove(struct block_list *bl);  // call when a skill_unit die
 // (including the current one) from inside the callback. Varargs, same shape as
 // map_foreachobject: liveskillunit_foreach(skill_unit_timer_sub, tick).
 void liveskillunit_foreach(int (*func)(struct block_list*, va_list), ...);
+// [multicore] The same for the units of one map.
+void liveskillunit_foreach_map(int m, int (*func)(struct block_list*, va_list), ...);
+int liveskillunit_count(int m);
 
 #endif /* _LIVESKILLUNIT_H_ */

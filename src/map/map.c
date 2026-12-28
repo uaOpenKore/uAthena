@@ -1787,6 +1787,7 @@ int map_quit(struct map_session_data *sd)
 	sd->load_on_arrival = false;
 	world_settle_sd(sd); // [multicore] nobody logs out between two maps
 	world_gone(sd);
+	clif_delayquit_stop(sd);
 	if (sd->state.autotrade)
 		autotrade_quit(sd); // [autotrade] sold out / owner login: the kept shop goes (not at a shutdown)
 	if (sd->state.auth)

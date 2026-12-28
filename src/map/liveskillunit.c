@@ -59,3 +59,26 @@ void liveskillunit_foreach(int (*func)(struct block_list*, va_list), ...)
 	map_freeblock_unlock();
 	va_end(ap);
 }
+
+int liveskillunit_count(int m) { return livelist_count(&units, m); }
+
+void liveskillunit_foreach_map(int m, int (*func)(struct block_list*, va_list), ...)
+{
+	struct block_list** snap;
+	int i, n = livelist_snapshot_map(&units, m, &snap);
+	va_list ap;
+
+	if (n == 0)
+		return;
+	va_start(ap, func);
+	map_freeblock_lock();
+	for (i = 0; i < n; i++)
+		if (LSUIDX(snap[i]) >= 0) { // else removed during this pass
+			va_list apc;
+			va_copy(apc, ap);
+			func(snap[i], apc);
+			va_end(apc);
+		}
+	map_freeblock_unlock();
+	va_end(ap);
+}

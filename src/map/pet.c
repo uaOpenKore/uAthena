@@ -975,19 +975,21 @@ static int pet_ai_sub_hard(struct pet_data *pd, struct map_session_data *sd, t_t
 	return 0;
 }
 
-static int pet_ai_sub_foreachclient(struct map_session_data *sd,va_list ap)
+static void pet_ai_hard_map(t_tick tick)
 {
-	t_tick tick = va_arg(ap, t_tick);
-	if(sd->status.pet_id && sd->pd)
-		pet_ai_sub_hard(sd->pd,sd,tick);
+	int i, n;
 
-	return 0;
+	world_people(&n);
+	for (i = 0; i < n; i++) {
+		struct map_session_data* sd = world_player(i, true);
+		if (sd && sd->status.pet_id && sd->pd)
+			pet_ai_sub_hard(sd->pd, sd, tick);
+	}
 }
 
 static int pet_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	clif_foreachclient(pet_ai_sub_foreachclient,tick);
-
+	world_each(pet_ai_hard_map, NULL, tick);
 	return 0;
 }
 

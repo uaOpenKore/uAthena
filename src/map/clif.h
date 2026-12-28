@@ -435,5 +435,7 @@ void clif_quest_update_status(struct map_session_data *sd, int quest_id, bool ac
 
 // [brk_peek B] the i-th spot watched beyond a portal this round (distinct spots), false past the last
 bool clif_brk_watch_get(int i, int* m, int* x, int* y);
+void clif_delayquit_stop(struct map_session_data* sd); // it logs out now
+bool clif_brk_watched(int m); // anybody looks at map m through a portal
 
 #endif /* _CLIF_H_ */

@@ -388,7 +388,7 @@ int guild_payexp_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 }
 
 // [multicore] every map shows the moves of its own guild members (party_send_xy_map)
-static void guild_send_xy_map(struct map_session_data* unused, void* data)
+static void guild_send_xy_map(t_tick tick)
 {
 	int i, n;
 	struct map_session_data** pl = world_people(&n);
@@ -407,7 +407,7 @@ static void guild_send_xy_map(struct map_session_data* unused, void* data)
 
 static int guild_send_xy_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	world_send_all(guild_send_xy_map, "", 1);
+	world_each(guild_send_xy_map, NULL, tick);
 	return 0;
 }
 

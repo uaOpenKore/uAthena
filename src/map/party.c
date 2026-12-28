@@ -666,7 +666,7 @@ int party_skill_check(struct map_session_data *sd, int party_id, int skillid, in
 }
 
 // [multicore] Every map shows the moves and the HP of its own party members: only those on the same map see them.
-static void party_send_xy_map(struct map_session_data* unused, void* data)
+static void party_send_xy_map(t_tick tick)
 {
 	int i, n;
 	struct map_session_data** pl = world_people(&n);
@@ -689,7 +689,7 @@ static void party_send_xy_map(struct map_session_data* unused, void* data)
 
 int party_send_xy_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	world_send_all(party_send_xy_map, "", 1);
+	world_each(party_send_xy_map, NULL, tick);
 	return 0;
 }
 

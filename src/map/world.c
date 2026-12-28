@@ -22,6 +22,7 @@
 
 #include <stdlib.h>
 #include <string.h>
+#include <time.h>
 
 #define METRIC_MS 3600000 // the summary of the foreign accesses, once an hour
 
@@ -121,13 +122,16 @@ static bool timer_of_unit(struct TimerData* td, void* arg)
 	return td->id == (intptr_t)arg && timer_kind_of(td->func) == K_UNIT;
 }
 
+struct stray { struct block_list* bl; int n; TimerFunc func; };
+static struct stray stray;
+
 #ifdef WORLD_CHECK // test builds: goes over every timer of the server
 static void world_check(struct block_list* bl)
 {
 	static int moves, strays;
 	int n = world_strays(bl);
 	moves++;
-	if (n) ShowError("[WORLDCHECK] unit %d on map %d has %d timers elsewhere\n", bl->id, bl->m, n);
+	if (n) ShowError("[WORLDCHECK] unit %d on map %d has %d timers elsewhere: %s\n", bl->id, bl->m, n, search_timer_func_list(stray.func));
 	if (n) strays++;
 	if (moves % 50 == 0) ShowInfo("[WORLDCHECK] %d moves, %d with a timer left behind\n", moves, strays);
 }
@@ -165,7 +169,7 @@ static struct mail* pauses; // what waits for the next general pause
 static int pauses_num, pauses_max;
 static bool in_pause;
 
-static struct { unsigned int arrived, forwarded, settled, sent, resent, lost, paused; int most, pause_ms; } wm; // [WORLDMETRIC]
+static struct { unsigned int arrived, forwarded, settled, sent, resent, lost, paused, stops; int most, pause_ms; } wm; // [WORLDMETRIC]
 
 static void mail_push(struct mail** v, int* num, int* max, struct mail m)
 {
@@ -260,6 +264,45 @@ struct map_session_data** world_people(int* num)
 {
 	*num = people ? people[timer_cur_world].num : 0;
 	return people ? people[timer_cur_world].v : NULL;
+}
+
+struct map_session_data* world_player(int i, bool client)
+{
+	struct people* p = &people[timer_cur_world];
+	struct map_session_data* sd = i < p->num ? p->v[i] : NULL;
+
+	if (sd == NULL || !sd->state.auth || sd->state.waitingdisconnect)
+		return NULL;
+	return client && (sd->fd <= 0 || session[sd->fd] == NULL || session[sd->fd]->session_data != sd) ? NULL : sd;
+}
+
+int world_people_num(int m)
+{
+	return people[m + 1].num;
+}
+
+void world_each(void (*f)(t_tick tick), int (*num)(int m), t_tick tick)
+{
+	struct timespec a, b;
+	double ms;
+	int m, cur = timer_cur_world;
+
+	clock_gettime(CLOCK_MONOTONIC, &a);
+	for (m = 0; m < map_num; m++)
+		if ((num ? num : world_people_num)(m) > 0) {
+			timer_cur_world = m + 1;
+			f(tick);
+			if (timer_after_hook)
+				timer_after_hook();
+			world_packet_over();
+		}
+	timer_cur_world = cur;
+	clock_gettime(CLOCK_MONOTONIC, &b);
+	ms = (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
+	if (metrics_log) { // the time of the maps, though a timer of the server calls it
+		timer_metric_world_ms[0] -= ms;
+		timer_metric_world_ms[1] += ms;
+	}
 }
 
 /// The old world packs the player and puts it into the queue of the new one: its last touch.
@@ -544,18 +587,19 @@ void world_settle(void)
 	}
 }
 
-struct stray { struct block_list* bl; int n; };
-static struct stray stray;
 static void stray_count(int tid, struct TimerData* td, void* arg)
 {
-	if (td->func && td->id == stray.bl->id && td->world != world_of(stray.bl) && timer_kind_of(td->func) == K_UNIT)
+	if (td->func && td->id == stray.bl->id && td->world != world_of(stray.bl) && timer_kind_of(td->func) == K_UNIT) {
 		stray.n++;
+		stray.func = td->func;
+	}
 }
 
 int world_strays(struct block_list* bl)
 {
 	stray.bl = bl;
 	stray.n = 0;
+	stray.func = NULL;
 	timer_foreach_any(stray_count, NULL);
 	return stray.n;
 }
@@ -566,6 +610,13 @@ int world_strays(struct block_list* bl)
 #define TOUCH_MAX 512
 static struct touch { const char *who, *what; TimerFunc in; unsigned int n; } touches[TOUCH_MAX];
 static unsigned int touch_lost;
+static unsigned int touch_run; // timer_metric_run at the last one
+static TimerFunc touch_func;
+
+void world_packet_over(void)
+{
+	touch_run = timer_metric_run - 1;
+}
 
 void world_touch(int m, const char* who, const char* what)
 {
@@ -573,6 +624,11 @@ void world_touch(int m, const char* who, const char* what)
 
 	if (timer_cur_world == 0 || in_pause || m < 0 || m + 1 == timer_cur_world)
 		return;
+	if (touch_run != timer_metric_run || touch_func != timer_cur_func) { // the first one of this callback or packet
+		touch_run = timer_metric_run;
+		touch_func = timer_cur_func;
+		wm.stops++;
+	}
 	i = (unsigned int)(((uintptr_t)who ^ ((uintptr_t)what << 3) ^ (uintptr_t)timer_cur_func) * 2654435761u >> 7) % TOUCH_MAX;
 	for (n = 0; n < TOUCH_MAX; n++, i = (i + 1) % TOUCH_MAX) {
 		if (touches[i].who == NULL) {
@@ -586,6 +642,11 @@ void world_touch(int m, const char* who, const char* what)
 		}
 	}
 	touch_lost++;
+}
+
+void world_npc_touch(int m, const char* who)
+{
+	world_touch(m, who, "npc_name2id");
 }
 
 static int touch_cmp(const void* a, const void* b)
@@ -611,6 +672,9 @@ static void world_metric(void)
 		wm.arrived, wm.forwarded, wm.settled, wm.most);
 	ShowInfo("[WORLDMETRIC] messages between maps: %u, sent after a player %u, player gone %u; done in a general pause: %u, the longest %d ms\n",
 		wm.sent, wm.resent, wm.lost, wm.paused, wm.pause_ms);
+	ShowInfo("[WORLDMETRIC] callbacks and packets of a map that reached into others: %u; timers of the server itself took %.0f ms, those of the maps %.0f ms\n",
+		wm.stops, timer_metric_world_ms[0], timer_metric_world_ms[1]);
+	timer_metric_world_ms[0] = timer_metric_world_ms[1] = 0;
 	memset(&wm, 0, sizeof(wm));
 	if (touch_lost)
 		ShowInfo("[WORLDMETRIC] and x%u in places the table had no room for\n", touch_lost);

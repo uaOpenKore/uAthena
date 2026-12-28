@@ -11,6 +11,9 @@
 struct block_list;
 struct map_session_data;
 
+// A variable that belongs to the code of the map that runs now, not to the server.
+#define WORLD_LOCAL __thread
+
 // How a player changes maps. pc_setpos sets the new place at once (the script or the skill that did it reads it),
 // takes the player off the old map and calls world_leave. The old map still owns the player until the callback or the
 // packet that runs now is over; then it packs the timers and the sleeping scripts and puts the player into the queue
@@ -32,12 +35,19 @@ typedef void (*WorldMsg)(struct map_session_data* sd, void* data);
 void world_send(struct map_session_data* to, WorldMsg f, void* data);
 void world_send_char(int char_id, WorldMsg f, void* data);
 
+/// What every map does at the same interval (AI, healing, ground skills): f(tick) runs in each map where num(m) > 0,
+/// at once. The timers of the server call it; num = NULL: the maps with players.
+void world_each(void (*f)(t_tick tick), int (*num)(int m), t_tick tick);
+int world_people_num(int m);
+
 /// To every map that has players: f(NULL, copy of data) runs in each and looks at its people with world_people.
 void world_send_all(WorldMsg f, const void* data, size_t len);
 /// To one map, if it has players.
 void world_send_map(int m, WorldMsg f, const void* data, size_t len);
 /// The players of the world that runs now, those still loading the map included.
 struct map_session_data** world_people(int* num);
+/// The same, only those who play: past the login, not on the way out, with a client if asked for.
+struct map_session_data* world_player(int i, bool client);
 /// The player leaves the server: no map's any more.
 void world_gone(struct map_session_data* sd);
 
@@ -55,6 +65,7 @@ void world_final(void);
 void world_unit_moved(struct block_list* bl, int old_m);
 /// Code of the current world touches map m; who = the function it happens in, what = how.
 void world_touch(int m, const char* who, const char* what);
+void world_packet_over(void); // the next touch is another packet's
 /// How many timers of the unit are waiting in a world it is not in (must be 0; test builds and the metric).
 int world_strays(struct block_list* bl);
 

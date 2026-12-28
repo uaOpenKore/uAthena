@@ -32,5 +32,8 @@ void livemob_remove(struct block_list *bl);  // call when a mob leaves id_db
 // Apply func to every live mob. Safe against add/remove of any mob (including
 // the current one) from inside the callback.
 void livemob_foreach(int (*func)(DBKey, void*, va_list), va_list ap);
+// [multicore] The same for the mobs of one map.
+void livemob_foreach_map(int m, int (*func)(struct block_list*, va_list), ...);
+int livemob_count(int m);
 
 #endif /* _LIVEMOB_H_ */

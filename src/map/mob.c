@@ -16,6 +16,7 @@
 #include "pc.h"
 #include "status.h"
 #include "mob.h"
+#include "livemob.h"
 #include "quest.h"
 #include "achievement.h"
 #include "mercenary.h"	//[orn]
@@ -1499,26 +1500,9 @@ static int mob_ai_sub_hard(struct block_list *bl,va_list ap)
 }
 
 /*==========================================
- * Serious processing for mob in PC field of view (foreachclient)
- *------------------------------------------*/
-static int mob_ai_sub_foreachclient(struct map_session_data *sd,va_list ap)
-{
-	t_tick tick;
-	int active_range;
-	tick=va_arg(ap, t_tick);
-	// Radius around the player at which mobs switch to active (hard) AI -> they walk
-	// and look alive. mob_active_range>0 overrides the legacy AREA_SIZE*2; aggro/view
-	// range (range2) is untouched, so detection distance for aggressive mobs is unchanged.
-	active_range = battle_config.mob_active_range > 0 ? battle_config.mob_active_range : AREA_SIZE*2;
-	map_foreachinrange(mob_ai_sub_hard,&sd->bl, active_range, BL_MOB,tick);
-
-	return 0;
-}
-
-/*==========================================
  * Negligent mode MOB AI (PC is not in near)
  *------------------------------------------*/
-static t_tick g_mob_ai_sub_lazy_tick = 0;
+static WORLD_LOCAL t_tick g_mob_ai_sub_lazy_tick = 0;
 
 // [perf] "Is a PC within this mob's view?" probe, cached per mob for MOB_PCNEAR_TTL ms.
 // The probe (map_pc_near -> mobgrid scan) is hot under mob_ai&0x20 (run for every
@@ -1542,7 +1526,7 @@ static int mob_pc_near_cached(struct mob_data *md, t_tick tick)
 
 // [stallmetric] What one lazy-AI pass did and its slowest single mob action (S. 2026-12-13: a 104 ms mob_ai_lazy
 // pass on 12.12 02:22 with no hint which mob). Filled only with metrics_log on; read by mob_ai_lazy.
-static struct {
+static WORLD_LOCAL struct {
 	int walk, skill, warp, slave;	// actions done in this pass
 	int top_ms, top_id, top_class;	// the slowest one
 	short top_m;
@@ -1653,11 +1637,6 @@ static int mob_ai_sub_lazy(DBKey key,void * data,va_list ap)
 	return 0;
 }
 
-static int mob_ai_sub_lazy_wrapper(DBKey key,void * data,va_list ap)
-{
-	return mob_ai_sub_lazy(key, data, ap);
-}
-
 // [perf] block_list-signature wrapper so map_foreachinmap() can drive the same
 // per-mob AI (used by the per-active-map iteration under mob_ai&0x20).
 static int mob_ai_sub_lazy_bl(struct block_list *bl,va_list ap)
@@ -1670,20 +1649,14 @@ static int mob_ai_sub_lazy_bl(struct block_list *bl,va_list ap)
 /*==========================================
  * Negligent processing for mob outside PC field of view   (interval timer function)
  *------------------------------------------*/
-static int mob_ai_lazy(int tid, t_tick tick,intptr_t id,intptr_t data)
+// [multicore] every map its own mobs
+static void mob_ai_lazy_map(t_tick tick)
 {
-	// [perf] Under mob_ai&0x20 the 100ms hard timer already drives every mob via
-	// the same map_foreachmob(mob_ai_sub_lazy_wrapper): populated maps run the
-	// hard AI, player-less maps run the lazy path rate-limited to 10*MIN_MOBTHINKTIME
-	// (1000ms) by last_thinktime. The lazy cadence is set by that gate, not by this
-	// timer's period, so this once-a-second pass would only be gated out - skip it.
 	t_tick p0;
-	if (battle_config.mob_ai&0x20)
-		return 0;
 	g_mob_ai_sub_lazy_tick = tick;
 	memset(&lazy_stat, 0, sizeof(lazy_stat));
 	p0 = metrics_log ? gettick_nocache() : 0;
-	map_foreachmob(mob_ai_sub_lazy_wrapper,tick);	// mob-only index instead of full id_db scan [perf]
+	livemob_foreach_map(timer_cur_world - 1, mob_ai_sub_lazy_bl, tick);
 	if (metrics_log) {
 		// [stallmetric] a pass over 50 ms is named: how many actions of each kind, the slowest mob and its map
 		int ms = DIFF_TICK32(gettick_nocache(), p0);
@@ -1698,7 +1671,61 @@ static int mob_ai_lazy(int tid, t_tick tick,intptr_t id,intptr_t data)
 				db ? db->jname : "-", lazy_stat.top_ms > 0 ? map[lazy_stat.top_m].name : "-");
 		}
 	}
+}
+
+static int mob_ai_lazy_num(int m)
+{
+	return battle_config.mob_ai_lazy_skip_emptymap && map[m].users <= 0 ? 0 : livemob_count(m);
+}
+
+static int mob_ai_lazy(int tid, t_tick tick,intptr_t id,intptr_t data)
+{
+	// [perf] Under mob_ai&0x20 the 100ms hard timer already drives every mob via
+	// the same map_foreachmob(mob_ai_sub_lazy_wrapper): populated maps run the
+	// hard AI, player-less maps run the lazy path rate-limited to 10*MIN_MOBTHINKTIME
+	// (1000ms) by last_thinktime. The lazy cadence is set by that gate, not by this
+	// timer's period, so this once-a-second pass would only be gated out - skip it.
+	if (!(battle_config.mob_ai&0x20))
+		world_each(mob_ai_lazy_map, mob_ai_lazy_num, tick);
 	return 0;
+}
+
+static void mob_ai_hard_map(t_tick tick)
+{
+	int m = timer_cur_world - 1, i, n, w, x, y, r = battle_config.brk_peek_range + 5;
+
+	if (battle_config.mob_ai&0x20) {
+		g_mob_ai_sub_lazy_tick = tick;
+		livemob_foreach_map(m, mob_ai_sub_lazy_bl, tick);
+	} else {
+		// Radius around the player at which mobs switch to active (hard) AI -> they walk
+		// and look alive. mob_active_range>0 overrides the legacy AREA_SIZE*2; aggro/view
+		// range (range2) is untouched, so detection distance for aggressive mobs is unchanged.
+		int range = battle_config.mob_active_range > 0 ? battle_config.mob_active_range : AREA_SIZE*2;
+		world_people(&n);
+		for (i = 0; i < n; i++) {
+			struct map_session_data* sd = world_player(i, true);
+			if (sd)
+				map_foreachinrange(mob_ai_sub_hard, &sd->bl, range, BL_MOB, tick);
+		}
+	}
+
+	// [brk_peek B] a spot watched beyond a portal is alive, not asleep: its mobs run the full AI as if a player
+	// stood there (they roam; nobody to aggro). last_thinktime keeps a mob already handled from running twice.
+	if (battle_config.brk_peek && clif_brk_watched(m))
+		for (i = 0; clif_brk_watch_get(i, &w, &x, &y); i++)
+			if (w == m)
+				map_foreachinarea(mob_ai_sub_hard, m, x - r, y - r, x + r, y + r, BL_MOB, tick);
+}
+
+static int mob_ai_hard_num(int m)
+{
+	if (battle_config.brk_peek && clif_brk_watched(m))
+		return 1;
+	if (!(battle_config.mob_ai&0x20))
+		return world_people_num(m);
+	// [perf] with active_maps_only 0x20 costs by the ACTIVE maps, not by all live mobs: nobody sees the others
+	return battle_config.mob_ai_active_maps_only && map[m].users <= 0 ? 0 : livemob_count(m);
 }
 
 /*==========================================
@@ -1706,33 +1733,7 @@ static int mob_ai_lazy(int tid, t_tick tick,intptr_t id,intptr_t data)
  *------------------------------------------*/
 static int mob_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-
-	if (battle_config.mob_ai&0x20) {
-		g_mob_ai_sub_lazy_tick = tick;
-		if (battle_config.mob_ai_active_maps_only) {
-			// [perf] Iterate mobs only on maps that have players, so 0x20 cost
-			// scales with ACTIVE locations, not the total live-mob count (mobs on
-			// the other maps can't do anything a player would see this tick). The
-			// map_num scan is trivial; map_foreachinmap walks each populated map's
-			// per-block mob index (snapshot + freeblock_lock, free-safe).
-			int m;
-			for (m = 0; m < map_num; m++)
-				if (map[m].users > 0)
-					map_foreachinmap(mob_ai_sub_lazy_bl, m, BL_MOB, tick);
-		} else
-			map_foreachmob(mob_ai_sub_lazy_wrapper,tick);	// every live mob (flat index) [perf]
-	} else
-		clif_foreachclient(mob_ai_sub_foreachclient,tick);
-
-	// [brk_peek B] a spot watched beyond a portal is alive, not asleep (S. 17.12 «соседняя лока должна оживать»):
-	// its mobs run the full AI as if a player stood there (they roam; nobody to aggro). last_thinktime keeps a mob
-	// already handled this tick from running twice.
-	if (battle_config.brk_peek) {
-		int i, m, x, y, r = battle_config.brk_peek_range + 5;
-		for (i = 0; clif_brk_watch_get(i, &m, &x, &y); i++)
-			map_foreachinarea(mob_ai_sub_hard, m, x - r, y - r, x + r, y + r, BL_MOB, tick);
-	}
-
+	world_each(mob_ai_hard_map, mob_ai_hard_num, tick);
 	return 0;
 }
 

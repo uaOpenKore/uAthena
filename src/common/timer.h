@@ -91,6 +91,7 @@ unsigned long get_uptime(void);
 
 // [metrics] LOOPMETRIC (core.c)
 extern int metrics_log;
+extern double timer_metric_world_ms[2]; // [multicore] spent in the timers of world 0 / of the maps
 extern unsigned int timer_metric_run;
 extern t_tick timer_metric_slow_ms;
 extern TimerFunc timer_metric_slow_func;

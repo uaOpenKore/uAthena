@@ -7762,10 +7762,9 @@ int status_change_clear_buffs (struct block_list *bl, int type)
 }
 
 //Natural regen related stuff.
-static int natural_heal_diff_tick;
-static int status_natural_heal(DBKey key,void * data,va_list ap)
+static WORLD_LOCAL int natural_heal_diff_tick;
+static int status_natural_heal(struct block_list *bl)
 {
-	struct block_list *bl = (struct block_list*)data;
 	struct regen_data *regen;
 	struct status_data *status;
 	struct status_change *sc;
@@ -7955,23 +7954,26 @@ static int status_natural_heal(DBKey key,void * data,va_list ap)
 // reachable from its online master via sd->hd, so iterating pc_db (online players)
 // instead of the whole id_db covers every regen target while skipping the thousands
 // of mobs/NPCs/items that the old map_foreachiddb scan visited only to return 0. [perf]
-static int status_natural_heal_pc(DBKey key,void * data,va_list ap)
+static void status_natural_heal_map(t_tick tick)
 {
-	struct map_session_data *sd = (struct map_session_data*)data; // bl is the first member, data == &sd->bl
-	t_tick tick = va_arg(ap, t_tick);
-	// [multicore] each player's own clock: a player on a map that changes cores neither heals twice nor misses a turn
-	natural_heal_diff_tick = sd->heal_tick ? DIFF_TICK32(tick, sd->heal_tick) : NATURAL_HEAL_INTERVAL;
-	sd->heal_tick = tick;
-	status_natural_heal(key, data, ap);              // the player (status_natural_heal ignores key/ap)
-	if (sd->hd)
-		status_natural_heal(key, &sd->hd->bl, ap);   // his homunculus, if summoned (vaporized -> no-op via regen block)
-	return 0;
+	int i, n;
+	struct map_session_data** pl = world_people(&n);
+
+	for (i = 0; i < n; i++) {
+		struct map_session_data* sd = pl[i];
+		// [multicore] each player's own clock: a player on a map that changes cores neither heals twice nor misses a turn
+		natural_heal_diff_tick = sd->heal_tick ? DIFF_TICK32(tick, sd->heal_tick) : NATURAL_HEAL_INTERVAL;
+		sd->heal_tick = tick;
+		status_natural_heal(&sd->bl);
+		if (sd->hd)
+			status_natural_heal(&sd->hd->bl); // the homunculus, if summoned (vaporized -> no-op via regen block)
+	}
 }
 
 //Natural heal main timer.
 static int status_natural_heal_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	map_foreachpc(status_natural_heal_pc, tick);
+	world_each(status_natural_heal_map, NULL, tick);
 	return 0;
 }
 

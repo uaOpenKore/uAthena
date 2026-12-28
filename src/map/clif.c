@@ -434,21 +434,21 @@ int clif_send_sub(struct block_list *bl, va_list ap)
  *
  *------------------------------------------*/
 // [multicore] A packet for a client of another map goes there first: only the map a player is on writes to it.
-struct sent { int len; uint8 buf[1]; };
+struct sent { int len; bool own; uint8 buf[1]; }; // own: a packet of BornRok, not in packet_db
 
 static void clif_send_arrived(struct map_session_data* sd, void* data)
 {
 	struct sent* p = (struct sent*)data;
 	int fd;
 
-	if (sd == NULL || (fd = sd->fd) <= 0 || session[fd] == NULL || packet_db[sd->packet_ver][RBUFW(p->buf,0)].len == 0)
+	if (sd == NULL || (fd = sd->fd) <= 0 || session[fd] == NULL || (!p->own && packet_db[sd->packet_ver][RBUFW(p->buf,0)].len == 0))
 		return; // the packet must exist for the client version
 	WFIFOHEAD(fd,p->len);
 	memcpy(WFIFOP(fd,0), p->buf, p->len); clif_chat_utf8fix(fd);
 	WFIFOSET(fd,p->len);
 }
 
-static void clif_send_to(struct map_session_data* sd, const uint8* buf, int len)
+static void clif_send_to(struct map_session_data* sd, const uint8* buf, int len, bool own)
 {
 	struct sent* p;
 
@@ -456,6 +456,7 @@ static void clif_send_to(struct map_session_data* sd, const uint8* buf, int len)
 		return;
 	p = (struct sent*)aMalloc(sizeof(*p) + len);
 	p->len = len;
+	p->own = own;
 	memcpy(p->buf, buf, len);
 	world_send(sd, clif_send_arrived, p);
 }
@@ -610,7 +611,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 					(sd->bl.x < x0 || sd->bl.y < y0 || sd->bl.x > x1 || sd->bl.y > y1))
 					continue;
 
-				clif_send_to(sd, buf, len);
+				clif_send_to(sd, buf, len, false);
 			}
 			if (!enable_spy) //Skip unnecessary parsing. [Skotlex]
 				break;
@@ -662,7 +663,7 @@ int clif_send(const uint8* buf, int len, struct block_list* bl, enum send_target
 						(sd->bl.x < x0 || sd->bl.y < y0 || sd->bl.x > x1 || sd->bl.y > y1))
 						continue;
 
-					clif_send_to(sd, buf, len);
+					clif_send_to(sd, buf, len, false);
 				}
 			}
 			if (!enable_spy) //Skip unnecessary parsing. [Skotlex]
@@ -2027,9 +2028,20 @@ static int clif_delayquit(int tid, t_tick tick, intptr_t id, intptr_t data)
 	struct map_session_data *sd = NULL;
 
 	//Remove player from map server
-	if ((sd = map_id2sd(id)) != NULL && sd->fd == 0) //Should be a disconnected player.
-		map_quit(sd);
+	if ((sd = map_id2sd(id)) != NULL && sd->quit_timer == tid + 1) {
+		sd->quit_timer = 0;
+		if (sd->fd == 0) //Should be a disconnected player.
+			map_quit(sd);
+	}
 	return 0;
+}
+
+// The id is the account's: a timer left over would log out the next session of the player too early.
+void clif_delayquit_stop(struct map_session_data* sd)
+{
+	if (sd->quit_timer)
+		delete_timer(sd->quit_timer - 1, clif_delayquit);
+	sd->quit_timer = 0;
 }
 
 /*==========================================
@@ -2046,7 +2058,7 @@ void clif_quitsave(int fd,struct map_session_data *sd)
 		//And set a timer to make him quit later.
 		session[sd->fd]->session_data = NULL;
 		sd->fd = 0;
-		add_timer(gettick() + 10000, clif_delayquit, sd->bl.id, 0);
+		sd->quit_timer = add_timer(gettick() + 10000, clif_delayquit, sd->bl.id, 0) + 1;
 	}
 }
 
@@ -8739,14 +8751,17 @@ static void clif_brk_live(struct block_list* bl, int type, int x, int y, int tx,
 			WBUFL(buf,18) = aux;
 			built = true;
 		}
-		sd = map_id2sd(s->uid);
+		sd = (map_id2sd)(s->uid); // not a touch: the packet goes as a message
 		if (!sd || !sd->fd || sd->bornrok_build < BRK_LIVE_BUILD || session[sd->fd] == NULL || session[sd->fd]->eof
 			|| &sd->bl == bl)
 			continue;
-		WFIFOHEAD(sd->fd, 22);
-		memcpy(WFIFOP(sd->fd,0), buf, 22);
-		WFIFOSET(sd->fd, 22);
+		clif_send_to(sd, buf, 22, true);
 	}
+}
+
+bool clif_brk_watched(int m)
+{
+	return brk_map_subs[m] > 0;
 }
 
 bool clif_brk_watch_get(int i, int* m, int* x, int* y)
@@ -10026,7 +10041,7 @@ void clif_parse_Wis(int fd, struct map_session_data *sd)
 	}
 
 	// searching destination character
-	dstsd = map_nick2sd(target);
+	dstsd = (map_nick2sd)(target); // not a touch: the whisper goes as a message
 	// player is not on this map-server
 	// At this point, don't send wisp/page if it's not exactly the same name, because (example)
 	// if there are 'Test' player on an other map-server and 'test' player on this map-server,
@@ -12946,6 +12961,7 @@ int clif_parse(int fd)
 			packet_db[packet_ver][cmd].func(fd, sd);
 			if (timer_after_hook)
 				timer_after_hook(); // [multicore] whoever left goes to the new map now
+			world_packet_over();
 			timer_cur_world = 0;
 			if (metrics_log) {
 				int ms = DIFF_TICK32(gettick_nocache(), p0);

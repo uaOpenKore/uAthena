@@ -11409,18 +11409,20 @@ int skill_unit_timer_sub (struct block_list *bl, va_list ap)
 /*==========================================
  *
  *------------------------------------------*/
+static void skill_unit_map(t_tick tick)
+{
+	liveskillunit_foreach_map(timer_cur_world - 1, skill_unit_timer_sub, tick);
+}
+
 int skill_unit_timer (int tid, t_tick tick, intptr_t id, intptr_t data)
 {
+	// [perf] only the LIVE skill units instead of the whole global objects[] array (floor items + units + ...) every
+	// 100ms; [multicore] every map its own. Flag off = old map_foreachobject path.
 	map_freeblock_lock();
-
-	// [perf] iterate only the LIVE skill units instead of scanning the whole global
-	// objects[] array (floor items + units + ...) every 100ms. Behaviour-identical
-	// (same units, same order of processing); flag off = old map_foreachobject path.
 	if( battle_config.skill_unit_live_list )
-		liveskillunit_foreach( skill_unit_timer_sub, tick );
+		world_each( skill_unit_map, liveskillunit_count, tick );
 	else
 		map_foreachobject( skill_unit_timer_sub, BL_SKILL, tick );
-
 	map_freeblock_unlock();
 
 	return 0;

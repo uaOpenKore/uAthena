@@ -784,7 +784,7 @@ static const CommandProc cross_commands[] = {
 	atcommand_whobot, atcommand_homshuffle, atcommand_adopt, atcommand_invite, atcommand_duel, atcommand_leave,
 	atcommand_accept, atcommand_reject, atcommand_clone, atcommand_agitstart, atcommand_agitend, atcommand_agitstart2,
 	atcommand_agitend2, atcommand_shownpc, atcommand_hidenpc, atcommand_loadnpc, atcommand_unloadnpc, atcommand_npcmove,
-	atcommand_addwarp, atcommand_npctalk, atcommand_tonpc
+	atcommand_addwarp, atcommand_npctalk, atcommand_tonpc, atcommand_market, atcommand_buymarket, atcommand_sellto
 };
 
 struct pause_command { CommandProc proc; char command[100]; char params[1]; };

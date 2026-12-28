@@ -60,6 +60,7 @@ TimerWorldHook timer_world_hook = NULL;    // map-server: which world a new time
 
 // [metrics] LOOPMETRIC (core.c): 0 off, 1 summaries, 2 summaries + events. Set from the server's main conf.
 int metrics_log = 2;
+double timer_metric_world_ms[2];
 unsigned int timer_metric_run = 0;        // timer callbacks run
 t_tick timer_metric_slow_ms = 0;           // slowest callback since timer_metric_reset_slow()
 TimerFunc timer_metric_slow_func = NULL;
@@ -497,8 +498,15 @@ int do_timer(t_tick tick)
 			timer_round_hook();
 		next = TIMER_NEVER;
 		for (wi = 0; wi < worlds_num; wi++) {
-			if (world_next[wi] <= tick)
+			if (world_next[wi] <= tick) {
+				struct timespec a, b;
+				if (metrics_log) clock_gettime(CLOCK_MONOTONIC, &a);
 				do_timer_world(wi, tick);
+				if (metrics_log) {
+					clock_gettime(CLOCK_MONOTONIC, &b);
+					timer_metric_world_ms[wi != 0] += (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
+				}
+			}
 			if (world_next[wi] < next)
 				next = world_next[wi];
 		}

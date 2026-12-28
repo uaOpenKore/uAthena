@@ -61,3 +61,29 @@ void livemob_foreach(int (*func)(DBKey, void*, va_list), va_list ap)
 	}
 	map_freeblock_unlock();
 }
+
+int livemob_count(int m) { return livelist_count(&mobs, m); }
+
+void livemob_foreach_map(int m, int (*func)(struct block_list*, va_list), ...)
+{
+	struct block_list** snap;
+	int i, n = livelist_snapshot_map(&mobs, m, &snap);
+	va_list ap;
+
+	if (n == 0)
+		return;
+	va_start(ap, func);
+	map_freeblock_lock();
+	for (i = 0; i < n; i++) {
+		if (i + LIVEMOB_PREFETCH_AHEAD < n)
+			__builtin_prefetch(snap[i + LIVEMOB_PREFETCH_AHEAD], 0, 1);
+		if (MOBIDX(snap[i]) >= 0) { // else removed during this pass
+			va_list apc;
+			va_copy(apc, ap);
+			func(snap[i], apc);
+			va_end(apc);
+		}
+	}
+	map_freeblock_unlock();
+	va_end(ap);
+}

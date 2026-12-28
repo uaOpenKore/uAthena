@@ -9,7 +9,7 @@
 
 #include <string.h>
 
-struct livelist_map { struct block_list **arr; int count, cap; };
+struct livelist_map { struct block_list **arr; int count, cap; struct block_list **snap; int snap_cap; };
 struct livelist {
 	struct livelist_map *maps; int maps_num;
 	int count;                                // units in all lists
@@ -86,11 +86,34 @@ static int livelist_snapshot(struct livelist* l)
 	return n;
 }
 
+/// Copies the units of map m to the list's own snap: every map may go over its units at the same time.
+static int livelist_snapshot_map(struct livelist* l, int m, struct block_list*** out)
+{
+	struct livelist_map* q;
+
+	if (m + 1 >= l->maps_num || (q = &l->maps[m + 1])->count == 0)
+		return 0;
+	if (q->snap_cap < q->count) {
+		q->snap_cap = q->cap;
+		q->snap = (struct block_list**)aRealloc(q->snap, q->snap_cap * sizeof(*q->snap));
+	}
+	memcpy(q->snap, q->arr, q->count * sizeof(*q->snap));
+	*out = q->snap;
+	return q->count;
+}
+
+static inline int livelist_count(struct livelist* l, int m)
+{
+	return m + 1 < l->maps_num ? l->maps[m + 1].count : 0;
+}
+
 static void livelist_final(struct livelist* l)
 {
 	int w;
-	for (w = 0; w < l->maps_num; w++)
+	for (w = 0; w < l->maps_num; w++) {
 		if (l->maps[w].arr) aFree(l->maps[w].arr);
+		if (l->maps[w].snap) aFree(l->maps[w].snap);
+	}
 	if (l->maps) aFree(l->maps);
 	if (l->snap) aFree(l->snap);
 	l->maps = NULL; l->snap = NULL;

@@ -214,6 +214,7 @@ int npc_enable(const char* name, int flag)
 	struct npc_data* nd = strdb_get(npcname_db, name);
 	if (nd==NULL)
 		return 0;
+	world_m(nd->bl.m, __func__, "npc");
 
 	if (flag&1)
 		nd->sc.option&=~OPTION_INVISIBLE;
@@ -242,7 +243,7 @@ int npc_enable(const char* name, int flag)
 /*==========================================
  * NPCOT
  *------------------------------------------*/
-struct npc_data* npc_name2id(const char* name)
+struct npc_data* (npc_name2id)(const char* name)
 {
 	char key[NAME_LENGTH+1];
 	if (strlen(name) > NAME_LENGTH) { // [cloak] an NPC keeps the first 24 chars of its name (rAthena: 50)
@@ -441,6 +442,7 @@ int npc_event_doall_sub(DBKey key, void* data, va_list ap)
 	rid = va_arg(ap, int);
 
 	if( (p=strchr(p, ':')) && p && strcmpi(name, p)==0 ) {
+		world_m(ev->nd->bl.m, __func__, "event of all");
 		if(rid)
 			npc_event_sub(((struct map_session_data *)map_id2bl(rid)),ev,key.str);
 		else
@@ -484,6 +486,7 @@ int npc_event_do_sub(DBKey key, void* data, va_list ap)
 	name = va_arg(ap, const char *);
 
 	if (p && strcmpi(name, p)==0) {
+		world_m(ev->nd->bl.m, __func__, "event");
 		run_script(ev->nd->u.scr.script,ev->pos,0,ev->nd->bl.id);
 		(*c)++;
 	}
@@ -498,6 +501,12 @@ int npc_event_do(const char* name)
 		return npc_event_doall(name+2);
 	}
 
+	struct event_data* ev = strdb_get(ev_db, name);
+	if (ev) { // the usual case: spelled like the label, no walk over all events of the server
+		world_m(ev->nd->bl.m, __func__, "event");
+		run_script(ev->nd->u.scr.script,ev->pos,0,ev->nd->bl.id);
+		return 1;
+	}
 	ev_db->foreach(ev_db,npc_event_do_sub,&c,name);
 	return c;
 }

@@ -905,17 +905,21 @@ void mercenary_cmd_return(struct mercenary_data *md)
 	unit_walktobl(&md->bl, &md->master->bl, MERC_FOLLOW_DISTANCE, 0);
 }
 
-static int merc_ai_sub_foreachclient(struct map_session_data *sd, va_list ap)
+static void merc_ai_hard_map(t_tick tick)
 {
-	t_tick tick = va_arg(ap, t_tick);
-	if( sd->md && sd->md->bl.prev != NULL )
-		merc_ai_sub_hard(sd->md, sd, tick);
-	return 0;
+	int i, n;
+
+	world_people(&n);
+	for (i = 0; i < n; i++) {
+		struct map_session_data* sd = world_player(i, true);
+		if (sd && sd->md && sd->md->bl.prev != NULL)
+			merc_ai_sub_hard(sd->md, sd, tick);
+	}
 }
 
-static int merc_ai_hard(int tid, t_tick tick, intptr_t id, intptr_t data)
+static int merc_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	clif_foreachclient(merc_ai_sub_foreachclient, tick);
+	world_each(merc_ai_hard_map, NULL, tick);
 	return 0;
 }
 

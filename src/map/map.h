@@ -552,6 +552,7 @@ struct map_session_data {
 	bool load_on_arrival; // LoadEndAck came (or was called) on the way
 	int *carried, carried_num; // its timers on the way
 	int people_world, people_pos; // its place in the list of its map (world.c)
+	int quit_timer; // clif_delayquit + 1, 0 = none
 	bool packet_waits; // its next packet is for the general pause
 	unsigned short party_x, party_y; unsigned int party_hp; // what the party has been shown last
 	t_tick heal_tick; // [multicore] when HP/SP last recovered: the player's own clock, not one for the server

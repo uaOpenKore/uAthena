@@ -77,7 +77,16 @@ void npc_setcells(struct npc_data* nd);
 void npc_movenpc(struct npc_data* nd, int x, int y);
 int npc_enable(const char* name, int flag);
 int npc_changename(const char* name, const char* newname, short look); // [Lance]
-struct npc_data* npc_name2id(const char* name);
+struct npc_data* (npc_name2id)(const char* name);
+void world_npc_touch(int m, const char* who); // world.c
+// [multicore] a script or a command that takes hold of an npc of another map
+static inline struct npc_data* world_npc(struct npc_data* nd, const char* who)
+{
+	if (nd)
+		world_npc_touch(nd->bl.m, who);
+	return nd;
+}
+#define npc_name2id(name) world_npc(npc_name2id(name), __func__)
 
 int npc_get_new_npc_id(void);
 int npc_sprite_for_oldclient(int class_);
