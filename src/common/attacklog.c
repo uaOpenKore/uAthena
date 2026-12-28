@@ -1,6 +1,7 @@
 // Abnormal packets and connections log (S. 2026-11-21), see attacklog.h.
 #include "attacklog.h"
 #include "socket.h"
+#include "cores.h"
 #include "showmsg.h"
 
 #include <stdarg.h>
@@ -116,6 +117,7 @@ void attacklog(uint32 ip, const char* who, const char* fmt, ...)
 {
 	char what[512];
 	va_list ap;
+	cores_alone(); // [multicore] rare, and one file
 	if (!attacklog_allow(ip))
 		return;
 	va_start(ap, fmt);
@@ -133,6 +135,7 @@ void attacklog_packet(int fd, const char* who, const char* fmt, ...)
 	if (fd <= 0 || fd >= SOCKET_MAX || session[fd] == NULL)
 		return;
 	ip = session[fd]->client_addr;
+	cores_alone(); // [multicore] rare, and one file
 	if (!attacklog_allow(ip))
 		return;
 	va_start(ap, fmt);
@@ -157,6 +160,7 @@ void attacklog_packet_head(int fd, const char* who, const unsigned char* head_by
 	if (fd <= 0 || fd >= SOCKET_MAX || session[fd] == NULL)
 		return;
 	ip = session[fd]->client_addr;
+	cores_alone(); // [multicore] rare, and one file
 	if (!attacklog_allow(ip))
 		return;
 	va_start(ap, fmt);

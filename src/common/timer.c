@@ -360,7 +360,9 @@ static int timer_put(t_tick tick, TimerFunc func, intptr_t id, intptr_t data, in
 	td->type = type;
 	td->interval = interval;
 	td->world = world >= 0 && world < worlds_num ? world : 0;
-	if (cores_on && td->world != timer_cur_world) { // the server's own heap: any core may add to it, none runs it now
+	if (cores_on && td->world != 0 && td->world != timer_cur_world && CORE_OF(td->world) != core_id)
+		cores_alone(); // the heap of a map another core works on
+	if (cores_on && td->world == 0) { // the server's own heap: any core may add to it, none runs it now
 		pthread_mutex_lock(&timer_lock);
 		push_timer_heap(tid);
 		pthread_mutex_unlock(&timer_lock);
@@ -413,7 +415,20 @@ t_tick addtick_timer(int tid, t_tick tick)
 //Reworked for the min-heap: the timer is located in O(1) via its heap_pos
 //back-reference, then sifted up or down in O(log n). (The old sorted-array
 //version was buggy - it did not reorganize the heap correctly.)
+static t_tick settick_locked(int tid, t_tick tick);
+
 t_tick settick_timer(int tid, t_tick tick)
+{
+	t_tick r;
+	if (!cores_on || TD(tid).world != 0)
+		return settick_locked(tid, tick);
+	pthread_mutex_lock(&timer_lock);
+	r = settick_locked(tid, tick);
+	pthread_mutex_unlock(&timer_lock);
+	return r;
+}
+
+static t_tick settick_locked(int tid, t_tick tick)
 {
 	struct timer_world* w;
 	int pos;
@@ -469,10 +484,16 @@ static void do_timer_world(int wi, t_tick tick)
 			f(i, diff < -1000 ? tick : td->tick, td->id, td->data);
 			if (timer_after_hook)
 				timer_after_hook();
+			cores_point();
 			__atomic_add_fetch(&timer_metric_run, 1, __ATOMIC_RELAXED);
 			if (metrics_log) {
 				t_tick took = DIFF_TICK(gettick_nocache(), t0);
-				if (took > timer_metric_slow_ms) { timer_metric_slow_ms = took; timer_metric_slow_func = f; }
+				if (took > __atomic_load_n(&timer_metric_slow_ms, __ATOMIC_RELAXED)) {
+					CORES_LOCK(&timer_lock);
+					__atomic_store_n(&timer_metric_slow_ms, took, __ATOMIC_RELAXED);
+					timer_metric_slow_func = f;
+					CORES_UNLOCK(&timer_lock);
+				}
 			}
 		}
 		if (td->type & TIMER_REMOVE_HEAP) {
@@ -501,6 +522,62 @@ static void do_timer_world(int wi, t_tick tick)
 	}
 }
 
+static t_tick run_tick; // the tick of the round the cores work on
+
+/// The timers of world wi that are due, with the time they took.
+static void do_timer_timed(int wi, t_tick tick)
+{
+	struct timespec a, b;
+
+	if (!metrics_log) {
+		do_timer_world(wi, tick);
+		return;
+	}
+	clock_gettime(CLOCK_MONOTONIC, &a);
+	do_timer_world(wi, tick);
+	clock_gettime(CLOCK_MONOTONIC, &b);
+	CORES_LOCK(&timer_lock);
+	timer_metric_world_ms[wi != 0] += (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
+	CORES_UNLOCK(&timer_lock);
+}
+
+/// The share of one core: its maps.
+static void do_timer_core(int core)
+{
+	int wi;
+
+	gettick_nocache();
+	for (wi = 1; wi < worlds_num; wi++)
+		if (CORE_OF(wi) == core && world_next[wi] <= run_tick)
+			do_timer_timed(wi, run_tick);
+	timer_cur_world = 0;
+	timer_cur_func = NULL;
+}
+
+/// The maps with a timer that is due: side by side if they belong to more than one core.
+static void do_timer_maps(t_tick tick)
+{
+	int wi, first = -1;
+	bool many = false;
+
+	for (wi = 1; wi < worlds_num && !many; wi++)
+		if (world_next[wi] <= tick) {
+			if (first < 0)
+				first = wi;
+			else
+				many = CORE_OF(wi) != CORE_OF(first);
+		}
+	if (first < 0)
+		return;
+	if (many) {
+		run_tick = tick;
+		cores_run(do_timer_core);
+	} else
+		for (wi = first; wi < worlds_num; wi++)
+			if (world_next[wi] <= tick)
+				do_timer_timed(wi, tick);
+}
+
 int do_timer(t_tick tick)
 {
 	t_tick next;
@@ -510,22 +587,12 @@ int do_timer(t_tick tick)
 	for (;;) {
 		if (timer_round_hook)
 			timer_round_hook();
-		next = TIMER_NEVER;
-		for (wi = 0; wi < worlds_num; wi++) {
-			if (world_next[wi] <= tick) {
-				struct timespec a, b;
-				if (metrics_log) clock_gettime(CLOCK_MONOTONIC, &a);
-				do_timer_world(wi, tick);
-				if (metrics_log) {
-					clock_gettime(CLOCK_MONOTONIC, &b);
-					timer_metric_world_ms[wi != 0] += (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
-				}
-			}
-			if (world_next[wi] < next)
-				next = world_next[wi];
-		}
+		if (world_next[0] <= tick)
+			do_timer_timed(0, tick); // the server itself: alone
+		do_timer_maps(tick);
 		timer_cur_world = 0;
 		timer_cur_func = NULL;
+		next = TIMER_NEVER;
 		for (wi = 0; wi < worlds_num && world_next[wi] > tick; wi++)
 			if (world_next[wi] < next)
 				next = world_next[wi];

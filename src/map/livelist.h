@@ -37,7 +37,7 @@ static void livelist_add(struct livelist* l, struct block_list* bl, int m)
 	*l->idx(bl) = q->count;
 	*l->in(bl) = w;
 	q->arr[q->count++] = bl;
-	l->count++;
+	__atomic_add_fetch(&l->count, 1, __ATOMIC_RELAXED);
 }
 
 /// Returns 1 when the unit was in a list.
@@ -58,7 +58,7 @@ static int livelist_remove(struct livelist* l, struct block_list* bl)
 	}
 	q->arr[q->count] = NULL;
 	*l->idx(bl) = -1;
-	l->count--;
+	__atomic_sub_fetch(&l->count, 1, __ATOMIC_RELAXED);
 	return 1;
 }
 

@@ -231,14 +231,14 @@ int chrif_save(struct map_session_data *sd, int flag)
 	if (sd->state.reg_dirty&1)
 		intif_saveregistry(sd, 1); //Save account2 regs
 
-	WFIFOHEAD(char_fd, sizeof(sd->status) + 13);
-	WFIFOW(char_fd,0) = 0x2b01;
-	WFIFOW(char_fd,2) = sizeof(sd->status) + 13;
-	WFIFOL(char_fd,4) = sd->status.account_id;
-	WFIFOL(char_fd,8) = sd->status.char_id;
-	WFIFOB(char_fd,12) = (flag==1)?1:0; //Flag to tell char-server this character is quitting.
-	memcpy(WFIFOP(char_fd,13), &sd->status, sizeof(sd->status));
-	WFIFOSET(char_fd, WFIFOW(char_fd,2));
+	WFIFOHEAD(chrif_fd(), sizeof(sd->status) + 13);
+	WFIFOW(chrif_fd(),0) = 0x2b01;
+	WFIFOW(chrif_fd(),2) = sizeof(sd->status) + 13;
+	WFIFOL(chrif_fd(),4) = sd->status.account_id;
+	WFIFOL(chrif_fd(),8) = sd->status.char_id;
+	WFIFOB(chrif_fd(),12) = (flag==1)?1:0; //Flag to tell char-server this character is quitting.
+	memcpy(WFIFOP(chrif_fd(),13), &sd->status, sizeof(sd->status));
+	WFIFOSET(chrif_fd(), WFIFOW(chrif_fd(),2));
 
 	if (sd->hd && merc_is_hom_active(sd->hd))
 		merc_save(sd->hd);
@@ -361,20 +361,20 @@ int chrif_changemapserver(struct map_session_data* sd, short map, int x, int y, 
 		return -1;
 	}
 
-	WFIFOHEAD(char_fd,35);
-	WFIFOW(char_fd, 0) = 0x2b05;
-	WFIFOL(char_fd, 2) = sd->bl.id;
-	WFIFOL(char_fd, 6) = sd->login_id1;
-	WFIFOL(char_fd,10) = sd->login_id2;
-	WFIFOL(char_fd,14) = sd->status.char_id;
-	WFIFOW(char_fd,18) = map;
-	WFIFOW(char_fd,20) = x;
-	WFIFOW(char_fd,22) = y;
-	WFIFOL(char_fd,24) = htonl(ip);
-	WFIFOW(char_fd,28) = htons(port);
-	WFIFOB(char_fd,30) = sd->status.sex;
-	WFIFOL(char_fd,31) = 0; // sd's IP, not used anymore
-	WFIFOSET(char_fd,35);
+	WFIFOHEAD(chrif_fd(),35);
+	WFIFOW(chrif_fd(), 0) = 0x2b05;
+	WFIFOL(chrif_fd(), 2) = sd->bl.id;
+	WFIFOL(chrif_fd(), 6) = sd->login_id1;
+	WFIFOL(chrif_fd(),10) = sd->login_id2;
+	WFIFOL(chrif_fd(),14) = sd->status.char_id;
+	WFIFOW(chrif_fd(),18) = map;
+	WFIFOW(chrif_fd(),20) = x;
+	WFIFOW(chrif_fd(),22) = y;
+	WFIFOL(chrif_fd(),24) = htonl(ip);
+	WFIFOW(chrif_fd(),28) = htons(port);
+	WFIFOB(chrif_fd(),30) = sd->status.sex;
+	WFIFOL(chrif_fd(),31) = 0; // sd's IP, not used anymore
+	WFIFOSET(chrif_fd(),35);
 
 	return 0;
 }
@@ -462,11 +462,11 @@ int chrif_scdata_request(int account_id, int char_id)
 #ifdef ENABLE_SC_SAVING
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,10);
-	WFIFOW(char_fd,0) = 0x2afc;
-	WFIFOL(char_fd,2) = account_id;
-	WFIFOL(char_fd,6) = char_id;
-	WFIFOSET(char_fd,10);
+	WFIFOHEAD(chrif_fd(),10);
+	WFIFOW(chrif_fd(),0) = 0x2afc;
+	WFIFOL(chrif_fd(),2) = account_id;
+	WFIFOL(chrif_fd(),6) = char_id;
+	WFIFOSET(chrif_fd(),10);
 #endif
 	return 0;
 }
@@ -731,13 +731,13 @@ int chrif_charselectreq(struct map_session_data* sd, uint32 s_ip)
 		return -1;
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,18);
-	WFIFOW(char_fd, 0) = 0x2b02;
-	WFIFOL(char_fd, 2) = sd->bl.id;
-	WFIFOL(char_fd, 6) = sd->login_id1;
-	WFIFOL(char_fd,10) = sd->login_id2;
-	WFIFOL(char_fd,14) = htonl(s_ip);
-	WFIFOSET(char_fd,18);
+	WFIFOHEAD(chrif_fd(),18);
+	WFIFOW(chrif_fd(), 0) = 0x2b02;
+	WFIFOL(chrif_fd(), 2) = sd->bl.id;
+	WFIFOL(chrif_fd(), 6) = sd->login_id1;
+	WFIFOL(chrif_fd(),10) = sd->login_id2;
+	WFIFOL(chrif_fd(),14) = htonl(s_ip);
+	WFIFOSET(chrif_fd(),18);
 
 	return 0;
 }
@@ -751,10 +751,10 @@ int chrif_searchcharid(int char_id)
 		return -1;
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,6);
-	WFIFOW(char_fd,0) = 0x2b08;
-	WFIFOL(char_fd,2) = char_id;
-	WFIFOSET(char_fd,6);
+	WFIFOHEAD(chrif_fd(),6);
+	WFIFOW(chrif_fd(),0) = 0x2b08;
+	WFIFOL(chrif_fd(),2) = char_id;
+	WFIFOSET(chrif_fd(),6);
 
 	return 0;
 }
@@ -769,12 +769,12 @@ int chrif_changegm(int id, const char *pass, int len)
 
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd, len + 8);
-	WFIFOW(char_fd,0) = 0x2b0a;
-	WFIFOW(char_fd,2) = len + 8;
-	WFIFOL(char_fd,4) = id;
-	memcpy(WFIFOP(char_fd,8), pass, len);
-	WFIFOSET(char_fd, len + 8);
+	WFIFOHEAD(chrif_fd(), len + 8);
+	WFIFOW(chrif_fd(),0) = 0x2b0a;
+	WFIFOW(chrif_fd(),2) = len + 8;
+	WFIFOL(chrif_fd(),4) = id;
+	memcpy(WFIFOP(chrif_fd(),8), pass, len);
+	WFIFOSET(chrif_fd(), len + 8);
 
 	return 0;
 }
@@ -789,12 +789,12 @@ int chrif_changeemail(int id, const char *actual_email, const char *new_email)
 
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,86);
-	WFIFOW(char_fd,0) = 0x2b0c;
-	WFIFOL(char_fd,2) = id;
-	memcpy(WFIFOP(char_fd,6), actual_email, 40);
-	memcpy(WFIFOP(char_fd,46), new_email, 40);
-	WFIFOSET(char_fd,86);
+	WFIFOHEAD(chrif_fd(),86);
+	WFIFOW(chrif_fd(),0) = 0x2b0c;
+	WFIFOL(chrif_fd(),2) = id;
+	memcpy(WFIFOP(chrif_fd(),6), actual_email, 40);
+	memcpy(WFIFOP(chrif_fd(),46), new_email, 40);
+	WFIFOSET(chrif_fd(),86);
 
 	return 0;
 }
@@ -813,21 +813,21 @@ int chrif_char_ask_name(int id, char * character_name, short operation_type, int
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd, 44);
-	WFIFOW(char_fd, 0) = 0x2b0e;
-	WFIFOL(char_fd, 2) = id; // account_id of who ask (for answer) -1 if nobody
-	memcpy(WFIFOP(char_fd,6), character_name, NAME_LENGTH);
-	WFIFOW(char_fd, 30) = operation_type; // type of operation
+	WFIFOHEAD(chrif_fd(), 44);
+	WFIFOW(chrif_fd(), 0) = 0x2b0e;
+	WFIFOL(chrif_fd(), 2) = id; // account_id of who ask (for answer) -1 if nobody
+	memcpy(WFIFOP(chrif_fd(),6), character_name, NAME_LENGTH);
+	WFIFOW(chrif_fd(), 30) = operation_type; // type of operation
 	if (operation_type == 2) {
-		WFIFOW(char_fd, 32) = year;
-		WFIFOW(char_fd, 34) = month;
-		WFIFOW(char_fd, 36) = day;
-		WFIFOW(char_fd, 38) = hour;
-		WFIFOW(char_fd, 40) = minute;
-		WFIFOW(char_fd, 42) = second;
+		WFIFOW(chrif_fd(), 32) = year;
+		WFIFOW(chrif_fd(), 34) = month;
+		WFIFOW(chrif_fd(), 36) = day;
+		WFIFOW(chrif_fd(), 38) = hour;
+		WFIFOW(chrif_fd(), 40) = minute;
+		WFIFOW(chrif_fd(), 42) = second;
 	}
 //	ShowInfo("chrif : sent 0x2b0e\n");
-	WFIFOSET(char_fd,44);
+	WFIFOSET(chrif_fd(),44);
 
 	return 0;
 }
@@ -839,12 +839,12 @@ int chrif_changesex(int id, int sex)
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,9);
-	WFIFOW(char_fd,0) = 0x2b11;
-	WFIFOW(char_fd,2) = 9;
-	WFIFOL(char_fd,4) = id;
-	WFIFOB(char_fd,8) = sex;
-	WFIFOSET(char_fd,9);
+	WFIFOHEAD(chrif_fd(),9);
+	WFIFOW(chrif_fd(),0) = 0x2b11;
+	WFIFOW(chrif_fd(),2) = 9;
+	WFIFOL(chrif_fd(),4) = id;
+	WFIFOB(chrif_fd(),8) = sex;
+	WFIFOSET(chrif_fd(),9);
 	return 0;
 }
 
@@ -1168,9 +1168,9 @@ int chrif_reloadGMdb(void)
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,2);
-	WFIFOW(char_fd,0) = 0x2af7;
-	WFIFOSET(char_fd,2);
+	WFIFOHEAD(chrif_fd(),2);
+	WFIFOW(chrif_fd(),0) = 0x2af7;
+	WFIFOSET(chrif_fd(),2);
 
 	return 0;
 }
@@ -1203,12 +1203,12 @@ int chrif_updatefamelist(struct map_session_data* sd)
 			return 0;
 	}
 
-	WFIFOHEAD(char_fd, 11);
-	WFIFOW(char_fd,0) = 0x2b10;
-	WFIFOL(char_fd,2) = sd->status.char_id;
-	WFIFOL(char_fd,6) = sd->status.fame;
-	WFIFOB(char_fd,10) = type;
-	WFIFOSET(char_fd,11);
+	WFIFOHEAD(chrif_fd(), 11);
+	WFIFOW(chrif_fd(),0) = 0x2b10;
+	WFIFOL(chrif_fd(),2) = sd->status.char_id;
+	WFIFOL(chrif_fd(),6) = sd->status.fame;
+	WFIFOB(chrif_fd(),10) = type;
+	WFIFOSET(chrif_fd(),11);
 
 	return 0;
 }
@@ -1217,9 +1217,9 @@ int chrif_buildfamelist(void)
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,2);
-	WFIFOW(char_fd,0) = 0x2b1a;
-	WFIFOSET(char_fd,2);
+	WFIFOHEAD(chrif_fd(),2);
+	WFIFOW(chrif_fd(),0) = 0x2b1a;
+	WFIFOSET(chrif_fd(),2);
 
 	return 0;
 }
@@ -1291,10 +1291,10 @@ int chrif_save_scdata(struct map_session_data *sd)
 	chrif_check(-1);
 	tick = gettick();
 	
-	WFIFOHEAD(char_fd, 14 + SC_MAX*sizeof(struct status_change_data));
-	WFIFOW(char_fd,0) = 0x2b1c;
-	WFIFOL(char_fd,4) = sd->status.account_id;
-	WFIFOL(char_fd,8) = sd->status.char_id;
+	WFIFOHEAD(chrif_fd(), 14 + SC_MAX*sizeof(struct status_change_data));
+	WFIFOW(chrif_fd(),0) = 0x2b1c;
+	WFIFOL(chrif_fd(),4) = sd->status.account_id;
+	WFIFOL(chrif_fd(),8) = sd->status.char_id;
 	for (i = 0; i < SC_MAX; i++)
 	{
 		if (sd->sc.data[i].timer == -1)
@@ -1308,15 +1308,15 @@ int chrif_save_scdata(struct map_session_data *sd)
 		data.val2 = sd->sc.data[i].val2;
 		data.val3 = sd->sc.data[i].val3;
 		data.val4 = sd->sc.data[i].val4;
-		memcpy(WFIFOP(char_fd,14 +count*sizeof(struct status_change_data)),
+		memcpy(WFIFOP(chrif_fd(),14 +count*sizeof(struct status_change_data)),
 			&data, sizeof(struct status_change_data));
 		count++;
 	}
 	if (count == 0)
 		return 0; //Nothing to save.
-	WFIFOW(char_fd,12) = count;
-	WFIFOW(char_fd,2) = 14 +count*sizeof(struct status_change_data); //Total packet size
-	WFIFOSET(char_fd,WFIFOW(char_fd,2));
+	WFIFOW(chrif_fd(),12) = count;
+	WFIFOW(chrif_fd(),2) = 14 +count*sizeof(struct status_change_data); //Total packet size
+	WFIFOSET(chrif_fd(),WFIFOW(chrif_fd(),2));
 #endif
 	return 0;
 }
@@ -1390,11 +1390,11 @@ int chrif_load_scdata(int fd)
 
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd, sizeof(buf) + 10);
-	WFIFOW(char_fd,0) = 0x2b16;
-	WFIFOW(char_fd,2) = base_rate;
-	WFIFOW(char_fd,4) = job_rate;
-	WFIFOW(char_fd,6) = drop_rate;
+	WFIFOHEAD(chrif_fd(), sizeof(buf) + 10);
+	WFIFOW(chrif_fd(),0) = 0x2b16;
+	WFIFOW(chrif_fd(),2) = base_rate;
+	WFIFOW(chrif_fd(),4) = job_rate;
+	WFIFOW(chrif_fd(),6) = drop_rate;
 
 	if ((fp = fopen(motd_txt, "r")) != NULL) {
 		if (fgets(buf, sizeof(buf), fp) != NULL)
@@ -1405,16 +1405,16 @@ int chrif_load_scdata(int fd)
 					break;
 				}
 			}
-			WFIFOW(char_fd,8) = sizeof(buf) + 10;
-			memcpy(WFIFOP(char_fd,10), buf, sizeof(buf));
+			WFIFOW(chrif_fd(),8) = sizeof(buf) + 10;
+			memcpy(WFIFOP(chrif_fd(),10), buf, sizeof(buf));
 		}
 		fclose(fp);
 	} else {
 		memset(buf, 0, sizeof(buf)); //No data found, send empty packets?
-		WFIFOW(char_fd,8) = sizeof(buf) + 10;
-		memcpy(WFIFOP(char_fd,10), buf, sizeof(buf));
+		WFIFOW(chrif_fd(),8) = sizeof(buf) + 10;
+		memcpy(WFIFOP(chrif_fd(),10), buf, sizeof(buf));
 	}
-	WFIFOSET(char_fd,WFIFOW(char_fd,8));
+	WFIFOSET(chrif_fd(),WFIFOW(chrif_fd(),8));
 	return 0;
 }
 
@@ -1426,11 +1426,11 @@ int chrif_char_offline(struct map_session_data *sd)
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,10);
-	WFIFOW(char_fd,0) = 0x2b17;
-	WFIFOL(char_fd,2) = sd->status.char_id;
-	WFIFOL(char_fd,6) = sd->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
-	WFIFOSET(char_fd,10);
+	WFIFOHEAD(chrif_fd(),10);
+	WFIFOW(chrif_fd(),0) = 0x2b17;
+	WFIFOL(chrif_fd(),2) = sd->status.char_id;
+	WFIFOL(chrif_fd(),6) = sd->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
+	WFIFOSET(chrif_fd(),10);
 
 	return 0;
 }
@@ -1503,9 +1503,9 @@ int chrif_char_reset_offline(void)
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,2);
-	WFIFOW(char_fd,0) = 0x2b18;
-	WFIFOSET(char_fd,2);
+	WFIFOHEAD(chrif_fd(),2);
+	WFIFOW(chrif_fd(),0) = 0x2b18;
+	WFIFOSET(chrif_fd(),2);
 
 	return 0;
 }
@@ -1518,11 +1518,11 @@ int chrif_char_online(struct map_session_data *sd)
 {
 	chrif_check(-1);
 
-	WFIFOHEAD(char_fd,10);
-	WFIFOW(char_fd,0) = 0x2b19;
-	WFIFOL(char_fd,2) = sd->status.char_id;
-	WFIFOL(char_fd,6) = sd->status.account_id;
-	WFIFOSET(char_fd,10);
+	WFIFOHEAD(chrif_fd(),10);
+	WFIFOW(chrif_fd(),0) = 0x2b19;
+	WFIFOL(chrif_fd(),2) = sd->status.char_id;
+	WFIFOL(chrif_fd(),6) = sd->status.account_id;
+	WFIFOSET(chrif_fd(),10);
 
 	return 0;
 }
@@ -1669,10 +1669,10 @@ int send_usercount_tochar(int tid, t_tick tick, intptr_t id, intptr_t data)
 		return 0;
 	last_count = count;
 
-	WFIFOHEAD(char_fd,4);
-	WFIFOW(char_fd,0) = 0x2afe;
-	WFIFOW(char_fd,2) = count;
-	WFIFOSET(char_fd,4);
+	WFIFOHEAD(chrif_fd(),4);
+	WFIFOW(chrif_fd(),0) = 0x2afe;
+	WFIFOW(chrif_fd(),2) = count;
+	WFIFOSET(chrif_fd(),4);
 	return 0;
 }
 
@@ -1686,23 +1686,23 @@ int send_usercount_tochar(int tid, t_tick tick, intptr_t id, intptr_t data)
 int chrif_playlimit_block(int account_id, int seconds)
 {
 	chrif_check(-1);
-	WFIFOHEAD(char_fd, 10);
-	WFIFOW(char_fd,0) = 0x2b29;
-	WFIFOL(char_fd,2) = account_id;
-	WFIFOL(char_fd,6) = seconds;
-	WFIFOSET(char_fd, 10);
+	WFIFOHEAD(chrif_fd(), 10);
+	WFIFOW(chrif_fd(),0) = 0x2b29;
+	WFIFOL(chrif_fd(),2) = account_id;
+	WFIFOL(chrif_fd(),6) = seconds;
+	WFIFOSET(chrif_fd(), 10);
 	return 0;
 }
 
 int chrif_autotrade_load(int account_id, int char_id, int sex)
 {
 	chrif_check(-1);
-	WFIFOHEAD(char_fd, 11);
-	WFIFOW(char_fd,0) = 0x2b25;
-	WFIFOL(char_fd,2) = account_id;
-	WFIFOL(char_fd,6) = char_id;
-	WFIFOB(char_fd,10) = sex;
-	WFIFOSET(char_fd, 11);
+	WFIFOHEAD(chrif_fd(), 11);
+	WFIFOW(chrif_fd(),0) = 0x2b25;
+	WFIFOL(chrif_fd(),2) = account_id;
+	WFIFOL(chrif_fd(),6) = char_id;
+	WFIFOB(chrif_fd(),10) = sex;
+	WFIFOSET(chrif_fd(), 11);
 	return 0;
 }
 
@@ -1711,11 +1711,11 @@ int chrif_autotrade_load(int account_id, int char_id, int sex)
 int chrif_autotrade_notonline(struct map_session_data* sd)
 {
 	chrif_check(-1);
-	WFIFOHEAD(char_fd, 10);
-	WFIFOW(char_fd,0) = 0x2b27;
-	WFIFOL(char_fd,2) = sd->bl.id; // AUTOTRADE_ID
-	WFIFOL(char_fd,6) = sd->status.char_id;
-	WFIFOSET(char_fd, 10);
+	WFIFOHEAD(chrif_fd(), 10);
+	WFIFOW(chrif_fd(),0) = 0x2b27;
+	WFIFOL(chrif_fd(),2) = sd->bl.id; // AUTOTRADE_ID
+	WFIFOL(chrif_fd(),6) = sd->status.char_id;
+	WFIFOSET(chrif_fd(), 10);
 	return 0;
 }
 
@@ -1724,13 +1724,13 @@ int chrif_autotrade_notonline(struct map_session_data* sd)
 int chrif_onlinestat_paid(struct map_session_data* sd, int minutes, int kind)
 {
 	chrif_check(-1);
-	WFIFOHEAD(char_fd, 15);
-	WFIFOW(char_fd,0) = 0x2b28;
-	WFIFOL(char_fd,2) = sd->status.account_id;
-	WFIFOL(char_fd,6) = sd->status.char_id;
-	WFIFOL(char_fd,10) = minutes;
-	WFIFOB(char_fd,14) = kind;
-	WFIFOSET(char_fd, 15);
+	WFIFOHEAD(chrif_fd(), 15);
+	WFIFOW(chrif_fd(),0) = 0x2b28;
+	WFIFOL(chrif_fd(),2) = sd->status.account_id;
+	WFIFOL(chrif_fd(),6) = sd->status.char_id;
+	WFIFOL(chrif_fd(),10) = minutes;
+	WFIFOB(chrif_fd(),14) = kind;
+	WFIFOSET(chrif_fd(), 15);
 	return 0;
 }
 
@@ -1742,16 +1742,16 @@ int send_users_tochar(int tid, t_tick tick, intptr_t id, intptr_t data)
 	chrif_check(-1);
 
 	all_sd = map_getallusers(&count);
-	WFIFOHEAD(char_fd, 6+8*users);
-	WFIFOW(char_fd,0) = 0x2aff;
+	WFIFOHEAD(chrif_fd(), 6+8*users);
+	WFIFOW(chrif_fd(),0) = 0x2aff;
 	for (i = 0; i < count; i++) {
-		WFIFOL(char_fd,6+8*users) = all_sd[i]->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
-		WFIFOL(char_fd,6+8*users+4) = all_sd[i]->status.char_id;
+		WFIFOL(chrif_fd(),6+8*users) = all_sd[i]->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
+		WFIFOL(chrif_fd(),6+8*users+4) = all_sd[i]->status.char_id;
 		users++;
 	}
-	WFIFOW(char_fd,2) = 6 + 8 * users;
-	WFIFOW(char_fd,4) = users;
-	WFIFOSET(char_fd,6+8*users);
+	WFIFOW(chrif_fd(),2) = 6 + 8 * users;
+	WFIFOW(chrif_fd(),4) = users;
+	WFIFOSET(chrif_fd(),6+8*users);
 
 	return 0;
 }

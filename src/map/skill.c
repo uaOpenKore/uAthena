@@ -31,6 +31,7 @@
 #include "date.h"
 #include "unit.h"
 
+#include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -11111,9 +11112,9 @@ struct skill_unit_group *skill_initunitgroup (struct block_list *src, int count,
 	group->src_id=src->id;
 	group->party_id=status_get_party_id(src);
 	group->guild_id=status_get_guild_id(src);
-	group->group_id=skill_unit_group_newid++;
-	if(skill_unit_group_newid<=0)
-		skill_unit_group_newid = MAX_SKILL_DB;
+	group->group_id = __atomic_fetch_add(&skill_unit_group_newid, 1, __ATOMIC_RELAXED);
+	if (group->group_id >= INT_MAX - 1000)
+		__atomic_store_n(&skill_unit_group_newid, MAX_SKILL_DB, __ATOMIC_RELAXED);
 	group->unit=(struct skill_unit *)aCalloc(count,sizeof(struct skill_unit));
 	group->unit_count=count;
 	group->alive_count=0;

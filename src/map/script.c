@@ -605,6 +605,10 @@ int add_str(const char* p)
 
 	i=calc_hash(p);
 	if(str_hash[i]==0){
+		if (cores_on) {
+			cores_alone();
+			return add_str(p);
+		}
 		str_hash[i]=str_num;
 	} else {
 		i=str_hash[i];
@@ -615,6 +619,10 @@ int add_str(const char* p)
 			if(str_data[i].next==0)
 				break;
 			i=str_data[i].next;
+		}
+		if (cores_on) { // [multicore] a new name: nobody may be reading the table, and another core may have added it
+			cores_alone();
+			return add_str(p);
 		}
 		str_data[i].next=str_num;
 	}
@@ -2176,6 +2184,7 @@ int get_val(struct script_state* st, struct script_data* data)
 			data->u.str = pc_readregstr(sd, data->u.num);
 			break;
 		case '$':
+			cores_alone(); // [multicore] the text goes when somebody sets it anew
 			data->u.str = (char *)idb_get(mapregstr_db, data->u.num);
 			break;
 		case '#':
@@ -3135,6 +3144,8 @@ void run_script_main(struct script_state *st)
 	int bk_npcid = 0;
 	struct script_stack *stack=st->stack;
 
+	if (st->oid && st->oid != fake_nd->bl.id)
+		cores_alone(); // [multicore] an npc's script may reach for anything: variables, events, guilds, the DB
 	sd = st->rid?map_id2sd(st->rid):NULL;
 
 	if(sd){
@@ -3334,6 +3345,7 @@ static void mapreg_mark_dirty(int num)
 
 int mapreg_setreg(int num,int val)
 {
+	cores_alone();
 	if(val!=0)
 		idb_put(mapreg_db,num,(void*)(intptr_t)val);
 	else
@@ -3349,6 +3361,7 @@ int mapreg_setregstr(int num,const char *str)
 {
 	char *p;
 
+	cores_alone();
 	if( str==NULL || *str==0 ){
 		idb_remove(mapregstr_db,num);
 		mapreg_mark_dirty(num);

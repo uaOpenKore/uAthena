@@ -55,7 +55,7 @@ const char *current_file = NULL;
 // and from then on skips the ids still in use (the permanent NPCs and mobs at the bottom of the range).
 #define MAX_NPC_ID 2100000000
 static bool npc_id_wrapped = false;
-int npc_get_new_npc_id(void)
+static int npc_take_new_npc_id(void)
 {
 	int tries = 0;
 	for(;;) {
@@ -64,7 +64,7 @@ int npc_get_new_npc_id(void)
 			npc_id = START_NPC_NUM;
 			npc_id_wrapped = true;
 		}
-		if( !npc_id_wrapped || map_id2bl(npc_id) == NULL )
+		if( !npc_id_wrapped || (map_id2bl)(npc_id) == NULL )
 			return npc_id++;
 		npc_id++;
 		if( ++tries >= MAX_NPC_ID - START_NPC_NUM ) {
@@ -72,6 +72,15 @@ int npc_get_new_npc_id(void)
 			exit(EXIT_FAILURE);
 		}
 	}
+}
+int npc_get_new_npc_id(void)
+{
+	static pthread_mutex_t lock = PTHREAD_MUTEX_INITIALIZER; // [multicore] mobs come up on every core
+	int id;
+	CORES_LOCK(&lock);
+	id = npc_take_new_npc_id();
+	CORES_UNLOCK(&lock);
+	return id;
 }
 int npc_peek_new_npc_id(void){ return npc_id; } // [metrics] MOBMETRIC: ids used per hour
 

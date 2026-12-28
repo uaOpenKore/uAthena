@@ -16,8 +16,8 @@
 
 struct Log_Config log_config;
 
-char timestring[255];
-time_t curtime;
+static WORLD_LOCAL char timestring[255];
+static WORLD_LOCAL time_t curtime;
 
 //FILTER OPTIONS
 //0 = Don't log

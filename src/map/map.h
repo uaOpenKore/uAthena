@@ -1456,6 +1456,7 @@ int map_getusers(void);
 int map_freeblock(struct block_list *bl);
 int map_freeblock_lock(void);
 int map_freeblock_unlock(void);
+void map_freeblock_flush(void); // [multicore] once no core runs a map any more
 // blockA
 int map_addblock_sub(struct block_list *, int);
 int map_delblock_sub(struct block_list *, int);
@@ -1616,8 +1617,16 @@ typedef struct mercenary_data   TBL_MER;	// [Backport]
 extern int lowest_gm_level;
 extern char main_chat_nick[16];
 
+// [multicore] A query on the main connection keeps everybody waiting for the DB anyway: only while no other core runs.
+#ifndef SQL_THREAD // the files whose threads have connections of their own
+#include "../common/cores.h"
+#define mysql_query(h, q) (cores_alone(), mysql_query(h, q))
+#endif
+
 // [multicore] [WORLDMETRIC] Code that runs for one map and gets hold of a unit or a part of another is counted under
 // the function it stands in (world.c). Only map.c and world.c, which define these, use the bare functions.
+#define localtime(t) localtime_r(t, &map_tm)
+extern WORLD_LOCAL struct tm map_tm; // the one of localtime belongs to all threads
 #ifndef WORLD_C
 #include "../common/timer.h" // timer_cur_world
 #include "world.h"

@@ -27,7 +27,7 @@ char mapindex_cfgfile[80] = "db/map_index.txt";
 /// Result gets placed either into 'buf' or in a static local buffer.
 const char* mapindex_getmapname(const char* string, char* output)
 {
-	static char buf[MAP_NAME_LENGTH];
+	static WORLD_LOCAL char buf[MAP_NAME_LENGTH];
 	char* dest = (output != NULL) ? output : buf;
 
 	size_t len = strnlen(string, MAP_NAME_LENGTH_EXT);
@@ -49,7 +49,7 @@ const char* mapindex_getmapname(const char* string, char* output)
 /// Result gets placed either into 'buf' or in a static local buffer.
 const char* mapindex_getmapname_ext(const char* string, char* output)
 {
-	static char buf[MAP_NAME_LENGTH_EXT];
+	static WORLD_LOCAL char buf[MAP_NAME_LENGTH_EXT];
 	char* dest = (output != NULL) ? output : buf;
 
 	size_t len = strnlen(string, MAP_NAME_LENGTH);

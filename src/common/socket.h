@@ -226,6 +226,14 @@ struct send_shortlist_node {
 // Add a fd to the shortlist so that it'll be recognized as a fd that needs
 // sending done on it.
 void send_shortlist_add_fd(int fd);
+
+// [multicore] Which core may parse the packets of this connection; -1 = only the main loop, while no other core runs.
+extern int (*socket_core_hook)(int fd);
+#define SOCKET_SIDE (SOCKET_MAX - 16) // sessions without a socket: what a core writes to the char-server meanwhile
+/// The one of this core.
+int socket_side(void);
+/// Copies it to connection `to`, over = nobody is writing into it any more. Only while no other core runs.
+void socket_side_flush(int core, int to, bool over);
 // Do pending network sends (and eof handling) from the shortlist.
 void send_shortlist_do_sends();
 #endif

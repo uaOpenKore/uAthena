@@ -307,6 +307,7 @@ int clif_foreachclient(int (*func)(struct map_session_data*, va_list),...) //rec
 	va_list ap;
 	struct map_session_data *sd;
 
+	cores_alone(); // [multicore] everybody
 	va_start(ap,func);
 
 	for(i = 0; i < fd_max; i++) {
@@ -12785,6 +12786,7 @@ int clif_parse(int fd)
 	if (sd && sd->transit)
 		return 0; // [multicore] between two maps: the new one reads on (world_arrive marks the session)
 	if (session[fd]->eof) {
+		cores_alone(); // [multicore] closing it changes the lists of the connections
 		if (sd) {
 			if (sd->state.autotrade) {
 				//Disassociate character from the socket connection.
@@ -12963,6 +12965,7 @@ int clif_parse(int fd)
 				timer_after_hook(); // [multicore] whoever left goes to the new map now
 			world_packet_over();
 			timer_cur_world = 0;
+			cores_point();
 			if (metrics_log) {
 				int ms = DIFF_TICK32(gettick_nocache(), p0);
 				if (ms > 50) {

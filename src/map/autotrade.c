@@ -342,6 +342,7 @@ static void at_from_sd(struct at_shop* s, struct map_session_data* sd)
 // at once as a restored one, under its own unit id (AUTOTRADE_ID), so the account is free for its other characters.
 void autotrade_open(struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	struct at_shop* s;
 	if (sd->vender_id == 0)
 		return;
@@ -363,6 +364,7 @@ void autotrade_open(struct map_session_data* sd)
 
 void autotrade_sold(struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	struct at_shop* s = at_get(sd->status.char_id);
 	if (s == NULL || s->pending)
 		return;
@@ -373,6 +375,7 @@ void autotrade_sold(struct map_session_data* sd)
 // A character logs in on its own: a kept shop of it that is not back yet is dropped (the owner is playing).
 void autotrade_owner_login(struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	struct at_shop* s = at_get(sd->status.char_id);
 	if (s != NULL && s->pending && !s->asked && !s->loading)
 		at_remove(sd->status.char_id, "the owner logged in");
@@ -380,6 +383,7 @@ void autotrade_owner_login(struct map_session_data* sd)
 
 void autotrade_quit(struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	if (at_final)
 		return; // a shutdown: the shop stays kept
 	if (at_get(sd->status.char_id) != NULL && !at_get(sd->status.char_id)->pending)

@@ -1,6 +1,7 @@
 // Copyright (c) Athena Dev Teams - Licensed under GNU GPL
 // For more information, see LICENCE in the main folder
 
+#include "../common/cores.h"
 #include "../common/cbasetypes.h"
 #include "../common/mmo.h"
 #include "../common/timer.h"
@@ -130,6 +131,7 @@ int send_shortlist_count = 0;// how many fd's are in the shortlist
 int recv_parse_shortlist = 1;
 int parse_shortlist_array[SOCKET_MAX];
 int parse_shortlist_count = 0;
+static pthread_mutex_t shortlist_lock = PTHREAD_MUTEX_INITIALIZER; // [multicore] both lists
 static void parse_shortlist_add_fd(int fd)
 {
 	if( !session_isValid(fd) )
@@ -137,7 +139,9 @@ static void parse_shortlist_add_fd(int fd)
 	if( session[fd]->in_parselist )
 		return; // dedup
 	session[fd]->in_parselist = 1;
+	CORES_LOCK(&shortlist_lock);
 	parse_shortlist_array[parse_shortlist_count++] = fd;
+	CORES_UNLOCK(&shortlist_lock);
 }
 
 /// [rx] Mark fd for parsing this round (the receive thread's packets were put in its rdata).
@@ -518,7 +522,7 @@ static int connect_client_one(int listen_fd)
 		return -2;
 	}
 
-	if ( fd >= SOCKET_MAX ) { //Not enough capacity for this socket
+	if ( fd >= SOCKET_SIDE ) { //Not enough capacity for this socket
 		ShowError("connect_client: New socket #%d exceeds SOCKET_MAX (%d)!\n", fd, SOCKET_MAX);
 		closesocket(fd);
 		return -1;
@@ -593,7 +597,7 @@ int make_listen_bind(uint32 ip, uint16 port)
 		exit(1);
 	}
 
-	if ( fd >= SOCKET_MAX ) { //Not enough capacity for this socket
+	if ( fd >= SOCKET_SIDE ) { //Not enough capacity for this socket
 		ShowError("make_listen_bind: New socket #%d exceeds SOCKET_MAX (%d)!\n", fd, SOCKET_MAX);
 		closesocket(fd);
 		return -1;
@@ -649,7 +653,7 @@ int make_connection(uint32 ip, uint16 port)
 		return -1;
 	}
 
-	if ( fd >= SOCKET_MAX ) { //Not enough capacity for this socket
+	if ( fd >= SOCKET_SIDE ) { //Not enough capacity for this socket
 		ShowError("make_connection: New socket #%d exceeds SOCKET_MAX (%d)!\n", fd, SOCKET_MAX);
 		closesocket(fd);
 		return -1;
@@ -966,6 +970,75 @@ int do_sendrecv(int next)
 	return 0;
 }
 
+int (*socket_core_hook)(int fd) = NULL;
+static signed char parse_core[SOCKET_MAX]; // [multicore] which core parses the entry of the shortlist, -1 = the main loop alone
+static int parse_total;
+
+/// The packets of one connection.
+static void parse_one(int i)
+{
+	if( !session[i] )
+		return;
+	session[i]->func_parse(i);
+	if( !session[i] )
+		return;
+	// invalid (oversized, unparseable) packet -> close. The UNPARSED bytes must fill the buffer: comparing
+	// rdata_size (where the last recv stopped) dropped a client whose 16 KB of valid packets ended in a
+	// partial one -- a burst after a stalled connection ("invalid_packet") [flood]
+	if( session[i]->rdata_size - session[i]->rdata_pos == rfifo_size && session[i]->max_rdata == rfifo_size ) {
+		socket_set_disconnect_reason(i, SDC_INVALID_PACKET); // [dc-log]
+#ifndef MINICORE
+		attacklog_packet(i, "-", "unparseable_data: %d bytes that form no packet, disconnected", (int)rfifo_size);
+#endif
+		set_eof(i);
+	} else
+		RFIFOFLUSH(i);
+}
+
+static void parse_share(int core)
+{
+	int n;
+	gettick_nocache();
+	for( n = 0; n < parse_total; n++ )
+		if( parse_core[n] == core )
+			parse_one(parse_shortlist_array[n]);
+}
+
+/*==========================================
+ * [multicore] What several cores write to one connection (the char-server's): each into a buffer of its own, a
+ * session that no socket belongs to. They go into the real one while nobody else runs.
+ *------------------------------------------*/
+static size_t side_done[CORES_MAX]; // of each: how much is in the real one already
+
+int socket_side(void)
+{
+	int fd = SOCKET_SIDE + core_id;
+	if( session[fd] == NULL ) {
+		CREATE(session[fd], struct socket_data, 1);
+		CREATE(session[fd]->wdata, unsigned char, wfifo_size);
+		session[fd]->max_wdata = wfifo_size;
+	}
+	return fd;
+}
+
+void socket_side_flush(int core, int to, bool over)
+{
+	struct socket_data* s = session[SOCKET_SIDE + core];
+	size_t n;
+
+	if( s == NULL )
+		return;
+	n = s->wdata_size - side_done[core];
+	if( n > 0 && to > 0 && session[to] && session[to]->wdata ) {
+		realloc_writefifo(to, n);
+		memcpy(WFIFOP(to,0), s->wdata + side_done[core], n);
+		WFIFOSET(to, (int)n);
+	}
+	side_done[core] = s->wdata_size; // the core may be in the middle of a packet behind it: the buffer stays as it is
+	if( over )
+		s->wdata_size = side_done[core] = 0;
+}
+
 int do_parsepacket(void)
 {
 	int i;
@@ -1020,46 +1093,40 @@ int do_parsepacket(void)
 	// [perf] Shortlist path: parse ONLY fds that received data (queued by recv_to_fifo via epoll),
 	// instead of indirect-calling func_parse + RFIFOFLUSH on every one of fd_max sessions each tick.
 	{
-		int n = 0;
-		while( n < parse_shortlist_count )
+		int n, k, first = -1;
+		bool many = false;
+
+		parse_total = parse_shortlist_count; // what is added meanwhile waits for the next round
+		for( n = 0; n < parse_total; n++ )
+		{	// [multicore] whose connection it is; what belongs to no map goes first, alone
+			i = parse_shortlist_array[n];
+			k = session[i] && socket_core_hook && cores_num() > 1 ? socket_core_hook(i) : -1;
+			parse_core[n] = (signed char)k;
+			if( k < 0 )
+				parse_one(i);
+			else if( first < 0 )
+				first = k;
+			else if( k != first )
+				many = true;
+		}
+		if( many )
+			cores_run(parse_share);
+		else if( first >= 0 )
+			for( n = 0; n < parse_total; n++ )
+				if( parse_core[n] >= 0 )
+					parse_one(parse_shortlist_array[n]);
+
+		// Keep the fd ONLY if it's still alive, not eof, and still holds unparsed data
+		// (a partial/incomplete packet awaiting more bytes). recv_to_fifo re-adds it when
+		// more data arrives, so removing a fully-drained fd never loses anything.
+		for( n = parse_total - 1; n >= 0; n-- )
 		{
 			i = parse_shortlist_array[n];
-			if( !session[i] )
-			{	// session gone -> drop the slot (swap with last)
-				parse_shortlist_array[n] = parse_shortlist_array[--parse_shortlist_count];
-				continue;
-			}
-
-			session[i]->func_parse(i);
-
-			if( session[i] )
-			{
-				// invalid (oversized, unparseable) packet -> close. The UNPARSED bytes must fill the buffer: comparing
-				// rdata_size (where the last recv stopped) dropped a client whose 16 KB of valid packets ended in a
-				// partial one -- a burst after a stalled connection ("invalid_packet") [flood]
-				if( session[i]->rdata_size - session[i]->rdata_pos == rfifo_size && session[i]->max_rdata == rfifo_size ) {
-					socket_set_disconnect_reason(i, SDC_INVALID_PACKET); // [dc-log]
-#ifndef MINICORE
-					attacklog_packet(i, "-", "unparseable_data: %d bytes that form no packet, disconnected", (int)rfifo_size);
-#endif
-					set_eof(i);
-				} else
-					RFIFOFLUSH(i);
-			}
-
-			// Keep the fd ONLY if it's still alive, not eof, and still holds unparsed data
-			// (a partial/incomplete packet awaiting more bytes). recv_to_fifo re-adds it when
-			// more data arrives, so removing a fully-drained fd never loses anything.
 			if( session[i] && !session[i]->eof && RFIFOREST(i) > 0 )
-			{
-				++n;
-			}
-			else
-			{
-				if( session[i] )
-					session[i]->in_parselist = 0;
-				parse_shortlist_array[n] = parse_shortlist_array[--parse_shortlist_count];
-			}
+				continue;
+			if( session[i] )
+				session[i]->in_parselist = 0;
+			parse_shortlist_array[n] = parse_shortlist_array[--parse_shortlist_count];
 		}
 	}
 
@@ -1652,12 +1719,16 @@ void send_shortlist_add_fd(int fd)
 {
 	if( !session_isValid(fd) )
 		return;
+	if( fd >= SOCKET_SIDE )
+		return;// [multicore] socket_side_flush empties it
 	if( session[fd]->in_shortlist )
 		return;// Refuse to add duplicate FDs to the shortlist
 
 	session[fd]->in_shortlist = 1;
 	// Add to the end of the shortlist array.
+	CORES_LOCK(&shortlist_lock);
 	send_shortlist_array[send_shortlist_count++] = fd;
+	CORES_UNLOCK(&shortlist_lock);
 }
 
 // Do pending network sends and eof handling from the shortlist.

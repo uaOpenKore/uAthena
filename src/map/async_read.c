@@ -11,6 +11,7 @@
 // game-state mutation stays on the game thread. Raw malloc/free keeps the worker
 // off the game loop's allocator lock, exactly like async_db.c.
 
+#define SQL_THREAD // map.h
 #include <pthread.h>
 #include <ctype.h>
 #include <errno.h>

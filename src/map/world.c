@@ -5,6 +5,7 @@
 
 #include "../common/cbasetypes.h"
 #include "../common/timer.h"
+#include "../common/cores.h"
 #include "../common/showmsg.h"
 #include "../common/malloc.h"
 
@@ -14,6 +15,7 @@
 #include "../common/core.h" // runflag
 #include "../common/socket.h"
 #include "clif.h"
+#include "chrif.h"
 #include "mercenary.h"
 #include "mercenary_soldier.h"
 #include "pc.h"
@@ -154,10 +156,10 @@ void world_unit_moved(struct block_list* bl, int old_m)
 static WORLD_LOCAL struct mail* leaving;
 static WORLD_LOCAL int leaving_num, leaving_max;
 
-// The queue of every world. A second core will put a lock around each.
+// The queue of every world, behind a lock of its own. Only the world itself takes out of it.
 // An entry is a player that comes (f = NULL) or a message for one that should be there.
 struct mail { struct map_session_data* sd; WorldMsg f; void* data; int char_id; };
-struct inbox { struct mail* v; int num, max; };
+struct inbox { struct mail* v; int num, max; pthread_mutex_t lock; };
 static struct inbox* inbox;
 static int inbox_waiting; // entries in all queues
 
@@ -167,9 +169,11 @@ static struct people* people;
 
 static struct mail* pauses; // what waits for the next general pause
 static int pauses_num, pauses_max;
+static pthread_mutex_t pauses_lock = PTHREAD_MUTEX_INITIALIZER;
 static bool in_pause;
 
 static struct { unsigned int arrived, forwarded, settled, sent, resent, lost, paused, stops; int most, pause_ms; } wm; // [WORLDMETRIC]
+#define WM(what, n) __atomic_add_fetch(&wm.what, n, __ATOMIC_RELAXED)
 
 static void mail_push(struct mail** v, int* num, int* max, struct mail m)
 {
@@ -180,18 +184,44 @@ static void mail_push(struct mail** v, int* num, int* max, struct mail m)
 	(*v)[(*num)++] = m;
 }
 
-static void inbox_push(int w, struct mail m)
+// With the lock of inbox[w] held, if there are several cores.
+static void inbox_put(int w, struct mail m)
 {
 	mail_push(&inbox[w].v, &inbox[w].num, &inbox[w].max, m);
-	inbox_waiting++;
+	__atomic_add_fetch(&inbox_waiting, 1, __ATOMIC_RELAXED);
+}
+
+static void inbox_push(int w, struct mail m)
+{
+	CORES_LOCK(&inbox[w].lock);
+	inbox_put(w, m);
+	CORES_UNLOCK(&inbox[w].lock);
+}
+
+/// To the queue of the world that has the player, behind the player if it is on its way there (world_hand_over).
+static void inbox_push_to(struct map_session_data* sd, struct mail m)
+{
+	for (;;) {
+		int w = __atomic_load_n(&sd->world, __ATOMIC_ACQUIRE);
+		CORES_LOCK(&inbox[w].lock);
+		if (w == __atomic_load_n(&sd->world, __ATOMIC_ACQUIRE)) {
+			inbox_put(w, m);
+			CORES_UNLOCK(&inbox[w].lock);
+			return;
+		}
+		CORES_UNLOCK(&inbox[w].lock);
+	}
 }
 
 static struct mail inbox_take(int w, int i)
 {
-	struct mail m = inbox[w].v[i];
+	struct mail m;
+	CORES_LOCK(&inbox[w].lock);
+	m = inbox[w].v[i];
 	memmove(inbox[w].v + i, inbox[w].v + i + 1, (inbox[w].num - i - 1) * sizeof(m)); // the order stays
 	inbox[w].num--;
-	inbox_waiting--;
+	__atomic_sub_fetch(&inbox_waiting, 1, __ATOMIC_RELAXED);
+	CORES_UNLOCK(&inbox[w].lock);
 	return m;
 }
 
@@ -281,6 +311,30 @@ int world_people_num(int m)
 	return people[m + 1].num;
 }
 
+// What world_each runs on every core.
+static struct { void (*f)(t_tick tick); int (*num)(int m); t_tick tick; } each;
+
+static void each_map(int m)
+{
+	timer_cur_world = m + 1;
+	each.f(each.tick);
+	if (timer_after_hook)
+		timer_after_hook();
+	world_packet_over();
+	cores_point();
+}
+
+static void each_core(int core)
+{
+	int m, cur = timer_cur_world;
+
+	gettick_nocache();
+	for (m = 0; m < map_num; m++)
+		if (CORE_OF(m + 1) == core && each.num(m) > 0)
+			each_map(m);
+	timer_cur_world = cur;
+}
+
 void world_each(void (*f)(t_tick tick), int (*num)(int m), t_tick tick)
 {
 	struct timespec a, b;
@@ -288,14 +342,15 @@ void world_each(void (*f)(t_tick tick), int (*num)(int m), t_tick tick)
 	int m, cur = timer_cur_world;
 
 	clock_gettime(CLOCK_MONOTONIC, &a);
-	for (m = 0; m < map_num; m++)
-		if ((num ? num : world_people_num)(m) > 0) {
-			timer_cur_world = m + 1;
-			f(tick);
-			if (timer_after_hook)
-				timer_after_hook();
-			world_packet_over();
-		}
+	each.f = f;
+	each.num = num ? num : world_people_num;
+	each.tick = tick;
+	if (cores_num() > 1)
+		cores_run(each_core);
+	else
+		for (m = 0; m < map_num; m++)
+			if (each.num(m) > 0)
+				each_map(m);
 	timer_cur_world = cur;
 	clock_gettime(CLOCK_MONOTONIC, &b);
 	ms = (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
@@ -319,9 +374,11 @@ static void world_hand_over(struct map_session_data* sd)
 	for (i = 0; i < sd->carried_num; i++)
 		if (is_sleeper(get_timer(sd->carried[i])))
 			script_sleeper_leave((struct script_state*)get_timer(sd->carried[i])->data);
+	CORES_LOCK(&inbox[to].lock); // who sends to the player meanwhile finds it here, or in the queue there
 	sd->transit = WT_QUEUED;
-	sd->world = to;
-	inbox_push(to, mail_player(sd));
+	__atomic_store_n(&sd->world, to, __ATOMIC_RELEASE);
+	inbox_put(to, mail_player(sd));
+	CORES_UNLOCK(&inbox[to].lock);
 }
 
 static void world_after(void)
@@ -351,7 +408,7 @@ static void world_arrive(struct map_session_data* sd)
 	sd->carried_num = 0;
 	sd->transit = WT_HOME;
 	people_join(sd, w);
-	wm.arrived++;
+	WM(arrived, 1);
 	world_check(&sd->bl);
 	if (sd->pd) world_check(&sd->pd->bl);
 	if (sd->hd) world_check(&sd->hd->bl);
@@ -372,12 +429,12 @@ static void world_message(int w, struct mail m)
 	int cur = timer_cur_world;
 
 	if (sd && (sd->world != w || sd->transit != WT_HOME)) {
-		wm.resent++;
-		inbox_push(sd->world, m);
+		WM(resent, 1);
+		inbox_push_to(sd, m);
 		return;
 	}
 	if (sd == NULL && m.char_id)
-		wm.lost++;
+		WM(lost, 1);
 	timer_cur_world = w;
 	m.f(sd, m.data);
 	timer_cur_world = cur;
@@ -389,14 +446,14 @@ void world_send(struct map_session_data* to, WorldMsg f, void* data)
 {
 	struct mail m = { NULL, f, data, to->status.char_id };
 
-	if (inbox == NULL || in_pause || (to->world == timer_cur_world && to->transit != WT_QUEUED)) {
+	if (inbox == NULL || in_pause || (__atomic_load_n(&to->world, __ATOMIC_ACQUIRE) == timer_cur_world && to->transit != WT_QUEUED)) {
 		f(to, data);
 		if (data)
 			aFree(data);
 		return;
 	}
-	wm.sent++;
-	inbox_push(to->world, m);
+	WM(sent, 1);
+	inbox_push_to(to, m);
 }
 
 void world_send_char(int char_id, WorldMsg f, void* data)
@@ -416,7 +473,7 @@ static void send_world(int w, WorldMsg f, const void* data, size_t len)
 	struct mail m = { NULL, f, NULL, 0 };
 	int cur = timer_cur_world;
 
-	if (people == NULL || people[w].num == 0)
+	if (people == NULL || __atomic_load_n(&people[w].num, __ATOMIC_RELAXED) == 0)
 		return;
 	m.data = aMalloc(len);
 	memcpy(m.data, data, len);
@@ -427,7 +484,7 @@ static void send_world(int w, WorldMsg f, const void* data, size_t len)
 		aFree(m.data);
 		return;
 	}
-	wm.sent++;
+	WM(sent, 1);
 	inbox_push(w, m);
 }
 
@@ -446,7 +503,9 @@ void world_send_all(WorldMsg f, const void* data, size_t len)
 void world_pause(struct map_session_data* sd, WorldMsg f, void* data)
 {
 	struct mail m = { NULL, f, data, sd ? sd->status.char_id : 0 };
+	CORES_LOCK(&pauses_lock);
 	mail_push(&pauses, &pauses_num, &pauses_max, m);
+	CORES_UNLOCK(&pauses_lock);
 }
 
 bool world_all_mine(void)
@@ -477,10 +536,63 @@ static void world_run_pause(void)
 	in_pause = false;
 	memmove(pauses, pauses + n, (pauses_num - n) * sizeof(*pauses));
 	pauses_num -= n;
-	wm.paused += n;
+	WM(paused, n);
 	ms = (int)DIFF_TICK(gettick_nocache(), t0);
 	if (ms > wm.pause_ms)
 		wm.pause_ms = ms;
+}
+
+/// What has come for world w so far, in the order it came; what comes meanwhile waits for the next round.
+static void inbox_run(int w)
+{
+	int n;
+
+	CORES_LOCK(&inbox[w].lock);
+	n = inbox[w].num;
+	CORES_UNLOCK(&inbox[w].lock);
+	while (n-- > 0 && inbox[w].num) {
+		struct mail m = inbox_take(w, 0);
+		if (m.f)
+			world_message(w, m);
+		else if (m.sd->bl.m + 1 != w) { // another map (a GM, a party call) sent it on while it waited
+			WM(forwarded, 1);
+			CORES_LOCK(&inbox[m.sd->bl.m + 1].lock);
+			__atomic_store_n(&m.sd->world, m.sd->bl.m + 1, __ATOMIC_RELEASE);
+			inbox_put(m.sd->world, m);
+			CORES_UNLOCK(&inbox[m.sd->bl.m + 1].lock);
+		} else
+			world_arrive(m.sd);
+		if (cores_active && timer_after_hook) {
+			timer_cur_world = w;
+			timer_after_hook(); // sent away again by what it met there
+		}
+		cores_point();
+	}
+}
+
+static void inbox_core(int core)
+{
+	int w;
+
+	gettick_nocache();
+	for (w = 1; w <= map_num; w++)
+		if (CORE_OF(w) == core && __atomic_load_n(&inbox[w].num, __ATOMIC_RELAXED))
+			inbox_run(w);
+	timer_cur_world = 0;
+}
+
+/// How many cores have something in the queues of their maps (2 = more than one).
+static int inbox_cores(void)
+{
+	int w, first = -1;
+
+	for (w = 1; w <= map_num; w++)
+		if (inbox[w].num) {
+			if (first >= 0 && CORE_OF(w) != first)
+				return 2;
+			first = CORE_OF(w);
+		}
+	return first >= 0;
 }
 
 /// Before every round of the timers: the pause if somebody wants one, then the queues of the maps, players and
@@ -523,20 +635,15 @@ static bool world_round(void)
 		}
 	}
 #endif
-	for (w = 0; w <= map_num && inbox_waiting; w++) {
-		int n = inbox[w].num; // what comes meanwhile waits for the next round
-		while (n-- > 0 && inbox[w].num) {
-			struct mail m = inbox_take(w, 0);
-			if (m.f)
-				world_message(w, m);
-			else if (m.sd->bl.m + 1 != w) { // another map (a GM, a party call) sent it on while it waited
-				wm.forwarded++;
-				m.sd->world = m.sd->bl.m + 1;
-				inbox_push(m.sd->world, m);
-			} else
-				world_arrive(m.sd);
-		}
-	}
+	if (inbox[0].num)
+		inbox_run(0);
+	if (cores_num() > 1 && inbox_cores() > 1)
+		cores_run(inbox_core);
+	else
+		for (w = 1; w <= map_num && inbox_waiting; w++)
+			if (inbox[w].num)
+				inbox_run(w);
+	timer_cur_world = 0;
 	return true;
 }
 
@@ -553,7 +660,7 @@ void world_settle_sd(struct map_session_data* sd)
 {
 	if (sd->transit == WT_HOME)
 		return;
-	wm.settled++;
+	WM(settled, 1);
 	if (sd->transit == WT_LEAVING) {
 		int i;
 		for (i = 0; i < leaving_num && leaving[i].sd != sd; i++);
@@ -609,6 +716,7 @@ int world_strays(struct block_list* bl)
  *------------------------------------------*/
 #define TOUCH_MAX 512
 static struct touch { const char *who, *what; TimerFunc in; unsigned int n; } touches[TOUCH_MAX];
+static pthread_mutex_t touch_lock = PTHREAD_MUTEX_INITIALIZER;
 static unsigned int touch_lost;
 static WORLD_LOCAL unsigned int touch_run; // timer_metric_run at the last one
 static WORLD_LOCAL TimerFunc touch_func;
@@ -624,10 +732,13 @@ void world_touch(int m, const char* who, const char* what)
 
 	if (timer_cur_world == 0 || in_pause || m < 0 || m + 1 == timer_cur_world)
 		return;
+	if (CORE_OF(m + 1) != core_id)
+		cores_alone(); // another core has it: from here to the end of the callback it stands still
+	CORES_LOCK(&touch_lock);
 	if (touch_run != timer_metric_run || touch_func != timer_cur_func) { // the first one of this callback or packet
 		touch_run = timer_metric_run;
 		touch_func = timer_cur_func;
-		wm.stops++;
+		WM(stops, 1);
 	}
 	i = (unsigned int)(((uintptr_t)who ^ ((uintptr_t)what << 3) ^ (uintptr_t)timer_cur_func) * 2654435761u >> 7) % TOUCH_MAX;
 	for (n = 0; n < TOUCH_MAX; n++, i = (i + 1) % TOUCH_MAX) {
@@ -638,10 +749,12 @@ void world_touch(int m, const char* who, const char* what)
 		}
 		if (touches[i].who == who && touches[i].what == what && touches[i].in == timer_cur_func) {
 			touches[i].n++;
+			CORES_UNLOCK(&touch_lock);
 			return;
 		}
 	}
 	touch_lost++;
+	CORES_UNLOCK(&touch_lock);
 }
 
 void world_npc_touch(int m, const char* who)
@@ -674,6 +787,11 @@ static void world_metric(void)
 		wm.sent, wm.resent, wm.lost, wm.paused, wm.pause_ms);
 	ShowInfo("[WORLDMETRIC] callbacks and packets of a map that reached into others: %u; timers of the server itself took %.0f ms, those of the maps %.0f ms\n",
 		wm.stops, timer_metric_world_ms[0], timer_metric_world_ms[1]);
+	if (cores_num() > 1) {
+		unsigned int times, us;
+		cores_metric(&times, &us);
+		ShowInfo("[WORLDMETRIC] %d cores; one had to be alone %u times, waited %u us for it on average\n", cores_num(), times, times ? us / times : 0);
+	}
 	timer_metric_world_ms[0] = timer_metric_world_ms[1] = 0;
 	memset(&wm, 0, sizeof(wm));
 	if (touch_lost)
@@ -687,21 +805,79 @@ static int world_metric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	return 0;
 }
 
+// The connection to the char-server: what the cores wrote for it meanwhile (chrif_fd).
+static void side_flush(bool begin)
+{
+	int c;
+	if (!begin)
+		socket_side_flush(core_id, char_fd, true);
+	else
+		for (c = 0; c < cores_num(); c++) // what they had sent before comes before what this one does now
+			if (c != core_id)
+				socket_side_flush(c, char_fd, false);
+}
+
+static void round_over(void)
+{
+	int c;
+	for (c = 0; c < cores_num(); c++)
+		socket_side_flush(c, char_fd, true);
+	map_freeblock_flush();
+}
+
+/// Whose packets these are: the core of the player's map, -1 = no player, or somebody who leaves.
+static int core_of_session(int fd)
+{
+	struct map_session_data* sd = (struct map_session_data*)session[fd]->session_data;
+	return sd == NULL || session[fd]->eof || sd->world == 0 || !sd->state.auth ? -1 : CORE_OF(sd->world);
+}
+
+int map_cores = 1;
+
+void world_cores_start(void)
+{
+	int w, n;
+
+	if (map_cores <= 1)
+		return;
+	n = cores_init(map_cores, map_thread_init, map_thread_final);
+	CREATE(cores_of_world, unsigned char, map_num + 1);
+	for (w = 1; w <= map_num; w++)
+		cores_of_world[w] = (unsigned char)((w - 1) % n);
+	cores_alone_hook = side_flush;
+	cores_end_hook = round_over;
+	socket_core_hook = core_of_session;
+	ShowStatus("[multicore] the maps run on %d cores.\n", n);
+}
+
 void world_init(void)
 {
+	int w;
 	timer_set_worlds(map_num + 1);
 	timer_world_hook = world_of_timer;
 	CREATE(inbox, struct inbox, map_num + 1);
+	for (w = 0; w <= map_num; w++)
+		pthread_mutex_init(&inbox[w].lock, NULL);
 	CREATE(people, struct people, map_num + 1);
 	timer_round_hook = world_round;
 	add_timer_func_list(world_metric_timer, "world_metric_timer");
 	add_timer_interval(gettick() + METRIC_MS, world_metric_timer, 0, 0, METRIC_MS);
 }
 
+void world_thread_final(void)
+{
+	if (leaving) aFree(leaving);
+	leaving = NULL;
+	leaving_num = leaving_max = 0;
+}
+
 void world_final(void)
 {
 	int w, i;
 	world_metric();
+	cores_final();
+	if (cores_of_world) aFree(cores_of_world);
+	cores_of_world = NULL;
 	timer_world_hook = NULL;
 	timer_round_hook = NULL;
 	timer_after_hook = NULL;
@@ -718,7 +894,7 @@ void world_final(void)
 			aFree(people[w].v);
 	if (people) aFree(people);
 	people = NULL;
-	if (leaving) aFree(leaving);
+	world_thread_final();
 	for (i = 0; i < pauses_num; i++)
 		if (pauses[i].data)
 			aFree(pauses[i].data);
@@ -726,6 +902,5 @@ void world_final(void)
 	pauses = NULL;
 	pauses_num = pauses_max = 0;
 	inbox = NULL;
-	leaving = NULL;
-	leaving_num = leaving_max = inbox_waiting = 0;
+	inbox_waiting = 0;
 }

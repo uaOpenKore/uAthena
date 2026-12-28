@@ -13,6 +13,9 @@
 bool cores_on = false;
 bool cores_active = false;
 WORLD_LOCAL int core_id = 0;
+unsigned char* cores_of_world = NULL;
+void (*cores_alone_hook)(bool begin) = NULL;
+void (*cores_end_hook)(void) = NULL;
 
 static pthread_mutex_t mtx = PTHREAD_MUTEX_INITIALIZER;
 static pthread_cond_t cv_work = PTHREAD_COND_INITIALIZER;  // a new round, or the end
@@ -75,6 +78,8 @@ void cores_alone(void)
 	alone_times++;
 	alone_us += (unsigned int)((b.tv_sec - a.tv_sec) * 1000000 + (b.tv_nsec - a.tv_nsec) / 1000);
 	pthread_mutex_unlock(&mtx);
+	if (cores_alone_hook)
+		cores_alone_hook(true);
 }
 
 void cores_point(void)
@@ -82,6 +87,8 @@ void cores_point(void)
 	if (!cores_active)
 		return;
 	if (!cores_on) { // it was this core that ran alone
+		if (cores_alone_hook)
+			cores_alone_hook(false);
 		pthread_mutex_lock(&mtx);
 		go_on();
 		pthread_mutex_unlock(&mtx);
@@ -184,6 +191,8 @@ void cores_run(void (*work)(int core))
 		pthread_cond_wait(&cv_still, &mtx);
 	cores_on = cores_active = false;
 	pthread_mutex_unlock(&mtx);
+	if (cores_end_hook)
+		cores_end_hook();
 }
 
 void cores_metric(unsigned int* times, unsigned int* us)

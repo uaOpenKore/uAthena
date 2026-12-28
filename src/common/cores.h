@@ -27,11 +27,20 @@ extern WORLD_LOCAL int core_id; // 0 = the main thread
 int cores_init(int n, void (*thread_init)(void), void (*thread_final)(void));
 void cores_final(void);
 int cores_num(void);
+
+/// Which core works on a world (timer.h); the server itself is always the main thread's. NULL = all on core 0.
+extern unsigned char* cores_of_world;
+#define CORE_OF(w) (cores_of_world && (w) > 0 ? cores_of_world[w] : 0)
+
 /// work(core) on every core at once; returns when the last one is done.
 void cores_run(void (*work)(int core));
 
 /// From here to the next cores_point nobody else runs. Never call it with a lock held.
 void cores_alone(void);
+/// Called when a core is alone (begin) and right before the others go on.
+extern void (*cores_alone_hook)(bool begin);
+/// Called at the end of cores_run, when all of them are done.
+extern void (*cores_end_hook)(void);
 /// A callback is over: lets the others go on, or stands still for one that has to be alone.
 void cores_point(void);
 /// How often and how long (us) cores had to wait for each other to be alone; resets the counters.

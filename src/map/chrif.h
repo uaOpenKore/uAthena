@@ -61,4 +61,9 @@ int do_init_chrif(void);
 
 int chrif_flush_fifo(void);
 
+extern int char_fd;
+/// Where to write what goes to the char-server: while several cores run, each has a buffer of its own (world.c).
+#define chrif_fd() (cores_active ? socket_side() : char_fd)
+#include "../common/cores.h"
+
 #endif /* _CHRIF_H_ */

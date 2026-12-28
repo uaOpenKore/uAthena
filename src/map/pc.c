@@ -8319,6 +8319,7 @@ int duel_showinfo(const unsigned int did, struct map_session_data* sd)
 
 int duel_create(struct map_session_data* sd, const unsigned int maxpl)
 {
+	cores_alone(); // [multicore]
 	int i=1;
 	char output[256];
 
@@ -8341,6 +8342,7 @@ int duel_create(struct map_session_data* sd, const unsigned int maxpl)
 
 int duel_invite(const unsigned int did, struct map_session_data* sd, struct map_session_data* target_sd)
 {
+	cores_alone(); // [multicore]
 	char output[256];
 
 	// " -- Player %s invites %s to duel --"
@@ -8366,6 +8368,7 @@ static int duel_leave_sub(struct map_session_data* sd, va_list va)
 
 int duel_leave(const unsigned int did, struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	char output[256];
 
 	// " <- Player %s has left duel --"
@@ -8387,6 +8390,7 @@ int duel_leave(const unsigned int did, struct map_session_data* sd)
 
 int duel_accept(const unsigned int did, struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	char output[256];
 
 	duel_list[did].members_count++;
@@ -8405,6 +8409,7 @@ int duel_accept(const unsigned int did, struct map_session_data* sd)
 
 int duel_reject(const unsigned int did, struct map_session_data* sd)
 {
+	cores_alone(); // [multicore]
 	char output[256];
 
 	// " -- Player %s has rejected duel --"

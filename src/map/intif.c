@@ -45,7 +45,7 @@ static const int packet_len_table[]={
 };
 
 extern int char_fd;		// inter serverfdchar_fdg
-#define inter_fd char_fd	// GCAX
+#define inter_fd chrif_fd()	// GCAX
 
 //-----------------------------------------------------------------
 // inter serverM

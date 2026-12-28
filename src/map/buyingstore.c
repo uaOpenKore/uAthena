@@ -31,7 +31,7 @@ static const short buyingstore_blankslots[MAX_SLOTS] = { 0 };  // for blank-card
 /// Returns a unique (small) buying store id, used as the chat handle in @sellto.
 static unsigned int buyingstore_getuid(void)
 {
-	return ++buyingstore_nextid;  // start at 1 so 0 always means "no store"
+	return __atomic_add_fetch(&buyingstore_nextid, 1, __ATOMIC_RELAXED);  // start at 1 so 0 always means "no store"
 }
 
 

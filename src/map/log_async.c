@@ -24,9 +24,11 @@
 // NOTE: the queue deliberately uses raw malloc/free, NOT aMalloc/aFree -
 // the custom memory manager in common/malloc.c is not thread-safe.
 
+#define SQL_THREAD // map.h
 #include "../common/showmsg.h"
 #include "map.h"
 #include "log.h"
+#include "../common/cores.h"
 
 #include <mysql.h>
 #include <errmsg.h>
@@ -218,6 +220,7 @@ int log_async_query(const char* sql)
 	size_t len;
 
 	if (!worker_running) {
+		cores_alone();
 		if (mysql_query(&logmysql_handle, sql)) {
 			ShowSQL("DB error - %s\n", mysql_error(&logmysql_handle));
 			ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, sql);

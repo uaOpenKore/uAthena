@@ -17,6 +17,7 @@
 #define WORLD_C // the functions map.h wraps for [WORLDMETRIC] are defined here
 #include "map.h"
 #include "world.h"
+#include "../common/cores.h"
 #include "chrif.h"
 #include "clif.h"
 #include "intif.h"
@@ -139,6 +140,8 @@ static struct dbt * charid_db=NULL;
 
 static int map_users=0;
 static struct block_list *objects[MAX_FLOORITEM];
+WORLD_LOCAL struct tm map_tm;
+static pthread_mutex_t objects_lock = PTHREAD_MUTEX_INITIALIZER; // [multicore] who gets which id
 static int first_free_object_id=0,last_object_id=0;
 
 #define block_free_max 1048576
@@ -149,6 +152,24 @@ static WORLD_LOCAL int block_free_count = 0, block_free_lock = 0;
 static WORLD_LOCAL struct block_list **bl_list;
 static WORLD_LOCAL int bl_list_count = 0;
 
+// [multicore] What the cores freed in a round waits here for its end: map_freeblock_flush.
+static struct { struct block_list** v; int* num; } free_of_core[CORES_MAX];
+
+void map_freeblock_flush(void)
+{
+	int c, i;
+	for (c = 0; c < CORES_MAX; c++)
+		if (free_of_core[c].v) {
+			for (i = 0; i < *free_of_core[c].num; i++)
+				aFree(free_of_core[c].v[i]);
+			*free_of_core[c].num = 0;
+		}
+}
+
+#define LOS_CACHE_BITS 16
+#define LOS_CACHE_SIZE (1<<LOS_CACHE_BITS)
+static uint64 los_cache[LOS_CACHE_SIZE]; // map_los_cached
+
 /// Every thread that runs maps calls it first. The lists are too big for thread storage, which counts as stack.
 void map_thread_init(void)
 {
@@ -156,10 +177,17 @@ void map_thread_init(void)
 		return;
 	CREATE(block_free, struct block_list*, block_free_max);
 	CREATE(bl_list, struct block_list*, BL_LIST_MAX);
+	free_of_core[core_id].v = block_free;
+	free_of_core[core_id].num = &block_free_count;
+	if (core_id)
+		rnd_init();
+	else
+		memset(los_cache, 0xFF, sizeof(los_cache)); // empty = no such key
 }
 
 void map_thread_final(void)
 {
+	world_thread_final();
 	if (block_free) aFree(block_free);
 	if (bl_list) aFree(bl_list);
 	block_free = bl_list = NULL;
@@ -269,7 +297,9 @@ unsigned int distance(int dx, int dy)
 int map_freeblock (struct block_list *bl)
 {
 	nullpo_retr(block_free_lock, bl);
-	if (block_free_lock == 0 || block_free_count >= block_free_max)
+	if (cores_active && block_free_count < block_free_max) // [multicore] another core may be looking at it
+		block_free[block_free_count++] = bl;
+	else if (block_free_lock == 0 || block_free_count >= block_free_max)
 	{
 		aFree(bl);
 		bl = NULL;
@@ -299,6 +329,8 @@ int map_freeblock_unlock (void)
 {
 	if ((--block_free_lock) == 0) {
 		int i;
+		if (cores_active)
+			return 0; // map_freeblock_flush
 		for (i = 0; i < block_free_count; i++)
 		{
 			aFree(block_free[i]);
@@ -711,37 +743,30 @@ int map_foreachinrange(int (*func)(struct block_list*,va_list), struct block_lis
 // (type==1); Ice Wall (CELL_ICEWALL) is explicitly NOT checked (see map_getcellp), so LoS between
 // two cells depends ONLY on immutable map geometry and never changes at runtime. We therefore
 // memoize it permanently (no invalidation): direct-mapped cache, 64-bit verified key
-// (m:16, x0:12, y0:12, x1:12, y1:12). Behaviour-identical (memoizing a pure function). The huge
+// (m:15, x0:12, y0:12, x1:12, y1:12). Behaviour-identical (memoizing a pure function). The huge
 // win is under WoE, where the 100ms skill_unit_timer re-checks LoS for many AoE cells vs the same
 // (largely stationary) targets every tick. Gated by battle_config.skill_unit_los_cache.
-#define LOS_CACHE_BITS 16
-#define LOS_CACHE_SIZE (1<<LOS_CACHE_BITS)
-static struct { uint64 key; signed char los; } los_cache[LOS_CACHE_SIZE];
-static int los_cache_ready = 0;
+// One word per entry, so that a core never sees half of what another one writes [multicore]: the key, on top the answer.
+#define LOS_CACHE_SEEN ((uint64)1 << 63)
 
 static int map_los_cached(int m, int x0, int y0, int x1, int y1)
 {
-	uint64 key;
+	uint64 key, v;
 	unsigned int slot;
 
 	if (!battle_config.skill_unit_los_cache)
 		return path_search_long(NULL, m, x0, y0, x1, y1);
 
-	if (!los_cache_ready) {                 // lazy init: empty = sentinel key (won't match a real key)
-		memset(los_cache, 0xFF, sizeof(los_cache));
-		los_cache_ready = 1;
-	}
-
-	key = ((uint64)(m  & 0xFFFF) << 48) | ((uint64)(x0 & 0xFFF) << 36) | ((uint64)(y0 & 0xFFF) << 24)
+	key = ((uint64)(m  & 0x7FFF) << 48) | ((uint64)(x0 & 0xFFF) << 36) | ((uint64)(y0 & 0xFFF) << 24)
 	    | ((uint64)(x1 & 0xFFF) << 12) |  (uint64)(y1 & 0xFFF);
 	slot = (unsigned int)((key * 0x9E3779B97F4A7C15ULL) >> (64 - LOS_CACHE_BITS));
 
-	if (los_cache[slot].key == key)         // hit (LoS is immutable per map, so always fresh)
-		return los_cache[slot].los;
-
-	los_cache[slot].los = (signed char)(path_search_long(NULL, m, x0, y0, x1, y1) ? 1 : 0);
-	los_cache[slot].key = key;
-	return los_cache[slot].los;
+	v = __atomic_load_n(&los_cache[slot], __ATOMIC_RELAXED);
+	if ((v & ~LOS_CACHE_SEEN) != key) { // LoS is immutable per map, so a hit is always fresh
+		v = key | (path_search_long(NULL, m, x0, y0, x1, y1) ? LOS_CACHE_SEEN : 0);
+		__atomic_store_n(&los_cache[slot], v, __ATOMIC_RELAXED);
+	}
+	return (v & LOS_CACHE_SEEN) != 0;
 }
 
 /*==========================================
@@ -1407,10 +1432,12 @@ int map_addobject(struct block_list *bl)
 		ShowWarning("map_addobject nullpo?\n");
 		return 0;
 	}
+	CORES_LOCK(&objects_lock);
 	if(first_free_object_id<2 || first_free_object_id>=MAX_FLOORITEM)
 		first_free_object_id=2;
 	for(i=first_free_object_id;i<MAX_FLOORITEM && objects[i];i++);
 	if(i>=MAX_FLOORITEM){
+		CORES_UNLOCK(&objects_lock);
 		if(battle_config.error_log)
 			ShowWarning("no free object id\n");
 		return 0;
@@ -1419,6 +1446,7 @@ int map_addobject(struct block_list *bl)
 	if(last_object_id<i)
 		last_object_id=i;
 	objects[i]=bl;
+	CORES_UNLOCK(&objects_lock);
 	idb_put(id_db,i,bl);
 	return i;
 }
@@ -1434,6 +1462,7 @@ int map_delobjectnofree(int id)
 
 	map_delblock(objects[id]);
 	idb_remove(id_db,id);
+	CORES_LOCK(&objects_lock);
 	objects[id]=NULL;
 
 	if(first_free_object_id>id)
@@ -1441,6 +1470,7 @@ int map_delobjectnofree(int id)
 
 	while(last_object_id>2 && objects[last_object_id]==NULL)
 		last_object_id--;
+	CORES_UNLOCK(&objects_lock);
 
 	return 0;
 }
@@ -1800,6 +1830,7 @@ void map_deliddb(struct block_list *bl)
  *------------------------------------------*/
 int map_quit(struct map_session_data *sd)
 {
+	cores_alone(); // [multicore] parties, guilds, friends, the auth table
 	sd->load_on_arrival = false;
 	world_settle_sd(sd); // [multicore] nobody logs out between two maps
 	world_gone(sd);
@@ -3329,6 +3360,8 @@ int map_config_read(char *cfgName)
 				map_read_thread = config_switch(w2); // [dbread]
 			} else if (strcmpi(w1, "map_read_threads") == 0) {
 				map_read_threads = cap_value(atoi(w2), 1, 16);
+			} else if (strcmpi(w1, "map_cores") == 0) {
+				map_cores = cap_value(atoi(w2), 1, CORES_MAX); // [multicore]
 			} else if (strcmpi(w1, "metrics_log") == 0) {
 				metrics_log = atoi(w2); // [metrics] LOOPMETRIC/MOBMETRIC: 0 off, 1 summaries, 2 + events
 			} else if (strcmpi(w1, "mobmetric_interval") == 0) {
@@ -4023,6 +4056,7 @@ int do_init(int argc, char *argv[])
 	if (battle_config.pk_mode == 1)
 		ShowNotice("Server is running on '"CL_WHITE"PK Mode"CL_RESET"'.\n");
 
+	world_cores_start(); // [multicore]
 	ShowStatus("Server is '"CL_GREEN"ready"CL_RESET"' and listening on port '"CL_WHITE"%d"CL_RESET"'.\n\n", map_port);
 
 	return 0;

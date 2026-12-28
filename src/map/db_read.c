@@ -1,5 +1,6 @@
 // Copyright (c) uAthena / bornrok.com
 // [dbread] The map-server's DB read thread, see db_read.h.
+#include "../common/cores.h"
 #include "../common/cbasetypes.h"
 #include "../common/showmsg.h"
 #include "../common/timer.h"
@@ -75,6 +76,7 @@ static int dbread_poll_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 
 int dbread_submit(const char* sql, async_read_cb cb, int ctx)
 {
+	cores_alone(); // [multicore]
 	struct dbread_req* r;
 
 	if (lane == NULL)

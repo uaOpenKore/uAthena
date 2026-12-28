@@ -540,6 +540,7 @@ int guild_storage_delete(int guild_id)
 
 int storage_guild_storageopen(struct map_session_data *sd)
 {
+	cores_alone(); // [multicore]
 	struct guild_storage *gstor;
 
 	nullpo_retr(0, sd);
@@ -764,6 +765,7 @@ int storage_guild_storagegettocart(struct map_session_data *sd,int index,int amo
 
 int storage_guild_storagesave(int account_id, int guild_id, int flag)
 {
+	cores_alone(); // [multicore]
 	struct guild_storage *stor = guild2storage2(guild_id);
 
 	if(stor)
@@ -796,6 +798,7 @@ int storage_guild_storagesaved(int guild_id)
 
 int storage_guild_storageclose(struct map_session_data *sd)
 {
+	cores_alone(); // [multicore]
 	struct guild_storage *stor;
 
 	nullpo_retr(0, sd);
@@ -818,6 +821,7 @@ int storage_guild_storageclose(struct map_session_data *sd)
 
 int storage_guild_storage_quit(struct map_session_data *sd,int flag)
 {
+	cores_alone(); // [multicore]
 	struct guild_storage *stor;
 
 	nullpo_retr(0, sd);

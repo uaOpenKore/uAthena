@@ -261,12 +261,12 @@ static unsigned char mob_spawned[MAX_MOB_DB];
 void mob_set_spawned(int class_)
 {
 	if (class_ > 0 && class_ < MAX_MOB_DB)
-		mob_spawned[class_] = 1;
+		__atomic_store_n(&mob_spawned[class_], 1, __ATOMIC_RELAXED);
 }
 
 int mob_is_spawned(int class_)
 {
-	return class_ > 0 && class_ < MAX_MOB_DB && mob_spawned[class_];
+	return class_ > 0 && class_ < MAX_MOB_DB && __atomic_load_n(&mob_spawned[class_], __ATOMIC_RELAXED);
 }
 
 // [tkhint] Where each monster spawns, one entry per spawn line, for the Taekwon Mission hint (S. 2026-11-30).
@@ -767,7 +767,7 @@ static int mobmetric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
  * spawn timing calculation
  *------------------------------------------*/
 // The player credited with the MVP of the mob mob_dead is finishing ("" = none), for the respawn announce.
-static char mvp_announce_killer[NAME_LENGTH];
+static WORLD_LOCAL char mvp_announce_killer[NAME_LENGTH];
 
 int mob_setdelayspawn(struct mob_data *md)
 {
