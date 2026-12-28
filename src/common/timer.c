@@ -53,6 +53,7 @@ static t_tick* world_next = &world_next0;
 static int worlds_num = 1;
 static int timer_total = 0;                // timers in all heaps
 int timer_cur_world = 0;                   // the world whose code runs now
+TimerFunc timer_cur_func = NULL;            // the callback that runs now, NULL outside of do_timer
 TimerWorldHook timer_world_hook = NULL;    // map-server: which world a new timer belongs to
 
 // [metrics] LOOPMETRIC (core.c): 0 off, 1 summaries, 2 summaries + events. Set from the server's main conf.
@@ -415,6 +416,7 @@ static void do_timer_world(int wi, t_tick tick)
 			TimerFunc f = td->func;
 			t_tick t0 = metrics_log ? gettick_nocache() : 0;
 			timer_cur_world = wi;
+			timer_cur_func = f;
 			// fired far too late: pass the current tick rather than the
 			// (long past) scheduled one, so the callback doesn't over-rewind
 			f(i, diff < -1000 ? tick : td->tick, td->id, td->data);
@@ -463,6 +465,7 @@ int do_timer(t_tick tick)
 				next = world_next[wi];
 		}
 		timer_cur_world = 0;
+		timer_cur_func = NULL;
 		for (wi = 0; wi < worlds_num && world_next[wi] > tick; wi++)
 			if (world_next[wi] < next)
 				next = world_next[wi];

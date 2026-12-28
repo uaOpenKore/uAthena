@@ -8755,6 +8755,7 @@ int do_init_pc(void)
 
 	add_timer_func_list(pc_online_reward_timer,"pc_online_reward_timer");
 	add_timer_func_list(pc_invincible_timer, "pc_invincible_timer");
+	add_timer_func_list(pc_respawn, "pc_respawn"); // had no name
 	add_timer_func_list(pc_eventtimer, "pc_eventtimer");
 	add_timer_func_list(pc_calc_pvprank_timer, "pc_calc_pvprank_timer");
 	add_timer_func_list(pc_autosave, "pc_autosave");

@@ -29,7 +29,7 @@ static const struct { const char* name; enum timer_kind kind; } kind_names[] = {
 	{ "npc_timerevent", K_UNIT }, { "pc_calc_pvprank_timer", K_UNIT }, { "pc_endautobonus", K_UNIT },
 	{ "pc_eventtimer", K_UNIT }, { "pc_follow_timer", K_UNIT }, { "pc_inventory_rental_end", K_UNIT },
 	{ "pc_invincible_timer", K_UNIT }, { "pc_online_reward_timer", K_UNIT }, { "pc_playlimit_kick", K_UNIT },
-	{ "pc_spiritball_timer", K_UNIT }, { "pet_heal_timer", K_UNIT }, { "pet_hungry", K_UNIT },
+	{ "pc_respawn", K_UNIT }, { "pc_spiritball_timer", K_UNIT }, { "pet_heal_timer", K_UNIT }, { "pet_hungry", K_UNIT },
 	{ "pet_recovery_timer", K_UNIT }, { "pet_skill_bonus_timer", K_UNIT }, { "pet_skill_support_timer", K_UNIT },
 	{ "skill_blockmerc_end", K_UNIT }, { "skill_blockpc_end", K_UNIT }, { "skill_castend_id", K_UNIT },
 	{ "skill_castend_pos", K_UNIT }, { "skill_timerskill", K_UNIT }, { "status_calc_pc_timer_cb", K_UNIT },
@@ -131,7 +131,7 @@ int world_strays(struct block_list* bl)
  * [WORLDMETRIC] where code of one map reaches into another
  *------------------------------------------*/
 #define TOUCH_MAX 512
-static struct touch { const char *who, *what; unsigned int n; } touches[TOUCH_MAX];
+static struct touch { const char *who, *what; TimerFunc in; unsigned int n; } touches[TOUCH_MAX];
 static unsigned int touch_lost;
 
 void world_touch(int m, const char* who, const char* what)
@@ -140,13 +140,14 @@ void world_touch(int m, const char* who, const char* what)
 
 	if (timer_cur_world == 0 || m < 0 || m + 1 == timer_cur_world)
 		return;
-	i = (unsigned int)(((uintptr_t)who ^ ((uintptr_t)what << 3)) * 2654435761u >> 7) % TOUCH_MAX;
+	i = (unsigned int)(((uintptr_t)who ^ ((uintptr_t)what << 3) ^ (uintptr_t)timer_cur_func) * 2654435761u >> 7) % TOUCH_MAX;
 	for (n = 0; n < TOUCH_MAX; n++, i = (i + 1) % TOUCH_MAX) {
 		if (touches[i].who == NULL) {
 			touches[i].who = who;
 			touches[i].what = what;
+			touches[i].in = timer_cur_func;
 		}
-		if (touches[i].who == who && touches[i].what == what) {
+		if (touches[i].who == who && touches[i].what == what && touches[i].in == timer_cur_func) {
 			touches[i].n++;
 			return;
 		}
@@ -171,7 +172,8 @@ static void world_metric(void)
 	memset(touches, 0, sizeof(touches));
 	qsort(t, TOUCH_MAX, sizeof(t[0]), touch_cmp);
 	for (i = 0; i < TOUCH_MAX && t[i].n; i++)
-		ShowInfo("[WORLDMETRIC] other map: %s > %s x%u\n", t[i].who, t[i].what, t[i].n);
+		ShowInfo("[WORLDMETRIC] other map: %s > %s x%u in %s\n", t[i].who, t[i].what, t[i].n,
+			t[i].in ? search_timer_func_list(t[i].in) : "a packet");
 	if (touch_lost)
 		ShowInfo("[WORLDMETRIC] and x%u in places the table had no room for\n", touch_lost);
 	touch_lost = 0;

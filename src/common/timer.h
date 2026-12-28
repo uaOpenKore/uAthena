@@ -58,6 +58,7 @@ struct TimerData {
 typedef int (*TimerWorldHook)(TimerFunc func, intptr_t id);
 extern TimerWorldHook timer_world_hook;
 extern int timer_cur_world;
+extern TimerFunc timer_cur_func;
 void timer_set_worlds(int n);
 int timer_move(int from, int to, bool (*want)(struct TimerData* td, void* arg), void* arg);
 
