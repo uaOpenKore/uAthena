@@ -54,6 +54,8 @@ static int worlds_num = 1;
 static int timer_total = 0;                // timers in all heaps
 int timer_cur_world = 0;                   // the world whose code runs now
 TimerFunc timer_cur_func = NULL;            // the callback that runs now, NULL outside of do_timer
+void (*timer_after_hook)(void) = NULL;     // set only while there is something to do after a callback
+bool (*timer_round_hook)(void) = NULL;
 TimerWorldHook timer_world_hook = NULL;    // map-server: which world a new timer belongs to
 
 // [metrics] LOOPMETRIC (core.c): 0 off, 1 summaries, 2 summaries + events. Set from the server's main conf.
@@ -264,25 +266,54 @@ void timer_set_worlds(int n)
 }
 
 /// Moves the pending timers that want() accepts from one world to another; returns how many. Ids do not change.
-int timer_move(int from, int to, bool (*want)(struct TimerData* td, void* arg), void* arg)
+int* timer_take(int from, int* count, bool (*want)(struct TimerData* td, void* arg), void* arg)
 {
 	struct timer_world* w;
 	int i, n = 0, *list;
 
-	if (from == to || from < 0 || to < 0 || from >= worlds_num || to >= worlds_num || worlds[from].num == 0)
-		return 0;
+	*count = 0;
+	if (from < 0 || from >= worlds_num || worlds[from].num == 0)
+		return NULL;
 	w = &worlds[from];
-	// collected first: taking one out reorders the heap
-	CREATE(list, int, w->num);
+	// counted first: a big heap gives away a few. Collected before the first goes: taking one out reorders the heap
 	for (i = 0; i < w->num; i++)
+		if (TD(w->heap[i]).func != NULL && want(&TD(w->heap[i]), arg))
+			n++;
+	if (n == 0)
+		return NULL;
+	CREATE(list, int, n);
+	for (i = n = 0; i < w->num; i++)
 		if (TD(w->heap[i]).func != NULL && want(&TD(w->heap[i]), arg))
 			list[n++] = w->heap[i];
 	for (i = 0; i < n; i++) {
 		heap_remove(from, TD(list[i]).heap_pos);
-		TD(list[i]).world = to;
-		push_timer_heap(list[i]);
+		TD(list[i]).world = -1;
 	}
-	aFree(list);
+	*count = n;
+	return list;
+}
+
+void timer_give(int to, const int* tids, int count)
+{
+	int i;
+	if (to < 0 || to >= worlds_num)
+		to = 0;
+	for (i = 0; i < count; i++) {
+		TD(tids[i]).world = to;
+		push_timer_heap(tids[i]);
+	}
+}
+
+int timer_move(int from, int to, bool (*want)(struct TimerData* td, void* arg), void* arg)
+{
+	int n, *list;
+
+	if (from == to || to < 0 || to >= worlds_num)
+		return 0;
+	if ((list = timer_take(from, &n, want, arg)) != NULL) {
+		timer_give(to, list, n);
+		aFree(list);
+	}
 	return n;
 }
 
@@ -377,6 +408,9 @@ t_tick settick_timer(int tid, t_tick tick)
 	if( TD(tid).tick == tick )
 		return tick;
 
+	if (TD(tid).world < 0) // on its way to another world: it goes into that heap with the new tick
+		return TD(tid).tick = tick;
+
 	w = &worlds[TD(tid).world];
 	pos = TD(tid).heap_pos;
 	if( pos < 0 || pos >= w->num || w->heap[pos] != tid )
@@ -420,6 +454,8 @@ static void do_timer_world(int wi, t_tick tick)
 			// fired far too late: pass the current tick rather than the
 			// (long past) scheduled one, so the callback doesn't over-rewind
 			f(i, diff < -1000 ? tick : td->tick, td->id, td->data);
+			if (timer_after_hook)
+				timer_after_hook();
 			timer_metric_run++;
 			if (metrics_log) {
 				t_tick took = DIFF_TICK(gettick_nocache(), t0);
@@ -457,6 +493,8 @@ int do_timer(t_tick tick)
 
 	// a callback may add a timer that is due already to a world that has had its turn: go round until nothing is due
 	for (;;) {
+		if (timer_round_hook)
+			timer_round_hook();
 		next = TIMER_NEVER;
 		for (wi = 0; wi < worlds_num; wi++) {
 			if (world_next[wi] <= tick)
@@ -469,7 +507,7 @@ int do_timer(t_tick tick)
 		for (wi = 0; wi < worlds_num && world_next[wi] > tick; wi++)
 			if (world_next[wi] < next)
 				next = world_next[wi];
-		if (wi == worlds_num)
+		if (wi == worlds_num && !(timer_round_hook && timer_round_hook()))
 			break;
 	}
 

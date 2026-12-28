@@ -3008,6 +3008,25 @@ void run_script(struct script_code *rootscript,int pos,int rid,int oid)
 	run_script_main(st);
 }
 
+// [multicore] A sleeping script goes with its player: out of the list of the old map, into the one of the new.
+void script_sleeper_leave(struct script_state* st)
+{
+	struct linkdb_node* n;
+	for( n = *sleep_list(st); n != NULL; n = n->next )
+		if( n->data == st )
+		{
+			script_erase_sleepdb(sleep_list(st), n);
+			break;
+		}
+	st->sleep.world = -1;
+}
+
+void script_sleeper_arrive(struct script_state* st, int world)
+{
+	st->sleep.world = world;
+	linkdb_insert(sleep_list(st), (void*)(intptr_t)st->oid, st);
+}
+
 void script_stop_sleeptimers(int id)
 {
 	struct script_state* st;

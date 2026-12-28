@@ -9,6 +9,22 @@
 #define _WORLD_H_
 
 struct block_list;
+struct map_session_data;
+
+// How a player changes maps. pc_setpos sets the new place at once (the script or the skill that did it reads it),
+// takes the player off the old map and calls world_leave. The old map still owns the player until the callback or the
+// packet that runs now is over; then it packs the timers and the sleeping scripts and puts the player into the queue
+// of the new map (world_hand_over), and does not touch it any more. The new map takes the player out of its queue at
+// the start of its round (world_arrive). Packets of the client wait in the buffer meanwhile.
+enum world_transit { WT_HOME = 0, WT_LEAVING, WT_QUEUED };
+
+/// Whose the unit is: a player's by its owner, a pet's, homunculus' or mercenary's by its master's, else its map's.
+int world_of(struct block_list* bl);
+void world_leave(struct map_session_data* sd);
+/// Ends the way of this player / of all players at once: logout, reload.
+void world_settle_sd(struct map_session_data* sd);
+void world_settle(void);
+
 
 void world_init(void);   // once the maps are known, before any npc runs
 void world_final(void);

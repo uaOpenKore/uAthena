@@ -548,6 +548,11 @@ struct map_session_data {
 	struct status_change sc;
 	struct regen_data regen;
 	struct regen_data_sub sregen, ssregen;
+	int world; // [multicore] who works on this player now: 0 = the server itself, m+1 = map m. Until the map it goes to
+	           // has taken it, not the same as bl.m (world.h)
+	unsigned char transit; // enum world_transit
+	bool load_on_arrival; // LoadEndAck came (or was called) on the way
+	int *carried, carried_num; // its timers on the way
 	t_tick heal_tick; // [multicore] when HP/SP last recovered: the player's own clock, not one for the server
 	//NOTE: When deciding to add a flag to state or special_state, take into consideration that state is preserved in
 	//status_calc_pc, while special_state is recalculated in each call. [Skotlex]
@@ -1614,8 +1619,9 @@ extern char main_chat_nick[16];
 #include "world.h"
 static inline struct block_list* world_bl(struct block_list* bl, const char* who, const char* what)
 {
-	if (bl && timer_cur_world && bl->m + 1 != timer_cur_world)
-		world_touch(bl->m, who, what);
+	if (bl && timer_cur_world && (bl->type == BL_PC ? ((struct map_session_data*)bl)->world
+			: bl->m + 1) != timer_cur_world && world_of(bl) != timer_cur_world)
+		world_touch(world_of(bl) - 1, who, what);
 	return bl;
 }
 static inline void world_m(int m, const char* who, const char* what)

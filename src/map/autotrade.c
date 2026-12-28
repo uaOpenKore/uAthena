@@ -575,6 +575,7 @@ void autotrade_restore_loaded(struct map_session_data* sd)
 	int i, n = 0;
 	sd->state.at_restoring = 0;
 	sd->state.connect_new = 1;
+	world_settle_sd(sd); // [multicore] at its map now, not a round later: the shop opens below
 	clif_parse_LoadEndAck(0, sd); // there is no client: put it on the map as its LoadEndAck would
 	if (s == NULL) {
 		map_quit(sd);

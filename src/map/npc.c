@@ -3282,6 +3282,7 @@ int npc_reload(void)
 	int busy = 0, npc_new_min = npc_id;
 	char c = '-';
 
+	world_settle(); // [multicore] a script on its way with its player is found by the clean-up below
 	//Remove all npcs/mobs. [Skotlex]
 	map_foreachiddb(npc_cleanup_dbsub);
 	itemdb_reset_shop_caps(); // [shoparb] the shops are read again

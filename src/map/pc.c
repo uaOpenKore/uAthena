@@ -4430,7 +4430,7 @@ int pc_steal_coin(struct map_session_data *sd,struct block_list *target)
  *------------------------------------------*/
 int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,int clrtype)
 {
-	int m, old_m;
+	int m;
 
 	nullpo_retr(0, sd);
 	battle_streak_reset(sd); // [streak] teleport or map change resets «Натиск»
@@ -4553,7 +4553,6 @@ int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,in
 		//Tag player for rewarping after map-loading is done. [Skotlex]
 		sd->state.rewarp = 1;
 	
-	old_m = sd->bl.m; // [multicore]
 	sd->mapindex =  mapindex;
 	sd->bl.m = m;
 	sd->bl.x = sd->ud.to_x = x;
@@ -4587,11 +4586,7 @@ int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,in
 		sd->md->ud.dir = sd->ud.dir;
 	}
 
-	// [multicore] their timers go to the new map with them
-	world_unit_moved(&sd->bl, old_m);
-	if (sd->pd) world_unit_moved(&sd->pd->bl, old_m);
-	if (sd->hd) world_unit_moved(&sd->hd->bl, old_m);
-	if (sd->md) world_unit_moved(&sd->md->bl, old_m);
+	world_leave(sd); // [multicore] the map gives the player away when what runs now is over
 
 	return 0;
 }

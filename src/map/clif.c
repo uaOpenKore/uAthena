@@ -8878,6 +8878,10 @@ static int clif_brk_peek_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 
 void clif_parse_LoadEndAck(int fd,struct map_session_data *sd)
 {
+	if (sd->transit) { // [multicore] the new map does it when the player is there
+		sd->load_on_arrival = true;
+		return;
+	}
 	if(sd->bl.prev != NULL)
 		return;
 
@@ -12716,6 +12720,8 @@ int clif_parse(int fd)
 	{ // begin main client packet processing loop
 
 	sd = (TBL_PC *)session[fd]->session_data;
+	if (sd && sd->transit)
+		return 0; // [multicore] between two maps: the new one reads on (world_arrive marks the session)
 	if (session[fd]->eof) {
 		if (sd) {
 			if (sd->state.autotrade) {
@@ -12884,8 +12890,10 @@ int clif_parse(int fd)
 			unsigned short mi = sd ? sd->mapindex : 0;
 			char who[NAME_LENGTH];
 			safestrncpy(who, sd ? sd->status.name : "-", sizeof(who));
-			timer_cur_world = sd ? sd->bl.m + 1 : 0; // [multicore] the packet is the business of the player's map
+			timer_cur_world = sd ? sd->world : 0; // [multicore] the packet is the business of the player's map
 			packet_db[packet_ver][cmd].func(fd, sd);
+			if (timer_after_hook)
+				timer_after_hook(); // [multicore] whoever left goes to the new map now
 			timer_cur_world = 0;
 			if (metrics_log) {
 				int ms = DIFF_TICK32(gettick_nocache(), p0);

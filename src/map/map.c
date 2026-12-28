@@ -1784,6 +1784,8 @@ void map_deliddb(struct block_list *bl)
  *------------------------------------------*/
 int map_quit(struct map_session_data *sd)
 {
+	sd->load_on_arrival = false;
+	world_settle_sd(sd); // [multicore] nobody logs out between two maps
 	if (sd->state.autotrade)
 		autotrade_quit(sd); // [autotrade] sold out / owner login: the kept shop goes (not at a shutdown)
 	if (sd->state.auth)

@@ -87,6 +87,8 @@ void run_script_main(struct script_state *st);
 int script_waits_sql(struct map_session_data* sd); // [dbread] the player's dialog waits for rows from the DB
 
 void script_stop_sleeptimers(int id);
+void script_sleeper_leave(struct script_state* st); // [multicore]
+void script_sleeper_arrive(struct script_state* st, int world);
 int refine20_skill(struct map_session_data* sd, int idx, int ore); // [refine20] Whitesmith's Weapon Refine
 struct linkdb_node* script_erase_sleepdb(struct linkdb_node **list, struct linkdb_node *n);
 void script_free_stack(struct script_stack*);
