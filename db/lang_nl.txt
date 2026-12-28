@@ -84444,6 +84444,9 @@ Purified Bradium to Carnium.	Purified Bradium voor Carnium.
 Refining with Refined Bradium	Verfijnen met Refined Bradium
 can be a little expensive.	kan een beetje duur zijn.
 I can exchange it for some Carnium.	Ik kan het ruilen voor wat Carnium.
+Bradium to HD Bradium.	Bradium voor HD Bradium.
+Carnium to HD Carnium.	Carnium voor HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Voor 1 HD-erts heb ik 3 Bradium of 3 Carnium en 250,000z nodig.
 Ok! Here's your %s.	Oké! Hier is je %s.
 Take it and use it well.	Neem het en gebruik het goed.
 You better not be trying	Je kunt maar beter niet

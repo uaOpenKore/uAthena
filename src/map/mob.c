@@ -2011,13 +2011,16 @@ void mob_damage(struct mob_data *md, struct block_list *src, int damage)
  * type&1 -> no drops, type&2 -> no exp
  *------------------------------------------*/
 // [hdore] S. 17.12: a missed Oridecon / Elunium drop (a mob's or an MVP prize) rolls again for HD Oridecon /
-// HD Elunium at chance / hd_ore_drop_div (4), no lower than 0.01 %. No db slot is used.
+// HD Elunium at chance / hd_ore_drop_div (4), no lower than 0.01 %. No db slot is used. S. 28.12: Bradium and
+// Carnium too (HD protection needs the pair).
 static int mob_hd_ore(int nameid)
 {
 	if (!battle_config.hd_ore_drop_div)
 		return 0;
 	if (nameid == 984) return 6240; // Oridecon -> HD Oridecon
 	if (nameid == 985) return 6241; // Elunium -> HD Elunium
+	if (nameid == 6224) return 6226; // Bradium -> HD Bradium
+	if (nameid == 6223) return 6225; // Carnium -> HD Carnium
 	return 0;
 }
 static int mob_hd_ore_rate(int rate)

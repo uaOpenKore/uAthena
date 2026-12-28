@@ -122114,6 +122114,9 @@ Purified Bradium to Carnium.	Purified Bradium 換 Carnium。
 Refining with Refined Bradium	使用 Refined Bradium 精煉
 can be a little expensive.	可能會有點貴。
 I can exchange it for some Carnium.	我可以把它換成一些 Carnium。
+Bradium to HD Bradium.	Bradium 換 HD Bradium。
+Carnium to HD Carnium.	Carnium 換 HD Carnium。
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	換 1 個 HD 礦石需要 3 個 Bradium 或 3 個 Carnium，外加 250,000z。
 Ok! Here's your %s.	好！這是你的 %s。
 Take it and use it well.	拿去好好使用吧。
 You better not be trying	你最好不要想

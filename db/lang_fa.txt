@@ -85799,6 +85799,9 @@ Purified Bradium to Carnium.	Purified Bradium به Carnium.
 Refining with Refined Bradium	Refine کردن با Refined Bradium
 can be a little expensive.	ممکن است کمی گران باشد.
 I can exchange it for some Carnium.	می‌توانم آن را با مقداری Carnium عوض کنم.
+Bradium to HD Bradium.	Bradium به HD Bradium.
+Carnium to HD Carnium.	Carnium به HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	برای 1 سنگ معدن HD به 3 Bradium یا 3 Carnium و 250,000z نیاز دارم.
 Ok! Here's your %s.	باشد! این هم %s تو.
 Take it and use it well.	بگیرش و خوب ازش استفاده کن.
 You better not be trying	بهتر است سعی نکنی

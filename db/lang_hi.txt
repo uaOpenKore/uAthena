@@ -85426,6 +85426,9 @@ Purified Bradium to Carnium.	शुद्ध Bradium से Carnium।
 Refining with Refined Bradium	Refined Bradium से रिफ़ाइन करना
 can be a little expensive.	थोड़ा महँगा पड़ सकता है।
 I can exchange it for some Carnium.	मैं इसके बदले कुछ Carnium दे सकता हूँ।
+Bradium to HD Bradium.	Bradium से HD Bradium।
+Carnium to HD Carnium.	Carnium से HD Carnium।
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	1 HD अयस्क के लिए मुझे 3 Bradium या 3 Carnium और 250,000z चाहिए।
 Ok! Here's your %s.	ठीक है! यह रहा तुम्हारा %s.
 Take it and use it well.	लो और अच्छे से इस्तेमाल करो।
 You better not be trying	पैसे काफ़ी न होने पर

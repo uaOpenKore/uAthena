@@ -34342,6 +34342,9 @@ Purified Bradium to Carnium.	Purified Bradium a Carnium.
 Refining with Refined Bradium	Refinar con Refined Bradium
 can be a little expensive.	puede ser un poco costoso.
 I can exchange it for some Carnium.	Puedo cambiarlo por algo de Carnium.
+Bradium to HD Bradium.	Bradium a HD Bradium.
+Carnium to HD Carnium.	Carnium a HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	Por 1 mineral HD necesito 3 Bradium o 3 Carnium y 250,000z.
 Ok! Here's your %s.	¡Muy bien! Aquí tienes tu %s.
 Take it and use it well.	Tómalo y úsalo bien.
 You better not be trying	Más te vale que no estés intentando

@@ -85758,6 +85758,9 @@ Purified Bradium to Carnium.	Purified Bradium إلى Carnium.
 Refining with Refined Bradium	التحسين باستخدام Refined Bradium
 can be a little expensive.	قد يكون مكلفًا قليلًا.
 I can exchange it for some Carnium.	يمكنني أن أبادله ببعض Carnium.
+Bradium to HD Bradium.	Bradium إلى HD Bradium.
+Carnium to HD Carnium.	Carnium إلى HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	مقابل خام HD واحد أحتاج إلى 3 Bradium أو 3 Carnium و250,000z.
 Ok! Here's your %s.	حسنًا! إليك %s.
 Take it and use it well.	خذه واستخدمه جيدًا.
 You better not be trying	أرجو ألا تكون تحاول

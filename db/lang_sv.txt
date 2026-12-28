@@ -84627,6 +84627,9 @@ Purified Bradium to Carnium.	Purified Bradium till Carnium.
 Refining with Refined Bradium	Att smida upp med Refined Bradium
 can be a little expensive.	kan vara lite dyrt.
 I can exchange it for some Carnium.	Jag kan byta det mot lite Carnium.
+Bradium to HD Bradium.	Bradium till HD Bradium.
+Carnium to HD Carnium.	Carnium till HD Carnium.
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	För 1 HD-malm behöver jag 3 Bradium eller 3 Carnium och 250,000z.
 Ok! Here's your %s.	Okej! Här är ditt %s.
 Take it and use it well.	Ta det och använd det väl.
 You better not be trying	Du försöker väl inte

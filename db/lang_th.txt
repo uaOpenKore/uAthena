@@ -85699,6 +85699,9 @@ Purified Bradium to Carnium.	Purified Bradium เป็น Carnium
 Refining with Refined Bradium	การตีบวกด้วย Refined Bradium
 can be a little expensive.	อาจจะแพงไปหน่อย
 I can exchange it for some Carnium.	ข้าแลกมันเป็น Carnium ให้ได้นะ
+Bradium to HD Bradium.	Bradium เป็น HD Bradium
+Carnium to HD Carnium.	Carnium เป็น HD Carnium
+For 1 HD ore I need 3 Bradium or 3 Carnium and 250,000z.	แร่ HD 1 ชิ้น ข้าขอ 3 Bradium หรือ 3 Carnium และ 250,000z
 Ok! Here's your %s.	โอเค! นี่ %s ของเจ้า
 Take it and use it well.	รับไปแล้วใช้ให้ดีล่ะ
 You better not be trying	อย่าคิดจะ
