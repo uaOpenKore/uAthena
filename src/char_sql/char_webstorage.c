@@ -362,7 +362,7 @@ busy:
 	return 0;
 }
 
-int char_webstorage_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+static void ws_run_all(void)
 {
 	char q[512];
 	MYSQL_RES* res;
@@ -370,12 +370,10 @@ int char_webstorage_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	struct ws_req reqs[64];
 	int n = 0, i, lim = ws_batch < 64 ? ws_batch : 64;
 
-	if (!ws_table || !ws_enabled)
-		return 0;
 	snprintf(q, sizeof(q), "SELECT `id`,`account_id`,`char_id`,`op`,`src`,`dst`,`nameid`,`amount`,`identify`,`refine`,`attribute`,"
 		"`card0`,`card1`,`card2`,`card3`,TIMESTAMPDIFF(SECOND,`created_at`,NOW()),`note` FROM `web_storage_request` WHERE `status` = '0' ORDER BY `id` LIMIT %d", lim);
 	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
-		return 0;
+		return;
 	while ((row = mysql_fetch_row(res)) != NULL && n < lim) {
 		struct ws_req* r = &reqs[n++];
 		memset(r, 0, sizeof(*r));
@@ -390,5 +388,12 @@ int char_webstorage_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	mysql_free_result(res);
 	for (i = 0; i < n; i++)
 		ws_run(&reqs[i]);
+}
+
+int char_webstorage_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	static int busy = 0;
+	if (ws_table && ws_enabled)
+		cread_if_any(&busy, "SELECT 1 FROM `web_storage_request` WHERE `status` = '0' LIMIT 1", ws_run_all);
 	return 0;
 }

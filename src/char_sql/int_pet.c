@@ -15,56 +15,6 @@
 
 struct s_pet *pet_pt;
 
-//---------------------------------------------------------
-int inter_pet_tosql(int pet_id, struct s_pet *p) {
-	//`pet` (`pet_id`, `class`,`name`,`account_id`,`char_id`,`level`,`egg_id`,`equip`,`intimate`,`hungry`,`rename_flag`,`incuvate`)
-	char t_name[NAME_LENGTH*2];
-	char name[NAME_LENGTH];
-
-	safestrncpy(name, p->name, NAME_LENGTH); // a renamed pet's name can fill all 24 bytes without a NUL
-	jstrescapecpy(t_name, name);
-
-	if(p->hungry < 0)
-		p->hungry = 0;
-	else if(p->hungry > 100)
-		p->hungry = 100;
-	if(p->intimate < 0)
-		p->intimate = 0;
-	else if(p->intimate > 1000)
-		p->intimate = 1000;
-	if (pet_id == -1) //New pet.
-		sprintf(tmp_sql,"INSERT INTO `%s` "
-			"(`class`,`name`,`account_id`,`char_id`,`level`,`egg_id`,`equip`,`intimate`,`hungry`,`rename_flag`,`incuvate`) "
-			"VALUES ('%d', '%s', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d')",
-			pet_db, p->class_, t_name, p->account_id, p->char_id, p->level, p->egg_id,
-			p->equip, p->intimate, p->hungry, p->rename_flag, p->incuvate);
-
-	else	//Update pet.
-		sprintf(tmp_sql, "UPDATE `%s` SET `class`='%d',`name`='%s',`account_id`='%d',`char_id`='%d',`level`='%d',`egg_id`='%d',`equip`='%d',`intimate`='%d',`hungry`='%d',`rename_flag`='%d',`incuvate`='%d' WHERE `pet_id`='%d'",
-			pet_db, p->class_, t_name, p->account_id, p->char_id, p->level, p->egg_id,
-			p->equip, p->intimate, p->hungry, p->rename_flag, p->incuvate, p->pet_id);
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		return 0;
-	} else if (pet_id == -1) { //New pet inserted.
-		if(mysql_field_count(&mysql_handle) == 0 &&
-			sql_new_id_ok(mysql_insert_id(&mysql_handle), INT_MAX, "inter_pet_tosql")) { // [counters]
-			p->pet_id = pet_id = (int)mysql_insert_id(&mysql_handle);
-		} else {
-			if (mysql_insert_id(&mysql_handle) > 0) {
-				sprintf(tmp_sql, "DELETE FROM `%s` WHERE `pet_id`='%llu'", pet_db, (unsigned long long)mysql_insert_id(&mysql_handle));
-				mysql_query(&mysql_handle, tmp_sql);
-			}
-			ShowError("inter_pet_tosql: Failed to retrieve new pet_id for '%s'. Pet creation aborted.\n", p->name);
-			return 0;
-		}
-	}
-
-	if (save_log)
-		ShowInfo("Pet saved %d - %s.\n", pet_id, p->name);
-	return 1;
-}
 #ifndef TXT_SQL_CONVERT
 // [cread] read thread. No such pet: it stays zeroed.
 static int pet_read_work(struct csql* c, int kind, int pet_id, void* data)
@@ -169,6 +119,62 @@ int mapif_delete_pet_ack(int fd, int flag){
 	return 0;
 }
 
+// [csave] A new pet: written on the save lane of its owner, the map-server gets the id when it is in the DB.
+struct csave_newpet {
+	struct csave_job job;
+	int fd, account_id, answer;
+	unsigned int conn;
+	struct s_pet p;
+};
+
+static int newpet_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_newpet* j = (struct csave_newpet*)job;
+	const struct s_pet* p = &j->p;
+	char t_name[NAME_LENGTH*2];
+	int id;
+	jstrescapecpy(t_name, (char*)p->name);
+	sprintf(c->buf, "INSERT INTO `%s` "
+		"(`class`,`name`,`account_id`,`char_id`,`level`,`egg_id`,`equip`,`intimate`,`hungry`,`rename_flag`,`incuvate`) "
+		"VALUES ('%d', '%s', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d')",
+		pet_db, p->class_, t_name, p->account_id, p->char_id, p->level, p->egg_id,
+		p->equip, p->intimate, p->hungry, p->rename_flag, p->incuvate);
+	if ((id = csql_insert_id(c, pet_db, "pet_id")) < 0)
+		return 1;
+	j->p.pet_id = id;
+	return 0;
+}
+
+static void newpet_done(struct csave_job* job, int latest)
+{
+	struct csave_newpet* j = (struct csave_newpet*)job;
+	int ok = job->ok && j->p.pet_id > 0;
+	if (!ok)
+		ShowError("int_pet: pet '%s' of account %d was not created: %s\n", j->p.name, j->account_id, job->ok ? "no id left" : job->err);
+	else if (save_log)
+		ShowInfo("Pet saved %d - %s.\n", j->p.pet_id, j->p.name);
+	if (j->answer && cread_conn_alive(j->fd, j->conn))
+		mapif_pet_created(j->fd, j->account_id, ok ? &j->p : NULL);
+	aFree(j);
+}
+
+static void pet_create(int fd, int account_id, const struct s_pet* p, int answer)
+{
+	struct csave_newpet* j = (struct csave_newpet*)aCalloc(1, sizeof(struct csave_newpet));
+	j->job.account_id = account_id;
+	j->job.work = newpet_work;
+	j->job.done = newpet_done;
+	j->fd = fd;
+	j->conn = cread_conn(fd);
+	j->account_id = account_id;
+	j->answer = answer;
+	memcpy(&j->p, p, sizeof(struct s_pet));
+	j->p.name[NAME_LENGTH-1] = '\0'; // a name can fill all 24 bytes without a NUL
+	j->p.hungry = cap_value(j->p.hungry, 0, 100);
+	j->p.intimate = cap_value(j->p.intimate, 0, 1000);
+	csave_submit(&j->job);
+}
+
 int mapif_create_pet(int fd, int account_id, int char_id, short pet_class, short pet_lv, short pet_egg_id,
 	short pet_equip, short intimate, short hungry, char rename_flag, char incuvate, char *pet_name)
 {
@@ -198,11 +204,7 @@ int mapif_create_pet(int fd, int account_id, int char_id, short pet_class, short
 	else if(pet_pt->intimate > 1000)
 		pet_pt->intimate = 1000;
 
-	pet_pt->pet_id = -1; //Signal NEW pet.
-	if (inter_pet_tosql(pet_pt->pet_id,pet_pt))
-		mapif_pet_created(fd, account_id, pet_pt);
-	else	//Failed...
-		mapif_pet_created(fd, account_id, NULL);
+	pet_create(fd, account_id, pet_pt, 1);
 
 	return 0;
 }
@@ -276,7 +278,7 @@ int mapif_save_pet(int fd, int account_id, struct s_pet *data) {
 			if (save_log)
 				ShowInfo("Pet saved %d - %s.\n", data->pet_id, data->name);
 		} else
-			inter_pet_tosql(data->pet_id,data);
+			pet_create(fd, account_id, data, 0);
 		mapif_save_pet_ack(fd, account_id, 0);
 	}
 

@@ -917,7 +917,7 @@
 27297,Ancient_W_Fighter_Card,Ancient Wootan Fighter Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritical,5; bonus bCritAtkRate,10; },{},{}
 27296,Ancient_W_Shooter_Card,Ancient Wootan Shooter Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
 27110,AngerGazeti_Card,Furious Gazeti Card,6,20,,10,,,,,,,,16,,,,,{ bonus bLongAtkDef,20; },{},{}
-27112,AngerIceTitan_Card,Furious Ice Titan Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,(5*(1+getrefine())); },{},{}
+27112,AngerIceTitan_Card,Furious Ice Titan Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,(1+getrefine())/2; },{},{}
 27081,AngerMoonlight_Card,Angry Moonlight Flower Card,6,20,,10,,,,,,,,16,,,,,{ skill "PA_PRESSURE",4; },{},{}
 27082,AngerNineTail_Card,Angry Nine Tail Card,6,20,,10,,,,,,,,16,,,,,{ bonus bCritAtkRate,10; bonus bCritical,(getrefine()>=10?15:5); },{},{}
 27111,AngerSnowier_Card,Furious Snowier Card,6,20,,10,,,,,,,,136,,,,,{ bonus2 bAddItemHealRate,11522,50; bonus2 bAddItemHealRate,11523,50; bonus2 bAddItemHealRate,11524,50; },{},{}
@@ -954,7 +954,7 @@
 27083,BitterBonGun_Card,Resentful Bongun Card,6,20,,10,,,,,,,,16,,,,,{ bonus bBaseAtk,20; bonus bMatk,20; },{},{}
 27085,BitterMunak_Card,Resentful Munak Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,15; bonus bMatk,15; },{},{}
 27084,BitterSohee_Card,Resentful Sohee Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMatk,10; if (getrefine()>=10) bonus bMatkRate,2; },{},{}
-4527,Black_Coelacanth_Card,Dark Coelacanth Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxHPrate,10; bonus bDef,100; },{},{}
+4527,Black_Coelacanth_Card,Dark Coelacanth Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxHPrate,10; bonus bDef,10; },{},{}
 300245,Bluemoon_Loli_Ruri_Card,Blue Moon Loli Ruri Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 27256,Blut_Hase_Card,Blut Hase Card,6,20,,10,,,,,,,,64,,,,,{ bonus bAtkRate,3; bonus bLongAtkRate,5; },{},{}
 27105,Bomi_Card,Bomi Card,6,20,,10,,,,,,,,128,,,,,{ skill "HW_NAPALMVULCAN",4; },{},{}
@@ -966,7 +966,7 @@
 4519,Butoijo_Card,Butoijo Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bAddRace,RC_Angel,20; },{},{}
 4592,Buwaya_Card,Buwaya Card,6,20,,10,,,,,,,,16,,,,,{ bonus bVit,4; bonus5 bAutoSpellWhenHit,"NPC_WIDESTONE",4,20,BF_MAGIC,0; },{},{}
 300088,B_Scissore_Ng_H_Card,Senior Broken Gardener Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
-27316,Caput_Card,Twin Caput Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,50; bonus2 bSubEle,Ele_Poison,10; },{},{}
+27316,Caput_Card,Twin Caput Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,5; bonus2 bSubEle,Ele_Poison,10; },{},{}
 4568,Ceila_Card,Celia Card,6,20,,10,,,,,,,,4,,,,,{ bonus bFlee,10; skill "SA_ABRACADABRA",1; },{},{}
 4517,Cendrawasih_Card,Cendrawasih Card,6,20,,10,,,,,,,,769,,,,,{ bonus bInt,2; if (BaseClass == Job_Mage) { bonus bInt,getrefine()/3; } },{},{}
 4595,Cenere_Card,Cenere Card,6,20,,10,,,,,,,,4,,,,,{ bonus bAspdRate,2*(readparam(bAgi)/10); },{},{}
@@ -975,7 +975,7 @@
 4569,Chen_Card,Chen Card,6,20,,10,,,,,,,,4,,,,,{ bonus bFlee,10; skill "MO_CALLSPIRITS",2; },{},{}
 4560,Clown_Card,Clown Alphoccio Card,6,20,,10,,,,,,,,16,,,,,{ skill "BA_POEMBRAGI",10; bonus bFlee,(readparam(bVit)>=110)?40:20; },{},{}
 27286,Colorful_T_Bear_Card,Colorful Teddy Bear Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
-4516,Comodo_Card,Comodo Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,50; bonus bFlee,-25; },{},{}
+4516,Comodo_Card,Comodo Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,5; bonus bFlee,-25; },{},{}
 4603,CorruptionRoot_Card,Corruption Root Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,20; bonus5 bAutoSpell,"NPC_WIDESTONE",1,50,BF_SHORT,0; bonus5 bAutoSpell,"NPC_WIDESLEEP",1,50,BF_SHORT,0; bonus5 bAutoSpell,"NPC_WIDECURSE",1,50,BF_SHORT,0; },{},{}
 27170,Cowraiders1_Card,Shotgun Buffalo Bandit Card,6,20,,10,,,,,,,,8,,,,,{ bonus bAgi,7; bonus bHit,7; },{},{}
 27171,Cowraiders2_Card,Revolver Buffalo Bandit Card,6,20,,10,,,,,,,,128,,,,,{ bonus bStr,4; bonus bAtkRate,4; },{},{}
@@ -1018,7 +1018,7 @@
 300214,EP18_Hot_Molar_Card,Hot Molar Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300216,EP18_Lava_Toad_Card,Lava Toad Card,6,20,,10,,,,,,,,8,,,,,{},{},{}
 300223,EP18_Phantom_Wolf_Card,Phantom Wolf Card,6,20,,10,,,,,,,,128,,,,,{},{},{}
-300212,EP18_Rakehand_Card,Rakehand Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bSubEle,Ele_Dark,10; bonus bDef,50; },{},{}
+300212,EP18_Rakehand_Card,Rakehand Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bSubEle,Ele_Dark,10; bonus bDef,5; },{},{}
 300227,EP18_Schulang_Card,Schulang Card,6,20,,10,,,,,,,,16,,,,,{ bonus2 bMagicAddRace,RC_Angel,75; bonus2 bSubRace,RC_Angel,-25; },{},{}
 300213,EP18_Spark_Card,Spark Card,6,20,,10,,,,,,,,4,,,,,{ bonus bBaseAtk,5; bonus2 bAddEle,Ele_Fire,10; bonus2 bCriticalAddRace,RC_Undead,15; bonus2 bCriticalAddRace,RC_Demon,15; },{},{}
 300221,EP18_Tumble_Ring_Card,Tumblering Card,6,20,,10,,,,,,,,64,,,,,{},{},{}
@@ -1046,7 +1046,7 @@
 27026,Fire_Condor_Card,Fire Condor Card,6,20,,10,,,,,,,,136,,,,,{},{},{}
 27028,Fire_Frilldora_Card,Fire Frilldora Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 27029,Fire_Golem_Card,Fire Golem Card,6,20,,10,,,,,,,,32,,,,,{ bonus2 bSubEle,Ele_Fire,20; bonus2 bAddEle,Ele_Fire,5; },{},{}
-27027,Fire_Sand_Man_Card,Fire Sandman Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,50; bonus2 bSubEle,Ele_Fire,10; },{},{}
+27027,Fire_Sand_Man_Card,Fire Sandman Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,5; bonus2 bSubEle,Ele_Fire,10; },{},{}
 27353,Firm_Blazzer_Card,Rigid Blazer Card,6,20,,10,,,,,,,,32,,,,,{ bonus2 bSubRace,RC_Demon,15; bonus2 bSubEle,Ele_Neutral,15; },{},{}
 27350,Firm_Deleter1_Card,Rigid Earth Deleter Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 27351,Firm_Deleter2_Card,Rigid Sky Deleter Card,6,20,,10,,,,,,,,769,,,,,{ bonus bMaxHPrate,5; },{},{}
@@ -1186,7 +1186,7 @@
 4528,Mutant_Coelacanth_Card,Mutant Coelacanth Card,6,20,,10,,,,,,,,769,,,,,{},{},{}
 27311,Mutant_Plaga_Card,Mutant Plaga Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 300260,Napeo_Card,Napeo Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
-300004,Neo_Mineral_Card,Neo Mineral Card,6,20,,10,,,,,,,,4,,,,,{ bonus bDef,30; },{},{}
+300004,Neo_Mineral_Card,Neo Mineral Card,6,20,,10,,,,,,,,4,,,,,{ bonus bDef,3; },{},{}
 4628,Neo_Punk_Card,Neo Punk Card,6,20,,10,,,,,,,,32,,,,,{ bonus2 bSubRace,RC_Formless,20; bonus2 bSubRace,RC_Demon,20; },{},{}
 4470,Nepenthes_Card,Nepenthes Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bMagicAddRace,RC_Plant,10; },{},{}
 4545,Novice_Poring_Card,Novice Poring Card,6,20,,10,,,,,,,,769,,,,,{ bonus bLuk,1; },{},{}
@@ -1236,7 +1236,7 @@
 27354,Polluted_Raydric_Card,Polluted Raydric Card,6,20,,10,,,,,,,,16,,,,,{ bonus bAtkRate,5; },{},{}
 27355,Polluted_Ray_A_Card,Polluted Raydric Archer Card,6,20,,10,,,,,,,,2,,,,,{ bonus bLongAtkRate,10; },{},{}
 27362,Polluted_Spi_Q_Card,Polluted Queen Spider Card,6,20,,10,,,,,,,,4,,,,,{},{},{}
-27357,Polluted_Sting_Card,Polluted Sting Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,100+25*(getrefine()/3); },{},{}
+27357,Polluted_Sting_Card,Polluted Sting Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,10+2*(getrefine()/3); },{},{}
 27361,Polluted_W_Man_Card,Polluted Wanderer Card,6,20,,10,,,,,,,,2,,,,,{},{},{}
 4514,Pom_Spider_Card,Pom Spider Card,6,20,,10,,,,,,,,2,,,,,{ bonus2 bAddRace,RC_Undead,20; },{},{}
 300003,Porcellio_W_Card,White Porcellio Card,6,20,,10,,,,,,,,64,,,,,{ bonus bBaseAtk,20; },{},{}
@@ -1341,7 +1341,7 @@
 31016,XM_Tree_Card,Decorated Evil Tree Card,6,20,,10,,,,,,,,16,,,,,{ bonus bMaxHP,1000; bonus bMaxSP,150; bonus bFlee,-25; },{},{}
 4641,Zombie_Guard_Card,Zombie Guard Card,6,20,,10,,,,,,,,32,,,,,{ bonus bNoRegen,2; bonus bSPDrainValue,1; },{},{}
 // ===== Backport renewal shop-items (GENERATED) =====
-2171,Fox_Armguard,Fox Wrist Guard,5,40000,,200,,45,,1,0xFFFFFFFF,7,2,32,,99,,1,{ bonus bFlee,5; },{},{}
+2171,Fox_Armguard,Fox Wrist Guard,5,40000,,200,,4,,1,0xFFFFFFFF,7,2,32,,99,,1,{ bonus bFlee,5; },{},{}
 6493,Makibishi,Makibishi,3,30,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 6512,Charm_Fire,Fire Amulet,3,50,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 6513,Charm_Ice,Ice Amulet,3,50,,1,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
@@ -1388,7 +1388,7 @@
 13231,Poison_Bullet,Poison Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Poison; bonus2 bAddEff,Eff_Poison,500; },{},{}
 13232,Blind_Bullet,Blind Bullet,10,5,,1,20,,,,0x01000000,7,2,32768,,1,,3,{ bonus bAtkEle,Ele_Dark; bonus2 bAddEff,Eff_Blind,500; },{},{}
 13294,Explosive_Kunai,Explosive Kunai,10,100,,1,50,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Neutral; },{},{}
-15053,Special_Ninja_Suit,Special Ninja Suit,5,10000,,1200,,70,,,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
+15053,Special_Ninja_Suit,Special Ninja Suit,5,10000,,1200,,7,,,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
 18005,Ice_Cannon_Ball,Ice Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Water; },{},{}
 18006,Lightning_Cannon_Ball,Lightning Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Wind; },{},{}
 18007,Stone_Cannon_Ball,Stone Cannon Ball,10,50,,1,120,,,,0xFFFFFFFF,7,2,32768,,99,,,{ bonus bAtkEle,Ele_Earth; },{},{}
@@ -1438,10 +1438,10 @@
 // ===== Backport renewal script-items (GENERATED) =====
 1583,P_Dic1,Eden Book I,4,0,,0,135,,1,,0xFFFFFFFF,7,2,2,3,60,,15,{},{},{}
 1658,P_Staff3,Eden Staff III,4,0,,0,60,,1,,0xFFFFFFFF,7,2,2,3,60,,10,{ bonus bInt,4; },{},{}
-2172,Wolf_Armguard,Wolf Wrist Guard,5,45000,,250,,70,,1,0xFFFFFFFF,7,2,32,,99,,1,{},{},{}
-2173,Crescent_Armguard,Crescent Wrist Guard,5,45000,,250,,45,,1,0xFFFFFFFF,7,2,32,,99,,1,{ bonus bDelayrate,-(getrefine()*2); },{},{}
-2473,Para_Team_Boots4,Eden Team Boots IV,5,0,,0,,20,,,0xFFFFFFFF,7,2,64,,60,,,{ bonus bAgiVit,1; bonus bHPrecovRate,28; bonus bSPrecovRate,12; },{},{}
-2571,Para_Team_Manteau2,Eden Team Manteau II,5,0,,0,,18,,,0xFFFFFFFF,7,2,4,,60,,,{ bonus bFlee,12; bonus2 bSubEle,Ele_Neutral,10; },{},{}
+2172,Wolf_Armguard,Wolf Wrist Guard,5,45000,,250,,6,,1,0xFFFFFFFF,7,2,32,,99,,1,{},{},{}
+2173,Crescent_Armguard,Crescent Wrist Guard,5,45000,,250,,4,,1,0xFFFFFFFF,7,2,32,,99,,1,{ bonus bDelayrate,-(getrefine()*2); },{},{}
+2473,Para_Team_Boots4,Eden Team Boots IV,5,0,,0,,4,,,0xFFFFFFFF,7,2,64,,60,,,{ bonus bAgiVit,1; bonus bHPrecovRate,28; bonus bSPrecovRate,12; },{},{}
+2571,Para_Team_Manteau2,Eden Team Manteau II,5,0,,0,,3,,,0xFFFFFFFF,7,2,4,,60,,,{ bonus bFlee,12; bonus2 bSubEle,Ele_Neutral,10; },{},{}
 2872,G_Honor_Certificate,G Honor Certificate,5,0,,0,,,,,0xFFFFFFFF,7,2,136,,1,,,{},{},{}
 2951,Kvasir_Ring_Blue,Kvasir Ring Blue,5,0,,100,,,,,0xFFFFFFFF,7,2,136,,1,,,{},{},{}
 6401,Palm_O,Palm Oil,3,0,,500,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
@@ -1504,10 +1504,10 @@
 13076,Raksasa_Dagger,Nachal Sword,4,40000,,600,120,,1,1,0xFFFFFFFF,7,2,2,3,99,,,{ bonus bInt,3; },{},{}
 13114,P_Revolver3,Eden Revolver III,4,0,,0,76,,7,,0xFFFFFFFF,7,2,34,3,60,,17,{ bonus bHit,-5; },{},{}
 13313,Huuma_Swirling_Petal,Flower Huuma Shuriken,4,100000,,1500,150,,1,2,0xFFFFFFFF,7,2,34,3,99,,,{},{},{}
-15031,Para_Team_Armor,Paradise Uniform IV,5,0,,0,,70,,,0xFFFFFFFF,7,2,16,,60,,,{ bonus bMdef,5; bonus bMaxHP,500; bonus bMaxSP,50; bonus bStr,1; bonus bInt,1; bonus bDex,1; },{},{}
-15054,Ninja_Scale_Armor,Ninja Scale Armor,5,10000,,1800,,90,,1,0xFFFFFFFF,7,2,16,,99,,,{ bonus bMaxHPrate,15; bonus bMaxSPrate,-30; },{},{}
-15055,Tenebris_Latitantes,Tenebris Latitantes,5,10000,,1500,,60,,1,0xFFFFFFFF,7,2,16,,99,,,{},{},{}
-15056,Special_Ninja_Suit_,Special Ninja Suit,5,10000,,1200,,70,,1,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
+15031,Para_Team_Armor,Paradise Uniform IV,5,0,,0,,7,,,0xFFFFFFFF,7,2,16,,60,,,{ bonus bMdef,5; bonus bMaxHP,500; bonus bMaxSP,50; bonus bStr,1; bonus bInt,1; bonus bDex,1; },{},{}
+15054,Ninja_Scale_Armor,Ninja Scale Armor,5,10000,,1800,,9,,1,0xFFFFFFFF,7,2,16,,99,,,{ bonus bMaxHPrate,15; bonus bMaxSPrate,-30; },{},{}
+15055,Tenebris_Latitantes,Tenebris Latitantes,5,10000,,1500,,6,,1,0xFFFFFFFF,7,2,16,,99,,,{},{},{}
+15056,Special_Ninja_Suit_,Special Ninja Suit,5,10000,,1200,,7,,1,0xFFFFFFFF,7,2,16,,99,,,{ bonus bAgi,1+(getrefine()/3); },{},{}
 18106,P_Bow3,Eden Bow III,4,0,,0,140,,5,,0xFFFFFFFF,7,2,34,3,60,,11,{},{},{}
 18514,Para_Team_Hat2,Eden Team Hat II,5,0,,0,,5,,1,0xFFFFFFFF,7,2,256,,60,,682,{},{},{}
 18520,Jaty_C,Jaty Crown,5,20,,100,,1,,,0xFFFFFFFF,7,2,256,,1,,686,{},{},{}
@@ -1520,7 +1520,7 @@
 // ===== end renewal script-items =====
 
 // Cards for in-game mobs that had none (dumps/forge/fill-mob-drops.py)
-4462,Hardrock_Mommos_Card,Hardrock Mammoth Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,5; if (getrefine()>=12) { bonus bDef,20; bonus bMaxHPrate,10; } if (getrefine()>=14) bonus bMaxHPrate,3; },{},{}
+4462,Hardrock_Mommos_Card,Hardrock Mammoth Card,6,20,,10,,,,,,,,16,,,,,{ bonus bDef,1; if (getrefine()>=12) { bonus bDef,2; bonus bMaxHPrate,10; } if (getrefine()>=14) bonus bMaxHPrate,3; },{},{}
 4463,Tendrilion_Card,Tendrilrion Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritical,5; if (getrefine()>=12) bonus bBaseAtk,35; if (getrefine()>=14) bonus bCritical,10; },{},{}
 4464,Aunoe_Card,Aunoe Card,6,20,,10,,,,,,,,2,,,,,{ bonus bCritAtkRate,20; },{},{}
 4465,Panat_Card,Fanat Card,6,20,,10,,,,,,,,2,,,,,{ bonus bBaseAtk,10; if (getiteminfo(getequipid(EQI_HAND_R),11)==3) { if (getrefine()>=10) bonus bAspd,1; if (getrefine()>=14) bonus bAspd,1; } },{},{}
@@ -1570,7 +1570,7 @@
 25271,IllusionStone,Illusion Stone,3,10,,0,,,,,0xFFFFFFFF,,,,,,,,{},{},{}
 // NPC rewards missing from the db, converted to this engine (S. 2026-12-14)
 18849,Celines_Ribbon,Celine's Ribbon,5,10,,200,,0,,1,0xFFFFFFFF,7,2,256,,1,1,967,{ bonus bDex,3; bonus bMagicHPGainValue,200; bonus bMatk,40+(getrefine()*7); bonus2 bHPLossRate,50,5000; },{},{}
-2499,Temporal_Boots,Temporal Boots,5,400,,600,,5,,0,0xFFFFFFFF,7,2,64,,10,1,0,{ set .@r,getrefine()/3; bonus bMaxHP,300+(.@r*100); bonus bMaxSP,30+(.@r*10); },{},{}
+2499,Temporal_Boots,Temporal Boots,5,400,,600,,2,,0,0xFFFFFFFF,7,2,64,,10,1,0,{ set .@r,getrefine()/3; bonus bMaxHP,300+(.@r*100); bonus bMaxSP,30+(.@r*10); },{},{}
 28387,Bishop_Necklace,Bishop Necklace,5,20,,200,,0,,0,0xFFFFFFFF,7,2,136,,80,0,0,{},{},{}
 2915,Ettlang_Keepsake,Ettlang Keepsake,5,20,,50,,0,,0,0xFFFFFFFF,7,2,136,,99,0,0,{ bonus bMdef,10; },{},{}
 19543,Oliver_Wolf_Hood,Oliver Wolf Hood,5,20,,300,,0,,0,0xFFFFFFFF,7,2,256,,70,0,849,{ bonus bUnbreakableHelm,0; },{},{}

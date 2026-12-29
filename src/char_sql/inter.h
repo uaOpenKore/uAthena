@@ -21,6 +21,7 @@ void mapif_send_maxid(int, int);
 int mapif_disconnectplayer(int fd, int account_id, int char_id, int reason);
 
 int inter_check_length(int fd,int length);
+extern int inter_recv_packet_length[]; // by packet id - 0x3000
 
 int inter_log(char *fmt,...);
 

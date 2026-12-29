@@ -206,6 +206,9 @@ extern int naddr_;   // # of ip addresses
 // loopback (127.0.0.0/8), this host's own addresses, and the entries of `allow` ("a.b.c.d" or "a.b.c.d/nn",
 // comma/space separated, "" = none). Any other host is refused even with the right userid/passwd.
 bool socket_s2s_ip_allowed(uint32 ip, const char* allow);
+// That login was right: from now on the connection is a link between servers (client_addr 0), not a client's: it is not
+// closed because much waits to be sent on it. Call it before the answer is written.
+void socket_set_s2s(int fd);
 
 void set_eof(int fd);
 

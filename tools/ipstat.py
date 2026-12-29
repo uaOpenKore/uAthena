@@ -66,7 +66,7 @@ COUNTRY_LANG = {
 }
 
 # BornRok UI languages (assets/texts/*.cfg).
-UI_LANGS = set("ar cs da de el en es fa fi fr he hi hr hu id it ja ko ms nb nl pl pt ro ru sk sr sv th tr uk vi zh zh_TW".split())
+UI_LANGS = set("ar cs da de el en es fa fi fil fr he hi hr hu id it ja ko ms nb nl pl pt ro ru sk sr sv th tr uk vi zh zh_TW".split())
 LOGIN = re.compile(r"' logged in\. \(AID/CID: '(\d+)/\d+', Packet Ver: '\d+', IP: '([\d.]+)'")
 FARM = 5  # an IP with more accounts than this is a farm: shown, but not counted as players
 START = re.compile(r"^ua-start: .*\((\d{4}-\d{2}-\d{2}) ")  # a map log's first line: the day it covers (from 03:00)

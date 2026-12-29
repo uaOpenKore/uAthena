@@ -1533,6 +1533,13 @@ void do_close(int fd)
 
 /// Retrieve local ips in host byte order.
 /// Uses loopback is no address is found.
+void socket_set_s2s(int fd)
+{
+	if( ipcount_counted(session[fd]->client_addr) )
+		ipcount_add(session[fd]->client_addr, -1); // [flood] as do_close would
+	session[fd]->client_addr = 0;
+}
+
 bool socket_s2s_ip_allowed(uint32 ip, const char* allow)
 {
 	int i;

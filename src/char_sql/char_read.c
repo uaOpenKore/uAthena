@@ -15,6 +15,7 @@
 
 #include <stdio.h>
 #include <string.h>
+#include <unistd.h>
 
 #define CREAD_RETRY_MS  1000	// a read that failed is repeated after this long
 #define CREAD_SLOW_MS   5000	// warn about a read that takes longer
@@ -23,7 +24,7 @@
 int char_read_thread = 1;
 int char_read_threads = 4;
 
-struct cread_waiter { int fd, a, b; };
+struct cread_waiter { int fd, a, b; cread_then_fn then; void* arg; };
 
 struct cread_job {
 	int kind, key;
@@ -55,7 +56,7 @@ static void cread_lane_work(MYSQL* conn, void* ctx)
 {
 	struct cread_job* j = (struct cread_job*)ctx;
 	static __thread char worker_buf[65535]; // each thread has its own
-	struct csql c;
+	struct csql c = { 0 };
 	c.h = conn;
 	c.buf = worker_buf;
 	c.capture = 1;
@@ -70,6 +71,10 @@ static void cread_lane_work(MYSQL* conn, void* ctx)
  *------------------------------------------*/
 static void cread_free(struct cread_job* j)
 {
+	int i;
+	for (i = 0; i < j->w_num; i++)
+		if (j->w[i].then)
+			j->w[i].then(j->key, -1, j->w[i].arg);
 	aFree(j->data);
 	if (j->w)
 		aFree(j->w);
@@ -79,10 +84,17 @@ static void cread_free(struct cread_job* j)
 static void cread_answer(struct cread_job* j, const void* data)
 {
 	int i, n = j->w_num;
-	j->w_num = 0; // first: a reply may save the key (the status changes are cleared), which comes here again
+	struct cread_waiter* w = j->w;
+	// first: a reply may save the key (the status changes are cleared), which comes here again, or ask for it
+	j->w = NULL;
+	j->w_num = j->w_max = 0;
 	for (i = 0; i < n; i++)
-		if ((j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
-			kinds[j->kind].d.reply(j->w[i].fd, j->w[i].a, j->w[i].b, j->kind, data);
+		if (w[i].then)
+			w[i].then(j->key, 1, w[i].arg);
+		else if (w[i].fd == CREAD_NO_FD || session_isActive(w[i].fd))
+			kinds[j->kind].d.reply(w[i].fd, w[i].a, w[i].b, j->kind, data);
+	if (w)
+		aFree(w);
 }
 
 static int cread_retry_timer(int tid, t_tick tick, intptr_t id, intptr_t data);
@@ -122,8 +134,9 @@ static void cread_lane_done(void* ctx)
 		return;
 	}
 	if ((newest = k->d.newest(j->kind, j->key)) != NULL) {
+		idb_remove(k->jobs, j->key); // first: who asks for it again while it is answered starts a new read
 		cread_answer(j, newest);
-		cread_drop(j);
+		cread_free(j);
 		return;
 	}
 	if (j->stale) { // changed while it was read, and the change is in the DB by now
@@ -140,10 +153,14 @@ static void cread_lane_done(void* ctx)
 			return;
 		}
 		ShowError("char_read: reading the %s of %d failed %d times, no answer: %s\n", k->d.name, j->key, j->tries, j->err);
-		for (i = 0; k->d.failed && i < j->w_num; i++)
-			if ((j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
+		idb_remove(k->jobs, j->key); // (as above)
+		for (i = 0; i < j->w_num; i++)
+			if (j->w[i].then)
+				j->w[i].then(j->key, 0, j->w[i].arg);
+			else if (k->d.failed && (j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
 				k->d.failed(j->w[i].fd, j->w[i].a, j->w[i].b, j->kind, j->key);
-		cread_drop(j);
+		j->w_num = 0;
+		cread_free(j);
 		return;
 	}
 	{
@@ -156,8 +173,9 @@ static void cread_lane_done(void* ctx)
 	}
 	if (k->d.loaded)
 		k->d.loaded(j->kind, j->key, j->data);
+	idb_remove(k->jobs, j->key); // (as above)
 	cread_answer(j, j->data);
-	cread_drop(j);
+	cread_free(j);
 }
 
 static int cread_retry_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
@@ -172,7 +190,7 @@ static int cread_retry_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	return 0;
 }
 
-int cread_request(int kind, int key, int fd, int a, int b)
+static int cread_ask(int kind, int key, const struct cread_waiter* who)
 {
 	struct cread_kind* k = &kinds[kind];
 	struct cread_job* j;
@@ -184,14 +202,17 @@ int cread_request(int kind, int key, int fd, int a, int b)
 	m_req++;
 	if ((newest = k->d.newest(kind, key)) != NULL) {
 		m_mem++;
-		k->d.reply(fd, a, b, kind, newest);
+		if (who->then)
+			who->then(key, 1, who->arg);
+		else
+			k->d.reply(who->fd, who->a, who->b, kind, newest);
 		return 1;
 	}
 	j = (struct cread_job*)idb_get(k->jobs, key);
 	if (j != NULL) {
 		m_joined++;
-		for (i = 0; i < j->w_num; i++)
-			if (j->w[i].fd == fd && j->w[i].a == a && j->w[i].b == b)
+		for (i = 0; !who->then && i < j->w_num; i++)
+			if (!j->w[i].then && j->w[i].fd == who->fd && j->w[i].a == who->a && j->w[i].b == who->b)
 				return 1; // the same question again: one answer
 	} else {
 		CREATE(j, struct cread_job, 1);
@@ -206,11 +227,88 @@ int cread_request(int kind, int key, int fd, int a, int b)
 		j->w_max += 2;
 		RECREATE(j->w, struct cread_waiter, j->w_max);
 	}
-	j->w[j->w_num].fd = fd;
-	j->w[j->w_num].a = a;
-	j->w[j->w_num].b = b;
-	j->w_num++;
+	j->w[j->w_num++] = *who;
 	return 1;
+}
+
+int cread_request(int kind, int key, int fd, int a, int b)
+{
+	struct cread_waiter w = { fd, a, b, NULL, NULL };
+	return cread_ask(kind, key, &w);
+}
+
+int cread_known(int kind)
+{
+	return kinds[kind].d.work != NULL;
+}
+
+void cread_then(int kind, int key, cread_then_fn fn, void* arg)
+{
+	struct cread_def* d = &kinds[kind].d;
+	struct cread_waiter w = { CREAD_NO_FD, 0, 0, fn, arg };
+	int ok = 1;
+	if (cread_ask(kind, key, &w))
+		return;
+	if (d->newest(kind, key) == NULL) {
+		void* data = aCalloc(1, d->size);
+		ok = d->work(csql_main(), kind, key, data) == 0;
+		if (ok && d->loaded)
+			d->loaded(kind, key, data);
+		aFree(data);
+	}
+	fn(key, ok, arg);
+}
+
+void cread_task(int cls, void* ctx, void (*work)(MYSQL* conn, void* ctx), void (*done)(void* ctx))
+{
+	if (lane != NULL && acl_submit_job(lane, ctx, cls, work, done))
+		return;
+	work(csql_main()->h, ctx);
+	done(ctx);
+}
+
+struct cread_probe { int* busy; int any; void (*fn)(void); char q[1]; };
+
+static void cread_probe_work(MYSQL* conn, void* ctx)
+{
+	struct cread_probe* p = (struct cread_probe*)ctx;
+	MYSQL_RES* res;
+	if (conn == NULL || mysql_query(conn, p->q) || (res = mysql_store_result(conn)) == NULL)
+		return; // the next call asks again
+	p->any = mysql_num_rows(res) > 0;
+	mysql_free_result(res);
+}
+
+static void cread_probe_done(void* ctx)
+{
+	struct cread_probe* p = (struct cread_probe*)ctx;
+	*p->busy = 0;
+	if (p->any)
+		p->fn();
+	aFree(p);
+}
+
+void cread_if_any(int* busy, const char* q, void (*fn)(void))
+{
+	struct cread_probe* p;
+	if (*busy)
+		return;
+	*busy = 1;
+	p = (struct cread_probe*)aCalloc(1, sizeof(struct cread_probe) + strlen(q));
+	p->busy = busy;
+	p->fn = fn;
+	strcpy(p->q, q);
+	cread_task(CREAD_TASK_LOOKUP, p, cread_probe_work, cread_probe_done);
+}
+
+unsigned int cread_conn(int fd)
+{
+	return session_isActive(fd) ? session[fd]->conn_serial : 0;
+}
+
+int cread_conn_alive(int fd, unsigned int conn)
+{
+	return conn != 0 && cread_conn(fd) == conn;
 }
 
 void cread_load(int kind, int key, int fd, int a, int b)
@@ -379,6 +477,21 @@ static int cread_final_sub(DBKey key, void* data, va_list ap)
 {
 	cread_free((struct cread_job*)data);
 	return 0;
+}
+
+// Before the stop: what was asked for is read and answered, with the saves that come from it and what they ask for.
+void cread_drain(void)
+{
+	t_tick t0 = gettick_nocache();
+	while (lane != NULL && (acl_pending(lane) > 0 || csave_pending_all() > 0)) {
+		if (DIFF_TICK(gettick_nocache(), t0) > 30000) {
+			ShowWarning("char_read: %d questions to the DB are not answered after 30 s, stopping without them.\n", acl_pending(lane));
+			return;
+		}
+		csave_wait_all();
+		acl_poll(lane);
+		usleep(1000);
+	}
 }
 
 void cread_final(void)

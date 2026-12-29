@@ -509,10 +509,7 @@ int inter_log(char* fmt, ...)
 
 	vsnprintf(str,sizeof(str),fmt,ap);
 	sprintf(tmp_sql,"INSERT INTO `%s` (`time`, `log`) VALUES (NOW(),  '%s')",interlog_db, jstrescapecpy(temp_str,str));
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
+	inter_write(tmp_sql); // [dbasync]
 
 	va_end(ap);
 	return 0;
@@ -647,6 +644,7 @@ int inter_init_sql(const char *file)
 #ifndef TXT_SQL_CONVERT
 	inter_adb = async_db_create("char", char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port,
 		default_codepage, INTER_ADB_FLUSH_SEC); // NULL: inter_write runs the queries here
+	async_db_set_group(inter_adb, 32); // 220 a second by itself, not enough when 50000 players come online at once
 #endif
 
 #ifndef TXT_SQL_CONVERT
@@ -921,12 +919,66 @@ int mapif_parse_GMmessage(int fd)
 }
 
 
+// [cread] Does the character a whisper is for exist? Asked on the read pool; the answers are used in the order the
+// whispers came, so that two of one player do not change places.
+struct wis_ask {
+	struct wis_ask* next;
+	int fd, ready, found;
+	unsigned int conn;
+	char name[NAME_LENGTH];		// as the client wrote it, then as it is in the DB
+	struct WisData* wd;
+};
+static struct wis_ask *wis_first = NULL, *wis_last = NULL;
+
+static void wis_ask_work(MYSQL* conn, void* ctx)
+{
+	struct wis_ask* a = (struct wis_ask*)ctx;
+	char q[512], t_name[NAME_LENGTH*2];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	a->found = 0; // so it is after a DB error: "not logged in"
+	if (conn == NULL)
+		return;
+	snprintf(q, sizeof(q), "SELECT `name` FROM `%s` WHERE `name`='%s'", char_db, jstrescapecpy(t_name, a->name));
+	if (mysql_query(conn, q) || (res = mysql_store_result(conn)) == NULL)
+		return;
+	if ((row = mysql_fetch_row(res)) != NULL) {
+		safestrncpy(a->name, row[0], NAME_LENGTH);
+		a->found = 1;
+	}
+	mysql_free_result(res);
+}
+
+static void wis_ask_done(void* ctx)
+{
+	static int wisid = 0;
+	struct wis_ask* a = (struct wis_ask*)ctx;
+	a->ready = 1;
+	while ((a = wis_first) != NULL && a->ready) {
+		struct WisData* wd = a->wd;
+		if ((wis_first = a->next) == NULL)
+			wis_last = NULL;
+		if (!cread_conn_alive(a->fd, a->conn))
+			aFree(wd); // the map-server is gone
+		else if (!a->found || strcmp(wd->src, a->name) == 0) { // nobody of that name, or the sender
+			mapif_wis_end(wd, 1); // flag: 0: success to send wisper, 1: target character is not loged in?, 2: ignored by target
+			aFree(wd);
+		} else { // Character exists. So, ask all map-servers
+			check_ttl_wisdata(); // Whether the failure of previous wisp/page transmission (timeout)
+			wd->id = ++wisid;
+			wd->tick = gettick();
+			idb_put(wis_db, wd->id, wd);
+			mapif_wis_message(wd);
+		}
+		aFree(a);
+	}
+}
+
 // Wisp/page request to send
 int mapif_parse_WisRequest(int fd)
 {
 	struct WisData* wd;
-	static int wisid = 0;
-	char name[NAME_LENGTH], t_name[NAME_LENGTH*2]; //Needs space to allocate names with escaped chars [Skotlex]
+	struct wis_ask* a;
 
 	if ( fd <= 0 ) {return 0;} // check if we have a valid fd
 
@@ -937,60 +989,23 @@ int mapif_parse_WisRequest(int fd)
 		ShowError("inter: Wis message doesn't exist.\n");
 		return 0;
 	}
-	memcpy(name, RFIFOP(fd,28), NAME_LENGTH); //Received name may be too large and not contain \0! [Skotlex]
-	name[NAME_LENGTH-1]= '\0';
-	
-	sprintf (tmp_sql, "SELECT `name` FROM `%s` WHERE `name`='%s'",
-		char_db, jstrescapecpy(t_name, name));
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle); // NULL after a DB error: answered as "not logged in"
-
-	// search if character exists before to ask all map-servers
-	if (sql_res == NULL || !(sql_row = mysql_fetch_row(sql_res))) {
-		unsigned char buf[27];
-		WBUFW(buf, 0) = 0x3802;
-		memcpy(WBUFP(buf, 2), RFIFOP(fd, 4), NAME_LENGTH);
-		WBUFB(buf,26) = 1; // flag: 0: success to send wisper, 1: target character is not loged in?, 2: ignored by target
-		mapif_send(fd, buf, 27);
-	// Character exists. So, ask all map-servers
-	} else {
-		// to be sure of the correct name, rewrite it
-		memset(name, 0, NAME_LENGTH);
-		strncpy(name, sql_row[0], NAME_LENGTH - 1);
-		// if source is destination, don't ask other servers.
-		if (strcmp((char*)RFIFOP(fd,4),name) == 0) {
-			unsigned char buf[27];
-			WBUFW(buf, 0) = 0x3802;
-			memcpy(WBUFP(buf, 2), RFIFOP(fd, 4), NAME_LENGTH);
-			WBUFB(buf,26) = 1; // flag: 0: success to send wisper, 1: target character is not loged in?, 2: ignored by target
-			mapif_send(fd, buf, 27);
-		} else {
-
-			CREATE(wd, struct WisData, 1);
-
-			// Whether the failure of previous wisp/page transmission (timeout)
-			check_ttl_wisdata();
-
-			wd->id = ++wisid;
-			wd->fd = fd;
-			wd->len= RFIFOW(fd,2)-52;
-			memcpy(wd->src, RFIFOP(fd, 4), NAME_LENGTH);
-			memcpy(wd->dst, RFIFOP(fd,28), NAME_LENGTH);
-			memcpy(wd->msg, RFIFOP(fd,52), wd->len);
-			wd->tick = gettick();
-			idb_put(wis_db, wd->id, wd);
-			mapif_wis_message(wd);
-		}
-	}
-	
-	//Freeing ... O.o 
-	if(sql_res){
-		mysql_free_result(sql_res);
-	}
-	
+	CREATE(wd, struct WisData, 1);
+	wd->fd = fd;
+	wd->len= RFIFOW(fd,2)-52;
+	safestrncpy((char*)wd->src, (char*)RFIFOP(fd, 4), NAME_LENGTH);
+	safestrncpy((char*)wd->dst, (char*)RFIFOP(fd,28), NAME_LENGTH); //Received name may be too large and not contain \0! [Skotlex]
+	memcpy(wd->msg, RFIFOP(fd,52), wd->len);
+	CREATE(a, struct wis_ask, 1);
+	a->fd = fd;
+	a->conn = cread_conn(fd);
+	a->wd = wd;
+	memcpy(a->name, wd->dst, NAME_LENGTH);
+	if (wis_last)
+		wis_last->next = a;
+	else
+		wis_first = a;
+	wis_last = a;
+	cread_task(CREAD_TASK_LOOKUP, a, wis_ask_work, wis_ask_done);
 	return 0;
 }
 

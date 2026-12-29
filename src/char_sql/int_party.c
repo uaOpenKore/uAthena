@@ -170,6 +170,7 @@ int inter_party_tosql(struct party *p, int flag, int index)
 		struct csave_party* j = party_write(party_id, 0, 0, NULL);
 		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
 		snprintf(j->q[1], sizeof(j->q[1]), "DELETE FROM `%s` WHERE `party_id`='%d'", party_db, party_id);
+		j->job.barrier = 1; // its members' rows
 		csave_submit(&j->job);
 		//Remove from memory
 		idb_remove(party_db_, party_id);
@@ -178,27 +179,7 @@ int inter_party_tosql(struct party *p, int flag, int index)
 	}
 #endif //TXT_SQL_CONVERT
 	if(flag&PS_CREATE) { //Create party
-#ifndef TXT_SQL_CONVERT
-		sprintf(tmp_sql, "INSERT INTO `%s` "
-			"(`name`, `exp`, `item`, `leader_id`, `leader_char`) "
-			"VALUES ('%s', '%d', '%d', '%d', '%d')",
-			party_db, t_name, p->exp, p->item, p->member[index].account_id, p->member[index].char_id);
-		if (mysql_query(&mysql_handle, tmp_sql)) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			return 0;
-		}
-		if(mysql_field_count(&mysql_handle) == 0 &&
-			sql_new_id_ok(mysql_insert_id(&mysql_handle), INT_MAX, "inter_party_tosql")) // [counters]
-			party_id = p->party_id = (int)mysql_insert_id(&mysql_handle);
-		else { //Failed to retrieve ID??
-			if (mysql_insert_id(&mysql_handle) > 0) {
-				sprintf(tmp_sql, "DELETE FROM `%s` WHERE `party_id`='%llu'", party_db, (unsigned long long)mysql_insert_id(&mysql_handle));
-				mysql_query(&mysql_handle, tmp_sql);
-			}
-			return 0;
-		}
-#else
+#ifdef TXT_SQL_CONVERT
 		//During conversion, you want to specify the id, and allow overwriting
 		//(in case someone is re-running the process.
 		sprintf(tmp_sql, "REPLACE INTO `%s` "
@@ -363,7 +344,7 @@ struct party_data *inter_party_fromsql(int party_id)
  * [cread] A packet for a party that is not in memory waits until the read thread has it (S. 2026-12-27), then runs
  * as if it came now. The packets of one party keep their order.
  *------------------------------------------*/
-struct party_packet { int fd; unsigned char p[1]; };
+struct party_packet { int fd; unsigned int conn; void (*then)(void*); void* arg; unsigned char p[1]; };
 static struct dbt* party_packets = NULL;	// number -> struct party_packet
 static int party_packet_no = 0;
 static void inter_party_run(int fd, const unsigned char* p);
@@ -384,8 +365,11 @@ static void party_packet_run(int no, int party_id, int failed)
 		return;
 	party_absent_id = party_id;
 	party_absent_failed = failed;
-	inter_party_run(w->fd, w->p);
+	// the map-server that sent it is gone: fd 0, what is written there is never sent
+	inter_party_run(w->fd <= 0 || cread_conn_alive(w->fd, w->conn) ? w->fd : 0, w->p);
 	party_absent_id = 0;
+	if (w->then)
+		w->then(w->arg);
 	idb_remove(party_packets, no); // frees it
 }
 
@@ -399,12 +383,15 @@ static void party_read_failed(int fd, int no, int party_id, int kind, int key)
 	party_packet_run(no, party_id, 1);
 }
 
-static void party_packet_wait(int fd, int party_id, int len)
+static void party_packet_wait(int fd, int party_id, int len, const unsigned char* p, void (*then)(void*), void* arg)
 {
 	struct party_packet* w = (struct party_packet*)aMalloc(sizeof(struct party_packet) + len);
 	int no = ++party_packet_no;
 	w->fd = fd;
-	memcpy(w->p, RFIFOP(fd,0), len);
+	w->conn = fd > 0 ? cread_conn(fd) : 0;
+	w->then = then;
+	w->arg = arg;
+	memcpy(w->p, p, len);
 	idb_put(party_packets, no, w);
 	cread_load(CREAD_PARTY, party_id, CREAD_NO_FD, no, party_id);
 }
@@ -435,31 +422,6 @@ void inter_party_sql_final(void)
 	party_db_->destroy(party_db_, NULL);
 	party_packets->destroy(party_packets, NULL);
 	return;
-}
-
-// Search for the party according to its name. NULL: there is none, or (failed = 1) it is not known.
-struct party_data* search_partyname(char *str, int* failed)
-{
-	char t_name[NAME_LENGTH*2];
-	int party_id;
-
-	sprintf(tmp_sql,"SELECT `party_id` FROM `%s` WHERE `name`='%s'",party_db, jstrescapecpy(t_name,str));
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle) ;
-	*failed = (sql_res == NULL);
-	if (sql_res==NULL || mysql_num_rows(sql_res)<=0)
-	{
-		if (sql_res) mysql_free_result(sql_res);
-		return NULL;
-	}
-	sql_row = mysql_fetch_row(sql_res);
-	party_id = sql_row?atoi(sql_row[0]):0;
-	mysql_free_result(sql_res);
-
-	return inter_party_fromsql(party_id);
 }
 
 // Returns whether this party can keep having exp share or not.
@@ -626,20 +588,76 @@ int mapif_party_message(int party_id,int account_id,char *mes,int len, int sfd)
 // map serverM
 
 
+// [csave] A new party gets its id on the save lane: all new parties on the same one, so no two get the same name.
+struct csave_newparty {
+	struct csave_job job;
+	int fd, taken;
+	unsigned int conn;
+	struct party_data p;
+};
+
+static int newparty_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_newparty* j = (struct csave_newparty*)job;
+	const struct party_member* m = &j->p.party.member[0];
+	char t_name[NAME_LENGTH*2];
+	MYSQL_RES* res;
+	MYSQL_ROW row;
+	int id;
+
+	j->taken = 0;
+	jstrescapecpy(t_name, j->p.party.name);
+	sprintf(c->buf, "SELECT `party_id` FROM `%s` WHERE `name`='%s' LIMIT 1", party_db, t_name);
+	if ((res = CSQL_SELECT(c)) == NULL)
+		return 1;
+	if ((row = mysql_fetch_row(res)) != NULL)
+		j->taken = 1;
+	mysql_free_result(res);
+	if (j->taken)
+		return 0;
+	sprintf(c->buf, "INSERT INTO `%s` (`name`, `exp`, `item`, `leader_id`, `leader_char`) VALUES ('%s', '%d', '%d', '%d', '%d')",
+		party_db, t_name, j->p.party.exp, j->p.party.item, m->account_id, m->char_id);
+	if ((id = csql_insert_id(c, party_db, "party_id")) < 0)
+		return 1;
+	j->p.party.party_id = id;
+	return 0;
+}
+
+static void newparty_done(struct csave_job* job, int latest)
+{
+	struct csave_newparty* j = (struct csave_newparty*)job;
+	struct party_member* leader = &j->p.party.member[0];
+	int alive = cread_conn_alive(j->fd, j->conn);
+	if (job->ok && !j->taken && j->p.party.party_id > 0) {
+		struct party_data* p = (struct party_data*)aMalloc(sizeof(struct party_data));
+		memcpy(p, &j->p, sizeof(struct party_data));
+		int_party_calc_state(p, -1);
+		idb_put(party_db_, p->party.party_id, p);
+		inter_party_tosql(&p->party, PS_ADDMEMBER, 0);
+		if (alive) {
+			mapif_party_created(j->fd, leader->account_id, leader->char_id, &p->party);
+			mapif_party_info(j->fd, &p->party);
+		}
+	} else {
+		if (!j->taken)
+			ShowError("inter_party: party '%s' was not created: %s\n", j->p.party.name, job->ok ? "no id left" : job->err);
+		if (alive)
+			mapif_party_created(j->fd, leader->account_id, leader->char_id, NULL);
+	}
+	aFree(j);
+}
+
 // Create Party
 int mapif_parse_CreateParty(int fd, char *name, int item, int item2, struct party_member *leader)
 {
 	struct party_data *p;
-	int i, failed = 0;
+	int i;
+	struct csave_newparty* j;
 	char pname[NAME_LENGTH];
 	// The 24-byte name comes from the client's packet and need not end in a NUL: everything below (the escaping
 	// into 48-byte buffers above all) reads up to one, so cut it to 23 characters here.
 	safestrncpy(pname, name, NAME_LENGTH);
 	name = pname;
-	if( (p=search_partyname(name, &failed))!=NULL || failed){
-		mapif_party_created(fd,leader->account_id,leader->char_id,NULL);
-		return 0;
-	}
 	// Check Authorised letters/symbols in the name of the character
 	if (char_name_option == 1) { // only letters/symbols in char_name_letters are authorised
 		for (i = 0; i < NAME_LENGTH && name[i]; i++)
@@ -655,8 +673,9 @@ int mapif_parse_CreateParty(int fd, char *name, int item, int item2, struct part
 			}
 	}
 
-	p= aCalloc(1, sizeof(struct party_data));
-	
+	j = (struct csave_newparty*)aCalloc(1, sizeof(struct csave_newparty));
+	p = &j->p;
+
 	memcpy(p->party.name,name,NAME_LENGTH);
 	p->party.exp=0;
 	p->party.item=(item?1:0)|(item2?2:0);
@@ -665,18 +684,14 @@ int mapif_parse_CreateParty(int fd, char *name, int item, int item2, struct part
 	p->party.member[0].leader=1;
 	p->party.member[0].online=1;
 
-	p->party.party_id=-1;//New party.
-	if (inter_party_tosql(&p->party,PS_CREATE|PS_ADDMEMBER,0)) {
-		//Add party to db
-		int_party_calc_state(p, -1);
-		idb_put(party_db_, p->party.party_id, p);
-		mapif_party_created(fd,leader->account_id,leader->char_id,&p->party);
-		mapif_party_info(fd,&p->party);
-	} else { //Failed to create party.
-		aFree(p);
-		mapif_party_created(fd,leader->account_id,leader->char_id,NULL);
-	}
-
+	j->fd = fd;
+	j->conn = cread_conn(fd);
+	j->job.key_kind = CSAVE_KEY_NEWPARTY;
+	j->job.account_id = leader->account_id; // a character select of the leader waits for it
+	j->job.char_id = leader->char_id;
+	j->job.work = newparty_work;
+	j->job.done = newparty_done;
+	csave_submit(&j->job);
 	return 0;
 }
 // p[eBv
@@ -760,6 +775,7 @@ int mapif_parse_PartyLeave(int fd, int party_id, int account_id, int char_id)
 	if (!p) { //Party does not exists?
 		struct csave_party* w = party_write(party_id, account_id, char_id, NULL);
 		snprintf(w->q[0], sizeof(w->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
+		w->job.barrier = 1; // everybody's rows
 		csave_submit(&w->job);
 		return 0;
 	}
@@ -949,14 +965,25 @@ int inter_party_parse_frommap(int fd)
 	if (party_id <= 0 || idb_get(party_db_, party_id) != NULL)
 		inter_party_run(fd, RFIFOP(fd,0));
 	else
-		party_packet_wait(fd, party_id, len);
+		party_packet_wait(fd, party_id, len, RFIFOP(fd,0), NULL, NULL);
 	return 1;
 }
 
 // T[o[EviLpj
-int inter_party_leave(int party_id,int account_id, int char_id)
+// A character that is deleted leaves its party, then then(arg) runs, at once or when the party has been read.
+void inter_party_leave(int party_id,int account_id, int char_id, void (*then)(void* arg), void* arg)
 {
-	return mapif_parse_PartyLeave(-1,party_id,account_id, char_id);
+	unsigned char p[14];
+	WBUFW(p,0) = 0x3024;
+	WBUFL(p,2) = party_id;
+	WBUFL(p,6) = account_id;
+	WBUFL(p,10) = char_id;
+	if (then == NULL || party_id <= 0 || idb_get(party_db_, party_id) != NULL) {
+		inter_party_run(-1, p);
+		if (then)
+			then(arg);
+	} else
+		party_packet_wait(-1, party_id, sizeof(p), p, then, arg);
 }
 
 #endif //TXT_SQL_CONVERT

@@ -212,7 +212,10 @@ struct csave_storage {
 static int csave_storage_work(struct csql* c, struct csave_job* job)
 {
 	struct csave_storage* j = (struct csave_storage*)job;
-	int tx = csql_tx_begin(c);
+	int i, tx;
+	for (i = 0; i < j->count; i++)
+		j->rows[i].flag = 0; // set by the run before this one, if it was rolled back
+	tx = csql_tx_begin(c);
 	return csql_tx_end(c, tx, tx && !memitemdata_core(c, j->rows, j->count, j->job.key, j->table)) ? 0 : 1;
 }
 
@@ -433,16 +436,12 @@ int inter_storage_ready(int account_id)
 
 int inter_guild_storage_delete(int guild_id)
 {
-	csave_wait_key(CSAVE_KEY_GSTORAGE, guild_id); // [csave] its queued save must not come after the DELETE
+	struct guild_storage* none = (struct guild_storage*)aCalloc(1, sizeof(struct guild_storage));
+	none->guild_id = guild_id;
 	if (guild_storage_lock_db)
 		idb_remove(guild_storage_lock_db, guild_id);
-	storage_pending_drop(guild_storage_pending_db, guild_id); // the guild is gone: so is its failed save
-	sprintf(tmp_sql, "DELETE FROM `%s` WHERE `guild_id`='%d'",guild_storage_db, guild_id);
-	if(mysql_query(&mysql_handle, tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	cread_touch(CREAD_GSTORAGE, guild_id);
+	storage_save_async(TABLE_GUILD_STORAGE, guild_id, none); // [csave] an empty one, after or instead of its other saves
+	aFree(none);
 	return 0;
 }
 
