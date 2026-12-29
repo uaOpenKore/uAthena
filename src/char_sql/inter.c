@@ -644,6 +644,7 @@ int inter_init_sql(const char *file)
 #ifndef TXT_SQL_CONVERT
 	inter_adb = async_db_create("char", char_server_ip, char_server_id, char_server_pw, char_server_db, char_server_port,
 		default_codepage, INTER_ADB_FLUSH_SEC); // NULL: inter_write runs the queries here
+	async_db_set_group(inter_adb, 32); // 220 a second by itself, not enough when 50000 players come online at once
 #endif
 
 #ifndef TXT_SQL_CONVERT

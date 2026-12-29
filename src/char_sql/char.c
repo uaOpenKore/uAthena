@@ -362,8 +362,10 @@ void set_char_offline(int char_id, int account_id)
 		if (cp)
 			idb_remove(char_db_,char_id);
 
-		sprintf(tmp_sql,"UPDATE `%s` SET `online`='0' WHERE `char_id`='%d'", char_db, char_id);
-		inter_write(tmp_sql); // [csave] queued: a save of this character in progress holds its row
+		if (runflag) { // at the stop set_all_offline_sql does it for all at once: 50000 single ones took over 25 s
+			sprintf(tmp_sql,"UPDATE `%s` SET `online`='0' WHERE `char_id`='%d'", char_db, char_id);
+			inter_write(tmp_sql); // [csave] queued: a save of this character in progress holds its row
+		}
 	}
 
 	if ((character = idb_get(online_char_db, account_id)) != NULL)
@@ -4764,6 +4766,9 @@ int parse_char(int fd)
 				set_eof(fd);
 				return 0;
 			} else {
+				// 60 players who select a character at once get 2 MB sent to their map-server: as a "client that does
+				// not read" it was cut off, with everybody on it (S. 2026-12-29)
+				socket_set_s2s(fd);
 				WFIFOHEAD(fd,3);
 				WFIFOW(fd,0) = 0x2af9;
 				WFIFOB(fd,2) = 0;

@@ -38,6 +38,7 @@ static const char dataToHex[] = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9
 static struct dbt *guild_db_;
 
 struct guild_castle castles[MAX_GUILDCASTLE];
+static char castle_row[MAX_GUILDCASTLE]; // there is a row for it (castles_load)
 
 static unsigned int guild_exp[100];
 
@@ -705,90 +706,64 @@ ShowDebug("Save guild_castle (%d)\n", gc->castle_id);
 
 #ifndef TXT_SQL_CONVERT
 	memcpy(&castles[gc->castle_id],gc,sizeof(struct guild_castle));
+	castle_row[gc->castle_id] = 1;
 #endif //TXT_SQL_CONVERT
 	return 0;
 }
 #ifndef TXT_SQL_CONVERT
 
-// Read guild_castle from sql
-int inter_guildcastle_fromsql(int castle_id,struct guild_castle *gc)
+// The castles are in memory: read once, on the first use. (Read again when a guild was
+// broken or a map-server came back, that waited for all the queued writes: 30 s with 50000 players, S. 2026-12-29.)
+static int castles_loaded = 0;
+
+static int castles_load(void)
 {
-	static int castles_init=0;
-	if (gc==NULL) return 0;
-	if (castle_id < 0 || castle_id >= MAX_GUILDCASTLE) return 0;
-
-	if(!castles_init)
-	{
-		int i;
-		for(i=0;i<MAX_GUILDCASTLE;i++)
-			castles[i].castle_id=-1;
-		castles_init = 1;
-	}
-
-	if(castles[castle_id].castle_id == castle_id)
-	{
-		memcpy(gc,&castles[castle_id],sizeof(struct guild_castle));
+	int i, k;
+	if (castles_loaded)
 		return 1;
-	}
-
-	memset(gc,0,sizeof(struct guild_castle));
 	sprintf(tmp_sql,"SELECT `castle_id`, `guild_id`, `economy`, `defense`, `triggerE`, `triggerD`, `nextTime`, `payTime`, `createTime`, "
 		"`visibleC`, `visibleG0`, `visibleG1`, `visibleG2`, `visibleG3`, `visibleG4`, `visibleG5`, `visibleG6`, `visibleG7`,"
 		"`Ghp0`, `Ghp1`, `Ghp2`, `Ghp3`, `Ghp4`, `Ghp5`, `Ghp6`, `Ghp7`"
-        	" FROM `%s` WHERE `castle_id`='%d'",guild_castle_db, castle_id);
-	if(guild_sql(tmp_sql) ) {
+		" FROM `%s`",guild_castle_db);
+	if (guild_sql(tmp_sql) || (sql_res = mysql_store_result(&mysql_handle)) == NULL) { // not empty castles: they would be saved over the real ones
 		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
 		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
 		return 0;
 	}
-	// ARU: This needs to be set even if there are no SQL results
-	gc->castle_id=castle_id;
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL) { // not an empty castle: that one would be cached and saved over the real one
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		return 0;
-	}
-	if (mysql_num_rows(sql_res)>0) {
-		sql_row = mysql_fetch_row(sql_res);
-		if (sql_row==NULL){
-			mysql_free_result(sql_res);
-			return 1; //Assume empty castle.
+	memset(castles, 0, sizeof(castles));
+	for (i = 0; i < MAX_GUILDCASTLE; i++)
+		castles[i].castle_id = i;
+	while ((sql_row = mysql_fetch_row(sql_res)) != NULL) {
+		struct guild_castle* gc;
+		i = atoi(sql_row[0]);
+		if (i < 0 || i >= MAX_GUILDCASTLE)
+			continue;
+		gc = &castles[i];
+		castle_row[i] = 1;
+		gc->guild_id = atoi(sql_row[1]);
+		gc->economy = atoi(sql_row[2]);
+		gc->defense = atoi(sql_row[3]);
+		gc->triggerE = atoi(sql_row[4]);
+		gc->triggerD = atoi(sql_row[5]);
+		gc->nextTime = atoi(sql_row[6]);
+		gc->payTime = atoi(sql_row[7]);
+		gc->createTime = atoi(sql_row[8]);
+		gc->visibleC = atoi(sql_row[9]);
+		for (k = 0; k < 8; k++) {
+			gc->guardian[k].visible = atoi(sql_row[10+k]);
+			gc->guardian[k].hp = atoi(sql_row[18+k]);
 		}
-		gc->guild_id =  atoi (sql_row[1]);
-		gc->economy = atoi (sql_row[2]);
-		gc->defense = atoi (sql_row[3]);
-		gc->triggerE = atoi (sql_row[4]);
-		gc->triggerD = atoi (sql_row[5]);
-		gc->nextTime = atoi (sql_row[6]);
-		gc->payTime = atoi (sql_row[7]);
-		gc->createTime = atoi (sql_row[8]);
-		gc->visibleC = atoi (sql_row[9]);
-		gc->guardian[0].visible = atoi (sql_row[10]);
-		gc->guardian[1].visible = atoi (sql_row[11]);
-		gc->guardian[2].visible = atoi (sql_row[12]);
-		gc->guardian[3].visible = atoi (sql_row[13]);
-		gc->guardian[4].visible = atoi (sql_row[14]);
-		gc->guardian[5].visible = atoi (sql_row[15]);
-		gc->guardian[6].visible = atoi (sql_row[16]);
-		gc->guardian[7].visible = atoi (sql_row[17]);
-		gc->guardian[0].hp = atoi (sql_row[18]);
-		gc->guardian[1].hp = atoi (sql_row[19]);
-		gc->guardian[2].hp = atoi (sql_row[20]);
-		gc->guardian[3].hp = atoi (sql_row[21]);
-		gc->guardian[4].hp = atoi (sql_row[22]);
-		gc->guardian[5].hp = atoi (sql_row[23]);
-		gc->guardian[6].hp = atoi (sql_row[24]);
-		gc->guardian[7].hp = atoi (sql_row[25]);
-	
-		if (save_log)
-			ShowInfo("Loaded Castle %d (guild %d)\n",castle_id,gc->guild_id);
-
 	}
-	mysql_free_result(sql_res) ; //resource free
+	mysql_free_result(sql_res);
+	castles_loaded = 1;
+	return 1;
+}
 
-	memcpy(&castles[castle_id],gc,sizeof(struct guild_castle));
-
+int inter_guildcastle_fromsql(int castle_id,struct guild_castle *gc)
+{
+	if (gc == NULL || castle_id < 0 || castle_id >= MAX_GUILDCASTLE || !castles_load())
+		return 0;
+	memcpy(gc, &castles[castle_id], sizeof(struct guild_castle));
 	return 1;
 }
 
@@ -907,6 +882,8 @@ static int guild_seek(int char_id, int guild_id, int online)
 	struct guild_seek* s = seek_next;
 	if (guild_id != -1 && !seek_runs)
 		return 0;
+	if (!runflag && !online && cread_pool() == NULL)
+		return 1; // the server stops: set_all_offline_sql takes everybody offline in the tables
 	if (s == NULL)
 		s = seek_next = (struct guild_seek*)aCalloc(1, sizeof(struct guild_seek));
 	if (s->num == s->max) {
@@ -1365,55 +1342,16 @@ int mapif_guild_castle_datasave(int castle_id,int index,int value)      // <Agit
 }
 
 int mapif_guild_castle_alldataload(int fd) {
-	struct guild_castle* gc = (struct guild_castle *)aMalloc(sizeof(struct guild_castle));
 	int i, len = 4;
 	WFIFOHEAD(fd, len + MAX_GUILDCASTLE*sizeof(struct guild_castle));
 	WFIFOW(fd,0) = 0x3842;
-	sprintf(tmp_sql,"SELECT * FROM `%s` ORDER BY `castle_id`", guild_castle_db);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-	}
-	sql_res = mysql_store_result(&mysql_handle);
-	if (sql_res) {
-		for(i = 0; ((sql_row = mysql_fetch_row(sql_res)) && i < MAX_GUILDCASTLE); i++) {
-			memset(gc, 0, sizeof(struct guild_castle));
-			gc->castle_id = atoi(sql_row[0]);
-			gc->guild_id =  atoi(sql_row[1]);
-			gc->economy = atoi(sql_row[2]);
-			gc->defense = atoi(sql_row[3]);
-			gc->triggerE = atoi(sql_row[4]);
-			gc->triggerD = atoi(sql_row[5]);
-			gc->nextTime = atoi(sql_row[6]);
-			gc->payTime = atoi(sql_row[7]);
-			gc->createTime = atoi(sql_row[8]);
-			gc->visibleC = atoi(sql_row[9]);
-			gc->guardian[0].visible = atoi(sql_row[10]);
-			gc->guardian[1].visible = atoi(sql_row[11]);
-			gc->guardian[2].visible = atoi(sql_row[12]);
-			gc->guardian[3].visible = atoi(sql_row[13]);
-			gc->guardian[4].visible = atoi(sql_row[14]);
-			gc->guardian[5].visible = atoi(sql_row[15]);
-			gc->guardian[6].visible = atoi(sql_row[16]);
-			gc->guardian[7].visible = atoi(sql_row[17]);
-			gc->guardian[0].hp = atoi(sql_row[18]);
-			gc->guardian[1].hp = atoi(sql_row[19]);
-			gc->guardian[2].hp = atoi(sql_row[20]);
-			gc->guardian[3].hp = atoi(sql_row[21]);
-			gc->guardian[4].hp = atoi(sql_row[22]);
-			gc->guardian[5].hp = atoi(sql_row[23]);
-			gc->guardian[6].hp = atoi(sql_row[24]);
-			gc->guardian[7].hp = atoi(sql_row[25]);
-			memcpy(WFIFOP(fd,len), gc, sizeof(struct guild_castle));
+	for (i = 0; castles_load() && i < MAX_GUILDCASTLE; i++)
+		if (castle_row[i]) {
+			memcpy(WFIFOP(fd,len), &castles[i], sizeof(struct guild_castle));
 			len += sizeof(struct guild_castle);
 		}
-		mysql_free_result(sql_res);
-	}
 	WFIFOW(fd,2) = len;
 	WFIFOSET(fd,len);
-	
-	aFree(gc);
-
 	return 0;
 }
 
@@ -1808,8 +1746,11 @@ int mapif_parse_BreakGuild(int fd,int guild_id)
 	}
 
 	for (i = 0; i < MAX_GUILDCASTLE; i++)
-		if (castles[i].guild_id == guild_id)
-			castles[i].castle_id = -1; // read again: the cached castle still belonged to the broken guild
+		if (castles[i].guild_id == guild_id) { // (its row is deleted above)
+			memset(&castles[i], 0, sizeof(castles[i]));
+			castles[i].castle_id = i;
+			castle_row[i] = 0;
+		}
 
 	inter_guild_storage_delete(guild_id); // with a save of it that is queued or failed (it would write the items back)
 

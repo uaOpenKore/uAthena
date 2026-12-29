@@ -120,7 +120,7 @@ struct login_session_data {
 	char md5key[20];
 };
 
-#define AUTH_FIFO_SIZE 256
+#define AUTH_FIFO_SIZE 8192 // logged in, not at the char-server yet (256 is little when everybody comes back at once)
 struct {
 	int account_id, login_id1, login_id2;
 	uint32 ip;

@@ -38,6 +38,7 @@ struct AsyncDB {
 	char ip[32], user[32], pw[32], db[32], codepage[32];
 	int  port;
 	int  flush_sec;
+	int  group; // statements in one transaction (async_db_set_group)
 
 	struct async_db_node* q_head;
 	struct async_db_node* q_tail;
@@ -88,13 +89,21 @@ static int adb_connect(AsyncDB* h)
 static int adb_ping(AsyncDB* h)  { return mysql_ping(&h->mysql); } // 0 = alive
 static void adb_close(AsyncDB* h){ mysql_close(&h->mysql); }
 
-// 0 = success, 1 = statement error (skip), 2 = connection lost (requeue)
-static int adb_exec(AsyncDB* h, const char* sql)
+// 0 = success, 1 = statement error (skip), 2 = connection lost (requeue), 3 = in a transaction: it is rolled back
+// (a deadlock, a lock not got in time), its statements are to be run one by one
+static int adb_exec(AsyncDB* h, const char* sql, int in_tx)
 {
-	if (!mysql_query(&h->mysql, sql))
-		return 0;
-	{
+	int tries = 0;
+	while (mysql_query(&h->mysql, sql)) {
 		unsigned int err = mysql_errno(&h->mysql);
+		if (err == 1213 || err == 1205) {
+			if (in_tx) {
+				mysql_query(&h->mysql, "ROLLBACK");
+				return 3;
+			}
+			if (++tries < 5)
+				continue;
+		}
 		if (err == CR_SERVER_GONE_ERROR || err == CR_SERVER_LOST)
 			return 2;
 		// statement-level error (bad data etc.): report and move on.
@@ -103,6 +112,7 @@ static int adb_exec(AsyncDB* h, const char* sql)
 		ShowDebug("async_db[%s]: failed statement: %.1800s\n", h->name, sql);
 		return 1;
 	}
+	return 0;
 }
 
 #else /* ASYNC_DB_TEST: no real MySQL, record into a sink */
@@ -134,9 +144,9 @@ static int adb_connect(AsyncDB* h)   { (void)h; return 1; }
 static int adb_ping(AsyncDB* h)      { (void)h; return 0; }
 static void adb_close(AsyncDB* h)    { (void)h; }
 
-static int adb_exec(AsyncDB* h, const char* sql)
+static int adb_exec(AsyncDB* h, const char* sql, int in_tx)
 {
-	(void)h;
+	(void)h; (void)in_tx;
 	if (adb_fail_servergone > 0) { adb_fail_servergone--; return 2; } // connection lost
 	if (adb_sink_n < ADB_SINK_MAX) {
 		adb_sink[adb_sink_n] = (char*)malloc(strlen(sql) + 1);
@@ -150,13 +160,55 @@ static int adb_exec(AsyncDB* h, const char* sql)
  * Queue plumbing (shared by both builds)
  *------------------------------------------*/
 
+// Up to h->group statements from `batch` in one transaction: one wait for the disk instead of one each. Returns the
+// first node after them; `batch` itself = run them one by one; NULL + *lost = the connection is gone, nothing of them
+// is written.
+static struct async_db_node* adb_run_group(AsyncDB* h, struct async_db_node* batch, int* lost)
+{
+	struct async_db_node *n = batch, *next;
+	int i, r = adb_exec(h, "START TRANSACTION", 0);
+	for (i = 0; r == 0 && n != NULL && i < h->group; i++, n = n->next)
+		if ((r = adb_exec(h, n->sql, 1)) == 1)
+			r = 0; // reported; the others count
+	if (r == 0)
+		r = adb_exec(h, "COMMIT", 1);
+	if (r == 2) {
+		*lost = 1;
+		return NULL;
+	}
+	if (r != 0)
+		return batch;
+	for (; batch != n; batch = next) {
+		next = batch->next;
+		free(batch);
+	}
+	return n;
+}
+
 // Execute one detached batch. Returns 1 on success, 0 if the connection died
 // (caller requeues the remaining nodes starting at *remain).
 static int adb_run_batch(AsyncDB* h, struct async_db_node* batch, struct async_db_node** remain)
 {
+	int singly = 0; // so many are left of a transaction that did not work
 	while (batch) {
-		struct async_db_node* next = batch->next;
-		if (adb_exec(h, batch->sql) == 2) {
+		struct async_db_node* next;
+		if (h->group > 1 && singly == 0 && batch->next != NULL) {
+			int lost = 0;
+			next = adb_run_group(h, batch, &lost);
+			if (lost) {
+				*remain = batch;
+				return 0;
+			}
+			if (next != batch) {
+				batch = next;
+				continue;
+			}
+			singly = h->group;
+		}
+		if (singly > 0)
+			singly--;
+		next = batch->next;
+		if (adb_exec(h, batch->sql, 0) == 2) {
 			*remain = batch; // connection lost: keep this and the rest for retry
 			return 0;
 		}
@@ -323,6 +375,12 @@ static void adb_copy(char* dst, const char* src, size_t n)
 	if (src == NULL) { dst[0] = '\0'; return; }
 	strncpy(dst, src, n - 1);
 	dst[n - 1] = '\0';
+}
+
+void async_db_set_group(AsyncDB* h, int statements)
+{
+	if (h != NULL)
+		h->group = statements;
 }
 
 AsyncDB* async_db_create(const char* name, const char* ip, const char* user,

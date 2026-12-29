@@ -30,6 +30,10 @@ AsyncDB* async_db_create(const char* name, const char* ip, const char* user,
                          const char* pw, const char* db, int port,
                          const char* codepage, int flush_sec);
 
+// So many queued statements go into one transaction (the default: each by itself). One that fails is reported and left
+// out, after a deadlock they are run one by one. Call it before the first statement.
+void async_db_set_group(AsyncDB* h, int statements);
+
 // Enqueue one statement (the text is copied). Returns 1 if queued, 0 if it was
 // dropped (NULL engine or queue full). Call from the game thread only.
 int async_db_submit(AsyncDB* h, const char* sql);
