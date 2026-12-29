@@ -35,6 +35,7 @@
 #include <sys/socket.h>
 #include <netinet/in.h>
 #include <arpa/inet.h>
+#include <pthread.h>
 #include <time.h>
 #include <signal.h>
 #include <fcntl.h>
@@ -569,7 +570,7 @@ static int char_save_core(struct csql* c, int char_id, struct mmo_charstatus *p,
 	char *tmp_ptr; //Building a single query should be more efficient than running
 		//multiple queries for each thing about to be saved, right? [Skotlex]
 	char* tmp_sql = c->buf; // shadows the global buffer: the worker thread has its own
-	static struct itemtmp mapitem[MAX_GUILD_STORAGE]; // the save lane runs one save at a time
+	static __thread struct itemtmp mapitem[MAX_GUILD_STORAGE]; // each save lane runs one save at a time
 
 	if (char_id!=p->char_id) return 0;
 
@@ -922,13 +923,15 @@ struct csave_char {
 	char status[128];	// sections written (set by the lane)
 };
 
-// The baselines: touched by the lane's jobs only (one worker thread, or the game thread without a lane).
-#define CSAVE_BASE_BUCKETS 1024
+// The baselines. One belongs to the save lane of its character's account and is changed only by it; the lock is for the
+// lists, which hold characters of all lanes.
+#define CSAVE_BASE_BUCKETS 16384
 struct csave_base { int char_id; struct csave_base* next; struct mmo_charstatus st; };
 static struct csave_base* csave_bases[CSAVE_BASE_BUCKETS];
+static pthread_mutex_t csave_bases_lock = PTHREAD_MUTEX_INITIALIZER;
 static struct mmo_charstatus csave_zero; // no baseline (the char-server restarted under an online character): write all
 
-static struct csave_base** csave_base_slot(int char_id)
+static struct csave_base** csave_base_slot(int char_id) // under the lock
 {
 	struct csave_base** b = &csave_bases[(unsigned int)char_id % CSAVE_BASE_BUCKETS];
 	while (*b && (*b)->char_id != char_id)
@@ -936,27 +939,43 @@ static struct csave_base** csave_base_slot(int char_id)
 	return b;
 }
 
+static struct csave_base* csave_base_get(int char_id)
+{
+	struct csave_base* b;
+	pthread_mutex_lock(&csave_bases_lock);
+	b = *csave_base_slot(char_id);
+	pthread_mutex_unlock(&csave_bases_lock);
+	return b;
+}
+
 static void csave_base_set(int char_id, const struct mmo_charstatus* st)
 {
-	struct csave_base** b = csave_base_slot(char_id);
+	struct csave_base** b;
+	pthread_mutex_lock(&csave_bases_lock);
+	b = csave_base_slot(char_id);
 	if (*b == NULL) {
 		*b = (struct csave_base*)malloc(sizeof(struct csave_base)); // plain malloc: not the game thread's memory manager
-		if (*b == NULL)
-			return; // no baseline: the next save writes everything
-		(*b)->char_id = char_id;
-		(*b)->next = NULL;
+		if (*b != NULL) { // else no baseline: the next save writes everything
+			(*b)->char_id = char_id;
+			(*b)->next = NULL;
+		}
 	}
-	memcpy(&(*b)->st, st, sizeof(struct mmo_charstatus));
+	if (*b != NULL)
+		memcpy(&(*b)->st, st, sizeof(struct mmo_charstatus));
+	pthread_mutex_unlock(&csave_bases_lock);
 }
 
 static void csave_base_drop(int char_id)
 {
-	struct csave_base** b = csave_base_slot(char_id);
+	struct csave_base** b;
+	pthread_mutex_lock(&csave_bases_lock);
+	b = csave_base_slot(char_id);
 	if (*b) {
 		struct csave_base* n = *b;
 		*b = n->next;
 		free(n);
 	}
+	pthread_mutex_unlock(&csave_bases_lock);
 }
 
 // LANE: one job.
@@ -964,18 +983,20 @@ static int csave_char_work(struct csql* c, struct csave_job* job)
 {
 	struct csave_char* j = (struct csave_char*)job;
 	struct csave_base* b;
-	if (j->kind == CSAVE_CHAR_BASE) {
-		csave_base_set(j->p.char_id, &j->p);
+	if (j->kind == CSAVE_CHAR_BASE)
 		return 0;
-	}
-	b = *csave_base_slot(j->p.char_id);
-	if (char_save_core(c, j->p.char_id, &j->p, b ? &b->st : &csave_zero, j->eq_inv, j->eq_cart, j->status))
-		return 1; // the baseline stays: the next save writes these changes too
-	if (j->final_)
+	b = csave_base_get(j->p.char_id);
+	return char_save_core(c, j->p.char_id, &j->p, b ? &b->st : &csave_zero, j->eq_inv, j->eq_cart, j->status);
+}
+
+// LANE: it is in the DB. After a failure the baseline stays: the next save writes these changes too.
+static void csave_char_stored(struct csave_job* job)
+{
+	struct csave_char* j = (struct csave_char*)job;
+	if (j->kind == CSAVE_CHAR_SAVE && j->final_)
 		csave_base_drop(j->p.char_id); // logged out: a new login brings a new baseline
 	else
 		csave_base_set(j->p.char_id, &j->p);
-	return 0;
 }
 
 // GAME thread: the job is done.
@@ -1015,6 +1036,7 @@ static struct csave_char* csave_char_new(int kind, const struct mmo_charstatus* 
 	j->job.key = p->char_id;
 	j->job.work = csave_char_work;
 	j->job.done = csave_char_done;
+	j->job.stored = csave_char_stored;
 	cread_touch(CREAD_SHOPCHAR, p->char_id); // and again when it is written: a read on its way is not used
 	return j;
 }
@@ -5347,6 +5369,10 @@ int char_config_read(const char* cfgName)
 			char_read_thread = config_switch(w2); // [cread]
 		} else if (strcmpi(w1, "char_read_threads") == 0) {
 			char_read_threads = atoi(w2);
+		} else if (strcmpi(w1, "char_save_threads") == 0) {
+			char_save_threads = atoi(w2); // [csave2]
+		} else if (strcmpi(w1, "char_save_batch") == 0) {
+			char_save_batch = atoi(w2);
 		} else if (strcmpi(w1, "relogmetric_interval") == 0) {
 			relogmetric_interval = max(10, atoi(w2));
 		} else if (char_archive_config(w1, w2)) {
@@ -5500,6 +5526,13 @@ static int savemetric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	}
 	ShowInfo("[SAVEMETRIC] saves_ok=%u rejected_offline=%u failed_sql=%u pending=%d final_saves=%d final_save_ms_p50=%d p95=%d\n",
 		sm_ok, sm_rejected, sm_failed, char_pending_db ? char_pending_db->size(char_pending_db) : 0, sm_final_n, p50, p95);
+	{
+		unsigned int tx, jobs, broken;
+		int most;
+		csave_batch_metrics(&tx, &jobs, &most, &broken);
+		ShowInfo("[SAVEMETRIC] transactions=%u jobs=%u most_in_one=%d rolled_back=%u queued=%d threads=%d\n",
+			tx, jobs, most, broken, csave_pending_all(), char_save_threads);
+	}
 	sm_ok = sm_rejected = sm_failed = 0;
 	sm_final_n = 0;
 	return 0;

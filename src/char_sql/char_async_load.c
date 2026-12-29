@@ -21,8 +21,6 @@
 
 #include "char_async_load.h"
 
-#define ACL_MAX_QUEUE 65536 // hard cap on jobs in flight
-
 #ifndef CHAR_ASYNC_LOAD_TEST
 #include "../common/showmsg.h"
 #include <mysql.h>
@@ -53,6 +51,8 @@ struct ACharLane {
 	int  port;
 	acl_work_fn work_fn;
 	acl_done_fn done_fn;
+	acl_batch_fn batch_fn;  // NULL: one job at a time (work_fn)
+	int batch;
 
 	// A queue per class. The oldest job goes first, but a class never has more than class_max of the threads: a table
 	// that hangs must not hold them all while other questions wait. (One thread: one FIFO.)
@@ -123,9 +123,11 @@ static MYSQL* acl_conn(struct acl_worker* h)  { (void)h; return (MYSQL*)0; }
 /*==========================================
  * Worker
  *------------------------------------------*/
+// node: one job, or with batch_fn a list of them.
 static void acl_process(struct acl_worker* w, struct acl_node* node)
 {
 	ACharLane* h = w->h;
+	struct acl_node* last = node;
 	if (!w->connected)
 		w->connected = acl_connect(w);
 	else if (acl_ping(w)) {
@@ -137,15 +139,23 @@ static void acl_process(struct acl_worker* w, struct acl_node* node)
 	// to detect a NULL/failed query via its own error path and mark ctx as
 	// failed, so done_fn can fall back gracefully. A connection that could not be
 	// (re)opened is passed as NULL: the handle is closed and must not be queried.
-	node->work_fn(w->connected ? acl_conn(w) : NULL, node->ctx);
+	if (h->batch_fn) {
+		void* ctx[ACL_MAX_BATCH];
+		int n = 1;
+		ctx[0] = node->ctx;
+		for (; last->next; last = last->next)
+			ctx[n++] = last->next->ctx;
+		h->batch_fn(w->connected ? acl_conn(w) : NULL, ctx, n);
+	} else
+		node->work_fn(w->connected ? acl_conn(w) : NULL, node->ctx);
 
 	pthread_mutex_lock(&h->mutex);
 	h->busy--;
 	h->cls_busy[node->cls]--;
-	node->next = NULL;
+	last->next = NULL;
 	if (h->done_tail) h->done_tail->next = node;
 	else              h->done_head = node;
-	h->done_tail = node;
+	h->done_tail = last;
 	if (h->threads > 1) // a job of this class may go now; at the end, the others may stop
 		pthread_cond_broadcast(&h->cond);
 	pthread_mutex_unlock(&h->mutex);
@@ -176,6 +186,18 @@ static struct acl_node* acl_take(ACharLane* h)
 	if (++h->busy > h->busy_max)
 		h->busy_max = h->busy;
 	node->next = NULL;
+	if (h->batch_fn) { // and what waits behind it
+		struct acl_node* last = node;
+		int n;
+		for (n = 1; n < h->batch && h->q_head[best] != NULL; n++) {
+			last->next = h->q_head[best];
+			last = last->next;
+			h->q_head[best] = last->next;
+			last->next = NULL;
+			h->q_len--;
+		}
+		if (h->q_head[best] == NULL) h->q_tail[best] = NULL;
+	}
 	return node;
 }
 
@@ -212,6 +234,10 @@ static void acl_copy(char* dst, const char* src, size_t n)
 	dst[n - 1] = '\0';
 }
 
+static ACharLane* acl_create_any(const char* name, const char* ip, const char* user,
+                      const char* pw, const char* db, int port, const char* codepage,
+                      acl_work_fn work_fn, acl_batch_fn batch_fn, int batch, acl_done_fn done_fn, int threads);
+
 ACharLane* acl_create(const char* name, const char* ip, const char* user,
                       const char* pw, const char* db, int port, const char* codepage,
                       acl_work_fn work_fn, acl_done_fn done_fn)
@@ -223,9 +249,23 @@ ACharLane* acl_create_pool(const char* name, const char* ip, const char* user,
                       const char* pw, const char* db, int port, const char* codepage,
                       acl_work_fn work_fn, acl_done_fn done_fn, int threads)
 {
+	return acl_create_any(name, ip, user, pw, db, port, codepage, work_fn, NULL, 1, done_fn, threads);
+}
+
+ACharLane* acl_create_batch(const char* name, const char* ip, const char* user,
+                      const char* pw, const char* db, int port, const char* codepage,
+                      acl_batch_fn batch_fn, acl_done_fn done_fn, int batch)
+{
+	return acl_create_any(name, ip, user, pw, db, port, codepage, NULL, batch_fn, batch, done_fn, 1);
+}
+
+static ACharLane* acl_create_any(const char* name, const char* ip, const char* user,
+                      const char* pw, const char* db, int port, const char* codepage,
+                      acl_work_fn work_fn, acl_batch_fn batch_fn, int batch, acl_done_fn done_fn, int threads)
+{
 	ACharLane* h;
 	int i;
-	if (work_fn == NULL || done_fn == NULL)
+	if ((work_fn == NULL && batch_fn == NULL) || done_fn == NULL)
 		return NULL;
 	if (threads < 1)
 		threads = 1;
@@ -251,6 +291,8 @@ ACharLane* acl_create_pool(const char* name, const char* ip, const char* user,
 	acl_copy(h->codepage, codepage, sizeof(h->codepage));
 	h->port = port;
 	h->work_fn = work_fn;
+	h->batch_fn = batch_fn;
+	h->batch = batch < 1 ? 1 : batch > ACL_MAX_BATCH ? ACL_MAX_BATCH : batch;
 	h->done_fn = done_fn;
 	h->wake_fd = eventfd(0, EFD_NONBLOCK | EFD_CLOEXEC); // -1: the caller polls acl_poll on a timer instead
 

@@ -170,6 +170,7 @@ int inter_party_tosql(struct party *p, int flag, int index)
 		struct csave_party* j = party_write(party_id, 0, 0, NULL);
 		snprintf(j->q[0], sizeof(j->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
 		snprintf(j->q[1], sizeof(j->q[1]), "DELETE FROM `%s` WHERE `party_id`='%d'", party_db, party_id);
+		j->job.barrier = 1; // its members' rows
 		csave_submit(&j->job);
 		//Remove from memory
 		idb_remove(party_db_, party_id);
@@ -760,6 +761,7 @@ int mapif_parse_PartyLeave(int fd, int party_id, int account_id, int char_id)
 	if (!p) { //Party does not exists?
 		struct csave_party* w = party_write(party_id, account_id, char_id, NULL);
 		snprintf(w->q[0], sizeof(w->q[0]), "UPDATE `%s` SET `party_id`='0' WHERE `party_id`='%d'", char_db, party_id);
+		w->job.barrier = 1; // everybody's rows
 		csave_submit(&w->job);
 		return 0;
 	}

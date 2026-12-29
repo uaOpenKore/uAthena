@@ -212,7 +212,10 @@ struct csave_storage {
 static int csave_storage_work(struct csql* c, struct csave_job* job)
 {
 	struct csave_storage* j = (struct csave_storage*)job;
-	int tx = csql_tx_begin(c);
+	int i, tx;
+	for (i = 0; i < j->count; i++)
+		j->rows[i].flag = 0; // set by the run before this one, if it was rolled back
+	tx = csql_tx_begin(c);
 	return csql_tx_end(c, tx, tx && !memitemdata_core(c, j->rows, j->count, j->job.key, j->table)) ? 0 : 1;
 }
 

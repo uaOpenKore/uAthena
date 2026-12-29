@@ -53,6 +53,13 @@ ACharLane* acl_create(const char* name, const char* ip, const char* user,
 ACharLane* acl_create_pool(const char* name, const char* ip, const char* user,
                       const char* pw, const char* db, int port, const char* codepage,
                       acl_work_fn work_fn, acl_done_fn done_fn, int threads);
+// One thread that is given everything queued, up to batch jobs at once, oldest first (acl_submit; done_fn as usual).
+typedef void (*acl_batch_fn)(MYSQL* conn, void** ctx, int n);
+#define ACL_MAX_BATCH 256
+ACharLane* acl_create_batch(const char* name, const char* ip, const char* user,
+                      const char* pw, const char* db, int port, const char* codepage,
+                      acl_batch_fn batch_fn, acl_done_fn done_fn, int batch);
+#define ACL_MAX_QUEUE 65536 // hard cap on queued jobs: acl_submit returns 0 then
 // Enqueue a job with its own work and done. cls (0 .. ACL_CLASSES-1): the jobs of one class never take more than half of the
 // threads (rounded up), so that a table that hangs leaves some to the others. Otherwise like acl_submit.
 int acl_submit_job(ACharLane* h, void* ctx, int cls, acl_work_fn work_fn, acl_done_fn done_fn);

@@ -6,8 +6,15 @@
 // The saves the map-servers send (character 0x2b01, variables 0x3004, pet 0x3082, since 2026-12-25 storage 0x3011 and guild storage 0x3019,
 // since 2026-12-27 the party changes, quests, achievements, homunculus, mercenary and status changes) used to run their SQL on the
 // game thread: when the shared MariaDB was slow (prod 6.12 14-21 h: 93 saves of 0.2-0.6 s) the whole char-server
-// waited, and with it every login and map change. Now each save is a job on one "save lane": a worker thread with
+// waited, and with it every login and map change. Now each save is a job on a "save lane": a worker thread with
 // its own DB connection runs the jobs strictly in the order they were submitted (FIFO).
+//
+// [csave2] There are char_save_threads lanes (S. 2026-12-29). What belongs to an account always goes to the same one, so
+// the order of its saves stays; quests, pets... go by their own key. A lane writes everything it finds queued, up to
+// char_save_batch jobs, in ONE transaction: the wait for the disk at the COMMIT was most of the time of a save. It never
+// waits for more jobs to come. If one job of a transaction fails, all of it is rolled back and each job is run again in a
+// transaction of its own, so only the bad one fails. A job may thus run twice: work() starts from scratch, and whatever
+// it remembers about the DB it sets in stored().
 //
 // A job has two halves, like the char-load lane it is built on (char_async_load.h):
 //   * work(c, job) runs on the WORKER with the lane connection (c->h). It may only read the job and write the
@@ -33,6 +40,8 @@ struct csql {
 	MYSQL* h;
 	char* buf;
 	int capture;
+	int batch_tx;		// not 0: inside the transaction of several saves, csql_tx_begin/end leave it alone
+	unsigned int errnum;	// of the last statement that failed
 	char err[512];
 };
 
@@ -63,6 +72,8 @@ struct csave_job {
 	int key_kind, key;		// a newer job with the same key supersedes this one (see done's latest)
 	csave_work_fn work;
 	csave_done_fn done;
+	void (*stored)(struct csave_job* j);	// WORKER, after the COMMIT, may be NULL: what the next save counts on being in the DB
+	int barrier;		// 1: touches rows of other accounts: runs after everything submitted before it, before all after it
 	int ok;			// result, set by the lane
 	char err[512];		// the first failed statement, set by the lane
 	unsigned int seq;	// internal
@@ -70,6 +81,7 @@ struct csave_job {
 	long long t_submit;	// internal
 };
 
+extern int char_save_threads, char_save_batch;	// char_athena.conf
 void csave_init(const char* ip, const char* user, const char* pw, const char* db, int port, const char* codepage);
 void csave_final(void);	// waits for everything queued, then stops the lane
 
@@ -88,6 +100,7 @@ int csave_pending_key(int kind, int key);
 int csave_wait_key(int kind, int key);
 
 // Metrics: jobs submitted / failed / waits that blocked, slowest job (ms) since the last call (then reset).
+void csave_batch_metrics(unsigned int* transactions, unsigned int* jobs, int* most, unsigned int* broken);	// since the last call
 void csave_metrics(unsigned int* submitted, unsigned int* failed, unsigned int* waits, int* max_ms, int* queued);
 
 #endif /* _CHAR_SAVE_H_ */

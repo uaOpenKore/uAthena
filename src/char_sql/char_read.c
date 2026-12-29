@@ -55,7 +55,7 @@ static void cread_lane_work(MYSQL* conn, void* ctx)
 {
 	struct cread_job* j = (struct cread_job*)ctx;
 	static __thread char worker_buf[65535]; // each thread has its own
-	struct csql c;
+	struct csql c = { 0 };
 	c.h = conn;
 	c.buf = worker_buf;
 	c.capture = 1;
