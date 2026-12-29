@@ -4372,6 +4372,7 @@ int parse_char(int fd)
 				set_eof(fd);
 				return 0;
 			} else {
+				socket_set_s2s(fd); // 60 players who select a character at once: 2 MB wait for the map-server, it was cut off as a client
 				WFIFOHEAD(fd,3);
 				WFIFOW(fd,0) = 0x2af9;
 				WFIFOB(fd,2) = 0;

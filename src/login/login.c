@@ -1913,9 +1913,9 @@ int parse_fromchar(int fd)
 				int aid;
 				uint32 users;
 				online_db->foreach(online_db,online_db_setoffline,id); //Set all chars from this char-server offline first
-				users = RFIFOW(fd,4);
+				users = RFIFOL(fd,4);
 				for (i = 0; i < users; i++) {
-					aid = RFIFOL(fd,6+i*4);
+					aid = RFIFOL(fd,8+i*4); // (from 6 every id was garbage)
 					p = idb_ensure(online_db, aid, create_online_user);
 					p->char_server = id;
 					if (p->waiting_disconnect != -1)
