@@ -52,6 +52,7 @@ int guild_break_sub(int key,void *data,va_list ap);
 int inter_guild_tosql(struct guild *g,int flag);
 static void guild_read_register(void);
 static int guild_char_is_online(int char_id, int guild_id);
+static int guild_info_answer(int fd, int guild_id);
 static int guild_char_is_offline(int char_id, int guild_id);
 static void guild_packet_take(int fd, int id1, int id2, int len, const unsigned char* p);
 int mapif_guild_created(int fd,int account_id,struct guild *g);
@@ -816,7 +817,8 @@ static void guild_char_online(struct guild* g, int char_id)
 // [cread] Characters that went online or offline and are not in memory: their guild ids are asked for on the read pool, many
 // at once. (A map-server that connects again names everybody: each took a query and a wait for the queued writes, 3.5 ms,
 // S. 2026-12-29.) As long as one waits all the others wait behind it, so that the order stays.
-struct guild_seek { int num, max; struct guild_seek_char { int char_id, guild_id, online; } *c; };
+struct guild_seek { int num, max; struct guild_seek_char { int char_id, guild_id, online; unsigned int conn; } *c; };
+#define GUILD_SEEK_INFO 2 // `online` of an entry that is a map-server (char_id = its fd) asking for guild_id: answered after those before it
 static struct guild_seek* seek_next = NULL;	// those that wait
 static int seek_runs = 0;
 
@@ -834,7 +836,7 @@ static void guild_seek_work(MYSQL* conn, void* ctx)
 		MYSQL_ROW row;
 		n = snprintf(q, sizeof(q), "SELECT `char_id`,`guild_id` FROM `%s` WHERE `guild_id`<>'0' AND `char_id` IN (0", char_db);
 		for (i = from; i < end; i++)
-			if (s->c[i].guild_id == -1)
+			if (s->c[i].guild_id == -1 && s->c[i].online != GUILD_SEEK_INFO)
 				n += snprintf(q + n, sizeof(q) - n, ",%d", s->c[i].char_id);
 		snprintf(q + n, sizeof(q) - n, ")");
 		if (mysql_query(conn, q) || (res = mysql_store_result(conn)) == NULL) {
@@ -843,7 +845,7 @@ static void guild_seek_work(MYSQL* conn, void* ctx)
 		}
 		while ((row = mysql_fetch_row(res)) != NULL)
 			for (n = atoi(row[0]), i = from; i < end; i++)
-				if (s->c[i].char_id == n && s->c[i].guild_id == -1)
+				if (s->c[i].char_id == n && s->c[i].guild_id == -1 && s->c[i].online != GUILD_SEEK_INFO)
 					s->c[i].guild_id = atoi(row[1]);
 		mysql_free_result(res);
 	}
@@ -855,7 +857,10 @@ static void guild_seek_done(void* ctx)
 	struct guild_seek* s = (struct guild_seek*)ctx;
 	int i;
 	for (i = 0; i < s->num; i++)
-		if (s->c[i].guild_id > 0) {
+		if (s->c[i].online == GUILD_SEEK_INFO) {
+			if (cread_conn_alive(s->c[i].char_id, s->c[i].conn))
+				guild_info_answer(s->c[i].char_id, s->c[i].guild_id);
+		} else if (s->c[i].guild_id > 0) {
 			if (s->c[i].online)
 				guild_char_is_online(s->c[i].char_id, s->c[i].guild_id);
 			else
@@ -880,7 +885,7 @@ static void guild_seek_start(void)
 static int guild_seek(int char_id, int guild_id, int online)
 {
 	struct guild_seek* s = seek_next;
-	if (guild_id != -1 && !seek_runs)
+	if ((guild_id != -1 || online == GUILD_SEEK_INFO) && !seek_runs)
 		return 0;
 	if (!runflag && !online && cread_pool() == NULL)
 		return 1; // the server stops: set_all_offline_sql takes everybody offline in the tables
@@ -892,6 +897,7 @@ static int guild_seek(int char_id, int guild_id, int online)
 	}
 	s->c[s->num].char_id = char_id;
 	s->c[s->num].guild_id = guild_id;
+	s->c[s->num].conn = online == GUILD_SEEK_INFO ? cread_conn(char_id) : 0;
 	s->c[s->num++].online = online;
 	if (!seek_runs)
 		guild_seek_start();
@@ -1160,7 +1166,7 @@ int mapif_guild_leaved(int guild_id,int account_id,int char_id,int flag, const c
 	WBUFL(buf, 6)=account_id;
 	WBUFL(buf,10)=char_id;
 	WBUFB(buf,14)=flag;
-	memcpy(WBUFP(buf,15),mes,40);
+	strncpy((char*)WBUFP(buf,15),mes,40); // [asan] a literal is shorter than 40
 	memcpy(WBUFP(buf,55),name,NAME_LENGTH);
 	mapif_sendall(buf,55+NAME_LENGTH);
 	ShowInfo("int_guild: guild leaved (%d - %d: %s - %s)\n",guild_id,account_id,name,mes);
@@ -1542,6 +1548,11 @@ static void guild_read_register(void)
 
 // Return guild info to client
 int mapif_parse_GuildInfo(int fd,int guild_id)
+{
+	return guild_seek(fd, guild_id, GUILD_SEEK_INFO) ? 0 : guild_info_answer(fd, guild_id);
+}
+
+static int guild_info_answer(int fd, int guild_id)
 {
 	struct guild * g;
 	if (guild_id > 0 && cread_request(CREAD_GUILD, guild_id, fd, 0, guild_id))
