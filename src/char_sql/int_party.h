@@ -21,7 +21,8 @@
 int inter_party_parse_frommap(int fd);
 int inter_party_sql_init(void);
 void inter_party_sql_final(void);
-int inter_party_leave(int party_id,int account_id, int char_id);
+// then NULL: at once, reading the party here if it is not in memory
+void inter_party_leave(int party_id,int account_id, int char_id, void (*then)(void* arg), void* arg);
 //Required for the TXT->SQL converter
 int inter_party_tosql(struct party *p, int flag, int index);
 

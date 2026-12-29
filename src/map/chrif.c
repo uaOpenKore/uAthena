@@ -105,6 +105,7 @@ int other_mapserver_count=0; //Holds count of how many other map servers are onl
 //ONLINE_SYNC_INTERVAL_MS in char_sql/char.c. [auth-resilience B3]
 #define CHECK_INTERVAL 60000
 //Interval at which map server sends number of connected users. [Skotlex]
+#define USERS_PER_PACKET 8000 // of 0x2aff
 #define UPDATE_INTERVAL 10000
 //This define should spare writing the check in every function. [Skotlex]
 #define chrif_check(a) { if(!chrif_isconnected()) return a; }
@@ -1736,22 +1737,25 @@ int chrif_onlinestat_paid(struct map_session_data* sd, int minutes, int kind)
 
 int send_users_tochar(int tid, t_tick tick, intptr_t id, intptr_t data)
 {
-	int count, users=0, i;
+	int count, users, i = 0;
 	struct map_session_data **all_sd;
 
 	chrif_check(-1);
 
+	// The length of a packet has 16 bits: the list goes in pieces, 0x8000 in the count = more of the same list.
 	all_sd = map_getallusers(&count);
-	WFIFOHEAD(char_fd, 6+8*users);
-	WFIFOW(char_fd,0) = 0x2aff;
-	for (i = 0; i < count; i++) {
-		WFIFOL(char_fd,6+8*users) = all_sd[i]->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
-		WFIFOL(char_fd,6+8*users+4) = all_sd[i]->status.char_id;
-		users++;
-	}
-	WFIFOW(char_fd,2) = 6 + 8 * users;
-	WFIFOW(char_fd,4) = users;
-	WFIFOSET(char_fd,6+8*users);
+	do {
+		int more = i > 0 ? 0x8000 : 0;
+		WFIFOHEAD(char_fd, 6+8*USERS_PER_PACKET);
+		WFIFOW(char_fd,0) = 0x2aff;
+		for (users = 0; i < count && users < USERS_PER_PACKET; i++, users++) {
+			WFIFOL(char_fd,6+8*users) = all_sd[i]->bl.id; // [autotrade] a shop: AUTOTRADE_ID, not the account
+			WFIFOL(char_fd,6+8*users+4) = all_sd[i]->status.char_id;
+		}
+		WFIFOW(char_fd,2) = 6 + 8 * users;
+		WFIFOW(char_fd,4) = users | more;
+		WFIFOSET(char_fd,6+8*users);
+	} while (i < count);
 
 	return 0;
 }

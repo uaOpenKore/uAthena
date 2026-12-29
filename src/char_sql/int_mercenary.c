@@ -41,25 +41,41 @@ bool mercenary_owner_delete(int char_id)
 	return true;
 }
 
-// Create a new DB entry: it needs the id the DB gives, so it stays on the game thread.
-static bool mapif_mercenary_create(struct s_mercenary* merc)
+// [csave] A new contract: written on the save lane, the map-server gets the id when it is in the DB.
+struct csave_newmerc {
+	struct csave_job job;
+	int fd, create;	// create 1: answer 0x3870, 0: a save of one without an id
+	unsigned int conn;
+	struct s_mercenary m;
+};
+
+static int newmerc_work(struct csql* c, struct csave_job* job)
 {
-	sprintf(tmp_sql, "INSERT INTO `mercenary` (`char_id`,`class`,`hp`,`sp`,`kill_counter`,`life_time`) VALUES ('%d','%d','%d','%d','%u','%u')",
-		merc->char_id, merc->class_, merc->hp, merc->sp, merc->kill_count, merc->life_time);
-	if( mysql_query(&mysql_handle, tmp_sql) )
-	{
-		ShowSQL("DB error - %s\n", mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__, __LINE__, tmp_sql);
-		return false;
-	}
-	if (sql_new_id_ok(mysql_insert_id(&mysql_handle), INT_MAX, "mercenary_save")) // [counters]
-		merc->mercenary_id = (int)mysql_insert_id(&mysql_handle);
-	else {
-		sprintf(tmp_sql, "DELETE FROM `mercenary` WHERE `mer_id`='%llu'", (unsigned long long)mysql_insert_id(&mysql_handle));
-		mysql_query(&mysql_handle, tmp_sql);
-		return false;
-	}
-	return true;
+	struct csave_newmerc* j = (struct csave_newmerc*)job;
+	const struct s_mercenary* m = &j->m;
+	int id;
+	sprintf(c->buf, "INSERT INTO `mercenary` (`char_id`,`class`,`hp`,`sp`,`kill_counter`,`life_time`) VALUES ('%d','%d','%d','%d','%u','%u')",
+		m->char_id, m->class_, m->hp, m->sp, m->kill_count, m->life_time);
+	if( (id = csql_insert_id(c, "mercenary", "mer_id")) < 0 )
+		return 1;
+	j->m.mercenary_id = id;
+	return 0;
+}
+
+static void newmerc_done(struct csave_job* job, int latest);
+
+static void mercenary_create(int fd, const struct s_mercenary* merc, int create)
+{
+	struct csave_newmerc* j = (struct csave_newmerc*)aCalloc(1, sizeof(struct csave_newmerc));
+	j->job.key_kind = CSAVE_KEY_MERCENARY; // (0 is no contract)
+	j->job.char_id = merc->char_id;
+	j->job.work = newmerc_work;
+	j->job.done = newmerc_done;
+	j->fd = fd;
+	j->conn = cread_conn(fd);
+	j->create = create;
+	memcpy(&j->m, merc, sizeof(struct s_mercenary));
+	csave_submit(&j->job);
 }
 
 // [csnap] save lane
@@ -113,8 +129,7 @@ static void mapif_mercenary_send(int fd, struct s_mercenary *merc, unsigned char
 
 static void mapif_parse_mercenary_create(int fd, struct s_mercenary* merc)
 {
-	bool result = mapif_mercenary_create(merc);
-	mapif_mercenary_send(fd, merc, result);
+	mercenary_create(fd, merc, 1);
 }
 
 static void mercenary_read_reply(int fd, int merc_id, int char_id, int kind, const void* data)
@@ -157,10 +172,31 @@ static void mapif_mercenary_saved(int fd, unsigned char flag)
 static void mapif_parse_mercenary_save(int fd, struct s_mercenary* merc)
 {
 	if( merc->mercenary_id == 0 )
-		mapif_mercenary_create(merc);
-	else
-		csnap_save(CREAD_MERCENARY, merc->mercenary_id, 0, merc->char_id, merc);
+	{
+		mercenary_create(fd, merc, 0);
+		return;
+	}
+	csnap_save(CREAD_MERCENARY, merc->mercenary_id, 0, merc->char_id, merc);
 	mapif_mercenary_saved(fd, 1);
+}
+
+static void newmerc_done(struct csave_job* job, int latest)
+{
+	struct csave_newmerc* j = (struct csave_newmerc*)job;
+	int ok = job->ok && j->m.mercenary_id > 0;
+	if( !ok )
+	{
+		j->m.mercenary_id = 0;
+		ShowError("int_mercenary: the mercenary of character %d was not created: %s\n", j->m.char_id, job->ok ? "no id left" : job->err);
+	}
+	if( cread_conn_alive(j->fd, j->conn) )
+	{
+		if( j->create )
+			mapif_mercenary_send(j->fd, &j->m, ok);
+		else
+			mapif_mercenary_saved(j->fd, 1);
+	}
+	aFree(j);
 }
 
 int inter_mercenary_sql_init(void)

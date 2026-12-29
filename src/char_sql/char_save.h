@@ -65,7 +65,8 @@ typedef void (*csave_done_fn)(struct csave_job* j, int latest);	// must aFree(j)
 
 enum { CSAVE_KEY_CHAR = 1, CSAVE_KEY_CHARREG, CSAVE_KEY_ACCREG, CSAVE_KEY_PET, CSAVE_KEY_STORAGE, CSAVE_KEY_GSTORAGE,
 	CSAVE_KEY_PARTY, CSAVE_KEY_QUEST, CSAVE_KEY_ACHIEVEMENT, CSAVE_KEY_HOMUN, CSAVE_KEY_MERCENARY, CSAVE_KEY_SCDATA,
-	CSAVE_KEY_LAST = CSAVE_KEY_SCDATA };
+	CSAVE_KEY_NEWCHAR, CSAVE_KEY_NEWPARTY, // key 0: all on one lane, each sees the names the ones before it took
+	CSAVE_KEY_LAST = CSAVE_KEY_NEWPARTY };
 
 struct csave_job {
 	int account_id, char_id;	// what csave_wait_account / csave_wait_char wait for (0 = none)
@@ -80,6 +81,9 @@ struct csave_job {
 	int total_ms;		// queue + run time, set when finished
 	long long t_submit;	// internal
 };
+
+// WORKER: run the INSERT in c->buf. The id it got, 0 = the id does not fit an int (the row is taken out again), -1 = DB error.
+int csql_insert_id(struct csql* c, const char* table, const char* id_column);
 
 extern int char_save_threads, char_save_batch;	// char_athena.conf
 void csave_init(const char* ip, const char* user, const char* pw, const char* db, int port, const char* codepage);

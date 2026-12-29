@@ -35,7 +35,7 @@
 
 enum { CREAD_CHARREG = 1, CREAD_ACCREG, CREAD_STORAGE, CREAD_GSTORAGE, CREAD_GUILD, CREAD_QUEST, CREAD_ACHIEVEMENT,
 	CREAD_PET, CREAD_HOMUN, CREAD_MERCENARY, CREAD_SCDATA, CREAD_PARTY, CREAD_CHARLIST, CREAD_SHOPCHAR,
-	CREAD_LAST = CREAD_SHOPCHAR };
+	CREAD_CHARNAME, CREAD_LAST = CREAD_CHARNAME };
 
 // WORKER thread: read the key's data into data (zeroed), through c only. 0 = ok.
 typedef int (*cread_work_fn)(struct csql* c, int kind, int key, void* data);
@@ -64,8 +64,24 @@ struct ACharLane* cread_pool(void);	// for the character loads (class 0); NULL =
 
 void cread_register(int kind, const struct cread_def* def);
 void cread_init(const char* ip, const char* user, const char* pw, const char* db, int port, const char* codepage);
+void cread_drain(void);
 void cread_final(void);	// before what the newest functions use goes away
 
+// The char-server itself goes on when the key's data is in memory (what loaded() put there) or known to be missing:
+// fn(key, 1, arg), at once or later; 0 = the read failed for good; -1 = the server stops: only free arg.
+typedef void (*cread_then_fn)(int key, int ok, void* arg);
+void cread_then(int kind, int key, cread_then_fn fn, void* arg);
+int cread_known(int kind);	// has the kind been registered?
+// Work of another sort on the pool: work(conn, ctx) on a thread, then done(ctx) on the game thread (it frees ctx).
+#define CREAD_TASK_CREATE 30	// classes: one never takes more than half of the threads
+#define CREAD_TASK_LOOKUP 31
+void cread_task(int cls, void* ctx, void (*work)(MYSQL* conn, void* ctx), void (*done)(void* ctx));
+// A timer that looks whether there is something to do: ask on the pool, fn() on the game thread only if q has a row. *busy
+// (static, 0) is 1 while it is asked: another call does nothing then.
+void cread_if_any(int* busy, const char* q, void (*fn)(void));
+// Which connection asked: a reply must not go to the next one that got the same fd. 0 = none.
+unsigned int cread_conn(int fd);
+int cread_conn_alive(int fd, unsigned int conn);
 #define CREAD_NO_FD (-1)	// the request of the char-server itself: it has no connection that can go away
 // 1 = answered or will be, 0 = no read thread: the caller reads and answers itself.
 int cread_request(int kind, int key, int fd, int a, int b);

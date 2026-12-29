@@ -285,7 +285,7 @@ static int archive_remove_char(int account_id, int char_id)
 		mapif_sendall(buf, 10);
 	}
 	if (party_id)
-		inter_party_leave(party_id, account_id, char_id);
+		inter_party_leave(party_id, account_id, char_id, NULL, NULL);
 	if (guild_id) {
 		snprintf(q, sizeof(q), "SELECT 1 FROM `%s` WHERE `guild_id` = '%d' AND `char_id` = '%d'", guild_db, guild_id, char_id);
 		if (q_int(&mysql_handle, q, 0) == 1)
@@ -680,11 +680,11 @@ void char_archive_restore(int account_id)
 }
 
 // Archived character names stay taken (a restore brings them back). `esc_name` is escaped for SQL.
-int char_archive_name_taken(const char* esc_name)
+int char_archive_name_taken(MYSQL* conn, const char* esc_name)
 {
 	char q[600];
 	if (!archive_ready)
 		return 0;
 	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `arc_%s` WHERE `name` = '%s'", char_db, esc_name);
-	return q_int(&mysql_handle, q, 1) > 0; // a DB error: taken
+	return q_int(conn, q, 1) > 0; // a DB error: taken
 }

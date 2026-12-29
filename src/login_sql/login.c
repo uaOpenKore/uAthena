@@ -2054,10 +2054,14 @@ int parse_fromchar(int fd)
 			if (login_config.online_check) {
 				struct online_login_data *p;
 				int aid, users;
-				online_db->foreach(online_db,online_db_setoffline,id); //Set all chars from this char-server offline first
-				users = RFIFOW(fd,4);
+				users = RFIFOL(fd,4);
+				if (users & 0x40000000) // more of the same list
+					users &= ~0x40000000;
+				else
+					online_db->foreach(online_db,online_db_setoffline,id); //Set all chars from this char-server offline first
+				users = min(users, (RFIFOW(fd,2) - 8) / 4);
 				for (i = 0; i < users; i++) {
-					aid = RFIFOL(fd,6+i*4);
+					aid = RFIFOL(fd,8+i*4); // (from 6 on it read halves of two accounts)
 					p = idb_ensure(online_db, aid, create_online_user);
 					p->char_server = id;
 					if (p->waiting_disconnect != -1)

@@ -62,33 +62,63 @@ int mapif_homunculus_created(int fd, int account_id, struct s_homunculus *sh, un
 	return 0;
 }
 
-// A new homunculus: it needs the id the DB gives, so it stays on the game thread.
-static int homunculus_create(struct s_homunculus *hd)
-{
-	char t_name[NAME_LENGTH*2];
-	char name[NAME_LENGTH];
-	unsigned long long nid;
-	safestrncpy(name, hd->name, NAME_LENGTH); // the name can fill all 24 bytes without a NUL
-	jstrescapecpy(t_name, name);
+// [csave] A new homunculus: written on the save lane of its owner, the map-server gets the id when it is in the DB.
+struct csave_newhomun {
+	struct csave_job job;
+	int fd, account_id, create;	// create 1: answer 0x3890, 0: a save of one without an id
+	unsigned int conn;
+	struct s_homunculus h;
+};
 
-	sprintf(tmp_sql, "INSERT INTO `homunculus` "
+static int newhomun_work(struct csql* c, struct csave_job* job)
+{
+	struct csave_newhomun* j = (struct csave_newhomun*)job;
+	const struct s_homunculus* hd = &j->h;
+	char t_name[NAME_LENGTH*2];
+	int id;
+	jstrescapecpy(t_name, (char*)hd->name);
+	sprintf(c->buf, "INSERT INTO `homunculus` "
 		"(`char_id`, `class`,`name`,`level`,`exp`,`intimacy`,`hunger`, `str`, `agi`, `vit`, `int`, `dex`, `luk`, `hp`,`max_hp`,`sp`,`max_sp`,`skill_point`, `rename_flag`, `vaporize`) "
 		"VALUES ('%d', '%d', '%s', '%d', '%u', '%u', '%d', '%d', %d, '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d', '%d')",
 		hd->char_id, hd->class_,t_name,hd->level,hd->exp,hd->intimacy,hd->hunger, hd->str, hd->agi, hd->vit, hd->int_, hd->dex, hd->luk,
 		hd->hp,hd->max_hp,hd->sp,hd->max_sp, hd->skillpts, hd->rename_flag, hd->vaporize);
-	if(mysql_query(&mysql_handle, tmp_sql)){
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		return 0;
-	}
-	nid = mysql_insert_id(&mysql_handle);
-	if (sql_new_id_ok(nid, INT_MAX, "mapif_save_homunculus")) { // [counters]
-		hd->hom_id = (int)nid; // new homunculus
+	if ((id = csql_insert_id(c, "homunculus", "homun_id")) < 0)
 		return 1;
-	}
-	sprintf(tmp_sql, "DELETE FROM `homunculus` WHERE `homun_id`='%llu'", nid);
-	mysql_query(&mysql_handle, tmp_sql);
+	j->h.hom_id = id;
 	return 0;
+}
+
+static void newhomun_done(struct csave_job* job, int latest)
+{
+	struct csave_newhomun* j = (struct csave_newhomun*)job;
+	int ok = job->ok && j->h.hom_id > 0;
+	if (!ok) {
+		j->h.hom_id = 0;
+		ShowError("int_homun: the homunculus of character %d was not created: %s\n", j->h.char_id, job->ok ? "no id left" : job->err);
+	}
+	if (cread_conn_alive(j->fd, j->conn)) {
+		if (j->create)
+			mapif_homunculus_created(j->fd, j->account_id, &j->h, ok);
+		else
+			mapif_saved_homunculus(j->fd, j->account_id, ok);
+	}
+	aFree(j);
+}
+
+static void homunculus_create(int fd, int account_id, const struct s_homunculus* hd, int create)
+{
+	struct csave_newhomun* j = (struct csave_newhomun*)aCalloc(1, sizeof(struct csave_newhomun));
+	j->job.account_id = account_id;
+	j->job.char_id = hd->char_id;
+	j->job.work = newhomun_work;
+	j->job.done = newhomun_done;
+	j->fd = fd;
+	j->conn = cread_conn(fd);
+	j->account_id = account_id;
+	j->create = create;
+	memcpy(&j->h, hd, sizeof(struct s_homunculus));
+	j->h.name[NAME_LENGTH-1] = '\0'; // the name can fill all 24 bytes without a NUL
+	csave_submit(&j->job);
 }
 
 // [csnap] save lane
@@ -127,12 +157,12 @@ static int homunculus_write(struct csql* c, int hom_id, const void* data)
 
 static void mapif_save_homunculus(int fd, int account_id, struct s_homunculus *hd)
 {
-	int flag = 1;
-	if(hd->hom_id==0)
-		flag = homunculus_create(hd);
-	else
-		csnap_save(CREAD_HOMUN, hd->hom_id, account_id, hd->char_id, hd);
-	mapif_saved_homunculus(fd, account_id, flag);
+	if(hd->hom_id==0) {
+		homunculus_create(fd, account_id, hd, 0);
+		return;
+	}
+	csnap_save(CREAD_HOMUN, hd->hom_id, account_id, hd->char_id, hd);
+	mapif_saved_homunculus(fd, account_id, 1);
 }
 
 // [cread] read thread. No such homunculus: it stays zeroed. (A DB error gets no answer, the homunculus just does not
@@ -270,10 +300,8 @@ int mapif_parse_CreateHomunculus(int fd)
 {
 	RFIFOHEAD(fd);
 	memcpy(homun_pt, RFIFOP(fd,8), sizeof(struct s_homunculus));
-	// Save in sql db
-	if(homunculus_create(homun_pt))
-		return mapif_homunculus_created(fd, RFIFOL(fd,4), homun_pt, 1); // send homun_id
-	return mapif_homunculus_created(fd, RFIFOL(fd,4), homun_pt, 0); // fail
+	homunculus_create(fd, RFIFOL(fd,4), homun_pt, 1);
+	return 0;
 }
 
 int inter_homunculus_sql_init(void){

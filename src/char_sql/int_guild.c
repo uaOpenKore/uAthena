@@ -50,6 +50,8 @@ int mapif_guild_info(int fd,struct guild *g);
 int guild_break_sub(int key,void *data,va_list ap);
 int inter_guild_tosql(struct guild *g,int flag);
 static void guild_read_register(void);
+static void guild_packet_take(int fd, int id1, int id2, int len, const unsigned char* p);
+int mapif_guild_created(int fd,int account_id,struct guild *g);
 
 static int guild_save(DBKey key, void *data, va_list ap) {
 	struct guild *g = (struct guild*) data;
@@ -163,11 +165,10 @@ int inter_guild_tosql(struct guild *g,int flag)
 		t_emes[80],
 		t_info[240];
 	char emblem_data[sizeof(g->emblem_data)*2+1]; //2 hex chars per emblem byte + NUL (g->emblem_data is 2048 -> 4097)
-	char new_guild = 0;
 	int i=0, sql_index;
 	int errors = 0; //count failed queries; the guild stays dirty for retry if any fail
 
-	if (g->guild_id<=0 && g->guild_id != -1) return 0;
+	if (g->guild_id<=0) return 0;
 
 #ifdef NOISY
 	ShowInfo("Save guild request ("CL_BOLD"%d"CL_RESET" - flag 0x%x).",g->guild_id, flag);
@@ -177,42 +178,7 @@ int inter_guild_tosql(struct guild *g,int flag)
 
 	t_info[0]='\0';
 
-#ifndef TXT_SQL_CONVERT
-	// Insert a new guild the guild
-	if (flag&GS_BASIC && g->guild_id == -1)
-	{
-		strcat(t_info, " guild_create");
-
-		// Create a new guild
-		sprintf(tmp_sql,"INSERT INTO `%s` "
-			"(`name`,`master`,`guild_lv`,`max_member`,`average_lv`,`char_id`) "
-			"VALUES ('%s', '%s', '%d', '%d', '%d', '%d')",
-			guild_db,t_name,jstrescapecpy(t_master,g->master),g->guild_lv,g->max_member,g->average_lv,g->member[0].char_id);
-		if(guild_sql_now(tmp_sql) )
-		{
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			if (g->guild_id == -1)
-				return 0; //Failed to create guild!
-		}
-		else
-		{
-			//New guild, catch id
-			if(mysql_field_count(&mysql_handle) == 0 &&	sql_new_id_ok(mysql_insert_id(&mysql_handle), INT_MAX, "inter_guild_tosql")) // [counters]
-			{
-				g->guild_id = (int)mysql_insert_id(&mysql_handle);
-				new_guild = 1;
-			}
-			else {
-				if (mysql_insert_id(&mysql_handle) > 0) { // out of range: no guild row left behind
-					sprintf(tmp_sql, "DELETE FROM `%s` WHERE `guild_id`='%llu'", guild_db, (unsigned long long)mysql_insert_id(&mysql_handle));
-					guild_sql_now(tmp_sql);
-				}
-				return 0; //Failed to get ID??
-			}
-		}
-	}
-#else
+#ifdef TXT_SQL_CONVERT
 	// Insert a new guild the guild
 	if (flag&GS_BASIC)
 	{
@@ -238,7 +204,7 @@ int inter_guild_tosql(struct guild *g,int flag)
 	}
 #endif //TXT_SQL_CONVERT
 	// If we need an update on an existing guild or more update on the new guild
-	if (((flag & GS_BASIC_MASK) && !new_guild) || ((flag & (GS_BASIC_MASK & ~GS_BASIC)) && new_guild))
+	if (flag & GS_BASIC_MASK)
 	{
 		sql_index = sprintf(tmp_sql,"UPDATE `%s` SET ", guild_db);
 
@@ -636,6 +602,10 @@ static int guild_load_core(struct csql* c, int guild_id, struct guild* g, int* c
 	return 1;
 }
 
+// While a packet that waited for its guilds runs: those a read did not find (or could not read), not to be read again.
+static struct { int id, failed; } guild_absent[2];
+static int guild_absent_num = 0;
+
 // A loaded guild goes to the cache.
 static struct guild* guild_install(int guild_id, struct guild* g, int capacity)
 {
@@ -658,6 +628,11 @@ struct guild * inter_guild_fromsql(int guild_id)
 
 	g = idb_get(guild_db_,guild_id);
 	if (g) return g;
+	for (r = 0; r < guild_absent_num; r++) // [cread] the packet that runs waited for the read of this one
+		if (guild_absent[r].id == guild_id) {
+			guild_load_failed = guild_absent[r].failed;
+			return NULL;
+		}
 
 	g = (struct guild*)aCalloc(sizeof(struct guild), 1);
 	inter_write_sync(); // [dbasync] the guild's queued writes first
@@ -977,30 +952,6 @@ void inter_guild_sql_final(void)
 {
 	guild_db_->destroy(guild_db_, guild_db_final);
 	return;
-}
-
-// Get guild_id by its name. Returns 0 if not found, -1 on error.
-int search_guildname(char *str)
-{
-	int guild_id;
-	char t_name[NAME_LENGTH*2];
-
-	jstrescapecpy(t_name, str);
-	//Lookup guilds with the same name
-	sprintf (tmp_sql , "SELECT guild_id FROM `%s` WHERE name='%s'", guild_db, t_name);
-	if(guild_sql(tmp_sql) ) {
-		ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-		ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-		return -1;
-	}
-
-	sql_res = mysql_store_result(&mysql_handle) ;
-	if (sql_res == NULL)
-		return -1; // not known: the row of an older query was read here
-	sql_row = mysql_fetch_row(sql_res);
-	guild_id = (sql_row&&sql_row[0])?atoi(sql_row[0]):0;
-	mysql_free_result(sql_res);
-	return guild_id;
 }
 
 // Check if guild is empty
@@ -1409,6 +1360,105 @@ int mapif_guild_castle_alldataload(int fd) {
 // Packet received from map server
 
 
+// [cread] A new guild gets its id on the read pool (the save lanes must not wait for the queued guild writes, which
+// wait for the rows they hold). Until it has it, its name is kept here: no second one gets it.
+struct guild_new {
+	struct guild_new* next;
+	int fd, account_id, result;	// result: the new id, 0 = the name is taken, -1 = DB error
+	unsigned int conn;
+	int master_account;
+	struct guild* g;
+};
+static struct guild_new* guilds_new = NULL;
+
+static void guild_new_work(MYSQL* conn, void* ctx)
+{
+	struct guild_new* n = (struct guild_new*)ctx;
+	const struct guild* g = n->g;
+	char q[1024], t_name[NAME_LENGTH*2], t_master[NAME_LENGTH*2];
+	MYSQL_RES* res;
+	struct csql c = { 0 };
+	int taken;
+
+	n->result = -1;
+	if (conn == NULL || !inter_write_sync_any(30)) // [dbasync] a guild broken just now: its row goes first
+		return;
+	jstrescapecpy(t_name, (char*)g->name);
+	jstrescapecpy(t_master, (char*)g->master);
+	c.h = conn;
+	c.buf = q;
+	c.capture = 1;
+	sprintf(q, "SELECT `guild_id` FROM `%s` WHERE `name`='%s' LIMIT 1", guild_db, t_name);
+	if ((res = CSQL_SELECT(&c)) == NULL)
+		return;
+	taken = mysql_num_rows(res) > 0;
+	mysql_free_result(res);
+	if (taken) {
+		n->result = 0;
+		return;
+	}
+	sprintf(q, "INSERT INTO `%s` (`name`,`master`,`guild_lv`,`max_member`,`average_lv`,`char_id`) VALUES ('%s', '%s', '%d', '%d', '%d', '%d')",
+		guild_db, t_name, t_master, g->guild_lv, g->max_member, g->average_lv, g->member[0].char_id);
+	taken = csql_insert_id(&c, guild_db, "guild_id");
+	n->result = taken > 0 ? taken : -1;
+}
+
+static void guild_new_done(void* ctx)
+{
+	struct guild_new *n = (struct guild_new*)ctx, **p;
+	struct guild* g = n->g;
+	int alive = cread_conn_alive(n->fd, n->conn);
+
+	for (p = &guilds_new; *p != n; p = &(*p)->next);
+	*p = n->next;
+	if (n->result > 0) {
+		g->guild_id = n->result;
+		inter_guild_tosql(g, GS_POSITION|GS_SKILL|GS_MEMBER);
+		ShowInfo("Created Guild %d - %s (Guild Master: %s)\n", g->guild_id, g->name, g->master);
+		idb_put(guild_db_, g->guild_id, g); //Add to cache
+		if (alive) {
+			mapif_guild_created(n->fd, n->account_id, g);
+			mapif_guild_info(n->fd, g);
+		}
+		if (log_inter)
+			inter_log("guild %s (id=%d) created by master %s (id=%d)" RETCODE, g->name, g->guild_id, g->master, n->master_account);
+	} else {
+		if (n->result == 0)
+			ShowInfo("int_guild: guild with same name exists [%s]\n", g->name);
+		else
+			ShowError("Failed to create Guild %s (Guild Master: %s)\n", g->name, g->master);
+		if (alive)
+			mapif_guild_created(n->fd, n->account_id, NULL);
+		aFree(g);
+	}
+	aFree(n);
+}
+
+static void guild_create(int fd, int account_id, struct guild* g, const struct guild_member* master)
+{
+	struct guild_new* n;
+	for (n = guilds_new; n != NULL; n = n->next)
+		if (strcmpi(n->g->name, g->name) == 0 || n->g->member[0].char_id == master->char_id) {
+			mapif_guild_created(fd, account_id, NULL);
+			aFree(g);
+			return;
+		}
+	n = (struct guild_new*)aCalloc(1, sizeof(struct guild_new));
+	n->fd = fd;
+	n->conn = cread_conn(fd);
+	n->account_id = account_id;
+	n->master_account = master->account_id;
+	n->g = g;
+	n->next = guilds_new;
+	guilds_new = n;
+	if (inter_write_threaded())
+		cread_task(CREAD_TASK_CREATE, n, guild_new_work, guild_new_done);
+	else {
+		guild_new_work(csql_main()->h, n);
+		guild_new_done(n);
+	}
+}
+
 // Mhv
 int mapif_parse_CreateGuild(int fd,int account_id,char *name,struct guild_member *master)
 {
@@ -1422,11 +1472,6 @@ int mapif_parse_CreateGuild(int fd,int account_id,char *name,struct guild_member
 #ifdef NOISY
 	ShowInfo("Creating Guild (%s)\n", name);
 #endif
-	if(search_guildname(name) != 0){
-		ShowInfo("int_guild: guild with same name exists [%s]\n",name);
-		mapif_guild_created(fd,account_id,NULL);
-		return 0;
-	}
 	// Check Authorised letters/symbols in the name of the character
 	if (char_name_option == 1) { // only letters/symbols in char_name_letters are authorised
 		for (i = 0; i < NAME_LENGTH && name[i]; i++)
@@ -1465,29 +1510,7 @@ int mapif_parse_CreateGuild(int fd,int account_id,char *name,struct guild_member
 	g->average_lv=master->lv;
 	for(i=0;i<MAX_GUILDSKILL;i++)
 		g->skill[i].id=i + GD_SKILLBASE;
-	g->guild_id= -1; //Request to create guild.
-
-	// Create the guild (with its master's member row)
-	if (!inter_guild_tosql(g,GS_BASIC|GS_POSITION|GS_SKILL|GS_MEMBER)) {
-		//Failed to Create guild....
-		ShowError("Failed to create Guild %s (Guild Master: %s)\n", g->name, g->master);
-		mapif_guild_created(fd,account_id,NULL);
-		aFree(g);
-		return 0;
-	}
-	ShowInfo("Created Guild %d - %s (Guild Master: %s)\n", g->guild_id, g->name, g->master);
-
-	//Add to cache
-	idb_put(guild_db_, g->guild_id, g);
-
-	// Report to client
-	mapif_guild_created(fd,account_id,g);
-	mapif_guild_info(fd,g);
-
-	if(log_inter)
-		inter_log("guild %s (id=%d) created by master %s (id=%d)" RETCODE,
-			name, g->guild_id, master->name, master->account_id );
-
+	guild_create(fd, account_id, g, master);
 	return 0;
 }
 
@@ -1923,7 +1946,16 @@ int mapif_parse_GuildMemberInfoChange(int fd,int guild_id,int account_id,int cha
 
 int inter_guild_sex_changed(int guild_id,int account_id,int char_id, int gender)
 {
-	return mapif_parse_GuildMemberInfoChange(0, guild_id, account_id, char_id, GMI_GENDER, (const char*)&gender, sizeof(gender));
+	unsigned char p[22];
+	WBUFW(p,0) = 0x303A;
+	WBUFW(p,2) = sizeof(p);
+	WBUFL(p,4) = guild_id;
+	WBUFL(p,8) = account_id;
+	WBUFL(p,12) = char_id;
+	WBUFW(p,16) = GMI_GENDER;
+	WBUFL(p,18) = gender;
+	guild_packet_take(0, guild_id, 0, sizeof(p), p);
+	return 0;
 }
 
 // Change a position desc
@@ -2230,33 +2262,124 @@ int mapif_parse_GuildCheck(int fd,int guild_id,int account_id,int char_id)
 // EpPbgf[^inter.cZbg
 // EpPbg`FbNARFIFOSKIPoss
 // EG[0(false)A1(true)
+#define GUILD_CHAR_DELETED 1 // not a packet: inter_guild_char_deleted
+static void guild_packet_read(int guild_id, int ok, void* arg);
+static void inter_guild_run(int fd, const unsigned char* p)
+{
+	switch(RBUFW(p,0)){
+	case 0x3031: mapif_parse_GuildInfo(fd,RBUFL(p,2)); break;
+	case 0x3032: mapif_parse_GuildAddMember(fd,RBUFL(p,4),(struct guild_member *)RBUFP(p,8)); break;
+	case 0x3033: mapif_parse_GuildMasterChange(fd,RBUFL(p,4),(const char*)RBUFP(p,8),RBUFW(p,2)-8); break;
+	case 0x3034: mapif_parse_GuildLeave(fd,RBUFL(p,2),RBUFL(p,6),RBUFL(p,10),RBUFB(p,14),(const char*)RBUFP(p,15)); break;
+	case 0x3035: mapif_parse_GuildChangeMemberInfoShort(fd,RBUFL(p,2),RBUFL(p,6),RBUFL(p,10),RBUFB(p,14),RBUFW(p,15),RBUFW(p,17)); break;
+	case 0x3036: mapif_parse_BreakGuild(fd,RBUFL(p,2)); break;
+	case 0x3039: mapif_parse_GuildBasicInfoChange(fd,RBUFL(p,4),RBUFW(p,8),(const char*)RBUFP(p,10),RBUFW(p,2)-10); break;
+	case 0x303A: mapif_parse_GuildMemberInfoChange(fd,RBUFL(p,4),RBUFL(p,8),RBUFL(p,12),RBUFW(p,16),(const char*)RBUFP(p,18),RBUFW(p,2)-18); break;
+	case 0x303B: mapif_parse_GuildPosition(fd,RBUFL(p,4),RBUFL(p,8),(struct guild_position *)RBUFP(p,12)); break;
+	case 0x303C: mapif_parse_GuildSkillUp(fd,RBUFL(p,2),RBUFL(p,6),RBUFL(p,10),RBUFL(p,14)); break;
+	case 0x303D: mapif_parse_GuildAlliance(fd,RBUFL(p,2),RBUFL(p,6),RBUFL(p,10),RBUFL(p,14),RBUFB(p,18)); break;
+	case 0x303E: mapif_parse_GuildNotice(fd,RBUFL(p,2),(const char*)RBUFP(p,6),(const char*)RBUFP(p,66)); break;
+	case 0x303F: mapif_parse_GuildEmblem(fd,RBUFW(p,2)-12,RBUFL(p,4),RBUFL(p,8),(const char*)RBUFP(p,12)); break;
+
+	case GUILD_CHAR_DELETED: {
+		struct guild* g = inter_guild_fromsql(RBUFL(p,2));
+		if (g != NULL && g->member[0].account_id == (int)RBUFL(p,6) && g->member[0].char_id == (int)RBUFL(p,10))
+			mapif_parse_BreakGuild(0, g->guild_id); // its master
+		else
+			inter_guild_leave(RBUFL(p,2), RBUFL(p,6), RBUFL(p,10));
+		} break;
+	}
+}
+
+// [cread] A packet for a guild that is not in memory waits until the read pool has it (S. 2026-12-29), then runs as if it
+// came now. The packets of one guild keep their order.
+struct guild_packet { int fd; unsigned int conn; int id[2], state[2]; unsigned char p[1]; }; // state: 0 not asked for, 1 asked, 2 read, 3 failed
+
+static void guild_packet_go(struct guild_packet* w)
+{
+	int i;
+	for (i = 0; i < 2; i++)
+		if (w->id[i] > 0 && w->state[i] == 0 && idb_get(guild_db_, w->id[i]) == NULL) {
+			w->state[i] = 1;
+			cread_then(CREAD_GUILD, w->id[i], guild_packet_read, w);
+			return;
+		}
+	guild_absent_num = 0;
+	for (i = 0; i < 2; i++)
+		if (w->state[i] >= 2) {
+			guild_absent[guild_absent_num].id = w->id[i];
+			guild_absent[guild_absent_num++].failed = w->state[i] == 3;
+		}
+	// the map-server that sent it is gone: fd 0, what is written there is never sent
+	inter_guild_run(w->fd <= 0 || cread_conn_alive(w->fd, w->conn) ? w->fd : 0, w->p);
+	guild_absent_num = 0;
+	aFree(w);
+}
+
+static void guild_packet_read(int guild_id, int ok, void* arg)
+{
+	struct guild_packet* w = (struct guild_packet*)arg;
+	int i = w->state[1] == 1;
+	if (ok < 0) { // the server stops
+		aFree(w);
+		return;
+	}
+	w->state[i] = ok ? 2 : 3;
+	guild_packet_go(w);
+}
+
+static void guild_packet_take(int fd, int id1, int id2, int len, const unsigned char* p)
+{
+	struct guild_packet* w;
+	if (((id1 <= 0 || idb_get(guild_db_, id1)) && (id2 <= 0 || idb_get(guild_db_, id2))) || !cread_known(CREAD_GUILD)) {
+		inter_guild_run(fd, p);
+		return;
+	}
+	w = (struct guild_packet*)aCalloc(1, sizeof(struct guild_packet) + len);
+	w->fd = fd;
+	w->conn = fd > 0 ? cread_conn(fd) : 0;
+	w->id[0] = id1;
+	w->id[1] = id2 != id1 ? id2 : 0;
+	memcpy(w->p, p, len);
+	guild_packet_go(w);
+}
+
 int inter_guild_parse_frommap(int fd)
 {
+	int id1, id2 = 0, len;
 	RFIFOHEAD(fd);
 	switch(RFIFOW(fd,0)){
-	case 0x3030: mapif_parse_CreateGuild(fd,RFIFOL(fd,4),(char*)RFIFOP(fd,8),(struct guild_member *)RFIFOP(fd,32)); break;
-	case 0x3031: mapif_parse_GuildInfo(fd,RFIFOL(fd,2)); break;
-	case 0x3032: mapif_parse_GuildAddMember(fd,RFIFOL(fd,4),(struct guild_member *)RFIFOP(fd,8)); break;
-	case 0x3033: mapif_parse_GuildMasterChange(fd,RFIFOL(fd,4),(const char*)RFIFOP(fd,8),RFIFOW(fd,2)-8); break;
-	case 0x3034: mapif_parse_GuildLeave(fd,RFIFOL(fd,2),RFIFOL(fd,6),RFIFOL(fd,10),RFIFOB(fd,14),(const char*)RFIFOP(fd,15)); break;
-	case 0x3035: mapif_parse_GuildChangeMemberInfoShort(fd,RFIFOL(fd,2),RFIFOL(fd,6),RFIFOL(fd,10),RFIFOB(fd,14),RFIFOW(fd,15),RFIFOW(fd,17)); break;
-	case 0x3036: mapif_parse_BreakGuild(fd,RFIFOL(fd,2)); break;
-	case 0x3037: mapif_parse_GuildMessage(fd,RFIFOL(fd,4),RFIFOL(fd,8),(char*)RFIFOP(fd,12),RFIFOW(fd,2)-12); break;
-	case 0x3038: mapif_parse_GuildCheck(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10)); break;
-	case 0x3039: mapif_parse_GuildBasicInfoChange(fd,RFIFOL(fd,4),RFIFOW(fd,8),(const char*)RFIFOP(fd,10),RFIFOW(fd,2)-10); break;
-	case 0x303A: mapif_parse_GuildMemberInfoChange(fd,RFIFOL(fd,4),RFIFOL(fd,8),RFIFOL(fd,12),RFIFOW(fd,16),(const char*)RFIFOP(fd,18),RFIFOW(fd,2)-18); break;
-	case 0x303B: mapif_parse_GuildPosition(fd,RFIFOL(fd,4),RFIFOL(fd,8),(struct guild_position *)RFIFOP(fd,12)); break;
-	case 0x303C: mapif_parse_GuildSkillUp(fd,RFIFOL(fd,2),RFIFOL(fd,6),RFIFOL(fd,10),RFIFOL(fd,14)); break;
-	case 0x303D: mapif_parse_GuildAlliance(fd,RFIFOL(fd,2),RFIFOL(fd,6),RFIFOL(fd,10),RFIFOL(fd,14),RFIFOB(fd,18)); break;
-	case 0x303E: mapif_parse_GuildNotice(fd,RFIFOL(fd,2),(const char*)RFIFOP(fd,6),(const char*)RFIFOP(fd,66)); break;
-	case 0x303F: mapif_parse_GuildEmblem(fd,RFIFOW(fd,2)-12,RFIFOL(fd,4),RFIFOL(fd,8),(const char*)RFIFOP(fd,12)); break;
-	case 0x3040: mapif_parse_GuildCastleDataLoad(fd,RFIFOW(fd,2),RFIFOB(fd,4)); break;
-	case 0x3041: mapif_parse_GuildCastleDataSave(fd,RFIFOW(fd,2),RFIFOB(fd,4),RFIFOL(fd,5)); break;
-
+	case 0x3030: mapif_parse_CreateGuild(fd,RFIFOL(fd,4),(char*)RFIFOP(fd,8),(struct guild_member *)RFIFOP(fd,32)); return 1;
+	case 0x3037: mapif_parse_GuildMessage(fd,RFIFOL(fd,4),RFIFOL(fd,8),(char*)RFIFOP(fd,12),RFIFOW(fd,2)-12); return 1;
+	case 0x3038: mapif_parse_GuildCheck(fd, RFIFOL(fd,2), RFIFOL(fd,6), RFIFOL(fd,10)); return 1;
+	case 0x3040: mapif_parse_GuildCastleDataLoad(fd,RFIFOW(fd,2),RFIFOB(fd,4)); return 1;
+	case 0x3041: mapif_parse_GuildCastleDataSave(fd,RFIFOW(fd,2),RFIFOB(fd,4),RFIFOL(fd,5)); return 1;
+	case 0x3031: mapif_parse_GuildInfo(fd,RFIFOL(fd,2)); return 1; // it waits by itself
+	case 0x3032: case 0x3033: case 0x3039: case 0x303A: case 0x303B: case 0x303F:
+		id1 = RFIFOL(fd,4);
+		break;
+	case 0x303D:
+		id2 = RFIFOL(fd,6);
+	case 0x3034: case 0x3035: case 0x3036: case 0x303C: case 0x303E:
+		id1 = RFIFOL(fd,2);
+		break;
 	default:
 		return 0;
 	}
+	len = inter_check_length(fd, inter_recv_packet_length[RFIFOW(fd,0) - 0x3000]);
+	guild_packet_take(fd, id1, id2, len, RFIFOP(fd,0));
 	return 1;
+}
+
+// The character is deleted: its guild is broken if it was the master, else it leaves it. At once or when the guild has been read.
+void inter_guild_char_deleted(int guild_id, int account_id, int char_id)
+{
+	unsigned char p[14];
+	WBUFW(p,0) = GUILD_CHAR_DELETED;
+	WBUFL(p,2) = guild_id;
+	WBUFL(p,6) = account_id;
+	WBUFL(p,10) = char_id;
+	guild_packet_take(-1, guild_id, 0, sizeof(p), p);
 }
 
 int inter_guild_mapif_init(int fd)

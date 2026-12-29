@@ -86,6 +86,22 @@ MYSQL_RES* csql_select(struct csql* c, const char* file, int line)
 	return res;
 }
 
+int csql_insert_id(struct csql* c, const char* table, const char* id_column)
+{
+	unsigned long long id;
+	if (CSQL_QUERY(c))
+		return -1;
+	id = mysql_insert_id(c->h);
+	if (id > 0 && id <= INT_MAX)
+		return (int)id;
+	if (id > 0) {
+		sprintf(c->buf, "DELETE FROM `%s` WHERE `%s`='%llu'", table, id_column, id);
+		if (CSQL_QUERY(c))
+			return -1;
+	}
+	return 0;
+}
+
 // The transaction is tied to the connection it began on (thread id): a connection re-opened in between (the
 // game connection reconnects by itself) continues in autocommit mode, a partial save, so it counts as failed.
 int csql_tx_begin(struct csql* c)

@@ -171,19 +171,17 @@ static void rm_orphans(void)
 	}
 }
 
-static int char_rental_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+static void rm_run_all(void)
 {
 	char q[512];
 	MYSQL_RES* res;
 	MYSQL_ROW row;
 	struct rm_row rows[200];
 	int n = 0, i, batch = rm_batch > 0 && rm_batch <= 200 ? rm_batch : 50;
-	if (!rm_table || !rm_enabled)
-		return 0;
 	snprintf(q, sizeof(q), "SELECT `id`, `owner_char_id`, `renter_char_id`, `renter_account_id`, `nameid`, `price_day`, `deposit`, `tag`, `booked_until`"
 		" FROM `rental_listing` WHERE `status` = 1 AND `paid_until` <= '%u' ORDER BY `paid_until` LIMIT %d", (unsigned int)time(NULL), batch);
 	if (!sqlarc_query(&mysql_handle, q) || (res = mysql_store_result(&mysql_handle)) == NULL)
-		return 0;
+		return;
 	while ((row = mysql_fetch_row(res)) != NULL && n < batch) {
 		rows[n].id = atoi(row[0]); rows[n].owner = atoi(row[1]); rows[n].renter = atoi(row[2]); rows[n].renter_acc = atoi(row[3]);
 		rows[n].nameid = atoi(row[4]); rows[n].price = atoi(row[5]); rows[n].deposit = atoi(row[6]);
@@ -194,6 +192,18 @@ static int char_rental_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 	for (i = 0; i < n; i++)
 		rm_due(&rows[i]);
 	rm_orphans();
+}
+
+static int char_rental_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
+{
+	static int busy = 0;
+	char q[512];
+	if (!rm_table || !rm_enabled)
+		return 0;
+	snprintf(q, sizeof(q), "(SELECT 1 FROM `rental_listing` WHERE `status` = 1 AND `paid_until` <= '%u' LIMIT 1) UNION ALL"
+		" (SELECT 1 FROM `rental_listing` l LEFT JOIN `%s` c ON c.`char_id` = l.`owner_char_id` WHERE l.`status` = 0 AND c.`char_id` IS NULL LIMIT 1)",
+		(unsigned int)time(NULL), char_db);
+	cread_if_any(&busy, q, rm_run_all);
 	return 0;
 }
 
