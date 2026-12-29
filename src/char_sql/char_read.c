@@ -134,8 +134,9 @@ static void cread_lane_done(void* ctx)
 		return;
 	}
 	if ((newest = k->d.newest(j->kind, j->key)) != NULL) {
+		idb_remove(k->jobs, j->key); // first: who asks for it again while it is answered starts a new read
 		cread_answer(j, newest);
-		cread_drop(j);
+		cread_free(j);
 		return;
 	}
 	if (j->stale) { // changed while it was read, and the change is in the DB by now
@@ -152,13 +153,14 @@ static void cread_lane_done(void* ctx)
 			return;
 		}
 		ShowError("char_read: reading the %s of %d failed %d times, no answer: %s\n", k->d.name, j->key, j->tries, j->err);
+		idb_remove(k->jobs, j->key); // (as above)
 		for (i = 0; i < j->w_num; i++)
 			if (j->w[i].then)
 				j->w[i].then(j->key, 0, j->w[i].arg);
 			else if (k->d.failed && (j->w[i].fd == CREAD_NO_FD || session_isActive(j->w[i].fd)))
 				k->d.failed(j->w[i].fd, j->w[i].a, j->w[i].b, j->kind, j->key);
 		j->w_num = 0;
-		cread_drop(j);
+		cread_free(j);
 		return;
 	}
 	{
@@ -171,8 +173,9 @@ static void cread_lane_done(void* ctx)
 	}
 	if (k->d.loaded)
 		k->d.loaded(j->kind, j->key, j->data);
+	idb_remove(k->jobs, j->key); // (as above)
 	cread_answer(j, j->data);
-	cread_drop(j);
+	cread_free(j);
 }
 
 static int cread_retry_timer(int tid, t_tick tick, intptr_t id, intptr_t data)

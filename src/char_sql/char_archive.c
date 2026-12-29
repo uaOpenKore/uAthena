@@ -44,8 +44,8 @@
 
 extern char login_db[256];
 extern bool char_gm_read;
-extern int login_server_port;
-extern char login_server_ip[32], login_server_id[32], login_server_pw[32], login_server_db[32], default_codepage[32];
+extern int login_server_port, char_server_port;
+extern char char_server_ip[32], login_server_ip[32], login_server_id[32], login_server_pw[32], login_server_db[32], default_codepage[32];
 // The login database: the char-server's own login-DB connection when it reads the GM levels from it, else one
 // of the archive's own (the `login` table may be in another database).
 static MYSQL arc_login_mysql;
@@ -67,6 +67,7 @@ static int archive_interval = 60;   // seconds between runs
 static int archive_report_day = -1; // mode 1 reports once a day
 static bool login_has_created = false;
 static bool archive_ready = false;
+static bool archive_login_near = false; // the char database's user can read the login database too
 
 // Tables of the character database archived per character (WHERE char_id IN ...), and per account.
 static const char* char_tables[] = { NULL /*char*/, NULL /*inventory*/, NULL /*cart*/, NULL /*skill*/, NULL /*memo*/,
@@ -186,6 +187,14 @@ void char_archive_init(void)
 		ok &= sqlarc_query(LH, q);
 	}
 	archive_ready = ok != 0;
+	if (archive_ready && login_server_port == char_server_port && strcmp(login_server_ip, char_server_ip) == 0) {
+		snprintf(q, sizeof(q), "SELECT 1 FROM `%s`.`arc_%s` LIMIT 1", login_server_db, login_db);
+		if (mysql_query(&mysql_handle, q) == 0) {
+			MYSQL_RES* res = mysql_store_result(&mysql_handle);
+			archive_login_near = res != NULL;
+			mysql_free_result(res);
+		}
+	}
 	if (!archive_ready)
 		ShowError("[ARCHIVE] the archive tables could not be made: archiving and restoring are off.\n");
 	if (archive_ready && archive_mode > 0 && archive_days > 0) {
@@ -518,6 +527,17 @@ static void restore_free_name(const char* name, char* out, size_t size)
 		snprintf(base, sizeof(base) - 3, "%s", name);
 		snprintf(out, size, "%s_%d", base, i + 1);
 	}
+}
+
+int char_archive_waiting(MYSQL* conn, int account_id)
+{
+	char q[768];
+	if (!archive_ready)
+		return 0;
+	if (!archive_login_near)
+		return -1;
+	snprintf(q, sizeof(q), "SELECT COUNT(*) FROM `%s`.`arc_%s` WHERE `arc_new_aid` = '%d'", login_server_db, login_db, account_id);
+	return q_int(conn, q, -1);
 }
 
 void char_archive_restore(int account_id)

@@ -50,6 +50,8 @@ int mapif_guild_info(int fd,struct guild *g);
 int guild_break_sub(int key,void *data,va_list ap);
 int inter_guild_tosql(struct guild *g,int flag);
 static void guild_read_register(void);
+static int guild_char_is_online(int char_id, int guild_id);
+static int guild_char_is_offline(int char_id, int guild_id);
 static void guild_packet_take(int fd, int id1, int id2, int len, const unsigned char* p);
 int mapif_guild_created(int fd,int account_id,struct guild *g);
 
@@ -836,27 +838,103 @@ static void guild_char_online(struct guild* g, int char_id)
 	}
 }
 
-int inter_guild_CharOnline(int char_id, int guild_id) {
-   
-   struct guild *g;
-   
-	if (guild_id == -1) {
-		//Get guild_id from the database
-		sprintf (tmp_sql , "SELECT guild_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
-		if(guild_sql(tmp_sql) ) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			return 0;
-		}
+// [cread] Characters that went online or offline and are not in memory: their guild ids are asked for on the read pool, many
+// at once. (A map-server that connects again names everybody: each took a query and a wait for the queued writes, 3.5 ms,
+// S. 2026-12-29.) As long as one waits all the others wait behind it, so that the order stays.
+struct guild_seek { int num, max; struct guild_seek_char { int char_id, guild_id, online; } *c; };
+static struct guild_seek* seek_next = NULL;	// those that wait
+static int seek_runs = 0;
 
-		sql_res = mysql_store_result(&mysql_handle) ;
-		if(sql_res == NULL)
-			return 0; //Eh? No guild?
-		
-		sql_row = mysql_fetch_row(sql_res);
-		guild_id = sql_row?atoi(sql_row[0]):0;
-		mysql_free_result(sql_res);
+static void guild_seek_work(MYSQL* conn, void* ctx)
+{
+	struct guild_seek* s = (struct guild_seek*)ctx;
+	char q[8192];
+	int from, i, n;
+	if (conn == NULL)
+		return;
+	inter_write_sync_any(30); // [dbasync] the queued writes first
+	for (from = 0; from < s->num; from += 500) {
+		int end = min(from + 500, s->num);
+		MYSQL_RES* res;
+		MYSQL_ROW row;
+		n = snprintf(q, sizeof(q), "SELECT `char_id`,`guild_id` FROM `%s` WHERE `guild_id`<>'0' AND `char_id` IN (0", char_db);
+		for (i = from; i < end; i++)
+			if (s->c[i].guild_id == -1)
+				n += snprintf(q + n, sizeof(q) - n, ",%d", s->c[i].char_id);
+		snprintf(q + n, sizeof(q) - n, ")");
+		if (mysql_query(conn, q) || (res = mysql_store_result(conn)) == NULL) {
+			ShowSQL("DB error - %s\n", mysql_error(conn));
+			return;
+		}
+		while ((row = mysql_fetch_row(res)) != NULL)
+			for (n = atoi(row[0]), i = from; i < end; i++)
+				if (s->c[i].char_id == n && s->c[i].guild_id == -1)
+					s->c[i].guild_id = atoi(row[1]);
+		mysql_free_result(res);
 	}
+}
+
+static void guild_seek_start(void);
+static void guild_seek_done(void* ctx)
+{
+	struct guild_seek* s = (struct guild_seek*)ctx;
+	int i;
+	for (i = 0; i < s->num; i++)
+		if (s->c[i].guild_id > 0) {
+			if (s->c[i].online)
+				guild_char_is_online(s->c[i].char_id, s->c[i].guild_id);
+			else
+				guild_char_is_offline(s->c[i].char_id, s->c[i].guild_id);
+		}
+	aFree(s->c);
+	aFree(s);
+	seek_runs = 0;
+	if (seek_next != NULL)
+		guild_seek_start();
+}
+
+static void guild_seek_start(void)
+{
+	struct guild_seek* s = seek_next;
+	seek_next = NULL;
+	seek_runs = 1;
+	cread_task(CREAD_TASK_LOOKUP, s, guild_seek_work, guild_seek_done);
+}
+
+/// guild_id -1: not known. 1 = it waits.
+static int guild_seek(int char_id, int guild_id, int online)
+{
+	struct guild_seek* s = seek_next;
+	if (guild_id != -1 && !seek_runs)
+		return 0;
+	if (s == NULL)
+		s = seek_next = (struct guild_seek*)aCalloc(1, sizeof(struct guild_seek));
+	if (s->num == s->max) {
+		s->max = s->max ? s->max * 2 : 16;
+		RECREATE(s->c, struct guild_seek_char, s->max);
+	}
+	s->c[s->num].char_id = char_id;
+	s->c[s->num].guild_id = guild_id;
+	s->c[s->num++].online = online;
+	if (!seek_runs)
+		guild_seek_start();
+	return 1;
+}
+
+int inter_guild_CharOnline(int char_id, int guild_id)
+{
+	return guild_seek(char_id, guild_id, 1) ? 1 : guild_char_is_online(char_id, guild_id);
+}
+
+int inter_guild_CharOffline(int char_id, int guild_id)
+{
+	return guild_seek(char_id, guild_id, 0) ? 1 : guild_char_is_offline(char_id, guild_id);
+}
+
+static int guild_char_is_online(int char_id, int guild_id)
+{
+	struct guild *g;
+
 	if (guild_id == 0)
 		return 0; //No guild...
 	
@@ -890,26 +968,10 @@ static void guild_char_offline(struct guild* g, int char_id)
 		g->save_flag |= GS_REMOVE;
 }
 
-int inter_guild_CharOffline(int char_id, int guild_id) {
+static int guild_char_is_offline(int char_id, int guild_id)
+{
 	struct guild *g=NULL;
 
-	if (guild_id == -1) {
-		//Get guild_id from the database
-		sprintf (tmp_sql , "SELECT guild_id FROM `%s` WHERE char_id='%d'",char_db,char_id);
-		if(guild_sql(tmp_sql) ) {
-			ShowSQL("DB error - %s\n",mysql_error(&mysql_handle));
-			ShowDebug("at %s:%d - %s\n", __FILE__,__LINE__,tmp_sql);
-			return 0;
-		}
-
-		sql_res = mysql_store_result(&mysql_handle) ;
-		if(sql_res == NULL)
-			return 0; //Eh? No guild?
-		
-		sql_row = mysql_fetch_row(sql_res);
-		guild_id = sql_row?atoi(sql_row[0]):0;
-		mysql_free_result(sql_res);
-	}
 	if (guild_id == 0)
 		return 0; //No guild...
 	

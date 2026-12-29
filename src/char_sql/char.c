@@ -162,6 +162,7 @@ struct char_session_data{
 	t_tick auth_wait_tick; // [auth-queue] when char_auth_ok started holding this login because the account was still online (0 = not held)
 	int auth_wait_tid;           // [auth-queue] pending re-check of a held login (char_auth_wait_timer), INVALID_TIMER if none
 	unsigned authed : 1;         // [auth-queue] char_auth_ok let this login through (char list sent)
+	unsigned archive_checked : 1; // [archive] char_archive_restore has run for this login
 	unsigned char_load_pending : 1; // a char-select (0x66) load runs on the async lane: this session's next packets
 	                                // wait for it, in order, as with the old synchronous load (parse_char)
 	int save_sel_slot;           // [csave] slot+1 of a select held until the account's queued saves are written (0 = none)
@@ -170,7 +171,7 @@ struct char_session_data{
 	t_tick at_sel_tick;          // [autotrade] when that hold started
 };
 
-#define AUTH_FIFO_SIZE 256
+#define AUTH_FIFO_SIZE 8192 // who has selected a character and is not on its map-server yet (256 is little when everybody comes back at once)
 struct {
 	int account_id, char_id, login_id1, login_id2;
 	uint32 ip;
@@ -2264,7 +2265,7 @@ int mmo_char_tobuf(uint8* buf, struct mmo_charstatus* p)
 
 // [cread] The character list of a login: read on the read thread, the packets after it wait (S. 2026-12-27).
 struct char_list {
-	int account_id, num;
+	int account_id, num, archived; // archived: characters may have to come back first (char_archive_waiting)
 	struct { int char_id, slot, len; uint8 buf[108]; } c[MAX_CHARS];
 	struct mmo_charstatus cs;	// scratch
 };
@@ -2275,6 +2276,7 @@ static int char_list_work(struct csql* c, int kind, int account_id, void* data)
 	MYSQL_RES* res;
 	MYSQL_ROW row;
 	l->account_id = account_id;
+	l->archived = char_archive_waiting(c->h, account_id);
 	sprintf(c->buf, "SELECT " ACHAR_COLS " FROM `%s` WHERE `account_id` = '%d' AND `char_num` < '%d' ORDER BY `char_num`",
 		playlimit_on ? ",`play_minutes`,`play_date`" : "", char_db, account_id, MAX_CHARS);
 	if ((res = CSQL_SELECT(c)) == NULL)
@@ -2304,6 +2306,7 @@ static struct char_session_data* char_list_session(int fd, int login_id1, int ac
 	return sd;
 }
 
+static void mmo_char_send006b(int fd, struct char_session_data* sd);
 static void char_list_reply(int none, int fd, int login_id1, int kind, const void* data)
 {
 	const struct char_list* l = (const struct char_list*)data;
@@ -2312,6 +2315,12 @@ static void char_list_reply(int none, int fd, int login_id1, int kind, const voi
 
 	if (sd == NULL)
 		return;
+	if (l->archived && !sd->archive_checked) {
+		sd->archive_checked = 1;
+		char_archive_restore(sd->account_id); // [archive] an account just brought back from the archive gets its characters
+		mmo_char_send006b(fd, sd); // once more, with them
+		return;
+	}
 	if (save_log)
 		ShowInfo("Loading Char Data ("CL_BOLD"%d"CL_RESET")\n",sd->account_id);
 	WFIFOHEAD(fd,j + l->num*108); // or 106(!)
@@ -2568,7 +2577,6 @@ static void char_auth_ok(int fd, struct char_session_data *sd)
 		WFIFOL(login_fd,2) = sd->account_id;
 		WFIFOSET(login_fd,6);
 	}
-	char_archive_restore(sd->account_id); // [archive] an account just brought back from the archive gets its characters
 	// send characters to player
 	mmo_char_send006b(fd, sd);
 }
