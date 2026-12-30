@@ -120529,7 +120529,8 @@ No, I'll walk.	Nej, jeg går selv.
 Have a nice trip!	God tur!
 I can fully restore	Jeg kan helt genoprette
 your HP and SP.	din HP og SP.
-It costs 50 zeny.	Det koster 50 zeny.
+It costs 1000 zeny.	Det koster 1000 zeny.
+Heal (1000 zeny)	Helbred (1000 zeny)
 You do not have enough money.	Du har ikke penge nok.
 Done! You are fully healed.	Sådan! Du er helt helet.
 Hi there my friend,	Hej med dig, min ven,

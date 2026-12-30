@@ -25005,8 +25005,8 @@ No, I'll walk.	いや、歩いて行くよ。
 Have a nice trip!	良い旅を！
 I can fully restore	HPとSPを
 your HP and SP.	完全に回復できますよ。
-It costs 50 zeny.	料金は50 Zenyです。
-Heal (50 zeny)	ヒール（50 Zeny）
+It costs 1000 zeny.	料金は1000 Zenyです。
+Heal (1000 zeny)	ヒール（1000 Zeny）
 Done! You are fully healed.	完了です！完全に回復しました。
 Hi there my friend,	やあ、友よ。
 A while ago a very wise man taught me something.	少し前に、とても賢い人からあることを教わったんだ。

@@ -120756,8 +120756,8 @@ Have a nice trip!	Gute Reise!
 [Healer]	[Heiler]
 I can fully restore	Ich kann deine HP und SP
 your HP and SP.	vollständig wiederherstellen.
-It costs 50 zeny.	Das kostet 50 zeny.
-Heal (50 zeny)	Heilen (50 zeny)
+It costs 1000 zeny.	Das kostet 1000 zeny.
+Heal (1000 zeny)	Heilen (1000 zeny)
 You do not have enough money.	Du hast nicht genug Geld.
 Done! You are fully healed.	Fertig! Du bist vollständig geheilt.
 Hi there my friend,	Hallo, mein Freund,

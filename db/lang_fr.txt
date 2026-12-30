@@ -121416,8 +121416,8 @@ Have a nice trip!	Bon voyage !
 [Healer]	[Guérisseur]
 I can fully restore	Je peux restaurer entièrement
 your HP and SP.	tes HP et tes SP.
-It costs 50 zeny.	Ça coûte 50 zeny.
-Heal (50 zeny)	Soigner (50 zeny)
+It costs 1000 zeny.	Ça coûte 1000 zeny.
+Heal (1000 zeny)	Soigner (1000 zeny)
 You do not have enough money.	Tu n'as pas assez d'argent.
 Done! You are fully healed.	Et voilà ! Tu es complètement soigné.
 Hi there my friend,	Salut, mon ami,

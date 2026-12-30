@@ -26262,8 +26262,8 @@ Nah, Don't Try It On me	Нет, не пробуй на мне
 [Healer]	[Целитель]
 I can fully restore	Я могу полностью восстановить
 your HP and SP.	твои HP и SP.
-It costs 50 zeny.	Это стоит 50 zeny.
-Heal (50 zeny)	Вылечить (50 zeny)
+It costs 1000 zeny.	Это стоит 1000 zeny.
+Heal (1000 zeny)	Вылечить (1000 zeny)
 You do not have enough money.	У тебя не хватает денег.
 Done! You are fully healed.	Готово! Ты полностью здоров.
 ^ff0000[Fate Master]^000000	^ff0000[Мастер судьбы]^000000

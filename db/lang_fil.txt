@@ -120017,8 +120017,8 @@ Have a nice trip!	Maligayang paglalakbay!
 [Healer]	[Manggagamot]
 I can fully restore	Kaya kong ibalik nang buo
 your HP and SP.	ang HP at SP mo.
-It costs 50 zeny.	50 zeny ang bayad.
-Heal (50 zeny)	Magpagaling (50 zeny)
+It costs 1000 zeny.	1000 zeny ang bayad.
+Heal (1000 zeny)	Magpagaling (1000 zeny)
 You do not have enough money.	Kulang ang pera mo.
 Done! You are fully healed.	Tapos na! Lubos ka nang gumaling.
 Hi there my friend,	Kumusta, kaibigan,

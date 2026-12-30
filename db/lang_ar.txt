@@ -122467,8 +122467,8 @@ Have a nice trip!	رحلة سعيدة!
 [Healer]	[معالج]
 I can fully restore	أستطيع أن أستعيد لك
 your HP and SP.	الـ HP والـ SP بالكامل.
-It costs 50 zeny.	يكلّف ذلك 50 zeny.
-Heal (50 zeny)	علاج (50 zeny)
+It costs 1000 zeny.	يكلّف ذلك 1000 zeny.
+Heal (1000 zeny)	علاج (1000 zeny)
 You do not have enough money.	ليس لديك مال كافٍ.
 Done! You are fully healed.	تم! لقد شُفيت بالكامل.
 Hi there my friend,	أهلًا يا صديقي،

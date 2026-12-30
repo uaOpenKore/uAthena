@@ -25849,8 +25849,8 @@ No, I'll walk.	Tidak, aku jalan kaki saja.
 Have a nice trip!	Selamat jalan!
 I can fully restore	Aku bisa memulihkan sepenuhnya
 your HP and SP.	HP dan SP kamu.
-It costs 50 zeny.	Biayanya 50 Zeny.
-Heal (50 zeny)	Heal (50 Zeny)
+It costs 1000 zeny.	Biayanya 1000 Zeny.
+Heal (1000 zeny)	Heal (1000 Zeny)
 Done! You are fully healed.	Selesai! Kamu sudah pulih sepenuhnya.
 Hi there my friend,	Halo, temanku,
 A while ago a very wise man taught me something.	Beberapa waktu lalu seorang pria yang sangat bijak mengajariku sesuatu.
