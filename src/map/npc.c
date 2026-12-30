@@ -2586,7 +2586,8 @@ int npc_parse_mob(char* w1, char* w2, char* w3, char* w4)
 		return 1;
 	}
 	// [tkmission] this monster lives in the world, even when another map-server instance hosts the map
-	if (num > 0 && mobdb_checkid(class_)) {
+	// Not one that comes back after 10 minutes or more (the champions, S. 2026-12-30): 100 kills of it take days.
+	if (num > 0 && mob.delay1 < 600000 && mobdb_checkid(class_)) {
 		mob_set_spawned(class_);
 		mob_set_spawned_at(class_, mapindex_name2id(mapname), num); // [tkhint]
 	}

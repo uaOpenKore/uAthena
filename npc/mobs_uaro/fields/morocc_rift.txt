@@ -1,0 +1,13 @@
+// The rift of Morocc (the Continental Guard quest leads here), rAthena pre-renewal (S. 2026-12-30).
+moc_fild21,0,0,0,0	monster	Golem	1040,61,0,0,0
+moc_fild21,0,0,0,0	monster	Stalactic Golem	1278,46,0,0,0
+moc_fild21,0,0,0,0	monster	Lava Golem	1366,46,0,0,0
+moc_fild21,0,0,0,0	monster	Incarnation of Morocc	1918,46,30000,0,0
+moc_fild21,0,0,0,0	monster	Incarnation of Morocc	1919,46,30000,0,0
+moc_fild21,0,0,0,0	monster	Incarnation of Morocc	1920,46,30000,0,0
+moc_fild21,0,0,0,0	monster	Incarnation of Morocc	1921,34,30000,0,0
+moc_fild22,0,0,0,0	monster	Incarnation of Morocc	1918,60,30000,0,0
+moc_fild22,0,0,0,0	monster	Incarnation of Morocc	1919,60,30000,0,0
+moc_fild22,0,0,0,0	monster	Incarnation of Morocc	1920,60,30000,0,0
+moc_fild22,0,0,0,0	monster	Incarnation of Morocc	1921,25,30000,0,0
+moc_fild22,0,0,0,0	monster	Wounded Morocc	1917,1,43200000,0,0

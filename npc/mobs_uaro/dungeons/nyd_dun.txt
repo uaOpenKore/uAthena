@@ -1,0 +1,8 @@
+// Nidhoggur's cave under the roots in Splendide (quest 13.2 leads here), rAthena pre-renewal (S. 2026-12-30).
+// Rata and Duneyrr hit with a sixth / seventh of the original ATK (db/mob_db.txt): the original kills at a blow.
+nyd_dun01,0,0,0,0	monster	Draco	2013,40,0,0,0
+nyd_dun01,0,0,0,0	monster	Draco Egg	2014,10,0,0,0
+nyd_dun01,0,0,0,0	monster	Aqua Elemental	2016,20,0,0,0
+nyd_dun01,0,0,0,0	monster	Dark Pinguicula	2015,10,0,0,0
+nyd_dun01,0,0,0,0	monster	Rata	2017,2,900000,0,0
+nyd_dun01,0,0,0,0	monster	Duneyrr	2018,2,900000,0,0
