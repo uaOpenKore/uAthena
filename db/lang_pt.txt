@@ -25663,8 +25663,8 @@ No, I'll walk.	Não, eu vou a pé.
 Have a nice trip!	Tenha uma boa viagem!
 I can fully restore	Eu posso restaurar totalmente
 your HP and SP.	o seu HP e SP.
-It costs 50 zeny.	Custa 50 Zeny.
-Heal (50 zeny)	Curar (50 Zeny)
+It costs 1000 zeny.	Custa 1000 Zeny.
+Heal (1000 zeny)	Curar (1000 Zeny)
 Done! You are fully healed.	Pronto! Você está totalmente curado.
 Hi there my friend,	Olá, meu amigo,
 A while ago a very wise man taught me something.	Há um tempo, um homem muito sábio me ensinou uma coisa.

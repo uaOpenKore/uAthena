@@ -7,7 +7,7 @@
 //===== Compatible With: =====================================
 //= eAthena 0.1+;
 //===== Description: =========================================
-//= Healer NPC: a full heal of HP and SP for 50 zeny (S. 2026-11-29)
+//= Healer NPC: a full heal of HP and SP for 1000 zeny (like the inns, S. 2026-12-30)
 //===== Additional Comments: =================================
 //= 3.0 By massdriller, Changed and edited the script
 //= added other warp points of maps.
@@ -18,25 +18,25 @@
 
 prontera.gat,150,184,5	script	Healer#h1-1::Healer	742,{
 
-	// a full heal of HP and SP costs 50 zeny (S. 2026-11-29)
+	// a full heal of HP and SP costs 1000 zeny (like the inns, S. 2026-12-30)
 	if (#gl_lang == 1) {
 		mes "[Цілитель]";
 		mes "Я можу повністю відновити";
 		mes "твоє здоров'я та ману.";
-		mes "Це коштує 50 зені.";
+		mes "Це коштує 1000 зені.";
 	} else {
 		mes "[Healer]";
 		mes "I can fully restore";
 		mes "your HP and SP.";
-		mes "It costs 50 zeny.";
+		mes "It costs 1000 zeny.";
 	}
 	next;
 	if (#gl_lang == 1) {
-		if (select("Вилікуватися (50 зені):Ні, дякую") == 2) close;
+		if (select("Вилікуватися (1000 зені):Ні, дякую") == 2) close;
 	} else {
-		if (select("Heal (50 zeny):No thanks") == 2) close;
+		if (select("Heal (1000 zeny):No thanks") == 2) close;
 	}
-	if (Zeny < 50) {
+	if (Zeny < 1000) {
 		if (#gl_lang == 1) {
 			mes "[Цілитель]";
 			mes "У тебе недостатньо грошей.";
@@ -46,7 +46,7 @@ prontera.gat,150,184,5	script	Healer#h1-1::Healer	742,{
 		}
 		close;
 	}
-	set Zeny, Zeny - 50;
+	set Zeny, Zeny - 1000;
 	percentheal 100,100;
 	if (#gl_lang == 1) {
 		mes "[Цілитель]";

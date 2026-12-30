@@ -122437,8 +122437,8 @@ Have a nice trip!	ขอให้เดินทางโดยสวัสด�
 [Healer]	[ผู้รักษา]
 I can fully restore	ฉันฟื้นฟู HP และ SP
 your HP and SP.	ของคุณให้เต็มได้
-It costs 50 zeny.	ค่าบริการ 50 zeny
-Heal (50 zeny)	รักษา (50 zeny)
+It costs 1000 zeny.	ค่าบริการ 1000 zeny
+Heal (1000 zeny)	รักษา (1000 zeny)
 You do not have enough money.	คุณมีเงินไม่พอ
 Done! You are fully healed.	เสร็จแล้ว! คุณฟื้นฟูเต็มที่แล้ว
 Hi there my friend,	สวัสดีสหายข้า

@@ -120818,8 +120818,8 @@ Have a nice trip!	Sretan put!
 [Healer]	[Iscjelitelj]
 I can fully restore	Mogu potpuno obnoviti
 your HP and SP.	vaš HP i SP.
-It costs 50 zeny.	Stoji 50 zeny.
-Heal (50 zeny)	Liječenje (50 zeny)
+It costs 1000 zeny.	Stoji 1000 zeny.
+Heal (1000 zeny)	Liječenje (1000 zeny)
 You do not have enough money.	Nemate dovoljno novca.
 Done! You are fully healed.	Gotovo! Potpuno ste izliječeni.
 Hi there my friend,	Bok, prijatelju,

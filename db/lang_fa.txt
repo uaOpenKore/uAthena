@@ -122544,8 +122544,8 @@ Have a nice trip!	سفر خوبی داشته باشی!
 [Healer]	[درمانگر]
 I can fully restore	می‌توانم HP و SP تو را
 your HP and SP.	کاملاً بازیابی کنم.
-It costs 50 zeny.	50 zeny هزینه دارد.
-Heal (50 zeny)	درمان (50 zeny)
+It costs 1000 zeny.	1000 zeny هزینه دارد.
+Heal (1000 zeny)	درمان (1000 zeny)
 You do not have enough money.	پول کافی نداری.
 Done! You are fully healed.	تمام شد! کاملاً درمان شدی.
 Hi there my friend,	سلام دوست من،

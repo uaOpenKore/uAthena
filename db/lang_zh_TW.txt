@@ -25368,8 +25368,8 @@ No, I'll walk.	不用了，我自己走。
 Have a nice trip!	旅途愉快！
 I can fully restore	我能完全恢復
 your HP and SP.	你的 HP 和 SP。
-It costs 50 zeny.	費用是 50 zeny。
-Heal (50 zeny)	治療 (50 zeny)
+It costs 1000 zeny.	費用是 1000 zeny。
+Heal (1000 zeny)	治療 (1000 zeny)
 Done! You are fully healed.	完成了！你已完全恢復。
 Hi there my friend,	你好啊，我的朋友，
 A while ago a very wise man taught me something.	不久前一位非常睿智的人教了我一件事。

@@ -121828,8 +121828,8 @@ Have a nice trip!	Chúc bạn đi đường vui vẻ!
 [Healer]	[Người chữa trị]
 I can fully restore	Tôi có thể hồi phục hoàn toàn
 your HP and SP.	HP và SP của bạn.
-It costs 50 zeny.	Phí là 50 zeny.
-Heal (50 zeny)	Hồi phục (50 zeny)
+It costs 1000 zeny.	Phí là 1000 zeny.
+Heal (1000 zeny)	Hồi phục (1000 zeny)
 You do not have enough money.	Bạn không có đủ tiền.
 Done! You are fully healed.	Xong! Bạn đã được hồi phục hoàn toàn.
 Hi there my friend,	Chào anh bạn,

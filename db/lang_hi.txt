@@ -121924,8 +121924,8 @@ Have a nice trip!	आपका सफ़र अच्छा हो!
 [Healer]	[उपचारक]
 I can fully restore	मैं आपका HP और SP
 your HP and SP.	पूरी तरह भर सकता हूँ।
-It costs 50 zeny.	इसकी क़ीमत 50 zeny है।
-Heal (50 zeny)	इलाज (50 zeny)
+It costs 1000 zeny.	इसकी क़ीमत 1000 zeny है।
+Heal (1000 zeny)	इलाज (1000 zeny)
 You do not have enough money.	आपके पास काफ़ी पैसे नहीं हैं।
 Done! You are fully healed.	हो गया! आप पूरी तरह ठीक हो गए हैं।
 Hi there my friend,	अरे नमस्ते, मेरे दोस्त,

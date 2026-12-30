@@ -120581,8 +120581,8 @@ Have a nice trip!	Goede reis!
 [Healer]	[Genezer]
 I can fully restore	Ik kan je HP en SP
 your HP and SP.	volledig herstellen.
-It costs 50 zeny.	Het kost 50 zeny.
-Heal (50 zeny)	Genezen (50 zeny)
+It costs 1000 zeny.	Het kost 1000 zeny.
+Heal (1000 zeny)	Genezen (1000 zeny)
 You do not have enough money.	Je hebt niet genoeg geld.
 Done! You are fully healed.	Klaar! Je bent helemaal genezen.
 Hi there my friend,	Hallo daar, mijn vriend,

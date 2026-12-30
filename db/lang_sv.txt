@@ -120909,8 +120909,8 @@ Have a nice trip!	Trevlig resa!
 [Healer]	[Helare]
 I can fully restore	Jag kan helt återställa
 your HP and SP.	dina HP och SP.
-It costs 50 zeny.	Det kostar 50 zeny.
-Heal (50 zeny)	Hela (50 zeny)
+It costs 1000 zeny.	Det kostar 1000 zeny.
+Heal (1000 zeny)	Hela (1000 zeny)
 You do not have enough money.	Du har inte tillräckligt med pengar.
 Done! You are fully healed.	Klart! Du är helt återställd.
 Hi there my friend,	Hej där, min vän,

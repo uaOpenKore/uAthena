@@ -22435,8 +22435,8 @@ No, I'll walk.	아니요, 걸어갈게요.
 Have a nice trip!	즐거운 여행 되세요!
 I can fully restore	HP와 SP를
 your HP and SP.	완전히 회복시켜 드릴 수 있어요.
-It costs 50 zeny.	비용은 50 Zeny예요.
-Heal (50 zeny)	회복 (50 Zeny)
+It costs 1000 zeny.	비용은 1000 Zeny예요.
+Heal (1000 zeny)	회복 (1000 Zeny)
 Done! You are fully healed.	다 됐어요! 완전히 회복되었습니다.
 Hi there my friend,	안녕, 친구!
 A while ago a very wise man taught me something.	얼마 전에 아주 현명한 분이 내게 한 가지를 가르쳐 주셨어.
