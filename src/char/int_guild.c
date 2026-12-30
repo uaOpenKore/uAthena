@@ -1211,6 +1211,8 @@ int mapif_parse_GuildMemberInfoChange(int fd, int guild_id, int account_id, int 
 	}
 	switch(type) {
 	case GMI_POSITION:	// E
+		if (*((int *)data) < 0 || *((int *)data) >= MAX_GUILDPOSITION || (*((int *)data) == 0) != (i == 0))
+			return 0; // out of range, or position 0: it is the master's, and his only
 		g->member[i].position = *((int *)data);
 		break;
 	case GMI_EXP:	// EXP
