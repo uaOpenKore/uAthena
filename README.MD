@@ -30,7 +30,7 @@ https://uaro.kiev.ua
 
 - The setting of Ragnarok Online, implemented through uAthena, allows content expansion by partial and/or full backporting from eAthena.
 
-- uAthena is distributed under the GNU/GPL version 3 license (June 29, 2007); the license text is available in the `LICENSE` file. It began under GNU/GPL version 2 (June 1991, the `LICENCE` file), the license of the eAthena commit `22841458a136811b550d3efcd1e3dffe52358505` from 2006-04-06 (forking point), and moved to version 3 with later updates.
+- uAthena is distributed under the GNU/GPL version 3 license (June 29, 2007); the license text is available in the `LICENSE` file (`LICENCE`, the name the source files refer to, is the same text). It began under GNU/GPL version 2 (June 1991), the license of the eAthena commit `22841458a136811b550d3efcd1e3dffe52358505` from 2006-04-06 (forking point), and moved to version 3 with later updates.
 
     If a backport involves code and/or content distributed under a different license, that segment will adhere to the terms of its respective license. Should the license of a code segment override the main code license, this action unconditionally applies to the corresponding code/content segment.
 
