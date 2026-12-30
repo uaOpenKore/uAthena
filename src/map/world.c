@@ -889,10 +889,11 @@ static void cores_load(t_tick now, int* load)
 	balance_at = now;
 }
 
-/// Gives the least busy core one map of the busiest one: the map that brings the two closest to each other.
+/// Gives the least busy core one map of the busiest one: the map that brings the two closest to each other. Never the
+/// busiest map of that core: it stays, the smaller ones leave, until it has the core for itself.
 static bool cores_balance_one(t_tick now, int* load)
 {
-	int c, w, best = 0, from = 0, to = 0, gap;
+	int c, w, best = 0, top = 0, from = 0, to = 0, gap;
 
 	for (c = 1; c < cores_num(); c++) {
 		if (load[c] > load[from]) from = c;
@@ -902,7 +903,10 @@ static bool cores_balance_one(t_tick now, int* load)
 	if (gap < map_cores_balance * 100)
 		return false;
 	for (w = 1; w <= map_num; w++)
-		if (cores_of_world[w] == from && core_map[w].load > 0 && core_map[w].load < gap && load[to] + core_map[w].load < BALANCE_TARGET * 100
+		if (cores_of_world[w] == from && (top == 0 || core_map[w].load > core_map[top].load))
+			top = w;
+	for (w = 1; w <= map_num; w++)
+		if (cores_of_world[w] == from && w != top && core_map[w].load > 0 && core_map[w].load < gap && load[to] + core_map[w].load < BALANCE_TARGET * 100
 			&& (core_map[w].moved == 0 || DIFF_TICK(now, core_map[w].moved) > BALANCE_REST_MS)
 			&& (best == 0 || abs(gap - 2 * core_map[w].load) < abs(gap - 2 * core_map[best].load)))
 			best = w;
