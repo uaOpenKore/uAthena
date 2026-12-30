@@ -3361,7 +3361,7 @@ Your respawn point	Seu ponto de retorno
 has been saved.	foi salvo.
 please come again.	volte sempre.
 I'm sorry, but the service charge	Sinto muito, mas a taxa de serviço
-is 5,000 zeny. Please make sure	é de 5.000 Zeny. Por favor, certifique-se
+is 1,000 zeny. Please make sure	é de 1.000 Zeny. Por favor, certifique-se
 that you have enough money to check	de que você tenha dinheiro suficiente para se
 in next time, okay?	hospedar da próxima vez, certo?
 enjoy your rest~	aproveite o seu descanso~
@@ -25664,7 +25664,9 @@ Have a nice trip!	Tenha uma boa viagem!
 I can fully restore	Eu posso restaurar totalmente
 your HP and SP.	o seu HP e SP.
 It costs 1000 zeny.	Custa 1000 Zeny.
+It costs 5000 zeny.	Custa 5000 Zeny.
 Heal (1000 zeny)	Curar (1000 Zeny)
+Heal (5000 zeny)	Curar (5000 Zeny)
 Done! You are fully healed.	Pronto! Você está totalmente curado.
 Hi there my friend,	Olá, meu amigo,
 A while ago a very wise man taught me something.	Há um tempo, um homem muito sábio me ensinou uma coisa.

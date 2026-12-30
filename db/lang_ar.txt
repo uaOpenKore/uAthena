@@ -8207,7 +8207,7 @@ Your respawn point	نقطة عودتك
 has been saved.	تم حفظها.
 please come again.	عد إلينا من فضلك.
 I'm sorry, but the service charge	عذرًا، لكن رسوم الخدمة
-is 5,000 zeny. Please make sure	هي 5,000 zeny. تأكد من فضلك
+is 1,000 zeny. Please make sure	هي 1,000 zeny. تأكد من فضلك
 that you have enough money to check	من أن لديك مالًا كافيًا للنزول
 in next time, okay?	عندنا في المرة القادمة، حسنًا؟
 enjoy your rest~	استمتع براحتك~
@@ -122468,7 +122468,9 @@ Have a nice trip!	رحلة سعيدة!
 I can fully restore	أستطيع أن أستعيد لك
 your HP and SP.	الـ HP والـ SP بالكامل.
 It costs 1000 zeny.	يكلّف ذلك 1000 zeny.
+It costs 5000 zeny.	يكلّف ذلك 5000 zeny.
 Heal (1000 zeny)	علاج (1000 zeny)
+Heal (5000 zeny)	علاج (5000 zeny)
 You do not have enough money.	ليس لديك مال كافٍ.
 Done! You are fully healed.	تم! لقد شُفيت بالكامل.
 Hi there my friend,	أهلًا يا صديقي،
