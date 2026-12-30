@@ -122559,12 +122559,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	Novi
 [Blessing Master]	[Majstor blagoslova]
 I will grant you power!	Dat ću ti moć!
 Just trust me.	Samo mi vjeruj.
-Receive the blessing (249 zeny)	Primi blagoslov (249 zeny)
-The spirit of your class (299 zeny)	Duh tvoje klase (299 zeny)
-The blessing costs 249 zeny.	Blagoslov košta 249 zeny.
+Receive the blessing (2490 zeny)	Primi blagoslov (2490 zeny)
+The spirit of your class (2990 zeny)	Duh tvoje klase (2990 zeny)
+The blessing costs 2490 zeny.	Blagoslov košta 2490 zeny.
 Done! Good luck on your journey!	Gotovo! Sretno na putu!
 There is no spirit for your class.	Za tvoju klasu nema duha.
-The spirit costs 299 zeny.	Duh košta 299 zeny.
+The spirit costs 2990 zeny.	Duh košta 2990 zeny.
 Done! The spirit is with you.	Gotovo! Duh je s tobom.
 [Mail Service]	[Poštanska služba]
 The postal service welcomes you.	Poštanska služba želi Vam dobrodošlicu.

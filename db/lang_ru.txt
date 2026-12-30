@@ -3,12 +3,12 @@
 [Blessing Master]	[Мастер благословений]
 I will grant you power!	Я дарую тебе силу!
 Just trust me.	Просто доверься мне.
-Receive the blessing (249 zeny)	Получить благословение (249 zeny)
-The spirit of your class (299 zeny)	Дух твоей профессии (299 zeny)
-The blessing costs 249 zeny.	Благословение стоит 249 zeny.
+Receive the blessing (2490 zeny)	Получить благословение (2490 zeny)
+The spirit of your class (2990 zeny)	Дух твоей профессии (2990 zeny)
+The blessing costs 2490 zeny.	Благословение стоит 2490 zeny.
 Done! Good luck on your journey!	Готово! Удачи в пути!
 There is no spirit for your class.	Для твоей профессии духа нет.
-The spirit costs 299 zeny.	Дух стоит 299 zeny.
+The spirit costs 2990 zeny.	Дух стоит 2990 zeny.
 Done! The spirit is with you.	Готово! Дух с тобой.
 [Merchant]	[Торговец]
 Go away, I don't know you!	Уходи, я тебя не знаю!

@@ -123597,12 +123597,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	Ki�
 [Blessing Master]	[Bậc thầy Ban phước]
 I will grant you power!	Tôi sẽ ban cho bạn sức mạnh!
 Just trust me.	Cứ tin tôi đi.
-Receive the blessing (249 zeny)	Nhận phước lành (249 zeny)
-The spirit of your class (299 zeny)	Linh hồn của nghề bạn (299 zeny)
-The blessing costs 249 zeny.	Phước lành có giá 249 zeny.
+Receive the blessing (2490 zeny)	Nhận phước lành (2490 zeny)
+The spirit of your class (2990 zeny)	Linh hồn của nghề bạn (2990 zeny)
+The blessing costs 2490 zeny.	Phước lành có giá 2490 zeny.
 Done! Good luck on your journey!	Xong! Chúc bạn lên đường may mắn!
 There is no spirit for your class.	Không có linh hồn cho nghề của bạn.
-The spirit costs 299 zeny.	Linh hồn có giá 299 zeny.
+The spirit costs 2990 zeny.	Linh hồn có giá 2990 zeny.
 Done! The spirit is with you.	Xong! Linh hồn đang ở bên bạn.
 [Mail Service]	[Dịch vụ thư tín]
 The postal service welcomes you.	Dịch vụ bưu chính xin chào mừng quý khách.

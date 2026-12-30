@@ -124181,12 +124181,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	ผ�
 [Blessing Master]	[ปรมาจารย์แห่งพร]
 I will grant you power!	ข้าจะมอบพลังให้เจ้า!
 Just trust me.	เชื่อใจข้าเถอะ
-Receive the blessing (249 zeny)	รับพร (249 zeny)
-The spirit of your class (299 zeny)	วิญญาณแห่งอาชีพของเจ้า (299 zeny)
-The blessing costs 249 zeny.	พรมีค่าใช้จ่าย 249 zeny
+Receive the blessing (2490 zeny)	รับพร (2490 zeny)
+The spirit of your class (2990 zeny)	วิญญาณแห่งอาชีพของเจ้า (2990 zeny)
+The blessing costs 2490 zeny.	พรมีค่าใช้จ่าย 2490 zeny
 Done! Good luck on your journey!	เรียบร้อย! ขอให้โชคดีในการเดินทาง!
 There is no spirit for your class.	ไม่มีวิญญาณสำหรับอาชีพของเจ้า
-The spirit costs 299 zeny.	วิญญาณมีค่าใช้จ่าย 299 zeny
+The spirit costs 2990 zeny.	วิญญาณมีค่าใช้จ่าย 2990 zeny
 Done! The spirit is with you.	เรียบร้อย! วิญญาณสถิตกับเจ้าแล้ว
 [Mail Service]	[บริการไปรษณีย์]
 The postal service welcomes you.	บริการไปรษณีย์ยินดีต้อนรับ

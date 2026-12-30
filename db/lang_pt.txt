@@ -1039,12 +1039,12 @@ Zeny: ^00AA00%s^000000	Zeny: ^00AA00%s^000000
 [Item Spawner]	[Gerador de Itens]
 I will grant you power!	Eu lhe concederei poder!
 Just trust me.	Apenas confie em mim.
-Receive the blessing (249 zeny)	Receber a bênção (249 Zeny)
-The spirit of your class (299 zeny)	O espírito da sua classe (299 Zeny)
-The blessing costs 249 zeny.	A bênção custa 249 Zeny.
+Receive the blessing (2490 zeny)	Receber a bênção (2490 Zeny)
+The spirit of your class (2990 zeny)	O espírito da sua classe (2990 Zeny)
+The blessing costs 2490 zeny.	A bênção custa 2490 Zeny.
 Done! Good luck on your journey!	Pronto! Boa sorte na sua jornada!
 There is no spirit for your class.	Não há espírito para a sua classe.
-The spirit costs 299 zeny.	O espírito custa 299 Zeny.
+The spirit costs 2990 zeny.	O espírito custa 2990 Zeny.
 Done! The spirit is with you.	Pronto! O espírito está com você.
 [Mail Service]	[Serviço de Correio]
 The postal service welcomes you.	O serviço postal dá as boas-vindas a você.

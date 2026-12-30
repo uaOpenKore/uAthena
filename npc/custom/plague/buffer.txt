@@ -11,26 +11,26 @@ prontera,190,181,5	script	Blessing Master#ua_en::BlessingMaster	862,{
 	}
 	next;
 
-	// the blessing costs 249 zeny, the spirit of the character's class 299 (S. 2026-11-29)
+	// the blessing costs 2490 zeny, the spirit of the character's class 2990 (S. 2026-12-30)
 	if (#gl_lang == 1)
-		set .@m, select("Отримати благословення (249 зені):Дух твоєї професії (299 зені):Піти");
+		set .@m, select("Отримати благословення (2490 зені):Дух твоєї професії (2990 зені):Піти");
 	else
-		set .@m, select("Receive the blessing (249 zeny):The spirit of your class (299 zeny):Leave");
+		set .@m, select("Receive the blessing (2490 zeny):The spirit of your class (2990 zeny):Leave");
 	if (.@m == 3) close;
 	if (.@m == 2) goto L_Spirit;
-	if (Zeny < 249) {
+	if (Zeny < 2490) {
 		if (#gl_lang == 1) {
 			mes "[Майстер Благословень]";
-			mes "Благословення коштує 249 зені.";
+			mes "Благословення коштує 2490 зені.";
 			mes "У тебе недостатньо грошей.";
 		} else {
 			mes "[Blessing Master]";
-			mes "The blessing costs 249 zeny.";
+			mes "The blessing costs 2490 zeny.";
 			mes "You do not have enough money.";
 		}
 		close;
 	}
-	set Zeny, Zeny - 249;
+	set Zeny, Zeny - 2490;
 
 	// Ефекти та накладання бафів (однаково для обох мов)
 	specialeffect2 514;
@@ -105,19 +105,19 @@ L_Spirit:
 		}
 		close;
 	}
-	if (Zeny < 299) {
+	if (Zeny < 2990) {
 		if (#gl_lang == 1) {
 			mes "[Майстер Благословень]";
-			mes "Дух коштує 299 зені.";
+			mes "Дух коштує 2990 зені.";
 			mes "У тебе недостатньо грошей.";
 		} else {
 			mes "[Blessing Master]";
-			mes "The spirit costs 299 zeny.";
+			mes "The spirit costs 2990 zeny.";
 			mes "You do not have enough money.";
 		}
 		close;
 	}
-	set Zeny, Zeny - 299;
+	set Zeny, Zeny - 2990;
 	skilleffect .@sp, 5;
 	sc_start4 SC_SPIRIT, 600000, 5, .@sp, 0, 0;
 	if (#gl_lang == 1) {

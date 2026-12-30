@@ -122257,12 +122257,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	Den 
 [Blessing Master]	[Velsignelsesmester]
 I will grant you power!	Jeg vil give dig kraft!
 Just trust me.	Bare stol på mig.
-Receive the blessing (249 zeny)	Modtag velsignelsen (249 zeny)
-The spirit of your class (299 zeny)	Din klasses ånd (299 zeny)
-The blessing costs 249 zeny.	Velsignelsen koster 249 zeny.
+Receive the blessing (2490 zeny)	Modtag velsignelsen (2490 zeny)
+The spirit of your class (2990 zeny)	Din klasses ånd (2990 zeny)
+The blessing costs 2490 zeny.	Velsignelsen koster 2490 zeny.
 Done! Good luck on your journey!	Færdig! Held og lykke på din rejse!
 There is no spirit for your class.	Der er ingen ånd til din klasse.
-The spirit costs 299 zeny.	Ånden koster 299 zeny.
+The spirit costs 2990 zeny.	Ånden koster 2990 zeny.
 Done! The spirit is with you.	Færdig! Ånden er med dig.
 [Mail Service]	[Posttjenesten]
 The postal service welcomes you.	Postvæsenet byder dig velkommen.

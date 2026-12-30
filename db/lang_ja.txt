@@ -1428,12 +1428,12 @@ Zeny: ^00AA00%s^000000	Zeny：^00AA00%s^000000
 [Sorceress]	[魔女]
 I will grant you power!	お主に力を授けよう！
 Just trust me.	私を信じなさい。
-Receive the blessing (249 zeny)	祝福を受ける (249 Zeny)
-The spirit of your class (299 zeny)	職業の精霊 (299 Zeny)
-The blessing costs 249 zeny.	祝福には249 Zenyかかります。
+Receive the blessing (2490 zeny)	祝福を受ける (2490 Zeny)
+The spirit of your class (2990 zeny)	職業の精霊 (2990 Zeny)
+The blessing costs 2490 zeny.	祝福には2490 Zenyかかります。
 Done! Good luck on your journey!	完了です！旅の無事をお祈りします！
 There is no spirit for your class.	あなたの職業に対応する精霊はいません。
-The spirit costs 299 zeny.	精霊には299 Zenyかかります。
+The spirit costs 2990 zeny.	精霊には2990 Zenyかかります。
 Done! The spirit is with you.	完了です！精霊があなたとともにあります。
 [Mail Service]	[郵便サービス]
 The postal service welcomes you.	郵便サービスへようこそ。

@@ -123660,12 +123660,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	^00F
 [Blessing Master]	[आशीर्वाद के उस्ताद]
 I will grant you power!	मैं तुम्हें शक्ति दूँगा!
 Just trust me.	बस मुझ पर भरोसा करो।
-Receive the blessing (249 zeny)	आशीर्वाद लेना (249 zeny)
-The spirit of your class (299 zeny)	तुम्हारी क्लास की आत्मा (299 zeny)
-The blessing costs 249 zeny.	आशीर्वाद की कीमत 249 zeny है।
+Receive the blessing (2490 zeny)	आशीर्वाद लेना (2490 zeny)
+The spirit of your class (2990 zeny)	तुम्हारी क्लास की आत्मा (2990 zeny)
+The blessing costs 2490 zeny.	आशीर्वाद की कीमत 2490 zeny है।
 Done! Good luck on your journey!	हो गया! सफ़र के लिए शुभकामनाएँ!
 There is no spirit for your class.	तुम्हारी क्लास के लिए कोई आत्मा नहीं है।
-The spirit costs 299 zeny.	आत्मा की कीमत 299 zeny है।
+The spirit costs 2990 zeny.	आत्मा की कीमत 2990 zeny है।
 Done! The spirit is with you.	हो गया! आत्मा तुम्हारे साथ है।
 [Mail Service]	[डाक सेवा]
 The postal service welcomes you.	डाक सेवा में आपका स्वागत है।

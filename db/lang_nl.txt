@@ -122311,12 +122311,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	De n
 [Blessing Master]	[Zegenmeester]
 I will grant you power!	Ik zal je kracht schenken!
 Just trust me.	Vertrouw me maar.
-Receive the blessing (249 zeny)	De zegen ontvangen (249 zeny)
-The spirit of your class (299 zeny)	De geest van je klasse (299 zeny)
-The blessing costs 249 zeny.	De zegen kost 249 zeny.
+Receive the blessing (2490 zeny)	De zegen ontvangen (2490 zeny)
+The spirit of your class (2990 zeny)	De geest van je klasse (2990 zeny)
+The blessing costs 2490 zeny.	De zegen kost 2490 zeny.
 Done! Good luck on your journey!	Klaar! Veel succes op je reis!
 There is no spirit for your class.	Er is geen geest voor jouw klasse.
-The spirit costs 299 zeny.	De geest kost 299 zeny.
+The spirit costs 2990 zeny.	De geest kost 2990 zeny.
 Done! The spirit is with you.	Klaar! De geest is met je.
 [Mail Service]	[Postdienst]
 The postal service welcomes you.	De postdienst heet je welkom.

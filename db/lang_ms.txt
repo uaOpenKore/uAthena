@@ -1055,12 +1055,12 @@ Zeny: ^00AA00%s^000000	Zeny: ^00AA00%s^000000
 [Item Spawner]	[Pemunculan Item]
 I will grant you power!	Akan kuberikan kamu kekuatan!
 Just trust me.	Percayalah padaku.
-Receive the blessing (249 zeny)	Terima berkah (249 Zeny)
-The spirit of your class (299 zeny)	Roh job kamu (299 Zeny)
-The blessing costs 249 zeny.	Berkah ini berharga 249 Zeny.
+Receive the blessing (2490 zeny)	Terima berkah (2490 Zeny)
+The spirit of your class (2990 zeny)	Roh job kamu (2990 Zeny)
+The blessing costs 2490 zeny.	Berkah ini berharga 2490 Zeny.
 Done! Good luck on your journey!	Selesai! Semoga sukses di perjalananmu!
 There is no spirit for your class.	Tidak ada roh untuk job kamu.
-The spirit costs 299 zeny.	Roh ini berharga 299 Zeny.
+The spirit costs 2990 zeny.	Roh ini berharga 2990 Zeny.
 Done! The spirit is with you.	Selesai! Roh itu menyertaimu.
 [Mail Service]	[Layanan Pos]
 The postal service welcomes you.	Layanan pos menyambut Anda.

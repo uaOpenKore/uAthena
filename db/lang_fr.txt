@@ -123158,12 +123158,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	Le n
 [Blessing Master]	[Maître des Bénédictions]
 I will grant you power!	Je vais t'accorder un pouvoir !
 Just trust me.	Fais-moi confiance.
-Receive the blessing (249 zeny)	Recevoir la bénédiction (249 zeny)
-The spirit of your class (299 zeny)	L'esprit de ta classe (299 zeny)
-The blessing costs 249 zeny.	La bénédiction coûte 249 zeny.
+Receive the blessing (2490 zeny)	Recevoir la bénédiction (2490 zeny)
+The spirit of your class (2990 zeny)	L'esprit de ta classe (2990 zeny)
+The blessing costs 2490 zeny.	La bénédiction coûte 2490 zeny.
 Done! Good luck on your journey!	C'est fait ! Bonne chance pour ton voyage !
 There is no spirit for your class.	Il n'y a pas d'esprit pour ta classe.
-The spirit costs 299 zeny.	L'esprit coûte 299 zeny.
+The spirit costs 2990 zeny.	L'esprit coûte 2990 zeny.
 Done! The spirit is with you.	C'est fait ! L'esprit est avec toi.
 [Mail Service]	[Service postal]
 The postal service welcomes you.	La poste vous souhaite la bienvenue.

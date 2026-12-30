@@ -1051,12 +1051,12 @@ Zeny: ^00AA00%s^000000	Zeny: ^00AA00%s^000000
 [Item Spawner]	[아이템 생성기]
 I will grant you power!	그대에게 힘을 주겠노라!
 Just trust me.	그냥 나를 믿게.
-Receive the blessing (249 zeny)	축복 받기 (249 Zeny)
-The spirit of your class (299 zeny)	직업의 정령 (299 Zeny)
-The blessing costs 249 zeny.	축복에는 249 Zeny가 필요하네.
+Receive the blessing (2490 zeny)	축복 받기 (2490 Zeny)
+The spirit of your class (2990 zeny)	직업의 정령 (2990 Zeny)
+The blessing costs 2490 zeny.	축복에는 2490 Zeny가 필요하네.
 Done! Good luck on your journey!	됐네! 여행길에 행운이 함께하길!
 There is no spirit for your class.	그대의 직업에 맞는 정령이 없네.
-The spirit costs 299 zeny.	정령에는 299 Zeny가 필요하네.
+The spirit costs 2990 zeny.	정령에는 2990 Zeny가 필요하네.
 Done! The spirit is with you.	됐네! 정령이 그대와 함께하네.
 [Mail Service]	[우편 서비스]
 The postal service welcomes you.	우편 서비스에 오신 것을 환영합니다.

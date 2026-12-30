@@ -124316,12 +124316,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	سب
 [Blessing Master]	[استاد برکت]
 I will grant you power!	به تو نیرو می‌بخشم!
 Just trust me.	فقط به من اعتماد کن.
-Receive the blessing (249 zeny)	دریافت برکت (249 zeny)
-The spirit of your class (299 zeny)	روح کلاس تو (299 zeny)
-The blessing costs 249 zeny.	برکت 249 zeny هزینه دارد.
+Receive the blessing (2490 zeny)	دریافت برکت (2490 zeny)
+The spirit of your class (2990 zeny)	روح کلاس تو (2990 zeny)
+The blessing costs 2490 zeny.	برکت 2490 zeny هزینه دارد.
 Done! Good luck on your journey!	تمام شد! سفر خوش!
 There is no spirit for your class.	برای کلاس تو روحی وجود ندارد.
-The spirit costs 299 zeny.	روح 299 zeny هزینه دارد.
+The spirit costs 2990 zeny.	روح 2990 zeny هزینه دارد.
 Done! The spirit is with you.	تمام شد! روح با توست.
 [Mail Service]	[سرویس پست]
 The postal service welcomes you.	سرویس پست به شما خوش‌آمد می‌گوید.
