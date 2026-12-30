@@ -72,6 +72,19 @@ int main(void)
 	d = hit(&marked, 1, 25);
 	CHECK(a == 25 && b == 25 && c == 25 && d == 25, "wrong element in a row: 25% every hit, the mob never heals");
 
+	// --- the element a marked monster shows (ratios by attack element: neutral, water, earth, fire, wind, poison,
+	//     holy, dark, ghost, undead) ---
+	{
+		const int water1[10]  = { 100, 25, 100, 50, 175, 100, 75, 75, 100, 100 };
+		const int neutral1[10] = { 100, 100, 100, 100, 100, 100, 100, 100, 25, 100 };
+		const int undead4[10] = { 100, 25, 25, 200, 25, -100, 200, 0, 175, 0 };
+		const int ghost1[10]  = { 25, 100, 100, 100, 100, 100, 75, 75, 125, 100 };
+		CHECK(elemark_weakest(water1, 10) == 4, "Water 1 is weakest to Wind");
+		CHECK(elemark_weakest(neutral1, 10) == 0, "Neutral has nothing above 100%: no colour");
+		CHECK(elemark_weakest(undead4, 10) == 6, "Undead 4, Fire = Holy 200%: Holy, as the lower Undead levels");
+		CHECK(elemark_weakest(ghost1, 10) == 8, "Ghost 1 is weakest to Ghost");
+	}
+
 	printf("%s (%d failure%s)\n", failures ? "FAILED" : "ALL PASSED", failures, failures == 1 ? "" : "s");
 	return failures ? 1 : 0;
 }

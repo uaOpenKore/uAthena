@@ -3420,6 +3420,8 @@ void status_calc_bl(struct block_list *bl, unsigned long flag)
 	if(flag&SCB_DEF_ELE) {
 		status->def_ele = status_calc_element(bl, sc, b_status->def_ele);
 		status->ele_lv = status_calc_element_lv(bl, sc, b_status->ele_lv);
+		if (bl->type == BL_MOB && ((TBL_MOB*)bl)->state.elemark)
+			battle_elemark_show((TBL_MOB*)bl); // [elemark] weakest to another element now
 	}
 
 	if(flag&SCB_MODE)

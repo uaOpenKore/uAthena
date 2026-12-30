@@ -28,4 +28,16 @@ static inline int elemark_after_hit(int marked, int landed, int weak)
 	return weak ? 1 : 0;
 }
 
+// The element a marked monster is weakest to (S. 2026-12-30: BornRok dyes the monster in its colour), from the ratios
+// (%) of the n attack elements on it. 0: none passes above 100%, so the mark has nothing to double. Equal ones: the
+// later (only Undead 4, Fire = Holy: Holy, as on the lower Undead levels).
+static inline int elemark_weakest(const int* ratio, int n)
+{
+	int i, best = 0, top = 100;
+	for (i = 1; i < n; i++)
+		if (ratio[i] > 100 && ratio[i] >= top)
+			best = i, top = ratio[i];
+	return best;
+}
+
 #endif /* _ELEMARK_H_ */
