@@ -8160,7 +8160,7 @@ Your respawn point	Ton point de réapparition
 has been saved.	a été enregistré.
 please come again.	reviens nous voir.
 I'm sorry, but the service charge	Je suis désolé, mais les frais
-is 5,000 zeny. Please make sure	de service sont de 5,000 zeny. Assure-toi
+is 1,000 zeny. Please make sure	de service sont de 1,000 zeny. Assure-toi
 that you have enough money to check	d'avoir assez d'argent pour t'installer
 in next time, okay?	la prochaine fois, d'accord ?
 enjoy your rest~	repose-toi bien~
@@ -121417,7 +121417,9 @@ Have a nice trip!	Bon voyage !
 I can fully restore	Je peux restaurer entièrement
 your HP and SP.	tes HP et tes SP.
 It costs 1000 zeny.	Ça coûte 1000 zeny.
+It costs 5000 zeny.	Ça coûte 5000 zeny.
 Heal (1000 zeny)	Soigner (1000 zeny)
+Heal (5000 zeny)	Soigner (5000 zeny)
 You do not have enough money.	Tu n'as pas assez d'argent.
 Done! You are fully healed.	Et voilà ! Tu es complètement soigné.
 Hi there my friend,	Salut, mon ami,

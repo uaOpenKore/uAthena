@@ -8112,7 +8112,7 @@ Your respawn point	Điểm hồi sinh của quý khách
 has been saved.	đã được lưu.
 please come again.	xin mời quý khách lại đến.
 I'm sorry, but the service charge	Xin lỗi, nhưng phí dịch vụ
-is 5,000 zeny. Please make sure	là 5,000 zeny. Lần sau quý khách
+is 1,000 zeny. Please make sure	là 1,000 zeny. Lần sau quý khách
 that you have enough money to check	nhớ mang đủ tiền để nhận
 in next time, okay?	phòng nhé, được không ạ?
 enjoy your rest~	chúc quý khách nghỉ ngơi vui vẻ~
@@ -121829,7 +121829,9 @@ Have a nice trip!	Chúc bạn đi đường vui vẻ!
 I can fully restore	Tôi có thể hồi phục hoàn toàn
 your HP and SP.	HP và SP của bạn.
 It costs 1000 zeny.	Phí là 1000 zeny.
+It costs 5000 zeny.	Phí là 5000 zeny.
 Heal (1000 zeny)	Hồi phục (1000 zeny)
+Heal (5000 zeny)	Hồi phục (5000 zeny)
 You do not have enough money.	Bạn không có đủ tiền.
 Done! You are fully healed.	Xong! Bạn đã được hồi phục hoàn toàn.
 Hi there my friend,	Chào anh bạn,

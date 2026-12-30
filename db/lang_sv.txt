@@ -8075,7 +8075,7 @@ Your respawn point	Din sparpunkt
 has been saved.	har sparats.
 please come again.	välkommen tillbaka.
 I'm sorry, but the service charge	Tyvärr är serviceavgiften
-is 5,000 zeny. Please make sure	5,000 zeny. Se till
+is 1,000 zeny. Please make sure	1,000 zeny. Se till
 that you have enough money to check	att du har tillräckligt med pengar när du checkar
 in next time, okay?	in nästa gång, okej?
 enjoy your rest~	vila gott~
@@ -120910,7 +120910,9 @@ Have a nice trip!	Trevlig resa!
 I can fully restore	Jag kan helt återställa
 your HP and SP.	dina HP och SP.
 It costs 1000 zeny.	Det kostar 1000 zeny.
+It costs 5000 zeny.	Det kostar 5000 zeny.
 Heal (1000 zeny)	Hela (1000 zeny)
+Heal (5000 zeny)	Hela (5000 zeny)
 You do not have enough money.	Du har inte tillräckligt med pengar.
 Done! You are fully healed.	Klart! Du är helt återställd.
 Hi there my friend,	Hej där, min vän,

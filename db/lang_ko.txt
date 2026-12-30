@@ -2915,7 +2915,7 @@ Your respawn point	리스폰 지점이
 has been saved.	저장되었습니다.
 please come again.	또 이용해 주세요.
 I'm sorry, but the service charge	죄송합니다만, 이용 요금은
-is 5,000 zeny. Please make sure	5,000 Zeny입니다. 다음에
+is 1,000 zeny. Please make sure	1,000 Zeny입니다. 다음에
 that you have enough money to check	이용하실 때는 충분한 돈을
 in next time, okay?	준비해 주세요, 알겠죠?
 enjoy your rest~	편안히 쉬세요~
@@ -22436,7 +22436,9 @@ Have a nice trip!	즐거운 여행 되세요!
 I can fully restore	HP와 SP를
 your HP and SP.	완전히 회복시켜 드릴 수 있어요.
 It costs 1000 zeny.	비용은 1000 Zeny예요.
+It costs 5000 zeny.	비용은 5000 Zeny예요.
 Heal (1000 zeny)	회복 (1000 Zeny)
+Heal (5000 zeny)	회복 (5000 Zeny)
 Done! You are fully healed.	다 됐어요! 완전히 회복되었습니다.
 Hi there my friend,	안녕, 친구!
 A while ago a very wise man taught me something.	얼마 전에 아주 현명한 분이 내게 한 가지를 가르쳐 주셨어.

@@ -3383,7 +3383,7 @@ Your respawn point	Save Point kamu
 has been saved.	sudah disimpan.
 please come again.	silakan datang lagi.
 I'm sorry, but the service charge	Maaf, tapi biaya layanannya
-is 5,000 zeny. Please make sure	5.000 Zeny. Pastikan kamu
+is 1,000 zeny. Please make sure	1.000 Zeny. Pastikan kamu
 that you have enough money to check	punya cukup uang untuk menginap
 in next time, okay?	lain kali, ya?
 enjoy your rest~	selamat beristirahat~
@@ -25850,7 +25850,9 @@ Have a nice trip!	Selamat jalan!
 I can fully restore	Aku bisa memulihkan sepenuhnya
 your HP and SP.	HP dan SP kamu.
 It costs 1000 zeny.	Biayanya 1000 Zeny.
+It costs 5000 zeny.	Biayanya 5000 Zeny.
 Heal (1000 zeny)	Heal (1000 Zeny)
+Heal (5000 zeny)	Heal (5000 Zeny)
 Done! You are fully healed.	Selesai! Kamu sudah pulih sepenuhnya.
 Hi there my friend,	Halo, temanku,
 A while ago a very wise man taught me something.	Beberapa waktu lalu seorang pria yang sangat bijak mengajariku sesuatu.

@@ -3736,7 +3736,7 @@ Your respawn point	リスポーン地点を
 has been saved.	保存しました。
 please come again.	またお越しください。
 I'm sorry, but the service charge	申し訳ございませんが、サービス料金は
-is 5,000 zeny. Please make sure	5,000 Zenyです。次回ご利用になる際は
+is 1,000 zeny. Please make sure	1,000 Zenyです。次回ご利用になる際は
 that you have enough money to check	十分なお金をお持ちかどうか
 in next time, okay?	ご確認くださいね。
 enjoy your rest~	ごゆっくりお休みください～
@@ -25006,7 +25006,9 @@ Have a nice trip!	良い旅を！
 I can fully restore	HPとSPを
 your HP and SP.	完全に回復できますよ。
 It costs 1000 zeny.	料金は1000 Zenyです。
+It costs 5000 zeny.	料金は5000 Zenyです。
 Heal (1000 zeny)	ヒール（1000 Zeny）
+Heal (5000 zeny)	ヒール（5000 Zeny）
 Done! You are fully healed.	完了です！完全に回復しました。
 Hi there my friend,	やあ、友よ。
 A while ago a very wise man taught me something.	少し前に、とても賢い人からあることを教わったんだ。

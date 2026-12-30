@@ -8047,7 +8047,7 @@ Your respawn point	Dein Rückkehrpunkt
 has been saved.	wurde gespeichert.
 please come again.	bitte komm wieder.
 I'm sorry, but the service charge	Tut mir leid, aber die Servicegebühr
-is 5,000 zeny. Please make sure	beträgt 5,000 zeny. Bitte sorg dafür,
+is 1,000 zeny. Please make sure	beträgt 1,000 zeny. Bitte sorg dafür,
 that you have enough money to check	dass du beim nächsten Einchecken genug
 in next time, okay?	Geld hast, okay?
 enjoy your rest~	genieß deine Ruhe~
@@ -120757,7 +120757,9 @@ Have a nice trip!	Gute Reise!
 I can fully restore	Ich kann deine HP und SP
 your HP and SP.	vollständig wiederherstellen.
 It costs 1000 zeny.	Das kostet 1000 zeny.
+It costs 5000 zeny.	Das kostet 5000 zeny.
 Heal (1000 zeny)	Heilen (1000 zeny)
+Heal (5000 zeny)	Heilen (5000 zeny)
 You do not have enough money.	Du hast nicht genug Geld.
 Done! You are fully healed.	Fertig! Du bist vollständig geheilt.
 Hi there my friend,	Hallo, mein Freund,

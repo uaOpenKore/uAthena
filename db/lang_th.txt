@@ -8207,7 +8207,7 @@ Your respawn point	จุดเกิดใหม่ของคุณ
 has been saved.	ถูกบันทึกเรียบร้อยแล้ว
 please come again.	แวะมาอีกนะคะ
 I'm sorry, but the service charge	ขออภัยค่ะ แต่ค่าบริการ
-is 5,000 zeny. Please make sure	คือ 5,000 zeny กรุณาตรวจดูให้แน่ใจ
+is 1,000 zeny. Please make sure	คือ 1,000 zeny กรุณาตรวจดูให้แน่ใจ
 that you have enough money to check	ว่าคุณมีเงินพอสำหรับเข้าพัก
 in next time, okay?	ในครั้งหน้านะคะ
 enjoy your rest~	พักผ่อนให้สบายนะคะ~
@@ -122438,7 +122438,9 @@ Have a nice trip!	ขอให้เดินทางโดยสวัสด�
 I can fully restore	ฉันฟื้นฟู HP และ SP
 your HP and SP.	ของคุณให้เต็มได้
 It costs 1000 zeny.	ค่าบริการ 1000 zeny
+It costs 5000 zeny.	ค่าบริการ 5000 zeny
 Heal (1000 zeny)	รักษา (1000 zeny)
+Heal (5000 zeny)	รักษา (5000 zeny)
 You do not have enough money.	คุณมีเงินไม่พอ
 Done! You are fully healed.	เสร็จแล้ว! คุณฟื้นฟูเต็มที่แล้ว
 Hi there my friend,	สวัสดีสหายข้า

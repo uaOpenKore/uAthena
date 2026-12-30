@@ -2298,7 +2298,7 @@ Your respawn point	Ваша точка возрождения
 has been saved.	сохранена.
 please come again.	приходите ещё.
 I'm sorry, but the service charge	Извините, но плата за услугу
-is 5,000 zeny. Please make sure	5,000 zeny. Пожалуйста, в следующий раз
+is 1,000 zeny. Please make sure	1,000 zeny. Пожалуйста, в следующий раз
 that you have enough money to check	имейте достаточно денег, чтобы
 in next time, okay?	заселиться, хорошо?
 enjoy your rest~	хорошего отдыха~
@@ -26263,7 +26263,9 @@ Nah, Don't Try It On me	Нет, не пробуй на мне
 I can fully restore	Я могу полностью восстановить
 your HP and SP.	твои HP и SP.
 It costs 1000 zeny.	Это стоит 1000 zeny.
+It costs 5000 zeny.	Это стоит 5000 zeny.
 Heal (1000 zeny)	Вылечить (1000 zeny)
+Heal (5000 zeny)	Вылечить (5000 zeny)
 You do not have enough money.	У тебя не хватает денег.
 Done! You are fully healed.	Готово! Ты полностью здоров.
 ^ff0000[Fate Master]^000000	^ff0000[Мастер судьбы]^000000

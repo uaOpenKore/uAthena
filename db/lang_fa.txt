@@ -8206,7 +8206,7 @@ Your respawn point	نقطه‌ی بازگشت تو
 has been saved.	ذخیره شد.
 please come again.	لطفاً باز هم بیایید.
 I'm sorry, but the service charge	متأسفم، ولی هزینه‌ی خدمات
-is 5,000 zeny. Please make sure	5,000 zeny است. لطفاً دفعه‌ی بعد
+is 1,000 zeny. Please make sure	1,000 zeny است. لطفاً دفعه‌ی بعد
 that you have enough money to check	مطمئن شوید که برای اقامت
 in next time, okay?	پول کافی دارید، باشد؟
 enjoy your rest~	از استراحتتان لذت ببرید~
@@ -122545,7 +122545,9 @@ Have a nice trip!	سفر خوبی داشته باشی!
 I can fully restore	می‌توانم HP و SP تو را
 your HP and SP.	کاملاً بازیابی کنم.
 It costs 1000 zeny.	1000 zeny هزینه دارد.
+It costs 5000 zeny.	5000 zeny هزینه دارد.
 Heal (1000 zeny)	درمان (1000 zeny)
+Heal (5000 zeny)	درمان (5000 zeny)
 You do not have enough money.	پول کافی نداری.
 Done! You are fully healed.	تمام شد! کاملاً درمان شدی.
 Hi there my friend,	سلام دوست من،

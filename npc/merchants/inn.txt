@@ -155,12 +155,12 @@ function	script	F_InnMaid	{
 		if(Zeny < 1000){
 			if (#gl_lang == 1) {
 				mes "На жаль, вартість послуги";
-				mes "становить 5,000 грн. Будь ласка,";
+				mes "становить 1,000 грн. Будь ласка,";
 				mes "заходьте, коли матимете достатньо";
 				mes "коштів.";
 			} else {
 				mes "I'm sorry, but the service charge";
-				mes "is 5,000 zeny. Please make sure";
+				mes "is 1,000 zeny. Please make sure";
 				mes "that you have enough money to check";
 				mes "in next time, okay?";
 			}
