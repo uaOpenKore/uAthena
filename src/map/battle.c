@@ -293,6 +293,26 @@ int battle_attr_fix(struct block_list *src, struct block_list *target, int damag
 }
 
 /*==========================================
+ * [elemark] BornRok dyes a marked monster in the colour of the element it is weakest to (S. 2026-12-30). Called when
+ * the mark or the monster's own element changes (frozen: Water, stone: Earth); sends only what is new.
+ *------------------------------------------*/
+void battle_elemark_show(struct mob_data *md)
+{
+	int ele = 0;
+
+	if (md->state.elemark && md->status.def_ele < ELE_MAX && md->status.ele_lv >= 1 && md->status.ele_lv <= 4) {
+		int i, ratio[ELE_MAX];
+		for (i = 0; i < ELE_MAX; i++)
+			ratio[i] = attr_fix_table[md->status.ele_lv-1][i][md->status.def_ele];
+		ele = elemark_weakest(ratio, ELE_MAX);
+	}
+	if (md->state.elemark_ele == (unsigned)ele)
+		return;
+	md->state.elemark_ele = ele;
+	clif_elemark(md);
+}
+
+/*==========================================
  * [elemark] After a player's hit on a monster: mark the monster (a landed hit whose main element passed
  * below 100%) or use its mark up (any landed hit), by the elemark.h rules. Called once per hit right after
  * its damage is calculated -- in battle_calc_attack before a zero-damage skill hit is turned into a miss,
@@ -307,6 +327,7 @@ static void battle_elemark_hit(struct block_list *src, struct block_list *target
 		return;
 	was = md->state.elemark;
 	md->state.elemark = elemark_after_hit(was, d->dmg_lv == ATK_DEF, d->ele_weak);
+	battle_elemark_show(md);
 	// "!" over the monster when it gets marked (S.: "эмоция - это хорошо"), unless this hit kills it
 	if (!was && md->state.elemark && battle_config.element_mark_emotion >= 0 &&
 		d->damage + d->damage2 < status_get_hp(target))

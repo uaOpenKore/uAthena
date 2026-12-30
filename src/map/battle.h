@@ -31,6 +31,7 @@ int battle_calc_return_damage(struct block_list *bl, int *damage, int direct, in
 void battle_drain(struct map_session_data *sd, struct block_list *tbl, int rdamage, int ldamage, int race, int boss);
 
 int battle_attr_fix(struct block_list *src, struct block_list *target, int damage,int atk_elem,int def_type, int def_lv);
+void battle_elemark_show(struct mob_data *md); // [elemark] tells BornRok the element a marked monster is weakest to
 
 // [streak] «Натиск»: a weapon skill the player uses opens a window around its resolution (skill.c). spend=1 when
 // the skill is used (it spends the streak), 0 for its delayed hits. Returns 1 when a window was opened.

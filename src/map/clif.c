@@ -1509,6 +1509,37 @@ int clif_weather(int m)
 	return 0;
 }
 
+/// [elemark] 0x7b03 <gid>.L <element>.B (7, BornRok 0.0.1035+): the marked monster is weakest to this element (1 water,
+/// 2 earth, 3 fire, 4 wind, 5 poison, 6 holy, 7 dark, 8 ghost, 9 undead) and is drawn in its colour; 0 = no mark or
+/// no such element. Other clients never get it.
+#define BRK_ELEMARK_BUILD 1035
+static void clif_elemark_to(struct map_session_data* sd, struct mob_data* md)
+{
+	int fd = sd->fd;
+	if (sd->bornrok_build < BRK_ELEMARK_BUILD || fd <= 0 || session[fd] == NULL || session[fd]->eof)
+		return;
+	WFIFOHEAD(fd,7);
+	WFIFOW(fd,0) = 0x7b03;
+	WFIFOL(fd,2) = md->bl.id;
+	WFIFOB(fd,6) = md->state.elemark_ele;
+	WFIFOSET(fd,7);
+}
+
+static int clif_elemark_sub(struct block_list* bl, va_list ap)
+{
+	clif_elemark_to((struct map_session_data*)bl, va_arg(ap, struct mob_data*));
+	return 0;
+}
+
+/// To everybody who sees the monster.
+void clif_elemark(struct mob_data* md)
+{
+	if (md->bl.prev == NULL)
+		return;
+	map_foreachinareaPC(clif_elemark_sub, md->bl.m, md->bl.x-AREA_SIZE, md->bl.y-AREA_SIZE,
+		md->bl.x+AREA_SIZE, md->bl.y+AREA_SIZE, md);
+}
+
 int clif_spawn(struct block_list *bl)
 {
 	unsigned char buf[128];
@@ -1613,7 +1644,9 @@ int clif_spawn(struct block_list *bl)
 			else if(md->special_state.size==1)
 				clif_specialeffect(&md->bl,421,AREA);
 		}
-	break;
+		if (((TBL_MOB*)bl)->state.elemark_ele)
+			clif_elemark((TBL_MOB*)bl); // [elemark] a marked monster that teleported
+		break;
 	case BL_PET:
 		if (vd->head_bottom)
 			clif_pet_equip_area((TBL_PET*)bl); // needed to display pet equip properly
@@ -4270,6 +4303,8 @@ void clif_getareachar_unit(struct map_session_data* sd,struct block_list *bl)
 				clif_specialeffect(bl,423,AREA);
 			else if(md->special_state.size==1)
 				clif_specialeffect(bl,421,AREA);
+			if (md->state.elemark_ele)
+				clif_elemark_to(sd, md); // [elemark]
 		}
 		break;
 	case BL_PET:
