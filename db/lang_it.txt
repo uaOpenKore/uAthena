@@ -1042,12 +1042,12 @@ Zeny: ^00AA00%s^000000	Zeny: ^00AA00%s^000000
 [Sorceress]	[Stregona]
 I will grant you power!	Ti concederò potere!
 Just trust me.	Fidati di me.
-Receive the blessing (249 zeny)	Ricevi la benedizione (249 zeny)
-The spirit of your class (299 zeny)	Lo spirito della tua classe (299 zeny)
-The blessing costs 249 zeny.	La benedizione costa 249 zeny.
+Receive the blessing (2490 zeny)	Ricevi la benedizione (2490 zeny)
+The spirit of your class (2990 zeny)	Lo spirito della tua classe (2990 zeny)
+The blessing costs 2490 zeny.	La benedizione costa 2490 zeny.
 Done! Good luck on your journey!	Fatto! Buona fortuna per il tuo viaggio!
 There is no spirit for your class.	Non esiste uno spirito per la tua classe.
-The spirit costs 299 zeny.	Lo spirito costa 299 zeny.
+The spirit costs 2990 zeny.	Lo spirito costa 2990 zeny.
 Done! The spirit is with you.	Fatto! Lo spirito è con te.
 [Mail Service]	[Servizio Postale]
 The postal service welcomes you.	Il servizio postale ti dà il benvenuto.

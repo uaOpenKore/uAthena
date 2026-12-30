@@ -121768,12 +121768,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	Mata
 [Blessing Master]	[Maestro ng Blessing]
 I will grant you power!	Bibigyan kita ng kapangyarihan!
 Just trust me.	Magtiwala ka lang sa akin.
-Receive the blessing (249 zeny)	Tanggapin ang blessing (249 zeny)
-The spirit of your class (299 zeny)	Ang espiritu ng class mo (299 zeny)
-The blessing costs 249 zeny.	249 zeny ang halaga ng blessing.
+Receive the blessing (2490 zeny)	Tanggapin ang blessing (2490 zeny)
+The spirit of your class (2990 zeny)	Ang espiritu ng class mo (2990 zeny)
+The blessing costs 2490 zeny.	2490 zeny ang halaga ng blessing.
 Done! Good luck on your journey!	Tapos na! Suwertehin ka sana sa paglalakbay mo!
 There is no spirit for your class.	Walang espiritu para sa class mo.
-The spirit costs 299 zeny.	299 zeny ang halaga ng espiritu.
+The spirit costs 2990 zeny.	2990 zeny ang halaga ng espiritu.
 Done! The spirit is with you.	Tapos na! Sumasaiyo na ang espiritu.
 [Mail Service]	[Serbisyo ng Koreo]
 The postal service welcomes you.	Malugod po kayong tinatanggap ng serbisyo ng koreo.

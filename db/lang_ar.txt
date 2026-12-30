@@ -124221,12 +124221,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	تم
 [Blessing Master]	[سيد البركات]
 I will grant you power!	سأمنحك القوة!
 Just trust me.	فقط ثق بي.
-Receive the blessing (249 zeny)	الحصول على البركة (249 zeny)
-The spirit of your class (299 zeny)	روح مهنتك (299 zeny)
-The blessing costs 249 zeny.	تكلفة البركة 249 zeny.
+Receive the blessing (2490 zeny)	الحصول على البركة (2490 zeny)
+The spirit of your class (2990 zeny)	روح مهنتك (2990 zeny)
+The blessing costs 2490 zeny.	تكلفة البركة 2490 zeny.
 Done! Good luck on your journey!	تم! حظًا موفقًا في رحلتك!
 There is no spirit for your class.	لا توجد روح لمهنتك.
-The spirit costs 299 zeny.	تكلفة الروح 299 zeny.
+The spirit costs 2990 zeny.	تكلفة الروح 2990 zeny.
 Done! The spirit is with you.	تم! الروح معك.
 [Mail Service]	[خدمة البريد]
 The postal service welcomes you.	ترحب بك خدمة البريد.

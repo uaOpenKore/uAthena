@@ -1027,12 +1027,12 @@ Name: %s | BLvl: %d | Job: %s (Lvl: %d) | HP: %d/%d | SP: %d/%d	名稱：%s | �
 [Sorceress]	[女巫]
 I will grant you power!	我會賜予你力量！
 Just trust me.	相信我就對了。
-Receive the blessing (249 zeny)	接受祝福（249 zeny）
-The spirit of your class (299 zeny)	你職業的靈魂（299 zeny）
-The blessing costs 249 zeny.	祝福需要 249 zeny。
+Receive the blessing (2490 zeny)	接受祝福（2490 zeny）
+The spirit of your class (2990 zeny)	你職業的靈魂（2990 zeny）
+The blessing costs 2490 zeny.	祝福需要 2490 zeny。
 Done! Good luck on your journey!	完成了！祝你旅途順利！
 There is no spirit for your class.	你的職業沒有對應的靈魂。
-The spirit costs 299 zeny.	靈魂需要 299 zeny。
+The spirit costs 2990 zeny.	靈魂需要 2990 zeny。
 Done! The spirit is with you.	完成了！靈魂與你同在。
 [Mail Service]	[郵政服務]
 The postal service welcomes you.	郵政服務歡迎你。

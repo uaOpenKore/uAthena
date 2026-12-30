@@ -122487,12 +122487,12 @@ New style for ^00FF00%s^000000 has been successfully bound to your essence!	Der 
 [Blessing Master]	[Segensmeister]
 I will grant you power!	Ich werde dir Macht verleihen!
 Just trust me.	Vertrau mir einfach.
-Receive the blessing (249 zeny)	Den Segen empfangen (249 zeny)
-The spirit of your class (299 zeny)	Der Geist deiner Klasse (299 zeny)
-The blessing costs 249 zeny.	Der Segen kostet 249 zeny.
+Receive the blessing (2490 zeny)	Den Segen empfangen (2490 zeny)
+The spirit of your class (2990 zeny)	Der Geist deiner Klasse (2990 zeny)
+The blessing costs 2490 zeny.	Der Segen kostet 2490 zeny.
 Done! Good luck on your journey!	Fertig! Viel Glück auf deiner Reise!
 There is no spirit for your class.	Für deine Klasse gibt es keinen Geist.
-The spirit costs 299 zeny.	Der Geist kostet 299 zeny.
+The spirit costs 2990 zeny.	Der Geist kostet 2990 zeny.
 Done! The spirit is with you.	Fertig! Der Geist ist mit dir.
 [Mail Service]	[Postdienst]
 The postal service welcomes you.	Der Postdienst heißt dich willkommen.
