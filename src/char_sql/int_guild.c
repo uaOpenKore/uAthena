@@ -422,6 +422,7 @@ static MYSQL_RES* guild_result(struct csql* c)
 static int guild_load_core(struct csql* c, int guild_id, struct guild* g, int* capacity)
 {
 	int i;
+	char t_master[NAME_LENGTH*2];
 	char * pstr, * pEmblemData;
 	MYSQL_RES* sql_res;
 	MYSQL_ROW sql_row;
@@ -491,8 +492,10 @@ static int guild_load_core(struct csql* c, int guild_id, struct guild* g, int* c
 	mysql_free_result(sql_res);
 
 	//printf("- Read guild_member %d from sql \n",guild_id);
+	// member[0] is the master everywhere: by name, since other members may have been given position 0 too
+	jstrescapecpy(t_master, g->master);
 	sprintf(c->buf,"SELECT `guild_id`,`account_id`,`char_id`,`hair`,`hair_color`,`gender`,`class`,`lv`,`exp`,`exp_payper`,`online`,`position`,`rsv1`,`rsv2`,`name` "
-		"FROM `%s` WHERE `guild_id`='%d'  ORDER BY `position`", guild_member_db, guild_id);
+		"FROM `%s` WHERE `guild_id`='%d'  ORDER BY `name`<>'%s', `position`", guild_member_db, guild_id, t_master);
 	//printf("  %s\n",c->buf);
 	if (CSQL_QUERY(c))
 		return -1;
@@ -1877,6 +1880,8 @@ int mapif_parse_GuildMemberInfoChange(int fd,int guild_id,int account_id,int cha
 			//Untrusted (client-controlled): a bad position is later used as a
 			//g->position[] subscript on the map side -> reject out-of-range.
 			if( pos < 0 || pos >= MAX_GUILDPOSITION )
+				break;
+			if( (pos == 0) != (i == 0) ) // position 0 is the master's, and his only
 				break;
 			g->member[i].position=pos;
 			g->member[i].modified = GS_MEMBER_MODIFIED;
