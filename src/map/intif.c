@@ -1039,11 +1039,8 @@ int intif_parse_LoadStorage(int fd)
 	struct map_session_data *sd;
 
 	sd=map_id2sd( RFIFOL(fd,4) );
-	if(sd==NULL){
-		if(battle_config.error_log)
-			ShowError("intif_parse_LoadStorage: user not found %d\n",RFIFOL(fd,4));
-		return 1;
-	}
+	if(sd==NULL)
+		return 1; // The player left while the char-server was reading the storage: nothing was opened, nothing to do.
 
 	if (sd->state.finalsave)
 		return 1; //Player is already scheduled to leave the server.
@@ -1100,8 +1097,11 @@ int intif_parse_LoadGuildStorage(int fd)
 		return 1;
 	sd=map_id2sd( RFIFOL(fd,4) );
 	if(sd==NULL){
-		if(battle_config.error_log)
-			ShowError("intif_parse_LoadGuildStorage: user not found %d\n",RFIFOL(fd,4));
+		// The player left while the char-server was reading the storage. The lock was taken for this request, so it is
+		// given back here, unless another member has the storage open on this server.
+		gstor=guild2storage2(guild_id);
+		if(!gstor || !gstor->storage_status)
+			intif_guild_storage_unlock(guild_id);
 		return 1;
 	}
 	gstor=guild2storage(guild_id);
