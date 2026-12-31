@@ -426,6 +426,7 @@ extern struct Battle_Config {
 	unsigned short hom_setting; //Configures various homunc settings which make them behave unlike normal characters.. [Skotlex]
 	unsigned short dynamic_mobs; // Dynamic Mobs [Wizputer] - battle_athena flag implemented by [random]
 	unsigned short mob_remove_damaged; // Dynamic Mobs - Remove mobs even if damaged [Wizputer]
+	unsigned short mob_spawn_same_part; // on a map in several parts that no path joins, a mob is always reborn in the part it was born in first
 	int mob_remove_delay; // Dynamic Mobs - delay before removing mobs from a map [Skotlex]
 
 	unsigned short show_hp_sp_drain, show_hp_sp_gain;	//[Skotlex]
