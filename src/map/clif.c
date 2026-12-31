@@ -11528,9 +11528,13 @@ void clif_parse_GuildChangeMemberPosition(int fd, struct map_session_data *sd)
 	if(!sd->state.gmaster_flag)
 		return;
 
-	for(i=4;i<RFIFOW(fd,2);i+=12){
+	for(i=4;i+12<=RFIFOW(fd,2);i+=12){
+		int pos = (int)RFIFOL(fd,i+8);
+		// position 0 is the master's, and the master keeps it
+		if(pos <= 0 || pos >= MAX_GUILDPOSITION || (int)RFIFOL(fd,i+4) == sd->status.char_id)
+			continue;
 		guild_change_memberposition(sd->status.guild_id,
-			RFIFOL(fd,i),RFIFOL(fd,i+4),RFIFOL(fd,i+8));
+			RFIFOL(fd,i),RFIFOL(fd,i+4),pos);
 	}
 }
 

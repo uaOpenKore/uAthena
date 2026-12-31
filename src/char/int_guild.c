@@ -157,6 +157,7 @@ int inter_guild_fromstr(char *str, struct guild *g) {
 		for(j = 0; j < 2 && str != NULL; j++)	// uXLbv
 			str = strchr(str + 1, '\t');
 	}
+	g->member[0].position = 0; // the master's, repairs one saved with another position
 //	printf("GuildMemberInfo OK\n");
 	// E
 	i = 0;
