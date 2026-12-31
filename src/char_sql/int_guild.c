@@ -522,6 +522,11 @@ static int guild_load_core(struct csql* c, int guild_id, struct guild* g, int* c
 			m->modified = GS_MEMBER_UNMODIFIED;
 		}
 		mysql_free_result(sql_res);
+		// repairs a guild whose master was saved with another position
+		if (g->member[0].position != 0 && strcmp(g->member[0].name, g->master) == 0) {
+			g->member[0].position = 0;
+			g->member[0].modified = GS_MEMBER_MODIFIED;
+		}
 	}
 
 	//printf("- Read guild_position %d from sql \n",guild_id);
