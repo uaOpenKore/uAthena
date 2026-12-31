@@ -1061,6 +1061,7 @@ struct mob_data {
 	struct spawn_data *spawn; //Spawn data.
 	struct item *lootitem;
 	short spawn_n;	//Spawn data index on the map server.
+	unsigned char spawn_part; // The part of the map it is always born in (map_data.part), 0 = not chosen yet
 	short class_;
 	unsigned int tdmg; //Stores total damage given to the mob, for exp calculations. [Skotlex]
 	int level;
@@ -1167,6 +1168,7 @@ struct map_data {
 	unsigned short index; //Index is the map index used by the mapindex* functions.
 	unsigned char *gat; // If this is NULL, the map is not on this map-server
 	unsigned char *cell; //Contains temporary cell data that is set/unset on tiles.
+	unsigned char *part; // Number of the part of the map each cell belongs to (mappart.h), NULL if the map is in one piece
 #ifdef CELL_NOSTACK
 	unsigned char *cell_bl; //Holds amount of bls in any given cell.
 #endif

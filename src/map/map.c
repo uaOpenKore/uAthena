@@ -43,6 +43,7 @@
 
 #include "log.h"
 #include "../common/async_db.h"
+#include "mappart.h"
 #include "livemob.h"	// [perf] flat-array live-mob index (replaces livemob_db DBMap)
 #include "mobgrid.h"	// [perf] per-map player-presence grid
 #if BLOCK_SIZE != MOBGRID_BLOCK
@@ -3000,6 +3001,7 @@ int map_readallmaps (void)
 	int i;
 	int maps_removed = 0;
 	int maps_cached = 0;
+	int maps_parts = 0;
 
 	ShowMessage(CL_GREEN"[Status]"CL_RESET": Loading Maps with... "CL_WHITE);
 
@@ -3083,6 +3085,12 @@ int map_readallmaps (void)
 				}
 
 				map[i].cell = (unsigned char *)aCalloc(map[i].xs * map[i].ys, sizeof(unsigned char));
+				map[i].part = (unsigned char *)aMallocA(map[i].xs * map[i].ys * sizeof(unsigned char));
+				if (mappart_label(map[i].gat, map[i].xs, map[i].ys, map[i].part) < 2) {
+					aFree(map[i].part);
+					map[i].part = NULL;
+				} else
+					maps_parts++;
 #ifdef CELL_NOSTACK
 				map[i].cell_bl = (unsigned char *)aCalloc(map[i].xs * map[i].ys, sizeof(unsigned char));
 #endif
@@ -3137,6 +3145,8 @@ int map_readallmaps (void)
 
 	if (maps_removed)
 		ShowNotice("Maps removed: '"CL_WHITE"%d"CL_RESET"'\n",maps_removed);
+	if (maps_parts)
+		ShowInfo("Maps in several parts that no path joins: '"CL_WHITE"%d"CL_RESET"'\n",maps_parts);
 	if (maps_cached)
 		ShowNotice("Maps Added to Cache: '"CL_WHITE"%d"CL_RESET"'\n",maps_cached);
 
@@ -3720,6 +3730,7 @@ void do_final(void)
 	for (i=0; i<map_num; i++) {
 		if(map[i].gat) aFree(map[i].gat);
 		if(map[i].cell) aFree(map[i].cell);
+		if(map[i].part) aFree(map[i].part);
 #ifdef CELL_NOSTACK
 		if(map[i].cell_bl) aFree(map[i].cell_bl);
 #endif

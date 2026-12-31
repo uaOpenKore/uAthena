@@ -4146,6 +4146,7 @@ static const struct battle_data_short {
 	{ "hom_setting",                        &battle_config.hom_setting},
 	{ "dynamic_mobs",                      &battle_config.dynamic_mobs},
 	{ "mob_remove_damaged",                &battle_config.mob_remove_damaged},
+	{ "mob_spawn_same_part",               &battle_config.mob_spawn_same_part},
 	{ "show_hp_sp_drain",                  &battle_config.show_hp_sp_drain}, // [Skotlex]
 	{ "show_hp_sp_gain",                   &battle_config.show_hp_sp_gain}, // [Skotlex]
 	{ "mob_npc_event_type",                &battle_config.mob_npc_event_type},
@@ -4679,6 +4680,7 @@ void battle_set_defaults()
 	battle_config.dynamic_mobs = 1; // use Dynamic Mobs [Wizputer]
 	battle_config.mob_remove_damaged = 1; // Dynamic Mobs - Remove mobs even if damaged [Wizputer]
 	battle_config.mob_remove_delay = 60000;
+	battle_config.mob_spawn_same_part = 1;
 	battle_config.show_hp_sp_drain = 0; //Display drained hp/sp from attacks
 	battle_config.show_hp_sp_gain = 1;	//Display gained hp/sp from mob-kills
 	battle_config.mob_npc_event_type = 1; //Execute npc-event on player that delivered final blow.

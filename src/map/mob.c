@@ -16,6 +16,7 @@
 #include "pc.h"
 #include "status.h"
 #include "mob.h"
+#include "mappart.h"
 #include "quest.h"
 #include "achievement.h"
 #include "mercenary.h"	//[orn]
@@ -813,6 +814,32 @@ static int mob_count_sub(struct block_list *bl,va_list ap)
 }
 
 /*==========================================
+ * A free cell in the spawn area of a mob. On a map in several parts (mappart.h) the mob stays in the part it was
+ * born in first, so hunting in one part does not move all monsters into the other one.
+ *------------------------------------------*/
+static int mob_search_spawncell(struct mob_data *md)
+{
+	const struct map_data* m = &map[md->bl.m];
+	const short x = md->bl.x, y = md->bl.y;
+	int part = 0, tries;
+
+	for (tries = 0; tries < 2000; tries++) {
+		md->bl.x = x;
+		md->bl.y = y;
+		if (!map_search_freecell(&md->bl, -1, &md->bl.x, &md->bl.y, md->spawn->xs, md->spawn->ys,
+			battle_config.no_spawn_on_player?4:0))
+			return 0;
+		if (m->part == NULL || !battle_config.mob_spawn_same_part)
+			return 1;
+		part = m->part[md->bl.x + md->bl.y * m->xs];
+		if (md->spawn_part ? part == md->spawn_part : part != MAPPART_HOLE)
+			break;
+	}
+	md->spawn_part = (unsigned char)part; // after so many tries the last cell has to do
+	return 1;
+}
+
+/*==========================================
  * Mob spawning. Initialization is also variously here.
  *------------------------------------------*/
 int mob_spawn (struct mob_data *md)
@@ -840,9 +867,7 @@ int mob_spawn (struct mob_data *md)
 
 		if ((md->bl.x == 0 && md->bl.y == 0) || md->spawn->xs || md->spawn->ys)
 		{	//Monster can be spawned on an area.
-			if (!map_search_freecell(&md->bl, -1,
-				&md->bl.x, &md->bl.y, md->spawn->xs, md->spawn->ys,
-				battle_config.no_spawn_on_player?4:0)) {
+			if (!mob_search_spawncell(md)) {
 				// retry again later
 				add_timer(tick+5000,mob_delayspawn,md->bl.id,0);
 				return 1;
