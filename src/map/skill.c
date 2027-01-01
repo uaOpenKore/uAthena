@@ -6132,7 +6132,7 @@ static int skill_nodamage_common(struct nodamage_cast *nd)
 			for(i = 0; i < g->max_member; i++, j++) {
 				if (j>8) j=0;
 				if ((dstsd = g->member[i].sd) != NULL && sd != dstsd) {
-					 if (map[dstsd->bl.m].flag.nowarp && !map_flag_gvg(dstsd->bl.m))
+					 if (map[dstsd->bl.m].flag.nowarp && !map_flag_gvg2(dstsd->bl.m))
 						 continue;
 					if(map_getcell(src->m,src->x+dx[j],src->y+dy[j],CELL_CHKNOREACH))
 						dx[j] = dy[j] = 0;
@@ -9592,7 +9592,7 @@ static int skill_cost_special(struct skill_cost *cost)
 	case GD_BATTLEORDER:
 	case GD_REGENERATION:
 	case GD_RESTORE:
-		if (!map_flag_gvg(sd->bl.m)) {
+		if (!map_flag_gvg2(sd->bl.m)) { // in castles also without WoE, like Urgent Call and the auras
 			clif_skill_fail(sd,skill,0,0);
 			return 0;
 		}

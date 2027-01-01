@@ -171,20 +171,31 @@ static int unit_walktoxy_timer(int tid, t_tick tick,intptr_t id,intptr_t data)
 				return 0;
 		} else
 			sd->areanpc_id=0;
-		if (sd->state.gmaster_flag &&
+		if (sd->status.guild_id &&
 			(battle_config.guild_aura&((agit_flag || agit2_flag)?2:1)) &&
 			(battle_config.guild_aura&(map_flag_gvg2(bl->m)?8:4))
 		)
-		{ //Guild Aura: Likely needs to be recoded, this method seems inefficient.
+		{ //Guild Aura: a step of the master reaches everybody around, a step of a member who comes to the master only that member.
 			struct guild *g = sd->state.gmaster_flag;
+			struct map_session_data *msd = sd;
+			if (g == NULL && (g = guild_search(sd->status.guild_id)) != NULL &&
+				((msd = g->member[0].sd) == NULL || msd->bl.m != bl->m || msd->bl.prev == NULL || !check_distance_bl(bl, &msd->bl, 2)))
+				g = NULL;
+			if (g != NULL) {
 			int skill, strvit= 0, agidex = 0;
 			if ((skill = guild_checkskill(g, GD_LEADERSHIP)) > 0) strvit |= (skill&0xFFFF)<<16;
 			if ((skill = guild_checkskill(g, GD_GLORYWOUNDS)) > 0) strvit |= (skill&0xFFFF);
 			if ((skill = guild_checkskill(g, GD_SOULCOLD)) > 0) agidex |= (skill&0xFFFF)<<16;
 			if ((skill = guild_checkskill(g, GD_HAWKEYES)) > 0) agidex |= skill&0xFFFF;
-			if (strvit || agidex)
-				map_foreachinrange(skill_guildaura_sub, bl,2, BL_PC,
-					bl->id, sd->status.guild_id, strvit, agidex);
+			if (strvit || agidex) {
+				if (msd == sd)
+					map_foreachinrange(skill_guildaura_sub, bl,2, BL_PC,
+						bl->id, sd->status.guild_id, strvit, agidex);
+				else
+					map_foreachinrange(skill_guildaura_sub, bl,0, BL_PC,
+						msd->bl.id, sd->status.guild_id, strvit, agidex);
+			}
+			}
 		}
 		if (
 			(sd->class_&MAPID_UPPERMASK) == MAPID_STAR_GLADIATOR &&

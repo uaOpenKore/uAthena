@@ -1223,7 +1223,8 @@ int guild_skillup(TBL_PC* sd, int skill_num)
 
 	if( g->skill_point > 0 &&
 			g->skill[idx].id != 0 &&
-			g->skill[idx].lv < guild_skill_get_max(skill_num) )
+			g->skill[idx].lv < guild_skill_get_max(skill_num) &&
+			guild_check_skill_require(g, skill_num) ) // the client only offers what may be learnt, a made-up packet does not
 		intif_guild_skillup(g->guild_id, skill_num, sd->status.account_id, guild_skill_get_max(skill_num));
 
 	return 0;
