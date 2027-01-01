@@ -299,6 +299,7 @@ enum AtCommandType {
 	AtCommand_RentExtend, // [rentmarket]
 	AtCommand_WhoBot, // [whobot] online players sending more ticks than a game client
 	AtCommand_PlayTime, // [playlimit] minutes played today and the time left
+	AtCommand_Guide, // [guide] the Guide of UaRO from anywhere
 	AtCommand_BuyPlayTime, // [playlimit] buy back played minutes for zeny
 	AtCommand_AutoPay, // [playlimit] pay every minute played instead of counting it
 	// end <- Ahem, guys, don't place AtCommands after AtCommand_Unknown! [Skotlex]

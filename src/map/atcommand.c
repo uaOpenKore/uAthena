@@ -279,6 +279,7 @@ ACMD_FUNC(h3); // help page for our custom chat commands
 ACMD_FUNC(rentextend); // [rentmarket] extend a booking at the Rental Broker
 ACMD_FUNC(whobot); // [whobot] online players sending more ticks than a game client
 ACMD_FUNC(playtime); // [playlimit] minutes played today and the time left
+ACMD_FUNC(guide); // [guide] the Guide of UaRO from anywhere
 ACMD_FUNC(buyplaytime); // [playlimit] buy back played minutes for zeny
 ACMD_FUNC(autopay); // [playlimit] pay every minute played instead of counting it
 ACMD_FUNC(exp); // by Skotlex
@@ -625,6 +626,7 @@ static AtCommandInfo atcommand_info[] = {
 	{ AtCommand_RentExtend,         "@rentextend",       0, atcommand_rentextend }, // [rentmarket]
 	{ AtCommand_WhoBot,             "@whobot",          60, atcommand_whobot }, // [whobot] tick rate > a client's
 	{ AtCommand_PlayTime,           "@playtime",         0, atcommand_playtime }, // [playlimit] time played today
+	{ AtCommand_Guide,              "@guide",            0, atcommand_guide }, // [guide] the Guide of UaRO from anywhere
 	{ AtCommand_BuyPlayTime,        "@buyplaytime",      0, atcommand_buyplaytime }, // [playlimit] buy back played minutes
 	{ AtCommand_AutoPay,            "@autopay",          0, atcommand_autopay }, // [playlimit] pay as you play
 	{ AtCommand_MapFlag,            "@mapflag",         99, atcommand_mapflag }, // [Lupus]
@@ -10795,6 +10797,22 @@ int atcommand_playtime(const int fd, struct map_session_data* sd, const char* co
 	nullpo_retr(-1, sd);
 	pc_playlimit_describe(sd, atcmd_output, sizeof(atcmd_output));
 	clif_displaymessage(fd, atcmd_output);
+	return 0;
+}
+
+/*==========================================
+ * @guide [guide] (S. 2027-01-01): the talk with the NPC "Guide of UaRO" from anywhere, for the "Guide" button of the
+ * client's Reference window. The NPC stands on no map, so a click never reaches it and every step passes npc_checknear.
+ *------------------------------------------*/
+int atcommand_guide(const int fd, struct map_session_data* sd, const char* command, const char* message)
+{
+	struct npc_data* nd = npc_name2id("Guide of UaRO#any");
+	nullpo_retr(-1, sd);
+	// what keeps a player from clicking an NPC (clif_parse_NpcClicked)
+	if (nd == NULL || nd->bl.subtype != SCRIPT || pc_isdead(sd) || sd->npc_id || sd->vender_id || sd->chatID ||
+		sd->sc.opt1 || sd->state.trading || sd->state.storage_flag)
+		return -1;
+	run_script(nd->u.scr.script, 0, sd->bl.id, nd->bl.id);
 	return 0;
 }
 

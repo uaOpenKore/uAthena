@@ -6024,6 +6024,12 @@ L_Menu:
 	goto L_Main;
 }
 
+// @guide (the Reference window of BornRok): the same talk from anywhere. It stands on no map
+-	script	Guide of UaRO#any	-1,{
+	getmapxy(.@map$, .@x, .@y, 0);
+	callfunc "F_GuideUaro", compare(.@map$, "new_zone");
+	end;
+}
 prontera.gat,134,166,6	script	Guide of UaRO#1	115,{
 	callfunc "F_GuideUaro";
 	end;
