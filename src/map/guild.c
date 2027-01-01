@@ -1784,9 +1784,33 @@ int guild_castledataloadack(int castle_id,int index,int value)
 	}
 	return 1;
 }
+// The castle's defence has changed: new max HP for its guardians and the Emperium, a rise is added to the current HP too
+static int guild_castle_defense_sub(struct block_list *bl, va_list ap)
+{
+	struct mob_data *md = (struct mob_data *)bl;
+	unsigned int old = md->status.max_hp;
+
+	if (md->guardian_data == NULL || md->guardian_data->castle == NULL || md->status.hp == 0)
+		return 0;
+	status_calc_mob(md, 0);
+	if (md->status.max_hp > old)
+		status_heal(bl, md->status.max_hp - old, 0, 0);
+	else if (md->status.hp > md->status.max_hp)
+		status_set_hp(bl, md->status.max_hp, 0);
+	return 1;
+}
+
 // Mhf[^Xv
 int guild_castledatasave(int castle_id,int index,int value)
 {
+	if (index == 3)
+	{
+		struct guild_castle *gc = guild_castle_search(castle_id);
+		int m = gc ? map_mapname2mapid(gc->map_name) : -1;
+		if (m >= 0) {
+			map_foreachinmap(guild_castle_defense_sub, m, BL_MOB);
+		}
+	}
 	if (index == 1)
 	{	//The castle's owner has changed? Update Guardian ownership, too. [Skotlex]
 		struct guild_castle *gc = guild_castle_search(castle_id);

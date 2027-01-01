@@ -64,6 +64,8 @@
 #define MAX_VENDING 12
 #define MAX_BUYINGSTORE_SLOTS MAX_VENDING // [Backport] buying store: slots capped like vending (2 + MC_VENDING lv)
 #define MOBID_EMPERIUM 1288
+#define MOBID_BARRICADE 1905 // WoE SE: barricades 1905-1906, guardian stones 1907-1908
+#define MOBID_S_EMPEL_2 1908
 
 #define MAX_PC_BONUS 10
 #define MAX_DUEL 1024

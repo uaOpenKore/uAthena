@@ -705,11 +705,6 @@ int battle_calc_gvg_damage(struct block_list *src,struct block_list *bl,int dama
 	case NJ_ZENYNAGE:
 		break;
 	default:
-		if (md && md->guardian_data) {
-			damage -= damage
-				* (md->guardian_data->castle->defense/100)
-				* battle_config.castle_defense_rate/100;
-		}
 		if (flag & BF_SKILL) { //Skills get a different reduction than non-skills. [Skotlex]
 			if (flag&BF_WEAPON)
 				damage = damage * battle_config.gvg_weapon_damage_rate/100;
@@ -4037,7 +4032,6 @@ static const struct battle_data_short {
 	{ "skill_removetrap_type",             &battle_config.skill_removetrap_type	},
 	{ "disp_experience",                   &battle_config.disp_experience			},
 	{ "disp_zeny",                         &battle_config.disp_zeny				},
-	{ "castle_defense_rate",               &battle_config.castle_defense_rate		},
 	{ "hp_rate",                           &battle_config.hp_rate					},
 	{ "sp_rate",                           &battle_config.sp_rate					},
 	{ "gm_cant_drop_min_lv",                    &battle_config.gm_cant_drop_min_lv			},
@@ -4525,7 +4519,6 @@ void battle_set_defaults()
 	battle_config.skill_removetrap_type = 0;
 	battle_config.disp_experience = 0;
 	battle_config.disp_zeny = 0;
-	battle_config.castle_defense_rate = 100;
 	battle_config.hp_rate = 100;
 	battle_config.sp_rate = 100;
 	battle_config.gm_cant_drop_min_lv = 1;
@@ -4827,10 +4820,6 @@ void battle_validate_conf() {
 	if(battle_config.pet_max_atk1 > battle_config.pet_max_atk2)	//Skotlex
 		battle_config.pet_max_atk1 = battle_config.pet_max_atk2;
 	
-//	if(battle_config.castle_defense_rate < 0)
-//		battle_config.castle_defense_rate = 0;
-	if(battle_config.castle_defense_rate > 100)
-		battle_config.castle_defense_rate = 100;
 	if(battle_config.item_drop_common_min < 1)		// Added by TyrNemesis^
 		battle_config.item_drop_common_min = 1;
 	if(battle_config.item_drop_common_max > 10000)
