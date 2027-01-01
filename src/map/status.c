@@ -1363,7 +1363,7 @@ int status_calc_mob(struct mob_data* md, int first)
 	if (md->special_state.size)
 		flag|=2;
 
-	if (md->guardian_data && md->guardian_data->guardup_lv)
+	if (md->guardian_data && md->guardian_data->castle)
 		flag|=4;
 
 	if (battle_config.slaves_inherit_speed && md->master_id)
@@ -1472,20 +1472,20 @@ int status_calc_mob(struct mob_data* md, int first)
 	status_calc_misc(&md->bl, status, md->level);
 
 	if(flag&4)
-	{	// Strengthen Guardians - custom value +10% / lv
-		struct guild_castle *gc;
-		gc=guild_mapname2gc(map[md->bl.m].name);
-		if (!gc)
-			ShowError("status_calc_mob: No castle set at map %s\n", map[md->bl.m].name);
-		else {
+	{	// The castle's defence investment: HP for its guardians and the Emperium, with or without the guild skill
+		struct guild_castle *gc = md->guardian_data->castle;
+		if (md->class_ == MOBID_EMPERIUM)
+			status->max_hp += 1000 * gc->defense;
+		else if (md->guardian_data->guardup_lv || md->class_ < MOBID_BARRICADE || md->class_ > MOBID_S_EMPEL_2) { // the WoE SE barricades and stones: only with the skill
 			status->max_hp += 2000 * gc->defense;
 			status->max_sp += 200 * gc->defense;
-			if (md->guardian_data->number < MAX_GUARDIANS) //Spawn with saved HP
-				status->hp = gc->guardian[md->guardian_data->number].hp;
-			else //Emperium
-				status->hp = status->max_hp;
-			status->sp = status->max_sp;
 		}
+		if (md->guardian_data->guardup_lv && md->guardian_data->number < MAX_GUARDIANS) //Spawn with saved HP
+			status->hp = gc->guardian[md->guardian_data->number].hp;
+		else
+			status->hp = status->max_hp;
+		status->sp = status->max_sp;
+		// Strengthen Guardians - custom value +10% / lv
 		status->batk += status->batk * 10*md->guardian_data->guardup_lv/100;
 		status->rhw.atk += status->rhw.atk * 10*md->guardian_data->guardup_lv/100;
 		status->rhw.atk2 += status->rhw.atk2 * 10*md->guardian_data->guardup_lv/100;
