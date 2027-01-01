@@ -1874,9 +1874,7 @@ static unsigned int db_obj_size(DB self)
 #endif /* DB_ENABLE_STATS */
 	if (db == NULL) return 0; // nullpo candidate
 
-	db_free_lock(db);
-	item_count = db->item_count;
-	db_free_unlock(db);
+	item_count = db->item_count; // [multicore] nothing is taken out of it here: no free_lock, several cores may ask at once
 
 	return item_count;
 }
@@ -1899,9 +1897,7 @@ static DBType db_obj_type(DB self)
 #endif /* DB_ENABLE_STATS */
 	if (db == NULL) return -1; // nullpo candidate - TODO what should this return?
 
-	db_free_lock(db);
-	type = db->type;
-	db_free_unlock(db);
+	type = db->type; // [multicore] nothing is taken out of it here: no free_lock, several cores may ask at once
 
 	return type;
 }
@@ -1924,9 +1920,7 @@ static DBOptions db_obj_options(DB self)
 #endif /* DB_ENABLE_STATS */
 	if (db == NULL) return DB_OPT_BASE; // nullpo candidate - TODO what should this return?
 
-	db_free_lock(db);
-	options = db->options;
-	db_free_unlock(db);
+	options = db->options; // [multicore] nothing is taken out of it here: no free_lock, several cores may ask at once
 
 	return options;
 }
