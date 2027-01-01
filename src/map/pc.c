@@ -858,6 +858,13 @@ int pc_setinventorydata(struct map_session_data *sd)
 	return 0;
 }
 
+// The W_* type of a weapon. The two-handed staffs (Staff of Destruction, Kronos...) have the look 23, which is past the
+// server's tables (job_db2 ASPD, size_fix): they are staffs.
+static int pc_weapontype(const struct item_data *id)
+{
+	return id->look == MAX_WEAPON_TYPE ? W_STAFF : id->look;
+}
+
 int pc_calcweapontype(struct map_session_data *sd)
 {
 	nullpo_retr(0, sd);
@@ -905,7 +912,7 @@ int pc_setequipindex(struct map_session_data *sd)
 					sd->equip_index[j] = i;
 			if(sd->status.inventory[i].equip & EQP_HAND_R) {
 				if(sd->inventory_data[i])
-					sd->weapontype1 = sd->inventory_data[i]->look;
+					sd->weapontype1 = pc_weapontype(sd->inventory_data[i]);
 				else
 					sd->weapontype1 = 0;
 			}
@@ -913,7 +920,7 @@ int pc_setequipindex(struct map_session_data *sd)
 				if(sd->inventory_data[i]) {
 					if(sd->inventory_data[i]->type == 4) {
 						if(sd->status.inventory[i].equip == EQP_HAND_L)
-							sd->weapontype2 = sd->inventory_data[i]->look;
+							sd->weapontype2 = pc_weapontype(sd->inventory_data[i]);
 						else
 							sd->weapontype2 = 0;
 					}
@@ -7534,7 +7541,7 @@ int pc_equipitem(struct map_session_data *sd,int n,int req_pos)
 
 	if(pos & EQP_HAND_R) {
 		if(id)
-			sd->weapontype1 = id->look;
+			sd->weapontype1 = pc_weapontype(id);
 		else
 			sd->weapontype1 = 0;
 		pc_calcweapontype(sd);
@@ -7545,7 +7552,7 @@ int pc_equipitem(struct map_session_data *sd,int n,int req_pos)
 			if(id->type == IT_WEAPON) {
 				sd->status.shield = 0;
 				if(sd->status.inventory[n].equip == EQP_HAND_L)
-					sd->weapontype2 = id->look;
+					sd->weapontype2 = pc_weapontype(id);
 				else
 					sd->weapontype2 = 0;
 			}
