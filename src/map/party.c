@@ -745,6 +745,7 @@ int party_share_loot(struct party_data* p, struct map_session_data* sd, struct i
 		if (battle_config.party_share_type&2)
 		{	//Round Robin
 			TBL_PC* psd;
+			cores_alone(); // [multicore] whose turn it is belongs to the party, which can be on several maps
 			i = p->itemc;
 			do {
 				i++;

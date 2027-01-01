@@ -4440,6 +4440,7 @@ int pc_setpos(struct map_session_data *sd,unsigned short mapindex,int x,int y,in
 	int m;
 
 	nullpo_retr(0, sd);
+	world_bl(&sd->bl, __func__, "sd"); // [multicore] Emergency Call, warpparty, warpguild: the player can be on another core's map
 	battle_streak_reset(sd); // [streak] teleport or map change resets «Натиск»
 
 	if (!mapindex || !mapindex_id2name(mapindex)) {
