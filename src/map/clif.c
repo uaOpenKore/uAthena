@@ -1507,12 +1507,14 @@ int clif_weather(int m)
 
 /// [elemark] 0x7b03 <gid>.L <element>.B (7, BornRok 0.0.1035+): the marked monster is weakest to this element (1 water,
 /// 2 earth, 3 fire, 4 wind, 5 poison, 6 holy, 7 dark, 8 ghost, 9 undead) and is drawn in its colour; 0 = no mark or
-/// no such element. Other clients never get it.
+/// no such element. uOK210 gets it from revision 2 of its login mark on (S. 2027-01-02: the bot picks its skills by it).
+/// Other clients never get it.
 #define BRK_ELEMARK_BUILD 1035
+#define UOK_ELEMARK_REV 2
 static void clif_elemark_to(struct map_session_data* sd, struct mob_data* md)
 {
 	int fd = sd->fd;
-	if (sd->bornrok_build < BRK_ELEMARK_BUILD || fd <= 0 || session[fd] == NULL || session[fd]->eof)
+	if ((sd->bornrok_build < BRK_ELEMARK_BUILD && sd->uok_rev < UOK_ELEMARK_REV) || fd <= 0 || session[fd] == NULL || session[fd]->eof)
 		return;
 	WFIFOHEAD(fd,7);
 	WFIFOW(fd,0) = 0x7b03;
