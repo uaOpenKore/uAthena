@@ -130303,3 +130303,14 @@ Show me others	Enséñame otros
 Leave everything as it was	Dejar todo como estaba
 It is yours. The look stays even if you put on something else there. Come back to change it.	Es tuyo. El aspecto se mantiene aunque te pongas otra cosa ahí. Vuelve para cambiarlo.
 As you wish. Nothing has changed.	Como quieras. Nada ha cambiado.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Coso la ropa de los grandes maestros: la que llevan la tercera y la cuarta clase.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	Es para quienes han alcanzado el nivel base 99 y el nivel de clase 70. Ven a verme sin disfraz ni traje de boda.
+Your job, your skills and your strength stay the same. Only your look changes.	Tu clase, tus habilidades y tu fuerza siguen igual. Solo cambia tu aspecto.
+Players with an old client go on seeing you as before.	Los jugadores con un cliente antiguo te seguirán viendo como antes.
+Clothes of the third job	Ropa de la tercera clase
+Clothes of the fourth job	Ropa de la cuarta clase
+My own clothes	Mi propia ropa
+Here are your own clothes, washed and ironed.	Aquí tienes tu propia ropa, lavada y planchada.
+If you see no change, update your game client.	Si no ves ningún cambio, actualiza el cliente del juego.
+Wear it well! Dyes work on it too. Come back if you want another one.	¡Que la disfrutes! Los tintes también funcionan en ella. Vuelve si quieres otra.

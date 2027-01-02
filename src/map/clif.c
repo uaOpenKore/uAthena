@@ -1507,6 +1507,39 @@ int clif_weather(int m)
 	return 0;
 }
 
+/// [bodyskin] 0x7b04 <gid>.L <look>.W (8, BornRok 0.0.1083+): the 3rd/4th job's look a player wears, 0 = his own class's.
+/// Sent before his spawn packet. The class in every other packet stays the real one, so uaRO.exe, uOK210 and older
+/// BornRok, which have no such sprites, never hear of it.
+#define BRK_BODYSKIN_BUILD 1083
+static void clif_bodyskin_to(struct map_session_data* sd, struct map_session_data* tsd, int look)
+{
+	int fd = sd->fd;
+	if (sd->bornrok_build < BRK_BODYSKIN_BUILD || fd <= 0 || session[fd] == NULL || session[fd]->eof)
+		return;
+	WFIFOHEAD(fd,8);
+	WFIFOW(fd,0) = 0x7b04;
+	WFIFOL(fd,2) = tsd->bl.id;
+	WFIFOW(fd,6) = look;
+	WFIFOSET(fd,8);
+}
+
+static int clif_bodyskin_sub(struct block_list* bl, va_list ap)
+{
+	struct map_session_data* tsd = va_arg(ap, struct map_session_data*);
+	clif_bodyskin_to((struct map_session_data*)bl, tsd, va_arg(ap, int));
+	return 0;
+}
+
+/// To everybody who sees the player, himself too.
+void clif_bodyskin(struct map_session_data* sd)
+{
+	int look = pc_bodyskin(sd, sd->body_skin);
+	if (sd->bl.prev == NULL)
+		return;
+	map_foreachinareaPC(clif_bodyskin_sub, sd->bl.m, sd->bl.x-AREA_SIZE, sd->bl.y-AREA_SIZE,
+		sd->bl.x+AREA_SIZE, sd->bl.y+AREA_SIZE, sd, look);
+}
+
 /// [elemark] 0x7b03 <gid>.L <element>.B (7, BornRok 0.0.1035+): the marked monster is weakest to this element (1 water,
 /// 2 earth, 3 fire, 4 wind, 5 poison, 6 holy, 7 dark, 8 ghost, 9 undead) and is drawn in its colour; 0 = no mark or
 /// no such element. uOK210 gets it from revision 2 of its login mark on (S. 2027-01-02: the bot picks its skills by it).
@@ -1552,6 +1585,8 @@ int clif_spawn(struct block_list *bl)
 
 	if (pcdb_checkid(vd->class_))
 	{	// player spawn packet
+		if (bl->type == BL_PC && ((TBL_PC*)bl)->body_skin)
+			clif_bodyskin((TBL_PC*)bl); // [bodyskin] before the unit itself
 		clif_set0078(bl, buf);
 		switch(WBUFW(buf,0))
 		{
@@ -3294,6 +3329,8 @@ int clif_changelook(struct block_list *bl,int type,int val)
 		clif_send(buf,packet_len(0x1d7),bl,AREA);
 	}
 #endif
+	if (type == LOOK_BASE && sd && sd->body_skin)
+		clif_bodyskin(sd); // [bodyskin] his own class again after a wedding dress, another class, the peco
 	return 0;
 }
 
@@ -4235,6 +4272,12 @@ void clif_getareachar_unit(struct map_session_data* sd,struct block_list *bl)
 		sd->state.renewal_npc = 0;
 		vd->class_ = real;
 		return;
+	}
+
+	if (bl->type == BL_PC && ((TBL_PC*)bl)->body_skin) { // [bodyskin] before the unit itself
+		int look = pc_bodyskin((TBL_PC*)bl, ((TBL_PC*)bl)->body_skin);
+		if (look)
+			clif_bodyskin_to(sd, (TBL_PC*)bl, look);
 	}
 
 	ud = unit_bl2ud(bl);
@@ -8832,6 +8875,11 @@ static int clif_brk_peek_unit(struct block_list* bl, va_list ap)
 	p = c->len;
 	WFIFOL(c->fd,p)    = bl->id;
 	WFIFOW(c->fd,p+4)  = vd->class_;
+	if (bl->type == BL_PC && ((TBL_PC*)bl)->body_skin && ((TBL_PC*)session[c->fd]->session_data)->bornrok_build >= BRK_BODYSKIN_BUILD) {
+		int look = pc_bodyskin((TBL_PC*)bl, ((TBL_PC*)bl)->body_skin); // [bodyskin] the client knows the class by it
+		if (look)
+			WFIFOW(c->fd,p+4) = look;
+	}
 	WFIFOW(c->fd,p+6)  = bl->x;
 	WFIFOW(c->fd,p+8)  = bl->y;
 	WFIFOW(c->fd,p+10) = (ud && ud->walktimer != INVALID_TIMER) ? ud->to_x : bl->x;

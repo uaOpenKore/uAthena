@@ -126799,3 +126799,14 @@ Show me others	أرني غيرها
 Leave everything as it was	اترك كل شيء كما كان
 It is yours. The look stays even if you put on something else there. Come back to change it.	إنه لك. سيبقى هذا المظهر حتى لو ارتديت شيئًا آخر هناك. عد إليّ إن أردت تغييره.
 As you wish. Nothing has changed.	كما تشاء. لم يتغيّر شيء.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	أخيط ثياب كبار الأساتذة: ما ترتديه المهنتان الثالثة والرابعة.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	هي لمن بلغ المستوى الأساسي 99 ومستوى المهنة 70. تعال إليّ دون زي تنكري أو ثوب زفاف.
+Your job, your skills and your strength stay the same. Only your look changes.	تبقى مهنتك ومهاراتك وقوتك كما هي. يتغير مظهرك فقط.
+Players with an old client go on seeing you as before.	اللاعبون الذين يستخدمون عميلاً قديماً سيرونك كما كنت.
+Clothes of the third job	ثياب المهنة الثالثة
+Clothes of the fourth job	ثياب المهنة الرابعة
+My own clothes	ثيابي الخاصة
+Here are your own clothes, washed and ironed.	هذه ثيابك الخاصة، مغسولة ومكوية.
+If you see no change, update your game client.	إن لم ترَ أي تغيير، فحدّث عميل اللعبة.
+Wear it well! Dyes work on it too. Come back if you want another one.	البسها بالهناء! الأصباغ تعمل عليها أيضاً. عد إن أردت غيرها.

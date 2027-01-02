@@ -124872,3 +124872,14 @@ Show me others	Laat me andere zien
 Leave everything as it was	Alles laten zoals het was
 It is yours. The look stays even if you put on something else there. Come back to change it.	Het is van jou. Het uiterlijk blijft, ook als je daar iets anders draagt. Kom terug om het te veranderen.
 As you wish. Nothing has changed.	Zoals je wilt. Er is niets veranderd.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Ik naai de kleding van de grote meesters: wat de derde en vierde klassen dragen.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	Ze is voor wie basisniveau 99 en klasseniveau 70 heeft bereikt. Kom bij me zonder kostuum of trouwkleding.
+Your job, your skills and your strength stay the same. Only your look changes.	Je klasse, je vaardigheden en je kracht blijven hetzelfde. Alleen je uiterlijk verandert.
+Players with an old client go on seeing you as before.	Spelers met een oude client blijven je zien zoals voorheen.
+Clothes of the third job	Kleding van de derde klasse
+Clothes of the fourth job	Kleding van de vierde klasse
+My own clothes	Mijn eigen kleding
+Here are your own clothes, washed and ironed.	Hier is je eigen kleding, gewassen en gestreken.
+If you see no change, update your game client.	Zie je geen verandering, werk dan je spelclient bij.
+Wear it well! Dyes work on it too. Come back if you want another one.	Draag ze met plezier! Verf werkt er ook op. Kom terug als je iets anders wilt.

@@ -131379,3 +131379,14 @@ Show me others	他のものを見せて
 Leave everything as it was	すべて元のままにする
 It is yours. The look stays even if you put on something else there. Come back to change it.	これはあなたのものです。そこに別のものを装備しても見た目は残ります。変えたくなったらまた来てください。
 As you wish. Nothing has changed.	お望みどおりに。何も変わっていません。
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	私は偉大な達人たちの服を仕立てています。三次職と四次職の衣装です。
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	ベースレベル99、ジョブレベル70に達した方のための服です。コスチュームや婚礼衣装を脱いで来てください。
+Your job, your skills and your strength stay the same. Only your look changes.	職業もスキルも強さもそのままです。変わるのは見た目だけです。
+Players with an old client go on seeing you as before.	古いクライアントのプレイヤーには、これまで通りの姿で見えます。
+Clothes of the third job	三次職の衣装
+Clothes of the fourth job	四次職の衣装
+My own clothes	自分の服
+Here are your own clothes, washed and ironed.	あなたの服です。洗濯してアイロンもかけておきました。
+If you see no change, update your game client.	変化が見えない場合は、ゲームクライアントを更新してください。
+Wear it well! Dyes work on it too. Come back if you want another one.	大事に着てくださいね！染色もできます。別の服が欲しくなったらまた来てください。

@@ -130369,3 +130369,14 @@ Show me others	給我看看別的
 Leave everything as it was	保持原樣
 It is yours. The look stays even if you put on something else there. Come back to change it.	它是你的了。即使你在那裡換上別的裝備，這個外觀也會保留。想改變就再來找我。
 As you wish. Nothing has changed.	隨你。什麼都沒有改變。
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	我縫製大師們的衣服：三轉和四轉職業的服裝。
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	這些衣服只給基本等級99、職業等級70的人。來找我時請不要穿著時裝或婚紗。
+Your job, your skills and your strength stay the same. Only your look changes.	你的職業、技能和力量都不變，只有外觀會改變。
+Players with an old client go on seeing you as before.	使用舊版用戶端的玩家看到的你仍和以前一樣。
+Clothes of the third job	三轉職業的服裝
+Clothes of the fourth job	四轉職業的服裝
+My own clothes	我自己的衣服
+Here are your own clothes, washed and ironed.	這是你自己的衣服，洗好也燙好了。
+If you see no change, update your game client.	如果看不到變化，請更新遊戲用戶端。
+Wear it well! Dyes work on it too. Come back if you want another one.	好好穿吧！染色也有效。想換別的就再來找我。

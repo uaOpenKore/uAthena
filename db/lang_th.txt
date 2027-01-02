@@ -126784,3 +126784,14 @@ Show me others	ขอดูแบบอื่น
 Leave everything as it was	ปล่อยทุกอย่างไว้ตามเดิม
 It is yours. The look stays even if you put on something else there. Come back to change it.	มันเป็นของเจ้าแล้ว รูปลักษณ์นี้จะคงอยู่แม้เจ้าจะสวมสิ่งอื่นตรงนั้น กลับมาหาข้าได้หากอยากเปลี่ยน
 As you wish. Nothing has changed.	ตามใจเจ้า ไม่มีอะไรเปลี่ยนแปลง
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	ข้าเย็บเสื้อผ้าของเหล่าปรมาจารย์ ชุดของอาชีพขั้นที่สามและขั้นที่สี่
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	ชุดเหล่านี้สำหรับผู้ที่มีเลเวลพื้นฐาน 99 และเลเวลอาชีพ 70 จงมาหาข้าโดยไม่สวมชุดคอสตูมหรือชุดแต่งงาน
+Your job, your skills and your strength stay the same. Only your look changes.	อาชีพ สกิล และพลังของเจ้ายังเหมือนเดิม เปลี่ยนเพียงรูปลักษณ์เท่านั้น
+Players with an old client go on seeing you as before.	ผู้เล่นที่ใช้ไคลเอนต์เก่าจะยังเห็นเจ้าเหมือนเดิม
+Clothes of the third job	ชุดของอาชีพขั้นที่สาม
+Clothes of the fourth job	ชุดของอาชีพขั้นที่สี่
+My own clothes	ชุดเดิมของข้า
+Here are your own clothes, washed and ironed.	นี่คือชุดเดิมของเจ้า ซักและรีดแล้ว
+If you see no change, update your game client.	หากไม่เห็นการเปลี่ยนแปลง โปรดอัปเดตไคลเอนต์เกม
+Wear it well! Dyes work on it too. Come back if you want another one.	ใส่ให้สวยนะ! ย้อมสีได้ด้วย กลับมาได้หากอยากได้ชุดอื่น

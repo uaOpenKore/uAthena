@@ -126892,3 +126892,14 @@ Show me others	بقیه را نشانم بده
 Leave everything as it was	همه چیز همان‌طور که بود بماند
 It is yours. The look stays even if you put on something else there. Come back to change it.	مال توست. حتی اگر چیز دیگری آنجا بپوشی، این ظاهر می‌ماند. برای تغییرش برگرد.
 As you wish. Nothing has changed.	هر طور میل توست. چیزی تغییر نکرد.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	من لباس استادان بزرگ را می‌دوزم: آنچه شغل‌های سوم و چهارم می‌پوشند.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	این لباس‌ها برای کسانی است که به سطح پایه ۹۹ و سطح شغل ۷۰ رسیده‌اند. بدون لباس مبدل یا لباس عروسی پیش من بیا.
+Your job, your skills and your strength stay the same. Only your look changes.	شغل، مهارت‌ها و قدرت تو همان می‌ماند. فقط ظاهرت عوض می‌شود.
+Players with an old client go on seeing you as before.	بازیکنانی که کلاینت قدیمی دارند تو را مثل قبل می‌بینند.
+Clothes of the third job	لباس شغل سوم
+Clothes of the fourth job	لباس شغل چهارم
+My own clothes	لباس خودم
+Here are your own clothes, washed and ironed.	این هم لباس خودت، شسته و اتو شده.
+If you see no change, update your game client.	اگر تغییری نمی‌بینی، کلاینت بازی را به‌روز کن.
+Wear it well! Dyes work on it too. Come back if you want another one.	مبارک باشد! رنگ‌ها هم روی آن کار می‌کنند. اگر لباس دیگری خواستی برگرد.

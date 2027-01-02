@@ -125134,3 +125134,14 @@ Show me others	Pokaži mi druge
 Leave everything as it was	Ostavi sve kako je bilo
 It is yours. The look stays even if you put on something else there. Come back to change it.	Tvoje je. Izgled ostaje čak i ako tamo staviš nešto drugo. Vrati se da ga promijeniš.
 As you wish. Nothing has changed.	Kako želiš. Ništa se nije promijenilo.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Šijem odjeću velikih majstora: ono što nose treća i četvrta klasa.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	Ona je za one koji su dosegli osnovnu razinu 99 i razinu klase 70. Dođi mi bez kostima i vjenčane odjeće.
+Your job, your skills and your strength stay the same. Only your look changes.	Tvoja klasa, vještine i snaga ostaju iste. Mijenja se samo tvoj izgled.
+Players with an old client go on seeing you as before.	Igrači sa starim klijentom i dalje će te vidjeti kao prije.
+Clothes of the third job	Odjeća treće klase
+Clothes of the fourth job	Odjeća četvrte klase
+My own clothes	Moja vlastita odjeća
+Here are your own clothes, washed and ironed.	Evo tvoje odjeće, oprane i izglačane.
+If you see no change, update your game client.	Ako ne vidiš promjenu, ažuriraj klijent igre.
+Wear it well! Dyes work on it too. Come back if you want another one.	Nosi je s veseljem! I boje djeluju na nju. Vrati se ako želiš drugu.
