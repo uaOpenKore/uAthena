@@ -1109,7 +1109,7 @@ int do_parsepacket(void)
 			else if( k != first )
 				many = true;
 		}
-		if( many )
+		if( many && parse_total >= CORES_FEW )
 			cores_run(parse_share);
 		else if( first >= 0 )
 			for( n = 0; n < parse_total; n++ )

@@ -905,13 +905,25 @@ void mercenary_cmd_return(struct mercenary_data *md)
 	unit_walktobl(&md->bl, &md->master->bl, MERC_FOLLOW_DISTANCE, 0);
 }
 
+static int merc_ai_hard_num(int m)
+{
+	int i, n, mercs = 0;
+	struct map_session_data** sd = world_people_of(m, &n);
+
+	for (i = 0; i < n; i++)
+		if (sd[i] && sd[i]->md)
+			mercs++;
+	return mercs;
+}
+
 static void merc_ai_hard_map(t_tick tick)
 {
-	int i, n;
+	int i, n, now;
 
 	world_people(&n);
 	for (i = 0; i < n; i++) {
-		struct map_session_data* sd = world_player(i, true);
+		struct map_session_data** people = world_people(&now);
+		struct map_session_data* sd = i < now && people[i] && people[i]->md ? world_player(i, true) : NULL;
 		if (sd && sd->md && sd->md->bl.prev != NULL)
 			merc_ai_sub_hard(sd->md, sd, tick);
 	}
@@ -919,7 +931,7 @@ static void merc_ai_hard_map(t_tick tick)
 
 static int merc_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	world_each(merc_ai_hard_map, NULL, tick);
+	world_each(merc_ai_hard_map, merc_ai_hard_num, tick);
 	return 0;
 }
 

@@ -334,15 +334,17 @@ static void clif_chat_utf8fix(int fd)
 	struct map_session_data* sd;
 	unsigned char* p;
 	int off, len, i, o;
-	if (!session_isActive(fd) || (sd = (struct map_session_data*)session[fd]->session_data) == NULL || sd->state.utf8_text)
+	if (!session_isActive(fd))
 		return;
 	p = WFIFOP(fd,0);
 	switch (WBUFW(p,0)) {
 	case 0x8d: case 0x109: case 0xdf: off = 8; break; // area / party / chat-room chat: AID.L before the text
 	case 0x8e: case 0x17f: off = 4; break;            // own chat, guild chat
 	case 0x97: off = 28; break;                       // whisper: nick.24
-	default: return;
+	default: return; // every packet to everybody comes here: nearly all of them end at this line
 	}
+	if ((sd = (struct map_session_data*)session[fd]->session_data) == NULL || sd->state.utf8_text)
+		return;
 	len = WBUFW(p,2);
 	for (i = off; i + 2 < len; i++)
 		if (p[i] == 0xEF && p[i+1] == 0xBB && p[i+2] == 0xBF)

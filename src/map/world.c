@@ -315,13 +315,19 @@ struct map_session_data* world_player(int i, bool client)
 	return client && (sd->fd <= 0 || session[sd->fd] == NULL || session[sd->fd]->session_data != sd) ? NULL : sd;
 }
 
+struct map_session_data** world_people_of(int m, int* num)
+{
+	*num = people[m + 1].num;
+	return people[m + 1].v;
+}
+
 int world_people_num(int m)
 {
 	return people[m + 1].num;
 }
 
 // What world_each runs on every core.
-static struct { void (*f)(t_tick tick); int (*num)(int m); t_tick tick; } each;
+static struct { void (*f)(t_tick tick); t_tick tick; int num; short m[MAX_MAP_PER_SERVER]; } each; // m: the maps with something to do
 
 static void each_map(int m)
 {
@@ -340,9 +346,9 @@ static void each_core(int core)
 	int m, cur = timer_cur_world;
 
 	gettick_nocache();
-	for (m = 0; m < map_num; m++)
-		if (CORE_OF(m + 1) == core && each.num(m) > 0)
-			each_map(m);
+	for (m = 0; m < each.num; m++)
+		if (CORE_OF(each.m[m] + 1) == core)
+			each_map(each.m[m]);
 	timer_cur_world = cur;
 }
 
@@ -350,18 +356,29 @@ void world_each(void (*f)(t_tick tick), int (*num)(int m), t_tick tick)
 {
 	struct timespec a, b;
 	double ms;
-	int m, cur = timer_cur_world;
+	int m, n, first = -1, cur = timer_cur_world;
+	int64 work = 0;
+	bool many = false;
 
 	clock_gettime(CLOCK_MONOTONIC, &a);
 	each.f = f;
-	each.num = num ? num : world_people_num;
 	each.tick = tick;
-	if (cores_num() > 1)
+	each.num = 0;
+	for (m = 0; m < map_num; m++) {
+		if ((n = num ? num(m) : world_people_num(m)) <= 0)
+			continue;
+		work += n;
+		each.m[each.num++] = m;
+		if (first < 0)
+			first = CORE_OF(m + 1);
+		else if (CORE_OF(m + 1) != first)
+			many = true;
+	}
+	if (many && work >= CORES_FEW)
 		cores_run(each_core);
 	else
-		for (m = 0; m < map_num; m++)
-			if (each.num(m) > 0)
-				each_map(m);
+		for (m = 0; m < each.num; m++)
+			each_map(each.m[m]);
 	timer_cur_world = cur;
 	clock_gettime(CLOCK_MONOTONIC, &b);
 	ms = (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
@@ -648,7 +665,7 @@ static bool world_round(void)
 #endif
 	if (inbox[0].num)
 		inbox_run(0);
-	if (cores_num() > 1 && inbox_cores() > 1)
+	if (cores_num() > 1 && inbox_waiting >= CORES_FEW && inbox_cores() > 1)
 		cores_run(inbox_core);
 	else
 		for (w = 1; w <= map_num && inbox_waiting; w++)

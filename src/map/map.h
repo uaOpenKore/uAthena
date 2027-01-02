@@ -1190,6 +1190,7 @@ struct map_data {
 	struct block_list **block_mob;
 	int *block_count,*block_mob_count;
 	int *block_pc_count;	// [perf] exact BL_PC|BL_HOM count per block (mobgrid)
+	unsigned int *near_done, near_pass;	// [perf] map_foreachmobnear: of each block, the pass it was done in
 	int m;
 	short xs,ys;
 	short bxs,bys;
@@ -1472,6 +1473,8 @@ int map_foreachinrange(int (*func)(struct block_list*,va_list), struct block_lis
 int map_foreachinshootrange(int (*func)(struct block_list*,va_list), struct block_list* center, int range, int type, ...);
 int map_foreachinarea(int (*func)(struct block_list*,va_list), int m, int x0, int y0, int x1, int y1, int type, ...);
 int map_foreachinareaPC(int (*func)(struct block_list*,va_list), int m, int x0, int y0, int x1, int y1, ...);	// [perf] AREA broadcast (BL_PC only, skips no-PC blocks)
+void map_foreachmobnear_begin(int m);
+int map_foreachmobnear(int (*func)(struct block_list*,va_list), int m, int x, int y, int range, ...);
 int map_foreachinmovearea(int (*func)(struct block_list*,va_list), struct block_list* center, int range, int dx, int dy, int type, ...);
 int map_foreachincell(int (*func)(struct block_list*,va_list), int m, int x, int y, int type, ...);
 int map_foreachinpath(int (*func)(struct block_list*,va_list), int m, int x0, int y0, int x1, int y1, int range, int type, ...);

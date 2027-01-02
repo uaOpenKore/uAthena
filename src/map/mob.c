@@ -712,11 +712,10 @@ static int mob_delayspawn(int tid, t_tick tick, intptr_t m, intptr_t n)
 int mobmetric_interval = 600; // seconds (map_athena.conf)
 struct mobmetric { t_tick tick; int mobs, frozen, stuck; };
 
-static int mobmetric_sub(DBKey key, void* data, va_list ap)
+static int mobmetric_sub(struct block_list* bl, va_list ap)
 {
-	struct mob_data* md = (struct mob_data*)data;
+	struct mob_data* md = (struct mob_data*)bl;
 	struct mobmetric* r = va_arg(ap, struct mobmetric*);
-	r->mobs++;
 	if (md->bl.prev != NULL && md->status.hp > 0 && map[md->bl.m].users > 0
 		&& DIFF_TICK(r->tick, md->last_thinktime) > 60000) {
 		if (++r->frozen <= 5 && metrics_log >= 2)
@@ -729,9 +728,13 @@ static int mobmetric_sub(DBKey key, void* data, va_list ap)
 static void mobmetric_respawn(int tid, struct TimerData* td, void* arg)
 {
 	struct mobmetric* r = (struct mobmetric*)arg;
-	struct block_list* bl = map_id2bl((int)td->id);
-	struct mob_data* md = bl && bl->type == BL_MOB ? (struct mob_data*)bl : NULL;
+	struct block_list* bl;
+	struct mob_data* md;
 	t_tick limit = 60000;
+	if (DIFF_TICK(td->tick, r->tick) <= limit)
+		return; // soon enough whatever its spawn says: no need to look for the mob
+	bl = map_id2bl((int)td->id);
+	md = bl && bl->type == BL_MOB ? (struct mob_data*)bl : NULL;
 	if (md && md->spawn)
 		limit += 2 * ((t_tick)md->spawn->delay1 + md->spawn->delay2) + 5000;
 	if (DIFF_TICK(td->tick, r->tick) > limit) {
@@ -751,10 +754,14 @@ static int mobmetric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 		return 0;
 	memset(&r, 0, sizeof(r));
 	r.tick = tick;
-	for (m = 0; m < map_num; m++)
-		if (map[m].users > 0)
+	// only mobs on maps with players can count as frozen: all 20,000 took the main loop 76 ms (S. 2027-01-02)
+	for (m = 0; m < map_num; m++) {
+		r.mobs += livemob_count(m);
+		if (map[m].users > 0) {
 			maps_active++;
-	map_foreachmob(mobmetric_sub, &r);
+			livemob_foreach_map(m, mobmetric_sub, &r);
+		}
+	}
 	timer_foreach_func(mob_delayspawn, mobmetric_respawn, &r);
 	ShowInfo("[MOBMETRIC] maps_active=%d mobs=%d frozen_ai=%d stuck_respawn=%d next_npc_id=%d ids_per_h=%d\n",
 		maps_active, r.mobs, r.frozen, r.stuck, next_id,
@@ -1728,9 +1735,12 @@ static void mob_ai_hard_map(t_tick tick)
 		// range (range2) is untouched, so detection distance for aggressive mobs is unchanged.
 		int range = battle_config.mob_active_range > 0 ? battle_config.mob_active_range : AREA_SIZE*2;
 		world_people(&n);
+		map_foreachmobnear_begin(m);
 		for (i = 0; i < n; i++) {
 			struct map_session_data* sd = world_player(i, true);
-			if (sd)
+			if (sd && sd->bl.m == m)
+				map_foreachmobnear(mob_ai_sub_hard, m, sd->bl.x, sd->bl.y, range, tick);
+			else if (sd) // on its way to another map
 				map_foreachinrange(mob_ai_sub_hard, &sd->bl, range, BL_MOB, tick);
 		}
 	}

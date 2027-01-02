@@ -975,13 +975,25 @@ static int pet_ai_sub_hard(struct pet_data *pd, struct map_session_data *sd, t_t
 	return 0;
 }
 
+static int pet_ai_hard_num(int m)
+{
+	int i, n, pets = 0;
+	struct map_session_data** sd = world_people_of(m, &n);
+
+	for (i = 0; i < n; i++)
+		if (sd[i] && sd[i]->pd)
+			pets++;
+	return pets;
+}
+
 static void pet_ai_hard_map(t_tick tick)
 {
-	int i, n;
+	int i, n, now;
 
 	world_people(&n);
 	for (i = 0; i < n; i++) {
-		struct map_session_data* sd = world_player(i, true);
+		struct map_session_data** people = world_people(&now);
+		struct map_session_data* sd = i < now && people[i] && people[i]->pd ? world_player(i, true) : NULL;
 		if (sd && sd->status.pet_id && sd->pd)
 			pet_ai_sub_hard(sd->pd, sd, tick);
 	}
@@ -989,7 +1001,7 @@ static void pet_ai_hard_map(t_tick tick)
 
 static int pet_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 {
-	world_each(pet_ai_hard_map, NULL, tick);
+	world_each(pet_ai_hard_map, pet_ai_hard_num, tick);
 	return 0;
 }
 

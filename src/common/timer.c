@@ -52,6 +52,7 @@ static struct timer_world* worlds = &world0;
 static t_tick world_next0 = TIMER_NEVER;
 static t_tick* world_next = &world_next0;
 static int worlds_num = 1;
+static int due0, *due = &due0, due_num;      // timer_scan: the worlds where something is due
 static pthread_mutex_t timer_lock = PTHREAD_MUTEX_INITIALIZER; // [multicore] the ids and the heap of world 0
 static int timer_total = 0;                // timers in all heaps
 WORLD_LOCAL int timer_cur_world = 0;                   // the world whose code runs now
@@ -249,10 +250,14 @@ void timer_set_worlds(int n)
 {
 	struct timer_world* w;
 	t_tick* next;
-	int i;
+	int i, *d;
 
 	if (n <= worlds_num)
 		return;
+	CREATE(d, int, n);
+	if (due != &due0)
+		aFree(due);
+	due = d;
 	CREATE(w, struct timer_world, n);
 	CREATE(next, t_tick, n);
 	memcpy(w, worlds, worlds_num * sizeof(*w));
@@ -467,6 +472,8 @@ struct TimerData* get_timer(int tid)
 /// Runs what is due in one world.
 static void do_timer_world(int wi, t_tick tick)
 {
+	t_tick t0 = metrics_log ? gettick_nocache() : 0; // the end of a callback is the start of the next one
+
 	while (world_next[wi] <= tick) {
 		int i = worlds[wi].heap[0]; // soonest-to-expire (heap root)
 		struct TimerData* td = &TD(i);
@@ -476,7 +483,6 @@ static void do_timer_world(int wi, t_tick tick)
 		td->type |= TIMER_REMOVE_HEAP;
 		if (td->func) {
 			TimerFunc f = td->func;
-			t_tick t0 = metrics_log ? gettick_nocache() : 0;
 			timer_cur_world = wi;
 			timer_cur_func = f;
 			// fired far too late: pass the current tick rather than the
@@ -487,7 +493,8 @@ static void do_timer_world(int wi, t_tick tick)
 			cores_point();
 			__atomic_add_fetch(&timer_metric_run, 1, __ATOMIC_RELAXED);
 			if (metrics_log) {
-				t_tick took = DIFF_TICK(gettick_nocache(), t0);
+				t_tick t1 = gettick_nocache(), took = DIFF_TICK(t1, t0);
+				t0 = t1;
 				if (took > __atomic_load_n(&timer_metric_slow_ms, __ATOMIC_RELAXED)) {
 					CORES_LOCK(&timer_lock);
 					__atomic_store_n(&timer_metric_slow_ms, took, __ATOMIC_RELAXED);
@@ -523,84 +530,117 @@ static void do_timer_world(int wi, t_tick tick)
 }
 
 static t_tick run_tick; // the tick of the round the cores work on
+static int run_first;   // and the first of due[] for them
 
-/// The timers of world wi that are due, with the time they took.
-static void do_timer_timed(int wi, t_tick tick)
+static int64 timer_clock(void)
 {
-	struct timespec a, b;
-	int64 c0 = cores_clock();
+	struct timespec t;
+	clock_gettime(CLOCK_MONOTONIC, &t);
+	return (int64)t.tv_sec * 1000000000 + t.tv_nsec;
+}
 
-	if (!metrics_log) {
-		do_timer_world(wi, tick);
-		CORES_SPENT(wi, c0);
-		return;
+/// The worlds due[from..to) of one core (-1 = of all), with the time each took.
+static void do_timer_worlds(int from, int to, int core, t_tick tick)
+{
+	bool timed = metrics_log || cores_world_ns;
+	int64 t0 = timed ? timer_clock() : 0, t1, ns = 0;
+	int k;
+
+	for (k = from; k < to; k++) {
+		if (core >= 0 && CORE_OF(due[k]) != core)
+			continue;
+		do_timer_world(due[k], tick);
+		if (!timed)
+			continue;
+		t1 = timer_clock();
+		if (cores_world_ns)
+			cores_world_ns[due[k]] += t1 - t0;
+		ns += t1 - t0;
+		t0 = t1;
 	}
-	clock_gettime(CLOCK_MONOTONIC, &a);
-	do_timer_world(wi, tick);
-	CORES_SPENT(wi, c0);
-	clock_gettime(CLOCK_MONOTONIC, &b);
-	CORES_LOCK(&timer_lock);
-	timer_metric_world_ms[wi != 0] += (b.tv_sec - a.tv_sec) * 1e3 + (b.tv_nsec - a.tv_nsec) / 1e6;
-	CORES_UNLOCK(&timer_lock);
+	if (metrics_log && ns) {
+		CORES_LOCK(&timer_lock);
+		timer_metric_world_ms[due[from] != 0] += ns / 1e6;
+		CORES_UNLOCK(&timer_lock);
+	}
 }
 
 /// The share of one core: its maps.
 static void do_timer_core(int core)
 {
-	int wi;
-
 	gettick_nocache();
-	for (wi = 1; wi < worlds_num; wi++)
-		if (CORE_OF(wi) == core && world_next[wi] <= run_tick)
-			do_timer_timed(wi, run_tick);
+	do_timer_worlds(run_first, due_num, core, run_tick);
 	timer_cur_world = 0;
 	timer_cur_func = NULL;
 }
 
-/// The maps with a timer that is due: side by side if they belong to more than one core.
-static void do_timer_maps(t_tick tick)
+/// How many timers of the heap from pos down are due, counted up to max.
+static int heap_due(const struct timer_world* w, int pos, t_tick tick, int max)
 {
-	int wi, first = -1;
+	int n = 1;
+
+	if (max <= 0 || pos >= w->num || TD(w->heap[pos]).tick > tick)
+		return 0;
+	n += heap_due(w, 2 * pos + 1, tick, max - n);
+	return n + heap_due(w, 2 * pos + 2, tick, max - n);
+}
+
+/// The maps with a timer that is due, due[first..]: side by side if they belong to more than one core and there is
+/// enough to do for the others to get up.
+static void do_timer_maps(int first, t_tick tick)
+{
+	int k, n = 0;
 	bool many = false;
 
-	for (wi = 1; wi < worlds_num && !many; wi++)
-		if (world_next[wi] <= tick) {
-			if (first < 0)
-				first = wi;
-			else
-				many = CORE_OF(wi) != CORE_OF(first);
-		}
-	if (first < 0)
-		return;
-	if (many) {
+	for (k = first + 1; k < due_num && !many; k++)
+		many = CORE_OF(due[k]) != CORE_OF(due[first]);
+	if (many)
+		for (k = first; k < due_num && n < CORES_FEW; k++)
+			n += heap_due(&worlds[due[k]], 0, tick, CORES_FEW - n);
+	if (many && n >= CORES_FEW) {
 		run_tick = tick;
+		run_first = first;
 		cores_run(do_timer_core);
-	} else
-		for (wi = first; wi < worlds_num; wi++)
-			if (world_next[wi] <= tick)
-				do_timer_timed(wi, tick);
+	} else if (first < due_num)
+		do_timer_worlds(first, due_num, -1, tick);
+}
+
+/// Finds the worlds where something is due (due[]) and returns the soonest tick of the others.
+static t_tick timer_scan(t_tick tick)
+{
+	t_tick next = TIMER_NEVER;
+	int wi, n = 0;
+
+	for (wi = 0; wi < worlds_num; wi++) {
+		t_tick t = world_next[wi];
+		if (t <= tick)
+			due[n++] = wi;
+		else if (t < next)
+			next = t;
+	}
+	due_num = n;
+	return next;
 }
 
 int do_timer(t_tick tick)
 {
 	t_tick next;
-	int wi, nextmin;
+	int nextmin;
 
 	// a callback may add a timer that is due already to a world that has had its turn: go round until nothing is due
 	for (;;) {
-		if (timer_round_hook)
-			timer_round_hook();
-		if (world_next[0] <= tick)
-			do_timer_timed(0, tick); // the server itself: alone
-		do_timer_maps(tick);
+		bool did = timer_round_hook && timer_round_hook();
+		next = timer_scan(tick);
+		if (due_num == 0) {
+			if (!did)
+				break;
+			continue;
+		}
+		if (due[0] == 0)
+			do_timer_worlds(0, 1, -1, tick); // the server itself: alone
+		do_timer_maps(due[0] == 0, tick);
 		timer_cur_world = 0;
 		timer_cur_func = NULL;
-		next = TIMER_NEVER;
-		for (wi = 0; wi < worlds_num && world_next[wi] > tick; wi++)
-			if (world_next[wi] < next)
-				next = world_next[wi];
-		if (wi == worlds_num && !(timer_round_hook && timer_round_hook()))
-			break;
 	}
 
 	// ms to the next timer (the socket wait is cut to 1 s anyway: stallguard.h)
@@ -674,5 +714,6 @@ void timer_final(void)
 		aFree(worlds);
 		aFree(world_next);
 	}
+	if (due != &due0) aFree(due);
 	if (free_timer_list) aFree(free_timer_list);
 }

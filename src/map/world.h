@@ -43,6 +43,8 @@ void world_send_all(WorldMsg f, const void* data, size_t len);
 void world_send_map(int m, WorldMsg f, const void* data, size_t len);
 /// The players of the world that runs now, those still loading the map included.
 struct map_session_data** world_people(int* num);
+/// The same of map m.
+struct map_session_data** world_people_of(int m, int* num);
 /// The same, only those who play: past the login, not on the way out, with a client if asked for.
 struct map_session_data* world_player(int i, bool client);
 /// The player leaves the server: no map's any more.

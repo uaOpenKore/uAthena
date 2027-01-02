@@ -44,6 +44,12 @@ static inline int64 cores_clock(void)
 #define CORES_SPENT(w, since) do { if (cores_world_ns) cores_world_ns[w] += cores_clock() - (since); } while (0)
 #define CORE_OF(w) (cores_of_world && (w) > 0 ? cores_of_world[w] : 0)
 
+/// Less work than this many callbacks, packets or messages is not worth waking the other cores: the main thread does it
+/// alone, sooner than they would be up. (A build for the race tests sets it to 1: then every round is shared.)
+#ifndef CORES_FEW
+#define CORES_FEW 16
+#endif
+
 /// work(core) on every core at once; returns when the last one is done.
 void cores_run(void (*work)(int core));
 
