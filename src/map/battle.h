@@ -274,6 +274,7 @@ extern struct Battle_Config {
 	unsigned short monster_class_change_full_recover;
 	unsigned short boss_skill_interval;	//ms between two skill attempts of a boss, 0: at every attack
 	unsigned short boss_skill_max_damage;	//cap of one boss skill hit on a player, 0: none
+	unsigned short hallucination_damage; // 1: a hallucinating player is shown damage 6-15 times too high
 	unsigned short produce_item_name_input;
 	unsigned short display_skill_fail;
 	unsigned short chat_warpportal;
