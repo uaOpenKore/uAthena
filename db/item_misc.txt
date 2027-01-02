@@ -337,3 +337,37 @@
 39,644,1	//Gift Box
 39,519,1	//Milk
 39,538,1	//Well-baked Cookie
+
+// S. 2027-01-02: what rAthena and Hercules (pre-renewal) have in this box and we had not: Taming Gift Set
+22,12373,1	//Boy's Pure Heart
+22,12374,1	//Ice Fireworks
+22,12395,1	//Tantan Noodle
+// S. 2027-01-02: what rAthena and Hercules (pre-renewal) have in this box and we had not: Jewelry Box
+26,2601,1	//Ring
+26,2602,1	//Earring
+26,2603,1	//Necklace
+26,2604,1	//Glove
+26,2605,1	//Brooch
+26,2607,1	//Clip
+26,2608,1	//Rosary
+26,2609,1	//Skull Ring
+26,2610,1	//Gold Ring
+26,2611,1	//Silver Ring
+26,2612,1	//Flower Ring
+26,2613,1	//Diamond Ring
+26,2618,1	//Matyr's Leash
+26,2619,1	//Bow Thimble
+26,2627,1	//Belt
+26,2628,1	//Novice Armlet
+26,2654,10	//Shinobi Sash
+26,2677,10	//Spiritual Ring
+26,2680,10	//Ring of Minor Spirits
+26,2700,10	//Red Silk of Seal
+26,2701,10	//Glove of Orleans
+26,2703,10	//Expert Ring
+26,2716,10	//Librarian Gloves
+26,2717,10	//Pocket Watch
+26,2718,10	//Lunatic Brooch
+26,2719,10	//Iron Wrist
+// S. 2027-01-02: what rAthena and Hercules (pre-renewal) have in this box and we had not: Wrapped Mask
+25,5176,2	//Hahoe Mask

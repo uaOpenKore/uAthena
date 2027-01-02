@@ -6,7 +6,7 @@
 
 #include "mmo.h" // ITEM_NAME_LENGTH
 
-#define MAX_RANDITEM	10000
+#define MAX_RANDITEM	20000
 
 #define MAX_SEARCH	5  //Designed for search functions, species max number of matches to display.
 
