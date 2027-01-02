@@ -185,3 +185,70 @@
 51,12196,1	//Hearty Rice Cake
 51,12197,1	//Salty Rice Cake
 51,12198,1	//Lucky Rice Cake
+
+// S. 2027-01-02: boxes that were handed out empty, contents from rAthena (renewal) and Hercules
+
+// SplendidBox
+52,1189,1	//Krasnaya
+52,1191,1	//Alca Bringer
+52,1196,1	//Chrome Two-Handed Sword
+52,1284,1	//Krishna
+52,1285,1	//Chakram
+52,1287,1	//Durga
+52,1311,1	//Vecer Axe
+52,1387,1	//Giant Axe
+52,1433,1	//Imperial Spear
+52,1649,1	//Rafini Staff
+52,1745,1	//Falken Blitz
+52,1746,1	//Elven Bow
+52,1930,1	//Green Whistle
+52,1984,1	//Stem Whip
+52,2148,1	//Rosa Shield
+52,2153,1	//Imperial Guard
+52,13046,1	//Krierg
+52,13047,1	//Weihna
+52,13061,1	//Black Wing
+52,13421,1	//Ruber
+52,15000,1	//Bone Plate
+52,15014,1	//Ebon Armor
+52,16000,1	//Erde
+52,16001,1	//Red Square Bag
+52,16003,1	//Carga Mace
+52,16010,1	//Red Ether Bag
+52,18103,2	//Mystic Bow
+
+// CrumpledPaper
+53,6328,84	//Calender January
+53,6329,84	//Calender February
+53,6330,84	//Calender March
+53,6331,84	//Calender April
+53,6332,83	//Calender May
+53,6333,83	//Calender June
+53,6334,83	//Calender July
+53,6335,83	//Calender August
+53,6336,83	//Calender September
+53,6337,83	//Calender October
+53,6338,83	//Calender November
+53,6339,83	//Calender December
+
+// FruitBasket: 10 draws of one piece, the weight is the chance x the pieces of rAthena's 3 draws
+54,7164,150	//Solid Peach
+54,619,10	//Unripe Apple
+54,634,4	//Tropical Banana
+54,632,2	//Fatty Chubby Earthworm
+54,7049,20	//Stone
+54,578,200	//Strawberry
+54,512,200	//Apple
+54,513,200	//Banana
+54,514,200	//Grape
+54,568,200	//Lemon
+54,522,40	//Mastela Fruit
+54,607,10	//Yggdrasil Berry
+54,576,40	//Prickly Fruit
+54,587,40	//Red Thorn Fruit
+54,12574,5	//Mora Berry
+54,11520,40	//Mora Mandar
+
+// EgradePocket
+55,12636,800	//Malangdo Canned Specialties
+55,6422,200	//E Grade Coin

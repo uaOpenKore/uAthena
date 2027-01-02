@@ -812,3 +812,141 @@
 2,5271,1	//Phoenix Crown (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
 2,5211,1	//Ribbon Hat (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
 2,5256,1	//Valkyrie Feather Band (S. 2026-12-09, forum tid=264: rAthena pre-re has it only in a box we do not hand out)
+
+// S. 2027-01-02: what rAthena and Hercules (pre-renewal) have in this box and we had not
+2,1147,1	//Town Sword
+2,1148,1	//Star Dust Blade
+2,1262,1	//Loki's Nail
+2,1263,1	//Unholy Touch
+2,1264,2	//Specialty Jur
+2,1265,1	//Bloody Roar
+2,1269,1	//Inverse Scare
+2,1271,1	//Bloody Blade
+2,1307,1	//Windhawk
+2,1370,1	//Doom Slayer
+2,1376,1	//Heart Breaker
+2,1377,1	//Hurricane's Fury
+2,1474,1	//Gae Bolg
+2,1478,1	//Ahlspiess
+2,1559,1	//Legacy of Dragon
+2,1560,1	//Sage's Diary
+2,1561,1	//Hardcover Book
+2,1616,1	//Wing Staff
+2,1618,1	//Survivor's Rod
+2,1620,1	//Survivor's Rod
+2,1622,1	//Hypnotist's Staff
+2,1723,1	//Luna Bow
+2,1724,1	//Dragon Wing
+2,1730,1	//Burning Bow
+2,1731,1	//Freezing Bow
+2,1732,1	//Earthen Bow
+2,1733,1	//Gale Bow
+2,1815,1	//Garm Claw
+2,1818,1	//Magma Fist
+2,1819,1	//Iceicle Fist
+2,1820,1	//Electric Fist
+2,1821,1	//Seismic Fist
+2,1822,1	//Barrage Fist
+2,1914,1	//Burning Passion Guitar
+2,1915,1	//Loner's Guitar
+2,1916,1	//Green Acre Guitar
+2,1917,1	//Gentle Breeze Guitar
+2,1918,1	//Oriental Lute
+2,1919,1	//Bass Guitar
+2,1965,1	//Red Flame Whip
+2,1966,1	//Icicle Whip
+2,1967,1	//Gaia Whip
+2,1968,1	//Skipping Rope
+2,1969,1	//Blade Whip
+2,1970,1	//Queen's Whip
+2,1971,1	//Electric Wire
+2,1972,1	//Electric Eel
+2,1973,1	//Foot of the Sea Witch
+2,1974,1	//Carrot Whip
+2,2513,1	//Heavenly Maiden Robe
+2,2514,1	//Pauldron
+2,2515,1	//Eagle Wing
+2,2652,1	//Goddess of Fortune's Cursed Brooch
+2,2654,1	//Shinobi Sash
+2,2655,1	//Bloodied Shackle Ball
+2,2656,1	//Armor Charm
+2,5111,1	//Galapago Cap
+2,5113,1	//Angry Snarl
+2,5116,1	//Banana Hat
+2,5118,1	//Puppy Headband
+2,5119,1	//Super Novice Hat
+2,5120,1	//Bucket Hat
+2,7315,1	//Dark Crystal Fragment
+2,7316,1	//Insect Leg
+2,7317,1	//Rusty Screw
+2,7318,1	//Old Pick
+2,7319,1	//Used Iron Plate
+2,7320,1	//Dust Pollutant
+2,7321,1	//Crystal Fragment
+2,7322,1	//Toxic Gas
+2,7323,1	//Battered Kettle
+2,7325,1	//Flexible Tube
+2,7326,1	//Fluorescent Liquid
+2,7327,1	//Flashlight
+2,7436,1	//Fragment of Agony
+2,7437,1	//Fragment of Sorrow
+2,7438,1	//Fragment of Hatred
+2,7439,1	//Fragment of Despair
+2,7440,1	//Red tinted Feather
+2,7441,1	//Blue tinted Feather
+2,7442,1	//Cursed Seal
+2,7443,1	//Three-Headed_Dragon's_Head
+2,7444,1	//Treasure Box
+2,7445,1	//Green Bijou
+2,7446,1	//Blue Bijou
+2,7447,1	//Red Bijou
+2,7448,1	//Yellow Bijou
+2,7449,1	//Bloody Page
+2,7450,1	//Skeletal Armor Piece
+2,7451,1	//Fire Dragon Scale
+2,7452,1	//Yellow Spice
+2,7453,1	//Sweet Sauce
+2,7454,1	//Savory Sauce
+2,7455,1	//Spicy Sauce
+2,7456,1	//Red Spice
+2,7457,1	//Cooking Oil
+2,7472,1	//Level 1 Cookbook
+2,7473,1	//Level 2 Cookbook
+2,7474,1	//Level 3 Cookbook
+2,7475,1	//Level 4 Cookbook
+2,7476,1	//Level 5 Cookbook
+2,7477,1	//Level 6 Cookbook
+2,7478,1	//Level 7 Cookbook
+2,7479,1	//Level 8 Cookbook
+2,7480,1	//Level 9 Cookbook
+2,7481,1	//Level 10 Cookbook
+2,7482,1	//Pot
+2,7512,1	//Burnt Pieces
+2,7513,1	//Pocket Watch
+2,7561,1	//Ice Heart
+2,7562,1	//Ice Scale
+2,7563,1	//Bloody Rune
+2,7564,1	//Rotten Meat
+2,7565,1	//Sticky Poison
+2,7567,1	//Suspicious Hat
+2,7568,1	//White Mask
+2,7751,17	//High Priest Cast Armor
+2,7752,16	//Human Skull
+2,7753,17	//Miners Tool
+2,13001,1	//Dragon Killer
+2,13002,1	//Ginnungagap
+2,13004,1	//Cowardice Blade
+2,13163,1	//Long Barrel
+2,13164,1	//Long Barrel
+2,13167,1	//Gate Keeper-DD
+2,13168,1	//Thunder-P
+2,13170,2	//Lever Action Rifle
+2,13200,1	//Bullet
+2,13201,1	//Silver Bullet
+2,13202,1	//Shell of Blood
+2,13203,1	//Flare Sphere
+2,13204,1	//Lightning Sphere
+2,13205,1	//Poison Sphere
+2,13206,1	//Blind Sphere
+2,13207,1	//Freezing Sphere
+2,13304,1	//Spirit of Kamaitachi

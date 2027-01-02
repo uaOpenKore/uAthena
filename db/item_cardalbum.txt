@@ -345,3 +345,34 @@
 3,4404,1	//Skogul Card
 3,4405,1	//Frus Card
 3,4406,1	//Skeggiold Card
+
+// S. 2027-01-02: what rAthena and Hercules (pre-renewal) have in this box and we had not
+3,4409,1	//Agav Card
+3,4410,1	//Echio Card
+3,4411,1	//Vanberk Card
+3,4412,1	//Isilla Card
+3,4413,1	//Hodremlin Card
+3,4414,1	//Seeker Card
+3,4415,2	//Snowier Card
+3,4416,1	//Siroma Card
+3,4417,1	//Ice Titan Card
+3,4418,1	//Gazeti Card
+3,4420,1	//Muscipular Card
+3,4421,2	//Drosera Card
+3,4422,1	//Roween Card
+3,4423,1	//Galion Card
+3,4424,3	//Stapo Card
+3,4426,1	//Byorgue Card
+3,4427,1	//Sword Guardian Card
+3,4428,1	//Bow Guardian Card
+3,4429,1	//Salamander Card
+3,4431,1	//Kasa Card
+3,4432,2	//Magmaring Card
+3,4433,1	//Imp Card
+3,4434,1	//Knocker Card
+3,4435,1	//Zombie Slaughter Card
+3,4436,2	//Ragged Zombie Card
+3,4437,2	//Hell Poodle Card
+3,4438,2	//Banshee Card
+3,4439,1	//Flame Skull Card
+3,4440,1	//Necromancer Card

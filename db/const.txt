@@ -546,6 +546,10 @@ IG_Pierre_Treasurebox	48
 IG_RedBox	49
 IG_GreenBox	50
 IG_HomeTownGift	51
+IG_Splendid_Box	52
+IG_Crumpled_Paper	53
+IG_Fruit_Basket	54
+IG_Egrade_Pocket	55
 
 SC_ALL -1
 SC_STONE	0

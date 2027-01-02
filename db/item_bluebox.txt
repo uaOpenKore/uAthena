@@ -889,3 +889,153 @@
 1,10019,3	//Red Scarf
 1,10020,3	//Grave Keeper's Sword
 1,7020,12	//Mother's Nightmare (S. 2026-12-01: the Kaho Horn quest needs one; Maya drops it at 0.1%)
+
+// S. 2027-01-02: what rAthena and Hercules (pre-renewal) have in this box and we had not
+1,1146,1	//Town Sword
+1,1147,1	//Town Sword
+1,1148,1	//Star Dust Blade
+1,1245,1	//Cinquedea
+1,1247,1	//Kindle Dagger
+1,1248,1	//Obsidian Dagger
+1,1249,1	//Fisherman's Dagger
+1,1262,1	//Loki's Nail
+1,1263,1	//Unholy Touch
+1,1264,2	//Specialty Jur
+1,1265,1	//Bloody Roar
+1,1269,1	//Inverse Scare
+1,1271,1	//Bloody Blade
+1,1307,1	//Windhawk
+1,1370,1	//Doom Slayer
+1,1376,1	//Heart Breaker
+1,1377,1	//Hurricane's Fury
+1,1474,1	//Gae Bolg
+1,1478,1	//Ahlspiess
+1,1559,1	//Legacy of Dragon
+1,1560,1	//Sage's Diary
+1,1561,1	//Hardcover Book
+1,1616,1	//Wing Staff
+1,1617,1	//Survivor's Rod
+1,1618,1	//Survivor's Rod
+1,1619,1	//Survivor's Rod
+1,1620,1	//Survivor's Rod
+1,1621,1	//Hypnotist's Staff
+1,1622,1	//Hypnotist's Staff
+1,1723,1	//Luna Bow
+1,1724,1	//Dragon Wing
+1,1730,1	//Burning Bow
+1,1731,1	//Freezing Bow
+1,1732,1	//Earthen Bow
+1,1733,1	//Gale Bow
+1,1815,1	//Garm Claw
+1,1818,1	//Magma Fist
+1,1819,1	//Iceicle Fist
+1,1820,1	//Electric Fist
+1,1821,1	//Seismic Fist
+1,1822,1	//Barrage Fist
+1,1914,1	//Burning Passion Guitar
+1,1915,1	//Loner's Guitar
+1,1916,1	//Green Acre Guitar
+1,1917,1	//Gentle Breeze Guitar
+1,1918,1	//Oriental Lute
+1,1919,1	//Bass Guitar
+1,1965,1	//Red Flame Whip
+1,1966,1	//Icicle Whip
+1,1967,1	//Gaia Whip
+1,1968,1	//Skipping Rope
+1,1969,1	//Blade Whip
+1,1970,1	//Queen's Whip
+1,1971,1	//Electric Wire
+1,1972,1	//Electric Eel
+1,1973,1	//Foot of the Sea Witch
+1,1974,1	//Carrot Whip
+1,2113,1	//Novice Shield
+1,2123,1	//Orleans' Plate
+1,2124,1	//Thorny Shield
+1,2125,1	//Strong Shield
+1,2365,1	//Robes of Orleans
+1,2416,1	//Novice Shoes
+1,2420,1	//Angel's Reincarnation
+1,2512,1	//Novice Manteau
+1,2513,1	//Heavenly Maiden Robe
+1,2514,1	//Pauldron
+1,2515,1	//Eagle Wing
+1,2652,1	//Goddess of Fortune's Cursed Brooch
+1,2654,1	//Shinobi Sash
+1,2656,1	//Armor Charm
+1,5111,1	//Galapago Cap
+1,5112,1	//Super Novice Hat
+1,5113,1	//Angry Snarl
+1,5114,1	//Bucket Hat
+1,5116,1	//Banana Hat
+1,5118,1	//Puppy Headband
+1,5119,1	//Super Novice Hat
+1,5120,1	//Bucket Hat
+1,5122,1	//Magni's Cap
+1,5175,1	//Censor Bar
+1,7315,1	//Dark Crystal Fragment
+1,7316,1	//Insect Leg
+1,7317,1	//Rusty Screw
+1,7318,1	//Old Pick
+1,7319,1	//Used Iron Plate
+1,7320,1	//Dust Pollutant
+1,7321,1	//Crystal Fragment
+1,7322,1	//Toxic Gas
+1,7323,1	//Battered Kettle
+1,7325,1	//Flexible Tube
+1,7326,1	//Fluorescent Liquid
+1,7327,1	//Flashlight
+1,7440,1	//Red tinted Feather
+1,7441,1	//Blue tinted Feather
+1,7442,1	//Cursed Seal
+1,7443,1	//Three-Headed_Dragon's_Head
+1,7444,1	//Treasure Box
+1,7445,1	//Green Bijou
+1,7446,1	//Blue Bijou
+1,7447,1	//Red Bijou
+1,7448,1	//Yellow Bijou
+1,7449,1	//Bloody Page
+1,7450,1	//Skeletal Armor Piece
+1,7451,1	//Fire Dragon Scale
+1,7452,1	//Yellow Spice
+1,7453,1	//Sweet Sauce
+1,7454,1	//Savory Sauce
+1,7455,1	//Spicy Sauce
+1,7456,1	//Red Spice
+1,7457,1	//Cooking Oil
+1,7472,1	//Level 1 Cookbook
+1,7473,1	//Level 2 Cookbook
+1,7474,1	//Level 3 Cookbook
+1,7475,1	//Level 4 Cookbook
+1,7476,1	//Level 5 Cookbook
+1,7482,1	//Pot
+1,7512,1	//Burnt Pieces
+1,7513,1	//Pocket Watch
+1,7561,15	//Ice Heart
+1,7562,15	//Ice Scale
+1,7563,15	//Bloody Rune
+1,7564,15	//Rotten Meat
+1,7565,15	//Sticky Poison
+1,7567,1	//Suspicious Hat
+1,7568,1	//White Mask
+1,7751,34	//High Priest Cast Armor
+1,7752,32	//Human Skull
+1,7753,34	//Miners Tool
+1,13000,1	//Dagger with Jujube hilt
+1,13001,1	//Dragon Killer
+1,13002,1	//Ginnungagap
+1,13003,1	//Cowardice Blade
+1,13004,1	//Cowardice Blade
+1,13163,1	//Long Barrel
+1,13164,1	//Long Barrel
+1,13167,1	//Gate Keeper-DD
+1,13168,1	//Thunder-P
+1,13170,2	//Lever Action Rifle
+1,13200,1	//Bullet
+1,13201,1	//Silver Bullet
+1,13202,1	//Shell of Blood
+1,13203,1	//Flare Sphere
+1,13204,1	//Lightning Sphere
+1,13205,1	//Poison Sphere
+1,13206,1	//Blind Sphere
+1,13207,1	//Freezing Sphere
+1,13304,1	//Spirit of Kamaitachi
