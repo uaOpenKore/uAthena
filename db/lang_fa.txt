@@ -126901,5 +126901,5 @@ Clothes of the third job	لباس شغل سوم
 Clothes of the fourth job	لباس شغل چهارم
 My own clothes	لباس خودم
 Here are your own clothes, washed and ironed.	این هم لباس خودت، شسته و اتو شده.
-If you see no change, update your game client.	اگر تغییری نمی‌بینی، کلاینت بازی را به‌روز کن.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	تعویض لباس فقط با BornRok 0.0.1083 یا جدیدتر ممکن است. کلاینت بازی را به‌روز کن و برگرد.
 Wear it well! Dyes work on it too. Come back if you want another one.	مبارک باشد! رنگ‌ها هم روی آن کار می‌کنند. اگر لباس دیگری خواستی برگرد.

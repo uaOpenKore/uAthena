@@ -126808,5 +126808,5 @@ Clothes of the third job	ثياب المهنة الثالثة
 Clothes of the fourth job	ثياب المهنة الرابعة
 My own clothes	ثيابي الخاصة
 Here are your own clothes, washed and ironed.	هذه ثيابك الخاصة، مغسولة ومكوية.
-If you see no change, update your game client.	إن لم ترَ أي تغيير، فحدّث عميل اللعبة.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	تغيير الثياب متاح فقط مع BornRok 0.0.1083 أو أحدث. حدّث عميل اللعبة ثم عد.
 Wear it well! Dyes work on it too. Come back if you want another one.	البسها بالهناء! الأصباغ تعمل عليها أيضاً. عد إن أردت غيرها.

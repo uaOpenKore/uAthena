@@ -127506,5 +127506,5 @@ Clothes of the third job	3차 직업의 옷
 Clothes of the fourth job	4차 직업의 옷
 My own clothes	내 원래 옷
 Here are your own clothes, washed and ironed.	당신의 옷입니다. 빨아서 다려 놓았어요.
-If you see no change, update your game client.	변화가 보이지 않으면 게임 클라이언트를 업데이트하세요.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	의상 변경은 BornRok 0.0.1083 이상에서만 가능합니다. 게임 클라이언트를 업데이트하고 다시 오세요.
 Wear it well! Dyes work on it too. Come back if you want another one.	멋지게 입으세요! 염색도 됩니다. 다른 옷을 원하면 다시 오세요.

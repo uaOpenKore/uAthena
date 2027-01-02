@@ -159,6 +159,7 @@ int clif_fame_taekwon(struct map_session_data *, int);
 
 void clif_emotion(struct block_list *bl,int type);
 void clif_elemark(struct mob_data *md); // [elemark]
+#define BRK_BODYSKIN_BUILD 1083
 void clif_bodyskin(struct map_session_data* sd); // [bodyskin]
 void clif_talkiebox(struct block_list* bl, const char* talkie);
 void clif_wedding_effect(struct block_list *bl);

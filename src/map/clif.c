@@ -1510,7 +1510,6 @@ int clif_weather(int m)
 /// [bodyskin] 0x7b04 <gid>.L <look>.W (8, BornRok 0.0.1083+): the 3rd/4th job's look a player wears, 0 = his own class's.
 /// Sent before his spawn packet. The class in every other packet stays the real one, so uaRO.exe, uOK210 and older
 /// BornRok, which have no such sprites, never hear of it.
-#define BRK_BODYSKIN_BUILD 1083
 static void clif_bodyskin_to(struct map_session_data* sd, struct map_session_data* tsd, int look)
 {
 	int fd = sd->fd;

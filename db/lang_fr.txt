@@ -125777,5 +125777,5 @@ Clothes of the third job	Vêtements de la troisième classe
 Clothes of the fourth job	Vêtements de la quatrième classe
 My own clothes	Mes propres vêtements
 Here are your own clothes, washed and ironed.	Voici tes propres vêtements, lavés et repassés.
-If you see no change, update your game client.	Si tu ne vois aucun changement, mets à jour ton client de jeu.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	Le changement de tenue n'est possible qu'à partir de BornRok 0.0.1083. Mets à jour ton client de jeu et reviens me voir.
 Wear it well! Dyes work on it too. Come back if you want another one.	Porte-les bien ! Les teintures fonctionnent aussi dessus. Reviens si tu en veux d'autres.

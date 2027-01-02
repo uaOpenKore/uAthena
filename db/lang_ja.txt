@@ -131388,5 +131388,5 @@ Clothes of the third job	三次職の衣装
 Clothes of the fourth job	四次職の衣装
 My own clothes	自分の服
 Here are your own clothes, washed and ironed.	あなたの服です。洗濯してアイロンもかけておきました。
-If you see no change, update your game client.	変化が見えない場合は、ゲームクライアントを更新してください。
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	着替えはBornRok 0.0.1083以降でのみ利用できます。ゲームクライアントを更新して、また来てください。
 Wear it well! Dyes work on it too. Come back if you want another one.	大事に着てくださいね！染色もできます。別の服が欲しくなったらまた来てください。

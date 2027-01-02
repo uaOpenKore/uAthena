@@ -12834,16 +12834,20 @@ BUILDIN_FUNC(headlooks)
 
 /*==========================================
  * [bodyskin] bodyskin(<tier>{,1}) -> the job id of the look this tier (3 or 4) gives the player, 0 = none for him.
- * With the second argument nothing is changed; else he is drawn so at once (0 or 1 = his own look). The script keeps
- * the choice in the character variable look_body, read at login.
+ * With the second argument 1 nothing is changed; with 2 the answer is whether his client can show the looks at all
+ * (BornRok 0.0.1083+); else he is drawn so at once (0 or 1 = his own look). The script keeps the choice in the
+ * character variable look_body, read at login.
  *------------------------------------------*/
 BUILDIN_FUNC(bodyskin)
 {
 	TBL_PC* sd = script_rid2sd(st);
 	int tier = script_getnum(st,2);
 	int look = sd ? pc_bodyskin(sd, tier) : 0;
+	int ask = script_hasdata(st,3) ? script_getnum(st,3) : 0;
 
-	if (sd && !(script_hasdata(st,3) && script_getnum(st,3))) {
+	if (ask == 2)
+		look = sd && sd->bornrok_build >= BRK_BODYSKIN_BUILD;
+	else if (sd && !ask) {
 		sd->body_skin = look ? tier : 0;
 		clif_bodyskin(sd);
 	}
