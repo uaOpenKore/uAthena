@@ -11,6 +11,7 @@
 #include "../common/strlib.h"
 
 #include "map.h"
+#include "livemob.h"
 #include "clif.h"
 #include "intif.h"
 #include "pc.h"
@@ -711,11 +712,10 @@ static int mob_delayspawn(int tid, t_tick tick, intptr_t m, intptr_t n)
 int mobmetric_interval = 600; // seconds (map_athena.conf)
 struct mobmetric { t_tick tick; int mobs, frozen, stuck; };
 
-static int mobmetric_sub(DBKey key, void* data, va_list ap)
+static int mobmetric_sub(struct block_list* bl, va_list ap)
 {
-	struct mob_data* md = (struct mob_data*)data;
+	struct mob_data* md = (struct mob_data*)bl;
 	struct mobmetric* r = va_arg(ap, struct mobmetric*);
-	r->mobs++;
 	if (md->bl.prev != NULL && md->status.hp > 0 && map[md->bl.m].users > 0
 		&& DIFF_TICK(r->tick, md->last_thinktime) > 60000) {
 		if (++r->frozen <= 5 && metrics_log >= 2)
@@ -728,9 +728,13 @@ static int mobmetric_sub(DBKey key, void* data, va_list ap)
 static void mobmetric_respawn(int tid, struct TimerData* td, void* arg)
 {
 	struct mobmetric* r = (struct mobmetric*)arg;
-	struct block_list* bl = map_id2bl((int)td->id);
-	struct mob_data* md = bl && bl->type == BL_MOB ? (struct mob_data*)bl : NULL;
+	struct block_list* bl;
+	struct mob_data* md;
 	t_tick limit = 60000;
+	if (DIFF_TICK(td->tick, r->tick) <= limit)
+		return; // soon enough whatever its spawn says: no need to look for the mob
+	bl = map_id2bl((int)td->id);
+	md = bl && bl->type == BL_MOB ? (struct mob_data*)bl : NULL;
 	if (md && md->spawn)
 		limit += 2 * ((t_tick)md->spawn->delay1 + md->spawn->delay2) + 5000;
 	if (DIFF_TICK(td->tick, r->tick) > limit) {
@@ -750,10 +754,13 @@ static int mobmetric_timer(int tid, t_tick tick, intptr_t id, intptr_t data)
 		return 0;
 	memset(&r, 0, sizeof(r));
 	r.tick = tick;
+	// only mobs on maps with players can count as frozen: all 20,000 took the main loop 76 ms (S. 2027-01-02)
+	r.mobs = livemob_total();
 	for (m = 0; m < map_num; m++)
-		if (map[m].users > 0)
+		if (map[m].users > 0) {
 			maps_active++;
-	map_foreachmob(mobmetric_sub, &r);
+			map_foreachinmap(mobmetric_sub, m, BL_MOB, &r);
+		}
 	timer_foreach_func(mob_delayspawn, mobmetric_respawn, &r);
 	ShowInfo("[MOBMETRIC] maps_active=%d mobs=%d frozen_ai=%d stuck_respawn=%d next_npc_id=%d ids_per_h=%d\n",
 		maps_active, r.mobs, r.frozen, r.stuck, next_id,
@@ -1535,7 +1542,7 @@ static int mob_ai_sub_foreachclient(struct map_session_data *sd,va_list ap)
 	// and look alive. mob_active_range>0 overrides the legacy AREA_SIZE*2; aggro/view
 	// range (range2) is untouched, so detection distance for aggressive mobs is unchanged.
 	active_range = battle_config.mob_active_range > 0 ? battle_config.mob_active_range : AREA_SIZE*2;
-	map_foreachinrange(mob_ai_sub_hard,&sd->bl, active_range, BL_MOB,tick);
+	map_foreachmobnear(mob_ai_sub_hard, sd->bl.m, sd->bl.x, sd->bl.y, active_range, tick);
 
 	return 0;
 }
@@ -1746,8 +1753,12 @@ static int mob_ai_hard(int tid, t_tick tick,intptr_t id,intptr_t data)
 					map_foreachinmap(mob_ai_sub_lazy_bl, m, BL_MOB, tick);
 		} else
 			map_foreachmob(mob_ai_sub_lazy_wrapper,tick);	// every live mob (flat index) [perf]
-	} else
+	} else {
+		int m;
+		for (m = 0; m < map_num; m++)
+			map_foreachmobnear_begin(m);
 		clif_foreachclient(mob_ai_sub_foreachclient,tick);
+	}
 
 	// [brk_peek B] a spot watched beyond a portal is alive, not asleep (S. 17.12 «соседняя лока должна оживать»):
 	// its mobs run the full AI as if a player stood there (they roam; nobody to aggro). last_thinktime keeps a mob

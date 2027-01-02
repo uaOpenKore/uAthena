@@ -24,6 +24,7 @@ struct mob_data { struct block_list bl; int livemob_idx; };
 struct block_list;
 #endif
 
+int livemob_total(void);                     // how many there are
 void livemob_init(void);
 void livemob_final(void);
 void livemob_add(struct block_list *bl);     // call when a mob is registered in id_db

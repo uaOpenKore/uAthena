@@ -362,6 +362,7 @@ struct TimerData* get_timer(int tid)
 int do_timer(t_tick tick)
 {
 	t_tick diff = 1000; // ms to the next timer (the socket wait is cut to 1 s anyway: stallguard.h)
+	t_tick t0 = metrics_log ? gettick_nocache() : 0; // the end of a callback is the start of the next one
 	int nextmin;
 
 	while(timer_heap_num) {
@@ -373,7 +374,6 @@ int do_timer(t_tick tick)
 		timer_data[i].type |= TIMER_REMOVE_HEAP;
 		if (timer_data[i].func) {
 			TimerFunc f = timer_data[i].func;
-			t_tick t0 = metrics_log ? gettick_nocache() : 0;
 			if (diff < -1000) {
 				// fired far too late: pass the current tick rather than the
 				// (long past) scheduled one, so the callback doesn't over-rewind
@@ -383,7 +383,8 @@ int do_timer(t_tick tick)
 			}
 			timer_metric_run++;
 			if (metrics_log) {
-				t_tick took = DIFF_TICK(gettick_nocache(), t0);
+				t_tick t1 = gettick_nocache(), took = DIFF_TICK(t1, t0);
+				t0 = t1;
 				if (took > timer_metric_slow_ms) { timer_metric_slow_ms = took; timer_metric_slow_func = f; }
 			}
 		}

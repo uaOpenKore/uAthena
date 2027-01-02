@@ -293,8 +293,13 @@ static void loopmetric_rusage(long* nivcsw, long* majflt)
 }
 
 /// [stallmetric] the readings at the start of a round
-static void loopmetric_begin(void)
+static void loopmetric_begin(t_tick now)
 {
+	static t_tick last = 0;
+	// both are system calls, and only a round over LOOPMETRIC_SLOW_MS asks for them: a reading some ms old will do
+	if (DIFF_TICK(now, last) < 10)
+		return;
+	last = now;
 	lm_cpu0 = thread_cpu_us();
 	loopmetric_rusage(&lm_nivcsw0, &lm_majflt0);
 }
@@ -339,7 +344,7 @@ static void loopmetric_round(t_tick t0, t_tick t1, t_tick t2, t_tick t3)
 	if (work > LOOPMETRIC_SLOW_MS) {
 		char at[16]; // [loopmetric] the wall-clock time, to match the stall with the DB's slow query log (S. 22.11)
 		time_t now = time(NULL);
-		int cpu_ms = (int)((thread_cpu_us() - lm_cpu0) / 1000); // the socket wait uses no CPU
+		int cpu_ms = (int)min(work, (thread_cpu_us() - lm_cpu0) / 1000); // the socket wait uses no CPU
 		int off_ms = work - cpu_ms;
 		long nivcsw, majflt;
 		loopmetric_rusage(&nivcsw, &majflt);
@@ -422,7 +427,7 @@ int main (int argc, char **argv)
 			t_tick t0 = gettick_nocache(), t1, t2;
 			timer_metric_reset_slow();
 			if (metrics_log)
-				loopmetric_begin();
+				loopmetric_begin(t0);
 			next = do_timer(t0);
 			t1 = gettick_nocache();
 			do_sendrecv(next);

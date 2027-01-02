@@ -623,6 +623,10 @@ struct skill_unit *map_find_skill_unit_oncell(struct block_list *target,int x,in
 	return NULL;
 }
 
+// [perf] A walk that looks for players, homunculi and mercenaries only passes by the blocks without any: block_pc_count
+// counts exactly those, so what is found and its order stay the same.
+#define PC_ONLY(type) (((type) & ~(BL_PC|BL_HOM|BL_MER)) == 0)
+
 /*==========================================
  * Adapted from foreachinarea for an easier invocation. [Skotlex]
  *------------------------------------------*/
@@ -649,6 +653,8 @@ int map_foreachinrange(int (*func)(struct block_list*,va_list), struct block_lis
 	if (type&~BL_MOB)
 		for (by = y0 / BLOCK_SIZE; by <= y1 / BLOCK_SIZE; by++) {
 			for(bx=x0/BLOCK_SIZE;bx<=x1/BLOCK_SIZE;bx++){
+				if (PC_ONLY(type) && map[m].block_pc_count[bx+by*map[m].bxs] == 0)
+					continue;
 				bl = map[m].block[bx+by*map[m].bxs];
 				c = map[m].block_count[bx+by*map[m].bxs];
 				for(i=0;i<c && bl;i++,bl=bl->next){
@@ -695,6 +701,58 @@ int map_foreachinrange(int (*func)(struct block_list*,va_list), struct block_lis
 	va_end(ap);
 	bl_list_count = blockcount;
 	return returnCount;	//[Skotlex]
+}
+
+/*==========================================
+ * [perf] The mobs around several places of one map, for the mob AI: map_foreachmobnear_begin, then one
+ * map_foreachmobnear per place. It is map_foreachinrange(func, ..., BL_MOB, ...), but a block that one place covers
+ * whole is done for the places after it: players who hunt together have the same mobs around them, and each of them
+ * walked through all of them again.
+ *------------------------------------------*/
+void map_foreachmobnear_begin(int m)
+{
+	if (++map[m].near_pass == 0) { // after 2^32 passes the old marks would count again
+		memset(map[m].near_done, 0, map[m].bxs * map[m].bys * sizeof(*map[m].near_done));
+		map[m].near_pass = 1;
+	}
+}
+
+int map_foreachmobnear(int (*func)(struct block_list*,va_list), int m, int x, int y, int range, ...)
+{
+	va_list ap;
+	int bx, by, i, c, sum = 0, first = bl_list_count;
+	int x0 = max(x - range, 0), x1 = min(x + range, map[m].xs - 1);
+	int y0 = max(y - range, 0), y1 = min(y + range, map[m].ys - 1);
+	struct block_list* bl;
+
+	for (by = y0 / BLOCK_SIZE; by <= y1 / BLOCK_SIZE; by++)
+		for (bx = x0 / BLOCK_SIZE; bx <= x1 / BLOCK_SIZE; bx++) {
+			int pos = bx + by * map[m].bxs;
+			if (map[m].near_done[pos] == map[m].near_pass)
+				continue;
+			if (bx * BLOCK_SIZE >= x0 && min(bx * BLOCK_SIZE + BLOCK_SIZE, map[m].xs) - 1 <= x1 &&
+				by * BLOCK_SIZE >= y0 && min(by * BLOCK_SIZE + BLOCK_SIZE, map[m].ys) - 1 <= y1)
+				map[m].near_done[pos] = map[m].near_pass;
+			bl = map[m].block_mob[pos];
+			c = map[m].block_mob_count[pos];
+			for (i = 0; i < c && bl; i++, bl = bl->next)
+				if (bl->x >= x0 && bl->x <= x1 && bl->y >= y0 && bl->y <= y1 && bl_list_count < BL_LIST_MAX)
+					bl_list[bl_list_count++] = bl;
+		}
+
+	va_start(ap, range);
+	map_freeblock_lock();
+	for (i = first; i < bl_list_count; i++)
+		if (bl_list[i]->prev) {
+			va_list apc;
+			va_copy(apc, ap);
+			sum += func(bl_list[i], apc);
+			va_end(apc);
+		}
+	map_freeblock_unlock();
+	va_end(ap);
+	bl_list_count = first;
+	return sum;
 }
 
 // [perf 2c] Line-of-sight memoization. path_search_long() uses CELL_CHKWALL == static map wall
@@ -762,6 +820,8 @@ int map_foreachinshootrange(int (*func)(struct block_list*,va_list),struct block
 	if (type&~BL_MOB)
 		for (by = y0 / BLOCK_SIZE; by <= y1 / BLOCK_SIZE; by++) {
 			for(bx=x0/BLOCK_SIZE;bx<=x1/BLOCK_SIZE;bx++){
+				if (PC_ONLY(type) && map[m].block_pc_count[bx+by*map[m].bxs] == 0)
+					continue;
 				bl = map[m].block[bx+by*map[m].bxs];
 				c = map[m].block_count[bx+by*map[m].bxs];
 				for(i=0;i<c && bl;i++,bl=bl->next){
@@ -848,6 +908,8 @@ int map_foreachinarea(int (*func)(struct block_list*,va_list), int m, int x0, in
 	if (type&~BL_MOB)
 		for (by = y0 / BLOCK_SIZE; by <= y1 / BLOCK_SIZE; by++) {
 			for(bx = x0 / BLOCK_SIZE; bx <= x1 / BLOCK_SIZE; bx++) {
+				if (PC_ONLY(type) && map[m].block_pc_count[bx+by*map[m].bxs] == 0)
+					continue;
 				bl = map[m].block[bx+by*map[m].bxs];
 				c = map[m].block_count[bx+by*map[m].bxs];
 				for(i=0;i<c && bl;i++,bl=bl->next){
@@ -959,7 +1021,7 @@ int map_foreachinmovearea(int (*func)(struct block_list*,va_list), struct block_
 	struct block_list *bl=NULL;
 	va_list ap;
 	int blockcount=bl_list_count,i,c;
-	int x0, x1, y0, y1;
+	int x0, x1, y0, y1, sx0, sx1;
 
 	if (!range) return 0;
 	if (!dx && !dy) return 0; //No movement.
@@ -1001,6 +1063,8 @@ int map_foreachinmovearea(int (*func)(struct block_list*,va_list), struct block_
 		if(y1>=map[m].ys) y1=map[m].ys-1;
 		for(by=y0/BLOCK_SIZE;by<=y1/BLOCK_SIZE;by++){
 			for(bx=x0/BLOCK_SIZE;bx<=x1/BLOCK_SIZE;bx++){
+				if (PC_ONLY(type) && map[m].block_pc_count[bx+by*map[m].bxs] == 0)
+					continue;
 				if (type&~BL_MOB) {
 					bl = map[m].block[bx+by*map[m].bxs];
 					c = map[m].block_count[bx+by*map[m].bxs];
@@ -1030,8 +1094,15 @@ int map_foreachinmovearea(int (*func)(struct block_list*,va_list), struct block_
 		if(y0<0) y0=0;
 		if(x1>=map[m].xs) x1=map[m].xs-1;
 		if(y1>=map[m].ys) y1=map[m].ys-1;
+		// [perf] only the blocks the strip goes through: whole rows at the side it moves from, else the columns there
+		sx0 = (dx > 0 ? x0 : max(x1+dx+1, x0)) / BLOCK_SIZE;
+		sx1 = (dx > 0 ? min(x0+dx-1, x1) : x1) / BLOCK_SIZE;
 		for(by=y0/BLOCK_SIZE;by<=y1/BLOCK_SIZE;by++){
-			for(bx=x0/BLOCK_SIZE;bx<=x1/BLOCK_SIZE;bx++){
+			bool row = dy > 0 ? by*BLOCK_SIZE < y0+dy : by*BLOCK_SIZE+BLOCK_SIZE-1 > y1+dy;
+			int last = row ? x1/BLOCK_SIZE : sx1;
+			for(bx=row?x0/BLOCK_SIZE:sx0;bx<=last;bx++){
+				if (PC_ONLY(type) && map[m].block_pc_count[bx+by*map[m].bxs] == 0)
+					continue;
 				if (type & ~BL_MOB) {
 					bl = map[m].block[bx+by*map[m].bxs];
 					c = map[m].block_count[bx+by*map[m].bxs];
@@ -3110,6 +3181,7 @@ int map_readallmaps (void)
 				map[i].block_count = (int*)aCallocA(size, 1);
 				map[i].block_mob_count = (int*)aCallocA(size, 1);
 				map[i].block_pc_count = (int*)aCallocA(size, 1);	// [perf] mobgrid
+				map[i].near_done = (unsigned int*)aCallocA(size, 1);
 
 				uidb_put(map_db, (unsigned int)map[i].index, &map[i]);
 
@@ -3739,6 +3811,7 @@ void do_final(void)
 		if(map[i].block_count) aFree(map[i].block_count);
 		if(map[i].block_mob_count) aFree(map[i].block_mob_count);
 		if(map[i].block_pc_count) aFree(map[i].block_pc_count);
+		if(map[i].near_done) aFree(map[i].near_done);
 		if(battle_config.dynamic_mobs) { //Dynamic mobs flag by [random]
 			for (j=0; j<MAX_MOB_LIST_PER_MAP; j++)
 				if (map[i].moblist[j]) aFree(map[i].moblist[j]);

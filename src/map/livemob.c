@@ -37,6 +37,7 @@ static int livemob_snap_cap = 0;
 #define MOBIDX(bl) (((struct mob_data*)(bl))->livemob_idx)
 #define LIVEMOB_PREFETCH_AHEAD 4	// [perf] iterations to prefetch ahead in the AI scan
 
+int livemob_total(void) { return livemob_count; }
 void livemob_init(void)
 {
 	if (livemob_arr == NULL) {
