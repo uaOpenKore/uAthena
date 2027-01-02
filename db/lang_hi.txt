@@ -126226,3 +126226,14 @@ Show me others	मुझे दूसरे दिखाओ
 Leave everything as it was	सब कुछ पहले जैसा रहने दो
 It is yours. The look stays even if you put on something else there. Come back to change it.	यह तुम्हारा है। वहाँ कुछ और पहनने पर भी यह रूप बना रहेगा। इसे बदलने के लिए वापस आना।
 As you wish. Nothing has changed.	जैसी तुम्हारी इच्छा। कुछ नहीं बदला।
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	मैं महान उस्तादों के कपड़े सिलता हूँ: वे जो तीसरे और चौथे जॉब पहनते हैं।
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	ये उनके लिए हैं जो बेस लेवल 99 और जॉब लेवल 70 तक पहुँच चुके हैं। मेरे पास बिना कॉस्ट्यूम या शादी के जोड़े के आओ।
+Your job, your skills and your strength stay the same. Only your look changes.	तुम्हारा जॉब, स्किल और ताकत वही रहेंगे। केवल तुम्हारा रूप बदलेगा।
+Players with an old client go on seeing you as before.	पुराने क्लाइंट वाले खिलाड़ी तुम्हें पहले जैसा ही देखेंगे।
+Clothes of the third job	तीसरे जॉब के कपड़े
+Clothes of the fourth job	चौथे जॉब के कपड़े
+My own clothes	मेरे अपने कपड़े
+Here are your own clothes, washed and ironed.	ये रहे तुम्हारे अपने कपड़े, धुले और इस्त्री किए हुए।
+If you see no change, update your game client.	अगर कोई बदलाव न दिखे, तो अपना गेम क्लाइंट अपडेट करो।
+Wear it well! Dyes work on it too. Come back if you want another one.	शान से पहनो! इन पर रंगाई भी चलती है। दूसरे चाहिए हों तो फिर आना।

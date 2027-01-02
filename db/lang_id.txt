@@ -129829,3 +129829,14 @@ Show me others	Tunjukkan yang lain
 Leave everything as it was	Biarkan semua seperti semula
 It is yours. The look stays even if you put on something else there. Come back to change it.	Ini milikmu. Penampilannya tetap ada meski kamu memakai benda lain di sana. Kembalilah untuk mengubahnya.
 As you wish. Nothing has changed.	Terserah kamu. Tidak ada yang berubah.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Aku menjahit pakaian para master besar: yang dikenakan job ketiga dan keempat.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	Pakaian ini untuk mereka yang telah mencapai base level 99 dan job level 70. Datanglah tanpa kostum atau baju pengantin.
+Your job, your skills and your strength stay the same. Only your look changes.	Job, skill, dan kekuatanmu tetap sama. Hanya penampilanmu yang berubah.
+Players with an old client go on seeing you as before.	Pemain dengan client lama tetap melihatmu seperti sebelumnya.
+Clothes of the third job	Pakaian job ketiga
+Clothes of the fourth job	Pakaian job keempat
+My own clothes	Pakaianku sendiri
+Here are your own clothes, washed and ironed.	Ini pakaianmu sendiri, sudah dicuci dan disetrika.
+If you see no change, update your game client.	Jika tidak ada perubahan, perbarui client game-mu.
+Wear it well! Dyes work on it too. Come back if you want another one.	Pakailah dengan bangga! Pewarna juga berlaku. Kembalilah jika ingin yang lain.

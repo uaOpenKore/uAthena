@@ -1455,6 +1455,7 @@ int pc_reg_received(struct map_session_data *sd)
 
 	sd->change_level = pc_readglobalreg(sd,"jobchange_level");
 	sd->die_counter = pc_readglobalreg(sd,"PC_DIE_COUNTER");
+	sd->body_skin = (unsigned char)cap_value(pc_readglobalreg(sd,"look_body"), 0, 4); // [bodyskin]
 	sd->active_title = pc_readglobalreg(sd,"ACH_TITLE"); // [Backport] persisted active title
 
 	if ((sd->class_&MAPID_BASEMASK)==MAPID_TAEKWON)
@@ -7455,6 +7456,40 @@ static int pc_headlook(struct map_session_data* sd, const char* reg, int look)
 /*==========================================
  * ACe?
  *------------------------------------------*/
+/// [bodyskin] (S. 2027-01-02) The looks of the 3rd and 4th jobs for level 99/70 characters: the tailor Portyanka
+/// (npc/custom/portyanka.txt). Only the picture changes, the class stays; only BornRok 0.0.1083+ is told (clif.c,
+/// clif_bodyskin_to). The numbers are kRO's job ids, the client's src/game/JobSkin.hpp knows the same pairs.
+static const struct { short class_, mounted; short look[2][2]; } bodyskin_db[] = { // look[3rd, 4th][female, male]
+	{ JOB_LORD_KNIGHT,    JOB_LORD_KNIGHT2, { { 4054, 4054 }, { 4252, 4252 } } }, // Rune Knight, Dragon Knight
+	{ JOB_HIGH_PRIEST,    -1,               { { 4057, 4057 }, { 4256, 4256 } } }, // Arch Bishop, Cardinal
+	{ JOB_HIGH_WIZARD,    -1,               { { 4055, 4055 }, { 4255, 4255 } } }, // Warlock, Arch Mage
+	{ JOB_WHITESMITH,     -1,               { { 4058, 4058 }, { 4253, 4253 } } }, // Mechanic, Meister
+	{ JOB_SNIPER,         -1,               { { 4056, 4056 }, { 4257, 4257 } } }, // Ranger, Windhawk
+	{ JOB_ASSASSIN_CROSS, -1,               { { 4059, 4059 }, { 4254, 4254 } } }, // Guillotine Cross, Shadow Cross
+	{ JOB_PALADIN,        JOB_PALADIN2,     { { 4066, 4066 }, { 4258, 4258 } } }, // Royal Guard, Imperial Guard
+	{ JOB_CHAMPION,       -1,               { { 4070, 4070 }, { 4262, 4262 } } }, // Sura, Inquisitor
+	{ JOB_PROFESSOR,      -1,               { { 4067, 4067 }, { 4261, 4261 } } }, // Sorcerer, Elemental Master
+	{ JOB_STALKER,        -1,               { { 4072, 4072 }, { 4260, 4260 } } }, // Shadow Chaser, Abyss Chaser
+	{ JOB_CREATOR,        -1,               { { 4071, 4071 }, { 4259, 4259 } } }, // Genetic, Biolo
+	{ JOB_CLOWN,          -1,               { { 4068, 4068 }, { 4263, 4263 } } }, // Minstrel, Troubadour
+	{ JOB_GYPSY,          -1,               { { 4069, 4069 }, { 4264, 4264 } } }, // Wanderer, Trouvere
+	{ JOB_GUNSLINGER,     -1,               { { 4215, 4215 }, { 4306, 4306 } } }, // Rebellion, Night Watch
+	{ JOB_NINJA,          -1,               { { 4212, 4211 }, { 4305, 4304 } } }, // Oboro / Kagerou, Shiranui / Shinkiro
+};
+
+/// The look of the given tier (3 or 4) for this player as he is drawn now, 0 = none: below 99/70, a class without one,
+/// or something else is drawn in its place (a wedding dress, a disguise).
+int pc_bodyskin(struct map_session_data* sd, int tier)
+{
+	int i;
+	if ((tier != 3 && tier != 4) || sd->status.base_level < 99 || sd->status.job_level < 70)
+		return 0;
+	for (i = 0; i < (int)ARRAYLENGTH(bodyskin_db); i++)
+		if (sd->vd.class_ == bodyskin_db[i].class_ || sd->vd.class_ == bodyskin_db[i].mounted)
+			return bodyskin_db[i].look[tier - 3][sd->vd.sex ? 1 : 0];
+	return 0;
+}
+
 /// [rentmarket] Rented items can't be worn in a castle during the War of Emperium (forum tid=253).
 int pc_rental_woe_blocked(struct map_session_data* sd)
 {

@@ -707,6 +707,7 @@ struct map_session_data {
 	int storage_fee_guild; // [storagefee] 1: the fee is for the guild storage
 	t_tick storage_fee_tick; // [storagefee] when the command asked for it
 	unsigned short bornrok_build; // [client] N of BornRok 0.0.N.0 (map login bytes 2-3); 0 = before 0.0.64 or not BornRok
+	unsigned char body_skin; // [bodyskin] the look worn: 0 the class's own, 3 the 3rd job's, 4 the 4th job's (char variable look_body)
 	unsigned short uok_rev; // [client] uOK210's map login revision (bytes 2-3 after its UOK mark)
 	int lang_off_npc; // [lang] this NPC's dialogs are never translated (script command nolang; the Sorceress)
 	unsigned char client_lang; // [lang] BornRok's UI language (map login byte 8): 1-based index into the fixed

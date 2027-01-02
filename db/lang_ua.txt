@@ -132881,3 +132881,14 @@ Show me others	Покажи інші
 Leave everything as it was	Залишити все як було
 It is yours. The look stays even if you put on something else there. Come back to change it.	Тепер це твоє. Вигляд збережеться, навіть якщо надіти туди щось інше. Повертайся, щоб змінити його.
 As you wish. Nothing has changed.	Як забажаєш. Нічого не змінилося.
+[Portyanka]	[Портянка]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Я шию одяг великих майстрів: те, що носять треті й четверті професії.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	Він для тих, хто досяг 99 базового і 70 професійного рівня. Приходь до мене без костюма та весільного вбрання.
+Your job, your skills and your strength stay the same. Only your look changes.	Професія, навички й сила залишаться такими ж. Змінюється лише зовнішній вигляд.
+Players with an old client go on seeing you as before.	Гравці зі старим клієнтом бачитимуть тебе як раніше.
+Clothes of the third job	Одяг третьої професії
+Clothes of the fourth job	Одяг четвертої професії
+My own clothes	Мій власний одяг
+Here are your own clothes, washed and ironed.	Ось твій одяг, випраний і випрасуваний.
+If you see no change, update your game client.	Якщо нічого не змінилося, онови ігровий клієнт.
+Wear it well! Dyes work on it too. Come back if you want another one.	Носи на здоров'я! Фарби на нього теж лягають. Повертайся, якщо захочеш інший.

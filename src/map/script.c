@@ -4330,6 +4330,7 @@ BUILDIN_FUNC(message); // [MouseJstr]
 BUILDIN_FUNC(npctalk); // [Valaris]
 BUILDIN_FUNC(getlook);	//Lorky [Lupus]
 BUILDIN_FUNC(headlooks); // [headlook]
+BUILDIN_FUNC(bodyskin); // [bodyskin]
 BUILDIN_FUNC(getsavepoint);	//Lorky [Lupus]
 BUILDIN_FUNC(npcspeed); // [Valaris]
 BUILDIN_FUNC(npcwalkto); // [Valaris]
@@ -4738,6 +4739,7 @@ struct script_function buildin_func[] = {
 	BUILDIN_DEF(mobcount,"ss"),
 	BUILDIN_DEF(getlook,"i"),
 	BUILDIN_DEF(headlooks,"iissi"), // [headlook]
+	BUILDIN_DEF(bodyskin,"i?"), // [bodyskin]
 	BUILDIN_DEF(getsavepoint,"i"),
 	BUILDIN_DEF(npcspeed,"i"), // [Valaris]
 	BUILDIN_DEF(npcwalkto,"ii"), // [Valaris]
@@ -12578,6 +12580,25 @@ BUILDIN_FUNC(headlooks)
 	for (i = 0; i < 20; i++)
 		pc_setreg(sd, add_str("@headlook_id")+(i<<24), first + i < n ? list[i]->nameid : 0);
 	script_pushint(st, n);
+	return 0;
+}
+
+/*==========================================
+ * [bodyskin] bodyskin(<tier>{,1}) -> the job id of the look this tier (3 or 4) gives the player, 0 = none for him.
+ * With the second argument nothing is changed; else he is drawn so at once (0 or 1 = his own look). The script keeps
+ * the choice in the character variable look_body, read at login.
+ *------------------------------------------*/
+BUILDIN_FUNC(bodyskin)
+{
+	TBL_PC* sd = script_rid2sd(st);
+	int tier = script_getnum(st,2);
+	int look = sd ? pc_bodyskin(sd, tier) : 0;
+
+	if (sd && !(script_hasdata(st,3) && script_getnum(st,3))) {
+		sd->body_skin = look ? tier : 0;
+		clif_bodyskin(sd);
+	}
+	script_pushint(st, look);
 	return 0;
 }
 

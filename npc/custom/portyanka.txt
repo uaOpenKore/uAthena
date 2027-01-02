@@ -1,0 +1,50 @@
+//===== uAthena Script =======================================
+//= Portyanka the tailor (S. 2027-01-02)
+//===== Description: =========================================
+//= A level 99/70 character gets the look of the 3rd or the 4th job of his line, like a haircut from the Stylist.
+//= Only the picture changes. It is sent to BornRok 0.0.1083+ alone (src/map/clif.c, clif_bodyskin_to): uaRO.exe and
+//= older clients have no such sprites and go on showing the character as he is.
+//= The choice is kept in look_body (0, 3 or 4). The lines are English, their translations are in db/lang_*.txt.
+//============================================================
+prontera,170,184,3	script	Portyanka	55,{
+	mes "[Portyanka]";
+	mes "I sew the clothes of the great masters: what the third and the fourth jobs wear.";
+	if (!bodyskin(3,1)) {
+		mes "They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.";
+		close;
+	}
+	mes "Your job, your skills and your strength stay the same. Only your look changes.";
+	mes "Players with an old client go on seeing you as before.";
+	next;
+
+L_Menu:
+	set @bs_tier, prompt("Clothes of the third job:Clothes of the fourth job:My own clothes:Cancel") + 2;
+	if (@bs_tier > 5) close;
+	if (@bs_tier == 5) {
+		set look_body, 0;
+		bodyskin 0;
+		mes "[Portyanka]";
+		mes "Here are your own clothes, washed and ironed.";
+		close;
+	}
+	bodyskin @bs_tier;
+	mes "[Portyanka]";
+	mes "Look at yourself. Do you like it?";
+	mes "If you see no change, update your game client.";
+	next;
+	switch(prompt("Keep it:Show me others:Leave everything as it was")) {
+	case 1:
+		set look_body, @bs_tier;
+		mes "[Portyanka]";
+		mes "Wear it well! Dyes work on it too. Come back if you want another one.";
+		close;
+	case 2:
+		bodyskin look_body;
+		goto L_Menu;
+	default:
+		bodyskin look_body;
+		mes "[Portyanka]";
+		mes "As you wish. Nothing has changed.";
+		close;
+	}
+}

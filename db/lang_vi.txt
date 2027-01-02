@@ -126206,3 +126206,14 @@ Show me others	Cho tôi xem cái khác
 Leave everything as it was	Để mọi thứ như cũ
 It is yours. The look stays even if you put on something else there. Come back to change it.	Nó là của bạn. Vẻ ngoài vẫn giữ nguyên dù bạn đeo thứ khác vào đó. Hãy quay lại nếu muốn đổi.
 As you wish. Nothing has changed.	Tùy bạn. Không có gì thay đổi.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Ta may trang phục của các bậc thầy: thứ mà nghề bậc ba và bậc bốn mặc.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	Chúng dành cho người đã đạt cấp cơ bản 99 và cấp nghề 70. Hãy đến gặp ta khi không mặc hóa trang hay đồ cưới.
+Your job, your skills and your strength stay the same. Only your look changes.	Nghề, kỹ năng và sức mạnh của bạn vẫn như cũ. Chỉ có ngoại hình thay đổi.
+Players with an old client go on seeing you as before.	Người chơi dùng client cũ vẫn thấy bạn như trước.
+Clothes of the third job	Trang phục nghề bậc ba
+Clothes of the fourth job	Trang phục nghề bậc bốn
+My own clothes	Trang phục của tôi
+Here are your own clothes, washed and ironed.	Đây là trang phục của bạn, đã giặt và ủi.
+If you see no change, update your game client.	Nếu không thấy thay đổi, hãy cập nhật client game.
+Wear it well! Dyes work on it too. Come back if you want another one.	Hãy mặc thật đẹp nhé! Thuốc nhuộm cũng dùng được. Quay lại nếu bạn muốn bộ khác.

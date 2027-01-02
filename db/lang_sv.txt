@@ -125231,3 +125231,14 @@ Show me others	Visa mig andra
 Leave everything as it was	Lämna allt som det var
 It is yours. The look stays even if you put on something else there. Come back to change it.	Det är ditt. Utseendet finns kvar även om du tar på dig något annat där. Kom tillbaka för att ändra det.
 As you wish. Nothing has changed.	Som du vill. Inget har ändrats.
+[Portyanka]	[Portyanka]
+I sew the clothes of the great masters: what the third and the fourth jobs wear.	Jag syr de stora mästarnas kläder: det som tredje och fjärde klassen bär.
+They are for those who have reached base level 99 and job level 70. Come to me without a costume or a wedding dress.	De är för dem som har nått basnivå 99 och klassnivå 70. Kom till mig utan kostym eller bröllopskläder.
+Your job, your skills and your strength stay the same. Only your look changes.	Din klass, dina färdigheter och din styrka förblir desamma. Bara ditt utseende ändras.
+Players with an old client go on seeing you as before.	Spelare med en gammal klient ser dig fortfarande som förut.
+Clothes of the third job	Tredje klassens kläder
+Clothes of the fourth job	Fjärde klassens kläder
+My own clothes	Mina egna kläder
+Here are your own clothes, washed and ironed.	Här är dina egna kläder, tvättade och strukna.
+If you see no change, update your game client.	Om du inte ser någon förändring, uppdatera din spelklient.
+Wear it well! Dyes work on it too. Come back if you want another one.	Bär dem med glädje! Färger fungerar på dem också. Kom tillbaka om du vill ha andra.
