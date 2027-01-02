@@ -126793,5 +126793,5 @@ Clothes of the third job	ชุดของอาชีพขั้นที่�
 Clothes of the fourth job	ชุดของอาชีพขั้นที่สี่
 My own clothes	ชุดเดิมของข้า
 Here are your own clothes, washed and ironed.	นี่คือชุดเดิมของเจ้า ซักและรีดแล้ว
-If you see no change, update your game client.	หากไม่เห็นการเปลี่ยนแปลง โปรดอัปเดตไคลเอนต์เกม
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	การเปลี่ยนชุดใช้ได้เฉพาะ BornRok 0.0.1083 ขึ้นไป โปรดอัปเดตไคลเอนต์เกมแล้วกลับมาใหม่
 Wear it well! Dyes work on it too. Come back if you want another one.	ใส่ให้สวยนะ! ย้อมสีได้ด้วย กลับมาได้หากอยากได้ชุดอื่น

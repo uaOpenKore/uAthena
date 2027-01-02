@@ -128583,5 +128583,5 @@ Clothes of the third job	三转职业的服装
 Clothes of the fourth job	四转职业的服装
 My own clothes	我自己的衣服
 Here are your own clothes, washed and ironed.	这是你自己的衣服，洗好也熨好了。
-If you see no change, update your game client.	如果看不到变化，请更新游戏客户端。
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	只有BornRok 0.0.1083或更新版本才能更换服装。请更新游戏客户端后再来。
 Wear it well! Dyes work on it too. Come back if you want another one.	好好穿吧！染色也有效。想换别的就再来找我。

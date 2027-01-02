@@ -126235,5 +126235,5 @@ Clothes of the third job	तीसरे जॉब के कपड़े
 Clothes of the fourth job	चौथे जॉब के कपड़े
 My own clothes	मेरे अपने कपड़े
 Here are your own clothes, washed and ironed.	ये रहे तुम्हारे अपने कपड़े, धुले और इस्त्री किए हुए।
-If you see no change, update your game client.	अगर कोई बदलाव न दिखे, तो अपना गेम क्लाइंट अपडेट करो।
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	कपड़े बदलना केवल BornRok 0.0.1083 या उससे नए संस्करण में उपलब्ध है। अपना गेम क्लाइंट अपडेट करके फिर आओ।
 Wear it well! Dyes work on it too. Come back if you want another one.	शान से पहनो! इन पर रंगाई भी चलती है। दूसरे चाहिए हों तो फिर आना।

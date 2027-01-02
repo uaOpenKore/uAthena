@@ -129838,5 +129838,5 @@ Clothes of the third job	Pakaian job ketiga
 Clothes of the fourth job	Pakaian job keempat
 My own clothes	Pakaianku sendiri
 Here are your own clothes, washed and ironed.	Ini pakaianmu sendiri, sudah dicuci dan disetrika.
-If you see no change, update your game client.	Jika tidak ada perubahan, perbarui client game-mu.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	Ganti pakaian hanya tersedia dengan BornRok 0.0.1083 atau yang lebih baru. Perbarui client game-mu lalu kembalilah.
 Wear it well! Dyes work on it too. Come back if you want another one.	Pakailah dengan bangga! Pewarna juga berlaku. Kembalilah jika ingin yang lain.

@@ -125056,5 +125056,5 @@ Clothes of the third job	Kleidung des dritten Berufs
 Clothes of the fourth job	Kleidung des vierten Berufs
 My own clothes	Meine eigene Kleidung
 Here are your own clothes, washed and ironed.	Hier ist deine eigene Kleidung, gewaschen und gebügelt.
-If you see no change, update your game client.	Wenn du keine Änderung siehst, aktualisiere deinen Spielclient.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	Ein Kleiderwechsel ist erst ab BornRok 0.0.1083 möglich. Aktualisiere deinen Spielclient und komm wieder.
 Wear it well! Dyes work on it too. Come back if you want another one.	Trag sie mit Freude! Auch Farben wirken darauf. Komm wieder, wenn du etwas anderes möchtest.

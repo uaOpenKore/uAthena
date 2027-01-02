@@ -124835,5 +124835,5 @@ Clothes of the third job	Tredje klasses tøj
 Clothes of the fourth job	Fjerde klasses tøj
 My own clothes	Mit eget tøj
 Here are your own clothes, washed and ironed.	Her er dit eget tøj, vasket og strøget.
-If you see no change, update your game client.	Hvis du ikke ser nogen ændring, så opdater din spilklient.
+A change of clothes is only available with BornRok 0.0.1083 or newer. Update your game client and come back.	Tøjskift er kun muligt med BornRok 0.0.1083 eller nyere. Opdater din spilklient, og kom igen.
 Wear it well! Dyes work on it too. Come back if you want another one.	Bær det med glæde! Farver virker også på det. Kom igen, hvis du vil have noget andet.
