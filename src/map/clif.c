@@ -4369,7 +4369,7 @@ int clif_damage(struct block_list* src, struct block_list* dst, t_tick tick, int
 
 	sc = status_get_sc(dst);
 	if(sc && sc->count) {
-		if(sc->data[SC_HALLUCINATION].timer != -1) {
+		if(battle_config.hallucination_damage && sc->data[SC_HALLUCINATION].timer != -1) {
 			if(damage > 0) damage = damage*(5+sc->data[SC_HALLUCINATION].val1) + rnd()%100;
 			if(damage2 > 0) damage2 = damage2*(5+sc->data[SC_HALLUCINATION].val1) + rnd()%100;
 		}
@@ -4957,7 +4957,7 @@ int clif_skill_damage(struct block_list *src,struct block_list *dst,
 	sc = status_get_sc(dst);
 
 	if(sc && sc->count) {
-		if(sc->data[SC_HALLUCINATION].timer != -1 && damage > 0)
+		if(battle_config.hallucination_damage && sc->data[SC_HALLUCINATION].timer != -1 && damage > 0)
 			damage = damage*(5+sc->data[SC_HALLUCINATION].val1) + rnd()%100;
 	}
 
@@ -5046,7 +5046,7 @@ int clif_skill_damage2(struct block_list *src,struct block_list *dst,
 	sc = status_get_sc(dst);
 
 	if(sc && sc->count) {
-		if(sc->data[SC_HALLUCINATION].timer != -1 && damage > 0)
+		if(battle_config.hallucination_damage && sc->data[SC_HALLUCINATION].timer != -1 && damage > 0)
 			damage = damage*(5+sc->data[SC_HALLUCINATION].val1) + rnd()%100;
 	}
 

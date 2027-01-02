@@ -4012,6 +4012,7 @@ static const struct battle_data_short {
 	{ "monster_class_change_full_recover", &battle_config.monster_class_change_full_recover },
 	{ "boss_skill_interval", &battle_config.boss_skill_interval },
 	{ "boss_skill_max_damage", &battle_config.boss_skill_max_damage },
+	{ "hallucination_damage", &battle_config.hallucination_damage },
 	{ "produce_item_name_input",           &battle_config.produce_item_name_input	},
 	{ "display_skill_fail",                &battle_config.display_skill_fail	},
 	{ "chat_warpportal",                   &battle_config.chat_warpportal			},
@@ -4496,6 +4497,7 @@ void battle_set_defaults()
 	battle_config.monster_class_change_full_recover = 1;
 	battle_config.boss_skill_interval = 2000;
 	battle_config.boss_skill_max_damage = 15000;
+	battle_config.hallucination_damage = 0;
 	battle_config.produce_item_name_input = 0x3;
 	battle_config.display_skill_fail = 0;
 	battle_config.chat_warpportal = 0;
